@@ -25,7 +25,8 @@ use Tests\Browser\Support\Navigation;
  * crédit de la page des charges et ses gestes, chez le propriétaire, chez
  * le collaborateur du cabinet lié et chez l'expert-comptable déclaré, le
  * lien sous le graphique de la TVA, pour le propriétaire comme pour le
- * comptable, la carte de la TVA reportée, le graphique (le crédit sous le
+ * comptable, la carte de la TVA reportée et ses pastilles, entières à
+ * 1 024, 1 280 et 1 440 px de large, le graphique (le crédit sous le
  * zéro, la TVA du mois en pointillés) et « Voir les chiffres », le message
  * lu en clair et en sombre dans chacune de ses couleurs, et la ligne du
  * seuil du réel normal trimestriel, dite vérifiée. La société
@@ -292,4 +293,83 @@ test('le message de la TVA se lit en clair et en sombre quand le crédit est à 
     $this->seConnecter($proprietaire, panneau: 'societe', onglet: $onglet)
         ->attendreQue('document.querySelector(\'[data-message-de-la-tva="regime_a_choisir"]\') !== null', 'le message rouge du régime à choisir n’est pas affiché');
     $lireLesDeuxModes($onglet);
+});
+
+/**
+ * Les défauts des pastilles de la carte de la TVA (relecture de la fusion
+ * du lot TVA27, mesurée au navigateur sur le semis) : un texte coupé (la
+ * pastille de Filament tronque le sien par des points de suspension), une
+ * pastille qui sort de la carte, ou le montant du crédit à reporter absent,
+ * autre que 1 250,00 €, ou coupé entre deux lignes.
+ *
+ * @return list<string>
+ */
+function defautsDesPastillesDeLaTva(Navigation $onglet): array
+{
+    return $onglet->page()->evaluate(<<<'JS'
+        () => {
+            const carte = document.querySelector('[data-chiffre="tva"]');
+
+            if (! carte) {
+                return ['la carte de la TVA n’est pas affichée'];
+            }
+
+            const defauts = [];
+            const bord = carte.getBoundingClientRect();
+            const pastilles = [...carte.querySelectorAll('.fi-badge')];
+
+            if (pastilles.length !== 2) {
+                defauts.push(pastilles.length + ' pastille(s) au lieu de 2');
+            }
+
+            for (const pastille of pastilles) {
+                const nom = pastille.dataset.tva;
+                const boite = pastille.getBoundingClientRect();
+
+                for (const element of [pastille, ...pastille.querySelectorAll('*')]) {
+                    if (getComputedStyle(element).display !== 'inline' && element.scrollWidth > element.clientWidth) {
+                        defauts.push(nom + ' : « ' + element.textContent.trim() + ' » coupé (' + element.scrollWidth + ' px pour ' + element.clientWidth + ' px)');
+                    }
+                }
+
+                if (boite.left < bord.left - 0.5 || boite.right > bord.right + 0.5) {
+                    defauts.push(nom + ' : la pastille sort de la carte');
+                }
+            }
+
+            const montant = carte.querySelector('[data-tva="credit-a-reporter"] .piliqi-graphiques__montant');
+
+            if (! montant || montant.textContent.trim() !== '1 250,00 €') {
+                defauts.push('montant du crédit à reporter : ' + (montant ? '« ' + montant.textContent.trim() + ' »' : 'absent'));
+            } else if (montant.getClientRects().length !== 1) {
+                defauts.push('le montant du crédit à reporter est coupé sur ' + montant.getClientRects().length + ' lignes');
+            }
+
+            return defauts;
+        }
+        JS);
+}
+
+test('les pastilles de la carte de la TVA passent à la ligne sans rien couper, le montant du crédit à reporter d’un seul tenant, à 1 024, 1 280 et 1 440 px, en clair et en sombre', function () {
+    $societe = $this->societeComplete();
+    $this->travelTo(self::aParis('2026-04-15 10:00:00'));
+    app(TenantContext::class)->clear();
+    app(DeclarerUnCreditDeTvaAction::class)->handle($societe->proprietaire, $societe->societe, '2026-03', -125000);
+    app(TenantContext::class)->clear();
+
+    $onglet = $this->seConnecter($societe->proprietaire, panneau: 'societe')
+        ->attendreQue('document.querySelectorAll(\'[data-chiffre="tva"] .fi-badge\').length === 2', 'les deux pastilles de la carte de la TVA ne sont pas affichées')
+        ->voir('Crédit de TVA à reporter : 1 250,00 €')
+        ->voir('crédit de départ à vérifier par votre comptable');
+
+    foreach ([1024, 1280, 1440] as $largeur) {
+        $onglet->page()->setViewportSize($largeur, 900);
+        $onglet->attendreQue('window.innerWidth === '.$largeur, "la fenêtre n’est pas à {$largeur} px");
+
+        foreach (['clair' => false, 'sombre' => true] as $mode => $sombre) {
+            $onglet->page()->evaluate('(sombre) => document.documentElement.classList.toggle("dark", sombre)', $sombre);
+
+            expect(defautsDesPastillesDeLaTva($onglet))->toBe([], "à {$largeur} px, en mode {$mode}");
+        }
+    }
 });

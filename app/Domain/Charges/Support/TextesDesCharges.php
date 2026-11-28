@@ -7,7 +7,9 @@ use App\Domain\Calendrier\Calendrier;
 /**
  * Les mots communs de la page des charges et de son état téléchargeable
  * (voir PageDesCharges et EtatDesCharges) : le nom des charges qui ne sont
- * d'aucun magasin, et le mois « AAAA-MM » en toutes lettres ou abrégé.
+ * d'aucun magasin, et le mois « AAAA-MM » en toutes lettres, abrégé ou
+ * après « de », élidé devant une voyelle, que les phrases du crédit de TVA
+ * et le téléchargement des documents par période reprennent.
  */
 final class TextesDesCharges
 {
@@ -25,6 +27,17 @@ final class TextesDesCharges
         return preg_match('/^(\d{4})-(0[1-9]|1[0-2])$/D', $mois, $parties) === 1
             ? mb_strtolower(Calendrier::nomDuMois((int) $parties[2])).' '.$parties[1]
             : $mois;
+    }
+
+    /**
+     * Le nom d'un mois en minuscules (« mars 2026 », voir nomDuMois()),
+     * après « de », élidé devant une voyelle : « de mars 2026 », « d'avril
+     * 2026 », « d'août 2026 », « d'octobre 2025 ». La seule écriture de
+     * PILIQI pour un mois après « de ».
+     */
+    public static function apresDe(string $nomDuMois): string
+    {
+        return (preg_match('/^[aeiou]/u', $nomDuMois) === 1 ? 'd\'' : 'de ').$nomDuMois;
     }
 
     /**

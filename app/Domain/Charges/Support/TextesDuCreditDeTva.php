@@ -33,8 +33,9 @@ final class TextesDuCreditDeTva
     public const TITRE_DE_L_ETAPE = 'Votre TVA avant PILIQI : avez-vous un crédit de TVA ?';
 
     /**
-     * « -1 250,00 € (déclaration de novembre 2026) » ; « aucun crédit
-     * (déclaration du 4e trimestre 2026) » pour un solde nul.
+     * « -1 250,00 € (déclaration de novembre 2026) », « -1 250,00 €
+     * (déclaration d'octobre 2025) » ; « aucun crédit (déclaration du 4e
+     * trimestre 2026) » pour un solde nul.
      */
     public static function soldeDeclare(CreditDeTva $credit): string
     {
@@ -44,11 +45,14 @@ final class TextesDuCreditDeTva
     }
 
     /**
-     * « de novembre 2026 » ou « du 4e trimestre 2026 ».
+     * « de novembre 2026 », « d'octobre 2025 », élidé devant une voyelle
+     * (voir TextesDesCharges::apresDe()), ou « du 4e trimestre 2026 ».
      */
     public static function deLaPeriode(CadenceDeLaTva $cadence, string $periode): string
     {
-        return ($cadence === CadenceDeLaTva::Mensuelle ? 'de ' : 'du ').$cadence->libelle($periode);
+        return $cadence === CadenceDeLaTva::Mensuelle
+            ? TextesDesCharges::apresDe($cadence->libelle($periode))
+            : 'du '.$cadence->libelle($periode);
     }
 
     /**

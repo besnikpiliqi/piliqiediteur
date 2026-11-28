@@ -411,7 +411,7 @@ final class PageDesCharges extends Component implements HasActions, HasForms, Ha
 
             foreach ([$finEnCours, $finEnCours - 1] as $finAnnee) {
                 $mois = self::moisDeLExercice($finAnnee, $fin);
-                $periodes['exercice:'.$finAnnee] = 'Exercice de '.TextesDesCharges::nomDuMois($mois[0]).' à '.TextesDesCharges::nomDuMois($mois[11]);
+                $periodes['exercice:'.$finAnnee] = 'Exercice '.TextesDesCharges::apresDe(TextesDesCharges::nomDuMois($mois[0])).' à '.TextesDesCharges::nomDuMois($mois[11]);
             }
         }
 

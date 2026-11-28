@@ -304,7 +304,8 @@ class SemisCompletTest extends TestCase
      * K2 ; voir TvaDesSocietes) : Maison Ferrand, −1 250,00 € à vérifier par
      * le cabinet Martin, dont Paul Lefèvre a la ligne au tableau de bord du
      * cabinet, après −1 200,00 € confirmés par lui puis modifiés par le
-     * propriétaire (les deux soldes au journal d'audit) ; l'Épicerie
+     * propriétaire (les deux soldes au journal d'audit), que son message lit
+     * « déclaration d'octobre 2025 », élidé ; l'Épicerie
      * Lemoine, vérifié par le cabinet ; Conseil Vasseur, saisi par son
      * expert-comptable déclaré, né vérifié, après une déclaration corrigée
      * avec un motif (les deux valeurs au journal d'audit) ; le Comptoir des
@@ -336,6 +337,11 @@ class SemisCompletTest extends TestCase
             [TvaDesSocietes::CREDIT_D_ABORD_INDIQUE_PAR_FERRAND, true, TvaDesSocietes::CREDIT_DE_DEPART, false],
             [$modification[0]->anciennes_valeurs['solde'] ?? null, $modification[0]->anciennes_valeurs['verifie'] ?? null, $modification[0]->nouvelles_valeurs['solde'] ?? null, $modification[0]->nouvelles_valeurs['verifie'] ?? null],
             'Le propriétaire de Maison Ferrand a modifié le crédit que son comptable avait vérifié : il repasse à vérifier.',
+        );
+        $this->assertSame(
+            ['2025-10', 'Crédit de TVA saisi : -1 250,00 € (déclaration d\'octobre 2025), à vérifier par votre comptable'],
+            [$credits->ancre($commerce)?->periode, app(MessagesDuCreditDeTva::class)->message($commerce, $commerce->proprietaire()->firstOrFail(), false, null, fn (): LectureDeLaTva => LectureDeLaTva::AvecLeReport)['titre'] ?? null],
+            'Le message bleu du tableau de bord de Maison Ferrand élide le mois de sa déclaration, celui de son arrivée.',
         );
         $this->assertSame([TvaDesSocietes::CREDIT_DE_L_EPICERIE, EtatDuCreditDeTva::Verifie], $etat($client));
         $this->assertSame(ValideePar::Cabinet, $credits->ancre($client)?->verifie_comme);

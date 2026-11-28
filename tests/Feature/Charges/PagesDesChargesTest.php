@@ -26,6 +26,7 @@ use App\Filament\Societe\Pages\Charges;
 use App\Models\User;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\UploadedFile;
+use Illuminate\Support\Facades\DB;
 use Livewire\Livewire;
 use Tests\Fixtures\FichiersDeTest;
 use Tests\TestCase;
@@ -472,6 +473,27 @@ class PagesDesChargesTest extends TestCase
             ->assertSeeHtml('data-tva-du-mois="charges"')
             ->assertSee('TVA déductible des charges à valider')
             ->assertSee('240,00');
+    }
+
+    /**
+     * Le menu des périodes d'une société dont l'exercice finit en mars :
+     * ses deux exercices commencent en avril, élidé après « de » comme
+     * partout dans PILIQI (voir TextesDesCharges::apresDe()).
+     */
+    public function test_le_menu_des_periodes_elide_le_mois_qui_ouvre_l_exercice(): void
+    {
+        DB::table('societes')->where('id', $this->societe->id)->update(['mois_fin_exercice' => 3]);
+        $this->dansLEspaceDeLaSociete($this->societe->refresh(), $this->proprietaire);
+
+        $this->assertSame(
+            [
+                'civile:2026' => 'Année 2026',
+                'civile:2025' => 'Année 2025',
+                'exercice:2027' => 'Exercice d\'avril 2026 à mars 2027',
+                'exercice:2026' => 'Exercice d\'avril 2025 à mars 2026',
+            ],
+            Livewire::test(PageDesCharges::class, ['ecran' => PageDesCharges::SOCIETE])->instance()->periodes(),
+        );
     }
 
     /**

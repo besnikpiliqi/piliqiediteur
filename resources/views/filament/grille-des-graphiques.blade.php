@@ -50,9 +50,10 @@
                     </div>
                     <div class="piliqi-graphiques__valeur" data-tva="reelle">{{ $euros($tva['a_payer']) }}</div>
                     @if ($tva['report'])
+                        {{-- Le texte des pastilles passe à la ligne au lieu d'être coupé, le montant d'un seul tenant (voir graphiques.css). --}}
                         <div class="piliqi-graphiques__pastilles">
                             @if ($tva['credit_a_reporter'] > 0)
-                                <x-filament::badge color="info" data-tva="credit-a-reporter">Crédit de TVA à reporter : {{ $euros($tva['credit_a_reporter']) }}</x-filament::badge>
+                                <x-filament::badge color="info" data-tva="credit-a-reporter">Crédit de TVA à reporter : <span class="piliqi-graphiques__montant">{{ $euros($tva['credit_a_reporter']) }}</span></x-filament::badge>
                             @endif
                             @if ($tva['pastille'] !== null)
                                 <x-filament::badge :color="$tva['pastille']['couleur']" data-tva="credit-de-depart">{{ $tva['pastille']['texte'] }}</x-filament::badge>

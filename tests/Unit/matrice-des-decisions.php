@@ -3381,6 +3381,7 @@ return [
                 'tests/Feature/Charges/TvaDeLaPeriodeTest.php::test_le_tableau_de_bord_montre_la_tva_reelle_et_son_estimation_pour_qui_voit_les_charges',
                 'tests/Feature/Charges/EcransDuCreditDeTvaTest.php::test_le_tableau_de_bord_de_la_societe_montre_le_message_et_la_carte_de_la_tva_reportee',
                 'tests/Browser/Parcours/CreditDeTvaTest.php › « Voir les chiffres » du graphique de la TVA donne le crédit reporté et le crédit à reporter de chaque mois, sans crédit reporté pour le mois déclaré ; le crédit se dessine sous le zéro et la TVA du mois en pointillés',
+                'tests/Browser/Parcours/CreditDeTvaTest.php › les pastilles de la carte de la TVA passent à la ligne sans rien couper, le montant du crédit à reporter d’un seul tenant, à 1 024, 1 280 et 1 440 px, en clair et en sombre',
                 'tests/Feature/SemisCompletTest.php::test_le_semis_complet_remplit_toute_la_base_et_tous_les_cas',
             ],
         ],
@@ -3390,6 +3391,7 @@ return [
             'tests' => [
                 'tests/Feature/Charges/CreditDeTvaTest.php::test_le_proprietaire_sans_comptable_indique_un_credit_non_verifie_qui_passe_a_verifier_quand_un_comptable_arrive',
                 'tests/Feature/Charges/CreditDeTvaTest.php::test_un_solde_positif_est_refuse_avec_son_message',
+                'tests/Unit/ReportDuCreditDeTvaTest.php::test_le_mois_d_une_declaration_s_elide_devant_une_voyelle',
                 'tests/Feature/Charges/CreditDeTvaTest.php::test_aucun_credit_se_declare_a_zero_euro',
                 'tests/Feature/Charges/CreditDeTvaTest.php::test_une_periode_d_avant_l_arrivee_pas_encore_terminee_ou_deja_indiquee_est_refusee',
                 'tests/Feature/Charges/CreditDeTvaTest.php::test_le_cabinet_confirme_ou_corrige_avec_un_motif_et_le_proprietaire_qui_change_le_repasse_a_verifier',

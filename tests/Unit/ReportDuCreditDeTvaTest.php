@@ -3,6 +3,7 @@
 namespace Tests\Unit;
 
 use App\Domain\Charges\Enums\StatutDuReport;
+use App\Domain\Charges\Models\CreditDeTva;
 use App\Domain\Charges\Support\MontantsDeTva;
 use App\Domain\Charges\Support\ReportDeLaPeriode;
 use App\Domain\Charges\Support\ReportDuCreditDeTva;
@@ -21,7 +22,8 @@ use Tests\TestCase;
  * ramènent à 102,60 € à payer), la même partie d'un crédit de départ de
  * 1 250,00 €, « aucun crédit », le trimestre dont les trois mois
  * s'additionnent, l'estimation sur sa propre chaîne, la déclaration qui
- * sert de point de départ et celle d'avant l'arrivée, ignorée. Le calcul
+ * sert de point de départ et celle d'avant l'arrivée, ignorée, et le mois
+ * d'une déclaration, élidé après « de » devant une voyelle. Le calcul
  * n'écrit ni ne lit rien en base : seuls les textes passent par
  * l'application, pour l'écriture des montants.
  */
@@ -83,6 +85,32 @@ class ReportDuCreditDeTvaTest extends TestCase
         $this->assertSame([-2000, 5000, null, 0], self::solde($report, '2027-02'));
         $this->assertSame([3000, 0, 3000, 0], self::solde($report, '2027-03'));
         $this->assertSame('Déclaration de février 2027 : aucun crédit à reporter déclaré.', TextesDuCreditDeTva::calculDeLaPeriode(CadenceDeLaTva::Mensuelle, '2027-02', self::periode($report, '2027-02')->reelle, StatutDuReport::Declaree));
+    }
+
+    /**
+     * Le mois d'une déclaration, après « de », s'élide devant une voyelle,
+     * comme partout dans PILIQI (voir TextesDesCharges::apresDe()) :
+     * « d'octobre 2025 », « d'avril 2026 », « d'août 2026 », mais « de
+     * mars 2026 » ; le trimestre garde « du ». La période déclarée qui sert
+     * de point de départ et le solde déclaré l'écrivent de même.
+     */
+    public function test_le_mois_d_une_declaration_s_elide_devant_une_voyelle(): void
+    {
+        $this->assertSame(
+            ['d\'octobre 2025', 'd\'avril 2026', 'd\'août 2026', 'de mars 2026', 'du 4e trimestre 2026'],
+            [
+                TextesDuCreditDeTva::deLaPeriode(CadenceDeLaTva::Mensuelle, '2025-10'),
+                TextesDuCreditDeTva::deLaPeriode(CadenceDeLaTva::Mensuelle, '2026-04'),
+                TextesDuCreditDeTva::deLaPeriode(CadenceDeLaTva::Mensuelle, '2026-08'),
+                TextesDuCreditDeTva::deLaPeriode(CadenceDeLaTva::Mensuelle, '2026-03'),
+                TextesDuCreditDeTva::deLaPeriode(CadenceDeLaTva::Trimestrielle, '2026-10'),
+            ],
+        );
+
+        $report = self::calculer(CadenceDeLaTva::Mensuelle, '2026-04', ['periode' => '2026-04', 'credit' => 125000], ['2026-04' => self::tva(-3000)]);
+        $this->assertSame('Déclaration d\'avril 2026 : 1 250,00 € de crédit à reporter déclaré.', TextesDuCreditDeTva::calculDeLaPeriode(CadenceDeLaTva::Mensuelle, '2026-04', self::periode($report, '2026-04')->reelle, StatutDuReport::Declaree));
+        $this->assertSame('-1 250,00 € (déclaration d\'octobre 2025)', TextesDuCreditDeTva::soldeDeclare((new CreditDeTva)->forceFill(['cadence' => CadenceDeLaTva::Mensuelle, 'periode' => '2025-10', 'solde' => -125000])));
+        $this->assertSame('aucun crédit (déclaration du 4e trimestre 2026)', TextesDuCreditDeTva::soldeDeclare((new CreditDeTva)->forceFill(['cadence' => CadenceDeLaTva::Trimestrielle, 'periode' => '2026-10', 'solde' => 0])));
     }
 
     /**

@@ -543,21 +543,10 @@ final class DocumentsDeLaPeriode
                 $charge->fournisseur,
                 $charge->total_ttc,
                 pieceManquante: ValeursLues::texteOuNul($charge->getAttributes()['piece_nom'] ?? null) === null,
-                libelle: 'Charge : '.$charge->libelleDuType().', TVA '.self::duMois($charge->mois_tva).', '.TextesDesCharges::enMinuscule($charge->etat->getLabel()),
+                libelle: 'Charge : '.$charge->libelleDuType().', TVA '.TextesDesCharges::apresDe(TextesDesCharges::nomDuMois($charge->mois_tva)).', '.TextesDesCharges::enMinuscule($charge->etat->getLabel()),
                 societeId: CleDuModele::de($societe),
             ))
             ->all());
-    }
-
-    /**
-     * « de mars 2026 », « d'avril 2026 » : ce mois (AAAA-MM) après « de »,
-     * élidé devant une voyelle.
-     */
-    private static function duMois(string $mois): string
-    {
-        $nom = TextesDesCharges::nomDuMois($mois);
-
-        return (preg_match('/^[aeiou]/u', $nom) === 1 ? 'd\'' : 'de ').$nom;
     }
 
     /**

@@ -56,6 +56,27 @@
     margin-block: 0.25rem;
 }
 
+/*
+ * Les pastilles de la carte de la TVA (lot TVA27) passent à la ligne : la
+ * pastille de Filament coupe son texte par des points de suspension
+ * (classe truncate), qui cachaient, sur un écran d'ordinateur de 1 024 à
+ * 1 920 px, l'état du crédit de départ et le montant du crédit à reporter
+ * (relecture de la fusion du lot TVA27). Le montant reste d'un seul tenant.
+ */
+.piliqi-graphiques__pastilles .fi-badge {
+    max-width: 100%;
+}
+
+.piliqi-graphiques__pastilles .fi-badge .truncate {
+    overflow: visible;
+    text-overflow: clip;
+    white-space: normal;
+}
+
+.piliqi-graphiques__montant {
+    white-space: nowrap;
+}
+
 .piliqi-graphiques__precision,
 .piliqi-graphiques__gris {
     color: rgb(var(--gray-600));

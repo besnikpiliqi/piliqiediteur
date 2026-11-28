@@ -1,6 +1,6 @@
 # État du projet (généré automatiquement)
 
-Mis à jour le 28/11/2026 à 16:08 UTC par pilotage-sync.sh : « CI 67bebc1c : audit des dépendances rouge, réparation lancée [skip ci] ».
+Mis à jour le 28/11/2026 à 16:21 UTC par pilotage-sync.sh : « Maquette 05 publiée [skip ci] ».
 
 ## Branche de travail (claude/saas-invoice-editor-architecture-q6eizh)
 
@@ -41,11 +41,13 @@ db5ae583 Arrondi du prix de vente : trois formules
 
 ## Dernière course de la chaîne
 
-Course `wf_c5fc4ef0-cba`, étapes commencées (de la plus ancienne à la plus récente) :
+Course `wf_401140ea-ff3`, étapes commencées (de la plus ancienne à la plus récente) :
 
 ```
-fusion-tva27:fusion
-fusion-tva27:relecture
-fusion-tva27:correction
-fusion-tva27:verification
+droit:mentions-et-conditions
+droit:facture-electronique-et-cibs
+maquette:05-marge
+relecture:regles-et-calculs
+relecture:rendu-contraste-gestes
+maquette:correction
 ```

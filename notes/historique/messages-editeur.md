@@ -11042,3 +11042,11 @@ La sécurité, l'isolation des sociétés, l'intégrité des factures, de la cai
 
 Bon tu finis ce que t’as commencé les maquettes mais tu fais plus de maquettes. Donc tu commences tout de suite le code sans maquettes.
 
+## 637. 2026-11-28 18:26 UTC
+
+Et pourquoi tu passes par à Filament 4 v
+
+## 638. 2026-11-28 18:29 UTC
+
+Non tu passe toujours au dernier version sans me demander mais avant passer tu analyse ces comportements. Donc tu mets toujours les derniers version sans me demander mais tu me mets au courant et tu fais les textes avant tout pour voir si tout va bien
+

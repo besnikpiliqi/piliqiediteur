@@ -5045,7 +5045,7 @@ return [
             ],
             'D53' => [
                 'decision' => 'Mise à jour des paquets : faille connue mise à jour aussitôt ; mises à jour mineures dans un lot dédié à chaque relance de la campagne ; version majeure sur décision de l\'éditeur.',
-                'hors_logiciel' => 'Entretien des dépendances, contrôlé par l\'audit des dépendances de la CI.',
+                'remplacee' => 'Remplacée en partie le 28/11/2026 (VERSIONS-28-11) : chaque paquet passe à sa dernière version, version majeure comprise, sans attendre l\'accord de l\'éditeur ; la faille connue se met toujours à jour aussitôt, contrôlée par l\'audit des dépendances de la CI.',
             ],
             'D54' => [
                 'decision' => 'Les paquets utiles s\'installent sans demander (sécurité, fiabilité, qualité, performances), s\'ils sont maintenus, compatibles, sans faille connue et sous licence compatible.',
@@ -7229,6 +7229,16 @@ return [
                 'decision' => 'Point ouvert du 18/11/2026 : la période de l\'arrivée, commencée avant PILIQI (la TVA de ses jours d\'avant l\'arrivée a été comptée ailleurs).',
                 'a_trancher' => 'Question à l\'éditeur : PILIQI compte-t-il la période de l\'arrivée (la déclaration de cette période, ou d\'une suivante, la remplaçant), ou seulement la première période complète qui suit ? En attendant, PILIQI la compte dès le jour de l\'arrivée, en estimation, et l\'accepte comme période déclarée (CreditsDeTva::premierePeriode(), seul point d\'entrée de la réponse).',
                 'regles' => ['charges.report-du-credit-de-tva', 'charges.credit-de-tva-de-depart'],
+            ],
+        ],
+        'Décisions de l\'éditeur du 28/11/2026 (nouvelle-session/historique/DIRECTIVES.md)' => [
+            'VERSIONS-28-11' => [
+                'decision' => 'Le 28/11/2026 : « tu passe toujours au dernier version sans me demander mais avant passer tu analyse ces comportements » ; chaque paquet passe à sa dernière version, version majeure comprise, sans attendre l\'accord de l\'éditeur, après l\'analyse de ce qui change et la suite complète des tests, et l\'éditeur en est informé dans le compte rendu (CLAUDE.md, « Outillage »).',
+                'hors_logiciel' => 'Entretien des dépendances, contrôlé par l\'audit des dépendances de la CI et par la suite complète des tests de chaque lot de mise à jour.',
+            ],
+            'MODELES-28-11' => [
+                'decision' => 'Le 28/11/2026 : « tu utilises le modèle le plus adapté pour chaque tâche ou lot » ; Haiku pour les gestes mécaniques et les maquettes rapides, Sonnet pour le travail courant et les mises à jour de versions, Opus pour les plans, la TVA, l\'argent, la caisse sécurisée, l\'isolation et les points de droit (CLAUDE.md, protocole de rigueur, point 9).',
+                'hors_logiciel' => 'Façon de travailler : choix du modèle et de l\'effort des agents.',
             ],
         ],
     ],

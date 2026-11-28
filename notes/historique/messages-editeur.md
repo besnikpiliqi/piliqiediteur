@@ -11038,3 +11038,7 @@ La sécurité, l'isolation des sociétés, l'intégrité des factures, de la cai
 
 « 1 oui, 2 conseil, 3 conseil, 4 conseil »
 
+## 636. 2026-11-28 18:12 UTC
+
+Bon tu finis ce que t’as commencé les maquettes mais tu fais plus de maquettes. Donc tu commences tout de suite le code sans maquettes.
+

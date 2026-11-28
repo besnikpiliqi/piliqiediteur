@@ -1,6 +1,6 @@
 # État du projet (généré automatiquement)
 
-Mis à jour le 28/11/2026 à 16:07 UTC par pilotage-sync.sh : « Fusion TVA27 poussée [skip ci] ».
+Mis à jour le 28/11/2026 à 16:08 UTC par pilotage-sync.sh : « CI 67bebc1c : audit des dépendances rouge, réparation lancée [skip ci] ».
 
 ## Branche de travail (claude/saas-invoice-editor-architecture-q6eizh)
 

@@ -1,6 +1,6 @@
 # État du projet (généré automatiquement)
 
-Mis à jour le 28/11/2026 à 16:21 UTC par pilotage-sync.sh : « Maquette 05 publiée [skip ci] ».
+Mis à jour le 28/11/2026 à 17:19 UTC par pilotage-sync.sh : « CI 67bebc1c lue [skip ci] ».
 
 ## Branche de travail (claude/saas-invoice-editor-architecture-q6eizh)
 

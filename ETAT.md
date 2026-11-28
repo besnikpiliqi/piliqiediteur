@@ -1,10 +1,10 @@
 # État du projet (généré automatiquement)
 
-Mis à jour le 28/11/2026 à 19:47 UTC par pilotage-sync.sh : « Maquettes financières série 1 publiées [skip ci] ».
+Mis à jour le 28/11/2026 à 21:09 UTC par pilotage-sync.sh : « Mise à jour des notes de reprise ».
 
 ## Branche de travail (claude/saas-invoice-editor-architecture-q6eizh)
 
-Tête poussée : `67bebc1c`. Commits locaux pas encore poussés :
+Tête poussée : `ded1e206`. Commits locaux pas encore poussés :
 
 ```
 ```
@@ -12,6 +12,8 @@ Tête poussée : `67bebc1c`. Commits locaux pas encore poussés :
 Derniers commits poussés :
 
 ```
+ded1e206 Règles de l'éditeur du 28/11/2026 : modèle des agents, dernières versions
+9562e511 Réparation de la CI rouge de 67bebc1c : failles connues des dépendances
 67bebc1c Correction de la fusion du lot TVA27 après relecture
 a61007e5 Fusion du lot TVA27 (crédit de TVA reporté, régime obligatoire)
 b290c8d9 Fusion du lot « gestes des cartes sans attente » (lot/clic-mois)
@@ -30,8 +32,6 @@ e6f7ba7e Correction de la relecture de DEVIS-RET (tour 1)
 86bcc52f Correction des 14 défauts de la relecture de DEVIS-RET
 79d9d7de Devis : dépannage à domicile, rétractation et acceptation signée
 f4111ef3 Correction de la relecture de l'arrondi du prix de vente (tour 1)
-db5ae583 Arrondi du prix de vente : trois formules
-55ddf931 Correction de la relecture du passage à PHP 8.5 et PostgreSQL 18
 ```
 
 ## Travail non commité dans l'arbre (agent en cours, ne jamais le committer à sa place)

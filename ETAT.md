@@ -1,6 +1,6 @@
 # État du projet (généré automatiquement)
 
-Mis à jour le 28/11/2026 à 18:31 UTC par pilotage-sync.sh : « Analyse des versions lancée [skip ci] ».
+Mis à jour le 28/11/2026 à 19:01 UTC par pilotage-sync.sh : « Directive : Sonnet pour les travaux simples [skip ci] ».
 
 ## Branche de travail (claude/saas-invoice-editor-architecture-q6eizh)
 

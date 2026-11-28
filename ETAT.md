@@ -1,6 +1,6 @@
 # État du projet (généré automatiquement)
 
-Mis à jour le 28/11/2026 à 19:12 UTC par pilotage-sync.sh : « Règle permanente des modèles, maquettes rapides [skip ci] ».
+Mis à jour le 28/11/2026 à 19:17 UTC par pilotage-sync.sh : « Maquettes rapides publiées [skip ci] ».
 
 ## Branche de travail (claude/saas-invoice-editor-architecture-q6eizh)
 

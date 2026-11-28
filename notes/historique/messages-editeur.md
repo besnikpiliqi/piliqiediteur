@@ -11066,3 +11066,7 @@ Et si tu fais avec sonnet 5.5 effort eleve?
 
 oui
 
+## 643. 2026-11-28 19:03 UTC
+
+Et pour mettre à jour les nouvelles versions alors je veux que ru fasse avec un model plus basique mais qui fait la mis à jour correctement donc tu utilises pas un model qui consomme pour rien alors que qu’un autre mode plus basique pourrait faire les meme choses
+

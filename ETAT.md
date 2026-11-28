@@ -1,6 +1,6 @@
 # État du projet (généré automatiquement)
 
-Mis à jour le 28/11/2026 à 18:30 UTC par pilotage-sync.sh : « Directive : toujours la dernière version [skip ci] ».
+Mis à jour le 28/11/2026 à 18:31 UTC par pilotage-sync.sh : « Analyse des versions lancée [skip ci] ».
 
 ## Branche de travail (claude/saas-invoice-editor-architecture-q6eizh)
 

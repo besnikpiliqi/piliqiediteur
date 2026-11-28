@@ -309,3 +309,4 @@ marge/cahier.md
 marge/texte-de-l-editeur.md
 maquettes-sauvegarde/05-marge.html
 maquettes-sauvegarde/05-marge.changements.md
+versions/

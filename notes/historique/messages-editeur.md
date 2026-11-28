@@ -11070,3 +11070,7 @@ oui
 
 Et pour mettre à jour les nouvelles versions alors je veux que ru fasse avec un model plus basique mais qui fait la mis à jour correctement donc tu utilises pas un model qui consomme pour rien alors que qu’un autre mode plus basique pourrait faire les meme choses
 
+## 644. 2026-11-28 19:11 UTC
+
+Mais ca tu mets dans les règles pour toujours. Donc pas besoin de te redire à chaque fois. Donc tu utilises le modèle le plus adapté pour chaque tache ou lot, donc si c’est pas nécessaire le model sonnet alors tu utilises celui qui plus bas et adapté pour le travail. Et opus tu utilises juste quand c’est besoin pour ne pas faire des erreurs. Et par exemple si tu peux faire les maquettes avec un modeles basiques pour au moins voir le modele comment ressemble mais qui prend pas de temps et consomme vraiment peu
+

@@ -1,6 +1,6 @@
 # État du projet (généré automatiquement)
 
-Mis à jour le 28/11/2026 à 19:04 UTC par pilotage-sync.sh : « Directive : versions avec un modèle plus simple [skip ci] ».
+Mis à jour le 28/11/2026 à 19:12 UTC par pilotage-sync.sh : « Règle permanente des modèles, maquettes rapides [skip ci] ».
 
 ## Branche de travail (claude/saas-invoice-editor-architecture-q6eizh)
 

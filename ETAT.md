@@ -1,6 +1,6 @@
 # État du projet (généré automatiquement)
 
-Mis à jour le 28/11/2026 à 18:15 UTC par pilotage-sync.sh : « Directive : plus de maquettes, code financier [skip ci] ».
+Mis à jour le 28/11/2026 à 18:17 UTC par pilotage-sync.sh : « Chaîne financière course 1 lancée [skip ci] ».
 
 ## Branche de travail (claude/saas-invoice-editor-architecture-q6eizh)
 

@@ -11074,3 +11074,11 @@ Et pour mettre à jour les nouvelles versions alors je veux que ru fasse avec un
 
 Mais ca tu mets dans les règles pour toujours. Donc pas besoin de te redire à chaque fois. Donc tu utilises le modèle le plus adapté pour chaque tache ou lot, donc si c’est pas nécessaire le model sonnet alors tu utilises celui qui plus bas et adapté pour le travail. Et opus tu utilises juste quand c’est besoin pour ne pas faire des erreurs. Et par exemple si tu peux faire les maquettes avec un modeles basiques pour au moins voir le modele comment ressemble mais qui prend pas de temps et consomme vraiment peu
 
+## 645. 2026-11-28 21:43 UTC
+
+* Filament le refuse jusqu'à sa version 6.
+
+
+
+Et alors qu’est-ce qu’on fait alors pour exel, comment télécharger et comment savoir quand sort le version 6
+

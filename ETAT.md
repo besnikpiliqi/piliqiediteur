@@ -1,6 +1,6 @@
 # État du projet (généré automatiquement)
 
-Mis à jour le 28/11/2026 à 22:13 UTC par pilotage-sync.sh : « Mise à jour des notes de reprise ».
+Mis à jour le 29/11/2026 à 01:53 UTC par pilotage-sync.sh : « Mise à jour des notes de reprise ».
 
 ## Branche de travail (claude/saas-invoice-editor-architecture-q6eizh)
 
@@ -41,13 +41,13 @@ f4111ef3 Correction de la relecture de l'arrondi du prix de vente (tour 1)
 
 ## Dernière course de la chaîne
 
-Course `wf_401140ea-ff3`, étapes commencées (de la plus ancienne à la plus récente) :
+Course `wf_ddf3be74-cd2`, étapes commencées (de la plus ancienne à la plus récente) :
 
 ```
-droit:mentions-et-conditions
-droit:facture-electronique-et-cibs
-maquette:05-marge
-relecture:regles-et-calculs
-relecture:rendu-contraste-gestes
-maquette:correction
+V1:execution
+V1:reprise
+V1:relecture
+V1:correction
+V1:lourd-1
+V1:reparation-1
 ```

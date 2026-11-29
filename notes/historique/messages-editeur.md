@@ -11082,3 +11082,7 @@ Mais ca tu mets dans les règles pour toujours. Donc pas besoin de te redire à 
 
 Et alors qu’est-ce qu’on fait alors pour exel, comment télécharger et comment savoir quand sort le version 6
 
+## 646. 2026-11-28 23:55 UTC
+
+De quoi il s agit CESSION, il fait quoi ca ?
+

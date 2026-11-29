@@ -1,6 +1,6 @@
 # État du projet (généré automatiquement)
 
-Mis à jour le 29/11/2026 à 01:53 UTC par pilotage-sync.sh : « Mise à jour des notes de reprise ».
+Mis à jour le 29/11/2026 à 02:37 UTC par pilotage-sync.sh : « Mise à jour des notes de reprise ».
 
 ## Branche de travail (claude/saas-invoice-editor-architecture-q6eizh)
 

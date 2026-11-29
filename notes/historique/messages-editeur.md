@@ -11086,3 +11086,19 @@ Et alors qu’est-ce qu’on fait alors pour exel, comment télécharger et comm
 
 De quoi il s agit CESSION, il fait quoi ca ?
 
+## 647. 2026-11-29 02:32 UTC
+
+<!-- attach -->
+
+> Deux questions restent ouvertes :
+
+> 
+
+> 1. Faut-il suivre aussi PHP 8.6 et PostgreSQL 19, ou garder PHP 8.5 et PostgreSQL 18 ?
+
+> 2. Avec Filament 4 et 5, la cloche des notifications appellerait le serveur à son ouverture. Je propose de garder une cloche sans cet appel si c'est faisable proprement, sinon d'accepter ce seul appel.
+
+
+
+fait ce qui est mieux, donc tu mets à jours toujours. pour la cloche, si quand la page se charge est ce que deja les notif se rempli ou se rempli juste quand on clique sur la cloche et pas quand la page se charge. alors si c est comme ca alors oui tu applique
+

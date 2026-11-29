@@ -4,6 +4,8 @@ Décision de Claude D76 du 22/11/2026. Elle remplace T40.1 et T40.2. T40.3 et P4
 
 Arbre lu : `wt-devisret`, branche `lot/cibs`, commit 1e7e0f12. Aucun fichier du dépôt n'a été modifié.
 
+Corrigée le 29/11/2026 après la relecture du lot CIBS : § 0, point 6, et § 7, règle 1 (une notification d'un magasin suit le calendrier du magasin) ; § 3.4 et § 8, n° 10 (259 B devient L. 211-98 seul pour PILIQI : L. 211-97 ne vise que l'établissement situé en territoire tiers).
+
 Sources : les trois recherches du 22/11/2026, que j'ai départagées sur les textes eux-mêmes. Les liens de concordance viennent de la base officielle LEGI de la DILA (instantané du 08/11/2026, incréments jusqu'au 22/11/2026), qui alimente Légifrance. Légifrance refuse la lecture automatique (HTTP 403). Un « R » dans la dernière colonne d'un tableau veut dire : revérifié par moi le 22/11/2026 dans les copies locales des textes officiels (chemins au § 11).
 
 ## 0. La décision en bref
@@ -16,7 +18,7 @@ Sources : les trois recherches du 22/11/2026, que j'ai départagées sur les tex
 3. **Documents déjà émis : jamais modifiés.** Ils gardent pour toujours les articles du CGI qu'ils ont signés, qui restent valables (art. 46, I, 1°). Cela vaut pour le PDF, le duplicata, la fiche, la pièce jointe d'un e-mail, la page du lien d'un devis et, à l'étape 2, la facture électronique et son redépôt.
 4. **Le délai du 30/06/2028 sert de filet.** Un article du CIBS dont le numéro serait mis en doute garde sa référence au CGI, au plus tard pour les documents émis le 30/06/2028. Au 01/07/2028, aucune référence à un article abrogé du CGI ne reste.
 5. **Un article du CGI encore en vigueur garde sa référence.** C'est le cas de l'art. 286, I, 3° bis (caisse sécurisée), maintenu en vigueur au-delà du 01/01/2027.
-6. **Écrans, aides, refus, notifications et e-mails :** l'article en vigueur le jour de l'affichage ou de l'envoi. Ce jour se lit au calendrier du magasin dans le panneau d'un magasin, et à celui de Paris partout ailleurs. L'aperçu de l'e-reporting suit le jour de sa clôture.
+6. **Écrans, aides, refus, notifications et e-mails :** l'article en vigueur le jour de l'affichage ou de l'envoi. Ce jour se lit au calendrier du magasin dans le panneau d'un magasin et pour une notification d'un magasin (montrée dans la cloche de son panneau, comme l'avis de la cession), et à celui de Paris partout ailleurs. L'aperçu de l'e-reporting suit le jour de sa clôture.
 
 ## 1. Dates retenues
 
@@ -102,7 +104,7 @@ Aucun n'est imprimé. Le lot met à jour ceux des fichiers qu'il touche ; les au
 | CGI | CIBS | Usage | Statut |
 | --- | --- | --- | --- |
 | 297 A (régime de la marge, étape 14) | L. 252-12 (297 A, I, 1°, al. 1 et 2°), L. 252-13, L. 252-14 | Mention que prévoit la matrice (ligne 5873) | Concordance CONFIRMÉE ; l'article à citer reste à choisir quand l'étape 14 écrira la mention, directement au CIBS |
-| 259 B (services immatériels à un particulier hors UE) | L. 211-97, L. 211-98 | Décision de la matrice (ligne 6879), pas encore codée | Concordance CONFIRMÉE ; à citer au CIBS quand elle sera codée |
+| 259 B (services immatériels à un particulier hors UE) | **L. 211-98** (LEGIARTI000054526684, concordance « 259 B, sauf 10° à 12° »), dans le champ de L. 211-96 ; L. 211-97 (concordance « 259 B, 2° ») ne vise que l'établissement fournisseur « situé en territoire tiers », ce que n'est jamais un magasin, établi sur un territoire de taxation (L. 211-7, L. 112-5) | Décision de la matrice (T18.1), pas encore codée | Concordance CONFIRMÉE, texte de L. 211-96 à L. 211-98 lu (JORF du 28/07/2026) ; mention à écrire au CIBS quand elle sera codée : « TVA non applicable – article L. 211-98 du CIBS » |
 | 294, 1 (Guyane et Mayotte, sans TVA) | L. 211-7, al. 3 | Magasins refusés aujourd'hui (matrice, ligne 6590) | CONFIRMÉ |
 | 293 A ; 298 sexdecies F | 293 A → L. 212-2, L. 212-3, L. 215-14 et suivants ; 298 sexdecies F → L. 216-22, L. 216-24, L. 216-44, L. 217-3 | Absents du code. 298 sexdecies F n'est pas la détaxe, qui est 262 I 2° → L. 213-15 | Concordance CONFIRMÉE, sans usage |
 
@@ -198,7 +200,8 @@ Les documents émis jusqu'au 31/12/2026 gardent pour toujours leurs articles du 
    - pour un brouillon : aujourd'hui, au calendrier de son magasin ;
    - pour un devis envoyé : le jour de son dernier envoi ;
    - pour l'aperçu de l'e-reporting : le jour de la clôture ;
-   - pour un écran : aujourd'hui, au calendrier du magasin dans son panneau, de Paris dans l'espace de la société ou d'un cabinet, à l'inscription, dans les e-mails et les notifications.
+   - pour un écran : aujourd'hui, au calendrier du magasin dans son panneau, de Paris dans l'espace de la société ou d'un cabinet et à l'inscription ;
+   - pour une notification d'un magasin (montrée dans la cloche de son panneau, comme l'avis de la cession) : le jour de son envoi, au calendrier du magasin, et elle se fige à son envoi ; pour les e-mails et les notifications de la société : le jour de leur envoi, à Paris.
 2. Une table datée, dans le domaine : chaque version a sa date de début, « AAAA-MM-JJ ». On n'y fait qu'ajouter, et le texte d'une version ne se corrige plus une fois sa date atteinte. Une correction devient une nouvelle version, datée du jour où elle prend effet.
 3. Un document émis imprime toujours les mentions qu'il a signées, et sa fiche les affiche.
 4. Aucun avoir, aucune facture rectificative ni aucun nouvel envoi n'est fait à cause de la recodification.
@@ -246,7 +249,7 @@ Les documents émis jusqu'au 31/12/2026 gardent pour toujours leurs articles du 
 | 7 | Anomalie de LEGI sur 256 C : une version « VIGUEUR_DIFF » du 01/01/2027 au 2999-01-01 (LEGIARTI000051190942, LFI 2025, art. 38), alors que l'ordonnance l'abroge sauf ses parties maintenues | Relecture sur Légifrance au 01/01/2027 | Sans effet sur L. 234-2 (concordance « 256 C, I ») ; à noter dans la relecture n° 1 |
 | 8 | Liste VATEX et normes AFNOR XP Z12-012, 013 et 014 (non lues) : aucun code ni libellé du CIBS à ce jour | Étape 2 (SUPER PDP) | BT-120 garde la mention signée |
 | 9 | Ratification (VIII de l'art. 19 du PLF 2027 ; projets n° 449 et n° 71) | À la promulgation | Relecture des art. 46 et 49 |
-| 10 | Articles des étapes à venir : 297 A → L. 252-12 à L. 252-14 ; 259 B → L. 211-97 et L. 211-98 | Quand l'étape les codera | Mention écrite directement au CIBS |
+| 10 | Articles des étapes à venir : 297 A → L. 252-12 à L. 252-14 ; 259 B → L. 211-98 (L. 211-97 ne vise que l'établissement situé en territoire tiers) | Quand l'étape les codera | Mention écrite directement au CIBS |
 
 Aucun article que PILIQI imprime ou affiche n'est NON CONFIRMÉ. Restent non confirmés, et sans effet sur les documents :
 - la formule officielle de la franchise au CIBS (aucun texte, n° 2) ;

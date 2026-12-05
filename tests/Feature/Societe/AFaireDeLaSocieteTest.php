@@ -122,22 +122,24 @@ class AFaireDeLaSocieteTest extends TestCase
      * visa de son bordereau et un autre l'a, un devis accepté est déjà
      * transformé, en une facture qui reste en brouillon ; à Villeurbanne, le bordereau visé d'un ticket a été
      * remplacé par un autre, qui attend son visa, et un devis accepté
-     * attend d'être transformé.
+     * attend d'être transformé. Tout se passe le 20 octobre 2026 à 10 h,
+     * heure de Paris, jour des tickets comme des visas.
      */
     public function test_les_visas_et_les_devis_a_transformer_se_comptent_dans_le_magasin_de_chaque_document(): void
     {
+        $this->travelTo(self::aParis('2026-10-20 10:00:00'));
         $lyon = $this->completerIdentiteLegale($this->ouvrirUneSociete(['nom' => 'Lyon Centre']));
         $villeurbanne = $this->ouvrirUnAutreMagasin($lyon, ['nom' => 'Villeurbanne']);
         app(TenantContext::class)->runAs($lyon, function () use ($lyon): void {
             $auteur = self::responsableDeTest($lyon);
             $this->ticketDetaxe($auteur, '2026FR000000001');
-            app(NoterLeVisaDuBordereauAction::class)->handle($auteur, $this->ticketDetaxe($auteur, '2026FR000000002'), now()->format('Y-m-d'));
+            app(NoterLeVisaDuBordereauAction::class)->handle($auteur, $this->ticketDetaxe($auteur, '2026FR000000002'), '2026-10-20');
             app(CreerFactureDepuisDevisAction::class)->handle($auteur, $this->devisAccepte($auteur));
         });
         app(TenantContext::class)->runAs($villeurbanne, function () use ($villeurbanne): void {
             $auteur = self::responsableDeTest($villeurbanne);
             $ticket = $this->ticketDetaxe($auteur, '2026FR000000003');
-            app(NoterLeVisaDuBordereauAction::class)->handle($auteur, $ticket, now()->format('Y-m-d'));
+            app(NoterLeVisaDuBordereauAction::class)->handle($auteur, $ticket, '2026-10-20');
             app(NoterBordereauDetaxeAction::class)->handle($auteur, $ticket, '2026FR000000004');
             $this->devisAccepte($auteur);
         });

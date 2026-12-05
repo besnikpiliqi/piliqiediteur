@@ -353,7 +353,10 @@ class OutillageTest extends TestCase
      */
     public function test_les_consignes_des_agents_ne_renvoient_a_aucun_outil_absent(): void
     {
-        $consignes = File::get(base_path('CLAUDE.md'));
+        $consignes = implode("\n", array_map(
+            fn (string $fichier): string => (string) preg_replace('/\A---\n.*?\n---\n/s', '', File::get($fichier)),
+            self::fichiersDesConsignes(),
+        ));
 
         $renvoisVersUnOutilAbsent = array_values(array_filter(
             ['package.json', 'npm run', 'composer run dev'],
@@ -595,7 +598,7 @@ class OutillageTest extends TestCase
     public function test_aucun_texte_n_attend_l_avis_d_un_professionnel(): void
     {
         $motif = '/confirmation de l\'expert-comptable|confirm(é|ée|er) par l\'expert-comptable|faire confirmer|validée par l\'expert-comptable|en attente de (la confirmation|l\'avis) d(e l\'|u |\'un )(expert|professionnel)|Point soumis à l\'éditeur|\(à confirmer\)|attend la règle/u';
-        $fichiers = [base_path('CLAUDE.md')];
+        $fichiers = self::fichiersDesConsignes();
 
         foreach (['app', 'database', 'resources'] as $dossier) {
             foreach (new \RecursiveIteratorIterator(new \RecursiveDirectoryIterator(base_path($dossier), \FilesystemIterator::SKIP_DOTS)) as $fichier) {
@@ -611,5 +614,19 @@ class OutillageTest extends TestCase
         foreach (['en attente de la confirmation de l\'expert-comptable', 'à faire confirmer par l\'expert-comptable', 'une durée validée par l\'expert-comptable', 'Point soumis à l\'éditeur : x', 'Encaissement le 05/10 (à confirmer)', 'la répartition attend la règle'] as $temoin) {
             $this->assertMatchesRegularExpression($motif, $temoin);
         }
+    }
+
+    /**
+     * Les fichiers des consignes des agents : CLAUDE.md, chaque fichier de
+     * thème de .claude/rules et .claude/feuille-de-route.md.
+     *
+     * @return list<string>
+     */
+    private static function fichiersDesConsignes(): array
+    {
+        $themes = File::glob(base_path('.claude/rules/*.md'));
+        sort($themes);
+
+        return [base_path('CLAUDE.md'), ...$themes, base_path('.claude/feuille-de-route.md')];
     }
 }

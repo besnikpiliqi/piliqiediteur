@@ -6,8 +6,9 @@ use PHPUnit\Framework\TestCase;
 
 /**
  * La matrice décision → test (tests/Unit/matrice-des-decisions.php, lot de
- * décisions 21 étendu) suit CLAUDE.md et les tests :
- * - chaque puce des décisions de l'éditeur de CLAUDE.md, et chacune de ses
+ * décisions 21 étendu) suit les consignes (CLAUDE.md, les fichiers de
+ * thème de .claude/rules et .claude/feuille-de-route.md) et les tests :
+ * - chaque puce des décisions de l'éditeur des consignes, et chacune de ses
  *   autres parties qui portent des règles (protocole de rigueur, produit,
  *   développement), a au moins une règle dans la matrice, et chaque règle
  *   nomme une partie qui existe ;
@@ -74,7 +75,7 @@ class MatriceDesDecisionsTest extends TestCase
 
     public function test_chaque_partie_de_claude_md_a_ses_regles_et_chaque_regle_nomme_une_partie_qui_existe(): void
     {
-        $parties = [...self::pucesDesDecisions(self::lire('CLAUDE.md')), ...self::AUTRES_PARTIES];
+        $parties = [...self::pucesDesConsignes(), ...self::AUTRES_PARTIES];
         $regles = self::matrice()['regles'];
         $nommees = array_unique(array_column($regles, 'puce'));
 
@@ -197,12 +198,14 @@ class MatriceDesDecisionsTest extends TestCase
             '',
             '- Comptes et équipe : un compte appartient à une société.',
             '- Facture électronique (SUPER PDP) : chaque société a une connexion.',
+            '### Rappels qui valent partout',
+            '- Un rappel : pas une décision.',
             '## Feuille de route',
             '- Fait : rien.',
         ]);
 
         $this->assertSame(['Comptes et équipe', 'Facture électronique (SUPER PDP)'], self::pucesDesDecisions($texte));
-        $this->assertContains('Comptes et équipe', self::pucesDesDecisions(self::lire('CLAUDE.md')));
+        $this->assertContains('Comptes et équipe', self::pucesDesConsignes());
     }
 
     /**
@@ -218,7 +221,7 @@ class MatriceDesDecisionsTest extends TestCase
         $this->assertSame(1, preg_match($magasinReel, "dans aucun magasin\n réel :"));
         $this->assertSame(0, preg_match($magasinReel, 'le magasin réellement ouvert'));
 
-        $fautes = preg_match($magasinReel, self::lire('CLAUDE.md')) === 1 ? ['CLAUDE.md'] : [];
+        $fautes = array_keys(array_filter(self::consignes(), fn (string $texte): bool => preg_match($magasinReel, $texte) === 1));
 
         foreach (self::matrice()['regles'] as $cle => $regle) {
             if (preg_match($magasinReel, $regle['regle']) === 1) {
@@ -298,7 +301,7 @@ class MatriceDesDecisionsTest extends TestCase
      */
     private static function pucesDesDecisions(string $claude): array
     {
-        if (preg_match('/^## Décisions de l\'éditeur$(.*?)(?=^## |\z)/msu', $claude, $partie) !== 1) {
+        if (preg_match('/^## Décisions de l\'éditeur$(.*?)(?=^#{2,} |\z)/msu', $claude, $partie) !== 1) {
             return [];
         }
 
@@ -340,6 +343,39 @@ class MatriceDesDecisionsTest extends TestCase
         preg_match_all("/\\btest\\(\\s*'((?:[^'\\\\]|\\\\.)*)'/", self::lire($chemin), $tests);
 
         return array_map(fn (string $nom): string => stripcslashes($nom), $tests[1]);
+    }
+
+    /**
+     * Le titre de chaque puce des décisions de l'éditeur de toutes les
+     * consignes, fichier après fichier.
+     *
+     * @return list<string>
+     */
+    private static function pucesDesConsignes(): array
+    {
+        return array_merge(...array_values(array_map(self::pucesDesDecisions(...), self::consignes())));
+    }
+
+    /**
+     * Les consignes des agents, par chemin : CLAUDE.md, chaque fichier de
+     * thème de .claude/rules, sans son en-tête YAML (les chemins qui le
+     * chargent), et .claude/feuille-de-route.md.
+     *
+     * @return array<string, string>
+     */
+    private static function consignes(): array
+    {
+        $racine = dirname(__DIR__, 2);
+        $themes = glob($racine.'/.claude/rules/*.md') ?: [];
+        sort($themes);
+        $chemins = ['CLAUDE.md', ...array_map(fn (string $fichier): string => substr($fichier, strlen($racine) + 1), $themes), '.claude/feuille-de-route.md'];
+        $consignes = [];
+
+        foreach ($chemins as $chemin) {
+            $consignes[$chemin] = (string) preg_replace('/\\A---\n.*?\n---\n/s', '', self::lire($chemin));
+        }
+
+        return $consignes;
     }
 
     /**

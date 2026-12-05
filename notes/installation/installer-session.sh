@@ -2,17 +2,32 @@
 # installer-session.sh : installe, ou vérifie sans rien modifier, l'environnement
 # de travail de PILIQI dans un conteneur Claude Code (Ubuntu 24.04, root).
 #
+# Chaque session qui reprend le travail sur PILIQI (après un /clear, sur une nouvelle
+# machine ou sur un autre compte) lance d'abord « bash installer-session.sh --verifier »,
+# puis, s'il manque quelque chose (code 1), « bash installer-session.sh » et de nouveau
+# --verifier, qui doit finir par « Tout est en place » (code 0) avant tout travail.
+#
 # Ce qu'il met en place, dans l'ordre :
-#   1. les paquets système qui manquent (PostgreSQL 18, faketime, tzdata, PHP 8.5
-#      et ses extensions, Composer, git, unzip, curl) ;
-#   2. le cluster PostgreSQL « main » en UTF8 et C.UTF-8, démarré, port 5432 ;
+#   1. les paquets système qui manquent (PostgreSQL 18, faketime, tzdata, qpdf, PHP 8.5
+#      et ses extensions, Composer, git, unzip, curl), avec les dépôts apt qui les
+#      fournissent quand l'image ne les a pas (ondrej/php pour PHP 8.5, apt.postgresql.org
+#      pour PostgreSQL 18) ;
+#   2. le cluster PostgreSQL 18 « main » en UTF8 et C.UTF-8, démarré, port 5432 (un
+#      cluster vide d'une autre version qui tient le port est supprimé ; jamais un cluster
+#      qui contient des données) ;
 #   3. le mot de passe de la base de test locale dans ~/.profile
 #      (export PILIQI_PG_MOT_DE_PASSE=…, tiré au hasard s'il n'existe pas, jamais affiché) ;
 #   4. le rôle piliqi (LOGIN CREATEDB, pas superutilisateur) et la base piliqi_test
 #      (propriétaire piliqi, UTF8, C.UTF-8), comme le README du dépôt et la CI ;
 #   5. l'exclusion locale des tests jetables (tests/Feature/Scratch*) dans .git/info/exclude ;
-#   6. les dépendances Composer (composer install, jamais composer update) ;
+#   6. les dépendances Composer (composer install, jamais composer update) ; les paquets
+#      livrés seulement en archive (phpstan/phpstan), que GitHub refuse au proxy, sont mis
+#      dans le cache de Composer depuis leur clone git ;
 #   7. .env (copie de .env.example) et APP_KEY s'ils manquent ;
+#   8. Playwright à la version de package.json (npm ci) et son Chromium, pour les tests
+#      en navigateur ;
+#   9. une copie de travail de la branche des notes (claude/pilotage-reprise), où vivent
+#      la note de reprise et sauvegarder.sh, s'il n'y en a aucune ;
 #   puis il lance la vérification complète.
 #
 # Usage :
@@ -21,7 +36,8 @@
 #   bash installer-session.sh --verifier       contrôle seulement : ne modifie rien
 #   bash installer-session.sh --aide           affiche cette aide
 #
-# Variable facultative : PILIQI_DEPOT (par défaut /home/user/piliqiediteur).
+# Variable facultative : PILIQI_DEPOT (par défaut /home/user/piliqiediteur) ; la copie des
+# notes, s'il faut en créer une, va à côté du dépôt (piliqi-notes).
 # Codes de sortie : 0 tout est en place ; 1 il manque quelque chose ; 2 erreur
 # d'usage ou étape d'installation impossible.
 #
@@ -46,10 +62,17 @@ BASE_PG=piliqi_test
 PORT_PG=5432
 VARIABLE_MDP=PILIQI_PG_MOT_DE_PASSE
 BRANCHE_TRAVAIL=claude/saas-invoice-editor-architecture-q6eizh
+BRANCHE_NOTES=claude/pilotage-reprise
+COPIE_NOTES_PAR_DEFAUT="$(dirname "$DEPOT")/piliqi-notes"
+# Clé du dépôt ondrej/php (empreinte publiée sur Launchpad) et son dépôt pour Ubuntu.
+CLE_ONDREJ=14AA40EC0831756756D7F66C4F4EA0AAE5267A6C
+FICHIER_CLE_ONDREJ=/etc/apt/keyrings/ondrej-php.gpg
+LISTE_ONDREJ=/etc/apt/sources.list.d/ondrej-php.list
 LIGNES_EXCLUSION=('tests/Feature/Scratch*' 'tests/Feature/Scratch/')
 # PHP 8.5 et PostgreSQL 18 seulement (décision de l'éditeur du 12/11/2026) : PHP 8.5 vient du
-# dépôt ondrej/php (déjà dans l'image), PostgreSQL 18 du dépôt apt.postgresql.org (pgdg), ajouté
-# s'il manque ; l'opcache est intégré à PHP 8.5 (aucun paquet php8.5-opcache).
+# dépôt ondrej/php, PostgreSQL 18 du dépôt apt.postgresql.org (pgdg), chacun ajouté s'il manque
+# (l'image du 05/12/2026 n'avait plus ondrej/php) ; l'opcache est intégré à PHP 8.5 (aucun
+# paquet php8.5-opcache) ; sodium et sockets sont dans php8.5-common.
 PAQUETS_PHP=(php8.5-cli php8.5-common php8.5-curl php8.5-gd php8.5-intl php8.5-mbstring
              php8.5-pgsql php8.5-sqlite3 php8.5-xml php8.5-zip php8.5-readline php8.5-pcov
              php8.5-redis php8.5-igbinary php8.5-bcmath)
@@ -233,7 +256,8 @@ extensions_php() {
   php -r '
     $requises = ["openssl", "pdo_pgsql", "zip", "pdo", "pdo_sqlite", "sqlite3", "pcntl", "curl",
                  "intl", "mbstring", "dom", "xml", "libxml", "gd", "iconv", "fileinfo", "tokenizer",
-                 "ctype", "json", "simplexml", "xmlreader", "xmlwriter", "filter", "session", "phar"];
+                 "ctype", "json", "simplexml", "xmlreader", "xmlwriter", "filter", "session", "phar",
+                 "sodium", "sockets"];
     if (($argv[1] ?? "") !== "") {
         $lock = json_decode((string) file_get_contents($argv[1]), true) ?: [];
         foreach (array_merge($lock["packages"] ?? [], $lock["packages-dev"] ?? []) as $paquet) {
@@ -278,6 +302,81 @@ ecart_vendor_lock() {
     echo count($absents), "\n", count($differents), "\n",
          implode(", ", array_slice($absents, 0, 8)), "\n", implode(", ", array_slice($differents, 0, 8)), "\n";
   ' "$DEPOT/composer.lock" "$DEPOT/vendor/composer/installed.json" 2>/dev/null
+}
+
+# --- Playwright : version de package.json et ses navigateurs ------------------------
+
+version_playwright_attendue() {
+  [ -f "$DEPOT/package.json" ] || return 0
+  php -r '$p = json_decode((string) file_get_contents($argv[1]), true) ?: []; echo $p["devDependencies"]["playwright"] ?? "";' "$DEPOT/package.json" 2>/dev/null
+}
+
+version_playwright_installee() {
+  [ -f "$DEPOT/node_modules/playwright/package.json" ] || return 0
+  php -r '$p = json_decode((string) file_get_contents($argv[1]), true) ?: []; echo $p["version"] ?? "";' "$DEPOT/node_modules/playwright/package.json" 2>/dev/null
+}
+
+# Dossiers des navigateurs que demande le Playwright installé (chromium-<révision> et
+# chromium_headless_shell-<révision>), un par ligne.
+dossiers_chromium_attendus() {
+  [ -f "$DEPOT/node_modules/playwright-core/browsers.json" ] || return 0
+  php -r '
+    $b = json_decode((string) file_get_contents($argv[1]), true) ?: [];
+    foreach ($b["browsers"] ?? [] as $n) {
+        if (in_array($n["name"], ["chromium", "chromium-headless-shell"], true)) {
+            echo str_replace("-", "_", $n["name"]), "-", $n["revision"], "\n";
+        }
+    }
+  ' "$DEPOT/node_modules/playwright-core/browsers.json" 2>/dev/null
+}
+
+dossier_des_navigateurs() {
+  printf '%s\n' "${PLAYWRIGHT_BROWSERS_PATH:-$MAISON/.cache/ms-playwright}"
+}
+
+verifier_playwright() {
+  if ! command -v node >/dev/null 2>&1; then
+    manque "Node absent : les tests en navigateur demandent Node 22 ou 24 (comme la CI : 22) et Playwright"
+    return 0
+  fi
+  local majeure
+  majeure=$(node -p 'process.versions.node.split(".")[0]' 2>/dev/null)
+  case "$majeure" in
+    22|24) ok "Node $(node -v 2>/dev/null) (la CI : 22)" ;;
+    *) attention "Node $(node -v 2>/dev/null) : prendre 22 ou 24 (la CI : 22 ; avec 26, l'installation de Chromium se fige)" ;;
+  esac
+  local attendue installee
+  attendue=$(version_playwright_attendue)
+  if [ -z "$attendue" ]; then
+    [ -f "$DEPOT/composer.json" ] && manque "version de Playwright illisible dans $DEPOT/package.json"
+    return 0
+  fi
+  installee=$(version_playwright_installee)
+  if [ "$installee" = "$attendue" ]; then
+    ok "Playwright $installee dans node_modules (celle de package.json)"
+  else
+    manque "Playwright ${installee:-absent} dans node_modules au lieu de $attendue : npm ci dans $DEPOT"
+    return 0
+  fi
+  local dossier racine absents=""
+  racine=$(dossier_des_navigateurs)
+  for dossier in $(dossiers_chromium_attendus); do
+    [ -f "$racine/$dossier/INSTALLATION_COMPLETE" ] || absents="$absents $dossier"
+  done
+  if [ -z "$absents" ]; then
+    ok "Chromium de Playwright $installee installé dans $racine"
+  else
+    manque "navigateurs de Playwright $installee absents de $racine :$absents (npx playwright install chromium dans $DEPOT)"
+  fi
+}
+
+# --- Notes de pilotage ----------------------------------------------------------------
+
+# Chemin d'une copie de travail du dépôt sur la branche des notes (vide s'il n'y en a aucune).
+copie_des_notes() {
+  [ -d "$DEPOT/.git" ] || [ -f "$DEPOT/.git" ] || return 0
+  git -C "$DEPOT" worktree list --porcelain 2>/dev/null \
+    | awk -v b="refs/heads/$BRANCHE_NOTES" '/^worktree /{w=substr($0, 10)} $0 == "branch " b {print w; exit}'
 }
 
 # ==================================================================================
@@ -363,10 +462,17 @@ verifier() {
     manque "PostgreSQL absent (dépôt apt.postgresql.org, puis apt-get install postgresql-18)"
   else
     if [ "$version_pg" = "$VERSION_PG_PREFEREE" ]; then
-      ok "PostgreSQL $version_pg installé (comme l'ancien conteneur ; la CI teste 17, la production sera en 17 ou 18)"
+      ok "PostgreSQL $version_pg installé (comme la CI et la production)"
     else
-      attention "PostgreSQL $version_pg installé (l'ancien conteneur : 16 ; la CI : 17 ; accepté si la suite passe)"
+      manque "PostgreSQL $version_pg installé, pas PostgreSQL $VERSION_PG_PREFEREE : seul PostgreSQL $VERSION_PG_PREFEREE est permis (outillage.md) ; lancer bash installer-session.sh"
     fi
+    local autre
+    for autre in $(versions_pg_installees); do
+      [ "$autre" = "$VERSION_PG_PREFEREE" ] && continue
+      if [ "$(port_cluster "$autre")" = "$PORT_PG" ]; then
+        manque "le cluster $autre/main tient le port $PORT_PG, attendu par PostgreSQL $VERSION_PG_PREFEREE (bash installer-session.sh le supprime s'il est vide)"
+      fi
+    done
     if [ -z "$(ligne_cluster "$version_pg")" ]; then
       manque "aucun cluster « main » pour PostgreSQL $version_pg (pg_createcluster --locale=C.UTF-8 --encoding=UTF8 $version_pg main)"
     else
@@ -378,7 +484,7 @@ verifier() {
         ok "serveur PostgreSQL démarré"
         verifier_contenu_postgresql
       else
-        manque "serveur PostgreSQL arrêté (après chaque redémarrage du conteneur : service postgresql start) ; contenu de la base non vérifié"
+        manque "serveur PostgreSQL arrêté (il s'arrête parfois seul ; bash installer-session.sh le relance, ou pg_ctlcluster $version_pg main start) ; contenu de la base non vérifié"
       fi
     fi
   fi
@@ -389,7 +495,7 @@ verifier() {
   if mdp_ecrit_dans_profil && [ -n "$mdp" ]; then
     ok "défini dans $PROFIL (valeur jamais affichée)"
     if [ "${#mdp}" -lt 12 ]; then
-      attention "mot de passe court (moins de 12 caractères) : un mot court risque de figurer dans les notes, que pilotage-sync.sh doit pouvoir contrôler ; dans un conteneur neuf, le script en tire un de 32 caractères"
+      attention "mot de passe court (moins de 12 caractères) : un mot court risque de figurer dans les notes, que sauvegarder.sh pousse toutes sur GitHub ; dans un conteneur neuf, le script en tire un de 32 caractères"
     fi
   else
     manque "absent de $PROFIL (export ${VARIABLE_MDP}=…)"
@@ -433,6 +539,13 @@ verifier() {
     if [ -z "$fuseaux_absents" ]; then ok "PHP connaît ${FUSEAUX_REQUIS[*]}"; else manque "fuseaux inconnus de PHP : $fuseaux_absents"; fi
   fi
 
+  titre "qpdf"
+  if command -v qpdf >/dev/null 2>&1; then
+    ok "$(qpdf --version 2>/dev/null | head -n 1) (lit les PDF reçus ; la CI l'installe aussi)"
+  else
+    manque "qpdf absent : sans lui, les tests des PDF reçus, le semis et les modèles de démonstration échouent (apt-get install qpdf)"
+  fi
+
   titre "Dépôt ($DEPOT)"
   if [ ! -d "$DEPOT/.git" ] && [ ! -f "$DEPOT/.git" ]; then
     manque "dépôt absent : l'environnement doit cloner besnikpiliqi/piliqiediteur dans $DEPOT"
@@ -466,21 +579,27 @@ verifier() {
     fi
   fi
 
+  titre "Node et Playwright (tests en navigateur)"
+  verifier_playwright
+
+  titre "Notes de pilotage ($BRANCHE_NOTES)"
+  local copie_notes
+  copie_notes=$(copie_des_notes)
+  if [ -n "$copie_notes" ]; then
+    ok "copie de travail des notes : $copie_notes (note de reprise, sauvegarder.sh)"
+  elif [ -d "$DEPOT/.git" ] || [ -f "$DEPOT/.git" ]; then
+    manque "aucune copie de travail de $BRANCHE_NOTES : sans elle, sauvegarder.sh ne peut rien pousser (bash installer-session.sh en crée une dans $COPIE_NOTES_PAR_DEFAUT)"
+  fi
+
   titre "Outils du pilotage (hors projet)"
   if command -v python3 >/dev/null 2>&1; then
     ok "$(python3 --version 2>&1) (modifier les scripts de la chaîne, lire les journaux des courses)"
   else
     attention "python3 absent (la session s'en sert pour modifier les scripts de la chaîne et lire les journaux)"
   fi
-  if command -v node >/dev/null 2>&1; then
-    ok "Node $(node -v 2>/dev/null) (seulement pour « node --check » des scripts de la chaîne ; le projet n'a aucun outil Node)"
-  else
-    attention "Node absent (sert seulement à « node --check » des scripts de la chaîne)"
-  fi
 
   titre "Outils facultatifs (information)"
   if command -v redis-server >/dev/null 2>&1; then info "$(redis-server --version 2>/dev/null | awk '{print $1, $2, $3}') installé, arrêté par défaut (pas encore utilisé ; prévu pour la campagne de tests avec Redis)"; fi
-  if [ -n "${PLAYWRIGHT_BROWSERS_PATH:-}" ] && [ -d "${PLAYWRIGHT_BROWSERS_PATH}" ]; then info "navigateurs Playwright dans $PLAYWRIGHT_BROWSERS_PATH : $(ls "$PLAYWRIGHT_BROWSERS_PATH" 2>/dev/null | tr '\n' ' ')"; fi
   if command -v pdftotext >/dev/null 2>&1; then info "poppler-utils présent (pdftotext, pdftoppm : lire ou dessiner un PDF à la main)"; fi
 
   titre "Bilan"
@@ -570,10 +689,11 @@ verifier_contenu_postgresql() {
 installer_paquets() {
   etape "Paquets système"
   local paquets=()
-  if [ -z "$(versions_pg_installees)" ]; then
-    paquets+=(postgresql-18)
+  if ! versions_pg_installees | grep -qx "$VERSION_PG_PREFEREE"; then
+    paquets+=("postgresql-$VERSION_PG_PREFEREE")
   fi
   command -v faketime >/dev/null 2>&1 || paquets+=(faketime)
+  command -v qpdf >/dev/null 2>&1 || paquets+=(qpdf)
   dpkg -s tzdata >/dev/null 2>&1 || paquets+=(tzdata)
   php_complet || paquets+=("${PAQUETS_PHP[@]}")
   command -v composer >/dev/null 2>&1 || paquets+=(composer)
@@ -592,6 +712,15 @@ installer_paquets() {
     echo "deb [signed-by=/usr/share/postgresql-common/pgdg/apt.postgresql.org.asc] https://apt.postgresql.org/pub/repos/apt $(. /etc/os-release && echo "$VERSION_CODENAME")-pgdg main" \
       | en_root tee /etc/apt/sources.list.d/pgdg.list >/dev/null
   fi
+  if [ ! -f "$LISTE_ONDREJ" ] && ! ls /etc/apt/sources.list.d/ 2>/dev/null | grep -q 'ondrej'; then
+    en_root install -d /etc/apt/keyrings
+    curl -fsSL "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x$CLE_ONDREJ" \
+      | gpg --dearmor | en_root tee "$FICHIER_CLE_ONDREJ" >/dev/null \
+      || echec "clé du dépôt ondrej/php introuvable (réseau : keyserver.ubuntu.com)"
+    echo "deb [signed-by=$FICHIER_CLE_ONDREJ] https://ppa.launchpadcontent.net/ondrej/php/ubuntu $(. /etc/os-release && echo "$VERSION_CODENAME") main" \
+      | en_root tee "$LISTE_ONDREJ" >/dev/null
+    info "dépôt ondrej/php ajouté (PHP 8.5)"
+  fi
   en_root env DEBIAN_FRONTEND=noninteractive apt-get update -q >/dev/null \
     || echec "apt-get update a échoué : l'accès réseau de l'environnement doit autoriser archive.ubuntu.com et security.ubuntu.com"
   # LANG et LC_ALL en C.UTF-8 : le cluster que crée le paquet postgresql naît alors en C.UTF-8.
@@ -605,7 +734,7 @@ installer_paquets() {
 demarrer_postgresql() {
   local version="$1" essai
   if [ "$(statut_cluster "$version")" != online ]; then
-    en_root service postgresql start >/dev/null 2>&1 || en_root pg_ctlcluster "$version" main start >/dev/null 2>&1
+    en_root pg_ctlcluster "$version" main start >/dev/null 2>&1 || en_root service postgresql start >/dev/null 2>&1
   fi
   for essai in $(seq 1 30); do
     serveur_pret && return 0
@@ -616,11 +745,25 @@ demarrer_postgresql() {
 
 installer_cluster() {
   etape "Cluster PostgreSQL"
-  local version
-  version=$(version_pg_choisie)
-  [ -n "$version" ] || echec "PostgreSQL n'est pas installé"
+  local version="$VERSION_PG_PREFEREE" autre
+  versions_pg_installees | grep -qx "$version" || echec "PostgreSQL $version n'est pas installé"
+  # Un cluster d'une autre version qui tient le port de PILIQI : supprimé s'il est vide
+  # (l'image en livre un, vide), jamais s'il contient des données.
+  for autre in $(versions_pg_installees); do
+    [ "$autre" = "$version" ] && continue
+    [ "$(port_cluster "$autre")" = "$PORT_PG" ] || continue
+    if [ "$(statut_cluster "$autre")" != online ]; then
+      en_root pg_ctlcluster "$autre" main start >/dev/null 2>&1
+    fi
+    if serveur_pret && cluster_vide; then
+      en_root pg_dropcluster --stop "$autre" main >/dev/null || echec "pg_dropcluster $autre main a échoué"
+      ok "cluster vide $autre/main supprimé (il tenait le port $PORT_PG)"
+    else
+      echec "le cluster $autre/main tient le port $PORT_PG et contient des données (ou ne démarre pas) : il n'est pas supprimé ; le sauvegarder, puis, à la main : pg_dropcluster --stop $autre main, et relancer ce script"
+    fi
+  done
   if [ -z "$(ligne_cluster "$version")" ]; then
-    en_root pg_createcluster --locale=C.UTF-8 --encoding=UTF8 "$version" main >/dev/null \
+    en_root pg_createcluster --locale=C.UTF-8 --encoding=UTF8 --port="$PORT_PG" "$version" main >/dev/null \
       || echec "pg_createcluster $version main a échoué"
     ok "cluster $version/main créé en UTF8 et C.UTF-8"
   fi
@@ -641,7 +784,7 @@ installer_cluster() {
   fi
   info "template1 en ${template1//|/ \/ } dans un cluster vide : recréation en C.UTF-8"
   en_root pg_dropcluster --stop "$version" main >/dev/null || echec "pg_dropcluster $version main a échoué"
-  en_root pg_createcluster --locale=C.UTF-8 --encoding=UTF8 "$version" main >/dev/null || echec "pg_createcluster $version main a échoué"
+  en_root pg_createcluster --locale=C.UTF-8 --encoding=UTF8 --port="$PORT_PG" "$version" main >/dev/null || echec "pg_createcluster $version main a échoué"
   demarrer_postgresql "$version" || echec "le serveur PostgreSQL $version ne redémarre pas"
   ok "cluster $version/main recréé en UTF8 et C.UTF-8"
 }
@@ -786,20 +929,109 @@ installer_composer() {
     attention "$(raison_sans_projet composer.json) : composer install non lancé"
     return 0
   fi
+  preparer_archives_sans_source
   # GitHub refuse les archives (dist) passées par le proxy de l'environnement : Composer
   # se rabat sur des clones git, plus lents ; d'où le long délai de chaque processus.
-  if (cd "$DEPOT" && COMPOSER_ALLOW_SUPERUSER=1 COMPOSER_PROCESS_TIMEOUT=1800 \
+  # COMPOSER_DISCARD_CHANGES : un clone de vendor qu'une installation interrompue a laissé
+  # modifié (droits d'un fichier, comme bin/carbon) est remis à neuf au lieu d'arrêter tout.
+  if (cd "$DEPOT" && COMPOSER_ALLOW_SUPERUSER=1 COMPOSER_PROCESS_TIMEOUT=1800 COMPOSER_DISCARD_CHANGES=true \
         composer install --no-interaction --no-progress); then
     ok "composer install terminé"
     return 0
   fi
   attention "composer install a échoué ; nouvel essai avec --prefer-source (clones git)"
-  if (cd "$DEPOT" && COMPOSER_ALLOW_SUPERUSER=1 COMPOSER_PROCESS_TIMEOUT=1800 \
+  if (cd "$DEPOT" && COMPOSER_ALLOW_SUPERUSER=1 COMPOSER_PROCESS_TIMEOUT=1800 COMPOSER_DISCARD_CHANGES=true \
         composer install --no-interaction --no-progress --prefer-source); then
     ok "composer install --prefer-source terminé"
   else
     attention "composer install a encore échoué : voir son message ci-dessus (accès réseau à repo.packagist.org et github.com)"
   fi
+}
+
+# Les paquets que composer.lock ne donne qu'en archive GitHub (sans « source », comme
+# phpstan/phpstan) ne s'installent pas quand GitHub refuse les archives au proxy :
+# l'archive est refaite depuis le clone git de la référence exacte du verrou et rangée
+# dans le cache de Composer sous le nom qu'il cherche (sha1 de l'adresse de l'archive).
+preparer_archives_sans_source() {
+  [ -f "$DEPOT/composer.lock" ] || return 0
+  local cache ligne nom url reference fichier clone
+  cache=$(cd "$DEPOT" && COMPOSER_ALLOW_SUPERUSER=1 composer config --global cache-files-dir 2>/dev/null)
+  [ -n "$cache" ] || { attention "cache de Composer introuvable : archives sans source non préparées"; return 0; }
+  while IFS='|' read -r nom url reference; do
+    [ -n "$nom" ] || continue
+    fichier="$cache/$nom/$(printf '%s' "$url" | sha1sum | cut -c1-40).zip"
+    if [ -f "$fichier" ]; then
+      ok "archive de $nom déjà dans le cache de Composer"
+      continue
+    fi
+    clone=$(mktemp -d)
+    if git -C "$clone" init -q \
+        && git -C "$clone" fetch -q --depth 1 "https://github.com/$nom.git" "$reference" \
+        && mkdir -p "$(dirname "$fichier")" \
+        && git -C "$clone" archive --format=zip --prefix="${nom//\//-}-${reference:0:7}/" FETCH_HEAD > "$fichier"; then
+      ok "archive de $nom refaite depuis son clone git ($reference) dans le cache de Composer"
+    else
+      rm -f "$fichier"
+      attention "archive de $nom non refaite (clone de github.com/$nom à $reference impossible)"
+    fi
+    rm -rf "$clone"
+  done < <(php -r '
+    $lock = json_decode((string) file_get_contents($argv[1]), true) ?: [];
+    foreach (array_merge($lock["packages"] ?? [], $lock["packages-dev"] ?? []) as $p) {
+        $url = $p["dist"]["url"] ?? "";
+        if (! isset($p["source"]) && str_starts_with($url, "https://api.github.com/repos/")) {
+            echo $p["name"], "|", $url, "|", $p["dist"]["reference"] ?? "", "\n";
+        }
+    }
+  ' "$DEPOT/composer.lock" 2>/dev/null)
+}
+
+installer_playwright() {
+  etape "Node et Playwright (tests en navigateur)"
+  local attendue
+  attendue=$(version_playwright_attendue)
+  if [ -z "$attendue" ]; then
+    attention "$(raison_sans_projet package.json) : Playwright non installé"
+    return 0
+  fi
+  command -v npm >/dev/null 2>&1 || echec "Node et npm absents : installer Node 22 (comme la CI), puis relancer ce script"
+  if [ "$(version_playwright_installee)" != "$attendue" ]; then
+    (cd "$DEPOT" && npm ci --no-audit --no-fund >/dev/null) || echec "npm ci a échoué dans $DEPOT (réseau : registry.npmjs.org)"
+    ok "Playwright $(version_playwright_installee) installé par npm ci"
+  else
+    ok "Playwright $attendue déjà dans node_modules"
+  fi
+  (cd "$DEPOT" && npx playwright install chromium >/dev/null) \
+    || echec "npx playwright install chromium a échoué (réseau : cdn.playwright.dev et playwright.download.prss.microsoft.com)"
+  ok "Chromium de Playwright $attendue présent dans $(dossier_des_navigateurs)"
+}
+
+installer_notes() {
+  etape "Copie de travail des notes ($BRANCHE_NOTES)"
+  if [ ! -d "$DEPOT/.git" ] && [ ! -f "$DEPOT/.git" ]; then
+    attention "dépôt absent : copie des notes non créée"
+    return 0
+  fi
+  local copie
+  copie=$(copie_des_notes)
+  if [ -n "$copie" ]; then
+    ok "copie des notes déjà présente : $copie"
+    return 0
+  fi
+  git -C "$DEPOT" fetch -q origin "$BRANCHE_NOTES" || echec "git fetch origin $BRANCHE_NOTES a échoué"
+  if git -C "$DEPOT" rev-parse -q --verify "refs/heads/$BRANCHE_NOTES" >/dev/null; then
+    # Branche locale déjà là : gardée si elle contient tout GitHub (commits locaux non
+    # poussés compris), jamais écrasée sinon.
+    git -C "$DEPOT" merge-base --is-ancestor "origin/$BRANCHE_NOTES" "$BRANCHE_NOTES" \
+      || echec "la branche locale $BRANCHE_NOTES n'a pas tous les commits de GitHub : la fusionner à la main (git merge origin/$BRANCHE_NOTES dans une copie), puis relancer ce script"
+    git -C "$DEPOT" worktree add -q "$COPIE_NOTES_PAR_DEFAUT" "$BRANCHE_NOTES" \
+      || echec "git worktree add $COPIE_NOTES_PAR_DEFAUT a échoué"
+  else
+    git -C "$DEPOT" worktree add -q -b "$BRANCHE_NOTES" "$COPIE_NOTES_PAR_DEFAUT" "origin/$BRANCHE_NOTES" \
+      || echec "git worktree add $COPIE_NOTES_PAR_DEFAUT a échoué"
+  fi
+  git -C "$COPIE_NOTES_PAR_DEFAUT" branch -q --set-upstream-to="origin/$BRANCHE_NOTES" >/dev/null 2>&1
+  ok "copie des notes créée : $COPIE_NOTES_PAR_DEFAUT (lire notes/REPRISE-2026-11-23.md ; sauvegarder : bash $COPIE_NOTES_PAR_DEFAUT/notes/installation/sauvegarder.sh)"
 }
 
 installer_env() {
@@ -836,6 +1068,8 @@ installer() {
   installer_exclusions
   installer_composer
   installer_env
+  installer_playwright
+  installer_notes
   printf '\nVérification finale :\n'
   verifier
 }

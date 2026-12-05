@@ -5045,7 +5045,7 @@ return [
             ],
             'D53' => [
                 'decision' => 'Mise à jour des paquets : faille connue mise à jour aussitôt ; mises à jour mineures dans un lot dédié à chaque relance de la campagne ; version majeure sur décision de l\'éditeur.',
-                'remplacee' => 'Remplacée en partie le 28/11/2026 (VERSIONS-28-11) : chaque paquet passe à sa dernière version, version majeure comprise, sans attendre l\'accord de l\'éditeur ; la faille connue se met toujours à jour aussitôt, contrôlée par l\'audit des dépendances de la CI.',
+                'remplacee' => 'Remplacée le 06/12/2026 (VERSIONS-06-12) : les paquets ne se mettent à jour qu\'à la fin du projet, ou quand l\'éditeur le demande, et tout se teste ; une faille connue se dit à l\'éditeur, qui décide.',
             ],
             'D54' => [
                 'decision' => 'Les paquets utiles s\'installent sans demander (sécurité, fiabilité, qualité, performances), s\'ils sont maintenus, compatibles, sans faille connue et sous licence compatible.',
@@ -5648,7 +5648,7 @@ return [
             ],
             '2.1-104' => [
                 'decision' => 'Message 03/11 vers 00 h 50 UTC (03/11) : Q-MAJ (failles aussitôt, mises à jour régulières à chaque relance de la campagne et avant la production, versions majeures sur décision) : « oui »',
-                'hors_logiciel' => 'Entretien des dépendances (D53), contrôlé par l\'audit des dépendances de la CI.',
+                'remplacee' => 'Remplacée le 06/12/2026 (VERSIONS-06-12) : les paquets ne se mettent à jour qu\'à la fin du projet, ou quand l\'éditeur le demande, et tout se teste ; une faille connue se dit à l\'éditeur, qui décide.',
             ],
             '2.1-105' => [
                 'decision' => 'Message 03/11 vers 00 h 55 UTC (03/11) : Captures : rangée d\'un produit choisi « très blanc brillant […] on voit presque rien » ; « changer la couleur belle et le texte soit visible »',
@@ -6138,11 +6138,11 @@ return [
             ],
             'T40.1' => [
                 'decision' => 'Articles du nouveau code (CIBS) dans les mentions : Les mentions garderont les articles du CGI pour les documents émis jusqu\'au 31/12/2027, puis citeront ceux du nouveau code (CIBS), relus un à un sur Légifrance, pour les documents émis dès le 01/01/2028.',
-                'a_venir' => 'Table datée des mentions de la chaîne TVA, livrée avant le 01/01/2028 par le lot de mise à jour des paquets de décembre 2027 (CLAUDE.md, « Outillage »).',
+                'a_venir' => 'Table datée des mentions de la chaîne TVA, livrée avant le 01/01/2028 par un lot de décembre 2027 (« Outillage »).',
             ],
             'T40.2' => [
                 'decision' => 'Date limite des articles du CGI sur les factures : Les articles du CGI restent admis jusqu\'au 30/06/2028 selon la date d\'émission ; PILIQI passera au nouveau code (CIBS) dès le 01/01/2028, six mois avant, sans jamais changer un document déjà émis.',
-                'a_venir' => 'Table datée des mentions de la chaîne TVA, livrée avant le 01/01/2028 par le lot de mise à jour des paquets de décembre 2027 (CLAUDE.md, « Outillage »).',
+                'a_venir' => 'Table datée des mentions de la chaîne TVA, livrée avant le 01/01/2028 par un lot de décembre 2027 (« Outillage »).',
             ],
             'T27.2' => [
                 'decision' => 'Facture rectificative après correction du SIREN : La facture rectificative, faite sous le SIREN corrigé sans mouvement de stock, imprimera aussi la date de l\'opération d\'origine ; en facture électronique, elle partira comme facture ordinaire citant l\'originale.',
@@ -6800,7 +6800,7 @@ return [
             'T25.6' => [
                 'decision' => 'Loi de finances 2026 et table des taux : La loi de finances 2026 n\'a changé aucun taux : la table reste juste. PILIQI retirera 13 % des taux corses à la date fixée par un décret, et revoira au 01/01/2027 les articles cités dans ses mentions.',
                 'regles' => ['hors.taux-particuliers-du-territoire'],
-                'a_venir' => 'Lot de mise à jour des paquets qui suit le décret corse (CLAUDE.md, « Outillage ») : 13 % retiré des taux de la Corse à la date qu\'il fixe ; lot de mise à jour du 01/01/2027 : articles cités dans les mentions relus sur Légifrance.',
+                'a_venir' => 'Lot qui suit la parution du décret corse, relevée dans le Journal officiel relu à chaque relance de la campagne de tests (« Outillage ») : 13 % retiré des taux de la Corse à la date qu\'il fixe ; lot daté du 01/01/2027 : articles cités dans les mentions relus sur Légifrance.',
             ],
             'T26' => [
                 'decision' => 'Calcul des ventes depuis les prix TTC : PILIQI calcule déjà toute vente une fois depuis les prix TTC : HT de chaque taux arrondi une fois, TVA = TTC − HT. Si SUPER PDP refuse l\'écart d\'un centime à l\'étape 2, le choix vous sera soumis.',
@@ -6870,7 +6870,7 @@ return [
             'T40.3' => [
                 'decision' => 'Décret sur les mentions par nature d\'opération : Tant que le décret n\'est pas paru, PILIQI garde les mentions actuelles du CGI ; à sa parution, une nouvelle version datée des mentions vaudra pour les documents émis ensuite, sans toucher aux anciens.',
                 'regles' => ['prix.exoneration-et-franchise', 'hors-france.natures-d-operation'],
-                'a_venir' => 'Lot de mise à jour des paquets qui suit la parution du décret (CLAUDE.md, « Outillage », Journal officiel relu à chaque mise à jour) : nouvelle version datée des mentions pour les documents émis ensuite, dans la table datée des mentions de la chaîne TVA.',
+                'a_venir' => 'Lot qui suit la parution du décret (« Outillage », Journal officiel relu à chaque relance de la campagne de tests et avant la mise en production) : nouvelle version datée des mentions pour les documents émis ensuite, dans la table datée des mentions de la chaîne TVA.',
             ],
             'T1.6' => [
                 'decision' => 'Service réglé par un crédit d\'avoir et encaissement : Une prestation réglée par un crédit d\'avoir compte comme encaissée le jour où le crédit est utilisé, sauf l\'avoir de régularisation ; l\'aperçu de la clôture la range déjà parmi les encaissements.',
@@ -7234,11 +7234,17 @@ return [
         'Décisions de l\'éditeur du 28/11/2026 (nouvelle-session/historique/DIRECTIVES.md)' => [
             'VERSIONS-28-11' => [
                 'decision' => 'Le 28/11/2026 : « tu passe toujours au dernier version sans me demander mais avant passer tu analyse ces comportements » ; chaque paquet passe à sa dernière version, version majeure comprise, sans attendre l\'accord de l\'éditeur, après l\'analyse de ce qui change et la suite complète des tests, et l\'éditeur en est informé dans le compte rendu (CLAUDE.md, « Outillage »).',
-                'hors_logiciel' => 'Entretien des dépendances, contrôlé par l\'audit des dépendances de la CI et par la suite complète des tests de chaque lot de mise à jour.',
+                'remplacee' => 'Remplacée le 06/12/2026 (VERSIONS-06-12) : plus aucune mise à jour avant la fin du projet, sauf à la demande de l\'éditeur ; la mise à jour de la fin passe toujours chaque paquet à sa dernière version, après l\'analyse de ce qui change, et teste tout.',
             ],
             'MODELES-28-11' => [
                 'decision' => 'Le 28/11/2026 : « tu utilises le modèle le plus adapté pour chaque tâche ou lot » ; Haiku pour les gestes mécaniques et les maquettes rapides, Sonnet pour le travail courant et les mises à jour de versions, Opus pour les plans, la TVA, l\'argent, la caisse sécurisée, l\'isolation et les points de droit (CLAUDE.md, protocole de rigueur, point 9).',
                 'hors_logiciel' => 'Façon de travailler : choix du modèle et de l\'effort des agents.',
+            ],
+        ],
+        'Décision de l\'éditeur du 06/12/2026 (conversation, vers 00 h 40 à Paris)' => [
+            'VERSIONS-06-12' => [
+                'decision' => 'Le 06/12/2026 : « les mis à jour des paquets se font juste à la fin du projet de PILIQI sauf si je demande de ma part. donc pas de mis a jour. les mis à jour se font à la fin et se teste tout » ; aucun lot ne met un paquet à jour avant la fin du projet, sauf à la demande de l\'éditeur ; une faille connue que signale l\'audit de la CI se dit à l\'éditeur, qui décide ; la mise à jour de la fin passe chaque paquet à sa dernière version, version majeure comprise, après l\'analyse de ce qui change, et teste tout (« Outillage » ; feuille de route, étape 15) ; elle remplace D53, 2.1-104 et VERSIONS-28-11.',
+                'hors_logiciel' => 'Entretien des dépendances : seul composer install installe les versions de composer.lock jusqu\'à la mise à jour de la fin du projet, dont la suite complète des tests et toute la suite en navigateur prouvent le passage.',
             ],
         ],
     ],

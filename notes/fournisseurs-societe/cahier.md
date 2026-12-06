@@ -1758,3 +1758,22 @@ Aucune autre paire de parties ne partage un fichier. P2 peut se coder pendant qu
 
 - La réception des factures par la plateforme agréée et la reconnaissance du fournisseur par son SIRET (étape 2, R12).
 - Le semis et les bases modèles (décision de l'éditeur, R1, R2, R13).
+
+## § 9. Réponses de l'éditeur (06/12/2026) : elles priment sur le cahier
+
+- **Q1 : seule la société archive.**
+  - Un magasin crée et modifie une fiche, mais ne l'archive ni ne la restaure jamais.
+  - Les actions « Archiver » et « Restaurer » disparaissent du panneau d'un magasin : liste, fiche, actions groupées.
+  - Le panneau d'un magasin ne montre plus les fournisseurs archivés : pas de filtre « Archivés ». Un document existant garde le nom de son fournisseur.
+  - Un brouillon chez un fournisseur archivé ne se valide plus avant sa restauration, avec une alerte claire qui ne nomme personne.
+- **Q2 + Q3 : la page « Fournisseurs » de l'espace de la société est modifiable.**
+  - Elle sert au propriétaire et à l'administrateur coché d'une nouvelle autorisation de société, « Gérer les fournisseurs de la société ».
+  - Cette autorisation entre au référentiel des autorisations de société, comme les autres cases d'administrateur. Elle n'est jamais précochée et ne se coche jamais pour un cabinet ni pour un expert-comptable.
+  - La page crée, modifie, archive et restaure les fiches.
+  - Elle montre les achats et avoirs de chaque magasin. Pour un administrateur, elle ne montre que ceux des magasins de sa portée, sans aucun nom ni nombre des autres.
+  - Une fiche créée ou modifiée depuis l'espace de la société n'a pas de magasin d'écriture : `cree_dans` et `modifie_dans` deviennent nullables, nul voulant dire « l'espace de la société ». La base n'accepte nul que pour une écriture faite hors d'un magasin, par le propriétaire ou un administrateur autorisé.
+  - La phrase grise de la fiche de société dit « Créée le … dans l'espace de la société par … » ou « … dans le magasin … par … ».
+  - Chaque geste s'inscrit au journal d'audit de la société.
+- **Q4 : dans un magasin, la fiche ne montre ni l'auteur ni le magasin de création ou de modification.**
+- **Q5 : oui.**
+- **Q6 : sans objet.** `DonneesSemeesTest` est déjà dans le groupe `semis`.

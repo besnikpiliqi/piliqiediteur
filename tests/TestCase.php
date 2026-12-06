@@ -36,6 +36,7 @@ use App\Domain\CaisseSecurisee\Services\SignataireFiscal;
 use App\Domain\CaisseSecurisee\Support\HorlogeDuSysteme;
 use App\Domain\Calendrier\Calendrier;
 use App\Domain\Catalogue\Models\Produit;
+use App\Domain\Contacts\Actions\GererLesFournisseursDeLaSocieteAction;
 use App\Domain\Contacts\Models\Client;
 use App\Domain\Contacts\Models\Fournisseur;
 use App\Domain\Facturation\Actions\CreerAvoirAction;
@@ -2161,6 +2162,30 @@ abstract class TestCase extends BaseTestCase
     protected function fournisseurCreeDans(Magasin $magasin, array $attributs = []): Fournisseur
     {
         return app(TenantContext::class)->runAs($magasin, fn (): Fournisseur => Fournisseur::factory()->create($attributs));
+    }
+
+    /**
+     * Archive ce fournisseur depuis l'espace de sa société, comme le fait
+     * la page « Fournisseurs » : au nom de cet auteur, ou du propriétaire de
+     * la société (un magasin n'archive jamais un fournisseur). Le contexte
+     * d'avant est rétabli ensuite.
+     */
+    protected function archiverLeFournisseurDeLaSociete(Fournisseur $fournisseur, ?User $auteur = null): void
+    {
+        $societe = Societe::query()->findOrFail($fournisseur->societe_id);
+
+        app(GererLesFournisseursDeLaSocieteAction::class)->archiver($auteur ?? $societe->proprietaire()->firstOrFail(), $societe, $fournisseur);
+    }
+
+    /**
+     * Restaure ce fournisseur depuis l'espace de sa société (voir
+     * archiverLeFournisseurDeLaSociete()).
+     */
+    protected function restaurerLeFournisseurDeLaSociete(Fournisseur $fournisseur, ?User $auteur = null): void
+    {
+        $societe = Societe::query()->findOrFail($fournisseur->societe_id);
+
+        app(GererLesFournisseursDeLaSocieteAction::class)->restaurer($auteur ?? $societe->proprietaire()->firstOrFail(), $societe, $fournisseur);
     }
 
     /**

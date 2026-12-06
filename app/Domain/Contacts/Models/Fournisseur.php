@@ -39,23 +39,27 @@ use LogicException;
  * GardesDesCabinets::AUTEUR_DE_CHAQUE_ECRITURE) : chaque écriture nomme
  * son auteur (voir noterSonAuteur()).
  *
- * Une fiche ne s'écrit que dans un magasin de la société (refus
- * REFUS_HORS_D_UN_MAGASIN) : une société sans magasin n'a aucun
- * fournisseur. Le magasin de la création et celui de la dernière écriture
- * ne se montrent jamais dans un magasin, seulement dans l'espace de la
- * société.
+ * Une fiche s'écrit dans un magasin de la société ou dans l'espace de la
+ * société, où son magasin d'écriture est nul : la base n'accepte alors que
+ * le propriétaire et l'administrateur coché « Gérer les fournisseurs de la
+ * société » (voir GardesDesCabinets::FOURNISSEURS_HORS_D_UN_MAGASIN). Sans
+ * société active, elle ne s'écrit pas (refus REFUS_SANS_SOCIETE). Une
+ * société sans magasin n'a aucun fournisseur, ses fiches naissant avec les
+ * achats de son premier magasin. Le magasin de la création et celui de la
+ * dernière écriture ne se montrent jamais dans un magasin, seulement dans
+ * l'espace de la société.
  *
  * @property int $societe_id
  * @property string $nom
  * @property string|null $siret
  * @property int|null $cree_par
  * @property string|null $cree_par_nom
- * @property int $cree_dans_magasin_id
+ * @property int|null $cree_dans_magasin_id
  * @property int|null $modifie_par
  * @property string|null $modifie_par_nom
- * @property int $modifie_dans_magasin_id
- * @property-read Magasin $magasinDeCreation
- * @property-read Magasin $magasinDeLaDerniereModification
+ * @property int|null $modifie_dans_magasin_id
+ * @property-read Magasin|null $magasinDeCreation
+ * @property-read Magasin|null $magasinDeLaDerniereModification
  */
 class Fournisseur extends Model
 {
@@ -69,10 +73,10 @@ class Fournisseur extends Model
     public const REFUS_AUTRE_SOCIETE = 'Ce fournisseur n\'est pas un fournisseur de la société.';
 
     /**
-     * Refus d'une écriture de la fiche faite hors d'un magasin (espace de
-     * la société, du cabinet, tâche sans magasin).
+     * Refus d'une écriture de la fiche faite sans société active (tâche
+     * sans contexte).
      */
-    public const REFUS_HORS_D_UN_MAGASIN = 'Une fiche de fournisseur ne s\'écrit que dans un magasin de la société.';
+    public const REFUS_SANS_SOCIETE = 'Une fiche de fournisseur ne s\'écrit que dans une société.';
 
     /**
      * Ce que le journal d'audit retient d'une création ou d'une
@@ -93,23 +97,25 @@ class Fournisseur extends Model
 
     /**
      * Chaque écriture de la fiche (création, modification, archivage par
-     * noterSonAuteur() puis save(), restauration) se fait dans un magasin
-     * de la société, qu'elle retient : celui de sa création, une fois, et
-     * celui de sa dernière écriture. La garde des magasins ouverts y
-     * contrôle son auteur (voir GardesDesCabinets::MAGASIN_DE_L_AUTEUR).
-     * Hors d'un magasin (espace de la société, du cabinet, tâche sans
-     * magasin), elle ne s'écrit pas.
+     * noterSonAuteur() puis save(), restauration) retient le magasin où
+     * elle se fait : celui de sa création, une fois, et celui de sa
+     * dernière écriture, nul quand elle se fait dans l'espace de la
+     * société. La garde des magasins ouverts contrôle son auteur dans ce
+     * magasin (voir GardesDesCabinets::MAGASIN_DE_L_AUTEUR), et la base
+     * n'accepte un magasin nul que d'un compte qui gère les fournisseurs
+     * de la société (voir GardesDesCabinets::FOURNISSEURS_HORS_D_UN_MAGASIN).
+     * Sans société active, elle ne s'écrit pas.
      */
     protected static function booted(): void
     {
         static::saving(function (Fournisseur $fournisseur): void {
             $contexte = app(TenantContext::class);
 
-            if (! $contexte->has()) {
-                throw new LogicException(self::REFUS_HORS_D_UN_MAGASIN);
+            if (! $contexte->aUneSociete()) {
+                throw new LogicException(self::REFUS_SANS_SOCIETE);
             }
 
-            $magasin = CleDuModele::de($contexte->magasin());
+            $magasin = $contexte->has() ? CleDuModele::de($contexte->magasin()) : null;
 
             if (! $fournisseur->exists) {
                 $fournisseur->setAttribute('cree_dans_magasin_id', $magasin);
@@ -132,8 +138,9 @@ class Fournisseur extends Model
     }
 
     /**
-     * Le magasin où la fiche a été créée : pour l'espace de la société
-     * seulement (Magasin n'a aucun scope global).
+     * Le magasin où la fiche a été créée, nul quand elle l'a été dans
+     * l'espace de la société : pour l'espace de la société seulement
+     * (Magasin n'a aucun scope global).
      *
      * @return BelongsTo<Magasin, $this>
      */

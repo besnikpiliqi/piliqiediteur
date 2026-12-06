@@ -80,8 +80,8 @@ class FournisseurProduitResourceTest extends TestCase
     }
 
     /**
-     * L'observateur, en lecture seule, n'a pas le bouton d'archivage en
-     * masse, et une requête forgée n'archive aucun fournisseur.
+     * Un magasin n'a aucune action d'archivage en masse des fournisseurs, et
+     * une requête forgée n'en archive aucun.
      */
     public function test_un_observateur_n_archive_pas_de_fournisseurs_en_masse(): void
     {
@@ -94,9 +94,7 @@ class FournisseurProduitResourceTest extends TestCase
         $fournisseurs = Fournisseur::factory()->count(2)->create();
 
         Livewire::test(ListFournisseurs::class)
-            ->assertTableBulkActionHidden('archiver')
-            ->call('mountTableBulkAction', 'archiver', $fournisseurs->modelKeys())
-            ->call('callMountedTableBulkAction');
+            ->assertTableBulkActionDoesNotExist('archiver');
 
         $fournisseurs->each(fn (Fournisseur $fournisseur) => $this->assertNotSoftDeleted($fournisseur));
     }

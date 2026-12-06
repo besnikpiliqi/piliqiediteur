@@ -2,6 +2,7 @@
 
 namespace App\Domain\Tenancy\Isolation;
 
+use App\Domain\Authorization\AutorisationsSociete;
 use App\Domain\Cabinets\Support\GardesDesCabinets;
 use App\Domain\Tenancy\Enums\RoleSociete;
 use App\Domain\Tenancy\Enums\TypeDActivite;
@@ -42,6 +43,7 @@ final class ControlesDeLaBase
             $this->comptesCites(),
             $this->referencesPolymorphes(),
             $this->ventesEtEncaissements(),
+            $this->fichesEcritesHorsDUnMagasin(),
             $this->chaines(),
             $this->clesComposees(),
             $this->declencheurs(),
@@ -347,6 +349,47 @@ final class ControlesDeLaBase
             foreach ($this->base->select("select t.id::text as identifiant, m.id::text as attendu, coalesce(u.role_societe, 'aucun compte') as trouve from {$table} t join magasins m on m.id = t.magasin_id left join users u on u.id = t.cree_par where {$condition} and (u.id is null or not ({$permis}))") as $ligne) {
                 $champs = SchemaDeLaBase::champsDe($ligne);
                 $resultat->signaler($table, self::texteDe($champs, 'identifiant'), 'cree_par', 'un compte autorisé à vendre dans le magasin n° '.self::texteDe($champs, 'attendu'), 'un compte de rôle « '.self::texteDe($champs, 'trouve').' »', ReglesDIsolation::REGLE_VENTES);
+            }
+        }
+
+        return $resultat;
+    }
+
+    /**
+     * Une fiche de société dont le magasin d'écriture est nul (écrite dans
+     * l'espace de la société : un fournisseur) est au nom d'un compte de
+     * sa société qui la gère : le propriétaire, ou un administrateur coché
+     * « Gérer les fournisseurs de la société » ; jamais un compte d'un
+     * cabinet ni un expert-comptable de la société, ni un membre, ni un
+     * collaborateur, ni un compte d'une autre société, ni une société de
+     * type cabinet, ni aucun compte.
+     */
+    public function fichesEcritesHorsDUnMagasin(): ResultatDUnControle
+    {
+        $resultat = new ResultatDUnControle('Fiches de société écrites hors d\'un magasin par un compte autorisé', self::COUCHE);
+        $proprietaire = RoleSociete::Proprietaire->value;
+        $administrateur = RoleSociete::Administrateur->value;
+        $cabinet = TypeDActivite::Cabinet->value;
+        $autorisation = AutorisationsSociete::FOURNISSEURS_GERER;
+        $permis = <<<SQL
+            u.societe_id = t.societe_id
+            and s.type_activite <> '{$cabinet}'
+            and (
+                u.role_societe = '{$proprietaire}'
+                or (u.role_societe = '{$administrateur}' and exists (select 1 from autorisations_societe a where a.user_id = u.id and a.autorisation = '{$autorisation}'))
+            )
+            SQL;
+
+        foreach (GardesDesCabinets::MAGASIN_DE_L_AUTEUR as $table => $colonnes) {
+            $identifiant = $this->identifiant($table, 't');
+
+            foreach ($colonnes as $colonneDuCompte => $colonneDuMagasin) {
+                $resultat->compter($this->compter("select count(*) as nombre from {$table} t where t.{$colonneDuMagasin} is null"));
+
+                foreach ($this->base->select("select {$identifiant} as identifiant, t.societe_id::text as attendu, coalesce(u.role_societe, 'aucun compte') as trouve from {$table} t left join users u on u.id = t.{$colonneDuCompte} left join societes s on s.id = u.societe_id where t.{$colonneDuMagasin} is null and (u.id is null or not ({$permis}))") as $ligne) {
+                    $champs = SchemaDeLaBase::champsDe($ligne);
+                    $resultat->signaler($table, self::texteDe($champs, 'identifiant'), $colonneDuCompte, 'le propriétaire de la société n° '.self::texteDe($champs, 'attendu').', ou un administrateur autorisé à gérer ses fournisseurs', 'un compte de rôle « '.self::texteDe($champs, 'trouve').' »', ReglesDIsolation::REGLE_COMPTES);
+                }
             }
         }
 

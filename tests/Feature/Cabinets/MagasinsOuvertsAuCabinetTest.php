@@ -16,7 +16,6 @@ use App\Domain\Cabinets\Models\LienCabinet;
 use App\Domain\Cabinets\Services\TableauDeBordDesClients;
 use App\Domain\Cabinets\Support\GardesDesCabinets;
 use App\Domain\Catalogue\Models\Produit;
-use App\Domain\Contacts\Actions\ArchiverUneFicheAction;
 use App\Domain\Contacts\Actions\CreerUneFicheAction;
 use App\Domain\Contacts\Actions\ModifierUneFicheAction;
 use App\Domain\Contacts\Enums\TypeClient;
@@ -327,7 +326,7 @@ class MagasinsOuvertsAuCabinetTest extends TestCase
         $this->assertSame([null, 0], [$fiche->fresh()->telephone, DB::table('fournisseurs')->where('nom', 'Fiche forgée')->count()]);
 
         $this->assertTrue($ecrireSansControle($proprietaire));
-        app(ArchiverUneFicheAction::class)->archiver($proprietaire, $fiche->fresh());
+        $this->archiverLeFournisseurDeLaSociete($fiche->fresh(), $proprietaire);
         $this->assertSame(['0400000000', $proprietaire->id], [$fiche->fresh()->telephone, Fournisseur::withTrashed()->whereKey($fiche->id)->value('modifie_par')]);
         app(TenantContext::class)->clear();
     }
@@ -363,7 +362,7 @@ class MagasinsOuvertsAuCabinetTest extends TestCase
         $this->assertSame([null, null, $marc->id], [$fiche->fresh()->telephone, Fournisseur::withTrashed()->whereKey($fiche->id)->value('deleted_at'), $fiche->fresh()->modifie_par]);
 
         $this->assertTrue($fiche->fresh()->noterSonAuteur($proprietaire)->fill(['telephone' => '0400000000'])->save());
-        app(ArchiverUneFicheAction::class)->archiver($proprietaire, $fiche->fresh());
+        $this->archiverLeFournisseurDeLaSociete($fiche->fresh(), $proprietaire);
         $this->assertSame(['0400000000', $proprietaire->id, true], [$fiche->fresh()->telephone, Fournisseur::withTrashed()->whereKey($fiche->id)->value('modifie_par'), Fournisseur::withTrashed()->findOrFail($fiche->id)->trashed()]);
         app(TenantContext::class)->clear();
     }

@@ -1632,7 +1632,7 @@ class FactureAchatActionsTest extends TestCase
         $this->assertThrows(
             fn () => app(ValiderFactureAchatAction::class)->handle(self::auteur(), $factureAchat),
             LogicException::class,
-            'Le fournisseur « Grossiste fermé » a été archivé : restaurez-le depuis la liste des fournisseurs avant de valider cette facture d\'achat.',
+            'Le fournisseur « Grossiste fermé » a été archivé : sa restauration se demande dans l\'espace de la société avant de valider cette facture d\'achat.',
         );
 
         $this->assertSame([StatutFactureAchat::Brouillon, null], [$factureAchat->fresh()->statut, $factureAchat->fresh()->numero]);
@@ -1671,7 +1671,7 @@ class FactureAchatActionsTest extends TestCase
         $this->assertThrows(
             fn () => app(ValiderFactureAchatAction::class)->handle(self::auteur(), $brouillon),
             LogicException::class,
-            'Le fournisseur « Grossiste fermé » a été archivé : restaurez-le depuis la liste des fournisseurs avant de valider cette facture d\'achat.',
+            'Le fournisseur « Grossiste fermé » a été archivé : sa restauration se demande dans l\'espace de la société avant de valider cette facture d\'achat.',
         );
         $this->assertSame(0, Produit::withTrashed()->where('reference', 'CAB-1')->count());
 
@@ -1701,7 +1701,7 @@ class FactureAchatActionsTest extends TestCase
                 ['produit_id' => $produitB->id, 'quantite' => 3, 'prix_unitaire_ht' => 4],
             ]),
             LogicException::class,
-            'Le fournisseur « Grossiste fermé » a été archivé : restaurez-le depuis la liste des fournisseurs avant de corriger cette facture d\'achat.',
+            'Le fournisseur « Grossiste fermé » a été archivé : sa restauration se demande dans l\'espace de la société avant de corriger cette facture d\'achat.',
         );
 
         $this->assertSame([$produitA->id], $factureAchat->fresh()->lignes->pluck('produit_id')->all());
@@ -1729,7 +1729,7 @@ class FactureAchatActionsTest extends TestCase
                 ['produit_id' => $produit->id, 'quantite' => 5, 'prix_unitaire_ht' => 2],
             ]),
             LogicException::class,
-            'Le fournisseur « Nouveau grossiste » a été archivé : restaurez-le depuis la liste des fournisseurs avant de corriger cette facture d\'achat.',
+            'Le fournisseur « Nouveau grossiste » a été archivé : sa restauration se demande dans l\'espace de la société avant de corriger cette facture d\'achat.',
         );
 
         $this->assertSame([$ancien->id, $ancien->id], [$factureAchat->fresh()->fournisseur_id, $produit->fresh()->fournisseur_id]);

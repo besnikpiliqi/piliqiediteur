@@ -93,6 +93,26 @@ final class LecteurDesDroits
     }
 
     /**
+     * Comme exigerDansLaSociete(), en verrouillant d'abord la ligne de
+     * l'auteur (FOR NO KEY UPDATE) ; l'appelante a déjà pris la ligne de la
+     * société, dans la transaction en cours (voir
+     * GererLesFournisseursDeLaSocieteAction).
+     *
+     * @throws AuthorizationException
+     * @throws LogicException
+     */
+    public function exigerDansLaSocieteSousVerrou(User $auteur, string $geste, Societe $societe, mixed $cible = null): User
+    {
+        $contexte = app(TenantContext::class);
+
+        if (! $contexte->aUneSociete() || $contexte->societe()->getKey() !== $societe->getKey()) {
+            throw new LogicException('Un geste de la société ne se contrôle que dans le contexte de cette société.');
+        }
+
+        return $this->repondre(User::query()->whereKey($auteur->getKey())->lock('for no key update')->first(), $geste, $cible, self::REFUS_DANS_LA_SOCIETE);
+    }
+
+    /**
      * @throws Throwable
      */
     private function repondre(?User $compteRelu, string $geste, mixed $cible, string|Throwable $refus): User

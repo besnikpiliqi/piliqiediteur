@@ -40,7 +40,6 @@ use App\Filament\App\Resources\FactureResource\Pages\ListFactures;
 use App\Filament\App\Resources\FournisseurResource;
 use App\Filament\App\Resources\FournisseurResource\Pages\CreateFournisseur;
 use App\Filament\App\Resources\FournisseurResource\Pages\EditFournisseur;
-use App\Filament\App\Resources\FournisseurResource\Pages\ListFournisseurs;
 use App\Filament\App\Resources\ProduitResource;
 use App\Filament\App\Resources\ProduitResource\Pages\EditProduit;
 use App\Filament\App\Resources\ProduitResource\Pages\ListProduits;
@@ -114,7 +113,6 @@ class EcranOuvertAvantLaFermetureTest extends TestCase
             'restaurer un client depuis la liste' => [static fn (): Model => $archive(Client::factory()->create()), static fn (Model $fiche) => Livewire::test(ListClients::class)->filterTable('trashed', false)->mountTableAction('restore', $fiche), $archivee, 'ligne'],
             'archiver un produit depuis sa modification' => [static fn (): Produit => Produit::factory()->create(), static fn (Model $fiche) => Livewire::test(EditProduit::class, ['record' => $fiche->getRouteKey()])->mountAction('archiver'), $actif, 'page'],
             'restaurer un produit depuis la liste' => [static fn (): Model => $archive(Produit::factory()->create()), static fn (Model $fiche) => Livewire::test(ListProduits::class)->filterTable('trashed', false)->mountTableAction('restore', $fiche), $archivee, 'ligne'],
-            'restaurer un fournisseur depuis la liste' => [static fn (): Model => $archive(Fournisseur::factory()->create()), static fn (Model $fiche) => Livewire::test(ListFournisseurs::class)->filterTable('trashed', false)->mountTableAction('restore', $fiche), $archivee, 'ligne'],
         ];
     }
 

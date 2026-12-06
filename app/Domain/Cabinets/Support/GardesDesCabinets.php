@@ -2,6 +2,7 @@
 
 namespace App\Domain\Cabinets\Support;
 
+use App\Domain\Authorization\AutorisationsSociete;
 use App\Domain\Authorization\PermissionRegistry;
 use App\Domain\Cabinets\Enums\EtatDuLien;
 use App\Domain\Cabinets\Enums\EtatInvitation;
@@ -84,7 +85,14 @@ use LogicException;
  *   poserLaFonctionDesMagasinsOuverts()) : un compte d'un cabinet ou un
  *   expert-comptable de la société qui agit dans un magasin que le client
  *   ne lui ouvre pas, ou qui y reste le dernier auteur d'une fiche de
- *   fournisseur qu'une autre écriture touche.
+ *   fournisseur qu'une autre écriture touche ;
+ * - fournisseurs_ecrits_hors_d_un_magasin (fournisseurs) : une fiche de
+ *   fournisseur dont le magasin de création ou de dernière écriture est
+ *   nul (écrite dans l'espace de la société) hors du propriétaire de sa
+ *   société ou d'un administrateur de sa société coché « Gérer les
+ *   fournisseurs de la société » : jamais un cabinet ni un
+ *   expert-comptable de la société, ni un collaborateur, ni un compte
+ *   d'une autre société, ni un membre.
  *
  * Chacune se pose dans la migration de création de sa table, et se retire
  * avant elle, fonction comprise, par retirer() ; celles de
@@ -125,6 +133,8 @@ final class GardesDesCabinets
 
     public const DECLARATION_SANS_COMPTE_OUVERT = 'liens_cabinet_declaration_sans_compte_ouvert';
 
+    public const FOURNISSEURS_HORS_D_UN_MAGASIN = 'fournisseurs_ecrits_hors_d_un_magasin';
+
     /**
      * Garde des magasins que le client ouvre à son expert-comptable (voir
      * poserLaFonctionDesMagasinsOuverts() et poserLesMagasinsOuverts()).
@@ -140,9 +150,10 @@ final class GardesDesCabinets
      * n'a pas de colonne de son validateur, et l'émission d'un avoir
      * fournisseur y écrivent leur auteur. Une fiche de fournisseur, de
      * la société, nomme qui l'a créée et qui l'a modifiée, archivée ou
-     * restaurée en dernier, et le magasin où chacun l'a fait (voir
-     * MAGASIN_DE_L_AUTEUR, CreerUneFicheAction, ModifierUneFicheAction et
-     * ArchiverUneFicheAction). Un produit ne naît que d'une facture
+     * restaurée en dernier, et le magasin où chacun l'a fait, nul pour une
+     * écriture de l'espace de la société (voir MAGASIN_DE_L_AUTEUR,
+     * FOURNISSEURS_HORS_D_UN_MAGASIN, CreerUneFicheAction,
+     * ModifierUneFicheAction et les actions de la page « Fournisseurs »). Un produit ne naît que d'une facture
      * d'achat ou d'un inventaire d'ouverture, gardés ici, et un compte d'un
      * cabinet ne le modifie jamais (voir PermissionRegistry::duCabinet()).
      */
@@ -174,7 +185,10 @@ final class GardesDesCabinets
      * magasin : pour chaque colonne qui nomme un compte, la colonne du
      * magasin où ce compte a écrit. Une fiche de fournisseur est de la
      * société (voir Fournisseur) et retient le magasin de sa création et
-     * celui de sa dernière écriture. Toute autre table lit magasin_id.
+     * celui de sa dernière écriture, nul quand l'écriture se fait dans
+     * l'espace de la société : la garde des magasins ouverts ne contrôle
+     * alors rien, et FOURNISSEURS_HORS_D_UN_MAGASIN contrôle l'auteur. Toute
+     * autre table lit magasin_id.
      */
     public const MAGASIN_DE_L_AUTEUR = [
         'fournisseurs' => ['cree_par' => 'cree_dans_magasin_id', 'modifie_par' => 'modifie_dans_magasin_id'],
@@ -218,6 +232,7 @@ final class GardesDesCabinets
         self::COMPTES_EXPERT_COMPTABLE => ['comptes_expert_comptable', 'lien_id, user_id, jeton_hache, jeton_expire_le, mot_de_passe_choisi_le'],
         self::EXPERT_COMPTABLE_DE_SA_DECLARATION => ['users', 'role_societe, statut, email'],
         self::DECLARATION_SANS_COMPTE_OUVERT => ['liens_cabinet', 'etat'],
+        self::FOURNISSEURS_HORS_D_UN_MAGASIN => ['fournisseurs', 'societe_id, cree_par, cree_dans_magasin_id, modifie_par, modifie_dans_magasin_id'],
     ];
 
     /**
@@ -496,6 +511,12 @@ final class GardesDesCabinets
             self::DECLARATION_SANS_COMPTE_OUVERT => [
                 ["NEW.etat <> {$declare} AND EXISTS (SELECT 1 FROM comptes_expert_comptable INNER JOIN users ON users.id = comptes_expert_comptable.user_id WHERE comptes_expert_comptable.lien_id = NEW.id AND users.statut <> {$retire})", 'les comptes de l\'expert-comptable de la société se retirent avant que sa déclaration prenne fin ou se rattache', self::TOUJOURS],
             ],
+            self::FOURNISSEURS_HORS_D_UN_MAGASIN => [
+                ['NEW.cree_dans_magasin_id IS NULL AND NOT '.self::gereLesFournisseursDeLaSociete('cree_par'), 'une fiche de fournisseur ne naît hors d\'un magasin que par le propriétaire de sa société ou un administrateur autorisé à gérer les fournisseurs', self::INSERTION],
+                ['NEW.modifie_dans_magasin_id IS NULL AND NOT '.self::gereLesFournisseursDeLaSociete('modifie_par'), 'une fiche de fournisseur ne s\'écrit hors d\'un magasin que par le propriétaire de sa société ou un administrateur autorisé à gérer les fournisseurs', self::INSERTION],
+                ['(NEW.cree_par IS DISTINCT FROM OLD.cree_par OR NEW.cree_dans_magasin_id IS DISTINCT FROM OLD.cree_dans_magasin_id) AND NEW.cree_dans_magasin_id IS NULL AND NOT '.self::gereLesFournisseursDeLaSociete('cree_par'), 'une fiche de fournisseur ne naît hors d\'un magasin que par le propriétaire de sa société ou un administrateur autorisé à gérer les fournisseurs', self::MODIFICATION],
+                ['(NEW.modifie_par IS DISTINCT FROM OLD.modifie_par OR NEW.modifie_dans_magasin_id IS DISTINCT FROM OLD.modifie_dans_magasin_id) AND NEW.modifie_dans_magasin_id IS NULL AND NOT '.self::gereLesFournisseursDeLaSociete('modifie_par'), 'une fiche de fournisseur ne s\'écrit hors d\'un magasin que par le propriétaire de sa société ou un administrateur autorisé à gérer les fournisseurs', self::MODIFICATION],
+            ],
         };
     }
 
@@ -532,6 +553,27 @@ final class GardesDesCabinets
     private static function cabinetVerifie(): string
     {
         return "EXISTS (SELECT 1 FROM societes INNER JOIN cabinets ON cabinets.societe_id = societes.id WHERE societes.id = NEW.cabinet_id AND societes.validee_le IS NOT NULL AND societes.statut = '".StatutSociete::Active->value."' AND cabinets.activite_controlee_le IS NOT NULL AND cabinets.ordre_verifie_le IS NOT NULL AND cabinets.ordre_retire_le IS NULL)";
+    }
+
+    /**
+     * Le compte que nomme cette colonne de la ligne écrite gère-t-il les
+     * fournisseurs de la société de la ligne depuis son espace : le
+     * propriétaire de cette société, ou un administrateur de cette société
+     * coché « Gérer les fournisseurs de la société », jamais dans un
+     * cabinet d'expertise comptable, qui n'a aucune fiche de fournisseur ?
+     * Faux sans compte.
+     *
+     * @param  literal-string  $colonne
+     * @return literal-string
+     */
+    private static function gereLesFournisseursDeLaSociete(string $colonne): string
+    {
+        $proprietaire = "'".RoleSociete::Proprietaire->value."'";
+        $administrateur = "'".RoleSociete::Administrateur->value."'";
+        $cabinet = "'".TypeDActivite::Cabinet->value."'";
+        $autorisation = "'".AutorisationsSociete::FOURNISSEURS_GERER."'";
+
+        return "EXISTS (SELECT 1 FROM users u INNER JOIN societes s ON s.id = u.societe_id WHERE u.id = NEW.{$colonne} AND u.societe_id = NEW.societe_id AND s.type_activite <> {$cabinet} AND (u.role_societe = {$proprietaire} OR (u.role_societe = {$administrateur} AND EXISTS (SELECT 1 FROM autorisations_societe a WHERE a.user_id = u.id AND a.autorisation = {$autorisation}))))";
     }
 
     /**

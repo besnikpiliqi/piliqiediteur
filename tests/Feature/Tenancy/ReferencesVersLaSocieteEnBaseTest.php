@@ -163,7 +163,7 @@ class ReferencesVersLaSocieteEnBaseTest extends TestCase
         $this->assertArrayNotHasKey('magasin_id', $nullables);
         $this->assertArrayHasKey('societe_id', $nullables);
         $this->assertFalse($nullables['societe_id']);
-        $this->assertFalse($nullables['cree_dans_magasin_id']);
-        $this->assertFalse($nullables['modifie_dans_magasin_id']);
+        $this->assertTrue($nullables['cree_dans_magasin_id'], 'Nul veut dire « l\'espace de la société ».');
+        $this->assertTrue($nullables['modifie_dans_magasin_id'], 'Nul veut dire « l\'espace de la société ».');
     }
 }

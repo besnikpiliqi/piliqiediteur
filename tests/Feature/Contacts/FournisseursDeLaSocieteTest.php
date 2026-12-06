@@ -11,6 +11,7 @@ use App\Domain\Authorization\PermissionRegistry;
 use App\Domain\Catalogue\Models\Produit;
 use App\Domain\Contacts\Actions\ArchiverUneFicheAction;
 use App\Domain\Contacts\Actions\CreerUneFicheAction;
+use App\Domain\Contacts\Actions\GererLesFournisseursDeLaSocieteAction;
 use App\Domain\Contacts\Actions\ModifierUneFicheAction;
 use App\Domain\Contacts\Models\Fournisseur;
 use App\Domain\Contacts\Support\DoublonDUneFiche;
@@ -90,7 +91,7 @@ class FournisseursDeLaSocieteTest extends TestCase
     }
 
     /**
-     * Archivée dans « Lyon 2 », la fiche reste de la société : « Lyon 1 » la
+     * Archivée depuis l'espace de la société, la fiche reste de la société : « Lyon 1 » la
      * lit archivée, aucun magasin ne la propose, la règle « exists » la
      * refuse (sauf parmi les fournisseurs archivés compris) ; « Marseille »
      * ne la voit jamais.
@@ -99,9 +100,7 @@ class FournisseursDeLaSocieteTest extends TestCase
     {
         $fournisseur = $this->fournisseurCreeDans($this->lyon1, ['nom' => 'Grossiste Lyonnais']);
         $contexte = app(TenantContext::class);
-        $contexte->runAs($this->lyon2, function () use ($fournisseur): void {
-            app(ArchiverUneFicheAction::class)->archiver($this->proprietaireDe($this->lyon2), Fournisseur::query()->findOrFail($fournisseur->id));
-        });
+        $this->archiverLeFournisseurDeLaSociete($fournisseur);
         $existe = fn (): bool => Validator::make(['fournisseur' => $fournisseur->id], ['fournisseur' => [Fournisseur::regleExisteDansLaSociete()]])->passes();
         $existeParmiLesArchives = fn (): bool => Validator::make(['fournisseur' => $fournisseur->id], ['fournisseur' => [Fournisseur::regleExisteDansLaSociete(Fournisseur::withTrashed())]])->passes();
 
@@ -289,30 +288,21 @@ class FournisseursDeLaSocieteTest extends TestCase
     }
 
     /**
-     * Une fiche de fournisseur ne s'écrit que dans un magasin : dans
-     * l'espace de la société ou dans celui d'un cabinet, sa création, sa
-     * modification et son archivage sont refusés, et rien ne s'écrit.
+     * Sans société active (tâche sans contexte), une fiche de fournisseur ne
+     * s'écrit pas : sa création, sa modification et son archivage sont
+     * refusés par le modèle, et rien ne s'écrit.
      */
-    public function test_une_fiche_de_fournisseur_ne_s_ecrit_que_dans_un_magasin(): void
+    public function test_une_fiche_de_fournisseur_ne_s_ecrit_pas_sans_societe_active(): void
     {
         $fiche = $this->fournisseurCreeDans($this->lyon1, ['nom' => 'Grossiste Lyonnais']);
         $proprietaire = $this->proprietaireDe($this->lyon1);
-        $cabinet = $this->ouvrirUnCabinet();
         $avant = $this->instantaneDesTables('fournisseurs');
-        $contexte = app(TenantContext::class);
+        $lue = app(TenantContext::class)->runAs($this->lyon1, fn (): Fournisseur => Fournisseur::query()->findOrFail($fiche->id));
+        app(TenantContext::class)->clear();
 
-        foreach ([$this->lyon1->societe, $cabinet] as $societe) {
-            $contexte->clear();
-            $contexte->poserSociete($societe);
-
-            $this->assertThrows(fn () => Fournisseur::factory()->create(['nom' => 'Grossiste forgé']), LogicException::class, Fournisseur::REFUS_HORS_D_UN_MAGASIN);
-
-            if ($societe->is($this->lyon1->societe)) {
-                $lue = Fournisseur::query()->findOrFail($fiche->id);
-                $this->assertThrows(fn () => $lue->fill(['telephone' => '0400000000'])->save(), LogicException::class, Fournisseur::REFUS_HORS_D_UN_MAGASIN);
-                $this->assertThrows(fn () => Fournisseur::query()->findOrFail($fiche->id)->noterSonAuteur($proprietaire)->save(), LogicException::class, Fournisseur::REFUS_HORS_D_UN_MAGASIN);
-            }
-        }
+        $this->assertThrows(fn () => (new Fournisseur(['nom' => 'Grossiste forgé']))->noterSonAuteur($proprietaire)->save(), LogicException::class, Fournisseur::REFUS_SANS_SOCIETE);
+        $this->assertThrows(fn () => $lue->fill(['telephone' => '0400000000'])->save(), LogicException::class, Fournisseur::REFUS_SANS_SOCIETE);
+        $this->assertThrows(fn () => $lue->noterSonAuteur($proprietaire)->save(), LogicException::class, Fournisseur::REFUS_SANS_SOCIETE);
 
         $this->assertSame($avant, $this->instantaneDesTables('fournisseurs'));
     }
@@ -320,14 +310,15 @@ class FournisseursDeLaSocieteTest extends TestCase
     /**
      * Chaque écriture retient le magasin où elle est faite : la création
      * (création et dernière écriture), la modification dans l'autre
-     * magasin, l'archivage et la restauration ; ni le magasin ni la société
-     * ne se reçoivent d'un formulaire (hors $fillable).
+     * magasin, puis l'archivage et la restauration, faits dans l'espace de
+     * la société (magasin d'écriture nul) ; ni le magasin ni la société ne
+     * se reçoivent d'un formulaire (hors $fillable).
      */
     public function test_chaque_ecriture_retient_le_magasin_ou_elle_est_faite(): void
     {
         $contexte = app(TenantContext::class);
         $proprietaire = $this->proprietaireDe($this->lyon1);
-        $magasins = fn (): array => array_map(intval(...), array_values((array) DB::table('fournisseurs')->where('nom', 'Grossiste Lyonnais')->first(['cree_dans_magasin_id', 'modifie_dans_magasin_id'])));
+        $magasins = fn (): array => array_map(fn (mixed $magasin): ?int => $magasin === null ? null : (int) $magasin, array_values((array) DB::table('fournisseurs')->where('nom', 'Grossiste Lyonnais')->first(['cree_dans_magasin_id', 'modifie_dans_magasin_id'])));
 
         $fiche = $contexte->runAs($this->lyon1, fn (): Fournisseur => app(CreerUneFicheAction::class)->handle($proprietaire, Fournisseur::class, ['nom' => 'Grossiste Lyonnais', 'pays' => 'FR']));
         $this->assertSame([$this->lyon1->id, $this->lyon1->id], $magasins());
@@ -338,10 +329,21 @@ class FournisseursDeLaSocieteTest extends TestCase
         });
         $this->assertSame([$this->lyon1->id, $this->lyon2->id], $magasins());
 
-        $contexte->runAs($this->lyon1, fn () => app(ArchiverUneFicheAction::class)->archiver($proprietaire, Fournisseur::query()->findOrFail($fiche->id)));
-        $this->assertSame([$this->lyon1->id, $this->lyon1->id], $magasins());
+        $this->archiverLeFournisseurDeLaSociete($fiche);
+        $this->assertSame([$this->lyon1->id, null], $magasins());
 
-        $contexte->runAs($this->lyon2, fn () => app(ArchiverUneFicheAction::class)->restaurer($proprietaire, Fournisseur::withTrashed()->findOrFail($fiche->id)));
+        $contexte->runAs($this->lyon2, function () use ($fiche, $proprietaire): void {
+            $this->assertThrows(fn () => app(ArchiverUneFicheAction::class)->restaurer($proprietaire, Fournisseur::withTrashed()->findOrFail($fiche->id)), LogicException::class, ArchiverUneFicheAction::REFUS_FOURNISSEUR);
+        });
+        $this->assertSame([$this->lyon1->id, null], $magasins());
+
+        $this->restaurerLeFournisseurDeLaSociete($fiche);
+        $this->assertSame([$this->lyon1->id, null], $magasins());
+
+        $contexte->runAs($this->lyon2, function () use ($fiche, $proprietaire): void {
+            $lue = Fournisseur::query()->findOrFail($fiche->id);
+            app(ModifierUneFicheAction::class)->handle($proprietaire, $lue, FicheLue::de($lue)->valeurs(), ['telephone' => '0400000001']);
+        });
         $this->assertSame([$this->lyon1->id, $this->lyon2->id], $magasins());
 
         $contexte->set($this->lyon1);
@@ -352,21 +354,16 @@ class FournisseursDeLaSocieteTest extends TestCase
 
     /**
      * La base refuse, dans une fiche de fournisseur, un magasin d'écriture
-     * d'une autre société (clé composée) et un magasin nul.
+     * d'une autre société (clé composée) ; un magasin nul, « l'espace de la
+     * société », est permis par le schéma mais gardé par un déclencheur (voir
+     * FournisseursDeLEspaceDeLaSocieteTest).
      */
-    public function test_la_base_refuse_un_magasin_d_ecriture_hors_de_la_societe_ou_nul(): void
+    public function test_la_base_refuse_un_magasin_d_ecriture_d_une_autre_societe(): void
     {
         $fiche = $this->fournisseurCreeDans($this->lyon1);
 
         foreach (['cree_dans_magasin_id', 'modifie_dans_magasin_id'] as $colonne) {
             $this->assertRefuseeParLaCleDeLaSociete(fn (): int => $this->ecrireSansDeclencheurs('fournisseurs', $fiche->id, [$colonne => $this->marseille->id]), 'fournisseurs', $colonne);
-
-            try {
-                $this->dansUnPointDeSauvegarde(fn (): int => $this->ecrireSansDeclencheurs('fournisseurs', $fiche->id, [$colonne => null]))();
-                $this->fail("{$colonne} accepte un magasin nul.");
-            } catch (QueryException $refus) {
-                $this->assertSame('23502', $refus->errorInfo[0] ?? null, $refus->getMessage());
-            }
         }
 
         $this->assertSame([$this->lyon1->id, $this->lyon1->id], array_map(intval(...), array_values((array) DB::table('fournisseurs')->where('id', $fiche->id)->first(['cree_dans_magasin_id', 'modifie_dans_magasin_id']))));
@@ -388,9 +385,11 @@ class FournisseursDeLaSocieteTest extends TestCase
 
         $contexte->set($this->lyon2);
         $this->assertThrows($creerDansLyon2, LogicException::class, DoublonDUneFiche::SIRET_PRIS);
+        $this->assertSame('Ce SIRET est déjà celui d\'un autre fournisseur de la société, peut-être archivé : demandez à la société de le restaurer.', DoublonDUneFiche::SIRET_PRIS);
+        $this->assertStringNotContainsString('Lyon', DoublonDUneFiche::SIRET_PRIS);
         $this->assertSame(1, Fournisseur::query()->count());
 
-        $contexte->runAs($this->lyon1, fn () => app(ArchiverUneFicheAction::class)->archiver($proprietaire, Fournisseur::query()->findOrFail($fiche->id)));
+        $this->archiverLeFournisseurDeLaSociete($fiche);
         $contexte->set($this->lyon2);
         $this->assertThrows($creerDansLyon2, LogicException::class, DoublonDUneFiche::SIRET_PRIS);
         $this->assertSame(0, Fournisseur::query()->where('nom', 'Grossiste de Villeurbanne')->count());
@@ -418,7 +417,8 @@ class FournisseursDeLaSocieteTest extends TestCase
 
     /**
      * Une société sans magasin n'achète rien et n'a aucune fiche : sa
-     * liste est vide et toute création est refusée.
+     * liste est vide et toute création est refusée, même par son
+     * propriétaire depuis l'espace de la société.
      */
     public function test_une_societe_sans_magasin_n_a_aucun_fournisseur(): void
     {
@@ -428,17 +428,18 @@ class FournisseursDeLaSocieteTest extends TestCase
         $contexte->poserSociete($proprietaire->societe);
 
         $this->assertSame(0, Fournisseur::query()->count());
-        $this->assertThrows(fn () => Fournisseur::factory()->create(), LogicException::class, Fournisseur::REFUS_HORS_D_UN_MAGASIN);
+        $this->assertThrows(fn () => app(GererLesFournisseursDeLaSocieteAction::class)->creer($proprietaire, $proprietaire->societe, ['nom' => 'Grossiste forgé', 'pays' => 'FR']), LogicException::class, GererLesFournisseursDeLaSocieteAction::REFUS_SANS_MAGASIN);
         $this->assertSame(0, Fournisseur::query()->count());
         $this->assertSame(0, DB::table('fournisseurs')->where('societe_id', $proprietaire->societe_id)->count());
     }
 
     /**
      * Un membre de « Lyon 2 » modifie la fiche créée dans « Lyon 1 » pour
-     * toute la société, puis l'archive : « Lyon 1 » lit le nouveau
-     * téléphone, puis ne la propose plus.
+     * toute la société : « Lyon 1 » lit le nouveau téléphone. Il ne
+     * l'archive pas (refus) ; seul le propriétaire, depuis l'espace de la
+     * société, l'archive, et « Lyon 1 » ne la propose plus.
      */
-    public function test_un_membre_d_un_autre_magasin_de_la_societe_modifie_et_archive_la_fiche_pour_toute_la_societe(): void
+    public function test_un_membre_d_un_autre_magasin_de_la_societe_modifie_la_fiche_pour_toute_la_societe_sans_l_archiver(): void
     {
         $contexte = app(TenantContext::class);
         $fiche = $this->fournisseurCreeDans($this->lyon1, ['nom' => 'Grossiste Lyonnais', 'telephone' => '0100000000']);
@@ -450,16 +451,22 @@ class FournisseursDeLaSocieteTest extends TestCase
         });
         $this->assertSame('0400000000', $contexte->runAs($this->lyon1, fn (): ?string => Fournisseur::query()->findOrFail($fiche->id)->telephone));
 
-        $contexte->runAs($this->lyon2, fn () => app(ArchiverUneFicheAction::class)->archiver($responsable, Fournisseur::query()->findOrFail($fiche->id)));
-        $this->assertSame([], $contexte->runAs($this->lyon1, fn (): array => Fournisseur::query()->pluck('id')->all()));
+        $contexte->runAs($this->lyon2, function () use ($fiche, $responsable): void {
+            $this->assertThrows(fn () => app(ArchiverUneFicheAction::class)->archiver($responsable, Fournisseur::query()->findOrFail($fiche->id)), LogicException::class, ArchiverUneFicheAction::REFUS_FOURNISSEUR);
+        });
+        $this->assertSame([$fiche->id], $contexte->runAs($this->lyon1, fn (): array => Fournisseur::query()->pluck('id')->all()));
         $this->assertSame($responsable->id, $contexte->runAs($this->lyon1, fn (): ?int => Fournisseur::withTrashed()->findOrFail($fiche->id)->modifie_par));
+
+        $this->archiverLeFournisseurDeLaSociete($fiche);
+        $this->assertSame([], $contexte->runAs($this->lyon1, fn (): array => Fournisseur::query()->pluck('id')->all()));
+        $this->assertSame($this->proprietaireDe($this->lyon1)->id, $contexte->runAs($this->lyon1, fn (): ?int => Fournisseur::withTrashed()->findOrFail($fiche->id)->modifie_par));
     }
 
     /**
      * Un vendeur de « Lyon 2 » sans le droit de modifier est refusé par la
      * policy, et le responsable de « Marseille », avec la fiche chargée
-     * ailleurs, ne l'archive pas (fiche introuvable) : la fiche ne change
-     * pas.
+     * ailleurs, ne l'archive pas (refus d'un magasin, avant toute lecture) :
+     * la fiche ne change pas.
      */
     public function test_un_compte_sans_le_droit_ou_d_une_autre_societe_ne_touche_pas_la_fiche(): void
     {
@@ -475,18 +482,19 @@ class FournisseursDeLaSocieteTest extends TestCase
             $this->assertFalse(Gate::forUser($vendeur)->allows('update', $lue));
         });
         $contexte->runAs($this->marseille, function () use ($fiche, $responsableDeMarseille): void {
-            $this->assertThrows(fn () => app(ArchiverUneFicheAction::class)->archiver($responsableDeMarseille, $fiche), LogicException::class, ArchiverUneFicheAction::REFUS_INTROUVABLE);
+            $this->assertThrows(fn () => app(ArchiverUneFicheAction::class)->archiver($responsableDeMarseille, $fiche), LogicException::class, ArchiverUneFicheAction::REFUS_FOURNISSEUR);
         });
 
         $this->assertSame($avant, $this->instantaneDesTables('fournisseurs'));
     }
 
     /**
-     * La policy ne donne la fiche que dans un magasin de sa société : vraie
-     * dans « Lyon 2 » pour un compte qui a les droits, fausse sans magasin
-     * actif (espace de la société) et pour une fiche de « Marseille ».
+     * La policy ne donne la fiche que dans sa société : dans « Lyon 2 », un
+     * responsable la voit et la modifie, mais ne l'archive ni ne la
+     * restaure ; la fiche de « Marseille » lui est refusée en tout ; dans
+     * l'espace de la société, ce responsable (compte de membre) n'a rien.
      */
-    public function test_la_policy_ne_donne_la_fiche_que_dans_un_magasin_de_sa_societe(): void
+    public function test_la_policy_ne_donne_la_fiche_que_dans_sa_societe_et_n_archive_jamais_dans_un_magasin(): void
     {
         $contexte = app(TenantContext::class);
         $fiche = $this->fournisseurCreeDans($this->lyon1, ['nom' => 'Grossiste Lyonnais']);
@@ -497,9 +505,10 @@ class FournisseursDeLaSocieteTest extends TestCase
         $contexte->set($this->lyon2);
         $lue = Fournisseur::query()->findOrFail($fiche->id);
         foreach ($gestes as $geste) {
-            $this->assertTrue(Gate::forUser($responsable)->allows($geste, $lue), $geste);
+            $this->assertSame(in_array($geste, ['view', 'update'], true), Gate::forUser($responsable)->allows($geste, $lue), $geste);
             $this->assertFalse(Gate::forUser($responsable)->allows($geste, $deMarseille), "{$geste} sur une fiche d'une autre société");
         }
+        $this->assertFalse(Gate::forUser($responsable)->allows('forceDelete', $lue));
 
         $contexte->clear();
         $contexte->poserSociete($this->lyon1->societe);
@@ -509,27 +518,27 @@ class FournisseursDeLaSocieteTest extends TestCase
     }
 
     /**
-     * Un brouillon d'achat de « Lyon 2 » chez un fournisseur archivé dans
-     * « Lyon 1 » ne se valide plus, avec un message qui dit quoi faire ;
-     * restauré, il se valide.
+     * Un brouillon d'achat de « Lyon 2 » chez un fournisseur archivé par la
+     * société ne se valide plus, avec un message qui dit quoi faire ;
+     * restauré par la société, il se valide.
      */
     public function test_un_achat_en_brouillon_d_un_autre_magasin_ne_se_valide_plus_apres_l_archivage(): void
     {
         $contexte = app(TenantContext::class);
         $fournisseur = $this->fournisseurCreeDans($this->lyon1, ['nom' => 'Grossiste Lyonnais']);
-        $proprietaire = $this->proprietaireDe($this->lyon1);
         $brouillon = $contexte->runAs($this->lyon2, function () use ($fournisseur): FactureAchat {
             $produit = Produit::factory()->create();
 
             return app(CreerFactureAchatAction::class)->handle(self::auteur(), $fournisseur, [['produit_id' => $produit->id, 'quantite' => 2, 'prix_unitaire_ht' => 5]], ['date_facture' => '2026-10-09']);
         });
-        $contexte->runAs($this->lyon1, fn () => app(ArchiverUneFicheAction::class)->archiver($proprietaire, Fournisseur::query()->findOrFail($fournisseur->id)));
+        $this->archiverLeFournisseurDeLaSociete($fournisseur);
         $contexte->set($this->lyon2);
 
-        $this->assertThrows(fn () => app(ValiderFactureAchatAction::class)->handle(self::auteur(), $brouillon), LogicException::class, 'Le fournisseur « Grossiste Lyonnais » a été archivé : restaurez-le depuis la liste des fournisseurs avant de valider cette facture d\'achat.');
+        $this->assertThrows(fn () => app(ValiderFactureAchatAction::class)->handle(self::auteur(), $brouillon), LogicException::class, 'Le fournisseur « Grossiste Lyonnais » a été archivé : sa restauration se demande dans l\'espace de la société avant de valider cette facture d\'achat.');
         $this->assertSame(StatutFactureAchat::Brouillon, $brouillon->fresh()?->statut);
 
-        app(ArchiverUneFicheAction::class)->restaurer($this->proprietaireDe($this->lyon2), Fournisseur::withTrashed()->findOrFail($fournisseur->id));
+        $this->restaurerLeFournisseurDeLaSociete($fournisseur);
+        $contexte->set($this->lyon2);
 
         $this->assertSame(StatutFactureAchat::Validee, app(ValiderFactureAchatAction::class)->handle(self::auteur(), $brouillon)->statut);
     }

@@ -267,7 +267,7 @@ final class ReglesDIsolation
         'enregistrements_fiscaux' => ['enregistrements_fiscaux_ajout_seul_delete', 'enregistrements_fiscaux_ajout_seul_truncate', 'enregistrements_fiscaux_ajout_seul_update', 'garde_regime_tva_enregistrements_fiscaux', 'garde_vente_enregistrements_fiscaux'],
         'factures' => ['factures_cloture_caisse_id_figee', 'garde_documents_emis_factures', 'garde_vente_factures'],
         'factures_achat' => ['factures_achat_repere_grand_livre_figee', 'factures_achat_seulement_avec_des_articles', 'magasins_ouverts_a_l_expert_comptable'],
-        'fournisseurs' => ['magasins_ouverts_a_l_expert_comptable'],
+        'fournisseurs' => ['fournisseurs_ecrits_hors_d_un_magasin', 'magasins_ouverts_a_l_expert_comptable'],
         'identifiants' => ['garde_identifiants', 'garde_identifiants_vidage'],
         'inventaires_ouverture' => ['inventaires_ouverture_seulement_avec_des_articles', 'magasins_ouverts_a_l_expert_comptable'],
         'invitations_cabinet' => ['invitations_d_un_cabinet'],

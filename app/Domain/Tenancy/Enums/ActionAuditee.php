@@ -2,6 +2,7 @@
 
 namespace App\Domain\Tenancy\Enums;
 
+use App\Domain\Contacts\Models\Fournisseur;
 use App\Domain\Tenancy\Actions\ModifierLesParametresDuMagasinAction;
 use App\Domain\Tenancy\Models\Societe;
 use Filament\Support\Contracts\HasLabel;
@@ -111,6 +112,10 @@ enum ActionAuditee: string implements HasLabel
     case PieceDuFournisseurManquanteLevee = 'piece_du_fournisseur_manquante_levee';
     case DocumentsTelecharges = 'documents_telecharges';
     case InventaireOuvertureValide = 'inventaire_ouverture_valide';
+    case FournisseurCree = 'fournisseur_cree';
+    case FournisseurModifie = 'fournisseur_modifie';
+    case FournisseurArchive = 'fournisseur_archive';
+    case FournisseurRestaure = 'fournisseur_restaure';
     case AvoirDeRegularisationEmis = 'avoir_de_regularisation_emis';
     case FactureRectificativeEmise = 'facture_rectificative_emise';
     case ExonerationNonProuveeRegularisee = 'exoneration_non_prouvee_regularisee';
@@ -248,6 +253,10 @@ enum ActionAuditee: string implements HasLabel
             self::PieceDuFournisseurManquanteLevee => 'Marque « pièce du fournisseur manquante » levée',
             self::DocumentsTelecharges => 'Documents téléchargés par période',
             self::InventaireOuvertureValide => 'Inventaire d\'ouverture validé',
+            self::FournisseurCree => 'Fournisseur créé',
+            self::FournisseurModifie => 'Fournisseur modifié',
+            self::FournisseurArchive => 'Fournisseur archivé',
+            self::FournisseurRestaure => 'Fournisseur restauré',
             self::AvoirDeRegularisationEmis => 'Avoir de régularisation émis après la correction du SIREN',
             self::FactureRectificativeEmise => 'Facture rectificative émise après la correction du SIREN',
             self::ExonerationNonProuveeRegularisee => 'Exonération non prouvée régularisée à la TVA française',
@@ -532,6 +541,12 @@ enum ActionAuditee: string implements HasLabel
             // unitaire HT et si la validation a créé le produit (voir
             // ValiderInventaireOuvertureAction).
             self::InventaireOuvertureValide => ['inventaire', 'valeur_ht', 'lignes'],
+            // Une fiche de fournisseur, de la société : son identité et ses
+            // coordonnées à la création et à chaque modification (voir
+            // Fournisseur::CHAMPS_AUDITES), son nom et son SIRET à
+            // l'archivage et à la restauration.
+            self::FournisseurCree, self::FournisseurModifie => Fournisseur::CHAMPS_AUDITES,
+            self::FournisseurArchive, self::FournisseurRestaure => ['nom', 'siret'],
             // Le numéro de l'avoir de régularisation, celui de la facture
             // qu'il régularise, le SIREN correct de la société et son total
             // TTC, en centimes ; pour une facture rectificative, son numéro,

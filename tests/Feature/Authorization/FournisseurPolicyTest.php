@@ -12,48 +12,68 @@ use PHPUnit\Framework\Attributes\DataProvider;
 use Tests\TestCase;
 
 /**
- * Archiver des fournisseurs, un par un ou en masse, et les restaurer :
- * seulement ceux qui ont la permission d'archiver les fournisseurs.
+ * Un magasin n'archive ni ne restaure jamais un fournisseur, un par un ou
+ * en masse, quelle que soit la personne, même cochée « Fournisseurs :
+ * archiver et restaurer » : seule la société le fait, depuis son espace
+ * (voir FournisseursDeLEspaceDeLaSocieteTest).
  */
 class FournisseurPolicyTest extends TestCase
 {
     use RefreshDatabase;
 
     /**
-     * @return array<string, array{RoleMagasin, list<string>|null, bool}>
+     * @return array<string, array{RoleMagasin, list<string>|null}>
      */
     public static function roles(): array
     {
         return [
-            'vendeur aux cases de l\'administrateur' => [RoleMagasin::Vendeur, PermissionRegistry::modeleDeLAdministrateur(TypeDActivite::Commerce), true],
-            'vendeur aux cases de l\'ancien comptable' => [RoleMagasin::Vendeur, self::casesDeLAncienComptable(), false],
-            'vendeur' => [RoleMagasin::Vendeur, null, false],
-            'observateur' => [RoleMagasin::Observateur, null, false],
+            'vendeur aux cases de l\'administrateur' => [RoleMagasin::Vendeur, PermissionRegistry::modeleDeLAdministrateur(TypeDActivite::Commerce)],
+            'vendeur aux cases de l\'ancien comptable' => [RoleMagasin::Vendeur, self::casesDeLAncienComptable()],
+            'vendeur' => [RoleMagasin::Vendeur, null],
+            'observateur' => [RoleMagasin::Observateur, null],
+            'responsable' => [RoleMagasin::Responsable, null],
         ];
     }
 
     #[DataProvider('roles')]
-    public function test_archiver_des_fournisseurs_selon_le_role(RoleMagasin $role, ?array $autorisations, bool $peutArchiver): void
+    public function test_un_magasin_n_archive_aucun_fournisseur_quel_que_soit_le_role(RoleMagasin $role, ?array $autorisations): void
     {
         $magasin = $this->ouvrirUneSociete(['nom' => 'Ma Boutique']);
         $membre = $this->membre($magasin, $role, $autorisations, ['name' => 'Membre', 'email' => 'membre@example.test']);
         $fournisseur = Fournisseur::factory()->create();
 
-        $this->assertSame($peutArchiver, $membre->can('deleteAny', Fournisseur::class));
-        $this->assertSame($peutArchiver, $membre->can('delete', $fournisseur));
+        $this->assertFalse($membre->can('deleteAny', Fournisseur::class));
+        $this->assertFalse($membre->can('delete', $fournisseur));
+        $this->assertFalse($membre->can('forceDelete', $fournisseur));
     }
 
     /**
-     * Restaurer défait l'archivage : les mêmes rôles que pour archiver.
+     * Restaurer défait l'archivage : refusé de même dans un magasin.
      */
     #[DataProvider('roles')]
-    public function test_restaurer_des_fournisseurs_selon_le_role(RoleMagasin $role, ?array $autorisations, bool $peutRestaurer): void
+    public function test_un_magasin_ne_restaure_aucun_fournisseur_quel_que_soit_le_role(RoleMagasin $role, ?array $autorisations): void
     {
         $magasin = $this->ouvrirUneSociete(['nom' => 'Ma Boutique']);
         $membre = $this->membre($magasin, $role, $autorisations, ['name' => 'Membre', 'email' => 'membre@example.test']);
         $fournisseur = Fournisseur::factory()->trashed()->create();
 
-        $this->assertSame($peutRestaurer, $membre->can('restore', $fournisseur));
+        $this->assertFalse($membre->can('restore', $fournisseur));
+    }
+
+    /**
+     * Le propriétaire, dans un magasin, n'archive ni ne restaure non plus :
+     * il le fait depuis l'espace de sa société.
+     */
+    public function test_le_proprietaire_n_archive_ni_ne_restaure_dans_un_magasin(): void
+    {
+        $proprietaire = User::factory()->create();
+        $this->ouvrirUneSociete(['nom' => 'Ma Boutique'], $proprietaire);
+        $fournisseur = Fournisseur::factory()->create();
+        $archive = Fournisseur::factory()->trashed()->create();
+
+        $this->assertFalse($proprietaire->can('delete', $fournisseur));
+        $this->assertFalse($proprietaire->can('deleteAny', Fournisseur::class));
+        $this->assertFalse($proprietaire->can('restore', $archive));
     }
 
     /**

@@ -185,7 +185,7 @@ class ModifierFactureAchatAction
             // archivé, comme à la validation, il ne le devient pas sans être
             // restauré. Un brouillon, sans réception, reste modifiable.
             if ($estValidee && $fournisseur->trashed()) {
-                throw new LogicException("Le fournisseur « {$fournisseur->nom} » a été archivé : restaurez-le depuis la liste des fournisseurs avant de corriger cette facture d'achat.");
+                throw new LogicException("Le fournisseur « {$fournisseur->nom} » a été archivé : sa restauration se demande dans l'espace de la société avant de corriger cette facture d'achat.");
             }
 
             // Les produits que la réception a reçus avant sa correction ; un

@@ -9,8 +9,6 @@ use App\Domain\Facturation\Rules\NumeroTvaAuFormat;
 use App\Domain\Tenancy\Services\TenantContext;
 use App\Domain\Tenancy\Support\CleDuModele;
 use App\Filament\App\Resources\FournisseurResource\Pages;
-use App\Filament\Concerns\ArchiveLaFiche;
-use App\Filament\Concerns\SupprimeEnMasseLigneParLigne;
 use Filament\Forms\Components\Section;
 use Filament\Forms\Components\TextInput;
 use Filament\Forms\Form;
@@ -22,8 +20,6 @@ use Illuminate\Validation\Rules\Unique;
 
 class FournisseurResource extends Resource
 {
-    use ArchiveLaFiche, SupprimeEnMasseLigneParLigne;
-
     protected static ?string $model = Fournisseur::class;
 
     /**
@@ -31,7 +27,11 @@ class FournisseurResource extends Resource
      * (voir Fournisseur) : la ressource n'est pas limitée au magasin par
      * Filament, qui filtrerait par une relation magasin qu'il n'a plus ;
      * SocieteScope limite ses requêtes à la société du magasin, et
-     * FournisseurPolicy exige que la fiche soit de cette société.
+     * FournisseurPolicy exige que la fiche soit de cette société. Un magasin
+     * crée et modifie une fiche, il ne l'archive ni ne la restaure jamais
+     * (seule la société le fait, dans son espace) : la liste ne montre pas
+     * les fournisseurs archivés, et l'écran n'a ni bouton ni action groupée
+     * d'archivage.
      */
     protected static bool $isScopedToTenant = false;
 
@@ -54,11 +54,10 @@ class FournisseurResource extends Resource
                     ->regex('/^\d{14}$/')
                     // Unique dans la société, archivés compris, comme l'index
                     // unique (societe_id, siret) de la table : un fournisseur
-                    // archivé, ou créé dans un autre magasin de la société,
-                    // se retrouve et se restaure depuis la liste plutôt que
-                    // d'être recréé. La fiche ignorée est celle que le
-                    // formulaire modifie, jamais l'enregistrement d'un
-                    // formulaire parent : dans la fenêtre « Nouveau
+                    // archivé ou créé dans un autre magasin de la société
+                    // n'est pas recréé : le refus le dit. La fiche ignorée
+                    // est celle que le formulaire modifie, jamais
+                    // l'enregistrement d'un formulaire parent : dans la fenêtre « Nouveau
                     // fournisseur » d'une facture d'achat, ignoreRecord
                     // ignorerait le fournisseur de même identifiant que la
                     // facture.
@@ -105,17 +104,8 @@ class FournisseurResource extends Resource
                 Tables\Columns\TextColumn::make('siret')->label('SIRET')->rechercheSansAccents(),
                 Tables\Columns\TextColumn::make('email'),
             ])
-            ->filters([
-                static::filtreDesArchives(),
-            ])
             ->actions([
                 Tables\Actions\EditAction::make(),
-                static::actionRestaurer(),
-            ])
-            ->bulkActions([
-                Tables\Actions\BulkActionGroup::make([
-                    static::archivageEnMasse(),
-                ]),
             ]);
     }
 

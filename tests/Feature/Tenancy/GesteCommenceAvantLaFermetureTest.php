@@ -90,7 +90,7 @@ class GesteCommenceAvantLaFermetureTest extends TestCase
             'convertir un devis' => ['convertirUnDevis'],
             'créer un devis' => ['creerUnDevis'],
             'archiver un client' => ['archiverUnClient'],
-            'restaurer un fournisseur' => ['restaurerUnFournisseur'],
+            'restaurer un client' => ['restaurerUnClient'],
             'enregistrer le panier de la caisse' => ['enregistrerLePanier'],
             'abandonner la vente de la caisse' => ['abandonnerLaVente'],
             'numéroter un devis' => ['numeroterUnDevis'],
@@ -377,14 +377,14 @@ class GesteCommenceAvantLaFermetureTest extends TestCase
     /**
      * @return array{0: Closure(): mixed, 1: Closure(): void}
      */
-    private function restaurerUnFournisseur(): array
+    private function restaurerUnClient(): array
     {
-        $fournisseur = Fournisseur::factory()->create();
-        app(ArchiverUneFicheAction::class)->archiver(self::auteur(), $fournisseur);
+        $client = Client::factory()->create();
+        app(ArchiverUneFicheAction::class)->archiver(self::auteur(), $client);
 
         return [
-            fn () => app(ArchiverUneFicheAction::class)->restaurer(self::auteur(), $fournisseur),
-            fn () => $this->assertSoftDeleted($fournisseur),
+            fn () => app(ArchiverUneFicheAction::class)->restaurer(self::auteur(), $client),
+            fn () => $this->assertSoftDeleted($client),
         ];
     }
 

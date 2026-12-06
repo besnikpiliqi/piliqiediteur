@@ -13,6 +13,7 @@ use App\Domain\Catalogue\Models\Produit;
 use App\Domain\Charges\Models\Charge;
 use App\Domain\Charges\Models\CreditDeTva;
 use App\Domain\Charges\Models\TypeDeChargeDeLaSociete;
+use App\Domain\Contacts\Models\Fournisseur;
 use App\Domain\Facturation\Models\Avoir;
 use App\Domain\Facturation\Models\ClotureCaisse;
 use App\Domain\Facturation\Models\ClotureCaissePersonnelle;
@@ -99,6 +100,7 @@ trait AfficheLeJournalDAudit
         EnvoiDocument::class => 'Envoi d\'un document',
         Facture::class => 'Facture ou ticket',
         FactureAchat::class => 'Facture d\'achat',
+        Fournisseur::class => 'Fournisseur',
         InventaireOuverture::class => 'Inventaire d\'ouverture',
         InvitationCabinet::class => 'Invitation d\'un client',
         LienCabinet::class => 'Lien avec un cabinet ou déclaration de l\'expert-comptable',

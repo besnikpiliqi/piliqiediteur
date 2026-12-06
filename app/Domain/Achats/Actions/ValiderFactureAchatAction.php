@@ -152,7 +152,7 @@ class ValiderFactureAchatAction
         $fournisseur = $factureAchat->fournisseur()->sharedLock()->firstOrFail();
 
         if ($fournisseur->trashed()) {
-            throw new LogicException("Le fournisseur « {$fournisseur->nom} » a été archivé : restaurez-le depuis la liste des fournisseurs avant de valider cette facture d'achat.");
+            throw new LogicException("Le fournisseur « {$fournisseur->nom} » a été archivé : sa restauration se demande dans l'espace de la société avant de valider cette facture d'achat.");
         }
 
         Produit::verrouillerPourLeStock($factureAchat->lignes()->pluck('produit_id'));

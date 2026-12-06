@@ -9,8 +9,12 @@ use App\Domain\Catalogue\Models\Service;
 use App\Domain\Contacts\Models\Client;
 use App\Domain\Contacts\Models\Fournisseur;
 use App\Domain\Contacts\Support\DoublonDUneFiche;
+use App\Domain\Tenancy\Enums\ActionAuditee;
 use App\Domain\Tenancy\Models\Magasin;
+use App\Domain\Tenancy\Models\Societe;
+use App\Domain\Tenancy\Services\JournalAudit;
 use App\Domain\Tenancy\Services\TenantContext;
+use App\Domain\Tenancy\Support\ValeurSimple;
 use App\Models\User;
 use Illuminate\Auth\Access\AuthorizationException;
 use Illuminate\Database\UniqueConstraintViolationException;
@@ -35,10 +39,17 @@ use LogicException;
  * fixer le prix de référence d'un nouveau service, fixer les prix (R2,
  * voir DerogationsDePrix). La fiche se crée à son nom (voir
  * OperateurCourant), dans le magasin actif (voir BelongsToMagasin) ; celle
- * d'un fournisseur nomme son auteur (voir Fournisseur::noterSonAuteur()). Un
- * SIRET de fournisseur ou un nom de service qu'une autre personne vient
- * d'enregistrer dans le magasin est refusé comme par la validation du
- * formulaire, jamais par une erreur de la base (voir DoublonDUneFiche).
+ * d'un fournisseur, fiche de la société, nomme son auteur et le magasin où
+ * elle naît (voir Fournisseur::noterSonAuteur()) et s'inscrit au journal
+ * d'audit, dans la chaîne de ce magasin : la ligne de la société se
+ * verrouille alors en tête de transaction, avant celle du magasin, dans
+ * l'ordre des verrous de l'application (société, magasin, auteur ; voir
+ * Societe::verrouillerAvantSonJournalDAudit()). Un SIRET de fournisseur
+ * ou un nom de service qu'une autre personne vient d'enregistrer, dans la
+ * société pour un fournisseur, dans le magasin pour un service, est
+ * refusé comme par la validation du formulaire, jamais par une erreur de
+ * la base (voir DoublonDUneFiche). Un fournisseur se crée aussi depuis
+ * l'espace de la société (voir GererLesFournisseursDeLaSocieteAction).
  */
 class CreerUneFicheAction
 {
@@ -47,6 +58,7 @@ class CreerUneFicheAction
     public function __construct(
         private readonly LecteurDesDroits $lecteur,
         private readonly OperateurCourant $operateur,
+        private readonly JournalAudit $journalAudit,
     ) {}
 
     /**
@@ -64,6 +76,11 @@ class CreerUneFicheAction
         try {
             return DB::transaction(function () use ($auteur, $classe, $attributs) {
                 $magasin = app(TenantContext::class)->magasin();
+
+                if ($classe === Fournisseur::class) {
+                    Societe::verrouillerAvantSonJournalDAudit(ValeurSimple::enEntier($magasin->getAttribute('societe_id')));
+                }
+
                 Magasin::query()->whereKey($magasin->getKey())->sharedLock()->firstOrFail()->verifierQuIlEstOuvert();
                 $compte = $this->lecteur->exigerSousVerrou($auteur, 'create', $magasin, $classe);
 
@@ -75,7 +92,15 @@ class CreerUneFicheAction
                     ? tap((new Fournisseur($attributs))->noterSonAuteur($compte))->save()
                     : $classe::query()->create($attributs));
 
-                return $fiche instanceof $classe ? $fiche : throw new LogicException(self::REFUS_CLASSE);
+                if (! $fiche instanceof $classe) {
+                    throw new LogicException(self::REFUS_CLASSE);
+                }
+
+                if ($fiche instanceof Fournisseur) {
+                    $this->journalAudit->inscrire(ActionAuditee::FournisseurCree, $compte, $magasin, null, $fiche->only(Fournisseur::CHAMPS_AUDITES), $fiche);
+                }
+
+                return $fiche;
             });
         } catch (UniqueConstraintViolationException $doublon) {
             throw DoublonDUneFiche::refus($classe, $doublon);

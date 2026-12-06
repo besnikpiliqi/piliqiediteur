@@ -1225,7 +1225,7 @@ class FactureAchatResourceTest extends TestCase
 
         Livewire::test(EditFactureAchat::class, ['record' => $factureAchat->getRouteKey()])
             ->call('save')
-            ->assertNotified('Le fournisseur « Grossiste fermé » a été archivé : restaurez-le depuis la liste des fournisseurs avant de corriger cette facture d\'achat.');
+            ->assertNotified('Le fournisseur « Grossiste fermé » a été archivé : sa restauration se demande dans l\'espace de la société avant de corriger cette facture d\'achat.');
 
         $this->assertSame(5, $produit->fresh()->stock_quantite);
     }

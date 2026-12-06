@@ -44,7 +44,13 @@ use InvalidArgumentException;
  *   tentatives automatiques, et la relancer (voir
  *   RelancerLaTransmissionAction), comme le propriétaire (décision de
  *   l'éditeur, Q-AUD3) ; jamais précochée. Connecter la plateforme reste
- *   au propriétaire seul.
+ *   au propriétaire seul ;
+ * - gérer les fournisseurs de la société : créer, modifier, archiver et
+ *   restaurer leurs fiches depuis la page « Fournisseurs » de l'espace de
+ *   la société, et y lire les achats et les avoirs des seuls magasins de
+ *   sa portée ; jamais précochée, jamais pour un cabinet ni pour un
+ *   expert-comptable de la société (voir FournisseurPolicy). Un magasin
+ *   crée et modifie une fiche, il ne l'archive ni ne la restaure jamais.
  */
 final class AutorisationsSociete
 {
@@ -58,12 +64,14 @@ final class AutorisationsSociete
 
     public const PLATEFORME_SUIVRE = 'societe.plateforme.suivre';
 
+    public const FOURNISSEURS_GERER = 'societe.fournisseurs.gerer';
+
     /**
      * @return list<string>
      */
     public static function toutes(): array
     {
-        return [self::MAGASINS_GERER, self::RESPONSABLES_NOMMER, self::PARAMETRES_GERER, self::ACCES_REDONNER, self::PLATEFORME_SUIVRE];
+        return [self::MAGASINS_GERER, self::RESPONSABLES_NOMMER, self::PARAMETRES_GERER, self::ACCES_REDONNER, self::PLATEFORME_SUIVRE, self::FOURNISSEURS_GERER];
     }
 
     /**
@@ -111,8 +119,8 @@ final class AutorisationsSociete
      * Le modèle des autorisations de société d'un nouvel administrateur :
      * gérer les magasins, décochable (voir CreerAdministrateurAction).
      * Nommer et retirer les responsables, redonner l'accès, les
-     * paramètres de la société et le suivi de la plateforme agréée se
-     * cochent à la main : un responsable a tous
+     * paramètres de la société, le suivi de la plateforme agréée et la
+     * gestion des fournisseurs de la société se cochent à la main : un responsable a tous
      * les droits de son magasin, et redonner l'accès d'un vendeur ou d'un
      * observateur ne se fait que si le propriétaire l'y autorise.
      *
@@ -157,6 +165,7 @@ final class AutorisationsSociete
             self::PARAMETRES_GERER => 'Paramètres de la société : identité légale, siège, TVA et fin d\'exercice (avec tous les magasins)',
             self::ACCES_REDONNER => 'Accès : redonner l\'accès aux vendeurs et aux observateurs de ses magasins (la personne présente choisit son mot de passe ; absente, il redevient son identifiant)',
             self::PLATEFORME_SUIVRE => 'Plateforme agréée : être prévenu d\'une facture de ses magasins que la plateforme n\'a pas reçue après toutes les tentatives automatiques, et la relancer',
+            self::FOURNISSEURS_GERER => 'Fournisseurs de la société : créer, modifier, archiver et restaurer leurs fiches depuis l\'espace de la société, et y voir les achats et les avoirs des magasins de sa portée',
         ];
     }
 }

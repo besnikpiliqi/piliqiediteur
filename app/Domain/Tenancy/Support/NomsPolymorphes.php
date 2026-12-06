@@ -12,6 +12,7 @@ use App\Domain\Catalogue\Models\Produit;
 use App\Domain\Charges\Models\Charge;
 use App\Domain\Charges\Models\CreditDeTva;
 use App\Domain\Charges\Models\TypeDeChargeDeLaSociete;
+use App\Domain\Contacts\Models\Fournisseur;
 use App\Domain\Demonstration\Models\Demonstration;
 use App\Domain\Facturation\Models\Avoir;
 use App\Domain\Facturation\Models\ClotureCaisse;
@@ -58,6 +59,7 @@ final class NomsPolymorphes
         'envoi_document' => EnvoiDocument::class,
         'facture' => Facture::class,
         'facture_achat' => FactureAchat::class,
+        'fournisseur' => Fournisseur::class,
         'inventaire_ouverture' => InventaireOuverture::class,
         'invitation_cabinet' => InvitationCabinet::class,
         'ligne_avoir' => LigneAvoir::class,

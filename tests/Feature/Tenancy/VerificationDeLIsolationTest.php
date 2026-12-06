@@ -5,6 +5,7 @@ namespace Tests\Feature\Tenancy;
 use App\Console\Commands\VerifierLIsolation;
 use App\Domain\Achats\Actions\CreerFactureAchatAction;
 use App\Domain\Achats\Models\FactureAchat;
+use App\Domain\Authorization\AutorisationsSociete;
 use App\Domain\Calendrier\Calendrier;
 use App\Domain\Catalogue\Models\Produit;
 use App\Domain\Contacts\Actions\ModifierUneFicheAction;
@@ -14,6 +15,7 @@ use App\Domain\Facturation\Actions\CreerFactureAction;
 use App\Domain\Facturation\Actions\EmettreFactureAction;
 use App\Domain\Facturation\Models\Facture;
 use App\Domain\Tenancy\Enums\RoleMagasin;
+use App\Domain\Tenancy\Enums\RoleSociete;
 use App\Domain\Tenancy\Isolation\ControlesDeLaBase;
 use App\Domain\Tenancy\Isolation\ControlesDeLApplication;
 use App\Domain\Tenancy\Isolation\ProblemeDIsolation;
@@ -344,6 +346,77 @@ class VerificationDeLIsolationTest extends TestCase
         DB::table('fournisseurs')->where('id', $partage->id)->update(['modifie_dans_magasin_id' => $premierBis->id]);
 
         $this->assertSame([], $this->problemesDe($this->controlesDeLaBase()->comptesCites()->problemes()));
+    }
+
+    /**
+     * Une fiche de fournisseur écrite dans l'espace de la société (magasin
+     * d'écriture nul) par son propriétaire, archivée et restaurée, ne pose
+     * aucun problème : ni le contrôle des fiches écrites hors d'un magasin,
+     * ni ceux des comptes cités, des magasins de la société ou des clés
+     * composées (une clé composée à magasin nul n'est pas contrôlée), ni la
+     * commande entière.
+     */
+    public function test_des_fournisseurs_ecrits_dans_l_espace_de_la_societe_ne_donnent_aucun_probleme(): void
+    {
+        [, , , $partage] = $this->deuxSocietesAvecLeursFournisseurs();
+        $this->archiverLeFournisseurDeLaSociete($partage);
+        $this->restaurerLeFournisseurDeLaSociete($partage);
+        $this->assertNull(DB::table('fournisseurs')->where('id', $partage->id)->value('modifie_dans_magasin_id'));
+
+        $controles = $this->controlesDeLaBase();
+
+        $this->assertSame([], $controles->fichesEcritesHorsDUnMagasin()->problemes());
+        $this->assertSame([], $controles->comptesCites()->problemes());
+        $this->assertSame([], $controles->magasinsDansLeurSociete()->problemes());
+        $this->assertSame([], $controles->clesComposees()->problemes());
+        $this->assertSame(0, Artisan::call('app:verifier-isolation'), Artisan::output());
+    }
+
+    /**
+     * Une fiche écrite hors d'un magasin au nom d'un compte qui ne gère pas
+     * les fournisseurs de la société (un membre, un administrateur non
+     * coché, un compte d'une autre société) ou sans aucun compte est
+     * signalée par la base, une fois par colonne fautive ; la base la
+     * refuserait (voir GardesDesCabinets::FOURNISSEURS_HORS_D_UN_MAGASIN),
+     * seule une écriture qui lève ses déclencheurs la produit.
+     */
+    public function test_une_fiche_de_fournisseur_ecrite_hors_d_un_magasin_par_un_compte_qui_ne_les_gere_pas_est_signalee_par_la_base(): void
+    {
+        [$premier, , $second, $partage] = $this->deuxSocietesAvecLeursFournisseurs();
+        $membre = $this->membre($premier, RoleMagasin::Responsable, null, ['name' => 'Léa']);
+        $administrateur = $this->administrateur($premier);
+        $etranger = $this->proprietaireDe($second);
+        $this->assertSame([], $this->controlesDeLaBase()->fichesEcritesHorsDUnMagasin()->problemes());
+
+        foreach ([
+            [$membre->id, 'un compte de rôle « '.RoleSociete::Membre->value.' »'],
+            [$administrateur->id, 'un compte de rôle « '.RoleSociete::Administrateur->value.' »'],
+            [$etranger->id, 'un compte de rôle « '.RoleSociete::Proprietaire->value.' »'],
+            [null, 'un compte de rôle « aucun compte »'],
+        ] as [$compte, $trouve]) {
+            $this->sansSesDeclencheurs('fournisseurs', fn () => DB::table('fournisseurs')->where('id', $partage->id)->update(['modifie_par' => $compte, 'modifie_dans_magasin_id' => null]));
+
+            $problemes = $this->problemesDe($this->controlesDeLaBase()->fichesEcritesHorsDUnMagasin()->problemes());
+
+            $this->assertSame([['SQL', 'fournisseurs', (string) $partage->id, $trouve]], $problemes);
+        }
+    }
+
+    /**
+     * L'administrateur coché « Gérer les fournisseurs de la société » est un
+     * auteur permis hors d'un magasin ; décoché, il est signalé.
+     */
+    public function test_l_administrateur_coche_est_un_auteur_permis_hors_d_un_magasin_et_decoche_il_est_signale(): void
+    {
+        [$premier, , , $partage] = $this->deuxSocietesAvecLeursFournisseurs();
+        $administrateur = $this->administrateur($premier, null, [AutorisationsSociete::FOURNISSEURS_GERER]);
+        $this->sansSesDeclencheurs('fournisseurs', fn () => DB::table('fournisseurs')->where('id', $partage->id)->update(['modifie_par' => $administrateur->id, 'modifie_dans_magasin_id' => null]));
+
+        $this->assertSame([], $this->controlesDeLaBase()->fichesEcritesHorsDUnMagasin()->problemes());
+
+        $this->sansSesDeclencheurs('autorisations_societe', fn () => DB::table('autorisations_societe')->where('user_id', $administrateur->id)->where('autorisation', AutorisationsSociete::FOURNISSEURS_GERER)->delete());
+
+        $this->assertSame([['SQL', 'fournisseurs', (string) $partage->id, 'un compte de rôle « '.RoleSociete::Administrateur->value.' »']], $this->problemesDe($this->controlesDeLaBase()->fichesEcritesHorsDUnMagasin()->problemes()));
     }
 
     public function test_un_compte_qui_verrait_les_fournisseurs_d_une_autre_societe_est_une_fuite_signalee(): void

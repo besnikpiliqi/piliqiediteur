@@ -5,7 +5,6 @@ namespace Tests\Feature\Filament;
 use App\Domain\Achats\Actions\CreerFactureAchatAction;
 use App\Domain\Achats\Models\FactureAchat;
 use App\Domain\Catalogue\Models\Produit;
-use App\Domain\Contacts\Actions\ArchiverUneFicheAction;
 use App\Domain\Contacts\Models\Fournisseur;
 use App\Domain\Tenancy\Models\Magasin;
 use App\Domain\Tenancy\Services\TenantContext;
@@ -130,8 +129,7 @@ class FournisseurDUneFactureAchatTest extends TestCase
         $autre = Fournisseur::factory()->create(['nom' => 'Grossiste de Villeurbanne']);
         $produit = Produit::factory()->create(['cmup_ht' => 20, 'taux_tva' => 20]);
         $brouillon = app(CreerFactureAchatAction::class)->handle(self::auteur(), $fournisseur, [['produit_id' => $produit->id, 'quantite' => 5]], ['date_facture' => '2026-10-09']);
-        $this->saisirDans($this->lyon1);
-        app(ArchiverUneFicheAction::class)->archiver($this->proprietaire, Fournisseur::query()->findOrFail($fournisseur->id));
+        $this->archiverLeFournisseurDeLaSociete($fournisseur);
         $this->saisirDans($this->lyon2);
 
         Livewire::test(CreateFactureAchat::class)

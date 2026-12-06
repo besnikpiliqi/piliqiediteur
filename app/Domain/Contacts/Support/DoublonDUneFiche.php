@@ -22,7 +22,7 @@ use LogicException;
  */
 final class DoublonDUneFiche
 {
-    public const SIRET_PRIS = 'Ce SIRET est déjà celui d\'un autre fournisseur de la société, peut-être archivé : affichez les fournisseurs archivés pour le restaurer.';
+    public const SIRET_PRIS = 'Ce SIRET est déjà celui d\'un autre fournisseur de la société, peut-être archivé : demandez à la société de le restaurer.';
 
     public const NOM_DE_SERVICE_PRIS = 'Un service de ce nom existe déjà dans le magasin : une autre personne vient de l\'enregistrer.';
 

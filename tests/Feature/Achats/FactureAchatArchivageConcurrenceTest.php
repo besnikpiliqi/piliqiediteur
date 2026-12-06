@@ -8,6 +8,7 @@ use App\Domain\Achats\Actions\ValiderFactureAchatAction;
 use App\Domain\Achats\Enums\StatutFactureAchat;
 use App\Domain\Catalogue\Models\Produit;
 use App\Domain\Contacts\Actions\ArchiverUneFicheAction;
+use App\Domain\Contacts\Actions\GererLesFournisseursDeLaSocieteAction;
 use App\Domain\Contacts\Models\Fournisseur;
 use App\Domain\Stock\Models\MouvementStock;
 use App\Domain\Tenancy\Models\Magasin;
@@ -26,7 +27,7 @@ use Tests\TestCase;
  * L'archivage d'un produit ou d'un fournisseur pendant la validation ou la
  * correction d'une facture d'achat qui les porte, chacun dans son
  * processus, sur une vraie base PostgreSQL. L'archivage verrouille la
- * fiche (voir ArchiverUneFicheAction) ; la validation et la correction
+ * fiche (voir ArchiverUneFicheAction et GererLesFournisseursDeLaSocieteAction) ; la validation et la correction
  * relisent sous verrou ce qu'elles contrôlent : le fournisseur sous un
  * verrou partagé, après la facture d'achat, puis ses produits, avant de
  * les dire au catalogue. Un archivage validé avant ces verrous fait
@@ -195,7 +196,9 @@ class FactureAchatArchivageConcurrenceTest extends TestCase
     }
 
     /**
-     * Le propriétaire archive la fiche, comme le bouton « Archiver ».
+     * Le propriétaire archive la fiche : un produit, depuis son magasin
+     * (le bouton « Archiver »), un fournisseur depuis l'espace de sa
+     * société, seul à l'archiver (la page « Fournisseurs »).
      *
      * @param  class-string<Produit|Fournisseur>  $classe
      */
@@ -203,7 +206,15 @@ class FactureAchatArchivageConcurrenceTest extends TestCase
     {
         $magasin = Magasin::query()->findOrFail($magasinId);
         app(TenantContext::class)->set($magasin);
+        $proprietaire = User::query()->whereKey($magasin->societe->proprietaire()->value('id'))->firstOrFail();
+        $fiche = $classe::query()->findOrFail($ficheId);
 
-        app(ArchiverUneFicheAction::class)->archiver(User::query()->whereKey($magasin->societe->proprietaire()->value('id'))->firstOrFail(), $classe::query()->findOrFail($ficheId));
+        if ($fiche instanceof Fournisseur) {
+            app(GererLesFournisseursDeLaSocieteAction::class)->archiver($proprietaire, $magasin->societe, $fiche);
+
+            return;
+        }
+
+        app(ArchiverUneFicheAction::class)->archiver($proprietaire, $fiche);
     }
 }

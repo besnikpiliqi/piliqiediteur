@@ -2,6 +2,7 @@
 
 namespace Tests\Feature\Filament;
 
+use App\Domain\Contacts\Actions\ArchiverUneFicheAction;
 use App\Domain\Contacts\Actions\ModifierUneFicheAction;
 use App\Domain\Contacts\Models\Fournisseur;
 use App\Domain\Contacts\Support\DoublonDUneFiche;
@@ -17,14 +18,15 @@ use Closure;
 use Filament\Facades\Filament;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Livewire\Livewire;
+use LogicException;
 use Tests\TestCase;
 
 /**
  * Un fournisseur est de la société, proposé dans chacun de ses magasins :
  * la base refuse deux fournisseurs de la société avec le même SIRET,
  * archivés compris, quel que soit le magasin qui les a écrits ; le
- * formulaire le dit clairement, et un fournisseur archivé se retrouve et
- * se restaure depuis la liste.
+ * formulaire le dit clairement ; un magasin crée et modifie un
+ * fournisseur, il ne l'archive ni ne le restaure jamais.
  */
 class FournisseurResourceTest extends TestCase
 {
@@ -267,12 +269,13 @@ class FournisseurResourceTest extends TestCase
     }
 
     /**
-     * Une fiche créée dans « Lyon 1 » s'ouvre, se modifie et s'archive
-     * depuis « Lyon 2 », pour toute la société ; elle garde son magasin de
-     * création et retient « Lyon 2 » comme magasin de sa dernière
-     * écriture.
+     * Une fiche créée dans « Lyon 1 » s'ouvre et se modifie depuis « Lyon
+     * 2 », pour toute la société ; elle garde son magasin de création et
+     * retient « Lyon 2 » comme magasin de sa dernière écriture. Sa page n'a
+     * aucune action d'archivage : un magasin n'archive jamais un
+     * fournisseur.
      */
-    public function test_un_fournisseur_d_un_autre_magasin_de_la_societe_se_modifie_et_s_archive_depuis_ce_magasin(): void
+    public function test_un_fournisseur_d_un_autre_magasin_de_la_societe_se_modifie_depuis_ce_magasin_sans_s_archiver(): void
     {
         [$lyon1, $lyon2] = $this->lyonEtSesDeuxMagasins();
         $fiche = $this->fournisseurCreeDans($lyon1, ['nom' => 'Grossiste Lyonnais', 'telephone' => null]);
@@ -280,19 +283,14 @@ class FournisseurResourceTest extends TestCase
 
         Livewire::test(EditFournisseur::class, ['record' => $fiche->getRouteKey()])
             ->assertSuccessful()
+            ->assertActionDoesNotExist('archiver')
             ->fillForm(['telephone' => '0400000000'])
             ->call('save')
             ->assertHasNoFormErrors();
 
         $modifiee = Fournisseur::query()->findOrFail($fiche->id);
         $this->assertSame(['0400000000', $lyon1->id, $lyon2->id], [$modifiee->telephone, $modifiee->cree_dans_magasin_id, $modifiee->modifie_dans_magasin_id]);
-
-        Livewire::test(EditFournisseur::class, ['record' => $fiche->getRouteKey()])
-            ->callAction('archiver')
-            ->assertNotified('Fournisseur archivé')
-            ->assertRedirect(FournisseurResource::getUrl('index'));
-
-        $this->assertSoftDeleted($fiche);
+        $this->assertNotSoftDeleted($fiche);
     }
 
     /**
@@ -338,76 +336,74 @@ class FournisseurResourceTest extends TestCase
     }
 
     /**
-     * Le texte de la confirmation d'archivage dit ce qui suit, sans parler
-     * d'un autre magasin : il ne contient pas le mot « magasin ».
+     * Le message du SIRET déjà pris est celui de l'éditeur, mot pour mot ; il
+     * ne nomme aucun magasin ni aucune autre société, même quand la fiche
+     * qui le porte a été écrite dans un autre magasin ou archivée.
      */
-    public function test_la_confirmation_d_archivage_dit_ce_qui_suit_sans_parler_des_autres_magasins(): void
+    public function test_le_refus_du_siret_pris_dit_de_demander_a_la_societe_sans_nommer_aucun_magasin(): void
     {
-        $this->connecterLeProprietaire();
-        $fournisseur = Fournisseur::factory()->create();
+        [$lyon1, $lyon2] = $this->lyonEtSesDeuxMagasins();
+        $this->fournisseurCreeDans($lyon1, ['siret' => '12121212000012']);
+        $this->dansLeMagasin($lyon2, $this->proprietaireDe($lyon2));
+        $message = 'Ce SIRET est déjà celui d\'un autre fournisseur de la société, peut-être archivé : demandez à la société de le restaurer.';
 
-        $texte = (string) Livewire::test(EditFournisseur::class, ['record' => $fournisseur->getRouteKey()])
-            ->instance()
-            ->getAction('archiver')
-            ->getModalDescription();
+        $page = Livewire::test(CreateFournisseur::class)
+            ->fillForm(['nom' => 'Grossiste B', 'siret' => '12121212000012'])
+            ->call('create')
+            ->assertHasFormErrors(['siret' => fn (array $reglesEnEchec, array $messages): bool => $messages === [$message]]);
 
-        $this->assertSame('Il ne sera plus proposé pour une nouvelle facture d\'achat, et une facture d\'achat en brouillon qui le porte ne se validera qu\'après sa restauration. Il reste sur ses factures et ses produits ; vous pourrez le restaurer depuis les fournisseurs archivés.', $texte);
-        $this->assertStringNotContainsStringIgnoringCase('magasin', $texte);
+        $this->assertSame($message, DoublonDUneFiche::SIRET_PRIS);
+        $this->assertStringNotContainsStringIgnoringCase('lyon', implode(' ', $page->errors()->get('data.siret')));
+        $this->assertStringNotContainsStringIgnoringCase('magasin', DoublonDUneFiche::SIRET_PRIS);
     }
 
     /**
-     * Archivé depuis sa page de modification, il quitte la liste.
+     * La page d'un fournisseur n'a aucun bouton « Archiver » : un magasin
+     * n'archive jamais un fournisseur, seule la société le fait.
      */
-    public function test_le_proprietaire_archive_un_fournisseur_depuis_sa_fiche(): void
+    public function test_la_page_d_un_fournisseur_n_offre_aucun_archivage(): void
     {
         $this->connecterLeProprietaire();
         $fournisseur = Fournisseur::factory()->create();
 
         Livewire::test(EditFournisseur::class, ['record' => $fournisseur->getRouteKey()])
-            ->callAction('archiver')
-            ->assertNotified('Fournisseur archivé')
-            ->assertRedirect(FournisseurResource::getUrl('index'));
-
-        $this->assertSoftDeleted($fournisseur);
-    }
-
-    public function test_un_fournisseur_archive_se_retrouve_et_se_restaure_depuis_la_liste(): void
-    {
-        $this->connecterLeProprietaire();
-        $fournisseur = Fournisseur::factory()->trashed()->create();
-
-        Livewire::test(ListFournisseurs::class)
-            ->assertCanNotSeeTableRecords([$fournisseur])
-            ->filterTable('trashed', false)
-            ->assertCanSeeTableRecords([$fournisseur])
-            ->assertTableActionHidden('edit', $fournisseur)
-            ->callTableAction('restore', $fournisseur);
+            ->assertSuccessful()
+            ->assertActionDoesNotExist('archiver');
 
         $this->assertNotSoftDeleted($fournisseur);
     }
 
     /**
-     * Sa page de modification ne trouve plus un fournisseur archivé (voir
-     * FournisseurPolicy::update()) : sa ligne n'y mène pas.
+     * Un fournisseur archivé par la société n'est plus proposé dans la
+     * liste, qui n'a ni filtre des archivés, ni « Restaurer », ni action
+     * groupée d'archivage : un magasin ne retrouve ni ne restaure une fiche
+     * archivée.
      */
-    public function test_la_ligne_d_un_fournisseur_archive_ne_mene_a_aucune_page(): void
+    public function test_la_liste_ne_montre_pas_les_fournisseurs_archives_et_n_offre_ni_archivage_ni_restauration(): void
     {
         $this->connecterLeProprietaire();
-        $fournisseur = Fournisseur::factory()->create();
+        $actif = Fournisseur::factory()->create();
         $archive = Fournisseur::factory()->trashed()->create();
 
-        $table = Livewire::test(ListFournisseurs::class)
-            ->filterTable('trashed', false)
-            ->instance()
-            ->getTable();
+        $page = Livewire::test(ListFournisseurs::class)
+            ->assertCanSeeTableRecords([$actif])
+            ->assertCanNotSeeTableRecords([$archive])
+            ->assertTableActionDoesNotExist('restore')
+            ->assertTableActionDoesNotExist('delete')
+            ->assertTableBulkActionDoesNotExist('delete');
+        $table = $page->instance()->getTable();
 
-        $this->assertSame(FournisseurResource::getUrl('edit', ['record' => $fournisseur]), $table->getRecordUrl($fournisseur));
-        $this->assertNull($table->getRecordUrl($archive));
+        $this->assertNull($table->getFilter('trashed'));
+        $this->assertSame([], $table->getFilters());
+        $this->assertSame([], $table->getBulkActions());
+        $this->assertSoftDeleted($archive);
     }
 
     /**
-     * Sans la permission d'archiver les fournisseurs, pas de restauration
-     * non plus : ni bouton, ni effet pour une requête forgée.
+     * Un observateur, qui voit les fournisseurs, ne restaure pas un
+     * fournisseur archivé : aucune action dans la liste, et la restauration
+     * demandée à l'action d'une fiche est refusée en disant que seule la
+     * société le fait.
      */
     public function test_un_observateur_ne_restaure_pas_un_fournisseur_archive(): void
     {
@@ -420,11 +416,10 @@ class FournisseurResourceTest extends TestCase
         $fournisseur = Fournisseur::factory()->trashed()->create();
 
         Livewire::test(ListFournisseurs::class)
-            ->filterTable('trashed', false)
-            ->assertTableActionHidden('restore', $fournisseur)
-            ->call('mountTableAction', 'restore', (string) $fournisseur->getKey())
-            ->call('callMountedTableAction');
+            ->assertCanNotSeeTableRecords([$fournisseur])
+            ->assertTableActionDoesNotExist('restore');
 
+        $this->assertThrows(fn () => app(ArchiverUneFicheAction::class)->restaurer($observateur, $fournisseur), LogicException::class, ArchiverUneFicheAction::REFUS_FOURNISSEUR);
         $this->assertSoftDeleted($fournisseur);
     }
 

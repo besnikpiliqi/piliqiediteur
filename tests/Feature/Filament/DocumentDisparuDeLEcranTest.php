@@ -66,9 +66,10 @@ use Tests\TestCase;
  *
  * De même pour la page de modification d'une fiche (un client, un
  * fournisseur, un produit) qu'une autre personne archive pendant qu'elle
- * est ouverte : son enregistrement est refusé, avec un message qui dit
- * de restaurer la fiche, la saisie restant à l'écran ; jamais une page
- * interdite, et rien ne s'écrit (voir EnregistreLesCorrectionsDeLaFiche).
+ * est ouverte (un fournisseur, par la société seule) : son
+ * enregistrement est refusé, avec un message qui dit de restaurer la
+ * fiche, la saisie restant à l'écran ; jamais une page interdite, et rien
+ * ne s'écrit (voir EnregistreLesCorrectionsDeLaFiche).
  */
 class DocumentDisparuDeLEcranTest extends TestCase
 {
@@ -227,7 +228,13 @@ class DocumentDisparuDeLEcranTest extends TestCase
         $avant = $fiche->getAttribute($champ);
         $ecran = $this->get($ressource::getUrl('edit', ['record' => $fiche], tenant: $this->magasin))->assertOk()->getContent();
         $instantane = $this->instantaneLivewire($ecran, app(ComponentRegistry::class)->getName($page));
-        app(ArchiverUneFicheAction::class)->archiver($this->responsable, $fiche->fresh());
+        $archivee = $fiche->fresh();
+
+        if ($archivee instanceof Fournisseur) {
+            $this->archiverLeFournisseurDeLaSociete($archivee);
+        } else {
+            app(ArchiverUneFicheAction::class)->archiver($this->responsable, $archivee);
+        }
 
         $reponse = $this->requeteLivewire($instantane, ["data.{$champ}" => $correction], 'save');
 

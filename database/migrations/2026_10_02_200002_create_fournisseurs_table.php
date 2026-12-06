@@ -37,13 +37,19 @@ return new class extends Migration
             // le client ne lui ouvre pas (voir
             // GardesDesCabinets::AUTEURS_DANS_UN_MAGASIN et
             // MAGASIN_DE_L_AUTEUR). Ces magasins ne se montrent que dans
-            // l'espace de la société.
+            // l'espace de la société. Nul veut dire « l'espace de la
+            // société » : une écriture faite hors d'un magasin, que la base
+            // n'accepte que du propriétaire ou d'un administrateur coché
+            // « Gérer les fournisseurs de la société » (voir
+            // GardesDesCabinets::FOURNISSEURS_HORS_D_UN_MAGASIN) ; la clé
+            // composée vers les magasins ne contrôle que les magasins non
+            // nuls.
             $table->foreignId('cree_par')->nullable()->constrained('users')->restrictOnDelete();
             $table->string('cree_par_nom')->nullable();
-            $table->unsignedBigInteger('cree_dans_magasin_id');
+            $table->unsignedBigInteger('cree_dans_magasin_id')->nullable();
             $table->foreignId('modifie_par')->nullable()->constrained('users')->restrictOnDelete();
             $table->string('modifie_par_nom')->nullable();
-            $table->unsignedBigInteger('modifie_dans_magasin_id');
+            $table->unsignedBigInteger('modifie_dans_magasin_id')->nullable();
             $table->timestamps();
             // Un fournisseur ne se supprime pas : il s'archive (voir
             // FournisseurResource), ses factures et ses produits le gardent,
@@ -63,10 +69,12 @@ return new class extends Migration
         });
 
         GardesDesCabinets::poserLesMagasinsOuverts('fournisseurs');
+        GardesDesCabinets::poser(GardesDesCabinets::FOURNISSEURS_HORS_D_UN_MAGASIN);
     }
 
     public function down(): void
     {
+        GardesDesCabinets::retirer(GardesDesCabinets::FOURNISSEURS_HORS_D_UN_MAGASIN);
         GardesDesCabinets::retirerLesMagasinsOuverts('fournisseurs');
         Schema::dropIfExists('fournisseurs');
     }

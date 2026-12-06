@@ -1,5 +1,11 @@
 # Registre de ce qui reste à trancher (D57)
 
+## 06/12/2026 : identité du fournisseur figée sur la facture d'achat (lot FOURNISSEURS-SOCIETE)
+
+- Onglet « À faire vérifier par un professionnel » (corps `9abd6603-2887`), rev 1220 → 1224 : ligne T123 (`mb4cajnjtng.2023105`) ajoutée à la fin du tableau « Achats, stock… » de l'expert-comptable (`mb4cajnjtng.243602`, après T118.4) : décision de Claude D76, l'identité du fournisseur (nom, SIRET, n° de TVA, adresse, pays) se fige sur la facture d'achat à sa validation, un avoir fournisseur reprend celle de sa facture (CGI ann. II art. 242 nonies A, LPF L102 B, CGI 271 II-1-a ; certitude sûre). Compteurs : 308 → 309 questions, expert-comptable 189 → 190, phrase « Où en est chacune » complétée (T123).
+- Écriture de Claude : à ne pas compter comme changement de l'éditeur à la prochaine surveillance.
+- Prochains numéros : **T124**, **P83**, **Q450**, **V244**.
+
 ## 28/11/2026 vers 16 h 15 (Paris) : date d'un paiement saisi après sa réception (lot DATE-PAIEMENT)
 
 - Décision de l'éditeur du 28/11/2026 vers 16 h 10 (Paris), dans la conversation, mot pour mot : « 1 oui, 2 conseil, 3 conseil, 4 conseil ». Détail qui fait foi : `../paiement-date/decisions-de-l-editeur.md` ; questions : § 4.4 de `../paiement-date/synthese.md` (synthèse du 23/11/2026) ; consigne dans `../historique/DIRECTIVES.md` (entrée du 28/11/2026).

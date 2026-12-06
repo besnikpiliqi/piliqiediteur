@@ -149,7 +149,11 @@ jobs:
           php tests/Qualite/qualite.php flux-temoin storage/qualite/psalm-temoin.json
 
   # Sécurité des dépendances : une faille connue d'un paquet du dépôt fait
-  # échouer la CI ; elle se corrige par la mise à jour du paquet.
+  # échouer cette tâche. Pendant le développement, ce rouge est une alerte :
+  # aucun lot ne le répare ni ne s'arrête pour lui, chacun le signale dans
+  # son compte rendu ; après la mise en production, la faille se corrige
+  # aussitôt par la mise à jour du paquet (décisions de l'éditeur du
+  # 06/12/2026, voir « Outillage »).
   audit:
     runs-on: ubuntu-24.04
 

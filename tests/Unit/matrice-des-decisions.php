@@ -5045,7 +5045,7 @@ return [
             ],
             'D53' => [
                 'decision' => 'Mise à jour des paquets : faille connue mise à jour aussitôt ; mises à jour mineures dans un lot dédié à chaque relance de la campagne ; version majeure sur décision de l\'éditeur.',
-                'remplacee' => 'Remplacée le 06/12/2026 (VERSIONS-06-12) : les paquets ne se mettent à jour qu\'à la fin du projet, ou quand l\'éditeur le demande, et tout se teste ; une faille connue se dit à l\'éditeur, qui décide.',
+                'remplacee' => 'Remplacée le 06/12/2026 (VERSIONS-06-12) : pendant le développement, aucun paquet ne se met à jour, sauf à la demande de l\'éditeur, et la faille d\'un paquet laisse l\'audit rouge, comme alerte, sans réparation ni blocage ; à la mise en production, tout se met à jour et se teste, puis les paquets restent toujours à jour.',
             ],
             'D54' => [
                 'decision' => 'Les paquets utiles s\'installent sans demander (sécurité, fiabilité, qualité, performances), s\'ils sont maintenus, compatibles, sans faille connue et sous licence compatible.',
@@ -5648,7 +5648,7 @@ return [
             ],
             '2.1-104' => [
                 'decision' => 'Message 03/11 vers 00 h 50 UTC (03/11) : Q-MAJ (failles aussitôt, mises à jour régulières à chaque relance de la campagne et avant la production, versions majeures sur décision) : « oui »',
-                'remplacee' => 'Remplacée le 06/12/2026 (VERSIONS-06-12) : les paquets ne se mettent à jour qu\'à la fin du projet, ou quand l\'éditeur le demande, et tout se teste ; une faille connue se dit à l\'éditeur, qui décide.',
+                'remplacee' => 'Remplacée le 06/12/2026 (VERSIONS-06-12) : pendant le développement, aucun paquet ne se met à jour, sauf à la demande de l\'éditeur, et la faille d\'un paquet laisse l\'audit rouge, comme alerte, sans réparation ni blocage ; à la mise en production, tout se met à jour et se teste, puis les paquets restent toujours à jour.',
             ],
             '2.1-105' => [
                 'decision' => 'Message 03/11 vers 00 h 55 UTC (03/11) : Captures : rangée d\'un produit choisi « très blanc brillant […] on voit presque rien » ; « changer la couleur belle et le texte soit visible »',
@@ -7234,17 +7234,17 @@ return [
         'Décisions de l\'éditeur du 28/11/2026 (nouvelle-session/historique/DIRECTIVES.md)' => [
             'VERSIONS-28-11' => [
                 'decision' => 'Le 28/11/2026 : « tu passe toujours au dernier version sans me demander mais avant passer tu analyse ces comportements » ; chaque paquet passe à sa dernière version, version majeure comprise, sans attendre l\'accord de l\'éditeur, après l\'analyse de ce qui change et la suite complète des tests, et l\'éditeur en est informé dans le compte rendu (CLAUDE.md, « Outillage »).',
-                'remplacee' => 'Remplacée le 06/12/2026 (VERSIONS-06-12) : plus aucune mise à jour avant la fin du projet, sauf à la demande de l\'éditeur ; la mise à jour de la fin passe toujours chaque paquet à sa dernière version, après l\'analyse de ce qui change, et teste tout.',
+                'remplacee' => 'Remplacée le 06/12/2026 (VERSIONS-06-12) : plus aucune mise à jour pendant le développement, sauf à la demande de l\'éditeur ; la mise à jour de la mise en production passe toujours chaque paquet à sa dernière version, après l\'analyse de ce qui change, et teste tout ; ensuite, les paquets restent toujours à jour.',
             ],
             'MODELES-28-11' => [
                 'decision' => 'Le 28/11/2026 : « tu utilises le modèle le plus adapté pour chaque tâche ou lot » ; Haiku pour les gestes mécaniques et les maquettes rapides, Sonnet pour le travail courant et les mises à jour de versions, Opus pour les plans, la TVA, l\'argent, la caisse sécurisée, l\'isolation et les points de droit (CLAUDE.md, protocole de rigueur, point 9).',
                 'hors_logiciel' => 'Façon de travailler : choix du modèle et de l\'effort des agents.',
             ],
         ],
-        'Décision de l\'éditeur du 06/12/2026 (conversation, vers 00 h 40 à Paris)' => [
+        'Décisions de l\'éditeur du 06/12/2026 (conversation, vers 00 h 40 et 01 h 10 à Paris)' => [
             'VERSIONS-06-12' => [
-                'decision' => 'Le 06/12/2026 : « les mis à jour des paquets se font juste à la fin du projet de PILIQI sauf si je demande de ma part. donc pas de mis a jour. les mis à jour se font à la fin et se teste tout » ; aucun lot ne met un paquet à jour avant la fin du projet, sauf à la demande de l\'éditeur ; une faille connue que signale l\'audit de la CI se dit à l\'éditeur, qui décide ; la mise à jour de la fin passe chaque paquet à sa dernière version, version majeure comprise, après l\'analyse de ce qui change, et teste tout (« Outillage » ; feuille de route, étape 15) ; elle remplace D53, 2.1-104 et VERSIONS-28-11.',
-                'hors_logiciel' => 'Entretien des dépendances : seul composer install installe les versions de composer.lock jusqu\'à la mise à jour de la fin du projet, dont la suite complète des tests et toute la suite en navigateur prouvent le passage.',
+                'decision' => 'Le 06/12/2026, vers 00 h 40 : « les mis à jour des paquets se font juste à la fin du projet de PILIQI sauf si je demande de ma part. donc pas de mis a jour. les mis à jour se font à la fin et se teste tout » ; puis vers 01 h 10 : « la ci rouge de github doit etre reparer uniquement si s agit du code qu\'on fait mais pas les paquets. donc tu ignore toujours ce genre de ci rouge. mais il doit etre alerté mais bloquer le travaille. donc tant que logiciel n\'est pas en production alors il n\'est pas en danger et c \'est pour ca pas besoin d etre à jours alors quand on est en developement. une fois le logiciel en production la oui toujours resté à jour » ; précisé le même soir : l\'alerte ne bloque pas le travail, la tâche d\'audit reste rouge, Dependabot s\'arrête jusqu\'à la mise en production. Pendant le développement, aucun paquet ne se met à jour, sauf à la demande de l\'éditeur, et une CI rouge ne se répare que quand elle vient du code de PILIQI : la faille d\'un paquet laisse l\'audit rouge, comme alerte, et chaque lot la signale en une ligne sans la réparer ni s\'arrêter ; à la mise en production, chaque paquet passe à sa dernière version, après l\'analyse de ce qui change, et tout se teste ; ensuite, les paquets restent toujours à jour (« Outillage » ; CLAUDE.md, protocole de rigueur, point 3 ; feuille de route, étape 15) ; elles remplacent D53, 2.1-104 et VERSIONS-28-11.',
+                'hors_logiciel' => 'Entretien des dépendances : seul composer install installe les versions de composer.lock pendant le développement ; l\'audit des dépendances de la CI alerte sans bloquer ; la mise à jour de la mise en production se prouve par la suite complète des tests et toute la suite en navigateur.',
             ],
         ],
     ],

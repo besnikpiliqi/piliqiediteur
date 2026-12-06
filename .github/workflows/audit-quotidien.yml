@@ -5,7 +5,9 @@ name: Audit quotidien des dépendances
 # GitHub ne lance une tâche planifiée que depuis la branche par défaut
 # (main), d'où ce flux, copié à l'identique sur main, qui extrait la
 # branche de travail. Une faille connue fait échouer la tâche, et GitHub
-# prévient ; elle se corrige par la mise à jour du paquet, dans un lot.
+# prévient : pendant le développement, c'est une alerte, qu'aucun lot ne
+# répare ; après la mise en production, la faille se corrige aussitôt par
+# la mise à jour du paquet (décisions de l'éditeur du 06/12/2026).
 on:
   schedule:
     - cron: '17 5 * * *'

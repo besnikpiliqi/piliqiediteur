@@ -110,6 +110,17 @@ function fournisseursSeLitEnClairEtEnSombre(Navigation $onglet): void
 }
 
 /**
+ * Le sélecteur d'un lien visible de ce nom exact, comme le lit un lecteur
+ * d'écran : « :text-is() » de Playwright ne retient que l'élément qui porte
+ * lui-même le texte, jamais le lien ou le bouton de Filament dont
+ * l'étiquette est dans un élément enfant.
+ */
+function fournisseursLien(string $nom): string
+{
+    return 'internal:role=link[name='.Navigation::texte($nom).'s]';
+}
+
+/**
  * Le nombre d'éléments de la page qui répondent à ce sélecteur.
  */
 function fournisseursCompte(Navigation $onglet, string $selecteur): int
@@ -215,8 +226,8 @@ test('un magasin n’archive ni ne restaure un fournisseur, et sa fiche ne dit r
 
     $onglet->aller('/app/'.$societe->magasin->uuid.'/fournisseurs/'.$nord->id)->voir('Achats dans ce magasin');
 
-    expect(fournisseursCompte($onglet, 'button:text-is("Archiver")'))->toBe(0)
-        ->and(fournisseursCompte($onglet, 'button:text-is("Restaurer")'))->toBe(0);
+    expect(fournisseursCompte($onglet, Navigation::bouton('Archiver')))->toBe(0)
+        ->and(fournisseursCompte($onglet, Navigation::bouton('Restaurer')))->toBe(0);
     $onglet->nePasVoir('Boutique de la Gare')->nePasVoir('Créée le')->nePasVoir('dernière modification');
 });
 
@@ -413,10 +424,10 @@ test('le propriétaire lit la fiche d’un fournisseur de la société, ses acha
     expect(fournisseursLu($societe, 'Grossiste du Nord')->trashed())->toBeTrue();
 
     $onglet->aller($espace.'/fournisseurs/'.$nord->id)->voir('Boutique de la Gare');
-    expect(fournisseursCompte($onglet, 'a:text-is("Boutique de la Gare")'))->toBe(0)
-        ->and(fournisseursCompte($onglet, 'button:text-is("Modifier"), a:text-is("Modifier")'))->toBe(1)
-        ->and(fournisseursCompte($onglet, 'button:text-is("Archiver")'))->toBe(0)
-        ->and(fournisseursCompte($onglet, 'button:text-is("Restaurer")'))->toBe(1);
+    expect(fournisseursCompte($onglet, fournisseursLien('Boutique de la Gare')))->toBe(0)
+        ->and(fournisseursCompte($onglet, Navigation::bouton('Modifier')) + fournisseursCompte($onglet, fournisseursLien('Modifier')))->toBe(1)
+        ->and(fournisseursCompte($onglet, Navigation::bouton('Archiver')))->toBe(0)
+        ->and(fournisseursCompte($onglet, Navigation::bouton('Restaurer')))->toBe(1);
     fournisseursSeLitEnClairEtEnSombre($onglet);
 
     $onglet->cliquerSurLeLien('Modifier')
@@ -430,7 +441,7 @@ test('le propriétaire lit la fiche d’un fournisseur de la société, ses acha
     $onglet->aller($espace.'/fournisseurs/'.$nord->id)->voir('Douai');
     $onglet->cliquerSur('Restaurer')->voir('Fournisseur restauré.')->fermerLesAvis();
     expect(fournisseursLu($societe, 'Grossiste du Nord')->trashed())->toBeFalse()
-        ->and(fournisseursCompte($onglet, 'button:text-is("Archiver")'))->toBe(1);
+        ->and(fournisseursCompte($onglet, Navigation::bouton('Archiver')))->toBe(1);
 });
 
 test('l’administrateur coché « Gérer les fournisseurs de la société » d’une seule boutique ne voit ni le nom ni les chiffres de l’autre, et son menu ne montre que « Fournisseurs »', function () {

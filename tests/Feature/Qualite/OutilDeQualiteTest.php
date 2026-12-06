@@ -171,12 +171,13 @@ class OutilDeQualiteTest extends TestCase
 
     /**
      * Larastan, les seuils et l'analyse des flux de Psalm avec son témoin
-     * passent à chaque envoi et à chaque demande de fusion (décision de
-     * l'éditeur du 13/11/2026) : ni leurs tâches ni aucune de leurs étapes
-     * n'ont de condition ou d'échec permis (voir conditionsDesAnalyses()),
-     * et la base des seuils est le commit d'avant l'envoi ou la base de la
-     * demande de fusion. La couverture et la mutation restent à la main
-     * jusqu'à l'étape 15.
+     * passent à chaque envoi (décision de l'éditeur du 13/11/2026), en une
+     * seule course, jamais une seconde pour une demande de fusion (décision
+     * de l'éditeur du 06/12/2026 : le dépôt est privé et ses minutes sont
+     * comptées) : ni leurs tâches ni aucune de leurs étapes n'ont de
+     * condition ou d'échec permis (voir conditionsDesAnalyses()), et la base
+     * des seuils est le commit d'avant l'envoi. La couverture et la mutation
+     * restent à la main jusqu'à l'étape 15.
      */
     public function test_l_analyse_statique_et_l_analyse_des_flux_passent_a_chaque_envoi(): void
     {
@@ -185,12 +186,12 @@ class OutilDeQualiteTest extends TestCase
         $seuils = array_values(array_filter($ci['jobs']['analyse']['steps'], fn (array $etape): bool => ($etape['name'] ?? '') === 'Seuils qui ne baissent pas'))[0];
 
         $this->assertArrayHasKey('push', $ci['on']);
-        $this->assertArrayHasKey('pull_request', $ci['on']);
+        $this->assertArrayNotHasKey('pull_request', $ci['on']);
         $this->assertSame([], self::conditionsDesAnalyses((string) file_get_contents(self::CI)));
 
         $this->assertStringContainsString('vendor/bin/phpstan analyse', $commandes('analyse'));
         $this->assertStringContainsString('php tests/Qualite/qualite.php seuils', $commandes('analyse'));
-        $this->assertSame("\${{ github.event_name == 'pull_request' && github.event.pull_request.base.sha || github.event.before }}", $seuils['env']['BASE']);
+        $this->assertSame('${{ github.event.before }}', $seuils['env']['BASE']);
         $this->assertStringContainsString('git cat-file -e "$BASE:tests/Qualite/seuils.json"', $seuils['run']);
         $this->assertStringContainsString('psalm --taint-analysis', $commandes('flux'));
         $this->assertStringContainsString('php tests/Qualite/qualite.php flux storage/qualite/psalm.json', $commandes('flux'));

@@ -7,9 +7,12 @@ paths:
 
 Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce thème s'ajoute ici, courte et claire, sans la discussion qui l'a amenée.
 
-## Décisions de l'éditeur
+## Façon de travailler
 
 - Démonstrations : seulement à la demande de l'éditeur, ni montrer le logiciel qui tourne, ni travail sur le site de démonstration. Le code de la démonstration reste tel quel ; la tâche « Bases modèles de la démonstration » de la CI ne tourne qu'à la main.
+
+## Décisions de l'éditeur
+
 - Copie de démonstration : une base PostgreSQL par copie.
   - Une société modèle fictive par type d'activité (« Commerce ou atelier », « Services, sans vente d'articles », « Cabinet d'expertise comptable »), remplie par le semis (vraies actions, fournisseurs factices) avec les cas de son type. Chaque nuit, le site de démonstration refait ces trois bases modèles, et seulement elles, jamais une copie ; chacune ne sert qu'avec zéro problème d'isolation et son registre fiscal vérifié.
   - Une base modèle ne contient jamais une société qu'aucun compte de la copie ne peut ouvrir : Maison Ferrand seule (avec son magasin de Fort-de-France, à l'heure et aux taux de la Martinique), Conseil Vasseur seule, ou le cabinet Martin et ses clients, qui ne s'ouvrent que depuis son espace. Un geste qui relie deux sociétés de types différents y devient son équivalent dans une seule société (Maison Ferrand y déclare son expert-comptable au lieu d'être liée au cabinet).

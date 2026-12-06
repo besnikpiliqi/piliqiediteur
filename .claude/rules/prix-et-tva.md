@@ -12,10 +12,12 @@ paths:
 
 Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce thème s'ajoute ici, courte et claire, sans la discussion qui l'a amenée.
 
-## Décisions de l'éditeur
+## Façon de travailler
 
 - Lois fiscales : tout code de fiscalité, de finances ou de TVA suit les lois en vigueur, cherchées sur Internet (Légifrance, BOFiP, impots.gouv.fr), avec la source citée dans le plan.
   - Une loi à venir déjà publiée s'applique d'elle-même à sa date (table datée).
+
+## Décisions de l'éditeur
 
 - Prix et TVA des ventes : seul le prix de vente TTC est un prix arrondi, une seule fois, quand la facture d'achat ou l'inventaire d'ouverture enregistre le produit.
   - Arrondi du prix de vente

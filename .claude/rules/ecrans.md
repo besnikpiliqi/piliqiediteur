@@ -10,9 +10,12 @@ paths:
 
 Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce thème s'ajoute ici, courte et claire, sans la discussion qui l'a amenée.
 
-## Décisions de l'éditeur
+## Façon de travailler
 
 - Images des écrans : pas de maquette. Claude propose une image de chaque écran, conçu de la façon la plus performante pour ses besoins ; l'éditeur décide si elle est bonne ; l'écran ne se code qu'une fois son image acceptée, et comme elle.
+
+## Décisions de l'éditeur
+
 - Écrans : une erreur métier s'affiche partout en alerte claire, en français, qui dit pourquoi le geste est refusé, jamais en erreur technique.
   - Le champ en cours de frappe n'est jamais réécrit ; les champs voisins se calculent en direct.
   - Un geste d'écran qui ne change que l'affichage de données déjà présentes dans la page (choisir un mois, déplier, replier, ouvrir « Voir les chiffres ») n'appelle jamais le serveur ni la base : la page contient déjà ce qu'il montre.

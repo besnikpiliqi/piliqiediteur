@@ -483,6 +483,9 @@ class MagasinsOuvertsAuCabinetTest extends TestCase
      * attente, n'ouvrent plus aucun magasin du client : la base refuse
      * leurs insertions et leurs modifications de fiches de fournisseur,
      * et l'action refuse le geste par leurs droits ; rien ne s'écrit.
+     * Les gardes différées de la déclaration jouent avant que ses
+     * déclencheurs soient désactivés : PostgreSQL refuse de modifier une
+     * table qui a encore des contrôles différés en attente.
      */
     public function test_un_collaborateur_sans_lien_actif_ou_un_expert_comptable_dont_la_declaration_a_pris_fin_n_ecrit_aucune_fiche(): void
     {
@@ -523,6 +526,7 @@ class MagasinsOuvertsAuCabinetTest extends TestCase
         DB::beginTransaction();
 
         try {
+            DB::statement('SET CONSTRAINTS ALL IMMEDIATE');
             DB::statement('ALTER TABLE liens_cabinet DISABLE TRIGGER USER');
             DB::table('liens_cabinet')->where('id', $declaration->id)->update(['etat' => EtatDuLien::Termine->value]);
             $this->assertFalse($marc->fresh()->peutOuvrir($paris));

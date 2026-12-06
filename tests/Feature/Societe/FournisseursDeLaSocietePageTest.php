@@ -1204,6 +1204,17 @@ class FournisseursDeLaSocietePageTest extends TestCase
         ];
     }
 
+    /**
+     * Les mêmes situations de lecture seule, sans le message : un écran n'en
+     * montre aucun, puisqu'il n'offre plus aucun geste d'écriture.
+     *
+     * @return array<string, array{string}>
+     */
+    public static function situationsEnLectureSeule(): array
+    {
+        return array_map(static fn (array $cas): array => [$cas[0]], self::societesEnLectureSeule());
+    }
+
     private function passerLaSocieteEnLectureSeule(string $situation): void
     {
         match ($situation) {
@@ -1222,7 +1233,7 @@ class FournisseursDeLaSocietePageTest extends TestCase
      * « Archiver » et « Restaurer » n'y sont plus, la page de modification
      * est refusée, et une requête forgée n'écrit rien.
      */
-    #[DataProvider('societesEnLectureSeule')]
+    #[DataProvider('situationsEnLectureSeule')]
     public function test_une_societe_en_lecture_seule_se_consulte_sans_aucun_bouton_d_ecriture(string $situation): void
     {
         $comptes = [$this->proprietaire(), $this->administrateurQuiGere()];

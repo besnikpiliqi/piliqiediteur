@@ -24,7 +24,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Fenêtre « Ajouter une charge »
     - La pièce (PDF, JPEG, PNG) est contrôlée comme une pièce du fournisseur, facultative au dépôt, obligatoire pour valider : une TVA ne se déduit pas sans pièce.
     - Le type : la liste de PILIQI, que la société complète de ses types, par son propriétaire ou l'administrateur coché, jamais par le comptable, qui ne touche pas non plus aux types « habituels », réglages de la société ; un type qu'aucune charge ne porte se supprime, un type qui sert s'archive.
-    - Le fournisseur : texte libre ou un fournisseur de la société, sans fiche nouvelle.
+    - Le fournisseur : texte libre ou un fournisseur de la société, sans fiche nouvelle ; une société sans magasin n'a que le texte libre.
     - Le n° et la date de la pièce, la date de paiement, le magasin, l'autoliquidation d'un fournisseur établi hors de France, une note.
     - Le mois de TVA est proposé, et suivi en direct tant que personne ne l'a changé, fixé par qui valide ; le client le voit sans l'écrire, comme la TVA déductible proposée de chaque ligne.
     - Une ligne par taux (20 %, 10 %, 8,5 %, 5,5 %, 2,1 %, 0 % ou sans TVA) : la TVA (HT × taux, arrondie une fois) et le TTC se calculent depuis le HT, se recopient de la pièce à un centime près sans question, au-delà après une confirmation qui marque la ligne « TVA à vérifier ».

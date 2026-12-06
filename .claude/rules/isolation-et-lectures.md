@@ -18,7 +18,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
 
 ## Produit
 
-- Chaque société est strictement isolée des autres, et dans une société chaque magasin est strictement isolé (`BelongsToMagasin` + `MagasinScope`) : aucun client, produit, fournisseur, service, document, stock, caisse ni réglage local n'est jamais partagé ni mélangé entre magasins, ni copié d'une société à une autre.
+- Chaque société est strictement isolée des autres, et dans une société chaque magasin est strictement isolé (`BelongsToMagasin` + `MagasinScope`) : aucun client, produit, service, document, stock, caisse ni réglage local n'est jamais partagé ni mélangé entre magasins, ni copié d'une société à une autre. Les fournisseurs sont ceux de la société (`BelongsToSociete`), partagés par ses magasins : aucun écran ni aucun message d'un magasin ne montre l'achat d'un autre magasin chez un fournisseur.
 - Le site réel et le site de démonstration ne lisent jamais la base de l'autre.
   - Du site réel vers le site de démonstration ne passent que des messages signés : créer une copie de tel type, avec telle empreinte de lien, jusqu'à telle date ; renouveler le lien ; recommencer ; supprimer ; donner l'état d'une copie ; et le billet d'entrée signé du bouton du propriétaire.
   - Du site de démonstration, le site réel ne lit que son état général signé, sans aucune donnée d'une copie.
@@ -64,7 +64,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - dans l'espace d'un cabinet vérifié et actif, sur la page d'un client lié, pour son propriétaire et le collaborateur à qui ce client est confié, des magasins que le client lui ouvre, selon les consultations qu'il lui accorde.
   - Charges de la société (voir « Charges et TVA »), lues par sa société et limitées aux colonnes nommées :
     - dans l'espace d'un cabinet vérifié et actif, pour son propriétaire et le collaborateur à qui le client est confié, celles de « Toute la société » et des magasins d'un client lié qui lui accorde « Charges : voir, ajouter, saisir et valider », avec leurs pièces ;
-    - pour l'expert-comptable déclaré, celles de sa société et des magasins de sa déclaration, sous la même autorisation, avec, pour proposer le fournisseur d'une charge, le seul nom des fournisseurs des magasins que la personne voit ;
+    - pour l'expert-comptable déclaré, celles de sa société et des magasins de sa déclaration, sous la même autorisation, avec, pour proposer le fournisseur d'une charge, le seul nom des fournisseurs de la société ;
     - pour éviter un doublon, l'existence dans la société d'une charge du même fournisseur avec le même numéro de pièce, ou du même fournisseur, du même mois et du même TTC, sans rien dire de cette charge.
   - Déclarations du crédit de TVA de la société (voir « Charges et TVA »), lues par sa société et limitées aux colonnes nommées :
     - dans l'espace d'un cabinet vérifié et actif, pour son propriétaire et le collaborateur à qui le client est confié, celles d'un client lié qui lui accorde « Charges : voir, ajouter, saisir et valider », et, au tableau de bord du cabinet, avec le type d'activité, le régime de TVA, l'appartenance à un assujetti unique et la date d'arrivée dans PILIQI de chacun de ces clients, le seul fait que la plus récente attend sa vérification ;

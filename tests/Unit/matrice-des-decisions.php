@@ -7259,6 +7259,10 @@ return [
                 'decision' => 'La tâche « Bases modèles de la démonstration » de la CI ne tourne qu\'à la main ; le code de la démonstration reste tel quel.',
                 'hors_logiciel' => 'Façon de faire tourner la CI : une tâche lancée à la main tant que les démonstrations sont désactivées.',
             ],
+            'FOURNISSEURS-SOCIETE-06-12' => [
+                'decision' => 'Les fournisseurs sont ceux de la société, jamais d\'un magasin : le fournisseur facture la société, qui fait livrer l\'achat à un magasin ; ils se proposent d\'eux-mêmes dans chaque magasin, toute personne autorisée à gérer les fournisseurs dans un magasin crée et modifie la fiche pour toute la société, au journal d\'audit, le SIRET est unique dans la société, et la fiche ne montre dans un magasin que ses propres achats et avoirs fournisseur. La plateforme agréée reste liée à la société, chaque magasin avec son adresse de réception SIREN_SIRET. Produits, stock, coût moyen et prix de vente restent ceux de chaque magasin. Une société sans magasin n\'a aucune fiche de fournisseur, et ses charges nomment leur fournisseur en texte libre.',
+                'a_venir' => 'Lot FOURNISSEURS-SOCIETE de l\'étape 1 de la feuille de route : le code tient encore les fournisseurs par magasin.',
+            ],
         ],
     ],
 ];

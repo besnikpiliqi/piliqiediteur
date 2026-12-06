@@ -646,6 +646,7 @@ class TenantIsolationTest extends TestCase
             'facture d\'achat, modification' => [FactureAchatResource::class, 'edit', static fn (): Model => FactureAchat::factory()->create()],
             'facture, détail' => [FactureResource::class, 'view', static fn (): Model => Facture::factory()->create()],
             'facture, modification' => [FactureResource::class, 'edit', static fn (): Model => Facture::factory()->create()],
+            'fournisseur d\'une autre société, détail' => [FournisseurResource::class, 'view', static fn (): Model => Fournisseur::factory()->create()],
             'fournisseur d\'une autre société, modification' => [FournisseurResource::class, 'edit', static fn (): Model => Fournisseur::factory()->create()],
             'inventaire d\'ouverture, détail' => [InventaireOuvertureResource::class, 'view', static fn (): Model => InventaireOuverture::factory()->create()],
             'inventaire d\'ouverture, modification' => [InventaireOuvertureResource::class, 'edit', static fn (): Model => InventaireOuverture::factory()->create()],

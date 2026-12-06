@@ -994,7 +994,10 @@ return [
         'champ:facture_achat_id' => ['lot' => 'NAV-3', 'tests' => [
             'tests/Browser/AvoirsFournisseurTest.php › le responsable ouvre et ferme deux fois la fenêtre « Créer un avoir fournisseur » sans erreur',
         ]],
-        'champ:fournisseur_id' => ['lot' => 'NAV-3', 'tests' => []],
+        'champ:fournisseur_id' => ['lot' => 'NAV-3', 'tests' => [
+            'tests/Browser/Parcours/FournisseursDeLaSocieteTest.php › le responsable crée un fournisseur depuis la facture d’achat, dans la fenêtre « Nouveau fournisseur », qui reste ouverte devant un SIRET déjà pris',
+            'tests/Browser/Parcours/FournisseursDeLaSocieteTest.php › un compte qui n’a pas le droit de créer un fournisseur n’a pas le bouton « + » de la facture d’achat',
+        ]],
         'champ:montant_ht' => ['lot' => 'NAV-3', 'tests' => [
             'tests/Browser/Parcours/TvaDesAchatsTest.php › le HT de la note d’avoir tapé aussitôt après la quantité reste tel quel, et la TVA proposée le suit',
             'tests/Browser/Parcours/TvaDesAchatsTest.php › le responsable crée un avoir fournisseur depuis la fiche d’une facture d’achat avec le HT et la TVA de la note d’avoir, et confirme leur écart',
@@ -1401,6 +1404,13 @@ return [
             'tests/Browser/Balayage/BalayageDuMagasinParLaSocieteTest.php › l’administrateur autorisé à vendre ouvre chaque page et chaque action du magasin sans erreur',
             'tests/Browser/Balayage/BalayageDuMagasinParLaSocieteTest.php › l’administrateur sans la vente ouvre chaque page et chaque action du magasin sans erreur',
             'tests/Browser/Balayage/BalayageDuMagasinParSonEquipeTest.php › le responsable ouvre chaque page et chaque action du magasin sans erreur',
+            'tests/Browser/Parcours/FournisseursDeLaSocieteTest.php › le responsable cherche un fournisseur, ouvre sa fiche, suit le numéro d’un achat et revient, puis modifie la fiche depuis sa liste et depuis la fiche',
+        ]],
+        'action:view' => ['lot' => 'NAV-3', 'tests' => [
+            'tests/Browser/Parcours/FournisseursDeLaSocieteTest.php › le responsable cherche un fournisseur, ouvre sa fiche, suit le numéro d’un achat et revient, puis modifie la fiche depuis sa liste et depuis la fiche',
+        ]],
+        'lien:numero' => ['lot' => 'NAV-3', 'tests' => [
+            'tests/Browser/Parcours/FournisseursDeLaSocieteTest.php › le responsable cherche un fournisseur, ouvre sa fiche, suit le numéro d’un achat et revient, puis modifie la fiche depuis sa liste et depuis la fiche',
         ]],
         'recherche' => ['lot' => 'NAV-3', 'tests' => [
             'tests/Browser/Balayage/BalayageDuMagasinParLaSocieteTest.php › le propriétaire ouvre chaque page et chaque action du magasin sans erreur',
@@ -1410,6 +1420,7 @@ return [
             'tests/Browser/Balayage/BalayageDuMagasinParLeCabinetTest.php › le propriétaire du cabinet lié ouvre chaque page et chaque action du magasin de son client sans erreur',
             'tests/Browser/Balayage/BalayageDuMagasinParSonEquipeTest.php › le responsable ouvre chaque page et chaque action du magasin sans erreur',
             'tests/Browser/Balayage/BalayageDuMagasinParSonEquipeTest.php › l’observateur ouvre chaque page et chaque action du magasin sans erreur',
+            'tests/Browser/Parcours/FournisseursDeLaSocieteTest.php › le responsable cherche un fournisseur, ouvre sa fiche, suit le numéro d’un achat et revient, puis modifie la fiche depuis sa liste et depuis la fiche',
         ]],
     ],
     'app/Filament/App/Resources/FournisseurResource/Pages/CreateFournisseur.php' => [
@@ -1443,6 +1454,14 @@ return [
             'tests/Browser/Balayage/BalayageDuMagasinParLeCabinetTest.php › le propriétaire du cabinet lié ouvre chaque page et chaque action du magasin de son client sans erreur',
             'tests/Browser/Balayage/BalayageDuMagasinParSonEquipeTest.php › le responsable ouvre chaque page et chaque action du magasin sans erreur',
             'tests/Browser/Balayage/BalayageDuMagasinParSonEquipeTest.php › l’observateur ouvre chaque page et chaque action du magasin sans erreur',
+        ]],
+    ],
+    'app/Filament/App/Resources/FournisseurResource/Pages/ViewFournisseur.php' => [
+        'action:edit' => ['lot' => 'NAV-3', 'tests' => [
+            'tests/Browser/Parcours/FournisseursDeLaSocieteTest.php › le responsable cherche un fournisseur, ouvre sa fiche, suit le numéro d’un achat et revient, puis modifie la fiche depuis sa liste et depuis la fiche',
+        ]],
+        'page' => ['lot' => 'NAV-3', 'tests' => [
+            'tests/Browser/Parcours/FournisseursDeLaSocieteTest.php › le responsable cherche un fournisseur, ouvre sa fiche, suit le numéro d’un achat et revient, puis modifie la fiche depuis sa liste et depuis la fiche',
         ]],
     ],
     'app/Filament/App/Resources/InventaireOuvertureResource.php' => [
@@ -2255,6 +2274,59 @@ return [
             'tests/Browser/Balayage/BalayageDeLEspaceDeLaSocieteTest.php › le propriétaire ouvre chaque page et chaque action de l’espace de sa société sans erreur',
             'tests/Browser/Balayage/BalayageDeLEspaceDeLaSocieteTest.php › l’administrateur qui a toutes les autorisations de société ouvre chaque page et chaque action de l’espace sans erreur',
             'tests/Browser/Balayage/BalayageDeLEspaceDeLaSocieteTest.php › l’administrateur sans autorisation de société ouvre chaque page et chaque action de l’espace sans erreur',
+        ]],
+    ],
+    'app/Filament/Societe/Resources/FournisseurDeLaSocieteResource.php' => [
+        'action:archiver' => ['lot' => 'NAV-4', 'tests' => [
+            'tests/Browser/Parcours/FournisseursDeLaSocieteTest.php › le propriétaire crée, cherche, modifie, archive et restaure un fournisseur depuis la page « Fournisseurs » de l’espace de la société',
+            'tests/Browser/Parcours/FournisseursDeLaSocieteTest.php › le propriétaire lit la fiche d’un fournisseur de la société, ses achats par magasin et ses totaux, suit le lien d’un magasin, puis la modifie, l’archive et la restaure',
+        ]],
+        'action:edit' => ['lot' => 'NAV-4', 'tests' => [
+            'tests/Browser/Parcours/FournisseursDeLaSocieteTest.php › le propriétaire crée, cherche, modifie, archive et restaure un fournisseur depuis la page « Fournisseurs » de l’espace de la société',
+        ]],
+        'action:restaurer' => ['lot' => 'NAV-4', 'tests' => [
+            'tests/Browser/Parcours/FournisseursDeLaSocieteTest.php › le propriétaire crée, cherche, modifie, archive et restaure un fournisseur depuis la page « Fournisseurs » de l’espace de la société',
+            'tests/Browser/Parcours/FournisseursDeLaSocieteTest.php › le propriétaire lit la fiche d’un fournisseur de la société, ses achats par magasin et ses totaux, suit le lien d’un magasin, puis la modifie, l’archive et la restaure',
+        ]],
+        'action:view' => ['lot' => 'NAV-4', 'tests' => [
+            'tests/Browser/Parcours/FournisseursDeLaSocieteTest.php › le propriétaire crée, cherche, modifie, archive et restaure un fournisseur depuis la page « Fournisseurs » de l’espace de la société',
+        ]],
+        'filtre:trashed' => ['lot' => 'NAV-4', 'tests' => [
+            'tests/Browser/Parcours/FournisseursDeLaSocieteTest.php › le propriétaire crée, cherche, modifie, archive et restaure un fournisseur depuis la page « Fournisseurs » de l’espace de la société',
+        ]],
+        'lien:magasin' => ['lot' => 'NAV-4', 'tests' => [
+            'tests/Browser/Parcours/FournisseursDeLaSocieteTest.php › le propriétaire lit la fiche d’un fournisseur de la société, ses achats par magasin et ses totaux, suit le lien d’un magasin, puis la modifie, l’archive et la restaure',
+        ]],
+        'recherche' => ['lot' => 'NAV-4', 'tests' => [
+            'tests/Browser/Parcours/FournisseursDeLaSocieteTest.php › le propriétaire crée, cherche, modifie, archive et restaure un fournisseur depuis la page « Fournisseurs » de l’espace de la société',
+        ]],
+    ],
+    'app/Filament/Societe/Resources/FournisseurDeLaSocieteResource/Pages/ListFournisseursDeLaSociete.php' => [
+        'action:create' => ['lot' => 'NAV-4', 'tests' => [
+            'tests/Browser/Parcours/FournisseursDeLaSocieteTest.php › le propriétaire crée, cherche, modifie, archive et restaure un fournisseur depuis la page « Fournisseurs » de l’espace de la société',
+        ]],
+        'page' => ['lot' => 'NAV-4', 'tests' => [
+            'tests/Browser/Parcours/FournisseursDeLaSocieteTest.php › le propriétaire crée, cherche, modifie, archive et restaure un fournisseur depuis la page « Fournisseurs » de l’espace de la société',
+        ]],
+    ],
+    'app/Filament/Societe/Resources/FournisseurDeLaSocieteResource/Pages/ModifierFournisseurDeLaSociete.php' => [
+        'page' => ['lot' => 'NAV-4', 'tests' => [
+            'tests/Browser/Parcours/FournisseursDeLaSocieteTest.php › le propriétaire crée, cherche, modifie, archive et restaure un fournisseur depuis la page « Fournisseurs » de l’espace de la société',
+            'tests/Browser/Parcours/FournisseursDeLaSocieteTest.php › le propriétaire lit la fiche d’un fournisseur de la société, ses achats par magasin et ses totaux, suit le lien d’un magasin, puis la modifie, l’archive et la restaure',
+        ]],
+    ],
+    'app/Filament/Societe/Resources/FournisseurDeLaSocieteResource/Pages/VoirFournisseurDeLaSociete.php' => [
+        'action:archiver' => ['lot' => 'NAV-4', 'tests' => [
+            'tests/Browser/Parcours/FournisseursDeLaSocieteTest.php › le propriétaire lit la fiche d’un fournisseur de la société, ses achats par magasin et ses totaux, suit le lien d’un magasin, puis la modifie, l’archive et la restaure',
+        ]],
+        'action:edit' => ['lot' => 'NAV-4', 'tests' => [
+            'tests/Browser/Parcours/FournisseursDeLaSocieteTest.php › le propriétaire lit la fiche d’un fournisseur de la société, ses achats par magasin et ses totaux, suit le lien d’un magasin, puis la modifie, l’archive et la restaure',
+        ]],
+        'action:restaurer' => ['lot' => 'NAV-4', 'tests' => [
+            'tests/Browser/Parcours/FournisseursDeLaSocieteTest.php › le propriétaire lit la fiche d’un fournisseur de la société, ses achats par magasin et ses totaux, suit le lien d’un magasin, puis la modifie, l’archive et la restaure',
+        ]],
+        'page' => ['lot' => 'NAV-4', 'tests' => [
+            'tests/Browser/Parcours/FournisseursDeLaSocieteTest.php › le propriétaire lit la fiche d’un fournisseur de la société, ses achats par magasin et ses totaux, suit le lien d’un magasin, puis la modifie, l’archive et la restaure',
         ]],
     ],
     'app/Filament/Societe/Resources/JournalAuditResource/Pages/ListEntreesAudit.php' => [

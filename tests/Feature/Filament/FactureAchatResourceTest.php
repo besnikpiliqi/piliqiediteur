@@ -572,18 +572,6 @@ class FactureAchatResourceTest extends TestCase
     }
 
     /**
-     * Un fournisseur se crée dans la page Fournisseurs, jamais depuis une
-     * facture d'achat.
-     */
-    public function test_un_fournisseur_ne_se_cree_pas_depuis_une_facture_dachat(): void
-    {
-        $this->connecterLeProprietaire();
-
-        Livewire::test(CreateFactureAchat::class)
-            ->assertFormComponentActionDoesNotExist('fournisseur_id', 'createOption');
-    }
-
-    /**
      * Un fournisseur archivé n'est plus proposé pour une nouvelle facture
      * d'achat.
      */

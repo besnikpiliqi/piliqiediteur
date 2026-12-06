@@ -18,6 +18,7 @@ use App\Domain\Achats\Models\TauxFactureAchat;
 use App\Domain\Achats\Services\ChiffrageDUnAvoirFournisseur;
 use App\Domain\Achats\Services\EcartsDUnTaux;
 use App\Domain\Achats\Services\TvaDuFournisseur;
+use App\Domain\Contacts\Models\Fournisseur;
 use App\Domain\Facturation\Rules\MontantAuCentime;
 use App\Domain\Facturation\Services\CalculateurLigne;
 use App\Domain\Facturation\Services\DocumentChiffre;
@@ -43,6 +44,7 @@ use App\Filament\TableauEntry;
 use Carbon\CarbonImmutable;
 use Filament\Actions\DeleteAction;
 use Filament\Actions\MountableAction;
+use Filament\Forms\Components\Actions\Action;
 use Filament\Forms\Components\Checkbox;
 use Filament\Forms\Components\Component;
 use Filament\Forms\Components\DatePicker;
@@ -117,8 +119,10 @@ class FactureAchatResource extends Resource
     {
         return $form->schema([
             FormSection::make('Facture d\'achat')->schema([
-                // Un fournisseur se crée dans sa propre page (voir
-                // FournisseurResource), jamais depuis une facture d'achat.
+                // Un fournisseur est de la société : tous ceux qui ne sont
+                // pas archivés sont proposés, et qui peut créer un
+                // fournisseur le crée ici, pour toute la société, dans une
+                // fenêtre (voir FournisseurResource::creerUnFournisseur()).
                 // Archivé, il n'est plus proposé ; celui de la facture
                 // modifiée reste affiché (voir FactureAchat::fournisseur() et
                 // AppServiceProvider::limiterLesChoixASaPortee()), mais elle ne
@@ -129,7 +133,11 @@ class FactureAchatResource extends Resource
                     ->relationProposable('fournisseur', 'nom')
                     ->searchable()
                     ->preload()
-                    ->required(),
+                    ->required()
+                    ->createOptionForm(FournisseurResource::champsDeLaFiche())
+                    ->createOptionModalHeading('Nouveau fournisseur')
+                    ->createOptionAction(fn (Action $action): Action => $action->visible(fn (): bool => CompteConnecte::exiger()->can('create', Fournisseur::class)))
+                    ->createOptionUsing(fn (array $data): int => FournisseurResource::creerUnFournisseur(ValeursLues::champs($data))),
                 TextInput::make('numero_fournisseur')
                     ->label('N° de facture du fournisseur')
                     ->helperText('Le numéro propre au fournisseur, pour le rapprochement -- distinct de notre numéro interne.')

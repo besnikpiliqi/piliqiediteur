@@ -2189,6 +2189,48 @@ abstract class TestCase extends BaseTestCase
     }
 
     /**
+     * Un achat de ce magasin chez ce fournisseur de la société : un produit
+     * sans suivi de stock, une ligne de $quantite articles à $prixUnitaireHt
+     * HT (TVA 20 %), au nom du responsable de test du magasin, validé ou
+     * laissé en brouillon ; $dateFacture est la date de la facture du
+     * fournisseur, aucune pour un achat reçu sans date. Le contexte d'avant
+     * est rétabli ensuite.
+     */
+    protected function achatChez(Magasin $magasin, Fournisseur $fournisseur, string $prixUnitaireHt, ?string $dateFacture = '2026-10-01', bool $valide = true, int $quantite = 1): FactureAchat
+    {
+        return app(TenantContext::class)->runAs($magasin, function () use ($magasin, $fournisseur, $prixUnitaireHt, $dateFacture, $valide, $quantite): FactureAchat {
+            $auteur = self::responsableDeTest($magasin);
+            $produit = Produit::factory()->create(['taux_tva' => 20, 'suivi_stock' => false]);
+            $achat = app(CreerFactureAchatAction::class)->handle(
+                $auteur,
+                $fournisseur,
+                [['produit_id' => $produit->id, 'quantite' => $quantite, 'prix_unitaire_ht' => $prixUnitaireHt]],
+                $dateFacture === null ? [] : ['date_facture' => $dateFacture],
+            );
+
+            return $valide ? app(ValiderFactureAchatAction::class)->handle($auteur, $achat) : $achat;
+        });
+    }
+
+    /**
+     * Un avoir fournisseur sur cet achat validé, qui retourne $quantite
+     * articles de sa ligne, émis ou laissé en brouillon, au nom du
+     * responsable de test du magasin de l'achat. Le contexte d'avant est
+     * rétabli ensuite.
+     */
+    protected function avoirFournisseurSur(FactureAchat $achat, int $quantite = 1, bool $emis = true): AvoirFournisseur
+    {
+        $magasin = Magasin::query()->findOrFail($achat->magasin_id);
+
+        return app(TenantContext::class)->runAs($magasin, function () use ($achat, $magasin, $quantite, $emis): AvoirFournisseur {
+            $auteur = self::responsableDeTest($magasin);
+            $avoir = app(CreerAvoirFournisseurAction::class)->handle($auteur, $achat, [['ligne_achat_id' => $achat->lignes()->firstOrFail()->id, 'quantite' => $quantite]]);
+
+            return $emis ? app(EmettreAvoirFournisseurAction::class)->handle($auteur, $avoir) : $avoir;
+        });
+    }
+
+    /**
      * Fait cette écriture sur un document émis ou ses lignes malgré la
      * garde de la base (voir GardesDesDocumentsEmis), comme le ferait le
      * propriétaire des tables, pour éprouver ce qui doit la détecter :

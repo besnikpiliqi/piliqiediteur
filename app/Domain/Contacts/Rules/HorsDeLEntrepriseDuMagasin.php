@@ -19,7 +19,8 @@ use Illuminate\Contracts\Validation\ValidationRule;
  *   caractères, SIREN), qu'une société membre d'un groupe TVA n'utilise
  *   plus mais qui reste le sien.
  *
- * Seuls le SIREN et le n° de TVA de la société du magasin actif sont lus.
+ * Seuls le SIREN et le n° de TVA de la société active (celle du magasin
+ * actif, ou, dans l'espace de la société, celle de l'espace) sont lus.
  */
 class HorsDeLEntrepriseDuMagasin implements ValidationRule
 {
@@ -34,7 +35,7 @@ class HorsDeLEntrepriseDuMagasin implements ValidationRule
 
     private function designeLEntrepriseDuMagasin(string $identifiant): bool
     {
-        $societe = app(TenantContext::class)->magasin()->societe;
+        $societe = app(TenantContext::class)->societe();
         $numeroTva = NumeroTva::normaliser($identifiant);
 
         if (str_starts_with($identifiant, $societe->siren) || preg_match('/^FR[0-9A-Z]{2}'.preg_quote($societe->siren, '/').'$/', $numeroTva) === 1) {

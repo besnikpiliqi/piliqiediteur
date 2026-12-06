@@ -59,7 +59,6 @@ use App\Domain\TableauDeBord\Support\Perimetre;
 use App\Domain\Tenancy\Enums\CadenceDeLaTva;
 use App\Domain\Tenancy\Models\Magasin;
 use App\Domain\Tenancy\Models\Societe;
-use App\Domain\Tenancy\Scopes\MagasinScope;
 use App\Domain\Tenancy\Scopes\SocieteScope;
 use App\Domain\Tenancy\Support\CleDuModele;
 use App\Domain\Tenancy\Support\CompteConnecte;
@@ -1166,7 +1165,7 @@ final class PageDesCharges extends Component implements HasActions, HasForms, Ha
                         self::suivreLesDeductibles($get, $set, self::typeDePiliqi($old), (bool) $get('vehicule_utilitaire'));
                     }),
                 TextInput::make('fournisseur')->label('Fournisseur')->datalist(fn (): array => $this->fournisseursProposes())->maxLength(120)
-                    ->helperText('Texte libre, ou un fournisseur de vos magasins ou de vos charges ; aucune fiche de fournisseur n\'est créée.'),
+                    ->helperText('Texte libre, ou un fournisseur de la société ou de vos charges ; aucune fiche de fournisseur n\'est créée.'),
                 TextInput::make('numero_piece')->label('N° de la pièce')->maxLength(60)->helperText('Facultatif pour un ticket.'),
                 DatePicker::make('date_piece')->label('Date de la pièce')->native()->required()->live()
                     ->afterStateUpdated(fn (Get $get, Set $set, mixed $old) => $this->suivreLeMois($get, $set, $this->moisPropose($get('type'), $old, $get('date_paiement')))),
@@ -1598,9 +1597,10 @@ final class PageDesCharges extends Component implements HasActions, HasForms, Ha
 
     /**
      * Les fournisseurs proposés à la saisie, sans en créer de fiche : ceux
-     * des charges que l'accès voit déjà, et les fournisseurs non archivés
-     * des magasins qu'il voit, leur nom seulement, lus filtrés par la
-     * société et ces magasins ; sans doublon, par nom.
+     * des charges que l'accès voit déjà, et les fournisseurs non archivés de
+     * la société, leur nom seulement, lus filtrés par la société : un
+     * fournisseur est celui de la société, proposé dans chacun de ses
+     * magasins ; sans doublon, par nom.
      *
      * @return list<string>
      */
@@ -1609,11 +1609,10 @@ final class PageDesCharges extends Component implements HasActions, HasForms, Ha
         $acces = $this->acces();
         $desCharges = ValeursLues::textes(app(ChargesDeLaSociete::class)->visibles($acces)
             ->whereNotNull('charges.fournisseur')->distinct()->orderBy('charges.fournisseur')->limit(200)->pluck('charges.fournisseur'));
-        $desMagasins = ValeursLues::textes(Fournisseur::query()->withoutGlobalScope(MagasinScope::class)
-            ->whereIn('magasin_id', Magasin::query()->select('id')->where('societe_id', $acces->societe->getKey())
-                ->when($acces->magasins !== null, fn (Builder $requete): Builder => $requete->whereKey($acces->magasins ?? [])))
+        $deLaSociete = ValeursLues::textes(Fournisseur::query()->withoutGlobalScope(SocieteScope::class)
+            ->where('societe_id', CleDuModele::de($acces->societe))
             ->distinct()->orderBy('nom')->limit(200)->pluck('nom'));
-        $noms = array_values(array_unique([...$desCharges, ...$desMagasins]));
+        $noms = array_values(array_unique([...$desCharges, ...$deLaSociete]));
         sort($noms);
 
         return $noms;

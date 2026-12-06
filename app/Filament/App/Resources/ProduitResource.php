@@ -28,6 +28,7 @@ use Filament\Resources\Resource;
 use Filament\Tables;
 use Filament\Tables\Table;
 use Illuminate\Database\Eloquent\Builder;
+use Illuminate\Database\Eloquent\SoftDeletingScope;
 use Illuminate\Support\Number;
 use InvalidArgumentException;
 
@@ -343,9 +344,13 @@ class ProduitResource extends Resource
             ])
             ->filters([
                 Tables\Filters\TernaryFilter::make('suivi_stock'),
+                // Les choix se limitent aux fournisseurs des produits du
+                // magasin, archivés compris : un fournisseur est de la
+                // société (voir Fournisseur), et le filtre ne liste jamais
+                // ceux dont ce magasin n'a aucun produit.
                 Tables\Filters\SelectFilter::make('fournisseur_id')
                     ->label('Fournisseur')
-                    ->relationship('fournisseur', 'nom'),
+                    ->relationship('fournisseur', 'nom', fn (Builder $query): Builder => $query->withoutGlobalScope(SoftDeletingScope::class)->whereIn('fournisseurs.id', Produit::query()->select('fournisseur_id')->whereNotNull('fournisseur_id'))),
                 // Seulement les produits qui suivent leur stock, comme le
                 // widget de la liste (voir ValeurStockApercu) : les autres
                 // n'en ont pas.

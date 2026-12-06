@@ -17,6 +17,7 @@ use App\Domain\Stock\Enums\StatutInventaireOuverture;
 use App\Domain\Stock\Models\LigneInventaireOuverture;
 use App\Domain\Stock\Models\MouvementStock;
 use App\Domain\Tenancy\Concerns\BelongsToMagasin;
+use App\Domain\Tenancy\Concerns\PorteLaSocieteDeSonMagasin;
 use App\Domain\Tenancy\Models\Magasin;
 use App\Domain\Tenancy\Services\TenantContext;
 use App\Domain\Tenancy\Support\CleDuModele;
@@ -49,11 +50,13 @@ use UnexpectedValueException;
  * Son taux de TVA est un paramètre ayant un impact sur la conformité :
  * chaque changement s'inscrit au journal des événements du magasin (JET
  * 270, voir JournaliseSesParametresDeConformite).
+ *
+ * @property int $societe_id
  */
 class Produit extends Model
 {
     /** @use HasFactory<ProduitFactory> */
-    use BelongsToMagasin, HasFactory, JournaliseSesParametresDeConformite, SoftDeletes;
+    use BelongsToMagasin, HasFactory, JournaliseSesParametresDeConformite, PorteLaSocieteDeSonMagasin, SoftDeletes;
 
     protected $fillable = [
         'reference',
@@ -75,8 +78,10 @@ class Produit extends Model
     // coût de sa ligne d'achat ou d'inventaire d'ouverture, puis recalculé
     // par StockLedgerService à chaque entrée achetée et à chaque retour au
     // fournisseur. fournisseur_id non plus : c'est celui de son dernier
-    // achat validé (voir rattacherAuFournisseur()), jamais un choix de
-    // formulaire.
+    // achat validé dans ce magasin (voir rattacherAuFournisseur()), un
+    // fournisseur de la société, jamais un choix de formulaire.
+    // societe_id non plus : celui du magasin (voir
+    // PorteLaSocieteDeSonMagasin).
 
     /**
      * Les valeurs par défaut de la base, dès la création du modèle : la
@@ -139,9 +144,9 @@ class Produit extends Model
     ];
 
     /**
-     * Le fournisseur de son dernier achat validé (voir
-     * rattacherAuFournisseur()), même archivé depuis : la fiche l'affiche
-     * toujours (voir ProduitResource).
+     * Le fournisseur de son dernier achat validé dans son magasin (voir
+     * rattacherAuFournisseur()), un fournisseur de la société, même archivé
+     * depuis : la fiche l'affiche toujours (voir ProduitResource).
      *
      * @return BelongsTo<Fournisseur, $this>
      */

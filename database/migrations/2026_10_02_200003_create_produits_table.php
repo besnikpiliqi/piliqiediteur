@@ -14,8 +14,14 @@ return new class extends Migration
         Schema::create('produits', function (Blueprint $table) {
             $table->id();
             $table->foreignId('magasin_id')->constrained('magasins')->restrictOnDelete();
-            // Celui de son dernier achat validé (voir Produit::fournisseur()),
-            // même archivé depuis : une fiche utilisée ne s'efface jamais.
+            // La société de son magasin, posée à sa création et jamais
+            // changée (voir PorteLaSocieteDeSonMagasin) : son fournisseur,
+            // un fournisseur de la société (voir Fournisseur), se vise
+            // avec elle.
+            $table->unsignedBigInteger('societe_id');
+            // Celui de son dernier achat validé dans son magasin (voir
+            // Produit::fournisseur()), même archivé depuis : une fiche
+            // utilisée ne s'efface jamais. Un fournisseur de la société.
             $table->foreignId('fournisseur_id')->nullable();
             $table->string('reference', 60);
             // Clé de doublon de la référence, calculée en PHP (voir
@@ -62,7 +68,8 @@ return new class extends Migration
             $table->index(['magasin_id', 'code_barres']);
 
             $table->unique(['magasin_id', 'id']);
-            $table->foreign(['magasin_id', 'fournisseur_id'])->references(['magasin_id', 'id'])->on('fournisseurs')->restrictOnDelete();
+            $table->foreign(['societe_id', 'magasin_id'])->references(['societe_id', 'id'])->on('magasins')->restrictOnDelete();
+            $table->foreign(['societe_id', 'fournisseur_id'])->references(['societe_id', 'id'])->on('fournisseurs')->restrictOnDelete();
         });
 
         DeclencheursDeProtection::auMoins('produits', 'seuil_alerte', 0);

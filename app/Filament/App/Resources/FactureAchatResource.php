@@ -121,7 +121,7 @@ class FactureAchatResource extends Resource
                 // FournisseurResource), jamais depuis une facture d'achat.
                 // Archivé, il n'est plus proposé ; celui de la facture
                 // modifiée reste affiché (voir FactureAchat::fournisseur() et
-                // AppServiceProvider::limiterLesChoixAuMagasin()), mais elle ne
+                // AppServiceProvider::limiterLesChoixASaPortee()), mais elle ne
                 // se valide pas tant qu'il n'est pas restauré (voir
                 // ValiderFactureAchatAction).
                 Select::make('fournisseur_id')

@@ -88,7 +88,7 @@ class DevisResource extends Resource
                     ->label('Client')
                     // Un client archivé ne reçoit plus de nouveau document,
                     // même si ceux qu'il a déjà le gardent (voir
-                    // Devis::client() et AppServiceProvider::limiterLesChoixAuMagasin()).
+                    // Devis::client() et AppServiceProvider::limiterLesChoixASaPortee()).
                     ->relationProposable('client', 'nom', ClientResource::colonnesDeRecherche())
                     ->searchable()
                     ->preload()

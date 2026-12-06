@@ -10,7 +10,6 @@ use App\Domain\Calendrier\Casts\Instant;
 use App\Domain\Catalogue\Models\Service;
 use App\Domain\Catalogue\Services\BaremePrixDeVente;
 use App\Domain\Contacts\Models\Client;
-use App\Domain\Contacts\Models\Fournisseur;
 use App\Domain\Facturation\Enums\TerritoireTva;
 use App\Domain\Facturation\Enums\TypeDocument;
 use App\Domain\Facturation\Exceptions\IdentiteDeLaSocieteIncompleteException;
@@ -920,13 +919,13 @@ class Magasin extends Model implements HasName
     }
 
     /**
-     * clients(), fournisseurs() et services() servent aux créations que
-     * Filament enregistre lui-même (CreateClient, CreateFournisseur et la
-     * fenêtre « Nouveau » de ManageServices) : il y rattache la fiche au
-     * magasin par la relation que nomme Resource::getTenantRelationshipName(),
-     * le pluriel du modèle. Les créations qui surchargent
-     * handleRecordCreation() ne s'en servent pas, et un produit ne se crée
-     * jamais par un écran (voir OrigineDesProduits). L'isolation, elle, reste
+     * clients() et services() servent aux créations que Filament enregistre
+     * lui-même (CreateClient et la fenêtre « Nouveau » de ManageServices) :
+     * il y rattache la fiche au magasin par la relation que nomme
+     * Resource::getTenantRelationshipName(), le pluriel du modèle. Les
+     * créations qui surchargent handleRecordCreation() ne s'en servent pas
+     * (un fournisseur, de la société, ni un produit, qui ne se crée jamais par
+     * un écran, voir OrigineDesProduits). L'isolation, elle, reste
      * BelongsToMagasin + MagasinScope.
      *
      * @return HasMany<Client, $this>
@@ -934,14 +933,6 @@ class Magasin extends Model implements HasName
     public function clients(): HasMany
     {
         return $this->hasMany(Client::class);
-    }
-
-    /**
-     * @return HasMany<Fournisseur, $this>
-     */
-    public function fournisseurs(): HasMany
-    {
-        return $this->hasMany(Fournisseur::class);
     }
 
     /**

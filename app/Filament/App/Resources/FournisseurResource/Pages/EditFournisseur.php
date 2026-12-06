@@ -23,7 +23,7 @@ class EditFournisseur extends EditRecord
         return [
             static::actionArchiver(
                 'Archiver ce fournisseur',
-                'Il ne sera plus proposé pour une nouvelle facture d\'achat. Il reste sur ses factures et ses produits ; vous pourrez le restaurer depuis les fournisseurs archivés.',
+                'Il ne sera plus proposé pour une nouvelle facture d\'achat, et une facture d\'achat en brouillon qui le porte ne se validera qu\'après sa restauration. Il reste sur ses factures et ses produits ; vous pourrez le restaurer depuis les fournisseurs archivés.',
                 'Fournisseur archivé',
             ),
         ];

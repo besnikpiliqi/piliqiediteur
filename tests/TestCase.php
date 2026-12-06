@@ -2117,6 +2117,53 @@ abstract class TestCase extends BaseTestCase
     }
 
     /**
+     * L'écriture, faite dans un point de sauvegarde, est refusée par la clé
+     * composée qui garde cette référence dans sa société (une ligne d'un
+     * magasin qui vise une fiche de sa société, voir
+     * PorteLaSocieteDeSonMagasin, ou une fiche de société qui vise un
+     * magasin) : état 23503 et nom de la contrainte dans le message du
+     * pilote.
+     */
+    protected function assertRefuseeParLaCleDeLaSociete(Closure $ecriture, string $table, string $colonne): void
+    {
+        try {
+            $this->dansUnPointDeSauvegarde($ecriture)();
+        } catch (QueryException $refus) {
+            $this->assertSame('23503', $refus->errorInfo[0] ?? null, $refus->getMessage());
+            $this->assertStringContainsString("\"{$table}_societe_id_{$colonne}_foreign\"", (string) ($refus->errorInfo[2] ?? ''));
+
+            return;
+        }
+
+        $this->fail("La clé de {$table}.{$colonne} accepte une ligne d'une autre société.");
+    }
+
+    /**
+     * Retire la clé composée qui garde cette référence dans sa société,
+     * comme le ferait le propriétaire des tables, pour fabriquer le temps
+     * d'un test une référence vers une ligne d'une autre société et
+     * éprouver ce qui doit la détecter ou l'ignorer. Le DDL est annulé avec
+     * la transaction du test. Le test prouve d'abord le refus de la base
+     * (voir assertRefuseeParLaCleDeLaSociete()).
+     */
+    protected function falsifierMalgreLaCleDeLaSociete(string $table, string $colonne): void
+    {
+        DB::unprepared("ALTER TABLE {$table} DROP CONSTRAINT {$table}_societe_id_{$colonne}_foreign");
+    }
+
+    /**
+     * Un fournisseur de la société de ce magasin, écrit dans ce magasin
+     * (sa fiche retient le magasin de sa création), par sa fabrique ; le
+     * contexte d'avant est rétabli ensuite.
+     *
+     * @param  array<string, mixed>  $attributs
+     */
+    protected function fournisseurCreeDans(Magasin $magasin, array $attributs = []): Fournisseur
+    {
+        return app(TenantContext::class)->runAs($magasin, fn (): Fournisseur => Fournisseur::factory()->create($attributs));
+    }
+
+    /**
      * Fait cette écriture sur un document émis ou ses lignes malgré la
      * garde de la base (voir GardesDesDocumentsEmis), comme le ferait le
      * propriétaire des tables, pour éprouver ce qui doit la détecter :

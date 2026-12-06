@@ -51,9 +51,9 @@ class EditFactureAchat extends EditRecord
 
     protected function handleRecordUpdate(Model $record, array $data): Model
     {
-        // Limité au magasin par MagasinScope ; withTrashed() garde le
+        // Limité à la société par SocieteScope ; withTrashed() garde le
         // fournisseur déjà rattaché s'il a été archivé depuis (voir
-        // AppServiceProvider::limiterLesChoixAuMagasin()).
+        // AppServiceProvider::limiterLesChoixASaPortee()).
         $fournisseur = Fournisseur::withTrashed()->whereKey(ValeursLues::cle($data['fournisseur_id']))->firstOrFail();
 
         $factureAchat = static::executerOuInterrompre(fn () => app(ModifierFactureAchatAction::class)->handle(CompteConnecte::exiger(), $this->record, $fournisseur, array_values(ValeursLues::lignes($data['lignes'])), [

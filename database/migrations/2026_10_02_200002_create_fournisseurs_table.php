@@ -11,10 +11,14 @@ return new class extends Migration
     {
         Schema::create('fournisseurs', function (Blueprint $table) {
             $table->id();
-            $table->foreignId('magasin_id')->constrained('magasins')->restrictOnDelete();
+            // Un fournisseur facture la société, qui fait livrer l'achat à
+            // l'un de ses magasins : il appartient à la société, jamais à
+            // un magasin, et se propose dans chacun d'eux (voir
+            // Fournisseur).
+            $table->foreignId('societe_id')->constrained('societes')->restrictOnDelete();
             $table->string('nom', 150);
-            // SIRET (établissement précis), pas SIREN : unique dans le
-            // magasin, archivés compris (voir FournisseurResource).
+            // SIRET (établissement précis), pas SIREN : unique dans la
+            // société, archivés compris (voir FournisseurResource).
             $table->string('siret', 14)->nullable();
             $table->string('numero_tva', 20)->nullable();
             $table->string('adresse')->nullable();
@@ -26,24 +30,36 @@ return new class extends Migration
             $table->string('email', 150)->nullable();
             // Qui a créé la fiche et qui l'a modifiée, archivée ou
             // restaurée en dernier, avec leur nom figé (voir
-            // FigeLeNomDeSesAuteurs) : la garde des magasins ouverts refuse
-            // un compte d'un cabinet lié ou un expert-comptable de la
-            // société dans un magasin que le client ne lui ouvre pas (voir
-            // GardesDesCabinets::AUTEURS_DANS_UN_MAGASIN).
+            // FigeLeNomDeSesAuteurs), et le magasin où chacun l'a fait,
+            // posé depuis le magasin actif (voir Fournisseur::booted()) :
+            // la garde des magasins ouverts refuse un compte d'un cabinet
+            // lié ou un expert-comptable de la société dans un magasin que
+            // le client ne lui ouvre pas (voir
+            // GardesDesCabinets::AUTEURS_DANS_UN_MAGASIN et
+            // MAGASIN_DE_L_AUTEUR). Ces magasins ne se montrent que dans
+            // l'espace de la société.
             $table->foreignId('cree_par')->nullable()->constrained('users')->restrictOnDelete();
             $table->string('cree_par_nom')->nullable();
+            $table->unsignedBigInteger('cree_dans_magasin_id');
             $table->foreignId('modifie_par')->nullable()->constrained('users')->restrictOnDelete();
             $table->string('modifie_par_nom')->nullable();
+            $table->unsignedBigInteger('modifie_dans_magasin_id');
             $table->timestamps();
             // Un fournisseur ne se supprime pas : il s'archive (voir
             // FournisseurResource), ses factures et ses produits le gardent,
             // et il se restaure.
             $table->softDeletes();
 
-            $table->unique(['magasin_id', 'siret']);
-            $table->index(['magasin_id', 'nom']);
+            $table->unique(['societe_id', 'siret']);
+            $table->index(['societe_id', 'nom']);
 
-            $table->unique(['magasin_id', 'id']);
+            // La clé que visent les produits et les factures d'achat des
+            // magasins de la société (voir les migrations
+            // create_produits_table et create_factures_achat_table).
+            $table->unique(['societe_id', 'id']);
+
+            $table->foreign(['societe_id', 'cree_dans_magasin_id'])->references(['societe_id', 'id'])->on('magasins')->restrictOnDelete();
+            $table->foreign(['societe_id', 'modifie_dans_magasin_id'])->references(['societe_id', 'id'])->on('magasins')->restrictOnDelete();
         });
 
         GardesDesCabinets::poserLesMagasinsOuverts('fournisseurs');

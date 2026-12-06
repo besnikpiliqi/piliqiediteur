@@ -81,7 +81,7 @@ class EditDevis extends EditRecord
     {
         // Limité au magasin par MagasinScope ; withTrashed() garde le client
         // déjà rattaché s'il a été archivé depuis (voir
-        // AppServiceProvider::limiterLesChoixAuMagasin()).
+        // AppServiceProvider::limiterLesChoixASaPortee()).
         $client = Client::withTrashed()->whereKey(ValeursLues::cle($data['client_id']))->firstOrFail();
 
         return static::executerOuInterrompre(fn () => app(ModifierDevisAction::class)->handle(CompteConnecte::exiger(), $this->record, $client, ValeursLues::lignes($data['lignes']), [

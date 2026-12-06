@@ -9,10 +9,11 @@ use Illuminate\Database\Eloquent\Builder;
  * pour un nouveau document, sans disparaître pour autant : les documents
  * qui la portent déjà la gardent, et celle déjà rattachée au document
  * modifié reste affichée et conservée. Une fiche choisie dans un
- * formulaire se valide avec BelongsToMagasin::regleExisteDansLeMagasin(),
- * qui refuse déjà une fiche archivée.
+ * formulaire se valide avec BelongsToMagasin::regleExisteDansLeMagasin()
+ * ou BelongsToSociete::regleExisteDansLaSociete(), qui refusent déjà une
+ * fiche archivée.
  *
- * À utiliser avec BelongsToMagasin et SoftDeletes.
+ * À utiliser avec BelongsToMagasin ou BelongsToSociete, et SoftDeletes.
  */
 trait Proposable
 {

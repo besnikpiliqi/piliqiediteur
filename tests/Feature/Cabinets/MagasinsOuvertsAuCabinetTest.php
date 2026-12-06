@@ -9,13 +9,16 @@ use App\Domain\Achats\Models\FactureAchat;
 use App\Domain\Authorization\OperateurCourant;
 use App\Domain\Authorization\PermissionRegistry;
 use App\Domain\Cabinets\Actions\AccepterLaDemandeDeLienAction;
+use App\Domain\Cabinets\Actions\MettreFinAuLienAction;
 use App\Domain\Cabinets\Actions\ReglerLesAutorisationsDuCabinetAction;
+use App\Domain\Cabinets\Enums\EtatDuLien;
 use App\Domain\Cabinets\Models\LienCabinet;
 use App\Domain\Cabinets\Services\TableauDeBordDesClients;
 use App\Domain\Cabinets\Support\GardesDesCabinets;
 use App\Domain\Catalogue\Models\Produit;
 use App\Domain\Contacts\Actions\ArchiverUneFicheAction;
 use App\Domain\Contacts\Actions\CreerUneFicheAction;
+use App\Domain\Contacts\Actions\ModifierUneFicheAction;
 use App\Domain\Contacts\Enums\TypeClient;
 use App\Domain\Contacts\Models\Client;
 use App\Domain\Contacts\Models\Fournisseur;
@@ -26,16 +29,19 @@ use App\Domain\Tenancy\Enums\ActionAuditee;
 use App\Domain\Tenancy\Enums\TypeDActivite;
 use App\Domain\Tenancy\Models\Magasin;
 use App\Domain\Tenancy\Services\TenantContext;
+use App\Domain\Tenancy\Support\FicheLue;
 use App\Filament\Cabinet\Resources\ClientDuCabinetResource\Pages\FicheDuClient;
 use App\Models\User;
 use Closure;
 use Database\Factories\SocieteFactory;
+use Illuminate\Auth\Access\AuthorizationException;
 use Illuminate\Database\QueryException;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Str;
 use InvalidArgumentException;
 use Livewire\Livewire;
+use LogicException;
 use ReflectionMethod;
 use Tests\TestCase;
 
@@ -317,7 +323,7 @@ class MagasinsOuvertsAuCabinetTest extends TestCase
         $this->assertSame([$proprietaire->id, $proprietaire->id], [$fiche->cree_par, $fiche->modifie_par]);
         $this->assertFalse($marc->peutOuvrir($lyon2));
         $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): bool => $ecrireSansControle($marc)), QueryException::class, $refus);
-        $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): bool => DB::table('fournisseurs')->insert(['magasin_id' => $lyon2->id, 'nom' => 'Fiche forgée', 'pays' => 'FR', 'cree_par' => $marc->id, 'modifie_par' => $marc->id, 'created_at' => now(), 'updated_at' => now()])), QueryException::class, $refus);
+        $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): bool => DB::table('fournisseurs')->insert(['societe_id' => $lyon1->societe_id, 'cree_dans_magasin_id' => $lyon2->id, 'modifie_dans_magasin_id' => $lyon2->id, 'nom' => 'Fiche forgée', 'pays' => 'FR', 'cree_par' => $marc->id, 'modifie_par' => $marc->id, 'created_at' => now(), 'updated_at' => now()])), QueryException::class, $refus);
         $this->assertSame([null, 0], [$fiche->fresh()->telephone, DB::table('fournisseurs')->where('nom', 'Fiche forgée')->count()]);
 
         $this->assertTrue($ecrireSansControle($proprietaire));
@@ -363,6 +369,164 @@ class MagasinsOuvertsAuCabinetTest extends TestCase
     }
 
     /**
+     * La fiche d'un fournisseur est de la société, mais chaque écriture se
+     * contrôle dans le magasin où elle est faite : l'expert-comptable de la
+     * société, qui n'ouvre que « Lyon 1 », modifie dans « Lyon 1 » une
+     * fiche créée dans « Lyon 2 », qu'il n'ouvre pas ; la fiche garde son
+     * magasin de création et retient « Lyon 1 » comme magasin de sa
+     * dernière écriture.
+     */
+    public function test_un_expert_comptable_modifie_dans_un_magasin_ouvert_une_fiche_creee_dans_un_magasin_ferme_a_lui(): void
+    {
+        $lyon1 = $this->ouvrirUneSociete(['nom' => 'Lyon 1']);
+        $lyon2 = $this->ouvrirUnAutreMagasin($lyon1, ['nom' => 'Lyon 2']);
+        $marc = $this->expertComptable($lyon1, autorisations: [...PermissionRegistry::casesDuCabinet(PermissionRegistry::parDefautDuCabinet(TypeDActivite::Commerce)), PermissionRegistry::FOURNISSEUR_CREATE, PermissionRegistry::FOURNISSEUR_UPDATE, PermissionRegistry::FOURNISSEUR_ARCHIVER])->fresh();
+        $this->regler(LienCabinet::query()->withoutGlobalScopes()->where('societe_id', $lyon1->societe_id)->sole(), [$lyon1->id]);
+        $proprietaire = $this->proprietaireDe($lyon1);
+        app(TenantContext::class)->set($lyon2);
+        $fiche = app(CreerUneFicheAction::class)->handle($proprietaire, Fournisseur::class, ['nom' => 'Grossiste de Villeurbanne', 'pays' => 'FR']);
+        $this->assertSame([$lyon2->id, $lyon2->id], [$fiche->cree_dans_magasin_id, $fiche->modifie_dans_magasin_id]);
+        $this->assertFalse($marc->peutOuvrir($lyon2));
+        $this->assertTrue($marc->peutOuvrir($lyon1));
+
+        app(TenantContext::class)->set($lyon1);
+        $lue = Fournisseur::query()->findOrFail($fiche->id);
+        $modifiee = app(ModifierUneFicheAction::class)->handle($marc, $lue, FicheLue::de($lue)->valeurs(), ['telephone' => '0400000000']);
+
+        $this->assertSame('0400000000', $modifiee->telephone);
+        $relue = Fournisseur::query()->findOrFail($fiche->id);
+        $this->assertSame([$lyon2->id, $lyon1->id, $marc->id], [$relue->cree_dans_magasin_id, $relue->modifie_dans_magasin_id, $relue->modifie_par]);
+        $this->assertSame($proprietaire->id, $relue->cree_par);
+        app(TenantContext::class)->clear();
+    }
+
+    /**
+     * La base contrôle chaque compte dans le magasin de sa propre colonne,
+     * quel que soit le magasin de la création : une écriture au nom de
+     * l'expert-comptable dans « Lyon 2 » est refusée, qu'elle soit nommée
+     * par la création ou par la dernière modification, même sur une fiche
+     * créée dans « Lyon 1 » ; la même fiche écrite partout dans « Lyon 1 »
+     * passe.
+     */
+    public function test_la_base_refuse_l_auteur_d_une_ecriture_dans_un_magasin_qui_ne_lui_est_pas_ouvert_quel_que_soit_le_magasin_de_la_creation(): void
+    {
+        $lyon1 = $this->ouvrirUneSociete(['nom' => 'Lyon 1']);
+        $lyon2 = $this->ouvrirUnAutreMagasin($lyon1, ['nom' => 'Lyon 2']);
+        $marc = $this->expertComptable($lyon1, autorisations: [...PermissionRegistry::casesDuCabinet(PermissionRegistry::parDefautDuCabinet(TypeDActivite::Commerce)), PermissionRegistry::FOURNISSEUR_CREATE, PermissionRegistry::FOURNISSEUR_UPDATE, PermissionRegistry::FOURNISSEUR_ARCHIVER])->fresh();
+        $this->regler(LienCabinet::query()->withoutGlobalScopes()->where('societe_id', $lyon1->societe_id)->sole(), [$lyon1->id]);
+        $proprietaire = $this->proprietaireDe($lyon1);
+        $refus = GardesDesCabinets::MAGASINS_OUVERTS.' : un compte d\'un cabinet d\'expertise comptable ou un expert-comptable de la société n\'agit que dans un magasin que le client lui ouvre';
+        app(TenantContext::class)->set($lyon1);
+        $fiche = app(CreerUneFicheAction::class)->handle($proprietaire, Fournisseur::class, ['nom' => 'Grossiste Lyonnais', 'pays' => 'FR']);
+        $ligne = fn (string $nom, int $creeDans, int $modifieDans): array => [
+            'societe_id' => $lyon1->societe_id, 'cree_dans_magasin_id' => $creeDans, 'modifie_dans_magasin_id' => $modifieDans,
+            'nom' => $nom, 'pays' => 'FR', 'cree_par' => $marc->id, 'modifie_par' => $marc->id, 'created_at' => now(), 'updated_at' => now(),
+        ];
+
+        $this->assertSame([$lyon1->id, $lyon1->id], [$fiche->cree_dans_magasin_id, $fiche->modifie_dans_magasin_id]);
+        $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): int => DB::table('fournisseurs')->where('id', $fiche->id)->update(['modifie_par' => $marc->id, 'modifie_dans_magasin_id' => $lyon2->id])), QueryException::class, $refus);
+        $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): bool => DB::table('fournisseurs')->insert($ligne('Forgé 1', $lyon1->id, $lyon2->id))), QueryException::class, $refus);
+        $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): bool => DB::table('fournisseurs')->insert($ligne('Forgé 2', $lyon2->id, $lyon1->id))), QueryException::class, $refus);
+        $this->assertSame([0, $proprietaire->id], [DB::table('fournisseurs')->whereIn('nom', ['Forgé 1', 'Forgé 2'])->count(), DB::table('fournisseurs')->where('id', $fiche->id)->value('modifie_par')]);
+
+        $this->assertTrue(DB::table('fournisseurs')->insert($ligne('Grossiste de Lyon 1', $lyon1->id, $lyon1->id)));
+        $this->assertSame(1, DB::table('fournisseurs')->where('nom', 'Grossiste de Lyon 1')->count());
+        $this->assertSame(1, DB::table('fournisseurs')->where('id', $fiche->id)->update(['modifie_par' => $marc->id, 'modifie_dans_magasin_id' => $lyon1->id]));
+        app(TenantContext::class)->clear();
+    }
+
+    /**
+     * Un collaborateur dont le lien du cabinet a pris fin, et un
+     * expert-comptable de la société dont la déclaration n'est plus en
+     * attente, n'ouvrent plus aucun magasin du client : la base refuse
+     * leurs insertions et leurs modifications de fiches de fournisseur,
+     * et l'action refuse le geste par leurs droits ; rien ne s'écrit.
+     */
+    public function test_un_collaborateur_sans_lien_actif_ou_un_expert_comptable_dont_la_declaration_a_pris_fin_n_ecrit_aucune_fiche(): void
+    {
+        $refus = GardesDesCabinets::MAGASINS_OUVERTS.' : un compte d\'un cabinet d\'expertise comptable ou un expert-comptable de la société n\'agit que dans un magasin que le client lui ouvre';
+        $cabinet = $this->ouvrirUnCabinet();
+        $lyon1 = $this->ouvrirUneSociete(['nom' => 'Lyon 1']);
+        $lien = $this->lierLeCabinet($cabinet, $lyon1);
+        $collaborateur = $this->confier($this->collaborateur($cabinet), [$lyon1]);
+        $proprietaire = $this->proprietaireDe($lyon1);
+        app(TenantContext::class)->set($lyon1);
+        $fiche = app(CreerUneFicheAction::class)->handle($proprietaire, Fournisseur::class, ['nom' => 'Grossiste Lyonnais', 'pays' => 'FR']);
+        app(TenantContext::class)->clear();
+        $ecrire = fn (Magasin $magasin, User $compte, string $nom): bool => DB::table('fournisseurs')->insert([
+            'societe_id' => $magasin->societe_id, 'cree_dans_magasin_id' => $magasin->id, 'modifie_dans_magasin_id' => $magasin->id,
+            'nom' => $nom, 'pays' => 'FR', 'cree_par' => $compte->id, 'modifie_par' => $compte->id, 'created_at' => now(), 'updated_at' => now(),
+        ]);
+        $modifier = fn (Magasin $magasin, User $compte): int => DB::table('fournisseurs')->where('id', $fiche->id)->update(['modifie_par' => $compte->id, 'modifie_dans_magasin_id' => $magasin->id]);
+
+        $this->assertTrue($ecrire($lyon1, $collaborateur, 'Grossiste du cabinet'));
+        $this->assertSame(1, $modifier($lyon1, $collaborateur));
+
+        app(MettreFinAuLienAction::class)->handle($proprietaire, $lien);
+        app(TenantContext::class)->clear();
+        $this->assertFalse($collaborateur->fresh()->peutOuvrir($lyon1));
+        $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): bool => $ecrire($lyon1, $collaborateur, 'Grossiste refusé')), QueryException::class, $refus);
+        $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): int => $modifier($lyon1, $collaborateur)), QueryException::class, $refus);
+        app(TenantContext::class)->set($lyon1);
+        $lue = Fournisseur::query()->findOrFail($fiche->id);
+        $this->assertThrows(fn () => app(ModifierUneFicheAction::class)->handle($collaborateur->fresh(), $lue, FicheLue::de($lue)->valeurs(), ['telephone' => '0400000000']), AuthorizationException::class);
+        app(TenantContext::class)->clear();
+        $this->assertSame([0, 1], [DB::table('fournisseurs')->where('nom', 'Grossiste refusé')->count(), DB::table('fournisseurs')->where('id', $fiche->id)->where('modifie_par', $collaborateur->id)->count()]);
+
+        $paris = $this->ouvrirUneSociete(['nom' => 'Paris 1']);
+        $marc = $this->declarerSonExpertComptable($paris, SocieteFactory::sirenFictif());
+        $declaration = LienCabinet::query()->withoutGlobalScopes()->where('societe_id', $paris->societe_id)->sole();
+        $this->assertTrue($ecrire($paris, $marc, 'Grossiste du comptable'));
+
+        DB::beginTransaction();
+
+        try {
+            DB::statement('ALTER TABLE liens_cabinet DISABLE TRIGGER USER');
+            DB::table('liens_cabinet')->where('id', $declaration->id)->update(['etat' => EtatDuLien::Termine->value]);
+            $this->assertFalse($marc->fresh()->peutOuvrir($paris));
+            $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): bool => $ecrire($paris, $marc, 'Grossiste refusé du comptable')), QueryException::class, $refus);
+            $this->assertSame(0, DB::table('fournisseurs')->where('nom', 'Grossiste refusé du comptable')->count());
+        } finally {
+            DB::rollBack();
+        }
+    }
+
+    /**
+     * La garde refuse une colonne de magasin absente, à l'écriture comme à
+     * la pose : sur une table d'essai dont le déclencheur nomme un magasin
+     * que la table n'a pas, l'insertion au nom d'un compte est refusée ;
+     * et la pose de la garde sur les fournisseurs, privés de la colonne de
+     * leur dernière écriture, lève une erreur qui la nomme. Le DDL est
+     * annulé avec le point de sauvegarde.
+     */
+    public function test_la_garde_refuse_une_colonne_du_magasin_absente_a_l_ecriture_et_a_la_pose(): void
+    {
+        $lyon1 = $this->ouvrirUneSociete(['nom' => 'Lyon 1']);
+        $marc = $this->expertComptable($lyon1)->fresh();
+
+        DB::beginTransaction();
+
+        try {
+            DB::statement('CREATE TABLE essai_garde (id bigserial primary key, cree_par bigint)');
+            DB::statement('CREATE TRIGGER essai BEFORE INSERT OR UPDATE ON essai_garde FOR EACH ROW EXECUTE FUNCTION garde_'.GardesDesCabinets::MAGASINS_OUVERTS."('cree_par:faute')");
+            $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): bool => DB::table('essai_garde')->insert(['cree_par' => $marc->id])), QueryException::class, 'la colonne du magasin de l\'auteur manque à cette table');
+            $this->assertSame(0, DB::table('essai_garde')->count());
+        } finally {
+            DB::rollBack();
+        }
+
+        DB::beginTransaction();
+
+        try {
+            GardesDesCabinets::retirerLesMagasinsOuverts('fournisseurs');
+            DB::statement('ALTER TABLE fournisseurs DROP COLUMN modifie_dans_magasin_id CASCADE');
+            $this->assertThrows(fn () => GardesDesCabinets::poserLesMagasinsOuverts('fournisseurs'), LogicException::class, 'La garde des magasins ouverts de fournisseurs lit modifie_par et modifie_dans_magasin_id, que la table n\'a pas.');
+        } finally {
+            DB::rollBack();
+        }
+    }
+
+    /**
      * Chaque table où un compte agit dans un magasin porte la garde, sur
      * les colonnes qui nomment ce compte ; une table où une colonne nomme
      * l'auteur de chaque écriture la porte sur toute modification, cette
@@ -375,11 +539,12 @@ class MagasinsOuvertsAuCabinetTest extends TestCase
 
         $this->assertEqualsCanonicalizing(array_keys(GardesDesCabinets::AUTEURS_DANS_UN_MAGASIN), $declencheurs->keys()->all());
         $this->assertSame(['fournisseurs' => 'modifie_par'], GardesDesCabinets::AUTEUR_DE_CHAQUE_ECRITURE);
+        $this->assertSame(['fournisseurs' => ['cree_par' => 'cree_dans_magasin_id', 'modifie_par' => 'modifie_dans_magasin_id']], GardesDesCabinets::MAGASIN_DE_L_AUTEUR);
 
         foreach (GardesDesCabinets::AUTEURS_DANS_UN_MAGASIN as $table => $colonnes) {
             $aChaqueEcriture = GardesDesCabinets::AUTEUR_DE_CHAQUE_ECRITURE[$table] ?? null;
             $this->assertStringContainsString($aChaqueEcriture === null ? 'BEFORE INSERT OR UPDATE OF '.implode(', ', $colonnes).' ON public.'.$table : 'BEFORE INSERT OR UPDATE ON public.'.$table, (string) $declencheurs[$table]);
-            $this->assertStringEndsWith("garde_magasins_ouverts_a_l_expert_comptable('".implode("', '", array_map(fn (string $colonne): string => $colonne === $aChaqueEcriture ? '*'.$colonne : $colonne, $colonnes))."')", (string) $declencheurs[$table]);
+            $this->assertStringEndsWith("garde_magasins_ouverts_a_l_expert_comptable('".implode("', '", array_map(fn (string $colonne): string => ($colonne === $aChaqueEcriture ? '*' : '').$colonne.(isset(GardesDesCabinets::MAGASIN_DE_L_AUTEUR[$table][$colonne]) ? ':'.GardesDesCabinets::MAGASIN_DE_L_AUTEUR[$table][$colonne] : ''), $colonnes))."')", (string) $declencheurs[$table]);
         }
     }
 

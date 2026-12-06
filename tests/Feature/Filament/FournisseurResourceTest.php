@@ -4,7 +4,10 @@ namespace Tests\Feature\Filament;
 
 use App\Domain\Contacts\Actions\ModifierUneFicheAction;
 use App\Domain\Contacts\Models\Fournisseur;
+use App\Domain\Contacts\Support\DoublonDUneFiche;
 use App\Domain\Tenancy\Enums\RoleMagasin;
+use App\Domain\Tenancy\Models\Magasin;
+use App\Domain\Tenancy\Services\TenantContext;
 use App\Filament\App\Resources\FournisseurResource;
 use App\Filament\App\Resources\FournisseurResource\Pages\CreateFournisseur;
 use App\Filament\App\Resources\FournisseurResource\Pages\EditFournisseur;
@@ -17,15 +20,15 @@ use Livewire\Livewire;
 use Tests\TestCase;
 
 /**
- * La base refuse deux fournisseurs du magasin avec le même SIRET,
- * archivés compris : le formulaire le dit clairement, et un fournisseur
- * archivé se retrouve et se restaure depuis la liste.
+ * Un fournisseur est de la société, proposé dans chacun de ses magasins :
+ * la base refuse deux fournisseurs de la société avec le même SIRET,
+ * archivés compris, quel que soit le magasin qui les a écrits ; le
+ * formulaire le dit clairement, et un fournisseur archivé se retrouve et
+ * se restaure depuis la liste.
  */
 class FournisseurResourceTest extends TestCase
 {
     use RefreshDatabase;
-
-    private const MESSAGE_SIRET_PRIS = 'Ce SIRET est déjà celui d\'un autre fournisseur du magasin, peut-être archivé : affichez les fournisseurs archivés pour le restaurer.';
 
     private const MESSAGE_PROPRE_ENTREPRISE = 'Ce SIRET est celui de votre propre entreprise : un achat entre magasins d\'une même société n\'est pas un achat.';
 
@@ -35,7 +38,21 @@ class FournisseurResourceTest extends TestCase
      */
     private static function siretPris(): Closure
     {
-        return fn (array $reglesEnEchec, array $messages): bool => $messages === [self::MESSAGE_SIRET_PRIS];
+        return fn (array $reglesEnEchec, array $messages): bool => $messages === [DoublonDUneFiche::SIRET_PRIS];
+    }
+
+    /**
+     * Une société « Lyon » à deux magasins, « Lyon 1 » et « Lyon 2 » ; aucun
+     * contexte ne reste actif pour l'écran, qui s'ouvre par dansLeMagasin().
+     *
+     * @return array{0: Magasin, 1: Magasin}
+     */
+    private function lyonEtSesDeuxMagasins(): array
+    {
+        $lyon1 = $this->ouvrirUneSociete(['nom' => 'Lyon 1']);
+        $lyon2 = $this->ouvrirUnAutreMagasin($lyon1, ['nom' => 'Lyon 2']);
+
+        return [$lyon1, $lyon2];
     }
 
     private function connecterLeProprietaire(): void
@@ -91,10 +108,10 @@ class FournisseurResourceTest extends TestCase
     }
 
     /**
-     * La règle ne regarde que le magasin actif : un autre magasin peut
-     * acheter chez le même fournisseur.
+     * La règle ne regarde que la société : une autre société peut acheter
+     * chez le même fournisseur.
      */
-    public function test_le_siret_d_un_fournisseur_d_un_autre_magasin_est_accepte(): void
+    public function test_le_siret_d_un_fournisseur_d_une_autre_societe_est_accepte(): void
     {
         $this->ouvrirUneSociete(['nom' => 'Autre boutique']);
         Fournisseur::factory()->create(['siret' => '12121212000012']);
@@ -195,6 +212,147 @@ class FournisseurResourceTest extends TestCase
             ->assertHasFormErrors(['siret' => fn (array $reglesEnEchec, array $messages): bool => $messages === [self::MESSAGE_PROPRE_ENTREPRISE]]);
 
         $this->assertSame(0, Fournisseur::query()->count());
+    }
+
+    /**
+     * Le SIRET d'un fournisseur d'un autre magasin de la société, actif ou
+     * archivé, est refusé à la création et à la modification, depuis
+     * « Lyon 2 » : un fournisseur est de la société.
+     */
+    public function test_le_siret_d_un_fournisseur_d_un_autre_magasin_de_la_societe_est_refuse(): void
+    {
+        [$lyon1, $lyon2] = $this->lyonEtSesDeuxMagasins();
+        $this->fournisseurCreeDans($lyon1, ['siret' => '12121212000012']);
+        app(TenantContext::class)->runAs($lyon1, fn (): Fournisseur => Fournisseur::factory()->trashed()->create(['siret' => '98765432100019']));
+        $propre = $this->fournisseurCreeDans($lyon2, ['siret' => null, 'nom' => 'Grossiste de Lyon 2']);
+        $this->dansLeMagasin($lyon2, $this->proprietaireDe($lyon2));
+
+        foreach (['12121212000012', '98765432100019'] as $siret) {
+            Livewire::test(CreateFournisseur::class)
+                ->fillForm(['nom' => 'Grossiste B', 'siret' => $siret])
+                ->call('create')
+                ->assertHasFormErrors(['siret' => self::siretPris()]);
+            Livewire::test(EditFournisseur::class, ['record' => $propre->getRouteKey()])
+                ->fillForm(['siret' => $siret])
+                ->call('save')
+                ->assertHasFormErrors(['siret' => self::siretPris()]);
+        }
+
+        $this->assertSame(3, Fournisseur::withTrashed()->count());
+        $this->assertNull($propre->fresh()->siret);
+    }
+
+    /**
+     * La fermeture « ignorable » n'ignore que la fiche modifiée : elle
+     * garde son SIRET, et ne peut pas prendre celui d'un autre fournisseur
+     * de la société, écrit dans un autre magasin.
+     */
+    public function test_la_modification_garde_son_propre_siret_et_ne_garde_que_lui(): void
+    {
+        [$lyon1, $lyon2] = $this->lyonEtSesDeuxMagasins();
+        $fiche = $this->fournisseurCreeDans($lyon1, ['siret' => '12121212000012', 'nom' => 'Grossiste Lyonnais']);
+        $this->fournisseurCreeDans($lyon2, ['siret' => '98765432100019']);
+        $this->dansLeMagasin($lyon2, $this->proprietaireDe($lyon2));
+
+        Livewire::test(EditFournisseur::class, ['record' => $fiche->getRouteKey()])
+            ->fillForm(['siret' => '12121212000012', 'telephone' => '0400000000'])
+            ->call('save')
+            ->assertHasNoFormErrors();
+        Livewire::test(EditFournisseur::class, ['record' => $fiche->getRouteKey()])
+            ->fillForm(['siret' => '98765432100019'])
+            ->call('save')
+            ->assertHasFormErrors(['siret' => self::siretPris()]);
+
+        $this->assertSame(['12121212000012', '0400000000'], [$fiche->fresh()->siret, $fiche->fresh()->telephone]);
+    }
+
+    /**
+     * Une fiche créée dans « Lyon 1 » s'ouvre, se modifie et s'archive
+     * depuis « Lyon 2 », pour toute la société ; elle garde son magasin de
+     * création et retient « Lyon 2 » comme magasin de sa dernière
+     * écriture.
+     */
+    public function test_un_fournisseur_d_un_autre_magasin_de_la_societe_se_modifie_et_s_archive_depuis_ce_magasin(): void
+    {
+        [$lyon1, $lyon2] = $this->lyonEtSesDeuxMagasins();
+        $fiche = $this->fournisseurCreeDans($lyon1, ['nom' => 'Grossiste Lyonnais', 'telephone' => null]);
+        $this->dansLeMagasin($lyon2, $this->proprietaireDe($lyon2));
+
+        Livewire::test(EditFournisseur::class, ['record' => $fiche->getRouteKey()])
+            ->assertSuccessful()
+            ->fillForm(['telephone' => '0400000000'])
+            ->call('save')
+            ->assertHasNoFormErrors();
+
+        $modifiee = Fournisseur::query()->findOrFail($fiche->id);
+        $this->assertSame(['0400000000', $lyon1->id, $lyon2->id], [$modifiee->telephone, $modifiee->cree_dans_magasin_id, $modifiee->modifie_dans_magasin_id]);
+
+        Livewire::test(EditFournisseur::class, ['record' => $fiche->getRouteKey()])
+            ->callAction('archiver')
+            ->assertNotified('Fournisseur archivé')
+            ->assertRedirect(FournisseurResource::getUrl('index'));
+
+        $this->assertSoftDeleted($fiche);
+    }
+
+    /**
+     * La page d'un fournisseur d'une autre société répond 404, comme pour
+     * un identifiant qui n'existe pas ; celle d'une fiche de sa société
+     * s'ouvre depuis chacun de ses magasins.
+     */
+    public function test_la_page_d_un_fournisseur_d_une_autre_societe_repond_404(): void
+    {
+        [$lyon1, $lyon2] = $this->lyonEtSesDeuxMagasins();
+        $marseille = $this->ouvrirUneSociete(['nom' => 'Marseille']);
+        $fiche = $this->fournisseurCreeDans($lyon1, ['nom' => 'Grossiste Lyonnais']);
+        $responsableDeLyon2 = $this->responsableDeTest($lyon2);
+        $responsableDeMarseille = $this->responsableDeTest($marseille);
+
+        $this->actingAs($responsableDeLyon2)
+            ->get(FournisseurResource::getUrl('edit', ['record' => $fiche, 'tenant' => $lyon2]))
+            ->assertSuccessful();
+        $this->flushSession();
+
+        $this->actingAs($responsableDeMarseille)
+            ->get(FournisseurResource::getUrl('edit', ['record' => $fiche, 'tenant' => $marseille]))
+            ->assertNotFound();
+    }
+
+    /**
+     * La liste de « Lyon 2 » montre les fournisseurs de la société, écrits
+     * dans « Lyon 1 » comme dans « Lyon 2 », et jamais ceux d'une autre
+     * société.
+     */
+    public function test_la_liste_montre_les_fournisseurs_de_la_societe_et_jamais_ceux_d_une_autre(): void
+    {
+        [$lyon1, $lyon2] = $this->lyonEtSesDeuxMagasins();
+        $marseille = $this->ouvrirUneSociete(['nom' => 'Marseille']);
+        $deLyon1 = $this->fournisseurCreeDans($lyon1, ['nom' => 'Grossiste Lyonnais']);
+        $deLyon2 = $this->fournisseurCreeDans($lyon2, ['nom' => 'Grossiste de Villeurbanne']);
+        $deMarseille = $this->fournisseurCreeDans($marseille, ['nom' => 'Grossiste Marseillais']);
+        $this->dansLeMagasin($lyon2, $this->proprietaireDe($lyon2));
+
+        Livewire::test(ListFournisseurs::class)
+            ->assertCanSeeTableRecords([$deLyon1, $deLyon2])
+            ->assertCanNotSeeTableRecords([$deMarseille]);
+    }
+
+    /**
+     * Le texte de la confirmation d'archivage dit ce qui suit, sans parler
+     * d'un autre magasin : il ne contient pas le mot « magasin ».
+     */
+    public function test_la_confirmation_d_archivage_dit_ce_qui_suit_sans_parler_des_autres_magasins(): void
+    {
+        $this->connecterLeProprietaire();
+        $fournisseur = Fournisseur::factory()->create();
+
+        $texte = (string) Livewire::test(EditFournisseur::class, ['record' => $fournisseur->getRouteKey()])
+            ->instance()
+            ->getAction('archiver')
+            ->getModalDescription();
+
+        $this->assertSame('Il ne sera plus proposé pour une nouvelle facture d\'achat, et une facture d\'achat en brouillon qui le porte ne se validera qu\'après sa restauration. Il reste sur ses factures et ses produits ; vous pourrez le restaurer depuis les fournisseurs archivés.', $texte);
+        $this->assertStringNotContainsStringIgnoringCase('magasin', $texte);
     }
 
     /**
@@ -324,7 +482,7 @@ class FournisseurResourceTest extends TestCase
             Fournisseur::factory()->create(['nom' => 'Grossiste du Sud', 'siret' => '73282932000074']);
         });
 
-        $page->call('save')->assertNotified(self::MESSAGE_SIRET_PRIS);
+        $page->call('save')->assertNotified(DoublonDUneFiche::SIRET_PRIS);
 
         $this->assertNull($fournisseur->fresh()->siret);
     }

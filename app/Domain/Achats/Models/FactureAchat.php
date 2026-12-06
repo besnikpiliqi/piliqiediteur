@@ -12,6 +12,7 @@ use App\Domain\Contacts\Models\Fournisseur;
 use App\Domain\Facturation\Services\CalculateurLigne;
 use App\Domain\Tenancy\Concerns\BelongsToMagasin;
 use App\Domain\Tenancy\Concerns\FigeLeNomDeSesAuteurs;
+use App\Domain\Tenancy\Concerns\PorteLaSocieteDeSonMagasin;
 use Database\Factories\FactureAchatFactory;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
@@ -29,6 +30,8 @@ use LogicException;
  * modification après validation dépend en revanche de sa source -- voir
  * estModifiable() -- une correction peut aussi toujours passer par un
  * avoir fournisseur (voir AvoirFournisseur).
+ *
+ * @property int $societe_id
  */
 class FactureAchat extends Model
 {
@@ -51,7 +54,7 @@ class FactureAchat extends Model
     }
 
     /** @use HasFactory<FactureAchatFactory> */
-    use BelongsToMagasin, HasFactory;
+    use BelongsToMagasin, HasFactory, PorteLaSocieteDeSonMagasin;
 
     protected $table = 'factures_achat';
 
@@ -144,9 +147,9 @@ class FactureAchat extends Model
     }
 
     /**
-     * Une facture d'achat garde son fournisseur, même archivé depuis (voir
-     * les SoftDeletes de Fournisseur) : elle s'affiche et se retrouve
-     * toujours avec lui.
+     * Une facture d'achat garde son fournisseur, un fournisseur de la
+     * société, même archivé depuis (voir les SoftDeletes de Fournisseur) :
+     * elle s'affiche et se retrouve toujours avec lui.
      *
      * @return BelongsTo<Fournisseur, $this>
      */

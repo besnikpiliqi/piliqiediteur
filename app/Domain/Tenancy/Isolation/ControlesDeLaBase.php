@@ -2,6 +2,7 @@
 
 namespace App\Domain\Tenancy\Isolation;
 
+use App\Domain\Cabinets\Support\GardesDesCabinets;
 use App\Domain\Tenancy\Enums\RoleSociete;
 use App\Domain\Tenancy\Enums\TypeDActivite;
 use App\Domain\Tenancy\Support\ValeursLues;
@@ -91,24 +92,44 @@ final class ControlesDeLaBase
     }
 
     /**
-     * Une ligne d'une société qui vise un de ses magasins le vise dans sa
-     * société.
+     * Une ligne qui porte sa société et vise un magasin (sa colonne
+     * magasin_id, ou le magasin d'une écriture d'une fiche de société, voir
+     * GardesDesCabinets::MAGASIN_DE_L_AUTEUR) vise un magasin de sa société.
+     * Les colonnes contrôlées sont la colonne magasin_id de toute table qui
+     * porte societe_id, de société comme de magasin, même sans clé
+     * étrangère, et toute colonne qui vise magasins (id) par une clé
+     * étrangère depuis une table qui porte societe_id : chacune n'est
+     * comptée et signalée qu'une fois, même quand une clé simple et une clé
+     * composée la visent toutes deux.
      */
     public function magasinsDansLeurSociete(): ResultatDUnControle
     {
         $resultat = new ResultatDUnControle('Magasin dans la société de la ligne', self::COUCHE);
+        $colonnes = [];
 
-        foreach ($this->tablesDePortee(ReglesDIsolation::SOCIETE) as $table) {
-            if ($table === 'magasins' || ! $this->schema->aLaColonne($table, 'magasin_id')) {
-                continue;
+        foreach ($this->schema->tables() as $table) {
+            if ($table !== 'magasins' && $this->schema->aLaColonne($table, 'societe_id') && $this->schema->aLaColonne($table, 'magasin_id')) {
+                $colonnes["{$table}.magasin_id"] = [$table, 'magasin_id'];
             }
+        }
 
+        foreach ($this->schema->clesEtrangeres() as $cle) {
+            $table = $cle['table'];
+            $rang = array_search('id', $cle['colonnes_visees'], true);
+
+            if ($cle['visee'] === 'magasins' && $table !== 'magasins' && $rang !== false && $this->schema->aLaColonne($table, 'societe_id')) {
+                $colonne = $cle['colonnes'][$rang];
+                $colonnes["{$table}.{$colonne}"] = [$table, $colonne];
+            }
+        }
+
+        foreach ($colonnes as [$table, $colonne]) {
             $identifiant = $this->identifiant($table, 't');
-            $resultat->compter($this->compter("select count(*) as nombre from {$table} t where t.magasin_id is not null"));
+            $resultat->compter($this->compter("select count(*) as nombre from {$table} t where t.{$colonne} is not null"));
 
-            foreach ($this->base->select("select {$identifiant} as identifiant, t.societe_id as attendu, m.societe_id as trouve from {$table} t join magasins m on m.id = t.magasin_id where m.societe_id <> t.societe_id") as $ligne) {
+            foreach ($this->base->select("select {$identifiant} as identifiant, t.societe_id as attendu, m.societe_id as trouve from {$table} t join magasins m on m.id = t.{$colonne} where m.societe_id <> t.societe_id") as $ligne) {
                 $champs = SchemaDeLaBase::champsDe($ligne);
-                $resultat->signaler($table, self::texteDe($champs, 'identifiant'), 'magasin_id', 'un magasin de la société n° '.self::texteDe($champs, 'attendu'), 'un magasin de la société n° '.self::texteDe($champs, 'trouve'), ReglesDIsolation::REGLE_SOCIETES);
+                $resultat->signaler($table, self::texteDe($champs, 'identifiant'), $colonne, 'un magasin de la société n° '.self::texteDe($champs, 'attendu'), 'un magasin de la société n° '.self::texteDe($champs, 'trouve'), ReglesDIsolation::REGLE_SOCIETES);
             }
         }
 
@@ -182,7 +203,9 @@ final class ControlesDeLaBase
      * un compte de la société de la ligne, ou un compte d'un cabinet lié à
      * cette société (ou, dans une ligne d'un cabinet, un compte d'un de ses
      * clients) ; dans une ligne d'un magasin, un compte de membre (responsable,
-     * vendeur, observateur) n'est jamais celui d'un autre magasin.
+     * vendeur, observateur) n'est jamais celui d'un autre magasin ; dans une
+     * fiche de société qui retient le magasin de chaque écriture, son auteur
+     * membre est un membre de ce magasin.
      */
     public function comptesCites(): ResultatDUnControle
     {
@@ -199,7 +222,8 @@ final class ControlesDeLaBase
 
             $colonne = $cle['colonnes'][$rang];
             $societe = $this->societeDe($table, 't');
-            $magasin = $this->magasinDe($table, 't');
+            $colonneDuMagasin = GardesDesCabinets::MAGASIN_DE_L_AUTEUR[$table][$colonne] ?? null;
+            $magasin = $colonneDuMagasin !== null ? "t.{$colonneDuMagasin}" : $this->magasinDe($table, 't');
             $identifiant = $this->identifiant($table, 't');
             $resultat->compter($this->compter("select count(*) as nombre from {$table} t where t.{$colonne} is not null"));
             $lie = "exists (select 1 from liens_cabinet l where (l.cabinet_id = u.societe_id and l.societe_id = ({$societe})) or (l.societe_id = u.societe_id and l.cabinet_id = ({$societe})))";
@@ -386,9 +410,12 @@ final class ControlesDeLaBase
 
     /**
      * Toute référence d'une table d'un magasin vers une autre table d'un
-     * magasin est une clé composée (magasin_id, …) vers (magasin_id, id), et
+     * magasin est une clé composée (magasin_id, …) vers (magasin_id, id) ;
      * toute référence d'une table d'une société vers un magasin, une clé
-     * composée (societe_id, magasin_id) vers (societe_id, id).
+     * composée (societe_id, colonne du magasin) vers (societe_id, id) ; toute
+     * référence d'une table d'un magasin vers une fiche de sa société (le
+     * fournisseur d'un achat ou d'un produit), une clé composée
+     * (societe_id, …) vers (societe_id, id).
      */
     public function clesComposees(): ResultatDUnControle
     {
@@ -411,13 +438,32 @@ final class ControlesDeLaBase
             if ($portee === ReglesDIsolation::SOCIETE && $visee === 'magasins' && $table !== 'magasins') {
                 $resultat->compter(1);
 
-                if (($associees['societe_id'] ?? null) !== 'societe_id' || ($associees['magasin_id'] ?? null) !== 'id') {
-                    $resultat->signaler($table, $cle['nom'], implode(', ', $cle['colonnes']), '(societe_id, magasin_id) vers magasins (societe_id, id)', '('.implode(', ', $cle['colonnes']).') vers magasins ('.implode(', ', $cle['colonnes_visees']).')', ReglesDIsolation::REGLE_CLES_COMPOSEES);
+                if (! self::estUneCleDeSaSociete($associees)) {
+                    $resultat->signaler($table, $cle['nom'], implode(', ', $cle['colonnes']), '(societe_id, magasin) vers magasins (societe_id, id)', '('.implode(', ', $cle['colonnes']).') vers magasins ('.implode(', ', $cle['colonnes_visees']).')', ReglesDIsolation::REGLE_CLES_COMPOSEES);
+                }
+            }
+
+            if ($portee === ReglesDIsolation::MAGASIN && ReglesDIsolation::porteeDe($visee) === ReglesDIsolation::SOCIETE && ! in_array($visee, ['users', 'magasins'], true)) {
+                $resultat->compter(1);
+
+                if (! self::estUneCleDeSaSociete($associees)) {
+                    $resultat->signaler($table, $cle['nom'], implode(', ', $cle['colonnes']), "(societe_id, …) vers {$visee} (societe_id, id)", '('.implode(', ', $cle['colonnes']).") vers {$visee} (".implode(', ', $cle['colonnes_visees']).')', ReglesDIsolation::REGLE_CLES_DE_SOCIETE);
                 }
             }
         }
 
         return $resultat;
+    }
+
+    /**
+     * Une clé (societe_id, x) vers (societe_id, id) : la ligne visée est de
+     * la société de la ligne qui la vise.
+     *
+     * @param  array<string, string>  $associees  colonne de la ligne => colonne visée
+     */
+    private static function estUneCleDeSaSociete(array $associees): bool
+    {
+        return count($associees) === 2 && ($associees['societe_id'] ?? null) === 'societe_id' && in_array('id', $associees, true);
     }
 
     /**
@@ -536,14 +582,6 @@ final class ControlesDeLaBase
         $classe = Relation::getMorphedModel($type) ?? $type;
 
         return class_exists($classe) && is_subclass_of($classe, Model::class) ? (new $classe)->getTable() : null;
-    }
-
-    /**
-     * @return list<string>
-     */
-    private function tablesDePortee(string $portee): array
-    {
-        return array_values(array_filter($this->schema->tables(), static fn (string $table): bool => ReglesDIsolation::porteeDe($table) === $portee));
     }
 
     /**

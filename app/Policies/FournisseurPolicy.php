@@ -9,7 +9,11 @@ use App\Models\User;
 /**
  * Un fournisseur ne se supprime pas : il s'archive (delete(), SoftDeletes)
  * et se restaure (restore()), avec la permission d'archiver les
- * fournisseurs.
+ * fournisseurs. Un fournisseur est de la société et se propose dans chacun
+ * de ses magasins : la policy exige qu'un magasin soit actif et que la
+ * fiche soit de sa société (voir
+ * MagasinPolicy::appartientALaSocieteDuMagasinActif()), les droits du compte
+ * se lisant dans ce magasin.
  */
 class FournisseurPolicy extends MagasinPolicy
 {
@@ -20,7 +24,7 @@ class FournisseurPolicy extends MagasinPolicy
 
     public function view(User $user, Fournisseur $fournisseur): bool
     {
-        return $this->appartientAuMagasinActif($fournisseur) && $user->can(PermissionRegistry::FOURNISSEUR_VIEW);
+        return $this->appartientALaSocieteDuMagasinActif($fournisseur) && $user->can(PermissionRegistry::FOURNISSEUR_VIEW);
     }
 
     public function create(User $user): bool
@@ -38,7 +42,7 @@ class FournisseurPolicy extends MagasinPolicy
      */
     public function update(User $user, Fournisseur $fournisseur): bool
     {
-        return $this->appartientAuMagasinActif($fournisseur)
+        return $this->appartientALaSocieteDuMagasinActif($fournisseur)
             && ! $fournisseur->trashed()
             && $this->updateAny($user);
     }
@@ -55,7 +59,7 @@ class FournisseurPolicy extends MagasinPolicy
 
     public function delete(User $user, Fournisseur $fournisseur): bool
     {
-        return $this->appartientAuMagasinActif($fournisseur) && $user->can(PermissionRegistry::FOURNISSEUR_ARCHIVER);
+        return $this->appartientALaSocieteDuMagasinActif($fournisseur) && $user->can(PermissionRegistry::FOURNISSEUR_ARCHIVER);
     }
 
     /**
@@ -74,7 +78,7 @@ class FournisseurPolicy extends MagasinPolicy
      */
     public function restore(User $user, Fournisseur $fournisseur): bool
     {
-        return $this->appartientAuMagasinActif($fournisseur) && $user->can(PermissionRegistry::FOURNISSEUR_ARCHIVER);
+        return $this->appartientALaSocieteDuMagasinActif($fournisseur) && $user->can(PermissionRegistry::FOURNISSEUR_ARCHIVER);
     }
 
     /**

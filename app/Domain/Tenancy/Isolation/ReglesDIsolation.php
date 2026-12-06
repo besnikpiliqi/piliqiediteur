@@ -56,6 +56,8 @@ final class ReglesDIsolation
 
     public const REGLE_CLES_COMPOSEES = 'Protocole de rigueur, point 2 : toute référence d\'une table d\'un magasin vers une autre table d\'un magasin est une clé composée (magasin_id, …) vers une unicité (magasin_id, id).';
 
+    public const REGLE_CLES_DE_SOCIETE = 'Protocole de rigueur, point 2 : toute référence d\'une table d\'un magasin vers une fiche de sa société (le fournisseur d\'un achat ou d\'un produit) est une clé composée (societe_id, …) vers une unicité (societe_id, id).';
+
     public const REGLE_COMPTES = 'Comptes et équipe : un compte appartient pour toujours à une seule société ; un compte de responsable, de vendeur ou d\'observateur ne vaut que pour un magasin, qu\'il ne quitte jamais.';
 
     public const REGLE_VENTES = 'Comptes et équipe : chaque vente et chaque encaissement est au nom d\'un compte autorisé à vendre dans ce magasin, jamais le propriétaire, ni un compte d\'un cabinet, ni un expert-comptable de la société.';
@@ -115,7 +117,7 @@ final class ReglesDIsolation
         'factures' => self::MAGASIN,
         'factures_achat' => self::MAGASIN,
         'failed_jobs' => self::TECHNIQUE,
-        'fournisseurs' => self::MAGASIN,
+        'fournisseurs' => self::SOCIETE,
         'identifiants' => self::SOCIETE,
         'inventaires_ouverture' => self::MAGASIN,
         'invitations_cabinet' => self::SOCIETE,

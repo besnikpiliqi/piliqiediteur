@@ -13,6 +13,8 @@ use App\Domain\Tenancy\Enums\StatutSociete;
 use App\Domain\Tenancy\Enums\TypeDActivite;
 use App\Domain\Tenancy\Support\LitteralSql;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Schema;
+use LogicException;
 
 /**
  * Les gardes par lesquelles la base elle-même tient l'espace des cabinets
@@ -136,9 +138,10 @@ final class GardesDesCabinets
      * magasins. Le grand livre du stock nomme qui a fait chaque mouvement
      * (voir StockLedgerService) : la validation d'une facture d'achat, qui
      * n'a pas de colonne de son validateur, et l'émission d'un avoir
-     * fournisseur y écrivent leur auteur. Une fiche de fournisseur nomme
-     * qui l'a créée et qui l'a modifiée, archivée ou restaurée en dernier
-     * (voir CreerUneFicheAction, ModifierUneFicheAction et
+     * fournisseur y écrivent leur auteur. Une fiche de fournisseur, de
+     * la société, nomme qui l'a créée et qui l'a modifiée, archivée ou
+     * restaurée en dernier, et le magasin où chacun l'a fait (voir
+     * MAGASIN_DE_L_AUTEUR, CreerUneFicheAction, ModifierUneFicheAction et
      * ArchiverUneFicheAction). Un produit ne naît que d'une facture
      * d'achat ou d'un inventaire d'ouverture, gardés ici, et un compte d'un
      * cabinet ne le modifie jamais (voir PermissionRegistry::duCabinet()).
@@ -167,11 +170,28 @@ final class GardesDesCabinets
     ];
 
     /**
+     * Les tables de AUTEURS_DANS_UN_MAGASIN qui ne sont pas des tables d'un
+     * magasin : pour chaque colonne qui nomme un compte, la colonne du
+     * magasin où ce compte a écrit. Une fiche de fournisseur est de la
+     * société (voir Fournisseur) et retient le magasin de sa création et
+     * celui de sa dernière écriture. Toute autre table lit magasin_id.
+     */
+    public const MAGASIN_DE_L_AUTEUR = [
+        'fournisseurs' => ['cree_par' => 'cree_dans_magasin_id', 'modifie_par' => 'modifie_dans_magasin_id'],
+    ];
+
+    /**
      * La marque, devant son nom, de la colonne que la garde des magasins
      * ouverts contrôle à chaque modification (voir
      * AUTEUR_DE_CHAQUE_ECRITURE).
      */
     private const A_CHAQUE_ECRITURE = '*';
+
+    /**
+     * Le séparateur, dans un argument du déclencheur, entre la colonne du
+     * compte et celle de son magasin (voir MAGASIN_DE_L_AUTEUR).
+     */
+    private const COLONNE_DU_MAGASIN = ':';
 
     /**
      * Un refus vaut à l'insertion et à la modification, à l'insertion
@@ -321,12 +341,15 @@ final class GardesDesCabinets
             ."WHEN u.role_societe = '".RoleSociete::ExpertComptable->value."' THEN EXISTS (SELECT 1 FROM comptes_expert_comptable c JOIN liens_cabinet d ON d.id = c.lien_id WHERE c.user_id = u.id AND d.etat = '".EtatDuLien::Declare->value."' AND d.societe_id = m.societe_id AND ".self::ouvreLeMagasin('d').') '
             ."WHEN s.type_activite = '".TypeDActivite::Cabinet->value."' THEN EXISTS (SELECT 1 FROM liens_cabinet l WHERE l.cabinet_id = u.societe_id AND l.societe_id = m.societe_id AND l.etat = '".EtatDuLien::Actif->value."' AND ".self::ouvreLeMagasin('l').') '
             .'ELSE TRUE END FROM users u JOIN societes s ON s.id = u.societe_id JOIN magasins m ON m.id = magasin WHERE u.id = compte $$');
-        $connexion->unprepared('CREATE OR REPLACE FUNCTION garde_'.self::MAGASINS_OUVERTS.'() RETURNS trigger LANGUAGE plpgsql '.DeclencheursDeProtection::CHEMIN_DE_RECHERCHE.' AS $$ DECLARE argument text; colonne text; compte bigint; BEGIN '
+        $connexion->unprepared('CREATE OR REPLACE FUNCTION garde_'.self::MAGASINS_OUVERTS.'() RETURNS trigger LANGUAGE plpgsql '.DeclencheursDeProtection::CHEMIN_DE_RECHERCHE.' AS $$ DECLARE argument text; colonne text; magasin text; compte bigint; BEGIN '
             .'FOREACH argument IN ARRAY TG_ARGV LOOP '
-            ."colonne := ltrim(argument, '".self::A_CHAQUE_ECRITURE."'); "
+            ."colonne := split_part(ltrim(argument, '".self::A_CHAQUE_ECRITURE."'), '".self::COLONNE_DU_MAGASIN."', 1); "
+            ."magasin := COALESCE(NULLIF(split_part(ltrim(argument, '".self::A_CHAQUE_ECRITURE."'), '".self::COLONNE_DU_MAGASIN."', 2), ''), 'magasin_id'); "
             ."IF TG_OP = 'UPDATE' AND left(argument, 1) <> '".self::A_CHAQUE_ECRITURE."' AND (to_jsonb(OLD) ->> colonne) IS NOT DISTINCT FROM (to_jsonb(NEW) ->> colonne) THEN CONTINUE; END IF; "
             .'compte := (to_jsonb(NEW) ->> colonne)::bigint; '
-            ."IF compte IS NOT NULL AND (CASE WHEN TG_TABLE_NAME = 'telechargements_documents' THEN EXISTS (SELECT 1 FROM jsonb_array_elements_text(to_jsonb(NEW) -> 'magasins') choisi WHERE compte_ouvre_le_magasin(compte, choisi::bigint) = FALSE) ELSE compte_ouvre_le_magasin(compte, (to_jsonb(NEW) ->> 'magasin_id')::bigint) = FALSE END) "
+            ."IF compte IS NOT NULL AND TG_TABLE_NAME <> 'telechargements_documents' AND NOT (to_jsonb(NEW) ? magasin) "
+            ."THEN RAISE EXCEPTION '%', ".self::message(self::MAGASINS_OUVERTS, 'la colonne du magasin de l\'auteur manque à cette table').'; END IF; '
+            ."IF compte IS NOT NULL AND (CASE WHEN TG_TABLE_NAME = 'telechargements_documents' THEN EXISTS (SELECT 1 FROM jsonb_array_elements_text(to_jsonb(NEW) -> 'magasins') choisi WHERE compte_ouvre_le_magasin(compte, choisi::bigint) = FALSE) ELSE compte_ouvre_le_magasin(compte, (to_jsonb(NEW) ->> magasin)::bigint) = FALSE END) "
             ."THEN RAISE EXCEPTION '%', ".self::message(self::MAGASINS_OUVERTS, 'un compte d\'un cabinet d\'expertise comptable ou un expert-comptable de la société n\'agit que dans un magasin que le client lui ouvre').'; END IF; '
             .'END LOOP; RETURN NEW; END $$');
     }
@@ -348,16 +371,33 @@ final class GardesDesCabinets
      * AUTEUR_DE_CHAQUE_ECRITURE, à toute modification, la colonne de
      * l'auteur de chaque écriture, marquée pour la fonction, étant
      * contrôlée même inchangée. Dans la migration de création de la table,
-     * retiré par retirerLesMagasinsOuverts() dans son down().
+     * retiré par retirerLesMagasinsOuverts() dans son down(). Sur une table
+     * de MAGASIN_DE_L_AUTEUR, chaque compte se contrôle dans le magasin de
+     * sa colonne ; la pose refuse une colonne absente.
      *
      * @param  key-of<self::AUTEURS_DANS_UN_MAGASIN>  $table
+     *
+     * @throws LogicException quand la table n'a pas la colonne d'un compte ou celle de son magasin
      */
     public static function poserLesMagasinsOuverts(string $table): void
     {
         $colonnes = self::AUTEURS_DANS_UN_MAGASIN[$table];
         $aChaqueEcriture = self::AUTEUR_DE_CHAQUE_ECRITURE[$table] ?? null;
+        $magasins = self::MAGASIN_DE_L_AUTEUR[$table] ?? [];
         $moments = $aChaqueEcriture === null ? 'INSERT OR UPDATE OF '.implode(', ', $colonnes) : 'INSERT OR UPDATE';
-        $arguments = array_map(fn (string $colonne): string => $colonne === $aChaqueEcriture ? self::A_CHAQUE_ECRITURE.$colonne : $colonne, $colonnes);
+
+        foreach ($colonnes as $colonne) {
+            $magasin = $magasins[$colonne] ?? 'magasin_id';
+
+            if (! Schema::hasColumn($table, $colonne) || ($table !== 'telechargements_documents' && ! Schema::hasColumn($table, $magasin))) {
+                throw new LogicException("La garde des magasins ouverts de {$table} lit {$colonne} et {$magasin}, que la table n'a pas.");
+            }
+        }
+
+        $arguments = array_map(
+            fn (string $colonne): string => ($colonne === $aChaqueEcriture ? self::A_CHAQUE_ECRITURE : '').$colonne.(isset($magasins[$colonne]) ? self::COLONNE_DU_MAGASIN.$magasins[$colonne] : ''),
+            $colonnes,
+        );
 
         DB::connection()->unprepared('CREATE TRIGGER '.self::MAGASINS_OUVERTS." BEFORE {$moments} ON {$table} FOR EACH ROW EXECUTE FUNCTION garde_".self::MAGASINS_OUVERTS."('".implode("', '", $arguments)."')");
     }

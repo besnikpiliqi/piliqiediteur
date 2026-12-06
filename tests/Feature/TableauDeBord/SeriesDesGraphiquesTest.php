@@ -573,6 +573,66 @@ class SeriesDesGraphiquesTest extends TestCase
     }
 
     /**
+     * Un fournisseur est de la société : « Lyon Centre » et « Villeurbanne »
+     * achètent chez le même (50,00 € HT et 30,01 € HT) ; il n'a qu'une
+     * barre, de 80,01 €, qui ne nomme aucun magasin, et un fournisseur de la
+     * société sans achat n'en a aucune ; un produit vendu dans les deux
+     * magasins garde ses deux barres, nommées.
+     */
+    public function test_un_fournisseur_de_deux_magasins_n_a_qu_une_barre_sans_nom_de_magasin(): void
+    {
+        $this->travelTo(self::aParis('2026-10-10 10:00:00'));
+        $lyon = $this->completerIdentiteLegale($this->ouvrirUneSociete(['nom' => 'Lyon Centre']));
+        $villeurbanne = $this->ouvrirUnAutreMagasin($lyon, ['nom' => 'Villeurbanne']);
+        $grossiste = $this->fournisseurCreeDans($lyon, ['nom' => 'Grossiste Est']);
+        $this->fournisseurCreeDans($villeurbanne, ['nom' => 'Grossiste sans achat']);
+
+        foreach ([[$lyon, '5.00', 10], [$villeurbanne, '30.01', 1]] as [$magasin, $prix, $quantite]) {
+            app(TenantContext::class)->runAs($magasin, function () use ($magasin, $grossiste, $prix, $quantite): void {
+                $responsable = self::responsableDeTest($magasin);
+                $cable = Produit::factory()->create(['nom' => 'Câble', 'prix_vente_ttc' => '12.00', 'taux_tva' => 20, 'suivi_stock' => true, 'stock_quantite' => 0]);
+                app(ValiderFactureAchatAction::class)->handle($responsable, app(CreerFactureAchatAction::class)->handle($responsable, $grossiste, [
+                    ['produit_id' => $cable->id, 'quantite' => $quantite, 'prix_unitaire_ht' => $prix, 'taux_tva' => 20],
+                ], ['date_facture' => '2026-10-10']));
+            });
+        }
+
+        $this->vendreUneLampe($lyon, '24.00');
+        $this->vendreUneLampe($villeurbanne, '36.00');
+        $this->travelTo(self::aParis('2026-10-15 12:00:00'));
+
+        $series = $this->series($this->perimetreDuProprietaire($lyon), [Graphique::AchatsParFournisseur, Graphique::MeilleursProduits]);
+
+        $this->assertSame(['Grossiste Est'], $series[Graphique::AchatsParFournisseur->value]->etiquettes);
+        $this->assertSame(['Achats HT' => [8001]], $this->valeurs($series[Graphique::AchatsParFournisseur->value]));
+        $this->assertSame(['Lampe · Villeurbanne', 'Lampe · Lyon Centre'], $series[Graphique::MeilleursProduits->value]->etiquettes);
+        $this->assertSame(['Chiffre d\'affaires HT' => [3000, 2000]], $this->valeurs($series[Graphique::MeilleursProduits->value]));
+    }
+
+    /**
+     * La lecture des noms de fournisseurs, hors de tout scope, ne sort
+     * jamais de la société : un identifiant forgé, celui d'un fournisseur
+     * d'une autre société, ne rend aucun nom ; ceux de la société
+     * seulement.
+     */
+    public function test_les_noms_des_fournisseurs_ne_sortent_jamais_de_la_societe(): void
+    {
+        $this->travelTo(self::aParis('2026-10-10 10:00:00'));
+        $lyon = $this->completerIdentiteLegale($this->ouvrirUneSociete(['nom' => 'Lyon Centre']));
+        $villeurbanne = $this->ouvrirUnAutreMagasin($lyon, ['nom' => 'Villeurbanne']);
+        $marseille = $this->ouvrirUneSociete(['nom' => 'Marseille']);
+        $deLyon = $this->fournisseurCreeDans($lyon, ['nom' => 'Grossiste Est']);
+        $deVilleurbanne = $this->fournisseurCreeDans($villeurbanne, ['nom' => 'Grossiste de Villeurbanne']);
+        $deMarseille = $this->fournisseurCreeDans($marseille, ['nom' => 'Grossiste Marseillais']);
+        $perimetre = $this->perimetreDuProprietaire($lyon);
+
+        $noms = app(AchatsDuTableauDeBord::class)->nomsDesFournisseurs($perimetre, new Collection([$lyon]), [$deLyon->id, $deVilleurbanne->id, $deMarseille->id]);
+
+        $this->assertEquals([$deLyon->id => 'Grossiste Est', $deVilleurbanne->id => 'Grossiste de Villeurbanne'], $noms);
+        $this->assertSame([], app(AchatsDuTableauDeBord::class)->nomsDesFournisseurs($perimetre, new Collection([$lyon]), [$deMarseille->id]));
+    }
+
+    /**
      * Le jeu de données décrit en tête de la classe ; le propriétaire
      * regarde le 15 octobre 2026 à midi.
      */

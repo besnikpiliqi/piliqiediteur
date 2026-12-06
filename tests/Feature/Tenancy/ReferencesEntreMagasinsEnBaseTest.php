@@ -60,6 +60,9 @@ use Tests\TestCase;
  * BelongsToMagasin::relueDansLeMagasin()), quel que soit le code qui
  * écrit : tâche, commande, requête directe.
  *
+ * Les références d'une table d'un magasin vers une fiche de sa société (un
+ * fournisseur) sont éprouvées par ReferencesVersLaSocieteEnBaseTest.
+ *
  * La liste des références se lit dans le catalogue de PostgreSQL, jamais
  * dans une liste écrite ici : une table ou une référence ajoutée plus tard
  * y entre d'elle-même.

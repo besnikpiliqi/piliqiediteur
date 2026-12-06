@@ -46,7 +46,7 @@ class FournisseurProduitResourceTest extends TestCase
             ->call('create')
             ->assertHasNoFormErrors();
 
-        $this->assertDatabaseHas('fournisseurs', ['nom' => 'Grossiste Textile', 'magasin_id' => $magasin->id]);
+        $this->assertDatabaseHas('fournisseurs', ['nom' => 'Grossiste Textile', 'societe_id' => $magasin->societe_id]);
     }
 
     /**

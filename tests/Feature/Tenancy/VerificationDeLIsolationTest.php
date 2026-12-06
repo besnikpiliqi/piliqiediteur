@@ -3,12 +3,17 @@
 namespace Tests\Feature\Tenancy;
 
 use App\Console\Commands\VerifierLIsolation;
+use App\Domain\Achats\Actions\CreerFactureAchatAction;
+use App\Domain\Achats\Models\FactureAchat;
 use App\Domain\Calendrier\Calendrier;
 use App\Domain\Catalogue\Models\Produit;
+use App\Domain\Contacts\Actions\ModifierUneFicheAction;
 use App\Domain\Contacts\Models\Client;
+use App\Domain\Contacts\Models\Fournisseur;
 use App\Domain\Facturation\Actions\CreerFactureAction;
 use App\Domain\Facturation\Actions\EmettreFactureAction;
 use App\Domain\Facturation\Models\Facture;
+use App\Domain\Tenancy\Enums\RoleMagasin;
 use App\Domain\Tenancy\Isolation\ControlesDeLaBase;
 use App\Domain\Tenancy\Isolation\ControlesDeLApplication;
 use App\Domain\Tenancy\Isolation\ProblemeDIsolation;
@@ -18,6 +23,7 @@ use App\Domain\Tenancy\Isolation\VerificationDeLIsolation;
 use App\Domain\Tenancy\Mail\AlerteEditeurMail;
 use App\Domain\Tenancy\Models\Magasin;
 use App\Domain\Tenancy\Services\TenantContext;
+use App\Domain\Tenancy\Support\FicheLue;
 use Carbon\CarbonInterval;
 use Closure;
 use Illuminate\Console\Scheduling\Event;
@@ -254,6 +260,136 @@ class VerificationDeLIsolationTest extends TestCase
         $this->assertSame([['SQL', 'notifications', $notification, 'la société n° '.$second->societe_id.' (ou un magasin d\'une autre société)']], $problemes);
     }
 
+    public function test_des_fournisseurs_partages_par_les_magasins_d_une_societe_ne_donnent_aucun_probleme(): void
+    {
+        $this->deuxSocietesAvecLeursFournisseurs();
+
+        $code = Artisan::call('app:verifier-isolation');
+        $sortie = Artisan::output();
+
+        $this->assertSame(0, $code, $sortie);
+        $this->assertStringContainsString('Isolation vérifiée : aucun problème', $sortie);
+    }
+
+    public function test_une_cle_simple_d_une_table_d_un_magasin_vers_une_fiche_de_sa_societe_est_signalee(): void
+    {
+        DB::statement('alter table produits drop constraint produits_societe_id_fournisseur_id_foreign');
+        DB::statement('alter table produits add constraint produits_fournisseur_simple foreign key (fournisseur_id) references fournisseurs (id)');
+
+        $problemes = $this->problemesDe($this->controlesDeLaBase()->clesComposees()->problemes());
+
+        $this->assertContains(['SQL', 'produits', 'produits_fournisseur_simple', '(fournisseur_id) vers fournisseurs (id)'], $problemes);
+    }
+
+    public function test_un_fournisseur_d_une_autre_societe_dans_un_achat_est_signale_par_la_base(): void
+    {
+        [$premier, , $second] = $this->deuxSocietesAvecLeursFournisseurs();
+        $achat = app(TenantContext::class)->runAs($premier, function (): FactureAchat {
+            $produit = Produit::factory()->create(['taux_tva' => 20]);
+
+            return app(CreerFactureAchatAction::class)->handle(self::auteur(), Fournisseur::query()->where('nom', 'Grossiste partagé')->firstOrFail(), [['produit_id' => $produit->id, 'quantite' => 2, 'prix_unitaire_ht' => 10]], ['date_facture' => '2026-01-15']);
+        });
+        $deLAutre = (int) DB::table('fournisseurs')->where('societe_id', $second->societe_id)->value('id');
+        $this->assertSame([], $this->controlesDeLaBase()->referencesEntreLignes()->problemes());
+        DB::statement('alter table factures_achat drop constraint factures_achat_societe_id_fournisseur_id_foreign');
+        $this->sansSesDeclencheurs('factures_achat', fn () => DB::table('factures_achat')->where('id', $achat->id)->update(['fournisseur_id' => $deLAutre]));
+
+        $problemes = $this->problemesDe($this->controlesDeLaBase()->referencesEntreLignes()->problemes());
+
+        $this->assertSame([['SQL', 'factures_achat', (string) $achat->id, 'société n° '.$second->societe_id.' (ligne de fournisseurs)']], $problemes);
+    }
+
+    public function test_un_magasin_d_ecriture_d_une_autre_societe_dans_une_fiche_de_fournisseur_est_signale_par_la_base(): void
+    {
+        [, , $second, $partage] = $this->deuxSocietesAvecLeursFournisseurs();
+        $this->assertSame([], $this->controlesDeLaBase()->magasinsDansLeurSociete()->problemes());
+        DB::statement('alter table fournisseurs drop constraint fournisseurs_societe_id_modifie_dans_magasin_id_foreign');
+        DB::table('fournisseurs')->where('id', $partage->id)->update(['modifie_dans_magasin_id' => $second->id]);
+
+        $problemes = $this->problemesDe($this->controlesDeLaBase()->magasinsDansLeurSociete()->problemes());
+
+        $this->assertSame([['SQL', 'fournisseurs', (string) $partage->id, 'un magasin de la société n° '.$second->societe_id]], $problemes);
+    }
+
+    /**
+     * La clé simple et la clé composée vers « magasins » qui désignent la
+     * même colonne ne comptent qu'une fois : un produit dont la société
+     * n'est pas celle de son magasin n'est signalé qu'une fois.
+     */
+    public function test_un_produit_dont_la_societe_n_est_pas_celle_de_son_magasin_n_est_signale_qu_une_fois(): void
+    {
+        [$premier, , $second] = $this->deuxSocietesAvecLeursFournisseurs();
+        $produit = app(TenantContext::class)->runAs($premier, fn (): Produit => Produit::factory()->create());
+        $this->assertSame([], $this->controlesDeLaBase()->magasinsDansLeurSociete()->problemes());
+        DB::statement('alter table produits drop constraint produits_societe_id_magasin_id_foreign');
+        DB::statement('alter table produits drop constraint if exists produits_societe_id_fournisseur_id_foreign');
+        $this->sansSesDeclencheurs('produits', fn () => DB::table('produits')->where('id', $produit->id)->update(['societe_id' => $second->societe_id]));
+
+        $problemes = $this->problemesDe($this->controlesDeLaBase()->magasinsDansLeurSociete()->problemes());
+
+        $this->assertSame([['SQL', 'produits', (string) $produit->id, 'un magasin de la société n° '.$premier->societe_id]], $problemes);
+    }
+
+    public function test_un_membre_cite_comme_auteur_d_un_fournisseur_hors_du_magasin_de_son_ecriture_est_signale_par_la_base(): void
+    {
+        [$premier, $premierBis, , $partage] = $this->deuxSocietesAvecLeursFournisseurs();
+        $vendeur = $this->membre($premierBis, RoleMagasin::Vendeur, null, ['name' => 'Léa']);
+        $this->assertSame([], $this->controlesDeLaBase()->comptesCites()->problemes());
+
+        DB::table('fournisseurs')->where('id', $partage->id)->update(['modifie_par' => $vendeur->id, 'modifie_dans_magasin_id' => $premier->id]);
+        $problemes = $this->problemesDe($this->controlesDeLaBase()->comptesCites()->problemes());
+
+        $this->assertSame([['SQL', 'fournisseurs', (string) $partage->id, 'un membre du magasin n° '.$premierBis->id]], $problemes);
+
+        DB::table('fournisseurs')->where('id', $partage->id)->update(['modifie_dans_magasin_id' => $premierBis->id]);
+
+        $this->assertSame([], $this->problemesDe($this->controlesDeLaBase()->comptesCites()->problemes()));
+    }
+
+    public function test_un_compte_qui_verrait_les_fournisseurs_d_une_autre_societe_est_une_fuite_signalee(): void
+    {
+        [$premier, , $second] = $this->deuxSocietesAvecLeursFournisseurs();
+        $contexteFautif = new class($second) extends TenantContext
+        {
+            public function __construct(private readonly Magasin $autre) {}
+
+            public function runAs(Magasin $magasin, Closure $callback): mixed
+            {
+                return parent::runAs($this->autre, $callback);
+            }
+        };
+
+        app()->instance(TenantContext::class, $contexteFautif);
+
+        $rapport = new RapportDIsolation([(new ControlesDeLApplication(DB::connection(), $contexteFautif))->vueDeChaqueCompte()]);
+        $fuites = array_filter($rapport->problemes(), fn (ProblemeDIsolation $probleme): bool => $probleme->table === 'fournisseurs' && str_starts_with($probleme->identifiant, 'compte n° '.$premier->societe->proprietaire()->firstOrFail()->id.', magasin n° '.$premier->id));
+
+        $this->assertNotSame([], $fuites);
+        $this->assertSame('Laravel et SQL', array_values($fuites)[0]->couche);
+        $this->assertStringContainsString('désaccord entre Laravel et la base', array_values($fuites)[0]->trouve);
+        $this->assertFalse($rapport->estJuste());
+    }
+
+    public function test_les_fournisseurs_d_une_societe_se_lisent_dans_chacun_de_ses_magasins_sans_probleme(): void
+    {
+        $this->deuxSocietesAvecLeursFournisseurs();
+
+        $rapport = new RapportDIsolation([(new ControlesDeLApplication(DB::connection(), app(TenantContext::class)))->vueDeChaqueCompte()]);
+
+        $this->assertSame([], $this->problemesDe($rapport->problemes()), 'Chaque magasin lit les fournisseurs de sa société, archivés exclus, comme la base les donne.');
+        $this->assertTrue($rapport->estJuste());
+    }
+
+    public function test_une_cle_simple_d_une_fiche_de_societe_vers_le_magasin_de_son_ecriture_est_signalee(): void
+    {
+        DB::statement('alter table fournisseurs drop constraint fournisseurs_societe_id_modifie_dans_magasin_id_foreign');
+        DB::statement('alter table fournisseurs add constraint fournisseurs_magasin_simple foreign key (modifie_dans_magasin_id) references magasins (id)');
+
+        $problemes = $this->problemesDe($this->controlesDeLaBase()->clesComposees()->problemes());
+
+        $this->assertContains(['SQL', 'fournisseurs', 'fournisseurs_magasin_simple', '(modifie_dans_magasin_id) vers magasins (id)'], $problemes);
+    }
+
     /**
      * Chaque nuit à 4 h 40, heure de Paris, en développement comme en
      * production, sur un seul serveur, jamais deux passages à la fois, en
@@ -396,6 +532,30 @@ class VerificationDeLIsolationTest extends TestCase
         app(TenantContext::class)->clear();
 
         return [$premier, $second];
+    }
+
+    /**
+     * Deux sociétés : la première a deux magasins, un fournisseur créé dans
+     * le premier et modifié dans le second, un fournisseur archivé ; la
+     * seconde a un fournisseur.
+     *
+     * @return array{0: Magasin, 1: Magasin, 2: Magasin, 3: Fournisseur}
+     */
+    private function deuxSocietesAvecLeursFournisseurs(): array
+    {
+        $premier = $this->ouvrirUneSociete(['nom' => 'Premier']);
+        $premierBis = $this->ouvrirUnAutreMagasin($premier, ['nom' => 'Premier bis']);
+        $second = $this->ouvrirUneSociete(['nom' => 'Second']);
+        $partage = $this->fournisseurCreeDans($premier, ['nom' => 'Grossiste partagé']);
+        app(TenantContext::class)->runAs($premierBis, function () use ($partage, $premierBis): void {
+            $lue = Fournisseur::query()->findOrFail($partage->id);
+            app(ModifierUneFicheAction::class)->handle($this->proprietaireDe($premierBis), $lue, FicheLue::de($lue)->valeurs(), ['telephone' => '0400000000']);
+        });
+        app(TenantContext::class)->runAs($premier, fn (): Fournisseur => Fournisseur::factory()->trashed()->create(['nom' => 'Grossiste fermé']));
+        $this->fournisseurCreeDans($second, ['nom' => 'Grossiste du second']);
+        app(TenantContext::class)->clear();
+
+        return [$premier, $premierBis, $second, $partage->fresh() ?? $partage];
     }
 
     /**

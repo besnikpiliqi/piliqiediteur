@@ -4,59 +4,120 @@ namespace App\Domain\Contacts\Models;
 
 use App\Domain\Contacts\Concerns\Proposable;
 use App\Domain\Facturation\Casts\NumeroTvaNormalise;
-use App\Domain\Tenancy\Concerns\BelongsToMagasin;
+use App\Domain\Tenancy\Concerns\BelongsToSociete;
 use App\Domain\Tenancy\Concerns\FigeLeNomDeSesAuteurs;
+use App\Domain\Tenancy\Models\Magasin;
+use App\Domain\Tenancy\Services\TenantContext;
+use App\Domain\Tenancy\Support\CleDuModele;
 use App\Models\User;
 use Database\Factories\FournisseurFactory;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\SoftDeletes;
+use LogicException;
 
 /**
- * Un fournisseur du magasin, qui nomme qui a créé sa fiche et qui l'a
- * modifiée, archivée ou restaurée en dernier (cree_par, modifie_par, avec
- * leur nom figé), posés par les actions des fiches (voir
- * CreerUneFicheAction, ModifierUneFicheAction et ArchiverUneFicheAction) :
- * la base refuse ces écritures à un compte d'un cabinet lié ou à un
- * expert-comptable de la société dans un magasin que le client ne lui
- * ouvre pas (voir GardesDesCabinets::AUTEURS_DANS_UN_MAGASIN), et toute
- * écriture de la fiche qui garde un tel compte pour dernier auteur, même
- * sans changer modifie_par (voir
+ * Un fournisseur de la société : il facture la société, qui fait livrer
+ * l'achat à l'un de ses magasins, et se propose de lui-même dans chacun
+ * d'eux (BelongsToSociete, jamais BelongsToMagasin). Les produits, leur
+ * stock, leur coût moyen et leurs achats restent ceux de chaque magasin,
+ * qui le visent par une clé composée (societe_id, fournisseur_id) : la base
+ * refuse le fournisseur d'une autre société (voir
+ * PorteLaSocieteDeSonMagasin).
+ *
+ * Il nomme qui a créé sa fiche et qui l'a modifiée, archivée ou restaurée
+ * en dernier (cree_par, modifie_par, avec leur nom figé), et le magasin où
+ * chacun l'a fait (cree_dans_magasin_id, modifie_dans_magasin_id), posés
+ * par les actions des fiches (voir CreerUneFicheAction,
+ * ModifierUneFicheAction et ArchiverUneFicheAction) et par booted() depuis
+ * le magasin actif : la base refuse ces écritures à un compte d'un cabinet
+ * lié ou à un expert-comptable de la société dans un magasin que le client
+ * ne lui ouvre pas (voir GardesDesCabinets::AUTEURS_DANS_UN_MAGASIN et
+ * MAGASIN_DE_L_AUTEUR), et toute écriture de la fiche qui garde un tel
+ * compte pour dernier auteur, même sans changer modifie_par (voir
  * GardesDesCabinets::AUTEUR_DE_CHAQUE_ECRITURE) : chaque écriture nomme
  * son auteur (voir noterSonAuteur()).
  *
+ * Une fiche ne s'écrit que dans un magasin de la société (refus
+ * REFUS_HORS_D_UN_MAGASIN) : une société sans magasin n'a aucun
+ * fournisseur. Le magasin de la création et celui de la dernière écriture
+ * ne se montrent jamais dans un magasin, seulement dans l'espace de la
+ * société.
+ *
+ * @property int $societe_id
+ * @property string $nom
+ * @property string|null $siret
  * @property int|null $cree_par
  * @property string|null $cree_par_nom
+ * @property int $cree_dans_magasin_id
  * @property int|null $modifie_par
  * @property string|null $modifie_par_nom
+ * @property int $modifie_dans_magasin_id
+ * @property-read Magasin $magasinDeCreation
+ * @property-read Magasin $magasinDeLaDerniereModification
  */
 class Fournisseur extends Model
 {
     /** @use HasFactory<FournisseurFactory> */
-    use BelongsToMagasin, FigeLeNomDeSesAuteurs, HasFactory, Proposable, SoftDeletes;
+    use BelongsToSociete, FigeLeNomDeSesAuteurs, HasFactory, Proposable, SoftDeletes;
 
     /**
-     * Refus d'une action qui reçoit le fournisseur déjà chargé d'un autre
-     * magasin (voir BelongsToMagasin::relueDansLeMagasin()).
+     * Refus d'une action qui reçoit le fournisseur déjà chargé d'une autre
+     * société (voir BelongsToSociete::relueDansLaSociete()).
      */
-    public const REFUS_AUTRE_MAGASIN = 'Ce fournisseur n\'est pas un fournisseur du magasin.';
+    public const REFUS_AUTRE_SOCIETE = 'Ce fournisseur n\'est pas un fournisseur de la société.';
 
-    protected $fillable = [
-        'nom',
-        'siret',
-        'numero_tva',
-        'adresse',
-        'complement_adresse',
-        'code_postal',
-        'ville',
-        'pays',
-        'telephone',
-        'email',
-    ];
+    /**
+     * Refus d'une écriture de la fiche faite hors d'un magasin (espace de
+     * la société, du cabinet, tâche sans magasin).
+     */
+    public const REFUS_HORS_D_UN_MAGASIN = 'Une fiche de fournisseur ne s\'écrit que dans un magasin de la société.';
+
+    /**
+     * Ce que le journal d'audit retient d'une création ou d'une
+     * modification de la fiche (voir ActionAuditee::FournisseurCree et
+     * FournisseurModifie) : son identité et ses coordonnées.
+     *
+     * @var list<string>
+     */
+    public const CHAMPS_AUDITES = ['nom', 'siret', 'numero_tva', 'adresse', 'complement_adresse', 'code_postal', 'ville', 'pays', 'telephone', 'email'];
+
+    protected $fillable = self::CHAMPS_AUDITES;
 
     protected $casts = [
         'numero_tva' => NumeroTvaNormalise::class,
+        'cree_dans_magasin_id' => 'integer',
+        'modifie_dans_magasin_id' => 'integer',
     ];
+
+    /**
+     * Chaque écriture de la fiche (création, modification, archivage par
+     * noterSonAuteur() puis save(), restauration) se fait dans un magasin
+     * de la société, qu'elle retient : celui de sa création, une fois, et
+     * celui de sa dernière écriture. La garde des magasins ouverts y
+     * contrôle son auteur (voir GardesDesCabinets::MAGASIN_DE_L_AUTEUR).
+     * Hors d'un magasin (espace de la société, du cabinet, tâche sans
+     * magasin), elle ne s'écrit pas.
+     */
+    protected static function booted(): void
+    {
+        static::saving(function (Fournisseur $fournisseur): void {
+            $contexte = app(TenantContext::class);
+
+            if (! $contexte->has()) {
+                throw new LogicException(self::REFUS_HORS_D_UN_MAGASIN);
+            }
+
+            $magasin = CleDuModele::de($contexte->magasin());
+
+            if (! $fournisseur->exists) {
+                $fournisseur->setAttribute('cree_dans_magasin_id', $magasin);
+            }
+
+            $fournisseur->setAttribute('modifie_dans_magasin_id', $magasin);
+        });
+    }
 
     /**
      * Note ce compte comme l'auteur de la dernière modification de la
@@ -68,6 +129,28 @@ class Fournisseur extends Model
             ...($this->exists ? [] : ['cree_par' => $compte->getKey()]),
             'modifie_par' => $compte->getKey(),
         ]);
+    }
+
+    /**
+     * Le magasin où la fiche a été créée : pour l'espace de la société
+     * seulement (Magasin n'a aucun scope global).
+     *
+     * @return BelongsTo<Magasin, $this>
+     */
+    public function magasinDeCreation(): BelongsTo
+    {
+        return $this->belongsTo(Magasin::class, 'cree_dans_magasin_id');
+    }
+
+    /**
+     * Le magasin de la dernière écriture de la fiche : pour l'espace de la
+     * société seulement.
+     *
+     * @return BelongsTo<Magasin, $this>
+     */
+    public function magasinDeLaDerniereModification(): BelongsTo
+    {
+        return $this->belongsTo(Magasin::class, 'modifie_dans_magasin_id');
     }
 
     protected static function colonnesAuNomFige(): array

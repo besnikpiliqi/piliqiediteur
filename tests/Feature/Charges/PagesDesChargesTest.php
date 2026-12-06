@@ -427,10 +427,10 @@ class PagesDesChargesTest extends TestCase
 
     /**
      * Le client voit, sans les écrire, le mois de TVA et la TVA déductible
-     * que PILIQI propose ; le fournisseur se choisit aussi parmi ceux des
-     * magasins, sans en créer de fiche.
+     * que PILIQI propose ; le fournisseur se choisit aussi parmi ceux de la
+     * société, sans en créer de fiche.
      */
-    public function test_le_client_voit_le_mois_et_la_deductible_proposes_et_les_fournisseurs_des_magasins(): void
+    public function test_le_client_voit_le_mois_et_la_deductible_proposes_et_les_fournisseurs_de_la_societe(): void
     {
         $this->collaborateurDuCabinetLie($this->lyon);
         app(TenantContext::class)->runAs($this->paris, fn () => Fournisseur::factory()->create(['nom' => 'Grossiste Est']));
@@ -448,6 +448,40 @@ class PagesDesChargesTest extends TestCase
             ->assertSee('Grossiste Est');
 
         $this->assertSame(1, Fournisseur::query()->withoutGlobalScopes()->count());
+    }
+
+    /**
+     * Les fournisseurs proposés sont les fournisseurs non archivés de la
+     * société, écrits dans n'importe lequel de ses magasins, plus ceux de
+     * ses charges : jamais celui d'une autre société ni un archivé ; un
+     * administrateur limité à « Lyon » voit aussi celui écrit dans
+     * « Paris », fiche de la société.
+     */
+    public function test_les_fournisseurs_proposes_sont_ceux_de_la_societe_et_jamais_d_une_autre(): void
+    {
+        app(TenantContext::class)->runAs($this->paris, fn () => Fournisseur::factory()->create(['nom' => 'Grossiste Est']));
+        app(TenantContext::class)->runAs($this->lyon, function (): void {
+            Fournisseur::factory()->create(['nom' => 'Grossiste Sud']);
+            Fournisseur::factory()->trashed()->create(['nom' => 'Grossiste fermé']);
+        });
+        $marseille = $this->ouvrirUneSociete(['nom' => 'Marseille']);
+        app(TenantContext::class)->runAs($marseille, fn () => Fournisseur::factory()->create(['nom' => 'Grossiste Marseillais']));
+        app(TenantContext::class)->clear();
+        $this->deposer($this->proprietaire, $this->societe, $this->saisie(champs: ['fournisseur' => 'Bailleur de Lyon', 'numero_piece' => 'L-1']));
+        $administrateur = $this->administrateur($this->lyon, [$this->lyon->id], [], [PermissionRegistry::CHARGES_AJOUTER]);
+
+        foreach ([$this->proprietaire, $this->choisirSonMotDePasse($administrateur)] as $compte) {
+            $this->dansLEspaceDeLaSociete($this->societe, $compte);
+
+            Livewire::test(PageDesCharges::class, ['ecran' => PageDesCharges::SOCIETE])
+                ->mountTableAction('ajouterUneCharge')
+                ->assertSee('Grossiste Est')
+                ->assertSee('Grossiste Sud')
+                ->assertSee('Bailleur de Lyon')
+                ->assertDontSee('Grossiste fermé')
+                ->assertDontSee('Grossiste Marseillais')
+                ->assertSee('Texte libre, ou un fournisseur de la société ou de vos charges');
+        }
     }
 
     /**

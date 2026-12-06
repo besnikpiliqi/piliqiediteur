@@ -99,10 +99,10 @@ return [
         ],
         'protocole.fiche-relue-dans-le-magasin-actif' => [
             'puce' => 'Protocole de rigueur',
-            'regle' => 'Une action qui reçoit une fiche déjà chargée (client, fournisseur, produit) la relit dans le magasin actif avant toute écriture.',
+            'regle' => 'Une action qui reçoit une fiche déjà chargée la relit avant toute écriture : un client ou un produit dans le magasin actif, un fournisseur dans la société du magasin actif.',
             'tests' => [
                 'tests/Feature/Tenancy/TenantIsolationTest.php::test_le_client_d_un_autre_magasin_deja_charge_est_refuse_sans_rien_ecrire',
-                'tests/Feature/Tenancy/TenantIsolationTest.php::test_le_fournisseur_d_un_autre_magasin_deja_charge_est_refuse_sans_rien_ecrire',
+                'tests/Feature/Contacts/FournisseursDeLaSocieteTest.php::test_le_fournisseur_d_une_autre_societe_deja_charge_est_refuse_sans_rien_ecrire',
                 'tests/Feature/Tenancy/TenantIsolationTest.php::test_la_caisse_l_encaissement_et_l_avoir_refusent_le_client_d_un_autre_magasin',
                 'tests/Feature/Facturation/LignesUniquesTest.php::test_un_produit_d_un_autre_magasin_n_est_jamais_compare_ni_vendu',
             ],
@@ -161,11 +161,11 @@ return [
         ],
         'produit.magasins-isoles' => [
             'puce' => 'Produit',
-            'regle' => 'Dans une société, chaque magasin est strictement isolé : aucun client, produit, fournisseur, service, document, stock, caisse ni réglage local n\'est partagé ni mélangé entre magasins.',
+            'regle' => 'Dans une société, chaque magasin est strictement isolé : aucun client, produit, service, document, stock, caisse ni réglage local n\'est partagé ni mélangé entre magasins ; seuls les fournisseurs sont ceux de la société, et aucun magasin ne voit les achats d\'un autre chez eux.',
             'tests' => [
                 'tests/Feature/Tenancy/TenantIsolationTest.php::test_un_magasin_ne_voit_pas_les_enregistrements_dun_autre',
                 'tests/Feature/Tenancy/TenantIsolationTest.php::test_une_fiche_archivee_d_un_autre_magasin_reste_invisible',
-                'tests/Feature/Tenancy/TenantIsolationTest.php::test_le_fournisseur_archive_d_un_autre_magasin_ne_se_lit_pas_par_la_relation',
+                'tests/Feature/Contacts/FournisseursDeLaSocieteTest.php::test_le_fournisseur_archive_d_une_autre_societe_ne_se_lit_pas_par_la_relation',
                 'tests/Feature/Tenancy/TenantIsolationTest.php::test_un_magasin_de_la_meme_societe_ne_fait_pas_d_avoir_sur_une_vente_d_un_autre',
                 'tests/Feature/Tenancy/TenantIsolationTest.php::test_un_magasin_de_la_meme_societe_n_encaisse_pas_une_vente_d_un_autre',
                 'tests/Feature/Tenancy/TenantIsolationTest.php::test_un_magasin_de_la_meme_societe_ne_justifie_pas_une_vente_d_un_autre',

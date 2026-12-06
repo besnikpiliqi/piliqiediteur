@@ -1116,13 +1116,13 @@ class FactureAchatResourceTest extends TestCase
 
     /**
      * Le fournisseur de la facture est recopié sur les produits reçus : le
-     * fournisseur d'un autre magasin, envoyé par une requête forgée, est
+     * fournisseur d'une autre société, envoyé par une requête forgée, est
      * refusé et rien ne change, ni sur la facture ni sur le produit.
      */
-    public function test_le_fournisseur_d_un_autre_magasin_est_refuse_a_la_modification(): void
+    public function test_le_fournisseur_d_une_autre_societe_est_refuse_a_la_modification(): void
     {
         $this->ouvrirUneSociete(['nom' => 'Autre boutique']);
-        $fournisseurDUnAutreMagasin = Fournisseur::factory()->create();
+        $fournisseurDUneAutreSociete = Fournisseur::factory()->create();
         $this->connecterLeProprietaire();
         $fournisseur = Fournisseur::factory()->create();
         $produit = Produit::factory()->create(['cmup_ht' => 20, 'taux_tva' => 20]);
@@ -1131,7 +1131,7 @@ class FactureAchatResourceTest extends TestCase
         ], ['date_facture' => '2026-01-15']));
 
         Livewire::test(EditFactureAchat::class, ['record' => $factureAchat->getRouteKey()])
-            ->fillForm(['fournisseur_id' => $fournisseurDUnAutreMagasin->id, 'date_facture' => '2026-01-15'])
+            ->fillForm(['fournisseur_id' => $fournisseurDUneAutreSociete->id, 'date_facture' => '2026-01-15'])
             ->call('save')
             ->assertHasFormErrors(['fournisseur_id' => 'exists']);
 

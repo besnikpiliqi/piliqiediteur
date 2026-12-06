@@ -132,7 +132,7 @@ class ModifierFactureAchatAction
      * @param  list<PieceDeposee>  $pieces  les pièces du fournisseur ajoutées à la saisie (voir PiecesDuFournisseur)
      *
      * @throws AuthorizationException
-     * @throws LogicException quand le fournisseur n'est pas un fournisseur du magasin, ou que la facture d'achat n'est plus modifiable
+     * @throws LogicException quand le fournisseur n'est pas un fournisseur de la société, ou que la facture d'achat n'est plus modifiable
      * @throws ConfirmationDesEcartsRequiseException
      * @throws FichierRefuseException quand une pièce est refusée par ses contrôles, avant toute écriture
      */
@@ -166,7 +166,7 @@ class ModifierFactureAchatAction
 
             $estValidee = $factureAchat->statut === StatutFactureAchat::Validee;
             $fournisseur = Fournisseur::withTrashed()->whereKey($fournisseur->getKey())->sharedLock()->first()
-                ?? throw new LogicException(Fournisseur::REFUS_AUTRE_MAGASIN);
+                ?? throw new LogicException(Fournisseur::REFUS_AUTRE_SOCIETE);
 
             // Les produits que la réception a reçus et ceux que sa correction
             // reçoit, relus sous verrou avant d'être contrôlés : un archivage

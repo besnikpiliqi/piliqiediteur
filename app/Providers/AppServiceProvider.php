@@ -222,7 +222,7 @@ class AppServiceProvider extends ServiceProvider
         $this->declarerLaRechercheSansAccents();
         $this->afficherLesDatesAuCalendrier();
         $this->declarerLAdresseDeConnexion();
-        $this->limiterLesChoixAuMagasin();
+        $this->limiterLesChoixASaPortee();
         $this->garderLesChoixDuPanneauSociete();
         $this->nommerLesChampsDansLesMessages();
         $this->ecrireLesDatesEnFrancaisDansLesMessages();
@@ -524,11 +524,13 @@ class AppServiceProvider extends ServiceProvider
     /**
      * Un Select relationship() ne valide son choix qu'avec une règle
      * « exists » sur toute la table (voir Select::relationship()) : une
-     * requête Livewire forgée y ferait passer le client ou le fournisseur
-     * d'un autre magasin. Chaque Select qui pointe vers un modèle de
-     * magasin exige donc en plus BelongsToMagasin::regleExisteDansLeMagasin(),
-     * sans qu'aucun formulaire puisse l'oublier. Cette règle refuse aussi
-     * une fiche archivée.
+     * requête Livewire forgée y ferait passer le client d'un autre magasin
+     * ou le fournisseur d'une autre société. Chaque Select qui pointe vers
+     * un modèle de magasin (BelongsToMagasin) exige donc en plus
+     * regleExisteDansLeMagasin(), et vers un modèle de société
+     * (BelongsToSociete, le fournisseur) regleExisteDansLaSociete(), sans
+     * qu'aucun formulaire puisse l'oublier. Cette règle refuse aussi une
+     * fiche archivée.
      *
      * Le client ou le fournisseur d'un document se choisit avec
      * relationProposable() plutôt que relationship() : seules les fiches
@@ -545,12 +547,12 @@ class AppServiceProvider extends ServiceProvider
      * revérifiée : elle n'a pas été choisie dans ce formulaire, et une
      * fiche archivée depuis reste rattachée telle quelle.
      */
-    private function limiterLesChoixAuMagasin(): void
+    private function limiterLesChoixASaPortee(): void
     {
         Select::configureUsing(function (Select $select): void {
             $select->rule(
-                static fn (Select $component): ?Exists => self::regleDuChoixDansLeMagasin($component),
-                static fn (Select $component): bool => self::regleDuChoixDansLeMagasin($component) !== null,
+                static fn (Select $component): ?Exists => self::regleDuChoixDansSaPortee($component),
+                static fn (Select $component): bool => self::regleDuChoixDansSaPortee($component) !== null,
             );
         });
 
@@ -579,12 +581,13 @@ class AppServiceProvider extends ServiceProvider
 
     /**
      * La règle « exists » d'un choix d'une fiche d'un magasin (un modèle
-     * BelongsToMagasin, le seul qui sait regleExisteDansLeMagasin()), à
-     * vérifier quand la fiche est nouvelle ou que le choix a changé, parmi
-     * les fiches proposées pour un modèle Proposable ; null pour tout
-     * autre champ.
+     * BelongsToMagasin, qui sait regleExisteDansLeMagasin()) ou d'une
+     * société (un modèle BelongsToSociete, qui sait
+     * regleExisteDansLaSociete()), à vérifier quand la fiche est nouvelle ou
+     * que le choix a changé, parmi les fiches proposées pour un modèle
+     * Proposable ; null pour tout autre champ.
      */
-    private static function regleDuChoixDansLeMagasin(Select $component): ?Exists
+    private static function regleDuChoixDansSaPortee(Select $component): ?Exists
     {
         $relation = $component->getRelationship();
 
@@ -594,15 +597,19 @@ class AppServiceProvider extends ServiceProvider
 
         $modele = $relation->getRelated()::class;
         $fiche = $relation->getParent();
+        $dansLeMagasin = method_exists($modele, 'regleExisteDansLeMagasin');
 
-        if (! method_exists($modele, 'regleExisteDansLeMagasin')
-            || ($fiche->exists && ValeurSimple::enTexte($component->getState()) === ValeurSimple::enTexte($fiche->getOriginal($relation->getForeignKeyName())))) {
+        if (! $dansLeMagasin && ! method_exists($modele, 'regleExisteDansLaSociete')) {
+            return null;
+        }
+
+        if ($fiche->exists && ValeurSimple::enTexte($component->getState()) === ValeurSimple::enTexte($fiche->getOriginal($relation->getForeignKeyName()))) {
             return null;
         }
 
         $parmi = in_array(Proposable::class, class_uses_recursive($modele), true) ? $modele::query()->scopes(['proposables']) : null;
 
-        return ValeursLues::instance($modele::regleExisteDansLeMagasin($parmi), Exists::class);
+        return ValeursLues::instance($dansLeMagasin ? $modele::regleExisteDansLeMagasin($parmi) : $modele::regleExisteDansLaSociete($parmi), Exists::class);
     }
 
     /**

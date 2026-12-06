@@ -183,7 +183,12 @@ final class AchatsDuTableauDeBord
     }
 
     /**
-     * Les noms de ces fournisseurs de ces magasins, par identifiant.
+     * Les noms des fournisseurs de la société de ces magasins, ceux que leurs
+     * achats désignent seulement, par identifiant, sans autre colonne : un
+     * fournisseur est de la société (voir Fournisseur), la lecture, hors de
+     * tout scope, se filtre par la société de ces magasins, et les
+     * identifiants viennent des achats de ces magasins, que le périmètre a
+     * contrôlés.
      *
      * @param  Collection<int, Magasin>  $magasins
      * @param  list<int>  $fournisseurs
@@ -200,8 +205,9 @@ final class AchatsDuTableauDeBord
         }
 
         $noms = [];
+        $societes = array_values(array_unique(array_map(static fn (Magasin $magasin): int => ValeurSimple::enEntier($magasin->getAttribute('societe_id')), $magasins->all())));
 
-        foreach (DB::table('fournisseurs')->whereIn('magasin_id', $magasins->modelKeys())->whereIn('id', $fournisseurs)->get(['id', 'nom']) as $fournisseur) {
+        foreach (DB::table('fournisseurs')->whereIn('societe_id', $societes)->whereIn('id', $fournisseurs)->get(['id', 'nom']) as $fournisseur) {
             $noms[ValeurSimple::enEntier($fournisseur->id)] = ValeurSimple::enTexte($fournisseur->nom);
         }
 

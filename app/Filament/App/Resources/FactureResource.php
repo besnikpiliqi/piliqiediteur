@@ -236,7 +236,7 @@ class FactureResource extends Resource
                     ->label('Client')
                     // Un client archivé ne reçoit plus de nouveau document,
                     // même si ceux qu'il a déjà le gardent (voir
-                    // Facture::client() et AppServiceProvider::limiterLesChoixAuMagasin()).
+                    // Facture::client() et AppServiceProvider::limiterLesChoixASaPortee()).
                     ->relationProposable('client', 'nom', ClientResource::colonnesDeRecherche())
                     ->searchable()
                     ->preload()

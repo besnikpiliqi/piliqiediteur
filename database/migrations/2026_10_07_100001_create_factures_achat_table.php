@@ -14,6 +14,10 @@ return new class extends Migration
         Schema::create('factures_achat', function (Blueprint $table) {
             $table->id();
             $table->foreignId('magasin_id')->constrained('magasins')->restrictOnDelete();
+            // La société de son magasin, posée à sa création et jamais
+            // changée (voir PorteLaSocieteDeSonMagasin) : son fournisseur
+            // est un fournisseur de la société (voir Fournisseur).
+            $table->unsignedBigInteger('societe_id');
             $table->foreignId('fournisseur_id');
             $table->foreignId('cree_par')->nullable()->constrained('users')->restrictOnDelete();
             // Le nom de cette personne au moment de l'opération (voir
@@ -92,11 +96,15 @@ return new class extends Migration
             // une pièce ne se joint qu'à une facture de son magasin.
             $table->unique(['magasin_id', 'id']);
             $table->index(['magasin_id', 'fournisseur_id']);
+            // Les achats d'un fournisseur dans toute la société, pour sa
+            // fiche dans l'espace de la société (voir AchatsChezUnFournisseur).
+            $table->index(['societe_id', 'fournisseur_id']);
             $table->index(['magasin_id', 'tva_a_verifier']);
             $table->index(['magasin_id', 'piece_manquante']);
             $table->index(['magasin_id', 'statut', 'date_facture']);
 
-            $table->foreign(['magasin_id', 'fournisseur_id'])->references(['magasin_id', 'id'])->on('fournisseurs')->restrictOnDelete();
+            $table->foreign(['societe_id', 'magasin_id'])->references(['societe_id', 'id'])->on('magasins')->restrictOnDelete();
+            $table->foreign(['societe_id', 'fournisseur_id'])->references(['societe_id', 'id'])->on('fournisseurs')->restrictOnDelete();
         });
 
         // Seule une société qui a des articles achète des marchandises

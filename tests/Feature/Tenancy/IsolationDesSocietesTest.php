@@ -16,6 +16,7 @@ use App\Domain\Charges\Models\LigneDeCharge;
 use App\Domain\Charges\Models\PieceDeCharge;
 use App\Domain\Charges\Models\TypeDeChargeDeLaSociete;
 use App\Domain\Contacts\Models\Client;
+use App\Domain\Contacts\Models\Fournisseur;
 use App\Domain\Demonstration\Models\CompteDuBandeau;
 use App\Domain\Demonstration\Models\CourrielDeLaDemonstration;
 use App\Domain\Demonstration\Models\Demonstration;
@@ -114,6 +115,7 @@ class IsolationDesSocietesTest extends TestCase
         CompteExpertComptable::class,
         EcartSirene::class,
         EntreeAudit::class,
+        Fournisseur::class,
         Identifiant::class,
         InvitationCabinet::class,
         LienCabinet::class,

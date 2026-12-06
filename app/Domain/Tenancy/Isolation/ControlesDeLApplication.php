@@ -7,6 +7,7 @@ use App\Domain\Authorization\PermissionRegistry;
 use App\Domain\Catalogue\Models\Produit;
 use App\Domain\Charges\Models\Charge;
 use App\Domain\Contacts\Models\Client;
+use App\Domain\Contacts\Models\Fournisseur;
 use App\Domain\Facturation\Models\Avoir;
 use App\Domain\Facturation\Models\ClotureCaisse;
 use App\Domain\Facturation\Models\ClotureCaissePersonnelle;
@@ -44,8 +45,8 @@ use ReflectionClass;
  *   réflexion sur tous les modèles d'app/) ;
  * - pour chaque compte, la vue que les modèles et les règles d'accès de
  *   PILIQI lui donnent (magasins qu'il ouvre, comme à sa connexion, puis,
- *   dans chacun, comme magasin actif, ses clients, produits, ventes, avoirs,
- *   paiements, devis, achats, clôtures et relevés, et ses notifications,
+ *   dans chacun, comme magasin actif, ses clients, produits, fournisseurs de
+ *   la société, ventes, avoirs, paiements, devis, achats, clôtures et relevés, et ses notifications,
  *   charges et téléchargements) est comparée à ce qu'une requête SQL directe
  *   dit qu'il doit voir, à partir des affectations, des cases et des liens
  *   des cabinets : une ligne vue de trop (fuite) ou une ligne due qui manque
@@ -185,6 +186,7 @@ final class ControlesDeLApplication
         $societe = $compte->societe;
         $this->contexte->runAsSociete($societe, function () use ($resultat, $compte): void {
             $this->comparer($resultat, 'charges', $compte, null, ValeursLues::entiers(Charge::query()->orderBy('id')->pluck('id')), $this->ids('select id from charges where societe_id = ? order by id', [$compte->societe_id]));
+            $this->comparer($resultat, 'fournisseurs', $compte, null, ValeursLues::entiers(Fournisseur::query()->orderBy('id')->pluck('id')), $this->ids('select id from fournisseurs where societe_id = ? and deleted_at is null order by id', [$compte->societe_id]));
             $this->comparer($resultat, 'telechargements_documents', $compte, null, ValeursLues::entiers(TelechargementDeDocuments::query()->where('demande_par', $compte->getKey())->orderBy('id')->pluck('id')), $this->ids('select id from telechargements_documents where societe_id = ? and demande_par = ? order by id', [$compte->societe_id, CleDuModele::de($compte)]));
         });
     }
@@ -203,7 +205,9 @@ final class ControlesDeLApplication
      * Ce que le compte lit dans ce magasin, magasin actif, par table : la
      * lecture des modèles et des règles d'accès de PILIQI (scopes, droits),
      * et les identifiants que la base dit qu'il doit voir (une fiche
-     * archivée, client ou produit, ne se lit plus : elle n'est pas due). Les ventes, les
+     * archivée, client ou produit, ne se lit plus : elle n'est pas due), et
+     * les fournisseurs non archivés de la société du magasin, proposés dans
+     * chacun de ses magasins. Les ventes, les
      * avoirs, les paiements, les clôtures du jour et les relevés de caisse
      * suivent le choix des écrans : tous avec « voir celles de toute
      * l'équipe », les siens sinon (voir FactureResource, AvoirResource,
@@ -228,6 +232,7 @@ final class ControlesDeLApplication
         return [
             'clients' => [fn (): iterable => $ids(Client::query()), $nonArchivesDuMagasin('clients')],
             'produits' => [fn (): iterable => $ids(Produit::query()), $nonArchivesDuMagasin('produits')],
+            'fournisseurs' => [fn (): iterable => $ids(Fournisseur::query()), $this->ids('select id from fournisseurs where societe_id = (select societe_id from magasins where id = ?) and deleted_at is null order by id', [$id])],
             'devis' => [fn (): iterable => $ids(Devis::query()), $tousDuMagasin('devis')],
             'factures_achat' => [fn (): iterable => $ids(FactureAchat::query()), $tousDuMagasin('factures_achat')],
             'factures' => [fn (): iterable => $ids(Facture::query()->visiblesPar($compte)), $sienOuTous($toutes, 'factures', 'cree_par', $toutes || $siennes)],

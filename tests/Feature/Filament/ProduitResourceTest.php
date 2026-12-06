@@ -25,6 +25,7 @@ use App\Filament\App\Resources\ProduitResource\Pages\EditProduit;
 use App\Filament\App\Resources\ProduitResource\Pages\ListProduits;
 use App\Models\User;
 use Filament\Facades\Filament;
+use Filament\Tables\Filters\SelectFilter;
 use Illuminate\Database\Events\QueryExecuted;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\DB;
@@ -207,6 +208,38 @@ class ProduitResourceTest extends TestCase
     }
 
     /**
+     * Un fournisseur est de la société, mais le filtre de « Lyon 2 » ne
+     * propose que ceux des produits de « Lyon 2 », archivés compris : un
+     * fournisseur dont « Lyon 2 » n'a aucun produit (celui de « Lyon 1 »
+     * ou sans produit) et un fournisseur d'une autre société n'y sont
+     * jamais.
+     */
+    public function test_le_filtre_du_fournisseur_ne_propose_que_les_fournisseurs_des_produits_du_magasin(): void
+    {
+        $lyon1 = $this->ouvrirUneSociete(['nom' => 'Lyon 1']);
+        $lyon2 = $this->ouvrirUnAutreMagasin($lyon1, ['nom' => 'Lyon 2']);
+        $marseille = $this->ouvrirUneSociete(['nom' => 'Marseille']);
+        $actif = $this->fournisseurCreeDans($lyon1, ['nom' => 'Grossiste du Sud']);
+        $archive = app(TenantContext::class)->runAs($lyon1, fn (): Fournisseur => Fournisseur::factory()->trashed()->create(['nom' => 'Grossiste fermé']));
+        $deLyon1Seulement = $this->fournisseurCreeDans($lyon1, ['nom' => 'Grossiste de Lyon 1']);
+        $this->fournisseurCreeDans($lyon1, ['nom' => 'Grossiste sans produit']);
+        $deMarseille = $this->fournisseurCreeDans($marseille, ['nom' => 'Grossiste Marseillais']);
+        app(TenantContext::class)->runAs($lyon2, function () use ($actif, $archive): void {
+            Produit::factory()->create()->rattacherAuFournisseur($actif->id);
+            Produit::factory()->create()->rattacherAuFournisseur($archive->id);
+            Produit::factory()->create();
+        });
+        app(TenantContext::class)->runAs($lyon1, fn () => Produit::factory()->create()->rattacherAuFournisseur($deLyon1Seulement->id));
+        $this->dansLeMagasin($lyon2, $this->proprietaireDe($lyon2));
+
+        $filtre = Livewire::test(ListProduits::class)->instance()->getTable()->getFilter('fournisseur_id');
+
+        $this->assertInstanceOf(SelectFilter::class, $filtre);
+        $this->assertSame(['Grossiste du Sud', 'Grossiste fermé'], $filtre->getRelationshipQuery()->pluck('fournisseurs.nom')->all());
+        $this->assertNotContains($deMarseille->nom, $filtre->getRelationshipQuery()->pluck('fournisseurs.nom')->all());
+    }
+
+    /**
      * Un produit reçu sur une facture d'achat affiche le fournisseur chez
      * qui il vient d'être acheté ; un produit jamais acheté n'en a pas, ni
      * un produit que la correction de sa seule facture d'achat validée a
@@ -323,11 +356,12 @@ class ProduitResourceTest extends TestCase
         $this->connecterProprietaire();
         $autre = Produit::factory()->create(['reference' => 'XYZ-1', 'nom' => 'Autre écran']);
         $magasinId = app(TenantContext::class)->id();
+        $societeId = app(TenantContext::class)->societe()->getKey();
         $autreMembreAEnregistre = false;
-        DB::listen(static function (QueryExecuted $requete) use (&$autreMembreAEnregistre, $magasinId): void {
+        DB::listen(static function (QueryExecuted $requete) use (&$autreMembreAEnregistre, $magasinId, $societeId): void {
             if (! $autreMembreAEnregistre && str_starts_with($requete->sql, 'select') && str_contains($requete->sql, 'reference_normalisee')) {
                 $autreMembreAEnregistre = true;
-                DB::table('produits')->insert(['magasin_id' => $magasinId, 'reference' => 'ABC', 'reference_normalisee' => 'abc', 'nom' => 'Écran', 'taux_tva' => 20]);
+                DB::table('produits')->insert(['magasin_id' => $magasinId, 'societe_id' => $societeId, 'reference' => 'ABC', 'reference_normalisee' => 'abc', 'nom' => 'Écran', 'taux_tva' => 20]);
             }
         });
 
@@ -383,18 +417,18 @@ class ProduitResourceTest extends TestCase
     /**
      * Le fournisseur d'un produit est celui de son dernier achat validé :
      * il ne se choisit pas sur la fiche, et un fournisseur glissé dans une
-     * requête forgée -- ici celui d'un autre magasin -- est ignoré à la
+     * requête forgée -- ici celui d'une autre société -- est ignoré à la
      * modification.
      */
     public function test_un_fournisseur_force_sur_la_fiche_est_ignore(): void
     {
         $this->ouvrirUneSociete(['nom' => 'Autre boutique']);
-        $fournisseurDUnAutreMagasin = Fournisseur::factory()->create();
+        $fournisseurDUneAutreSociete = Fournisseur::factory()->create();
         $this->connecterProprietaire();
         $produit = Produit::factory()->create();
 
         Livewire::test(EditProduit::class, ['record' => $produit->getRouteKey()])
-            ->set('data.fournisseur_id', $fournisseurDUnAutreMagasin->id)
+            ->set('data.fournisseur_id', $fournisseurDUneAutreSociete->id)
             ->call('save')
             ->assertHasNoFormErrors();
 

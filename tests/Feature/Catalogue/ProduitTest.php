@@ -118,6 +118,7 @@ class ProduitTest extends TestCase
 
         $this->assertThrows($this->dansUnPointDeSauvegarde(fn () => DB::table('produits')->insert([
             'magasin_id' => $produit->magasin_id,
+            'societe_id' => $produit->societe_id,
             'reference' => 'abc',
             'reference_normalisee' => Produit::normaliserReference('abc'),
             'nom' => 'Doublon',
@@ -138,11 +139,12 @@ class ProduitTest extends TestCase
     public function test_une_reference_prise_entre_temps_par_un_autre_membre_est_refusee_sans_erreur_de_la_base(): void
     {
         $magasinId = app(TenantContext::class)->id();
+        $societeId = app(TenantContext::class)->societe()->getKey();
         $autreMembreAEnregistre = false;
-        DB::listen(static function (QueryExecuted $requete) use (&$autreMembreAEnregistre, $magasinId): void {
+        DB::listen(static function (QueryExecuted $requete) use (&$autreMembreAEnregistre, $magasinId, $societeId): void {
             if (! $autreMembreAEnregistre && str_starts_with($requete->sql, 'select') && str_contains($requete->sql, 'reference_normalisee')) {
                 $autreMembreAEnregistre = true;
-                DB::table('produits')->insert(['magasin_id' => $magasinId, 'reference' => 'ABC', 'reference_normalisee' => 'abc', 'nom' => 'Écran', 'taux_tva' => 20]);
+                DB::table('produits')->insert(['magasin_id' => $magasinId, 'societe_id' => $societeId, 'reference' => 'ABC', 'reference_normalisee' => 'abc', 'nom' => 'Écran', 'taux_tva' => 20]);
             }
         });
 

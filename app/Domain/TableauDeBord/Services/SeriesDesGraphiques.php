@@ -495,6 +495,9 @@ final class SeriesDesGraphiques
     }
 
     /**
+     * Un fournisseur de la société, ses achats additionnés sur les magasins
+     * comptés : il n'a qu'une barre, qui ne nomme aucun magasin.
+     *
      * @param  Collection<int, Magasin>  $magasins
      */
     private function achatsParFournisseur(CalculDesSeries $calcul, Collection $magasins): SerieDuGraphique
@@ -502,14 +505,14 @@ final class SeriesDesGraphiques
         $parFournisseur = [];
 
         foreach ($calcul->dansLaPeriode($this->documentsDAchat($calcul), CleDuModele::desModeles($magasins)) as $document) {
-            $parFournisseur[$document['fournisseur']] = ['magasin' => $document['magasin'], 'valeur' => ($parFournisseur[$document['fournisseur']]['valeur'] ?? 0) + $calcul->signe($document) * $document['ht']];
+            $parFournisseur[$document['fournisseur']] = ['magasin' => null, 'valeur' => ($parFournisseur[$document['fournisseur']]['valeur'] ?? 0) + $calcul->signe($document) * $document['ht']];
         }
 
         $noms = $this->achats->nomsDesFournisseurs($calcul->perimetre, $magasins, array_keys($parFournisseur));
         $classes = [];
 
         foreach ($parFournisseur as $fournisseur => $total) {
-            $classes[(string) $fournisseur] = ['libelle' => $noms[$fournisseur] ?? 'Fournisseur', 'magasin' => $total['magasin'], 'valeur' => $total['valeur']];
+            $classes[(string) $fournisseur] = ['libelle' => $noms[$fournisseur] ?? 'Fournisseur', 'magasin' => null, 'valeur' => $total['valeur']];
         }
 
         return $this->classement($classes, $magasins, 'Achats HT');
@@ -665,9 +668,11 @@ final class SeriesDesGraphiques
 
     /**
      * Les dix premiers de ce classement, par valeur décroissante puis par
-     * nom ; le nom dit le magasin quand la carte en compte plusieurs.
+     * nom ; le nom dit le magasin quand la carte en compte plusieurs, sauf
+     * pour une classe qui n'est d'aucun magasin (un fournisseur de la
+     * société).
      *
-     * @param  array<int|string, array{libelle: string, magasin: int, valeur: int}>  $classes
+     * @param  array<int|string, array{libelle: string, magasin: int|null, valeur: int}>  $classes
      * @param  Collection<int, Magasin>  $magasins
      * @param  'euros'|'nombre'  $unite
      */
@@ -679,7 +684,7 @@ final class SeriesDesGraphiques
         $noms = $magasins->mapWithKeys(fn (Magasin $magasin): array => [CleDuModele::de($magasin) => (string) $magasin->nom]);
 
         return new SerieDuGraphique(
-            array_values(array_map(fn (array $classe): string => $classe['libelle'].($plusieurs ? ' · '.$noms[$classe['magasin']] : ''), $premiers)),
+            array_values(array_map(fn (array $classe): string => $classe['libelle'].($plusieurs && $classe['magasin'] !== null ? ' · '.$noms[$classe['magasin']] : ''), $premiers)),
             [SerieDuGraphique::jeu($libelle, array_column($premiers, 'valeur'), $unite)],
         );
     }

@@ -2,8 +2,6 @@
 
 namespace Tests\Feature\Tenancy;
 
-use App\Domain\Achats\Actions\CreerFactureAchatAction;
-use App\Domain\Achats\Actions\ModifierFactureAchatAction;
 use App\Domain\Achats\Models\AvoirFournisseur;
 use App\Domain\Achats\Models\FactureAchat;
 use App\Domain\Achats\Models\LigneAchat;
@@ -98,7 +96,6 @@ use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\ModelNotFoundException;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\File;
-use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Facades\Validator;
 use Illuminate\Support\Str;
 use InvalidArgumentException;
@@ -148,7 +145,6 @@ class TenantIsolationTest extends TestCase
         EnvoiDocument::class,
         Facture::class,
         FactureAchat::class,
-        Fournisseur::class,
         InventaireOuverture::class,
         PanierCaisse::class,
         Produit::class,
@@ -357,7 +353,6 @@ class TenantIsolationTest extends TestCase
     {
         return [
             'client' => [Client::class],
-            'fournisseur' => [Fournisseur::class],
             'produit' => [Produit::class],
         ];
     }
@@ -391,29 +386,6 @@ class TenantIsolationTest extends TestCase
         $this->assertTrue($existe($ficheB));
         $this->assertFalse($existe($ficheArchiveeA, $modelClass::withTrashed()));
         $this->assertTrue($existe($ficheArchiveeB, $modelClass::withTrashed()));
-    }
-
-    /**
-     * Le fournisseur d'un produit se lit archivé compris (voir
-     * Produit::fournisseur()), mais jamais celui d'un autre magasin, même
-     * si l'identifiant y pointe. La base refuse d'abord une telle
-     * référence (clé composée) ; le test la fabrique malgré elle, comme le
-     * propriétaire des tables, pour éprouver la relation.
-     */
-    public function test_le_fournisseur_archive_d_un_autre_magasin_ne_se_lit_pas_par_la_relation(): void
-    {
-        $contexte = app(TenantContext::class);
-        $contexte->set($this->magasinA);
-        $fournisseurA = Fournisseur::factory()->trashed()->create();
-
-        $contexte->set($this->magasinB);
-        $produitB = Produit::factory()->create();
-        $pointerVersA = fn () => Produit::query()->whereKey($produitB->id)->update(['fournisseur_id' => $fournisseurA->id]);
-        $this->assertRefuseeParLaCleDuMagasin($pointerVersA, 'produits', 'fournisseur_id');
-        $this->falsifierMalgreLaCleDuMagasin('produits', 'fournisseur_id');
-        $pointerVersA();
-
-        $this->assertNull($produitB->fresh()->fournisseur);
     }
 
     /**
@@ -490,13 +462,12 @@ class TenantIsolationTest extends TestCase
     /**
      * Les fiches que corrige ModifierUneFicheAction.
      *
-     * @return array<string, array{0: class-string<Client|Fournisseur|Produit|Service>}>
+     * @return array<string, array{0: class-string<Client|Produit|Service>}>
      */
     public static function fichesModifiables(): array
     {
         return [
             'client' => [Client::class],
-            'fournisseur' => [Fournisseur::class],
             'produit' => [Produit::class],
             'service' => [Service::class],
         ];
@@ -508,7 +479,7 @@ class TenantIsolationTest extends TestCase
      * la retrouve pas sous son verrou, même quand on la lui passe, le dit,
      * et la fiche reste telle qu'elle était.
      *
-     * @param  class-string<Client|Fournisseur|Produit|Service>  $modelClass
+     * @param  class-string<Client|Produit|Service>  $modelClass
      */
     #[DataProvider('fichesModifiables')]
     public function test_un_magasin_de_la_meme_societe_ne_corrige_pas_la_fiche_d_un_autre(string $modelClass): void
@@ -540,13 +511,6 @@ class TenantIsolationTest extends TestCase
         'avoirs', 'lignes_avoir', 'avoir_allocations', 'recus_paiement', 'lignes_recu_paiement',
         'sequences_documents', 'enregistrements_fiscaux', 'mouvements_stock', 'paniers_caisse', 'actions_traitees',
     ];
-
-    /**
-     * Les tables qu'écrit une facture d'achat saisie ou corrigée.
-     *
-     * @var list<string>
-     */
-    private const TABLES_DES_ACHATS = ['factures_achat', 'lignes_achat', 'taux_factures_achat', 'pieces_fournisseur', 'journal_audit'];
 
     /**
      * Chaque geste avec le client d'un autre magasin, de la même société ou
@@ -665,49 +629,6 @@ class TenantIsolationTest extends TestCase
     }
 
     /**
-     * @return array<string, array{0: Closure(User, Fournisseur, list<array<string, mixed>>, FactureAchat): FactureAchat, 1: bool, 2: bool}>
-     */
-    public static function achatsAvecLeFournisseurDUnAutreMagasin(): array
-    {
-        return self::avecUneFicheDUnAutreMagasin([
-            'facture d\'achat créée' => static fn (User $auteur, Fournisseur $fournisseur, array $lignes): FactureAchat => app(CreerFactureAchatAction::class)->handle($auteur, $fournisseur, $lignes, ['date_facture' => '2026-10-09']),
-            'brouillon d\'achat modifié' => static fn (User $auteur, Fournisseur $fournisseur, array $lignes, FactureAchat $brouillon): FactureAchat => app(ModifierFactureAchatAction::class)->handle($auteur, $brouillon, $fournisseur, $lignes, ['date_facture' => '2026-10-09']),
-        ]);
-    }
-
-    /**
-     * Une facture d'achat saisie ou corrigée relit le fournisseur reçu
-     * dans le magasin actif avant toute écriture : celui d'un autre
-     * magasin est refusé, le brouillon garde son fournisseur et rien ne
-     * s'écrit ; le même geste réussit avec un fournisseur du magasin.
-     *
-     * @param  Closure(User, Fournisseur, list<array<string, mixed>>, FactureAchat): FactureAchat  $geste
-     */
-    #[DataProvider('achatsAvecLeFournisseurDUnAutreMagasin')]
-    public function test_le_fournisseur_d_un_autre_magasin_deja_charge_est_refuse_sans_rien_ecrire(Closure $geste, bool $memeSociete, bool $magasinChange): void
-    {
-        Storage::fake('local');
-        $this->travelTo(self::aParis('2026-10-09 10:00:00'));
-        $etranger = $this->ficheDUnAutreMagasin(Fournisseur::class, $memeSociete);
-        $local = Fournisseur::factory()->create();
-        $produit = Produit::factory()->create();
-        $lignes = [['produit_id' => $produit->id, 'quantite' => 2, 'prix_unitaire_ht' => 1]];
-        $brouillon = app(CreerFactureAchatAction::class)->handle(self::auteur(), $local, $lignes, ['date_facture' => '2026-10-09']);
-        $this->assertSame($local->id, $geste(self::auteur(), $local, $lignes, $brouillon)->fournisseur_id);
-
-        if ($magasinChange) {
-            $etranger->setAttribute('magasin_id', $this->magasinA->id);
-        }
-
-        $avant = $this->instantaneDesTables(...self::TABLES_DES_ACHATS);
-
-        $this->assertThrows(fn () => $geste(self::auteur(), $etranger, $lignes, $brouillon), LogicException::class, Fournisseur::REFUS_AUTRE_MAGASIN);
-
-        $this->assertSame($avant, $this->instantaneDesTables(...self::TABLES_DES_ACHATS));
-        $this->assertSame($local->id, $brouillon->fresh()?->fournisseur_id);
-    }
-
-    /**
      * @return array<string, array{0: class-string<RessourceFilament>, 1: string, 2: Closure(Magasin): Model}>
      */
     public static function pagesDUnEnregistrement(): array
@@ -725,7 +646,7 @@ class TenantIsolationTest extends TestCase
             'facture d\'achat, modification' => [FactureAchatResource::class, 'edit', static fn (): Model => FactureAchat::factory()->create()],
             'facture, détail' => [FactureResource::class, 'view', static fn (): Model => Facture::factory()->create()],
             'facture, modification' => [FactureResource::class, 'edit', static fn (): Model => Facture::factory()->create()],
-            'fournisseur, modification' => [FournisseurResource::class, 'edit', static fn (): Model => Fournisseur::factory()->create()],
+            'fournisseur d\'une autre société, modification' => [FournisseurResource::class, 'edit', static fn (): Model => Fournisseur::factory()->create()],
             'inventaire d\'ouverture, détail' => [InventaireOuvertureResource::class, 'view', static fn (): Model => InventaireOuverture::factory()->create()],
             'inventaire d\'ouverture, modification' => [InventaireOuvertureResource::class, 'edit', static fn (): Model => InventaireOuverture::factory()->create()],
             'membre de l\'équipe, modification' => [EquipeDuMagasinResource::class, 'edit', static fn (Magasin $magasin): Model => Affectation::query()
@@ -907,7 +828,7 @@ class TenantIsolationTest extends TestCase
      * autre, telle que ce magasin l'a enregistrée ; le magasin A redevient
      * le magasin actif.
      *
-     * @template TFiche of Client|Fournisseur
+     * @template TFiche of Client
      *
      * @param  class-string<TFiche>  $modele
      * @return TFiche

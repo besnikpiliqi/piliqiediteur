@@ -34,11 +34,13 @@ Hors du lot :
 - la réception automatique des factures (étape 2) : aucune méthode de recherche par SIRET n'est écrite, ce serait du code mort ;
 - le rapprochement par l'API, qui passe déjà par `CreerFactureAchatAction` (`SourceFactureAchat::Api`) avec un fournisseur choisi par l'appelant.
 
+Décision de l'éditeur du 06/12/2026, qui prime sur le point 6 de CLAUDE.md (et déjà écrite `SEMIS-ARRET-06-12` dans la matrice) : **le lot ne touche pas le semis** (`database/seeders/`, `SemisComplet`, ses classes de gestes, ses tests du groupe `semis`), ni les bases modèles de la démonstration. Il ne répare pas le semis si le changement de schéma le casse : il le dit dans les risques (§ 8). Les fabriques des tests (`database/factories/`) et `app:verifier-isolation` restent dans le lot.
+
 ---
 
 ## 1. Schéma final des tables touchées (texte exact des migrations)
 
-Une seule migration de création par table : on modifie la migration de création existante, jamais une migration `add_…`. Aucun code de reprise de données. `php artisan migrate:fresh --seed` reconstruit tout.
+Une seule migration de création par table : on modifie la migration de création existante, jamais une migration `add_…`. Aucun code de reprise de données. `php artisan migrate:fresh` reconstruit la base, et la CI la recrée à chaque test.
 
 ### 1.1 `database/migrations/2026_10_02_200002_create_fournisseurs_table.php` (remplacer tout le fichier)
 
@@ -409,7 +411,11 @@ Raison : ils portent désormais `societe_id`.
   - `rattacherAuFournisseur()` (l.267) ne change pas de code (la clé composée garde la société).
 - `FactureAchat::fournisseur()` (l.153) reste `belongsTo(Fournisseur::class)->withTrashed()` ; son docblock dit « un fournisseur de la société ».
 - Ajouter `@property int $societe_id` aux deux.
-- Les fabriques (`ProduitFactory`, `FactureAchatFactory`) ne changent pas : le hook `creating` pose `societe_id`.
+- Fabriques des tests (`database/factories/`), relues une à une :
+  - `ProduitFactory` et `FactureAchatFactory` : aucun changement de code. Le hook `creating` du trait pose `societe_id` depuis le magasin actif, comme `BelongsToMagasin` pose `magasin_id`. `ProduitFactory::faireEntrerLeStockDeDepart()` écrit l'inventaire et ses lignes par `forceFill(['magasin_id' => …])`, tables qui ne changent pas.
+  - `FournisseurFactory` : aucun changement de `definition()`. Les hooks posent `societe_id` (`BelongsToSociete`), `cree_dans_magasin_id` et `modifie_dans_magasin_id` (`Fournisseur::booted()`). Compléter son docblock de classe : « Un fournisseur est de la société et ne s'écrit que dans un de ses magasins (voir Fournisseur::booted()) : la fabrique s'appelle avec un magasin actif ; un test de l'espace de la société crée d'abord ses fournisseurs dans un magasin (runAs). »
+  - `AvoirFournisseurFactory` : aucun changement.
+  - Aucun test n'appelle `Fournisseur::factory()` avec `magasin_id` (313 appels relus, `grep -rn "Fournisseur::factory()" tests`) : rien à réécrire.
 
 #### 2.1.5 `app/Domain/Tenancy/Models/Magasin.php`
 
@@ -603,7 +609,7 @@ avec, en bas de la classe :
     }
 ```
 
-Le texte attendu du deuxième signalement passe de `'(societe_id, magasin_id) vers magasins (societe_id, id)'` à `'(societe_id, magasin) vers magasins (societe_id, id)'`. Avant de changer ce texte, le développeur cherche `grep -rn "vers magasins (societe_id, id)" tests` et met à jour l'attente trouvée. Le docblock de la méthode ajoute le troisième patron.
+Le texte attendu du deuxième signalement passe de `'(societe_id, magasin_id) vers magasins (societe_id, id)'` à `'(societe_id, magasin) vers magasins (societe_id, id)'`. Aucun test ne cite l'ancien texte (vérifié par `grep -rn "vers magasins (societe_id, id)" tests`, qui ne rend rien) ; le signalement est prouvé par `VerificationDeLIsolationTest` n° 9 (§ 6.2). Le docblock de la méthode ajoute le troisième patron.
 
 (d) `referencesEntreLignes()` ne change pas. Elle compare déjà, pour toute clé, la société de la ligne (`t.societe_id` dès que la table a cette colonne) à celle de la ligne visée, et le magasin seulement quand les deux tables en ont un. `fournisseurs` n'a pas de `magasin_id`, donc aucun contrôle de magasin pour la clé d'un produit vers son fournisseur, ce qui est le comportement voulu.
 
@@ -698,6 +704,8 @@ Dans `FournisseurPolicy`, `view`, `update`, `delete` et `restore` appellent `app
 
 ### 2.2 Partie P2 — Actions, journal d'audit, lectures hors du magasin
 
+Le changement de schéma de P1 force une partie de cette section : **§ 2.2.4 et § 2.2.9 à 2.2.12 se font dans P1** (§ 7), sans quoi la CI de P1 serait rouge (message du doublon, graphiques, propositions des charges, lectures relues). P2 garde § 2.2.1 à 2.2.3 et § 2.2.5 à 2.2.8 (journal d'audit et service des achats d'un fournisseur).
+
 #### 2.2.1 `app/Domain/Contacts/Actions/CreerUneFicheAction.php`
 
 Raison : la création d'un fournisseur s'inscrit au journal d'audit. Le verrou de la société, que toute entrée du journal prend, se pose en tête de transaction, dans l'ordre des verrous de l'application : société, puis magasin, puis auteur (voir `Societe::verrouillerAvantSonJournalDAudit()`, `CreerFactureAchatAction` l.105).
@@ -724,7 +732,7 @@ Raison : la création d'un fournisseur s'inscrit au journal d'audit. Le verrou d
 
 - Docblock : ajouter « la création d'un fournisseur, fiche de la société, s'inscrit au journal d'audit, dans la chaîne du magasin où elle se fait » et « un SIRET de fournisseur qu'une autre personne vient d'enregistrer dans la société ».
 
-`Fournisseur::CHAMPS_AUDITES` est une nouvelle constante publique du modèle :
+`Fournisseur::CHAMPS_AUDITES` est une nouvelle constante publique du modèle, **écrite dans P1** avec le reste de `Fournisseur.php` (§ 7), pour que P2 ne touche pas ce fichier :
 
 ```php
     /**
@@ -917,7 +925,7 @@ Elles se font toutes dans un contexte qui a la société du document, et passent
 
 ### 2.3 Partie P4 — Écrans
 
-Chaque écran ne se code qu'une fois son image acceptée (§ 4). P4a ne demande aucune image : ce sont des corrections de comportement et de texte, sans rien de nouveau à l'écran.
+Chaque écran ne se code qu'une fois son image acceptée (§ 4). P4a ne demande aucune image : ce sont des corrections de comportement et de texte, sans rien de nouveau à l'écran. **P4a se fait dans P1** (§ 7) : sans elle, la ressource lirait la colonne `magasin_id` et la relation `Magasin::fournisseurs()` que P1 retire, et la CI de P1 serait rouge. Seuls `GereLesExceptionsMetier` et `champsDeLaFiche()` (§ 2.3.1) attendent P4b, qui en a besoin pour la fenêtre I3.
 
 #### 2.3.1 P4a — `app/Filament/App/Resources/FournisseurResource.php` (sans image)
 
@@ -1118,7 +1126,7 @@ Nouvelle ressource `app/Filament/Societe/Resources/FournisseurDeLaSocieteResourc
   - Aucune action d'en-tête.
 - `getPages()` : `'index' => Pages\ListFournisseursDeLaSociete::route('/')`, `'view' => Pages\VoirFournisseurDeLaSociete::route('/{record}')`.
 
-#### 2.3.6 P4b — `app/Filament/App/Resources/ProduitResource.php`
+#### 2.3.6 P1 — `app/Filament/App/Resources/ProduitResource.php` (sans image, fait dans P1)
 
 - l.262, placeholder du fournisseur d'un produit : « Aucun achat validé » ne change pas.
 - l.346, filtre `SelectFilter` sur le fournisseur : ses choix se limitent aux fournisseurs des produits du magasin, archivés compris :
@@ -1177,7 +1185,7 @@ Chaque lecture est explicite, filtrée, limitée aux champs nommés et testée (
 | L4 | Espace de la société, « Fournisseurs » (I4, I5) | Propriétaire seul | Fiches de la société (archivées avec le filtre) ; magasin et nom figé de l'auteur de la création et de la dernière modification ; par magasin de la société : nom, nombre et HT des achats validés, nombre et HT des avoirs émis, jour du dernier achat validé | `SocieteScope` + scope du tenant ; `factures_achat.societe_id = société` ; `avoirs_fournisseur.magasin_id ∈ magasins de la société` et `facture_achat_id ∈ achats de ce fournisseur dans la société` ; colonnes nommées | `FournisseursDeLaSocietePageTest` (§ 6) |
 | L5 | Graphique « Meilleurs fournisseurs » (espace de la société, panneau d'un magasin, espace du cabinet, page de l'expert-comptable) | Ceux qui voient les graphiques et les achats de ces magasins | `id`, `nom` des fournisseurs que désignent les achats des magasins comptés | `DB::table('fournisseurs')->whereIn('societe_id', sociétés des magasins comptés)->whereIn('id', fournisseurs de ces achats)` | `SeriesDesGraphiquesTest::test_un_fournisseur_de_deux_magasins_n_a_qu_une_barre_sans_nom_de_magasin`, `test_les_noms_des_fournisseurs_ne_sortent_jamais_de_la_societe` |
 | L6 | Page des charges (société, cabinet, expert-comptable) | Qui saisit une charge | `nom` des fournisseurs non archivés de la société, 200 au plus | `withoutGlobalScope(SocieteScope)->where('societe_id', société de l'accès)` | `PagesDesChargesTest::test_les_fournisseurs_proposes_sont_ceux_de_la_societe_et_jamais_d_une_autre` |
-| L7 | `app:verifier-isolation` | Tâche de nuit, semis, modèles de démonstration | Identifiants des fournisseurs par société | SQL explicite par société | `VerificationDeLIsolationTest` (§ 6) |
+| L7 | `app:verifier-isolation` | Tâche de nuit et commande lancée à la main | Identifiants des fournisseurs par société | SQL explicite par société | `VerificationDeLIsolationTest` (§ 6) |
 
 ### 3.2 Contextes de lecture
 
@@ -1191,7 +1199,6 @@ Pour chaque contexte, ce que `TenantContext` porte et ce qui filtre `Fournisseur
 | Espace du cabinet | non | **le cabinet** | `SocieteScope` ne rend rien | Toute lecture d'un client passe par `runAsSociete(client)`/`runAs(magasin)` (téléchargements) ou contourne le scope et filtre (charges L6, noms L5) |
 | Page de l'expert-comptable « Tableau de bord de la société » | non | sa société | `SocieteScope` | Graphiques : L5 |
 | `PreparerLeTelechargementDesDocumentsJob` | par magasin (`runAs`) | `runAsSociete` | `SocieteScope` | Inchangé |
-| Semis (`GestesDuMagasin::dans()`) | oui | oui | `SocieteScope` | `sole()` par nom : noms uniques dans chaque société (§ 5) |
 | `app:verifier-isolation` | tour à tour | tour à tour | SQL explicite + scopes comparés | § 2.1.8, 2.1.9 |
 
 Garantie : tout contexte qui a un magasin a aussi sa société. Passer `Fournisseur` de `MagasinScope` à `SocieteScope` ne casse donc aucune lecture qui marchait. Une lecture sans société échoue fermée (`TenantContextMissingException`), comme avant sans magasin.
@@ -1303,3 +1310,451 @@ Gestes de ces écrans qui appellent le serveur (ils changent des données retenu
 - créer depuis la fenêtre « Nouveau fournisseur ».
 
 La recherche, le filtre et la pagination des listes appellent aussi le serveur (listes Filament), comme toutes les listes du logiciel, sans rien retenir : ce ne sont pas des gestes « d'affichage de données déjà présentes ». I2 et I5 n'ont aucun geste d'affichage local (rien ne se déplie).
+
+---
+
+## 5. Semis
+
+Aucune donnée semée : par décision de l'éditeur (§ 0, `SEMIS-ARRET-06-12`), le lot ne touche ni `database/seeders/`, ni ses tests du groupe `semis`, ni les bases modèles de la démonstration. Les comptes rendus des parties ne listent donc aucune donnée semée. Ce que le changement de schéma peut faire au semis est au § 8 (R1, R2), avec la question Q6.
+
+---
+
+## 6. Tests
+
+Règles communes à chaque test du lot :
+- Heures écrites avec leur fuseau (`self::aParis(...)`), temps figé (`travelTo`), Faker semé : aucun test ne dépend du hasard ni de l'heure réelle.
+- Montants vérifiés au centime, en entiers ou en chaînes exactes (« 100,03 € »), jamais par une somme en base.
+- Chaque refus est vérifié par son message exact (constante), et par « rien ne s'écrit » (`instantaneDesTables(...)` avant et après, ou un compte de lignes).
+- Chaque cas d'isolation a ses deux côtés : même société (permis) et autre société (refusé ou invisible). Chaque limite de rôle a ses deux côtés : avec le droit et sans lui.
+- Tests de la base : la contrainte est nommée (`{table}_societe_id_{colonne}_foreign`, `{table}_magasin_id_{colonne}_foreign`) et l'état SQL vérifié (`23503`, `23505`, `23502`, `P0001`).
+- `#[Group('concurrence')]` sur chaque test à deux processus, classe en `DatabaseMigrations`.
+- Aucun `@var` en ligne, aucun `@phpstan-ignore` : les types se donnent par le PHPDoc des méthodes et des propriétés, ou se vérifient (`instanceof`, `ValeurRequise::de`).
+
+### 6.1 Outils de test (P1, `tests/TestCase.php`)
+
+Ajouter, après `falsifierMalgreLaCleDuMagasin()` :
+
+```php
+    /**
+     * L'écriture, faite dans un point de sauvegarde, est refusée par la clé
+     * composée qui garde cette référence dans sa société (une ligne d'un
+     * magasin qui vise une fiche de sa société, voir
+     * PorteLaSocieteDeSonMagasin, ou une fiche de société qui vise un
+     * magasin) : état 23503 et nom de la contrainte dans le message du
+     * pilote.
+     */
+    protected function assertRefuseeParLaCleDeLaSociete(Closure $ecriture, string $table, string $colonne): void
+    {
+        try {
+            $this->dansUnPointDeSauvegarde($ecriture)();
+        } catch (QueryException $refus) {
+            $this->assertSame('23503', $refus->errorInfo[0] ?? null, $refus->getMessage());
+            $this->assertStringContainsString("\"{$table}_societe_id_{$colonne}_foreign\"", (string) ($refus->errorInfo[2] ?? ''));
+
+            return;
+        }
+
+        $this->fail("La clé de {$table}.{$colonne} accepte une ligne d'une autre société.");
+    }
+
+    /**
+     * Retire la clé composée qui garde cette référence dans sa société,
+     * comme le ferait le propriétaire des tables, pour fabriquer le temps
+     * d'un test une référence vers une ligne d'une autre société et
+     * éprouver ce qui doit la détecter ou l'ignorer. Le DDL est annulé avec
+     * la transaction du test. Le test prouve d'abord le refus de la base
+     * (voir assertRefuseeParLaCleDeLaSociete()).
+     */
+    protected function falsifierMalgreLaCleDeLaSociete(string $table, string $colonne): void
+    {
+        DB::unprepared("ALTER TABLE {$table} DROP CONSTRAINT {$table}_societe_id_{$colonne}_foreign");
+    }
+
+    /**
+     * Un fournisseur de la société de ce magasin, écrit dans ce magasin
+     * (sa fiche retient le magasin de sa création), par sa fabrique ; le
+     * contexte d'avant est rétabli ensuite.
+     *
+     * @param  array<string, mixed>  $attributs
+     */
+    protected function fournisseurCreeDans(Magasin $magasin, array $attributs = []): Fournisseur
+    {
+        return app(TenantContext::class)->runAs($magasin, fn (): Fournisseur => Fournisseur::factory()->create($attributs));
+    }
+```
+
+Le nom Laravel d'une clé `foreign(['societe_id', 'fournisseur_id'])` sur `produits` est `produits_societe_id_fournisseur_id_foreign` : le développeur le vérifie dans la migration écrite (§ 1). `runAs()` rétablit le magasin et la société d'avant (testé par `IsolationDesSocietesTest::test_run_as_restaure_le_magasin_et_la_societe_poses_avant`).
+
+### 6.2 Tests par partie
+
+Chaque ligne donne : chemin, nom du test, ce qu'il prouve.
+
+#### P1 — nouveaux fichiers
+
+`tests/Feature/Contacts/FournisseursDeLaSocieteTest.php` (`RefreshDatabase`). Préparation commune : une société « Lyon » avec deux magasins (`Lyon 1`, `Lyon 2` par `ouvrirUnAutreMagasin`) et une autre société (« Marseille »), chacune avec son propriétaire, un responsable par magasin.
+1. `test_un_fournisseur_cree_dans_un_magasin_est_propose_dans_chaque_magasin_de_la_societe_et_jamais_ailleurs` : créé dans Lyon 1 par l'action ; `Fournisseur::query()` le rend dans Lyon 1 et Lyon 2, pas dans Marseille ; `regleExisteDansLaSociete()` l'accepte dans Lyon 2 et le refuse dans Marseille.
+2. `test_une_fiche_archivee_reste_de_la_societe_et_n_est_proposee_nulle_part` : archivée dans Lyon 2 ; `withTrashed()` la rend dans Lyon 1 ; `proposables` ne la rend nulle part ; `regleExisteDansLaSociete()` la refuse, et l'accepte avec `$parmi = Fournisseur::withTrashed()` ; dans Marseille, jamais.
+3. `test_le_fournisseur_d_une_autre_societe_deja_charge_est_refuse_sans_rien_ecrire` (`#[DataProvider('achatsAvecLeFournisseurDUneAutreSociete')]` : « facture d'achat créée », « brouillon d'achat modifié » × « telle que chargée », « societe_id changé en mémoire ») : `LogicException` `Fournisseur::REFUS_AUTRE_SOCIETE`, tables `factures_achat`, `lignes_achat`, `taux_factures_achat`, `pieces_fournisseur`, `journal_audit` inchangées, le brouillon garde son fournisseur ; le même geste réussit avec un fournisseur de Lyon 2 vu depuis Lyon 1.
+4. `test_le_fournisseur_d_un_autre_magasin_de_la_societe_sert_a_un_achat_et_au_produit_de_ce_seul_magasin` : fournisseur créé dans Lyon 1 ; achat validé dans Lyon 2 ; le produit de Lyon 2 a ce fournisseur, le produit de même référence de Lyon 1 garde le sien (ou aucun).
+5. `test_le_fournisseur_archive_d_une_autre_societe_ne_se_lit_pas_par_la_relation` : reprend `TenantIsolationTest` l.403 avec `assertRefuseeParLaCleDeLaSociete(..., 'produits', 'fournisseur_id')` puis `falsifierMalgreLaCleDeLaSociete('produits', 'fournisseur_id')` ; `Produit::fournisseur` rend `null`.
+6. `test_le_fournisseur_archive_d_un_autre_magasin_de_la_societe_se_lit_par_la_relation` : l'autre côté ; un produit de Lyon 2 lit le fournisseur archivé créé dans Lyon 1.
+7. `test_la_base_refuse_qu_un_achat_ou_un_produit_vise_le_fournisseur_d_une_autre_societe` : `update` direct de `factures_achat.fournisseur_id` et `produits.fournisseur_id` vers un fournisseur de Marseille : `assertRefuseeParLaCleDeLaSociete` ; le même `update` vers un fournisseur créé dans Lyon 2 passe (dans un point de sauvegarde, déclencheurs de la table levés comme dans `ReferencesEntreMagasinsEnBaseTest::ecrireSansDeclencheurs()`, si une garde de document l'arrêterait).
+8. `test_la_societe_d_un_produit_et_d_un_achat_est_celle_de_leur_magasin_et_ne_change_jamais` : une création qui reçoit `societe_id` de Marseille enregistre celui de Lyon ; un `update()` Eloquent de `societe_id` lève `LogicException` « La société d'une donnée d'un magasin ne change jamais. » ; un `update` direct est refusé par `produits_societe_id_magasin_id_foreign` (23503), de même pour `factures_achat`.
+9. `test_une_fiche_de_fournisseur_ne_s_ecrit_que_dans_un_magasin` : dans l'espace de la société (`poserSociete`), création, modification, archivage : `LogicException` `REFUS_HORS_D_UN_MAGASIN`, aucune ligne ; même chose dans l'espace d'un cabinet.
+10. `test_chaque_ecriture_retient_le_magasin_ou_elle_est_faite` : créé dans Lyon 1 (création et dernière écriture Lyon 1) ; modifié dans Lyon 2 (création Lyon 1, dernière Lyon 2) ; archivé dans Lyon 1 ; restauré dans Lyon 2 ; un `fill(['cree_dans_magasin_id' => …, 'modifie_dans_magasin_id' => …, 'societe_id' => …])` est ignoré (hors `$fillable`).
+11. `test_la_base_refuse_un_magasin_d_ecriture_hors_de_la_societe_ou_nul` : `update` direct de `modifie_dans_magasin_id` vers un magasin de Marseille : 23503 `fournisseurs_societe_id_modifie_dans_magasin_id_foreign` ; de même pour `cree_dans_magasin_id` ; à `null` : 23502.
+12. `test_le_siret_d_un_fournisseur_est_unique_dans_la_societe_et_libre_ailleurs` : `CreerUneFicheAction` dans Lyon 2 avec le SIRET d'un fournisseur de Lyon 1 (actif, puis archivé) : `LogicException` `DoublonDUneFiche::SIRET_PRIS`, aucune ligne ; dans Marseille, le même SIRET est accepté ; un `insert` direct du doublon dans la société : 23505.
+13. `test_une_societe_sans_magasin_n_a_aucun_fournisseur` : société sans magasin, `poserSociete` : `Fournisseur::query()->count() === 0` ; toute création refusée (`REFUS_HORS_D_UN_MAGASIN`).
+14. `test_un_membre_d_un_autre_magasin_de_la_societe_modifie_et_archive_la_fiche_pour_toute_la_societe` : le responsable de Lyon 2 modifie le téléphone d'un fournisseur créé dans Lyon 1 ; Lyon 1 lit le nouveau téléphone ; il l'archive ; Lyon 1 ne le propose plus.
+15. `test_un_compte_sans_le_droit_ou_d_une_autre_societe_ne_touche_pas_la_fiche` : un vendeur de Lyon 2 sans `FOURNISSEUR_UPDATE` est refusé par la policy ; le responsable de Marseille, avec la fiche chargée ailleurs, reçoit `ArchiverUneFicheAction::REFUS_INTROUVABLE` ; la fiche ne change pas.
+16. `test_la_policy_ne_donne_la_fiche_que_dans_un_magasin_de_sa_societe` : `FournisseurPolicy::view/update/delete/restore` vrais dans Lyon 2 pour un compte qui a les droits ; faux sans magasin actif (espace de la société) ; faux pour une fiche dont `societe_id` est celui de Marseille.
+17. `test_un_achat_en_brouillon_d_un_autre_magasin_ne_se_valide_plus_apres_l_archivage` (Q1) : brouillon dans Lyon 2 ; archivage dans Lyon 1 ; validation dans Lyon 2 refusée avec « Le fournisseur « … » a été archivé : restaurez-le… » ; après restauration dans Lyon 2, elle passe.
+18. `test_un_collaborateur_d_un_cabinet_ne_voit_dans_le_magasin_d_un_client_que_les_fournisseurs_de_ce_client` : un cabinet lié à Lyon et à Marseille ; dans le magasin Lyon 1 ouvert, `Fournisseur::query()` ne rend que ceux de Lyon ; dans l'espace du cabinet, aucun.
+19. `test_le_scope_de_la_societe_echoue_ferme_sans_contexte_pour_un_fournisseur` : sans contexte, `Fournisseur::query()->get()` lève `TenantContextMissingException` (en plus du jeu de données d'`IsolationDesSocietesTest`, pour que le fichier se lise seul).
+
+`tests/Feature/Tenancy/ReferencesVersLaSocieteEnBaseTest.php` (`RefreshDatabase`), sur le modèle de `ReferencesEntreMagasinsEnBaseTest`, la liste lue dans `pg_constraint` (tables source avec `magasin_id`, tables visées avec `societe_id` sans `magasin_id`, hors `users`, `magasins`, `societes`) :
+1. `test_toute_reference_d_une_table_d_un_magasin_vers_une_fiche_de_sa_societe_est_une_cle_composee` : chaque référence est `[societe_id, colonne] → [societe_id, id]` ; au moins 2 (`produits.fournisseur_id`, `factures_achat.fournisseur_id`).
+2. `test_la_base_refuse_qu_une_ligne_d_un_magasin_designe_une_fiche_d_une_autre_societe` : pour chaque référence du catalogue, une ligne du magasin A qu'on fait désigner une fiche d'une autre société est refusée (23503, nom de la contrainte), et la même écriture vers une autre fiche de la société de A passe (déclencheurs levés dans un point de sauvegarde annulé, comme `ecrireSansDeclencheurs()`).
+3. `test_toute_fiche_de_societe_qui_vise_un_magasin_le_vise_dans_sa_societe` : chaque clé d'une table de société vers `magasins` est composée `(societe_id, …) → (societe_id, id)` (`ecarts_sirene`, `fournisseurs.cree_dans_magasin_id`, `fournisseurs.modifie_dans_magasin_id`, …).
+
+`tests/Feature/Achats/AchatsRecusParLApiChezLesFournisseursDeLaSocieteTest.php` (`RefreshDatabase`) :
+1. `test_un_achat_recu_par_l_api_chez_un_fournisseur_cree_dans_un_autre_magasin_de_la_societe_est_accepte` : `CreerFactureAchatAction` avec `['source' => SourceFactureAchat::Api]` dans Lyon 2, fournisseur créé dans Lyon 1 ; validé, le produit reçu de Lyon 2 a ce fournisseur.
+2. `test_un_achat_recu_par_l_api_avec_le_fournisseur_d_une_autre_societe_est_refuse_sans_rien_ecrire` : `REFUS_AUTRE_SOCIETE`, tables inchangées.
+
+`tests/Feature/Filament/FournisseurDUneFactureAchatTest.php` (`RefreshDatabase`, Livewire) :
+1. `test_le_fournisseur_d_un_autre_magasin_de_la_societe_se_choisit_a_la_creation_et_a_la_modification` : `CreateFactureAchat` dans Lyon 2 propose et accepte le fournisseur créé dans Lyon 1 ; `EditFactureAchat` aussi.
+2. `test_le_fournisseur_d_une_autre_societe_force_a_la_creation_est_refuse_sans_rien_ecrire` : `fillForm(['fournisseur_id' => <Marseille>])` : erreur `exists`, aucune facture.
+3. `test_un_fournisseur_archive_dans_un_autre_magasin_n_est_plus_propose` : options du Select sans lui ; celui d'une facture déjà rattachée reste affiché à la modification.
+
+#### P1 — fichiers adaptés
+
+- `tests/Feature/Tenancy/TenantIsolationTest.php` :
+  - retirer `Fournisseur::class` de `MODELES_AVEC_FABRIQUE`, de `fichesArchivables()` et de `fichesModifiables()` ;
+  - supprimer `test_le_fournisseur_archive_d_un_autre_magasin_ne_se_lit_pas_par_la_relation` (repris, retourné pour la société, en `FournisseursDeLaSocieteTest` n° 5 et 6) ;
+  - supprimer `achatsAvecLeFournisseurDUnAutreMagasin()` et `test_le_fournisseur_d_un_autre_magasin_deja_charge_est_refuse_sans_rien_ecrire` (repris en n° 3, l'autre magasin de la société passant du refus à l'accord, n° 3 et 4) ;
+  - garder `'fournisseur, modification'` dans `pagesDUnEnregistrement()` : `magasinB` est d'une autre société (`MagasinFactory` crée sa société), la page répond toujours 404 ; renommer le jeu `'fournisseur d\'une autre société, modification'` ;
+  - docblocks et `use` : retirer ce qui ne sert plus (Pint, Larastan).
+  Ce ne sont pas des tests affaiblis : la règle qu'ils prouvaient est remplacée par FOURNISSEURS-SOCIETE-06-12, et chaque refus qui tient (autre société) est repris plus fort ailleurs.
+- `tests/Feature/Tenancy/IsolationDesSocietesTest.php` : ajouter `Fournisseur::class` à `MODELES_DE_SOCIETE` (`test_chaque_modele_de_societe_est_liste_ici` et `test_societe_scope_echoue_ferme_sans_contexte` le couvrent).
+- `tests/Feature/Tenancy/ReferencesEntreMagasinsEnBaseTest.php` : aucun changement de code (57 références composées aujourd'hui, 55 après le lot, au-dessus du plancher de 48). Docblock : « les références d'une table d'un magasin vers une fiche de sa société (un fournisseur) sont éprouvées par ReferencesVersLaSocieteEnBaseTest ».
+- `tests/Feature/Tenancy/VerificationDeLIsolationTest.php` : ajouter un helper privé `deuxSocietesAvecLeursFournisseurs()` (deux sociétés ; la première avec deux magasins, un fournisseur créé dans le premier et modifié dans le second, un fournisseur archivé ; la seconde avec un fournisseur) sans toucher `deuxSocietes()`, et les tests :
+  1. `test_des_fournisseurs_partages_par_les_magasins_d_une_societe_ne_donnent_aucun_probleme` : `app:verifier-isolation` rend 0 et « aucun problème ».
+  2. `test_une_cle_simple_d_une_table_d_un_magasin_vers_une_fiche_de_sa_societe_est_signalee` : `drop constraint produits_societe_id_fournisseur_id_foreign`, `add constraint produits_fournisseur_simple foreign key (fournisseur_id) references fournisseurs (id)` ; `clesComposees()` signale `['SQL', 'produits', 'produits_fournisseur_simple', '(fournisseur_id) vers fournisseurs (id)']`.
+  3. `test_un_fournisseur_d_une_autre_societe_dans_un_achat_est_signale_par_la_base` : clé composée retirée, `factures_achat.fournisseur_id` vers le fournisseur de la seconde société ; `referencesEntreLignes()` le signale. Le développeur lit le format de l'identifiant et du « trouvé » dans `referencesEntreLignes()` et l'écrit exactement, comme le test l.118.
+  4. `test_un_magasin_d_ecriture_d_une_autre_societe_dans_une_fiche_de_fournisseur_est_signale_par_la_base` : `drop constraint fournisseurs_societe_id_modifie_dans_magasin_id_foreign`, `modifie_dans_magasin_id` vers le magasin de la seconde société ; `magasinsDansLeurSociete()` rend exactement `[['SQL', 'fournisseurs', (string) $id, 'un magasin de la société n° '.$second->societe_id]]`.
+  5. `test_un_produit_dont_la_societe_n_est_pas_celle_de_son_magasin_n_est_signale_qu_une_fois` : `drop constraint produits_societe_id_magasin_id_foreign` (et celle vers le fournisseur), `produits.societe_id` changé ; `magasinsDansLeurSociete()` rend exactement un problème, sur `produits`, colonne `magasin_id` (la clé simple et la clé composée ne comptent pas deux fois).
+  6. `test_un_membre_cite_comme_auteur_d_un_fournisseur_hors_du_magasin_de_son_ecriture_est_signale_par_la_base` : `modifie_par` d'un vendeur de Lyon 2 avec `modifie_dans_magasin_id` de Lyon 1 (update direct, la garde ne vise que les cabinets) ; `comptesCites()` le signale ; le même vendeur avec Lyon 2 ne l'est pas.
+  7. `test_un_compte_qui_verrait_les_fournisseurs_d_une_autre_societe_est_une_fuite_signalee` : sur le modèle du test l.153, un `TenantContext` fautif dont `runAsSociete()` pose l'autre société ; `vueDeChaqueCompte()` signale une fuite sur `fournisseurs`, couche « Laravel et SQL ».
+  8. `test_les_fournisseurs_d_une_societe_se_lisent_dans_chacun_de_ses_magasins_sans_probleme` : `vueDeChaqueCompte()` juste, archivés compris.
+  9. `test_une_cle_simple_d_une_fiche_de_societe_vers_le_magasin_de_son_ecriture_est_signalee` : `drop constraint fournisseurs_societe_id_modifie_dans_magasin_id_foreign`, `add constraint fournisseurs_magasin_simple foreign key (modifie_dans_magasin_id) references magasins (id)` ; `clesComposees()` signale `['SQL', 'fournisseurs', 'fournisseurs_magasin_simple', '(modifie_dans_magasin_id) vers magasins (id)']` (même forme que le test l.99, lue par `problemesDe()`). Aucun test ne cite aujourd'hui l'ancien texte attendu `'(societe_id, magasin_id) vers magasins (societe_id, id)'` (vérifié : `grep -rn "vers magasins (societe_id, id)" tests` ne rend rien) ; le nouveau est celui du § 2.1.8.
+- `tests/Feature/Cabinets/MagasinsOuvertsAuCabinetTest.php` :
+  - l.320, l'`insert` forgé devient `['societe_id' => $lyon1->societe_id, 'cree_dans_magasin_id' => $lyon2->id, 'modifie_dans_magasin_id' => $lyon2->id, 'nom' => 'Fiche forgée', 'pays' => 'FR', 'cree_par' => $marc->id, 'modifie_par' => $marc->id, 'created_at' => now(), 'updated_at' => now()]` ; il reste refusé avec le même message ;
+  - `test_chaque_table_ou_un_compte_agit_dans_un_magasin_porte_la_garde_des_magasins_ouverts` : ajouter `$this->assertSame(['fournisseurs' => ['cree_par' => 'cree_dans_magasin_id', 'modifie_par' => 'modifie_dans_magasin_id']], GardesDesCabinets::MAGASIN_DE_L_AUTEUR);`, et l'argument attendu de chaque colonne devient `($colonne === $aChaqueEcriture ? '*' : '').$colonne.(isset(GardesDesCabinets::MAGASIN_DE_L_AUTEUR[$table][$colonne]) ? ':'.GardesDesCabinets::MAGASIN_DE_L_AUTEUR[$table][$colonne] : '')` ;
+  - nouveaux tests :
+    1. `test_un_expert_comptable_modifie_dans_un_magasin_ouvert_une_fiche_creee_dans_un_magasin_ferme_a_lui` : fiche créée par le propriétaire dans Lyon 2, modifiée par Marc dans Lyon 1 (ouvert) : acceptée, `modifie_dans_magasin_id` = Lyon 1, `cree_dans_magasin_id` = Lyon 2 inchangé.
+    2. `test_la_base_refuse_l_auteur_d_une_ecriture_dans_un_magasin_qui_ne_lui_est_pas_ouvert_quel_que_soit_le_magasin_de_la_creation` : `update` direct `modifie_par = Marc, modifie_dans_magasin_id = Lyon 2` d'une fiche créée dans Lyon 1 : refusé ; `insert` direct `cree_dans = Lyon 1, modifie_dans = Lyon 2`, Marc aux deux : refusé ; `cree_dans = modifie_dans = Lyon 1` : accepté.
+    3. `test_un_collaborateur_sans_lien_actif_ou_un_expert_comptable_dont_la_declaration_a_pris_fin_n_ecrit_aucune_fiche` : lien du cabinet terminé, puis déclaration de l'expert-comptable terminée : `insert` et `update` directs refusés par la garde, l'action refusée par ses droits, rien ne s'écrit.
+    4. `test_la_garde_refuse_une_colonne_du_magasin_absente_a_l_ecriture_et_a_la_pose` : dans un point de sauvegarde, une table d'essai `essai_garde (id bigserial primary key, cree_par bigint)` avec un déclencheur posé à la main `garde_magasins_ouverts_a_l_expert_comptable('cree_par:faute')` : l'`insert` d'une ligne au nom de Marc est refusé avec « la colonne du magasin de l'auteur manque à cette table » ; puis, `fournisseurs` privée de `modifie_dans_magasin_id` (`alter table … drop column … cascade` et `drop trigger`), `GardesDesCabinets::poserLesMagasinsOuverts('fournisseurs')` lève `LogicException` « La garde des magasins ouverts de fournisseurs lit modifie_par et modifie_dans_magasin_id, que la table n'a pas. ». Le DDL est annulé avec la transaction du test.
+- `tests/Feature/Filament/FournisseurResourceTest.php` :
+  - `MESSAGE_SIRET_PRIS` devient `DoublonDUneFiche::SIRET_PRIS` (lire la constante) ;
+  - renommer `test_le_siret_d_un_fournisseur_d_un_autre_magasin_est_accepte` (l.97, autre société) en `test_le_siret_d_un_fournisseur_d_une_autre_societe_est_accepte` ;
+  - nouveaux tests :
+    1. `test_le_siret_d_un_fournisseur_d_un_autre_magasin_de_la_societe_est_refuse` : à la création et à la modification, fournisseur actif puis archivé, depuis Lyon 2 ; message `SIRET_PRIS` sous le champ.
+    2. `test_la_modification_garde_son_propre_siret_et_ne_garde_que_lui` : enregistrer la fiche sans changer son SIRET passe ; prendre celui d'un autre est refusé (la fermeture `ignorable` n'ignore que la fiche modifiée).
+    3. `test_un_fournisseur_d_un_autre_magasin_de_la_societe_se_modifie_et_s_archive_depuis_ce_magasin` : `EditFournisseur` dans Lyon 2 d'une fiche créée dans Lyon 1 : la page s'ouvre, l'enregistrement et l'archivage passent.
+    4. `test_la_page_d_un_fournisseur_d_une_autre_societe_repond_404` : `EditFournisseur` sous Marseille d'une fiche de Lyon.
+    5. `test_la_liste_montre_les_fournisseurs_de_la_societe_et_jamais_ceux_d_une_autre` : `ListFournisseurs` dans Lyon 2 voit la fiche créée dans Lyon 1, pas celle de Marseille.
+    6. `test_la_confirmation_d_archivage_dit_ce_qui_suit_sans_parler_des_autres_magasins` : le texte exact du § 2.3.1, sans le mot « magasin ».
+- `tests/Feature/Catalogue/ProduitTest.php` l.119 : ajouter `'societe_id' => $produit->societe_id` à l'`insert` ; l.145 : lire `$societeId = app(TenantContext::class)->societe()->getKey()` avant `DB::listen` et l'ajouter à l'`insert`.
+- `tests/Feature/Filament/ProduitResourceTest.php` l.330 : même ajout de `societe_id`. Nouveau test `test_le_filtre_du_fournisseur_ne_propose_que_les_fournisseurs_des_produits_du_magasin` : un fournisseur de la société sans produit dans Lyon 2 n'est pas un choix du filtre de Lyon 2 ; celui d'un produit de Lyon 2, archivé compris, l'est ; aucun de Marseille.
+- `tests/Feature/Contacts/DoublonDUneFicheConcurrenceTest.php` : docblock `(magasin_id, siret)` → `(societe_id, siret)` ; le test ne change pas.
+- `tests/Feature/TableauDeBord/SeriesDesGraphiquesTest.php`, nouveaux tests :
+  1. `test_un_fournisseur_de_deux_magasins_n_a_qu_une_barre_sans_nom_de_magasin` : Lyon 1 et Villeurbanne achètent au même fournisseur (50,00 € et 30,01 € HT) ; le propriétaire voit une barre « Grossiste Est » de 8 001 centimes, sans « · Lyon 1 » ; un produit vendu dans les deux magasins garde ses deux barres nommées.
+  2. `test_les_noms_des_fournisseurs_ne_sortent_jamais_de_la_societe` : une autre société a un fournisseur au même identifiant de ligne impossible à atteindre ; `nomsDesFournisseurs()` appelée avec un identifiant d'un fournisseur de l'autre société (forgé) ne rend pas son nom ; un fournisseur de la société sans achat dans le périmètre n'est pas nommé.
+- `tests/Feature/Charges/PagesDesChargesTest.php` :
+  - renommer `test_le_client_voit_le_mois_et_la_deductible_proposes_et_les_fournisseurs_des_magasins` (l.433) en `test_le_client_voit_le_mois_et_la_deductible_proposes_et_les_fournisseurs_de_la_societe`, docblock « parmi ceux de la société » ;
+  - nouveau `test_les_fournisseurs_proposes_sont_ceux_de_la_societe_et_jamais_d_une_autre` : dans l'espace de la société, du cabinet et de la page de l'expert-comptable, les noms proposés sont les fournisseurs non archivés de la société, plus ceux de ses charges ; jamais un fournisseur de Marseille ni un archivé ; un administrateur limité à Lyon 1 voit aussi un fournisseur créé dans Lyon 2 (c'est une fiche de la société, déjà proposée dans Lyon 1) ; le texte d'aide est celui du § 2.2.11.
+- `tests/Unit/matrice-des-decisions.php` : seulement les règles qui citent un test retiré ou renommé en P1 (§ 6.3 a).
+
+#### P2 — nouveaux fichiers
+
+`tests/Feature/Contacts/JournalDesFournisseursTest.php` (`RefreshDatabase`) :
+1. `test_la_creation_s_inscrit_au_journal_du_magasin_ou_elle_est_faite` : `FournisseurCree`, magasin Lyon 2, auteur, `nouvelles` = les champs de `CHAMPS_AUDITES`, cible `fournisseur` n° id ; rien dans la chaîne de Lyon 1.
+2. `test_une_modification_n_inscrit_que_les_champs_changes_et_rien_sans_changement` : changer le téléphone inscrit `anciennes`/`nouvelles` du seul téléphone ; enregistrer sans changement n'inscrit rien.
+3. `test_l_archivage_et_la_restauration_s_inscrivent_avec_le_nom_et_le_siret` : `FournisseurArchive` dans Lyon 1, `FournisseurRestaure` dans Lyon 2, `nouvelles = ['nom' => …, 'siret' => …]`.
+4. `test_un_geste_refuse_n_inscrit_rien` : SIRET pris, fiche introuvable, archivée deux fois : aucune entrée.
+5. `test_un_expert_comptable_qui_ecrit_dans_un_magasin_ouvert_s_inscrit_a_son_nom` : nom figé « Marc Petit (expert-comptable déclaré par la société …) ».
+6. `test_le_proprietaire_lit_les_gestes_sur_les_fournisseurs_au_journal_d_audit` : `JournalAuditResource` montre « Fournisseur créé », « Fournisseur modifié », « Fournisseur archivé », « Fournisseur restauré », objet « Fournisseur ».
+7. `test_les_gestes_sur_les_fournisseurs_sont_des_operations_conservees_dix_ans` : `categorie()` de chaque cas = `CategorieAudit::Operations`.
+8. `test_la_creation_prend_le_verrou_de_la_societe_avant_celui_du_magasin` : `DB::listen` relève, dans l'ordre, `from "societes" … for key share` avant `from "magasins" … for share`, pour la création, la modification et l'archivage.
+9. `test_la_cible_d_une_entree_est_un_fournisseur_de_la_meme_societe` : `ControlesDeLaBase::referencesPolymorphes()` ne signale rien pour des entrées justes, et signale une entrée de Lyon dont la cible (`fournisseur`, id) est un fournisseur de Marseille (insert direct).
+
+`tests/Feature/Contacts/FournisseursDeLaSocieteConcurrenceTest.php` (`DatabaseMigrations`, chaque test `#[Group('concurrence')]`) :
+1. `test_un_siret_enregistre_dans_un_autre_magasin_de_la_societe_pendant_une_creation_la_fait_refuser_avec_un_message` : création dans Lyon 1 ; `concurrencerDesQueLaLigneEstVerrouillee('magasins', 'for share', …)` lance la création du même SIRET dans Lyon 2, qui finit la première ; la création de Lyon 1 lève `DoublonDUneFiche::SIRET_PRIS` ; une seule fiche à ce SIRET, une seule entrée `FournisseurCree`, dans la chaîne de Lyon 2.
+2. `test_un_siret_enregistre_dans_un_autre_magasin_pendant_une_modification_la_fait_refuser` : comme `DoublonDUneFicheConcurrenceTest`, la création concurrente dans Lyon 2.
+3. `test_l_archivage_dans_un_magasin_attend_la_validation_d_un_achat_dans_un_autre` : validation dans Lyon 2, déclencheur `('fournisseurs', 'for share')` ; archivage concurrent dans Lyon 1, qui attend ; l'achat est validé, le produit rattaché, puis la fiche archivée ; `FournisseurArchive` dans la chaîne de Lyon 1.
+4. `test_la_validation_d_un_achat_pendant_l_archivage_du_fournisseur_dans_un_autre_magasin_est_refusee` : archivage dans Lyon 1, déclencheur `('fournisseurs', 'for update')` ; validation concurrente dans Lyon 2, qui attend puis échoue : le processus finit en erreur avec « a été archivé : restaurez-le » ; l'achat reste en brouillon (`DB::table('factures_achat')`), aucun mouvement de stock.
+5. `test_deux_magasins_qui_corrigent_deux_champs_differents_de_la_meme_fiche_gardent_les_deux` : téléphone dans Lyon 1, déclencheur `('fournisseurs', 'for update')` ; e-mail dans Lyon 2 avec la fiche lue avant ; les deux corrections restent ; deux `FournisseurModifie`, un par chaîne, chacun avec son seul champ.
+6. `test_deux_magasins_qui_corrigent_le_meme_champ_refusent_la_seconde_correction` : le même téléphone des deux côtés ; la seconde lève `ModifierUneFicheAction::REFUS_PERIMEE` ; une seule entrée.
+7. `test_une_modification_pendant_l_archivage_dans_un_autre_magasin_est_refusee` : archivage dans Lyon 1, modification concurrente dans Lyon 2 : `REFUS_ARCHIVEE`.
+
+Le développeur relit `demarrerUnProcessusConcurrent()` pour la façon dont un processus concurrent rend son échec (sortie d'erreur), et l'utilise.
+
+`tests/Feature/Achats/AchatsChezUnFournisseurTest.php` (`RefreshDatabase`) :
+1. `test_dans_le_magasin_ne_rend_que_les_achats_et_avoirs_de_ce_magasin` : dans Lyon 2, les achats (brouillon compris) et avoirs de Lyon 2 seulement, triés, montants en centimes.
+2. `test_par_magasin_compte_les_achats_valides_et_les_avoirs_emis_de_chaque_magasin_en_centimes` : Lyon 1 : 100,01 € + 0,02 € HT validés, un brouillon de 500,00 € ; Lyon 2 : un avoir émis de 10,00 € et un avoir en brouillon ; un magasin sans rien : zéros ; `achats_ht` = 10 003, `avoirs_ht` = 1 000 ; `dernier_achat` exact.
+3. `test_par_magasin_ne_compte_jamais_une_autre_societe` : un achat de Marseille chez un fournisseur de même nom et de même SIRET n'entre nulle part ; un fournisseur de Marseille passé à `parMagasin(Lyon, …)` lève `ModelNotFoundException`.
+4. `test_un_achat_recu_sans_date_prend_le_jour_de_sa_validation_dans_le_calendrier_du_magasin` : magasin en Martinique, validé le 31/01 à 23 h 30, heure de la Martinique : jour `2027-01-31`.
+5. `test_un_magasin_ferme_ou_cede_reste_dans_les_lignes` : ses achats passés comptent.
+
+#### P4b — nouveaux fichiers
+
+`tests/Feature/Filament/FicheDUnFournisseurTest.php` (`RefreshDatabase`, Livewire) :
+1. `test_la_fiche_ne_montre_que_les_achats_et_les_avoirs_du_magasin`.
+2. `test_la_fiche_ne_montre_ni_l_auteur_ni_le_magasin_de_la_creation` : `assertDontSee` du nom de Lyon 1, du nom de l'auteur, de « Créée ».
+3. `test_le_total_ne_compte_que_les_achats_valides_et_les_avoirs_emis` : ligne « Total des achats validés » exacte, brouillon en gris, ligne « Les brouillons ne comptent pas dans le total. ».
+4. `test_sans_achat_ni_avoir_la_fiche_le_dit` : « Aucun achat de ce fournisseur dans ce magasin. », « Aucun avoir de ce fournisseur dans ce magasin. ».
+5. `test_un_compte_qui_ne_voit_pas_les_achats_n_a_pas_leur_tableau` : vendeur sans droit de voir les achats ; sans droit de voir les avoirs.
+6. `test_le_numero_d_un_achat_mene_a_sa_fiche_pour_qui_peut_la_voir` : lien pour le responsable, texte seul sinon.
+7. `test_la_fiche_d_un_fournisseur_d_une_autre_societe_repond_404`.
+8. `test_modifier_et_archiver_depuis_la_fiche_selon_les_droits` : boutons visibles ou non ; archivage depuis la fiche, retour à la liste.
+9. `test_la_colonne_dernier_achat_ici_ne_lit_que_le_magasin` : `ListFournisseurs` de Lyon 2 : « – » pour un fournisseur acheté seulement dans Lyon 1 ; jour exact pour un achat de Lyon 2 ; un brouillon ne compte pas.
+10. `test_un_compte_d_un_cabinet_lie_voit_la_fiche_dans_un_magasin_ouvert_et_pas_ailleurs`.
+
+`tests/Feature/Filament/NouveauFournisseurDepuisUnAchatTest.php` (`RefreshDatabase`, Livewire, `CreateFactureAchat` et `EditFactureAchat`) :
+1. `test_qui_peut_creer_un_fournisseur_le_cree_depuis_la_facture_d_achat_et_il_est_choisi`.
+2. `test_sans_le_droit_de_creer_un_fournisseur_la_fenetre_n_est_pas_offerte` : action cachée ; appel forgé (`forgerLAction`) refusé, rien ne s'écrit.
+3. `test_un_siret_deja_pris_dans_la_societe_est_refuse_dans_la_fenetre` : actif et archivé, créé dans un autre magasin.
+4. `test_un_siret_pris_par_le_fournisseur_de_meme_identifiant_que_la_facture_est_refuse` : la facture modifiée a l'id N, le fournisseur n° N a le SIRET saisi : refus (preuve que `ignoreRecord` n'est plus là).
+5. `test_un_siret_pris_entre_la_validation_et_l_ecriture_est_refuse_par_une_notification` : `DB::listen`, comme `FournisseurResourceTest` l.318 ; la fenêtre reste ouverte.
+6. `test_la_creation_depuis_la_fenetre_s_inscrit_au_journal_dans_le_magasin`.
+7. `test_le_fournisseur_cree_dans_la_fenetre_est_propose_dans_les_autres_magasins_de_la_societe`.
+8. `test_un_compte_d_un_cabinet_lie_avec_le_droit_cree_dans_un_magasin_ouvert`.
+
+`tests/Feature/Societe/FournisseursDeLaSocietePageTest.php` (`RefreshDatabase`, Livewire) :
+1. `test_le_proprietaire_voit_chaque_fournisseur_de_la_societe_et_jamais_d_une_autre`.
+2. `test_ni_un_administrateur_ni_un_compte_d_un_cabinet_ni_un_expert_comptable_n_ont_le_menu_ni_la_page` : pas d'entrée de menu ; l'adresse répond 403 ou 404, comme les autres pages réservées au propriétaire (le développeur lit `JournalAuditResourceTest`).
+3. `test_la_fiche_dit_le_magasin_et_l_auteur_de_la_creation_et_de_la_derniere_modification` : la phrase grise exacte du § 4 (I5).
+4. `test_les_achats_par_magasin_comptent_en_centimes_les_achats_valides_et_les_avoirs_emis` : chaque ligne exacte ; ligne grise d'un magasin sans rien ; total ; ligne d'information.
+5. `test_un_magasin_ferme_ou_cede_reste_dans_les_achats_par_magasin`.
+6. `test_la_page_est_en_lecture_seule` : aucune action de création, de modification ni d'archivage ; un appel forgé est refusé.
+7. `test_une_societe_de_services_n_a_pas_la_page`.
+8. `test_sans_magasin_la_page_n_est_pas_offerte`.
+9. `test_la_fiche_d_un_fournisseur_d_une_autre_societe_repond_404`.
+10. `test_les_fournisseurs_archives_se_voient_avec_le_filtre`.
+11. `test_le_lien_d_un_magasin_mene_a_la_fiche_du_fournisseur_dans_ce_magasin`.
+12. `test_une_societe_suspendue_garde_la_page_consultable`.
+
+`tests/Browser/Parcours/FournisseursDeLaSocieteTest.php` (Pest, comme les autres parcours), un test par geste, chacun en mode clair puis en mode sombre si le contrôle de contraste ne couvre pas déjà la page (le développeur lit comment le test de contraste liste les pages, et y fait entrer les nouvelles) :
+1. `le responsable d’un second magasin retrouve le fournisseur créé dans le premier, sans rien de l’autre magasin` (I1, I2).
+2. `le responsable ouvre la fiche d’un fournisseur et passe d’un achat à sa fiche, et retour` (I2).
+3. `le responsable modifie puis archive un fournisseur depuis sa fiche et revient à la liste` (I2).
+4. `le responsable crée un fournisseur depuis la saisie d’une facture d’achat et le retrouve choisi` (I3).
+5. `un SIRET déjà pris dans la société reste affiché sous son champ et la fenêtre reste ouverte` (I3).
+6. `le vendeur sans le droit de créer un fournisseur ne voit pas le bouton de la fenêtre` (I3).
+7. `le propriétaire ouvre les fournisseurs de la société, une fiche, puis la fiche du fournisseur dans un magasin` (I4, I5).
+8. `l’administrateur ne voit pas les fournisseurs dans l’espace de la société` (I4).
+
+Aucun geste de ces écrans ne se contente de changer l'affichage de données déjà là : aucun test de « zéro requête » n'est dû. Chaque geste qui appelle le serveur (créer, modifier, archiver, restaurer, créer depuis la fenêtre) change des données retenues ; la recherche, le filtre et la pagination des listes Filament lisent seulement.
+
+#### P4b — fichiers adaptés
+
+- `tests/Feature/Filament/FactureAchatResourceTest.php` :
+  - supprimer `test_un_fournisseur_ne_se_cree_pas_depuis_une_facture_dachat` (l.578). La décision qu'il prouvait est remplacée par FOURNISSEURS-SOCIETE-06-12 (`catalogue.md` : « y compris à la saisie d'un achat ») ; `NouveauFournisseurDepuisUnAchatTest` n° 1 et 2 prouvent la règle nouvelle, refus compris. La matrice ne cite pas ce test ;
+  - renommer `test_le_fournisseur_d_un_autre_magasin_est_refuse_a_la_modification` (l.1122, autre société) en `test_le_fournisseur_d_une_autre_societe_est_refuse_a_la_modification`, variable `$fournisseurDUneAutreSociete`.
+- `tests/Feature/Filament/FournisseurResourceTest.php` l.235 : `test_la_ligne_d_un_fournisseur_archive_ne_mene_a_aucune_page` attend désormais `FournisseurResource::getUrl('view', ['record' => $fournisseur])` pour la ligne active ; la ligne archivée reste sans lien.
+- `tests/Browser/inventaire-des-actions.php` : § 2.3.7.
+
+### 6.3 Matrice des décisions (`tests/Unit/matrice-des-decisions.php`)
+
+`MatriceDesDecisionsTest::test_chaque_regle_nomme_au_moins_un_test_et_chaque_test_nomme_existe` exige que chaque test cité existe. La matrice change donc en deux temps : en P1 pour les tests retirés ou renommés en P1, en P5 pour le reste, une fois tous les tests du lot écrits.
+
+(a) **P1** :
+- `protocole.fiche-relue-dans-le-magasin-actif` (l.100) : remplacer `TenantIsolationTest.php::test_le_fournisseur_d_un_autre_magasin_deja_charge_est_refuse_sans_rien_ecrire` par `tests/Feature/Contacts/FournisseursDeLaSocieteTest.php::test_le_fournisseur_d_une_autre_societe_deja_charge_est_refuse_sans_rien_ecrire`. Texte de la règle : celui de CLAUDE.md tant que l'éditeur n'a pas répondu à Q5 ; s'il dit oui, « Une action qui reçoit une fiche déjà chargée la relit avant toute écriture : un client ou un produit dans le magasin actif, un fournisseur dans la société du magasin actif. ».
+- `produit.magasins-isoles` (l.162) : texte « Dans une société, chaque magasin est strictement isolé : aucun client, produit, service, document, stock, caisse ni réglage local n'est partagé ni mélangé entre magasins ; seuls les fournisseurs sont ceux de la société, et aucun magasin ne voit les achats d'un autre chez eux. » ; remplacer `test_le_fournisseur_archive_d_un_autre_magasin_ne_se_lit_pas_par_la_relation` par `tests/Feature/Contacts/FournisseursDeLaSocieteTest.php::test_le_fournisseur_archive_d_une_autre_societe_ne_se_lit_pas_par_la_relation`.
+- Toute autre règle qui citerait un test retiré ou renommé en P1 : `grep -n "test_le_fournisseur_d_un_autre_magasin\|test_le_fournisseur_archive_d_un_autre_magasin\|les_fournisseurs_des_magasins\|le_siret_d_un_fournisseur_d_un_autre_magasin_est_accepte" tests/Unit/matrice-des-decisions.php` doit ne plus rien rendre.
+
+(b) **P5** :
+- `cabinets.fiche-de-fournisseur-dans-un-magasin-ouvert` (l.1107) : texte « Une fiche de fournisseur, de la société, nomme qui l'a créée et qui l'a modifiée en dernier, et le magasin de chacune de ces écritures ; la base refuse qu'un compte d'un cabinet lié ou un expert-comptable de la société y écrive dans un magasin que le client ne lui ouvre pas. » ; ajouter les quatre nouveaux tests de `MagasinsOuvertsAuCabinetTest` (§ 6.2, P1).
+- `achats.fiche-produit-et-fournisseur-du-dernier-achat` (l.2228) : « … le fournisseur d'un produit est celui de son dernier achat validé dans son magasin, même saisi à la main … » ; ajouter `FournisseursDeLaSocieteTest.php::test_le_fournisseur_d_un_autre_magasin_de_la_societe_sert_a_un_achat_et_au_produit_de_ce_seul_magasin`.
+- Nouvelles règles, à la fin de la section « // Clients, produits, fournisseurs. » (après `fiches.reference-produit-unique` et avant la section suivante), sauf celles d'une autre puce, placées dans leur section :
+
+```php
+        'fiches.fournisseurs-de-la-societe' => [
+            'puce' => 'Clients, produits, fournisseurs',
+            'regle' => 'Un fournisseur appartient à la société, jamais à un magasin, et se propose de lui-même dans chacun de ses magasins ; sa fiche ne s\'écrit que dans un de ses magasins, et une société sans magasin n\'en a aucune.',
+            'tests' => [
+                'tests/Feature/Contacts/FournisseursDeLaSocieteTest.php::test_un_fournisseur_cree_dans_un_magasin_est_propose_dans_chaque_magasin_de_la_societe_et_jamais_ailleurs',
+                'tests/Feature/Contacts/FournisseursDeLaSocieteTest.php::test_une_fiche_archivee_reste_de_la_societe_et_n_est_proposee_nulle_part',
+                'tests/Feature/Contacts/FournisseursDeLaSocieteTest.php::test_une_fiche_de_fournisseur_ne_s_ecrit_que_dans_un_magasin',
+                'tests/Feature/Contacts/FournisseursDeLaSocieteTest.php::test_une_societe_sans_magasin_n_a_aucun_fournisseur',
+                'tests/Feature/Contacts/FournisseursDeLaSocieteTest.php::test_un_collaborateur_d_un_cabinet_ne_voit_dans_le_magasin_d_un_client_que_les_fournisseurs_de_ce_client',
+                'tests/Feature/Tenancy/IsolationDesSocietesTest.php::test_societe_scope_echoue_ferme_sans_contexte',
+                'tests/Feature/Tenancy/ReferencesVersLaSocieteEnBaseTest.php::test_toute_reference_d_une_table_d_un_magasin_vers_une_fiche_de_sa_societe_est_une_cle_composee',
+                'tests/Feature/Tenancy/ReferencesVersLaSocieteEnBaseTest.php::test_la_base_refuse_qu_une_ligne_d_un_magasin_designe_une_fiche_d_une_autre_societe',
+                'tests/Feature/Tenancy/VerificationDeLIsolationTest.php::test_des_fournisseurs_partages_par_les_magasins_d_une_societe_ne_donnent_aucun_probleme',
+            ],
+        ],
+        'fiches.fournisseur-cree-et-modifie-pour-toute-la-societe' => [
+            'puce' => 'Clients, produits, fournisseurs',
+            'regle' => 'Toute personne autorisée à gérer les fournisseurs dans un magasin crée la fiche, y compris à la saisie d\'un achat, la modifie, l\'archive et la restaure pour toute la société ; chaque geste s\'inscrit au journal d\'audit, dans le magasin où il est fait, et la fiche retient le magasin de sa création et de sa dernière écriture.',
+            'tests' => [
+                'tests/Feature/Contacts/FournisseursDeLaSocieteTest.php::test_un_membre_d_un_autre_magasin_de_la_societe_modifie_et_archive_la_fiche_pour_toute_la_societe',
+                'tests/Feature/Contacts/FournisseursDeLaSocieteTest.php::test_un_compte_sans_le_droit_ou_d_une_autre_societe_ne_touche_pas_la_fiche',
+                'tests/Feature/Contacts/FournisseursDeLaSocieteTest.php::test_chaque_ecriture_retient_le_magasin_ou_elle_est_faite',
+                'tests/Feature/Contacts/JournalDesFournisseursTest.php::test_la_creation_s_inscrit_au_journal_du_magasin_ou_elle_est_faite',
+                'tests/Feature/Contacts/JournalDesFournisseursTest.php::test_une_modification_n_inscrit_que_les_champs_changes_et_rien_sans_changement',
+                'tests/Feature/Contacts/JournalDesFournisseursTest.php::test_l_archivage_et_la_restauration_s_inscrivent_avec_le_nom_et_le_siret',
+                'tests/Feature/Contacts/JournalDesFournisseursTest.php::test_un_geste_refuse_n_inscrit_rien',
+                'tests/Feature/Contacts/FournisseursDeLaSocieteConcurrenceTest.php::test_deux_magasins_qui_corrigent_deux_champs_differents_de_la_meme_fiche_gardent_les_deux',
+                'tests/Feature/Contacts/FournisseursDeLaSocieteConcurrenceTest.php::test_deux_magasins_qui_corrigent_le_meme_champ_refusent_la_seconde_correction',
+                'tests/Feature/Filament/NouveauFournisseurDepuisUnAchatTest.php::test_qui_peut_creer_un_fournisseur_le_cree_depuis_la_facture_d_achat_et_il_est_choisi',
+                'tests/Feature/Filament/NouveauFournisseurDepuisUnAchatTest.php::test_sans_le_droit_de_creer_un_fournisseur_la_fenetre_n_est_pas_offerte',
+                'tests/Browser/Parcours/FournisseursDeLaSocieteTest.php › le responsable crée un fournisseur depuis la saisie d’une facture d’achat et le retrouve choisi',
+            ],
+        ],
+        'fiches.siret-du-fournisseur-unique-dans-la-societe' => [
+            'puce' => 'Clients, produits, fournisseurs',
+            'regle' => 'Le SIRET d\'un fournisseur est unique dans la société, fiches archivées comprises ; une autre société peut avoir un fournisseur au même SIRET, et le refus ne révèle rien d\'elle.',
+            'tests' => [
+                'tests/Feature/Contacts/FournisseursDeLaSocieteTest.php::test_le_siret_d_un_fournisseur_est_unique_dans_la_societe_et_libre_ailleurs',
+                'tests/Feature/Filament/FournisseurResourceTest.php::test_le_siret_d_un_fournisseur_d_un_autre_magasin_de_la_societe_est_refuse',
+                'tests/Feature/Filament/FournisseurResourceTest.php::test_le_siret_d_un_fournisseur_d_une_autre_societe_est_accepte',
+                'tests/Feature/Filament/NouveauFournisseurDepuisUnAchatTest.php::test_un_siret_deja_pris_dans_la_societe_est_refuse_dans_la_fenetre',
+                'tests/Feature/Filament/NouveauFournisseurDepuisUnAchatTest.php::test_un_siret_pris_par_le_fournisseur_de_meme_identifiant_que_la_facture_est_refuse',
+                'tests/Feature/Contacts/FournisseursDeLaSocieteConcurrenceTest.php::test_un_siret_enregistre_dans_un_autre_magasin_de_la_societe_pendant_une_creation_la_fait_refuser_avec_un_message',
+            ],
+        ],
+        'fiches.fiche-du-fournisseur-dans-un-magasin' => [
+            'puce' => 'Clients, produits, fournisseurs',
+            'regle' => 'Dans un magasin, la fiche d\'un fournisseur montre son identité et les seuls achats et avoirs fournisseur de ce magasin : rien ne dit qu\'un autre magasin achète chez lui, ni où sa fiche a été créée ou modifiée.',
+            'tests' => [
+                'tests/Feature/Filament/FicheDUnFournisseurTest.php::test_la_fiche_ne_montre_que_les_achats_et_les_avoirs_du_magasin',
+                'tests/Feature/Filament/FicheDUnFournisseurTest.php::test_la_fiche_ne_montre_ni_l_auteur_ni_le_magasin_de_la_creation',
+                'tests/Feature/Filament/FicheDUnFournisseurTest.php::test_le_total_ne_compte_que_les_achats_valides_et_les_avoirs_emis',
+                'tests/Feature/Filament/FicheDUnFournisseurTest.php::test_la_colonne_dernier_achat_ici_ne_lit_que_le_magasin',
+                'tests/Feature/Achats/AchatsChezUnFournisseurTest.php::test_dans_le_magasin_ne_rend_que_les_achats_et_avoirs_de_ce_magasin',
+                'tests/Feature/Filament/FournisseurResourceTest.php::test_la_confirmation_d_archivage_dit_ce_qui_suit_sans_parler_des_autres_magasins',
+                'tests/Feature/TableauDeBord/SeriesDesGraphiquesTest.php::test_un_fournisseur_de_deux_magasins_n_a_qu_une_barre_sans_nom_de_magasin',
+                'tests/Browser/Parcours/FournisseursDeLaSocieteTest.php › le responsable d’un second magasin retrouve le fournisseur créé dans le premier, sans rien de l’autre magasin',
+            ],
+        ],
+        'fiches.fournisseurs-vus-par-le-proprietaire' => [
+            'puce' => 'Clients, produits, fournisseurs',
+            'regle' => 'Le propriétaire, et lui seul, voit dans l\'espace de la société chaque fournisseur, le magasin et l\'auteur de sa création et de sa dernière modification, et, pour chaque magasin, ses achats validés et ses avoirs fournisseur émis chez lui, en lecture seule.',
+            'tests' => [
+                'tests/Feature/Societe/FournisseursDeLaSocietePageTest.php::test_le_proprietaire_voit_chaque_fournisseur_de_la_societe_et_jamais_d_une_autre',
+                'tests/Feature/Societe/FournisseursDeLaSocietePageTest.php::test_ni_un_administrateur_ni_un_compte_d_un_cabinet_ni_un_expert_comptable_n_ont_le_menu_ni_la_page',
+                'tests/Feature/Societe/FournisseursDeLaSocietePageTest.php::test_la_fiche_dit_le_magasin_et_l_auteur_de_la_creation_et_de_la_derniere_modification',
+                'tests/Feature/Societe/FournisseursDeLaSocietePageTest.php::test_les_achats_par_magasin_comptent_en_centimes_les_achats_valides_et_les_avoirs_emis',
+                'tests/Feature/Societe/FournisseursDeLaSocietePageTest.php::test_la_page_est_en_lecture_seule',
+                'tests/Feature/Achats/AchatsChezUnFournisseurTest.php::test_par_magasin_compte_les_achats_valides_et_les_avoirs_emis_de_chaque_magasin_en_centimes',
+                'tests/Feature/Achats/AchatsChezUnFournisseurTest.php::test_par_magasin_ne_compte_jamais_une_autre_societe',
+                'tests/Browser/Parcours/FournisseursDeLaSocieteTest.php › le propriétaire ouvre les fournisseurs de la société, une fiche, puis la fiche du fournisseur dans un magasin',
+            ],
+        ],
+```
+
+Dans la section « Achats et stock » (après `achats.fiche-produit-et-fournisseur-du-dernier-achat`) :
+
+```php
+        'achats.fournisseur-de-la-societe' => [
+            'puce' => 'Achats et stock',
+            'regle' => 'Le fournisseur d\'un achat, saisi à la main ou reçu par l\'API, est un fournisseur de la société, relu dans la société avant toute écriture ; la base refuse le fournisseur d\'une autre société, et un fournisseur archivé dans un magasin ne se valide plus sur un achat d\'aucun magasin avant sa restauration.',
+            'tests' => [
+                'tests/Feature/Contacts/FournisseursDeLaSocieteTest.php::test_le_fournisseur_d_une_autre_societe_deja_charge_est_refuse_sans_rien_ecrire',
+                'tests/Feature/Contacts/FournisseursDeLaSocieteTest.php::test_la_base_refuse_qu_un_achat_ou_un_produit_vise_le_fournisseur_d_une_autre_societe',
+                'tests/Feature/Contacts/FournisseursDeLaSocieteTest.php::test_un_achat_en_brouillon_d_un_autre_magasin_ne_se_valide_plus_apres_l_archivage',
+                'tests/Feature/Achats/AchatsRecusParLApiChezLesFournisseursDeLaSocieteTest.php::test_un_achat_recu_par_l_api_chez_un_fournisseur_cree_dans_un_autre_magasin_de_la_societe_est_accepte',
+                'tests/Feature/Achats/AchatsRecusParLApiChezLesFournisseursDeLaSocieteTest.php::test_un_achat_recu_par_l_api_avec_le_fournisseur_d_une_autre_societe_est_refuse_sans_rien_ecrire',
+                'tests/Feature/Filament/FournisseurDUneFactureAchatTest.php::test_le_fournisseur_d_une_autre_societe_force_a_la_creation_est_refuse_sans_rien_ecrire',
+                'tests/Feature/Filament/FactureAchatResourceTest.php::test_le_fournisseur_d_une_autre_societe_est_refuse_a_la_modification',
+                'tests/Feature/Contacts/FournisseursDeLaSocieteConcurrenceTest.php::test_l_archivage_dans_un_magasin_attend_la_validation_d_un_achat_dans_un_autre',
+                'tests/Feature/Contacts/FournisseursDeLaSocieteConcurrenceTest.php::test_la_validation_d_un_achat_pendant_l_archivage_du_fournisseur_dans_un_autre_magasin_est_refusee',
+            ],
+        ],
+```
+
+Dans la section « Charges et TVA » (après `charges.propositions-de-tva`) :
+
+```php
+        'charges.fournisseurs-proposes' => [
+            'puce' => 'Charges et TVA',
+            'regle' => 'Le fournisseur d\'une charge se saisit en texte libre ou se choisit parmi les fournisseurs non archivés de la société et ceux de ses charges, leur nom seulement, sans créer de fiche.',
+            'tests' => [
+                'tests/Feature/Charges/PagesDesChargesTest.php::test_les_fournisseurs_proposes_sont_ceux_de_la_societe_et_jamais_d_une_autre',
+                'tests/Feature/Charges/PagesDesChargesTest.php::test_le_client_voit_le_mois_et_la_deductible_proposes_et_les_fournisseurs_de_la_societe',
+            ],
+        ],
+```
+
+Le développeur vérifie que `charges-et-tva.md` l.27 dit bien la même chose (« texte libre ou un fournisseur de la société, sans fiche nouvelle ») ; si une règle `charges.*` existante porte déjà ce point, il y ajoute les deux tests au lieu de créer `charges.fournisseurs-proposes`.
+
+- La décision `FOURNISSEURS-SOCIETE-06-12` (l.7267) : remplacer `'a_venir' => '…'` par :
+
+```php
+                'regles' => ['fiches.fournisseurs-de-la-societe', 'fiches.fournisseur-cree-et-modifie-pour-toute-la-societe', 'fiches.siret-du-fournisseur-unique-dans-la-societe', 'fiches.fiche-du-fournisseur-dans-un-magasin', 'fiches.fournisseurs-vus-par-le-proprietaire', 'achats.fournisseur-de-la-societe', 'achats.fiche-produit-et-fournisseur-du-dernier-achat', 'charges.fournisseurs-proposes', 'produit.magasins-isoles'],
+```
+
+  La phrase de la décision sur la plateforme agréée (« liée à la société, chaque magasin avec son adresse de réception SIREN_SIRET ») redit la décision S2 de la série 4 (l.4015), qui garde son « a_venir » de l'étape 2 : rien à ajouter ici.
+
+---
+
+## 7. Découpage en parties
+
+Les parties se suivent dans cet ordre. Chacune :
+- commence par relire la CI de la tête poussée (toutes ses courses) ; rouge à cause du code de PILIQI, elle répare d'abord, dans un commit à part (« Réparation de la CI rouge de <commit> ») ;
+- lance avant son commit `vendor/bin/pint --dirty --format agent` puis `vendor/bin/phpstan analyse --no-progress --memory-limit=3G`, et aucun test ;
+- relit la CI de sa propre tête ; elle n'est faite que verte. Un échec de « Audit des dépendances » ne se répare pas et se signale en une ligne du compte rendu ;
+- se fait relire (revue indépendante Opus 5.5 xhigh ; P1 aussi par le relecteur de la sécurité de l'isolation, Opus 5.5 xhigh) ; développement Sonnet 5.5 high.
+
+Le changement de schéma de P1 casse tout ce qui lit `fournisseurs.magasin_id`, la relation `Magasin::fournisseurs()` ou `regleExisteDansLeMagasin()` d'un fournisseur. P1 réunit donc tout ce qui doit changer pour que la CI reste verte, y compris les points de P4a et deux lectures du § 2.2. La partie P3 (le semis) n'existe plus (§ 0) ; les noms P4b et P5 sont gardés pour ne pas changer les renvois du cahier.
+
+| Partie | Contenu (renvois du cahier) | Fichiers | À finir avant la suivante |
+|---|---|---|---|
+| **P1 — Base, isolation, et tout ce que le schéma touche** | § 1 ; § 2.1 entier (avec `Fournisseur::CHAMPS_AUDITES`) ; § 2.2.4 (`SIRET_PRIS`) ; § 2.2.9 ; § 2.2.10 ; § 2.2.11 ; § 2.2.12 sauf `FactureAchatResource` ; § 2.3.1 sauf `GereLesExceptionsMetier` et `champsDeLaFiche()` ; § 2.3.6 ; § 6.1 ; tests P1 du § 6.2 ; § 6.3 (a) | les trois migrations ; `PorteLaSocieteDeSonMagasin.php` (nouveau) ; `BelongsToSociete.php` ; `Fournisseur.php` ; `Produit.php` ; `FactureAchat.php` ; `Magasin.php` ; `GardesDesCabinets.php` ; `ReglesDIsolation.php` ; `ControlesDeLaBase.php` ; `ControlesDeLApplication.php` ; `AppServiceProvider.php` ; `Proposable.php` ; `MagasinPolicy.php` ; `FournisseurPolicy.php` ; `CreerFactureAchatAction.php` ; `ModifierFactureAchatAction.php` ; `CreateFactureAchat.php`, `EditFactureAchat.php` (commentaires) ; `DoublonDUneFiche.php` ; `AchatsDuTableauDeBord.php` ; `SeriesDesGraphiques.php` ; `PageDesCharges.php` ; fichiers du § 2.2.12 (commentaires) ; `FournisseurResource.php` ; `EditFournisseur.php` ; `ProduitResource.php` ; `FournisseurFactory.php` (docblock) ; `tests/TestCase.php` ; les tests P1 nouveaux et adaptés ; `matrice-des-decisions.php` (a) | CI verte ; `grep -rn "fournisseurs()\|REFUS_AUTRE_MAGASIN\|regleExisteDansLeMagasin.*Fournisseur" app tests database` sans résultat pour un fournisseur |
+| **P2 — Journal d'audit et achats d'un fournisseur** | § 2.2.1 à 2.2.3 ; § 2.2.5 à 2.2.8 ; tests P2 du § 6.2 | `CreerUneFicheAction.php` ; `ModifierUneFicheAction.php` ; `ArchiverUneFicheAction.php` ; `ActionAuditee.php` ; `NomsPolymorphes.php` ; `AfficheLeJournalDAudit.php` ; `AchatsChezUnFournisseur.php` (nouveau) ; `JournalDesFournisseursTest.php`, `FournisseursDeLaSocieteConcurrenceTest.php`, `AchatsChezUnFournisseurTest.php` (nouveaux) | CI verte, groupe `concurrence` compris |
+| *(attente)* | Images I1 à I5 proposées à l'éditeur dès la fin de P1 ; acceptées avant P4b | — | images acceptées |
+| **P4b — Écrans** | § 2.3.2 à 2.3.5 ; § 2.3.7 ; `GereLesExceptionsMetier` et `champsDeLaFiche()` (§ 2.3.1) ; commentaires de `FactureAchatResource` (§ 2.2.12) ; tests P4b du § 6.2 | `FournisseurResource.php` ; `ViewFournisseur.php` (nouveau) ; `FactureAchatResource.php` ; `FournisseurDeLaSocieteResource.php` et ses pages (nouveaux) ; `FicheDUnFournisseurTest.php`, `NouveauFournisseurDepuisUnAchatTest.php`, `FournisseursDeLaSocietePageTest.php`, `tests/Browser/Parcours/FournisseursDeLaSocieteTest.php` (nouveaux) ; `FactureAchatResourceTest.php` ; `FournisseurResourceTest.php` ; `inventaire-des-actions.php` ; les balayages si leur liste de pages n'est pas générée | CI verte, navigateur compris |
+| **P5 — Règles écrites et matrice** | § 2.4 ; § 3.3 ; § 6.3 (b) | `.claude/rules/societe-et-magasins.md` ; `.claude/rules/facture-electronique.md` ; `.claude/rules/isolation-et-lectures.md` ; `CLAUDE.md` (seulement si Q5 = oui) ; `matrice-des-decisions.php` (b) | CI verte ; étape cochée dans `.claude/feuille-de-route.md` |
+
+Fichiers touchés par deux parties, toujours l'une après l'autre, jamais en même temps :
+- `FournisseurResource.php` et `FournisseurResourceTest.php` (P1 puis P4b) : P1 doit garder la ressource en état de marche après le changement de schéma (portée Filament, règle d'unicité), et P4b dessine l'écran une fois l'image acceptée ;
+- `matrice-des-decisions.php` (P1 puis P5) : la matrice ne peut citer un test qu'une fois écrit, et ne peut garder un test retiré.
+
+Aucune autre paire de parties ne partage un fichier. P2 peut se coder pendant que l'éditeur regarde les images.
+
+---
+
+## 8. Risques et questions à l'éditeur
+
+### 8.1 Risques
+
+- **R1 — Le semis, lancé à chaque envoi par un test hors du groupe `semis`.** `tests/Browser/Parcours/DonneesSemeesTest.php` lance `db:seed` (il n'a pas `#[Group('semis')]`) : la CI de chaque envoi passe donc tout le semis, et sa vérification de l'isolation de toute la base. Lecture du code du semis : il crée ses fournisseurs par `CreerUneFicheAction`, dans un magasin, et les retrouve par `where('nom', …)->sole()` dans le magasin. Les noms sont tous distincts dans chaque société (Maison Ferrand : Grossiste Lumière, Papeterie du Centre, Parfums de Monte-Carlo, Atelier Lin et Laine, Artisans de la Caraïbe, Cirerie Montagne, Verrerie du Perche, Maison Delcourt Textiles, Emballages Bourdon, Fournitures Lacroix, Paniers de Provence ; l'épicerie : Coopérative du Sud, Les Coffrets du Terroir). Aucun SIRET n'y est semé deux fois (trois SIRET en tout : Grossiste Lumière, Atelier Lin et Laine, Les Coffrets du Terroir). Aucun compte de cabinet n'y écrit de fournisseur. Vérifié en lecture : `grep -rn "fournisseurs()\|REFUS_AUTRE_MAGASIN\|regleExisteDansLeMagasin\|table('fournisseurs')" database` ne rend rien ; `GestesDuMagasin::fiche()` crée chaque fiche par `CreerUneFicheAction` dans `dans()`, c'est-à-dire dans un magasin ; aucun `insert` direct dans `produits`, `factures_achat` ni `fournisseurs` sous `database/`. Le semis ne devrait donc pas casser : Q6 n'est pas bloquante pour commencer P1. S'il casse quand même, le lot ne le répare pas : la partie s'arrête et pose Q6, qui devient alors bloquante.
+- **R2 — Comptes du semis.** P2 ajoute une entrée au journal d'audit par fournisseur semé et une pour l'archivage de Papeterie du Centre. `SemisCompletTest` (groupe `semis`, lancé seulement à la main) verra donc d'autres nombres de lignes de `journal_audit`, et peut-être de `fournisseurs` s'il compte les fiches par magasin. Le lot ne touche pas ce test (décision de l'éditeur) : à la prochaine relance du semis, ces nombres sont à reprendre.
+- **R3 — `SocieteScope` sans contexte.** Toute lecture d'un fournisseur sans société posée lève `TenantContextMissingException` (fermé, voulu). Les lectures relues (§ 2.2.12, 3.2) ont toutes la société. Une lecture oubliée se verrait en CI par cette exception, jamais par une fuite.
+- **R4 — Filament et la portée du magasin.** Sans `$isScopedToTenant = false`, Filament filtrerait par une relation que `Magasin` n'a plus et la page planterait. Le Select de relation de la facture d'achat, lui, garde sa règle « exists » par `regleDuChoixDansSaPortee()` (§ 2.1.10) : à prouver par `FournisseurDUneFactureAchatTest` n° 2.
+- **R5 — `ignoreRecord` dans la fenêtre de création.** Dans une fenêtre ouverte depuis la facture, l'enregistrement du formulaire est la facture : d'où la fermeture `ignorable`. Prouvé par `NouveauFournisseurDepuisUnAchatTest` n° 4.
+- **R6 — Garde des magasins ouverts.** Un nom de colonne faux dans un argument rendrait la garde muette. Elle est fermée par le `RAISE` SQL et par le contrôle PHP à la pose ; tous deux sont testés.
+- **R7 — Archivage sans `saving`.** `delete()` ne déclenche pas `saving` ; le `save()` de `noterSonAuteur()` qui précède pose le magasin de l'écriture. Un futur archivage qui sauterait ce `save()` laisserait l'ancien magasin : la garde contrôlerait alors l'auteur dans l'ancien magasin. Le test n° 10 de `FournisseursDeLaSocieteTest` le surveille.
+- **R8 — Insertions directes.** Relevé complet en lecture (`tests`, `database`, `app` ; `DB::table(...)->insert`, `insertGetId`, `upsert`, `insert into`, `createQuietly`, `saveQuietly`, `withoutEvents`) : `produits` à `tests/Feature/Catalogue/ProduitTest.php` l.119 et l.145 et `tests/Feature/Filament/ProduitResourceTest.php` l.330 ; `fournisseurs` à `tests/Feature/Cabinets/MagasinsOuvertsAuCabinetTest.php` l.320 ; aucun dans `factures_achat` (`FactureAchatActionsTest` l.1834 ne fait que chercher le texte `insert into "factures_achat"` dans les requêtes relevées, et reste juste). Aucune écriture sans événements sur ces trois modèles : `PorteLaSocieteDeSonMagasin` remplit donc toujours `societe_id`. Une insertion ajoutée d'ici P1 se verrait en CI par une violation `NOT NULL`.
+- **R9 — Libellés des graphiques.** Un fournisseur n'a plus de nom de magasin dans « Meilleurs fournisseurs ». Un test du jeu de données qui l'attendrait est à corriger avec la règle, jamais affaibli.
+- **R10 — Coût de « Dernier achat ici ».** Deux sous-requêtes par ligne de la liste, servies par l'index `(magasin_id, fournisseur_id)` ; la liste est paginée. Si la CI montre une lenteur, ne garder qu'une sous-requête (le jour calculé en SQL est exclu, seul `Calendrier` connaît un fuseau) : en parler dans le compte rendu de P4b.
+- **R11 — Texte attendu de `clesComposees()`.** Le signalement des clés d'une table de société vers un magasin (`ControlesDeLaBase` l.415) change de texte attendu (§ 2.1.8) ; aucun test ne cite l'ancien aujourd'hui ; le signalement d'une clé simple est prouvé par `VerificationDeLIsolationTest` n° 9 (§ 6.2, P1).
+- **R12 — Plateforme agréée (étape 2).** La réception des factures (étape 2) devra reconnaître un fournisseur par son SIRET parmi ceux de la société (`SocieteScope`), jamais par une lecture hors de la société : à écrire dans le cahier de l'étape 2.
+- **R13 — Bases modèles de la démonstration.** Leur construction passe le semis et `app:verifier-isolation` (tâche « copies », lancée à la main). Le lot ne les touche pas. Une base modèle qui ne se construirait plus ne serait pas réparée par ce lot (décision de l'éditeur).
+- **R14 — Audit des dépendances.** Un échec de cette tâche ne se répare pas avant la mise en production : chaque compte rendu de partie le signale en une ligne.
+
+### 8.2 Questions à l'éditeur, chacune avec la recommandation de Claude
+
+- **Q1 — Archivage d'un fournisseur pour toute la société.** Archiver un fournisseur dans un magasin le retire de tous les magasins, et un achat en brouillon d'un autre magasin chez lui ne se valide plus qu'après sa restauration (le message le dit, sans nommer de magasin). **Recommandation : oui**, c'est la suite logique d'une fiche de la société ; un magasin qui en a encore besoin le restaure, geste inscrit au journal.
+- **Q2 — Page « Fournisseurs » de l'espace de la société en lecture seule.** Les fiches se créent et se modifient dans les magasins (le magasin de chaque écriture est retenu et la garde des cabinets en dépend). **Recommandation : oui, lecture seule.**
+- **Q3 — Qui voit cette page.** `catalogue.md` dit « le propriétaire voit tout depuis l'espace de la société ». Un administrateur, même limité à quelques magasins, y verrait les achats des autres. **Recommandation : le propriétaire seul.** Un administrateur pourra l'avoir plus tard par une autorisation cochée, limitée à sa portée, si l'éditeur le demande.
+- **Q4 — Auteur et magasin sur la fiche dans un magasin.** **Recommandation : ne pas les montrer** (ni l'auteur, ni le magasin de création ou de modification). Ils sont au journal d'audit et sur la page du propriétaire. Les montrer dirait qu'un autre magasin existe.
+- **Q5 — CLAUDE.md, point 2.** Écrire la règle des clés « magasin → société » et celle de la relecture d'un fournisseur dans la société (texte au § 2.4.4, plus « Fiches : … un client ou un produit dans le magasin actif, un fournisseur dans la société du magasin actif »). **Recommandation : oui** ; sinon la matrice garde le texte actuel et le contrôle de la base cite « Produit ».
+- **Q6 — `DonneesSemeesTest`, qui sème toute la base à chaque envoi.** Si le lot le faisait tomber (R1), faut-il réparer le seul geste du semis en cause, ou ranger ce test dans le groupe `semis`, lancé à la main comme le reste du semis arrêté ? **Recommandation : le ranger dans le groupe `semis`**, qui est sa vraie place depuis l'arrêt du semis ; d'ici la réponse, le lot ne change ni le semis ni ce test.
+
+### 8.3 Ce qui reste hors du lot
+
+- La réception des factures par la plateforme agréée et la reconnaissance du fournisseur par son SIRET (étape 2, R12).
+- Le semis et les bases modèles (décision de l'éditeur, R1, R2, R13).

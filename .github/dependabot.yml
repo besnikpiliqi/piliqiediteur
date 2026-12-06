@@ -1,7 +1,14 @@
+# Dependabot est arrêté pendant le développement : aucun paquet ne se
+# met à jour avant la mise en production, sauf à la demande de l'éditeur
+# (décisions de l'éditeur du 06/12/2026, voir « Outillage ») ; chaque
+# écosystème a donc open-pull-requests-limit: 0, retiré à l'étape 15 pour
+# le remettre en route. GitHub ne lit ce fichier que sur la branche par
+# défaut (main), où il est copié à l'identique.
 version: 2
 updates:
   - package-ecosystem: "github-actions"
     directory: "/"
+    open-pull-requests-limit: 0
     schedule:
       interval: "weekly"
     cooldown:
@@ -11,13 +18,14 @@ updates:
         patterns:
           - "*"
 
-  # Les paquets de PHP et de Node, chaque semaine, vers la branche de
-  # travail (décision de l'éditeur du 09/11/2026, Q-AUD6) : les mises à
-  # jour mineures et correctives groupées par écosystème ; les versions
-  # majeures restent une décision de l'éditeur. Une demande de Dependabot
-  # ne se fusionne jamais telle quelle : sa mise à jour entre par un lot.
+  # Les paquets de PHP et de Node, une fois remis en route après la mise
+  # en production : chaque semaine, vers la branche de travail, les mises à
+  # jour mineures et correctives groupées par écosystème. Une demande de
+  # Dependabot ne se fusionne jamais telle quelle : sa mise à jour entre
+  # par un lot, après l'analyse de ce qui change et tous les tests.
   - package-ecosystem: "composer"
     directory: "/"
+    open-pull-requests-limit: 0
     target-branch: "claude/saas-invoice-editor-architecture-q6eizh"
     schedule:
       interval: "weekly"
@@ -33,6 +41,7 @@ updates:
 
   - package-ecosystem: "npm"
     directory: "/"
+    open-pull-requests-limit: 0
     target-branch: "claude/saas-invoice-editor-architecture-q6eizh"
     schedule:
       interval: "weekly"

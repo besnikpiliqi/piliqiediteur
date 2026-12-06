@@ -60,7 +60,8 @@ return new class extends Migration
             // propriétaire ou d'un administrateur actif coché « Gérer les
             // fournisseurs de la société » (voir
             // GardesDesCabinets::FOURNISSEURS_ARCHIVES_PAR_LA_SOCIETE et
-            // GererLesFournisseursDeLaSocieteAction).
+            // GererLesFournisseursDeLaSocieteAction). Aucune ligne ne
+            // s'efface jamais de la table, ni ne se vide (voir plus bas).
             $table->softDeletes();
 
             $table->unique(['societe_id', 'siret']);
@@ -79,6 +80,13 @@ return new class extends Migration
         GardesDesCabinets::poser(GardesDesCabinets::FOURNISSEURS_HORS_D_UN_MAGASIN);
         GardesDesCabinets::poser(GardesDesCabinets::FOURNISSEURS_ARCHIVES_PAR_LA_SOCIETE);
 
+        // Une fiche ne se supprime jamais, elle s'archive : la base refuse
+        // de l'effacer et de vider la table, même par une requête qui ne
+        // passe pas par le modèle (forceDeleteQuietly(), DB::table(),
+        // requête brute), et même pour une fiche qu'aucun achat ni aucun
+        // produit ne retient encore par une clé étrangère.
+        DeclencheursDeProtection::sansSuppression('fournisseurs');
+
         // Une fiche reste pour toujours celle de sa société : la base
         // refuse tout changement de societe_id, même par une requête qui
         // ne passe pas par le modèle, et même pour une fiche qu'aucun
@@ -93,6 +101,7 @@ return new class extends Migration
         GardesDesCabinets::retirer(GardesDesCabinets::FOURNISSEURS_HORS_D_UN_MAGASIN);
         GardesDesCabinets::retirerLesMagasinsOuverts('fournisseurs');
         Schema::dropIfExists('fournisseurs');
+        DeclencheursDeProtection::retirer('fournisseurs');
         DeclencheursDeProtection::retirerLaColonneFigee('fournisseurs', 'societe_id');
     }
 };

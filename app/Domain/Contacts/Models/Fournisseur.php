@@ -55,8 +55,12 @@ use LogicException;
  * restore() sont toujours refusés (voir booted()) : la mise à jour de
  * delete() n'écrit que ses dates, sans auteur ni magasin, et passerait
  * sinon la garde de la base au nom du dernier auteur de la fiche. Une fiche naît
- * toujours active, et sa société ne change jamais (voir la migration
- * create_fournisseurs_table). Une société sans magasin n'a aucun
+ * toujours active, sa société ne change jamais, et elle ne s'efface jamais
+ * de la base : la base refuse de la supprimer et de vider la table, même
+ * sans les événements de la fiche (forceDeleteQuietly(), requête qui ne
+ * passe pas par le modèle), et même quand aucun achat ni aucun produit ne
+ * la retient (voir DeclencheursDeProtection::sansSuppression() et la
+ * migration create_fournisseurs_table). Une société sans magasin n'a aucun
  * fournisseur, ses fiches naissant avec les achats de son premier magasin.
  * Le magasin de la création et celui de la dernière écriture, leurs
  * auteurs et les dates des écritures de la fiche ne se montrent jamais
@@ -154,7 +158,9 @@ class Fournisseur extends Model
      * l'isolation de chaque nuit signale celle d'une fiche écrite en
      * dernier dans l'espace de la société, dont la nouvelle date n'a
      * aucune entrée au journal d'audit (voir
-     * ControlesDeLaBase::fichesEcritesHorsDUnMagasin()).
+     * ControlesDeLaBase::fichesEcritesHorsDUnMagasin()). forceDeleteQuietly()
+     * y échappe aussi, mais la base refuse toute suppression définitive
+     * d'une fiche (voir DeclencheursDeProtection::sansSuppression()).
      */
     protected static function booted(): void
     {

@@ -1370,6 +1370,9 @@ return [
                 'tests/Feature/Filament/PaiementResourceTest.php::test_le_client_archive_reste_affiche_sur_ses_paiements_sans_etre_propose',
                 'tests/Feature/Filament/SelecteurDeClientsTest.php::test_un_client_archive_ou_d_un_autre_magasin_n_apparait_jamais',
                 'tests/Feature/Facturation/EnvoyerDocumentActionTest.php::test_la_facture_d_un_client_archive_s_envoie_et_se_relance',
+                'tests/Feature/Contacts/FournisseursDeLEspaceDeLaSocieteTest.php::test_la_base_refuse_la_suppression_definitive_d_une_fiche_sans_achat_ni_produit_meme_au_nom_du_proprietaire',
+                'tests/Feature/Catalogue/ProduitTest.php::test_le_fournisseur_d_un_produit_ne_s_efface_jamais_de_la_base',
+                'tests/Feature/Tenancy/VerificationDeLIsolationTest.php::test_la_garde_qui_refuse_d_effacer_un_fournisseur_retiree_est_signalee_par_la_base',
             ],
         ],
         'fiches.client-comptoir' => [

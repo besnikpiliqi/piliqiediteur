@@ -113,6 +113,28 @@ class VerificationDeLIsolationTest extends TestCase
         $this->assertContains(['SQL', 'factures', 'garde_vente_factures', 'un déclencheur désactivé'], $problemes);
     }
 
+    /**
+     * La garde qui refuse d'effacer une fiche de fournisseur et de vider
+     * leur table (voir DeclencheursDeProtection::sansSuppression()) est
+     * attendue comme toute protection : posée par sa migration, elle ne
+     * donne aucun problème ; chacun de ses deux déclencheurs retiré est
+     * signalé, et rien d'autre de la table des fournisseurs.
+     */
+    public function test_la_garde_qui_refuse_d_effacer_un_fournisseur_retiree_est_signalee_par_la_base(): void
+    {
+        $controles = new ControlesDeLaBase(DB::connection(), new SchemaDeLaBase(DB::connection()));
+        $deLaTableDesFournisseurs = static fn (array $probleme): bool => $probleme[1] === 'fournisseurs';
+        $this->assertSame([], array_values(array_filter($this->problemesDe($controles->declencheurs()->problemes()), $deLaTableDesFournisseurs)));
+
+        DB::statement('drop trigger fournisseurs_sans_suppression_delete on fournisseurs');
+        DB::statement('drop trigger fournisseurs_sans_suppression_truncate on fournisseurs');
+
+        $this->assertSame([
+            ['SQL', 'fournisseurs', 'fournisseurs_sans_suppression_delete', 'aucun déclencheur'],
+            ['SQL', 'fournisseurs', 'fournisseurs_sans_suppression_truncate', 'aucun déclencheur'],
+        ], array_values(array_filter($this->problemesDe($controles->declencheurs()->problemes()), $deLaTableDesFournisseurs)));
+    }
+
     public function test_une_fonction_de_garde_sans_chemin_de_recherche_fixe_est_signalee(): void
     {
         DB::statement('alter function garde_vente_factures() reset search_path');

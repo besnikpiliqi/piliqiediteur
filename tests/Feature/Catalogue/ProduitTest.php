@@ -283,7 +283,9 @@ class ProduitTest extends TestCase
     /**
      * Le fournisseur d'un produit, archivé compris, reste dans la base : la
      * fiche refuse forceDelete() d'elle-même, et la base refuse aussi son
-     * effacement sans les événements de la fiche (forceDeleteQuietly()).
+     * effacement sans les événements de la fiche (forceDeleteQuietly()), par
+     * la garde de la table des fournisseurs, avant même la clé étrangère du
+     * produit (voir DeclencheursDeProtection::sansSuppression()).
      */
     public function test_le_fournisseur_d_un_produit_ne_s_efface_jamais_de_la_base(): void
     {
@@ -292,7 +294,7 @@ class ProduitTest extends TestCase
         $this->archiverLeFournisseurDeLaSociete($fournisseur);
 
         $this->assertThrows(fn (): ?bool => $fournisseur->forceDelete(), LogicException::class, ArchiverUneFicheAction::REFUS_FOURNISSEUR);
-        $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): ?bool => $fournisseur->forceDeleteQuietly()), QueryException::class);
+        $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): ?bool => $fournisseur->forceDeleteQuietly()), QueryException::class, 'fournisseurs : suppression définitive refusée');
 
         $this->assertSoftDeleted($fournisseur);
     }

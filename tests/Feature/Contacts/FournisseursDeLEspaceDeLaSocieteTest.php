@@ -583,6 +583,57 @@ class FournisseursDeLEspaceDeLaSocieteTest extends TestCase
     }
 
     /**
+     * Une fiche ne se supprime jamais : la base refuse d'effacer une ligne
+     * de la table des fournisseurs et de la vider (voir
+     * DeclencheursDeProtection::sansSuppression()), même pour une fiche
+     * qu'aucun produit ni aucun achat ne retient par une clé étrangère,
+     * active comme archivée, écrite en dernier par le propriétaire dans
+     * l'espace de la société, le propriétaire connecté. forceDelete() de la
+     * fiche est refusé par la fiche elle-même, dans l'espace de la société
+     * comme dans un magasin ; forceDeleteQuietly(), qui passe sans ses
+     * événements, forceDelete() du constructeur de requêtes, DB::table(),
+     * une requête SQL brute, préparée ou non, sont refusés par la base, avec
+     * le message de sa garde ; le vidage de la table aussi. Rien ne change,
+     * ni les fiches ni le journal d'audit.
+     */
+    public function test_la_base_refuse_la_suppression_definitive_d_une_fiche_sans_achat_ni_produit_meme_au_nom_du_proprietaire(): void
+    {
+        $refus = 'fournisseurs : suppression définitive refusée';
+        $contexte = app(TenantContext::class);
+        $societe = $this->lyon1->societe;
+        $proprietaire = $this->proprietaireDe($this->lyon1);
+        $active = $this->espace()->creer($proprietaire, $societe, ['nom' => 'Grossiste de la société', 'pays' => 'FR']);
+        $archivee = $this->espace()->creer($proprietaire, $societe, ['nom' => 'Grossiste fermé', 'pays' => 'FR']);
+        $this->espace()->archiver($proprietaire, $societe, $archivee);
+        $fiches = [$active->id, $archivee->id];
+        $this->assertSame([[false, $proprietaire->id, null], [true, $proprietaire->id, null]], [$this->etatDeLArchivage($active), $this->etatDeLArchivage($archivee)]);
+        $this->assertSame([0, 0], [DB::table('produits')->whereIn('fournisseur_id', $fiches)->count(), DB::table('factures_achat')->whereIn('fournisseur_id', $fiches)->count()]);
+        $this->actingAs($proprietaire);
+        $avant = $this->instantaneDesTables('fournisseurs', 'journal_audit');
+
+        foreach ([$active, $archivee] as $fiche) {
+            $contexte->runAsSociete($societe, function () use ($fiche, $refus): void {
+                $this->assertThrows(fn (): ?bool => Fournisseur::withTrashed()->findOrFail($fiche->id)->forceDelete(), LogicException::class, Fournisseur::REFUS_ARCHIVAGE_HORS_DE_LA_SOCIETE);
+                $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): ?bool => Fournisseur::withTrashed()->findOrFail($fiche->id)->forceDeleteQuietly()), QueryException::class, $refus);
+                $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): mixed => Fournisseur::withTrashed()->whereKey($fiche->id)->forceDelete()), QueryException::class, $refus);
+            });
+
+            $contexte->runAs($this->lyon1, function () use ($fiche, $refus): void {
+                $this->assertThrows(fn (): ?bool => Fournisseur::withTrashed()->findOrFail($fiche->id)->forceDelete(), LogicException::class, ArchiverUneFicheAction::REFUS_FOURNISSEUR);
+                $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): ?bool => Fournisseur::withTrashed()->findOrFail($fiche->id)->forceDeleteQuietly()), QueryException::class, $refus);
+            });
+
+            $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): int => DB::table('fournisseurs')->where('id', $fiche->id)->delete()), QueryException::class, $refus);
+            $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): int => DB::delete('delete from fournisseurs where id = ?', [$fiche->id])), QueryException::class, $refus);
+            $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): bool => DB::unprepared('delete from fournisseurs where id = '.(int) $fiche->id)), QueryException::class, $refus);
+        }
+
+        $this->assertThrows($this->dansUnPointDeSauvegarde(fn () => DB::table('fournisseurs')->truncate()), QueryException::class, 'fournisseurs : vidage refusé');
+
+        $this->assertSame($avant, $this->instantaneDesTables('fournisseurs', 'journal_audit'));
+    }
+
+    /**
      * Une fiche de fournisseur naît toujours active : la base refuse une
      * fiche insérée déjà archivée, par la fabrique dans un magasin comme
      * directement dans la table hors d'un magasin au nom du propriétaire,

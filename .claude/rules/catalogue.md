@@ -35,6 +35,8 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - La page « Fournisseurs » de l'espace de la société, pour le propriétaire et l'administrateur coché « Gérer les fournisseurs de la société », crée, modifie, archive et restaure les fiches ; elle montre les achats et avoirs de chaque magasin, ceux des seuls magasins de sa portée pour un administrateur. Seule elle archive et restaure.
     - Un fournisseur archivé n'est plus proposé dans aucun magasin ; un achat en brouillon chez lui ne se valide plus avant sa restauration, avec une alerte claire qui ne nomme personne.
     - Le SIRET d'un fournisseur est unique dans la société.
+    - Un SIRET déjà pris dans la société est refusé dans un magasin avec « Ce SIRET est déjà celui d'un autre fournisseur de la société, peut-être archivé : demandez à la société de le restaurer. »
+    - La colonne « Créée dans » de la page de la société écrit « La société » pour une fiche créée dans l'espace de la société et, pour un administrateur, « — » pour une fiche créée dans un magasin hors de sa portée, qu'aucun écran ne nomme (ni cette colonne, ni la phrase grise de la fiche).
     - Dans un magasin, la fiche d'un fournisseur montre son identité et les seuls achats et avoirs fournisseur de ce magasin, sans l'auteur ni le magasin de sa création ou de sa dernière modification : rien ne dit qu'un autre magasin achète chez lui.
     - Les produits, leur stock, leur coût moyen et leur prix de vente restent ceux de chaque magasin.
     - Une société sans magasin n'achète rien et n'a aucune fiche de fournisseur ; ses fiches naissent avec les achats de son premier magasin.

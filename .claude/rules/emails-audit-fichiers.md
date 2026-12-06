@@ -7,7 +7,7 @@ paths:
 ---
 # E-mails, journal d'audit, téléchargements, fichiers reçus
 
-Décisions de l'éditeur reprises mot pour mot de CLAUDE.md : elles s'appliquent à tout le code et ne se reformulent jamais ; une nouvelle décision de ce thème s'ajoute ici.
+Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce thème s'ajoute ici, courte et claire, sans la discussion qui l'a amenée.
 
 ## Décisions de l'éditeur
 

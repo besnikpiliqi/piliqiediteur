@@ -10,7 +10,7 @@ use App\Domain\Authorization\PermissionRegistry;
 use App\Domain\Calendrier\Calendrier;
 use App\Domain\Contacts\Actions\GererLesFournisseursDeLaSocieteAction;
 use App\Domain\Contacts\Models\Fournisseur;
-use App\Domain\Contacts\Support\DoublonDUneFiche;
+use App\Domain\Contacts\Support\SiretDeFournisseurDejaPris;
 use App\Domain\Facturation\Services\CalculateurLigne;
 use App\Domain\Tenancy\Models\Magasin;
 use App\Domain\Tenancy\Scopes\MagasinScope;
@@ -36,7 +36,6 @@ use Filament\Tables\Filters\TrashedFilter;
 use Filament\Tables\Table;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\SoftDeletingScope;
-use LogicException;
 use WeakMap;
 
 /**
@@ -258,23 +257,24 @@ class FournisseurDeLaSocieteResource extends RessourceDuPanneauSociete
 
     /**
      * Fait ce geste d'écriture de la page de la société : le refus d'un SIRET
-     * qu'une autre personne vient d'enregistrer, que l'action du domaine dit
-     * comme un magasin (« demandez à la société de le restaurer »), se dit
-     * ici comme le formulaire de cette page (SIRET_PRIS), qui seule restaure.
+     * qu'une autre personne vient d'enregistrer (SiretDeFournisseurDejaPris),
+     * que l'action du domaine dit comme un magasin (« demandez à la société
+     * de le restaurer »), se dit ici comme le formulaire de cette page
+     * (SIRET_PRIS), qui seule restaure.
      *
      * @template TResultat
      *
      * @param  Closure(): TResultat  $geste
      * @return TResultat
      *
-     * @throws LogicException
+     * @throws SiretDeFournisseurDejaPris
      */
     public static function avecLeRefusDeLaSociete(Closure $geste): mixed
     {
         try {
             return $geste();
-        } catch (LogicException $refus) {
-            throw $refus->getMessage() === DoublonDUneFiche::SIRET_PRIS ? new LogicException(self::SIRET_PRIS, previous: $refus) : $refus;
+        } catch (SiretDeFournisseurDejaPris $refus) {
+            throw $refus->dit(self::SIRET_PRIS);
         }
     }
 

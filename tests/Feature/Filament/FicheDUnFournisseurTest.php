@@ -122,6 +122,20 @@ class FicheDUnFournisseurTest extends TestCase
     }
 
     /**
+     * La fiche écrit le pays par son nom (« France », « Belgique »), jamais
+     * par son code à deux lettres.
+     */
+    public function test_la_fiche_ecrit_le_nom_du_pays(): void
+    {
+        $francais = $this->fournisseurCreeDans($this->lyon1, ['nom' => 'Grossiste Lyonnais', 'pays' => 'FR']);
+        $belge = $this->fournisseurCreeDans($this->lyon1, ['nom' => 'Brasserie belge', 'pays' => 'BE']);
+        $this->dansLeMagasin($this->lyon2, $this->proprietaireDe($this->lyon2));
+
+        Livewire::test(ViewFournisseur::class, ['record' => $francais->getRouteKey()])->assertSuccessful()->assertSee('France');
+        Livewire::test(ViewFournisseur::class, ['record' => $belge->getRouteKey()])->assertSuccessful()->assertSee('Belgique');
+    }
+
+    /**
      * Le total ne compte que l'achat validé et l'avoir émis, au centime ; le
      * brouillon est une ligne grise et une ligne d'information le dit.
      */

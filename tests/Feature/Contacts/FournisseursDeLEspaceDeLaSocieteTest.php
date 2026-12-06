@@ -17,6 +17,7 @@ use App\Domain\Contacts\Actions\GererLesFournisseursDeLaSocieteAction;
 use App\Domain\Contacts\Actions\ModifierUneFicheAction;
 use App\Domain\Contacts\Models\Fournisseur;
 use App\Domain\Contacts\Support\DoublonDUneFiche;
+use App\Domain\Contacts\Support\SiretDeFournisseurDejaPris;
 use App\Domain\Tenancy\Actions\ChangerStatutCompteAction;
 use App\Domain\Tenancy\Actions\ModifierAdministrateurAction;
 use App\Domain\Tenancy\Enums\RoleMagasin;
@@ -264,6 +265,7 @@ class FournisseursDeLEspaceDeLaSocieteTest extends TestCase
         $administrateur = $this->administrateur($this->lyon1);
         $cabinet = $this->ouvrirUnCabinet();
 
+        $this->assertSame('Gérer les fournisseurs de la société', AutorisationsSociete::libelles()[AutorisationsSociete::FOURNISSEURS_GERER]);
         $this->assertNotContains(AutorisationsSociete::FOURNISSEURS_GERER, AutorisationsSociete::modeleDeLAdministrateur());
         $this->assertContains(AutorisationsSociete::FOURNISSEURS_GERER, AutorisationsSociete::toutes());
         $this->assertNotContains(AutorisationsSociete::FOURNISSEURS_GERER, AutorisationsSociete::duProprietaireDUnCabinet());
@@ -395,6 +397,33 @@ class FournisseursDeLEspaceDeLaSocieteTest extends TestCase
             $this->assertSame(1, $this->changerLArchivageDansLaTable($fiche, false, $compte->id), $compte->name);
             $this->assertSame([false, $compte->id, null], $this->etatDeLArchivage($fiche), $compte->name);
         }
+    }
+
+    /**
+     * La base accepte qu'une fiche archivée soit écrite hors d'un magasin au
+     * nom du propriétaire ou de l'administrateur coché, tant que sa date
+     * d'archivage ne change pas : l'écriture ne la restaure pas ; au nom de
+     * tout autre compte, elle est refusée comme pour une fiche active.
+     */
+    public function test_la_base_accepte_l_ecriture_d_une_fiche_archivee_hors_d_un_magasin_sans_toucher_a_son_archivage(): void
+    {
+        $fiche = $this->fournisseurCreeDans($this->lyon1, ['nom' => 'Grossiste Lyonnais']);
+        $this->archiverLeFournisseurDeLaSociete($fiche);
+        $permis = [$this->proprietaireDe($this->lyon1), $this->administrateur($this->lyon1, null, [AutorisationsSociete::FOURNISSEURS_GERER])];
+        $refuses = [$this->responsable($this->lyon1), $this->administrateur($this->lyon1), $this->expertComptable($this->lyon1), $this->proprietaireDe($this->marseille)];
+
+        foreach ($permis as $compte) {
+            $this->assertSame(1, $this->ecrireLaFicheHorsDUnMagasin($fiche, $compte->id), $compte->name);
+            $this->assertSame([true, $compte->id, null], $this->etatDeLArchivage($fiche), $compte->name);
+        }
+
+        $avant = $this->instantaneDesTables('fournisseurs');
+
+        foreach ($refuses as $compte) {
+            $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): int => $this->ecrireLaFicheHorsDUnMagasin($fiche, $compte->id)), QueryException::class, self::REFUS_ECRITURE_HORS_D_UN_MAGASIN);
+        }
+
+        $this->assertSame($avant, $this->instantaneDesTables('fournisseurs'));
     }
 
     /**
@@ -656,9 +685,9 @@ class FournisseursDeLEspaceDeLaSocieteTest extends TestCase
 
     /**
      * Les refus d'état disent pourquoi : archiver une fiche déjà archivée,
-     * restaurer une fiche qui ne l'est pas, modifier une fiche archivée, et
-     * une correction qui porte sur un attribut qu'une autre personne a
-     * changé depuis que l'écran a lu la fiche.
+     * restaurer une fiche qui ne l'est pas, et une correction qui porte sur
+     * un attribut qu'une autre personne a changé depuis que l'écran a lu la
+     * fiche, archivée ou non.
      */
     public function test_les_refus_d_etat_disent_pourquoi(): void
     {
@@ -675,8 +704,80 @@ class FournisseursDeLEspaceDeLaSocieteTest extends TestCase
 
         $this->espace()->archiver($proprietaire, $societe, $fiche);
         $this->assertThrows(fn () => $this->espace()->archiver($proprietaire, $societe, $fiche), LogicException::class, GererLesFournisseursDeLaSocieteAction::REFUS_DEJA_ARCHIVE);
-        $this->assertThrows(fn () => $this->espace()->modifier($proprietaire, $societe, $fiche, $this->ficheLue($fiche), ['telephone' => '0300000000']), LogicException::class, GererLesFournisseursDeLaSocieteAction::REFUS_ARCHIVE);
-        $this->assertSame('0200000000', $this->relue($fiche)->telephone);
+
+        $luALArchive = $this->ficheLue($fiche);
+        $this->espace()->modifier($proprietaire, $societe, $fiche, $luALArchive, ['telephone' => '0300000000']);
+        $this->assertThrows(fn () => $this->espace()->modifier($proprietaire, $societe, $fiche, $luALArchive, ['telephone' => '0400000000']), LogicException::class, GererLesFournisseursDeLaSocieteAction::REFUS_PERIMEE);
+        $this->assertSame([true, '0300000000'], [$this->relue($fiche)->trashed(), $this->relue($fiche)->telephone]);
+    }
+
+    /**
+     * Une fiche archivée se modifie depuis l'espace de la société, par le
+     * propriétaire comme par l'administrateur coché, et reste archivée : sa
+     * date d'archivage ne bouge pas, la fiche porte le nom de qui l'a
+     * modifiée, sans magasin d'écriture, aucun magasin ne la propose, et le
+     * journal d'audit garde chaque modification (« fournisseur_modifie »),
+     * jamais une restauration.
+     */
+    public function test_une_fiche_archivee_se_modifie_depuis_l_espace_et_reste_archivee(): void
+    {
+        $societe = $this->lyon1->societe;
+        $proprietaire = $this->proprietaireDe($this->lyon1);
+        $administrateur = $this->administrateur($this->lyon1, null, [AutorisationsSociete::FOURNISSEURS_GERER]);
+        $fiche = $this->fournisseurCreeDans($this->lyon1, ['nom' => 'Grossiste Lyonnais', 'telephone' => '0100000000', 'pays' => 'FR']);
+        $this->archiverLeFournisseurDeLaSociete($fiche, $proprietaire);
+        $archiveeLe = DB::table('fournisseurs')->where('id', $fiche->id)->value('deleted_at');
+        $this->assertNotNull($archiveeLe);
+
+        foreach ([[$proprietaire, '0200000000'], [$administrateur, '0300000000']] as [$auteur, $telephone]) {
+            $modifiee = $this->espace()->modifier($auteur, $societe, $fiche, $this->ficheLue($fiche), ['telephone' => $telephone]);
+
+            $relue = $this->relue($fiche);
+            $this->assertTrue($modifiee->trashed(), $auteur->name);
+            $this->assertSame([true, $telephone, $auteur->id, null], [$relue->trashed(), $relue->telephone, $relue->modifie_par, $relue->modifie_dans_magasin_id], $auteur->name);
+            $this->assertSame($archiveeLe, DB::table('fournisseurs')->where('id', $fiche->id)->value('deleted_at'), $auteur->name);
+            $this->assertSame([], $this->identifiantsVusDans($this->lyon1), $auteur->name);
+            $this->assertSame([], $this->identifiantsVusDans($this->lyon2), $auteur->name);
+        }
+
+        $entrees = $this->entreesDuJournal();
+        $this->assertSame(['fournisseur_archive', 'fournisseur_modifie', 'fournisseur_modifie'], array_column($entrees, 'action'));
+        $this->assertSame([$proprietaire->id, $administrateur->id], [$entrees[1]['auteur'], $entrees[2]['auteur']]);
+        $this->assertSame([null, null], [$entrees[1]['magasin'], $entrees[2]['magasin']]);
+        $this->assertSame(
+            [[['telephone' => '0100000000'], ['telephone' => '0200000000']], [['telephone' => '0200000000'], ['telephone' => '0300000000']]],
+            [[$entrees[1]['anciennes'], $entrees[1]['nouvelles']], [$entrees[2]['anciennes'], $entrees[2]['nouvelles']]],
+        );
+    }
+
+    /**
+     * Un magasin ne montre ni ne modifie une fiche archivée : elle n'y est
+     * plus proposée, la policy la refuse, et la modification que tente une
+     * page restée ouverte est refusée avec l'alerte qui renvoie à la société,
+     * sans rien écrire.
+     */
+    public function test_un_magasin_ne_montre_ni_ne_modifie_une_fiche_archivee(): void
+    {
+        $contexte = app(TenantContext::class);
+        $fiche = $this->fournisseurCreeDans($this->lyon1, ['nom' => 'Grossiste Lyonnais', 'telephone' => '0100000000']);
+        $lue = $this->ficheLue($fiche);
+        $this->archiverLeFournisseurDeLaSociete($fiche);
+
+        foreach ([$this->proprietaireDe($this->lyon1), $this->responsable($this->lyon1)] as $compte) {
+            foreach ([$this->lyon1, $this->lyon2] as $magasin) {
+                $contexte->runAs($magasin, function () use ($compte, $fiche, $lue): void {
+                    $this->assertNull(Fournisseur::query()->find($fiche->id));
+                    $archivee = Fournisseur::withTrashed()->findOrFail($fiche->id);
+                    $avant = $this->instantaneDesTables('fournisseurs', 'journal_audit');
+
+                    $this->assertFalse(Gate::forUser($compte)->allows('update', $archivee));
+                    $this->assertThrows(fn () => app(ModifierUneFicheAction::class)->handle($compte, $archivee, $lue, ['telephone' => '0400000000']), LogicException::class, ModifierUneFicheAction::REFUS_FOURNISSEUR_ARCHIVE);
+                    $this->assertSame($avant, $this->instantaneDesTables('fournisseurs', 'journal_audit'));
+                });
+            }
+        }
+
+        $this->assertSame(['0100000000', true], [$this->relue($fiche)->telephone, $this->relue($fiche)->trashed()]);
     }
 
     /**
@@ -691,10 +792,10 @@ class FournisseursDeLEspaceDeLaSocieteTest extends TestCase
         $siret = '73282932000074';
         $fiche = $this->espace()->creer($proprietaire, $this->lyon1->societe, ['nom' => 'Grossiste Lyonnais', 'siret' => $siret, 'pays' => 'FR']);
 
-        $this->assertThrows(fn () => $this->espace()->creer($proprietaire, $this->lyon1->societe, ['nom' => 'Autre grossiste', 'siret' => $siret, 'pays' => 'FR']), LogicException::class, DoublonDUneFiche::SIRET_PRIS);
+        $this->assertThrows(fn () => $this->espace()->creer($proprietaire, $this->lyon1->societe, ['nom' => 'Autre grossiste', 'siret' => $siret, 'pays' => 'FR']), SiretDeFournisseurDejaPris::class, DoublonDUneFiche::SIRET_PRIS);
 
         $this->espace()->archiver($proprietaire, $this->lyon1->societe, $fiche);
-        $this->assertThrows(fn () => $this->espace()->creer($proprietaire, $this->lyon1->societe, ['nom' => 'Autre grossiste', 'siret' => $siret, 'pays' => 'FR']), LogicException::class, DoublonDUneFiche::SIRET_PRIS);
+        $this->assertThrows(fn () => $this->espace()->creer($proprietaire, $this->lyon1->societe, ['nom' => 'Autre grossiste', 'siret' => $siret, 'pays' => 'FR']), SiretDeFournisseurDejaPris::class, DoublonDUneFiche::SIRET_PRIS);
         $this->assertThrows(function () use ($siret): void {
             app(TenantContext::class)->runAs($this->lyon2, fn (): Fournisseur => app(CreerUneFicheAction::class)->handle($this->proprietaireDe($this->lyon2), Fournisseur::class, ['nom' => 'Autre grossiste', 'siret' => $siret, 'pays' => 'FR']));
         }, LogicException::class, 'Ce SIRET est déjà celui d\'un autre fournisseur de la société, peut-être archivé : demandez à la société de le restaurer.');
@@ -860,8 +961,9 @@ class FournisseursDeLEspaceDeLaSocieteTest extends TestCase
 
     /**
      * Chacun des quatre gestes de l'espace de la société, tenté par ce
-     * compte sur la société « Lyon » : refusé avec le message de la société,
-     * sans rien écrire, ni les fiches ni le journal d'audit.
+     * compte sur la société « Lyon », la modification d'une fiche archivée
+     * comprise : refusé avec le message de la société, sans rien écrire, ni
+     * les fiches ni le journal d'audit.
      */
     private function assertGestesRefuses(User $compte, Fournisseur $fiche, Fournisseur $archivee): void
     {
@@ -874,6 +976,7 @@ class FournisseursDeLEspaceDeLaSocieteTest extends TestCase
             fn () => $this->espace()->modifier($compte, $societe, $fiche, $lue, ['telephone' => '0400000000']),
             fn () => $this->espace()->archiver($compte, $societe, $fiche),
             fn () => $this->espace()->restaurer($compte, $societe, $archivee),
+            fn () => $this->espace()->modifier($compte, $societe, $archivee, $this->ficheLue($archivee), ['telephone' => '0400000000']),
         ] as $tentative) {
             $this->assertThrows($tentative, AuthorizationException::class, LecteurDesDroits::REFUS_DANS_LA_SOCIETE);
         }

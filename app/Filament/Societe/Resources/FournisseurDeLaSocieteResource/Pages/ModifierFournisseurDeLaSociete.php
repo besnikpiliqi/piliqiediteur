@@ -22,7 +22,7 @@ use Illuminate\Database\Eloquent\Model;
  * l'auteur et la fiche, n'écrit que les corrections de la personne et
  * refuse celle qui porte sur un attribut qu'une autre personne a changé
  * entre-temps ; un refus se lit en notification et la saisie reste à
- * l'écran. Une fiche archivée se restaure avant de se modifier. Après
+ * l'écran. Une fiche archivée se modifie aussi, et reste archivée. Après
  * l'enregistrement, retour à la liste.
  *
  * @property Fournisseur $record

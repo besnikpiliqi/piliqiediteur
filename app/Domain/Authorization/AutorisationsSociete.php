@@ -165,7 +165,7 @@ final class AutorisationsSociete
             self::PARAMETRES_GERER => 'Paramètres de la société : identité légale, siège, TVA et fin d\'exercice (avec tous les magasins)',
             self::ACCES_REDONNER => 'Accès : redonner l\'accès aux vendeurs et aux observateurs de ses magasins (la personne présente choisit son mot de passe ; absente, il redevient son identifiant)',
             self::PLATEFORME_SUIVRE => 'Plateforme agréée : être prévenu d\'une facture de ses magasins que la plateforme n\'a pas reçue après toutes les tentatives automatiques, et la relancer',
-            self::FOURNISSEURS_GERER => 'Fournisseurs de la société : créer, modifier, archiver et restaurer leurs fiches depuis l\'espace de la société, et y voir les achats et les avoirs des magasins de sa portée',
+            self::FOURNISSEURS_GERER => 'Gérer les fournisseurs de la société',
         ];
     }
 }

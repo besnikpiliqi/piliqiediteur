@@ -16,7 +16,8 @@ use LogicException;
  * magasin, entre la validation du formulaire et l'écriture. Sa création (voir CreerUneFicheAction) comme sa
  * modification (voir ModifierUneFicheAction) le refusent comme la
  * validation du formulaire, avec un message, jamais par l'erreur de la
- * base. La référence d'un produit se refuse dans son modèle (voir
+ * base ; le refus d'un SIRET est typé (SiretDeFournisseurDejaPris), que
+ * chaque écran dit avec sa phrase. La référence d'un produit se refuse dans son modèle (voir
  * Produit::refuserUneReferencePriseEntreTemps()), et toute autre
  * violation remonte telle quelle.
  */
@@ -35,7 +36,7 @@ final class DoublonDUneFiche
     public static function refus(string $modele, UniqueConstraintViolationException $doublon): LogicException|UniqueConstraintViolationException
     {
         return match ($modele) {
-            Fournisseur::class => new LogicException(self::SIRET_PRIS, previous: $doublon),
+            Fournisseur::class => new SiretDeFournisseurDejaPris(self::SIRET_PRIS, $doublon),
             Service::class => new LogicException(self::NOM_DE_SERVICE_PRIS, previous: $doublon),
             default => $doublon,
         };

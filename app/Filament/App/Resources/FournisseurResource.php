@@ -13,6 +13,7 @@ use App\Domain\Contacts\Actions\CreerUneFicheAction;
 use App\Domain\Contacts\Models\Fournisseur;
 use App\Domain\Contacts\Rules\HorsDeLEntrepriseDuMagasin;
 use App\Domain\Contacts\Support\DoublonDUneFiche;
+use App\Domain\Contacts\Support\NomDuPays;
 use App\Domain\Facturation\Rules\NumeroTvaAuFormat;
 use App\Domain\Facturation\Services\CalculateurLigne;
 use App\Domain\Tenancy\Services\TenantContext;
@@ -268,7 +269,8 @@ class FournisseurResource extends Resource
     /**
      * Les blocs « Identité » et « Coordonnées » d'une fiche en
      * consultation, ceux de la fiche d'un magasin comme ceux de l'espace
-     * de la société : « – » en gris pour une valeur vide.
+     * de la société : « – » en gris pour une valeur vide, le pays par son
+     * nom (« France »), jamais par son code.
      *
      * @return list<InfolistSection>
      */
@@ -285,7 +287,7 @@ class FournisseurResource extends Resource
                 TextEntry::make('complement_adresse')->label('Complément d\'adresse')->placeholder('–'),
                 TextEntry::make('code_postal')->label('Code postal')->placeholder('–'),
                 TextEntry::make('ville')->label('Ville')->placeholder('–'),
-                TextEntry::make('pays')->label('Pays')->placeholder('–'),
+                TextEntry::make('pays')->label('Pays')->placeholder('–')->formatStateUsing(fn (?string $state): ?string => NomDuPays::de($state)),
                 TextEntry::make('telephone')->label('Téléphone')->placeholder('–'),
                 TextEntry::make('email')->label('E-mail')->placeholder('–'),
             ]),

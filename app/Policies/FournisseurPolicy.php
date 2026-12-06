@@ -22,9 +22,12 @@ use App\Models\User;
  * - l'espace de la société, sans magasin actif : la fiche est de cette
  *   société, que le compte administre (le propriétaire, ou
  *   l'administrateur coché « Gérer les fournisseurs de la société », voir
- *   AutorisationsSociete::FOURNISSEURS_GERER), et il crée, modifie,
- *   archive et restaure. Un cabinet, un expert-comptable de la société et
- *   tout autre compte y sont refusés.
+ *   AutorisationsSociete::FOURNISSEURS_GERER), et il lit, crée, modifie
+ *   (une fiche archivée aussi, qui le reste), archive et restaure ; dans
+ *   une société en lecture seule (suspendue, résiliée, révoquée,
+ *   inscription close), ControleDesDroits ne lui laisse que la lecture,
+ *   avant toute policy. Un cabinet, un
+ *   expert-comptable de la société et tout autre compte y sont refusés.
  */
 class FournisseurPolicy extends MagasinPolicy
 {
@@ -45,15 +48,18 @@ class FournisseurPolicy extends MagasinPolicy
     }
 
     /**
-     * Un fournisseur archivé se restaure avant de se modifier : sa page de
-     * modification ne s'ouvre plus, et une page restée ouverte ne
-     * l'enregistre plus (voir EnregistreLesCorrectionsDeLaFiche). Ce refus
-     * retire aussi, dans la liste des fournisseurs archivés de l'espace de
-     * la société, le bouton « Modifier » et le lien de sa ligne.
+     * Modifier : dans un magasin, une fiche de la société qui n'est pas
+     * archivée (un magasin ne montre ni ne modifie une fiche archivée) ;
+     * dans l'espace de la société, toute fiche de la société, archivée
+     * comprise, qui le reste après sa modification.
      */
     public function update(User $user, Fournisseur $fournisseur): bool
     {
-        return ($this->appartientALaSocieteDuMagasinActif($fournisseur) || $this->deLaSocieteDeLEspace($fournisseur))
+        if ($this->deLaSocieteDeLEspace($fournisseur)) {
+            return $this->updateAny($user);
+        }
+
+        return $this->appartientALaSocieteDuMagasinActif($fournisseur)
             && ! $fournisseur->trashed()
             && $this->updateAny($user);
     }

@@ -7,8 +7,10 @@ use App\Domain\Authorization\PermissionRegistry;
 use App\Domain\Contacts\Actions\GererLesFournisseursDeLaSocieteAction;
 use App\Domain\Contacts\Models\Fournisseur;
 use App\Domain\Contacts\Support\DoublonDUneFiche;
+use App\Domain\Contacts\Support\SiretDeFournisseurDejaPris;
 use App\Domain\Facturation\Services\CalculateurLigne;
 use App\Domain\Tenancy\Enums\ActionAuditee;
+use App\Domain\Tenancy\Enums\MotifCloture;
 use App\Domain\Tenancy\Enums\RoleMagasin;
 use App\Domain\Tenancy\Enums\StatutSociete;
 use App\Domain\Tenancy\Enums\TypeDActivite;
@@ -29,6 +31,8 @@ use App\Models\User;
 use Closure;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Livewire\Livewire;
+use LogicException;
+use PHPUnit\Framework\Attributes\DataProvider;
 use Tests\TestCase;
 
 /**
@@ -705,6 +709,39 @@ class FournisseursDeLaSocietePageTest extends TestCase
         $this->assertSame(0, Fournisseur::withTrashed()->count());
     }
 
+    // ------------------------------------------------------------------ pays
+
+    /**
+     * La fiche écrit le pays par son nom, jamais par son code à deux lettres.
+     */
+    public function test_la_fiche_ecrit_le_nom_du_pays(): void
+    {
+        $francais = $this->fournisseurCreeDans($this->lyon1, ['nom' => 'Grossiste Lyonnais', 'pays' => 'FR']);
+        $belge = $this->fournisseurCreeDans($this->lyon2, ['nom' => 'Brasserie belge', 'pays' => 'BE']);
+        $this->dansLEspaceDeLaSociete($this->societe(), $this->proprietaire());
+
+        Livewire::test(VoirFournisseurDeLaSociete::class, ['record' => $francais->getRouteKey()])->assertSuccessful()->assertSee('France');
+        Livewire::test(VoirFournisseurDeLaSociete::class, ['record' => $belge->getRouteKey()])->assertSuccessful()->assertSee('Belgique');
+    }
+
+    /**
+     * L'espace de la société dit le refus d'un SIRET pris avec sa phrase,
+     * qui sait le reconnaître à son type (SiretDeFournisseurDejaPris), jamais
+     * à son message : le refus typé change de phrase, le même message sur
+     * une autre exception, et toute autre exception, passent tels quels.
+     */
+    public function test_le_refus_du_siret_se_reconnait_a_son_type_et_non_a_son_message(): void
+    {
+        $this->dansLEspaceDeLaSociete($this->societe(), $this->proprietaire());
+        $refus = new SiretDeFournisseurDejaPris;
+
+        $this->assertThrows(fn () => FournisseurDeLaSocieteResource::avecLeRefusDeLaSociete(fn () => throw $refus), SiretDeFournisseurDejaPris::class, FournisseurDeLaSocieteResource::SIRET_PRIS);
+        $this->assertThrows(fn () => FournisseurDeLaSocieteResource::avecLeRefusDeLaSociete(fn () => throw new LogicException(DoublonDUneFiche::SIRET_PRIS)), LogicException::class, DoublonDUneFiche::SIRET_PRIS);
+        $this->assertThrows(fn () => FournisseurDeLaSocieteResource::avecLeRefusDeLaSociete(fn () => throw new LogicException('Autre refus.')), LogicException::class, 'Autre refus.');
+        $this->assertSame('Ce SIRET est déjà celui d\'un autre fournisseur de la société, peut-être archivé : affichez les fournisseurs archivés pour le restaurer.', FournisseurDeLaSocieteResource::SIRET_PRIS);
+        $this->assertSame(DoublonDUneFiche::SIRET_PRIS, $refus->getMessage());
+    }
+
     // ---------------------------------------------------------- modification
 
     /**
@@ -778,27 +815,65 @@ class FournisseursDeLaSocietePageTest extends TestCase
     }
 
     /**
-     * Une fiche archivée ne se modifie pas : sa page de modification est
-     * refusée, et « Modifier » n'est ni dans sa ligne ni sur sa fiche ;
-     * restaurée, elle se modifie.
+     * Une fiche archivée se modifie depuis l'espace de la société, par le
+     * propriétaire comme par l'administrateur coché : « Modifier » reste sur
+     * sa ligne et sur sa fiche, à côté de « Restaurer » (jamais
+     * « Archiver »), l'enregistrement revient à la liste, la fiche reste
+     * archivée et n'est écrite dans aucun magasin, et le journal d'audit
+     * garde la modification, jamais une restauration.
      */
-    public function test_une_fiche_archivee_se_restaure_avant_de_se_modifier(): void
+    public function test_une_fiche_archivee_se_modifie_depuis_la_page_et_reste_archivee(): void
     {
-        $fiche = $this->fournisseurCreeDans($this->lyon1, ['nom' => 'Grossiste Lyonnais']);
+        $fiche = $this->fournisseurCreeDans($this->lyon1, ['nom' => 'Grossiste Lyonnais', 'telephone' => '01 02 03 04 05']);
         $this->archiverLeFournisseurDeLaSociete($fiche);
+
+        foreach ([[$this->proprietaire(), '04 72 00 00 00'], [$this->administrateurQuiGere(), '04 72 00 00 01']] as [$compte, $telephone]) {
+            $this->dansLEspaceDeLaSociete($this->societe(), $compte);
+
+            Livewire::test(VoirFournisseurDeLaSociete::class, ['record' => $fiche->getRouteKey()])
+                ->assertActionVisible('edit')
+                ->assertActionVisible('restaurer')
+                ->assertActionHidden('archiver');
+            Livewire::test(ListFournisseursDeLaSociete::class)
+                ->filterTable('trashed', true)
+                ->assertTableActionVisible('view', $this->cle($fiche))
+                ->assertTableActionVisible('edit', $this->cle($fiche))
+                ->assertTableActionVisible('restaurer', $this->cle($fiche))
+                ->assertTableActionHidden('archiver', $this->cle($fiche));
+
+            Livewire::test(ModifierFournisseurDeLaSociete::class, ['record' => $fiche->getRouteKey()])
+                ->assertSuccessful()
+                ->assertSee('Modifier Grossiste Lyonnais')
+                ->fillForm(['telephone' => $telephone])
+                ->call('save')
+                ->assertHasNoFormErrors()
+                ->assertRedirect(FournisseurDeLaSocieteResource::getUrl('index'));
+
+            $relue = $this->relue($fiche);
+            $this->assertSame([true, $telephone, $compte->id, null], [$relue->trashed(), $relue->telephone, $relue->modifie_par, $relue->modifie_dans_magasin_id], $compte->name);
+        }
+
+        $this->assertCount(2, $this->entreesDAudit($this->societe(), ActionAuditee::FournisseurModifie));
+        $this->assertCount(0, $this->entreesDAudit($this->societe(), ActionAuditee::FournisseurRestaure));
+    }
+
+    /**
+     * Une page de modification restée ouverte pendant qu'une autre personne
+     * archive la fiche l'enregistre quand même : la fiche reste archivée.
+     */
+    public function test_une_page_de_modification_restee_ouverte_enregistre_une_fiche_archivee_entre_temps(): void
+    {
+        $fiche = $this->fournisseurCreeDans($this->lyon1, ['nom' => 'Grossiste Lyonnais', 'telephone' => '01 02 03 04 05']);
         $this->dansLEspaceDeLaSociete($this->societe(), $this->proprietaire());
+        $page = Livewire::test(ModifierFournisseurDeLaSociete::class, ['record' => $fiche->getRouteKey()]);
 
-        Livewire::test(ModifierFournisseurDeLaSociete::class, ['record' => $fiche->getRouteKey()])->assertForbidden();
-        Livewire::test(VoirFournisseurDeLaSociete::class, ['record' => $fiche->getRouteKey()])->assertActionHidden('edit');
-        Livewire::test(ListFournisseursDeLaSociete::class)
-            ->filterTable('trashed', true)
-            ->assertTableActionHidden('edit', $this->cle($fiche));
+        $this->archiverLeFournisseurDeLaSociete($fiche);
+        $page->fillForm(['telephone' => '04 72 00 00 00'])
+            ->call('save')
+            ->assertHasNoFormErrors()
+            ->assertRedirect(FournisseurDeLaSocieteResource::getUrl('index'));
 
-        $this->restaurerLeFournisseurDeLaSociete($fiche);
-
-        Livewire::test(ModifierFournisseurDeLaSociete::class, ['record' => $fiche->getRouteKey()])->assertSuccessful();
-        Livewire::test(VoirFournisseurDeLaSociete::class, ['record' => $fiche->getRouteKey()])->assertActionVisible('edit');
-        Livewire::test(ListFournisseursDeLaSociete::class)->assertTableActionVisible('edit', $this->cle($fiche));
+        $this->assertSame([true, '04 72 00 00 00'], [$this->relue($fiche)->trashed(), $this->relue($fiche)->telephone]);
     }
 
     // ------------------------------------------------- archivage, restauration
@@ -896,27 +971,117 @@ class FournisseursDeLaSocietePageTest extends TestCase
     }
 
     /**
-     * Une société suspendue reste consultable, mais refuse chaque geste
-     * d'écriture avec le message de la société : création, modification,
-     * archivage, et rien ne s'écrit.
+     * Les situations de lecture seule d'une société, avec le message qu'elle
+     * donne à tout geste d'écriture.
+     *
+     * @return array<string, array{string, string}>
      */
-    public function test_une_societe_suspendue_se_consulte_mais_n_ecrit_plus(): void
+    public static function societesEnLectureSeule(): array
     {
-        $proprietaire = $this->proprietaire();
+        return [
+            'société suspendue' => ['suspendue', 'Votre société est suspendue : seules la consultation et les téléchargements restent possibles.'],
+            'société résiliée' => ['résiliée', 'Votre société est résiliée : seules la consultation et les téléchargements restent possibles.'],
+            'société révoquée' => ['révoquée', 'Votre société est révoquée : seules la consultation et les téléchargements restent possibles.'],
+            'inscription close' => ['close', 'L\'inscription de votre société est close : seules la consultation et les téléchargements restent possibles.'],
+        ];
+    }
+
+    private function passerLaSocieteEnLectureSeule(string $situation): void
+    {
+        match ($situation) {
+            'suspendue' => $this->societe()->forceFill(['statut' => StatutSociete::Suspendue])->save(),
+            'résiliée' => $this->societe()->forceFill(['statut' => StatutSociete::Resiliee])->save(),
+            'révoquée' => $this->societe()->forceFill(['statut' => StatutSociete::Revoquee])->save(),
+            'close' => $this->societe()->forceFill(['validee_le' => null, 'close_le' => now(), 'motif_cloture' => MotifCloture::Refus])->save(),
+        };
+    }
+
+    /**
+     * Une société en lecture seule (suspendue, résiliée, révoquée,
+     * inscription close) se consulte, comme le reste de son espace : la
+     * liste et la fiche, archivée ou non, s'ouvrent pour le propriétaire et
+     * l'administrateur coché, mais « Nouveau fournisseur », « Modifier »,
+     * « Archiver » et « Restaurer » n'y sont plus, la page de modification
+     * est refusée, et une requête forgée n'écrit rien.
+     */
+    #[DataProvider('societesEnLectureSeule')]
+    public function test_une_societe_en_lecture_seule_se_consulte_sans_aucun_bouton_d_ecriture(string $situation): void
+    {
+        $comptes = [$this->proprietaire(), $this->administrateurQuiGere()];
         $fiche = $this->fournisseurCreeDans($this->lyon1, ['nom' => 'Grossiste Lyonnais', 'telephone' => '01 02 03 04 05']);
-        $this->dansLEspaceDeLaSociete($this->societe(), $proprietaire);
-        $liste = Livewire::test(ListFournisseursDeLaSociete::class);
-        $modification = Livewire::test(ModifierFournisseurDeLaSociete::class, ['record' => $fiche->getRouteKey()]);
-        $this->societe()->forceFill(['statut' => StatutSociete::Suspendue])->save();
-        $message = 'Votre société est '.mb_strtolower(StatutSociete::Suspendue->getLabel()).' : seules la consultation et les téléchargements restent possibles.';
+        $archivee = $this->fournisseurCreeDans($this->lyon2, ['nom' => 'Grossiste fermé']);
+        $this->archiverLeFournisseurDeLaSociete($archivee);
+        $this->passerLaSocieteEnLectureSeule($situation);
+        $avant = $this->instantaneDesTables('fournisseurs', 'journal_audit');
 
-        $liste->callAction('create', ['nom' => 'Nouveau', 'pays' => 'FR'])->assertNotified($message);
-        $liste->callTableAction('archiver', $this->cle($fiche))->assertNotified($message);
-        $modification->fillForm(['telephone' => '04 72 00 00 00'])->call('save')->assertNotified($message);
+        foreach ($comptes as $compte) {
+            $this->dansLEspaceDeLaSociete($this->societe(), $compte);
 
-        $relue = $this->relue($fiche);
-        $this->assertSame([false, '01 02 03 04 05', 1], [$relue->trashed(), $relue->telephone, Fournisseur::withTrashed()->count()]);
-        Livewire::test(VoirFournisseurDeLaSociete::class, ['record' => $fiche->getRouteKey()])->assertSuccessful();
+            $liste = Livewire::test(ListFournisseursDeLaSociete::class)
+                ->assertSuccessful()
+                ->assertActionHidden('create')
+                ->assertCanSeeTableRecords([$fiche])
+                ->assertTableActionVisible('view', $this->cle($fiche))
+                ->assertTableActionHidden('edit', $this->cle($fiche))
+                ->assertTableActionHidden('archiver', $this->cle($fiche))
+                ->filterTable('trashed', true)
+                ->assertCanSeeTableRecords([$archivee])
+                ->assertTableActionVisible('view', $this->cle($archivee))
+                ->assertTableActionHidden('edit', $this->cle($archivee))
+                ->assertTableActionHidden('restaurer', $this->cle($archivee));
+            $this->forgerLAction($liste, 'create', ['nom' => 'Grossiste forgé', 'pays' => 'FR']);
+            $this->forgerLActionDeLigne($liste, 'archiver', $fiche);
+            $this->forgerLActionDeLigne($liste, 'restaurer', $archivee);
+
+            $laFiche = Livewire::test(VoirFournisseurDeLaSociete::class, ['record' => $fiche->getRouteKey()])
+                ->assertSuccessful()
+                ->assertSee('Grossiste Lyonnais')
+                ->assertActionHidden('edit')
+                ->assertActionHidden('archiver');
+            $this->forgerLAction($laFiche, 'archiver');
+            Livewire::test(VoirFournisseurDeLaSociete::class, ['record' => $archivee->getRouteKey()])
+                ->assertSuccessful()
+                ->assertActionHidden('edit')
+                ->assertActionHidden('restaurer');
+            Livewire::test(ModifierFournisseurDeLaSociete::class, ['record' => $fiche->getRouteKey()])->assertForbidden();
+            Livewire::test(ModifierFournisseurDeLaSociete::class, ['record' => $archivee->getRouteKey()])->assertForbidden();
+        }
+
+        $this->assertSame($avant, $this->instantaneDesTables('fournisseurs', 'journal_audit'));
+    }
+
+    /**
+     * Une société en lecture seule refuse aussi chaque geste côté serveur,
+     * même demandé sans écran : création, modification (d'une fiche archivée
+     * comme d'une autre), archivage et restauration, par le propriétaire et
+     * par l'administrateur coché, avec le message de la société, et rien ne
+     * s'écrit ni au journal d'audit.
+     */
+    #[DataProvider('societesEnLectureSeule')]
+    public function test_une_societe_en_lecture_seule_refuse_chaque_geste_avec_son_message(string $situation, string $message): void
+    {
+        $comptes = [$this->proprietaire(), $this->administrateurQuiGere()];
+        $fiche = $this->fournisseurCreeDans($this->lyon1, ['nom' => 'Grossiste Lyonnais', 'telephone' => '01 02 03 04 05']);
+        $archivee = $this->fournisseurCreeDans($this->lyon1, ['nom' => 'Grossiste fermé']);
+        $this->archiverLeFournisseurDeLaSociete($archivee);
+        $lue = FicheLue::de($this->relue($fiche))->valeurs();
+        $lueArchivee = FicheLue::de($this->relue($archivee))->valeurs();
+        $this->passerLaSocieteEnLectureSeule($situation);
+        $avant = $this->instantaneDesTables('fournisseurs', 'journal_audit');
+
+        foreach ($comptes as $compte) {
+            foreach ([
+                fn () => $this->espace()->creer($compte, $this->societe(), ['nom' => 'Nouveau', 'pays' => 'FR']),
+                fn () => $this->espace()->modifier($compte, $this->societe(), $fiche, $lue, ['telephone' => '04 72 00 00 00']),
+                fn () => $this->espace()->modifier($compte, $this->societe(), $archivee, $lueArchivee, ['telephone' => '04 72 00 00 00']),
+                fn () => $this->espace()->archiver($compte, $this->societe(), $fiche),
+                fn () => $this->espace()->restaurer($compte, $this->societe(), $archivee),
+            ] as $geste) {
+                $this->assertThrows($geste, LogicException::class, $message);
+            }
+        }
+
+        $this->assertSame($avant, $this->instantaneDesTables('fournisseurs', 'journal_audit'));
     }
 
     // ------------------------------------------------------------ autorisation

@@ -82,11 +82,12 @@ class FournisseurPolicyTest extends TestCase
     }
 
     /**
-     * Sa page de modification ne trouve plus un fournisseur archivé : il
-     * se restaure d'abord. Aucune fiche ne s'efface, même pour le
-     * propriétaire.
+     * Dans un magasin, un fournisseur archivé ne se modifie pas : seule la
+     * société le modifie, depuis son espace (voir
+     * FournisseursDeLEspaceDeLaSocieteTest). Aucune fiche ne s'efface, même
+     * pour le propriétaire.
      */
-    public function test_un_fournisseur_archive_ne_se_modifie_pas_avant_sa_restauration_et_ne_s_efface_jamais(): void
+    public function test_un_fournisseur_archive_ne_se_modifie_pas_dans_un_magasin_et_ne_s_efface_jamais(): void
     {
         $proprietaire = User::factory()->create();
         $this->ouvrirUneSociete(['nom' => 'Ma Boutique'], $proprietaire);

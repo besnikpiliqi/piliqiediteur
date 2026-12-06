@@ -18,13 +18,14 @@ use Tests\Browser\Support\SocieteDeTest;
  * Les fournisseurs de la société dans le navigateur (lot FOURNISSEURS-SOCIETE,
  * images I1 à I5 acceptées par l'éditeur) : la liste et la fiche d'un
  * magasin, la fenêtre « Nouveau fournisseur » de la facture d'achat, la page
- * « Fournisseurs » de l'espace de la société (liste, fenêtre de création,
- * filtre « Archivés », archivage, restauration, modification) et sa fiche
- * (achats par magasin, phrase grise, lien vers le magasin). Chaque écran se
- * lit en clair et en sombre.
+ * « Fournisseurs » de l'espace de la société (liste, tri par nom, fenêtre de
+ * création, filtre « Archivés », archivage, restauration, modification, y
+ * compris celle d'une fiche archivée, qui reste archivée) et sa fiche (achats
+ * par magasin, phrase grise, lien vers le magasin). Chaque écran se lit en
+ * clair et en sombre.
  *
  * Aucun geste de ces écrans ne change seulement l'affichage de données déjà
- * présentes dans la page : la recherche, le filtre, l'ouverture d'une
+ * présentes dans la page : la recherche, le tri, le filtre, l'ouverture d'une
  * fenêtre, l'archivage, la restauration et chaque enregistrement appellent
  * le serveur, qui relit ou écrit la base.
  *
@@ -113,6 +114,38 @@ function fournisseursSeLitEnClairEtEnSombre(Navigation $onglet): void
 function fournisseursCompte(Navigation $onglet, string $selecteur): int
 {
     return $onglet->element($selecteur)->count();
+}
+
+/**
+ * Les noms des fournisseurs de la liste, dans l'ordre où la page les montre.
+ *
+ * @return list<string>
+ */
+function fournisseursNomsDeLaListe(Navigation $onglet): array
+{
+    $noms = $onglet->page()->evaluate('() => [...document.querySelectorAll(".fi-ta-row .fi-ta-cell:first-child .fi-ta-text-item-label")].map((nom) => nom.innerText.trim())');
+
+    return is_array($noms) ? array_values(array_map(strval(...), $noms)) : [];
+}
+
+/**
+ * Clique sur l'en-tête « Nom » de la liste, qui trie par nom ; le tri est
+ * fait par le serveur.
+ */
+function fournisseursTrierParNom(Navigation $onglet): Navigation
+{
+    return $onglet->gesteQuiAppelleLeServeur(fn () => $onglet->element('.fi-ta-header-cell [role="button"][aria-label="Nom"]')->click(), 'le tri par nom');
+}
+
+/**
+ * Le sens du tri de la colonne « Nom » : celui que l'en-tête annonce
+ * (« ascending » ou « descending »), ou null quand aucun tri n'est choisi.
+ */
+function fournisseursSensDuTri(Navigation $onglet): ?string
+{
+    $sens = $onglet->page()->evaluate('() => document.querySelector(".fi-ta-header-cell[aria-sort]")?.getAttribute("aria-sort") ?? null');
+
+    return is_string($sens) ? $sens : null;
 }
 
 /**
@@ -293,9 +326,21 @@ test('le propriétaire crée, cherche, modifie, archive et restaure un fournisse
     expect(fournisseursLu($societe, 'Grossiste de la société')->trashed())->toBeTrue();
 
     fournisseursFiltrer($onglet, 'Seulement les archivés')->voir('Grossiste de la société')->voir('Archivé')->nePasVoir('Grossiste du Nord');
-    expect(fournisseursCompte($onglet, fournisseursActionDeLaLigne('Grossiste de la société', 'Modifier')))->toBe(0)
+    expect(fournisseursCompte($onglet, fournisseursActionDeLaLigne('Grossiste de la société', 'Voir')))->toBe(1)
+        ->and(fournisseursCompte($onglet, fournisseursActionDeLaLigne('Grossiste de la société', 'Modifier')))->toBe(1)
+        ->and(fournisseursCompte($onglet, fournisseursActionDeLaLigne('Grossiste de la société', 'Restaurer')))->toBe(1)
         ->and(fournisseursCompte($onglet, fournisseursActionDeLaLigne('Grossiste de la société', 'Archiver')))->toBe(0);
     fournisseursSeLitEnClairEtEnSombre($onglet);
+
+    $onglet->cliquer(fournisseursActionDeLaLigne('Grossiste de la société', 'Modifier'))->attendreLaPage('/fournisseurs/'.$cree->id.'/modifier$')
+        ->voir('Modifier Grossiste de la société')
+        ->remplir('Ville', 'Nantes');
+    fournisseursSeLitEnClairEtEnSombre($onglet);
+    $onglet->soumettre('Sauvegarder')->attendreLaPage('/fournisseurs$');
+    $archivee = fournisseursLu($societe, 'Grossiste de la société');
+    expect([$archivee->ville, $archivee->trashed()])->toBe(['Nantes', true]);
+
+    fournisseursFiltrer($onglet, 'Seulement les archivés')->voir('Grossiste de la société')->voir('Nantes')->voir('Archivé');
 
     $onglet->cliquer(fournisseursActionDeLaLigne('Grossiste de la société', 'Restaurer'))
         ->voir('Fournisseur restauré.')
@@ -348,10 +393,20 @@ test('le propriétaire lit la fiche d’un fournisseur de la société, ses acha
 
     $onglet->aller($espace.'/fournisseurs/'.$nord->id)->voir('Boutique de la Gare');
     expect(fournisseursCompte($onglet, 'a:text-is("Boutique de la Gare")'))->toBe(0)
-        ->and(fournisseursCompte($onglet, 'button:text-is("Modifier"), a:text-is("Modifier")'))->toBe(0)
-        ->and(fournisseursCompte($onglet, 'button:text-is("Archiver")'))->toBe(0);
+        ->and(fournisseursCompte($onglet, 'button:text-is("Modifier"), a:text-is("Modifier")'))->toBe(1)
+        ->and(fournisseursCompte($onglet, 'button:text-is("Archiver")'))->toBe(0)
+        ->and(fournisseursCompte($onglet, 'button:text-is("Restaurer")'))->toBe(1);
     fournisseursSeLitEnClairEtEnSombre($onglet);
 
+    $onglet->cliquerSur('Modifier')
+        ->attendreLaPage($espace.'/fournisseurs/'.$nord->id.'/modifier$')
+        ->remplir('Ville', 'Douai')
+        ->soumettre('Sauvegarder')
+        ->attendreLaPage($espace.'/fournisseurs$');
+    $archive = fournisseursLu($societe, 'Grossiste du Nord');
+    expect([$archive->ville, $archive->trashed()])->toBe(['Douai', true]);
+
+    $onglet->aller($espace.'/fournisseurs/'.$nord->id)->voir('Douai');
     $onglet->cliquerSur('Restaurer')->voir('Fournisseur restauré.')->fermerLesAvis();
     expect(fournisseursLu($societe, 'Grossiste du Nord')->trashed())->toBeFalse()
         ->and(fournisseursCompte($onglet, 'button:text-is("Archiver")'))->toBe(1);
@@ -420,4 +475,48 @@ test('la case « Gérer les fournisseurs de la société » est proposée, jamai
     expect($onglet->element(Navigation::FENETRE.' input[type=checkbox][value="'.AutorisationsSociete::FOURNISSEURS_GERER.'"]')->isChecked())->toBeFalse();
     fournisseursSeLitEnClairEtEnSombre($onglet);
     $onglet->fermerLaFenetre();
+});
+
+test('le tri par nom de la liste des fournisseurs de l’espace de la société : croissant, décroissant, puis retour à l’ordre par défaut', function () {
+    $societe = $this->societeComplete();
+    $this->fournisseurCreeDans($societe->autreMagasin, ['nom' => 'Papier de la Gare', 'siret' => '12121212000012']);
+    $this->fournisseurCreeDans($societe->autreMagasin, ['nom' => 'Crème de la Gare', 'siret' => '73282932000074']);
+
+    $onglet = $this->seConnecter($societe->proprietaire, panneau: 'societe')->aller('/societe/'.$societe->societe->uuid.'/fournisseurs')->voir('Papier de la Gare');
+
+    expect(fournisseursNomsDeLaListe($onglet))->toBe(['Crème de la Gare', 'Grossiste du Nord', 'Papier de la Gare'])
+        ->and(fournisseursSensDuTri($onglet))->toBeNull();
+
+    fournisseursTrierParNom($onglet);
+    expect(fournisseursSensDuTri($onglet))->toBe('ascending')
+        ->and(fournisseursNomsDeLaListe($onglet))->toBe(['Crème de la Gare', 'Grossiste du Nord', 'Papier de la Gare']);
+
+    fournisseursTrierParNom($onglet);
+    expect(fournisseursSensDuTri($onglet))->toBe('descending')
+        ->and(fournisseursNomsDeLaListe($onglet))->toBe(['Papier de la Gare', 'Grossiste du Nord', 'Crème de la Gare']);
+    fournisseursSeLitEnClairEtEnSombre($onglet);
+
+    fournisseursTrierParNom($onglet);
+    expect(fournisseursSensDuTri($onglet))->toBeNull()
+        ->and(fournisseursNomsDeLaListe($onglet))->toBe(['Crème de la Gare', 'Grossiste du Nord', 'Papier de la Gare']);
+
+});
+
+test('le tri par nom de la liste des fournisseurs d’un magasin : croissant, puis décroissant', function () {
+    $societe = $this->societeComplete();
+    $this->fournisseurCreeDans($societe->autreMagasin, ['nom' => 'Papier de la Gare', 'siret' => '12121212000012']);
+    $this->fournisseurCreeDans($societe->autreMagasin, ['nom' => 'Crème de la Gare', 'siret' => '73282932000074']);
+
+    $onglet = $this->seConnecter($societe->responsable)->aller('/app/'.$societe->magasin->uuid.'/fournisseurs')->voir('Grossiste du Nord');
+
+    expect(fournisseursNomsDeLaListe($onglet))->toBe(['Crème de la Gare', 'Grossiste du Nord', 'Papier de la Gare']);
+
+    fournisseursTrierParNom($onglet);
+    expect(fournisseursSensDuTri($onglet))->toBe('ascending')
+        ->and(fournisseursNomsDeLaListe($onglet))->toBe(['Crème de la Gare', 'Grossiste du Nord', 'Papier de la Gare']);
+
+    fournisseursTrierParNom($onglet);
+    expect(fournisseursSensDuTri($onglet))->toBe('descending')
+        ->and(fournisseursNomsDeLaListe($onglet))->toBe(['Papier de la Gare', 'Grossiste du Nord', 'Crème de la Gare']);
+    fournisseursSeLitEnClairEtEnSombre($onglet);
 });

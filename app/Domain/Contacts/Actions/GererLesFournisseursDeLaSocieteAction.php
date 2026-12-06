@@ -60,7 +60,11 @@ use LogicException;
  * la base (voir DoublonDUneFiche). La modification n'écrit que les
  * corrections de son auteur, et refuse celle qui porte sur un attribut
  * qu'une autre personne a changé depuis que le formulaire a lu la fiche
- * (voir FicheLue).
+ * (voir FicheLue). Une fiche archivée se modifie aussi, depuis l'espace de
+ * la société seulement, et reste archivée : la modification n'écrit ni sa
+ * date d'archivage ni son auteur d'archivage, et la base la laisse passer
+ * parce que cette date ne change pas (voir
+ * GardesDesCabinets::FOURNISSEURS_ARCHIVES_PAR_LA_SOCIETE).
  */
 class GererLesFournisseursDeLaSocieteAction
 {
@@ -71,8 +75,6 @@ class GererLesFournisseursDeLaSocieteAction
     public const REFUS_DEJA_ARCHIVE = 'Ce fournisseur est déjà archivé.';
 
     public const REFUS_PAS_ARCHIVE = 'Ce fournisseur n\'est pas archivé : il n\'a rien à restaurer.';
-
-    public const REFUS_ARCHIVE = 'Ce fournisseur est archivé : restaurez-le avant de le modifier.';
 
     public const REFUS_PERIMEE = 'Ce fournisseur a été modifié par une autre personne depuis que vous l\'avez ouvert : rechargez la page pour repartir de la fiche actuelle, puis refaites votre correction.';
 
@@ -117,10 +119,6 @@ class GererLesFournisseursDeLaSocieteAction
 
         return $this->sousVerrou($societe, $auteur, 'updateAny', Fournisseur::class, function (User $compte) use ($societe, $fiche, $lue, $corrections): Fournisseur {
             $relue = $this->relire($fiche);
-
-            if ($relue->trashed()) {
-                throw new LogicException(self::REFUS_ARCHIVE);
-            }
 
             $this->lecteur->exigerDansLaSociete($compte, 'update', $societe, $relue);
             $lue->refuserUneCorrectionPerimee($relue, $corrections, self::REFUS_PERIMEE);

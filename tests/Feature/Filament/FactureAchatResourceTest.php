@@ -634,7 +634,7 @@ class FactureAchatResourceTest extends TestCase
         $factureAchat = app(CreerFactureAchatAction::class)->handle(self::auteur(), $fournisseur, [
             ['produit_id' => $produit->id, 'quantite' => 5],
         ], ['date_facture' => '2026-01-15']);
-        $fournisseur->delete();
+        $this->archiverLeFournisseurDeLaSociete($fournisseur);
 
         Livewire::test(ViewFactureAchat::class, ['record' => $factureAchat->getRouteKey()])
             ->assertSee('Grossiste fermé');
@@ -1221,7 +1221,7 @@ class FactureAchatResourceTest extends TestCase
         $factureAchat = app(ValiderFactureAchatAction::class)->handle(self::auteur(), app(CreerFactureAchatAction::class)->handle(self::auteur(), $fournisseur, [
             ['produit_id' => $produit->id, 'quantite' => 5, 'prix_unitaire_ht' => 2],
         ], ['date_facture' => '2026-01-15']));
-        $fournisseur->delete();
+        $this->archiverLeFournisseurDeLaSociete($fournisseur);
 
         Livewire::test(EditFactureAchat::class, ['record' => $factureAchat->getRouteKey()])
             ->call('save')

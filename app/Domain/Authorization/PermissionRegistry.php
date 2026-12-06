@@ -68,11 +68,6 @@ final class PermissionRegistry
 
     public const FOURNISSEUR_UPDATE = 'fournisseur.update';
 
-    /**
-     * Archiver un fournisseur, et le restaurer (voir FournisseurPolicy).
-     */
-    public const FOURNISSEUR_ARCHIVER = 'fournisseur.archiver';
-
     // Produits, les articles achetés et suivis en stock (voir ProduitPolicy)
     public const PRODUIT_VIEW = 'produit.view';
 
@@ -323,7 +318,7 @@ final class PermissionRegistry
     {
         return [
             self::CLIENT_VIEW, self::CLIENT_CREATE, self::CLIENT_UPDATE, self::CLIENT_ARCHIVER,
-            self::FOURNISSEUR_VIEW, self::FOURNISSEUR_CREATE, self::FOURNISSEUR_UPDATE, self::FOURNISSEUR_ARCHIVER,
+            self::FOURNISSEUR_VIEW, self::FOURNISSEUR_CREATE, self::FOURNISSEUR_UPDATE,
             self::PRODUIT_VIEW, self::PRODUIT_CREATE, self::PRODUIT_UPDATE, self::PRODUIT_ARCHIVER, self::PRODUIT_AJUSTER_STOCK, self::PRODUIT_VOIR_VALEUR_STOCK, self::PRIX_VENTE_REGLER,
             self::SERVICE_VIEW, self::SERVICE_CREATE, self::SERVICE_UPDATE,
             self::STOCK_VENDRE_SANS_STOCK, self::VENTE_REMISES_ET_PRIX,
@@ -431,7 +426,7 @@ final class PermissionRegistry
     {
         return [
             self::CLIENT_VIEW, self::CLIENT_CREATE, self::CLIENT_UPDATE, self::CLIENT_ARCHIVER,
-            self::FOURNISSEUR_VIEW, self::FOURNISSEUR_CREATE, self::FOURNISSEUR_UPDATE, self::FOURNISSEUR_ARCHIVER,
+            self::FOURNISSEUR_VIEW, self::FOURNISSEUR_CREATE, self::FOURNISSEUR_UPDATE,
             self::PRODUIT_VIEW, self::PRODUIT_CREATE, self::PRODUIT_UPDATE, self::PRODUIT_ARCHIVER, self::PRODUIT_AJUSTER_STOCK, self::PRODUIT_VOIR_VALEUR_STOCK, self::PRIX_VENTE_REGLER,
             self::SERVICE_VIEW, self::SERVICE_CREATE, self::SERVICE_UPDATE,
             self::VENTE_REMISES_ET_PRIX,
@@ -466,7 +461,7 @@ final class PermissionRegistry
     public static function articles(): array
     {
         return [
-            self::FOURNISSEUR_VIEW, self::FOURNISSEUR_CREATE, self::FOURNISSEUR_UPDATE, self::FOURNISSEUR_ARCHIVER,
+            self::FOURNISSEUR_VIEW, self::FOURNISSEUR_CREATE, self::FOURNISSEUR_UPDATE,
             self::PRODUIT_VIEW, self::PRODUIT_CREATE, self::PRODUIT_UPDATE, self::PRODUIT_ARCHIVER, self::PRODUIT_AJUSTER_STOCK, self::PRODUIT_VOIR_VALEUR_STOCK,
             self::PRIX_VENTE_REGLER,
             self::STOCK_VENDRE_SANS_STOCK,
@@ -643,7 +638,6 @@ final class PermissionRegistry
         return array_values(array_intersect([
             self::FOURNISSEUR_CREATE,
             self::FOURNISSEUR_UPDATE,
-            self::FOURNISSEUR_ARCHIVER,
             self::FACTURE_ACHAT_CREER,
             self::FACTURE_ACHAT_VALIDER,
             self::AVOIR_FOURNISSEUR_CREER,
@@ -855,7 +849,6 @@ final class PermissionRegistry
             self::FOURNISSEUR_VIEW => 'Fournisseurs : voir',
             self::FOURNISSEUR_CREATE => 'Fournisseurs : créer',
             self::FOURNISSEUR_UPDATE => 'Fournisseurs : modifier',
-            self::FOURNISSEUR_ARCHIVER => 'Fournisseurs : archiver et restaurer',
             self::PRODUIT_VIEW => 'Produits : voir',
             self::PRODUIT_CREATE => 'Produits : créer',
             self::PRODUIT_UPDATE => 'Produits : modifier',

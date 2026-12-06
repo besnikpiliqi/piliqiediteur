@@ -285,7 +285,7 @@ class ProduitTest extends TestCase
     {
         $fournisseur = Fournisseur::factory()->create();
         Produit::factory()->create()->rattacherAuFournisseur($fournisseur->id);
-        $fournisseur->delete();
+        $this->archiverLeFournisseurDeLaSociete($fournisseur);
 
         $this->assertThrows($this->dansUnPointDeSauvegarde(fn () => $fournisseur->forceDelete()), QueryException::class);
 

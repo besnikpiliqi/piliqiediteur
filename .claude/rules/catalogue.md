@@ -32,6 +32,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Toute l'équipe qui en a le droit crée un client depuis la vente, dans une fenêtre, sans la quitter.
   - Fournisseurs : un fournisseur facture la société, qui fait livrer l'achat à l'un de ses magasins ; il appartient donc à la société (`BelongsToSociete`), jamais à un magasin, et se propose de lui-même dans chacun de ses magasins.
     - Toute personne autorisée à gérer les fournisseurs dans un magasin crée la fiche, y compris à la saisie d'un achat, et la modifie, pour toute la société ; elle ne l'archive ni ne la restaure jamais. Chaque création, modification, archivage et restauration s'inscrit au journal d'audit.
+    - Dans un magasin, modifier une fiche de fournisseur exige aussi « Fournisseurs : voir ».
     - La page « Fournisseurs » de l'espace de la société, pour le propriétaire et l'administrateur coché « Gérer les fournisseurs de la société », crée, modifie, archive et restaure les fiches ; elle montre les achats et avoirs de chaque magasin, ceux des seuls magasins de sa portée pour un administrateur. Seule elle archive et restaure.
     - Un fournisseur archivé n'est plus proposé dans aucun magasin ni montré dans leur panneau, et reste modifiable dans l'espace de la société ; un achat en brouillon chez lui ne se valide plus avant sa restauration, avec une alerte claire qui ne nomme personne.
     - Le SIRET d'un fournisseur est unique dans la société.

@@ -1,0 +1,1109 @@
+diff --git a/app/Domain/Authorization/PermissionRegistry.php b/app/Domain/Authorization/PermissionRegistry.php
+index 521f5f0d..b905cf4a 100644
+--- a/app/Domain/Authorization/PermissionRegistry.php
++++ b/app/Domain/Authorization/PermissionRegistry.php
+@@ -68,11 +68,6 @@ final class PermissionRegistry
+ 
+     public const FOURNISSEUR_UPDATE = 'fournisseur.update';
+ 
+-    /**
+-     * Archiver un fournisseur, et le restaurer (voir FournisseurPolicy).
+-     */
+-    public const FOURNISSEUR_ARCHIVER = 'fournisseur.archiver';
+-
+     // Produits, les articles achetés et suivis en stock (voir ProduitPolicy)
+     public const PRODUIT_VIEW = 'produit.view';
+ 
+@@ -323,7 +318,7 @@ public static function toutes(): array
+     {
+         return [
+             self::CLIENT_VIEW, self::CLIENT_CREATE, self::CLIENT_UPDATE, self::CLIENT_ARCHIVER,
+-            self::FOURNISSEUR_VIEW, self::FOURNISSEUR_CREATE, self::FOURNISSEUR_UPDATE, self::FOURNISSEUR_ARCHIVER,
++            self::FOURNISSEUR_VIEW, self::FOURNISSEUR_CREATE, self::FOURNISSEUR_UPDATE,
+             self::PRODUIT_VIEW, self::PRODUIT_CREATE, self::PRODUIT_UPDATE, self::PRODUIT_ARCHIVER, self::PRODUIT_AJUSTER_STOCK, self::PRODUIT_VOIR_VALEUR_STOCK, self::PRIX_VENTE_REGLER,
+             self::SERVICE_VIEW, self::SERVICE_CREATE, self::SERVICE_UPDATE,
+             self::STOCK_VENDRE_SANS_STOCK, self::VENTE_REMISES_ET_PRIX,
+@@ -431,7 +426,7 @@ public static function horsVente(): array
+     {
+         return [
+             self::CLIENT_VIEW, self::CLIENT_CREATE, self::CLIENT_UPDATE, self::CLIENT_ARCHIVER,
+-            self::FOURNISSEUR_VIEW, self::FOURNISSEUR_CREATE, self::FOURNISSEUR_UPDATE, self::FOURNISSEUR_ARCHIVER,
++            self::FOURNISSEUR_VIEW, self::FOURNISSEUR_CREATE, self::FOURNISSEUR_UPDATE,
+             self::PRODUIT_VIEW, self::PRODUIT_CREATE, self::PRODUIT_UPDATE, self::PRODUIT_ARCHIVER, self::PRODUIT_AJUSTER_STOCK, self::PRODUIT_VOIR_VALEUR_STOCK, self::PRIX_VENTE_REGLER,
+             self::SERVICE_VIEW, self::SERVICE_CREATE, self::SERVICE_UPDATE,
+             self::VENTE_REMISES_ET_PRIX,
+@@ -466,7 +461,7 @@ public static function horsVente(): array
+     public static function articles(): array
+     {
+         return [
+-            self::FOURNISSEUR_VIEW, self::FOURNISSEUR_CREATE, self::FOURNISSEUR_UPDATE, self::FOURNISSEUR_ARCHIVER,
++            self::FOURNISSEUR_VIEW, self::FOURNISSEUR_CREATE, self::FOURNISSEUR_UPDATE,
+             self::PRODUIT_VIEW, self::PRODUIT_CREATE, self::PRODUIT_UPDATE, self::PRODUIT_ARCHIVER, self::PRODUIT_AJUSTER_STOCK, self::PRODUIT_VOIR_VALEUR_STOCK,
+             self::PRIX_VENTE_REGLER,
+             self::STOCK_VENDRE_SANS_STOCK,
+@@ -643,7 +638,6 @@ public static function ajoutablesAuCabinet(TypeDActivite $typeDuClient): array
+         return array_values(array_intersect([
+             self::FOURNISSEUR_CREATE,
+             self::FOURNISSEUR_UPDATE,
+-            self::FOURNISSEUR_ARCHIVER,
+             self::FACTURE_ACHAT_CREER,
+             self::FACTURE_ACHAT_VALIDER,
+             self::AVOIR_FOURNISSEUR_CREER,
+@@ -855,7 +849,6 @@ public static function libelles(): array
+             self::FOURNISSEUR_VIEW => 'Fournisseurs : voir',
+             self::FOURNISSEUR_CREATE => 'Fournisseurs : créer',
+             self::FOURNISSEUR_UPDATE => 'Fournisseurs : modifier',
+-            self::FOURNISSEUR_ARCHIVER => 'Fournisseurs : archiver et restaurer',
+             self::PRODUIT_VIEW => 'Produits : voir',
+             self::PRODUIT_CREATE => 'Produits : créer',
+             self::PRODUIT_UPDATE => 'Produits : modifier',
+diff --git a/app/Domain/Cabinets/Support/GardesDesCabinets.php b/app/Domain/Cabinets/Support/GardesDesCabinets.php
+index c134e243..5d43955c 100644
+--- a/app/Domain/Cabinets/Support/GardesDesCabinets.php
++++ b/app/Domain/Cabinets/Support/GardesDesCabinets.php
+@@ -89,10 +89,21 @@
+  * - fournisseurs_ecrits_hors_d_un_magasin (fournisseurs) : une fiche de
+  *   fournisseur dont le magasin de création ou de dernière écriture est
+  *   nul (écrite dans l'espace de la société) hors du propriétaire de sa
+- *   société ou d'un administrateur de sa société coché « Gérer les
++ *   société ou d'un administrateur actif de sa société coché « Gérer les
+  *   fournisseurs de la société » : jamais un cabinet ni un
+  *   expert-comptable de la société, ni un collaborateur, ni un compte
+- *   d'une autre société, ni un membre.
++ *   d'une autre société, ni un membre, ni un compte suspendu ou retiré ;
++ * - fournisseurs_archives_par_la_societe (fournisseurs) : une fiche de
++ *   fournisseur archivée ou restaurée (deleted_at qui change) par une
++ *   écriture qui n'est pas faite dans l'espace de la société (magasin de
++ *   la dernière écriture non nul) ou dont le dernier auteur n'est pas le
++ *   propriétaire de sa société ni un administrateur actif de sa société
++ *   coché « Gérer les fournisseurs de la société » : un magasin crée et
++ *   modifie une fiche, il ne l'archive ni ne la restaure jamais.
++ *   L'archivage nomme son auteur et le magasin nul dans la même mise à
++ *   jour que sa date (voir GererLesFournisseursDeLaSocieteAction) ; une
++ *   mise à jour qui ne change que deleted_at se lit au nom du dernier
++ *   auteur de la fiche et du magasin de sa dernière écriture.
+  *
+  * Chacune se pose dans la migration de création de sa table, et se retire
+  * avant elle, fonction comprise, par retirer() ; celles de
+@@ -107,7 +118,12 @@
+  * expert-comptable de la société ouvert prend d'abord sa déclaration en
+  * partage (voir verrou()) : toute action qui rouvre un tel compte tient
+  * déjà sa déclaration, si bien qu'une écriture fautive attend, puis voit
+- * l'état d'après.
++ * l'état d'après. Celle de l'archivage d'un fournisseur prend de même le
++ * compte de son auteur en partage : une suspension, un retrait ou une
++ * case retirée en cours passe tout entier avant ou après l'archivage. Les
++ * déclencheurs d'une même table partent dans l'ordre de leur nom : celui
++ * de l'archivage d'un fournisseur, avant celui des fiches écrites hors
++ * d'un magasin, dit le premier pourquoi un archivage est refusé.
+  */
+ final class GardesDesCabinets
+ {
+@@ -135,6 +151,8 @@ final class GardesDesCabinets
+ 
+     public const FOURNISSEURS_HORS_D_UN_MAGASIN = 'fournisseurs_ecrits_hors_d_un_magasin';
+ 
++    public const FOURNISSEURS_ARCHIVES_PAR_LA_SOCIETE = 'fournisseurs_archives_par_la_societe';
++
+     /**
+      * Garde des magasins que le client ouvre à son expert-comptable (voir
+      * poserLaFonctionDesMagasinsOuverts() et poserLesMagasinsOuverts()).
+@@ -152,9 +170,10 @@ final class GardesDesCabinets
+      * la société, nomme qui l'a créée et qui l'a modifiée, archivée ou
+      * restaurée en dernier, et le magasin où chacun l'a fait, nul pour une
+      * écriture de l'espace de la société (voir MAGASIN_DE_L_AUTEUR,
+-     * FOURNISSEURS_HORS_D_UN_MAGASIN, CreerUneFicheAction,
+-     * ModifierUneFicheAction et les actions de la page « Fournisseurs »). Un produit ne naît que d'une facture
+-     * d'achat ou d'un inventaire d'ouverture, gardés ici, et un compte d'un
++     * FOURNISSEURS_HORS_D_UN_MAGASIN, FOURNISSEURS_ARCHIVES_PAR_LA_SOCIETE,
++     * CreerUneFicheAction, ModifierUneFicheAction et
++     * GererLesFournisseursDeLaSocieteAction). Un produit ne naît que d'une
++     * facture d'achat ou d'un inventaire d'ouverture, gardés ici, et un compte d'un
+      * cabinet ne le modifie jamais (voir PermissionRegistry::duCabinet()).
+      */
+     public const AUTEURS_DANS_UN_MAGASIN = [
+@@ -233,6 +252,7 @@ final class GardesDesCabinets
+         self::EXPERT_COMPTABLE_DE_SA_DECLARATION => ['users', 'role_societe, statut, email'],
+         self::DECLARATION_SANS_COMPTE_OUVERT => ['liens_cabinet', 'etat'],
+         self::FOURNISSEURS_HORS_D_UN_MAGASIN => ['fournisseurs', 'societe_id, cree_par, cree_dans_magasin_id, modifie_par, modifie_dans_magasin_id'],
++        self::FOURNISSEURS_ARCHIVES_PAR_LA_SOCIETE => ['fournisseurs', 'deleted_at'],
+     ];
+ 
+     /**
+@@ -517,15 +537,23 @@ private static function refus(string $garde): array
+                 ['(NEW.cree_par IS DISTINCT FROM OLD.cree_par OR NEW.cree_dans_magasin_id IS DISTINCT FROM OLD.cree_dans_magasin_id) AND NEW.cree_dans_magasin_id IS NULL AND NOT '.self::gereLesFournisseursDeLaSociete('cree_par'), 'une fiche de fournisseur ne naît hors d\'un magasin que par le propriétaire de sa société ou un administrateur autorisé à gérer les fournisseurs', self::MODIFICATION],
+                 ['(NEW.modifie_par IS DISTINCT FROM OLD.modifie_par OR NEW.modifie_dans_magasin_id IS DISTINCT FROM OLD.modifie_dans_magasin_id) AND NEW.modifie_dans_magasin_id IS NULL AND NOT '.self::gereLesFournisseursDeLaSociete('modifie_par'), 'une fiche de fournisseur ne s\'écrit hors d\'un magasin que par le propriétaire de sa société ou un administrateur autorisé à gérer les fournisseurs', self::MODIFICATION],
+             ],
++            self::FOURNISSEURS_ARCHIVES_PAR_LA_SOCIETE => [
++                ['NEW.deleted_at IS DISTINCT FROM OLD.deleted_at AND (NEW.modifie_dans_magasin_id IS NOT NULL OR NOT '.self::gereLesFournisseursDeLaSociete('modifie_par').')', 'une fiche de fournisseur ne s\'archive et ne se restaure que dans l\'espace de la société, au nom de son propriétaire ou d\'un administrateur autorisé à gérer les fournisseurs', self::MODIFICATION],
++            ],
+         };
+     }
+ 
+     /**
+      * Ce que la fonction d'une garde verrouille avant de lire : pour un
+      * expert-comptable de la société ouvert, sa déclaration, en partage
+-     * (voir le docblock de la classe) ; rien pour les autres gardes, qui
+-     * lisent des lignes que l'action qui les écrit tient déjà, ou des
+-     * valeurs qui ne changent jamais.
++     * (voir le docblock de la classe) ; pour l'archivage ou la restauration
++     * d'un fournisseur, le compte de son auteur, en partage, que toute
++     * suspension, tout retrait et tout changement de ses autorisations de
++     * société tiennent sous un verrou exclusif (voir JournalDesDroits) :
++     * une écriture qui archive en son nom attend, puis voit son statut et
++     * ses cases d'après ; rien pour les autres gardes, qui lisent des
++     * lignes que l'action qui les écrit tient déjà, ou des valeurs qui ne
++     * changent jamais.
+      *
+      * @param  key-of<self::TABLES>  $garde
+      * @return literal-string
+@@ -534,6 +562,7 @@ private static function verrou(string $garde): string
+     {
+         return match ($garde) {
+             self::EXPERT_COMPTABLE_DE_SA_DECLARATION => "IF NEW.role_societe = '".RoleSociete::ExpertComptable->value."' AND NEW.statut <> '".StatutCompte::Retire->value."' THEN PERFORM 1 FROM liens_cabinet WHERE id = (SELECT lien_id FROM comptes_expert_comptable WHERE user_id = NEW.id) FOR SHARE; END IF;",
++            self::FOURNISSEURS_ARCHIVES_PAR_LA_SOCIETE => "IF TG_OP = 'UPDATE' THEN IF NEW.deleted_at IS DISTINCT FROM OLD.deleted_at THEN PERFORM 1 FROM users WHERE id = NEW.modifie_par FOR SHARE; END IF; END IF;",
+             default => '',
+         };
+     }
+@@ -556,24 +585,26 @@ private static function cabinetVerifie(): string
+     }
+ 
+     /**
+-     * Le compte que nomme cette colonne de la ligne écrite gère-t-il les
+-     * fournisseurs de la société de la ligne depuis son espace : le
+-     * propriétaire de cette société, ou un administrateur de cette société
+-     * coché « Gérer les fournisseurs de la société », jamais dans un
+-     * cabinet d'expertise comptable, qui n'a aucune fiche de fournisseur ?
+-     * Faux sans compte.
++     * Le compte que nomme cette colonne de la ligne écrite gère-t-il, au
++     * moment de l'écriture, les fournisseurs de la société de la ligne
++     * depuis son espace : actif (ni suspendu ni retiré, comme le dit
++     * User::peutAgir()), le propriétaire de cette société, ou un
++     * administrateur de cette société coché « Gérer les fournisseurs de la
++     * société », jamais dans un cabinet d'expertise comptable, qui n'a
++     * aucune fiche de fournisseur ? Faux sans compte.
+      *
+      * @param  literal-string  $colonne
+      * @return literal-string
+      */
+     private static function gereLesFournisseursDeLaSociete(string $colonne): string
+     {
++        $actif = "'".StatutCompte::Actif->value."'";
+         $proprietaire = "'".RoleSociete::Proprietaire->value."'";
+         $administrateur = "'".RoleSociete::Administrateur->value."'";
+         $cabinet = "'".TypeDActivite::Cabinet->value."'";
+         $autorisation = "'".AutorisationsSociete::FOURNISSEURS_GERER."'";
+ 
+-        return "EXISTS (SELECT 1 FROM users u INNER JOIN societes s ON s.id = u.societe_id WHERE u.id = NEW.{$colonne} AND u.societe_id = NEW.societe_id AND s.type_activite <> {$cabinet} AND (u.role_societe = {$proprietaire} OR (u.role_societe = {$administrateur} AND EXISTS (SELECT 1 FROM autorisations_societe a WHERE a.user_id = u.id AND a.autorisation = {$autorisation}))))";
++        return "EXISTS (SELECT 1 FROM users u INNER JOIN societes s ON s.id = u.societe_id WHERE u.id = NEW.{$colonne} AND u.societe_id = NEW.societe_id AND u.statut = {$actif} AND s.type_activite <> {$cabinet} AND (u.role_societe = {$proprietaire} OR (u.role_societe = {$administrateur} AND EXISTS (SELECT 1 FROM autorisations_societe a WHERE a.user_id = u.id AND a.autorisation = {$autorisation}))))";
+     }
+ 
+     /**
+diff --git a/app/Domain/Contacts/Actions/GererLesFournisseursDeLaSocieteAction.php b/app/Domain/Contacts/Actions/GererLesFournisseursDeLaSocieteAction.php
+index ba8ca041..1551a010 100644
+--- a/app/Domain/Contacts/Actions/GererLesFournisseursDeLaSocieteAction.php
++++ b/app/Domain/Contacts/Actions/GererLesFournisseursDeLaSocieteAction.php
+@@ -43,8 +43,14 @@
+  * d'une autre société est introuvable, sans rien dire d'elle. Le geste se
+  * fait au nom de l'auteur relu (voir OperateurCourant) et, sans magasin
+  * actif, la fiche retient un magasin d'écriture nul, « l'espace de la
+- * société » (voir Fournisseur::booted()). Chaque geste s'inscrit au
+- * journal d'audit de la société, dans sa chaîne propre (hors magasin).
++ * société » (voir Fournisseur::booted()). L'archivage et la restauration
++ * écrivent leur date, leur auteur et ce magasin nul dans une seule mise à
++ * jour : la base refuse tout changement de cette date qui ne vient pas
++ * d'une écriture hors d'un magasin au nom du propriétaire ou d'un
++ * administrateur actif coché (voir
++ * GardesDesCabinets::FOURNISSEURS_ARCHIVES_PAR_LA_SOCIETE). Chaque geste
++ * s'inscrit au journal d'audit de la société, dans sa chaîne propre (hors
++ * magasin).
+  *
+  * Une société sans magasin n'achète rien : elle n'a aucune fiche, et la
+  * création lui est refusée (REFUS_SANS_MAGASIN).
+@@ -146,6 +152,13 @@ public function restaurer(User $auteur, Societe $societe, Fournisseur $fiche): v
+     }
+ 
+     /**
++     * Archive (date d'archivage posée) ou restaure (date effacée) la fiche
++     * relue, par un seul save() qui écrit aussi son auteur, son nom figé et
++     * le magasin nul de l'espace de la société (voir Fournisseur::booted()),
++     * jamais par delete(), dont la mise à jour n'écrit que ses dates : la
++     * garde de la base lit ainsi l'auteur de ce geste, pas celui d'une
++     * écriture précédente.
++     *
+      * @param  'delete'|'restore'  $question
+      *
+      * @throws AuthorizationException
+@@ -166,15 +179,8 @@ private function changerLArchivage(User $auteur, Societe $societe, Fournisseur $
+ 
+             $this->lecteur->exigerDansLaSociete($compte, $question, $societe, $relue);
+ 
+-            $this->operateur->pendant($compte, function () use ($compte, $relue, $question): void {
+-                $relue->noterSonAuteur($compte)->save();
+-
+-                if ($question === 'delete') {
+-                    $relue->delete();
+-                } else {
+-                    $relue->restore();
+-                }
+-            });
++            $archivee = $question === 'delete' ? $relue->freshTimestamp() : null;
++            $this->operateur->pendant($compte, fn (): bool => $relue->noterSonAuteur($compte)->forceFill([$relue->getDeletedAtColumn() => $archivee])->save());
+             $this->journalAudit->inscrire($action, $compte, null, null, $relue->only(['nom', 'siret']), $relue);
+ 
+             return null;
+diff --git a/app/Domain/Contacts/Models/Fournisseur.php b/app/Domain/Contacts/Models/Fournisseur.php
+index 1eadf792..154d40c3 100644
+--- a/app/Domain/Contacts/Models/Fournisseur.php
++++ b/app/Domain/Contacts/Models/Fournisseur.php
+@@ -30,10 +30,11 @@
+  * en dernier (cree_par, modifie_par, avec leur nom figé), et le magasin où
+  * chacun l'a fait (cree_dans_magasin_id, modifie_dans_magasin_id), posés
+  * par les actions des fiches (voir CreerUneFicheAction,
+- * ModifierUneFicheAction et ArchiverUneFicheAction) et par booted() depuis
+- * le magasin actif : la base refuse ces écritures à un compte d'un cabinet
+- * lié ou à un expert-comptable de la société dans un magasin que le client
+- * ne lui ouvre pas (voir GardesDesCabinets::AUTEURS_DANS_UN_MAGASIN et
++ * ModifierUneFicheAction et GererLesFournisseursDeLaSocieteAction) et par
++ * booted() depuis le magasin actif : la base refuse ces écritures à un
++ * compte d'un cabinet lié ou à un expert-comptable de la société dans un
++ * magasin que le client ne lui ouvre pas (voir
++ * GardesDesCabinets::AUTEURS_DANS_UN_MAGASIN et
+  * MAGASIN_DE_L_AUTEUR), et toute écriture de la fiche qui garde un tel
+  * compte pour dernier auteur, même sans changer modifie_par (voir
+  * GardesDesCabinets::AUTEUR_DE_CHAQUE_ECRITURE) : chaque écriture nomme
+@@ -41,9 +42,15 @@
+  *
+  * Une fiche s'écrit dans un magasin de la société ou dans l'espace de la
+  * société, où son magasin d'écriture est nul : la base n'accepte alors que
+- * le propriétaire et l'administrateur coché « Gérer les fournisseurs de la
+- * société » (voir GardesDesCabinets::FOURNISSEURS_HORS_D_UN_MAGASIN). Sans
+- * société active, elle ne s'écrit pas (refus REFUS_SANS_SOCIETE). Une
++ * le propriétaire et l'administrateur actif coché « Gérer les fournisseurs
++ * de la société » (voir GardesDesCabinets::FOURNISSEURS_HORS_D_UN_MAGASIN).
++ * Elle ne s'archive et ne se restaure que là, au nom de l'un d'eux nommé
++ * dans la même mise à jour que la date d'archivage : la base refuse tout
++ * autre changement de cette date, et un magasin ne l'archive ni ne la
++ * restaure jamais (voir
++ * GardesDesCabinets::FOURNISSEURS_ARCHIVES_PAR_LA_SOCIETE et
++ * GererLesFournisseursDeLaSocieteAction). Sans société active, elle ne
++ * s'écrit pas (refus REFUS_SANS_SOCIETE). Une
+  * société sans magasin n'a aucun fournisseur, ses fiches naissant avec les
+  * achats de son premier magasin. Le magasin de la création et celui de la
+  * dernière écriture ne se montrent jamais dans un magasin, seulement dans
+@@ -96,8 +103,9 @@ class Fournisseur extends Model
+     ];
+ 
+     /**
+-     * Chaque écriture de la fiche (création, modification, archivage par
+-     * noterSonAuteur() puis save(), restauration) retient le magasin où
++     * Chaque écriture de la fiche (création, modification, archivage et
++     * restauration par noterSonAuteur() et un seul save(), voir
++     * GererLesFournisseursDeLaSocieteAction) retient le magasin où
+      * elle se fait : celui de sa création, une fois, et celui de sa
+      * dernière écriture, nul quand elle se fait dans l'espace de la
+      * société. La garde des magasins ouverts contrôle son auteur dans ce
+diff --git a/app/Domain/Tenancy/Isolation/ReglesDIsolation.php b/app/Domain/Tenancy/Isolation/ReglesDIsolation.php
+index b2e5f642..656733fc 100644
+--- a/app/Domain/Tenancy/Isolation/ReglesDIsolation.php
++++ b/app/Domain/Tenancy/Isolation/ReglesDIsolation.php
+@@ -267,7 +267,7 @@ final class ReglesDIsolation
+         'enregistrements_fiscaux' => ['enregistrements_fiscaux_ajout_seul_delete', 'enregistrements_fiscaux_ajout_seul_truncate', 'enregistrements_fiscaux_ajout_seul_update', 'garde_regime_tva_enregistrements_fiscaux', 'garde_vente_enregistrements_fiscaux'],
+         'factures' => ['factures_cloture_caisse_id_figee', 'garde_documents_emis_factures', 'garde_vente_factures'],
+         'factures_achat' => ['factures_achat_repere_grand_livre_figee', 'factures_achat_seulement_avec_des_articles', 'magasins_ouverts_a_l_expert_comptable'],
+-        'fournisseurs' => ['fournisseurs_ecrits_hors_d_un_magasin', 'magasins_ouverts_a_l_expert_comptable'],
++        'fournisseurs' => ['fournisseurs_archives_par_la_societe', 'fournisseurs_ecrits_hors_d_un_magasin', 'magasins_ouverts_a_l_expert_comptable'],
+         'identifiants' => ['garde_identifiants', 'garde_identifiants_vidage'],
+         'inventaires_ouverture' => ['inventaires_ouverture_seulement_avec_des_articles', 'magasins_ouverts_a_l_expert_comptable'],
+         'invitations_cabinet' => ['invitations_d_un_cabinet'],
+diff --git a/database/migrations/2026_10_02_200002_create_fournisseurs_table.php b/database/migrations/2026_10_02_200002_create_fournisseurs_table.php
+index 5452fa0b..3b8e55cc 100644
+--- a/database/migrations/2026_10_02_200002_create_fournisseurs_table.php
++++ b/database/migrations/2026_10_02_200002_create_fournisseurs_table.php
+@@ -51,9 +51,14 @@ public function up(): void
+             $table->string('modifie_par_nom')->nullable();
+             $table->unsignedBigInteger('modifie_dans_magasin_id')->nullable();
+             $table->timestamps();
+-            // Un fournisseur ne se supprime pas : il s'archive (voir
+-            // FournisseurResource), ses factures et ses produits le gardent,
+-            // et il se restaure.
++            // Un fournisseur ne se supprime pas : il s'archive, ses factures
++            // et ses produits le gardent, et il se restaure, seulement dans
++            // l'espace de la société, jamais dans un magasin : la base
++            // refuse tout changement de cette date qui ne s'écrit pas hors
++            // d'un magasin au nom du propriétaire ou d'un administrateur
++            // actif coché « Gérer les fournisseurs de la société » (voir
++            // GardesDesCabinets::FOURNISSEURS_ARCHIVES_PAR_LA_SOCIETE et
++            // GererLesFournisseursDeLaSocieteAction).
+             $table->softDeletes();
+ 
+             $table->unique(['societe_id', 'siret']);
+@@ -70,10 +75,12 @@ public function up(): void
+ 
+         GardesDesCabinets::poserLesMagasinsOuverts('fournisseurs');
+         GardesDesCabinets::poser(GardesDesCabinets::FOURNISSEURS_HORS_D_UN_MAGASIN);
++        GardesDesCabinets::poser(GardesDesCabinets::FOURNISSEURS_ARCHIVES_PAR_LA_SOCIETE);
+     }
+ 
+     public function down(): void
+     {
++        GardesDesCabinets::retirer(GardesDesCabinets::FOURNISSEURS_ARCHIVES_PAR_LA_SOCIETE);
+         GardesDesCabinets::retirer(GardesDesCabinets::FOURNISSEURS_HORS_D_UN_MAGASIN);
+         GardesDesCabinets::retirerLesMagasinsOuverts('fournisseurs');
+         Schema::dropIfExists('fournisseurs');
+diff --git a/tests/Feature/Achats/FactureAchatActionsTest.php b/tests/Feature/Achats/FactureAchatActionsTest.php
+index 0290c5a8..7179e7f2 100644
+--- a/tests/Feature/Achats/FactureAchatActionsTest.php
++++ b/tests/Feature/Achats/FactureAchatActionsTest.php
+@@ -1627,7 +1627,7 @@ public function test_valider_une_facture_dachat_dont_le_fournisseur_est_archive_
+         $factureAchat = app(CreerFactureAchatAction::class)->handle(self::auteur(), $fournisseur, [
+             ['produit_id' => $produit->id, 'quantite' => 5, 'prix_unitaire_ht' => 2],
+         ], ['date_facture' => '2026-01-15']);
+-        $fournisseur->delete();
++        $this->archiverLeFournisseurDeLaSociete($fournisseur);
+ 
+         $this->assertThrows(
+             fn () => app(ValiderFactureAchatAction::class)->handle(self::auteur(), $factureAchat),
+@@ -1638,7 +1638,7 @@ public function test_valider_une_facture_dachat_dont_le_fournisseur_est_archive_
+         $this->assertSame([StatutFactureAchat::Brouillon, null], [$factureAchat->fresh()->statut, $factureAchat->fresh()->numero]);
+         $this->assertSame(0, $produit->fresh()->stock_quantite);
+ 
+-        $fournisseur->restore();
++        $this->restaurerLeFournisseurDeLaSociete($fournisseur);
+         $validee = app(ValiderFactureAchatAction::class)->handle(self::auteur(), $factureAchat);
+ 
+         $this->assertSame('FA-'.app(TenantContext::class)->magasin()->code.'-2026-000001', $validee->numero);
+@@ -1660,7 +1660,7 @@ public function test_un_fournisseur_archive_ne_recoit_pas_de_nouveau_produit_ava
+         $brouillon = app(CreerFactureAchatAction::class)->handle(self::auteur(), $fournisseur, [
+             ['produit_id' => $produit->id, 'quantite' => 5, 'prix_unitaire_ht' => 2],
+         ], ['date_facture' => '2026-01-15']);
+-        $fournisseur->delete();
++        $this->archiverLeFournisseurDeLaSociete($fournisseur);
+ 
+         app(ModifierFactureAchatAction::class)->handle(self::auteur(), $brouillon, $fournisseur, [
+             ['produit_id' => $produit->id, 'quantite' => 5, 'prix_unitaire_ht' => 2],
+@@ -1675,7 +1675,7 @@ public function test_un_fournisseur_archive_ne_recoit_pas_de_nouveau_produit_ava
+         );
+         $this->assertSame(0, Produit::withTrashed()->where('reference', 'CAB-1')->count());
+ 
+-        $fournisseur->restore();
++        $this->restaurerLeFournisseurDeLaSociete($fournisseur);
+         app(ValiderFactureAchatAction::class)->handle(self::auteur(), $brouillon);
+ 
+         $this->assertSame([$fournisseur->id, 3], [Produit::query()->where('reference', 'CAB-1')->sole()->fournisseur_id, Produit::query()->where('reference', 'CAB-1')->sole()->stock_quantite]);
+@@ -1693,7 +1693,7 @@ public function test_corriger_une_facture_dachat_validee_dont_le_fournisseur_est
+         $produitA = Produit::factory()->create(['taux_tva' => 20, 'suivi_stock' => true]);
+         $produitB = Produit::factory()->create(['taux_tva' => 20, 'suivi_stock' => true]);
+         $factureAchat = $this->recevoir($fournisseur, [['produit_id' => $produitA->id, 'quantite' => 5, 'prix_unitaire_ht' => 2]]);
+-        $fournisseur->delete();
++        $this->archiverLeFournisseurDeLaSociete($fournisseur);
+ 
+         $this->assertThrows(
+             fn () => app(ModifierFactureAchatAction::class)->handle(self::auteur(), $factureAchat, $fournisseur, [
+@@ -1722,7 +1722,7 @@ public function test_corriger_une_facture_dachat_validee_vers_un_fournisseur_arc
+         $produit = Produit::factory()->create(['taux_tva' => 20, 'suivi_stock' => true]);
+         $factureAchat = $this->recevoir($ancien, [['produit_id' => $produit->id, 'quantite' => 5, 'prix_unitaire_ht' => 2]]);
+         $nouveauLu = Fournisseur::factory()->create(['nom' => 'Nouveau grossiste']);
+-        Fournisseur::query()->findOrFail($nouveauLu->id)->delete();
++        $this->archiverLeFournisseurDeLaSociete($nouveauLu);
+ 
+         $this->assertThrows(
+             fn () => app(ModifierFactureAchatAction::class)->handle(self::auteur(), $factureAchat, $nouveauLu, [
+diff --git a/tests/Feature/Authorization/AutorisationsSelonLeTypeTest.php b/tests/Feature/Authorization/AutorisationsSelonLeTypeTest.php
+index 10688516..2fa85451 100644
+--- a/tests/Feature/Authorization/AutorisationsSelonLeTypeTest.php
++++ b/tests/Feature/Authorization/AutorisationsSelonLeTypeTest.php
+@@ -45,10 +45,10 @@ class AutorisationsSelonLeTypeTest extends TestCase
+     use RefreshDatabase;
+ 
+     /**
+-     * La famille des articles, en toutes lettres : 18 autorisations.
++     * La famille des articles, en toutes lettres : 17 autorisations.
+      */
+     private const ARTICLES = [
+-        'fournisseur.view', 'fournisseur.create', 'fournisseur.update', 'fournisseur.archiver',
++        'fournisseur.view', 'fournisseur.create', 'fournisseur.update',
+         'produit.view', 'produit.create', 'produit.update', 'produit.archiver', 'produit.ajuster_stock', 'produit.voir_valeur_stock',
+         'prix_vente.regler', 'stock.vendre_sans_stock',
+         'facture_achat.view', 'facture_achat.creer', 'facture_achat.valider',
+@@ -61,7 +61,7 @@ public function test_chaque_autorisation_est_dans_une_seule_famille_et_le_refere
+         $communes = array_values(array_diff(PermissionRegistry::toutes(), PermissionRegistry::articles()));
+ 
+         $this->assertEqualsCanonicalizing(self::ARTICLES, PermissionRegistry::articles());
+-        $this->assertSame([51, 18, 33], [count(PermissionRegistry::toutes()), count(PermissionRegistry::articles()), count($communes)]);
++        $this->assertSame([50, 17, 33], [count(PermissionRegistry::toutes()), count(PermissionRegistry::articles()), count($communes)]);
+         $this->assertContains(PermissionRegistry::DOCUMENTS_TELECHARGER, $communes);
+         $this->assertContains(PermissionRegistry::GRAPHIQUES_VOIR, $communes);
+         $this->assertContains(PermissionRegistry::CHARGES_AJOUTER, $communes);
+diff --git a/tests/Feature/Authorization/ControleDesDroitsTest.php b/tests/Feature/Authorization/ControleDesDroitsTest.php
+index 1ed12710..22c0be92 100644
+--- a/tests/Feature/Authorization/ControleDesDroitsTest.php
++++ b/tests/Feature/Authorization/ControleDesDroitsTest.php
+@@ -90,7 +90,6 @@ public static function autorisationsEnLectureSeule(): array
+             PermissionRegistry::CLIENT_ARCHIVER,
+             PermissionRegistry::FOURNISSEUR_CREATE,
+             PermissionRegistry::FOURNISSEUR_UPDATE,
+-            PermissionRegistry::FOURNISSEUR_ARCHIVER,
+             PermissionRegistry::PRODUIT_CREATE,
+             PermissionRegistry::PRODUIT_UPDATE,
+             PermissionRegistry::PRODUIT_ARCHIVER,
+diff --git a/tests/Feature/Authorization/FournisseurPolicyTest.php b/tests/Feature/Authorization/FournisseurPolicyTest.php
+index 7a7d6a82..c892bb25 100644
+--- a/tests/Feature/Authorization/FournisseurPolicyTest.php
++++ b/tests/Feature/Authorization/FournisseurPolicyTest.php
+@@ -4,18 +4,23 @@
+ 
+ use App\Domain\Authorization\PermissionRegistry;
+ use App\Domain\Contacts\Models\Fournisseur;
++use App\Domain\Tenancy\Actions\ModifierMembreAction;
+ use App\Domain\Tenancy\Enums\RoleMagasin;
+ use App\Domain\Tenancy\Enums\TypeDActivite;
++use App\Domain\Tenancy\Models\Affectation;
+ use App\Models\User;
++use Illuminate\Database\QueryException;
+ use Illuminate\Foundation\Testing\RefreshDatabase;
++use Illuminate\Support\Facades\DB;
++use InvalidArgumentException;
+ use PHPUnit\Framework\Attributes\DataProvider;
+ use Tests\TestCase;
+ 
+ /**
+  * Un magasin n'archive ni ne restaure jamais un fournisseur, un par un ou
+- * en masse, quelle que soit la personne, même cochée « Fournisseurs :
+- * archiver et restaurer » : seule la société le fait, depuis son espace
+- * (voir FournisseursDeLEspaceDeLaSocieteTest).
++ * en masse, quelle que soit la personne et quelles que soient ses cases :
++ * aucune autorisation de magasin ne le permet, seule la société le fait,
++ * depuis son espace (voir FournisseursDeLEspaceDeLaSocieteTest).
+  */
+ class FournisseurPolicyTest extends TestCase
+ {
+@@ -92,4 +97,41 @@ public function test_un_fournisseur_archive_ne_se_modifie_pas_avant_sa_restaurat
+         $this->assertFalse($proprietaire->can('update', $archive));
+         $this->assertFalse($proprietaire->can('forceDelete', $archive));
+     }
++
++    /**
++     * L'ancienne case de magasin « Fournisseurs : archiver et restaurer »
++     * n'existe plus : ni au registre (ni libellé, ni modèle de rôle, ni
++     * autorisation qu'un client ajoute à son cabinet), ni au référentiel en
++     * base. L'action des membres la refuse comme une autorisation inconnue,
++     * la clé étrangère du référentiel la refuse à une écriture directe, et
++     * les cases du vendeur restent les mêmes.
++     */
++    public function test_l_ancienne_case_d_archivage_des_fournisseurs_n_existe_plus(): void
++    {
++        $magasin = $this->ouvrirUneSociete(['nom' => 'Ma Boutique']);
++        $vendeur = $this->membre($magasin, RoleMagasin::Vendeur, [PermissionRegistry::FOURNISSEUR_VIEW]);
++        $affectation = Affectation::query()->where('user_id', $vendeur->id)->sole();
++        $ancienne = 'fournisseur.archiver';
++
++        $this->assertNotContains($ancienne, PermissionRegistry::toutes());
++        $this->assertArrayNotHasKey($ancienne, PermissionRegistry::libelles());
++        $this->assertNotContains($ancienne, PermissionRegistry::modeleDeLAdministrateur(TypeDActivite::Commerce));
++        $this->assertNotContains($ancienne, PermissionRegistry::duCabinet(TypeDActivite::Commerce));
++        foreach (RoleMagasin::cases() as $role) {
++            $this->assertNotContains($ancienne, $role->permissionsParDefaut(TypeDActivite::Commerce), $role->value);
++        }
++        $this->assertFalse(DB::table('referentiel_autorisations_magasin')->where('cle', $ancienne)->exists());
++
++        $this->assertThrows(
++            fn () => app(ModifierMembreAction::class)->handle($this->proprietaireDe($magasin), $vendeur, RoleMagasin::Vendeur, [PermissionRegistry::FOURNISSEUR_VIEW, $ancienne]),
++            InvalidArgumentException::class,
++            'Autorisation inconnue : '.$ancienne,
++        );
++        $this->assertThrows(
++            $this->dansUnPointDeSauvegarde(fn (): bool => DB::table('autorisations_affectations')->insert(['affectation_id' => $affectation->id, 'autorisation' => $ancienne])),
++            QueryException::class,
++            'autorisations_affectations_autorisation_foreign',
++        );
++        $this->assertSame([PermissionRegistry::FOURNISSEUR_VIEW], $affectation->autorisations());
++    }
+ }
+diff --git a/tests/Feature/Cabinets/MagasinsOuvertsAuCabinetTest.php b/tests/Feature/Cabinets/MagasinsOuvertsAuCabinetTest.php
+index 0e928319..bdb60d71 100644
+--- a/tests/Feature/Cabinets/MagasinsOuvertsAuCabinetTest.php
++++ b/tests/Feature/Cabinets/MagasinsOuvertsAuCabinetTest.php
+@@ -307,7 +307,7 @@ public function test_la_base_refuse_une_fiche_de_fournisseur_ecrite_dans_un_maga
+     {
+         $lyon1 = $this->ouvrirUneSociete(['nom' => 'Lyon 1']);
+         $lyon2 = $this->ouvrirUnAutreMagasin($lyon1, ['nom' => 'Lyon 2']);
+-        $marc = $this->expertComptable($lyon1, autorisations: [...PermissionRegistry::casesDuCabinet(PermissionRegistry::parDefautDuCabinet(TypeDActivite::Commerce)), PermissionRegistry::FOURNISSEUR_CREATE, PermissionRegistry::FOURNISSEUR_UPDATE, PermissionRegistry::FOURNISSEUR_ARCHIVER])->fresh();
++        $marc = $this->expertComptable($lyon1, autorisations: [...PermissionRegistry::casesDuCabinet(PermissionRegistry::parDefautDuCabinet(TypeDActivite::Commerce)), PermissionRegistry::FOURNISSEUR_CREATE, PermissionRegistry::FOURNISSEUR_UPDATE])->fresh();
+         $this->regler(LienCabinet::query()->withoutGlobalScopes()->where('societe_id', $lyon1->societe_id)->sole(), [$lyon1->id]);
+         $proprietaire = $this->proprietaireDe($lyon1);
+         $refus = GardesDesCabinets::MAGASINS_OUVERTS.' : un compte d\'un cabinet d\'expertise comptable ou un expert-comptable de la société n\'agit que dans un magasin que le client lui ouvre';
+@@ -339,16 +339,20 @@ public function test_la_base_refuse_une_fiche_de_fournisseur_ecrite_dans_un_maga
+      * « Lyon 1 ». La base refuse alors toute écriture qui le garde pour
+      * auteur, même quand le code oublie de le vérifier et que la colonne
+      * ne change pas : la modifier en son nom, la modifier sans nommer
+-     * d'auteur, l'archiver ; rien ne s'écrit, et le propriétaire, nommé
+-     * auteur, la modifie et l'archive.
++     * d'auteur ; l'archiver depuis ce magasin est refusé d'abord par la
++     * garde de l'archivage, un magasin n'archivant jamais un fournisseur
++     * (voir GardesDesCabinets::FOURNISSEURS_ARCHIVES_PAR_LA_SOCIETE) ; rien
++     * ne s'écrit, et le propriétaire, nommé auteur, la modifie, puis
++     * l'archive depuis l'espace de la société.
+      */
+     public function test_la_base_refuse_d_ecrire_une_fiche_de_fournisseur_au_nom_d_un_auteur_qui_n_ouvre_plus_le_magasin(): void
+     {
+         $lyon1 = $this->ouvrirUneSociete(['nom' => 'Lyon 1']);
+         $lyon2 = $this->ouvrirUnAutreMagasin($lyon1, ['nom' => 'Lyon 2']);
+-        $marc = $this->expertComptable($lyon1, autorisations: [...PermissionRegistry::casesDuCabinet(PermissionRegistry::parDefautDuCabinet(TypeDActivite::Commerce)), PermissionRegistry::FOURNISSEUR_CREATE, PermissionRegistry::FOURNISSEUR_UPDATE, PermissionRegistry::FOURNISSEUR_ARCHIVER])->fresh();
++        $marc = $this->expertComptable($lyon1, autorisations: [...PermissionRegistry::casesDuCabinet(PermissionRegistry::parDefautDuCabinet(TypeDActivite::Commerce)), PermissionRegistry::FOURNISSEUR_CREATE, PermissionRegistry::FOURNISSEUR_UPDATE])->fresh();
+         $proprietaire = $this->proprietaireDe($lyon1);
+         $refus = GardesDesCabinets::MAGASINS_OUVERTS.' : un compte d\'un cabinet d\'expertise comptable ou un expert-comptable de la société n\'agit que dans un magasin que le client lui ouvre';
++        $refusDeLArchivage = GardesDesCabinets::FOURNISSEURS_ARCHIVES_PAR_LA_SOCIETE.' : une fiche de fournisseur ne s\'archive et ne se restaure que dans l\'espace de la société';
+         app(TenantContext::class)->set($lyon2);
+         $fiche = app(CreerUneFicheAction::class)->handle($marc, Fournisseur::class, ['nom' => 'Grossiste de Villeurbanne', 'pays' => 'FR']);
+         $this->assertSame([$marc->id, $marc->id], [$fiche->cree_par, $fiche->modifie_par]);
+@@ -358,7 +362,7 @@ public function test_la_base_refuse_d_ecrire_une_fiche_de_fournisseur_au_nom_d_u
+         $this->assertFalse($marc->fresh()->peutOuvrir($lyon2));
+         $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): bool => $fiche->fresh()->noterSonAuteur($marc)->fill(['telephone' => '0400000000'])->save()), QueryException::class, $refus);
+         $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): bool => $fiche->fresh()->fill(['telephone' => '0400000000'])->save()), QueryException::class, $refus);
+-        $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): ?bool => app(OperateurCourant::class)->pendant($marc, fn (): ?bool => tap($fiche->fresh(), fn (Fournisseur $relue): bool => $relue->noterSonAuteur($marc)->save())->delete())), QueryException::class, $refus);
++        $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): ?bool => app(OperateurCourant::class)->pendant($marc, fn (): ?bool => tap($fiche->fresh(), fn (Fournisseur $relue): bool => $relue->noterSonAuteur($marc)->save())->delete())), QueryException::class, $refusDeLArchivage);
+         $this->assertSame([null, null, $marc->id], [$fiche->fresh()->telephone, Fournisseur::withTrashed()->whereKey($fiche->id)->value('deleted_at'), $fiche->fresh()->modifie_par]);
+ 
+         $this->assertTrue($fiche->fresh()->noterSonAuteur($proprietaire)->fill(['telephone' => '0400000000'])->save());
+@@ -379,7 +383,7 @@ public function test_un_expert_comptable_modifie_dans_un_magasin_ouvert_une_fich
+     {
+         $lyon1 = $this->ouvrirUneSociete(['nom' => 'Lyon 1']);
+         $lyon2 = $this->ouvrirUnAutreMagasin($lyon1, ['nom' => 'Lyon 2']);
+-        $marc = $this->expertComptable($lyon1, autorisations: [...PermissionRegistry::casesDuCabinet(PermissionRegistry::parDefautDuCabinet(TypeDActivite::Commerce)), PermissionRegistry::FOURNISSEUR_CREATE, PermissionRegistry::FOURNISSEUR_UPDATE, PermissionRegistry::FOURNISSEUR_ARCHIVER])->fresh();
++        $marc = $this->expertComptable($lyon1, autorisations: [...PermissionRegistry::casesDuCabinet(PermissionRegistry::parDefautDuCabinet(TypeDActivite::Commerce)), PermissionRegistry::FOURNISSEUR_CREATE, PermissionRegistry::FOURNISSEUR_UPDATE])->fresh();
+         $this->regler(LienCabinet::query()->withoutGlobalScopes()->where('societe_id', $lyon1->societe_id)->sole(), [$lyon1->id]);
+         $proprietaire = $this->proprietaireDe($lyon1);
+         app(TenantContext::class)->set($lyon2);
+@@ -411,7 +415,7 @@ public function test_la_base_refuse_l_auteur_d_une_ecriture_dans_un_magasin_qui_
+     {
+         $lyon1 = $this->ouvrirUneSociete(['nom' => 'Lyon 1']);
+         $lyon2 = $this->ouvrirUnAutreMagasin($lyon1, ['nom' => 'Lyon 2']);
+-        $marc = $this->expertComptable($lyon1, autorisations: [...PermissionRegistry::casesDuCabinet(PermissionRegistry::parDefautDuCabinet(TypeDActivite::Commerce)), PermissionRegistry::FOURNISSEUR_CREATE, PermissionRegistry::FOURNISSEUR_UPDATE, PermissionRegistry::FOURNISSEUR_ARCHIVER])->fresh();
++        $marc = $this->expertComptable($lyon1, autorisations: [...PermissionRegistry::casesDuCabinet(PermissionRegistry::parDefautDuCabinet(TypeDActivite::Commerce)), PermissionRegistry::FOURNISSEUR_CREATE, PermissionRegistry::FOURNISSEUR_UPDATE])->fresh();
+         $this->regler(LienCabinet::query()->withoutGlobalScopes()->where('societe_id', $lyon1->societe_id)->sole(), [$lyon1->id]);
+         $proprietaire = $this->proprietaireDe($lyon1);
+         $refus = GardesDesCabinets::MAGASINS_OUVERTS.' : un compte d\'un cabinet d\'expertise comptable ou un expert-comptable de la société n\'agit que dans un magasin que le client lui ouvre';
+diff --git a/tests/Feature/Catalogue/ProduitTest.php b/tests/Feature/Catalogue/ProduitTest.php
+index d00532f1..da0805f4 100644
+--- a/tests/Feature/Catalogue/ProduitTest.php
++++ b/tests/Feature/Catalogue/ProduitTest.php
+@@ -285,7 +285,7 @@ public function test_le_fournisseur_d_un_produit_ne_s_efface_jamais_de_la_base()
+     {
+         $fournisseur = Fournisseur::factory()->create();
+         Produit::factory()->create()->rattacherAuFournisseur($fournisseur->id);
+-        $fournisseur->delete();
++        $this->archiverLeFournisseurDeLaSociete($fournisseur);
+ 
+         $this->assertThrows($this->dansUnPointDeSauvegarde(fn () => $fournisseur->forceDelete()), QueryException::class);
+ 
+diff --git a/tests/Feature/Contacts/FournisseursDeLEspaceDeLaSocieteConcurrenceTest.php b/tests/Feature/Contacts/FournisseursDeLEspaceDeLaSocieteConcurrenceTest.php
+index 744fd477..60e8be68 100644
+--- a/tests/Feature/Contacts/FournisseursDeLEspaceDeLaSocieteConcurrenceTest.php
++++ b/tests/Feature/Contacts/FournisseursDeLEspaceDeLaSocieteConcurrenceTest.php
+@@ -4,20 +4,25 @@
+ 
+ use App\Domain\Authorization\AutorisationsSociete;
+ use App\Domain\Authorization\PermissionRegistry;
++use App\Domain\Cabinets\Support\GardesDesCabinets;
+ use App\Domain\Contacts\Actions\CreerUneFicheAction;
+ use App\Domain\Contacts\Actions\GererLesFournisseursDeLaSocieteAction;
+ use App\Domain\Contacts\Models\Fournisseur;
+ use App\Domain\Contacts\Support\DoublonDUneFiche;
++use App\Domain\Tenancy\Actions\ChangerStatutCompteAction;
+ use App\Domain\Tenancy\Actions\ModifierAdministrateurAction;
++use App\Domain\Tenancy\Enums\StatutCompte;
+ use App\Domain\Tenancy\Enums\TypeDActivite;
+ use App\Domain\Tenancy\Models\Magasin;
+ use App\Domain\Tenancy\Models\Societe;
+ use App\Domain\Tenancy\Services\TenantContext;
+ use App\Models\User;
+ use Illuminate\Auth\Access\AuthorizationException;
++use Illuminate\Database\QueryException;
+ use Illuminate\Foundation\Testing\DatabaseMigrations;
+ use Illuminate\Support\Facades\DB;
+ use LogicException;
++use PHPUnit\Framework\Attributes\DataProvider;
+ use PHPUnit\Framework\Attributes\Group;
+ use RuntimeException;
+ use Tests\TestCase;
+@@ -26,8 +31,11 @@
+  * Les gestes de l'espace de la société sur un fournisseur (voir
+  * GererLesFournisseursDeLaSocieteAction), chacun dans son processus, sur une
+  * vraie base PostgreSQL : l'archivage ne passe qu'une fois, la case retirée
+- * pendant un geste le refuse, et un SIRET pris dans un magasin ou dans
+- * l'espace de la société ne l'est qu'une fois.
++ * pendant un geste le refuse, la suspension de l'auteur, son retrait ou
++ * sa case retirée pendant un archivage écrit directement en base le fait
++ * refuser par la base, et un
++ * SIRET pris dans un magasin ou dans l'espace de la société ne l'est
++ * qu'une fois.
+  *
+  * DatabaseMigrations, pas RefreshDatabase : l'autre processus ne voit que
+  * ce que le test a validé.
+@@ -129,6 +137,77 @@ public function test_la_case_retiree_pendant_un_archivage_le_fait_refuser(): voi
+         $this->assertSame(0, DB::table('journal_audit')->where('action', 'fournisseur_archive')->count());
+     }
+ 
++    /**
++     * Ce que le propriétaire change aux droits de l'administrateur coché
++     * pendant un archivage écrit à son nom.
++     *
++     * @return array<string, array{string}>
++     */
++    public static function changementsDesDroitsDeLAdministrateur(): array
++    {
++        return [
++            'la suspension de son compte' => ['suspendre'],
++            'son retrait de la société' => ['retirer'],
++            'le retrait de sa case « Gérer les fournisseurs de la société »' => ['decocher'],
++        ];
++    }
++
++    /**
++     * Le propriétaire suspend l'administrateur coché, le retire de la
++     * société ou lui retire sa case, pas encore validé, pendant qu'une
++     * écriture directe archive une fiche à son nom, hors d'un magasin, dans
++     * un autre processus : la garde de la base verrouille le compte de
++     * l'auteur, attend la fin de ce changement, puis, le changement validé,
++     * refuse l'archivage avec son message ; la fiche reste active.
++     */
++    #[DataProvider('changementsDesDroitsDeLAdministrateur')]
++    #[Group('concurrence')]
++    public function test_un_changement_des_droits_de_l_auteur_pendant_un_archivage_ecrit_en_base_le_fait_refuser(string $changement): void
++    {
++        $this->travelTo(self::aParis('2026-10-09 10:00:00'));
++        $magasin = $this->ouvrirUneSociete(['nom' => 'Ma Boutique']);
++        $proprietaire = $this->proprietaireDe($magasin);
++        $administrateur = $this->administrateur($magasin, null, [AutorisationsSociete::FOURNISSEURS_GERER]);
++        $fiche = $this->fournisseurCreeDans($magasin, ['nom' => 'Grossiste Lyonnais']);
++        $administrateurId = $administrateur->id;
++        $ficheId = $fiche->id;
++
++        DB::beginTransaction();
++
++        if ($changement === 'suspendre') {
++            app(ChangerStatutCompteAction::class)->suspendre($proprietaire, $administrateur);
++        } elseif ($changement === 'retirer') {
++            app(ChangerStatutCompteAction::class)->retirer($proprietaire, $administrateur);
++        } else {
++            app(ModifierAdministrateurAction::class)->modifier($proprietaire, $administrateur, null, PermissionRegistry::modeleDeLAdministrateur(TypeDActivite::Commerce), []);
++        }
++
++        $concurrente = $this->demarrerUnProcessusConcurrent(static function () use ($administrateurId, $ficheId): void {
++            try {
++                DB::table('fournisseurs')->where('id', $ficheId)->update(['deleted_at' => now(), 'modifie_par' => $administrateurId, 'modifie_dans_magasin_id' => null]);
++            } catch (QueryException $refus) {
++                if (! str_contains($refus->getMessage(), GardesDesCabinets::FOURNISSEURS_ARCHIVES_PAR_LA_SOCIETE.' : une fiche de fournisseur ne s\'archive et ne se restaure que dans l\'espace de la société')) {
++                    throw $refus;
++                }
++
++                return;
++            }
++
++            throw new RuntimeException('La base a archivé une fiche au nom d\'un administrateur dont les droits venaient de changer.');
++        });
++        $this->attendreQueLeProcessusAttendeUnVerrou($concurrente);
++        DB::commit();
++
++        $resultat = $this->attendreLeProcessusConcurrent($concurrente);
++        $this->assertTrue($resultat->successful(), $resultat->errorOutput());
++        $this->assertNull(DB::table('fournisseurs')->where('id', $ficheId)->value('deleted_at'));
++        $this->assertSame(
++            ['suspendre' => StatutCompte::Suspendu, 'retirer' => StatutCompte::Retire, 'decocher' => StatutCompte::Actif][$changement],
++            $administrateur->refresh()->statut,
++        );
++        $this->assertFalse($administrateur->aLAutorisationDeSociete(AutorisationsSociete::FOURNISSEURS_GERER));
++    }
++
+     /**
+      * Le même SIRET saisi en même temps par le propriétaire depuis l'espace
+      * de la société (pas encore validé) et depuis un magasin (dans son
+diff --git a/tests/Feature/Contacts/FournisseursDeLEspaceDeLaSocieteTest.php b/tests/Feature/Contacts/FournisseursDeLEspaceDeLaSocieteTest.php
+index c8f3c1f3..34bbebde 100644
+--- a/tests/Feature/Contacts/FournisseursDeLEspaceDeLaSocieteTest.php
++++ b/tests/Feature/Contacts/FournisseursDeLEspaceDeLaSocieteTest.php
+@@ -17,8 +17,10 @@
+ use App\Domain\Contacts\Actions\ModifierUneFicheAction;
+ use App\Domain\Contacts\Models\Fournisseur;
+ use App\Domain\Contacts\Support\DoublonDUneFiche;
++use App\Domain\Tenancy\Actions\ChangerStatutCompteAction;
+ use App\Domain\Tenancy\Actions\ModifierAdministrateurAction;
+ use App\Domain\Tenancy\Enums\RoleMagasin;
++use App\Domain\Tenancy\Enums\StatutCompte;
+ use App\Domain\Tenancy\Enums\StatutSociete;
+ use App\Domain\Tenancy\Enums\TypeDActivite;
+ use App\Domain\Tenancy\Models\Magasin;
+@@ -26,6 +28,7 @@
+ use App\Domain\Tenancy\Services\TenantContext;
+ use App\Domain\Tenancy\Support\FicheLue;
+ use App\Models\User;
++use Closure;
+ use Illuminate\Auth\Access\AuthorizationException;
+ use Illuminate\Database\QueryException;
+ use Illuminate\Foundation\Testing\RefreshDatabase;
+@@ -61,6 +64,8 @@ class FournisseursDeLEspaceDeLaSocieteTest extends TestCase
+ 
+     private const REFUS_ECRITURE_HORS_D_UN_MAGASIN = GardesDesCabinets::FOURNISSEURS_HORS_D_UN_MAGASIN.' : une fiche de fournisseur ne s\'écrit hors d\'un magasin que par le propriétaire de sa société ou un administrateur autorisé à gérer les fournisseurs';
+ 
++    private const REFUS_ARCHIVAGE_HORS_DE_LA_SOCIETE = GardesDesCabinets::FOURNISSEURS_ARCHIVES_PAR_LA_SOCIETE.' : une fiche de fournisseur ne s\'archive et ne se restaure que dans l\'espace de la société, au nom de son propriétaire ou d\'un administrateur autorisé à gérer les fournisseurs';
++
+     private const REFUS_AUTORISATION_DE_SOCIETE = 'seul un administrateur a des autorisations de société';
+ 
+     private Magasin $lyon1;
+@@ -160,6 +165,23 @@ public function test_l_administrateur_non_coche_est_refuse_pour_chacun_des_quatr
+         $this->assertGestesRefuses($administrateur, $fiche, $archivee);
+     }
+ 
++    /**
++     * L'administrateur coché « Gérer les fournisseurs de la société » mais
++     * suspendu, qui garde sa case en base, ou retiré de la société n'a plus
++     * aucun droit : chacun est refusé pour les quatre gestes, sans rien
++     * écrire.
++     */
++    public function test_l_administrateur_coche_suspendu_ou_retire_est_refuse_pour_chacun_des_quatre_gestes(): void
++    {
++        $fiche = $this->fournisseurCreeDans($this->lyon1, ['nom' => 'Grossiste Lyonnais']);
++        $archivee = $this->fournisseurCreeDans($this->lyon1, ['nom' => 'Grossiste fermé']);
++        $this->archiverLeFournisseurDeLaSociete($archivee);
++
++        foreach ([$this->administrateurCocheSuspendu(), $this->administrateurCocheRetire()] as $compte) {
++            $this->assertGestesRefuses($compte, $fiche, $archivee);
++        }
++    }
++
+     /**
+      * Le responsable, le vendeur et l'expert-comptable de la société,
+      * aucun n'a l'autorisation de la société : chacun est refusé pour les
+@@ -283,10 +305,11 @@ public function test_la_base_refuse_la_case_a_tout_compte_qui_n_est_pas_administ
+     /**
+      * La base n'accepte une fiche de fournisseur sans magasin d'écriture (écrite
+      * dans l'espace de la société) qu'au nom du propriétaire de sa société ou
+-     * de l'administrateur coché : un responsable, un vendeur, un
+-     * administrateur non coché, l'expert-comptable de la société, le propriétaire
+-     * d'une autre société et une fiche sans auteur sont refusés, en
+-     * création comme en écriture d'une fiche existante.
++     * de l'administrateur coché et actif : un responsable, un vendeur, un
++     * administrateur non coché, un administrateur coché mais suspendu,
++     * l'expert-comptable de la société, le propriétaire d'une autre société
++     * et une fiche sans auteur sont refusés, en création comme en écriture
++     * d'une fiche existante.
+      */
+     public function test_la_base_n_accepte_hors_d_un_magasin_que_le_proprietaire_et_l_administrateur_coche(): void
+     {
+@@ -296,6 +319,7 @@ public function test_la_base_n_accepte_hors_d_un_magasin_que_le_proprietaire_et_
+             $this->responsable($this->lyon1),
+             $this->membre($this->lyon1, RoleMagasin::Vendeur, [PermissionRegistry::FOURNISSEUR_CREATE]),
+             $this->administrateur($this->lyon1),
++            $this->administrateurCocheSuspendu(),
+             $this->expertComptable($this->lyon1),
+             $this->proprietaireDe($this->marseille),
+         ];
+@@ -354,6 +378,170 @@ public function test_la_base_refuse_le_magasin_d_une_autre_societe_et_le_compte_
+         }
+     }
+ 
++    /**
++     * La base archive et restaure une fiche de fournisseur par une écriture
++     * faite hors d'un magasin, au nom du propriétaire de sa société ou de
++     * l'administrateur coché « Gérer les fournisseurs de la société » :
++     * écrites directement dans la table, l'une et l'autre passent pour
++     * chacun d'eux, et la fiche porte leur nom, sans magasin d'écriture.
++     */
++    public function test_la_base_archive_et_restaure_hors_d_un_magasin_au_nom_du_proprietaire_ou_de_l_administrateur_coche(): void
++    {
++        $fiche = $this->fournisseurCreeDans($this->lyon1, ['nom' => 'Grossiste Lyonnais']);
++
++        foreach ([$this->proprietaireDe($this->lyon1), $this->administrateur($this->lyon1, null, [AutorisationsSociete::FOURNISSEURS_GERER])] as $compte) {
++            $this->assertSame(1, $this->changerLArchivageDansLaTable($fiche, true, $compte->id), $compte->name);
++            $this->assertSame([true, $compte->id, null], $this->etatDeLArchivage($fiche), $compte->name);
++            $this->assertSame(1, $this->changerLArchivageDansLaTable($fiche, false, $compte->id), $compte->name);
++            $this->assertSame([false, $compte->id, null], $this->etatDeLArchivage($fiche), $compte->name);
++        }
++    }
++
++    /**
++     * La base refuse d'archiver comme de restaurer, même hors d'un magasin,
++     * au nom de tout compte qui ne gère pas les fournisseurs de la société
++     * de la fiche : un responsable, un vendeur qui crée et modifie les
++     * fiches, un administrateur coché de toutes les autres autorisations de
++     * société, un administrateur coché mais suspendu, un administrateur
++     * coché puis retiré de la société, l'expert-comptable de la société, le
++     * propriétaire d'une autre société, et sans auteur. La
++     * mise à jour refusée n'écrit rien : ni sa date, ni son auteur, ni le
++     * téléphone qu'elle changeait.
++     */
++    public function test_la_base_refuse_l_archivage_et_la_restauration_au_nom_d_un_compte_qui_ne_gere_pas_les_fournisseurs(): void
++    {
++        $active = $this->fournisseurCreeDans($this->lyon1, ['nom' => 'Grossiste Lyonnais']);
++        $archivee = $this->fournisseurCreeDans($this->lyon1, ['nom' => 'Grossiste fermé']);
++        $this->archiverLeFournisseurDeLaSociete($archivee);
++        $refuses = [
++            $this->responsable($this->lyon1)->id,
++            $this->membre($this->lyon1, RoleMagasin::Vendeur, [PermissionRegistry::FOURNISSEUR_VIEW, PermissionRegistry::FOURNISSEUR_CREATE, PermissionRegistry::FOURNISSEUR_UPDATE])->id,
++            $this->administrateur($this->lyon1, null, array_values(array_diff(AutorisationsSociete::toutes(), [AutorisationsSociete::FOURNISSEURS_GERER])))->id,
++            $this->administrateurCocheSuspendu()->id,
++            $this->administrateurCocheRetire()->id,
++            $this->expertComptable($this->lyon1)->id,
++            $this->proprietaireDe($this->marseille)->id,
++            null,
++        ];
++        $avant = $this->instantaneDesTables('fournisseurs');
++
++        foreach ($refuses as $compte) {
++            $this->assertArchivageRefuse(fn (): int => $this->changerLArchivageDansLaTable($active, true, $compte));
++            $this->assertArchivageRefuse(fn (): int => $this->changerLArchivageDansLaTable($archivee, false, $compte));
++        }
++
++        $this->assertSame($avant, $this->instantaneDesTables('fournisseurs'));
++    }
++
++    /**
++     * La base refuse aussi d'archiver ou de restaurer au nom d'un compte
++     * d'un cabinet d'expertise comptable lié à la société : le collaborateur
++     * à qui la société est confiée et le propriétaire du cabinet, qui
++     * n'appartiennent pas à la société de la fiche ; rien ne s'écrit.
++     */
++    public function test_la_base_refuse_l_archivage_et_la_restauration_au_nom_d_un_compte_d_un_cabinet(): void
++    {
++        $cabinet = $this->ouvrirUnCabinet();
++        $this->lierLeCabinet($cabinet, $this->lyon1);
++        $collaborateur = $this->confier($this->collaborateur($cabinet), [$this->lyon1]);
++        $active = $this->fournisseurCreeDans($this->lyon1, ['nom' => 'Grossiste Lyonnais']);
++        $archivee = $this->fournisseurCreeDans($this->lyon1, ['nom' => 'Grossiste fermé']);
++        $this->archiverLeFournisseurDeLaSociete($archivee);
++        $avant = $this->instantaneDesTables('fournisseurs');
++
++        foreach ([$collaborateur, $this->proprietaireDuCabinet($cabinet)] as $compte) {
++            $this->assertArchivageRefuse(fn (): int => $this->changerLArchivageDansLaTable($active, true, $compte->id));
++            $this->assertArchivageRefuse(fn (): int => $this->changerLArchivageDansLaTable($archivee, false, $compte->id));
++        }
++
++        $this->assertSame($avant, $this->instantaneDesTables('fournisseurs'));
++    }
++
++    /**
++     * Un magasin n'archive ni ne restaure jamais une fiche, même au nom du
++     * propriétaire ou de l'administrateur coché. La base refuse :
++     * - une écriture qui change la date d'archivage avec un magasin
++     *   d'écriture, l'un ou l'autre magasin de la société ;
++     * - une mise à jour de la seule date, sans auteur nommé, sur une fiche
++     *   écrite en dernier dans un magasin (par sa fabrique, sans auteur, ou
++     *   par le propriétaire depuis « Lyon 2 ») ;
++     * - delete() et restore() depuis un magasin, qui gardent ou écrivent ce
++     *   magasin.
++     * Rien ne s'écrit.
++     */
++    public function test_la_base_refuse_l_archivage_et_la_restauration_ecrits_dans_un_magasin_meme_au_nom_du_proprietaire(): void
++    {
++        $contexte = app(TenantContext::class);
++        $proprietaire = $this->proprietaireDe($this->lyon1);
++        $active = $this->fournisseurCreeDans($this->lyon1, ['nom' => 'Grossiste Lyonnais']);
++        $modifieeDansLyon2 = $this->fournisseurCreeDans($this->lyon1, ['nom' => 'Grossiste de Villeurbanne']);
++        $contexte->runAs($this->lyon2, function () use ($modifieeDansLyon2, $proprietaire): void {
++            $lue = Fournisseur::query()->findOrFail($modifieeDansLyon2->id);
++            app(ModifierUneFicheAction::class)->handle($proprietaire, $lue, FicheLue::de($lue)->valeurs(), ['telephone' => '0400000000']);
++        });
++        $archivee = $this->fournisseurCreeDans($this->lyon1, ['nom' => 'Grossiste fermé']);
++        $this->archiverLeFournisseurDeLaSociete($archivee);
++        $administrateur = $this->administrateur($this->lyon1, null, [AutorisationsSociete::FOURNISSEURS_GERER]);
++        $this->assertSame([false, $proprietaire->id, $this->lyon2->id], $this->etatDeLArchivage($modifieeDansLyon2));
++        $this->assertSame([true, $proprietaire->id, null], $this->etatDeLArchivage($archivee));
++        $avant = $this->instantaneDesTables('fournisseurs');
++
++        foreach ([$proprietaire, $administrateur] as $compte) {
++            foreach ([$this->lyon1, $this->lyon2] as $magasin) {
++                $this->assertArchivageRefuse(fn (): int => $this->changerLArchivageDansLaTable($active, true, $compte->id, $magasin->id));
++                $this->assertArchivageRefuse(fn (): int => $this->changerLArchivageDansLaTable($archivee, false, $compte->id, $magasin->id));
++            }
++        }
++
++        foreach ([$active, $modifieeDansLyon2] as $fiche) {
++            $this->assertArchivageRefuse(fn (): int => DB::table('fournisseurs')->where('id', $fiche->id)->update(['deleted_at' => now()]));
++        }
++
++        $contexte->runAs($this->lyon1, function () use ($active, $archivee): void {
++            $this->assertArchivageRefuse(fn (): ?bool => Fournisseur::query()->findOrFail($active->id)->delete());
++            $this->assertArchivageRefuse(fn (): bool => Fournisseur::withTrashed()->findOrFail($archivee->id)->restore());
++        });
++
++        $this->assertSame($avant, $this->instantaneDesTables('fournisseurs'));
++    }
++
++    /**
++     * L'archivage et la restauration de l'espace de la société écrivent
++     * leur date, leur auteur, son nom figé et le magasin nul de l'espace de
++     * la société dans une seule mise à jour de la fiche : la garde de la
++     * base lit l'auteur de ce geste, jamais celui d'une écriture
++     * précédente. La fiche, créée par le responsable dans « Lyon 1 », est
++     * archivée par l'administrateur coché, puis restaurée par le
++     * propriétaire.
++     */
++    public function test_l_archivage_et_la_restauration_ecrivent_leur_auteur_dans_la_meme_mise_a_jour_que_leur_date(): void
++    {
++        $societe = $this->lyon1->societe;
++        $proprietaire = $this->proprietaireDe($this->lyon1);
++        $administrateur = $this->administrateur($this->lyon1, null, [AutorisationsSociete::FOURNISSEURS_GERER]);
++        $responsable = $this->responsable($this->lyon1);
++        $fiche = app(TenantContext::class)->runAs($this->lyon1, fn (): Fournisseur => app(CreerUneFicheAction::class)->handle($responsable, Fournisseur::class, ['nom' => 'Grossiste Lyonnais', 'pays' => 'FR']));
++        $this->assertSame([false, $responsable->id, $this->lyon1->id], $this->etatDeLArchivage($fiche));
++
++        $archivage = $this->misesAJourDesFournisseurs(fn () => $this->espace()->archiver($administrateur, $societe, $fiche));
++
++        $this->assertCount(1, $archivage);
++        foreach (['deleted_at', 'modifie_par', 'modifie_par_nom', 'modifie_dans_magasin_id'] as $colonne) {
++            $this->assertStringContainsString("\"{$colonne}\" = ?", $archivage[0], $colonne);
++        }
++        $this->assertSame([true, $administrateur->id, null], $this->etatDeLArchivage($fiche));
++        $this->assertSame($administrateur->name, $this->relue($fiche)->modifie_par_nom);
++
++        $restauration = $this->misesAJourDesFournisseurs(fn () => $this->espace()->restaurer($proprietaire, $societe, $fiche));
++
++        $this->assertCount(1, $restauration);
++        foreach (['deleted_at', 'modifie_par', 'modifie_par_nom'] as $colonne) {
++            $this->assertStringContainsString("\"{$colonne}\" = ?", $restauration[0], $colonne);
++        }
++        $this->assertSame([false, $proprietaire->id, null], $this->etatDeLArchivage($fiche));
++        $this->assertSame($proprietaire->name, $this->relue($fiche)->modifie_par_nom);
++    }
++
+     /**
+      * Un magasin n'archive ni ne restaure jamais un fournisseur, même
+      * l'administrateur coché de la société ou le propriétaire : le refus dit
+@@ -720,6 +908,101 @@ private function ecrireLaFicheHorsDUnMagasin(Fournisseur $fiche, ?int $compte):
+         return DB::table('fournisseurs')->where('id', $fiche->id)->update(['modifie_par' => $compte, 'modifie_dans_magasin_id' => null]);
+     }
+ 
++    /**
++     * Archive (vrai) ou restaure (faux) cette fiche directement dans la
++     * table, au nom de ce compte, hors d'un magasin ou dans ce magasin, en
++     * changeant aussi son téléphone : seule la base la garde.
++     */
++    private function changerLArchivageDansLaTable(Fournisseur $fiche, bool $archiver, ?int $compte, ?int $magasin = null): int
++    {
++        return DB::table('fournisseurs')->where('id', $fiche->id)->update([
++            'deleted_at' => $archiver ? now() : null,
++            'modifie_par' => $compte,
++            'modifie_dans_magasin_id' => $magasin,
++            'telephone' => '0999999999',
++        ]);
++    }
++
++    /**
++     * Cette écriture, faite dans un point de sauvegarde, est refusée par la
++     * garde de l'archivage des fournisseurs, avec son message.
++     */
++    private function assertArchivageRefuse(Closure $ecriture): void
++    {
++        $this->assertThrows($this->dansUnPointDeSauvegarde($ecriture), QueryException::class, self::REFUS_ARCHIVAGE_HORS_DE_LA_SOCIETE);
++    }
++
++    /**
++     * La fiche, lue dans la table : archivée ou non, puis l'auteur et le
++     * magasin de sa dernière écriture.
++     *
++     * @return array{bool, mixed, mixed}
++     */
++    private function etatDeLArchivage(Fournisseur $fiche): array
++    {
++        $ligne = DB::table('fournisseurs')->where('id', $fiche->id)->first(['deleted_at', 'modifie_par', 'modifie_dans_magasin_id']);
++        $this->assertNotNull($ligne);
++
++        return [$ligne->deleted_at !== null, $ligne->modifie_par, $ligne->modifie_dans_magasin_id];
++    }
++
++    /**
++     * Les mises à jour de la table des fournisseurs qu'envoie ce geste, en
++     * SQL, dans l'ordre.
++     *
++     * @return list<string>
++     */
++    private function misesAJourDesFournisseurs(Closure $geste): array
++    {
++        DB::flushQueryLog();
++        DB::enableQueryLog();
++
++        try {
++            $geste();
++        } finally {
++            DB::disableQueryLog();
++        }
++
++        $misesAJour = [];
++
++        foreach (DB::getQueryLog() as $requete) {
++            if (str_starts_with($requete['query'], 'update "fournisseurs"')) {
++                $misesAJour[] = $requete['query'];
++            }
++        }
++
++        return $misesAJour;
++    }
++
++    /**
++     * Un administrateur de « Lyon », de tous ses magasins, coché « Gérer les
++     * fournisseurs de la société », puis suspendu par le propriétaire : sa
++     * case reste en base, seul son statut le prive de ses droits.
++     */
++    private function administrateurCocheSuspendu(): User
++    {
++        $administrateur = $this->administrateur($this->lyon1, null, [AutorisationsSociete::FOURNISSEURS_GERER], null, 'Administrateur suspendu');
++        app(ChangerStatutCompteAction::class)->suspendre($this->proprietaireDe($this->lyon1), $administrateur);
++        $this->assertSame(StatutCompte::Suspendu, $administrateur->statut);
++        $this->assertTrue(DB::table('autorisations_societe')->where('user_id', $administrateur->id)->where('autorisation', AutorisationsSociete::FOURNISSEURS_GERER)->exists());
++
++        return $administrateur;
++    }
++
++    /**
++     * Un administrateur de « Lyon », de tous ses magasins, coché « Gérer les
++     * fournisseurs de la société », puis retiré de la société par le
++     * propriétaire.
++     */
++    private function administrateurCocheRetire(): User
++    {
++        $administrateur = $this->administrateur($this->lyon1, null, [AutorisationsSociete::FOURNISSEURS_GERER], null, 'Administrateur retiré');
++        app(ChangerStatutCompteAction::class)->retirer($this->proprietaireDe($this->lyon1), $administrateur);
++        $this->assertSame(StatutCompte::Retire, $administrateur->statut);
++
++        return $administrateur;
++    }
++
+     /**
+      * Les entrées du journal d'audit des quatre gestes, dans l'ordre.
+      *
+diff --git a/tests/Feature/Filament/FactureAchatResourceTest.php b/tests/Feature/Filament/FactureAchatResourceTest.php
+index 5cb75919..d9c2a239 100644
+--- a/tests/Feature/Filament/FactureAchatResourceTest.php
++++ b/tests/Feature/Filament/FactureAchatResourceTest.php
+@@ -634,7 +634,7 @@ public function test_le_fournisseur_archive_reste_celui_de_sa_facture_dachat():
+         $factureAchat = app(CreerFactureAchatAction::class)->handle(self::auteur(), $fournisseur, [
+             ['produit_id' => $produit->id, 'quantite' => 5],
+         ], ['date_facture' => '2026-01-15']);
+-        $fournisseur->delete();
++        $this->archiverLeFournisseurDeLaSociete($fournisseur);
+ 
+         Livewire::test(ViewFactureAchat::class, ['record' => $factureAchat->getRouteKey()])
+             ->assertSee('Grossiste fermé');
+@@ -1221,7 +1221,7 @@ public function test_corriger_une_reception_dont_le_fournisseur_est_archive_affi
+         $factureAchat = app(ValiderFactureAchatAction::class)->handle(self::auteur(), app(CreerFactureAchatAction::class)->handle(self::auteur(), $fournisseur, [
+             ['produit_id' => $produit->id, 'quantite' => 5, 'prix_unitaire_ht' => 2],
+         ], ['date_facture' => '2026-01-15']));
+-        $fournisseur->delete();
++        $this->archiverLeFournisseurDeLaSociete($fournisseur);
+ 
+         Livewire::test(EditFactureAchat::class, ['record' => $factureAchat->getRouteKey()])
+             ->call('save')
+diff --git a/tests/Feature/Filament/ProduitResourceTest.php b/tests/Feature/Filament/ProduitResourceTest.php
+index f0113812..674f3a38 100644
+--- a/tests/Feature/Filament/ProduitResourceTest.php
++++ b/tests/Feature/Filament/ProduitResourceTest.php
+@@ -813,7 +813,7 @@ public function test_la_fiche_produit_garde_son_fournisseur_archive(): void
+         $fournisseur = Fournisseur::factory()->create(['nom' => 'Grossiste fermé']);
+         $produit = Produit::factory()->create(['nom' => 'Écran']);
+         $produit->rattacherAuFournisseur($fournisseur->id);
+-        $fournisseur->delete();
++        $this->archiverLeFournisseurDeLaSociete($fournisseur);
+ 
+         Livewire::test(EditProduit::class, ['record' => $produit->getRouteKey()])
+             ->assertSee('Grossiste fermé')

@@ -15,7 +15,7 @@
             <directory>tests/Browser</directory>
         </testsuite>
     </testsuites>
-    <!-- Le groupe courriels-reels envoie de vrais e-mails à la boîte de test de Mailtrap : jamais dans la suite ni en CI, seulement à la demande (voir le README). Le groupe semis sème toute la base (plusieurs minutes par semis) : hors de la suite par défaut, une tâche de la CI le lance à part (php artisan test - -group=semis, voir le README). Le groupe copies construit les vraies bases modèles du site de démonstration (plusieurs minutes chacune) : hors de la suite par défaut, une tâche de la CI à lui (php artisan test - -group=copies), lancée seulement à la main tant que les démonstrations sont désactivées. -->
+    <!-- Le groupe courriels-reels envoie de vrais e-mails à la boîte de test de Mailtrap : jamais dans la suite ni en CI, seulement à la demande (voir le README). Le groupe semis sème toute la base (plusieurs minutes par semis) : hors de la suite par défaut, une tâche de la CI le lance à part (php artisan test - -group=semis, voir le README), seulement à la main : le semis est arrêté. Le groupe copies construit les vraies bases modèles du site de démonstration (plusieurs minutes chacune) : hors de la suite par défaut, une tâche de la CI à lui (php artisan test - -group=copies), lancée seulement à la main tant que les démonstrations sont désactivées. -->
     <groups>
         <exclude>
             <group>courriels-reels</group>

@@ -439,9 +439,11 @@ jobs:
   # l'isolation) et ses tests : SemisCompletTest et le parcours en
   # navigateur des comptes de la liste. Chaque semis prend plusieurs
   # minutes : le groupe « semis » est hors de la suite par défaut
-  # (phpunit.xml) et tourne ici, à chaque envoi.
+  # (phpunit.xml). Le semis est arrêté (CLAUDE.md, point 6) : cette tâche
+  # ne tourne qu'à la main.
   semis:
     runs-on: ubuntu-24.04
+    if: github.event_name == 'workflow_dispatch'
 
     name: Semis complet (PHP 8.5, PostgreSQL 18)
 

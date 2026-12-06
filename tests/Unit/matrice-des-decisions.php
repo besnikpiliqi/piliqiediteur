@@ -5159,6 +5159,7 @@ return [
             'SEED-13-11' => [
                 'decision' => 'Le 13/11/2026 vers 08 h 50 UTC : « donne moi la liste de --seed pour voir ici chez moi avec les donnes remplir par --seed » ; vers 09 h UTC, les identifiants pour s\'y connecter : un mot de passe commun facultatif (celui de PILIQI_SEMIS_MOT_DE_PASSE depuis le choix 21 du cahier DEMO-COPIE), sinon un mot de passe tiré au hasard par compte, affiché à la fin du semis (lot SEED, a-faire-apres-chaine.md).',
                 'regles' => ['hors.donnees-semees'],
+                'remplacee' => 'Remplacée le 06/12/2026 (SEMIS-ARRET-06-12) : le semis est arrêté ; aucun lot ne le met plus à jour, et sa tâche de la CI ne tourne qu\'à la main. Ses règles et ses tests restent tels quels.',
             ],
             'DEMO-V-RETARD-14-11' => [
                 'decision' => 'Le 14/11/2026 vers 01 h UTC : « En retard » ne s\'écrit plus sur une facture payée (ticket TK-EPICERIE-2026-000001, payé, vu « En retard » par l\'éditeur) ; seulement tant qu\'un montant reste dû après l\'échéance (lot DEMO-V, a-faire-apres-chaine.md).',
@@ -7258,6 +7259,10 @@ return [
             'DEMO-CI-06-12' => [
                 'decision' => 'La tâche « Bases modèles de la démonstration » de la CI ne tourne qu\'à la main ; le code de la démonstration reste tel quel.',
                 'hors_logiciel' => 'Façon de faire tourner la CI : une tâche lancée à la main tant que les démonstrations sont désactivées.',
+            ],
+            'SEMIS-ARRET-06-12' => [
+                'decision' => 'Le semis est arrêté : aucun lot ne crée ni ne met à jour le semis, la tâche « Semis complet » de la CI ne tourne qu\'à la main, et le code du semis reste tel quel ; la vérification de l\'isolation de toute la base reste, tenue à jour par chaque lot qui crée ou change une table.',
+                'hors_logiciel' => 'Façon de travailler : le point 6 du protocole de rigueur ne demande plus de semer chaque cas.',
             ],
             'FOURNISSEURS-SOCIETE-06-12' => [
                 'decision' => 'Les fournisseurs sont ceux de la société, jamais d\'un magasin : le fournisseur facture la société, qui fait livrer l\'achat à un magasin ; ils se proposent d\'eux-mêmes dans chaque magasin, toute personne autorisée à gérer les fournisseurs dans un magasin crée et modifie la fiche pour toute la société, au journal d\'audit, le SIRET est unique dans la société, et la fiche ne montre dans un magasin que ses propres achats et avoirs fournisseur. La plateforme agréée reste liée à la société, chaque magasin avec son adresse de réception SIREN_SIRET. Produits, stock, coût moyen et prix de vente restent ceux de chaque magasin. Une société sans magasin n\'a aucune fiche de fournisseur, et ses charges nomment leur fournisseur en texte libre.',

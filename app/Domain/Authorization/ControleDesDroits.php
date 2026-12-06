@@ -122,7 +122,11 @@ final class ControleDesDroits
      * comptable peut demander dans un magasin d'un client, chacun sur son
      * modèle : les consultations, et les écritures des achats et du stock,
      * que la policy contrôle ensuite par l'autorisation que le client
-     * accorde au cabinet. Tout autre geste lui est refusé, quelle que soit
+     * accorde au cabinet. Un fournisseur se modifie par updateAny (le droit
+     * de modifier les fiches de ce genre, que ModifierUneFicheAction
+     * contrôle d'abord) puis par update sur la fiche relue ; il ne
+     * s'archive ni ne se restaure jamais depuis un magasin (voir
+     * FournisseurPolicy). Tout autre geste lui est refusé, quelle que soit
      * la ligne en base, sur les comptes, les affectations, les postes
      * reconnus, les magasins et la société, et tout geste de vente,
      * d'envoi, de clôture ou d'encaissement.
@@ -134,10 +138,10 @@ final class ControleDesDroits
         'view' => self::MODELES_CONSULTES_PAR_UN_CABINET,
         'create' => [FactureAchat::class, AvoirFournisseur::class, Fournisseur::class, InventaireOuverture::class, Produit::class],
         'update' => [FactureAchat::class, Fournisseur::class, InventaireOuverture::class],
+        'updateAny' => [Fournisseur::class],
         'valider' => [FactureAchat::class, InventaireOuverture::class],
-        'delete' => [FactureAchat::class, Fournisseur::class, InventaireOuverture::class],
-        'deleteAny' => [FactureAchat::class, Fournisseur::class, InventaireOuverture::class],
-        'restore' => [Fournisseur::class],
+        'delete' => [FactureAchat::class, InventaireOuverture::class],
+        'deleteAny' => [FactureAchat::class, InventaireOuverture::class],
         'joindreUnePiece' => [FactureAchat::class, AvoirFournisseur::class],
         'retirerUnePiece' => [FactureAchat::class],
     ];

@@ -217,6 +217,11 @@ class DocumentDisparuDeLEcranTest extends TestCase
     }
 
     /**
+     * Une fiche archivée par une autre requête pendant que sa page de
+     * modification est ouverte : l'enregistrement est refusé avec l'alerte
+     * de son genre (pour un fournisseur, celle qui renvoie à l'espace de la
+     * société, seul à le restaurer), sans rien écrire.
+     *
      * @param  class-string  $page
      * @param  class-string  $ressource
      * @param  Closure(): Model  $creer
@@ -239,7 +244,7 @@ class DocumentDisparuDeLEcranTest extends TestCase
         $reponse = $this->requeteLivewire($instantane, ["data.{$champ}" => $correction], 'save');
 
         $reponse->assertOk()->assertJsonMissingPath('components.0.effects.redirect');
-        $this->assertSame([ModifierUneFicheAction::REFUS_ARCHIVEE], collect(session('filament.notifications'))->pluck('title')->all());
+        $this->assertSame([$fiche instanceof Fournisseur ? ModifierUneFicheAction::REFUS_FOURNISSEUR_ARCHIVE : ModifierUneFicheAction::REFUS_ARCHIVEE], collect(session('filament.notifications'))->pluck('title')->all());
         $this->assertTrue($fiche->fresh()->trashed());
         $this->assertSame($avant, $fiche->fresh()->getAttribute($champ));
     }

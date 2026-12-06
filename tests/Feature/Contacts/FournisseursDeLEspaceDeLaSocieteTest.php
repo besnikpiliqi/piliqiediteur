@@ -282,7 +282,8 @@ class FournisseursDeLEspaceDeLaSocieteTest extends TestCase
      */
     public function test_la_base_refuse_la_case_a_tout_compte_qui_n_est_pas_administrateur(): void
     {
-        $cabinet = $this->ouvrirUnCabinet();
+        // Un autre cabinet que celui que la société déclare : un cabinet vérifié ne se déclare pas.
+        $cabinet = $this->ouvrirUnCabinet('000000935', 'Paul Garnier');
         $collaborateur = $this->collaborateur($cabinet);
         $expert = $this->expertComptable($this->lyon1);
         $administrateur = $this->administrateur($this->lyon1);
@@ -994,8 +995,9 @@ class FournisseursDeLEspaceDeLaSocieteTest extends TestCase
     /**
      * Un magasin ne montre ni ne modifie une fiche archivée : elle n'y est
      * plus proposée, la policy la refuse, et la modification que tente une
-     * page restée ouverte est refusée avec l'alerte qui renvoie à la société,
-     * sans rien écrire.
+     * page restée ouverte, par le propriétaire ou par le responsable du
+     * magasin, est refusée avec l'alerte qui renvoie à la société, sans
+     * rien écrire.
      */
     public function test_un_magasin_ne_montre_ni_ne_modifie_une_fiche_archivee(): void
     {
@@ -1004,8 +1006,8 @@ class FournisseursDeLEspaceDeLaSocieteTest extends TestCase
         $lue = $this->ficheLue($fiche);
         $this->archiverLeFournisseurDeLaSociete($fiche);
 
-        foreach ([$this->proprietaireDe($this->lyon1), $this->responsable($this->lyon1)] as $compte) {
-            foreach ([$this->lyon1, $this->lyon2] as $magasin) {
+        foreach ([$this->lyon1, $this->lyon2] as $magasin) {
+            foreach ([$this->proprietaireDe($this->lyon1), $this->responsable($magasin)] as $compte) {
                 $contexte->runAs($magasin, function () use ($compte, $fiche, $lue): void {
                     $this->assertNull(Fournisseur::query()->find($fiche->id));
                     $archivee = Fournisseur::withTrashed()->findOrFail($fiche->id);

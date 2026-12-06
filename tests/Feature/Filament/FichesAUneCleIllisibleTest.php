@@ -43,7 +43,8 @@ class FichesAUneCleIllisibleTest extends TestCase
         $magasin = $this->ouvrirUneSociete(['nom' => 'Lyon']);
         $this->dansLEspaceDeLaSociete($magasin->societe, $this->proprietaireDe($magasin));
 
-        $this->assertSame(3, $this->essayerChaqueFiche('societe'));
+        // Les fournisseurs, le journal d'audit, les magasins et les membres de la société.
+        $this->assertSame(4, $this->essayerChaqueFiche('societe'));
     }
 
     public function test_chaque_fiche_de_l_espace_du_cabinet_a_une_cle_illisible_repond_404(): void

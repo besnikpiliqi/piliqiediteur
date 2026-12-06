@@ -133,9 +133,10 @@ class FournisseursDUnMagasinEnLectureSeuleTest extends TestCase
         $this->fermerLyon2($fermeture);
         $contexte = app(TenantContext::class);
         $lue = $contexte->runAsSociete($this->lyon1->societe, fn (): array => FicheLue::de(Fournisseur::withTrashed()->findOrFail($this->fournisseur->id))->valeurs());
+        $comptes = [$this->proprietaireDe($this->lyon1), $this->responsable($this->lyon2)];
         $avant = $this->instantaneDesTables('fournisseurs', 'journal_audit');
 
-        foreach ([$this->proprietaireDe($this->lyon1), $this->responsable($this->lyon2)] as $compte) {
+        foreach ($comptes as $compte) {
             $contexte->runAs($this->lyon2, function () use ($compte, $lue): void {
                 $this->assertThrows(fn () => app(CreerUneFicheAction::class)->handle($compte, Fournisseur::class, ['nom' => 'Grossiste forgé', 'pays' => 'FR']), LogicException::class, self::MESSAGE);
                 $this->assertThrows(fn () => app(ModifierUneFicheAction::class)->handle($compte, Fournisseur::query()->findOrFail($this->fournisseur->id), $lue, ['telephone' => '0400000000']), LogicException::class, self::MESSAGE);

@@ -30,6 +30,7 @@ use App\Filament\Societe\Resources\MembreResource\Pages\ListMembres;
 use App\Models\User;
 use Closure;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Testing\TestResponse;
 use Livewire\Features\SupportTesting\Testable;
 use Livewire\Livewire;
 use LogicException;
@@ -434,19 +435,31 @@ class FournisseursDeLaSocietePageTest extends TestCase
         $journal = JournalAuditResource::getUrl('index', panel: 'societe', tenant: $this->societe());
         $cabinet = CabinetComptable::getUrl(panel: 'societe', tenant: $this->societe());
 
-        $this->flushSession();
-        $this->actingAs($this->proprietaire())->get($tableauDeBord)->assertOk()->assertSee($fournisseurs, false)->assertSee($journal, false);
+        $this->menuDe($this->proprietaire(), $tableauDeBord)->assertOk()->assertSee($fournisseurs, false)->assertSee($journal, false);
 
-        $this->flushSession();
-        $this->actingAs($this->administrateurQuiGere())->get($tableauDeBord)->assertOk()
+        $this->menuDe($this->administrateurQuiGere(), $tableauDeBord)->assertOk()
             ->assertSee($fournisseurs, false)
             ->assertDontSee($journal, false)
             ->assertDontSee($cabinet, false);
 
-        $this->flushSession();
-        $this->actingAs($this->administrateur($this->lyon1))->get($tableauDeBord)->assertOk()
+        $this->menuDe($this->administrateur($this->lyon1), $tableauDeBord)->assertOk()
             ->assertDontSee($fournisseurs, false)
             ->assertDontSee($journal, false);
+    }
+
+    /**
+     * La page de ce compte, ouverte comme par une première requête : sans
+     * la session ni le menu d'une requête précédente du test (Filament
+     * garde le menu qu'il a monté dans une instance de la requête, que le
+     * test, qui sert toutes ses requêtes par la même application, oublie
+     * ici).
+     */
+    private function menuDe(User $compte, string $page): TestResponse
+    {
+        $this->flushSession();
+        $this->app->forgetScopedInstances();
+
+        return $this->actingAs($compte)->get($page);
     }
 
     // ----------------------------------------------------------------- fiche

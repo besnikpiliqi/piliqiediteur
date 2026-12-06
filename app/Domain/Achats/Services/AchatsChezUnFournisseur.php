@@ -114,11 +114,12 @@ final class AchatsChezUnFournisseur
 
     /**
      * Les magasins de la portée de cette personne dans cette société, dans
-     * l'ordre de leurs noms, aux seules colonnes que la fiche et le
-     * calendrier du magasin demandent : tous ceux de la société pour le
-     * propriétaire et un administrateur de tous les magasins, ceux de sa
-     * sélection pour un autre administrateur, aucun pour un compte d'une
-     * autre société.
+     * l'ordre de leurs noms, aux seules colonnes que la fiche, le calendrier
+     * du magasin et l'adresse de son panneau demandent, chacun portant cette
+     * société déjà lue (les autorisations de la personne dans le magasin la
+     * lisent) : tous ceux de la société pour le propriétaire et un
+     * administrateur de tous les magasins, ceux de sa sélection pour un
+     * autre administrateur, aucun pour un compte d'une autre société.
      *
      * @return Collection<int, Magasin>
      */
@@ -132,7 +133,8 @@ final class AchatsChezUnFournisseur
             ->setEagerLoads([])
             ->orderBy('magasins.nom')
             ->orderBy('magasins.id')
-            ->get(['magasins.id', 'magasins.societe_id', 'magasins.nom', 'magasins.territoire']);
+            ->get(['magasins.id', 'magasins.uuid', 'magasins.societe_id', 'magasins.nom', 'magasins.territoire'])
+            ->each(fn (Magasin $magasin): Magasin => $magasin->setRelation('societe', $societe));
     }
 
     /**

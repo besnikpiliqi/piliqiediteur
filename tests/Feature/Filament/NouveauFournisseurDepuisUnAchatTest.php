@@ -97,12 +97,12 @@ class NouveauFournisseurDepuisUnAchatTest extends TestCase
     }
 
     /**
-     * Sans le droit de créer un fournisseur, la fenêtre n'est pas offerte ; un
-     * appel forgé ne crée rien.
+     * Sans le droit de créer un fournisseur, la fenêtre n'est pas offerte à
+     * un vendeur qui voit et saisit les achats ; un appel forgé ne crée rien.
      */
     public function test_sans_le_droit_de_creer_un_fournisseur_la_fenetre_n_est_pas_offerte(): void
     {
-        $vendeur = $this->membre($this->lyon2, RoleMagasin::Vendeur, [PermissionRegistry::FACTURE_ACHAT_CREER, PermissionRegistry::FOURNISSEUR_VIEW]);
+        $vendeur = $this->membre($this->lyon2, RoleMagasin::Vendeur, [PermissionRegistry::FACTURE_ACHAT_VIEW, PermissionRegistry::FACTURE_ACHAT_CREER, PermissionRegistry::FOURNISSEUR_VIEW]);
         $this->dansLeMagasin($this->lyon2, $vendeur);
 
         Livewire::test(CreateFactureAchat::class)

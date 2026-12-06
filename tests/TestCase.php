@@ -6,6 +6,7 @@ use App\Domain\Achats\Actions\CreerAvoirFournisseurAction;
 use App\Domain\Achats\Actions\CreerFactureAchatAction;
 use App\Domain\Achats\Actions\EmettreAvoirFournisseurAction;
 use App\Domain\Achats\Actions\ValiderFactureAchatAction;
+use App\Domain\Achats\Enums\SourceFactureAchat;
 use App\Domain\Achats\Events\AvoirFournisseurEmis;
 use App\Domain\Achats\Events\FactureAchatValidee;
 use App\Domain\Achats\Models\AvoirFournisseur;
@@ -2263,8 +2264,9 @@ abstract class TestCase extends BaseTestCase
      * sans suivi de stock, une ligne de $quantite articles à $prixUnitaireHt
      * HT (TVA 20 %), au nom du responsable de test du magasin, validé ou
      * laissé en brouillon ; $dateFacture est la date de la facture du
-     * fournisseur, aucune pour un achat reçu sans date. Le contexte d'avant
-     * est rétabli ensuite.
+     * fournisseur ; sans elle, l'achat est reçu par l'API, seul canal où une
+     * facture d'achat peut ne pas en porter. Le contexte d'avant est rétabli
+     * ensuite.
      */
     protected function achatChez(Magasin $magasin, Fournisseur $fournisseur, string $prixUnitaireHt, ?string $dateFacture = '2026-10-01', bool $valide = true, int $quantite = 1): FactureAchat
     {
@@ -2275,7 +2277,7 @@ abstract class TestCase extends BaseTestCase
                 $auteur,
                 $fournisseur,
                 [['produit_id' => $produit->id, 'quantite' => $quantite, 'prix_unitaire_ht' => $prixUnitaireHt]],
-                $dateFacture === null ? [] : ['date_facture' => $dateFacture],
+                $dateFacture === null ? ['source' => SourceFactureAchat::Api] : ['date_facture' => $dateFacture],
             );
 
             return $valide ? app(ValiderFactureAchatAction::class)->handle($auteur, $achat) : $achat;

@@ -174,7 +174,7 @@ class FournisseurResource extends Resource
     public static function table(Table $table): Table
     {
         return $table
-            ->modifyQueryUsing(fn (Builder $fournisseurs): Builder => self::voitLesAchats() ? self::avecLeDernierAchatIci($fournisseurs) : $fournisseurs)
+            ->modifyQueryUsing(fn (Builder $query): Builder => self::voitLesAchats() ? self::avecLeDernierAchatIci($query) : $query)
             ->columns([
                 Tables\Columns\TextColumn::make('nom')->rechercheSansAccents()->sortable(),
                 Tables\Columns\TextColumn::make('siret')->label('SIRET')->rechercheSansAccents(),

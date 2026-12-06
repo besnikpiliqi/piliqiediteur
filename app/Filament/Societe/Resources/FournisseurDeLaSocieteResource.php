@@ -209,7 +209,7 @@ class FournisseurDeLaSocieteResource extends RessourceDuPanneauSociete
     public static function table(Table $table): Table
     {
         return $table
-            ->modifyQueryUsing(fn (Builder $fournisseurs): Builder => self::avecLesLecturesDeLaPortee($fournisseurs))
+            ->modifyQueryUsing(fn (Builder $query): Builder => self::avecLesLecturesDeLaPortee($query))
             ->columns([
                 Tables\Columns\TextColumn::make('nom')->label('Nom')->rechercheSansAccents()->sortable(),
                 Tables\Columns\TextColumn::make('siret')->label('SIRET')->rechercheSansAccents()->placeholder('–'),

@@ -42,6 +42,13 @@ use Tests\TestCase;
  *   pour un responsable, aucune dans un magasin qu'il n'ouvre pas ;
  * - aucune fiche ni aucun document d'un autre magasin, ou d'une autre
  *   société, ne se lit depuis son magasin, ni ne s'ouvre, ni ne se modifie ;
+ * - les fournisseurs appartiennent à la société (décision de l'éditeur du
+ *   06/12/2026) : ceux de sa société se lisent depuis chacun de ses
+ *   magasins, s'y ouvrent et s'y modifient exactement quand les cases de
+ *   la consultation et de la modification des fournisseurs sont parmi les
+ *   autorisations que le cas lui donne dans ce magasin ; aucun fournisseur
+ *   de l'autre société ne se lit, ne s'ouvre ni ne se modifie depuis un
+ *   magasin de la sienne, ni l'inverse ;
  * - dans un magasin qu'il n'ouvre pas, il ne voit rien et ne crée rien ;
  * - dans un magasin qu'il ouvre, il voit une liste, et crée une fiche, un
  *   devis ou une facture d'achat, exactement quand la case correspondante
@@ -77,8 +84,11 @@ class DroitsEtIsolationAuHasardTest extends TestCase
     /** @var list<Magasin> les deux magasins de la société, puis celui de l'autre société */
     private array $magasins;
 
-    /** @var array<int, list<Model>> par magasin, une fiche ou un document de chaque modèle qui en a un */
+    /** @var array<int, list<Model>> par magasin, une fiche ou un document de chaque modèle qui en a un, hors des fournisseurs */
     private array $fiches = [];
+
+    /** @var array<int, list<Fournisseur>> par société, les fournisseurs créés depuis chacun de ses magasins */
+    private array $fournisseurs = [];
 
     /** Le jour du cas, compté depuis le 14 octobre 2026. */
     private int $jour = 0;
@@ -98,8 +108,9 @@ class DroitsEtIsolationAuHasardTest extends TestCase
                 $client = Client::factory()->create();
                 $produit = Produit::factory()->create(['prix_vente_ttc' => '10.00', 'taux_tva' => 20, 'suivi_stock' => false]);
                 $vente = self::vendreAuComptant(self::responsableDeTest($magasin), $client, [['produit_id' => $produit->getKey(), 'quantite' => 1]]);
+                $this->fournisseurs[$magasin->societe_id][] = Fournisseur::factory()->create();
 
-                return [$client, Fournisseur::factory()->create(), $produit, $vente, $vente->allocationsPaiement()->firstOrFail()->paiement()->firstOrFail()];
+                return [$client, $produit, $vente, $vente->allocationsPaiement()->firstOrFail()->paiement()->firstOrFail()];
             });
         }
     }
@@ -155,6 +166,22 @@ class DroitsEtIsolationAuHasardTest extends TestCase
                                 $this->assertFalse($fiche::query()->whereKey($fiche->getKey())->exists(), $fiche::class.' d\'un autre magasin se lit depuis '.$autre->nom.'.');
                                 $this->assertFalse($compte->can('view', $fiche), $fiche::class.' d\'un autre magasin s\'ouvre depuis '.$autre->nom.'.');
                                 $this->assertFalse($compte->can('update', $fiche), $fiche::class.' d\'un autre magasin se modifie depuis '.$autre->nom.'.');
+                            }
+                        }
+
+                        foreach ($this->fournisseurs as $societeDesFournisseurs => $fournisseurs) {
+                            foreach ($fournisseurs as $fournisseur) {
+                                if ($societeDesFournisseurs !== $autre->societe_id) {
+                                    $this->assertFalse(Fournisseur::query()->whereKey($fournisseur->getKey())->exists(), 'Un fournisseur d\'une autre société se lit depuis '.$autre->nom.'.');
+                                    $this->assertFalse($compte->can('view', $fournisseur), 'Un fournisseur d\'une autre société s\'ouvre depuis '.$autre->nom.'.');
+                                    $this->assertFalse($compte->can('update', $fournisseur), 'Un fournisseur d\'une autre société se modifie depuis '.$autre->nom.'.');
+
+                                    continue;
+                                }
+
+                                $this->assertTrue(Fournisseur::query()->whereKey($fournisseur->getKey())->exists(), 'Un fournisseur de la société ne se lit pas depuis '.$autre->nom.'.');
+                                $this->assertSame($ouvre && in_array(PermissionRegistry::FOURNISSEUR_VIEW, $autorisations, true), $compte->can('view', $fournisseur), 'L\'ouverture d\'un fournisseur de la société depuis '.$autre->nom.' ne suit pas la case '.PermissionRegistry::FOURNISSEUR_VIEW.'.');
+                                $this->assertSame($ouvre && in_array(PermissionRegistry::FOURNISSEUR_UPDATE, $autorisations, true), $compte->can('update', $fournisseur), 'La modification d\'un fournisseur de la société depuis '.$autre->nom.' ne suit pas la case '.PermissionRegistry::FOURNISSEUR_UPDATE.'.');
                             }
                         }
                     });

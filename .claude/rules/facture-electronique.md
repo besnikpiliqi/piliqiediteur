@@ -18,7 +18,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - chaque magasin ne voit que les factures qui lui sont attribuées, une facture n'est jamais importée dans deux magasins, et chaque attribution ou correction est journalisée ;
     - refuser ou contester une facture reçue : au propriétaire et aux administrateurs autorisés.
   - Import d'une facture reçue :
-    - seule une facture reçue de marchandises, dans une société qui a des articles, s'importe en brouillon de facture d'achat : l'entrée en stock reste une validation manuelle, un produit inconnu est créé, les cas non gérés (quantités décimales, unités de poids ou de volume, remises de pied de facture) passent en saisie manuelle ; un fournisseur est reconnu par son SIRET ;
+    - seule une facture reçue de marchandises, dans une société qui a des articles, s'importe en brouillon de facture d'achat : l'entrée en stock reste une validation manuelle, un produit inconnu est créé, les cas non gérés (quantités décimales, unités de poids ou de volume, remises de pied de facture) passent en saisie manuelle ; un fournisseur est reconnu par son SIRET parmi les fournisseurs de la société ;
     - une facture reçue de frais (loyer, énergie, honoraires…), et toute facture reçue par une société de services, ne crée jamais de produit ni d'entrée en stock : elle reste une facture reçue, à consulter, refuser ou contester, puis à comptabiliser à l'étape 5.
   - Encaissement des services :
     - le statut « encaissée » d'une facture de services part à chaque paiement, avec le montant et la date, sauf option pour les débits ;

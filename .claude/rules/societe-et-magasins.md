@@ -40,7 +40,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - Elle porte aussi les réglages fiscaux communs : régime de TVA (réel normal, déclaration mensuelle ou trimestrielle (CA3), ou franchise en base ; le régime simplifié n'existe plus depuis le 1er janvier 2027 (loi n° 2025-127 du 14/02/2025, art. 38) et est retiré de PILIQI sans transition), option pour les débits, mois de fin d'exercice.
     - Chaque changement d'un réglage qui touche la conformité s'inscrit au journal des événements de chacun de ses magasins.
   - Magasins :
-    - Chacun garde sa caisse, ses stocks, ses ventes, ses factures, ses clients, ses produits, ses fournisseurs, son équipe et ses paramètres locaux (coordonnées, références d'acheteur, barème, relances, échéance et mentions des factures) ; aucun n'a de privilège sur les autres, un établissement principal peut seulement être indiqué.
+    - Chacun garde sa caisse, ses stocks, ses ventes, ses factures, ses clients, ses produits, son équipe et ses paramètres locaux (coordonnées, références d'acheteur, barème, relances, échéance et mentions des factures) ; les fournisseurs sont ceux de la société (voir « Clients, produits, fournisseurs ») ; aucun n'a de privilège sur les autres, un établissement principal peut seulement être indiqué.
     - Il a un code court, unique dans la société, définitif dès son premier document, inséré dans tous ses numéros (FAC-LYON1-2026-000001).
     - Un retour ou un paiement se fait dans le magasin qui a vendu ; aucun transfert de marchandises entre magasins.
   - SIREN : il ne change jamais.

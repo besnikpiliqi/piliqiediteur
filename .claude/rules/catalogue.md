@@ -31,8 +31,10 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Un produit se cherche aussi par son code-barres scanné.
   - Toute l'équipe qui en a le droit crée un client depuis la vente, dans une fenêtre, sans la quitter.
   - Fournisseurs : un fournisseur facture la société, qui fait livrer l'achat à l'un de ses magasins ; il appartient donc à la société (`BelongsToSociete`), jamais à un magasin, et se propose de lui-même dans chacun de ses magasins.
-    - Toute personne autorisée à gérer les fournisseurs dans un magasin crée la fiche, y compris à la saisie d'un achat, et la modifie, pour toute la société ; chaque création et chaque modification s'inscrit au journal d'audit.
+    - Toute personne autorisée à gérer les fournisseurs dans un magasin crée la fiche, y compris à la saisie d'un achat, et la modifie, pour toute la société ; elle ne l'archive ni ne la restaure jamais. Chaque création, modification, archivage et restauration s'inscrit au journal d'audit.
+    - La page « Fournisseurs » de l'espace de la société, pour le propriétaire et l'administrateur coché « Gérer les fournisseurs de la société », crée, modifie, archive et restaure les fiches ; elle montre les achats et avoirs de chaque magasin, ceux des seuls magasins de sa portée pour un administrateur. Seule elle archive et restaure.
+    - Un fournisseur archivé n'est plus proposé dans aucun magasin ; un achat en brouillon chez lui ne se valide plus avant sa restauration, avec une alerte claire qui ne nomme personne.
     - Le SIRET d'un fournisseur est unique dans la société.
-    - Dans un magasin, la fiche d'un fournisseur montre son identité et les seuls achats et avoirs fournisseur de ce magasin : rien ne dit qu'un autre magasin achète chez lui. Le propriétaire voit tout depuis l'espace de la société.
+    - Dans un magasin, la fiche d'un fournisseur montre son identité et les seuls achats et avoirs fournisseur de ce magasin, sans l'auteur ni le magasin de sa création ou de sa dernière modification : rien ne dit qu'un autre magasin achète chez lui.
     - Les produits, leur stock, leur coût moyen et leur prix de vente restent ceux de chaque magasin.
     - Une société sans magasin n'achète rien et n'a aucune fiche de fournisseur ; ses fiches naissent avec les achats de son premier magasin.

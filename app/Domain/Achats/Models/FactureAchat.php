@@ -5,6 +5,7 @@ namespace App\Domain\Achats\Models;
 use App\Domain\Achats\Enums\SourceFactureAchat;
 use App\Domain\Achats\Enums\StatutAvoirFournisseur;
 use App\Domain\Achats\Enums\StatutFactureAchat;
+use App\Domain\Achats\Services\CopieFournisseur;
 use App\Domain\Calendrier\Casts\Instant;
 use App\Domain\Calendrier\Casts\JourCivil;
 use App\Domain\Catalogue\Models\Produit;
@@ -13,6 +14,7 @@ use App\Domain\Facturation\Services\CalculateurLigne;
 use App\Domain\Tenancy\Concerns\BelongsToMagasin;
 use App\Domain\Tenancy\Concerns\FigeLeNomDeSesAuteurs;
 use App\Domain\Tenancy\Concerns\PorteLaSocieteDeSonMagasin;
+use App\Domain\Tenancy\Support\ValeurRequise;
 use Database\Factories\FactureAchatFactory;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
@@ -59,10 +61,11 @@ class FactureAchat extends Model
     protected $table = 'factures_achat';
 
     // numero, rang_validation, repere_grand_livre, statut,
-    // date_validation, totaux, tva_a_verifier, piece_manquante : jamais
-    // en mass assignment,
-    // uniquement via ConstructeurLigneAchat, TvaDuFournisseur,
-    // ValiderFactureAchatAction et PiecesDuFournisseur.
+    // date_validation, totaux, tva_a_verifier, piece_manquante et
+    // l'identité figée du fournisseur (fournisseur_*) : jamais en mass
+    // assignment, uniquement via ConstructeurLigneAchat, TvaDuFournisseur,
+    // ValiderFactureAchatAction, figerLeFournisseur() et
+    // PiecesDuFournisseur.
     protected $fillable = [
         'fournisseur_id',
         'numero_fournisseur',
@@ -156,6 +159,50 @@ class FactureAchat extends Model
     public function fournisseur(): BelongsTo
     {
         return $this->belongsTo(Fournisseur::class)->withTrashed();
+    }
+
+    /**
+     * Copie l'identité de ce fournisseur, la fiche que l'action a relue
+     * sous un verrou partagé, sur la facture d'achat : à sa validation (voir
+     * ValiderFactureAchatAction), et à la correction d'un achat validé qui
+     * change de fournisseur (voir ModifierFactureAchatAction), dans la même
+     * sauvegarde que son statut ou son fournisseur. La base refuse une
+     * copie qui n'égale pas la fiche de son fournisseur, puis toute autre
+     * écriture de la copie (voir GardesDeLIdentiteDuFournisseur).
+     */
+    public function figerLeFournisseur(Fournisseur $fournisseur): void
+    {
+        $colonnes = [];
+
+        foreach (CopieFournisseur::depuisFournisseur($fournisseur)->enTableau() as $champ => $valeur) {
+            $colonnes["fournisseur_{$champ}"] = $valeur;
+        }
+
+        $this->forceFill($colonnes);
+    }
+
+    /**
+     * Le fournisseur que la facture d'achat imprime et déclare : sa copie
+     * figée une fois validée, jamais la fiche, qu'un magasin de la société
+     * ou l'espace de la société a pu modifier depuis ; la fiche tant
+     * qu'elle est un brouillon.
+     */
+    public function copieFournisseur(): CopieFournisseur
+    {
+        if ($this->statut !== StatutFactureAchat::Validee) {
+            return CopieFournisseur::depuisFournisseur(ValeurRequise::de($this->fournisseur, 'le fournisseur du brouillon de facture d\'achat'));
+        }
+
+        return new CopieFournisseur(
+            nom: ValeurRequise::de($this->fournisseur_nom, 'le nom figé du fournisseur de la facture d\'achat validée'),
+            siret: $this->fournisseur_siret,
+            numeroTva: $this->fournisseur_numero_tva,
+            adresse: $this->fournisseur_adresse,
+            complementAdresse: $this->fournisseur_complement_adresse,
+            codePostal: $this->fournisseur_code_postal,
+            ville: $this->fournisseur_ville,
+            pays: ValeurRequise::de($this->fournisseur_pays, 'le pays figé du fournisseur de la facture d\'achat validée'),
+        );
     }
 
     /**

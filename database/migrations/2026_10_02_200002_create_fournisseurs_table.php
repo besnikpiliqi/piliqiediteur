@@ -1,6 +1,7 @@
 <?php
 
 use App\Domain\Cabinets\Support\GardesDesCabinets;
+use App\Domain\CaisseSecurisee\Support\DeclencheursDeProtection;
 use Illuminate\Database\Migrations\Migration;
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Support\Facades\Schema;
@@ -14,7 +15,7 @@ return new class extends Migration
             // Un fournisseur facture la société, qui fait livrer l'achat à
             // l'un de ses magasins : il appartient à la société, jamais à
             // un magasin, et se propose dans chacun d'eux (voir
-            // Fournisseur).
+            // Fournisseur). Sa société ne change jamais (voir plus bas).
             $table->foreignId('societe_id')->constrained('societes')->restrictOnDelete();
             $table->string('nom', 150);
             // SIRET (établissement précis), pas SIREN : unique dans la
@@ -54,9 +55,10 @@ return new class extends Migration
             // Un fournisseur ne se supprime pas : il s'archive, ses factures
             // et ses produits le gardent, et il se restaure, seulement dans
             // l'espace de la société, jamais dans un magasin : la base
-            // refuse tout changement de cette date qui ne s'écrit pas hors
-            // d'un magasin au nom du propriétaire ou d'un administrateur
-            // actif coché « Gérer les fournisseurs de la société » (voir
+            // refuse une fiche qui naît archivée, et tout changement de
+            // cette date qui ne s'écrit pas hors d'un magasin au nom du
+            // propriétaire ou d'un administrateur actif coché « Gérer les
+            // fournisseurs de la société » (voir
             // GardesDesCabinets::FOURNISSEURS_ARCHIVES_PAR_LA_SOCIETE et
             // GererLesFournisseursDeLaSocieteAction).
             $table->softDeletes();
@@ -76,6 +78,13 @@ return new class extends Migration
         GardesDesCabinets::poserLesMagasinsOuverts('fournisseurs');
         GardesDesCabinets::poser(GardesDesCabinets::FOURNISSEURS_HORS_D_UN_MAGASIN);
         GardesDesCabinets::poser(GardesDesCabinets::FOURNISSEURS_ARCHIVES_PAR_LA_SOCIETE);
+
+        // Une fiche reste pour toujours celle de sa société : la base
+        // refuse tout changement de societe_id, même par une requête qui
+        // ne passe pas par le modèle, et même pour une fiche qu'aucun
+        // achat, aucun produit ni aucun magasin d'écriture ne rattache
+        // encore à sa société par une clé composée.
+        DeclencheursDeProtection::colonneFigee('fournisseurs', 'societe_id');
     }
 
     public function down(): void
@@ -84,5 +93,6 @@ return new class extends Migration
         GardesDesCabinets::retirer(GardesDesCabinets::FOURNISSEURS_HORS_D_UN_MAGASIN);
         GardesDesCabinets::retirerLesMagasinsOuverts('fournisseurs');
         Schema::dropIfExists('fournisseurs');
+        DeclencheursDeProtection::retirerLaColonneFigee('fournisseurs', 'societe_id');
     }
 };

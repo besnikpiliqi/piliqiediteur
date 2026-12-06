@@ -2,13 +2,13 @@
 
 namespace Tests\Feature\Filament;
 
+use App\Domain\Authorization\PermissionRegistry;
 use App\Domain\Contacts\Actions\ArchiverUneFicheAction;
 use App\Domain\Contacts\Actions\ModifierUneFicheAction;
 use App\Domain\Contacts\Models\Fournisseur;
 use App\Domain\Contacts\Support\DoublonDUneFiche;
 use App\Domain\Tenancy\Enums\RoleMagasin;
 use App\Domain\Tenancy\Models\Magasin;
-use App\Domain\Tenancy\Services\TenantContext;
 use App\Filament\App\Resources\FournisseurResource;
 use App\Filament\App\Resources\FournisseurResource\Pages\CreateFournisseur;
 use App\Filament\App\Resources\FournisseurResource\Pages\EditFournisseur;
@@ -81,7 +81,7 @@ class FournisseurResourceTest extends TestCase
     public function test_le_siret_d_un_fournisseur_archive_est_refuse(): void
     {
         $this->connecterLeProprietaire();
-        Fournisseur::factory()->trashed()->create(['siret' => '12121212000012']);
+        $this->archiverLeFournisseurDeLaSociete(Fournisseur::factory()->create(['siret' => '12121212000012']));
 
         Livewire::test(CreateFournisseur::class)
             ->fillForm(['nom' => 'Grossiste B', 'siret' => '12121212000012'])
@@ -225,7 +225,7 @@ class FournisseurResourceTest extends TestCase
     {
         [$lyon1, $lyon2] = $this->lyonEtSesDeuxMagasins();
         $this->fournisseurCreeDans($lyon1, ['siret' => '12121212000012']);
-        app(TenantContext::class)->runAs($lyon1, fn (): Fournisseur => Fournisseur::factory()->trashed()->create(['siret' => '98765432100019']));
+        $this->archiverLeFournisseurDeLaSociete($this->fournisseurCreeDans($lyon1, ['siret' => '98765432100019']));
         $propre = $this->fournisseurCreeDans($lyon2, ['siret' => null, 'nom' => 'Grossiste de Lyon 2']);
         $this->dansLeMagasin($lyon2, $this->proprietaireDe($lyon2));
 
@@ -291,6 +291,41 @@ class FournisseurResourceTest extends TestCase
         $modifiee = Fournisseur::query()->findOrFail($fiche->id);
         $this->assertSame(['0400000000', $lyon1->id, $lyon2->id], [$modifiee->telephone, $modifiee->cree_dans_magasin_id, $modifiee->modifie_dans_magasin_id]);
         $this->assertNotSoftDeleted($fiche);
+    }
+
+    /**
+     * La page de modification ne garde dans son état, que le navigateur lit
+     * (wire:snapshot), que les champs de la fiche : une fiche créée puis
+     * modifiée dans « Lyon 1 » par deux de ses responsables, ouverte dans
+     * « Lyon 2 » par un responsable ou par un vendeur qui gère les
+     * fournisseurs, ne dit ni ses auteurs, ni leurs noms, ni « Lyon 1 », ni
+     * son identifiant, ni les dates de ses écritures. La correction du
+     * vendeur s'enregistre, au nom de « Lyon 2 », sans rien perdre de la
+     * fiche.
+     */
+    public function test_la_page_de_modification_ne_garde_ni_les_auteurs_ni_le_magasin_des_ecritures_de_la_fiche(): void
+    {
+        [$lyon1, $lyon2] = $this->lyonEtSesDeuxMagasins();
+        $fiche = $this->fournisseurCreePar($this->membre($lyon1, RoleMagasin::Responsable, null, ['name' => 'Odile Marchand']), $lyon1, ['nom' => 'Grossiste Lyonnais', 'pays' => 'FR']);
+        $this->fournisseurModifiePar($this->membre($lyon1, RoleMagasin::Responsable, null, ['name' => 'Victor Renaud']), $lyon1, $fiche, ['telephone' => '04 72 00 00 00']);
+        $vendeur = $this->membre($lyon2, RoleMagasin::Vendeur, [PermissionRegistry::FOURNISSEUR_VIEW, PermissionRegistry::FOURNISSEUR_UPDATE]);
+
+        foreach ([$this->responsable($lyon2), $vendeur] as $compte) {
+            $this->dansLeMagasin($lyon2, $compte);
+            $page = Livewire::test(EditFournisseur::class, ['record' => $fiche->getRouteKey()])
+                ->assertSuccessful()
+                ->assertFormSet(['nom' => 'Grossiste Lyonnais', 'telephone' => '04 72 00 00 00']);
+
+            $this->assertQueLaPageNeGardeQueLesChampsDuFournisseur($page, [$lyon1->id], ['Odile Marchand', 'Victor Renaud', 'Lyon 1']);
+        }
+
+        $page->fillForm(['ville' => 'Villeurbanne'])->call('save')->assertHasNoFormErrors();
+
+        $modifiee = Fournisseur::query()->findOrFail($fiche->id);
+        $this->assertSame(
+            ['Villeurbanne', 'Grossiste Lyonnais', '04 72 00 00 00', $lyon1->id, $lyon2->id, $vendeur->id],
+            [$modifiee->ville, $modifiee->nom, $modifiee->telephone, $modifiee->cree_dans_magasin_id, $modifiee->modifie_dans_magasin_id, $modifiee->modifie_par],
+        );
     }
 
     /**
@@ -383,7 +418,8 @@ class FournisseurResourceTest extends TestCase
     {
         $this->connecterLeProprietaire();
         $actif = Fournisseur::factory()->create();
-        $archive = Fournisseur::factory()->trashed()->create();
+        $archive = Fournisseur::factory()->create();
+        $this->archiverLeFournisseurDeLaSociete($archive);
 
         $page = Livewire::test(ListFournisseurs::class)
             ->assertCanSeeTableRecords([$actif])
@@ -413,7 +449,9 @@ class FournisseurResourceTest extends TestCase
         ]);
         $this->actingAs($observateur);
         Filament::setTenant($magasin);
-        $fournisseur = Fournisseur::factory()->trashed()->create();
+        $creee = Fournisseur::factory()->create();
+        $this->archiverLeFournisseurDeLaSociete($creee);
+        $fournisseur = Fournisseur::withTrashed()->findOrFail($creee->id);
 
         Livewire::test(ListFournisseurs::class)
             ->assertCanNotSeeTableRecords([$fournisseur])

@@ -174,22 +174,7 @@ class FournisseurResource extends Resource
     public static function table(Table $table): Table
     {
         return $table
-            // Le jour du dernier achat validé dans ce magasin se lit dans la
-            // liste seulement (MagasinScope limite la sous-requête au magasin
-            // actif) : la fiche ouverte pour sa modification n'en porte
-            // jamais rien.
-            ->modifyQueryUsing(fn (Builder $fournisseurs): Builder => $fournisseurs
-                ->addSelect([
-                    'fournisseurs.*',
-                    'dernier_achat_date_facture' => FactureAchat::query()->selectRaw('max(date_facture)')
-                        ->whereColumn('factures_achat.fournisseur_id', 'fournisseurs.id')
-                        ->where('statut', StatutFactureAchat::Validee),
-                    'dernier_achat_valide_le' => FactureAchat::query()->selectRaw('max(date_validation)')
-                        ->whereColumn('factures_achat.fournisseur_id', 'fournisseurs.id')
-                        ->where('statut', StatutFactureAchat::Validee)
-                        ->whereNull('date_facture'),
-                ])
-                ->withCasts(['dernier_achat_valide_le' => Instant::class]))
+            ->modifyQueryUsing(fn (Builder $fournisseurs): Builder => self::voitLesAchats() ? self::avecLeDernierAchatIci($fournisseurs) : $fournisseurs)
             ->columns([
                 Tables\Columns\TextColumn::make('nom')->rechercheSansAccents()->sortable(),
                 Tables\Columns\TextColumn::make('siret')->label('SIRET')->rechercheSansAccents(),
@@ -197,7 +182,8 @@ class FournisseurResource extends Resource
                 Tables\Columns\TextColumn::make('telephone')->label('Téléphone'),
                 Tables\Columns\TextColumn::make('dernier_achat')
                     ->label('Dernier achat ici')
-                    ->state(fn (Fournisseur $record): ?string => self::dernierAchatIci($record))
+                    ->visible(fn (): bool => self::voitLesAchats())
+                    ->state(fn (Fournisseur $record): ?string => self::voitLesAchats() ? self::dernierAchatIci($record) : null)
                     ->placeholder('–'),
             ])
             ->defaultSort('nom')
@@ -205,6 +191,42 @@ class FournisseurResource extends Resource
                 Tables\Actions\ViewAction::make(),
                 Tables\Actions\EditAction::make(),
             ]);
+    }
+
+    /**
+     * Le compte connecté voit-il les factures d'achat du magasin : seul
+     * celui-là lit, dans la liste, le jour du dernier achat validé ici (la
+     * colonne et ses sous-requêtes) ; un compte qui voit les fournisseurs
+     * sans voir les achats (un vendeur, un compte d'un cabinet à qui le
+     * client n'accorde pas les achats) n'en lit rien.
+     */
+    private static function voitLesAchats(): bool
+    {
+        return CompteConnecte::exiger()->can('viewAny', FactureAchat::class);
+    }
+
+    /**
+     * Le jour du dernier achat validé dans ce magasin, lu avec la liste
+     * seulement (MagasinScope limite les sous-requêtes au magasin actif) :
+     * la fiche ouverte pour sa modification n'en porte jamais rien.
+     *
+     * @param  Builder<Fournisseur>  $fournisseurs
+     * @return Builder<Fournisseur>
+     */
+    private static function avecLeDernierAchatIci(Builder $fournisseurs): Builder
+    {
+        return $fournisseurs
+            ->addSelect([
+                'fournisseurs.*',
+                'dernier_achat_date_facture' => FactureAchat::query()->selectRaw('max(date_facture)')
+                    ->whereColumn('factures_achat.fournisseur_id', 'fournisseurs.id')
+                    ->where('statut', StatutFactureAchat::Validee),
+                'dernier_achat_valide_le' => FactureAchat::query()->selectRaw('max(date_validation)')
+                    ->whereColumn('factures_achat.fournisseur_id', 'fournisseurs.id')
+                    ->where('statut', StatutFactureAchat::Validee)
+                    ->whereNull('date_facture'),
+            ])
+            ->withCasts(['dernier_achat_valide_le' => Instant::class]);
     }
 
     /**
@@ -235,7 +257,7 @@ class FournisseurResource extends Resource
         return $infolist->schema([
             ...self::blocsDeLIdentite(),
             InfolistSection::make('Achats dans ce magasin')
-                ->visible(fn (): bool => CompteConnecte::exiger()->can('viewAny', FactureAchat::class))
+                ->visible(fn (): bool => self::voitLesAchats())
                 ->schema([
                     TableauEntry::make('achats_dans_ce_magasin')
                         ->hiddenLabel()
@@ -261,7 +283,8 @@ class FournisseurResource extends Resource
                             'numero' => 'Total des avoirs émis',
                             'ht' => self::euros(self::lire($record)['total_avoirs_ht']),
                             'ttc' => self::euros(self::lire($record)['total_avoirs_ttc']),
-                        ]),
+                        ])
+                        ->lignesDInformation(fn (Fournisseur $record): array => self::lire($record)['avoirs'] === [] ? [] : [['numero' => 'Les brouillons ne comptent pas dans le total.']]),
                 ]),
         ]);
     }

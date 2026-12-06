@@ -220,7 +220,8 @@ class ProduitResourceTest extends TestCase
         $lyon2 = $this->ouvrirUnAutreMagasin($lyon1, ['nom' => 'Lyon 2']);
         $marseille = $this->ouvrirUneSociete(['nom' => 'Marseille']);
         $actif = $this->fournisseurCreeDans($lyon1, ['nom' => 'Grossiste du Sud']);
-        $archive = app(TenantContext::class)->runAs($lyon1, fn (): Fournisseur => Fournisseur::factory()->trashed()->create(['nom' => 'Grossiste fermé']));
+        $archive = $this->fournisseurCreeDans($lyon1, ['nom' => 'Grossiste fermé']);
+        $this->archiverLeFournisseurDeLaSociete($archive);
         $deLyon1Seulement = $this->fournisseurCreeDans($lyon1, ['nom' => 'Grossiste de Lyon 1']);
         $this->fournisseurCreeDans($lyon1, ['nom' => 'Grossiste sans produit']);
         $deMarseille = $this->fournisseurCreeDans($marseille, ['nom' => 'Grossiste Marseillais']);

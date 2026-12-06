@@ -25,7 +25,9 @@ use Barryvdh\DomPDF\PDF as PdfDocument;
  * ArchiveDesDocuments) : marquée « Saisie PILIQI — l'original est la
  * facture du fournisseur » (ou sa note d'avoir), elle n'est pas le
  * document du fournisseur, seulement ce que le magasin en a saisi : le
- * fournisseur, notre numéro et le sien, sa date, chaque ligne (référence,
+ * fournisseur, tel que la facture d'achat l'a figé à sa validation, jamais
+ * tel que sa fiche est devenue (voir FactureAchat::copieFournisseur()),
+ * notre numéro et le sien, sa date, chaque ligne (référence,
  * désignation, quantité, PU HT tel qu'il est enregistré, taux, HT), la
  * TVA de chaque taux et les totaux, tels qu'ils sont enregistrés, et sa
  * marque « TVA à vérifier ». Une vraie page A4 en portrait (voir
@@ -61,7 +63,6 @@ class FicheDeSaisiePdfGenerator
         $emetteur = Emetteur::duMagasin($magasin);
         $estUneFacture = $document instanceof FactureAchat;
         $factureAchat = $document instanceof FactureAchat ? $document : ValeurRequise::de($document->factureAchat, 'la facture d\'achat de l\'avoir fournisseur');
-        $fournisseur = ValeurRequise::de($factureAchat->fournisseur, 'le fournisseur de la facture d\'achat');
         $euros = fn (mixed $montant): string => $this->calculateur->enEuros($this->calculateur->enCentiemes($montant));
 
         return view('achats.fiche-de-saisie', [
@@ -77,7 +78,7 @@ class FicheDeSaisiePdfGenerator
                     : 'Émis le '.$calendrier->afficher(ValeurRequise::de($document->date_emission, 'la date d\'émission de l\'avoir fournisseur'), 'd/m/Y').' sur la facture d\'achat '.$factureAchat->numero,
                 $document->source->getLabel(),
             ])),
-            'fournisseur' => array_values(array_filter([$fournisseur->nom, filled($fournisseur->siret) ? 'SIRET '.$fournisseur->siret : null, filled($fournisseur->numero_tva) ? 'N° de TVA '.$fournisseur->numero_tva : null])),
+            'fournisseur' => $factureAchat->copieFournisseur()->lignesImprimees(),
             'lignes' => $document->lignes()->get()->map(fn (LigneAchat|LigneAvoirFournisseur $ligne): array => [
                 'reference' => $ligne->reference,
                 'description' => $ligne->description,

@@ -60,7 +60,7 @@ class FournisseurPolicyTest extends TestCase
     {
         $magasin = $this->ouvrirUneSociete(['nom' => 'Ma Boutique']);
         $membre = $this->membre($magasin, $role, $autorisations, ['name' => 'Membre', 'email' => 'membre@example.test']);
-        $fournisseur = Fournisseur::factory()->trashed()->create();
+        $fournisseur = $this->fournisseurArchive();
 
         $this->assertFalse($membre->can('restore', $fournisseur));
     }
@@ -74,7 +74,7 @@ class FournisseurPolicyTest extends TestCase
         $proprietaire = User::factory()->create();
         $this->ouvrirUneSociete(['nom' => 'Ma Boutique'], $proprietaire);
         $fournisseur = Fournisseur::factory()->create();
-        $archive = Fournisseur::factory()->trashed()->create();
+        $archive = $this->fournisseurArchive();
 
         $this->assertFalse($proprietaire->can('delete', $fournisseur));
         $this->assertFalse($proprietaire->can('deleteAny', Fournisseur::class));
@@ -92,7 +92,7 @@ class FournisseurPolicyTest extends TestCase
         $proprietaire = User::factory()->create();
         $this->ouvrirUneSociete(['nom' => 'Ma Boutique'], $proprietaire);
         $fournisseur = Fournisseur::factory()->create();
-        $archive = Fournisseur::factory()->trashed()->create();
+        $archive = $this->fournisseurArchive();
 
         $this->assertTrue($proprietaire->can('update', $fournisseur));
         $this->assertFalse($proprietaire->can('update', $archive));
@@ -134,5 +134,18 @@ class FournisseurPolicyTest extends TestCase
             'autorisations_affectations_autorisation_foreign',
         );
         $this->assertSame([PermissionRegistry::FOURNISSEUR_VIEW], $affectation->autorisations());
+    }
+
+    /**
+     * Un fournisseur de la société du magasin actif, créé dans ce magasin
+     * puis archivé depuis l'espace de la société (une fiche naît toujours
+     * active), relu archivé.
+     */
+    private function fournisseurArchive(): Fournisseur
+    {
+        $fournisseur = Fournisseur::factory()->create();
+        $this->archiverLeFournisseurDeLaSociete($fournisseur);
+
+        return Fournisseur::withTrashed()->findOrFail($fournisseur->id);
     }
 }

@@ -64,7 +64,14 @@ use LogicException;
  * la société seulement, et reste archivée : la modification n'écrit ni sa
  * date d'archivage ni son auteur d'archivage, et la base la laisse passer
  * parce que cette date ne change pas (voir
- * GardesDesCabinets::FOURNISSEURS_ARCHIVES_PAR_LA_SOCIETE).
+ * GardesDesCabinets::FOURNISSEURS_ARCHIVES_PAR_LA_SOCIETE). Une
+ * modification qui ne change rien de ce que retient le journal d'audit
+ * (aucune correction, ou des corrections qu'une autre personne a déjà
+ * faites) n'écrit rien, ni son auteur ni l'espace de la société : chaque
+ * écriture de la fiche hors d'un magasin a ainsi son entrée au journal
+ * d'audit de la société, au nom de son auteur, ce que vérifie la
+ * vérification de l'isolation de chaque nuit (voir
+ * ControlesDeLaBase::fichesEcritesHorsDUnMagasin()).
  */
 class GererLesFournisseursDeLaSocieteAction
 {
@@ -124,8 +131,14 @@ class GererLesFournisseursDeLaSocieteAction
             $lue->refuserUneCorrectionPerimee($relue, $corrections, self::REFUS_PERIMEE);
 
             $avant = $relue->only(Fournisseur::CHAMPS_AUDITES);
-            $this->operateur->pendant($compte, fn (): bool => $relue->noterSonAuteur($compte)->fill($corrections)->save());
-            $this->journalAudit->inscrireLesChangements(ActionAuditee::FournisseurModifie, $compte, null, $avant, $relue->only(Fournisseur::CHAMPS_AUDITES), $relue);
+            $apres = $relue->fill($corrections)->only(Fournisseur::CHAMPS_AUDITES);
+
+            if ($apres === $avant) {
+                return $relue;
+            }
+
+            $this->operateur->pendant($compte, fn (): bool => $relue->noterSonAuteur($compte)->save());
+            $this->journalAudit->inscrireLesChangements(ActionAuditee::FournisseurModifie, $compte, null, $avant, $apres, $relue);
 
             return $relue;
         });

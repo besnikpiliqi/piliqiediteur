@@ -6,31 +6,42 @@ use App\Console\Commands\VerifierLIsolation;
 use App\Domain\Achats\Actions\CreerFactureAchatAction;
 use App\Domain\Achats\Models\FactureAchat;
 use App\Domain\Authorization\AutorisationsSociete;
+use App\Domain\Authorization\PermissionRegistry;
 use App\Domain\Calendrier\Calendrier;
 use App\Domain\Catalogue\Models\Produit;
+use App\Domain\Contacts\Actions\GererLesFournisseursDeLaSocieteAction;
 use App\Domain\Contacts\Actions\ModifierUneFicheAction;
 use App\Domain\Contacts\Models\Client;
 use App\Domain\Contacts\Models\Fournisseur;
 use App\Domain\Facturation\Actions\CreerFactureAction;
 use App\Domain\Facturation\Actions\EmettreFactureAction;
 use App\Domain\Facturation\Models\Facture;
+use App\Domain\Tenancy\Actions\ChangerLeRoleDeSocieteAction;
+use App\Domain\Tenancy\Actions\ChangerStatutCompteAction;
+use App\Domain\Tenancy\Actions\ModifierAdministrateurAction;
+use App\Domain\Tenancy\Enums\ActionAuditee;
 use App\Domain\Tenancy\Enums\RoleMagasin;
-use App\Domain\Tenancy\Enums\RoleSociete;
+use App\Domain\Tenancy\Enums\StatutCompte;
+use App\Domain\Tenancy\Enums\TypeDActivite;
 use App\Domain\Tenancy\Isolation\ControlesDeLaBase;
 use App\Domain\Tenancy\Isolation\ControlesDeLApplication;
 use App\Domain\Tenancy\Isolation\ProblemeDIsolation;
 use App\Domain\Tenancy\Isolation\RapportDIsolation;
+use App\Domain\Tenancy\Isolation\ReglesDIsolation;
 use App\Domain\Tenancy\Isolation\SchemaDeLaBase;
 use App\Domain\Tenancy\Isolation\VerificationDeLIsolation;
 use App\Domain\Tenancy\Mail\AlerteEditeurMail;
 use App\Domain\Tenancy\Models\Magasin;
+use App\Domain\Tenancy\Models\Societe;
 use App\Domain\Tenancy\Services\TenantContext;
 use App\Domain\Tenancy\Support\FicheLue;
 use Carbon\CarbonInterval;
 use Closure;
+use Database\Factories\SocieteFactory;
 use Illuminate\Console\Scheduling\Event;
 use Illuminate\Console\Scheduling\Schedule;
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Query\Builder;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\Cache;
@@ -50,6 +61,13 @@ use Tests\TestCase;
 class VerificationDeLIsolationTest extends TestCase
 {
     use RefreshDatabase;
+
+    /**
+     * Ce que trouve le contrôle des fiches écrites hors d'un magasin quand
+     * l'écriture n'a pas son entrée au journal d'audit de la société, au
+     * nom de son auteur (voir ControlesDeLaBase::fichesEcritesHorsDUnMagasin()).
+     */
+    private const SANS_ENTREE = 'aucune entrée de cette écriture au journal d\'audit de la société, à son nom';
 
     public function test_deux_societes_justes_ne_donnent_aucun_probleme_et_le_code_0(): void
     {
@@ -373,50 +391,236 @@ class VerificationDeLIsolationTest extends TestCase
     }
 
     /**
-     * Une fiche écrite hors d'un magasin au nom d'un compte qui ne gère pas
-     * les fournisseurs de la société (un membre, un administrateur non
-     * coché, un compte d'une autre société) ou sans aucun compte est
-     * signalée par la base, une fois par colonne fautive ; la base la
+     * Une fiche écrite hors d'un magasin sans l'action de l'espace de la
+     * société est signalée par la base, une fois par colonne fautive : au
+     * nom d'un membre ou d'un administrateur non coché, que la base
      * refuserait (voir GardesDesCabinets::FOURNISSEURS_HORS_D_UN_MAGASIN),
-     * seule une écriture qui lève ses déclencheurs la produit.
+     * l'écriture n'a pu se faire qu'en levant ses déclencheurs et n'a
+     * aucune entrée à son nom au journal d'audit de la société ; au nom
+     * d'un compte d'une autre société ou d'aucun compte, elle l'est pour ce
+     * compte.
      */
     public function test_une_fiche_de_fournisseur_ecrite_hors_d_un_magasin_par_un_compte_qui_ne_les_gere_pas_est_signalee_par_la_base(): void
     {
+        $this->travelTo(self::aParis('2026-10-09 10:00:00'));
         [$premier, , $second, $partage] = $this->deuxSocietesAvecLeursFournisseurs();
         $membre = $this->membre($premier, RoleMagasin::Responsable, null, ['name' => 'Léa']);
         $administrateur = $this->administrateur($premier);
         $etranger = $this->proprietaireDe($second);
-        $this->assertSame([], $this->controlesDeLaBase()->fichesEcritesHorsDUnMagasin()->problemes());
+        $this->assertSame([], $this->fichesHorsDUnMagasin());
 
         foreach ([
-            [$membre->id, 'un compte de rôle « '.RoleSociete::Membre->value.' »'],
-            [$administrateur->id, 'un compte de rôle « '.RoleSociete::Administrateur->value.' »'],
-            [$etranger->id, 'un compte de rôle « '.RoleSociete::Proprietaire->value.' »'],
-            [null, 'un compte de rôle « aucun compte »'],
+            [$membre->id, self::SANS_ENTREE],
+            [$administrateur->id, self::SANS_ENTREE],
+            [$etranger->id, 'un compte d\'une autre société'],
+            [null, 'aucun compte'],
         ] as [$compte, $trouve]) {
             $this->sansSesDeclencheurs('fournisseurs', fn () => DB::table('fournisseurs')->where('id', $partage->id)->update(['modifie_par' => $compte, 'modifie_dans_magasin_id' => null]));
 
-            $problemes = $this->problemesDe($this->controlesDeLaBase()->fichesEcritesHorsDUnMagasin()->problemes());
-
-            $this->assertSame([['SQL', 'fournisseurs', (string) $partage->id, $trouve]], $problemes);
+            $this->assertSame([['SQL', 'fournisseurs', (string) $partage->id, $trouve]], $this->fichesHorsDUnMagasin());
         }
     }
 
     /**
-     * L'administrateur coché « Gérer les fournisseurs de la société » est un
-     * auteur permis hors d'un magasin ; décoché, il est signalé.
+     * Un auteur permis au moment de son écriture hors d'un magasin le
+     * reste : l'administrateur coché « Gérer les fournisseurs de la
+     * société » crée, modifie et archive depuis l'espace de la société,
+     * chaque écriture avec son entrée au journal d'audit ; décoché, puis
+     * devenu vendeur d'un magasin, puis suspendu, puis retiré, il ne fait
+     * signaler aucune de ses écritures, la garde de la base ayant contrôlé
+     * son droit au moment de chacune. Ce qui ne change jamais se contrôle
+     * chaque nuit : la même fiche au nom d'un compte d'une autre société,
+     * d'un compte d'un cabinet d'expertise comptable, d'un expert-comptable
+     * de la société ou d'aucun compte est signalée ; rendue à
+     * l'administrateur, elle ne l'est plus ; une fiche d'un cabinet, qui
+     * n'en a aucune, au nom d'un compte du cabinet, l'est pour chacun de
+     * ses deux auteurs.
      */
-    public function test_l_administrateur_coche_est_un_auteur_permis_hors_d_un_magasin_et_decoche_il_est_signale(): void
+    public function test_un_auteur_permis_au_moment_de_l_ecriture_le_reste_et_un_compte_hors_de_la_societe_un_cabinet_ou_un_expert_comptable_est_signale(): void
     {
+        $this->travelTo(self::aParis('2026-10-09 10:00:00'));
+        [$premier, , $second, $partage] = $this->deuxSocietesAvecLeursFournisseurs();
+        $societe = $premier->societe;
+        $proprietaire = $this->proprietaireDe($premier);
+        $administrateur = $this->administrateur($premier, null, [AutorisationsSociete::FOURNISSEURS_GERER], null, 'Administrateur coché');
+        $espace = app(GererLesFournisseursDeLaSocieteAction::class);
+
+        $creee = $espace->creer($administrateur, $societe, ['nom' => 'Grossiste de l\'administrateur', 'pays' => 'FR']);
+        $espace->modifier($administrateur, $societe, $partage, $this->ficheLueDansLaSociete($partage), ['telephone' => '0500000000']);
+        $espace->archiver($administrateur, $societe, $creee);
+        $this->assertSame([[false, $administrateur->id, null], [true, $administrateur->id, null]], [$this->archivageDe($partage), $this->archivageDe($creee)]);
+        $this->assertSame([], $this->fichesHorsDUnMagasin());
+
+        app(ModifierAdministrateurAction::class)->modifier($proprietaire, $administrateur, null, PermissionRegistry::modeleDeLAdministrateur(TypeDActivite::Commerce), []);
+        $this->assertFalse(DB::table('autorisations_societe')->where('user_id', $administrateur->id)->exists());
+        $this->assertSame([], $this->fichesHorsDUnMagasin());
+
+        app(ChangerLeRoleDeSocieteAction::class)->versMembre($proprietaire, $administrateur->refresh(), RoleMagasin::Vendeur, null, $premier->id);
+        $this->assertSame([], $this->fichesHorsDUnMagasin());
+
+        app(ChangerStatutCompteAction::class)->suspendre($proprietaire, $administrateur->refresh());
+        $this->assertSame([], $this->fichesHorsDUnMagasin());
+
+        app(ChangerStatutCompteAction::class)->retirer($proprietaire, $administrateur->refresh());
+        $this->assertSame(StatutCompte::Retire, $administrateur->refresh()->statut);
+        $this->assertSame([], $this->fichesHorsDUnMagasin());
+
+        $cabinet = $this->ouvrirUnCabinet(SocieteFactory::sirenFictif());
+        $collaborateur = $this->collaborateur($cabinet, 'Paul Lefevre');
+        $expert = $this->expertComptable($premier, 'Marc Petit');
+
+        foreach ([
+            [$this->proprietaireDe($second)->id, 'un compte d\'une autre société'],
+            [$collaborateur->id, 'un compte d\'une autre société'],
+            [$expert->id, 'un expert-comptable de la société'],
+            [null, 'aucun compte'],
+        ] as [$compte, $trouve]) {
+            $this->sansSesDeclencheurs('fournisseurs', fn () => DB::table('fournisseurs')->where('id', $partage->id)->update(['modifie_par' => $compte]));
+
+            $this->assertSame([['SQL', 'fournisseurs', (string) $partage->id, $trouve]], $this->fichesHorsDUnMagasin());
+        }
+
+        $this->sansSesDeclencheurs('fournisseurs', fn () => DB::table('fournisseurs')->where('id', $partage->id)->update(['modifie_par' => $administrateur->id]));
+        $this->assertSame([], $this->fichesHorsDUnMagasin());
+
+        $this->sansSesDeclencheurs('fournisseurs', fn () => DB::table('fournisseurs')->insert([
+            'societe_id' => $cabinet->id,
+            'nom' => 'Fournisseur du cabinet',
+            'pays' => 'FR',
+            'cree_par' => $collaborateur->id,
+            'modifie_par' => $collaborateur->id,
+            'created_at' => now(),
+            'updated_at' => now(),
+        ]));
+        $duCabinet = (string) DB::table('fournisseurs')->where('societe_id', $cabinet->id)->value('id');
+
+        $this->assertSame([
+            ['SQL', 'fournisseurs', $duCabinet, 'un compte d\'un cabinet d\'expertise comptable'],
+            ['SQL', 'fournisseurs', $duCabinet, 'un compte d\'un cabinet d\'expertise comptable'],
+        ], $this->fichesHorsDUnMagasin());
+    }
+
+    /**
+     * Même au nom du propriétaire, que la base accepte hors d'un magasin,
+     * une écriture de la fiche faite sans l'action de l'espace de la
+     * société n'a pas d'entrée à son nom au journal d'audit de la société
+     * et se signale : ni l'entrée de sa modification dans un magasin
+     * (chaîne de ce magasin), ni celle d'un autre compte (l'administrateur
+     * coché) ne comptent ; sa propre modification depuis l'espace de la
+     * société, avec son entrée, ne se signale pas. Une création hors d'un
+     * magasin sans son entrée se signale pour cree_par, sous la règle du
+     * journal des fiches.
+     */
+    public function test_une_ecriture_hors_d_un_magasin_sans_son_entree_au_journal_d_audit_est_signalee_meme_au_nom_du_proprietaire(): void
+    {
+        $this->travelTo(self::aParis('2026-10-09 10:00:00'));
         [$premier, , , $partage] = $this->deuxSocietesAvecLeursFournisseurs();
+        $societe = $premier->societe;
+        $proprietaire = $this->proprietaireDe($premier);
         $administrateur = $this->administrateur($premier, null, [AutorisationsSociete::FOURNISSEURS_GERER]);
-        $this->sansSesDeclencheurs('fournisseurs', fn () => DB::table('fournisseurs')->where('id', $partage->id)->update(['modifie_par' => $administrateur->id, 'modifie_dans_magasin_id' => null]));
+        $espace = app(GererLesFournisseursDeLaSocieteAction::class);
+        $sansEntree = [['SQL', 'fournisseurs', (string) $partage->id, self::SANS_ENTREE]];
+        $this->assertSame($proprietaire->id, $this->archivageDe($partage)[1]);
 
-        $this->assertSame([], $this->controlesDeLaBase()->fichesEcritesHorsDUnMagasin()->problemes());
+        $this->assertSame(1, DB::table('fournisseurs')->where('id', $partage->id)->update(['modifie_dans_magasin_id' => null]));
+        $this->assertSame($sansEntree, $this->fichesHorsDUnMagasin());
 
-        $this->sansSesDeclencheurs('autorisations_societe', fn () => DB::table('autorisations_societe')->where('user_id', $administrateur->id)->where('autorisation', AutorisationsSociete::FOURNISSEURS_GERER)->delete());
+        $this->travelTo(self::aParis('2026-10-09 11:00:00'));
+        $espace->modifier($administrateur, $societe, $partage, $this->ficheLueDansLaSociete($partage), ['telephone' => '0500000000']);
+        $this->assertSame([], $this->fichesHorsDUnMagasin());
 
-        $this->assertSame([['SQL', 'fournisseurs', (string) $partage->id, 'un compte de rôle « '.RoleSociete::Administrateur->value.' »']], $this->problemesDe($this->controlesDeLaBase()->fichesEcritesHorsDUnMagasin()->problemes()));
+        $this->assertSame(1, DB::table('fournisseurs')->where('id', $partage->id)->update(['modifie_par' => $proprietaire->id]));
+        $this->assertSame($sansEntree, $this->fichesHorsDUnMagasin());
+
+        $this->travelTo(self::aParis('2026-10-09 12:00:00'));
+        $espace->modifier($proprietaire, $societe, $partage, $this->ficheLueDansLaSociete($partage), ['telephone' => '0600000000']);
+        $this->assertSame([[false, $proprietaire->id, null]], [$this->archivageDe($partage)]);
+        $this->assertSame([], $this->fichesHorsDUnMagasin());
+
+        $this->sansSesDeclencheurs('fournisseurs', fn () => DB::table('fournisseurs')->where('id', $partage->id)->update(['cree_par' => $proprietaire->id, 'cree_dans_magasin_id' => null]));
+
+        $this->assertSame(
+            [['fournisseurs', (string) $partage->id, 'cree_par', self::SANS_ENTREE, ReglesDIsolation::REGLE_JOURNAL_DES_FICHES]],
+            array_map(static fn (ProblemeDIsolation $probleme): array => [$probleme->table, $probleme->identifiant, $probleme->colonne, $probleme->trouve, $probleme->regle], $this->controlesDeLaBase()->fichesEcritesHorsDUnMagasin()->problemes()),
+        );
+    }
+
+    /**
+     * Le journal d'audit s'efface par le début de chaque chaîne, à
+     * l'expiration de ses entrées (voir PurgerJournalAudit) : une écriture
+     * hors d'un magasin qui n'est pas postérieure à la plus ancienne entrée
+     * que garde la chaîne de la société a pu perdre la sienne, et ne se
+     * signale pas, jusqu'à la seconde de cette entrée comprise ; une
+     * écriture postérieure, même d'une seconde, sans son entrée, se
+     * signale.
+     */
+    public function test_une_ecriture_dont_l_entree_a_pu_expirer_n_est_pas_signalee_et_une_ecriture_posterieure_l_est(): void
+    {
+        $this->travelTo(self::aParis('2026-10-09 10:00:00'));
+        $magasin = $this->ouvrirUneSociete(['nom' => 'Premier']);
+        app(TenantContext::class)->clear();
+        $societe = $magasin->societe;
+        $proprietaire = $this->proprietaireDe($magasin);
+        $espace = app(GererLesFournisseursDeLaSocieteAction::class);
+        $ancienne = $espace->creer($proprietaire, $societe, ['nom' => 'Grossiste ancien', 'pays' => 'FR']);
+        $categorie = ActionAuditee::FournisseurCree->categorie()->value;
+        $entreeDeLAncienne = fn (): Builder => DB::table('journal_audit')->where('societe_id', $societe->id)->whereNull('magasin_id')->where('action', ActionAuditee::FournisseurCree->value)->where('cible_id', $ancienne->id);
+        $sequence = $entreeDeLAncienne()->value('sequence');
+        $this->assertNotNull($sequence);
+        $this->travelTo(self::aParis('2026-10-09 11:00:00'));
+        $espace->creer($proprietaire, $societe, ['nom' => 'Grossiste récent', 'pays' => 'FR']);
+        $this->sansSesDeclencheurs('journal_audit', fn () => DB::table('journal_audit')->where('societe_id', $societe->id)->whereNull('magasin_id')->where('categorie', $categorie)->where('sequence', '<=', $sequence)->update(['expire_le' => self::enUtc('2020-01-01 00:00:00')]));
+
+        $this->artisan('app:purger-journal-audit')->assertSuccessful();
+
+        $this->assertFalse($entreeDeLAncienne()->exists());
+        $this->assertSame([], $this->fichesHorsDUnMagasin());
+
+        $this->sansSesDeclencheurs('fournisseurs', fn () => DB::table('fournisseurs')->where('id', $ancienne->id)->update(['updated_at' => self::aParis('2026-10-09 11:00:00')]));
+        $this->assertSame([], $this->fichesHorsDUnMagasin());
+
+        $this->sansSesDeclencheurs('fournisseurs', fn () => DB::table('fournisseurs')->where('id', $ancienne->id)->update(['updated_at' => self::aParis('2026-10-09 11:00:01')]));
+        $this->assertSame([['SQL', 'fournisseurs', (string) $ancienne->id, self::SANS_ENTREE]], $this->fichesHorsDUnMagasin());
+    }
+
+    /**
+     * Un archivage ou une restauration sans les événements de la fiche
+     * (deleteQuietly(), restoreQuietly(), que la fiche ne refuse pas
+     * d'elle-même), dans un magasin, sur une fiche écrite en dernier dans
+     * l'espace de la société par le propriétaire : la base l'accepte, sa
+     * mise à jour n'écrivant que ses dates, au nom du dernier auteur et
+     * sans magasin, mais sa nouvelle date n'a aucune entrée au journal
+     * d'audit, et la vérification de chaque nuit la signale ; l'archivage et
+     * la restauration de l'espace de la société n'en font signaler aucune.
+     */
+    public function test_un_archivage_ou_une_restauration_sans_les_evenements_de_la_fiche_est_signale(): void
+    {
+        $this->travelTo(self::aParis('2026-10-09 10:00:00'));
+        $magasin = $this->ouvrirUneSociete(['nom' => 'Premier']);
+        app(TenantContext::class)->clear();
+        $proprietaire = $this->proprietaireDe($magasin);
+        $fiche = app(GererLesFournisseursDeLaSocieteAction::class)->creer($proprietaire, $magasin->societe, ['nom' => 'Grossiste de la société', 'pays' => 'FR']);
+        $sansEntree = [['SQL', 'fournisseurs', (string) $fiche->id, self::SANS_ENTREE]];
+        $this->assertSame([], $this->fichesHorsDUnMagasin());
+
+        $this->travelTo(self::aParis('2026-10-09 10:05:00'));
+        app(TenantContext::class)->runAs($magasin, fn (): ?bool => Fournisseur::query()->findOrFail($fiche->id)->deleteQuietly());
+        $this->assertSame([true, $proprietaire->id, null], $this->archivageDe($fiche));
+        $this->assertSame($sansEntree, $this->fichesHorsDUnMagasin());
+
+        $this->travelTo(self::aParis('2026-10-09 10:10:00'));
+        $this->restaurerLeFournisseurDeLaSociete($fiche);
+        $this->assertSame([], $this->fichesHorsDUnMagasin());
+
+        $this->travelTo(self::aParis('2026-10-09 10:15:00'));
+        $this->archiverLeFournisseurDeLaSociete($fiche);
+        $this->assertSame([true, $proprietaire->id, null], $this->archivageDe($fiche));
+        $this->assertSame([], $this->fichesHorsDUnMagasin());
+
+        $this->travelTo(self::aParis('2026-10-09 10:20:00'));
+        app(TenantContext::class)->runAs($magasin, fn (): bool => Fournisseur::withTrashed()->findOrFail($fiche->id)->restoreQuietly());
+        $this->assertSame([false, $proprietaire->id, null], $this->archivageDe($fiche));
+        $this->assertSame($sansEntree, $this->fichesHorsDUnMagasin());
     }
 
     public function test_un_compte_qui_verrait_les_fournisseurs_d_une_autre_societe_est_une_fuite_signalee(): void
@@ -609,8 +813,9 @@ class VerificationDeLIsolationTest extends TestCase
 
     /**
      * Deux sociétés : la première a deux magasins, un fournisseur créé dans
-     * le premier et modifié dans le second, un fournisseur archivé ; la
-     * seconde a un fournisseur.
+     * le premier et modifié dans le second par le propriétaire, un
+     * fournisseur créé dans le premier puis archivé depuis l'espace de la
+     * société ; la seconde a un fournisseur.
      *
      * @return array{0: Magasin, 1: Magasin, 2: Magasin, 3: Fournisseur}
      */
@@ -624,11 +829,47 @@ class VerificationDeLIsolationTest extends TestCase
             $lue = Fournisseur::query()->findOrFail($partage->id);
             app(ModifierUneFicheAction::class)->handle($this->proprietaireDe($premierBis), $lue, FicheLue::de($lue)->valeurs(), ['telephone' => '0400000000']);
         });
-        app(TenantContext::class)->runAs($premier, fn (): Fournisseur => Fournisseur::factory()->trashed()->create(['nom' => 'Grossiste fermé']));
+        $this->archiverLeFournisseurDeLaSociete($this->fournisseurCreeDans($premier, ['nom' => 'Grossiste fermé']));
         $this->fournisseurCreeDans($second, ['nom' => 'Grossiste du second']);
         app(TenantContext::class)->clear();
 
         return [$premier, $premierBis, $second, $partage->fresh() ?? $partage];
+    }
+
+    /**
+     * Les problèmes du contrôle des fiches écrites hors d'un magasin, en
+     * [couche, table, identifiant, trouvé].
+     *
+     * @return list<array{0: string, 1: string, 2: string, 3: string}>
+     */
+    private function fichesHorsDUnMagasin(): array
+    {
+        return $this->problemesDe($this->controlesDeLaBase()->fichesEcritesHorsDUnMagasin()->problemes());
+    }
+
+    /**
+     * La fiche telle que l'écran de l'espace de sa société la lit (voir
+     * FicheLue), archivée comprise.
+     *
+     * @return array<string, mixed>
+     */
+    private function ficheLueDansLaSociete(Fournisseur $fiche): array
+    {
+        return app(TenantContext::class)->runAsSociete(Societe::query()->findOrFail($fiche->societe_id), fn (): array => FicheLue::de(Fournisseur::withTrashed()->findOrFail($fiche->id))->valeurs());
+    }
+
+    /**
+     * La fiche, lue dans la table : archivée ou non, puis l'auteur et le
+     * magasin de sa dernière écriture.
+     *
+     * @return array{bool, mixed, mixed}
+     */
+    private function archivageDe(Fournisseur $fiche): array
+    {
+        $ligne = DB::table('fournisseurs')->where('id', $fiche->id)->first(['deleted_at', 'modifie_par', 'modifie_dans_magasin_id']);
+        $this->assertNotNull($ligne);
+
+        return [$ligne->deleted_at !== null, $ligne->modifie_par, $ligne->modifie_dans_magasin_id];
     }
 
     /**

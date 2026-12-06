@@ -465,6 +465,60 @@ class FournisseursDeLaSocietePageTest extends TestCase
     }
 
     /**
+     * La phrase grise, avec les vrais auteurs des écritures faites dans les
+     * magasins et dans l'espace de la société : le propriétaire lit chaque
+     * magasin et chaque auteur ; un administrateur de « Lyon 1 » ne lit
+     * rien d'une écriture faite dans « Lyon 2 », ni ce magasin ni son
+     * auteur, seulement sa date, et lit tout d'une écriture faite dans
+     * « Lyon 1 » ou dans l'espace de la société, que la fiche ait été créée
+     * ou modifiée hors de sa portée.
+     */
+    public function test_la_phrase_de_la_fiche_ne_dit_ni_le_magasin_ni_l_auteur_d_une_ecriture_hors_de_la_portee(): void
+    {
+        $proprietaire = $this->proprietaire();
+        $odile = $this->membre($this->lyon2, RoleMagasin::Responsable, null, ['name' => 'Odile Marchand']);
+        $victor = $this->membre($this->lyon2, RoleMagasin::Responsable, null, ['name' => 'Victor Renaud']);
+        $lucie = $this->membre($this->lyon1, RoleMagasin::Responsable, null, ['name' => 'Lucie Garnier']);
+
+        $alpha = $this->fournisseurCreePar($odile, $this->lyon2, ['nom' => 'Grossiste Alpha', 'pays' => 'FR']);
+        $this->fournisseurModifiePar($victor, $this->lyon2, $alpha, ['telephone' => '04 72 00 00 01']);
+        $bravo = $this->fournisseurCreePar($lucie, $this->lyon1, ['nom' => 'Grossiste Bravo', 'pays' => 'FR']);
+        $this->fournisseurModifiePar($victor, $this->lyon2, $bravo, ['telephone' => '04 72 00 00 02']);
+        $charlie = $this->fournisseurCreePar($odile, $this->lyon2, ['nom' => 'Grossiste Charlie', 'pays' => 'FR']);
+        $this->espace()->modifier($proprietaire, $this->societe(), $charlie, FicheLue::de($this->relue($charlie))->valeurs(), ['telephone' => '04 72 00 00 03']);
+        $delta = $this->espace()->creer($proprietaire, $this->societe(), ['nom' => 'Grossiste Delta', 'pays' => 'FR']);
+        $this->fournisseurModifiePar($victor, $this->lyon2, $delta, ['telephone' => '04 72 00 00 04']);
+        $parLaSociete = 'dans l\'espace de la société par '.$proprietaire->name;
+
+        $this->dansLEspaceDeLaSociete($this->societe(), $proprietaire);
+
+        foreach ([
+            [$alpha, 'Créée le 09/10/2026 dans le magasin Lyon 2 par Odile Marchand ; dernière modification le 09/10/2026 dans le magasin Lyon 2 par Victor Renaud.'],
+            [$bravo, 'Créée le 09/10/2026 dans le magasin Lyon 1 par Lucie Garnier ; dernière modification le 09/10/2026 dans le magasin Lyon 2 par Victor Renaud.'],
+            [$charlie, 'Créée le 09/10/2026 dans le magasin Lyon 2 par Odile Marchand ; dernière modification le 09/10/2026 '.$parLaSociete.'.'],
+            [$delta, 'Créée le 09/10/2026 '.$parLaSociete.' ; dernière modification le 09/10/2026 dans le magasin Lyon 2 par Victor Renaud.'],
+        ] as [$fiche, $phrase]) {
+            Livewire::test(VoirFournisseurDeLaSociete::class, ['record' => $fiche->getRouteKey()])->assertSuccessful()->assertSee($phrase);
+        }
+
+        $this->dansLEspaceDeLaSociete($this->societe(), $this->administrateurQuiGere([$this->lyon1]));
+
+        foreach ([
+            [$alpha, 'Créée le 09/10/2026 ; dernière modification le 09/10/2026.'],
+            [$bravo, 'Créée le 09/10/2026 dans le magasin Lyon 1 par Lucie Garnier ; dernière modification le 09/10/2026.'],
+            [$charlie, 'Créée le 09/10/2026 ; dernière modification le 09/10/2026 '.$parLaSociete.'.'],
+            [$delta, 'Créée le 09/10/2026 '.$parLaSociete.' ; dernière modification le 09/10/2026.'],
+        ] as [$fiche, $phrase]) {
+            Livewire::test(VoirFournisseurDeLaSociete::class, ['record' => $fiche->getRouteKey()])
+                ->assertSuccessful()
+                ->assertSee($phrase)
+                ->assertDontSee('Lyon 2')
+                ->assertDontSee('Odile Marchand')
+                ->assertDontSee('Victor Renaud');
+        }
+    }
+
+    /**
      * Le tableau « Achats par magasin » : une ligne par magasin, le total
      * en dernière ligne, au centime, sans les brouillons, et la ligne qui
      * le dit ; le nom du magasin ouvre la fiche du fournisseur dans ce
@@ -587,6 +641,32 @@ class FournisseursDeLaSocietePageTest extends TestCase
             ->assertSeeInOrder(['Total', $this->euros(1000)])
             ->assertDontSee($this->euros(50000))
             ->assertDontSee($this->euros(90000));
+    }
+
+    /**
+     * Le tableau « Achats par magasin » additionne les HT que chaque facture
+     * d'achat enregistre, en centimes : dans « Lyon 1 », un achat de 10,00 €
+     * HT dont la facture écrit 2,01 € de TVA et deux achats de 0,03 € HT
+     * (0,04 € TTC chacun), 10,06 € ; dans « Lyon 2 », un achat à deux taux,
+     * 10,00 € HT à 20 % et 3,33 € HT à 5,5 %, 13,33 € ; au total, 23,39 €.
+     * Le tableau ne montre que des HT : ni la TVA écrite ni un TTC.
+     */
+    public function test_le_tableau_additionne_les_ht_enregistres_de_plusieurs_taux_au_centime(): void
+    {
+        $fournisseur = $this->fournisseurCreeDans($this->lyon1, ['nom' => 'Grossiste Lyonnais']);
+        $this->achatAuxMontantsDuFournisseur($this->lyon1, $fournisseur, [['taux' => '20', 'prix_ht' => '10.00']], [['taux_tva' => '20', 'montant_tva' => '2.01']], '2026-10-01');
+        $this->achatChez($this->lyon1, $fournisseur, '0.03', '2026-10-02');
+        $this->achatChez($this->lyon1, $fournisseur, '0.03', '2026-10-03');
+        $this->achatAuxMontantsDuFournisseur($this->lyon2, $fournisseur, [['taux' => '20', 'prix_ht' => '10.00'], ['taux' => '5.5', 'prix_ht' => '3.33']], [['taux_tva' => '20', 'montant_tva' => '2.01']], '2026-10-04');
+        $this->dansLEspaceDeLaSociete($this->societe(), $this->proprietaire());
+
+        Livewire::test(VoirFournisseurDeLaSociete::class, ['record' => $fournisseur->getRouteKey()])
+            ->assertSeeInOrder(['Lyon 1', $this->euros(1006), 'Lyon 2', $this->euros(1333), 'Total', $this->euros(2339)])
+            ->assertSee('03/10/2026')
+            ->assertSee('04/10/2026')
+            ->assertDontSee($this->euros(1201))
+            ->assertDontSee($this->euros(1552))
+            ->assertDontSee($this->euros(2761));
     }
 
     // -------------------------------------------------------------- création
@@ -766,6 +846,40 @@ class FournisseursDeLaSocietePageTest extends TestCase
         $relue = $this->relue($fiche);
         $this->assertSame(['04 72 00 00 00', $this->lyon2->id, null, $proprietaire->id], [$relue->telephone, $relue->cree_dans_magasin_id, $relue->modifie_dans_magasin_id, $relue->modifie_par]);
         $this->assertCount(1, $this->entreesDAudit($this->societe(), ActionAuditee::FournisseurModifie));
+    }
+
+    /**
+     * La page de modification ne garde dans son état, que le navigateur lit
+     * (wire:snapshot), que les champs de la fiche : ni ses auteurs, ni leurs
+     * noms, ni le magasin de ses écritures, ni leurs dates. Un
+     * administrateur de « Lyon 1 » qui ouvre une fiche créée puis modifiée
+     * dans « Lyon 2 » n'y lit ni ses auteurs ni « Lyon 2 », pas même dans le
+     * HTML état compris, et le propriétaire ne reçoit pas davantage que ces
+     * champs. La correction de l'administrateur s'enregistre, hors d'un
+     * magasin, sans rien perdre de la fiche.
+     */
+    public function test_la_page_de_modification_ne_garde_ni_les_auteurs_ni_les_magasins_des_ecritures_de_la_fiche(): void
+    {
+        $fiche = $this->fournisseurCreePar($this->membre($this->lyon2, RoleMagasin::Responsable, null, ['name' => 'Odile Marchand']), $this->lyon2, ['nom' => 'Grossiste Lyonnais', 'pays' => 'FR']);
+        $this->fournisseurModifiePar($this->membre($this->lyon2, RoleMagasin::Responsable, null, ['name' => 'Victor Renaud']), $this->lyon2, $fiche, ['telephone' => '04 72 00 00 00']);
+        $administrateur = $this->administrateurQuiGere([$this->lyon1]);
+
+        foreach ([$this->proprietaire(), $administrateur] as $compte) {
+            $this->dansLEspaceDeLaSociete($this->societe(), $compte);
+            $page = Livewire::test(ModifierFournisseurDeLaSociete::class, ['record' => $fiche->getRouteKey()])
+                ->assertSuccessful()
+                ->assertFormSet(['nom' => 'Grossiste Lyonnais', 'telephone' => '04 72 00 00 00']);
+
+            $this->assertQueLaPageNeGardeQueLesChampsDuFournisseur($page, [$this->lyon2->id], ['Odile Marchand', 'Victor Renaud', 'Lyon 2']);
+        }
+
+        $page->fillForm(['ville' => 'Villeurbanne'])->call('save')->assertHasNoFormErrors();
+
+        $relue = $this->relue($fiche);
+        $this->assertSame(
+            ['Villeurbanne', 'Grossiste Lyonnais', '04 72 00 00 00', $this->lyon2->id, null, $administrateur->id],
+            [$relue->ville, $relue->nom, $relue->telephone, $relue->cree_dans_magasin_id, $relue->modifie_dans_magasin_id, $relue->modifie_par],
+        );
     }
 
     /**

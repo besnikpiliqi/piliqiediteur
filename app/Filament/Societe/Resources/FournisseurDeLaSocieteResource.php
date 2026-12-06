@@ -172,10 +172,12 @@ class FournisseurDeLaSocieteResource extends RessourceDuPanneauSociete
 
     /**
      * La phrase grise sous le titre de la fiche : où et quand elle est née
-     * et a été modifiée en dernier, et par qui. Le magasin ne s'y nomme que
-     * s'il est dans la portée de la personne connectée : sinon la phrase
-     * l'omet, sans rien dire de lui. Les jours sont ceux de Paris, le
-     * calendrier de la société.
+     * et a été modifiée en dernier, et par qui. Le magasin et l'auteur ne
+     * s'y lisent que pour une écriture faite dans l'espace de la société ou
+     * dans un magasin de la portée de la personne connectée : d'une
+     * écriture faite dans un magasin hors de sa portée, la phrase ne garde
+     * que la date, sans rien dire du magasin ni de son auteur. Les jours
+     * sont ceux de Paris, le calendrier de la société.
      */
     public static function phraseDeLaFiche(Fournisseur $fournisseur): string
     {
@@ -397,8 +399,11 @@ class FournisseurDeLaSocieteResource extends RessourceDuPanneauSociete
     }
 
     /**
-     * « dans l'espace de la société » ou « dans le magasin X » (seulement
-     * si X est dans la portée de la personne connectée), puis « par Y ».
+     * « dans l'espace de la société » ou « dans le magasin X », puis
+     * « par Y », pour une écriture faite dans l'espace de la société ou
+     * dans un magasin de la portée de la personne connectée. D'une écriture
+     * faite dans un magasin hors de sa portée, la phrase ne dit rien, ni ce
+     * magasin, ni son auteur : seule sa date reste.
      *
      * @param  array<int, string>  $nomsDesMagasinsDeLaPortee
      */
@@ -407,8 +412,12 @@ class FournisseurDeLaSocieteResource extends RessourceDuPanneauSociete
         $ou = match (true) {
             $magasin === null => ' dans l\'espace de la société',
             isset($nomsDesMagasinsDeLaPortee[$magasin]) => ' dans le magasin '.$nomsDesMagasinsDeLaPortee[$magasin],
-            default => '',
+            default => null,
         };
+
+        if ($ou === null) {
+            return '';
+        }
 
         return $ou.($auteur === null || $auteur === '' ? '' : ' par '.$auteur);
     }

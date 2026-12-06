@@ -2,8 +2,9 @@
 
 namespace App\Domain\Tenancy\Isolation;
 
-use App\Domain\Authorization\AutorisationsSociete;
 use App\Domain\Cabinets\Support\GardesDesCabinets;
+use App\Domain\Contacts\Models\Fournisseur;
+use App\Domain\Tenancy\Enums\ActionAuditee;
 use App\Domain\Tenancy\Enums\RoleSociete;
 use App\Domain\Tenancy\Enums\TypeDActivite;
 use App\Domain\Tenancy\Support\ValeursLues;
@@ -25,6 +26,27 @@ use Illuminate\Database\Eloquent\Relations\Relation;
 final class ControlesDeLaBase
 {
     public const COUCHE = 'SQL';
+
+    /**
+     * Pour chaque table de GardesDesCabinets::MAGASIN_DE_L_AUTEUR, le modèle
+     * que vise l'entrée du journal d'audit d'une écriture de la ligne, et,
+     * pour chaque colonne qui nomme un compte, l'instant que la ligne garde
+     * de l'écriture qu'elle retient et les actions dont l'une, au journal
+     * de la société, au nom de ce compte, la prouve : la création d'une
+     * fiche de fournisseur, et sa dernière écriture, création,
+     * modification, archivage ou restauration (voir
+     * GererLesFournisseursDeLaSocieteAction et
+     * fichesEcritesHorsDUnMagasin()).
+     */
+    private const ENTREES_DES_ECRITURES_HORS_D_UN_MAGASIN = [
+        'fournisseurs' => [
+            'modele' => Fournisseur::class,
+            'colonnes' => [
+                'cree_par' => ['instant' => 'created_at', 'actions' => [ActionAuditee::FournisseurCree]],
+                'modifie_par' => ['instant' => 'updated_at', 'actions' => [ActionAuditee::FournisseurCree, ActionAuditee::FournisseurModifie, ActionAuditee::FournisseurArchive, ActionAuditee::FournisseurRestaure]],
+            ],
+        ],
+    ];
 
     public function __construct(
         private readonly ConnectionInterface $base,
@@ -357,38 +379,90 @@ final class ControlesDeLaBase
 
     /**
      * Une fiche de société dont le magasin d'écriture est nul (écrite dans
-     * l'espace de la société : un fournisseur) est au nom d'un compte de
-     * sa société qui la gère : le propriétaire, ou un administrateur coché
-     * « Gérer les fournisseurs de la société » ; jamais un compte d'un
-     * cabinet ni un expert-comptable de la société, ni un membre, ni un
-     * collaborateur, ni un compte d'une autre société, ni une société de
-     * type cabinet, ni aucun compte.
+     * l'espace de la société : un fournisseur) est au nom d'un compte de sa
+     * société, qui n'est pas un cabinet d'expertise comptable, et ce compte
+     * n'est pas un expert-comptable de la société : ce qui ne change jamais
+     * (un compte ne change jamais de société, le type d'une société ne
+     * change jamais, aucun compte ne prend ni ne quitte le rôle
+     * d'expert-comptable de la société, voir GardesDesCabinets). Le rôle et
+     * les cases que ce compte avait au moment de l'écriture ne se relisent
+     * pas la nuit : un administrateur décoché, suspendu, retiré ou changé de
+     * rôle après coup reste l'auteur permis de ce qu'il a écrit, et la
+     * garde de la base contrôle son droit au moment de chaque écriture (voir
+     * GardesDesCabinets::FOURNISSEURS_HORS_D_UN_MAGASIN).
+     *
+     * Chaque écriture hors d'un magasin a aussi son entrée au journal
+     * d'audit de la société (chaîne de la société, hors magasin), qui vise
+     * la fiche, au nom de ce compte, et qui n'est pas plus ancienne que
+     * l'écriture (son instant sur la ligne, que l'entrée suit dans la même
+     * transaction, toutes deux à la seconde) : la création pour le compte
+     * qui l'a créée, l'une des actions de ses écritures pour le compte de
+     * la dernière (voir ENTREES_DES_ECRITURES_HORS_D_UN_MAGASIN et
+     * GererLesFournisseursDeLaSocieteAction, qui n'écrit rien sans entrée).
+     * Une écriture que la base a acceptée sans passer par l'action (ses
+     * déclencheurs levés, une requête de son propriétaire, un archivage
+     * sans les événements du modèle dans un magasin, qui n'écrit que ses
+     * dates) n'en a pas, et se signale. Le journal s'efface par le début
+     * de chaque chaîne, une fois la durée de conservation de ses entrées
+     * passée (voir PurgerJournalAudit) : une entrée manquante n'est exigée
+     * que si la chaîne de la société n'a jamais été effacée, ou si
+     * l'écriture est postérieure à la plus ancienne entrée que la chaîne
+     * garde ; une écriture plus ancienne a pu perdre son entrée à
+     * l'expiration.
+     *
+     * Une seule faute par fiche et par colonne : celle du compte d'abord,
+     * sinon l'entrée manquante.
      */
     public function fichesEcritesHorsDUnMagasin(): ResultatDUnControle
     {
-        $resultat = new ResultatDUnControle('Fiches de société écrites hors d\'un magasin par un compte autorisé', self::COUCHE);
-        $proprietaire = RoleSociete::Proprietaire->value;
-        $administrateur = RoleSociete::Administrateur->value;
+        $resultat = new ResultatDUnControle('Fiches de société écrites hors d\'un magasin, par un compte de leur société, au journal d\'audit', self::COUCHE);
         $cabinet = TypeDActivite::Cabinet->value;
-        $autorisation = AutorisationsSociete::FOURNISSEURS_GERER;
-        $permis = <<<SQL
-            u.societe_id = t.societe_id
-            and s.type_activite <> '{$cabinet}'
-            and (
-                u.role_societe = '{$proprietaire}'
-                or (u.role_societe = '{$administrateur}' and exists (select 1 from autorisations_societe a where a.user_id = u.id and a.autorisation = '{$autorisation}'))
-            )
-            SQL;
+        $expertComptable = RoleSociete::ExpertComptable->value;
 
         foreach (GardesDesCabinets::MAGASIN_DE_L_AUTEUR as $table => $colonnes) {
             $identifiant = $this->identifiant($table, 't');
+            $entrees = self::ENTREES_DES_ECRITURES_HORS_D_UN_MAGASIN[$table];
+            $cible = $this->nomPolymorphe($entrees['modele']);
 
             foreach ($colonnes as $colonneDuCompte => $colonneDuMagasin) {
+                $ecriture = $entrees['colonnes'][$colonneDuCompte];
+                $actions = self::liste(array_map(static fn (ActionAuditee $action): string => $action->value, $ecriture['actions']));
+                $categories = self::liste(array_values(array_unique(array_map(static fn (ActionAuditee $action): string => $action->categorie()->value, $ecriture['actions']))));
+                $instant = $ecriture['instant'];
                 $resultat->compter($this->compter("select count(*) as nombre from {$table} t where t.{$colonneDuMagasin} is null"));
 
-                foreach ($this->base->select("select {$identifiant} as identifiant, t.societe_id::text as attendu, coalesce(u.role_societe, 'aucun compte') as trouve from {$table} t left join users u on u.id = t.{$colonneDuCompte} left join societes s on s.id = u.societe_id where t.{$colonneDuMagasin} is null and (u.id is null or not ({$permis}))") as $ligne) {
+                foreach ($this->base->select(<<<SQL
+                    select {$identifiant} as identifiant, t.societe_id::text as attendu,
+                           case when u.id is null then 'aucun compte'
+                                when u.societe_id <> t.societe_id then 'un compte d''une autre société'
+                                when s.type_activite = '{$cabinet}' then 'un compte d''un cabinet d''expertise comptable'
+                                when u.role_societe = '{$expertComptable}' then 'un expert-comptable de la société'
+                                else '' end as compte
+                      from {$table} t
+                      left join users u on u.id = t.{$colonneDuCompte}
+                      left join societes s on s.id = u.societe_id
+                     where t.{$colonneDuMagasin} is null
+                       and (u.id is null or u.societe_id <> t.societe_id or s.type_activite = '{$cabinet}' or u.role_societe = '{$expertComptable}'
+                            or (not exists (select 1 from journal_audit j
+                                             where j.societe_id = t.societe_id and j.magasin_id is null and j.categorie in ({$categories})
+                                               and j.action in ({$actions}) and j.cible_type = '{$cible}' and j.cible_id = t.id
+                                               and j.auteur_id = t.{$colonneDuCompte} and j.created_at >= t.{$instant})
+                                and (not exists (select 1 from tetes_journal_audit h
+                                                  where h.societe_id = t.societe_id and h.magasin_id is null and h.categorie in ({$categories})
+                                                    and h.reprise_sequence is not null)
+                                     or t.{$instant} > (select min(r.created_at) from journal_audit r
+                                                         where r.societe_id = t.societe_id and r.magasin_id is null and r.categorie in ({$categories})))))
+                    SQL) as $ligne) {
                     $champs = SchemaDeLaBase::champsDe($ligne);
-                    $resultat->signaler($table, self::texteDe($champs, 'identifiant'), $colonneDuCompte, 'le propriétaire de la société n° '.self::texteDe($champs, 'attendu').', ou un administrateur autorisé à gérer ses fournisseurs', 'un compte de rôle « '.self::texteDe($champs, 'trouve').' »', ReglesDIsolation::REGLE_COMPTES);
+                    $compte = self::texteDe($champs, 'compte');
+                    $resultat->signaler(
+                        $table,
+                        self::texteDe($champs, 'identifiant'),
+                        $colonneDuCompte,
+                        'un compte de la société n° '.self::texteDe($champs, 'attendu').', ni d\'un cabinet ni expert-comptable de la société, avec son entrée au journal d\'audit de la société',
+                        $compte === '' ? 'aucune entrée de cette écriture au journal d\'audit de la société, à son nom' : $compte,
+                        $compte === '' ? ReglesDIsolation::REGLE_JOURNAL_DES_FICHES : ReglesDIsolation::REGLE_COMPTES,
+                    );
                 }
             }
         }
@@ -666,6 +740,16 @@ final class ControlesDeLaBase
         $colonnes = array_values(array_filter($this->schema->colonnes()[$table] ?? [], static fn (string $colonne): bool => str_ends_with($colonne, '_id') || $colonne === 'autorisation'));
 
         return implode(" || ', ' || ", array_map(static fn (string $colonne): string => "'{$colonne}=' || coalesce({$alias}.{$colonne}::text, '')", $colonnes));
+    }
+
+    /**
+     * Ces valeurs, connues du code, en liste SQL.
+     *
+     * @param  list<string>  $valeurs
+     */
+    private static function liste(array $valeurs): string
+    {
+        return implode(', ', array_map(static fn (string $valeur): string => "'{$valeur}'", $valeurs));
     }
 
     private function compter(string $requete): int

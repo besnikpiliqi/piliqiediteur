@@ -174,7 +174,7 @@ class FactureAchatResource extends Resource
                 TextEntry::make('statut')->badge(),
                 self::marqueTvaAVerifier(),
                 TextEntry::make('source')->badge(),
-                TextEntry::make('fournisseur.nom')->label('Fournisseur'),
+                TextEntry::make('fournisseur.nom')->label('Fournisseur')->state(fn (FactureAchat $record): string => $record->copieFournisseur()->nom),
                 TextEntry::make('numero_fournisseur')->label('N° facture fournisseur')->placeholder('—'),
                 TextEntry::make('date_facture')->label('Date de la facture du fournisseur')->jour()->placeholder('—'),
                 TextEntry::make('date_validation')->label('Validée le')->dateTime('d/m/Y')->placeholder('—'),
@@ -272,7 +272,10 @@ class FactureAchatResource extends Resource
             ->defaultSort('id', 'desc')
             ->columns([
                 Tables\Columns\TextColumn::make('numero')->label('Numéro')->placeholder('Brouillon')->rechercheSansAccents(),
-                Tables\Columns\TextColumn::make('fournisseur.nom')->label('Fournisseur')->rechercheSansAccents(),
+                Tables\Columns\TextColumn::make('fournisseur.nom')
+                    ->label('Fournisseur')
+                    ->state(fn (FactureAchat $record): string => $record->copieFournisseur()->nom)
+                    ->searchable(query: fn (Builder $query, string $search): Builder => self::chercherLeFournisseur($query, $search)),
                 Tables\Columns\TextColumn::make('numero_fournisseur')->label('N° fournisseur')->toggleable(),
                 Tables\Columns\TextColumn::make('statut')->badge(),
                 Tables\Columns\TextColumn::make('source')->badge()->toggleable(),
@@ -851,11 +854,30 @@ class FactureAchatResource extends Resource
     }
 
     /**
+     * Restreint les factures d'achat à celles dont le fournisseur porte ce
+     * nom, sans tenir compte de la casse ni des accents : un achat validé
+     * par le nom que son fournisseur avait à sa validation (sa copie
+     * figée), jamais par celui que sa fiche porte depuis ; un brouillon par
+     * le nom de la fiche. La requête garde les filtres de son magasin et de
+     * sa société ; aucun montant n'y entre.
+     *
+     * @param  Builder<FactureAchat>  $factures
+     * @return Builder<FactureAchat>
+     */
+    public static function chercherLeFournisseur(Builder $factures, string $recherche): Builder
+    {
+        return $factures->where(static fn (Builder $factures): Builder => $factures
+            ->where(static fn (Builder $validees): Builder => RechercheSansAccents::appliquer($validees->where('factures_achat.statut', StatutFactureAchat::Validee), $recherche, ['fournisseur_nom']))
+            ->orWhere(static fn (Builder $brouillons): Builder => RechercheSansAccents::appliquer($brouillons->where('factures_achat.statut', StatutFactureAchat::Brouillon), $recherche, ['fournisseur.nom'])));
+    }
+
+    /**
      * Les factures d'achat proposées depuis le menu : les cinquante plus
      * récemment validées (voir ValiderFactureAchatAction) de celles qui
      * ont des articles à retourner ou, avec un terme, celles dont le
-     * numéro, le n° du fournisseur ou le nom du fournisseur le contient,
-     * sans tenir compte de la casse ni des accents.
+     * numéro, le n° du fournisseur ou le nom figé du fournisseur (voir
+     * FactureAchat::copieFournisseur()) le contient, sans tenir compte de la
+     * casse ni des accents.
      *
      * @return array<int, string>
      */
@@ -863,8 +885,7 @@ class FactureAchatResource extends Resource
     {
         return FactureAchat::query()
             ->retournables()
-            ->when(filled($recherche), fn (Builder $factures): Builder => RechercheSansAccents::appliquer($factures, (string) $recherche, ['numero', 'numero_fournisseur', 'fournisseur.nom']))
-            ->with('fournisseur')
+            ->when(filled($recherche), fn (Builder $factures): Builder => RechercheSansAccents::appliquer($factures, (string) $recherche, ['numero', 'numero_fournisseur', 'fournisseur_nom']))
             ->orderByDesc('rang_validation')
             ->limit(50)
             ->get()
@@ -879,7 +900,7 @@ class FactureAchatResource extends Resource
      */
     private static function factureAchatRetournable(mixed $identifiant): ?FactureAchat
     {
-        return self::estUnIdentifiant($identifiant) ? FactureAchat::query()->retournables()->with('fournisseur')->find(ValeurSimple::enEntier($identifiant)) : null;
+        return self::estUnIdentifiant($identifiant) ? FactureAchat::query()->retournables()->find(ValeurSimple::enEntier($identifiant)) : null;
     }
 
     /**
@@ -899,7 +920,7 @@ class FactureAchatResource extends Resource
 
     private static function libelleDeLaFactureAchat(FactureAchat $facture): string
     {
-        return $facture->numero.' — '.ValeurRequise::de($facture->fournisseur, 'le fournisseur de la facture d\'achat')->nom.(filled($facture->numero_fournisseur) ? " (n° {$facture->numero_fournisseur})" : '');
+        return $facture->numero.' — '.$facture->copieFournisseur()->nom.(filled($facture->numero_fournisseur) ? " (n° {$facture->numero_fournisseur})" : '');
     }
 
     /**

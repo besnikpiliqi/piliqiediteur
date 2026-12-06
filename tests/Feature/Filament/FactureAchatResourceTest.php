@@ -579,7 +579,7 @@ class FactureAchatResourceTest extends TestCase
     {
         $this->connecterLeProprietaire();
         $proposable = Fournisseur::factory()->create();
-        Fournisseur::factory()->trashed()->create();
+        $this->archiverLeFournisseurDeLaSociete(Fournisseur::factory()->create());
 
         Livewire::test(CreateFactureAchat::class)
             ->assertFormFieldExists('fournisseur_id', fn (Select $champ): bool => array_keys($champ->getOptions()) === [$proposable->id]);
@@ -592,7 +592,8 @@ class FactureAchatResourceTest extends TestCase
     public function test_un_fournisseur_archive_est_refuse_a_la_creation_d_une_facture_dachat(): void
     {
         $this->connecterLeProprietaire();
-        $archive = Fournisseur::factory()->trashed()->create();
+        $archive = Fournisseur::factory()->create();
+        $this->archiverLeFournisseurDeLaSociete($archive);
         $produit = Produit::factory()->create(['cmup_ht' => 20, 'taux_tva' => 20]);
 
         Livewire::test(CreateFactureAchat::class)

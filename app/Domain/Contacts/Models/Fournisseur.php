@@ -2,6 +2,7 @@
 
 namespace App\Domain\Contacts\Models;
 
+use App\Domain\Contacts\Actions\ArchiverUneFicheAction;
 use App\Domain\Contacts\Concerns\Proposable;
 use App\Domain\Facturation\Casts\NumeroTvaNormalise;
 use App\Domain\Tenancy\Concerns\BelongsToSociete;
@@ -50,11 +51,19 @@ use LogicException;
  * restaure jamais (voir
  * GardesDesCabinets::FOURNISSEURS_ARCHIVES_PAR_LA_SOCIETE et
  * GererLesFournisseursDeLaSocieteAction). Sans société active, elle ne
- * s'écrit pas (refus REFUS_SANS_SOCIETE). Une
- * société sans magasin n'a aucun fournisseur, ses fiches naissant avec les
- * achats de son premier magasin. Le magasin de la création et celui de la
- * dernière écriture ne se montrent jamais dans un magasin, seulement dans
- * l'espace de la société.
+ * s'écrit pas (refus REFUS_SANS_SOCIETE). delete(), forceDelete() et
+ * restore() sont toujours refusés (voir booted()) : la mise à jour de
+ * delete() n'écrit que ses dates, sans auteur ni magasin, et passerait
+ * sinon la garde de la base au nom du dernier auteur de la fiche. Une fiche naît
+ * toujours active, et sa société ne change jamais (voir la migration
+ * create_fournisseurs_table). Une société sans magasin n'a aucun
+ * fournisseur, ses fiches naissant avec les achats de son premier magasin.
+ * Le magasin de la création et celui de la dernière écriture, leurs
+ * auteurs et les dates des écritures de la fiche ne se montrent jamais
+ * dans un magasin, seulement dans l'espace de la société : ils ne sortent
+ * jamais d'un tableau ni d'un JSON de la fiche ($hidden), si bien que le
+ * formulaire d'une fiche, rempli depuis ses attributs, ne les met jamais
+ * dans l'état de sa page, que le navigateur lit.
  *
  * @property int $societe_id
  * @property string $nom
@@ -86,6 +95,13 @@ class Fournisseur extends Model
     public const REFUS_SANS_SOCIETE = 'Une fiche de fournisseur ne s\'écrit que dans une société.';
 
     /**
+     * Refus de delete(), forceDelete() ou restore() hors d'un magasin : la
+     * fiche ne s'archive et ne se restaure que par la page « Fournisseurs »
+     * de l'espace de la société (voir booted()).
+     */
+    public const REFUS_ARCHIVAGE_HORS_DE_LA_SOCIETE = 'Un fournisseur ne s\'archive et ne se restaure que depuis la page « Fournisseurs » de l\'espace de la société.';
+
+    /**
      * Ce que le journal d'audit retient d'une création ou d'une
      * modification de la fiche (voir ActionAuditee::FournisseurCree et
      * FournisseurModifie) : son identité et ses coordonnées.
@@ -95,6 +111,14 @@ class Fournisseur extends Model
     public const CHAMPS_AUDITES = ['nom', 'siret', 'numero_tva', 'adresse', 'complement_adresse', 'code_postal', 'ville', 'pays', 'telephone', 'email'];
 
     protected $fillable = self::CHAMPS_AUDITES;
+
+    /**
+     * Qui a écrit la fiche, dans quel magasin et quand : jamais dans un
+     * tableau ni dans un JSON de la fiche (voir le docblock de la classe).
+     *
+     * @var list<string>
+     */
+    protected $hidden = ['cree_par', 'cree_par_nom', 'cree_dans_magasin_id', 'modifie_par', 'modifie_par_nom', 'modifie_dans_magasin_id', 'created_at', 'updated_at', 'deleted_at'];
 
     protected $casts = [
         'numero_tva' => NumeroTvaNormalise::class,
@@ -113,9 +137,34 @@ class Fournisseur extends Model
      * n'accepte un magasin nul que d'un compte qui gère les fournisseurs
      * de la société (voir GardesDesCabinets::FOURNISSEURS_HORS_D_UN_MAGASIN).
      * Sans société active, elle ne s'écrit pas.
+     *
+     * Elle ne s'archive ni ne se restaure jamais par delete(),
+     * forceDelete() ni restore() : dans un magasin, qui ne le fait jamais
+     * (ArchiverUneFicheAction::REFUS_FOURNISSEUR), ni ailleurs
+     * (REFUS_ARCHIVAGE_HORS_DE_LA_SOCIETE) ; la société le fait, dans son
+     * espace, par un seul save() qui nomme son auteur (voir
+     * GererLesFournisseursDeLaSocieteAction), et qui ne passe pas par ces
+     * événements. La mise à jour de delete() n'écrit que ses dates, sans
+     * auteur ni magasin : sans ce refus, elle passerait la garde de la base
+     * au nom du dernier auteur de la fiche, quand celui-ci l'a écrite dans
+     * l'espace de la société. Les variantes sans événements
+     * (deleteQuietly(), restoreQuietly()), que seul du code appelle,
+     * échappent à ce refus : la garde de la base refuse encore celle d'une
+     * fiche écrite en dernier dans un magasin, et la vérification de
+     * l'isolation de chaque nuit signale celle d'une fiche écrite en
+     * dernier dans l'espace de la société, dont la nouvelle date n'a
+     * aucune entrée au journal d'audit (voir
+     * ControlesDeLaBase::fichesEcritesHorsDUnMagasin()).
      */
     protected static function booted(): void
     {
+        $refuserLArchivage = static function (): void {
+            throw new LogicException(app(TenantContext::class)->has() ? ArchiverUneFicheAction::REFUS_FOURNISSEUR : self::REFUS_ARCHIVAGE_HORS_DE_LA_SOCIETE);
+        };
+
+        static::deleting($refuserLArchivage);
+        static::restoring($refuserLArchivage);
+
         static::saving(function (Fournisseur $fournisseur): void {
             $contexte = app(TenantContext::class);
 

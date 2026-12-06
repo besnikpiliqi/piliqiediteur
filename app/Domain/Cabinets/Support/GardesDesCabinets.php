@@ -94,6 +94,8 @@ use LogicException;
  *   expert-comptable de la société, ni un collaborateur, ni un compte
  *   d'une autre société, ni un membre, ni un compte suspendu ou retiré ;
  * - fournisseurs_archives_par_la_societe (fournisseurs) : une fiche de
+ *   fournisseur qui naît archivée (une fiche naît toujours active, et ne
+ *   s'archive qu'ensuite, au nom de son auteur) ; une fiche de
  *   fournisseur archivée ou restaurée (deleted_at qui change) par une
  *   écriture qui n'est pas faite dans l'espace de la société (magasin de
  *   la dernière écriture non nul) ou dont le dernier auteur n'est pas le
@@ -538,6 +540,7 @@ final class GardesDesCabinets
                 ['(NEW.modifie_par IS DISTINCT FROM OLD.modifie_par OR NEW.modifie_dans_magasin_id IS DISTINCT FROM OLD.modifie_dans_magasin_id) AND NEW.modifie_dans_magasin_id IS NULL AND NOT '.self::gereLesFournisseursDeLaSociete('modifie_par'), 'une fiche de fournisseur ne s\'écrit hors d\'un magasin que par le propriétaire de sa société ou un administrateur autorisé à gérer les fournisseurs', self::MODIFICATION],
             ],
             self::FOURNISSEURS_ARCHIVES_PAR_LA_SOCIETE => [
+                ['NEW.deleted_at IS NOT NULL', 'une fiche de fournisseur naît toujours active : elle ne s\'archive qu\'ensuite, dans l\'espace de la société', self::INSERTION],
                 ['NEW.deleted_at IS DISTINCT FROM OLD.deleted_at AND (NEW.modifie_dans_magasin_id IS NOT NULL OR NOT '.self::gereLesFournisseursDeLaSociete('modifie_par').')', 'une fiche de fournisseur ne s\'archive et ne se restaure que dans l\'espace de la société, au nom de son propriétaire ou d\'un administrateur autorisé à gérer les fournisseurs', self::MODIFICATION],
             ],
         };

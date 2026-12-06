@@ -64,6 +64,8 @@ final class ReglesDIsolation
 
     public const REGLE_CABINETS = 'Cabinets d\'expertise comptable : un compte d\'un cabinet n\'entre chez un client que par le lien de son cabinet, dans les magasins que le client lui ouvre.';
 
+    public const REGLE_JOURNAL_DES_FICHES = 'Clients, produits, fournisseurs : chaque création, modification, archivage et restauration d\'une fiche de fournisseur s\'inscrit au journal d\'audit, au nom de son auteur ; seule la page « Fournisseurs » de l\'espace de la société l\'écrit hors d\'un magasin.';
+
     public const REGLE_CHAINES = 'Caisse et clôtures, Journal d\'audit : chaque chaîne du registre, du journal des événements et du journal d\'audit ne contient que des maillons de son magasin ou de sa société.';
 
     public const REGLE_PROTECTIONS = 'Protocole de rigueur, point 2, et Outillage : la base porte ses gardes (ajout seul, documents émis, stock, registre, journaux, charges validées, affectations, autorisations d\'un cabinet et d\'un expert-comptable, ventes au nom d\'un compte autorisé, ventes et devis numérotés après le choix du régime de TVA, crédits de TVA déclarés), actives, chaque fonction avec son search_path fixé.';
@@ -266,8 +268,8 @@ final class ReglesDIsolation
         'devis' => ['garde_regime_tva_devis'],
         'enregistrements_fiscaux' => ['enregistrements_fiscaux_ajout_seul_delete', 'enregistrements_fiscaux_ajout_seul_truncate', 'enregistrements_fiscaux_ajout_seul_update', 'garde_regime_tva_enregistrements_fiscaux', 'garde_vente_enregistrements_fiscaux'],
         'factures' => ['factures_cloture_caisse_id_figee', 'garde_documents_emis_factures', 'garde_vente_factures'],
-        'factures_achat' => ['factures_achat_repere_grand_livre_figee', 'factures_achat_seulement_avec_des_articles', 'magasins_ouverts_a_l_expert_comptable'],
-        'fournisseurs' => ['fournisseurs_archives_par_la_societe', 'fournisseurs_ecrits_hors_d_un_magasin', 'magasins_ouverts_a_l_expert_comptable'],
+        'factures_achat' => ['factures_achat_fournisseur_fige', 'factures_achat_repere_grand_livre_figee', 'factures_achat_seulement_avec_des_articles', 'magasins_ouverts_a_l_expert_comptable'],
+        'fournisseurs' => ['fournisseurs_archives_par_la_societe', 'fournisseurs_ecrits_hors_d_un_magasin', 'fournisseurs_societe_id_figee', 'magasins_ouverts_a_l_expert_comptable'],
         'identifiants' => ['garde_identifiants', 'garde_identifiants_vidage'],
         'inventaires_ouverture' => ['inventaires_ouverture_seulement_avec_des_articles', 'magasins_ouverts_a_l_expert_comptable'],
         'invitations_cabinet' => ['invitations_d_un_cabinet'],

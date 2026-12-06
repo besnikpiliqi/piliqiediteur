@@ -10,6 +10,7 @@ use App\Domain\Achats\Events\AvoirFournisseurEmis;
 use App\Domain\Achats\Events\FactureAchatValidee;
 use App\Domain\Achats\Models\AvoirFournisseur;
 use App\Domain\Achats\Models\FactureAchat;
+use App\Domain\Achats\Services\MontantsDuFournisseur;
 use App\Domain\Authorization\AutorisationsSociete;
 use App\Domain\Authorization\OperateurCourant;
 use App\Domain\Authorization\PermissionRegistry;
@@ -36,7 +37,9 @@ use App\Domain\CaisseSecurisee\Services\SignataireFiscal;
 use App\Domain\CaisseSecurisee\Support\HorlogeDuSysteme;
 use App\Domain\Calendrier\Calendrier;
 use App\Domain\Catalogue\Models\Produit;
+use App\Domain\Contacts\Actions\CreerUneFicheAction;
 use App\Domain\Contacts\Actions\GererLesFournisseursDeLaSocieteAction;
+use App\Domain\Contacts\Actions\ModifierUneFicheAction;
 use App\Domain\Contacts\Models\Client;
 use App\Domain\Contacts\Models\Fournisseur;
 use App\Domain\Facturation\Actions\CreerAvoirAction;
@@ -96,6 +99,7 @@ use App\Domain\Tenancy\Services\ControleSirene;
 use App\Domain\Tenancy\Services\SiretsDesMagasins;
 use App\Domain\Tenancy\Services\TenantContext;
 use App\Domain\Tenancy\Support\CleDuModele;
+use App\Domain\Tenancy\Support\FicheLue;
 use App\Domain\Tenancy\Support\GardesDesDroits;
 use App\Domain\Tenancy\Support\InterventionDeLEditeur;
 use App\Domain\Tenancy\Support\ValeurRequise;
@@ -2165,6 +2169,72 @@ abstract class TestCase extends BaseTestCase
     }
 
     /**
+     * Un fournisseur créé dans ce magasin par ce compte, par l'action des
+     * écrans du magasin (voir CreerUneFicheAction) : la fiche retient son
+     * auteur, son nom figé et le magasin de sa création, et le journal
+     * d'audit du magasin l'inscrit. Le contexte d'avant est rétabli
+     * ensuite.
+     *
+     * @param  array<string, mixed>  $attributs
+     */
+    protected function fournisseurCreePar(User $auteur, Magasin $magasin, array $attributs): Fournisseur
+    {
+        return app(TenantContext::class)->runAs($magasin, fn (): Fournisseur => app(CreerUneFicheAction::class)->handle($auteur, Fournisseur::class, $attributs));
+    }
+
+    /**
+     * Ce fournisseur corrigé dans ce magasin par ce compte, par l'action des
+     * écrans du magasin (voir ModifierUneFicheAction), depuis la fiche telle
+     * qu'elle est en base : la fiche retient son auteur, son nom figé et le
+     * magasin de cette écriture. Le contexte d'avant est rétabli ensuite.
+     *
+     * @param  array<string, mixed>  $corrections
+     */
+    protected function fournisseurModifiePar(User $auteur, Magasin $magasin, Fournisseur $fournisseur, array $corrections): Fournisseur
+    {
+        return app(TenantContext::class)->runAs($magasin, function () use ($auteur, $fournisseur, $corrections): Fournisseur {
+            $lue = Fournisseur::query()->findOrFail($fournisseur->getKey());
+
+            return app(ModifierUneFicheAction::class)->handle($auteur, $lue, FicheLue::de($lue)->valeurs(), $corrections);
+        });
+    }
+
+    /**
+     * L'état d'une page d'un fournisseur (son formulaire « data » et la
+     * fiche lue « ficheLue »), que le navigateur lit (wire:snapshot), ne
+     * garde que les champs de la fiche, sans l'identifiant de ces
+     * magasins ; son HTML, état compris, ne porte ni les colonnes des
+     * écritures de la fiche (auteurs, noms figés, magasins, dates) ni ces
+     * textes (le nom d'un auteur, un magasin). Les textes s'écrivent sans
+     * accent : l'état les écrirait en JSON, qui échappe les accents.
+     *
+     * @param  list<int>  $magasins
+     * @param  list<string>  $textes
+     */
+    protected function assertQueLaPageNeGardeQueLesChampsDuFournisseur(Testable $page, array $magasins, array $textes): void
+    {
+        $champs = (new Fournisseur)->getFillable();
+
+        foreach (['data', 'ficheLue'] as $propriete) {
+            $etat = $page->get($propriete);
+            $valeurs = is_array($etat) ? $etat : [];
+
+            $this->assertSame([], array_values(array_diff(array_map(strval(...), array_keys($valeurs)), $champs)), "L'état « {$propriete} » de la page ne garde que les champs de la fiche.");
+
+            foreach ($magasins as $magasin) {
+                $this->assertNotContains($magasin, $valeurs);
+                $this->assertNotContains((string) $magasin, $valeurs);
+            }
+        }
+
+        $html = $page->html();
+
+        foreach (['cree_par', 'cree_par_nom', 'cree_dans_magasin_id', 'modifie_par', 'modifie_par_nom', 'modifie_dans_magasin_id', 'created_at', 'updated_at', 'deleted_at', ...$textes] as $absent) {
+            $this->assertStringNotContainsString($absent, $html);
+        }
+    }
+
+    /**
      * Archive ce fournisseur depuis l'espace de sa société, comme le fait
      * la page « Fournisseurs » : au nom de cet auteur, ou du propriétaire de
      * la société (un magasin n'archive jamais un fournisseur). Le contexte
@@ -2209,6 +2279,39 @@ abstract class TestCase extends BaseTestCase
             );
 
             return $valide ? app(ValiderFactureAchatAction::class)->handle($auteur, $achat) : $achat;
+        });
+    }
+
+    /**
+     * Un achat validé de ce magasin chez ce fournisseur de la société, daté
+     * de $dateFacture, aux montants qu'écrit la facture du fournisseur : une
+     * ligne d'un article par élément de $lignes, chacune d'un produit sans
+     * suivi de stock à son taux, à son prix HT ; la TVA de chaque taux
+     * nommé dans $tvaEcrite est celle qu'écrit la facture, passée par
+     * MontantsDuFournisseur à CreerFactureAchatAction, celle d'un autre taux
+     * celle que PILIQI propose. Au nom du responsable de test du magasin ;
+     * le contexte d'avant est rétabli ensuite.
+     *
+     * @param  list<array{taux: string, prix_ht: string}>  $lignes
+     * @param  list<array{taux_tva: string, montant_tva: string}>  $tvaEcrite
+     */
+    protected function achatAuxMontantsDuFournisseur(Magasin $magasin, Fournisseur $fournisseur, array $lignes, array $tvaEcrite = [], string $dateFacture = '2026-10-01'): FactureAchat
+    {
+        return app(TenantContext::class)->runAs($magasin, function () use ($magasin, $fournisseur, $lignes, $tvaEcrite, $dateFacture): FactureAchat {
+            $auteur = self::responsableDeTest($magasin);
+            $achat = app(CreerFactureAchatAction::class)->handle(
+                $auteur,
+                $fournisseur,
+                array_map(fn (array $ligne): array => [
+                    'produit_id' => Produit::factory()->create(['taux_tva' => $ligne['taux'], 'suivi_stock' => false])->id,
+                    'quantite' => 1,
+                    'prix_unitaire_ht' => $ligne['prix_ht'],
+                ], $lignes),
+                ['date_facture' => $dateFacture],
+                MontantsDuFournisseur::depuisLaSaisie(['taux' => $tvaEcrite]),
+            );
+
+            return app(ValiderFactureAchatAction::class)->handle($auteur, $achat);
         });
     }
 

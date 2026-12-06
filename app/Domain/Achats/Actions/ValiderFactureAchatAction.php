@@ -50,7 +50,16 @@ use LogicException;
  * sous un verrou partagé, après la facture d'achat, puis ses produits
  * (voir plus bas). Leur archivage, qui verrouille la fiche (voir
  * ArchiverUneFicheAction), passe donc tout entier avant la validation,
- * qui le voit et la refuse, ou après elle, qu'il attend. Ses
+ * qui le voit et la refuse, ou après elle, qu'il attend. Le fournisseur
+ * ainsi relu donne aussi à la facture d'achat la copie de son identité
+ * (nom, SIRET, n° de TVA, adresse et pays), figée dans la même sauvegarde
+ * que son numéro (voir FactureAchat::figerLeFournisseur()) : sa fiche de
+ * saisie, ses récapitulatifs, ses téléchargements et ses déclarations la
+ * lisent là, jamais sur la fiche, qu'un magasin de la société ou l'espace
+ * de la société peut modifier ensuite. La modification de la fiche, qui
+ * la verrouille (voir ModifierUneFicheAction), passe donc tout entière
+ * avant la copie ou après elle : la copie n'est jamais un mélange de deux
+ * versions de la fiche. Ses
  * nouveaux produits naissent alors, avant son numéro (voir
  * ConstructeurLigneAchat::creerLesNouveauxProduits()) : un refus (prix de
  * vente manquant, référence prise entre-temps) annule toute la validation,
@@ -166,6 +175,7 @@ class ValiderFactureAchatAction
         $maintenant = CarbonImmutable::now();
         $numero = $this->numerotation->suivant($factureAchat->magasin, TypeDocument::FactureAchat, $factureAchat->magasin->calendrier()->anneeDe($maintenant));
 
+        $factureAchat->figerLeFournisseur($fournisseur);
         $factureAchat->forceFill([
             'numero' => $numero,
             'rang_validation' => $this->numerotation->rangSuivant($factureAchat->magasin, TypeDocument::FactureAchat),

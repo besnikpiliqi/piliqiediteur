@@ -4,10 +4,12 @@ namespace App\Domain\Achats\Models;
 
 use App\Domain\Achats\Enums\SourceAvoirFournisseur;
 use App\Domain\Achats\Enums\StatutAvoirFournisseur;
+use App\Domain\Achats\Services\CopieFournisseur;
 use App\Domain\Calendrier\Casts\Instant;
 use App\Domain\Catalogue\Models\Produit;
 use App\Domain\Tenancy\Concerns\BelongsToMagasin;
 use App\Domain\Tenancy\Concerns\FigeLeNomDeSesAuteurs;
+use App\Domain\Tenancy\Support\ValeurRequise;
 use Database\Factories\AvoirFournisseurFactory;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
@@ -89,6 +91,16 @@ class AvoirFournisseur extends Model
     public function factureAchat(): BelongsTo
     {
         return $this->belongsTo(FactureAchat::class);
+    }
+
+    /**
+     * Le fournisseur que l'avoir imprime et déclare : celui de sa facture
+     * d'achat, figé à sa validation (voir FactureAchat::copieFournisseur()),
+     * jamais la fiche du fournisseur telle qu'elle est devenue.
+     */
+    public function copieFournisseur(): CopieFournisseur
+    {
+        return ValeurRequise::de($this->factureAchat, 'la facture d\'achat de l\'avoir fournisseur')->copieFournisseur();
     }
 
     /**

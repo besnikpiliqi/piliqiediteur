@@ -4,9 +4,12 @@ namespace Tests\Feature\Achats;
 
 use App\Domain\Achats\Enums\StatutAvoirFournisseur;
 use App\Domain\Achats\Enums\StatutFactureAchat;
+use App\Domain\Achats\Models\FactureAchat;
+use App\Domain\Achats\Models\TauxFactureAchat;
 use App\Domain\Achats\Services\AchatsChezUnFournisseur;
 use App\Domain\Authorization\AutorisationsSociete;
 use App\Domain\Contacts\Models\Fournisseur;
+use App\Domain\Facturation\Services\CalculateurLigne;
 use App\Domain\Tenancy\Enums\Territoire;
 use App\Domain\Tenancy\Models\Magasin;
 use App\Domain\Tenancy\Services\TenantContext;
@@ -232,5 +235,89 @@ class AchatsChezUnFournisseurTest extends TestCase
         $deLaMartinique = array_values(array_filter($lignes, fn (array $ligne): bool => $ligne['magasin']->nom === 'Fort-de-France'));
 
         $this->assertSame([['Fort-de-France', 1, 3000, 0, 0, '2027-01-31']], self::sansLeModele($deLaMartinique));
+    }
+
+    /**
+     * Les achats de ce fournisseur que lit la fiche dans ce magasin, chacun
+     * en [HT, TTC] centimes, et les totaux des achats validés.
+     *
+     * @return array{achats: list<array{int, int}>, total_ht: int, total_ttc: int}
+     */
+    private function lusDans(Magasin $magasin): array
+    {
+        $lus = app(TenantContext::class)->runAs($magasin, fn (): array => $this->service()->dansLeMagasin($this->fournisseur));
+
+        return [
+            'achats' => array_map(fn (array $ligne): array => [$ligne['ht'], $ligne['ttc']], $lus['achats']),
+            'total_ht' => $lus['total_achats_ht'],
+            'total_ttc' => $lus['total_achats_ttc'],
+        ];
+    }
+
+    /**
+     * La TVA de chaque taux de cet achat telle qu'il l'enregistre, en
+     * [taux en centièmes de point, base HT, TVA] centimes, dans l'ordre de
+     * ses taux.
+     *
+     * @return list<array{int, int, int}>
+     */
+    private function tauxEnregistres(FactureAchat $achat): array
+    {
+        $calculateur = app(CalculateurLigne::class);
+
+        return app(TenantContext::class)->runAs(Magasin::query()->findOrFail($achat->magasin_id), fn (): array => FactureAchat::query()->findOrFail($achat->id)->taux()->get()->map(fn (TauxFactureAchat $taux): array => [
+            $calculateur->enCentiemes($taux->taux_tva),
+            $calculateur->enCentiemes($taux->base_ht),
+            $calculateur->enCentiemes($taux->montant_tva),
+        ])->values()->all());
+    }
+
+    /**
+     * Un achat de 10,00 € HT dont la facture du fournisseur écrit 2,01 € de
+     * TVA, au lieu des 2,00 € que PILIQI propose (un centime d'écart,
+     * accepté sans question), passé par MontantsDuFournisseur à
+     * CreerFactureAchatAction : l'achat enregistre 12,01 € TTC, et la fiche
+     * du fournisseur dit 12,01 €, jamais les 12,00 € d'une TVA recalculée.
+     */
+    public function test_le_ttc_de_la_fiche_est_celui_qu_ecrit_la_facture_du_fournisseur(): void
+    {
+        $achat = $this->achatAuxMontantsDuFournisseur($this->lyon1, $this->fournisseur, [['taux' => '20', 'prix_ht' => '10.00']], [['taux_tva' => '20', 'montant_tva' => '2.01']]);
+
+        $this->assertSame(['10.00', '2.01', '12.01'], [(string) $achat->total_ht, (string) $achat->total_tva, (string) $achat->total_ttc]);
+        $this->assertSame([[2000, 1000, 201]], $this->tauxEnregistres($achat));
+        $this->assertSame(['achats' => [[1000, 1201]], 'total_ht' => 1000, 'total_ttc' => 1201], $this->lusDans($this->lyon1));
+    }
+
+    /**
+     * Deux achats de 0,03 € HT, chacun à 0,04 € TTC (0,006 € de TVA, arrondie
+     * une fois à 0,01 €) : la fiche additionne les TTC enregistrés, 0,08 €,
+     * jamais les 0,07 € que donnerait la TVA de leur total HT (0,06 € × 20 %
+     * = 0,012 €).
+     */
+    public function test_deux_achats_de_trois_centimes_font_huit_centimes_ttc(): void
+    {
+        $this->achatChez($this->lyon1, $this->fournisseur, '0.03', '2026-10-01');
+        $this->achatChez($this->lyon1, $this->fournisseur, '0.03', '2026-10-02');
+
+        $this->assertSame(['achats' => [[3, 4], [3, 4]], 'total_ht' => 6, 'total_ttc' => 8], $this->lusDans($this->lyon1));
+    }
+
+    /**
+     * Plusieurs taux : un achat de 10,00 € HT à 20 % (la facture écrit
+     * 2,01 € de TVA) et de 3,33 € HT à 5,5 % (PILIQI propose 0,18 €, pour
+     * 0,183 15 €), soit 15,52 € TTC, puis un achat de 2,00 € HT à 5,5 %
+     * (0,11 €), soit 2,11 € TTC : chaque taux garde sa TVA, et la fiche
+     * additionne 15,33 € HT et 17,63 € TTC, sans recalculer la TVA d'aucun
+     * total.
+     */
+    public function test_plusieurs_taux_additionnent_les_montants_enregistres_de_chaque_taux(): void
+    {
+        $deuxTaux = $this->achatAuxMontantsDuFournisseur($this->lyon1, $this->fournisseur, [['taux' => '20', 'prix_ht' => '10.00'], ['taux' => '5.5', 'prix_ht' => '3.33']], [['taux_tva' => '20', 'montant_tva' => '2.01']], '2026-10-01');
+        $unTaux = $this->achatAuxMontantsDuFournisseur($this->lyon1, $this->fournisseur, [['taux' => '5.5', 'prix_ht' => '2.00']], [], '2026-10-02');
+
+        $this->assertSame([[2000, 1000, 201], [550, 333, 18]], $this->tauxEnregistres($deuxTaux));
+        $this->assertSame([[550, 200, 11]], $this->tauxEnregistres($unTaux));
+        $this->assertSame(['achats' => [[200, 211], [1333, 1552]], 'total_ht' => 1533, 'total_ttc' => 1763], $this->lusDans($this->lyon1));
+        $this->assertSame([['Lyon 1', 2, 1533, 0, 0, '2026-10-02'], ['Lyon 2', 0, 0, 0, 0, null]], self::sansLeModele(app(TenantContext::class)->runAsSociete($this->lyon1->societe, fn (): array => $this->service()->parMagasin($this->proprietaireDe($this->lyon1), $this->lyon1->societe, $this->fournisseur))));
     }
 }

@@ -62,6 +62,14 @@ use LogicException;
  * avant la facture d'achat (voir
  * ConstructeurLigneAchat::verrouillerLeRegistreSiUnTauxChange()).
  *
+ * Une facture validée garde l'identité de son fournisseur figée à sa
+ * validation (voir FactureAchat::figerLeFournisseur()) : sa correction ne
+ * la reprend jamais de la fiche, qu'un magasin de la société ou l'espace de
+ * la société a pu modifier depuis, sauf quand elle change de fournisseur ;
+ * elle copie alors, dans la même sauvegarde que son nouveau fournisseur,
+ * l'identité de la fiche de celui-ci, relue sous le verrou partagé
+ * ci-dessus. Un brouillon n'en a aucune et lit la fiche.
+ *
  * Un magasin suspendu ou fermé ne corrige plus ses factures d'achat (voir
  * Magasin::verifierQuIlEstOuvert()) : comme à la validation (voir
  * ValiderFactureAchatAction), sa ligne se relit sous un verrou partagé,
@@ -197,6 +205,11 @@ class ModifierFactureAchatAction
 
             return $this->operateur->pendant($compte, function () use ($compte, $factureAchat, $fournisseur, $lignes, $attributs, $montants, $pieces, $estValidee, $produitsAvant, $avant): FactureAchat {
                 $factureAchat->fill([...$attributs, 'fournisseur_id' => $fournisseur->getKey()])->verifierLaDateDeLaSaisie();
+
+                if ($estValidee && $factureAchat->isDirty('fournisseur_id')) {
+                    $factureAchat->figerLeFournisseur($fournisseur);
+                }
+
                 $factureAchat->save();
 
                 $document = $this->constructeurLignes->enregistrer($compte, $factureAchat, $lignes, $montants);

@@ -4,6 +4,7 @@ namespace App\Filament\App\Resources;
 
 use App\Domain\Achats\Enums\SourceAvoirFournisseur;
 use App\Domain\Achats\Models\AvoirFournisseur;
+use App\Domain\Recherche\RechercheSansAccents;
 use App\Filament\App\FicheDUnDocument;
 use App\Filament\App\Resources\AvoirFournisseurResource\Pages;
 use Filament\Infolists\Components\Section as InfolistSection;
@@ -48,14 +49,15 @@ class AvoirFournisseurResource extends Resource
     protected static ?string $pluralModelLabel = 'avoirs fournisseur';
 
     /**
-     * Chaque avoir avec sa facture d'achat, son fournisseur et le nombre de
-     * ses pièces du fournisseur, lus par la même requête que la liste.
+     * Chaque avoir avec sa facture d'achat et le nombre de ses pièces du
+     * fournisseur, lus par la même requête que la liste ; le fournisseur
+     * qu'il montre est la copie figée de sa facture d'achat.
      *
      * @return Builder<Model>
      */
     public static function getEloquentQuery(): Builder
     {
-        return parent::getEloquentQuery()->with(['factureAchat.fournisseur'])->withCount('pieces');
+        return parent::getEloquentQuery()->with(['factureAchat'])->withCount('pieces');
     }
 
     /**
@@ -80,7 +82,7 @@ class AvoirFournisseurResource extends Resource
                     ->label('Facture d\'achat créditée')
                     ->url(fn (AvoirFournisseur $record): ?string => FicheDUnDocument::adresse($record->factureAchat))
                     ->color(fn (AvoirFournisseur $record): ?string => FicheDUnDocument::adresse($record->factureAchat) === null ? null : 'primary'),
-                TextEntry::make('factureAchat.fournisseur.nom')->label('Fournisseur'),
+                TextEntry::make('factureAchat.fournisseur.nom')->label('Fournisseur')->state(fn (AvoirFournisseur $record): string => $record->copieFournisseur()->nom),
                 TextEntry::make('numero_fournisseur')->label('N° de l\'avoir du fournisseur')->placeholder('—'),
                 TextEntry::make('date_emission')->label('Émis le')->dateTime('d/m/Y')->placeholder('—'),
                 TextEntry::make('motif')->label('Motif')->placeholder('—')->columnSpanFull(),
@@ -117,7 +119,10 @@ class AvoirFournisseurResource extends Resource
             ->columns([
                 Tables\Columns\TextColumn::make('numero')->label('Numéro')->rechercheSansAccents(),
                 Tables\Columns\TextColumn::make('factureAchat.numero')->label('Facture d\'achat créditée')->rechercheSansAccents(),
-                Tables\Columns\TextColumn::make('factureAchat.fournisseur.nom')->label('Fournisseur')->rechercheSansAccents(),
+                Tables\Columns\TextColumn::make('factureAchat.fournisseur.nom')
+                    ->label('Fournisseur')
+                    ->state(fn (AvoirFournisseur $record): string => $record->copieFournisseur()->nom)
+                    ->searchable(query: RechercheSansAccents::dans('factureAchat.fournisseur_nom')),
                 Tables\Columns\TextColumn::make('numero_fournisseur')->label('N° de l\'avoir du fournisseur')->placeholder('—')->rechercheSansAccents()->toggleable(),
                 Tables\Columns\TextColumn::make('total_ttc')->label('Total TTC')->money('EUR')->sortable(),
                 FactureAchatResource::colonneTvaAVerifier(),

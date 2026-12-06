@@ -1,10 +1,12 @@
 <?php
 
+use App\Domain\Achats\Support\GardesDeLIdentiteDuFournisseur;
 use App\Domain\Cabinets\Support\GardesDesCabinets;
 use App\Domain\CaisseSecurisee\Support\DeclencheursDeProtection;
 use App\Domain\Tenancy\Support\GardesDesTypesDActivite;
 use Illuminate\Database\Migrations\Migration;
 use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Schema;
 
 return new class extends Migration
@@ -19,6 +21,25 @@ return new class extends Migration
             // est un fournisseur de la société (voir Fournisseur).
             $table->unsignedBigInteger('societe_id');
             $table->foreignId('fournisseur_id');
+            // La copie du fournisseur prise à la validation (voir
+            // FactureAchat::figerLeFournisseur()) : nom, identifiants,
+            // adresse et pays tels que les lisent la fiche de saisie, les
+            // récapitulatifs, les téléchargements et les déclarations, que
+            // la fiche du fournisseur, commune aux magasins de la société,
+            // change ou non ensuite. Vides sur un brouillon, qui lit la
+            // fiche ; reprises de la nouvelle fiche quand la correction
+            // d'un achat validé change de fournisseur (voir
+            // ModifierFactureAchatAction). La base tient cette copie (voir
+            // GardesDeLIdentiteDuFournisseur et la contrainte
+            // factures_achat_identite_du_fournisseur).
+            $table->string('fournisseur_nom', 150)->nullable();
+            $table->string('fournisseur_siret', 14)->nullable();
+            $table->string('fournisseur_numero_tva', 20)->nullable();
+            $table->string('fournisseur_adresse')->nullable();
+            $table->string('fournisseur_complement_adresse')->nullable();
+            $table->string('fournisseur_code_postal', 10)->nullable();
+            $table->string('fournisseur_ville', 100)->nullable();
+            $table->string('fournisseur_pays', 2)->nullable();
             $table->foreignId('cree_par')->nullable()->constrained('users')->restrictOnDelete();
             // Le nom de cette personne au moment de l'opération (voir
             // FigeLeNomDeSesAuteurs) : l'historique ne le relit jamais sur
@@ -112,12 +133,18 @@ return new class extends Migration
         GardesDesTypesDActivite::poser(GardesDesTypesDActivite::FACTURES_ACHAT);
         GardesDesCabinets::poserLesMagasinsOuverts('factures_achat');
         DeclencheursDeProtection::colonneFigee('factures_achat', 'repere_grand_livre');
+        // Un brouillon n'a aucune identité figée ; un achat validé a au
+        // moins le nom et le pays de son fournisseur, que sa fiche porte
+        // toujours.
+        DB::statement("ALTER TABLE factures_achat ADD CONSTRAINT factures_achat_identite_du_fournisseur CHECK ((statut <> 'validee' AND fournisseur_nom IS NULL AND fournisseur_siret IS NULL AND fournisseur_numero_tva IS NULL AND fournisseur_adresse IS NULL AND fournisseur_complement_adresse IS NULL AND fournisseur_code_postal IS NULL AND fournisseur_ville IS NULL AND fournisseur_pays IS NULL) OR (statut = 'validee' AND fournisseur_nom IS NOT NULL AND fournisseur_pays IS NOT NULL))");
+        GardesDeLIdentiteDuFournisseur::poser();
     }
 
     public function down(): void
     {
         GardesDesCabinets::retirerLesMagasinsOuverts('factures_achat');
         GardesDesTypesDActivite::retirer(GardesDesTypesDActivite::FACTURES_ACHAT);
+        GardesDeLIdentiteDuFournisseur::retirer();
         Schema::dropIfExists('factures_achat');
         DeclencheursDeProtection::retirerLaColonneFigee('factures_achat', 'repere_grand_livre');
     }

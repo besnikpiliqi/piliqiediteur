@@ -4,6 +4,7 @@ namespace Tests\Feature\Catalogue;
 
 use App\Domain\Achats\Actions\CreerFactureAchatAction;
 use App\Domain\Catalogue\Models\Produit;
+use App\Domain\Contacts\Actions\ArchiverUneFicheAction;
 use App\Domain\Contacts\Models\Client;
 use App\Domain\Contacts\Models\Fournisseur;
 use App\Domain\Facturation\Actions\CreerDevisAction;
@@ -17,6 +18,7 @@ use Illuminate\Database\UniqueConstraintViolationException;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\DB;
 use InvalidArgumentException;
+use LogicException;
 use PHPUnit\Framework\Attributes\DataProvider;
 use Tests\TestCase;
 
@@ -279,7 +281,9 @@ class ProduitTest extends TestCase
     }
 
     /**
-     * Le fournisseur d'un produit, archivé compris, reste dans la base.
+     * Le fournisseur d'un produit, archivé compris, reste dans la base : la
+     * fiche refuse forceDelete() d'elle-même, et la base refuse aussi son
+     * effacement sans les événements de la fiche (forceDeleteQuietly()).
      */
     public function test_le_fournisseur_d_un_produit_ne_s_efface_jamais_de_la_base(): void
     {
@@ -287,7 +291,8 @@ class ProduitTest extends TestCase
         Produit::factory()->create()->rattacherAuFournisseur($fournisseur->id);
         $this->archiverLeFournisseurDeLaSociete($fournisseur);
 
-        $this->assertThrows($this->dansUnPointDeSauvegarde(fn () => $fournisseur->forceDelete()), QueryException::class);
+        $this->assertThrows(fn (): ?bool => $fournisseur->forceDelete(), LogicException::class, ArchiverUneFicheAction::REFUS_FOURNISSEUR);
+        $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): ?bool => $fournisseur->forceDeleteQuietly()), QueryException::class);
 
         $this->assertSoftDeleted($fournisseur);
     }

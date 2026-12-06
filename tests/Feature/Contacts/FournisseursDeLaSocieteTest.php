@@ -204,7 +204,8 @@ class FournisseursDeLaSocieteTest extends TestCase
     public function test_le_fournisseur_archive_d_une_autre_societe_ne_se_lit_pas_par_la_relation(): void
     {
         $contexte = app(TenantContext::class);
-        $fournisseurDeMarseille = $contexte->runAs($this->marseille, fn (): Fournisseur => Fournisseur::factory()->create(['deleted_at' => now()]));
+        $fournisseurDeMarseille = $this->fournisseurCreeDans($this->marseille);
+        $this->archiverLeFournisseurDeLaSociete($fournisseurDeMarseille);
         $contexte->set($this->lyon1);
         $produit = Produit::factory()->create();
         $pointerVersMarseille = fn (): int => $this->ecrireSansDeclencheurs('produits', $produit->id, ['fournisseur_id' => $fournisseurDeMarseille->id]);
@@ -223,7 +224,8 @@ class FournisseursDeLaSocieteTest extends TestCase
     public function test_le_fournisseur_archive_d_un_autre_magasin_de_la_societe_se_lit_par_la_relation(): void
     {
         $contexte = app(TenantContext::class);
-        $archive = $contexte->runAs($this->lyon1, fn (): Fournisseur => Fournisseur::factory()->create(['nom' => 'Grossiste fermé', 'deleted_at' => now()]));
+        $archive = $this->fournisseurCreeDans($this->lyon1, ['nom' => 'Grossiste fermé']);
+        $this->archiverLeFournisseurDeLaSociete($archive);
         $contexte->set($this->lyon2);
         $produit = Produit::factory()->create();
         $produit->rattacherAuFournisseur($archive->id);

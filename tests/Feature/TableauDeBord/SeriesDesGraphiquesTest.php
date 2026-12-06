@@ -610,6 +610,45 @@ class SeriesDesGraphiquesTest extends TestCase
     }
 
     /**
+     * La barre d'un fournisseur de la société additionne les montants
+     * hors taxe enregistrés de chaque magasin, nets des avoirs émis :
+     * « Lyon Centre » achète 50,00 € HT, « Villeurbanne » 30,01 € HT en deux
+     * lignes (10,00 € et 20,01 €), puis lui retourne la première par un
+     * avoir émis de 10,00 € HT. Le propriétaire lit une seule barre de
+     * 70,01 €, qui ne nomme aucun magasin ; un administrateur à qui le
+     * propriétaire n'ouvre que Lyon lit 50,00 €, et rien de Villeurbanne :
+     * ni son achat, ni son avoir, ni son nom.
+     */
+    public function test_la_barre_d_un_fournisseur_additionne_les_magasins_nets_des_avoirs_dans_la_portee(): void
+    {
+        $this->travelTo(self::aParis('2026-10-10 10:00:00'));
+        $lyon = $this->completerIdentiteLegale($this->ouvrirUneSociete(['nom' => 'Lyon Centre']));
+        $villeurbanne = $this->ouvrirUnAutreMagasin($lyon, ['nom' => 'Villeurbanne']);
+        $grossiste = $this->fournisseurCreeDans($lyon, ['nom' => 'Grossiste Est']);
+        $this->achatChez($lyon, $grossiste, '5.00', '2026-10-10', quantite: 10);
+        $deVilleurbanne = $this->achatAuxMontantsDuFournisseur($villeurbanne, $grossiste, [['taux' => '20', 'prix_ht' => '10.00'], ['taux' => '20', 'prix_ht' => '20.01']], dateFacture: '2026-10-10');
+        $avoir = $this->avoirFournisseurSur($deVilleurbanne, 1);
+        $administrateur = $this->administrateur($lyon, [$lyon->id], autorisationsMagasin: $this->modeleAvecLesGraphiques($lyon));
+        $this->travelTo(self::aParis('2026-10-15 12:00:00'));
+
+        $this->assertSame('10.00', $avoir->total_ht);
+        $this->assertSame('30.01', $deVilleurbanne->total_ht);
+
+        $duProprietaire = $this->series($this->perimetreDuProprietaire($lyon), [Graphique::AchatsParFournisseur])[Graphique::AchatsParFournisseur->value];
+        $this->assertSame(['Grossiste Est'], $duProprietaire->etiquettes);
+        $this->assertSame(['Achats HT' => [7001]], $this->valeurs($duProprietaire));
+
+        app(TenantContext::class)->clear();
+        $perimetre = app(PerimetreDesGraphiques::class)->deLaSociete($administrateur, $lyon->societe);
+        $deLAdministrateur = $this->series($perimetre, [Graphique::AchatsParFournisseur])[Graphique::AchatsParFournisseur->value];
+
+        $this->assertSame([$lyon->id], $perimetre->magasins()->modelKeys());
+        $this->assertSame(['Grossiste Est'], $deLAdministrateur->etiquettes);
+        $this->assertSame(['Achats HT' => [5000]], $this->valeurs($deLAdministrateur));
+        $this->assertStringNotContainsString('Villeurbanne', (string) $deLAdministrateur->note);
+    }
+
+    /**
      * La lecture des noms de fournisseurs, hors de tout scope, ne sort
      * jamais de la société : un identifiant forgé, celui d'un fournisseur
      * d'une autre société, ne rend aucun nom ; ceux de la société

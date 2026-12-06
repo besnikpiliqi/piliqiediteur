@@ -460,10 +460,8 @@ class PagesDesChargesTest extends TestCase
     public function test_les_fournisseurs_proposes_sont_ceux_de_la_societe_et_jamais_d_une_autre(): void
     {
         app(TenantContext::class)->runAs($this->paris, fn () => Fournisseur::factory()->create(['nom' => 'Grossiste Est']));
-        app(TenantContext::class)->runAs($this->lyon, function (): void {
-            Fournisseur::factory()->create(['nom' => 'Grossiste Sud']);
-            Fournisseur::factory()->trashed()->create(['nom' => 'Grossiste fermé']);
-        });
+        app(TenantContext::class)->runAs($this->lyon, fn () => Fournisseur::factory()->create(['nom' => 'Grossiste Sud']));
+        $this->archiverLeFournisseurDeLaSociete($this->fournisseurCreeDans($this->lyon, ['nom' => 'Grossiste fermé']));
         $marseille = $this->ouvrirUneSociete(['nom' => 'Marseille']);
         app(TenantContext::class)->runAs($marseille, fn () => Fournisseur::factory()->create(['nom' => 'Grossiste Marseillais']));
         app(TenantContext::class)->clear();

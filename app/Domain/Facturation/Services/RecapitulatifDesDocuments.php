@@ -10,7 +10,6 @@ use App\Domain\Calendrier\Calendrier;
 use App\Domain\Charges\Enums\EtatDeLaCharge;
 use App\Domain\Charges\Models\Charge;
 use App\Domain\Charges\Models\LigneDeCharge;
-use App\Domain\Contacts\Models\Fournisseur;
 use App\Domain\Demonstration\SiteDePiliqi;
 use App\Domain\Facturation\Enums\ModePaiement;
 use App\Domain\Facturation\Enums\TypeDeDocumentTelechargeable;
@@ -45,8 +44,9 @@ use Illuminate\Support\Collection;
  * dans Excel (UTF-8 avec sa marque d'ordre des octets, séparateur « ; »,
  * virgule décimale, jours JJ/MM/AAAA), une ligne par document et par taux
  * de TVA : son type, son magasin, son numéro, son jour, son tiers (nom et
- * identifiant tels que le document les a figés ; pour un achat, son
- * fournisseur), l'origine d'un achat et sa marque « pièce du fournisseur
+ * identifiant tels que le document les a figés ; pour un achat ou un
+ * avoir fournisseur, le fournisseur figé à la validation de la facture
+ * d'achat), l'origine d'un achat et sa marque « pièce du fournisseur
  * manquante » (décision de l'éditeur du 03/11/2026, F1 = b), la base HT, le
  * taux, la TVA et le TTC de chaque taux, puis, sur la première ligne d'une
  * vente, ce qui en était payé et ce qui en restait dû à la fin du dernier
@@ -224,8 +224,10 @@ final class RecapitulatifDesDocuments
     /**
      * Les documents de ce magasin actif, lus ensemble type par type : les
      * ventes avec leurs lignes et ce qui en était payé à la fin de la
-     * période, les avoirs avec leurs lignes, les achats et les avoirs
-     * fournisseur avec leurs taux et leur fournisseur, les clôtures, et,
+     * période, les avoirs avec leurs lignes, les achats avec leurs taux et
+     * les avoirs fournisseur avec leurs taux et leur facture d'achat, qui
+     * portent l'identité figée de leur fournisseur (voir
+     * FactureAchat::copieFournisseur()), les clôtures, et,
      * pour les relevés, les paiements que la personne voit et le crédit
      * d'avoir utilisé de toute la période, par mois.
      *
@@ -249,8 +251,8 @@ final class RecapitulatifDesDocuments
             'ventes' => $ventes,
             'paye' => $this->payes(ValeursLues::entiers($ventes->keys()), $fin),
             'avoirs' => self::lesDocuments(Avoir::query()->with('lignes'), $identifiants(TypeDeDocumentTelechargeable::AvoirsClients)),
-            'achats' => self::lesDocuments(FactureAchat::query()->with(['taux', 'fournisseur']), $identifiants(TypeDeDocumentTelechargeable::FacturesAchat)),
-            'avoirsFournisseur' => self::lesDocuments(AvoirFournisseur::query()->with(['taux', 'factureAchat.fournisseur']), $identifiants(TypeDeDocumentTelechargeable::AvoirsFournisseur)),
+            'achats' => self::lesDocuments(FactureAchat::query()->with('taux'), $identifiants(TypeDeDocumentTelechargeable::FacturesAchat)),
+            'avoirsFournisseur' => self::lesDocuments(AvoirFournisseur::query()->with(['taux', 'factureAchat']), $identifiants(TypeDeDocumentTelechargeable::AvoirsFournisseur)),
             'clotures' => self::lesDocuments(ClotureCaisse::query(), $identifiants(TypeDeDocumentTelechargeable::Clotures)),
             'paiements' => $releves ? $this->documents->paiementsVisibles($compte, $calendrier, $du, $au)->get(['id', 'mode_paiement', 'montant', 'created_at'])->toBase()->groupBy(fn (Paiement $paiement): string => $parMois($paiement->created_at)) : null,
             'credits' => $releves ? AvoirAllocation::query()
@@ -305,14 +307,14 @@ final class RecapitulatifDesDocuments
             case TypeDeDocumentTelechargeable::FacturesAchat:
             case TypeDeDocumentTelechargeable::AvoirsFournisseur:
                 $achat = $document->type === TypeDeDocumentTelechargeable::FacturesAchat ? self::lu($lus['achats'], $document) : self::lu($lus['avoirsFournisseur'], $document);
-                $fournisseur = ValeurRequise::de(($achat instanceof FactureAchat ? $achat : ValeurRequise::de($achat->factureAchat, 'la facture d\'achat de l\'avoir fournisseur'))->fournisseur, 'le fournisseur de la facture d\'achat');
+                $fournisseur = $achat->copieFournisseur();
 
                 return array_values($achat->taux->map(fn (TauxFactureAchat|TauxAvoirFournisseur $taux): array => self::ligne($document, [
                     'taux' => self::taux($this->calculateur->enCentiemes($taux->taux_tva)),
                     'ht' => $this->calculateur->enCentiemes($taux->base_ht),
                     'tva' => $this->calculateur->enCentiemes($taux->montant_tva),
                     'ttc' => $this->calculateur->enCentiemes($taux->base_ht) + $this->calculateur->enCentiemes($taux->montant_tva),
-                ], identifiant: self::identifiantDuFournisseur($fournisseur)))->all());
+                ], identifiant: $fournisseur->identifiant()))->all());
             case TypeDeDocumentTelechargeable::Clotures:
                 $nets = self::lu($lus['clotures'], $document)->netParTaux();
 
@@ -449,11 +451,6 @@ final class RecapitulatifDesDocuments
     private static function identifiantDuClient(Facture|Avoir $document): string
     {
         return $document->client_siret ?? $document->client_siren ?? $document->client_numero_tva ?? $document->client_identifiant_etranger ?? '';
-    }
-
-    private static function identifiantDuFournisseur(Fournisseur $fournisseur): string
-    {
-        return $fournisseur->siret ?? $fournisseur->numero_tva ?? '';
     }
 
     /**

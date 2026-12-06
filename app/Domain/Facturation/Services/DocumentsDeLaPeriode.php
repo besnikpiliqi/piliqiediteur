@@ -82,7 +82,11 @@ use Illuminate\Support\Facades\Gate;
  * avoir et d'un avoir fournisseur, la date de la facture du fournisseur
  * d'un achat (à défaut, pour un achat reçu par l'API, le jour de sa
  * validation), la journée d'une clôture, le jour d'enregistrement d'un
- * paiement. Les montants sont ceux qu'enregistre chaque document,
+ * paiement. Le tiers d'une vente ou d'un avoir est le client figé à son
+ * émission ; celui d'un achat ou d'un avoir fournisseur, le fournisseur figé
+ * à la validation de la facture d'achat (voir
+ * FactureAchat::copieFournisseur()), jamais sa fiche telle qu'elle est
+ * devenue. Les montants sont ceux qu'enregistre chaque document,
  * additionnés en centimes pour un relevé des encaissements, jamais par la
  * base.
  */
@@ -604,22 +608,22 @@ final class DocumentsDeLaPeriode
                     ->get(['id', 'numero', 'date_emission', 'client_nom', 'total_ttc'])
                     ->map(fn (Avoir $avoir): DocumentTrouve => new DocumentTrouve($type, CleDuModele::de($magasin), $nom, (string) $avoir->id, (string) $avoir->numero, $calendrier->jourDe(ValeurRequise::de($avoir->date_emission, 'la date d\'émission de l\'avoir émis')), $avoir->client_nom, $this->calculateur->enCentiemes($avoir->total_ttc)))
                     ->all(),
-                TypeDeDocumentTelechargeable::FacturesAchat => self::achats(FactureAchat::query()->with('fournisseur'), $origine, $pieceManquanteSeulement)
+                TypeDeDocumentTelechargeable::FacturesAchat => self::achats(FactureAchat::query(), $origine, $pieceManquanteSeulement)
                     ->where('statut', StatutFactureAchat::Validee)
                     ->where(fn (Builder $factures): Builder => $factures->whereBetween('date_facture', [$du, $au])
                         ->orWhere(fn (Builder $sansDate): Builder => $sansDate->whereNull('date_facture')->where('date_validation', '>=', $debut)->where('date_validation', '<', $fin)))
                     ->orderBy('rang_validation')
                     ->get()
-                    ->map(fn (FactureAchat $facture): DocumentTrouve => new DocumentTrouve($type, CleDuModele::de($magasin), $nom, (string) $facture->id, (string) $facture->numero, $facture->date_facture ?? $calendrier->jourDe(ValeurRequise::de($facture->date_validation, 'la date de validation de la facture d\'achat validée')), ValeurRequise::de($facture->fournisseur, 'le fournisseur de la facture d\'achat')->nom, $this->calculateur->enCentiemes($facture->total_ttc), $facture->source->getLabel(), (bool) $facture->piece_manquante))
+                    ->map(fn (FactureAchat $facture): DocumentTrouve => new DocumentTrouve($type, CleDuModele::de($magasin), $nom, (string) $facture->id, (string) $facture->numero, $facture->date_facture ?? $calendrier->jourDe(ValeurRequise::de($facture->date_validation, 'la date de validation de la facture d\'achat validée')), $facture->copieFournisseur()->nom, $this->calculateur->enCentiemes($facture->total_ttc), $facture->source->getLabel(), (bool) $facture->piece_manquante))
                     ->sortBy(fn (DocumentTrouve $trouve): string => $trouve->jour)
                     ->values()
                     ->all(),
-                TypeDeDocumentTelechargeable::AvoirsFournisseur => self::achats(AvoirFournisseur::query()->with('factureAchat.fournisseur'), $origine, $pieceManquanteSeulement)
+                TypeDeDocumentTelechargeable::AvoirsFournisseur => self::achats(AvoirFournisseur::query()->with('factureAchat'), $origine, $pieceManquanteSeulement)
                     ->where('statut', StatutAvoirFournisseur::Emise)
                     ->where('date_emission', '>=', $debut)->where('date_emission', '<', $fin)
                     ->orderBy('date_emission')->orderBy('numero')
                     ->get()
-                    ->map(fn (AvoirFournisseur $avoir): DocumentTrouve => new DocumentTrouve($type, CleDuModele::de($magasin), $nom, (string) $avoir->id, (string) $avoir->numero, $calendrier->jourDe(ValeurRequise::de($avoir->date_emission, 'la date d\'émission de l\'avoir fournisseur émis')), ValeurRequise::de(ValeurRequise::de($avoir->factureAchat, 'la facture d\'achat de l\'avoir fournisseur')->fournisseur, 'le fournisseur de la facture d\'achat')->nom, $this->calculateur->enCentiemes($avoir->total_ttc), $avoir->source->getLabel(), (bool) $avoir->piece_manquante))
+                    ->map(fn (AvoirFournisseur $avoir): DocumentTrouve => new DocumentTrouve($type, CleDuModele::de($magasin), $nom, (string) $avoir->id, (string) $avoir->numero, $calendrier->jourDe(ValeurRequise::de($avoir->date_emission, 'la date d\'émission de l\'avoir fournisseur émis')), $avoir->copieFournisseur()->nom, $this->calculateur->enCentiemes($avoir->total_ttc), $avoir->source->getLabel(), (bool) $avoir->piece_manquante))
                     ->all(),
                 TypeDeDocumentTelechargeable::Clotures => self::siens(ClotureCaisse::query(), $droits['cloturesDeLEquipe'], $compte)
                     ->whereBetween('date_cloture', [$du, $au])

@@ -339,9 +339,11 @@ class MagasinsOuvertsAuCabinetTest extends TestCase
      * « Lyon 1 ». La base refuse alors toute écriture qui le garde pour
      * auteur, même quand le code oublie de le vérifier et que la colonne
      * ne change pas : la modifier en son nom, la modifier sans nommer
-     * d'auteur ; l'archiver depuis ce magasin est refusé d'abord par la
-     * garde de l'archivage, un magasin n'archivant jamais un fournisseur
-     * (voir GardesDesCabinets::FOURNISSEURS_ARCHIVES_PAR_LA_SOCIETE) ; rien
+     * d'auteur ; l'archiver depuis ce magasin, même sans les événements de
+     * la fiche (deleteQuietly(), que la fiche ne refuse pas d'elle-même),
+     * est refusé d'abord par la garde de l'archivage, un magasin n'archivant
+     * jamais un fournisseur (voir
+     * GardesDesCabinets::FOURNISSEURS_ARCHIVES_PAR_LA_SOCIETE) ; rien
      * ne s'écrit, et le propriétaire, nommé auteur, la modifie, puis
      * l'archive depuis l'espace de la société.
      */
@@ -362,7 +364,7 @@ class MagasinsOuvertsAuCabinetTest extends TestCase
         $this->assertFalse($marc->fresh()->peutOuvrir($lyon2));
         $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): bool => $fiche->fresh()->noterSonAuteur($marc)->fill(['telephone' => '0400000000'])->save()), QueryException::class, $refus);
         $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): bool => $fiche->fresh()->fill(['telephone' => '0400000000'])->save()), QueryException::class, $refus);
-        $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): ?bool => app(OperateurCourant::class)->pendant($marc, fn (): ?bool => tap($fiche->fresh(), fn (Fournisseur $relue): bool => $relue->noterSonAuteur($marc)->save())->delete())), QueryException::class, $refusDeLArchivage);
+        $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): ?bool => app(OperateurCourant::class)->pendant($marc, fn (): ?bool => tap($fiche->fresh(), fn (Fournisseur $relue): bool => $relue->noterSonAuteur($marc)->save())->deleteQuietly())), QueryException::class, $refusDeLArchivage);
         $this->assertSame([null, null, $marc->id], [$fiche->fresh()->telephone, Fournisseur::withTrashed()->whereKey($fiche->id)->value('deleted_at'), $fiche->fresh()->modifie_par]);
 
         $this->assertTrue($fiche->fresh()->noterSonAuteur($proprietaire)->fill(['telephone' => '0400000000'])->save());

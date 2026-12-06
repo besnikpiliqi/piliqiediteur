@@ -493,10 +493,11 @@ class FournisseursDeLEspaceDeLaSocieteTest extends TestCase
      *   d'écriture, l'un ou l'autre magasin de la société ;
      * - une mise à jour de la seule date, sans auteur nommé, sur une fiche
      *   écrite en dernier dans un magasin (par sa fabrique, sans auteur, ou
-     *   par le propriétaire depuis « Lyon 2 ») ;
-     * - delete() et restore() depuis un magasin, qui gardent ou écrivent ce
-     *   magasin.
-     * Rien ne s'écrit.
+     *   par le propriétaire depuis « Lyon 2 »), comme celle de
+     *   deleteQuietly() depuis un magasin, qui n'écrit que ses dates sans
+     *   les événements de la fiche.
+     * delete() et restore() depuis un magasin sont refusés avant, par la
+     * fiche elle-même (voir Fournisseur::booted()). Rien ne s'écrit.
      */
     public function test_la_base_refuse_l_archivage_et_la_restauration_ecrits_dans_un_magasin_meme_au_nom_du_proprietaire(): void
     {
@@ -527,11 +528,101 @@ class FournisseursDeLEspaceDeLaSocieteTest extends TestCase
         }
 
         $contexte->runAs($this->lyon1, function () use ($active, $archivee): void {
-            $this->assertArchivageRefuse(fn (): ?bool => Fournisseur::query()->findOrFail($active->id)->delete());
-            $this->assertArchivageRefuse(fn (): bool => Fournisseur::withTrashed()->findOrFail($archivee->id)->restore());
+            $this->assertArchivageRefuse(fn (): ?bool => Fournisseur::query()->findOrFail($active->id)->deleteQuietly());
+            $this->assertThrows(fn (): ?bool => Fournisseur::query()->findOrFail($active->id)->delete(), LogicException::class, ArchiverUneFicheAction::REFUS_FOURNISSEUR);
+            $this->assertThrows(fn (): bool => Fournisseur::withTrashed()->findOrFail($archivee->id)->restore(), LogicException::class, ArchiverUneFicheAction::REFUS_FOURNISSEUR);
         });
 
         $this->assertSame($avant, $this->instantaneDesTables('fournisseurs'));
+    }
+
+    /**
+     * delete(), forceDelete() et restore() sont refusés par la fiche
+     * elle-même, avant toute écriture : dans un magasin, l'un ou l'autre de
+     * la société, le refus dit que cela se fait dans l'espace de la
+     * société, même sur une fiche écrite en dernier dans l'espace de la
+     * société par le propriétaire, que la garde de la base laisserait
+     * passer (la mise à jour de delete() n'écrit que ses dates) ; sans
+     * magasin actif, le refus dit que seule la page « Fournisseurs » de
+     * l'espace de la société le fait. Rien ne change, ni les fiches ni le
+     * journal d'audit ; l'action de l'espace de la société, qui ne passe
+     * pas par ces événements, archive et restaure toujours.
+     */
+    public function test_la_fiche_refuse_d_etre_archivee_ou_restauree_par_delete_ou_restore(): void
+    {
+        $contexte = app(TenantContext::class);
+        $societe = $this->lyon1->societe;
+        $proprietaire = $this->proprietaireDe($this->lyon1);
+        $active = $this->fournisseurCreeDans($this->lyon1, ['nom' => 'Grossiste Lyonnais', 'telephone' => '0100000000']);
+        $this->espace()->modifier($proprietaire, $societe, $active, $this->ficheLue($active), ['telephone' => '0400000000']);
+        $archivee = $this->fournisseurCreeDans($this->lyon1, ['nom' => 'Grossiste fermé']);
+        $this->archiverLeFournisseurDeLaSociete($archivee);
+        $this->assertSame([[false, $proprietaire->id, null], [true, $proprietaire->id, null]], [$this->etatDeLArchivage($active), $this->etatDeLArchivage($archivee)]);
+        $avant = $this->instantaneDesTables('fournisseurs', 'journal_audit');
+
+        foreach ([$this->lyon1, $this->lyon2] as $magasin) {
+            $contexte->runAs($magasin, function () use ($active, $archivee): void {
+                $this->assertThrows(fn (): ?bool => Fournisseur::query()->findOrFail($active->id)->delete(), LogicException::class, ArchiverUneFicheAction::REFUS_FOURNISSEUR);
+                $this->assertThrows(fn (): ?bool => Fournisseur::query()->findOrFail($active->id)->forceDelete(), LogicException::class, ArchiverUneFicheAction::REFUS_FOURNISSEUR);
+                $this->assertThrows(fn (): bool => Fournisseur::withTrashed()->findOrFail($archivee->id)->restore(), LogicException::class, ArchiverUneFicheAction::REFUS_FOURNISSEUR);
+            });
+        }
+
+        $contexte->runAsSociete($societe, function () use ($active, $archivee): void {
+            $this->assertThrows(fn (): ?bool => Fournisseur::query()->findOrFail($active->id)->delete(), LogicException::class, Fournisseur::REFUS_ARCHIVAGE_HORS_DE_LA_SOCIETE);
+            $this->assertThrows(fn (): ?bool => Fournisseur::query()->findOrFail($active->id)->forceDelete(), LogicException::class, Fournisseur::REFUS_ARCHIVAGE_HORS_DE_LA_SOCIETE);
+            $this->assertThrows(fn (): bool => Fournisseur::withTrashed()->findOrFail($archivee->id)->restore(), LogicException::class, Fournisseur::REFUS_ARCHIVAGE_HORS_DE_LA_SOCIETE);
+        });
+
+        $this->assertSame($avant, $this->instantaneDesTables('fournisseurs', 'journal_audit'));
+
+        $this->espace()->archiver($proprietaire, $societe, $active);
+        $this->espace()->restaurer($proprietaire, $societe, $archivee);
+
+        $this->assertSame([[true, $proprietaire->id, null], [false, $proprietaire->id, null]], [$this->etatDeLArchivage($active), $this->etatDeLArchivage($archivee)]);
+    }
+
+    /**
+     * Une fiche de fournisseur naît toujours active : la base refuse une
+     * fiche insérée déjà archivée, par la fabrique dans un magasin comme
+     * directement dans la table hors d'un magasin au nom du propriétaire,
+     * avec son message, et rien ne s'écrit ; la même fiche insérée active
+     * est acceptée.
+     */
+    public function test_la_base_refuse_une_fiche_de_fournisseur_qui_nait_archivee(): void
+    {
+        $refus = GardesDesCabinets::FOURNISSEURS_ARCHIVES_PAR_LA_SOCIETE.' : une fiche de fournisseur naît toujours active';
+        $proprietaire = $this->proprietaireDe($this->lyon1);
+        $avant = $this->instantaneDesTables('fournisseurs');
+
+        $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): Fournisseur => $this->fournisseurCreeDans($this->lyon1, ['nom' => 'Grossiste fermé', 'deleted_at' => now()])), QueryException::class, $refus);
+        $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): bool => $this->inscrireUneFicheHorsDUnMagasin($proprietaire->id, null, true)), QueryException::class, $refus);
+        $this->assertSame($avant, $this->instantaneDesTables('fournisseurs'));
+
+        $this->assertTrue($this->inscrireUneFicheHorsDUnMagasin($proprietaire->id));
+        $this->assertSame(1, DB::table('fournisseurs')->where('nom', 'Grossiste forgé')->whereNull('deleted_at')->count());
+    }
+
+    /**
+     * La société d'une fiche ne change jamais : la base refuse de la
+     * changer, par la table comme par la fiche, même pour une fiche née
+     * dans l'espace de la société, qu'aucun achat, aucun produit ni aucun
+     * magasin d'écriture ne rattache encore à sa société par une clé
+     * composée ; rien ne s'écrit, et la fiche reste de sa société.
+     */
+    public function test_la_base_refuse_de_changer_la_societe_d_une_fiche(): void
+    {
+        $refus = 'fournisseurs.societe_id : valeur figée, changement refusé';
+        $fiche = $this->espace()->creer($this->proprietaireDe($this->lyon1), $this->lyon1->societe, ['nom' => 'Grossiste de la société', 'pays' => 'FR']);
+        $this->assertSame([null, null], [$this->relue($fiche)->cree_dans_magasin_id, $this->relue($fiche)->modifie_dans_magasin_id]);
+        $avant = $this->instantaneDesTables('fournisseurs');
+
+        $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): int => DB::table('fournisseurs')->where('id', $fiche->id)->update(['societe_id' => $this->marseille->societe_id])), QueryException::class, $refus);
+        $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): bool => app(TenantContext::class)->runAsSociete($this->lyon1->societe, fn (): bool => Fournisseur::query()->findOrFail($fiche->id)->forceFill(['societe_id' => $this->marseille->societe_id])->save())), QueryException::class, $refus);
+
+        $this->assertSame($avant, $this->instantaneDesTables('fournisseurs'));
+        $this->assertSame([$fiche->id], $this->identifiantsVusDans($this->lyon1));
+        $this->assertSame([], $this->identifiantsVusDans($this->marseille));
     }
 
     /**
@@ -709,6 +800,34 @@ class FournisseursDeLEspaceDeLaSocieteTest extends TestCase
         $this->espace()->modifier($proprietaire, $societe, $fiche, $luALArchive, ['telephone' => '0300000000']);
         $this->assertThrows(fn () => $this->espace()->modifier($proprietaire, $societe, $fiche, $luALArchive, ['telephone' => '0400000000']), LogicException::class, GererLesFournisseursDeLaSocieteAction::REFUS_PERIMEE);
         $this->assertSame([true, '0300000000'], [$this->relue($fiche)->trashed(), $this->relue($fiche)->telephone]);
+    }
+
+    /**
+     * Une modification depuis l'espace de la société qui ne change rien de
+     * la fiche (aucune correction, ou celle qu'une autre personne a déjà
+     * faite depuis que l'écran l'a lue) n'écrit rien : ni la fiche, dont
+     * l'auteur, le magasin d'écriture et la date restent ceux de sa
+     * dernière vraie écriture, ni le journal d'audit ; elle rend la fiche
+     * relue. Chaque écriture hors d'un magasin garde ainsi son entrée au
+     * journal d'audit (voir ControlesDeLaBase::fichesEcritesHorsDUnMagasin()).
+     */
+    public function test_une_modification_qui_ne_change_rien_n_ecrit_rien(): void
+    {
+        $societe = $this->lyon1->societe;
+        $proprietaire = $this->proprietaireDe($this->lyon1);
+        $administrateur = $this->administrateur($this->lyon1, null, [AutorisationsSociete::FOURNISSEURS_GERER]);
+        $fiche = $this->fournisseurCreeDans($this->lyon2, ['nom' => 'Grossiste Lyonnais', 'telephone' => '0100000000']);
+        $luParLEcran = $this->ficheLue($fiche);
+        $this->espace()->modifier($proprietaire, $societe, $fiche, $this->ficheLue($fiche), ['telephone' => '0400000000']);
+        $this->travelTo(self::aParis('2026-10-09 11:00:00'));
+        $avant = $this->instantaneDesTables('fournisseurs', 'journal_audit');
+
+        $sansCorrection = $this->espace()->modifier($administrateur, $societe, $fiche, $this->ficheLue($fiche), $this->ficheLue($fiche));
+        $dejaFaite = $this->espace()->modifier($administrateur, $societe, $fiche, $luParLEcran, ['telephone' => '0400000000']);
+
+        $this->assertSame($avant, $this->instantaneDesTables('fournisseurs', 'journal_audit'));
+        $this->assertSame([$fiche->id, '0400000000', $fiche->id, '0400000000'], [$sansCorrection->id, $sansCorrection->telephone, $dejaFaite->id, $dejaFaite->telephone]);
+        $this->assertSame([false, $proprietaire->id, null], $this->etatDeLArchivage($fiche));
     }
 
     /**
@@ -986,9 +1105,10 @@ class FournisseursDeLEspaceDeLaSocieteTest extends TestCase
 
     /**
      * Une fiche de fournisseur sans magasin d'écriture, au nom de ce compte,
-     * écrite directement dans la table : seule la base la garde.
+     * écrite directement dans la table, active ou déjà archivée : seule la
+     * base la garde.
      */
-    private function inscrireUneFicheHorsDUnMagasin(?int $compte, ?int $societe = null): bool
+    private function inscrireUneFicheHorsDUnMagasin(?int $compte, ?int $societe = null, bool $archivee = false): bool
     {
         return DB::table('fournisseurs')->insert([
             'societe_id' => $societe ?? $this->lyon1->societe_id,
@@ -1000,6 +1120,7 @@ class FournisseursDeLEspaceDeLaSocieteTest extends TestCase
             'modifie_dans_magasin_id' => null,
             'created_at' => now(),
             'updated_at' => now(),
+            'deleted_at' => $archivee ? now() : null,
         ]);
     }
 

@@ -56,7 +56,7 @@ final class ReglesDIsolation
 
     public const REGLE_CLES_COMPOSEES = 'Protocole de rigueur, point 2 : toute référence d\'une table d\'un magasin vers une autre table d\'un magasin est une clé composée (magasin_id, …) vers une unicité (magasin_id, id).';
 
-    public const REGLE_CLES_DE_SOCIETE = 'Protocole de rigueur, point 2 : toute référence d\'une table d\'un magasin vers une fiche de sa société (le fournisseur d\'un achat ou d\'un produit) est une clé composée (societe_id, …) vers une unicité (societe_id, id).';
+    public const REGLE_CLES_DE_SOCIETE = 'Protocole de rigueur, point 2 : une référence vers une fiche de sa société (un fournisseur) est une clé composée (societe_id, …) vers une unicité (societe_id, id). Le schéma l\'étend à toute référence d\'une ligne vers ce qui doit être de sa société (type de charge, charge, lien d\'un cabinet, demande de démonstration, magasin, compte) ; un client confié vise le lien de son cabinet par (societe_id, lien_id) vers (cabinet_id, id).';
 
     public const REGLE_COMPTES = 'Comptes et équipe : un compte appartient pour toujours à une seule société ; un compte de responsable, de vendeur ou d\'observateur ne vaut que pour un magasin, qu\'il ne quitte jamais.';
 
@@ -194,9 +194,10 @@ final class ReglesDIsolation
 
     /**
      * Les colonnes qui visent une autre société que celle de leur ligne, et
-     * ce qu'elles visent : le cabinet d'un lien, la société du cabinet qui
-     * invite ou à qui un client est confié. Toute autre colonne qui vise la
-     * table des sociétés est la société de sa ligne.
+     * ce qu'elles visent : le cabinet d'expertise comptable d'un lien. Toute
+     * autre colonne qui vise la table des sociétés est la société de sa
+     * ligne ; un client confié vise le lien de son cabinet par une référence
+     * composée (voir REFERENCES_COMPOSEES).
      *
      * @var array<string, string>
      */
@@ -205,15 +206,118 @@ final class ReglesDIsolation
     ];
 
     /**
-     * Les clés qui relient une ligne d'une société à une ligne d'une autre
-     * société, par une colonne de la table visée qui n'est pas sa société
-     * (clé : la table et les colonnes de la clé étrangère) : les clients
-     * confiés d'un cabinet visent le lien de son client par (cabinet_id, id).
+     * Les références composées du schéma (protocole de rigueur, point 2),
+     * par « table.colonne » : chaque colonne d'une table d'un magasin ou
+     * d'une société qui vise, par une clé composée, une ligne d'un magasin,
+     * un magasin, une fiche de la société (fournisseur, type de charge,
+     * charge, lien d'un cabinet, demande de démonstration) ou un compte,
+     * avec la table qu'elle vise (visee), la colonne de portée de sa ligne
+     * qui l'accompagne dans la clé composée (portee : magasin_id vers une
+     * table d'un magasin, societe_id sinon) et la colonne de la ligne visée
+     * qu'elle doit égaler (portee_visee : la même, sauf pour le lien d'un
+     * client confié à un cabinet, qui vise le lien par le cabinet,
+     * cabinet_id). La vérification contrôle chacune ligne à ligne, que sa
+     * clé soit dans le schéma ou non, et signale celle dont la clé composée
+     * manque ou qui porte une autre clé en trop (voir ControlesDeLaBase) ;
+     * la liste est exactement celle des clés composées que posent les
+     * migrations de la base réelle (voir VerificationDeLIsolationTest). Les
+     * tables du seul site de démonstration (voir TABLES_DE_LA_DEMONSTRATION)
+     * n'y sont pas : leurs clés se lisent dans le schéma, comme toute clé
+     * étrangère.
      *
-     * @var array<string, string>
+     * @var array<string, array{visee: string, portee: string, portee_visee: string}>
      */
-    public const SOCIETE_PAR_UNE_AUTRE_COLONNE = [
-        'clients_confies.societe_id,lien_id' => 'cabinet_id',
+    public const REFERENCES_COMPOSEES = [
+        'affectations.magasin_id' => ['visee' => 'magasins', 'portee' => 'societe_id', 'portee_visee' => 'societe_id'],
+        'affectations.user_id' => ['visee' => 'users', 'portee' => 'societe_id', 'portee_visee' => 'societe_id'],
+        'autorisations_cabinet.lien_id' => ['visee' => 'liens_cabinet', 'portee' => 'societe_id', 'portee_visee' => 'societe_id'],
+        'autorisations_societe.user_id' => ['visee' => 'users', 'portee' => 'societe_id', 'portee_visee' => 'societe_id'],
+        'avoir_allocations.avoir_id' => ['visee' => 'avoirs', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'avoir_allocations.facture_id' => ['visee' => 'factures', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'avoir_allocations.paiement_id' => ['visee' => 'paiements', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'avoirs.client_id' => ['visee' => 'clients', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'avoirs.cloture_caisse_id' => ['visee' => 'clotures_caisse', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'avoirs_fournisseur.facture_achat_id' => ['visee' => 'factures_achat', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'bordereaux_detaxe.facture_id' => ['visee' => 'factures', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'charges.magasin_id' => ['visee' => 'magasins', 'portee' => 'societe_id', 'portee_visee' => 'societe_id'],
+        'charges.type_de_la_societe_id' => ['visee' => 'types_de_charge_de_la_societe', 'portee' => 'societe_id', 'portee_visee' => 'societe_id'],
+        'clients_confies.lien_id' => ['visee' => 'liens_cabinet', 'portee' => 'societe_id', 'portee_visee' => 'cabinet_id'],
+        'clients_confies.user_id' => ['visee' => 'users', 'portee' => 'societe_id', 'portee_visee' => 'societe_id'],
+        'clotures_caisse_personnelles_factures.cloture_caisse_personnelle_id' => ['visee' => 'clotures_caisse_personnelles', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'clotures_caisse_personnelles_factures.facture_id' => ['visee' => 'factures', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'clotures_caisse_personnelles_paiements.cloture_caisse_personnelle_id' => ['visee' => 'clotures_caisse_personnelles', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'clotures_caisse_personnelles_paiements.paiement_id' => ['visee' => 'paiements', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'comptes_expert_comptable.lien_id' => ['visee' => 'liens_cabinet', 'portee' => 'societe_id', 'portee_visee' => 'societe_id'],
+        'comptes_expert_comptable.user_id' => ['visee' => 'users', 'portee' => 'societe_id', 'portee_visee' => 'societe_id'],
+        'consultations_vies.client_id' => ['visee' => 'clients', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'demonstrations.demandee_par' => ['visee' => 'users', 'portee' => 'societe_id', 'portee_visee' => 'societe_id'],
+        'demonstrations.lien_tire_par' => ['visee' => 'users', 'portee' => 'societe_id', 'portee_visee' => 'societe_id'],
+        'devis.client_id' => ['visee' => 'clients', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'ecarts_sirene.magasin_id' => ['visee' => 'magasins', 'portee' => 'societe_id', 'portee_visee' => 'societe_id'],
+        'factures.client_id' => ['visee' => 'clients', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'factures.cloture_caisse_id' => ['visee' => 'clotures_caisse', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'factures.consultation_vies_id' => ['visee' => 'consultations_vies', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'factures.devis_id' => ['visee' => 'devis', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'factures.facture_rectifiee_id' => ['visee' => 'factures', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'factures_achat.fournisseur_id' => ['visee' => 'fournisseurs', 'portee' => 'societe_id', 'portee_visee' => 'societe_id'],
+        'factures_achat.magasin_id' => ['visee' => 'magasins', 'portee' => 'societe_id', 'portee_visee' => 'societe_id'],
+        'fournisseurs.cree_dans_magasin_id' => ['visee' => 'magasins', 'portee' => 'societe_id', 'portee_visee' => 'societe_id'],
+        'fournisseurs.modifie_dans_magasin_id' => ['visee' => 'magasins', 'portee' => 'societe_id', 'portee_visee' => 'societe_id'],
+        'identifiants.magasin_id' => ['visee' => 'magasins', 'portee' => 'societe_id', 'portee_visee' => 'societe_id'],
+        'identifiants.user_id' => ['visee' => 'users', 'portee' => 'societe_id', 'portee_visee' => 'societe_id'],
+        'invitations_cabinet.invitee_par' => ['visee' => 'users', 'portee' => 'societe_id', 'portee_visee' => 'societe_id'],
+        'invitations_cabinet.retiree_par' => ['visee' => 'users', 'portee' => 'societe_id', 'portee_visee' => 'societe_id'],
+        'journal_audit.magasin_id' => ['visee' => 'magasins', 'portee' => 'societe_id', 'portee_visee' => 'societe_id'],
+        'liens_des_devis.devis_id' => ['visee' => 'devis', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'liens_des_devis.envoi_document_id' => ['visee' => 'envois_documents', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'lignes_achat.facture_achat_id' => ['visee' => 'factures_achat', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'lignes_achat.produit_id' => ['visee' => 'produits', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'lignes_avoir.avoir_id' => ['visee' => 'avoirs', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'lignes_avoir.ligne_facture_id' => ['visee' => 'lignes_facture', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'lignes_avoir.produit_id' => ['visee' => 'produits', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'lignes_avoir_fournisseur.avoir_fournisseur_id' => ['visee' => 'avoirs_fournisseur', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'lignes_avoir_fournisseur.ligne_achat_id' => ['visee' => 'lignes_achat', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'lignes_avoir_fournisseur.produit_id' => ['visee' => 'produits', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'lignes_de_charge.charge_id' => ['visee' => 'charges', 'portee' => 'societe_id', 'portee_visee' => 'societe_id'],
+        'lignes_devis.devis_id' => ['visee' => 'devis', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'lignes_devis.produit_id' => ['visee' => 'produits', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'lignes_devis.service_id' => ['visee' => 'services', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'lignes_facture.facture_id' => ['visee' => 'factures', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'lignes_facture.produit_id' => ['visee' => 'produits', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'lignes_facture.service_id' => ['visee' => 'services', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'lignes_inventaire_ouverture.inventaire_ouverture_id' => ['visee' => 'inventaires_ouverture', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'lignes_inventaire_ouverture.produit_id' => ['visee' => 'produits', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'lignes_recu_paiement.facture_id' => ['visee' => 'factures', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'lignes_recu_paiement.recu_paiement_id' => ['visee' => 'recus_paiement', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'magasins_cabinet.lien_id' => ['visee' => 'liens_cabinet', 'portee' => 'societe_id', 'portee_visee' => 'societe_id'],
+        'magasins_cabinet.magasin_id' => ['visee' => 'magasins', 'portee' => 'societe_id', 'portee_visee' => 'societe_id'],
+        'messages_vers_la_demonstration.demonstration_id' => ['visee' => 'demonstrations', 'portee' => 'societe_id', 'portee_visee' => 'societe_id'],
+        'mouvements_stock.produit_id' => ['visee' => 'produits', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'paiement_allocations.facture_id' => ['visee' => 'factures', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'paiement_allocations.paiement_id' => ['visee' => 'paiements', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'paiements.client_id' => ['visee' => 'clients', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'paiements.contre_passe_paiement_id' => ['visee' => 'paiements', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'paiements.recu_paiement_id' => ['visee' => 'recus_paiement', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'paniers_caisse.client_id' => ['visee' => 'clients', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'pieces_de_charge.charge_id' => ['visee' => 'charges', 'portee' => 'societe_id', 'portee_visee' => 'societe_id'],
+        'pieces_fournisseur.avoir_fournisseur_id' => ['visee' => 'avoirs_fournisseur', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'pieces_fournisseur.facture_achat_id' => ['visee' => 'factures_achat', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'preferences_tableau_de_bord.user_id' => ['visee' => 'users', 'portee' => 'societe_id', 'portee_visee' => 'societe_id'],
+        'preuves_operation.facture_id' => ['visee' => 'factures', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'produits.fournisseur_id' => ['visee' => 'fournisseurs', 'portee' => 'societe_id', 'portee_visee' => 'societe_id'],
+        'produits.magasin_id' => ['visee' => 'magasins', 'portee' => 'societe_id', 'portee_visee' => 'societe_id'],
+        'recus_paiement.client_id' => ['visee' => 'clients', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'reponses_des_devis.devis_id' => ['visee' => 'devis', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'reponses_des_devis.lien_du_devis_id' => ['visee' => 'liens_des_devis', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'sirets_magasins.magasin_id' => ['visee' => 'magasins', 'portee' => 'societe_id', 'portee_visee' => 'societe_id'],
+        'taux_avoirs_fournisseur.avoir_fournisseur_id' => ['visee' => 'avoirs_fournisseur', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'taux_factures_achat.facture_achat_id' => ['visee' => 'factures_achat', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'tetes_journal_audit.magasin_id' => ['visee' => 'magasins', 'portee' => 'societe_id', 'portee_visee' => 'societe_id'],
+        'traces_evenements.enregistrement_fiscal_id' => ['visee' => 'enregistrements_fiscaux', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
+        'transmissions_propriete.demandee_par' => ['visee' => 'users', 'portee' => 'societe_id', 'portee_visee' => 'societe_id'],
+        'transmissions_propriete.destinataire_id' => ['visee' => 'users', 'portee' => 'societe_id', 'portee_visee' => 'societe_id'],
+        'verifications_societe.magasin_id' => ['visee' => 'magasins', 'portee' => 'societe_id', 'portee_visee' => 'societe_id'],
+        'visas_detaxe.bordereau_detaxe_id' => ['visee' => 'bordereaux_detaxe', 'portee' => 'magasin_id', 'portee_visee' => 'magasin_id'],
     ];
 
     /**

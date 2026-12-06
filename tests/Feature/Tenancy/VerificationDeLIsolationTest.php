@@ -16,6 +16,7 @@ use App\Domain\Contacts\Models\Fournisseur;
 use App\Domain\Facturation\Actions\CreerFactureAction;
 use App\Domain\Facturation\Actions\EmettreFactureAction;
 use App\Domain\Facturation\Models\Facture;
+use App\Domain\TableauDeBord\Enums\EcranDuTableauDeBord;
 use App\Domain\Tenancy\Actions\ChangerLeRoleDeSocieteAction;
 use App\Domain\Tenancy\Actions\ChangerStatutCompteAction;
 use App\Domain\Tenancy\Actions\ModifierAdministrateurAction;
@@ -814,6 +815,275 @@ class VerificationDeLIsolationTest extends TestCase
         $problemes = $this->problemesDe($this->controlesDeLaBase()->clesComposees()->problemes());
 
         $this->assertContains(['SQL', 'fournisseurs', 'fournisseurs_magasin_simple', '(modifie_dans_magasin_id) vers magasins (id)'], $problemes);
+    }
+
+    /**
+     * Une référence composée déclarée (voir
+     * ReglesDIsolation::REFERENCES_COMPOSEES) dont la migration aurait
+     * oublié la clé est signalée par la base, une seule fois, avec la clé
+     * attendue et la règle de sa famille : vers un fournisseur depuis une
+     * table d'un magasin, vers un magasin depuis une fiche de la société,
+     * entre deux tables d'un magasin, vers un compte, et vers le lien d'un
+     * client confié, que son cabinet porte. Avec toutes ses clés, le schéma
+     * ne donne aucun problème.
+     */
+    public function test_une_reference_composee_declaree_privee_de_sa_cle_est_signalee_par_la_base(): void
+    {
+        $this->assertSame([], $this->controlesDeLaBase()->clesComposees()->problemes());
+
+        foreach ([
+            ['factures_achat', 'factures_achat_societe_id_fournisseur_id_foreign'],
+            ['fournisseurs', 'fournisseurs_societe_id_modifie_dans_magasin_id_foreign'],
+            ['lignes_facture', 'lignes_facture_magasin_id_facture_id_foreign'],
+            ['preferences_tableau_de_bord', 'preferences_tableau_de_bord_societe_id_user_id_foreign'],
+            ['clients_confies', 'clients_confies_societe_id_lien_id_foreign'],
+        ] as [$table, $cle]) {
+            DB::statement("alter table {$table} drop constraint {$cle}");
+        }
+
+        $problemes = array_map(static fn (ProblemeDIsolation $probleme): array => [$probleme->couche, $probleme->table, $probleme->identifiant, $probleme->colonne, $probleme->attendu, $probleme->trouve, $probleme->regle], $this->controlesDeLaBase()->clesComposees()->problemes());
+        sort($problemes);
+
+        $this->assertSame([
+            ['SQL', 'clients_confies', '—', 'societe_id, lien_id', '(societe_id, lien_id) vers liens_cabinet (cabinet_id, id)', 'aucune clé étrangère', ReglesDIsolation::REGLE_CLES_DE_SOCIETE],
+            ['SQL', 'factures_achat', '—', 'societe_id, fournisseur_id', '(societe_id, fournisseur_id) vers fournisseurs (societe_id, id)', 'aucune clé étrangère', ReglesDIsolation::REGLE_CLES_DE_SOCIETE],
+            ['SQL', 'fournisseurs', '—', 'societe_id, modifie_dans_magasin_id', '(societe_id, modifie_dans_magasin_id) vers magasins (societe_id, id)', 'aucune clé étrangère', ReglesDIsolation::REGLE_CLES_DE_SOCIETE],
+            ['SQL', 'lignes_facture', '—', 'magasin_id, facture_id', '(magasin_id, facture_id) vers factures (magasin_id, id)', 'aucune clé étrangère', ReglesDIsolation::REGLE_CLES_COMPOSEES],
+            ['SQL', 'preferences_tableau_de_bord', '—', 'societe_id, user_id', '(societe_id, user_id) vers users (societe_id, id)', 'aucune clé étrangère', ReglesDIsolation::REGLE_CLES_DE_SOCIETE],
+        ], $problemes);
+    }
+
+    /**
+     * Une clé en trop sur la colonne d'une référence composée déclarée,
+     * posée à côté de sa clé composée (une clé simple entre deux tables
+     * d'un magasin, d'une fiche de la société vers le magasin de son
+     * écriture, vers un compte), est signalée par la base, par son nom,
+     * une seule fois, avec la règle de sa famille : la clé composée ne la
+     * rend pas juste. La clé simple magasin_id vers magasins (id) d'un
+     * produit, à côté de sa clé composée (societe_id, magasin_id), n'est
+     * pas en trop.
+     */
+    public function test_une_cle_en_trop_a_cote_de_la_cle_composee_d_une_reference_declaree_est_signalee_par_la_base(): void
+    {
+        $noms = array_column((new SchemaDeLaBase(DB::connection()))->clesEtrangeres(), 'nom');
+        $this->assertContains('produits_magasin_id_foreign', $noms);
+        $this->assertContains('produits_societe_id_magasin_id_foreign', $noms);
+        $this->assertSame([], $this->controlesDeLaBase()->clesComposees()->problemes());
+
+        DB::statement('alter table lignes_facture add constraint lignes_facture_facture_en_trop foreign key (facture_id) references factures (id)');
+        DB::statement('alter table fournisseurs add constraint fournisseurs_magasin_en_trop foreign key (modifie_dans_magasin_id) references magasins (id)');
+        DB::statement('alter table preferences_tableau_de_bord add constraint preferences_tableau_de_bord_compte_en_trop foreign key (user_id) references users (id)');
+
+        $problemes = array_map(static fn (ProblemeDIsolation $probleme): array => [$probleme->couche, $probleme->table, $probleme->identifiant, $probleme->colonne, $probleme->attendu, $probleme->trouve, $probleme->regle], $this->controlesDeLaBase()->clesComposees()->problemes());
+        sort($problemes);
+
+        $this->assertSame([
+            ['SQL', 'fournisseurs', 'fournisseurs_magasin_en_trop', 'modifie_dans_magasin_id', '(societe_id, modifie_dans_magasin_id) vers magasins (societe_id, id)', '(modifie_dans_magasin_id) vers magasins (id)', ReglesDIsolation::REGLE_CLES_DE_SOCIETE],
+            ['SQL', 'lignes_facture', 'lignes_facture_facture_en_trop', 'facture_id', '(magasin_id, facture_id) vers factures (magasin_id, id)', '(facture_id) vers factures (id)', ReglesDIsolation::REGLE_CLES_COMPOSEES],
+            ['SQL', 'preferences_tableau_de_bord', 'preferences_tableau_de_bord_compte_en_trop', 'user_id', '(societe_id, user_id) vers users (societe_id, id)', '(user_id) vers users (id)', ReglesDIsolation::REGLE_CLES_DE_SOCIETE],
+        ], $problemes);
+    }
+
+    /**
+     * Une référence composée déclarée dont la colonne manque au schéma (sa
+     * clé et son unicité partent avec elle) est signalée par la base, une
+     * seule fois ; aucun contrôle ligne à ligne ne la lit, et aucun ne
+     * s'arrête : la vérification entière, celle de chaque nuit, va jusqu'au
+     * bout sur deux sociétés justes, sort avec le code 1 et ne trouve que ce
+     * problème.
+     */
+    public function test_une_reference_composee_declaree_dont_la_colonne_manque_au_schema_est_signalee_sans_arreter_la_verification(): void
+    {
+        $this->deuxSocietes();
+        DB::statement('alter table preferences_tableau_de_bord drop column user_id');
+
+        $code = Artisan::call('app:verifier-isolation');
+        $sortie = Artisan::output();
+        $problemes = array_map(static fn (ProblemeDIsolation $probleme): array => [$probleme->couche, $probleme->controle, $probleme->table, $probleme->identifiant, $probleme->colonne, $probleme->attendu, $probleme->trouve, $probleme->regle], app(VerificationDeLIsolation::class)->verifier()->problemes());
+
+        $this->assertSame(1, $code, $sortie);
+        $this->assertStringContainsString('Isolation : 1 problème(s).', $sortie);
+        $this->assertSame([
+            ['SQL', 'Clés composées', 'preferences_tableau_de_bord', '—', 'societe_id, user_id', '(societe_id, user_id) vers users (societe_id, id)', 'une colonne absente du schéma', ReglesDIsolation::REGLE_CLES_DE_SOCIETE],
+        ], $problemes);
+    }
+
+    /**
+     * La liste des références composées ne vieillit jamais : elle est
+     * exactement celle des clés composées du schéma depuis une table qui
+     * porte societe_id ou magasin_id (une colonne de portée de la ligne et
+     * une colonne vers l'id de la table visée), chacune avec sa table
+     * visée, sa colonne de portée et la colonne de portée qu'elle vise ; et
+     * aucune autre clé d'une telle table ne vise un magasin ou un
+     * fournisseur, hors la colonne magasin_id d'une ligne, qui se contrôle
+     * toujours (voir ControlesDeLaBase::magasinsDansLeurSociete()).
+     */
+    public function test_la_liste_des_references_composees_est_exactement_celle_des_cles_composees_du_schema(): void
+    {
+        $schema = new SchemaDeLaBase(DB::connection());
+        $composees = [];
+        $autres = [];
+
+        foreach ($schema->clesEtrangeres() as $cle) {
+            $table = $cle['table'];
+
+            if (! $schema->aLaColonne($table, 'societe_id') && ! $schema->aLaColonne($table, 'magasin_id')) {
+                continue;
+            }
+
+            $associees = array_combine($cle['colonnes'], $cle['colonnes_visees']);
+            $colonne = array_search('id', $associees, true);
+            $portee = array_values(array_diff(array_keys($associees), [$colonne]))[0] ?? null;
+
+            if (count($associees) === 2 && is_string($colonne) && in_array($portee, ['societe_id', 'magasin_id'], true)) {
+                $composees["{$table}.{$colonne}"] = ['visee' => $cle['visee'], 'portee' => $portee, 'portee_visee' => $associees[$portee]];
+            } elseif (in_array($cle['visee'], ['magasins', 'fournisseurs'], true) && $cle['colonnes'] !== ['magasin_id']) {
+                $autres[] = $cle['nom'];
+            }
+        }
+
+        $declarees = ReglesDIsolation::REFERENCES_COMPOSEES;
+        ksort($declarees);
+        ksort($composees);
+
+        $this->assertSame($declarees, $composees);
+        $this->assertSame([], $autres);
+    }
+
+    /**
+     * Une ligne de ticket privée de sa clé composée (magasin_id,
+     * facture_id), qui vise le ticket d'un magasin d'une autre société, est
+     * signalée par la base, une seule fois, avec le texte qu'aurait donné
+     * sa clé : la liste des références composées couvre aussi les
+     * références entre deux tables d'un magasin.
+     */
+    public function test_une_ligne_d_un_magasin_privee_de_sa_cle_composee_qui_vise_le_ticket_d_une_autre_societe_est_signalee_par_la_base(): void
+    {
+        [$premier, $second] = $this->deuxSocietes();
+        $ticket = $this->ticketEmis($premier);
+        $autre = $this->ticketEmis($second);
+        $ligne = (int) DB::table('lignes_facture')->where('facture_id', $ticket->id)->value('id');
+        $this->assertSame([], $this->controlesDeLaBase()->referencesEntreLignes()->problemes());
+        DB::statement('alter table lignes_facture drop constraint lignes_facture_magasin_id_facture_id_foreign');
+        $this->sansSesDeclencheurs('lignes_facture', fn () => DB::table('lignes_facture')->where('id', $ligne)->update(['facture_id' => $autre->id]));
+
+        $problemes = $this->problemesDe($this->controlesDeLaBase()->referencesEntreLignes()->problemes());
+
+        $this->assertSame([['SQL', 'lignes_facture', (string) $ligne, 'société n° '.$second->societe_id.', magasin n° '.$second->id.' (ligne de factures)']], $problemes);
+    }
+
+    /**
+     * Une ligne de ticket privée de sa clé composée (magasin_id,
+     * facture_id), qui vise le ticket d'un autre magasin de sa propre
+     * société, est signalée par la base, une seule fois, comme une ligne
+     * d'un autre magasin : la même société ne suffit pas, chaque magasin
+     * est strictement isolé.
+     */
+    public function test_une_ligne_d_un_magasin_privee_de_sa_cle_composee_qui_vise_le_ticket_d_un_autre_magasin_de_sa_societe_est_signalee_par_la_base(): void
+    {
+        $premier = $this->ouvrirUneSociete(['nom' => 'Premier']);
+        $premierBis = $this->ouvrirUnAutreMagasin($premier, ['nom' => 'Premier bis']);
+        app(TenantContext::class)->clear();
+        $ticket = $this->ticketEmis($premier);
+        $autre = $this->ticketEmis($premierBis);
+        $ligne = (int) DB::table('lignes_facture')->where('facture_id', $ticket->id)->value('id');
+        $this->assertSame([], $this->controlesDeLaBase()->referencesEntreLignes()->problemes());
+        DB::statement('alter table lignes_facture drop constraint lignes_facture_magasin_id_facture_id_foreign');
+        $this->sansSesDeclencheurs('lignes_facture', fn () => DB::table('lignes_facture')->where('id', $ligne)->update(['facture_id' => $autre->id]));
+
+        $problemes = array_map(static fn (ProblemeDIsolation $probleme): array => [$probleme->couche, $probleme->table, $probleme->identifiant, $probleme->colonne, $probleme->attendu, $probleme->trouve, $probleme->regle], $this->controlesDeLaBase()->referencesEntreLignes()->problemes());
+
+        $this->assertSame([
+            ['SQL', 'lignes_facture', (string) $ligne, 'magasin_id, facture_id', 'société n° '.$premier->societe_id.', magasin n° '.$premier->id, 'société n° '.$premier->societe_id.', magasin n° '.$premierBis->id.' (ligne de factures)', ReglesDIsolation::REGLE_MAGASINS],
+        ], $problemes);
+    }
+
+    /**
+     * Privé de sa clé composée, un client confié dont le lien est réécrit
+     * vers le lien d'un autre cabinet est signalé par la base, une seule
+     * fois : son lien se vise par son cabinet (cabinet_id), qui n'est plus
+     * la société de sa ligne. Les écritures des cabinets attendent la fin de
+     * la transaction pour leurs contrôles différés, rendus immédiats avant
+     * de toucher au schéma.
+     */
+    public function test_un_client_confie_prive_de_sa_cle_composee_qui_vise_le_lien_d_un_autre_cabinet_est_signale_par_la_base(): void
+    {
+        [$premier, $second] = $this->deuxSocietes();
+        $collaborateur = $this->collaborateurDuCabinetLie($premier, null, 'Paul Lefèvre');
+        $autreCollaborateur = $this->collaborateurDuCabinetLie($second, null, 'Jeanne Moreau');
+        $confie = (int) DB::table('clients_confies')->where('user_id', $collaborateur->id)->value('id');
+        $lienDeLAutreCabinet = (int) DB::table('clients_confies')->where('user_id', $autreCollaborateur->id)->value('lien_id');
+        $this->assertNotSame($collaborateur->societe_id, $autreCollaborateur->societe_id);
+        $this->assertSame([], $this->controlesDeLaBase()->referencesEntreLignes()->problemes());
+        DB::statement('SET CONSTRAINTS ALL IMMEDIATE');
+        DB::statement('alter table clients_confies drop constraint clients_confies_societe_id_lien_id_foreign');
+        $this->sansSesDeclencheurs('clients_confies', fn () => DB::table('clients_confies')->where('id', $confie)->update(['lien_id' => $lienDeLAutreCabinet]));
+
+        $problemes = array_map(static fn (ProblemeDIsolation $probleme): array => [$probleme->couche, $probleme->table, $probleme->identifiant, $probleme->colonne, $probleme->attendu, $probleme->trouve, $probleme->regle], $this->controlesDeLaBase()->referencesEntreLignes()->problemes());
+
+        $this->assertSame([
+            ['SQL', 'clients_confies', (string) $confie, 'societe_id, lien_id', 'société n° '.$collaborateur->societe_id, 'société n° '.$autreCollaborateur->societe_id.' (ligne de liens_cabinet)', ReglesDIsolation::REGLE_SOCIETES],
+        ], $problemes);
+    }
+
+    /**
+     * Une ligne d'une société privée de la clé composée qui garde son
+     * magasin dans sa société, et qui vise le magasin d'une autre société,
+     * n'est signalée qu'une fois, comme un magasin hors de sa société : le
+     * contrôle des références entre lignes ne la signale pas une seconde
+     * fois (un défaut, un signalement).
+     */
+    public function test_un_magasin_d_une_autre_societe_dans_une_ligne_d_une_societe_privee_de_sa_cle_n_est_signale_qu_une_fois(): void
+    {
+        [$premier, $second] = $this->deuxSocietes();
+        DB::statement('alter table ecarts_sirene drop constraint ecarts_sirene_societe_id_magasin_id_foreign');
+        $ecart = (int) DB::table('ecarts_sirene')->insertGetId(['societe_id' => $premier->societe_id, 'magasin_id' => $second->id, 'motif' => 'essai', 'negatif' => false, 'signale_le' => now()]);
+        $controles = $this->controlesDeLaBase();
+
+        $this->assertSame([['SQL', 'ecarts_sirene', (string) $ecart, 'un magasin de la société n° '.$second->societe_id]], $this->problemesDe($controles->magasinsDansLeurSociete()->problemes()));
+        $this->assertSame([], $controles->referencesEntreLignes()->problemes());
+    }
+
+    /**
+     * Privés de leurs clés composées, les clients confiés justes d'un
+     * cabinet lié ne sont signalés ni comme références (leur lien se vise
+     * par son cabinet) ni comme comptes cités. Un compte cité par une
+     * référence composée privée de sa clé (la préférence du tableau de bord
+     * d'un compte) qui n'est pas de la société de la ligne est signalé,
+     * celui d'une autre société comme celui du cabinet lié, que la clé
+     * composée refuserait aussi. Les écritures du cabinet lié attendent la
+     * fin de la transaction pour leurs contrôles différés, rendus immédiats
+     * avant de toucher au schéma.
+     */
+    public function test_sans_leurs_cles_composees_les_clients_confies_justes_ne_sont_pas_signales_et_un_compte_hors_de_la_societe_l_est(): void
+    {
+        [$premier, $second] = $this->deuxSocietes();
+        $collaborateur = $this->collaborateurDuCabinetLie($premier, null, 'Paul Lefèvre');
+        $etranger = $this->proprietaireDe($second);
+        $this->assertTrue(DB::table('clients_confies')->where('user_id', $collaborateur->id)->exists());
+        DB::statement('SET CONSTRAINTS ALL IMMEDIATE');
+
+        foreach ([
+            ['clients_confies', 'clients_confies_societe_id_lien_id_foreign'],
+            ['clients_confies', 'clients_confies_societe_id_user_id_foreign'],
+            ['preferences_tableau_de_bord', 'preferences_tableau_de_bord_societe_id_user_id_foreign'],
+        ] as [$table, $cle]) {
+            DB::statement("alter table {$table} drop constraint {$cle}");
+        }
+
+        $this->assertSame([], $this->controlesDeLaBase()->referencesEntreLignes()->problemes());
+        $this->assertSame([], $this->controlesDeLaBase()->comptesCites()->problemes());
+
+        $preference = static fn (User $compte, EcranDuTableauDeBord $ecran): int => (int) DB::table('preferences_tableau_de_bord')->insertGetId(['societe_id' => $premier->societe_id, 'user_id' => $compte->id, 'ecran' => $ecran->value, 'reglages' => '{}', 'created_at' => now(), 'updated_at' => now()]);
+        $attendus = [
+            ['SQL', 'preferences_tableau_de_bord', (string) $preference($etranger, EcranDuTableauDeBord::Societe), 'un compte de la société n° '.$second->societe_id],
+            ['SQL', 'preferences_tableau_de_bord', (string) $preference($collaborateur, EcranDuTableauDeBord::Cabinet), 'un compte de la société n° '.$collaborateur->societe_id],
+        ];
+        $problemes = $this->problemesDe($this->controlesDeLaBase()->comptesCites()->problemes());
+        sort($attendus);
+        sort($problemes);
+
+        $this->assertSame($attendus, $problemes);
     }
 
     /**

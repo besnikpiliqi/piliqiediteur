@@ -20,6 +20,7 @@ use App\Models\User;
 use Illuminate\Auth\Access\AuthorizationException;
 use Illuminate\Database\QueryException;
 use Illuminate\Foundation\Testing\DatabaseMigrations;
+use Illuminate\Process\InvokedProcess;
 use Illuminate\Support\Facades\DB;
 use LogicException;
 use PHPUnit\Framework\Attributes\DataProvider;
@@ -33,7 +34,9 @@ use Tests\TestCase;
  * vraie base PostgreSQL : l'archivage ne passe qu'une fois, la case retirée
  * pendant un geste le refuse, la suspension de l'auteur, son retrait ou
  * sa case retirée pendant un archivage écrit directement en base le fait
- * refuser par la base, et un
+ * refuser par la base (le changement s'exécute dans sa propre transaction,
+ * jamais dans une transaction ouverte par le test, où le registre fiscal,
+ * qui se verrouille en tête de transaction, lèverait une LogicException), et un
  * SIRET pris dans un magasin ou dans l'espace de la société ne l'est
  * qu'une fois.
  *
@@ -94,9 +97,13 @@ class FournisseursDeLEspaceDeLaSocieteConcurrenceTest extends TestCase
 
     /**
      * Le propriétaire retire la case « Gérer les fournisseurs de la société »
-     * à l'administrateur, pas encore validé, pendant que celui-ci archive une
-     * fiche dans son processus : son droit est relu sous le verrou de sa
-     * ligne, il attend, puis, la case retirée, est refusé ; la fiche reste
+     * à l'administrateur, dans la transaction de son action, pendant que
+     * celui-ci archive une fiche dans son processus : l'archivage démarre
+     * dès que le retrait a verrouillé la ligne de l'administrateur
+     * (JournalDesDroits::modifier(), « for update » sur les comptes touchés
+     * et l'auteur), attend le verrou de sa ligne que prend la relecture de
+     * son droit (LecteurDesDroits::exigerDansLaSocieteSousVerrou()), puis,
+     * le retrait validé et la case retirée, est refusé ; la fiche reste
      * active.
      */
     #[Group('concurrence')]
@@ -111,10 +118,8 @@ class FournisseursDeLEspaceDeLaSocieteConcurrenceTest extends TestCase
         $administrateurId = $administrateur->id;
         $ficheId = $fiche->id;
 
-        DB::beginTransaction();
-        app(ModifierAdministrateurAction::class)->modifier($proprietaire, $administrateur, null, PermissionRegistry::modeleDeLAdministrateur(TypeDActivite::Commerce), []);
-
-        $concurrente = $this->demarrerUnProcessusConcurrent(static function () use ($societeId, $administrateurId, $ficheId): void {
+        $concurrente = null;
+        $this->concurrencerDesQueLaLigneEstVerrouillee('users', 'for update', static function () use ($societeId, $administrateurId, $ficheId): void {
             $contexte = app(TenantContext::class);
             $societe = Societe::query()->findOrFail($societeId);
             $administrateur = $contexte->runAsSociete($societe, fn (): User => User::query()->findOrFail($administrateurId));
@@ -127,10 +132,11 @@ class FournisseursDeLEspaceDeLaSocieteConcurrenceTest extends TestCase
             }
 
             throw new RuntimeException('L\'administrateur a archivé une fiche après le retrait de sa case.');
-        });
-        $this->attendreQueLeProcessusAttendeUnVerrou($concurrente);
-        DB::commit();
+        }, $concurrente);
 
+        app(ModifierAdministrateurAction::class)->modifier($proprietaire, $administrateur, null, PermissionRegistry::modeleDeLAdministrateur(TypeDActivite::Commerce), []);
+
+        $this->assertInstanceOf(InvokedProcess::class, $concurrente);
         $resultat = $this->attendreLeProcessusConcurrent($concurrente);
         $this->assertTrue($resultat->successful(), $resultat->errorOutput());
         $this->assertNull(DB::table('fournisseurs')->where('id', $fiche->id)->value('deleted_at'));
@@ -154,11 +160,14 @@ class FournisseursDeLEspaceDeLaSocieteConcurrenceTest extends TestCase
 
     /**
      * Le propriétaire suspend l'administrateur coché, le retire de la
-     * société ou lui retire sa case, pas encore validé, pendant qu'une
-     * écriture directe archive une fiche à son nom, hors d'un magasin, dans
-     * un autre processus : la garde de la base verrouille le compte de
-     * l'auteur, attend la fin de ce changement, puis, le changement validé,
-     * refuse l'archivage avec son message ; la fiche reste active.
+     * société ou lui retire sa case, dans la transaction de son action,
+     * pendant qu'une écriture directe archive une fiche à son nom, hors d'un
+     * magasin, dans un autre processus : l'écriture démarre dès que le
+     * changement a verrouillé la ligne de l'administrateur
+     * (JournalDesDroits::modifier(), « for update » sur les comptes touchés
+     * et l'auteur) ; la garde de la base prend « for share » sur le compte
+     * de l'auteur, attend la fin de ce changement, puis, le changement
+     * validé, refuse l'archivage avec son message ; la fiche reste active.
      */
     #[DataProvider('changementsDesDroitsDeLAdministrateur')]
     #[Group('concurrence')]
@@ -172,17 +181,8 @@ class FournisseursDeLEspaceDeLaSocieteConcurrenceTest extends TestCase
         $administrateurId = $administrateur->id;
         $ficheId = $fiche->id;
 
-        DB::beginTransaction();
-
-        if ($changement === 'suspendre') {
-            app(ChangerStatutCompteAction::class)->suspendre($proprietaire, $administrateur);
-        } elseif ($changement === 'retirer') {
-            app(ChangerStatutCompteAction::class)->retirer($proprietaire, $administrateur);
-        } else {
-            app(ModifierAdministrateurAction::class)->modifier($proprietaire, $administrateur, null, PermissionRegistry::modeleDeLAdministrateur(TypeDActivite::Commerce), []);
-        }
-
-        $concurrente = $this->demarrerUnProcessusConcurrent(static function () use ($administrateurId, $ficheId): void {
+        $concurrente = null;
+        $this->concurrencerDesQueLaLigneEstVerrouillee('users', 'for update', static function () use ($administrateurId, $ficheId): void {
             try {
                 DB::table('fournisseurs')->where('id', $ficheId)->update(['deleted_at' => now(), 'modifie_par' => $administrateurId, 'modifie_dans_magasin_id' => null]);
             } catch (QueryException $refus) {
@@ -194,10 +194,17 @@ class FournisseursDeLEspaceDeLaSocieteConcurrenceTest extends TestCase
             }
 
             throw new RuntimeException('La base a archivé une fiche au nom d\'un administrateur dont les droits venaient de changer.');
-        });
-        $this->attendreQueLeProcessusAttendeUnVerrou($concurrente);
-        DB::commit();
+        }, $concurrente);
 
+        if ($changement === 'suspendre') {
+            app(ChangerStatutCompteAction::class)->suspendre($proprietaire, $administrateur);
+        } elseif ($changement === 'retirer') {
+            app(ChangerStatutCompteAction::class)->retirer($proprietaire, $administrateur);
+        } else {
+            app(ModifierAdministrateurAction::class)->modifier($proprietaire, $administrateur, null, PermissionRegistry::modeleDeLAdministrateur(TypeDActivite::Commerce), []);
+        }
+
+        $this->assertInstanceOf(InvokedProcess::class, $concurrente);
         $resultat = $this->attendreLeProcessusConcurrent($concurrente);
         $this->assertTrue($resultat->successful(), $resultat->errorOutput());
         $this->assertNull(DB::table('fournisseurs')->where('id', $ficheId)->value('deleted_at'));

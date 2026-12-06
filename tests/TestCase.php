@@ -133,6 +133,7 @@ use Illuminate\Foundation\Testing\DatabaseTruncation;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Foundation\Testing\TestCase as BaseTestCase;
 use Illuminate\Foundation\Testing\Wormhole;
+use Illuminate\Process\FakeInvokedProcess;
 use Illuminate\Process\InvokedProcess;
 use Illuminate\Support\Arr;
 use Illuminate\Support\Facades\DB;
@@ -155,6 +156,7 @@ use Random\Engine\Xoshiro256StarStar;
 use Random\Randomizer;
 use Tests\Fixtures\EcrituresDurables;
 use Tests\Fixtures\GereSesPropresBases;
+use Throwable;
 
 abstract class TestCase extends BaseTestCase
 {
@@ -185,6 +187,15 @@ abstract class TestCase extends BaseTestCase
      * classe qui en a une.
      */
     private ?EcrituresDurables $ecrituresSansBaseDeTest = null;
+
+    /**
+     * Les processus que ce test a lancés (voir
+     * demarrerUnProcessusConcurrent()), arrêtés à sa fin s'ils tournent
+     * encore (voir arreterLesProcessusConcurrents()).
+     *
+     * @var list<InvokedProcess|FakeInvokedProcess>
+     */
+    private array $processusConcurrents = [];
 
     /**
      * Chaque application de test signe avec la paire éphémère des tests,
@@ -267,6 +278,19 @@ abstract class TestCase extends BaseTestCase
      * de falsification, qui le fabrique exprès, s'en dispense (voir
      * laBaseRefuseraCetEtatALaValidation()). Une transaction déjà annulée
      * par un refus attendu (état SQL 25P02) n'a plus rien à valider.
+     *
+     * Un test, même en échec, ne laisse rien qui bloque le suivant : les
+     * processus concurrents qu'il a lancés sont arrêtés (voir
+     * arreterLesProcessusConcurrents()), et, pour une classe sans
+     * transaction de test, les transactions laissées ouvertes sont
+     * annulées et les connexions fermées (voir
+     * libererLesConnexionsLaisseesOuvertes()), avant que le nettoyage de
+     * DatabaseMigrations (migrate:rollback) et le migrate:fresh du test
+     * suivant ne demandent leurs verrous. Un test de concurrence qui
+     * échoue ne laisse ainsi plus de session « idle in transaction » ni
+     * de processus concurrent qui attendrait ces verrous jusqu'au
+     * lock_timeout, et ne fait plus échouer en cascade les tests qui le
+     * suivent.
      */
     protected function tearDown(): void
     {
@@ -274,7 +298,75 @@ abstract class TestCase extends BaseTestCase
             $this->faireJouerLesGardesDifferees();
             $this->refuserLesEcrituresSansBaseDeTest();
         } finally {
-            parent::tearDown();
+            try {
+                $this->arreterLesProcessusConcurrents();
+            } finally {
+                try {
+                    $this->libererLesConnexionsLaisseesOuvertes();
+                } finally {
+                    parent::tearDown();
+                }
+            }
+        }
+    }
+
+    /**
+     * Arrête chaque processus concurrent de ce test qui tourne encore (un
+     * test en échec n'a pas attendu sa fin : ses verrous bloqueraient le
+     * test suivant), puis oublie tous ceux que le test a lancés.
+     */
+    private function arreterLesProcessusConcurrents(): void
+    {
+        $processus = $this->processusConcurrents;
+        $this->processusConcurrents = [];
+
+        foreach ($processus as $concurrent) {
+            if ($concurrent->running()) {
+                $concurrent->stop(0);
+            }
+        }
+    }
+
+    /**
+     * Pour une classe sans transaction de test (DatabaseMigrations,
+     * DatabaseTruncation ou aucun trait de base), annule les transactions
+     * qu'un test en échec a laissées ouvertes sur chaque connexion déjà
+     * ouverte, puis ferme la connexion : la session de la base ne reste
+     * jamais « idle in transaction » à tenir ses verrous. La connexion se
+     * rouvre d'elle-même quand le nettoyage de DatabaseMigrations ou le
+     * test suivant s'en sert.
+     *
+     * Une classe RefreshDatabase ou DatabaseTransactions annule déjà sa
+     * transaction (au nettoyage de parent::tearDown(), qu'une annulation
+     * faite avant lui priverait de son rôle), et une classe qui gère ses
+     * propres bases (GereSesPropresBases) n'est pas touchée.
+     *
+     * Une connexion dont l'annulation échoue est déjà cassée : son
+     * compteur de transactions ne se fie plus à rien, elle est donc retirée
+     * du gestionnaire (une connexion neuve repart à zéro) au lieu d'être
+     * seulement fermée. Seule cette annulation est protégée : l'échec réel
+     * du test n'est jamais masqué.
+     */
+    private function libererLesConnexionsLaisseesOuvertes(): void
+    {
+        if ($this instanceof GereSesPropresBases || array_intersect([RefreshDatabase::class, DatabaseTransactions::class], class_uses_recursive(static::class)) !== []) {
+            return;
+        }
+
+        foreach (array_keys(DB::getConnections()) as $nom) {
+            $cassee = false;
+
+            try {
+                DB::connection($nom)->rollBack(0);
+            } catch (Throwable) {
+                $cassee = true;
+            }
+
+            if ($cassee) {
+                DB::purge($nom);
+            } else {
+                DB::disconnect($nom);
+            }
         }
     }
 
@@ -2401,7 +2493,8 @@ abstract class TestCase extends BaseTestCase
      * l'heure réelle, et ce qu'il fait tomberait un autre jour que ce que
      * fait le test. Il reprend aussi le préfixe du cache du test, propre à
      * son processus de test parallèle : un cache en base est le même pour
-     * les deux.
+     * les deux. Le processus est retenu : la fin du test l'arrête s'il
+     * tourne encore (voir arreterLesProcessusConcurrents()).
      */
     protected function demarrerUnProcessusConcurrent(Closure $operation): InvokedProcess
     {
@@ -2414,10 +2507,13 @@ abstract class TestCase extends BaseTestCase
             'operation' => new SerializableClosure($operation),
         ]);
 
-        return Process::path(base_path())
+        $processus = Process::path(base_path())
             ->timeout(60)
             ->input(base64_encode($demande))
             ->start([PHP_BINARY, base_path('tests/Fixtures/processus-concurrent.php')]);
+        $this->processusConcurrents[] = $processus;
+
+        return $processus;
     }
 
     /**

@@ -16,12 +16,17 @@ use Illuminate\Database\Eloquent\Relations\Relation;
 /**
  * Les contrôles de l'isolation par la base (couche « SQL » de
  * VerificationDeLIsolation) : des requêtes SQL directes, sans modèle ni scope,
- * écrites depuis le schéma réel (voir SchemaDeLaBase), qui comparent la société
- * et le magasin de chaque ligne à ceux des lignes qu'elle référence, et le
- * catalogue de PostgreSQL, qui dit si la base porte bien ses protections.
- * Chaque requête ne rend que l'identifiant interne des lignes fautives et des
- * identifiants de sociétés ou de magasins, jamais un nom, une adresse ni un
- * montant ; aucune n'écrit.
+ * écrites depuis le schéma réel (voir SchemaDeLaBase) et depuis les
+ * références composées déclarées (voir ReglesDIsolation::REFERENCES_COMPOSEES),
+ * qui se contrôlent même quand leur clé manque au schéma, qui comparent la
+ * société et le magasin de chaque ligne à ceux des lignes qu'elle
+ * référence, et le catalogue de PostgreSQL, qui dit si la base porte bien
+ * ses protections. Chaque requête ne rend que l'identifiant interne des
+ * lignes fautives et des identifiants de sociétés ou de magasins, jamais un
+ * nom, une adresse ni un montant ; aucune n'écrit.
+ *
+ * @phpstan-type CleEtrangere array{nom: string, table: string, colonnes: list<string>, visee: string, colonnes_visees: list<string>}
+ * @phpstan-type ReferenceComposee array{table: string, colonne: string, visee: string, portee: string, portee_visee: string}
  */
 final class ControlesDeLaBase
 {
@@ -175,10 +180,12 @@ final class ControlesDeLaBase
      * GardesDesCabinets::MAGASIN_DE_L_AUTEUR) vise un magasin de sa société.
      * Les colonnes contrôlées sont la colonne magasin_id de toute table qui
      * porte societe_id, de société comme de magasin, même sans clé
-     * étrangère, et toute colonne qui vise magasins (id) par une clé
-     * étrangère depuis une table qui porte societe_id : chacune n'est
-     * comptée et signalée qu'une fois, même quand une clé simple et une clé
-     * composée la visent toutes deux.
+     * étrangère, toute référence composée déclarée qui vise magasins (voir
+     * ReglesDIsolation::REFERENCES_COMPOSEES), même quand sa clé manque au
+     * schéma, et toute colonne qui vise magasins (id) par une clé étrangère
+     * depuis une table qui porte societe_id : chacune n'est comptée et
+     * signalée qu'une fois, même quand une clé simple, une clé composée et
+     * sa déclaration la visent ensemble.
      */
     public function magasinsDansLeurSociete(): ResultatDUnControle
     {
@@ -191,12 +198,15 @@ final class ControlesDeLaBase
             }
         }
 
+        foreach (array_filter($this->referencesComposeesPresentes(), self::estUnMagasinDeSaSociete(...)) as $reference => ['table' => $table, 'colonne' => $colonne]) {
+            $colonnes[$reference] = [$table, $colonne];
+        }
+
         foreach ($this->schema->clesEtrangeres() as $cle) {
             $table = $cle['table'];
-            $rang = array_search('id', $cle['colonnes_visees'], true);
+            $colonne = self::colonneVersLIdentifiant($cle);
 
-            if ($cle['visee'] === 'magasins' && $table !== 'magasins' && $rang !== false && $this->schema->aLaColonne($table, 'societe_id')) {
-                $colonne = $cle['colonnes'][$rang];
+            if ($cle['visee'] === 'magasins' && $table !== 'magasins' && $colonne !== null && $this->schema->aLaColonne($table, 'societe_id')) {
                 $colonnes["{$table}.{$colonne}"] = [$table, $colonne];
             }
         }
@@ -215,61 +225,50 @@ final class ControlesDeLaBase
     }
 
     /**
-     * Toute référence d'une ligne vers une autre ligne (clé étrangère) porte
-     * la même société, et le même magasin quand les deux lignes sont d'un
-     * magasin, sauf les références voulues vers une autre société (le cabinet
-     * d'un lien, le lien d'un client confié) ; les comptes cités se
-     * contrôlent à part (voir comptesCites()).
+     * Toute référence d'une ligne vers une autre ligne (clé étrangère, ou
+     * référence composée déclarée, voir ReglesDIsolation::REFERENCES_COMPOSEES,
+     * même quand sa clé manque au schéma) porte la même société, et le même
+     * magasin quand les deux lignes sont d'un magasin, sauf les références
+     * voulues vers une autre société (le cabinet d'un lien, le lien d'un
+     * client confié, que son cabinet porte) ; les comptes cités se
+     * contrôlent à part (voir comptesCites()). Une référence déclarée se
+     * contrôle une seule fois, par l'id de la ligne visée seul (la jointure
+     * par sa clé composée la rendrait juste d'avance), et aucune clé
+     * étrangère qui la porte ne se contrôle une seconde fois ; une
+     * référence déclarée vers un magasin de la société de sa ligne se
+     * contrôle dans magasinsDansLeurSociete(), jamais ici : un défaut, un
+     * signalement.
      */
     public function referencesEntreLignes(): ResultatDUnControle
     {
         $resultat = new ResultatDUnControle('Références entre lignes', self::COUCHE);
+        $declarees = $this->referencesComposeesPresentes();
 
         foreach ($this->schema->clesEtrangeres() as $cle) {
             $table = $cle['table'];
             $visee = $cle['visee'];
-            $portee = ReglesDIsolation::porteeDe($table);
-            $porteeVisee = ReglesDIsolation::porteeDe($visee);
 
-            if (! in_array($portee, [ReglesDIsolation::MAGASIN, ReglesDIsolation::SOCIETE], true) || $visee === 'users'
-                || ! in_array($porteeVisee, [ReglesDIsolation::MAGASIN, ReglesDIsolation::SOCIETE, ReglesDIsolation::RACINE], true)) {
+            if (! self::estUneReferenceEntreLignes($table, $visee) || self::referenceComposeeDe($cle, $declarees) !== null) {
                 continue;
             }
 
-            $colonnes = implode(', ', $cle['colonnes']);
             $jointure = implode(' and ', array_map(static fn (string $colonne, string $visee): string => "r.{$visee} = t.{$colonne}", $cle['colonnes'], $cle['colonnes_visees']));
-            $nonNulles = implode(' and ', array_map(static fn (string $colonne): string => "t.{$colonne} is not null", $cle['colonnes']));
-            $resultat->compter($this->compter("select count(*) as nombre from {$table} t where {$nonNulles}"));
 
             if ($visee === 'societes') {
+                $this->compterLesReferences($resultat, $table, $cle['colonnes']);
                 $this->controlerLaSocieteVisee($resultat, $table, $cle['colonnes'], $jointure);
 
                 continue;
             }
 
-            $societeDeLaLigne = $this->societeDe($table, 't');
-            $societeVisee = ($autre = ReglesDIsolation::SOCIETE_PAR_UNE_AUTRE_COLONNE["{$table}.".implode(',', $cle['colonnes'])] ?? null) !== null ? "r.{$autre}" : $this->societeDe($visee, 'r');
-            $magasinDeLaLigne = $this->magasinDe($table, 't');
-            $magasinVise = $this->magasinDe($visee, 'r');
-            $difference = "({$societeDeLaLigne}) is distinct from ({$societeVisee})";
+            $this->controlerUneReference($resultat, $table, $cle['colonnes'], $visee, $jointure, $this->societeDe($visee, 'r'));
+        }
 
-            if ($magasinDeLaLigne !== null && $magasinVise !== null) {
-                $difference .= " or (({$magasinDeLaLigne}) is not null and ({$magasinVise}) is not null and ({$magasinDeLaLigne}) <> ({$magasinVise}))";
-            }
+        foreach ($declarees as $reference) {
+            ['table' => $table, 'colonne' => $colonne, 'visee' => $visee, 'portee' => $portee, 'portee_visee' => $porteeVisee] = $reference;
 
-            $identifiant = $this->identifiant($table, 't');
-            $magasins = $magasinDeLaLigne !== null && $magasinVise !== null ? ", ({$magasinDeLaLigne})::text as magasin_attendu, ({$magasinVise})::text as magasin_trouve" : ', null as magasin_attendu, null as magasin_trouve';
-
-            foreach ($this->base->select("select {$identifiant} as identifiant, ({$societeDeLaLigne})::text as attendu, ({$societeVisee})::text as trouve{$magasins} from {$table} t join {$visee} r on {$jointure} where {$difference}") as $ligne) {
-                $champs = SchemaDeLaBase::champsDe($ligne);
-                $resultat->signaler(
-                    $table,
-                    self::texteDe($champs, 'identifiant'),
-                    $colonnes,
-                    self::portee($champs, 'attendu', 'magasin_attendu'),
-                    self::portee($champs, 'trouve', 'magasin_trouve')." (ligne de {$visee})",
-                    $porteeVisee === ReglesDIsolation::MAGASIN ? ReglesDIsolation::REGLE_MAGASINS : ReglesDIsolation::REGLE_SOCIETES,
-                );
+            if (self::estUneReferenceEntreLignes($table, $visee) && ! self::estUnMagasinDeSaSociete($reference)) {
+                $this->controlerUneReference($resultat, $table, [$portee, $colonne], $visee, "r.id = t.{$colonne}", $porteeVisee === $portee ? $this->societeDe($visee, 'r') : "r.{$porteeVisee}");
             }
         }
 
@@ -283,7 +282,11 @@ final class ControlesDeLaBase
      * clients) ; dans une ligne d'un magasin, un compte de membre (responsable,
      * vendeur, observateur) n'est jamais celui d'un autre magasin ; dans une
      * fiche de société qui retient le magasin de chaque écriture, son auteur
-     * membre est un membre de ce magasin.
+     * membre est un membre de ce magasin. Un compte cité par une référence
+     * composée déclarée (voir ReglesDIsolation::REFERENCES_COMPOSEES) est
+     * toujours un compte de la société de la ligne, comme sa clé composée
+     * l'exige, et se contrôle même quand cette clé manque au schéma ;
+     * chaque colonne ne se contrôle qu'une fois.
      *
      * Un compte n'est membre que depuis la naissance de son affectation de
      * membre : un administrateur qui devient membre perd toutes ses
@@ -304,27 +307,39 @@ final class ControlesDeLaBase
     public function comptesCites(): ResultatDUnControle
     {
         $resultat = new ResultatDUnControle('Comptes cités', self::COUCHE);
+        $declarees = $this->referencesComposeesPresentes();
+        $colonnes = [];
 
         foreach ($this->schema->clesEtrangeres() as $cle) {
-            $table = $cle['table'];
-            $portee = ReglesDIsolation::porteeDe($table);
-            $rang = array_search('id', $cle['colonnes_visees'], true);
+            $colonne = self::colonneVersLIdentifiant($cle);
 
-            if ($cle['visee'] !== 'users' || $rang === false || ! in_array($portee, [ReglesDIsolation::MAGASIN, ReglesDIsolation::SOCIETE], true)) {
+            if ($cle['visee'] === 'users' && $colonne !== null) {
+                $colonnes["{$cle['table']}.{$colonne}"] = [$cle['table'], $colonne];
+            }
+        }
+
+        foreach ($declarees as $reference => ['table' => $table, 'colonne' => $colonne, 'visee' => $visee]) {
+            if ($visee === 'users') {
+                $colonnes[$reference] = [$table, $colonne];
+            }
+        }
+
+        foreach ($colonnes as $reference => [$table, $colonne]) {
+            if (! in_array(ReglesDIsolation::porteeDe($table), [ReglesDIsolation::MAGASIN, ReglesDIsolation::SOCIETE], true)) {
                 continue;
             }
 
-            $colonne = $cle['colonnes'][$rang];
+            $deSaSociete = ($declarees[$reference]['visee'] ?? null) === 'users';
             $societe = $this->societeDe($table, 't');
             $colonneDuMagasin = GardesDesCabinets::MAGASIN_DE_L_AUTEUR[$table][$colonne] ?? null;
             $magasin = $colonneDuMagasin !== null ? "t.{$colonneDuMagasin}" : $this->magasinDe($table, 't');
             $identifiant = $this->identifiant($table, 't');
             $resultat->compter($this->compter("select count(*) as nombre from {$table} t where t.{$colonne} is not null"));
-            $lie = "exists (select 1 from liens_cabinet l where (l.cabinet_id = u.societe_id and l.societe_id = ({$societe})) or (l.societe_id = u.societe_id and l.cabinet_id = ({$societe})))";
+            $horsDUnCabinetLie = $deSaSociete ? '' : " and not exists (select 1 from liens_cabinet l where (l.cabinet_id = u.societe_id and l.societe_id = ({$societe})) or (l.societe_id = u.societe_id and l.cabinet_id = ({$societe})))";
 
-            foreach ($this->base->select("select {$identifiant} as identifiant, ({$societe})::text as attendu, u.societe_id::text as trouve from {$table} t join users u on u.id = t.{$colonne} where u.societe_id is distinct from ({$societe}) and not {$lie}") as $ligne) {
+            foreach ($this->base->select("select {$identifiant} as identifiant, ({$societe})::text as attendu, u.societe_id::text as trouve from {$table} t join users u on u.id = t.{$colonne} where u.societe_id is distinct from ({$societe}){$horsDUnCabinetLie}") as $ligne) {
                 $champs = SchemaDeLaBase::champsDe($ligne);
-                $resultat->signaler($table, self::texteDe($champs, 'identifiant'), $colonne, 'un compte de la société n° '.self::texteDe($champs, 'attendu').' ou d\'un cabinet lié', 'un compte de la société n° '.self::texteDe($champs, 'trouve'), ReglesDIsolation::REGLE_COMPTES);
+                $resultat->signaler($table, self::texteDe($champs, 'identifiant'), $colonne, 'un compte de la société n° '.self::texteDe($champs, 'attendu').($deSaSociete ? '' : ' ou d\'un cabinet lié'), 'un compte de la société n° '.self::texteDe($champs, 'trouve'), ReglesDIsolation::REGLE_COMPTES);
             }
 
             if ($magasin === null) {
@@ -599,17 +614,54 @@ final class ControlesDeLaBase
     }
 
     /**
-     * Toute référence d'une table d'un magasin vers une autre table d'un
-     * magasin est une clé composée (magasin_id, …) vers (magasin_id, id) ;
-     * toute référence d'une table d'une société vers un magasin, une clé
-     * composée (societe_id, colonne du magasin) vers (societe_id, id) ; toute
-     * référence d'une table d'un magasin vers une fiche de sa société (le
-     * fournisseur d'un achat ou d'un produit), une clé composée
-     * (societe_id, …) vers (societe_id, id).
+     * Chaque référence composée déclarée (voir
+     * ReglesDIsolation::REFERENCES_COMPOSEES) a sa clé composée dans le
+     * schéma, (portée, colonne) vers (portée visée, id), et aucune autre :
+     * chaque autre clé étrangère qui porte sa colonne vers la même table est
+     * signalée, que sa clé composée soit là ou non (seule la clé simple
+     * magasin_id vers magasins (id) d'une table d'un magasin, que porte
+     * toute table d'un magasin, peut accompagner la clé composée
+     * (societe_id, magasin_id)) ; sans aucune clé, l'absence de sa clé est
+     * signalée, et une référence dont une colonne manque au schéma l'est
+     * aussi. La règle citée est celle des clés (magasin_id, …) entre tables
+     * d'un magasin, ou celle des clés (societe_id, …) vers une ligne de la
+     * société. Toute autre clé étrangère, qu'aucune déclaration ne couvre,
+     * suit les mêmes règles : d'une table d'un magasin vers une autre table
+     * d'un magasin, une clé composée (magasin_id, …) vers (magasin_id, id) ;
+     * d'une table d'une société vers un magasin, (societe_id, colonne du
+     * magasin) vers (societe_id, id) ; d'une table d'un magasin vers une
+     * fiche de sa société, (societe_id, …) vers (societe_id, id).
      */
     public function clesComposees(): ResultatDUnControle
     {
         $resultat = new ResultatDUnControle('Clés composées', self::COUCHE);
+        $declarees = self::referencesComposees();
+
+        foreach ($declarees as $reference) {
+            ['table' => $table, 'colonne' => $colonne, 'visee' => $visee, 'portee' => $portee, 'portee_visee' => $porteeVisee] = $reference;
+            $resultat->compter(1);
+            $attendu = "({$portee}, {$colonne}) vers {$visee} ({$porteeVisee}, id)";
+            $regle = $portee === 'magasin_id' ? ReglesDIsolation::REGLE_CLES_COMPOSEES : ReglesDIsolation::REGLE_CLES_DE_SOCIETE;
+
+            if (! $this->estPresente($reference)) {
+                $resultat->signaler($table, '—', "{$portee}, {$colonne}", $attendu, 'une colonne absente du schéma', $regle);
+
+                continue;
+            }
+
+            $cles = array_values(array_filter($this->schema->clesEtrangeres(), static fn (array $cle): bool => $cle['table'] === $table && $cle['visee'] === $visee && self::colonneVersLIdentifiant($cle) === $colonne));
+            $aSaCle = array_filter($cles, static fn (array $cle): bool => self::estSaCleComposee($cle, $reference)) !== [];
+
+            if ($cles === []) {
+                $resultat->signaler($table, '—', "{$portee}, {$colonne}", $attendu, 'aucune clé étrangère', $regle);
+            }
+
+            foreach ($cles as $cle) {
+                if (! self::estSaCleComposee($cle, $reference) && ! ($aSaCle && self::estLaCleSimpleDeSonMagasin($cle))) {
+                    $resultat->signaler($table, $cle['nom'], implode(', ', $cle['colonnes']), $attendu, self::forme($cle), $regle);
+                }
+            }
+        }
 
         foreach ($this->schema->clesEtrangeres() as $cle) {
             $table = $cle['table'];
@@ -617,11 +669,15 @@ final class ControlesDeLaBase
             $portee = ReglesDIsolation::porteeDe($table);
             $associees = array_combine($cle['colonnes'], $cle['colonnes_visees']);
 
+            if (self::referenceComposeeDe($cle, $declarees) !== null) {
+                continue;
+            }
+
             if ($portee === ReglesDIsolation::MAGASIN && ReglesDIsolation::porteeDe($visee) === ReglesDIsolation::MAGASIN) {
                 $resultat->compter(1);
 
                 if (($associees['magasin_id'] ?? null) !== 'magasin_id') {
-                    $resultat->signaler($table, $cle['nom'], implode(', ', $cle['colonnes']), "(magasin_id, …) vers {$visee} (magasin_id, id)", '('.implode(', ', $cle['colonnes']).") vers {$visee} (".implode(', ', $cle['colonnes_visees']).')', ReglesDIsolation::REGLE_CLES_COMPOSEES);
+                    $resultat->signaler($table, $cle['nom'], implode(', ', $cle['colonnes']), "(magasin_id, …) vers {$visee} (magasin_id, id)", self::forme($cle), ReglesDIsolation::REGLE_CLES_COMPOSEES);
                 }
             }
 
@@ -629,7 +685,7 @@ final class ControlesDeLaBase
                 $resultat->compter(1);
 
                 if (! self::estUneCleDeSaSociete($associees)) {
-                    $resultat->signaler($table, $cle['nom'], implode(', ', $cle['colonnes']), '(societe_id, magasin) vers magasins (societe_id, id)', '('.implode(', ', $cle['colonnes']).') vers magasins ('.implode(', ', $cle['colonnes_visees']).')', ReglesDIsolation::REGLE_CLES_COMPOSEES);
+                    $resultat->signaler($table, $cle['nom'], implode(', ', $cle['colonnes']), '(societe_id, magasin) vers magasins (societe_id, id)', self::forme($cle), ReglesDIsolation::REGLE_CLES_DE_SOCIETE);
                 }
             }
 
@@ -637,12 +693,158 @@ final class ControlesDeLaBase
                 $resultat->compter(1);
 
                 if (! self::estUneCleDeSaSociete($associees)) {
-                    $resultat->signaler($table, $cle['nom'], implode(', ', $cle['colonnes']), "(societe_id, …) vers {$visee} (societe_id, id)", '('.implode(', ', $cle['colonnes']).") vers {$visee} (".implode(', ', $cle['colonnes_visees']).')', ReglesDIsolation::REGLE_CLES_DE_SOCIETE);
+                    $resultat->signaler($table, $cle['nom'], implode(', ', $cle['colonnes']), "(societe_id, …) vers {$visee} (societe_id, id)", self::forme($cle), ReglesDIsolation::REGLE_CLES_DE_SOCIETE);
                 }
             }
         }
 
         return $resultat;
+    }
+
+    /**
+     * La forme d'une clé étrangère, telle qu'un signalement l'écrit :
+     * « (colonnes) vers table visée (colonnes visées) ».
+     *
+     * @param  CleEtrangere  $cle
+     */
+    private static function forme(array $cle): string
+    {
+        return '('.implode(', ', $cle['colonnes']).") vers {$cle['visee']} (".implode(', ', $cle['colonnes_visees']).')';
+    }
+
+    /**
+     * Les références composées déclarées (voir
+     * ReglesDIsolation::REFERENCES_COMPOSEES), par « table.colonne », avec
+     * leur table et leur colonne.
+     *
+     * @return array<string, ReferenceComposee>
+     */
+    private static function referencesComposees(): array
+    {
+        $references = [];
+
+        foreach (ReglesDIsolation::REFERENCES_COMPOSEES as $reference => $declaree) {
+            [$table, $colonne] = explode('.', $reference, 2);
+            $references[$reference] = ['table' => $table, 'colonne' => $colonne, 'visee' => $declaree['visee'], 'portee' => $declaree['portee'], 'portee_visee' => $declaree['portee_visee']];
+        }
+
+        return $references;
+    }
+
+    /**
+     * Les références composées déclarées que le schéma permet de contrôler
+     * ligne à ligne, par « table.colonne » (voir estPresente()) : une
+     * référence dont une colonne manque ne se contrôle pas, et
+     * clesComposees() la signale.
+     *
+     * @return array<string, ReferenceComposee>
+     */
+    private function referencesComposeesPresentes(): array
+    {
+        return array_filter(self::referencesComposees(), $this->estPresente(...));
+    }
+
+    /**
+     * La table de cette référence porte sa colonne de portée et sa colonne,
+     * et la table qu'elle vise sa colonne de portée et son id.
+     *
+     * @param  ReferenceComposee  $reference
+     */
+    private function estPresente(array $reference): bool
+    {
+        return $this->schema->aLaColonne($reference['table'], $reference['portee'])
+            && $this->schema->aLaColonne($reference['table'], $reference['colonne'])
+            && $this->schema->aLaColonne($reference['visee'], $reference['portee_visee'])
+            && $this->schema->aLaColonne($reference['visee'], 'id');
+    }
+
+    /**
+     * La référence composée de ces références que porte cette clé
+     * étrangère (même table, même colonne vers l'id, même table visée),
+     * quelle que soit sa forme, ou null.
+     *
+     * @param  CleEtrangere  $cle
+     * @param  array<string, ReferenceComposee>  $references
+     * @return ReferenceComposee|null
+     */
+    private static function referenceComposeeDe(array $cle, array $references): ?array
+    {
+        $colonne = self::colonneVersLIdentifiant($cle);
+        $reference = $colonne === null ? null : ($references["{$cle['table']}.{$colonne}"] ?? null);
+
+        return $reference !== null && $reference['visee'] === $cle['visee'] ? $reference : null;
+    }
+
+    /**
+     * Cette clé étrangère est-elle la clé composée de cette référence
+     * déclarée : sa colonne de portée vers la colonne de portée visée, et
+     * sa colonne vers l'id, rien d'autre, dans un ordre ou dans l'autre ?
+     *
+     * @param  CleEtrangere  $cle
+     * @param  ReferenceComposee  $reference
+     */
+    private static function estSaCleComposee(array $cle, array $reference): bool
+    {
+        $associees = array_combine($cle['colonnes'], $cle['colonnes_visees']);
+
+        return $cle['table'] === $reference['table']
+            && $cle['visee'] === $reference['visee']
+            && count($associees) === 2
+            && ($associees[$reference['portee']] ?? null) === $reference['portee_visee']
+            && ($associees[$reference['colonne']] ?? null) === 'id';
+    }
+
+    /**
+     * Cette clé étrangère est-elle la clé simple magasin_id vers magasins
+     * (id) d'une table d'un magasin (BelongsToMagasin), que la clé composée
+     * (societe_id, magasin_id) d'un produit ou d'un achat accompagne sans
+     * qu'elle soit en trop ?
+     *
+     * @param  CleEtrangere  $cle
+     */
+    private static function estLaCleSimpleDeSonMagasin(array $cle): bool
+    {
+        return $cle['colonnes'] === ['magasin_id']
+            && $cle['visee'] === 'magasins'
+            && ReglesDIsolation::porteeDe($cle['table']) === ReglesDIsolation::MAGASIN;
+    }
+
+    /**
+     * Cette référence déclarée vise-t-elle un magasin de la société de sa
+     * ligne, (societe_id, colonne) vers magasins (societe_id, id) ? Elle se
+     * contrôle alors dans magasinsDansLeurSociete().
+     *
+     * @param  ReferenceComposee  $reference
+     */
+    private static function estUnMagasinDeSaSociete(array $reference): bool
+    {
+        return $reference['visee'] === 'magasins' && $reference['portee'] === 'societe_id';
+    }
+
+    /**
+     * La colonne de cette clé étrangère qui vise l'id de sa table visée, ou
+     * null quand elle n'en vise pas (une clé vers un référentiel).
+     *
+     * @param  CleEtrangere  $cle
+     */
+    private static function colonneVersLIdentifiant(array $cle): ?string
+    {
+        $rang = array_search('id', $cle['colonnes_visees'], true);
+
+        return $rang === false ? null : ($cle['colonnes'][$rang] ?? null);
+    }
+
+    /**
+     * Une référence de cette table vers cette table visée est-elle de
+     * celles que referencesEntreLignes() contrôle : d'une ligne d'un
+     * magasin ou d'une société vers une ligne d'un magasin, d'une société
+     * ou vers une société, hors des comptes (voir comptesCites()) ?
+     */
+    private static function estUneReferenceEntreLignes(string $table, string $visee): bool
+    {
+        return in_array(ReglesDIsolation::porteeDe($table), [ReglesDIsolation::MAGASIN, ReglesDIsolation::SOCIETE], true)
+            && $visee !== 'users'
+            && in_array(ReglesDIsolation::porteeDe($visee), [ReglesDIsolation::MAGASIN, ReglesDIsolation::SOCIETE, ReglesDIsolation::RACINE], true);
     }
 
     /**
@@ -690,6 +892,55 @@ final class ControlesDeLaBase
         }
 
         return $resultat;
+    }
+
+    /**
+     * Chaque ligne de cette table jointe par cette jointure à la ligne de la
+     * table visée (alias r) porte la société que donne cette expression sur
+     * la ligne visée, et, quand les deux lignes sont d'un magasin, le même
+     * magasin ; chaque ligne fautive se signale avec les colonnes de la
+     * référence, dans l'ordre de sa clé.
+     *
+     * @param  list<string>  $colonnes
+     */
+    private function controlerUneReference(ResultatDUnControle $resultat, string $table, array $colonnes, string $visee, string $jointure, string $societeVisee): void
+    {
+        $this->compterLesReferences($resultat, $table, $colonnes);
+        $societeDeLaLigne = $this->societeDe($table, 't');
+        $magasinDeLaLigne = $this->magasinDe($table, 't');
+        $magasinVise = $this->magasinDe($visee, 'r');
+        $difference = "({$societeDeLaLigne}) is distinct from ({$societeVisee})";
+
+        if ($magasinDeLaLigne !== null && $magasinVise !== null) {
+            $difference .= " or (({$magasinDeLaLigne}) is not null and ({$magasinVise}) is not null and ({$magasinDeLaLigne}) <> ({$magasinVise}))";
+        }
+
+        $identifiant = $this->identifiant($table, 't');
+        $magasins = $magasinDeLaLigne !== null && $magasinVise !== null ? ", ({$magasinDeLaLigne})::text as magasin_attendu, ({$magasinVise})::text as magasin_trouve" : ', null as magasin_attendu, null as magasin_trouve';
+
+        foreach ($this->base->select("select {$identifiant} as identifiant, ({$societeDeLaLigne})::text as attendu, ({$societeVisee})::text as trouve{$magasins} from {$table} t join {$visee} r on {$jointure} where {$difference}") as $ligne) {
+            $champs = SchemaDeLaBase::champsDe($ligne);
+            $resultat->signaler(
+                $table,
+                self::texteDe($champs, 'identifiant'),
+                implode(', ', $colonnes),
+                self::portee($champs, 'attendu', 'magasin_attendu'),
+                self::portee($champs, 'trouve', 'magasin_trouve')." (ligne de {$visee})",
+                ReglesDIsolation::porteeDe($visee) === ReglesDIsolation::MAGASIN ? ReglesDIsolation::REGLE_MAGASINS : ReglesDIsolation::REGLE_SOCIETES,
+            );
+        }
+    }
+
+    /**
+     * Compte les lignes de cette table dont toutes ces colonnes de la
+     * référence sont renseignées.
+     *
+     * @param  list<string>  $colonnes
+     */
+    private function compterLesReferences(ResultatDUnControle $resultat, string $table, array $colonnes): void
+    {
+        $nonNulles = implode(' and ', array_map(static fn (string $colonne): string => "t.{$colonne} is not null", $colonnes));
+        $resultat->compter($this->compter("select count(*) as nombre from {$table} t where {$nonNulles}"));
     }
 
     /**

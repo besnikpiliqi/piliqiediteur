@@ -520,9 +520,13 @@ jobs:
   # N15) : chacune construite par la vraie construction et le semis de son
   # modèle, puis relue dans une copie. Chaque construction prend plusieurs
   # minutes : le groupe « copies » est hors de la suite par défaut
-  # (phpunit.xml) et tourne ici, à chaque envoi.
+  # (phpunit.xml) et tourne ici. Les démonstrations étant désactivées, cette
+  # tâche ne tourne plus à chaque envoi, seulement à la main (onglet
+  # Actions, « Run workflow ») ; le code de la démonstration reste tel quel
+  # (décision de l'éditeur du 06/12/2026).
   copies:
     runs-on: ubuntu-24.04
+    if: github.event_name == 'workflow_dispatch'
 
     name: Bases modèles de la démonstration (PHP 8.5, PostgreSQL 18)
 

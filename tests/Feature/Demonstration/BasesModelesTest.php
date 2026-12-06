@@ -29,7 +29,8 @@ use Tests\DemonstrationTestCase;
  * Les vraies bases modèles du site de démonstration (lot DEMO-COPIE, N15,
  * F.1 à F.3), construites par la vraie construction et le vrai semis
  * (plusieurs minutes chacune : groupe « copies », hors de la suite par
- * défaut, une tâche de la CI à lui), puis relues dans une copie : chaque
+ * défaut, une tâche de la CI à lui, lancée à la main tant que les
+ * démonstrations sont désactivées), puis relues dans une copie : chaque
  * modèle ne contient que les sociétés de son type (Maison Ferrand seule,
  * Conseil Vasseur seule, le cabinet Martin et ses clients), jamais une
  * société qu'aucun compte du bandeau n'ouvre ; dans les deux modèles de

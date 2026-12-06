@@ -185,7 +185,7 @@ test('le responsable cherche un fournisseur, ouvre sa fiche, suit le numéro d�
     $onglet->cliquerSurLeLien((string) $achat->numero)->attendreLaPage('/facture-achats/'.$achat->id.'$');
     $onglet->aller($magasin.'/fournisseurs/'.$nord->id)->voir('Achats dans ce magasin');
 
-    $onglet->cliquerSur('Modifier')->attendreLaPage('/fournisseurs/'.$nord->id.'/edit$')
+    $onglet->cliquerSurLeLien('Modifier')->attendreLaPage('/fournisseurs/'.$nord->id.'/edit$')
         ->remplir('Ville', 'Lille')
         ->soumettre('Sauvegarder')
         ->attendreLaPage('/fournisseurs$')
@@ -273,7 +273,7 @@ test('le responsable crée un fournisseur depuis la facture d’achat, dans la f
 
 test('un compte qui n’a pas le droit de créer un fournisseur n’a pas le bouton « + » de la facture d’achat', function () {
     $societe = $this->societeComplete();
-    $vendeur = $this->membre($societe->magasin, RoleMagasin::Vendeur, [PermissionRegistry::FACTURE_ACHAT_CREER, PermissionRegistry::FOURNISSEUR_VIEW], ['name' => 'Léa Marchand']);
+    $vendeur = $this->membre($societe->magasin, RoleMagasin::Vendeur, [PermissionRegistry::FACTURE_ACHAT_VIEW, PermissionRegistry::FACTURE_ACHAT_CREER, PermissionRegistry::FOURNISSEUR_VIEW], ['name' => 'Léa Marchand']);
 
     $onglet = $this->seConnecter($vendeur)->aller('/app/'.$societe->magasin->uuid.'/facture-achats/create')->voir('Fournisseur');
 
@@ -397,7 +397,7 @@ test('le propriétaire lit la fiche d’un fournisseur de la société, ses acha
         ->voir($euros(7700));
 
     $onglet->aller($espace.'/fournisseurs/'.$nord->id)
-        ->cliquerSur('Modifier')
+        ->cliquerSurLeLien('Modifier')
         ->attendreLaPage($espace.'/fournisseurs/'.$nord->id.'/modifier$')
         ->remplir('Ville', 'Arras')
         ->soumettre('Sauvegarder')
@@ -419,7 +419,7 @@ test('le propriétaire lit la fiche d’un fournisseur de la société, ses acha
         ->and(fournisseursCompte($onglet, 'button:text-is("Restaurer")'))->toBe(1);
     fournisseursSeLitEnClairEtEnSombre($onglet);
 
-    $onglet->cliquerSur('Modifier')
+    $onglet->cliquerSurLeLien('Modifier')
         ->attendreLaPage($espace.'/fournisseurs/'.$nord->id.'/modifier$')
         ->remplir('Ville', 'Douai')
         ->soumettre('Sauvegarder')

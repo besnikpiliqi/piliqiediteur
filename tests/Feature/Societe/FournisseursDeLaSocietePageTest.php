@@ -29,6 +29,7 @@ use App\Filament\Societe\Resources\JournalAuditResource;
 use App\Filament\Societe\Resources\MembreResource\Pages\ListMembres;
 use App\Models\User;
 use Closure;
+use Filament\Navigation\NavigationManager;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Testing\TestResponse;
 use Livewire\Features\SupportTesting\Testable;
@@ -449,15 +450,19 @@ class FournisseursDeLaSocietePageTest extends TestCase
 
     /**
      * La page de ce compte, ouverte comme par une première requête : sans
-     * la session ni le menu d'une requête précédente du test (Filament
-     * garde le menu qu'il a monté dans une instance de la requête, que le
+     * la session ni le menu d'une requête précédente du test. Filament
+     * garde le menu qu'il a monté, avec les entrées que le compte d'alors
+     * pouvait ouvrir, dans son NavigationManager, lié en scoped() ; le
      * test, qui sert toutes ses requêtes par la même application, oublie
-     * ici).
+     * ici cette seule instance : oublier toutes les instances scoped()
+     * remplacerait aussi le FilamentManager que lisent les vues par
+     * filament(), quand la façade Filament, qui garde l'ancien, y pose le
+     * panneau et la société de la requête.
      */
     private function menuDe(User $compte, string $page): TestResponse
     {
         $this->flushSession();
-        $this->app->forgetScopedInstances();
+        $this->app->forgetInstance(NavigationManager::class);
 
         return $this->actingAs($compte)->get($page);
     }
@@ -771,7 +776,9 @@ class FournisseursDeLaSocietePageTest extends TestCase
      * Le propriétaire crée une fiche dans la fenêtre « Nouveau fournisseur » :
      * elle naît dans l'espace de la société (aucun magasin), à son nom, et
      * s'inscrit au journal d'audit ; elle est ensuite proposée dans chacun
-     * des magasins de la société, jamais dans une autre société.
+     * des magasins de la société, jamais dans une autre société, ce que le
+     * test lit hors de l'espace de la société, dont le contexte n'ouvre
+     * jamais le magasin d'une autre société (voir TenantContext::set()).
      */
     public function test_le_proprietaire_cree_une_fiche_dans_la_fenetre(): void
     {
@@ -790,6 +797,7 @@ class FournisseursDeLaSocietePageTest extends TestCase
             [$fiche->societe_id, $fiche->siret, $fiche->cree_dans_magasin_id, $fiche->modifie_dans_magasin_id, $fiche->cree_par],
         );
         $this->assertCount(1, $this->entreesDAudit($this->societe(), ActionAuditee::FournisseurCree));
+        app(TenantContext::class)->clear();
 
         foreach ([$this->lyon1, $this->lyon2] as $magasin) {
             $this->assertSame([$fiche->id], app(TenantContext::class)->runAs($magasin, fn (): array => array_values(array_map(intval(...), Fournisseur::query()->pluck('id')->all()))));

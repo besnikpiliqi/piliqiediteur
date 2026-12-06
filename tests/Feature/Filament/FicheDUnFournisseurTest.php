@@ -382,9 +382,9 @@ class FicheDUnFournisseurTest extends TestCase
 
         Livewire::test(ListFournisseurs::class)
             ->assertCanSeeTableRecords([$ailleurs, $ici, $brouillon])
-            ->assertTableColumnStateSet('dernier_achat', null, $ailleurs)
-            ->assertTableColumnStateSet('dernier_achat', '02/10/2026', $ici)
-            ->assertTableColumnStateSet('dernier_achat', null, $brouillon);
+            ->assertTableColumnStateSet('dernier_achat', null, (string) $ailleurs->getKey())
+            ->assertTableColumnStateSet('dernier_achat', '02/10/2026', (string) $ici->getKey())
+            ->assertTableColumnStateSet('dernier_achat', null, (string) $brouillon->getKey());
     }
 
     /**
@@ -421,7 +421,7 @@ class FicheDUnFournisseurTest extends TestCase
         $requetes = $this->requetesPendant(fn () => Livewire::test(ListFournisseurs::class)
             ->assertTableColumnVisible('dernier_achat')
             ->assertSee('Dernier achat ici')
-            ->assertTableColumnStateSet('dernier_achat', '02/10/2026', $fournisseur));
+            ->assertTableColumnStateSet('dernier_achat', '02/10/2026', (string) $fournisseur->getKey()));
 
         $this->assertNotSame([], self::lisantLeDernierAchat($requetes));
     }

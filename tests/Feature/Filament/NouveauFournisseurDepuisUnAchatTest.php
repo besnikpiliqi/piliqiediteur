@@ -98,7 +98,9 @@ class NouveauFournisseurDepuisUnAchatTest extends TestCase
 
     /**
      * Sans le droit de créer un fournisseur, la fenêtre n'est pas offerte à
-     * un vendeur qui voit et saisit les achats ; un appel forgé ne crée rien.
+     * un vendeur qui voit et saisit les achats ; un appel forgé (Livewire
+     * appelé comme si le bouton « + » était là, la fenêtre montée puis
+     * envoyée avec ses données) ne la monte pas et ne crée rien.
      */
     public function test_sans_le_droit_de_creer_un_fournisseur_la_fenetre_n_est_pas_offerte(): void
     {
@@ -107,7 +109,15 @@ class NouveauFournisseurDepuisUnAchatTest extends TestCase
 
         Livewire::test(CreateFactureAchat::class)
             ->assertFormComponentActionHidden('fournisseur_id', 'createOption')
-            ->callFormComponentAction('fournisseur_id', 'createOption', data: ['nom' => 'Nouveau grossiste', 'pays' => 'FR']);
+            ->call('mountFormComponentAction', 'data.fournisseur_id', 'createOption')
+            ->assertSet('mountedFormComponentActions', [])
+            ->set([
+                'mountedFormComponentActionsComponents' => ['data.fournisseur_id'],
+                'mountedFormComponentActionsArguments' => [[]],
+                'mountedFormComponentActionsData' => [['nom' => 'Nouveau grossiste', 'pays' => 'FR']],
+                'mountedFormComponentActions' => ['createOption'],
+            ])
+            ->call('callMountedFormComponentAction');
 
         $this->assertSame(0, Fournisseur::query()->count());
     }

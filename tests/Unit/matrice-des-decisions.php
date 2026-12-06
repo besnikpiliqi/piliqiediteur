@@ -4889,10 +4889,11 @@ return [
             'D14' => [
                 'decision' => 'Le protocole de rigueur de CLAUDE.md est prioritaire sur tout (code complet, isolation, tests ciblés puis suite complète au code 0, correction autonome, pint).',
                 'regles' => ['protocole.code-complet', 'protocole.modeles-isoles', 'protocole.suite-complete-sans-test-saute'],
+                'remplacee' => 'Remplacée en partie le 06/12/2026 (TRAVAIL-06-12) : les tests ciblés et la suite complète ne se lancent plus sur la machine de Claude, la CI de GitHub les passe tous à chaque envoi ; le reste du protocole tient.',
             ],
             'D15' => [
                 'decision' => 'La voie la plus sûre, sans rien alléger : implémentation, deux relectures indépendantes, correction, suite complète, pint, poussée, CI verte.',
-                'hors_logiciel' => 'Méthode des lots (README, § 2), allégée pour l\'analyse statique, la couverture et la mutation par D63 jusqu\'à l\'étape 15.',
+                'remplacee' => 'Remplacée le 06/12/2026 (TRAVAIL-06-12) : un lot ne lance plus aucun test sur la machine de Claude ; il écrit les tests de tous les cas, et la CI de GitHub les passe tous, complets et obligatoires, à chaque envoi ; seuls Pint et Larastan tournent avant le commit.',
             ],
             'D16' => [
                 'decision' => 'Ne jamais sauter les tests.',
@@ -5077,7 +5078,7 @@ return [
             ],
             'D61' => [
                 'decision' => 'Le moins de commits possible dans chaque lot, la suite complète toujours avant chacun.',
-                'hors_logiciel' => 'Méthode des lots, précisée par D63.',
+                'remplacee' => 'Remplacée le 06/12/2026 (TRAVAIL-06-12) : un lot ne lance plus aucun test sur la machine de Claude ; il écrit les tests de tous les cas, et la CI de GitHub les passe tous, complets et obligatoires, à chaque envoi ; seuls Pint et Larastan tournent avant le commit.',
             ],
             'D62' => [
                 'decision' => 'Consommer moins sans rien changer aux tests ni aux relectures : sorties longues dans un fichier, travail par parties.',
@@ -5085,7 +5086,7 @@ return [
             ],
             'D63' => [
                 'decision' => 'Méthode rapide : ni analyse statique, ni couverture, ni mutation pendant les lots ; tests ciblés puis une seule suite complète avant le commit du lot ; un seul commit par lot.',
-                'hors_logiciel' => 'Méthode des lots jusqu\'à l\'étape 15 (CLAUDE.md, protocole de rigueur, point 3).',
+                'remplacee' => 'Remplacée le 06/12/2026 (TRAVAIL-06-12) : un lot ne lance plus aucun test sur la machine de Claude ; il écrit les tests de tous les cas, et la CI de GitHub les passe tous, complets et obligatoires, à chaque envoi ; seuls Pint et Larastan tournent avant le commit.',
             ],
             'D64' => [
                 'decision' => 'Un onglet du document pour tout ce qui se fait à la fin du logiciel.',
@@ -5225,7 +5226,7 @@ return [
             ],
             'METHODE-14-11' => [
                 'decision' => 'Le 14/11/2026 vers 18 h 45 UTC : « tu mette que sur github et pas ici larastan car il prend du temps » ; vers 19 h 05 UTC : avant son commit, un lot ne lance plus la suite complète mais les tests liés à son travail, les tests en navigateur de ses écrans, l\'inventaire des actions et le groupe de concurrence, sauf un lot qui touche les calculs d\'argent, la caisse sécurisée ou l\'isolation ; la CI rouge se relit au début du lot et avant son commit, et se répare dans un commit à part.',
-                'hors_logiciel' => 'Méthode des lots (CLAUDE.md, protocole de rigueur, point 3).',
+                'remplacee' => 'Remplacée le 06/12/2026 (TRAVAIL-06-12) : un lot ne lance plus aucun test sur la machine de Claude ; il écrit les tests de tous les cas, et la CI de GitHub les passe tous, complets et obligatoires ; seuls Pint et Larastan tournent avant le commit. La relecture de la CI au début du lot et avant son commit, et sa réparation dans un commit à part, demeurent.',
             ],
             'T115' => [
                 'decision' => 'Le 12/11/2026 vers 00 h 30 UTC, constat de l\'éditeur, puis décision de Claude (D76) : une fois la société validée, la démonstration disparaît de tous les écrans de la société et de ses magasins et plus personne n\'y entre, sans rien effacer (lot DEMO-V).',
@@ -7238,7 +7239,7 @@ return [
             ],
             'MODELES-28-11' => [
                 'decision' => 'Le 28/11/2026 : « tu utilises le modèle le plus adapté pour chaque tâche ou lot » ; Haiku pour les gestes mécaniques et les maquettes rapides, Sonnet pour le travail courant et les mises à jour de versions, Opus pour les plans, la TVA, l\'argent, la caisse sécurisée, l\'isolation et les points de droit (CLAUDE.md, protocole de rigueur, point 9).',
-                'hors_logiciel' => 'Façon de travailler : choix du modèle et de l\'effort des agents.',
+                'remplacee' => 'Remplacée le 06/12/2026 (TRAVAIL-06-12) : planification, revue indépendante et corrections critiques par Opus 5.5 en effort xhigh, développement, corrections simples et tout le reste par Sonnet 5.5 en effort high ; Haiku ne sert plus, les maquettes préalables sont remplacées par des images des écrans.',
             ],
         ],
         'Décisions de l\'éditeur du 06/12/2026 (conversation, vers 00 h 40 et 01 h 10 à Paris)' => [
@@ -7249,6 +7250,10 @@ return [
             'CI-UNE-COURSE-06-12' => [
                 'decision' => 'Le 06/12/2026, vers 01 h 30 : le dépôt GitHub, passé de public à privé, compte ses minutes de CI ; à la question des deux courses de chaque envoi (l\'envoi et la PR n° 1), l\'éditeur choisit « Une seule course par envoi » : la CI ne se déclenche qu\'à l\'envoi (push), jamais pour une demande de fusion, que la course de l\'envoi de ses commits teste déjà (« Outillage »).',
                 'hors_logiciel' => 'Façon de faire tourner la CI, contrôlée par OutilDeQualiteTest (aucun déclencheur pull_request dans tests.yml).',
+            ],
+            'TRAVAIL-06-12' => [
+                'decision' => 'Le 06/12/2026, vers 01 h 45 : « les maquettes que tu mes les a montré que pour les voir rapidement et pas pour que tu les crées tell quelle sont. donc tu les crées pas comme tu me les a montré mais tu les crées de façon ultra performant pour leurs besoins » ; planification et architecture de chaque nouveau travail de A à Z, strictes sur l\'isolation, par Opus 5.5 en effort xhigh, pour que Sonnet 5.5 le code sans erreur ; développement et corrections simples par Sonnet 5.5 en effort high ; revue indépendante, corrections critiques (argent, TVA, caisse, isolation), relecteur spécialisé TVA et caisse, relecteur sécurité indépendant de l\'isolation et second contrôle après la correction d\'une faille par Opus 5.5 en effort xhigh ; tout le reste par Sonnet 5.5 en effort high (précision de l\'éditeur) ; fiscalité, finances et TVA d\'après les lois en vigueur cherchées sur Internet, les lois à venir appliquées d\'elles-mêmes à leur date ; maquettes préalables désactivées, remplacées par des images des écrans montrées sans attendre ; démonstrations désactivées, du travail fini comme du site de démonstration, sauf à la demande de l\'éditeur ; « Tu ne fais plus de test sur claude mais tu crée toutes les testes ciblées possible de tout les cas possible et les testes tu laisse à GitHub de les faire: Complets et obligatoires », Pint et Larastan gardés avant le commit (précision de l\'éditeur) ; Ultracode désactivé (CLAUDE.md, protocole de rigueur, points 3, 4, 7, 8 et 9 ; « Écrans », « Prix et TVA », « Copie de démonstration »). Remplace MODELES-28-11 et METHODE-14-11.',
+                'hors_logiciel' => 'Façon de travailler : modèles et efforts des agents, plans, relectures, tests écrits par les lots et passés par la CI, images des écrans, démonstrations sur demande.',
             ],
         ],
     ],

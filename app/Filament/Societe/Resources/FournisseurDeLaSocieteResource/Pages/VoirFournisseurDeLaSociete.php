@@ -13,8 +13,11 @@ use Illuminate\Contracts\Support\Htmlable;
  * La fiche d'un fournisseur dans l'espace de la société : son identité, ses
  * coordonnées, le total de ses achats validés et de ses avoirs émis dans
  * chacun des magasins de la portée de la personne connectée (voir
- * FournisseurDeLaSocieteResource::infolist()), et, sous le titre, où et
- * quand la fiche est née et a été modifiée en dernier. « Modifier » et
+ * FournisseurDeLaSocieteResource::infolist()), et, sous le titre, quand, où
+ * et par qui la fiche est née et a été modifiée en dernier, sans rien
+ * d'une écriture faite dans un magasin hors de la portée de la personne
+ * connectée, pas même sa date (voir
+ * FournisseurDeLaSocieteResource::phraseDeLaFiche()). « Modifier » et
  * « Archiver » (ou « Restaurer » pour une fiche archivée) selon la policy.
  * La fiche d'une autre société répond 404.
  *

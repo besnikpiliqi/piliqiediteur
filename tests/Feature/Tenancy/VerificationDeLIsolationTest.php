@@ -35,6 +35,7 @@ use App\Domain\Tenancy\Models\Magasin;
 use App\Domain\Tenancy\Models\Societe;
 use App\Domain\Tenancy\Services\TenantContext;
 use App\Domain\Tenancy\Support\FicheLue;
+use App\Models\User;
 use Carbon\CarbonInterval;
 use Closure;
 use Database\Factories\SocieteFactory;
@@ -133,6 +134,36 @@ class VerificationDeLIsolationTest extends TestCase
             ['SQL', 'fournisseurs', 'fournisseurs_sans_suppression_delete', 'aucun déclencheur'],
             ['SQL', 'fournisseurs', 'fournisseurs_sans_suppression_truncate', 'aucun déclencheur'],
         ], array_values(array_filter($this->problemesDe($controles->declencheurs()->problemes()), $deLaTableDesFournisseurs)));
+    }
+
+    /**
+     * Les quatre déclencheurs qui figent la naissance d'une fiche de
+     * fournisseur (son auteur, son nom figé, son magasin et sa date, voir
+     * la migration create_fournisseurs_table) sont attendus comme toute
+     * protection : posés par leur migration, ils ne donnent aucun
+     * problème ; chacun retiré ou désactivé est signalé, et rien d'autre
+     * de la table des fournisseurs.
+     */
+    public function test_les_declencheurs_qui_figent_la_naissance_d_un_fournisseur_retires_ou_desactives_sont_signales_par_la_base(): void
+    {
+        $controles = new ControlesDeLaBase(DB::connection(), new SchemaDeLaBase(DB::connection()));
+        $deLaTableDesFournisseurs = static fn (array $probleme): bool => $probleme[1] === 'fournisseurs';
+        $this->assertSame([], array_values(array_filter($this->problemesDe($controles->declencheurs()->problemes()), $deLaTableDesFournisseurs)));
+
+        DB::statement('drop trigger fournisseurs_cree_par_figee on fournisseurs');
+        DB::statement('drop trigger fournisseurs_cree_par_nom_figee on fournisseurs');
+        DB::statement('alter table fournisseurs disable trigger fournisseurs_cree_dans_magasin_id_figee');
+        DB::statement('drop trigger fournisseurs_created_at_figee on fournisseurs');
+
+        $problemes = array_values(array_filter($this->problemesDe($controles->declencheurs()->problemes()), $deLaTableDesFournisseurs));
+        sort($problemes);
+
+        $this->assertSame([
+            ['SQL', 'fournisseurs', 'fournisseurs_created_at_figee', 'aucun déclencheur'],
+            ['SQL', 'fournisseurs', 'fournisseurs_cree_dans_magasin_id_figee', 'un déclencheur désactivé'],
+            ['SQL', 'fournisseurs', 'fournisseurs_cree_par_figee', 'aucun déclencheur'],
+            ['SQL', 'fournisseurs', 'fournisseurs_cree_par_nom_figee', 'aucun déclencheur'],
+        ], $problemes);
     }
 
     public function test_une_fonction_de_garde_sans_chemin_de_recherche_fixe_est_signalee(): void
@@ -372,13 +403,21 @@ class VerificationDeLIsolationTest extends TestCase
         $this->assertSame([['SQL', 'produits', (string) $produit->id, 'un magasin de la société n° '.$premier->societe_id]], $problemes);
     }
 
+    /**
+     * Un vendeur de « Premier bis », membre depuis toujours, nommé auteur
+     * de la dernière écriture d'une fiche de fournisseur faite dans
+     * « Premier », après la naissance de son affectation : la base le
+     * signale ; la même écriture dans son magasin ne l'est pas.
+     */
     public function test_un_membre_cite_comme_auteur_d_un_fournisseur_hors_du_magasin_de_son_ecriture_est_signale_par_la_base(): void
     {
+        $this->travelTo(self::aParis('2026-10-09 10:00:00'));
         [$premier, $premierBis, , $partage] = $this->deuxSocietesAvecLeursFournisseurs();
         $vendeur = $this->membre($premierBis, RoleMagasin::Vendeur, null, ['name' => 'Léa']);
         $this->assertSame([], $this->controlesDeLaBase()->comptesCites()->problemes());
+        $this->travelTo(self::aParis('2026-10-09 10:05:00'));
 
-        DB::table('fournisseurs')->where('id', $partage->id)->update(['modifie_par' => $vendeur->id, 'modifie_dans_magasin_id' => $premier->id]);
+        DB::table('fournisseurs')->where('id', $partage->id)->update(['modifie_par' => $vendeur->id, 'modifie_dans_magasin_id' => $premier->id, 'updated_at' => now()]);
         $problemes = $this->problemesDe($this->controlesDeLaBase()->comptesCites()->problemes());
 
         $this->assertSame([['SQL', 'fournisseurs', (string) $partage->id, 'un membre du magasin n° '.$premierBis->id]], $problemes);
@@ -386,6 +425,94 @@ class VerificationDeLIsolationTest extends TestCase
         DB::table('fournisseurs')->where('id', $partage->id)->update(['modifie_dans_magasin_id' => $premierBis->id]);
 
         $this->assertSame([], $this->problemesDe($this->controlesDeLaBase()->comptesCites()->problemes()));
+    }
+
+    /**
+     * Un administrateur de tous les magasins modifie à 10 h 05 une fiche de
+     * fournisseur dans « Premier » (la fiche le nomme pour sa dernière
+     * écriture, faite dans « Premier », et le journal d'audit l'inscrit
+     * dans « Premier ») et y saisit une facture d'achat, puis devient à
+     * 10 h 10 vendeur de « Premier bis » : ces écritures, faites comme
+     * administrateur dans sa portée avant son changement de rôle, ne sont
+     * signalées ni sur la fiche, ni au journal d'audit, ni sur la facture
+     * d'achat, et la vérification entière répond 0.
+     */
+    public function test_les_ecritures_d_un_administrateur_devenu_membre_d_un_autre_magasin_faites_avant_son_changement_de_role_ne_sont_pas_signalees(): void
+    {
+        $this->travelTo(self::aParis('2026-10-09 10:00:00'));
+        [$premier, $premierBis, , $partage] = $this->deuxSocietesAvecLeursFournisseurs();
+        $administrateur = $this->administrateur($premier, null, [], null, 'Administrateur passé vendeur');
+        $this->travelTo(self::aParis('2026-10-09 10:05:00'));
+        $achat = $this->ecrireCommeAdministrateurDans($premier, $administrateur, $partage);
+
+        $this->assertSame([$administrateur->id, $premier->id], [(int) DB::table('fournisseurs')->where('id', $partage->id)->value('modifie_par'), (int) DB::table('fournisseurs')->where('id', $partage->id)->value('modifie_dans_magasin_id')]);
+        $this->assertSame([$premier->id], array_map(intval(...), DB::table('journal_audit')->where('auteur_id', $administrateur->id)->where('action', 'fournisseur_modifie')->pluck('magasin_id')->all()));
+        $this->assertSame([$administrateur->id, $premier->id], [(int) DB::table('factures_achat')->where('id', $achat->id)->value('cree_par'), (int) DB::table('factures_achat')->where('id', $achat->id)->value('magasin_id')]);
+        $this->assertSame([], $this->controlesDeLaBase()->comptesCites()->problemes());
+
+        $this->travelTo(self::aParis('2026-10-09 10:10:00'));
+        app(ChangerLeRoleDeSocieteAction::class)->versMembre($this->proprietaireDe($premier), $administrateur->refresh(), RoleMagasin::Vendeur, null, $premierBis->id);
+
+        $this->assertSame([$premierBis->id], array_map(intval(...), DB::table('affectations')->where('user_id', $administrateur->id)->whereNotNull('role')->pluck('magasin_id')->all()));
+        $this->assertSame([], $this->problemesDe($this->controlesDeLaBase()->comptesCites()->problemes()));
+        $this->assertSame(0, Artisan::call('app:verifier-isolation'), Artisan::output());
+    }
+
+    /**
+     * Le même administrateur, devenu vendeur de « Premier bis » à 10 h 10 :
+     * une écriture forgée à son nom dans « Premier » après son changement
+     * de rôle est signalée, sur la fiche de fournisseur comme sur la
+     * facture d'achat. Les instants se gardent à la seconde : une écriture
+     * de la seconde même du changement, qui a pu le précéder, ne l'est pas
+     * ; une seconde plus tard, elle l'est. Son écriture d'avant, au journal
+     * d'audit, ne l'est jamais.
+     */
+    public function test_une_ecriture_d_un_administrateur_devenu_membre_faite_apres_son_changement_de_role_hors_de_son_magasin_est_signalee(): void
+    {
+        $this->travelTo(self::aParis('2026-10-09 10:00:00'));
+        [$premier, $premierBis, , $partage] = $this->deuxSocietesAvecLeursFournisseurs();
+        $administrateur = $this->administrateur($premier, null, [], null, 'Administrateur passé vendeur');
+        $this->travelTo(self::aParis('2026-10-09 10:05:00'));
+        $achat = $this->ecrireCommeAdministrateurDans($premier, $administrateur, $partage);
+        $this->travelTo(self::aParis('2026-10-09 10:10:00'));
+        app(ChangerLeRoleDeSocieteAction::class)->versMembre($this->proprietaireDe($premier), $administrateur->refresh(), RoleMagasin::Vendeur, null, $premierBis->id);
+        $signale = static fn (string $table, int $id): array => ['SQL', $table, (string) $id, 'un membre du magasin n° '.$premierBis->id];
+
+        DB::table('fournisseurs')->where('id', $partage->id)->update(['telephone' => '0600000000', 'updated_at' => now()]);
+        $this->assertSame([], $this->problemesDe($this->controlesDeLaBase()->comptesCites()->problemes()));
+
+        $this->travelTo(self::aParis('2026-10-09 10:10:01'));
+        DB::table('fournisseurs')->where('id', $partage->id)->update(['telephone' => '0700000000', 'updated_at' => now()]);
+        $this->assertSame([$signale('fournisseurs', $partage->id)], $this->problemesDe($this->controlesDeLaBase()->comptesCites()->problemes()));
+
+        $this->travelTo(self::aParis('2026-10-09 10:15:00'));
+        $this->sansSesDeclencheurs('factures_achat', fn () => DB::table('factures_achat')->where('id', $achat->id)->update(['created_at' => now()]));
+        $problemes = $this->problemesDe($this->controlesDeLaBase()->comptesCites()->problemes());
+        sort($problemes);
+        $attendus = [$signale('factures_achat', $achat->id), $signale('fournisseurs', $partage->id)];
+        sort($attendus);
+        $this->assertSame($attendus, $problemes);
+    }
+
+    /**
+     * Un vendeur de « Premier bis », membre depuis toujours, nommé auteur
+     * d'une facture d'achat de « Premier » saisie après la naissance de son
+     * affectation : la base le signale, comme pour une fiche de
+     * fournisseur.
+     */
+    public function test_un_membre_cite_comme_auteur_d_une_ligne_d_un_autre_magasin_est_signale_par_la_base(): void
+    {
+        $this->travelTo(self::aParis('2026-10-09 10:00:00'));
+        [$premier, $premierBis, , $partage] = $this->deuxSocietesAvecLeursFournisseurs();
+        $vendeur = $this->membre($premierBis, RoleMagasin::Vendeur, null, ['name' => 'Léa']);
+        $administrateur = $this->administrateur($premier, null, [], null, 'Administrateur');
+        $this->travelTo(self::aParis('2026-10-09 10:05:00'));
+        $achat = $this->ecrireCommeAdministrateurDans($premier, $administrateur, $partage);
+        $this->assertSame([], $this->problemesDe($this->controlesDeLaBase()->comptesCites()->problemes()));
+
+        $this->sansSesDeclencheurs('factures_achat', fn () => DB::table('factures_achat')->where('id', $achat->id)->update(['cree_par' => $vendeur->id]));
+
+        $this->assertSame([['SQL', 'factures_achat', (string) $achat->id, 'un membre du magasin n° '.$premierBis->id]], $this->problemesDe($this->controlesDeLaBase()->comptesCites()->problemes()));
     }
 
     /**
@@ -804,6 +931,25 @@ class VerificationDeLIsolationTest extends TestCase
             $produit = Produit::factory()->create(['prix_vente_ttc' => 12, 'taux_tva' => 20, 'suivi_stock' => false]);
 
             return app(EmettreFactureAction::class)->handle(self::auteur(), app(CreerFactureAction::class)->handle(self::auteur(), Client::factory()->create(), [['produit_id' => $produit->id, 'quantite' => 1]]));
+        });
+    }
+
+    /**
+     * Les écritures de cet administrateur dans ce magasin, par les actions
+     * des écrans du magasin : il corrige le téléphone de la fiche (que la
+     * fiche nomme pour sa dernière écriture, faite dans ce magasin, et que
+     * le journal d'audit inscrit dans ce magasin) et saisit une facture
+     * d'achat en brouillon chez ce fournisseur, qu'il crée. Le contexte
+     * d'avant est rétabli ensuite.
+     */
+    private function ecrireCommeAdministrateurDans(Magasin $magasin, User $administrateur, Fournisseur $fiche): FactureAchat
+    {
+        return app(TenantContext::class)->runAs($magasin, function () use ($administrateur, $fiche): FactureAchat {
+            $lue = Fournisseur::query()->findOrFail($fiche->id);
+            app(ModifierUneFicheAction::class)->handle($administrateur, $lue, FicheLue::de($lue)->valeurs(), ['telephone' => '0500000000']);
+            $produit = Produit::factory()->create(['taux_tva' => 20]);
+
+            return app(CreerFactureAchatAction::class)->handle($administrateur, Fournisseur::query()->findOrFail($fiche->id), [['produit_id' => $produit->id, 'quantite' => 2, 'prix_unitaire_ht' => 10]], ['date_facture' => '2026-10-05']);
         });
     }
 

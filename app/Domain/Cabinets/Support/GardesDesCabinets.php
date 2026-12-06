@@ -125,7 +125,13 @@ use LogicException;
  * case retirée en cours passe tout entier avant ou après l'archivage. Les
  * déclencheurs d'une même table partent dans l'ordre de leur nom : celui
  * de l'archivage d'un fournisseur, avant celui des fiches écrites hors
- * d'un magasin, dit le premier pourquoi un archivage est refusé.
+ * d'un magasin, dit le premier pourquoi un archivage est refusé. Les
+ * colonnes de la création d'une fiche de fournisseur sont figées (voir la
+ * migration create_fournisseurs_table) : leurs déclencheurs, nommés avant
+ * celui des fiches écrites hors d'un magasin, refusent les premiers tout
+ * changement de son auteur ou de son magasin, et le refus de cette garde
+ * à la modification de la création ne joue plus que si l'un d'eux
+ * manquait, ce que la vérification de l'isolation de chaque nuit signale.
  */
 final class GardesDesCabinets
 {
@@ -363,7 +369,13 @@ final class GardesDesCabinets
      * par sa déclaration en attente, aux mêmes conditions ; tout autre
      * compte, toujours (ses propres droits le gardent). Faux pour un compte
      * ou un magasin inconnus seulement s'ils désignent un tel compte : nul
-     * sinon, la clé étrangère refusant l'inconnu. Lue sans verrou, comme
+     * sinon, la clé étrangère refusant l'inconnu. La fonction de garde
+     * contrôle, à l'insertion, chaque compte dans son magasin ; à la
+     * modification, chaque compte dont la colonne ou celle de son magasin
+     * change (un compte gardé dans un autre magasin se contrôle dans ce
+     * magasin), et, sur une table de AUTEUR_DE_CHAQUE_ECRITURE, l'auteur
+     * de chaque écriture même inchangé (voir poserLesMagasinsOuverts()).
+     * Lue sans verrou, comme
      * l'accès des écrans : une requête déjà partie quand le client retire
      * un magasin s'achève, la suivante est refusée (« dès sa requête
      * suivante »). Posée dans la migration de création de
@@ -381,8 +393,8 @@ final class GardesDesCabinets
         $connexion->unprepared('CREATE OR REPLACE FUNCTION garde_'.self::MAGASINS_OUVERTS.'() RETURNS trigger LANGUAGE plpgsql '.DeclencheursDeProtection::CHEMIN_DE_RECHERCHE.' AS $$ DECLARE argument text; colonne text; magasin text; compte bigint; BEGIN '
             .'FOREACH argument IN ARRAY TG_ARGV LOOP '
             ."colonne := split_part(ltrim(argument, '".self::A_CHAQUE_ECRITURE."'), '".self::COLONNE_DU_MAGASIN."', 1); "
-            ."magasin := COALESCE(NULLIF(split_part(ltrim(argument, '".self::A_CHAQUE_ECRITURE."'), '".self::COLONNE_DU_MAGASIN."', 2), ''), 'magasin_id'); "
-            ."IF TG_OP = 'UPDATE' AND left(argument, 1) <> '".self::A_CHAQUE_ECRITURE."' AND (to_jsonb(OLD) ->> colonne) IS NOT DISTINCT FROM (to_jsonb(NEW) ->> colonne) THEN CONTINUE; END IF; "
+            ."magasin := COALESCE(NULLIF(split_part(ltrim(argument, '".self::A_CHAQUE_ECRITURE."'), '".self::COLONNE_DU_MAGASIN."', 2), ''), CASE WHEN TG_TABLE_NAME = 'telechargements_documents' THEN 'magasins' ELSE 'magasin_id' END); "
+            ."IF TG_OP = 'UPDATE' AND left(argument, 1) <> '".self::A_CHAQUE_ECRITURE."' AND (to_jsonb(OLD) ->> colonne) IS NOT DISTINCT FROM (to_jsonb(NEW) ->> colonne) AND (to_jsonb(OLD) ->> magasin) IS NOT DISTINCT FROM (to_jsonb(NEW) ->> magasin) THEN CONTINUE; END IF; "
             .'compte := (to_jsonb(NEW) ->> colonne)::bigint; '
             ."IF compte IS NOT NULL AND TG_TABLE_NAME <> 'telechargements_documents' AND NOT (to_jsonb(NEW) ? magasin) "
             ."THEN RAISE EXCEPTION '%', ".self::message(self::MAGASINS_OUVERTS, 'la colonne du magasin de l\'auteur manque à cette table').'; END IF; '
@@ -401,16 +413,21 @@ final class GardesDesCabinets
 
     /**
      * Pose sur une table de AUTEURS_DANS_UN_MAGASIN le déclencheur de la
-     * garde des magasins ouverts : à l'insertion, et quand une colonne qui
-     * nomme un compte change (seule la colonne changée est contrôlée : un
-     * inventaire saisi par le cabinet se valide encore par le propriétaire
-     * après que le client lui a retiré ce magasin) ; sur une table de
-     * AUTEUR_DE_CHAQUE_ECRITURE, à toute modification, la colonne de
-     * l'auteur de chaque écriture, marquée pour la fonction, étant
-     * contrôlée même inchangée. Dans la migration de création de la table,
-     * retiré par retirerLesMagasinsOuverts() dans son down(). Sur une table
-     * de MAGASIN_DE_L_AUTEUR, chaque compte se contrôle dans le magasin de
-     * sa colonne ; la pose refuse une colonne absente.
+     * garde des magasins ouverts : à l'insertion, et à une modification qui
+     * écrit une colonne qui nomme un compte (seul le compte dont la colonne
+     * ou celle de son magasin change est contrôlé, dans le magasin de la
+     * ligne écrite : un inventaire saisi par le cabinet se valide encore
+     * par le propriétaire après que le client lui a retiré ce magasin) ;
+     * sur une table de AUTEUR_DE_CHAQUE_ECRITURE, à toute modification,
+     * chaque compte dont la colonne ou celle de son magasin change, et la
+     * colonne de l'auteur de chaque écriture, marquée pour la fonction,
+     * même inchangée : la création d'une fiche de fournisseur ne passe pas
+     * dans un magasin que le client n'ouvre pas à son auteur. Dans la migration de création de la
+     * table, retiré par retirerLesMagasinsOuverts() dans son down(). Sur
+     * une table de MAGASIN_DE_L_AUTEUR, chaque compte se contrôle dans le
+     * magasin de sa colonne, sur telechargements_documents dans chacun des
+     * magasins choisis (sa colonne magasins), sur toute autre table dans
+     * magasin_id ; la pose refuse une colonne absente.
      *
      * @param  key-of<self::AUTEURS_DANS_UN_MAGASIN>  $table
      *
@@ -424,9 +441,9 @@ final class GardesDesCabinets
         $moments = $aChaqueEcriture === null ? 'INSERT OR UPDATE OF '.implode(', ', $colonnes) : 'INSERT OR UPDATE';
 
         foreach ($colonnes as $colonne) {
-            $magasin = $magasins[$colonne] ?? 'magasin_id';
+            $magasin = $magasins[$colonne] ?? ($table === 'telechargements_documents' ? 'magasins' : 'magasin_id');
 
-            if (! Schema::hasColumn($table, $colonne) || ($table !== 'telechargements_documents' && ! Schema::hasColumn($table, $magasin))) {
+            if (! Schema::hasColumn($table, $colonne) || ! Schema::hasColumn($table, $magasin)) {
                 throw new LogicException("La garde des magasins ouverts de {$table} lit {$colonne} et {$magasin}, que la table n'a pas.");
             }
         }

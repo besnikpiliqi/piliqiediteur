@@ -39,7 +39,12 @@ use LogicException;
  * MAGASIN_DE_L_AUTEUR), et toute écriture de la fiche qui garde un tel
  * compte pour dernier auteur, même sans changer modifie_par (voir
  * GardesDesCabinets::AUTEUR_DE_CHAQUE_ECRITURE) : chaque écriture nomme
- * son auteur (voir noterSonAuteur()).
+ * son auteur (voir noterSonAuteur()). La création, elle, ne change plus
+ * jamais : la base refuse de changer, d'effacer ou de poser après coup son
+ * auteur, son nom figé, son magasin et sa date (voir la migration
+ * create_fournisseurs_table). Une modification qui ne change rien n'écrit
+ * rien, ni auteur, ni magasin, ni date (voir ModifierUneFicheAction et
+ * GererLesFournisseursDeLaSocieteAction).
  *
  * Une fiche s'écrit dans un magasin de la société ou dans l'espace de la
  * société, où son magasin d'écriture est nul : la base n'accepte alors que

@@ -48,6 +48,60 @@ final class ControlesDeLaBase
         ],
     ];
 
+    /**
+     * Pour chaque colonne qui nomme un compte dans une table qui retient un
+     * magasin, les colonnes de l'instant que la ligne garde de l'écriture
+     * qui a posé ce compte (le plus tardif quand il y en a plusieurs : une
+     * facture brouillon du propriétaire devient, à son émission, celle de
+     * qui l'émet, voir EmettreFactureAction) : sa création pour une colonne
+     * posée à la naissance de la ligne, l'instant du geste pour une colonne
+     * posée ensuite (validation, renvoi, retrait, confirmation d'un écart,
+     * fermeture), la dernière modification quand la colonne peut changer à
+     * chaque écriture. Aucune colonne : le compte se contrôle toujours (son
+     * affectation et son identifiant sont ceux de son magasin de membre,
+     * quel que soit l'instant). Une colonne absente de cette liste se lit à
+     * la dernière modification de la ligne, sinon à sa création : un
+     * instant qui ne précède jamais l'écriture, si bien qu'une écriture
+     * faite depuis que le compte est membre n'échappe jamais au contrôle
+     * (voir comptesCites()).
+     *
+     * @var array<string, array<string, list<string>>>
+     */
+    private const INSTANTS_DES_COMPTES_CITES = [
+        'actions_traitees' => ['user_id' => ['created_at']],
+        'affectations' => ['nomme_par' => ['updated_at'], 'user_id' => []],
+        'avoirs' => ['cree_par' => ['created_at']],
+        'avoirs_fournisseur' => ['cree_par' => ['created_at']],
+        'bordereaux_detaxe' => ['note_par' => ['created_at']],
+        'charges' => ['deposee_par' => ['created_at'], 'renvoyee_par' => ['renvoyee_le'], 'validee_par_compte' => ['validee_le']],
+        'clotures_caisse' => ['cree_par' => ['created_at']],
+        'clotures_caisse_personnelles' => ['fermee_par' => ['created_at'], 'vendeur_id' => ['created_at']],
+        'consultations_vies' => ['consultee_par' => ['consultee_le']],
+        'ecarts_sirene' => ['verifie_par' => ['verifie_le']],
+        'enregistrements_fiscaux' => ['operateur_id' => ['created_at']],
+        'envois_documents' => ['envoye_par' => ['updated_at']],
+        'factures' => ['cree_par' => ['created_at', 'date_emission']],
+        'factures_achat' => ['cree_par' => ['created_at']],
+        'fournisseurs' => ['cree_par' => ['created_at'], 'modifie_par' => ['updated_at']],
+        'identifiants' => ['user_id' => []],
+        'inventaires_ouverture' => ['cree_par' => ['created_at'], 'valide_par' => ['date_validation']],
+        'journal_audit' => ['auteur_id' => ['created_at']],
+        'liens_des_devis' => ['retire_par' => ['retire_le']],
+        'mandats_pdp' => ['accorde_par' => ['consentement_a']],
+        'mouvements_stock' => ['cree_par' => ['created_at']],
+        'paiements' => ['cree_par' => ['created_at']],
+        'paniers_caisse' => ['user_id' => ['created_at']],
+        'periodes_activite' => ['fermee_par' => ['fin'], 'ouverte_par' => ['created_at']],
+        'pieces_fournisseur' => ['ajoutee_par' => ['created_at']],
+        'postes_reconnus' => ['reconnu_par' => ['created_at'], 'retire_par' => ['retire_le']],
+        'preuves_operation' => ['note_par' => ['created_at']],
+        'recus_paiement' => ['cree_par' => ['created_at']],
+        'taux_avoirs_fournisseur' => ['ecart_confirme_par' => ['ecart_confirme_le']],
+        'taux_factures_achat' => ['ecart_confirme_par' => ['ecart_confirme_le']],
+        'verifications_societe' => ['auteur_id' => ['created_at']],
+        'visas_detaxe' => ['note_par' => ['created_at']],
+    ];
+
     public function __construct(
         private readonly ConnectionInterface $base,
         private readonly SchemaDeLaBase $schema,
@@ -230,6 +284,22 @@ final class ControlesDeLaBase
      * vendeur, observateur) n'est jamais celui d'un autre magasin ; dans une
      * fiche de société qui retient le magasin de chaque écriture, son auteur
      * membre est un membre de ce magasin.
+     *
+     * Un compte n'est membre que depuis la naissance de son affectation de
+     * membre : un administrateur qui devient membre perd toutes ses
+     * affectations, puis reçoit celle de son magasin (voir
+     * ChangerLeRoleDeSocieteAction::versMembre()), et ses écritures d'avant,
+     * faites comme administrateur dans les magasins de sa portée, restent
+     * permises. Seule se contrôle donc une écriture postérieure à cette
+     * naissance, strictement après sa seconde (les instants se gardent à la
+     * seconde, et une écriture de la même seconde a pu précéder le
+     * changement de rôle), à l'instant que la ligne garde de l'écriture qui
+     * a posé le compte (voir INSTANTS_DES_COMPTES_CITES). Les deux instants
+     * se lisent dans les lignes elles-mêmes, que rien ne purge, jamais au
+     * journal d'audit, dont les entrées de la gestion des accès s'effacent
+     * après 5 ans (voir PurgerJournalAudit) : un changement de rôle ancien
+     * ne fait jamais signaler les écritures d'avant. Un instant inconnu
+     * (colonne nulle, affectation sans date) fait contrôler la ligne.
      */
     public function comptesCites(): ResultatDUnControle
     {
@@ -261,7 +331,10 @@ final class ControlesDeLaBase
                 continue;
             }
 
-            foreach ($this->base->select("select {$identifiant} as identifiant, ({$magasin})::text as attendu, a.magasin_id::text as trouve from {$table} t join affectations a on a.user_id = t.{$colonne} and a.role is not null where ({$magasin}) is not null and a.magasin_id <> ({$magasin})") as $ligne) {
+            $instant = $this->instantDeLEcriture($table, $colonne);
+            $depuisQuIlEstMembre = $instant === null ? '' : " and (a.created_at is null or ({$instant}) is null or ({$instant}) > a.created_at)";
+
+            foreach ($this->base->select("select {$identifiant} as identifiant, ({$magasin})::text as attendu, a.magasin_id::text as trouve from {$table} t join affectations a on a.user_id = t.{$colonne} and a.role is not null where ({$magasin}) is not null and a.magasin_id <> ({$magasin}){$depuisQuIlEstMembre}") as $ligne) {
                 $champs = SchemaDeLaBase::champsDe($ligne);
                 $resultat->signaler($table, self::texteDe($champs, 'identifiant'), $colonne, 'un membre du magasin n° '.self::texteDe($champs, 'attendu'), 'un membre du magasin n° '.self::texteDe($champs, 'trouve'), ReglesDIsolation::REGLE_COMPTES);
             }
@@ -711,6 +784,29 @@ final class ControlesDeLaBase
             $this->schema->aLaColonne($table, 'societe_id') => "{$alias}.societe_id",
             $this->schema->aLaColonne($table, 'magasin_id') => "(select ms.societe_id from magasins ms where ms.id = {$alias}.magasin_id)",
             default => 'null::bigint',
+        };
+    }
+
+    /**
+     * L'expression SQL de l'instant que la ligne de cette table garde de
+     * l'écriture qui a posé ce compte (voir INSTANTS_DES_COMPTES_CITES) : le
+     * plus tardif de ses colonnes, ou null quand le compte se contrôle
+     * toujours, ou quand l'une de ses colonnes manque à la table.
+     */
+    private function instantDeLEcriture(string $table, string $colonne): ?string
+    {
+        $instants = self::INSTANTS_DES_COMPTES_CITES[$table][$colonne] ?? [$this->schema->aLaColonne($table, 'updated_at') ? 'updated_at' : 'created_at'];
+
+        foreach ($instants as $instant) {
+            if (! $this->schema->aLaColonne($table, $instant)) {
+                return null;
+            }
+        }
+
+        return match (count($instants)) {
+            0 => null,
+            1 => "t.{$instants[0]}",
+            default => 'greatest('.implode(', ', array_map(static fn (string $instant): string => "t.{$instant}", $instants)).')',
         };
     }
 

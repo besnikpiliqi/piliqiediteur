@@ -58,8 +58,12 @@ use LogicException;
  * référence d'un service demande en plus d'être autorisé à fixer les prix
  * (R2, voir DerogationsDePrix) ; ce que le fournisseur dit d'un produit
  * reçu sur une facture récupérée automatiquement ne se corrige pas (voir
- * Produit::vientDUneFactureAchatApi()). La modification se fait au nom de
- * l'auteur relu (voir OperateurCourant). Le client comptoir garde son nom
+ * Produit::vientDUneFactureAchatApi()). Une modification qui ne change
+ * rien à la fiche relue (aucune correction, ou des corrections qu'une
+ * autre personne a déjà faites) rend la fiche relue sans rien écrire : ni
+ * auteur, ni magasin, ni date de modification, ni entrée au journal
+ * d'audit, comme dans l'espace de la société. Sinon, la modification se
+ * fait au nom de l'auteur relu (voir OperateurCourant). Le client comptoir garde son nom
  * et son type (voir Client::booted()). Un SIRET de fournisseur, un nom de
  * service ou une référence de produit qu'une autre personne vient
  * d'enregistrer dans le magasin, ou dans la société pour un SIRET,
@@ -137,7 +141,13 @@ class ModifierUneFicheAction
                 $lue->refuserUneCorrectionPerimee($relue, $corrections, self::REFUS_PERIMEE);
 
                 $avant = $relue instanceof Fournisseur ? $relue->only(Fournisseur::CHAMPS_AUDITES) : [];
-                $this->operateur->pendant($compte, fn (): bool => ($relue instanceof Fournisseur ? $relue->noterSonAuteur($compte) : $relue)->fill($corrections)->save());
+                $relue->fill($corrections);
+
+                if (! $relue->isDirty()) {
+                    return $relue;
+                }
+
+                $this->operateur->pendant($compte, fn (): bool => ($relue instanceof Fournisseur ? $relue->noterSonAuteur($compte) : $relue)->save());
 
                 if ($relue instanceof Fournisseur) {
                     $this->journalAudit->inscrireLesChangements(ActionAuditee::FournisseurModifie, $compte, $magasin, $avant, $relue->only(Fournisseur::CHAMPS_AUDITES), $relue);

@@ -441,6 +441,43 @@ class MagasinsOuvertsAuCabinetTest extends TestCase
     }
 
     /**
+     * Une fiche créée dans « Lyon 1 » par l'expert-comptable de la société,
+     * à qui la déclaration n'ouvre que « Lyon 1 » : déplacer sa création
+     * vers « Lyon 2 », qui ne lui est pas ouvert, sans toucher à son
+     * auteur, est refusé à tous par la base, qui fige le magasin de la
+     * création. Sans ce déclencheur (retiré ou désactivé, ce que la
+     * vérification de l'isolation de chaque nuit signale), la garde des
+     * magasins ouverts le refuse encore : elle contrôle l'auteur de la
+     * création dès que son magasin change, même quand son compte ne change
+     * pas. Le déclencheur revient avec l'annulation du point de
+     * sauvegarde, et la fiche reste née dans « Lyon 1 ».
+     */
+    public function test_la_creation_d_une_fiche_ne_se_deplace_pas_vers_un_magasin_que_le_client_n_ouvre_pas_a_son_auteur(): void
+    {
+        $lyon1 = $this->ouvrirUneSociete(['nom' => 'Lyon 1']);
+        $lyon2 = $this->ouvrirUnAutreMagasin($lyon1, ['nom' => 'Lyon 2']);
+        $marc = $this->expertComptable($lyon1, autorisations: [...PermissionRegistry::casesDuCabinet(PermissionRegistry::parDefautDuCabinet(TypeDActivite::Commerce)), PermissionRegistry::FOURNISSEUR_CREATE, PermissionRegistry::FOURNISSEUR_UPDATE])->fresh();
+        $this->regler(LienCabinet::query()->withoutGlobalScopes()->where('societe_id', $lyon1->societe_id)->sole(), [$lyon1->id]);
+        $refusDeLaGarde = GardesDesCabinets::MAGASINS_OUVERTS.' : un compte d\'un cabinet d\'expertise comptable ou un expert-comptable de la société n\'agit que dans un magasin que le client lui ouvre';
+        app(TenantContext::class)->set($lyon1);
+        $fiche = app(CreerUneFicheAction::class)->handle($marc, Fournisseur::class, ['nom' => 'Grossiste de l\'expert-comptable', 'pays' => 'FR']);
+        app(TenantContext::class)->clear();
+        $deplacerSaCreation = fn (): int => DB::table('fournisseurs')->where('id', $fiche->id)->update(['cree_dans_magasin_id' => $lyon2->id]);
+        $actif = fn (): mixed => DB::table('pg_trigger')->where('tgname', 'fournisseurs_cree_dans_magasin_id_figee')->value('tgenabled');
+
+        $this->assertSame([$marc->id, $lyon1->id], [(int) DB::table('fournisseurs')->where('id', $fiche->id)->value('cree_par'), (int) DB::table('fournisseurs')->where('id', $fiche->id)->value('cree_dans_magasin_id')]);
+        $this->assertThrows($this->dansUnPointDeSauvegarde($deplacerSaCreation), QueryException::class, 'fournisseurs.cree_dans_magasin_id : valeur figée, changement refusé');
+        $this->assertThrows($this->dansUnPointDeSauvegarde(function () use ($deplacerSaCreation): int {
+            DB::statement('alter table fournisseurs disable trigger fournisseurs_cree_dans_magasin_id_figee');
+
+            return $deplacerSaCreation();
+        }), QueryException::class, $refusDeLaGarde);
+
+        $this->assertSame('O', $actif());
+        $this->assertSame($lyon1->id, (int) DB::table('fournisseurs')->where('id', $fiche->id)->value('cree_dans_magasin_id'));
+    }
+
+    /**
      * Un collaborateur dont le lien du cabinet a pris fin, et un
      * expert-comptable de la société dont la déclaration n'est plus en
      * attente, n'ouvrent plus aucun magasin du client : la base refuse

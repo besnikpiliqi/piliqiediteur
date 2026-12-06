@@ -30,6 +30,7 @@ use App\Filament\Societe\Resources\MembreResource\Pages\ListMembres;
 use App\Models\User;
 use Closure;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Livewire\Features\SupportTesting\Testable;
 use Livewire\Livewire;
 use LogicException;
 use PHPUnit\Framework\Attributes\DataProvider;
@@ -114,6 +115,22 @@ class FournisseursDeLaSocietePageTest extends TestCase
     private function relue(Fournisseur $fiche): Fournisseur
     {
         return app(TenantContext::class)->runAsSociete(Societe::query()->findOrFail($fiche->societe_id), fn (): Fournisseur => Fournisseur::withTrashed()->findOrFail($fiche->id));
+    }
+
+    /**
+     * Ni le HTML de la page ni son état (wire:snapshot, que le navigateur
+     * lit, compris dans html()) ne portent ce jour (AAAA-MM-JJ), sous
+     * aucune forme : affiché (JJ/MM/AAAA), écrit en JSON, qui échappe les
+     * barres (JJ\/MM\/AAAA), ou en date ISO, comme Carbon le sérialise.
+     */
+    private function assertQueLaPageNeDitPasCeJour(Testable $page, string $jour): void
+    {
+        [$annee, $mois, $quantieme] = explode('-', $jour);
+        $html = $page->html();
+
+        foreach ([$jour, "{$quantieme}/{$mois}/{$annee}", "{$quantieme}\\/{$mois}\\/{$annee}"] as $forme) {
+            $this->assertStringNotContainsString($forme, $html, "La page ne dit pas le jour {$jour} d'une écriture hors de la portée.");
+        }
     }
 
     /**
@@ -436,42 +453,55 @@ class FournisseursDeLaSocietePageTest extends TestCase
 
     /**
      * La phrase grise sous le titre : où et quand la fiche est née et a été
-     * modifiée en dernier, par qui. Le propriétaire lit le magasin ; un
-     * administrateur d'un autre magasin ne lit rien du magasin hors de sa
-     * portée ; une fiche née dans l'espace de la société le dit.
+     * modifiée en dernier, par qui. Le propriétaire lit le magasin et le
+     * jour de chaque écriture ; un administrateur d'un autre magasin ne lit
+     * rien d'une fiche écrite seulement hors de sa portée, ni le magasin,
+     * ni le jour, ni la phrase, que ni le HTML ni l'état de la page ne
+     * portent ; une fiche née dans l'espace de la société le dit.
      */
     public function test_la_phrase_de_la_fiche_ne_nomme_que_les_magasins_de_la_portee(): void
     {
         $proprietaire = $this->proprietaire();
         $deLyon1 = $this->fournisseurCreeDans($this->lyon1, ['nom' => 'Grossiste Alpha']);
+        $this->travelTo(self::aParis('2026-10-12 10:00:00'));
         $deLyon2 = $this->fournisseurCreeDans($this->lyon2, ['nom' => 'Grossiste Bêta']);
+        $this->travelTo(self::aParis('2026-10-14 10:00:00'));
         $deLaSociete = $this->espace()->creer($proprietaire, $this->societe(), ['nom' => 'Grossiste de la société', 'pays' => 'FR']);
 
         $this->dansLEspaceDeLaSociete($this->societe(), $proprietaire);
         Livewire::test(VoirFournisseurDeLaSociete::class, ['record' => $deLyon1->getRouteKey()])
             ->assertSee('Créée le 09/10/2026 dans le magasin Lyon 1 ; dernière modification le 09/10/2026 dans le magasin Lyon 1.');
         Livewire::test(VoirFournisseurDeLaSociete::class, ['record' => $deLyon2->getRouteKey()])
-            ->assertSee('Créée le 09/10/2026 dans le magasin Lyon 2 ; dernière modification le 09/10/2026 dans le magasin Lyon 2.');
+            ->assertSee('Créée le 12/10/2026 dans le magasin Lyon 2 ; dernière modification le 12/10/2026 dans le magasin Lyon 2.');
         Livewire::test(VoirFournisseurDeLaSociete::class, ['record' => $deLaSociete->getRouteKey()])
-            ->assertSee('Créée le 09/10/2026 dans l\'espace de la société par '.$proprietaire->name.' ; dernière modification le 09/10/2026 dans l\'espace de la société par '.$proprietaire->name.'.');
+            ->assertSee('Créée le 14/10/2026 dans l\'espace de la société par '.$proprietaire->name.' ; dernière modification le 14/10/2026 dans l\'espace de la société par '.$proprietaire->name.'.');
 
         $this->dansLEspaceDeLaSociete($this->societe(), $this->administrateurQuiGere([$this->lyon1]));
         Livewire::test(VoirFournisseurDeLaSociete::class, ['record' => $deLyon1->getRouteKey()])
             ->assertSee('Créée le 09/10/2026 dans le magasin Lyon 1 ; dernière modification le 09/10/2026 dans le magasin Lyon 1.');
-        Livewire::test(VoirFournisseurDeLaSociete::class, ['record' => $deLyon2->getRouteKey()])
-            ->assertSee('Créée le 09/10/2026 ; dernière modification le 09/10/2026.')
+        $page = Livewire::test(VoirFournisseurDeLaSociete::class, ['record' => $deLyon2->getRouteKey()])
+            ->assertSuccessful()
+            ->assertSee('Grossiste Bêta')
+            ->assertDontSee('Créée le')
+            ->assertDontSee('ernière modification')
             ->assertDontSee('Lyon 2')
             ->assertDontSee('dans le magasin');
+        $this->assertQueLaPageNeDitPasCeJour($page, '2026-10-12');
+        Livewire::test(VoirFournisseurDeLaSociete::class, ['record' => $deLaSociete->getRouteKey()])
+            ->assertSee('Créée le 14/10/2026 dans l\'espace de la société par '.$proprietaire->name.' ; dernière modification le 14/10/2026 dans l\'espace de la société par '.$proprietaire->name.'.');
     }
 
     /**
      * La phrase grise, avec les vrais auteurs des écritures faites dans les
-     * magasins et dans l'espace de la société : le propriétaire lit chaque
-     * magasin et chaque auteur ; un administrateur de « Lyon 1 » ne lit
-     * rien d'une écriture faite dans « Lyon 2 », ni ce magasin ni son
-     * auteur, seulement sa date, et lit tout d'une écriture faite dans
-     * « Lyon 1 » ou dans l'espace de la société, que la fiche ait été créée
-     * ou modifiée hors de sa portée.
+     * magasins et dans l'espace de la société, chacune un autre jour : le
+     * propriétaire lit chaque magasin, chaque auteur et chaque jour ; un
+     * administrateur de « Lyon 1 » ne lit rien d'une écriture faite dans
+     * « Lyon 2 », ni ce magasin, ni son auteur, ni son jour, que ni le HTML
+     * ni l'état de la page ne portent : seule la dernière modification
+     * reste quand la création est hors de sa portée, seule la création
+     * quand la dernière modification l'est, et aucune phrase quand les deux
+     * le sont. Il lit tout d'une écriture faite dans « Lyon 1 » ou dans
+     * l'espace de la société.
      */
     public function test_la_phrase_de_la_fiche_ne_dit_ni_le_magasin_ni_l_auteur_d_une_ecriture_hors_de_la_portee(): void
     {
@@ -481,22 +511,30 @@ class FournisseursDeLaSocietePageTest extends TestCase
         $lucie = $this->membre($this->lyon1, RoleMagasin::Responsable, null, ['name' => 'Lucie Garnier']);
 
         $alpha = $this->fournisseurCreePar($odile, $this->lyon2, ['nom' => 'Grossiste Alpha', 'pays' => 'FR']);
+        $this->travelTo(self::aParis('2026-10-10 10:00:00'));
         $this->fournisseurModifiePar($victor, $this->lyon2, $alpha, ['telephone' => '04 72 00 00 01']);
+        $this->travelTo(self::aParis('2026-10-11 10:00:00'));
         $bravo = $this->fournisseurCreePar($lucie, $this->lyon1, ['nom' => 'Grossiste Bravo', 'pays' => 'FR']);
+        $this->travelTo(self::aParis('2026-10-12 10:00:00'));
         $this->fournisseurModifiePar($victor, $this->lyon2, $bravo, ['telephone' => '04 72 00 00 02']);
+        $this->travelTo(self::aParis('2026-10-13 10:00:00'));
         $charlie = $this->fournisseurCreePar($odile, $this->lyon2, ['nom' => 'Grossiste Charlie', 'pays' => 'FR']);
+        $this->travelTo(self::aParis('2026-10-14 10:00:00'));
         $this->espace()->modifier($proprietaire, $this->societe(), $charlie, FicheLue::de($this->relue($charlie))->valeurs(), ['telephone' => '04 72 00 00 03']);
+        $this->travelTo(self::aParis('2026-10-15 10:00:00'));
         $delta = $this->espace()->creer($proprietaire, $this->societe(), ['nom' => 'Grossiste Delta', 'pays' => 'FR']);
+        $this->travelTo(self::aParis('2026-10-16 10:00:00'));
         $this->fournisseurModifiePar($victor, $this->lyon2, $delta, ['telephone' => '04 72 00 00 04']);
+        $this->travelTo(self::aParis('2026-10-17 10:00:00'));
         $parLaSociete = 'dans l\'espace de la société par '.$proprietaire->name;
 
         $this->dansLEspaceDeLaSociete($this->societe(), $proprietaire);
 
         foreach ([
-            [$alpha, 'Créée le 09/10/2026 dans le magasin Lyon 2 par Odile Marchand ; dernière modification le 09/10/2026 dans le magasin Lyon 2 par Victor Renaud.'],
-            [$bravo, 'Créée le 09/10/2026 dans le magasin Lyon 1 par Lucie Garnier ; dernière modification le 09/10/2026 dans le magasin Lyon 2 par Victor Renaud.'],
-            [$charlie, 'Créée le 09/10/2026 dans le magasin Lyon 2 par Odile Marchand ; dernière modification le 09/10/2026 '.$parLaSociete.'.'],
-            [$delta, 'Créée le 09/10/2026 '.$parLaSociete.' ; dernière modification le 09/10/2026 dans le magasin Lyon 2 par Victor Renaud.'],
+            [$alpha, 'Créée le 09/10/2026 dans le magasin Lyon 2 par Odile Marchand ; dernière modification le 10/10/2026 dans le magasin Lyon 2 par Victor Renaud.'],
+            [$bravo, 'Créée le 11/10/2026 dans le magasin Lyon 1 par Lucie Garnier ; dernière modification le 12/10/2026 dans le magasin Lyon 2 par Victor Renaud.'],
+            [$charlie, 'Créée le 13/10/2026 dans le magasin Lyon 2 par Odile Marchand ; dernière modification le 14/10/2026 '.$parLaSociete.'.'],
+            [$delta, 'Créée le 15/10/2026 '.$parLaSociete.' ; dernière modification le 16/10/2026 dans le magasin Lyon 2 par Victor Renaud.'],
         ] as [$fiche, $phrase]) {
             Livewire::test(VoirFournisseurDeLaSociete::class, ['record' => $fiche->getRouteKey()])->assertSuccessful()->assertSee($phrase);
         }
@@ -504,17 +542,62 @@ class FournisseursDeLaSocietePageTest extends TestCase
         $this->dansLEspaceDeLaSociete($this->societe(), $this->administrateurQuiGere([$this->lyon1]));
 
         foreach ([
-            [$alpha, 'Créée le 09/10/2026 ; dernière modification le 09/10/2026.'],
-            [$bravo, 'Créée le 09/10/2026 dans le magasin Lyon 1 par Lucie Garnier ; dernière modification le 09/10/2026.'],
-            [$charlie, 'Créée le 09/10/2026 ; dernière modification le 09/10/2026 '.$parLaSociete.'.'],
-            [$delta, 'Créée le 09/10/2026 '.$parLaSociete.' ; dernière modification le 09/10/2026.'],
-        ] as [$fiche, $phrase]) {
-            Livewire::test(VoirFournisseurDeLaSociete::class, ['record' => $fiche->getRouteKey()])
+            [$alpha, null, ['Créée le', 'ernière modification'], ['2026-10-09', '2026-10-10']],
+            [$bravo, 'Créée le 11/10/2026 dans le magasin Lyon 1 par Lucie Garnier.', ['ernière modification'], ['2026-10-12']],
+            [$charlie, 'Dernière modification le 14/10/2026 '.$parLaSociete.'.', ['Créée le'], ['2026-10-13']],
+            [$delta, 'Créée le 15/10/2026 '.$parLaSociete.'.', ['ernière modification'], ['2026-10-16']],
+        ] as [$fiche, $phrase, $partiesAbsentes, $joursAbsents]) {
+            $page = Livewire::test(VoirFournisseurDeLaSociete::class, ['record' => $fiche->getRouteKey()])
                 ->assertSuccessful()
-                ->assertSee($phrase)
+                ->assertSee($fiche->nom)
+                ->assertDontSee($partiesAbsentes)
                 ->assertDontSee('Lyon 2')
                 ->assertDontSee('Odile Marchand')
                 ->assertDontSee('Victor Renaud');
+
+            if ($phrase !== null) {
+                $page->assertSee($phrase);
+            }
+
+            foreach ($joursAbsents as $jour) {
+                $this->assertQueLaPageNeDitPasCeJour($page, $jour);
+            }
+        }
+    }
+
+    /**
+     * Un tri forgé sur une date d'écriture de la fiche (updated_at,
+     * created_at, deleted_at, dans les deux sens) ne change pas l'ordre de
+     * la liste : seule la colonne « Nom » se trie, et la liste revient à
+     * son tri par nom, de A à Z (voir FournisseurDeLaSocieteResource::table(),
+     * defaultSort) ; l'ordre des fiches ne laisse ainsi deviner le jour
+     * d'aucune écriture, même faite dans un magasin hors de la portée d'un
+     * administrateur. Les trois fiches sont écrites dans l'ordre inverse
+     * de leur nom (« Charlie » puis « Bravo » puis « Alpha »), modifiées
+     * dans un autre ordre encore.
+     */
+    public function test_un_tri_force_sur_une_date_d_ecriture_ne_change_pas_l_ordre_de_la_liste(): void
+    {
+        $charlie = $this->fournisseurCreeDans($this->lyon2, ['nom' => 'Grossiste Charlie']);
+        $this->travelTo(self::aParis('2026-10-10 10:00:00'));
+        $bravo = $this->fournisseurCreeDans($this->lyon2, ['nom' => 'Grossiste Bravo']);
+        $this->travelTo(self::aParis('2026-10-11 10:00:00'));
+        $alpha = $this->fournisseurCreeDans($this->lyon2, ['nom' => 'Grossiste Alpha']);
+        $this->travelTo(self::aParis('2026-10-12 10:00:00'));
+        $responsable = $this->membre($this->lyon2, RoleMagasin::Responsable, null, ['name' => 'Odile Marchand']);
+        $this->fournisseurModifiePar($responsable, $this->lyon2, $bravo, ['telephone' => '04 72 00 00 05']);
+        $this->travelTo(self::aParis('2026-10-13 10:00:00'));
+
+        foreach ([$this->proprietaire(), $this->administrateurQuiGere([$this->lyon1])] as $compte) {
+            $this->dansLEspaceDeLaSociete($this->societe(), $compte);
+
+            foreach (['updated_at', 'created_at', 'deleted_at', 'cree_dans_magasin_id', 'modifie_dans_magasin_id'] as $colonne) {
+                Livewire::test(ListFournisseursDeLaSociete::class)
+                    ->sortTable($colonne, 'asc')
+                    ->assertCanSeeTableRecords([$alpha, $bravo, $charlie], inOrder: true)
+                    ->sortTable($colonne, 'desc')
+                    ->assertCanSeeTableRecords([$alpha, $bravo, $charlie], inOrder: true);
+            }
         }
     }
 

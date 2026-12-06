@@ -93,6 +93,20 @@ return new class extends Migration
         // achat, aucun produit ni aucun magasin d'écriture ne rattache
         // encore à sa société par une clé composée.
         DeclencheursDeProtection::colonneFigee('fournisseurs', 'societe_id');
+
+        // La naissance d'une fiche reste celle qu'elle a eue : qui l'a
+        // créée, son nom figé, le magasin de sa création (nul : l'espace
+        // de la société) et l'instant de sa création. La base refuse de
+        // les changer, de les effacer et d'en poser un sur une colonne
+        // restée nulle, même par une requête qui ne passe pas par le
+        // modèle : seule la dernière écriture (modifie_par, son nom, son
+        // magasin et updated_at) suit la fiche. Ces colonnes ne se
+        // déplacent ainsi jamais vers un magasin que la personne ne voit
+        // pas, ni vers une date qui cacherait une écriture à la
+        // vérification de l'isolation (voir ControlesDeLaBase).
+        foreach (['cree_par', 'cree_par_nom', 'cree_dans_magasin_id', 'created_at'] as $colonne) {
+            DeclencheursDeProtection::colonneFigee('fournisseurs', $colonne, poseeSeulementSi: 'FALSE');
+        }
     }
 
     public function down(): void
@@ -103,5 +117,9 @@ return new class extends Migration
         Schema::dropIfExists('fournisseurs');
         DeclencheursDeProtection::retirer('fournisseurs');
         DeclencheursDeProtection::retirerLaColonneFigee('fournisseurs', 'societe_id');
+
+        foreach (['cree_par', 'cree_par_nom', 'cree_dans_magasin_id', 'created_at'] as $colonne) {
+            DeclencheursDeProtection::retirerLaColonneFigee('fournisseurs', $colonne);
+        }
     }
 };

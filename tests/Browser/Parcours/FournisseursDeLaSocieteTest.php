@@ -10,6 +10,7 @@ use App\Domain\Facturation\Services\CalculateurLigne;
 use App\Domain\Tenancy\Enums\RoleMagasin;
 use App\Domain\Tenancy\Services\TenantContext;
 use App\Filament\Societe\Resources\FournisseurDeLaSocieteResource;
+use Illuminate\Support\Facades\DB;
 use Tests\Browser\Support\ContrasteDesPages;
 use Tests\Browser\Support\Navigation;
 use Tests\Browser\Support\SocieteDeTest;
@@ -217,6 +218,26 @@ test('un magasin n’archive ni ne restaure un fournisseur, et sa fiche ne dit r
     expect(fournisseursCompte($onglet, 'button:text-is("Archiver")'))->toBe(0)
         ->and(fournisseursCompte($onglet, 'button:text-is("Restaurer")'))->toBe(0);
     $onglet->nePasVoir('Boutique de la Gare')->nePasVoir('Créée le')->nePasVoir('dernière modification');
+});
+
+test('le responsable enregistre sans rien changer la fiche d’un fournisseur écrite dans l’autre boutique, et rien ne s’écrit : ni son nom, ni sa boutique, ni la date, ni le journal d’audit', function () {
+    $societe = $this->societeComplete();
+    $hugo = $this->membre($societe->autreMagasin, RoleMagasin::Responsable, null, ['name' => 'Hugo Martin']);
+    $gare = $this->fournisseurCreePar($hugo, $societe->autreMagasin, ['nom' => 'Papier de la Gare', 'telephone' => '03 20 00 00 00', 'pays' => 'FR']);
+    $modificationsAuJournal = fn (): int => DB::table('journal_audit')->where('action', 'fournisseur_modifie')->where('cible_id', $gare->id)->count();
+
+    $onglet = $this->seConnecter($societe->responsable)->aller('/app/'.$societe->magasin->uuid.'/fournisseurs/'.$gare->id.'/edit')
+        ->voir('Papier de la Gare')
+        ->nePasVoir('Hugo Martin')
+        ->nePasVoir('Boutique de la Gare');
+    $avant = $this->instantaneDesTables('fournisseurs');
+
+    $onglet->soumettre('Sauvegarder')->attendreLaPage('/fournisseurs$')->voir('Papier de la Gare');
+
+    $relue = fournisseursLu($societe, 'Papier de la Gare');
+    expect($this->instantaneDesTables('fournisseurs'))->toBe($avant)
+        ->and($modificationsAuJournal())->toBe(0)
+        ->and([$relue?->modifie_par, $relue?->modifie_par_nom, $relue?->modifie_dans_magasin_id])->toBe([$hugo->id, 'Hugo Martin', $societe->autreMagasin->id]);
 });
 
 test('le responsable crée un fournisseur depuis la facture d’achat, dans la fenêtre « Nouveau fournisseur », qui reste ouverte devant un SIRET déjà pris', function () {
@@ -445,7 +466,9 @@ test('l’administrateur coché « Gérer les fournisseurs de la société » d�
     $autre = fournisseursLu($societe, 'Papier de la Gare');
     $onglet->aller($espace.'/fournisseurs/'.$autre->id)
         ->voir('Papier de la Gare')
-        ->voir('Créée le 10/03/2026 ; dernière modification le 10/03/2026.')
+        ->nePasVoir('Créée le')
+        ->nePasVoir('ernière modification')
+        ->nePasVoir('10/03/2026')
         ->nePasVoir('Boutique de la Gare')
         ->nePasVoir('dans le magasin');
     fournisseursSeLitEnClairEtEnSombre($onglet);

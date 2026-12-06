@@ -311,7 +311,12 @@ class FournisseursDeLEspaceDeLaSocieteTest extends TestCase
      * administrateur non coché, un administrateur coché mais suspendu,
      * l'expert-comptable de la société, le propriétaire d'une autre société
      * et une fiche sans auteur sont refusés, en création comme en écriture
-     * d'une fiche existante.
+     * d'une fiche existante. La garde refuse aussi une naissance déplacée
+     * hors d'un magasin au nom de l'un d'eux : la base fige d'abord la
+     * naissance de toute fiche, pour tous (voir
+     * test_la_base_refuse_de_changer_la_naissance_d_une_fiche()) ; la garde
+     * s'éprouve donc sans les déclencheurs qui la figent, le temps de cette
+     * écriture (voir sansFigerLaNaissance()).
      */
     public function test_la_base_n_accepte_hors_d_un_magasin_que_le_proprietaire_et_l_administrateur_coche(): void
     {
@@ -334,8 +339,14 @@ class FournisseursDeLEspaceDeLaSocieteTest extends TestCase
         foreach ($refuses as $compte) {
             $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): bool => $this->inscrireUneFicheHorsDUnMagasin($compte->id)), QueryException::class, self::REFUS_CREATION_HORS_D_UN_MAGASIN);
             $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): int => $this->ecrireLaFicheHorsDUnMagasin($existante, $compte->id)), QueryException::class, self::REFUS_ECRITURE_HORS_D_UN_MAGASIN);
-            $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): int => DB::table('fournisseurs')->where('id', $existante->id)->update(['cree_par' => $compte->id, 'cree_dans_magasin_id' => null])), QueryException::class, self::REFUS_CREATION_HORS_D_UN_MAGASIN);
+            $this->assertThrows($this->dansUnPointDeSauvegarde($this->sansFigerLaNaissance(fn (): int => DB::table('fournisseurs')->where('id', $existante->id)->update(['cree_par' => $compte->id, 'cree_dans_magasin_id' => null]))), QueryException::class, self::REFUS_CREATION_HORS_D_UN_MAGASIN);
         }
+
+        $this->assertSame(
+            ['fournisseurs_cree_dans_magasin_id_figee' => 'O', 'fournisseurs_cree_par_figee' => 'O'],
+            DB::table('pg_trigger')->whereIn('tgname', ['fournisseurs_cree_dans_magasin_id_figee', 'fournisseurs_cree_par_figee'])->orderBy('tgname')->pluck('tgenabled', 'tgname')->all(),
+            'Le point de sauvegarde annulé remet en service les déclencheurs qui figent la naissance de la fiche.',
+        );
 
         $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): bool => $this->inscrireUneFicheHorsDUnMagasin(null)), QueryException::class, self::REFUS_CREATION_HORS_D_UN_MAGASIN);
         $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): int => $this->ecrireLaFicheHorsDUnMagasin($existante, null)), QueryException::class, self::REFUS_ECRITURE_HORS_D_UN_MAGASIN);
@@ -674,6 +685,66 @@ class FournisseursDeLEspaceDeLaSocieteTest extends TestCase
         $this->assertSame($avant, $this->instantaneDesTables('fournisseurs'));
         $this->assertSame([$fiche->id], $this->identifiantsVusDans($this->lyon1));
         $this->assertSame([], $this->identifiantsVusDans($this->marseille));
+    }
+
+    /**
+     * La naissance d'une fiche ne change jamais : la base refuse de changer
+     * ou d'effacer son auteur, son nom figé, son magasin et sa date, et d'en
+     * poser un sur une colonne restée nulle (une fiche née sans auteur, une
+     * fiche née dans l'espace de la société, dont le magasin de la création
+     * est nul), par la table comme par une requête brute ou par la fiche,
+     * au nom de quiconque, propriétaire compris, même dans la même écriture
+     * qu'une dernière modification permise ; rien ne s'écrit. Redonner à
+     * ces colonnes la valeur qu'elles ont déjà, en écrivant le reste de la
+     * fiche, reste permis.
+     */
+    public function test_la_base_refuse_de_changer_la_naissance_d_une_fiche(): void
+    {
+        $proprietaire = $this->proprietaireDe($this->lyon1);
+        $lucie = $this->membre($this->lyon1, RoleMagasin::Responsable, null, ['name' => 'Lucie Garnier']);
+        $deLyon1 = $this->fournisseurCreePar($lucie, $this->lyon1, ['nom' => 'Grossiste Lyonnais', 'pays' => 'FR']);
+        $sansAuteur = $this->fournisseurCreeDans($this->lyon1, ['nom' => 'Grossiste sans auteur']);
+        $deLaSociete = $this->espace()->creer($proprietaire, $this->lyon1->societe, ['nom' => 'Grossiste de la société', 'pays' => 'FR']);
+        app(TenantContext::class)->clear();
+        $figee = static fn (string $colonne): string => "fournisseurs.{$colonne} : valeur figée, changement refusé";
+        $refuseeSurLaLigne = static fn (string $colonne): string => "fournisseurs.{$colonne} : valeur refusée sur cette ligne";
+        $this->assertSame([$lucie->id, 'Lucie Garnier', $this->lyon1->id], [$this->relue($deLyon1)->cree_par, $this->relue($deLyon1)->cree_par_nom, $this->relue($deLyon1)->cree_dans_magasin_id]);
+        $this->assertSame([null, null, $this->lyon1->id], [$this->relue($sansAuteur)->cree_par, $this->relue($sansAuteur)->cree_par_nom, $this->relue($sansAuteur)->cree_dans_magasin_id]);
+        $this->assertSame([$proprietaire->id, null], [$this->relue($deLaSociete)->cree_par, $this->relue($deLaSociete)->cree_dans_magasin_id]);
+        $avant = $this->instantaneDesTables('fournisseurs');
+
+        foreach ([
+            [$deLyon1, 'cree_par', $proprietaire->id, $figee('cree_par')],
+            [$deLyon1, 'cree_par', null, $figee('cree_par')],
+            [$deLyon1, 'cree_par_nom', 'Un autre nom', $figee('cree_par_nom')],
+            [$deLyon1, 'cree_par_nom', null, $figee('cree_par_nom')],
+            [$deLyon1, 'cree_dans_magasin_id', $this->lyon2->id, $figee('cree_dans_magasin_id')],
+            [$deLyon1, 'cree_dans_magasin_id', null, $figee('cree_dans_magasin_id')],
+            [$deLyon1, 'created_at', self::aParis('2026-10-01 10:00:00')->toDateTimeString(), $figee('created_at')],
+            [$deLyon1, 'created_at', null, $figee('created_at')],
+            [$sansAuteur, 'cree_par', $lucie->id, $refuseeSurLaLigne('cree_par')],
+            [$sansAuteur, 'cree_par_nom', 'Lucie Garnier', $refuseeSurLaLigne('cree_par_nom')],
+            [$deLaSociete, 'cree_dans_magasin_id', $this->lyon2->id, $refuseeSurLaLigne('cree_dans_magasin_id')],
+            [$deLaSociete, 'cree_par', $lucie->id, $figee('cree_par')],
+        ] as [$fiche, $colonne, $valeur, $refus]) {
+            $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): int => DB::table('fournisseurs')->where('id', $fiche->id)->update([$colonne => $valeur])), QueryException::class, $refus);
+            $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): int => DB::update("update fournisseurs set {$colonne} = ? where id = ?", [$valeur, $fiche->id])), QueryException::class, $refus);
+            $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): int => DB::table('fournisseurs')->where('id', $fiche->id)->update([
+                $colonne => $valeur, 'modifie_par' => $proprietaire->id, 'modifie_par_nom' => $proprietaire->name, 'modifie_dans_magasin_id' => null, 'updated_at' => now(),
+            ])), QueryException::class, $refus);
+        }
+
+        $this->assertThrows($this->dansUnPointDeSauvegarde(fn (): bool => app(TenantContext::class)->runAsSociete($this->lyon1->societe, fn (): bool => Fournisseur::query()->findOrFail($deLyon1->id)->noterSonAuteur($proprietaire)->forceFill(['cree_dans_magasin_id' => null])->save())), QueryException::class, $figee('cree_dans_magasin_id'));
+        $this->assertSame($avant, $this->instantaneDesTables('fournisseurs'));
+
+        $creeeLe = DB::table('fournisseurs')->where('id', $deLyon1->id)->value('created_at');
+        $this->assertSame(1, DB::table('fournisseurs')->where('id', $deLyon1->id)->update([
+            'cree_par' => $lucie->id, 'cree_par_nom' => 'Lucie Garnier', 'cree_dans_magasin_id' => $this->lyon1->id, 'created_at' => $creeeLe, 'telephone' => '0400000000',
+        ]));
+        $this->assertSame(
+            [$lucie->id, 'Lucie Garnier', $this->lyon1->id, $creeeLe, '0400000000'],
+            [(int) DB::table('fournisseurs')->where('id', $deLyon1->id)->value('cree_par'), DB::table('fournisseurs')->where('id', $deLyon1->id)->value('cree_par_nom'), (int) DB::table('fournisseurs')->where('id', $deLyon1->id)->value('cree_dans_magasin_id'), DB::table('fournisseurs')->where('id', $deLyon1->id)->value('created_at'), DB::table('fournisseurs')->where('id', $deLyon1->id)->value('telephone')],
+        );
     }
 
     /**
@@ -1173,6 +1244,33 @@ class FournisseursDeLEspaceDeLaSocieteTest extends TestCase
             'updated_at' => now(),
             'deleted_at' => $archivee ? now() : null,
         ]);
+    }
+
+    /**
+     * Cette écriture, faite sans les deux déclencheurs qui figent l'auteur
+     * et le magasin de la naissance d'une fiche (voir la migration
+     * create_fournisseurs_table), le temps de l'écriture : ils refusent
+     * d'abord, pour tous, de déplacer une naissance ; sans eux, la garde
+     * qu'ils précèdent (GardesDesCabinets::FOURNISSEURS_HORS_D_UN_MAGASIN)
+     * s'éprouve. Les déclencheurs reviennent après l'écriture, ou avec
+     * l'annulation du point de sauvegarde quand elle est refusée.
+     *
+     * @template TResultat
+     *
+     * @param  Closure(): TResultat  $ecriture
+     * @return Closure(): TResultat
+     */
+    private function sansFigerLaNaissance(Closure $ecriture): Closure
+    {
+        return static function () use ($ecriture): mixed {
+            DB::statement('alter table fournisseurs disable trigger fournisseurs_cree_par_figee');
+            DB::statement('alter table fournisseurs disable trigger fournisseurs_cree_dans_magasin_id_figee');
+            $resultat = $ecriture();
+            DB::statement('alter table fournisseurs enable trigger fournisseurs_cree_par_figee');
+            DB::statement('alter table fournisseurs enable trigger fournisseurs_cree_dans_magasin_id_figee');
+
+            return $resultat;
+        };
     }
 
     /**

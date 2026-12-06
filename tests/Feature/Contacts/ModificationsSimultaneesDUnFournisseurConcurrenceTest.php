@@ -25,8 +25,10 @@ use Tests\TestCase;
  * la fiche dans le même état ; la première modification validée passe, la
  * seconde, qui attendait le verrou de la fiche, la relit et, si elle porte
  * sur un attribut que la première a changé, est refusée avec un message qui
- * dit de recharger la page, sans rien écrire ; si elle porte sur un autre
- * attribut, elle s'ajoute à la première, qui n'est jamais perdue en silence.
+ * dit de recharger la page, sans rien écrire, sauf si elle lui donne la
+ * même valeur : déjà faite, elle n'écrit rien, ni son auteur, ni son
+ * magasin, ni sa date ; si elle porte sur un autre attribut, elle s'ajoute
+ * à la première, qui n'est jamais perdue en silence.
  *
  * DatabaseMigrations, pas RefreshDatabase : l'autre processus ne voit que
  * ce que le test a validé.
@@ -190,5 +192,95 @@ class ModificationsSimultaneesDUnFournisseurConcurrenceTest extends TestCase
             (int) DB::table('fournisseurs')->where('id', $ficheId)->value('modifie_dans_magasin_id'),
         ]);
         $this->assertSame(2, DB::table('journal_audit')->where('action', 'fournisseur_modifie')->where('cible_id', $ficheId)->count());
+    }
+
+    /**
+     * Le propriétaire donne au téléphone une nouvelle valeur depuis
+     * l'espace de la société, pas encore validée, pendant que le
+     * responsable de « Lyon 2 », qui a lu la fiche avant, envoie la même
+     * valeur depuis son magasin : le second attend, puis, la première
+     * validée, trouve sa correction déjà faite et n'écrit rien. La fiche
+     * reste écrite en dernier dans l'espace de la société (magasin nul),
+     * au nom du propriétaire, à sa date, avec une seule entrée au journal
+     * d'audit : le magasin ne prend pas la dernière écriture d'une
+     * modification qui n'a rien changé.
+     */
+    #[Group('concurrence')]
+    public function test_la_meme_valeur_envoyee_par_le_magasin_apres_l_espace_n_ecrit_rien(): void
+    {
+        $monde = $this->lyonEtUneFicheLueParLesDeuxEcrans();
+        $lyon2Id = $monde['lyon2']->id;
+        $responsableId = $monde['responsable']->id;
+        $ficheId = $monde['fiche']->id;
+        $lue = $monde['lue'];
+
+        DB::beginTransaction();
+        app(GererLesFournisseursDeLaSocieteAction::class)->modifier($monde['proprietaire'], $monde['societe'], $monde['fiche'], $lue, ['telephone' => '0200000000']);
+        $apresLEspace = $this->instantaneDesTables('fournisseurs', 'journal_audit');
+
+        $concurrente = $this->demarrerUnProcessusConcurrent(static function () use ($lyon2Id, $responsableId, $ficheId, $lue): void {
+            app(TenantContext::class)->set(Magasin::query()->findOrFail($lyon2Id));
+            $responsable = User::query()->findOrFail($responsableId);
+
+            app(ModifierUneFicheAction::class)->handle($responsable, Fournisseur::query()->findOrFail($ficheId), $lue, [...$lue, 'telephone' => '0200000000']);
+        });
+        $this->attendreQueLeProcessusAttendeUnVerrou($concurrente);
+        DB::commit();
+
+        $resultat = $this->attendreLeProcessusConcurrent($concurrente);
+        $this->assertTrue($resultat->successful(), $resultat->errorOutput());
+        $this->assertSame($apresLEspace, $this->instantaneDesTables('fournisseurs', 'journal_audit'));
+        $this->assertSame(['0200000000', $monde['proprietaire']->id, null], [
+            DB::table('fournisseurs')->where('id', $ficheId)->value('telephone'),
+            (int) DB::table('fournisseurs')->where('id', $ficheId)->value('modifie_par'),
+            DB::table('fournisseurs')->where('id', $ficheId)->value('modifie_dans_magasin_id'),
+        ]);
+        $this->assertSame(1, DB::table('journal_audit')->where('action', 'fournisseur_modifie')->where('cible_id', $ficheId)->count());
+    }
+
+    /**
+     * Un responsable de « Lyon 1 » donne au téléphone une nouvelle valeur
+     * dans son magasin, pas encore validée, pendant que le responsable de
+     * « Lyon 2 », qui a lu la fiche avant, envoie la même valeur depuis le
+     * sien : le second attend, puis trouve sa correction déjà faite et
+     * n'écrit rien. La fiche garde « Lyon 1 » et son responsable pour
+     * dernière écriture, à sa date, avec une seule entrée au journal
+     * d'audit.
+     */
+    #[Group('concurrence')]
+    public function test_la_meme_valeur_envoyee_par_un_autre_magasin_n_ecrit_rien(): void
+    {
+        $monde = $this->lyonEtUneFicheLueParLesDeuxEcrans();
+        $lyon1 = $monde['lyon1'];
+        $lyon2Id = $monde['lyon2']->id;
+        $responsableId = $monde['responsable']->id;
+        $ficheId = $monde['fiche']->id;
+        $lue = $monde['lue'];
+        $responsableDeLyon1 = $this->responsable($lyon1);
+        app(TenantContext::class)->clear();
+
+        DB::beginTransaction();
+        app(TenantContext::class)->runAs($lyon1, fn () => app(ModifierUneFicheAction::class)->handle($responsableDeLyon1, Fournisseur::query()->findOrFail($ficheId), $lue, ['telephone' => '0200000000']));
+        app(TenantContext::class)->clear();
+        $apresLyon1 = $this->instantaneDesTables('fournisseurs', 'journal_audit');
+
+        $concurrente = $this->demarrerUnProcessusConcurrent(static function () use ($lyon2Id, $responsableId, $ficheId, $lue): void {
+            app(TenantContext::class)->set(Magasin::query()->findOrFail($lyon2Id));
+            $responsable = User::query()->findOrFail($responsableId);
+
+            app(ModifierUneFicheAction::class)->handle($responsable, Fournisseur::query()->findOrFail($ficheId), $lue, [...$lue, 'telephone' => '0200000000']);
+        });
+        $this->attendreQueLeProcessusAttendeUnVerrou($concurrente);
+        DB::commit();
+
+        $resultat = $this->attendreLeProcessusConcurrent($concurrente);
+        $this->assertTrue($resultat->successful(), $resultat->errorOutput());
+        $this->assertSame($apresLyon1, $this->instantaneDesTables('fournisseurs', 'journal_audit'));
+        $this->assertSame(['0200000000', $responsableDeLyon1->id, $lyon1->id], [
+            DB::table('fournisseurs')->where('id', $ficheId)->value('telephone'),
+            (int) DB::table('fournisseurs')->where('id', $ficheId)->value('modifie_par'),
+            (int) DB::table('fournisseurs')->where('id', $ficheId)->value('modifie_dans_magasin_id'),
+        ]);
+        $this->assertSame(1, DB::table('journal_audit')->where('action', 'fournisseur_modifie')->where('cible_id', $ficheId)->count());
     }
 }

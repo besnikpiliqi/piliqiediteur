@@ -329,6 +329,36 @@ class FournisseurResourceTest extends TestCase
     }
 
     /**
+     * « Sauvegarder » sans rien changer, depuis « Lyon 2 », sur une fiche
+     * créée dans « Lyon 1 » par Odile Marchand : la page revient à la liste
+     * sans rien écrire. La fiche garde Odile pour auteur, « Lyon 1 » pour
+     * magasin et 10 h pour date de sa dernière écriture, et le journal
+     * d'audit ne change pas : la page de la société n'apprendra rien de ce
+     * « Sauvegarder » (voir ModifierUneFicheAction).
+     */
+    public function test_sauvegarder_sans_rien_changer_depuis_un_autre_magasin_n_ecrit_rien(): void
+    {
+        $this->travelTo(self::aParis('2026-10-09 10:00:00'));
+        [$lyon1, $lyon2] = $this->lyonEtSesDeuxMagasins();
+        $odile = $this->membre($lyon1, RoleMagasin::Responsable, null, ['name' => 'Odile Marchand']);
+        $fiche = $this->fournisseurCreePar($odile, $lyon1, ['nom' => 'Grossiste Lyonnais', 'telephone' => '04 72 00 00 00', 'pays' => 'FR']);
+        $responsable = $this->responsable($lyon2);
+        $this->travelTo(self::aParis('2026-10-09 10:10:00'));
+        $avant = $this->instantaneDesTables('fournisseurs', 'journal_audit');
+        $this->dansLeMagasin($lyon2, $responsable);
+
+        Livewire::test(EditFournisseur::class, ['record' => $fiche->getRouteKey()])
+            ->assertSuccessful()
+            ->call('save')
+            ->assertHasNoFormErrors()
+            ->assertRedirect(FournisseurResource::getUrl('index'));
+
+        $this->assertSame($avant, $this->instantaneDesTables('fournisseurs', 'journal_audit'));
+        $relue = Fournisseur::query()->findOrFail($fiche->id);
+        $this->assertSame([$odile->id, 'Odile Marchand', $lyon1->id], [$relue->modifie_par, $relue->modifie_par_nom, $relue->modifie_dans_magasin_id]);
+    }
+
+    /**
      * La page d'un fournisseur d'une autre société répond 404, comme pour
      * un identifiant qui n'existe pas ; celle d'une fiche de sa société
      * s'ouvre depuis chacun de ses magasins.

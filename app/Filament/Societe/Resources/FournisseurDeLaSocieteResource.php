@@ -171,15 +171,18 @@ class FournisseurDeLaSocieteResource extends RessourceDuPanneauSociete
     }
 
     /**
-     * La phrase grise sous le titre de la fiche : où et quand elle est née
-     * et a été modifiée en dernier, et par qui. Le magasin et l'auteur ne
-     * s'y lisent que pour une écriture faite dans l'espace de la société ou
-     * dans un magasin de la portée de la personne connectée : d'une
-     * écriture faite dans un magasin hors de sa portée, la phrase ne garde
-     * que la date, sans rien dire du magasin ni de son auteur. Les jours
+     * La phrase grise sous le titre de la fiche : quand, où et par qui elle
+     * est née, puis a été modifiée en dernier. Une écriture ne s'y lit que
+     * faite dans l'espace de la société ou dans un magasin de la portée de
+     * la personne connectée (tous les magasins de la société pour le
+     * propriétaire) : d'une écriture faite dans un magasin hors de sa
+     * portée, la phrase ne dit rien, ni ce magasin, ni son auteur, ni sa
+     * date. Seule la dernière modification reste quand la création est hors
+     * de sa portée, seule la création quand la dernière modification l'est,
+     * et la fiche n'a aucune phrase (null) quand les deux le sont. Les jours
      * sont ceux de Paris, le calendrier de la société.
      */
-    public static function phraseDeLaFiche(Fournisseur $fournisseur): string
+    public static function phraseDeLaFiche(Fournisseur $fournisseur): ?string
     {
         $noms = [];
 
@@ -188,14 +191,19 @@ class FournisseurDeLaSocieteResource extends RessourceDuPanneauSociete
         }
 
         $paris = Calendrier::deParis();
+        $parties = [];
+        $creation = self::precisionsDeLEcriture($fournisseur->cree_dans_magasin_id, $noms, $fournisseur->cree_par_nom);
+        $modification = self::precisionsDeLEcriture($fournisseur->modifie_dans_magasin_id, $noms, $fournisseur->modifie_par_nom);
 
-        return sprintf(
-            'Créée le %s%s ; dernière modification le %s%s.',
-            $paris->afficher(ValeurRequise::de($fournisseur->created_at, 'la date de création du fournisseur'), 'd/m/Y'),
-            self::precisionsDeLEcriture($fournisseur->cree_dans_magasin_id, $noms, $fournisseur->cree_par_nom),
-            $paris->afficher(ValeurRequise::de($fournisseur->updated_at, 'la date de modification du fournisseur'), 'd/m/Y'),
-            self::precisionsDeLEcriture($fournisseur->modifie_dans_magasin_id, $noms, $fournisseur->modifie_par_nom),
-        );
+        if ($creation !== null) {
+            $parties[] = 'créée le '.$paris->afficher(ValeurRequise::de($fournisseur->created_at, 'la date de création du fournisseur'), 'd/m/Y').$creation;
+        }
+
+        if ($modification !== null) {
+            $parties[] = 'dernière modification le '.$paris->afficher(ValeurRequise::de($fournisseur->updated_at, 'la date de modification du fournisseur'), 'd/m/Y').$modification;
+        }
+
+        return $parties === [] ? null : ucfirst(implode(' ; ', $parties)).'.';
     }
 
     public static function table(Table $table): Table
@@ -401,13 +409,14 @@ class FournisseurDeLaSocieteResource extends RessourceDuPanneauSociete
     /**
      * « dans l'espace de la société » ou « dans le magasin X », puis
      * « par Y », pour une écriture faite dans l'espace de la société ou
-     * dans un magasin de la portée de la personne connectée. D'une écriture
-     * faite dans un magasin hors de sa portée, la phrase ne dit rien, ni ce
-     * magasin, ni son auteur : seule sa date reste.
+     * dans un magasin de la portée de la personne connectée. Null pour une
+     * écriture faite dans un magasin hors de sa portée : la phrase n'en dit
+     * rien, ni ce magasin, ni son auteur, ni sa date (voir
+     * phraseDeLaFiche()).
      *
      * @param  array<int, string>  $nomsDesMagasinsDeLaPortee
      */
-    private static function precisionsDeLEcriture(?int $magasin, array $nomsDesMagasinsDeLaPortee, ?string $auteur): string
+    private static function precisionsDeLEcriture(?int $magasin, array $nomsDesMagasinsDeLaPortee, ?string $auteur): ?string
     {
         $ou = match (true) {
             $magasin === null => ' dans l\'espace de la société',
@@ -416,7 +425,7 @@ class FournisseurDeLaSocieteResource extends RessourceDuPanneauSociete
         };
 
         if ($ou === null) {
-            return '';
+            return null;
         }
 
         return $ou.($auteur === null || $auteur === '' ? '' : ' par '.$auteur);

@@ -37,7 +37,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - Le SIRET d'un fournisseur est unique dans la société.
     - Un SIRET déjà pris dans la société est refusé dans un magasin avec « Ce SIRET est déjà celui d'un autre fournisseur de la société, peut-être archivé : demandez à la société de le restaurer. »
       - Dans l'espace de la société, le même refus dit « Ce SIRET est déjà celui d'un autre fournisseur de la société, peut-être archivé : affichez les fournisseurs archivés pour le restaurer. »
-    - La colonne « Créée dans » de la page de la société écrit « La société » pour une fiche créée dans l'espace de la société et, pour un administrateur, « — » pour une fiche créée dans un magasin hors de sa portée, qu'aucun écran ne nomme (ni cette colonne, ni la phrase grise de la fiche).
+    - La colonne « Créée dans » de la page de la société écrit « La société » pour une fiche créée dans l'espace de la société et, pour un administrateur, « — » pour une fiche créée dans un magasin hors de sa portée, qu'aucun écran ne nomme ; la phrase grise de la fiche ne dit, pour lui, rien d'une écriture faite dans un magasin hors de sa portée (ni ce magasin, ni son auteur, ni sa date).
     - Dans un magasin, la fiche d'un fournisseur montre son identité et les seuls achats et avoirs fournisseur de ce magasin, sans l'auteur ni le magasin de sa création ou de sa dernière modification : rien ne dit qu'un autre magasin achète chez lui.
     - Les produits, leur stock, leur coût moyen et leur prix de vente restent ceux de chaque magasin.
     - Une société sans magasin n'achète rien et n'a aucune fiche de fournisseur ; ses fiches naissent avec les achats de son premier magasin.

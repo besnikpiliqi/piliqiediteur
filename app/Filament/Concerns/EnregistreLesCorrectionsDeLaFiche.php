@@ -14,9 +14,11 @@ use Livewire\Attributes\Locked;
  * fournisseur, un produit) : elle garde la fiche telle qu'elle l'a lue à
  * son ouverture (voir FicheLue), sans que le navigateur puisse la changer,
  * et l'enregistrement passe par ModifierUneFicheAction, qui n'écrit que ce
- * que la personne a corrigé depuis cette lecture, refuse une correction
- * sur un attribut qu'une autre personne a changé entre-temps, et relit
- * sous verrou le magasin, son auteur et la fiche. Un refus se lit en
+ * que la personne a corrigé depuis cette lecture, n'écrit rien quand
+ * l'enregistrement ne change rien à la fiche (ni son auteur, ni son
+ * magasin, ni sa date de modification), refuse une correction sur un
+ * attribut qu'une autre personne a changé entre-temps, et relit sous
+ * verrou le magasin, son auteur et la fiche. Un refus se lit en
  * notification, et la saisie reste à l'écran. Un magasin passé en
  * lecture seule pendant que la page était ouverte la renvoie au tableau
  * de bord, qui dit pourquoi (voir ReponseDansUnMagasinEnLectureSeule).

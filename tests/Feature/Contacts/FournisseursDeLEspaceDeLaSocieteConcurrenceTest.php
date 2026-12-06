@@ -4,20 +4,25 @@ namespace Tests\Feature\Contacts;
 
 use App\Domain\Authorization\AutorisationsSociete;
 use App\Domain\Authorization\PermissionRegistry;
+use App\Domain\Cabinets\Support\GardesDesCabinets;
 use App\Domain\Contacts\Actions\CreerUneFicheAction;
 use App\Domain\Contacts\Actions\GererLesFournisseursDeLaSocieteAction;
 use App\Domain\Contacts\Models\Fournisseur;
 use App\Domain\Contacts\Support\DoublonDUneFiche;
+use App\Domain\Tenancy\Actions\ChangerStatutCompteAction;
 use App\Domain\Tenancy\Actions\ModifierAdministrateurAction;
+use App\Domain\Tenancy\Enums\StatutCompte;
 use App\Domain\Tenancy\Enums\TypeDActivite;
 use App\Domain\Tenancy\Models\Magasin;
 use App\Domain\Tenancy\Models\Societe;
 use App\Domain\Tenancy\Services\TenantContext;
 use App\Models\User;
 use Illuminate\Auth\Access\AuthorizationException;
+use Illuminate\Database\QueryException;
 use Illuminate\Foundation\Testing\DatabaseMigrations;
 use Illuminate\Support\Facades\DB;
 use LogicException;
+use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\Attributes\Group;
 use RuntimeException;
 use Tests\TestCase;
@@ -26,8 +31,11 @@ use Tests\TestCase;
  * Les gestes de l'espace de la société sur un fournisseur (voir
  * GererLesFournisseursDeLaSocieteAction), chacun dans son processus, sur une
  * vraie base PostgreSQL : l'archivage ne passe qu'une fois, la case retirée
- * pendant un geste le refuse, et un SIRET pris dans un magasin ou dans
- * l'espace de la société ne l'est qu'une fois.
+ * pendant un geste le refuse, la suspension de l'auteur, son retrait ou
+ * sa case retirée pendant un archivage écrit directement en base le fait
+ * refuser par la base, et un
+ * SIRET pris dans un magasin ou dans l'espace de la société ne l'est
+ * qu'une fois.
  *
  * DatabaseMigrations, pas RefreshDatabase : l'autre processus ne voit que
  * ce que le test a validé.
@@ -127,6 +135,77 @@ class FournisseursDeLEspaceDeLaSocieteConcurrenceTest extends TestCase
         $this->assertTrue($resultat->successful(), $resultat->errorOutput());
         $this->assertNull(DB::table('fournisseurs')->where('id', $fiche->id)->value('deleted_at'));
         $this->assertSame(0, DB::table('journal_audit')->where('action', 'fournisseur_archive')->count());
+    }
+
+    /**
+     * Ce que le propriétaire change aux droits de l'administrateur coché
+     * pendant un archivage écrit à son nom.
+     *
+     * @return array<string, array{string}>
+     */
+    public static function changementsDesDroitsDeLAdministrateur(): array
+    {
+        return [
+            'la suspension de son compte' => ['suspendre'],
+            'son retrait de la société' => ['retirer'],
+            'le retrait de sa case « Gérer les fournisseurs de la société »' => ['decocher'],
+        ];
+    }
+
+    /**
+     * Le propriétaire suspend l'administrateur coché, le retire de la
+     * société ou lui retire sa case, pas encore validé, pendant qu'une
+     * écriture directe archive une fiche à son nom, hors d'un magasin, dans
+     * un autre processus : la garde de la base verrouille le compte de
+     * l'auteur, attend la fin de ce changement, puis, le changement validé,
+     * refuse l'archivage avec son message ; la fiche reste active.
+     */
+    #[DataProvider('changementsDesDroitsDeLAdministrateur')]
+    #[Group('concurrence')]
+    public function test_un_changement_des_droits_de_l_auteur_pendant_un_archivage_ecrit_en_base_le_fait_refuser(string $changement): void
+    {
+        $this->travelTo(self::aParis('2026-10-09 10:00:00'));
+        $magasin = $this->ouvrirUneSociete(['nom' => 'Ma Boutique']);
+        $proprietaire = $this->proprietaireDe($magasin);
+        $administrateur = $this->administrateur($magasin, null, [AutorisationsSociete::FOURNISSEURS_GERER]);
+        $fiche = $this->fournisseurCreeDans($magasin, ['nom' => 'Grossiste Lyonnais']);
+        $administrateurId = $administrateur->id;
+        $ficheId = $fiche->id;
+
+        DB::beginTransaction();
+
+        if ($changement === 'suspendre') {
+            app(ChangerStatutCompteAction::class)->suspendre($proprietaire, $administrateur);
+        } elseif ($changement === 'retirer') {
+            app(ChangerStatutCompteAction::class)->retirer($proprietaire, $administrateur);
+        } else {
+            app(ModifierAdministrateurAction::class)->modifier($proprietaire, $administrateur, null, PermissionRegistry::modeleDeLAdministrateur(TypeDActivite::Commerce), []);
+        }
+
+        $concurrente = $this->demarrerUnProcessusConcurrent(static function () use ($administrateurId, $ficheId): void {
+            try {
+                DB::table('fournisseurs')->where('id', $ficheId)->update(['deleted_at' => now(), 'modifie_par' => $administrateurId, 'modifie_dans_magasin_id' => null]);
+            } catch (QueryException $refus) {
+                if (! str_contains($refus->getMessage(), GardesDesCabinets::FOURNISSEURS_ARCHIVES_PAR_LA_SOCIETE.' : une fiche de fournisseur ne s\'archive et ne se restaure que dans l\'espace de la société')) {
+                    throw $refus;
+                }
+
+                return;
+            }
+
+            throw new RuntimeException('La base a archivé une fiche au nom d\'un administrateur dont les droits venaient de changer.');
+        });
+        $this->attendreQueLeProcessusAttendeUnVerrou($concurrente);
+        DB::commit();
+
+        $resultat = $this->attendreLeProcessusConcurrent($concurrente);
+        $this->assertTrue($resultat->successful(), $resultat->errorOutput());
+        $this->assertNull(DB::table('fournisseurs')->where('id', $ficheId)->value('deleted_at'));
+        $this->assertSame(
+            ['suspendre' => StatutCompte::Suspendu, 'retirer' => StatutCompte::Retire, 'decocher' => StatutCompte::Actif][$changement],
+            $administrateur->refresh()->statut,
+        );
+        $this->assertFalse($administrateur->aLAutorisationDeSociete(AutorisationsSociete::FOURNISSEURS_GERER));
     }
 
     /**

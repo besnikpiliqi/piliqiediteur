@@ -813,7 +813,7 @@ class ProduitResourceTest extends TestCase
         $fournisseur = Fournisseur::factory()->create(['nom' => 'Grossiste fermé']);
         $produit = Produit::factory()->create(['nom' => 'Écran']);
         $produit->rattacherAuFournisseur($fournisseur->id);
-        $fournisseur->delete();
+        $this->archiverLeFournisseurDeLaSociete($fournisseur);
 
         Livewire::test(EditProduit::class, ['record' => $produit->getRouteKey()])
             ->assertSee('Grossiste fermé')

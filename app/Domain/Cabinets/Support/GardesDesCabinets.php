@@ -89,10 +89,21 @@ use LogicException;
  * - fournisseurs_ecrits_hors_d_un_magasin (fournisseurs) : une fiche de
  *   fournisseur dont le magasin de création ou de dernière écriture est
  *   nul (écrite dans l'espace de la société) hors du propriétaire de sa
- *   société ou d'un administrateur de sa société coché « Gérer les
+ *   société ou d'un administrateur actif de sa société coché « Gérer les
  *   fournisseurs de la société » : jamais un cabinet ni un
  *   expert-comptable de la société, ni un collaborateur, ni un compte
- *   d'une autre société, ni un membre.
+ *   d'une autre société, ni un membre, ni un compte suspendu ou retiré ;
+ * - fournisseurs_archives_par_la_societe (fournisseurs) : une fiche de
+ *   fournisseur archivée ou restaurée (deleted_at qui change) par une
+ *   écriture qui n'est pas faite dans l'espace de la société (magasin de
+ *   la dernière écriture non nul) ou dont le dernier auteur n'est pas le
+ *   propriétaire de sa société ni un administrateur actif de sa société
+ *   coché « Gérer les fournisseurs de la société » : un magasin crée et
+ *   modifie une fiche, il ne l'archive ni ne la restaure jamais.
+ *   L'archivage nomme son auteur et le magasin nul dans la même mise à
+ *   jour que sa date (voir GererLesFournisseursDeLaSocieteAction) ; une
+ *   mise à jour qui ne change que deleted_at se lit au nom du dernier
+ *   auteur de la fiche et du magasin de sa dernière écriture.
  *
  * Chacune se pose dans la migration de création de sa table, et se retire
  * avant elle, fonction comprise, par retirer() ; celles de
@@ -107,7 +118,12 @@ use LogicException;
  * expert-comptable de la société ouvert prend d'abord sa déclaration en
  * partage (voir verrou()) : toute action qui rouvre un tel compte tient
  * déjà sa déclaration, si bien qu'une écriture fautive attend, puis voit
- * l'état d'après.
+ * l'état d'après. Celle de l'archivage d'un fournisseur prend de même le
+ * compte de son auteur en partage : une suspension, un retrait ou une
+ * case retirée en cours passe tout entier avant ou après l'archivage. Les
+ * déclencheurs d'une même table partent dans l'ordre de leur nom : celui
+ * de l'archivage d'un fournisseur, avant celui des fiches écrites hors
+ * d'un magasin, dit le premier pourquoi un archivage est refusé.
  */
 final class GardesDesCabinets
 {
@@ -135,6 +151,8 @@ final class GardesDesCabinets
 
     public const FOURNISSEURS_HORS_D_UN_MAGASIN = 'fournisseurs_ecrits_hors_d_un_magasin';
 
+    public const FOURNISSEURS_ARCHIVES_PAR_LA_SOCIETE = 'fournisseurs_archives_par_la_societe';
+
     /**
      * Garde des magasins que le client ouvre à son expert-comptable (voir
      * poserLaFonctionDesMagasinsOuverts() et poserLesMagasinsOuverts()).
@@ -152,9 +170,10 @@ final class GardesDesCabinets
      * la société, nomme qui l'a créée et qui l'a modifiée, archivée ou
      * restaurée en dernier, et le magasin où chacun l'a fait, nul pour une
      * écriture de l'espace de la société (voir MAGASIN_DE_L_AUTEUR,
-     * FOURNISSEURS_HORS_D_UN_MAGASIN, CreerUneFicheAction,
-     * ModifierUneFicheAction et les actions de la page « Fournisseurs »). Un produit ne naît que d'une facture
-     * d'achat ou d'un inventaire d'ouverture, gardés ici, et un compte d'un
+     * FOURNISSEURS_HORS_D_UN_MAGASIN, FOURNISSEURS_ARCHIVES_PAR_LA_SOCIETE,
+     * CreerUneFicheAction, ModifierUneFicheAction et
+     * GererLesFournisseursDeLaSocieteAction). Un produit ne naît que d'une
+     * facture d'achat ou d'un inventaire d'ouverture, gardés ici, et un compte d'un
      * cabinet ne le modifie jamais (voir PermissionRegistry::duCabinet()).
      */
     public const AUTEURS_DANS_UN_MAGASIN = [
@@ -233,6 +252,7 @@ final class GardesDesCabinets
         self::EXPERT_COMPTABLE_DE_SA_DECLARATION => ['users', 'role_societe, statut, email'],
         self::DECLARATION_SANS_COMPTE_OUVERT => ['liens_cabinet', 'etat'],
         self::FOURNISSEURS_HORS_D_UN_MAGASIN => ['fournisseurs', 'societe_id, cree_par, cree_dans_magasin_id, modifie_par, modifie_dans_magasin_id'],
+        self::FOURNISSEURS_ARCHIVES_PAR_LA_SOCIETE => ['fournisseurs', 'deleted_at'],
     ];
 
     /**
@@ -517,15 +537,23 @@ final class GardesDesCabinets
                 ['(NEW.cree_par IS DISTINCT FROM OLD.cree_par OR NEW.cree_dans_magasin_id IS DISTINCT FROM OLD.cree_dans_magasin_id) AND NEW.cree_dans_magasin_id IS NULL AND NOT '.self::gereLesFournisseursDeLaSociete('cree_par'), 'une fiche de fournisseur ne naît hors d\'un magasin que par le propriétaire de sa société ou un administrateur autorisé à gérer les fournisseurs', self::MODIFICATION],
                 ['(NEW.modifie_par IS DISTINCT FROM OLD.modifie_par OR NEW.modifie_dans_magasin_id IS DISTINCT FROM OLD.modifie_dans_magasin_id) AND NEW.modifie_dans_magasin_id IS NULL AND NOT '.self::gereLesFournisseursDeLaSociete('modifie_par'), 'une fiche de fournisseur ne s\'écrit hors d\'un magasin que par le propriétaire de sa société ou un administrateur autorisé à gérer les fournisseurs', self::MODIFICATION],
             ],
+            self::FOURNISSEURS_ARCHIVES_PAR_LA_SOCIETE => [
+                ['NEW.deleted_at IS DISTINCT FROM OLD.deleted_at AND (NEW.modifie_dans_magasin_id IS NOT NULL OR NOT '.self::gereLesFournisseursDeLaSociete('modifie_par').')', 'une fiche de fournisseur ne s\'archive et ne se restaure que dans l\'espace de la société, au nom de son propriétaire ou d\'un administrateur autorisé à gérer les fournisseurs', self::MODIFICATION],
+            ],
         };
     }
 
     /**
      * Ce que la fonction d'une garde verrouille avant de lire : pour un
      * expert-comptable de la société ouvert, sa déclaration, en partage
-     * (voir le docblock de la classe) ; rien pour les autres gardes, qui
-     * lisent des lignes que l'action qui les écrit tient déjà, ou des
-     * valeurs qui ne changent jamais.
+     * (voir le docblock de la classe) ; pour l'archivage ou la restauration
+     * d'un fournisseur, le compte de son auteur, en partage, que toute
+     * suspension, tout retrait et tout changement de ses autorisations de
+     * société tiennent sous un verrou exclusif (voir JournalDesDroits) :
+     * une écriture qui archive en son nom attend, puis voit son statut et
+     * ses cases d'après ; rien pour les autres gardes, qui lisent des
+     * lignes que l'action qui les écrit tient déjà, ou des valeurs qui ne
+     * changent jamais.
      *
      * @param  key-of<self::TABLES>  $garde
      * @return literal-string
@@ -534,6 +562,7 @@ final class GardesDesCabinets
     {
         return match ($garde) {
             self::EXPERT_COMPTABLE_DE_SA_DECLARATION => "IF NEW.role_societe = '".RoleSociete::ExpertComptable->value."' AND NEW.statut <> '".StatutCompte::Retire->value."' THEN PERFORM 1 FROM liens_cabinet WHERE id = (SELECT lien_id FROM comptes_expert_comptable WHERE user_id = NEW.id) FOR SHARE; END IF;",
+            self::FOURNISSEURS_ARCHIVES_PAR_LA_SOCIETE => "IF TG_OP = 'UPDATE' THEN IF NEW.deleted_at IS DISTINCT FROM OLD.deleted_at THEN PERFORM 1 FROM users WHERE id = NEW.modifie_par FOR SHARE; END IF; END IF;",
             default => '',
         };
     }
@@ -556,24 +585,26 @@ final class GardesDesCabinets
     }
 
     /**
-     * Le compte que nomme cette colonne de la ligne écrite gère-t-il les
-     * fournisseurs de la société de la ligne depuis son espace : le
-     * propriétaire de cette société, ou un administrateur de cette société
-     * coché « Gérer les fournisseurs de la société », jamais dans un
-     * cabinet d'expertise comptable, qui n'a aucune fiche de fournisseur ?
-     * Faux sans compte.
+     * Le compte que nomme cette colonne de la ligne écrite gère-t-il, au
+     * moment de l'écriture, les fournisseurs de la société de la ligne
+     * depuis son espace : actif (ni suspendu ni retiré, comme le dit
+     * User::peutAgir()), le propriétaire de cette société, ou un
+     * administrateur de cette société coché « Gérer les fournisseurs de la
+     * société », jamais dans un cabinet d'expertise comptable, qui n'a
+     * aucune fiche de fournisseur ? Faux sans compte.
      *
      * @param  literal-string  $colonne
      * @return literal-string
      */
     private static function gereLesFournisseursDeLaSociete(string $colonne): string
     {
+        $actif = "'".StatutCompte::Actif->value."'";
         $proprietaire = "'".RoleSociete::Proprietaire->value."'";
         $administrateur = "'".RoleSociete::Administrateur->value."'";
         $cabinet = "'".TypeDActivite::Cabinet->value."'";
         $autorisation = "'".AutorisationsSociete::FOURNISSEURS_GERER."'";
 
-        return "EXISTS (SELECT 1 FROM users u INNER JOIN societes s ON s.id = u.societe_id WHERE u.id = NEW.{$colonne} AND u.societe_id = NEW.societe_id AND s.type_activite <> {$cabinet} AND (u.role_societe = {$proprietaire} OR (u.role_societe = {$administrateur} AND EXISTS (SELECT 1 FROM autorisations_societe a WHERE a.user_id = u.id AND a.autorisation = {$autorisation}))))";
+        return "EXISTS (SELECT 1 FROM users u INNER JOIN societes s ON s.id = u.societe_id WHERE u.id = NEW.{$colonne} AND u.societe_id = NEW.societe_id AND u.statut = {$actif} AND s.type_activite <> {$cabinet} AND (u.role_societe = {$proprietaire} OR (u.role_societe = {$administrateur} AND EXISTS (SELECT 1 FROM autorisations_societe a WHERE a.user_id = u.id AND a.autorisation = {$autorisation}))))";
     }
 
     /**

@@ -51,9 +51,14 @@ return new class extends Migration
             $table->string('modifie_par_nom')->nullable();
             $table->unsignedBigInteger('modifie_dans_magasin_id')->nullable();
             $table->timestamps();
-            // Un fournisseur ne se supprime pas : il s'archive (voir
-            // FournisseurResource), ses factures et ses produits le gardent,
-            // et il se restaure.
+            // Un fournisseur ne se supprime pas : il s'archive, ses factures
+            // et ses produits le gardent, et il se restaure, seulement dans
+            // l'espace de la société, jamais dans un magasin : la base
+            // refuse tout changement de cette date qui ne s'écrit pas hors
+            // d'un magasin au nom du propriétaire ou d'un administrateur
+            // actif coché « Gérer les fournisseurs de la société » (voir
+            // GardesDesCabinets::FOURNISSEURS_ARCHIVES_PAR_LA_SOCIETE et
+            // GererLesFournisseursDeLaSocieteAction).
             $table->softDeletes();
 
             $table->unique(['societe_id', 'siret']);
@@ -70,10 +75,12 @@ return new class extends Migration
 
         GardesDesCabinets::poserLesMagasinsOuverts('fournisseurs');
         GardesDesCabinets::poser(GardesDesCabinets::FOURNISSEURS_HORS_D_UN_MAGASIN);
+        GardesDesCabinets::poser(GardesDesCabinets::FOURNISSEURS_ARCHIVES_PAR_LA_SOCIETE);
     }
 
     public function down(): void
     {
+        GardesDesCabinets::retirer(GardesDesCabinets::FOURNISSEURS_ARCHIVES_PAR_LA_SOCIETE);
         GardesDesCabinets::retirer(GardesDesCabinets::FOURNISSEURS_HORS_D_UN_MAGASIN);
         GardesDesCabinets::retirerLesMagasinsOuverts('fournisseurs');
         Schema::dropIfExists('fournisseurs');

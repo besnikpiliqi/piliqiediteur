@@ -4,18 +4,23 @@ namespace Tests\Feature\Authorization;
 
 use App\Domain\Authorization\PermissionRegistry;
 use App\Domain\Contacts\Models\Fournisseur;
+use App\Domain\Tenancy\Actions\ModifierMembreAction;
 use App\Domain\Tenancy\Enums\RoleMagasin;
 use App\Domain\Tenancy\Enums\TypeDActivite;
+use App\Domain\Tenancy\Models\Affectation;
 use App\Models\User;
+use Illuminate\Database\QueryException;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Support\Facades\DB;
+use InvalidArgumentException;
 use PHPUnit\Framework\Attributes\DataProvider;
 use Tests\TestCase;
 
 /**
  * Un magasin n'archive ni ne restaure jamais un fournisseur, un par un ou
- * en masse, quelle que soit la personne, même cochée « Fournisseurs :
- * archiver et restaurer » : seule la société le fait, depuis son espace
- * (voir FournisseursDeLEspaceDeLaSocieteTest).
+ * en masse, quelle que soit la personne et quelles que soient ses cases :
+ * aucune autorisation de magasin ne le permet, seule la société le fait,
+ * depuis son espace (voir FournisseursDeLEspaceDeLaSocieteTest).
  */
 class FournisseurPolicyTest extends TestCase
 {
@@ -91,5 +96,42 @@ class FournisseurPolicyTest extends TestCase
         $this->assertTrue($proprietaire->can('update', $fournisseur));
         $this->assertFalse($proprietaire->can('update', $archive));
         $this->assertFalse($proprietaire->can('forceDelete', $archive));
+    }
+
+    /**
+     * L'ancienne case de magasin « Fournisseurs : archiver et restaurer »
+     * n'existe plus : ni au registre (ni libellé, ni modèle de rôle, ni
+     * autorisation qu'un client ajoute à son cabinet), ni au référentiel en
+     * base. L'action des membres la refuse comme une autorisation inconnue,
+     * la clé étrangère du référentiel la refuse à une écriture directe, et
+     * les cases du vendeur restent les mêmes.
+     */
+    public function test_l_ancienne_case_d_archivage_des_fournisseurs_n_existe_plus(): void
+    {
+        $magasin = $this->ouvrirUneSociete(['nom' => 'Ma Boutique']);
+        $vendeur = $this->membre($magasin, RoleMagasin::Vendeur, [PermissionRegistry::FOURNISSEUR_VIEW]);
+        $affectation = Affectation::query()->where('user_id', $vendeur->id)->sole();
+        $ancienne = 'fournisseur.archiver';
+
+        $this->assertNotContains($ancienne, PermissionRegistry::toutes());
+        $this->assertArrayNotHasKey($ancienne, PermissionRegistry::libelles());
+        $this->assertNotContains($ancienne, PermissionRegistry::modeleDeLAdministrateur(TypeDActivite::Commerce));
+        $this->assertNotContains($ancienne, PermissionRegistry::duCabinet(TypeDActivite::Commerce));
+        foreach (RoleMagasin::cases() as $role) {
+            $this->assertNotContains($ancienne, $role->permissionsParDefaut(TypeDActivite::Commerce), $role->value);
+        }
+        $this->assertFalse(DB::table('referentiel_autorisations_magasin')->where('cle', $ancienne)->exists());
+
+        $this->assertThrows(
+            fn () => app(ModifierMembreAction::class)->handle($this->proprietaireDe($magasin), $vendeur, RoleMagasin::Vendeur, [PermissionRegistry::FOURNISSEUR_VIEW, $ancienne]),
+            InvalidArgumentException::class,
+            'Autorisation inconnue : '.$ancienne,
+        );
+        $this->assertThrows(
+            $this->dansUnPointDeSauvegarde(fn (): bool => DB::table('autorisations_affectations')->insert(['affectation_id' => $affectation->id, 'autorisation' => $ancienne])),
+            QueryException::class,
+            'autorisations_affectations_autorisation_foreign',
+        );
+        $this->assertSame([PermissionRegistry::FOURNISSEUR_VIEW], $affectation->autorisations());
     }
 }

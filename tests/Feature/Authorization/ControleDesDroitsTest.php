@@ -90,7 +90,6 @@ class ControleDesDroitsTest extends TestCase
             PermissionRegistry::CLIENT_ARCHIVER,
             PermissionRegistry::FOURNISSEUR_CREATE,
             PermissionRegistry::FOURNISSEUR_UPDATE,
-            PermissionRegistry::FOURNISSEUR_ARCHIVER,
             PermissionRegistry::PRODUIT_CREATE,
             PermissionRegistry::PRODUIT_UPDATE,
             PermissionRegistry::PRODUIT_ARCHIVER,

@@ -43,8 +43,14 @@ use LogicException;
  * d'une autre société est introuvable, sans rien dire d'elle. Le geste se
  * fait au nom de l'auteur relu (voir OperateurCourant) et, sans magasin
  * actif, la fiche retient un magasin d'écriture nul, « l'espace de la
- * société » (voir Fournisseur::booted()). Chaque geste s'inscrit au
- * journal d'audit de la société, dans sa chaîne propre (hors magasin).
+ * société » (voir Fournisseur::booted()). L'archivage et la restauration
+ * écrivent leur date, leur auteur et ce magasin nul dans une seule mise à
+ * jour : la base refuse tout changement de cette date qui ne vient pas
+ * d'une écriture hors d'un magasin au nom du propriétaire ou d'un
+ * administrateur actif coché (voir
+ * GardesDesCabinets::FOURNISSEURS_ARCHIVES_PAR_LA_SOCIETE). Chaque geste
+ * s'inscrit au journal d'audit de la société, dans sa chaîne propre (hors
+ * magasin).
  *
  * Une société sans magasin n'achète rien : elle n'a aucune fiche, et la
  * création lui est refusée (REFUS_SANS_MAGASIN).
@@ -146,6 +152,13 @@ class GererLesFournisseursDeLaSocieteAction
     }
 
     /**
+     * Archive (date d'archivage posée) ou restaure (date effacée) la fiche
+     * relue, par un seul save() qui écrit aussi son auteur, son nom figé et
+     * le magasin nul de l'espace de la société (voir Fournisseur::booted()),
+     * jamais par delete(), dont la mise à jour n'écrit que ses dates : la
+     * garde de la base lit ainsi l'auteur de ce geste, pas celui d'une
+     * écriture précédente.
+     *
      * @param  'delete'|'restore'  $question
      *
      * @throws AuthorizationException
@@ -166,15 +179,8 @@ class GererLesFournisseursDeLaSocieteAction
 
             $this->lecteur->exigerDansLaSociete($compte, $question, $societe, $relue);
 
-            $this->operateur->pendant($compte, function () use ($compte, $relue, $question): void {
-                $relue->noterSonAuteur($compte)->save();
-
-                if ($question === 'delete') {
-                    $relue->delete();
-                } else {
-                    $relue->restore();
-                }
-            });
+            $archivee = $question === 'delete' ? $relue->freshTimestamp() : null;
+            $this->operateur->pendant($compte, fn (): bool => $relue->noterSonAuteur($compte)->forceFill([$relue->getDeletedAtColumn() => $archivee])->save());
             $this->journalAudit->inscrire($action, $compte, null, null, $relue->only(['nom', 'siret']), $relue);
 
             return null;

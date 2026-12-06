@@ -45,10 +45,10 @@ class AutorisationsSelonLeTypeTest extends TestCase
     use RefreshDatabase;
 
     /**
-     * La famille des articles, en toutes lettres : 18 autorisations.
+     * La famille des articles, en toutes lettres : 17 autorisations.
      */
     private const ARTICLES = [
-        'fournisseur.view', 'fournisseur.create', 'fournisseur.update', 'fournisseur.archiver',
+        'fournisseur.view', 'fournisseur.create', 'fournisseur.update',
         'produit.view', 'produit.create', 'produit.update', 'produit.archiver', 'produit.ajuster_stock', 'produit.voir_valeur_stock',
         'prix_vente.regler', 'stock.vendre_sans_stock',
         'facture_achat.view', 'facture_achat.creer', 'facture_achat.valider',
@@ -61,7 +61,7 @@ class AutorisationsSelonLeTypeTest extends TestCase
         $communes = array_values(array_diff(PermissionRegistry::toutes(), PermissionRegistry::articles()));
 
         $this->assertEqualsCanonicalizing(self::ARTICLES, PermissionRegistry::articles());
-        $this->assertSame([51, 18, 33], [count(PermissionRegistry::toutes()), count(PermissionRegistry::articles()), count($communes)]);
+        $this->assertSame([50, 17, 33], [count(PermissionRegistry::toutes()), count(PermissionRegistry::articles()), count($communes)]);
         $this->assertContains(PermissionRegistry::DOCUMENTS_TELECHARGER, $communes);
         $this->assertContains(PermissionRegistry::GRAPHIQUES_VOIR, $communes);
         $this->assertContains(PermissionRegistry::CHARGES_AJOUTER, $communes);

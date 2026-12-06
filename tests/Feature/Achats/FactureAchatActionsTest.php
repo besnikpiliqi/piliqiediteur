@@ -1627,7 +1627,7 @@ class FactureAchatActionsTest extends TestCase
         $factureAchat = app(CreerFactureAchatAction::class)->handle(self::auteur(), $fournisseur, [
             ['produit_id' => $produit->id, 'quantite' => 5, 'prix_unitaire_ht' => 2],
         ], ['date_facture' => '2026-01-15']);
-        $fournisseur->delete();
+        $this->archiverLeFournisseurDeLaSociete($fournisseur);
 
         $this->assertThrows(
             fn () => app(ValiderFactureAchatAction::class)->handle(self::auteur(), $factureAchat),
@@ -1638,7 +1638,7 @@ class FactureAchatActionsTest extends TestCase
         $this->assertSame([StatutFactureAchat::Brouillon, null], [$factureAchat->fresh()->statut, $factureAchat->fresh()->numero]);
         $this->assertSame(0, $produit->fresh()->stock_quantite);
 
-        $fournisseur->restore();
+        $this->restaurerLeFournisseurDeLaSociete($fournisseur);
         $validee = app(ValiderFactureAchatAction::class)->handle(self::auteur(), $factureAchat);
 
         $this->assertSame('FA-'.app(TenantContext::class)->magasin()->code.'-2026-000001', $validee->numero);
@@ -1660,7 +1660,7 @@ class FactureAchatActionsTest extends TestCase
         $brouillon = app(CreerFactureAchatAction::class)->handle(self::auteur(), $fournisseur, [
             ['produit_id' => $produit->id, 'quantite' => 5, 'prix_unitaire_ht' => 2],
         ], ['date_facture' => '2026-01-15']);
-        $fournisseur->delete();
+        $this->archiverLeFournisseurDeLaSociete($fournisseur);
 
         app(ModifierFactureAchatAction::class)->handle(self::auteur(), $brouillon, $fournisseur, [
             ['produit_id' => $produit->id, 'quantite' => 5, 'prix_unitaire_ht' => 2],
@@ -1675,7 +1675,7 @@ class FactureAchatActionsTest extends TestCase
         );
         $this->assertSame(0, Produit::withTrashed()->where('reference', 'CAB-1')->count());
 
-        $fournisseur->restore();
+        $this->restaurerLeFournisseurDeLaSociete($fournisseur);
         app(ValiderFactureAchatAction::class)->handle(self::auteur(), $brouillon);
 
         $this->assertSame([$fournisseur->id, 3], [Produit::query()->where('reference', 'CAB-1')->sole()->fournisseur_id, Produit::query()->where('reference', 'CAB-1')->sole()->stock_quantite]);
@@ -1693,7 +1693,7 @@ class FactureAchatActionsTest extends TestCase
         $produitA = Produit::factory()->create(['taux_tva' => 20, 'suivi_stock' => true]);
         $produitB = Produit::factory()->create(['taux_tva' => 20, 'suivi_stock' => true]);
         $factureAchat = $this->recevoir($fournisseur, [['produit_id' => $produitA->id, 'quantite' => 5, 'prix_unitaire_ht' => 2]]);
-        $fournisseur->delete();
+        $this->archiverLeFournisseurDeLaSociete($fournisseur);
 
         $this->assertThrows(
             fn () => app(ModifierFactureAchatAction::class)->handle(self::auteur(), $factureAchat, $fournisseur, [
@@ -1722,7 +1722,7 @@ class FactureAchatActionsTest extends TestCase
         $produit = Produit::factory()->create(['taux_tva' => 20, 'suivi_stock' => true]);
         $factureAchat = $this->recevoir($ancien, [['produit_id' => $produit->id, 'quantite' => 5, 'prix_unitaire_ht' => 2]]);
         $nouveauLu = Fournisseur::factory()->create(['nom' => 'Nouveau grossiste']);
-        Fournisseur::query()->findOrFail($nouveauLu->id)->delete();
+        $this->archiverLeFournisseurDeLaSociete($nouveauLu);
 
         $this->assertThrows(
             fn () => app(ModifierFactureAchatAction::class)->handle(self::auteur(), $factureAchat, $nouveauLu, [

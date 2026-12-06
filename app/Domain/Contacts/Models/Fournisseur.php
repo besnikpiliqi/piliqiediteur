@@ -30,10 +30,11 @@ use LogicException;
  * en dernier (cree_par, modifie_par, avec leur nom figé), et le magasin où
  * chacun l'a fait (cree_dans_magasin_id, modifie_dans_magasin_id), posés
  * par les actions des fiches (voir CreerUneFicheAction,
- * ModifierUneFicheAction et ArchiverUneFicheAction) et par booted() depuis
- * le magasin actif : la base refuse ces écritures à un compte d'un cabinet
- * lié ou à un expert-comptable de la société dans un magasin que le client
- * ne lui ouvre pas (voir GardesDesCabinets::AUTEURS_DANS_UN_MAGASIN et
+ * ModifierUneFicheAction et GererLesFournisseursDeLaSocieteAction) et par
+ * booted() depuis le magasin actif : la base refuse ces écritures à un
+ * compte d'un cabinet lié ou à un expert-comptable de la société dans un
+ * magasin que le client ne lui ouvre pas (voir
+ * GardesDesCabinets::AUTEURS_DANS_UN_MAGASIN et
  * MAGASIN_DE_L_AUTEUR), et toute écriture de la fiche qui garde un tel
  * compte pour dernier auteur, même sans changer modifie_par (voir
  * GardesDesCabinets::AUTEUR_DE_CHAQUE_ECRITURE) : chaque écriture nomme
@@ -41,9 +42,15 @@ use LogicException;
  *
  * Une fiche s'écrit dans un magasin de la société ou dans l'espace de la
  * société, où son magasin d'écriture est nul : la base n'accepte alors que
- * le propriétaire et l'administrateur coché « Gérer les fournisseurs de la
- * société » (voir GardesDesCabinets::FOURNISSEURS_HORS_D_UN_MAGASIN). Sans
- * société active, elle ne s'écrit pas (refus REFUS_SANS_SOCIETE). Une
+ * le propriétaire et l'administrateur actif coché « Gérer les fournisseurs
+ * de la société » (voir GardesDesCabinets::FOURNISSEURS_HORS_D_UN_MAGASIN).
+ * Elle ne s'archive et ne se restaure que là, au nom de l'un d'eux nommé
+ * dans la même mise à jour que la date d'archivage : la base refuse tout
+ * autre changement de cette date, et un magasin ne l'archive ni ne la
+ * restaure jamais (voir
+ * GardesDesCabinets::FOURNISSEURS_ARCHIVES_PAR_LA_SOCIETE et
+ * GererLesFournisseursDeLaSocieteAction). Sans société active, elle ne
+ * s'écrit pas (refus REFUS_SANS_SOCIETE). Une
  * société sans magasin n'a aucun fournisseur, ses fiches naissant avec les
  * achats de son premier magasin. Le magasin de la création et celui de la
  * dernière écriture ne se montrent jamais dans un magasin, seulement dans
@@ -96,8 +103,9 @@ class Fournisseur extends Model
     ];
 
     /**
-     * Chaque écriture de la fiche (création, modification, archivage par
-     * noterSonAuteur() puis save(), restauration) retient le magasin où
+     * Chaque écriture de la fiche (création, modification, archivage et
+     * restauration par noterSonAuteur() et un seul save(), voir
+     * GererLesFournisseursDeLaSocieteAction) retient le magasin où
      * elle se fait : celui de sa création, une fois, et celui de sa
      * dernière écriture, nul quand elle se fait dans l'espace de la
      * société. La garde des magasins ouverts contrôle son auteur dans ce

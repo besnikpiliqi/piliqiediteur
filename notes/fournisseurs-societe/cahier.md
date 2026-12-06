@@ -1777,3 +1777,7 @@ Aucune autre paire de parties ne partage un fichier. P2 peut se coder pendant qu
 - **Q4 : dans un magasin, la fiche ne montre ni l'auteur ni le magasin de création ou de modification.**
 - **Q5 : oui.**
 - **Q6 : sans objet.** `DonneesSemeesTest` est déjà dans le groupe `semis`.
+- **Images I1 à I5 acceptées** (06/12/2026), dans leur version refaite d'après ce § 9 (`images-ecrans/fournisseurs-societe/`, jamais commitées) : les écrans se codent exactement comme elles, avec ce qui suit.
+  - Message du SIRET déjà pris, dans un magasin : « Ce SIRET est déjà celui d'un autre fournisseur de la société, peut-être archivé : demandez à la société de le restaurer. »
+  - Colonne « Créée dans » de I4 : « La société » quand `cree_dans` est nul ; pour un administrateur, « — » pour un magasin hors de sa portée, que la phrase grise de I5 ne nomme pas non plus (elle omet alors « dans le magasin … »).
+  - Menu de l'espace de la société pour un administrateur : seules les entrées que ses autorisations ouvrent, jamais le journal d'audit, les administrateurs ni l'expert-comptable de la société (l'image I5 « administrateur » garde le menu du propriétaire : c'est le code qui fait foi).

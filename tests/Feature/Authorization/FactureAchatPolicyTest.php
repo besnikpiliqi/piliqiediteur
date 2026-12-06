@@ -6,12 +6,15 @@ use App\Domain\Achats\Actions\CreerFactureAchatAction;
 use App\Domain\Achats\Actions\ValiderFactureAchatAction;
 use App\Domain\Achats\Enums\SourceFactureAchat;
 use App\Domain\Achats\Models\FactureAchat;
+use App\Domain\Authorization\LecteurDesDroits;
 use App\Domain\Authorization\PermissionRegistry;
 use App\Domain\Catalogue\Models\Produit;
 use App\Domain\Contacts\Models\Fournisseur;
 use App\Domain\Tenancy\Enums\RoleMagasin;
 use App\Domain\Tenancy\Services\TenantContext;
+use Illuminate\Auth\Access\AuthorizationException;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use PHPUnit\Framework\Attributes\DataProvider;
 use Tests\TestCase;
 
 /**
@@ -67,6 +70,88 @@ class FactureAchatPolicyTest extends TestCase
             $this->assertFalse($tousLesDroits->can('update', $recupereeParApi));
         });
         app(TenantContext::class)->runAs($autre, fn () => $this->assertFalse($responsableDeLAutre->can('update', $brouillon)));
+    }
+
+    /**
+     * @return array<string, array{list<string>, bool}>
+     */
+    public static function casesDeCreation(): array
+    {
+        return [
+            'créer sans voir' => [[PermissionRegistry::FACTURE_ACHAT_CREER], false],
+            'voir et créer' => [[PermissionRegistry::FACTURE_ACHAT_VIEW, PermissionRegistry::FACTURE_ACHAT_CREER], true],
+            'voir sans créer' => [[PermissionRegistry::FACTURE_ACHAT_VIEW], false],
+            'voir et valider sans créer' => [[PermissionRegistry::FACTURE_ACHAT_VIEW, PermissionRegistry::FACTURE_ACHAT_VALIDER], false],
+        ];
+    }
+
+    /**
+     * Créer une facture d'achat exige « Factures d'achat : créer » et aussi
+     * « Factures d'achat : voir » (décision de l'éditeur du 06/12/2026) :
+     * create() et deleteAny() suivent la même règle ; CreerFactureAchatAction
+     * la relit sous verrou, et ce qu'elle refuse n'écrit rien (ni facture,
+     * ni ligne, ni pièce, ni journal d'audit).
+     *
+     * @param  list<string>  $cases
+     */
+    #[DataProvider('casesDeCreation')]
+    public function test_creer_une_facture_d_achat_exige_de_voir_et_de_creer(array $cases, bool $permis): void
+    {
+        $magasin = $this->ouvrirUneSociete(['nom' => 'Ma Boutique']);
+        $membre = $this->membre($magasin, RoleMagasin::Vendeur, $cases);
+        $fournisseur = Fournisseur::factory()->create();
+        $produit = Produit::factory()->create(['taux_tva' => 20]);
+        $avant = $this->instantaneDesTables('factures_achat', 'lignes_achat', 'taux_factures_achat', 'pieces_fournisseur', 'journal_audit');
+
+        $this->assertSame($permis, $membre->can('create', FactureAchat::class));
+        $this->assertSame($permis, $membre->can('deleteAny', FactureAchat::class));
+
+        $creer = fn (): FactureAchat => app(CreerFactureAchatAction::class)->handle($membre, $fournisseur, [
+            ['produit_id' => $produit->id, 'quantite' => 2, 'prix_unitaire_ht' => 5],
+        ], ['date_facture' => '2026-01-15']);
+
+        if ($permis) {
+            $this->assertSame(StatutFactureAchat::Brouillon, $creer()->statut);
+
+            return;
+        }
+
+        $this->assertThrows($creer, AuthorizationException::class, LecteurDesDroits::REFUS);
+        $this->assertSame($avant, $this->instantaneDesTables('factures_achat', 'lignes_achat', 'taux_factures_achat', 'pieces_fournisseur', 'journal_audit'));
+    }
+
+    /**
+     * L'isolation : qui a « voir » et « créer » les factures d'achat dans
+     * un magasin ne crée rien dans un autre magasin de la société, où il n'a
+     * pas ces cases, ni dans celui d'une autre société ; l'action le refuse
+     * et n'écrit rien.
+     */
+    public function test_voir_et_creer_dans_un_magasin_ne_creent_rien_ailleurs(): void
+    {
+        $magasin = $this->ouvrirUneSociete(['nom' => 'Ma Boutique']);
+        $autre = $this->ouvrirUnAutreMagasin($magasin, ['nom' => 'Autre boutique']);
+        $ailleurs = $this->ouvrirUneSociete(['nom' => 'Ailleurs']);
+        $membre = $this->membre($magasin, RoleMagasin::Vendeur, [PermissionRegistry::FACTURE_ACHAT_VIEW, PermissionRegistry::FACTURE_ACHAT_CREER]);
+        $fournisseur = Fournisseur::factory()->create();
+        $produit = Produit::factory()->create(['taux_tva' => 20]);
+        $avant = $this->instantaneDesTables('factures_achat', 'lignes_achat', 'taux_factures_achat', 'pieces_fournisseur', 'journal_audit');
+
+        app(TenantContext::class)->runAs($magasin, fn () => $this->assertTrue($membre->can('create', FactureAchat::class)));
+
+        foreach ([$autre, $ailleurs] as $contexte) {
+            app(TenantContext::class)->runAs($contexte, function () use ($membre, $contexte, $fournisseur, $produit): void {
+                $this->assertFalse($membre->can('create', FactureAchat::class), $contexte->nom);
+                $this->assertFalse($membre->can('deleteAny', FactureAchat::class), $contexte->nom);
+                $this->assertThrows(
+                    fn () => app(CreerFactureAchatAction::class)->handle($membre, $fournisseur, [
+                        ['produit_id' => $produit->id, 'quantite' => 2, 'prix_unitaire_ht' => 5],
+                    ], ['date_facture' => '2026-01-15']),
+                    AuthorizationException::class,
+                );
+            });
+        }
+
+        $this->assertSame($avant, $this->instantaneDesTables('factures_achat', 'lignes_achat', 'taux_factures_achat', 'pieces_fournisseur', 'journal_audit'));
     }
 
     /**

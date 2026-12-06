@@ -1074,13 +1074,16 @@ final class ChosesAFaireDuMagasin
     /**
      * Les produits suivis au seuil d'alerte ou dessous, sans être en stock
      * négatif (voir Produit::scopeEnStockBas()) : à faire pour qui
-     * réapprovisionne (saisit ou valide les achats) ou ajuste le stock. Un
+     * réapprovisionne (saisit les achats, ce qui exige aussi de les voir,
+     * ou les valide) ou ajuste le stock. Un
      * produit seul mène à sa fiche (voir urlDuProduit()), plusieurs à la
      * liste filtrée.
      */
     private function stockBas(): ?ChoseAFaire
     {
-        $aFaire = $this->a(PermissionRegistry::FACTURE_ACHAT_CREER) || $this->a(PermissionRegistry::FACTURE_ACHAT_VALIDER) || $this->a(PermissionRegistry::PRODUIT_AJUSTER_STOCK);
+        $aFaire = ($this->a(PermissionRegistry::FACTURE_ACHAT_CREER) && $this->a(PermissionRegistry::FACTURE_ACHAT_VIEW))
+            || $this->a(PermissionRegistry::FACTURE_ACHAT_VALIDER)
+            || $this->a(PermissionRegistry::PRODUIT_AJUSTER_STOCK);
 
         if (! $this->voit(PermissionRegistry::PRODUIT_VIEW, $aFaire)) {
             return null;

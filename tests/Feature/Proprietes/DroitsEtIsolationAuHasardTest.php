@@ -153,7 +153,9 @@ class DroitsEtIsolationAuHasardTest extends TestCase
                             $this->assertSame($ouvre && in_array($voir, $autorisations, true), $compte->can('viewAny', $modele), "{$modele} : la liste dans {$autre->nom} ne suit pas la case {$voir}.");
 
                             if ($creer !== null) {
-                                $this->assertSame($ouvre && in_array($creer, $autorisations, true), $compte->can('create', $modele), "{$modele} : la création dans {$autre->nom} ne suit pas la case {$creer}.");
+                                $creationAttendue = $ouvre && in_array($creer, $autorisations, true) && ($modele !== FactureAchat::class || in_array($voir, $autorisations, true));
+
+                                $this->assertSame($creationAttendue, $compte->can('create', $modele), "{$modele} : la création dans {$autre->nom} ne suit pas la case {$creer}".($modele === FactureAchat::class ? " ni la case {$voir}" : '').'.');
                             }
                         }
 
@@ -181,7 +183,7 @@ class DroitsEtIsolationAuHasardTest extends TestCase
 
                                 $this->assertTrue(Fournisseur::query()->whereKey($fournisseur->getKey())->exists(), 'Un fournisseur de la société ne se lit pas depuis '.$autre->nom.'.');
                                 $this->assertSame($ouvre && in_array(PermissionRegistry::FOURNISSEUR_VIEW, $autorisations, true), $compte->can('view', $fournisseur), 'L\'ouverture d\'un fournisseur de la société depuis '.$autre->nom.' ne suit pas la case '.PermissionRegistry::FOURNISSEUR_VIEW.'.');
-                                $this->assertSame($ouvre && in_array(PermissionRegistry::FOURNISSEUR_UPDATE, $autorisations, true), $compte->can('update', $fournisseur), 'La modification d\'un fournisseur de la société depuis '.$autre->nom.' ne suit pas la case '.PermissionRegistry::FOURNISSEUR_UPDATE.'.');
+                                $this->assertSame($ouvre && in_array(PermissionRegistry::FOURNISSEUR_UPDATE, $autorisations, true) && in_array(PermissionRegistry::FOURNISSEUR_VIEW, $autorisations, true), $compte->can('update', $fournisseur), 'La modification d\'un fournisseur de la société depuis '.$autre->nom.' ne suit pas les cases '.PermissionRegistry::FOURNISSEUR_UPDATE.' et '.PermissionRegistry::FOURNISSEUR_VIEW.'.');
                             }
                         }
                     });

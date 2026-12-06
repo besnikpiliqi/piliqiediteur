@@ -30,6 +30,7 @@ use App\Filament\App\Resources\FactureAchatResource\Pages\ListFacturesAchat;
 use App\Filament\App\Resources\FactureAchatResource\Pages\ViewFactureAchat;
 use App\Filament\App\Resources\ProduitResource\Pages\EditProduit;
 use App\Models\User;
+use Filament\Actions\CreateAction;
 use Filament\Actions\DeleteAction;
 use Filament\Facades\Filament;
 use Filament\Forms\Components\Select;
@@ -1101,6 +1102,38 @@ class FactureAchatResourceTest extends TestCase
         Livewire::test(EditFactureAchat::class, ['record' => $factureAchat->getRouteKey()])->assertForbidden();
 
         $this->assertSame(2, $produit->fresh()->stock_quantite);
+    }
+
+    /**
+     * Créer une facture d'achat exige « voir » et « créer » les factures
+     * d'achat (décision de l'éditeur du 06/12/2026) : sans « voir », la page
+     * de création est refusée ; sans « créer », la liste n'offre pas
+     * « Nouvelle facture d'achat » et la page est refusée ; avec les deux,
+     * la liste l'offre et la page s'ouvre. Rien n'est écrit par les refus.
+     */
+    public function test_creer_une_facture_d_achat_exige_de_voir_et_de_creer(): void
+    {
+        $magasin = $this->ouvrirUneSociete(['nom' => 'Ma Boutique']);
+        $sansVoir = $this->membre($magasin, RoleMagasin::Vendeur, [PermissionRegistry::FACTURE_ACHAT_CREER]);
+        $voirSeulement = $this->membre($magasin, RoleMagasin::Vendeur, [PermissionRegistry::FACTURE_ACHAT_VIEW]);
+        $complet = $this->membre($magasin, RoleMagasin::Vendeur, [PermissionRegistry::FACTURE_ACHAT_VIEW, PermissionRegistry::FACTURE_ACHAT_CREER]);
+
+        $this->actingAs($sansVoir);
+        Filament::setTenant($magasin);
+        Livewire::test(ListFacturesAchat::class)->assertForbidden();
+        Livewire::test(CreateFactureAchat::class)->assertForbidden();
+
+        $this->actingAs($voirSeulement);
+        Filament::setTenant($magasin);
+        Livewire::test(ListFacturesAchat::class)->assertSuccessful()->assertActionHidden(CreateAction::class);
+        Livewire::test(CreateFactureAchat::class)->assertForbidden();
+
+        $this->actingAs($complet);
+        Filament::setTenant($magasin);
+        Livewire::test(ListFacturesAchat::class)->assertSuccessful()->assertActionVisible(CreateAction::class);
+        Livewire::test(CreateFactureAchat::class)->assertSuccessful();
+
+        $this->assertSame(0, FactureAchat::query()->count());
     }
 
     /**

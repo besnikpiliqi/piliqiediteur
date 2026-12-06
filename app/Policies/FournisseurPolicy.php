@@ -18,6 +18,8 @@ use App\Models\User;
  *   MagasinPolicy::appartientALaSocieteDuMagasinActif()), les droits du
  *   compte se lisent dans ce magasin, il crée et modifie la fiche, et
  *   jamais il ne l'archive ni ne la restaure : seule la société archive
+ *   (décision de l'éditeur du 06/12/2026) ; modifier la fiche exige
+ *   « Fournisseurs : voir » en plus de « Fournisseurs : modifier »
  *   (décision de l'éditeur du 06/12/2026) ;
  * - l'espace de la société, sans magasin actif : la fiche est de cette
  *   société, que le compte administre (le propriétaire, ou
@@ -67,11 +69,17 @@ class FournisseurPolicy extends MagasinPolicy
     /**
      * La première question que pose la modification d'une fiche à son
      * auteur relu sous verrou, avant de relire la fiche ; la fiche, relue,
-     * repasse ensuite par update() (voir ModifierUneFicheAction).
+     * repasse ensuite par update() (voir ModifierUneFicheAction). Dans un
+     * magasin, « Fournisseurs : modifier » ne suffit pas : il faut aussi
+     * « Fournisseurs : voir » (décision de l'éditeur du 06/12/2026), pour
+     * le compte de la société comme pour celui d'un cabinet à qui le client
+     * accorde l'une sans l'autre ; l'espace de la société passe par
+     * « Gérer les fournisseurs de la société ».
      */
     public function updateAny(User $user): bool
     {
-        return $this->gereLesFournisseursDeLaSociete($user) || $user->can(PermissionRegistry::FOURNISSEUR_UPDATE);
+        return $this->gereLesFournisseursDeLaSociete($user)
+            || ($user->can(PermissionRegistry::FOURNISSEUR_VIEW) && $user->can(PermissionRegistry::FOURNISSEUR_UPDATE));
     }
 
     /**

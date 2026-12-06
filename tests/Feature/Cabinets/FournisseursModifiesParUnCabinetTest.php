@@ -222,6 +222,41 @@ class FournisseursModifiesParUnCabinetTest extends TestCase
     }
 
     /**
+     * Le client peut accorder « Fournisseurs : modifier » sans « Fournisseurs :
+     * voir » (la base ne lie pas ces deux cases) : dans un magasin, modifier
+     * une fiche exige les deux (décision de l'éditeur du 06/12/2026), donc
+     * le compte ne modifie rien, updateAny et update sont refusés dans
+     * chaque magasin, et l'action refuse avec le message des droits sans
+     * rien écrire, ni la fiche ni le journal d'audit.
+     */
+    #[DataProvider('lesComptesDUnCabinetOuDeLaSociete')]
+    public function test_avec_la_modification_sans_la_consultation_le_compte_ne_modifie_aucune_fiche(string $mode): void
+    {
+        $monde = $this->monde($mode, array_values(array_diff($this->avecLaModification(), [PermissionRegistry::FOURNISSEUR_VIEW])));
+        $lue = $this->lue($monde['lyon1'], $monde['fiche']);
+        $avant = $this->instantane();
+
+        foreach (['Lyon 1' => $monde['lyon1'], 'Lyon 2' => $monde['lyon2']] as $nom => $magasin) {
+            $this->assertFalse($this->peut($monde['compte'], $magasin, 'updateAny', Fournisseur::class), "{$nom} : updateAny");
+            $this->assertFalse($this->peut($monde['compte'], $magasin, 'update', $monde['fiche']), "{$nom} : update");
+            $this->assertFalse($this->peut($monde['compte'], $magasin, 'view', $monde['fiche']), "{$nom} : view");
+            $this->assertThrows(
+                fn (): Fournisseur => $this->fournisseurModifiePar($monde['compte'], $magasin, $monde['fiche'], ['telephone' => '0400000000']),
+                AuthorizationException::class,
+                LecteurDesDroits::REFUS,
+            );
+            $this->assertThrows(
+                fn (): mixed => app(TenantContext::class)->runAs($magasin, fn (): mixed => app(ModifierUneFicheAction::class)->handle($monde['compte'], Fournisseur::query()->findOrFail($monde['fiche']->id), $lue, ['telephone' => '0400000000'])),
+                AuthorizationException::class,
+                LecteurDesDroits::REFUS,
+            );
+        }
+
+        $this->assertSame($avant, $this->instantane());
+        $this->assertSame('0100000000', $this->chargee($monde['lyon1'], $monde['fiche']->id)->telephone);
+    }
+
+    /**
      * Archiver, restaurer et supprimer une fiche ne sont jamais permis
      * depuis un magasin à un compte d'un cabinet ou à un expert-comptable
      * déclaré, même quand le client leur accorde toutes les autorisations

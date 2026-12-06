@@ -1549,6 +1549,16 @@ return [
                 'tests/Browser/Parcours/FournisseursDeLaSocieteTest.php › le tri par nom de la liste des fournisseurs d’un magasin : croissant, puis décroissant',
             ],
         ],
+        'fiches.modifier-un-fournisseur-exige-de-le-voir' => [
+            'puce' => 'Clients, produits, fournisseurs',
+            'regle' => 'Dans un magasin, modifier une fiche de fournisseur exige « Fournisseurs : modifier » et aussi « Fournisseurs : voir » (décision du 06/12/2026), pour un compte de la société comme pour un compte d\'un cabinet ou un expert-comptable de la société à qui le client accorde l\'une sans l\'autre ; l\'action qui relit l\'auteur sous verrou refuse sans rien écrire ; la règle ne vaut que dans le magasin où le compte a ces cases, jamais dans un autre magasin ni pour la fiche d\'une autre société ; l\'espace de la société passe toujours par « Gérer les fournisseurs de la société ».',
+            'tests' => [
+                'tests/Feature/Authorization/FournisseurPolicyTest.php::test_modifier_une_fiche_dans_un_magasin_exige_de_voir_et_de_modifier',
+                'tests/Feature/Authorization/FournisseurPolicyTest.php::test_voir_et_modifier_dans_un_magasin_ne_modifient_rien_ailleurs',
+                'tests/Feature/Cabinets/FournisseursModifiesParUnCabinetTest.php::test_avec_la_modification_sans_la_consultation_le_compte_ne_modifie_aucune_fiche',
+                'tests/Feature/Proprietes/DroitsEtIsolationAuHasardTest.php::test_un_compte_tire_au_hasard_ne_sort_jamais_de_son_magasin_ni_de_ses_droits',
+            ],
+        ],
         'fiches.fournisseur-archive' => [
             'puce' => 'Clients, produits, fournisseurs',
             'regle' => 'Un fournisseur archivé n\'est plus proposé dans aucun magasin ni montré dans leur panneau, reste lisible sur ses anciens documents et modifiable dans l\'espace de la société, où il reste archivé ; un achat en brouillon chez lui ne se valide plus avant sa restauration, avec une alerte claire qui ne nomme personne.',
@@ -2512,6 +2522,17 @@ return [
                 'tests/Feature/Filament/FactureAchatResourceTest.php::test_le_fournisseur_d_une_autre_societe_est_refuse_a_la_modification',
                 'tests/Feature/Filament/NouveauFournisseurDepuisUnAchatTest.php::test_qui_peut_creer_un_fournisseur_le_cree_depuis_la_facture_d_achat_et_il_est_choisi',
                 'tests/Feature/Achats/FactureAchatArchivageConcurrenceTest.php::test_l_archivage_du_fournisseur_attend_la_fin_du_geste_qui_lui_rattache_ses_produits',
+            ],
+        ],
+        'achats.creer-une-facture-d-achat-exige-de-la-voir' => [
+            'puce' => 'Achats et stock',
+            'regle' => 'Créer une facture d\'achat exige « Factures d\'achat : créer » et aussi « Factures d\'achat : voir » (décision du 06/12/2026) : la policy (création et suppression en masse des brouillons), la page de création, le bouton « Nouvelle facture d\'achat » et l\'action qui relit l\'auteur sous verrou la suivent, sans rien écrire quand elle refuse, jamais dans un autre magasin ni une autre société ; « Réapprovisionner », dans l\'« À faire » du stock bas, ne se propose qu\'à qui a ces deux cases (ou valide les achats ou ajuste le stock).',
+            'tests' => [
+                'tests/Feature/Authorization/FactureAchatPolicyTest.php::test_creer_une_facture_d_achat_exige_de_voir_et_de_creer',
+                'tests/Feature/Authorization/FactureAchatPolicyTest.php::test_voir_et_creer_dans_un_magasin_ne_creent_rien_ailleurs',
+                'tests/Feature/Filament/FactureAchatResourceTest.php::test_creer_une_facture_d_achat_exige_de_voir_et_de_creer',
+                'tests/Feature/Filament/AFaireDuMagasinTest.php::test_reapprovisionner_exige_de_creer_et_de_voir_les_factures_d_achat',
+                'tests/Feature/Proprietes/DroitsEtIsolationAuHasardTest.php::test_un_compte_tire_au_hasard_ne_sort_jamais_de_son_magasin_ni_de_ses_droits',
             ],
         ],
         'achats.une-ligne-par-produit' => [
@@ -7600,6 +7621,10 @@ return [
             'SEMIS-ARRET-06-12' => [
                 'decision' => 'Le semis est arrêté : aucun lot ne crée ni ne met à jour le semis, la tâche « Semis complet » de la CI ne tourne qu\'à la main, et le code du semis reste tel quel ; la vérification de l\'isolation de toute la base reste, tenue à jour par chaque lot qui crée ou change une table.',
                 'hors_logiciel' => 'Façon de travailler : le point 6 du protocole de rigueur ne demande plus de semer chaque cas.',
+            ],
+            'VOIR-EXIGE-06-12' => [
+                'decision' => 'Dans un magasin, modifier une fiche de fournisseur exige aussi « Fournisseurs : voir », et créer une facture d\'achat exige aussi « Factures d\'achat : voir » ; rien ne change dans l\'espace de la société, où le propriétaire et l\'administrateur coché « Gérer les fournisseurs de la société » passent par leur propre autorisation, ni dans les écrans des cases.',
+                'regles' => ['fiches.modifier-un-fournisseur-exige-de-le-voir', 'achats.creer-une-facture-d-achat-exige-de-la-voir'],
             ],
             'FOURNISSEURS-SOCIETE-06-12' => [
                 'decision' => 'Les fournisseurs sont ceux de la société, jamais d\'un magasin : le fournisseur facture la société, qui fait livrer l\'achat à un magasin ; ils se proposent d\'eux-mêmes dans chaque magasin, toute personne autorisée à gérer les fournisseurs dans un magasin crée et modifie la fiche pour toute la société, au journal d\'audit, le SIRET est unique dans la société, et la fiche ne montre dans un magasin que ses propres achats et avoirs fournisseur. La plateforme agréée reste liée à la société, chaque magasin avec son adresse de réception SIREN_SIRET. Produits, stock, coût moyen et prix de vente restent ceux de chaque magasin. Une société sans magasin n\'a aucune fiche de fournisseur, et ses charges nomment leur fournisseur en texte libre.',

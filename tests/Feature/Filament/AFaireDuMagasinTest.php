@@ -392,6 +392,30 @@ class AFaireDuMagasinTest extends TestCase
     }
 
     /**
+     * « Réapprovisionner » se propose à qui saisit les achats, c'est-à-dire
+     * qui a « Factures d'achat : créer » et aussi « Factures d'achat : voir »
+     * (décision de l'éditeur du 06/12/2026) : un vendeur qui voit les
+     * produits et n'a que « créer » ne reçoit pas le stock bas, qu'il ne
+     * pourrait pas traiter ; avec « voir » en plus, le bouton est celui du
+     * geste, et le responsable du magasin l'a toujours.
+     */
+    public function test_reapprovisionner_exige_de_creer_et_de_voir_les_factures_d_achat(): void
+    {
+        $magasin = $this->magasin();
+        $responsable = self::responsableDeTest($magasin);
+        $bas = Produit::factory()->create(['nom' => 'Chargeur', 'suivi_stock' => true, 'seuil_alerte' => 5]);
+        $this->recevoir($responsable, $bas, 3);
+        $sansVoir = $this->membre($magasin, RoleMagasin::Vendeur, [PermissionRegistry::PRODUIT_VIEW, PermissionRegistry::FACTURE_ACHAT_CREER]);
+        $avecVoir = $this->membre($magasin, RoleMagasin::Vendeur, [PermissionRegistry::PRODUIT_VIEW, PermissionRegistry::FACTURE_ACHAT_CREER, PermissionRegistry::FACTURE_ACHAT_VIEW]);
+        $voirSeulement = $this->membre($magasin, RoleMagasin::Vendeur, [PermissionRegistry::PRODUIT_VIEW, PermissionRegistry::FACTURE_ACHAT_VIEW]);
+
+        $this->assertNull($this->chose($sansVoir, $magasin, 'stock_bas'));
+        $this->assertNull($this->chose($voirSeulement, $magasin, 'stock_bas'));
+        $this->assertSame(['Réapprovisionner', false], [$this->chose($avecVoir, $magasin, 'stock_bas')?->bouton, $this->chose($avecVoir, $magasin, 'stock_bas')?->aSurveiller]);
+        $this->assertSame('Réapprovisionner', $this->chose($responsable, $magasin, 'stock_bas')?->bouton);
+    }
+
+    /**
      * La caisse ouverte du vendeur et la journée du jour se font toutes
      * seules : en gris, après ce qui attend un geste.
      */

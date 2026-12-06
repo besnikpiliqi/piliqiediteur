@@ -25,9 +25,15 @@ class FactureAchatPolicy extends MagasinPolicy
         return $this->appartientAuMagasinActif($factureAchat) && $user->can(PermissionRegistry::FACTURE_ACHAT_VIEW);
     }
 
+    /**
+     * Créer une facture d'achat exige « Factures d'achat : créer » et aussi
+     * « Factures d'achat : voir » (décision de l'éditeur du 06/12/2026) :
+     * CreerFactureAchatAction et ModifierFactureAchatAction relisent cette
+     * question sous verrou.
+     */
     public function create(User $user): bool
     {
-        return $user->can(PermissionRegistry::FACTURE_ACHAT_CREER);
+        return $user->can(PermissionRegistry::FACTURE_ACHAT_VIEW) && $user->can(PermissionRegistry::FACTURE_ACHAT_CREER);
     }
 
     /**
@@ -87,9 +93,12 @@ class FactureAchatPolicy extends MagasinPolicy
             && $user->can(PermissionRegistry::FACTURE_ACHAT_CREER);
     }
 
+    /**
+     * Supprimer des brouillons : la règle de create().
+     */
     public function deleteAny(User $user): bool
     {
-        return $user->can(PermissionRegistry::FACTURE_ACHAT_CREER);
+        return $this->create($user);
     }
 
     public function forceDelete(User $user, FactureAchat $factureAchat): bool

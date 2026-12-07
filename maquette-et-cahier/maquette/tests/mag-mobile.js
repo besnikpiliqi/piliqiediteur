@@ -1,0 +1,19 @@
+// Le panneau d'un magasin à 390 px : aucune page ne déborde en largeur.
+const { chromium } = require('playwright');
+(async () => {
+  const b = await chromium.launch(); const page = await b.newPage({ viewport: { width: 390, height: 844 } });
+  const errs = []; page.on('pageerror', e => errs.push(e.message));
+  await page.goto('file://' + process.argv[2]); await page.waitForTimeout(400);
+  const T = ['dash', 'caisse', 'clients', 'devis', 'factures', 'avoirs', 'paiements', 'releves', 'clotures', 'ereporting', 'registre', 'dl', 'produits', 'services', 'fournisseurs', 'achats', 'avf', 'inventaire', 'coord', 'equipe', 'postes', 'pfact', 'pprix', 'prel', 'societe', 'charges'];
+  const X = [['factures', 'f5'], ['clotures', 'z2027-11-30'], ['registre', 'r40'], ['devis', 'dv1'], ['achats', 'ac0'], ['produits', 'p0'], ['ereporting', 'er2027-11-30'], ['devis', 'new'], ['factures', 'new'], ['avoirs', 'new'], ['achats', 'new']];
+  let deb = 0;
+  for (const r of T.map(t => ({ v: 'm', g: 'MTR', t })).concat(X.map(([t, x]) => ({ v: 'm', g: 'MTR', t, x })))) {
+    const w = await page.evaluate(r => { S.per = 'hperrin'; S.route.hperrin = r; S.tourOpen = false; closeModal(); render(); if (r.t === 'caisse' && A.caadd) { A.caadd({ k: 'p2' }); A.caadd({ k: 's1' }); } return document.documentElement.scrollWidth; }, r);
+    if (w > 390) { deb++; console.log(JSON.stringify(r), 'DÉBORDE ' + w); }
+    const mw = await page.evaluate(() => document.querySelector('main').getBoundingClientRect().width); if (mw < 380) { deb++; console.log(JSON.stringify(r), 'colonne étroite ' + mw); }
+  }
+  console.log(deb ? deb + ' pages débordent' : 'aucune page ne déborde');
+  await page.evaluate(() => { S.route.hperrin = { v: 'm', g: 'MTR', t: 'caisse' }; render(); });
+  await page.screenshot({ path: process.argv[3] + '/mob-caisse.png', fullPage: true });
+  console.log(errs.length ? errs.join('\n') : 'aucune erreur'); await b.close();
+})();

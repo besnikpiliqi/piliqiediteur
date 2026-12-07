@@ -12,6 +12,9 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
 
 ## Décisions de l'éditeur
 
+- Nouveau PILIQI (décision du 07/12/2026, voir CLAUDE.md) : le cabinet n'entre plus dans les magasins de son client. Il lit leurs pièces comptables dans le dossier de ce client (« Ventes et achats »), selon les huit cases du cahier.
+  - L'expert-comptable déclaré par une société suit la même règle : il garde ses comptes de la société, n'entre plus dans les magasins, a les huit mêmes cases et lit les pièces sur une page « Ventes et achats » de l'espace de la société (écran neuf, image à faire accepter).
+  - Les règles ci-dessous qui contredisent ces deux points se réécrivent dans le lot CABINET-PIECES.
 - Cabinets d'expertise comptable : un cabinet est une société PILIQI de type « Cabinet d'expertise comptable », choisi à son inscription dans le menu du type d'activité et définitif (voir « Type d'activité »).
   - Un cabinet s'inscrit et se valide comme toute société qui s'inscrit elle-même (SIREN unique, courrier recommandé).
   - Son code d'activité au répertoire Sirene doit être 69.20Z (activités comptables), contrôlé avant tout courrier ; un code absent ou d'une autre nomenclature est contrôlé par l'éditeur.

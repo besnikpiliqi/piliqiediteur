@@ -19,6 +19,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Clôture du jour :
     - L'établissement clôture sa journée par un bouton, selon les autorisations, sans jamais être bloqué par une caisse personnelle restée ouverte : la clôture du jour la ferme d'office, avec la mention « fermée automatiquement » sur son relevé, et son minuit ferme toute caisse personnelle qui ne l'a pas été.
     - Le propriétaire, un responsable ou une personne autorisée à clôturer la journée peut aussi la fermer pour le vendeur.
+    - Le bouton « Fermer ma caisse » reste toujours visible ; sans vente ni encaissement à fermer, il est grisé, avec la bulle « Aucune vente ni encaissement à fermer. » (décision du 07/12/2026).
     - La fenêtre de confirmation prévient qu'ensuite plus aucune vente n'est possible ce jour-là, et la caisse refuse toute vente jusqu'à son minuit.
     - Sans clôture manuelle, la clôture automatique le fait, passé son minuit, et les journées manquées sont rattrapées dans l'ordre.
     - Un ticket Z est produit chaque jour du calendrier, dimanches et jours de fermeture habituelle compris, à partir de la première vente de l'établissement, même à zéro, tant que l'établissement n'est pas fermé, et numéroté selon l'année de la journée clôturée. Rien n'est déclaré à l'administration pour un jour sans opération.

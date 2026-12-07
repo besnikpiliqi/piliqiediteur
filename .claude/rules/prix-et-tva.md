@@ -23,6 +23,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Arrondi du prix de vente
     - Le barème de l'établissement (Paramètres, « Prix de vente ») peut ramener ce prix à un prix rond, selon la formule que l'établissement choisit quand il coche « Arrondir le prix de vente », décochée au départ : un prix en 9 (la dizaine d'euros la plus proche, moins 1 €), l'euro le plus proche ou le multiple de 5 € le plus proche.
     - La formule se calcule sur le prix exact (le prix d'achat au dix-millième plus le bénéfice, fois 1 + TVA), jamais sur le prix déjà arrondi au centime ; le milieu monte.
+    - Ces trois formules restent celles du nouveau PILIQI (décision du 07/12/2026) ; le bouton « Essayer le barème » montre le prix obtenu avant tout enregistrement, sans rien écrire.
     - Un prix qui deviendrait 0 € (pour un prix en 9, un prix sous 5 €) reste tel quel.
   - Taux de TVA
     - Le taux de TVA se saisit librement, 20 % par défaut (8,5 % pour un établissement dont le territoire est la Guadeloupe, la Martinique ou La Réunion).

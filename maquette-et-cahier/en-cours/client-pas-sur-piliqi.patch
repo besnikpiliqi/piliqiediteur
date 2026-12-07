@@ -1,0 +1,93 @@
+--- a/maquette/demo/app-fin4.js	2026-12-07 20:51:07.026392080 +0000
++++ b/maquette/demo/app-fin4.js	2026-12-07 20:51:07.055592416 +0000
+@@ -37,7 +37,7 @@
+ 
+ /* ------------------------------------------------------------------ dossiers créés dans la démo */
+ const NLIST = () => Object.keys(S.newd || {});
+-function regNew() { S.newd = S.newd || {}; S.onb = S.onb || {}; for (const [k, v] of Object.entries(S.newd)) { if (!DOS[k] || !DOS[k].onb) DOS[k] = v; if (!S.onb[k]) S.onb[k] = { mand: {} }; if (!S.L[k]) S.L[k] = { st: 'autonome', sh: {} }; } }
++function regNew() { S.newd = S.newd || {}; S.onb = S.onb || {}; for (const [k, v] of Object.entries(S.newd)) { if (!DOS[k] || !DOS[k].onb) DOS[k] = v; if (!S.onb[k]) S.onb[k] = { mand: {} }; if (!S.L[k]) S.L[k] = { st: 'hors', sh: {} }; } }
+ /* enregistre aussitôt l'état quand la page se ferme ou se recharge (l'enregistrement normal est différé) */
+ window.addEventListener('pagehide', () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* stockage indisponible */ } });
+ const tvaRes = (tva, ca) => tva === 'auto' ? (ca > 100000000 ? 'M' : 'T') : tva;
+@@ -92,12 +92,14 @@
+     <div class="fg2"><label class="fl"><span>Dénomination</span><input name="nom" required></label><label class="fl"><span>Forme juridique</span><input name="forme" required></label>
+     <label class="fl"><span>SIREN</span><input name="siren" inputmode="numeric" required></label><label class="fl"><span>Activité (code NAF)</span><input name="ape"></label>
+     <label class="fl"><span>Siège</span><input name="adr"></label><label class="fl"><span>Date de création</span><input type="date" name="cre" value="2027-11-22" max="${TODAY}"></label>
+-    <label class="fl"><span>Dirigeant</span><input name="dir" placeholder="Initiale et nom"></label><label class="fl"><span>Qualité</span><input name="q2" placeholder="président, gérant…"></label></div>
++    <label class="fl"><span>Dirigeant</span><input name="dir" placeholder="Initiale et nom"></label><label class="fl"><span>Qualité</span><input name="q2" placeholder="président, gérant…"></label>
++    <label class="fl"><span>E-mail du dirigeant</span><input name="email" type="email" autocomplete="off" placeholder="adresse@exemple.fr"></label><label class="fl"><span>Téléphone</span><input name="tel" type="tel" autocomplete="off"></label></div>
+     <div class="nsec"><b>2</b> Le type de dossier</div>
+     <label class="fl"><span>Type</span><select name="ty" data-c="nctype">${Object.entries(NTY).map(([k, t]) => `<option value="${k}">${esc(t.l)} · ${esc(t.s)}</option>`).join('')}</select></label>
+     <div class="fg2"><label class="fl"><span>Chiffre d’affaires ou recettes annuels (€)</span><input name="ca" inputmode="decimal" value="120 000"></label><label class="fl"><span>Salariés</span><input name="eff" type="number" min="0" value="0"></label>
+     <label class="fl"><span>TVA</span><select name="tva">${opt(TVAL, 'auto')}</select></label><label class="fl"><span>Paie</span><select name="paie">${opt(PAIEL, 'none')}</select></label>
+-    <label class="fl"><span>Origine du dossier</span><select name="orig">${opt(ORIGL, 'creation')}</select></label><label class="fl"><span>Espace Piliqi du client</span><select name="lk"><option value="inv">Inviter le client dès la création</option><option value="none">Plus tard</option></select></label></div>
++    <label class="fl"><span>Origine du dossier</span><select name="orig">${opt(ORIGL, 'creation')}</select></label><label class="fl"><span>Activité dans PILIQI${bulleInfo(AIDE_ACTIVITE_PILIQI, 'l’activité dans PILIQI')}</span><select name="typ">${Object.entries(TYPES_PILIQI).map(([k, t]) => `<option value="${k}"${k === 'commerce' ? '' : ' selected'}>${esc(t.l)}</option>`).join('')}</select></label>
++    <label class="fl"><span>Compte PILIQI du client${bulleInfo(AIDE_COMPTE_PILIQI, 'le compte PILIQI du client')}</span><select name="lk"><option value="hors">Pas maintenant : le cabinet travaille par le SIREN</option><option value="inv">Inviter le dirigeant par e-mail dès la création</option></select></label></div>
+     <div class="nsec"><b>3</b> La mission</div>
+     <div class="ckl">${Object.entries(MISL).map(([k, l]) => `<label class="ck"><input type="checkbox" name="m_${k}"${NTY.is.m.includes(k) ? ' checked' : ''}> ${esc(l)}</label>`).join('')}</div>
+     <div class="fg2"><label class="fl"><span>Chef de mission</span><select name="cm">${team('cm', 'paul')}</select></label><label class="fl"><span>Comptable au quotidien</span><select name="col">${team('col', 'ines')}</select></label></div>
+@@ -109,7 +111,7 @@
+   const ty = g('ty', 'is'), m = {};
+   for (const k of Object.keys(MISL)) m[k] = f ? !!g('m_' + k, false) : NTY.is.m.includes(k);
+   return { ty, nom: g('nom', ''), forme: g('forme', ''), siren: g('siren', ''), ape: g('ape', ''), adr: g('adr', ''), cre: g('cre', '2027-11-22'), dir: g('dir', ''), q: g('q2', ''),
+-    ca: Math.max(0, pc2(g('ca', '120000')) || 0), eff: +g('eff', 0) || 0, tva: g('tva', 'auto'), paie: g('paie', 'none'), orig: g('orig', 'creation'), lk: g('lk', 'inv'), m, cm: g('cm', 'paul'), col: g('col', 'ines') };
++    ca: Math.max(0, pc2(g('ca', '120000')) || 0), eff: +g('eff', 0) || 0, tva: g('tva', 'auto'), paie: g('paie', 'none'), orig: g('orig', 'creation'), lk: g('lk', 'hors'), email: g('email', '').trim().toLowerCase(), tel: g('tel', '').trim(), typ: g('typ', 'services'), m, cm: g('cm', 'paul'), col: g('col', 'ines') };
+ }
+ function ncPreview(v) {
+   const T = NTY[v.ty], tv = tvaRes(v.tva, v.ca), hon = honProp(v), ex = exOf(v);
+@@ -151,6 +153,17 @@
+   if (!x) return toast('Aucune entreprise trouvée dans l’annuaire de démonstration : complétez les champs à la main.', 'warn');
+   ncFill(x);
+ };
++/* le dossier d'un client : ce que le cabinet sait de lui, qu'il soit ou non sur PILIQI */
++function dossierDepuis(v, d, created, by, color) {
++  const T = NTY[v.ty], tv = tvaRes(v.tva, v.ca), ex = exOf(v), dx = DIRX.find(x => x.siren === v.siren);
++  const mis = Object.keys(MISL).filter(k => v.m[k]), hon = honProp(v);
++  const nom = v.nom.trim(), court = dx ? dx.court : nom.replace(/^(SAS|SASU|SARL|EURL|SCI|SELARL|EI|SA)\s+/i, '').slice(0, 26);
++  const D = { id: d, onb: 1, ty: v.ty, nom, court, forme: v.forme.trim(), siren: v.siren.trim(), ape: v.ape.trim(), adr: v.adr.trim(), cre: v.cre, dirn: v.dir.trim(), dirq: v.q.trim(), email: v.email || '', tel: v.tel || '', typ: v.typ || 'services',
++    act: dx ? dx.act : T.l, ca: v.ca, eff: v.eff, tva: tv, paie: v.eff > 0 ? v.paie : 'none', orig: v.orig, m: mis, mission: mis.map(k => MISL[k]), hon, honTxt: eur0(hon) + ' HT par mois', ex: ex.tx,
++    regime: T.imp + ' · ' + T.cat + ' · TVA : ' + lcf(TVAL[tv]), kind: 'new', team: { ec: 'claire', cm: v.cm, col: v.col }, budget: Math.round(hon * 12 / 9000), temps: 0,
++    color, created, by };
++  return D;
++}
+ F.newcli = (fd_, f) => {
+   const v = ncVals(f);
+   if (!v.nom.trim() || !v.siren.trim()) throw new Error('Indiquez au moins la dénomination et le SIREN.');
+@@ -160,22 +173,19 @@
+   if (!sirenOk(sn)) throw new Error('SIREN invalide : il faut 9 chiffres avec une clé de contrôle exacte. Vérifiez la saisie ou cherchez l’entreprise dans l’annuaire.');
+   if (!/^\d{4}-\d{2}-\d{2}$/.test(v.cre) || v.cre > TODAY) throw new Error('Indiquez une date de création passée, au plus tard le ' + fd(TODAY) + '.');
+   if (!/^\d+([.,]\d{1,2})?$/.test(String(f.elements.ca.value).replace(/[\s€]/g, ''))) throw new Error('Indiquez le chiffre d’affaires annuel en euros, sans signe moins (par exemple 120 000).');
++  if (v.email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v.email)) throw new Error('Saisissez une adresse e-mail valide pour le dirigeant, ou laissez le champ vide.');
++  if (v.lk === 'inv' && !v.email) throw new Error('Pour inviter le dirigeant dès la création, saisissez son adresse e-mail.');
+   if (v.tva === 'F' && v.ca > frLim(v.ty)) throw new Error('La franchise en base de TVA n’est possible que jusqu’à ' + eur0(frLim(v.ty)) + (frLim(v.ty) > 3750000 ? ' de chiffre d’affaires (ventes)' : ' de recettes (prestations de services)') + ' : choisissez « Automatique » ou une CA3.');
+   S.newd = S.newd || {}; S.onb = S.onb || {};
+   const used = new Set(DLIST.concat(NLIST()));
+   let n = 715; while (used.has(String(n).padStart(4, '0'))) n++;
+-  const d = String(n).padStart(4, '0'), T = NTY[v.ty], tv = tvaRes(v.tva, v.ca), ex = exOf(v), dx = DIRX.find(x => x.siren === v.siren);
+-  const mis = Object.keys(MISL).filter(k => v.m[k]), hon = honProp(v);
+-  const nom = v.nom.trim(), court = dx ? dx.court : nom.replace(/^(SAS|SASU|SARL|EURL|SCI|SELARL|EI|SA)\s+/i, '').slice(0, 26);
+-  const D = { id: d, onb: 1, ty: v.ty, nom, court, forme: v.forme.trim(), siren: v.siren.trim(), ape: v.ape.trim(), adr: v.adr.trim(), cre: v.cre, dirn: v.dir.trim(), dirq: v.q.trim(),
+-    act: dx ? dx.act : T.l, ca: v.ca, eff: v.eff, tva: tv, paie: v.eff > 0 ? v.paie : 'none', orig: v.orig, m: mis, mission: mis.map(k => MISL[k]), hon, honTxt: eur0(hon) + ' HT par mois', ex: ex.tx,
+-    regime: T.imp + ' · ' + T.cat + ' · TVA : ' + lcf(TVAL[tv]), kind: 'new', team: { ec: 'claire', cm: v.cm, col: v.col }, budget: Math.round(hon * 12 / 9000), temps: 0,
+-    color: NCOL[NLIST().length % NCOL.length], created: stamp(), by: S.per };
++  const d = String(n).padStart(4, '0'), T = NTY[v.ty], nom = v.nom.trim();
++  const D = dossierDepuis(v, d, stamp(), S.per, NCOL[NLIST().length % NCOL.length]);
+   S.newd[d] = D; DOS[d] = D;
+   S.onb[d] = { lcb: null, lm: 0, conf: 0, fec: 0, mand: {}, bank: 0 };
+-  S.L[d] = v.lk === 'inv' ? { st: 'inv', invAt: stamp(), invBy: S.per, sh: {} } : { st: 'autonome', sh: {} };
++  S.L[d] = { st: 'hors', sh: {} };
+   logA(d, 'a créé le dossier ' + d + ' · ' + nom + ' (' + lcf(T.l) + ')');
+-  if (v.lk === 'inv') logA(d, 'a invité ' + (v.dir || 'le dirigeant') + ' à relier son espace Piliqi');
++  if (v.lk === 'inv') envoyerInvitationPiliqi(d, v.email);
+   closeModal(); toast('Dossier <b>' + d + '</b> créé : plan comptable, journaux, TVA et échéancier sont prêts', 'ok');
+   go({ v: 'dos', d, t: 'onb' });
+ };
+@@ -294,6 +304,8 @@
+   const kvl = R => `<ul class="kv">${R.filter(Boolean).map(([k, v]) => `<li><span>${k}</span><span>${v}</span></li>`).join('')}</ul>`;
+   const ident = kvl([['Dénomination', `<b>${esc(D.nom)}</b>`], ['Forme', esc(J ? J.forme + ' au capital de ' + J.cap : D.forme)], ['SIREN', `<span class="mono">${esc(D.siren)}</span>`], ['Activité', esc(D.ape)], ['Siège', esc(D.adr)],
+     D.cre ? ['Création', fd(D.cre)] : null, ['Dirigeant', esc(J ? J.dir : N ? (D.dirn + (D.dirq ? ', ' + D.dirq : '')) : dirP ? dirP.n + ', ' + (D.kind === 'bnc' ? 'titulaire' : 'dirigeant') : '—')],
++    N && D.email ? ['E-mail du dirigeant', esc(D.email)] : null, N && D.tel ? ['Téléphone', esc(D.tel)] : null,
++    N && D.typ && TYPES_PILIQI[D.typ] ? ['Activité dans PILIQI', esc(TYPES_PILIQI[D.typ].l) + (L.st === 'liee' ? '' : ' <small class="muted">(proposée au client)</small>')] : null,
+     J ? ['Associés', esc(J.ass)] : null, (MAGS[d] || []).length ? ['Établissements', esc(MAGS[d].map(m => m[1]).join(' · '))] : null]);
+   const tva = N ? TVAL[D.tva] : D.kind === 'is' ? 'CA3 ' + (D.tvaPer === 'T' ? 'trimestrielle' : 'mensuelle') + ' · échéance le ' + D.tvaDay + ' du mois' : 'Exonérée (soins médicaux, art. L. 213-98 du CIBS)';
+   const fisc = kvl([['Régime', esc(N ? NTY[D.ty].imp + ' · ' + NTY[D.ty].cat : D.kind === 'bnc' ? 'Impôt sur le revenu · BNC, déclaration contrôlée' : 'Impôt sur les sociétés · BIC')], ['TVA', esc(tva)], ['Exercice', esc(D.ex)], ['Déclaration annuelle', esc(N ? NDECL[D.ty] : D.kind === 'bnc' ? 'Déclaration 2035 et annexes' : 'Liasse 2065 et annexes')],

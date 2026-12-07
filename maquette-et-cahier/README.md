@@ -20,7 +20,7 @@ Ce dossier ne change aucun fichier de PILIQI. La branche `claude/sauvegarde-maqu
    - [société](modeles/GALERIE-societe.md)
    - [cabinet](modeles/GALERIE-cabinet.md)
 2. Lire [COMPTES.md](COMPTES.md) : la logique des rôles (propriétaire, administrateurs, responsable, vendeur, chaque rôle du cabinet, dirigeant sans magasin). Elle renvoie à une page par compte, avec son menu exact et chaque écran tel qu'il le voit.
-3. Lire [ETAT.md](ETAT.md) : ce qui est fait et ce qui reste à faire.
+3. Lire [ETAT.md](ETAT.md) : ce qui est fait et ce qui reste à faire. Le travail commencé et pas fini est dans [en-cours/](en-cours/CLIENT-PAS-SUR-PILIQI.md).
 4. Lire [REPRODUIRE.md](REPRODUIRE.md) : comment obtenir dans PILIQI des écrans identiques à la maquette.
 5. Garder sous la main [ECRANS.md](ECRANS.md) (la liste des écrans, avec leur route et qui y a accès), puis le cahier.
 
@@ -31,6 +31,7 @@ maquette-et-cahier/
 ├── REPRODUIRE.md             comment construire des écrans identiques : méthode, équivalents Filament, couleurs
 ├── COMPTES.md               la logique des rôles et les 17 comptes de la maquette
 ├── ECRANS.md                 les 229 écrans : titre, image, personne, route, accès
+├── en-cours/                 travail commencé, pas fini : le client pas sur PILIQI (décision et correctif)
 ├── modeles/                  les images modèles
 │   ├── GALERIE-magasin.md, GALERIE-societe.md, GALERIE-cabinet.md   chaque écran en image (version 31)
 │   ├── ecrans/               les captures de la version 31 : ordinateur (1440 px) et téléphone (390 px) pour le magasin

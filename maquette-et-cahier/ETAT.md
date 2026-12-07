@@ -136,10 +136,14 @@ La suite complète (`run-all.sh`) est verte :
     python3 outils/en-webp.py /tmp/png .. 78
     ```
 
-### Questions ouvertes au propriétaire
+### Réponses du propriétaire (7 décembre 2026)
 
-12. **Les clients sans magasin.** Comment le cabinet travaille-t-il pour un client qui n'a pas de magasin dans PILIQI ? Piste : pièces déposées et relevés bancaires, à la place de « Ventes et achats ».
-13. **L'export CSV d'un journal.** Faut-il une autorisation de téléchargement à part ? Aujourd'hui, l'export s'écrit au journal d'audit du client avec le compte du cabinet qui l'a fait (Partie 3).
+12. **Les clients qui ne sont pas sur PILIQI.** Le cabinet travaille pour son client même s'il n'est pas sur PILIQI, par son SIREN, avec les coordonnées qu'il a saisies. Si la société vient un jour, ou si le cabinet l'invite, le cabinet lui envoie une invitation par e-mail ; le client clique sur le lien et active son compte, avec ses coordonnées déjà remplies. **Travail commencé, pas fini** : voir [en-cours/CLIENT-PAS-SUR-PILIQI.md](en-cours/CLIENT-PAS-SUR-PILIQI.md).
+13. **L'export CSV d'un journal.** Non : pas d'autorisation à part. Il reste écrit au journal d'audit du client, avec le compte du cabinet qui l'a fait. À reporter dans la Partie 3 de l'onglet « Base de données ».
+
+### Question ouverte
+
+- Pour le client invité, le type d'activité proposé par le cabinet peut-il être présélectionné sur la page d'activation ? Aujourd'hui, PILIQI n'en présélectionne aucun.
 
 ### Avis de professionnels attendus
 

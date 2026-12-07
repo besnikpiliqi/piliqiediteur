@@ -141,10 +141,8 @@ La suite complète (`run-all.sh`) est verte :
 12. **Les clients qui ne sont pas sur PILIQI.** Le cabinet travaille pour son client même s'il n'est pas sur PILIQI, par son SIREN, avec les coordonnées qu'il a saisies. Si la société vient un jour, ou si le cabinet l'invite, le cabinet lui envoie une invitation par e-mail ; le client clique sur le lien et active son compte, avec ses coordonnées déjà remplies. **Travail commencé, pas fini** : voir [en-cours/CLIENT-PAS-SUR-PILIQI.md](en-cours/CLIENT-PAS-SUR-PILIQI.md).
 13. **L'export CSV d'un journal.** Non : pas d'autorisation à part. Il reste écrit au journal d'audit du client, avec le compte du cabinet qui l'a fait. À reporter dans la Partie 3 de l'onglet « Base de données ».
 
-### Question ouverte
-
-- Pour le client invité, le type d'activité proposé par le cabinet peut-il être présélectionné sur la page d'activation ? Aujourd'hui, PILIQI n'en présélectionne aucun.
+14. **Ce que le client invité remplit.** Rien d'autre que son mot de passe : le comptable a déjà tout choisi, y compris le type d'activité dans PILIQI. Le client ouvre son compte avec son adresse e-mail (celle de l'invitation) et son mot de passe.
 
 ### Avis de professionnels attendus
 
-14. LP1, LP2 et LP3 (onglet 4). Une réponse passe avant la décision prise, et se reporte dans la maquette et dans le code.
+15. LP1, LP2 et LP3 (onglet 4). Une réponse passe avant la décision prise, et se reporte dans la maquette et dans le code.

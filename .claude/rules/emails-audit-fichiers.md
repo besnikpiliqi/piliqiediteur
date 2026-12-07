@@ -16,7 +16,6 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Les relances automatiques ne partent qu'aux clients professionnels, sauf si le magasin coche « Relancer aussi les particuliers » ; une relance à un particulier ne parle jamais de pénalités de retard ni de l'indemnité forfaitaire de 40 €.
   - Les alertes de stock bas ou négatif vont au propriétaire de la société, aux responsables du magasin et à toute autre personne qui a accès au magasin et y est autorisée à gérer le stock (administrateurs, vendeurs et observateurs), jamais à un compte d'un cabinet.
   - Un envoi d'e-mail raté repart aussitôt, puis 30 secondes et 2 minutes plus tard ; sa cause se dit en clair et l'expéditeur est prévenu.
-  - Aucun e-mail ne part du site de démonstration. Seul le site réel envoie le lien de la démonstration, à l'adresse de connexion confirmée du propriétaire.
 
 - Journal d'audit : les opérations importantes (factures, paiements, autorisations, liens avec un cabinet, procédures, réglages de la société et paramètres des magasins) s'inscrivent au journal d'audit de la société.
   - Il est en ajout seul, chaîné par magasin et par société et protégé contre toute modification, consultable par le propriétaire seul.

@@ -3,39 +3,35 @@ paths:
   - "**/*{Demonstration,Demo}*"
   - "**/*{Demonstration,Demo}*/**"
 ---
-# Copie de démonstration
+# Démonstration publique : la maquette
 
 Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce thème s'ajoute ici, courte et claire, sans la discussion qui l'a amenée.
 
 ## Façon de travailler
 
-- Démonstrations : seulement à la demande de l'éditeur, ni montrer le logiciel qui tourne, ni travail sur le site de démonstration. Le code de la démonstration reste tel quel ; la tâche « Bases modèles de la démonstration » de la CI ne tourne qu'à la main.
+- Montrer PILIQI qui tourne : seulement à la demande de l'éditeur.
+- La maquette de travail (branche `claude/sauvegarde-maquette-cahier`, publiée à un lien privé) n'est montrée qu'à l'éditeur.
 
 ## Décisions de l'éditeur
 
-- Copie de démonstration : une base PostgreSQL par copie.
-  - Une société modèle fictive par type d'activité (« Commerce ou atelier », « Services, sans vente d'articles », « Cabinet d'expertise comptable »), remplie par le semis (vraies actions, fournisseurs factices) avec les cas de son type. Chaque nuit, le site de démonstration refait ces trois bases modèles, et seulement elles, jamais une copie ; chacune ne sert qu'avec zéro problème d'isolation et son registre fiscal vérifié.
-  - Une base modèle ne contient jamais une société qu'aucun compte de la copie ne peut ouvrir : Maison Ferrand seule (avec son magasin de Fort-de-France, à l'heure et aux taux de la Martinique), Conseil Vasseur seule, ou le cabinet Martin et ses clients, qui ne s'ouvrent que depuis son espace. Un geste qui relie deux sociétés de types différents y devient son équivalent dans une seule société (Maison Ferrand y déclare son expert-comptable au lieu d'être liée au cabinet).
-  - Chaque société d'une base modèle a son régime de TVA et sa réponse au crédit de TVA de départ ; Maison Ferrand montre un crédit reporté : aucune étape de la TVA ne bloque une démonstration.
-  - Le propriétaire d'une société, cabinet compris, avant comme après la validation, son adresse de connexion confirmée, crée sa démonstration depuis la carte « Ma démonstration » : PostgreSQL copie la base modèle du type de sa société, sans aucun choix (CREATE DATABASE … TEMPLATE …).
-  - La copie vit sur un site séparé, même code, en mode « démonstration » (PILIQI_SITE), servi sur son propre domaine, jamais un sous-domaine du site réel, par sa propre machine et son propre serveur PostgreSQL en production.
-  - Chaque société ne voit que son type : aucun écran, aucun e-mail ni aucun message de la démonstration ou de la carte ne parle des autres types d'activité ni de leurs démonstrations.
-  - Une seule copie à la fois, supprimée en entier (DROP DATABASE) 30 jours après sa création, au calendrier de Paris, avec « Recommencer à zéro » pendant le mois (même lien, même date de fin) et une nouvelle copie ensuite. Avant toute suppression, l'archive signée de sa caisse est gardée six ans hors de toute base.
-  - Un seul lien par société, tenu par le propriétaire, qui le donne à qui il veut et le renouvelle (l'ancien cesse de marcher dès que le site de démonstration l'a reçu, avec toutes les visites ouvertes, celles du bouton comprises ; la copie reste) :
-    - 256 bits tirés au hasard, placés après « # » pour n'être jamais envoyés par le navigateur au serveur, dont le site réel ne garde que l'empreinte ;
-    - il peut rester dans l'historique du navigateur et chez une messagerie qui réécrit les liens, ce que les textes disent ;
-    - il s'affiche une seule fois, à sa création et à son renouvellement, et part alors par e-mail à l'adresse de connexion confirmée ;
-    - à la première visite, il est échangé contre un témoin du site de démonstration et l'adresse se réécrit sans lui, avec `Referrer-Policy: no-referrer` ;
-    - qui a le lien entre sans se connecter ; « Ouvrir ma démonstration » entre par un billet signé d'une minute, sans le lien.
-  - Identité entièrement fictive : jamais le nom, le SIREN ni aucune donnée de la vraie société ; le répertoire Sirene factice du site de démonstration ne connaît que les SIREN fictifs du semis.
-  - En haut de chaque page de la copie, le bandeau « Vous êtes : » change de compte d'un clic, sans mot de passe, parmi les seuls comptes de la société de la copie :
-    - propriétaire, administrateur sans vente, administrateur qui vend, responsable, vendeur, observateur et expert-comptable déclaré ; dans la copie d'un cabinet : propriétaire du cabinet et collaborateurs, les clients ne se voyant que depuis l'espace du cabinet ; et tout compte créé dans la copie, comme en vrai ;
-    - il affiche le mot de passe de démonstration que redemandent les gestes qui le redemandent ;
-    - passer sur un compte, c'est agir en son nom, et toutes les règles restent celles du vrai logiciel, y compris « le propriétaire ne vend jamais ».
-  - Tous les comptes d'une base modèle ont le mot de passe de démonstration de ce modèle, tiré à sa construction. La connexion, l'inscription, « Mot de passe oublié » et l'API y sont fermées.
-  - Aucun e-mail ne part : la page « E-mails qui seraient partis » de la copie les montre, chacun décidé par les règles d'envoi du vrai logiciel.
-  - Une copie au-delà de sa place (trois fois son modèle au départ) passe en lecture seule, que « Recommencer à zéro » libère.
-  - Clés de signature propres à la démonstration, jamais celles de la caisse réelle ni du journal d'audit réel ; documents marqués « Démonstration — sans valeur » ; seulement les fournisseurs factices, hors l'antivirus ClamAV, local ; ni adresse IP ni navigateur enregistrés.
-  - Les tâches du calendrier des magasins tournent dans chaque copie.
-  - Une société close ou révoquée perd sa copie aussitôt, comme une société dont une autre personne saisit le code du courrier ; une société suspendue ou résiliée la garde jusqu'à sa date, sans en recréer ni la remettre à zéro.
-  - Chaque geste s'inscrit au journal d'audit de la société, catégorie « gestion des accès », sans le lien ni son empreinte.
+- La démonstration de PILIQI est sa maquette, pour toujours (décision du 07/12/2026) :
+  - elle remplace le site de démonstration (copies, bases modèles, lien de chaque société, registre, messages signés, mode d'entraînement de la caisse), qui n'existe plus ;
+  - le premier lot du code supprime ce site : son code, ses commandes et ses tâches, son réglage `PILIQI_SITE`, ses tables, ses tests et ses lignes de la matrice des décisions.
+- Elle est ouverte à tout visiteur, sans inscription, sans compte et sans formulaire : un simple lien y mène, depuis les pages publiques du site de PILIQI comme depuis l'espace d'une société.
+- Elle ne montre que ce que PILIQI fait en production :
+  - elle se construit depuis la version de la maquette que réalise entièrement le code mis en production, notée dans le plan de construction, et se remplace à chaque mise en production ;
+  - la maquette de travail, plus avancée, reste privée ; avant la mise en production, il n'y a pas de démonstration publique ;
+  - elle n'a ni les annotations de travail (menus « Proposé · cahier des charges », encadré « Écran proposé »), ni l'administration de l'éditeur ;
+  - elle garde ce qui n'existe que pour la démonstration, que PILIQI ne reproduit pas (`ecrans.md`) : bandeau « Démonstration », sélecteur « Qui regarde » (tous les comptes de ses sociétés fictives, de chaque type d'activité), « Parcours guidé » et « Réinitialiser ».
+- Ses règles sont celles de PILIQI : chaque geste s'y permet ou s'y refuse comme dans le logiciel, pour chaque rôle, avec ses calculs, ses mentions, ses numéros et ses documents, « le propriétaire ne vend jamais » compris.
+- Tout se passe dans le navigateur du visiteur :
+  - après le chargement de la page, rien ne part vers un serveur : ni saisie, ni e-mail, ni appel à SUPER PDP, à l'INSEE, à l'INPI, à l'envoi recommandé, à l'annuaire de l'Ordre ou à une banque. Ces services y sont simulés avec leurs vrais statuts et leurs vrais délais, et les e-mails qui seraient partis s'y affichent ;
+  - l'état de la démonstration reste dans le stockage local du navigateur, seulement pour le service que le visiteur demande, sans bandeau de consentement, et « Réinitialiser » le remet à zéro ;
+  - aucune mesure d'audience, aucun traceur, aucune ressource d'un autre site : polices, images et scripts sont dans la page.
+- Elle est servie comme un fichier statique, sur son propre domaine, jamais celui du site réel ni l'un de ses sous-domaines, avec une politique de contenu qui interdit toute connexion et tout envoi de formulaire (`connect-src 'none'`, `form-action 'none'`).
+- Données :
+  - sociétés, personnes, clients et fournisseurs entièrement fictifs, aux formats réels (SIREN et SIRET avec leur clé, numéro de TVA intracommunautaire, IBAN, code NAF, adresses de vraies communes), et adresses e-mail sur le domaine réservé `.example` ;
+  - aucun numéro n'appartient à une vraie entreprise ni à un vrai compte : chaque SIREN, SIRET et IBAN se vérifie quand il entre dans la maquette ;
+  - les données se datent par rapport au jour du visiteur, au calendrier de chaque magasin fictif, et les lois s'appliquent à ce jour-là ; les tests de la maquette fixent le jour.
+- Chaque document qu'elle produit (PDF, Factur-X, export, archive) porte « Démonstration — sans valeur » ; aucune clé de PILIQI n'y est présente et les signatures qu'elle montre sont fictives.
+- Ses calculs écrivent les cas de référence que les tests de PILIQI rejouent au centime près (CLAUDE.md, « Le nouveau PILIQI »).

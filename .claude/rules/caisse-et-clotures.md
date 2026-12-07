@@ -67,11 +67,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
       - les invitations d'un cabinet, acceptées ou non, 48 heures après leur fin, et 7 jours après pour une invitation refusée (l'acceptation et le refus restent prouvés au journal d'audit) ;
       - les entrées d'audit de gestion des accès (après 5 ans) ;
       - les vérifications d'une société, ses codes de courrier et les entrées d'audit de sa vérification (5 ans après la fin de la relation) ;
-      - les bases des copies de démonstration, supprimées en entier à leur fin, après l'archive signée de leur caisse, gardée six ans hors de toute base (BOFiP BOI-TVA-DECLA-30-10-30 § 50, 130, 155 et 180), puis effacée.
-  - Mode d'entraînement de la caisse :
-    - Il n'existe que sur le site de démonstration (voir « Copie de démonstration ») : une base par copie, ses propres clés de signature, jamais celle de la caisse réelle, des documents marqués « Démonstration — sans valeur », le JET 100 à l'entrée et le JET 105 à la sortie.
-    - Il n'entre dans aucun registre, aucune clôture, aucun total ni aucune déclaration du site réel, qui n'écrit jamais de JET 100 ni 105.
-    - La notice et l'attestation décrivent ce mode du logiciel : actif seulement sur l'instance de démonstration de l'éditeur, interdit sur l'instance réelle (marque de la base, clés épinglées séparées), identité fictive, clés propres, documents marqués, archive avant suppression.
+  - Mode d'entraînement de la caisse : aucun. La démonstration publique est une page à part, hors de PILIQI, qui n'enregistre rien (`demonstration.md`) ; le journal des événements n'écrit jamais de JET 100 ni 105.
   - Attestation :
     - Une attestation de l'éditeur par magasin, même pour plusieurs magasins d'une même société.
     - Le volet 2 de chacune est signé par le représentant légal de la société ou son mandataire, dans l'application par le propriétaire qui a validé la société en saisissant le code du courrier recommandé envoyé au nom du représentant légal, ou à la main ; un propriétaire devenu propriétaire par transmission signe à la main.

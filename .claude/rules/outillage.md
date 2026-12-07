@@ -27,10 +27,9 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - restent soumis à l'éditeur un paquet ou un service payant et un service extérieur qui recevrait des données de PILIQI.
   - Aucun outil Node (Vite, Tailwind) tant qu'aucun thème d'écran personnalisé n'existe, sauf Playwright, qui ne sert qu'aux tests en navigateur.
   - Licence propriétaire.
-  - Extensions PHP gd, openssl, zip, pdo_pgsql et sodium (signature Ed25519 des messages vers le site de démonstration), déclarées dans composer.json.
-  - Programmes du système : qpdf, qui lit les PDF reçus (son absence se dit d'entrée, avec QPDF_BINAIRE à écrire, à la construction d'un modèle de démonstration, au semis et à `caisse:diagnostiquer`), et ClamAV en production.
-  - Poste de l'éditeur sous Windows (XAMPP) : aucun code ni aucune commande n'y exige un programme Unix (`cp`, `sh`) ; la recopie des fichiers d'un modèle se fait en PHP et seul le clone de fichiers de Linux est une optimisation ; la ligne de commande se lit comme Laravel la lit (`--env=demonstration` avant ou après le nom de la commande).
-  - Sites : le réglage `PILIQI_SITE=reel|demonstration` choisit le site servi, et chaque site refuse au démarrage les réglages de l'autre.
+  - Extensions PHP gd, openssl, zip et pdo_pgsql, déclarées dans composer.json.
+  - Programmes du système : qpdf, qui lit les PDF reçus (son absence se dit d'entrée, avec QPDF_BINAIRE à écrire, au semis et à `caisse:diagnostiquer`), et ClamAV en production.
+  - Poste de l'éditeur sous Windows (XAMPP) : aucun code ni aucune commande n'y exige un programme Unix (`cp`, `sh`).
   - Domaines réservés : en production, le site réel refuse les adresses sur un domaine réservé (`example.com`, `example.net`, `example.org`, `.example`, `.test`, `.invalid`, `.localhost`).
   - PHP 8.5 et PostgreSQL 18 en production, en développement et pour les tests, aucun autre moteur ni aucune autre version ; la CI passe la suite complète sur PHP 8.5 et PostgreSQL 18, et seulement sur eux.
   - Collation : la base PostgreSQL est en UTF8 avec la collation déterministe C.UTF-8, en production comme en test et en CI ; l'ordre binaire est stable et un contenu signé ne change jamais d'ordre ; les tris d'affichage restent ceux du code.

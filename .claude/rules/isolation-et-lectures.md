@@ -9,8 +9,8 @@ paths:
   - "app/Jobs/**"
   - "tests/Feature/Tenancy/**"
   - "tests/AuditIntegriteSql/**"
-  - "**/*{Scope,Isolation,Portee,Demonstration,Graphique,TableauDeBord}*"
-  - "**/*{Scope,Isolation,Portee,Demonstration,Graphique,TableauDeBord}*/**"
+  - "**/*{Scope,Isolation,Portee,Graphique,TableauDeBord}*"
+  - "**/*{Scope,Isolation,Portee,Graphique,TableauDeBord}*/**"
 ---
 # Isolation des sociétés et des magasins, lectures permises hors portée
 
@@ -19,12 +19,8 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
 ## Produit
 
 - Chaque société est strictement isolée des autres, et dans une société chaque magasin est strictement isolé (`BelongsToMagasin` + `MagasinScope`) : aucun client, produit, service, document, stock, caisse ni réglage local n'est jamais partagé ni mélangé entre magasins, ni copié d'une société à une autre. Les fournisseurs sont ceux de la société (`BelongsToSociete`), partagés par ses magasins : aucun écran ni aucun message d'un magasin ne montre l'achat d'un autre magasin chez un fournisseur.
-- Le site réel et le site de démonstration ne lisent jamais la base de l'autre.
-  - Du site réel vers le site de démonstration ne passent que des messages signés : créer une copie de tel type, avec telle empreinte de lien, jusqu'à telle date ; renouveler le lien ; recommencer ; supprimer ; donner l'état d'une copie ; et le billet d'entrée signé du bouton du propriétaire.
-  - Du site de démonstration, le site réel ne lit que son état général signé, sans aucune donnée d'une copie.
 - Les données propres à une société utilisent `BelongsToSociete` + `SocieteScope` :
   - journal d'audit, vérifications, identifiants de connexion ;
-  - sa demande de copie de démonstration (type, empreinte du lien, génération, dates, état) et sa boîte d'envoi vers le site de démonstration ;
   - ses déclarations du crédit de TVA, ses transmissions de la propriété ;
   - du côté d'un client : son lien avec un cabinet ou la déclaration de son expert-comptable, les autorisations qu'il leur accorde et les comptes de cet expert-comptable attachés à sa déclaration, avec le lien de leur mot de passe ;
   - du côté d'un cabinet : sa vérification à l'Ordre, ses invitations et les clients confiés à ses collaborateurs ;
@@ -92,10 +88,6 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - à la fin d'un lien, les clients confiés de ce lien, effacés depuis le contexte du client ;
     - à la révocation d'un cabinet par l'éditeur ou au constat de sa radiation de l'Ordre, ses liens actifs et, à sa révocation, ses demandes de lien en cours (identifiant, client, état, origine), pour y mettre fin.
   - Éditeur : l'examen exceptionnel d'un SIREN.
-  - Demande de démonstration : les tâches et les travaux du site réel qui suivent les demandes de démonstration (`demonstration:marquer-les-fins`, `demonstration:relancer-les-messages`, `demonstration:renvoyer-les-demandes`, `demonstration:lire-l-etat`, `EnvoyerLesMessagesALaDemonstration`), limités à l'identifiant, à la référence, à l'état, à la fin, à l'empreinte et à la génération, sans aucun nom, chaque écriture faite dans le contexte de la société de la ligne.
-  - Site de démonstration seulement :
-    - le registre des copies, qui ne porte rien d'une société (référence, repère, type, empreinte du lien, fin, validée ou non) ;
-    - dans une copie, la page « E-mails qui seraient partis », qui montre à tout compte de la copie les e-mails capturés de la société de la copie (dans la copie d'un cabinet, ceux du cabinet), jamais ceux d'une autre société de la même base.
   - Pour un même SIREN :
     - l'existence d'une autre inscription (sans jamais son identité), y compris pour le cabinet qui invite ce SIREN et pour la personne qui reçoit le lien de sa demande de rattachement, la demande allant alors au propriétaire de la société inscrite, sans que le cabinet en apprenne rien d'autre tant que le lien n'est pas actif ;
     - quand ce SIREN est celui d'une société inscrite comme cabinet, à la place, le seul fait qu'il l'est, appris par le cabinet qui l'invite (« Ce SIREN ne peut pas être invité par votre cabinet. ») ;

@@ -14,7 +14,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
 
 - Images des écrans : pas de maquette. Claude propose une image de chaque écran, conçu de la façon la plus performante pour ses besoins ; l'éditeur décide si elle est bonne ; l'écran ne se code qu'une fois son image acceptée, et comme elle.
   - Exception : les écrans de la maquette du nouveau PILIQI (dernière version publiée, branche `claude/sauvegarde-maquette-cahier`, galeries et pages des comptes de `maquette-et-cahier/modeles/`) sont acceptés. Un écran qui y figure se code comme elle, rôle par rôle, sans nouvelle image ; un écran qui n'y figure pas suit la règle ci-dessus.
-  - Ce qui n'est que de la démonstration dans la maquette ne se reproduit pas : bandeau « Démonstration », sélecteur « Qui regarde », « Parcours guidé », « Réinitialiser », encadré « Écran proposé ».
+  - Ce qui n'est que de la démonstration dans la maquette ne se reproduit pas dans PILIQI : bandeau « Démonstration », sélecteur « Qui regarde », « Parcours guidé », « Réinitialiser », encadré « Écran proposé » (la démonstration publique garde les quatre premiers, `demonstration.md`).
 
 ## Décisions de l'éditeur
 
@@ -36,8 +36,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - la carte n'écrit rien sur la notification, que la cloche garde telle quelle, et seul son bouton la marque comme lue, comme dans la cloche ;
     - elle est annoncée aux lecteurs d'écran, et avec « réduire les animations » rien ne glisse.
   - Aucune page ne charge rien d'un autre site.
-  - Dans la copie de démonstration, le bandeau « Vous êtes : » est en haut de chaque page des espaces de la copie, lisible en clair et en sombre, comme tout écran.
-  - Le formulaire qui envoie le billet d'entrée au site de démonstration est le seul du logiciel qui parte vers un autre site, et sa page est la seule dont la politique de contenu élargit `form-action`.
+  - Aucun formulaire ne part vers un autre site, et aucune page n'élargit `form-action` dans sa politique de contenu.
   - Aucun écran n'utilise une classe de style absente de la feuille de Filament ou de nos feuilles de public/css/app (un test le contrôle) : un écran se dessine comme son modèle choisi.
   - Chaque écran, chaque fenêtre, chaque menu déroulant ouvert, chaque carte et chaque pastille se lit aussi bien en mode clair qu'en mode sombre : aucun texte de la couleur de son fond, contraste AA (4,5:1 pour le texte, 3:1 pour les grands textes et les bordures utiles), et un test en navigateur le contrôle sur chaque page de chaque panneau, dans les deux modes.
   - Le menu de l'espace de la société ne montre à un administrateur que les entrées que ses autorisations lui ouvrent (« Fournisseurs » s'il a « Gérer les fournisseurs de la société »), jamais celles des gestes réservés au propriétaire (journal d'audit, administrateurs, expert-comptable de la société).

@@ -11,7 +11,10 @@ Il sert de référence à la session qui construira ces écrans et ces tables da
 
 ## La méthode de travail (décisions de l'éditeur du 7 décembre 2026)
 
-- Le nouveau PILIQI se conçoit d'abord ici, dans la maquette et le cahier, puis se code d'après eux.
+- Le nouveau PILIQI se conçoit d'abord ici, dans la maquette et le cahier, puis se code d'après eux, pour toujours : même après la mise en production, toute nouveauté passe d'abord par la maquette.
+- La maquette conçoit tout PILIQI, de A à Z, avec les étapes 1 à 14 de la feuille de route (`.claude/feuille-de-route.md`). Tout ce qu'elle montre suit les lois en vigueur, avec des données fictives aux formats réels ; SUPER PDP et les autres services extérieurs y sont simulés. Ce qu'elle ne peut pas montrer (isolation, concurrence, sécurité, signature de la caisse, étape 15) s'écrit dans le cahier et le plan.
+- Ses calculs écrivent un fichier de cas de référence (ventes, TVA ligne par ligne, totaux, clôtures, écritures comptables), que les tests de PILIQI rejouent au centime près.
+- La maquette est aussi la démonstration publique de PILIQI, ouverte à tout visiteur sans inscription, et remplace l'ancien site de démonstration. La démonstration publique se construit depuis la version de la maquette que réalise le code mis en production, sans les annotations de travail ni l'administration de l'éditeur ; la maquette de travail reste privée. Ses règles sont dans `.claude/rules/demonstration.md` de la branche du code.
 - On travaille directement dans cette branche, `claude/sauvegarde-maquette-cahier`. Chaque changement est commité et poussé.
 - Chaque changement de la maquette se reconstruit (`python3 maquette/demo/build.py`), passe la suite de la maquette (`maquette/run-all.sh`) et se republie au même lien (voir « Les versions publiées »).
 - Dans le même envoi, Claude écrit ce que le changement implique :

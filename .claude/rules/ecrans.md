@@ -15,6 +15,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
 - Images des écrans : pas de maquette. Claude propose une image de chaque écran, conçu de la façon la plus performante pour ses besoins ; l'éditeur décide si elle est bonne ; l'écran ne se code qu'une fois son image acceptée, et comme elle.
   - Exception : les écrans de la maquette du nouveau PILIQI (dernière version publiée, branche `claude/sauvegarde-maquette-cahier`, galeries et pages des comptes de `maquette-et-cahier/modeles/`) sont acceptés. Un écran qui y figure se code comme elle, rôle par rôle, sans nouvelle image ; un écran qui n'y figure pas suit la règle ci-dessus.
   - Ce qui n'est que de la démonstration dans la maquette ne se reproduit pas dans PILIQI : bandeau « Démonstration », sélecteur « Qui regarde », « Parcours guidé », « Réinitialiser », encadré « Écran proposé » (la démonstration publique garde les quatre premiers, `demonstration.md`).
+  - Le code des écrans ne commence que quand l'éditeur le dit, et suit le plan noté lot par lot : chaque lot code ses écrans tels qu'ils sont dans la maquette à ce moment ; un écran dont la refonte n'est pas finie se code quand elle l'est.
 
 ## Décisions de l'éditeur
 
@@ -24,8 +25,10 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Un geste qui change une préférence retenue en base sans changer ce que la page contient (le type d'un graphique, « Monter », « Descendre », la croix, « Classer par », le menu « Afficher : » de la carte « Écart des prix d'achat ») change l'écran aussitôt, sans attendre le serveur, qui le retient ensuite en arrière-plan sans redessiner ni recalculer la page ; si cet enregistrement échoue, l'écran revient à ce qui était enregistré avec une alerte claire.
   - Seuls les gestes qui changent ce que la page contient (période, établissement, comparaison, graphique ajouté) attendent le serveur.
   - Après chaque enregistrement, l'écran revient à la liste de la ressource.
-  - Les quantités s'affichent et se saisissent entières (« 2 », jamais « 2.000 »).
+  - Une liste charge les lignes de sa période, le mois en cours au départ : filtrer, trier, chercher, les compteurs qui filtrent et changer de page dans ces lignes n'appellent jamais le serveur ; une autre période, ou une recherche dans toutes les périodes, ouvre une nouvelle page, comme un lien, sans rien enregistrer.
+  - Les quantités de produits s'affichent et se saisissent entières (« 2 », jamais « 2.000 ») ; une durée se saisit en heures et minutes (« 7 h 30 »), jamais en décimales.
   - Tout numéro de document affiché ouvre sa fiche d'un clic pour qui peut le voir ; les autres en lisent le numéro, sans lien.
+  - Sur un téléphone, les listes de l'établissement s'affichent en cartes (une carte par ligne, le libellé à gauche, la valeur à droite, le tri en pastilles) ; les autres tableaux défilent de côté dans leur cadre. L'application de PILIQI est le site ouvert sur un téléphone, sans application à installer : une photo se prend par le champ de fichier du navigateur.
   - Une liste d'une fiche s'affiche en un seul tableau, au modèle D : les titres une fois en haut, une ligne par élément dans l'ordre fixe, « – » en gris pour une valeur nulle et toute la ligne en gris quand ses valeurs le sont toutes, le total en dernière ligne, en gras, puis les lignes d'information, en gris ; sur un téléphone, le tableau défile de côté dans son cadre. Une liste déjà en tableau, un export et les PDF des documents légaux ne changent pas.
   - Une fenêtre de sélection en plein écran (« Ajouter des produits », « Chercher un client ») tient dans la hauteur de l'écran : son haut (titre, tri, recherche, filtres) et son bas (produits choisis, total, bouton d'ajout, pagination) restent visibles, seul le tableau défile, ses titres collés en haut.
   - Une notification de la cloche arrivée pendant qu'une page est ouverte s'y montre toute seule en carte (modèle A, gardé dans le nouveau PILIQI le 07/12/2026 ; la confirmation brève d'un geste garde sa carte courte), dans les trois espaces, pour tout compte qui a la cloche et seulement ce que sa cloche lui montre :
@@ -33,10 +36,16 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - elle reste 8 secondes, ou tant que la souris ou le clavier est dessus, trois au plus à la fois, une seule à l'ouverture d'une session ;
     - une notification lue ou déjà montrée à ce compte ne revient jamais en carte ;
     - la page regarde au rythme de la cloche (30 secondes, réglable), sans service extérieur ;
-    - la carte n'écrit rien sur la notification, que la cloche garde telle quelle, et seul son bouton la marque comme lue, comme dans la cloche ;
+    - la carte n'écrit rien sur la notification, que la cloche garde telle quelle, et seul son bouton la marque comme lue ; dans la cloche, ouvrir une notification la marque lue ;
     - elle est annoncée aux lecteurs d'écran, et avec « réduire les animations » rien ne glisse.
-  - Aucune page ne charge rien d'un autre site.
-  - Aucun formulaire ne part vers un autre site, et aucune page n'élargit `form-action` dans sa politique de contenu.
-  - Aucun écran n'utilise une classe de style absente de la feuille de Filament ou de nos feuilles de public/css/app (un test le contrôle) : un écran se dessine comme son modèle choisi.
+  - Aucune page ne charge rien d'un autre site (la police Inter est servie par PILIQI).
+  - Aucun formulaire ne part vers un autre site, et aucune page n'élargit `form-action` dans sa politique de contenu ; les seuls sites permis sont ceux des services extérieurs que l'éditeur a acceptés (`outillage.md`), inscrits ici un par un à leur acceptation : aucun aujourd'hui.
+  - Aucun écran n'utilise une classe de style absente de la feuille de Filament ou de nos feuilles de public/css/app (un test le contrôle) : un écran se dessine comme son modèle choisi. Les feuilles de style sont écrites à la main et enregistrées comme ressources de Filament, sans outil Node.
+  - Le gris des écrans est le gris « Gray » de la maquette, avec le même contrôle du contraste AA.
   - Chaque écran, chaque fenêtre, chaque menu déroulant ouvert, chaque carte et chaque pastille se lit aussi bien en mode clair qu'en mode sombre : aucun texte de la couleur de son fond, contraste AA (4,5:1 pour le texte, 3:1 pour les grands textes et les bordures utiles), et un test en navigateur le contrôle sur chaque page de chaque panneau, dans les deux modes.
+  - Tout se fait au clavier ; les montants s'alignent à droite, en chiffres de largeur fixe ; chaque état a une couleur et un mot ; tout geste irréversible se confirme ; les écrans visent le niveau AA du WCAG 2.1. Le niveau AA (contraste, clavier, étiquettes) se contrôle dans les tests en navigateur, sans autre outil Node que Playwright.
+  - Une longue explication sous un champ devient une bulle « i », qui s'ouvre au toucher, au clic et au clavier, sans appel au serveur.
+  - Ctrl K ouvre une palette des écrans permis au compte, sans appel au serveur ; elle ne cherche pas de fiches.
+  - Un écran de l'espace courant que le compte n'a pas ouvre une page en français : « Cette page n'est pas ouverte à votre compte. » Une fiche d'un autre établissement ou d'une autre société reste « Page introuvable ». Un geste refusé dit quelle autorisation manque.
+  - La version des règles fiscales s'affiche en bas du menu, dans l'espace du cabinet comme dans celui de la société, avec un lien vers « Veille et mises à jour ».
   - Le menu de l'espace de la société ne montre à un administrateur que les entrées que ses autorisations lui ouvrent (« Fournisseurs » s'il a « Gérer les fournisseurs de la société »), jamais celles des gestes réservés au propriétaire (journal d'audit, administrateurs, expert-comptable de la société).

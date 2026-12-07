@@ -16,11 +16,17 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Les relances automatiques ne partent qu'aux clients professionnels, sauf si l'établissement coche « Relancer aussi les particuliers » ; une relance à un particulier ne parle jamais de pénalités de retard ni de l'indemnité forfaitaire de 40 €.
   - Les alertes de stock bas ou négatif vont au propriétaire de la société, aux responsables de l'établissement et à toute autre personne qui a accès à l'établissement et y est autorisée à gérer le stock (administrateurs, vendeurs et observateurs), jamais à un compte d'un cabinet.
   - Un envoi d'e-mail raté repart aussitôt, puis 30 secondes et 2 minutes plus tard ; sa cause se dit en clair et l'expéditeur est prévenu.
+  - Les e-mails du cabinet suivent les mêmes plafonds : au plus 60 e-mails par heure et par compte du cabinet, 200 par heure et par cabinet, une relance par jour et par question.
+  - L'adresse de collecte d'un dossier et la réception des e-mails viennent dans un lot à part, leur service soumis à l'éditeur (`outillage.md`).
 
 - Journal d'audit : les opérations importantes (factures, paiements, autorisations, liens avec un cabinet, procédures, réglages de la société et paramètres des établissements) s'inscrivent au journal d'audit de la société.
   - Il est en ajout seul, chaîné par établissement et par société et protégé contre toute modification, consultable par le propriétaire seul.
+  - Le journal d'audit inscrit aussi les écritures comptables, le livre de police, les consultations des données des salariés et des foyers fiscaux, et la valeur avant et après d'un paramètre.
+  - Le journal d'audit du cabinet entier se consulte par le propriétaire du cabinet. Chaque événement de liaison (invitation, acceptation, changement de partage, fin) s'inscrit au journal de la société et à celui du cabinet.
+  - Les échanges de chaque interface extérieure (date, contenu envoyé, réponse) vont dans un journal à part, et une interface se rejoue sans doublon en cas d'échec.
   - Chaque catégorie se conserve selon l'obligation légale qui la concerne, sans donnée personnelle inutile.
   - L'adresse IP et le navigateur, du journal d'audit comme du journal des événements de la caisse, sont rangés à part, jamais dans un contenu signé, et effacés après 1 an.
+  - L'adresse IP des actions sensibles du cabinet (validation, clôture, télétransmission, export du FEC, changement de droits, liaison) se note de même à part, sans autre donnée, et s'efface au bout d'un an.
 
 - Téléchargement des documents par période : dans chaque établissement, dans l'espace de la société (établissements de sa portée) et dans l'espace du cabinet (clients liés), un calendrier et des cases par type listent les documents, qu'on coche un à un ou tous d'un bouton, puis qu'on télécharge en PDF dans un ZIP ou en récapitulatif CSV.
   - Les types sont : ventes, avoirs des clients, factures d'achat et avoirs fournisseurs (avec le choix de leur origine), clôtures du jour, relevé des encaissements, charges et leurs pièces.
@@ -29,13 +35,24 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - celles de « Toute la société » pour qui les voit dans l'espace de la société, du cabinet ou, dans le panneau d'un établissement, pour l'expert-comptable déclaré.
   - Les pièces des charges vont, telles qu'enregistrées, dans le dossier « Charges » du ZIP ; une charge sans pièce est dite « Manquante » dans le récapitulatif.
   - La liste de ses téléchargements se relit d'elle-même tant que l'un d'eux est en préparation, et dit, au bout de deux minutes, que le service des tâches en arrière-plan doit tourner.
+  - Le bouton du ZIP du mois de l'écran « Ventes et achats » passe par la même préparation : en arrière-plan, lien valable 7 jours, même récapitulatif.
   - L'autorisation « télécharger les documents par période » n'appartient d'office qu'au propriétaire, qui la coche compte par compte (jamais précochée, même pour un responsable), et pour le cabinet lié par le propriétaire du client.
   - Chacun ne reçoit que les documents qu'il peut voir ; chaque téléchargement s'inscrit au journal d'audit.
+  - Les originaux des pièces reçues entrent dans le téléchargement, pour que la société puisse les présenter lors d'un contrôle.
 
-- Fichiers reçus : toute pièce déposée (pièce du fournisseur, à l'écran ou par l'API, pièce de la vérification de la société) est contrôlée avant d'être enregistrée.
+- Exports : les éditions et les listes s'exportent en CSV et en XLSX, avec le même outil que l'état des charges.
+  - Tout CSV et tout tableur fait précéder d'une apostrophe un texte qui commence comme une formule (la cellule `=SOMME(A1:A9)` s'écrit `'=SOMME(A1:A9)`).
+  - Chaque export s'inscrit au journal d'audit de la société dont il sort les données, au nom du compte qui l'a fait (pour un cabinet, au journal d'audit du client, au nom du compte du cabinet).
+
+- Fichiers reçus : toute pièce reçue, d'où qu'elle vienne, est contrôlée avant d'être enregistrée : pièce du fournisseur, à l'écran ou par l'API, pièce de la vérification de la société, pièces du livre de police (photos, bon signé, récépissé), pièces du cabinet et de la société, pièces jointes des messages, e-mails reçus.
   - Type lu dans son contenu (PDF, JPEG ou PNG), nom réécrit avec l'extension de ce type, sans caractère invisible.
+  - Un HEIC (photo d'iPhone) s'accepte et se convertit en JPEG à la réception, par une bibliothèque libre ajoutée selon la règle des paquets (`outillage.md`), qui marche sur le serveur comme sur le poste Windows.
   - Un PDF qui contient du JavaScript, un lancement de programme, une action automatique autre qu'un affichage, un formulaire qui s'envoie, un contenu multimédia ou un fichier joint autre que le XML d'une Factur-X, ou qui ne se lit pas en entier, est refusé, avec un message qui dit comment obtenir une copie propre.
-  - Une photo est décodée et réenregistrée sans ses métadonnées (position GPS comprise), l'empreinte du fichier reçu restant au journal d'audit.
+  - Le fichier reçu se garde tel quel, octet pour octet, avec son empreinte SHA-256 et l'instant de sa réception (UTC), pendant 10 ans ; il ne change jamais, et ses métadonnées se gardent avec lui sans s'afficher.
+    - Le propriétaire peut le télécharger.
+    - Une photo est décodée et réenregistrée sans ses métadonnées (position GPS comprise) dans une copie nettoyée, qui sert à l'affichage et au téléchargement de tous les jours.
+    - Une photo de facture papier est aussi rangée dans un PDF, sans aucun traitement de l'image, avec une compression sans perte seulement si elle est nécessaire, son empreinte et son horodatage ; l'aide rappelle à la société les conditions qui dépendent d'elle (copie complète, lisible, aux couleurs fidèles) avant de jeter le papier.
   - Chaque fichier passe un antivirus (ClamAV sur le serveur, une implémentation factice pour les tests et le développement), au dépôt et de nouveau au téléchargement ; un antivirus injoignable en production refuse le dépôt.
-  - Une pièce reçue se télécharge toujours en pièce jointe, jamais affichée dans une page de PILIQI.
+  - Une pièce reçue se télécharge toujours en pièce jointe, jamais affichée dans une page de PILIQI, sauf la copie nettoyée d'une photo, qui peut s'afficher dans l'écran de lecture des pièces, servie par PILIQI avec un type fixe et l'en-tête `nosniff`.
+  - La lecture des pièces par reconnaissance de texte (OCR) n'existe qu'une fois son service accepté par l'éditeur (`outillage.md`).
   - Chaque refus s'inscrit au journal d'audit.

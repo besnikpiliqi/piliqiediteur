@@ -104,7 +104,7 @@ const { chromium } = require('playwright');
       await click('#modal [data-a="mclose"]'); t('la croix ferme la case', await ev(() => !document.querySelector('#modal').innerHTML.trim()));
     } else ko.push('pas de chval dans la case à valider');
   } else ko.push('pas de case à valider chez 0641');
-  // 8. espace client proposé (J. Morel) et magasin : gestes sous les filtres
+  // 8. espace client proposé (J. Morel) et établissement : gestes sous les filtres
   await qui('jmorel', { v: 'fin', t: 'charges' }); o = await ordre(); t('jmorel : gestes sous les filtres', o.a ? o.avant && o.apres : true); t('jmorel : liste du mois', o.liste); t('jmorel : pas de crédit de TVA sur Charges', await ev(() => !document.querySelector('main #credit-de-tva, main [data-message-de-la-tva]')));
   await page.screenshot({ path: out + '/v7-jmorel-charges.png' });
   // 9. mobile

@@ -7,8 +7,8 @@ SRCL.caisse = ['Caisse certifiée (Z transmis)', 'receipt'];
 SRCL.piliqi = ['Saisie dans Piliqi', 'receipt'];
 const MARGE_ACC = ['707400', '707410', '707420'], OSS_ACC = ['707060'];
 const COLLA = { 20: '445712', 10: '445711', 5.5: '445715', 2.1: '445716', 8.5: '445717' };
-const MAGS = Object.assign({ '0633': [['LYN', 'Lyon 3e · Guillotière', 'Lyon']] }, SEED.MAGS);
-const magLab = (d, g) => { const m = (MAGS[d] || []).find(x => x[0] === g); return m ? m[1] : (g ? g : 'Toute la société'); };
+const ETABS = Object.assign({ '0633': [['LYN', 'Lyon 3e · Guillotière', 'Lyon']] }, SEED.ETABS);
+const etabLab = (d, g) => { const m = (ETABS[d] || []).find(x => x[0] === g); return m ? m[1] : (g ? g : 'Toute la société'); };
 const NDF = { heb: 1, cad: 1, vt: 1, carb80: 0.2 };
 const NDTXT = {
   heb: 'Logement ou hôtel du dirigeant ou du personnel, fourni gratuitement par l’entreprise : TVA non récupérable (art. 206, IV de l’annexe II du CGI).',
@@ -31,36 +31,36 @@ Object.assign(DOS, {
     dir: 'shaddad', team: { ec: 'claire', cm: 'paul', col: 'ines', jur: 'marc' }, hon: 110000, honTxt: '1 100 € HT par mois (3 boutiques)', budget: 150, temps: 128, color: 'e', paieExt: true,
     feats: { marge: 1, aic: 1, mandat: 1, bonus: 1, multi: 1 } },
   '0655': { id: '0655', nom: 'SARL Troc Multimédia', court: 'Troc Multimédia', forme: 'SARL au capital de 8 000 €', siren: '901 337 248',
-    ape: '47.79Z · Commerce de détail de biens d’occasion en magasin', adr: '7 rue Talensac, Nantes', act: 'Achat-revente d’occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariés',
+    ape: '47.79Z · Commerce de détail de biens d’occasion en etablissement', adr: '7 rue Talensac, Nantes', act: 'Achat-revente d’occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariés',
     regime: 'IS · TVA au réel normal : CA3 trimestrielle · régime de la marge (objets achetés à des particuliers) · dépôt-vente', ex: '01/01/2027 – 31/12/2027', kind: 'is',
     tvaDay: 19, tvaPer: 'T', shop: 'occ', mission: ['Tenue de la comptabilité et TVA trimestrielle', 'Livre de police et registre des dépôts contrôlés chaque mois', 'Comptes annuels et liasse'],
     dir: 'jmasson', team: { ec: 'claire', cm: 'paul', col: 'ines', jur: 'marc' }, hon: 65000, honTxt: '650 € HT par mois', budget: 80, temps: 61, color: 'f', paieExt: true,
     feats: { marge: 1, depot: 1, web: 1, cred: 1 } },
   '0702': { id: '0702', nom: 'SAS Maison Ferrand', court: 'Maison Ferrand', forme: 'SAS au capital de 50 000 €', siren: '753 118 902',
-    ape: '47.29Z · Autres commerces de détail alimentaires en magasin spécialisé', adr: '102 cours Lafayette, Lyon 3e', act: 'Épicerie fine et cave : Lyon (Halles) et Fort-de-France (Martinique) · 6 salariés',
+    ape: '47.29Z · Autres commerces de détail alimentaires en etablissement spécialisé', adr: '102 cours Lafayette, Lyon 3e', act: 'Épicerie fine et cave : Lyon (Halles) et Fort-de-France (Martinique) · 6 salariés',
     regime: 'IS · TVA au réel normal : CA3 mensuelle sur option · taux 5,5 %, 10 %, 20 % et taux DOM 2,1 % et 8,5 % · ventes à distance UE (guichet unique OSS)', ex: '01/01/2027 – 31/12/2027', kind: 'is',
-    tvaDay: 24, tvaPer: 'M', shop: 'epi', mission: ['Tenue de la comptabilité des 2 magasins et TVA mensuelle', 'Déclarations OSS trimestrielles', 'Comptes annuels et liasse', 'Juridique annuel'],
-    dir: 'cferrand', team: { ec: 'claire', cm: 'paul', col: 'ines', jur: 'marc' }, hon: 95000, honTxt: '950 € HT par mois (2 magasins, OSS)', budget: 130, temps: 104, color: 'g', paieExt: true,
+    tvaDay: 24, tvaPer: 'M', shop: 'epi', mission: ['Tenue de la comptabilité des 2 établissements et TVA mensuelle', 'Déclarations OSS trimestrielles', 'Comptes annuels et liasse', 'Juridique annuel'],
+    dir: 'cferrand', team: { ec: 'claire', cm: 'paul', col: 'ines', jur: 'marc' }, hon: 95000, honTxt: '950 € HT par mois (2 établissements, OSS)', budget: 130, temps: 104, color: 'g', paieExt: true,
     feats: { dom: 1, oss: 1, aic: 1, exp: 1, multi: 1 } },
 });
 DOS['0427'].tvaPer = 'M'; DOS['0512'].tvaPer = 'M';
 Object.assign(PER, {
   nlebrun: { n: 'N. Lebrun', r: 'Propriétaire · SAS Lebrun Mobile', sp: 'soc', d: '0633', ini: 'NL', fn: 'Bonjour', role: 'prop' },
   shaddad: { n: 'S. Haddad', r: 'Propriétaire · SAS Mobile Express', sp: 'soc', d: '0641', ini: 'SH', fn: 'Bonjour', role: 'prop' },
-  lfontaine: { n: 'L. Fontaine', r: 'Administrateur, tous les magasins · Mobile Express', sp: 'soc', d: '0641', ini: 'LF', fn: 'Bonjour', role: 'admin' },
-  hperrin: { n: 'H. Perrin', r: 'Responsable du magasin de Montreuil', sp: 'soc', d: '0641', ini: 'HP', fn: 'Bonjour', role: 'resp', mgs: ['MTR'] },
-  tgirard: { n: 'T. Girard', r: 'Vendeur · magasin de Vincennes', sp: 'soc', d: '0641', ini: 'TG', fn: 'Bonjour', role: 'vend', mgs: ['VIN'] },
+  lfontaine: { n: 'L. Fontaine', r: 'Administrateur, tous les établissements · Mobile Express', sp: 'soc', d: '0641', ini: 'LF', fn: 'Bonjour', role: 'admin' },
+  hperrin: { n: 'H. Perrin', r: 'Responsable de l’établissement de Montreuil', sp: 'soc', d: '0641', ini: 'HP', fn: 'Bonjour', role: 'resp', mgs: ['MTR'] },
+  tgirard: { n: 'T. Girard', r: 'Vendeur · établissement de Vincennes', sp: 'soc', d: '0641', ini: 'TG', fn: 'Bonjour', role: 'vend', mgs: ['VIN'] },
   jmasson: { n: 'J. Masson', r: 'Propriétaire · SARL Troc Multimédia', sp: 'soc', d: '0655', ini: 'JM', fn: 'Bonjour', role: 'prop' },
   cferrand: { n: 'C. Ferrand', r: 'Propriétaire · SAS Maison Ferrand', sp: 'soc', d: '0702', ini: 'CF', fn: 'Bonjour', role: 'prop' },
-  lferrand: { n: 'L. Ferrand', r: 'Administrateur, une partie des magasins (Fort-de-France)', sp: 'soc', d: '0702', ini: 'LF', fn: 'Bonjour', role: 'adminp', mgs: ['FDF'] },
-  mjoseph: { n: 'M. Joseph', r: 'Responsable du magasin des Halles (Lyon)', sp: 'soc', d: '0702', ini: 'MJ', fn: 'Bonjour', role: 'resp', mgs: ['LYO'] },
+  lferrand: { n: 'L. Ferrand', r: 'Administrateur, une partie des établissements (Fort-de-France)', sp: 'soc', d: '0702', ini: 'LF', fn: 'Bonjour', role: 'adminp', mgs: ['FDF'] },
+  mjoseph: { n: 'M. Joseph', r: 'Responsable de l’établissement des Halles (Lyon)', sp: 'soc', d: '0702', ini: 'MJ', fn: 'Bonjour', role: 'resp', mgs: ['LYO'] },
 });
 /* rôles côté société (les mêmes que dans Piliqi) */
 const CROLE = {
   prop: { lab: 'Propriétaire', fin: 1, tva: 1, cab: 1, accord: 1, chg: 'all', stock: 'all' },
-  admin: { lab: 'Administrateur, tous les magasins', fin: 1, tva: 1, cab: 1, accord: 0, chg: 'all', stock: 'all' },
-  adminp: { lab: 'Administrateur, une partie des magasins', fin: 0, tva: 0, cab: 0, accord: 0, chg: 'mag', stock: 'mag' },
-  resp: { lab: 'Responsable d’un magasin', fin: 0, tva: 0, cab: 0, accord: 0, chg: 'mag', stock: 'mag' },
+  admin: { lab: 'Administrateur, tous les établissements', fin: 1, tva: 1, cab: 1, accord: 0, chg: 'all', stock: 'all' },
+  adminp: { lab: 'Administrateur, une partie des établissements', fin: 0, tva: 0, cab: 0, accord: 0, chg: 'etab', stock: 'etab' },
+  resp: { lab: 'Responsable d’un établissement', fin: 0, tva: 0, cab: 0, accord: 0, chg: 'etab', stock: 'etab' },
   vend: { lab: 'Vendeur', fin: 0, tva: 0, cab: 0, accord: 0, chg: 'own', stock: 0 },
 };
 function scope() { const p = PER[S.per] || {}; return Object.assign({ role: p.role || 'prop', mgs: p.mgs || null, d: p.d }, CROLE[p.role || 'prop']); }
@@ -129,7 +129,7 @@ function pendingVat(d, p) {
 }
 function dedOf(p) { const nd = NDF[p.nd] || 0; return (p.l || []).reduce((s, l) => s + rnd(tvr(l.ht, l.r) * (1 - nd)), 0); }
 
-/* ------------------------------------------------------------------ Z de caisse génériques (tous magasins, tous taux) */
+/* ------------------------------------------------------------------ Z de caisse génériques (tous établissements, tous taux) */
 function zNorm(z) {
   if (z.l) return z;
   return { n: z.n, num: z.num, dt: z.dt, per: z.per, mg: null, l: Object.entries(z.parts).map(([a, ht]) => ({ a, ht, r: 20 })), tx: [{ r: 20, b: z.ht, t: z.t20 }], ht: z.ht, tva: z.t20,
@@ -154,7 +154,7 @@ function bookPiece(pc, ov = {}) {
   const d = pc.d;
   if (pc.kind === 'zt') {
     const z = zNorm(pc.z), mg = pc.mg || z.mg || undefined;
-    const e = addEntry(d, 'VT', pc.dt, pc.num, 'Z de caisse du ' + z.per + (mg ? ' · ' + magLab(d, mg) : ''), zLines(pc.z), { src: 'z', pc: pc.id, mg });
+    const e = addEntry(d, 'VT', pc.dt, pc.num, 'Z de caisse du ' + z.per + (mg ? ' · ' + etabLab(d, mg) : ''), zLines(pc.z), { src: 'z', pc: pc.id, mg });
     pc.st = 'ok'; pc.e = e.id; pc.at = stamp(); pc.byc = S.per; return e;
   }
   if (pc.kind === 'achat' && (pc.rc || pc.nd || pc.ty || pc.mg || DOS[d].shop || ov.nd != null)) {
@@ -315,7 +315,7 @@ function controls(d) {
   }
   if (D.feats.mandat) add('Ventes et clients', 'Recharges vendues pour l’opérateur (mandat)', 'ok', eur(-sold(b, '467400')) + ' encaissés pour le compte de l’opérateur, hors chiffre d’affaires : seule la commission est taxée', null);
   if (D.feats.depot) add('Stock et occasions', 'Dépôt-vente : sommes dues aux déposants', 'ok', eur(-sold(b, '467500')) + ' à reverser aux déposants, registre des dépôts à jour', { v: 'dos', d, t: 'stock', x: 'dep' });
-  if (D.feats.dom) add('État : TVA et IS', 'Taux de TVA des DOM', 'ok', 'Fort-de-France : ventes à 8,5 % et 2,1 % (CIBS, art. L. 213-151), aucun taux de métropole sur ce magasin', { v: 'dos', d, t: 'tva' });
+  if (D.feats.dom) add('État : TVA et IS', 'Taux de TVA des DOM', 'ok', 'Fort-de-France : ventes à 8,5 % et 2,1 % (CIBS, art. L. 213-151), aucun taux de métropole sur cet établissement', { v: 'dos', d, t: 'tva' });
   if (D.feats.exp) { const q = S.req.find(x => x.id === 'q6' && x.st !== 'closed'); add('État : TVA et IS', 'Ventes sans TVA vers La Réunion', q && q.st === 'open' ? 'warn' : 'ok', q && q.st === 'open' ? 'Facture MF-RUN-11 : preuve de sortie demandée au client (sans elle, la TVA est due)' : 'Preuves de sortie reçues', { v: 'dos', d, t: 'echanges' }); }
   if (D.feats.oss) add('État : TVA et IS', 'Ventes à distance dans l’Union européenne', 'ok', 'Au-delà de 10 000 € HT par an pour l’ensemble de l’Union : TVA du pays de l’acheteur, déclarée au guichet unique (OSS) · ' + eur(-sold(b, '445718')) + ' à déclarer pour le 4e trimestre', null);
   const cr = (S.cred || {})[d];

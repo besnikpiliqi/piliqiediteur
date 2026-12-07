@@ -1,4 +1,4 @@
-// Clients du magasin, cliqués comme une personne : liste, compteurs, recherche, sélection, fiche en onglets, créer, modifier, VIES, archiver, droits.
+// Clients de l’établissement, cliqués comme une personne : liste, compteurs, recherche, sélection, fiche en onglets, créer, modifier, VIES, archiver, droits.
 const { chromium } = require('playwright');
 (async () => {
   const [file, outdir] = process.argv.slice(2);
@@ -16,7 +16,7 @@ const { chromium } = require('playwright');
   const expect = (cond, msg) => { if (cond) ok.push(msg); else errs.push('ÉCHEC : ' + msg); };
   const step = async (nom, fn) => { try { await fn(); } catch (e) { errs.push(nom + ' : ' + e.message); } };
   const R = (t, o = {}) => Object.assign({ v: 'm', g: 'MTR', t }, o);
-  const clients = () => page.evaluate(() => magData('0641', 'MTR').clients.map(c => ({ id: c.id, nom: c.nom, arch: c.arch, type: c.type, siren: c.siren, numtva: c.numtva, vies: (c.vies || []).length, fr: c.fr, pays: c.pays, delai: c.delai })));
+  const clients = () => page.evaluate(() => etabData('0641', 'MTR').clients.map(c => ({ id: c.id, nom: c.nom, arch: c.arch, type: c.type, siren: c.siren, numtva: c.numtva, vies: (c.vies || []).length, fr: c.fr, pays: c.pays, delai: c.delai })));
 
   await step('liste', async () => {
     await go('hperrin', R('clients'));
@@ -71,7 +71,7 @@ const { chromium } = require('playwright');
     await click(`[data-a="clmenu"][data-id="${v[0]}"]`); await click('#pop [data-a="clarch"]');
     expect((await page.evaluate(() => document.querySelector('#modal h2').textContent)) === 'Restaurer client', 'fenêtre Restaurer client');
     await click('#modal button[type=submit]'); expect((await toast()) === 'Restauré', 'notification Restauré');
-    await page.evaluate(id => { magData('0641', 'MTR').clients.find(c => c.id === id).arch = false; }, v[1]);
+    await page.evaluate(id => { etabData('0641', 'MTR').clients.find(c => c.id === id).arch = false; }, v[1]);
   });
   await step('fiche', async () => {
     await go('hperrin', R('clients'));
@@ -135,14 +135,14 @@ const { chromium } = require('playwright');
     await page.fill('#cx-numtva', 'BE0412345678'); await page.fill('#cx-ville', 'Ixelles'); await page.waitForTimeout(80);
     await click('main form[data-f="clsave"] button[type=submit]');
     expect((await toast()) === 'Sauvegardé', 'notification Sauvegardé'); r = await route(); expect(!r.x, 'retour à la liste');
-    expect((await page.evaluate(() => magData('0641', 'MTR').clients.find(c => c.id === 'clue').ville)) === 'Ixelles', 'ville modifiée');
+    expect((await page.evaluate(() => etabData('0641', 'MTR').clients.find(c => c.id === 'clue').ville)) === 'Ixelles', 'ville modifiée');
     await go('hperrin', R('clients', { x: 'clue', e: 1 }));
     await click('.cx-hero [data-a="clarch"]'); await click('#modal button[type=submit]');
     expect((await toast()) === 'Client archivé', 'Archiver depuis Modifier'); r = await route(); expect(!r.x, 'puis retour à la liste');
     await go('hperrin', R('clients', { x: 'clue' }));
     tx = await main(); expect(/Ce client est archivé|archivé/.test(tx) && !/Nouvelle facture/.test(tx), 'fiche archivée : bandeau, pas de vente');
     await go('hperrin', R('clients', { x: 'clue', e: 1 })); expect(!(await page.$('main form[data-f="clsave"]')) && /Restaurer/.test(await main()), 'archivé : pas de formulaire, la fiche et « Restaurer »');
-    await page.evaluate(() => { magData('0641', 'MTR').clients.find(c => c.id === 'clue').arch = false; });
+    await page.evaluate(() => { etabData('0641', 'MTR').clients.find(c => c.id === 'clue').arch = false; });
   });
   var tx;
   await step('vente depuis la fiche', async () => {
@@ -158,7 +158,7 @@ const { chromium } = require('playwright');
     await btn.click(); await page.waitForTimeout(150);
     await page.fill('#modal [name=nom]', 'Comptoir Rapide'); await click('#modal button[type=submit]');
     expect((await toast()) === 'Créé', 'caisse : Créé');
-    const cl = await page.evaluate(() => { const M = magData('0641', 'MTR'); const c = M.clients.find(x => x.id === panier(M).cl); return c && c.nom; }); expect(cl === 'Comptoir Rapide', 'caisse : client choisi dans le panier');
+    const cl = await page.evaluate(() => { const M = etabData('0641', 'MTR'); const c = M.clients.find(x => x.id === panier(M).cl); return c && c.nom; }); expect(cl === 'Comptoir Rapide', 'caisse : client choisi dans le panier');
   });
   await step('vendeur', async () => {
     const g = await page.evaluate(() => 'VIN');
@@ -167,7 +167,7 @@ const { chromium } = require('playwright');
     const st = await page.evaluate(() => ({ ck: !!document.querySelector('#cx-liste input[data-c="clsel"]'), edit: !!document.querySelector('#cx-liste [data-r*="\\"e\\":1"]'), nouveau: !!document.querySelector('main [data-a="clnew"]') }));
     expect(!st.ck && !st.edit && st.nouveau, 'vendeur : créer oui, modifier et archiver non ' + JSON.stringify(st));
   });
-  await step('cabinet : plus de liste des clients du magasin', async () => {
+  await step('cabinet : plus de liste des clients de l’établissement', async () => {
     const res = await page.evaluate(() => {
       S.per = 'claire'; ouvrirLeClient('0641'); S.route[S.per] = { v: 'm', g: 'MTR', t: 'clients' }; closeModal(); render();
       const a = { r: S.route[S.per], liste: !!document.querySelector('#cx-liste') };
@@ -175,7 +175,7 @@ const { chromium } = require('playwright');
       return Object.assign(a, { r2: S.route[S.per], fiche: /Coordonnées|E-mail/.test(document.querySelector('main').innerText.split('Seulement les pièces')[0]) });
     });
     expect(res.r.v === 'dos' && res.r.t === 'vach' && !res.liste, 'cabinet : la liste des clients mène à « Ventes et achats » ' + JSON.stringify(res.r));
-    expect(res.r2.v === 'dos' && !res.fiche, 'cabinet : la fiche d’un client du magasin ne s’ouvre pas');
+    expect(res.r2.v === 'dos' && !res.fiche, 'cabinet : la fiche d’un client de l’établissement ne s’ouvre pas');
     await page.evaluate(() => { S.per = 'hperrin'; S.route.hperrin = { v: 'm', g: 'MTR', t: 'clients' }; closeModal(); render(); });
   });
   if (outdir) {

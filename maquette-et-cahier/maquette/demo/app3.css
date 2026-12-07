@@ -1,6 +1,6 @@
 /* ==================================================================
    Thème des panneaux de PILIQI (Filament 3) : police Inter, gris de
-   Filament, couleur de chaque panneau (société : émeraude ; magasin :
+   Filament, couleur de chaque panneau (société : émeraude ; établissement :
    indigo ; cabinet : bleu ciel), sections, champs, tableaux, fenêtres.
    ================================================================== */
 :root{
@@ -21,8 +21,8 @@
   --sh:0 1px 2px 0 rgba(0,0,0,.05);
 }
 body[data-sp="soc"]{--p50:#ECFDF5; --p100:#D1FAE5; --p400:#34D399; --p500:#10B981; --p600:#059669; --p700:#047857}
-body[data-sp="mag"]{--p50:#EEF2FF; --p100:#E0E7FF; --p400:#818CF8; --p500:#6366F1; --p600:#4F46E5; --p700:#4338CA}
-body[data-sp="soc"],body[data-sp="mag"],body[data-sp="cab"]{--ac:var(--p600); --ac-h:var(--p700); --ac-s:var(--p50); --ac-t:var(--p700); --on-ac:#FFFFFF}
+body[data-sp="etab"]{--p50:#EEF2FF; --p100:#E0E7FF; --p400:#818CF8; --p500:#6366F1; --p600:#4F46E5; --p700:#4338CA}
+body[data-sp="soc"],body[data-sp="etab"],body[data-sp="cab"]{--ac:var(--p600); --ac-h:var(--p700); --ac-s:var(--p50); --ac-t:var(--p700); --on-ac:#FFFFFF}
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
     --bg:var(--g950); --sf:var(--g900); --sf2:#0B1120; --sf3:rgba(255,255,255,.05);
@@ -355,7 +355,7 @@ button.piliqi-charges__case:focus-visible{outline:2px solid var(--p600);outline-
 
 /* ==================================================================
    Pages réelles de l'espace de la société (tableau de bord, caisses,
-   téléchargements, cabinet comptable, magasins, comptes, journal d'audit)
+   téléchargements, cabinet comptable, établissements, comptes, journal d'audit)
    ================================================================== */
 .fi-sec .sh2 h3 .i{vertical-align:-6px;margin-right:6px;color:var(--tx3)}
 .pg-mt{margin-top:12px}.pg-mt6{margin-top:24px;font-weight:600}.pg-mb{margin-bottom:12px}
@@ -461,7 +461,7 @@ input[type=checkbox],input[type=radio]{min-height:0;padding:0}
 .fi-sec .sb .pg-mt{margin-top:12px}
 .pg-rad input{width:16px;height:16px;flex:none}
 
-/* ---------------------------------------------------------------- panneau d'un magasin */
+/* ---------------------------------------------------------------- panneau d'un établissement */
 .pg-h4{font-size:14px;font-weight:600;margin:20px 0 8px;color:var(--tx)}
 .pg-stats h3{font-size:16px;font-weight:600;margin:0 0 12px}
 .pg-chs.t3{grid-template-columns:repeat(3,minmax(0,1fr))}

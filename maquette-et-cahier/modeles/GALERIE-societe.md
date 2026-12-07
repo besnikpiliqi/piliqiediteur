@@ -182,11 +182,11 @@ Vu par N. Lebrun (Propriétaire · SAS Lebrun Mobile) · route `{"v":"s","t":"ve
 
 <img src="ecrans/societe/104-verification-de-la-societe.webp" width="760" alt="Vérification de la société">
 
-## 105 · Magasins
+## 105 · Établissements
 
-Vu par N. Lebrun (Propriétaire · SAS Lebrun Mobile) · route `{"v":"soc","t":"mags"}`
+Vu par N. Lebrun (Propriétaire · SAS Lebrun Mobile) · route `{"v":"soc","t":"etabs"}`
 
-<img src="ecrans/societe/105-magasins.webp" width="760" alt="Magasins">
+<img src="ecrans/societe/105-etablissements.webp" width="760" alt="Établissements">
 
 ## 106 · Paramètres fiscaux de la société
 

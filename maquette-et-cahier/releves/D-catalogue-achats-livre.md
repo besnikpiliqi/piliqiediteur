@@ -1,5 +1,7 @@
 # D · Catalogue, achats, stock, livre de police, occasion : contradictions avec la Version 31
 
+> Écrit avant le renommage du 07/12/2026 : « magasin » s'y lit « établissement ». Les citations restent telles qu'elles étaient.
+
 Sources lues en entier :
 - règles : `.claude/rules/catalogue.md`, `.claude/rules/achats-et-stock.md` ;
 - passages cités : `prix-et-tva.md`, `cabinets.md`, `caisse-et-clotures.md`, `societe-et-magasins.md` ;

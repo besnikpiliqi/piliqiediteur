@@ -19,10 +19,10 @@ Object.assign(WHO, {
   '0633': [['Comptabilité : Z de caisse, factures, banque', 'Contrôle mensuel du registre des téléphones et du livre de police', 'TVA trimestrielle (CA3), déposée après votre accord', 'Comptes annuels, liasse fiscale, impôt sur les sociétés', 'Décisions de l’associé unique et dépôt au greffe'],
     ['Clôturer la caisse chaque soir : les Z arrivent seuls au cabinet', 'Inscrire chaque rachat au livre de police, pièce d’identité comprise', 'Déposer les tickets et factures papier dans « Charges »', 'Répondre aux demandes du cabinet', 'Donner votre accord sur chaque déclaration de TVA']],
   '0641': [['Comptabilité des 3 boutiques : Z, factures, banque, recharges', 'Contrôle mensuel du registre des téléphones et du livre de police', 'TVA mensuelle (CA3), déposée après votre accord', 'Comptes annuels, liasse fiscale, impôt sur les sociétés', 'Décisions des associés et dépôt au greffe'],
-    ['Clôturer chaque caisse le soir', 'Indiquer le magasin de chaque dépense déposée', 'Inscrire les rachats au livre de police', 'Répondre aux demandes du cabinet', 'Donner votre accord sur chaque déclaration de TVA']],
+    ['Clôturer chaque caisse le soir', 'Indiquer l’établissement de chaque dépense déposée', 'Inscrire les rachats au livre de police', 'Répondre aux demandes du cabinet', 'Donner votre accord sur chaque déclaration de TVA']],
   '0655': [['Comptabilité : Z, rachats, dépôt-vente, banque', 'Contrôle du livre de police et du registre des dépôts', 'TVA trimestrielle (CA3), déposée après votre accord', 'Comptes annuels, liasse fiscale, impôt sur les sociétés'],
     ['Inscrire chaque rachat au livre de police', 'Tenir le registre des dépôts et reverser les déposants', 'Déposer les factures papier dans « Charges »', 'Répondre aux demandes du cabinet']],
-  '0702': [['Comptabilité des 2 magasins (Lyon et Fort-de-France)', 'TVA mensuelle aux taux de métropole et des DOM', 'Déclarations OSS des ventes à distance dans l’Union', 'Comptes annuels, liasse fiscale, impôt sur les sociétés', 'Décisions des associés et dépôt au greffe'],
+  '0702': [['Comptabilité des 2 établissements (Lyon et Fort-de-France)', 'TVA mensuelle aux taux de métropole et des DOM', 'Déclarations OSS des ventes à distance dans l’Union', 'Comptes annuels, liasse fiscale, impôt sur les sociétés', 'Décisions des associés et dépôt au greffe'],
     ['Clôturer chaque caisse le soir', 'Conserver les preuves de sortie des envois vers les DOM et hors de l’Union', 'Déposer les factures papier dans « Charges »', 'Répondre aux demandes du cabinet', 'Donner votre accord sur chaque déclaration de TVA']],
 });
 Object.assign(INV_NAT, {
@@ -165,7 +165,7 @@ function sideSocProp(r) {
     h += navItem('Liaison et partage', 'link', { v: 'mc', t: 'liaison' }, r);
   }
   h += ng('La société');
-  if (D.shop) h += navItem((MAGS[d] || []).length > 1 ? 'Magasins' : 'Magasin', 'home', { v: 'soc', t: 'mags' }, r);
+  if (D.shop) h += navItem((ETABS[d] || []).length > 1 ? 'Établissements' : 'Établissement', 'home', { v: 'soc', t: 'etabs' }, r);
   h += navItem('Identité et paramètres fiscaux', 'gear', { v: 'soc', t: 'id' }, r);
   if (sc.role === 'prop' || sc.role === 'admin') h += navItem('Comptes et rôles', 'users', { v: 'soc', t: 'roles' }, r) + navItem('Journal d’audit', 'shield', { v: 'soc', t: 'audit' }, r);
   return h + sideFoot();
@@ -174,7 +174,7 @@ function sideFoot() {
   const p = PER[S.per];
   if (p.sp === 'cab') return `<div class="sfoot">Espace du cabinet. Le sélecteur « Qui regarde », en haut, fait passer côté société : chaque action apparaît aussitôt de l’autre côté.</div>`;
   const sc = scope();
-  return `<div class="sfoot"><b>${esc(CROLE[sc.role].lab)}</b>${sc.mgs ? ' · ' + sc.mgs.map(g => esc(magLab(p.d, g))).join(', ') : ''}<br>${sc.cab ? '« Mon cabinet » réunit tout le travail du cabinet, banque comprise. « Le dossier vu par le cabinet » montre les mêmes écrans que votre comptable, en lecture.' : 'Vous voyez les écrans de votre périmètre. Le cabinet ne peut jamais toucher à la vente, à la caisse, aux comptes ni aux réglages de la société.'}</div>`;
+  return `<div class="sfoot"><b>${esc(CROLE[sc.role].lab)}</b>${sc.mgs ? ' · ' + sc.mgs.map(g => esc(etabLab(p.d, g))).join(', ') : ''}<br>${sc.cab ? '« Mon cabinet » réunit tout le travail du cabinet, banque comprise. « Le dossier vu par le cabinet » montre les mêmes écrans que votre comptable, en lecture.' : 'Vous voyez les écrans de votre périmètre. Le cabinet ne peut jamais toucher à la vente, à la caisse, aux comptes ni aux réglages de la société.'}</div>`;
 }
 function viewCab(r) {
   switch (r.v) {
@@ -354,16 +354,16 @@ function salesBy(d, from, to, mg) {
 function socDash(d, r) {
   const D = DOS[d];
   if (!D.shop) return socAcc(d);
-  const p = PER[S.per], sc = scope(), mags = (MAGS[d] || []).filter(m => !sc.mgs || sc.mgs.includes(m[0]));
-  let h = pageHead('Tableau de bord', fdl(TODAY) + ' · ' + esc(D.nom) + (sc.mgs ? ' · ' + sc.mgs.map(g => esc(magLab(d, g))).join(', ') : ''));
+  const p = PER[S.per], sc = scope(), etabs = (ETABS[d] || []).filter(m => !sc.mgs || sc.mgs.includes(m[0]));
+  let h = pageHead('Tableau de bord', fdl(TODAY) + ' · ' + esc(D.nom) + (sc.mgs ? ' · ' + sc.mgs.map(g => esc(etabLab(d, g))).join(', ') : ''));
   const chg = chScope(d, chargesOf(d), 'soc'), me = p.n;
   const mine = chg.filter(x => x.st !== 'ok' && x.p && x.p.by === me);
   const ren = chg.filter(x => x.st === 'renv'), scl = chg.filter(x => x.st === 'sc'), av_ = chg.filter(x => x.st === 'av');
   if (ren.length) h += callout('bad', plural(ren.length, 'charge renvoyée', 'charges renvoyées') + ' par le cabinet', ren.map(x => esc(x.four || 'Justificatif') + ' : « ' + esc(x.p.renv ? x.p.renv.motif : '') + ' »').join(' · '), goBtn('Ouvrir les charges', { v: 'fin', t: 'charges' }, 'p s'));
   if (sc.role === 'vend') {
     h += `<div class="tiles s3">${tile('Mes dépôts en cours', mine.length, 'En attente du cabinet')}${tile('À compléter', scl.filter(x => x.p.by === me).length, 'Photos sans chiffres', scl.length ? 'warn' : '')}${tile('Renvoyées', ren.length, 'À corriger', ren.length ? 'bad' : '')}</div>`;
-    h += grid('g2', card('Déposer une dépense', `<p>Un ticket de parking, un achat de fournitures pour le magasin ? Photographiez-le : le cabinet le reçoit aussitôt et vous dit s’il manque quelque chose.</p><div class="acts">${btn(ic('upload', 16) + 'Ajouter une charge', 'chadd', { d }, 'p')}</div>`),
-      card('Ce que vous voyez', `<ul class="ticks"><li>Vos propres dépôts de charges, et leur état au cabinet.</li><li>Les caisses de votre magasin.</li></ul><ul class="ticks no"><li>Les chiffres de la société, la TVA, la banque et le cabinet : réservés aux administrateurs.</li></ul>`));
+    h += grid('g2', card('Déposer une dépense', `<p>Un ticket de parking, un achat de fournitures pour l’établissement ? Photographiez-le : le cabinet le reçoit aussitôt et vous dit s’il manque quelque chose.</p><div class="acts">${btn(ic('upload', 16) + 'Ajouter une charge', 'chadd', { d }, 'p')}</div>`),
+      card('Ce que vous voyez', `<ul class="ticks"><li>Vos propres dépôts de charges, et leur état au cabinet.</li><li>Les caisses de votre établissement.</li></ul><ul class="ticks no"><li>Les chiffres de la société, la TVA, la banque et le cabinet : réservés aux administrateurs.</li></ul>`));
     return h;
   }
   const nov = salesBy(d, '2027-11-01', '2027-11-30');
@@ -375,13 +375,13 @@ function socDash(d, r) {
   } else {
     const mg = sc.mgs[0], s = salesBy(d, '2027-11-01', '2027-11-30', mg);
     const pm = pend.filter(x => (x.mg || x.z.mg) === mg).reduce((t, x) => t + zNorm(x.z).ht + zNorm(x.z).occ.reduce((u, o) => u + o.ttc - o.tva, 0), 0);
-    h += `<div class="tiles s3">${tile('Ventes du magasin en novembre', eur0(s.ht + pm), 'Hors taxes')}${tile('Charges du magasin à valider', av_.length + scl.length, 'Au cabinet')}${tile('Renvoyées', ren.length, 'À corriger', ren.length ? 'bad' : '')}</div>`;
+    h += `<div class="tiles s3">${tile('Ventes de l’établissement en novembre', eur0(s.ht + pm), 'Hors taxes')}${tile('Charges de l’établissement à valider', av_.length + scl.length, 'Au cabinet')}${tile('Renvoyées', ren.length, 'À corriger', ren.length ? 'bad' : '')}</div>`;
   }
   const open = openReqs(d);
   const left = sc.cab ? card('Ce que le cabinet attend de vous', open.length ? reqMini(open.slice(0, 4)) : empty('Rien à faire : le cabinet a tout ce qu’il lui faut.'), open.length ? chip(open.length + ' en attente', 'warn') : '')
     : card('Vos charges', `<ul class="kv"><li><span>À valider par le cabinet</span><b>${av_.length}</b></li><li><span>Photos sans chiffres</span><b>${scl.length}</b></li><li><span>Renvoyées</span><b>${ren.length}</b></li></ul><div class="acts">${btn(ic('upload', 16) + 'Ajouter une charge', 'chadd', { d }, 'p s')}${goBtn('Toutes les charges', { v: 'fin', t: 'charges' }, 'q s')}</div>`);
-  const magRows = mags.map(m => { const s = salesBy(d, '2027-11-01', '2027-11-30', m[0]), pz = pend.filter(x => (x.mg || x.z.mg) === m[0]); return { m, ht: s.ht + pz.reduce((t, x) => t + zNorm(x.z).ht + zNorm(x.z).occ.reduce((u, o) => u + o.ttc - o.tva, 0), 0), pz: pz.length, ch: chg.filter(x => x.mg === m[0] && x.ym === '2027-11').reduce((t, x) => t + x.ht, 0) }; });
-  const right = card(mags.length > 1 ? 'Vos magasins en novembre' : 'Votre magasin en novembre', table([{ h: 'Magasin', k: x => `<b>${esc(x.m[1])}</b>` }, { h: 'Ventes HT', c: 'num', k: x => eur0(x.ht) }, { h: 'Charges HT', c: 'num', k: x => eur0(x.ch) }, { h: 'Caisse', k: x => x.pz ? chip(plural(x.pz, 'Z') + ' au cabinet', 'info s') : chip('À jour', 'ok s') }], magRows, { cls: 'compact' }));
+  const etabRows = etabs.map(m => { const s = salesBy(d, '2027-11-01', '2027-11-30', m[0]), pz = pend.filter(x => (x.mg || x.z.mg) === m[0]); return { m, ht: s.ht + pz.reduce((t, x) => t + zNorm(x.z).ht + zNorm(x.z).occ.reduce((u, o) => u + o.ttc - o.tva, 0), 0), pz: pz.length, ch: chg.filter(x => x.mg === m[0] && x.ym === '2027-11').reduce((t, x) => t + x.ht, 0) }; });
+  const right = card(etabs.length > 1 ? 'Vos établissements en novembre' : 'Votre établissement en novembre', table([{ h: 'Établissement', k: x => `<b>${esc(x.m[1])}</b>` }, { h: 'Ventes HT', c: 'num', k: x => eur0(x.ht) }, { h: 'Charges HT', c: 'num', k: x => eur0(x.ch) }, { h: 'Caisse', k: x => x.pz ? chip(plural(x.pz, 'Z') + ' au cabinet', 'info s') : chip('À jour', 'ok s') }], etabRows, { cls: 'compact' }));
   h += grid('g2', left, right);
   if (sc.fin) h += grid('g2w', card('Chiffre d’affaires par mois', barChart('dash-' + d, caSeries(d), null) + (pend.length ? `<p class="muted small">${ic('info', 14)} Hors taxes, y compris les ${plural(pend.length, 'Z')} de caisse en cours de comptabilisation.</p>` : '')), card('Prochaines échéances', echList(echeances(d).filter(e => e.st !== 'done').slice(0, 5), false), sc.cab ? goLink('Mes déclarations', { v: 'mc', t: 'decl' }) : ''));
   return h;
@@ -401,26 +401,26 @@ function caSeries(d) {
 
 /* ------------------------------------------------------------------ ventes et caisses (boutiques) */
 function socVentesShop(d, r) {
-  const D = DOS[d], sc = scope(), mags = (MAGS[d] || [['', D.court]]).filter(m => !sc.mgs || sc.mgs.includes(m[0]));
+  const D = DOS[d], sc = scope(), etabs = (ETABS[d] || [['', D.court]]).filter(m => !sc.mgs || sc.mgs.includes(m[0]));
   const m = r.m || '2027-11', from = m + '-01', to = m + '-31';
   const acc = {}, by = (a, g, v) => { const o = acc[a] || (acc[a] = {}); o[g] = (o[g] || 0) + v; };
   for (const e of S.E) {
     if (e.d !== d || e.j !== 'VT' || e.dt < from || e.dt > to) continue;
-    const g = e.mg || (sc.mgs ? '' : (mags[0] || [''])[0]); if (sc.mgs && !sc.mgs.includes(g)) continue;
+    const g = e.mg || (sc.mgs ? '' : (etabs[0] || [''])[0]); if (sc.mgs && !sc.mgs.includes(g)) continue;
     for (const l of e.l) if (l.a.startsWith('70')) by(l.a, g, (l.c || 0) - (l.d || 0));
   }
   const pend = S.PC.filter(x => x.d === d && x.kind === 'zt' && x.st === 'todo' && x.dt >= from && x.dt <= to);
-  for (const x of pend) { const z = zNorm(x.z), g = x.mg || z.mg || (sc.mgs ? '' : (mags[0] || [''])[0]); if (sc.mgs && !sc.mgs.includes(g)) continue; z.l.forEach(l => by(l.a, g, l.ht)); z.occ.forEach(o => by(o.acc, g, o.ttc - o.tva)); }
+  for (const x of pend) { const z = zNorm(x.z), g = x.mg || z.mg || (sc.mgs ? '' : (etabs[0] || [''])[0]); if (sc.mgs && !sc.mgs.includes(g)) continue; z.l.forEach(l => by(l.a, g, l.ht)); z.occ.forEach(o => by(o.acc, g, o.ttc - o.tva)); }
   const rows = Object.keys(acc).sort().map(a => ({ a, v: acc[a] }));
   const tot = g => rows.reduce((s, x) => s + (x.v[g] || 0), 0);
-  let h = pageHead('Ventes et caisses', 'Les ventes des caisses certifiées et de la boutique en ligne, par nature et par magasin. Les Z arrivent seuls au cabinet chaque soir.', sc.fin ? btn(ic('plus', 16) + 'Facture à un professionnel', 'newinv', {}, 'q') : '');
+  let h = pageHead('Ventes et caisses', 'Les ventes des caisses certifiées et de la boutique en ligne, par nature et par établissement. Les Z arrivent seuls au cabinet chaque soir.', sc.fin ? btn(ic('plus', 16) + 'Facture à un professionnel', 'newinv', {}, 'q') : '');
   h += card('Ventes hors taxes de ' + mlab(m) + ' par nature', table([{ h: 'Nature', k: x => `<b>${esc(accLab(x.a))}</b>${MARGE_ACC.includes(x.a) ? `<small class="blk ex">Régime de la marge : prix de vente moins TVA sur marge</small>` : x.a === '706700' ? `<small class="blk ex">Commission sur les recharges vendues pour l’opérateur</small>` : ''}` }]
-    .concat(mags.map(g => ({ h: esc(g[1]), c: 'num', k: x => x.v[g[0]] ? eur0(x.v[g[0]]) : '—' }))).concat(mags.length > 1 ? [{ h: 'Total', c: 'num', k: x => `<b>${eur0(Object.values(x.v).reduce((s, v) => s + v, 0))}</b>` }] : []), rows,
-    { foot: `<tr class="tot"><td><b>Total</b></td>${mags.map(g => `<td class="num"><b>${eur0(tot(g[0]))}</b></td>`).join('')}${mags.length > 1 ? `<td class="num"><b>${eur0(mags.reduce((s, g) => s + tot(g[0]), 0))}</b></td>` : ''}</tr>` }) +
+    .concat(etabs.map(g => ({ h: esc(g[1]), c: 'num', k: x => x.v[g[0]] ? eur0(x.v[g[0]]) : '—' }))).concat(etabs.length > 1 ? [{ h: 'Total', c: 'num', k: x => `<b>${eur0(Object.values(x.v).reduce((s, v) => s + v, 0))}</b>` }] : []), rows,
+    { foot: `<tr class="tot"><td><b>Total</b></td>${etabs.map(g => `<td class="num"><b>${eur0(tot(g[0]))}</b></td>`).join('')}${etabs.length > 1 ? `<td class="num"><b>${eur0(etabs.reduce((s, g) => s + tot(g[0]), 0))}</b></td>` : ''}</tr>` }) +
     (pend.length ? `<p class="muted small">${ic('info', 14)} Dont ${plural(pend.length, 'Z')} de fin de mois transmis et en cours de comptabilisation au cabinet.</p>` : ''));
   const zs = S.E.filter(e => e.d === d && e.j === 'VT' && e.src === 'z' && e.s === 'd' && (!sc.mgs || sc.mgs.includes(e.mg))).map(e => ({ num: e.p, dt: e.dt, mg: e.mg, tot: e.l.filter(l => /^(530|5115|4673)/.test(l.a)).reduce((s, l) => s + (l.d || 0), 0), st: 'ok' }))
     .concat(pend.filter(x => !sc.mgs || sc.mgs.includes(x.mg || x.z.mg)).map(x => ({ num: x.num, dt: x.dt, mg: x.mg || x.z.mg, tot: x.z.tot, st: 'todo', per: x.z.per }))).sort((a, b) => b.dt.localeCompare(a.dt) || (a.mg || '').localeCompare(b.mg || ''));
-  h += card('Z de caisse de novembre', table([{ h: 'Z', k: x => `<span class="mono">${esc(x.num)}</span>` }, { h: 'Date', k: x => fd(x.dt) }].concat(mags.length > 1 ? [{ h: 'Magasin', k: x => esc(magLab(d, x.mg)) }] : []).concat([
+  h += card('Z de caisse de novembre', table([{ h: 'Z', k: x => `<span class="mono">${esc(x.num)}</span>` }, { h: 'Date', k: x => fd(x.dt) }].concat(etabs.length > 1 ? [{ h: 'Établissement', k: x => esc(etabLab(d, x.mg)) }] : []).concat([
     { h: 'Total TTC', c: 'num', k: x => eur(x.tot) }, { h: 'E-reporting', k: () => chip('Transmis', 'ok s') }, { h: 'Au cabinet', k: x => x.st === 'ok' ? chip('Comptabilisé', 'ok s') : chip('Reçu · en cours', 'info s') }]), zs, { cls: 'compact' }) +
     clair('Chaque soir, la caisse certifiée envoie son Z au cabinet sous forme de données : ventes par taux, occasions au régime de la marge' + (D.feats.mandat ? ', recharges vendues pour l’opérateur' : '') + (D.feats.depot ? ', ventes des déposants' : '') + '. Le e-reporting des ventes aux particuliers part automatiquement par la plateforme agréée.'));
   return h;
@@ -429,18 +429,18 @@ function socVentesShop(d, r) {
 /* ------------------------------------------------------------------ pages « La société » */
 function socAdmin(d, r) {
   const D = DOS[d], sc = scope(), t = r.t || 'id';
-  if (t === 'mags' && D.shop) {
-    const mags = (MAGS[d] || []).filter(m => !sc.mgs || sc.mgs.includes(m[0]));
+  if (t === 'etabs' && D.shop) {
+    const etabs = (ETABS[d] || []).filter(m => !sc.mgs || sc.mgs.includes(m[0]));
     const team = g => Object.keys(PER).filter(k => PER[k].d === d && (!PER[k].mgs || PER[k].mgs.includes(g)));
-    return pageHead(mags.length > 1 ? 'Magasins' : 'Magasin', 'Les points de vente de la société, leurs caisses et leur équipe.') + mags.map(m => card(esc(m[1]), `<ul class="kv"><li><span>Ville</span><span>${esc(m[2] || m[1])}</span></li><li><span>Caisse</span><span>Logiciel de caisse certifié · Z transmis chaque soir</span></li><li><span>TVA</span><span>${m[0] === 'FDF' ? 'Taux des DOM : 8,5 % et 2,1 %' : 'Taux de métropole'}</span></li></ul><div class="who-l">${team(m[0]).map(k => `<span class="who2">${av(k, 'sm')}<span><b>${esc(PER[k].n)}</b><small class="blk muted">${esc(CROLE[PER[k].role || 'prop'].lab)}</small></span></span>`).join('')}</div>`)).join('');
+    return pageHead(etabs.length > 1 ? 'Établissements' : 'Établissement', 'Les points de vente de la société, leurs caisses et leur équipe.') + etabs.map(m => card(esc(m[1]), `<ul class="kv"><li><span>Ville</span><span>${esc(m[2] || m[1])}</span></li><li><span>Caisse</span><span>Logiciel de caisse certifié · Z transmis chaque soir</span></li><li><span>TVA</span><span>${m[0] === 'FDF' ? 'Taux des DOM : 8,5 % et 2,1 %' : 'Taux de métropole'}</span></li></ul><div class="who-l">${team(m[0]).map(k => `<span class="who2">${av(k, 'sm')}<span><b>${esc(PER[k].n)}</b><small class="blk muted">${esc(CROLE[PER[k].role || 'prop'].lab)}</small></span></span>`).join('')}</div>`)).join('');
   }
   if (t === 'roles' && (sc.role === 'prop' || sc.role === 'admin')) {
     const ppl = Object.keys(PER).filter(k => PER[k].d === d);
     const yes = b => b ? chip('Oui', 'ok s') : chip('Non', 's');
     return pageHead('Comptes et rôles', 'Qui voit quoi dans l’espace de la société. Le cabinet lié n’est pas un utilisateur de la société : il voit ce que vous partagez.') +
       card('Les personnes de la société', table([{ h: 'Personne', k: k => `<span class="who2">${av(k, 'sm')}<span><b>${esc(PER[k].n)}</b><small class="blk muted">${esc(PER[k].r)}</small></span></span>` },
-        { h: 'Rôle', k: k => esc(CROLE[PER[k].role || 'prop'].lab) }, { h: 'Magasins', k: k => PER[k].mgs ? PER[k].mgs.map(g => esc(magLab(d, g))).join(', ') : 'Tous' },
-        { h: 'Charges', k: k => ({ all: 'Toutes', mag: 'De ses magasins', own: 'Ses dépôts' })[CROLE[PER[k].role || 'prop'].chg] }, { h: 'TVA', k: k => yes(CROLE[PER[k].role || 'prop'].tva) },
+        { h: 'Rôle', k: k => esc(CROLE[PER[k].role || 'prop'].lab) }, { h: 'Établissements', k: k => PER[k].mgs ? PER[k].mgs.map(g => esc(etabLab(d, g))).join(', ') : 'Tous' },
+        { h: 'Charges', k: k => ({ all: 'Toutes', etab: 'De ses établissements', own: 'Ses dépôts' })[CROLE[PER[k].role || 'prop'].chg] }, { h: 'TVA', k: k => yes(CROLE[PER[k].role || 'prop'].tva) },
         { h: 'Mon cabinet', k: k => yes(CROLE[PER[k].role || 'prop'].cab) }, { h: 'Accord sur la TVA', k: k => yes(CROLE[PER[k].role || 'prop'].accord) }], ppl)) +
       (S.L[d].st !== 'liee' ? card('Le cabinet', `<p>Aucun cabinet n’est encore relié à votre espace Piliqi.</p>`) : card('Le cabinet lié', `<div class="who2">${av('paul')}<span><b>Cabinet Exemple</b><small class="blk muted">Relié depuis le ${fd(S.L[d].since || '2027-01-01')} · expert-comptable : Claire D.</small></span></div>` + callout('info', 'Ce que le cabinet ne peut jamais faire', 'Il ne voit ni vos clients, ni vos fournisseurs, ni vos produits ; jamais la vente, l’encaissement, la caisse, les comptes ni les réglages de la société. Il prépare, il valide les charges et les déclarations, il vous pose des questions : c’est tout.')));
   }
@@ -467,7 +467,7 @@ function pgImpots(d) {
   const D = DOS[d], E = echeances(d).filter(e => e.k === 'Fiscal'), I = D.kind === 'is' ? isEst(d) : null;
   return pageHead('Impôts et taxes', 'Les impôts de la société, leurs échéances et leur estimation.') +
     grid('g2', card('Impôt sur les sociétés 2027', I ? `<div class="big-amt"><small>Estimation au 30/11</small><b>${eur0(I.is)}</b></div><ul class="kv"><li><span>Bénéfice fiscal estimé</span><b>${eur0(I.base)}</b></li><li><span>Acomptes déjà versés</span><b>${eur0(I.paid)}</b></li><li><span>4e acompte du 15/12</span><b>${I.dispense ? 'Dispense possible' : eur0(I.a4)}</b></li></ul>` + clair('Taux réduit de 15 % jusqu’à 42 500 € de bénéfice pour les PME qui remplissent les conditions, 25 % au-delà. Le cabinet affine l’estimation avant chaque acompte.') : empty('Pas d’impôt sur les sociétés')),
-      card('Échéances fiscales', echList(E, false))) + (D.feats && D.feats.multi ? callout('info', 'CFE : un avis par commune', 'La cotisation foncière des entreprises est due dans chaque commune où la société a un magasin. Les avis sont dans votre espace professionnel des impôts.') : '');
+      card('Échéances fiscales', echList(E, false))) + (D.feats && D.feats.multi ? callout('info', 'CFE : un avis par commune', 'La cotisation foncière des entreprises est due dans chaque commune où la société a un établissement. Les avis sont dans votre espace professionnel des impôts.') : '');
 }
 function pgRemu(d) {
   const P = SEED.PAIEX[d], D = DOS[d];
@@ -558,8 +558,8 @@ function renderTour() {
   el.innerHTML = `<div class="dh"><div><b>Parcours guidé</b><div class="dsub">${done} étape${done > 1 ? 's' : ''} sur ${total}</div></div><button class="ib" data-a="tourclose" aria-label="Fermer le parcours">${ic('x')}</button></div>
   ${meter(done / total * 100)}
   ${S.tourIntro ? `<div class="intro"><p><b>Bienvenue dans la maquette unique de Piliqi.</b> Nous sommes le vendredi 3 décembre 2027 : les règles 2027 s’appliquent et se mettent à jour toutes seules.</p>
-  <p>Le <b>Cabinet Exemple</b> suit sept clients : une menuiserie, un hôtel, un médecin, et quatre commerces — deux boutiques de téléphonie (neuf, occasion à la TVA sur marge, pièces, accessoires, réparations), un magasin d’occasion avec dépôt-vente, une épicerie fine à Lyon et en Martinique. Le bouton <b>« Nouveau client »</b> en crée d’autres, de tout type : société, commerce, profession libérale, SCI, location meublée, association.</p>
-  <p>Le sélecteur <b>« Qui regarde »</b>, en haut, fait passer d’une personne à l’autre : le comptable, le propriétaire, un administrateur, un responsable de magasin, un vendeur. Chacun voit son périmètre ; chaque action apparaît aussitôt de l’autre côté. « Réinitialiser » remet tout à zéro.</p>
+  <p>Le <b>Cabinet Exemple</b> suit sept clients : une menuiserie, un hôtel, un médecin, et quatre commerces — deux boutiques de téléphonie (neuf, occasion à la TVA sur marge, pièces, accessoires, réparations), un établissement d’occasion avec dépôt-vente, une épicerie fine à Lyon et en Martinique. Le bouton <b>« Nouveau client »</b> en crée d’autres, de tout type : société, commerce, profession libérale, SCI, location meublée, association.</p>
+  <p>Le sélecteur <b>« Qui regarde »</b>, en haut, fait passer d’une personne à l’autre : le comptable, le propriétaire, un administrateur, un responsable d’établissement, un vendeur. Chacun voit son périmètre ; chaque action apparaît aussitôt de l’autre côté. « Réinitialiser » remet tout à zéro.</p>
   ${btn('Commencer', 'introok', {}, 'p s')}</div>` : ''}
   ${TOUR.map((sc, k) => {
     const n = sc.steps.filter((_, i) => stepDone(sc, i)).length;

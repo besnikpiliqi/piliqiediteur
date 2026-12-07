@@ -21,28 +21,28 @@ Dans la maquette, on change de compte avec « Qui regarde ». Dans PILIQI, chaqu
 | --- | --- | --- |
 | Cabinet | `cabinet` | les comptes du cabinet comptable |
 | Société | `societe` | le propriétaire et les administrateurs de la société |
-| Magasin | `app` | les comptes d'un magasin, ainsi que le propriétaire et les administrateurs qui y ont accès |
+| Établissement | `app` | les comptes d'un établissement, ainsi que le propriétaire et les administrateurs qui y ont accès |
 
-**Le cabinet n'entre jamais dans un magasin.** Il voit la comptabilité de son client par le lien (dossier → « Ventes et achats », « Pièces », etc.), selon les huit cases que le client a cochées.
+**Le cabinet n'entre jamais dans un établissement.** Il voit la comptabilité de son client par le lien (dossier → « Ventes et achats », « Pièces », etc.), selon les huit cases que le client a cochées.
 
-### Les comptes d'une société qui a des magasins
+### Les comptes d'une société qui a des établissements
 
-Les valeurs viennent de `CROLE` (`app-fin.js`) et de `droitsMag()` (`app-mag.js`).
+Les valeurs viennent de `CROLE` (`app-fin.js`) et de `droitsEtab()` (`app-etab.js`).
 
 | Rôle | Où | Ce qu'il fait | Ce qu'il ne fait pas |
 | --- | --- | --- | --- |
-| **Propriétaire** (un seul par société) | toute la société, tous les magasins | tout : finances, TVA, page « Cabinet comptable », accord donné au cabinet, toutes les charges, tout le stock, graphiques, équipe | **il ne vend jamais** : pas de caisse |
-| **Administrateur, tous les magasins** | tous les magasins | comme le propriétaire, et ses droits de société (gérer les magasins, nommer les responsables, régler les paramètres, redonner un accès) sont cochés un par un | il ne donne pas l'accord au cabinet ; il ne vend pas |
-| **Administrateur, une partie des magasins** | seulement ses magasins | les magasins qu'on lui a confiés : leurs charges, leur stock | ni les finances, ni la TVA, ni le cabinet de la société ; il ne vend pas |
-| **Responsable d'un magasin** | son magasin | vend ; voit tous les documents du magasin ; remises ; achats et leur validation ; paramètres ; équipe (créer des comptes) ; charges du magasin ; clôture de caisse | rien en dehors de son magasin ; pas de graphiques sauf autorisation |
-| **Vendeur** | son magasin | vend et encaisse avec sa caisse personnelle (« Ma caisse ») ; clients ; devis ; ses factures | ne voit que ses propres factures ; pas d'achats, de fournisseurs, de paramètres, d'équipe, de téléchargements, de graphiques ni de clôture |
-| **Observateur** | son magasin | consulte les fiches et les documents | ne vend rien, n'écrit rien |
+| **Propriétaire** (un seul par société) | toute la société, tous les établissements | tout : finances, TVA, page « Cabinet comptable », accord donné au cabinet, toutes les charges, tout le stock, graphiques, équipe | **il ne vend jamais** : pas de caisse |
+| **Administrateur, tous les établissements** | tous les établissements | comme le propriétaire, et ses droits de société (gérer les établissements, nommer les responsables, régler les paramètres, redonner un accès) sont cochés un par un | il ne donne pas l'accord au cabinet ; il ne vend pas |
+| **Administrateur, une partie des établissements** | seulement ses établissements | les établissements qu'on lui a confiés : leurs charges, leur stock | ni les finances, ni la TVA, ni le cabinet de la société ; il ne vend pas |
+| **Responsable d'un établissement** | son établissement | vend ; voit tous les documents de l'établissement ; remises ; achats et leur validation ; paramètres ; équipe (créer des comptes) ; charges de l'établissement ; clôture de caisse | rien en dehors de son établissement ; pas de graphiques sauf autorisation |
+| **Vendeur** | son établissement | vend et encaisse avec sa caisse personnelle (« Ma caisse ») ; clients ; devis ; ses factures | ne voit que ses propres factures ; pas d'achats, de fournisseurs, de paramètres, d'équipe, de téléchargements, de graphiques ni de clôture |
+| **Observateur** | son établissement | consulte les fiches et les documents | ne vend rien, n'écrit rien |
 
-Pour les comptes d'un magasin, les autorisations sont des cases (47 dans PILIQI, `AUT` dans `app-auts.js`). Chaque rôle part d'un modèle (`MODELE_AUT` : vendeur, observateur), et le responsable a tout. Trois cases sont réservées au propriétaire : télécharger les documents, voir les graphiques du tableau de bord, ajouter les charges.
+Pour les comptes d'un établissement, les autorisations sont des cases (47 dans PILIQI, `AUT` dans `app-auts.js`). Chaque rôle part d'un modèle (`MODELE_AUT` : vendeur, observateur), et le responsable a tout. Trois cases sont réservées au propriétaire : télécharger les documents, voir les graphiques du tableau de bord, ajouter les charges.
 
-### Les sociétés sans magasin
+### Les sociétés sans établissement dans PILIQI
 
-Le dirigeant d'une société sans magasin PILIQI (par exemple une SAS de menuiserie, un hôtel, un médecin) a seulement l'espace société. Il y trouve :
+Le dirigeant d'une société sans établissement dans PILIQI (par exemple une SAS de menuiserie, un hôtel, un médecin) a seulement l'espace société. Il y trouve :
 
 - ses ventes, ses achats, sa banque, ses finances (charges, TVA, trésorerie, impôts…) ;
 - l'échange avec son cabinet, dans le groupe « Mon cabinet » du menu : vue d'ensemble, à faire, messages, documents, déclarations, paie, juridique, mission, liaison ;
@@ -83,15 +83,15 @@ Chacun ne voit que les dossiers de son équipe (« Gérer l'équipe » d'un doss
 | `ines` | Inès B. | Collaboratrice comptable | cabinet | 18 | 12 | 3 | [ouvrir](modeles/comptes/ines.md) |
 | `sarah` | Sarah V. | Gestionnaire de paie | cabinet | 8 | 6 | 4 | [ouvrir](modeles/comptes/sarah.md) |
 | `marc` | Marc L. | Juriste | cabinet | 14 | 10 | 3 | [ouvrir](modeles/comptes/marc.md) |
-| `jmorel` | J. Morel | Président · SAS Atelier Morel | société et magasins | 24 | 0 | 0 | [ouvrir](modeles/comptes/jmorel.md) |
-| `srenaud` | S. Renaud | Gérant · SARL Hôtel des Tilleuls | société et magasins | 23 | 13 | 0 | [ouvrir](modeles/comptes/srenaud.md) |
-| `drak` | Dr A. K. | Médecin généraliste | société et magasins | 10 | 6 | 0 | [ouvrir](modeles/comptes/drak.md) |
-| `nlebrun` | N. Lebrun | Propriétaire · SAS Lebrun Mobile | société et magasins | 50 | 26 | 2 | [ouvrir](modeles/comptes/nlebrun.md) |
-| `shaddad` | S. Haddad | Propriétaire · SAS Mobile Express | société et magasins | 50 | 25 | 2 | [ouvrir](modeles/comptes/shaddad.md) |
-| `lfontaine` | L. Fontaine | Administrateur, tous les magasins · Mobile Express | société et magasins | 47 | 24 | 5 | [ouvrir](modeles/comptes/lfontaine.md) |
-| `hperrin` | H. Perrin | Responsable du magasin de Montreuil | société et magasins | 27 | 0 | 0 | [ouvrir](modeles/comptes/hperrin.md) |
-| `tgirard` | T. Girard | Vendeur · magasin de Vincennes | société et magasins | 12 | 0 | 15 | [ouvrir](modeles/comptes/tgirard.md) |
-| `jmasson` | J. Masson | Propriétaire · SARL Troc Multimédia | société et magasins | 50 | 31 | 2 | [ouvrir](modeles/comptes/jmasson.md) |
-| `cferrand` | C. Ferrand | Propriétaire · SAS Maison Ferrand | société et magasins | 48 | 22 | 3 | [ouvrir](modeles/comptes/cferrand.md) |
-| `lferrand` | L. Ferrand | Administrateur, une partie des magasins (Fort-de-France) | société et magasins | 30 | 18 | 8 | [ouvrir](modeles/comptes/lferrand.md) |
-| `mjoseph` | M. Joseph | Responsable du magasin des Halles (Lyon) | société et magasins | 26 | 0 | 1 | [ouvrir](modeles/comptes/mjoseph.md) |
+| `jmorel` | J. Morel | Président · SAS Atelier Morel | société et établissements | 24 | 0 | 0 | [ouvrir](modeles/comptes/jmorel.md) |
+| `srenaud` | S. Renaud | Gérant · SARL Hôtel des Tilleuls | société et établissements | 23 | 13 | 0 | [ouvrir](modeles/comptes/srenaud.md) |
+| `drak` | Dr A. K. | Médecin généraliste | société et établissements | 10 | 6 | 0 | [ouvrir](modeles/comptes/drak.md) |
+| `nlebrun` | N. Lebrun | Propriétaire · SAS Lebrun Mobile | société et établissements | 50 | 26 | 2 | [ouvrir](modeles/comptes/nlebrun.md) |
+| `shaddad` | S. Haddad | Propriétaire · SAS Mobile Express | société et établissements | 50 | 25 | 2 | [ouvrir](modeles/comptes/shaddad.md) |
+| `lfontaine` | L. Fontaine | Administrateur, tous les établissements · Mobile Express | société et établissements | 47 | 24 | 5 | [ouvrir](modeles/comptes/lfontaine.md) |
+| `hperrin` | H. Perrin | Responsable de l'établissement de Montreuil | société et établissements | 27 | 0 | 0 | [ouvrir](modeles/comptes/hperrin.md) |
+| `tgirard` | T. Girard | Vendeur · établissement de Vincennes | société et établissements | 12 | 0 | 15 | [ouvrir](modeles/comptes/tgirard.md) |
+| `jmasson` | J. Masson | Propriétaire · SARL Troc Multimédia | société et établissements | 50 | 31 | 2 | [ouvrir](modeles/comptes/jmasson.md) |
+| `cferrand` | C. Ferrand | Propriétaire · SAS Maison Ferrand | société et établissements | 48 | 22 | 3 | [ouvrir](modeles/comptes/cferrand.md) |
+| `lferrand` | L. Ferrand | Administrateur, une partie des établissements (Fort-de-France) | société et établissements | 30 | 18 | 8 | [ouvrir](modeles/comptes/lferrand.md) |
+| `mjoseph` | M. Joseph | Responsable de l'établissement des Halles (Lyon) | société et établissements | 26 | 0 | 1 | [ouvrir](modeles/comptes/mjoseph.md) |

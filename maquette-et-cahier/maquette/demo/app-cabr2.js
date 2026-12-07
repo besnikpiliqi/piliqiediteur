@@ -1,6 +1,6 @@
 /* ==================================================================
    ESPACE DU CABINET (suite) : clients, collaborateurs, invitations et
-   demandes, téléchargement, journal d'audit, et le magasin d'un client
+   demandes, téléchargement, journal d'audit, et l’établissement d'un client
    ouvert par le cabinet, en consultation.
    ================================================================== */
 
@@ -8,7 +8,7 @@
 const nomDuProprietaire = d => { if (DOS[d].shop) { const p = membres(d).find(m => m.role === 'prop'); return p ? p.n : null; } return DOS[d].dir && PER[DOS[d].dir] ? PER[DOS[d].dir].n : null; };
 function actionsClient(d) {
   const L = [fiLink('Ouvrir', 'go', { r: RC('clients', { x: d }) }, { icon: 'eye' })];
-  if (magasinsOuverts(d).length) L.push(fiLink('Graphiques', 'go', { r: RC('clients', { x: d, s: 'graph' }) }, { icon: 'chart' }));
+  if (etablissementsOuverts(d).length) L.push(fiLink('Graphiques', 'go', { r: RC('clients', { x: d, s: 'graph' }) }, { icon: 'chart' }));
   if (accordeLesCharges(d)) L.push(fiLink('Charges', 'go', { r: RC('clients', { x: d, s: 'charges' }) }, { icon: 'receipt' }));
   if (voitLaTvaDuClient(d)) L.push(fiLink('TVA', 'go', { r: RC('clients', { x: d, s: 'tva' }) }, { icon: 'scale' }));
   if (estProprietaireCab()) L.push(fiLink('Confier', 'cabconfier', { d }, { icon: 'user' }), fiLink('Mettre fin au lien', 'cabfinlien', { d }, { icon: 'unlink', c: 'danger' }));
@@ -21,7 +21,7 @@ function pgClientsCab() {
     { h: 'SIREN', k: d => esc(sirenClient(d)), s: d => sirenClient(d) },
     { h: 'Ville du siège', k: d => villeClient(d) ? esc(villeClient(d)) : '<span class="ph">—</span>' },
     { h: 'Lié depuis', k: d => fd(S.L[d].since) },
-    { h: 'Magasins', k: d => String(magasinsOuverts(d).length) },
+    { h: 'Établissements', k: d => String(etablissementsOuverts(d).length) },
   ];
   if (prop) cols.push({ h: 'Collaborateurs confiés', k: d => { const c = collaborateursConfies(d); return c.length ? c.map(esc).join('<br>') : '<span class="ph">Aucun</span>'; } });
   return fiPage('Clients', fiTable({ id: 'clients-du-cabinet', search: 1, per: 10, rows: L, cols, ra: actionsClient, empty: 'Aucun client', emptyD: prop ? 'Invitez vos clients par leur SIREN, dans « Invitations et demandes ».' : 'Le propriétaire du cabinet vous confie ses clients.', eicon: 'office' }));
@@ -37,13 +37,13 @@ function pgFicheClient(d) {
     ['Immatriculation', I && I.imm ? esc(I.imm) : null, 'Non renseignée'], ['N° de TVA', tva ? esc(tva) : null, 'Non renseigné'], ['Siège', siege ? esc(siege) : null, 'Non renseigné'],
     ['Régime de TVA', esc(regimeClient(d))], ['Mois de fin d’exercice', esc(ucf(finExercice(d)))], ['Statut', 'Validée']], 2));
   const Au = autorisationsListe(d);
-  h += fiSec(`${hi('lock', 24)} Autorisations accordées à votre cabinet`, Au.length ? `<ul class="pg-ul">${Au.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '<p>Ce client n’accorde aucune autorisation : votre cabinet ne voit aucune pièce de ses magasins et n’en télécharge aucune.</p>');
-  const mags = magasinsOuverts(d).slice().sort((a, b) => a[1].localeCompare(b[1]));
-  h += fiSec(`${hi('store', 24)} Magasins`, mags.length ? mags.map(([g, nom]) => { const f = magFiche(d, g); return `<div class="pg-ligne" data-magasin="${g}"><div><p class="pg-b">${esc(nom)} <span class="pg-gris">(${esc(g)})</span></p><p class="pg-gris">${esc(f.ville || 'Ville non renseignée')} · ${esc(etatMag(f))}</p></div>${fiBtn('Ventes et achats', 'cabmag', { d, g }, { icon: 'arrowr' })}</div>`; }).join('') : '<p>Ce client n’a encore aucun magasin.</p>');
+  h += fiSec(`${hi('lock', 24)} Autorisations accordées à votre cabinet`, Au.length ? `<ul class="pg-ul">${Au.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '<p>Ce client n’accorde aucune autorisation : votre cabinet ne voit aucune pièce de ses établissements et n’en télécharge aucune.</p>');
+  const etabs = etablissementsOuverts(d).slice().sort((a, b) => a[1].localeCompare(b[1]));
+  h += fiSec(`${hi('store', 24)} Établissements`, etabs.length ? etabs.map(([g, nom]) => { const f = etabFiche(d, g); return `<div class="pg-ligne" data-etablissement="${g}"><div><p class="pg-b">${esc(nom)} <span class="pg-gris">(${esc(g)})</span></p><p class="pg-gris">${esc(f.ville || 'Ville non renseignée')} · ${esc(etatEtab(f))}</p></div>${fiBtn('Ventes et achats', 'cabetab', { d, g }, { icon: 'arrowr' })}</div>`; }).join('') : '<p>Ce client n’a encore aucun établissement.</p>');
   if (prop) { const c = collaborateursConfies(d); h += fiSec(`${hi('users', 24)} Collaborateurs confiés`, `<p>${c.length ? esc(c.join(', ')) : 'Aucun : vous seul suivez ce client.'}</p>`); }
   const O = origineDuLien(d);
   h += fiSec(`${hi('arrows', 24)} Le lien`, `<p>${esc(((ORIGINE_DU_LIEN[O.orig] || O.orig) + ', actif depuis le ' + fd(S.L[d].since) + (O.par ? ' · demandé par ' + O.par : '') + (O.rep ? ' · accepté par ' + O.rep : '')).replace(/\.?$/, '.'))}</p><p class="pg-gris">${PROCHAINES_ETAPES}</p>`);
-  const acts = (mags.length ? fiBtn('Graphiques', 'go', { r: RC('clients', { x: d, s: 'graph' }) }, { c: 'gray', icon: 'chart' }) : '')
+  const acts = (etabs.length ? fiBtn('Graphiques', 'go', { r: RC('clients', { x: d, s: 'graph' }) }, { c: 'gray', icon: 'chart' }) : '')
     + (accordeLesCharges(d) ? fiBtn('Charges', 'go', { r: RC('clients', { x: d, s: 'charges' }) }, { c: 'gray', icon: 'receipt' }) : '')
     + (voitLaTvaDuClient(d) ? fiBtn('TVA', 'go', { r: RC('clients', { x: d, s: 'tva' }) }, { c: 'gray', icon: 'scale' }) : '')
     + (prop ? fiBtn('Mettre fin au lien', 'cabfinlien', { d }, { c: 'danger', icon: 'unlink' }) : '');
@@ -52,7 +52,7 @@ function pgFicheClient(d) {
 function pgGraphiquesClient(d) {
   let h = '';
   if (voitLaTvaDuClient(d)) h += messageTvaHtml(messageTva(d, true, true));
-  h += magasinsOuverts(d).length ? grilleDesGraphiques(d) : fiSec('', `<p data-graphiques-sans-magasin>${SANS_MAGASIN}</p>`);
+  h += etablissementsOuverts(d).length ? grilleDesGraphiques(d) : fiSec('', `<p data-graphiques-sans-etablissement>${SANS_ETABLISSEMENT}</p>`);
   /* le crédit de TVA se voit sur la page TVA du client ; sans les charges, pas de lien */
   h = voitLaTvaDuClient(d) ? h.replace(/data-a="chcredgo"/g, `data-a="cabtva" data-d="${d}"`) : h.replace(/<button[^>]*data-a="chcredgo"[^>]*>[\s\S]*?<\/button>/g, '');
   return fiPage(esc('Tableau de bord de ' + rsClient(d)), h, { bc: bcClient(d, 'Graphiques') });
@@ -95,8 +95,8 @@ F.cabfinlien = f => {
   if ((rb.v === 'c' && rb.x === d) || (rb.v === 'dos' && rb.d === d && !dosVisible(d))) go({ v: 'c', t: 'clients' }); else render();
   fiNotify('Le lien avec ce client a pris fin.');
 };
-/* Ouvrir le magasin : le panneau des magasins, pour le compte du cabinet */
-A.cabmag = ds => { if (!lienOuvert(ds.d) || !magasinsOuverts(ds.d).some(m => m[0] === ds.g)) return fiRefuse('Ce magasin n’est pas ouvert à votre compte.'); ouvrirLeClient(ds.d); go({ v: 'm', g: ds.g, t: 'dash' }); };
+/* Ouvrir l’établissement : le panneau des établissements, pour le compte du cabinet */
+A.cabetab = ds => { if (!lienOuvert(ds.d) || !etablissementsOuverts(ds.d).some(m => m[0] === ds.g)) return fiRefuse('Cet établissement n’est pas ouvert à votre compte.'); ouvrirLeClient(ds.d); go({ v: 'm', g: ds.g, t: 'dash' }); };
 
 /* ------------------------------------------------------------------ Collaborateurs (CollaborateurResource, ListCollaborateurs, FicheDuCollaborateur) */
 const signauxCol = c => [c.mdpId ? 'Mot de passe : l’identifiant' : null, !c.last ? 'Jamais connecté' : null].filter(Boolean);
@@ -169,11 +169,11 @@ F.colacces = f => {
   c.mdpId = false; audit('cab', 'Accès', 'Accès redonné', { objet: c.n });
   closeModal(); render(); fiNotify('Accès redonné : la personne se connecte avec le mot de passe qu’elle vient de choisir.');
 };
-A.colsusp = ds => fiConfirm({ f: 'colsusp', h: 'Suspendre', icon: 'h-warn', ic: 'warning', sc: 'warning', hid: { id: ds.id }, body: '<p class="fi-desc">La personne n’ouvre plus son magasin dès sa prochaine page, et ses sessions se ferment. Elle garde son rôle et ses autorisations pour sa réactivation.</p>' });
+A.colsusp = ds => fiConfirm({ f: 'colsusp', h: 'Suspendre', icon: 'h-warn', ic: 'warning', sc: 'warning', hid: { id: ds.id }, body: '<p class="fi-desc">La personne n’ouvre plus son établissement dès sa prochaine page, et ses sessions se ferment. Elle garde son rôle et ses autorisations pour sa réactivation.</p>' });
 F.colsusp = f => { const c = leCol(fval(f, 'id')); if (c && c.st === 'actif') { c.st = 'suspendu'; audit('cab', 'Accès', 'Compte suspendu', { objet: c.n }); } closeModal(); render(); };
 A.colreact = ds => fiConfirm({ f: 'colreact', h: 'Réactiver', icon: 'h-check', ic: 'success', sc: 'success', hid: { id: ds.id }, body: '<p class="fi-desc">Voulez-vous vraiment faire cela ?</p>' });
 F.colreact = f => { const c = leCol(fval(f, 'id')); if (c && c.st === 'suspendu') { c.st = 'actif'; audit('cab', 'Accès', 'Compte réactivé', { objet: c.n }); } closeModal(); render(); };
-A.colretire = ds => { const c = leCol(ds.id); fiConfirm({ f: 'colretire', h: 'Retirer du cabinet', icon: 'h-x', ic: 'danger', sc: 'danger', hid: { id: ds.id }, body: `<p class="fi-desc">${esc(c.n)} perd aussitôt tout accès à la société et à son magasin. Son compte et son identifiant restent, avec son historique : la société pourra le réintégrer.</p>` }); };
+A.colretire = ds => { const c = leCol(ds.id); fiConfirm({ f: 'colretire', h: 'Retirer du cabinet', icon: 'h-x', ic: 'danger', sc: 'danger', hid: { id: ds.id }, body: `<p class="fi-desc">${esc(c.n)} perd aussitôt tout accès à la société et à son établissement. Son compte et son identifiant restent, avec son historique : la société pourra le réintégrer.</p>` }); };
 F.colretire = f => {
   const c = leCol(fval(f, 'id')), C = etatCab();
   if (c && c.st !== 'retire') { c.st = 'retire'; c.retireLe = TODAY; C.conf[c.id] = []; if (C.transm && C.transm.col === c.id) C.transm = null; audit('cab', 'Accès', 'Compte retiré de la société', { objet: c.n }); }
@@ -181,7 +181,7 @@ F.colretire = f => {
 };
 A.colreint = ds => fiConfirm({ f: 'colreint', h: 'Réintégrer', icon: 'h-arrows', hid: { id: ds.id }, body: '<p class="fi-desc">Il retrouve son compte, sans aucun client confié.</p>' });
 F.colreint = f => { const c = leCol(fval(f, 'id')); if (c && c.st === 'retire') { c.st = 'actif'; delete c.retireLe; etatCab().conf[c.id] = []; audit('cab', 'Accès', 'Compte réintégré', { objet: c.n }); } closeModal(); render(); };
-A.colconf = ds => { const c = leCol(ds.id); fiModal({ f: 'colconf', h: 'Clients confiés', hid: { id: c.id }, body: fx.cbl('liens', 'Clients liés', liensActifs().slice().sort((a, b) => rsClient(a).localeCompare(rsClient(b))).map(d => [d, rsClient(d) + ' · SIREN ' + sirenClient(d)]), { vals: confiesDe(c) }) + fHelp('Il ouvre les magasins de chaque client coché, selon les autorisations que ce client accorde au cabinet.') }); };
+A.colconf = ds => { const c = leCol(ds.id); fiModal({ f: 'colconf', h: 'Clients confiés', hid: { id: c.id }, body: fx.cbl('liens', 'Clients liés', liensActifs().slice().sort((a, b) => rsClient(a).localeCompare(rsClient(b))).map(d => [d, rsClient(d) + ' · SIREN ' + sirenClient(d)]), { vals: confiesDe(c) }) + fHelp('Il ouvre les établissements de chaque client coché, selon les autorisations que ce client accorde au cabinet.') }); };
 F.colconf = f => {
   const c = leCol(fval(f, 'id')); if (!c) return closeModal();
   const avant = confiesDe(c), apres = fall(f, 'liens').filter(d => liensActifs().includes(d));
@@ -264,8 +264,8 @@ F.cabref = f => {
   closeModal(); render(); fiNotify('La demande est refusée.');
 };
 
-/* ------------------------------------------------------------------ Télécharger les documents (TelechargerLesDocuments du cabinet : un client, puis ses magasins) */
-function clientsTelechargeables() { return liensOuverts().filter(d => autorisationsCab(d).dl.length && magasinsOuverts(d).length).sort((a, b) => rsClient(a).localeCompare(rsClient(b))); }
+/* ------------------------------------------------------------------ Télécharger les documents (TelechargerLesDocuments du cabinet : un client, puis ses établissements) */
+function clientsTelechargeables() { return liensOuverts().filter(d => autorisationsCab(d).dl.length && etablissementsOuverts(d).length).sort((a, b) => rsClient(a).localeCompare(rsClient(b))); }
 function pgTelechargerCab() {
   const L = clientsTelechargeables();
   let d = clientOuvert();
@@ -285,7 +285,7 @@ A.dlgo = (ds, el) => {
   save();
 };
 
-/* ------------------------------------------------------------------ Journal d'audit du cabinet (JournalAuditDuCabinetResource, sans colonne Magasin) */
+/* ------------------------------------------------------------------ Journal d'audit du cabinet (JournalAuditDuCabinetResource, sans colonne Établissement) */
 function auditDeDepartCab() {
   const A0 = [
     ['2027-12-01T10:20', 'Accès', 'Collaborateur du cabinet créé', 'Claire D.', 'membre', 'L. Garnier'],
@@ -325,26 +325,26 @@ function pgAuditCabView(r) {
   return fiPage('Entrée du journal d’audit', h, { bc: [['Journal d’audit', { v: 'c', t: 'audit' }], ['Afficher', null]] });
 }
 
-/* ------------------------------------------------------------------ le magasin d'un client, ouvert par le cabinet (panneau des magasins, autorisations du lien) */
-const droitsMagAvantCab = droitsMag;
-droitsMag = function (d, g) {
-  if (!estCab()) return droitsMagAvantCab(d, g);
+/* ------------------------------------------------------------------ l’établissement d'un client, ouvert par le cabinet (panneau des établissements, autorisations du lien) */
+const droitsEtabAvantCab = droitsEtab;
+droitsEtab = function (d, g) {
+  if (!estCab()) return droitsEtabAvantCab(d, g);
   const A_ = autorisationsCab(d), c = k => A_.cons.includes(k);
-  const voir = { clients: c('Clients : voir'), fournisseurs: c('Fournisseurs : voir'), produits: c('Produits : voir'), services: c('Services : voir'), devis: c('Devis : voir'), factures: c('Factures : voir toutes celles du magasin'), paiements: c('Paiements : voir'), avoirs: c('Avoirs : voir'),
-    clotures: c('Clôtures de caisse : voir toutes celles du magasin'), achats: c('Factures d’achat : voir'), avf: c('Avoirs fournisseur : voir'), registre: c('Caisse sécurisée : consulter le registre et exporter le journal des événements') };
+  const voir = { clients: c('Clients : voir'), fournisseurs: c('Fournisseurs : voir'), produits: c('Produits : voir'), services: c('Services : voir'), devis: c('Devis : voir'), factures: c('Factures : voir toutes celles de l’établissement'), paiements: c('Paiements : voir'), avoirs: c('Avoirs : voir'),
+    clotures: c('Clôtures de caisse : voir toutes celles de l’établissement'), achats: c('Factures d’achat : voir'), avf: c('Avoirs fournisseur : voir'), registre: c('Caisse sécurisée : consulter le registre et exporter le journal des événements') };
   return { cab: true, voir, prop: false, admin: false, resp: false, vend: false, nom: PER[S.per].n, vente: false, toutes: true, remise: false, contre: false, achats: A_.achats.length > 0, valideAchats: A_.achats.includes('Factures d’achat : valider'),
     params: false, equipe: false, equipeVoit: false, nommer: false, redonne: false, graph: false, dl: A_.dl.length > 0, charges: false, cloture: false, preuves: false, archive: false, ecritClients: false };
 };
-const libelleDuRoleDansLeMagasinAvantCab = libelleDuRoleDansLeMagasin;
-libelleDuRoleDansLeMagasin = function (d, g, D) { return D && D.cab ? libelleDuRoleCab() : libelleDuRoleDansLeMagasinAvantCab(d, g, D); };
-const sideMagAvantCab = sideMag;
-sideMag = function (r) {
-  if (!estCab()) return sideMagAvantCab(r);
+const libelleDuRoleDansLeEtablissementAvantCab = libelleDuRoleDansLeEtablissement;
+libelleDuRoleDansLeEtablissement = function (d, g, D) { return D && D.cab ? libelleDuRoleCab() : libelleDuRoleDansLeEtablissementAvantCab(d, g, D); };
+const sideEtabAvantCab = sideEtab;
+sideEtab = function (r) {
+  if (!estCab()) return sideEtabAvantCab(r);
   const d = clientOuvert(), g = r.g;
   let h = fiNav('Espace du cabinet', 'briefcase', { v: 'c', t: 'clients', x: d || '' }, r);
-  if (!d || !DOS[d] || !lienOuvert(d) || !magasinsOuverts(d).some(m => m[0] === g)) return h;
-  const D = droitsMag(d, g), V = D.voir, f = magFiche(d, g), nav = (lab, icon, t) => fiNav(lab, icon, { v: 'm', g, t }, r);
-  h += `<button class="fi-ten" data-a="${magasinsOuverts(d).length > 1 ? 'umenu' : 'go'}" data-r="${esc(RM('dash'))}"><span class="tav">${esc(g.slice(0, 2))}</span><span style="min-width:0"><b>${esc(f.nom)}</b><small>${esc(rsClient(d))} · ${esc(g)}</small></span></button>`;
+  if (!d || !DOS[d] || !lienOuvert(d) || !etablissementsOuverts(d).some(m => m[0] === g)) return h;
+  const D = droitsEtab(d, g), V = D.voir, f = etabFiche(d, g), nav = (lab, icon, t) => fiNav(lab, icon, { v: 'm', g, t }, r);
+  h += `<button class="fi-ten" data-a="${etablissementsOuverts(d).length > 1 ? 'umenu' : 'go'}" data-r="${esc(RM('dash'))}"><span class="tav">${esc(g.slice(0, 2))}</span><span style="min-width:0"><b>${esc(f.nom)}</b><small>${esc(rsClient(d))} · ${esc(g)}</small></span></button>`;
   h += nav('Tableau de bord', 'home', 'dash');
   const ventes = (V.clients ? nav('Clients', 'users', 'clients') : '') + (V.devis ? nav('Devis', 'doc', 'devis') : '') + (V.factures ? nav('Factures', 'euro', 'factures') : '') + (V.avoirs ? nav('Avoirs', 'refund', 'avoirs') : '') + (V.paiements ? nav('Paiements', 'banknotes', 'paiements') : '')
     + (V.clotures ? nav('Les caisses', 'banknotes', 'releves') + nav('Clôtures de caisse', 'calc', 'clotures') : '') + (V.factures ? nav('E-reporting', 'send', 'ereporting') : '') + (V.registre ? nav('Caisse sécurisée', 'shield', 'registre') : '') + (D.dl ? nav('Télécharger les documents', 'download', 'dl') : '');
@@ -355,49 +355,49 @@ sideMag = function (r) {
   if (ach) h += `<div class="ng">Achats</div>` + ach;
   return h;
 };
-const viewMagAvantCab = viewMag;
-viewMag = function (r) {
-  if (!estCab()) return viewMagAvantCab(r);
+const viewEtabAvantCab = viewEtab;
+viewEtab = function (r) {
+  if (!estCab()) return viewEtabAvantCab(r);
   const d = clientOuvert(), g = r.g;
-  if (!d || !DOS[d] || !lienOuvert(d) || !magasinsOuverts(d).some(m => m[0] === g)) return fiPage('Accès refusé', fiSec('', '<p>Ce magasin n’est pas ouvert à votre compte.</p>'));
-  const D = droitsMag(d, g), V = D.voir, M = magData(d, g), f = magFiche(d, g), non = () => fi403();
+  if (!d || !DOS[d] || !lienOuvert(d) || !etablissementsOuverts(d).some(m => m[0] === g)) return fiPage('Accès refusé', fiSec('', '<p>Cet établissement n’est pas ouvert à votre compte.</p>'));
+  const D = droitsEtab(d, g), V = D.voir, M = etabData(d, g), f = etabFiche(d, g), non = () => fi403();
   const ecritAchat = D.achats && ['achats', 'fournisseurs', 'avf', 'inventaire', 'produits'].includes(r.t);
   if ((r.x === 'new' || r.e) && !ecritAchat) return non();
   const P = {
-    dash: () => pgMagDash(d, g, D, M), clients: () => V.clients ? (r.x ? pgClient(d, g, D, M, r) : pgClients(d, g, D, M, r)) : non(),
+    dash: () => pgEtabDash(d, g, D, M), clients: () => V.clients ? (r.x ? pgClient(d, g, D, M, r) : pgClients(d, g, D, M, r)) : non(),
     devis: () => V.devis ? (r.x ? pgDevisFiche(d, g, D, M, r) : pgDevisListe(d, g, D, M, r)) : non(), factures: () => V.factures ? (r.x ? pgFacture(d, g, D, M, r) : pgFactures(d, g, D, M, r)) : non(),
     ventes: () => V.factures ? pgFactures(d, g, D, M, Object.assign({ f: 'encaisser' }, r)) : non(), avoirs: () => V.avoirs ? (r.x ? pgAvoir(d, g, D, M, r) : pgAvoirs(d, g, D, M, r)) : non(),
     paiements: () => V.paiements ? (r.x ? pgPaiement(d, g, D, M, r) : pgPaiements(d, g, D, M, r)) : non(), releves: () => V.clotures ? pgReleves(d, g, D, M, r) : non(),
     clotures: () => V.clotures ? (r.x ? pgCloture(d, g, D, M, r) : pgClotures(d, g, D, M, r)) : non(), ereporting: () => V.factures ? (r.x ? pgEreport(d, g, D, M, r) : pgEreports(d, g, D, M, r)) : non(),
-    registre: () => V.registre ? (r.x ? pgEnreg(d, g, D, M, r) : pgRegistre(d, g, D, M, r)) : non(), dl: () => D.dl ? pgTelecharger(d, r, 'mag') : non(),
+    registre: () => V.registre ? (r.x ? pgEnreg(d, g, D, M, r) : pgRegistre(d, g, D, M, r)) : non(), dl: () => D.dl ? pgTelecharger(d, r, 'etab') : non(),
     produits: () => V.produits ? (r.x ? pgProduit(d, g, D, M, r) : pgProduits(d, g, D, M, r)) : non(), services: () => V.services ? (r.x ? pgService(d, g, D, M, r) : pgServices(d, g, D, M, r)) : non(),
     fournisseurs: () => V.fournisseurs ? (r.x ? pgFournisseur(d, g, D, M, r) : pgFournisseurs(d, g, D, M, r)) : non(), achats: () => V.achats ? (r.x ? pgAchat(d, g, D, M, r) : pgAchats(d, g, D, M, r)) : non(),
     avf: () => V.avf ? (r.x ? pgAvf(d, g, D, M, r) : pgAvfs(d, g, D, M, r)) : non(), inventaire: () => V.produits && V.achats ? (r.x ? pgInventaire(d, g, D, M, r) : pgInventaires(d, g, D, M, r)) : non(),
   };
-  const ro = f.ferme || f.cede ? `<div class="fi-banner warning">${hi('lock', 20)}<div><b>Ce magasin est ${f.cede ? 'cédé' : 'fermé'} : il est en lecture seule.</b> La consultation et les téléchargements restent possibles ; plus aucune vente ni aucun e-mail aux clients.</div></div>` : '';
+  const ro = f.ferme || f.cede ? `<div class="fi-banner warning">${hi('lock', 20)}<div><b>Cet établissement est ${f.cede ? 'cédé' : 'fermé'} : il est en lecture seule.</b> La consultation et les téléchargements restent possibles ; plus aucune vente ni aucun e-mail aux clients.</div></div>` : '';
   return ro + nettoyerPourLeCabinet((P[r.t] || P.dash)(), D);
 };
-/* le menu du compte, dans un magasin ouvert par le cabinet : le retour à l'espace du cabinet */
+/* le menu du compte, dans un établissement ouvert par le cabinet : le retour à l'espace du cabinet */
 const umenuAvantCab = A.umenu;
 A.umenu = (ds, el) => {
   umenuAvantCab(ds, el);
-  if (!cabConsulteUnMagasin()) return;
+  if (!cabConsulteUnEtablissement()) return;
   const box = document.querySelector('#pop .fi-ddl');
   if (box) box.insertAdjacentHTML('afterbegin', `<button data-a="go" data-r="${esc(RC('clients', { x: clientOuvert() }))}">${hi('briefcase', 20)}Espace du cabinet</button><div class="sep"></div>`);
 };
 
-/* ce que le cabinet peut faire dans un magasin : consulter ; écrire seulement les achats que le client lui accorde */
+/* ce que le cabinet peut faire dans un établissement : consulter ; écrire seulement les achats que le client lui accorde */
 const GESTES_CAB = {
-  A: new Set(['go', 'umenu', 'umout', 'theme', 'who', 'notifs', 'ntall', 'ntgo', 'palette', 'palrun', 'nav', 'navclose', 'mclose', 'mclose-bg', 'as', 'reset', 'resetok', 'introok', 'fifilt', 'pdf', 'clvies', 'grmvoir', 'regverif', 'tour', 'tourclose', 'tourgo', 'cabmag', 'lxt', 'lxf', 'lxtri', 'lxpage', 'lxvide', 'lxcols', 'bulle', 'lpbon', 'lpbonvoir', 'lpbonprint', 'lpph', 'lpfac', 'lpfiche', 'lpficheimp', 'lpbonimp', 'lpdeclvoir', 'lpdeclimp', 'lppres', 'lppresimp', 'lpprespdf', 'lpfilt', 'dbfilt']),
+  A: new Set(['go', 'umenu', 'umout', 'theme', 'who', 'notifs', 'ntall', 'ntgo', 'palette', 'palrun', 'nav', 'navclose', 'mclose', 'mclose-bg', 'as', 'reset', 'resetok', 'introok', 'fifilt', 'pdf', 'clvies', 'grmvoir', 'regverif', 'tour', 'tourclose', 'tourgo', 'cabetab', 'lxt', 'lxf', 'lxtri', 'lxpage', 'lxvide', 'lxcols', 'bulle', 'lpbon', 'lpbonvoir', 'lpbonprint', 'lpph', 'lpfac', 'lpfiche', 'lpficheimp', 'lpbonimp', 'lpdeclvoir', 'lpdeclimp', 'lppres', 'lppresimp', 'lpprespdf', 'lpfilt', 'dbfilt']),
   F: new Set(['regverif', 'resetok']),
   CH: new Set(['whosel', 'pal', 'mfilt', 'mfiltc', 'regf', 'relj', 'theme', 'lxs', 'lxper', 'lxcol', 'lppresdt', 'grmtype']),
   I: new Set(['fisearch', 'pal', 'lxq', 'lpq']),
 };
-const GESTES_DL = { A: ['dlracc', 'dlpage', 'dltout', 'dlrien', 'dlgo', 'dlfich'], CH: ['dldu', 'dlau', 'dltype', 'dlmag', 'dlsel', 'dlfmt', 'dlorig', 'dlpm', 'dlchst', 'dlsoc'] };
+const GESTES_DL = { A: ['dlracc', 'dlpage', 'dltout', 'dlrien', 'dlgo', 'dlfich'], CH: ['dldu', 'dlau', 'dltype', 'dletab', 'dlsel', 'dlfmt', 'dlorig', 'dlpm', 'dlchst', 'dlsoc'] };
 const GESTES_ACHATS = { A: ['achann', 'achpiece', 'achsupp', 'achx', 'avfnew', 'foarch', 'invnew'], F: ['achnew', 'achpiece', 'achsupp', 'avfnew', 'foarch', 'fosave', 'prsave'], CH: ['achadd', 'achf', 'achp', 'achq'] };
 function gesteDuCabinetPermis(type, k, D) {
   if (GESTES_CAB[type] && GESTES_CAB[type].has(k)) return true;
-  if (!D) { const d = clientOuvert(), g = routeBrute().g; D = d && g && DOS[d] ? droitsMag(d, g) : null; }
+  if (!D) { const d = clientOuvert(), g = routeBrute().g; D = d && g && DOS[d] ? droitsEtab(d, g) : null; }
   if (!D) return false;
   if (D.voir.registre && k === 'regexp') return true;
   if (D.dl && (GESTES_DL[type] || []).includes(k)) return true;
@@ -423,8 +423,8 @@ function nettoyerPourLeCabinet(html, D) {
   return t.innerHTML;
 }
 /* filet de sécurité : un geste hors des autorisations est refusé, même s'il atteint la page */
-const REFUS_DU_CABINET = 'Votre cabinet consulte ce magasin : ce geste n’est pas dans les autorisations que ce client lui accorde.';
+const REFUS_DU_CABINET = 'Votre cabinet consulte cet établissement : ce geste n’est pas dans les autorisations que ce client lui accorde.';
 for (const [O, type] of [[A, 'A'], [F, 'F'], [CH, 'CH'], [I, 'I']]) for (const k of Object.keys(O)) {
   const fn = O[k];
-  O[k] = function (...a) { if (cabConsulteUnMagasin() && !gesteDuCabinetPermis(type, k)) { closeModal(); return fiRefuse(REFUS_DU_CABINET, 'warning'); } return fn.apply(this, a); };
+  O[k] = function (...a) { if (cabConsulteUnEtablissement() && !gesteDuCabinetPermis(type, k)) { closeModal(); return fiRefuse(REFUS_DU_CABINET, 'warning'); } return fn.apply(this, a); };
 }

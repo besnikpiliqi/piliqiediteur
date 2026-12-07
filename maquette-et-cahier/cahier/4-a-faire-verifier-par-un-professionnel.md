@@ -4,7 +4,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 ## LP1 · Le cabinet et le livre de police
 
-**Question.** Quand un magasin rachète un objet à un particulier, seul ou en lot, et l'inscrit au livre de police, faut-il alerter le cabinet comptable pour qu'il contrôle ou confirme l'inscription ?
+**Question.** Quand un établissement rachète un objet à un particulier, seul ou en lot, et l'inscrit au livre de police, faut-il alerter le cabinet comptable pour qu'il contrôle ou confirme l'inscription ?
 
 **Décision de Claude : non.** Pas d'alerte à chaque rachat, et pas de confirmation par le cabinet.
 
@@ -31,7 +31,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Questions au professionnel**
 
 - La décision convient-elle, ou le cabinet doit-il au contraire confirmer chaque rachat ?
-- Comment répartir le prix d'un lot entre ses objets : au prorata des prix de revente prévus, à parts égales, ou librement par le magasin comme aujourd'hui ?
+- Comment répartir le prix d'un lot entre ses objets : au prorata des prix de revente prévus, à parts égales, ou librement par l'établissement comme aujourd'hui ?
 - Le cabinet doit-il voir l'identité du vendeur, ou seulement le bon de rachat signé, qui la porte ?
 
 **État.** Décision prise. Maquette à mettre à jour (points 1 à 4). Réponse d'un professionnel : en attente.
@@ -69,7 +69,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 ## LP3 · La copie de la pièce d'identité du vendeur
 
-**Question.** Le magasin peut-il garder une copie (photo ou PDF) de la pièce d'identité du vendeur particulier, et faut-il l'exiger ?
+**Question.** L'établissement peut-il garder une copie (photo ou PDF) de la pièce d'identité du vendeur particulier, et faut-il l'exiger ?
 
 **Décision de Claude : oui, avec deux cas.**
 

@@ -1,4 +1,4 @@
-// Le formulaire « Créer Devis » / « Créer Facture » du magasin, comme DevisResource::form et FactureResource::form.
+// Le formulaire « Créer Devis » / « Créer Facture » de l’établissement, comme DevisResource::form et FactureResource::form.
 const { chromium } = require('playwright');
 (async () => {
   const [file, out] = process.argv.slice(2);
@@ -8,9 +8,9 @@ const { chromium } = require('playwright');
   const W = ms => page.waitForTimeout(ms || 150), ev = (fn, a) => page.evaluate(fn, a);
   let ok = 0; const ko = []; const t = (n, v) => { if (v) ok++; else ko.push(n); };
   const click = async sel => { const el = await page.$(sel); if (!el) throw new Error('absent : ' + sel); await el.click(); await W(); };
-  const info = await ev(() => ({ mags: MAGS['0641'].map(m => m[0]), resp: Object.keys(PER).filter(k => PER[k].d === '0641') }));
+  const info = await ev(() => ({ etabs: ETABS['0641'].map(m => m[0]), resp: Object.keys(PER).filter(k => PER[k].d === '0641') }));
   console.log(JSON.stringify(info));
-  const g = info.mags[0];
+  const g = info.etabs[0];
   await ev(([g]) => { S.per = 'shaddad'; S.tourOpen = false; closeModal(); S.route.shaddad = { v: 'm', g, t: 'devis', x: 'new' }; render(); }, [g]); await W(300);
   let p = await ev(() => { const m = document.querySelector('main'); return { h1: m.querySelector('h1').textContent, secs: [...m.querySelectorAll('.fi-sec h3')].map(x => x.textContent), btns: [...m.querySelectorAll('.pg-btns button')].map(x => x.textContent.trim()), acts: [...m.querySelectorAll('.pv-acts button')].map(x => x.textContent.trim()), scan: !!m.querySelector('input[data-scan]'), txt: m.innerText }; });
   t('titre Créer Devis', p.h1 === 'Créer Devis'); t('sections Devis, Lignes', p.secs.join('|') === 'Devis|Lignes'); t('boutons', p.btns.join('|') === 'Créer|Créer & Ajouter un autre|Annuler');
@@ -42,11 +42,11 @@ const { chromium } = require('playwright');
   await click('main [data-a="pvprod"]'); await click('#modal tr[data-a="pvpadd"]:not(.pv-gris)'); await click('#modal [data-a="pvpok"]');
   t('même produit → quantité 3', await ev(() => document.querySelector('main .pv-item input[data-c="pvq"]').value === '3' && document.querySelectorAll('main .pv-item').length === 2));
   // douchette : référence exacte puis Entrée
-  const ref = await ev(() => { const { M } = ctxMag(); const B = etatVente(M, 'devis'); return M.produits.filter(p => !p.arch && !(p.suivi && p.stock <= 0) && !B.L.some(l => l.k === p.id))[0].ref; });
+  const ref = await ev(() => { const { M } = ctxEtab(); const B = etatVente(M, 'devis'); return M.produits.filter(p => !p.arch && !(p.suivi && p.stock <= 0) && !B.L.some(l => l.k === p.id))[0].ref; });
   await page.fill('main input[data-scan]', ref.toLowerCase()); await page.press('main input[data-scan]', 'Enter'); await W(250);
   t('douchette ajoute une ligne', await ev(() => document.querySelectorAll('main .pv-item').length === 3)); t('Entrée ne crée pas le devis', await ev(() => !!document.querySelector('main form[data-f="pvcree"]')));
   await page.fill('main input[data-scan]', 'ZZZ-INCONNU'); await page.press('main input[data-scan]', 'Enter'); await W(250);
-  t('code inconnu : avertissement', await ev(() => /Aucun produit du magasin n’a le code-barres ni la référence « ZZZ-INCONNU »/.test(document.querySelector('#toasts').innerText)));
+  t('code inconnu : avertissement', await ev(() => /Aucun produit de l’établissement n’a le code-barres ni la référence « ZZZ-INCONNU »/.test(document.querySelector('#toasts').innerText)));
   // Ajouter un service
   await click('main [data-a="pvserv"]');
   t('fenêtre Ajouter un service', await ev(() => document.querySelector('#modal h2').textContent === 'Ajouter un service'));
@@ -65,7 +65,7 @@ const { chromium } = require('playwright');
   t('notes gardées', await ev(() => document.querySelector('main textarea[name="notes"]').value === 'Pose comprise'));
   await page.screenshot({ path: out + '/pv-devis-rempli.png', fullPage: true });
   // nature intracommunautaire pour un professionnel : section Livraison
-  await ev(() => { const { M } = ctxMag(); const c = M.clients.find(x => x.type === 'pro'); A.pvclset({ cle: 'devis:new', id: c.id }); }); await W();
+  await ev(() => { const { M } = ctxEtab(); const c = M.clients.find(x => x.type === 'pro'); A.pvclset({ cle: 'devis:new', id: c.id }); }); await W();
   const nats = await ev(() => [...document.querySelectorAll('main select[name="nat"] option')].map(o => o.textContent));
   t('6 natures pour un professionnel', nats.length === 6);
   await page.selectOption('main select[name="nat"]', 'livraison_intracommunautaire'); await W();
@@ -80,11 +80,11 @@ const { chromium } = require('playwright');
   t('fenêtre Nouveau client', await ev(() => document.querySelector('#modal h2').textContent === 'Nouveau client'));
   await page.fill('#modal input[name="nom"]', 'Camille Roussel'); await click('#modal button[form]');
   t('nouveau client choisi', await ev(() => document.querySelector('main .pv-choix').textContent.includes('Camille Roussel')));
-  const avant = await ev(() => ctxMag().M.devis.length);
+  const avant = await ev(() => ctxEtab().M.devis.length);
   await click('main .pg-btns button[type="submit"]'); await W(300);
-  p = await ev(() => ({ n: ctxMag().M.devis.length, r: JSON.stringify(route()), last: ctxMag().M.devis.slice(-1)[0] }));
+  p = await ev(() => ({ n: ctxEtab().M.devis.length, r: JSON.stringify(route()), last: ctxEtab().M.devis.slice(-1)[0] }));
   t('devis créé', p.n === avant + 1); t('retour à la liste', !/"x":"new"/.test(p.r)); t('devis brouillon sans numéro', p.last.st === 'brouillon' && p.last.num === null);
-  // facture : responsable du magasin
+  // facture : responsable de l’établissement
   const resp = 'hperrin', gr = await ev(() => { S.per = 'hperrin'; return scope().mgs[0]; });
   console.log('responsable : ' + resp);
   if (resp) {

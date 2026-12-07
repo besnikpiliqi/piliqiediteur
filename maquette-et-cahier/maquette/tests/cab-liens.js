@@ -1,4 +1,4 @@
-// Le cabinet n'entre plus dans un magasin : chaque adresse de magasin mène à « Ventes et achats » du client, jamais à un écran du magasin.
+// Le cabinet n'entre plus dans un établissement : chaque adresse d’établissement mène à « Ventes et achats » du client, jamais à un écran de l’établissement.
 const { chromium } = require('playwright');
 (async () => {
   const b = await chromium.launch(); const page = await b.newPage({ viewport: { width: 1440, height: 900 } });
@@ -10,7 +10,7 @@ const { chromium } = require('playwright');
       ouvrirLeClient(d); S.route.claire = Object.assign({ v: 'm', g, t }, x ? { x } : {}); render();
       const r = S.route.claire;
       if (r.v !== 'dos' || r.t !== 'vach' || r.d !== d) out.push(d + '/' + g + '/' + t + (x ? '/' + x : '') + ' → ' + JSON.stringify(r));
-      if (document.querySelector('main [data-r*=\'"v":"m"\']')) out.push(d + '/' + g + '/' + t + ' : un lien mène encore dans le magasin');
+      if (document.querySelector('main [data-r*=\'"v":"m"\']')) out.push(d + '/' + g + '/' + t + ' : un lien mène encore dans l’établissement');
     }
     return out; }, MT);
   faux.forEach(f => errs.push('ÉCHEC : ' + f));

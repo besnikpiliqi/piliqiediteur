@@ -1,4 +1,4 @@
-// Charges : les totaux de l'année en haut de la page (société, magasin, cabinet dans le dossier)
+// Charges : les totaux de l'année en haut de la page (société, établissement, cabinet dans le dossier)
 const { chromium } = require('playwright');
 (async () => {
   const [file] = process.argv.slice(2);
@@ -17,7 +17,7 @@ const { chromium } = require('playwright');
   const t = (c, m) => (c ? ok : errs).push((c ? '' : 'ÉCHEC : ') + m);
   const cas = [
     ['jmorel', { v: 'fin', t: 'charges' }, 'société'],
-    ['hperrin', { v: 'm', g: 'MTR', t: 'charges' }, 'magasin de Montreuil'],
+    ['hperrin', { v: 'm', g: 'MTR', t: 'charges' }, 'établissement de Montreuil'],
     ['claire', { v: 'dos', d: '0641', t: 'charges' }, 'cabinet, dossier 0641'],
   ];
   for (const [per, r, nom] of cas) {

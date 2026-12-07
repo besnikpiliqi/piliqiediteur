@@ -50,6 +50,6 @@ Le fichier `client-pas-sur-piliqi.patch` (à appliquer depuis `maquette-et-cahie
 
 ## Dans le cahier (doc publié)
 
-- Onglet « Base de données », Partie 2 : `dossiers_cabinet` (Nouvelle), `invitations_cabinet` (À changer : `dossier_id` et `type_activite`) ; décrire les trois sortes de clients : pas sur PILIQI, sur PILIQI sans magasin, sur PILIQI avec magasins.
+- Onglet « Base de données », Partie 2 : `dossiers_cabinet` (Nouvelle), `invitations_cabinet` (À changer : `dossier_id` et `type_activite`) ; décrire les trois sortes de clients : pas sur PILIQI, sur PILIQI sans établissement, sur PILIQI avec établissements.
 - Partie 3 : l'export CSV d'un journal n'a pas d'autorisation à part (décision du 7 décembre 2026).
 - Onglet « Réalisation » : le cas du client pas sur PILIQI.

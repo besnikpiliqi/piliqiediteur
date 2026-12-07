@@ -1,4 +1,4 @@
-// Tableau de bord du magasin (refonte) : rien de retiré ; raccourcis selon les droits ; « Aujourd'hui » ; écarts ;
+// Tableau de bord de l’établissement (refonte) : rien de retiré ; raccourcis selon les droits ; « Aujourd'hui » ; écarts ;
 // « À faire » filtrable ; dernières ventes ; à encaisser ; stock ; livre ; graphique Barres / Lignes ; cabinet en lecture ; téléphone
 const { chromium } = require('playwright');
 (async () => {
@@ -40,7 +40,7 @@ const { chromium } = require('playwright');
 
   await step('aujourd’hui : ventes, encaissé, panier moyen, caisse', async () => {
     await go('hperrin', { v: 'm', g: 'MTR', t: 'dash' });
-    const c = await page.evaluate(() => { const M = magData('0641', 'MTR'), docs = M.docs.filter(x => x.at === TODAY && x.st !== 'brouillon'), av = M.avoirs.filter(a => a.at === TODAY); const P = M.pays.filter(x => x.at === TODAY);
+    const c = await page.evaluate(() => { const M = etabData('0641', 'MTR'), docs = M.docs.filter(x => x.at === TODAY && x.st !== 'brouillon'), av = M.avoirs.filter(a => a.at === TODAY); const P = M.pays.filter(x => x.at === TODAY);
       return { ttc: docs.reduce((s, x) => s + x.ttc, 0) - av.reduce((s, a) => s + a.ttc, 0), brut: docs.reduce((s, x) => s + x.ttc, 0), n: docs.length, enc: P.reduce((s, x) => s + x.m, 0), ouv: caissesOuvertes('0641', 'MTR').length }; });
     const k = await page.evaluate(() => [...document.querySelectorAll('.db-k')].map(x => x.innerText.replace(/\s+/g, ' ')));
     t(k.length === 4, 'quatre tuiles');
@@ -56,12 +56,12 @@ const { chromium } = require('playwright');
     t(r.length === 3 && /^Cette semaine/.test(r[0]) && /^Ce mois-ci/.test(r[1]) && /^Cette année/.test(r[2]), 'trois tuiles, dans l’ordre');
     t(/[+-]?\d+ %.*semaine dernière/.test(r[0]) && /[+-]?\d+ %.*mois dernier/.test(r[1]), 'semaine et mois : l’écart avec la période précédente');
     t(await page.evaluate(() => [...document.querySelectorAll('.db-ev.up, .db-ev.down')].every(e => /hausse|baisse/.test(e.querySelector('.sr').textContent))), 'l’écart se dit aussi en mots (pas la couleur seule)');
-    const w = await page.evaluate(() => { const D = droitsMag('0641', 'MTR'), M = magData('0641', 'MTR'); let j = TODAY; while (new Date(j + 'T12:00:00').getDay() !== 1) j = addDays(j, -1); return enEuros(dbNet('0641', 'MTR', D, M, j, TODAY).ht).replace(/\s+/g, ' '); });
+    const w = await page.evaluate(() => { const D = droitsEtab('0641', 'MTR'), M = etabData('0641', 'MTR'); let j = TODAY; while (new Date(j + 'T12:00:00').getDay() !== 1) j = addDays(j, -1); return enEuros(dbNet('0641', 'MTR', D, M, j, TODAY).ht).replace(/\s+/g, ' '); });
     t(r[0].includes(w), 'cette semaine : ' + w + ' HT');
   });
 
   await step('« À faire » : filtres et liens', async () => {
-    const n = await page.evaluate(() => chosesDuMagasin('0641', 'MTR', droitsMag('0641', 'MTR')).map(c => c.u));
+    const n = await page.evaluate(() => chosesDuEtablissement('0641', 'MTR', droitsEtab('0641', 'MTR')).map(c => c.u));
     t(await page.evaluate(() => document.querySelectorAll('.db-todo li').length) === n.length, 'toutes les lignes (' + n.length + ')');
     const nr = n.filter(u => u === 'orange').length;
     await click('.db-pill[data-v="orange"]');
@@ -80,12 +80,12 @@ const { chromium } = require('playwright');
     await go('hperrin', { v: 'm', g: 'MTR', t: 'dash' });
     const dv = await page.evaluate(() => [...document.querySelectorAll('#db-dv-t ~ .db-list li, .db-card:has(#db-dv-t) .db-list li')].length);
     t(dv === 6, 'six dernières ventes');
-    const ordre = await page.evaluate(() => { const M = magData('0641', 'MTR'); return M.docs.filter(x => x.st !== 'brouillon').sort((a, b) => (b.at + (b.h || '')).localeCompare(a.at + (a.h || '')))[0].num; });
+    const ordre = await page.evaluate(() => { const M = etabData('0641', 'MTR'); return M.docs.filter(x => x.st !== 'brouillon').sort((a, b) => (b.at + (b.h || '')).localeCompare(a.at + (a.h || '')))[0].num; });
     t(await page.evaluate(n => document.querySelector('.db-card:has(#db-dv-t) .db-list li .fi-lk').textContent === n, ordre), 'la plus récente en premier (' + ordre + ')');
-    const reste = await page.evaluate(() => { const M = magData('0641', 'MTR'); return enEuros(M.docs.filter(x => x.ty === 'facture' && x.st === 'emise' && etatFact(M, x).reste > 0).reduce((s, x) => s + etatFact(M, x).reste, 0)); });
+    const reste = await page.evaluate(() => { const M = etabData('0641', 'MTR'); return enEuros(M.docs.filter(x => x.ty === 'facture' && x.st === 'emise' && etatFact(M, x).reste > 0).reduce((s, x) => s + etatFact(M, x).reste, 0)); });
     t((await page.evaluate(() => document.querySelector('.db-card:has(#db-enc-t) .db-big').textContent)).includes(reste), 'à encaisser : ' + reste);
     t(await has('.db-card:has(#db-enc-t) [data-a="go"][data-r*="encaisser"]'), 'le bouton des factures à encaisser');
-    const bas = await page.evaluate(() => magData('0641', 'MTR').produits.filter(p => p.suivi && !p.arch && p.stock <= p.seuil).length);
+    const bas = await page.evaluate(() => etabData('0641', 'MTR').produits.filter(p => p.suivi && !p.arch && p.stock <= p.seuil).length);
     t(bas ? await page.evaluate(() => document.querySelectorAll('.db-stk li').length) === Math.min(5, bas) : await has('#db-stk-t'), 'stock à surveiller (' + bas + ')');
     t(!(await has('#db-lp-t')) && !(await has('[data-a="dblp"]')), 'pas de carte « Livre de police » au tableau de bord');
   });
@@ -109,16 +109,16 @@ const { chromium } = require('playwright');
   await step('vendeur : « Mes ventes », ses ventes seulement', async () => {
     await go('tgirard', { v: 'm', g: 'VIN', t: 'dash' });
     const tx = await txt();
-    t(tx.includes('Mes ventes') && tx.includes('Vendeur du magasin') && tx.includes('Mes dernières ventes'), '« Mes ventes », « Mes dernières ventes »');
+    t(tx.includes('Mes ventes') && tx.includes('Vendeur de l’établissement') && tx.includes('Mes dernières ventes'), '« Mes ventes », « Mes dernières ventes »');
     t(!(await has('#db-enc-t')) && !(await has('.db-graph')), 'ni « Factures à encaisser » ni graphique');
-    const nom = await page.evaluate(() => droitsMag('0641', 'VIN').nom);
-    t(await page.evaluate(nom => [...document.querySelectorAll('.db-card:has(#db-dv-t) .db-list .fi-lk')].every(a => { const M = magData('0641', 'VIN'), x = M.docs.find(y => y.num === a.textContent); return x && x.par === nom; }), nom), 'ses propres ventes seulement (' + nom + ')');
+    const nom = await page.evaluate(() => droitsEtab('0641', 'VIN').nom);
+    t(await page.evaluate(nom => [...document.querySelectorAll('.db-card:has(#db-dv-t) .db-list .fi-lk')].every(a => { const M = etabData('0641', 'VIN'), x = M.docs.find(y => y.num === a.textContent); return x && x.par === nom; }), nom), 'ses propres ventes seulement (' + nom + ')');
   });
 
-  await step('cabinet : n’entre plus dans le magasin', async () => {
+  await step('cabinet : n’entre plus dans l’établissement', async () => {
     await page.evaluate(() => { S.per = 'claire'; ouvrirLeClient('0641'); S.route.claire = { v: 'm', g: 'MTR', t: 'dash' }; render(); });
-    t(await page.evaluate(() => S.route.claire.v === 'dos' && S.route.claire.t === 'vach'), 'le tableau de bord du magasin mène à « Ventes et achats » du client');
-    t(!(await has('main .db')) && await has('main .cpt'), 'ni tableau de bord du magasin, ni raccourcis : la comptabilité seulement');
+    t(await page.evaluate(() => S.route.claire.v === 'dos' && S.route.claire.t === 'vach'), 'le tableau de bord de l’établissement mène à « Ventes et achats » du client');
+    t(!(await has('main .db')) && await has('main .cpt'), 'ni tableau de bord de l’établissement, ni raccourcis : la comptabilité seulement');
   });
 
   await step('téléphone : rien ne déborde', async () => {

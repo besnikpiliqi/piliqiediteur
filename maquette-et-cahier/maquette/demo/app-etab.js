@@ -1,8 +1,8 @@
 /* ==================================================================
-   PANNEAU D'UN MAGASIN (panneau « App » de PILIQI, Filament) : menu,
+   PANNEAU D'UN ÉTABLISSEMENT (panneau « App » de PILIQI, Filament) : menu,
    tableau de bord, caisse, clients, devis, factures, avoirs, paiements.
    La suite (caisses, clôtures, e-reporting, caisse sécurisée, catalogue,
-   achats, paramètres) est dans app-mag2.js.
+   achats, paramètres) est dans app-etab2.js.
    ================================================================== */
 
 Object.assign(ICONS, {
@@ -13,7 +13,7 @@ Object.assign(ICONS, {
   'h-phone': '<path d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z"/>',
 });
 
-/* ------------------------------------------------------------------ catalogues des magasins (données fictives) */
+/* ------------------------------------------------------------------ catalogues des établissements (données fictives) */
 const CAT_TELEPHONIE = {
   produits: [['COQ-IP15', 'Coque silicone iPhone 15', 1990], ['VTR-IP15', 'Verre trempé iPhone 15', 1490], ['CHG-USBC20', 'Chargeur USB-C 20 W', 2490], ['CAB-USBC1', 'Câble USB-C 1 m', 1290], ['ECO-BT', 'Écouteurs Bluetooth', 3990],
     ['BAT-EXT10', 'Batterie externe 10 000 mAh', 2990], ['SMS-A15', 'Smartphone Galaxy A15 128 Go', 19900], ['SMS-RN13', 'Smartphone Redmi Note 13', 22900], ['SUP-VOIT', 'Support voiture magnétique', 1990], ['SD-128', 'Carte microSD 128 Go', 1990]],
@@ -25,7 +25,7 @@ const CAT_MULTIMEDIA = {
   services: [['Nettoyage de console', 2990, false], ['Diagnostic', 1500, false], ['Frais de port', 690, true]],
 };
 const CAT_EPICERIE = {
-  /* [référence, nom, prix TTC, alimentaire ?] : le taux suit le territoire du magasin */
+  /* [référence, nom, prix TTC, alimentaire ?] : le taux suit le territoire de l’établissement */
   produits: [['CON-ABR', 'Confiture d’abricot 370 g', 590, 1], ['THE-VRT', 'Thé vert 100 g', 890, 1], ['CHO-70', 'Tablette de chocolat noir 70 %', 450, 1], ['RHM-AGR', 'Rhum agricole 70 cl', 3490, 0], ['VIN-RG', 'Vin rouge AOP 75 cl', 1590, 0],
     ['HUI-OLV', 'Huile d’olive vierge extra 50 cl', 1290, 1], ['PIM-ESP', 'Piment d’Espelette 40 g', 990, 1], ['COF-DEC', 'Coffret découverte', 4900, 0], ['CAF-GRN', 'Café en grains 250 g', 790, 1], ['SEL-FDS', 'Fleur de sel 125 g', 650, 1]],
   services: [['Livraison à domicile', 900, true], ['Emballage cadeau', 300, false]],
@@ -37,7 +37,7 @@ const ST_FACT = { brouillon: ['Brouillon', 'gray'], emise: ['Émise', 'info'], e
 const ST_DEVIS = { brouillon: ['Brouillon', 'gray'], envoye: ['Envoyé', 'info'], accepte: ['Accepté', 'success'], refuse: ['Refusé', 'danger'], expire: ['Expiré', 'danger'], converti: ['Transformé en facture', 'primary'] };
 const tauxDuTerritoire = (terr, alim) => /Martinique|Guadeloupe|Réunion/.test(terr) ? (alim ? 2.1 : 8.5) : (alim ? 5.5 : 20);
 function catalogueDe(d, g) {
-  const terr = magFiche(d, g).terr, C = d === '0702' ? CAT_EPICERIE : d === '0655' ? CAT_MULTIMEDIA : CAT_TELEPHONIE, t0 = tauxDuTerritoire(terr, false);
+  const terr = etabFiche(d, g).terr, C = d === '0702' ? CAT_EPICERIE : d === '0655' ? CAT_MULTIMEDIA : CAT_TELEPHONIE, t0 = tauxDuTerritoire(terr, false);
   return { produits: C.produits.map(([ref, nom, pu, alim]) => ({ ref, nom, pu, t: tauxDuTerritoire(terr, !!alim) })), services: C.services.map(([nom, pu, fa]) => ({ nom, pu, t: t0, fa })) };
 }
 
@@ -56,16 +56,16 @@ const puHt = l => { const tva = Math.round(l.pu * l.t / (100 + l.t)); return l.p
 const lireEuros = s => { const c = centimes(s); return c == null || isNaN(c) ? 0 : c; };
 const tauxTxt = t => String(t).replace('.', ',') + ' %';
 
-/* ------------------------------------------------------------------ les données d'un magasin */
+/* ------------------------------------------------------------------ les données d'un établissement */
 const DEBUT_DES_VENTES = '2027-10-01';
 const estOuvre = j => new Date(j + 'T12:00:00').getDay() !== 0;
 /* les vendeurs et responsables du départ de la maquette qui se sont déjà connectés : les ventes générées sont à leur nom */
 const vendeursDeDepart = (d, g) => (MEMBRES0[d] || []).filter(m => m.role === 'membre' && m.mg === g && ['resp', 'vend'].includes(m.rm) && m.st === 'actif' && m.last).map(m => m.n);
 /* un document garde ses totaux, pas le détail par taux (recalculé à l'affichage) */
 const mkDoc = x => { const c = calcDoc(x.L); return Object.assign(x, { ht: c.ht, tva: c.tva, ttc: c.ttc }); };
-function genMag(d, g) {
+function genEtab(d, g) {
   let i = 0; const R = (a, b) => tirage(d + g + ':' + (i++), a, b);
-  const cat = catalogueDe(d, g), V = vendeursDeDepart(d, g), vend = V.length ? V : [PER[DOS[d].dir].n], fiche = magFiche(d, g);
+  const cat = catalogueDe(d, g), V = vendeursDeDepart(d, g), vend = V.length ? V : [PER[DOS[d].dir].n], fiche = etabFiche(d, g);
   const M = { v: 2, seq: { TK: R(5000, 9000), FAC: R(380, 420), AV: R(20, 40), DEV: R(60, 90), ACH: R(70, 95), AVF: R(3, 8), REC: R(200, 260), INV: 0 }, docs: [], pays: [], avoirs: [], devis: [], achats: [], avf: [], inv: [], releves: [], clotJour: [], journal: [], pan: {} };
   const num = (pre, w = 6) => pre + '-' + g + '-2027-' + String(++M.seq[pre]).padStart(w, '0');
   M.clients = Object.entries((SEED.TI || {})[d] || {}).filter(([k]) => k[0] === 'C').map(([k, nom], j) => ({ id: 'cl' + j, nom, type: 'pro', siren: String(R(300000000, 999999999)), email: 'compta@' + pnorm(nom).replace(/[^a-z]/g, '').slice(0, 14) + '.example', tel: '01 ' + R(40, 79) + ' ' + R(10, 99) + ' ' + R(10, 99) + ' ' + R(10, 99), ville: fiche.ville || VILLES_CL[j % VILLES_CL.length], adr: R(2, 80) + ' rue du Commerce', cp: fiche.cp || '75011', pays: 'FR', fr: true, delai: [30, 45, 30, 60][j % 4], mode: 'virement', cree: '2027-0' + R(1, 9) + '-1' + R(0, 9), arch: false }))
@@ -92,7 +92,7 @@ function genMag(d, g) {
       continue;
     }
     if (j.slice(0, 7) !== ym) { ym = j.slice(0, 7); cible = 0; cumul = 0; }
-    cible += caDuMoisMag(d, ym, g) / ouvres[ym];
+    cible += caDuMoisEtab(d, ym, g) / ouvres[ym];
     if (R(0, 3) === 0 && pros0.length) {
       const cl = pros0[R(0, pros0.length - 1)], par = vend[R(0, vend.length - 1)], L = lignes(R(2, 4)).map(l => Object.assign(l, { q: l.ref === 'Service' ? l.q : l.q + R(2, 8) }));
       const doc = mkDoc({ id: 'f' + M.docs.length, num: num('FAC'), ty: 'facture', cl: cl.id, L, at: j, h: '11:' + String(R(10, 59)), ech: addDays(j, cl.delai || 30), par, st: 'emise', env: true });
@@ -134,24 +134,24 @@ function genMag(d, g) {
   M.avf.push({ id: 'avf0', num: num('AVF'), achat: a0.id, numF: 'AV-' + R(1000, 9999), at: addDays(a0.val, 6), motif: 'Produit livré abîmé', L: [{ k: l0.k, ref: l0.ref, nom: l0.nom, q: 1, puHt: l0.puHt, t: l0.t }], ht: l0.puHt, tva: Math.round(l0.puHt * l0.t / 100), ttc: l0.puHt + Math.round(l0.puHt * l0.t / 100), par: vend[0], src: 'manuelle' });
   const ouv = { PAR: '2027-01-11', MTR: '2027-01-12', VIN: '2027-01-13', LYO: '2027-01-08', FDF: '2027-01-09', LYN: '2027-01-14', NTE: '2027-02-05' }[g] || '2027-01-15';
   const Li = M.produits.map(p => ({ k: p.id, ref: p.ref, nom: p.nom, q: R(4, 30), cu: p.cmup }));
-  M.inv.push({ id: 'in0', num: 'INV-' + g + '-2027-0001', st: 'valide', L: Li, val: Li.reduce((s, l) => s + l.q * l.cu, 0), par: vend[0], le: ouv, vpar: PER[DOS[d].dir].n, notes: 'Stock compté à l’ouverture du magasin.' });
+  M.inv.push({ id: 'in0', num: 'INV-' + g + '-2027-0001', st: 'valide', L: Li, val: Li.reduce((s, l) => s + l.q * l.cu, 0), par: vend[0], le: ouv, vpar: PER[DOS[d].dir].n, notes: 'Stock compté à l’ouverture de l’établissement.' });
   M.postes = [{ id: 'po0', nom: 'Caisse 1', moi: true, par: vend[0], le: ouv, retire: null }, { id: 'po1', nom: 'Comptoir arrière', moi: false, par: vend[0], le: addDays(ouv, 20), retire: null }, { id: 'po2', nom: 'Ancienne tablette', moi: false, par: PER[DOS[d].dir].n, le: ouv, retire: '2027-06-30' }];
-  M.params = { email: (fiche.email || g.toLowerCase() + '@magasin.example'), tel: '01 ' + R(40, 79) + ' ' + R(10, 99) + ' ' + R(10, 99) + ' ' + R(10, 99), refs: ['CLI-' + R(1000, 9999)], delai: 30, dep: false, prixDevis: '', bareme: { actif: d !== '0702', paliers: [[10, 8], [50, 15], [200, 40]], au: 60, arrondi: true, formule: 'neuf' }, rel: { actif: true, part: false, jours: [7, 15, 30] } };
+  M.params = { email: (fiche.email || g.toLowerCase() + '@etablissement.example'), tel: '01 ' + R(40, 79) + ' ' + R(10, 99) + ' ' + R(10, 99) + ' ' + R(10, 99), refs: ['CLI-' + R(1000, 9999)], delai: 30, dep: false, prixDevis: '', bareme: { actif: d !== '0702', paliers: [[10, 8], [50, 15], [200, 40]], au: 60, arrondi: true, formule: 'neuf' }, rel: { actif: true, part: false, jours: [7, 15, 30] } };
   /* un client professionnel de l'Union, ajouté après les ventes pour ne rien changer à leur tirage : son n° se vérifie sur VIES */
   if (d === '0641') M.clients.push({ id: 'clue', nom: 'Atelier Mobile Bruxelles SRL', type: 'pro', pays: 'BE', fr: false, siren: null, siret: null, numtva: 'BE0412345678', autreid: '', email: 'achats@ateliermobile.example', tel: '+32 2 555 01 23', adr: 'Rue Haute 120', comp: '', cp: '1000', ville: 'Bruxelles', delai: 30, mode: 'virement', notes: 'Rachète nos pièces détachées pour ses réparations.', cree: '2027-09-14', arch: false, vies: [{ at: '2027-09-14T10:41', num: 'BE0412345678', valide: true, ref: 'WAPIAAAAW0SEMIS' }] });
   return M;
 }
-/* les données d'un magasin se tirent à la demande, toujours les mêmes ; seules celles d'un magasin où l'on a fait un geste sont gardées dans l'état de la maquette */
+/* les données d'un établissement se tirent à la demande, toujours les mêmes ; seules celles d'un établissement où l'on a fait un geste sont gardées dans l'état de la maquette */
 const MD_CACHE = new WeakMap();
-function magData(d, g) {
+function etabData(d, g) {
   const k = d + ':' + g;
   if (S.md && S.md[k] && S.md[k].v === 2) return S.md[k];
   let c = MD_CACHE.get(S); if (!c) MD_CACHE.set(S, c = {});
-  if (!c[k]) c[k] = genMag(d, g);
+  if (!c[k]) c[k] = genEtab(d, g);
   return c[k];
 }
-const ctxMag = () => { const r = route(), d = PER[S.per].d, M = magData(d, r.g); S.md = S.md || {}; S.md[d + ':' + r.g] = M; return { d, g: r.g, r, M }; };
-/* index des paiements, crédits et documents d'un magasin, refait quand ils changent */
+const ctxEtab = () => { const r = route(), d = PER[S.per].d, M = etabData(d, r.g); S.md = S.md || {}; S.md[d + ':' + r.g] = M; return { d, g: r.g, r, M }; };
+/* index des paiements, crédits et documents d'un établissement, refait quand ils changent */
 const IDX = new WeakMap();
 function indexDe(M) {
   const cle = M.pays.length + ':' + M.docs.length + ':' + M.avoirs.reduce((s, a) => s + a.al.length + 1, 0);
@@ -169,8 +169,8 @@ const nomFour = (M, id) => (M.fours.find(f => f.id === id) || {}).nom || '—';
 const numDoc = (M, id) => { const x = indexDe(M).doc.get(id); return x ? x.num || 'Brouillon' : '—'; };
 const heureDe = x => x.h || '09:00';
 
-/* ------------------------------------------------------------------ ce que la personne peut faire dans ce magasin */
-function droitsMag(d, g) {
+/* ------------------------------------------------------------------ ce que la personne peut faire dans cet établissement */
+function droitsEtab(d, g) {
   const sc = scope(), me = moi(d), role = sc.role, prop = role === 'prop', admin = role === 'admin' || role === 'adminp';
   const resp = role === 'resp' || !!(me && me.role === 'membre' && me.mg === g && me.rm === 'resp'), vend = role === 'vend';
   const socAuts = (me && me.soc) || [];
@@ -193,9 +193,9 @@ function etatFact(M, x) {
 const badgeFact = (M, x) => fiBadge(...ST_FACT[etatFact(M, x).st]);
 function etatDevis(x) { return x.st === 'envoye' && x.val && x.val < TODAY ? 'expire' : x.st; }
 
-/* ------------------------------------------------------------------ « À faire » et « À surveiller » du magasin (AFaireApercu) */
-function chosesDuMagasin(d, g, D) {
-  const M = magData(d, g), out = [], mine = x => voitLeDoc(D, x);
+/* ------------------------------------------------------------------ « À faire » et « À surveiller » de l’établissement (AFaireApercu) */
+function chosesDuEtablissement(d, g, D) {
+  const M = etabData(d, g), out = [], mine = x => voitLeDoc(D, x);
   const add = (u, groupe, n, s, p, bouton, r, gris) => { if (n > 0) out.push({ u, groupe, phrase: n + ' ' + (n > 1 ? p : s), bouton, r, gris }); };
   const br = M.docs.filter(x => x.st === 'brouillon' && mine(x));
   add('orange', 'Factures', br.length, 'brouillon de facture à émettre ou à supprimer', 'brouillons de facture à émettre ou à supprimer', D.vente ? 'Voir' : 'Voir', ['factures', { f: 'brouillon' }]);
@@ -217,9 +217,9 @@ function chosesDuMagasin(d, g, D) {
   const rang = { rouge: 0, orange: 1, gris: 2 };
   return out.sort((a, b) => rang[a.u] - rang[b.u]);
 }
-/* le tableau de bord de la société compte, magasin par magasin, ce qui reste à faire (sans nom ni numéro) */
-function aFaireDuMagasin(d, g) {
-  const M = magData(d, g), out = [], n = (k, s, p) => { if (k > 0) out.push(k + ' ' + (k > 1 ? p : s)); };
+/* le tableau de bord de la société compte, établissement par établissement, ce qui reste à faire (sans nom ni numéro) */
+function aFaireDuEtablissement(d, g) {
+  const M = etabData(d, g), out = [], n = (k, s, p) => { if (k > 0) out.push(k + ' ' + (k > 1 ? p : s)); };
   n(M.docs.filter(x => x.st === 'brouillon').length, 'brouillon de facture', 'brouillons de facture');
   n(M.devis.filter(x => x.st === 'envoye' && x.val >= TODAY && x.val <= addDays(TODAY, 7)).length, 'devis qui expire', 'devis qui expirent');
   n(M.achats.filter(x => x.st === 'brouillon').length, 'achat à valider', 'achats à valider');
@@ -229,12 +229,12 @@ function aFaireDuMagasin(d, g) {
   return out;
 }
 
-/* ------------------------------------------------------------------ menu du panneau d'un magasin */
-function sideMag(r) {
-  const p = PER[S.per], d = p.d, g = r.g, D = droitsMag(d, g), f = magFiche(d, g), nav = (lab, icon, t) => fiNav(lab, icon, { v: 'm', g, t }, r);
-  const ten = `<button class="fi-ten" data-a="${magsVus(d).length > 1 ? 'umenu' : 'go'}" data-r="${esc(RM('dash'))}"><span class="tav">${esc(g.slice(0, 2))}</span><span style="min-width:0"><b>${esc(f.nom)}</b><small>${esc(rsoc(d))} · ${esc(g)}</small></span></button>`;
+/* ------------------------------------------------------------------ menu du panneau d'un établissement */
+function sideEtab(r) {
+  const p = PER[S.per], d = p.d, g = r.g, D = droitsEtab(d, g), f = etabFiche(d, g), nav = (lab, icon, t) => fiNav(lab, icon, { v: 'm', g, t }, r);
+  const ten = `<button class="fi-ten" data-a="${etabsVus(d).length > 1 ? 'umenu' : 'go'}" data-r="${esc(RM('dash'))}"><span class="tav">${esc(g.slice(0, 2))}</span><span style="min-width:0"><b>${esc(f.nom)}</b><small>${esc(rsoc(d))} · ${esc(g)}</small></span></button>`;
   let h = ten + nav('Tableau de bord', 'home', 'dash');
-  if (D.charges) h += nav('Charges du magasin', 'receipt', 'charges');
+  if (D.charges) h += nav('Charges de l’établissement', 'receipt', 'charges');
   h += nav('La société', 'office', 'societe');
   h += `<div class="ng">Ventes</div>`;
   if (D.vente) h += nav('Caisse', 'cart', 'caisse');
@@ -248,44 +248,44 @@ function sideMag(r) {
   if (D.params || D.equipeVoit) {
     h += `<div class="ng">Paramètres</div>`;
     if (D.params) h += nav('Coordonnées', 'phone', 'coord');
-    if (D.equipeVoit) h += nav('Équipe du magasin', 'users', 'equipe');
+    if (D.equipeVoit) h += nav('Équipe de l’établissement', 'users', 'equipe');
     if (D.equipe) h += nav('Postes reconnus', 'desktop', 'postes');
     if (D.params) h += nav('Factures et devis', 'doc', 'pfact') + nav('Prix de vente', 'calc', 'pprix') + nav('Relances', 'bell', 'prel');
   }
   return h;
 }
 
-/* ------------------------------------------------------------------ routeur du panneau d'un magasin */
-function viewMag(r) {
+/* ------------------------------------------------------------------ routeur du panneau d'un établissement */
+function viewEtab(r) {
   const d = PER[S.per].d, g = r.g;
-  if (!g || !(MAGS[d] || []).some(m => m[0] === g) || !magsVus(d).some(m => m[0] === g)) return fiPage('Accès refusé', fiSec('', '<p>Ce magasin n’est pas ouvert à votre compte.</p>'));
-  const D = droitsMag(d, g), M = magData(d, g), f = magFiche(d, g);
-  const ro = f.ferme || f.cede ? `<div class="fi-banner warning">${hi('lock', 20)}<div><b>Ce magasin est ${f.cede ? 'cédé' : 'fermé'} : il est en lecture seule.</b> La consultation et les téléchargements restent possibles ; plus aucune vente ni aucun e-mail aux clients.</div></div>` : '';
+  if (!g || !(ETABS[d] || []).some(m => m[0] === g) || !etabsVus(d).some(m => m[0] === g)) return fiPage('Accès refusé', fiSec('', '<p>Cet établissement n’est pas ouvert à votre compte.</p>'));
+  const D = droitsEtab(d, g), M = etabData(d, g), f = etabFiche(d, g);
+  const ro = f.ferme || f.cede ? `<div class="fi-banner warning">${hi('lock', 20)}<div><b>Cet établissement est ${f.cede ? 'cédé' : 'fermé'} : il est en lecture seule.</b> La consultation et les téléchargements restent possibles ; plus aucune vente ni aucun e-mail aux clients.</div></div>` : '';
   const P = {
-    dash: () => pgMagDash(d, g, D, M), caisse: () => D.vente ? pgCaisse(d, g, D, M) : fi403(), clients: () => r.x ? pgClient(d, g, D, M, r) : pgClients(d, g, D, M, r),
+    dash: () => pgEtabDash(d, g, D, M), caisse: () => D.vente ? pgCaisse(d, g, D, M) : fi403(), clients: () => r.x ? pgClient(d, g, D, M, r) : pgClients(d, g, D, M, r),
     devis: () => r.x ? pgDevisFiche(d, g, D, M, r) : pgDevisListe(d, g, D, M, r), factures: () => r.x ? pgFacture(d, g, D, M, r) : pgFactures(d, g, D, M, r), ventes: () => pgFactures(d, g, D, M, Object.assign({ f: 'encaisser' }, r)),
     avoirs: () => r.x ? pgAvoir(d, g, D, M, r) : pgAvoirs(d, g, D, M, r), paiements: () => r.x ? pgPaiement(d, g, D, M, r) : pgPaiements(d, g, D, M, r),
     releves: () => pgReleves(d, g, D, M, r), clotures: () => D.toutes ? (r.x ? pgCloture(d, g, D, M, r) : pgClotures(d, g, D, M, r)) : fi403(), ereporting: () => D.toutes ? (r.x ? pgEreport(d, g, D, M, r) : pgEreports(d, g, D, M, r)) : fi403(),
-    registre: () => D.toutes ? (r.x ? pgEnreg(d, g, D, M, r) : pgRegistre(d, g, D, M, r)) : fi403(), dl: () => D.dl ? pgTelecharger(d, r, 'mag') : fi403(),
+    registre: () => D.toutes ? (r.x ? pgEnreg(d, g, D, M, r) : pgRegistre(d, g, D, M, r)) : fi403(), dl: () => D.dl ? pgTelecharger(d, r, 'etab') : fi403(),
     produits: () => r.x ? pgProduit(d, g, D, M, r) : pgProduits(d, g, D, M, r), services: () => r.x ? pgService(d, g, D, M, r) : pgServices(d, g, D, M, r),
     fournisseurs: () => D.achats ? (r.x ? pgFournisseur(d, g, D, M, r) : pgFournisseurs(d, g, D, M, r)) : fi403(), achats: () => D.achats ? (r.x ? pgAchat(d, g, D, M, r) : pgAchats(d, g, D, M, r)) : fi403(),
     avf: () => D.achats ? (r.x ? pgAvf(d, g, D, M, r) : pgAvfs(d, g, D, M, r)) : fi403(), inventaire: () => D.achats ? (r.x ? pgInventaire(d, g, D, M, r) : pgInventaires(d, g, D, M, r)) : fi403(),
     coord: () => D.params ? pgCoord(d, g, D, M) : fi403(), equipe: () => D.equipeVoit ? pgEquipe(d, g, D, M, r) : fi403(), postes: () => D.equipe ? pgPostes(d, g, D, M) : fi403(),
     pfact: () => D.params ? pgParamFact(d, g, D, M) : fi403(), pprix: () => D.params ? pgParamPrix(d, g, D, M) : fi403(), prel: () => D.params ? pgParamRel(d, g, D, M) : fi403(),
-    societe: () => pgLaSociete(d), charges: () => D.charges ? pgCharges(d, r, 'mag') : fi403(),
+    societe: () => pgLaSociete(d), charges: () => D.charges ? pgCharges(d, r, 'etab') : fi403(),
   };
   return ro + (P[r.t] || P.dash)();
 }
 
-/* ------------------------------------------------------------------ tableau de bord du magasin : bienvenue, À faire, chiffre d'affaires, graphiques */
-function libelleDuRoleDansLeMagasin(d, g, D) {
-  const nom = magLab(d, g);
+/* ------------------------------------------------------------------ tableau de bord de l’établissement : bienvenue, À faire, chiffre d'affaires, graphiques */
+function libelleDuRoleDansLeEtablissement(d, g, D) {
+  const nom = etabLab(d, g);
   if (D.prop) return 'Propriétaire de ' + rsoc(d);
   if (D.admin) return 'Administrateur de ' + rsoc(d);
-  if (D.resp) return 'Responsable du magasin ' + nom;
-  return 'Vendeur du magasin ' + nom;
+  if (D.resp) return 'Responsable de l’établissement ' + nom;
+  return 'Vendeur de l’établissement ' + nom;
 }
-/* pgMagDash et graphiquesDuMagasin : voir app-dash.js (la refonte reprend tout ce que montrait cet écran) */
+/* pgEtabDash et graphiquesDuEtablissement : voir app-dash.js (la refonte reprend tout ce que montrait cet écran) */
 A.grmvoir = ds => { S.grm[ds.k] = !S.grm[ds.k]; render(); };
 
 /* ------------------------------------------------------------------ la caisse (page Caisse)
@@ -303,7 +303,7 @@ function preselectionnerLeModePrefere(P, M) {
 }
 function pgCaisse(d, g, D, M) {
   const P = etatVente(M, 'caisse'), c = totauxVente(P), cl = P.cl ? M.clients.find(x => x.id === P.cl) : null, cle = 'caisse';
-  const clot = M.clotJour.includes(TODAY), derniere = M.derniere && M.derniere[S.per], articles = aDesArticlesMag(M);
+  const clot = M.clotJour.includes(TODAY), derniere = M.derniere && M.derniere[S.per], articles = aDesArticlesEtab(M);
   let h = clot ? fiSec(`${hi('lock', 24)} La journée du ${fd(TODAY)} est clôturée : la caisse rouvre demain.`, '') : '';
   if (derniere) h += `<p class="pg-gris">Dernière vente enregistrée : ${lienM(esc(derniere.num), 'factures', { x: derniere.id })}</p>`;
   /* Client */
@@ -337,15 +337,15 @@ function pgCaisse(d, g, D, M) {
 const resteAvoir = a => a.ttc - a.al.reduce((s, x) => s + x.m, 0);
 const avoirsNonUtilises = M => M.avoirs.filter(a => resteAvoir(a) > 0);
 function soldeCrediteur(M, cl) { return M.avoirs.filter(a => a.cl === cl).reduce((s, a) => s + a.ttc - a.al.reduce((t, x) => t + x.m, 0), 0); }
-CH.capm = el => { const { M } = ctxMag(); panier(M).parts[+el.dataset.j].mode = el.value; render(); };
-CH.capv = el => { const { M } = ctxMag(); panier(M).parts[+el.dataset.j].m = el.value; render(); };
-CH.capb = el => { const { M } = ctxMag(); panier(M).parts[+el.dataset.j].bon = el.value.trim().toUpperCase(); render(); };
-A.capadd = () => { const { M } = ctxMag(); panier(M).parts.push({ mode: 'especes', m: '' }); render(); };
-A.capx = ds => { const { M } = ctxMag(); panier(M).parts.splice(+ds.j, 1); render(); };
+CH.capm = el => { const { M } = ctxEtab(); panier(M).parts[+el.dataset.j].mode = el.value; render(); };
+CH.capv = el => { const { M } = ctxEtab(); panier(M).parts[+el.dataset.j].m = el.value; render(); };
+CH.capb = el => { const { M } = ctxEtab(); panier(M).parts[+el.dataset.j].bon = el.value.trim().toUpperCase(); render(); };
+A.capadd = () => { const { M } = ctxEtab(); panier(M).parts.push({ mode: 'especes', m: '' }); render(); };
+A.capx = ds => { const { M } = ctxEtab(); panier(M).parts.splice(+ds.j, 1); render(); };
 A.caab = () => fiConfirm({ f: 'caab', h: 'Abandonner la vente ?', icon: 'h-x', ic: 'danger', sc: 'danger', submit: 'Oui, abandonner la vente', body: '<p class="fi-desc">Les lignes saisies sont effacées. Pour la sécurité de la caisse, l’abandon est inscrit au journal des événements avec votre nom, le nombre d’articles et le montant.</p>' });
-F.caab = () => { const { M } = ctxMag(), P = etatVente(M, 'caisse'), c = totauxVente(P), n = nbArticles(P.L); journalMag(M, 'Abandon de vente', PER[S.per].n, null, n + (n > 1 ? ' articles, ' : ' article, ') + enEuros(c.ttc)); M.pan[S.per] = null; closeModal(); render(); fiNotify('Vente abandonnée'); };
+F.caab = () => { const { M } = ctxEtab(), P = etatVente(M, 'caisse'), c = totauxVente(P), n = nbArticles(P.L); journalEtab(M, 'Abandon de vente', PER[S.per].n, null, n + (n > 1 ? ' articles, ' : ' article, ') + enEuros(c.ttc)); M.pan[S.per] = null; closeModal(); render(); fiNotify('Vente abandonnée'); };
 A.caenc = () => {
-  const { d, g, M } = ctxMag(), D = droitsMag(d, g), P = etatVente(M, 'caisse');
+  const { d, g, M } = ctxEtab(), D = droitsEtab(d, g), P = etatVente(M, 'caisse');
   if (!P.L.length) { P.err = { lignes: 'Ajoutez au moins un produit ou un service.' }; render(); return fiRefuse('Ajoutez au moins un produit ou un service.'); }
   P.err = {}; P.L.forEach((l, j) => { if (l.pu == null) P.err['pu' + j] = 'Le champ PU TTC est obligatoire.'; });
   if (Object.keys(P.err).length) { render(); return fiRefuse('Saisissez le prix de chaque service dont le prix n’est pas fixé.'); }
@@ -362,7 +362,7 @@ A.caenc = () => {
   const esp = parts.filter(x => x.mode === 'especes').reduce((s, x) => s + x.m, 0), tot = parts.reduce((s, x) => s + x.m, 0), autres = tot - esp;
   if (autres > du) return fiRefuse('Seule la part en espèces rend la monnaie.');
   if (tot < du) return fiRefuse('Les parts et le crédit d’avoir doivent égaler exactement le total à payer : il manque ' + enEuros(du - tot) + '.');
-  for (const x of parts.filter(y => y.mode === 'bon')) { const a = M.avoirs.find(y => y.num === x.bon && y.bon); if (!a) return fiRefuse('Ce bon d’avoir est inconnu dans ce magasin.'); if (a.ttc - a.al.reduce((s, y) => s + y.m, 0) < x.m) return fiRefuse('Ce bon d’avoir n’a plus assez de crédit.'); }
+  for (const x of parts.filter(y => y.mode === 'bon')) { const a = M.avoirs.find(y => y.num === x.bon && y.bon); if (!a) return fiRefuse('Ce bon d’avoir est inconnu dans cet établissement.'); if (a.ttc - a.al.reduce((s, y) => s + y.m, 0) < x.m) return fiRefuse('Ce bon d’avoir n’a plus assez de crédit.'); }
   const doc = mkDoc({ id: 'f' + uid('x'), num: 'TK-' + g + '-2027-' + String(++M.seq.TK).padStart(6, '0'), ty: 'ticket', cl, L: P.L.map(l => ({ k: l.k, ref: l.ref, nom: l.nom, q: l.q, pu: l.pu, t: l.t, rem: l.rem || 0 })), at: TODAY, h: stamp().slice(11, 16), par: PER[S.per].n, st: 'emise' });
   M.docs.push(doc);
   let reste = du;
@@ -374,17 +374,17 @@ A.caenc = () => {
   if (credit) { let r = credit; for (const a of M.avoirs.filter(y => y.cl === cl)) { const dispo = a.ttc - a.al.reduce((s, y) => s + y.m, 0); if (dispo > 0 && r > 0) { const m = Math.min(dispo, r); a.al.push({ f: doc.id, m }); r -= m; } } }
   P.L.forEach(l => { const p = M.produits.find(y => y.id === l.k); if (p && p.suivi) p.stock -= l.q; });
   occVendus(d, g, M, doc);
-  journalMag(M, 'Ticket émis', PER[S.per].n, doc.num, enEuros(doc.ttc));
+  journalEtab(M, 'Ticket émis', PER[S.per].n, doc.num, enEuros(doc.ttc));
   M.derniere = M.derniere || {}; M.derniere[S.per] = { id: doc.id, num: doc.num };
   M.pan[S.per] = null; closeModal(); render();
   fiNotify('Vente encaissée : ' + esc(doc.num), 'success', esp > du - autres ? 'Monnaie à rendre : ' + enEuros(esp - (du - autres)) : '');
 };
-F.casans = () => { const { M } = ctxMag(); panier(M).sansStock = true; closeModal(); A.caenc(); };
+F.casans = () => { const { M } = ctxEtab(); panier(M).sansStock = true; closeModal(); A.caenc(); };
 
-/* ------------------------------------------------------------------ journal des événements du magasin (caisse sécurisée) */
-function journalMag(M, type, op, doc, info) { M.journal.push({ id: 'jx' + M.journal.length, at: stamp(), type, op, doc, info: info || '' }); }
+/* ------------------------------------------------------------------ journal des événements de l’établissement (caisse sécurisée) */
+function journalEtab(M, type, op, doc, info) { M.journal.push({ id: 'jx' + M.journal.length, at: stamp(), type, op, doc, info: info || '' }); }
 
-/* les filtres des listes du magasin (les clients sont dans app-clients.js) */
+/* les filtres des listes de l’établissement (les clients sont dans app-clients.js) */
 CH.mfilt = el => { const r = Object.assign({}, route()); r[el.dataset.k] = el.value || undefined; delete r.p; go(r); };
 CH.mfiltc = el => { const r = Object.assign({}, route()); r[el.dataset.k] = el.checked ? 1 : undefined; go(r); };
 
@@ -399,12 +399,12 @@ function editeurDeLignes(M, cle, L, o = {}) {
 }
 /* le brouillon d'un formulaire de vente : facture ou devis, gardé le temps de la saisie */
 function brouillonDe(M, cle) { M.br = M.br || {}; return M.br[cle] = M.br[cle] || { L: [] }; }
-const majBrouillon = fn => el => { const { M, d, g } = ctxMag(), B = brouillonDe(M, el.dataset.cle); const form = el.form; if (form) { ['cl', 'val', 'cond', 'notes', 'lieu'].forEach(k => { if (form[k]) B[k] = form[k].value; }); } fn(B, el, M, droitsMag(d, g)); render(); };
+const majBrouillon = fn => el => { const { M, d, g } = ctxEtab(), B = brouillonDe(M, el.dataset.cle); const form = el.form; if (form) { ['cl', 'val', 'cond', 'notes', 'lieu'].forEach(k => { if (form[k]) B[k] = form[k].value; }); } fn(B, el, M, droitsEtab(d, g)); render(); };
 CH.dladd = majBrouillon((B, el, M, D) => { const k = el.value; if (!k) return; const x = B.L.find(l => l.k === k), p = M.produits.find(y => y.id === k), s = M.services.find(y => y.id === k); if (x && !(s && s.pu == null)) { if ((x.rem || x.pu !== (p || s).pu) && !D.remise) return fiRefuse('Cette ligne porte une remise ou un autre prix : seul un membre autorisé à accorder des remises en augmente la quantité.'); x.q += 1; return; } if (p) B.L.push({ k, ref: p.ref, nom: p.nom, q: 1, pu: p.pu, t: p.t, rem: 0 }); else if (s) { if (s.pu == null && !D.remise) return fiRefuse('Ce service n’a pas de prix de référence : seul un membre autorisé à fixer les prix le vend.'); B.L.push({ k, ref: 'Service', nom: s.nom, q: 1, pu: s.pu == null ? 8900 : s.pu, t: s.t, rem: 0 }); } });
 CH.dlq = majBrouillon((B, el) => { const l = B.L[+el.dataset.j]; if (l) l.q = Math.max(1, Math.round(+el.value.replace(',', '.') || 1)); });
 CH.dlp = majBrouillon((B, el, M, D) => { const l = B.L[+el.dataset.j]; if (!l) return; if (!D.remise) return fiRefuse('Fixer un autre prix exige l’autorisation « accorder des remises et fixer le prix d’un service ».'); l.pu = Math.max(0, lireEuros(el.value) || 0); });
 CH.dlr = majBrouillon((B, el, M, D) => { const l = B.L[+el.dataset.j]; if (!l) return; if (!D.remise) return fiRefuse('Accorder une remise exige l’autorisation « accorder des remises et fixer le prix d’un service ».'); l.rem = Math.min(100, Math.max(0, +el.value.replace(',', '.') || 0)); });
-A.dlx = ds => { const { M } = ctxMag(); brouillonDe(M, ds.cle).L.splice(+ds.j, 1); render(); };
+A.dlx = ds => { const { M } = ctxEtab(); brouillonDe(M, ds.cle).L.splice(+ds.j, 1); render(); };
 
 /* ------------------------------------------------------------------ devis (DevisResource) */
 function pgDevisForm(d, g, D, M, r) {
@@ -414,7 +414,7 @@ function pgDevisForm(d, g, D, M, r) {
   return fiPage('Nouveau devis', `<form data-f="dvnew" class="fi-form pg-stack" novalidate>${body}<div class="pg-btns">${fiBtn('Créer', '', {}, { submit: 1 })}${fiBtn('Annuler', 'go', { r: RM('devis') }, { c: 'gray' })}</div></form>`, { bc: [['Devis', JSON.parse(RM('devis'))], ['Créer', null]] });
 }
 F.dvnew = f => {
-  const { M, g } = ctxMag(), B = brouillonDe(M, 'devis:new'), cl = fval(f, 'cl');
+  const { M, g } = ctxEtab(), B = brouillonDe(M, 'devis:new'), cl = fval(f, 'cl');
   if (!cl) return fiRefuse('Choisissez le client.');
   if (!B.L.length) return fiRefuse('Ajoutez au moins une ligne.');
   const val = fval(f, 'val'); if (val < TODAY) return fiRefuse('La date de validité est déjà passée.');
@@ -437,11 +437,11 @@ function pgDevisFiche(d, g, D, M, r) {
 function lignesLecture(L, o = {}) {
   return `<div class="pg-tw"><table class="pg-t"><thead><tr><th>Référence</th><th>Article</th><th class="r">Quantité</th><th class="r">PU HT</th><th class="r">PU TTC</th><th class="r">Remise</th><th class="r">Taux TVA</th><th class="r">Total HT</th><th class="r">TVA</th><th class="r">Total TTC</th>${o.retour ? '<th><span class="sr">Retour</span></th>' : ''}</tr></thead><tbody>${L.map(l => { const c = calcLigne(l); return `<tr><td>${l.ref === 'Service' ? '<span class="pg-gris">Service</span>' : esc(l.ref)}</td><td>${esc(l.nom)}</td><td class="r">${l.q}</td><td class="r">${enEuros(puHt(l))}</td><td class="r">${enEuros(l.pu)}</td><td class="r">${l.rem ? l.rem + ' %' : '—'}</td><td class="r">${tauxTxt(l.t)}</td><td class="r">${enEuros(c.ht)}</td><td class="r">${enEuros(c.tva)}</td><td class="r">${enEuros(c.ttc)}</td>${o.retour ? `<td>${o.retour(l)}</td>` : ''}</tr>`; }).join('')}</tbody></table></div>`;
 }
-const devisDe = id => ctxMag().M.devis.find(y => y.id === id);
+const devisDe = id => ctxEtab().M.devis.find(y => y.id === id);
 A.pdf = () => fiNotify('Dans la maquette, le PDF n’est pas produit : dans PILIQI, c’est une vraie page A4 (modèle M6-b).', 'info');
-A.dvenv = ds => { const x = devisDe(ds.id); fiModal({ f: 'dvenv', h: 'Envoyer par e-mail', hid: { id: x.id }, submit: 'Envoyer', body: `<p class="fi-desc">Le client reçoit un lien secret propre à cet envoi, pour lire le devis en entier et l’accepter ou le refuser en ligne${x.val ? `, jusqu’au ${fd(x.val)}` : ''}. Un nouvel envoi rend caduc le lien précédent.</p>${fx.text('email', 'Adresse e-mail du client', { type: 'email', val: (ctxMag().M.clients.find(c => c.id === x.cl) || {}).email || '', req: 1 })}${fx.ta('message', 'Message (facultatif)', { help: 'Ajouté au texte de l’e-mail, avant votre signature.' })}` }); };
-F.dvenv = f => { const { M, g } = ctxMag(), x = devisDe(fval(f, 'id')); if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(fval(f, 'email'))) return fiRefuse('Saisissez une adresse e-mail valide.'); if (x.val && x.val < TODAY) return fiRefuse('La validité de ce devis est dépassée : il ne s’envoie pas.'); if (!x.num) x.num = (M.seq.DEV++, 'DEV-' + g + '-2027-' + String(M.seq.DEV).padStart(6, '0')); x.st = 'envoye'; x.at = TODAY; closeModal(); render(); fiNotify('Le devis ' + esc(x.num) + ' est envoyé.'); };
-A.dvacc = ds => fiConfirm({ f: 'dvacc', h: 'Accepter', icon: 'h-check', hid: { id: ds.id }, body: '<p class="fi-desc">Le client a accepté ce devis autrement qu’en ligne (signé en magasin, par courrier) : notez son acceptation.</p>' });
+A.dvenv = ds => { const x = devisDe(ds.id); fiModal({ f: 'dvenv', h: 'Envoyer par e-mail', hid: { id: x.id }, submit: 'Envoyer', body: `<p class="fi-desc">Le client reçoit un lien secret propre à cet envoi, pour lire le devis en entier et l’accepter ou le refuser en ligne${x.val ? `, jusqu’au ${fd(x.val)}` : ''}. Un nouvel envoi rend caduc le lien précédent.</p>${fx.text('email', 'Adresse e-mail du client', { type: 'email', val: (ctxEtab().M.clients.find(c => c.id === x.cl) || {}).email || '', req: 1 })}${fx.ta('message', 'Message (facultatif)', { help: 'Ajouté au texte de l’e-mail, avant votre signature.' })}` }); };
+F.dvenv = f => { const { M, g } = ctxEtab(), x = devisDe(fval(f, 'id')); if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(fval(f, 'email'))) return fiRefuse('Saisissez une adresse e-mail valide.'); if (x.val && x.val < TODAY) return fiRefuse('La validité de ce devis est dépassée : il ne s’envoie pas.'); if (!x.num) x.num = (M.seq.DEV++, 'DEV-' + g + '-2027-' + String(M.seq.DEV).padStart(6, '0')); x.st = 'envoye'; x.at = TODAY; closeModal(); render(); fiNotify('Le devis ' + esc(x.num) + ' est envoyé.'); };
+A.dvacc = ds => fiConfirm({ f: 'dvacc', h: 'Accepter', icon: 'h-check', hid: { id: ds.id }, body: '<p class="fi-desc">Le client a accepté ce devis autrement qu’en ligne (signé dans l’établissement, par courrier) : notez son acceptation.</p>' });
 F.dvacc = f => { const x = devisDe(fval(f, 'id')); x.st = 'accepte'; x.acc = { le: TODAY, nom: 'Noté par ' + PER[S.per].n, ref: '—' }; closeModal(); render(); fiNotify('Le devis ' + esc(x.num) + ' est accepté.'); };
 A.dvref = ds => fiConfirm({ f: 'dvref', h: 'Refuser', icon: 'h-x', ic: 'danger', sc: 'danger', hid: { id: ds.id }, body: '<p class="fi-desc">Un devis refusé reste figé et ne s’envoie plus.</p>' });
 F.dvref = f => { const x = devisDe(fval(f, 'id')); x.st = 'refuse'; closeModal(); render(); fiNotify('Le devis ' + esc(x.num) + ' est refusé.'); };
@@ -449,7 +449,7 @@ A.dvlien = ds => fiConfirm({ f: 'dvlien', h: 'Retirer le lien de réponse', icon
 F.dvlien = () => { closeModal(); fiNotify('Le lien de réponse est retiré : le client ne peut plus répondre en ligne.'); };
 A.dvconv = ds => fiConfirm({ f: 'dvconv', h: 'Transformer en facture', icon: 'h-doc', submit: 'Transformer en facture', hid: { id: ds.id }, body: '<p class="fi-desc">La facture reprend ses lignes et ses prix et porte « Établie d’après le devis n° … accepté le … ». Le devis reste, transformé et figé. Un devis ne réserve aucun stock : l’émission de la facture le contrôle.</p>' });
 F.dvconv = f => {
-  const { M } = ctxMag(), x = devisDe(fval(f, 'id')), cl = M.clients.find(c => c.id === x.cl) || {};
+  const { M } = ctxEtab(), x = devisDe(fval(f, 'id')), cl = M.clients.find(c => c.id === x.cl) || {};
   const doc = { id: 'f' + uid('n'), num: null, ty: 'facture', cl: x.cl, L: clone(x.L), at: TODAY, h: stamp().slice(11, 16), ech: null, par: PER[S.per].n, st: 'brouillon', env: false, rel: 0, devis: x.id, ht: x.ht, tva: x.tva, ttc: x.ttc };
   M.docs.push(doc); x.st = 'converti'; x.fact = doc.id; closeModal();
   go(JSON.parse(RM('factures', { x: doc.id }))); fiNotify('Le devis ' + esc(x.num) + ' est transformé en facture brouillon : vérifiez-la, puis émettez-la.');
@@ -461,13 +461,13 @@ const FILTRES_FACT = [['', 'Toutes'], ['brouillon', 'Brouillon'], ['emise', 'Ém
 function pgFactureForm(d, g, D, M, r) {
   if (!D.vente) return fi403();
   const B = brouillonDe(M, 'fact:new'), clients = M.clients.filter(c => !c.arch), cl = clients.find(c => c.id === B.cl), delai = cl && cl.delai != null ? cl.delai : M.params.delai;
-  const body = fiSec('Facture', fx.grid(2, `<label class="fi-fld"><span class="lb">Client<sup>*</sup></span><span class="fi-in"><select name="cl" data-c="fcl" data-cle="fact:new" required><option value="">Choisir</option>${clients.map(c => `<option value="${c.id}"${B.cl === c.id ? ' selected' : ''}>${esc(c.nom)}</option>`).join('')}</select></span></label>`, fx.ph('Échéance', 'Date d’émission + ' + delai + ' jours' + (cl && cl.delai != null ? ' (délai du client)' : ' (délai du magasin)')), fx.ta('cond', 'Conditions de paiement', { val: B.cond || 'Paiement à ' + delai + ' jours.' }), fx.ta('notes', 'Notes', { val: B.notes })))
+  const body = fiSec('Facture', fx.grid(2, `<label class="fi-fld"><span class="lb">Client<sup>*</sup></span><span class="fi-in"><select name="cl" data-c="fcl" data-cle="fact:new" required><option value="">Choisir</option>${clients.map(c => `<option value="${c.id}"${B.cl === c.id ? ' selected' : ''}>${esc(c.nom)}</option>`).join('')}</select></span></label>`, fx.ph('Échéance', 'Date d’émission + ' + delai + ' jours' + (cl && cl.delai != null ? ' (délai du client)' : ' (délai de l’établissement)')), fx.ta('cond', 'Conditions de paiement', { val: B.cond || 'Paiement à ' + delai + ' jours.' }), fx.ta('notes', 'Notes', { val: B.notes })))
     + fiSec('Lignes', editeurDeLignes(M, 'fact:new', B.L, { prix: D.remise }));
   return fiPage('Nouvelle facture', `<form data-f="fnew" class="fi-form pg-stack" novalidate>${body}<div class="pg-btns">${fiBtn('Créer', '', {}, { submit: 1 })}${fiBtn('Annuler', 'go', { r: RM('factures') }, { c: 'gray' })}</div></form>`, { bc: [['Factures', JSON.parse(RM('factures'))], ['Créer', null]] });
 }
 CH.fcl = majBrouillon((B, el) => { B.cl = el.value; });
 F.fnew = f => {
-  const { M } = ctxMag(), B = brouillonDe(M, 'fact:new'), cl = fval(f, 'cl');
+  const { M } = ctxEtab(), B = brouillonDe(M, 'fact:new'), cl = fval(f, 'cl');
   if (!cl) return fiRefuse('Choisissez le client.');
   if (!B.L.length) return fiRefuse('Ajoutez au moins une ligne.');
   const x = { id: 'f' + uid('n'), num: null, ty: 'facture', cl, L: clone(B.L), at: TODAY, h: stamp().slice(11, 16), ech: null, par: PER[S.per].n, st: 'brouillon', env: false, rel: 0, cond: fval(f, 'cond'), notes: fval(f, 'notes'), ...calcDoc(B.L) };
@@ -495,29 +495,29 @@ function pgFacture(d, g, D, M, r) {
   if (x.ty === 'facture' && x.st === 'emise') h += fiSec('Transmission électronique', fiIl([['Circuit réglementaire', cl && cl.type === 'pro' ? 'Facture électronique, par la plateforme agréée' : 'E-reporting des ventes aux particuliers'], ['Statut de transmission', cl && cl.type === 'pro' ? 'Pas encore transmise : la plateforme agréée se connecte à l’étape 2.' : null, 'Pas encore transmise']], 2));
   return fiPage(esc(x.num ? (x.ty === 'ticket' ? 'Ticket ' : 'Facture ') + x.num : 'Facture (brouillon)'), h, { bc: [['Factures', JSON.parse(RM('factures'))], [x.num || 'Brouillon', null]], acts: acts.join('') });
 }
-const docDe = id => ctxMag().M.docs.find(y => y.id === id);
+const docDe = id => ctxEtab().M.docs.find(y => y.id === id);
 A.femet = ds => { const x = docDe(ds.id); fiConfirm({ f: 'femet', h: ds.enc ? 'Émettre et encaisser' : 'Émettre', icon: 'h-doc', submit: ds.enc ? 'Émettre et encaisser' : 'Émettre', hid: { id: x.id, enc: ds.enc || '' }, body: `<p class="fi-desc">La facture reçoit son numéro définitif et ne change plus jamais : elle se corrige par un avoir. Le client, son adresse et ses identifiants sont figés.</p>${ds.enc ? fx.sel('mode', 'Mode de paiement', Object.entries(MODES_PAIEMENT).map(([k, [l]]) => [k, l]), { val: 'virement' }) + fx.text('m', 'Montant', { val: n2(x.ttc), mode: 'decimal', sfx: '€', help: 'En tout ou en partie : un paiement ne dépasse jamais le restant dû.' }) + fx.text('ref', 'Référence', { max: 100 }) : ''}` }); };
 F.femet = f => {
-  const { M, g } = ctxMag(), x = docDe(fval(f, 'id')), cl = M.clients.find(c => c.id === x.cl);
+  const { M, g } = ctxEtab(), x = docDe(fval(f, 'id')), cl = M.clients.find(c => c.id === x.cl);
   const unique = objetTropVendu(M, x.L); if (unique) return fiRefuse('L’objet n° ' + unique.ref + ' est unique : une seule fois sur la facture, et seulement s’il n’est pas déjà vendu.');
   const manque = x.L.filter(l => { const p = M.produits.find(y => y.id === l.k); return p && p.suivi && p.stock < l.q; });
-  if (manque.length && !droitsMag(ctxMag().d, g).resp) return fiRefuse('Stock insuffisant pour ' + manque.map(l => l.nom).join(', ') + '.');
+  if (manque.length && !droitsEtab(ctxEtab().d, g).resp) return fiRefuse('Stock insuffisant pour ' + manque.map(l => l.nom).join(', ') + '.');
   let m = 0;
   if (fval(f, 'enc')) { m = lireEuros(fval(f, 'm')) || 0; if (m <= 0 || m > x.ttc) return fiRefuse('Le montant va de 0,01 € au total de la facture.'); }
   x.num = (M.seq.FAC++, 'FAC-' + g + '-2027-' + String(M.seq.FAC).padStart(6, '0')); x.st = 'emise'; x.at = TODAY; x.h = stamp().slice(11, 16); x.ech = addDays(TODAY, cl && cl.delai != null ? cl.delai : M.params.delai);
   x.L.forEach(l => { const p = M.produits.find(y => y.id === l.k); if (p && p.suivi) p.stock -= l.q; });
-  occVendus(ctxMag().d, g, M, x);
+  occVendus(ctxEtab().d, g, M, x);
   if (m) M.pays.push({ id: 'pa' + uid('n'), at: TODAY, cl: x.cl, mode: fval(f, 'mode'), m, ref: fval(f, 'ref'), par: PER[S.per].n, al: [{ f: x.id, m }], cp: null });
-  journalMag(M, 'Facture émise', PER[S.per].n, x.num, enEuros(x.ttc));
+  journalEtab(M, 'Facture émise', PER[S.per].n, x.num, enEuros(x.ttc));
   closeModal(); render(); fiNotify('La facture ' + esc(x.num) + ' est émise.');
 };
 A.fsupp = ds => fiConfirm({ f: 'fsupp', h: 'Supprimer', icon: 'h-x', ic: 'danger', sc: 'danger', hid: { id: ds.id }, body: '<p class="fi-desc">Un brouillon se supprime en entier d’un seul geste. Il n’a pas de numéro : rien ne manque dans la série.</p>' });
-F.fsupp = f => { const { M } = ctxMag(); M.docs = M.docs.filter(y => y.id !== fval(f, 'id')); closeModal(); go(JSON.parse(RM('factures'))); fiNotify('Brouillon supprimé'); };
-A.fenc = ds => { const x = docDe(ds.id), e = etatFact(ctxMag().M, x); fiModal({ f: 'fenc', h: 'Encaisser', hid: { id: x.id }, submit: 'Encaisser', body: `<p class="fi-desc">Restant dû : <b>${enEuros(e.reste)}</b>. Un encaissement fait après l’émission donne un reçu de paiement en PDF, qui n’est pas une facture et ne modifie jamais le document.</p>${fx.sel('mode', 'Mode de paiement', Object.entries(MODES_PAIEMENT).map(([k, [l]]) => [k, l]), { val: 'virement' })}${fx.text('m', 'Montant', { val: n2(e.reste), mode: 'decimal', sfx: '€', req: 1 })}${fx.text('ref', 'Référence', { max: 100 })}${fx.text('recu', 'Reçu le', { type: 'date', val: TODAY, maxd: TODAY })}` }); };
-F.fenc = f => { const { M } = ctxMag(), x = docDe(fval(f, 'id')), e = etatFact(M, x), m = lireEuros(fval(f, 'm')) || 0; if (m <= 0) return fiRefuse('Saisissez un montant.'); if (m > e.reste) return fiRefuse('Un paiement ne dépasse jamais le restant dû (' + enEuros(e.reste) + ').'); M.pays.push({ id: 'pa' + uid('n'), at: fval(f, 'recu') || TODAY, cl: x.cl, mode: fval(f, 'mode'), m, ref: fval(f, 'ref'), par: PER[S.per].n, al: [{ f: x.id, m }], cp: null }); journalMag(M, 'Paiement enregistré', PER[S.per].n, x.num, enEuros(m)); closeModal(); render(); fiNotify('Paiement de ' + enEuros(m) + ' enregistré : son reçu est prêt.'); };
-A.fenv = ds => { const x = docDe(ds.id), cl = ctxMag().M.clients.find(c => c.id === x.cl); fiModal({ f: 'fenv', h: 'Envoyer par e-mail', hid: { id: x.id }, submit: 'Envoyer', body: `<p class="fi-desc">Le document part par e-mail, PDF en pièce jointe ; s’il ne part pas, vous en serez prévenu.</p>${fx.text('email', 'Adresse e-mail', { type: 'email', req: 1, val: cl ? cl.email : '' })}${fx.ta('message', 'Message (facultatif)', { help: 'Ajouté au texte de l’e-mail, avant votre signature.' })}` }); };
-F.fenv = f => { const { M } = ctxMag(), x = docDe(fval(f, 'id')); if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(fval(f, 'email'))) return fiRefuse('Saisissez une adresse e-mail valide.'); if (magFiche(ctxMag().d, ctxMag().g).ferme) return fiRefuse('Ce magasin est fermé : aucun e-mail ne part aux clients.'); x.env = true; closeModal(); render(); fiNotify('L’e-mail part : vous serez prévenu s’il échoue.'); void M; };
-A.frel = ds => { const x = docDe(ds.id), cl = ctxMag().M.clients.find(c => c.id === x.cl); fiConfirm({ f: 'frel', h: 'Relancer', icon: 'h-bell', hid: { id: x.id }, submit: 'Relancer', body: `<p class="fi-desc">Le client reçoit par e-mail, avec la facture, un rappel de ce qu’il reste à payer${cl && cl.type === 'pro' ? ', les pénalités de retard et l’indemnité forfaitaire de 40 €' : ''}.${cl && cl.type !== 'pro' ? ' Une relance à un particulier ne parle jamais de pénalités ni d’indemnité forfaitaire.' : ''}</p>` }); };
+F.fsupp = f => { const { M } = ctxEtab(); M.docs = M.docs.filter(y => y.id !== fval(f, 'id')); closeModal(); go(JSON.parse(RM('factures'))); fiNotify('Brouillon supprimé'); };
+A.fenc = ds => { const x = docDe(ds.id), e = etatFact(ctxEtab().M, x); fiModal({ f: 'fenc', h: 'Encaisser', hid: { id: x.id }, submit: 'Encaisser', body: `<p class="fi-desc">Restant dû : <b>${enEuros(e.reste)}</b>. Un encaissement fait après l’émission donne un reçu de paiement en PDF, qui n’est pas une facture et ne modifie jamais le document.</p>${fx.sel('mode', 'Mode de paiement', Object.entries(MODES_PAIEMENT).map(([k, [l]]) => [k, l]), { val: 'virement' })}${fx.text('m', 'Montant', { val: n2(e.reste), mode: 'decimal', sfx: '€', req: 1 })}${fx.text('ref', 'Référence', { max: 100 })}${fx.text('recu', 'Reçu le', { type: 'date', val: TODAY, maxd: TODAY })}` }); };
+F.fenc = f => { const { M } = ctxEtab(), x = docDe(fval(f, 'id')), e = etatFact(M, x), m = lireEuros(fval(f, 'm')) || 0; if (m <= 0) return fiRefuse('Saisissez un montant.'); if (m > e.reste) return fiRefuse('Un paiement ne dépasse jamais le restant dû (' + enEuros(e.reste) + ').'); M.pays.push({ id: 'pa' + uid('n'), at: fval(f, 'recu') || TODAY, cl: x.cl, mode: fval(f, 'mode'), m, ref: fval(f, 'ref'), par: PER[S.per].n, al: [{ f: x.id, m }], cp: null }); journalEtab(M, 'Paiement enregistré', PER[S.per].n, x.num, enEuros(m)); closeModal(); render(); fiNotify('Paiement de ' + enEuros(m) + ' enregistré : son reçu est prêt.'); };
+A.fenv = ds => { const x = docDe(ds.id), cl = ctxEtab().M.clients.find(c => c.id === x.cl); fiModal({ f: 'fenv', h: 'Envoyer par e-mail', hid: { id: x.id }, submit: 'Envoyer', body: `<p class="fi-desc">Le document part par e-mail, PDF en pièce jointe ; s’il ne part pas, vous en serez prévenu.</p>${fx.text('email', 'Adresse e-mail', { type: 'email', req: 1, val: cl ? cl.email : '' })}${fx.ta('message', 'Message (facultatif)', { help: 'Ajouté au texte de l’e-mail, avant votre signature.' })}` }); };
+F.fenv = f => { const { M } = ctxEtab(), x = docDe(fval(f, 'id')); if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(fval(f, 'email'))) return fiRefuse('Saisissez une adresse e-mail valide.'); if (etabFiche(ctxEtab().d, ctxEtab().g).ferme) return fiRefuse('Cet établissement est fermé : aucun e-mail ne part aux clients.'); x.env = true; closeModal(); render(); fiNotify('L’e-mail part : vous serez prévenu s’il échoue.'); void M; };
+A.frel = ds => { const x = docDe(ds.id), cl = ctxEtab().M.clients.find(c => c.id === x.cl); fiConfirm({ f: 'frel', h: 'Relancer', icon: 'h-bell', hid: { id: x.id }, submit: 'Relancer', body: `<p class="fi-desc">Le client reçoit par e-mail, avec la facture, un rappel de ce qu’il reste à payer${cl && cl.type === 'pro' ? ', les pénalités de retard et l’indemnité forfaitaire de 40 €' : ''}.${cl && cl.type !== 'pro' ? ' Une relance à un particulier ne parle jamais de pénalités ni d’indemnité forfaitaire.' : ''}</p>` }); };
 F.frel = f => { const x = docDe(fval(f, 'id')); x.rel = (x.rel || 0) + 1; closeModal(); render(); fiNotify('La relance part par e-mail.'); };
 
 /* ------------------------------------------------------------------ avoirs (AvoirResource) */
@@ -534,18 +534,18 @@ function pgAvoirForm(d, g, D, M, r) {
   return fiPage('Nouvel avoir', `<form data-f="avnew" class="fi-form pg-stack" novalidate>${body}<div class="pg-btns">${fiBtn('Émettre l’avoir', '', {}, { submit: 1 })}${fiBtn('Annuler', 'avann', {}, { c: 'gray' })}</div></form>`, { bc: [['Avoirs', JSON.parse(RM('avoirs'))], ['Créer', null]] });
 }
 A.avch = (ds, el) => {
-  const { M, d, g } = ctxMag(), D = droitsMag(d, g), B = brouillonDe(M, 'avoir:new'), q = (el.form.recherche.value || '').trim().toUpperCase(); B.q = q;
+  const { M, d, g } = ctxEtab(), D = droitsEtab(d, g), B = brouillonDe(M, 'avoir:new'), q = (el.form.recherche.value || '').trim().toUpperCase(); B.q = q;
   const norm = s => s.replace(/-0+(\d)/g, '-$1');
   const x = M.docs.find(y => y.num && (y.num === q || norm(y.num) === norm(q)));
-  if (!x || !voitLeDoc(D, x)) { render(); return fiRefuse('Aucun ticket ni aucune facture émise de ce magasin ne porte ce numéro.'); }
+  if (!x || !voitLeDoc(D, x)) { render(); return fiRefuse('Aucun ticket ni aucune facture émise de cet établissement ne porte ce numéro.'); }
   if (!B.docs.includes(x.id)) { B.docs.push(x.id); B.L = null; }
   render();
 };
-CH.avq = el => { const { M } = ctxMag(), B = brouillonDe(M, 'avoir:new'), l = B.L[+el.dataset.j]; if (l) l.q = Math.min(l.max, Math.max(1, Math.round(+el.value || 1))); const m = document.querySelector('[name=motif]'); if (m) B.motif = m.value; render(); };
-A.avx = ds => { const { M } = ctxMag(), B = brouillonDe(M, 'avoir:new'); B.L.splice(+ds.j, 1); render(); };
-A.avann = () => { const { M } = ctxMag(); delete M.br['avoir:new']; go(JSON.parse(RM('avoirs'))); };
+CH.avq = el => { const { M } = ctxEtab(), B = brouillonDe(M, 'avoir:new'), l = B.L[+el.dataset.j]; if (l) l.q = Math.min(l.max, Math.max(1, Math.round(+el.value || 1))); const m = document.querySelector('[name=motif]'); if (m) B.motif = m.value; render(); };
+A.avx = ds => { const { M } = ctxEtab(), B = brouillonDe(M, 'avoir:new'); B.L.splice(+ds.j, 1); render(); };
+A.avann = () => { const { M } = ctxEtab(); delete M.br['avoir:new']; go(JSON.parse(RM('avoirs'))); };
 F.avnew = f => {
-  const { M, g } = ctxMag(), B = brouillonDe(M, 'avoir:new'), motif = fval(f, 'motif');
+  const { M, g } = ctxEtab(), B = brouillonDe(M, 'avoir:new'), motif = fval(f, 'motif');
   if (!B.L || !B.L.length) return fiRefuse('Cherchez le document à créditer et gardez au moins une ligne.');
   if (!motif) return fiRefuse('Saisissez le motif de l’avoir.');
   const L = B.L.map(l => ({ f: l.f, k: l.k, ref: l.ref, nom: l.nom, q: l.q, pu: l.pu, t: l.t, rem: l.rem || 0 })), c = calcDoc(L), docs = [...new Set(L.map(l => l.f))], cl = (M.docs.find(x => x.id === docs[0]) || {}).cl;
@@ -555,8 +555,8 @@ F.avnew = f => {
   for (const id of docs) { const x = M.docs.find(y => y.id === id), e = etatFact(M, x); const m = Math.min(e.reste, reste); if (m > 0) { a.al.push({ f: id, m }); reste -= m; } }
   if (cl != null) for (const x of M.docs.filter(y => y.cl === cl && y.st === 'emise' && !docs.includes(y.id)).sort((p, q) => p.at.localeCompare(q.at))) { const e = etatFact(M, x), m = Math.min(e.reste, reste); if (m > 0) { a.al.push({ f: x.id, m }); reste -= m; } }
   L.forEach(l => { const p = M.produits.find(y => y.id === l.k); if (p && p.suivi) p.stock += l.q; });
-  occRendus(ctxMag().d, M, L);
-  M.avoirs.push(a); delete M.br['avoir:new']; journalMag(M, 'Avoir émis', PER[S.per].n, a.num, enEuros(a.ttc));
+  occRendus(ctxEtab().d, M, L);
+  M.avoirs.push(a); delete M.br['avoir:new']; journalEtab(M, 'Avoir émis', PER[S.per].n, a.num, enEuros(a.ttc));
   go(JSON.parse(RM('avoirs', { x: a.id }))); fiNotify('L’avoir ' + esc(a.num) + ' est émis' + (a.bon ? ' : son numéro sert de bon d’avoir.' : '.'));
 };
 function pgAvoir(d, g, D, M, r) {
@@ -579,12 +579,12 @@ function pgPaiementForm(d, g, D, M, r) {
     + fiSec('Imputation', fs.length ? `<div class="pg-tw"><table class="pg-t"><thead><tr><th>Facture</th><th>Échéance</th><th class="r">Restant dû</th><th class="r">Montant imputé</th></tr></thead><tbody>${fs.map(x => `<tr><td>${esc(x.num)}</td><td>${fd(x.ech)}</td><td class="r">${enEuros(etatFact(M, x).reste)}</td><td class="r"><span class="fi-in pg-num"><input inputmode="decimal" value="${esc(B.al[x.id] || '')}" data-c="pal" data-f="${x.id}" aria-label="Montant imputé sur ${esc(x.num)}"><span class="sfx">€</span></span></td></tr>`).join('')}</tbody></table></div><p class="pg-mt">Reste à imputer : <b>${enEuros(m - tot)}</b></p>` : `<p class="pg-gris">${B.cl ? 'Ce client n’a aucune facture à encaisser.' : 'Choisissez le client.'}</p>`, { d: 'Répartissez ce paiement sur une ou plusieurs factures du client : le montant reçu est égal au total imputé.' });
   return fiPage('Nouveau paiement', `<form data-f="pnew" class="fi-form pg-stack" novalidate>${body}<div class="pg-btns">${fiBtn('Créer', '', {}, { submit: 1 })}${fiBtn('Annuler', 'go', { r: RM('paiements') }, { c: 'gray' })}</div></form>`, { bc: [['Paiements', JSON.parse(RM('paiements'))], ['Créer', null]] });
 }
-const majPay = fn => el => { const { M } = ctxMag(), B = brouillonDe(M, 'pay:new'); if (el.form && el.form.mode) B.mode = el.form.mode.value; fn(B, el); render(); };
+const majPay = fn => el => { const { M } = ctxEtab(), B = brouillonDe(M, 'pay:new'); if (el.form && el.form.mode) B.mode = el.form.mode.value; fn(B, el); render(); };
 CH.pcl = majPay((B, el) => { B.cl = el.value; B.al = {}; });
 CH.pm = majPay((B, el) => { B.m = el.value; });
 CH.pal = majPay((B, el) => { B.al = B.al || {}; B.al[el.dataset.f] = el.value; });
 F.pnew = f => {
-  const { M } = ctxMag(), B = brouillonDe(M, 'pay:new'), m = lireEuros(fval(f, 'm')) || 0;
+  const { M } = ctxEtab(), B = brouillonDe(M, 'pay:new'), m = lireEuros(fval(f, 'm')) || 0;
   if (!B.cl) return fiRefuse('Choisissez le client.');
   if (m <= 0) return fiRefuse('Saisissez le montant reçu.');
   const al = Object.entries(B.al || {}).map(([k, v]) => ({ f: k, m: lireEuros(v) || 0 })).filter(a => a.m > 0);
@@ -604,10 +604,10 @@ function pgPaiement(d, g, D, M, r) {
 }
 A.pacp = ds => fiModal({ f: 'pacp', h: 'Contre-passer', hid: { id: ds.id }, submit: 'Contre-passer', sc: 'danger', body: `<p class="fi-desc">Un paiement saisi par erreur se corrige par une contre-passation (un paiement opposé, lié à l’original et signé), puis par le bon paiement, qu’enregistre un compte autorisé à vendre. Le crédit d’avoir disponible du client s’impute aussitôt sur ce qui redevient dû.</p>${fx.ta('motif', 'Motif', { req: 1 })}` });
 F.pacp = f => {
-  const { M } = ctxMag(), p = M.pays.find(y => y.id === fval(f, 'id')), motif = fval(f, 'motif');
+  const { M } = ctxEtab(), p = M.pays.find(y => y.id === fval(f, 'id')), motif = fval(f, 'motif');
   if (!motif) return fiRefuse('Saisissez le motif.');
   if (M.pays.some(q => q.cp === p.id)) return fiRefuse('Ce paiement est déjà contre-passé.');
   M.pays.push({ id: 'pa' + uid('n'), at: TODAY, cl: p.cl, mode: p.mode, m: -p.m, ref: 'Contre-passation', par: PER[S.per].n, al: p.al.map(a => ({ f: a.f, m: -a.m })), cp: p.id, motif });
-  journalMag(M, 'Contre-passation d’un paiement', PER[S.per].n, p.al.map(a => numDoc(M, a.f)).join(', '), enEuros(p.m));
+  journalEtab(M, 'Contre-passation d’un paiement', PER[S.per].n, p.al.map(a => numDoc(M, a.f)).join(', '), enEuros(p.m));
   closeModal(); render(); fiNotify('Le paiement est contre-passé : enregistrez le bon paiement.');
 };

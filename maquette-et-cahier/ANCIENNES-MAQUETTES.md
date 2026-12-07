@@ -20,7 +20,6 @@ Proposition du 7 décembre 2026, à faire valider par l'éditeur. Ce fichier ne 
 **Les écrans.**
 - Les numéros et les routes sont ceux d'`ECRANS.md`.
 - « Accès » donne les comptes de la colonne « Qui y a accès » d'`ECRANS.md`, avec leur rôle (`COMPTES.md`).
-- « Magasin » et « établissement » désignent la même chose.
 
 **Les critères du jugement.**
 - Un logiciel rapide, moderne et lisible.
@@ -41,10 +40,10 @@ Proposition du 7 décembre 2026, à faire valider par l'éditeur. Ce fichier ne 
 | 1 | [Page TVA révisée](https://claude.ai/artifact/Sw31LoB1YVsw5dYxW6oHF9) (P3) | Coefficient de déduction, remboursement du crédit de TVA, arrondi de la CA3 | Proposée ; conseils appliqués par défaut | 081 TVA, 118 TVA du dossier, 106 Paramètres fiscaux | Intégrer en partie |
 | 2 | [Premiers choix des finances](https://claude.ai/artifact/E9YRAoNBJCGww11Jp1eGz3) (P1) | Paramètres fiscaux, doublon d'une facture d'achat, carburant | Proposée ; conseils appliqués par défaut | 073 Nouvelle facture d'achat, 106, 080 Charges | Intégrer en partie |
 | 3 | [Trésorerie et menus](https://claude.ai/artifact/2wGG9ioAc5E5d2Pk3kNmYv) | Argent disponible, à encaisser, à payer, mois par mois | Proposée | 082 Trésorerie | Intégrer en partie |
-| 4 | [Charges et dépenses avancées](https://claude.ai/artifact/QGNpQ3BUsnwzxiJ9vFbAHa) (P2) | Deux marques par charge, notes de frais, « À rembourser » | Proposée ; conseils appliqués par défaut | 080 Charges, 002 et 041 Charges du magasin | Intégrer en partie |
+| 4 | [Charges et dépenses avancées](https://claude.ai/artifact/QGNpQ3BUsnwzxiJ9vFbAHa) (P2) | Deux marques par charge, notes de frais, « À rembourser » | Proposée ; conseils appliqués par défaut | 080 Charges, 002 et 041 Charges de l'établissement | Intégrer en partie |
 | 5 | [TVA sur la marge](https://claude.ai/artifact/VTgCnEFshB8KnbJjhqKh5K) (05) | De l'achat d'occasion à la déclaration (ligne E2) | Proposée | 076 à 079 Stock et occasions, 073, 004 Caisse | Déjà couverte |
 | 6 | [Espace du cabinet](https://claude.ai/artifact/5vF2pGjfLDN3Afsq3gxfG5) | Portefeuille de clients en tuiles, « À faire », échéances | Proposée | 110, 209, 213, 216, 217 | Dépassée |
-| 7 | [Charge autoliquidée](https://claude.ai/artifact/Amf4YnqVY93qGLoqVo2GJY) | Mention « TVA autoliquidée » sur la charge | Codée (`PageDesCharges.php`) | 080 Charges, 002 Charges du magasin | Déjà couverte |
+| 7 | [Charge autoliquidée](https://claude.ai/artifact/Amf4YnqVY93qGLoqVo2GJY) | Mention « TVA autoliquidée » sur la charge | Codée (`PageDesCharges.php`) | 080 Charges, 002 Charges de l'établissement | Déjà couverte |
 | 8 | [Comptabilité de la société](https://claude.ai/artifact/7ELENi28MNBVtNpXULfuNH) | Poste de travail, immobilisations, clôture de l'exercice en 6 étapes, CA3 expliquée | Proposée | 116, 117, 119, 120 (dossier), 093 Comptabilité | Intégrer en partie |
 | 9 | [Rémunérations et dividendes](https://claude.ai/artifact/19GoU1y4VTW2nMxnFMUvtn) | Dirigeant TNS, Urssaf, associés, dividendes, 2777 et IFU | Proposée | 084 Rémunérations, 085 Associés et dividendes, 222 Paie | Intégrer en partie |
 | 10 | [Fiscalité et impôts](https://claude.ai/artifact/TYanukBsM7YRiDHRKv8kfv) | Échéancier, IS par exercice, CFE | Proposée | 083 Impôts et taxes, 120 Conseil et IS, 217 Échéancier | Déjà couverte |
@@ -153,7 +152,7 @@ Selon CLAUDE.md, la maquette prime sur une règle qu'elle contredit, et la règl
 **État.** Proposée ; conseils appliqués par défaut.
 
 **Place.**
-- 073 Nouvelle facture d'achat (`{"v":"m","g":"MTR","t":"achats","x":"new"}`), pour hperrin (responsable du magasin de Montreuil).
+- 073 Nouvelle facture d'achat (`{"v":"m","g":"MTR","t":"achats","x":"new"}`), pour hperrin (responsable du établissement de Montreuil).
 - 106 Paramètres fiscaux, pour nlebrun, shaddad, lfontaine, jmasson et cferrand.
 - La fenêtre « Ajouter une charge » de 080, pour jmorel, srenaud, nlebrun, shaddad, lfontaine, jmasson, cferrand et lferrand.
 
@@ -210,7 +209,7 @@ Selon CLAUDE.md, la maquette prime sur une règle qu'elle contredit, et la règl
 
 **Place.**
 - 080 Charges, pour jmorel, srenaud, nlebrun, shaddad, lfontaine, jmasson, cferrand et lferrand.
-- 002 et 041 Charges du magasin, pour hperrin et mjoseph (responsables).
+- 002 et 041 Charges de l'établissement, pour hperrin et mjoseph (responsables).
 - « Mes notes de frais » serait un nouvel écran, propre à chaque compte, dans son menu personnel.
 
 **Comparaison.**
@@ -283,7 +282,7 @@ Selon CLAUDE.md, la maquette prime sur une règle qu'elle contredit, et la règl
 
 **État.** Codée (`PageDesCharges.php`, version 5).
 
-**Place.** 080 Charges et 002 Charges du magasin (mêmes accès que la n° 4).
+**Place.** 080 Charges et 002 Charges de l'établissement (mêmes accès que la n° 4).
 
 **Comparaison.** La maquette fait aussi bien : l'autoliquidation y apparaît 11 fois.
 
@@ -446,7 +445,7 @@ Selon CLAUDE.md, la maquette prime sur une règle qu'elle contredit, et la règl
 - La maquette fait aussi bien sur plusieurs points :
   - trois périodes au choix : « 12 derniers mois », « Année 2027 », « Année 2026 » ;
   - « Comparer avec l'année précédente » ;
-  - les graphiques « Chiffre d'affaires HT par an » et « par magasin » ;
+  - les graphiques « Chiffre d'affaires HT par an » et « par établissement » ;
   - dans les chiffres clés, l'écart en % avec sa flèche (`dbEcart`) et le « Cumul de l'année, avoirs déduits » (`app-dash.js`).
 - Elle fait moins bien dans les graphiques :
   - aucun découpage par trimestre ;
@@ -580,7 +579,7 @@ Selon CLAUDE.md, la maquette prime sur une règle qu'elle contredit, et la règl
 - Elle fait moins bien sur le chiffre d'affaires par établissement : faute de barres empilées, on ne lit pas le total et la part de chacun en même temps.
 
 **Recommandation : Intégrer en partie.**
-- **Dans 075 :** les barres empilées, pour « Chiffre d'affaires par magasin » seulement, dessinées en SVG comme les autres.
+- **Dans 075 :** les barres empilées, pour « Chiffre d'affaires par établissement » seulement, dessinées en SVG comme les autres.
 
 ### 23. Crédit de TVA de départ
 
@@ -747,7 +746,7 @@ Selon CLAUDE.md, la maquette prime sur une règle qu'elle contredit, et la règl
 2. **Les graphiques par période** (n° 15) : découpage par trimestre, 10 ans, courbe cumulée, écart en % sous les barres, ventes par vendeur, tendance et clic vers le détail.
    - Écrans : 001 et 040 Tableaux de bord, 075 Bonjour.
 3. **Le paiement des charges et des achats** (n° 4 et 12) : marque de paiement, « Payée par », « À rembourser », liste commune « À payer » et règlement de plusieurs lignes.
-   - Écrans : 080 Charges, 002 et 041 Charges du magasin, 087 Achats et dépenses, nouvel écran « Mes notes de frais ».
+   - Écrans : 080 Charges, 002 et 041 Charges de l'établissement, 087 Achats et dépenses, nouvel écran « Mes notes de frais ».
 4. **Le contrôle du doublon d'une facture d'achat** (n° 2) : refus, confirmation et avertissement croisé avec les charges.
    - Écrans : 073 Nouvelle facture d'achat, fenêtre de 080 Charges.
 5. **Les formules d'arrondi acceptées et « Essayer le barème »** (n° 18), après décision de l'éditeur.

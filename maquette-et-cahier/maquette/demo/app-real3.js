@@ -4,25 +4,25 @@
    les libellés, aides, colonnes, gestes et notifications du dépôt :
    TableauDeBord, VerificationSociete, IdentiteSociete,
    ParametresFiscauxSociete, LesCaisses, TelechargerLesDocuments,
-   CabinetComptable (ce fichier) ; MembreResource, MagasinResource,
+   CabinetComptable (ce fichier) ; MembreResource, EtablissementResource,
    JournalAuditResource (app-real4.js).
    ================================================================== */
 
 /* ------------------------------------------------------------------ fiches des sociétés de la maquette (identité, siège, établissements) */
 const FICHE_SOC = {
   '0633': { rs: 'LEBRUN MOBILE', forme: 'sas', cap: 15000, imm: 'RCS Lyon', adr: '48 cours Gambetta', cp: '69003', ville: 'Lyon', valide: '2027-01-12', principal: 'LYN',
-    mags: { LYN: { nic: '00014', adr: '48 cours Gambetta', cp: '69003', ville: 'Lyon', email: 'gambetta@lebrun-mobile.example' } },
+    etabs: { LYN: { nic: '00014', adr: '48 cours Gambetta', cp: '69003', ville: 'Lyon', email: 'gambetta@lebrun-mobile.example' } },
     sirene: [{ nic: '00022', ens: 'LEBRUN MOBILE PART DIEU', adr: '17 rue du Docteur Bouchut', cp: '69003', ville: 'LYON' }] },
   '0641': { rs: 'MOBILE EXPRESS', forme: 'sas', cap: 30000, imm: 'RCS Paris', adr: '112 rue Oberkampf', cp: '75011', ville: 'Paris', valide: '2027-01-08', principal: 'PAR',
-    mags: { PAR: { nic: '00011', adr: '112 rue Oberkampf', cp: '75011', ville: 'Paris', email: 'oberkampf@mobile-express.example' },
+    etabs: { PAR: { nic: '00011', adr: '112 rue Oberkampf', cp: '75011', ville: 'Paris', email: 'oberkampf@mobile-express.example' },
       MTR: { nic: '00029', adr: '4 place de la Croix-de-Chavaux', cp: '93100', ville: 'Montreuil', email: 'montreuil@mobile-express.example' },
       VIN: { nic: '00037', adr: '18 avenue du Château', cp: '94300', ville: 'Vincennes', email: 'vincennes@mobile-express.example' } },
     sirene: [{ nic: '00045', ens: 'BOUTIQUE NATION', adr: '21 place de la Nation', cp: '75012', ville: 'PARIS' }, { nic: '00060', ens: null, adr: '9 rue de la Roquette', cp: '75011', ville: 'PARIS' }] },
   '0655': { rs: 'TROC MULTIMEDIA', forme: 'sarl', cap: 8000, imm: 'RCS Nantes', adr: '7 rue Talensac', cp: '44000', ville: 'Nantes', valide: '2027-02-03', principal: 'NTE',
-    mags: { NTE: { nic: '00018', adr: '7 rue Talensac', cp: '44000', ville: 'Nantes', email: 'talensac@troc-multimedia.example' } },
+    etabs: { NTE: { nic: '00018', adr: '7 rue Talensac', cp: '44000', ville: 'Nantes', email: 'talensac@troc-multimedia.example' } },
     sirene: [{ nic: '00026', ens: 'TROC MULTIMEDIA REZE', adr: '2 avenue de la Libération', cp: '44400', ville: 'REZE' }] },
   '0702': { rs: 'MAISON FERRAND', forme: 'sas', cap: 50000, imm: 'RCS Lyon', adr: '102 cours Lafayette', cp: '69003', ville: 'Lyon', valide: '2027-01-06', principal: 'LYO',
-    mags: { LYO: { nic: '00012', adr: '102 cours Lafayette', cp: '69003', ville: 'Lyon', email: 'halles@maison-ferrand.example' },
+    etabs: { LYO: { nic: '00012', adr: '102 cours Lafayette', cp: '69003', ville: 'Lyon', email: 'halles@maison-ferrand.example' },
       FDF: { nic: '00020', adr: '12 rue Victor Hugo', cp: '97200', ville: 'Fort-de-France', terr: 'Martinique', email: 'fortdefrance@maison-ferrand.example' } },
     sirene: [{ nic: '00038', ens: 'CAVE FERRAND', adr: '5 place des Terreaux', cp: '69001', ville: 'LYON' }] },
 };
@@ -39,8 +39,8 @@ const dhm = iso => iso ? fd(iso) + ' à ' + iso.slice(11, 16) : '';
 /* ------------------------------------------------------------------ réglages de la société gardés dans l'état de la maquette */
 const REGLAGES_ORIG = {};
 for (const d of Object.keys(FICHE_SOC)) REGLAGES_ORIG[d] = { tvaPer: DOS[d].tvaPer, regime: DOS[d].regime };
-const MAGS_ORIG = {};
-for (const d of Object.keys(FICHE_SOC)) MAGS_ORIG[d] = (MAGS[d] || []).map(m => m.slice());
+const ETABS_ORIG = {};
+for (const d of Object.keys(FICHE_SOC)) ETABS_ORIG[d] = (ETABS[d] || []).map(m => m.slice());
 function identite(d) {
   S.ident = S.ident || {};
   if (!S.ident[d]) { const F = FICHE_SOC[d]; S.ident[d] = { rs: F.rs, forme: F.forme, autre: '', cap: F.cap, capv: false, imm: F.imm, tva: tvaIntra(d), adr: F.adr, comp: '', cp: F.cp, ville: F.ville, ass: '', ctr: '', assAdr: '', couv: '' }; }
@@ -51,32 +51,32 @@ function fiscal(d) {
   if (!S.fisc[d]) S.fisc[d] = { reg: REGLAGES_ORIG[d].tvaPer === 'T' ? 'reel_normal_trimestriel' : 'reel_normal_mensuel', debits: false, fin: 12, au: false };
   return S.fisc[d];
 }
-/* les magasins créés dans la maquette s'ajoutent à ceux de départ ; « Réinitialiser » les retire */
+/* les établissements créés dans la maquette s'ajoutent à ceux de départ ; « Réinitialiser » les retire */
 function appliquerReglagesSoc() {
   for (const d of Object.keys(FICHE_SOC)) {
     const f = S && S.fisc && S.fisc[d], o = REGLAGES_ORIG[d];
     if (!f) { DOS[d].tvaPer = o.tvaPer; DOS[d].regime = o.regime; }
     else if (f.reg === 'franchise_en_base') { DOS[d].tvaPer = o.tvaPer; DOS[d].regime = 'IS · TVA : franchise en base de TVA (art. 293 B du CGI)'; }
     else { DOS[d].tvaPer = f.reg === 'reel_normal_trimestriel' ? 'T' : 'M'; DOS[d].regime = o.regime.replace(/CA3 (mensuelle|trimestrielle)( sur option)?/, f.reg === 'reel_normal_trimestriel' ? 'CA3 trimestrielle' : 'CA3 mensuelle'); }
-    const extra = ((S && S.magx && S.magx[d]) || []).map(m => [m.code, m.nom, m.ville]);
-    MAGS[d] = MAGS_ORIG[d].map(m => m.slice()).concat(extra);
+    const extra = ((S && S.etabx && S.etabx[d]) || []).map(m => [m.code, m.nom, m.ville]);
+    ETABS[d] = ETABS_ORIG[d].map(m => m.slice()).concat(extra);
   }
 }
 const renderSansReglagesSoc = render;
 render = function () { appliquerReglagesSoc(); renderSansReglagesSoc(); };
-/* les magasins : fiche (SIRET, adresse, territoire) et état */
-function magFiche(d, g) {
-  const F = FICHE_SOC[d], base = F.mags[g], x = ((S.magx || {})[d] || []).find(m => m.code === g), st = ((S.magst || {})[d] || {})[g] || {};
+/* les établissements : fiche (SIRET, adresse, territoire) et état */
+function etabFiche(d, g) {
+  const F = FICHE_SOC[d], base = F.etabs[g], x = ((S.etabx || {})[d] || []).find(m => m.code === g), st = ((S.etabst || {})[d] || {})[g] || {};
   const m = base || x || { nic: '00099', adr: '', cp: '', ville: '' };
-  return Object.assign({ code: g, nom: magLab(d, g), siret: sirenBrut(d) + m.nic, terr: m.terr || 'Métropole', principal: (st.principal != null ? st.principal : F.principal === g), ferme: st.ferme || null, cede: !!st.cede, email: m.email || '' }, m, { nom: (x && x.nom) || magLab(d, g) });
+  return Object.assign({ code: g, nom: etabLab(d, g), siret: sirenBrut(d) + m.nic, terr: m.terr || 'Métropole', principal: (st.principal != null ? st.principal : F.principal === g), ferme: st.ferme || null, cede: !!st.cede, email: m.email || '' }, m, { nom: (x && x.nom) || etabLab(d, g) });
 }
-function etatMag(f) {
+function etatEtab(f) {
   if (f.cede) return 'Cédé';
   if (f.ferme === 'cessation') return 'Fermé : cessation d’activité';
   if (f.ferme === 'temporaire') return 'Fermé temporairement';
   return 'Ouvert';
 }
-const magasinsDeLaPortee = d => magsVus(d).map(m => m[0]);
+const etablissementsDeLaPortee = d => etabsVus(d).map(m => m[0]);
 function audit(d, cat, action, o = {}) {
   S.aud = S.aud || {}; S.aud[d] = S.aud[d] || [];
   S.aud[d].unshift(Object.assign({ id: uid('au'), at: stamp(), cat, action, portee: 'societe', by: PER[S.per].n, orig: 'membre' }, o));
@@ -118,9 +118,9 @@ function chosesAFaireDeLaSociete(d) {
   if (renv) out.push({ cle: 'charges_renvoyees', u: 'rouge', groupe: 'Charges', phrase: (renv > 1 ? renv + ' charges renvoyées par votre comptable' : '1 charge renvoyée par votre comptable') + ' : corrigez ou remplacez sa pièce, elle repassera « à valider ».', bouton: 'Corriger', r: { v: 'fin', t: 'charges' }, vue: 'renvoyees' });
   /* Équipe : les nominations d'un administrateur, les mots de passe encore égaux à l'identifiant, pour le propriétaire */
   if (prop) {
-    membres(d).filter(m => m.nomPar && !m.nomGardee && m.st !== 'retire').forEach(m => out.push({ cle: 'nomination', u: 'orange', groupe: 'Équipe', phrase: m.n + ' a été nommé responsable de ' + magLab(d, m.mg) + ' par ' + m.nomPar + ' : gardez ou annulez cette nomination.', bouton: 'Garder ou annuler', r: { v: 'soc', t: 'roles', x: m.id } }));
+    membres(d).filter(m => m.nomPar && !m.nomGardee && m.st !== 'retire').forEach(m => out.push({ cle: 'nomination', u: 'orange', groupe: 'Équipe', phrase: m.n + ' a été nommé responsable de ' + etabLab(d, m.mg) + ' par ' + m.nomPar + ' : gardez ou annulez cette nomination.', bouton: 'Garder ou annuler', r: { v: 'soc', t: 'roles', x: m.id } }));
     const n = membres(d).filter(m => m.mdpId && m.st === 'actif').length;
-    if (n) out.push({ cle: 'mots_de_passe', u: 'gris', groupe: 'Équipe', phrase: (n > 1 ? n + ' comptes ont encore leur identifiant pour mot de passe' : '1 compte a encore son identifiant pour mot de passe') + ' : il n’ouvre son compte que depuis un poste reconnu du magasin.', bouton: 'Voir', r: { v: 'soc', t: 'roles' }, gris: 1 });
+    if (n) out.push({ cle: 'mots_de_passe', u: 'gris', groupe: 'Équipe', phrase: (n > 1 ? n + ' comptes ont encore leur identifiant pour mot de passe' : '1 compte a encore son identifiant pour mot de passe') + ' : il n’ouvre son compte que depuis un poste reconnu de l’établissement.', bouton: 'Voir', r: { v: 'soc', t: 'roles' }, gris: 1 });
   }
   const rang = { rouge: 0, orange: 1, gris: 2 };
   return out.sort((a, b) => rang[a.u] - rang[b.u]);
@@ -149,7 +149,7 @@ function sectionAFaire(d) {
 /* ------------------------------------------------------------------ vos premières étapes (propriétaire, tant qu'il en reste une) */
 function etapesDuProprietaire(d) {
   if (scope().role !== 'prop') return [];
-  const F = fiscal(d), nbMag = (MAGS[d] || []).length, nbComptes = membres(d).filter(m => m.role !== 'prop' && m.st !== 'retire').length, anc = ancreCh(d);
+  const F = fiscal(d), nbEtab = (ETABS[d] || []).length, nbComptes = membres(d).filter(m => m.role !== 'prop' && m.st !== 'retire').length, anc = ancreCh(d);
   const L = [
     { titre: 'Saisir le code du courrier recommandé', faite: true, etat: 'Validée le ' + fd(FICHE_SOC[d].valide) + '.', r: { v: 's', t: 'verif' } },
     { titre: 'Choisir le régime de TVA', faite: true, etat: 'Régime choisi : ' + REGIMES.find(x => x[0] === F.reg)[1] + '.', r: { v: 's', t: 'fisc' } },
@@ -159,7 +159,7 @@ function etapesDuProprietaire(d) {
     L.push({ titre: 'Votre TVA avant PILIQI : avez-vous un crédit de TVA ?', faite: !!anc,
       etat: anc ? 'Indiqué : ' + soldeDeclare(d, anc) + ', ' + ETAT_CREDIT[etatCredit(d, anc)][0].toLowerCase() + '.' : 'Indiquez le crédit de TVA de votre déclaration ' + deLaPeriode(d, prem) + ', ou d’une plus récente : négatif pour un crédit, 0 € si vous n’en avez pas.', a: 'chcredgo' });
   }
-  L.push({ titre: nbMag ? 'Ajouter un magasin' : 'Créer votre premier magasin', faite: nbMag > 0, etat: nbMag ? plur(nbMag, 'magasin', 'magasins') : 'Choisissez son établissement dans la liste de ceux de votre SIREN.', r: { v: 'soc', t: 'mags', x: 'new' } });
+  L.push({ titre: nbEtab ? 'Ajouter un établissement' : 'Créer votre premier établissement', faite: nbEtab > 0, etat: nbEtab ? plur(nbEtab, 'établissement', 'établissements') : 'Choisissez-le dans la liste de ceux de votre SIREN.', r: { v: 'soc', t: 'etabs', x: 'new' } });
   L.push({ titre: 'Ajouter votre équipe', faite: nbComptes > 0, etat: nbComptes ? (nbComptes > 1 ? nbComptes + ' comptes en plus du vôtre' : '1 compte en plus du vôtre') : 'Créez les comptes de vos administrateurs, responsables, vendeurs et observateurs.', r: { v: 'soc', t: 'roles' } });
   return L;
 }
@@ -175,7 +175,7 @@ function maDemonstration(d) {
   S.demo = S.demo || {};
   const D = S.demo[d], P = [], notes = [];
   let boutons = '';
-  if (!D) { P.push('Une société fictive, déjà remplie : plusieurs magasins, toute l’équipe, treize mois de ventes, d’achats et de clôtures. Rien de votre vraie société n’y entre.'); boutons = fiBtn('Créer ma démonstration', 'demcree'); }
+  if (!D) { P.push('Une société fictive, déjà remplie : plusieurs établissements, toute l’équipe, treize mois de ventes, d’achats et de clôtures. Rien de votre vraie société n’y entre.'); boutons = fiBtn('Créer ma démonstration', 'demcree'); }
   else {
     const jours = Math.max(0, Math.round((new Date(D.fin) - new Date(TODAY)) / 86400000));
     P.push('Supprimée le ' + fd(D.fin) + ', dans ' + plur(jours, 'jour', 'jours') + '. Vous pouvez donner le lien à votre équipe. Repère de votre démonstration : ' + D.repere + '.');
@@ -200,7 +200,7 @@ A.demzero = () => fiConfirm({ f: 'demzero', h: 'Recommencer à zéro', icon: 'h-
 F.demzero = () => { const d = PER[S.per].d; S.demo[d].zero = stamp(); audit(d, 'Accès', 'Démonstration remise à zéro'); closeModal(); render(); fiNotify('Votre démonstration repart de zéro : elle se prépare.'); };
 
 /* ------------------------------------------------------------------ graphiques du tableau de bord (GrilleDesGraphiques, modèle « G1 + chiffres de G2 ») */
-const POIDS_MAG = { PAR: 45, MTR: 31, VIN: 24, LYO: 72, FDF: 28, NTE: 100, LYN: 100 };
+const POIDS_ETAB = { PAR: 45, MTR: 31, VIN: 24, LYO: 72, FDF: 28, NTE: 100, LYN: 100 };
 function caDuMois(d, ym) {
   const T = (SEED.TVAP || {})[d] || {}, m = +ym.slice(5, 7), y = +ym.slice(0, 4);
   const val = k => { const x = T[k]; return x ? (x.A1 || 0) + (x.E2 || 0) : 0; };
@@ -211,13 +211,13 @@ function caDuMois(d, ym) {
   if (ym === TODAY.slice(0, 7)) v = Math.round(v * 3 / 31);
   return v;
 }
-const caDuMoisMag = (d, ym, g) => { const L = (MAGS[d] || []).map(m => m[0]), tot = L.reduce((s, x) => s + (POIDS_MAG[x] || 20), 0); return Math.round(caDuMois(d, ym) * (POIDS_MAG[g] || 20) / tot); };
+const caDuMoisEtab = (d, ym, g) => { const L = (ETABS[d] || []).map(m => m[0]), tot = L.reduce((s, x) => s + (POIDS_ETAB[x] || 20), 0); return Math.round(caDuMois(d, ym) * (POIDS_ETAB[g] || 20) / tot); };
 const DOUZE_MOIS = () => { const out = []; let y = +TODAY.slice(0, 4), m = +TODAY.slice(5, 7); for (let i = 0; i < 12; i++) { out.unshift(y + '-' + String(m).padStart(2, '0')); m--; if (!m) { m = 12; y--; } } return out; };
-const GRAPHIQUES = [['ca_mois', 'Chiffre d’affaires HT par mois'], ['ventes_achats', 'Ventes et achats HT par mois'], ['tva_mois', 'TVA à payer par mois (estimation)'], ['ca_an', 'Chiffre d’affaires HT par an'], ['marge', 'Marge brute HT par mois'], ['ca_mag', 'Chiffre d’affaires par magasin'],
+const GRAPHIQUES = [['ca_mois', 'Chiffre d’affaires HT par mois'], ['ventes_achats', 'Ventes et achats HT par mois'], ['tva_mois', 'TVA à payer par mois (estimation)'], ['ca_an', 'Chiffre d’affaires HT par an'], ['marge', 'Marge brute HT par mois'], ['ca_etab', 'Chiffre d’affaires par établissement'],
   ['taux', 'Ventes par taux de TVA'], ['part_pro', 'Particuliers et professionnels'], ['modes', 'Encaissements par mode de paiement'], ['produits', 'Meilleurs produits'], ['clients', 'Meilleurs clients'], ['fournisseurs', 'Achats par fournisseur'], ['anciennete', 'Factures à encaisser par ancienneté'],
   ['stock', 'Valeur du stock au coût moyen'], ['panier', 'Nombre de ventes et panier moyen'], ['avoirs', 'Avoirs émis par mois'], ['jours', 'Ventes par jour de la semaine'], ['art_serv', 'Articles et services'], ['ecart', 'Écart des prix d’achat']];
-const DESC_GRAPHIQUE = { ca_mois: 'Les ventes HT émises, moins les avoirs émis, mois par mois.', ventes_achats: 'Les ventes HT nettes des avoirs et les achats de marchandises HT (factures d’achat validées, nettes des avoirs fournisseur).', tva_mois: 'La TVA collectée des ventes (nette des avoirs), moins la TVA déductible des achats et des charges validées.', ca_mag: 'Les ventes HT nettes des avoirs de chaque magasin, sur la période.' };
-function reglagesGraphiques(d) { S.graph = S.graph || {}; const k = S.per; if (!S.graph[k]) S.graph[k] = { per: 'douze', mag: '', cmp: false, cartes: ['ca_mois', 'tva_mois', 'ca_mag'], voir: {} }; return S.graph[k]; }
+const DESC_GRAPHIQUE = { ca_mois: 'Les ventes HT émises, moins les avoirs émis, mois par mois.', ventes_achats: 'Les ventes HT nettes des avoirs et les achats de marchandises HT (factures d’achat validées, nettes des avoirs fournisseur).', tva_mois: 'La TVA collectée des ventes (nette des avoirs), moins la TVA déductible des achats et des charges validées.', ca_etab: 'Les ventes HT nettes des avoirs de chaque établissement, sur la période.' };
+function reglagesGraphiques(d) { S.graph = S.graph || {}; const k = S.per; if (!S.graph[k]) S.graph[k] = { per: 'douze', etab: '', cmp: false, cartes: ['ca_mois', 'tva_mois', 'ca_etab'], voir: {} }; return S.graph[k]; }
 function voitLesGraphiques(d) { const sc = scope(); return sc.role === 'prop' || (sc.role === 'admin'); }
 function barresSvg(series, labels, o = {}) {
   const W = 640, H = 220, pl = 64, pb = 28, pt = 12, max = Math.max(1, ...series.flatMap(s => s.v.map(Math.abs))), n = labels.length, k = series.length;
@@ -228,22 +228,22 @@ function barresSvg(series, labels, o = {}) {
   return `<svg viewBox="0 0 ${W} ${H}" class="pg-svg" role="img" aria-label="${esc(o.aria || '')}">${ticks}${bars}${lx}</svg>`;
 }
 function carteGraphique(d, g, key, i, n) {
-  const titre = (GRAPHIQUES.find(x => x[0] === key) || [key, key])[1], mois = DOUZE_MOIS(), mags = magasinsDeLaPortee(d).filter(x => !g.mag || x === g.mag);
-  const ca = ym => mags.reduce((s, x) => s + caDuMoisMag(d, ym, x), 0), lab = mois.map(ym => ABR[+ym.slice(5, 7) - 1]);
+  const titre = (GRAPHIQUES.find(x => x[0] === key) || [key, key])[1], mois = DOUZE_MOIS(), etabs = etablissementsDeLaPortee(d).filter(x => !g.etab || x === g.etab);
+  const ca = ym => etabs.reduce((s, x) => s + caDuMoisEtab(d, ym, x), 0), lab = mois.map(ym => ABR[+ym.slice(5, 7) - 1]);
   let corps = '', chiffres = null, legende = '';
   if (key === 'ca_mois') { const v = mois.map(ca); corps = barresSvg([{ n: 'CA HT', v }], lab, { aria: titre }); chiffres = mois.map((ym, j) => [nomDuMois(ym), enEuros(v[j])]); }
   else if (key === 'ventes_achats') { const v = mois.map(ca), a = v.map(x => Math.round(x * 0.62)); corps = barresSvg([{ n: 'Ventes HT', v }, { n: 'Achats HT', v: a }], lab, { aria: titre }); legende = `<p class="pg-leg"><span class="k0"></span>Ventes HT <span class="k1"></span>Achats HT</p>`; chiffres = mois.map((ym, j) => [nomDuMois(ym), enEuros(v[j]) + ' · ' + enEuros(a[j])]); }
   else if (key === 'tva_mois') { const rows = chargesCh(d), v = mois.map(ym => ym >= '2027-01' ? Math.max(0, tvaDuMoisCh(d, ym, rows).estimee) : 0); corps = barresSvg([{ n: 'TVA à payer (estimation)', v }], lab, { aria: titre }); chiffres = mois.map((ym, j) => [nomDuMois(ym), enEuros(v[j])]); }
-  else if (key === 'ca_mag') { const v = mags.map(x => mois.reduce((s, ym) => s + caDuMoisMag(d, ym, x), 0)); corps = barresSvg([{ n: 'CA HT', v }], mags.map(x => x), { aria: titre }); chiffres = mags.map((x, j) => [magLab(d, x), enEuros(v[j])]); }
-  else corps = `<p class="pg-gris">La maquette n’a pas les données de ce graphique : dans PILIQI, il se calcule depuis les documents des magasins.</p>`;
+  else if (key === 'ca_etab') { const v = etabs.map(x => mois.reduce((s, ym) => s + caDuMoisEtab(d, ym, x), 0)); corps = barresSvg([{ n: 'CA HT', v }], etabs.map(x => x), { aria: titre }); chiffres = etabs.map((x, j) => [etabLab(d, x), enEuros(v[j])]); }
+  else corps = `<p class="pg-gris">La maquette n’a pas les données de ce graphique : dans PILIQI, il se calcule depuis les documents des établissements.</p>`;
   const ouvert = !!g.voir[key];
   return `<section class="pg-carte"><div class="hd"><h3>${esc(titre)}</h3><div class="acts"><span class="fi-in"><select aria-label="Type du graphique"><option>Barres</option><option>Lignes</option><option>Aires</option></select></span>${i > 0 ? `<button class="ib" data-a="grmonte" data-k="${key}" title="Monter" aria-label="Monter">${hi('chevu', 18)}</button>` : ''}${i < n - 1 ? `<button class="ib" data-a="grdesc" data-k="${key}" title="Descendre" aria-label="Descendre">${hi('chevd', 18)}</button>` : ''}<button class="ib" data-a="grretire" data-k="${key}" title="Retirer" aria-label="Retirer">${hi('x', 18)}</button></div></div>${DESC_GRAPHIQUE[key] ? `<p class="pg-gris">${esc(DESC_GRAPHIQUE[key])}</p>` : ''}${legende}${corps}${chiffres ? `<button class="fi-lk" data-a="grvoir" data-k="${key}">${ouvert ? 'Masquer les chiffres' : 'Voir les chiffres'}</button>${ouvert ? `<table class="pg-chiffres-t"><tbody>${chiffres.map(([a, b]) => `<tr><td>${esc(a)}</td><td class="r">${esc(b)}</td></tr>`).join('')}</tbody></table>` : ''}` : ''}</section>`;
 }
 function chiffresCles(d, g) {
-  const ym = TODAY.slice(0, 7), mags = magasinsDeLaPortee(d).filter(x => !g.mag || x === g.mag), tous = !g.mag && mags.length === (MAGS[d] || []).length;
-  const ca = mags.reduce((s, x) => s + caDuMoisMag(d, ym, x), 0), ca1 = Math.round(ca / 1.043), achats = Math.round(ca * 0.58), achats1 = Math.round(achats / 0.97);
+  const ym = TODAY.slice(0, 7), etabs = etablissementsDeLaPortee(d).filter(x => !g.etab || x === g.etab), tous = !g.etab && etabs.length === (ETABS[d] || []).length;
+  const ca = etabs.reduce((s, x) => s + caDuMoisEtab(d, ym, x), 0), ca1 = Math.round(ca / 1.043), achats = Math.round(ca * 0.58), achats1 = Math.round(achats / 0.97);
   const varia = (a, b) => { const c = Math.round((a - b) * 10000 / Math.abs(b)); return (c > 0 ? '+' : '') + (c / 100).toFixed(1).replace('.', ',').replace(',0', '') + ' % sur un an'; };
-  const rd = mags.reduce((s, x) => s + tirage(d + x + 'rd', 40000, 380000), 0), rr = mags.reduce((s, x) => s + tirage(d + x + 'rr', 0, 60000), 0);
+  const rd = etabs.reduce((s, x) => s + tirage(d + x + 'rd', 40000, 380000), 0), rr = etabs.reduce((s, x) => s + tirage(d + x + 'rr', 0, 60000), 0);
   let tva = '';
   if (!sansTvaCh(d)) {
     const rows = chargesCh(d), P = reportCh(d, rows), per = periodeDuMois(d, ym), E = P[per], m = tvaDuMoisCh(d, ym, rows);
@@ -255,13 +255,13 @@ function chiffresCles(d, g) {
   return `<div class="pg-chs" aria-label="Chiffres clés du mois"><div class="pg-ch" data-chiffre="ca"><div class="l">CA HT du mois</div><div class="v">${enEuros(ca)}</div><div class="p">${varia(ca, ca1)}</div></div><div class="pg-ch" data-chiffre="achats"><div class="l">Achats HT du mois</div><div class="v">${enEuros(achats)}</div><div class="p">${varia(achats, achats1)}</div></div>${tva}<div class="pg-ch" data-chiffre="restant_du"><div class="l">Restant dû des clients</div><div class="v">${enEuros(rd)}</div><div class="p">dont ${enEuros(rr)} en retard</div></div></div>`;
 }
 function grilleDesGraphiques(d) {
-  const g = reglagesGraphiques(d), mags = magsVus(d), dispo = GRAPHIQUES.filter(x => !g.cartes.includes(x[0]));
-  const filtres = `<div class="pg-filtres"><label><span>Période</span><span class="fi-in"><select data-c="grper"><option value="douze"${g.per === 'douze' ? ' selected' : ''}>12 derniers mois</option><option value="an"${g.per === 'an' ? ' selected' : ''}>Année 2027 (exercice en cours)</option><option value="prec"${g.per === 'prec' ? ' selected' : ''}>Année 2026 (exercice précédent)</option></select></span></label><label><span>Magasin</span><span class="fi-in"><select data-c="grmag"><option value="">Tous mes magasins</option>${mags.map(m => `<option value="${m[0]}"${g.mag === m[0] ? ' selected' : ''}>${esc(m[1])}</option>`).join('')}</select></span></label><label class="fi-chk"><input type="checkbox" data-c="grcmp"${g.cmp ? ' checked' : ''}><span>Comparer avec l’année précédente</span></label><label><span>Ajouter un graphique</span><span class="fi-in"><select data-c="graj"><option value="">${dispo.length ? '— Choisir —' : 'Tous les graphiques sont affichés'}</option>${dispo.map(x => `<option value="${x[0]}">${esc(x[1])}</option>`).join('')}</select></span></label></div>`;
+  const g = reglagesGraphiques(d), etabs = etabsVus(d), dispo = GRAPHIQUES.filter(x => !g.cartes.includes(x[0]));
+  const filtres = `<div class="pg-filtres"><label><span>Période</span><span class="fi-in"><select data-c="grper"><option value="douze"${g.per === 'douze' ? ' selected' : ''}>12 derniers mois</option><option value="an"${g.per === 'an' ? ' selected' : ''}>Année 2027 (exercice en cours)</option><option value="prec"${g.per === 'prec' ? ' selected' : ''}>Année 2026 (exercice précédent)</option></select></span></label><label><span>Établissement</span><span class="fi-in"><select data-c="gretab"><option value="">Tous mes établissements</option>${etabs.map(m => `<option value="${m[0]}"${g.etab === m[0] ? ' selected' : ''}>${esc(m[1])}</option>`).join('')}</select></span></label><label class="fi-chk"><input type="checkbox" data-c="grcmp"${g.cmp ? ' checked' : ''}><span>Comparer avec l’année précédente</span></label><label><span>Ajouter un graphique</span><span class="fi-in"><select data-c="graj"><option value="">${dispo.length ? '— Choisir —' : 'Tous les graphiques sont affichés'}</option>${dispo.map(x => `<option value="${x[0]}">${esc(x[1])}</option>`).join('')}</select></span></label></div>`;
   const cartes = g.cartes.length ? `<div class="pg-cartes">${g.cartes.map((k, i) => carteGraphique(d, g, k, i, g.cartes.length)).join('')}</div>` : `<p class="pg-gris">Aucun graphique : ajoutez-en un par le menu « Ajouter un graphique ».</p>`;
   return `<div class="pg-graph">${chiffresCles(d, g)}${filtres}${cartes}</div>`;
 }
 CH.grper = el => { reglagesGraphiques().per = el.value; render(); };
-CH.grmag = el => { reglagesGraphiques().mag = el.value; render(); };
+CH.gretab = el => { reglagesGraphiques().etab = el.value; render(); };
 CH.grcmp = el => { reglagesGraphiques().cmp = el.checked; render(); };
 CH.graj = el => { if (el.value) { reglagesGraphiques().cartes.push(el.value); render(); } };
 A.grretire = ds => { const g = reglagesGraphiques(); g.cartes = g.cartes.filter(k => k !== ds.k); render(); };
@@ -271,14 +271,14 @@ A.grvoir = ds => { const g = reglagesGraphiques(); g.voir[ds.k] = !g.voir[ds.k];
 
 /* ------------------------------------------------------------------ le tableau de bord de la société (TableauDeBord) */
 const GROUPES_AF = [['brouillon de facture', 'brouillons de facture'], ['devis qui expire', 'devis qui expirent'], ['achat à valider', 'achats à valider'], ['pièce du fournisseur manquante', 'pièces du fournisseur manquantes'], ['produit en stock bas', 'produits en stock bas'], ['preuve à fournir', 'preuves à fournir']];
-function aFaireDuMagasin(d, g) {
+function aFaireDuEtablissement(d, g) {
   const out = [];
   GROUPES_AF.forEach(([s, p], i) => { const n = tirage(d + g + i, -3, 4); if (n > 0) out.push(n + ' ' + (n > 1 ? p : s)); });
   const av = tirage(d + g + 'av', 0, 2); if (av) out.push(av + ' ' + (av > 1 ? 'avoirs non utilisés' : 'avoir non utilisé') + ' (' + enEuros(av * tirage(d + g + 'avm', 1500, 6000)) + ')');
   return out;
 }
 function pgSocDash(d) {
-  const sc = scope(), prop = sc.role === 'prop', mags = magsVus(d), I = identite(d);
+  const sc = scope(), prop = sc.role === 'prop', etabs = etabsVus(d), I = identite(d);
   let h = bienvenue(d) + sectionAFaire(d) + sectionEtapes(d) + maDemonstration(d);
   if (!sansTvaCh(d) && ['prop', 'admin'].includes(sc.role)) h += messageTvaHtml(messageTva(d, false, prop));
   if (voitLesGraphiques(d)) h += grilleDesGraphiques(d);
@@ -287,12 +287,12 @@ function pgSocDash(d) {
     const L = S.L[d], dem = demandesEnvoyees(d);
     h += fiSec(`${hi('briefcase', 24)} Cabinet comptable`, `<p><button class="fi-lk u" data-a="go" data-r="${esc(JSON.stringify({ v: 's', t: 'cab' }))}">${L.st === 'liee' ? 'Cabinet comptable : ' + NOM_CABINET : 'Aucun cabinet lié'}</button></p>${dem.map(x => `<p class="pg-gris">Votre demande à ${esc(x.nom)} attend sa réponse.</p>`).join('')}`);
   }
-  const lignes = mags.map(([g, nom]) => {
-    const f = magFiche(d, g), n = tirage(d + g + 'n', 2, 14), rd = tirage(d + g + 'r', 30000, 420000), nr = tirage(d + g + 'nr', 0, 3), rr = nr ? tirage(d + g + 'rr', 8000, 90000) : 0, af = aFaireDuMagasin(d, g), rm = { v: 'm', g, t: 'dash' };
-    return `<tr><td><b>${esc(nom)}</b> (${esc(g)})</td><td>${esc(f.siret)} · établissement vérifié</td><td>${f.cede || f.ferme ? 'Ce magasin est fermé' : 'ouvert'}</td><td class="r"><button class="fi-lk" data-a="go" data-r="${esc(JSON.stringify({ v: 'm', g, t: 'ventes' }))}">${n}</button></td><td class="r">${enEuros(rd)}</td><td class="r${nr ? ' pg-retard' : ''}">${nr} · ${enEuros(rr)}</td><td data-a-faire-du-magasin="${esc(g)}">${af.length ? `<button class="fi-lk" data-a="go" data-r="${esc(JSON.stringify(rm))}">${esc(af.join(' · '))}</button>` : '—'}</td></tr>`;
+  const lignes = etabs.map(([g, nom]) => {
+    const f = etabFiche(d, g), n = tirage(d + g + 'n', 2, 14), rd = tirage(d + g + 'r', 30000, 420000), nr = tirage(d + g + 'nr', 0, 3), rr = nr ? tirage(d + g + 'rr', 8000, 90000) : 0, af = aFaireDuEtablissement(d, g), rm = { v: 'm', g, t: 'dash' };
+    return `<tr><td><b>${esc(nom)}</b> (${esc(g)})</td><td>${esc(f.siret)} · établissement vérifié</td><td>${f.cede || f.ferme ? 'Cet établissement est fermé' : 'ouvert'}</td><td class="r"><button class="fi-lk" data-a="go" data-r="${esc(JSON.stringify({ v: 'm', g, t: 'ventes' }))}">${n}</button></td><td class="r">${enEuros(rd)}</td><td class="r${nr ? ' pg-retard' : ''}">${nr} · ${enEuros(rr)}</td><td data-a-faire-du-etablissement="${esc(g)}">${af.length ? `<button class="fi-lk" data-a="go" data-r="${esc(JSON.stringify(rm))}">${esc(af.join(' · '))}</button>` : '—'}</td></tr>`;
   }).join('');
   const nommer = sc.role !== 'prop' && membreDe(d, S.per) && (membreDe(d, S.per).soc || []).includes('RESPONSABLES_NOMMER') ? `<p class="pg-mb">Nommer un responsable : <button class="fi-lk u" data-a="go" data-r="${esc(JSON.stringify({ v: 'soc', t: 'roles' }))}">Comptes</button></p>` : '';
-  h += fiSec(`${hi('store', 24)} Vos magasins`, nommer + (mags.length ? `<div class="pg-tw"><table class="pg-t"><thead><tr><th>Magasin</th><th>SIRET</th><th>État</th><th class="r">À encaisser</th><th class="r">Restant dû</th><th class="r">dont en retard</th><th>À faire</th></tr></thead><tbody>${lignes}</tbody></table></div>` : '<p>Aucun magasin pour le moment.</p>'));
+  h += fiSec(`${hi('store', 24)} Vos établissements`, nommer + (etabs.length ? `<div class="pg-tw"><table class="pg-t"><thead><tr><th>Établissement</th><th>SIRET</th><th>État</th><th class="r">À encaisser</th><th class="r">Restant dû</th><th class="r">dont en retard</th><th>À faire</th></tr></thead><tbody>${lignes}</tbody></table></div>` : '<p>Aucun établissement pour le moment.</p>'));
   return fiPage(esc(I.rs), h);
 }
 
@@ -313,10 +313,10 @@ function pgSocId(d) {
     ei ? '' : `<label class="fi-fld">${fLab('Capital social')}<span class="fi-in ${ro ? 'dis' : ''}"><input name="cap" inputmode="decimal" value="${esc(I.cap == null ? '' : I.cap)}"${ro ? ' disabled' : ''}><span class="sfx">€</span></span>${fHelp('Obligatoire pour toute société commerciale ; imprimé sur vos documents quand il est renseigné.')}</label>`,
     ei ? '' : fx.tg('capv', 'Capital variable', { on: I.capv, dis: ro }),
     fx.text('imm', 'Immatriculation', { val: I.imm, ph: 'RCS Lyon', max: 100, dis: ro, help: 'RCS suivi de la ville du greffe (ex. RCS Lyon), RM suivi du département pour un artisan (ex. RM 69), ou la mention de la dispense qui s’applique.' }),
-    fx.text('tva', 'N° TVA intracommunautaire', { val: I.tva, max: 20, dis: ro })), { d: 'Imprimée dans le pied des devis, factures, tickets et avoirs de tous vos magasins.' })
+    fx.text('tva', 'N° TVA intracommunautaire', { val: I.tva, max: 20, dis: ro })), { d: 'Imprimée dans le pied des devis, factures, tickets et avoirs de tous vos établissements.' })
     + fiSec(ei ? 'Adresse de l’entreprise' : 'Siège social', fx.grid(2, fx.text('adr', 'Adresse', { val: I.adr, max: 255, full: 1, dis: ro }), fx.text('comp', 'Complément d’adresse', { val: I.comp, max: 255, full: 1, dis: ro }), fx.text('cp', 'Code postal', { val: I.cp, max: 10, dis: ro }), fx.text('ville', 'Ville', { val: I.ville, max: 100, dis: ro })))
     + fiSec('Assurance professionnelle', fx.grid(2, fx.text('ass', 'Assureur ou garant', { val: I.ass, max: 200, dis: ro, help: 'Obligatoire dès qu’un autre champ de l’assurance est renseigné.' }), fx.text('ctr', 'N° de contrat', { val: I.ctr, max: 100, dis: ro }), fx.text('assAdr', 'Adresse de l’assureur ou du garant', { val: I.assAdr, max: 300, full: 1, dis: ro }), fx.text('couv', 'Couverture géographique', { val: I.couv, ph: 'France métropolitaine', max: 200, full: 1, dis: ro })),
-      { d: 'Facultative. Renseignée, elle s’imprime dans le pied des devis, factures, tickets et avoirs de tous vos magasins. La loi impose cette mention, sur chaque devis et chaque facture, aux artisans dont l’activité exige une assurance professionnelle, notamment la garantie décennale des travaux du bâtiment.' });
+      { d: 'Facultative. Renseignée, elle s’imprime dans le pied des devis, factures, tickets et avoirs de tous vos établissements. La loi impose cette mention, sur chaque devis et chaque facture, aux artisans dont l’activité exige une assurance professionnelle, notamment la garantie décennale des travaux du bâtiment.' });
   return fiPage('Identité de la société', `<form data-f="socid" class="fi-form pg-stack" novalidate>${body}${ro ? '' : `<div>${fiBtn('Enregistrer', '', {}, { submit: 1 })}</div>`}</form>`);
 }
 CH.idforme = el => { const I = identite(PER[S.per].d); I.forme = el.value; render(); };
@@ -335,12 +335,12 @@ F.socid = f => {
 };
 
 /* ------------------------------------------------------------------ Paramètres fiscaux de la société (ParametresFiscauxSociete) */
-const AIDE_DU_REGIME = 'Obligatoire avant toute vente, facture, avoir, encaissement ou devis numéroté : il dit comment PILIQI calcule votre TVA et à quel rythme vous la déclarez. Déclaration trimestrielle tant que votre chiffre d’affaires, majoré des acquisitions taxables, ne dépasse pas 1 000 000 € l’année précédente et 1 100 000 € l’année en cours ; mensuelle au-delà, ou sur option. Le régime simplifié n’existe plus depuis le 1er janvier 2027 (loi n° 2025-127, art. 38). Le régime donne aussi la cadence de l’e-reporting de tous vos magasins. En franchise, vos ventes sont à 0 % avec la mention « TVA non applicable, art. 293 B du CGI » ; le prix TTC de vos produits ne change pas.';
+const AIDE_DU_REGIME = 'Obligatoire avant toute vente, facture, avoir, encaissement ou devis numéroté : il dit comment PILIQI calcule votre TVA et à quel rythme vous la déclarez. Déclaration trimestrielle tant que votre chiffre d’affaires, majoré des acquisitions taxables, ne dépasse pas 1 000 000 € l’année précédente et 1 100 000 € l’année en cours ; mensuelle au-delà, ou sur option. Le régime simplifié n’existe plus depuis le 1er janvier 2027 (loi n° 2025-127, art. 38). Le régime donne aussi la cadence de l’e-reporting de tous vos établissements. En franchise, vos ventes sont à 0 % avec la mention « TVA non applicable, art. 293 B du CGI » ; le prix TTC de vos produits ne change pas.';
 function pgSocFisc(d) {
   const F = fiscal(d), ro = !gereLesParametres() || MIRV;
   const body = fx.sel('reg', 'Régime de TVA', REGIMES, { val: F.reg, req: 1, dis: ro, help: AIDE_DU_REGIME })
     + fx.tg('debits', 'Option pour les débits', { on: F.debits, dis: ro, help: 'Ne concerne que les prestations de services normalement soumises à la TVA sur les encaissements. Activée, la mention « Option pour le paiement de la taxe d’après les débits » est imprimée sur vos factures et avoirs. Laissez désactivé si vous ne savez pas, ou si votre activité est principalement de la vente de marchandises.' })
-    + fx.sel('fin', 'Mois de fin d’exercice', MOIS.map((m, i) => [i + 1, ucf(m)]), { val: F.fin, req: 1, dis: true, help: 'Verrouillé depuis la première vente de l’un de vos magasins.' })
+    + fx.sel('fin', 'Mois de fin d’exercice', MOIS.map((m, i) => [i + 1, ucf(m)]), { val: F.fin, req: 1, dis: true, help: 'Verrouillé depuis la première vente de l’un de vos établissements.' })
     + fx.tg('au', 'La société est membre d’un assujetti unique (groupe TVA, art. 256 C du CGI)', { on: F.au, dis: ro, help: 'PILIQI ne gère pas encore les sociétés membres d’un assujetti unique (groupe TVA) : aucune vente, facture, avoir, encaissement ni devis numéroté réel n’est possible.' });
   return fiPage('Paramètres fiscaux de la société', `<form data-f="socfisc" class="fi-form" novalidate>${fiSec('', `<div class="fi-grid" style="--cols:1">${body}</div>`)}${ro ? '' : `<div class="pg-mt">${fiBtn('Enregistrer', '', {}, { submit: 1 })}</div>`}</form>`);
 }
@@ -351,16 +351,16 @@ F.socfisc = f => {
   const ch = Object.keys(F).filter(k => F[k] !== av[k]);
   if (ch.length) {
     audit(d, 'Opérations', 'Paramètres fiscaux modifiés', { objet: 'Société', avant: Object.fromEntries(ch.map(k => [k, av[k]])), apres: Object.fromEntries(ch.map(k => [k, F[k]])) });
-    magasinsDeLaPortee(d).forEach(g => audit(d, 'Opérations', 'Réglage de conformité inscrit au journal des événements du magasin', { portee: g, orig: 'systeme', by: 'Le système' }));
+    etablissementsDeLaPortee(d).forEach(g => audit(d, 'Opérations', 'Réglage de conformité inscrit au journal des événements de l’établissement', { portee: g, orig: 'systeme', by: 'Le système' }));
   }
   render(); fiNotify('Paramètres fiscaux enregistrés');
 };
 
 /* ------------------------------------------------------------------ Les caisses (LesCaisses) */
 const MODES_ABR = [['cb', 'CB', 'Carte bancaire'], ['esp', 'ESP', 'Espèces'], ['chq', 'CHQ', 'Chèque'], ['vir', 'VIR', 'Virement']];
-function vendeursDuMagasin(d, g) { return membres(d).filter(m => m.role === 'membre' && m.mg === g && m.st !== 'retire' && ['resp', 'vend'].includes(m.rm)).map(m => m.n); }
+function vendeursDuEtablissement(d, g) { return membres(d).filter(m => m.role === 'membre' && m.mg === g && m.st !== 'retire' && ['resp', 'vend'].includes(m.rm)).map(m => m.n); }
 function relevesDuJour(d, g, jour) {
-  const V = vendeursDuMagasin(d, g), dow = new Date(jour + 'T12:00:00').getDay();
+  const V = vendeursDuEtablissement(d, g), dow = new Date(jour + 'T12:00:00').getDay();
   if (!V.length || dow === 0 || jour > TODAY || jour < '2027-01-01') return [];
   if (jour === TODAY) return [];
   return V.map((n, i) => {
@@ -376,12 +376,12 @@ function encaisseHtml(par) {
 }
 function pgSocCaisses(d) {
   S.caisJour = S.caisJour || {};
-  const jour = S.caisJour[S.per] || '', mags = magsVus(d);
-  let h = fiSec('', `<label class="pg-jour"><span>Relevés du</span><span class="fi-in"><input type="date" value="${esc(jour)}" max="${TODAY}" data-c="caisjour"></span></label><p class="pg-gris">Sans jour choisi, chaque magasin montre sa journée en cours, à l’heure de son territoire ; un jour choisi est celui de chaque magasin. Les heures sont à l’heure de Paris, sauf mention.</p>`);
-  for (const [g, nom] of mags) {
+  const jour = S.caisJour[S.per] || '', etabs = etabsVus(d);
+  let h = fiSec('', `<label class="pg-jour"><span>Relevés du</span><span class="fi-in"><input type="date" value="${esc(jour)}" max="${TODAY}" data-c="caisjour"></span></label><p class="pg-gris">Sans jour choisi, chaque établissement montre sa journée en cours, à l’heure de son territoire ; un jour choisi est celui de chaque établissement. Les heures sont à l’heure de Paris, sauf mention.</p>`);
+  for (const [g, nom] of etabs) {
     const j = jour || TODAY, R = relevesDuJour(d, g, j), ouv = j === TODAY ? caissesOuvertes(d, g) : [];
     const t = R.length ? `<div class="pg-tw"><table class="pg-t"><thead><tr><th>Vendeur</th><th>Période</th><th>Fermeture</th><th class="r">Ventes</th><th class="r">TTC vendu</th><th class="r">Encaissé</th><th class="r">Crédit d’avoir</th><th class="r">Reste dû</th></tr></thead><tbody>${R.map(x => `<tr><td>${esc(x.n)}</td><td>${fd(x.deb)} ${x.deb.slice(11, 16)} → ${fd(x.fin)} ${x.fin.slice(11, 16)}</td><td>${esc(x.mode)}</td><td class="r">${x.nb}</td><td class="r">${enEuros(x.ttc)}</td><td class="r">${encaisseHtml(x.par)}</td><td class="r">${enEuros(x.credit)}</td><td class="r">${enEuros(x.reste)}</td></tr>`).join('')}</tbody></table></div>` : `<p>Aucun relevé de caisse fermé le ${fd(j)}.</p>`;
-    h += fiSec(`${hi('store', 24)} ${esc(nom)} (${esc(g)}) — journée du ${fd(j)}`, `<p class="pg-mb">Caisses encore ouvertes : ${ouv.length ? esc(ouv.join(', ')) + '.' : 'aucune.'}</p>${t}`, { acts: `<button class="fi-lk" data-a="go" data-r="${esc(JSON.stringify({ v: 'm', g, t: 'releves' }))}">Ouvrir dans le magasin</button>` });
+    h += fiSec(`${hi('store', 24)} ${esc(nom)} (${esc(g)}) — journée du ${fd(j)}`, `<p class="pg-mb">Caisses encore ouvertes : ${ouv.length ? esc(ouv.join(', ')) + '.' : 'aucune.'}</p>${t}`, { acts: `<button class="fi-lk" data-a="go" data-r="${esc(JSON.stringify({ v: 'm', g, t: 'releves' }))}">Ouvrir dans l’établissement</button>` });
   }
   return fiPage('Les caisses', h);
 }

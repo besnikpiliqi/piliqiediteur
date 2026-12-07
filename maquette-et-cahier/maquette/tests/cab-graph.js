@@ -11,7 +11,7 @@ const { chromium } = require('playwright');
       S.route.claire = Object.assign({ v: 'c', t: 'clients', x: d }, s ? { s } : {}); render();
       const rt = S.route.claire, ok = rt.v === 'dos' && rt.d === d && rt.t === attendu[s];
       if (!ok) faux.push(d + '/' + (s || 'fiche') + ' → ' + JSON.stringify(rt));
-      if (document.querySelector('main [data-a="cabmag"]')) faux.push(d + '/' + (s || 'fiche') + ' : un bouton mène encore au magasin');
+      if (document.querySelector('main [data-a="cabetab"]')) faux.push(d + '/' + (s || 'fiche') + ' : un bouton mène encore à l’établissement');
       out[d] = (out[d] || 0) + (ok ? 1 : 0);
     }
     return { out, faux };

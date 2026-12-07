@@ -3,7 +3,7 @@
    Piliqi · démonstration « Espace cabinet » — moteur
    Date simulée : vendredi 3 décembre 2027. Données fictives.
    =================================================================== */
-const TODAY = '2027-12-03', VERSION = 'piliqi-demo-2027-v8', KEY = 'piliqi-demo-state', TKEY = 'piliqi-demo-theme';
+const TODAY = '2027-12-03', VERSION = 'piliqi-demo-2027-v9', KEY = 'piliqi-demo-state', TKEY = 'piliqi-demo-theme';
 const MOIS = ['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
 const ACC = SEED.ACC, TI = SEED.TI, CATS = SEED.CATS;
 

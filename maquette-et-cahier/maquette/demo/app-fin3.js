@@ -14,12 +14,12 @@ function rateOpts(r, d) {
   const dom = (DOS[d].feats || {}).dom || r === 8.5 || r === 2.1;
   return [0, 2.1, 5.5, 8.5, 10, 20].filter(v => dom || (v !== 2.1 && v !== 8.5)).map(v => `<option value="${v}"${v === r ? ' selected' : ''}>${v ? String(v).replace('.', ',') + ' %' + (v === 2.1 || v === 8.5 ? ' (DOM)' : '') : 'Sans TVA'}</option>`).join('');
 }
-const inMag = (d, mg, mode) => { if (mode === 'cab' || !isSoc()) return true; const sc = scope(); return !sc.mgs || sc.mgs.includes(mg || ((MAGS[d] || [])[0] || [])[0]); };
+const inEtab = (d, mg, mode) => { if (mode === 'cab' || !isSoc()) return true; const sc = scope(); return !sc.mgs || sc.mgs.includes(mg || ((ETABS[d] || [])[0] || [])[0]); };
 function chScope(d, L, mode) {
   if (mode === 'cab' || !isSoc()) return L;
   const sc = scope(), me = PER[S.per].n;
   if (sc.chg === 'all') return L;
-  if (sc.chg === 'mag') return L.filter(x => x.mg && (sc.mgs || []).includes(x.mg));
+  if (sc.chg === 'etab') return L.filter(x => x.mg && (sc.mgs || []).includes(x.mg));
   return L.filter(x => x.by === me);
 }
 function declared(d, dt) {
@@ -32,11 +32,11 @@ function declared(d, dt) {
 function pgCharges(d, r, mode) {
   const D = DOS[d], cab = mode === 'cab', mir = r.v === 'mir', sc = scope(), me = PER[S.per].n;
   const all = chScope(d, chargesOf(d), mode).filter(x => (x.dt || TODAY) >= '2027-01-01');
-  const multi = (MAGS[d] || []).length > 1, m = r.m || '2027-11', ty = r.ty || '';
+  const multi = (ETABS[d] || []).length > 1, m = r.m || '2027-11', ty = r.ty || '';
   const cnt = k => all.filter(x => x.st === k).length, val = all.filter(x => x.st === 'ok');
   const addOk = cab ? can('prod') : !mir;
   const addBtn = addOk ? btn(ic('upload', 16) + (cab ? 'Saisir une charge' : 'Ajouter une charge'), 'chadd', { d }, 'p') : '';
-  let h = (!cab && !mir) ? pageHead('Charges', 'Les dépenses de fonctionnement de ' + esc(D.nom) + ' : vous déposez, le cabinet valide, corrige ou vous renvoie avec une explication. Les achats de marchandises n’en font pas partie.' + (sc.chg === 'mag' ? ' Vous voyez les charges de votre magasin.' : sc.chg === 'own' ? ' Vous voyez vos propres dépôts.' : ''), addBtn)
+  let h = (!cab && !mir) ? pageHead('Charges', 'Les dépenses de fonctionnement de ' + esc(D.nom) + ' : vous déposez, le cabinet valide, corrige ou vous renvoie avec une explication. Les achats de marchandises n’en font pas partie.' + (sc.chg === 'etab' ? ' Vous voyez les charges de votre établissement.' : sc.chg === 'own' ? ' Vous voyez vos propres dépôts.' : ''), addBtn)
     : `<div class="ph2"><div><h2>Charges de la société</h2><p class="sub">${mir ? 'L’écran Charges du cabinet, à l’identique.' : 'Le même écran que le menu « Charges » de la société : ce qu’elle dépose arrive ici ; ce que vous validez, corrigez ou renvoyez y apparaît aussitôt.'}</p></div>${cab ? addBtn : ''}</div>`;
   const sHT = val.reduce((s, x) => s + x.ht, 0), sDed = val.reduce((s, x) => s + x.ded, 0), sNd = val.reduce((s, x) => s + Math.max(0, x.tva - x.ded), 0);
   h += `<div class="tiles">${tile('Charges validées en 2027', eur0(sHT), 'Hors taxes')}${tile('TVA récupérée', eur0(sDed), sNd ? eur0(sNd) + ' non récupérables (règles appliquées)' : 'Sur les charges validées')}${tile('À valider par le cabinet', cnt('av') + cnt('sc'), cnt('sc') ? plural(cnt('sc'), 'photo') + ' sans chiffres' : 'Déposées par la société', cnt('av') + cnt('sc') ? 'warn' : '')}${tile('Renvoyées à la société', cnt('renv'), cnt('renv') ? 'En attente d’une correction' : 'Aucune', cnt('renv') ? 'bad' : '')}</div>`;
@@ -67,21 +67,21 @@ function pgCharges(d, r, mode) {
     return `<div class="racts">${B.join('')}</div>`;
   };
   const cols = [{ h: 'État', k: stc }, { h: 'Date', k: x => x.dt ? fds(x.dt) : '—' }, { h: 'Type', k: x => esc(tyLab(x.ty)) }, { h: 'Fournisseur', k: x => `<b>${esc(x.four || 'Photo sans chiffres')}</b>${x.num ? `<small class="blk muted">${esc(x.num)}</small>` : ''}${x.corr ? `<small class="blk ex">Corrigée : ${esc(x.corr.motif)}</small>` : ''}${x.st === 'renv' && x.p.renv ? `<small class="blk bad-t clamp2" title="${esc(x.p.renv.motif)}">« ${esc(x.p.renv.motif)} »</small>` : ''}` }]
-    .concat(multi ? [{ h: 'Magasin', k: x => x.mg ? esc(magLab(d, x.mg)) : '<span class="muted">Société</span>' }] : [])
+    .concat(multi ? [{ h: 'Établissement', k: x => x.mg ? esc(etabLab(d, x.mg)) : '<span class="muted">Société</span>' }] : [])
     .concat([{ h: 'TTC', c: 'num', k: x => x.st === 'sc' ? '—' : eur(x.ttc) }, { h: 'TVA récupérable', c: 'num', k: x => x.st === 'sc' ? '—' : eur(x.ded) + (x.tva - x.ded > 0 ? `<small class="blk muted">sur ${eur(x.tva)}</small>` : '') },
       { h: 'Origine', k: x => `<small>${esc(orig(x))}</small>` }, { h: '<span class="sr">Actions</span>', k: acts, lab: false }]);
   h += card('Charges de ' + mlab(m) + (ty ? ' · ' + esc(tyLab(ty)) : ''), `<div class="bar">${chips}</div>` + table(cols, list, { cls: 'compact chl', empty: 'Aucune charge ce mois-ci' + (ty ? ' pour ce type' : '') }), ty ? goLink('Tous les types', sub({ ty: '' })) : '');
-  const circ = card('Le circuit d’une charge', `<ol class="circl"><li>${chip('◦', 'gray s')}<span><b>Pièce sans chiffres</b> · une photo déposée sans les montants : la société ou le cabinet les complète.</span></li><li>${chip('!', 'warn s')}<span><b>À valider</b> · le cabinet vérifie le type, le magasin et la TVA récupérable.</span></li><li>${chip('✓', 'ok s')}<span><b>Validée</b> · comptabilisée, jamais supprimée : une correction passe une extourne et une nouvelle écriture, avec son motif.</span></li><li>${chip('↩', 'bad s')}<span><b>Renvoyée</b> · le cabinet explique ce qui manque ; la société corrige et redépose.</span></li></ol>`);
+  const circ = card('Le circuit d’une charge', `<ol class="circl"><li>${chip('◦', 'gray s')}<span><b>Pièce sans chiffres</b> · une photo déposée sans les montants : la société ou le cabinet les complète.</span></li><li>${chip('!', 'warn s')}<span><b>À valider</b> · le cabinet vérifie le type, l’établissement et la TVA récupérable.</span></li><li>${chip('✓', 'ok s')}<span><b>Validée</b> · comptabilisée, jamais supprimée : une correction passe une extourne et une nouvelle écriture, avec son motif.</span></li><li>${chip('↩', 'bad s')}<span><b>Renvoyée</b> · le cabinet explique ce qui manque ; la société corrige et redépose.</span></li></ol>`);
   const rules = card('Les règles appliquées automatiquement', `<ul class="rl">${Object.values(NDTXT).map(t => `<li>${esc(t)}</li>`).join('')}<li>Les achats de marchandises (téléphones, pièces, produits revendus) ne sont pas des charges : ils sont comptabilisés en achats et suivis dans le stock.</li></ul><p class="muted small">${ic('shield', 14)} Règles ${RULES_V} · mises à jour automatiquement.</p>`);
   return h + grid('g2', circ, rules);
 }
 
 /* ------------------------------------------------------------------ dépôt d’une charge */
 A.chadd = ds => {
-  const d = ds.d || PER[S.per].d, cab = !isSoc(), sc = scope(), all = MAGS[d] || [];
-  const mags = all.filter(m => cab || !sc.mgs || sc.mgs.includes(m[0]));
+  const d = ds.d || PER[S.per].d, cab = !isSoc(), sc = scope(), all = ETABS[d] || [];
+  const etabs = all.filter(m => cab || !sc.mgs || sc.mgs.includes(m[0]));
   openModal(cab ? 'Saisir une charge' : 'Ajouter une charge', `<form data-f="chadd" id="f-chadd" class="stack"><input type="hidden" name="d" value="${d}">
-    <div class="attrow"><label class="b q s filebtn">${ic('clip', 16)}Photo ou PDF du justificatif<input type="file" name="file" accept=".pdf,image/*" data-c="upfile"></label><span class="fname muted small">Exemple joint : « ticket-fournitures-magasin.jpg »</span></div>
+    <div class="attrow"><label class="b q s filebtn">${ic('clip', 16)}Photo ou PDF du justificatif<input type="file" name="file" accept=".pdf,image/*" data-c="upfile"></label><span class="fname muted small">Exemple joint : « ticket-fournitures-etablissement.jpg »</span></div>
     ${cab ? '' : `<label class="chk"><input type="checkbox" name="nofig" value="1"><span>Je n’ai pas les chiffres sous la main : déposer la photo seulement</span></label>`}
     <div class="fgrid">
       <label class="fl"><span>Type de charge</span><select name="ty">${tyOptions('fournitures')}</select></label>
@@ -89,16 +89,16 @@ A.chadd = ds => {
       <label class="fl sm"><span>Date</span><input type="date" name="dt" value="${TODAY}"></label>
       <label class="fl sm"><span>Montant TTC</span><input name="ttc" inputmode="decimal" value="45,60"></label>
       <label class="fl xs"><span>TVA</span><select name="r">${rateOpts(20, d)}</select></label>
-      ${all.length > 1 ? `<label class="fl"><span>Magasin</span><select name="mg">${mags.map(m => `<option value="${m[0]}">${esc(m[1])}</option>`).join('')}</select></label>` : ''}
+      ${all.length > 1 ? `<label class="fl"><span>Établissement</span><select name="mg">${etabs.map(m => `<option value="${m[0]}">${esc(m[1])}</option>`).join('')}</select></label>` : ''}
     </div>
     <p class="muted small">${ic('info', 14)} ${cab ? 'Saisie par le cabinet : la charge est validée aussitôt et apparaît chez la société avec l’origine « Saisie du comptable ».' : 'Le cabinet la reçoit aussitôt. S’il manque quelque chose, il vous la renvoie avec une explication.'}</p></form>`,
     btn('Annuler', 'mclose', {}, 'q') + `<button class="b p" type="submit" form="f-chadd">${ic('upload', 16)}${cab ? 'Enregistrer' : 'Déposer'}</button>`);
 };
 F.chadd = f => {
-  const d = f.get('d'), cab = !isSoc(), file = f.get('file'), fn = file && file.name ? file.name : 'ticket-fournitures-magasin.jpg';
+  const d = f.get('d'), cab = !isSoc(), file = f.get('file'), fn = file && file.name ? file.name : 'ticket-fournitures-etablissement.jpg';
   const nofig = !!f.get('nofig') && !cab, ty = f.get('ty'), r = parseFloat(f.get('r')) || 0, ttc = pc2(f.get('ttc')), four = (f.get('four') || '').trim(), dt = f.get('dt') || TODAY;
   if (!nofig && (!ttc || !four)) return toast('Indiquez le fournisseur et le montant TTC, ou déposez la photo seule.', 'warn');
-  const ht = r ? rnd(ttc / (1 + r / 100)) : ttc, multi = (MAGS[d] || []).length > 1, mg = multi ? (f.get('mg') || null) : null;
+  const ht = r ? rnd(ttc / (1 + r / 100)) : ttc, multi = (ETABS[d] || []).length > 1, mg = multi ? (f.get('mg') || null) : null;
   const p = { id: uid('pc'), d, src: cab ? 'cabinet' : 'client', by: PER[S.per].n, recu: TODAY, fn, four: nofig ? null : four, t: null, num: nofig ? null : 'Ticket du ' + fds(dt), dt, ech: dt,
     l: nofig ? [] : [{ a: CHG_ACC[ty], ht, r }], ttc: nofig ? null : ttc, conf: nofig ? 0 : 92, st: 'todo', kind: 'achat', paid: 'cb', ty: nofig ? null : ty, mg, lib: nofig ? 'Photo d’un justificatif (déposée sans les chiffres)' : tyLab(ty) };
   if (nofig) p.sc = 1;
@@ -128,12 +128,12 @@ function lineRows(L, d, nm = 'chcalc') {
 A.chval = ds => {
   const p = S.PC.find(x => x.id === ds.id); if (!p) return;
   if (!can('prod')) return toast('Votre rôle ne permet pas de valider.', 'warn');
-  const d = p.d, multi = (MAGS[d] || []).length > 1, ty = p.ty || accType(((p.l || [])[0] || {}).a) || 'autres', nofig = !(p.l || []).length;
+  const d = p.d, multi = (ETABS[d] || []).length > 1, ty = p.ty || accType(((p.l || [])[0] || {}).a) || 'autres', nofig = !(p.l || []).length;
   const L = nofig ? [{ a: CHG_ACC[ty], ht: 0, r: 20 }] : p.l;
   openModal(nofig ? 'Compléter et valider la charge' : 'Valider la charge', `<div class="pgrid m"><div class="pdoc">${docPreview(p)}</div><form data-f="chval" id="f-chval" class="stack"><input type="hidden" name="id" value="${p.id}"><input type="hidden" name="n" value="${L.length}">
      <label class="fl"><span>Fournisseur</span><input name="four" value="${esc(p.four || '')}" ${nofig ? 'placeholder="Lu sur la photo"' : ''}></label>
      <label class="fl"><span>Type de charge</span><select name="ty" data-c="chty">${tyOptions(ty)}</select></label>
-     ${multi ? `<label class="fl"><span>Magasin</span><select name="mg">${MAGS[d].map(m => `<option value="${m[0]}"${m[0] === p.mg ? ' selected' : ''}>${esc(m[1])}</option>`).join('')}</select></label>` : ''}
+     ${multi ? `<label class="fl"><span>Établissement</span><select name="mg">${ETABS[d].map(m => `<option value="${m[0]}"${m[0] === p.mg ? ' selected' : ''}>${esc(m[1])}</option>`).join('')}</select></label>` : ''}
      ${lineRows(L, d)}
      ${p.rc ? '' : `<label class="fl"><span>Récupération de la TVA</span><select name="nd" data-i="chcalc">${ndOptions(p.nd)}</select></label>`}
      <div class="chtot">${chTot(L, p.nd, p.rc)}</div>${bkCheck(p)}
@@ -276,7 +276,7 @@ A.chview = ds => {
   if (p && p.renv) { H.push([p.renv.at || p.renv.dt, 'Renvoyée par ' + (p.renv.par || pname(p.renv.by)) + ' : « ' + p.renv.motif + ' »']); if (p.renv.fix) H.push([p.renv.fix.at, 'Corrigée par ' + pname(p.renv.fix.by) + (p.renv.fix.fn ? ' · ' + p.renv.fix.fn : '')]); }
   if (c && c.vat) H.push([c.vat, 'Validée par ' + pname(c.vby) + (c.adj ? ' (type, montant ou TVA ajustés)' : '') + (c.note ? ' : « ' + c.note + ' »' : '')]);
   if (c && c.prev) { const o = S.E.find(y => y.id === c.prev); if (o && o.ch && o.ch.annul) H.push([o.ch.annul.at, 'Corrigée par ' + pname(o.ch.annul.by) + ' : « ' + o.ch.annul.motif + ' » · extourne de ' + o.p]); }
-  const kv = `<ul class="kv"><li><span>État</span><span class="cst ${CST[x.st][2]}"><b aria-hidden="true">${CST[x.st][0]}</b>${CST[x.st][1]}</span></li><li><span>Type</span><span>${esc(tyLab(x.ty))}</span></li>${x.mg ? `<li><span>Magasin</span><span>${esc(magLab(ds.d, x.mg))}</span></li>` : ''}<li><span>Date</span><span>${x.dt ? fd(x.dt) : '—'}</span></li>${x.st !== 'sc' ? `<li><span>Hors taxes</span><b>${eur(x.ht)}</b></li><li><span>TVA</span><span>${eur(x.tva)}</span></li><li><span>TVA récupérable</span><b>${eur(x.ded)}</b></li><li><span>TTC</span><b>${eur(x.ttc)}</b></li>` : ''}<li><span>Origine</span><span>${esc(x.or === 'pa' ? COR.pa : x.or === 'client' ? (x.by ? 'Déposée par ' + x.by : COR.client) : COR.cab)}</span></li></ul>`;
+  const kv = `<ul class="kv"><li><span>État</span><span class="cst ${CST[x.st][2]}"><b aria-hidden="true">${CST[x.st][0]}</b>${CST[x.st][1]}</span></li><li><span>Type</span><span>${esc(tyLab(x.ty))}</span></li>${x.mg ? `<li><span>Établissement</span><span>${esc(etabLab(ds.d, x.mg))}</span></li>` : ''}<li><span>Date</span><span>${x.dt ? fd(x.dt) : '—'}</span></li>${x.st !== 'sc' ? `<li><span>Hors taxes</span><b>${eur(x.ht)}</b></li><li><span>TVA</span><span>${eur(x.tva)}</span></li><li><span>TVA récupérable</span><b>${eur(x.ded)}</b></li><li><span>TTC</span><b>${eur(x.ttc)}</b></li>` : ''}<li><span>Origine</span><span>${esc(x.or === 'pa' ? COR.pa : x.or === 'client' ? (x.by ? 'Déposée par ' + x.by : COR.client) : COR.cab)}</span></li></ul>`;
   const hist = H.length ? `<h3>Historique</h3><ul class="log">${H.sort((a, b) => String(a[0]).localeCompare(String(b[0]))).map(h => `<li><span>${esc(h[1])}<small>${String(h[0]).includes('T') ? ftime(h[0]) : fd(h[0])}</small></span></li>`).join('')}</ul>` : '';
   openModal(esc(x.four || 'Charge'), `<div class="pgrid m"><div class="pdoc">${p && p.kind === 'achat' ? docPreview(p) : `<div class="photo">${ic('book', 36)}<b>Écriture du cabinet</b><span>${esc(x.e ? x.e.lib : '')}</span></div>`}</div><div>${kv}${hist}${x.e ? `<h3>Écriture ${esc(x.e.p)} du ${fd(x.e.dt)}</h3>${entryLines(x.e)}` : ''}</div></div>`, btn('Fermer', 'mclose', {}, 'q'), 'wide');
 };
@@ -301,7 +301,7 @@ function zTicket(p) {
   const dep = z.dep ? `<dt>Ventes des déposants TTC</dt><dd>${n2(z.dep.ttc)}</dd><dt class="sub">dont à reverser aux déposants</dt><dd class="sub">${n2(z.dep.rev)}</dd>` : '';
   const oss = z.oss ? `<dt>Ventes à distance UE (OSS) HT</dt><dd>${n2(z.oss)}</dd><dt class="sub">dont TVA des pays de l’Union</dt><dd class="sub">${n2(z.osst)}</dd>` : '';
   const bon = z.bon ? `<dt>Bonus réparation (à recevoir)</dt><dd>${n2(z.bon)}</dd>` : '';
-  return `<div class="ticket"><div class="tk-h"><b>${esc(DOS[d].court.toUpperCase())}</b><small>${mg ? esc(magLab(d, mg)) + ' · ' : ''}Rapport Z n° ${z.n} · ${esc(z.per)}</small></div><dl>${rows}${tx}${occ}${man}${dep}${oss}${bon}<dt class="tt">TOTAL ENCAISSÉ</dt><dd class="tt"><mark>${n2(z.tot)}</mark></dd><dt>dont espèces</dt><dd>${n2(z.esp)}</dd><dt>dont carte bancaire</dt><dd>${n2(z.cb)}</dd></dl></div><p class="muted small">${ic('bolt', 14)} Données transmises par la caisse certifiée : rien à lire ni à ressaisir. Le e-reporting de ces ventes est parti par la plateforme agréée.</p>`;
+  return `<div class="ticket"><div class="tk-h"><b>${esc(DOS[d].court.toUpperCase())}</b><small>${mg ? esc(etabLab(d, mg)) + ' · ' : ''}Rapport Z n° ${z.n} · ${esc(z.per)}</small></div><dl>${rows}${tx}${occ}${man}${dep}${oss}${bon}<dt class="tt">TOTAL ENCAISSÉ</dt><dd class="tt"><mark>${n2(z.tot)}</mark></dd><dt>dont espèces</dt><dd>${n2(z.esp)}</dd><dt>dont carte bancaire</dt><dd>${n2(z.cb)}</dd></dl></div><p class="muted small">${ic('bolt', 14)} Données transmises par la caisse certifiée : rien à lire ni à ressaisir. Le e-reporting de ces ventes est parti par la plateforme agréée.</p>`;
 }
 function docPreview(p) {
   if (p.kind === 'zt') return zTicket(p);
@@ -334,7 +334,7 @@ function proposal(p) {
     const tacc = p.l.some(l => l.a.startsWith('2')) ? '404000' : '401000';
     const acts = `<div class="acts"><button class="b p" type="submit"${w ? '' : ' disabled'}>${ic('check', 16)}Valider l’écriture</button>${btn('Rejeter', 'rejpc', { id: p.id }, 'q', !w)}${isChg && p.src !== 'pa' ? btn('Renvoyer à la société', 'chrenv', { id: p.id }, 'q', !w) : ''}${p.src !== 'pa' ? btn('Poser une question', 'askpc', { id: p.id }, 'g', !w) : ''}</div>`;
     return `<form class="prop" data-f="book"><input type="hidden" name="pid" value="${p.id}"><h3>Écriture proposée · journal des achats${isChg ? ' · charge « ' + esc(tyLab(p.ty || accType(p.l[0].a))) + ' »' : ''}</h3>${rows}${ndSel}
-      <div class="pl-meta"><span>Fournisseur : <b>${esc(p.t ? tiLab(d, p.t) : p.four)}</b>${p.t ? ` <span class="muted">(${p.t} · compte ${tacc})</span>` : ''}</span><span>Date ${fd(p.dt)}${p.mg ? ' · ' + esc(magLab(d, p.mg)) : ''}</span></div>
+      <div class="pl-meta"><span>Fournisseur : <b>${esc(p.t ? tiLab(d, p.t) : p.four)}</b>${p.t ? ` <span class="muted">(${p.t} · compte ${tacc})</span>` : ''}</span><span>Date ${fd(p.dt)}${p.mg ? ' · ' + esc(etabLab(d, p.mg)) : ''}</span></div>
       ${rcBox}<div class="pc-tot">${pcTot(p, p.l, p.nd)}</div>${bkCheck(p)}${p.note ? `<p class="muted small">${ic('spark', 14)} ${esc(p.note)}</p>` : ''}${acts}</form>`;
   }
   return proposalBase(p);
@@ -347,7 +347,7 @@ function bookedInfo(p) {
 function pieceRow(p, sel, f) {
   const s = SRCL[p.src] || SRCL.client, nofig = p.kind === 'achat' && !(p.l || []).length, mg = p.mg || (p.z && p.z.mg);
   const fl = [p.dup && p.st === 'todo' ? chip('Doublon', 'bad s') : '', nofig ? chip('Sans chiffres', 'warn s') : '', p.rc ? chip('Autoliquidation', 'info s') : '', p.nd ? chip(p.nd === 'carb80' ? 'TVA à 80 %' : 'TVA non récupérable', 'warn s') : '',
-    mg && (MAGS[p.d] || []).length > 1 ? chip(esc(magLab(p.d, mg)), 's') : '', p.immo ? chip('Immobilisation', 'info s') : '', p.conf != null && p.conf < 90 && p.src !== 'pa' && !nofig ? chip('Lecture ' + p.conf + ' %', 'warn s') : '', p.kind === 'avoir' ? chip('Avoir', 's') : '',
+    mg && (ETABS[p.d] || []).length > 1 ? chip(esc(etabLab(p.d, mg)), 's') : '', p.immo ? chip('Immobilisation', 'info s') : '', p.conf != null && p.conf < 90 && p.src !== 'pa' && !nofig ? chip('Lecture ' + p.conf + ' %', 'warn s') : '', p.kind === 'avoir' ? chip('Avoir', 's') : '',
     p.st === 'ok' ? chip('Comptabilisée', 'ok s') : '', p.st === 'rej' ? chip('Rejetée', 's') : '', p.st === 'renv' ? chip('Renvoyée', 'bad s') : '', p.st === 'del' ? chip('Retirée', 's') : '', p.renv && p.renv.fix && p.st === 'todo' ? chip('Redéposée', 'info s') : '', p.cmt ? chip(ic('chat', 12) + 'Commentaire', 's') : ''].join('');
   return `<button class="pr2${sel && sel.id === p.id ? ' on' : ''}" data-a="go" data-r="${esc(JSON.stringify({ v: 'dos', d: p.d, t: 'pieces', f, x: p.id }))}"><span class="srci" title="${s[0]}">${ic(s[1], 16)}</span><span class="pm"><b>${esc(p.four || 'Photo sans chiffres')}</b><small>${esc(p.num || p.fn)} · ${p.dt ? fds(p.dt) : '—'} · ${s[0]}</small><span class="fl">${fl}</span></span><span class="amt">${nofig ? '—' : eur(pieceAmt(p))}</span></button>`;
 }
@@ -371,7 +371,7 @@ F.book = f => {
   let msg = `Écriture <b>${esc(e.p)}</b> enregistrée`;
   const bid = f.get('bk');
   if (bid) { const b = S.B.find(x => x.id === bid); if (b && applyBank(b)) msg += ' et paiement rapproché'; }
-  const what = p.kind === 'zt' ? 'le Z de caisse du ' + zNorm(p.z).per + (p.mg || p.z.mg ? ' (' + magLab(p.d, p.mg || p.z.mg) + ')' : '') : p.kind === 'z' ? 'le Z de caisse du ' + p.z.per : p.kind === 'paie' ? 'le journal de paie de novembre' : (p.four || 'la pièce') + ' ' + (p.num || '');
+  const what = p.kind === 'zt' ? 'le Z de caisse du ' + zNorm(p.z).per + (p.mg || p.z.mg ? ' (' + etabLab(p.d, p.mg || p.z.mg) + ')' : '') : p.kind === 'z' ? 'le Z de caisse du ' + p.z.per : p.kind === 'paie' ? 'le journal de paie de novembre' : (p.four || 'la pièce') + ' ' + (p.num || '');
   logA(p.d, 'a comptabilisé ' + what + (bid ? ' et rapproché le paiement' : ''));
   if (p.src !== 'pa' && p.src !== 'caisse') {
     if (e.ch) { notify('soc:' + p.d, PER[S.per].n + ' a validé la charge « ' + p.four + ' » (' + eur(p.ttc || 0) + ')', { v: 'fin', t: 'charges', m: (p.dt || TODAY).slice(0, 7) }); S.nt[0].mg = p.mg || null; }
@@ -470,8 +470,8 @@ function rulesCard(d) {
   R.push(D.tvaPer === 'T' ? 'CA3 trimestrielle : chiffre d’affaires, acquisitions taxables comprises, d’au plus 1 000 000 € l’an passé et 1 100 000 € cette année (régime simplifié supprimé au 1er janvier 2027).' : 'CA3 mensuelle' + (/option/.test(D.regime) ? ', sur option.' : ' : chiffre d’affaires de plus de 1 000 000 €.'));
   if (f.marge) R.push('Régime de la marge (CIBS, art. L. 252-12 ; ancien art. 297 A du CGI) pour les biens d’occasion achetés à des particuliers : TVA = marge TTC × 20/120, calculée objet par objet ; une marge négative ne se compense pas ; facture sans TVA apparente, avec la mention « Régime particulier – Biens d’occasion ».');
   if (f.mandat) R.push('Recharges vendues au nom et pour le compte de l’opérateur (mandat écrit, sommes en compte 467, relevé rendu à l’opérateur) : hors chiffre d’affaires, seule la commission est taxée.');
-  if (f.depot) R.push('Dépôt-vente au nom du déposant (mandat signé à chaque dépôt) : seule la commission du magasin est taxée, le reste est dû au déposant. Vendu au nom du magasin, l’objet relèverait du régime de la marge.');
-  if (f.dom) R.push('Martinique : taux de 8,5 % et 2,1 % (CIBS, art. L. 213-151), lignes 10 et 11 ; une seule CA3 pour les magasins de métropole et d’outre-mer. Pour la TVA, les DOM sont traités comme des pays tiers : ventes expédiées vers La Réunion ou la métropole exonérées, preuve de sortie conservée.');
+  if (f.depot) R.push('Dépôt-vente au nom du déposant (mandat signé à chaque dépôt) : seule la commission de l’établissement est taxée, le reste est dû au déposant. Vendu au nom de l’établissement, l’objet relèverait du régime de la marge.');
+  if (f.dom) R.push('Martinique : taux de 8,5 % et 2,1 % (CIBS, art. L. 213-151), lignes 10 et 11 ; une seule CA3 pour les établissements de métropole et d’outre-mer. Pour la TVA, les DOM sont traités comme des pays tiers : ventes expédiées vers La Réunion ou la métropole exonérées, preuve de sortie conservée.');
   if (f.oss) R.push('Ventes à distance dans l’Union : au-delà de 10 000 € HT par an pour l’ensemble des pays, TVA du pays de l’acheteur, déclarée chaque trimestre au guichet unique (OSS) et portée en ligne E3.');
   if (f.aic || f.imp) R.push('Achats dans l’Union et importations : TVA autoliquidée, due et déductible du même montant.');
   R.push('Cadeaux : TVA récupérable jusqu’à 73 € TTC par objet, par an et par bénéficiaire. Logement ou hôtel des dirigeants et du personnel, véhicules de tourisme et leur entretien : non récupérable. Gazole et essence des véhicules de tourisme : 80 %.');
@@ -489,7 +489,7 @@ function ca3Rows(d, c) {
   if (c.b20) R.push({ k: '08', l: 'Taux normal de 20 %', b: c.b20, t: c.t20, x: c.mb ? 'Dont la marge hors taxes des occasions : ' + eur(c.mb) + '.' : '' });
   if (c.b10) R.push({ k: '9B', l: 'Taux réduit de 10 %', b: c.b10, t: c.t10, x: '' });
   if (c.b55) R.push({ k: '09', l: 'Taux réduit de 5,5 %', b: c.b55, t: c.t55, x: '' });
-  if (c.b85) R.push({ k: '10', l: 'Taux normal des DOM, 8,5 %', b: c.b85, t: c.t85, x: 'Ventes du magasin de Fort-de-France.' });
+  if (c.b85) R.push({ k: '10', l: 'Taux normal des DOM, 8,5 %', b: c.b85, t: c.t85, x: 'Ventes de l’établissement de Fort-de-France.' });
   if (c.b21) R.push({ k: '11', l: 'Taux réduit des DOM, 2,1 %', b: c.b21, t: c.t21, x: 'Produits alimentaires vendus en Martinique.' });
   const IL = { 20: ['I1', '20 %'], 10: ['I2', '10 %'], 8.5: ['I3', '8,5 %'], 5.5: ['I4', '5,5 %'], 2.1: ['I5', '2,1 %'], 1.05: ['I6', '1,05 %'] };
   (c.imp || []).forEach(x => { const k = IL[x.r] || ['I1', rateL(x.r)]; R.push({ k: k[0], l: 'Importations au taux de ' + k[1], b: x.b, t: x.t, x: 'TVA autoliquidée sur les importations (pré-remplie à partir des données de la douane), déductible en ligne 20 et rappelée en ligne 24.' }); });
@@ -561,7 +561,7 @@ A.tvaping = ds => {
 };
 
 /* ================================================================== STOCK ET OCCASIONS */
-const regOf = (d, mode) => [...(SEED.REG[d] || []), ...(((S && S.regx) || {})[d] || [])].filter(o => inMag(d, o.mg, mode));
+const regOf = (d, mode) => [...(SEED.REG[d] || []), ...(((S && S.regx) || {})[d] || [])].filter(o => inEtab(d, o.mg, mode));
 function margeOf(L, ym) {
   const S_ = L.filter(o => o.st === 'vendu' && o.reg === 'marge' && (o.dtV || '').startsWith(ym));
   const pv = S_.reduce((s, o) => s + o.pv, 0), pa = S_.reduce((s, o) => s + o.pa + (o.fr || 0), 0), tva = S_.reduce((s, o) => s + o.tva, 0), mb = S_.reduce((s, o) => s + o.mb, 0);
@@ -569,13 +569,13 @@ function margeOf(L, ym) {
 }
 const margeMois = (d, ym, mode = 'soc') => margeOf(regOf(d, mode), ym);
 function stockAlerts(d, mode) {
-  const lp = ((S.lpx || {})[d] || []).filter(x => inMag(d, x.mg, mode));
+  const lp = ((S.lpx || {})[d] || []).filter(x => inEtab(d, x.mg, mode));
   return lp.filter(x => !(x.v && (x.v.pid || x.v.pro))).length + (mode === 'cab' ? lp.filter(x => x.v && (x.v.pid || x.v.pro) && !x.chk).length : 0);
 }
 function pgStock(d, r, mode) {
   const cab = mode === 'cab', mir = r.v === 'mir', x = r.x || 'reg';
-  const reg = regOf(d, mode), lp = ((S.lpx || {})[d] || []).filter(y => inMag(d, y.mg, mode)), dep = (S.depv || {})[d] || [];
-  const multi = (MAGS[d] || []).length > 1;
+  const reg = regOf(d, mode), lp = ((S.lpx || {})[d] || []).filter(y => inEtab(d, y.mg, mode)), dep = (S.depv || {})[d] || [];
+  const multi = (ETABS[d] || []).length > 1;
   const tabs = [['reg', 'Registre des objets', reg.filter(o => o.st === 'stock').length], ['lp', 'Livre de police', lp.filter(y => !(y.v && (y.v.pid || y.v.pro))).length || null]].concat(dep.length ? [['dep', 'Dépôt-vente', dep.filter(y => y.st === 'en_depot').length]] : []).concat([['marge', 'TVA sur marge', null]]);
   let h = (!cab && !mir) ? pageHead('Stock et occasions', 'Chaque objet d’occasion, du rachat à la vente : registre, livre de police' + (dep.length ? ', dépôt-vente' : '') + ' et TVA sur marge. Le cabinet contrôle ces registres chaque mois.')
     : `<div class="ph2"><div><h2>Stock et occasions</h2><p class="sub">Registre des objets, livre de police${dep.length ? ', dépôt-vente' : ''} et TVA sur marge : les mêmes registres que dans l’espace de la société.</p></div></div>`;
@@ -591,14 +591,14 @@ function regView(d, reg, r, multi) {
   let h = `<div class="tiles">${tile('En stock', st.length, eur0(st.reduce((s, o) => s + o.pa + (o.fr || 0), 0)) + ' au prix d’achat')}${tile('Vendus en novembre (marge)', nov.n, 'Marge HT : ' + eur0(nov.mb))}${tile('TVA sur marge de novembre', eur(nov.tva), 'Marge TTC × 20/120')}${tile('En stock depuis plus de 90 jours', old.length, old.length ? 'Dépréciation à étudier' : 'Aucun', old.length ? 'warn' : '')}</div>`;
   const orig = o => o.orig === 'part' ? 'Particulier · livre de police n° ' + esc(o.lp || '') : o.orig === 'reco' ? esc(o.four || 'Reconditionneur') + (o.ref ? ' · ' + esc(o.ref) : '') : esc(o.four || 'Fournisseur') + (o.ref ? ' · ' + esc(o.ref) : '');
   const cols = [{ h: 'Objet', k: o => `<b>${esc(o.mod)}</b>${o.gr ? ' ' + chip('Grade ' + esc(o.gr), 's') : ''}<small class="blk muted">${o.imei ? 'IMEI ' + esc(o.imei) : o.sn ? 'N° de série ' + esc(o.sn) : o.sansNum ? 'Sans numéro (hors service au rachat)' : ''}${o.hs && (o.imei || o.sn) ? ' · hors service au rachat' : ''}</small>` }, { h: 'Origine', k: o => `<small>${orig(o)}</small>` }, { h: 'Acheté', k: o => fds(o.dtA) + `<small class="blk muted">${eur(o.pa + (o.fr || 0))}</small>` }]
-    .concat(multi ? [{ h: 'Magasin', k: o => esc(magLab(d, o.mg)) }] : [])
-    .concat([{ h: 'Régime', k: o => o.reg === 'marge' ? chip('TVA sur marge', 'info s') : chip('TVA normale', 's') }, { h: 'Statut', k: o => o.st === 'vendu' ? `Vendu le ${fds(o.dtV)}<small class="blk muted">${o.ch === 'web' ? 'En ligne' : 'En magasin'}</small>` : `${o.st === 'atelier' ? 'En atelier' : o.st === 'reserve' ? 'Réservé' : 'En stock'}<small class="blk muted">depuis ${plural(days(o.dtA, TODAY), 'jour')}</small>` },
+    .concat(multi ? [{ h: 'Établissement', k: o => esc(etabLab(d, o.mg)) }] : [])
+    .concat([{ h: 'Régime', k: o => o.reg === 'marge' ? chip('TVA sur marge', 'info s') : chip('TVA normale', 's') }, { h: 'Statut', k: o => o.st === 'vendu' ? `Vendu le ${fds(o.dtV)}<small class="blk muted">${o.ch === 'web' ? 'En ligne' : 'Dans l’établissement'}</small>` : `${o.st === 'atelier' ? 'En atelier' : o.st === 'reserve' ? 'Réservé' : 'En stock'}<small class="blk muted">depuis ${plural(days(o.dtA, TODAY), 'jour')}</small>` },
       { h: 'Prix de vente', c: 'num', k: o => o.pv ? eur(o.pv) : '—' }, { h: 'TVA sur marge', c: 'num', k: o => o.st === 'vendu' && o.reg === 'marge' ? eur(o.tva) : '—' }]);
   h += card('Registre des objets', `<div class="bar">${fchips(f, [['all', 'Tous', reg.length], ['stock', 'En stock', st.length], ['vendu', 'Vendus', reg.filter(o => o.st === 'vendu').length]], k => sub({ f: k }))}</div>` + table(cols, L, { cls: 'compact' }) + clair('Chaque téléphone ou objet d’occasion a sa ligne, du rachat à la vente, avec son numéro IMEI ou de série. À la vente, la caisse calcule la TVA sur la marge de l’objet et la transmet dans le Z.'));
   return h;
 }
 function lpView(d, lp, mode, mir, multi) {
-  const cab = mode === 'cab', sc = scope(), canFix = !cab && (mir || sc.stock === 'all' || sc.stock === 'mag');
+  const cab = mode === 'cab', sc = scope(), canFix = !cab && (mir || sc.stock === 'all' || sc.stock === 'etab');
   const noid = lp.filter(y => !y.v || !y.v.pid);
   let h = noid.length ? callout('bad', plural(noid.length, 'rachat') + ' sans pièce d’identité', 'L’identité du vendeur et la pièce d’identité présentée sont obligatoires pour tout objet acheté à un particulier (art. 321-7 du code pénal).' + (cab ? ' La société a été sollicitée.' : ' Complétez la ligne : le cabinet est prévenu aussitôt.')) : '';
   const ctl = y => {
@@ -607,7 +607,7 @@ function lpView(d, lp, mode, mir, multi) {
     return cab && can('prod') ? btn('Marquer contrôlé', 'lpchk', { d, n: y.n }, 'q s') : chip('À contrôler', 'warn s');
   };
   const cols = [{ h: 'N°', k: y => `<span class="mono">${esc(y.n)}</span>` }, { h: 'Date', k: y => fds(y.dt) + `<small class="blk muted">${esc(y.h || '')}</small>` }, { h: 'Objet', k: y => `<b>${esc(y.obj)}</b><small class="blk muted">${y.imei ? 'IMEI ' + esc(y.imei) : y.sn ? 'N° de série ' + esc(y.sn) : ''}${y.etat ? ' · ' + esc(y.etat) : ''}</small>` }]
-    .concat(multi ? [{ h: 'Magasin', k: y => esc(magLab(d, y.mg)) }] : [])
+    .concat(multi ? [{ h: 'Établissement', k: y => esc(etabLab(d, y.mg)) }] : [])
     .concat([{ h: 'Prix', c: 'num', k: y => eur(y.prix) }, { h: 'Paiement', k: y => ({ esp: 'Espèces', vir: 'Virement', chq: 'Chèque' })[y.pay] || esc(y.pay || '') },
       { h: 'Vendeur', k: y => `${esc(y.v.civ + ' ' + y.v.nom + ' ' + y.v.pre)}<small class="blk muted">${esc(y.v.dom)}</small>` },
       { h: 'Pièce d’identité', k: y => y.v.pid ? `${esc(y.v.pid.nat)}<small class="blk muted">n° ${esc(y.v.pid.num)} · ${fd(y.v.pid.dt)} · ${esc(y.v.pid.aut)}</small>` : chip('Manquante', 'bad s') },
@@ -644,7 +644,7 @@ function depView(d, dep) {
     { h: 'Déposant', k: y => `${esc(y.deposant.nom + ' ' + y.deposant.pre)}<small class="blk muted">${esc(y.deposant.dom)}</small>` },
     { h: 'Prix de vente', c: 'num', k: y => eur(y.prix) }, { h: 'Commission', c: 'num', k: y => eur(y.com) + `<small class="blk muted">${y.taux} %</small>` }, { h: 'Part du déposant', c: 'num', k: y => eur(y.prix - y.com) }, { h: 'Statut', k: stl }];
   return `<div class="tiles s3">${tile('Objets en dépôt', dep.filter(y => y.st === 'en_depot').length, eur0(dep.filter(y => y.st === 'en_depot').reduce((s, y) => s + y.prix, 0)) + ' au prix demandé')}${tile('Vendus en novembre', dep.filter(y => y.st === 'vendu' && (y.dtV || '') >= '2027-11-01').length, 'Commissions : ' + eur0(dep.filter(y => y.st === 'vendu' && (y.dtV || '') >= '2027-11-01').reduce((s, y) => s + y.com, 0)))}${tile('Dû aux déposants', eur(due), 'Compte 467500 au 30/11')}</div>` +
-    card('Registre des dépôts', table(cols, dep, { cls: 'compact' }) + clair('En dépôt-vente, l’objet appartient au déposant jusqu’à la vente : seule la commission du magasin est du chiffre d’affaires (TVA de 20 % sur la commission). Le reste du prix encaissé est dû au déposant et lui est reversé après la vente.'));
+    card('Registre des dépôts', table(cols, dep, { cls: 'compact' }) + clair('En dépôt-vente, l’objet appartient au déposant jusqu’à la vente : seule la commission de l’établissement est du chiffre d’affaires (TVA de 20 % sur la commission). Le reste du prix encaissé est dû au déposant et lui est reversé après la vente.'));
 }
 function margeView(d, reg) {
   const rows = YM27.filter(ym => ym <= '2027-11').map(ym => Object.assign({ ym }, margeOf(reg, ym))).filter(x => x.n);

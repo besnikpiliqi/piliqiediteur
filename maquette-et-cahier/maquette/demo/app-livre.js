@@ -10,13 +10,13 @@
      des données : une ligne ne se modifie pas, une correction s'ajoute en mention datée ;
    - tenu dans un logiciel, chaque ligne se conserve dix ans après son inscription
      (un livre papier : cinq ans après sa clôture) ; présenté à toute réquisition des autorités.
-   Dans PILIQI : la société ouvre et clôt les livres ; le magasin inscrit les rachats
+   Dans PILIQI : la société ouvre et clôt les livres ; l’établissement inscrit les rachats
    (le responsable, ou un vendeur que la société autorise) ; le cabinet contrôle et
    demande, il n'écrit jamais dans le livre.
    ================================================================== */
 
 /* ------------------------------------------------------------------ les données de départ */
-/* Mobile Express : un livre par magasin, donc une numérotation par magasin */
+/* Mobile Express : un livre par établissement, donc une numérotation par établissement */
 (function () {
   const L = SEED.LPX['0641'] || [], R = SEED.REG['0641'] || [], map = {}, base = { PAR: 41, MTR: 77, VIN: 29 };
   for (const g of Object.keys(base)) L.filter(y => y.mg === g).sort((a, b) => (a.dt + a.h).localeCompare(b.dt + b.h)).forEach((y, i) => { const n = g + '-' + String(base[g] + i).padStart(3, '0'); map[y.n] = n; y.n = n; });
@@ -35,9 +35,9 @@ const DECL_PREALABLE0 = {
 };
 /* les livres tenus dans PILIQI ; l'ancien livre papier, clos la veille, reste conservé cinq ans */
 const LIVRES0 = {
-  '0633': [{ mg: 'LYN', ouv: '2027-01-08', papier: '2027-01-07', papLieu: 'Au magasin, armoire fermée du bureau', by: 'N. Lebrun' }],
-  '0641': [{ mg: 'PAR', ouv: '2027-01-05', papier: '2027-01-04', papLieu: 'Au siège, archives', by: 'S. Haddad' }, { mg: 'MTR', ouv: '2027-01-05', papier: '2027-01-04', papLieu: 'Au magasin, coffre de la réserve', by: 'S. Haddad' }, { mg: 'VIN', ouv: '2027-01-05', papier: '2027-01-04', papLieu: 'Au magasin, armoire fermée du bureau', by: 'S. Haddad' }],
-  '0655': [{ mg: 'NTE', ouv: '2027-02-01', papier: '2027-01-31', papLieu: 'Au magasin, bureau du responsable', by: 'J. Masson' }],
+  '0633': [{ mg: 'LYN', ouv: '2027-01-08', papier: '2027-01-07', papLieu: 'À l’établissement, armoire fermée du bureau', by: 'N. Lebrun' }],
+  '0641': [{ mg: 'PAR', ouv: '2027-01-05', papier: '2027-01-04', papLieu: 'Au siège, archives', by: 'S. Haddad' }, { mg: 'MTR', ouv: '2027-01-05', papier: '2027-01-04', papLieu: 'À l’établissement, coffre de la réserve', by: 'S. Haddad' }, { mg: 'VIN', ouv: '2027-01-05', papier: '2027-01-04', papLieu: 'À l’établissement, armoire fermée du bureau', by: 'S. Haddad' }],
+  '0655': [{ mg: 'NTE', ouv: '2027-02-01', papier: '2027-01-31', papLieu: 'À l’établissement, bureau du responsable', by: 'J. Masson' }],
 };
 /* les vendeurs que la société autorise à inscrire un rachat */
 const RACHAT_AUTORISE0 = { '0641': { tgirard: 1 } };
@@ -50,12 +50,12 @@ const declDe = d => { S.decl = S.decl || {}; if (S.decl[d] === undefined) S.decl
 const livresDe = d => { S.livres = S.livres || {}; if (!S.livres[d]) S.livres[d] = clone(LIVRES0[d] || []).map(l => Object.assign({ st: 'ouvert' }, l)); return S.livres[d]; };
 const livreDe = (d, mg) => livresDe(d).find(l => l.mg === mg);
 const autorisesDe = d => { S.rachatOk = S.rachatOk || {}; if (!S.rachatOk[d]) S.rachatOk[d] = clone(RACHAT_AUTORISE0[d] || {}); return S.rachatOk[d]; };
-function magasinsDe(d) {
-  const ex = ((S && S.magx && S.magx[d]) || []).map(m => [m.code, m.nom, m.ville]);
-  return [...(MAGS[d] || []), ...ex.filter(m => !(MAGS[d] || []).some(x => x[0] === m[0]))];
+function etablissementsDe(d) {
+  const ex = ((S && S.etabx && S.etabx[d]) || []).map(m => [m.code, m.nom, m.ville]);
+  return [...(ETABS[d] || []), ...ex.filter(m => !(ETABS[d] || []).some(x => x[0] === m[0]))];
 }
-const libMag = (d, g) => { const m = magasinsDe(d).find(x => x[0] === g); return m ? m[1] : g; };
-const lignesDu = (d, mg) => ((S.lpx || {})[d] || []).filter(y => (y.mg || (magasinsDe(d)[0] || [])[0]) === mg).sort((a, b) => a.n.localeCompare(b.n, 'fr', { numeric: true }));
+const libEtab = (d, g) => { const m = etablissementsDe(d).find(x => x[0] === g); return m ? m[1] : g; };
+const lignesDu = (d, mg) => ((S.lpx || {})[d] || []).filter(y => (y.mg || (etablissementsDe(d)[0] || [])[0]) === mg).sort((a, b) => a.n.localeCompare(b.n, 'fr', { numeric: true }));
 function prochainNumero(d, mg) {
   const L = lignesDu(d, mg);
   if (!L.length) return mg + '-001';
@@ -71,37 +71,37 @@ const clotLesLivres = d => socDe(d) && scope().role === 'prop';
 const vendeurAutorise = d => socDe(d) && scope().role === 'vend' && !!autorisesDe(d)[S.per];
 function inscritDansLeLivre(d, mg) {
   if (!socDe(d)) return false;
-  const sc = scope(), dansSonMagasin = !sc.mgs || sc.mgs.includes(mg);
+  const sc = scope(), dansSonEtablissement = !sc.mgs || sc.mgs.includes(mg);
   if (sc.stock === 'all') return true;
-  if (sc.stock === 'mag') return dansSonMagasin;
-  return vendeurAutorise(d) && dansSonMagasin;
+  if (sc.stock === 'etab') return dansSonEtablissement;
+  return vendeurAutorise(d) && dansSonEtablissement;
 }
 
-/* ------------------------------------------------------------------ l'écran : un livre par magasin */
+/* ------------------------------------------------------------------ l'écran : un livre par établissement */
 function lpView(d, lp, mode, mir, multi, seul) {
   const cab = mode === 'cab', sc = scope();
-  const vus = magasinsDe(d).filter(m => seul ? m[0] === seul : cab || mir || inMag(d, m[0], mode));
+  const vus = etablissementsDe(d).filter(m => seul ? m[0] === seul : cab || mir || inEtab(d, m[0], mode));
   S.lpSel = S.lpSel || {};
   const avecLivre = vus.filter(m => livreDe(d, m[0]));
   let sel = S.lpSel[d] && vus.some(m => m[0] === S.lpSel[d]) ? S.lpSel[d] : ((avecLivre[0] || vus[0]) || [])[0];
   const decl = declDe(d);
   let h = '';
-  /* la liste des livres : un bouton par magasin */
+  /* la liste des livres : un bouton par établissement */
   if (!seul) h += `<div class="lpb" role="group" aria-label="Livres de police">${vus.map(([g, lab]) => {
     const L = livreDe(d, g), n = L ? lignesDu(d, g).length : 0;
     const etat = !L ? 'Pas de livre' : L.st === 'clos' ? 'Clos le ' + fd(L.clos) : plural(n, 'ligne');
     return `<button type="button" class="lpb-i${g === sel ? ' on' : ''}${!L ? ' vide' : ''}" data-a="lpsel" data-d="${d}" data-g="${g}" aria-pressed="${g === sel}">${ic('book', 18)}<span><b>${esc(lab)}</b><small>${esc(etat)}</small></span></button>`;
-  }).join('')}${!cab && !mir && ouvreLesLivres(d) && magasinsDe(d).some(m => !livreDe(d, m[0])) ? btn(ic('plus', 16) + 'Ouvrir un livre', 'lpouvrir', { d }, 'q s') : ''}</div>`;
+  }).join('')}${!cab && !mir && ouvreLesLivres(d) && etablissementsDe(d).some(m => !livreDe(d, m[0])) ? btn(ic('plus', 16) + 'Ouvrir un livre', 'lpouvrir', { d }, 'q s') : ''}</div>`;
   const L = sel ? livreDe(d, sel) : null;
   if (!L) {
-    return h + card('Pas de livre de police pour ' + esc(libMag(d, sel)), `<p class="muted">Ce magasin ne rachète pas encore d’objets à des particuliers. Avant le premier rachat, la société ouvre son livre de police${decl ? '' : ', après la déclaration préalable à la préfecture'}.</p>`
-      + (!cab && !mir && ouvreLesLivres(d) ? `<div class="acts">${btn(ic('plus', 16) + 'Ouvrir le livre de ce magasin', 'lpouvrir', { d, g: sel }, 'p')}</div>` : `<p class="muted small">${cab ? 'Seule la société ouvre un livre de police : le cabinet ne fait que le contrôler.' : 'Le propriétaire ou un administrateur de toute la société ouvre le livre.'}</p>`)) + reglesDuLivre(cab);
+    return h + card('Pas de livre de police pour ' + esc(libEtab(d, sel)), `<p class="muted">Cet établissement ne rachète pas encore d’objets à des particuliers. Avant le premier rachat, la société ouvre son livre de police${decl ? '' : ', après la déclaration préalable à la préfecture'}.</p>`
+      + (!cab && !mir && ouvreLesLivres(d) ? `<div class="acts">${btn(ic('plus', 16) + 'Ouvrir le livre de cet établissement', 'lpouvrir', { d, g: sel }, 'p')}</div>` : `<p class="muted small">${cab ? 'Seule la société ouvre un livre de police : le cabinet ne fait que le contrôler.' : 'Le propriétaire ou un administrateur de toute la société ouvre le livre.'}</p>`)) + reglesDuLivre(cab);
   }
   const lignes = lignesDu(d, sel), noid = lignes.filter(sansPieceLp);
   const peut = !cab && !mir && L.st === 'ouvert' && inscritDansLeLivre(d, sel);
   /* l'en-tête du livre choisi */
   const acts = [peut ? btn(ic('plus', 16) + 'Nouveau rachat', 'lpnew', { d, g: sel }, 'p') : '', btn(hi('doc-text', 16) + 'Présenter le livre', 'lppres', { d, g: sel }, 'q'), !cab && !mir && L.st === 'ouvert' && clotLesLivres(d) ? btn('Clore', 'lpclore', { d, g: sel }, 'q') : ''].join('');
-  h += `<div class="lph" data-livre="${sel}"><div><h3>${ic('book', 20)} Livre de police · ${esc(libMag(d, sel))}</h3>${faitsDuLivre(d, sel, L, cab, mir)}</div><div class="acts">${acts}</div></div>`;
+  h += `<div class="lph" data-livre="${sel}"><div><h3>${ic('book', 20)} Livre de police · ${esc(libEtab(d, sel))}</h3>${faitsDuLivre(d, sel, L, cab, mir)}</div><div class="acts">${acts}</div></div>`;
   if (noid.length) h += callout('bad', plural(noid.length, 'rachat') + ' sans pièce d’identité', 'La pièce d’identité du vendeur est obligatoire pour tout objet acheté à un particulier (art. R. 321-3 du code pénal).' + (cab ? ' La société a été sollicitée.' : ' Ajoutez-la en mention datée : la ligne d’origine reste visible.'));
   if (!cab && !mir && ouvreLesLivres(d)) h += vendeursAutorisesHtml(d, sel);
   const canFix = !cab && (mir || inscritDansLeLivre(d, sel));
@@ -132,14 +132,14 @@ function vendeursAutorisesHtml(d, g) {
   const V = Object.entries(PER).filter(([k, p]) => p.sp === 'soc' && p.d === d && p.role === 'vend' && (!p.mgs || p.mgs.includes(g)));
   if (!V.length) return '';
   const A_ = autorisesDe(d);
-  return `<div class="lpv" data-vendeurs-autorises><span class="muted small">Vendeurs de ce magasin qui inscrivent un rachat :</span>${V.map(([k, p]) => `<label class="lpv-i"><input type="checkbox" data-c="lpvend" data-d="${d}" data-p="${k}"${A_[k] ? ' checked' : ''}> ${esc(p.n)}</label>`).join('')}<span class="muted small">Le responsable du magasin inscrit toujours les rachats de son magasin.</span></div>`;
+  return `<div class="lpv" data-vendeurs-autorises><span class="muted small">Vendeurs de cet établissement qui inscrivent un rachat :</span>${V.map(([k, p]) => `<label class="lpv-i"><input type="checkbox" data-c="lpvend" data-d="${d}" data-p="${k}"${A_[k] ? ' checked' : ''}> ${esc(p.n)}</label>`).join('')}<span class="muted small">Le responsable de l’établissement inscrit toujours les rachats de son établissement.</span></div>`;
 }
 function reglesDuLivre(cab) {
   return `<details class="lpr"><summary>${ic('info', 16)} Qui fait quoi, selon la loi</summary><ul>
-    <li><b>La société</b> déclare l’activité à la préfecture de son établissement principal avant le premier rachat, puis ouvre <b>un livre par magasin</b> ouvert au public.</li>
-    <li><b>Le magasin</b> inscrit chaque rachat le jour même, au moment où il a lieu : identité, qualité (particulier ou professionnel) et domicile du vendeur, nature, numéro, date et autorité de sa pièce d’identité, description et état de l’objet avec son IMEI ou son numéro de série (un appareil hors service, acheté en l’état, peut ne pas en avoir de lisible : il s’ajoute plus tard en mention datée), prix et mode de règlement. Le numéro d’ordre est reporté sur l’objet.</li>
+    <li><b>La société</b> déclare l’activité à la préfecture de son établissement principal avant le premier rachat, puis ouvre <b>un livre par établissement</b> ouvert au public.</li>
+    <li><b>L’établissement</b> inscrit chaque rachat le jour même, au moment où il a lieu : identité, qualité (particulier ou professionnel) et domicile du vendeur, nature, numéro, date et autorité de sa pièce d’identité, description et état de l’objet avec son IMEI ou son numéro de série (un appareil hors service, acheté en l’état, peut ne pas en avoir de lisible : il s’ajoute plus tard en mention datée), prix et mode de règlement. Le numéro d’ordre est reporté sur l’objet.</li>
     <li><b>Le cabinet</b> contrôle le livre et demande les corrections ; il n’y écrit jamais : il n’a pas vu le vendeur ni sa pièce.</li>
-    <li><b>Un professionnel</b> qui vend au magasin le fait avec sa facture : on la lie à la facture d’achat déjà saisie, ou on la joint. Elle remplace la pièce d’identité et le bon de rachat ; sa TVA dit si l’objet se revend sur la marge ou en TVA normale.</li>
+    <li><b>Un professionnel</b> qui vend à l’établissement le fait avec sa facture : on la lie à la facture d’achat déjà saisie, ou on la joint. Elle remplace la pièce d’identité et le bon de rachat ; sa TVA dit si l’objet se revend sur la marge ou en TVA normale.</li>
     <li><b>Le bon de rachat</b> reprend la ligne (vendeur, pièce d’identité, objets, prix et mode de règlement) ; le vendeur y certifie être propriétaire des objets et le signe. Sa photo ou son PDF est joint à la ligne : c’est la preuve de l’achat à un particulier. S’il manque, il se joint plus tard en mention datée.</li>
     <li><b>Une ligne ne se modifie pas</b> : tenu dans un logiciel, le livre garantit l’intégrité des données ; une correction s’ajoute en mention datée.</li>
     <li><b>Les autorités</b> (police, gendarmerie) peuvent demander le livre à tout moment. Tenu dans un logiciel, chaque ligne est conservée dix ans après son inscription (un livre papier : cinq ans après sa clôture).</li>
@@ -158,14 +158,14 @@ CH.lpvend = el => {
   const A_ = autorisesDe(d), p = el.dataset.p;
   if (el.checked) A_[p] = 1; else delete A_[p];
   logA(d, (el.checked ? 'a autorisé ' : 'a retiré à ') + PER[p].n + (el.checked ? ' à inscrire' : ' le droit d’inscrire') + ' les rachats au livre de police');
-  toast(el.checked ? PER[p].n + ' peut inscrire les rachats de son magasin' : PER[p].n + ' n’inscrit plus de rachats', 'ok'); render();
+  toast(el.checked ? PER[p].n + ' peut inscrire les rachats de son établissement' : PER[p].n + ' n’inscrit plus de rachats', 'ok'); render();
 };
 const PIECES = ['Carte nationale d’identité', 'Passeport', 'Titre de séjour', 'Permis de conduire'];
 A.lpnew = ds => {
   const d = ds.d, g = ds.g, L = livreDe(d, g);
   if (!L || L.st !== 'ouvert' || !inscritDansLeLivre(d, g)) return toast('Vous n’inscrivez pas de rachat dans ce livre.', 'warn');
   const n = prochainNumero(d, g);
-  openModal('Nouveau rachat · ' + esc(libMag(d, g)), `<form data-f="lpnew" id="f-lpnew" class="stack" novalidate><input type="hidden" name="d" value="${d}"><input type="hidden" name="g" value="${g}">
+  openModal('Nouveau rachat · ' + esc(libEtab(d, g)), `<form data-f="lpnew" id="f-lpnew" class="stack" novalidate><input type="hidden" name="d" value="${d}"><input type="hidden" name="g" value="${g}">
     <p class="lp-num" data-lp-base="${esc(n)}">${ic('book', 16)} <span class="lp-nums">Numéro d’ordre <b class="mono">${esc(n)}</b></span> · ${fd(TODAY)} à ${clock()} <span class="muted small lp-rep">(à reporter sur l’objet)</span></p>
     <fieldset class="lpf"><legend>Le vendeur</legend>
       ${choixVendeur()}
@@ -291,7 +291,7 @@ F.lpnew = f => {
   /* chaque objet entre en stock, une seule fois : par la facture d'achat que crée l'inscription (particulier) ou par le lot de la facture du professionnel */
   const achat = entrerEnStock(d, g, Z, { fac: pro ? vpro.fac : null, prix, vend, bon: sig ? nomBon : null, pay: v('pay') });
   const stockTx = achat ? ' ' + (nb > 1 ? 'Les ' + nb + ' objets entrent' : 'L’objet entre') + ' en stock dans « Produits » (facture d’achat ' + esc(achat.num) + (pro ? '' : ', créée') + ') : fixez ' + (nb > 1 ? 'leur' : 'son') + ' prix de vente.' : '';
-  logA(d, lot ? 'a inscrit un rachat en lot de ' + nb + ' objets (n° ' + n0 + ' à ' + nDer + ', ' + eur(prix).replace(/<[^>]+>/g, '') + ') au livre de police de ' + libMag(d, g) : 'a inscrit le rachat n° ' + n0 + ' au livre de police de ' + libMag(d, g)); tick(2);
+  logA(d, lot ? 'a inscrit un rachat en lot de ' + nb + ' objets (n° ' + n0 + ' à ' + nDer + ', ' + eur(prix).replace(/<[^>]+>/g, '') + ') au livre de police de ' + libEtab(d, g) : 'a inscrit le rachat n° ' + n0 + ' au livre de police de ' + libEtab(d, g)); tick(2);
   closeModal();
   toast((lot ? 'Lot de ' + nb + ' objets inscrit : n° <b>' + esc(n0) + '</b> à <b>' + esc(nDer) + '</b>. Reportez chaque numéro sur son objet ; chacun entre au registre des objets avec sa part du prix.' : 'Rachat n° <b>' + esc(n0) + '</b> inscrit : reportez ce numéro sur l’objet. Il entre au registre des objets, ' + (pro && vpro.fac.tva === 'normal' ? 'en TVA normale.' : 'en TVA sur marge.') + (sig || pro ? '' : ' Joignez le bon signé dès que possible.')) + stockTx, sig || pro ? 'ok' : 'warn');
   render();
@@ -300,10 +300,10 @@ F.lpnew = f => {
    - « Tenu dans PILIQI » : écrit par PILIQI à l'ouverture du livre (date, et qui l'a ouvert) ; ne change plus ;
    - « Déclaration préalable » : le récépissé que la préfecture remet à la société (une seule pour toute la société),
      saisi à l'ouverture de son premier livre ; un nouveau récépissé le remplace, l'ancien reste dans l'historique ;
-   - « Ancien livre papier » : indiqué à l'ouverture quand le magasin tenait un livre papier (sa clôture, où il est rangé),
+   - « Ancien livre papier » : indiqué à l'ouverture quand l’établissement tenait un livre papier (sa clôture, où il est rangé),
      conservé cinq ans après sa clôture.
    Le propriétaire et les administrateurs de toute la société les saisissent, chaque geste au journal d'audit ;
-   le magasin et le cabinet les lisent. */
+   l’établissement et le cabinet les lisent. */
 const CHAMP_DECL = { num: 'N° du récépissé', dt: 'Du', pref: 'Préfecture' };
 function faitsDuLivre(d, g, L, cab, mir) {
   const decl = declDe(d), gere = !cab && !mir && ouvreLesLivres(d);
@@ -312,14 +312,14 @@ function faitsDuLivre(d, g, L, cab, mir) {
   const rangs = [
     ['Tenu dans PILIQI', `depuis le ${fd(L.ouv)}${L.by ? ' · ouvert par ' + esc(L.by) : ''}`],
     ['Déclaration préalable', (decl ? `récépissé n° ${esc(decl.num)} du ${fd(decl.dt)}, ${esc(decl.pref)}${anc.length ? ` <small class="muted">· ${plural(anc.length, 'récépissé précédent', 'récépissés précédents')}</small>` : ''}` : '<span class="lp-manque">récépissé pas encore indiqué</span>') + (decl ? lienRecepisse(d, decl, gere) : '') + lien(decl ? 'Changer' : 'Indiquer', 'lpdecl', decl ? 'Indiquer un nouveau récépissé de la préfecture' : 'Indiquer le récépissé de la déclaration préalable')],
-    ['Ancien livre papier', (L.papier ? `clos le ${fd(L.papier)}, conservé jusqu’au ${fd(plusAns(L.papier, 5))}${L.papLieu ? ' · ' + esc(L.papLieu) : ''}` : 'aucun : le magasin n’en tenait pas avant PILIQI') + (L.papHist && L.papHist.length ? ` <small class="muted">· modifié le ${fd(L.papHist[L.papHist.length - 1].at.slice(0, 10))} par ${esc(L.papHist[L.papHist.length - 1].par)}</small>` : '') + lien(L.papier ? 'Modifier' : 'Indiquer', 'lppap', 'L’ancien livre papier de ce magasin')],
+    ['Ancien livre papier', (L.papier ? `clos le ${fd(L.papier)}, conservé jusqu’au ${fd(plusAns(L.papier, 5))}${L.papLieu ? ' · ' + esc(L.papLieu) : ''}` : 'aucun : l’établissement n’en tenait pas avant PILIQI') + (L.papHist && L.papHist.length ? ` <small class="muted">· modifié le ${fd(L.papHist[L.papHist.length - 1].at.slice(0, 10))} par ${esc(L.papHist[L.papHist.length - 1].par)}</small>` : '') + lien(L.papier ? 'Modifier' : 'Indiquer', 'lppap', 'L’ancien livre papier de cet établissement')],
   ];
   if (L.st === 'clos') rangs.push(['Clos', `le ${fd(L.clos)} : ses lignes sont conservées dix ans après leur inscription, jusqu’au ${fd(finConservation(d, g))}`]);
   return `<dl class="lp-faits">${rangs.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>
     <details class="lp-comment"><summary>${ic('info', 14)} D’où viennent ces informations ?</summary><ul>
-      <li><b>Tenu dans PILIQI</b> : PILIQI l’écrit seul quand le propriétaire ou un administrateur de toute la société ouvre le livre de ce magasin (« Ouvrir un livre »). Cette date ne change plus : les rachats d’avant sont dans l’ancien livre papier.</li>
+      <li><b>Tenu dans PILIQI</b> : PILIQI l’écrit seul quand le propriétaire ou un administrateur de toute la société ouvre le livre de cet établissement (« Ouvrir un livre »). Cette date ne change plus : les rachats d’avant sont dans l’ancien livre papier.</li>
       <li><b>Déclaration préalable</b> : avant le premier rachat, la société déclare son activité de revendeur d’objets mobiliers à la préfecture de son établissement principal (à Paris, la préfecture de police), en ligne ou par le formulaire cerfa n° 11733*02. La préfecture lui remet un récépissé : son numéro, sa date et la préfecture se saisissent une seule fois pour toute la société, à l’ouverture de son premier livre. Le récépissé lui-même (PDF ou photo) se joint aussi : on le garde, on le revoit et on l’imprime quand il faut le montrer. Si la préfecture remet un nouveau récépissé, on le saisit par « Changer » ; l’ancien, avec son fichier, reste dans l’historique.</li>
-      <li><b>Ancien livre papier</b> : si le magasin tenait un livre papier avant PILIQI, on indique à l’ouverture le jour de sa clôture (sa dernière ligne) et l’endroit où il est rangé. Il se garde cinq ans après sa clôture et se présente aux autorités comme celui-ci.</li>
+      <li><b>Ancien livre papier</b> : si l’établissement tenait un livre papier avant PILIQI, on indique à l’ouverture le jour de sa clôture (sa dernière ligne) et l’endroit où il est rangé. Il se garde cinq ans après sa clôture et se présente aux autorités comme celui-ci.</li>
       <li>Seuls le propriétaire et les administrateurs de toute la société saisissent ces informations ; chaque saisie est inscrite au journal d’audit. Le responsable, les vendeurs et le cabinet les lisent.</li>
     </ul></details>`;
 }
@@ -328,7 +328,7 @@ A.lpdecl = ds => {
   const d = ds.d; if (!ouvreLesLivres(d)) return toast('Seuls le propriétaire et les administrateurs de toute la société indiquent la déclaration préalable.', 'warn');
   const decl = declDe(d), anc = (decl && decl.hist) || [];
   openModal(decl ? 'Changer le récépissé de la déclaration préalable' : 'Indiquer la déclaration préalable', `<form data-f="lpdecl" id="f-lpdecl" class="stack" novalidate><input type="hidden" name="d" value="${d}">
-    <p class="fi-desc">Une seule déclaration pour toute la société, faite à la préfecture de son établissement principal (à Paris, la préfecture de police), en ligne ou par le formulaire cerfa n° 11733*02. Indiquez le récépissé reçu : il vaut pour les livres de tous ses magasins.</p>
+    <p class="fi-desc">Une seule déclaration pour toute la société, faite à la préfecture de son établissement principal (à Paris, la préfecture de police), en ligne ou par le formulaire cerfa n° 11733*02. Indiquez le récépissé reçu : il vaut pour les livres de tous ses établissements.</p>
     ${decl ? `<p class="muted small">${ic('check', 14)} Récépissé actuel : n° ${esc(decl.num)} du ${fd(decl.dt)}, ${esc(decl.pref)}${decl.by ? ` · indiqué par ${esc(decl.by)}` : ''}.</p>` : ''}
     <div class="fgrid"><label class="fl"><span>${CHAMP_DECL.num}</span><input name="rnum" required maxlength="60" value=""></label><label class="fl sm"><span>${CHAMP_DECL.dt}</span><input type="date" name="rdt" required max="${TODAY}"></label></div>
     <label class="fl"><span>${CHAMP_DECL.pref}</span><input name="rpref" required maxlength="120" placeholder="Préfecture de …" value="${esc(decl ? decl.pref : '')}"></label>
@@ -353,12 +353,12 @@ F.lpdecl = f => {
   const hist = avant ? [...(avant.hist || []), { num: avant.num, dt: avant.dt, pref: avant.pref, fin: TODAY, par: PER[S.per].n, motif, piece: avant.piece || null }] : [];
   S.decl[d] = { num, dt, pref, by: PER[S.per].n, at: stamp(), hist, piece: pj || (motif === 'erreur' && avant && avant.piece) || null };
   logA(d, avant ? 'a changé le récépissé de la déclaration préalable (n° ' + avant.num + ' → n° ' + num + ', ' + (motif === 'erreur' ? 'erreur de saisie corrigée' : 'nouveau récépissé') + ')' : 'a indiqué le récépissé de la déclaration préalable n° ' + num); tick(1);
-  closeModal(); toast(avant ? 'Récépissé changé : l’ancien reste dans l’historique.' : 'Déclaration préalable indiquée : elle vaut pour les livres de tous les magasins.', 'ok'); render();
+  closeModal(); toast(avant ? 'Récépissé changé : l’ancien reste dans l’historique.' : 'Déclaration préalable indiquée : elle vaut pour les livres de tous les établissements.', 'ok'); render();
 };
-/* « Indiquer » ou « Modifier » l'ancien livre papier d'un magasin */
-const champsDuLivrePapier = (avait, dt, lieu, max) => `<fieldset class="lp-pap"><legend>Ancien livre papier de ce magasin</legend>
-  <label class="lp-ck"><input type="checkbox" name="pap" value="1" data-c="lppapck"${avait ? ' checked' : ''}> Ce magasin tenait un livre de police papier avant PILIQI</label>
-  <div data-lp-pap${avait ? '' : ' hidden'}><div class="fgrid"><label class="fl sm"><span>Clos le</span><input type="date" name="papdt" max="${max}" value="${esc(dt || '')}" data-i="lppapdt"></label><label class="fl"><span>Où il est rangé</span><input name="paplieu" maxlength="120" value="${esc(lieu || '')}" placeholder="Ex. : au magasin, armoire fermée du bureau"></label></div>
+/* « Indiquer » ou « Modifier » l'ancien livre papier d'un établissement */
+const champsDuLivrePapier = (avait, dt, lieu, max) => `<fieldset class="lp-pap"><legend>Ancien livre papier de cet établissement</legend>
+  <label class="lp-ck"><input type="checkbox" name="pap" value="1" data-c="lppapck"${avait ? ' checked' : ''}> Cet établissement tenait un livre de police papier avant PILIQI</label>
+  <div data-lp-pap${avait ? '' : ' hidden'}><div class="fgrid"><label class="fl sm"><span>Clos le</span><input type="date" name="papdt" max="${max}" value="${esc(dt || '')}" data-i="lppapdt"></label><label class="fl"><span>Où il est rangé</span><input name="paplieu" maxlength="120" value="${esc(lieu || '')}" placeholder="Ex. : à l’établissement, armoire fermée du bureau"></label></div>
   <p class="muted small" data-lp-papfin>${dt ? 'Il se garde jusqu’au ' + fd(plusAns(dt, 5)) + ', cinq ans après sa clôture, et se présente aux autorités comme le livre de PILIQI.' : 'Il se garde cinq ans après sa clôture et se présente aux autorités comme le livre de PILIQI.'}</p></div></fieldset>`;
 CH.lppapck = el => { const box = el.closest('fieldset').querySelector('[data-lp-pap]'); if (box) box.hidden = !el.checked; };
 I.lppapdt = el => { const p = el.closest('fieldset').querySelector('[data-lp-papfin]'); if (p) p.textContent = /^\d{4}-\d{2}-\d{2}$/.test(el.value) ? 'Il se garde jusqu’au ' + fd(plusAns(el.value, 5)) + ', cinq ans après sa clôture, et se présente aux autorités comme le livre de PILIQI.' : 'Il se garde cinq ans après sa clôture et se présente aux autorités comme le livre de PILIQI.'; };
@@ -372,8 +372,8 @@ function lireLeLivrePapier(f, max) {
 }
 A.lppap = ds => {
   const d = ds.d, L = livreDe(d, ds.g); if (!L || !ouvreLesLivres(d)) return toast('Seuls le propriétaire et les administrateurs de toute la société renseignent l’ancien livre papier.', 'warn');
-  openModal('Ancien livre papier · ' + esc(libMag(d, ds.g)), `<form data-f="lppap" id="f-lppap" class="stack" novalidate><input type="hidden" name="d" value="${d}"><input type="hidden" name="g" value="${ds.g}">
-    <p class="fi-desc">Les rachats inscrits avant le ${fd(L.ouv)} sont dans l’ancien livre papier du magasin, s’il en tenait un. Il n’entre pas dans PILIQI : on note seulement sa clôture et l’endroit où il est rangé, pour le retrouver le jour d’un contrôle.</p>
+  openModal('Ancien livre papier · ' + esc(libEtab(d, ds.g)), `<form data-f="lppap" id="f-lppap" class="stack" novalidate><input type="hidden" name="d" value="${d}"><input type="hidden" name="g" value="${ds.g}">
+    <p class="fi-desc">Les rachats inscrits avant le ${fd(L.ouv)} sont dans l’ancien livre papier de l’établissement, s’il en tenait un. Il n’entre pas dans PILIQI : on note seulement sa clôture et l’endroit où il est rangé, pour le retrouver le jour d’un contrôle.</p>
     ${champsDuLivrePapier(!!L.papier, L.papier, L.papLieu, L.ouv)}
     ${L.papHist && L.papHist.length ? `<div><p class="muted small" style="margin:0 0 6px">Avant</p><ul class="lp-hist">${L.papHist.slice().reverse().map(x => `<li>${x.papier ? 'clos le ' + fd(x.papier) + (x.papLieu ? ', ' + esc(x.papLieu) : '') : 'aucun livre papier'} · changé le ${fd(x.at.slice(0, 10))} par ${esc(x.par)}</li>`).join('')}</ul></div>` : ''}
     <p class="muted small">${ic('shield', 14)} Chaque changement est inscrit au journal d’audit ; l’ancienne valeur reste visible ici.</p></form>`,
@@ -385,21 +385,21 @@ F.lppap = f => {
   if ((L.papier || null) === r.papier && (L.papLieu || '') === r.papLieu) return toast('Rien n’a changé.', 'info');
   L.papHist = [...(L.papHist || []), { papier: L.papier || null, papLieu: L.papLieu || '', at: stamp(), par: PER[S.per].n }];
   L.papier = r.papier; L.papLieu = r.papLieu;
-  logA(d, r.papier ? 'a indiqué l’ancien livre papier de ' + libMag(d, g) + ' (clos le ' + fd(r.papier) + ')' : 'a indiqué que ' + libMag(d, g) + ' ne tenait pas de livre papier'); tick(1);
+  logA(d, r.papier ? 'a indiqué l’ancien livre papier de ' + libEtab(d, g) + ' (clos le ' + fd(r.papier) + ')' : 'a indiqué que ' + libEtab(d, g) + ' ne tenait pas de livre papier'); tick(1);
   closeModal(); toast('Ancien livre papier enregistré.', 'ok'); render();
 };
 A.lpouvrir = ds => {
   const d = ds.d; if (!ouvreLesLivres(d)) return toast('Seuls le propriétaire et les administrateurs de toute la société ouvrent un livre.', 'warn');
-  const libres = magasinsDe(d).filter(m => !livreDe(d, m[0])); if (!libres.length) return toast('Chaque magasin a déjà son livre de police.', 'info');
+  const libres = etablissementsDe(d).filter(m => !livreDe(d, m[0])); if (!libres.length) return toast('Chaque établissement a déjà son livre de police.', 'info');
   const decl = declDe(d);
   openModal('Ouvrir un livre de police', `<form data-f="lpouvrir" id="f-lpouvrir" class="stack" novalidate><input type="hidden" name="d" value="${d}">
-    <label class="fl"><span>Magasin</span><select name="g">${libres.map(m => `<option value="${m[0]}"${m[0] === ds.g ? ' selected' : ''}>${esc(m[1])}</option>`).join('')}</select></label>
+    <label class="fl"><span>Établissement</span><select name="g">${libres.map(m => `<option value="${m[0]}"${m[0] === ds.g ? ' selected' : ''}>${esc(m[1])}</option>`).join('')}</select></label>
     ${decl ? `<p class="muted small">${ic('check', 14)} Déclaration préalable de la société : récépissé n° ${esc(decl.num)} du ${fd(decl.dt)}, ${esc(decl.pref)}.</p>`
       : `<p class="fi-desc">Avant le premier rachat, la société déclare son activité à la préfecture de son établissement principal (formulaire cerfa n° 11733). Indiquez le récépissé reçu.</p>
       <div class="fgrid"><label class="fl"><span>N° du récépissé</span><input name="rnum" required></label><label class="fl sm"><span>Du</span><input type="date" name="rdt" required max="${TODAY}"></label></div>
       <label class="fl"><span>Préfecture</span><input name="rpref" required placeholder="Préfecture de …"></label>${champRecepisse(null)}`}
     ${champsDuLivrePapier(false, '', '', TODAY)}
-    <p class="muted small">${ic('book', 14)} Un livre par magasin ouvert au public. Tenu dans PILIQI, il ne demande ni cote ni paraphe : ses lignes ne se modifient plus et toute correction s’ajoute en mention datée. Il commence aujourd’hui, le ${fd(TODAY)}, au nom de ${esc(PER[S.per].n)}.</p></form>`,
+    <p class="muted small">${ic('book', 14)} Un livre par établissement ouvert au public. Tenu dans PILIQI, il ne demande ni cote ni paraphe : ses lignes ne se modifient plus et toute correction s’ajoute en mention datée. Il commence aujourd’hui, le ${fd(TODAY)}, au nom de ${esc(PER[S.per].n)}.</p></form>`,
     btn('Annuler', 'mclose', {}, 'q') + `<button class="b p" type="submit" form="f-lpouvrir">${ic('book', 16)}Ouvrir le livre</button>`);
 };
 F.lpouvrir = f => {
@@ -414,17 +414,17 @@ F.lpouvrir = f => {
   if (!declDe(d)) { S.decl[d] = { num: f.get('rnum').trim(), dt: f.get('rdt'), pref: f.get('rpref').trim(), by: PER[S.per].n, at: stamp(), hist: [], piece: pj || null }; logA(d, 'a indiqué le récépissé de la déclaration préalable n° ' + S.decl[d].num); }
   livresDe(d).push({ mg: g, ouv: TODAY, by: PER[S.per].n, st: 'ouvert', papier: pap.papier, papLieu: pap.papLieu });
   S.lpSel = S.lpSel || {}; S.lpSel[d] = g;
-  logA(d, 'a ouvert le livre de police de ' + libMag(d, g)); tick(1);
-  closeModal(); toast('Livre de police de ' + esc(libMag(d, g)) + ' ouvert : le magasin peut inscrire ses rachats.', 'ok'); render();
+  logA(d, 'a ouvert le livre de police de ' + libEtab(d, g)); tick(1);
+  closeModal(); toast('Livre de police de ' + esc(libEtab(d, g)) + ' ouvert : l’établissement peut inscrire ses rachats.', 'ok'); render();
 };
 A.lpclore = ds => {
   if (!clotLesLivres(ds.d)) return toast('Seul le propriétaire clôt un livre de police.', 'warn');
-  openModal('Clore le livre de police', `<form data-f="lpclore" id="f-lpclore" class="stack"><input type="hidden" name="d" value="${ds.d}"><input type="hidden" name="g" value="${ds.g}"><p>Le livre de <b>${esc(libMag(ds.d, ds.g))}</b> ne recevra plus de rachat. Il reste consultable : chaque ligne est conservée dix ans après son inscription, jusqu’au ${fd(finConservation(ds.d, ds.g))} pour la dernière.</p><p class="muted small">À faire quand le magasin ferme ou cesse les rachats. Rien n’est effacé.</p></form>`,
+  openModal('Clore le livre de police', `<form data-f="lpclore" id="f-lpclore" class="stack"><input type="hidden" name="d" value="${ds.d}"><input type="hidden" name="g" value="${ds.g}"><p>Le livre de <b>${esc(libEtab(ds.d, ds.g))}</b> ne recevra plus de rachat. Il reste consultable : chaque ligne est conservée dix ans après son inscription, jusqu’au ${fd(finConservation(ds.d, ds.g))} pour la dernière.</p><p class="muted small">À faire quand l’établissement ferme ou cesse les rachats. Rien n’est effacé.</p></form>`,
     btn('Annuler', 'mclose', {}, 'q') + `<button class="b p" type="submit" form="f-lpclore">Clore le livre</button>`);
 };
 F.lpclore = f => {
   const d = f.get('d'), g = f.get('g'), L = livreDe(d, g); if (!L || !clotLesLivres(d)) { closeModal(); return; }
-  L.st = 'clos'; L.clos = TODAY; logA(d, 'a clos le livre de police de ' + libMag(d, g)); tick(1);
+  L.st = 'clos'; L.clos = TODAY; logA(d, 'a clos le livre de police de ' + libEtab(d, g)); tick(1);
   closeModal(); toast('Livre clos : conservé jusqu’au ' + fd(finConservation(d, g)) + ', dix ans après la dernière inscription', 'ok'); render();
 };
 A.lppres = ds => presenterLeLivre(ds.d, ds.g);
@@ -438,28 +438,28 @@ F.lpid = f => {
   render();
 };
 
-/* ------------------------------------------------------------------ dans l'espace d'un magasin : le livre de CE magasin, pour qui y inscrit les rachats
-   (le responsable du magasin, un vendeur que la société autorise, le propriétaire et les administrateurs) */
+/* ------------------------------------------------------------------ dans l'espace d'un établissement : le livre de Cet établissement, pour qui y inscrit les rachats
+   (le responsable de l’établissement, un vendeur que la société autorise, le propriétaire et les administrateurs) */
 Object.assign(ICONS, { 'h-book-open': '<path d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25"/>' });
-const livreAuMagasin = (d, g) => !!d && !estCab() && isSoc() && rachete(d) && magsVus(d).some(m => m[0] === g) && inscritDansLeLivre(d, g);
-const sideMagAvantLivre = sideMag;
-sideMag = function (r) {
-  const h = sideMagAvantLivre(r), d = (PER[S.per] || {}).d, g = r.g;
-  if (!livreAuMagasin(d, g)) return h;
+const livreAuEtablissement = (d, g) => !!d && !estCab() && isSoc() && rachete(d) && etabsVus(d).some(m => m[0] === g) && inscritDansLeLivre(d, g);
+const sideEtabAvantLivre = sideEtab;
+sideEtab = function (r) {
+  const h = sideEtabAvantLivre(r), d = (PER[S.per] || {}).d, g = r.g;
+  if (!livreAuEtablissement(d, g)) return h;
   const item = `<div class="ng">Occasions</div>` + fiNav('Livre de police', 'book-open', { v: 'm', g, t: 'police' }, r);
   const i = h.indexOf('<div class="ng">Paramètres</div>');
   return i < 0 ? h + item : h.slice(0, i) + item + h.slice(i);
 };
-const viewMagAvantLivre = viewMag;
-viewMag = function (r) {
-  if (r.t !== 'police' || estCab()) return viewMagAvantLivre(r);
+const viewEtabAvantLivre = viewEtab;
+viewEtab = function (r) {
+  if (r.t !== 'police' || estCab()) return viewEtabAvantLivre(r);
   const d = (PER[S.per] || {}).d, g = r.g;
-  if (!livreAuMagasin(d, g)) return fi403();
-  return fiPage('Livre de police', `<div class="lp-mag" data-livre-du-magasin="${g}">${lpView(d, (S.lpx || {})[d] || [], 'soc', false, false, g)}</div>`,
+  if (!livreAuEtablissement(d, g)) return fi403();
+  return fiPage('Livre de police', `<div class="lp-etab" data-livre-du-etablissement="${g}">${lpView(d, (S.lpx || {})[d] || [], 'soc', false, false, g)}</div>`,
     { sub: 'Inscrivez chaque rachat à un particulier au moment où il a lieu, avec sa pièce d’identité.' });
 };
 /* ------------------------------------------------------------------ le bon de rachat
-   Préparé à partir du formulaire (ou de la ligne inscrite) : le magasin l'imprime, le vendeur le signe,
+   Préparé à partir du formulaire (ou de la ligne inscrite) : l’établissement l'imprime, le vendeur le signe,
    puis sa photo ou son PDF est joint à la ligne. Une seule pièce pour un lot. Rien ne s'efface :
    un bon joint plus tard s'ajoute en mention datée. */
 Object.assign(ICONS, { 'h-printer': '<path d="M6.72 13.829c-.24.03-.48.062-.72.096m.72-.096a42.415 42.415 0 0 1 10.56 0m-10.56 0L6.34 18m10.94-4.171c.24.03.48.062.72.096m-.72-.096L17.66 18m0 0 .229 2.523a1.125 1.125 0 0 1-1.12 1.227H7.231c-.662 0-1.18-.568-1.12-1.227L6.34 18m11.318 0h1.091A2.25 2.25 0 0 0 21 15.75V9.456c0-1.081-.768-2.015-1.837-2.175a48.055 48.055 0 0 0-1.913-.247M6.34 18H5.25A2.25 2.25 0 0 1 3 15.75V9.456c0-1.081.768-2.015 1.837-2.175a48.041 48.041 0 0 1 1.913-.247m10.5 0a48.536 48.536 0 0 0-10.5 0m10.5 0V3.375c0-.621-.504-1.125-1.125-1.125h-8.25c-.621 0-1.125.504-1.125 1.125v3.659M18 10.5h.008v.008H18V10.5Zm-3 0h.008v.008H15V10.5Z"/>' });
@@ -473,15 +473,15 @@ function bonHtml(b) {
   const nums = lot ? `n° ${esc(b.objets[0].n)} à ${esc(b.objets[b.objets.length - 1].n)}` : `n° ${esc(b.objets[0].n)}`;
   const pid = b.pid && (b.pid.num || b.pid.nat) ? `${esc(b.pid.nat)} n° ${aRemplir(b.pid.num)}, délivrée le ${b.pid.dt ? fd(b.pid.dt) : aRemplir('')} par ${aRemplir(b.pid.aut)}` : aRemplir('');
   return `<article class="lp-bonp" aria-label="Bon de rachat">
-    <header><div><b>Bon de rachat</b><span>${lot ? 'Lot de ' + b.objets.length + ' objets · ' : ''}${nums} au livre de police</span></div><div class="lp-bonp-soc"><b>${esc(D.nom || '')}</b><span>${esc(libMag(b.d, b.g))}${D.siren ? ' · SIREN ' + esc(D.siren) : ''}</span></div></header>
+    <header><div><b>Bon de rachat</b><span>${lot ? 'Lot de ' + b.objets.length + ' objets · ' : ''}${nums} au livre de police</span></div><div class="lp-bonp-soc"><b>${esc(D.nom || '')}</b><span>${esc(libEtab(b.d, b.g))}${D.siren ? ' · SIREN ' + esc(D.siren) : ''}</span></div></header>
     <p class="lp-bonp-dt">Le ${fd(b.dt)} à ${esc(b.h)}</p>
     <h4>Le vendeur</h4>
     <dl><div><dt>Nom et prénoms</dt><dd>${aRemplir([b.vend.nom, b.vend.pre].filter(Boolean).join(' '))}</dd></div><div><dt>Qualité</dt><dd>${aRemplir(b.vend.qual)}</dd></div><div><dt>Domicile</dt><dd>${aRemplir(b.vend.dom)}</dd></div><div><dt>Pièce d’identité</dt><dd>${pid}</dd></div></dl>
     <h4>${lot ? 'Les objets' : 'L’objet'}</h4>
     <table><thead><tr><th>N° d’ordre</th><th>Objet</th><th>IMEI ou n° de série</th><th>État</th><th class="num">Prix</th></tr></thead><tbody>${b.objets.map(o => `<tr><td class="mono">${esc(o.n)}</td><td>${aRemplir(o.obj)}</td><td${o.sans ? '' : ' class="mono"'}>${o.sans ? '<span class="lp-bonp-ill">Illisible (hors service)</span>' : aRemplir(o.ser)}</td><td>${o.etat ? esc(o.etat) : '—'}${o.ph ? `<small class="blk lp-bonp-ph">${plur(o.ph, 'photo jointe', 'photos jointes')}</small>` : ''}</td><td class="num">${o.prix > 0 ? eur(o.prix) : aRemplir('')}</td></tr>`).join('')}</tbody></table>
     <p class="lp-bonp-tot">${lot ? 'Prix total du lot' : 'Prix'} : <b>${b.prix > 0 ? eur(b.prix) : aRemplir('')}</b>, payé ${PAY_BON[b.pay] || ''}.${b.prov ? ' Provenance déclarée : ' + esc(b.prov) + '.' : ''}</p>
-    <p class="lp-bonp-att">Le vendeur certifie être propriétaire ${lot ? 'de ces objets' : 'de cet objet'}, qu’${lot ? 'ils ne sont' : 'il n’est'} ni volé${lot ? 's' : ''}, ni gagé${lot ? 's' : ''}, ni loué${lot ? 's' : ''}, et ${lot ? 'les' : 'le'} céder au magasin au prix indiqué.${b.objets.some(o => o.hs) ? (lot ? ' Les objets hors service sont achetés en l’état.' : ' L’objet, hors service, est acheté en l’état.') : ''}</p>
-    <footer><div><span>Signature du vendeur</span><i></i></div><div><span>Pour le magasin : ${esc(b.par || '')}</span><i></i></div></footer>
+    <p class="lp-bonp-att">Le vendeur certifie être propriétaire ${lot ? 'de ces objets' : 'de cet objet'}, qu’${lot ? 'ils ne sont' : 'il n’est'} ni volé${lot ? 's' : ''}, ni gagé${lot ? 's' : ''}, ni loué${lot ? 's' : ''}, et ${lot ? 'les' : 'le'} céder à l’établissement au prix indiqué.${b.objets.some(o => o.hs) ? (lot ? ' Les objets hors service sont achetés en l’état.' : ' L’objet, hors service, est acheté en l’état.') : ''}</p>
+    <footer><div><span>Signature du vendeur</span><i></i></div><div><span>Pour l’établissement : ${esc(b.par || '')}</span><i></i></div></footer>
     ${annexePhotos(b.objets, lot)}
     <small>Identité relevée pour le livre de police (art. R. 321-3 du code pénal). Données visibles par la société et son cabinet, conservées dix ans, puis effacées.</small>
   </article>`;
@@ -539,7 +539,7 @@ A.lpbon = ds => {
 /* joindre plus tard un bon signé : une mention datée, la ligne d'origine reste telle quelle */
 A.lpbonadd = ds => {
   const y = ((S.lpx || {})[ds.d] || []).find(z => z.n === ds.n); if (!y || y.bon) return;
-  if (estCab() || !inscritDansLeLivre(ds.d, y.mg)) return toast('Seul le magasin qui a fait le rachat joint son bon signé.', 'warn');
+  if (estCab() || !inscritDansLeLivre(ds.d, y.mg)) return toast('Seul l’établissement qui a fait le rachat joint son bon signé.', 'warn');
   const Y = lignesDuRachat(ds.d, y);
   openModal('Joindre le bon de rachat signé', `<form data-f="lpbonadd" id="f-lpbonadd" class="stack" novalidate><input type="hidden" name="d" value="${ds.d}"><input type="hidden" name="n" value="${esc(y.n)}">
     ${lpRowMini(y)}${y.lot ? `<p class="muted small">${hi('cube', 14)} Lot de ${y.lot.nb} objets : le bon vaut pour les ${Y.length} lignes (n° ${esc(y.lot.de)} à ${esc(y.lot.a)}).</p>` : ''}
@@ -557,7 +557,7 @@ F.lpbonadd = f => {
   const at = stamp(), by = PER[S.per] ? PER[S.per].n : S.per, Y = lignesDuRachat(d, y);
   Y.forEach(z => { z.bon = { f: nom, at, by }; z.sig = 1; z.compl = (z.compl || []).concat({ at, by, tx: 'bon de rachat signé joint (' + nom + ')' }); });
   /* la facture d'achat créée par l'inscription reçoit le bon signé comme pièce */
-  const Mb = magData(d, y.mg), ach = y.ach && Mb.achats.find(a => a.id === y.ach); if (ach && !ach.piece) { ach.piece = nom; garderLeMagasin(d, y.mg, Mb); }
+  const Mb = etabData(d, y.mg), ach = y.ach && Mb.achats.find(a => a.id === y.ach); if (ach && !ach.piece) { ach.piece = nom; garderLeEtablissement(d, y.mg, Mb); }
   notify('cab:' + d, by + ' a joint le bon de rachat signé ' + (y.lot ? 'du lot n° ' + y.lot.de + ' à ' + y.lot.a : 'du rachat n° ' + y.n), { v: 'dos', d, t: 'stock', x: 'lp' });
   logA(d, 'a joint le bon de rachat signé ' + (y.lot ? 'du lot n° ' + y.lot.de + ' à ' + y.lot.a : 'du rachat n° ' + y.n) + ' au livre de police'); tick(1);
   closeModal(); toast('Bon signé joint en mention datée : la ligne d’origine reste visible.', 'ok'); render();
@@ -598,7 +598,7 @@ function actionsObjet(d, y, peut) {
 }
 A.lpnumadd = ds => {
   const y = ((S.lpx || {})[ds.d] || []).find(z => z.n === ds.n); if (!y || numeroDe(y)) return;
-  if (estCab() || !inscritDansLeLivre(ds.d, y.mg)) return toast('Seul le magasin qui a fait le rachat complète sa ligne.', 'warn');
+  if (estCab() || !inscritDansLeLivre(ds.d, y.mg)) return toast('Seul l’établissement qui a fait le rachat complète sa ligne.', 'warn');
   openModal('Ajouter le numéro de l’objet', `<form data-f="lpnumadd" id="f-lpnumadd" class="stack" novalidate><input type="hidden" name="d" value="${ds.d}"><input type="hidden" name="n" value="${esc(y.n)}">
     ${lpRowMini(y)}
     <label class="fl"><span>IMEI ou numéro de série</span><input name="ser" required inputmode="numeric" placeholder="15 chiffres pour un IMEI (*#06#)" autocomplete="off"></label>
@@ -664,7 +664,7 @@ A.lpph = ds => {
 };
 A.lpphadd = ds => {
   const y = ((S.lpx || {})[ds.d] || []).find(z => z.n === ds.n); if (!y) return;
-  if (estCab() || !inscritDansLeLivre(ds.d, y.mg)) return toast('Seul le magasin qui a fait le rachat ajoute des photos à sa ligne.', 'warn');
+  if (estCab() || !inscritDansLeLivre(ds.d, y.mg)) return toast('Seul l’établissement qui a fait le rachat ajoute des photos à sa ligne.', 'warn');
   openModal('Ajouter des photos de l’objet', `<form data-f="lpphadd" id="f-lpphadd" class="stack" novalidate><input type="hidden" name="d" value="${ds.d}"><input type="hidden" name="n" value="${esc(y.n)}">
     ${lpRowMini(y)}${champPhotos(!!(y.hs || !numeroDe(y)))}
     <p class="muted small">${ic('shield', 14)} Les photos s’ajoutent en mention datée : la ligne d’origine ne change pas.</p></form>`,
@@ -691,15 +691,15 @@ F.lpphadd = f => {
 const AIDE_PRO = 'Un professionnel vend avec une facture : saisissez-la d’abord dans « Factures d’achat », avec une ligne « Lot d’occasion » (sa description et son total, même sans le nombre d’objets), validez-la, puis choisissez-la ici. Chaque objet inscrit y prend sa part du prix et entre en stock, une seule fois. Elle remplace la pièce d’identité et le bon de rachat.';
 const AIDE_TVA_PRO = 'Pas de TVA sur la facture (le vendeur applique le régime de la marge) : l’objet se revend sur la marge. TVA facturée : elle se déduit, et l’objet se revend en TVA normale.';
 const sansPieceLp = y => !(y.v && (y.v.pid || y.v.pro));
-const magDuLivre = (d, g) => magData(d, g);
+const etabDuLivre = (d, g) => etabData(d, g);
 const choixVendeur = () => `<div class="lp-seg" role="radiogroup" aria-label="Le vendeur est">${[['part', 'Particulier'], ['pro', 'Professionnel']].map(([v, l], i) => `<label class="lp-segi${i ? '' : ' on'}"><input type="radio" name="vq" value="${v}"${i ? '' : ' checked'} data-c="lpvq">${l}</label>`).join('')}${bulleInfo(AIDE_PRO, 'un vendeur professionnel')}</div>`;
 /* les lots à inscrire d'un fournisseur : une facture d'achat validée, sa ligne de lot, ce qui reste à inscrire */
 function optionsFactures(d, g, four) {
-  const M = magDuLivre(d, g);
+  const M = etabDuLivre(d, g);
   return lotsAInscrire(M, four).sort((u, v) => (v.a.date || '').localeCompare(u.a.date || '')).map(({ a, l }) => `<option value="${esc(a.id + '|' + l.k)}" data-reste="${resteDuLot(l)}" data-tva="${l.t ? 'normal' : 'marge'}">${esc(a.num)} · n° ${esc(a.numF)} du ${fd(a.date)} · ${esc(l.nom)} · reste ${enEuros(resteDuLot(l))}${l.t ? '' : ' (sans TVA)'}</option>`).join('');
 }
 function blocPro(d, g) {
-  const M = magDuLivre(d, g), avec = new Set(lotsAInscrire(M).map(x => x.a.four)), F_ = M.fours.filter(x => !x.arch && avec.has(x.id));
+  const M = etabDuLivre(d, g), avec = new Set(lotsAInscrire(M).map(x => x.a.four)), F_ = M.fours.filter(x => !x.arch && avec.has(x.id));
   if (!F_.length) return `<div class="lp-pro" data-lp-pro hidden data-d="${d}" data-g="${g}"><p class="lp-provide">${ic('warn', 14)}<span>Aucune facture d’achat n’a de lot à inscrire. Saisissez d’abord la facture du professionnel dans « Factures d’achat », avec une ligne « Lot d’occasion », validez-la, puis inscrivez le lot ici.</span></p></div>`;
   return `<div class="lp-pro" data-lp-pro hidden data-d="${d}" data-g="${g}">
     <label class="fl"><span>Fournisseur</span><select name="four" data-c="lpfour">${F_.map(x => `<option value="${esc(x.id)}">${esc(x.nom)}</option>`).join('')}</select></label>
@@ -739,7 +739,7 @@ CH.lpfmode = el => {
 };
 /* lit le vendeur professionnel : un message si quelque chose manque, sinon le vendeur, sa facture et le fournisseur à créer */
 function vendeurPro(f, d, g) {
-  const v = k => (f.get(k) || '').toString().trim(), M = magDuLivre(d, g), four = M.fours.find(x => x.id === v('four'));
+  const v = k => (f.get(k) || '').toString().trim(), M = etabDuLivre(d, g), four = M.fours.find(x => x.id === v('four'));
   if (!four) return 'Saisissez d’abord la facture d’achat du lot dans « Factures d’achat », validez-la, puis choisissez-la ici.';
   const rp = representantDu(f);
   if (typeof rp === 'string') return rp;
@@ -750,7 +750,7 @@ function vendeurPro(f, d, g) {
 }
 /* à l'inscription : le fournisseur créé rejoint « Fournisseurs » ; la facture liée sait quelles lignes du livre elle couvre */
 function inscrireLePro(d, g, vpro, n0, nDer) {
-  const M = magDuLivre(d, g);
+  const M = etabDuLivre(d, g);
   if (vpro.creer && !M.fours.some(x => x.id === vpro.creer.id)) M.fours.push(vpro.creer);
   if (vpro.fac.mode === 'lien') { const a = M.achats.find(x => x.id === vpro.fac.ach); if (a) a.livre = (a.livre || []).concat({ de: n0, a: nDer, mg: g }); }
 }
@@ -837,7 +837,7 @@ function ficheRachat(d, y) {
     : L('Bon signé', ko('Manquant'));
   const qui = (PER[S.per] || {}).n || '';
   return `<article class="lp-bonp lp-fiche" aria-label="Fiche du rachat">
-    <header><div><b>Fiche du rachat</b><span>${lot ? 'Lot de ' + Y.length + ' objets · ' : ''}${nums} au livre de police</span></div><div class="lp-bonp-soc"><b>${esc(D.nom || '')}</b><span>${esc(libMag(d, y.mg))}${D.siren ? ' · SIREN ' + esc(D.siren) : ''}</span></div></header>
+    <header><div><b>Fiche du rachat</b><span>${lot ? 'Lot de ' + Y.length + ' objets · ' : ''}${nums} au livre de police</span></div><div class="lp-bonp-soc"><b>${esc(D.nom || '')}</b><span>${esc(libEtab(d, y.mg))}${D.siren ? ' · SIREN ' + esc(D.siren) : ''}</span></div></header>
     <p class="lp-bonp-dt">Inscrit le ${fd(y.dt)}${y.h ? ' à ' + esc(y.h) : ''}${y.by ? ' par ' + esc(y.by) : ''}</p>
     <h4>Le vendeur</h4><dl>${vend}</dl>
     <h4>${lot ? 'Les objets' : 'L’objet'}</h4>${Y.map(objet).join('')}
@@ -899,10 +899,10 @@ F.lpdeclpj = f => {
 };
 function recepisseHtml(d, decl) {
   const D = DOS[d] || {}, P = decl.piece || {}, url = RECEP_VUS[P.f], image = url && IMAGE_VUE.test(P.f || '');
-  const livres = livresDe(d).map(l => libMag(d, l.mg) + (l.st === 'clos' ? ' (clos)' : ''));
+  const livres = livresDe(d).map(l => libEtab(d, l.mg) + (l.st === 'clos' ? ' (clos)' : ''));
   return `<article class="lp-bonp lp-recep" aria-label="Récépissé de la déclaration préalable">
     <header><div><b>Déclaration préalable</b><span>Revendeur d’objets mobiliers · art. 321-7 et R. 321-1 du code pénal</span></div><div class="lp-bonp-soc"><b>${esc(D.nom || '')}</b><span>${D.siren ? 'SIREN ' + esc(D.siren) : ''}${D.adr ? ' · ' + esc(D.adr) : ''}</span></div></header>
-    <dl style="margin-top:12px"><div><dt>N° du récépissé</dt><dd>${esc(decl.num)}</dd></div><div><dt>Délivré le</dt><dd>${fd(decl.dt)}</dd></div><div><dt>Par</dt><dd>${esc(decl.pref)}</dd></div><div><dt>Vaut pour</dt><dd>${livres.length ? esc(livres.join(', ')) : 'les livres de tous les magasins'}</dd></div><div><dt>Fichier joint</dt><dd>${P.f ? esc(P.f) + `<span class="blk muted" style="font-weight:400">joint le ${fd(String(P.at).slice(0, 10))}${P.by ? ' par ' + esc(P.by) : ''}</span>` : '—'}</dd></div></dl>
+    <dl style="margin-top:12px"><div><dt>N° du récépissé</dt><dd>${esc(decl.num)}</dd></div><div><dt>Délivré le</dt><dd>${fd(decl.dt)}</dd></div><div><dt>Par</dt><dd>${esc(decl.pref)}</dd></div><div><dt>Vaut pour</dt><dd>${livres.length ? esc(livres.join(', ')) : 'les livres de tous les établissements'}</dd></div><div><dt>Fichier joint</dt><dd>${P.f ? esc(P.f) + `<span class="blk muted" style="font-weight:400">joint le ${fd(String(P.at).slice(0, 10))}${P.by ? ' par ' + esc(P.by) : ''}</span>` : '—'}</dd></div></dl>
     ${image ? `<figure class="lp-recep-img"><img src="${url}" alt="Récépissé n° ${esc(decl.num)}"></figure>` : `<div class="lp-recep-doc">${hi('doc-text', 28)}<span><b>${esc(P.f || '')}</b><small>${url ? 'Le PDF s’ouvre en grand et s’imprime depuis « Ouvrir le fichier ».' : 'Dans PILIQI, le fichier s’affiche ici et s’imprime avec cette page.'}</small></span></div>`}
     <small>Une seule déclaration pour toute la société, à la préfecture de son établissement principal. À présenter avec le livre de police lors d’un contrôle.</small>
   </article>`;
@@ -919,7 +919,7 @@ A.lpdeclvoir = ds => {
 A.lpdeclimp = () => { const r = document.querySelector('#modal .lp-recep'); if (r) imprimerBloc(r.outerHTML); };
 
 /* ------------------------------------------------------------------ « Présenter le livre » : l'exemple du document produit pour un contrôle
-   Une page de garde (la société, le magasin, la déclaration préalable, l'ancien livre papier, la période),
+   Une page de garde (la société, l’établissement, la déclaration préalable, l'ancien livre papier, la période),
    puis toutes les lignes dans l'ordre des numéros, avec leurs mentions datées. On choisit la période,
    on imprime ou on télécharge ; chaque production est inscrite au journal d'audit. */
 function livrePresente(d, g, du, au) {
@@ -934,7 +934,7 @@ function livrePresente(d, g, du, au) {
   const qui = (PER[S.per] || {}).n || '';
   const periode = `${du ? 'du ' + fd(du) : 'depuis l’ouverture'} ${au ? 'au ' + fd(au) : ''}`.trim();
   return `<article class="lp-bonp lp-livrep" aria-label="Livre de police présenté">
-    <header><div><b>Livre de police · ${esc(libMag(d, g))}</b><span>Registre des objets mobiliers achetés (art. 321-7 et R. 321-3 du code pénal)</span></div><div class="lp-bonp-soc"><b>${esc(D.nom || '')}</b><span>${D.siren ? 'SIREN ' + esc(D.siren) : ''}${D.adr ? ' · ' + esc(D.adr) : ''}</span></div></header>
+    <header><div><b>Livre de police · ${esc(libEtab(d, g))}</b><span>Registre des objets mobiliers achetés (art. 321-7 et R. 321-3 du code pénal)</span></div><div class="lp-bonp-soc"><b>${esc(D.nom || '')}</b><span>${D.siren ? 'SIREN ' + esc(D.siren) : ''}${D.adr ? ' · ' + esc(D.adr) : ''}</span></div></header>
     <dl class="lp-livrep-g"><div><dt>Déclaration préalable</dt><dd>${decl ? `récépissé n° ${esc(decl.num)} du ${fd(decl.dt)}, ${esc(decl.pref)}` : 'pas encore indiquée'}</dd></div><div><dt>Tenu dans PILIQI</dt><dd>depuis le ${L.ouv ? fd(L.ouv) : '—'}${L.by ? ', ouvert par ' + esc(L.by) : ''}${L.st === 'clos' ? ' · clos le ' + fd(L.clos) : ''}</dd></div><div><dt>Ancien livre papier</dt><dd>${L.papier ? 'clos le ' + fd(L.papier) + (L.papLieu ? ', ' + esc(L.papLieu) : '') : 'aucun'}</dd></div><div><dt>Période</dt><dd>${esc(periode)} · ${plural(Y.length, 'ligne')}${Y.length ? ` (n° ${esc(Y[0].n)} à ${esc(Y[Y.length - 1].n)})` : ''}</dd></div></dl>
     ${Y.length ? `<div class="lp-livrep-tw"><table><thead><tr><th>N° d’ordre</th><th>Date</th><th>Objet</th><th class="num">Prix</th><th>Règlement</th><th>Vendeur</th><th>Pièce d’identité ou facture</th><th>Mentions datées</th></tr></thead><tbody>${Y.map(y => `<tr><td class="mono">${esc(y.n)}</td><td>${fd(y.dt)}<span class="blk">${esc(y.h || '')}</span></td><td>${objet(y)}</td><td class="num">${eur(y.prix)}</td><td>${PAY[y.pay] || esc(y.pay || '')}</td><td>${vend(y)}</td><td>${piece(y)}</td><td>${ment(y)}</td></tr>`).join('')}</tbody></table></div>` : '<p class="lp-bonp-dt">Aucune ligne sur cette période.</p>'}
     <small>Produit par PILIQI le ${fd(TODAY)} à ${clock()}${qui ? ' par ' + esc(qui) : ''}. Chaque ligne est inscrite au moment du rachat et ne se modifie plus : toute correction figure en mention datée. À présenter sur demande aux services de police, de gendarmerie ou des douanes. Données conservées dix ans après leur inscription.</small>
@@ -942,7 +942,7 @@ function livrePresente(d, g, du, au) {
 }
 function presenterLeLivre(d, g) {
   const L = livreDe(d, g); if (!L) return;
-  openModal('Présenter le livre · ' + esc(libMag(d, g)), `<div class="stack lp-pres" data-d="${d}" data-g="${g}">
+  openModal('Présenter le livre · ' + esc(libEtab(d, g)), `<div class="stack lp-pres" data-d="${d}" data-g="${g}">
     <p class="lp-ex">${ic('info', 16)}<span><b>Exemple du document produit.</b> C’est ce que vous montrez ou remettez lors d’un contrôle : la page de garde, puis chaque ligne avec ses mentions datées. Choisissez la période, puis imprimez ou téléchargez.</span></p>
     <div class="fgrid"><label class="fl sm"><span>Du</span><input type="date" name="pdu" value="${esc(L.ouv || '')}" min="${esc(L.ouv || '')}" max="${TODAY}" data-c="lppresdt"></label><label class="fl sm"><span>Au</span><input type="date" name="pau" value="${esc(L.clos || TODAY)}" min="${esc(L.ouv || '')}" max="${TODAY}" data-c="lppresdt"></label></div>
     <div data-lp-pres>${livrePresente(d, g, L.ouv, L.clos || TODAY)}</div></div>`,
@@ -954,7 +954,7 @@ CH.lppresdt = el => {
   if (du && au && du > au) return toast('La période commence avant de finir : vérifiez les deux dates.', 'warn');
   box.querySelector('[data-lp-pres]').innerHTML = livrePresente(box.dataset.d, box.dataset.g, du, au);
 };
-const tracePres = (d, g, quoi) => { const [du, au] = periodePres(); logA(d, 'a ' + quoi + ' le livre de police de ' + libMag(d, g) + ' pour le présenter (' + (du ? 'du ' + fd(du) : 'depuis l’ouverture') + (au ? ' au ' + fd(au) : '') + ')'); tick(1); };
+const tracePres = (d, g, quoi) => { const [du, au] = periodePres(); logA(d, 'a ' + quoi + ' le livre de police de ' + libEtab(d, g) + ' pour le présenter (' + (du ? 'du ' + fd(du) : 'depuis l’ouverture') + (au ? ' au ' + fd(au) : '') + ')'); tick(1); };
 A.lppresimp = ds => { const a = document.querySelector('#modal .lp-livrep'); if (!a) return; tracePres(ds.d, ds.g, 'imprimé'); imprimerBloc('<style>@page{size:A4 landscape;margin:10mm}</style>' + a.outerHTML); };
 A.lpprespdf = ds => { tracePres(ds.d, ds.g, 'téléchargé'); A.pdf(ds); };
 

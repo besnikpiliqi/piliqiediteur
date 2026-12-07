@@ -4,7 +4,7 @@ Compte `paul` de la maquette · espace cabinet. Dans la maquette : « Qui regard
 
 ## Ses droits
 
-Tels que la maquette les calcule (`PER`, `RIGHTS` et `RK` dans `app-core.js` et `app-cab.js` pour le cabinet ; `CROLE` et `scope()` dans `app-fin.js`, `droitsMag()` dans `app-mag.js` pour la société et les magasins).
+Tels que la maquette les calcule (`PER`, `RIGHTS` et `RK` dans `app-core.js` et `app-cab.js` pour le cabinet ; `CROLE` et `scope()` dans `app-fin.js`, `droitsEtab()` dans `app-etab.js` pour la société et les établissements).
 
 - **Droits au cabinet (2 = modifier, 1 = consulter)** : Production comptable : modifier · Télétransmission (EDI) : consulter · Signature des missions : non · Paie et DSN : consulter · Juridique : consulter · Inviter un client : consulter · Publier un conseil : consulter · Gérer l’équipe : non
 

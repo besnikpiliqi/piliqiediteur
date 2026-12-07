@@ -1,4 +1,4 @@
-// Parcourt tous les écrans du panneau d'un magasin, pour chaque personne, avec les fiches (première ligne de chaque liste).
+// Parcourt tous les écrans du panneau d'un établissement, pour chaque personne, avec les fiches (première ligne de chaque liste).
 const { chromium } = require('playwright');
 (async () => {
   const [file, outdir] = process.argv.slice(2);

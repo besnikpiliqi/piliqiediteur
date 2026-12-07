@@ -15,8 +15,8 @@ const ttcDuLot = l => l.puHt + Math.round(l.puHt * l.t / 100);
 const inscritDuLot = l => (l.ins || []).reduce((s, x) => s + x.ttc, 0);
 const resteDuLot = l => ttcDuLot(l) - inscritDuLot(l);
 const tiersAchat = (M, a) => a.vend || nomFour(M, a.four);
-const tauxNormalDuMag = (d, g) => tauxDuTerritoire(magFiche(d, g).terr, false);
-const garderLeMagasin = (d, g, M) => { S.md = S.md || {}; S.md[d + ':' + g] = M; };
+const tauxNormalDuEtab = (d, g) => tauxDuTerritoire(etabFiche(d, g).terr, false);
+const garderLeEtablissement = (d, g, M) => { S.md = S.md || {}; S.md[d + ':' + g] = M; };
 const plageLp = (de, a) => de === a ? 'n° ' + de : 'n° ' + de + ' à ' + a;
 /* les lots des factures d'achat validées qui attendent encore leur inscription au livre de police */
 const lotsAInscrire = (M, four) => M.achats.filter(a => a.st === 'validee' && (!four || a.four === four)).flatMap(a => a.L.filter(l => estLot(l) && resteDuLot(l) > 0).map(l => ({ a, l })));
@@ -28,7 +28,7 @@ const AIDE_PRIX_OCC = 'Un objet d’occasion est unique : son prix de vente se f
 /* ------------------------------------------------------------------ à l'inscription au livre : la facture d'achat et les produits */
 function produitDeLObjet(d, g, M, z, cout, achat, ligne) {
   const reg = z.o.reg;
-  const p = { id: 'po' + uid('n'), ref: z.y.n, nom: z.y.obj, pu: null, t: reg === 'marge' ? 0 : tauxNormalDuMag(d, g), suivi: true, stock: 1, seuil: 0, cmup: cout, four: achat.four || null, cb: z.y.imei || z.y.sn || '', arch: false, cree: TODAY,
+  const p = { id: 'po' + uid('n'), ref: z.y.n, nom: z.y.obj, pu: null, t: reg === 'marge' ? 0 : tauxNormalDuEtab(d, g), suivi: true, stock: 1, seuil: 0, cmup: cout, four: achat.four || null, cb: z.y.imei || z.y.sn || '', arch: false, cree: TODAY,
     occ: { lp: z.y.n, mg: g, reg, ach: achat.id, lot: ligne ? ligne.k : null, pa: z.y.prix, o: z.o.id } };
   M.produits.push(p); z.o.prod = p.id;
   return p;
@@ -42,7 +42,7 @@ function coutsDesObjets(Z, l, prix) {
   return Z.map((z, i) => { if (i === Z.length - 1) return reste; const c = Math.round(z.y.prix * 100 / (100 + l.t)); reste -= c; return c; });
 }
 function entrerEnStock(d, g, Z, ctx) {
-  const M = magData(d, g), n0 = Z[0].y.n, nDer = Z[Z.length - 1].y.n;
+  const M = etabData(d, g), n0 = Z[0].y.n, nDer = Z[Z.length - 1].y.n;
   let a;
   if (ctx.fac) {
     a = M.achats.find(x => x.id === ctx.fac.ach);
@@ -59,7 +59,7 @@ function entrerEnStock(d, g, Z, ctx) {
     M.achats.push(a);
     Z.forEach(z => { z.y.ach = a.id; z.y.achNum = a.num; });
   }
-  garderLeMagasin(d, g, M);
+  garderLeEtablissement(d, g, M);
   return a;
 }
 
@@ -67,18 +67,18 @@ function entrerEnStock(d, g, Z, ctx) {
 const ligneLotForm = (l, j) => `<tr class="pg-lot" data-lot><td>Lot d’occasion · ${esc(l.nom)}<small class="blk pg-gris">À inscrire au livre de police après la validation</small></td><td class="r">1 lot</td><td class="r"><span class="fi-in pg-num"><input value="${n2(l.puHt)}" inputmode="decimal" data-c="achp" data-j="${j}" aria-label="Total du lot hors TVA"><span class="sfx">€</span></span></td><td class="r">${l.t ? tauxTxt(l.t) : 'Sans TVA'}</td><td class="r">${enEuros(l.puHt)}</td><td><button type="button" class="ib" data-a="achx" data-j="${j}" aria-label="Retirer le lot">${hi('x', 18)}</button></td></tr>`;
 const blocLotAchat = () => `<div class="pg-lotadd pg-mt"><p class="fi-desc pg-lot-t"><b>Lot d’occasion</b> à inscrire au livre de police${bulleInfo(AIDE_LOT_ACHAT, 'le lot d’occasion')}</p>${fx.grid(3, fx.text('lotnom', 'Description du lot', { max: 120, ph: 'Lot de téléphones' }), fx.text('lottot', 'Total du lot hors TVA', { mode: 'decimal', sfx: '€' }), fx.sel('lottva', 'TVA sur sa facture', [['marge', 'Pas de TVA (régime de la marge)'], ['normal', 'TVA facturée']]))}<div class="pg-row">${fiBtn('Ajouter le lot', 'achlot', {}, { c: 'gray', icon: 'plus' })}</div></div>`;
 A.achlot = (ds, el) => {
-  const form = el.closest('form'), { d, g, M } = ctxMag(), B = brouillonDe(M, 'achat:new'); B.L = B.L || [];
+  const form = el.closest('form'), { d, g, M } = ctxEtab(), B = brouillonDe(M, 'achat:new'); B.L = B.L || [];
   ['four', 'numF', 'date', 'esc', 'notes'].forEach(k => { if (form[k]) B[k] = form[k].value; });
   const nom = form.lotnom.value.trim(), tot = centimes(form.lottot.value), tva = form.lottva.value;
   if (!nom) return fiRefuse('Décrivez le lot comme sur la facture du fournisseur, par exemple « Lot de téléphones ».');
   if (!(tot > 0)) return fiRefuse('Indiquez le total du lot hors TVA, comme sur la facture.');
-  B.L.push({ k: 'lot:' + uid('n'), lot: {}, ref: 'Lot', nom, q: 1, puHt: tot, t: tva === 'normal' ? tauxNormalDuMag(d, g) : 0 });
+  B.L.push({ k: 'lot:' + uid('n'), lot: {}, ref: 'Lot', nom, q: 1, puHt: tot, t: tva === 'normal' ? tauxNormalDuEtab(d, g) : 0 });
   render(); fiNotify('Lot ajouté : il entrera en stock objet par objet, à son inscription au livre de police.');
 };
 /* sur la facture d'achat : ce que le livre a déjà inscrit du lot, et ce qui reste */
 function etatDuLot(d, g, a, l) {
   const ins = l.ins || [], reste = resteDuLot(l);
-  const fait = ins.map(x => `<span class="pg-lotst ok">Inscrit au livre de police : ${typeof livreAuMagasin === 'function' && livreAuMagasin(d, g) ? lienM(esc(plageLp(x.de, x.a)), 'police') : esc(plageLp(x.de, x.a))} · ${enEuros(x.ttc)}</span>`).join('');
+  const fait = ins.map(x => `<span class="pg-lotst ok">Inscrit au livre de police : ${typeof livreAuEtablissement === 'function' && livreAuEtablissement(d, g) ? lienM(esc(plageLp(x.de, x.a)), 'police') : esc(plageLp(x.de, x.a))} · ${enEuros(x.ttc)}</span>`).join('');
   const att = a.st !== 'validee' ? '<span class="pg-lotst">À inscrire au livre de police après la validation</span>' : reste > 0 ? `<span class="pg-lotst wa">Reste à inscrire au livre de police : <b>${enEuros(reste)}</b>${ins.length ? '' : ' (tout le lot)'}</span>` : '';
   return fait + att;
 }
@@ -97,12 +97,12 @@ function sectionObjet(d, g, M, p) {
     + '<p class="fi-desc pg-mt">La ligne du livre de police ne change jamais : la vente se lit ici et au registre des objets.</p>');
 }
 A.occprix = ds => {
-  const { M } = ctxMag(), p = M.produits.find(x => x.id === ds.id);
+  const { M } = ctxEtab(), p = M.produits.find(x => x.id === ds.id);
   if (!p || !p.occ || p.stock <= 0) return fiRefuse('Cet objet est déjà vendu.', 'warning');
   fiModal({ f: 'occprix', h: 'Prix de vente · n° ' + esc(p.occ.lp), hid: { id: p.id }, submit: 'Enregistrer le prix', body: `<p class="fi-desc">${esc(p.nom)}${bulleInfo(AIDE_PRIX_OCC, 'le prix de vente d’un objet d’occasion')}</p>` + fx.text('pu', 'Prix de vente TTC', { req: 1, mode: 'decimal', sfx: '€', val: p.pu != null ? n2(p.pu) : '' }) });
 };
 F.occprix = f => {
-  const { M } = ctxMag(), p = M.produits.find(x => x.id === fval(f, 'id')), pu = centimes(fval(f, 'pu'));
+  const { M } = ctxEtab(), p = M.produits.find(x => x.id === fval(f, 'id')), pu = centimes(fval(f, 'pu'));
   if (!p || !p.occ || p.stock <= 0) { closeModal(); return fiRefuse('Cet objet est déjà vendu.', 'warning'); }
   if (!(pu > 0)) return fiRefuse('Indiquez le prix de vente TTC.');
   p.pu = pu; closeModal(); render(); fiNotify('Prix enregistré : l’objet n° ' + esc(p.occ.lp) + ' se vend dans la caisse, les devis et les factures.');
@@ -113,8 +113,8 @@ function occVendus(d, g, M, doc) {
     const p = M.produits.find(x => x.id === l.k); if (!p || !p.occ) continue;
     const o = (((S.regx || {})[d]) || []).find(x => x.id === p.occ.o); if (!o) continue;
     const c = calcLigne(l);
-    Object.assign(o, { st: 'vendu', dtV: doc.at, pv: c.ttc, ch: 'mag', doc: doc.num });
-    if (o.reg === 'marge') { const t0 = tauxNormalDuMag(d, g), m = c.ttc - o.pa - (o.fr || 0); o.tva = m > 0 ? Math.round(m * t0 / (100 + t0)) : 0; o.mb = m - o.tva; }
+    Object.assign(o, { st: 'vendu', dtV: doc.at, pv: c.ttc, ch: 'etab', doc: doc.num });
+    if (o.reg === 'marge') { const t0 = tauxNormalDuEtab(d, g), m = c.ttc - o.pa - (o.fr || 0); o.tva = m > 0 ? Math.round(m * t0 / (100 + t0)) : 0; o.mb = m - o.tva; }
     else { o.tva = c.tva; o.mb = c.ht - p.cmup; }
   }
 }
@@ -137,7 +137,7 @@ const objetTropVendu = (M, L) => L.find(l => { const p = M.produits.find(y => y.
 
 /* ------------------------------------------------------------------ le bon de rachat signé, dans le ZIP des achats (maquette : un PDF fictif à sa place) */
 function pdfDuBonDeRachat(d, g, x) {
-  const f = magFiche(d, g), I = identite(d), P = nouveauPdf(), HAUT = 800, BAS = 140;
+  const f = etabFiche(d, g), I = identite(d), P = nouveauPdf(), HAUT = 800, BAS = 140;
   P.page();
   let y = HAUT;
   P.texte(50, y, couperPdf(f.nom, 290, 14), { taille: 14, gras: 1 });
@@ -187,10 +187,10 @@ function sectionLivreDeLAchat(d, g, D, M, a) {
   const voirP = typeof dbVoit === 'function' ? dbVoit(D, 'produits') : true;
   const rows = R.map(({ n, mg, y }) => {
     const p = M.produits.find(x => x.occ && x.occ.lp === n && (x.occ.mg || g) === mg);
-    const num = typeof livreAuMagasin === 'function' && livreAuMagasin(d, mg) ? lienM(esc('n° ' + n), 'police') : esc('n° ' + n);
+    const num = typeof livreAuEtablissement === 'function' && livreAuEtablissement(d, mg) ? lienM(esc('n° ' + n), 'police') : esc('n° ' + n);
     const prod = p ? (voirP ? lienM(esc(p.ref), 'produits', { x: p.id }) : esc(p.ref)) + `<span class="pg-lotst${p.stock > 0 ? ' ok' : ''}">${p.stock > 0 ? 'En stock' : 'Vendu'}</span>` : '—';
     return `<tr data-objet-livre="${esc(n)}"><td>${num}</td><td>${y ? esc(y.obj) : '—'}</td><td class="r">${y ? enEuros(y.prix) : '—'}</td><td>${prod}</td></tr>`;
   }).join('');
-  const desc = a.src === 'livre' ? 'Créée par l’inscription au livre de police : son n° de facture est le n° de police.' : 'Objets de cette facture inscrits au livre de police de ce magasin.';
+  const desc = a.src === 'livre' ? 'Créée par l’inscription au livre de police : son n° de facture est le n° de police.' : 'Objets de cette facture inscrits au livre de police de cet établissement.';
   return fiSec('Livre de police', `<p class="fi-desc">${desc} ${bulleInfo('Chaque objet inscrit devient un produit, compté une seule fois en stock. La ligne du lot, elle, n’entre pas en stock.', 'le stock des objets')}</p><div class="pg-tw"><table class="pg-t"><thead><tr><th>N° de police</th><th>Objet</th><th class="r">Prix payé</th><th>Produit</th></tr></thead><tbody>${rows}</tbody></table></div>`);
 }

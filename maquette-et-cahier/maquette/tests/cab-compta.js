@@ -1,4 +1,4 @@
-// Cabinet : « Ventes et achats » d'un client (trois modèles), sans visite des magasins ni « Voir comme le client » ;
+// Cabinet : « Ventes et achats » d'un client (trois modèles), sans visite des établissements ni « Voir comme le client » ;
 // journaux, totaux, TVA par taux, pièce en lecture, export, ZIP des documents de la société, mois par mois, suivi des pièces, autorisations, redirection, téléphone
 const { chromium } = require('playwright');
 (async () => {
@@ -24,14 +24,14 @@ const { chromium } = require('playwright');
     const comme = await page.evaluate(() => { const out = []; for (const d of liensOuverts()) for (const tb of dosTabs(d)) { S.route.claire = { v: 'dos', d, t: tb.k }; render(); if (/comme le client/i.test(document.querySelector('main').innerText) || document.querySelector('main [data-a="as"]')) out.push(d + '/' + tb.k); } return out; });
     t(!comme.length, 'aucun « Voir comme le client » dans les dossiers (' + comme.join(', ') + ')');
     await go('claire', { v: 'dos', d: '0427', t: 'syn' });
-    t(!(await page.evaluate(() => [...document.querySelectorAll('.tabs .tab')].some(x => /Ventes et achats/.test(x.textContent)))), 'un client sans magasin : pas d’onglet');
+    t(!(await page.evaluate(() => [...document.querySelectorAll('.tabs .tab')].some(x => /Ventes et achats/.test(x.textContent)))), 'un client sans établissement : pas d’onglet');
   });
 
   await step('modèle A : le journal des ventes', async () => {
     await go('claire', VACH);
     const ref = await page.evaluate(() => {
       const ym = cptF('0641').ym; let ht = 0, n = 0;
-      for (const [g] of magasinsOuverts('0641')) { const M = magData('0641', g); const L = M.docs.filter(x => x.st === 'emise' && x.at.slice(0, 7) === ym); ht += L.reduce((s, x) => s + x.ht, 0); n += L.filter(x => x.ty === 'facture').length + new Set(L.filter(x => x.ty === 'ticket').map(x => x.at)).size; }
+      for (const [g] of etablissementsOuverts('0641')) { const M = etabData('0641', g); const L = M.docs.filter(x => x.st === 'emise' && x.at.slice(0, 7) === ym); ht += L.reduce((s, x) => s + x.ht, 0); n += L.filter(x => x.ty === 'facture').length + new Set(L.filter(x => x.ty === 'ticket').map(x => x.at)).size; }
       return { ym, ht: enEuros(ht), n };
     });
     t(ref.ym === '2027-11', 'mois par défaut : le dernier mois complet (' + ref.ym + ')');
@@ -41,7 +41,7 @@ const { chromium } = require('playwright');
     t(tot.includes(ref.ht), 'total HT = factures et tickets du mois (' + ref.ht + ')');
     const ordre = await page.evaluate(() => [...document.querySelectorAll('.cpt-t tbody tr')].map(tr => tr.dataset.piece));
     const dates = await page.evaluate(ids => { const P = piecesDuClient('0641'); return ids.map(id => P.find(p => p.id === id).date); }, ordre);
-    t(dates.every((x, i) => !i || dates[i - 1] <= x), 'les magasins mêlés, dans l’ordre des dates');
+    t(dates.every((x, i) => !i || dates[i - 1] <= x), 'les établissements mêlés, dans l’ordre des dates');
     t(await has('.cpt-taux .cpt-tx'), 'TVA collectée par taux sous le journal');
     const tx = await txt();
     t(!/@|Tél|téléphone|SIREN du client/i.test(tx.split('Seulement les pièces')[1] || ''), 'aucune coordonnée de client dans le journal');
@@ -49,7 +49,7 @@ const { chromium } = require('playwright');
 
   await step('modèle A : achats, avoirs, encaissements, clôtures', async () => {
     await click('.cpt-j [data-v="achats"]');
-    const nAch = await page.evaluate(() => magasinsOuverts('0641').reduce((s, [g]) => s + magData('0641', g).achats.filter(a => a.st === 'validee' && a.date.slice(0, 7) === '2027-11').length, 0));
+    const nAch = await page.evaluate(() => etablissementsOuverts('0641').reduce((s, [g]) => s + etabData('0641', g).achats.filter(a => a.st === 'validee' && a.date.slice(0, 7) === '2027-11').length, 0));
     t(await page.evaluate(() => document.querySelectorAll('.cpt-t[data-journal="achats"] tbody tr').length) === nAch, 'les factures d’achat validées seulement (' + nAch + '), pas les brouillons');
     t(await page.evaluate(() => [...document.querySelectorAll('.cpt-t th')].some(th => th.textContent === 'Nom sur la pièce')), 'le fournisseur : seulement le nom écrit sur la pièce');
     t(await page.evaluate(() => /Électronique/.test(document.querySelector('.cpt-t').innerText)), 'facture électronique : jamais « manquante »');
@@ -58,11 +58,11 @@ const { chromium } = require('playwright');
     await click('.cpt-j [data-v="enc"]');
     t(await page.evaluate(() => [...document.querySelectorAll('.cpt-t th')].map(x => x.textContent).join('|')).then(h => /Mode de paiement/.test(h)), 'encaissements par mode');
     await click('.cpt-j [data-v="z"]');
-    const nZ = await page.evaluate(() => magasinsOuverts('0641').reduce((s, [g]) => s + cloturesDe('0641', g, magData('0641', g)).filter(z => z.jour.slice(0, 7) === '2027-11').length, 0));
-    t(await page.evaluate(() => document.querySelectorAll('.cpt-t[data-journal="z"] tbody tr').length) === nZ, 'une clôture par journée et par magasin (' + nZ + ')');
-    await click('.cpt-mags [data-v="MTR"]');
-    t(await page.evaluate(() => !document.querySelector('.cpt-t').innerText.includes('Paris')) && await page.evaluate(() => cptF('0641').g === 'MTR'), 'filtre magasin : Montreuil seul');
-    await click('.cpt-mags [data-v=""]');
+    const nZ = await page.evaluate(() => etablissementsOuverts('0641').reduce((s, [g]) => s + cloturesDe('0641', g, etabData('0641', g)).filter(z => z.jour.slice(0, 7) === '2027-11').length, 0));
+    t(await page.evaluate(() => document.querySelectorAll('.cpt-t[data-journal="z"] tbody tr').length) === nZ, 'une clôture par journée et par établissement (' + nZ + ')');
+    await click('.cpt-etabs [data-v="MTR"]');
+    t(await page.evaluate(() => !document.querySelector('.cpt-t').innerText.includes('Paris')) && await page.evaluate(() => cptF('0641').g === 'MTR'), 'filtre établissement : Montreuil seul');
+    await click('.cpt-etabs [data-v=""]');
     await click('.cpt-mois [data-v="2027-10"]');
     t(await page.evaluate(() => /octobre 2027/.test(document.querySelector('.cpt-hd2 h3').textContent)), 'filtre mois : octobre');
     await click('.cpt-mois [data-v="2027-11"]');
@@ -82,17 +82,17 @@ const { chromium } = require('playwright');
     const [dl] = await Promise.all([page.waitForEvent('download'), page.click('[data-a="cptcsv"]')]);
     t(/^journal-achats-0641-2027-11\.csv$/.test(dl.suggestedFilename()), 'export CSV (' + dl.suggestedFilename() + ')');
     const p = await dl.path(); const csv = require('fs').readFileSync(p, 'utf-8');
-    t(/^﻿?Date;Pièce;Magasin;Nom sur la pièce/.test(csv) && csv.split('\r\n').length > 2, 'CSV : en-têtes et lignes');
+    t(/^﻿?Date;Pièce;Établissement;Nom sur la pièce/.test(csv) && csv.split('\r\n').length > 2, 'CSV : en-têtes et lignes');
   });
 
-  await step('modèle B : le mois, magasin par magasin', async () => {
+  await step('modèle B : le mois, établissement par établissement', async () => {
     await click('.cpt-mod [data-v="B"]');
-    t(await page.evaluate(() => document.querySelectorAll('.cpt-mag').length) === 3, 'une carte par magasin');
+    t(await page.evaluate(() => document.querySelectorAll('.cpt-etab').length) === 3, 'une carte par établissement');
     const ref = await page.evaluate(() => enEuros(piecesDuClient('0641').filter(p => p.date.slice(0, 7) === '2027-11' && ['facture', 'tickets', 'avoir'].includes(p.k)).reduce((s, p) => s + p.ht, 0)));
     t(await page.evaluate(() => document.querySelector('.cpt-k .v').textContent) === ref, 'Ventes HT du mois, avoirs déduits (' + ref + ')');
-    await click('.cpt-mag[data-magasin="VIN"] [data-a="cptgo"][data-j="achats"]');
+    await click('.cpt-etab[data-etablissement="VIN"] [data-a="cptgo"][data-j="achats"]');
     t(await page.evaluate(() => S.cpt.modele === 'A' && cptF('0641').j === 'achats' && cptF('0641').g === 'VIN'), 'un chiffre ouvre le journal, filtré');
-    await click('.cpt-mags [data-v=""]');
+    await click('.cpt-etabs [data-v=""]');
   });
 
   await step('modèle C : le suivi des pièces', async () => {
@@ -122,14 +122,14 @@ const { chromium } = require('playwright');
     await page.evaluate(() => { autorisationsCab('0641').cons.push('Factures d’achat : voir'); render(); });
   });
 
-  await step('plus de visite des magasins', async () => {
+  await step('plus de visite des établissements', async () => {
     await page.evaluate(() => { S.per = 'claire'; ouvrirLeClient('0641'); S.route.claire = { v: 'm', g: 'MTR', t: 'clients' }; render(); });
-    t(await page.evaluate(() => JSON.stringify(S.route.claire) === JSON.stringify({ v: 'dos', d: '0641', t: 'vach' }) && cptF('0641').g === 'MTR'), 'une adresse de magasin mène à « Ventes et achats », sur ce magasin');
+    t(await page.evaluate(() => JSON.stringify(S.route.claire) === JSON.stringify({ v: 'dos', d: '0641', t: 'vach' }) && cptF('0641').g === 'MTR'), 'une adresse d’établissement mène à « Ventes et achats », sur cet établissement');
     t(!(await page.evaluate(() => /Place de marché en ligne|Distrimobile France/.test(document.querySelector('main').innerText.replace(/Nom sur la pièce[\s\S]*/, '')))), 'ni la liste des clients ni celle des fournisseurs');
-    await page.evaluate(() => { S.route.claire = { v: 'c', t: 'clients' }; render(); A.cabmag({ d: '0641', g: 'VIN' }); });
-    t(await page.evaluate(() => S.route.claire.t === 'vach' && cptF('0641').g === 'VIN'), 'l’ancien « Ouvrir le magasin » mène à la comptabilité de ce magasin');
+    await page.evaluate(() => { S.route.claire = { v: 'c', t: 'clients' }; render(); A.cabetab({ d: '0641', g: 'VIN' }); });
+    t(await page.evaluate(() => S.route.claire.t === 'vach' && cptF('0641').g === 'VIN'), 'l’ancien « Ouvrir l’établissement » mène à la comptabilité de cet établissement');
     await page.evaluate(() => { S.route.claire = { v: 'm', g: 'LYN', t: 'dash' }; render(); });
-    t(await page.evaluate(() => S.route.claire.v !== 'm'), 'un magasin d’un autre client : jamais ouvert');
+    t(await page.evaluate(() => S.route.claire.v !== 'm'), 'un établissement d’un autre client : jamais ouvert');
   });
 
   await step('société : la page « Cabinet comptable » ne garde que les cases utiles', async () => {
@@ -143,15 +143,15 @@ const { chromium } = require('playwright');
     t(r.v.filter(x => x.startsWith('cons|')).length === 7, 'sept cases « Consulter » restent (' + r.v.filter(x => x.startsWith('cons|')).length + ')');
     t(!r.v.some(x => x.startsWith('achats|')) && !/Achats et stock/.test(r.txt), 'plus de groupe « Achats et stock »');
     t(r.v.includes('dl|Documents : télécharger les documents par période (ZIP ou CSV)'), 'le téléchargement par période reste');
-    t(/ne voit que les pièces comptables de vos magasins/.test(r.txt), 'la page dit ce que voit le cabinet');
+    t(/ne voit que les pièces comptables de vos établissements/.test(r.txt), 'la page dit ce que voit le cabinet');
     await page.evaluate(() => A.cabdecl());
     const m = await page.evaluate(() => { const b = document.querySelector('.modal, #modal, [role=dialog]'); return b ? b.innerText : ''; });
-    t(m && !/Achats et stock|Clients : voir|entre dans vos magasins/.test(m), 'la déclaration de l’expert-comptable suit les mêmes cases');
+    t(m && !/Achats et stock|Clients : voir|entre dans vos établissements/.test(m), 'la déclaration de l’expert-comptable suit les mêmes cases');
     await page.evaluate(() => closeModal());
     const L = await page.evaluate(() => { const A_ = autorisationsCab('0641'); A_.cons.push('Clients : voir'); A_.achats.push('Factures d’achat : créer'); S.per = 'claire'; return autorisationsListe('0641'); });
     t(!L.includes('Clients : voir') && !L.includes('Factures d’achat : créer'), 'une ancienne autorisation enregistrée ne compte plus (' + L.join(', ') + ')');
     const fiche = await page.evaluate(() => { S.per = 'claire'; return pgFicheClient('0641'); });
-    t(!/Ouvrir le magasin/.test(fiche) && /Ventes et achats/.test(fiche), 'la fiche du client mène à « Ventes et achats », plus à « Ouvrir le magasin »');
+    t(!/Ouvrir l’établissement/.test(fiche) && /Ventes et achats/.test(fiche), 'la fiche du client mène à « Ventes et achats », plus à « Ouvrir l’établissement »');
   });
 
   await step('le bouton du mois : un ZIP des documents de la société', async () => {
@@ -161,7 +161,7 @@ const { chromium } = require('playwright');
     await go('claire', VACH);
     await page.evaluate(() => { cptF('0641').j = 'ventes'; cptF('0641').g = ''; render(); });
     t(await has('.cpt-act [data-a="cptzip"] + [data-a="cptcsv"]'), 'le bouton est à côté de « Exporter (CSV) »');
-    const ref = await page.evaluate(() => { const ym = cptF('0641').ym, F = []; for (const [g] of magasinsOuverts('0641')) magData('0641', g).docs.filter(x => x.st === 'emise' && x.ty === 'facture' && x.at.slice(0, 7) === ym).forEach(x => F.push({ num: x.num, cl: nomClient(magData('0641', g), x.cl) })); return { ym, F, siren: sirenBrut('0641'), rs: identite('0641').rs } ; });
+    const ref = await page.evaluate(() => { const ym = cptF('0641').ym, F = []; for (const [g] of etablissementsOuverts('0641')) etabData('0641', g).docs.filter(x => x.st === 'emise' && x.ty === 'facture' && x.at.slice(0, 7) === ym).forEach(x => F.push({ num: x.num, cl: nomClient(etabData('0641', g), x.cl) })); return { ym, F, siren: sirenBrut('0641'), rs: identite('0641').rs } ; });
     const n0 = await page.evaluate(() => ((S.aud || {})['0641'] || []).length);
     const v = await zip();
     t(v.nom === 'factures-0641-' + ref.ym + '.zip' && v.z.testzip === null, 'un seul fichier ZIP, sain (' + v.nom + ')');
@@ -170,14 +170,14 @@ const { chromium } = require('playwright');
     t(Object.values(T).every(x => !x.err && /FACTURE/.test(x.texte) && x.texte.includes(ref.siren) && /Page 1 sur \d/.test(x.texte)), 'chaque PDF est la facture émise par la société : son SIREN, « Page x sur y »');
     t(un.includes(ref.F[0].num) && un.includes(ref.F[0].cl) && /Détail des articles et prestations/.test(un) && /Net à payer/.test(un) && /Pénalités de retard/.test(un), 'le modèle de facture : numéro, client, détail, totaux, mentions');
     t(!Object.values(T).some(x => /tel qu’écrit sur la pièce|Seulement les pièces/.test(x.texte)), 'jamais la vue « Voir » du cabinet');
-    t(/^﻿?Fichier;Pièce;Date;Magasin;Nom sur la pièce;HT;TVA;TTC/.test(v.z.sommaire), 'le sommaire CSV : une ligne par pièce');
+    t(/^﻿?Fichier;Pièce;Date;Établissement;Nom sur la pièce;HT;TVA;TTC/.test(v.z.sommaire), 'le sommaire CSV : une ligne par pièce');
     const g = await page.evaluate(n0 => ({ n: ((S.aud || {})['0641'] || []).length - n0, e: (S.aud['0641'] || [])[0], route: routeBrute(), dep: typeof S.dlDepuis }), n0);
     t(g.n === 1 && g.e.action === 'Documents téléchargés par période' && g.e.orig === 'autre_societe' && /Cabinet/.test(g.e.by) && g.e.apres.format === 'PDF (ZIP)' && g.e.apres.documents === ref.F.length, 'au journal d’audit du client, au nom du compte du cabinet (' + (g.e && g.e.by) + ')');
     t(g.route.v === 'dos' && g.route.t === 'vach' && g.dep === 'undefined', 'on reste sur « Ventes et achats » : la page « Télécharger les documents » n’est pas touchée');
     await page.evaluate(() => { cptF('0641').j = 'achats'; cptF('0641').g = 'PAR'; render(); });
     const a = await zip(), lignesA = a.z.sommaire.split('\r\n').slice(1);
     const nA = await page.evaluate(() => piecesDuZip('0641', cptF('0641')).length);
-    t(a.nom === 'factures-achat-0641-' + ref.ym + '-PAR.zip' && lignesA.length === nA && lignesA.every(l => /;Paris 11e;/.test(l)), 'les achats d’un seul magasin (' + nA + ')');
+    t(a.nom === 'factures-achat-0641-' + ref.ym + '-PAR.zip' && lignesA.length === nA && lignesA.every(l => /;Paris 11e;/.test(l)), 'les achats d’un seul établissement (' + nA + ')');
     const manq = lignesA.filter(l => /;manquante$/.test(l));
     t(manq.every(l => l.startsWith('(pas de fichier);')) && a.z.fichiers.length === 1 + nA - manq.length, 'une pièce du fournisseur manquante n’est pas inventée : le sommaire la signale (' + manq.length + ')');
     t(Object.entries(a.z.textes).every(([f, x]) => /^ACH-PAR-\d{4}-\d{6}_.+\.pdf$/.test(f) && /FACTURE/.test(x.texte) && x.texte.includes(ref.rs)), 'le fichier du fournisseur, nommé « n° PILIQI_n° du fournisseur », facturé à la société');
@@ -191,9 +191,9 @@ const { chromium } = require('playwright');
     let parti = false; const ecoute = () => { parti = true; }; page.on('download', ecoute);
     await click('[data-a="cptzip"]'); await page.waitForTimeout(300); page.off('download', ecoute);
     t(!parti && await page.evaluate(() => routeBrute().v === 'dos' && /n’accorde pas le téléchargement/.test(document.body.innerText)), 'et dit pourquoi au clic, sans rien télécharger');
-    await page.evaluate(() => { S.per = 'shaddad'; const M = magData('0641', 'PAR'), x = M.docs.find(y => y.st === 'emise' && y.ty === 'facture'); S.route.shaddad = { v: 'm', g: 'PAR', t: 'factures', x: x.id }; render(); });
+    await page.evaluate(() => { S.per = 'shaddad'; const M = etabData('0641', 'PAR'), x = M.docs.find(y => y.st === 'emise' && y.ty === 'facture'); S.route.shaddad = { v: 'm', g: 'PAR', t: 'factures', x: x.id }; render(); });
     const [dm] = await Promise.all([page.waitForEvent('download', { timeout: 5000 }), page.click('main button[data-a="pdf"]')]);
-    t(/^FAC-PAR-\d{4}-\d{6}\.pdf$/.test(dm.suggestedFilename()), 'dans le magasin, « Télécharger le PDF » donne le même document (' + dm.suggestedFilename() + ')');
+    t(/^FAC-PAR-\d{4}-\d{6}\.pdf$/.test(dm.suggestedFilename()), 'dans l’établissement, « Télécharger le PDF » donne le même document (' + dm.suggestedFilename() + ')');
   });
 
   await step('hors de l’équipe du client : refusé', async () => {

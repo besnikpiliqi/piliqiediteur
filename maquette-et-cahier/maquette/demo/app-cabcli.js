@@ -3,7 +3,7 @@
    - une seule liste, « Clients », qui ouvre le dossier du client ; le
      dossier réunit tout : synthèse, fiche, pièces, charges, banque, TVA ;
    - plus de fiche client à part, ni de pages « Graphiques », « Charges »
-     ou « TVA » à côté du dossier, ni de visite des magasins du client ;
+     ou « TVA » à côté du dossier, ni de visite des établissements du client ;
    - l'équipe d'un client donne à la fois les rôles et les accès : une
      personne de l'équipe ouvre ce client, les autres ne le voient pas ;
    - les invitations et les demandes de liaison sont rangées dans « Clients ».
@@ -105,7 +105,7 @@ function lienFicheHtml(d, esp, mir) {
   const O = origineDuLien(d), Au = autorisationsListe(d);
   const orig = ((ORIGINE_DU_LIEN[O.orig] || O.orig) + ', actif depuis le ' + fd(S.L[d].since) + (O.par ? ' · demandé par ' + O.par : '') + (O.rep ? ' · accepté par ' + O.rep : '')).replace(/\.?$/, '.');
   const aut = Au.length ? `<details class="ccl-aut"><summary>${esc(plur(Au.length, 'autorisation accordée', 'autorisations accordées'))} à votre cabinet</summary><ul>${Au.map(x => `<li>${esc(x)}</li>`).join('')}</ul></details>`
-    : '<p class="muted small">Ce client n’accorde aucune autorisation sur les documents de ses magasins.</p>';
+    : '<p class="muted small">Ce client n’accorde aucune autorisation sur les documents de ses établissements.</p>';
   return card('Lien avec le client', esp + `<p class="ccl-orig" data-origine-du-lien>${esc(orig)}</p>` + aut
     + (estProprietaireCab() ? `<div class="ccl-fin">${fiBtn('Mettre fin au lien', 'cabfinlien', { d }, { c: 'danger', sz: 'sm', icon: 'unlink' })}</div>` : ''));
 }

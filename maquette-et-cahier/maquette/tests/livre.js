@@ -1,4 +1,4 @@
-// Livre de police : un livre par magasin ; la société ouvre et clôt ; le magasin inscrit (vendeur si autorisé) ; le cabinet contrôle sans écrire
+// Livre de police : un livre par établissement ; la société ouvre et clôt ; l’établissement inscrit (vendeur si autorisé) ; le cabinet contrôle sans écrire
 const { chromium } = require('playwright');
 (async () => {
   const [file] = process.argv.slice(2);
@@ -21,12 +21,12 @@ const { chromium } = require('playwright');
   const joindre = () => page.setInputFiles('#modal [name="bon"]', FIC);
   const BON = { nom: 'Martin', pre: 'Camille', dom: '3 rue des Lilas, 93100 Montreuil', num: 'X4RT55Z12', pdt: '2022-05-10', aut: 'Préfecture de la Seine-Saint-Denis', obj: 'Smartphone Samsung Galaxy S21 · 128 Go · noir', ser: '356938035643809', prix: '140', pay: 'vir' };
 
-  await step('propriétaire : un livre par magasin', async () => {
+  await step('propriétaire : un livre par établissement', async () => {
     await go('shaddad', STOCK_LP);
     const L = await page.evaluate(() => [...document.querySelectorAll('[data-a="lpsel"]')].map(x => x.dataset.g).join(','));
     t(L === 'PAR,MTR,VIN', 'Mobile Express : trois livres (' + L + ')');
     const nums = await page.evaluate(() => [...document.querySelectorAll('main .mono')].map(x => x.textContent));
-    t(nums.length > 0 && nums.every(n => /^PAR-\d{3}$/.test(n)), 'Paris : numérotation propre au magasin (' + nums.slice(0, 2).join(', ') + '…)');
+    t(nums.length > 0 && nums.every(n => /^PAR-\d{3}$/.test(n)), 'Paris : numérotation propre à l’établissement (' + nums.slice(0, 2).join(', ') + '…)');
     t(await has('[data-vendeurs-autorises]') === false || true, 'vendeurs autorisés affichés au propriétaire');
     t(!/Mme |M\. [A-Z]{2}/.test(await page.evaluate(() => document.querySelector('main').innerText)), 'aucune civilité affichée pour les vendeurs');
     t(await has('main [data-a="lpnew"]') && await has('main [data-a="lpclore"]'), 'propriétaire : Nouveau rachat et Clore');
@@ -34,9 +34,9 @@ const { chromium } = require('playwright');
 
   await step('responsable de Montreuil : inscrit un rachat dans son livre seulement', async () => {
     await go('hperrin', { v: 'm', g: 'MTR', t: 'dash' });
-    t(/Livre de police/.test(await page.evaluate(() => [...document.querySelectorAll('nav .nl')].map(x => x.textContent).join('|'))), 'H. Perrin : Livre de police au menu de son magasin');
+    t(/Livre de police/.test(await page.evaluate(() => [...document.querySelectorAll('nav .nl')].map(x => x.textContent).join('|'))), 'H. Perrin : Livre de police au menu de son établissement');
     await go('hperrin', { v: 'm', g: 'MTR', t: 'police' });
-    const L = await page.evaluate(() => [...document.querySelectorAll('[data-livre-du-magasin]')].map(x => x.dataset.livreDuMagasin).join(','));
+    const L = await page.evaluate(() => [...document.querySelectorAll('[data-livre-du-etablissement]')].map(x => x.dataset.livreDuEtablissement).join(','));
     t(L === 'MTR' && !(await has('[data-a="lpsel"]')), 'H. Perrin ne voit que le livre de Montreuil (' + L + ')');
     t(!(await has('main [data-a="lpclore"]')) && !(await has('main [data-a="lpouvrir"]')), 'responsable : ni Clore ni Ouvrir');
     const avant = await page.evaluate(() => [lignesDu('0641', 'MTR').length, prochainNumero('0641', 'MTR'), regOf('0641', 'cab').length]);
@@ -56,13 +56,13 @@ const { chromium } = require('playwright');
     const apres = await page.evaluate(() => [lignesDu('0641', 'MTR').length, regOf('0641', 'cab').length, S.lpx['0641'].slice(-1)[0]]);
     t(apres[0] === avant[0] + 1 && apres[1] === avant[2] + 1, 'une ligne au livre et un objet au registre des objets');
     t(apres[2].bon && apres[2].bon.f === 'bon-rachat-signe.jpg' && apres[2].sig === 1, 'le bon signé est joint à la ligne');
-    t(apres[2].v.nom === 'MARTIN' && apres[2].v.pid.nat && apres[2].mg === 'MTR' && !apres[2].v.civ, 'ligne complète, sans civilité, au magasin de Montreuil');
+    t(apres[2].v.nom === 'MARTIN' && apres[2].v.pid.nat && apres[2].mg === 'MTR' && !apres[2].v.civ, 'ligne complète, sans civilité, à l’établissement de Montreuil');
     t(apres[2].v.qual === 'Particulier', 'la qualité « Particulier » vient du choix, sans la ressaisir');
     await click('main [data-a="lpnew"]'); await fill(BON); await submit();
     t(/déjà inscrit au livre/.test(await toast()), 'même IMEI une deuxième fois : refusé');
   });
 
-  await step('responsable : pas le livre d’un autre magasin ; les pièces manquantes se lisent dans le livre', async () => {
+  await step('responsable : pas le livre d’un autre établissement ; les pièces manquantes se lisent dans le livre', async () => {
     await page.evaluate(() => { const y = S.lpx['0641'].find(z => z.mg === 'MTR'); y.v.pidAvant = y.v.pid; delete y.v.pid; });
     await go('hperrin', { v: 'm', g: 'MTR', t: 'dash' });
     t(!/Livre de police|rachat sans pièce/.test(await page.evaluate(() => document.querySelector('main').innerText)), 'tableau de bord : le livre n’y est plus');
@@ -70,7 +70,7 @@ const { chromium } = require('playwright');
     t(await page.evaluate(() => { const b = document.querySelector('[data-lp-filtres] [data-k="e"][data-v="pid"]'); return !!b && !b.disabled; }), 'le livre : « Pièce manquante » signalée');
     await page.evaluate(() => { const y = S.lpx['0641'].find(z => z.mg === 'MTR' && z.v.pidAvant); y.v.pid = y.v.pidAvant; delete y.v.pidAvant; });
     await go('hperrin', { v: 'm', g: 'PAR', t: 'police' });
-    t(!(await has('[data-livre-du-magasin]')), 'H. Perrin : pas de livre de Paris');
+    t(!(await has('[data-livre-du-etablissement]')), 'H. Perrin : pas de livre de Paris');
   });
 
   await step('vendeur : seulement si la société l’autorise', async () => {
@@ -212,9 +212,9 @@ const { chromium } = require('playwright');
     await page.evaluate(() => closeModal());
     /* deux factures d'achat validées avec un lot : l'une sans TVA (marge), l'autre avec TVA facturée */
     const ctx = await page.evaluate(() => {
-      const M = magData('0641', 'MTR'), F_ = M.fours.filter(x => !x.arch), mk = (id, four, numF, nom, puHt, t) => ({ id, num: 'ACH-MTR-2027-0009' + id.slice(-2), four, numF, date: TODAY, val: TODAY, st: 'validee', src: 'manuelle', piece: numF + '.pdf', esc: 0, notes: '', L: [{ k: 'lot:' + id, lot: {}, ref: 'Lot', nom, q: 1, puHt, t }], ...totAchat([{ q: 1, puHt, t }]), par: 'H. Perrin' });
+      const M = etabData('0641', 'MTR'), F_ = M.fours.filter(x => !x.arch), mk = (id, four, numF, nom, puHt, t) => ({ id, num: 'ACH-MTR-2027-0009' + id.slice(-2), four, numF, date: TODAY, val: TODAY, st: 'validee', src: 'manuelle', piece: numF + '.pdf', esc: 0, notes: '', L: [{ k: 'lot:' + id, lot: {}, ref: 'Lot', nom, q: 1, puHt, t }], ...totAchat([{ q: 1, puHt, t }]), par: 'H. Perrin' });
       M.achats.push(mk('acLOT01', F_[0].id, 'F-LOT-1', 'Lot de smartphones', 12000, 0), mk('acLOT02', F_[1].id, 'F-LOT-2', 'Lot de tablettes', 15000, 20));
-      garderLeMagasin('0641', 'MTR', M);
+      garderLeEtablissement('0641', 'MTR', M);
       return { four: F_[0].id, nom: F_[0].nom, four2: F_[1].id, ach: 'acLOT01' };
     });
     await clear(); await click('main [data-a="lpnew"]');
@@ -237,7 +237,7 @@ const { chromium } = require('playwright');
     const y = await page.evaluate(() => lignesDu('0641', 'MTR').slice(-1)[0]);
     t(y.v.pro === 1 && y.v.nom === ctx.nom && !y.v.pid && y.fac.mode === 'lien' && y.fac.ach === ctx.ach && !y.bon, 'la ligne : le professionnel, sa facture référencée, sans pièce ni bon');
     t(y.v.rep && y.v.rep.nom === 'BENALI' && y.v.rep.pre === 'Yanis' && y.v.rep.fn === 'livreur' && y.v.rep.pid.num === 'B7XK20Q41', 'la ligne : le représentant présent et sa pièce');
-    t(await page.evaluate(([n, id]) => { const a = magData('0641', 'MTR').achats.find(x => x.id === id); return (a.livre || []).some(l => l.de === n) && resteDuLot(a.L[0]) === 0; }, [y.n, ctx.ach]), 'la facture d’achat sait quelle ligne du livre elle couvre ; son lot est inscrit');
+    t(await page.evaluate(([n, id]) => { const a = etabData('0641', 'MTR').achats.find(x => x.id === id); return (a.livre || []).some(l => l.de === n) && resteDuLot(a.L[0]) === 0; }, [y.n, ctx.ach]), 'la facture d’achat sait quelle ligne du livre elle couvre ; son lot est inscrit');
     t(await page.evaluate(n => { const o = (S.regx['0641'] || []).find(x => x.lp === n); return o.orig === 'pro' && o.reg === 'marge'; }, y.n), 'registre des objets : origine professionnelle, sur la marge');
     const cell = await page.evaluate(n => [...document.querySelectorAll('main tbody tr')].find(tr => tr.innerText.includes(n)).innerText, y.n);
     t(/Professionnel/.test(cell) && /Facture d’achat/.test(cell) && !/Compléter/.test(cell) && !/Bon manquant/.test(cell), 'le livre : « Professionnel », la facture, ni « Compléter » ni « Bon manquant »');
@@ -262,7 +262,7 @@ const { chromium } = require('playwright');
     const y2 = await page.evaluate(() => lignesDu('0641', 'MTR').slice(-1)[0]);
     t(y2.v.pro && y2.fac.mode === 'lien' && y2.fac.tva === 'normal' && !y2.v.rep, 'la ligne : la facture du lot référencée, TVA facturée, sans représentant exigé');
     t(await page.evaluate(n => (S.regx['0641'] || []).find(x => x.lp === n).reg === 'normal', y2.n), 'registre des objets : TVA normale');
-    t(await page.evaluate(n => { const p = magData('0641', 'MTR').produits.find(x => x.occ && x.occ.lp === n); return p && p.cmup === 15000 && p.t === 20 && p.stock === 1; }, y2.n), 'le produit : coût hors taxe 150,00 €, TVA 20 %, stock 1');
+    t(await page.evaluate(n => { const p = etabData('0641', 'MTR').produits.find(x => x.occ && x.occ.lp === n); return p && p.cmup === 15000 && p.t === 20 && p.stock === 1; }, y2.n), 'le produit : coût hors taxe 150,00 €, TVA 20 %, stock 1');
   });
 
   await step('cabinet : contrôle, n’écrit pas', async () => {
@@ -276,8 +276,8 @@ const { chromium } = require('playwright');
     t(await page.evaluate(() => typeof A.lpnew === 'function' && (A.lpnew({ d: '0641', g: 'PAR' }), !document.querySelector('#f-lpnew'))), 'cabinet : le geste « Nouveau rachat » est refusé même appelé directement');
   });
 
-  await step('ouvrir un livre pour un nouveau magasin, puis le clore', async () => {
-    await page.evaluate(() => { S.magx = S.magx || {}; S.magx['0641'] = [{ code: 'BAG', nom: 'Bagnolet · Gallieni', ville: 'Bagnolet' }]; });
+  await step('ouvrir un livre pour un nouvel établissement, puis le clore', async () => {
+    await page.evaluate(() => { S.etabx = S.etabx || {}; S.etabx['0641'] = [{ code: 'BAG', nom: 'Bagnolet · Gallieni', ville: 'Bagnolet' }]; });
     await go('shaddad', STOCK_LP);
     await click('main [data-a="lpouvrir"]');
     await submit();
@@ -391,14 +391,14 @@ const { chromium } = require('playwright');
   });
 
   await step('ouvrir un livre avec son ancien livre papier', async () => {
-    await page.evaluate(() => { S.magx['0641'].push({ code: 'ROS', nom: 'Rosny · Grand Ciel', ville: 'Rosny-sous-Bois' }); });
+    await page.evaluate(() => { S.etabx['0641'].push({ code: 'ROS', nom: 'Rosny · Grand Ciel', ville: 'Rosny-sous-Bois' }); });
     await go('shaddad', STOCK_LP); await click('main [data-a="lpouvrir"]');
     await page.selectOption('#modal [name="g"]', 'ROS');
     await page.check('#modal [name="pap"]'); await page.fill('#modal [name="papdt"]', '2027-11-30'); await submit();
     t(/où l’ancien livre papier est rangé/.test(await toast()), 'livre papier sans lieu : refusé');
-    await clear(); await page.fill('#modal [name="paplieu"]', 'Au magasin, coffre'); await submit();
+    await clear(); await page.fill('#modal [name="paplieu"]', 'À l’établissement, coffre'); await submit();
     const L = await page.evaluate(() => livreDe('0641', 'ROS'));
-    t(L && L.papier === '2027-11-30' && L.papLieu === 'Au magasin, coffre' && L.by === 'S. Haddad', 'livre ouvert avec son ancien livre papier');
+    t(L && L.papier === '2027-11-30' && L.papLieu === 'À l’établissement, coffre' && L.by === 'S. Haddad', 'livre ouvert avec son ancien livre papier');
   });
 
   await step('fiche du rachat : tout ce qui a été saisi, à voir et à imprimer, photos comprises', async () => {

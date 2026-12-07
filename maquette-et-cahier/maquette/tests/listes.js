@@ -1,4 +1,4 @@
-// Les listes du magasin refaites sur le modèle de « Clients » : tuiles, segments, recherche, tri, pages, colonnes, droits
+// Les listes de l’établissement refaites sur le modèle de « Clients » : tuiles, segments, recherche, tri, pages, colonnes, droits
 const { chromium } = require('playwright');
 (async () => {
   const [file] = process.argv.slice(2);
@@ -26,24 +26,24 @@ const { chromium } = require('playwright');
   t(/Affichage de 1 à 25 sur \d+ résultats/.test(await pied('factures')) && (await lignes('factures')).length === 25, 'factures : 25 lignes par page');
   t(/Total TTC : [\d\s ]+,\d\d €/.test(await pied('factures')), 'factures : total TTC de la sélection');
   await page.click('main .cx-tile[data-v="retard"]'); await W();
-  let st = await ev(() => { const { M } = ctxMag(); return [...document.querySelectorAll('#liste-factures tbody tr')].map(tr => etatFact(M, M.docs.find(x => x.id === tr.dataset.id)).st); });
+  let st = await ev(() => { const { M } = ctxEtab(); return [...document.querySelectorAll('#liste-factures tbody tr')].map(tr => etatFact(M, M.docs.find(x => x.id === tr.dataset.id)).st); });
   t(st.length > 0 && st.every(s => s === 'retard'), 'tuile « En retard » : seulement les factures en retard ' + JSON.stringify(st));
   t(await ev(() => document.querySelector('main .cx-tile[data-v="retard"]').getAttribute('aria-pressed')) === 'true' && await ev(() => document.querySelector('#lx-factures select[data-k="f"]').value) === 'retard', 'la tuile et le menu « Statut » disent la même chose');
   await page.click('main .cx-tile[data-v="retard"]'); await W();
   t(await ev(() => !route().f), 'un second clic sur la tuile retire le filtre');
   await page.click('#lx-factures .cx-seg button[data-v="ticket"]'); await W();
-  st = await ev(() => { const { M } = ctxMag(); return [...document.querySelectorAll('#liste-factures tbody tr')].map(tr => M.docs.find(x => x.id === tr.dataset.id).ty); });
+  st = await ev(() => { const { M } = ctxEtab(); return [...document.querySelectorAll('#liste-factures tbody tr')].map(tr => M.docs.find(x => x.id === tr.dataset.id).ty); });
   t(st.length && st.every(x => x === 'ticket'), 'segment « Tickets » : seulement des tickets');
   await page.click('#lx-factures .cx-seg button[data-v=""]'); await W();
   await page.selectOption('#lx-factures select[data-k="f"]', 'brouillon'); await W();
-  st = await ev(() => { const { M } = ctxMag(); return [...document.querySelectorAll('#liste-factures tbody tr')].map(tr => M.docs.find(x => x.id === tr.dataset.id).st); });
+  st = await ev(() => { const { M } = ctxEtab(); return [...document.querySelectorAll('#liste-factures tbody tr')].map(tr => M.docs.find(x => x.id === tr.dataset.id).st); });
   t(st.length && st.every(x => x === 'brouillon'), 'menu « Statut » : brouillons');
   await page.selectOption('#lx-factures select[data-k="f"]', ''); await W();
   await page.click('#liste-factures th button[data-k="ttc"]'); await W();
-  let ttc = await ev(() => { const { M } = ctxMag(); return [...document.querySelectorAll('#liste-factures tbody tr')].map(tr => M.docs.find(x => x.id === tr.dataset.id).ttc); });
+  let ttc = await ev(() => { const { M } = ctxEtab(); return [...document.querySelectorAll('#liste-factures tbody tr')].map(tr => M.docs.find(x => x.id === tr.dataset.id).ttc); });
   t(ttc.every((v, i) => !i || ttc[i - 1] >= v), 'tri par TTC : du plus grand au plus petit au premier clic');
   await page.click('#liste-factures th button[data-k="ttc"]'); await W();
-  ttc = await ev(() => { const { M } = ctxMag(); return [...document.querySelectorAll('#liste-factures tbody tr')].map(tr => M.docs.find(x => x.id === tr.dataset.id).ttc); });
+  ttc = await ev(() => { const { M } = ctxEtab(); return [...document.querySelectorAll('#liste-factures tbody tr')].map(tr => M.docs.find(x => x.id === tr.dataset.id).ttc); });
   t(ttc.every((v, i) => !i || ttc[i - 1] <= v), 'tri par TTC : second clic, du plus petit au plus grand');
   t(await ev(() => document.querySelector('#liste-factures th[aria-sort="ascending"]') !== null), 'l’en-tête trié porte aria-sort');
   await page.click('#liste-factures .cx-pg button[data-p="2"]'); await W();
@@ -59,7 +59,7 @@ const { chromium } = require('playwright');
   t(await ev(() => !!document.querySelector('#pop input[data-k="reste"]')), 'le menu des colonnes reste ouvert');
   await page.check('#pop input[data-k="reste"]'); await page.keyboard.press('Escape'); await W();
   /* recherche : le tableau seul se redessine, le champ garde le curseur */
-  const num = await ev(() => { const { M } = ctxMag(); return M.docs.filter(x => x.ty === 'facture' && x.num)[0].num; });
+  const num = await ev(() => { const { M } = ctxEtab(); return M.docs.filter(x => x.ty === 'facture' && x.num)[0].num; });
   await page.click('#lx-factures input[data-i="lxq"]'); await page.keyboard.type(num.slice(-6));
   await W();
   t(await ev(() => document.activeElement && document.activeElement.dataset.i === 'lxq'), 'la recherche garde le curseur');
@@ -84,7 +84,7 @@ const { chromium } = require('playwright');
 
   /* le vendeur : ses seules ventes, ni « Vendeur » ni « Créée par » */
   await go('tgirard', { v: 'm', g: 'VIN', t: 'factures' }); await W();
-  const r1 = await ev(() => { const { M } = ctxMag(); return { autres: [...document.querySelectorAll('#liste-factures tbody tr')].filter(tr => M.docs.find(x => x.id === tr.dataset.id).par !== 'T. Girard').length, vendeur: !!document.querySelector('#lx-factures select[data-k="par"]'), info: !!document.querySelector('main .lx-info') }; });
+  const r1 = await ev(() => { const { M } = ctxEtab(); return { autres: [...document.querySelectorAll('#liste-factures tbody tr')].filter(tr => M.docs.find(x => x.id === tr.dataset.id).par !== 'T. Girard').length, vendeur: !!document.querySelector('#lx-factures select[data-k="par"]'), info: !!document.querySelector('main .lx-info') }; });
   t(r1.autres === 0 && !r1.vendeur && r1.info, 'vendeur : ses ventes, sans menu « Vendeur », avec la phrase sur les droits ' + JSON.stringify(r1));
   t(!(await entetes('factures')).some(h => /créée par/i.test(h)), 'vendeur : « Créée par » masquée par défaut');
   await go('hperrin', { v: 'm', g: 'MTR', t: 'factures' }); await W();
@@ -94,7 +94,7 @@ const { chromium } = require('playwright');
   await go('hperrin', { v: 'm', g: 'MTR', t: 'produits' }); await W();
   t((await entetes('produits')).some(h => /marge ht/i.test(h)), 'responsable : colonne « Marge HT »');
   await page.click('main .cx-tile[data-v="bas"]'); await W();
-  st = await ev(() => { const { M } = ctxMag(); return [...document.querySelectorAll('#liste-produits tbody tr')].map(tr => etatStock(M.produits.find(p => p.id === tr.dataset.id))); });
+  st = await ev(() => { const { M } = ctxEtab(); return [...document.querySelectorAll('#liste-produits tbody tr')].map(tr => etatStock(M.produits.find(p => p.id === tr.dataset.id))); });
   t(st.length && st.every(s => s === 'bas' || s === 'rupture'), 'tuile « À réapprovisionner » : stock bas ou rupture');
   await go('tgirard', { v: 'm', g: 'VIN', t: 'produits' }); await W();
   const r2 = await ev(() => ({ marge: [...document.querySelectorAll('#liste-produits thead th')].some(th => /marge/i.test(th.innerText)), crayon: !!document.querySelector('#liste-produits [title="Modifier"]'), valeur: [...document.querySelectorAll('main .cx-tile')].some(x => /Valeur du stock/.test(x.innerText)), nouveau: [...document.querySelectorAll('main .fi-hd .fi-btn')].some(x => /Nouveau produit/.test(x.innerText)) }));
@@ -119,13 +119,13 @@ const { chromium } = require('playwright');
   /* paiements : la tuile « Aujourd'hui » et le total */
   await go('hperrin', { v: 'm', g: 'MTR', t: 'paiements' }); await W();
   await page.click('main .cx-tile[data-v="jour"]'); await W();
-  st = await ev(() => { const { M } = ctxMag(); return [...document.querySelectorAll('#liste-paiements tbody tr')].map(tr => M.pays.find(p => p.id === tr.dataset.id).at); });
+  st = await ev(() => { const { M } = ctxEtab(); return [...document.querySelectorAll('#liste-paiements tbody tr')].map(tr => M.pays.find(p => p.id === tr.dataset.id).at); });
   t(st.every(a => a === '2027-12-03'), 'tuile « Aujourd’hui » : les paiements du jour');
 
-  /* le cabinet n'entre plus dans le magasin : la liste des factures mène à « Ventes et achats » du client */
+  /* le cabinet n'entre plus dans l’établissement : la liste des factures mène à « Ventes et achats » du client */
   await ev(() => { localStorage.clear(); S = initState(); S.tourOpen = false; ouvrirLeClient('0641'); S.per = 'claire'; S.route.claire = { v: 'm', g: 'MTR', t: 'factures' }; render(); });
   await W(200);
-  t(await ev(() => S.route.claire.v === 'dos' && S.route.claire.t === 'vach' && !document.querySelector('#liste-factures') && !!document.querySelector('.cpt')), 'cabinet : la liste des factures du magasin mène à « Ventes et achats »');
+  t(await ev(() => S.route.claire.v === 'dos' && S.route.claire.t === 'vach' && !document.querySelector('#liste-factures') && !!document.querySelector('.cpt')), 'cabinet : la liste des factures de l’établissement mène à « Ventes et achats »');
 
   /* téléphone : rien ne déborde */
   await page.setViewportSize({ width: 390, height: 844 });

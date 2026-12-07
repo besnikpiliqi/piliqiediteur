@@ -1,5 +1,7 @@
 # Contradictions entre la maquette, le cahier et les règles de PILIQI
 
+> Écrit avant le renommage du 07/12/2026 : « magasin » s'y lit « établissement ». Les citations restent telles qu'elles étaient.
+
 Tri du 7 décembre 2026. Lecture seule : aucun autre fichier n'a été modifié.
 
 ## 1. Résumé

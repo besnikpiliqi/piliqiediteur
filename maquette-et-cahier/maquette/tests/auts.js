@@ -1,4 +1,4 @@
-// Autorisations d'un compte de magasin : toutes celles de PILIQI, modèles des rôles, groupes, recherche, gestes de la grille
+// Autorisations d'un compte d’établissement : toutes celles de PILIQI, modèles des rôles, groupes, recherche, gestes de la grille
 const { chromium } = require('playwright');
 (async () => {
   const [file] = process.argv.slice(2);
@@ -74,7 +74,7 @@ const { chromium } = require('playwright');
     t(e.n === 47 && e.on.length > 0, 'la fenêtre reprend ses cases (' + e.on.length + ')');
   });
 
-  await step('administrateur : ses autorisations de magasin', async () => {
+  await step('administrateur : ses autorisations d’établissement', async () => {
     await page.evaluate(() => { closeModal(); localStorage.clear(); S = initState(); S.tourOpen = false; S.per = 'shaddad'; S.route.shaddad = { v: 'soc', t: 'membres' }; render(); });
     await page.evaluate(() => A.admcree()); await page.waitForTimeout(150);
     const e = await etat();

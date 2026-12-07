@@ -6,9 +6,9 @@ Ce guide explique comment construire, dans le vrai PILIQI, des écrans **identiq
 
 - **La cible, ce sont les images.** Chaque écran de la version 31 a une image dans `modeles/ecrans/` :
   - 229 écrans sur ordinateur, à 1440 px ;
-  - les 74 écrans du magasin aussi sur téléphone, à 390 px.
+  - les 74 écrans de l'établissement aussi sur téléphone, à 390 px.
 
-  On les voit à la suite dans les galeries ([magasin](modeles/GALERIE-magasin.md), [société](modeles/GALERIE-societe.md), [cabinet](modeles/GALERIE-cabinet.md)). [ECRANS.md](ECRANS.md) donne, pour chaque écran, sa route dans la maquette et les personnes qui y ont accès.
+  On les voit à la suite dans les galeries ([établissement](modeles/GALERIE-etablissement.md), [société](modeles/GALERIE-societe.md), [cabinet](modeles/GALERIE-cabinet.md)). [ECRANS.md](ECRANS.md) donne, pour chaque écran, sa route dans la maquette et les personnes qui y ont accès.
 - **Ce qui doit être identique** :
   - les textes, mot pour mot ;
   - l'ordre des blocs, des champs et des colonnes ;
@@ -24,7 +24,7 @@ Ce guide explique comment construire, dans le vrai PILIQI, des écrans **identiq
   | --- | --- | --- |
   | cabinet | bleu ciel | `#0284C7` |
   | société | émeraude | `#059669` |
-  | magasin | indigo | `#4F46E5` |
+  | établissement | indigo | `#4F46E5` |
 
   Les composants natifs de Filament donnent donc l'essentiel. Le reste passe par des vues Blade et des feuilles CSS enregistrées par `FilamentAsset`, comme `resources/css/tableaux.css` et `charges.css` aujourd'hui.
 - **La teinte exacte suit `App\Filament\CouleursLisibles`.** Cette classe fonce certaines teintes pour garder un contraste AA, selon la décision de l'éditeur du 15/11/2026. Si la maquette montre une teinte plus claire, c'est celle de `CouleursLisibles` qui reste.
@@ -33,7 +33,7 @@ Ce guide explique comment construire, dans le vrai PILIQI, des écrans **identiq
 
 | Dans la maquette | Panneau de PILIQI | Adresse |
 | --- | --- | --- |
-| route `{"v":"m", …}` : espace magasin | `app` | `/app/{uuid du magasin}` |
+| route `{"v":"m", …}` : espace établissement | `app` | `/app/{uuid de l'établissement}` |
 | routes `acc`, `ventes`, `achats`, `banque`, `fin`, `mc`, `mir`, `soc` : espace société | `societe` | `/societe/{uuid de la société}` |
 | routes `home`, `queue`, `ech`, `msgs`, `team`, `params`, `audit`, `jur`, `dos` : espace cabinet | `cabinet` | `/cabinet/{uuid du cabinet}` |
 | « Qui regarde » : une personne et son rôle | un compte, ses autorisations (`PermissionRegistry`) et les policies | — |
@@ -92,7 +92,7 @@ Les fonctions ci-dessous sont dans `maquette/demo/`. L'équivalent dans Filament
 
 Ce sont les valeurs effectives, après toutes les feuilles CSS, relevées par `maquette/outils/jetons.js` dans chacun des trois espaces, en clair et en sombre. Les variables `--ac…` portent la couleur du panneau. Pour les écarts de teinte, voir plus haut `CouleursLisibles`.
 
-| Jeton | cabinet · clair | société · clair | magasin · clair | cabinet · sombre | société · sombre | magasin · sombre |
+| Jeton | cabinet · clair | société · clair | établissement · clair | cabinet · sombre | société · sombre | établissement · sombre |
 | --- | --- | --- | --- | --- | --- | --- |
 | `police du texte` | Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans… | Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans… | Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans… | Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans… | Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans… | Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans… |
 | `taille du texte` | 14px | 14px | 14px | 14px | 14px | 14px |

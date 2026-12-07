@@ -1,5 +1,5 @@
 /* ------------------------------------------------------------------ démarrage */
-/* le cabinet lit, trie et filtre la liste des clients d'un magasin, sans rien y changer */
+/* le cabinet lit, trie et filtre la liste des clients d'un établissement, sans rien y changer */
 for (const t of ['A', 'CH', 'I']) GESTES_CLIENTS_LECTURE[t].forEach(k => GESTES_CAB[t].add(k));
 /* un tableau plus large que son cadre garde sa colonne de gestes visible à droite (voir .deb-a dans app4.css) :
    repéré après chaque affichage, dans la page comme dans une fenêtre, et quand la fenêtre du navigateur change de taille */

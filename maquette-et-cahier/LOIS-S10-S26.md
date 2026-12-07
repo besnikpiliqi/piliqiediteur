@@ -1,5 +1,7 @@
 # Points de loi S10 à S26 : textes lus et décisions
 
+> Écrit avant le renommage du 07/12/2026 : « magasin » s'y lit « établissement ». Les citations restent telles qu'elles étaient.
+
 Relecture du 07/12/2026 par le relecteur TVA, caisse et droit. Chaque décision ci-dessous remplace la proposition de la partie 3 de `CONTRADICTIONS.md` et peut devenir une règle telle quelle.
 
 ## Ce qui vaut pour tous les points

@@ -1,5 +1,5 @@
 /* ==================================================================
-   AUTORISATIONS D'UN COMPTE DANS UN MAGASIN — toutes celles de PILIQI
+   AUTORISATIONS D'UN COMPTE DANS UN ÉTABLISSEMENT — toutes celles de PILIQI
    (PermissionRegistry : libellés, familles, modèles des rôles), dans un
    écran plus rapide : une grille « domaine × geste », la vente à part,
    les cases réservées au propriétaire à part, un compteur, l'écart avec
@@ -17,7 +17,7 @@ const AUT = {
   'devis.view': 'Devis : voir', 'devis.create': 'Devis : créer', 'devis.update': 'Devis : modifier, et supprimer un brouillon jamais envoyé', 'devis.envoyer': 'Devis : envoyer (numéroter, envoyer par e-mail)',
   'facture.view': 'Factures : voir (les siennes)', 'facture.view_toutes': 'Factures : voir celles de toute l’équipe', 'facture.create': 'Factures : créer', 'facture.emettre': 'Factures : émettre',
   'facture.envoyer': 'Factures : envoyer par e-mail et relancer', 'facture.justifier': 'Factures : noter les preuves d’exonération et les bordereaux de détaxe',
-  'relances.regler': 'Relances : régler les relances automatiques', 'parametres.gerer': 'Paramètres du magasin : coordonnées, références d’acheteur, échéance et mentions des factures',
+  'relances.regler': 'Relances : régler les relances automatiques', 'parametres.gerer': 'Paramètres de l’établissement : coordonnées, références d’acheteur, échéance et mentions des factures',
   'paiement.view': 'Paiements : voir', 'paiement.creer': 'Paiements : enregistrer', 'paiement.contre_passer': 'Paiements : contre-passer une saisie erronée',
   'avoir.view': 'Avoirs : voir', 'avoir.creer': 'Avoirs : créer', 'avoir.envoyer': 'Avoirs : envoyer par e-mail',
   'cloture_caisse.view': 'Clôture de caisse : voir (les siennes)', 'cloture_caisse.view_toutes': 'Clôture de caisse : voir celles de toute l’équipe', 'cloture_caisse.gerer': 'Clôture de caisse : clôturer manuellement',
@@ -59,7 +59,7 @@ const AUT_COURT = {
   'cloture_caisse.view': 'Les siennes', 'cloture_caisse.view_toutes': 'Celles de toute l’équipe', 'cloture_caisse.gerer': 'Clôturer la journée',
   'devis.update': 'Modifier, supprimer un brouillon', 'devis.envoyer': 'Envoyer', 'paiement.contre_passer': 'Contre-passer', 'avoir.envoyer': 'Envoyer',
   'produit.ajuster_stock': 'Gérer le stock', 'produit.voir_valeur_stock': 'Valeur du stock', 'facture_achat.valider': 'Valider', 'caisse_securisee.consulter': 'Consulter, exporter',
-  'vente.remises_et_prix': 'Remises et prix d’un service', 'prix_vente.regler': 'Barème des prix de vente', 'relances.regler': 'Relances automatiques', 'parametres.gerer': 'Paramètres du magasin',
+  'vente.remises_et_prix': 'Remises et prix d’un service', 'prix_vente.regler': 'Barème des prix de vente', 'relances.regler': 'Relances automatiques', 'parametres.gerer': 'Paramètres de l’établissement',
   'facture.create': 'Créer un ticket ou une facture', 'facture.emettre': 'Émettre', 'paiement.creer': 'Enregistrer un encaissement', 'stock.vendre_sans_stock': 'Vendre sans stock',
   'documents.telecharger': 'Télécharger les documents par période', 'tableau_de_bord.graphiques': 'Voir les graphiques', 'charges.ajouter': 'Ajouter des charges',
 };
@@ -67,7 +67,7 @@ const AUT_COURT = {
 const AUT_AIDE = {
   'facture.view': 'Sans « celles de toute l’équipe », la personne ne voit et n’encaisse que les factures qu’elle a créées ; son tableau de bord montre « Mes ventes ».',
   'cloture_caisse.view': 'Sans « celles de toute l’équipe », la personne ne voit que les clôtures qu’elle a déclenchées.',
-  'cloture_caisse.gerer': 'Clôturer la journée du magasin. Chaque vendeur ferme toujours sa propre caisse, sans autorisation.',
+  'cloture_caisse.gerer': 'Clôturer la journée de l’établissement. Chaque vendeur ferme toujours sa propre caisse, sans autorisation.',
   'produit.ajuster_stock': 'Reçoit les alertes de stock bas ou négatif.',
   'produit.voir_valeur_stock': 'Information sensible : aucun modèle ne la coche d’office.',
   'stock.vendre_sans_stock': 'Après un avertissement, qui se renouvelle si le stock a encore baissé. Aucun modèle ne la coche d’office.',
@@ -90,7 +90,7 @@ function modeleDuRole(d, role) {
 const ROLES_AUT = {
   vend: ['Vendeur', 'Vend et encaisse avec sa caisse personnelle ; ne voit que ses factures.'],
   obs: ['Observateur', 'Consulte les fiches et les documents, sans rien vendre.'],
-  resp: ['Responsable', 'Tous les droits du magasin, sans case.'],
+  resp: ['Responsable', 'Tous les droits de l’établissement, sans case.'],
 };
 
 /* le bloc entier : le rôle (sauf pour un administrateur), puis les cases */
@@ -105,7 +105,7 @@ function autorisationsDuCompte(d, o = {}) {
   let h = `<div class="aut" data-aut data-d="${d}" data-role="${role}">`;
   if (o.roles) {
     h += `<fieldset class="aut-roles"><legend>Rôle <span class="req">*</span></legend>${o.roles.map(r => `<label class="aut-role"><input type="radio" name="rm" value="${r}" data-c="autrole"${r === role ? ' checked' : ''}><span><b>${ROLES_AUT[r][0]}</b><small>${ROLES_AUT[r][1]}</small></span></label>`).join('')}</fieldset>`;
-    h += `<div class="aut-resp" ${role === 'resp' ? '' : 'hidden'}>${hi('shield', 20)}<p><b>Un responsable a toutes les autorisations de son magasin, sans case</b> : la vente, les remises et les prix, les avoirs, les achats, le stock, la caisse et les clôtures, les paramètres et l’équipe du magasin. Jamais celles de la société.${prop ? ' Seules les cases réservées au propriétaire se cochent pour lui.' : ''}</p></div>`;
+    h += `<div class="aut-resp" ${role === 'resp' ? '' : 'hidden'}>${hi('shield', 20)}<p><b>Un responsable a toutes les autorisations de son établissement, sans case</b> : la vente, les remises et les prix, les avoirs, les achats, le stock, la caisse et les clôtures, les paramètres et l’équipe de l’établissement. Jamais celles de la société.${prop ? ' Seules les cases réservées au propriétaire se cochent pour lui.' : ''}</p></div>`;
   }
   /* la grille hors vente */
   const lignes = AUT_DOMAINES.map(D => {
@@ -125,7 +125,7 @@ function autorisationsDuCompte(d, o = {}) {
       <span class="aut-sp"></span>
       <button type="button" class="fi-lk" data-a="autmodele" hidden>${hi('uturn', 16)}Revenir au modèle</button>
     </div>
-    <p class="aut-aide">${esc(o.aide || 'Le rôle choisi les a précochées : cochez ou décochez ce que cette personne peut voir et faire dans ce magasin. Un point bleu marque une case du modèle du rôle.')}</p>
+    <p class="aut-aide">${esc(o.aide || 'Le rôle choisi les a précochées : cochez ou décochez ce que cette personne peut voir et faire dans cet établissement. Un point bleu marque une case du modèle du rôle.')}</p>
     <div class="aut-wrap"><table class="aut-mx"><thead><tr><th scope="col">Domaine <span class="aut-tt"><button type="button" data-a="auttout" data-v="1">Tout cocher</button><button type="button" data-a="auttout" data-v="0">Tout décocher</button></span></th>${AUT_COLS.map(([c, t]) => `<th scope="col"><button type="button" data-a="autcol" data-col="${c}" title="Cocher ou décocher toute la colonne">${t}</button></th>`).join('')}<th scope="col">Autres gestes</th></tr></thead><tbody>${lignes}<tr class="aut-vide" hidden><td colspan="6">Aucune autorisation ne correspond à cette recherche.</td></tr></tbody></table></div>
     ${nVente.length ? `<section class="aut-grp aut-vente"><div class="aut-gh">${hi('cart', 18)}<div><b>Vente</b><small>${esc(o.aideVente || 'Créer et émettre un ticket ou une facture, enregistrer un encaissement, vendre sans stock : cette personne aura sa caisse personnelle.')}</small></div></div><div class="aut-chips">${nVente.map(k => cb(k, 'aut-chip', AUT_COURT[k])).join('')}</div></section>` : ''}
   </div>`;

@@ -1,4 +1,4 @@
-# Maquette et cahier des charges · espace cabinet et magasins (règles 2027)
+# Maquette et cahier des charges · espace cabinet et établissements (règles 2027)
 
 Ce dossier sauvegarde tout le travail fait **en dehors du code de PILIQI** :
 
@@ -32,10 +32,10 @@ Ce dossier ne change aucun fichier de PILIQI. La branche `claude/sauvegarde-maqu
 **Par où commencer** (pour comprendre vite) :
 
 1. Regarder les galeries : chaque écran de la maquette en image, dans l'ordre des menus.
-   - [magasin](modeles/GALERIE-magasin.md)
+   - [établissement](modeles/GALERIE-etablissement.md)
    - [société](modeles/GALERIE-societe.md)
    - [cabinet](modeles/GALERIE-cabinet.md)
-2. Lire [COMPTES.md](COMPTES.md) : la logique des rôles (propriétaire, administrateurs, responsable, vendeur, chaque rôle du cabinet, dirigeant sans magasin). Elle renvoie à une page par compte, avec son menu exact et chaque écran tel qu'il le voit.
+2. Lire [COMPTES.md](COMPTES.md) : la logique des rôles (propriétaire, administrateurs, responsable, vendeur, chaque rôle du cabinet, dirigeant sans établissement dans PILIQI). Elle renvoie à une page par compte, avec son menu exact et chaque écran tel qu'il le voit.
 3. Lire [ETAT.md](ETAT.md) : ce qui est fait et ce qui reste à faire. Le travail commencé et pas fini est dans [en-cours/](en-cours/CLIENT-PAS-SUR-PILIQI.md).
 4. Lire [REPRODUIRE.md](REPRODUIRE.md) : comment obtenir dans PILIQI des écrans identiques à la maquette.
 5. Garder sous la main [ECRANS.md](ECRANS.md) (la liste des écrans, avec leur route et qui y a accès), puis le cahier.
@@ -49,8 +49,8 @@ maquette-et-cahier/
 ├── ECRANS.md                 les 229 écrans : titre, image, personne, route, accès
 ├── en-cours/                 travail commencé, pas fini : le client pas sur PILIQI (décision et correctif)
 ├── modeles/                  les images modèles
-│   ├── GALERIE-magasin.md, GALERIE-societe.md, GALERIE-cabinet.md   chaque écran en image (version 31)
-│   ├── ecrans/               les captures de la version 31 : ordinateur (1440 px) et téléphone (390 px) pour le magasin
+│   ├── GALERIE-etablissement.md, GALERIE-societe.md, GALERIE-cabinet.md   chaque écran en image (version 31)
+│   ├── ecrans/               les captures de la version 31 : ordinateur (1440 px) et téléphone (390 px) pour l'établissement
 │   ├── comptes/              une page par compte (droits, menu, écrans vus, refus) et les vues propres à chaque compte
 │   ├── MONTRES.md, montres/  les 68 images montrées au propriétaire pendant le travail, avec leur légende
 │   ├── style/                la toile de style : « Aujourd'hui » (fidèle à PILIQI), ancienne maquette, propositions
@@ -110,7 +110,7 @@ Pour les voir, il faut ouvrir le doc publié.
    2. la migration, avec ses gardes en base ;
    3. sa règle d'isolation ;
    4. les énumérations ;
-   5. le modèle (`BelongsToMagasin` ou `BelongsToSociete`) ;
+   5. le modèle (`BelongsToEtablissement` ou `BelongsToSociete`) ;
    6. l'autorisation ;
    7. l'action ;
    8. la policy ;
@@ -120,7 +120,7 @@ Pour les voir, il faut ouvrir le doc publié.
    12. `migrate:fresh --seed`, `app:verifier-isolation`, les tests et Pint.
 4. Ordre de construction proposé, partie par partie de l'onglet 2 :
    1. **Partie 2** : le nouveau `referentiel_autorisations_cabinet`, limité aux huit cases du client, et la migration qui retire les autres lignes.
-   2. **Partie 3** : `suivis_pieces_cabinet` et `questions_pieces`, pour l'onglet « Ventes et achats » du cabinet, qui lit les pièces du magasin sans les copier.
+   2. **Partie 3** : `suivis_pieces_cabinet` et `questions_pieces`, pour l'onglet « Ventes et achats » du cabinet, qui lit les pièces de l'établissement sans les copier.
    3. **Partie 4 · Livre de police** : `declarations_prealables`, `pieces_declaration_prealable`, `livres_police`, `rachats`, `objets_rachetes`, `mentions_rachat`, `pieces_rachat`, `presentations_livre` et `controles_livre_cabinet`.
    4. **Du livre au stock** : les changements de `factures_achat`, `lignes_achat`, `produits` et `mouvements_stock`, avec les règles RG-OCC-01 à 05.
    5. **Parties 5 à 9** : elles ne sont pas encore écrites (voir `ETAT.md`). Il faut les écrire et les faire valider avant de coder.
@@ -133,7 +133,7 @@ Pour les voir, il faut ouvrir le doc publié.
 - On ne corrige pas une facture : on fait un avoir. On ne corrige pas un paiement : on fait une contre-passation.
 - Rien n'est caché ni supprimé. Une ligne du livre de police ne se modifie jamais : on la corrige par une mention datée.
 - Les graphiques ne s'affichent que pour le propriétaire, ou pour un administrateur ou un responsable autorisé.
-- Le cabinet n'entre pas dans les magasins. Il lit les pièces de son client seulement par le lien, l'autorisation accordée et le magasin ouvert (RG-BD-05).
+- Le cabinet n'entre pas dans les établissements. Il lit les pièces de son client seulement par le lien, l'autorisation accordée et l'établissement ouvert (RG-BD-05).
 - Isolation stricte : chaque ligne appartient à un seul niveau, et chaque référence passe par une clé étrangère composée.
 - Une longue explication sous un champ devient une bulle d'information (« i ») qu'on ouvre en appuyant.
 

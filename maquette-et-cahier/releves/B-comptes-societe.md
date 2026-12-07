@@ -1,5 +1,7 @@
 # Contradictions · comptes, équipe, société et magasins, démonstration
 
+> Écrit avant le renommage du 07/12/2026 : « magasin » s'y lit « établissement ». Les citations restent telles qu'elles étaient.
+
 Référence lue : `maquette-et-cahier/` (maquette Version 31 et son cahier). Règles comparées : `comptes-et-equipe.md`, `societe-et-magasins.md`, `demonstration.md`, plus les rappels de `CLAUDE.md` (Produit, Décisions de l'éditeur, Le nouveau PILIQI). Quelques points touchent un autre thème (`cabinets.md`, `charges-et-tva.md`, `catalogue.md`, `tableau-de-bord.md`, `ecrans.md`) : ils le disent, pour les recouper avec l'agent de ce thème.
 
 Chemins : `maquette/demo/…`, `cahier/…`, `COMPTES.md`, `ETAT.md`, `README.md` et `en-cours/…` sont relatifs à `maquette-et-cahier/`. Les numéros de ligne sont ceux de la Version 31.

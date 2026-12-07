@@ -35,38 +35,38 @@ const fs = require('fs'), path = require('path');
         const R = (RIGHTS[per] || {}); o.droits.push(['Droits au cabinet (2 = modifier, 1 = consulter)', RK.map(([k, l]) => l + ' : ' + (R[k] === 2 ? 'modifier' : R[k] === 1 ? 'consulter' : 'non')).join(' · ')]);
       } else {
         const sc = scope();
-        o.droits.push(['Rôle dans la société', sc.lab + (sc.mgs ? ' (magasins : ' + sc.mgs.join(', ') + ')' : '')]);
-        o.droits.push(['Société', 'finances : ' + (sc.fin ? 'oui' : 'non') + ' · TVA : ' + (sc.tva ? 'oui' : 'non') + ' · page Cabinet comptable : ' + (sc.cab ? 'oui' : 'non') + ' · donner son accord : ' + (sc.accord ? 'oui' : 'non') + ' · charges : ' + ({ all: 'toutes', mag: 'celles de ses magasins', own: 'les siennes' }[sc.chg] || 'non') + ' · stock : ' + ({ all: 'tous les magasins', mag: 'ses magasins' }[sc.stock] || 'non')]);
+        o.droits.push(['Rôle dans la société', sc.lab + (sc.mgs ? ' (établissements : ' + sc.mgs.join(', ') + ')' : '')]);
+        o.droits.push(['Société', 'finances : ' + (sc.fin ? 'oui' : 'non') + ' · TVA : ' + (sc.tva ? 'oui' : 'non') + ' · page Cabinet comptable : ' + (sc.cab ? 'oui' : 'non') + ' · donner son accord : ' + (sc.accord ? 'oui' : 'non') + ' · charges : ' + ({ all: 'toutes', etab: 'celles de ses établissements', own: 'les siennes' }[sc.chg] || 'non') + ' · stock : ' + ({ all: 'tous les établissements', etab: 'ses établissements' }[sc.stock] || 'non')]);
       }
       const depart = p.sp === 'cab' ? { v: 'home' } : { v: 'acc' };
       const t0 = vue(per, depart); o.menus.push({ ou: p.sp === 'cab' ? 'Menu du cabinet' : 'Menu de la société', items: t0.menu });
-      const mags = [...new Set(t0.menu.map(x => JSON.parse(x.r)).filter(r => r.v === 'm' && r.g).map(r => r.g))];
-      // le propriétaire et les administrateurs entrent dans un magasin par « Mes magasins » (menu du compte), pas par le menu de gauche
-      if (p.sp !== 'cab' && !mags.length) for (const g of ((p.mgs && p.mgs.length) ? p.mgs : magasinsDe(p.d).map(m => m[0]))) if (!vue(per, { v: 'm', g, t: 'dash' }).refus) mags.push(g);
-      o.mags = mags.slice();
-      for (const g of mags.slice(0, 1)) {
+      const etabs = [...new Set(t0.menu.map(x => JSON.parse(x.r)).filter(r => r.v === 'm' && r.g).map(r => r.g))];
+      // le propriétaire et les administrateurs entrent dans un établissement par « Mes établissements » (menu du compte), pas par le menu de gauche
+      if (p.sp !== 'cab' && !etabs.length) for (const g of ((p.mgs && p.mgs.length) ? p.mgs : etablissementsDe(p.d).map(m => m[0]))) if (!vue(per, { v: 'm', g, t: 'dash' }).refus) etabs.push(g);
+      o.etabs = etabs.slice();
+      for (const g of etabs.slice(0, 1)) {
         const t = vue(per, { v: 'm', g, t: 'dash' });
-        if (!t.refus) o.menus.push({ ou: 'Menu du magasin ' + g, items: t.menu.filter(x => JSON.parse(x.r).v === 'm') });
-        try { const D = droitsMag(p.d, g); const L = { vente: 'vendre (caisse, factures)', toutes: 'voir les documents de toute l’équipe', remise: 'accorder des remises', contre: 'contre-passer un paiement', achats: 'voir et saisir les achats', valideAchats: 'valider les factures d’achat', params: 'régler les paramètres du magasin', equipe: 'créer des comptes dans l’équipe', equipeVoit: 'voir l’équipe', nommer: 'nommer les responsables', redonne: 'redonner un accès', graph: 'voir les graphiques du tableau de bord', dl: 'télécharger les documents', charges: 'ajouter les charges du magasin', cloture: 'clôturer la caisse', archive: 'archiver' };
-          o.droits.push(['Dans le magasin ' + g, Object.entries(L).map(([k, l]) => (D[k] ? '✓ ' : '✗ ') + l).join(' · ')]); } catch (e) { }
+        if (!t.refus) o.menus.push({ ou: 'Menu de l’établissement ' + g, items: t.menu.filter(x => JSON.parse(x.r).v === 'm') });
+        try { const D = droitsEtab(p.d, g); const L = { vente: 'vendre (caisse, factures)', toutes: 'voir les documents de toute l’équipe', remise: 'accorder des remises', contre: 'contre-passer un paiement', achats: 'voir et saisir les achats', valideAchats: 'valider les factures d’achat', params: 'régler les paramètres de l’établissement', equipe: 'créer des comptes dans l’équipe', equipeVoit: 'voir l’équipe', nommer: 'nommer les responsables', redonne: 'redonner un accès', graph: 'voir les graphiques du tableau de bord', dl: 'télécharger les documents', charges: 'ajouter les charges de l’établissement', cloture: 'clôturer la caisse', archive: 'archiver' };
+          o.droits.push(['Dans l’établissement ' + g, Object.entries(L).map(([k, l]) => (D[k] ? '✓ ' : '✗ ') + l).join(' · ')]); } catch (e) { }
       }
       o.menus = o.menus.filter((M, i) => o.menus.findIndex(N => JSON.stringify(N.items.map(x => x.r)) === JSON.stringify(M.items.map(x => x.r))) === i);
-      if (o.menus.length && o.menus[0].items.length && o.menus[0].items.every(x => JSON.parse(x.r).v === 'm')) o.menus[0].ou = 'Menu du magasin ' + JSON.parse(o.menus[0].items[0].r).g;
+      if (o.menus.length && o.menus[0].items.length && o.menus[0].items.every(x => JSON.parse(x.r).v === 'm')) o.menus[0].ou = 'Menu de l’établissement ' + JSON.parse(o.menus[0].items[0].r).g;
       const vus = new Set();
       for (const M of o.menus) for (const x of M.items) {
         if (vus.has(x.r)) continue; vus.add(x.r);
         const t = vue(per, JSON.parse(x.r)); if (t.refus) continue;
-        // l'écran de la galerie : la même route, sinon le même écran dans un autre magasin (même v, t, x)
+        // l'écran de la galerie : la même route, sinon le même écran dans un autre établissement (même v, t, x)
         const rx = JSON.parse(x.r), cle = r => JSON.stringify([r.v, r.t || '', r.x || '', r.v === 'm' ? '' : (r.d || '')]);
         const c = canon.find(c => c.route === x.r) || canon.find(c => cle(JSON.parse(c.route)) === cle(rx));
         o.ecrans.push({ ou: M.ou, grp: x.grp, lab: x.lab, titre: t.titre, r: x.r, meme: c && ref[c.route] === t.txt ? c : null, canon: c || null });
       }
-      // écrans refusés : chaque écran de son espace, ramené à son magasin pour le magasin
+      // écrans refusés : chaque écran de son espace, ramené à son établissement pour l’établissement
       const types = new Set();
       for (const c of canon) {
         const r = JSON.parse(c.route);
         if (p.sp === 'cab' ? PER[c.per].sp !== 'cab' : PER[c.per].sp === 'cab') continue;
-        if (r.v === 'm') { if (!mags.length || r.x) continue; const k = r.t; if (types.has(k)) continue; types.add(k); const rr = { v: 'm', g: mags[0], t: r.t }; if (vue(per, rr).refus) o.refus.push(c.titre.replace(/ · magasin .*/, '') + ' (magasin)'); continue; }
+        if (r.v === 'm') { if (!etabs.length || r.x) continue; const k = r.t; if (types.has(k)) continue; types.add(k); const rr = { v: 'm', g: etabs[0], t: r.t }; if (vue(per, rr).refus) o.refus.push(c.titre.replace(/ · établissement .*/, '') + ' (établissement)'); continue; }
         if (vue(per, r).refus) o.refus.push(c.titre);
       }
       out.push(o);
@@ -84,13 +84,13 @@ const fs = require('fs'), path = require('path');
       await page.screenshot({ path: out, fullPage: true });
     }
   }
-  const ESP = { cab: 'cabinet', soc: 'société et magasins' };
+  const ESP = { cab: 'cabinet', soc: 'société et établissements' };
   fs.mkdirSync(path.join(racine, 'modeles', 'comptes'), { recursive: true });
   for (const o of res) {
-    const L = [`# ${o.nom} · ${o.role}`, '', `Compte \`${o.per}\` de la maquette · espace ${ESP[o.sp] || o.sp}. Dans la maquette : « Qui regarde » → ${o.nom}.`, '', '## Ses droits', '', 'Tels que la maquette les calcule (`PER`, `RIGHTS` et `RK` dans `app-core.js` et `app-cab.js` pour le cabinet ; `CROLE` et `scope()` dans `app-fin.js`, `droitsMag()` dans `app-mag.js` pour la société et les magasins).', ''];
+    const L = [`# ${o.nom} · ${o.role}`, '', `Compte \`${o.per}\` de la maquette · espace ${ESP[o.sp] || o.sp}. Dans la maquette : « Qui regarde » → ${o.nom}.`, '', '## Ses droits', '', 'Tels que la maquette les calcule (`PER`, `RIGHTS` et `RK` dans `app-core.js` et `app-cab.js` pour le cabinet ; `CROLE` et `scope()` dans `app-fin.js`, `droitsEtab()` dans `app-etab.js` pour la société et les établissements).', ''];
     for (const [k, v] of o.droits) L.push(`- **${k}** : ${v}`);
     L.push('', '## Son menu, dans l’ordre', '');
-    if (o.mags && o.mags.length > 1) L.push(`Il a accès à ${o.mags.length} magasins (${o.mags.join(', ')}). Le menu et les écrans de magasin ci-dessous sont ceux du premier, ${o.mags[0]} ; les autres sont pareils, avec leurs propres données.`, '');
+    if (o.etabs && o.etabs.length > 1) L.push(`Il a accès à ${o.etabs.length} établissements (${o.etabs.join(', ')}). Le menu et les écrans d’établissement ci-dessous sont ceux du premier, ${o.etabs[0]} ; les autres sont pareils, avec leurs propres données.`, '');
     for (const M of o.menus) { L.push(`**${M.ou}**`, ''); let g = null; for (const x of M.items) { if (x.grp !== g) { g = x.grp; if (g) L.push(`- *${g}*`); } L.push(`${g ? '  ' : ''}- ${x.lab}`); } L.push(''); }
     L.push('## Ses écrans, tels qu’il les voit', '', 'Quand l’écran est identique pour toutes les personnes qui y ont accès, l’image est celle de la galerie (son numéro est indiqué). Quand ce compte voit autre chose (son nom, ses seuls documents, des boutons en moins…), l’image est la sienne.', '');
     for (const e of o.ecrans) {

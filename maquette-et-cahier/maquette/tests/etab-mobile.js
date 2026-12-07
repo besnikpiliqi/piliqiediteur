@@ -1,4 +1,4 @@
-// Le panneau d'un magasin à 390 px : aucune page ne déborde en largeur.
+// Le panneau d'un établissement à 390 px : aucune page ne déborde en largeur.
 const { chromium } = require('playwright');
 (async () => {
   const b = await chromium.launch(); const page = await b.newPage({ viewport: { width: 390, height: 844 } });

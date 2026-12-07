@@ -236,26 +236,26 @@ def pid_num(nat):
 
 # (n°, date, heure, modèle, grade, prix, paiement, statut, date vente, prix vente TTC, canal, frais HT)
 RACH = [
-    ('2027-127', '2027-10-02', '10:14', 'iPhone 11 · 128 Go · noir', 'B', 170, 'esp', 'vendu', '2027-11-04', 289, 'mag', 0),
+    ('2027-127', '2027-10-02', '10:14', 'iPhone 11 · 128 Go · noir', 'B', 170, 'esp', 'vendu', '2027-11-04', 289, 'etab', 0),
     ('2027-128', '2027-10-04', '15:32', 'Galaxy S20 FE · 128 Go · bleu', 'B', 120, 'vir', 'vendu', '2027-11-06', 199, 'web', 0),
-    ('2027-129', '2027-10-07', '11:05', 'iPhone 12 Pro · 128 Go · graphite', 'A', 330, 'vir', 'vendu', '2027-11-13', 489, 'mag', 0),
-    ('2027-130', '2027-10-09', '17:48', 'Pixel 6a · 128 Go · sauge', 'B', 110, 'esp', 'vendu', '2027-11-10', 189, 'mag', 0),
+    ('2027-129', '2027-10-07', '11:05', 'iPhone 12 Pro · 128 Go · graphite', 'A', 330, 'vir', 'vendu', '2027-11-13', 489, 'etab', 0),
+    ('2027-130', '2027-10-09', '17:48', 'Pixel 6a · 128 Go · sauge', 'B', 110, 'esp', 'vendu', '2027-11-10', 189, 'etab', 0),
     ('2027-131', '2027-10-12', '14:20', 'iPhone SE (2022) · 64 Go · blanc', 'C', 90, 'esp', 'vendu', '2027-11-18', 159, 'web', 0),
     ('2027-132', '2027-10-15', '10:41', 'Galaxy S21+ · 256 Go · argent', 'A', 210, 'vir', 'stock', None, None, None, 0),
-    ('2027-133', '2027-10-18', '16:03', 'iPhone 12 mini · 64 Go · vert', 'B', 150, 'esp', 'vendu', '2027-11-22', 139, 'mag', 0),
+    ('2027-133', '2027-10-18', '16:03', 'iPhone 12 mini · 64 Go · vert', 'B', 150, 'esp', 'vendu', '2027-11-22', 139, 'etab', 0),
     ('2027-134', '2027-10-21', '12:27', 'Galaxy Z Flip3 · 128 Go · crème', 'C', 140, 'vir', 'atelier', None, None, None, 3500),
     ('2027-135', '2027-10-23', '11:56', 'iPhone 13 · 256 Go · lumière stellaire', 'A', 390, 'vir', 'vendu', '2027-11-24', 559, 'web', 0),
-    ('2027-136', '2027-10-26', '18:10', 'Xiaomi 12 · 256 Go · gris', 'B', 160, 'esp', 'vendu', '2027-11-27', 249, 'mag', 0),
+    ('2027-136', '2027-10-26', '18:10', 'Xiaomi 12 · 256 Go · gris', 'B', 160, 'esp', 'vendu', '2027-11-27', 249, 'etab', 0),
     ('2027-137', '2027-10-28', '09:52', 'iPhone 11 · 64 Go · violet', 'C', 110, 'esp', 'stock', None, None, None, 0),
-    ('2027-138', '2027-10-30', '15:15', 'Galaxy A52s · 128 Go · noir', 'B', 95, 'esp', 'vendu', '2027-11-29', 169, 'mag', 0),
-    ('2027-139', '2027-11-02', '10:36', 'iPhone 12 · 64 Go · noir', 'B', 210, 'esp', 'vendu', '2027-11-20', 329, 'mag', 0),
+    ('2027-138', '2027-10-30', '15:15', 'Galaxy A52s · 128 Go · noir', 'B', 95, 'esp', 'vendu', '2027-11-29', 169, 'etab', 0),
+    ('2027-139', '2027-11-02', '10:36', 'iPhone 12 · 64 Go · noir', 'B', 210, 'esp', 'vendu', '2027-11-20', 329, 'etab', 0),
     ('2027-140', '2027-11-04', '14:08', 'Galaxy S21 · 128 Go · gris', 'B', 165, 'vir', 'vendu', '2027-11-16', 259, 'web', 0),
-    ('2027-141', '2027-11-05', '11:22', 'iPhone 13 · 128 Go · minuit', 'A', 340, 'vir', 'vendu', '2027-11-25', 499, 'mag', 0),
-    ('2027-142', '2027-11-06', '16:45', 'Redmi Note 11 · 128 Go · gris', 'C', 60, 'esp', 'vendu', '2027-11-12', 109, 'mag', 0),
+    ('2027-141', '2027-11-05', '11:22', 'iPhone 13 · 128 Go · minuit', 'A', 340, 'vir', 'vendu', '2027-11-25', 499, 'etab', 0),
+    ('2027-142', '2027-11-06', '16:45', 'Redmi Note 11 · 128 Go · gris', 'C', 60, 'esp', 'vendu', '2027-11-12', 109, 'etab', 0),
     ('2027-143', '2027-11-09', '09:58', 'iPhone 11 · 64 Go · blanc', 'B', 150, 'esp', 'atelier', None, None, None, 1800),
     ('2027-144', '2027-11-12', '17:30', 'Pixel 7 · 128 Go · obsidienne', 'A', 230, 'vir', 'vendu', '2027-11-28', 349, 'web', 0),
     ('2027-145', '2027-11-16', '12:12', 'iPhone 14 · 128 Go · bleu', 'A', 450, 'vir', 'stock', None, None, None, 0),
-    ('2027-146', '2027-11-19', '15:50', 'Galaxy A53 · 128 Go · bleu', 'B', 110, 'esp', 'vendu', '2027-11-30', 179, 'mag', 0),
+    ('2027-146', '2027-11-19', '15:50', 'Galaxy A53 · 128 Go · bleu', 'B', 110, 'esp', 'vendu', '2027-11-30', 179, 'etab', 0),
     ('2027-147', '2027-11-26', '16:42', 'iPhone 13 mini · 128 Go · rose', 'B', 280, 'vir', 'stock', None, None, None, 0),
     ('2027-148', '2027-11-27', '10:05', 'iPad (9e génération) · 64 Go · Wi-Fi', 'B', 170, 'vir', 'stock', None, None, None, 0),
     ('2027-149', '2027-11-29', '18:21', 'Galaxy S22 · 128 Go · vert', 'A', 260, 'vir', 'stock', None, None, None, 0),
@@ -264,17 +264,17 @@ RACH = [
 # reconditionneur (factures sous le régime de la marge, sans TVA) : (facture, date, modèle, grade, prix, statut, date vente, prix vente, canal)
 RECO = [
     ('RA-27-0844', '2027-10-14', 'iPhone 12 · 128 Go · bleu', 'A', 290, 'vendu', '2027-11-03', 419, 'web'),
-    ('RA-27-0844', '2027-10-14', 'iPhone 11 · 128 Go · rouge', 'A', 230, 'vendu', '2027-11-07', 339, 'mag'),
-    ('RA-27-0844', '2027-10-14', 'Galaxy S21 FE · 128 Go · olive', 'A', 200, 'vendu', '2027-11-15', 299, 'mag'),
+    ('RA-27-0844', '2027-10-14', 'iPhone 11 · 128 Go · rouge', 'A', 230, 'vendu', '2027-11-07', 339, 'etab'),
+    ('RA-27-0844', '2027-10-14', 'Galaxy S21 FE · 128 Go · olive', 'A', 200, 'vendu', '2027-11-15', 299, 'etab'),
     ('RA-27-0844', '2027-10-14', 'iPhone XS · 64 Go · or', 'B', 150, 'vendu', '2027-11-21', 229, 'web'),
     ('RA-27-0844', '2027-10-14', 'Pixel 6 · 128 Go · noir', 'A', 210, 'stock', None, None, None),
-    ('RA-27-0844', '2027-10-14', 'iPhone 13 · 128 Go · rose', 'A', 540, 'vendu', '2027-11-19', 679, 'mag'),
-    ('RA-27-0912', '2027-11-09', 'iPhone 12 · 64 Go · blanc', 'A', 270, 'vendu', '2027-11-17', 399, 'mag'),
+    ('RA-27-0844', '2027-10-14', 'iPhone 13 · 128 Go · rose', 'A', 540, 'vendu', '2027-11-19', 679, 'etab'),
+    ('RA-27-0912', '2027-11-09', 'iPhone 12 · 64 Go · blanc', 'A', 270, 'vendu', '2027-11-17', 399, 'etab'),
     ('RA-27-0912', '2027-11-09', 'iPhone 12 · 64 Go · noir', 'B', 240, 'stock', None, None, None),
     ('RA-27-0912', '2027-11-09', 'Galaxy S22 · 128 Go · noir', 'A', 300, 'vendu', '2027-11-23', 419, 'web'),
     ('RA-27-0912', '2027-11-09', 'iPhone 13 · 128 Go · minuit', 'B', 420, 'stock', None, None, None),
     ('RA-27-0912', '2027-11-09', 'Galaxy A54 · 128 Go · lime', 'A', 210, 'stock', None, None, None),
-    ('RA-27-0912', '2027-11-09', 'iPhone 11 · 128 Go · noir', 'A', 250, 'vendu', '2027-11-26', 349, 'mag'),
+    ('RA-27-0912', '2027-11-09', 'iPhone 11 · 128 Go · noir', 'A', 250, 'vendu', '2027-11-26', 349, 'etab'),
     ('RA-27-0912', '2027-11-09', 'iPhone SE (2022) · 128 Go · minuit', 'A', 190, 'stock', None, None, None),
     ('RA-27-0912', '2027-11-09', 'iPhone 14 Pro · 128 Go · violet', 'A', 600, 'stock', None, None, None),
 ]
@@ -306,19 +306,19 @@ for i, (n, dt, hh, mod, gr, pa, pay, st_, dv, pv, ch, fr) in enumerate(RACH):
     o = {'id': iid, 'imei': im, 'mod': mod, 'gr': gr, 'orig': 'part', 'ref': 'LP ' + n, 'lp': n, 'dtA': dt, 'pa': C(pa), 'fr': C(fr / 100.0) if fr else 0,
          'st': st_, 'reg': 'marge'}
     if st_ == 'vendu':
-        t_, b_ = mtva(C(pa), C(pv)); o.update(dtV=dv, pv=C(pv), ch=ch, tva=t_, mb=b_, z=zof(dv) if ch == 'mag' else ('PDM-11-A' if int(dv[8:10]) <= 15 else 'PDM-11-B'))
+        t_, b_ = mtva(C(pa), C(pv)); o.update(dtV=dv, pv=C(pv), ch=ch, tva=t_, mb=b_, z=zof(dv) if ch == 'etab' else ('PDM-11-A' if int(dv[8:10]) <= 15 else 'PDM-11-B'))
     if n == '2027-145': o['res'] = 'Réservé pour un client jusqu’au 06/12'
     IMEI_T.append(o)
 for j, (f_, dt, mod, gr, pa, st_, dv, pv, ch) in enumerate(RECO):
     o = {'id': 'r%02d' % (j + 1), 'imei': imei(), 'mod': mod, 'gr': gr, 'orig': 'reco', 'four': 'Reconditionneur Atlantique', 'ref': f_, 'dtA': dt, 'pa': C(pa), 'fr': 0, 'st': st_, 'reg': 'marge'}
     if st_ == 'vendu':
-        t_, b_ = mtva(C(pa), C(pv)); o.update(dtV=dv, pv=C(pv), ch=ch, tva=t_, mb=b_, z=zof(dv) if ch == 'mag' else ('PDM-11-A' if int(dv[8:10]) <= 15 else 'PDM-11-B'))
+        t_, b_ = mtva(C(pa), C(pv)); o.update(dtV=dv, pv=C(pv), ch=ch, tva=t_, mb=b_, z=zof(dv) if ch == 'etab' else ('PDM-11-A' if int(dv[8:10]) <= 15 else 'PDM-11-B'))
     IMEI_T.append(o)
 IMEI_T.append({'id': 'p01', 'imei': imei(), 'mod': 'Galaxy S23 · 256 Go · reconditionné', 'gr': 'A', 'orig': 'pro', 'four': 'Distrimobile France', 'ref': 'DM-2027-10-0298',
                'dtA': '2027-10-28', 'pa': C(380), 'fr': 0, 'st': 'stock', 'reg': 'normal', 'note': 'Acheté à un professionnel avec une facture de TVA : il se revend avec la TVA sur le prix total, pas sous le régime de la marge.'})
 for j, (f_, dt, mod, pa, st_, dv, pv) in enumerate(NEUF):
     o = {'id': 'n%02d' % (j + 1), 'imei': imei(), 'mod': mod, 'gr': 'Neuf', 'orig': 'neuf', 'four': 'Distrimobile France', 'ref': f_, 'dtA': dt, 'pa': C(pa), 'fr': 0, 'st': st_, 'reg': 'normal'}
-    if st_ == 'vendu': o.update(dtV=dv, pv=C(pv), ch='mag', z=zof(dv))
+    if st_ == 'vendu': o.update(dtV=dv, pv=C(pv), ch='etab', z=zof(dv))
     IMEI_T.append(o)
 # un téléphone en stock depuis plus de 90 jours (dépréciation à étudier)
 IMEI_T.append({'id': 'r00', 'imei': imei(), 'mod': 'Galaxy Note 20 · 256 Go · bronze', 'gr': 'B', 'orig': 'reco', 'four': 'Reconditionneur Atlantique', 'ref': 'RA-27-0611',

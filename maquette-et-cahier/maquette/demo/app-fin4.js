@@ -294,7 +294,7 @@ function pgFiche(d) {
   const kvl = R => `<ul class="kv">${R.filter(Boolean).map(([k, v]) => `<li><span>${k}</span><span>${v}</span></li>`).join('')}</ul>`;
   const ident = kvl([['Dénomination', `<b>${esc(D.nom)}</b>`], ['Forme', esc(J ? J.forme + ' au capital de ' + J.cap : D.forme)], ['SIREN', `<span class="mono">${esc(D.siren)}</span>`], ['Activité', esc(D.ape)], ['Siège', esc(D.adr)],
     D.cre ? ['Création', fd(D.cre)] : null, ['Dirigeant', esc(J ? J.dir : N ? (D.dirn + (D.dirq ? ', ' + D.dirq : '')) : dirP ? dirP.n + ', ' + (D.kind === 'bnc' ? 'titulaire' : 'dirigeant') : '—')],
-    J ? ['Associés', esc(J.ass)] : null, (MAGS[d] || []).length ? ['Établissements', esc(MAGS[d].map(m => m[1]).join(' · '))] : null]);
+    J ? ['Associés', esc(J.ass)] : null, (ETABS[d] || []).length ? ['Établissements', esc(ETABS[d].map(m => m[1]).join(' · '))] : null]);
   const tva = N ? TVAL[D.tva] : D.kind === 'is' ? 'CA3 ' + (D.tvaPer === 'T' ? 'trimestrielle' : 'mensuelle') + ' · échéance le ' + D.tvaDay + ' du mois' : 'Exonérée (soins médicaux, art. L. 213-98 du CIBS)';
   const fisc = kvl([['Régime', esc(N ? NTY[D.ty].imp + ' · ' + NTY[D.ty].cat : D.kind === 'bnc' ? 'Impôt sur le revenu · BNC, déclaration contrôlée' : 'Impôt sur les sociétés · BIC')], ['TVA', esc(tva)], ['Exercice', esc(D.ex)], ['Déclaration annuelle', esc(N ? NDECL[D.ty] : D.kind === 'bnc' ? 'Déclaration 2035 et annexes' : 'Liasse 2065 et annexes')],
     cr ? ['Crédit de TVA de départ', eur(cr.st === 'a_verifier' ? cr.decl : cr.cabinet) + ' · ' + ({ a_verifier: 'à vérifier', verifie: 'vérifié', corrige: 'corrigé' })[cr.st]] : null]) +

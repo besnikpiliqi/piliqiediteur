@@ -1,4 +1,4 @@
-/* ------------------------------------------------------------------ les listes du magasin, sur le modèle de « Clients »
+/* ------------------------------------------------------------------ les listes de l’établissement, sur le modèle de « Clients »
    Produits, services, devis, factures, avoirs, paiements, fournisseurs, factures d'achat et avoirs fournisseur :
    des compteurs qui filtrent, la recherche, le tri d'un clic sur l'en-tête, les colonnes au choix, une vraie
    pagination et le total de la sélection. Les colonnes, les statuts, les filtres et les droits restent ceux de PILIQI. */
@@ -307,7 +307,7 @@ function pgProduits(d, g, D, M, r) {
     tuiles: [
       { l: 'Produits', icon: 'cube', n: rows.length, s: plur(suivis.length, 'suivi', 'suivis') + ' en stock' },
       { k: 'f', val: 'bas', l: 'À réapprovisionner', icon: 'warn', n: bas.length, s: bas.length ? 'Au seuil d’alerte ou en dessous' : 'Aucun stock bas', cls: bas.length ? 'warn' : '' },
-      { k: 'f', val: 'rupture', l: 'En rupture', icon: 'x', n: rup.length, s: rup.length ? 'Plus aucun en magasin' : 'Aucune rupture', cls: rup.length ? 'bad' : '' },
+      { k: 'f', val: 'rupture', l: 'En rupture', icon: 'x', n: rup.length, s: rup.length ? 'Plus aucun dans l’établissement' : 'Aucune rupture', cls: rup.length ? 'bad' : '' },
     ].concat(aFixer.length ? [{ k: 'f', val: 'prix', l: 'Prix à fixer', icon: 'pencil', n: aFixer.length, s: 'Objets d’occasion entrés par le livre de police', cls: 'warn' }] : []).concat(D.achats ? [{ ro: 1, l: 'Valeur du stock', icon: 'chart', n: enEuros(valeur), s: 'HT, au coût moyen pondéré' }] : []),
     selects: [{ k: 'f', lab: 'Statut du stock', opts: [['', 'Tous']].concat(Object.entries(ST_STOCK).map(([k, [l]]) => [k, l])) }].concat(D.achats ? [{ k: 'fo', lab: 'Fournisseur', opts: [['', 'Tous']].concat(M.fours.map(x => [x.id, x.nom])) }] : []),
     filtres: [

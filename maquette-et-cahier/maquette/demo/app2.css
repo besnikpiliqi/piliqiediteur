@@ -165,7 +165,7 @@ input,select,textarea{border-radius:8px;border-color:var(--ln2)}
 .kv.vb li.sub > span:first-child{color:var(--tx)}
 .kv.vb li.tot{background:var(--ac-s);border-radius:8px;padding:8px 10px;margin-top:6px;border-top:0}
 
-/* ---------- société : magasins, rôles ---------- */
+/* ---------- société : établissements, rôles ---------- */
 .who-l{display:flex;flex-wrap:wrap;gap:12px 18px;margin-top:12px}
 .lockbox{border-radius:12px;background:var(--sf)}
 

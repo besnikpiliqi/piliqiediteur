@@ -1,5 +1,7 @@
 # A · Cabinets et isolation : contradictions entre les règles et la maquette « Version 31 »
 
+> Écrit avant le renommage du 07/12/2026 : « magasin » s'y lit « établissement ». Les citations restent telles qu'elles étaient.
+
 Relevé du 07/12/2026. Lecture seule : aucun autre fichier n'a été modifié.
 
 Sources comparées :

@@ -10,7 +10,7 @@ const fs = require('fs'), path = require('path');
   for (const [theme, cs] of [['clair', 'light'], ['sombre', 'dark']]) {
     const page = await b.newPage({ viewport: { width: 1440, height: 900 }, colorScheme: cs });
     await page.goto('file://' + path.resolve(file)); await page.evaluate(() => localStorage.clear()); await page.reload(); await page.waitForTimeout(300);
-    for (const [esp, per, r] of [['cabinet', 'claire', { v: 'home' }], ['société', 'jmorel', { v: 'acc' }], ['magasin', 'hperrin', { v: 'm', g: 'MTR', t: 'dash' }]]) {
+    for (const [esp, per, r] of [['cabinet', 'claire', { v: 'home' }], ['société', 'jmorel', { v: 'acc' }], ['etablissement', 'hperrin', { v: 'm', g: 'MTR', t: 'dash' }]]) {
       R[esp + ' · ' + theme] = await page.evaluate(([per, r, noms]) => {
         S.per = per; S.route[per] = r; S.tourOpen = false; render();
         const cs = getComputedStyle(document.body), h1 = document.querySelector('main h1'), card = document.querySelector('main .card, main section, main .fi-section');

@@ -1,5 +1,7 @@
 # F · Écrans et gestes, e-mails, journal d'audit, téléchargements, fichiers reçus, outillage, protocole général
 
+> Écrit avant le renommage du 07/12/2026 : « magasin » s'y lit « établissement ». Les citations restent telles qu'elles étaient.
+
 Référence lue : `maquette-et-cahier/` (README.md, REPRODUIRE.md, ETAT.md, COMPTES.md, ECRANS.md, cahier/1, 2 et 3, code de `maquette/demo/`, images de `modeles/ecrans/`).
 Règles lues : `CLAUDE.md`, `.claude/rules/ecrans.md`, `emails-audit-fichiers.md`, `outillage.md`, et les passages utiles de `tableau-de-bord.md`, `caisse-et-clotures.md`, `charges-et-tva.md`.
 Chaque citation a été retrouvée par `grep -F`, dans l'état des fichiers à la fin de ce relevé. Pendant le relevé, `CLAUDE.md` et plusieurs règles ont changé dans la copie de travail (non commité, sur `faa9212b`) : le site de démonstration est remplacé par la maquette. Les citations suivent la nouvelle version ; un ancien point sur les unicités de la démonstration est retiré, devenu sans objet. Dans le code de la maquette, les apostrophes sont souvent typographiques (’) : elles sont recopiées telles quelles.

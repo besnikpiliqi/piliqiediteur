@@ -3,7 +3,7 @@
    (CabinetPanelProvider, dépôt en lecture seule) : tableau de bord,
    collaborateurs, vérification, identité, clients (fiche, graphiques,
    charges), invitations et demandes, téléchargement des documents,
-   journal d'audit ; et l'ouverture d'un magasin d'un client, en
+   journal d'audit ; et l'ouverture d'un établissement d'un client, en
    consultation, selon les autorisations que ce client accorde.
    Les écrans du cahier des charges restent dans le groupe « Proposé ».
    ================================================================== */
@@ -19,7 +19,7 @@ const estCab = () => (PER[S.per] || {}).sp === 'cab';
 const routeBrute = () => (S && S.route && S.route[S.per]) || {};
 const TEXTE_NON_VERIFIE = 'Votre cabinet doit être validé, contrôlé 69.20Z et vérifié à l’Ordre avant d’inviter ou de lier un client.';
 const CONFIRMATION_DE_LA_FIN = 'L’accès à ce client s’arrête aussitôt pour tout le cabinet, vous compris ; ses collaborateurs en sont prévenus, et le client aussi.';
-const SANS_MAGASIN = 'Ce client n’a encore aucun magasin : ses chiffres clés et ses graphiques s’afficheront avec son premier magasin.';
+const SANS_ETABLISSEMENT = 'Ce client n’a encore aucun établissement dans PILIQI : ses chiffres clés et ses graphiques s’afficheront avec son premier établissement.';
 const PROCHAINES_ETAPES = 'Les écritures, l’export comptable, l’état de TVA et les rapports de chaque client s’afficheront ici avec les prochaines étapes de PILIQI.';
 const ORIGINE_DU_LIEN = { inv: 'Invitation du cabinet acceptée', dem: 'Demande de rattachement du cabinet', desig: 'Désignation par le client', decl: 'Expert-comptable déclaré par le client' };
 const AUTEUR_CAB = () => PER[S.per].n + ' (' + NOM_CABINET + ')';
@@ -78,7 +78,7 @@ autorisationsCab = function (d) {
   S.Lauth = S.Lauth || {};
   if (!S.Lauth[d]) {
     const services = DOS[d] && !DOS[d].shop;
-    S.Lauth[d] = { portee: 'tous', mags: [], cons: services ? CONSULTATIONS_CAB.filter(x => !/^(Produits|Fournisseurs|Factures d’achat|Avoirs fournisseur)/.test(x) && !(DOS[d].kind !== 'is' && /^Charges/.test(x))) : CONSULTATIONS_CAB.slice(), achats: [], dl: TELECHARGEMENTS_ACCORDES.includes(d) ? DL_CAB.slice() : [] };
+    S.Lauth[d] = { portee: 'tous', etabs: [], cons: services ? CONSULTATIONS_CAB.filter(x => !/^(Produits|Fournisseurs|Factures d’achat|Avoirs fournisseur)/.test(x) && !(DOS[d].kind !== 'is' && /^Charges/.test(x))) : CONSULTATIONS_CAB.slice(), achats: [], dl: TELECHARGEMENTS_ACCORDES.includes(d) ? DL_CAB.slice() : [] };
   }
   /* une autorisation retirée de la page (clients, fournisseurs, produits, saisie des achats…) ne compte plus, même enregistrée avant */
   const A_ = autorisationsCabSoc(d);
@@ -88,9 +88,9 @@ autorisationsCab = function (d) {
 const autorisationsListe = d => { const A_ = autorisationsCab(d); return [...A_.cons, ...A_.achats, ...A_.dl].sort((a, b) => a.localeCompare(b)); };
 const accordeLesCharges = d => DOS[d].kind === 'is' && autorisationsCab(d).cons.includes('Charges : voir, ajouter, saisir et valider');
 const accorde = (d, k) => autorisationsCab(d).cons.includes(k);
-function magasinsOuverts(d) {
-  const A_ = autorisationsCab(d), L = MAGS[d] || [];
-  return A_.portee === 'selection' ? L.filter(m => A_.mags.includes(m[0])) : L;
+function etablissementsOuverts(d) {
+  const A_ = autorisationsCab(d), L = ETABS[d] || [];
+  return A_.portee === 'selection' ? L.filter(m => A_.etabs.includes(m[0])) : L;
 }
 function regimeClient(d) {
   if (FICHE_SOC[d]) { const F = fiscal(d); return (REGIMES.find(x => x[0] === F.reg) || [, 'Non choisi'])[1] + (F.debits ? ' · option pour les débits' : ''); }
@@ -109,12 +109,12 @@ function origineDuLien(d) {
 
 /* les factures à encaisser et les charges à valider de chaque client (TableauDeBordDesClients) */
 function facturesAEncaisser(d) {
-  if (!accorde(d, 'Factures : voir toutes celles du magasin')) return null;
-  const mags = magasinsOuverts(d);
-  if (!mags.length) return null;
+  if (!accorde(d, 'Factures : voir toutes celles de l’établissement')) return null;
+  const etabs = etablissementsOuverts(d);
+  if (!etabs.length) return null;
   const r = { nombre: 0, du: 0, nr: 0, dr: 0 };
-  for (const [g] of mags) {
-    const M = magData(d, g);
+  for (const [g] of etabs) {
+    const M = etabData(d, g);
     for (const x of M.docs) {
       if (x.st === 'brouillon') continue;
       const e = etatFact(M, x);
@@ -132,8 +132,8 @@ function creditAVerifier(d) {
   return !!anc && etatCredit(d, anc) === 'a_verifier';
 }
 
-/* ------------------------------------------------------------------ le client dont un écran de magasin ou de téléchargement est ouvert */
-/* les écrans de magasin, repris tels quels, lisent la société par PER[S.per].d : pour un compte du cabinet, c'est le client ouvert */
+/* ------------------------------------------------------------------ le client dont un écran d’établissement ou de téléchargement est ouvert */
+/* les écrans d’établissement, repris tels quels, lisent la société par PER[S.per].d : pour un compte du cabinet, c'est le client ouvert */
 for (const per of Object.keys(PER)) {
   if (PER[per].sp !== 'cab') continue;
   Object.defineProperty(PER[per], 'd', { configurable: true, enumerable: false, get() {
@@ -146,24 +146,24 @@ for (const per of Object.keys(PER)) {
 }
 const clientOuvert = () => (S.cabCtx || {})[S.per];
 function ouvrirLeClient(d) { S.cabCtx = S.cabCtx || {}; S.cabCtx[S.per] = d; }
-const cabConsulteUnMagasin = () => estCab() && routeBrute().v === 'm';
+const cabConsulteUnEtablissement = () => estCab() && routeBrute().v === 'm';
 
 /* ------------------------------------------------------------------ la coque : page d'accueil, panneau, portée */
 const homeAvantCab = home;
 home = function (per) { return PER[per] && PER[per].sp === 'cab' ? { v: 'c', t: 'dash' } : homeAvantCab(per); };
 const panelOfAvantCab = panelOf;
-panelOf = function (per, r) { return PER[per].sp === 'cab' && r && r.v === 'm' ? 'mag' : panelOfAvantCab(per, r); };
+panelOf = function (per, r) { return PER[per].sp === 'cab' && r && r.v === 'm' ? 'etab' : panelOfAvantCab(per, r); };
 const scopeAvantCab = scope;
 scope = function () {
   const p = PER[S.per] || {};
   if (p.sp === 'cab') {
     const r = routeBrute();
-    if (r.v === 'm' || r.v === 'c') { const d = clientOuvert(); return { role: 'cab', mgs: d && DOS[d] ? magasinsOuverts(d).map(m => m[0]) : [], d: p.d, lab: 'Cabinet', fin: 0, tva: 0, cab: 0, accord: 0, chg: 'none', stock: 0 }; }
+    if (r.v === 'm' || r.v === 'c') { const d = clientOuvert(); return { role: 'cab', mgs: d && DOS[d] ? etablissementsOuverts(d).map(m => m[0]) : [], d: p.d, lab: 'Cabinet', fin: 0, tva: 0, cab: 0, accord: 0, chg: 'none', stock: 0 }; }
   }
   return scopeAvantCab();
 };
-const magsVusAvantCab = magsVus;
-magsVus = function (d) { return estCab() && DOS[d] ? magasinsOuverts(d) : magsVusAvantCab(d); };
+const etabsVusAvantCab = etabsVus;
+etabsVus = function (d) { return estCab() && DOS[d] ? etablissementsOuverts(d) : etabsVusAvantCab(d); };
 
 /* ------------------------------------------------------------------ le menu du cabinet (navigation du panneau, par son ordre de tri) */
 const sideCabPropose = sideCab;
@@ -249,12 +249,12 @@ A.demcree = (ds, el) => {
   fiConfirm({ f: 'demcree', h: 'Créer ma démonstration', icon: 'h-play', submit: 'Créer ma démonstration', body: '<p class="fi-desc">Votre démonstration est la copie d’un cabinet fictif, que vous et votre équipe pouvez essayer pendant 30 jours ; elle est ensuite supprimée. Rien de votre vrai cabinet n’y entre. Le lien s’affiche une seule fois et part par e-mail à votre adresse de connexion.</p>' });
 };
 function ligneClientDuTableau(d) {
-  const f = facturesAEncaisser(d), n = chargesAValider(d), cr = creditAVerifier(d), mags = magasinsOuverts(d).length;
+  const f = facturesAEncaisser(d), n = chargesAValider(d), cr = creditAVerifier(d), etabs = etablissementsOuverts(d).length;
   const fact = f === null ? '—' : `${f.nombre} · ${enEuros(f.du)}${f.nr > 0 ? `, dont ${enEuros(f.dr)} en retard` : ''}`;
   let ch = '';
   if (n > 0) ch += `<div>${fiLink(n > 1 ? n + ' charges à valider' : '1 charge à valider', 'cabcharges', { d, vue: 'a_valider' })}</div>`;
   if (cr) ch += `<div data-credit-de-tva-a-verifier>${fiLink('Crédit de TVA de départ à vérifier', 'cabtva', { d })}</div>`;
-  return `<tr><td class="rt-t">${esc(rsClient(d))}</td><td data-l="SIREN">${esc(sirenClient(d))}</td><td data-l="Statut">Validée</td><td data-l="Fin d’exercice">${esc(ucf(finExercice(d)))}</td><td data-l="Magasins">${mags}</td><td data-l="Factures à encaisser"${f && f.nr ? ' class="pg-retard"' : ''}>${fact}</td><td data-l="Charges" class="rt-w" data-charges-a-valider="${n}">${ch || '—'}</td><td data-l="Lié depuis">${fd(S.L[d].since)}</td><td class="rt-a">${fiGoLink('Ouvrir', { v: 'dos', d, t: 'syn' })}</td></tr>`;
+  return `<tr><td class="rt-t">${esc(rsClient(d))}</td><td data-l="SIREN">${esc(sirenClient(d))}</td><td data-l="Statut">Validée</td><td data-l="Fin d’exercice">${esc(ucf(finExercice(d)))}</td><td data-l="Établissements">${etabs}</td><td data-l="Factures à encaisser"${f && f.nr ? ' class="pg-retard"' : ''}>${fact}</td><td data-l="Charges" class="rt-w" data-charges-a-valider="${n}">${ch || '—'}</td><td data-l="Lié depuis">${fd(S.L[d].since)}</td><td class="rt-a">${fiGoLink('Ouvrir', { v: 'dos', d, t: 'syn' })}</td></tr>`;
 }
 function pgDashCab() {
   const I = etatCab().id, E = etapesCab(), L = liensOuverts();
@@ -262,7 +262,7 @@ function pgDashCab() {
   if (E.length && E.some(e => !e.faite)) h += fiSec(`${hi('list', 24)} Vos étapes`, `<ol class="pg-etapes">${E.map(e => `<li>${e.faite ? `<span class="ok" aria-label="Faite">${hi('ok', 24)}</span>` : `<span class="no" aria-label="À faire">${hi('dots', 24)}</span>`}<div>${e.r ? `<button class="fi-lk u" data-a="go" data-r="${esc(JSON.stringify(e.r))}">${esc(e.titre)}</button>` : `<button class="fi-lk u" data-a="${e.a}">${esc(e.titre)}</button>`}<p>${esc(e.etat)}</p></div></li>`).join('')}</ol>`);
   h += maDemonstrationCab();
   h += fiSec(`${hi('shield', 24)} Vérification du cabinet`, `<p>Votre cabinet est validé, contrôlé 69.20Z et vérifié à l’Ordre : il peut inviter et lier ses clients.</p><p>SIREN : ${SIREN_CAB}</p>`);
-  const table = L.length ? `<div class="pg-tw rt"><table class="pg-t" data-vos-clients><thead><tr><th>Client</th><th>SIREN</th><th>Statut</th><th>Fin d’exercice</th><th>Magasins</th><th>Factures à encaisser</th><th>Charges</th><th>Lié depuis</th><th><span class="sr">Ouvrir</span></th></tr></thead><tbody>${L.slice().sort((a, b) => rsClient(a).localeCompare(rsClient(b))).map(ligneClientDuTableau).join('')}</tbody></table></div>`
+  const table = L.length ? `<div class="pg-tw rt"><table class="pg-t" data-vos-clients><thead><tr><th>Client</th><th>SIREN</th><th>Statut</th><th>Fin d’exercice</th><th>Établissements</th><th>Factures à encaisser</th><th>Charges</th><th>Lié depuis</th><th><span class="sr">Ouvrir</span></th></tr></thead><tbody>${L.slice().sort((a, b) => rsClient(a).localeCompare(rsClient(b))).map(ligneClientDuTableau).join('')}</tbody></table></div>`
     : '<p>Aucun client lié ne vous est ouvert pour le moment.</p>';
   h += fiSec(`${hi('office', 24)} Vos clients`, table + `<p class="pg-gris pg-mt">${PROCHAINES_ETAPES}</p>`);
   return fiPage(esc(I.rs), h);

@@ -28,7 +28,7 @@ const { chromium } = require('playwright');
     const lien = page.locator('[data-vos-clients] [data-charges-a-valider] button').first();
     await lien.scrollIntoViewIfNeeded();
     t(await lien.evaluate(el => { const r = el.getBoundingClientRect(), wr = el.closest('.pg-tw').getBoundingClientRect(); return r.width > 0 && r.left >= wr.left - 1 && r.right <= wr.right + 1 && r.right <= innerWidth; }), w + ' : « charges à valider » caché au tableau de bord');
-    // une liste de magasin : « Afficher » reste visible
+    // une liste d’établissement : « Afficher » reste visible
     await page.evaluate(() => { S.per = 'mjoseph'; S.route.mjoseph = { v: 'm', g: 'LYO', t: 'factures' }; render(); });
     await page.waitForTimeout(150);
     const aff = page.locator('#liste-factures tbody tr td:last-child button').first();

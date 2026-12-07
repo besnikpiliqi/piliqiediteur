@@ -2,7 +2,7 @@
    CHARGES : la page réelle de PILIQI (App\Filament\PageDesCharges,
    modèle C1). La même page sert la société (propriétaire,
    administrateurs), le cabinet lié (« pour le comptable ») et le
-   responsable d'un magasin (« Charges du magasin »). Textes, champs,
+   responsable d'un établissement (« Charges de l’établissement »). Textes, champs,
    aides, colonnes, gestes, refus et notifications repris du dépôt.
    ================================================================== */
 CHG_TYPES.autres = 'Autres';
@@ -23,7 +23,7 @@ const TAUX_CH = [[20, '20 %'], [10, '10 %'], [8.5, '8,5 %'], [5.5, '5,5 %'], [2.
 const VUES_CH = { toutes: 'Toutes les charges', a_valider: 'À valider', renvoyees: 'Renvoyées au client' };
 const TX_CH = {
   PIECE: 'Facultative pour l’enregistrer, obligatoire pour la valider : une TVA ne se déduit pas sans pièce. Elle remplace la pièce d’avant.',
-  FOUR: 'Texte libre, ou un fournisseur de vos magasins ou de vos charges ; aucune fiche de fournisseur n’est créée.',
+  FOUR: 'Texte libre, ou un fournisseur de vos établissements ou de vos charges ; aucune fiche de fournisseur n’est créée.',
   NUM: 'Facultatif pour un ticket.',
   MOIS: 'Calculé par défaut depuis les dates ; le comptable fixe le mois définitif.',
   HF: 'Autoliquidation : la ligne se saisit HT, sa TVA est à la fois due et déductible, sans effet sur la TVA à payer.',
@@ -69,7 +69,7 @@ const RAISON_DEDUCTION = {
 /* textes du crédit de TVA (TextesDuCreditDeTva, MessagesDuCreditDeTva, CreditsDeTva) */
 const TX_CR = {
   SANS_LES_REMBOURSEMENTS: 'Sans les remboursements de crédit de TVA demandés : ils se noteront avec l’état de TVA.',
-  SANS_LE_REPORT: 'Sans le report du crédit de TVA, qui ne se calcule que sur toute la société, tous ses magasins et ses charges compris : chaque mois montre sa seule TVA.',
+  SANS_LE_REPORT: 'Sans le report du crédit de TVA, qui ne se calcule que sur toute la société, tous ses établissements et ses charges compris : chaque mois montre sa seule TVA.',
   TITRE: 'Votre crédit de TVA',
   CONSEIL: 'Faites vérifier ce montant par votre expert-comptable : il figure à la ligne « Crédit de TVA à reporter » de votre déclaration. Une erreur fausse toute la TVA à payer qui suit.',
   REFUS_POSITIF: 'Une TVA à payer de votre déclaration a été payée avec elle : elle ne se reporte pas. Saisissez votre crédit en négatif, ou 0 € si vous n’en avez pas.',
@@ -88,7 +88,7 @@ const TX_CR = {
 /* ------------------------------------------------------------------ types de charge (TypesDeCharge) */
 function typesCh(d) {
   S.ctypes = S.ctypes || {};
-  if (!S.ctypes[d]) S.ctypes[d] = { hab: TYPES_PILIQI.filter(k => ['loyer', 'electricite'].includes(k) || chargesOf(d).some(x => x.ty === k)), soc: d === '0702' ? [{ id: 'ty1', l: 'Dégustations en magasin', nat: 'services', arch: 0 }] : d === '0641' ? [{ id: 'ty2', l: 'Réparations sous-traitées (écrans)', nat: 'services', arch: 0 }, { id: 'ty3', l: 'Location de stand (salons)', nat: 'services', arch: 1 }] : [] };
+  if (!S.ctypes[d]) S.ctypes[d] = { hab: TYPES_PILIQI.filter(k => ['loyer', 'electricite'].includes(k) || chargesOf(d).some(x => x.ty === k)), soc: d === '0702' ? [{ id: 'ty1', l: 'Dégustations dans l’établissement', nat: 'services', arch: 0 }] : d === '0641' ? [{ id: 'ty2', l: 'Réparations sous-traitées (écrans)', nat: 'services', arch: 0 }, { id: 'ty3', l: 'Location de stand (salons)', nat: 'services', arch: 1 }] : [] };
   return S.ctypes[d];
 }
 function socTypeLab(k) {
@@ -114,20 +114,20 @@ function typeOptionsCh(d, cur) {
 /* ------------------------------------------------------------------ accès (AccesAuxCharges, DroitsSurLesCharges) */
 const aUnComptable = d => !!(S.L[d] && S.L[d].st === 'liee');
 function accesCh(d, mode) {
-  const sc = scope(), all = (MAGS[d] || []).map(m => m[0]);
+  const sc = scope(), all = (ETABS[d] || []).map(m => m[0]);
   if (mode === 'cab' || mode === 'mir') {
     const act = mode === 'cab' && !MIRV && can('prod');
-    return { comptable: true, voit: true, mags: null, soc: true, ajoute: act, saisit: act, valide: act, renvoie: act, types: act, prop: false, credit: act ? 'verifie' : 'voit', complete: true, ecran: 'cab', act };
+    return { comptable: true, voit: true, etabs: null, soc: true, ajoute: act, saisit: act, valide: act, renvoie: act, types: act, prop: false, credit: act ? 'verifie' : 'voit', complete: true, ecran: 'cab', act };
   }
-  if (mode === 'mag') {
+  if (mode === 'etab') {
     const g = (route() || {}).g || (sc.mgs || [])[0];
-    return { comptable: false, voit: true, mags: [g], soc: false, ajoute: true, saisit: true, valide: false, renvoie: false, types: false, prop: false, credit: null, complete: false, ecran: 'mag', act: true };
+    return { comptable: false, voit: true, etabs: [g], soc: false, ajoute: true, saisit: true, valide: false, renvoie: false, types: false, prop: false, credit: null, complete: false, ecran: 'etab', act: true };
   }
   const prop = sc.role === 'prop', toute = ['prop', 'admin'].includes(sc.role), act = !MIRV;
-  return { comptable: false, voit: true, mags: toute ? null : (sc.mgs || []), soc: true, ajoute: act, saisit: act, valide: act && prop && !aUnComptable(d), renvoie: false, types: act && ['prop', 'admin', 'adminp'].includes(sc.role), prop,
+  return { comptable: false, voit: true, etabs: toute ? null : (sc.mgs || []), soc: true, ajoute: act, saisit: act, valide: act && prop && !aUnComptable(d), renvoie: false, types: act && ['prop', 'admin', 'adminp'].includes(sc.role), prop,
     credit: prop && act ? 'declare' : toute ? 'voit' : null, complete: toute, ecran: 'soc', act };
 }
-const voitLaCharge = (A_, x) => (x.mg ? (!A_.mags || A_.mags.includes(x.mg)) : A_.soc);
+const voitLaCharge = (A_, x) => (x.mg ? (!A_.etabs || A_.etabs.includes(x.mg)) : A_.soc);
 
 /* ------------------------------------------------------------------ les charges de la société, telles que la page les lit */
 function lignesCh(x, p) {
@@ -166,10 +166,10 @@ function filtresCh(d) {
   return f;
 }
 function moisDeLaPeriode(per) { const y = per.slice(1); return Array.from({ length: 12 }, (_, i) => y + '-' + String(i + 1).padStart(2, '0')); }
-function magasinsDuFiltre(d, A_) {
-  const L = (MAGS[d] || []).filter(m => !A_.mags || A_.mags.includes(m[0]));
+function etablissementsDuFiltre(d, A_) {
+  const L = (ETABS[d] || []).filter(m => !A_.etabs || A_.etabs.includes(m[0]));
   const o = [];
-  if (A_.soc && L.length) o.push(['', 'Toute la société et tous les magasins'], ['_soc', 'Toute la société seulement']);
+  if (A_.soc && L.length) o.push(['', 'Toute la société et tous les établissements'], ['_soc', 'Toute la société seulement']);
   else if (A_.soc) o.push(['', 'Toute la société']);
   L.forEach(m => o.push([m[0], m[1]]));
   return o;
@@ -292,14 +292,14 @@ function messageTvaHtml(m) {
 /* ------------------------------------------------------------------ la page */
 function pgCharges(d, r, mode0) {
   const mode = mode0 || '', A_ = accesCh(d, mode0), f = filtresCh(d);
-  if (f.mg && !magasinsDuFiltre(d, A_).some(o => o[0] === f.mg)) f.mg = '';
+  if (f.mg && !etablissementsDuFiltre(d, A_).some(o => o[0] === f.mg)) f.mg = '';
   const tous = chargesVues(d, A_, f, true), ms = moisDeLaPeriode(f.per);
-  const magOpts = magasinsDuFiltre(d, A_);
+  const etabOpts = etablissementsDuFiltre(d, A_);
   /* les totaux de l'année, en haut ; puis les filtres et le téléchargement */
   let h = totauxDeLAnneeCh(d, A_, f) + `<div class="pc-filt">
     ${fx.sel('per', 'Période', [['a2027', 'Année 2027'], ['a2026', 'Année 2026']], { val: f.per, c: 'chfper' }).replace('<select', `<select data-d="${d}"`)}
     ${fx.sel('vue', 'Vue', Object.entries(VUES_CH), { val: f.vue, c: 'chfvue' }).replace('<select', `<select data-d="${d}"`)}
-    ${magOpts.length > 1 ? fx.sel('mg', 'Magasin', magOpts, { val: f.mg, c: 'chfmg' }).replace('<select', `<select data-d="${d}"`) : ''}
+    ${etabOpts.length > 1 ? fx.sel('mg', 'Établissement', etabOpts, { val: f.mg, c: 'chfmg' }).replace('<select', `<select data-d="${d}"`) : ''}
     <div class="pc-dl">${fiBtn('Télécharger', 'chetat', { d, m: mode }, { c: 'gray', icon: 'download' })}</div></div>`;
   /* les gestes de la page, juste sous les filtres */
   h += actionsCh(d, A_, mode);
@@ -322,7 +322,7 @@ function pgCharges(d, r, mode0) {
   /* la TVA du mois (le crédit de TVA, lui, est sur la page TVA) */
   h += sectionTvaCh(d, A_, f, ms);
   if (A_.ecran === 'soc') return fiPage('Charges', h);
-  if (A_.ecran === 'mag') return fiPage('Charges du magasin', h);
+  if (A_.ecran === 'etab') return fiPage('Charges de l’établissement', h);
   return `<div class="fi-stack">${h}</div>`;
 }
 /* la liste du mois : toutes ses charges, type par type, avec leurs gestes ; le mois se choisit par ses boutons, ou par une case du tableau */
@@ -337,12 +337,12 @@ function listeDuMoisCh(d, A_, f, tous, ms, tys, mode) {
   const mois = ms.map(m => { const vide = !tous.some(x => x.ym === m), lab = ucf(nomDuMois(m));
     return `<button type="button" class="pc-mois-b${m === ym ? ' on' : ''}${vide ? ' vide' : ''}" data-a="chlm" data-d="${d}" data-ym="${m}" aria-pressed="${m === ym}" aria-label="${esc(lab + (vide ? ', aucune charge' : ''))}" title="${esc(lab + (vide ? ' : aucune charge' : ''))}">${ABR[+m.slice(5, 7) - 1]}</button>`; }).join('');
   const corps = L.length ? `<div class="pcl">${tableauListeCh(d, A_, L, mode)}</div>`
-    : `<p class="pc-liste-vide">Aucune charge en ${esc(nomDuMois(ym))}${f.vue !== 'toutes' ? ' dans la vue « ' + esc(VUES_CH[f.vue].toLowerCase()) + ' »' : ''}${f.mg ? ' pour ce filtre de magasin' : ''}.</p>`;
+    : `<p class="pc-liste-vide">Aucune charge en ${esc(nomDuMois(ym))}${f.vue !== 'toutes' ? ' dans la vue « ' + esc(VUES_CH[f.vue].toLowerCase()) + ' »' : ''}${f.mg ? ' pour ce filtre d’établissement' : ''}.</p>`;
   return fiSec(esc('Charges de ' + nomDuMois(ym)), `<div class="pc-mois" role="group" aria-label="Mois de la liste">${mois}</div>${corps}`,
     { cls: 'pc-liste', id: 'liste-des-charges', attr: `data-liste-du-mois="${ym}"`, d: 'Toutes les charges du mois, type par type, avec leurs gestes. Choisissez le mois ici ; un clic sur une case du tableau le choisit aussi.' });
 }
 A.chlm = ds => { filtresCh(ds.d).lm = ds.ym; render(); };
-function ligneListeCh(d, A_, x, mode, avecMag) {
+function ligneListeCh(d, A_, x, mode, avecEtab) {
   const e = etatCh(x), q = { d, id: x.id, k: x.k, m: mode }, sc = x.st === 'sc', ds = descEtat(x);
   const vide = t => `<span class="chx-ph">${t}</span>`, m = v => sc ? vide('—') : enEuros(v);
   const piece = x.fn || x.p ? `<button type="button" class="chx-ib" data-a="chview" ${dataAttrs(q)} aria-label="${esc('Voir la pièce' + (x.fn ? ' : ' + x.fn : ''))}" title="${esc('Voir la pièce' + (x.fn ? ' : ' + x.fn : ''))}">${hi('doc', 18)}</button>` : '';
@@ -350,18 +350,18 @@ function ligneListeCh(d, A_, x, mode, avecMag) {
     <td class="chx-et"><span class="piliqi-charges__etat"><span class="piliqi-charges__case piliqi-charges__case--${e.v}" aria-hidden="true">${e.s}</span>${e.l}</span>${ds ? `<small${x.st === 'renv' ? ' class="chx-bad"' : ''}>${esc(ds)}</small>` : ''}${x.verif ? '<small class="chx-wa">TVA à vérifier</small>' : ''}</td>
     <td class="chx-d pcl-ty" data-l="Type et date"><b>${esc(typeChLab(x.ty))}</b><small>${x.dt ? 'Pièce du ' + fd(x.dt) : 'Date de la pièce non renseignée'}</small></td>
     <td class="chx-four" data-l="Fournisseur et n°"><b>${x.four ? esc(x.four) : vide('Fournisseur non renseigné')}</b><small>${x.num ? 'N° ' + esc(x.num) : 'Sans n° de pièce'}${x.hf ? ' · établi hors de France' : ''}</small><small>${esc([ORIGINE_CH[x.or], x.by].filter((v, i, a) => v && a.indexOf(v) === i).join(' · '))}</small></td>
-    ${avecMag ? `<td class="chx-d" data-l="Magasin">${x.mg ? esc(magLab(d, x.mg)) : 'Toute la société'}</td>` : ''}
+    ${avecEtab ? `<td class="chx-d" data-l="Établissement">${x.mg ? esc(etabLab(d, x.mg)) : 'Toute la société'}</td>` : ''}
     <td class="r chx-ttc" data-l="TTC"><b>${m(x.ttc)}</b></td>
     <td class="r chx-d" data-l="TVA déductible">${m(x.ded)}${!sc && x.tva > x.ded ? `<small>sur ${enEuros(x.tva)}</small>` : ''}</td>
     <td class="chx-a"><span>${piece}${gestesLigneCh(d, A_, x, mode)}</span></td>
   </tr>`;
 }
 function tableauListeCh(d, A_, L, mode) {
-  const avecMag = A_.ecran !== 'mag' && L.some(x => x.mg), chiffrees = L.filter(x => x.st !== 'sc'), som = k => chiffrees.reduce((s, x) => s + x[k], 0);
-  const head = ['État', 'Type et date', 'Fournisseur et n°', avecMag ? 'Magasin' : null, 'TTC|r', 'TVA déductible|r', '<span class="sr">Gestes</span>|chx-a'].filter(Boolean);
+  const avecEtab = A_.ecran !== 'etab' && L.some(x => x.mg), chiffrees = L.filter(x => x.st !== 'sc'), som = k => chiffrees.reduce((s, x) => s + x[k], 0);
+  const head = ['État', 'Type et date', 'Fournisseur et n°', avecEtab ? 'Établissement' : null, 'TTC|r', 'TVA déductible|r', '<span class="sr">Gestes</span>|chx-a'].filter(Boolean);
   const avant = head.indexOf('TTC|r');
   const tot = L.length > 1 ? `<tfoot><tr><td class="chx-tl" colspan="${avant}">Total du mois${chiffrees.length < L.length ? ` <small>${plur(chiffrees.length, 'charge chiffrée', 'charges chiffrées')} sur ${L.length}</small>` : ''}</td><td class="r" data-l="TTC">${enEuros(som('ttc'))}</td><td class="r" data-l="TVA déductible">${enEuros(som('ded'))}</td><td class="chx-a"></td></tr></tfoot>` : '';
-  return `<div class="chx-tw"><table class="chx-t pcl-t"><thead><tr>${head.map(h => { const [l, c] = h.split('|'); return `<th${c ? ` class="${c}"` : ''}>${l}</th>`; }).join('')}</tr></thead><tbody>${L.map(x => ligneListeCh(d, A_, x, mode, avecMag)).join('')}</tbody>${tot}</table></div>`;
+  return `<div class="chx-tw"><table class="chx-t pcl-t"><thead><tr>${head.map(h => { const [l, c] = h.split('|'); return `<th${c ? ` class="${c}"` : ''}>${l}</th>`; }).join('')}</tr></thead><tbody>${L.map(x => ligneListeCh(d, A_, x, mode, avecEtab)).join('')}</tbody>${tot}</table></div>`;
 }
 function sectionTvaCh(d, A_, f, ms) {
   if (sansTvaCh(d)) return '';
@@ -378,7 +378,7 @@ function sectionTvaCh(d, A_, f, ms) {
     <div class="piliqi-charges__tuile"><dt>TVA déductible</dt><dd class="v">${enEuros(m.ded)}</dd><dd class="s">achats ${enEuros(m.dedAch)} + charges validées ${enEuros(m.dedCh)}</dd></div>
     <div class="piliqi-charges__tuile"><dt>TVA du mois (réelle)</dt><dd class="v">${enEuros(m.reelle)}</dd><dd class="s">avec les seules charges validées, avant le report du crédit</dd></div>
     <div class="piliqi-charges__tuile"><dt>TVA du mois (estimation)</dt><dd class="v">${enEuros(m.estimee)}</dd><dd class="s">avec ${enEuros(m.avDed)} de TVA de charges à valider</dd></div></dl>`;
-  const touteLaSociete = !f.mg && !A_.mags;
+  const touteLaSociete = !f.mg && !A_.etabs;
   if (touteLaSociete) {
     const R = reportCh(d, chargesCh(d)), P = R[periodeDuMois(d, ym)];
     if (P) {
@@ -455,12 +455,12 @@ function gestesLigneCh(d, A_, x, mode) {
   return o.join('');
 }
 function ligneCaseCh(d, A_, x, mode) {
-  const e = etatCh(x), q = { d, id: x.id, k: x.k, m: mode }, sc = x.st === 'sc', ds = descEtat(x), mg = A_.ecran !== 'mag';
+  const e = etatCh(x), q = { d, id: x.id, k: x.k, m: mode }, sc = x.st === 'sc', ds = descEtat(x), mg = A_.ecran !== 'etab';
   const vide = t => `<span class="chx-ph">${t}</span>`, m = v => sc ? vide('—') : enEuros(v);
   const piece = x.fn || x.p ? `<button type="button" class="chx-pc" data-a="chview" ${dataAttrs(q)} title="Voir la pièce${x.fn ? ' : ' + esc(x.fn) : ''}">${hi('doc', 16)}<span>${x.fn ? esc(x.fn) : 'Voir la pièce'}</span></button>` : vide('Aucune');
   return `<tr class="chx-r" data-charge="${esc(x.id)}">
     <td class="chx-et"><span class="piliqi-charges__etat"><span class="piliqi-charges__case piliqi-charges__case--${e.v}" aria-hidden="true">${e.s}</span>${e.l}</span>${ds ? `<small${x.st === 'renv' ? ' class="chx-bad"' : ''}>${esc(ds)}</small>` : ''}${x.verif ? '<small class="chx-wa">TVA à vérifier</small>' : ''}</td>
-    ${mg ? `<td class="chx-d" data-l="Magasin">${x.mg ? esc(magLab(d, x.mg)) : 'Toute la société'}</td>` : ''}
+    ${mg ? `<td class="chx-d" data-l="Établissement">${x.mg ? esc(etabLab(d, x.mg)) : 'Toute la société'}</td>` : ''}
     <td class="chx-four"><b>${x.four ? esc(x.four) : vide('Fournisseur non renseigné')}</b><small>${x.num ? 'N° ' + esc(x.num) : 'Sans n° de pièce'}${x.hf ? ' · établi hors de France' : ''}</small>${x.note ? `<small class="chx-note" title="${esc(x.note)}">${esc(x.note)}</small>` : ''}</td>
     <td class="chx-nw chx-d" data-l="Date de la pièce">${x.dt ? fd(x.dt) : vide('—')}<small>${x.dp ? 'Payée le ' + fd(x.dp) : 'Paiement non renseigné'}</small></td>
     <td class="chx-d" data-l="Origine">${esc(ORIGINE_CH[x.or])}${x.by ? `<small>${esc(x.by)}</small>` : ''}</td>
@@ -473,10 +473,10 @@ function ligneCaseCh(d, A_, x, mode) {
   </tr>`;
 }
 function tableauCaseCh(d, A_, L, mode) {
-  const chiffrees = L.filter(x => x.st !== 'sc'), som = k => chiffrees.reduce((s, x) => s + x[k], 0), mg = A_.ecran !== 'mag';
+  const chiffrees = L.filter(x => x.st !== 'sc'), som = k => chiffrees.reduce((s, x) => s + x[k], 0), mg = A_.ecran !== 'etab';
   const nomEtat = { sc: ['pièce sans chiffres', 'pièces sans chiffres'], av: ['à valider', 'à valider'], ok: ['validée', 'validées'], renv: ['renvoyée au client', 'renvoyées au client'] };
   const puces = ['renv', 'sc', 'av', 'ok'].map(k => [k, L.filter(x => x.st === k).length]).filter(([, n]) => n).map(([k, n]) => `<span class="chx-pu"><span class="piliqi-charges__case piliqi-charges__case--${ETAT_CH[k].v}" aria-hidden="true">${ETAT_CH[k].s}</span>${n} ${nomEtat[k][n > 1 ? 1 : 0]}</span>`).join('');
-  const head = ['État', mg ? 'Magasin' : null, 'Fournisseur et n°', 'Date de la pièce', 'Origine', 'Pièce', 'HT|r', 'TVA|r', 'TTC|r', 'TVA déductible|r', '<span class="sr">Gestes</span>|chx-a'].filter(Boolean);
+  const head = ['État', mg ? 'Établissement' : null, 'Fournisseur et n°', 'Date de la pièce', 'Origine', 'Pièce', 'HT|r', 'TVA|r', 'TTC|r', 'TVA déductible|r', '<span class="sr">Gestes</span>|chx-a'].filter(Boolean);
   const avant = head.indexOf('HT|r');
   const tot = L.length > 1 ? `<tfoot><tr><td class="chx-tl" colspan="${avant}">Total${chiffrees.length < L.length ? ` <small>${plur(chiffrees.length, 'charge chiffrée', 'charges chiffrées')} sur ${L.length}</small>` : ''}</td><td class="r" data-l="HT">${enEuros(som('ht'))}</td><td class="r" data-l="TVA">${enEuros(som('tva'))}</td><td class="r" data-l="TTC"><b>${enEuros(som('ttc'))}</b></td><td class="r" data-l="TVA déductible">${enEuros(som('ded'))}</td><td class="chx-a"></td></tr></tfoot>` : '';
   return `<div class="chx-pus">${puces}</div><div class="chx-tw"><table class="chx-t"><thead><tr>${head.map(h => { const [l, c] = h.split('|'); return `<th${c ? ` class="${c}"` : ''}>${l}</th>`; }).join('')}</tr></thead><tbody>${L.map(x => ligneCaseCh(d, A_, x, mode)).join('')}</tbody>${tot}</table></div>`;
@@ -489,7 +489,7 @@ function ouvrirLaCase(d, ty, ym, mode) {
   if (!L.length) { caseOuverte = null; return false; }
   caseOuverte = { d, ty, ym, m };
   const foot = (A_.ajoute ? `<button type="button" class="fi-btn" data-a="chadd" data-d="${d}" data-m="${m}" data-ty="${esc(ty)}" data-ym="${ym}">${hi('plus', 20)}Ajouter une charge</button>` : '') + `<button type="button" class="fi-btn gray" data-a="chcasefin">Fermer</button>`;
-  fiModal({ h: esc(typeChLab(ty) + ' · ' + nomDuMois(ym)), w: 'wx', d: esc(plur(L.length, 'charge', 'charges') + (f.vue !== 'toutes' ? ' (vue « ' + VUES_CH[f.vue].toLowerCase() + ' »)' : '') + (f.mg ? ', filtre de magasin de la page' : '') + '.'), body: `<div class="chx" data-case-ouverte="${esc(ty + '|' + ym)}">${tableauCaseCh(d, A_, L, m)}</div>`, foot });
+  fiModal({ h: esc(typeChLab(ty) + ' · ' + nomDuMois(ym)), w: 'wx', d: esc(plur(L.length, 'charge', 'charges') + (f.vue !== 'toutes' ? ' (vue « ' + VUES_CH[f.vue].toLowerCase() + ' »)' : '') + (f.mg ? ', filtre d’établissement de la page' : '') + '.'), body: `<div class="chx" data-case-ouverte="${esc(ty + '|' + ym)}">${tableauCaseCh(d, A_, L, m)}</div>`, foot });
   return true;
 }
 A.chcase = ds => { const f = filtresCh(ds.d); if (f.lm !== ds.ym) { f.lm = ds.ym; render(); } ouvrirLaCase(ds.d, ds.ty, ds.ym, ds.m); };
@@ -517,7 +517,7 @@ function ligneChHtml(d, l, i, A_, ty, util) {
 function formCh(d, A_, x, o = {}) {
   const p = x && x.p, ty = (x && x.ty) || o.ty || 'fournitures', dt = (x && x.dt) || o.dt || TODAY, dp = (x && x.dp) || '', util = !!(x && x.util), hf = !!(x && x.hf);
   const mtvaP = moisPropose(d, ty, dt, dp), mtva = (p && p.mtva) || (x && x.st === 'ok' ? x.ym : '') || mtvaP;
-  const mags = (MAGS[d] || []).filter(m => !A_.mags || A_.mags.includes(m[0])), mgOpts = (A_.soc ? [['', 'Toute la société']] : []).concat(mags.map(m => [m[0], m[1]]));
+  const etabs = (ETABS[d] || []).filter(m => !A_.etabs || A_.etabs.includes(m[0])), mgOpts = (A_.soc ? [['', 'Toute la société']] : []).concat(etabs.map(m => [m[0], m[1]]));
   const lines = o.lines || (x && x.L && x.L.length ? x.L : [{ r: 20 }]);
   const ded = A_.valide ? '' : 'dis';
   const why = natureCh(d, ty) === 'services' && !dp ? ' ' + TX_CH.A_CONFIRMER : '';
@@ -530,7 +530,7 @@ function formCh(d, A_, x, o = {}) {
     fx.text('dt', 'Date de la pièce', { type: 'date', val: dt, req: 1, c: 'chgty' }),
     fx.text('dp', 'Date de paiement', { type: 'date', val: dp, c: 'chgty' }),
     fx.text('mtva', A_.valide ? 'Mois de TVA' : 'Mois de TVA proposé', { type: 'month', val: mtva, dis: !A_.valide, i: 'chgmtva', help: `<span class="mtva-h">${A_.valide ? 'Proposé : ' + nomDuMois(mtvaP) + '.' : TX_CH.MOIS}${esc(why)}</span>` }),
-    mgOpts.length > 1 || (mgOpts.length === 1 && mgOpts[0][0]) ? fx.sel('mg', 'Magasin concerné', mgOpts, { val: (x && x.mg) || (A_.soc ? '' : mgOpts[0][0]) }) : fx.hid('mg', (x && x.mg) || ''),
+    mgOpts.length > 1 || (mgOpts.length === 1 && mgOpts[0][0]) ? fx.sel('mg', 'Établissement concerné', mgOpts, { val: (x && x.mg) || (A_.soc ? '' : mgOpts[0][0]) }) : fx.hid('mg', (x && x.mg) || ''),
     fx.chk('hf', 'Fournisseur établi hors de France', { on: hf, help: TX_CH.HF, c: 'chgty', full: false }),
     `<div class="chg-util" ${ty === 'carburant' ? '' : 'hidden'}>${fx.chk('util', 'Véhicule utilitaire (100 %)', { on: util, help: TX_CH.UTIL, c: 'chgty', full: false })}</div>`);
   b += `<div class="chg-doublons full">${doublonsHtml(d, ty, mtva, x)}</div>`;
@@ -750,7 +750,7 @@ F.chdel = f => {
 A.chview = ds => {
   const d = ds.d || PER[S.per].d, x = chargeDe(Object.assign({ d }, ds)); if (!x) return;
   const p = x.p, e = etatCh(x);
-  const il = fiIl([['Type', esc(typeChLab(x.ty))], ['Magasin', x.mg ? esc(magLab(d, x.mg)) : 'Toute la société'], ['Fournisseur', esc(x.four)], ['N° de la pièce', esc(x.num)], ['Date de la pièce', fd(x.dt)], ['Date de paiement', x.dp ? fd(x.dp) : ''], ['Mois de TVA', esc(ucf(nomDuMois(x.ym)))],
+  const il = fiIl([['Type', esc(typeChLab(x.ty))], ['Établissement', x.mg ? esc(etabLab(d, x.mg)) : 'Toute la société'], ['Fournisseur', esc(x.four)], ['N° de la pièce', esc(x.num)], ['Date de la pièce', fd(x.dt)], ['Date de paiement', x.dp ? fd(x.dp) : ''], ['Mois de TVA', esc(ucf(nomDuMois(x.ym)))],
     ['État', `<span class="piliqi-charges__etat"><span class="piliqi-charges__case piliqi-charges__case--${e.v}" aria-hidden="true">${e.s}</span>${e.l}</span>`], ['HT', enEuros(x.ht)], ['TVA', enEuros(x.tva)], ['TTC', enEuros(x.ttc)], ['TVA déductible', enEuros(x.ded)], ['Origine', ORIGINE_CH[x.or]], ['Note', esc(x.note)]], 2);
   const doc = p && p.kind === 'achat' && typeof docPreview === 'function' ? docPreview(p) : `<div class="photo">${hi('doc', 36)}<b>${esc(x.fn || 'Pièce de la charge')}</b></div>`;
   fiModal({ h: esc(x.fn || 'La pièce'), w: 'w4', body: `<div class="pc-piece"><div class="pdoc">${doc}</div><div>${il}</div></div>`, foot: `<button type="button" class="fi-btn gray" data-a="mclose">Fermer</button>` });
@@ -882,7 +882,7 @@ function bookPiece(pc, ov = {}) {
   const d = pc.d;
   if (pc.kind === 'zt') {
     const z = zNorm(pc.z), mg = pc.mg || z.mg || undefined;
-    const e = addEntry(d, 'VT', pc.dt, pc.num, 'Z de caisse du ' + z.per + (mg ? ' · ' + magLab(d, mg) : ''), zLines(pc.z), { src: 'z', pc: pc.id, mg });
+    const e = addEntry(d, 'VT', pc.dt, pc.num, 'Z de caisse du ' + z.per + (mg ? ' · ' + etabLab(d, mg) : ''), zLines(pc.z), { src: 'z', pc: pc.id, mg });
     pc.st = 'ok'; pc.e = e.id; pc.at = stamp(); pc.byc = S.per; return e;
   }
   if (pc.kind === 'achat' && (pc.rc || pc.nd || pc.ty || pc.mg || DOS[d].shop || ov.nd != null)) {

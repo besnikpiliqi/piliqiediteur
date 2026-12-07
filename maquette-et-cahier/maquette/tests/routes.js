@@ -33,7 +33,7 @@ const { chromium } = require('playwright');
         for (const x of ['reg', 'lp', 'dep', 'marge']) rs.push({ v: 'fin', t: 'stock', x });
         for (const t of ['over', 'todo', 'msg', 'docs', 'banque', 'compta', 'decl', 'paie', 'jur', 'mission', 'liaison']) rs.push({ v: 'mc', t });
         for (const t of MIR_T) rs.push({ v: 'mir', t });
-        for (const t of ['id', 'mags', 'roles', 'audit']) rs.push({ v: 'soc', t });
+        for (const t of ['id', 'etabs', 'roles', 'audit']) rs.push({ v: 'soc', t });
         for (const r of rs) { check(per, r); n++; }
       }
     }

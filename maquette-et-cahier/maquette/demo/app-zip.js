@@ -3,12 +3,12 @@
    - dans la vue « Journaux », à côté de « Exporter (CSV) », un bouton
      enregistre en un seul fichier ZIP les documents du mois : les factures
      (journal des ventes), les factures d'achat (journal des achats) ou les
-     avoirs (journal des avoirs), du magasin choisi ou de tous les magasins
+     avoirs (journal des avoirs), de l’établissement choisi ou de tous les établissements
      ouverts au cabinet ;
    - les fichiers viennent de la société, jamais de l'écran du cabinet :
-     une facture ou un avoir est le PDF que le magasin émet (modèle M6-b,
+     une facture ou un avoir est le PDF que l’établissement émet (modèle M6-b,
      le même que son bouton « Télécharger le PDF ») ; une facture d'achat ou
-     un avoir fournisseur est le fichier du fournisseur que le magasin a
+     un avoir fournisseur est le fichier du fournisseur que l’établissement a
      joint, ou la facture électronique reçue ; une pièce manquante n'est pas
      dans le ZIP et « sommaire.csv » la signale ;
    - le ZIP contient aussi « sommaire.csv » : une ligne par pièce ;
@@ -148,12 +148,12 @@ function piedsPdf(P, lignes, fin) {
 
 /* ------------------------------------------------------------------ le PDF que la société émet : facture, ticket ou avoir (modèle M6-b ; P1 pour un particulier) */
 function pdfDeLaVente(d, g, x, avoir) {
-  const M = magData(d, g), f = magFiche(d, g), I = identite(d), FI = fiscal(d), siren = sirenBrut(d);
+  const M = etabData(d, g), f = etabFiche(d, g), I = identite(d), FI = fiscal(d), siren = sirenBrut(d);
   const cl = x.cl == null ? null : M.clients.find(c => c.id === x.cl) || null, pro = !!(cl && cl.type === 'pro');
   const ticket = !avoir && x.ty === 'ticket', titre = avoir ? 'AVOIR' : ticket ? 'TICKET' : 'FACTURE';
   const P = nouveauPdf(), HAUT = 800, BAS = 140;
   P.page();
-  /* l'en-tête : le magasin qui vend, puis le document */
+  /* l'en-tête : l’établissement qui vend, puis le document */
   let y = HAUT;
   P.texte(50, y, couperPdf(f.nom, 290, 14), { taille: 14, gras: 1 });
   P.texte(50, y - 16, couperPdf(adresseDe(f), 290, 9), { taille: 9 });
@@ -238,13 +238,13 @@ function pdfDeLaVente(d, g, x, avoir) {
   const categorie = 'Catégorie de l’opération : ' + (biens && services ? 'livraison de biens et prestation de services' : services ? 'prestation de services' : 'livraison de biens') + (FI.debits ? ' · option pour le paiement de la TVA d’après les débits' : '');
   const mentions = avoir ? '' : pro ? 'Pénalités de retard : trois fois le taux d’intérêt légal. Indemnité forfaitaire pour frais de recouvrement : 40 €. Pas d’escompte pour paiement anticipé.' : 'Pas d’escompte pour paiement anticipé.';
   const assurance = I.ass ? 'Assurance professionnelle : ' + I.ass + (I.assAdr ? ', ' + I.assAdr : '') + (I.ctr ? ' · contrat ' + I.ctr : '') + (I.couv ? ' · ' + I.couv : '') : '';
-  piedsPdf(P, [ident, siege, categorie, occasion ? 'Régime particulier – Biens d’occasion : la TVA porte sur la marge et n’est pas indiquée sur la facture.' : '', mentions, assurance].filter(Boolean), 'Maquette PILIQI · données fictives · document émis par le magasin ' + nomCourtMag(d, g));
+  piedsPdf(P, [ident, siege, categorie, occasion ? 'Régime particulier – Biens d’occasion : la TVA porte sur la marge et n’est pas indiquée sur la facture.' : '', mentions, assurance].filter(Boolean), 'Maquette PILIQI · données fictives · document émis par l’établissement ' + nomCourtEtab(d, g));
   return P.octets(titre.charAt(0) + titre.slice(1).toLowerCase() + ' ' + x.num);
 }
 
-/* ------------------------------------------------------------------ le fichier du fournisseur : sa facture ou sa note d'avoir, telle que le magasin l'a jointe ou reçue */
+/* ------------------------------------------------------------------ le fichier du fournisseur : sa facture ou sa note d'avoir, telle que l’établissement l'a jointe ou reçue */
 function pdfDuFournisseur(d, g, x, avf) {
-  const M = magData(d, g), f = magFiche(d, g), I = identite(d);
+  const M = etabData(d, g), f = etabFiche(d, g), I = identite(d);
   const achat = avf ? M.achats.find(a => a.id === x.achat) || {} : x, four = M.fours.find(z => z.id === achat.four) || { nom: 'Fournisseur' };
   const P = nouveauPdf(), HAUT = 800, BAS = 140, titre = avf ? 'AVOIR' : 'FACTURE';
   P.page();
@@ -301,13 +301,13 @@ function pdfDuFournisseur(d, g, x, avf) {
   P.texte(380, yt, avf ? 'Total de l’avoir' : 'Total TTC', { taille: 11, gras: 1 }); P.texte(539, yt, enEuros(x.ttc), { taille: 11, gras: 1, droite: 1 });
   const ident = [four.nom, four.siret ? 'SIRET ' + siretLisible(four.siret) : '', four.tva ? 'TVA ' + four.tva : ''].filter(Boolean).join(' · ');
   const mentions = avf ? '' : 'Pénalités de retard : trois fois le taux d’intérêt légal. Indemnité forfaitaire pour frais de recouvrement : 40 €. Pas d’escompte pour paiement anticipé.';
-  piedsPdf(P, [ident, mentions].filter(Boolean), 'Maquette PILIQI · données fictives · ' + (x.src === 'api' ? 'dans PILIQI, le fichier reçu par la plateforme agréée, tel quel' : 'dans PILIQI, le fichier que le magasin a joint, tel quel'));
+  piedsPdf(P, [ident, mentions].filter(Boolean), 'Maquette PILIQI · données fictives · ' + (x.src === 'api' ? 'dans PILIQI, le fichier reçu par la plateforme agréée, tel quel' : 'dans PILIQI, le fichier que l’établissement a joint, tel quel'));
   return P.octets((avf ? 'Avoir ' : 'Facture ') + (x.numF || '') + ' · ' + four.nom);
 }
 
 /* ------------------------------------------------------------------ le document de la société pour une pièce d'un journal : { nom, data }, ou null quand la pièce du fournisseur manque */
 function documentDeLaSociete(d, p) {
-  const M = magData(d, p.g);
+  const M = etabData(d, p.g);
   if (p.k === 'facture') { const x = M.docs.find(y => y.id === p.ref); return x && { nom: x.num + '.pdf', data: pdfDeLaVente(d, p.g, x, false) }; }
   if (p.k === 'avoir') { const x = M.avoirs.find(y => y.id === p.ref); return x && { nom: x.num + '.pdf', data: pdfDeLaVente(d, p.g, x, true) }; }
   if (p.k === 'achat') {
@@ -351,7 +351,7 @@ function boutonZip(d, F) {
 }
 A.cptzip = async ds => {
   const d = ds.d, F = cptF(d), Z = ZIP_DU_JOURNAL[F.j];
-  if (!Z || !DOS[d] || !cptVoitLesMagasins(d)) return fiRefuse('Ces pièces ne sont pas ouvertes à votre cabinet.');
+  if (!Z || !DOS[d] || !cptVoitLesEtablissements(d)) return fiRefuse('Ces pièces ne sont pas ouvertes à votre cabinet.');
   if (!cabTelechargeLesDocuments(d)) return fiRefuse('Ce client n’accorde pas le téléchargement des documents à votre cabinet. Il peut le cocher sur sa page « Cabinet comptable ».', 'warning');
   const P = piecesDuZip(d, F);
   if (!P.length) return fiRefuse('Aucune pièce à télécharger pour ce mois.', 'warning');
@@ -359,28 +359,28 @@ A.cptzip = async ds => {
   const fichiers = P.map(p => { const doc = documentDeLaSociete(d, p); return { p, nom: doc ? unique(doc.nom) : '', data: doc && doc.data }; });
   const manquent = fichiers.filter(x => !x.data).length, enc = new TextEncoder();
   const cell = v => { if (typeof v === 'number') return (v / 100).toFixed(2).replace('.', ','); const s = String(v == null ? '' : v); return /[;"\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; };
-  const ent = ['Fichier', 'Pièce', 'Date', 'Magasin', 'Nom sur la pièce', 'HT', 'TVA', 'TTC'].concat(F.j === 'achats' ? ['Pièce du fournisseur'] : F.j === 'avoirs' ? ['Avoir', 'Sur'] : []);
-  const ligne = ({ p, nom }) => [nom || '(pas de fichier)', p.num, fd(p.date), nomCourtMag(d, p.g), p.tiers, p.ht, p.tva, p.ttc]
+  const ent = ['Fichier', 'Pièce', 'Date', 'Établissement', 'Nom sur la pièce', 'HT', 'TVA', 'TTC'].concat(F.j === 'achats' ? ['Pièce du fournisseur'] : F.j === 'avoirs' ? ['Avoir', 'Sur'] : []);
+  const ligne = ({ p, nom }) => [nom || '(pas de fichier)', p.num, fd(p.date), nomCourtEtab(d, p.g), p.tiers, p.ht, p.tva, p.ttc]
     .concat(F.j === 'achats' ? [p.src === 'api' ? 'facture électronique reçue' : p.src === 'livre' ? (p.piece ? 'bon de rachat signé joint' : 'bon de rachat manquant') : p.piece ? 'jointe' : 'manquante'] : F.j === 'avoirs' ? [p.k === 'avf' ? 'Fournisseur' : 'Client', (p.sur || []).join(' ')] : []);
   const sommaire = '﻿' + [ent.join(';'), ...fichiers.map(x => ligne(x).map(cell).join(';'))].join('\r\n');
   const zip = zipStocke(fichiers.filter(x => x.data).map(x => ({ nom: x.nom, data: x.data })).concat([{ nom: 'sommaire.csv', data: enc.encode(sommaire) }]), stamp());
   const filename = `${Z.fic}-${d}-${F.ym}${F.g ? '-' + F.g : ''}.zip`;
-  const mags = F.g ? [nomCourtMag(d, F.g)] : magasinsOuverts(d).map(([g]) => nomCourtMag(d, g));
+  const etabs = F.g ? [nomCourtEtab(d, F.g)] : etablissementsOuverts(d).map(([g]) => nomCourtEtab(d, g));
   const [an, mo] = [Number(F.ym.slice(0, 4)), Number(F.ym.slice(5, 7))], dernier = new Date(Date.UTC(an, mo, 0)).getUTCDate();
   if (!(await enregistrerLeFichier(filename, zip, 'application/zip'))) return;
   audit(d, 'Opérations', 'Documents téléchargés par période', { by: AUTEUR_CAB(), orig: 'autre_societe',
-    apres: { du: '01/' + F.ym.slice(5, 7) + '/' + an, au: dernier + '/' + F.ym.slice(5, 7) + '/' + an, format: 'PDF (ZIP)', documents: P.length - manquent, journal: Z.des, magasins: mags.join(', ') } });
+    apres: { du: '01/' + F.ym.slice(5, 7) + '/' + an, au: dernier + '/' + F.ym.slice(5, 7) + '/' + an, format: 'PDF (ZIP)', documents: P.length - manquent, journal: Z.des, établissements: etabs.join(', ') } });
   save();
   fiNotify('Le fichier ZIP est enregistré.', 'success', esc(plur(P.length - manquent, Z.un, Z.des) + ' de la société et leur sommaire' + (manquent ? ' ; ' + plur(manquent, 'pièce du fournisseur manque', 'pièces du fournisseur manquent') + ', signalée' + (manquent > 1 ? 's' : '') + ' dans le sommaire' : '')));
 };
 
-/* ------------------------------------------------------------------ dans le magasin, « Télécharger le PDF » d'une facture, d'un ticket ou d'un avoir donne le même document */
+/* ------------------------------------------------------------------ dans l’établissement, « Télécharger le PDF » d'une facture, d'un ticket ou d'un avoir donne le même document */
 const pdfAvantSociete = A.pdf;
 A.pdf = async (ds, el) => {
   const r = routeBrute();
   /* seulement le bouton « Télécharger le PDF » : « Envoyer par e-mail » d'un avoir garde son message */
   if (r.v === 'm' && r.x && (r.t === 'factures' || r.t === 'avoirs') && PER[S.per] && PER[S.per].d && el && /Télécharger le PDF/.test(el.textContent)) {
-    const d = PER[S.per].d, M = magData(d, r.g), avoir = r.t === 'avoirs', x = avoir ? M.avoirs.find(y => y.id === r.x) : M.docs.find(y => y.id === r.x);
+    const d = PER[S.per].d, M = etabData(d, r.g), avoir = r.t === 'avoirs', x = avoir ? M.avoirs.find(y => y.id === r.x) : M.docs.find(y => y.id === r.x);
     if (x && x.num && (avoir || x.st === 'emise')) {
       if (await enregistrerLeFichier(x.num + '.pdf', pdfDeLaVente(d, r.g, x, avoir), 'application/pdf')) fiNotify('Le PDF est enregistré.', 'success', esc((avoir ? 'Avoir ' : x.ty === 'ticket' ? 'Ticket ' : 'Facture ') + x.num));
       return;

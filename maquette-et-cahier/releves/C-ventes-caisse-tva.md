@@ -1,5 +1,7 @@
 # Contradictions · ventes, documents, paiements, prix et TVA des ventes, caisse sécurisée, facture électronique
 
+> Écrit avant le renommage du 07/12/2026 : « magasin » s'y lit « établissement ». Les citations restent telles qu'elles étaient.
+
 Référence lue : `maquette-et-cahier/` (maquette Version 31 et son cahier). Règles comparées : `documents-de-vente.md`, `paiements-et-avoirs.md`, `prix-et-tva.md`, `caisse-et-clotures.md`, `facture-electronique.md`, plus les « Rappels qui valent partout » de `CLAUDE.md`. Quelques points touchent un autre thème (`societe-et-magasins.md`, `comptes-et-equipe.md`, `charges-et-tva.md`) : ils le disent, pour les recouper avec l'agent de ce thème.
 
 Chemins : `maquette/demo/…` et `cahier/…` sont relatifs à `maquette-et-cahier/`. Les écrans du magasin recopient PILIQI ; un écart sur eux est donc d'abord un « Écart probable de la maquette ».

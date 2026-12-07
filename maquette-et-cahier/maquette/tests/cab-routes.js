@@ -1,4 +1,4 @@
-// Parcourt tous les écrans du panneau du cabinet, pour chaque compte du cabinet, puis les magasins des clients ouverts par le cabinet.
+// Parcourt tous les écrans du panneau du cabinet, pour chaque compte du cabinet, puis les établissements des clients ouverts par le cabinet.
 const { chromium } = require('playwright');
 (async () => {
   const [file] = process.argv.slice(2);
@@ -32,8 +32,8 @@ const { chromium } = require('playwright');
       const tx = await page.evaluate(r => { S.route[S.per] = JSON.parse(r); closeModal(); render(); return document.querySelector('main').innerText; }, r);
       n++; check(tx);
     }
-    // les anciennes adresses d’un client (fiche, graphiques, charges) mènent au dossier ; puis chaque magasin, que le cabinet n’ouvre plus depuis son menu
-    const L = await page.evaluate(() => liensOuverts().map(d => [d, magasinsOuverts(d).map(m => m[0]), accordeLesCharges(d)]));
+    // les anciennes adresses d’un client (fiche, graphiques, charges) mènent au dossier ; puis chaque établissement, que le cabinet n’ouvre plus depuis son menu
+    const L = await page.evaluate(() => liensOuverts().map(d => [d, etablissementsOuverts(d).map(m => m[0]), accordeLesCharges(d)]));
     for (const [d, gs, ch] of L) {
       for (const s of [null, 'graph', ch ? 'charges' : null].filter((x, i) => i === 0 || x)) {
         cur = per + '/client ' + d + ' ' + (s || 'fiche');
@@ -43,11 +43,11 @@ const { chromium } = require('playwright');
       }
       for (const g of gs.slice(0, per === 'claire' ? 9 : 1)) {
         for (const t of ['dash', 'clients', 'fournisseurs', 'factures']) {
-          cur = per + '/' + d + '/' + g + '/' + t + ' (adresse de magasin)';
-          const res = await page.evaluate(([d, g, t]) => { ouvrirLeClient(d); S.route[S.per] = { v: 'm', g, t }; closeModal(); render(); return { r: S.route[S.per], txt: document.querySelector('main').innerText, fg: cptF(d).g, n: magasinsOuverts(d).length }; }, [d, g, t]);
+          cur = per + '/' + d + '/' + g + '/' + t + ' (adresse d’établissement)';
+          const res = await page.evaluate(([d, g, t]) => { ouvrirLeClient(d); S.route[S.per] = { v: 'm', g, t }; closeModal(); render(); return { r: S.route[S.per], txt: document.querySelector('main').innerText, fg: cptF(d).g, n: etablissementsOuverts(d).length }; }, [d, g, t]);
           n++; check(res.txt);
-          if (res.r.v !== 'dos' || res.r.t !== 'vach' || res.r.d !== d) errs.push(cur + ' : le cabinet entre encore dans le magasin ' + JSON.stringify(res.r));
-          else if (res.n > 1 && res.fg !== g) errs.push(cur + ' : « Ventes et achats » ne s’ouvre pas sur ce magasin');
+          if (res.r.v !== 'dos' || res.r.t !== 'vach' || res.r.d !== d) errs.push(cur + ' : le cabinet entre encore dans l’établissement ' + JSON.stringify(res.r));
+          else if (res.n > 1 && res.fg !== g) errs.push(cur + ' : « Ventes et achats » ne s’ouvre pas sur cet établissement');
         }
       }
       if (gs.length) for (const m of ['A', 'B', 'C']) for (const j of m === 'A' ? ['ventes', 'achats', 'avoirs', 'enc', 'z'] : [null]) for (const ym of ['2027-10', '2027-11', '2027-12']) {

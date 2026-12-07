@@ -2,7 +2,7 @@
 
 Les 68 captures envoyées au propriétaire au fil des versions, du 5 au 7 décembre 2026, dans l'ordre, avec la légende d'origine. Elles montrent comment chaque écran a été décidé.
 
-**Ce qui fait foi** : les galeries de la version 31 ([magasin](GALERIE-magasin.md), [société](GALERIE-societe.md), [cabinet](GALERIE-cabinet.md)). Quand une image ci-dessous diffère de la galerie, c'est la galerie qui a raison. Les images remplacées sont signalées.
+**Ce qui fait foi** : les galeries de la version 31 ([établissement](GALERIE-etablissement.md), [société](GALERIE-societe.md), [cabinet](GALERIE-cabinet.md)). Quand une image ci-dessous diffère de la galerie, c'est la galerie qui a raison. Les images remplacées sont signalées.
 
 Les modèles plus anciens sont dans [style/](style/) (la toile de style du 5 décembre) et dans [premiere-page-des-maquettes/](premiere-page-des-maquettes/) (la page des maquettes de début décembre).
 
@@ -92,7 +92,7 @@ Les modèles plus anciens sont dans [style/](style/) (la toile de style du 5 dé
 
 ## 2026-12-06 · « Créer un compte » avec les 47 autorisations (responsable, puis propriétaire), le retour …
 
-> « Créer un compte » avec les 47 autorisations (responsable, puis propriétaire), le retour sur la facture d'achat, le livre de police d'un magasin et le contrôle par le cabinet.
+> « Créer un compte » avec les 47 autorisations (responsable, puis propriétaire), le retour sur la facture d'achat, le livre de police d'un établissement et le contrôle par le cabinet.
 
 **Image 18** · 18-2026-12-06-autorisations-1-responsable-creer-un-compte.webp · Toujours valable (à vérifier avec la galerie actuelle).
 
@@ -106,11 +106,11 @@ Les modèles plus anciens sont dans [style/](style/) (la toile de style du 5 dé
 
 <img src="montres/20-2026-12-06-autorisations-facture-d-achat-retour.webp" width="760" alt="Image 20">
 
-**Image 21** · 21-2026-12-06-livre-1-responsable-livre-de-son-magasin.webp · Ancienne présentation du livre de police. Remplacée par les images 26 à 28, 34 à 52 et 67-68, et par la galerie actuelle.
+**Image 21** · 21-2026-12-06-livre-1-responsable-livre-de-son-etablissement.webp · Ancienne présentation du livre de police. Remplacée par les images 26 à 28, 34 à 52 et 67-68, et par la galerie actuelle.
 
-<img src="montres/21-2026-12-06-livre-1-responsable-livre-de-son-magasin.webp" width="760" alt="Image 21">
+<img src="montres/21-2026-12-06-livre-1-responsable-livre-de-son-etablissement.webp" width="760" alt="Image 21">
 
-**Image 22** · 22-2026-12-06-livre-5-cabinet-controle.webp · Remplacée : le cabinet n'entre plus dans les magasins depuis la version 26, et ne « contrôle » plus le livre (décision LP1).
+**Image 22** · 22-2026-12-06-livre-5-cabinet-controle.webp · Remplacée : le cabinet n'entre plus dans les établissements depuis la version 26, et ne « contrôle » plus le livre (décision LP1).
 
 <img src="montres/22-2026-12-06-livre-5-cabinet-controle.webp" width="760" alt="Image 22">
 
@@ -142,9 +142,9 @@ Les modèles plus anciens sont dans [style/](style/) (la toile de style du 5 dé
 
 <img src="montres/28-2026-12-06-shots-v19-v19-rachat-en-lot.webp" width="760" alt="Image 28">
 
-## 2026-12-06 · Version 20 : les listes du magasin refaites sur le modèle de « Clients » (Montreuil, vu …
+## 2026-12-06 · Version 20 : les listes de l'établissement refaites sur le modèle de « Clients » (Montreuil, vu …
 
-> Version 20 : les listes du magasin refaites sur le modèle de « Clients » (Montreuil, vu par H. Perrin).
+> Version 20 : les listes de l'établissement refaites sur le modèle de « Clients » (Montreuil, vu par H. Perrin).
 
 **Image 29** · 29-2026-12-06-v20-factures.webp · Toujours valable (à vérifier avec la galerie actuelle).
 
@@ -258,9 +258,9 @@ Les modèles plus anciens sont dans [style/](style/) (la toile de style du 5 dé
 
 <img src="montres/52-2026-12-06-livre-filtres-telephone.webp" width="760" alt="Image 52">
 
-## 2026-12-06 · Version 25 : le nouveau tableau de bord du magasin (propriétaire, graphique en lignes, …
+## 2026-12-06 · Version 25 : le nouveau tableau de bord de l'établissement (propriétaire, graphique en lignes, …
 
-> Version 25 : le nouveau tableau de bord du magasin (propriétaire, graphique en lignes, vendeur, cabinet, téléphone, mode sombre).
+> Version 25 : le nouveau tableau de bord de l'établissement (propriétaire, graphique en lignes, vendeur, cabinet, téléphone, mode sombre).
 
 **Image 53** · 53-2026-12-06-dash-own.webp · Remplacée en partie : le livre de police a quitté le tableau de bord en version 26 (image 59).
 
@@ -274,7 +274,7 @@ Les modèles plus anciens sont dans [style/](style/) (la toile de style du 5 dé
 
 <img src="montres/55-2026-12-06-dash-vend.webp" width="760" alt="Image 55">
 
-**Image 56** · 56-2026-12-06-dash-cab.webp · Remplacée : le cabinet n'entre plus dans les magasins depuis la version 26.
+**Image 56** · 56-2026-12-06-dash-cab.webp · Remplacée : le cabinet n'entre plus dans les établissements depuis la version 26.
 
 <img src="montres/56-2026-12-06-dash-cab.webp" width="760" alt="Image 56">
 

@@ -1,5 +1,5 @@
 /* ==================================================================================================
-   Formulaires de vente du magasin, tels que PILIQI les montre (lecture du dépôt, sans rien y changer) :
+   Formulaires de vente de l’établissement, tels que PILIQI les montre (lecture du dépôt, sans rien y changer) :
    DevisResource::form et FactureResource::form, AjouteDesLignesDeVente (douchette, lignes en Repeater de
    9 colonnes, « Ajouter un produit » et « Ajouter un service »), ChoisitLaNatureDeLOperation (nature,
    date de l'opération, section « Livraison »), SaisitLesPrixDeLigne::totauxDuDocument(parTaux: true),
@@ -13,25 +13,25 @@ Object.assign(ICONS, {
 
 /* ------------------------------------------------------------------ natures de l'opération (NatureOperation) */
 const NATURES_OP = {
-  vente_france: { l: 'Vente en France', m: null, c: 'TVA française, quel que soit le client : tickets, remises en magasin, livraisons en France, en Corse ou à Monaco.' },
-  export_hors_ue: { l: 'Export hors UE expédié par le magasin', m: 'Exonération de TVA, article 262 I du CGI', c: 'Des biens expédiés par le magasin hors de l’Union européenne, avec une adresse de livraison complète ; la preuve d’export (MRN ou CN23) est à conserver.', biens: 1 },
+  vente_france: { l: 'Vente en France', m: null, c: 'TVA française, quel que soit le client : tickets, remises dans l’établissement, livraisons en France, en Corse ou à Monaco.' },
+  export_hors_ue: { l: 'Export hors UE expédié par l’établissement', m: 'Exonération de TVA, article 262 I du CGI', c: 'Des biens expédiés par l’établissement hors de l’Union européenne, avec une adresse de livraison complète ; la preuve d’export (MRN ou CN23) est à conserver.', biens: 1 },
   livraison_dom: { l: 'Livraison vers un DOM', m: 'Exonération de TVA en application de l’article 294 du Code général des impôts', c: 'Des biens expédiés vers la Guadeloupe, la Martinique, la Guyane, La Réunion ou Mayotte, avec une adresse de livraison complète.', biens: 1 },
   livraison_intracommunautaire: { l: 'Livraison intracommunautaire à un professionnel', m: 'Exonération de TVA, article 262 ter I du CGI', c: 'Des biens livrés dans un autre État membre à un professionnel dont le n° de TVA de cet État est valide sur VIES le jour de l’émission, avec l’adresse et la date de livraison.', biens: 1, pro: 1 },
   prestation_ue_autoliquidation: { l: 'Prestation à un professionnel de l’UE (autoliquidation)', m: 'Autoliquidation', c: 'Des services à un professionnel établi dans un autre État membre, au n° de TVA valide sur VIES le jour de l’émission ; il autoliquide la TVA de son pays.', pro: 1 },
   prestation_hors_ue: { l: 'Prestation à un professionnel hors UE', m: 'TVA non applicable – article 259-1° du CGI', c: 'Des services à un professionnel établi hors de l’Union européenne, identifié par son n° de TVA ou un autre identifiant.', pro: 1 },
 };
-const TRANSPORT_PAR = [['magasin', 'Expédié par le magasin ou pour son compte'], ['acquereur', 'Enlevé par le client ou son transporteur']];
+const TRANSPORT_PAR = [['etablissement', 'Expédié par l’établissement ou pour son compte'], ['acquereur', 'Enlevé par le client ou son transporteur']];
 const AUTORISATION_PRIX = 'demande l’autorisation « accorder des remises et fixer le prix d’un service »';
 const aideSansAutorisation = geste => geste + ' ' + AUTORISATION_PRIX + ' : demandez à un responsable.';
 const INFORMATION_ACOMPTE = 'Un acompte reçu avant la facture ne s’enregistre pas encore dans PILIQI.';
 const LIBELLES_VENTE = { devis: { titre: 'Devis', modele: 'Devis', liste: 'devis', cle: 'devis:new' }, facture: { titre: 'Facture', modele: 'Facture', liste: 'factures', cle: 'fact:new' } };
 
-/* ce que la société et le magasin permettent */
-const franchiseDuMag = d => typeof franchiseCh === 'function' && franchiseCh(d);
-const aDesArticlesMag = M => (M.produits || []).length > 0 || !M.sansArticles;
+/* ce que la société et l’établissement permettent */
+const franchiseDuEtab = d => typeof franchiseCh === 'function' && franchiseCh(d);
+const aDesArticlesEtab = M => (M.produits || []).length > 0 || !M.sansArticles;
 function naturesProposees(d, M, cl) {
-  if (franchiseDuMag(d)) return ['vente_france'];
-  const pro = !!(cl && cl.type === 'pro'), articles = aDesArticlesMag(M);
+  if (franchiseDuEtab(d)) return ['vente_france'];
+  const pro = !!(cl && cl.type === 'pro'), articles = aDesArticlesEtab(M);
   return Object.keys(NATURES_OP).filter(k => (pro || !NATURES_OP[k].pro) && (articles || !NATURES_OP[k].biens));
 }
 const sansTvaFrancaise = nat => !!nat && nat !== 'vente_france';
@@ -101,9 +101,9 @@ function pgVenteForm(kind, d, g, D, M, r) {
   }
   /* Section « Lignes » : douchette, lignes, deux boutons d'ajout, totaux */
   let lignes = '';
-  if (aDesArticlesMag(M)) lignes += `<label class="fi-fld">${fLab('Scanner ou taper une référence')}<span class="fi-in"><span class="pv-pfx">${hi('qr', 20)}</span><input name="douchette" type="text" placeholder="Code-barres ou référence exacte, puis Entrée" autocomplete="off" data-scan="${cle}"></span></label>`;
+  if (aDesArticlesEtab(M)) lignes += `<label class="fi-fld">${fLab('Scanner ou taper une référence')}<span class="fi-in"><span class="pv-pfx">${hi('qr', 20)}</span><input name="douchette" type="text" placeholder="Code-barres ou référence exacte, puis Entrée" autocomplete="off" data-scan="${cle}"></span></label>`;
   lignes += `<ul class="pv-rep" data-repeteur="${cle}">${B.L.map((l, j) => itemDeLigne(kind, d, D, M, B, l, j, cle)).join('')}</ul>${err('lignes')}`;
-  lignes += `<div class="pv-acts">${aDesArticlesMag(M) ? fiBtn('Ajouter un produit', 'pvprod', { cle }, { c: 'gray', sz: 'sm' }) : ''}${M.services.some(s => s.actif && (s.pu != null || D.remise)) || peutCreerUnService(D) ? fiBtn('Ajouter un service', 'pvserv', { cle }, { c: 'gray', sz: 'sm' }) : ''}</div>`;
+  lignes += `<div class="pv-acts">${aDesArticlesEtab(M) ? fiBtn('Ajouter un produit', 'pvprod', { cle }, { c: 'gray', sz: 'sm' }) : ''}${M.services.some(s => s.actif && (s.pu != null || D.remise)) || peutCreerUnService(D) ? fiBtn('Ajouter un service', 'pvserv', { cle }, { c: 'gray', sz: 'sm' }) : ''}</div>`;
   lignes += fx.ph('Totaux', totauxEnTexte(B), { full: 1 });
   h += fiSec('Lignes', `<div class="pg-stack">${lignes}</div>`);
   const form = `<form data-f="pvcree" class="fi-form pg-stack" novalidate>${fx.hid('kind', kind)}${h}
@@ -117,7 +117,7 @@ function totauxEnTexte(B) {
 }
 /* un élément du Repeater : en-tête « Produit » ou « Service », puis les champs sur 9 colonnes */
 function itemDeLigne(kind, d, D, M, B, l, j, cle) {
-  const service = l.kind === 's', sans = sansTvaFrancaise(B.nat), franchise = franchiseDuMag(d), q = { cle, j };
+  const service = l.kind === 's', sans = sansTvaFrancaise(B.nat), franchise = franchiseDuEtab(d), q = { cle, j };
   const champ = (lab, html, span, help, cls = '', bulle = null, bcls = '') => `<div class="fi-fld pv-c${cls}" style="--span:${span}">${bulle ? fLab(lab.replace(/\*$/, ''), /\*$/.test(lab)).replace('<span class="lb">', '<span class="lb lb-b"><span class="lb-t">').replace(/<\/span>$/, '</span>' + bulleInfo(bulle, lab.replace(/\*$/, ''), bcls) + '</span>') : fLab(lab.replace(/\*$/, ''), /\*$/.test(lab))}${html}${fHelp(help)}</div>`;
   const nb = (name, val, o = {}) => `<span class="fi-in${o.dis ? ' dis' : ''}"><input type="number" name="${name}" value="${esc(val)}"${o.step ? ` step="${o.step}"` : ''}${o.min != null ? ` min="${o.min}"` : ''}${o.max != null ? ` max="${o.max}"` : ''}${o.dis ? ' disabled' : ''}${o.c ? ` data-c="${o.c}" data-cle="${cle}" data-j="${j}"` : ''}${o.lab ? ` aria-label="${esc(o.lab)}"` : ''}></span>`;
   let stock = null, stockDepasse = false;
@@ -147,13 +147,13 @@ function lireLeFormulaireVente(B) {
   const tr = f.querySelector('input[name="liv_tr"]:checked'); if (tr) B.liv.tr = tr.value;
 }
 function avecLaVente(cle, fn) {
-  const { M, d, g } = ctxMag(), kind = kindDeCle(cle), B = etatVente(M, kind), D = droitsMag(d, g);
+  const { M, d, g } = ctxEtab(), kind = kindDeCle(cle), B = etatVente(M, kind), D = droitsEtab(d, g);
   lireLeFormulaireVente(B);
   const r = fn(B, M, D, d, kind);
   if (r !== false) render();
   return r;
 }
-I.pvsync = el => { const f = el.form; if (!f) return; const kind = f.elements.kind ? f.elements.kind.value : 'devis'; const { M } = ctxMag(); lireLeFormulaireVente(etatVente(M, kind)); };
+I.pvsync = el => { const f = el.form; if (!f) return; const kind = f.elements.kind ? f.elements.kind.value : 'devis'; const { M } = ctxEtab(); lireLeFormulaireVente(etatVente(M, kind)); };
 CH.pvsync = I.pvsync;
 /* le client change les natures proposées ; une livraison encore vide prend son adresse */
 function ajusterLaNatureAuClient(B, M, d) {
@@ -174,11 +174,11 @@ function convertirLesPrixDesServices(B, avant) {
   fiNotify('Le prix des services est converti : ' + (b ? 'la vente sort de la TVA française, il est maintenant sans TVA.' : 'la vente entre dans la TVA française, il comprend maintenant la TVA.') + ' Vérifiez-le.', 'warning');
 }
 A.pvclset = ds => { closePop(); avecLaVente(ds.cle, (B, M, D, d) => { B.cl = ds.id || null; delete B.err.cl; ajusterLaNatureAuClient(B, M, d); if (B.kind === 'caisse') preselectionnerLeModePrefere(B, M); }); };
-CH.pvnat = el => avecLaVente(el.dataset.cle, B => { const avant = B.nat; B.nat = el.value; convertirLesPrixDesServices(B, avant); const { M } = ctxMag(); preremplirLaLivraison(B, M.clients.find(c => c.id === B.cl)); });
+CH.pvnat = el => avecLaVente(el.dataset.cle, B => { const avant = B.nat; B.nat = el.value; convertirLesPrixDesServices(B, avant); const { M } = ctxEtab(); preremplirLaLivraison(B, M.clients.find(c => c.id === B.cl)); });
 
 /* le menu du client : recherche dans la liste, comme un Select searchable de Filament */
 A.pvclpick = (ds, el) => {
-  const { M } = ctxMag(), L = M.clients.filter(c => !c.arch).sort((a, b) => a.nom.localeCompare(b.nom));
+  const { M } = ctxEtab(), L = M.clients.filter(c => !c.arch).sort((a, b) => a.nom.localeCompare(b.nom));
   openPop(`<div class="pv-pop"><div class="fi-in"><input type="search" placeholder="Commencer à taper pour rechercher…" data-i="pvclq" aria-label="Rechercher un client" autocomplete="off"></div><div class="pv-pop-l" role="listbox">${ds.cle === 'caisse' ? `<button type="button" role="option" data-a="pvclset" data-cle="caisse" data-id="" data-n="client comptoir">Client comptoir</button>` : ''}${L.map(c => `<button type="button" role="option" data-a="pvclset" data-cle="${ds.cle}" data-id="${c.id}" data-n="${esc(pnorm([c.nom, c.siren, c.ville].filter(Boolean).join(' ')))}">${esc(c.nom)}</button>`).join('')}<p class="pv-vide" hidden>Aucun résultat</p></div></div>`, el.closest('.pv-sel'), 'pv-popw');
   setTimeout(() => { const i = document.querySelector('#pop input[data-i="pvclq"]'); if (i) i.focus(); }, 20);
 };
@@ -199,10 +199,10 @@ function champsCreationRapide(v = {}) {
   h += fx.text('tel', 'Telephone', { type: 'tel', max: 30, val: v.tel }) + fx.text('email', 'Email', { type: 'email', max: 150, val: v.email });
   return `<div class="fi-grid" style="--cols:2">${h}</div>`;
 }
-A.pvclnew = ds => { const { d, g } = ctxMag(); if (!peutCreerUnClient(droitsMag(d, g))) return fiRefuse('Créer un client demande l’autorisation « Clients : créer ».'); fiModal({ f: 'pvclnew', h: 'Nouveau client', w: 'w3', submit: 'Créer', hid: { cle: ds.cle }, body: champsCreationRapide({}) }); };
+A.pvclnew = ds => { const { d, g } = ctxEtab(); if (!peutCreerUnClient(droitsEtab(d, g))) return fiRefuse('Créer un client demande l’autorisation « Clients : créer ».'); fiModal({ f: 'pvclnew', h: 'Nouveau client', w: 'w3', submit: 'Créer', hid: { cle: ds.cle }, body: champsCreationRapide({}) }); };
 CH.pvcltype = el => { const f = el.form, v = {}; ['nom', 'pays', 'siren', 'siret', 'numtva', 'autreid', 'adr', 'comp', 'cp', 'ville', 'tel', 'email'].forEach(k => { if (f.elements[k]) v[k] = f.elements[k].value; }); const t = f.querySelector('input[name="type"]:checked'); v.type = t ? t.value : 'part'; const body = f.querySelector('.fi-grid'); if (body) body.outerHTML = champsCreationRapide(v); };
 F.pvclnew = f => {
-  const { M } = ctxMag(), nom = fval(f, 'nom'), type = fval(f, 'type') || 'part', pays = (fval(f, 'pays') || 'FR').toUpperCase(), siren = fval(f, 'siren').replace(/\s/g, ''), siret = fval(f, 'siret').replace(/\s/g, ''), email = fval(f, 'email').toLowerCase();
+  const { M } = ctxEtab(), nom = fval(f, 'nom'), type = fval(f, 'type') || 'part', pays = (fval(f, 'pays') || 'FR').toUpperCase(), siren = fval(f, 'siren').replace(/\s/g, ''), siret = fval(f, 'siret').replace(/\s/g, ''), email = fval(f, 'email').toLowerCase();
   if (!nom) return fiRefuse('Le champ nom est obligatoire.');
   if (type === 'pro') {
     if (!/^[A-Za-z]{2}$/.test(pays)) return fiRefuse('Le code du pays compte deux lettres : FR, BE, CH...');
@@ -220,7 +220,7 @@ F.pvclnew = f => {
 /* « Chercher un client » : SelecteurDeClients, sur tout l'écran */
 let rechercheClients = '';
 function tableauDesClients(cle) {
-  const { M, d, g } = ctxMag(), D = droitsMag(d, g), q = pnorm(rechercheClients.trim());
+  const { M, d, g } = ctxEtab(), D = droitsEtab(d, g), q = pnorm(rechercheClients.trim());
   const L = M.clients.filter(c => !c.arch && (!q || pnorm([c.nom, c.siren, c.siret, c.numtva, c.email, c.tel, c.ville].filter(Boolean).join(' ')).includes(q))).sort((a, b) => a.nom.localeCompare(b.nom));
   const dernier = c => { const x = M.docs.filter(y => y.cl === c.id && y.st !== 'brouillon').map(y => y.at).sort().pop(); return x ? fd(x) : '—'; };
   return `<div class="pg-tw pv-sel-t"><table class="pg-t"><thead><tr><th>Nom</th><th>Type</th><th>SIREN ou SIRET</th><th>N° de TVA</th><th>E-mail</th><th>Téléphone</th><th>Ville</th><th class="r">Crédit d’avoir</th><th>Dernier achat</th></tr></thead><tbody>${cle === 'caisse' ? `<tr class="pv-rang" data-a="pvclset2" data-cle="caisse" data-id="" tabindex="0"><td><b>Client comptoir</b></td><td colspan="8" class="pg-gris">Vente anonyme : le client par défaut de la caisse</td></tr>` : ''}${L.length ? L.map(c => `<tr class="pv-rang" data-a="pvclset2" data-cle="${cle}" data-id="${c.id}" tabindex="0"><td><b>${esc(c.nom)}</b></td><td>${fiBadge(c.type === 'pro' ? 'Professionnel' : 'Particulier', c.type === 'pro' ? 'info' : 'gray')}</td><td>${esc(c.siret || c.siren || '—')}</td><td>${esc(c.numtva || '—')}</td><td>${esc(c.email || '—')}</td><td>${esc(c.tel || '—')}</td><td>${esc(c.ville || '—')}</td><td class="r">${enEuros(soldeCrediteur(M, c.id))}</td><td>${dernier(c)}</td></tr>`).join('') : `<tr><td colspan="9" class="pv-vide-t">Aucun client ne correspond.</td></tr>`}</tbody></table></div>`;
@@ -288,8 +288,8 @@ document.addEventListener('keydown', e => {
   const el = e.target; if (e.key !== 'Enter' || !el || !el.dataset || el.dataset.scan == null) return;
   e.preventDefault(); e.stopPropagation();
   const code = el.value.trim(); if (!code) return;
-  const { M } = ctxMag(), L = M.produits.filter(p => !p.arch && ((p.cb && p.cb === code) || p.ref.toUpperCase() === code.toUpperCase()));
-  if (L.length !== 1) { fiNotify(L.length ? 'Plusieurs produits ont le code « ' + esc(code) + ' » : choisissez le bon dans le tableau des produits.' : 'Aucun produit du magasin n’a le code-barres ni la référence « ' + esc(code) + ' ».', 'warning'); return; }
+  const { M } = ctxEtab(), L = M.produits.filter(p => !p.arch && ((p.cb && p.cb === code) || p.ref.toUpperCase() === code.toUpperCase()));
+  if (L.length !== 1) { fiNotify(L.length ? 'Plusieurs produits ont le code « ' + esc(code) + ' » : choisissez le bon dans le tableau des produits.' : 'Aucun produit de l’établissement n’a le code-barres ni la référence « ' + esc(code) + ' ».', 'warning'); return; }
   avecLaVente(el.dataset.scan, (B, M_, D, d, kind) => { B.kind = kind; return ajouterLesProduits(B, M_, D, [[L[0].id, 1]]) ? undefined : false; });
   setTimeout(() => { const i = document.querySelector('main input[data-scan]'); if (i) { i.value = ''; i.focus(); } }, 0);
 }, true);
@@ -319,7 +319,7 @@ function pastilleDuStock(p) {
   return `<span class="pv-pill ${bas ? 'da' : 'ok'}">${p.stock}</span>${note ? `<small class="blk pv-rouge">${note}</small>` : ''}`;
 }
 function tableauDesProduits() {
-  const { M, d, g } = ctxMag(), D = droitsMag(d, g), vSS = vendSansStock(D), C = colonnesVues(D);
+  const { M, d, g } = ctxEtab(), D = droitsEtab(d, g), vSS = vendSansStock(D), C = colonnesVues(D);
   const L = produitsDeLaSelection(M), vus = L.slice(0, selection.n), epuise = p => p.suivi && p.stock <= 0 && !vSS && selection.kind !== 'devis';
   const th = { stock: '<th class="r">Stock restant</th>', ht: '<th class="r">PV HT</th>', ttc: '<th class="r">PV TTC</th>', tva: '<th class="r">TVA</th>', benef: '<th class="r">Bénéfice HT</th>' };
   const td = {
@@ -337,7 +337,7 @@ function tableauDesProduits() {
 }
 /* « Votre sélection » : une carte par produit choisi, puis les totaux et le bouton qui les ajoute */
 function basDeLaSelection() {
-  const { M } = ctxMag(), ids = Object.keys(selection.ch), L = ids.map(id => Object.assign(ligneDuProduitVente(M.produits.find(p => p.id === id)), { q: selection.ch[id] }));
+  const { M } = ctxEtab(), ids = Object.keys(selection.ch), L = ids.map(id => Object.assign(ligneDuProduitVente(M.produits.find(p => p.id === id)), { q: selection.ch[id] }));
   const B = etatVente(M, selection.kind), avec = lignes => totauxVente(Object.assign({}, B, { L: lignes })), c = avec(L), n = ids.length;
   const cartes = n ? `<ul class="pv-sel-l">${L.map(l => `<li class="pv-sel-c"><div class="pv-sel-h"><div><b>${esc(l.nom)}</b><span class="mono">${esc(l.ref)}</span></div><button type="button" class="pv-ic" aria-label="Retirer ${esc(l.nom)}" data-a="pvpx" data-id="${l.k}">${hi('x', 18)}</button></div>
       <div class="pv-sel-b"><span class="pv-step"><button type="button" data-a="pvpn" data-id="${l.k}" data-n="-1" aria-label="Un ${esc(l.nom)} de moins"${l.q <= 1 ? ' disabled' : ''}>−</button><input type="number" min="1" step="1" value="${l.q}" aria-label="Quantité de ${esc(l.nom)}" data-c="pvpq" data-id="${l.k}"><button type="button" data-a="pvpn" data-id="${l.k}" data-n="1" aria-label="Un ${esc(l.nom)} de plus">+</button></span><b>${enEuros(avec([l]).ttc)}</b></div></li>`).join('')}</ul>`
@@ -350,7 +350,7 @@ function majSelection(tout) {
   const t = document.getElementById('pv-produits'), b = document.getElementById('pv-choisis');
   if (t && tout !== false) t.innerHTML = tableauDesProduits();
   if (b) b.innerHTML = basDeLaSelection();
-  const { M } = ctxMag(), nb = document.getElementById('pv-nb'); if (nb) nb.textContent = plur(produitsDeLaSelection(M).length, 'produit', 'produits');
+  const { M } = ctxEtab(), nb = document.getElementById('pv-nb'); if (nb) nb.textContent = plur(produitsDeLaSelection(M).length, 'produit', 'produits');
   document.querySelectorAll('#modal [data-a="pvpst"]').forEach(x => x.setAttribute('aria-pressed', String(!!selection.enStock)));
   document.querySelectorAll('#modal [data-a="pvphs"]').forEach(x => x.setAttribute('aria-pressed', String(!!selection.horsStock)));
 }
@@ -359,7 +359,7 @@ function casesDesColonnes(D) {
   return COLONNES_DU_SELECTEUR.filter(([k]) => k !== 'benef' || voitLaMarge(D)).map(([k, lab]) => `<label class="fi-chk n"><input type="checkbox" data-c="pvpcol" data-k="${k}"${vues.includes(k) ? ' checked' : ''}><span>${lab}</span></label>`).join('');
 }
 A.pvprod = ds => {
-  const kind = kindDeCle(ds.cle), { M, d, g } = ctxMag(), D = droitsMag(d, g); lireLeFormulaireVente(etatVente(M, kind));
+  const kind = kindDeCle(ds.cle), { M, d, g } = ctxEtab(), D = droitsEtab(d, g); lireLeFormulaireVente(etatVente(M, kind));
   selection = { cle: ds.cle, kind, ch: {}, q: '', tri: 'nom', n: 50, enStock: false, horsStock: false };
   fiModal({ h: 'Ajouter des produits', w: 'pv-plein pv-prodw', d: 'Cliquez sur les produits à ajouter : chaque clic en ajoute un de plus. Réglez leurs quantités à droite, puis ajoutez-les tous d’un coup ; un produit déjà sur une ligne en augmente la quantité.',
     body: `<div class="pv-fen2"><div class="pv-gauche">
@@ -374,7 +374,7 @@ A.pvprod = ds => {
     foot: '' });
   setTimeout(() => { const i = document.querySelector('#modal input[data-i="pvpq"]'); if (i) i.focus(); }, 30);
 };
-A.pvpadd = ds => { if (!selection) return; const { M, d, g } = ctxMag(), p = M.produits.find(x => x.id === ds.id), D = droitsMag(d, g); if (p.occ) { const ro = refusObjet(p, { L: [] }, (selection.ch[ds.id] || 0) + 1); if (ro) return fiRefuse(ro); } if (p.suivi && p.stock <= 0 && !vendSansStock(D) && selection.kind !== 'devis') return fiRefuse('« ' + p.nom + ' » est épuisé : seule une personne autorisée à vendre sans stock peut le vendre.'); selection.ch[ds.id] = (selection.ch[ds.id] || 0) + 1; majSelection(); };
+A.pvpadd = ds => { if (!selection) return; const { M, d, g } = ctxEtab(), p = M.produits.find(x => x.id === ds.id), D = droitsEtab(d, g); if (p.occ) { const ro = refusObjet(p, { L: [] }, (selection.ch[ds.id] || 0) + 1); if (ro) return fiRefuse(ro); } if (p.suivi && p.stock <= 0 && !vendSansStock(D) && selection.kind !== 'devis') return fiRefuse('« ' + p.nom + ' » est épuisé : seule une personne autorisée à vendre sans stock peut le vendre.'); selection.ch[ds.id] = (selection.ch[ds.id] || 0) + 1; majSelection(); };
 A.pvpx = ds => { delete selection.ch[ds.id]; majSelection(); };
 A.pvpn = ds => {
   const n = (selection.ch[ds.id] || 0) + +ds.n; if (n < 1) return;
@@ -398,31 +398,31 @@ A.pvpok = () => {
 
 /* ------------------------------------------------------------------ « Ajouter un service » */
 function listeDesServices(q, coches) {
-  const { M, d, g } = ctxMag(), D = droitsMag(d, g), n = pnorm((q || '').trim());
+  const { M, d, g } = ctxEtab(), D = droitsEtab(d, g), n = pnorm((q || '').trim());
   return M.services.filter(s => s.actif && (s.pu != null || D.remise) && (!n || pnorm(s.nom).includes(n) || coches.includes(s.id))).sort((a, b) => a.nom.localeCompare(b.nom));
 }
 function corpsDuService(q, coches, nouveau) {
-  const { M, d, g } = ctxMag(), D = droitsMag(d, g), vendables = M.services.some(s => s.actif && (s.pu != null || D.remise)), L = listeDesServices(q, coches);
+  const { M, d, g } = ctxEtab(), D = droitsEtab(d, g), vendables = M.services.some(s => s.actif && (s.pu != null || D.remise)), L = listeDesServices(q, coches);
   let h = '';
   if (vendables) h += fx.text('recherche', 'Rechercher un service', { ph: 'Ex. : ecran', val: q, i: 'pvsq' });
-  if (vendables) h += `<fieldset class="fi-fld full" style="border:0;padding:0;margin:0"><legend class="lb" style="font-size:14px;font-weight:500;line-height:24px;margin-bottom:8px">Services du magasin${peutCreerUnService(D) ? '' : '<sup style="color:var(--da600)">*</sup>'}</legend><div class="fi-cbl pv-choix-l" id="pv-services">${L.map(s => `<label class="fi-chk n${coches.includes(s.id) ? ' pv-coche-on' : ''}"><input type="checkbox" name="services" value="${s.id}"${coches.includes(s.id) ? ' checked' : ''} data-c="pvscoche"><span>${esc(s.nom)}</span></label>`).join('')}</div>${rechercheTapee(q) && !L.length ? '<p class="pg-gris">Aucun service ne correspond.</p>' : ''}${D.remise ? '' : '<span class="hp">Les services dont le prix n’est pas fixé ne sont pas proposés : demandez à un responsable.</span>'}</fieldset>`;
+  if (vendables) h += `<fieldset class="fi-fld full" style="border:0;padding:0;margin:0"><legend class="lb" style="font-size:14px;font-weight:500;line-height:24px;margin-bottom:8px">Services de l’établissement${peutCreerUnService(D) ? '' : '<sup style="color:var(--da600)">*</sup>'}</legend><div class="fi-cbl pv-choix-l" id="pv-services">${L.map(s => `<label class="fi-chk n${coches.includes(s.id) ? ' pv-coche-on' : ''}"><input type="checkbox" name="services" value="${s.id}"${coches.includes(s.id) ? ' checked' : ''} data-c="pvscoche"><span>${esc(s.nom)}</span></label>`).join('')}</div>${rechercheTapee(q) && !L.length ? '<p class="pg-gris">Aucun service ne correspond.</p>' : ''}${D.remise ? '' : '<span class="hp">Les services dont le prix n’est pas fixé ne sont pas proposés : demandez à un responsable.</span>'}</fieldset>`;
   if (peutCreerUnService(D)) {
     h += fx.text('nouveau', vendables ? 'Le service n’est pas dans la liste ?' : 'Nom du service', { ph: 'Ex. : Remplacement écran', max: 255, val: nouveau, req: !vendables, help: 'Il sera ajouté à la liste : la prochaine fois, il suffira de le cocher.', c: 'pvsnouv' });
-    if (D.remise && nouveau) h += fx.text('prix_ttc', 'Prix de référence TTC', { mode: 'decimal', help: 'Le prix que prend une ligne de ce service. Vide : seul un membre autorisé à fixer les prix vend ce service, au prix qu’il saisit.' }).replace('<input', '<span class="pv-pfx">€</span><input') + fx.text('taux_tva', 'TVA % du prix de référence', { mode: 'decimal', val: String(tauxDuTerritoire(magFiche(d, g).terr, false)) });
+    if (D.remise && nouveau) h += fx.text('prix_ttc', 'Prix de référence TTC', { mode: 'decimal', help: 'Le prix que prend une ligne de ce service. Vide : seul un membre autorisé à fixer les prix vend ce service, au prix qu’il saisit.' }).replace('<input', '<span class="pv-pfx">€</span><input') + fx.text('taux_tva', 'TVA % du prix de référence', { mode: 'decimal', val: String(tauxDuTerritoire(etabFiche(d, g).terr, false)) });
   }
   return `<div class="pg-stack" id="pv-serv-corps">${h}</div>`;
 }
 const rechercheTapee = q => !!(q && q.trim());
 function etatDuService(f) { return { q: f.elements.recherche ? f.elements.recherche.value : '', coches: [...f.querySelectorAll('input[name="services"]:checked')].map(x => x.value), nouveau: f.elements.nouveau ? f.elements.nouveau.value : '' }; }
 A.pvserv = ds => {
-  const kind = kindDeCle(ds.cle), { M } = ctxMag(); lireLeFormulaireVente(etatVente(M, kind));
+  const kind = kindDeCle(ds.cle), { M } = ctxEtab(); lireLeFormulaireVente(etatVente(M, kind));
   fiModal({ f: 'pvserv', h: 'Ajouter un service', w: 'lg', submit: 'Ajouter', hid: { cle: ds.cle }, d: 'Cochez les services réalisés : chacun devient une ligne, ou ajoute 1 à la quantité de sa ligne s’il y est déjà. Un service dont le prix n’est pas fixé arrive toujours sur une nouvelle ligne, où vous saisissez son prix ; saisi au prix d’une autre ligne de ce service, il la rejoint.', body: corpsDuService('', [], '') });
 };
 I.pvsq = el => { const f = el.form, e = etatDuService(f), box = document.getElementById('pv-services'); if (!box) return; const L = listeDesServices(e.q, e.coches); box.innerHTML = L.map(s => `<label class="fi-chk n${e.coches.includes(s.id) ? ' pv-coche-on' : ''}"><input type="checkbox" name="services" value="${s.id}"${e.coches.includes(s.id) ? ' checked' : ''} data-c="pvscoche"><span>${esc(s.nom)}</span></label>`).join('') || '<p class="pg-gris">Aucun service ne correspond.</p>'; };
 CH.pvscoche = el => { const lab = el.closest('label'); if (lab) lab.classList.toggle('pv-coche-on', el.checked); };
 CH.pvsnouv = el => { const f = el.form, e = etatDuService(f), box = document.getElementById('pv-serv-corps'); if (box) { box.outerHTML = corpsDuService(e.q, e.coches, e.nouveau); const i = f.elements.recherche; if (i) i.value = e.q; } };
 F.pvserv = (f, form) => {
-  const { M, d, g } = ctxMag(), D = droitsMag(d, g), coches = fall(f, 'services'), nom = fval(f, 'nouveau').replace(/\s+/g, ' ').trim();
+  const { M, d, g } = ctxEtab(), D = droitsEtab(d, g), coches = fall(f, 'services'), nom = fval(f, 'nouveau').replace(/\s+/g, ' ').trim();
   if (!coches.length && !nom) return fiRefuse('Cochez au moins un service, ou écrivez le nom d’un nouveau service.');
   const ids = coches.slice();
   if (nom) {
@@ -430,7 +430,7 @@ F.pvserv = (f, form) => {
     let s = M.services.find(x => pnorm(x.nom) === pnorm(nom));
     if (!s) {
       const prix = fval(f, 'prix_ttc'), pu = prix ? Math.round((lireNombre(prix) || 0) * 100) : null, t = lireNombre(fval(f, 'taux_tva'));
-      s = { id: 's' + uid('n'), nom, pu: D.remise ? pu : null, t: t == null ? tauxDuTerritoire(magFiche(d, g).terr, false) : t, actif: true, lieu: false, cree: TODAY }; M.services.push(s);
+      s = { id: 's' + uid('n'), nom, pu: D.remise ? pu : null, t: t == null ? tauxDuTerritoire(etabFiche(d, g).terr, false) : t, actif: true, lieu: false, cree: TODAY }; M.services.push(s);
       fiNotify('Service « ' + esc(nom) + ' » ajouté à la liste', 'success', s.pu != null || D.remise ? 'La prochaine fois, il suffira de le cocher.' : 'Son prix n’est pas fixé : demandez à un responsable de le fixer pour pouvoir le vendre.');
     } else if (!s.actif) { s.actif = true; fiNotify('Service « ' + esc(s.nom) + ' » de nouveau proposé à la caisse'); }
     ids.push(s.id);
@@ -467,7 +467,7 @@ function validerLaVente(B, M, d, kind) {
 }
 function creerLaVente(autre) {
   const f = document.querySelector('main form[data-f="pvcree"]'); if (!f) return;
-  const kind = f.elements.kind.value, { M, d, g } = ctxMag(), D = droitsMag(d, g), B = etatVente(M, kind), Lb = LIBELLES_VENTE[kind];
+  const kind = f.elements.kind.value, { M, d, g } = ctxEtab(), D = droitsEtab(d, g), B = etatVente(M, kind), Lb = LIBELLES_VENTE[kind];
   lireLeFormulaireVente(B);
   if (!validerLaVente(B, M, d, kind)) { render(); setTimeout(() => { const x = document.querySelector('main .er'); if (x) x.scrollIntoView({ block: 'center' }); }, 30); return; }
   const L = clone(lignesCalculees(B)).map(l => ({ k: l.k, ref: l.ref, nom: l.nom, q: l.q, pu: l.pu, t: l.t, rem: l.rem || 0 }));

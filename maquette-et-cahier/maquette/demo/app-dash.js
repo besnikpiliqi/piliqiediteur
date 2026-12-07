@@ -1,12 +1,12 @@
 /* ==================================================================
-   TABLEAU DE BORD DU MAGASIN — refonte
+   TABLEAU DE BORD DE L’ÉTABLISSEMENT — refonte
    Rien n'est retiré de l'écran d'avant : le bonjour et la déconnexion, « À faire » (mêmes phrases, mêmes liens),
    le chiffre d'affaires ou « Mes ventes » (cette semaine, ce mois-ci, cette année), les factures à encaisser,
    le graphique du chiffre d'affaires HT par mois avec « Voir les chiffres ».
    S'ajoutent : les raccourcis selon les droits, « Aujourd'hui » (ventes, encaissements par mode, panier moyen,
    caisse), l'écart avec la période précédente, les filtres d'« À faire », les dernières ventes, le stock à surveiller,
-   le livre de police du magasin, et le choix Barres / Lignes du graphique (il était affiché sans effet).
-   Le cabinet qui consulte un magasin voit le même écran, sans raccourci ni geste d'écriture, et seulement les liens
+   le livre de police de l’établissement, et le choix Barres / Lignes du graphique (il était affiché sans effet).
+   Le cabinet qui consulte un établissement voit le même écran, sans raccourci ni geste d'écriture, et seulement les liens
    vers ce que le client lui ouvre.
    ================================================================== */
 
@@ -22,13 +22,13 @@ function dbMoisAvant(j) {
   return { du: `${y}-${p(m)}-01`, au: `${y}-${p(m)}-${p(dd)}` };
 }
 
-/* les ventes nettes d'une période : comme avant (documents émis visibles, moins les avoirs ; avant le détail des ventes, le chiffre déclaré du magasin) */
+/* les ventes nettes d'une période : comme avant (documents émis visibles, moins les avoirs ; avant le détail des ventes, le chiffre déclaré de l’établissement) */
 function dbNet(d, g, D, M, du, au) {
   const docs = M.docs.filter(x => x.st !== 'brouillon' && x.at >= du && x.at <= au && voitLeDoc(D, x)), avs = M.avoirs.filter(a => a.at >= du && a.at <= au && (D.toutes || a.par === D.nom));
   const r = { ht: docs.reduce((s, x) => s + x.ht, 0) - avs.reduce((s, a) => s + a.ht, 0), ttc: docs.reduce((s, x) => s + x.ttc, 0) - avs.reduce((s, a) => s + a.ttc, 0), nf: docs.length, na: avs.length, docs };
   if (du < DEBUT_DES_VENTES) {
     const tous = M.docs.filter(x => x.st !== 'brouillon'), htT = tous.reduce((s, x) => s + x.ht, 0) || 1, part = tous.filter(x => voitLeDoc(D, x)).reduce((s, x) => s + x.ht, 0) / htT, kTtc = tous.reduce((s, x) => s + x.ttc, 0) / htT, kN = tous.length / htT;
-    for (let ym = du.slice(0, 7); ym < DEBUT_DES_VENTES.slice(0, 7); ym = addDays(ym + '-28', 5).slice(0, 7)) { const v = caDuMoisMag(d, ym, g) * part; r.ht += Math.round(v); r.ttc += Math.round(v * kTtc); r.nf += Math.round(v * kN); }
+    for (let ym = du.slice(0, 7); ym < DEBUT_DES_VENTES.slice(0, 7); ym = addDays(ym + '-28', 5).slice(0, 7)) { const v = caDuMoisEtab(d, ym, g) * part; r.ht += Math.round(v); r.ttc += Math.round(v * kTtc); r.nf += Math.round(v * kN); }
   }
   return r;
 }
@@ -41,9 +41,9 @@ function dbEcart(a, b, quoi) {
 }
 
 /* ------------------------------------------------------------------ l'écran */
-function pgMagDash(d, g, D, M) {
+function pgEtabDash(d, g, D, M) {
   S.dbF = S.dbF || {};
-  const p = PER[S.per], f = magFiche(d, g), cab = !!D.cab, k = S.per + '|' + g, role = libelleDuRoleDansLeMagasin(d, g, D);
+  const p = PER[S.per], f = etabFiche(d, g), cab = !!D.cab, k = S.per + '|' + g, role = libelleDuRoleDansLeEtablissement(d, g, D);
   let h = '';
 
   /* 1. le bonjour, la date, les raccourcis selon les droits, la déconnexion */
@@ -54,7 +54,7 @@ function pgMagDash(d, g, D, M) {
     D.achats ? fiBtn('Facture d’achat', 'go', { r: RM('achats', { x: 'new' }) }, { c: 'gray', icon: 'truck' }) : '',
   ].join('');
   h += `<section class="db-hero" aria-label="Bienvenue">
-    <div class="db-hi">${av(S.per)}<div class="t"><p class="db-date">${esc(ucf(fdl(TODAY)))}</p><h2>Bonjour ${esc(p.n)}</h2><p class="db-role">${esc(role.includes(f.nom) || role.includes(magLab(d, g)) ? role : role + ' · ' + f.nom)}</p>${cab ? `<p class="db-ro">${hi('lock', 14)}Consultation par le cabinet : lecture seule</p>` : ''}</div></div>
+    <div class="db-hi">${av(S.per)}<div class="t"><p class="db-date">${esc(ucf(fdl(TODAY)))}</p><h2>Bonjour ${esc(p.n)}</h2><p class="db-role">${esc(role.includes(f.nom) || role.includes(etabLab(d, g)) ? role : role + ' · ' + f.nom)}</p>${cab ? `<p class="db-ro">${hi('lock', 14)}Consultation par le cabinet : lecture seule</p>` : ''}</div></div>
     <div class="db-acts">${rac ? `<div class="db-rac" role="group" aria-label="Raccourcis">${rac}</div>` : ''}${fiBtn('Déconnexion', 'umout', {}, { c: 'gray', icon: 'logout', sz: 'sm' })}</div>
   </section>`;
 
@@ -69,7 +69,7 @@ function pgMagDash(d, g, D, M) {
   const caisseTx = clot ? ['Journée clôturée', 'La caisse rouvre demain.'] : ouvertes.length
     ? [D.toutes ? plur(ouvertes.length, 'caisse ouverte', 'caisses ouvertes') : 'Votre caisse est ouverte', D.toutes ? esc(ouvertes.join(', ')) + ' · fermée d’elle-même à la clôture de la journée' : 'Fermée d’elle-même à la clôture de la journée.']
     : [D.toutes ? 'Aucune caisse ouverte' : 'Pas encore ouverte', 'Une caisse s’ouvre à la première vente du jour.'];
-  h += `<section class="db-today" aria-labelledby="db-today-t"><div class="db-hd"><h3 id="db-today-t">${hi('sparkles', 20)}Aujourd’hui</h3>${bulleInfo('Les ventes émises aujourd’hui ' + (D.toutes ? 'dans ce magasin' : 'par vous') + ', nettes des avoirs, et les paiements reçus aujourd’hui, par mode.', 'aujourd’hui')}</div>
+  h += `<section class="db-today" aria-labelledby="db-today-t"><div class="db-hd"><h3 id="db-today-t">${hi('sparkles', 20)}Aujourd’hui</h3>${bulleInfo('Les ventes émises aujourd’hui ' + (D.toutes ? 'dans cet établissement' : 'par vous') + ', nettes des avoirs, et les paiements reçus aujourd’hui, par mode.', 'aujourd’hui')}</div>
     <div class="db-ks">
       ${tuile('receipt', D.toutes ? 'Ventes du jour' : 'Mes ventes du jour', enEuros(J.ttc) + ' <small>TTC</small>', `${enEuros(J.ht)} HT · ${plur(nT, 'ticket', 'tickets')}, ${plur(nF, 'facture', 'factures')}${J.na ? ' · ' + plur(J.na, 'avoir déduit', 'avoirs déduits') + ' (' + enEuros(brut - J.ttc) + ')' : ''}`)}
       ${tuile('banknotes', 'Encaissé', enEuros(enc), modes.length ? modes.map(([m, v]) => `${esc((MODES_PAIEMENT[m] || [m])[0])} ${enEuros(v)}`).join(' · ') : 'Aucun paiement reçu pour le moment')}
@@ -88,7 +88,7 @@ function pgMagDash(d, g, D, M) {
     const n = dbNet(d, g, D, M, du, TODAY), b = avant ? dbNet(d, g, D, M, avant[0], avant[1]) : null;
     return `<div class="pg-ch db-ca"><div class="l">${lab} <span class="db-dep">${depuis}</span></div><div class="v">${enEuros(n.ht)} HT</div><div class="p">${hi('euro', 16)} ${enEuros(n.ttc)} TTC · ${n.nf} ${n.nf > 1 ? 'factures' : 'facture'}${n.na ? ', ' + n.na + (n.na > 1 ? ' avoirs' : ' avoir') : ''}</div>${b ? dbEcart(n.ht, b.ht, quoi) : `<p class="db-ev eq"><span>Cumul de l’année, avoirs déduits</span></p>`}</div>`;
   };
-  h += `<section class="pg-stats db-stats"><div class="db-hd"><h3>${D.toutes ? 'Chiffre d’affaires' : 'Mes ventes'}</h3>${bulleInfo('Les ventes HT émises' + (D.toutes ? ' dans ce magasin' : ' par vous') + ', moins les avoirs émis. L’écart compare avec la période précédente arrêtée au même jour.', 'le chiffre d’affaires')}</div><div class="pg-chs t3">${per.map(stat).join('')}</div></section>`;
+  h += `<section class="pg-stats db-stats"><div class="db-hd"><h3>${D.toutes ? 'Chiffre d’affaires' : 'Mes ventes'}</h3>${bulleInfo('Les ventes HT émises' + (D.toutes ? ' dans cet établissement' : ' par vous') + ', moins les avoirs émis. L’écart compare avec la période précédente arrêtée au même jour.', 'le chiffre d’affaires')}</div><div class="pg-chs t3">${per.map(stat).join('')}</div></section>`;
 
   /* 4. deux colonnes : à gauche « À faire » et les dernières ventes ; à droite l'argent à encaisser et le stock (le livre de police reste au menu) */
   let gauche = dbAFaire(d, g, D, k);
@@ -99,13 +99,13 @@ function pgMagDash(d, g, D, M) {
   h += `<div class="db-cols"><div class="db-col">${gauche}</div>${droite ? `<div class="db-col">${droite}</div>` : ''}</div>`;
 
   /* 5. le graphique (propriétaire, administrateur, ou responsable dont la case est cochée) */
-  if (D.graph) h += graphiquesDuMagasin(d, g);
+  if (D.graph) h += graphiquesDuEtablissement(d, g);
   return fiPage('Tableau de bord', `<div class="db">${h}</div>`);
 }
 
 /* ------------------------------------------------------------------ « À faire », avec ses filtres (Tout, Urgent, En attente, Pour information) */
 function dbAFaire(d, g, D, k) {
-  const L = chosesDuMagasin(d, g, D), F = S.dbF[k] || '', vus = F ? L.filter(c => c.u === F) : L;
+  const L = chosesDuEtablissement(d, g, D), F = S.dbF[k] || '', vus = F ? L.filter(c => c.u === F) : L;
   const pills = [['', 'Tout', L.length], ...['rouge', 'orange', 'gris'].map(u => [u, URGENCE[u][0], L.filter(c => c.u === u).length])]
     .map(([u, lab, n]) => { const on = F === u; return `<button type="button" class="db-pill${on ? ' on' : ''}${u ? ' ' + u : ''}" data-a="dbfilt" data-k="${esc(k)}" data-v="${u}" aria-pressed="${on}"${!on && !n ? ' disabled' : ''}>${lab}<span class="n">${n}</span></button>`; }).join('');
   const bouton = c => {
@@ -149,8 +149,8 @@ function dbStock(D, M) {
 }
 
 /* ------------------------------------------------------------------ le graphique : chiffre d'affaires HT par mois, en barres ou en lignes */
-function graphiquesDuMagasin(d, g) {
-  const mois = DOUZE_MOIS(), v = mois.map(ym => caDuMoisMag(d, ym, g));
+function graphiquesDuEtablissement(d, g) {
+  const mois = DOUZE_MOIS(), v = mois.map(ym => caDuMoisEtab(d, ym, g));
   S.grm = S.grm || {}; S.grmType = S.grmType || {};
   const k = S.per + g, ouvert = !!S.grm[k], type = S.grmType[k] === 'lignes' ? 'lignes' : 'barres';
   const total = v.reduce((s, x) => s + x, 0), vMax = Math.max(...v), iMax = v.lastIndexOf(vMax), enCours = mois[mois.length - 1] === TODAY.slice(0, 7);
@@ -158,7 +158,7 @@ function graphiquesDuMagasin(d, g) {
   const lib = (ym, j) => ucf(nomDuMois(ym)) + (enCours && j === mois.length - 1 ? ' (jusqu’au ' + fd(TODAY).slice(0, 5) + ')' : '');
   const sel = `<span class="fi-in db-sel"><select aria-label="Type du graphique" data-c="grmtype" data-k="${esc(k)}">${[['barres', 'Barres'], ['lignes', 'Lignes']].map(([x, l]) => `<option value="${x}"${type === x ? ' selected' : ''}>${l}</option>`).join('')}</select></span>`;
   return `<section class="pg-carte db-graph" data-type="${type}"><div class="hd"><h3>Chiffre d’affaires HT par mois</h3><div class="acts">${sel}</div></div>
-    <p class="pg-gris">Les ventes HT émises, moins les avoirs émis, mois par mois, dans ce magasin.</p>
+    <p class="pg-gris">Les ventes HT émises, moins les avoirs émis, mois par mois, dans cet établissement.</p>
     <p class="db-gsum"><span>Sur 12 mois : <b>${enEuros(total)}</b> HT</span><span>${meilleurs.length > 1 ? 'Meilleurs mois' : 'Meilleur mois'} : <b>${esc(meilleurs.join(' et '))}</b> (${enEuros(vMax)}${meilleurs.length > 1 ? ' chacun' : ''})</span></p>
     ${dbCourbe(v, mois.map(ym => ABR[+ym.slice(5, 7) - 1]), mois.map(lib), type, iMax, enCours ? mois.length - 1 : -1)}
     ${enCours ? `<p class="db-gnote"><span class="k" aria-hidden="true"></span>${esc(ucf(nomDuMois(mois[mois.length - 1])))} : mois en cours, arrêté au ${fd(TODAY)}.</p>` : ''}

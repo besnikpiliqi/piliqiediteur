@@ -61,7 +61,7 @@ const { chromium } = require('playwright');
     await go('claire', C('clients'));
     const n = await page.evaluate(() => document.querySelectorAll('[data-liste-des-clients] [data-client]').length);
     expect(n === 7, 'liste : 7 clients');
-    expect(await page.$('[data-a="cabmag"], [data-a="cabgraph"]') === null, 'liste : ni magasins, ni graphiques');
+    expect(await page.$('[data-a="cabetab"], [data-a="cabgraph"]') === null, 'liste : ni établissements, ni graphiques');
     await page.fill('[data-i="cclq"]', 'montreuil');
     let vus = await page.evaluate(() => [...document.querySelectorAll('[data-client]:not([hidden])')].map(x => x.dataset.client).join(','));
     expect(vus === '0641', 'recherche « montreuil » : ' + vus);

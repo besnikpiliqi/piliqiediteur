@@ -1,5 +1,5 @@
 /* ==================================================================
-   Clients du magasin : présentation proposée (compteurs, liste, fiche en onglets, formulaire).
+   Clients de l’établissement : présentation proposée (compteurs, liste, fiche en onglets, formulaire).
    Tout passe par les jetons du thème : clair, sombre, couleur du panneau.
    ================================================================== */
 .cx-page{display:grid;gap:24px}
@@ -437,7 +437,7 @@
 @media (max-width:560px){.ccl-mb{flex-wrap:wrap}.ccl-mb .fi-fld,.ccl-mbr{flex:1 1 100%;text-align:left}}
 .dmeta .team .av{margin-left:-3px}
 
-/* ------------------------------------------------------------------ livre de police : un livre par magasin */
+/* ------------------------------------------------------------------ livre de police : un livre par établissement */
 .lpb{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 16px}
 .lpb-i{display:flex;align-items:center;gap:10px;min-height:52px;padding:8px 14px;border:0;border-radius:12px;background:var(--sf);box-shadow:inset 0 0 0 1px var(--ln);font:inherit;color:var(--tx2);cursor:pointer;text-align:left}
 .lpb-i:hover{background:var(--sf2)}

@@ -1,5 +1,5 @@
 /* ==================================================================
-   Clients du magasin (ClientResource de PILIQI) : liste, fiche, création, modification.
+   Clients de l’établissement (ClientResource de PILIQI) : liste, fiche, création, modification.
    Les champs, les règles, les messages et les droits sont ceux de PILIQI. La présentation
    est proposée : compteurs qui filtrent, colonnes « À encaisser » et « Dernier achat »,
    fiche en onglets avec l'activité du client, contrôles en direct, aperçu sur la facture,
@@ -15,8 +15,8 @@ const clPeutModifier = (D, c) => !!(D && !D.cab && (D.prop || D.resp || D.admin)
 const clPeutArchiver = D => !!(D && !D.cab && D.archive);
 const clPeutVendre = D => !!(D && !D.cab && D.vente);
 const CL_MSG = {
-  propre: 'Ce SIREN est celui de votre propre entreprise : une opération entre magasins d’une même société n’est pas une vente.',
-  propreTva: 'Ce n° de TVA est celui de votre propre entreprise : une opération entre magasins d’une même société n’est pas une vente.',
+  propre: 'Ce SIREN est celui de votre propre entreprise : une opération entre établissements d’une même société n’est pas une vente.',
+  propreTva: 'Ce n° de TVA est celui de votre propre entreprise : une opération entre établissements d’une même société n’est pas une vente.',
   tva: 'Le n° de TVA commence par les deux lettres du pays (FR...), suivies de 2 à 13 chiffres ou lettres ; les espaces, points et tirets ne comptent pas.',
   frOui: 'Son adresse est en France : il y est établi, et son SIREN l’identifie.',
   frNon: 'Cochez pour une entreprise étrangère qui a un établissement en France : son SIREN remplace alors son n° de TVA ou un autre identifiant.',
@@ -134,7 +134,7 @@ function clOuvrirMenu(el, L) {
   openPop(`<div class="cx-menu" role="menu">${L.map(([a, l, icon, data, c]) => `<button type="button" role="menuitem" class="${c || ''}" data-a="${a}" ${dataAttrs(data)}>${hi(icon, 18)}${l}</button>`).join('')}</div>`, el, 'cx-popm');
   const p = $('#pop'), r = el.getBoundingClientRect(); p.style.width = '240px'; p.style.left = Math.max(12, Math.min(window.innerWidth - 252, r.right - 240)) + 'px';
 }
-A.clmenu = (ds, el) => { const { M, d, g } = ctxMag(), c = M.clients.find(x => x.id === ds.id); if (c) clOuvrirMenu(el, clGestes(droitsMag(d, g), c)); };
+A.clmenu = (ds, el) => { const { M, d, g } = ctxEtab(), c = M.clients.find(x => x.id === ds.id); if (c) clOuvrirMenu(el, clGestes(droitsEtab(d, g), c)); };
 A.clcols = (ds, el) => {
   openPop(`<div class="cx-menu"><p class="cx-mh">Colonnes affichées</p>${CL_COLS.map(([k, l]) => `<label class="fi-chk"><input type="checkbox" data-c="clcol" data-k="${k}"${clCols[k] ? ' checked' : ''}><span>${l}</span></label>`).join('')}</div>`, el, 'cx-popm');
   const p = $('#pop'), r = el.getBoundingClientRect(); p.style.width = '240px'; p.style.left = Math.max(12, Math.min(window.innerWidth - 252, r.right - 240)) + 'px';
@@ -148,19 +148,19 @@ CH.clper = el => go(clRoute({ n: el.value, p: '' }));
 CH.clarchf = el => { clSel.clear(); go(clRoute({ arch: el.value, p: '' })); };
 A.clvide = () => { clRech = ''; clSel.clear(); go(clRoute({ f: '', vue: '', arch: '', p: '' })); };
 /* la recherche ne redessine que le tableau : le champ garde le curseur */
-function clMajListe() { const box = document.getElementById('cx-liste'); if (!box) return render(); const { M, d, g, r } = ctxMag(); box.innerHTML = clTableau(d, g, droitsMag(d, g), M, r); }
+function clMajListe() { const box = document.getElementById('cx-liste'); if (!box) return render(); const { M, d, g, r } = ctxEtab(); box.innerHTML = clTableau(d, g, droitsEtab(d, g), M, r); }
 I.clq = el => { clRech = el.value; clMajListe(); };
 CH.clsel = el => { if (el.checked) clSel.add(el.dataset.id); else clSel.delete(el.dataset.id); clMajListe(); };
 CH.clselp = el => { const box = document.getElementById('cx-liste'); box.querySelectorAll('input[data-c="clsel"]').forEach(x => { if (el.checked) clSel.add(x.dataset.id); else clSel.delete(x.dataset.id); }); clMajListe(); };
-A.clselall = () => { const { M, r } = ctxMag(); clientsDeLaListe(M, r, chiffresDesClients(M)).L.forEach(c => clSel.add(c.id)); clMajListe(); };
+A.clselall = () => { const { M, r } = ctxEtab(); clientsDeLaListe(M, r, chiffresDesClients(M)).L.forEach(c => clSel.add(c.id)); clMajListe(); };
 A.clselnone = () => { clSel.clear(); clMajListe(); };
 A.clbarch = () => {
-  const { M } = ctxMag(), L = M.clients.filter(c => clSel.has(c.id));
+  const { M } = ctxEtab(), L = M.clients.filter(c => clSel.has(c.id));
   if (!L.length) return;
   fiConfirm({ f: 'clbarch', h: 'Archiver les clients sélectionnés', icon: 'h-archive', ic: 'danger', sc: 'danger', submit: 'Archiver', body: `<p class="fi-desc">Ils ne seront plus proposés pour un nouveau document, restent lisibles sur les anciens, et se restaurent depuis la liste des archivés.</p><p class="fi-desc">${L.map(c => esc(c.nom)).join(', ')}.</p>` });
 };
 F.clbarch = () => {
-  const { M, d, g } = ctxMag(); if (!clPeutArchiver(droitsMag(d, g))) return fiRefuse('Vous ne pouvez pas les archiver.');
+  const { M, d, g } = ctxEtab(); if (!clPeutArchiver(droitsEtab(d, g))) return fiRefuse('Vous ne pouvez pas les archiver.');
   M.clients.forEach(c => { if (clSel.has(c.id)) c.arch = true; });
   clSel.clear(); closeModal(); render(); fiNotify('Archivés');
 };
@@ -169,7 +169,7 @@ F.clbarch = () => {
 function pgClient(d, g, D, M, r) {
   if (r.x === 'new') return peutCreerUnClient(D) ? pgClientForm(d, g, D, M, null) : fi403();
   const c = M.clients.find(x => x.id === r.x);
-  if (!c) return fiPage('Client', fiSec('', '<p>Ce client n’existe pas dans ce magasin.</p>'), { bc: [['Clients', JSON.parse(RM('clients'))], ['Introuvable', null]] });
+  if (!c) return fiPage('Client', fiSec('', '<p>Ce client n’existe pas dans cet établissement.</p>'), { bc: [['Clients', JSON.parse(RM('clients'))], ['Introuvable', null]] });
   /* un client archivé ne se modifie pas : sa fiche s'affiche, avec le bandeau et « Restaurer » */
   if (r.e && !c.arch) return clPeutModifier(D, c) ? pgClientForm(d, g, D, M, c) : fi403();
   const x = chiffresDesClients(M)(c.id), s = soldeCrediteur(M, c.id), vies = clVerifiable(c) || (c.vies && c.vies.length);
@@ -191,7 +191,7 @@ function pgClient(d, g, D, M, r) {
   h += onglet === 'fiche' ? clOngletFiche(M, D, c) : onglet === 'docs' ? clOngletDocs(M, c, docs, r) : onglet === 'vies' ? clSectionVies(D, c) : clOngletSynthese(M, D, c, docs);
   return `<div class="cx-page">${h}</div>`;
 }
-A.clmenu2 = (ds, el) => { const { M, d, g } = ctxMag(), c = M.clients.find(x => x.id === ds.id); if (c) clOuvrirMenu(el, clGestes(droitsMag(d, g), c).filter(([a]) => a !== 'clvente')); };
+A.clmenu2 = (ds, el) => { const { M, d, g } = ctxEtab(), c = M.clients.find(x => x.id === ds.id); if (c) clOuvrirMenu(el, clGestes(droitsEtab(d, g), c).filter(([a]) => a !== 'clvente')); };
 function clCarte(h, body, o = {}) { return `<section class="cx-card${o.cls ? ' ' + o.cls : ''}"><header>${o.icon ? `<span class="ic">${hi(o.icon, 18)}</span>` : ''}<h2>${h}</h2>${o.acts ? `<span class="sp"></span>${o.acts}` : ''}</header><div class="cx-cb">${body}</div></section>`; }
 function clDl(items, cols = 1) { return `<dl class="cx-dl" style="--cols:${cols}">${items.filter(Boolean).map(([l, v, full]) => `<div${full ? ' class="full"' : ''}><dt>${l}</dt><dd>${v == null || v === '' ? '<span class="cx-ph">—</span>' : v}</dd></div>`).join('')}</dl>`; }
 const clAdresse = c => [c.adr, c.comp, [c.cp, c.ville].filter(Boolean).join(' ')].filter(x => x && String(x).trim()).map(esc).join('<br>');
@@ -206,7 +206,7 @@ function clOngletSynthese(M, D, c, docs) {
   ev.sort((a, b) => (b.at + (b.h || '')).localeCompare(a.at + (a.h || '')));
   const act = ev.length ? `<ul class="cx-tl">${ev.slice(0, 8).map(e => `<li><span class="cx-dot ${e.ok ? 'ok' : ''}">${hi(e.icon, 16)}</span><div class="tt"><button type="button" class="fi-lk gray" data-a="go" data-r="${esc(e.r)}">${e.t}</button><small>${fd(e.at)}</small></div><span class="m">${enEuros(e.m)}</span>${e.b}</li>`).join('')}</ul>${ev.length > 8 ? `<p class="cx-plus"><button type="button" class="fi-lk" data-a="go" data-r="${esc(RM('clients', { x: c.id, s: 'docs' }))}">Voir les ${ev.length} opérations</button></p>` : ''}` : `<p class="cx-vide">${hi('info', 20)}Aucune opération : ses factures, devis, avoirs et paiements apparaîtront ici.</p>`;
   const coord = clDl([['E-mail', c.email ? `<a href="mailto:${esc(c.email)}">${esc(c.email)}</a>` : null], ['Téléphone', c.tel ? esc(c.tel) : null], ['Adresse', clAdresse(c) || null], ['Pays', esc(c.pays || 'FR')]]);
-  const pay = clDl([['Délai de paiement', c.delai == null ? 'Délai par défaut du magasin (' + (M.params.delai || 30) + ' jours)' : c.delai + ' jours'], ['Mode de paiement préféré', MODES_PAIEMENT[c.mode] ? MODES_PAIEMENT[c.mode][0] : null]]);
+  const pay = clDl([['Délai de paiement', c.delai == null ? 'Délai par défaut de l’établissement (' + (M.params.delai || 30) + ' jours)' : c.delai + ' jours'], ['Mode de paiement préféré', MODES_PAIEMENT[c.mode] ? MODES_PAIEMENT[c.mode][0] : null]]);
   const ids = c.type === 'pro' ? clCarte('Identifiants', clDl([['Établi en France', clEnFrance(c.pays) || c.fr ? 'Oui' : 'Non'], ['SIREN', c.siren ? esc(clSirenFmt(c.siren)) : null], ['SIRET', c.siret ? esc(c.siret) : null], ['N° TVA intracommunautaire', c.numtva ? esc(clTva(c.numtva)) + (c.vies && c.vies.length ? ' ' + (c.vies[c.vies.length - 1].valide ? '<span class="cx-tag ok">Valide sur VIES</span>' : '<span class="cx-tag bad">Inconnu de VIES</span>') : '') : null], !clEnFrance(c.pays) && !c.fr ? ['Autre identifiant', c.autreid ? esc(c.autreid) : null] : null]), { icon: 'id' }) : '';
   return `<div class="cx-cols"><div class="cx-colm">${clCarte('À encaisser', du, { icon: 'banknotes' })}${clCarte('Activité récente', act, { icon: 'clipboard' })}</div><div class="cx-cols2">${clCarte('Coordonnées', coord, { icon: 'mail' })}${ids}${clCarte('Paiement', pay, { icon: 'card' })}${c.notes ? clCarte('Notes', `<p class="cx-notes">${esc(c.notes)}</p>`, { icon: 'pencil' }) : ''}</div></div>`;
 }
@@ -214,7 +214,7 @@ function clOngletFiche(M, D, c) {
   const pro = c.type === 'pro';
   let h = clCarte('Identité', clDl([['Nom', esc(c.nom), 1], ['Type de client', c.type === 'pro' ? 'Professionnel' : 'Particulier'], ['Pays', esc(c.pays || 'FR')], pro ? ['Établi en France', clEnFrance(c.pays) || c.fr ? 'Oui' : 'Non'] : null, pro ? ['SIREN', c.siren ? esc(clSirenFmt(c.siren)) : null] : null, pro ? ['SIRET', c.siret ? esc(c.siret) : null] : null, pro ? ['N° TVA intracommunautaire', c.numtva ? esc(clTva(c.numtva)) : null] : null, pro && !clEnFrance(c.pays) && !c.fr ? ['Autre identifiant (entreprise étrangère)', c.autreid ? esc(c.autreid) : null] : null], 2), { icon: 'user', acts: clPeutModifier(D, c) ? fiBtn('Modifier', 'go', { r: RM('clients', { x: c.id, e: 1 }) }, { c: 'gray', sz: 'sm', icon: 'pencil' }) : '' });
   h += clCarte('Coordonnées', clDl([['Adresse', c.adr ? esc(c.adr) : null, 1], ['Complément d’adresse', c.comp ? esc(c.comp) : null, 1], ['Code postal', c.cp ? esc(c.cp) : null], ['Ville', c.ville ? esc(c.ville) : null], ['Téléphone', c.tel ? esc(c.tel) : null], ['E-mail', c.email ? esc(c.email) : null]], 2), { icon: 'mail' });
-  h += clCarte('Paiement et notes', clDl([['Délai de paiement (jours)', c.delai == null ? `<span class="cx-ph">Vide : délai par défaut du magasin (${M.params.delai || 30} jours)</span>` : String(c.delai)], ['Mode de paiement préféré', MODES_PAIEMENT[c.mode] ? MODES_PAIEMENT[c.mode][0] : null], ['Notes', c.notes ? esc(c.notes) : null, 1]], 2), { icon: 'card' });
+  h += clCarte('Paiement et notes', clDl([['Délai de paiement (jours)', c.delai == null ? `<span class="cx-ph">Vide : délai par défaut de l’établissement (${M.params.delai || 30} jours)</span>` : String(c.delai)], ['Mode de paiement préféré', MODES_PAIEMENT[c.mode] ? MODES_PAIEMENT[c.mode][0] : null], ['Notes', c.notes ? esc(c.notes) : null, 1]], 2), { icon: 'card' });
   if (clVerifiable(c) || (c.vies && c.vies.length)) h += clSectionVies(D, c);
   return `<div class="cx-stack">${h}</div>`;
 }
@@ -300,7 +300,7 @@ function pgClientForm(d, g, D, M, c) {
     + champ('numtva', 'N° TVA intracommunautaire', { max: 20, mono: 1, attr: ' data-pro' + hPro, help: 'Saisi avec ou sans séparateurs : il s’enregistre sans eux.' })
     + champ('autreid', 'Autre identifiant (entreprise étrangère)', { req: 1, max: 50, attr: ' data-pro data-etr' + hEtr });
   const s2 = champ('adr', 'Adresse', { full: 1, max: 255 }) + champ('comp', 'Complément d’adresse', { full: 1, max: 255, ph: 'Bâtiment, étage…' }) + champ('cp', 'Code postal', { max: 10 }) + champ('ville', 'Ville', { max: 100 }) + champ('tel', 'Téléphone', { max: 30, type: 'tel' }) + champ('email', 'E-mail', { max: 150, type: 'email', help: 'Ses factures et ses relances partent à cette adresse.' });
-  const s3 = champ('delai', 'Délai de paiement (jours)', { mode: 'numeric', help: 'Vide : délai par défaut du magasin (Paramètres > Factures et devis).' })
+  const s3 = champ('delai', 'Délai de paiement (jours)', { mode: 'numeric', help: 'Vide : délai par défaut de l’établissement (Paramètres > Factures et devis).' })
     + `<div class="cx-f"><label class="lb" for="cx-mode">Mode de paiement préféré</label><span class="fi-in"><select id="cx-mode" name="mode" data-c="clchk"><option value="">Sélectionnez une option</option>${CL_MODES.map(m => `<option value="${m}"${v.mode === m ? ' selected' : ''}>${MODES_PAIEMENT[m][0]}</option>`).join('')}</select></span><span class="er" data-er="mode" role="alert"></span></div>`
     + `<div class="cx-f full"><label class="lb" for="cx-notes">Notes</label><span class="fi-in"><textarea id="cx-notes" name="notes" rows="3" data-i="clfv" data-c="clchk">${esc(v.notes)}</textarea></span><span class="er" data-er="notes" role="alert"></span></div>`;
   const sec = (i, h, body) => `<section class="cx-card cx-fsec" id="${CL_SECTIONS[i][0]}"><header><span class="num">${i + 1}</span><h2>${h}</h2></header><div class="cx-sb">${body}</div></section>`;
@@ -319,7 +319,7 @@ function pgClientForm(d, g, D, M, c) {
 /* l'état du formulaire à l'écran : champs visibles, interrupteur, erreurs, sommaire, aperçu, doublon */
 function clAppliquer() {
   const f = document.querySelector('form[data-f="clsave"]'); if (!f || !clForm) return;
-  const { M, d } = ctxMag(), v = clForm.v, pro = v.type === 'pro', paysFr = clEnFrance(v.pays), etabli = paysFr || !!v.fr;
+  const { M, d } = ctxEtab(), v = clForm.v, pro = v.type === 'pro', paysFr = clEnFrance(v.pays), etabli = paysFr || !!v.fr;
   f.querySelectorAll('[data-pro]').forEach(el => { el.hidden = !pro; });
   f.querySelectorAll('[data-etr]').forEach(el => { el.hidden = !(pro && !etabli); });
   const t = f.elements.fr; if (t) { t.disabled = paysFr; t.checked = etabli; }
@@ -362,7 +362,7 @@ A.clsom = ds => { const s = document.getElementById(ds.id); if (s) s.scrollIntoV
 A.clencore = () => { const f = document.querySelector('form[data-f="clsave"]'); if (!f) return; f.elements.ensuite.value = '1'; f.requestSubmit(); };
 A.clann = ds => { clForm = null; go(JSON.parse(ds.id ? RM('clients', { x: ds.id }) : RM('clients'))); };
 F.clsave = (fd, f) => {
-  const { M, d, g } = ctxMag(), D = droitsMag(d, g), id = fval(fd, 'id'), c = id ? M.clients.find(x => x.id === id) : null, encore = fval(fd, 'ensuite') === '1';
+  const { M, d, g } = ctxEtab(), D = droitsEtab(d, g), id = fval(fd, 'id'), c = id ? M.clients.find(x => x.id === id) : null, encore = fval(fd, 'ensuite') === '1';
   f.elements.ensuite.value = '';
   if (c ? !clPeutModifier(D, c) : !peutCreerUnClient(D)) return fiRefuse(c && c.arch ? 'Ce client est archivé : restaurez-le avant de le modifier.' : 'Votre compte ne peut pas faire cela.');
   [...f.elements].forEach(el => clLire(el));
@@ -383,7 +383,7 @@ F.clsave = (fd, f) => {
 
 /* ------------------------------------------------------------------ gestes */
 A.clnew = ds => {
-  const { d, g } = ctxMag(); if (!peutCreerUnClient(droitsMag(d, g))) return fiRefuse('Créer un client demande l’autorisation « Clients : créer ».');
+  const { d, g } = ctxEtab(); if (!peutCreerUnClient(droitsEtab(d, g))) return fiRefuse('Créer un client demande l’autorisation « Clients : créer ».');
   /* à la caisse, la création rapide (creationRapideSchema) dans une fenêtre ; ailleurs, la page « Créer Client » */
   if (ds.from === 'caisse') return fiModal({ f: 'clnew', h: 'Nouveau client', w: 'w3', submit: 'Créer', hid: { from: 'caisse' }, body: champsCreationRapide({}).replace(/data-c="pvcltype"/g, 'data-c="clrtype"') });
   clForm = null; go(JSON.parse(RM('clients', { x: 'new' })));
@@ -391,7 +391,7 @@ A.clnew = ds => {
 CH.clrtype = el => { const f = el.form, v = {}; ['nom', 'pays', 'siren', 'siret', 'numtva', 'autreid', 'adr', 'comp', 'cp', 'ville', 'tel', 'email'].forEach(k => { if (f.elements[k]) v[k] = f.elements[k].value; }); const t = f.querySelector('input[name="type"]:checked'); v.type = t ? t.value : 'part'; const body = f.querySelector('.fi-grid'); if (body) body.outerHTML = champsCreationRapide(v).replace(/data-c="pvcltype"/g, 'data-c="clrtype"'); };
 /* la création rapide, à la caisse comme dans un devis ou une facture : les règles de la fiche, la première erreur en notification */
 function clCreationRapide(f) {
-  const { M, d } = ctxMag(), type = fval(f, 'type') || 'part', pays = (fval(f, 'pays') || 'FR').toUpperCase();
+  const { M, d } = ctxEtab(), type = fval(f, 'type') || 'part', pays = (fval(f, 'pays') || 'FR').toUpperCase();
   const v = { nom: fval(f, 'nom'), type, pays, fr: clEnFrance(pays) || !!f.get('fr'), siren: fval(f, 'siren').replace(/\s/g, ''), siret: fval(f, 'siret').replace(/\s/g, ''), numtva: fval(f, 'numtva'), autreid: fval(f, 'autreid'), adr: fval(f, 'adr'), comp: fval(f, 'comp'), cp: fval(f, 'cp'), ville: fval(f, 'ville'), tel: fval(f, 'tel'), email: fval(f, 'email'), delai: '' };
   const E = clErreurs(v, d), k = CL_CHAMPS.find(n => E[n]);
   if (k) { fiRefuse(E[k]); return null; }
@@ -399,19 +399,19 @@ function clCreationRapide(f) {
   M.clients.push(c);
   return c;
 }
-F.clnew = f => { const c = clCreationRapide(f); if (!c) return; const { M } = ctxMag(); closeModal(); panier(M).cl = c.id; render(); fiNotify('Créé'); };
+F.clnew = f => { const c = clCreationRapide(f); if (!c) return; const { M } = ctxEtab(); closeModal(); panier(M).cl = c.id; render(); fiNotify('Créé'); };
 F.pvclnew = f => { const c = clCreationRapide(f); if (!c) return; closeModal(); avecLaVente(fval(f, 'cle'), (B, M_, D, d) => { B.cl = c.id; delete B.err.cl; ajusterLaNatureAuClient(B, M_, d); }); };
 /* une facture ou un devis pour ce client : le formulaire s'ouvre avec lui */
 A.clvente = ds => {
-  closePop(); const { M, d, g } = ctxMag(); if (!clPeutVendre(droitsMag(d, g))) return fiRefuse('Votre compte ne peut pas créer de vente dans ce magasin.');
+  closePop(); const { M, d, g } = ctxEtab(); if (!clPeutVendre(droitsEtab(d, g))) return fiRefuse('Votre compte ne peut pas créer de vente dans cet établissement.');
   const c = M.clients.find(x => x.id === ds.id); if (!c || c.arch) return;
   const kind = ds.k === 'devis' ? 'devis' : 'facture', B = etatVente(M, kind); B.cl = c.id; delete B.err.cl; ajusterLaNatureAuClient(B, M, d);
   go(JSON.parse(RM(kind === 'devis' ? 'devis' : 'factures', { x: 'new' })));
 };
 /* Vérifier sur VIES : c'est le n° enregistré qui se vérifie ; la vérification se conserve */
 A.clvies = ds => {
-  closePop(); const { M, d, g } = ctxMag(), c = M.clients.find(x => x.id === ds.id); if (!c) return;
-  if (!clPeutModifier(droitsMag(d, g), c)) return fiRefuse('Vérifier sur VIES demande de pouvoir modifier ce client.');
+  closePop(); const { M, d, g } = ctxEtab(), c = M.clients.find(x => x.id === ds.id); if (!c) return;
+  if (!clPeutModifier(droitsEtab(d, g), c)) return fiRefuse('Vérifier sur VIES demande de pouvoir modifier ce client.');
   if (!clVerifiable(c)) return fiRefuse('VIES ne vérifie que les n° de TVA de l’Union européenne et d’Irlande du Nord.');
   if (ds.edit && clForm && clForm.k === c.id && clTva(clForm.v.numtva) !== clTva(c.numtva)) return fiNotify(`Enregistrez d’abord le n° de TVA modifié : VIES vérifie le n° enregistré sur la fiche, ${esc(clTva(c.numtva))}.`, 'warning');
   const at = stamp(), num = clTva(c.numtva);
@@ -420,13 +420,13 @@ A.clvies = ds => {
 };
 /* Archiver (et Restaurer) : depuis la liste, la fiche ou la page de modification */
 A.clarch = ds => {
-  closePop(); const { M } = ctxMag(), c = M.clients.find(x => x.id === ds.id); if (!c) return;
+  closePop(); const { M } = ctxEtab(), c = M.clients.find(x => x.id === ds.id); if (!c) return;
   if (c.arch) return fiConfirm({ f: 'clarch', h: 'Restaurer client', icon: 'h-uturn', submit: 'Restaurer', hid: { id: c.id }, body: `<p class="fi-desc">${esc(c.nom)} sera de nouveau proposé pour une vente, et pourra se modifier.</p>` });
   fiConfirm({ f: 'clarch', h: 'Archiver ce client', icon: 'h-archive', ic: 'danger', sc: 'danger', submit: 'Archiver', hid: { id: c.id, edit: ds.edit || '' }, body: `<p class="fi-desc">Ce client ne sera plus proposé pour une nouvelle vente. Ses devis, factures, avoirs et paiements restent lisibles, et vous pourrez le restaurer depuis les clients archivés.</p>` });
 };
 F.clarch = f => {
-  const { M, d, g } = ctxMag(), c = M.clients.find(x => x.id === fval(f, 'id')); if (!c) return;
-  if (!clPeutArchiver(droitsMag(d, g))) return fiRefuse('Vous ne pouvez pas l’archiver.');
+  const { M, d, g } = ctxEtab(), c = M.clients.find(x => x.id === fval(f, 'id')); if (!c) return;
+  if (!clPeutArchiver(droitsEtab(d, g))) return fiRefuse('Vous ne pouvez pas l’archiver.');
   c.arch = !c.arch; closeModal(); clSel.delete(c.id);
   if (c.arch && fval(f, 'edit')) { clForm = null; go(JSON.parse(RM('clients'))); } else render();
   fiNotify(c.arch ? 'Client archivé' : 'Restauré');

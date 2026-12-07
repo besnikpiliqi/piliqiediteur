@@ -51,12 +51,12 @@ STREETS = {
 PREF = {'paris': 'Préfecture de police de Paris', 'nantes': 'Préfecture de la Loire-Atlantique'}
 
 class Shop:
-    def __init__(s, d, name, ti, mags, regime, tvaday, seed, city):
-        s.d, s.name, s.ti, s.mags, s.regime, s.tvaday, s.city = d, name, ti, mags, regime, tvaday, city
+    def __init__(s, d, name, ti, etabs, regime, tvaday, seed, city):
+        s.d, s.name, s.ti, s.etabs, s.regime, s.tvaday, s.city = d, name, ti, etabs, regime, tvaday, city
         s.rng = random.Random(seed); s.inv = {}; s.pcs = {}; s.tvap = {}; s.items = []; s.lp = []; s.dep = []
         s.cred = 0; s.bin = []; s.bout = []; s.tvapay = {}; s.social = None; s.lpn = 300
 
-    def mg_label(s, g): return dict((m[0], m[1]) for m in s.mags)[g]
+    def mg_label(s, g): return dict((m[0], m[1]) for m in s.etabs)[g]
 
     # ---------------------------------------------------------------- écritures
     def buy(s, num, date, t, lib, parts, ech=None, src='pa', rc=None, acc_t='401000', st='d', immo=False, mg=None, ty=None, by=None, j='AC', val=None, **kw):
@@ -253,7 +253,7 @@ for m in range(1, 11):
     s.bout.append(('401000', C(24600) if m == 1 else 0))
     if m == 1: s.bout.append(('445510', C(9800)))
     neuf = acc_ = pie = rep = occ_t = 0; cbt = espt = 0
-    for g, lab, _ in s.mags:
+    for g, lab, _ in s.etabs:
         parts = [(a, C(round(v * k * (0.96 + 0.08 * s.rng.random()), -1)), 20) for a, v in SALES_ME[g]]
         neuf += parts[0][1]; acc_ += parts[1][1]; pie += parts[2][1]; rep += parts[3][1]
         ottc = C(round(OCC_ME[g] * k, -1)); mt = rnd(ottc * 0.30); tm = rnd(mt / 6.0); occ_t += ottc
@@ -334,7 +334,7 @@ COLS = ['noir', 'blanc', 'bleu', 'vert', 'graphite', 'violet', 'rouge']
 GR = {'A': 'Très bon état', 'B': 'Bon état (rayures légères)', 'C': 'État correct (traces d’usure)'}
 def gen_used(s, n_per, start='2027-10-03', lp_mods=MODS, cat='tel', acc='707400', web=False, prefix='Smartphone '):
     out = []
-    for g, lab, _ in s.mags:
+    for g, lab, _ in s.etabs:
         for i in range(n_per):
             mod, pa0, pv0 = s.rng.choice(lp_mods); gr = s.rng.choice('AABBBC')
             pa = C(round(pa0 * (1.08 if gr == 'A' else 1 if gr == 'B' else 0.85), -1)); pv = C(round(pv0 * (1.05 if gr == 'A' else 1 if gr == 'B' else 0.88)) - 0.1)
@@ -358,8 +358,8 @@ def gen_used(s, n_per, start='2027-10-03', lp_mods=MODS, cat='tel', acc='707400'
                 dV = min(60, dA + s.rng.randint(5, 22)); dtV = '2027-11-%02d' % (dV - 31) if dV > 31 else '2027-10-%02d' % dV
                 if dtV < '2027-11-01': dtV = '2027-11-%02d' % s.rng.randint(1, 6)
                 t_, b_ = s.mtva(pa, pv)
-                o.update(st='vendu', dtV=dtV, pv=pv, ch='web' if web and s.rng.random() < 0.25 else 'mag', tva=t_, mb=b_)
-                o['z'] = 'Z-11-%d-%s' % (week_of(dtV) + 1, g) if o['ch'] == 'mag' else 'PDM-11'
+                o.update(st='vendu', dtV=dtV, pv=pv, ch='web' if web and s.rng.random() < 0.25 else 'etab', tva=t_, mb=b_)
+                o['z'] = 'Z-11-%d-%s' % (week_of(dtV) + 1, g) if o['ch'] == 'etab' else 'PDM-11'
             else:
                 o['st'] = 'stock'
             out.append(o)
@@ -367,12 +367,12 @@ def gen_used(s, n_per, start='2027-10-03', lp_mods=MODS, cat='tel', acc='707400'
 s.items = gen_used(s, 12)
 s.items[3]['st'] = 'reserve'; s.items[3].pop('dtV', None); s.items[3].pop('pv', None); s.items[3].pop('z', None); s.items[3]['res'] = 'Réservé pour un client jusqu’au 06/12'
 for k_ in ('tva', 'mb', 'ch'): s.items[3].pop(k_, None)
-for g, lab, _ in s.mags:  # téléphones neufs suivis par IMEI
+for g, lab, _ in s.etabs:  # téléphones neufs suivis par IMEI
     for j in range(3):
         mod = ['iPhone 15 · 128 Go', 'Galaxy S24 · 256 Go', 'Pixel 8 · 128 Go'][j]
         o = {'id': '%sn%s%d' % (s.d[-2:], g[0].lower(), j), 'imei': s.imei(), 'mod': mod + ' · neuf', 'gr': 'Neuf', 'orig': 'neuf', 'four': 'Distrimobile France',
              'ref': 'DM-2027-11-0441', 'dtA': '2027-11-03', 'pa': C([689, 612, 455][j]), 'fr': 0, 'reg': 'normal', 'mg': g, 'cat': 'tel'}
-        if j < 2: o.update(st='vendu', dtV='2027-11-%02d' % (9 + 4 * j + (2 if g == 'MTR' else 0)), pv=C([969, 899, 649][j]), ch='mag')
+        if j < 2: o.update(st='vendu', dtV='2027-11-%02d' % (9 + 4 * j + (2 if g == 'MTR' else 0)), pv=C([969, 899, 649][j]), ch='etab')
         else: o['st'] = 'stock'
         if o['st'] == 'vendu': o['z'] = 'Z-11-%d-%s' % (week_of(o['dtV']) + 1, g)
         s.items.append(o)
@@ -381,9 +381,9 @@ s.items.append({'id': '41old', 'imei': s.imei(), 'mod': 'Galaxy Note 20 · 256 G
 assert len(set(o.get('imei') for o in s.items)) == len(s.items)
 
 def november_z(s, sales_tab, k, extra_fn=None, esp_share=0.07, occ_acc_of=lambda o: '707400'):
-    """Z hebdomadaires de novembre par magasin : semaines 1 à 3 comptabilisées, 4 et 5 en attente (pièces de caisse)."""
+    """Z hebdomadaires de novembre par établissement : semaines 1 à 3 comptabilisées, 4 et 5 en attente (pièces de caisse)."""
     ZS = {}
-    for g, lab, _ in s.mags:
+    for g, lab, _ in s.etabs:
         MT = {a: C(round(v * k, -1)) for a, v in sales_tab[g]}
         zs = []
         for i in range(5):
@@ -426,7 +426,7 @@ s.sale('ME-2027-0412', '2027-11-08', 'C0411', 'Flotte de 8 smartphones professio
 s.buy('DM-2027-11-0441', '2027-11-03', 'F0401', 'Téléphones neufs (18) pour les 3 boutiques', [('607300', 11180, 20), ('607600', 410, 20)], '2027-12-03')
 s.buy('APD-2027-11-118', '2027-11-09', 'F0403', 'Coques, protections d’écran et chargeurs', [('607600', 2860, 20)], '2027-12-09')
 s.buy('RA-27-1104', '2027-11-11', 'F0407', '12 smartphones reconditionnés (biens d’occasion, facture sans TVA)', [('607400', 3020, 0)], '2027-11-26')
-for g, lab, _ in s.mags:
+for g, lab, _ in s.etabs:
     f, lo = LOY_ME[g]
     s.buy('LOY-11-%s' % g, '2027-11-01', f, 'Loyer de la boutique, novembre', [('613200', lo, 20)], '2027-11-02', mg=g, ty='loyer', val='cabinet')
     s.buy('EL-11-%s' % g, '2027-11-06', 'F0415', 'Électricité de la boutique, octobre', [('606110', ENE_ME[g][10], 20)], '2027-11-20', mg=g, ty='electricite', val='cabinet')
@@ -554,15 +554,15 @@ for m in range(1, 11):
     s.buy('APD-%02d' % m, '2027-%02d-12' % m, 'F0505', 'Accessoires de %s' % MOIS[m], [('607600', round(parts[0][1] * 0.5 / 100, -1), 20)], st='cu')
     com = rnd(web * 0.12)
     s.buy('PDM-COM-%02d' % m, me, 'F0515', 'Commissions de la place de marché, %s (autoliquidation)' % MOIS[m], [('622800', com / 100.0, 20)], rc='ue', st='cu', ty='autres', src='client', val='cabinet')
-    s.buy('LOY-%02d' % m, '2027-%02d-01' % m, 'F0507', 'Loyer du magasin, %s' % MOIS[m], [('613200', 2100, 20)], st='cu', ty='loyer', mg='NTE', val='cabinet')
-    s.buy('EL-%02d' % m, '2027-%02d-06' % m, 'F0509', 'Électricité du magasin', [('606110', [190, 180, 160, 130, 115, 105, 115, 120, 110, 140][m - 1], 20)], st='cu', ty='electricite', mg='NTE', val='cabinet')
+    s.buy('LOY-%02d' % m, '2027-%02d-01' % m, 'F0507', 'Loyer de l’établissement, %s' % MOIS[m], [('613200', 2100, 20)], st='cu', ty='loyer', mg='NTE', val='cabinet')
+    s.buy('EL-%02d' % m, '2027-%02d-06' % m, 'F0509', 'Électricité de l’établissement', [('606110', [190, 180, 160, 130, 115, 105, 115, 120, 110, 140][m - 1], 20)], st='cu', ty='electricite', mg='NTE', val='cabinet')
     s.buy('TP-%02d' % m, '2027-%02d-20' % m, 'F0517', 'Téléphonie et internet, %s' % MOIS[m], [('626000', 70, 20)], st='cu', ty='telephone_internet', val='cabinet')
     s.buy('CPS-%02d' % m, '2027-%02d-05' % m, 'F0519', 'Caisse certifiée et registre des achats, %s' % MOIS[m], [('651100', 79, 20)], st='cu', ty='abonnements_logiciels', val='cabinet')
-    s.buy('ACP-%02d' % m, '2027-%02d-05' % m, 'F0521', 'Assurance multirisque du magasin et du stock', [('616100', 120, 0)], st='cu', ty='assurances', src='client', val='cabinet')
+    s.buy('ACP-%02d' % m, '2027-%02d-05' % m, 'F0521', 'Assurance multirisque de l’établissement et du stock', [('616100', 120, 0)], st='cu', ty='assurances', src='client', val='cabinet')
     s.buy('CE-%02d' % m, '2027-%02d-18' % m, 'F0320', 'Honoraires de %s (forfait mensuel)' % MOIS[m], [('622600', 650, 20)], st='cu', ty='honoraires', val='cabinet')
     s.buy('RPO-%02d' % m, '2027-%02d-22' % m, 'F0513', 'Publicité locale et réseaux sociaux', [('623000', 200, 20)], st='cu', ty='publicite', val='cabinet')
     if m == 8:
-        s.buy('MOA-2027-081', '2027-08-20', 'F0511', 'Agencement du magasin agrandi (vitrines sécurisées, comptoir, éclairage)', [('213500', 30000, 20)], acc_t='404000', st='cu', immo=True)
+        s.buy('MOA-2027-081', '2027-08-20', 'F0511', 'Agencement de l’établissement agrandi (vitrines sécurisées, comptoir, éclairage)', [('213500', 30000, 20)], acc_t='404000', st='cu', immo=True)
     pur = sum(l.get('c', 0) for e in ENT if e['d'] == s.d and e['dt'][:7] == me[:7] and e['j'] == 'AC' and not e['p'].startswith('LP-') and e['p'] != 'MOA-2027-081'
               for l in e['l'] if l['a'] == '401000')
     s.bout.append(('401000', pur))
@@ -617,7 +617,7 @@ for i in range(26):
     dAn = dA; sold = s.rng.random() < 0.7 and dAn + 6 <= 60
     if sold:
         dV = min(60, dAn + s.rng.randint(5, 20)); dtV = '2027-11-%02d' % (dV - 31) if dV > 31 else '2027-11-%02d' % s.rng.randint(1, 6)
-        t_, b_ = s.mtva(pa, pv); o.update(st='vendu', dtV=dtV, pv=pv, ch='mag', tva=t_, mb=b_, z='Z-11-%d-NTE' % (week_of(dtV) + 1))
+        t_, b_ = s.mtva(pa, pv); o.update(st='vendu', dtV=dtV, pv=pv, ch='etab', tva=t_, mb=b_, z='Z-11-%d-NTE' % (week_of(dtV) + 1))
     else: o['st'] = 'stock'
     s.items.append(o)
 # registre des dépôts (dépôt-vente)
@@ -634,7 +634,7 @@ ZTM = november_z(s, {'NTE': NEUF_TM}, IDX_P[11], lambda g, i: {'dep': C(round(48
 for z in ZTM['NTE'][:3]: E(s.d, 'VT', z['dt'], z['num'], 'Z de caisse du %s · Nantes' % z['per'], s.zlines(z), src='z', mg='NTE')
 for z in ZTM['NTE'][3:]:
     s.pc('z%d' % z['n'], src='caisse', by='Caisse Pro Solutions', recu='2027-11-29' if z['n'] == 4 else '2027-12-01', fn='Z-%02d-novembre-2027.json' % z['n'],
-         four='Caisse du magasin', t=None, num=z['num'], dt=z['dt'], kind='zt', z={k_: v for k_, v in z.items() if k_ != 'raw'}, conf=100, st='todo',
+         four='Caisse de l’établissement', t=None, num=z['num'], dt=z['dt'], kind='zt', z={k_: v for k_, v in z.items() if k_ != 'raw'}, conf=100, st='todo',
          lib='Z de caisse du ' + z['per'], mg='NTE')
 RACH_TM = {}
 for lp in s.lp:
@@ -642,7 +642,7 @@ for lp in s.lp:
     o = [x for x in s.items if x['id'] == lp['im']][0]
     RACH_TM[lp['n']] = E(s.d, 'AC', lp['dt'], 'LP-' + lp['n'], 'Rachat à un particulier · livre de police n° %s · %s' % (lp['n'], lp['obj']),
                          [L({'707410': '607410', '707400': '607400', '707420': '607420'}[o['acc']], d=lp['prix']), L('512000' if lp['pay'] == 'vir' else '530000', c=lp['prix'])], src='piliqi', mg='NTE')
-s.buy('LOY-11', '2027-11-01', 'F0507', 'Loyer du magasin, novembre', [('613200', 2100, 20)], '2027-11-02', ty='loyer', mg='NTE', val='cabinet')
+s.buy('LOY-11', '2027-11-01', 'F0507', 'Loyer de l’établissement, novembre', [('613200', 2100, 20)], '2027-11-02', ty='loyer', mg='NTE', val='cabinet')
 s.buy('GD-2027-11-77', '2027-11-08', 'F0503', 'Jeux vidéo et consoles neufs (fêtes de fin d’année)', [('607800', 4380, 20)], '2027-12-08')
 s.buy('CE-2027-11-0655', '2027-11-18', 'F0320', 'Honoraires de novembre (forfait mensuel)', [('622600', 650, 20)], '2027-11-25', ty='honoraires', val='cabinet')
 pl, pt = s.paie(4300); E(s.d, 'PA', '2027-11-30', 'PA-11', 'Paie de novembre 2027 · journal de paie du prestataire (2 salariés)', pl); s.paie_nov = pt
@@ -655,9 +655,9 @@ s.pc('pub', src='pa', by='Plateforme agréée', recu='2027-11-22', fn='RPO-2027-
 s.pc('garage', src='client', by='J. Masson', recu='2027-11-26', fn='facture-garage-du-port.pdf', four='Garage du Port', t='F0523', num='GP-27-3310', dt='2027-11-25', ech='2027-11-25',
      l=[{'a': '615500', 'ht': C(355), 'r': 20}], ttc=C(426), conf=94, st='todo', kind='achat', paid='cb', ty='vehicule_tourisme', nd='vt',
      lib='Révision et plaquettes de frein de la voiture du gérant', note='Entretien d’un véhicule de tourisme : la TVA n’est pas récupérable (véhicule conçu pour transporter des personnes).')
-s.let('LOY-11', '2027-11-02', 'Prélèvement loyer du magasin', 'PRLV SEPA SCI TALENSAC LOYER NOV')
+s.let('LOY-11', '2027-11-02', 'Prélèvement loyer de l’établissement', 'PRLV SEPA SCI TALENSAC LOYER NOV')
 for i, z in enumerate(ZTM['NTE'][:3]):
-    s.bq('2027-11-%02d' % (8 + 7 * i), 'Remise carte bancaire du Z n°%d' % (i + 1), [L('512000', d=z['cb']), L('511500', c=z['cb'])], 'REMISE CB SEMAINE %d TPE MAGASIN' % (i + 1), z['cb'])
+    s.bq('2027-11-%02d' % (8 + 7 * i), 'Remise carte bancaire du Z n°%d' % (i + 1), [L('512000', d=z['cb']), L('511500', c=z['cb'])], 'REMISE CB SEMAINE %d TPE ETABLISSEMENT' % (i + 1), z['cb'])
 u, r_, s_ = s.social
 s.bq('2027-11-15', 'Cotisations Urssaf d’octobre (DSN)', [L('431000', d=u), L('512000', c=u)], 'PRLV URSSAF DSN 10/2027', -u)
 s.bq('2027-11-15', 'Retraite complémentaire d’octobre (DSN)', [L('437100', d=r_), L('512000', c=r_)], 'PRLV RETRAITE COMPLEMENTAIRE DSN 10/2027', -r_)
@@ -665,15 +665,15 @@ s.bq('2027-11-15', 'Prélèvement à la source d’octobre (DSN)', [L('442100', 
 s.let('CE-2027-11-0655', '2027-11-25', 'Prélèvement honoraires Cabinet Exemple', 'PRLV SEPA CABINET EXEMPLE HONORAIRES')
 for n, e in RACH_TM.items():
     if e['l'][1]['a'] == '512000': B(s.d, e['dt'], 'VIR INST RACHAT LIVRE DE POLICE %s' % n, -e['l'][0]['d'], 'ok', e=e['id'])
-s.bq('2027-11-10', 'Échéance du prêt « agencement du magasin »', [L('164000', d=C(560)), L('661100', d=C(58)), L('512000', c=C(618))], 'ECHEANCE PRET 51207 AGENCEMENT', -C(618))
+s.bq('2027-11-10', 'Échéance du prêt « agencement de l’établissement »', [L('164000', d=C(560)), L('661100', d=C(58)), L('512000', c=C(618))], 'ECHEANCE PRET 51207 AGENCEMENT', -C(618))
 dv_rev = sum(rnd(x['prix'] * 0.70) for x in s.dep if x['st'] == 'vendu' and x['dtV'] and x['dtV'] <= '2027-11-21')
 s.bq('2027-11-30', 'Salaires de novembre (virements)', [L('421000', d=pt['net']), L('512000', c=pt['net'])], 'VIR SALAIRES NOVEMBRE 2027 (2 VIREMENTS)', -pt['net'])
 s.todo('2027-11-26', 'CB GARAGE DU PORT 25/11', -C(426), {'k': 'piece', 'pc': s.pcs['garage']['id']})
-s.todo('2027-11-29', 'REMISE CB 22-28/11 TPE MAGASIN', ZTM['NTE'][3]['cb'], {'k': 'piece', 'pc': s.pcs['z4']['id'], 'then': {'k': 'rule', 'a': '511500', 'r': 0, 'lab': 'Remise carte bancaire du Z n°4'}})
+s.todo('2027-11-29', 'REMISE CB 22-28/11 TPE ETABLISSEMENT', ZTM['NTE'][3]['cb'], {'k': 'piece', 'pc': s.pcs['z4']['id'], 'then': {'k': 'rule', 'a': '511500', 'r': 0, 'lab': 'Remise carte bancaire du Z n°4'}})
 s.todo('2027-11-30', 'VIR DEPOSANTS DEPOT-VENTE 01-21/11', -dv_rev, {'k': 'rule', 'a': '467500', 'r': 0, 'lab': 'Reversement aux déposants des objets vendus (registre des dépôts)'})
 s.todo('2027-11-30', 'COMMISSIONS CB NOVEMBRE', -rnd(sum(z['cb'] for z in ZTM['NTE'][:4]) * 0.006), {'k': 'rule', 'a': '627800', 'r': 0, 'lab': 'Commissions carte bancaire'})
 s.todo('2027-11-30', 'FRAIS TENUE DE COMPTE NOVEMBRE', -C(18), {'k': 'rule', 'a': '627000', 'r': 0, 'lab': 'Frais bancaires (règle habituelle)'})
-s.todo('2027-12-01', 'REMISE CB 29-30/11 TPE MAGASIN', ZTM['NTE'][4]['cb'], {'k': 'piece', 'pc': s.pcs['z5']['id'], 'then': {'k': 'rule', 'a': '511500', 'r': 0, 'lab': 'Remise carte bancaire du Z n°5'}})
+s.todo('2027-12-01', 'REMISE CB 29-30/11 TPE ETABLISSEMENT', ZTM['NTE'][4]['cb'], {'k': 'piece', 'pc': s.pcs['z5']['id'], 'then': {'k': 'rule', 'a': '511500', 'r': 0, 'lab': 'Remise carte bancaire du Z n°5'}})
 SH['0655'] = s
 
 
@@ -706,7 +706,7 @@ s.social = (C(5600), C(1900), C(450)); oss_q = 0; prev_b2b = 0
 for m in range(1, 11):
     me = mend(m); k = IDX_F[m]
     if m == 1: s.bout.append(('401000', C(14500)))
-    for g, lab, _ in s.mags:
+    for g, lab, _ in s.etabs:
         parts = [(a, C(round(v * k * (0.96 + 0.08 * s.rng.random()), -1)), r) for a, v, r in SALES_MF[g]]
         oss = C(round(1400 * k, -1)) if g == 'LYO' else 0
         z = s.zdict(g, 0, 'VT-%02d-%s' % (m, g), me, MOIS[m], parts, None, oss=oss, esp_share=0.10 if g == 'LYO' else 0.14)
@@ -852,6 +852,6 @@ SH_EXPORT = {
     'STMT': {'0641': SH_OPEN_ME, '0655': SH_OPEN_TM, '0702': SH_OPEN_MF},
     'TVAP': {d_: {k_: {kk: vv for kk, vv in F.items()} for k_, F in s.tvap.items()} for d_, s in SH.items()},
     'REG': {d_: s.items for d_, s in SH.items()}, 'LPX': {d_: s.lp for d_, s in SH.items()}, 'DEPV': {'0655': TM.dep},
-    'PAIEX': {d_: s.paie_nov for d_, s in SH.items()}, 'MAGS': {d_: s.mags for d_, s in SH.items()},
+    'PAIEX': {d_: s.paie_nov for d_, s in SH.items()}, 'ETABS': {d_: s.etabs for d_, s in SH.items()},
     'CRED': {'0655': TM.credit, '0702': MF.credit},
 }

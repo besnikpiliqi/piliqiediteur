@@ -12,7 +12,7 @@ Les numéros (#…) sont ceux du suivi des tâches de la session qui a fait ce t
 ### La maquette en général
 
 - **Une seule maquette** (#1, #10). Elle reprend la coque de PILIQI. Le sélecteur « Qui regarde » fait voir chaque écran par chaque rôle : propriétaire, administrateur, responsable, vendeur, collaborateur ou chef de mission du cabinet.
-- **Clients du cabinet** (#5, #12). Plusieurs sociétés clientes : des commerces, dont téléphonie en TVA normale et en TVA sur la marge, pièces détachées, accessoires, épicerie dans un DOM et dépôt-vente, mais aussi des sociétés sans magasin.
+- **Clients du cabinet** (#5, #12). Plusieurs sociétés clientes : des commerces, dont téléphonie en TVA normale et en TVA sur la marge, pièces détachées, accessoires, épicerie dans un DOM et dépôt-vente, mais aussi des sociétés sans établissement dans PILIQI.
 - **Règles 2027** (#13, #14). Textes de TVA, références au CIBS et seuils revus, avec leurs sources officielles. Le cahier et la maquette sont corrigés.
 - **Relecture** (#15, #16). Toute la maquette a été relue à fond (code et métier), puis reconstruite, testée et republiée.
 
@@ -29,7 +29,7 @@ Les numéros (#…) sont ceux du suivi des tâches de la session qui a fait ce t
   - le crédit de TVA a une seule place, dans TVA, sur toute la largeur ;
   - une fois le crédit déclaré, il n'y a plus de bouton « Indiquer ».
 
-### L'espace magasin
+### L'espace établissement
 
 - **Tableau de bord** (#53, #55). Il est refait, sans rien retirer. Le livre de police n'y figure plus : ni carte, ni rappels, ni « Nouveau rachat ».
 - **Vente** (#27, #44). La caisse, le devis et la facture reprennent ceux de PILIQI : section, douchette, lignes en Repeater, « Ajouter un produit » et « Ajouter un service », totaux.
@@ -40,7 +40,7 @@ Les numéros (#…) sont ceux du suivi des tâches de la session qui a fait ce t
 
 ### Le livre de police
 
-- **Un livre par magasin** (#38, #39). L'accès suit la loi : société, magasin, cabinet. Le cahier a une section qui explique simplement toutes les lois.
+- **Un livre par établissement** (#38, #39). L'accès suit la loi : société, établissement, cabinet. Le cahier a une section qui explique simplement toutes les lois.
 - **Le rachat** (#43, #47 à #50) :
   - en lot : plusieurs objets, un vendeur, un prix ;
   - bon de rachat à imprimer, et bon signé joint ;
@@ -60,13 +60,13 @@ Les numéros (#…) sont ceux du suivi des tâches de la session qui a fait ce t
 
 ### L'espace cabinet
 
-- **Le cabinet n'entre plus dans les magasins** (depuis la version 26). Il voit la comptabilité de chaque client selon trois modèles (#56, #57) :
+- **Le cabinet n'entre plus dans les établissements** (depuis la version 26). Il voit la comptabilité de chaque client selon trois modèles (#56, #57) :
   - « Journaux » ;
   - « Mois par mois » ;
   - « Suivi des pièces » : à traiter, question au client, traitée.
 
   Les autorisations du client au cabinet se limitent à huit cases, et la saisie d'achats par le cabinet est retirée.
-- **« Ventes et achats »** (#60). Trois vues, et un bouton ZIP direct avec les documents de la société : le PDF émis par le magasin et le fichier du fournisseur.
+- **« Ventes et achats »** (#60). Trois vues, et un bouton ZIP direct avec les documents de la société : le PDF émis par l'établissement et le fichier du fournisseur.
 - **Écran Clients** (#6, #37). Il est repensé et mène au dossier. La fiche du dossier est complète, et on peut créer un client de n'importe quel type.
 
 ### Le cahier des charges (dossier `cahier/`)
@@ -101,14 +101,14 @@ La suite complète (`run-all.sh`) est verte :
    - décrire les trois sortes de clients.
 2. **Réalisation (#59)** :
    - écrire les sections des étapes 6 à 12 : autorisation, action, policy, écran Filament, lecture du cabinet, semis, vérification et tests ;
-   - ajouter le cas des clients sans magasin PILIQI (pièces, banque), à côté des clients avec magasins (« Ventes et achats »).
+   - ajouter le cas des clients sans établissement dans PILIQI (pièces, banque), à côté des clients avec établissements (« Ventes et achats »).
 3. **Règle permanente.** Chaque changement de la maquette ajoute ses tables et ses relations dans l'onglet « Base de données », avec une isolation stricte, avant d'être codé.
 
 ### Dans la maquette
 
 Pour qu'elle serve de démonstration publique (décisions du 7 décembre 2026, `.claude/rules/demonstration.md`) :
 
-- **Dates relatives au jour du visiteur.** Aujourd'hui, la maquette vit au 3 décembre 2027 (`TODAY` de `app-core.js`) et ses données portent plus de 2 000 dates de 2027. Les données se dateront par rapport au jour du visiteur, au calendrier de chaque magasin fictif, et les lois s'appliqueront à ce jour-là ; les tests fixeront le jour.
+- **Dates relatives au jour du visiteur.** Aujourd'hui, la maquette vit au 3 décembre 2027 (`TODAY` de `app-core.js`) et ses données portent plus de 2 000 dates de 2027. Les données se dateront par rapport au jour du visiteur, au calendrier de chaque établissement fictif, et les lois s'appliqueront à ce jour-là ; les tests fixeront le jour.
 - **Police dans la page.** La police Inter se charge chez Google : la démonstration publique l'embarquera.
 - **Construction publique.** `build.py` produira aussi la démonstration publique, sans les menus « Proposé · cahier des charges », sans l'encadré « Écran proposé » et sans l'administration de l'éditeur.
 - **Cas de référence.** Les calculs de la maquette écriront le fichier de cas de référence que les tests de PILIQI rejoueront.
@@ -132,7 +132,7 @@ Le reste :
 7. **Inventaire (#25).** Comparer chaque écran réel de PILIQI à la maquette. Il faut pouvoir créer clients, fournisseurs, achats, produits, services, membres, etc. partout où PILIQI le permet.
 8. **Fusion des écrans du cabinet (#30, commencé).** Un seul écran par sujet, sans doublon : par exemple, « Collaborateurs » et « Équipe et droits » deviennent un seul écran « Équipe et droits ». Un seul menu.
 9. **Refonte de tous les écrans (#42, commencé).** Un design moderne et efficace, sans rien retirer. C'est fait pour les autorisations, le tableau de bord, la caisse, les listes et le livre de police.
-10. **Toile de style (#33, commencé).** Pour chaque écran réel, ajouter la capture « Aujourd'hui » et une « Proposition », dans les pages Magasin, Société, Cabinet et Hors connexion.
+10. **Toile de style (#33, commencé).** Pour chaque écran réel, ajouter la capture « Aujourd'hui » et une « Proposition », dans les pages Établissement, Société, Cabinet et Hors connexion.
 11. **Après chaque changement (#26).** Tests, captures, puis republication sur le même lien. Il faut aussi refaire les images modèles et les galeries (depuis `maquette/`) :
 
     ```bash
@@ -153,6 +153,8 @@ Le reste :
 13. **L'export CSV d'un journal.** Non : pas d'autorisation à part. Il reste écrit au journal d'audit du client, avec le compte du cabinet qui l'a fait. À reporter dans la Partie 3 de l'onglet « Base de données ».
 
 14. **Ce que le client invité remplit.** Rien d'autre que son mot de passe : le comptable a déjà tout choisi, y compris le type d'activité dans PILIQI. Le client ouvre son compte avec son adresse e-mail (celle de l'invitation) et son mot de passe.
+
+15. **Refaire toutes les galeries et les images modèles (décision du 7 décembre 2026 : « établissement » partout).** Les textes et les noms ont changé, pas les images : les captures de `modeles/` (`ecrans/`, `comptes/`, `montres/`) montrent encore l'ancien mot à l'écran, et leurs fichiers ont seulement été renommés (`ecrans/etablissement/`, `…-etablissement-mtr.webp`, `…-de-l-etablissement.webp`) pour que les liens des galeries et des pages par compte restent valables. À faire en une fois, après la refonte de la société qui travaille sans boutique, selon l'étude des types d'activité : refaire les captures et les galeries avec les trois commandes ci-dessus (`outils/ecrans.js`, `outils/comptes.js`, `outils/en-webp.py`), puis supprimer les anciens fichiers que les nouveaux noms ne remplacent pas.
 
 ### Avis de professionnels attendus
 

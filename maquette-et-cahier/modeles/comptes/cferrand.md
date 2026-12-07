@@ -1,18 +1,18 @@
 # C. Ferrand · Propriétaire · SAS Maison Ferrand
 
-Compte `cferrand` de la maquette · espace société et magasins. Dans la maquette : « Qui regarde » → C. Ferrand.
+Compte `cferrand` de la maquette · espace société et établissements. Dans la maquette : « Qui regarde » → C. Ferrand.
 
 ## Ses droits
 
-Tels que la maquette les calcule (`PER`, `RIGHTS` et `RK` dans `app-core.js` et `app-cab.js` pour le cabinet ; `CROLE` et `scope()` dans `app-fin.js`, `droitsMag()` dans `app-mag.js` pour la société et les magasins).
+Tels que la maquette les calcule (`PER`, `RIGHTS` et `RK` dans `app-core.js` et `app-cab.js` pour le cabinet ; `CROLE` et `scope()` dans `app-fin.js`, `droitsEtab()` dans `app-etab.js` pour la société et les établissements).
 
 - **Rôle dans la société** : Propriétaire
-- **Société** : finances : oui · TVA : oui · page Cabinet comptable : oui · donner son accord : oui · charges : toutes · stock : tous les magasins
-- **Dans le magasin LYO** : ✗ vendre (caisse, factures) · ✓ voir les documents de toute l’équipe · ✓ accorder des remises · ✓ contre-passer un paiement · ✓ voir et saisir les achats · ✓ valider les factures d’achat · ✓ régler les paramètres du magasin · ✓ créer des comptes dans l’équipe · ✓ voir l’équipe · ✓ nommer les responsables · ✓ redonner un accès · ✓ voir les graphiques du tableau de bord · ✓ télécharger les documents · ✗ ajouter les charges du magasin · ✓ clôturer la caisse · ✓ archiver
+- **Société** : finances : oui · TVA : oui · page Cabinet comptable : oui · donner son accord : oui · charges : toutes · stock : tous les établissements
+- **Dans l’établissement LYO** : ✗ vendre (caisse, factures) · ✓ voir les documents de toute l’équipe · ✓ accorder des remises · ✓ contre-passer un paiement · ✓ voir et saisir les achats · ✓ valider les factures d’achat · ✓ régler les paramètres de l’établissement · ✓ créer des comptes dans l’équipe · ✓ voir l’équipe · ✓ nommer les responsables · ✓ redonner un accès · ✓ voir les graphiques du tableau de bord · ✓ télécharger les documents · ✗ ajouter les charges de l’établissement · ✓ clôturer la caisse · ✓ archiver
 
 ## Son menu, dans l’ordre
 
-Il a accès à 2 magasins (LYO, FDF). Le menu et les écrans de magasin ci-dessous sont ceux du premier, LYO ; les autres sont pareils, avec leurs propres données.
+Il a accès à 2 établissements (LYO, FDF). Le menu et les écrans d'établissement ci-dessous sont ceux du premier, LYO ; les autres sont pareils, avec leurs propres données.
 
 **Menu de la société**
 
@@ -21,7 +21,7 @@ Il a accès à 2 magasins (LYO, FDF). Le menu et les écrans de magasin ci-desso
 - Comptes
 - Vérification
 - Identité
-- Magasins
+- Établissements
 - Paramètres fiscaux
 - Les caisses
 - Charges
@@ -42,7 +42,7 @@ Il a accès à 2 magasins (LYO, FDF). Le menu et les écrans de magasin ci-desso
   - Le dossier vu par le cabinet
   - Liaison et partage
 
-**Menu du magasin LYO**
+**Menu de l'établissement LYO**
 
 - Tableau de bord
 - La société
@@ -67,7 +67,7 @@ Il a accès à 2 magasins (LYO, FDF). Le menu et les écrans de magasin ci-desso
   - Inventaire d’ouverture
 - *Paramètres*
   - Coordonnées
-  - Équipe du magasin
+  - Équipe de l'établissement
   - Postes reconnus
   - Factures et devis
   - Prix de vente
@@ -107,11 +107,11 @@ Menu de la société · route `{"v":"soc","t":"id"}` · **vue propre à ce compt
 
 <img src="cferrand/05-identite-de-la-societe.webp" width="760" alt="Identité de la société">
 
-### Magasins
+### Établissements
 
-Menu de la société · route `{"v":"soc","t":"mags"}` · **vue propre à ce compte** (comparer avec l’écran 105)
+Menu de la société · route `{"v":"soc","t":"etabs"}` · **vue propre à ce compte** (comparer avec l’écran 105)
 
-<img src="cferrand/06-magasins.webp" width="760" alt="Magasins">
+<img src="cferrand/06-etablissements.webp" width="760" alt="Établissements">
 
 ### Paramètres fiscaux — Paramètres fiscaux de la société
 
@@ -223,148 +223,148 @@ Menu de la société › Avec votre cabinet proposé · route `{"v":"mc","t":"li
 
 ### Tableau de bord
 
-Menu du magasin LYO · route `{"v":"m","g":"LYO","t":"dash"}` · **vue propre à ce compte** (comparer avec l’écran 040)
+Menu de l’établissement LYO · route `{"v":"m","g":"LYO","t":"dash"}` · **vue propre à ce compte** (comparer avec l’écran 040)
 
 <img src="cferrand/25-tableau-de-bord.webp" width="760" alt="Tableau de bord">
 
 ### La société
 
-Menu du magasin LYO · route `{"v":"m","g":"LYO","t":"societe"}` · identique à l’écran 042 de la galerie
+Menu de l’établissement LYO · route `{"v":"m","g":"LYO","t":"societe"}` · identique à l’écran 042 de la galerie
 
-<img src="../ecrans/magasin/042-la-societe-magasin-lyo.webp" width="760" alt="La société">
+<img src="../ecrans/etablissement/042-la-societe-etablissement-lyo.webp" width="760" alt="La société">
 
 ### Clients
 
-Menu du magasin LYO › Ventes · route `{"v":"m","g":"LYO","t":"clients"}` · identique à l’écran 044 de la galerie
+Menu de l’établissement LYO › Ventes · route `{"v":"m","g":"LYO","t":"clients"}` · identique à l’écran 044 de la galerie
 
-<img src="../ecrans/magasin/044-clients-magasin-lyo.webp" width="760" alt="Clients">
+<img src="../ecrans/etablissement/044-clients-etablissement-lyo.webp" width="760" alt="Clients">
 
 ### Devis
 
-Menu du magasin LYO › Ventes · route `{"v":"m","g":"LYO","t":"devis"}` · identique à l’écran 045 de la galerie
+Menu de l’établissement LYO › Ventes · route `{"v":"m","g":"LYO","t":"devis"}` · identique à l’écran 045 de la galerie
 
-<img src="../ecrans/magasin/045-devis-magasin-lyo.webp" width="760" alt="Devis">
+<img src="../ecrans/etablissement/045-devis-etablissement-lyo.webp" width="760" alt="Devis">
 
 ### Factures
 
-Menu du magasin LYO › Ventes · route `{"v":"m","g":"LYO","t":"factures"}` · **vue propre à ce compte** (comparer avec l’écran 046)
+Menu de l’établissement LYO › Ventes · route `{"v":"m","g":"LYO","t":"factures"}` · **vue propre à ce compte** (comparer avec l’écran 046)
 
 <img src="cferrand/29-factures.webp" width="760" alt="Factures">
 
 ### Avoirs
 
-Menu du magasin LYO › Ventes · route `{"v":"m","g":"LYO","t":"avoirs"}` · identique à l’écran 047 de la galerie
+Menu de l’établissement LYO › Ventes · route `{"v":"m","g":"LYO","t":"avoirs"}` · identique à l’écran 047 de la galerie
 
-<img src="../ecrans/magasin/047-avoirs-magasin-lyo.webp" width="760" alt="Avoirs">
+<img src="../ecrans/etablissement/047-avoirs-etablissement-lyo.webp" width="760" alt="Avoirs">
 
 ### Paiements
 
-Menu du magasin LYO › Ventes · route `{"v":"m","g":"LYO","t":"paiements"}` · **vue propre à ce compte** (comparer avec l’écran 048)
+Menu de l’établissement LYO › Ventes · route `{"v":"m","g":"LYO","t":"paiements"}` · **vue propre à ce compte** (comparer avec l’écran 048)
 
 <img src="cferrand/31-paiements.webp" width="760" alt="Paiements">
 
 ### Les caisses
 
-Menu du magasin LYO › Ventes · route `{"v":"m","g":"LYO","t":"releves"}` · **vue propre à ce compte** (comparer avec l’écran 049)
+Menu de l’établissement LYO › Ventes · route `{"v":"m","g":"LYO","t":"releves"}` · **vue propre à ce compte** (comparer avec l’écran 049)
 
 <img src="cferrand/32-les-caisses.webp" width="760" alt="Les caisses">
 
 ### Clôtures de caisse
 
-Menu du magasin LYO › Ventes · route `{"v":"m","g":"LYO","t":"clotures"}` · identique à l’écran 050 de la galerie
+Menu de l’établissement LYO › Ventes · route `{"v":"m","g":"LYO","t":"clotures"}` · identique à l’écran 050 de la galerie
 
-<img src="../ecrans/magasin/050-clotures-de-caisse-magasin-lyo.webp" width="760" alt="Clôtures de caisse">
+<img src="../ecrans/etablissement/050-clotures-de-caisse-etablissement-lyo.webp" width="760" alt="Clôtures de caisse">
 
 ### E-reporting
 
-Menu du magasin LYO › Ventes · route `{"v":"m","g":"LYO","t":"ereporting"}` · identique à l’écran 051 de la galerie
+Menu de l’établissement LYO › Ventes · route `{"v":"m","g":"LYO","t":"ereporting"}` · identique à l’écran 051 de la galerie
 
-<img src="../ecrans/magasin/051-e-reporting-magasin-lyo.webp" width="760" alt="E-reporting">
+<img src="../ecrans/etablissement/051-e-reporting-etablissement-lyo.webp" width="760" alt="E-reporting">
 
 ### Caisse sécurisée
 
-Menu du magasin LYO › Ventes · route `{"v":"m","g":"LYO","t":"registre"}` · identique à l’écran 052 de la galerie
+Menu de l’établissement LYO › Ventes · route `{"v":"m","g":"LYO","t":"registre"}` · identique à l’écran 052 de la galerie
 
-<img src="../ecrans/magasin/052-caisse-securisee-magasin-lyo.webp" width="760" alt="Caisse sécurisée">
+<img src="../ecrans/etablissement/052-caisse-securisee-etablissement-lyo.webp" width="760" alt="Caisse sécurisée">
 
 ### Télécharger les documents
 
-Menu du magasin LYO › Ventes · route `{"v":"m","g":"LYO","t":"dl"}` · identique à l’écran 053 de la galerie
+Menu de l’établissement LYO › Ventes · route `{"v":"m","g":"LYO","t":"dl"}` · identique à l’écran 053 de la galerie
 
-<img src="../ecrans/magasin/053-telecharger-les-documents-magasin-lyo.webp" width="760" alt="Télécharger les documents">
+<img src="../ecrans/etablissement/053-telecharger-les-documents-etablissement-lyo.webp" width="760" alt="Télécharger les documents">
 
 ### Produits
 
-Menu du magasin LYO › Catalogue · route `{"v":"m","g":"LYO","t":"produits"}` · identique à l’écran 054 de la galerie
+Menu de l’établissement LYO › Catalogue · route `{"v":"m","g":"LYO","t":"produits"}` · identique à l’écran 054 de la galerie
 
-<img src="../ecrans/magasin/054-produits-magasin-lyo.webp" width="760" alt="Produits">
+<img src="../ecrans/etablissement/054-produits-etablissement-lyo.webp" width="760" alt="Produits">
 
 ### Services
 
-Menu du magasin LYO › Catalogue · route `{"v":"m","g":"LYO","t":"services"}` · identique à l’écran 055 de la galerie
+Menu de l’établissement LYO › Catalogue · route `{"v":"m","g":"LYO","t":"services"}` · identique à l’écran 055 de la galerie
 
-<img src="../ecrans/magasin/055-services-magasin-lyo.webp" width="760" alt="Services">
+<img src="../ecrans/etablissement/055-services-etablissement-lyo.webp" width="760" alt="Services">
 
 ### Fournisseurs
 
-Menu du magasin LYO › Achats · route `{"v":"m","g":"LYO","t":"fournisseurs"}` · identique à l’écran 056 de la galerie
+Menu de l’établissement LYO › Achats · route `{"v":"m","g":"LYO","t":"fournisseurs"}` · identique à l’écran 056 de la galerie
 
-<img src="../ecrans/magasin/056-fournisseurs-magasin-lyo.webp" width="760" alt="Fournisseurs">
+<img src="../ecrans/etablissement/056-fournisseurs-etablissement-lyo.webp" width="760" alt="Fournisseurs">
 
 ### Factures d’achat
 
-Menu du magasin LYO › Achats · route `{"v":"m","g":"LYO","t":"achats"}` · identique à l’écran 057 de la galerie
+Menu de l’établissement LYO › Achats · route `{"v":"m","g":"LYO","t":"achats"}` · identique à l’écran 057 de la galerie
 
-<img src="../ecrans/magasin/057-factures-d-achat-magasin-lyo.webp" width="760" alt="Factures d’achat">
+<img src="../ecrans/etablissement/057-factures-d-achat-etablissement-lyo.webp" width="760" alt="Factures d’achat">
 
 ### Avoirs fournisseur
 
-Menu du magasin LYO › Achats · route `{"v":"m","g":"LYO","t":"avf"}` · identique à l’écran 058 de la galerie
+Menu de l’établissement LYO › Achats · route `{"v":"m","g":"LYO","t":"avf"}` · identique à l’écran 058 de la galerie
 
-<img src="../ecrans/magasin/058-avoirs-fournisseur-magasin-lyo.webp" width="760" alt="Avoirs fournisseur">
+<img src="../ecrans/etablissement/058-avoirs-fournisseur-etablissement-lyo.webp" width="760" alt="Avoirs fournisseur">
 
 ### Inventaire d’ouverture
 
-Menu du magasin LYO › Achats · route `{"v":"m","g":"LYO","t":"inventaire"}` · identique à l’écran 059 de la galerie
+Menu de l’établissement LYO › Achats · route `{"v":"m","g":"LYO","t":"inventaire"}` · identique à l’écran 059 de la galerie
 
-<img src="../ecrans/magasin/059-inventaire-d-ouverture-magasin-lyo.webp" width="760" alt="Inventaire d’ouverture">
+<img src="../ecrans/etablissement/059-inventaire-d-ouverture-etablissement-lyo.webp" width="760" alt="Inventaire d’ouverture">
 
 ### Coordonnées
 
-Menu du magasin LYO › Paramètres · route `{"v":"m","g":"LYO","t":"coord"}` · identique à l’écran 060 de la galerie
+Menu de l’établissement LYO › Paramètres · route `{"v":"m","g":"LYO","t":"coord"}` · identique à l’écran 060 de la galerie
 
-<img src="../ecrans/magasin/060-coordonnees-magasin-lyo.webp" width="760" alt="Coordonnées">
+<img src="../ecrans/etablissement/060-coordonnees-etablissement-lyo.webp" width="760" alt="Coordonnées">
 
-### Équipe du magasin
+### Équipe de l'établissement
 
-Menu du magasin LYO › Paramètres · route `{"v":"m","g":"LYO","t":"equipe"}` · **vue propre à ce compte** (comparer avec l’écran 061)
+Menu de l’établissement LYO › Paramètres · route `{"v":"m","g":"LYO","t":"equipe"}` · **vue propre à ce compte** (comparer avec l’écran 061)
 
-<img src="cferrand/44-equipe-du-magasin.webp" width="760" alt="Équipe du magasin">
+<img src="cferrand/44-equipe-de-l-etablissement.webp" width="760" alt="Équipe de l'établissement">
 
 ### Postes reconnus
 
-Menu du magasin LYO › Paramètres · route `{"v":"m","g":"LYO","t":"postes"}` · identique à l’écran 062 de la galerie
+Menu de l’établissement LYO › Paramètres · route `{"v":"m","g":"LYO","t":"postes"}` · identique à l’écran 062 de la galerie
 
-<img src="../ecrans/magasin/062-postes-reconnus-magasin-lyo.webp" width="760" alt="Postes reconnus">
+<img src="../ecrans/etablissement/062-postes-reconnus-etablissement-lyo.webp" width="760" alt="Postes reconnus">
 
 ### Factures et devis
 
-Menu du magasin LYO › Paramètres · route `{"v":"m","g":"LYO","t":"pfact"}` · identique à l’écran 063 de la galerie
+Menu de l’établissement LYO › Paramètres · route `{"v":"m","g":"LYO","t":"pfact"}` · identique à l’écran 063 de la galerie
 
-<img src="../ecrans/magasin/063-factures-et-devis-magasin-lyo.webp" width="760" alt="Factures et devis">
+<img src="../ecrans/etablissement/063-factures-et-devis-etablissement-lyo.webp" width="760" alt="Factures et devis">
 
 ### Prix de vente
 
-Menu du magasin LYO › Paramètres · route `{"v":"m","g":"LYO","t":"pprix"}` · identique à l’écran 064 de la galerie
+Menu de l’établissement LYO › Paramètres · route `{"v":"m","g":"LYO","t":"pprix"}` · identique à l’écran 064 de la galerie
 
-<img src="../ecrans/magasin/064-prix-de-vente-magasin-lyo.webp" width="760" alt="Prix de vente">
+<img src="../ecrans/etablissement/064-prix-de-vente-etablissement-lyo.webp" width="760" alt="Prix de vente">
 
 ### Relances
 
-Menu du magasin LYO › Paramètres · route `{"v":"m","g":"LYO","t":"prel"}` · identique à l’écran 065 de la galerie
+Menu de l’établissement LYO › Paramètres · route `{"v":"m","g":"LYO","t":"prel"}` · identique à l’écran 065 de la galerie
 
-<img src="../ecrans/magasin/065-relances-magasin-lyo.webp" width="760" alt="Relances">
+<img src="../ecrans/etablissement/065-relances-etablissement-lyo.webp" width="760" alt="Relances">
 
 ## Ce qui lui est refusé
 
-Ces écrans affichent « Accès refusé » pour ce compte, et n’apparaissent pas dans son menu : Charges du magasin (magasin) · Caisse (magasin) · Livre de police (magasin).
+Ces écrans affichent « Accès refusé » pour ce compte, et n’apparaissent pas dans son menu : Charges de l’établissement (établissement) · Caisse (établissement) · Livre de police (établissement).

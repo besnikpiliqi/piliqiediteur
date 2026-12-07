@@ -219,7 +219,7 @@ form:not(.lp-enlot) .lp-po{display:none}
 /* écrans moyens : le nom du produit ou du service sur sa ligne, les chiffres en dessous sur cinq colonnes (les libellés ne passent plus à la ligne) */
 @media (min-width:1024px) and (max-width:1439px){.pv-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:16px 20px}.pv-grid .pv-c{grid-column:auto}.pv-grid .pv-c:first-child{grid-column:1/-1}}
 
-/* les listes du magasin, sur le modèle de « Clients » */
+/* les listes de l’établissement, sur le modèle de « Clients » */
 .lx-page{display:flex;flex-direction:column;gap:20px}
 .lx-info{display:flex;gap:8px;align-items:flex-start;margin:0;font-size:14px;line-height:20px;color:var(--tx2)}
 .lx-info svg{flex:none;margin-top:2px;color:var(--tx3)}

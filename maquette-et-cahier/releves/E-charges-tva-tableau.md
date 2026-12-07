@@ -1,5 +1,7 @@
 # E · Charges, TVA, crédit de TVA, finances, tableau de bord
 
+> Écrit avant le renommage du 07/12/2026 : « magasin » s'y lit « établissement ». Les citations restent telles qu'elles étaient.
+
 Relevé des écarts entre les règles actuelles de PILIQI et la maquette « Version 31 » avec son cahier des charges.
 
 Sources comparées :

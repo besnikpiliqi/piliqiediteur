@@ -794,7 +794,7 @@ for d_ in (D, H, T, '0641', '0655', '0702'):
 seed = dict(E=ENT, B=BANK, PC=PIECES, ACC=ACC, TI=dict({'0427': TI, '0512': TI_H, '0633': TI_T}, **SH_EXPORT['TI']), CATS=CATS, EMP=EMP, RATES=RATES,
             NOVB=NOV_BULS, TVAH={'0427': tva_hist}, S2026=SALES_2026, STMT=dict({'0427': STMT_OPEN, '0512': H_STMT_OPEN, '0633': T_STMT_OPEN}, **SH_EXPORT['STMT']),
             REG=dict({'0633': IMEI_T}, **SH_EXPORT['REG']), LPX=dict({'0633': LP_T}, **SH_EXPORT['LPX']), TVAP=dict({'0633': TVAQ_T}, **SH_EXPORT['TVAP']),
-            PAIEX=dict({'0633': PAIE_T}, **SH_EXPORT['PAIEX']), MAGS=SH_EXPORT['MAGS'], CRED=SH_EXPORT['CRED'], DEPV=SH_EXPORT['DEPV'],
+            PAIEX=dict({'0633': PAIE_T}, **SH_EXPORT['PAIEX']), ETABS=SH_EXPORT['ETABS'], CRED=SH_EXPORT['CRED'], DEPV=SH_EXPORT['DEPV'],
             L1=L1, L2=L2, LH=L_H, ZH=Z_INFO, PAIEH=pth)
 json.dump(seed, open('seed.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print('entries', len(ENT), 'bank', len(BANK), 'pieces', len(PIECES))

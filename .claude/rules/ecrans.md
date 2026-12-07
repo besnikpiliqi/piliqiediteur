@@ -13,7 +13,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
 ## Façon de travailler
 
 - Images des écrans : pas de maquette. Claude propose une image de chaque écran, conçu de la façon la plus performante pour ses besoins ; l'éditeur décide si elle est bonne ; l'écran ne se code qu'une fois son image acceptée, et comme elle.
-  - Exception : les images de la maquette « Version 31 » (galeries et pages des comptes de `maquette-et-cahier/modeles/`, branche `claude/sauvegarde-maquette-cahier`) sont acceptées. Un écran qui y figure se code comme elle, rôle par rôle, sans nouvelle image ; un écran qui n'y figure pas suit la règle ci-dessus.
+  - Exception : les écrans de la maquette du nouveau PILIQI (dernière version publiée, branche `claude/sauvegarde-maquette-cahier`, galeries et pages des comptes de `maquette-et-cahier/modeles/`) sont acceptés. Un écran qui y figure se code comme elle, rôle par rôle, sans nouvelle image ; un écran qui n'y figure pas suit la règle ci-dessus.
   - Ce qui n'est que de la démonstration dans la maquette ne se reproduit pas : bandeau « Démonstration », sélecteur « Qui regarde », « Parcours guidé », « Réinitialiser », encadré « Écran proposé ».
 
 ## Décisions de l'éditeur

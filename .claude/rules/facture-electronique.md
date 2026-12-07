@@ -11,11 +11,11 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
 
 ## Décisions de l'éditeur
 
-- Facture électronique (SUPER PDP) : chaque société a une seule connexion, faite par son propriétaire, à l'entreprise SUPER PDP de son SIREN, et chaque magasin son adresse de réception (SIREN_SIRET).
+- Facture électronique (SUPER PDP) : chaque société a une seule connexion, faite par son propriétaire, à l'entreprise SUPER PDP de son SIREN, et chaque établissement son adresse de réception (SIREN_SIRET).
   - Attribution d'une facture reçue :
-    - elle est attribuée automatiquement au magasin que désignent avec certitude son SIRET destinataire, son adresse électronique de facturation ou le code de routage de l'établissement ; l'adresse physique et les références du magasin ne servent qu'à proposer une correspondance ;
+    - elle est attribuée automatiquement à l'établissement que désignent avec certitude son SIRET destinataire, son adresse électronique de facturation ou le code de routage de l'établissement ; l'adresse physique et les références de l'établissement ne servent qu'à proposer une correspondance ;
     - seule une facture dont le destinataire exact est incertain ou dont les informations se contredisent entre dans la liste « À attribuer » de la société, dont le propriétaire et les administrateurs autorisés sont alertés ;
-    - chaque magasin ne voit que les factures qui lui sont attribuées, une facture n'est jamais importée dans deux magasins, et chaque attribution ou correction est journalisée ;
+    - chaque établissement ne voit que les factures qui lui sont attribuées, une facture n'est jamais importée dans deux établissements, et chaque attribution ou correction est journalisée ;
     - refuser ou contester une facture reçue : au propriétaire et aux administrateurs autorisés.
   - Import d'une facture reçue :
     - seule une facture reçue de marchandises, dans une société qui a des articles, s'importe en brouillon de facture d'achat : l'entrée en stock reste une validation manuelle, un produit inconnu est créé, les cas non gérés (quantités décimales, unités de poids ou de volume, remises de pied de facture) passent en saisie manuelle ; un fournisseur est reconnu par son SIRET parmi les fournisseurs de la société ;

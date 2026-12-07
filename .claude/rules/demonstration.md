@@ -32,6 +32,6 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
 - Données :
   - sociétés, personnes, clients et fournisseurs entièrement fictifs, aux formats réels (SIREN et SIRET avec leur clé, numéro de TVA intracommunautaire, IBAN, code NAF, adresses de vraies communes), et adresses e-mail sur le domaine réservé `.example` ;
   - aucun numéro n'appartient à une vraie entreprise ni à un vrai compte : chaque SIREN, SIRET et IBAN se vérifie quand il entre dans la maquette ;
-  - les données se datent par rapport au jour du visiteur, au calendrier de chaque magasin fictif, et les lois s'appliquent à ce jour-là ; les tests de la maquette fixent le jour.
+  - les données se datent par rapport au jour du visiteur, au calendrier de chaque établissement fictif, et les lois s'appliquent à ce jour-là ; les tests de la maquette fixent le jour.
 - Chaque document qu'elle produit (PDF, Factur-X, export, archive) porte « Démonstration — sans valeur » ; aucune clé de PILIQI n'y est présente et les signatures qu'elle montre sont fictives.
 - Ses calculs écrivent les cas de référence que les tests de PILIQI rejouent au centime près (CLAUDE.md, « Le nouveau PILIQI »).

@@ -13,15 +13,15 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
 
 ## Décisions de l'éditeur
 
-- Caisse et clôtures : une seule caisse par magasin.
+- Caisse et clôtures : une seule caisse par établissement.
   - Calendrier :
-    - Le calendrier d'un magasin est celui de son territoire : sa journée de caisse et ses clôtures, la date de ses documents, l'année de ses numéros, ses échéances, ses relances et ses délais en jours suivent son heure locale, et minuit est son minuit (une vente faite à 20 h en Martinique est du jour même et se clôt au minuit de la Martinique).
+    - Le calendrier d'un établissement est celui de son territoire : sa journée de caisse et ses clôtures, la date de ses documents, l'année de ses numéros, ses échéances, ses relances et ses délais en jours suivent son heure locale, et minuit est son minuit (une vente faite à 20 h en Martinique est du jour même et se clôt au minuit de la Martinique).
   - Clôture du jour :
-    - Le magasin clôture sa journée par un bouton, selon les autorisations, sans jamais être bloqué par une caisse personnelle restée ouverte : la clôture du jour la ferme d'office, avec la mention « fermée automatiquement » sur son relevé, et son minuit ferme toute caisse personnelle qui ne l'a pas été.
+    - L'établissement clôture sa journée par un bouton, selon les autorisations, sans jamais être bloqué par une caisse personnelle restée ouverte : la clôture du jour la ferme d'office, avec la mention « fermée automatiquement » sur son relevé, et son minuit ferme toute caisse personnelle qui ne l'a pas été.
     - Le propriétaire, un responsable ou une personne autorisée à clôturer la journée peut aussi la fermer pour le vendeur.
     - La fenêtre de confirmation prévient qu'ensuite plus aucune vente n'est possible ce jour-là, et la caisse refuse toute vente jusqu'à son minuit.
     - Sans clôture manuelle, la clôture automatique le fait, passé son minuit, et les journées manquées sont rattrapées dans l'ordre.
-    - Un ticket Z est produit chaque jour du calendrier, dimanches et jours de fermeture habituelle compris, à partir de la première vente du magasin, même à zéro, tant que le magasin n'est pas fermé, et numéroté selon l'année de la journée clôturée. Rien n'est déclaré à l'administration pour un jour sans opération.
+    - Un ticket Z est produit chaque jour du calendrier, dimanches et jours de fermeture habituelle compris, à partir de la première vente de l'établissement, même à zéro, tant que l'établissement n'est pas fermé, et numéroté selon l'année de la journée clôturée. Rien n'est déclaré à l'administration pour un jour sans opération.
   - Contenu d'une clôture :
     - Toutes les ventes et leurs règlements entrent dans les clôtures et les grands totaux.
     - Chaque clôture du jour garde, calculés une seule fois depuis les montants enregistrés et jamais recalculés :
@@ -29,32 +29,32 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
       - les factures aux professionnels et leurs avoirs, à titre d'information ;
       - les encaissements par mode de paiement, contre-passations déduites, chaque paiement comptant dans une seule clôture : celle du jour où il est enregistré, ou la suivante s'il l'est après la clôture de ce jour ;
       - le crédit d'avoir utilisé, à part des encaissements ;
-      - les grands totaux perpétuels du magasin après le dernier document qu'elle compte.
+      - les grands totaux perpétuels de l'établissement après le dernier document qu'elle compte.
     - Ventes et encaissements diffèrent quand un client garde un crédit d'avoir ou paie plus tard.
   - Ticket Z :
     - Un ticket Z s'écrit en une seule fois, numéroté, et ne se modifie ni ne se supprime.
     - Tout son contenu, séquences comprises, est signé au journal des événements ; la dernière journée close, la clôture précédente et ce que compte une clôture se lisent au registre signé.
-    - Un ticket Z qui n'a pas été produit par la clôture de sa journée arrête la clôture du magasin et prévient l'éditeur ; il est retiré sur pièces par la procédure de l'éditeur, inscrite au journal d'audit et au journal des événements du magasin, puis le vrai ticket Z de la journée est produit.
+    - Un ticket Z qui n'a pas été produit par la clôture de sa journée arrête la clôture de l'établissement et prévient l'éditeur ; il est retiré sur pièces par la procédure de l'éditeur, inscrite au journal d'audit et au journal des événements de l'établissement, puis le vrai ticket Z de la journée est produit.
   - Fiche d'une clôture :
-    - Elle ouvre chaque ticket et chaque avoir qu'elle compte pour qui peut voir ce document ; une personne qui ne voit que ses ventes y voit les totaux du magasin et le détail de ses seuls documents.
+    - Elle ouvre chaque ticket et chaque avoir qu'elle compte pour qui peut voir ce document ; une personne qui ne voit que ses ventes y voit les totaux de l'établissement et le détail de ses seuls documents.
     - Elle montre aussi, en français, l'aperçu de ce que l'e-reporting déclarera pour la journée (totaux par catégorie et par taux, opérations non soumises à la TVA en France comprises) : une vente en franchise en base, comme une vente en France à 0 % hors franchise, s'y range en livraison de biens ou en prestation de services selon la nature de la ligne, au taux 0 % ; un export ou une livraison vers un DOM à un particulier s'y range parmi les opérations non soumises à la TVA en France, au taux 0 %.
   - Menus :
     - Le menu des relevés de caisse s'appelle « Ma caisse » pour qui tient une caisse sans voir les relevés de toute l'équipe, « Les caisses » pour les autres, qui y voient aussi les caisses encore ouvertes.
-    - Dans l'espace d'administration, la page « Les caisses » réunit, pour le propriétaire et chaque administrateur, les relevés et les caisses encore ouvertes de chaque magasin de sa portée où il voit les relevés de toute l'équipe.
+    - Dans l'espace d'administration, la page « Les caisses » réunit, pour le propriétaire et chaque administrateur, les relevés et les caisses encore ouvertes de chaque établissement de sa portée où il voit les relevés de toute l'équipe.
   - Journal des événements :
     - S'inscrivent : l'abandon d'une vente, chaque ligne retirée, chaque baisse du prix d'une ligne avant validation (du prix d'avant sa saisie au prix saisi), et chaque clôture du jour avec son numéro et ses totaux.
     - Les simples gestes d'écran (recherches, ajouts de lignes, ouvertures de fenêtres, chiffres en cours de frappe) ne s'y inscrivent pas.
   - Exercice :
-    - Le mois de fin d'exercice, réglage de la société (décembre par défaut), est verrouillé dès la première vente de l'un de ses magasins.
-    - La date de fin d'exercice est un même jour civil pour tous ses magasins, que chacun clôt à son minuit local ; une opération appartient à la journée, au mois et à l'exercice de son magasin.
-    - Seul un changement légal de la date de clôture, sur procès-verbal, modifie ensuite le mois de fin d'exercice, par la procédure de l'éditeur, journalisée dans chaque magasin, avec la date de fin de l'exercice en cours fixée par le procès-verbal, l'organe qui l'a décidée, la date de la décision et sa pièce (le nom d'un expert-comptable consulté étant facultatif), sans jamais toucher un exercice clos ni une archive, ni repousser une clôture obligatoire.
+    - Le mois de fin d'exercice, réglage de la société (décembre par défaut), est verrouillé dès la première vente de l'un de ses établissements.
+    - La date de fin d'exercice est un même jour civil pour tous ses établissements, que chacun clôt à son minuit local ; une opération appartient à la journée, au mois et à l'exercice de son établissement.
+    - Seul un changement légal de la date de clôture, sur procès-verbal, modifie ensuite le mois de fin d'exercice, par la procédure de l'éditeur, journalisée dans chaque établissement, avec la date de fin de l'exercice en cours fixée par le procès-verbal, l'organe qui l'a décidée, la date de la décision et sa pièce (le nom d'un expert-comptable consulté étant facultatif), sans jamais toucher un exercice clos ni une archive, ni repousser une clôture obligatoire.
     - La procédure n'accepte qu'un exercice raccourci, terminé le dernier jour d'un mois.
     - Une clôture d'exercice dont la date est déjà passée est rattrapée.
   - Documents :
     - Le PDF reproduit le document tel qu'émis ; une réimpression porte la mention « Duplicata » ; « Payé / Restant dû » reste visible sur la fiche.
   - Fermeture, réouverture, résiliation :
-    - À la fermeture d'un magasin, ses journées en attente sont clôturées et plus aucun ticket Z n'est produit tant qu'il est fermé ; à sa réouverture, sa caisse reprend au premier jour non clôturé, avec le même registre, les mêmes séries et les mêmes grands totaux.
-    - À la fermeture définitive d'un magasin (cessation, cession) : clôtures mensuelle et de l'exercice et archive signées finales. Une fermeture temporaire ne clôture que ses journées ; une réouverture après une cessation garde les clôtures finales déjà faites.
+    - À la fermeture d'un établissement, ses journées en attente sont clôturées et plus aucun ticket Z n'est produit tant qu'il est fermé ; à sa réouverture, sa caisse reprend au premier jour non clôturé, avec le même registre, les mêmes séries et les mêmes grands totaux.
+    - À la fermeture définitive d'un établissement (cessation, cession) : clôtures mensuelle et de l'exercice et archive signées finales. Une fermeture temporaire ne clôture que ses journées ; une réouverture après une cessation garde les clôtures finales déjà faites.
     - À la résiliation de la société : clôtures journalière, mensuelle et de l'exercice et archive signées finales, automatiques.
   - Conservation et effacements :
     - Les documents, registres, journaux des événements et le journal d'audit des opérations se conservent 10 ans, sans aucune purge, même après la résiliation.
@@ -69,5 +69,5 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
       - les vérifications d'une société, ses codes de courrier et les entrées d'audit de sa vérification (5 ans après la fin de la relation) ;
   - Mode d'entraînement de la caisse : aucun. La démonstration publique est une page à part, hors de PILIQI, qui n'enregistre rien (`demonstration.md`) ; le journal des événements n'écrit jamais de JET 100 ni 105.
   - Attestation :
-    - Une attestation de l'éditeur par magasin, même pour plusieurs magasins d'une même société.
+    - Une attestation de l'éditeur par établissement, même pour plusieurs établissements d'une même société.
     - Le volet 2 de chacune est signé par le représentant légal de la société ou son mandataire, dans l'application par le propriétaire qui a validé la société en saisissant le code du courrier recommandé envoyé au nom du représentant légal, ou à la main ; un propriétaire devenu propriétaire par transmission signe à la main.

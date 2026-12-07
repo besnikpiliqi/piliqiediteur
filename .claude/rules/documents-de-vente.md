@@ -15,7 +15,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
 
 - Documents de vente : une facture émise ne change plus jamais et se corrige par un avoir.
   - Le client (nom, adresse, identifiants) et son type sont figés à l'émission.
-  - Échéance = date d'émission + délai du client, sinon délai du magasin (30 jours, réglable).
+  - Échéance = date d'émission + délai du client, sinon délai de l'établissement (30 jours, réglable).
   - Une facture brouillon n'a pas de numéro : elle est numérotée à son émission. Un brouillon se modifie, et se supprime en entier d'un seul geste.
   - Date de la livraison ou de la prestation :
     - Une facture ou un ticket fait hors de la caisse la porte : un jour ou, pour une prestation de plusieurs jours, une période (« du … au … »).
@@ -23,16 +23,16 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - Une facture rectificative imprime toujours celle de la facture qu'elle rectifie, à défaut le jour de son émission.
     - Un devis peut noter une date prévue, qu'il imprime et que la facture tirée du devis reprend. Une facture qui remplace un ticket prendra la date du ticket.
   - Facture à un professionnel :
-    - Elle exige l'identité légale complète de la société : raison sociale, forme juridique, SIREN, immatriculation (RCS, RM ou mention de dispense), adresse du siège ou, pour un entrepreneur individuel, de l'entreprise, n° de TVA hors franchise, et capital social pour toute société commerciale (SARL, EURL, SAS, SASU, SA, SCA, SE, SNC, SCS et leurs variantes), ainsi que le SIRET et l'adresse du magasin. Les tickets restent possibles.
+    - Elle exige l'identité légale complète de la société : raison sociale, forme juridique, SIREN, immatriculation (RCS, RM ou mention de dispense), adresse du siège ou, pour un entrepreneur individuel, de l'entreprise, n° de TVA hors franchise, et capital social pour toute société commerciale (SARL, EURL, SAS, SASU, SA, SCA, SE, SNC, SCS et leurs variantes), ainsi que le SIRET et l'adresse de l'établissement. Les tickets restent possibles.
     - Elle porte les mentions réglables : pénalités de 3 fois le taux d'intérêt légal, indemnité forfaitaire de 40 €, pas d'escompte.
   - Identité imprimée :
-    - L'assurance professionnelle de la société (assureur ou garant avec son adresse, n° de contrat, couverture géographique) est facultative dans tous les types qui ont un magasin ; renseignée, elle s'imprime dans le pied des devis et des factures, tickets et avoirs compris, et se fige à l'émission.
+    - L'assurance professionnelle de la société (assureur ou garant avec son adresse, n° de contrat, couverture géographique) est facultative dans tous les types qui ont un établissement ; renseignée, elle s'imprime dans le pied des devis et des factures, tickets et avoirs compris, et se fige à l'émission.
     - Le capital social est imprimé quand il est renseigné, avec la mention « à capital variable » le cas échéant.
     - La dénomination d'un entrepreneur individuel, sans capital, porte la mention « EI », ajoutée automatiquement quand elle manque.
-    - L'adresse du siège n'est pas répétée quand elle est celle du magasin. Identité et adresses sont figées à l'émission.
+    - L'adresse du siège n'est pas répétée quand elle est celle de l'établissement. Identité et adresses sont figées à l'émission.
   - PDF d'une facture, d'un ticket, d'un avoir ou d'un devis :
     - Une vraie page A4 en portrait, jamais réduite, même pour une seule ligne.
-    - En tête, le magasin qui vend (nom, adresse, SIRET, coordonnées). Dans un pied fixé en bas de chaque page, avec « Page x sur y » : l'identité de la société, son assurance professionnelle quand elle est renseignée et toutes les mentions (catégorie de l'opération, option pour les débits, franchise ou exonération, pénalités, indemnité forfaitaire, escompte, conditions de paiement).
+    - En tête, l'établissement qui vend (nom, adresse, SIRET, coordonnées). Dans un pied fixé en bas de chaque page, avec « Page x sur y » : l'identité de la société, son assurance professionnelle quand elle est renseignée et toutes les mentions (catégorie de l'opération, option pour les débits, franchise ou exonération, pénalités, indemnité forfaitaire, escompte, conditions de paiement).
     - Chaque ligne porte la référence du produit, entière sur une seule ligne (« Service », en gris, pour un service) ; l'article passe à la ligne.
     - Modèle M6-b : sous l'en-tête, le client et les conditions (règlement, validité d'un devis, documents rectifiés par un avoir) dans deux blocs, puis « Détail des articles et prestations ».
     - Toute facture, tout avoir sur facture et tout devis à un professionnel, et toute vente sans TVA française, qui se paie hors taxe, montrent par ligne, dans l'ordre, la référence, l'article, la quantité, le PU HT, la remise (« — » sans remise), le taux de TVA et le total HT, sans PU TTC ni total TTC par ligne ; en petit sous l'article, le « PU HT exact » enregistré avec ses six décimales.
@@ -55,19 +55,19 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Réponse du client à un devis envoyé :
     - Par un lien secret propre à cet envoi, valable jusqu'à la fin de la validité du devis et caduc dès sa réponse, sa modification ou un nouvel envoi.
     - Il y lit le devis en entier, avec tout ce que son PDF imprime (sauf le « PU HT exact », que seul le PDF écrit), sans PDF, que l'e-mail d'envoi ne porte pas non plus.
-    - Il l'accepte en tapant son nom et en cochant « Bon pour accord », ou le refuse. Sa réponse est enregistrée une seule fois, avec ses traces, et le magasin en est prévenu.
+    - Il l'accepte en tapant son nom et en cochant « Bon pour accord », ou le refuse. Sa réponse est enregistrée une seule fois, avec ses traces, et l'établissement en est prévenu.
     - Un second envoi du formulaire d'acceptation ou de refus (double clic, formulaire renvoyé par le navigateur) montre encore la confirmation de l'acceptation ou « Votre refus est enregistré », jamais « Ce lien n'est plus valable ».
     - Après une acceptation, le même lien ne montre plus que « Devis accepté le … par … » et le PDF du devis signé, tant que le devis garde cette acceptation ; l'e-mail de confirmation porte ce PDF.
-    - Le cadre « Bon pour accord » du PDF d'un devis accepté en ligne porte le cachet « Accepté en ligne », la date et l'heure de l'acceptation, le nom tapé, la référence de l'acceptation (ACC-…, une série par magasin et par année) et le début de l'empreinte du devis accepté, jamais l'adresse IP ni le navigateur ; il reste vide pour tout autre devis (modèle D1).
+    - Le cadre « Bon pour accord » du PDF d'un devis accepté en ligne porte le cachet « Accepté en ligne », la date et l'heure de l'acceptation, le nom tapé, la référence de l'acceptation (ACC-…, une série par établissement et par année) et le début de l'empreinte du devis accepté, jamais l'adresse IP ni le navigateur ; il reste vide pour tout autre devis (modèle D1).
     - L'e-mail d'un envoi dont le lien ne vaut plus à son départ ne part pas ; l'envoi en échec dit sa vraie cause (lien retiré, remplacé par un envoi plus récent, devis accepté ou transformé, refusé ou expiré entre-temps).
     - À un particulier, la page du lien et l'e-mail de confirmation donnent son droit de rétractation de quatorze jours et le formulaire type, et la page recueille sa demande que la prestation commence avant la fin du délai, gardée avec son acceptation et au journal d'audit. Rien de tout cela pour un professionnel.
-    - La conversion en facture reste un geste du magasin.
+    - La conversion en facture reste un geste de l'établissement.
   - Devis de dépannage, réparation ou entretien à domicile (arrêté du 24 janvier 2017) :
-    - Un magasin peut cocher dans ses paramètres (« Factures et devis ») le réglage « Dépannage, réparation ou entretien à domicile », décoché par défaut, avec le prix d'un devis payant, vide pour un devis gratuit.
+    - Un établissement peut cocher dans ses paramètres (« Factures et devis ») le réglage « Dépannage, réparation ou entretien à domicile », décoché par défaut, avec le prix d'un devis payant, vide pour un devis gratuit.
     - Chaque devis à un particulier porte alors : le lieu de l'intervention, obligatoire et prérempli avec l'adresse du client (que celle d'un autre client choisi remplace tant que la personne n'a pas retapé le lieu) ; « Devis gratuit » ou « Devis payant : X € TTC » ; « Vous pouvez conserver les pièces remplacées. ». Les frais de déplacement vont sur une ligne à part.
     - Un devis marqué « signé chez le client » imprime aussi, sur une page à part, le droit de rétractation de quatorze jours et son formulaire.
     - Le lieu s'imprime une ligne par ligne saisie. La modification d'un brouillon enregistré avant que le réglage soit coché préremplit le lieu avec l'adresse du client.
-    - Le réglage et le prix se figent à l'envoi du devis, qui efface le lieu et la case « signé chez le client » d'un devis que le magasin envoie après avoir décoché le réglage (la fiche ne dit jamais ce que le PDF n'imprime pas).
+    - Le réglage et le prix se figent à l'envoi du devis, qui efface le lieu et la case « signé chez le client » d'un devis que l'établissement envoie après avoir décoché le réglage (la fiche ne dit jamais ce que le PDF n'imprime pas).
     - Rien de tout cela ne vaut pour un professionnel.
   - Transformation d'un devis accepté :
     - Un devis accepté se transforme en facture, une seule fois, par un compte autorisé à vendre. La facture reprend ses lignes et ses prix et porte « Établie d'après le devis n° … accepté le … » ; le devis reste, transformé et figé.

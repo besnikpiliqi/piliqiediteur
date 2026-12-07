@@ -9,14 +9,14 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
 
 ## Décisions de l'éditeur
 
-- Charges et TVA : une page « Charges » dans l'espace de la société, la même pour chaque client lié dans l'espace du cabinet et pour l'expert-comptable déclaré (à côté de son « Tableau de bord de la société »), et « Charges du magasin » pour un responsable, dans les sociétés « Commerce ou atelier » et « Services, sans vente d'articles », jamais un cabinet.
+- Charges et TVA : une page « Charges » dans l'espace de la société, la même pour chaque client lié dans l'espace du cabinet et pour l'expert-comptable déclaré (à côté de son « Tableau de bord de la société »), et « Charges de l'établissement » pour un responsable, dans les sociétés « Commerce ou atelier » et « Services, sans vente d'articles », jamais un cabinet.
   - Données et droits
-    - Les charges sont des données de la société (`BelongsToSociete`), de « Toute la société » ou d'un magasin (clé composée).
+    - Les charges sont des données de la société (`BelongsToSociete`), de « Toute la société » ou d'un établissement (clé composée).
     - Le propriétaire voit tout, ajoute, saisit et corrige avant la validation.
     - Le propriétaire ne valide que quand aucun comptable ne valide les charges de sa société (ni lien actif avec un cabinet vérifié, ni déclaration d'expert-comptable avec un compte actif, qui ont « Charges : voir, ajouter, saisir et valider ») ; sa validation est « validée par le propriétaire ».
     - L'administrateur et le responsable à qui le propriétaire coche « Charges : ajouter » déposent et saisissent dans leur portée, sans jamais valider.
-    - Le cabinet lié (son propriétaire et le collaborateur à qui le client est confié) et l'expert-comptable déclaré ont par défaut « Charges : voir, ajouter, saisir et valider », que le client retire à son gré ; ils voient, ajoutent, valident, corrigent et renvoient au client les charges de « Toute la société » et des magasins qu'il leur ouvre ; une charge qu'ils ajoutent avec ses chiffres et sa pièce naît validée.
-    - Les vendeurs et les observateurs n'ont rien ; un responsable ne voit jamais les charges de « Toute la société » ni d'un autre magasin.
+    - Le cabinet lié (son propriétaire et le collaborateur à qui le client est confié) et l'expert-comptable déclaré ont par défaut « Charges : voir, ajouter, saisir et valider », que le client retire à son gré ; ils voient, ajoutent, valident, corrigent et renvoient au client les charges de « Toute la société » et des établissements qu'il leur ouvre ; une charge qu'ils ajoutent avec ses chiffres et sa pièce naît validée.
+    - Les vendeurs et les observateurs n'ont rien ; un responsable ne voit jamais les charges de « Toute la société » ni d'un autre établissement.
   - Page des charges
     - Elle montre d'abord un tableau « type de charge × mois » : une case par charge, son état (✓ validée, ! à valider, ◦ pièce sans chiffres, ↩ renvoyée), le nombre et l'état le moins avancé quand il y en a plusieurs ; un clic filtre la liste.
     - Un type sans charge de l'année n'a pas de ligne, sauf les types de la liste de PILIQI que la société coche « habituels » (le loyer et l'électricité par défaut).
@@ -24,8 +24,8 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Fenêtre « Ajouter une charge »
     - La pièce (PDF, JPEG, PNG) est contrôlée comme une pièce du fournisseur, facultative au dépôt, obligatoire pour valider : une TVA ne se déduit pas sans pièce.
     - Le type : la liste de PILIQI, que la société complète de ses types, par son propriétaire ou l'administrateur coché, jamais par le comptable, qui ne touche pas non plus aux types « habituels », réglages de la société ; un type qu'aucune charge ne porte se supprime, un type qui sert s'archive.
-    - Le fournisseur : texte libre ou un fournisseur de la société, sans fiche nouvelle ; une société sans magasin n'a que le texte libre.
-    - Le n° et la date de la pièce, la date de paiement, le magasin, l'autoliquidation d'un fournisseur établi hors de France, une note.
+    - Le fournisseur : texte libre ou un fournisseur de la société, sans fiche nouvelle ; une société sans établissement n'a que le texte libre.
+    - Le n° et la date de la pièce, la date de paiement, l'établissement, l'autoliquidation d'un fournisseur établi hors de France, une note.
     - Le mois de TVA est proposé, et suivi en direct tant que personne ne l'a changé, fixé par qui valide ; le client le voit sans l'écrire, comme la TVA déductible proposée de chaque ligne.
     - Une ligne par taux (20 %, 10 %, 8,5 %, 5,5 %, 2,1 %, 0 % ou sans TVA) : la TVA (HT × taux, arrondie une fois) et le TTC se calculent depuis le HT, se recopient de la pièce à un centime près sans question, au-delà après une confirmation qui marque la ligne « TVA à vérifier ».
     - La fenêtre dit si une charge du même type est déjà saisie pour ce mois.
@@ -38,7 +38,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - Une société révoquée ou close ne fait plus que les consulter ; une société suspendue ou résiliée les dépose et les fait valider encore.
   - « À faire »
     - Le comptable a « N charges à valider », pièces sans chiffres comprises, qu'il saisit avant de les valider (« dont M pièces sans chiffres à saisir ») ; la vue « À valider » de la page les montre aussi ; au tableau de bord du cabinet, une colonne « Charges » par client, qui mène à sa page ; sur « Tableau de bord de la société » de l'expert-comptable déclaré.
-    - Le propriétaire et l'administrateur coché, dans l'espace de la société, et le responsable coché, dans son magasin, ont « N charges renvoyées par votre comptable ».
+    - Le propriétaire et l'administrateur coché, dans l'espace de la société, et le responsable coché, dans son établissement, ont « N charges renvoyées par votre comptable ».
     - Le propriétaire sans comptable a « N charges à valider ».
     - Chaque ligne mène à la liste filtrée.
   - Propositions, que le comptable corrige toujours
@@ -46,7 +46,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - Le mois de TVA proposé est celui de la pièce pour des biens (fournitures, carburant, véhicule, cadeaux, eau) ; pour des services (loyer, électricité et gaz, téléphone, honoraires, entretien…), celui du paiement s'il est saisi, sinon celui de la pièce, « à confirmer au paiement ».
     - Un fournisseur établi hors de France est autoliquidé : la TVA de la ligne, saisie HT au taux choisi, est à la fois due et déductible, sans effet sur la TVA à payer.
   - TVA à payer d'un mois
-    - `TvaDeLaPeriode` : chaque vente et chaque achat dans le mois de son magasin, chaque charge dans son mois de TVA, en centimes additionnés dans le code.
+    - `TvaDeLaPeriode` : chaque vente et chaque achat dans le mois de son établissement, chaque charge dans son mois de TVA, en centimes additionnés dans le code.
     - Réelle : TVA collectée des ventes nettes des avoirs et de l'autoliquidation des charges validées, moins la TVA déductible des achats de marchandises et des charges validées.
     - Estimée : avec aussi les charges à valider.
     - Aucune TVA ne s'affiche en franchise en base (ni carte, ni graphique, ni tableau, ni message, pas même zéro) ni avant le choix du régime.
@@ -57,7 +57,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - L'estimation d'une période se montre dès qu'elle change son résultat, par ses charges à valider ou par le crédit estimé qu'une période d'avant lui reporte, jamais pour la période déclarée qui sert de point de départ.
     - La chaîne part de la période de l'arrivée de la société dans PILIQI (le jour de sa création), quelle que soit la période affichée, et se calcule à chaque affichage, rien n'étant gardé d'autre que les déclarations.
     - Au trimestriel, le résultat d'un trimestre compte toujours ses trois mois (ceux déjà commencés pour le trimestre en cours), quel que soit le mois choisi ou la fin de la période affichée.
-    - Le report du crédit ne se montre que sur une TVA qui compte toute la société (tous ses magasins, et ses charges de « Toute la société »), jamais dans le panneau d'un magasin ni sur un seul magasin choisi, qui disent « sans le report du crédit de TVA ».
+    - Le report du crédit ne se montre que sur une TVA qui compte toute la société (tous ses établissements, et ses charges de « Toute la société »), jamais dans le panneau d'un établissement ni sur un seul établissement choisi, qui disent « sans le report du crédit de TVA ».
     - Les remboursements de crédit demandés n'y sont pas, ce que dit une phrase grise.
   - Crédit de TVA de départ
     - La société indique le crédit de TVA de l'une de ses déclarations déposées, pour une période de son choix depuis celle de son arrivée, une fois cette période terminée : son solde, négatif pour un crédit, 0 € sans crédit.
@@ -70,23 +70,23 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - Chaque geste porte son jeton de demande répétée et s'inscrit au journal d'audit de la société (catégorie « opérations », anciennes et nouvelles valeurs) ; une déclaration ne s'efface jamais (la base le garantit).
     - Une société révoquée ou close ne fait plus que les consulter, et rien ne lui demande plus d'en indiquer une.
     - Une société membre d'un assujetti unique n'en a pas, le représentant du groupe déclarant sa TVA (la base le refuse aussi).
-    - Le sort de la période de l'arrivée, commencée avant PILIQI, attend la décision de l'éditeur (`CreditsDeTva::premierePeriode()`, son seul point d'entrée).
+    - La période de l'arrivée, commencée avant PILIQI : la page TVA estime la seule part passée dans PILIQI, marquée « partielle », et dit que la société et son comptable complètent le reste hors de PILIQI (décision du 07/12/2026).
   - Message de la TVA
     - États : régime à choisir ; crédit en attente de sa première déclaration possible, à indiquer, à vérifier, non vérifié ou vérifié.
     - Il se lit au tableau de bord de la société, sur la page d'un client dans l'espace du cabinet, sur « Tableau de bord de la société » de l'expert-comptable déclaré et sous la TVA de la page des charges.
-    - Il montre le montant du crédit seulement à qui peut l'indiquer ou voit la TVA de toute la société ; à qui ne voit que la carte de la TVA (un administrateur ou un comptable à qui il manque un magasin ou les charges), il se montre sans le montant ni le bouton.
+    - Il montre le montant du crédit seulement à qui peut l'indiquer ou voit la TVA de toute la société ; à qui ne voit que la carte de la TVA (un administrateur ou un comptable à qui il manque un établissement ou les charges), il se montre sans le montant ni le bouton.
     - Il parle du côté de la société (« votre ») ou de son comptable (« la société »).
-    - Le bloc du crédit, avec ses déclarations, leurs gestes, leurs auteurs et leurs dates, est sur la page des charges, jamais dans un magasin.
+    - Le bloc du crédit, avec ses déclarations, leurs gestes, leurs auteurs et leurs dates, est sur la page des charges, jamais dans un établissement.
     - L'étape « Votre TVA avant PILIQI : avez-vous un crédit de TVA ? » de la liste du propriétaire et les lignes de son « À faire » le rappellent.
     - Le comptable a « Crédit de TVA de départ à vérifier » dans le sien (tableau de bord du cabinet, colonne du client, et page de l'expert-comptable déclaré).
   - Tableau de bord et page des charges
     - Au tableau de bord, la carte de la TVA montre la réelle et, dessous, « estimation avec les charges à valider » ; son graphique ajoute la TVA déductible des charges et l'estimation en pointillés, pour qui voit les charges ; sinon ils gardent le calcul des ventes et des achats et disent « sans les charges ».
-    - Chaque TVA ne compte que les charges des magasins qu'elle compte, et celles de « Toute la société » seulement quand elle compte tous les magasins de la personne, sinon elle le dit.
+    - Chaque TVA ne compte que les charges des établissements qu'elle compte, et celles de « Toute la société » seulement quand elle compte tous les établissements de la personne, sinon elle le dit.
     - La page des charges montre aussi, sous son tableau, la TVA du mois choisi (collectée, déductible des achats et des charges validées, à payer réelle et estimée, puis le report du crédit de sa période) telle que le tableau de bord de la personne la compte, ou, pour qui ne voit pas les graphiques, la TVA déductible de ses seules charges.
   - Téléchargement de l'état des charges
     - Un bouton « Télécharger », à droite des filtres de la page des charges, donne l'état des charges (modèle E3) en PDF ou en Excel, avec les filtres de la page et seulement les charges qu'elle montre à la personne, lues par les mêmes requêtes.
     - PDF, A4 à l'horizontale : le tableau « type de charge × mois » avec la pastille colorée et le TTC de chaque case, la liste des charges de la vue, la TVA de chaque mois telle que la page la compte, avec le report du crédit quand elle le montre, et la mention « document de travail, n'est pas une déclaration de TVA ».
     - Excel, trois feuilles (tableau, liste des charges, TVA par mois) : montants en vrais nombres, aucune formule, un texte qui commencerait comme une formule précédé d'une apostrophe.
-    - Il se sert en pièce jointe et s'inscrit au journal d'audit de la société (période, vue, magasin, format, jamais son contenu).
+    - Il se sert en pièce jointe et s'inscrit au journal d'audit de la société (période, vue, établissement, format, jamais son contenu).
     - Le droit est celui de voir la page, sans l'autorisation « télécharger les documents par période », puisqu'il ne contient aucun document.
   - L'état de TVA officiel reste à l'étape 5.

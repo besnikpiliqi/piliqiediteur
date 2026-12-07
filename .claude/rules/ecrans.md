@@ -22,7 +22,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Le champ en cours de frappe n'est jamais réécrit ; les champs voisins se calculent en direct.
   - Un geste d'écran qui ne change que l'affichage de données déjà présentes dans la page (choisir un mois, déplier, replier, ouvrir « Voir les chiffres ») n'appelle jamais le serveur ni la base : la page contient déjà ce qu'il montre.
   - Un geste qui change une préférence retenue en base sans changer ce que la page contient (le type d'un graphique, « Monter », « Descendre », la croix, « Classer par », le menu « Afficher : » de la carte « Écart des prix d'achat ») change l'écran aussitôt, sans attendre le serveur, qui le retient ensuite en arrière-plan sans redessiner ni recalculer la page ; si cet enregistrement échoue, l'écran revient à ce qui était enregistré avec une alerte claire.
-  - Seuls les gestes qui changent ce que la page contient (période, magasin, comparaison, graphique ajouté) attendent le serveur.
+  - Seuls les gestes qui changent ce que la page contient (période, établissement, comparaison, graphique ajouté) attendent le serveur.
   - Après chaque enregistrement, l'écran revient à la liste de la ressource.
   - Les quantités s'affichent et se saisissent entières (« 2 », jamais « 2.000 »).
   - Tout numéro de document affiché ouvre sa fiche d'un clic pour qui peut le voir ; les autres en lisent le numéro, sans lien.

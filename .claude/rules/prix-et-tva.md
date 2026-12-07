@@ -21,17 +21,17 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
 
 - Prix et TVA des ventes : seul le prix de vente TTC est un prix arrondi, une seule fois, quand la facture d'achat ou l'inventaire d'ouverture enregistre le produit.
   - Arrondi du prix de vente
-    - Le barème du magasin (Paramètres, « Prix de vente ») peut ramener ce prix à un prix rond, selon la formule que le magasin choisit quand il coche « Arrondir le prix de vente », décochée au départ : un prix en 9 (la dizaine d'euros la plus proche, moins 1 €), l'euro le plus proche ou le multiple de 5 € le plus proche.
+    - Le barème de l'établissement (Paramètres, « Prix de vente ») peut ramener ce prix à un prix rond, selon la formule que l'établissement choisit quand il coche « Arrondir le prix de vente », décochée au départ : un prix en 9 (la dizaine d'euros la plus proche, moins 1 €), l'euro le plus proche ou le multiple de 5 € le plus proche.
     - La formule se calcule sur le prix exact (le prix d'achat au dix-millième plus le bénéfice, fois 1 + TVA), jamais sur le prix déjà arrondi au centime ; le milieu monte.
     - Un prix qui deviendrait 0 € (pour un prix en 9, un prix sous 5 €) reste tel quel.
   - Taux de TVA
-    - Le taux de TVA se saisit librement, 20 % par défaut (8,5 % pour un magasin dont le territoire est la Guadeloupe, la Martinique ou La Réunion).
+    - Le taux de TVA se saisit librement, 20 % par défaut (8,5 % pour un établissement dont le territoire est la Guadeloupe, la Martinique ou La Réunion).
     - Une ligne de produit prend le taux de sa fiche.
   - Remises et prix dérogatoires
     - Accorder une remise, fixer le prix d'un service (son prix de référence au catalogue comme celui d'une ligne) et fixer le prix d'une ligne de produit différent de sa fiche exigent l'autorisation « accorder des remises et fixer le prix d'un service ».
-    - Les responsables du magasin et le propriétaire l'ont toujours (le propriétaire, qui ne vend pas, pour le prix de référence d'un service et les lignes d'un devis).
+    - Les responsables de l'établissement et le propriétaire l'ont toujours (le propriétaire, qui ne vend pas, pour le prix de référence d'un service et les lignes d'un devis).
     - Elle est précochée pour les administrateurs, pour qui elle ne vaut sur une ligne de ticket ou de facture que si le propriétaire leur a aussi coché la vente.
-    - Elle n'est jamais précochée pour les vendeurs et les observateurs, à qui le propriétaire ou un responsable du magasin peut la cocher ; un cabinet lié ne l'a jamais.
+    - Elle n'est jamais précochée pour les vendeurs et les observateurs, à qui le propriétaire ou un responsable de l'établissement peut la cocher ; un cabinet lié ne l'a jamais.
     - Changer le produit, la quantité ou le prix d'une ligne qui porte une remise ou un prix dérogatoire exige la même autorisation.
     - Sans elle, une ligne de produit prend le PU TTC de sa fiche, une ligne de service le prix de référence de sa fiche, et un service sans prix de référence ne se vend pas.
   - Calcul d'une vente
@@ -67,7 +67,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - Faute d'assez de lignes rendues en partie qui puissent recevoir un centime (un avoir qui ne rend que des lignes entières, par exemple), l'avoir garde les montants de ses lignes, leurs écarts s'additionnent, et la TVA d'un taux peut s'écarter de plusieurs centimes de celle de son TTC (9 articles différents à 25,00 € TTC à 20 %, dont les trois premiers ont reçu le centime à la vente, rendus en entier : 62,52 € HT et 12,48 € de TVA pour 75,00 €, dont la TVA est 12,50 €).
   - Ventes exonérées et franchise
     - Une vente exonérée (export, livraison vers un DOM, livraison intracommunautaire) se paie au prix hors taxe, calculé de la même façon, sans TVA.
-    - Un magasin en franchise en base vend à 0 % au même prix TTC, avec la mention « TVA non applicable, art. 293 B du CGI ».
+    - Un établissement en franchise en base vend à 0 % au même prix TTC, avec la mention « TVA non applicable, art. 293 B du CGI ».
   - Achats
     - Un achat garde les montants qu'écrit la facture du fournisseur, seule TVA déductible : son PU HT s'enregistre avec au plus six décimales et s'affiche tel qu'il est enregistré, comme le coût unitaire d'un inventaire d'ouverture.
     - PILIQI propose le HT de chaque ligne (quantité × PU HT, remise déduite, arrondi une fois) et la TVA de chaque taux (total HT du taux × taux, arrondi une fois) ; la personne les remplace par ceux de la facture.
@@ -82,14 +82,14 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
 
 - Ventes hors de France : dans une société de services, qui n'a pas d'articles, seules les natures qui ne portent pas sur des biens sont proposées et acceptées, et ni preuve d'export ou de livraison ni bordereau de détaxe n'y existe.
   - Natures d'opération
-    - La nature d'opération de la facture (vente en France, export hors UE expédié par le magasin, livraison vers un DOM, livraison intracommunautaire à un professionnel, prestation à un professionnel de l'UE en autoliquidation, prestation à un professionnel hors UE) n'exonère que si toutes ses conditions sont réunies, dont un n° de TVA de l'UE valide sur VIES le jour même, consultation conservée.
+    - La nature d'opération de la facture (vente en France, export hors UE expédié par l'établissement, livraison vers un DOM, livraison intracommunautaire à un professionnel, prestation à un professionnel de l'UE en autoliquidation, prestation à un professionnel hors UE) n'exonère que si toutes ses conditions sont réunies, dont un n° de TVA de l'UE valide sur VIES le jour même, consultation conservée.
     - Sinon la vente reste à la TVA française.
   - Preuves d'export et de livraison
     - Les références des preuves d'export et de livraison sont enregistrées sur la facture, et celles qui manquent sont rappelées.
-    - Une vente hors de l'Union européenne sans sa preuve de douane (MRN ou CN23) est en orange dans l'« À faire » jusqu'au 30e jour après la date de la facture, puis en rouge à partir du 31e, en jours du calendrier du magasin ; c'est un rappel interne, qu'aucun délai légal n'impose.
+    - Une vente hors de l'Union européenne sans sa preuve de douane (MRN ou CN23) est en orange dans l'« À faire » jusqu'au 30e jour après la date de la facture, puis en rouge à partir du 31e, en jours du calendrier de l'établissement ; c'est un rappel interne, qu'aucun délai légal n'impose.
     - Sans preuve de sortie 150 jours après la vente, une vente exonérée se régularise par un avoir sans retour en stock et une facture à la TVA française au même prix TTC, sauf si le client accepte de payer la TVA en plus.
     - Noter ces preuves, comme le n° du bordereau de détaxe, exige l'autorisation « noter les preuves d'exonération et les bordereaux de détaxe ».
-    - Le propriétaire et les responsables du magasin l'ont toujours ; elle est précochée pour les vendeurs et les administrateurs, jamais pour les observateurs, à qui le propriétaire ou un responsable du magasin peut la cocher ; un cabinet lié ne l'a jamais.
+    - Le propriétaire et les responsables de l'établissement l'ont toujours ; elle est précochée pour les vendeurs et les administrateurs, jamais pour les observateurs, à qui le propriétaire ou un responsable de l'établissement peut la cocher ; un cabinet lié ne l'a jamais.
   - Détaxe
     - Le ticket reste à la TVA française ; on note le n° du bordereau.
     - La TVA n'est régularisée qu'après le visa, dont la date se note sur la fiche du ticket par qui note les bordereaux, une fois par bordereau, inscrite au journal d'audit.

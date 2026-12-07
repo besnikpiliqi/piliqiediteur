@@ -6,51 +6,55 @@ paths:
   - "tests/Feature/Societe/**"
   - "tests/Feature/Tenancy/**"
   - "tests/Feature/Editeur/**"
-  - "**/*{Societe,Magasin,Siren,Siret,Sirene,Inpi,Courrier,Inscription,Verification,Etablissement,Cession,Fermeture,Reouverture,TypeActivite,Regime,Editeur}*"
-  - "**/*{Societe,Magasin,Siren,Siret,Sirene,Inpi,Courrier,Inscription,Verification,Etablissement,Cession,Fermeture,Reouverture,TypeActivite,Regime,Editeur}*/**"
+  - "**/*{Societe,Etablissement,Siren,Siret,Sirene,Inpi,Courrier,Inscription,Verification,Etablissement,Cession,Fermeture,Reouverture,TypeActivite,Regime,Editeur}*"
+  - "**/*{Societe,Etablissement,Siren,Siret,Sirene,Inpi,Courrier,Inscription,Verification,Etablissement,Cession,Fermeture,Reouverture,TypeActivite,Regime,Editeur}*/**"
 ---
-# Société et magasins
+# Société et établissements
 
 Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce thème s'ajoute ici, courte et claire, sans la discussion qui l'a amenée.
 
 ## Décisions de l'éditeur
 
-- Société ou magasin suspendu, fermé, résilié ou révoqué : lecture seule (consultation et téléchargements), plus aucune vente ni aucun e-mail aux clients.
+- Société ou établissement suspendu, fermé, résilié ou révoqué : lecture seule (consultation et téléchargements), plus aucune vente ni aucun e-mail aux clients.
   - Clôtures, statuts, déclarations et preuves d'exonération (preuves d'export ou de livraison, n° du bordereau de détaxe et date de son visa, notés par qui a l'autorisation de les noter) continuent jusqu'au bout : ces obligations survivent à la suspension, à la fermeture et à la résiliation.
-  - Une société suspendue ou résiliée met tous ses magasins en lecture seule ; son espace d'administration reste consultable et son équipe gérable.
-  - La société ferme elle-même un magasin et le rouvre elle-même (propriétaire ou administrateur autorisé, mot de passe redemandé), après le contrôle de son établissement au répertoire Sirene, même avant la validation de la société ; le magasin rouvert n'a alors aucune période d'activité tant qu'elle n'est pas validée. Une réouverture ne lève jamais une suspension décidée par l'éditeur.
-  - Seul le propriétaire cède un magasin (nom du magasin retapé, mot de passe redemandé), une fois la société validée (avant, il se ferme pour cessation), qu'il soit ouvert ou déjà fermé, temporairement ou pour cessation, sans le rouvrir ni le recontrôler au répertoire Sirene. Un magasin cédé ne se rouvre jamais.
-  - Une société et un magasin ne se suppriment jamais. Un SIRET réservé par un magasin d'une société validée ne sert jamais à un autre magasin, sauf libération par la procédure de l'éditeur d'un SIRET saisi par erreur ou usurpé, ou d'un magasin dont le territoire a été mal lu au répertoire.
+  - Une société suspendue ou résiliée met tous ses établissements en lecture seule ; son espace d'administration reste consultable et son équipe gérable.
+  - La société ferme elle-même un établissement et le rouvre elle-même (propriétaire ou administrateur autorisé, mot de passe redemandé), après le contrôle de son établissement au répertoire Sirene, même avant la validation de la société ; l'établissement rouvert n'a alors aucune période d'activité tant qu'elle n'est pas validée. Une réouverture ne lève jamais une suspension décidée par l'éditeur.
+  - Seul le propriétaire cède un établissement (nom de l'établissement retapé, mot de passe redemandé), une fois la société validée (avant, il se ferme pour cessation), qu'il soit ouvert ou déjà fermé, temporairement ou pour cessation, sans le rouvrir ni le recontrôler au répertoire Sirene. Un établissement cédé ne se rouvre jamais.
+  - Une société et un établissement ne se suppriment jamais. Un SIRET réservé par un établissement d'une société validée ne sert jamais à un autre établissement, sauf libération par la procédure de l'éditeur d'un SIRET saisi par erreur ou usurpé, ou d'un établissement dont le territoire a été mal lu au répertoire.
 
-- Société et établissements : chaque société (un SIREN, un seul compte PILIQI) s'inscrit avec son seul propriétaire, sans magasin.
-  - Création des magasins :
-    - Ils se créent dans l'espace d'administration de la société, par le propriétaire ou un administrateur autorisé ayant accès à tous les magasins, avec le SIREN de la société, que personne ne remplace : on ne saisit que le NIC.
-    - Le SIRET, à clé de contrôle valide, actif et rattaché à ce SIREN au répertoire Sirene, n'est jamais celui d'un autre magasin ; un établissement fermé ou inconnu au répertoire est refusé.
+- Établissements, toutes les entreprises de France (décision du 07/12/2026) :
+  - PILIQI parle d'établissements, jamais de magasins, partout : un établissement est un SIRET de la société (boutique, atelier, bureau, cabinet, hôtel, restaurant ou domicile du dirigeant).
+  - Toute société, quel que soit son métier, fait tout dans ses établissements (vendre, facturer, encaisser, acheter, suivre son stock s'il en a), selon son type d'activité.
+  - Les types d'activité couvrent toutes les entreprises de France ; leur liste et ce que chacun ouvre s'écrivent d'après l'étude en cours, dans la maquette, puis ici.
+- Société et établissements : chaque société (un SIREN, un seul compte PILIQI) s'inscrit avec son seul propriétaire, sans établissement.
+  - Création des établissements :
+    - Ils se créent dans l'espace d'administration de la société, par le propriétaire ou un administrateur autorisé ayant accès à tous les établissements, avec le SIREN de la société, que personne ne remplace : on ne saisit que le NIC.
+    - Le SIRET, à clé de contrôle valide, actif et rattaché à ce SIREN au répertoire Sirene, n'est jamais celui d'un autre établissement ; un établissement fermé ou inconnu au répertoire est refusé.
     - À la création, PILIQI propose la liste des établissements actifs du SIREN lue au répertoire Sirene ; choisir un établissement préremplit son NIC, son nom et son adresse et propose un code ; la saisie du NIC reste possible.
-    - Aucun magasin ne rejoint une société par la saisie d'un SIREN.
-  - Une société sans magasin ne vend rien et n'est jamais facturée (étape 12), hors un cabinet d'expertise comptable, dont l'abonnement se décide à l'étape 12.
+    - Aucun établissement ne rejoint une société par la saisie d'un SIREN.
+  - Une société sans établissement ne vend rien et n'est jamais facturée (étape 12), hors un cabinet d'expertise comptable, dont l'abonnement se décide à l'étape 12.
   - Une société membre d'un assujetti unique (groupe TVA, art. 256 C du CGI) le coche dans ses réglages fiscaux communs ; PILIQI refuse alors toute opération commerciale réelle (ticket, facture, avoir, encaissement, devis numéroté), et la page d'inscription le dit.
   - Régime de TVA obligatoire :
     - Tant que le régime de TVA de la société n'est pas choisi, PILIQI refuse de même toute opération commerciale réelle, la base aussi, avec « Choisissez d'abord le régime de TVA de la société dans ses paramètres fiscaux. » pour le propriétaire et l'administrateur qui peut les modifier, « Le régime de TVA de la société n'est pas encore choisi : demandez-le au propriétaire. » pour les autres.
-    - L'« À faire » de l'espace de la société et celui de chaque magasin, et la liste d'étapes du propriétaire, avant le premier magasin, le demandent, jamais dans une société en lecture seule, qui ne le choisit plus.
+    - L'« À faire » de l'espace de la société et celui de chaque établissement, et la liste d'étapes du propriétaire, avant le premier établissement, le demandent, jamais dans une société en lecture seule, qui ne le choisit plus.
     - Une fois choisi, il ne redevient jamais vide.
-  - Au trimestriel, quand le chiffre d'affaires HT de l'année civile en cours de tous ses magasins, ventes nettes des avoirs, dépasse 1 100 000 €, l'« À faire » de l'espace de la société le dit une fois par année au propriétaire et à l'administrateur qui peut modifier les réglages fiscaux, sans aucun montant et en disant que PILIQI ne voit ni les acquisitions taxables ni les ventes faites hors de PILIQI, avec « Ouvrir les réglages fiscaux » et « C'est vérifié », inscrit au journal d'audit ; rien ne se bloque.
+  - Au trimestriel, quand le chiffre d'affaires HT de l'année civile en cours de tous ses établissements, ventes nettes des avoirs, dépasse 1 100 000 €, l'« À faire » de l'espace de la société le dit une fois par année au propriétaire et à l'administrateur qui peut modifier les réglages fiscaux, sans aucun montant et en disant que PILIQI ne voit ni les acquisitions taxables ni les ventes faites hors de PILIQI, avec « Ouvrir les réglages fiscaux » et « C'est vérifié », inscrit au journal d'audit ; rien ne se bloque.
   - Identité et réglages communs :
     - La société porte l'identité légale (raison sociale, forme juridique — SARL, EURL, SAS, SASU, SA, SCA, SE, SNC, SCS, entrepreneur individuel, micro-entrepreneur compris, ou autre —, capital social, SIREN, immatriculation, adresse du siège ou, pour un entrepreneur individuel, de l'entreprise, n° de TVA).
     - Elle porte aussi les réglages fiscaux communs : régime de TVA (réel normal, déclaration mensuelle ou trimestrielle (CA3), ou franchise en base ; le régime simplifié n'existe plus depuis le 1er janvier 2027 (loi n° 2025-127 du 14/02/2025, art. 38) et est retiré de PILIQI sans transition), option pour les débits, mois de fin d'exercice.
-    - Chaque changement d'un réglage qui touche la conformité s'inscrit au journal des événements de chacun de ses magasins.
-  - Magasins :
+    - Chaque changement d'un réglage qui touche la conformité s'inscrit au journal des événements de chacun de ses établissements.
+  - Établissements :
     - Chacun garde sa caisse, ses stocks, ses ventes, ses factures, ses clients, ses produits, son équipe et ses paramètres locaux (coordonnées, références d'acheteur, barème, relances, échéance et mentions des factures) ; les fournisseurs sont ceux de la société (voir « Clients, produits, fournisseurs ») ; aucun n'a de privilège sur les autres, un établissement principal peut seulement être indiqué.
     - Il a un code court, unique dans la société, définitif dès son premier document, inséré dans tous ses numéros (FAC-LYON1-2026-000001).
-    - Un retour ou un paiement se fait dans le magasin qui a vendu ; aucun transfert de marchandises entre magasins.
+    - Un retour ou un paiement se fait dans l'établissement qui a vendu ; aucun transfert de marchandises entre établissements.
   - SIREN : il ne change jamais.
     - Une inscription faite sous un SIREN erroné se clôt faute de code, ce qui libère ce SIREN.
     - Une erreur ou une usurpation de SIREN d'une société validée ne se traite que par la procédure exceptionnelle de l'éditeur (justificatifs, traçabilité, examen des documents concernés), qui ne modifie ni ne supprime aucun document émis : un avoir ou une facture rectificative n'est émis que si la situation juridique et fiscale l'exige, sans mouvement de stock artificiel ni encaissement ou paiement compté deux fois.
     - Cet avoir de régularisation se fait comme tout avoir et reprend l'émetteur figé de la facture d'origine (l'ancien SIREN), avec la mention « Avoir de régularisation émis après correction de l'identité du vendeur (SIREN correct : Y) ».
-    - La facture rectificative, émise par un compte autorisé à vendre dans le magasin, jamais par le propriétaire, porte le nouveau SIREN ; le crédit de l'avoir est réservé à la facture qu'il régularise, puis à sa rectificative, qui ne s'émet qu'après lui, le reçoit dans la transaction signée de son émission et imprime la date de la livraison ou de la prestation d'origine.
+    - La facture rectificative, émise par un compte autorisé à vendre dans l'établissement, jamais par le propriétaire, porte le nouveau SIREN ; le crédit de l'avoir est réservé à la facture qu'il régularise, puis à sa rectificative, qui ne s'émet qu'après lui, le reçoit dans la transaction signée de son émission et imprime la date de la livraison ou de la prestation d'origine.
     - La contre-passation d'un paiement de la facture régularisée reporte sur elle ce que la rectificative avait reçu de cet avoir, le dû se rouvrant sur la rectificative ; une facture régularisée ne se relance jamais, ni à la main ni d'elle-même.
-  - Un changement de SIRET (déménagement) se fait par la société, contrôlé au répertoire Sirene, prend effet le jour même, garde le même magasin et son historique, et l'ancien SIRET reste réservé. Un déménagement qui change le territoire du magasin (métropole, Corse ou un département d'outre-mer), donc son taux de TVA, son heure ou son département, passe par un nouveau magasin.
-  - Une activité reprise par une autre société s'ouvre dans le compte de celle-ci, qui saisit ou importe son catalogue et fait un inventaire d'ouverture. Le magasin cédé est fermé pour cession, ou passe à la cession s'il était déjà fermé ; son stock sort au coût moyen, journalisé, et cette valeur hors taxe est remise au propriétaire pour la rapprocher du prix de cession ; rien d'autre ne suit, et ni les factures, ni les paiements, ni les archives de la société d'origine ne bougent.
+  - Un changement de SIRET (déménagement) se fait par la société, contrôlé au répertoire Sirene, prend effet le jour même, garde le même établissement et son historique, et l'ancien SIRET reste réservé. Un déménagement qui change le territoire de l'établissement (métropole, Corse ou un département d'outre-mer), donc son taux de TVA, son heure ou son département, passe par un nouvel établissement.
+  - Une activité reprise par une autre société s'ouvre dans le compte de celle-ci, qui saisit ou importe son catalogue et fait un inventaire d'ouverture. L'établissement cédé est fermé pour cession, ou passe à la cession s'il était déjà fermé ; son stock sort au coût moyen, journalisé, et cette valeur hors taxe est remise au propriétaire pour la rapprocher du prix de cession ; rien d'autre ne suit, et ni les factures, ni les paiements, ni les archives de la société d'origine ne bougent.
 
 - Vérification de la société : un SIREN n'appartient qu'à une seule société dans tout PILIQI.
   - Une société s'inscrit avec son SIREN, son type d'activité et l'adresse e-mail et le mot de passe de son propriétaire, rien de plus.
@@ -71,13 +75,13 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Clôture de l'inscription :
     - Sans code au bout de 30 jours, ou par la procédure de l'éditeur, pour un refus ou pour un type d'activité choisi par erreur, à la demande de son propriétaire, l'inscription est close et le SIREN libéré.
     - L'adresse de son propriétaire cesse alors d'être une adresse de connexion, ce qu'un e-mail sans l'identifiant annonce à cette adresse : ce compte ne se connecte plus qu'avec son identifiant, l'adresse peut servir à une nouvelle inscription, et la propriété de l'inscription close ne se transmet plus (une transmission en attente s'annule).
-  - Avant la validation, aucune opération commerciale réelle (ticket, facture, avoir, paiement, devis numéroté, PDF d'un document, e-mail à un client, transmission). La société se configure (identité, magasins, équipe, catalogue et, si elle a des articles, achats) ; un cabinet d'expertise comptable, qui n'a pas de magasin, y configure son identité et ses collaborateurs.
+  - Avant la validation, aucune opération commerciale réelle (ticket, facture, avoir, paiement, devis numéroté, PDF d'un document, e-mail à un client, transmission). La société se configure (identité, établissements, équipe, catalogue et, si elle a des articles, achats) ; un cabinet d'expertise comptable, qui n'a pas d'établissement, y configure son identité et ses collaborateurs.
   - Contrôle de chaque établissement :
-    - Chaque nouveau magasin, changement de SIRET ou réouverture est contrôlé au répertoire Sirene avant toute vente.
-    - Le premier contrôle concluant fixe le territoire du magasin, lu à la commune de son établissement (à défaut à son code postal), qui ne change plus ; aucun document du magasin n'est numéroté avant.
+    - Chaque nouvel établissement, changement de SIRET ou réouverture est contrôlé au répertoire Sirene avant toute vente.
+    - Le premier contrôle concluant fixe le territoire de l'établissement, lu à la commune de son établissement (à défaut à son code postal), qui ne change plus ; aucun document de l'établissement n'est numéroté avant.
     - Une revérification qui lit un autre territoire pour le même établissement alerte le propriétaire et l'éditeur.
-    - Tant qu'aucun document du magasin n'est numéroté, l'éditeur corrige le territoire par sa procédure, inscrite au journal des événements du magasin et au journal d'audit ; ensuite, la société ferme l'ancien magasin pour cessation et en ouvre un nouveau sur le même établissement, dont l'éditeur libère le SIRET par sa procédure.
-    - Une revérification négative après la validation alerte le propriétaire et l'éditeur sans rien bloquer ; chaque écart relevé après la validation reste, une seule fois, dans l'« À faire » de l'espace de la société jusqu'à ce que le propriétaire, ou pour l'établissement d'un magasin un administrateur qui peut rouvrir ce magasin, dise « C'est vérifié », geste inscrit au journal d'audit.
+    - Tant qu'aucun document de l'établissement n'est numéroté, l'éditeur corrige le territoire par sa procédure, inscrite au journal des événements de l'établissement et au journal d'audit ; ensuite, la société ferme l'ancien établissement pour cessation et en ouvre un nouveau sur le même établissement, dont l'éditeur libère le SIRET par sa procédure.
+    - Une revérification négative après la validation alerte le propriétaire et l'éditeur sans rien bloquer ; chaque écart relevé après la validation reste, une seule fois, dans l'« À faire » de l'espace de la société jusqu'à ce que le propriétaire, ou pour l'établissement d'un établissement un administrateur qui peut rouvrir cet établissement, dise « C'est vérifié », geste inscrit au journal d'audit.
   - La même procédure postale sert à récupérer le compte du propriétaire et à libérer un SIREN ou un SIRET pris à tort ; un titulaire évincé obtient, par la procédure de l'éditeur, la révocation de la société qui a pris son SIREN.
   - Chaque fournisseur externe (INSEE, INPI, envoi recommandé, annuaire de l'Ordre des experts-comptables, SUPER PDP, antivirus) est derrière une interface, avec une implémentation factice pour les tests et le semis ; ses clés ne sont jamais dans le dépôt.
 
@@ -85,13 +89,13 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Les types, dans cet ordre :
     - « Commerce ou atelier » (articles achetés et suivis en stock, services, caisse de comptoir : tout PILIQI, le choix conseillé en cas de doute) ;
     - « Services, sans vente d'articles » (services seulement, avec la caisse de comptoir, sans articles, achats, stock ni inventaire ; les métiers du bâtiment s'y inscrivent, sans règle propre) ;
-    - « Cabinet d'expertise comptable » (sans magasin, code d'activité 69.20Z contrôlé avant tout courrier ; voir « Cabinets d'expertise comptable »).
+    - « Cabinet d'expertise comptable » (sans établissement, code d'activité 69.20Z contrôlé avant tout courrier ; voir « Cabinets d'expertise comptable »).
   - Le choix se confirme sur la page du lien d'inscription, où il peut encore changer et où une case dit qu'il sera définitif ; il le devient à la création de la société : aucun écran ni aucune procédure de l'éditeur ne le change, d'aucun type vers aucun autre, et la base refuse toute modification.
   - Une inscription faite avec un mauvais type se clôt faute de code ou par la procédure de l'éditeur ; comme toute clôture d'une inscription, cela libère son SIREN et l'adresse de connexion de son propriétaire, dont le compte reste dans l'inscription close : la même personne s'inscrit de nouveau avec le bon type, sous un autre compte.
   - Le code d'activité lu au répertoire Sirene ne bloque que le cabinet ; pour les autres types, il n'affiche que des avertissements (type peu probable pour cette activité, activité exonérée de TVA que PILIQI ne facture pas, limites connues) et ne joue plus aucun rôle après l'inscription.
   - Société de services :
-    - Les autorisations de magasin se rangent en deux familles, « articles » et « commune », portées par le référentiel en base, et les services ont les leurs.
-    - Une société de services n'a ni produits, ni stock, ni achats de marchandises, ni avoirs fournisseur, ni inventaire d'ouverture, ni barème, ni vente sans stock, ni écran des fournisseurs, ni natures d'opération qui portent sur des biens : les autorisations de la famille « articles » n'existent pas dans ses magasins, et la base refuse ses produits, factures d'achat, avoirs fournisseur et inventaires d'ouverture.
-  - Factures et mentions, caisse sécurisée, clôtures, e-reporting et archivage valent pour tous les types qui ont un magasin.
+    - Les autorisations d'établissement se rangent en deux familles, « articles » et « commune », portées par le référentiel en base, et les services ont les leurs.
+    - Une société de services n'a ni produits, ni stock, ni achats de marchandises, ni avoirs fournisseur, ni inventaire d'ouverture, ni barème, ni vente sans stock, ni écran des fournisseurs, ni natures d'opération qui portent sur des biens : les autorisations de la famille « articles » n'existent pas dans ses établissements, et la base refuse ses produits, factures d'achat, avoirs fournisseur et inventaires d'ouverture.
+  - Factures et mentions, caisse sécurisée, clôtures, e-reporting et archivage valent pour tous les types qui ont un établissement.
   - Un client invité par un cabinet choisit son type à l'acceptation, jamais « Cabinet d'expertise comptable ».
-  - Le type ne se lit que pour la société courante ou celle du magasin courant, hors les lectures d'un cabinet d'expertise comptable listées dans « Produit » (type de chacun de ses clients liés, type de la société qui tient un SIREN qu'il invite, jamais montré, hors le refus d'inviter le SIREN d'un cabinet inscrit) ; le mot « magasin » reste celui de tous les écrans.
+  - Le type ne se lit que pour la société courante ou celle de l'établissement courant, hors les lectures d'un cabinet d'expertise comptable listées dans « Produit » (type de chacun de ses clients liés, type de la société qui tient un SIREN qu'il invite, jamais montré, hors le refus d'inviter le SIREN d'un cabinet inscrit) ; le mot « établissement » reste celui de tous les écrans.

@@ -11,22 +11,22 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
 
 ## Décisions de l'éditeur
 
-- E-mails : au plus 60 e-mails par heure et par membre et 200 par heure et par magasin, une relance par jour et par facture.
+- E-mails : au plus 60 e-mails par heure et par membre et 200 par heure et par établissement, une relance par jour et par facture.
   - Les relances partent dans l'ordre, chacune pas avant son délai, en respectant l'écart entre deux relances.
-  - Les relances automatiques ne partent qu'aux clients professionnels, sauf si le magasin coche « Relancer aussi les particuliers » ; une relance à un particulier ne parle jamais de pénalités de retard ni de l'indemnité forfaitaire de 40 €.
-  - Les alertes de stock bas ou négatif vont au propriétaire de la société, aux responsables du magasin et à toute autre personne qui a accès au magasin et y est autorisée à gérer le stock (administrateurs, vendeurs et observateurs), jamais à un compte d'un cabinet.
+  - Les relances automatiques ne partent qu'aux clients professionnels, sauf si l'établissement coche « Relancer aussi les particuliers » ; une relance à un particulier ne parle jamais de pénalités de retard ni de l'indemnité forfaitaire de 40 €.
+  - Les alertes de stock bas ou négatif vont au propriétaire de la société, aux responsables de l'établissement et à toute autre personne qui a accès à l'établissement et y est autorisée à gérer le stock (administrateurs, vendeurs et observateurs), jamais à un compte d'un cabinet.
   - Un envoi d'e-mail raté repart aussitôt, puis 30 secondes et 2 minutes plus tard ; sa cause se dit en clair et l'expéditeur est prévenu.
 
-- Journal d'audit : les opérations importantes (factures, paiements, autorisations, liens avec un cabinet, procédures, réglages de la société et paramètres des magasins) s'inscrivent au journal d'audit de la société.
-  - Il est en ajout seul, chaîné par magasin et par société et protégé contre toute modification, consultable par le propriétaire seul.
+- Journal d'audit : les opérations importantes (factures, paiements, autorisations, liens avec un cabinet, procédures, réglages de la société et paramètres des établissements) s'inscrivent au journal d'audit de la société.
+  - Il est en ajout seul, chaîné par établissement et par société et protégé contre toute modification, consultable par le propriétaire seul.
   - Chaque catégorie se conserve selon l'obligation légale qui la concerne, sans donnée personnelle inutile.
   - L'adresse IP et le navigateur, du journal d'audit comme du journal des événements de la caisse, sont rangés à part, jamais dans un contenu signé, et effacés après 1 an.
 
-- Téléchargement des documents par période : dans chaque magasin, dans l'espace de la société (magasins de sa portée) et dans l'espace du cabinet (clients liés), un calendrier et des cases par type listent les documents, qu'on coche un à un ou tous d'un bouton, puis qu'on télécharge en PDF dans un ZIP ou en récapitulatif CSV.
+- Téléchargement des documents par période : dans chaque établissement, dans l'espace de la société (établissements de sa portée) et dans l'espace du cabinet (clients liés), un calendrier et des cases par type listent les documents, qu'on coche un à un ou tous d'un bouton, puis qu'on télécharge en PDF dans un ZIP ou en récapitulatif CSV.
   - Les types sont : ventes, avoirs des clients, factures d'achat et avoirs fournisseurs (avec le choix de leur origine), clôtures du jour, relevé des encaissements, charges et leurs pièces.
   - Les charges se choisissent par leur mois de TVA, validées seulement par défaut ou toutes :
-    - celles d'un magasin pour qui y voit les charges ;
-    - celles de « Toute la société » pour qui les voit dans l'espace de la société, du cabinet ou, dans le panneau d'un magasin, pour l'expert-comptable déclaré.
+    - celles d'un établissement pour qui y voit les charges ;
+    - celles de « Toute la société » pour qui les voit dans l'espace de la société, du cabinet ou, dans le panneau d'un établissement, pour l'expert-comptable déclaré.
   - Les pièces des charges vont, telles qu'enregistrées, dans le dossier « Charges » du ZIP ; une charge sans pièce est dite « Manquante » dans le récapitulatif.
   - La liste de ses téléchargements se relit d'elle-même tant que l'un d'eux est en préparation, et dit, au bout de deux minutes, que le service des tâches en arrière-plan doit tourner.
   - L'autorisation « télécharger les documents par période » n'appartient d'office qu'au propriétaire, qui la coche compte par compte (jamais précochée, même pour un responsable), et pour le cabinet lié par le propriétaire du client.

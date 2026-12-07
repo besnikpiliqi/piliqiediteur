@@ -121,6 +121,15 @@ Cinq questions seulement. Chacune se lit seule. Tout le reste est tranché par u
 
 **Recommandation : B.** On montre ce que PILIQI sait, sans demander une saisie qui pourrait être fausse, et le mot *partielle* évite toute confusion. (FIN-26)
 
+### Réponses de l'éditeur (7 décembre 2026)
+
+- **Q1** : toute société, quel que soit son métier, doit pouvoir tout faire dans PILIQI, selon le type d'activité choisi à l'inscription, et PILIQI doit couvrir toutes les entreprises de France. PILIQI parle d'établissements, jamais de magasins, partout (textes, tests, tables, titres). Suite : étude des types d'activité (`ETUDE-TYPES-D-ACTIVITE.md`), avec la question du propriétaire qui vend ; renommage dans les règles (commit 39f88093 du code), dans la maquette et le cahier, puis dans le code au premier lot.
+- **Q2** : le propriétaire du cabinet crée chaque membre et lui donne ses rôles ; chacun travaille selon ses rôles, comme dans un vrai cabinet. Suite : étude de l'équipe du cabinet (`ETUDE-EQUIPE-CABINET.md`).
+- **Q3** : B. Ni le cabinet ni l'expert-comptable déclaré ne voient les graphiques du client : ils ont dans leur espace ce dont ils ont besoin.
+- **Q4** : A. L'argent d'un rachat payé en espèces sort de la caisse de l'établissement, celle de la personne qui l'inscrit.
+- **Q5** : B. La période de l'arrivée s'estime sur la seule part passée dans PILIQI, marquée « partielle ».
+- L'éditeur demande aussi de reproposer les maquettes faites avant la maquette unique, pour assembler le meilleur (`ANCIENNES-MAQUETTES.md`).
+
 ## 3. Points de loi : décisions de Claude (T3)
 
 Chaque point reçoit une décision de Claude, que PILIQI appliquera sans attendre, et qui s'écrit dans l'onglet « À faire vérifier par un professionnel ». Aucune n'est acquise : chacune porte la mention **texte à vérifier avant d'écrire la règle**, et les textes à relire sur Légifrance, le BOFiP ou impots.gouv.fr sont nommés. Depuis le 01/01/2027, les articles du CGI sur la TVA ont leur numéro au CIBS : chaque référence du CGI ci-dessous se relit aussi sous son numéro du CIBS.

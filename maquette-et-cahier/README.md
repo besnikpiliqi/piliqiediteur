@@ -9,6 +9,19 @@ Ce dossier sauvegarde tout le travail fait **en dehors du code de PILIQI** :
 
 Il sert de référence à la session qui construira ces écrans et ces tables dans le vrai PILIQI.
 
+## La méthode de travail (décisions de l'éditeur du 7 décembre 2026)
+
+- Le nouveau PILIQI se conçoit d'abord ici, dans la maquette et le cahier, puis se code d'après eux.
+- On travaille directement dans cette branche, `claude/sauvegarde-maquette-cahier`. Chaque changement est commité et poussé.
+- Chaque changement de la maquette se reconstruit (`python3 maquette/demo/build.py`), passe la suite de la maquette (`maquette/run-all.sh`) et se republie au même lien (voir « Les versions publiées »).
+- Dans le même envoi, Claude écrit ce que le changement implique :
+  - les règles, dans `.claude/rules/` de la branche du code ;
+  - les tables et leur isolation, dans `cahier/2-base-de-donnees.md` ;
+  - la procédure de construction, dans `cahier/3-realisation.md` ;
+  - le plan de construction, dans l'ordre des lots ;
+  - l'état du chantier, dans `ETAT.md`.
+- Aucun code de PILIQI ne s'écrit avant que l'éditeur dise « commence à créer le code ». Le code suit alors le plan noté, lot par lot, dans une branche de travail du code.
+
 Ce dossier ne change aucun fichier de PILIQI. La branche `claude/sauvegarde-maquette-cahier` part de `claude/saas-invoice-editor-architecture-q6eizh` (commit `e5db4e81`) et n'ajoute que ce dossier.
 
 ## Ce qu'il contient
@@ -61,7 +74,7 @@ Ces pages sont privées. Le propriétaire du compte peut les ouvrir, et une sess
 | Quoi | Lien | Remarque |
 | --- | --- | --- |
 | Maquette | https://claude.ai/artifact/9a4vitQER6WXboWcqbcGD3 | « Version 31 », identique à `maquette/piliqi-demo.html` |
-| Cahier des charges (doc à onglets) | https://claude.ai/artifact/NkPayAU8oDSRmUKzwpqQWR | fait foi ; les fichiers de `cahier/` en sont l'export du 7 décembre 2026 |
+| Cahier des charges (doc à onglets) | https://claude.ai/artifact/NkPayAU8oDSRmUKzwpqQWR | export du 7 décembre 2026 ; depuis, ce sont les fichiers de `cahier/` qui font foi, et le doc ne se met à jour qu'à la demande de l'éditeur |
 | Page des maquettes | https://claude.ai/artifact/MNWcFhweESPMRQy9QXPdHX | ancienne page de présentation |
 | Toile de style | https://claude.ai/artifact/3T6XpieAfseJnw8UaWfGCC | propositions de style, écran par écran (inachevée) |
 
@@ -75,7 +88,7 @@ Pour les voir, il faut ouvrir le doc publié.
 ## Ce qui fait foi
 
 1. Une réponse d'un professionnel écrite dans l'onglet 4 (« À faire vérifier ») passe avant tout le reste.
-2. Ensuite viennent le cahier (onglets 1 à 3) et les règles de PILIQI ci-dessous.
+2. Ensuite viennent le cahier (les fichiers de `cahier/`, onglets 1 à 3) et les règles de PILIQI ci-dessous.
 3. La maquette montre le comportement attendu, écran par écran. Si elle contredit le cahier, c'est le cahier qui a raison : il faut le signaler au propriétaire, sans trancher seul.
 
 ## Construire dans le vrai PILIQI

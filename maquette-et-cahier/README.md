@@ -73,7 +73,8 @@ Ces pages sont privées. Le propriétaire du compte peut les ouvrir, et une sess
 
 | Quoi | Lien | Remarque |
 | --- | --- | --- |
-| Maquette | https://claude.ai/artifact/9a4vitQER6WXboWcqbcGD3 | « Version 31 », identique à `maquette/piliqi-demo.html` |
+| Maquette (lien de travail, depuis le 7 décembre 2026) | https://claude.ai/artifact/QB4Ew4Rron4w9cC8zYrnvQ | republiée à chaque changement depuis `maquette/piliqi-demo.html` ; capacité `downloads` déclarée (exports ZIP et CSV) |
+| Maquette (ancien lien) | https://claude.ai/artifact/9a4vitQER6WXboWcqbcGD3 | « Version 31 » ; pas visible depuis le compte de la session du 7 décembre |
 | Cahier des charges (doc à onglets) | https://claude.ai/artifact/NkPayAU8oDSRmUKzwpqQWR | export du 7 décembre 2026 ; depuis, ce sont les fichiers de `cahier/` qui font foi, et le doc ne se met à jour qu'à la demande de l'éditeur |
 | Page des maquettes | https://claude.ai/artifact/MNWcFhweESPMRQy9QXPdHX | ancienne page de présentation |
 | Toile de style | https://claude.ai/artifact/3T6XpieAfseJnw8UaWfGCC | propositions de style, écran par écran (inachevée) |

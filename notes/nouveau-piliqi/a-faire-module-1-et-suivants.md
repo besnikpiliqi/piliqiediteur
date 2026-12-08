@@ -52,3 +52,4 @@
   - la session d'un geste annulé relue après un rechargement quand le stockage refuse tout : au module de la connexion, ou si la session quitte `sessionStorage`.
 - Sauvegarde horaire : pousser aussi le worktree de `cahier/6` (`scratchpad/cahier6/copie`, travail non commité compris) sur `claude/sauvegarde-cahier6-module-1` (« [skip ci] ») tant qu'il existe ; supprimer cette branche après la fusion.
 - `cahier/5`, fin du module 1 : la réponse d'un rejeu lit les colonnes de la ligne du résultat sur le modèle relu dans la portée (`{ colonne }`), et la confirmation se construit sur la réponse mise en forme.
+- Forme `{ colonne }` (commit du nom d'un compte créé) : une confirmation peut encore garder par fermeture la transaction que la cible a reçue et la lire au rejeu (aucun geste du module 1 ne le fait) : à relire à la revue de chaque module, avec chaque forme déclarée (un texte d'une autre ligne dans un `'valeur'` ne se reconnaît pas à l'exécution).

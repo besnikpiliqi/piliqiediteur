@@ -9,8 +9,9 @@
    - jeton : 'etablissement' (actions_traitees), 'societe' (actions_traitees_de_la_societe) ou null ;
    - avant : appel asynchrone à un service simulé, fait avant la transaction, dont le résultat s'ajoute aux données
      (facultatif) ;
-   - session : vrai pour les seuls gestes qui changent la session (connexion.*, espace.ouvrir, deconnexion) : leur
-     résultat porte la nouvelle session (null pour l'effacer) ;
+   - session : vrai pour les seuls gestes qui changent la session (connexion.*, espace.ouvrir, deconnexion), jamais
+     pour un geste à jeton (son rejeu n'écrit rien, la session non plus) : leur résultat porte la nouvelle session (null
+     pour l'effacer) ;
    - action(tx, donnees, session, outils) : l'écriture, synchrone, dans la transaction du moteur ; rend le résultat ;
    - cible(tx, donnees, session, outils) : pour un geste à jeton (obligatoire), et pour lui seul, tout contrôle qui porte
      sur l'auteur : la recherche de la cible dans la portée de la session, ses autorisations et les cases qu'il peut
@@ -30,10 +31,12 @@
      écriture, même par une transaction qu'il aurait reçue, lève et annule tout. Aucun fichier des gestes ne nomme le
      moteur, même par __base (C7) : la cible et l'action lisent par tx, le rejeu par ses outils ;
    - reponse : pour un geste à jeton (obligatoire), et pour lui seul, la forme de son résultat, champ par champ, hors de
-     type, id et session : 'valeur' (des données, ni fonction ni objet qui en porte) ou { reference: '<table>' } (l'uuid
+     type, id et session : 'valeur' (des données, ni fonction ni objet qui en porte, et aucun uuid, ni dans un texte ni
+     dans une clé, à aucune profondeur : une ligne se désigne par { reference }) ou { reference: '<table>' } (l'uuid
      d'une ligne de cette table, ou null). Le serveur la tient pour la demande neuve comme pour le rejeu : seuls ses champs
-     sortent, un champ non déclaré est une erreur du code ; chaque référence se relit dans la portée de la session, et
-     une ligne que l'auteur ne voit pas rend Introuvable, sans rien rendre ;
+     sortent, un champ non déclaré, une clé symbole ou un uuid dans un champ 'valeur' est une erreur du code ; chaque
+     référence se relit dans la portée de la session, et une ligne que l'auteur ne voit pas rend Introuvable, sans rien
+     rendre ;
    - confirmation(resultat, donnees) : la clé et les paramètres du message de confirmation (facultatif), calculés dans
      la transaction, avant sa validation.
 
@@ -153,6 +156,9 @@ const GESTES = (() => {
     const forme = reponse === null ? null : formeDeLaReponse(nom, reponse);
     if (definition.session !== undefined && typeof definition.session !== 'boolean') {
       throw erreur(`${nom} : session est un booléen`);
+    }
+    if (jeton !== null && definition.session === true) {
+      throw erreur(`${nom} : un geste à jeton ne change jamais la session (son rejeu n'écrit rien, la session non plus)`);
     }
     catalogue.set(nom, Object.freeze({
       nom,

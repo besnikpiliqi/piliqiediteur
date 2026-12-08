@@ -273,6 +273,43 @@ Décision du coordinateur : tout se corrige maintenant (agent Opus, effort xhigh
   - tests Node : 2420 au départ, 2447 après, tous verts. `tests/publique.js` : 43 vérifications au départ (second contrôle), 52 après.
   - `run-all.sh` : « TOUT EST VERT ».
 
+### Contrôle du correctif (08/12/2026)
+
+Contrôle indépendant étroit de `53bc2739` (rapport : `notes/nouveau-piliqi/revue-module-1-controle-du-correctif.md`) : aucune faille, aucune régression ; E3, E2 pour les références, N2 a et c, LP-01, le compteur et C7 fermés ; E1 fermé pour les formes directes ; 21 mutants de l'agent sur 21 tués, 9 sur 13 des siens.
+
+Décisions du coordinateur :
+- se corrigent maintenant, dans le code du correctif : les clés symbole refusées dans la réponse d'un geste ; une valeur au format uuid refusée dans un champ `'valeur'` ; un geste à jeton ne change jamais la session ; les tests qui manquent (O4, la réponse du rejeu hors de la lecture seule ; O2, l'effacement pendant une écriture en attente ; O1, la seconde écriture en attente) ;
+- se reprennent au module où ils comptent (`notes/nouveau-piliqi/a-faire-module-1-et-suivants.md`) : les contournements de R1 et de C9, R1 qui refuse une ligne de l'auteur lue parmi d'autres, le texte exécuté par le DOM que C7 ne voit pas, la session relue après un rechargement quand le stockage refuse tout.
+
+- [x] Corrections (08/12/2026), non commitées :
+  - Clés symbole :
+    - `publier` (`serveur.js`) refuse un résultat qui porte une clé symbole au premier niveau, à la demande neuve comme au rejeu, avec ou sans jeton : le reste de l'objet la recopiait, et la forme ne la lisait pas ;
+    - `__base.sortie.verifier` (`lire.js`) refuse une clé symbole propre, énumérable ou non, à toute profondeur, dans un objet comme dans une liste : elle vaut pour tout résultat, toute confirmation, tout refus, `Lire` et les lectures permises ;
+    - dans un champ `'valeur'`, `donneesSeules` les refusait déjà.
+  - Uuid dans un champ `'valeur'` : `porteUnUuid` (`serveur.js`) refuse un uuid dans un texte ou dans une clé, à toute profondeur, en minuscules comme en majuscules, même au milieu d'un texte (« une ligne se désigne par { reference } »).
+    - L'identifiant de connexion n'a jamais ce format : 8 chiffres, contrôle `identifiants_forme` de la base (`^[1-9][0-9]{7}$`). Le rôle non plus : une liste fermée.
+    - Le nom saisi, si : `texteObligatoire` l'accepte. Un nom au format uuid, ou qui en contient un, rend donc `refus.base.structure` à `compte.creer` et `administrateur.creer` : c'est une question à l'éditeur.
+  - Un geste à jeton ne change jamais la session : `GESTES.declarer` refuse `session: true` avec un jeton.
+  - En-têtes de `gestes.js` et `serveur.js`, commentaire de `__base.sortie` ; plan, 1.9 (forme de la réponse, réponse vérifiée, gestes à jeton).
+- [x] Tests ajoutés, 7 :
+  - `jetons.test.js`, 4 :
+    - O4 : la confirmation du rejeu écrit par la transaction que la cible a laissée ; refusée, motif `lecture_seule`, rien d'écrit (porte c01, cas 7) ;
+    - c02 c : une clé symbole au rejeu et à la demande neuve, dans un champ `'valeur'`, énumérable ou non ;
+    - c02 b, variante uuid : l'uuid de vendA2 au rejeu ; à la demande neuve, sept formes (visible ou non, majuscules, dans un texte, en profondeur, en clé) ; des valeurs sans uuid passent ;
+    - `session: true` avec un jeton, d'établissement ou de société.
+  - `serveur.test.js`, 1 : une clé symbole d'un geste sans jeton (premier niveau, plus bas, liste, non énumérable, confirmation), et `__base.sortie.verifier` appelée directement.
+  - `session.test.js`, 2 :
+    - O2 : un autre onglet ferme la session d'avant pendant l'écriture de la nouvelle ; elle ne se lit plus, le stockage garde la nouvelle, qui se lit une fois validée ;
+    - O1 : une porte d'essai prépare deux fois ; la seconde écriture est refusée et la session d'avant revient.
+- [x] Test existant changé : `serveur.test.js`, « les outils de l'action… ». Le jeton reçu, un uuid, se relève dans une variable du test et non plus dans un champ `'valeur'` de la réponse ; les assertions sont les mêmes (règle : un champ `'valeur'` ne porte jamais un uuid).
+- [x] Preuves :
+  - mutations : 14 mutants, 14 tués.
+    - O1, O2 et O4 du contrôle, chacun par son nouveau test.
+    - 11 des miens, dont l'annulation de chaque point : les deux couches des clés symbole, le contrôle des uuid, le refus de `session: true`.
+  - sondes : c01 à 0 écart ; t01 à 0 écart ; c02 b (variante uuid) et c refusés, 1 écart restant, la variante « nom » de b, risque de revue déjà noté.
+  - tests Node : 2447 avant, 2454 après, tous verts. `run-all.sh` : « TOUT EST VERT ».
+- Question à l'éditeur : un nom de compte saisi au format uuid. Recommandation : un refus de saisie métier, en français, à la création du compte.
+
 ### Fin du module
 
 - [ ] Revue indépendante et ses corrections.

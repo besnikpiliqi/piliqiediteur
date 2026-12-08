@@ -65,7 +65,8 @@ __base.definir('polymorphes', (() => {
   return Object.freeze({ nomDe, tableDe, NOMS: Object.freeze(Object.keys(TABLES)) });
 })());
 
-/* Ce qui ne sort jamais vers un écran : une clé « id » ou qui finit par « _id », une colonne secrète (cahier/2). */
+/* Ce qui ne sort jamais vers un écran : une clé « id » ou qui finit par « _id », une colonne secrète (cahier/2), une clé
+   symbole (Object.keys, Object.entries et JSON ne la voient pas : elle échapperait à toute vérification). */
 __base.definir('sortie', (() => {
   'use strict';
 
@@ -76,21 +77,26 @@ __base.definir('sortie', (() => {
     return cle === 'id' || cle.endsWith('_id') || SECRETES.has(cle);
   }
 
-  /** Lève une ErreurTechnique si une clé interdite apparaît, à toute profondeur ; rend la valeur. */
+  /** Lève une ErreurTechnique si une clé interdite ou une clé symbole apparaît, à toute profondeur ; rend la valeur. */
   function verifier(valeur, ou) {
     const parcourir = (element, chemin) => {
+      if (element === null || typeof element !== 'object') {
+        return;
+      }
+      const [symbole] = Object.getOwnPropertySymbols(element);
+      if (symbole !== undefined) {
+        throw new ErreurTechnique(`${ou} : la clé symbole ${chemin}[${String(symbole)}] ne sort jamais de la base (aucune vérification ne la verrait)`, { motif: 'sortie' });
+      }
       if (Array.isArray(element)) {
         element.forEach((sous, rang) => parcourir(sous, `${chemin}[${rang}]`));
         return;
       }
-      if (element !== null && typeof element === 'object') {
-        Object.keys(element).forEach((cle) => {
-          if (interdite(cle)) {
-            throw new ErreurTechnique(`${ou} : la clé ${chemin}.${cle} ne sort jamais de la base (id, *_id ou colonne secrète)`, { motif: 'sortie' });
-          }
-          parcourir(element[cle], `${chemin}.${cle}`);
-        });
-      }
+      Object.keys(element).forEach((cle) => {
+        if (interdite(cle)) {
+          throw new ErreurTechnique(`${ou} : la clé ${chemin}.${cle} ne sort jamais de la base (id, *_id ou colonne secrète)`, { motif: 'sortie' });
+        }
+        parcourir(element[cle], `${chemin}.${cle}`);
+      });
     };
     parcourir(valeur, '');
     return valeur;

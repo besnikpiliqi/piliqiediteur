@@ -785,6 +785,30 @@ test('un geste à jeton déclare cible et rejouer, pour que le rejeu se contrôl
   assert.deepEqual(refuses, ['essai.sans_cible', 'essai.sans_rejeu', 'essai.cible_sans_jeton', 'essai.rejeu_avec_tx'], 'le rejeu ne reçoit pas la transaction');
 });
 
+test('un geste à jeton ne change jamais la session : session: true avec un jeton ne se déclare pas ; un geste de session sans jeton, ou un geste à jeton sans session, oui (contrôle du correctif)', async () => {
+  const aJeton = { espace: 'etablissement', cible: () => null, action: () => ({}), rejouer: () => ({}), reponse: {} };
+  const refuses = [];
+  const { page } = await ouvrirUnePage({
+    avantLeScellement: (pageEnCours) => {
+      ['societe', 'etablissement'].forEach((jeton) => {
+        const nom = `essai.session_a_jeton_${jeton}`;
+        assert.throws(() => pageEnCours.GESTES.declarer(nom, { ...aJeton, jeton, session: true }),
+          (erreur) => erreur.detail.motif === 'gestes' && erreur.message === `GESTES : ${nom} : un geste à jeton ne change jamais la session (son rejeu n'écrit rien, la session non plus)`, nom);
+        refuses.push(nom);
+      });
+      pageEnCours.GESTES.declarer('essai.jeton_sans_session', { ...aJeton, jeton: 'societe', session: false });
+      pageEnCours.GESTES.declarer('essai.session_sans_jeton', { espace: 'public', session: true, action: () => ({}) });
+    },
+  });
+  assert.deepEqual(refuses, ['essai.session_a_jeton_societe', 'essai.session_a_jeton_etablissement']);
+  refuses.forEach((nom) => assert.equal(page.GESTES.definition(nom), null, `${nom} n'est pas au catalogue`));
+  assert.equal(page.GESTES.definition('essai.jeton_sans_session').session, false);
+  assert.equal(page.GESTES.definition('essai.session_sans_jeton').session, true);
+  const deSession = page.GESTES.noms().filter((nom) => page.GESTES.definition(nom).session && !nom.startsWith('essai.'));
+  assert.deepEqual(simple(deSession), ['connexion.demonstration', 'deconnexion', 'espace.ouvrir']);
+  deSession.forEach((nom) => assert.equal(page.GESTES.definition(nom).jeton, null, nom));
+});
+
 /* ---------- Jeton d'établissement (actions_traitees) ---------- */
 
 /** Une page dont le catalogue a, pour le test, un geste au jeton d'établissement (comme la vente du module 6). */
@@ -1128,6 +1152,146 @@ test('E2 (sonde t02) : au rejeu, un champ annexe tiré d\'une ligne que l\'auteu
   assert.deepEqual(rejeu, STRUCTURE);
   const texte = JSON.stringify(rejeu);
   assert.equal(texte.includes(plateau.uuids.vendA2) || texte.includes(plateau.moteur().un('users', ids.vendA2).name), false);
+});
+
+/* ---------- Contrôle du correctif (08/12/2026) : la réponse du rejeu en lecture seule (O4), les clés symbole et les
+   uuid d'un champ 'valeur' (sonde c02, cas c et b) ---------- */
+
+test('E3 (sonde c01, cas 7) : la réponse du rejeu, confirmation comprise, se calcule en lecture seule ; une confirmation qui écrit au rejeu, même par la transaction que la cible lui a laissée, est refusée, sans rien écrire ni avancer', async () => {
+  const { ids } = leMonde();
+  let laissee = null;
+  let auRejeu = false;
+  const plateau = await pageAvecDesGestesDEssai('R@A1', () => ({
+    'essai.confirmation_qui_ecrit_au_rejeu': {
+      ...gesteDEssai({
+        cible: (tx) => {
+          laissee = tx;
+          return null;
+        },
+        rejouer: (trace) => {
+          auRejeu = true;
+          return { type: 'users', id: trace.resultat_id };
+        },
+      }),
+      confirmation: () => {
+        if (auRejeu) {
+          laissee.modifier('etablissements', ids.A1, { telephone: '07 07 07 07 07' });
+        }
+        return null;
+      },
+    },
+  }));
+  const telephone = plateau.moteur().un('etablissements', ids.A1).telephone;
+  const neuve = await plateau.appeler('essai.confirmation_qui_ecrit_au_rejeu', {}, { jeton: JETON });
+  assert.equal(neuve.ok, true);
+  assert.equal(auRejeu, false, 'la demande neuve ne rejoue rien');
+  const photo = plateau.photo();
+  const compteurs = JSON.stringify(plateau.moteur().compteurs());
+  assert.deepEqual(await plateau.appeler('essai.confirmation_qui_ecrit_au_rejeu', {}, { jeton: JETON }), STRUCTURE);
+  assert.equal(auRejeu, true, 'le rejeu a tourné, puis sa confirmation');
+  assert.equal(derniereConsigne(plateau).motif, 'lecture_seule');
+  assert.equal(plateau.photo(), photo, 'rien d\'écrit');
+  assert.equal(JSON.stringify(plateau.moteur().compteurs()), compteurs, 'aucun compteur n\'avance');
+  assert.equal(plateau.moteur().un('etablissements', ids.A1).telephone, telephone);
+});
+
+test('E2 (sonde c02, cas c) : une clé symbole du résultat d\'un geste à jeton ne sort jamais, à la demande neuve comme au rejeu, à aucune profondeur ; c\'est une erreur du code qui n\'écrit rien et laisse le jeton libre', async () => {
+  const { ids } = leMonde();
+  const SYMBOLE = Symbol.for('piliqi.essai.autre');
+  let enPlus = () => ({});
+  const plateau = await pageAvecDesGestesDEssai('R@A1', () => ({
+    'essai.symbole': gesteDEssai({
+      cible: (tx) => ({ autre: tx.un('users', ids.vendA2) }),
+      action: (tx, donnees, session, outils) => ({ type: 'users', id: outils.moi.id, ...enPlus(outils) }),
+      rejouer: (trace, donnees, session, outils) => ({ type: 'users', id: trace.resultat_id, ...enPlus(outils) }),
+      reponse: { nom: 'valeur' },
+    }),
+  }));
+  const ailleurs = plateau.uuids.vendA2;
+  assert.equal(plateau.page.Lire.parUuid('users', ailleurs), null, 'R@A1 ne voit pas le vendeur de A2');
+  const MESSAGE_DU_RESULTAT = 'essai.symbole : le résultat porte une clé symbole, que la forme de la réponse ne lirait pas';
+
+  assert.equal((await plateau.appeler('essai.symbole', {}, { jeton: JETON })).ok, true);
+  enPlus = (outils) => ({ [SYMBOLE]: outils.cible.autre.uuid });
+  const photo = plateau.photo();
+  const brut = await plateau.page.serveur('essai.symbole', {}, { jeton: JETON });
+  assert.deepEqual(simple(brut), STRUCTURE, 'au rejeu, la clé symbole de la sonde c02 ne sort pas');
+  assert.equal(brut.resultat, undefined, 'la réponse brute de la page, que lirait un écran, n\'a pas de résultat');
+  assert.deepEqual(Object.getOwnPropertySymbols(brut), []);
+  assert.equal(JSON.stringify(simple(brut)).includes(ailleurs), false);
+  assert.deepEqual(derniereConsigne(plateau), { message: MESSAGE_DU_RESULTAT, motif: 'gestes' });
+  assert.equal(plateau.photo(), photo);
+
+  const refuses = [
+    [(outils) => ({ [SYMBOLE]: outils.cible.autre.uuid }), MESSAGE_DU_RESULTAT],
+    [() => ({ [Symbol('cache')]: 1, nom: 'Rose' }), MESSAGE_DU_RESULTAT],
+    [(outils) => ({ nom: { [SYMBOLE]: outils.cible.autre.uuid } }), 'essai.symbole : le champ nom de la réponse n\'est pas une valeur de données'],
+    [(outils) => ({ nom: [{ texte: Object.defineProperty({}, SYMBOLE, { value: outils.cible.autre.uuid, enumerable: false }) }] }), 'essai.symbole : le champ nom de la réponse n\'est pas une valeur de données'],
+  ];
+  for (const [rang, [champs, message]] of refuses.entries()) {
+    enPlus = champs;
+    const jeton = uuidFictif(400 + rang);
+    assert.equal((await refuseSansRienEcrire(plateau, 'essai.symbole', { essai: rang }, jeton, { actions_traitees: 1 })).message, message, `cas ${rang}`);
+    enPlus = () => ({});
+    assert.equal((await plateau.appeler('essai.symbole', { essai: rang }, { jeton })).rejoue, false, 'le jeton refusé reste libre');
+  }
+});
+
+test('E2 (sonde c02, cas b) : un champ \'valeur\' ne porte jamais un uuid, ni dans un texte ni dans une clé, à aucune profondeur, en minuscules comme en majuscules ; à la demande neuve comme au rejeu, c\'est une erreur du code qui n\'écrit rien et ne montre pas l\'uuid', async () => {
+  const { ids } = leMonde();
+  let enPlus = () => ({});
+  const plateau = await pageAvecDesGestesDEssai('R@A1', () => ({
+    'essai.valeur_uuid': gesteDEssai({
+      cible: (tx) => ({ autre: tx.un('users', ids.vendA2) }),
+      action: (tx, donnees, session, outils) => ({ type: 'users', id: outils.moi.id, ...enPlus(outils) }),
+      rejouer: (trace, donnees, session, outils) => ({ type: 'users', id: trace.resultat_id, ...enPlus(outils) }),
+      reponse: { autre: 'valeur' },
+    }),
+  }));
+  const ailleurs = plateau.uuids.vendA2;
+  const visible = plateau.uuids.vendA1;
+  assert.equal(plateau.page.Lire.parUuid('users', ailleurs), null, 'R@A1 ne voit pas le vendeur de A2');
+  assert.notEqual(plateau.page.Lire.parUuid('users', visible), null, 'R@A1 voit le vendeur de A1');
+  const message = 'essai.valeur_uuid : le champ autre de la réponse porte un uuid, que jamais un champ \'valeur\' ne porte : une ligne se désigne par { reference }';
+  const sansLUuid = (reponse) => {
+    const texte = JSON.stringify(reponse).toLowerCase();
+    return !texte.includes(ailleurs) && !texte.includes(visible);
+  };
+
+  assert.equal((await plateau.appeler('essai.valeur_uuid', {}, { jeton: JETON })).ok, true);
+  enPlus = (outils) => ({ autre: outils.cible.autre.uuid });
+  const photo = plateau.photo();
+  const rejeu = await plateau.appeler('essai.valeur_uuid', {}, { jeton: JETON });
+  assert.deepEqual(rejeu, STRUCTURE, 'au rejeu, l\'uuid de la sonde c02 ne sort pas par un champ \'valeur\'');
+  assert.equal(sansLUuid(rejeu), true);
+  assert.deepEqual(derniereConsigne(plateau), { message, motif: 'gestes' });
+  assert.equal(plateau.photo(), photo);
+
+  const refuses = [
+    (outils) => ({ autre: outils.cible.autre.uuid }),
+    () => ({ autre: visible }),
+    (outils) => ({ autre: outils.cible.autre.uuid.toUpperCase() }),
+    (outils) => ({ autre: `voir ${outils.cible.autre.uuid}.` }),
+    (outils) => ({ autre: ['a', { b: [1, { c: outils.cible.autre.uuid }] }] }),
+    (outils) => ({ autre: { [outils.cible.autre.uuid]: true } }),
+    (outils) => ({ autre: { liste: [{ [outils.cible.autre.uuid.toUpperCase()]: 1 }] } }),
+  ];
+  for (const [rang, champs] of refuses.entries()) {
+    enPlus = champs;
+    const jeton = uuidFictif(410 + rang);
+    const avant = plateau.consignes.length;
+    assert.equal((await refuseSansRienEcrire(plateau, 'essai.valeur_uuid', { essai: rang }, jeton, { actions_traitees: 1 })).message, message, `cas ${rang}`);
+    assert.equal(plateau.consignes.length, avant + 1);
+    enPlus = () => ({});
+    assert.equal((await plateau.appeler('essai.valeur_uuid', { essai: rang }, { jeton })).rejoue, false, 'le jeton refusé reste libre');
+  }
+
+  const permise = { identifiant: '12345678', empreinte: 'ab'.repeat(32), code: 'A1', reference: '2031-0001', tirets: '0000-0000-0000', n: 3, oui: true, rien: null, liste: ['A2'] };
+  enPlus = () => ({ autre: permise });
+  const jeton = uuidFictif(420);
+  const neuve = await plateau.appeler('essai.valeur_uuid', { essai: 'permis' }, { jeton });
+  assert.deepEqual(simple(neuve.resultat.autre), permise, 'des valeurs sans uuid sortent');
+  assert.deepEqual(simple((await plateau.appeler('essai.valeur_uuid', { essai: 'permis' }, { jeton })).resultat.autre), permise, 'au rejeu aussi');
 });
 
 test('E1 : l\'action d\'un geste à jeton ne lit aucun droit de son auteur (affectation, case, autorisation de société), ni par tx ni par ses lectures ; elle lève, sans rien écrire', async () => {

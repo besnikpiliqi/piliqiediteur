@@ -399,3 +399,54 @@ test('N2 c : une session qui ne tient plus et que le stockage refuse d\'effacer 
   assert.equal((await plateau.appeler('connexion.demonstration', { compte: plateau.uuids.vendA1 })).ok, true);
   assert.equal(plateau.page.__base.session.courante().user_id, plateau.ids.vendA1);
 });
+
+/* ---------- Contrôle du correctif (08/12/2026) : l'effacement pendant une écriture en attente (O2), la seconde
+   écriture en attente (O1) ---------- */
+
+test('N2 (contrôle du correctif, O2) : un autre onglet ferme la session d\'avant pendant l\'écriture de la nouvelle ; elle ne se lit plus et s\'oublie sans toucher au stockage ; validée, la session écrite se lit', async () => {
+  const disque = fauxIndexedDB();
+  const proprietaire = await ouvrirUnePage({ session: 'P@societe', indexedDB: disque.indexedDB, IDBKeyRange: disque.IDBKeyRange });
+  const observateur = await ouvrirUnePage({ session: 'O@A1', indexedDB: disque.indexedDB, IDBKeyRange: disque.IDBKeyRange });
+  assert.equal((await proprietaire.appeler('compte.suspendre', { compte: proprietaire.uuids.obsA1 })).ok, true);
+  assert.equal(observateur.page.__base.session.courante().user_id, observateur.ids.obsA1, 'l\'onglet de l\'observateur n\'a pas encore rattrapé la suspension');
+
+  const connexion = await lecturesPendant(observateur, 'connexion.demonstration', { compte: observateur.uuids.vendA1 });
+  assert.equal(connexion.reponse.ok, true);
+  assert.deepEqual(connexion.vues, [[observateur.uuids.obsA1, observateur.ids.obsA1], [null, null]],
+    'la session d\'avant, que le rattrapage du geste ferme, ne se lit plus pendant l\'écriture ; la nouvelle pas encore');
+  assert.equal(connexion.ecrites.some((texte) => texte !== null && JSON.parse(texte).user_id === observateur.ids.vendA1), true, 'la nouvelle session est écrite avant la validation');
+  assert.equal(JSON.parse(observateur.stockage.getItem(CLE)).user_id, observateur.ids.vendA1, 'l\'effacement pendant l\'écriture n\'a pas touché au stockage');
+  assert.equal(simple(observateur.page.Session.courante()).compte, observateur.uuids.vendA1, 'validée, la session écrite se lit');
+  assert.equal(observateur.page.__base.session.courante().user_id, observateur.ids.vendA1);
+});
+
+test('N2 (contrôle du correctif, O1) : une seconde écriture de la session pendant qu\'une autre attend sa validation est refusée ; jetée, la session d\'avant revient', async () => {
+  /* Inatteignable par la file de l'onglet, qui sérialise les gestes : une porte d'essai prépare deux fois le même geste,
+     la seconde sur un faux moteur, qui ne rouvre pas de transaction et mène tout droit à la plume. */
+  const plateau = await ouvrirUnePage({ session: 'P@societe' });
+  const avant = plateau.stockage.getItem(CLE);
+  const photo = plateau.photo();
+  const refus = [];
+  plateau.page.__base.serveur.brancherPorte({
+    mode: 'essai',
+    ecrire(preparer) {
+      const premiere = preparer(plateau.moteur());
+      const seconde = Object.freeze({ resultat: premiere.resultat, changements: [], valider() {}, jeter() {} });
+      try {
+        preparer({ preparer: () => seconde });
+      } catch (erreur) {
+        refus.push([erreur.message, erreur.detail.motif]);
+      }
+      premiere.jeter();
+      return Promise.reject(new Error('écriture d\'essai jetée'));
+    },
+    rattraper: () => Promise.resolve(null),
+  });
+  const reponse = await plateau.appeler('connexion.demonstration', { compte: plateau.uuids.vendA2 });
+  assert.equal(reponse.ok, false);
+  assert.equal(reponse.refus.cle_message, 'refus.base.structure');
+  assert.deepEqual(refus, [['une écriture de la session attend déjà la validation de sa transaction', 'session']]);
+  assert.equal(plateau.stockage.getItem(CLE), avant, 'la session d\'avant revient dans le stockage');
+  assert.equal(plateau.page.__base.session.courante().user_id, plateau.ids.pA, 'aucune session du geste jeté ne reste ouverte');
+  assert.equal(plateau.photo(), photo);
+});

@@ -645,6 +645,45 @@ test('une confirmation qui porterait un id, ou qui lève : refus.base.structure,
   assert.equal(messages[1], 'confirmation impossible');
 });
 
+test('une clé symbole ne sort jamais, même d\'un geste sans jeton : au premier niveau du résultat, plus bas, dans une liste, non énumérable, ou dans la confirmation ; refus.base.structure, rien d\'écrit (contrôle du correctif)', async () => {
+  const SYMBOLE = Symbol('cache');
+  const ecrireEtRendre = (champs) => (tx, donnees, session) => {
+    tx.modifier('etablissements', session.etablissement_id, { telephone: '01 02 03 04 05' });
+    return { type: 'etablissements', id: session.etablissement_id, ...champs() };
+  };
+  const cas = [
+    ['essai.symbole_en_tete', () => ({ [SYMBOLE]: 'caché' }), 'essai.symbole_en_tete : le résultat porte une clé symbole, que la forme de la réponse ne lirait pas', 'gestes'],
+    ['essai.symbole_plus_bas', () => ({ detail: { liste: [{ [SYMBOLE]: 'caché' }] } }), 'résultat de essai.symbole_plus_bas : la clé symbole .detail.liste[0][Symbol(cache)] ne sort jamais de la base (aucune vérification ne la verrait)', 'sortie'],
+    ['essai.symbole_d_une_liste', () => ({ liste: Object.assign(['a'], { [SYMBOLE]: 'caché' }) }), 'résultat de essai.symbole_d_une_liste : la clé symbole .liste[Symbol(cache)] ne sort jamais de la base (aucune vérification ne la verrait)', 'sortie'],
+    ['essai.symbole_non_enumerable', () => ({ detail: Object.defineProperty({}, SYMBOLE, { value: 'caché', enumerable: false }) }), 'résultat de essai.symbole_non_enumerable : la clé symbole .detail[Symbol(cache)] ne sort jamais de la base (aucune vérification ne la verrait)', 'sortie'],
+  ];
+  const plateau = await pageDEssai('P@A1', {
+    ...Object.fromEntries(cas.map(([geste, champs]) => [geste, { espace: 'etablissement', action: ecrireEtRendre(champs) }])),
+    'essai.symbole_de_la_confirmation': gesteDuTelephone(() => ({ cle_message: 'confirmation.deconnexion', parametres: { [SYMBOLE]: 'caché' } })),
+  });
+  const photo = plateau.photo();
+  const telephone = plateau.moteur().un('etablissements', plateau.ids.A1).telephone;
+  const attendus = [
+    ...cas.map(([geste, , message, motif]) => [geste, message, motif]),
+    ['essai.symbole_de_la_confirmation', 'réponse du serveur : la clé symbole .confirmation.parametres[Symbol(cache)] ne sort jamais de la base (aucune vérification ne la verrait)', 'sortie'],
+  ];
+  for (const [geste] of attendus) {
+    const brute = await plateau.page.serveur(geste, {});
+    assert.deepEqual(refusDe(simple(brute)), STRUCTURE, geste);
+    assert.equal(brute.resultat, undefined, geste);
+    assert.equal(plateau.photo(), photo, geste);
+    assert.equal(plateau.moteur().un('etablissements', plateau.ids.A1).telephone, telephone, geste);
+  }
+  assert.deepEqual(consignesDe(plateau).map(([, detail]) => [detail.message, detail.detail.motif]), attendus.map(([, message, motif]) => [message, motif]));
+
+  const sortie = plateau.page.__base.sortie;
+  const leve = (valeur, message) => assert.throws(() => sortie.verifier(valeur, 'essai'), (erreur) => erreur.detail.motif === 'sortie' && erreur.message === message);
+  leve({ [SYMBOLE]: 1 }, 'essai : la clé symbole [Symbol(cache)] ne sort jamais de la base (aucune vérification ne la verrait)');
+  leve({ a: [{ b: Object.assign([], { [Symbol.for('autre')]: 1 }) }] }, 'essai : la clé symbole .a[0].b[Symbol(autre)] ne sort jamais de la base (aucune vérification ne la verrait)');
+  const permise = { a: [{ b: 'texte' }], c: null, d: 1 };
+  assert.equal(sortie.verifier(permise, 'essai'), permise, 'sans clé symbole, la valeur passe telle quelle');
+});
+
 /** Un stockage d'onglet dont l'écriture lève tant que `refuser` est vrai (stockage plein ou bloqué). */
 function stockageQuiRefuse() {
   const stockage = stockageEnMemoire();
@@ -746,20 +785,24 @@ test('une annonce aux autres onglets qui lève ne change pas la réponse : ok, �
 });
 
 test('les outils de l\'action : lectures dans la portée, le compte connecté, l\'empreinte et le jeton', async () => {
+  /* Le jeton, un uuid, se relève ici : un champ 'valeur' de la réponse ne porte jamais un uuid (contrôle du correctif). */
+  let jetonRecu = null;
   const plateau = await pageDEssai('V@A1', {
     'essai.outils': {
       espace: 'etablissement',
       jeton: 'etablissement',
       ...AVEC_JETON,
-      reponse: { etablissements: 'valeur', empreinte: 'valeur', jeton_recu: 'valeur', cible: 'valeur' },
-      action: (tx, donnees, session, outils) => ({
-        type: 'users',
-        id: outils.moi.id,
-        etablissements: outils.lire.ici('etablissements').map((ligne) => ligne.code),
-        empreinte: outils.empreinte,
-        jeton_recu: outils.jeton,
-        cible: outils.cible,
-      }),
+      reponse: { etablissements: 'valeur', empreinte: 'valeur', cible: 'valeur' },
+      action: (tx, donnees, session, outils) => {
+        jetonRecu = outils.jeton;
+        return {
+          type: 'users',
+          id: outils.moi.id,
+          etablissements: outils.lire.ici('etablissements').map((ligne) => ligne.code),
+          empreinte: outils.empreinte,
+          cible: outils.cible,
+        };
+      },
     },
   });
   const reponse = await plateau.appeler('essai.outils', { a: 1 }, { jeton: uuidFictif(24) });
@@ -767,7 +810,7 @@ test('les outils de l\'action : lectures dans la portée, le compte connecté, l
   assert.equal(reponse.resultat.type, 'utilisateur');
   assert.deepEqual(reponse.resultat.etablissements, ['A1']);
   assert.equal(reponse.resultat.empreinte, plateau.page.Empreinte.sha256(plateau.page.Empreinte.json({ geste: 'essai.outils', donnees: { a: 1 } })));
-  assert.equal(reponse.resultat.jeton_recu, uuidFictif(24));
+  assert.equal(jetonRecu, uuidFictif(24));
   assert.equal(reponse.resultat.cible, null, 'outils.cible : ce que la cible du geste a rendu');
 });
 

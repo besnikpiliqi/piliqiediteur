@@ -24,8 +24,9 @@
       geste à jeton lève quand elle lit un droit de son auteur : ce contrôle va dans la cible, que le rejeu refait),
       puis l'inscription du jeton (le résultat sous son nom polymorphe). Enfin le résultat publié (une ligne rejouée
       que l'auteur ne voit pas est introuvable ; d'un geste à jeton, seulement les champs de la forme de sa réponse,
-      chaque référence relue dans la portée de la session, introuvable sinon), la confirmation et la réponse entière,
-      vérifiées : une clé interdite ou une erreur du geste annule la transaction ;
+      chaque référence relue dans la portée de la session, introuvable sinon, et aucun uuid dans un champ 'valeur'),
+      la confirmation et la réponse entière, vérifiées : une clé interdite, une clé symbole ou une erreur du geste
+      annule la transaction ;
    7. écrit ou efface la session, pour les seuls gestes qui la changent, une fois les contrôles différés de la
       transaction passés et avant sa validation : une écriture de la session qui échoue jette la transaction, et le
       refus dit vrai, rien n'est écrit ; jusqu'à la validation, l'onglet lit encore la session d'avant
@@ -36,8 +37,8 @@
    9. rend la réponse calculée à l'étape 6, { ok: true, resultat, rejoue, confirmation }, ou { ok: false, refus: {
       cle_message, parametres, regle } } ; le résultat, sans la session, désigne sa ligne par { type (son nom
       polymorphe, ou le nom de sa table quand elle n'en a pas), uuid }, jamais par son id, et aucune réponse ne porte
-      une clé « id », une clé qui finit par « _id » ni une colonne secrète (cahier/2, « Désignation d'une ligne ») ;
-      une erreur du code, rendue en refus.base.structure.
+      une clé « id », une clé qui finit par « _id », une colonne secrète (cahier/2, « Désignation d'une ligne ») ni une
+      clé symbole ; une erreur du code, rendue en refus.base.structure.
 
    Chaque refus passe par le catalogue des messages, en français : refus d'une règle de la base (refus.<table>.<règle>),
    refus d'une action (refus.<domaine>.<motif>), autorisation manquante (refus.autorisation, avec le libellé de
@@ -49,6 +50,8 @@ const serveur = (() => {
   'use strict';
 
   const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/u;
+  /** Un uuid n'importe où dans un texte, en minuscules ou en majuscules (PostgreSQL lit les deux comme le même uuid). */
+  const UUID_DANS_UN_TEXTE = /[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/iu;
   const ORIGINES = Object.freeze(['geste', 'systeme', 'onglet']);
   const plume = Session.prendreLaPlume();
   /** Le compteur des appels de l'onglet, { geste, origine } gelés, que serveur.appels() copie. */
@@ -367,10 +370,25 @@ const serveur = (() => {
   }
 
   /**
+   * Vrai quand des données (donneesSeules : sans cycle) portent un uuid, dans un texte ou dans une clé, à toute
+   * profondeur.
+   */
+  function porteUnUuid(valeur) {
+    if (typeof valeur === 'string') {
+      return UUID_DANS_UN_TEXTE.test(valeur);
+    }
+    if (valeur === null || typeof valeur !== 'object') {
+      return false;
+    }
+    return Object.entries(valeur).some(([cle, sous]) => UUID_DANS_UN_TEXTE.test(cle) || porteUnUuid(sous));
+  }
+
+  /**
    * Les champs d'un résultat d'un geste à jeton, tenus à la forme de sa réponse (definition.reponse) : seuls ses champs
-   * sortent, et un champ non déclaré, ou une valeur qui n'est pas des données, est une erreur du code ; une référence
-   * est null ou l'uuid d'une ligne de sa table que la session voit, relue par `lecteur` (la portée de la session),
-   * sinon Introuvable, sans rien rendre.
+   * sortent, et un champ non déclaré, une valeur qui n'est pas des données, ou un champ 'valeur' qui porte un uuid (une
+   * ligne se désigne par { reference }, relue dans la portée), est une erreur du code ; une référence est null ou
+   * l'uuid d'une ligne de sa table que la session voit, relue par `lecteur` (la portée de la session), sinon
+   * Introuvable, sans rien rendre.
    */
   function champsDeLaForme(definition, geste, champs, lecteur) {
     const forme = definition.reponse;
@@ -382,6 +400,9 @@ const serveur = (() => {
       if (sorte === 'valeur') {
         if (!donneesSeules(valeur)) {
           throw new ErreurTechnique(`${geste} : le champ ${champ} de la réponse n'est pas une valeur de données`, { motif: 'gestes' });
+        }
+        if (porteUnUuid(valeur)) {
+          throw new ErreurTechnique(`${geste} : le champ ${champ} de la réponse porte un uuid, que jamais un champ 'valeur' ne porte : une ligne se désigne par { reference }`, { motif: 'gestes' });
         }
         return;
       }
@@ -403,10 +424,15 @@ const serveur = (() => {
    * { type (table), id, ... } devient { type (typePublic), uuid, ... } ; la session, que seule la plume lit, reste à part.
    * Au rejeu, la ligne rendue se lit dans la portée de la session : une ligne que l'auteur ne voit pas est introuvable.
    * Le résultat d'un geste à jeton ne porte que les champs de la forme de sa réponse, à la demande neuve comme au rejeu.
+   * Aucun résultat, à la demande neuve comme au rejeu, ne porte une clé symbole, que la forme ne lit pas et que le reste
+   * de l'objet recopierait : ici, au premier niveau ; plus bas, __base.sortie.verifier la refuse.
    */
   function publier(tx, definition, geste, resultat, rejoue, lecteur) {
     if (resultat === null || typeof resultat !== 'object' || Array.isArray(resultat) || typeof resultat.type !== 'string' || resultat.id === undefined) {
       throw new ErreurTechnique(`${geste} : l'action rend un objet { type, id, ... }`, { motif: 'gestes' });
+    }
+    if (Object.getOwnPropertySymbols(resultat).length > 0) {
+      throw new ErreurTechnique(`${geste} : le résultat porte une clé symbole, que la forme de la réponse ne lirait pas`, { motif: 'gestes' });
     }
     const { type, id, session, ...autres } = resultat;
     const colonne = __base.lectures.designation(type);

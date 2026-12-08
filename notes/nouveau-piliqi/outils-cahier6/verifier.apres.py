@@ -1,0 +1,1009 @@
+"""Les contrôles de chaque construction de la maquette (plan, 1.16 : C1 à C15).
+
+build.py appelle verifier.verifier() avant d'écrire la page ; chaque contrôle rend la liste de ses échecs, chacun un
+message qui dit quoi corriger. Les contrôles qui lisent la page chargée (tables, moteur, messages, gestes, référentiels,
+numéros, cas de refus) passent par outils/introspection.js, qui charge la base comme les tests Node ; les autres lisent
+les sources. Un contrôle qui n'a encore rien à contrôler le dit dans NOTES (build.py ne les imprime pas, run-all.sh
+et les tests de la maquette les lisent) au lieu de passer en silence.
+
+Les constantes en tête sont ce que « chaque module complète » (plan, 1.16) :
+- TABLES_ATTENDUES (C2) : le nombre de tables de cahier/2 que le dernier module a noté ;
+- MODULE_ATTEINT : le dernier module livré ;
+- CLES_DE_S_MIGREES (C8) : les clés de S dont les écrans sont rebranchés sur les tables ;
+- MODULES_AUX_ECRANS_REBRANCHES (C9) : les modules dont les écrans n'écrivent plus par un geste de transition ;
+- GESTES_A_JETON (C9) : les gestes qui portent un jeton (paiements-et-avoirs.md) ;
+- LECTURES_PERMISES_DE_LA_REGLE (C10) : le nombre d'entrées feuilles de la section « Seules lectures permises ».
+
+La nature et le message de chaque règle d'une table en service (C6) sont dans cahier/6-correspondance-base-maquette.md
+(plan, 1.19), que C11 compare à SCHEMA dans les deux sens."""
+import hashlib
+import json
+import pathlib
+import re
+import subprocess
+import sys
+
+sys.dont_write_bytecode = True
+sys.path.insert(0, str(pathlib.Path(__file__).parent))
+import generer_schema  # noqa: E402
+
+TABLES_ATTENDUES = 189
+MODULE_ATTEINT = 1
+CLES_DE_S_MIGREES = ()
+MODULES_AUX_ECRANS_REBRANCHES = ()
+MODULE_DE_LA_FIN_DES_TRANSITIONS = 18
+GESTES_A_JETON = ('compte.creer', 'administrateur.creer')
+LECTURES_PERMISES_DE_LA_REGLE = 53
+PLAFOND_DE_LA_PAGE = 8 * 1024 * 1024
+REGISTRES = ('A', 'F', 'I', 'CH')
+MARQUES = ('affichage(', 'ecrit(', 'reprendreLaMarque(')
+
+# cahier/6-correspondance-base-maquette.md (plan, 1.19 ; C6 et C11) : une section « Partie N · … » par partie de
+# cahier/2, une ligne par règle d'une table en service. La nature d'une règle est sa sorte, puis « métier » (un geste
+# l'atteint et montre son message refus.<table>.<règle>), « structure · précontrôle » (le geste refuse avant elle par la
+# clé de la colonne Message, que C6 exige au catalogue et dans le code) ou « structure · <raison> » (aucun geste ne
+# l'atteint ; un refus qui viendrait quand même montre refus.base.structure). Les raisons, expliquées dans « Lire ce
+# tableau » de cahier/6, sont celles de RAISONS_DU_MESSAGE_GENERIQUE (I3 de la revue du module 1 : « Une erreur métier
+# s'affiche partout en alerte claire, en français, qui dit pourquoi le geste est refusé », ecrans.md).
+CORRESPONDANCE = '6-correspondance-base-maquette.md'
+SORTES_DE_LA_CORRESPONDANCE = {'unicites': 'unicité', 'cles': 'clé', 'controles': 'contrôle', 'declencheurs': 'déclencheur'}
+RAISONS_DU_MESSAGE_GENERIQUE = ('désignation', 'référence lue', 'valeur du code', 'préparée par le geste', 'figée', 'jamais supprimée', 'hors du module', 'référentiel')
+ENTETE_DES_REGLES = ('Règle', 'Table', 'Nature', 'Réaction de la maquette', 'Message', 'Test de la maquette', 'Test de PILIQI')
+ENTETE_DES_PHRASES = ('Fichier', 'Phrase', 'Règles de `cahier/2`', 'État')
+SECTION_DES_PHRASES = 'Ce que les règles disent que la base refuse'
+SECTIONS_DE_LA_CORRESPONDANCE = ('Ce que la maquette ne prouve pas', SECTION_DES_PHRASES, 'Démonstration seule')
+
+NOTES = []
+
+
+def chemins(maquette):
+    maquette = pathlib.Path(maquette)
+    return {
+        'maquette': maquette,
+        'demo': maquette / 'demo',
+        'base': maquette / 'demo' / 'base',
+        'cahier': maquette.parent / 'cahier',
+        'plan': maquette.parent / 'PLAN-BASE-DANS-LE-NAVIGATEUR.md',
+        'regle': maquette.parent.parent / '.claude' / 'rules' / 'isolation-et-lectures.md',
+    }
+
+
+def lire(chemin):
+    return pathlib.Path(chemin).read_text(encoding='utf-8')
+
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Lecture du JavaScript : commentaires et chaînes mis à blanc, le code d'une expression `${…}` gardé.
+# ---------------------------------------------------------------------------------------------------------------------
+
+AVANT_UNE_EXPRESSION_REGULIERE = set('(,=:[!&|?{};+-*%<>~^')
+MOTS_AVANT_UNE_EXPRESSION_REGULIERE = ('return', 'typeof', 'case', 'in', 'of', 'delete', 'void', 'throw', 'new', 'else', 'do')
+
+
+def sans_commentaires_ni_chaines(texte):
+    """Le même texte, de même longueur et mêmes sauts de ligne, avec chaque commentaire et chaque contenu de chaîne ou de
+    gabarit remplacé par des espaces ; le code d'un `${…}` reste, et les guillemets des chaînes aussi."""
+    sortie = []
+    i = 0
+    n = len(texte)
+    pile = []  # accolades ouvertes : 'code' ou 'gabarit' (retour au gabarit à la fermeture d'un `${`)
+    dernier_significatif = ''
+
+    def blanchir(segment):
+        return ''.join(c if c == '\n' else ' ' for c in segment)
+
+    def mot_precedent():
+        reste = ''.join(sortie).rstrip()
+        trouve = re.search(r'([A-Za-z_$][\w$]*)$', reste)
+        return trouve.group(1) if trouve else ''
+
+    def lire_un_gabarit(debut):
+        """Lit un gabarit à partir du caractère qui suit l'ouvrant ou la fermeture d'un `${`, jusqu'à la fin du gabarit
+        (rend l'index après la dernière « ` ») ou jusqu'à un `${` (rend l'index après lui, avec une marque)."""
+        j = debut
+        while j < n:
+            c = texte[j]
+            if c == '\\':
+                sortie.append('  ' if texte[j + 1:j + 2] != '\n' else ' \n')
+                j += 2
+            elif c == '`':
+                sortie.append('`')
+                return j + 1, False
+            elif c == '$' and texte[j + 1:j + 2] == '{':
+                sortie.append('${')
+                return j + 2, True
+            else:
+                sortie.append('\n' if c == '\n' else ' ')
+                j += 1
+        return j, False
+
+    while i < n:
+        c = texte[i]
+        suivant = texte[i + 1:i + 2]
+        if c == '/' and suivant == '/':
+            fin = texte.find('\n', i)
+            fin = n if fin < 0 else fin
+            sortie.append(blanchir(texte[i:fin]))
+            i = fin
+        elif c == '/' and suivant == '*':
+            fin = texte.find('*/', i + 2)
+            fin = n if fin < 0 else fin + 2
+            sortie.append(blanchir(texte[i:fin]))
+            i = fin
+        elif c in '\'"':
+            j = i + 1
+            while j < n and texte[j] != c and texte[j] != '\n':
+                j += 2 if texte[j] == '\\' else 1
+            sortie.append(c + blanchir(texte[i + 1:j]) + (c if j < n and texte[j] == c else ''))
+            i = j + 1
+            dernier_significatif = c
+        elif c == '`':
+            sortie.append('`')
+            i, ouvre = lire_un_gabarit(i + 1)
+            if ouvre:
+                pile.append('gabarit')
+            dernier_significatif = '`'
+        elif c == '{':
+            pile.append('code')
+            sortie.append(c)
+            i += 1
+            dernier_significatif = c
+        elif c == '}':
+            sortie.append(c)
+            i += 1
+            if pile and pile.pop() == 'gabarit':
+                i, ouvre = lire_un_gabarit(i)
+                if ouvre:
+                    pile.append('gabarit')
+            dernier_significatif = '}'
+        elif c == '/':
+            reguliere = dernier_significatif == '' or dernier_significatif in AVANT_UNE_EXPRESSION_REGULIERE or mot_precedent() in MOTS_AVANT_UNE_EXPRESSION_REGULIERE
+            if reguliere:
+                j = i + 1
+                dans_une_classe = False
+                while j < n and texte[j] != '\n':
+                    if texte[j] == '\\':
+                        j += 2
+                        continue
+                    if texte[j] == '[':
+                        dans_une_classe = True
+                    elif texte[j] == ']':
+                        dans_une_classe = False
+                    elif texte[j] == '/' and not dans_une_classe:
+                        break
+                    j += 1
+                sortie.append('/' + blanchir(texte[i + 1:j]) + '/')
+                i = j + 1
+                dernier_significatif = '/'
+            else:
+                sortie.append(c)
+                i += 1
+                dernier_significatif = c
+        else:
+            sortie.append(c)
+            i += 1
+            if not c.isspace():
+                dernier_significatif = c
+    return ''.join(sortie)
+
+
+def corps_entre_accolades(texte, ouverture):
+    """Le texte de l'accolade ouverte à l'index `ouverture` (de `{` à son `}` apparié), sur un texte déjà mis à blanc."""
+    profondeur = 0
+    for i in range(ouverture, len(texte)):
+        if texte[i] == '{':
+            profondeur += 1
+        elif texte[i] == '}':
+            profondeur -= 1
+            if profondeur == 0:
+                return texte[ouverture:i + 1]
+    return texte[ouverture:]
+
+
+def numero_de_ligne(texte, index):
+    return texte.count('\n', 0, index) + 1
+
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Introspection de la page chargée
+# ---------------------------------------------------------------------------------------------------------------------
+
+_introspection = {}
+
+
+def introspection(c):
+    cle = str(c['maquette'])
+    if cle not in _introspection:
+        try:
+            resultat = subprocess.run(['node', str(c['maquette'] / 'outils' / 'introspection.js')], capture_output=True, text=True, cwd=c['maquette'], timeout=120)
+        except FileNotFoundError:
+            raise RuntimeError('verifier.py a besoin de node (les tests de la maquette aussi) : node est introuvable')
+        if resultat.returncode != 0:
+            raise RuntimeError('outils/introspection.js a échoué : ' + (resultat.stderr.strip() or resultat.stdout.strip())[:2000])
+        _introspection[cle] = json.loads(resultat.stdout)
+    return _introspection[cle]
+
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Les contrôles
+# ---------------------------------------------------------------------------------------------------------------------
+
+def c0_fichiers_de_la_page(c):
+    """Chaque fichier de base/ et de fictif/ est dans fichiers-de-la-page.json, et chaque fichier de la liste existe."""
+    echecs = []
+    liste = json.loads(lire(c['demo'] / 'fichiers-de-la-page.json'))
+    declares = set(liste['base']) | set(liste['fictif']) | set(liste['demonstration'])
+    for fichier in sorted(declares):
+        if not (c['demo'] / fichier).is_file():
+            echecs.append(f'C0 : {fichier} est dans fichiers-de-la-page.json et n\'existe pas ; le créer ou le retirer de la liste')
+    for dossier in ('base', 'fictif'):
+        for chemin in sorted((c['demo'] / dossier).rglob('*.js')):
+            relatif = chemin.relative_to(c['demo']).as_posix()
+            if relatif not in declares:
+                echecs.append(f'C0 : {relatif} n\'est pas dans fichiers-de-la-page.json, la page ne le chargerait pas ; l\'y ajouter à sa place (plan, 1.2)')
+    return echecs
+
+
+def c1_schema(c):
+    message = generer_schema.controle_c1(c['cahier'] / '2-base-de-donnees.md', c['base'] / 'schema.js')
+    return [f'C1 : {message}'] if message else []
+
+
+def c2_compte_des_tables(c):
+    nombre = len(introspection(c)['tables'])
+    if nombre != TABLES_ATTENDUES:
+        return [f'C2 : la maquette a {nombre} tables et verifier.py en attend {TABLES_ATTENDUES} ; si cahier/2 a changé voulu, mettre TABLES_ATTENDUES à {nombre} dans outils/verifier.py et le dire dans le compte rendu du module']
+    return []
+
+
+def c3_tables_en_service(c):
+    echecs = []
+    en_service = json.loads(lire(c['base'] / 'tables-en-service.json'))
+    tables = set(introspection(c)['tables'])
+    for table in sorted(set(en_service)):
+        if table not in tables:
+            echecs.append(f'C3 : la table {table} de tables-en-service.json n\'existe pas dans SCHEMA ; la corriger ou la retirer')
+    for table in sorted({t for t in en_service if en_service.count(t) > 1}):
+        echecs.append(f'C3 : la table {table} est deux fois dans tables-en-service.json')
+    return echecs
+
+
+def c4_declencheurs(c):
+    echecs = []
+    donnees = introspection(c)
+    for ecart in donnees['ecarts_au_registre']:
+        echecs.append(f'C4 : {ecart} ; corriger le registre (base/declencheurs/) ou cahier/2')
+    if donnees['moteur']['erreur'] is not None:
+        echecs.append(f'C4 : le moteur refuse de démarrer sur les tables en service : {donnees["moteur"]["erreur"]}')
+    return echecs
+
+
+def c5_cascades(c):
+    return [f'C5 : la clé {cle} est en cascade dans une table en service ; PILIQI n\'a aucune cascade (retirer « ; en cascade » de cahier/2 et faire retirer les lignes filles par l\'action)' for cle in introspection(c)['cascades']]
+
+
+def regles_en_service(donnees):
+    """Chaque règle d'une table en service : (table, règle, sorte au sens de cahier/6)."""
+    return [(table, regle, sorte) for table in donnees['tables_en_service'] for cle, sorte in SORTES_DE_LA_CORRESPONDANCE.items() for regle in donnees['regles'][table][cle]]
+
+
+def cellules(ligne):
+    """Les cellules d'une ligne de tableau « | a | b | » ; aucune cellule de cahier/6 ne contient de « | »."""
+    return [cellule.strip() for cellule in ligne.strip()[1:-1].split('|')]
+
+
+def ligne_de_regle(valeurs):
+    """Une ligne de règle de cahier/6, ou la raison pour laquelle elle est illisible."""
+    if len(valeurs) != len(ENTETE_DES_REGLES):
+        return None, f'{len(valeurs)} cellules au lieu de {len(ENTETE_DES_REGLES)}'
+    regle = re.fullmatch(r'`([a-z_0-9]+)`', valeurs[0])
+    table = re.fullmatch(r'[a-z_0-9]+', valeurs[1])
+    nature = re.fullmatch(r'(unicité|clé|contrôle|déclencheur) · (?:métier|structure · (.+))', valeurs[2])
+    message = re.fullmatch(r'`([a-z_0-9.]+)`', valeurs[4])
+    if regle is None or table is None:
+        return None, 'la règle s\'écrit `nom`, suivie du nom de sa table'
+    if nature is None:
+        return None, 'la nature s\'écrit « <sorte> · métier » ou « <sorte> · structure · <raison> », la sorte étant unicité, clé, contrôle ou déclencheur'
+    if message is None:
+        return None, 'le message s\'écrit `clé`'
+    return {'regle': regle.group(1), 'table': valeurs[1], 'sorte': nature.group(1), 'raison': nature.group(2), 'message': message.group(1)}, None
+
+
+def ligne_de_phrase(valeurs):
+    """Une ligne de la section des phrases de cahier/6, ou la raison pour laquelle elle est illisible."""
+    if len(valeurs) != len(ENTETE_DES_PHRASES):
+        return None, f'{len(valeurs)} cellules au lieu de {len(ENTETE_DES_PHRASES)}'
+    if valeurs[2] == 'aucune':
+        return {'fichier': valeurs[0], 'regles': []}, None
+    regles = [re.fullmatch(r'`([a-z_0-9]+)\.([a-z_0-9]+)`', morceau) for morceau in valeurs[2].split(' ; ')]
+    if any(trouve is None for trouve in regles):
+        return None, 'les règles s\'écrivent `table.règle`, séparées par « ; », ou « aucune »'
+    return {'fichier': valeurs[0], 'regles': [(trouve.group(1), trouve.group(2)) for trouve in regles]}, None
+
+
+def lire_la_correspondance(c):
+    """Lit cahier/6 ; rend None s'il n'existe pas, sinon les lignes des règles (sections « Partie N · … », chacune avec
+    sa partie), celles de la section des phrases, les titres des sections et les lignes illisibles, chaque ligne avec son
+    numéro dans le fichier."""
+    chemin = c['cahier'] / CORRESPONDANCE
+    if not chemin.is_file():
+        return None
+    lu = {'regles': [], 'phrases': [], 'sections': [], 'illisibles': []}
+    section = None
+    for numero, ligne in enumerate(lire(chemin).splitlines(), start=1):
+        if ligne.startswith('## '):
+            titre = ligne[3:].strip()
+            lu['sections'].append(titre)
+            partie = re.match(r'Partie (\d+) · ', titre)
+            section = ('partie', int(partie.group(1))) if partie else (('phrases', None) if titre == SECTION_DES_PHRASES else None)
+            continue
+        if section is None or not ligne.startswith('|'):
+            continue
+        valeurs = cellules(ligne)
+        if all(re.fullmatch(r':?-{3,}:?', valeur) for valeur in valeurs):
+            continue
+        if section[0] == 'phrases':
+            if tuple(valeurs) == ENTETE_DES_PHRASES:
+                continue
+            lue, raison = ligne_de_phrase(valeurs)
+            cible = 'phrases'
+        else:
+            if tuple(valeurs) == ENTETE_DES_REGLES:
+                continue
+            lue, raison = ligne_de_regle(valeurs)
+            cible = 'regles'
+        if lue is None:
+            lu['illisibles'].append((numero, raison))
+        else:
+            lue['numero'] = numero
+            lue['partie'] = section[1]
+            lu[cible].append(lue)
+    return lu
+
+
+def c6_messages(c):
+    """Chaque clé de message utilisée est au catalogue, et l'inverse. Chaque règle d'une table en service a son message
+    refus.<table>.<règle> ou une ligne « structure » dans cahier/6, jamais les deux : « métier » exige ce message au
+    catalogue et dans la colonne Message ; « structure · précontrôle », une clé de refus du catalogue que le code écrit ;
+    « structure · <raison> », une raison de RAISONS_DU_MESSAGE_GENERIQUE et refus.base.structure. Une ligne pour une
+    règle qu'aucune table en service n'a échoue aussi."""
+    echecs = []
+    donnees = introspection(c)
+    messages = donnees['messages']
+    catalogue = set(messages['catalogue'])
+    usage = set(messages['ecrites']) | set(messages['familles'])
+    regles = set(messages['regles_de_la_base'])
+    for cle in sorted(usage - catalogue):
+        echecs.append(f'C6 : la clé de message {cle} est utilisée et absente de demo/messages-fr.json ; l\'y ajouter')
+    for cle in sorted(catalogue - usage - regles):
+        echecs.append(f'C6 : la clé de message {cle} est dans demo/messages-fr.json et aucun code ne l\'utilise ; la retirer ou écrire le code qui s\'en sert')
+    lu = lire_la_correspondance(c)
+    if lu is None:
+        echecs.append(f'C6 : cahier/{CORRESPONDANCE} n\'existe pas ; C6 y lit la nature et le message de chaque règle d\'une table en service (plan, 1.19)')
+        return echecs
+    lignes = {}
+    for ligne in lu['regles']:
+        lignes.setdefault((ligne['table'], ligne['regle']), ligne)
+    existantes = set()
+    for table, regle, _ in regles_en_service(donnees):
+        existantes.add((table, regle))
+        propre = f'refus.{table}.{regle}'
+        a_son_message = propre in catalogue
+        ligne = lignes.get((table, regle))
+        if ligne is None:
+            if not a_son_message:
+                echecs.append(f'C6 : la règle {regle} de {table} n\'a ni message {propre} ni ligne dans cahier/6 ; écrire son message, ou contrôler avant l\'écriture avec un message et l\'y noter « structure · précontrôle », ou y écrire pourquoi aucun geste ne l\'atteint')
+            continue
+        ou = f'cahier/6, ligne {ligne["numero"]}'
+        raison = ligne['raison']
+        if raison is None:
+            if not a_son_message:
+                echecs.append(f'C6 : la règle {regle} de {table} est « métier » ({ou}) et n\'a pas son message {propre} dans demo/messages-fr.json ; l\'y écrire, ou noter la règle « structure »')
+            elif ligne['message'] != propre:
+                echecs.append(f'C6 : la règle {regle} de {table} est « métier » ({ou}) et sa colonne Message donne {ligne["message"]} ; y écrire {propre}')
+        elif a_son_message:
+            echecs.append(f'C6 : la règle {regle} de {table} a son message {propre} et est « structure » ({ou}) ; la noter « métier », ou retirer son message')
+        elif raison == 'précontrôle':
+            if ligne['message'] == 'refus.base.structure' or ligne['message'] not in catalogue or ligne['message'] not in messages['ecrites']:
+                echecs.append(f'C6 : le précontrôle de la règle {regle} de {table} ({ou}) refuse par {ligne["message"]}, absente du catalogue ou du code, ou générique ; écrire le message du précontrôle, ou corriger la ligne')
+        elif raison not in RAISONS_DU_MESSAGE_GENERIQUE:
+            echecs.append(f'C6 : la raison « {raison} » de la règle {regle} de {table} ({ou}) n\'est ni « précontrôle » ni l\'une de RAISONS_DU_MESSAGE_GENERIQUE')
+        elif ligne['message'] != 'refus.base.structure':
+            echecs.append(f'C6 : la règle {regle} de {table} est « structure · {raison} » ({ou}) et sa colonne Message donne {ligne["message"]} ; y écrire refus.base.structure')
+    for (table, regle), ligne in sorted(lignes.items()):
+        if (table, regle) not in existantes:
+            echecs.append(f'C6 : cahier/6 (ligne {ligne["numero"]}) donne une nature à la règle {regle} de {table}, qui n\'est la règle d\'aucune table en service ; retirer la ligne')
+    return echecs
+
+
+# Ce qu'un écran (app-*.js) ne nomme jamais (C7) : le moteur et la base sans portée, et tout ce qui les ouvre autrement
+# (F4 et m5 de la revue du module 1, F4 du second contrôle) : la liste des comptes de toutes les sociétés, l'accès des
+# tests, les données fictives, la persistance, la fabrique des moteurs, les déclencheurs, la déclaration d'un geste, les
+# stockages de la base et de la session ; l'accès calculé à un nom global (globalThis[…], window[…], self[…],
+# Reflect.…) ; le code fait d'un texte (Function(…), eval, même pris comme une valeur ((0, eval)(…)), import(…)
+# dynamique, constructor, setTimeout ou setInterval d'un texte) ; la fenêtre prise comme une valeur (self, window ou
+# globalThis hors d'un accès à un membre nommé, top, parent, frames, opener, defaultView, window.window…, et this, qui
+# la donne hors d'une méthode : au premier niveau d'un script, même strict, et dans une flèche qui y est écrite), qui
+# ouvrirait tout le reste par un alias ; le compteur du serveur (__appelsServeur, remettreLeCompteur, serveur.appels),
+# que seul l'accès des tests lit et remet (troisième contrôle) ; Demonstration hors de .etat, .prete et .bandeau, et
+# GESTES hors de .definition, .noms et .ESPACES, ce qui refuse aussi leurs alias et leurs déstructurations. La page
+# construite enferme de plus la base dans une fermeture (build.py) : ces noms n'y sont pas globaux ; C7 garde les
+# écrans de les chercher. Chaque app-*.js commence de plus par 'use strict' (c7_mode_strict).
+INTERDITS_DE_C7 = (
+    (re.compile(r'(?<![\w$.])moteur\b'), 'moteur'),
+    (re.compile(r'SCHEMA\s*\.\s*tables'), 'SCHEMA.tables'),
+    (re.compile(r'(?<![\w$.])tx\.'), 'tx.'),
+    (re.compile(r'(?<![\w$.])__base\b'), '__base'),
+)
+INTERDITS_DE_C7_AUX_ECRANS = (
+    (re.compile(r'(?<![\w$])Demonstration\s*(\.\s*comptes\b|\[)'), 'Demonstration.comptes'),
+    (re.compile(r'(?<![\w$])__piliqi\b'), '__piliqi'),
+    (re.compile(r'(?<![\w$.])FICTIF\b'), 'FICTIF'),
+    (re.compile(r'(?<![\w$.])Persistance\b'), 'Persistance'),
+    (re.compile(r'(?<![\w$.])Moteur\b'), 'Moteur'),
+    (re.compile(r'(?<![\w$.])DECLENCHEURS\b'), 'DECLENCHEURS'),
+    (re.compile(r'(?<![\w$])GESTES\s*\.\s*declarer\b'), 'GESTES.declarer'),
+    (re.compile(r'(?<![\w$])sessionStorage\b'), 'sessionStorage'),
+    (re.compile(r'(?<![\w$])indexedDB\b'), 'indexedDB'),
+    (re.compile(r'(?<![\w$.])Session\s*\.\s*brancherStockage\b'), 'Session.brancherStockage'),
+    (re.compile(r'(?<![\w$.])globalThis\s*\['), 'globalThis['),
+    (re.compile(r'(?<![\w$.])window\s*\['), 'window['),
+    (re.compile(r'(?<![\w$.])self\s*\['), 'self['),
+    (re.compile(r'(?<![\w$.])Reflect\s*\.'), 'Reflect.'),
+    (re.compile(r'(?<![\w$.])Function\s*\('), 'Function('),
+    (re.compile(r'(?<![\w$.])eval\s*\('), 'eval('),
+    (re.compile(r'(?<![\w$.])eval\b(?!\s*\()'), 'eval'),
+    (re.compile(r'(?<![\w$.])import\s*\('), 'import('),
+    (re.compile(r'(?<![\w$.])this\b'), 'this'),
+    (re.compile(r'(?<![\w$])(?:__appelsServeur|remettreLeCompteur)\b'), 'le compteur du serveur'),
+    (re.compile(r'(?<![\w$])serveur\s*\.\s*appels\b'), 'le compteur du serveur'),
+    (re.compile(r'(?<![\w$])constructor\b'), 'constructor'),
+    (re.compile(r'(?<![\w$.])(?:setTimeout|setInterval)\s*\(\s*[\'"`]'), 'setTimeout ou setInterval d\'un texte'),
+    (re.compile(r'(?<![\w$])defaultView\b'), 'defaultView'),
+    (re.compile(r'(?<![\w$.])(?:self|window|globalThis)\b(?!\s*(?:\.\s*[A-Za-z_$]|\[))'), 'la fenêtre comme une valeur'),
+    (re.compile(r'(?<![\w$.])(?:self|window|globalThis)\s*\.\s*(?:self|window|globalThis|top|parent|frames|opener)\b'), 'la fenêtre comme une valeur'),
+    (re.compile(r'(?<![\w$.])(?:top|parent|frames|opener)\b'), 'la fenêtre comme une valeur'),
+    (re.compile(r'(?<![\w$])Demonstration\b(?!\s*(?:\.\s*(?:etat|prete|bandeau|comptes)\b|\[))'), 'Demonstration'),
+    (re.compile(r'(?<![\w$])GESTES\b(?!\s*\.\s*(?:definition|noms|ESPACES|declarer)\b)'), 'GESTES'),
+)
+
+
+# Ce qu'un fichier des gestes (base/gestes.js, base/gestes/*.js) ne nomme jamais (C7, second contrôle) : le moteur,
+# même par __base.moteur(). Un geste lit par la transaction (tx) dans sa cible et son action, et par ses outils (la
+# portée de la session) dans son rejeu, qui ne reçoit pas la transaction ; une lecture du moteur se ferait hors de la
+# transaction et hors de toute portée.
+INTERDITS_DE_C7_AUX_GESTES = (
+    (re.compile(r'(?<![\w$])moteur\b'), 'moteur'),
+)
+
+
+def c7_lectures_directes(c):
+    """Aucun écran ne lit la base sans portée : les app-*.js ne nomment rien de INTERDITS_DE_C7 ni de
+    INTERDITS_DE_C7_AUX_ECRANS ; demonstration.js ne nomme rien de INTERDITS_DE_C7 hors de Demonstration.comptes et de
+    __piliqi.lire, ses deux seules lectures directes permises ; aucun fichier des gestes ne nomme rien de
+    INTERDITS_DE_C7_AUX_GESTES."""
+    echecs = []
+    fichiers_des_gestes = [c['demo'] / 'base' / 'gestes.js', *sorted((c['demo'] / 'base' / 'gestes').glob('*.js'))]
+    for chemin in fichiers_des_gestes:
+        if not chemin.is_file():
+            continue
+        propre = sans_commentaires_ni_chaines(lire(chemin))
+        nom_court = chemin.relative_to(c['demo'] / 'base').as_posix()
+        for motif, nom in INTERDITS_DE_C7_AUX_GESTES:
+            for trouve in motif.finditer(propre):
+                echecs.append(f'C7 : {nom_court}:{numero_de_ligne(propre, trouve.start())} nomme « {nom} » : un geste lit par la transaction dans sa cible et son action, et par ses outils dans son rejeu ; il ne lit jamais le moteur hors de la transaction ni de la portée')
+    for chemin in sorted(c['demo'].glob('app-*.js')):
+        propre = sans_commentaires_ni_chaines(lire(chemin))
+        for motif, nom in INTERDITS_DE_C7 + INTERDITS_DE_C7_AUX_ECRANS:
+            for trouve in motif.finditer(propre):
+                echecs.append(f'C7 : {chemin.name}:{numero_de_ligne(propre, trouve.start())} nomme « {nom} » : un écran lit les tables par Lire et LP et écrit par serveur (base/lire.js, base/lectures-permises.js) ; il ne touche jamais le moteur, la base ni ce qui les ouvre sans portée')
+    demonstration = c['demo'] / 'demonstration.js'
+    propre = sans_commentaires_ni_chaines(lire(demonstration))
+    autorises = []
+    trouve = re.search(r'function comptes\(\)\s*\{', propre)
+    if trouve:
+        corps = corps_entre_accolades(propre, trouve.end() - 1)
+        autorises.append((trouve.end() - 1, trouve.end() - 1 + len(corps)))
+    for trouve in re.finditer(r'(?m)^\s*lire:\s*\(table, filtre = \{\}\)\s*=>[^\n]*$', propre):
+        autorises.append((trouve.start(), trouve.end()))
+    for motif, nom in INTERDITS_DE_C7:
+        for trouve in motif.finditer(propre):
+            if not any(debut <= trouve.start() < fin for debut, fin in autorises):
+                echecs.append(f'C7 : demonstration.js:{numero_de_ligne(propre, trouve.start())} nomme « {nom} » hors de Demonstration.comptes et de __piliqi.lire, les deux seules lectures directes permises')
+    return echecs
+
+
+MODE_STRICT_EN_TETE = re.compile(r'\A\s*(?:(?://[^\n]*(?:\n|\Z)|/\*.*?\*/)\s*)*([\'"])use strict\1\s*;', re.S)
+
+
+def c7_mode_strict(c):
+    """Chaque app-*.js commence par la directive 'use strict' (seuls des commentaires la précèdent) : les écrans se
+    lisent en mode strict, quel que soit l'ordre de APP_JS, et une fonction n'y reçoit jamais la fenêtre pour this
+    (troisième contrôle, F4)."""
+    echecs = []
+    for chemin in sorted(c['demo'].glob('app-*.js')):
+        if not MODE_STRICT_EN_TETE.match(lire(chemin)):
+            echecs.append(f'C7 : {chemin.name} ne commence pas par \'use strict\' : un écran se lit en mode strict, où une fonction ne reçoit jamais la fenêtre pour this')
+    return echecs
+
+
+def c8_cles_de_s(c):
+    echecs = []
+    for chemin in sorted(c['demo'].glob('app-*.js')):
+        texte = sans_commentaires_ni_chaines(lire(chemin))
+        brut = lire(chemin)
+        for cle in CLES_DE_S_MIGREES:
+            for motif in (re.compile(rf'(?<![\w$.])S\.{re.escape(cle)}\b'), re.compile(rf'(?<![\w$.])S\[\s*[\'"]{re.escape(cle)}[\'"]\s*\]')):
+                source = brut if '[' in motif.pattern else texte
+                for trouve in motif.finditer(source):
+                    echecs.append(f'C8 : {chemin.name}:{numero_de_ligne(source, trouve.start())} lit ou écrit S.{cle}, remplacée par ses tables ; lire par Lire/LP, écrire par serveur')
+    if not CLES_DE_S_MIGREES:
+        NOTES.append('C8 : aucune clé de S n\'est encore migrée (les écrans du module 1 ne sont pas rebranchés) ; la liste CLES_DE_S_MIGREES se complète avec leur rebranchement.')
+    return echecs
+
+
+DEFINITION_DE_REGISTRE = re.compile(r'(?m)^([ \t]*)(A|F|I|CH)(\.[A-Za-z_]\w*|\[\'[^\']+\'\])\s*=\s*(?!=)(.*)$')
+ALIAS_DE_REGISTRE = re.compile(r'^(A|F|I|CH)(\.[A-Za-z_]\w*|\[\'[^\']+\'\])\s*;')
+ECRIT_AVEC_SON_GESTE = re.compile(r"ecrit\(\s*'([^']+)'")
+
+
+def registres_marques(c):
+    """(définitions, échecs) : chaque définition d'un gestionnaire des registres A, F, I, CH, avec sa marque."""
+    definitions = []
+    echecs = []
+    for chemin in sorted(c['demo'].glob('app-*.js')):
+        propre = sans_commentaires_ni_chaines(lire(chemin))
+        brut = lire(chemin)
+        for trouve in DEFINITION_DE_REGISTRE.finditer(propre):
+            indentation, registre, cle, suite = trouve.groups()
+            premier_niveau = indentation == ''
+            ligne = numero_de_ligne(propre, trouve.start())
+            texte = brut[trouve.start(4):trouve.start(4) + 400]
+            if not premier_niveau and not ('mclose' in cle):
+                continue
+            nom = cle[1:] if cle.startswith('.') else cle[2:-2]
+            marque = None
+            for debut in MARQUES:
+                if suite.startswith(debut):
+                    marque = debut[:-1]
+            geste = None
+            if marque == 'ecrit':
+                trouve_geste = ECRIT_AVEC_SON_GESTE.match(texte)
+                geste = trouve_geste.group(1) if trouve_geste else None
+            if marque is None and ALIAS_DE_REGISTRE.match(suite):
+                marque = 'alias'
+            definitions.append({'fichier': chemin.name, 'ligne': ligne, 'registre': registre, 'cle': nom, 'marque': marque, 'geste': geste})
+    for chemin in sorted(c['demo'].glob('app-*.js')):
+        propre = sans_commentaires_ni_chaines(lire(chemin))
+        for trouve in re.finditer(r'(?<![\w$.])(A|F|I|CH)\[\s*[a-z]\w*\s*\]\s*=\s*(.*)', propre):
+            if not trouve.group(2).startswith(MARQUES):
+                echecs.append(f'C9 : {chemin.name}:{numero_de_ligne(propre, trouve.start())} enregistre une fonction de {trouve.group(1)} par une clé calculée sans la marquer (affichage, ecrit ou reprendreLaMarque)')
+        for trouve in re.finditer(r'(?m)^Object\.assign\(\s*(A|F|I|CH)\s*,', propre):
+            echecs.append(f'C9 : {chemin.name}:{numero_de_ligne(propre, trouve.start())} enregistre des fonctions de {trouve.group(1)} par Object.assign, sans les marquer ; les enregistrer une à une, marquées')
+    return definitions, echecs
+
+
+MARQUES_D_UN_ECOUTEUR = MARQUES + ('aiguillage(',)
+ECRITURE_DANS_S = re.compile(r'(?<![\w$.])(?:delete\s+)?S(?:\s*\.\s*[A-Za-z_$][\w$]*|\s*\[[^\]]*\])*\s*(?:=(?!=)|\+=|-=|\*=|/=|\+\+|--|\.\s*(?:push|splice|pop|shift|unshift|sort|reverse|fill)\s*\()')
+ECOUTEUR_EN_PROPRIETE = re.compile(r'\.\s*on(?:click|dblclick|change|input|submit|reset|key(?:down|up|press)|pointer[a-z]+|mouse[a-z]+|touch[a-z]+|drag[a-z]*|drop|focus(?:in|out)?|blur|scroll|resize|load|unload|pagehide|pageshow|beforeunload|visibilitychange|message|hashchange|popstate)\s*=(?!=)')
+
+
+def corps_entre_parentheses(texte, ouverture):
+    """Le texte de la parenthèse ouverte à l'index `ouverture` (de `(` à son `)` appariée), sur un texte déjà mis à blanc."""
+    profondeur = 0
+    for i in range(ouverture, len(texte)):
+        if texte[i] in '([{':
+            profondeur += 1
+        elif texte[i] in ')]}':
+            profondeur -= 1
+            if profondeur == 0:
+                return texte[ouverture:i + 1]
+    return texte[ouverture:]
+
+
+def arguments_d_un_appel(texte, ouverture):
+    """Les arguments de l'appel dont la parenthèse s'ouvre à `ouverture`, découpés aux virgules de premier niveau."""
+    corps = corps_entre_parentheses(texte, ouverture)[1:-1]
+    arguments = []
+    profondeur = 0
+    debut = 0
+    for i, caractere in enumerate(corps):
+        if caractere in '([{':
+            profondeur += 1
+        elif caractere in ')]}':
+            profondeur -= 1
+        elif caractere == ',' and profondeur == 0:
+            arguments.append(corps[debut:i].strip())
+            debut = i + 1
+    arguments.append(corps[debut:].strip())
+    return arguments
+
+
+def c9_ecouteurs(c):
+    """(décompte, échecs) : chaque écouteur d'événement des app-*.js se branche par ecouter(cible, événement,
+    gestionnaire), avec un gestionnaire marqué (affichage, ecrit, reprendreLaMarque, aiguillage), ou un nom ou un
+    gestionnaire de registre ainsi marqué ; addEventListener n'apparaît que dans la définition d'ecouter, aucun
+    gestionnaire ne se pose en propriété on… ; un aiguillage n'écrit rien dans S."""
+    echecs = []
+    fichiers = [(chemin, sans_commentaires_ni_chaines(lire(chemin))) for chemin in sorted(c['demo'].glob('app-*.js'))]
+    marques_nommees = set()
+    for _, propre in fichiers:
+        for trouve in re.finditer(r'(?<![\w$.])([A-Za-z_$][\w$]*)\s*=\s*(?:affichage|ecrit|reprendreLaMarque|aiguillage)\(', propre):
+            marques_nommees.add(trouve.group(1))
+    decompte = {'ecouter': 0}
+    definition = None
+    for chemin, propre in fichiers:
+        trouve = re.search(r'(?<![\w$.])function\s+ecouter\s*\(', propre)
+        if trouve:
+            accolade = propre.index('{', trouve.end())
+            definition = (chemin.name, accolade, accolade + len(corps_entre_accolades(propre, accolade)))
+    if definition is None:
+        echecs.append('C9 : aucun app-*.js ne définit function ecouter(cible, evenement, gestionnaire, options), par où passe tout écouteur d\'événement')
+    for chemin, propre in fichiers:
+        for trouve in re.finditer(r'addEventListener\s*\(', propre):
+            dedans = definition is not None and definition[0] == chemin.name and definition[1] <= trouve.start() < definition[2]
+            if not dedans:
+                echecs.append(f'C9 : {chemin.name}:{numero_de_ligne(propre, trouve.start())} branche un écouteur par addEventListener ; le brancher par ecouter(cible, evenement, gestionnaire marqué)')
+        for trouve in ECOUTEUR_EN_PROPRIETE.finditer(propre):
+            echecs.append(f'C9 : {chemin.name}:{numero_de_ligne(propre, trouve.start())} pose un gestionnaire en propriété on… ; le brancher par ecouter(cible, evenement, gestionnaire marqué)')
+        for trouve in re.finditer(r'(?<![\w$.])ecouter\s*\(', propre):
+            if re.search(r'function\s+$', propre[max(0, trouve.start() - 12):trouve.start()]):
+                continue
+            decompte['ecouter'] += 1
+            arguments = arguments_d_un_appel(propre, trouve.end() - 1)
+            endroit = f'{chemin.name}:{numero_de_ligne(propre, trouve.start())}'
+            if len(arguments) < 3:
+                echecs.append(f'C9 : {endroit} ecouter( reçoit la cible, l\'événement et le gestionnaire marqué')
+                continue
+            gestionnaire = arguments[2]
+            marque = next((m[:-1] for m in MARQUES_D_UN_ECOUTEUR if gestionnaire.startswith(m)), None)
+            if marque is None and re.fullmatch(r'[A-Za-z_$][\w$]*', gestionnaire) and gestionnaire in marques_nommees:
+                marque = 'nom'
+            if marque is None and re.fullmatch(r'(?:A|F|I|CH)(?:\.[A-Za-z_$][\w$]*|\[\s*\])', gestionnaire):
+                marque = 'registre'
+            if marque is None:
+                echecs.append(f'C9 : {endroit} ecouter( reçoit un gestionnaire non marqué ; l\'envelopper dans affichage(…), ecrit(\'geste\', …) ou aiguillage(…) (il ne fait qu\'appeler le gestionnaire marqué d\'un registre)')
+                continue
+            decompte[marque] = decompte.get(marque, 0) + 1
+            if marque == 'aiguillage':
+                corps = corps_entre_parentheses(propre, trouve.end() - 1 + propre[trouve.end() - 1:].index('aiguillage(') + len('aiguillage'))
+                for ecriture in ECRITURE_DANS_S.finditer(corps):
+                    echecs.append(f'C9 : {endroit} un aiguillage écrit dans S (« {ecriture.group(0).strip()} ») ; mettre l\'écriture dans un gestionnaire marqué ecrit(\'geste\', …) d\'un registre, que l\'aiguillage appelle')
+    return decompte, echecs
+
+
+def transitions_declarees(c):
+    texte = lire(c['base'] / 'gestes' / 'transitions.js')
+    bloc = re.search(r'const CLES = Object\.freeze\(\{(.*?)\}\);', texte, re.S)
+    return {cle: int(module) for cle, module in re.findall(r'^\s+([a-z_]+):\s*(\d+),', bloc.group(1), re.M)} if bloc else {}
+
+
+# Ce qui, dans l'action d'un geste à jeton, contrôle son auteur (C9, troisième contrôle, E1) : un refus d'autorisation,
+# une lecture des droits ou du rôle de l'auteur (auteur, moi ou outils.moi passés à __base.droits.peut, .dans,
+# .deLaSociete, ou à __base.comptes.roleDans, .affectationDans, par leurs alias), la session ou les autorisations des
+# écrans. Ces contrôles vont dans la cible, que le serveur refait avant le rejeu ; l'action, que le rejeu ne refait pas,
+# n'en garde aucun. Le serveur lève de plus quand l'action lit un droit de son auteur (base/serveur.js).
+AUTEUR_DANS_UN_APPEL = r'\(\s*[^,()]+,\s*(?:auteur|moi|outils\s*\.\s*moi)\b'
+
+
+def marqueurs_de_l_auteur(propre):
+    """Les motifs, nommés, d'un contrôle de l'auteur dans un fichier des gestes mis à blanc, avec les alias qu'il donne
+    à __base.droits et à __base.comptes."""
+    def alias_de(partie):
+        noms = re.findall(rf'(?<![\w$.])(?:const|let|var)\s+([A-Za-z_$][\w$]*)\s*=\s*__base\s*\.\s*{partie}\b', propre)
+        return '|'.join([rf'__base\s*\.\s*{partie}', *(re.escape(nom) for nom in noms)])
+    return (
+        (re.compile(r'(?<![\w$.])RefusAutorisation\b'), 'RefusAutorisation'),
+        (re.compile(rf'(?<![\w$.])(?:{alias_de("droits")})\s*\.\s*(?:peut|dans|deLaSociete)\s*{AUTEUR_DANS_UN_APPEL}'), 'les droits de l\'auteur'),
+        (re.compile(rf'(?<![\w$.])(?:{alias_de("comptes")})\s*\.\s*(?:roleDans|affectationDans)\s*{AUTEUR_DANS_UN_APPEL}'), 'le rôle de l\'auteur'),
+        (re.compile(r'(?<![\w$.])(?:__base\s*\.\s*session|Session|Autorisations)\s*\.'), 'la session ou les autorisations des écrans'),
+    )
+
+
+def fonctions_locales(propre):
+    """{ nom: (debut, corps) } des fonctions déclarées par « function nom(…) { … } » dans un texte mis à blanc."""
+    fonctions = {}
+    for trouve in re.finditer(r'(?<![\w$.])function\s+([A-Za-z_$][\w$]*)\s*\(', propre):
+        parametres = corps_entre_parentheses(propre, trouve.end() - 1)
+        accolade = propre.find('{', trouve.end() - 1 + len(parametres))
+        if accolade >= 0:
+            fonctions[trouve.group(1)] = (trouve.start(), corps_entre_accolades(propre, accolade))
+    return fonctions
+
+
+def proprietes_de_premier_niveau(propre, ouverture):
+    """{ nom: (debut, fin) } des propriétés de l'objet littéral dont l'accolade s'ouvre à `ouverture` (texte mis à
+    blanc) : chacune de son nom à la virgule ou à l'accolade qui la ferme ; une propagation (...x) n'en est pas une."""
+    fin_de_l_objet = ouverture + len(corps_entre_accolades(propre, ouverture)) - 1
+    proprietes = {}
+    profondeur = 0
+    debut = ouverture + 1
+    for i in range(ouverture + 1, fin_de_l_objet + 1):
+        caractere = propre[i]
+        fin_d_une_propriete = i == fin_de_l_objet or (caractere == ',' and profondeur == 0)
+        if fin_d_une_propriete:
+            nom = re.match(r'\s*(?:async\s+)?([A-Za-z_$][\w$]*)\s*[:(]', propre[debut:i])
+            if nom:
+                proprietes[nom.group(1)] = (debut + nom.start(1), i)
+            debut = i + 1
+        elif caractere in '([{':
+            profondeur += 1
+        elif caractere in ')]}':
+            profondeur -= 1
+    return proprietes
+
+
+def c9_controles_dans_l_action(c):
+    """Aucune action d'un geste à jeton (base/gestes/*.js) ne contrôle son auteur, ni directement ni par une fonction du
+    même fichier qui le fait (de proche en proche) : la définition du geste s'écrit sur place, en objet littéral, pour que
+    ce contrôle la lise."""
+    echecs = []
+    for chemin in sorted((c['demo'] / 'base' / 'gestes').glob('*.js')):
+        brut = lire(chemin)
+        propre = sans_commentaires_ni_chaines(brut)
+        nom_court = chemin.relative_to(c['demo'] / 'base').as_posix()
+        marqueurs = marqueurs_de_l_auteur(propre)
+        fonctions = fonctions_locales(propre)
+        signalees = {nom for nom, (_, corps) in fonctions.items() if any(motif.search(corps) for motif, _ in marqueurs)}
+        while True:
+            nouvelles = {nom for nom, (_, corps) in fonctions.items() if nom not in signalees
+                         and any(re.search(rf'(?<![\w$.]){re.escape(autre)}\s*\(', corps) for autre in signalees)}
+            if not nouvelles:
+                break
+            signalees |= nouvelles
+        for trouve in re.finditer(r'(?<![\w$.])GESTES\s*\.\s*declarer\s*\(', propre):
+            arguments = arguments_d_un_appel(propre, trouve.end() - 1)
+            endroit = f'{nom_court}:{numero_de_ligne(propre, trouve.start())}'
+            debut_du_nom = re.compile(r'\s*').match(propre, trouve.end()).end()
+            fin_du_nom = debut_du_nom + len(arguments[0])
+            nom_brut = brut[debut_du_nom:fin_du_nom]
+            if len(arguments) < 2 or not arguments[1].startswith('{'):
+                echecs.append(f'C9 : {endroit} GESTES.declarer({nom_brut}, …) : la définition d\'un geste s\'écrit sur place, en objet littéral, pour que C9 lise son action')
+                continue
+            proprietes = proprietes_de_premier_niveau(propre, propre.index('{', propre.index(',', fin_du_nom)))
+            if 'jeton' not in proprietes or not re.search(r'jeton\s*:\s*([\'"])(?:etablissement|societe)\1', brut[slice(*proprietes['jeton'])]):
+                continue
+            if 'action' not in proprietes:
+                continue
+            debut, fin = proprietes['action']
+            texte = propre[debut:fin]
+            reference = re.fullmatch(r'action\s*:\s*([A-Za-z_$][\w$]*)\s*', texte)
+            if reference and reference.group(1) in fonctions:
+                debut, corps = fonctions[reference.group(1)]
+                texte = corps
+                debut = propre.index(corps, debut)
+            constats = [(m.start(), nom) for motif, nom in marqueurs for m in motif.finditer(texte)]
+            constats += [(m.start(), f'{m.group(1)}, qui contrôle l\'auteur') for m in re.finditer(r'(?<![\w$.])([A-Za-z_$][\w$]*)\s*\(', texte) if m.group(1) in signalees]
+            for position, nom in sorted(constats):
+                echecs.append(f'C9 : {nom_court}:{numero_de_ligne(propre, debut + position)} l\'action du geste à jeton {nom_brut} contrôle son auteur (« {nom} ») : ce contrôle va dans sa cible, que le serveur refait avant le rejeu (plan, 1.9)')
+    return echecs
+
+
+def c9_gestes(c):
+    definitions, echecs = registres_marques(c)
+    echecs += c9_ecouteurs(c)[1]
+    echecs += c9_controles_dans_l_action(c)
+    gestes = {geste['nom']: geste for geste in introspection(c)['gestes']}
+    transitions = transitions_declarees(c)
+    for definition in definitions:
+        endroit = f'{definition["fichier"]}:{definition["ligne"]}'
+        nom = f'{definition["registre"]}.{definition["cle"]}'
+        if definition['marque'] is None:
+            echecs.append(f'C9 : {endroit} {nom} n\'est pas marquée : l\'envelopper dans affichage(…) (elle ne change que l\'affichage) ou ecrit(\'geste\', …) (elle change des données) ; plan 1.9')
+        elif definition['marque'] == 'ecrit':
+            geste = definition['geste']
+            if geste is None:
+                echecs.append(f'C9 : {endroit} {nom} : ecrit( reçoit le nom du geste en premier argument, entre apostrophes')
+            elif geste not in gestes:
+                echecs.append(f'C9 : {endroit} {nom} : le geste {geste} n\'est pas au catalogue (base/gestes.js, base/gestes/) ; le déclarer ou en nommer un qui l\'est')
+            elif geste.startswith('transition.'):
+                cle = geste[len('transition.'):]
+                module = transitions.get(cle)
+                if module is None:
+                    echecs.append(f'C9 : {endroit} {nom} : le geste de transition {geste} n\'est pas dans base/gestes/transitions.js')
+                elif module in MODULES_AUX_ECRANS_REBRANCHES:
+                    echecs.append(f'C9 : {endroit} {nom} : le geste de transition {geste} appartient au module {module}, dont les écrans sont rebranchés ; le remplacer par le vrai geste')
+    for cle, module in sorted(transitions.items()):
+        if module > MODULE_DE_LA_FIN_DES_TRANSITIONS:
+            echecs.append(f'C9 : base/gestes/transitions.js : la transition {cle} attend le module {module}, au-delà du module {MODULE_DE_LA_FIN_DES_TRANSITIONS} où plus aucun geste de transition ne reste')
+        if f'transition.{cle}' not in gestes:
+            echecs.append(f'C9 : la transition {cle} de base/gestes/transitions.js n\'est pas au catalogue des gestes')
+    for nom in GESTES_A_JETON:
+        if nom not in gestes:
+            echecs.append(f'C9 : le geste {nom} est dans la liste des gestes à jeton de verifier.py et absent du catalogue')
+        elif gestes[nom]['jeton'] is None:
+            echecs.append(f'C9 : le geste {nom} doit porter un jeton (paiements-et-avoirs.md) et n\'en déclare pas')
+    return echecs
+
+
+def lectures_permises_du_plan(c):
+    """Les lignes « | LP-NN | … | module | » du plan : { numéro: module }."""
+    lignes = {}
+    for ligne in lire(c['plan']).splitlines():
+        trouve = re.match(r'^\|\s*LP-(\d{2})\s*\|.*\|\s*(\d+)[^|]*\|\s*$', ligne)
+        if trouve:
+            numero = int(trouve.group(1))
+            if numero in lignes:
+                lignes[numero] = None
+            else:
+                lignes[numero] = int(trouve.group(2))
+    return lignes
+
+
+def entrees_de_la_regle(c):
+    """Le nombre d'entrées feuilles de la section « Seules lectures permises » de isolation-et-lectures.md."""
+    lignes = lire(c['regle']).split('\n')
+    debut = next((i for i, ligne in enumerate(lignes) if ligne.startswith('- Seules lectures permises')), None)
+    if debut is None:
+        return None
+    fin = debut + 1
+    while fin < len(lignes) and (lignes[fin].startswith('  ') or lignes[fin] == ''):
+        fin += 1
+    puces = [(len(ligne) - len(ligne.lstrip()), ligne) for ligne in lignes[debut + 1:fin] if ligne.lstrip().startswith('- ')]
+    return sum(1 for rang, (indentation, _) in enumerate(puces) if rang + 1 == len(puces) or puces[rang + 1][0] <= indentation)
+
+
+def c10_lectures_permises(c):
+    echecs = []
+    plan = lectures_permises_du_plan(c)
+    if sorted(plan) != list(range(1, len(plan) + 1)) or any(module is None for module in plan.values()):
+        echecs.append('C10 : la table des lectures permises du plan (1.7) doit numéroter LP-01 à LP-NN sans trou ni doublon')
+    marques = re.findall(r'/\* LP-(\d{2}) \*/', lire(c['base'] / 'lectures-permises.js'))
+    doubles = sorted({m for m in marques if marques.count(m) > 1})
+    for numero in doubles:
+        echecs.append(f'C10 : base/lectures-permises.js marque LP-{numero} plus d\'une fois')
+    attendues = {numero for numero, module in plan.items() if module is not None and module <= MODULE_ATTEINT}
+    trouvees = {int(m) for m in marques}
+    for numero in sorted(trouvees - set(plan)):
+        echecs.append(f'C10 : base/lectures-permises.js marque LP-{numero:02d}, absente de la table du plan (1.7)')
+    for numero in sorted(attendues - trouvees):
+        echecs.append(f'C10 : LP-{numero:02d} est du module {plan[numero]} (livré) et n\'a pas de fonction /* LP-{numero:02d} */ dans base/lectures-permises.js')
+    for numero in sorted(trouvees - attendues):
+        if numero in plan:
+            echecs.append(f'C10 : base/lectures-permises.js a la fonction LP-{numero:02d}, que le plan donne au module {plan[numero]} (pas encore livré)')
+    regle = entrees_de_la_regle(c)
+    if regle is None:
+        echecs.append('C10 : la section « Seules lectures permises » est introuvable dans .claude/rules/isolation-et-lectures.md')
+    elif regle != LECTURES_PERMISES_DE_LA_REGLE:
+        echecs.append(f'C10 : la règle isolation-et-lectures.md a maintenant {regle} entrées feuilles de lectures permises (verifier.py en attend {LECTURES_PERMISES_DE_LA_REGLE}) ; reporter l\'entrée dans la table du plan (1.7) et dans une fonction LP, puis mettre LECTURES_PERMISES_DE_LA_REGLE à jour')
+    return echecs
+
+
+def c11_correspondance(c):
+    """cahier/6 (plan, 1.19) a ses sections, et une ligne par règle d'une table en service ; chacune de ses lignes est
+    lisible et nomme, une seule fois, une règle de SCHEMA d'une table en service, avec sa sorte, dans la section de la
+    partie de sa table ; chaque règle que nomme la section « Ce que les règles disent que la base refuse » est dans
+    SCHEMA. Le sens « phrase des règles → ligne de cahier/6 » attend des règles à jour sur la branche (NOTES)."""
+    lu = lire_la_correspondance(c)
+    if lu is None:
+        return [f'C11 : cahier/{CORRESPONDANCE} n\'existe pas ; l\'écrire (plan, 1.19), une ligne par règle de chaque table en service']
+    echecs = []
+    donnees = introspection(c)
+    for numero, raison in lu['illisibles']:
+        echecs.append(f'C11 : la ligne {numero} de cahier/6 est illisible : {raison}')
+    for titre in SECTIONS_DE_LA_CORRESPONDANCE:
+        if titre not in lu['sections']:
+            echecs.append(f'C11 : cahier/6 n\'a pas de section « {titre} » (plan, 1.19) ; l\'écrire')
+    voulues = {(table, regle): sorte for table, regle, sorte in regles_en_service(donnees)}
+    toutes = {(table, regle): sorte for table, definition in donnees['regles'].items() for cle, sorte in SORTES_DE_LA_CORRESPONDANCE.items() for regle in definition[cle]}
+    vues = {}
+    for ligne in lu['regles']:
+        table, regle, numero = ligne['table'], ligne['regle'], ligne['numero']
+        if (table, regle) in vues:
+            echecs.append(f'C11 : la règle {regle} de {table} a deux lignes dans cahier/6 (lignes {vues[(table, regle)]} et {numero}) ; n\'en garder qu\'une')
+            continue
+        vues[(table, regle)] = numero
+        if (table, regle) not in toutes:
+            echecs.append(f'C11 : cahier/6 (ligne {numero}) nomme la règle {regle} de {table}, absente de SCHEMA ; corriger son nom, ou retirer la ligne')
+        elif (table, regle) not in voulues:
+            echecs.append(f'C11 : cahier/6 (ligne {numero}) a une ligne pour la règle {regle} de {table}, table qui n\'est pas en service ; retirer la ligne, ou mettre la table en service')
+        else:
+            if ligne['sorte'] != toutes[(table, regle)]:
+                echecs.append(f'C11 : la règle {regle} de {table} est « {toutes[(table, regle)]} » dans SCHEMA et « {ligne["sorte"]} » dans cahier/6 (ligne {numero}) ; corriger sa nature')
+            if ligne['partie'] != donnees['parties'][table]:
+                echecs.append(f'C11 : la règle {regle} de {table} est dans la section de la partie {ligne["partie"]} de cahier/6 (ligne {numero}), et sa table dans la partie {donnees["parties"][table]} de cahier/2 ; l\'y déplacer')
+    for table, regle in sorted(set(voulues) - set(vues)):
+        echecs.append(f'C11 : la règle {regle} de {table} n\'a pas de ligne dans cahier/6 ; l\'y écrire, dans la section de la partie {donnees["parties"][table]}')
+    for ligne in lu['phrases']:
+        for table, regle in ligne['regles']:
+            if (table, regle) not in toutes:
+                echecs.append(f'C11 : la phrase de {ligne["fichier"]} (cahier/6, ligne {ligne["numero"]}) nomme la règle {regle} de {table}, absente de SCHEMA ; corriger son nom, ou écrire la règle dans cahier/2')
+    NOTES.append('C11 : le sens « phrase des règles → ligne de cahier/6 » (plan, 1.16) attend que la branche porte les règles de l\'éditeur à jour (.claude/rules/ de la branche date d\'avant leur réécriture) ; cahier/6 cite chaque phrase mot pour mot depuis ces règles.')
+    return echecs
+
+
+def c12_refus_testes(c):
+    echecs = []
+    donnees = introspection(c)
+    for table in donnees['tables_en_service']:
+        cas = donnees['cas'][table]
+        if cas is None:
+            echecs.append(f'C12 : tests/base/cas/{table}.js n\'existe pas : la table est en service et ses règles n\'ont aucun cas de refus')
+            continue
+        definition = donnees['regles'][table]
+        for sorte in ('unicites', 'cles', 'controles', 'declencheurs'):
+            for regle in definition[sorte]:
+                cas_de_la_regle = cas.get(regle)
+                if cas_de_la_regle is None:
+                    echecs.append(f'C12 : la règle {regle} de {table} n\'est pas dans tests/base/cas/{table}.js ; y écrire un cas refusé (ou sans_refus, avec sa raison)')
+                elif cas_de_la_regle['refusees'] == 0 and cas_de_la_regle['sans_refus'] is None:
+                    echecs.append(f'C12 : la règle {regle} de {table} n\'a aucun cas refusé dans tests/base/cas/{table}.js ; en écrire un (ou sans_refus, avec sa raison)')
+    return echecs
+
+
+def c13_numeros(c):
+    echecs = []
+    donnees = introspection(c)
+    fictifs = donnees['numeros_fictifs']
+    listes = {genre: [entree['valeur'] for entree in fictifs[genre]] for genre in ('siren', 'siret', 'iban')}
+    for genre in ('siren', 'siret', 'iban'):
+        for valeur, valide in donnees['numeros_valides'][genre]:
+            if not valide:
+                echecs.append(f'C13 : le {genre.upper()} {valeur} de fictif/numeros-fictifs.json a une clé fausse ; le remplacer par un numéro valide qu\'aucune entreprise ne porte')
+        doubles = sorted({v for v in listes[genre] if listes[genre].count(v) > 1})
+        for valeur in doubles:
+            echecs.append(f'C13 : le {genre.upper()} {valeur} est deux fois dans fictif/numeros-fictifs.json')
+    for siret, rattache in donnees['siret_de_chaque_siren']:
+        if not rattache:
+            echecs.append(f'C13 : le SIRET {siret} de fictif/numeros-fictifs.json ne commence par aucun SIREN de la liste')
+    for ligne in donnees['numeros_des_lignes']:
+        genre = 'siren' if 'siren' in ligne['colonne'] else 'siret' if 'siret' in ligne['colonne'] else 'iban'
+        if ligne['valeur'] not in listes[genre]:
+            echecs.append(f'C13 : {ligne["table"]}.{ligne["colonne"]} (ligne {ligne["rang"] + 1} de fictif/) porte {ligne["valeur"]}, absent de fictif/numeros-fictifs.json ; l\'y inscrire après l\'avoir vérifié')
+    seed = lire(c['demo'] / 'seed.json')
+    for genre, motif in (('siren', r'"[a-z_]*siren[a-z_]*"\s*:\s*"([0-9 ]+)"'), ('siret', r'"[a-z_]*siret[a-z_]*"\s*:\s*"([0-9 ]+)"'), ('iban', r'"[a-z_]*iban[a-z_]*"\s*:\s*"([A-Z0-9 ]+)"')):
+        for valeur in re.findall(motif, seed):
+            if valeur.replace(' ', '') not in listes[genre]:
+                echecs.append(f'C13 : seed.json porte le {genre.upper()} {valeur}, absent de fictif/numeros-fictifs.json')
+    for nom, motif in (('app-core.js', r"siren:\s*'([0-9 ]{9,11})'"), ('app-fin.js', r"siren:\s*'([0-9 ]{9,11})'"), ('app-cabr.js', r"SIREN_CAB\s*=\s*'([0-9 ]{9,11})'")):
+        for trouve in re.finditer(motif, lire(c['demo'] / nom)):
+            valeur = trouve.group(1).replace(' ', '')
+            if valeur not in listes['siren']:
+                echecs.append(f'C13 : {nom} porte le SIREN {trouve.group(1)} d\'un dossier de la maquette, absent de fictif/numeros-fictifs.json')
+    return echecs
+
+
+def c14_referentiels(c):
+    echecs = []
+    lignes_de_la_page = introspection(c)['referentiels']
+    texte = lire(c['cahier'] / '2-base-de-donnees.md')
+    for table, lignes in sorted(lignes_de_la_page.items()):
+        attendues = generer_schema.lignes_du_referentiel(texte, table)
+        if json.dumps(attendues, sort_keys=True, ensure_ascii=False) != json.dumps(lignes, sort_keys=True, ensure_ascii=False):
+            echecs.append(f'C14 : les lignes de {table} dans base/referentiels.js ne sont pas la liste « - Lignes : » de cahier/2 ; relire les deux (la liste de cahier/2 fait foi)')
+    return echecs
+
+
+def c15_taille(html):
+    taille = len(html.encode('utf-8'))
+    if taille > PLAFOND_DE_LA_PAGE:
+        return [f'C15 : la page pèse {taille} octets, plus de {PLAFOND_DE_LA_PAGE} (8 Mo : la moitié du plafond d\'un artifact, pour la place des modules suivants) ; alléger les données fictives ou le code']
+    return []
+
+
+def verifier(maquette, html, publique=False):
+    """Lance C0 à C15 ; rend la liste des messages d'échec (vide quand tout passe). `NOTES` dit ce qui attend encore."""
+    c = chemins(maquette)
+    del NOTES[:]
+    echecs = []
+    for controle in (c0_fichiers_de_la_page, c1_schema):
+        echecs += controle(c)
+    if echecs:
+        return echecs
+    try:
+        for controle in (c2_compte_des_tables, c3_tables_en_service, c4_declencheurs, c5_cascades, c6_messages, c7_lectures_directes, c7_mode_strict, c8_cles_de_s, c9_gestes, c10_lectures_permises, c11_correspondance, c12_refus_testes, c13_numeros, c14_referentiels):
+            echecs += controle(c)
+    except RuntimeError as erreur:
+        echecs.append(f'Contrôles : {erreur}')
+    echecs += c15_taille(html)
+    return echecs
+
+
+if __name__ == '__main__':
+    dossier = pathlib.Path(__file__).resolve().parent.parent
+    resultat = verifier(dossier, '')
+    for echec in resultat:
+        print(echec)
+    for note in NOTES:
+        print('note :', note)
+    sys.exit(1 if resultat else 0)

@@ -375,7 +375,7 @@ test('une action qui ne rend pas un objet : refus.base.structure, ses écritures
 
 /* ---------- avant, la file, la revalidation ---------- */
 
-test('avant : son résultat s\'ajoute aux données ; l\'empreinte du jeton reste celle de la demande', async () => {
+test('avant : son résultat va à l\'action dans outils.service, jamais dans les données ; l\'empreinte du jeton reste celle de la demande', async () => {
   const vus = [];
   const plateau = await pageDEssai('P@societe', {
     'essai.avec_un_service': {
@@ -383,27 +383,31 @@ test('avant : son résultat s\'ajoute aux données ; l\'empreinte du jeton reste
       jeton: 'societe',
       ...AVEC_JETON,
       reponse: { societe: { reference: 'societes' } },
-      avant: async (donnees, session) => {
-        vus.push(['avant', donnees.ville, session.user_id]);
+      avant: async (donnees, session, enLectureSeule) => {
+        vus.push(['avant', donnees.ville, session.user_id, typeof enLectureSeule]);
         return { ville: donnees.ville.toUpperCase(), reference: `R-${donnees.ville}` };
       },
-      action: (tx, donnees, session) => {
-        vus.push(['action', donnees.ville, donnees.reference]);
-        tx.modifier('etablissements', donnees.etablissement_id, { nom: donnees.ville });
+      action: (tx, donnees, session, outils) => {
+        vus.push(['action', { ...donnees }, { ...outils.service }]);
+        tx.modifier('etablissements', donnees.etablissement_id, { nom: outils.service.ville });
         return { type: 'etablissements', id: donnees.etablissement_id, societe: tx.un('societes', session.societe_id).uuid };
       },
     },
     'essai.service_sans_reponse': {
       espace: 'societe',
       avant: async () => null,
-      action: (tx, donnees) => ({ type: 'etablissements', id: donnees.etablissement_id, cles: Object.keys(donnees).sort() }),
+      action: (tx, donnees, session, outils) => ({ type: 'etablissements', id: donnees.etablissement_id, cles: Object.keys(donnees).sort(), service: outils.service }),
+    },
+    'essai.sans_avant': {
+      espace: 'societe',
+      action: (tx, donnees, session, outils) => ({ type: 'etablissements', id: donnees.etablissement_id, service: outils.service }),
     },
   });
   const donnees = { etablissement_id: plateau.ids.A1, ville: 'Lyon' };
   const reponse = await plateau.appeler('essai.avec_un_service', donnees, { jeton: uuidFictif(21) });
   assert.equal(reponse.ok, true);
   assert.equal(reponse.rejoue, false);
-  assert.deepEqual(vus, [['avant', 'Lyon', plateau.ids.pA], ['action', 'LYON', 'R-Lyon']]);
+  assert.deepEqual(simple(vus), [['avant', 'Lyon', plateau.ids.pA, 'function'], ['action', donnees, { ville: 'LYON', reference: 'R-Lyon' }]]);
   assert.equal(plateau.moteur().un('etablissements', plateau.ids.A1).nom, 'LYON');
   const [trace] = simple(plateau.moteur().lire('actions_traitees_de_la_societe', (ligne) => ligne.jeton === uuidFictif(21)));
   const attendue = crypto.createHash('sha256').update(plateau.page.Empreinte.json({ geste: 'essai.avec_un_service', donnees })).digest('hex');
@@ -414,7 +418,9 @@ test('avant : son résultat s\'ajoute aux données ; l\'empreinte du jeton reste
   assert.equal(rejeu.rejoue, true);
   assert.deepEqual(rejeu.resultat, { type: 'etablissement', uuid: plateau.uuids.A1 });
   assert.equal(vus.length, 3, 'avant tourne au rejeu (le service est appelé avant la transaction), l\'action non');
-  assert.deepEqual((await plateau.appeler('essai.service_sans_reponse', { etablissement_id: plateau.ids.A1 })).resultat.cles, ['etablissement_id']);
+  const sansReponse = await plateau.appeler('essai.service_sans_reponse', { etablissement_id: plateau.ids.A1 });
+  assert.deepEqual([sansReponse.resultat.cles, sansReponse.resultat.service], [['etablissement_id'], null]);
+  assert.equal((await plateau.appeler('essai.sans_avant', { etablissement_id: plateau.ids.A1 })).resultat.service, null);
 });
 
 test('avant refuse : rien d\'écrit, le jeton reste libre ; une panne du service rend refus.base.structure', async () => {
@@ -432,8 +438,8 @@ test('avant refuse : rien d\'écrit, le jeton reste libre ; une panne du service
       }
       return { ville: 'Lyon' };
     },
-    action: (tx, donnees) => {
-      tx.modifier('etablissements', donnees.etablissement_id, { nom: donnees.ville });
+    action: (tx, donnees, session, outils) => {
+      tx.modifier('etablissements', donnees.etablissement_id, { nom: outils.service.ville });
       return { type: 'etablissements', id: donnees.etablissement_id };
     },
   } }));
@@ -447,6 +453,56 @@ test('avant refuse : rien d\'écrit, le jeton reste libre ; une panne du service
   const reponse = await plateau.appeler('essai.service_qui_refuse', donnees, { jeton: uuidFictif(22) });
   assert.equal(reponse.ok, true);
   assert.equal(reponse.rejoue, false);
+  assert.equal(plateau.moteur().un('etablissements', plateau.ids.A1).nom, 'Lyon');
+});
+
+test('avant : enLectureSeule fait les contrôles d\'avant le service dans une transaction en lecture seule, jetée ; un refus y rend son message, une écriture ou un résultat qui n\'est pas des données rend refus.base.structure, et le service n\'est pas appelé', async () => {
+  let controle = null;
+  const appels = [];
+  const plateau = await pageDEssai('P@societe', {
+    'essai.controle_avant': {
+      espace: 'societe',
+      avant: async (donnees, session, enLectureSeule) => {
+        const resultat = enLectureSeule(controle);
+        appels.push(resultat);
+        return null;
+      },
+      action: (tx, donnees, session) => ({ type: 'societes', id: session.societe_id }),
+    },
+  });
+  const photo = plateau.photo();
+  const compteurs = simple(plateau.moteur().compteurs());
+  controle = (tx, outils) => ({ siren: tx.un('societes', outils.moi.societe_id).siren, nom: outils.moi.name, a1: outils.lire.parUuid('etablissements', plateau.uuids.A1).code });
+  assert.equal((await plateau.appeler('essai.controle_avant', {})).ok, true);
+  assert.deepEqual(simple(appels), [{ siren: '100000001', nom: plateau.moteur().un('users', plateau.ids.pA).name, a1: 'A1' }]);
+  controle = (tx, outils) => ({ b1: outils.lire.parUuid('etablissements', plateau.uuids.B1) });
+  assert.equal((await plateau.appeler('essai.controle_avant', {})).ok, true);
+  assert.deepEqual(simple(appels[1]), { b1: null }, 'les lectures des contrôles sont celles de la portée de la session');
+  controle = () => {
+    throw new plateau.page.RefusMetier({ cle_message: 'refus.comptes.ni_soi_ni_le_proprietaire' });
+  };
+  assert.equal(refusDe(await plateau.appeler('essai.controle_avant', {})).cle_message, 'refus.comptes.ni_soi_ni_le_proprietaire');
+  const ecritures = [
+    (tx) => tx.modifier('etablissements', plateau.ids.A1, { nom: 'Écrit avant le service' }),
+    (tx, outils) => tx.inserer('identifiants', { identifiant: '10000098', societe_id: outils.moi.societe_id, user_id: outils.moi.id, etablissement_id: null, created_at: tx.maintenant() }),
+    (tx) => tx.uuid(),
+  ];
+  for (const ecriture of ecritures) {
+    controle = ecriture;
+    assert.deepEqual(refusDe(await plateau.appeler('essai.controle_avant', {})), STRUCTURE);
+    assert.equal(consignesDe(plateau).at(-1)[1].detail.motif, 'lecture_seule');
+  }
+  controle = () => () => null;
+  assert.deepEqual(refusDe(await plateau.appeler('essai.controle_avant', {})), STRUCTURE);
+  assert.match(consignesDe(plateau).at(-1)[1].message, /essai\.controle_avant : les contrôles d'avant le service ne rendent que des données/u);
+  controle = 'pas une fonction';
+  assert.deepEqual(refusDe(await plateau.appeler('essai.controle_avant', {})), STRUCTURE);
+  assert.match(consignesDe(plateau).at(-1)[1].message, /essai\.controle_avant : enLectureSeule\(controle\) reçoit une fonction/u);
+  assert.equal(appels.length, 2, 'un contrôle refusé n\'appelle pas le service');
+  assert.equal(plateau.photo(), photo, 'rien n\'est écrit');
+  assert.deepEqual(simple(plateau.moteur().compteurs()), compteurs, 'aucun compteur n\'avance : la transaction des contrôles est jetée, ses écritures levées avant d\'agir');
+  controle = (tx) => ({ nom: tx.un('etablissements', plateau.ids.A1).nom });
+  assert.equal((await plateau.appeler('essai.controle_avant', {})).ok, true, 'une transaction des contrôles jetée laisse ouvrir les suivantes');
 });
 
 test('la file : un appel ne commence qu\'après la fin du précédent, même quand avant attend', async () => {

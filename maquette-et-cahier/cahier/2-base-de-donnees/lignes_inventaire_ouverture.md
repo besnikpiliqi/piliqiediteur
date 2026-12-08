@@ -1,0 +1,46 @@
+# `lignes_inventaire_ouverture`
+
+- Partie : [7 · Achats et stock](partie-07-achats-et-stock.md)
+- Niveau : Établissement
+- Nom dans le code existant : `lignes_inventaire_ouverture`
+- Migration existante : `database/migrations/2026_10_07_100006_create_lignes_inventaire_ouverture_table.php`
+- État : à changer
+- Ce qui change : coût en dix-millièmes d'euro, valeur en centimes ; une ligne peut être un objet d'occasion au régime de la marge (S50)
+
+## Description
+
+- Ancien nom : `lignes_inventaire_ouverture`
+- Niveau : Établissement · portée `ETABLISSEMENT`
+- Modèle et scope : LigneInventaireOuverture · BelongsToEtablissement
+- État : à changer : coût en dix-millièmes d'euro, valeur en centimes ; une ligne peut être un objet d'occasion au régime de la marge (S50)
+- Étude : à revoir après l'étude des points de loi S10 à S26
+
+| Colonne | Type | Nul | Défaut | Rôle |
+| --- | --- | --- | --- | --- |
+| `id` | bigint identité | non | — | clé primaire |
+| `etablissement_id` | bigint | non | — |  |
+| `inventaire_ouverture_id` | bigint | non | — |  |
+| `produit_id` | bigint | oui | — |  |
+| `nouveau_produit` | json | oui | — |  |
+| `description` | varchar(255) | non | — |  |
+| `reference` | varchar(60) | oui | — |  |
+| `quantite` | integer | non | — |  |
+| `cout_unitaire_ht` | bigint | non | — | dix-millièmes d'euro ; était decimal(18,6) |
+| `suivi_stock` | boolean | non | — |  |
+| `valeur_ht` | bigint | non | — | centimes ; était decimal(14,2) |
+| `regime_tva` | varchar(10) | non | normal | normal ou marge : un objet d'occasion déjà en stock (S50) |
+| `numero_ancien_livre` | varchar(30) | oui | — | son numéro dans l'ancien livre de police |
+| `ordre` | smallint | non | 0 |  |
+| `created_at` | timestamptz | oui | — |  |
+| `updated_at` | timestamptz | oui | — |  |
+
+- Unicités : aucune autre que la clé primaire
+- Clés étrangères : 
+  - etablissement_id → etablissements (id)
+  - (etablissement_id, inventaire_ouverture_id) → inventaires_ouverture (etablissement_id, id) ; en cascade
+  - (etablissement_id, produit_id) → produits (etablissement_id, id)
+- Contraintes : 
+  - `lignes_inventaire_ouverture_quantite_au_moins_1` : `quantite >= 1`
+  - `lignes_inventaire_ouverture_regime_connu` : `regime_tva IN ('normal', 'marge')`
+  - `lignes_inventaire_ouverture_objet_d_occasion` : `regime_tva = 'normal' OR (quantite = 1 AND numero_ancien_livre IS NOT NULL)`
+- Déclencheurs : aucun

@@ -1,6 +1,6 @@
 /* Chargement de la base de la maquette pour les tests Node (plan, 1.17) : les fichiers de demo/base/, dans l'ordre de
    build.py, dans un contexte vm à part (le moteur seul, ou toute la page avec son catalogue des messages) ; les lignes
-   des référentiels, lues dans cahier/2 par generer_schema.py.
+   des référentiels, lues dans le dossier cahier/2-base-de-donnees/ par generer_schema.py.
    Ce fichier n'est pas un test : node --test ne lance que les fichiers *.test.js. */
 'use strict';
 
@@ -11,10 +11,11 @@ const { execFileSync } = require('node:child_process');
 
 const DOSSIER_DE_LA_MAQUETTE = path.join(__dirname, '..', '..');
 const DOSSIER_DE_LA_BASE = path.join(DOSSIER_DE_LA_MAQUETTE, 'demo', 'base');
-const CAHIER_2 = path.join(DOSSIER_DE_LA_MAQUETTE, '..', 'cahier', '2-base-de-donnees.md');
+const CAHIER_2 = path.join(DOSSIER_DE_LA_MAQUETTE, '..', 'cahier', '2-base-de-donnees');
+const FICHIER_DU_CONTROLE = path.join(CAHIER_2, '0-controle-verifier-isolation.md');
 const PARTIES = Array.from({ length: 16 }, (_, rang) => `declencheurs/p${String(rang + 1).padStart(2, '0')}.js`);
 
-/** Les 19 tables que le module 1 met en service, dans l'ordre de cahier/2. */
+/** Les 19 tables que le module 1 met en service, dans l'ordre de leurs fichiers de cahier/2 (parties, puis tableau de la partie). */
 const TABLES_DU_MODULE_1 = Object.freeze([
   'societes', 'regimes_tva_societe', 'etablissements', 'users', 'identifiants', 'sirets_etablissements',
   'periodes_activite', 'affectations', 'autorisations_affectations', 'autorisations_societe',
@@ -122,7 +123,7 @@ function chargerLaPage({ console: consoleDeLaPage = { error: () => {} }, transit
   vm.runInContext(`const NUMEROS_FICTIFS = Object.freeze(${JSON.stringify({ ...numeros, siret: [...numeros.siret, ...repertoire] })});`, contexte, { filename: 'numeros-fictifs.json' });
   FICHIERS_DE_LA_PAGE.filter((fichier) => transitions || fichier !== FICHIER_DES_TRANSITIONS).forEach((fichier) => script(fichier).runInContext(contexte));
   const page = vm.runInContext(`({ SCHEMA, SqlPredicat, DECLENCHEURS, Moteur, RefusBase, RefusMetier, RefusAutorisation, Introuvable,
-    ErreurTechnique, Empreinte, Numeros, REFERENTIELS, __base, Session, Lire, LP, Autorisations, Messages, GESTES, serveur,
+    ErreurTechnique, Empreinte, Numeros, REFERENTIELS, __base, Session, Lire, LP, Autorisations, Messages, GESTES, GESTES_DES_ECRANS, serveur,
     Persistance, Onglets, MESSAGES_FR, TABLES_EN_SERVICE, NUMEROS_FICTIFS, Services, SERVICES_DES_ECRANS, Horloge, FICTIF, globalThis })`, contexte);
   if (avantLeScellement !== null) {
     avantLeScellement(page);
@@ -131,16 +132,31 @@ function chargerLaPage({ console: consoleDeLaPage = { error: () => {} }, transit
   return page;
 }
 
+/**
+ * Le début d'un programme Python qui lit le dossier de cahier/2 : `fichiers` (nom de fichier → texte) et
+ * `modifie(avant, apres, fichier=None)`, une copie du dossier où `avant`, écrit une seule fois (dans `fichier`, ou dans
+ * un seul fichier du dossier), devient `apres`. Un essai qui doit échouer lit la copie par generer_schema.lire.
+ */
+const PROGRAMME_DU_DOSSIER = [
+  'import json, sys',
+  `sys.path.insert(0, ${JSON.stringify(path.join(DOSSIER_DE_LA_MAQUETTE, 'outils'))})`,
+  'import generer_schema',
+  `fichiers = generer_schema.lire_dossier(${JSON.stringify(CAHIER_2)})`,
+  'def modifie(avant, apres, fichier=None):',
+  '    noms = [n for n, t in fichiers.items() if (fichier is None or n == fichier) and avant in t]',
+  '    assert len(noms) == 1 and fichiers[noms[0]].count(avant) == 1, (fichier, avant, noms)',
+  '    copie = dict(fichiers)',
+  '    copie[noms[0]] = fichiers[noms[0]].replace(avant, apres)',
+  '    return copie',
+];
+
 const referentiels = new Map();
-/** Les lignes de la liste « - Lignes : » d'un référentiel de cahier/2, lues par generer_schema.py (sans __pycache__). */
+/** Les lignes de la liste « - Lignes : » d'un référentiel de cahier/2 (le fichier de la table), lues par generer_schema.py (sans __pycache__). */
 function lignesDuReferentiel(table) {
   if (!referentiels.has(table)) {
     const programme = [
-      'import json, sys',
-      `sys.path.insert(0, ${JSON.stringify(path.join(DOSSIER_DE_LA_MAQUETTE, 'outils'))})`,
-      'import generer_schema',
-      `texte = open(${JSON.stringify(CAHIER_2)}, encoding='utf-8').read()`,
-      `print(json.dumps(generer_schema.lignes_du_referentiel(texte, ${JSON.stringify(table)}), ensure_ascii=False))`,
+      ...PROGRAMME_DU_DOSSIER,
+      `print(json.dumps(generer_schema.lignes_du_referentiel(fichiers, ${JSON.stringify(table)}), ensure_ascii=False))`,
     ].join('\n');
     const env = { ...process.env, PYTHONDONTWRITEBYTECODE: '1', PATH: path.dirname(process.execPath) + path.delimiter + (process.env.PATH || '') };
     const sortie = execFileSync('python3', ['-B', '-c', programme], { encoding: 'utf8', env });
@@ -150,5 +166,5 @@ function lignesDuReferentiel(table) {
 }
 
 module.exports = {
-  chargerLaBase, chargerLaPage, leCatalogue, lignesDuReferentiel, TABLES_DU_MODULE_1, FICHIERS_DE_LA_PAGE, DOSSIER_DE_LA_MAQUETTE, DOSSIER_DE_LA_BASE, CAHIER_2, CATALOGUE,
+  chargerLaBase, chargerLaPage, leCatalogue, lignesDuReferentiel, TABLES_DU_MODULE_1, FICHIERS_DE_LA_PAGE, DOSSIER_DE_LA_MAQUETTE, DOSSIER_DE_LA_BASE, CAHIER_2, FICHIER_DU_CONTROLE, PROGRAMME_DU_DOSSIER, CATALOGUE,
 };

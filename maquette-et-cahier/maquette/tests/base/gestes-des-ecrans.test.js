@@ -20,9 +20,13 @@
    - etablissement.fermer : fermeture temporaire, le mot de passe de la personne ; etablissement.rouvrir et
      etablissement.proprietaire_vend (la cocher quand elle ne l'est pas, sinon la décocher) : son mot de passe ;
      etablissement.activites : ses activités d'aujourd'hui ; etablissement.modifier : son nom d'aujourd'hui ;
-     etablissement.modifier.code : son code d'aujourd'hui ;
+     etablissement.modifier.code : son code d'aujourd'hui ; etablissement.modifier.adresse : sa voie, son complément et
+     son code postal d'aujourd'hui (le code postal seulement s'il en a un), comme les envoie la fiche d'un établissement
+     en diffusion partielle (un établissement des données fictives y est mis pour ces essais) ;
    - compte.creer.<rôle> : un compte « N. Essai » de ce rôle, le modèle de ses cases, un jeton neuf ;
-   - etablissement.creer : un SIRET de la société, libre et actif au répertoire Sirene de ce test. */
+   - administrateur.creer : un administrateur « N. Essai » avec l'accès à tous les établissements, un jeton neuf ;
+   - etablissement.creer : un SIRET de la société, libre et actif au répertoire Sirene de ce test (de la catégorie
+     juridique de la société, comme les autres SIRET de son SIREN). */
 'use strict';
 
 const test = require('node:test');
@@ -36,7 +40,10 @@ const SECRET = 'ab'.repeat(32);
 const NOUVEAU_MOT_DE_PASSE = 'Essai-de-l-ecran-7';
 const NIC_DE_L_ESSAI = '0091';
 const GESTES_D_UN_COMPTE = ['compte.nommer_responsable', 'compte.redonner_acces', 'compte.suspendre', 'compte.reactiver', 'compte.retirer', 'compte.reintegrer', 'compte.modifier', 'compte.afficher_identifiant', 'autorisations.cocher'];
-const GESTES_D_UN_ETABLISSEMENT = ['compte.creer.vendeur', 'compte.creer.observateur', 'compte.creer.responsable', 'etablissement.fermer', 'etablissement.rouvrir', 'etablissement.proprietaire_vend', 'etablissement.activites', 'etablissement.modifier', 'etablissement.modifier.code'];
+const GESTES_D_UN_ETABLISSEMENT = ['compte.creer.vendeur', 'compte.creer.observateur', 'compte.creer.responsable', 'etablissement.fermer', 'etablissement.rouvrir', 'etablissement.proprietaire_vend', 'etablissement.activites', 'etablissement.modifier', 'etablissement.modifier.code', 'etablissement.modifier.adresse'];
+const GESTES_DE_LA_SOCIETE = ['etablissement.creer', 'administrateur.creer'];
+/** L'établissement des données fictives mis en diffusion partielle pour les essais (Maison Ferrand, Lyon · Les Halles). */
+const SIRET_EN_DIFFUSION_PARTIELLE = '00778899500012';
 const PAIRES_DE_COMPTES = 342;
 const PAIRES_D_ETABLISSEMENTS = 182;
 const ACTIVITES = ['revente_articles', 'objets_occasion', 'restauration', 'hebergement', 'chantiers', 'location'];
@@ -49,7 +56,7 @@ function repertoireDeLEssai(lignes) {
     societe: `Société ${societe.siren}`,
     etablissement: 'essai des écrans',
     repertoire: {
-      enseigne: 'ESSAI DES ECRANS', adresse: '5 place des Terreaux', complement_adresse: null, code_postal: '69001', code_commune: '69381', ville: 'Lyon',
+      categorie_juridique: societe.categorie_juridique_insee, enseigne: 'ESSAI DES ECRANS', adresse: '5 place des Terreaux', complement_adresse: null, code_postal: '69001', code_commune: '69381', ville: 'Lyon',
       code_activite: '47.25Z', nomenclature_activite: 'naf_rev2', etat: 'actif', diffusion_partielle: false,
     },
   }));
@@ -259,6 +266,12 @@ async function essayerLesEtablissements(essais, sessions) {
     const creation = { nom: 'Établissement de l’essai', code: 'ZQ9', siret: siretAvecCle(`${societeDuLecteur.siren}${NIC_DE_L_ESSAI}`), activites: {} };
     const etrangere = cibleEtrangere(essais.moteur, lecteur);
     const cibles = [...essais.moteur.lire('etablissements', { societe_id: lecteur.societe_id }).map((ligne) => ligne.id), etrangere.etablissement.id];
+    const administrateur = await tenter(essais, bilan, 'administrateur.creer', 'administrateur.creer', { nom: 'N. Essai', tous: true }, { jeton: essais.jeton() });
+    assert.equal(societe.includes('administrateur.creer'), administrateur, `${session.nom} : administrateur.creer ${administrateur ? 'accepté mais pas proposé' : 'proposé mais refusé'}`);
+    if (administrateur) {
+      essais.neuve();
+      essais.connecter(session);
+    }
     const creee = await tenter(essais, bilan, 'etablissement.creer', 'etablissement.creer', creation);
     assert.equal(societe.includes('etablissement.creer'), creee, `${session.nom} : etablissement.creer ${creee ? 'accepté mais pas proposé' : 'proposé mais refusé'}`);
     for (const cibleId of cibles) {
@@ -282,6 +295,10 @@ async function essayerLesEtablissements(essais, sessions) {
         'etablissement.activites': ['etablissement.activites', { etablissement: etablissement.uuid, activites: Object.fromEntries(ACTIVITES.map((activite) => [activite, etablissement[activite] === true])) }],
         'etablissement.modifier': ['etablissement.modifier', { etablissement: etablissement.uuid, nom: etablissement.nom }],
         'etablissement.modifier.code': ['etablissement.modifier', { etablissement: etablissement.uuid, code: etablissement.code }],
+        'etablissement.modifier.adresse': ['etablissement.modifier', {
+          etablissement: etablissement.uuid, adresse: etablissement.adresse, complement_adresse: etablissement.complement_adresse,
+          ...(etablissement.code_postal === null ? {} : { code_postal: etablissement.code_postal }),
+        }],
       };
       for (const cle of GESTES_D_UN_ETABLISSEMENT) {
         const [geste, donnees, avecJeton] = saisies[cle];
@@ -313,13 +330,19 @@ test('gestes des écrans : sur les données fictives, chaque geste proposé sur 
   assert.deepEqual(essais.consignes, []);
 });
 
+/** Met un établissement des données fictives en diffusion partielle, pour que sa fiche propose sa voie, son complément et son code postal. */
+function enDiffusionPartielle(lignes) {
+  const etablissement = lignes.find(([table]) => table === 'etablissements')[1].find((ligne) => ligne.siret === SIRET_EN_DIFFUSION_PARTIELLE);
+  etablissement.diffusion_partielle = true;
+}
+
 test('gestes des écrans : sur les données fictives, chaque geste proposé sur un établissement ou dans la société est accepté par le serveur, et chaque geste refusé n’est pas proposé', async (contexte) => {
-  const essais = ouvrirLesEssais();
+  const essais = ouvrirLesEssais(enDiffusionPartielle);
   const { paires, bilan } = await essayerLesEtablissements(essais, sessionsDesComptes(essais));
   contexte.diagnostic(`tentatives : ${JSON.stringify(bilan)}`);
   assert.deepEqual(simple(essais.page.Autorisations.gestesDeLaSociete()), [], 'sans session, aucun geste dans la société');
   assert.equal(paires, PAIRES_D_ETABLISSEMENTS, 'les paires lecteur → établissement essayées');
-  [...GESTES_D_UN_ETABLISSEMENT, 'etablissement.creer'].forEach((cle) => {
+  [...GESTES_D_UN_ETABLISSEMENT, ...GESTES_DE_LA_SOCIETE].forEach((cle) => {
     assert.ok(bilan[cle].acceptes > 0 && bilan[cle].refuses > 0, `${cle} : des tentatives acceptées et refusées (${JSON.stringify(bilan[cle])})`);
   });
   assert.deepEqual(essais.consignes, []);
@@ -349,4 +372,131 @@ test('gestes des écrans : sans session, ni compte ni établissement ne donnent 
   const compte = moteur.lire('users', { role_societe: 'membre' })[0];
   const etablissement = moteur.lire('etablissements')[0];
   assert.deepEqual(simple([page.Autorisations.gestesSur(compte.uuid, undefined), page.Autorisations.casesModifiables(compte.uuid, undefined), page.Autorisations.gestesSurLEtablissement(etablissement.uuid), page.Autorisations.gestesDeLaSociete()]), [[], [], [], []]);
+});
+
+test('gestes des écrans : la façade du catalogue ne donne d’un geste que son nom et ses espaces, jamais avant (qui lit le répertoire Sirene), cible, action, rejouer ni confirmation (D2)', () => {
+  const { page } = ouvrirLesEssais();
+  const facade = page.GESTES_DES_ECRANS;
+  assert.equal(Object.isFrozen(facade), true);
+  assert.deepEqual(Object.keys(facade).sort(), ['ESPACES', 'declarer', 'definition', 'estScelle', 'noms']);
+  assert.deepEqual(simple(facade.noms()), simple(page.GESTES.noms()));
+  assert.deepEqual(simple(facade.ESPACES), simple(page.GESTES.ESPACES));
+  assert.equal(facade.estScelle(), true);
+  assert.throws(() => facade.declarer('essai.apres_le_chargement', { espace: 'public', action: () => ({}) }), (erreur) => erreur.detail.motif === 'gestes_scelles');
+  const avecAvant = [];
+  for (const nom of page.GESTES.noms()) {
+    const complete = page.GESTES.definition(nom);
+    const vue = facade.definition(nom);
+    assert.deepEqual(Object.keys(vue).sort(), ['espaces', 'nom'], nom);
+    assert.deepEqual([vue.nom, simple(vue.espaces)], [nom, simple(complete.espaces)], nom);
+    assert.equal(Object.isFrozen(vue) && Object.isFrozen(vue.espaces), true, nom);
+    assert.equal(facade.definition(nom), vue, `${nom} : la même vue à chaque appel`);
+    ['avant', 'cible', 'action', 'rejouer', 'confirmation', 'autorisation', 'jeton', 'reponse', 'resultat', 'session'].forEach((champ) => assert.equal(champ in vue, false, `${nom} : ${champ}`));
+    if (complete.avant !== null) {
+      avecAvant.push(nom);
+    }
+  }
+  assert.deepEqual(avecAvant.sort(), ['etablissement.creer', 'etablissement.rouvrir'], 'les gestes qui lisent le répertoire Sirene avant leur transaction');
+  for (const absent of ['geste.absent', '', null, undefined, 3]) {
+    assert.equal(facade.definition(absent), null, String(absent));
+  }
+});
+
+/**
+ * L'empreinte de la base d'une page : le tableau gelé des lignes de chaque table (gardé par le moteur jusqu'au prochain
+ * changement de la table, si bien qu'une écriture validée en donne un autre) et les compteurs d'identité et de
+ * tirages, qu'une écriture même annulée fait avancer.
+ */
+function empreinteDeLaBase(essais) {
+  return { lignes: TABLES_DU_MODULE_1.map((table) => essais.moteur.lignes(table)), compteurs: JSON.stringify(simple(essais.moteur.compteurs())) };
+}
+
+function verifierLEmpreinte(essais, avant, appel) {
+  const apres = empreinteDeLaBase(essais);
+  TABLES_DU_MODULE_1.forEach((table, rang) => assert.equal(apres.lignes[rang], avant.lignes[rang], `${appel} : ${table} n'a pas changé`));
+  assert.equal(apres.compteurs, avant.compteurs, `${appel} : aucun compteur n'a avancé`);
+}
+
+test('gestes des écrans : aucune fonction de Autorisations ne change la base, pour aucune session des données fictives ni aucune cible (D6)', () => {
+  const essais = ouvrirLesEssais(enDiffusionPartielle);
+  const { page } = essais;
+  const photo = JSON.stringify(TABLES_DU_MODULE_1.map((table) => essais.moteur.lignes(table)));
+  const sessions = sessionsDesComptes(essais);
+  let appels = 0;
+  const appeler = (nom, fonction) => {
+    const avant = empreinteDeLaBase(essais);
+    fonction();
+    appels += 1;
+    verifierLEmpreinte(essais, avant, nom);
+  };
+  for (const session of [...sessions, null]) {
+    if (session === null) {
+      essais.deconnecter();
+    } else {
+      essais.connecter(session);
+    }
+    const nom = session === null ? 'sans session' : session.nom;
+    appeler(`${nom} : deLaSociete`, () => page.Autorisations.deLaSociete());
+    appeler(`${nom} : gestesDeLaSociete`, () => page.Autorisations.gestesDeLaSociete());
+    appeler(`${nom} : dans`, () => page.Autorisations.dans());
+    appeler(`${nom} : peut`, () => page.Autorisations.peut('client.view'));
+    appeler(`${nom} : raison`, () => page.Autorisations.raison('client.view'));
+    for (const compte of essais.moteur.lire('users')) {
+      const etablissement = etablissementDuMembre(essais.moteur, compte);
+      const grille = etablissement === null ? undefined : etablissement.uuid;
+      appeler(`${nom} → ${compte.name} : gestesSur`, () => page.Autorisations.gestesSur(compte.uuid, grille));
+      appeler(`${nom} → ${compte.name} : casesModifiables`, () => page.Autorisations.casesModifiables(compte.uuid, grille));
+    }
+    for (const etablissement of essais.moteur.lire('etablissements')) {
+      appeler(`${nom} → ${etablissement.code} : gestesSurLEtablissement`, () => page.Autorisations.gestesSurLEtablissement(etablissement.uuid));
+      appeler(`${nom} → ${etablissement.code} : dans`, () => page.Autorisations.dans(etablissement.uuid));
+      appeler(`${nom} → ${etablissement.code} : peut`, () => page.Autorisations.peut('parametres.gerer', { etablissement: etablissement.uuid }));
+      appeler(`${nom} → ${etablissement.code} : raison`, () => page.Autorisations.raison('parametres.gerer', { etablissement: etablissement.uuid }));
+    }
+  }
+  assert.ok(appels > 5000, `chaque fonction de Autorisations appelée pour chaque session et chaque cible (${appels} appels)`);
+  assert.equal(JSON.stringify(TABLES_DU_MODULE_1.map((table) => essais.moteur.lignes(table))), photo);
+  assert.deepEqual(essais.consignes, []);
+});
+
+test('gestes des écrans : le lecteur des gardes lit la base et lève une ErreurTechnique (motif lecture_seule) à toute écriture, avant d’agir (D6)', () => {
+  const essais = ouvrirLesEssais();
+  const { page, moteur } = essais;
+  const lecteur = page.__base.lecteurSansEcriture(moteur);
+  assert.equal(Object.isFrozen(lecteur), true);
+  const compte = moteur.lire('users')[0];
+  assert.equal(lecteur.un('users', compte.id), moteur.un('users', compte.id));
+  assert.deepEqual(simple(lecteur.lire('users', { societe_id: compte.societe_id })), simple(moteur.lire('users', { societe_id: compte.societe_id })));
+  assert.equal(lecteur.lignes('etablissements'), moteur.lignes('etablissements'));
+  const avant = empreinteDeLaBase(essais);
+  let appelee = false;
+  const ecritures = {
+    transaction: () => lecteur.transaction(() => {
+      appelee = true;
+    }),
+    preparer: () => lecteur.preparer(() => {
+      appelee = true;
+    }),
+    charger: () => lecteur.charger([['users', []]]),
+    appliquer: () => lecteur.appliquer([]),
+    fixerCompteurs: () => lecteur.fixerCompteurs({}),
+    inserer: () => lecteur.inserer('notifications', {}),
+    modifier: () => lecteur.modifier('users', compte.id, { updated_at: INSTANT }),
+    supprimer: () => lecteur.supprimer('users', compte.id),
+    vider: () => lecteur.vider('users'),
+    verrouiller: () => lecteur.verrouiller('users', compte.id),
+    numeroSuivant: () => lecteur.numeroSuivant(1, 'facture', '2027'),
+    tirer: () => lecteur.tirer(),
+    uuid: () => lecteur.uuid(),
+  };
+  for (const [nom, ecrire] of Object.entries(ecritures)) {
+    assert.throws(ecrire, (erreur) => erreur instanceof page.ErreurTechnique && erreur.detail.motif === 'lecture_seule' && erreur.message.startsWith(`${nom} : `), nom);
+  }
+  assert.equal(appelee, false, 'la fonction d’une transaction n’est jamais appelée');
+  verifierLEmpreinte(essais, avant, 'les écritures du lecteur des gardes');
+  /* La mutation du second contrôle (mut2), une garde qui écrit par le lecteur qu'elle reçoit : levée, rien d'écrit. */
+  assert.throws(() => lecteur.transaction((t) => {
+    t.modifier('users', compte.id, { updated_at: INSTANT });
+  }), (erreur) => erreur.detail.motif === 'lecture_seule');
+  verifierLEmpreinte(essais, avant, 'une garde qui écrirait');
 });

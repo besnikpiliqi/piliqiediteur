@@ -66,9 +66,9 @@ Tous les nouveaux fichiers sont dans `maquette/demo/`, sauf mention contraire. L
 | `base/session.js` | Le compte connecté, l'espace, la société, l'établissement ou le dossier actifs, leur portée. | `Session.courante()`, `Session.portee()` |
 | `base/lire.js` | Les lectures dans la portée de la session, projetées (uuid, jamais d'id) ; le lecteur interne des gestes. | `Lire.ici`, `Lire.parUuid`, `Lire.ou`, `Lire.compter` |
 | `base/lectures-permises.js` | Une fonction par lecture permise hors portée (LP-01 à LP-65). | `LP.<nom>()` |
-| `base/autorisations.js` | Ce que le compte connecté peut faire, et les gestes que les écrans proposent, décidés par les gardes des gestes (1.8). | `Autorisations.peut(cle, cible)`, `Autorisations.raison(cle, cible)`, `Autorisations.dans(etablissement)`, `Autorisations.deLaSociete()`, `Autorisations.gestesSur(compte, etablissement)`, `Autorisations.casesModifiables(compte, etablissement)`, `Autorisations.gestesSurLEtablissement(etablissement)`, `Autorisations.gestesDeLaSociete()` |
+| `base/autorisations.js` | Ce que le compte connecté peut faire, et les gestes que les écrans proposent, décidés par les gardes des gestes, qui ne reçoivent qu'un lecteur sans écriture (1.8). | `Autorisations.peut(cle, cible)`, `Autorisations.raison(cle, cible)`, `Autorisations.dans(etablissement)`, `Autorisations.deLaSociete()`, `Autorisations.gestesSur(compte, etablissement)`, `Autorisations.casesModifiables(compte, etablissement)`, `Autorisations.gestesSurLEtablissement(etablissement)`, `Autorisations.gestesDeLaSociete()` |
 | `base/referentiels.js` | Les lignes des référentiels fermés (autorisations, partages, motifs d'exonération, NAF, taux). | `REFERENTIELS` |
-| `base/gestes.js` et `base/gestes/<module>.js` | Le catalogue fermé des gestes qui écrivent : autorisation, portée, jeton, cible, action, rejeu, forme de la réponse et table du résultat, confirmation. | `GESTES.declarer(nom, definition)`, `GESTES.definition(nom)`, `GESTES.noms()`, `GESTES.sceller()` (par `build.py` seulement) |
+| `base/gestes.js` et `base/gestes/<module>.js` | Le catalogue fermé des gestes qui écrivent : autorisation, portée, jeton, lecture d'un service avant la transaction (`avant`), cible, action, rejeu, forme de la réponse et table du résultat, confirmation. | `GESTES.declarer(nom, definition)`, `GESTES.definition(nom)`, `GESTES.noms()`, `GESTES.sceller()` (par `build.py` seulement) ; les écrans n'en ont que la façade `GESTES_DES_ECRANS` (ci-dessous) |
 | `base/serveur.js` | La seule fonction qui écrit. | `serveur(geste, donnees, options)` |
 | `base/messages.js` et `messages-fr.json` | Le catalogue des messages. | `Messages.texte(cle, parametres)` |
 | `base/horloge.js` | L'heure de la maquette, en UTC. | `Horloge.maintenant()`, `Horloge.avancer(minutes)` (mode test seulement) |
@@ -78,7 +78,7 @@ Tous les nouveaux fichiers sont dans `maquette/demo/`, sauf mention contraire. L
 | `base/numeros.js` | Clés des SIREN, SIRET, IBAN, numéro de TVA. | `Numeros.sirenValide`, `Numeros.siretValide`, `Numeros.ibanValide`, `Numeros.tvaDuSiren` |
 | `base/persistance.js` | IndexedDB : surcouche des lignes, journal, rattrapage. | `Persistance.ouvrir()`, `Persistance.ecrire(changements)`, `Persistance.reinitialiser()` |
 | `base/onglets.js` | BroadcastChannel et rattrapage au retour sur l'onglet. | `Onglets.annoncer(n)`, `Onglets.ecouter(fn)` |
-| `base/services-simules.js` | INSEE, INPI, recommandé, annuaire de l'Ordre, banque, SUPER PDP, VIES, e-mails, application d'authentification (1.11). | `Services.<service>.<appel>()` ; les écrans n'en ont que `Services.insee.etablissements(siren)` |
+| `base/services-simules.js` | INSEE, INPI, recommandé, annuaire de l'Ordre, banque, SUPER PDP, VIES, e-mails, application d'authentification (1.11). | `Services.<service>.<appel>()` ; les écrans n'en ont que `Services.insee.etablissements()`, sans argument (`SERVICES_DES_ECRANS`, ci-dessous) |
 | `fictif/<module>.js` | Les lignes fictives des tables d'un module. | `FICTIF.ajouter(module, generateur)` |
 | `fictif/numeros-fictifs.json` | La liste vérifiée des SIREN, SIRET et IBAN fictifs. | — |
 | `demonstration.js` | Ce qui n'existe que pour la démonstration : bandeau, « Qui regarde », « Parcours guidé », « Réinitialiser », « Courriers et e-mails envoyés ». | `Demonstration.comptes()` (seulement ce que « Qui regarde » affiche : jamais l'identifiant ni l'état du mot de passe) |
@@ -91,26 +91,27 @@ Tous les nouveaux fichiers sont dans `maquette/demo/`, sauf mention contraire. L
 **Une seule fermeture.** `build.py` enferme tout cela dans une seule fonction, appelée une fois : la base, les lignes fictives et `demonstration.js`. Leurs noms internes (`__base`, `Moteur`, `SCHEMA`, `FICTIF`, `Persistance`, `DECLENCHEURS`, `Empreinte`, `SqlPredicat`…) ne sont ni des propriétés de `window` ni des noms globaux, sur la page de travail comme sur la page publique.
 - Seuls sortent les noms de `NOMS_PUBLICS` (`build.py`) : `ErreurTechnique`, `RefusBase`, `RefusMetier`, `RefusAutorisation`, `Introuvable`, `GESTES`, `serveur`, `Lire`, `LP`, `Autorisations`, `Session`, `Messages`, `Demonstration`, `Horloge` et `Services`.
 - `Horloge` n'y est qu'une façade réduite à `maintenant`, `jourUtc` et `avancer` (mode test).
-- `Services` n'y est qu'une façade gelée réduite à `insee.etablissements(siren)`, la liste des établissements actifs d'un SIREN, pour les tuiles de la création d'un établissement (`SERVICES_DES_ECRANS`) : l'entrée d'un SIRET ne se lit que par le serveur.
+- `GESTES` n'y est qu'une façade gelée (`GESTES_DES_ECRANS`, D2 de la correction du second contrôle) : `definition(nom)` rend du geste son nom et ses espaces seulement, dans un objet gelé (le même à chaque appel), jamais `avant`, la cible, l'action, le rejeu ni la confirmation ; `noms()`, `ESPACES` et `estScelle()` restent ; `declarer` lève, le catalogue scellé. Un écran ne peut donc ni lire le répertoire Sirene par `avant`, ni appeler une action.
+- `Services` n'y est qu'une façade gelée réduite à `insee.etablissements()` (`SERVICES_DES_ECRANS`, D3), pour les tuiles de la création d'un établissement : sans argument, elle rend les établissements actifs du SIREN de la société de la session, au seul compte à qui `Autorisations.gestesDeLaSociete()` propose `etablissement.creer` ; un argument, l'absence de session ou un autre compte ne rendent rien (une liste vide gelée). L'entrée d'un SIRET ne se lit que par le serveur.
 - La construction échoue quand un nom public manque, ou quand il porte le nom d'une variable des `app-*.js`.
 - `window.__piliqi` n'existe qu'en mode test de la page de travail ; la page publique ne l'a jamais.
 - Le catalogue se scelle dans la fermeture, après les gestes et les lignes fictives, avant `demonstration.js`. `GESTES.declarer` lève ensuite une `ErreurTechnique` (motif `gestes_scelles`), pour un écran comme pour la console.
 - Les tests Node déclarent leurs gestes d'essai avant le scellement (`avantLeScellement` de `tests/base/charger.js` et de `ouvrirUnePage`).
-- `tests/publique.js` vérifie, sur les deux pages et avec ou sans `?test=1`, ce qui manque : les noms fermés, le scellement, les clés de la façade `Horloge` et les champs de `Demonstration.comptes()`.
+- `tests/publique.js` vérifie, sur les deux pages et avec ou sans `?test=1`, ce qui manque : les noms fermés, le scellement, les clés de la façade `Horloge`, la façade de `GESTES` (nom et espaces seulement, sans `avant`), celle de `Services` (sans argument : la liste au propriétaire, rien avec un SIREN passé, rien à un membre) et les champs de `Demonstration.comptes()`.
 
 ### 1.3 Le schéma, tiré de `cahier/2`
 
-`cahier/2` est la seule déclaration des tables et de leurs règles. La maquette ne les recopie jamais à la main.
+`cahier/2` (le dossier `cahier/2-base-de-donnees/`, un fichier par table) est la seule déclaration des tables et de leurs règles. La maquette ne les recopie jamais à la main.
 
-`maquette/outils/generer_schema.py cahier/2-base-de-donnees.md maquette/demo/base/schema.js` :
+`maquette/outils/generer_schema.py cahier/2-base-de-donnees maquette/demo/base/schema.js` :
 
-1. Lit chaque table sous l'en-tête `### \`nom\`` des parties 1 à 17.
-2. Lit, pour chacune :
+1. Lit l'index (`0-index.md`), le tableau de chaque fichier de partie (`partie-NN-….md`, de 1 à 17) et le fichier de chaque table de ces parties (`nom.md` : un en-tête, puis sa description sous « ## Description »), et vérifie que l'en-tête de chaque table dit ce que dit l'index (partie, niveau, nom dans le code existant, état, ce qui change) et que sa description dit le même niveau et le même ancien nom.
+2. Lit, pour chacune, dans sa description :
    - le niveau (« - Niveau : X · portée `Y` ») ;
    - les colonnes du tableau « | Colonne | Type | Nul | Défaut | Rôle | » ;
    - les listes « - Unicités : », « - Clés étrangères : », « - Contraintes : », « - Déclencheurs : » (« aucune » ou « aucun » quand elles sont vides).
-3. Écarte toute la partie 18 (tables supprimées) et toute la partie 17, sauf `password_reset_tokens`.
-4. Écrit `base/schema.js` : `const SCHEMA = Object.freeze({ version: '<sha256 du texte des tables lues>', tables: { … } })`, les tables dans l'ordre alphabétique, les clés de chaque objet dans un ordre fixe, une table par bloc, pour que chaque changement se lise dans le diff de git.
+3. Écarte toute la partie 18 (`0-tables-supprimees.md`) et toute la partie 17, sauf `password_reset_tokens`. Lit la liste des noms polymorphes dans `0-controle-verifier-isolation.md`.
+4. Écrit `base/schema.js` : `const SCHEMA = Object.freeze({ version: '<sha256 du texte des descriptions des tables lues, chacune sous « ### `nom` », et de la liste des noms polymorphes>', tables: { … } })`, les tables dans l'ordre alphabétique, les clés de chaque objet dans un ordre fixe, une table par bloc, pour que chaque changement se lise dans le diff de git.
 
 Forme d'une table dans `SCHEMA.tables` :
 
@@ -180,7 +181,10 @@ Règles de lecture, toutes strictes : une ligne que le script ne sait pas classe
 - une table de niveau société ou cabinet a `societe_id` non nul (RG-BD-02) ;
 - une clé d'une table d'un établissement, d'une société, d'un cabinet ou d'un lien vers une table d'un établissement contient `etablissement_id` : clé composée (etablissement_id, …) vers une unicité (etablissement_id, id) (`CLAUDE.md`, point 2) ; seule passe l'ancre, la clé `etablissement_id → etablissements (id)` d'une table d'un établissement qui n'a pas `societe_id` ;
 - une clé d'une de ces tables vers une table d'une société porte la société de la ligne : une paire de ses colonnes va de `societe_id`, `cabinet_id` ou `client_societe_id` à la colonne de la société de la cible (clé composée (societe_id, …) vers une unicité (societe_id, id)). Seule passe la clé simple vers `users (id)` que `cahier/2` déclare par le suffixe « ; clé simple : <raison> ; gardée par `<déclencheur>` » : le déclencheur est un déclencheur nommé de la table, jamais d'une famille, et sa phrase refuse tout compte d'une autre société (14 clés aujourd'hui, chacune pour le compte de l'autre côté d'un lien entre un cabinet et son client, listées par `isolation.test.js`). Une déclaration sur une autre clé, sans raison, sans déclencheur, avec un déclencheur absent ou d'une famille, ou sur une clé qui n'a pas à porter de société, arrête le script, comme une clé simple non déclarée (`isolation.test.js`, mutations de `cahier/2`) ;
-- aucune clé d'une table du cabinet ne vise une table d'un établissement (RG-BD-05).
+- aucune clé d'une table du cabinet ne vise une table d'un établissement (RG-BD-05) ;
+- l'en-tête de chaque fichier de table dit ce que dit l'index, et la description le même niveau et le même ancien nom ; chaque fichier de partie liste les mêmes tables que l'index ; chaque table de l'index a son fichier, et chaque fichier de table est dans l'index.
+
+Un échec cite le fichier du dossier et sa ligne : `periodes_activite.md, ligne 1 : …`.
 
 Compte attendu aujourd'hui : 212 tables lues, 196 hors partie 18 (celles de « Tables connues »), 189 générées (196 moins six tables techniques de la partie 17 et la table supprimée `controles_livre_cabinet`). Le script imprime ce compte. Chaque module qui ajoute ou retire une table dans `cahier/2` donne le nouveau compte attendu, et `verifier.py` le compare.
 
@@ -443,11 +447,14 @@ Leurs lignes sont dans `base/referentiels.js`, une seule fois. Le module qui met
 Les écrans ne montrent un geste que si la garde du geste lui-même le laisse passer, jamais d'après le nom d'un rôle (S133 ; revue du rebranchement, I1) :
 - chaque geste qu'un écran propose sur un compte, sur un établissement ou dans la société déclare sa garde dans le registre `__base.gardes` (`base/gestes/m01.js`) : les tables `compte`, `etablissement` et `societe` (une entrée par geste proposé, avec le nom du geste et sa garde), `casesModifiables` (les cases d'une grille qu'un compte peut changer) et `passe(fn)`, vrai quand la garde ne lève pas ;
 - la garde est la fonction même que l'action du geste appelle avant d'écrire : ce que l'écran propose et ce que le serveur accepte ne peuvent pas diverger ;
-- `Autorisations.gestesSur(compte, etablissement)`, `Autorisations.casesModifiables(compte, etablissement)`, `Autorisations.gestesSurLEtablissement(etablissement)` et `Autorisations.gestesDeLaSociete()` rendent ce que les gardes laissent passer pour le compte de la session, dans l'espace de la session (`GESTES.definition(geste).espaces`), sur une cible lue dans sa portée ; une cible hors de la portée ne donne rien, et une garde n'écrit jamais ;
+- `Autorisations.gestesSur(compte, etablissement)`, `Autorisations.casesModifiables(compte, etablissement)`, `Autorisations.gestesSurLEtablissement(etablissement)` et `Autorisations.gestesDeLaSociete()` rendent ce que les gardes laissent passer pour le compte de la session, dans l'espace de la session (`GESTES.definition(geste).espaces`), sur une cible lue dans sa portée ; une cible hors de la portée ne donne rien ;
+- une garde appelée pour un écran ne reçoit qu'un lecteur sans écriture (`__base.lecteurSansEcriture`, D6) : `lire`, `un` et `lignes` seulement ; toute écriture (`inserer`, `modifier`, `supprimer`, `transaction`, `preparer`, un numéro, un tirage, un uuid…) lève une `ErreurTechnique` (motif `lecture_seule`) avant d'agir, et `Autorisations` ne change jamais la base ;
+- la société propose `etablissement.creer` (propriétaire, ou administrateur autorisé avec l'accès à tous) et `administrateur.creer` (propriétaire seul, société de type « Entreprise », D7) ; « Créer un établissement » et « Créer un administrateur » se montrent par `gestesDeLaSociete()` ;
+- un établissement propose `etablissement.modifier.adresse` quand sa voie, son complément et son code postal se modifient : la garde de `etablissement.modifier` sur ces trois champs passe et l'établissement est en diffusion partielle ; la fiche montre alors leur formulaire, et seulement alors ;
 - `Autorisations.peut` et `Autorisations.raison` restent la réponse pour une case d'un référentiel ;
 - le serveur vérifie de nouveau, toujours.
 
-Tests : `tests/base/gestes-des-ecrans.test.js` fait, sur les données fictives, chaque geste proposé et chaque geste caché, pour chaque compte et chaque cible : un geste proposé est accepté, un geste caché est refusé ; `tests/gestes-montres.js` vérifie en navigateur que chaque écran montre exactement les gestes proposés, puis force l'appel d'un geste caché et attend le refus du serveur.
+Tests : `tests/base/gestes-des-ecrans.test.js` fait, sur les données fictives, chaque geste proposé et chaque geste caché, pour chaque compte et chaque cible (gestes de la société compris, `administrateur.creer` avec un jeton) : un geste proposé est accepté, un geste caché est refusé ; il vérifie aussi que l'empreinte de la base (chaque table, lue au moteur) ne change après aucune fonction de `Autorisations`, pour aucune session ni aucune cible, et que le lecteur des gardes lève à toute écriture (D6 : une garde qui écrirait, comme la mutation `mut2` du second contrôle, fait échouer les deux) ; `tests/gestes-montres.js` vérifie en navigateur que chaque écran montre exactement les gestes proposés (« Créer un établissement », « Créer un administrateur », l'adresse tapée d'un établissement en diffusion partielle compris), puis force l'appel d'un geste caché et attend le refus du serveur.
 
 ### 1.9 La fonction serveur et son compteur
 
@@ -458,7 +465,7 @@ GESTES.declarer('facture.emettre', {
   espace: 'etablissement',               // espace exigé de la session
   autorisation: 'facture.emettre',       // clé d'un référentiel, ou fonction (session, donnees, tx) => clé manquante ou null
   jeton: 'etablissement',                // 'etablissement' (actions_traitees), 'societe' (actions_traitees_de_la_societe) ou null
-  avant: null,                           // appel asynchrone à un service simulé, fait avant la transaction (facultatif)
+  avant: null,                           // (donnees, session, enLectureSeule) => lecture asynchrone d'un service simulé, faite avant la transaction, après les contrôles de PILIQI passés par enLectureSeule (facultatif)
   cible(tx, donnees, session, outils) { … },   // geste à jeton : la cible dans la portée et tout contrôle de l'auteur
   action(tx, donnees, session, outils) { … return { type: 'factures', id }; },  // l'état des données, puis les écritures
   rejouer(trace, donnees, session, outils) { … },  // geste à jeton : l'état enregistré du résultat, sans la transaction
@@ -509,7 +516,7 @@ S'y ajoutent les gestes du prorata de déduction (module 10), que `charges-et-tv
 1. s'inscrit au compteur de l'onglet, `{ geste, origine }`, gardé dans `base/serveur.js` : `origine` vaut `geste` pour un clic, `systeme` pour le planificateur, `onglet` pour un rattrapage ; `serveur.appels()` en rend une copie gelée ;
 2. contrôle la session (espace exigé, compte actif et non suspendu, double authentification faite quand la règle l'exige) ; sinon `Introuvable` ou `RefusAutorisation` ;
 3. contrôle l'autorisation (`Autorisations`) ;
-4. appelle `avant` s'il existe (service simulé, asynchrone), dont le résultat s'ajoute aux données ;
+4. appelle `avant` s'il existe (service simulé, asynchrone), avec `enLectureSeule(controle)` : `controle(tx, { lire, moi })` fait, dans une transaction du moteur en lecture seule aussitôt jetée, les contrôles de PILIQI qui ne dépendent pas du service (autorisation, forme et SIREN du SIRET, SIRET pris ou réservé, société, mot de passe) et ne rend que des données ; refusé à ce stade, le geste rend son refus sans lire le service ; le résultat d'`avant` va à l'action dans `outils.service`, jamais dans les données (une donnée du nom d'un champ du service, `repertoire`, est une saisie forgée : `refus.base.structure`), et l'empreinte du jeton reste celle de la demande ; l'action refait les mêmes contrôles dans sa transaction ;
 5. ouvre une transaction IndexedDB d'écriture sur `meta`, `lignes` et `journal` (1.13) ; dans son premier rappel, lit `meta.n` et rattrape les changements des autres onglets si `meta.n` est plus grand que le sien ;
 6. dans le même rappel, sans aucune attente : `moteur.preparer(tx => …)` (la transaction du moteur, préparée mais pas encore validée), qui, en lecture seule, relit la session et l'autorisation sur les tables à jour, puis appelle `cible` (la cible dans la portée de la session et tout contrôle de l'auteur : un refus ou un introuvable y rend exactement la réponse d'une demande neuve), puis contrôle le jeton (`actions_traitees` ou `actions_traitees_de_la_societe`) :
    - même jeton, même empreinte, même compte et même geste : en lecture seule, le serveur relit lui-même la ligne de la trace (`resultat_type`, `resultat_id`) par `outils.lire` et lève `Introuvable`, comme pour une donnée absente, quand la session ne la lit plus, avant tout appel de `rejouer` ; `rejouer` rend l'état enregistré du résultat, sans rien écrire, et la ligne qu'il rend se relit encore dans la portée (introuvable sinon), comme chaque référence de la forme de la réponse. Un identifiant de connexion que la session ne lit plus, celui d'un vendeur nommé responsable depuis pour le responsable qui l'avait créé, rend la demande répétée introuvable ;
@@ -581,11 +588,12 @@ Règles :
 | E-mails | `Services.courriel.envoyer(modele, destinataire, parametres)` | l'e-mail s'ajoute à « Courriers et e-mails envoyés » | 1 |
 | Application d'authentification | `Services.authentificateur.code(compte)` | code à six chiffres, affiché dans le bandeau | 2 |
 
-**Le répertoire Sirene au module 1** (revue du rebranchement, F2). `etablissement.creer` lit le SIRET saisi au répertoire avant sa transaction (`avant`), comme PILIQI l'interroge avant la sienne :
-- l'adresse, le code postal, la commune, la ville, le code d'activité et sa nomenclature viennent du répertoire, jamais de l'écran ; le territoire se lit à la commune du répertoire, à défaut à son code postal ;
-- un SIRET inconnu ou fermé au répertoire est refusé (`refus.etablissements.siret_inconnu_au_repertoire`, `refus.etablissements.siret_ferme_au_repertoire`) ;
-- en diffusion partielle, le répertoire ne diffuse ni l'enseigne, ni la voie, ni le complément, ni le code postal ; la commune et le code d'activité restent diffusés, et seule la ligne d'adresse se tape ;
-- tout champ que donne le répertoire, envoyé par un écran, est une saisie forgée (`refus.base.structure`) ;
+**Le répertoire Sirene au module 1** (revue du rebranchement, F2 ; correction du second contrôle). `etablissement.creer` lit le SIRET saisi au répertoire, et `etablissement.rouvrir` relit celui de l'établissement, avant leur transaction (`avant`), comme PILIQI l'interroge avant la sienne, et seulement une fois passés les contrôles de PILIQI (autorisation, forme du SIRET, SIREN de la société, SIRET déjà pris ou réservé, société, mot de passe) : un geste refusé à ce stade ne lit pas le répertoire (`Services.insee.lectures()` compte les lectures, pour les tests) :
+- l'adresse, le complément, le code postal, la commune, la ville, le code d'activité et sa nomenclature viennent du répertoire, jamais de l'écran ; le territoire se lit à la commune du répertoire, à défaut à son code postal ;
+- un SIRET inconnu ou fermé au répertoire est refusé, à la création comme à la réouverture (`refus.etablissements.siret_inconnu_au_repertoire`, `refus.etablissements.siret_ferme_au_repertoire`) ; la réouverture acceptée écrit l'instant de cette lecture (`etablissement_verifie_le`) ;
+- en diffusion partielle, le répertoire ne diffuse ni la voie, ni le complément, ni le code postal, ni, pour un entrepreneur individuel (catégorie juridique 1000), l'enseigne ; la commune et le code d'activité restent diffusés (insee.fr, « Diffusion des données des entreprises et des établissements » : https://www.insee.fr/fr/information/7456564) ; chaque entrée porte la catégorie juridique de son unité légale ;
+- en diffusion partielle, la voie, le complément et le code postal se tapent, à la création comme sur la fiche, le code postal dans le territoire de la commune du répertoire (`refus.etablissements.commune_et_code_postal`) ; la commune et la ville ne changent qu'avec le SIRET (`refus.etablissements.commune_du_repertoire`, dans le geste comme dans le déclencheur `etablissements_adresse_du_repertoire`) ; hors diffusion partielle, rien de l'adresse ne se tape (`refus.etablissements.adresse_du_repertoire`) ;
+- tout autre champ que donne le répertoire, et l'entrée du répertoire elle-même (`repertoire`), envoyés par un écran, sont une saisie forgée (`refus.base.structure`, le détail à la console) ;
 - une entrée mal formée arrête la page (`ErreurTechnique`, motif `services`) ; `tests/base/services.test.js` les éprouve.
 
 Les statuts qui arrivent plus tard (SUPER PDP, recommandé) se rangent dans une réserve technique du planificateur (`taches_simulees`, une table de la maquette hors de `cahier/2`, de niveau `technique`, qui n'est pas dans `SCHEMA` et que `verifier.py` autorise par son nom seul), puis s'écrivent dans les tables de `cahier/2` par `serveur('planificateur.tourner')`, d'origine `systeme`.
@@ -785,12 +793,15 @@ La TA (`ETUDE-TYPES-D-ACTIVITE.md`, 7.1) ajoute aussi un établissement à `jmor
 | C13 | Numéros | un SIREN, un SIRET ou un IBAN de `fictif/` ou de `seed.json` absent de `numeros-fictifs.json`, ou dont la clé est fausse |
 | C14 | Référentiels | lignes de `base/referentiels.js` différentes de la liste « - Lignes : » de la table dans `cahier/2` |
 | C15 | Taille | page de plus de 8 Mo (le plafond d'un artifact est de 16 Mo ; la moitié laisse la place aux modules suivants) |
+| C16 | Cahier des tests | une puce de règle de `.claude/rules/` ou de `CLAUDE.md` sans sa ligne au registre de `cahier/7` (`registre.md`), une ligne du registre mal formée ou qui renvoie à un fichier ou à un lot absent, ou un nom de test de PILIQI de `cahier/6` sans entrée dans `cahier/7` (`outils/registre_cahier7.py`) |
+| C17 | Reprise du code existant | un fichier de la liste de référence (`git ls-files` à la racine du dépôt, hors `maquette-et-cahier/`, `.claude/`, `notes/` et `CLAUDE.md`) n'a pas sa ligne dans `cahier/8-reprise-du-code-existant/`, ou l'a deux fois ; un fichier cité en première colonne n'est pas de cette liste, ou n'existe plus ; `cahier/8` absent ; `git ls-files` qui échoue (décision de l'éditeur du 08/12/2026 : PILIQI part du code existant) |
+| C18 | Tests existants | un test de `tests/` (PHPUnit ou Pest) sans entrée, ou avec deux, dans `cahier/7-tests-de-piliqi/tests-existants/` au chemin miroir de son fichier ; une entrée d'un test qui n'existe pas, sans sort ou sans module ; un fichier de `tests/` sans fichier miroir ou sans « Sort du fichier » ; une entrée gardée, adaptée ou remplacée d'un module écrit dont la clé n'est pas une entrée de son fichier de `cahier/7` |
 
 ### 1.17 Les tests
 
 Les tests de la maquette se lancent sur la machine (`CLAUDE.md`, « Le nouveau PILIQI »). `maquette/run-all.sh` est réécrit au module 1 :
 - `set -euo pipefail` ;
-- d'abord la reconstruction de la page de travail et de la page publique (C0 à C16), puis `node --test 'tests/base/*.test.js'` ; chaque étape se lance même après l'échec d'une autre, pour que tout s'affiche ;
+- d'abord la reconstruction de la page de travail et de la page publique (C0 à C18), puis `node --test 'tests/base/*.test.js'` ; chaque étape se lance même après l'échec d'une autre, pour que tout s'affiche ;
 - puis les tests en navigateur, lancés quatre à la fois (`xargs -P 4`), chacun avec sa sortie dans `out/<test>.log` et son code de sortie dans `out/<test>.code` ; leur liste est écrite en entier dans le script (`TESTS_EN_NAVIGATEUR`), et un nouveau test en navigateur s'y ajoute dans le même envoi ;
 - chaque test en navigateur sort avec le code 1 au moindre échec ; un test que la reconstruction n'a pas pu servir compte comme un échec ;
 - le script finit en échec si un seul test échoue, et imprime la liste des échecs ; il ne dit « TOUT EST VERT » qu'avec le code 0.
@@ -984,7 +995,7 @@ Dix-neuf modules, chacun un lot autonome. Un module ne commence qu'une fois le p
 - Tableau des numéros de `CONTRADICTIONS.md` : chaque S fait est marqué « fait dans la maquette, module N ».
 
 **Fin du module.**
-- `python3 maquette/demo/build.py` passe C1 à C16.
+- `python3 maquette/demo/build.py` passe C0 à C18.
 - `bash maquette/run-all.sh` est vert.
 - La revue indépendante (partie 3) est faite, et chaque point qu'elle relève est corrigé.
 - L'agent principal republie la page au même lien.
@@ -1010,11 +1021,11 @@ Dix-neuf modules, chacun un lot autonome. Un module ne commence qu'une fois le p
 
 **Architecture livrée.** Tous les fichiers de 1.2, sauf ceux qu'un module suivant remplit :
 - `base/declencheurs/p02.js` à `p16.js` sont créés vides ;
-- `base/services-simules.js` ne contient que `Services.courriel` et, avancé du module 2 pour la création d'un établissement (revue du rebranchement, F2), le répertoire Sirene : `Services.insee.etablissement(siret)` et `Services.insee.etablissements(siren)` (1.11).
+- `base/services-simules.js` ne contient que `Services.courriel` et, avancé du module 2 pour la création et la réouverture d'un établissement (revue du rebranchement, F2 ; correction du second contrôle), le répertoire Sirene : `Services.insee.etablissement(siret)`, `Services.insee.etablissements(siren)` et `Services.insee.lectures()` (le compteur des lectures, pour les tests) ; les écrans n'en ont que `Services.insee.etablissements()`, sans argument (1.2, 1.11).
 
 Contenu :
 - `generer_schema.py` ;
-- `verifier.py`, avec C1 à C16 ;
+- `verifier.py`, avec C0 à C18 ;
 - `run-all.sh`, réécrit (1.17) ;
 - `build.py`, avec l'ordre de 1.2 et l'option `--publique` (elle retire les menus « Proposé · cahier des charges », l'encadré « Écran proposé » et l'administration de l'éditeur, `demonstration.md`) ;
 - `__piliqi` en mode test ;
@@ -1066,8 +1077,8 @@ Avant nettoyage : 36 unicités, 36 clés, 5 contrôles, 32 déclencheurs, dont 1
   - et `societe.paie` (S84).
 - RG-BD-06 : écrire la liste fermée des unicités du logiciel mot pour mot comme `CLAUDE.md`, point 2 (S122).
 - RG-BD-07 : ajouter « Une action qui supprime un brouillon supprime ses lignes, puis le brouillon, dans la même transaction. » (écart 4, tranché ici pour toutes les tables).
-- En tête de `cahier/2` :
-  - la base de la maquette est ce fichier (C1) ;
+- En tête de `cahier/2` (`cahier/2-base-de-donnees/0-index.md`) :
+  - la base de la maquette est ce dossier (C1) ;
   - nouveau compte des tables.
 
 **Déclencheurs nommés à écrire (13).**
@@ -1113,7 +1124,7 @@ Avant nettoyage : 36 unicités, 36 clés, 5 contrôles, 32 déclencheurs, dont 1
 - `compte.nommer_responsable`, `compte.annuler_nomination`, `compte.garder_nomination` (le propriétaire garde la nomination faite par un administrateur, qui quitte son « À faire ») ;
 - `autorisations.cocher` : une seule écriture pour toute la grille, à l'enregistrement ; chaque case est un geste d'affichage ;
 - `administrateur.creer`, `administrateur.portee` ;
-- `etablissement.creer`, `etablissement.modifier`, `etablissement.activites`, `etablissement.proprietaire_vend`, `etablissement.fermer`, `etablissement.rouvrir` ; la suspension d'un établissement, décidée par l'éditeur (`societe-et-etablissements.md`), n'est pas un geste du module 1 : elle vient avec les gestes de l'éditeur, au module 2 ;
+- `etablissement.creer`, `etablissement.modifier`, `etablissement.activites`, `etablissement.proprietaire_vend`, `etablissement.fermer`, `etablissement.rouvrir` (création et réouverture lisent le SIRET au répertoire Sirene après les contrôles de PILIQI, 1.11 ; en diffusion partielle, la voie, le complément et le code postal se tapent à la création et se modifient sur la fiche, la commune et la ville ne changeant qu'avec le SIRET) ; la suspension d'un établissement, décidée par l'éditeur (`societe-et-etablissements.md`), n'est pas un geste du module 1 : elle vient avec les gestes de l'éditeur, au module 2 ;
 - `notification.lue` ;
 - `demonstration.reinitialiser`, qui n'est pas un geste du serveur : il vide IndexedDB (1.13).
 
@@ -1163,12 +1174,14 @@ Avant nettoyage : 36 unicités, 36 clés, 5 contrôles, 32 déclencheurs, dont 1
   - suspendre ou retirer un compte ferme ses sessions dans tous les onglets ; le réactiver ou le réintégrer ne les rouvre pas, et une nouvelle connexion marche ; les sessions des autres comptes restent ouvertes ;
   - un administrateur autorisé à nommer et retirer les responsables retire et réintègre un responsable d'un établissement de sa portée, sauf celui que le propriétaire a retiré ; il ne le suspend ni ne le réactive jamais ;
   - l'ancien propriétaire devenu administrateur n'a pas les cases de vente ;
-  - un administrateur demande l'identifiant d'un vendeur de sa portée : la confirmation le donne, le journal d'audit et les notifications ne le gardent pas, le propriétaire n'est prévenu que si le mot de passe est encore l'identifiant ; qui le lit déjà reçoit `refus.comptes.identifiant_deja_lu` ; un compte hors de sa portée, un autre administrateur ou le propriétaire : introuvable.
+  - un administrateur demande l'identifiant d'un vendeur de sa portée : la confirmation le donne, le journal d'audit et les notifications ne le gardent pas, le propriétaire n'est prévenu que si le mot de passe est encore l'identifiant ; qui le lit déjà reçoit `refus.comptes.identifiant_deja_lu` ; un compte hors de sa portée, un autre administrateur ou le propriétaire : introuvable ;
+  - correction du second contrôle (D1 à D8) : en diffusion partielle, `etablissement.modifier` refuse la commune et la ville (`refus.etablissements.commune_du_repertoire`, aussi par le déclencheur), accepte la voie, le complément et le code postal du territoire de la commune, des comptes que la garde permet seulement ; la création tape les trois mêmes champs ; `etablissement.creer` et `etablissement.rouvrir` refusés par un contrôle de PILIQI ne lisent pas le répertoire (`Services.insee.lectures()` à zéro) ; la réouverture d'un SIRET fermé ou inconnu au répertoire est refusée ; `repertoire` envoyé par l'écran rend `refus.base.structure` ; les gardes appelées par `Autorisations` n'écrivent jamais (empreinte de la base inchangée) ; `administrateur.creer` est au registre des gardes de la société ; tout changement de compte efface les messages du compte d'avant.
 - Navigateur :
   - `comptes.js` : chaque geste de « Comptes », de la fiche d'un membre (« Afficher l'identifiant » compris) et de la grille d'autorisations ;
-  - `etablissements.js` : création, activités, fermeture, réouverture ;
-  - `qui-regarde.js` : chaque compte de 1.15 s'ouvre sur son espace, avec son menu ; ses écrans (accueil, « Comptes », la fiche de chaque compte, l'équipe de chaque établissement de sa portée) montrent exactement les identifiants qu'il lit, calculés d'après les tables de la base, et l'état d'un mot de passe seulement à qui le lit ;
-  - `gestes-montres.js` : chaque écran montre exactement les gestes qu'`Autorisations` propose (1.8) ;
+  - `etablissements.js` : création (dont « Saisir un NIC » avec la voie, le complément et le code postal d'un établissement en diffusion partielle, et le code postal hors du territoire de sa commune refusé), activités, fermeture, réouverture relue au répertoire ; la fiche d'un établissement en diffusion partielle, dont l'adresse tapée se modifie par qui la garde le permet, et par personne d'autre ;
+  - `qui-regarde.js` : chaque compte de 1.15 s'ouvre sur son espace, avec son menu, et `#toasts` ne contient que la confirmation du changement de compte (D8), par « Qui regarde » comme par une étape du parcours guidé, « Réinitialiser » ou une connexion suivie d'un rendu (`messagesDuCompteQuiRegarde`, appelée par `render()`, `toast()` et `fiNotify()`) ; ses écrans (accueil, « Comptes », la fiche de chaque compte, l'équipe de chaque établissement de sa portée) montrent exactement les identifiants qu'il lit, calculés d'après les tables de la base, et l'état d'un mot de passe seulement à qui le lit ;
+  - `gestes-montres.js` : chaque écran montre exactement les gestes qu'`Autorisations` propose (1.8), « Créer un administrateur » et l'adresse tapée d'un établissement en diffusion partielle compris ;
+  - `publique.js` : les façades des écrans (`GESTES` sans `avant`, `Services.insee.etablissements()` sans argument), sur les deux pages ;
   - `isolation-des-panneaux.js` : le panneau et la barre latérale d'un établissement hors de la portée ne disent rien de lui (revue du rebranchement, F1) ;
   - `affichage-zero-appel.js`, `deux-onglets.js`, `persistance.js` ;
   - les nombres qui changent : 17 personnes deviennent le nombre de comptes de 1.15 créés à ce module, avec la raison.
@@ -2842,7 +2855,7 @@ Dans un module, l'agent Opus code d'abord sa part. L'agent Sonnet rebranche ensu
 | **IndexedDB ou BroadcastChannel indisponibles** dans le cadre de claude.ai (origine opaque) ou en navigation privée. | Repli en mémoire seule, avec un message du bandeau (1.13). Sans `BroadcastChannel`, rattrapage au retour sur l'onglet. Après la première publication du module 1, l'agent principal ouvre la page publiée et lit le bandeau ; le compte rendu dit ce qui marche. Sous file://, Playwright a déjà montré IndexedDB, `BroadcastChannel` entre deux pages et un quota d'environ 10,7 Go. |
 | **Le moteur diverge de PostgreSQL** (NULL, ordre des déclencheurs, types). | Sémantique du NULL écrite et testée point par point (1.4). Grammaire SQL fermée. `cahier/6` nomme, pour chaque règle, le test de PILIQI qui vérifiera le refus de la vraie base (`tests/AuditIntegriteSql`). |
 | **Un déclencheur mal transcrit.** `cahier/2` ne donne que son nom. | Une phrase par déclencheur dans `cahier/2`, écrite avant le code ; un fichier de cas avec le refus et le permis de part et d'autre ; la revue compare les déclencheurs nom par nom (chaque module les liste). |
-| **`cahier/2` change pendant un module.** | C1 échoue. L'agent relance `generer_schema.py`, relit le diff et adapte. Le script refuse toute ligne qu'il ne sait pas classer. |
+| **`cahier/2` change pendant un module.** | C1 échoue. L'agent relance `generer_schema.py`, relit le diff et adapte. Le script refuse toute ligne qu'il ne sait pas classer, et cite le fichier du dossier et la ligne (`etablissements.md, ligne 14 : …`). |
 | **Déterminisme.** Hasard, date réelle. | `Horloge` en mode test, `Empreinte.uuid`, tirage de `genEtab` ; `donnees-fictives.test.js` avec deux jours d'ancrage. Aucun test ne dépend de l'heure réelle. |
 | **Tests à deux onglets instables.** | La sérialisation vient de la transaction IndexedDB, pas du temps. Le test attend l'annonce de l'autre onglet (événement), avec un délai maximal de 5 secondes, jamais une pause fixe. |
 | **Lectures lentes sur de grosses tables.** | `Lire.ici` passe par l'index de la portée. `tests/ouverture.js` mesure aussi la liste des factures d'un établissement de 2 289 documents : moins de 100 ms. |

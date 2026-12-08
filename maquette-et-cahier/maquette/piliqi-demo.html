@@ -507,7 +507,7 @@ select.cat{width:auto;min-width:200px;max-width:270px;min-height:32px;padding:3p
 .nt.new .ntx{font-weight:500}
 .ntx{display:block}
 .nt small{color:var(--tx3);font-size:12px}
-.ov{position:fixed;inset:0;z-index:70;background:rgba(8,14,12,.5);display:flex;align-items:flex-start;justify-content:center;padding:7vh 16px 16px;overflow-y:auto}
+.ov{position:fixed;inset:0;z-index:70;background:rgba(8,14,12,.5);display:flex;align-items:flex-start;justify-content:center;padding:7vh 16px 16px;overflow-y:auto;overscroll-behavior:contain}
 .mod{background:var(--sf);border-radius:16px;width:min(540px,100%);box-shadow:0 24px 60px rgba(0,0,0,.3);border:1px solid var(--ln)}
 .mod.wide{width:min(780px,100%)} .mod.pal{width:min(620px,100%)}
 .mh{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 16px 8px}
@@ -3281,10 +3281,16 @@ body{--m1-accent-texte:var(--p700); --m1-accent-fond:var(--p50); --m1-accent-tra
 .recapitulatif{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
 
 /* ------------------------------------------------------------------ 26. voile, fenêtre et panneau latéral */
-#app:has(>.voile){position:relative}
-.voile{position:absolute;z-index:70;top:0;left:0;right:0;min-height:100%;display:flex;background:rgba(15,23,42,.5)}
-.voile--centre{justify-content:center;align-items:flex-start;padding:120px 16px 48px}
+/* Une fenêtre ouverte reste fixe à l'écran : le voile est fixé, seul son contenu défile, et la page derrière ne bouge pas
+   tant que #modal contient un voile ou une fenêtre (.ov) ; la place de sa barre de défilement est gardée pendant ce
+   temps, la page ne se décale pas, et la bande qu'elle laisse prend la teinte du voile. */
+html:has(#modal .voile){--teinte-du-voile:rgba(15,23,42,.5)}
+html:has(#modal .ov){--teinte-du-voile:rgba(8,14,12,.5)}
+html:has(#modal .voile,#modal .ov){overflow:hidden;scrollbar-gutter:stable;background:linear-gradient(var(--teinte-du-voile),var(--teinte-du-voile)),var(--bg)}
+.voile{position:fixed;inset:0;z-index:70;display:flex;background:rgba(15,23,42,.5);overscroll-behavior:contain}
+.voile--centre{justify-content:center;align-items:flex-start;padding:120px 16px 48px;overflow-y:auto}
 .voile--droite{justify-content:flex-end;align-items:stretch}
+.voile--droite .panneau-lateral{height:100%;height:100dvh;min-height:0}
 .bouton-fermer{display:inline-grid;place-items:center;width:36px;height:36px;flex:none;border:0;border-radius:10px;background:transparent;color:var(--tx2);cursor:pointer}
 .bouton-fermer:hover{background:var(--m1-fond-gris);color:var(--tx)}
 .bouton-fermer:focus-visible{outline:2px solid var(--p500);outline-offset:2px}
@@ -3302,7 +3308,7 @@ body{--m1-accent-texte:var(--p700); --m1-accent-fond:var(--p50); --m1-accent-tra
 .panneau-lateral__titres{flex:1;min-width:0;display:grid;gap:4px}
 .panneau-lateral__surtitre{margin:0;font-size:12.5px;line-height:18px;font-weight:600;color:var(--tx2)}
 .panneau-lateral__nom{margin:0;font-size:20px;line-height:26px;font-weight:700;letter-spacing:-.015em;color:var(--tx)}
-.panneau-lateral__corps{flex:1;display:grid;align-content:start;gap:16px;padding:20px 24px 28px}
+.panneau-lateral__corps{flex:1;margin:0;display:grid;grid-auto-rows:max-content;align-content:start;gap:16px;padding:20px 24px 28px;min-height:0;overflow-y:auto;overscroll-behavior:contain}
 .panneau-lateral__pied{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:16px 24px;background:var(--sf);border-top:1px solid var(--m1-trait)}
 .panneau-lateral__pied .bouton--discret{margin-right:auto}
 
@@ -3361,9 +3367,11 @@ body{--m1-accent-texte:var(--p700); --m1-accent-fond:var(--p50); --m1-accent-tra
 /* ------------------------------------------------------------------ 29. mode sombre du voile */
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]) .voile{background:rgba(0,0,0,.66)}
+  html:not([data-theme="light"]):has(#modal .voile){--teinte-du-voile:rgba(0,0,0,.66)}
   :root:not([data-theme="light"]) .panneau-lateral{box-shadow:-24px 0 48px -24px rgba(0,0,0,.9),0 0 0 1px var(--ring2)}
 }
 :root[data-theme="dark"] .voile{background:rgba(0,0,0,.66)}
+html[data-theme="dark"]:has(#modal .voile){--teinte-du-voile:rgba(0,0,0,.66)}
 :root[data-theme="dark"] .panneau-lateral{box-shadow:-24px 0 48px -24px rgba(0,0,0,.9),0 0 0 1px var(--ring2)}
 
 /* ------------------------------------------------------------------ 30. largeurs des écrans du temps 2 */
@@ -3443,9 +3451,9 @@ const PUBLIQUE = false;
 </script>
 <script>
 const { ErreurTechnique, RefusBase, RefusMetier, RefusAutorisation, Introuvable, GESTES, serveur, Lire, LP, Autorisations, Session, Messages, Demonstration, Horloge, Services } = (() => {
-const MESSAGES_FR = Object.freeze({"autorisation.acces_a_tous_les_etablissements":"Accès à tous les établissements de la société","autorisation.equipe.vendeurs_observateurs":"Gérer les vendeurs et les observateurs de l’établissement","autorisation.proprietaire":"Propriétaire de la société","avertissement.etablissements.octroi_de_mer_non_calcule":"La TVA n’existe pas dans ce territoire, et PILIQI ne calcule pas l’octroi de mer de cet établissement.","confirmation.administrateur.creer":"Administrateur :nom créé. Son identifiant est :identifiant ; c’est aussi son premier mot de passe, à lui remettre en main propre.","confirmation.administrateur.portee":"Les établissements de l’administrateur sont enregistrés.","confirmation.autorisations.cocher":"Les autorisations sont enregistrées.","confirmation.compte.afficher_identifiant":"Identifiant de :nom : :identifiant. Votre demande est inscrite au journal d’audit.","confirmation.compte.annuler_nomination":"La nomination est annulée : le compte retrouve son rôle et ses autorisations d’avant.","confirmation.compte.creer.observateur":"Observateur :nom créé. Son identifiant est :identifiant ; c’est aussi son premier mot de passe, à lui remettre en main propre.","confirmation.compte.creer.responsable":"Responsable :nom créé. Son identifiant est :identifiant ; c’est aussi son premier mot de passe, à lui remettre en main propre.","confirmation.compte.creer.vendeur":"Vendeur :nom créé. Son identifiant est :identifiant ; c’est aussi son premier mot de passe, à lui remettre en main propre.","confirmation.compte.garder_nomination":"La nomination est gardée.","confirmation.compte.modifier":"Le rôle du compte est modifié.","confirmation.compte.nommer_responsable":"Le compte est nommé responsable de l’établissement.","confirmation.compte.reactiver":"Le compte est réactivé.","confirmation.compte.redonner_acces.absent":"L’accès de :nom est redonné : son mot de passe est de nouveau son identifiant, :identifiant, et toutes ses sessions sont fermées.","confirmation.compte.redonner_acces.present":"L’accès de :nom est redonné avec le mot de passe choisi devant vous ; toutes ses sessions sont fermées.","confirmation.compte.reintegrer":"Le compte est réintégré.","confirmation.compte.retirer":"Le compte est retiré : il ne se connecte plus.","confirmation.compte.suspendre":"Le compte est suspendu : il ne se connecte plus jusqu’à sa réactivation.","confirmation.connexion.precedente":"Vous êtes connecté. Dernière connexion : :date.","confirmation.connexion.premiere":"Vous êtes connecté pour la première fois. Choisissez votre propre mot de passe dans votre profil.","confirmation.deconnexion":"Vous êtes déconnecté.","confirmation.etablissement.activites":"Les activités de l’établissement sont enregistrées.","confirmation.etablissement.creer":"Établissement :nom créé.","confirmation.etablissement.fermer":"Établissement :nom fermé.","confirmation.etablissement.modifier":"Les informations de l’établissement sont enregistrées.","confirmation.etablissement.proprietaire_vend.coche":"« Je vends moi-même ici » est cochée : vous vendez dans cet établissement.","confirmation.etablissement.proprietaire_vend.decoche":"« Je vends moi-même ici » est décochée : vous ne vendez plus dans cet établissement.","confirmation.etablissement.rouvrir":"Établissement :nom rouvert.","demonstration.memoire_seule":"Votre navigateur ne garde pas cette démonstration : elle repart de zéro à chaque ouverture.","demonstration.pas_encore":"La démonstration ne fait pas encore ce geste.","demonstration.qui_regarde.maintenant":"Vous voyez maintenant PILIQI comme :nom.","demonstration.qui_regarde.titre":"Voir PILIQI comme…","demonstration.reinitialisee":"La démonstration est remise à zéro : elle repart des données d’exemple.","demonstration.remise_a_zero.illisible":"Ce que votre navigateur gardait de la démonstration ne se lisait plus : elle repart des données d’exemple.","demonstration.remise_a_zero.version":"La démonstration a changé depuis votre dernière visite : elle repart des données d’exemple.","notification.acces_redonne":":auteur a redonné l’accès de :nom.","notification.compte_cree_par_un_administrateur":":auteur a créé le compte de :nom dans l’établissement :etablissement.","notification.identifiant_affiche":":auteur a affiché l’identifiant de :nom, dont le mot de passe est encore l’identifiant.","notification.nomination_par_un_administrateur":":auteur a nommé :nom responsable de l’établissement :etablissement. Vous pouvez annuler cette nomination ou la garder.","notification.premiere_connexion":":nom s’est connecté pour la première fois.","page.introuvable":"Page introuvable.","page.pas_ouverte":"Cette page n’est pas ouverte à votre compte.","refus.administrateurs.parametres_avec_tous":"Seul un administrateur de tous les établissements peut gérer les paramètres de la société.","refus.administrateurs.pas_dans_un_cabinet":"Un cabinet d’expertise comptable n’a pas d’administrateur.","refus.administrateurs.pas_un_administrateur":"Ce compte n’est pas un administrateur.","refus.administrateurs.portee_vide":"Choisissez au moins un établissement.","refus.autorisation":"Votre compte n’a pas l’autorisation « :autorisation ».","refus.autorisations.au_dela_des_siennes":"Un responsable ne coche que les autorisations qu’il a lui-même.","refus.autorisations.compte_sans_autorisations":"Ce compte n’a pas d’autorisations à cocher.","refus.autorisations.jamais_au_vendeur":"Les graphiques du tableau de bord et l’ajout de charges ne se cochent jamais à un vendeur ni à un observateur.","refus.autorisations.notes_de_frais_de_l_observateur":"Un observateur ne dépose pas de notes de frais.","refus.autorisations.responsable_sans_case":"Un responsable a toutes les autorisations de son établissement : seules celles du propriétaire se cochent pour lui.","refus.autorisations.sans_objet_ici":"Cette autorisation n’a pas de sens dans cet établissement, qui n’a pas coché l’activité qu’elle suppose.","refus.base.quota":"Le stockage de votre navigateur est plein. « Réinitialiser » remet la démonstration à zéro.","refus.base.structure":"Cette opération n’a pas pu être enregistrée. Rien n’a été modifié.","refus.comptes.acces_du_proprietaire":"L’accès du propriétaire ne se redonne pas ici.","refus.comptes.aucune_nomination_en_attente":"Aucune nomination de ce compte n’attend votre décision.","refus.comptes.decision_du_proprietaire":"Le propriétaire a décidé du statut de ce compte : lui seul peut le changer.","refus.comptes.deja_responsable":"Ce compte est déjà responsable de son établissement.","refus.comptes.deja_retire":"Ce compte est retiré.","refus.comptes.etablissement_de_l_identifiant":"Un compte reste dans l’établissement de son identifiant.","refus.comptes.etablissement_ferme":"Cet établissement est fermé : son équipe ne change plus.","refus.comptes.identifiant_deja_lu":"Cet identifiant se lit déjà sur la fiche du compte.","refus.comptes.meme_role":"Ce compte a déjà ce rôle.","refus.comptes.ni_soi_ni_le_proprietaire":"Ce geste ne vise ni votre propre compte, ni celui du propriétaire.","refus.comptes.nom_obligatoire":"Le nom est obligatoire.","refus.comptes.nommer_par_son_geste":"Un vendeur ou un observateur devient responsable par « Nommer responsable ».","refus.comptes.pas_actif":"Ce compte n’est pas actif.","refus.comptes.pas_de_membre_dans_un_cabinet":"Un cabinet d’expertise comptable n’a ni responsable, ni vendeur, ni observateur.","refus.comptes.pas_retire":"Ce compte n’est pas retiré.","refus.comptes.pas_suspendu":"Ce compte n’est pas suspendu.","refus.comptes.pas_un_membre":"Seul un compte d’un établissement peut être nommé responsable.","refus.comptes.present_obligatoire":"L’accès de ce compte se redonne seulement en sa présence, avec un mot de passe qu’il choisit.","refus.comptes.role_fixe":"Le rôle de ce compte ne se change pas.","refus.connexion.impossible":"Ce compte ne peut pas se connecter.","refus.etablissements.adresse_du_repertoire":"L’adresse, la commune et le code postal de l’établissement sont ceux du répertoire Sirene : ils ne se modifient pas ici. Un déménagement passe par un changement de SIRET.","refus.etablissements.adresse_invalide":"L’adresse compte au plus 255 caractères.","refus.etablissements.code_invalide":"Le code de l’établissement compte de 2 à 10 lettres ou chiffres.","refus.etablissements.code_postal_invalide":"Le code postal compte 5 chiffres.","refus.etablissements.commune_et_code_postal":"La commune et le code postal ne sont pas dans le même territoire.","refus.etablissements.commune_invalide":"Le code de la commune n’est pas valide.","refus.etablissements.deja_ferme":"Cet établissement est déjà fermé.","refus.etablissements.delai_de_paiement":"Le délai de paiement est de 0 à 60 jours.","refus.etablissements.delais_de_relance":"Indiquez de 1 à 5 délais de relance, de 1 à 365 jours, chacun plus long que le précédent.","refus.etablissements.email_invalide":"L’adresse e-mail n’est pas valide.","refus.etablissements.etablissements_occasion_avec_articles":"« Objets d’occasion » demande aussi « Revente d’articles ».","refus.etablissements.etablissements_siret_par_societe":"Un établissement de la société a déjà ce SIRET.","refus.etablissements.etablissements_societe_id_code_unique":"Un établissement de la société a déjà ce code.","refus.etablissements.ferme":"Cet établissement est fermé.","refus.etablissements.mention_obligatoire":"Cette mention est obligatoire et compte au plus 500 caractères.","refus.etablissements.ne_se_rouvre_pas":"Cet établissement ne se rouvre pas.","refus.etablissements.nom_obligatoire":"Le nom de l’établissement est obligatoire.","refus.etablissements.pas_ferme":"Cet établissement n’est pas fermé.","refus.etablissements.siret_ferme_au_repertoire":"Cet établissement est fermé au répertoire Sirene de l’INSEE : il ne peut pas être créé dans PILIQI.","refus.etablissements.siret_hors_du_siren":"Ce SIRET n’est pas un établissement de votre société : il ne commence pas par son SIREN.","refus.etablissements.siret_inconnu_au_repertoire":"Ce SIRET est inconnu au répertoire Sirene de l’INSEE : vérifiez le NIC de l’établissement.","refus.etablissements.siret_invalide":"Ce SIRET n’est pas valide.","refus.etablissements.siret_reserve":"Ce SIRET reste réservé à l’historique de l’établissement « :etablissement » de la société.","refus.etablissements.telephone_invalide":"Le numéro de téléphone n’est pas valide.","refus.etablissements.territoire_change":"Cette adresse est dans un autre territoire : un déménagement qui change de territoire passe par un nouvel établissement.","refus.etablissements.territoire_hors_de_piliqi":"PILIQI ne couvre pas ce territoire.","refus.etablissements.ville_obligatoire":"La ville est obligatoire.","refus.jeton.autre_demande":"Cette demande a déjà été envoyée avec un autre contenu. Rechargez la page.","refus.mot_de_passe.identifiant":"Le mot de passe ne doit être ni votre identifiant, ni le contenir.","refus.mot_de_passe.incorrect":"Le mot de passe est incorrect.","refus.mot_de_passe.repete":"Le mot de passe ne doit pas être un seul caractère répété.","refus.mot_de_passe.suite":"Le mot de passe ne doit pas être une suite de chiffres.","refus.mot_de_passe.trop_court":"Le mot de passe doit compter au moins 8 caractères.","refus.societe.pas_active":"La société n’est pas active."});
+const MESSAGES_FR = Object.freeze({"autorisation.acces_a_tous_les_etablissements":"Accès à tous les établissements de la société","autorisation.equipe.vendeurs_observateurs":"Gérer les vendeurs et les observateurs de l’établissement","autorisation.proprietaire":"Propriétaire de la société","avertissement.etablissements.octroi_de_mer_non_calcule":"La TVA n’existe pas dans ce territoire, et PILIQI ne calcule pas l’octroi de mer de cet établissement.","confirmation.administrateur.creer":"Administrateur :nom créé. Son identifiant est :identifiant ; c’est aussi son premier mot de passe, à lui remettre en main propre.","confirmation.administrateur.portee":"Les établissements de l’administrateur sont enregistrés.","confirmation.autorisations.cocher":"Les autorisations sont enregistrées.","confirmation.compte.afficher_identifiant":"Identifiant de :nom : :identifiant. Votre demande est inscrite au journal d’audit.","confirmation.compte.annuler_nomination":"La nomination est annulée : le compte retrouve son rôle et ses autorisations d’avant.","confirmation.compte.creer.observateur":"Observateur :nom créé. Son identifiant est :identifiant ; c’est aussi son premier mot de passe, à lui remettre en main propre.","confirmation.compte.creer.responsable":"Responsable :nom créé. Son identifiant est :identifiant ; c’est aussi son premier mot de passe, à lui remettre en main propre.","confirmation.compte.creer.vendeur":"Vendeur :nom créé. Son identifiant est :identifiant ; c’est aussi son premier mot de passe, à lui remettre en main propre.","confirmation.compte.garder_nomination":"La nomination est gardée.","confirmation.compte.modifier":"Le rôle du compte est modifié.","confirmation.compte.nommer_responsable":"Le compte est nommé responsable de l’établissement.","confirmation.compte.reactiver":"Le compte est réactivé.","confirmation.compte.redonner_acces.absent":"L’accès de :nom est redonné : son mot de passe est de nouveau son identifiant, :identifiant, et toutes ses sessions sont fermées.","confirmation.compte.redonner_acces.present":"L’accès de :nom est redonné avec le mot de passe choisi devant vous ; toutes ses sessions sont fermées.","confirmation.compte.reintegrer":"Le compte est réintégré.","confirmation.compte.retirer":"Le compte est retiré : il ne se connecte plus.","confirmation.compte.suspendre":"Le compte est suspendu : il ne se connecte plus jusqu’à sa réactivation.","confirmation.connexion.precedente":"Vous êtes connecté. Dernière connexion : :date.","confirmation.connexion.premiere":"Vous êtes connecté pour la première fois. Choisissez votre propre mot de passe dans votre profil.","confirmation.deconnexion":"Vous êtes déconnecté.","confirmation.etablissement.activites":"Les activités de l’établissement sont enregistrées.","confirmation.etablissement.creer":"Établissement :nom créé.","confirmation.etablissement.fermer":"Établissement :nom fermé.","confirmation.etablissement.modifier":"Les informations de l’établissement sont enregistrées.","confirmation.etablissement.proprietaire_vend.coche":"« Je vends moi-même ici » est cochée : vous vendez dans cet établissement.","confirmation.etablissement.proprietaire_vend.decoche":"« Je vends moi-même ici » est décochée : vous ne vendez plus dans cet établissement.","confirmation.etablissement.rouvrir":"Établissement :nom rouvert.","demonstration.memoire_seule":"Votre navigateur ne garde pas cette démonstration : elle repart de zéro à chaque ouverture.","demonstration.pas_encore":"La démonstration ne fait pas encore ce geste.","demonstration.qui_regarde.maintenant":"Vous voyez maintenant PILIQI comme :nom.","demonstration.qui_regarde.titre":"Voir PILIQI comme…","demonstration.reinitialisee":"La démonstration est remise à zéro : elle repart des données d’exemple.","demonstration.remise_a_zero.illisible":"Ce que votre navigateur gardait de la démonstration ne se lisait plus : elle repart des données d’exemple.","demonstration.remise_a_zero.version":"La démonstration a changé depuis votre dernière visite : elle repart des données d’exemple.","notification.acces_redonne":":auteur a redonné l’accès de :nom.","notification.compte_cree_par_un_administrateur":":auteur a créé le compte de :nom dans l’établissement :etablissement.","notification.identifiant_affiche":":auteur a affiché l’identifiant de :nom, dont le mot de passe est encore l’identifiant.","notification.nomination_par_un_administrateur":":auteur a nommé :nom responsable de l’établissement :etablissement. Vous pouvez annuler cette nomination ou la garder.","notification.premiere_connexion":":nom s’est connecté pour la première fois.","page.introuvable":"Page introuvable.","page.pas_ouverte":"Cette page n’est pas ouverte à votre compte.","refus.administrateurs.parametres_avec_tous":"Seul un administrateur de tous les établissements peut gérer les paramètres de la société.","refus.administrateurs.pas_dans_un_cabinet":"Un cabinet d’expertise comptable n’a pas d’administrateur.","refus.administrateurs.pas_un_administrateur":"Ce compte n’est pas un administrateur.","refus.administrateurs.portee_vide":"Choisissez au moins un établissement.","refus.autorisation":"Votre compte n’a pas l’autorisation « :autorisation ».","refus.autorisations.au_dela_des_siennes":"Un responsable ne coche que les autorisations qu’il a lui-même.","refus.autorisations.compte_sans_autorisations":"Ce compte n’a pas d’autorisations à cocher.","refus.autorisations.jamais_au_vendeur":"Les graphiques du tableau de bord et l’ajout de charges ne se cochent jamais à un vendeur ni à un observateur.","refus.autorisations.notes_de_frais_de_l_observateur":"Un observateur ne dépose pas de notes de frais.","refus.autorisations.responsable_sans_case":"Un responsable a toutes les autorisations de son établissement : seules celles du propriétaire se cochent pour lui.","refus.autorisations.sans_objet_ici":"Cette autorisation n’a pas de sens dans cet établissement, qui n’a pas coché l’activité qu’elle suppose.","refus.base.quota":"Le stockage de votre navigateur est plein. « Réinitialiser » remet la démonstration à zéro.","refus.base.structure":"Cette opération n’a pas pu être enregistrée. Rien n’a été modifié.","refus.comptes.acces_du_proprietaire":"L’accès du propriétaire ne se redonne pas ici.","refus.comptes.aucune_nomination_en_attente":"Aucune nomination de ce compte n’attend votre décision.","refus.comptes.decision_du_proprietaire":"Le propriétaire a décidé du statut de ce compte : lui seul peut le changer.","refus.comptes.deja_responsable":"Ce compte est déjà responsable de son établissement.","refus.comptes.deja_retire":"Ce compte est retiré.","refus.comptes.etablissement_de_l_identifiant":"Un compte reste dans l’établissement de son identifiant.","refus.comptes.etablissement_ferme":"Cet établissement est fermé : son équipe ne change plus.","refus.comptes.identifiant_deja_lu":"Cet identifiant se lit déjà sur la fiche du compte.","refus.comptes.meme_role":"Ce compte a déjà ce rôle.","refus.comptes.ni_soi_ni_le_proprietaire":"Ce geste ne vise ni votre propre compte, ni celui du propriétaire.","refus.comptes.nom_obligatoire":"Le nom est obligatoire.","refus.comptes.nommer_par_son_geste":"Un vendeur ou un observateur devient responsable par « Nommer responsable ».","refus.comptes.pas_actif":"Ce compte n’est pas actif.","refus.comptes.pas_de_membre_dans_un_cabinet":"Un cabinet d’expertise comptable n’a ni responsable, ni vendeur, ni observateur.","refus.comptes.pas_retire":"Ce compte n’est pas retiré.","refus.comptes.pas_suspendu":"Ce compte n’est pas suspendu.","refus.comptes.pas_un_membre":"Seul un compte d’un établissement peut être nommé responsable.","refus.comptes.present_obligatoire":"L’accès de ce compte se redonne seulement en sa présence, avec un mot de passe qu’il choisit.","refus.comptes.role_fixe":"Le rôle de ce compte ne se change pas.","refus.connexion.impossible":"Ce compte ne peut pas se connecter.","refus.etablissements.adresse_du_repertoire":"L’adresse, la commune et le code postal de l’établissement sont ceux du répertoire Sirene : ils ne se modifient pas ici. Un déménagement passe par un changement de SIRET.","refus.etablissements.adresse_invalide":"L’adresse compte au plus 255 caractères.","refus.etablissements.code_invalide":"Le code de l’établissement compte de 2 à 10 lettres ou chiffres.","refus.etablissements.code_postal_invalide":"Le code postal compte 5 chiffres.","refus.etablissements.commune_du_repertoire":"La commune et la ville de l’établissement sont celles du répertoire Sirene : elles ne changent qu’avec son SIRET. Un déménagement dans une autre commune passe par un changement de SIRET.","refus.etablissements.commune_et_code_postal":"Le code postal n’est pas dans le même territoire que la commune de l’établissement au répertoire Sirene.","refus.etablissements.commune_invalide":"Le code de la commune n’est pas valide.","refus.etablissements.deja_ferme":"Cet établissement est déjà fermé.","refus.etablissements.delai_de_paiement":"Le délai de paiement est de 0 à 60 jours.","refus.etablissements.delais_de_relance":"Indiquez de 1 à 5 délais de relance, de 1 à 365 jours, chacun plus long que le précédent.","refus.etablissements.email_invalide":"L’adresse e-mail n’est pas valide.","refus.etablissements.etablissements_occasion_avec_articles":"« Objets d’occasion » demande aussi « Revente d’articles ».","refus.etablissements.etablissements_siret_par_societe":"Un établissement de la société a déjà ce SIRET.","refus.etablissements.etablissements_societe_id_code_unique":"Un établissement de la société a déjà ce code.","refus.etablissements.ferme":"Cet établissement est fermé.","refus.etablissements.mention_obligatoire":"Cette mention est obligatoire et compte au plus 500 caractères.","refus.etablissements.ne_se_rouvre_pas":"Cet établissement ne se rouvre pas.","refus.etablissements.nom_obligatoire":"Le nom de l’établissement est obligatoire.","refus.etablissements.pas_ferme":"Cet établissement n’est pas fermé.","refus.etablissements.siret_ferme_au_repertoire":"Cet établissement est fermé au répertoire Sirene de l’INSEE : il ne peut être ni créé ni rouvert dans PILIQI.","refus.etablissements.siret_hors_du_siren":"Ce SIRET n’est pas un établissement de votre société : il ne commence pas par son SIREN.","refus.etablissements.siret_inconnu_au_repertoire":"Ce SIRET est inconnu au répertoire Sirene de l’INSEE : l’établissement ne peut être ni créé ni rouvert dans PILIQI. À la création, vérifiez le NIC saisi.","refus.etablissements.siret_invalide":"Ce SIRET n’est pas valide.","refus.etablissements.siret_reserve":"Ce SIRET reste réservé à l’historique de l’établissement « :etablissement » de la société.","refus.etablissements.telephone_invalide":"Le numéro de téléphone n’est pas valide.","refus.etablissements.territoire_hors_de_piliqi":"PILIQI ne couvre pas ce territoire.","refus.etablissements.ville_obligatoire":"La ville est obligatoire.","refus.jeton.autre_demande":"Cette demande a déjà été envoyée avec un autre contenu. Rechargez la page.","refus.mot_de_passe.identifiant":"Le mot de passe ne doit être ni votre identifiant, ni le contenir.","refus.mot_de_passe.incorrect":"Le mot de passe est incorrect.","refus.mot_de_passe.repete":"Le mot de passe ne doit pas être un seul caractère répété.","refus.mot_de_passe.suite":"Le mot de passe ne doit pas être une suite de chiffres.","refus.mot_de_passe.trop_court":"Le mot de passe doit compter au moins 8 caractères.","refus.societe.pas_active":"La société n’est pas active."});
 const TABLES_EN_SERVICE = Object.freeze(["societes","regimes_tva_societe","etablissements","users","identifiants","sirets_etablissements","periodes_activite","affectations","autorisations_affectations","autorisations_societe","referentiel_autorisations_etablissement","referentiel_autorisations_societe","sequences_documents","journal_audit","tetes_journal_audit","traces_audit","actions_traitees","actions_traitees_de_la_societe","notifications"]);
-const NUMEROS_FICTIFS = Object.freeze({"verifie_le":"2026-12-08","regle":"Chaque numéro passe la clé de Luhn (SIREN, SIRET) ou la clé 97 (IBAN) et n'est attribué à aucune entreprise : les SIREN commencent par 00, aucun n'existe au répertoire des entreprises (recherche-entreprises.api.gouv.fr, interrogé le 2026-12-08). Un numéro se vérifie encore avant d'entrer ici ; aucun numéro réel n'est jamais utilisé.","repertoire":"Chaque SIRET porte son entrée au répertoire Sirene simulé (Services.insee, plan 1.11) : enseigne, ligne d'adresse (adresse, complément), code postal, code officiel de commune et ville, code d'activité et sa nomenclature (naf_rev2 ou naf_2025), état (actif ou ferme) et diffusion partielle. En diffusion partielle, le répertoire ne diffuse ni l'enseigne, ni la voie, ni le complément, ni le code postal ; la commune et le code d'activité restent diffusés (insee.fr, « Diffusion partielle des données »). Tout autre numéro est inconnu au répertoire.","siren":[{"valeur":"001122332","societe":"ATELIER MOREL"},{"valeur":"002233443","societe":"HOTEL DES TILLEULS"},{"valeur":"003344553","societe":"DR A. K."},{"valeur":"004459954","societe":"LEBRUN MOBILE"},{"valeur":"005569900","societe":"MOBILE EXPRESS"},{"valeur":"006679310","societe":"TROC MULTIMEDIA"},{"valeur":"007788995","societe":"MAISON FERRAND"},{"valeur":"008899007","societe":"L. MARCHAND, BOULANGERE"},{"valeur":"009900119","societe":"CABINET EXEMPLE"}],"siret":[{"valeur":"00112233200016","societe":"ATELIER MOREL","etablissement":"Atelier Morel · Grands Champs","repertoire":{"enseigne":"ATELIER MOREL","adresse":"ZA des Grands Champs, lot 12","complement_adresse":null,"code_postal":"69800","code_commune":"69290","ville":"Saint-Priest","code_activite":"43.32A","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00223344300015","societe":"HOTEL DES TILLEULS","etablissement":"Hôtel des Tilleuls","repertoire":{"enseigne":"HOTEL DES TILLEULS","adresse":"3 place des Tilleuls","complement_adresse":null,"code_postal":"21200","code_commune":"21054","ville":"Beaune","code_activite":"55.10Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00334455300015","societe":"DR A. K.","etablissement":"Cabinet médical du Dr A. K.","repertoire":{"enseigne":null,"adresse":"Cabinet médical, 14 rue Pasteur","complement_adresse":null,"code_postal":"81000","code_commune":"81004","ville":"Albi","code_activite":"86.21Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00445995400014","societe":"LEBRUN MOBILE","etablissement":"Lyon 3e · Guillotière","repertoire":{"enseigne":"LEBRUN MOBILE","adresse":"48 cours Gambetta","complement_adresse":null,"code_postal":"69003","code_commune":"69383","ville":"Lyon","code_activite":"47.42Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00556990000011","societe":"MOBILE EXPRESS","etablissement":"Paris 11e · Oberkampf","repertoire":{"enseigne":"MOBILE EXPRESS","adresse":"112 rue Oberkampf","complement_adresse":null,"code_postal":"75011","code_commune":"75111","ville":"Paris","code_activite":"47.42Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00556990000029","societe":"MOBILE EXPRESS","etablissement":"Montreuil · Croix-de-Chavaux","repertoire":{"enseigne":"MOBILE EXPRESS","adresse":"4 place de la Croix-de-Chavaux","complement_adresse":null,"code_postal":"93100","code_commune":"93048","ville":"Montreuil","code_activite":"47.42Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00556990000037","societe":"MOBILE EXPRESS","etablissement":"Vincennes · Château","repertoire":{"enseigne":"MOBILE EXPRESS","adresse":"18 avenue du Château","complement_adresse":null,"code_postal":"94300","code_commune":"94080","ville":"Vincennes","code_activite":"47.79Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00667931000018","societe":"TROC MULTIMEDIA","etablissement":"Nantes · Talensac","repertoire":{"enseigne":"TROC MULTIMEDIA","adresse":"7 rue Talensac","complement_adresse":null,"code_postal":"44000","code_commune":"44109","ville":"Nantes","code_activite":"47.79Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00778899500012","societe":"MAISON FERRAND","etablissement":"Lyon · Les Halles","repertoire":{"enseigne":"MAISON FERRAND","adresse":"102 cours Lafayette","complement_adresse":null,"code_postal":"69003","code_commune":"69383","ville":"Lyon","code_activite":"47.29Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00778899500020","societe":"MAISON FERRAND","etablissement":"Fort-de-France · Martinique","repertoire":{"enseigne":"MAISON FERRAND","adresse":"12 rue Victor Hugo","complement_adresse":null,"code_postal":"97200","code_commune":"97209","ville":"Fort-de-France","code_activite":"47.29Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00778899500046","societe":"MAISON FERRAND","etablissement":"Marigot · Boutique et location de voitures","repertoire":{"enseigne":"MAISON FERRAND","adresse":"8 rue de la République","complement_adresse":null,"code_postal":"97150","code_commune":"97801","ville":"Marigot","code_activite":"47.19B","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00778899500061","societe":"MAISON FERRAND","etablissement":"Gustavia · Hôtel","repertoire":{"enseigne":"MAISON FERRAND","adresse":"12 rue du Roi Oscar II","complement_adresse":null,"code_postal":"97133","code_commune":"97701","ville":"Gustavia","code_activite":"55.10Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00778899500079","societe":"MAISON FERRAND","etablissement":"Saint-Pierre · Gîte","repertoire":{"enseigne":"MAISON FERRAND","adresse":"4 rue du Docteur Dunan","complement_adresse":null,"code_postal":"97500","code_commune":"97502","ville":"Saint-Pierre","code_activite":"55.20Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00889900700010","societe":"L. MARCHAND, BOULANGERE","etablissement":"Boulangerie Marchand","repertoire":{"enseigne":"BOULANGERIE MARCHAND","adresse":"5 rue des Fours","complement_adresse":null,"code_postal":"37000","code_commune":"37261","ville":"Tours","code_activite":"10.71C","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00990011900018","societe":"CABINET EXEMPLE","etablissement":"Cabinet Exemple · Lyon 2e","repertoire":{"enseigne":"CABINET EXEMPLE","adresse":"18 rue de la République","complement_adresse":null,"code_postal":"69002","code_commune":"69382","ville":"Lyon","code_activite":"69.20Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00778899500038","societe":"MAISON FERRAND","etablissement":"Cave Ferrand · Terreaux (répertoire Sirene simulé)","repertoire":{"enseigne":"CAVE FERRAND","adresse":"5 place des Terreaux","complement_adresse":null,"code_postal":"69001","code_commune":"69381","ville":"Lyon","code_activite":"47.25Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00778899500053","societe":"MAISON FERRAND","etablissement":"Cayenne (répertoire Sirene simulé)","repertoire":{"enseigne":null,"adresse":"12 avenue du Général de Gaulle","complement_adresse":null,"code_postal":"97300","code_commune":"97302","ville":"Cayenne","code_activite":"47.29Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00445995400022","societe":"LEBRUN MOBILE","etablissement":"Part-Dieu (répertoire Sirene simulé)","repertoire":{"enseigne":"LEBRUN MOBILE PART DIEU","adresse":"17 rue du Docteur Bouchut","complement_adresse":null,"code_postal":"69003","code_commune":"69383","ville":"Lyon","code_activite":"47.42Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00556990000045","societe":"MOBILE EXPRESS","etablissement":"Boutique Nation (répertoire Sirene simulé)","repertoire":{"enseigne":"BOUTIQUE NATION","adresse":"21 place de la Nation","complement_adresse":null,"code_postal":"75012","code_commune":"75112","ville":"Paris","code_activite":"47.42Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00556990000060","societe":"MOBILE EXPRESS","etablissement":"Paris 11e · Roquette (répertoire Sirene simulé)","repertoire":{"enseigne":null,"adresse":"9 rue de la Roquette","complement_adresse":null,"code_postal":"75011","code_commune":"75111","ville":"Paris","code_activite":"47.42Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00667931000026","societe":"TROC MULTIMEDIA","etablissement":"Rezé (répertoire Sirene simulé)","repertoire":{"enseigne":"TROC MULTIMEDIA REZE","adresse":"2 avenue de la Libération","complement_adresse":null,"code_postal":"44400","code_commune":"44143","ville":"Rezé","code_activite":"47.79Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00778899500087","societe":"MAISON FERRAND","etablissement":"Croix-Rousse, fermé (répertoire Sirene simulé)","repertoire":{"enseigne":"FERRAND CROIX-ROUSSE","adresse":"3 place de la Croix-Rousse","complement_adresse":null,"code_postal":"69004","code_commune":"69384","ville":"Lyon","code_activite":"47.29Z","nomenclature_activite":"naf_rev2","etat":"ferme","diffusion_partielle":false}},{"valeur":"00778899500095","societe":"MAISON FERRAND","etablissement":"Villeurbanne, en diffusion partielle (répertoire Sirene simulé)","repertoire":{"enseigne":null,"adresse":null,"complement_adresse":null,"code_postal":null,"code_commune":"69266","ville":"Villeurbanne","code_activite":"47.11G","nomenclature_activite":"naf_2025","etat":"actif","diffusion_partielle":true}}],"iban":[]});
+const NUMEROS_FICTIFS = Object.freeze({"verifie_le":"2026-12-08","regle":"Chaque numéro passe la clé de Luhn (SIREN, SIRET) ou la clé 97 (IBAN) et n'est attribué à aucune entreprise : les SIREN commencent par 00, aucun n'existe au répertoire des entreprises (recherche-entreprises.api.gouv.fr, interrogé le 2026-12-08). Un numéro se vérifie encore avant d'entrer ici ; aucun numéro réel n'est jamais utilisé.","repertoire":"Chaque SIRET porte son entrée au répertoire Sirene simulé (Services.insee, plan 1.11) : catégorie juridique de son unité légale (la même pour tous les SIRET d'un SIREN, celle de la société dans les données fictives), enseigne, ligne d'adresse (adresse, complément), code postal, code officiel de commune et ville, code d'activité et sa nomenclature (naf_rev2 ou naf_2025), état (actif ou ferme) et diffusion partielle. En diffusion partielle, le répertoire ne diffuse ni la voie, ni le complément, ni le code postal, et, pour un entrepreneur individuel (catégorie juridique 1000), ni l'enseigne ; la commune et le code d'activité restent diffusés, et l'enseigne d'une personne morale aussi (insee.fr, « Diffusion partielle des données », https://www.insee.fr/fr/information/7456564 ; API Entreprise, « Adresse établissement en open data »). Tout autre numéro est inconnu au répertoire.","siren":[{"valeur":"001122332","societe":"ATELIER MOREL"},{"valeur":"002233443","societe":"HOTEL DES TILLEULS"},{"valeur":"003344553","societe":"DR A. K."},{"valeur":"004459954","societe":"LEBRUN MOBILE"},{"valeur":"005569900","societe":"MOBILE EXPRESS"},{"valeur":"006679310","societe":"TROC MULTIMEDIA"},{"valeur":"007788995","societe":"MAISON FERRAND"},{"valeur":"008899007","societe":"L. MARCHAND, BOULANGERE"},{"valeur":"009900119","societe":"CABINET EXEMPLE"}],"siret":[{"valeur":"00112233200016","societe":"ATELIER MOREL","etablissement":"Atelier Morel · Grands Champs","repertoire":{"categorie_juridique":"5710","enseigne":"ATELIER MOREL","adresse":"ZA des Grands Champs, lot 12","complement_adresse":null,"code_postal":"69800","code_commune":"69290","ville":"Saint-Priest","code_activite":"43.32A","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00223344300015","societe":"HOTEL DES TILLEULS","etablissement":"Hôtel des Tilleuls","repertoire":{"categorie_juridique":"5499","enseigne":"HOTEL DES TILLEULS","adresse":"3 place des Tilleuls","complement_adresse":null,"code_postal":"21200","code_commune":"21054","ville":"Beaune","code_activite":"55.10Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00334455300015","societe":"DR A. K.","etablissement":"Cabinet médical du Dr A. K.","repertoire":{"categorie_juridique":"1000","enseigne":null,"adresse":"Cabinet médical, 14 rue Pasteur","complement_adresse":null,"code_postal":"81000","code_commune":"81004","ville":"Albi","code_activite":"86.21Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00445995400014","societe":"LEBRUN MOBILE","etablissement":"Lyon 3e · Guillotière","repertoire":{"categorie_juridique":"5710","enseigne":"LEBRUN MOBILE","adresse":"48 cours Gambetta","complement_adresse":null,"code_postal":"69003","code_commune":"69383","ville":"Lyon","code_activite":"47.42Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00556990000011","societe":"MOBILE EXPRESS","etablissement":"Paris 11e · Oberkampf","repertoire":{"categorie_juridique":"5710","enseigne":"MOBILE EXPRESS","adresse":"112 rue Oberkampf","complement_adresse":null,"code_postal":"75011","code_commune":"75111","ville":"Paris","code_activite":"47.42Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00556990000029","societe":"MOBILE EXPRESS","etablissement":"Montreuil · Croix-de-Chavaux","repertoire":{"categorie_juridique":"5710","enseigne":"MOBILE EXPRESS","adresse":"4 place de la Croix-de-Chavaux","complement_adresse":null,"code_postal":"93100","code_commune":"93048","ville":"Montreuil","code_activite":"47.42Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00556990000037","societe":"MOBILE EXPRESS","etablissement":"Vincennes · Château","repertoire":{"categorie_juridique":"5710","enseigne":"MOBILE EXPRESS","adresse":"18 avenue du Château","complement_adresse":null,"code_postal":"94300","code_commune":"94080","ville":"Vincennes","code_activite":"47.79Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00667931000018","societe":"TROC MULTIMEDIA","etablissement":"Nantes · Talensac","repertoire":{"categorie_juridique":"5499","enseigne":"TROC MULTIMEDIA","adresse":"7 rue Talensac","complement_adresse":null,"code_postal":"44000","code_commune":"44109","ville":"Nantes","code_activite":"47.79Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00778899500012","societe":"MAISON FERRAND","etablissement":"Lyon · Les Halles","repertoire":{"categorie_juridique":"5710","enseigne":"MAISON FERRAND","adresse":"102 cours Lafayette","complement_adresse":null,"code_postal":"69003","code_commune":"69383","ville":"Lyon","code_activite":"47.29Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00778899500020","societe":"MAISON FERRAND","etablissement":"Fort-de-France · Martinique","repertoire":{"categorie_juridique":"5710","enseigne":"MAISON FERRAND","adresse":"12 rue Victor Hugo","complement_adresse":null,"code_postal":"97200","code_commune":"97209","ville":"Fort-de-France","code_activite":"47.29Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00778899500046","societe":"MAISON FERRAND","etablissement":"Marigot · Boutique et location de voitures","repertoire":{"categorie_juridique":"5710","enseigne":"MAISON FERRAND","adresse":"8 rue de la République","complement_adresse":null,"code_postal":"97150","code_commune":"97801","ville":"Marigot","code_activite":"47.19B","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00778899500061","societe":"MAISON FERRAND","etablissement":"Gustavia · Hôtel","repertoire":{"categorie_juridique":"5710","enseigne":"MAISON FERRAND","adresse":"12 rue du Roi Oscar II","complement_adresse":null,"code_postal":"97133","code_commune":"97701","ville":"Gustavia","code_activite":"55.10Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00778899500079","societe":"MAISON FERRAND","etablissement":"Saint-Pierre · Gîte","repertoire":{"categorie_juridique":"5710","enseigne":"MAISON FERRAND","adresse":"4 rue du Docteur Dunan","complement_adresse":null,"code_postal":"97500","code_commune":"97502","ville":"Saint-Pierre","code_activite":"55.20Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00889900700010","societe":"L. MARCHAND, BOULANGERE","etablissement":"Boulangerie Marchand","repertoire":{"categorie_juridique":"1000","enseigne":"BOULANGERIE MARCHAND","adresse":"5 rue des Fours","complement_adresse":null,"code_postal":"37000","code_commune":"37261","ville":"Tours","code_activite":"10.71C","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00990011900018","societe":"CABINET EXEMPLE","etablissement":"Cabinet Exemple · Lyon 2e","repertoire":{"categorie_juridique":"5710","enseigne":"CABINET EXEMPLE","adresse":"18 rue de la République","complement_adresse":null,"code_postal":"69002","code_commune":"69382","ville":"Lyon","code_activite":"69.20Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00778899500038","societe":"MAISON FERRAND","etablissement":"Cave Ferrand · Terreaux (répertoire Sirene simulé)","repertoire":{"categorie_juridique":"5710","enseigne":"CAVE FERRAND","adresse":"5 place des Terreaux","complement_adresse":null,"code_postal":"69001","code_commune":"69381","ville":"Lyon","code_activite":"47.25Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00778899500053","societe":"MAISON FERRAND","etablissement":"Cayenne (répertoire Sirene simulé)","repertoire":{"categorie_juridique":"5710","enseigne":null,"adresse":"12 avenue du Général de Gaulle","complement_adresse":null,"code_postal":"97300","code_commune":"97302","ville":"Cayenne","code_activite":"47.29Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00445995400022","societe":"LEBRUN MOBILE","etablissement":"Part-Dieu (répertoire Sirene simulé)","repertoire":{"categorie_juridique":"5710","enseigne":"LEBRUN MOBILE PART DIEU","adresse":"17 rue du Docteur Bouchut","complement_adresse":null,"code_postal":"69003","code_commune":"69383","ville":"Lyon","code_activite":"47.42Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00556990000045","societe":"MOBILE EXPRESS","etablissement":"Boutique Nation (répertoire Sirene simulé)","repertoire":{"categorie_juridique":"5710","enseigne":"BOUTIQUE NATION","adresse":"21 place de la Nation","complement_adresse":null,"code_postal":"75012","code_commune":"75112","ville":"Paris","code_activite":"47.42Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00556990000060","societe":"MOBILE EXPRESS","etablissement":"Paris 11e · Roquette (répertoire Sirene simulé)","repertoire":{"categorie_juridique":"5710","enseigne":null,"adresse":"9 rue de la Roquette","complement_adresse":null,"code_postal":"75011","code_commune":"75111","ville":"Paris","code_activite":"47.42Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00667931000026","societe":"TROC MULTIMEDIA","etablissement":"Rezé (répertoire Sirene simulé)","repertoire":{"categorie_juridique":"5499","enseigne":"TROC MULTIMEDIA REZE","adresse":"2 avenue de la Libération","complement_adresse":null,"code_postal":"44400","code_commune":"44143","ville":"Rezé","code_activite":"47.79Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00778899500087","societe":"MAISON FERRAND","etablissement":"Croix-Rousse, fermé (répertoire Sirene simulé)","repertoire":{"categorie_juridique":"5710","enseigne":"FERRAND CROIX-ROUSSE","adresse":"3 place de la Croix-Rousse","complement_adresse":null,"code_postal":"69004","code_commune":"69384","ville":"Lyon","code_activite":"47.29Z","nomenclature_activite":"naf_rev2","etat":"ferme","diffusion_partielle":false}},{"valeur":"00778899500095","societe":"MAISON FERRAND","etablissement":"Villeurbanne, en diffusion partielle (répertoire Sirene simulé)","repertoire":{"categorie_juridique":"5710","enseigne":"FERRAND VILLEURBANNE","adresse":null,"complement_adresse":null,"code_postal":null,"code_commune":"69266","ville":"Villeurbanne","code_activite":"47.11G","nomenclature_activite":"naf_2025","etat":"actif","diffusion_partielle":true}}],"iban":[]});
 /* Empreintes de la maquette (plan, 1.2) : SHA-256 et HMAC-SHA256 synchrones, écrits ici sans aucune interface du
    navigateur (ils se chargent aussi dans Node par vm), JSON canonique (clés triées à toute profondeur), identifiants
    déterministes (uuid tirés d'une graine) et mots de passe de la démonstration.
@@ -3760,7 +3768,7 @@ const Numeros = (() => {
   return Object.freeze({ luhn, sirenValide, siretValide, ibanValide, tvaDuSiren });
 })();
 
-/* Schéma de la base de la maquette, généré par maquette/outils/generer_schema.py depuis cahier/2-base-de-donnees.md.
+/* Schéma de la base de la maquette, généré par maquette/outils/generer_schema.py depuis cahier/2-base-de-donnees/.
    Ne pas modifier à la main : changer cahier/2, relancer le script et relire le diff (plan, 1.3 ; contrôle C1). */
 const SCHEMA = Object.freeze({
   version: 'f028eb29896eab1a3228ffb9c05506cb2248b2a02f1c5d1529844c925b16f0b7',
@@ -10249,7 +10257,7 @@ const SCHEMA = Object.freeze({
   });
 })(SCHEMA);
 
-/* Interprète des prédicats SQL de cahier/2-base-de-donnees.md : contrôles et unicités partielles (plan, 1.4).
+/* Interprète des prédicats SQL du dossier cahier/2-base-de-donnees/ : contrôles et unicités partielles (plan, 1.4).
 
    La grammaire est fermée : exactement ce qu'écrivent les prédicats de cahier/2, avec la précédence de PostgreSQL
    (du plus lâche au plus serré : OR, AND, NOT, IS, comparaisons, IN et BETWEEN, ~, + et -).
@@ -11449,8 +11457,9 @@ const DECLENCHEURS = (() => {
   const STATUTS_DE_FIN_DE_RELATION = ['revoquee', 'resiliee'];
   const STATUTS_QUI_FERMENT_LES_SESSIONS = ['suspendu', 'retire'];
   const COLONNES_DE_L_ADRESSE = ['adresse', 'complement_adresse', 'code_postal', 'code_commune', 'ville'];
+  const COLONNES_TAPEES_EN_DIFFUSION_PARTIELLE = ['adresse', 'complement_adresse', 'code_postal'];
   const COLONNES_D_UN_ETABLISSEMENT_FERME = ['motif_fermeture', 'siret_libere_le', 'proprietaire_vend', 'updated_at'];
-  const COLONNES_D_UNE_REOUVERTURE = ['statut', 'motif_fermeture', 'updated_at'];
+  const COLONNES_D_UNE_REOUVERTURE = ['statut', 'motif_fermeture', 'etablissement_verifie_le', 'updated_at'];
   const DELAIS_DE_RELANCE = { nombreMaximal: 5, joursMinimum: 1, joursMaximum: 365 };
   const CASE_DES_PARAMETRES_DE_LA_SOCIETE = 'societe.parametres.gerer';
 
@@ -11600,9 +11609,11 @@ const DECLENCHEURS = (() => {
   });
 
   /* etablissements_ferme_en_lecture_seule : « refuse toute modification d'un établissement fermé (statut ferme avant
-     l'écriture), hors sa réouverture, qui ne change que statut (vers actif), motif_fermeture et updated_at ; resté
-     fermé, il ne change que pour passer motif_fermeture à cession, poser siret_libere_le, décocher « Je vends moi-même
-     ici » (proprietaire_vend, de vrai à faux) et écrire updated_at. » */
+     l'écriture), hors sa réouverture, qui ne change que statut (vers actif), motif_fermeture, etablissement_verifie_le
+     (la réouverture relit l'établissement au répertoire Sirene) et updated_at ; resté fermé, il ne change que pour
+     passer motif_fermeture à cession, poser siret_libere_le, décocher « Je vends moi-même ici » (proprietaire_vend, de
+     vrai à faux) et écrire updated_at. » (etablissement_verifie_le : phrase proposée pour cahier/2, correction 3 du
+     module 1). */
   DECLENCHEURS.ajouter('etablissements_ferme_en_lecture_seule', {
     table: 'etablissements',
     moments: ['modification'],
@@ -11643,18 +11654,22 @@ const DECLENCHEURS = (() => {
   });
 
   /* etablissements_adresse_du_repertoire : « refuse tout changement de l'adresse, du complément, du code postal, de la
-     commune (code_commune) et de la ville, sauf pour un établissement en diffusion partielle (diffusion_partielle avant
-     l'écriture) et dans l'écriture qui change son SIRET (déménagement, contrôlé au répertoire Sirene). » */
+     commune (code_commune) et de la ville, sauf dans l'écriture qui change son SIRET (déménagement, contrôlé au
+     répertoire Sirene) ; pour un établissement en diffusion partielle (diffusion_partielle avant l'écriture), dont le
+     répertoire ne diffuse que la commune, l'adresse, le complément et le code postal se changent aussi sans changer de
+     SIRET, jamais la commune ni la ville. » (phrase proposée pour cahier/2, correction 3 du module 1). */
   DECLENCHEURS.ajouter('etablissements_adresse_du_repertoire', {
     table: 'etablissements',
     moments: ['modification'],
     verifier(ancienne, nouvelle) {
-      if (ancienne.diffusion_partielle === true || !DECLENCHEURS.memeValeur(ancienne.siret, nouvelle.siret)) {
+      if (!DECLENCHEURS.memeValeur(ancienne.siret, nouvelle.siret)) {
         return;
       }
-      const changee = COLONNES_DE_L_ADRESSE.find((colonne) => !DECLENCHEURS.memeValeur(ancienne[colonne], nouvelle[colonne]));
+      const enDiffusionPartielle = ancienne.diffusion_partielle === true;
+      const changee = COLONNES_DE_L_ADRESSE.find((colonne) => !(enDiffusionPartielle && COLONNES_TAPEES_EN_DIFFUSION_PARTIELLE.includes(colonne))
+        && !DECLENCHEURS.memeValeur(ancienne[colonne], nouvelle[colonne]));
       if (changee !== undefined) {
-        throw DECLENCHEURS.refus('etablissements', 'etablissements_adresse_du_repertoire', 'hors_diffusion_partielle', { colonne: changee });
+        throw DECLENCHEURS.refus('etablissements', 'etablissements_adresse_du_repertoire', enDiffusionPartielle ? 'commune_du_repertoire' : 'hors_diffusion_partielle', { colonne: changee });
       }
     },
   });
@@ -14864,6 +14879,37 @@ __base.definir('droits', (() => {
   });
 })());
 
+/*
+ * Le lecteur que reçoivent les gardes appelées pour les écrans (Autorisations) : les lectures du moteur (lire, un,
+ * lignes), sur les lignes validées ; chaque écriture, du moteur (transaction, preparer, charger, appliquer,
+ * fixerCompteurs) comme d'une transaction (inserer, modifier, supprimer, vider, verrouiller, numeroSuivant, tirer, uuid),
+ * lève une ErreurTechnique (motif lecture_seule) avant d'agir : une garde ne fait que lire, et afficher un écran ne
+ * change jamais la base.
+ */
+__base.definir('lecteurSansEcriture', (() => {
+  'use strict';
+
+  const ECRITURES = Object.freeze([
+    'transaction', 'preparer', 'charger', 'appliquer', 'fixerCompteurs',
+    'inserer', 'modifier', 'supprimer', 'vider', 'verrouiller', 'numeroSuivant', 'tirer', 'uuid',
+  ]);
+
+  function refuser(nom) {
+    return () => {
+      throw new ErreurTechnique(`${nom} : une garde appelée pour un écran ne fait que lire la base`, { motif: 'lecture_seule' });
+    };
+  }
+
+  return function lecteurSansEcriture(moteur) {
+    return Object.freeze({
+      lire: (table, filtre) => moteur.lire(table, filtre),
+      un: (table, cle) => moteur.un(table, cle),
+      lignes: (table) => moteur.lignes(table),
+      ...Object.fromEntries(ECRITURES.map((nom) => [nom, refuser(nom)])),
+    });
+  };
+})());
+
 const Autorisations = (() => {
   'use strict';
 
@@ -14876,7 +14922,7 @@ const Autorisations = (() => {
     if (session.user_id === null) {
       return null;
     }
-    const lecteur = __base.moteur();
+    const lecteur = __base.lecteurSansEcriture(__base.moteur());
     const compte = lecteur.un('users', session.user_id);
     let etablissementId = session.etablissement_id;
     if (cible !== undefined && cible !== null) {
@@ -14910,7 +14956,7 @@ const Autorisations = (() => {
     if (peut(cle, cible)) {
       return null;
     }
-    return Object.freeze({ cle_message: 'refus.autorisation', parametres: Object.freeze({ autorisation: __base.droits.libelle(__base.moteur(), cle) }) });
+    return Object.freeze({ cle_message: 'refus.autorisation', parametres: Object.freeze({ autorisation: __base.droits.libelle(__base.lecteurSansEcriture(__base.moteur()), cle) }) });
   }
 
   /** Les autorisations du compte de la session dans un établissement qu'il ouvre, par son uuid (celui de la session par défaut). */
@@ -14932,16 +14978,17 @@ const Autorisations = (() => {
    * Les gestes que les écrans proposent, décidés par les gardes des gestes eux-mêmes (__base.gardes, déclarées par
    * base/gestes/m01.js, qui se charge après ce fichier : elles se lisent à chaque appel). Chaque garde reçoit le moteur,
    * les lectures dans la portée de la session et son compte, comme l'action du geste ; un geste dont l'espace n'est pas
-   * celui de la session n'est jamais proposé ; une cible hors de la portée ne donne rien. Une garde n'écrit jamais.
+   * celui de la session n'est jamais proposé ; une cible hors de la portée ne donne rien. Une garde n'écrit jamais :
+   * elle reçoit le lecteur sans écriture (__base.lecteurSansEcriture), où toute écriture lève une ErreurTechnique.
    */
 
-  /** Le compte de la session, le moteur et les outils d'une garde (lectures dans la portée, compte) ; null sans compte. */
+  /** Le compte de la session, le lecteur sans écriture et les outils d'une garde (lectures dans la portée, compte) ; null sans compte. */
   function auteurDeLaSession() {
     const session = __base.session.courante();
     if (session.user_id === null) {
       return null;
     }
-    const lecteur = __base.moteur();
+    const lecteur = __base.lecteurSansEcriture(__base.moteur());
     return { session, lecteur, outils: Object.freeze({ lire: __base.outils.lirePour(lecteur, session), moi: lecteur.un('users', session.user_id) }) };
   }
 
@@ -14982,8 +15029,8 @@ const Autorisations = (() => {
    * Les gestes que le compte de la session peut faire sur un établissement, par son uuid : compte.creer.vendeur,
    * compte.creer.observateur, compte.creer.responsable (un compte de ce rôle dans son équipe), etablissement.fermer,
    * etablissement.rouvrir, etablissement.proprietaire_vend (la cocher quand elle ne l'est pas, sinon la décocher),
-   * etablissement.activites, etablissement.modifier (nom, e-mail, téléphone) et
-   * etablissement.modifier.code.
+   * etablissement.activites, etablissement.modifier (nom, e-mail, téléphone), etablissement.modifier.code et
+   * etablissement.modifier.adresse (la voie, le complément et le code postal d'un établissement en diffusion partielle).
    */
   function gestesSurLEtablissement(etablissement) {
     const ici = auteurDeLaSession();
@@ -14994,7 +15041,7 @@ const Autorisations = (() => {
     return gestesPermis(ici, __base.gardes.etablissement, (garde) => garde(ici.lecteur, ici.outils, cible, ici.session));
   }
 
-  /** Les gestes que le compte de la session peut faire dans sa société : etablissement.creer. */
+  /** Les gestes que le compte de la session peut faire dans sa société : etablissement.creer et administrateur.creer. */
   function gestesDeLaSociete() {
     const ici = auteurDeLaSession();
     if (ici === null) {
@@ -15052,29 +15099,40 @@ const Messages = (() => {
 })();
 
 /* Les services simulés (plan, 1.11) : aucun appel réseau ; chacun rend ce que rendrait le vrai service.
-   Au module 1, le répertoire Sirene de l'INSEE seulement, avancé du module 2 pour la création d'un établissement (revue
-   du rebranchement, F2) : etablissement.creer lit le SIRET saisi au répertoire avant sa transaction, comme PILIQI
-   l'interroge avant la sienne, et en prend l'adresse, la commune, le territoire et le code d'activité.
+   Au module 1, le répertoire Sirene de l'INSEE seulement, avancé du module 2 pour la création et la réouverture d'un
+   établissement (revue du rebranchement, F2 ; correction du second contrôle, points 3 et 4) : etablissement.creer lit
+   le SIRET saisi au répertoire, et etablissement.rouvrir le SIRET de l'établissement, avant leur transaction et après
+   leurs contrôles, comme PILIQI l'interroge avant la sienne ; la création en prend l'adresse, la commune, le
+   territoire et le code d'activité.
    - Services.insee.etablissement(siret) : l'entrée du SIRET, ou null s'il est inconnu au répertoire ;
-   - Services.insee.etablissements(siren) : les entrées actives du SIREN, dans l'ordre de leur SIRET.
+   - Services.insee.etablissements(siren) : les entrées actives du SIREN, dans l'ordre de leur SIRET ;
+   - Services.insee.lectures() : le nombre de lectures du répertoire depuis le chargement de la page (les deux
+     fonctions ci-dessus), que lisent les tests : un geste refusé avant la lecture ne le fait pas avancer.
    Le répertoire est celui de fictif/numeros-fictifs.json (constante NUMEROS_FICTIFS) : chaque SIRET de la liste porte
-   son entrée (« repertoire ») ; tout autre numéro est inconnu. Une entrée : son SIRET, son enseigne, sa ligne
-   d'adresse (adresse, complement_adresse), son code postal, son code officiel de commune et sa ville, son code
-   d'activité et sa nomenclature (naf_rev2 ou naf_2025), son état (actif ou ferme) et sa diffusion partielle. En
-   diffusion partielle, le répertoire ne diffuse ni l'enseigne, ni la voie, ni le complément, ni le code postal ; la
-   commune et le code d'activité restent diffusés (insee.fr, « Diffusion partielle des données »). Les valeurs sont
-   celles du répertoire, telles quelles : le geste qui les écrit les contrôle comme une saisie, PILIQI ne faisant pas
-   confiance à un service extérieur. Les entrées se lisent une fois, au chargement ; une entrée mal formée arrête la
-   page (ErreurTechnique, motif services). Les écrans n'en reçoivent que la liste d'un SIREN (SERVICES_DES_ECRANS,
-   build.py). */
+   son entrée (« repertoire ») ; tout autre numéro est inconnu. Une entrée : son SIRET, la catégorie juridique de son
+   unité légale (quatre chiffres, comme la réponse de l'API Sirene pour un SIRET, qui porte les données de son unité
+   légale ; la même pour tous les SIRET d'un SIREN), son enseigne, sa ligne d'adresse (adresse, complement_adresse), son
+   code postal, son code officiel de commune et sa ville, son code d'activité et sa nomenclature (naf_rev2 ou
+   naf_2025), son état (actif ou ferme) et sa diffusion partielle. En diffusion partielle, le répertoire ne diffuse ni
+   la voie, ni le complément, ni le code postal, et, pour un entrepreneur individuel (catégorie juridique 1000), ni
+   l'enseigne ; la commune et le code d'activité restent diffusés, et l'enseigne d'une personne morale aussi
+   (insee.fr, « Diffusion partielle des données », https://www.insee.fr/fr/information/7456564 ; API Entreprise,
+   « Adresse établissement en open data » : code postal « [ND] » en diffusion partielle). Les valeurs sont celles du
+   répertoire, telles quelles : le geste qui les écrit les contrôle comme une saisie, PILIQI ne faisant pas confiance à
+   un service extérieur. Les entrées se lisent une fois, au chargement ; une entrée mal formée arrête la page
+   (ErreurTechnique, motif services). Les écrans n'en reçoivent que la liste des établissements actifs du SIREN de la
+   société de la session (SERVICES_DES_ECRANS, ci-dessous ; build.py). */
 const Services = (() => {
   'use strict';
 
   const ETATS = Object.freeze(['actif', 'ferme']);
   const NOMENCLATURES = Object.freeze(['naf_rev2', 'naf_2025']);
   const CHAMPS_TEXTE = Object.freeze(['enseigne', 'adresse', 'complement_adresse', 'code_postal', 'code_commune', 'ville', 'code_activite', 'nomenclature_activite']);
-  const CHAMPS = Object.freeze([...CHAMPS_TEXTE, 'etat', 'diffusion_partielle']);
-  const CACHES_EN_DIFFUSION_PARTIELLE = Object.freeze(['enseigne', 'adresse', 'complement_adresse', 'code_postal']);
+  const CHAMPS = Object.freeze(['categorie_juridique', ...CHAMPS_TEXTE, 'etat', 'diffusion_partielle']);
+  /** Ce que le répertoire ne diffuse jamais d'un établissement en diffusion partielle. */
+  const CACHES_EN_DIFFUSION_PARTIELLE = Object.freeze(['adresse', 'complement_adresse', 'code_postal']);
+  /** La catégorie juridique de l'entrepreneur individuel, dont la diffusion partielle cache aussi l'enseigne. */
+  const ENTREPRENEUR_INDIVIDUEL = '1000';
 
   /** L'entrée d'un SIRET de la liste, contrôlée et gelée. */
   function entreeDuRepertoire(numero) {
@@ -15091,6 +15149,9 @@ const Services = (() => {
     if (cles.join() !== [...CHAMPS].sort().join()) {
       throw erreur(`les champs sont ${CHAMPS.join(', ')}`);
     }
+    if (typeof repertoire.categorie_juridique !== 'string' || !/^[0-9]{4}$/u.test(repertoire.categorie_juridique)) {
+      throw erreur('categorie_juridique a quatre chiffres');
+    }
     CHAMPS_TEXTE.forEach((champ) => {
       if (repertoire[champ] !== null && typeof repertoire[champ] !== 'string') {
         throw erreur(`${champ} est un texte ou null`);
@@ -15106,28 +15167,44 @@ const Services = (() => {
     if (typeof repertoire.diffusion_partielle !== 'boolean') {
       throw erreur('diffusion_partielle est un booléen');
     }
-    if (repertoire.diffusion_partielle && CACHES_EN_DIFFUSION_PARTIELLE.some((champ) => repertoire[champ] !== null)) {
-      throw erreur(`en diffusion partielle, le répertoire ne diffuse pas ${CACHES_EN_DIFFUSION_PARTIELLE.join(', ')}`);
+    if (repertoire.diffusion_partielle) {
+      const caches = repertoire.categorie_juridique === ENTREPRENEUR_INDIVIDUEL ? ['enseigne', ...CACHES_EN_DIFFUSION_PARTIELLE] : CACHES_EN_DIFFUSION_PARTIELLE;
+      if (caches.some((champ) => repertoire[champ] !== null)) {
+        throw erreur(`en diffusion partielle, le répertoire ne diffuse pas ${caches.join(', ')}`);
+      }
+      if (repertoire.code_commune === null) {
+        throw erreur('en diffusion partielle, le répertoire diffuse la commune');
+      }
     }
     return Object.freeze({ siret, ...Object.fromEntries(CHAMPS.map((champ) => [champ, repertoire[champ]])) });
   }
 
   const REPERTOIRE = new Map();
+  /** La catégorie juridique de chaque SIREN du répertoire : celle de son unité légale, la même pour tous ses SIRET. */
+  const CATEGORIES = new Map();
   NUMEROS_FICTIFS.siret.forEach((numero) => {
     const entree = entreeDuRepertoire(numero);
     if (REPERTOIRE.has(entree.siret)) {
       throw new ErreurTechnique(`répertoire Sirene simulé, ${entree.siret} : deux entrées`, { motif: 'services' });
     }
+    const siren = entree.siret.slice(0, 9);
+    if (CATEGORIES.has(siren) && CATEGORIES.get(siren) !== entree.categorie_juridique) {
+      throw new ErreurTechnique(`répertoire Sirene simulé, ${entree.siret} : une autre catégorie juridique que les autres SIRET du SIREN ${siren}`, { motif: 'services' });
+    }
+    CATEGORIES.set(siren, entree.categorie_juridique);
     REPERTOIRE.set(entree.siret, entree);
   });
+  let lues = 0;
 
   /** L'entrée du répertoire d'un SIRET (14 chiffres), ou null quand il y est inconnu. */
   function etablissement(siret) {
+    lues += 1;
     return typeof siret === 'string' && REPERTOIRE.has(siret) ? REPERTOIRE.get(siret) : null;
   }
 
   /** Les entrées actives d'un SIREN (9 chiffres), dans l'ordre de leur SIRET ; aucune pour un autre numéro. */
   function etablissements(siren) {
+    lues += 1;
     if (typeof siren !== 'string' || !/^[0-9]{9}$/u.test(siren)) {
       return Object.freeze([]);
     }
@@ -15136,11 +15213,34 @@ const Services = (() => {
       .sort((une, autre) => (une.siret < autre.siret ? -1 : 1)));
   }
 
-  return Object.freeze({ insee: Object.freeze({ etablissement, etablissements }) });
+  /** Le nombre de lectures du répertoire depuis le chargement de la page. */
+  function lectures() {
+    return lues;
+  }
+
+  return Object.freeze({ insee: Object.freeze({ etablissement, etablissements, lectures }) });
 })();
 
-/** Ce que les écrans lisent des services : la liste des établissements actifs d'un SIREN, rien d'autre. */
-const SERVICES_DES_ECRANS = Object.freeze({ insee: Object.freeze({ etablissements: Services.insee.etablissements }) });
+/**
+ * Ce que les écrans lisent des services : la liste des établissements actifs du SIREN de la société de la session,
+ * sans argument, rien d'autre (correction du second contrôle, D3), pour l'assistant de création d'un établissement :
+ * seulement au compte que la garde de etablissement.creer laisse passer dans l'espace de sa session
+ * (Autorisations.gestesDeLaSociete), si bien que le panneau d'un établissement n'y lit jamais les autres
+ * établissements de la société. Sans session, avec un argument, ou pour un autre compte, une liste vide. La session se
+ * lit à l'appel, dans la base.
+ */
+const SERVICES_DES_ECRANS = Object.freeze({
+  insee: Object.freeze({
+    etablissements: (...valeurs) => {
+      const session = __base.session.courante();
+      if (valeurs.length > 0 || session.user_id === null || !Autorisations.gestesDeLaSociete().includes('etablissement.creer')) {
+        return Object.freeze([]);
+      }
+      const societe = __base.lecteurSansEcriture(__base.moteur()).un('societes', session.societe_id);
+      return societe === null ? Object.freeze([]) : Services.insee.etablissements(societe.siren);
+    },
+  }),
+});
 
 /* Le catalogue fermé des gestes qui écrivent (plan, 1.9) et les outils de leurs actions.
 
@@ -15151,8 +15251,13 @@ const SERVICES_DES_ECRANS = Object.freeze({ insee: Object.freeze({ etablissement
      société), une fonction (session, donnees, tx) => clé manquante ou null, ou null quand l'action contrôle elle-même
      l'autorisation, après avoir trouvé sa cible dans la portée ;
    - jeton : 'etablissement' (actions_traitees), 'societe' (actions_traitees_de_la_societe) ou null ;
-   - avant : appel asynchrone à un service simulé, fait avant la transaction, dont le résultat s'ajoute aux données
-     (facultatif) ;
+   - avant(donnees, session, enLectureSeule) : appel asynchrone à un service simulé, fait avant la transaction
+     (facultatif). Il fait d'abord les contrôles du geste qui ne dépendent pas du service, par enLectureSeule(controle)
+     : le serveur appelle controle(tx, outils) dans une transaction en lecture seule sur la base de l'onglet (outils :
+     lire, la portée de la session ; moi, son compte), jetée ensuite, et rend ce qu'il rend, des données seulement ; un
+     refus y arrête le geste sans appeler le service. Son résultat va à l'action dans outils.service, jamais dans les
+     données : une clé que l'écran enverrait sous ce nom reste une saisie, que l'action refuse comme toute saisie
+     inconnue. L'action refait les mêmes contrôles dans sa transaction ;
    - session : vrai pour les seuls gestes qui changent la session (connexion.*, espace.ouvrir, deconnexion), jamais
      pour un geste à jeton (son rejeu n'écrit rien, la session non plus) : leur résultat porte la nouvelle session (null
      pour l'effacer) ;
@@ -15390,6 +15495,32 @@ const GESTES = (() => {
   }
 
   return Object.freeze({ ESPACES, declarer, definition, noms, sceller, estScelle });
+})();
+
+/**
+ * Le catalogue des gestes que reçoivent les écrans (build.py, façade de GESTES ; correction du second contrôle, D2) :
+ * d'un geste, seulement son nom et ses espaces, jamais ses fonctions (avant, qui lit le répertoire Sirene, cible,
+ * action, rejouer, confirmation) ni le reste de sa définition ; la même vue gelée à chaque appel, null pour un geste
+ * absent du catalogue. declarer y reste pour que la page publique montre le catalogue scellé : il lève une fois la page
+ * chargée (C7 refuse de plus aux écrans de le nommer).
+ */
+const GESTES_DES_ECRANS = (() => {
+  'use strict';
+
+  const vues = new Map();
+
+  function definition(nom) {
+    const complete = GESTES.definition(nom);
+    if (complete === null) {
+      return null;
+    }
+    if (!vues.has(nom)) {
+      vues.set(nom, Object.freeze({ nom: complete.nom, espaces: complete.espaces }));
+    }
+    return vues.get(nom);
+  }
+
+  return Object.freeze({ ESPACES: GESTES.ESPACES, declarer: GESTES.declarer, definition, noms: GESTES.noms, estScelle: GESTES.estScelle });
 })();
 
 __base.definir('outils', (() => {
@@ -16730,20 +16861,28 @@ __base.definir('outils', (() => {
     return { avant: actuelles, apres: voulues };
   }
 
+  /**
+   * La garde de la création d'un administrateur : le propriétaire seul, dans une société de type « Entreprise » (un
+   * cabinet d'expertise comptable n'a pas d'administrateur).
+   */
+  function gardeDeLaCreationDUnAdministrateur(tx, auteur) {
+    exigerLeProprietaire(auteur);
+    verifierLaSocieteEntreprise(tx.un('societes', auteur.societe_id), 'refus.administrateurs.pas_dans_un_cabinet');
+  }
+
   GESTES.declarer('administrateur.creer', {
     espace: ['societe'],
     autorisation: null,
     jeton: 'societe',
-    /* Seul le propriétaire crée un administrateur, avec l'accès à tous les établissements, présents et futurs, ou à
-       une sélection, et ses cases ; premier mot de passe : l'identifiant, que l'administrateur change à sa première
-       connexion. */
+    /* Seul le propriétaire crée un administrateur, dans une société de type « Entreprise », avec l'accès à tous les
+       établissements, présents et futurs, ou à une sélection, et ses cases ; premier mot de passe : l'identifiant, que
+       l'administrateur change à sa première connexion. */
     cible(tx, donnees, session, outils) {
-      exigerLeProprietaire(outils.moi);
+      gardeDeLaCreationDUnAdministrateur(tx, outils.moi);
       return { portee: porteeSaisie(tx, outils, donnees) };
     },
     action(tx, donnees, session, outils) {
       const auteur = outils.moi;
-      verifierLaSocieteEntreprise(tx.un('societes', auteur.societe_id), 'refus.administrateurs.pas_dans_un_cabinet');
       const nom = O.texteObligatoire(donnees.nom, 255, 'refus.comptes.nom_obligatoire');
       const { portee } = outils.cible;
       const cases = donnees.autorisations === undefined ? undefined : O.listeDeTextes(donnees.autorisations, 'autorisations');
@@ -16955,75 +17094,99 @@ __base.definir('outils', (() => {
   }
 
   /**
-   * Les champs que l'écran envoie à la création. Le répertoire Sirene donne tout le reste (repertoire, posé par avant) :
-   * l'adresse, le code postal, la commune et sa ville, le territoire, le code d'activité et sa nomenclature, la
-   * diffusion partielle ; une saisie de l'un d'eux est refusée en erreur de structure, jamais gardée. La ligne
-   * d'adresse (adresse, complement_adresse) ne se tape que pour un établissement en diffusion partielle.
+   * Les champs que l'écran envoie à la création. Le répertoire Sirene donne tout le reste (outils.service, lu par avant)
+   * : l'adresse, le code postal, la commune et sa ville, le territoire, le code d'activité et sa nomenclature, la
+   * diffusion partielle ; une saisie de l'un d'eux, ou d'une entrée du répertoire, est refusée en erreur de structure,
+   * jamais gardée. La ligne d'adresse (adresse, complement_adresse) et le code postal ne se tapent que pour un
+   * établissement en diffusion partielle, dont le répertoire ne diffuse que la commune et le code d'activité.
    */
-  const CHAMPS_DE_LA_CREATION = Object.freeze(['nom', 'code', 'siret', 'adresse', 'complement_adresse', 'email', 'activites', 'proprietaire_vend', 'mot_de_passe', 'repertoire']);
-  const LIGNE_D_ADRESSE = Object.freeze(['adresse', 'complement_adresse']);
+  const CHAMPS_DE_LA_CREATION = Object.freeze(['nom', 'code', 'siret', 'adresse', 'complement_adresse', 'code_postal', 'email', 'activites', 'proprietaire_vend', 'mot_de_passe']);
+  const ADRESSE_TAPEE = Object.freeze(['adresse', 'complement_adresse', 'code_postal']);
   /** Le SIRET saisi, sans ses espaces ; une autre valeur qu'un texte est vide. */
   const siretSaisi = (valeur) => (typeof valeur === 'string' ? valeur.replace(/ /gu, '') : '');
+
+  /**
+   * Les contrôles de la création qui ne dépendent pas du répertoire Sirene, faits avant sa lecture (par avant, en
+   * lecture seule) puis de nouveau dans l'action (societe-et-etablissements.md : « Les contrôles de PILIQI
+   * (autorisation, forme du SIRET, SIREN de la société, SIRET déjà pris) passent avant toute lecture du répertoire ») :
+   * l'autorisation, les champs saisis, la société active, le nom, le code, la forme du SIRET, son SIREN, le SIRET libre
+   * dans la société, les activités et « Je vends moi-même ici » avec le mot de passe. Rend les valeurs contrôlées.
+   */
+  function controlerLaCreation(tx, auteur, donnees) {
+    exigerLaGestionDesEtablissements(tx, auteur, null, true);
+    Object.keys(donnees).forEach((champ) => {
+      if (!CHAMPS_DE_LA_CREATION.includes(champ)) {
+        throw new ErreurTechnique(`champ inconnu : ${champ}`, { motif: 'saisie' });
+      }
+    });
+    const societe = tx.un('societes', auteur.societe_id);
+    verifierLaSocieteActive(societe);
+    const nom = O.texteObligatoire(donnees.nom, 150, 'refus.etablissements.nom_obligatoire');
+    const code = codeDEtablissement(donnees.code);
+    const siret = siretSaisi(donnees.siret);
+    if (!Numeros.siretValide(siret)) {
+      throw O.refus('refus.etablissements.siret_invalide');
+    }
+    if (!siret.startsWith(societe.siren)) {
+      throw O.refus('refus.etablissements.siret_hors_du_siren');
+    }
+    verifierLeSiretLibreDansLaSociete(tx, societe, siret);
+    const activites = activitesSaisies(donnees.activites);
+    const proprietaireVend = donnees.proprietaire_vend === undefined ? false : O.booleen(donnees.proprietaire_vend, 'proprietaire_vend');
+    if (proprietaireVend) {
+      exigerLeProprietaire(auteur);
+      O.exigerLeMotDePasse(auteur, donnees.mot_de_passe);
+    }
+    return { societe, nom, code, siret, activites, proprietaireVend };
+  }
+
+  /**
+   * L'entrée du répertoire Sirene lue pour un SIRET (outils.service) : null, il y est inconnu ; une autre entrée que
+   * celle du SIRET est une erreur du code ; fermée, refusée. Rend l'entrée, active.
+   */
+  function entreeActiveAuRepertoire(repertoire, siret, geste) {
+    if (repertoire === null) {
+      throw O.refus('refus.etablissements.siret_inconnu_au_repertoire');
+    }
+    if (repertoire.siret !== siret) {
+      throw new ErreurTechnique(`${geste} : l'entrée du répertoire n'est pas celle du SIRET`, { motif: 'services' });
+    }
+    if (repertoire.etat !== 'actif') {
+      throw O.refus('refus.etablissements.siret_ferme_au_repertoire');
+    }
+    return repertoire;
+  }
 
   GESTES.declarer('etablissement.creer', {
     espace: ['societe', 'cabinet'],
     autorisation: null,
     jeton: null,
     /* Le répertoire Sirene de l'INSEE (Services.insee, plan 1.11), lu avant la transaction comme PILIQI l'interroge
-       avant la sienne : l'entrée du SIRET saisi, ou null s'il y est inconnu. La clé repertoire est toujours posée, si
-       bien que celle qu'enverrait l'écran est toujours remplacée. */
-    avant: async (donnees) => ({ repertoire: Services.insee.etablissement(siretSaisi(donnees.siret)) }),
+       avant la sienne, et seulement une fois les contrôles de PILIQI passés (controlerLaCreation, en lecture seule) :
+       l'entrée du SIRET saisi, ou null s'il y est inconnu. Elle va à l'action dans outils.service, jamais dans les
+       données. */
+    avant: async (donnees, session, enLectureSeule) => Services.insee.etablissement(enLectureSeule((tx, outils) => controlerLaCreation(tx, outils.moi, donnees).siret)),
     /* Le propriétaire, ou un administrateur autorisé à créer les établissements avec l'accès à tous, crée un
        établissement : SIRET à clé valide, du SIREN de la société, ni celui d'un de ses établissements ni réservé à
-       l'historique de l'un d'eux, actif au répertoire Sirene (inconnu ou fermé, il est refusé), réservé ; adresse,
-       code postal, commune et ville, code d'activité et sa nomenclature, diffusion partielle pris au répertoire, la
-       ligne d'adresse seule tapée pour un établissement en diffusion partielle ; la commune et le code postal du même
-       territoire, le territoire lu à la commune du répertoire (à défaut à son code postal) ; vérifié au répertoire à
-       l'instant de la création ; activités cochées ; « Je vends moi-même ici » par le propriétaire seul, son mot de
-       passe redonné ; mentions, délais et barème par défaut de PILIQI ; période d'activité ouverte si la société est
-       validée ; le premier établissement est le principal. En Guyane et à Mayotte, la création dit que l'octroi de
-       mer n'est pas calculé. */
+       l'historique de l'un d'eux, ces contrôles passés avant la lecture du répertoire ; actif au répertoire Sirene
+       (inconnu ou fermé, il est refusé), réservé ; adresse, code postal, commune et ville, code d'activité et sa
+       nomenclature, diffusion partielle pris au répertoire ; pour un établissement en diffusion partielle, la voie, le
+       complément et le code postal tapés, le code postal dans le territoire de la commune du répertoire ; la commune et
+       le code postal du même territoire, le territoire lu à la commune du répertoire (à défaut à son code postal) ;
+       vérifié au répertoire à l'instant de la création ; activités cochées ; « Je vends moi-même ici » par le
+       propriétaire seul, son mot de passe redonné ; mentions, délais et barème par défaut de PILIQI ; période
+       d'activité ouverte si la société est validée ; le premier établissement est le principal. En Guyane et à
+       Mayotte, la création dit que l'octroi de mer n'est pas calculé. */
     action(tx, donnees, session, outils) {
       const auteur = outils.moi;
-      exigerLaGestionDesEtablissements(tx, auteur, null, true);
-      Object.keys(donnees).forEach((champ) => {
-        if (!CHAMPS_DE_LA_CREATION.includes(champ)) {
-          throw new ErreurTechnique(`champ inconnu : ${champ}`, { motif: 'saisie' });
-        }
-      });
-      const societe = tx.un('societes', auteur.societe_id);
-      verifierLaSocieteActive(societe);
-      const nom = O.texteObligatoire(donnees.nom, 150, 'refus.etablissements.nom_obligatoire');
-      const code = codeDEtablissement(donnees.code);
-      const siret = siretSaisi(donnees.siret);
-      if (!Numeros.siretValide(siret)) {
-        throw O.refus('refus.etablissements.siret_invalide');
-      }
-      if (!siret.startsWith(societe.siren)) {
-        throw O.refus('refus.etablissements.siret_hors_du_siren');
-      }
-      verifierLeSiretLibreDansLaSociete(tx, societe, siret);
-      const repertoire = donnees.repertoire;
-      if (repertoire === null) {
-        throw O.refus('refus.etablissements.siret_inconnu_au_repertoire');
-      }
-      if (repertoire.siret !== siret) {
-        throw new ErreurTechnique('etablissement.creer : l\'entrée du répertoire n\'est pas celle du SIRET saisi', { motif: 'services' });
-      }
-      if (repertoire.etat !== 'actif') {
-        throw O.refus('refus.etablissements.siret_ferme_au_repertoire');
-      }
-      if (!repertoire.diffusion_partielle && LIGNE_D_ADRESSE.some((champ) => donnees[champ] !== undefined)) {
+      const { societe, nom, code, siret, activites, proprietaireVend } = controlerLaCreation(tx, auteur, donnees);
+      const repertoire = entreeActiveAuRepertoire(outils.service, siret, 'etablissement.creer');
+      if (!repertoire.diffusion_partielle && ADRESSE_TAPEE.some((champ) => donnees[champ] !== undefined)) {
         throw O.refus('refus.etablissements.adresse_du_repertoire');
       }
       const ligne = repertoire.diffusion_partielle ? donnees : repertoire;
-      const territoire = territoireDe(repertoire.code_commune, repertoire.code_postal);
-      const activites = activitesSaisies(donnees.activites);
-      const proprietaireVend = donnees.proprietaire_vend === undefined ? false : O.booleen(donnees.proprietaire_vend, 'proprietaire_vend');
-      if (proprietaireVend) {
-        exigerLeProprietaire(auteur);
-        O.exigerLeMotDePasse(auteur, donnees.mot_de_passe);
-      }
+      const codePostal = ligne.code_postal === undefined || ligne.code_postal === null ? null : valeurDuChamp('code_postal', ligne.code_postal);
+      const territoire = territoireDe(repertoire.code_commune, codePostal);
       const maintenant = tx.maintenant();
       const premier = tx.lire('etablissements', (ligneDeLaSociete) => ligneDeLaSociete.societe_id === societe.id).length === 0;
       const etablissement = tx.inserer('etablissements', {
@@ -17033,7 +17196,7 @@ __base.definir('outils', (() => {
         siret,
         adresse: valeurDuChamp('adresse', ligne.adresse),
         complement_adresse: valeurDuChamp('complement_adresse', ligne.complement_adresse),
-        code_postal: repertoire.code_postal === null ? null : valeurDuChamp('code_postal', repertoire.code_postal),
+        code_postal: codePostal,
         code_commune: valeurDuChamp('code_commune', repertoire.code_commune),
         ville: valeurDuChamp('ville', repertoire.ville),
         email: donnees.email === undefined ? null : valeurDuChamp('email', donnees.email),
@@ -17067,8 +17230,12 @@ __base.definir('outils', (() => {
     confirmation: (resultat) => ({ cle_message: 'confirmation.etablissement.creer', parametres: { nom: resultat.nom } }),
   });
 
-  /** L'adresse de l'établissement : celle du répertoire Sirene, qui ne se modifie que pour un établissement en diffusion partielle. */
-  const CHAMPS_DE_L_ADRESSE = Object.freeze(['adresse', 'complement_adresse', 'code_postal', 'code_commune', 'ville']);
+  /**
+   * L'adresse de l'établissement, celle du répertoire Sirene : seules sa voie, son complément et son code postal
+   * (ADRESSE_TAPEE) se modifient, et seulement pour un établissement en diffusion partielle ; sa commune et sa ville ne
+   * changent qu'avec son SIRET, contrôlé au répertoire.
+   */
+  const CHAMPS_DE_L_ADRESSE = Object.freeze([...ADRESSE_TAPEE, 'code_commune', 'ville']);
   const CHAMPS_DU_PANNEAU = Object.freeze([
     ...CHAMPS_DE_L_ADRESSE, 'email', 'telephone', 'delai_paiement_jours',
     'mention_penalites_retard', 'mention_indemnite_recouvrement', 'mention_escompte', 'relances_automatiques', 'delais_relance',
@@ -17168,10 +17335,11 @@ __base.definir('outils', (() => {
     /* Dans le panneau, les paramètres de l'établissement (coordonnées, échéance et mentions des factures, relances), par
        qui a « Paramètres de l'établissement » ; dans l'espace de la société, aussi son nom, par le propriétaire ou un
        administrateur autorisé dans sa portée, et son code, par le propriétaire ou un administrateur autorisé qui a
-       l'accès à tous les établissements (le même refus que le code soit pris ou libre). L'adresse, la commune et le code
-       postal sont ceux du répertoire Sirene : ils ne se modifient que pour un établissement en diffusion partielle, et
-       jamais hors de son territoire (un changement de territoire passe par un nouvel établissement). Rien ne se modifie
-       dans une société qui n'est plus active. */
+       l'accès à tous les établissements (le même refus que le code soit pris ou libre). L'adresse, le code postal, la
+       commune et la ville sont ceux du répertoire Sirene : seuls la voie, le complément et le code postal d'un
+       établissement en diffusion partielle se modifient, le code postal dans le territoire de la commune du répertoire ;
+       la commune et la ville ne changent qu'avec le SIRET, contrôlé au répertoire. Rien ne se modifie dans une société
+       qui n'est plus active. */
     action(tx, donnees, session, outils) {
       const auteur = outils.moi;
       const etablissement = etablissementVise(outils, donnees.etablissement);
@@ -17182,21 +17350,20 @@ __base.definir('outils', (() => {
         }
       });
       gardeDeLaModification(tx, auteur, etablissement, session.espace, champs);
-      if (!etablissement.diffusion_partielle && champs.some((champ) => CHAMPS_DE_L_ADRESSE.includes(champ))) {
-        throw O.refus('refus.etablissements.adresse_du_repertoire');
+      if (champs.some((champ) => CHAMPS_DE_L_ADRESSE.includes(champ))) {
+        if (!etablissement.diffusion_partielle) {
+          throw O.refus('refus.etablissements.adresse_du_repertoire');
+        }
+        if (champs.some((champ) => !ADRESSE_TAPEE.includes(champ) && CHAMPS_DE_L_ADRESSE.includes(champ))) {
+          throw O.refus('refus.etablissements.commune_du_repertoire');
+        }
       }
       const valeurs = {};
       champs.forEach((champ) => {
         valeurs[champ] = valeurDuChamp(champ, donnees[champ]);
       });
-      if (champs.includes('code_postal') || champs.includes('code_commune')) {
-        const territoire = territoireDe(
-          valeurs.code_commune === undefined ? etablissement.code_commune : valeurs.code_commune,
-          valeurs.code_postal === undefined ? etablissement.code_postal : valeurs.code_postal,
-        );
-        if (territoire !== etablissement.territoire) {
-          throw O.refus('refus.etablissements.territoire_change');
-        }
+      if (valeurs.code_postal !== undefined && territoireDe(etablissement.code_commune, valeurs.code_postal) !== etablissement.territoire) {
+        throw O.refus('refus.etablissements.commune_et_code_postal');
       }
       const changes = Object.keys(valeurs).filter((champ) => !DECLENCHEURS.memeValeur(valeurs[champ], etablissement[champ]));
       if (changes.length > 0) {
@@ -17355,20 +17522,37 @@ __base.definir('outils', (() => {
     }
   }
 
+  /**
+   * Les contrôles de la réouverture qui ne dépendent pas du répertoire Sirene, faits avant sa lecture (par avant, en
+   * lecture seule) puis de nouveau dans l'action : l'établissement visé, l'autorisation, le mot de passe redonné, la
+   * société active, l'établissement fermé temporairement ou pour cessation. Rend l'établissement.
+   */
+  function controlerLaReouverture(tx, outils, donnees) {
+    const etablissement = etablissementVise(outils, donnees.etablissement);
+    exigerLaGestionDesEtablissements(tx, outils.moi, etablissement.id, false);
+    O.exigerLeMotDePasse(outils.moi, donnees.mot_de_passe);
+    verifierQuIlSeRouvre(tx, etablissement);
+    return etablissement;
+  }
+
   GESTES.declarer('etablissement.rouvrir', {
     espace: ['societe', 'cabinet'],
     autorisation: null,
     jeton: null,
+    /* Le répertoire Sirene, relu au SIRET de l'établissement avant la transaction, une fois les contrôles de PILIQI
+       passés (controlerLaReouverture, en lecture seule) : son entrée, ou null s'il y est inconnu, dans outils.service. */
+    avant: async (donnees, session, enLectureSeule) => Services.insee.etablissement(enLectureSeule((tx, outils) => controlerLaReouverture(tx, outils, donnees).siret)),
     /* La société rouvre elle-même un établissement fermé temporairement ou pour cessation, jamais un établissement
-       cédé ni fermé par la fin de la société ; il n'a de période d'activité que si la société est validée ; une
-       réouverture ne lève jamais une suspension décidée par l'éditeur. */
+       cédé ni fermé par la fin de la société, après le contrôle de son établissement au répertoire Sirene (fermé ou
+       inconnu au répertoire, la réouverture est refusée ; etablissement_verifie_le garde l'instant de la lecture) ; il
+       n'a de période d'activité que si la société est validée ; une réouverture ne lève jamais une suspension décidée
+       par l'éditeur. */
     action(tx, donnees, session, outils) {
       const auteur = outils.moi;
-      const etablissement = etablissementVise(outils, donnees.etablissement);
-      exigerLaGestionDesEtablissements(tx, auteur, etablissement.id, false);
-      O.exigerLeMotDePasse(auteur, donnees.mot_de_passe);
-      verifierQuIlSeRouvre(tx, etablissement);
-      tx.modifier('etablissements', etablissement.id, { statut: 'actif', motif_fermeture: null, updated_at: tx.maintenant() });
+      const etablissement = controlerLaReouverture(tx, outils, donnees);
+      entreeActiveAuRepertoire(outils.service, etablissement.siret, 'etablissement.rouvrir');
+      const maintenant = tx.maintenant();
+      tx.modifier('etablissements', etablissement.id, { statut: 'actif', motif_fermeture: null, etablissement_verifie_le: maintenant, updated_at: maintenant });
       ouvrirUnePeriode(tx, etablissement, auteur);
       O.auditer(tx, {
         societeId: etablissement.societe_id, etablissementId: etablissement.id, categorie: 'operations', action: 'etablissement_rouvert', auteur,
@@ -17418,8 +17602,10 @@ __base.definir('outils', (() => {
    * Sur un établissement (outils, etablissement, session) : la création d'un compte de chaque rôle dans son équipe, sa
    * fermeture, sa réouverture, « Je vends moi-même ici » (la cocher quand elle ne l'est pas, sinon la décocher), ses
    * activités, sa modification (etablissement.modifier : nom, e-mail, téléphone ;
-   * etablissement.modifier.code : son code, qui demande l'accès à tous les établissements).
-   * Dans la société (outils, session) : la création d'un établissement.
+   * etablissement.modifier.code : son code, qui demande l'accès à tous les établissements ;
+   * etablissement.modifier.adresse : la voie, le complément et le code postal d'un établissement en diffusion
+   * partielle, false pour un autre).
+   * Dans la société (outils, session) : la création d'un établissement et celle d'un administrateur.
    */
   __base.definir('gardes', Object.freeze({
     passe,
@@ -17470,6 +17656,13 @@ __base.definir('outils', (() => {
       'etablissement.activites': Object.freeze({ geste: 'etablissement.activites', garde: (tx, outils, etablissement) => gardeDesActivites(tx, outils.moi, etablissement) }),
       'etablissement.modifier': Object.freeze({ geste: 'etablissement.modifier', garde: (tx, outils, etablissement, session) => gardeDeLaModification(tx, outils.moi, etablissement, session.espace, ['nom']) }),
       'etablissement.modifier.code': Object.freeze({ geste: 'etablissement.modifier', garde: (tx, outils, etablissement, session) => gardeDeLaModification(tx, outils.moi, etablissement, session.espace, ['code']) }),
+      'etablissement.modifier.adresse': Object.freeze({
+        geste: 'etablissement.modifier',
+        garde: (tx, outils, etablissement, session) => {
+          gardeDeLaModification(tx, outils.moi, etablissement, session.espace, ADRESSE_TAPEE);
+          return etablissement.diffusion_partielle === true;
+        },
+      }),
     }),
     societe: Object.freeze({
       'etablissement.creer': Object.freeze({
@@ -17479,6 +17672,7 @@ __base.definir('outils', (() => {
           verifierLaSocieteActive(tx.un('societes', outils.moi.societe_id));
         },
       }),
+      'administrateur.creer': Object.freeze({ geste: 'administrateur.creer', garde: (tx, outils) => gardeDeLaCreationDUnAdministrateur(tx, outils.moi) }),
     }),
   }));
 
@@ -17577,7 +17771,10 @@ __base.definir('outils', (() => {
    3. contrôle la session (espace exigé ; sans session, introuvable ; un autre espace, page pas ouverte), puis
       l'autorisation quand le geste en nomme une par sa clé ;
    4. calcule l'empreinte de la demande ;
-   5. appelle `avant` s'il existe (service simulé), dont le résultat s'ajoute aux données ;
+   5. appelle `avant` s'il existe (service simulé) : il fait d'abord les contrôles du geste qui ne dépendent pas du
+      service, par enLectureSeule(controle), dans une transaction en lecture seule sur la base de l'onglet, jetée
+      ensuite (un refus y arrête tout : le service n'est jamais appelé), puis appelle le service ; son résultat va à
+      l'action dans outils.service, jamais dans les données, que l'écran ne complète donc pas ;
    6. passe par la porte de l'enregistrement (persistance.js : une transaction IndexedDB qui rattrape les autres
       onglets, prépare la transaction du moteur, écrit ses changements et ne la valide qu'une fois écrits ; en mémoire
       seule, tout de suite). Dans la transaction du moteur, toute la réponse se calcule et se vérifie avant la
@@ -17854,19 +18051,43 @@ const serveur = (() => {
   }
 
   /**
+   * Les contrôles d'un geste avant son service (avant) : enLectureSeule(controle) appelle controle(tx, outils) dans une
+   * transaction en lecture seule sur la base de l'onglet, préparée puis jetée, et rend son résultat, des données
+   * seulement. Les outils : lire, les lectures dans la portée de la session ; moi, son compte. Un refus, ou une écriture
+   * (qui lève), arrête le geste avant le service. L'action refait ces contrôles dans sa transaction, sur les tables à
+   * jour.
+   */
+  function controlerEnLectureSeule(geste, session) {
+    return (controle) => {
+      if (typeof controle !== 'function') {
+        throw new ErreurTechnique(`${geste} : enLectureSeule(controle) reçoit une fonction`, { motif: 'gestes' });
+      }
+      const preparee = __base.moteur().preparer((tx) => tx.enLectureSeule(() => controle(tx, Object.freeze({
+        lire: __base.outils.lirePour(tx, session),
+        moi: session.user_id === null ? null : tx.un('users', session.user_id),
+      }))));
+      preparee.jeter();
+      if (!donneesSeules(preparee.resultat)) {
+        throw new ErreurTechnique(`${geste} : les contrôles d'avant le service ne rendent que des données`, { motif: 'gestes' });
+      }
+      return preparee.resultat;
+    };
+  }
+
+  /**
    * Ce qui se contrôle dans la transaction en lecture seule, avant toute écriture : la session de nouveau, sur les
    * tables à jour, l'autorisation, la cible (des données seulement) et la trace du jeton. Rend { session, base, cible,
    * portee, deja }.
    */
   function controler(tx, definition, geste, demande) {
-    const { completes, empreinte, jeton } = demande;
+    const { donnees, empreinte, jeton } = demande;
     const brute = plume.brute();
     const session = brute === null ? __base.sessions.PUBLIQUE : (__base.sessions.valider(tx, brute) || __base.sessions.PUBLIQUE);
     verifierLEspace(definition, session);
     if (typeof definition.autorisation === 'string') {
       verifierLAutorisation(tx, session, definition.autorisation);
     } else if (typeof definition.autorisation === 'function') {
-      const manquante = definition.autorisation(session, completes, tx);
+      const manquante = definition.autorisation(session, donnees, tx);
       if (manquante !== null) {
         throw new RefusAutorisation({ autorisation: manquante });
       }
@@ -17877,7 +18098,7 @@ const serveur = (() => {
       empreinte,
       jeton,
     };
-    const cible = definition.cible === null ? null : definition.cible(tx, completes, session, Object.freeze({ ...base, cible: null }));
+    const cible = definition.cible === null ? null : definition.cible(tx, donnees, session, Object.freeze({ ...base, cible: null }));
     if (!donneesSeules(cible)) {
       throw new ErreurTechnique(`${geste} : la cible ne rend que des données (ni fonction, ni transaction, ni lecteur)`, { motif: 'gestes' });
     }
@@ -17892,19 +18113,19 @@ const serveur = (() => {
    * validation. Rend { reponse, session } : la session, que seule la plume écrit, ne sort pas dans la réponse.
    */
   function executer(tx, definition, geste, demande) {
-    const { donnees, completes, empreinte, jeton } = demande;
+    const { donnees, service, empreinte, jeton } = demande;
     const { session, base, cible, portee, deja } = tx.enLectureSeule(() => controler(tx, definition, geste, demande));
-    const outils = Object.freeze({ ...base, cible });
+    const outils = Object.freeze({ ...base, cible, service });
     const lectures = lecturesDeLaReponse(tx, session, outils.lire);
     if (deja !== null) {
       if (deja.empreinte_demande !== empreinte || deja.user_id !== session.user_id || deja.action !== geste) {
         throw new RefusMetier({ cle_message: 'refus.jeton.autre_demande' });
       }
-      return tx.enLectureSeule(() => repondre(tx, definition, geste, donnees, rejouer(tx, definition, portee, deja, completes, session, outils), true, lectures));
+      return tx.enLectureSeule(() => repondre(tx, definition, geste, donnees, rejouer(tx, definition, portee, deja, donnees, session, outils), true, lectures));
     }
     const resultat = portee === null
-      ? definition.action(tx, completes, session, outils)
-      : definition.action(transactionDeLAction(tx, session.user_id), completes, session, Object.freeze({ ...outils, lire: lecturesDeLAction(outils.lire, tx, session.user_id) }));
+      ? definition.action(tx, donnees, session, outils)
+      : definition.action(transactionDeLAction(tx, session.user_id), donnees, session, Object.freeze({ ...outils, lire: lecturesDeLAction(outils.lire, tx, session.user_id) }));
     if (portee !== null) {
       tx.inserer(portee.table, {
         societe_id: session.societe_id,
@@ -18126,12 +18347,11 @@ const serveur = (() => {
         verifierLAutorisation(__base.moteur(), session, definition.autorisation);
       }
       const empreinte = Empreinte.sha256(Empreinte.json({ geste, donnees }));
-      let completes = donnees;
-      if (definition.avant !== null) {
-        const ajout = await definition.avant(donnees, session);
-        completes = Object.freeze({ ...donnees, ...(ajout || {}) });
+      const service = definition.avant === null ? null : await definition.avant(donnees, session, controlerEnLectureSeule(geste, session));
+      if (!donneesSeules(service)) {
+        throw new ErreurTechnique(`${geste} : avant ne rend que des données`, { motif: 'gestes' });
       }
-      const demande = Object.freeze({ donnees, completes, empreinte, jeton });
+      const demande = Object.freeze({ donnees, service, empreinte, jeton });
       let ecriture = null;
       let ecrit;
       try {
@@ -19920,7 +20140,11 @@ const Demonstration = (() => {
       }).join('')}`).join('')}`;
   }
 
-  /** Branche « Qui regarde » : le bouton de la barre du haut et le choix d'un compte (capture, avant les écouteurs de la page). */
+  /**
+   * Branche « Qui regarde » : le bouton de la barre du haut et le choix d'un compte (capture, avant les écouteurs de la
+   * page). Les messages du compte d'avant s'effacent au rendu qui suit le changement de compte
+   * (messagesDuCompteQuiRegarde, app-ui.js) : seule la confirmation du changement reste.
+   */
   function brancherLeSelecteur(fenetre) {
     fenetre.document.addEventListener('click', (evenement) => {
       const cible = evenement.target;
@@ -20081,7 +20305,7 @@ if (typeof window !== 'undefined') {
 
 const HORLOGE_DES_ECRANS = Object.freeze({ maintenant: Horloge.maintenant, jourUtc: Horloge.jourUtc, avancer: Horloge.avancer });
 const SERVEUR_DES_ECRANS = Object.freeze(Object.assign((geste, donnees, options) => serveur(geste, donnees, options), { appels: serveur.appels }));
-return Object.freeze({ ErreurTechnique, RefusBase, RefusMetier, RefusAutorisation, Introuvable, GESTES, serveur: SERVEUR_DES_ECRANS, Lire, LP, Autorisations, Session, Messages, Demonstration, Horloge: HORLOGE_DES_ECRANS, Services: SERVICES_DES_ECRANS });
+return Object.freeze({ ErreurTechnique, RefusBase, RefusMetier, RefusAutorisation, Introuvable, GESTES: GESTES_DES_ECRANS, serveur: SERVEUR_DES_ECRANS, Lire, LP, Autorisations, Session, Messages, Demonstration, Horloge: HORLOGE_DES_ECRANS, Services: SERVICES_DES_ECRANS });
 })();
 </script>
 <script>
@@ -20998,7 +21222,17 @@ function openModal(title, body, foot = '', cls = '') {
   if (f) setTimeout(() => f.focus(), 30);
 }
 function closeModal() { $('#modal').innerHTML = ''; }
+/* Les messages de #toasts sont ceux du compte qui regarde (D8 du second contrôle) : quand le compte de la session
+   change, par n'importe quel chemin (« Qui regarde », une étape du parcours guidé, « Réinitialiser »), ceux du compte
+   d'avant s'effacent avant le premier rendu ou le premier message du compte d'après. render(), toast() et fiNotify()
+   l'appellent d'abord ; il ne change que l'affichage. */
+let compteDesMessages;
+function messagesDuCompteQuiRegarde() {
+  const p = qui(), compte = p === null ? null : p.cle;
+  if (compte !== compteDesMessages) { $('#toasts').replaceChildren(); compteDesMessages = compte; }
+}
 function toast(t, k = '') {
+  messagesDuCompteQuiRegarde();
   const el = document.createElement('div'); el.className = 'toast ' + k; el.innerHTML = t;
   $('#toasts').appendChild(el);
   setTimeout(() => el.classList.add('out'), 3600); setTimeout(() => el.remove(), 4100);
@@ -24980,6 +25214,7 @@ function fiModal(o) {
 function fiConfirm(o) { fiModal(Object.assign({ w: 'sm', icon: o.icon || 'h-ok', submit: o.submit || 'Confirmer' }, o)); }
 /* notification de Filament */
 function fiNotify(title, c = 'success', body = '') {
+  messagesDuCompteQuiRegarde();
   const icn = { success: 'h-ok', danger: 'h-x', warning: 'h-warn', info: 'h-info' }[c] || 'h-info';
   const el = document.createElement('div'); el.className = 'toast fi-nt ' + c; el.innerHTML = hi(icn.slice(2), 24) + `<div>${title}${body ? `<small>${body}</small>` : ''}</div>`;
   $('#toasts').appendChild(el); setTimeout(() => el.classList.add('out'), 4200); setTimeout(() => el.remove(), 4700);
@@ -25040,6 +25275,7 @@ function home(per) {
   return { v: 'home' };
 }
 function render() {
+  messagesDuCompteQuiRegarde();
   regNew();
   const p = qui();
   let r = route();
@@ -32891,7 +33127,7 @@ function pgEtabFiche(uuid) {
   const modifiable = gestes.includes('etablissement.modifier'), codeModifiable = gestes.includes('etablissement.modifier.code'), activitesModifiables = gestes.includes('etablissement.activites');
   const marques = pastille(ouvert ? 'ok' : 'attention', ouvert ? 'Ouvert' : e.motif_fermeture === 'cessation' ? 'Fermé définitivement' : 'Fermé temporairement') + pastille('info', territoireDe(e), { icone: 'pin' }) + (e.est_etablissement_principal === true ? pastille('accent', 'Établissement principal', { icone: 'check' }) : '');
   const menu = menuDeGestesM1(e.nom, entreesDeFermeture(e, gestes));
-  const sirene = `<section class="carte" aria-labelledby="titre-sirene"><div class="carte__tete"><div><div class="carte__titre">${hi('office', 20)}<h2 class="titre-nu" id="titre-sirene">Répertoire Sirene</h2>${bulleI('L’adresse, la commune et le code postal de l’établissement sont ceux du répertoire Sirene : ils ne se modifient pas ici. Un déménagement passe par un changement de SIRET.', { libelle: 'répertoire Sirene' })}</div><p class="carte__sous-titre">${hi('check', 14)}Vérifié le ${fd((e.etablissement_verifie_le || '').slice(0, 10))}</p></div><span class="marque-verrou">${hi('padlock', 14)}Lecture seule</span></div>
+  const sirene = e.diffusion_partielle === true ? carteDuRepertoireEnDiffusionPartielleM1(e, gestes.includes('etablissement.modifier.adresse')) : `<section class="carte" aria-labelledby="titre-sirene"><div class="carte__tete"><div><div class="carte__titre">${hi('office', 20)}<h2 class="titre-nu" id="titre-sirene">Répertoire Sirene</h2>${bulleI('L’adresse, la commune et le code postal de l’établissement sont ceux du répertoire Sirene : ils ne se modifient pas ici. Un déménagement passe par un changement de SIRET.', { libelle: 'répertoire Sirene' })}</div><p class="carte__sous-titre">${hi('check', 14)}Vérifié le ${fd((e.etablissement_verifie_le || '').slice(0, 10))}</p></div><span class="marque-verrou">${hi('padlock', 14)}Lecture seule</span></div>
     <ul class="liste-donnees"><li><span>SIRET</span><b class="nombre-fixe">${siretEnClair(e.siret)}</b></li><li><span>Adresse</span><b>${esc(e.adresse || '—')}</b></li><li><span>Code postal et ville</span><b><span class="nombre-fixe">${esc(e.code_postal || '')}</span> ${esc(e.ville)}</b></li><li><span>Code de commune</span><b class="nombre-fixe">${esc(e.code_commune || '—')}</b></li><li><span>Territoire</span><b>${pastille('info', territoireDe(e), { icone: 'pin' })}</b></li><li><span>Code d’activité</span><b>${codeDActiviteM1(e.code_activite, e.nomenclature_activite)}</b></li></ul></section>`;
   const coordonnees = `<section class="carte" aria-labelledby="titre-etab"><div class="carte__titre">${hi('store', 20)}<h2 class="titre-nu" id="titre-etab">Établissement</h2></div>${zoneDAlerte('alerte-modifier')}
     <form data-f="m1modifier" id="f-m1modifier" novalidate><input type="hidden" name="uuid" value="${e.uuid}"><div class="champs">
@@ -32906,6 +33142,21 @@ function pgEtabFiche(uuid) {
   const vente = proprio ? `<section class="carte" aria-labelledby="titre-vente"><div class="carte__titre">${hi('cash', 20)}<h2 class="titre-nu" id="titre-vente">Votre vente</h2></div><div class="tuile-interrupteur"><span class="tuile-interrupteur__icone">${hi('cash', 20)}</span><div class="tuile-interrupteur__textes"><div class="tuile-interrupteur__titre"><h3 class="titre-nu">Je vends moi-même ici</h3>${bulleI('Elle se coche et se décoche dans « Équipe de l’établissement », en redonnant votre mot de passe.', { gauche: true, libelle: 'Je vends moi-même ici' })}</div><p class="tuile-interrupteur__etat">${e.proprietaire_vend ? pastille('ok', 'Vous vendez ici') : pastille('neutre', 'Vous ne vendez pas ici')}</p></div>${boutonM1('Équipe', { petit: 1, icone: 'users', a: 'm1equipe', data: { uuid: e.uuid } })}</div></section>` : '';
   return pageM1(enteteM1(e.nom, { ariane: [['Établissements', { v: 'soc', t: 'etabs' }], [e.nom]], titreHtml: `<div class="entete-page__titre"><span class="code-etab" aria-label="Code ${esc(e.code)}">${esc(e.code)}</span><h1 class="titre-nu">${esc(e.nom)}</h1></div>`, marques, actions: menu })
     + `<div class="deux-colonnes">${sirene}${coordonnees}</div>${activites}${vente}`);
+}
+/**
+ * La carte « Répertoire Sirene » d'un établissement en diffusion partielle : le répertoire n'en diffuse que la commune et
+ * le code d'activité. Sa voie, son complément et son code postal se tapent, le code postal dans le territoire de sa
+ * commune, par qui la garde « etablissement.modifier.adresse » laisse les modifier (Autorisations.gestesSurLEtablissement) ;
+ * les autres les lisent. Sa commune et sa ville ne changent qu'avec son SIRET.
+ */
+function carteDuRepertoireEnDiffusionPartielleM1(e, modifiable) {
+  const champ = (id, nom, libelle, valeur, o) => `<div class="champ${o.large ? ' champ--large' : ''}"><label class="champ__libelle" for="${id}">${libelle}${o.facultatif ? ' <span class="champ__facultatif">facultatif</span>' : ''}</label><input class="champ__saisie${o.fixe ? ' nombre-fixe' : ''}" id="${id}" name="${nom}" value="${esc(valeur || '')}" maxlength="${o.max}"${o.fixe ? ' inputmode="numeric"' : ''}></div>`;
+  const adresse = modifiable
+    ? `${zoneDAlerte('alerte-adresse')}<form data-f="m1adresse" id="f-m1adresse" novalidate><input type="hidden" name="uuid" value="${e.uuid}"><div class="champs">${champ('champ-voie', 'adresse', 'Voie', e.adresse, { large: true, facultatif: true, max: 255 })}${champ('champ-complement', 'complement_adresse', 'Complément', e.complement_adresse, { facultatif: true, max: 255 })}${champ('champ-code-postal', 'code_postal', 'Code postal', e.code_postal, { fixe: true, max: 5 })}</div><div class="carte__pied">${boutonM1('Enregistrer l’adresse', { ton: 'principal', icone: 'check', submit: 1 })}</div></form>`
+    : `<ul class="liste-donnees"><li><span>Voie</span><b>${esc(e.adresse || '—')}</b></li><li><span>Complément</span><b>${esc(e.complement_adresse || '—')}</b></li><li><span>Code postal</span><b class="nombre-fixe">${esc(e.code_postal || '—')}</b></li></ul>`;
+  const bulle = bulleI(['En diffusion partielle, le répertoire Sirene ne diffuse que la commune et le code d’activité de l’établissement : sa voie, son complément et son code postal se tapent, le code postal dans le territoire de sa commune.', 'Sa commune ne change qu’avec son SIRET : un déménagement dans une autre commune passe par un changement de SIRET.'], { libelle: 'diffusion partielle' });
+  return `<section class="carte" aria-labelledby="titre-sirene"><div class="carte__tete"><div><div class="carte__titre">${hi('office', 20)}<h2 class="titre-nu" id="titre-sirene">Répertoire Sirene</h2>${bulle}</div><p class="carte__sous-titre">${hi('check', 14)}Vérifié le ${fd((e.etablissement_verifie_le || '').slice(0, 10))}</p></div>${modifiable ? pastille('info', 'Diffusion partielle') : `<span class="marque-verrou">${hi('padlock', 14)}Lecture seule</span>`}</div>
+    <ul class="liste-donnees"><li><span>SIRET</span><b class="nombre-fixe">${siretEnClair(e.siret)}</b></li><li><span>Commune</span><b>${esc(e.ville)}</b></li><li><span>Code de commune</span><b class="nombre-fixe">${esc(e.code_commune || '—')}</b></li><li><span>Territoire</span><b>${pastille('info', territoireDe(e), { icone: 'pin' })}</b></li><li><span>Code d’activité</span><b>${codeDActiviteM1(e.code_activite, e.nomenclature_activite)}</b></li></ul>${adresse}</section>`;
 }
 /** Le compteur « N cochées » suit les cases : un geste d'affichage, jamais le serveur. */
 CH.m1compteactivites = affichage(el => {
@@ -32923,6 +33174,14 @@ F.m1modifier = ecrit('etablissement.modifier', f => {
   const donnees = { etablissement: e.uuid };
   [['nom', 'nom'], ['code', 'code'], ['email', 'email'], ['telephone', 'telephone']].forEach(([champ, nom]) => { if (fval(f, nom) !== (e[champ] || '')) donnees[champ] = fval(f, nom); });
   return { donnees, alerte: 'alerte-modifier' };
+});
+/** L'adresse tapée d'un établissement en diffusion partielle : seuls les champs changés partent au serveur. */
+F.m1adresse = ecrit('etablissement.modifier', f => {
+  const e = Lire.parUuid('etablissements', fval(f, 'uuid'));
+  if (e === null) throw new ErreurTechnique('fiche : établissement absent de la portée', { motif: 'ecran' });
+  const donnees = { etablissement: e.uuid };
+  ['adresse', 'complement_adresse', 'code_postal'].forEach(champ => { if (fval(f, champ) !== (e[champ] || '')) donnees[champ] = fval(f, champ); });
+  return { donnees, alerte: 'alerte-adresse' };
 });
 let activitesEnAttente = null;
 F.m1activites = ecrit('etablissement.activites', f => {
@@ -32970,7 +33229,8 @@ F.m1rouvrir = ecrit('etablissement.rouvrir', f => ({ donnees: { etablissement: f
 
 /* ------------------------------------------------------------------ la création en quatre étapes */
 const ETAPES_M1 = Object.freeze([['Répertoire Sirene', 'Choisir l’établissement'], ['Activités', 'Ce qu’il fait'], ['Votre vente', 'Je vends moi-même ici'], ['Récapitulatif', 'Vérifier et créer']]);
-const assistantNeuf = () => ({ etape: 1, choix: '', nic: '', manuel: false, saisie: { nic: '', adr: '' }, nom: '', code: '', email: '', activites: null, vend: false, refus: '' });
+const SAISIE_VIDE_M1 = Object.freeze({ nic: '', adr: '', cpl: '', cp: '' });
+const assistantNeuf = () => ({ etape: 1, choix: '', nic: '', manuel: false, saisie: { ...SAISIE_VIDE_M1 }, nom: '', code: '', email: '', activites: null, vend: false, refus: '' });
 let ASSISTANT = assistantNeuf();
 const PREFIXES_DE_CODE_POSTAL = Object.freeze([['97150', 'saint_martin'], ['97133', 'saint_barthelemy'], ['975', 'saint_pierre_et_miquelon'], ['971', 'guadeloupe'], ['972', 'martinique'], ['973', 'guyane'], ['974', 'reunion'], ['976', 'mayotte']]);
 const PREFIXES_DE_COMMUNE = Object.freeze([['97801', 'saint_martin'], ['97701', 'saint_barthelemy'], ['975', 'saint_pierre_et_miquelon'], ['971', 'guadeloupe'], ['972', 'martinique'], ['973', 'guyane'], ['974', 'reunion'], ['976', 'mayotte']]);
@@ -32998,10 +33258,10 @@ const libelleDuTerritoireM1 = e => (e.saisie ? 'Lu au répertoire Sirene à la c
 const proposerLeNom = e => (e.ens ? e.ens.toLowerCase().replace(/(^|[\s-])\S/g, c => c.toUpperCase()) : '');
 const sansAccentsM1 = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '');
 /**
- * L'adresse d'une entrée sur une ligne. Celle d'un NIC saisi est la voie tapée, facultative : sa commune se lit au
- * répertoire à la création.
+ * L'adresse d'une entrée sur une ligne. Celle d'un NIC saisi est la voie, le complément et le code postal tapés,
+ * facultatifs : sa commune se lit au répertoire à la création.
  */
-const adresseDeLEntree = e => (e.saisie ? [e.adr, 'commune lue au répertoire Sirene à la création'] : [e.adr, [e.cp, e.ville].filter(Boolean).join(' ')]).filter(Boolean).join(', ');
+const adresseDeLEntree = e => (e.saisie ? [e.adr, e.cp, 'commune lue au répertoire Sirene à la création'] : [e.adr, [e.cp, e.ville].filter(Boolean).join(' ')]).filter(Boolean).join(', ');
 function activitesProposees(ape) {
   const a = String(ape || '');
   if (a.startsWith('55')) return ['hebergement'];
@@ -33013,12 +33273,13 @@ function activitesProposees(ape) {
 }
 /**
  * Les établissements du répertoire Sirene que l'assistant propose : les établissements actifs du SIREN de la société
- * (Services.insee), diffusés (un établissement en diffusion partielle se crée par son NIC saisi à la main), qui ne sont
- * pas encore dans la société.
+ * de la session (Services.insee.etablissements(), sans argument : la façade lit elle-même la société de la session, et
+ * ne rend rien à qui ne crée pas d'établissement), diffusés (un établissement en diffusion partielle se crée par son NIC
+ * saisi à la main), qui ne sont pas encore dans la société.
  */
 function repertoireDeLaSociete() {
-  const soc = Lire.parUuid('societes', qui().societe), pris = new Set(etablissementsDeLaPorteeM1().map(x => x.siret));
-  return Services.insee.etablissements(String(soc.siren)).filter(x => !x.diffusion_partielle && !pris.has(x.siret)).map(x => ({
+  const pris = new Set(etablissementsDeLaPorteeM1().map(x => x.siret));
+  return Services.insee.etablissements().filter(x => !x.diffusion_partielle && !pris.has(x.siret)).map(x => ({
     nic: x.siret.slice(9), ens: x.enseigne || '', adr: [x.adresse, x.complement_adresse].filter(Boolean).join(', '), cp: x.code_postal || '', ville: x.ville || '',
     commune: x.code_commune || '', ape: x.code_activite || '', nomenclature: x.nomenclature_activite, saisie: false,
   }));
@@ -33027,14 +33288,15 @@ function repertoireDeLaSociete() {
 const carteNomEtCodeM1 = A_ => `<section class="carte" aria-labelledby="titre-nom"><div class="carte__titre">${hi('store', 20)}<h2 class="titre-nu" id="titre-nom">Nom et code</h2></div><div class="champs"><div class="champ"><label class="champ__libelle" for="champ-nom">Nom</label><input class="champ__saisie" id="champ-nom" name="nom" value="${esc(A_.nom)}" data-i="m1nomcode"></div><div class="champ"><div class="champ__libelle"><label for="champ-code">Code</label>${bulleI('Court et unique dans la société. Il entre dans tous les numéros de l’établissement et ne change plus dès son premier document.', { gauche: true, libelle: 'code' })}</div><input class="champ__saisie champ__saisie--code nombre-fixe" id="champ-code" name="code" value="${esc(A_.code)}" maxlength="10" data-i="m1nomcode"></div><div class="champ champ--large"><span class="apercu-numero">Ses numéros <span class="apercu-numero__valeur nombre-fixe">FAC-<b id="apercu-code-fac">${esc(A_.code || '…')}</b>-2027-000001</span><span class="apercu-numero__valeur nombre-fixe">TK-<b id="apercu-code-tk">${esc(A_.code || '…')}</b>-2027-000001</span></span></div><div class="champ champ--large"><label class="champ__libelle" for="champ-email">E-mail <span class="champ__facultatif">facultatif</span></label><input class="champ__saisie" id="champ-email" name="email" type="email" value="${esc(A_.email)}" data-i="m1nomcode"></div></div></section>`;
 /** L'établissement choisi : une entrée du répertoire, ou celui dont on saisit le NIC (« Saisir un NIC »), que le serveur lit au répertoire à la création. */
 function entreeChoisie() {
-  if (ASSISTANT.manuel) { const s = ASSISTANT.saisie; return { nic: s.nic, ens: '', adr: s.adr, cp: '', ville: '', commune: '', ape: '', nomenclature: null, saisie: true }; }
+  if (ASSISTANT.manuel) { const s = ASSISTANT.saisie; return { nic: s.nic, ens: '', adr: [s.adr, s.cpl].filter(Boolean).join(', '), cp: s.cp, ville: '', commune: '', ape: '', nomenclature: null, saisie: true }; }
   return repertoireDeLaSociete().find(x => x.nic === ASSISTANT.nic) || null;
 }
 /**
- * Les champs d'un établissement absent de la liste : son NIC, lu au répertoire Sirene à la création, et la voie de son
- * adresse, que le répertoire ne diffuse pas pour un établissement en diffusion partielle (sa commune, il la donne).
+ * Les champs d'un établissement absent de la liste : son NIC, lu au répertoire Sirene à la création, et la voie, le
+ * complément et le code postal de son adresse, que le répertoire ne diffuse pas pour un établissement en diffusion
+ * partielle (sa commune, il la donne ; le code postal se tape dans son territoire).
  */
-const carteDeLaSaisieM1 = s => `<section class="carte" aria-labelledby="titre-saisie"><div class="carte__titre">${hi('pave', 20)}<h2 class="titre-nu" id="titre-saisie">Établissement absent de la liste</h2>${bulleI(['Son SIRET est votre SIREN suivi de son NIC à cinq chiffres. Il est lu au répertoire Sirene de l’INSEE à la création : un SIRET inconnu ou fermé au répertoire est refusé.', 'En diffusion partielle, le répertoire ne donne que sa commune : tapez son adresse. Sinon, laissez-la vide : PILIQI prend celle du répertoire.'], { libelle: 'établissement absent de la liste' })}</div><div class="champs"><div class="champ"><label class="champ__libelle" for="champ-nic">NIC</label><input class="champ__saisie nombre-fixe" id="champ-nic" name="nic_saisi" value="${esc(s.nic)}" inputmode="numeric" maxlength="5" data-i="m1saisie"></div><div class="champ champ--large"><label class="champ__libelle" for="champ-adr">Adresse <span class="champ__facultatif">en diffusion partielle seulement</span></label><input class="champ__saisie" id="champ-adr" name="adr_saisie" value="${esc(s.adr)}" data-i="m1saisie"></div></div></section>`;
+const carteDeLaSaisieM1 = s => `<section class="carte" aria-labelledby="titre-saisie"><div class="carte__titre">${hi('pave', 20)}<h2 class="titre-nu" id="titre-saisie">Établissement absent de la liste</h2>${bulleI(['Son SIRET est votre SIREN suivi de son NIC à cinq chiffres. Il est lu au répertoire Sirene de l’INSEE à la création : un SIRET inconnu ou fermé au répertoire est refusé.', 'En diffusion partielle, le répertoire ne donne que sa commune : tapez sa voie, son complément et son code postal, le code postal dans le territoire de sa commune. Sinon, laissez-les vides : PILIQI prend l’adresse du répertoire.'], { libelle: 'établissement absent de la liste' })}</div><div class="champs"><div class="champ"><label class="champ__libelle" for="champ-nic">NIC</label><input class="champ__saisie nombre-fixe" id="champ-nic" name="nic_saisi" value="${esc(s.nic)}" inputmode="numeric" maxlength="5" data-i="m1saisie"></div><div class="champ champ--large"><label class="champ__libelle" for="champ-adr">Voie <span class="champ__facultatif">en diffusion partielle seulement</span></label><input class="champ__saisie" id="champ-adr" name="adr_saisie" value="${esc(s.adr)}" maxlength="255" data-i="m1saisie"></div><div class="champ"><label class="champ__libelle" for="champ-cpl">Complément <span class="champ__facultatif">en diffusion partielle seulement</span></label><input class="champ__saisie" id="champ-cpl" name="cpl_saisi" value="${esc(s.cpl)}" maxlength="255" data-i="m1saisie"></div><div class="champ"><label class="champ__libelle" for="champ-cp">Code postal <span class="champ__facultatif">en diffusion partielle seulement</span></label><input class="champ__saisie nombre-fixe" id="champ-cp" name="cp_saisi" value="${esc(s.cp)}" inputmode="numeric" maxlength="5" data-i="m1saisie"></div></div></section>`;
 const siretDeLEntree = nic => String(Lire.parUuid('societes', qui().societe).siren) + nic;
 
 function pgEtabNew() {
@@ -33077,7 +33339,7 @@ function lireLAssistant() {
   const f = document.getElementById('f-m1assistant'); if (!f) return;
   const d = new FormData(f);
   if (ASSISTANT.etape === 1 && d.has('nom')) { ASSISTANT.nom = fval(d, 'nom'); ASSISTANT.code = fval(d, 'code'); ASSISTANT.email = fval(d, 'email'); }
-  if (ASSISTANT.etape === 1 && ASSISTANT.manuel && d.has('nic_saisi')) ASSISTANT.saisie = { nic: fval(d, 'nic_saisi'), adr: fval(d, 'adr_saisie') };
+  if (ASSISTANT.etape === 1 && ASSISTANT.manuel && d.has('nic_saisi')) ASSISTANT.saisie = { nic: fval(d, 'nic_saisi'), adr: fval(d, 'adr_saisie'), cpl: fval(d, 'cpl_saisi'), cp: fval(d, 'cp_saisi') };
   if (ASSISTANT.etape === 2) ASSISTANT.activites = fall(d, 'activites');
   if (ASSISTANT.etape === 3) { ASSISTANT.vend = d.has('vend'); ASSISTANT.mdp = fval(d, 'mdp'); }
 }
@@ -33085,7 +33347,7 @@ A.m1nouveau = affichage(() => { ASSISTANT = assistantNeuf(); go({ v: 'soc', t: '
 CH.m1sirene = affichage(el => {
   lireLAssistant();
   if (el.value === 'saisie') {
-    Object.assign(ASSISTANT, { manuel: true, nic: '', saisie: { nic: '', adr: '' }, nom: '', code: '', email: '', activites: null });
+    Object.assign(ASSISTANT, { manuel: true, nic: '', saisie: { ...SAISIE_VIDE_M1 }, nom: '', code: '', email: '', activites: null });
     render();
     return;
   }
@@ -33119,9 +33381,9 @@ A.m1creer = ecrit('etablissement.creer', () => {
   const e = entreeChoisie();
   if (e === null) throw new ErreurTechnique('création : aucun établissement choisi', { motif: 'ecran' });
   const activites = Object.fromEntries(ACTIVITES_M1.map(a => [a.cle, (ASSISTANT.activites || []).includes(a.cle)]));
-  /* Le serveur lit le SIRET au répertoire Sirene : l'écran n'envoie ni l'adresse, ni la commune, ni le code postal, ni le territoire, ni le code d'activité, seulement la voie tapée d'un NIC saisi. */
+  /* Le serveur lit le SIRET au répertoire Sirene : l'écran n'envoie ni la commune, ni la ville, ni le territoire, ni le code d'activité, ni rien du répertoire ; seulement, pour un NIC saisi, la voie, le complément et le code postal tapés, que le serveur refuse hors de la diffusion partielle. */
   const donnees = { nom: ASSISTANT.nom, code: ASSISTANT.code, siret: siretDeLEntree(e.nic), activites, proprietaire_vend: ASSISTANT.vend };
-  if (e.saisie && e.adr) donnees.adresse = e.adr;
+  if (e.saisie) [['adresse', 'adr'], ['complement_adresse', 'cpl'], ['code_postal', 'cp']].forEach(([champ, cle]) => { if (ASSISTANT.saisie[cle]) donnees[champ] = ASSISTANT.saisie[cle]; });
   if (ASSISTANT.email) donnees.email = ASSISTANT.email;
   if (ASSISTANT.vend) donnees.mot_de_passe = ASSISTANT.mdp;
   return { donnees, alerte: 'alerte-assistant', apres: reponse => { const nouveau = Lire.ici('etablissements').find(x => x.code === ASSISTANT.code.toUpperCase()); (reponse.resultat.avertissements || []).forEach(a => fiNotify(esc(Messages.texte(a.cle_message, a.parametres)), 'warning')); ASSISTANT = assistantNeuf(); go({ v: 'soc', t: 'etabs', x: nouveau ? nouveau.uuid : null }); } };
@@ -33384,7 +33646,7 @@ function pgComptes() {
       <div class="carte-membre__pied">${boutonM1('Fiche', { petit: 1, a: 'go', data: { r: JSON.stringify({ v: 'soc', t: 'roles', x: c.uuid }) }, apres: 'arrowr' })}</div></article>`;
   }).join('');
   const bouton = (k, lib, n) => `<button type="button" class="filtre${k === 'tout' ? ' filtre--actif' : ''}" aria-pressed="${k === 'tout'}" data-a="m1filtreequipe" data-filtre="${k}">${k === 'surveille' ? '<span class="filtre__point filtre__point--attention"></span>' : ''}${lib} <span class="filtre__nombre">${n}</span></button>`;
-  return pageM1(enteteM1('Comptes', { titreBulle: 'Les comptes de la société que votre portée vous montre. Un compte garde son identifiant de 8 chiffres et son historique quand son rôle change.', sousTitre: `${esc(nomDeLaSociete(soc))} · ${lignes.length} comptes`, actions: `<label class="champ-recherche">${hi('search', 18)}<input type="search" placeholder="Nom, rôle ou identifiant" aria-label="Rechercher un compte" data-i="m1cherche"></label>${prop ? boutonM1('Créer un administrateur', { ton: 'principal', icone: 'plus', a: 'm1adminnew' }) : ''}` })
+  return pageM1(enteteM1('Comptes', { titreBulle: 'Les comptes de la société que votre portée vous montre. Un compte garde son identifiant de 8 chiffres et son historique quand son rôle change.', sousTitre: `${esc(nomDeLaSociete(soc))} · ${lignes.length} comptes`, actions: `<label class="champ-recherche">${hi('search', 18)}<input type="search" placeholder="Nom, rôle ou identifiant" aria-label="Rechercher un compte" data-i="m1cherche"></label>${Autorisations.gestesDeLaSociete().includes('administrateur.creer') ? boutonM1('Créer un administrateur', { ton: 'principal', icone: 'plus', a: 'm1adminnew' }) : ''}` })
     + `<div class="barre-outils"><div class="filtres" role="group" aria-label="Filtrer les comptes">${filtres.map(([k, l, n]) => bouton(k, l, n)).join('')}</div></div><section class="grille-membres" aria-label="Comptes de la société">${cartes}</section>`);
 }
 function pgMembre(d, r) {
@@ -33400,7 +33662,8 @@ function pgMembre(d, r) {
     + `<section class="carte" aria-labelledby="titre-compte"><div class="carte__titre">${hi('user', 20)}<h2 class="titre-nu" id="titre-compte">Le compte</h2></div>${zoneDAlerte('alerte-compte')}<ul class="liste-donnees">${ligne('Nom', esc(c.name))}${ligne('Identifiant de connexion', ligneDeLIdentifiant)}${ligne('Rôle', esc(role.libelle))}${ligne('Établissements', esc(etablissementsDuCompte(c, affectations, etabs)))}${ligne('Statut', esc(lib))}${ligne('Connexion', esc(connexionEnClair(c.derniere_connexion_le)))}${prop ? ligne('Mot de passe', c.mot_de_passe_est_l_identifiant === true ? 'Encore son identifiant' : 'Choisi par la personne') : ''}${c.email ? ligne('E-mail', esc(c.email)) : ''}</ul></section>`
     + (e && (role.cle === 'vendeur' || role.cle === 'observateur' || role.cle === 'responsable') ? `<p class="carte__pied">${boutonM1('Équipe de l’établissement', { a: 'm1equipe', data: { uuid: e.uuid }, apres: 'arrowr' })}</p>` : ''));
 }
-/* « Créer un administrateur » : le propriétaire seul ; l'accès à tous les établissements ou à une sélection. */
+/* « Créer un administrateur » : montré par la garde de la société (Autorisations.gestesDeLaSociete(), le propriétaire
+   seul, dans une société de type entreprise) ; l'accès à tous les établissements ou à une sélection. */
 A.m1adminnew = affichage(() => {
   const etabs = [...Lire.ici('etablissements')].sort((x, y) => x.code.localeCompare(y.code));
   fenetreSimple({ compte: '', etab: '', jeton: nouveauJeton(), titre: 'Créer un administrateur', sousTitre: 'Accès à la société', ton: 'ok', icone: 'users', formulaire: 'm1adminnew', bouton: 'Créer l’administrateur',

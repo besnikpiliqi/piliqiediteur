@@ -1,0 +1,54 @@
+# `mouvements_stock`
+
+- Partie : [7 · Achats et stock](partie-07-achats-et-stock.md)
+- Niveau : Établissement
+- Nom dans le code existant : `mouvements_stock`
+- Migration existante : `database/migrations/2026_10_02_200004_create_mouvements_stock_table.php`
+- État : à changer
+- Ce qui change : coût en dix-millièmes d'euro ; une seule entrée par objet du livre (RG-OCC-01) ; nouvelle garde d'auteur
+- Voir aussi : [Du livre au stock : facture d'achat, lot et produit](partie-08-livre-de-police.md) ; [Revue des tables qui ouvraient les établissements au cabinet et à l'expert-comptable](partie-03-cabinet-et-dossiers.md)
+
+## Description
+
+- Ancien nom : `mouvements_stock`
+- Niveau : Établissement · portée `ETABLISSEMENT`
+- Modèle et scope : MouvementStock · BelongsToEtablissement
+- État : à changer : coût en dix-millièmes d'euro ; une seule entrée par objet du livre (RG-OCC-01) ; nouvelle garde d'auteur
+
+| Colonne | Type | Nul | Défaut | Rôle |
+| --- | --- | --- | --- | --- |
+| `id` | bigint identité | non | — | clé primaire |
+| `etablissement_id` | bigint | non | — |  |
+| `societe_id` | bigint | non | — | société de son établissement, que tient la clé (societe_id, etablissement_id) : elle lie chaque compte cité à cette société |
+| `produit_id` | bigint | non | — |  |
+| `type` | varchar(30) | non | — |  |
+| `quantite` | integer | non | — |  |
+| `cout_unitaire_ht` | bigint | oui | — | dix-millièmes d'euro ; était decimal(14,4) |
+| `source_type` | varchar(255) | oui | — | référence polymorphe |
+| `source_id` | bigint | oui | — | référence polymorphe |
+| `objet_rachete_id` | bigint | oui | — | pour l'entrée d'un objet inscrit au livre : son objet |
+| `survenu_le` | timestamptz | non | — |  |
+| `cree_par` | bigint | oui | — |  |
+| `cree_par_nom` | varchar(255) | oui | — |  |
+| `note` | text | oui | — |  |
+| `created_at` | timestamptz | non | — |  |
+
+- Unicités : 
+  - (objet_rachete_id)
+- Clés étrangères : 
+  - (societe_id, etablissement_id) → etablissements (societe_id, id)
+  - (societe_id, cree_par) → users (societe_id, id)
+  - (etablissement_id, produit_id) → produits (etablissement_id, id)
+  - (etablissement_id, objet_rachete_id) → objets_rachetes (etablissement_id, id)
+- Contraintes : aucune
+- Déclencheurs : 
+  - `mouvements_stock_achat_coherent`
+  - `mouvements_stock_ajout_seul_delete`
+  - `mouvements_stock_ajout_seul_truncate`
+  - `mouvements_stock_ajout_seul_update`
+  - `mouvements_stock_auteur_du_document`
+  - `mouvements_stock_compte`
+  - `mouvements_stock_justifies`
+  - `mouvements_stock_auteur_de_l_etablissement`
+- Décision du 7 décembre 2026 : mouvements_stock_auteur_de_l_etablissement refuse un auteur qui n'est pas un compte de la société de l'établissement, ou qui est un collaborateur d'un cabinet ou un expert-comptable déclaré ; elle remplace etablissements_ouverts_a_l_expert_comptable, qui laissait un comptable écrire dans un établissement ouvert.
+- source_type et source_id désignent le document de l'établissement qui justifie le mouvement : facture d'achat validée, inventaire d'ouverture, vente, avoir, avoir fournisseur, mention de correction du livre (S47) ; mouvements_stock_justifies le vérifie.

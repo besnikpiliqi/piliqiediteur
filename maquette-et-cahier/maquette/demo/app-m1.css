@@ -546,10 +546,16 @@ body{--m1-accent-texte:var(--p700); --m1-accent-fond:var(--p50); --m1-accent-tra
 .recapitulatif{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
 
 /* ------------------------------------------------------------------ 26. voile, fenêtre et panneau latéral */
-#app:has(>.voile){position:relative}
-.voile{position:absolute;z-index:70;top:0;left:0;right:0;min-height:100%;display:flex;background:rgba(15,23,42,.5)}
-.voile--centre{justify-content:center;align-items:flex-start;padding:120px 16px 48px}
+/* Une fenêtre ouverte reste fixe à l'écran : le voile est fixé, seul son contenu défile, et la page derrière ne bouge pas
+   tant que #modal contient un voile ou une fenêtre (.ov) ; la place de sa barre de défilement est gardée pendant ce
+   temps, la page ne se décale pas, et la bande qu'elle laisse prend la teinte du voile. */
+html:has(#modal .voile){--teinte-du-voile:rgba(15,23,42,.5)}
+html:has(#modal .ov){--teinte-du-voile:rgba(8,14,12,.5)}
+html:has(#modal .voile,#modal .ov){overflow:hidden;scrollbar-gutter:stable;background:linear-gradient(var(--teinte-du-voile),var(--teinte-du-voile)),var(--bg)}
+.voile{position:fixed;inset:0;z-index:70;display:flex;background:rgba(15,23,42,.5);overscroll-behavior:contain}
+.voile--centre{justify-content:center;align-items:flex-start;padding:120px 16px 48px;overflow-y:auto}
 .voile--droite{justify-content:flex-end;align-items:stretch}
+.voile--droite .panneau-lateral{height:100%;height:100dvh;min-height:0}
 .bouton-fermer{display:inline-grid;place-items:center;width:36px;height:36px;flex:none;border:0;border-radius:10px;background:transparent;color:var(--tx2);cursor:pointer}
 .bouton-fermer:hover{background:var(--m1-fond-gris);color:var(--tx)}
 .bouton-fermer:focus-visible{outline:2px solid var(--p500);outline-offset:2px}
@@ -567,7 +573,7 @@ body{--m1-accent-texte:var(--p700); --m1-accent-fond:var(--p50); --m1-accent-tra
 .panneau-lateral__titres{flex:1;min-width:0;display:grid;gap:4px}
 .panneau-lateral__surtitre{margin:0;font-size:12.5px;line-height:18px;font-weight:600;color:var(--tx2)}
 .panneau-lateral__nom{margin:0;font-size:20px;line-height:26px;font-weight:700;letter-spacing:-.015em;color:var(--tx)}
-.panneau-lateral__corps{flex:1;display:grid;align-content:start;gap:16px;padding:20px 24px 28px}
+.panneau-lateral__corps{flex:1;margin:0;display:grid;grid-auto-rows:max-content;align-content:start;gap:16px;padding:20px 24px 28px;min-height:0;overflow-y:auto;overscroll-behavior:contain}
 .panneau-lateral__pied{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:16px 24px;background:var(--sf);border-top:1px solid var(--m1-trait)}
 .panneau-lateral__pied .bouton--discret{margin-right:auto}
 
@@ -626,9 +632,11 @@ body{--m1-accent-texte:var(--p700); --m1-accent-fond:var(--p50); --m1-accent-tra
 /* ------------------------------------------------------------------ 29. mode sombre du voile */
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]) .voile{background:rgba(0,0,0,.66)}
+  html:not([data-theme="light"]):has(#modal .voile){--teinte-du-voile:rgba(0,0,0,.66)}
   :root:not([data-theme="light"]) .panneau-lateral{box-shadow:-24px 0 48px -24px rgba(0,0,0,.9),0 0 0 1px var(--ring2)}
 }
 :root[data-theme="dark"] .voile{background:rgba(0,0,0,.66)}
+html[data-theme="dark"]:has(#modal .voile){--teinte-du-voile:rgba(0,0,0,.66)}
 :root[data-theme="dark"] .panneau-lateral{box-shadow:-24px 0 48px -24px rgba(0,0,0,.9),0 0 0 1px var(--ring2)}
 
 /* ------------------------------------------------------------------ 30. largeurs des écrans du temps 2 */

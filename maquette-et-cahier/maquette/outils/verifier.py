@@ -1,4 +1,6 @@
-"""Les contrôles de chaque construction de la maquette (plan, 1.16 : C1 à C16).
+"""Les contrôles de chaque construction de la maquette (plan, 1.16 : C0 à C18 ; C17, la reprise du code existant,
+cahier/8-reprise-du-code-existant/ ; C18, l'état des lieux des tests existants de PILIQI,
+cahier/7-tests-de-piliqi/tests-existants/0-index.md).
 
 build.py appelle verifier.verifier() avant d'écrire la page ; chaque contrôle rend la liste de ses échecs, chacun un
 message qui dit quoi corriger. Les contrôles qui lisent la page chargée (tables, moteur, messages, gestes, référentiels,
@@ -93,6 +95,8 @@ def chemins(maquette):
         'regle': maquette.parent.parent / '.claude' / 'rules' / 'isolation-et-lectures.md',
         'regles': maquette.parent.parent / '.claude' / 'rules',
         'claude': maquette.parent.parent / 'CLAUDE.md',
+        'depot': maquette.resolve().parent.parent,
+        'tests': maquette.parent.parent / 'tests',
     }
 
 
@@ -273,7 +277,7 @@ def c0_fichiers_de_la_page(c):
 
 
 def c1_schema(c):
-    message = generer_schema.controle_c1(c['cahier'] / '2-base-de-donnees.md', c['base'] / 'schema.js')
+    message = generer_schema.controle_c1(c['cahier'] / '2-base-de-donnees', c['base'] / 'schema.js')
     return [f'C1 : {message}'] if message else []
 
 
@@ -1145,11 +1149,11 @@ def c13_numeros(c):
 def c14_referentiels(c):
     echecs = []
     lignes_de_la_page = introspection(c)['referentiels']
-    texte = lire(c['cahier'] / '2-base-de-donnees.md')
+    fichiers = generer_schema.lire_dossier(c['cahier'] / '2-base-de-donnees')
     for table, lignes in sorted(lignes_de_la_page.items()):
-        attendues = generer_schema.lignes_du_referentiel(texte, table)
+        attendues = generer_schema.lignes_du_referentiel(fichiers, table)
         if json.dumps(attendues, sort_keys=True, ensure_ascii=False) != json.dumps(lignes, sort_keys=True, ensure_ascii=False):
-            echecs.append(f'C14 : les lignes de {table} dans base/referentiels.js ne sont pas la liste « - Lignes : » de cahier/2 ; relire les deux (la liste de cahier/2 fait foi)')
+            echecs.append(f'C14 : les lignes de {table} dans base/referentiels.js ne sont pas la liste « - Lignes : » du fichier {table}.md de cahier/2-base-de-donnees ; relire les deux (la liste du fichier de la table fait foi)')
     return echecs
 
 
@@ -1168,8 +1172,408 @@ def c16_cahier_des_tests(c):
     return echecs
 
 
+# ---------------------------------------------------------------------------------------------------------------------
+# C17 : la reprise du code existant (cahier/8-reprise-du-code-existant/, décision de l'éditeur du 08/12/2026).
+# ---------------------------------------------------------------------------------------------------------------------
+
+REPRISE = '8-reprise-du-code-existant'
+INDEX_DE_LA_REPRISE = '0-index.md'
+HORS_DE_LA_REPRISE = ('maquette-et-cahier/', '.claude/', 'notes/')
+FICHIERS_HORS_DE_LA_REPRISE = ('CLAUDE.md',)
+LIGNE_DE_LA_REPRISE = re.compile(r'^\| `([^`]+)` \| ')
+
+
+def liste_de_reference(depot):
+    """La liste de référence de cahier/8 : les fichiers que git suit à la racine du dépôt, hors maquette-et-cahier/,
+    .claude/, notes/ et CLAUDE.md. Git absent ou dossier hors d'un dépôt : RuntimeError, que verifier() rend en échec."""
+    try:
+        sortie = subprocess.run(['git', '-C', str(depot), 'ls-files', '-z'], capture_output=True, check=True).stdout
+    except (OSError, subprocess.CalledProcessError) as erreur:
+        raise RuntimeError(f'C17 : la liste de référence de cahier/{REPRISE}/ se lit par « git ls-files » à la racine du dépôt ({depot}), qui a échoué : {erreur}') from erreur
+    return sorted(f for f in sortie.decode('utf-8').split('\0')
+                  if f and not f.startswith(HORS_DE_LA_REPRISE) and f not in FICHIERS_HORS_DE_LA_REPRISE)
+
+
+def lignes_de_la_reprise(dossier):
+    """Chaque fichier cité en première colonne d'un tableau de cahier/8 (hors 0-index.md) : {fichier: [« partie.md, ligne N »]}."""
+    cites = {}
+    for partie in sorted(pathlib.Path(dossier).glob('*.md')):
+        if partie.name == INDEX_DE_LA_REPRISE:
+            continue
+        for numero, ligne in enumerate(lire(partie).splitlines(), 1):
+            trouve = LIGNE_DE_LA_REPRISE.match(ligne)
+            if trouve:
+                cites.setdefault(trouve.group(1), []).append(f'{partie.name}, ligne {numero}')
+    return cites
+
+
+def controler_la_reprise(liste, dossier, depot):
+    """C17 sur une liste de référence et un dossier de cahier/8 : chaque fichier de la liste y a exactement une ligne,
+    et chaque fichier cité est un fichier de la liste, présent dans le dépôt."""
+    dossier = pathlib.Path(dossier)
+    if not dossier.is_dir():
+        return [f'C17 : cahier/{REPRISE}/ absent ; chaque fichier du code existant y a sa ligne (décision de l\'éditeur du 08/12/2026)']
+    cites = lignes_de_la_reprise(dossier)
+    reference = set(liste)
+    echecs = []
+    for fichier in liste:
+        lieux = cites.get(fichier, [])
+        if not lieux:
+            echecs.append(f'C17 : `{fichier}` absent de cahier/{REPRISE}/ ; lui écrire sa ligne (sort, lot, ce qui change) dans la partie de son dossier')
+        elif len(lieux) > 1:
+            echecs.append(f'C17 : `{fichier}` cité {len(lieux)} fois dans cahier/{REPRISE}/ ({" ; ".join(lieux)}) ; une seule ligne par fichier')
+    for fichier, lieux in sorted(cites.items()):
+        if fichier not in reference:
+            echecs.append(f'C17 : `{fichier}`, cité dans cahier/{REPRISE}/ ({" ; ".join(lieux)}), n\'est pas un fichier du dépôt hors maquette-et-cahier/, .claude/, notes/ et CLAUDE.md ; corriger son chemin ou retirer sa ligne')
+        elif not (pathlib.Path(depot) / fichier).is_file():
+            echecs.append(f'C17 : `{fichier}`, cité dans cahier/{REPRISE}/ ({" ; ".join(lieux)}), n\'existe plus dans la copie de travail')
+    return echecs
+
+
+def c17_reprise_du_code_existant(c):
+    """C17 : chaque fichier de la liste de référence figure exactement une fois dans cahier/8, et chaque fichier cité
+    existe (cahier/8-reprise-du-code-existant/0-index.md, « Méthode »)."""
+    return controler_la_reprise(liste_de_reference(c['depot']), c['cahier'] / REPRISE, c['depot'])
+
+
+# ---------------------------------------------------------------------------------------------------------------------
+# C18 : les tests du PILIQI existant (tests/ à la racine du dépôt) et leur état des lieux,
+# cahier/7-tests-de-piliqi/tests-existants/ (0-index.md de ce dossier).
+# ---------------------------------------------------------------------------------------------------------------------
+
+TESTS_EXISTANTS = 'tests-existants'
+INDEX_DES_TESTS_EXISTANTS = '0-index.md'
+SORTS_DES_TESTS_EXISTANTS = ('garder', 'adapter', 'remplacer', 'retirer')
+MODULE_DES_TESTS_GENERAUX = 'tests généraux'
+DOSSIERS_DES_SUITES = ('Unit', 'Feature', 'Browser')
+SUFFIXE_DES_TESTS = 'Test.php'
+JETONS_PHP = re.compile(
+    r'(?P<heredoc><<<[ \t]*(?P<q>[\'"]?)(?P<id>[A-Za-z_]\w*)(?P=q)\r?\n(?:.*?\n)??[ \t]*(?P=id)(?!\w))'
+    r'|(?P<bloc>/\*.*?\*/)'
+    r'|(?P<ligne>(?://|#(?!\[))[^\n]*)'
+    r'|(?P<simple>\'(?:[^\'\\]|\\.)*\')'
+    r'|(?P<double>"(?:[^"\\]|\\.)*")'
+    r'|(?P<gabarit>`(?:[^`\\]|\\.)*`)',
+    re.S,
+)
+CLASSE_PHP = re.compile(r'(?<![\w$>:\\])((?:(?:abstract|final|readonly)\s+)*)(class|trait|interface|enum)\s+([A-Za-z_]\w*)([^{;]*)\{')
+FONCTION_PHP = re.compile(r'(?<![\w$>:\\])function\s*&?\s*([A-Za-z_]\w*)\s*\(')
+APPEL_PEST = re.compile(r'(?<![\w$>:\\])(test|it)\s*\(')
+NAMESPACE_PHP = re.compile(r'^\s*namespace\s+([\w\\]+)\s*;', re.M)
+IMPORT_PHP = re.compile(r'^\s*use\s+([\w\\]+)(?:\s+as\s+(\w+))?\s*;', re.M)
+CHAMP_D_UNE_ENTREE_EXISTANTE = re.compile(r'^- \*\*([^*]+)\*\*\s*:?\s*(.*)$')
+TITRE_D_UN_TEST_EXISTANT = re.compile(r'^## (?:`(?P<methode>[^`]+)`|« (?P<pest>.+) »)\s*$')
+
+
+def masquer_php(source):
+    """Le texte PHP où les commentaires et le contenu des chaînes sont mis à blanc (longueur et sauts de ligne gardés) :
+    les accolades, les parenthèses et les mots qui restent sont ceux du code."""
+    morceaux = []
+    position = 0
+    for m in JETONS_PHP.finditer(source):
+        morceaux.append(source[position:m.start()])
+        texte = m.group(0)
+        if m.group('bloc') is not None or m.group('ligne') is not None or m.group('heredoc') is not None:
+            morceaux.append(re.sub(r'[^\n]', ' ', texte))
+        else:
+            morceaux.append(texte[0] + re.sub(r'[^\n]', ' ', texte[1:-1]) + texte[-1])
+        position = m.end()
+    morceaux.append(source[position:])
+    return ''.join(morceaux)
+
+
+def accolades_php(masque):
+    """(positions, profondeurs après chacune, accolade fermante de chaque ouvrante)."""
+    positions, apres, fermantes, pile = [], [], {}, []
+    profondeur = 0
+    for m in re.finditer(r'[{}]', masque):
+        if m.group(0) == '{':
+            profondeur += 1
+            pile.append(m.start())
+        else:
+            profondeur -= 1
+            if pile:
+                fermantes[pile.pop()] = m.start()
+        positions.append(m.start())
+        apres.append(profondeur)
+    return positions, apres, fermantes
+
+
+def profondeur_php(accolades, position):
+    import bisect
+    positions, apres, _ = accolades
+    i = bisect.bisect_left(positions, position) - 1
+    return apres[i] if i >= 0 else 0
+
+
+def fermante_php(masque, ouvrante):
+    """La parenthèse (ou le crochet, l'accolade) qui ferme celle d'`ouvrante`, None si le texte s'arrête avant."""
+    paires = {'(': ')', '[': ']', '{': '}'}
+    pile = []
+    for i in range(ouvrante, len(masque)):
+        car = masque[i]
+        if car in paires:
+            pile.append(paires[car])
+        elif car in ')]}':
+            if not pile or pile[-1] != car:
+                return None
+            pile.pop()
+            if not pile:
+                return i
+    return None
+
+
+def chaine_php(source, position):
+    """La chaîne littérale qui commence à `position` (après des blancs), sans interpolation : sa valeur, ou None."""
+    m = re.compile(r'\s*(\'(?:[^\'\\]|\\.)*\'|"(?:[^"\\$]|\\.)*")\s*[,)]').match(source, position)
+    if not m:
+        return None
+    brut = m.group(1)
+    if brut[0] == "'":
+        return brut[1:-1].replace("\\'", "'").replace('\\\\', '\\')
+    return brut[1:-1].replace('\\"', '"').replace('\\$', '$').replace('\\\\', '\\')
+
+
+def structure_php(source):
+    """Le nom de l'espace, les imports, les classes (nom, sorte, abstraite, parent, méthodes) et les tests Pest de
+    premier niveau d'un fichier PHP de tests/."""
+    masque = masquer_php(source)
+    acc = accolades_php(masque)
+    espace = NAMESPACE_PHP.search(masque)
+    fichier = {'namespace': espace.group(1) if espace else '', 'imports': {}, 'classes': [], 'pest': []}
+    for m in IMPORT_PHP.finditer(masque):
+        if profondeur_php(acc, m.start()) == 0:
+            complet = m.group(1).lstrip('\\')
+            fichier['imports'][m.group(2) or complet.split('\\')[-1]] = complet
+    occupees = []
+    for m in CLASSE_PHP.finditer(masque):
+        if re.search(r'new\s*$', masque[max(0, m.start() - 10):m.start()]):
+            continue
+        ouvrante = m.end() - 1
+        fermante = acc[2].get(ouvrante)
+        if fermante is None:
+            continue
+        parent = re.search(r'\bextends\s+([\w\\]+)', m.group(4))
+        classe = {'nom': m.group(3), 'sorte': m.group(2), 'abstraite': 'abstract' in m.group(1).split(),
+                  'parent': parent.group(1) if parent else None, 'methodes': []}
+        niveau = profondeur_php(acc, ouvrante + 1)
+        for f in FONCTION_PHP.finditer(masque, ouvrante + 1, fermante):
+            if profondeur_php(acc, f.start()) != niveau:
+                continue
+            borne = max(masque.rfind(';', ouvrante, f.start()), masque.rfind('}', ouvrante, f.start()), masque.rfind('{', ouvrante, f.start()))
+            entete_masque = masque[borne + 1:f.start()]
+            entete = source[borne + 1:f.start()]
+            par = masque.index('(', f.end() - 1)
+            fin_par = fermante_php(masque, par)
+            k = fin_par + 1 if fin_par is not None else len(masque)
+            while k < len(masque) and masque[k] not in '{;':
+                k += 1
+            classe['methodes'].append({
+                'nom': f.group(1),
+                'ligne': source.count('\n', 0, f.start()) + 1,
+                'modificateurs': re.findall(r'\b(public|protected|private|static|abstract)\b', entete_masque),
+                'attribut_test': re.search(r'#\[\s*(?:[\w\\]*\\)?Test\s*[\](]', entete) is not None,
+                'corps': k < len(masque) and masque[k] == '{',
+            })
+        fichier['classes'].append(classe)
+        occupees.append((m.start(), fermante))
+    for m in APPEL_PEST.finditer(masque):
+        if profondeur_php(acc, m.start()) != 0 or any(a <= m.start() <= b for a, b in occupees):
+            continue
+        avant = masque[max(0, m.start() - 400):m.start()].rstrip()
+        if avant and avant[-1] not in ';{}' and not avant.endswith('<?php'):
+            continue
+        fichier['pest'].append({'nom': chaine_php(source, masque.index('(', m.start()) + 1), 'ligne': source.count('\n', 0, m.start()) + 1})
+    return fichier
+
+
+def nom_complet_php(nom, fichier):
+    nom = nom.lstrip('\\')
+    premier = nom.split('\\')[0]
+    if premier in fichier['imports']:
+        return fichier['imports'][premier] + nom[len(premier):]
+    return (fichier['namespace'] + '\\' + nom).lstrip('\\') if fichier['namespace'] else nom
+
+
+def tests_existants(dossier_tests):
+    """Chaque test que lance la suite de PILIQI, comme phpunit.xml la lance : dans tests/Unit, tests/Feature et
+    tests/Browser, les fichiers en Test.php ; PHPUnit : chaque méthode publique, non statique, avec un corps, d'une
+    classe non abstraite qui hérite de TestCase, dont le nom commence par test (ou marquée #[Test]) ; Pest : chaque
+    appel test( ou it( de premier niveau. Rend (tests, problèmes) : chaque test est (fichier depuis la racine du dépôt,
+    nom, ligne, sorte), un problème est un test Pest sans nom littéral."""
+    dossier_tests = pathlib.Path(dossier_tests)
+    structures = {}
+    classes = {}
+    for chemin in sorted(dossier_tests.rglob('*.php')):
+        relatif = 'tests/' + chemin.relative_to(dossier_tests).as_posix()
+        structure = structure_php(chemin.read_text(encoding='utf-8'))
+        structures[relatif] = structure
+        for classe in structure['classes']:
+            classes[nom_complet_php(classe['nom'], structure)] = (classe, structure)
+
+    def herite_de_testcase(classe, structure, vus=()):
+        parent = classe['parent']
+        if not parent:
+            return False
+        complet = nom_complet_php(parent, structure)
+        if complet in classes and complet not in vus:
+            return herite_de_testcase(*classes[complet], vus + (complet,))
+        return complet.split('\\')[-1] == 'TestCase'
+
+    tests = []
+    problemes = []
+    for relatif, structure in structures.items():
+        morceaux = relatif.split('/')
+        if len(morceaux) < 3 or morceaux[1] not in DOSSIERS_DES_SUITES or not relatif.endswith(SUFFIXE_DES_TESTS):
+            continue
+        for classe in structure['classes']:
+            if classe['sorte'] != 'class' or classe['abstraite'] or not herite_de_testcase(classe, structure):
+                continue
+            for methode in classe['methodes']:
+                mods = methode['modificateurs']
+                if not methode['corps'] or 'static' in mods or 'private' in mods or 'protected' in mods or 'abstract' in mods:
+                    continue
+                if methode['nom'].startswith('test') or methode['attribut_test']:
+                    tests.append((relatif, methode['nom'], methode['ligne'], 'phpunit'))
+        for appel in structure['pest']:
+            if appel['nom'] is None:
+                problemes.append(f'C18 : {relatif}, ligne {appel["ligne"]} : un test Pest sans nom littéral ; l\'état des lieux ne peut pas le désigner')
+                continue
+            tests.append((relatif, appel['nom'], appel['ligne'], 'pest'))
+    return tests, problemes
+
+
+def chemin_miroir(relatif):
+    """tests/Feature/Achats/XTest.php → Feature/Achats/XTest.md ; un fichier qui n'est pas du PHP garde son extension
+    et prend .md (tests/Fixtures/a.json → Fixtures/a.json.md)."""
+    sans_tests = relatif[len('tests/'):]
+    return sans_tests[:-len('.php')] + '.md' if sans_tests.endswith('.php') else sans_tests + '.md'
+
+
+def lire_un_etat_des_lieux(chemin):
+    """Les entrées d'un fichier de tests-existants/ : son titre, son « Sort du fichier », et chaque titre « ## » (une
+    méthode `nom`, un test Pest « description ») avec ses champs ; le contenu des blocs ~~~~~ (les assertions) n'est
+    jamais lu comme un titre ni un champ."""
+    titre = None
+    fichier = {}
+    entrees = []
+    entree = None
+    dans_un_bloc = False
+    with open(chemin, encoding='utf-8') as lignes:
+        for numero, ligne in enumerate(lignes, start=1):
+            ligne = ligne.rstrip('\n')
+            if ligne.startswith('~~~~~'):
+                dans_un_bloc = not dans_un_bloc
+                continue
+            if dans_un_bloc:
+                continue
+            if titre is None and ligne.startswith('# '):
+                m = re.match(r'^# `(tests/[^`]+)`\s*$', ligne)
+                titre = m.group(1) if m else ''
+                continue
+            m = TITRE_D_UN_TEST_EXISTANT.match(ligne)
+            if m:
+                entree = {'nom': m.group('methode') if m.group('methode') is not None else m.group('pest'), 'pest': m.group('pest') is not None, 'ligne': numero, 'champs': {}}
+                entrees.append(entree)
+                continue
+            if ligne.startswith('#'):
+                entree = None
+                continue
+            m = CHAMP_D_UNE_ENTREE_EXISTANTE.match(ligne)
+            if m:
+                (entree['champs'] if entree is not None else fichier).setdefault(m.group(1).strip(), m.group(2).strip())
+    return titre, fichier, entrees
+
+
+def cles_d_un_fichier_du_cahier(chemin):
+    if not chemin.exists():
+        return None
+    return {m.group(1) for m in (registre_cahier7.ENTREE.match(l) for l in chemin.read_text(encoding='utf-8').split('\n')) if m}
+
+
+def c18_tests_existants(c):
+    """C18 : chaque test de tests/ (PHPUnit et Pest, comme phpunit.xml les lance) a exactement une entrée dans
+    cahier/7-tests-de-piliqi/tests-existants/, au chemin miroir de son fichier, et chaque entrée désigne un test qui
+    existe ; chaque fichier de tests/ a son fichier miroir, avec son « Sort du fichier » ; chaque entrée a un sort et un
+    module ; pour un module dont le fichier de cahier/7 est écrit (et pour les tests généraux), chaque entrée « garder »,
+    « adapter » ou « remplacer » cite une clé de ce fichier ; pour un module dont le fichier attend, sa clé est « à
+    reprendre par le module N »."""
+    echecs = []
+    dossier_tests = c['tests']
+    dossier_cahier7 = c['cahier'] / registre_cahier7.DOSSIER_DU_CAHIER_DES_TESTS
+    dossier = dossier_cahier7 / TESTS_EXISTANTS
+    if not dossier_tests.exists():
+        return [f'C18 : le dossier {dossier_tests} des tests existants est introuvable']
+    if not dossier.exists():
+        return [f'C18 : {dossier} n\'existe pas ; l\'état des lieux des tests existants s\'y écrit, un fichier par fichier de tests/']
+    tests, problemes = tests_existants(dossier_tests)
+    echecs += problemes
+    attendus = {}
+    for relatif, nom, ligne, sorte in tests:
+        attendus.setdefault(chemin_miroir(relatif), {})[nom] = (relatif, ligne, sorte)
+    fichiers = sorted('tests/' + p.relative_to(dossier_tests).as_posix() for p in dossier_tests.rglob('*') if p.is_file())
+    miroirs = {chemin_miroir(f): f for f in fichiers}
+    for md in sorted(p.relative_to(dossier).as_posix() for p in dossier.rglob('*.md')):
+        if md == INDEX_DES_TESTS_EXISTANTS:
+            continue
+        if md not in miroirs:
+            echecs.append(f'C18 : {TESTS_EXISTANTS}/{md} ne désigne aucun fichier de tests/ ; le retirer, ou corriger son chemin')
+    cles = {'tests généraux': cles_d_un_fichier_du_cahier(dossier_cahier7 / registre_cahier7.TESTS_GENERAUX)}
+    for numero, nom in registre_cahier7.FICHIERS_DES_MODULES.items():
+        cles[str(numero)] = cles_d_un_fichier_du_cahier(dossier_cahier7 / nom)
+    for md, relatif in sorted(miroirs.items()):
+        chemin = dossier / md
+        if not chemin.exists():
+            echecs.append(f'C18 : {relatif} n\'a pas son état des lieux {TESTS_EXISTANTS}/{md}')
+            continue
+        titre, fichier, entrees = lire_un_etat_des_lieux(chemin)
+        if titre != relatif:
+            echecs.append(f'C18 : {TESTS_EXISTANTS}/{md} ne s\'ouvre pas sur le titre « # `{relatif}` »')
+        sort_du_fichier = fichier.get('Sort du fichier', '').split(' ')[0].rstrip('.,;:')
+        if sort_du_fichier not in SORTS_DES_TESTS_EXISTANTS:
+            echecs.append(f'C18 : {TESTS_EXISTANTS}/{md} n\'a pas de « Sort du fichier » parmi {", ".join(SORTS_DES_TESTS_EXISTANTS)}')
+        methodes = attendus.get(md, {})
+        vues = {}
+        for entree in entrees:
+            endroit = f'{TESTS_EXISTANTS}/{md}, ligne {entree["ligne"]}'
+            if entree['nom'] in vues:
+                echecs.append(f'C18 : {endroit} : {entree["nom"]} a deux entrées (lignes {vues[entree["nom"]]} et {entree["ligne"]}) ; n\'en garder qu\'une')
+                continue
+            vues[entree['nom']] = entree['ligne']
+            if entree['nom'] not in methodes:
+                echecs.append(f'C18 : {endroit} : l\'entrée {entree["nom"]} ne désigne aucun test de {relatif} ; corriger son nom, ou la retirer')
+                continue
+            if entree['pest'] != (methodes[entree['nom']][2] == 'pest'):
+                echecs.append(f'C18 : {endroit} : {entree["nom"]} s\'écrit « ## `nom` » pour une méthode PHPUnit, « ## « description » » pour un test Pest')
+            champs = entree['champs']
+            sort = champs.get('Sort', '').split(' ')[0].rstrip('.,;:')
+            module = champs.get('Module', '').rstrip('.').strip()
+            cle = champs.get('Clé', '').rstrip('.').strip()
+            if sort not in SORTS_DES_TESTS_EXISTANTS:
+                echecs.append(f'C18 : {endroit} : {entree["nom"]} n\'a pas de sort parmi {", ".join(SORTS_DES_TESTS_EXISTANTS)}')
+            if module not in cles:
+                echecs.append(f'C18 : {endroit} : {entree["nom"]} n\'a pas de module (1 à 19, ou « {MODULE_DES_TESTS_GENERAUX} »)')
+                continue
+            if 'Clé' not in champs:
+                echecs.append(f'C18 : {endroit} : {entree["nom"]} n\'a pas de champ « Clé »')
+                continue
+            if sort not in ('garder', 'adapter', 'remplacer'):
+                continue
+            if cles[module] is None:
+                attendue = f'à reprendre par le module {module}'
+                if cle != attendue:
+                    echecs.append(f'C18 : {endroit} : {entree["nom"]} est du module {module}, dont le fichier de cahier/7 n\'est pas écrit ; sa clé s\'écrit « {attendue} »')
+            elif cle not in cles[module]:
+                fichier_du_module = registre_cahier7.TESTS_GENERAUX if module == MODULE_DES_TESTS_GENERAUX else registre_cahier7.FICHIERS_DES_MODULES[int(module)]
+                echecs.append(f'C18 : {endroit} : {entree["nom"]} ({sort}) cite la clé « {cle} », qui n\'est pas une entrée de {fichier_du_module} ; y citer l\'entrée qui le reprend')
+        for nom, (rel, ligne, sorte) in sorted(methodes.items()):
+            if nom not in vues:
+                echecs.append(f'C18 : le test {nom} ({rel}, ligne {ligne}) n\'a pas d\'entrée dans {TESTS_EXISTANTS}/{md}')
+    return echecs
+
+
 def verifier(maquette, html, publique=False):
-    """Lance C0 à C16 ; rend la liste des messages d'échec (vide quand tout passe). `NOTES` dit ce qui attend encore."""
+    """Lance C0 à C18 ; rend la liste des messages d'échec (vide quand tout passe). `NOTES` dit ce qui attend encore."""
     c = chemins(maquette)
     del NOTES[:]
     echecs = []
@@ -1178,7 +1582,7 @@ def verifier(maquette, html, publique=False):
     if echecs:
         return echecs
     try:
-        for controle in (c2_compte_des_tables, c3_tables_en_service, c4_declencheurs, c5_cascades, c6_messages, c7_lectures_directes, c7_mode_strict, c8_cles_de_s, c9_gestes, c10_lectures_permises, c11_correspondance, c12_refus_testes, c13_numeros, c14_referentiels, c16_cahier_des_tests):
+        for controle in (c2_compte_des_tables, c3_tables_en_service, c4_declencheurs, c5_cascades, c6_messages, c7_lectures_directes, c7_mode_strict, c8_cles_de_s, c9_gestes, c10_lectures_permises, c11_correspondance, c12_refus_testes, c13_numeros, c14_referentiels, c16_cahier_des_tests, c17_reprise_du_code_existant, c18_tests_existants):
             echecs += controle(c)
     except RuntimeError as erreur:
         echecs.append(f'Contrôles : {erreur}')

@@ -174,7 +174,11 @@ const Demonstration = (() => {
       }).join('')}`).join('')}`;
   }
 
-  /** Branche « Qui regarde » : le bouton de la barre du haut et le choix d'un compte (capture, avant les écouteurs de la page). */
+  /**
+   * Branche « Qui regarde » : le bouton de la barre du haut et le choix d'un compte (capture, avant les écouteurs de la
+   * page). Les messages du compte d'avant s'effacent au rendu qui suit le changement de compte
+   * (messagesDuCompteQuiRegarde, app-ui.js) : seule la confirmation du changement reste.
+   */
   function brancherLeSelecteur(fenetre) {
     fenetre.document.addEventListener('click', (evenement) => {
       const cible = evenement.target;

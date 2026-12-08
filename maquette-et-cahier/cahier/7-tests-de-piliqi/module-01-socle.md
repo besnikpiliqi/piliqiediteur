@@ -1569,7 +1569,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Groupe** : aucun.
 - **Règles protégées** :
   - `cahier/2` · `etablissements.etablissements_adresse_du_repertoire`
-  - `societe-et-etablissements.md` · Un établissement en diffusion partielle (nom et adresse
+  - `societe-et-etablissements.md` · Un établissement en diffusion partielle (adresse exacte cachée
 - **Données de départ** :
   - `JeuDIsolation` : A « Atelier Morel » (A1 « Morel Lyon », principal, et A2 « Morel Fort-de-France »), B «
     Boulangerie Lebrun » (B1 « Lebrun Nantes »), les comptes P, AT, AS, R, V, O de A et P de B ; horloge à
@@ -7866,7 +7866,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Règles protégées** :
   - `cahier/2` · `etablissements.etablissements_adresse_du_repertoire`
   - `societe-et-etablissements.md` · À la création, PILIQI propose la liste des
-  - `societe-et-etablissements.md` · Un établissement en diffusion partielle (nom et adresse
+  - `societe-et-etablissements.md` · Un établissement en diffusion partielle (adresse exacte cachée
 - **Données de départ** :
   - `JeuDIsolation` du module 1 (en tête de ce fichier) ; le répertoire Sirene répondu par `Http::fake` (« Données du
     module 1 ») avec l'entrée active « CAVE FERRAND » (…00038 sous le SIREN de A : « 5 place des Terreaux », 69001,
@@ -7891,7 +7891,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Règles protégées** :
   - `societe-et-etablissements.md` · Le SIRET, à clé de contrôle valide, actif
   - `societe-et-etablissements.md` · Chaque nouvel établissement, changement de SIRET ou réouverture
-  - `societe-et-etablissements.md` · Un établissement en diffusion partielle (nom et adresse
+  - `societe-et-etablissements.md` · Un établissement en diffusion partielle (adresse exacte cachée
 - **Données de départ** :
   - `JeuDIsolation` du module 1 (en tête de ce fichier) ; le répertoire Sirene répondu par `Http::fake` (« Données du
     module 1 ») sans entrée pour un NIC dont le SIRET a une clé juste (l'API répond « non trouvé »).
@@ -7938,7 +7938,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - `societe-et-etablissements.md` · Le SIRET, à clé de contrôle valide, actif
   - `societe-et-etablissements.md` · Chaque nouvel établissement, changement de SIRET ou réouverture
   - `societe-et-etablissements.md` · Le premier contrôle concluant fixe le territoire de
-  - `societe-et-etablissements.md` · Un établissement en diffusion partielle (nom et adresse
+  - `societe-et-etablissements.md` · Un établissement en diffusion partielle (adresse exacte cachée
 - **Données de départ** :
   - `JeuDIsolation` du module 1 (en tête de ce fichier) ; le répertoire Sirene répondu par `Http::fake` (« Données du
     module 1 ») avec l'entrée active « CAVE FERRAND » (…00038 sous le SIREN de A : « 5 place des Terreaux », 69001,
@@ -8185,7 +8185,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Règles protégées** :
   - `cahier/2` · `etablissements.etablissements_code_postal_forme`
   - `societe-et-etablissements.md` · À la création, PILIQI propose la liste des
-  - `societe-et-etablissements.md` · Un établissement en diffusion partielle (nom et adresse
+  - `societe-et-etablissements.md` · Un établissement en diffusion partielle (adresse exacte cachée
 - **Données de départ** :
   - `JeuDIsolation` du module 1 (en tête de ce fichier) ; le répertoire Sirene répondu par `Http::fake` (« Données du
     module 1 ») avec une entrée active de code postal « 6900 » (4 chiffres, commune 69381), une de code postal « 00100
@@ -8283,7 +8283,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Groupe** : aucun.
 - **Règles protégées** :
   - `cahier/2` · `etablissements.etablissements_ville_non_vide`
-  - `societe-et-etablissements.md` · Un établissement en diffusion partielle (nom et adresse
+  - `societe-et-etablissements.md` · Un établissement en diffusion partielle (adresse exacte cachée
 - **Données de départ** :
   - `JeuDIsolation` du module 1 (en tête de ce fichier) ; le répertoire Sirene répondu par `Http::fake` (« Données du
     module 1 ») avec une entrée sans libellé de commune, une au libellé de 100 caractères, une de 101, l'entrée active
@@ -8306,7 +8306,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Lot** : L11
 - **Groupe** : aucun.
 - **Règles protégées** :
-  - `societe-et-etablissements.md` · Un établissement en diffusion partielle (nom et adresse
+  - `societe-et-etablissements.md` · Un établissement en diffusion partielle (adresse exacte cachée
   - `societe-et-etablissements.md` · À la création, PILIQI propose la liste des
   - `societe-et-etablissements.md` · Il se lit au code de la commune
   - `cahier/2` · `etablissements.etablissements_adresse_du_repertoire`
@@ -8584,7 +8584,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Lot** : L11
 - **Groupe** : aucun.
 - **Règles protégées** :
-  - `societe-et-etablissements.md` · Un établissement en diffusion partielle (nom et adresse
+  - `societe-et-etablissements.md` · Un établissement en diffusion partielle (adresse exacte cachée
 - **Données de départ** :
   - `JeuDIsolation` du module 1 (en tête de ce fichier) ; A1 en diffusion partielle (`diffusionPartielle()`).
 - **Geste** : P envoie par `PATCH /societe/{societe}/etablissements/{etablissement}` (espace de la société) une ligne
@@ -8601,7 +8601,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Règles protégées** :
   - `cahier/2` · `etablissements.etablissements_territoire_figee`
   - `cahier/2` · `etablissements.etablissements_adresse_du_repertoire`
-  - `societe-et-etablissements.md` · Un établissement en diffusion partielle (nom et adresse
+  - `societe-et-etablissements.md` · Un établissement en diffusion partielle (adresse exacte cachée
   - `societe-et-etablissements.md` · Un changement de SIRET (déménagement) se fait par
   - `societe-et-etablissements.md` · Le premier contrôle concluant fixe le territoire de
   - `societe-et-etablissements.md` · Il se lit au code de la commune
@@ -9344,7 +9344,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - `societe-et-etablissements.md` · Sur la page du lien d'inscription, une fois
   - `societe-et-etablissements.md` · Pour une société invitée par un cabinet d'expertise
   - `societe-et-etablissements.md` · Un commerçant ambulant, un artisan qui travaille chez
-  - `societe-et-etablissements.md` · Un établissement en diffusion partielle (nom et adresse
+  - `societe-et-etablissements.md` · Un établissement en diffusion partielle (adresse exacte cachée
 - **Données de départ** :
   - le répertoire Sirene répondu par `Http::fake` (« Données du module 1 ») avec un SIREN à un seul établissement
     actif (le siège), un à trois, dont un en diffusion partielle.
@@ -10638,7 +10638,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Groupe** : navigateurs.
 - **Règles protégées** :
   - `societe-et-etablissements.md` · À la création, PILIQI propose la liste des
-  - `societe-et-etablissements.md` · Un établissement en diffusion partielle (nom et adresse
+  - `societe-et-etablissements.md` · Un établissement en diffusion partielle (adresse exacte cachée
   - `societe-et-etablissements.md` · Le SIRET, à clé de contrôle valide, actif
   - `societe-et-etablissements.md` · Chaque nouvel établissement, changement de SIRET ou réouverture
 - **Données de départ** :

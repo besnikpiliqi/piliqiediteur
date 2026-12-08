@@ -100,7 +100,7 @@ La suite complète (`run-all.sh`) est verte :
    - marquer `telechargements_documents` « À changer » ;
    - décrire les trois sortes de clients.
 2. **Réalisation (#59)** :
-   - écrire les sections des étapes 6 à 12 : autorisation, action, policy, écran Filament, lecture du cabinet, semis, vérification et tests ;
+   - écrire les sections des étapes 6 à 12 : autorisation, action, policy, écran Filament, lecture du cabinet, fabrique, vérification et tests ;
    - ajouter le cas des clients sans établissement dans PILIQI (pièces, banque), à côté des clients avec établissements (« Ventes et achats »).
 3. **Règle permanente.** Chaque changement de la maquette ajoute ses tables et ses relations dans l'onglet « Base de données », avec une isolation stricte, avant d'être codé.
 

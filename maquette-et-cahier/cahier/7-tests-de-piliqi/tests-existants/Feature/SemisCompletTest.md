@@ -1,23 +1,20 @@
 # `tests/Feature/SemisCompletTest.php`
 
-- **Sort du fichier** : adapter
+- **Sort du fichier** : retirer
 - **Module** : tests généraux (1)
-- **Objet** : Semis d'un poste de développement : arrêté, son code reste tel quel (`CLAUDE.md`, point 6) ; ses tests ne tournent qu'à la main.
-- **Tests** : 1 ; **assertions** (développées dans les aides) : 230 ; sorts : adapter 1
+- **Objet** : Semis d'un poste de développement : supprimé (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6).
+- **Tests** : 1 ; **assertions** (développées dans les aides) : 230 ; sorts : retirer 1
 
 ## `test_le_semis_complet_remplit_toute_la_base_et_tous_les_cas`
 
 - **Ligne** : 219
-- **Sort** : adapter
+- **Sort** : retirer
 - **Module** : tests généraux
-- **Clé** : `tests/Unit/Qualite/OrganisationDesTestsTest` · `test_chaque_test_de_concurrence_dans_son_groupe`
-- **Entrée à créer** : `tests/Feature/SemisCompletTest` · `test_le_semis_complet_remplit_toute_la_base_et_tous_les_cas` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : —
 - **Données de départ** : horloge : `$this->travelTo($debut)` ; comptes : ceux des aides, ou aucun ; constantes lues : `NOMBRES_DE_LIGNES`.
 - **Geste** : `$this->artisan('db:seed')` ; `Artisan::call('caisse:verifier', ['--complet' => true])` ; `Artisan::call('app:verifier-journal-audit')` ; `Artisan::call('app:verifier-isolation')`.
-- **Ce qui change** :
-  - A1 : « magasin » devient « établissement » (`CLAUDE.md`, « Vocabulaire »).
-  - A4 : « collaborateur » devient « membre du cabinet » (`cabinets.md`, « Équipe du cabinet »).
-  - A9 : la part du site de démonstration sort de l'assertion (`demonstration.md`).
+- **Raison du retrait** : le test vérifie le semis, supprimé (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6) : « Le premier lot du code retire tout le semis (`database/seeders/`, `SemisComplet`, ses tests du groupe `semis`, la tâche « Semis complet » de la CI) ; aucun lot n'en recrée. »
+- **Ce que les assertions deviennent** : rien : le semis n'existe plus ; une table se remplit par les gestes de l'écran, ou par les fabriques dans les tests ; l'absence du semis est vérifiée par `tests/Unit/Qualite/SemisAbsentTest` · `test_aucun_semis` (tests généraux).
 - **Assertions** (230) :
 
 ~~~~~

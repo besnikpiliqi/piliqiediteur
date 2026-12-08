@@ -1,5 +1,5 @@
 """Les contrôles de chaque construction de la maquette (plan, 1.16 : C0 à C18 ; C17, la reprise du code existant,
-cahier/8-reprise-du-code-existant/ ; C18, l'état des lieux des tests existants de PILIQI,
+cahier/8-reprise-du-code-existant/ et sa liste de référence figée ; C18, l'état des lieux des tests existants de PILIQI,
 cahier/7-tests-de-piliqi/tests-existants/0-index.md).
 
 build.py appelle verifier.verifier() avant d'écrire la page ; chaque contrôle rend la liste de ses échecs, chacun un
@@ -1178,18 +1178,54 @@ def c16_cahier_des_tests(c):
 
 REPRISE = '8-reprise-du-code-existant'
 INDEX_DE_LA_REPRISE = '0-index.md'
+LISTE_FIGEE = '0-liste-de-reference.txt'
+ENTETE_DE_LA_LISTE_FIGEE = '# Commit du code : '
 HORS_DE_LA_REPRISE = ('maquette-et-cahier/', '.claude/', 'notes/')
 FICHIERS_HORS_DE_LA_REPRISE = ('CLAUDE.md',)
 LIGNE_DE_LA_REPRISE = re.compile(r'^\| `([^`]+)` \| ')
+# Tant que le code n'a pas commencé, C17 compare aussi la liste figée à « git ls-files » : une différence dit qu'un
+# fichier du code a changé sans que cahier/8 le suive. Le premier lot du code (L01, cahier/5) passe cette constante à
+# True : la comparaison s'arrête, et chaque lot coche dans cahier/8 les fichiers qu'il a traités.
+LE_CODE_A_COMMENCE = False
 
 
-def liste_de_reference(depot):
-    """La liste de référence de cahier/8 : les fichiers que git suit à la racine du dépôt, hors maquette-et-cahier/,
-    .claude/, notes/ et CLAUDE.md. Git absent ou dossier hors d'un dépôt : RuntimeError, que verifier() rend en échec."""
+def lire_la_liste_figee(dossier):
+    """La liste de référence de cahier/8, figée dans cahier/8-reprise-du-code-existant/0-liste-de-reference.txt : un
+    chemin par ligne, trié, sans doublon, sous un en-tête de lignes en « # » dont l'une dit le commit du code d'où la
+    liste vient. Rend (liste ou None si le fichier est absent ou vide, échecs)."""
+    chemin = pathlib.Path(dossier) / LISTE_FIGEE
+    if not chemin.is_file():
+        return None, [f'C17 : la liste de référence figée cahier/{REPRISE}/{LISTE_FIGEE} est absente ; elle tient les chemins du code existant, triés, un par ligne, sous un en-tête qui dit le commit du code']
+    entete = []
+    liste = []
+    echecs = []
+    for numero, ligne in enumerate(lire(chemin).splitlines(), 1):
+        if not ligne.strip():
+            continue
+        if ligne.startswith('#'):
+            entete.append(ligne)
+            continue
+        if ligne != ligne.strip():
+            echecs.append(f'C17 : {LISTE_FIGEE}, ligne {numero} : le chemin « {ligne} » a des espaces en tête ou en queue')
+        liste.append(ligne.strip())
+    if not any(ligne.startswith(ENTETE_DE_LA_LISTE_FIGEE) and len(ligne) > len(ENTETE_DE_LA_LISTE_FIGEE) for ligne in entete):
+        echecs.append(f'C17 : {LISTE_FIGEE} : l\'en-tête ne dit pas le commit du code d\'où la liste vient (une ligne « {ENTETE_DE_LA_LISTE_FIGEE}… »)')
+    if not liste:
+        echecs.append(f'C17 : {LISTE_FIGEE} ne contient aucun chemin')
+        return None, echecs
+    if liste != sorted(set(liste)):
+        doublons = sorted({f for f in liste if liste.count(f) > 1})
+        echecs.append(f'C17 : {LISTE_FIGEE} n\'est pas triée, ou nomme deux fois un même chemin' + (f' ({", ".join(doublons)})' if doublons else ''))
+    return liste, echecs
+
+
+def fichiers_du_depot(depot):
+    """Les fichiers que git suit à la racine du dépôt, hors maquette-et-cahier/, .claude/, notes/ et CLAUDE.md, triés.
+    Git absent ou dossier hors d'un dépôt : RuntimeError, que verifier() rend en échec."""
     try:
         sortie = subprocess.run(['git', '-C', str(depot), 'ls-files', '-z'], capture_output=True, check=True).stdout
     except (OSError, subprocess.CalledProcessError) as erreur:
-        raise RuntimeError(f'C17 : la liste de référence de cahier/{REPRISE}/ se lit par « git ls-files » à la racine du dépôt ({depot}), qui a échoué : {erreur}') from erreur
+        raise RuntimeError(f'C17 : la comparaison de la liste figée de cahier/{REPRISE}/ au dépôt se lit par « git ls-files » à la racine du dépôt ({depot}), qui a échoué : {erreur}') from erreur
     return sorted(f for f in sortie.decode('utf-8').split('\0')
                   if f and not f.startswith(HORS_DE_LA_REPRISE) and f not in FICHIERS_HORS_DE_LA_REPRISE)
 
@@ -1207,9 +1243,9 @@ def lignes_de_la_reprise(dossier):
     return cites
 
 
-def controler_la_reprise(liste, dossier, depot):
-    """C17 sur une liste de référence et un dossier de cahier/8 : chaque fichier de la liste y a exactement une ligne,
-    et chaque fichier cité est un fichier de la liste, présent dans le dépôt."""
+def controler_la_reprise(liste, dossier):
+    """C17, première partie, sur la liste figée et un dossier de cahier/8 : chaque chemin de la liste y a exactement
+    une ligne, et chaque chemin cité est dans la liste."""
     dossier = pathlib.Path(dossier)
     if not dossier.is_dir():
         return [f'C17 : cahier/{REPRISE}/ absent ; chaque fichier du code existant y a sa ligne (décision de l\'éditeur du 08/12/2026)']
@@ -1224,16 +1260,39 @@ def controler_la_reprise(liste, dossier, depot):
             echecs.append(f'C17 : `{fichier}` cité {len(lieux)} fois dans cahier/{REPRISE}/ ({" ; ".join(lieux)}) ; une seule ligne par fichier')
     for fichier, lieux in sorted(cites.items()):
         if fichier not in reference:
-            echecs.append(f'C17 : `{fichier}`, cité dans cahier/{REPRISE}/ ({" ; ".join(lieux)}), n\'est pas un fichier du dépôt hors maquette-et-cahier/, .claude/, notes/ et CLAUDE.md ; corriger son chemin ou retirer sa ligne')
-        elif not (pathlib.Path(depot) / fichier).is_file():
-            echecs.append(f'C17 : `{fichier}`, cité dans cahier/{REPRISE}/ ({" ; ".join(lieux)}), n\'existe plus dans la copie de travail')
+            echecs.append(f'C17 : `{fichier}`, cité dans cahier/{REPRISE}/ ({" ; ".join(lieux)}), n\'est pas dans la liste figée {LISTE_FIGEE} ; corriger son chemin ou retirer sa ligne')
+    return echecs
+
+
+def comparer_au_depot(liste, du_depot):
+    """C17, seconde partie, tant que le code n'a pas commencé : la liste figée et les fichiers du dépôt sont les mêmes."""
+    echecs = []
+    dans_le_depot = set(du_depot)
+    figee = set(liste)
+    conseil = f'un fichier du code a changé sans que cahier/{REPRISE}/ le suive ; si le code a commencé (L01), passer LE_CODE_A_COMMENCE à True dans outils/verifier.py'
+    for fichier in sorted(figee - dans_le_depot):
+        echecs.append(f'C17 : `{fichier}`, dans la liste figée, n\'est plus un fichier du dépôt ; {conseil}')
+    for fichier in sorted(dans_le_depot - figee):
+        echecs.append(f'C17 : `{fichier}`, fichier du dépôt, n\'est pas dans la liste figée ; {conseil}')
     return echecs
 
 
 def c17_reprise_du_code_existant(c):
-    """C17 : chaque fichier de la liste de référence figure exactement une fois dans cahier/8, et chaque fichier cité
-    existe (cahier/8-reprise-du-code-existant/0-index.md, « Méthode »)."""
-    return controler_la_reprise(liste_de_reference(c['depot']), c['cahier'] / REPRISE, c['depot'])
+    """C17 : chaque chemin de la liste de référence figée (cahier/8-reprise-du-code-existant/0-liste-de-reference.txt)
+    a exactement une ligne dans cahier/8, et chaque chemin cité par cahier/8 est dans la liste ; tant que le code n'a
+    pas commencé (LE_CODE_A_COMMENCE), la liste est aussi celle de « git ls-files » (0-index.md, « Méthode »)."""
+    dossier = c['cahier'] / REPRISE
+    if not dossier.is_dir():
+        return controler_la_reprise([], dossier)
+    liste, echecs = lire_la_liste_figee(dossier)
+    if liste is None:
+        return echecs
+    echecs += controler_la_reprise(liste, dossier)
+    if LE_CODE_A_COMMENCE:
+        NOTES.append(f'C17 : le code a commencé : la liste figée n\'est plus comparée à « git ls-files » ; chaque lot coche dans cahier/{REPRISE}/ les fichiers qu\'il a traités')
+    else:
+        echecs += comparer_au_depot(liste, fichiers_du_depot(c['depot']))
+    return echecs
 
 
 # ---------------------------------------------------------------------------------------------------------------------

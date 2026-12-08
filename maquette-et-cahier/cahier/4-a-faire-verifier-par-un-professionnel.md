@@ -205,7 +205,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. Métropole continentale : 20 %, 10 %, 5,5 %, 2,1 %, 0 %. Corse : 20 %, 13 % (produits pétroliers), 10 %, 5,5 %, 2,1 %, 0,9 %, 0 %. Guadeloupe, Martinique et La Réunion : 8,5 %, 2,1 %, 1,75 %, 1,05 %, 0 %.
 3. Le taux de 0 % ne se choisit qu'avec son fondement : le taux nul de la liste, ou une exonération avec son article (D7).
 4. Quand un bien relève de plusieurs taux dérogatoires, PILIQI propose le plus bas et l'établissement le confirme.
-5. La Guyane et Mayotte, où la TVA n'existe pas, entrent dans PILIQI (D11).
+5. La Guyane, Mayotte, Saint-Martin, Saint-Barthélemy et Saint-Pierre-et-Miquelon, où la TVA n'existe pas, entrent dans PILIQI (D11) ; Saint-Martin a sa TGCA, à 4 % ou 2 %.
 6. Exemple, pour 100,00 € TTC : 13 % en Corse, TVA 11,50 € ; 0,9 % en Corse, TVA 0,89 € ; 1,75 % dans les départements d'outre-mer, TVA 1,72 €.
 7. Règles : `prix-et-tva.md` (« Taux de TVA »).
 
@@ -236,7 +236,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Ce que PILIQI fait**
 
-1. Dès le 01/01/2027, date d'émission dans le calendrier de l'établissement, les mentions citent le CIBS : franchise « TVA non applicable, article L. 233-3 du CIBS » ; export « Exonération de TVA, art. L. 213-12 du CIBS » ; livraison intracommunautaire « Exonération de TVA, art. L. 213-12 et L. 213-13 du CIBS » ; livraison vers un département d'outre-mer « Exonération de TVA, art. L. 211-7 et L. 213-12 du CIBS » ; prestation à un professionnel hors Union « TVA non applicable, art. L. 211-92 du CIBS ».
+1. Dès le 01/01/2027, date d'émission dans le calendrier de l'établissement, les mentions citent le CIBS : franchise « TVA non applicable, article L. 233-3 du CIBS » ; export vers un territoire tiers « Exonération de TVA, art. L. 213-12 du CIBS » ; livraison intracommunautaire « Exonération de TVA, art. L. 213-12 et L. 213-13 du CIBS » ; livraison vers un département d'outre-mer « Exonération de TVA, art. L. 211-7 et L. 213-12 du CIBS » ; prestation à un professionnel établi dans un territoire tiers « TVA non applicable, art. L. 211-92 du CIBS ».
 2. Un assujetti unique relève de L. 234-2.
 3. Les aides et messages citent l'article du CIBS suivi de l'ancien article du CGI entre parenthèses jusqu'au 30/06/2028, puis le CIBS seul. Les aides qui parlent des règles de forme des factures citent encore l'annexe II.
 4. La table des mentions est datée du 01/01/2027. Elle se relit à la parution du décret des mentions (CIBS L. 216-33).
@@ -1011,7 +1011,121 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 ## D11 · Guyane, Mayotte et collectivités d'outre-mer
 
-**État.** Entrée écrite avec l'étude des lois des collectivités d'outre-mer.
+**Question.** Que fait PILIQI pour une entreprise de Guyane, de Mayotte, de Saint-Martin, de Saint-Barthélemy ou de Saint-Pierre-et-Miquelon, où la TVA n'existe pas ? Et pour les ventes d'une entreprise de métropole ou d'un département d'outre-mer vers ces trois collectivités ?
+
+**Décision de Claude : les cinq territoires entrent dans PILIQI, sans TVA.** Saint-Martin a sa taxe générale sur le chiffre d'affaires (TGCA), calculée exactement comme la TVA. Saint-Barthélemy et Saint-Pierre-et-Miquelon n'ont qu'une taxe de séjour de 5 %. Le régime de TVA n'est exigé que pour les établissements d'un territoire de la TVA. Les entreprises de Nouvelle-Calédonie, de Polynésie française et de Wallis-et-Futuna, qui n'ont pas de SIREN, ne s'inscrivent pas.
+
+**Pourquoi**
+
+- Les entreprises de ces cinq territoires ont un SIREN et leurs établissements un SIRET au répertoire Sirene. Ce sont des entreprises de France, que PILIQI sert toutes.
+- La TVA ne s'applique qu'en métropole, Corse comprise, en Guadeloupe, en Martinique et à La Réunion (CIBS L. 211-7). Ce sont les territoires de la TVA.
+  - La Guyane et Mayotte sont des territoires du CIBS où la TVA ne s'applique pas.
+  - Saint-Martin, Saint-Barthélemy et Saint-Pierre-et-Miquelon sont des territoires tiers (L. 112-2), avec chacun son propre code des impôts.
+- La loi de Saint-Martin ne dit pas comment calculer la TGCA ligne par ligne. La calculer exactement comme la TVA garde un seul moteur de calcul, et la TGCA d'une ligne s'écarte de base × taux d'un demi-centime au plus.
+- Une déclaration de la TGCA sur la base arrondie × le taux (art. 258) pourrait être inférieure à la TGCA écrite sur les tickets, qui est due du seul fait de sa facturation (art. 260, 2). L'état prend donc la plus haute des deux.
+- Exiger un régime de TVA d'une société qui n'a aucune opération soumise à la TVA n'aurait pas de sens. Cela vaut aussi pour une société de Cayenne ou de Mamoudzou.
+- À Saint-Martin, une facture transmise par voie électronique ne tient lieu d'original qu'avec l'accord du client et une signature électronique (art. 264, IV). PILIQI ne signe pas encore ses PDF.
+- « Hors UE » est faux pour Saint-Martin, qui est dans l'Union. « Territoire tiers » est le mot du CIBS.
+
+**Ce que PILIQI fait**
+
+1. Le territoire d'un établissement se fixe au premier contrôle concluant. Il se lit au code de la commune au répertoire Sirene, comparé en entier : 97801 pour Saint-Martin, 97701 pour Saint-Barthélemy, 97501 et 97502 pour Saint-Pierre-et-Miquelon.
+   - À défaut, il se lit au code postal entier : 97150, 97133 et 97500.
+   - Jamais à ses trois premiers chiffres : 97150 et 97133 commencent comme les codes de la Guadeloupe, qui a la TVA à 8,5 %.
+2. Dans les cinq territoires :
+   - aucune ligne de TVA, et la mention « TVA non applicable, article L. 211-7 du CIBS » ;
+   - ni CA3, ni `TvaDeLaPeriode`, ni carte de la TVA ;
+   - ni facture électronique ni e-reporting de leurs ventes ;
+   - caisse sécurisée et clôtures comme partout (D1) ;
+   - des charges seulement « sans TVA », la taxe de leur pièce entrant dans leur coût.
+   - En Guyane et à Mayotte, l'octroi de mer n'est pas calculé, ce que dit la création de l'établissement.
+3. Régime de TVA : il n'est exigé qu'avant la première vente d'un établissement d'un territoire de la TVA. Une société dont aucun établissement n'y est (à Cayenne ou à Gustavia, par exemple) n'en choisit pas, et ses réglages fiscaux le disent. Un établissement hors des territoires de la TVA ne parle jamais du régime, ce qui révélerait un autre établissement.
+4. Saint-Martin, TGCA :
+   - 4 %, ou 2 % pour les travaux de logements abordables, calculée depuis le TTC, ligne par ligne, une fois, comme la TVA ;
+   - une ligne sans TGCA a son motif et sa mention (art. 251 à 254) ;
+   - tout document, ticket compris, suit le modèle M6-b avec une colonne « TGCA » ;
+   - chaque document porte le numéro d'identification TGCA de la société, exigé avant la première vente ;
+   - la TGCA est due à l'encaissement, biens compris, sauf option datée pour les débits.
+5. État de la TGCA, sur la page « TVA et TGCA » :
+   - mensuel, ou trimestriel quand la TGCA de l'année est inférieure à 2 000 € ;
+   - il reprend les lignes du formulaire 46460 ;
+   - chaque base et chaque taxe s'arrondit à l'euro ;
+   - la taxe due d'une ligne est la plus haute de deux montants : la TGCA enregistrée arrondie, ou la base arrondie × le taux.
+   - C'est, avec le relevé de la marge globale et l'arrondi de la CA3, une exception écrite à la règle qui interdit de recalculer la taxe d'un total.
+   - C'est un document de travail en PDF et en Excel, jamais transmis.
+6. Facture de Saint-Martin : la facture papier est l'original, imprimée et remise, ou envoyée par courrier. Son PDF envoyé par e-mail porte « Copie », tant que PILIQI ne signe pas ses PDF.
+7. Saint-Barthélemy et Saint-Pierre-et-Miquelon : aucune taxe sur les ventes.
+   - Un établissement « Hébergement » ajoute à la facture du séjour, jamais à une facture d'acompte, une ligne « Taxe de séjour (5 %) » hors chiffre d'affaires.
+   - Il établit l'état du mois et suit le reversement, sans rien transmettre.
+8. Depuis un territoire de la TVA vers les trois collectivités :
+   - un bien expédié est un « Export vers un territoire tiers » (« Exonération de TVA, art. L. 213-12 du CIBS ») ;
+   - une prestation à un professionnel qui y est établi est une « Prestation à un professionnel établi dans un territoire tiers » (« TVA non applicable, art. L. 211-92 du CIBS ») ;
+   - ces ventes entrent dans l'e-reporting de l'établissement qui vend.
+   - « Export hors UE » et « Prestation à un professionnel hors UE » sont renommées ainsi.
+9. Depuis les trois collectivités, seul un service de la règle générale à un professionnel établi dans un territoire de la TVA prend la nature « Prestation à un professionnel établi dans un territoire de la TVA ».
+   - Elle porte « Autoliquidation » quand le siège de la société est hors des territoires de la TVA.
+   - Elle est refusée quand il y est.
+   - Le siège est imprimé sur chaque document : il ne révèle aucun autre établissement.
+10. La lettre recommandée de vérification vers Saint-Pierre-et-Miquelon passe par la procédure de l'éditeur, au guichet, si l'interface la refuse.
+11. Exemples :
+    - un article de 104,00 € TTC à Marigot : TGCA 4,00 €, HT 100,00 € ;
+    - trois articles différents à 0,39 € TTC : TGCA 0,01 €, 0,02 € et 0,02 € ;
+    - une facture de 1 040,00 € TTC (TGCA 40,00 €) payée par un acompte de 300,00 € puis un solde : TGCA 11,54 € puis 28,46 € ;
+    - 1 000 tickets de 0,39 € TTC dans le mois : TGCA enregistrée 20,00 €, base × 4 % = 14,80 €, taxe due 20 € ;
+    - un hôtel de Gustavia, trois nuits à 450,00 € : taxe de séjour 67,50 € ;
+    - une boutique de Lyon expédie un article de 120,00 € TTC à Gustavia : le client paie 100,00 €, sans TVA ;
+    - une quincaillerie de Cayenne vend 100,00 € : aucune TVA, total 100,00 €.
+12. Règles :
+    - `prix-et-tva.md` : « Taux de TVA », « Natures d'opération », « Preuves d'export et de livraison », « Sommes enregistrées » ;
+    - `societe-et-etablissements.md` : « Territoires », « Régime de TVA obligatoire », « Numéro d'identification TGCA », « Contrôle de chaque établissement », « Limites connues » ;
+    - `documents-de-vente.md`, `caisse-et-clotures.md`, `emails-audit-fichiers.md`, `charges-et-tva.md`, `facture-electronique.md`, `outillage.md`, `tableau-de-bord.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CIBS, dans la numérotation de l'ordonnance n° 2026-671 :
+  - L. 112-2 : territoires tiers ;
+  - L. 112-4 : les cinq territoires ;
+  - L. 211-7 : la TVA sur trois d'entre eux ;
+  - L. 213-12 et L. 213-14 : l'export vers un territoire tiers ;
+  - L. 211-92 : le lieu des services rendus à un assujetti.
+- BOFiP BOI-TVA-DECLA-20-30-50-10 du 30/09/2026, § 180 et 190.
+- FAQ DROM-COM de la DGFiP (21/01/2026) : les entreprises des collectivités sont hors de la facturation électronique, et les ventes vers elles relèvent du e-reporting.
+- FAQ de la facturation électronique, question 1.2 : seules les opérations imposables en France relèvent du dispositif (Guyane et Mayotte).
+- CGI de Saint-Martin à jour au 05/06/2026, art. 250 à 264 (opérations, exonérations, exigibilité, arrondi à l'euro, taux, déclaration, factures) ; formulaire 46460 ; communiqué de la collectivité du 16/12/2025.
+- Code des contributions de Saint-Barthélemy, art. 123 à 125 (délibération n° 2024-038 CT) ; délibération n° 317/2022 de Saint-Pierre-et-Miquelon.
+- Répertoire Sirene et code officiel géographique de l'INSEE ; destinations de la lettre recommandée en ligne de La Poste.
+- Études : `ETUDE-TYPES-D-ACTIVITE.md` (D11) et `LOIS-COLLECTIVITES-D-OUTRE-MER.md`.
+
+**Questions au professionnel**
+
+- Guyane et Mayotte :
+  - leurs ventes sortent-elles bien de la facture électronique et du e-reporting ? C'est une lecture de la FAQ, qu'aucun texte ne dit en toutes lettres ;
+  - le seuil de l'octroi de mer interne est-il bien de 300 000 € ?
+- La mention « TVA non applicable, article L. 211-7 du CIBS », qu'aucun texte n'impose, convient-elle dans les cinq territoires ?
+- Un établissement d'une collectivité dont la société a son siège en métropole fait-il le e-reporting de ses ventes ?
+- Prestation d'un établissement d'une collectivité à un professionnel de France :
+  - le critère du siège, tiré du droit de l'Union, est-il le bon ?
+  - refuser la vente quand le siège est en France, plutôt qu'imprimer une autoliquidation, est-il acceptable ?
+- Seuils du rythme de la CA3 : faut-il bien n'y compter que les ventes des établissements d'un territoire de la TVA ?
+- État de la TGCA :
+  - la taxe due d'une ligne est-elle bien la plus haute des deux montants, ou le formulaire attend-il base × taux ?
+  - où se reporte la ligne de 2 %, absente du formulaire de 2024 ?
+  - la ligne 07 couvre-t-elle bien le stock et le producteur ?
+  - quel nom de fichier pour un état trimestriel ?
+- La première livraison après importation (art. 251, I, 1°) se lit-elle bien ainsi ?
+- Preuves, sans déclaration d'export : quelles preuves la douane attend-elle d'une expédition hors de Saint-Martin, et d'un bien expédié vers Saint-Martin ?
+- Facture de Saint-Martin :
+  - l'original papier et la copie PDF suffisent-ils, et le double numérique gardé par PILIQI suffit-il ?
+  - l'avoir suit-il la même règle ?
+- Hors de PILIQI à Saint-Martin : la créance irrécouvrable sous l'option pour les débits, et la TGCA d'une conciergerie qui déclare pour ses loueurs. Est-ce acceptable ?
+- Taxe de séjour de Saint-Barthélemy et de Saint-Pierre-et-Miquelon :
+  - le taux de 5 % est-il toujours en vigueur ?
+  - comment l'arrondir (PILIQI arrondit une fois par document) ?
+  - un séjour à cheval sur deux mois compte-t-il bien au mois de l'arrivée ?
+  - quel est le contenu du formulaire de déclaration ?
+- L'envoi de la lettre recommandée vers Saint-Pierre-et-Miquelon par l'interface marche-t-il ?
+
+**État.** Décision prise. Maquette à mettre à jour (un établissement de Marigot, un hôtel de Gustavia et un gîte de Saint-Pierre ; la page « TVA et TGCA » et leurs états ; les cas chiffrés dans le fichier des cas de référence). Base de données et plan de construction à mettre à jour. Réponse d'un professionnel : en attente.
 
 ## D12 · Micro-entrepreneurs : livre des recettes et registre des achats
 
@@ -1618,7 +1732,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | D8 | Débours | Ligne « Débours » hors base de la TVA et hors chiffre d'affaires, avec sa pièce | `prix-et-tva.md`, `documents-de-vente.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | D9 | Objets d'occasion | Livre de police, rachats, dépôt-vente et marge s'ouvrent par la case « Objets d'occasion » | `societe-et-etablissements.md`, `achats-et-stock.md` | Décision prise ; réponse en attente |
 | D10 | Vente à distance dans l'Union | TVA française jusqu'à 10 000 € HT par an, avertissement à 8 000 €, refus au-delà | `prix-et-tva.md` | Décision prise ; réponse en attente |
-| D11 | Guyane, Mayotte et collectivités d'outre-mer | Écrite plus tard, avec l'étude des lois des collectivités d'outre-mer | `prix-et-tva.md`, `societe-et-etablissements.md` | Entrée à écrire |
+| D11 | Guyane, Mayotte et collectivités d'outre-mer | Les cinq territoires entrent sans TVA ; TGCA de Saint-Martin calculée comme la TVA, état arrondi à l'euro ; taxe de séjour de 5 % à Saint-Barthélemy et à Saint-Pierre-et-Miquelon ; régime de TVA exigé seulement dans un territoire de la TVA | `prix-et-tva.md`, `societe-et-etablissements.md`, `documents-de-vente.md`, `caisse-et-clotures.md`, `emails-audit-fichiers.md`, `charges-et-tva.md`, `facture-electronique.md`, `outillage.md`, `tableau-de-bord.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | D12 | Micro-entrepreneurs | PILIQI produit le livre des recettes et le registre des achats | `emails-audit-fichiers.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | D13 | Formes juridiques et tailles | La forme ne change que les mentions d'identité ; personnes publiques administratives et assujetti unique refusés | `societe-et-etablissements.md` | Décision prise ; réponse en attente |
 | D14 | Codes d'activité : la NAF 2025 | PILIQI lit le code avec sa nomenclature ; les cabinets sont 69.20Y ou 69.20Z | `societe-et-etablissements.md`, `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |

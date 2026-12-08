@@ -910,7 +910,7 @@ qui l'écrit cite chacune de ses lignes dans les « Règles protégées » d'au 
 | 3 | Produit › Seules lectures permises hors de l'établissement … | la liste et le tableau de bord des | `module-01-socle.md` ; `module-11-tableaux-de-bord.md` | L06 ; L36 | action |
 | 3 | Produit › Seules lectures permises hors de l'établissement … | au tableau de bord, le nombre, le restant | `module-06-ventes-et-caisse.md` ; `module-11-tableaux-de-bord.md` | L22 ; L23 ; L36 | action |
 | 3 | Produit › Seules lectures permises hors de l'établissement … | au même tableau de bord, le nombre et | `module-06-ventes-et-caisse.md` ; `module-11-tableaux-de-bord.md` | L22 ; L23 ; L36 | action |
-| 3 | Produit › Seules lectures permises hors de l'établissement … | au même tableau de bord, le nombre des | `module-11-tableaux-de-bord.md` | L29 ; L36 | action |
+| 3 | Produit › Seules lectures permises hors de l'établissement … | au même tableau de bord, le nombre des | `module-05-produits-achats-et-stock.md` ; `module-06-ventes-et-caisse.md` ; `module-07-devis-et-envois.md` ; `module-11-tableaux-de-bord.md` | L29 ; L36 | action |
 | 3 | Produit › Seules lectures permises hors de l'établissement … | à la page « Les caisses », les | `module-06-ventes-et-caisse.md` ; `module-11-tableaux-de-bord.md` | L24 ; L36 | action |
 | 3 | Produit › Seules lectures permises hors de l'établissement … | à la page « Fournisseurs », pour le | `module-04-catalogue.md` ; `module-05-produits-achats-et-stock.md` ; `module-11-tableaux-de-bord.md` | L14 ; L17 ; L36 | action |
 | 2 | Produit › Seules lectures permises hors de l'établissement … | Caisses : les caisses encore ouvertes d'un compte | `module-06-ventes-et-caisse.md` | L24 | action |
@@ -931,11 +931,11 @@ qui l'écrit cite chacune de ses lignes dans les « Règles protégées » d'au 
 | 3 | Produit › Seules lectures permises hors de l'établissement … | dans l'« À faire » de l'espace de la société, pour | `module-10-charges-et-tva.md` ; `module-11-tableaux-de-bord.md` | L35 ; L36 | action |
 | 3 | Produit › Seules lectures permises hors de l'établissement … | le cumul, en centimes HT, des ventes à | `module-07-devis-et-envois.md` | L45 | action |
 | 3 | Produit › Seules lectures permises hors de l'établissement … | le prorata de déduction d'une société qui fait | `module-10-charges-et-tva.md` | L35 | action |
-| 3 | Produit › Seules lectures permises hors de l'établissement … | les cumuls de la franchise en base de | `module-03-parametres-fiscaux.md` ; `module-10-charges-et-tva.md` | L10 ; L35 | action |
+| 3 | Produit › Seules lectures permises hors de l'établissement … | les cumuls de la franchise en base de | `module-06-ventes-et-caisse.md` ; `module-10-charges-et-tva.md` | L10 ; L35 | action |
 | 3 | Produit › Seules lectures permises hors de l'établissement … | au remboursement forfaitaire agricole, la liste des encaissements | `module-10-charges-et-tva.md` | L35 | action |
 | 3 | Produit › Seules lectures permises hors de l'établissement … | les CA3 notées par la société, données de | `module-10-charges-et-tva.md` | L35 | action |
 | 3 | Produit › Seules lectures permises hors de l'établissement … | l'état de la TGCA d'une société qui a | `module-10-charges-et-tva.md` | L35 | action |
-| 3 | Produit › Seules lectures permises hors de l'établissement … | dans l'espace de la société, les écrans « | `module-11-tableaux-de-bord.md` | L36 | action |
+| 3 | Produit › Seules lectures permises hors de l'établissement … | dans l'espace de la société, les écrans « | `module-06-ventes-et-caisse.md` ; `module-11-tableaux-de-bord.md` | L36 | action |
 | 3 | Produit › Seules lectures permises hors de l'établissement … | sur la page « Ventes et achats » | `module-11-tableaux-de-bord.md` ; `module-14-lectures-du-cabinet.md` | L36 ; L50 | action |
 | 2 | Produit › Seules lectures permises hors de l'établissement … | Téléchargement des documents par période : | `module-11-tableaux-de-bord.md` | L28 | action |
 | 3 | Produit › Seules lectures permises hors de l'établissement … | dans l'espace de la société, les documents des | `module-11-tableaux-de-bord.md` | L28 | action |
@@ -968,13 +968,13 @@ qui l'écrit cite chacune de ses lignes dans les « Règles protégées » d'au 
 | 3 | Produit › Seules lectures permises hors de l'établissement … | du cabinet qui demande le lien, son identité, | `module-13-cabinets.md` | L48 | action |
 | 3 | Produit › Seules lectures permises hors de l'établissement … | quand il déclare son expert-comptable ou ajoute une | `module-14-lectures-du-cabinet.md` | L50 | action |
 | 2 | Produit › Seules lectures permises hors de l'établissement … | « Mon cabinet » d'une société liée, tant | `module-15-echanges-et-mon-cabinet.md` | L52 | action |
-| 3 | Produit › Seules lectures permises hors de l'établissement … | du cabinet lié, son identité, son état de | `module-15-echanges-et-mon-cabinet.md` | L52 | action |
-| 3 | Produit › Seules lectures permises hors de l'établissement … | la production que le cabinet tient sur ce | `module-15-echanges-et-mon-cabinet.md` | L70 | action |
+| 3 | Produit › Seules lectures permises hors de l'établissement … | du cabinet lié, son identité, son état de | `module-13-cabinets.md` ; `module-15-echanges-et-mon-cabinet.md` | L52 | action |
+| 3 | Produit › Seules lectures permises hors de l'établissement … | la production que le cabinet tient sur ce | `module-15-echanges-et-mon-cabinet.md` ; `module-16-production-comptable-1.md` ; `module-17-production-comptable-2.md` ; `module-18-autres-missions.md` | L70 | action |
 | 3 | Produit › Seules lectures permises hors de l'établissement … | les données de paie et le foyer fiscal | `module-18-autres-missions.md` | L71 ; L74 | action |
 | 3 | Produit › Seules lectures permises hors de l'établissement … | les fils de messages du dossier, selon les | `module-15-echanges-et-mon-cabinet.md` | L52 | action |
 | 2 | Produit › Seules lectures permises hors de l'établissement … | Liens entre cabinets et sociétés : | `module-13-cabinets.md` ; `module-14-lectures-du-cabinet.md` | L48 ; L49 ; L50 | action |
 | 3 | Produit › Seules lectures permises hors de l'établissement … | quand un cabinet devient vérifié et actif, et | `module-14-lectures-du-cabinet.md` | L50 | action |
-| 3 | Produit › Seules lectures permises hors de l'établissement … | pour inscrire l'événement 130 au journal des événements | `module-14-lectures-du-cabinet.md` | L49 | action |
+| 3 | Produit › Seules lectures permises hors de l'établissement … | pour inscrire l'événement 130 au journal des événements | `module-13-cabinets.md` ; `module-14-lectures-du-cabinet.md` | L49 | action |
 | 3 | Produit › Seules lectures permises hors de l'établissement … | pour adresser la demande de rattachement d'un cabinet | `module-13-cabinets.md` | L48 | action |
 | 3 | Produit › Seules lectures permises hors de l'établissement … | pour les rendre caduques, les invitations ouvertes d'autres | `module-13-cabinets.md` | L48 | action |
 | 3 | Produit › Seules lectures permises hors de l'établissement … | à la fin d'un lien décidée du côté | `module-13-cabinets.md` ; `module-15-echanges-et-mon-cabinet.md` | L48 ; L70 | action |

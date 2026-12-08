@@ -701,7 +701,7 @@ Chacun est écrit en L03 et couvre chaque table qu'un lot ajoute sans rien écri
 - **Données de départ** : les classes de `app/Domain/Tenancy/LecturesPermises/` ; `.claude/rules/isolation-et-lectures.md`
   du dépôt ; `tests/Fixtures/lots-faits.json`.
 - **Geste** : lire la constante `REGLE` de chaque classe (les premiers mots de la puce qu'elle sert, comme l'extrait du
-  registre) et sa constante `NUMERO` (`LP-01` à `LP-61`, numéro de la maquette) ; lire les sous-puces de « Seules
+  registre) et sa constante `NUMERO` (`LP-01` à `LP-65`, numéro de la maquette) ; lire les sous-puces de « Seules
   lectures permises ».
 - **Résultat attendu** : chaque `REGLE` désigne une puce de cette partie, mot pour mot ; chaque numéro est unique ;
   chaque classe déclare les champs qu'elle rend (`CHAMPS`) et rien d'autre ne sort de sa requête (le test de chaque

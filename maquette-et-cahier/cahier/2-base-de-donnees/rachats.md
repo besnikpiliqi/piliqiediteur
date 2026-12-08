@@ -77,3 +77,24 @@
 - Pièce d'identité exigée à chaque rachat (S21) ; seule la copie peut se compléter après, par une mention datée.
 - S21, S22, S24 et S25 sont à revoir après l'étude des points de loi.
 - Le rachat payé en espèces sort de la caisse de la personne qui l'inscrit (clotures_caisse_personnelles_rachats, Q4 A).
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'rachats' where not exists (select 1 from pg_constraint c where c.conrelid = 'rachats'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
+-- Établissement dans la société de la ligne
+select t.id from rachats t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from rachats t join livres_police r on r.id = t.livre_id where r.etablissement_id <> t.etablissement_id;
+-- Référence entre lignes
+select t.id from rachats t join fournisseurs r on r.id = t.fournisseur_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from rachats t join lignes_achat r on r.id = t.ligne_achat_id where r.etablissement_id <> t.etablissement_id;
+-- Compte cité
+select t.id from rachats t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.inscrit_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
+-- Compte cité : un membre l'est de cet établissement
+select t.id from rachats t join affectations a on a.user_id = t.inscrit_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
+```

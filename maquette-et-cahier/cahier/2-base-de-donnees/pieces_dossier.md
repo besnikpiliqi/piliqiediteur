@@ -61,3 +61,26 @@
 - Un document n'est enregistré qu'une fois (RG-LI-03) : une pièce du client se vise par le pont, jamais copiée.
 - Les factures électroniques d'autres plateformes agréées, pour un dossier non lié (S90), arrivent avec origine plateforme_agreee.
 - S26 (original gardé) est à revoir après l'étude des points de loi.
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'pieces_dossier' where not exists (select 1 from pg_constraint c where c.conrelid = 'pieces_dossier'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from pieces_dossier t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
+-- Compte cité
+select t.id from pieces_dossier t join users r on r.id = t.deposee_par where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from pieces_dossier t join liens_cabinet r on r.id = t.lien_id where r.societe_id <> t.client_societe_id;
+-- Référence entre lignes
+select t.id from pieces_dossier t join liens_cabinet r on r.id = t.lien_id where r.cabinet_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from pieces_dossier t join pieces_deposees r on r.id = t.piece_deposee_id where r.societe_id <> t.client_societe_id;
+-- Référence entre lignes
+select t.id from pieces_dossier t join suivis_pieces_cabinet r on r.id = t.suivi_piece_id where r.cabinet_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from pieces_dossier t join charges r on r.id = t.charge_id where r.societe_id <> t.client_societe_id;
+```

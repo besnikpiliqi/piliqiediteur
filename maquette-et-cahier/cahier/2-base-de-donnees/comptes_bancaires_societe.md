@@ -36,3 +36,14 @@
   - (societe_id, connexion_id) → connexions_bancaires (societe_id, id)
 - Contraintes : aucune
 - Déclencheurs : aucun
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'comptes_bancaires_societe' where not exists (select 1 from pg_constraint c where c.conrelid = 'comptes_bancaires_societe'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from comptes_bancaires_societe t join connexions_bancaires r on r.id = t.connexion_id where r.societe_id <> t.societe_id;
+```

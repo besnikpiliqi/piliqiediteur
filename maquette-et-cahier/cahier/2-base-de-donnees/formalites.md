@@ -37,3 +37,16 @@
   - (societe_id, operation_id) → operations_juridiques (societe_id, id)
 - Contraintes : aucune
 - Déclencheurs : aucun
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'formalites' where not exists (select 1 from pg_constraint c where c.conrelid = 'formalites'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from formalites t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from formalites t join operations_juridiques r on r.id = t.operation_id where r.societe_id <> t.societe_id;
+```

@@ -40,3 +40,18 @@
 - Contraintes : 
   - `temps_passes_minutes` : `minutes > 0`
 - Déclencheurs : aucun
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'temps_passes' where not exists (select 1 from pg_constraint c where c.conrelid = 'temps_passes'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from temps_passes t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from temps_passes t join missions_dossier r on r.id = t.mission_id where r.societe_id <> t.societe_id;
+-- Compte cité
+select t.id from temps_passes t join users r on r.id = t.user_id where r.societe_id <> t.societe_id;
+```

@@ -41,3 +41,16 @@
   - `declarations_prealables_sans_suppression_truncate`
   - `declarations_prealables_seule_la_remplacante`
 - declarations_prealables_seule_la_remplacante : seule remplacee_par se pose, une fois ; aucune autre colonne ne change.
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'declarations_prealables' where not exists (select 1 from pg_constraint c where c.conrelid = 'declarations_prealables'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from declarations_prealables t join declarations_prealables r on r.id = t.remplacee_par where r.societe_id <> t.societe_id;
+-- Compte cité
+select t.id from declarations_prealables t join users r on r.id = t.saisie_par where r.societe_id <> t.societe_id;
+```

@@ -47,3 +47,24 @@
   - `variables_paie_ajout_seul_truncate`
   - `variables_paie_ajout_seul_update`
   - `variables_paie_d_un_lien_actif`
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'variables_paie' where not exists (select 1 from pg_constraint c where c.conrelid = 'variables_paie'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from variables_paie t join liens_cabinet r on r.id = t.lien_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from variables_paie t join liens_cabinet r on r.id = t.lien_id where r.cabinet_id <> t.cabinet_id;
+-- Référence entre lignes
+select t.id from variables_paie t join salaries r on r.id = t.salarie_id where r.societe_id <> t.cabinet_id;
+-- Référence entre lignes
+select t.id from variables_paie t join pieces_deposees r on r.id = t.piece_deposee_id where r.societe_id <> t.societe_id;
+-- Compte cité
+select t.id from variables_paie t join users r on r.id = t.saisie_par where r.societe_id <> t.societe_id;
+-- Société visée
+select t.id from variables_paie t join societes r on r.id = t.cabinet_id where r.type_activite <> 'cabinet';
+```

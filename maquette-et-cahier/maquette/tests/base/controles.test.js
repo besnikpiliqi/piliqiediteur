@@ -1,4 +1,4 @@
-/* Les contrôles de la vérification de l'isolation de cahier/2 (« Contrôles par table »), rejoués sur le moteur
+/* Les contrôles de la vérification de l'isolation de cahier/2 (section « ## Contrôle de la nuit » du fichier de chaque table), rejoués sur le moteur
    (controles-du-cahier.js ; isolation.md de la revue du module 1, « Clés simples vers users ») :
    1. chaque contrôle des tables du module 1 se lit, et l'interprète suit la logique à trois valeurs de SQL ;
    2. sur le monde des tests, aucun ne rend de ligne ;

@@ -37,3 +37,17 @@
 - Déclencheurs : 
   - `tetes_journal_audit_sans_suppression_delete`
   - `tetes_journal_audit_sans_suppression_truncate`
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'tetes_journal_audit' where not exists (select 1 from pg_constraint c where c.conrelid = 'tetes_journal_audit'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Établissement dans la société de la ligne
+select t.id from tetes_journal_audit t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
+-- Chaînes
+-- tetes_journal_audit : la tête de chaque chaîne est sa dernière entrée, dans sa société et son établissement
+select t.id from tetes_journal_audit t where not (t.reprise_sequence is not distinct from t.sequence and t.reprise_empreinte is not distinct from t.empreinte) and not exists (select 1 from journal_audit j where j.societe_id = t.societe_id and j.etablissement_id is not distinct from t.etablissement_id and j.categorie = t.categorie and j.sequence = t.sequence and j.empreinte = t.empreinte);
+```

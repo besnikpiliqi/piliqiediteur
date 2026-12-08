@@ -40,3 +40,12 @@
   - `changements_fin_exercice_ajout_seul_delete`
   - `changements_fin_exercice_ajout_seul_truncate`
   - `changements_fin_exercice_ajout_seul_update`
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'changements_fin_exercice' where not exists (select 1 from pg_constraint c where c.conrelid = 'changements_fin_exercice'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+```

@@ -40,3 +40,16 @@
 - Contraintes : 
   - `adresses_reception_pdp_statut_connu` : `statut IN ('demandee', 'active', 'retiree')`
 - Déclencheurs : aucun
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'adresses_reception_pdp' where not exists (select 1 from pg_constraint c where c.conrelid = 'adresses_reception_pdp'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
+-- Établissement dans la société de la ligne
+select t.id from adresses_reception_pdp t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from adresses_reception_pdp t join connexions_pdp r on r.id = t.connexion_id where r.societe_id <> t.societe_id;
+```

@@ -58,3 +58,16 @@
   - `journal_audit_auteur_de_la_societe_ou_de_son_cabinet` : à l'insertion, refuse un auteur (auteur_id) qui n'est ni un compte de la société de l'entrée ni un compte d'un cabinet que liens_cabinet lie à cette société ; un auteur vide (l'éditeur, un traitement) passe, un compte absent est refusé par la clé auteur_id. Une entrée ne se modifie jamais (journal_audit_effacement_apres_expiration_update).
 - auteur_id peut être un compte du cabinet lié ou de l'expert-comptable déclaré : un export CSV de « Ventes et achats » s'écrit au journal du client (cahier, partie 4). C'est pourquoi sa clé vers users reste simple : une clé composée (societe_id, auteur_id) refuserait le compte du cabinet, d'une autre société. Le déclencheur journal_audit_auteur_de_la_societe_ou_de_son_cabinet refuse à l'écriture tout autre compte, et « Comptes cités » le vérifie chaque nuit.
 - S111 ajoute des catégories, pas de colonne : écritures comptables, livre de police, consultations des données des salariés et des foyers fiscaux, valeur avant et après d'un paramètre.
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'journal_audit' where not exists (select 1 from pg_constraint c where c.conrelid = 'journal_audit'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Compte cité
+select t.id from journal_audit t join users u on u.id = t.auteur_id where u.societe_id <> t.societe_id and not exists (select 1 from liens_cabinet l where l.societe_id = t.societe_id and l.cabinet_id = u.societe_id);
+-- Établissement dans la société de la ligne
+select t.id from journal_audit t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
+```

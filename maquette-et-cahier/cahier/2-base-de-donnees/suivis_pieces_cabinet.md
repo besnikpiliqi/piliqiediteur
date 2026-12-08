@@ -62,3 +62,37 @@
   - `suivis_pieces_cabinet_lien_actif_et_case_cochee`
 - suivis_pieces_cabinet_lien_actif_et_case_cochee refuse une ligne quand le lien n'est pas actif, l'établissement pas ouvert au lien ou la case de la pièce pas cochée.
 - Les tickets d'une journée et les encaissements d'un jour se suivent pièce par pièce : l'écran les regroupe, la base non.
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'suivis_pieces_cabinet' where not exists (select 1 from pg_constraint c where c.conrelid = 'suivis_pieces_cabinet'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from suivis_pieces_cabinet t join liens_cabinet r on r.id = t.lien_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from suivis_pieces_cabinet t join liens_cabinet r on r.id = t.lien_id where r.cabinet_id <> t.cabinet_id;
+-- Établissement dans la société de la ligne
+select t.id from suivis_pieces_cabinet t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from suivis_pieces_cabinet t join factures r on r.id = t.facture_id where r.etablissement_id <> t.etablissement_id;
+-- Référence entre lignes
+select t.id from suivis_pieces_cabinet t join avoirs r on r.id = t.avoir_id where r.etablissement_id <> t.etablissement_id;
+-- Référence entre lignes
+select t.id from suivis_pieces_cabinet t join paiements r on r.id = t.paiement_id where r.etablissement_id <> t.etablissement_id;
+-- Référence entre lignes
+select t.id from suivis_pieces_cabinet t join clotures_caisse r on r.id = t.cloture_caisse_id where r.etablissement_id <> t.etablissement_id;
+-- Référence entre lignes
+select t.id from suivis_pieces_cabinet t join factures_achat r on r.id = t.facture_achat_id where r.etablissement_id <> t.etablissement_id;
+-- Référence entre lignes
+select t.id from suivis_pieces_cabinet t join avoirs_fournisseur r on r.id = t.avoir_fournisseur_id where r.etablissement_id <> t.etablissement_id;
+-- Compte cité
+select t.id from suivis_pieces_cabinet t join users r on r.id = t.traitee_par where r.societe_id <> t.cabinet_id;
+-- Société visée
+select t.id from suivis_pieces_cabinet t join societes r on r.id = t.cabinet_id where r.type_activite <> 'cabinet';
+-- Lien et pont
+-- suivis_pieces_cabinet : l'établissement de la pièce est ouvert au lien
+select t.id from suivis_pieces_cabinet t join liens_cabinet l on l.id = t.lien_id where not (l.tous_les_etablissements or exists (select 1 from etablissements_cabinet o where o.lien_id = t.lien_id and o.etablissement_id = t.etablissement_id));
+```

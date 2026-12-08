@@ -38,3 +38,18 @@
   - (societe_id, associe_id) → associes (societe_id, id)
 - Contraintes : aucune
 - Déclencheurs : aucun
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'quotes_parts' where not exists (select 1 from pg_constraint c where c.conrelid = 'quotes_parts'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from quotes_parts t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from quotes_parts t join biens_immobiliers r on r.id = t.bien_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from quotes_parts t join associes r on r.id = t.associe_id where r.societe_id <> t.societe_id;
+```

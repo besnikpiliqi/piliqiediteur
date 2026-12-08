@@ -52,3 +52,22 @@
   - `mouvements_stock_auteur_de_l_etablissement`
 - Décision du 7 décembre 2026 : mouvements_stock_auteur_de_l_etablissement refuse un auteur qui n'est pas un compte de la société de l'établissement, ou qui est un collaborateur d'un cabinet ou un expert-comptable déclaré ; elle remplace etablissements_ouverts_a_l_expert_comptable, qui laissait un comptable écrire dans un établissement ouvert.
 - source_type et source_id désignent le document de l'établissement qui justifie le mouvement : facture d'achat validée, inventaire d'ouverture, vente, avoir, avoir fournisseur, mention de correction du livre (S47) ; mouvements_stock_justifies le vérifie.
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'mouvements_stock' where not exists (select 1 from pg_constraint c where c.conrelid = 'mouvements_stock'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
+-- Compte cité
+select t.id from mouvements_stock t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.cree_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
+-- Compte cité : un membre l'est de cet établissement
+select t.id from mouvements_stock t join affectations a on a.user_id = t.cree_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
+-- Référence entre lignes
+select t.id from mouvements_stock t join produits r on r.id = t.produit_id where r.etablissement_id <> t.etablissement_id;
+-- Référence entre lignes
+select t.id from mouvements_stock t join objets_rachetes r on r.id = t.objet_rachete_id where r.etablissement_id <> t.etablissement_id;
+-- Établissement dans la société de la ligne
+select t.id from mouvements_stock t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
+```

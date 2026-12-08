@@ -38,3 +38,16 @@
 - Contraintes : 
   - `missions_dossier_statut_connu` : `statut IN ('en_cours', 'terminee')`
 - Déclencheurs : aucun
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'missions_dossier' where not exists (select 1 from pg_constraint c where c.conrelid = 'missions_dossier'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from missions_dossier t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from missions_dossier t join lettres_mission r on r.id = t.lettre_mission_id where r.societe_id <> t.societe_id;
+```

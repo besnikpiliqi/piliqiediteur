@@ -44,3 +44,18 @@
   - `visas_revision_ajout_seul_delete`
   - `visas_revision_ajout_seul_truncate`
   - `visas_revision_ajout_seul_update`
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'visas_revision' where not exists (select 1 from pg_constraint c where c.conrelid = 'visas_revision'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from visas_revision t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
+-- Compte cité
+select t.id from visas_revision t join users r on r.id = t.vise_par where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from visas_revision t join revisions_cycle r on r.id = t.revision_cycle_id where r.societe_id <> t.societe_id;
+```

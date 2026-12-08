@@ -39,3 +39,16 @@
   - `comptes_expert_comptable_sans_suppression_delete`
   - `comptes_expert_comptable_sans_suppression_truncate`
 - L'expert-comptable déclaré lit les pièces sur une page « Ventes et achats » de l'espace de la société, en lecture seule : ni suivi des pièces, ni questions (S77), ni graphique (Q3 B).
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'comptes_expert_comptable' where not exists (select 1 from pg_constraint c where c.conrelid = 'comptes_expert_comptable'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from comptes_expert_comptable t join liens_cabinet r on r.id = t.lien_id where r.societe_id <> t.societe_id;
+-- Compte cité
+select t.id from comptes_expert_comptable t join users r on r.id = t.user_id where r.societe_id <> t.societe_id;
+```

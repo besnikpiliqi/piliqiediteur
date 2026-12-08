@@ -49,3 +49,18 @@
 - Déclencheurs : 
   - `invitations_d_un_cabinet`
 - Le client voit le type en lecture seule à l'activation et ne choisit que son mot de passe ; l'adresse de l'invitation devient son adresse de connexion (S72).
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'invitations_cabinet' where not exists (select 1 from pg_constraint c where c.conrelid = 'invitations_cabinet'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Compte cité
+select t.id from invitations_cabinet t join users r on r.id = t.invitee_par where r.societe_id <> t.societe_id;
+-- Compte cité
+select t.id from invitations_cabinet t join users r on r.id = t.retiree_par where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from invitations_cabinet t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
+```

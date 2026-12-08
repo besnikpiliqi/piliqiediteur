@@ -51,3 +51,18 @@
   - `affectations_portee_de_l_administrateur` : différé à la fin de la transaction (CONSTRAINT TRIGGER … DEFERRABLE INITIALLY DEFERRED) : pour le compte de chaque affectation supprimée, ou dont le compte change, refuse qu'un compte encore administrateur à la fin de la transaction reste sans affectation, ou garde societe.parametres.gerer sans son affectation à tous les établissements ; un changement de portée supprime puis insère les affectations, et retire les paramètres de la société, dans la même transaction.
 - Un membre du cabinet n'est affecté qu'à un établissement de son cabinet, ce que garantit la clé composée (societe_id, etablissement_id).
 - Toute action qui supprime une affectation (un établissement retiré de la sélection d'un administrateur, un changement de rôle) supprime d'abord ses autorisations, puis l'affectation, dans la même transaction (écart 4, RG-BD-07) ; un compte retiré de la société garde son rôle et son établissement.
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'affectations' where not exists (select 1 from pg_constraint c where c.conrelid = 'affectations'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Compte cité
+select t.id from affectations t join users u on u.id = t.nomme_par where u.societe_id <> t.societe_id;
+-- Compte cité
+select t.id from affectations t join users r on r.id = t.user_id where r.societe_id <> t.societe_id;
+-- Établissement dans la société de la ligne
+select t.id from affectations t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
+```

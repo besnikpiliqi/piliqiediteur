@@ -66,3 +66,21 @@
 - Le SIREN d'un dossier est unique dans le cabinet seulement, jamais dans tout le logiciel (S71, S122).
 - Créer un dossier ne lit jamais les sociétés inscrites ; seul le geste « Inviter sur PILIQI » apprend que le SIREN est inscrit (S126).
 - dossiers_cabinet_d_un_cabinet : la société de la ligne est de type cabinet.
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'dossiers_cabinet' where not exists (select 1 from pg_constraint c where c.conrelid = 'dossiers_cabinet'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from dossiers_cabinet t join liens_cabinet r on r.id = t.lien_id where r.cabinet_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from dossiers_cabinet t join dossiers_cabinet r on r.id = t.dossier_entreprise_id where r.societe_id <> t.societe_id;
+-- Compte cité
+select t.id from dossiers_cabinet t join users r on r.id = t.cree_par where r.societe_id <> t.societe_id;
+-- Lien et pont
+-- dossiers_cabinet : le lien du dossier est un lien de ce cabinet
+select t.id from dossiers_cabinet t join liens_cabinet l on l.id = t.lien_id where l.cabinet_id <> t.societe_id;
+```

@@ -1,9 +1,9 @@
-/* Les contrôles de la vérification de l'isolation (cahier/2, 0-controle-verifier-isolation.md, « Contrôles par table »), rejoués sur le moteur d'une page.
+/* Les contrôles de la vérification de l'isolation (cahier/2, section « ## Contrôle de la nuit » du fichier de chaque table), rejoués sur le moteur d'une page.
 
-   La vérification nocturne de PILIQI (php artisan app:verifier-isolation) lance chaque requête de cette partie de
-   cahier/2 (0-controle-verifier-isolation.md) sur PostgreSQL ; une requête qui rend une ligne signale une faute d'isolation que la base n'a pas refusée
+   La vérification nocturne de PILIQI (php artisan app:verifier-isolation) lance chaque requête de cette section de
+   chaque fichier de table de cahier/2 sur PostgreSQL ; une requête qui rend une ligne signale une faute d'isolation que la base n'a pas refusée
    (une clé simple vers users, par exemple). La maquette n'a pas de PostgreSQL : ce fichier lit les mêmes requêtes dans
-   cahier/2, pour les tables du module 1, et les exécute sur les lignes du moteur, avec un interprète de la seule forme
+   le fichier de chaque table de cahier/2, pour les tables du module 1, et les exécute sur les lignes du moteur, avec un interprète de la seule forme
    qu'elles ont :
 
      select <colonnes ou 1> from <table> <alias> [join <table> <alias> on <condition>]… where <condition>
@@ -17,30 +17,37 @@
 'use strict';
 
 const fs = require('node:fs');
-const { FICHIER_DU_CONTROLE, TABLES_DU_MODULE_1 } = require('./charger.js');
+const path = require('node:path');
+const { CAHIER_2, TABLES_DU_MODULE_1 } = require('./charger.js');
 
+const TITRE_DE_LA_SECTION = '## Contrôle de la nuit';
+/* Les sections du fichier commun (0-controle-verifier-isolation.md) dont une requête qui ne vise qu'une table est recopiée à
+   la fin du bloc SQL de cette table, sous un commentaire qui nomme la section. Ces requêtes ne sont pas de la forme que
+   l'interprète lit (jointure à gauche, cross join lateral, not (…), union all) : elles ne se rejouent que sur PostgreSQL,
+   et la lecture s'arrête au premier de ces commentaires. */
+const SECTIONS_D_ORIGINE = Object.freeze([
+  'Tables dérivées et racine', 'Références polymorphes', 'Ventes et encaissements', 'Chaînes', 'Lien et pont',
+]);
 const TITRE_DE_LA_PORTEE = 'Clé de sa portée';
 const MOTS = Object.freeze(['select', 'from', 'join', 'on', 'where', 'and', 'or', 'not', 'exists', 'is', 'null']);
 
-/** Les contrôles des tables du module 1 : [{ table, titre, requete }], dans l'ordre de cahier/2. */
+/** Les contrôles des tables du module 1 : [{ table, titre, requete }], dans l'ordre des tables du module (celui de cahier/2). */
 function controlesDuCahier() {
-  const texte = fs.readFileSync(FICHIER_DU_CONTROLE, 'utf8');
-  const debut = texte.indexOf('\n## Contrôles par table');
-  if (debut === -1) {
-    throw new Error('0-controle-verifier-isolation.md n\'a pas de partie « Contrôles par table »');
-  }
-  const fin = texte.indexOf('\n## ', debut + 1);
-  const partie = texte.slice(debut, fin === -1 ? texte.length : fin);
   const controles = [];
-  partie.split('\n### ').slice(1).forEach((section) => {
-    const nom = /^`([a-z_]+)`/u.exec(section);
-    if (nom === null) {
-      throw new Error(`section de « Contrôles par table » sans nom de table : ${section.slice(0, 60)}`);
-    }
-    if (!TABLES_DU_MODULE_1.includes(nom[1])) {
+  TABLES_DU_MODULE_1.forEach((table) => {
+    const fichier = path.join(CAHIER_2, `${table}.md`);
+    if (!fs.existsSync(fichier)) {
       return;
     }
-    const lignes = section.split('\n');
+    const texte = fs.readFileSync(fichier, 'utf8');
+    const debut = texte.indexOf(`\n${TITRE_DE_LA_SECTION}\n`);
+    if (debut === -1) {
+      return;
+    }
+    const fin = texte.indexOf('\n## ', debut + 1);
+    const section = texte.slice(debut, fin === -1 ? texte.length : fin).split('\n');
+    const arret = section.findIndex((ligne) => SECTIONS_D_ORIGINE.some((origine) => ligne === `-- ${origine}`));
+    const lignes = arret === -1 ? section : section.slice(0, arret);
     lignes.forEach((ligne, rang) => {
       if (!ligne.startsWith('-- ')) {
         return;
@@ -51,9 +58,9 @@ function controlesDuCahier() {
       }
       const requete = lignes[rang + 1];
       if (requete === undefined || !requete.startsWith('select ')) {
-        throw new Error(`${nom[1]} : le contrôle « ${titre} » n'est pas suivi de sa requête`);
+        throw new Error(`${table} : le contrôle « ${titre} » n'est pas suivi de sa requête`);
       }
-      controles.push(Object.freeze({ table: nom[1], titre, requete }));
+      controles.push(Object.freeze({ table, titre, requete }));
     });
   });
   return Object.freeze(controles);

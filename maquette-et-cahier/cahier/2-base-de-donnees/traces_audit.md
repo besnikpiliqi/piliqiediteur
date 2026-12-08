@@ -33,3 +33,14 @@
   - `traces_audit_effacement_apres_expiration_delete`
   - `traces_audit_effacement_apres_expiration_truncate`
   - `traces_audit_effacement_apres_expiration_update`
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'traces_audit' where not exists (select 1 from pg_constraint c where c.conrelid = 'traces_audit'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.entree_audit_id from traces_audit t join journal_audit r on r.id = t.entree_audit_id where r.societe_id <> t.societe_id;
+```

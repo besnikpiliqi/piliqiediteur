@@ -35,3 +35,16 @@
   - `clotures_caisse_personnelles_rachats_ajout_seul_update`
   - `clotures_caisse_personnelles_rachats_en_especes`
 - clotures_caisse_personnelles_rachats_en_especes : le rachat est payé en espèces et inscrit par le vendeur de la caisse.
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'clotures_caisse_personnelles_rachats' where not exists (select 1 from pg_constraint c where c.conrelid = 'clotures_caisse_personnelles_rachats'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.rachat_id from clotures_caisse_personnelles_rachats t join rachats r on r.id = t.rachat_id where r.etablissement_id <> t.etablissement_id;
+-- Référence entre lignes
+select t.rachat_id from clotures_caisse_personnelles_rachats t join clotures_caisse_personnelles r on r.id = t.cloture_caisse_personnelle_id where r.etablissement_id <> t.etablissement_id;
+```

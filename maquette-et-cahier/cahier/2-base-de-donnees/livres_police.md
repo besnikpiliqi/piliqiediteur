@@ -55,3 +55,24 @@
   - `livres_police_auteur_de_l_etablissement`
 - livres_police_papier_avant_l_ouverture : la date de clôture du livre papier ne dépasse pas le jour d'ouverture, dans le calendrier de l'établissement.
 - livres_police_d_une_societe_commerce : toute société « Commerce ou atelier » peut ouvrir un livre par établissement, jamais une société de services (S87) ; à revoir après l'étude des types d'activité.
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'livres_police' where not exists (select 1 from pg_constraint c where c.conrelid = 'livres_police'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
+-- Établissement dans la société de la ligne
+select t.id from livres_police t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from livres_police t join declarations_prealables r on r.id = t.declaration_id where r.societe_id <> t.societe_id;
+-- Compte cité
+select t.id from livres_police t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.ouvert_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
+-- Compte cité : un membre l'est de cet établissement
+select t.id from livres_police t join affectations a on a.user_id = t.ouvert_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
+-- Compte cité
+select t.id from livres_police t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.clos_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
+-- Compte cité : un membre l'est de cet établissement
+select t.id from livres_police t join affectations a on a.user_id = t.clos_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
+```

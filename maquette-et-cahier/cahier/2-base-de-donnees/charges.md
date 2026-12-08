@@ -98,3 +98,24 @@
 - validee_par : cabinet, expert_comptable ou proprietaire ; le propriétaire ne valide que quand aucun comptable ne valide les charges de sa société.
 - deposee_par peut être un vendeur, pour ses seules notes de frais (« Charges : déposer mes notes de frais », S82).
 - Si le mois de TVA de la charge est déjà déclaré (S98), l'extourne et la charge nouvelle prennent le mois en cours, sinon le mois de la charge (S94).
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'charges' where not exists (select 1 from pg_constraint c where c.conrelid = 'charges'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Compte cité
+select t.id from charges t join users u on u.id = t.deposee_par where u.societe_id <> t.societe_id and not exists (select 1 from liens_cabinet l where l.societe_id = t.societe_id and l.cabinet_id = u.societe_id);
+-- Compte cité
+select t.id from charges t join users u on u.id = t.validee_par_compte where u.societe_id <> t.societe_id and not exists (select 1 from liens_cabinet l where l.societe_id = t.societe_id and l.cabinet_id = u.societe_id);
+-- Compte cité
+select t.id from charges t join users u on u.id = t.renvoyee_par where u.societe_id <> t.societe_id and not exists (select 1 from liens_cabinet l where l.societe_id = t.societe_id and l.cabinet_id = u.societe_id);
+-- Établissement dans la société de la ligne
+select t.id from charges t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from charges t join types_de_charge_de_la_societe r on r.id = t.type_de_la_societe_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from charges t join charges r on r.id = t.charge_corrigee_id where r.societe_id <> t.societe_id;
+```

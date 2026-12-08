@@ -38,3 +38,14 @@
   - `sirets_etablissements_sans_suppression_delete`
   - `sirets_etablissements_sans_suppression_truncate`
 - sirets_etablissements_siret_reserve est l'unicité « SIRET réservé » de la liste fermée.
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'sirets_etablissements' where not exists (select 1 from pg_constraint c where c.conrelid = 'sirets_etablissements'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Établissement dans la société de la ligne
+select t.id from sirets_etablissements t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
+```

@@ -34,3 +34,14 @@
 - Ce que font ses déclencheurs :
   - `autorisations_societe_administrateur_seul` : refuse une autorisation de société pour un compte qui n'est pas administrateur.
   - `autorisations_societe_parametres_avec_tous` : refuse societe.parametres.gerer pour un compte qui n'a pas d'affectation à tous les établissements (affectation sans établissement) ; affectations_portee_de_l_administrateur refuse de retirer cette affectation à qui la garde.
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'autorisations_societe' where not exists (select 1 from pg_constraint c where c.conrelid = 'autorisations_societe'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Compte cité
+select t.user_id, t.autorisation from autorisations_societe t join users r on r.id = t.user_id where r.societe_id <> t.societe_id;
+```

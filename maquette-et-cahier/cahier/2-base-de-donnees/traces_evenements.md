@@ -33,3 +33,14 @@
   - `traces_evenements_effacement_apres_expiration_delete`
   - `traces_evenements_effacement_apres_expiration_truncate`
   - `traces_evenements_effacement_apres_expiration_update`
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'traces_evenements' where not exists (select 1 from pg_constraint c where c.conrelid = 'traces_evenements'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.enregistrement_fiscal_id from traces_evenements t join enregistrements_fiscaux r on r.id = t.enregistrement_fiscal_id where r.etablissement_id <> t.etablissement_id;
+```

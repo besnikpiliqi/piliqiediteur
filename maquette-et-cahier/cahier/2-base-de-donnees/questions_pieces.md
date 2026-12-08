@@ -54,3 +54,26 @@
   - `questions_pieces_reponse_d_un_compte_qui_voit_la_piece`
   - `questions_pieces_texte_fige`
 - Répond tout compte de la société qui voit la pièce visée ; un compte ne voit que les questions des pièces qu'il voit (S78).
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'questions_pieces' where not exists (select 1 from pg_constraint c where c.conrelid = 'questions_pieces'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from questions_pieces t join liens_cabinet r on r.id = t.lien_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from questions_pieces t join liens_cabinet r on r.id = t.lien_id where r.cabinet_id <> t.cabinet_id;
+-- Référence entre lignes
+select t.id from questions_pieces t join suivis_pieces_cabinet r on r.id = t.suivi_piece_id where r.societe_id <> t.societe_id;
+-- Compte cité
+select t.id from questions_pieces t join users r on r.id = t.posee_par where r.societe_id <> t.cabinet_id;
+-- Compte cité
+select t.id from questions_pieces t join users r on r.id = t.repondue_par where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from questions_pieces t join pieces_deposees r on r.id = t.piece_deposee_id where r.societe_id <> t.societe_id;
+-- Société visée
+select t.id from questions_pieces t join societes r on r.id = t.cabinet_id where r.type_activite <> 'cabinet';
+```

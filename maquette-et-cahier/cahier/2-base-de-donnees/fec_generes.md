@@ -45,3 +45,18 @@
   - `fec_generes_ajout_seul_delete`
   - `fec_generes_ajout_seul_truncate`
   - `fec_generes_ajout_seul_update`
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'fec_generes' where not exists (select 1 from pg_constraint c where c.conrelid = 'fec_generes'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from fec_generes t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
+-- Compte cité
+select t.id from fec_generes t join users r on r.id = t.genere_par where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from fec_generes t join exercices_dossier r on r.id = t.exercice_id where r.societe_id <> t.societe_id;
+```

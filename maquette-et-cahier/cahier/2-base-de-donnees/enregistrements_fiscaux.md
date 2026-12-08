@@ -50,3 +50,21 @@
   - `garde_regime_tva_enregistrements_fiscaux`
   - `garde_vente_enregistrements_fiscaux`
 - S12 : le journal des événements continue d'inscrire chaque lecture des pièces de l'établissement par le cabinet lié ou l'expert-comptable déclaré (événement 130) ; operateur_id peut donc citer leur compte. À revoir après l'étude des points de loi.
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'enregistrements_fiscaux' where not exists (select 1 from pg_constraint c where c.conrelid = 'enregistrements_fiscaux'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
+-- Compte cité
+select t.id from enregistrements_fiscaux t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.operateur_id where u.societe_id <> e.societe_id and not exists (select 1 from liens_cabinet l where l.societe_id = e.societe_id and l.cabinet_id = u.societe_id);
+-- Compte cité : un membre l'est de cet établissement
+select t.id from enregistrements_fiscaux t join affectations a on a.user_id = t.operateur_id and a.role is not null where a.etablissement_id <> t.etablissement_id;
+-- Établissement dans la société de la ligne
+select t.id from enregistrements_fiscaux t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
+-- Chaînes
+-- enregistrements_fiscaux : chaque maillon suit le précédent de sa chaîne, dans son établissement
+select e.id from enregistrements_fiscaux e where e.sequence > (select min(f.sequence) from enregistrements_fiscaux f where f.etablissement_id = e.etablissement_id and f.chaine = e.chaine) and not exists (select 1 from enregistrements_fiscaux p where p.etablissement_id = e.etablissement_id and p.chaine = e.chaine and p.sequence = e.sequence - 1 and p.signature = e.signature_precedente);
+```

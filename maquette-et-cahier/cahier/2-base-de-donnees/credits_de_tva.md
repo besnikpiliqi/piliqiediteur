@@ -56,3 +56,16 @@
   - `credits_de_tva_figee`
   - `credits_de_tva_sans_suppression_delete`
   - `credits_de_tva_sans_suppression_truncate`
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'credits_de_tva' where not exists (select 1 from pg_constraint c where c.conrelid = 'credits_de_tva'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Compte cité
+select t.id from credits_de_tva t join users u on u.id = t.saisi_par where u.societe_id <> t.societe_id and not exists (select 1 from liens_cabinet l where l.societe_id = t.societe_id and l.cabinet_id = u.societe_id);
+-- Compte cité
+select t.id from credits_de_tva t join users u on u.id = t.verifie_par where u.societe_id <> t.societe_id and not exists (select 1 from liens_cabinet l where l.societe_id = t.societe_id and l.cabinet_id = u.societe_id);
+```

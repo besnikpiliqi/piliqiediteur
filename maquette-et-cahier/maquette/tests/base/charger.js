@@ -12,6 +12,7 @@ const { execFileSync } = require('node:child_process');
 const DOSSIER_DE_LA_MAQUETTE = path.join(__dirname, '..', '..');
 const DOSSIER_DE_LA_BASE = path.join(DOSSIER_DE_LA_MAQUETTE, 'demo', 'base');
 const CAHIER_2 = path.join(DOSSIER_DE_LA_MAQUETTE, '..', 'cahier', '2-base-de-donnees');
+/** Le fichier des contrôles de la nuit qui ne sont propres à aucune table ; ceux d'une table sont dans « ## Contrôle de la nuit » de son fichier. */
 const FICHIER_DU_CONTROLE = path.join(CAHIER_2, '0-controle-verifier-isolation.md');
 const PARTIES = Array.from({ length: 16 }, (_, rang) => `declencheurs/p${String(rang + 1).padStart(2, '0')}.js`);
 

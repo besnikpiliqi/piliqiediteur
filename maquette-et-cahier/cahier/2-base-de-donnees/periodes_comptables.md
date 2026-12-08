@@ -44,3 +44,20 @@
   - `periodes_comptables_etat_connu` : `etat IN ('ouverte', 'cloture_provisoire', 'cloturee')`
 - Déclencheurs : 
   - `periodes_comptables_cloture_definitive_figee`
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'periodes_comptables' where not exists (select 1 from pg_constraint c where c.conrelid = 'periodes_comptables'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from periodes_comptables t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
+-- Compte cité
+select t.id from periodes_comptables t join users r on r.id = t.cloturee_par where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from periodes_comptables t join exercices_dossier r on r.id = t.exercice_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from periodes_comptables t join journaux_dossier r on r.id = t.journal_id where r.societe_id <> t.societe_id;
+```

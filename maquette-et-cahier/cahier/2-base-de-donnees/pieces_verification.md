@@ -45,3 +45,14 @@
   - `pieces_verification_sans_suppression_delete`
   - `pieces_verification_sans_suppression_truncate`
 - S26 : garder l'original tel qu'il est reçu, à côté de la copie nettoyée, est à revoir après l'étude des points de loi.
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'pieces_verification' where not exists (select 1 from pg_constraint c where c.conrelid = 'pieces_verification'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Compte cité
+select t.id from pieces_verification t join users u on u.id = t.deposee_par where u.societe_id <> t.societe_id;
+```

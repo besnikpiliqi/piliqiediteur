@@ -34,3 +34,12 @@
   - societe_id → societes (id)
 - Contraintes : aucune
 - Déclencheurs : aucun
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'cycles_revision' where not exists (select 1 from pg_constraint c where c.conrelid = 'cycles_revision'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+```

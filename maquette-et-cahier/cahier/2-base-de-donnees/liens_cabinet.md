@@ -65,3 +65,20 @@
 - liens_cabinet_comptes_des_deux_societes : refuse un compte (demande_par, repondu_par, termine_par) qui n'est ni de la société cliente (societe_id) ni du cabinet (cabinet_id) du lien.
 - cabinet_id vise la société du cabinet (SOCIETES_VISEES) ; unique (cabinet_id, id) rend possibles les clés (cabinet_id, lien_id) des tables du cabinet.
 - Un lien actif ou une déclaration n'ouvre aucun écran d'établissement : il ouvre la lecture des pièces que cochent les huit cases, dans les établissements ouverts (tous_les_etablissements ou etablissements_cabinet).
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'liens_cabinet' where not exists (select 1 from pg_constraint c where c.conrelid = 'liens_cabinet'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Société visée
+select t.id from liens_cabinet t join societes r on r.id = t.cabinet_id where r.type_activite <> 'cabinet';
+-- Compte cité
+select t.id from liens_cabinet t join users u on u.id = t.demande_par where u.societe_id <> t.societe_id;
+-- Compte cité
+select t.id from liens_cabinet t join users u on u.id = t.repondu_par where u.societe_id <> t.societe_id;
+-- Compte cité
+select t.id from liens_cabinet t join users u on u.id = t.termine_par where u.societe_id <> t.societe_id;
+```

@@ -43,3 +43,16 @@
   - `exercices_dossier_clos_date` : `(etat = 'clos') = (clos_le IS NOT NULL)`
 - Déclencheurs : 
   - `exercices_dossier_jamais_rouverts`
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'exercices_dossier' where not exists (select 1 from pg_constraint c where c.conrelid = 'exercices_dossier'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from exercices_dossier t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
+-- Compte cité
+select t.id from exercices_dossier t join users r on r.id = t.clos_par where r.societe_id <> t.societe_id;
+```

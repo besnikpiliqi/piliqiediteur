@@ -40,3 +40,14 @@
 - Déclencheurs : 
   - `comptes_dossier_comptes_supprimes_refuses`
 - comptes_dossier_comptes_supprimes_refuses : pour un exercice ouvert depuis le 1er janvier 2025, les comptes supprimés par le règlement ANC 2022-06 sont refusés (EF-M02-02).
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'comptes_dossier' where not exists (select 1 from pg_constraint c where c.conrelid = 'comptes_dossier'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from comptes_dossier t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
+```

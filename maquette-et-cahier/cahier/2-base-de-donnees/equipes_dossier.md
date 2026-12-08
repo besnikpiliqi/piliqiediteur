@@ -40,3 +40,18 @@
   - `equipes_dossier_d_un_compte_du_cabinet`
 - Un rôle par personne et par dossier, comme la maquette ; le cumul des rôles du cahier (RG-DR-01) et plusieurs signataires (Q2) sont à revoir après l'étude de l'équipe du cabinet.
 - Le client lié lit les seules personnes de l'équipe de son dossier et leur rôle (S128).
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'equipes_dossier' where not exists (select 1 from pg_constraint c where c.conrelid = 'equipes_dossier'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Compte cité
+select t.id from equipes_dossier t join users u on u.id = t.confie_par where u.societe_id <> t.societe_id;
+-- Compte cité
+select t.id from equipes_dossier t join users r on r.id = t.user_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from equipes_dossier t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
+```

@@ -57,6 +57,6 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
 
 - Demandes répétées : chaque émission, vente à la caisse, émission de devis, paiement, contre-passation, avoir, dépôt de garantie reçu, rendu ou gardé (reçu d'indemnité compris), visa d'un bordereau de détaxe, remboursement de la détaxe, envoi, fermeture de caisse, clôture du jour, validation d'achat, prorata prévisionnel et CA3 notée porte un jeton unique, lié au contenu de la demande (celui de la caisse est celui de son panier).
   - Le visa et le remboursement de la détaxe, le prorata prévisionnel et la CA3 notée s'inscrivent aussi au journal d'audit.
-  - Une demande répétée après une réponse perdue renvoie le résultat déjà enregistré, sans doublon.
+  - Une demande répétée après une réponse perdue renvoie le résultat déjà enregistré, sans doublon, seulement après les mêmes contrôles de portée et d'autorisation qu'une demande neuve : un compte qui ne voit plus la cible ou n'a plus le droit reçoit exactement la réponse d'une demande neuve. Cela vaut pour chaque geste qui porte un jeton.
   - Le même jeton avec une demande différente est refusé.
   - Les autres gestes sont protégés par leur état ou une contrainte d'unicité.

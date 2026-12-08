@@ -19,6 +19,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
 ## Produit
 
 - Chaque société est strictement isolée des autres, et dans une société chaque établissement est strictement isolé (`BelongsToEtablissement` + `EtablissementScope`) : aucun client, produit, service, document, stock, caisse ni réglage local n'est jamais partagé ni mélangé entre établissements, ni copié d'une société à une autre. Les fournisseurs sont ceux de la société (`BelongsToSociete`), partagés par ses établissements : aucun écran ni aucun message d'un établissement ne montre l'achat d'un autre établissement chez un fournisseur.
+- Aucun identifiant interne (`id`) d'une ligne ne sort vers un écran, une adresse, un geste, un fichier ou un message : chaque ligne s'y désigne par son uuid, tiré au hasard, car un `id` qui se suit laisserait compter ce que créent les autres établissements et sociétés ; les colonnes secrètes (mot de passe, jetons) ne sortent jamais.
 - Les données propres à une société utilisent `BelongsToSociete` + `SocieteScope` :
   - journal d'audit, vérifications, identifiants de connexion ;
   - ses déclarations du crédit de TVA, ses transmissions de la propriété ;

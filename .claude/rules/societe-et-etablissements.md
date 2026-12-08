@@ -77,7 +77,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - Chaque changement d'un réglage qui touche la conformité s'inscrit au journal des événements de chacun de ses établissements.
   - Établissements :
     - Chacun garde sa caisse, ses stocks, ses ventes, ses factures, ses clients, ses produits, son équipe, ses activités et ses paramètres locaux (coordonnées, références d'acheteur, barème, relances, échéance et mentions des factures) ; les fournisseurs sont ceux de la société (voir « Clients, produits, fournisseurs ») ; aucun n'a de privilège sur les autres, un établissement principal peut seulement être indiqué.
-    - Il a un code court, unique dans la société, définitif dès son premier document, inséré dans tous ses numéros (FAC-LYON1-2026-000001).
+    - Il a un code court, unique dans la société, définitif dès son premier document, inséré dans tous ses numéros (FAC-LYON1-2026-000001) ; il se choisit et se change seulement par le propriétaire ou un administrateur autorisé ayant accès à tous les établissements, pour que l'unicité du code ne se révèle jamais à qui ne les voit pas tous.
     - Un retour ou un paiement se fait dans l'établissement qui a vendu ; aucun transfert de marchandises entre établissements.
   - SIREN : il ne change jamais.
     - Une inscription faite sous un SIREN erroné se clôt faute de code, ce qui libère ce SIREN.

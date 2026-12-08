@@ -62,4 +62,5 @@ const { chromium } = require('playwright');
   for (const [p, m] of Object.entries(menus)) console.log('menu ' + p + ' : ' + m);
   console.log(errs.length ? [...new Set(errs)].join('\n') : 'aucune erreur');
   await b.close();
+  process.exit(errs.length ? 1 : 0);
 })();

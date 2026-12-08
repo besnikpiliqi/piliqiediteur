@@ -19,7 +19,7 @@
 'use strict';
 
 const { chargerLaPage, TABLES_DU_MODULE_1 } = require('./charger.js');
-const { leModele, horlogeDeTest, creerMoteur, passeLuhn, etablissement, INSTANT_DU_MONDE } = require('./contexte.js');
+const { leModele, horlogeDeTest, creerMoteur, passeLuhn, etablissement, INSTANT_DU_MONDE, SIRENS } = require('./contexte.js');
 
 const JOUR_DU_MONDE = '2027-12-03';
 const EMPREINTE_DES_DONNEES = 'monde-des-tests-de-la-base';
@@ -90,6 +90,56 @@ function siretAvecCle(debut) {
   const chiffre = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9].find((candidat) => passeLuhn(`${debut}${candidat}`));
   return `${debut}${chiffre}`;
 }
+
+/** L'entrée d'un établissement au répertoire Sirene simulé du monde, sauf ce que chaque scénario y change. */
+const ENTREE_DU_MONDE = Object.freeze({
+  enseigne: 'CAVE DU MONDE', adresse: '5 place des Terreaux', complement_adresse: null, code_postal: '69001', code_commune: '69381', ville: 'Lyon',
+  code_activite: '47.25Z', nomenclature_activite: 'naf_rev2', etat: 'actif', diffusion_partielle: false,
+});
+/**
+ * Le répertoire Sirene simulé du monde des tests (Services.insee), que ouvrirUnePage donne à la page à son chargement :
+ * les SIRET de la société A que les scénarios créent, chacun avec ses 4 premiers chiffres de NIC et ce que son entrée
+ * change à ENTREE_DU_MONDE. Les valeurs mal formées sont celles d'un répertoire que le geste contrôle comme une saisie.
+ */
+const ENTREES_DU_MONDE = Object.freeze({
+  A3: ['0003', {}],
+  A4: ['0004', { adresse: '2 rue de la République', code_postal: '69002', code_commune: '69382' }],
+  ferme: ['0005', { etat: 'ferme' }],
+  partielle: ['0006', { enseigne: null, adresse: null, code_postal: null, code_activite: '47.29Z', diffusion_partielle: true }],
+  naf2025: ['0007', { code_activite: '47.71Y', nomenclature_activite: 'naf_2025' }],
+  villeVide: ['0008', { ville: ' ' }],
+  ville100: ['0009', { ville: 'v'.repeat(100) }],
+  ville101: ['0010', { ville: 'v'.repeat(101) }],
+  postalA4Chiffres: ['0011', { code_postal: '6900' }],
+  postal00100: ['0012', { code_postal: '00100' }],
+  postal01000: ['0013', { code_postal: '01000', code_commune: '01053', ville: 'Bourg-en-Bresse' }],
+  communeInvalide: ['0014', { code_commune: '2C001' }],
+  communeEtPostalDifferents: ['0015', { code_postal: '75001', code_commune: '97801' }],
+  communeDeCorsePostalDeMetropole: ['0016', { code_postal: '69001', code_commune: '2A004' }],
+  postalInvalideAvecCommune: ['0017', { code_postal: 'abcde', code_commune: '69381' }],
+  sansCommune: ['0018', { code_commune: null }],
+  communeDeCorse: ['0019', { code_postal: '20000', code_commune: '2A004', ville: 'Ajaccio' }],
+  postalDeCorse: ['0020', { code_postal: '20200', code_commune: null, ville: 'Bastia' }],
+  monaco: ['0021', { code_postal: '98000', code_commune: null, ville: 'Monaco' }],
+  nouvelleCaledonie: ['0022', { code_postal: '98800', code_commune: null, ville: 'Nouméa' }],
+  polynesie: ['0023', { code_postal: '98714', code_commune: '98735', ville: 'Papeete' }],
+  saintMartin: ['0024', { code_postal: '97150', code_commune: null, ville: 'Marigot' }],
+  saintBarthelemy: ['0025', { code_postal: '97133', code_commune: null, ville: 'Gustavia' }],
+  saintPierreEtMiquelon: ['0026', { code_postal: '97500', code_commune: null, ville: 'Saint-Pierre' }],
+  communeDeSaintMartin: ['0027', { code_postal: '97150', code_commune: '97801', ville: 'Marigot' }],
+  guadeloupe: ['0028', { code_postal: '97100', code_commune: null, ville: 'Basse-Terre' }],
+  martinique: ['0029', { code_postal: '97200', code_commune: null, ville: 'Fort-de-France' }],
+  reunion: ['0030', { code_postal: '97400', code_commune: null, ville: 'Saint-Denis' }],
+  guyane: ['0031', { code_postal: '97300', code_commune: null, ville: 'Cayenne' }],
+  mayotte: ['0032', { code_postal: '97600', code_commune: null, ville: 'Mamoudzou' }],
+  partielleDeSaintMartin: ['0033', { enseigne: null, adresse: null, code_postal: null, code_commune: '97801', ville: 'Marigot', diffusion_partielle: true }],
+  inconnu: ['0099', null],
+});
+/** Le SIRET (clé juste) de chaque entrée du monde, par son nom ; « inconnu » n'est pas au répertoire. */
+const REPERTOIRE = Object.freeze(Object.fromEntries(Object.entries(ENTREES_DU_MONDE).map(([nom, [nic]]) => [nom, siretAvecCle(`${SIRENS.A}${nic}`)])));
+/** Les entrées du monde au format de numeros-fictifs.json, que chargerLaPage ajoute au répertoire de la page. */
+const REPERTOIRE_DU_MONDE = Object.freeze(Object.entries(ENTREES_DU_MONDE).filter(([, [, entree]]) => entree !== null)
+  .map(([nom, [, entree]]) => ({ valeur: REPERTOIRE[nom], societe: `Société ${SIRENS.A}`, etablissement: nom, repertoire: { ...ENTREE_DU_MONDE, ...entree } })));
 
 /** Une valeur de la page en objets simples de ce processus (les objets d'un contexte vm ont un autre prototype). */
 function simple(valeur) {
@@ -208,7 +258,7 @@ async function ouvrirUnePage(options = {}) {
   } = options;
   const { lignes, ids, uuids, noms } = leMonde();
   const consignes = [];
-  const page = chargerLaPage({ console: { error: (...elements) => consignes.push(elements) }, avantLeScellement });
+  const page = chargerLaPage({ console: { error: (...elements) => consignes.push(elements) }, avantLeScellement, repertoire: REPERTOIRE_DU_MONDE });
   page.Session.brancherStockage(stockage);
   const ouverture = await page.Persistance.ouvrir({
     indexedDB,
@@ -282,5 +332,5 @@ async function ouvrirUnePage(options = {}) {
 
 module.exports = {
   COMPTES, SESSIONS, JOUR_DU_MONDE, EMPREINTE_DES_DONNEES, INSTANT_DU_MONDE, SECRET_DES_PAGES, TABLES_DES_NOMS,
-  motDePasse, siretAvecCle, simple, fabrique, leMonde, stockageEnMemoire, ouvrirUnePage,
+  motDePasse, siretAvecCle, simple, fabrique, leMonde, stockageEnMemoire, ouvrirUnePage, REPERTOIRE, REPERTOIRE_DU_MONDE,
 };

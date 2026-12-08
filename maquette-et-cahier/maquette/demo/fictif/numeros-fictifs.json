@@ -1,6 +1,7 @@
 {
   "verifie_le": "2026-12-08",
   "regle": "Chaque numéro passe la clé de Luhn (SIREN, SIRET) ou la clé 97 (IBAN) et n'est attribué à aucune entreprise : les SIREN commencent par 00, aucun n'existe au répertoire des entreprises (recherche-entreprises.api.gouv.fr, interrogé le 2026-12-08). Un numéro se vérifie encore avant d'entrer ici ; aucun numéro réel n'est jamais utilisé.",
+  "repertoire": "Chaque SIRET porte son entrée au répertoire Sirene simulé (Services.insee, plan 1.11) : enseigne, ligne d'adresse (adresse, complément), code postal, code officiel de commune et ville, code d'activité et sa nomenclature (naf_rev2 ou naf_2025), état (actif ou ferme) et diffusion partielle. En diffusion partielle, le répertoire ne diffuse ni l'enseigne, ni la voie, ni le complément, ni le code postal ; la commune et le code d'activité restent diffusés (insee.fr, « Diffusion partielle des données »). Tout autre numéro est inconnu au répertoire.",
   "siren": [
     {
       "valeur": "001122332",
@@ -43,87 +44,393 @@
     {
       "valeur": "00112233200016",
       "societe": "ATELIER MOREL",
-      "etablissement": "Atelier Morel · Grands Champs"
+      "etablissement": "Atelier Morel · Grands Champs",
+      "repertoire": {
+        "enseigne": "ATELIER MOREL",
+        "adresse": "ZA des Grands Champs, lot 12",
+        "complement_adresse": null,
+        "code_postal": "69800",
+        "code_commune": "69290",
+        "ville": "Saint-Priest",
+        "code_activite": "43.32A",
+        "nomenclature_activite": "naf_rev2",
+        "etat": "actif",
+        "diffusion_partielle": false
+      }
     },
     {
       "valeur": "00223344300015",
       "societe": "HOTEL DES TILLEULS",
-      "etablissement": "Hôtel des Tilleuls"
+      "etablissement": "Hôtel des Tilleuls",
+      "repertoire": {
+        "enseigne": "HOTEL DES TILLEULS",
+        "adresse": "3 place des Tilleuls",
+        "complement_adresse": null,
+        "code_postal": "21200",
+        "code_commune": "21054",
+        "ville": "Beaune",
+        "code_activite": "55.10Z",
+        "nomenclature_activite": "naf_rev2",
+        "etat": "actif",
+        "diffusion_partielle": false
+      }
     },
     {
       "valeur": "00334455300015",
       "societe": "DR A. K.",
-      "etablissement": "Cabinet médical du Dr A. K."
+      "etablissement": "Cabinet médical du Dr A. K.",
+      "repertoire": {
+        "enseigne": null,
+        "adresse": "Cabinet médical, 14 rue Pasteur",
+        "complement_adresse": null,
+        "code_postal": "81000",
+        "code_commune": "81004",
+        "ville": "Albi",
+        "code_activite": "86.21Z",
+        "nomenclature_activite": "naf_rev2",
+        "etat": "actif",
+        "diffusion_partielle": false
+      }
     },
     {
       "valeur": "00445995400014",
       "societe": "LEBRUN MOBILE",
-      "etablissement": "Lyon 3e · Guillotière"
+      "etablissement": "Lyon 3e · Guillotière",
+      "repertoire": {
+        "enseigne": "LEBRUN MOBILE",
+        "adresse": "48 cours Gambetta",
+        "complement_adresse": null,
+        "code_postal": "69003",
+        "code_commune": "69383",
+        "ville": "Lyon",
+        "code_activite": "47.42Z",
+        "nomenclature_activite": "naf_rev2",
+        "etat": "actif",
+        "diffusion_partielle": false
+      }
     },
     {
       "valeur": "00556990000011",
       "societe": "MOBILE EXPRESS",
-      "etablissement": "Paris 11e · Oberkampf"
+      "etablissement": "Paris 11e · Oberkampf",
+      "repertoire": {
+        "enseigne": "MOBILE EXPRESS",
+        "adresse": "112 rue Oberkampf",
+        "complement_adresse": null,
+        "code_postal": "75011",
+        "code_commune": "75111",
+        "ville": "Paris",
+        "code_activite": "47.42Z",
+        "nomenclature_activite": "naf_rev2",
+        "etat": "actif",
+        "diffusion_partielle": false
+      }
     },
     {
       "valeur": "00556990000029",
       "societe": "MOBILE EXPRESS",
-      "etablissement": "Montreuil · Croix-de-Chavaux"
+      "etablissement": "Montreuil · Croix-de-Chavaux",
+      "repertoire": {
+        "enseigne": "MOBILE EXPRESS",
+        "adresse": "4 place de la Croix-de-Chavaux",
+        "complement_adresse": null,
+        "code_postal": "93100",
+        "code_commune": "93048",
+        "ville": "Montreuil",
+        "code_activite": "47.42Z",
+        "nomenclature_activite": "naf_rev2",
+        "etat": "actif",
+        "diffusion_partielle": false
+      }
     },
     {
       "valeur": "00556990000037",
       "societe": "MOBILE EXPRESS",
-      "etablissement": "Vincennes · Château"
+      "etablissement": "Vincennes · Château",
+      "repertoire": {
+        "enseigne": "MOBILE EXPRESS",
+        "adresse": "18 avenue du Château",
+        "complement_adresse": null,
+        "code_postal": "94300",
+        "code_commune": "94080",
+        "ville": "Vincennes",
+        "code_activite": "47.79Z",
+        "nomenclature_activite": "naf_rev2",
+        "etat": "actif",
+        "diffusion_partielle": false
+      }
     },
     {
       "valeur": "00667931000018",
       "societe": "TROC MULTIMEDIA",
-      "etablissement": "Nantes · Talensac"
+      "etablissement": "Nantes · Talensac",
+      "repertoire": {
+        "enseigne": "TROC MULTIMEDIA",
+        "adresse": "7 rue Talensac",
+        "complement_adresse": null,
+        "code_postal": "44000",
+        "code_commune": "44109",
+        "ville": "Nantes",
+        "code_activite": "47.79Z",
+        "nomenclature_activite": "naf_rev2",
+        "etat": "actif",
+        "diffusion_partielle": false
+      }
     },
     {
       "valeur": "00778899500012",
       "societe": "MAISON FERRAND",
-      "etablissement": "Lyon · Les Halles"
+      "etablissement": "Lyon · Les Halles",
+      "repertoire": {
+        "enseigne": "MAISON FERRAND",
+        "adresse": "102 cours Lafayette",
+        "complement_adresse": null,
+        "code_postal": "69003",
+        "code_commune": "69383",
+        "ville": "Lyon",
+        "code_activite": "47.29Z",
+        "nomenclature_activite": "naf_rev2",
+        "etat": "actif",
+        "diffusion_partielle": false
+      }
     },
     {
       "valeur": "00778899500020",
       "societe": "MAISON FERRAND",
-      "etablissement": "Fort-de-France · Martinique"
+      "etablissement": "Fort-de-France · Martinique",
+      "repertoire": {
+        "enseigne": "MAISON FERRAND",
+        "adresse": "12 rue Victor Hugo",
+        "complement_adresse": null,
+        "code_postal": "97200",
+        "code_commune": "97209",
+        "ville": "Fort-de-France",
+        "code_activite": "47.29Z",
+        "nomenclature_activite": "naf_rev2",
+        "etat": "actif",
+        "diffusion_partielle": false
+      }
     },
     {
       "valeur": "00778899500046",
       "societe": "MAISON FERRAND",
-      "etablissement": "Marigot · Boutique et location de voitures"
+      "etablissement": "Marigot · Boutique et location de voitures",
+      "repertoire": {
+        "enseigne": "MAISON FERRAND",
+        "adresse": "8 rue de la République",
+        "complement_adresse": null,
+        "code_postal": "97150",
+        "code_commune": "97801",
+        "ville": "Marigot",
+        "code_activite": "47.19B",
+        "nomenclature_activite": "naf_rev2",
+        "etat": "actif",
+        "diffusion_partielle": false
+      }
     },
     {
       "valeur": "00778899500061",
       "societe": "MAISON FERRAND",
-      "etablissement": "Gustavia · Hôtel"
+      "etablissement": "Gustavia · Hôtel",
+      "repertoire": {
+        "enseigne": "MAISON FERRAND",
+        "adresse": "12 rue du Roi Oscar II",
+        "complement_adresse": null,
+        "code_postal": "97133",
+        "code_commune": "97701",
+        "ville": "Gustavia",
+        "code_activite": "55.10Z",
+        "nomenclature_activite": "naf_rev2",
+        "etat": "actif",
+        "diffusion_partielle": false
+      }
     },
     {
       "valeur": "00778899500079",
       "societe": "MAISON FERRAND",
-      "etablissement": "Saint-Pierre · Gîte"
+      "etablissement": "Saint-Pierre · Gîte",
+      "repertoire": {
+        "enseigne": "MAISON FERRAND",
+        "adresse": "4 rue du Docteur Dunan",
+        "complement_adresse": null,
+        "code_postal": "97500",
+        "code_commune": "97502",
+        "ville": "Saint-Pierre",
+        "code_activite": "55.20Z",
+        "nomenclature_activite": "naf_rev2",
+        "etat": "actif",
+        "diffusion_partielle": false
+      }
     },
     {
       "valeur": "00889900700010",
       "societe": "L. MARCHAND, BOULANGERE",
-      "etablissement": "Boulangerie Marchand"
+      "etablissement": "Boulangerie Marchand",
+      "repertoire": {
+        "enseigne": "BOULANGERIE MARCHAND",
+        "adresse": "5 rue des Fours",
+        "complement_adresse": null,
+        "code_postal": "37000",
+        "code_commune": "37261",
+        "ville": "Tours",
+        "code_activite": "10.71C",
+        "nomenclature_activite": "naf_rev2",
+        "etat": "actif",
+        "diffusion_partielle": false
+      }
     },
     {
       "valeur": "00990011900018",
       "societe": "CABINET EXEMPLE",
-      "etablissement": "Cabinet Exemple · Lyon 2e"
+      "etablissement": "Cabinet Exemple · Lyon 2e",
+      "repertoire": {
+        "enseigne": "CABINET EXEMPLE",
+        "adresse": "18 rue de la République",
+        "complement_adresse": null,
+        "code_postal": "69002",
+        "code_commune": "69382",
+        "ville": "Lyon",
+        "code_activite": "69.20Z",
+        "nomenclature_activite": "naf_rev2",
+        "etat": "actif",
+        "diffusion_partielle": false
+      }
     },
     {
       "valeur": "00778899500038",
       "societe": "MAISON FERRAND",
-      "etablissement": "Cave Ferrand · Terreaux (répertoire Sirene simulé)"
+      "etablissement": "Cave Ferrand · Terreaux (répertoire Sirene simulé)",
+      "repertoire": {
+        "enseigne": "CAVE FERRAND",
+        "adresse": "5 place des Terreaux",
+        "complement_adresse": null,
+        "code_postal": "69001",
+        "code_commune": "69381",
+        "ville": "Lyon",
+        "code_activite": "47.25Z",
+        "nomenclature_activite": "naf_rev2",
+        "etat": "actif",
+        "diffusion_partielle": false
+      }
     },
     {
       "valeur": "00778899500053",
       "societe": "MAISON FERRAND",
-      "etablissement": "Cayenne (répertoire Sirene simulé)"
+      "etablissement": "Cayenne (répertoire Sirene simulé)",
+      "repertoire": {
+        "enseigne": null,
+        "adresse": "12 avenue du Général de Gaulle",
+        "complement_adresse": null,
+        "code_postal": "97300",
+        "code_commune": "97302",
+        "ville": "Cayenne",
+        "code_activite": "47.29Z",
+        "nomenclature_activite": "naf_rev2",
+        "etat": "actif",
+        "diffusion_partielle": false
+      }
+    },
+    {
+      "valeur": "00445995400022",
+      "societe": "LEBRUN MOBILE",
+      "etablissement": "Part-Dieu (répertoire Sirene simulé)",
+      "repertoire": {
+        "enseigne": "LEBRUN MOBILE PART DIEU",
+        "adresse": "17 rue du Docteur Bouchut",
+        "complement_adresse": null,
+        "code_postal": "69003",
+        "code_commune": "69383",
+        "ville": "Lyon",
+        "code_activite": "47.42Z",
+        "nomenclature_activite": "naf_rev2",
+        "etat": "actif",
+        "diffusion_partielle": false
+      }
+    },
+    {
+      "valeur": "00556990000045",
+      "societe": "MOBILE EXPRESS",
+      "etablissement": "Boutique Nation (répertoire Sirene simulé)",
+      "repertoire": {
+        "enseigne": "BOUTIQUE NATION",
+        "adresse": "21 place de la Nation",
+        "complement_adresse": null,
+        "code_postal": "75012",
+        "code_commune": "75112",
+        "ville": "Paris",
+        "code_activite": "47.42Z",
+        "nomenclature_activite": "naf_rev2",
+        "etat": "actif",
+        "diffusion_partielle": false
+      }
+    },
+    {
+      "valeur": "00556990000060",
+      "societe": "MOBILE EXPRESS",
+      "etablissement": "Paris 11e · Roquette (répertoire Sirene simulé)",
+      "repertoire": {
+        "enseigne": null,
+        "adresse": "9 rue de la Roquette",
+        "complement_adresse": null,
+        "code_postal": "75011",
+        "code_commune": "75111",
+        "ville": "Paris",
+        "code_activite": "47.42Z",
+        "nomenclature_activite": "naf_rev2",
+        "etat": "actif",
+        "diffusion_partielle": false
+      }
+    },
+    {
+      "valeur": "00667931000026",
+      "societe": "TROC MULTIMEDIA",
+      "etablissement": "Rezé (répertoire Sirene simulé)",
+      "repertoire": {
+        "enseigne": "TROC MULTIMEDIA REZE",
+        "adresse": "2 avenue de la Libération",
+        "complement_adresse": null,
+        "code_postal": "44400",
+        "code_commune": "44143",
+        "ville": "Rezé",
+        "code_activite": "47.79Z",
+        "nomenclature_activite": "naf_rev2",
+        "etat": "actif",
+        "diffusion_partielle": false
+      }
+    },
+    {
+      "valeur": "00778899500087",
+      "societe": "MAISON FERRAND",
+      "etablissement": "Croix-Rousse, fermé (répertoire Sirene simulé)",
+      "repertoire": {
+        "enseigne": "FERRAND CROIX-ROUSSE",
+        "adresse": "3 place de la Croix-Rousse",
+        "complement_adresse": null,
+        "code_postal": "69004",
+        "code_commune": "69384",
+        "ville": "Lyon",
+        "code_activite": "47.29Z",
+        "nomenclature_activite": "naf_rev2",
+        "etat": "ferme",
+        "diffusion_partielle": false
+      }
+    },
+    {
+      "valeur": "00778899500095",
+      "societe": "MAISON FERRAND",
+      "etablissement": "Villeurbanne, en diffusion partielle (répertoire Sirene simulé)",
+      "repertoire": {
+        "enseigne": null,
+        "adresse": null,
+        "complement_adresse": null,
+        "code_postal": null,
+        "code_commune": "69266",
+        "ville": "Villeurbanne",
+        "code_activite": "47.11G",
+        "nomenclature_activite": "naf_2025",
+        "etat": "actif",
+        "diffusion_partielle": true
+      }
     }
   ],
   "iban": []

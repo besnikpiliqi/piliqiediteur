@@ -65,6 +65,7 @@ const { chromium } = require('playwright');
   const i2 = (await p.$$('main .pv-item .fi-bulle[aria-label*="Remise"]'))[0];
   if (i2) { await i2.scrollIntoViewIfNeeded(); await i2.click(); await W(); const bx = await p.evaluate(() => document.querySelector('#pop').getBoundingClientRect().toJSON()); t(bx.left >= 0 && bx.right <= 390 && bx.width > 100, 'téléphone : la bulle tient dans l’écran ' + JSON.stringify(bx)); }
   else t(false, 'téléphone : pas de bulle trouvée');
-  console.log(`bulle : ${ok} OK, ${ko} échecs`); console.log(errs.length ? errs.join('\n') : 'aucune erreur');
+  console.log(`bulle : ${ok} OK, ${ko} échecs`); console.log(ko || errs.length ? 'ERREURS\n' + [...errs, ko + ' échecs'].join('\n') : 'aucune erreur');
   await b.close();
+  process.exit(ko || errs.length ? 1 : 0);
 })();

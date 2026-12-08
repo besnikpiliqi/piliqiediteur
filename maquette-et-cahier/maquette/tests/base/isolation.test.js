@@ -346,6 +346,7 @@ const SONDES = Object.freeze([
   ['compte.reintegrer', 'users', (cible) => ({ compte: cible })],
   ['compte.modifier', 'users', (cible) => ({ compte: cible, role: 'observateur' })],
   ['compte.redonner_acces', 'users', (cible) => ({ compte: cible, present: false })],
+  ['compte.afficher_identifiant', 'users', (cible) => ({ compte: cible })],
   ['autorisations.cocher', 'users', (cible) => ({ compte: cible, autorisations: [] })],
   ['compte.nommer_responsable', 'users', (cible) => ({ compte: cible })],
   ['compte.annuler_nomination', 'users', (cible) => ({ compte: cible })],

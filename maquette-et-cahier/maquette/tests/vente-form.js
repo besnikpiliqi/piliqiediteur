@@ -115,4 +115,5 @@ const { chromium } = require('playwright');
   console.log('formulaire de vente : ' + ok + ' OK, ' + ko.length + ' échecs' + (ko.length ? '\n - ' + ko.join('\n - ') : ''));
   console.log(errs.length ? errs.join('\n') : 'aucune erreur');
   await b.close();
+  process.exit(errs.length ? 1 : 0);
 })();

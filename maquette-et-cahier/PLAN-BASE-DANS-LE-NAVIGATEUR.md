@@ -65,8 +65,8 @@ Tous les nouveaux fichiers sont dans `maquette/demo/`, sauf mention contraire. L
 | `base/declencheurs/<partie>.js` | Les déclencheurs nommés d'une partie de `cahier/2` (`p01.js` à `p16.js`). | `DECLENCHEURS.ajouter(nom, definition)` |
 | `base/session.js` | Le compte connecté, l'espace, la société, l'établissement ou le dossier actifs, leur portée. | `Session.courante()`, `Session.portee()` |
 | `base/lire.js` | Les lectures dans la portée de la session, projetées (uuid, jamais d'id) ; le lecteur interne des gestes. | `Lire.ici`, `Lire.parUuid`, `Lire.ou`, `Lire.compter` |
-| `base/lectures-permises.js` | Une fonction par lecture permise hors portée (LP-01 à LP-61). | `LP.<nom>()` |
-| `base/autorisations.js` | Ce que le compte connecté peut faire. | `Autorisations.peut(cle, cible)`, `Autorisations.raison(cle, cible)` |
+| `base/lectures-permises.js` | Une fonction par lecture permise hors portée (LP-01 à LP-65). | `LP.<nom>()` |
+| `base/autorisations.js` | Ce que le compte connecté peut faire, et les gestes que les écrans proposent, décidés par les gardes des gestes (1.8). | `Autorisations.peut(cle, cible)`, `Autorisations.raison(cle, cible)`, `Autorisations.dans(etablissement)`, `Autorisations.deLaSociete()`, `Autorisations.gestesSur(compte, etablissement)`, `Autorisations.casesModifiables(compte, etablissement)`, `Autorisations.gestesSurLEtablissement(etablissement)`, `Autorisations.gestesDeLaSociete()` |
 | `base/referentiels.js` | Les lignes des référentiels fermés (autorisations, partages, motifs d'exonération, NAF, taux). | `REFERENTIELS` |
 | `base/gestes.js` et `base/gestes/<module>.js` | Le catalogue fermé des gestes qui écrivent : autorisation, portée, jeton, cible, action, rejeu, forme de la réponse et table du résultat, confirmation. | `GESTES.declarer(nom, definition)`, `GESTES.definition(nom)`, `GESTES.noms()`, `GESTES.sceller()` (par `build.py` seulement) |
 | `base/serveur.js` | La seule fonction qui écrit. | `serveur(geste, donnees, options)` |
@@ -78,7 +78,7 @@ Tous les nouveaux fichiers sont dans `maquette/demo/`, sauf mention contraire. L
 | `base/numeros.js` | Clés des SIREN, SIRET, IBAN, numéro de TVA. | `Numeros.sirenValide`, `Numeros.siretValide`, `Numeros.ibanValide`, `Numeros.tvaDuSiren` |
 | `base/persistance.js` | IndexedDB : surcouche des lignes, journal, rattrapage. | `Persistance.ouvrir()`, `Persistance.ecrire(changements)`, `Persistance.reinitialiser()` |
 | `base/onglets.js` | BroadcastChannel et rattrapage au retour sur l'onglet. | `Onglets.annoncer(n)`, `Onglets.ecouter(fn)` |
-| `services-simules.js` | INSEE, INPI, recommandé, annuaire de l'Ordre, banque, SUPER PDP, VIES, e-mails, application d'authentification. | `Services.<service>.<appel>()` |
+| `base/services-simules.js` | INSEE, INPI, recommandé, annuaire de l'Ordre, banque, SUPER PDP, VIES, e-mails, application d'authentification (1.11). | `Services.<service>.<appel>()` ; les écrans n'en ont que `Services.insee.etablissements(siren)` |
 | `fictif/<module>.js` | Les lignes fictives des tables d'un module. | `FICTIF.ajouter(module, generateur)` |
 | `fictif/numeros-fictifs.json` | La liste vérifiée des SIREN, SIRET et IBAN fictifs. | — |
 | `demonstration.js` | Ce qui n'existe que pour la démonstration : bandeau, « Qui regarde », « Parcours guidé », « Réinitialiser », « Courriers et e-mails envoyés ». | `Demonstration.comptes()` (seulement ce que « Qui regarde » affiche : jamais l'identifiant ni l'état du mot de passe) |
@@ -86,11 +86,12 @@ Tous les nouveaux fichiers sont dans `maquette/demo/`, sauf mention contraire. L
 | `outils/verifier.py` (dans `maquette/`) | Les contrôles de chaque construction (1.16). | — |
 | `tests/base/*.test.js` (dans `maquette/`) | Tests Node du moteur, des portées, des autorisations, des gestes. | — |
 
-`build.py` concatène, avant les `app-*.js` et dans cet ordre : `base/empreinte.js`, `base/numeros.js`, `base/schema.js`, `base/sql.js`, `base/declencheurs.js`, `base/declencheurs/p*.js` (ordre des parties), `base/moteur.js`, `base/horloge.js`, `base/calendrier.js`, `base/referentiels.js`, `base/session.js`, `base/lire.js`, `base/lectures-permises.js`, `base/autorisations.js`, `base/messages.js`, `services-simules.js`, `base/gestes.js`, `base/gestes/*.js` (ordre des modules), `base/serveur.js`, `base/planificateur.js`, `base/persistance.js`, `base/onglets.js`, `fictif/*.js` (ordre des modules), `demonstration.js`. Il intègre `messages-fr.json`, `tables-en-service.json`, `numeros-fictifs.json` et `seed.json` comme constantes JSON.
+`build.py` concatène, avant les `app-*.js` et dans cet ordre : `base/empreinte.js`, `base/numeros.js`, `base/schema.js`, `base/sql.js`, `base/declencheurs.js`, `base/declencheurs/p*.js` (ordre des parties), `base/moteur.js`, `base/horloge.js`, `base/calendrier.js`, `base/referentiels.js`, `base/session.js`, `base/lire.js`, `base/lectures-permises.js`, `base/autorisations.js`, `base/messages.js`, `base/services-simules.js`, `base/gestes.js`, `base/gestes/*.js` (ordre des modules), `base/serveur.js`, `base/planificateur.js`, `base/persistance.js`, `base/onglets.js`, `fictif/*.js` (ordre des modules), `demonstration.js`. Il intègre `messages-fr.json`, `tables-en-service.json`, `numeros-fictifs.json` et `seed.json` comme constantes JSON.
 
 **Une seule fermeture.** `build.py` enferme tout cela dans une seule fonction, appelée une fois : la base, les lignes fictives et `demonstration.js`. Leurs noms internes (`__base`, `Moteur`, `SCHEMA`, `FICTIF`, `Persistance`, `DECLENCHEURS`, `Empreinte`, `SqlPredicat`…) ne sont ni des propriétés de `window` ni des noms globaux, sur la page de travail comme sur la page publique.
-- Seuls sortent les noms de `NOMS_PUBLICS` (`build.py`) : `ErreurTechnique`, `RefusBase`, `RefusMetier`, `RefusAutorisation`, `Introuvable`, `GESTES`, `serveur`, `Lire`, `LP`, `Autorisations`, `Session`, `Messages`, `Demonstration` et `Horloge`.
+- Seuls sortent les noms de `NOMS_PUBLICS` (`build.py`) : `ErreurTechnique`, `RefusBase`, `RefusMetier`, `RefusAutorisation`, `Introuvable`, `GESTES`, `serveur`, `Lire`, `LP`, `Autorisations`, `Session`, `Messages`, `Demonstration`, `Horloge` et `Services`.
 - `Horloge` n'y est qu'une façade réduite à `maintenant`, `jourUtc` et `avancer` (mode test).
+- `Services` n'y est qu'une façade gelée réduite à `insee.etablissements(siren)`, la liste des établissements actifs d'un SIREN, pour les tuiles de la création d'un établissement (`SERVICES_DES_ECRANS`) : l'entrée d'un SIRET ne se lit que par le serveur.
 - La construction échoue quand un nom public manque, ou quand il porte le nom d'une variable des `app-*.js`.
 - `window.__piliqi` n'existe qu'en mode test de la page de travail ; la page publique ne l'a jamais.
 - Le catalogue se scelle dans la fermeture, après les gestes et les lignes fictives, avant `demonstration.js`. `GESTES.declarer` lève ensuite une `ErreurTechnique` (motif `gestes_scelles`), pour un écran comme pour la console.
@@ -340,80 +341,84 @@ Dans PILIQI, la même règle : les routes et les gestes désignent une ligne par
 
 ### 1.7 Les lectures permises hors portée
 
-Chaque lecture permise de `isolation-et-lectures.md` (« Seules lectures permises… ») devient une fonction de `base/lectures-permises.js`, une seule par entrée. Chacune :
+Chaque lecture permise de `isolation-et-lectures.md` (« Seules lectures permises… ») devient une fonction de `base/lectures-permises.js`, une par entrée feuille de la règle (LP-08 en a quatre, une par objet ; LP-65 est la garde de la fonction de LP-29, marquée à part). Chacune :
 - vérifie d'abord la session : l'espace, le compte et son rôle, comme le dit la règle ;
 - sinon lève `Introuvable`, ou `RefusAutorisation` quand l'écran est de l'espace courant ;
 - lit les tables par le moteur, filtrées par société, établissement, lien ou dossier ;
-- ne rend que les champs que la règle nomme (un objet construit champ par champ, jamais une ligne entière) ;
-- a son test Node d'isolation (module qui la crée).
+- ne rend que les champs que la règle nomme (un objet construit champ par champ, jamais une ligne entière), chaque ligne désignée par son uuid ;
+- a son test Node d'isolation (module qui la crée) : les champs rendus et rien de plus, le filtre, le refus hors de la portée, une autre société et un autre établissement.
 
-Numérotation, dans l'ordre de `isolation-et-lectures.md` :
+Numérotation : une ligne par entrée feuille de la règle (les puces de deuxième niveau, et les puces de premier niveau sans sous-puce), dans l'ordre de `isolation-et-lectures.md`. Le numéro d'une entrée ne change pas quand la règle en ajoute une : la nouvelle prend le numéro qui suit le plus grand. LP-62 à LP-65 sont ainsi les trois entrées de « Société » ajoutées le 08/12/2026 (franchise en base, remboursement forfaitaire agricole, CA3 notées) et la puce « jamais » des graphiques, séparée de LP-29.
 
-| N° | Fonction | Entrée de la règle | Module |
+| N° | Fonction | Objet (lecteurs, ce qui est lu, filtre, champs rendus) | Module |
 | --- | --- | --- | --- |
-| LP-01 | `LP.adminEtablissementsEtMembres()` | Espace d'administration : liste et tableau de bord des établissements et des membres, dans la portée de la personne ; `est_etablissement_principal` (vue de la société, 1.6) au propriétaire et à l'administrateur de tous les établissements seulement, `null` pour les autres | 1 |
-| LP-02 | `LP.adminFacturesAEncaisser()` | nombre, restant dû et retard des factures à encaisser de chaque établissement | 6 |
-| LP-03 | `LP.adminAvoirsNonUtilises()` | nombre et montant restant des avoirs non utilisés de chaque établissement | 6 |
-| LP-04 | `LP.adminChosesAFaire()` | nombre des choses à faire de chaque établissement, par groupe | 5 (complétée aux modules 6 et 7) |
-| LP-05 | `LP.adminLesCaisses()` | page « Les caisses » : relevés et caisses ouvertes | 6 |
-| LP-06 | `LP.adminFournisseurs()` | page « Fournisseurs » : fournisseurs de la société et achats par établissement | 4 (complétée au module 5) |
-| LP-07 | `LP.caissesOuvertesAilleurs()` | caisses encore ouvertes d'un compte dans les autres établissements | 6 |
-| LP-08 | `LP.connexionCompte()`, `LP.connexionPostesReconnus()`, `LP.connexionTransmission()`, `LP.connexionConfirmationAdresse()` | à la connexion : compte par identifiant ou adresse, postes reconnus, transmission de la propriété, confirmation d'une adresse (quatre fonctions, une par objet de l'entrée) | 2 |
-| LP-09 | `LP.codesCourrierActifs()` | codes encore actifs du courrier recommandé du SIREN saisi | 2 |
-| LP-10 | `LP.declarationDuCompteExpertComptable()` | déclaration à laquelle est attaché un compte d'expert-comptable | 14 |
-| LP-11 | `LP.invitationParLien()` | invitation d'un cabinet que désigne son lien | 13 |
-| LP-12 | `LP.demandeRattachementParLien()` | demande de rattachement que désigne son lien | 13 |
-| LP-13 | `LP.compteExpertComptableParLien()` | compte d'expert-comptable que désigne le lien de son mot de passe | 14 |
-| LP-14 | `LP.devisParJeton()` | lien de réponse à un devis et le devis qu'il porte | 7 |
-| LP-15 | `LP.premiereVenteDeLaSociete()` | existence d'une première vente de la société | 6 |
-| LP-16 | `LP.destinatairesNotifications()` | destinataires des notifications, chacun désigné par son rôle (`{ destinataire: 'proprietaire' }`), jamais par l'uuid d'un compte | 1 |
-| LP-17 | `LP.adressesDeReception()` | SIRET, adresses SUPER PDP, codes de routage, adresses et références d'acheteur des établissements | 9 |
-| LP-18 | `LP.exportComptableSociete()` | écritures et documents de tous les établissements, pour l'export comptable | 11 |
-| LP-19 | `LP.identifiantsEtablissementsPourTva()` | identifiants de tous les établissements, pour le report du crédit de TVA | 10 |
-| LP-20 | `LP.depassementChiffreAffaires()` | seul fait du dépassement de 1 000 000 € ou 1 100 000 € HT | 10 |
-| LP-21 | `LP.ventesADistanceCumul()` | cumul de l'année des ventes à distance dans l'Union | 7 |
-| LP-22 | `LP.prorataDeDeduction()` | prorata de déduction de la société | 10 |
-| LP-23 | `LP.etatTgcaSociete()` | état de la TGCA des seuls établissements de Saint-Martin, page « TVA et TGCA » de l'espace de la société, par qui y voit la TVA de la société, jamais dans un établissement | 10 |
-| LP-24 | `LP.ventesEtRecettesSociete()` | écrans « Ventes » et « Recettes » de l'espace de la société | 6 |
-| LP-25 | `LP.ventesEtAchatsExpertComptable()` | « Ventes et achats » pour l'expert-comptable déclaré | 14 |
-| LP-26 | `LP.telechargementSociete()` | téléchargement par période, espace de la société | 11 |
-| LP-27 | `LP.telechargementExpertComptable()` | téléchargement par période, expert-comptable déclaré | 14 |
-| LP-28 | `LP.telechargementCabinet()` | téléchargement par période, espace du cabinet | 14 |
-| LP-29 | `LP.graphiquesSociete()` | chiffres clés et graphiques, dont « Écart des prix d'achat » ; refus pour un compte d'un cabinet et pour l'expert-comptable déclaré (« jamais ») | 11 |
-| LP-30 | `LP.chargesPourCabinet()` | charges, espace du cabinet | 14 |
-| LP-31 | `LP.chargesPourExpertComptable()` | charges, expert-comptable déclaré | 14 |
-| LP-32 | `LP.nomsDesFournisseurs()` | seul nom des fournisseurs non archivés, pour proposer celui d'une charge | 10 |
-| LP-33 | `LP.chargeEnDoublon()` | existence d'une charge en doublon | 10 |
-| LP-34 | `LP.creditsTvaPourCabinet()` | crédits de TVA, espace du cabinet et son tableau de bord | 14 |
-| LP-35 | `LP.creditsTvaPourExpertComptable()` | crédits de TVA, expert-comptable déclaré | 14 |
-| LP-36 | `LP.clientsLies()` | liste des clients liés et de leurs établissements | 13 |
-| LP-37 | `LP.identiteClientLie()` | identité légale, type, réglages fiscaux et autorisations accordées | 13 |
-| LP-38 | `LP.facturesAEncaisserClient()` | tableau de bord du cabinet : factures à encaisser de chaque établissement ouvert | 14 |
-| LP-39 | `LP.ventesEtAchatsCabinet()` | « Ventes et achats » du dossier d'un client lié | 14 |
-| LP-40 | `LP.partagesDuClient()` | banque, justificatifs, factures reçues, paie, juridique selon les partages | 15 |
-| LP-41 | `LP.identitePourFicheClient()` | identité légale d'un client lié pour la fiche client d'un établissement du cabinet | 17 |
-| LP-42 | `LP.demandesDeLienRecues()` | demandes de lien adressées au cabinet | 13 |
-| LP-43 | `LP.sirenDesDemandesEnvoyees()` | seul SIREN de chaque demande envoyée | 13 |
-| LP-44 | `LP.liensActifsPourFin()` | liens actifs d'un cabinet non vérifié, pour y mettre fin | 13 |
-| LP-45 | `LP.rechercheCabinetsVerifies()` | recherche des cabinets vérifiés (vingt au plus) | 13 |
-| LP-46 | `LP.cabinetQuiDemande()` | identité, vérification et n° d'Ordre du cabinet qui demande le lien | 13 |
-| LP-47 | `LP.rechercheParSirenDeclare()` | recherche par le SIREN déclaré pour l'expert-comptable | 14 |
-| LP-48 | `LP.monCabinetIdentiteEtEquipe()` | « Mon cabinet » : cabinet lié et équipe du dossier | 13 |
-| LP-49 | `LP.monCabinetProduction()` | « Mon cabinet » : vue miroir de la production | 16 (complétée aux modules 17 et 18) |
-| LP-50 | `LP.monCabinetPaieEtFoyer()` | « Mon cabinet » : paie et foyer fiscal du dirigeant | 18 |
-| LP-51 | `LP.monCabinetMessages()` | « Mon cabinet » : fils de messages du dossier | 15 |
-| LP-52 | `LP.declarationsEnAttenteDuSiren()` | déclarations en attente du SIREN d'un cabinet devenu vérifié, et demandes en cours | 14 |
-| LP-53 | `LP.etablissementsOuvertsAuLien()` | lien et établissements qu'il ouvre, pour l'événement 130 | 13 |
-| LP-54 | `LP.societeDuSirenInvite()` | société qui tient un SIREN invité et son type, jamais montrés | 13 |
-| LP-55 | `LP.invitationsACaducer()` | invitations ouvertes d'autres cabinets pour un SIREN désormais inscrit | 13 |
-| LP-56 | `LP.dossierDuLienTermine()` | dossier du cabinet que relie un lien terminé par le client | 13 |
-| LP-57 | `LP.liensDuCabinetRevoque()` | liens actifs et demandes d'un cabinet révoqué ou radié | 13 |
-| LP-58 | `LP.examenExceptionnelSiren()` | Éditeur : examen exceptionnel d'un SIREN | 19 (fonction et test ; l'écran de l'éditeur reste hors de la démonstration publique) |
-| LP-59 | `LP.autreInscriptionDuSiren()` | existence d'une autre inscription du même SIREN | 2 (complétée au module 13) |
-| LP-60 | `LP.sirenDUnCabinetInscrit()` | seul fait qu'un SIREN invité est celui d'un cabinet inscrit | 13 |
-| LP-61 | `LP.codeEtablissementDejaEmis()` | existence d'un code d'établissement déjà émis sous ce SIREN | 2 |
+| LP-01 | `LP.adminEtablissementsEtMembres()` | Espace d'administration (espace `societe`), pour le propriétaire et, dans sa portée, un administrateur : la liste et le tableau de bord des établissements et des membres. Lit `etablissements`, `periodes_activite`, `affectations` et `users`, filtrés par la société de la session et la portée d'administration du compte. Rend, pour chaque établissement de la portée : uuid, code, nom, ville, territoire, statut, motif de fermeture, « Je vends moi-même ici », les six activités, une période d'activité ouverte ou non, le nombre de ses responsables, vendeurs et observateurs actifs, et `est_etablissement_principal` (vue de la société, 1.6) au propriétaire et à l'administrateur de tous les établissements seulement, `null` pour les autres. Rend, pour chaque compte géré (pour le propriétaire : les administrateurs et les membres ; pour un administrateur : les membres de sa portée ; jamais le propriétaire lui-même ni l'expert-comptable de la société) : uuid, nom, rôle dans la société, rôle et établissement (uuid) d'un membre, établissements (uuid) d'un administrateur d'une sélection, statut, dernière connexion, et `mot_de_passe_est_l_identifiant` (vue de l'équipe) au propriétaire seulement, `null` pour un administrateur. Hors de l'espace de la société : `Introuvable` ; un autre compte de cet espace : `RefusAutorisation`. | 1 |
+| LP-02 | `LP.adminFacturesAEncaisser()` | Tableau de bord de l'espace d'administration, pour le propriétaire et, dans sa portée, l'administrateur qui voit toutes les factures de l'établissement : pour chaque établissement de la portée où la personne voit toutes les factures, le nombre, le restant dû et le retard des factures à encaisser, en centimes, lus des factures et de leurs paiements filtrés par cet établissement ; aucun nom de client ni numéro de document. | 6 |
+| LP-03 | `LP.adminAvoirsNonUtilises()` | Même tableau de bord, pour le propriétaire et, dans sa portée, l'administrateur qui voit les avoirs de l'établissement : pour chaque établissement de la portée où la personne voit les avoirs, le nombre et le montant restant, en centimes, des avoirs non utilisés, lus des avoirs filtrés par cet établissement ; aucun nom de client ni numéro de document. | 6 |
+| LP-04 | `LP.adminChosesAFaire()` | Même tableau de bord, mêmes lecteurs : pour chaque établissement de la portée, le nombre des choses à faire par groupe (preuves d'exonération et visas de détaxe, brouillons de facture, devis, achats et inventaires à valider, pièces du fournisseur manquantes, stock négatif ou bas), chaque groupe compté seulement dans un établissement où la personne voit les documents qu'il compte ; des nombres seulement, aucun nom de client ni numéro de document. | 5 (complétée aux modules 6 et 7) |
+| LP-05 | `LP.adminLesCaisses()` | Page « Les caisses » de l'espace de la société, pour le propriétaire et, dans sa portée, l'administrateur : de chaque établissement de la portée où la personne voit les relevés de toute l'équipe, les relevés de caisse (nom figé du vendeur, période, mode de fermeture, nom figé de qui l'a fermée, totaux du relevé) et les caisses encore ouvertes (nom du vendeur), filtrés par cet établissement. | 6 |
+| LP-06 | `LP.adminFournisseurs()` | Page « Fournisseurs » de l'espace de la société, pour le propriétaire et l'administrateur coché « Gérer les fournisseurs de la société » : chaque fournisseur de la société, archivé compris, filtré par la société de la session ; l'établissement de sa création et celui de sa dernière modification, avec le nom figé de leur auteur, seulement quand cet établissement est dans la portée (« La société » pour une fiche née dans l'espace de la société ; rien d'une écriture faite dans un établissement hors de la portée, ni cet établissement, ni son auteur, ni sa date) ; pour chaque établissement de la portée, le nombre et le montant hors taxe des achats validés et des avoirs fournisseur émis de ce fournisseur et le jour de son dernier achat validé ; aucun autre document, ni nom, ni nombre, ni montant d'un établissement hors de la portée. | 4 (complétée au module 5) |
+| LP-07 | `LP.caissesOuvertesAilleurs()` | Caisses, pour un compte autorisé à vendre dans plusieurs établissements de sa société : ses caisses encore ouvertes dans les autres établissements de la société, filtrées par ce compte et par sa société, pour qu'il n'en tienne qu'une à la fois ; aucune caisse d'un autre compte. | 6 |
+| LP-08 | `LP.connexionCompte()`, `LP.connexionPostesReconnus()`, `LP.connexionTransmission()`, `LP.connexionConfirmationAdresse()` | Espace `public`, avant qu'aucune société ne soit ouverte, à la connexion (quatre fonctions, une par objet) : le compte que désigne un identifiant ou l'adresse de connexion d'un propriétaire ; les postes reconnus des établissements de ce compte que désigne le témoin du navigateur ; la demande de transmission de la propriété que désigne son lien ; le compte dont le lien confirme une adresse de connexion. Chacune ne lit que la ligne désignée, sans aucune autre donnée de la société. | 2 |
+| LP-09 | `LP.codesCourrierActifs()` | Espace `public`, pages du code du courrier recommandé : les codes encore actifs du SIREN saisi pour le motif de la page (la vérification ou une procédure de l'éditeur), filtrés par ce SIREN et ce motif, comparés à leur empreinte ; rend seulement si le code saisi est bon, rien d'un code ni de la société. | 2 |
+| LP-10 | `LP.declarationDuCompteExpertComptable()` | À la connexion et pour son nom figé dans l'historique, pour un compte d'expert-comptable d'une société : la déclaration à laquelle ce compte est attaché, lue par lui (le SIREN et la dénomination de son cabinet), et ses autorisations ; rien d'une autre déclaration. | 14 |
+| LP-11 | `LP.invitationParLien()` | Espace `lien` : l'invitation d'un cabinet que désigne son lien (le cabinet qui invite, le SIREN, les établissements et les activités que le cabinet a choisis) et, de son dossier, le seul e-mail et le seul téléphone saisis par le cabinet, copiés à l'activation dans la société qui naît ; à l'activation, le seul fait que l'adresse de l'invitation est déjà l'adresse de connexion d'un propriétaire, qui la fait refuser sans rien dire d'autre. | 13 |
+| LP-12 | `LP.demandeRattachementParLien()` | Espace `lien` : la demande de rattachement que désigne son lien : le cabinet qui la fait ; jamais la société à laquelle elle s'adresse, qui ne se montre qu'à son propriétaire connecté. | 13 |
+| LP-13 | `LP.compteExpertComptableParLien()` | Espace `lien` : le compte d'expert-comptable d'une société que désigne le lien de son mot de passe (le premier, celui d'un accès redonné ou celui qui suit une adresse corrigée), comparé à son empreinte : son nom, la dénomination et le SIREN de sa société, le SIREN et la dénomination du cabinet déclaré et les autorisations de la déclaration, puis, une fois son mot de passe choisi, son identifiant. | 14 |
+| LP-14 | `LP.devisParJeton()` | Espace `lien`, avant qu'aucun établissement ne soit ouvert : le lien de réponse à un devis que désigne son jeton et le seul devis qu'il porte, tel qu'il a été envoyé, avec tout ce que son PDF imprime (établissement qui l'envoie, identité de la société et assurance professionnelle, client, lignes avec leur taux, récapitulatif par taux, totaux, validité, conditions de paiement, notes, mentions du dépannage à domicile et droit de rétractation d'un particulier), sans PDF avant sa réponse ; après une acceptation par ce lien, sa confirmation et le PDF du devis signé. | 7 |
+| LP-15 | `LP.premiereVenteDeLaSociete()` | Société : le seul fait qu'une première vente existe dans un établissement de la société, filtré par la société ; ni établissement, ni date, ni montant. | 6 |
+| LP-16 | `LP.destinatairesNotifications()` | Société : les destinataires des notifications d'un événement de la liste (compte créé par un administrateur, nomination par un administrateur, accès redonné, première connexion) : le propriétaire actif de la société de l'acteur, sauf quand il est l'acteur, filtré par cette société ; chacun désigné par son rôle (`{ destinataire: 'proprietaire' }`), jamais par l'uuid d'un compte ; l'établissement nommé est cherché dans la portée de la session, `Introuvable` sinon, comme un établissement absent. | 1 |
+| LP-17 | `LP.adressesDeReception()` | Société, pour attribuer une facture reçue à son établissement : les SIRET, adresses de réception SUPER PDP, codes de routage, adresses et références d'acheteur des établissements de la société, filtrés par la société. | 9 |
+| LP-18 | `LP.exportComptableSociete()` | Société, à l'étape 5 : les écritures et les documents de tous les établissements de la société, filtrés par la société, pour l'export comptable de la société produit par le propriétaire ou par l'expert-comptable de la société, et par personne d'autre. | 11 |
+| LP-19 | `LP.identifiantsEtablissementsPourTva()` | Société : pour savoir si la TVA d'un écran compte toute la société (le report du crédit), les identifiants de tous les établissements de la société, filtrés par la société ; lecture interne du calcul, jamais montrée. | 10 |
+| LP-20 | `LP.depassementChiffreAffaires()` | « À faire » de l'espace de la société, pour le propriétaire et l'administrateur qui peut modifier les réglages fiscaux, au trimestriel : le seul fait que le chiffre d'affaires HT de tous les établissements de la société, ventes nettes des avoirs, dépasse 1 000 000 € sur l'année civile précédente ou 1 100 000 € sur l'année en cours, avec le mois du dépassement ; aucun montant. | 10 |
+| LP-21 | `LP.ventesADistanceCumul()` | Société : le cumul, en centimes HT, des ventes à distance de biens et des services électroniques, de télécommunication ou de radiodiffusion à des particuliers d'autres pays de l'Union de tous les établissements de la société, filtré par la société, sur l'année civile précédente et sur l'année en cours (seuil de 10 000 €), et la case datée du seuil dépassé. Dans un établissement, seuls l'avertissement à 8 000 € et le refus de la vente qui ferait dépasser 10 000 €, ou de toute vente à distance l'année qui suit un dépassement, sans aucun montant ni aucun autre établissement ; le cumul ne se lit que dans l'espace de la société, par qui y voit la TVA de la société. | 7 |
+| LP-22 | `LP.prorataDeDeduction()` | Espace de la société, par qui y voit la TVA de la société : le prorata de déduction d'une société qui fait à la fois des ventes taxées et des ventes exonérées, calculé pour l'année civile sur les bases hors TVA de ses établissements des territoires de la TVA dont la TVA est devenue exigible dans l'année (opérations ouvrant droit à déduction, export et livraison intracommunautaire comprises, ÷ toutes ces opérations, en centimes, arrondi par excès au centième), et son prorata prévisionnel ; il s'applique aux charges de chaque établissement sans y montrer les ventes d'un autre établissement. | 10 |
+| LP-62 | `LP.franchiseEnBaseCumuls()` | Société : les cumuls de la franchise en base de toute la société, en centimes, filtrés par la société (opérations situées en métropole, Corse comprise, en Guadeloupe, en Martinique et à La Réunion, et services, et, pour un avocat, un auteur ou un artiste-interprète, opérations métier et autres opérations, sur l'année précédente et l'année en cours). Dans l'« À faire » de l'espace de la société, pour le propriétaire et l'administrateur qui peut modifier les réglages fiscaux, le seul fait que le plafond de l'année précédente est atteint, sans montant ; dans un établissement, seul le refus de la vente qui dépasse, avec son message, sans montant ni autre établissement ; les cumuls ne se lisent que dans l'espace de la société, par qui y voit la TVA de la société. | 6 (complétée au module 10) |
+| LP-63 | `LP.encaissementsForfaitAgricole()` | Société au remboursement forfaitaire agricole, page « TVA » de l'espace de la société, par qui y voit la TVA de la société : la liste des encaissements de l'année civile, restitutions déduites, des livraisons de biens à des clients assujettis de tous les établissements de la société, filtrée par la société (date de l'encaissement, document, client, montant encaissé), à télécharger en PDF et en Excel. | 10 |
+| LP-64 | `LP.ca3Notees()` | Espace de la société, par qui y voit la TVA de la société : les CA3 notées par la société, données de la société, filtrées par elle (période, ligne 27 ou crédit à reporter, TVA nette due, date de dépôt, accusé de la DGFiP en pièce jointe). | 10 |
+| LP-23 | `LP.etatTgcaSociete()` | Société qui a des établissements à Saint-Martin, page « TVA et TGCA » de l'espace de la société, par qui y voit la TVA de la société : l'état de la TGCA, qui réunit les montants enregistrés de ses seuls établissements de Saint-Martin, filtrés par la société et ce territoire ; jamais dans un établissement. | 10 |
+| LP-24 | `LP.ventesEtRecettesSociete()` | Espace de la société, écrans « Ventes » et « Recettes » : pour chaque établissement de la portée où la personne voit ces documents, le résumé de chaque document (numéro, date, établissement, client tel qu'il est écrit sur le document, montants, état), chaque ligne menant au document dans son établissement par son uuid ; dans « Recettes », aussi les recettes arrivées par la banque sans document de PILIQI. | 6 |
+| LP-25 | `LP.ventesEtAchatsExpertComptable()` | Page « Ventes et achats » de l'espace de la société, pour l'expert-comptable déclaré, en lecture seule : les pièces des établissements de sa déclaration en cours, sous les cases qu'elle accorde, filtrées par la société, la déclaration en cours, la case et ses établissements, avec les mêmes champs et les mêmes exclusions que LP-39. | 14 |
+| LP-26 | `LP.telechargementSociete()` | Téléchargement des documents par période, dans l'espace de la société : les documents des établissements de la portée de la personne qu'elle peut voir, filtrés par ces établissements et par ce qu'elle y voit. | 11 |
+| LP-27 | `LP.telechargementExpertComptable()` | Téléchargement des documents par période, pour l'expert-comptable déclaré à qui sa déclaration l'accorde : les documents des établissements de cette déclaration, filtrés par la déclaration en cours et ses établissements. | 14 |
+| LP-28 | `LP.telechargementCabinet()` | Téléchargement des documents par période, dans l'espace d'un cabinet vérifié et actif, pour son propriétaire et le signataire, le chef de mission et le collaborateur comptable du dossier d'un client lié qui le lui accorde : les documents des établissements de ce client, filtrés par le lien actif, sa case et les établissements qu'il ouvre. | 14 |
+| LP-29 | `LP.graphiquesSociete()` | Chiffres clés et graphiques du tableau de bord, dans l'espace de la société, pour le propriétaire et, dans sa portée, l'administrateur à qui il coche les graphiques : de chaque établissement où la personne voit tous les documents que le graphique compte, des montants agrégés lus par des requêtes filtrées par établissement et limitées aux colonnes nommées ; la carte « Écart des prix d'achat » lit, dans les établissements où la personne voit les achats, les lignes des factures d'achat validées (jour, quantité, coût unitaire net en centimes, nom actuel du produit), par une seule requête filtrée par ces établissements ; aucun nom de client hors des « Meilleurs clients », montrés seulement à qui voit les fiches clients de l'établissement ; le graphique des meilleurs fournisseurs lit en plus, filtrés par la société des établissements comptés et par les fournisseurs de leurs achats, l'identifiant et le seul nom de ces fournisseurs de la société, archivés compris, sans aucun nom d'établissement. | 11 |
+| LP-65 | garde de `LP.graphiquesSociete()` (marque `/* LP-65 */` à part) | Chiffres clés et graphiques, jamais, pour un client, à un compte de son cabinet lié ni à son expert-comptable déclaré : ni dans l'espace d'un cabinet, ni sur aucune page de l'espace de la société cliente. La garde lève `Introuvable` pour tout compte d'un cabinet et pour l'expert-comptable déclaré avant toute lecture, et aucune autre fonction ne lit les graphiques d'une société ; rien n'est lu ni rendu. | 11 (garde vérifiée de nouveau au module 14, avec les comptes du cabinet) |
+| LP-30 | `LP.chargesPourCabinet()` | Charges de la société, lues par sa société et limitées aux colonnes nommées, dans l'espace d'un cabinet vérifié et actif : celles de « Toute la société » et des établissements d'un client lié qui lui accorde « Charges : voir, ajouter, saisir et valider », avec leurs pièces, filtrées par le lien actif, sa case et les établissements qu'il ouvre ; pour son propriétaire, en lecture, et les membres de l'équipe du dossier de ce client selon leurs rôles (signataire, chef de mission et collaborateur comptable, qui les valident ; assistant, qui les saisit sans les valider ; consultation, qui les voit). | 14 |
+| LP-31 | `LP.chargesPourExpertComptable()` | Charges de la société, pour l'expert-comptable déclaré, sous l'autorisation « Charges : voir, ajouter, saisir et valider » : celles de sa société et des établissements de sa déclaration, filtrées par la société et la déclaration en cours, limitées aux colonnes nommées. | 14 |
+| LP-32 | `LP.nomsDesFournisseurs()` | Charges de la société, pour proposer le fournisseur d'une charge, à quiconque la saisit : le seul nom des fournisseurs non archivés de la société, filtrés par la société de la charge. | 10 |
+| LP-33 | `LP.chargeEnDoublon()` | Charges de la société, pour éviter un doublon : le seul fait qu'il existe dans la société une charge du même fournisseur avec le même numéro de pièce, ou du même fournisseur, du même mois et du même TTC, filtré par la société ; rien de cette charge. | 10 |
+| LP-34 | `LP.creditsTvaPourCabinet()` | Déclarations du crédit de TVA de la société, lues par sa société et limitées aux colonnes nommées, dans l'espace d'un cabinet vérifié et actif, pour son propriétaire et les membres de l'équipe du dossier qui lisent les charges de ce client : celles d'un client lié qui lui accorde « Charges : voir, ajouter, saisir et valider », filtrées par le lien actif et sa case ; au tableau de bord du cabinet, avec le type d'activité, le régime de TVA, l'appartenance à un assujetti unique et la date d'arrivée dans PILIQI de chacun de ces clients, le seul fait que la plus récente attend sa vérification. | 14 |
+| LP-35 | `LP.creditsTvaPourExpertComptable()` | Déclarations du crédit de TVA de la société, pour l'expert-comptable déclaré : celles de sa société, filtrées par elle, limitées aux colonnes nommées. | 14 |
+| LP-36 | `LP.clientsLies()` | Espace d'un cabinet vérifié et actif, pour son propriétaire et, pour chaque client lié, les membres de l'équipe de son dossier : la liste de ses clients liés (dénomination, SIREN, ville du siège, date du lien) et de leurs établissements (nom, code, ville, statut), filtrés par les liens actifs du cabinet et les dossiers du membre. | 13 |
+| LP-37 | `LP.identiteClientLie()` | Même espace, mêmes lecteurs : l'identité légale, le type d'activité et les réglages fiscaux communs de chaque client lié, et les autorisations qu'il accorde au cabinet, filtrés par le lien actif. | 13 |
+| LP-38 | `LP.facturesAEncaisserClient()` | Tableau de bord du cabinet, pour le propriétaire et les membres dont le rôle lit les pièces : de chacun des établissements que le client lui ouvre avec « Factures : voir toutes celles de l'établissement », le nombre, le restant dû et le retard des factures à encaisser, en centimes, filtrés par le lien actif, sa case et ces établissements ; aucun nom de client ni numéro de document. | 14 |
+| LP-39 | `LP.ventesEtAchatsCabinet()` | « Ventes et achats » du dossier d'un client lié, pour le propriétaire et les membres de l'équipe dont le rôle lit les pièces (signataire, chef de mission, collaborateur comptable, assistant, consultation) : les pièces des établissements que le lien ouvre, sous chaque case accordée (factures et tickets, paiements, avoirs, clôtures de caisse, factures d'achat, rachats du livre de police compris avec leur bon signé, et avoirs fournisseur), avec le PDF émis ou le fichier reçu du fournisseur ; filtrées dans la requête comme dans la politique par le lien actif, la case et les établissements ouverts (tous, ou la sélection du lien), limitées aux champs de la pièce, un nom de client ou de fournisseur seulement tel qu'il est écrit sur elle ; jamais une fiche, la valeur du stock, un devis, le registre ni le journal des événements de la caisse, le livre de police, le registre des objets ni la pièce d'identité d'un vendeur. | 14 |
+| LP-40 | `LP.partagesDuClient()` | Même espace, selon les partages que le client accorde au lien : sa banque en lecture seule, ses justificatifs déposés et ses factures électroniques reçues, pour les rôles comptables du dossier ; ses données de paie, pour le gestionnaire de paie et le signataire ; son juridique, pour le juriste et le signataire ; le propriétaire du cabinet les lit, hors les données personnelles des salariés ; filtrés par le lien actif et chaque partage. | 15 |
+| LP-41 | `LP.identitePourFicheClient()` | Dans un établissement du cabinet, pour créer la fiche client d'un client lié depuis la lettre de mission de son dossier, pour le propriétaire et le membre de l'équipe de ce dossier qui la crée : l'identité légale de ce client (dénomination, SIREN, n° de TVA, adresse du siège), lue par le lien actif, copiée dans la fiche. | 17 |
+| LP-42 | `LP.demandesDeLienRecues()` | Pour le propriétaire d'un cabinet : les demandes de lien que des sociétés lui adressent (dénomination, SIREN, ville du siège), filtrées par le cabinet. | 13 |
+| LP-43 | `LP.sirenDesDemandesEnvoyees()` | Pour le propriétaire d'un cabinet : le seul SIREN de chaque demande qu'il a envoyée, filtré par le cabinet. | 13 |
+| LP-44 | `LP.liensActifsPourFin()` | Pour le propriétaire d'un cabinet, même quand son cabinet n'est plus vérifié : la liste de ses liens actifs (dénomination, SIREN, date du lien), filtrée par le cabinet, pour y mettre fin. | 13 |
+| LP-45 | `LP.rechercheCabinetsVerifies()` | Pour le propriétaire d'une société : la recherche des cabinets vérifiés (dénomination, SIREN, code postal et ville du siège), vingt au plus ; jamais un cabinet inscrit qui n'est pas vérifié. | 13 |
+| LP-46 | `LP.cabinetQuiDemande()` | Pour le propriétaire d'une société : du cabinet qui lui demande le lien, son identité, son état de vérification et son n° d'inscription à l'Ordre, lus par la demande adressée à sa société. | 13 |
+| LP-47 | `LP.rechercheParSirenDeclare()` | Pour le propriétaire d'une société, quand il déclare son expert-comptable ou ajoute une personne à sa déclaration : la même recherche, par le SIREN déclaré, qui refuse de déclarer un cabinet vérifié et invite à le désigner, sans jamais révéler qu'un cabinet de ce SIREN est inscrit sans être vérifié. | 14 |
+| LP-48 | `LP.monCabinetIdentiteEtEquipe()` | « Mon cabinet » d'une société liée, tant que le lien est actif, pour son propriétaire et, en lecture, l'administrateur de tous les établissements, lu par le lien et limité aux colonnes nommées : du cabinet lié, son identité, son état de vérification et son n° d'inscription à l'Ordre ; de l'équipe du dossier de la société, le nom et le rôle de chaque membre, avec la qualité vérifiée, le n° d'inscription et le conseil régional du signataire ; jamais une qualité déclarée et non vérifiée, un autre dossier ni le reste de l'équipe du cabinet. | 13 |
+| LP-49 | `LP.monCabinetProduction()` | « Mon cabinet », mêmes lecteurs, lu par le lien : la production que le cabinet tient sur ce seul dossier (vue miroir) : exercices, écritures (brouillards marqués « en cours »), banque et lettrage, déclarations en préparation et leur accord, révision, clôture, temps passé, livrables en cours, questions et demandes de documents ; jamais la vigilance anti-blanchiment, la rentabilité, les notes internes ni l'organisation du cabinet. | 16 (complétée aux modules 17 et 18) |
+| LP-50 | `LP.monCabinetPaieEtFoyer()` | « Mon cabinet », lu par le lien : les données de paie et le foyer fiscal du dirigeant, pour les seuls comptes que désigne `comptes-et-equipe.md` (le propriétaire ; l'administrateur de tous les établissements qui a l'autorisation « Paie »). | 18 |
+| LP-51 | `LP.monCabinetMessages()` | « Mon cabinet », lu par le lien : les fils de messages du dossier, selon les droits sur « Mon cabinet ». | 15 |
+| LP-52 | `LP.declarationsEnAttenteDuSiren()` | Quand un cabinet devient vérifié et actif, et chaque heure pour rattraper un rattachement manqué : les déclarations encore en attente de son SIREN dans les autres sociétés (l'identifiant de chacune et de sa société) et les demandes en cours entre chacune de ces sociétés et ce cabinet, pour rattacher chaque déclaration depuis le contexte de sa société et créer ou relier, sans équipe, le dossier de ce SIREN dans le cabinet ; le cabinet n'apprend rien d'une société avant que son lien soit actif, ni une société qu'une autre a déclaré le même SIREN. | 14 |
+| LP-53 | `LP.etablissementsOuvertsAuLien()` | Pour inscrire l'événement 130 au journal des événements de chaque établissement d'un client dont les pièces s'ouvrent ou se retirent à un lien ou à une déclaration, y compris quand le geste vient du cabinet (acceptation d'une demande, fin du lien, révocation) : le lien et les identifiants des établissements qu'il ouvre, l'écriture faite depuis le contexte de la société cliente. | 13 |
+| LP-54 | `LP.societeDuSirenInvite()` | Pour adresser la demande de rattachement d'un cabinet qui invite un SIREN déjà inscrit : la société qui tient ce SIREN et son type d'activité, jamais montrés ; seul le refus d'inviter le SIREN d'une société inscrite comme cabinet (LP-60) en apprend ce fait au cabinet qui invite. | 13 |
+| LP-55 | `LP.invitationsACaducer()` | Pour les rendre caduques : les invitations ouvertes d'autres cabinets pour un SIREN désormais inscrit (identifiant et cabinet seulement). | 13 |
+| LP-56 | `LP.dossierDuLienTermine()` | À la fin d'un lien décidée du côté du client : le dossier du cabinet qu'il relie (identifiant seulement), marqué « lien terminé » depuis le contexte du cabinet. | 13 |
+| LP-57 | `LP.liensDuCabinetRevoque()` | À la révocation d'un cabinet par l'éditeur ou au constat de sa radiation de l'Ordre : ses liens actifs et, à sa révocation, ses demandes de lien en cours (identifiant, client, état, origine), pour y mettre fin. | 13 |
+| LP-58 | `LP.examenExceptionnelSiren()` | Éditeur : l'examen exceptionnel d'un SIREN. | 19 (fonction et test ; l'écran de l'éditeur reste hors de la démonstration publique) |
+| LP-59 | `LP.autreInscriptionDuSiren()` | Pour un même SIREN : le seul fait qu'il existe une autre inscription, sans jamais son identité, y compris pour le cabinet qui invite ce SIREN (jamais quand il crée un dossier, qui ne lit aucune société inscrite) et pour la personne qui reçoit le lien de sa demande de rattachement, la demande allant alors au propriétaire de la société inscrite, sans que le cabinet en apprenne rien d'autre tant que le lien n'est pas actif. | 2 (complétée au module 13) |
+| LP-60 | `LP.sirenDUnCabinetInscrit()` | Pour un même SIREN, à la place de LP-59 quand ce SIREN est celui d'une société inscrite comme cabinet : le seul fait qu'il l'est, appris par le cabinet qui l'invite (« Ce SIREN ne peut pas être invité par votre cabinet. »). | 13 |
+| LP-61 | `LP.codeEtablissementDejaEmis()` | Pour un même SIREN : le seul fait qu'existe un code d'établissement d'une autre société qui a porté un SIRET de ce SIREN, révoquée ou dont l'éditeur a corrigé le SIREN, pour ne jamais redonner un numéro déjà émis sous ce SIREN. | 2 |
 
-`isolation-et-lectures.md` change en même temps qu'une lecture : le module qui change une entrée change sa fonction, son test et cette table. `verifier.py` compare le nombre d'entrées de la section « Seules lectures permises » (les puces de deuxième niveau, et les puces de premier niveau sans sous-puce) au nombre de fonctions `LP.*` déclarées avec un commentaire `/* LP-NN */`, et échoue au moindre écart.
+`isolation-et-lectures.md` change en même temps qu'une lecture : le module qui change une entrée change sa fonction, son test et cette table. C10 (`verifier.py`) échoue quand le nombre d'entrées feuilles de la section « Seules lectures permises » diffère de `LECTURES_PERMISES_DE_LA_REGLE`, quand cette table saute ou double un numéro, quand une lecture d'un module livré n'a pas sa marque `/* LP-NN */` dans `base/lectures-permises.js`, et quand une marque y vise une lecture absente de cette table ou d'un module pas encore livré.
 
 ### 1.8 Les autorisations
 
@@ -435,7 +440,14 @@ Leurs lignes sont dans `base/referentiels.js`, une seule fois. Le module qui met
 
 `Autorisations.peut(cle, cible)` rend vrai ou faux pour le compte de la session ; `cible` donne l'établissement, le dossier ou la ligne visée. `Autorisations.raison(cle, cible)` rend la clé du message qui dit quelle autorisation manque (`ecrans.md` : « Un geste refusé dit quelle autorisation manque »).
 
-Les écrans masquent ou grisent un bouton par `Autorisations.peut` ; le serveur vérifie de nouveau, toujours. Un test du module 1 force l'appel d'un geste dont le bouton est masqué et attend le refus du serveur.
+Les écrans ne montrent un geste que si la garde du geste lui-même le laisse passer, jamais d'après le nom d'un rôle (S133 ; revue du rebranchement, I1) :
+- chaque geste qu'un écran propose sur un compte, sur un établissement ou dans la société déclare sa garde dans le registre `__base.gardes` (`base/gestes/m01.js`) : les tables `compte`, `etablissement` et `societe` (une entrée par geste proposé, avec le nom du geste et sa garde), `casesModifiables` (les cases d'une grille qu'un compte peut changer) et `passe(fn)`, vrai quand la garde ne lève pas ;
+- la garde est la fonction même que l'action du geste appelle avant d'écrire : ce que l'écran propose et ce que le serveur accepte ne peuvent pas diverger ;
+- `Autorisations.gestesSur(compte, etablissement)`, `Autorisations.casesModifiables(compte, etablissement)`, `Autorisations.gestesSurLEtablissement(etablissement)` et `Autorisations.gestesDeLaSociete()` rendent ce que les gardes laissent passer pour le compte de la session, dans l'espace de la session (`GESTES.definition(geste).espaces`), sur une cible lue dans sa portée ; une cible hors de la portée ne donne rien, et une garde n'écrit jamais ;
+- `Autorisations.peut` et `Autorisations.raison` restent la réponse pour une case d'un référentiel ;
+- le serveur vérifie de nouveau, toujours.
+
+Tests : `tests/base/gestes-des-ecrans.test.js` fait, sur les données fictives, chaque geste proposé et chaque geste caché, pour chaque compte et chaque cible : un geste proposé est accepté, un geste caché est refusé ; `tests/gestes-montres.js` vérifie en navigateur que chaque écran montre exactement les gestes proposés, puis force l'appel d'un geste caché et attend le refus du serveur.
 
 ### 1.9 La fonction serveur et son compteur
 
@@ -554,11 +566,11 @@ Règles :
 
 ### 1.11 Les services simulés
 
-`services-simules.js`. Aucun appel réseau. Chaque service rend ce que rendrait le vrai, avec ses vrais statuts et ses vrais délais. Les délais se montrent comme des dates calculées par `Calendrier` depuis `Horloge`, et le résultat est lisible tout de suite dans la démonstration, avec la phrase « Dans PILIQI, ce courrier arriverait le :date. ».
+`base/services-simules.js`, dans `base/` : il se charge dans Node avec la base, et le serveur le lit pendant un geste. Aucun appel réseau. Chaque service rend ce que rendrait le vrai, avec ses vrais statuts et ses vrais délais. Les délais se montrent comme des dates calculées par `Calendrier` depuis `Horloge`, et le résultat est lisible tout de suite dans la démonstration, avec la phrase « Dans PILIQI, ce courrier arriverait le :date. ».
 
 | Service | Appels | Ce qu'il rend | Module |
 | --- | --- | --- | --- |
-| INSEE (répertoire Sirene) | `Services.insee.unite(siren)`, `Services.insee.etablissements(siren)` | dénomination, forme, NAF, siège, établissements actifs, seulement pour les numéros de `numeros-fictifs.json` ; « inconnu » pour tout autre numéro à la clé juste | 2 |
+| INSEE (répertoire Sirene) | `Services.insee.etablissement(siret)`, `Services.insee.etablissements(siren)`, `Services.insee.unite(siren)` | l'entrée d'un SIRET (enseigne, adresse et complément, code postal, code officiel de commune et ville, code d'activité et sa nomenclature, état actif ou fermé, diffusion partielle) ; les entrées actives d'un SIREN ; dénomination, forme, NAF et siège de l'unité ; seulement pour les numéros de `numeros-fictifs.json` (clé `repertoire` de chaque SIRET) ; « inconnu » pour tout autre numéro à la clé juste | 1 (`etablissement`, `etablissements`) ; 2 (`unite`) |
 | INPI (RNE) | `Services.inpi.dirigeants(siren)` | dirigeants fictifs | 2 |
 | Courrier recommandé | `Services.recommande.envoyer(adresse, objet)` | numéro de suivi, date de dépôt, date de présentation (J+2 jours ouvrés du calendrier) ; le courrier, avec son code, s'affiche dans « Courriers et e-mails envoyés » | 2 |
 | Annuaire de l'Ordre | `Services.ordre.rechercher(numero)` | inscrit, radié ou inconnu, pour les membres fictifs | 13 |
@@ -568,6 +580,13 @@ Règles :
 | VIES | `Services.vies.verifier(numero)` | valide ou invalide, avec un numéro de consultation | 4 |
 | E-mails | `Services.courriel.envoyer(modele, destinataire, parametres)` | l'e-mail s'ajoute à « Courriers et e-mails envoyés » | 1 |
 | Application d'authentification | `Services.authentificateur.code(compte)` | code à six chiffres, affiché dans le bandeau | 2 |
+
+**Le répertoire Sirene au module 1** (revue du rebranchement, F2). `etablissement.creer` lit le SIRET saisi au répertoire avant sa transaction (`avant`), comme PILIQI l'interroge avant la sienne :
+- l'adresse, le code postal, la commune, la ville, le code d'activité et sa nomenclature viennent du répertoire, jamais de l'écran ; le territoire se lit à la commune du répertoire, à défaut à son code postal ;
+- un SIRET inconnu ou fermé au répertoire est refusé (`refus.etablissements.siret_inconnu_au_repertoire`, `refus.etablissements.siret_ferme_au_repertoire`) ;
+- en diffusion partielle, le répertoire ne diffuse ni l'enseigne, ni la voie, ni le complément, ni le code postal ; la commune et le code d'activité restent diffusés, et seule la ligne d'adresse se tape ;
+- tout champ que donne le répertoire, envoyé par un écran, est une saisie forgée (`refus.base.structure`) ;
+- une entrée mal formée arrête la page (`ErreurTechnique`, motif `services`) ; `tests/base/services.test.js` les éprouve.
 
 Les statuts qui arrivent plus tard (SUPER PDP, recommandé) se rangent dans une réserve technique du planificateur (`taches_simulees`, une table de la maquette hors de `cahier/2`, de niveau `technique`, qui n'est pas dans `SCHEMA` et que `verifier.py` autorise par son nom seul), puis s'écrivent dans les tables de `cahier/2` par `serveur('planificateur.tourner')`, d'origine `systeme`.
 
@@ -760,7 +779,7 @@ La TA (`ETUDE-TYPES-D-ACTIVITE.md`, 7.1) ajoute aussi un établissement à `jmor
 | C7 | Lectures directes | un `app-*.js` qui nomme `moteur`, `SCHEMA.tables`, `tx.`, `__base`, `Demonstration.comptes`, `__piliqi`, `FICTIF`, `Persistance`, `Moteur`, `DECLENCHEURS`, `GESTES.declarer`, `sessionStorage`, `indexedDB`, `Session.brancherStockage`, `globalThis[`, `window[` ou `self[`, ou ce qui contournerait cette liste (1.6 : code évalué, `eval` même pris comme une valeur, `import(`, `Reflect.`, `defaultView`, la fenêtre comme une valeur, `this` compris, `Demonstration` ou `GESTES` hors de leurs membres permis), ou le compteur du serveur ; un `app-*.js` qui ne commence pas par `'use strict'` ; `demonstration.js` qui nomme `moteur`, `SCHEMA.tables`, `tx.` ou `__base` hors de sa liste blanche (`Demonstration.comptes`, `__piliqi.lire`) ; un fichier des gestes (`base/gestes.js`, `base/gestes/*.js`) qui nomme `moteur`, même par `__base.moteur()` |
 | C8 | `S` | `S.<clé>` lu ou écrit pour une clé que le module a migrée (liste dans `verifier.py`, complétée par chaque module) |
 | C9 | Gestes | une fonction des registres `A`, `F`, `I`, `CH` non marquée `affichage` ou `ecrit` (celle qui suit un commentaire comprise) ; un `ecrit` vers un geste absent du catalogue ; un geste à jeton obligatoire sans jeton ; un écouteur d'événement branché ailleurs que par `ecouter(cible, evenement, gestionnaire)`, ou en propriété `on…`, ou dont le gestionnaire n'est pas marqué `affichage`, `ecrit`, `reprendreLaMarque` ou `aiguillage` (un aiguillage ne fait qu'appeler le gestionnaire marqué d'un registre et n'écrit rien dans `S`) ; l'action d'un geste à jeton qui contrôle son auteur (`RefusAutorisation`, droits ou rôle de l'auteur, session des écrans), directement ou par une fonction du fichier, ou un geste dont la définition n'est pas un objet écrit sur place (1.9) |
-| C10 | Lectures permises | nombre d'entrées de la règle différent du nombre de fonctions `/* LP-NN */` ; un numéro absent ou en double |
+| C10 | Lectures permises | nombre d'entrées feuilles de la règle différent de `LECTURES_PERMISES_DE_LA_REGLE` ; un numéro de la table 1.7 absent ou en double ; une lecture d'un module livré sans sa marque `/* LP-NN */`, ou une marque hors de la table ou d'un module à venir |
 | C11 | Correspondance | `cahier/6` absent, ou sans l'une de ses sections « Ce que la maquette ne prouve pas », « Ce que les règles disent que la base refuse », « Contrôles hors de la base », « Tenues par le type de leur colonne » et « Démonstration seule » ; une règle d'une table en service sans ligne dans `cahier/6`, ou une ligne de `cahier/6` sans règle dans `SCHEMA`, pour une table qui n'est pas en service, en double, d'une autre sorte que dans `SCHEMA`, hors de la section de la partie de sa table, ou illisible (1.19), une ligne des deux sections des clés hors de la base comprise ; une ligne de la section des phrases qui nomme une règle absente de `SCHEMA` ; un test cité (« `fichier.test.js` · « nom » ») absent de `tests/base/` sous ce nom exact, tel que `node --test` l'écrit, lu statiquement : un titre écrit en toutes lettres dans son fichier, un nom recomposé depuis les mêmes données que le test (les cas de `regles.test.js`, les clés qu'éprouve `cles-de-la-societe.test.js`, les noms de `SCENARIOS` de `gestes.test.js`, pour lesquels le gabarit « scénario : ${nom} » ne vaut pas motif), ou un titre composé par un autre gabarit qui écrit au moins une lettre hors de ses `${…}` ; un gabarit que `verifier.py` recompose, absent de son fichier ; la ligne d'une clé qu'éprouve `cles-de-la-societe.test.js` qui ne cite pas son test. Le sens « phrase « la base refuse » des règles sans sa ligne » attend que la branche porte les règles de l'éditeur à jour : `verifier.py` le dit dans `NOTES` |
 | C12 | Refus testés | une règle d'une table en service, de nature « métier », sans cas de refus dans `tests/base/cas/` |
 | C13 | Numéros | un SIREN, un SIRET ou un IBAN de `fictif/` ou de `seed.json` absent de `numeros-fictifs.json`, ou dont la clé est fausse |
@@ -771,11 +790,12 @@ La TA (`ETUDE-TYPES-D-ACTIVITE.md`, 7.1) ajoute aussi un établissement à `jmor
 
 Les tests de la maquette se lancent sur la machine (`CLAUDE.md`, « Le nouveau PILIQI »). `maquette/run-all.sh` est réécrit au module 1 :
 - `set -euo pipefail` ;
-- d'abord `node --test maquette/tests/base/`, qui doit passer ;
-- puis les tests en navigateur, lancés quatre à la fois (`xargs -P 4`), chacun avec sa sortie dans `out/<test>.log` ;
-- le script finit en échec si un seul test échoue, et imprime la liste des échecs.
+- d'abord la reconstruction de la page de travail et de la page publique (C0 à C16), puis `node --test 'tests/base/*.test.js'` ; chaque étape se lance même après l'échec d'une autre, pour que tout s'affiche ;
+- puis les tests en navigateur, lancés quatre à la fois (`xargs -P 4`), chacun avec sa sortie dans `out/<test>.log` et son code de sortie dans `out/<test>.code` ; leur liste est écrite en entier dans le script (`TESTS_EN_NAVIGATEUR`), et un nouveau test en navigateur s'y ajoute dans le même envoi ;
+- chaque test en navigateur sort avec le code 1 au moindre échec ; un test que la reconstruction n'a pas pu servir compte comme un échec ;
+- le script finit en échec si un seul test échoue, et imprime la liste des échecs ; il ne dit « TOUT EST VERT » qu'avec le code 0.
 
-Aujourd'hui `run-all.sh` imprime les fins de sortie sans jamais échouer : ce défaut est corrigé au module 1.
+Le module 1 l'a réécrit ainsi (revue du rebranchement, I3.12) : avant, vingt-sept tests en navigateur n'avaient aucun code de sortie ou n'étaient pas comptés.
 
 **Tests Node** (`maquette/tests/base/`, rapides, sans navigateur) :
 
@@ -788,6 +808,8 @@ Aujourd'hui `run-all.sh` imprime les fins de sortie sans jamais échouer : ce d�
 | `isolation.test.js` | la matrice d'isolation (ci-dessous) ; les clés simples déclarées de `SCHEMA`, exactement, celles que le contrôle de nuit des clés simples de `cahier/2` excepte, et chaque mutation de `cahier/2` qui arrête la génération (1.3) |
 | `cles-de-la-societe.test.js` | généré depuis `SCHEMA` et `tables-en-service.json` : chaque clé en service vers une table d'une société ou d'un établissement, pointée sur la ligne d'une autre société (ou d'un autre établissement de la société, puis d'une autre société), est refusée par la base, par cette clé, ou, pour une clé simple déclarée, par son déclencheur ; une clé qu'il ne peut pas éprouver (table visée sans ligne d'ailleurs ni fabrique) le fait échouer, sous son nom |
 | `gestes.test.js` | la matrice des gestes par type de compte (ci-dessous) |
+| `gestes-des-ecrans.test.js` | sur les données fictives, pour chaque compte et chaque cible, chaque geste que `Autorisations` propose est accepté par le serveur et chaque geste qu'il cache est refusé (1.8) |
+| `services.test.js` | le répertoire Sirene simulé : chargement, forme et type de chaque champ, nomenclature, état, diffusion partielle, SIRET en double, `etablissement` et `etablissements`, façade des écrans (1.11) |
 | `jetons.test.js` | même jeton et même contenu : un seul enregistrement, même résultat ; même jeton et autre contenu : refus ; jeton d'un autre établissement : sans effet sur celui-ci |
 | `lectures-permises.test.js` | chaque LP : ce qu'elle rend pour un compte permis, champ par champ (aucun champ de plus) ; l'introuvable pour chaque compte non permis |
 | `donnees-fictives.test.js` | chargement par le moteur complet, deux jours d'ancrage |
@@ -962,7 +984,7 @@ Dix-neuf modules, chacun un lot autonome. Un module ne commence qu'une fois le p
 - Tableau des numéros de `CONTRADICTIONS.md` : chaque S fait est marqué « fait dans la maquette, module N ».
 
 **Fin du module.**
-- `python3 maquette/demo/build.py` passe C1 à C15.
+- `python3 maquette/demo/build.py` passe C1 à C16.
 - `bash maquette/run-all.sh` est vert.
 - La revue indépendante (partie 3) est faite, et chaque point qu'elle relève est corrigé.
 - L'agent principal republie la page au même lien.
@@ -988,11 +1010,11 @@ Dix-neuf modules, chacun un lot autonome. Un module ne commence qu'une fois le p
 
 **Architecture livrée.** Tous les fichiers de 1.2, sauf ceux qu'un module suivant remplit :
 - `base/declencheurs/p02.js` à `p16.js` sont créés vides ;
-- `services-simules.js` ne contient que `Services.courriel`.
+- `base/services-simules.js` ne contient que `Services.courriel` et, avancé du module 2 pour la création d'un établissement (revue du rebranchement, F2), le répertoire Sirene : `Services.insee.etablissement(siret)` et `Services.insee.etablissements(siren)` (1.11).
 
 Contenu :
 - `generer_schema.py` ;
-- `verifier.py`, avec C1 à C15 ;
+- `verifier.py`, avec C1 à C16 ;
 - `run-all.sh`, réécrit (1.17) ;
 - `build.py`, avec l'ordre de 1.2 et l'option `--publique` (elle retire les menus « Proposé · cahier des charges », l'encadré « Écran proposé » et l'administration de l'éditeur, `demonstration.md`) ;
 - `__piliqi` en mode test ;
@@ -1087,6 +1109,7 @@ Avant nettoyage : 36 unicités, 36 clés, 5 contrôles, 32 déclencheurs, dont 1
 **Gestes.**
 - `connexion.demonstration`, `espace.ouvrir`, `deconnexion` ;
 - `compte.creer`, `compte.modifier`, `compte.suspendre`, `compte.reactiver`, `compte.retirer`, `compte.reintegrer`, `compte.redonner_acces` ;
+- `compte.afficher_identifiant` (revue du rebranchement) : un administrateur demande à voir l'identifiant d'un compte de membre de sa portée, que sa lecture ne lui rend pas ; la demande s'inscrit au journal d'audit, sans l'identifiant, et prévient le propriétaire quand le mot de passe du compte est encore son identifiant ; l'identifiant ne sort que dans la confirmation ; qui le lit déjà reçoit `refus.comptes.identifiant_deja_lu` ;
 - `compte.nommer_responsable`, `compte.annuler_nomination`, `compte.garder_nomination` (le propriétaire garde la nomination faite par un administrateur, qui quitte son « À faire ») ;
 - `autorisations.cocher` : une seule écriture pour toute la grille, à l'enregistrement ; chaque case est un geste d'affichage ;
 - `administrateur.creer`, `administrateur.portee` ;
@@ -1139,11 +1162,14 @@ Avant nettoyage : 36 unicités, 36 clés, 5 contrôles, 32 déclencheurs, dont 1
   - un compte suspendu ne se connecte pas ;
   - suspendre ou retirer un compte ferme ses sessions dans tous les onglets ; le réactiver ou le réintégrer ne les rouvre pas, et une nouvelle connexion marche ; les sessions des autres comptes restent ouvertes ;
   - un administrateur autorisé à nommer et retirer les responsables retire et réintègre un responsable d'un établissement de sa portée, sauf celui que le propriétaire a retiré ; il ne le suspend ni ne le réactive jamais ;
-  - l'ancien propriétaire devenu administrateur n'a pas les cases de vente.
+  - l'ancien propriétaire devenu administrateur n'a pas les cases de vente ;
+  - un administrateur demande l'identifiant d'un vendeur de sa portée : la confirmation le donne, le journal d'audit et les notifications ne le gardent pas, le propriétaire n'est prévenu que si le mot de passe est encore l'identifiant ; qui le lit déjà reçoit `refus.comptes.identifiant_deja_lu` ; un compte hors de sa portée, un autre administrateur ou le propriétaire : introuvable.
 - Navigateur :
-  - `comptes.js` : chaque geste de « Comptes », de la fiche d'un membre et de la grille d'autorisations ;
+  - `comptes.js` : chaque geste de « Comptes », de la fiche d'un membre (« Afficher l'identifiant » compris) et de la grille d'autorisations ;
   - `etablissements.js` : création, activités, fermeture, réouverture ;
-  - `qui-regarde.js` : chaque compte de 1.15 s'ouvre sur son espace, avec son menu ;
+  - `qui-regarde.js` : chaque compte de 1.15 s'ouvre sur son espace, avec son menu ; ses écrans (accueil, « Comptes », la fiche de chaque compte, l'équipe de chaque établissement de sa portée) montrent exactement les identifiants qu'il lit, calculés d'après les tables de la base, et l'état d'un mot de passe seulement à qui le lit ;
+  - `gestes-montres.js` : chaque écran montre exactement les gestes qu'`Autorisations` propose (1.8) ;
+  - `isolation-des-panneaux.js` : le panneau et la barre latérale d'un établissement hors de la portée ne disent rien de lui (revue du rebranchement, F1) ;
   - `affichage-zero-appel.js`, `deux-onglets.js`, `persistance.js` ;
   - les nombres qui changent : 17 personnes deviennent le nombre de comptes de 1.15 créés à ce module, avec la raison.
 
@@ -1610,6 +1636,7 @@ Avant nettoyage : 30 unicités, 61 clés, 17 contrôles, 51 déclencheurs, dont 
 
 **Lectures permises.**
 - LP-02 (factures à encaisser), LP-03 (avoirs non utilisés), LP-05 (« Les caisses »), LP-07 (caisses ouvertes ailleurs), LP-15 (première vente de la société), LP-24 (« Ventes » et « Recettes » de la société) ;
+- LP-62 (cumuls de la franchise en base : dans un établissement, le seul refus de la vente qui dépasse un plafond, avec son message, sans montant ni autre établissement ; l'« À faire » et la lecture des cumuls dans l'espace de la société viennent au module 10) ;
 - LP-04 complétée : brouillons de facture.
 
 **Planificateur** : ticket Z de chaque jour ; factures échues.
@@ -1676,7 +1703,8 @@ Avant nettoyage : 30 unicités, 61 clés, 17 contrôles, 51 déclencheurs, dont 
   - une société sans régime est refusée par `garde_regime_tva_*` ;
   - une caisse ouverte dans A empêche d'encaisser dans B (LP-07) ;
   - un vendeur sans « voir toutes » ne voit pas la facture d'un collègue : introuvable ;
-  - LP-02, LP-03 et LP-05 ne rendent aucun nom de client ni numéro de document.
+  - LP-02, LP-03 et LP-05 ne rendent aucun nom de client ni numéro de document ;
+  - LP-62 : en franchise en base, la vente qui ferait dépasser un plafond de l'année en cours est refusée avec le message de `societe-et-etablissements.md`, celle qui l'atteint exactement permise ; le refus ne dit aucun montant ni aucun autre établissement, et aucun établissement ne lit un cumul.
 - Navigateur :
   - chaque geste de la caisse, des factures, paiements, avoirs, clôtures ;
   - double clic sur « Émettre » et sur « Encaisser » ;
@@ -1712,7 +1740,7 @@ Avant nettoyage : 12 unicités, 24 clés, 8 contrôles, 13 déclencheurs, tous d
 
 **Lectures permises.**
 - LP-14 (devis par son jeton, page publique de réponse) ;
-- LP-21 (cumul des ventes à distance : dans un établissement, l'avertissement à 8 000 € et le refus au-delà de 10 000 €, sans montant ; le cumul ne se lit que dans l'espace de la société) ;
+- LP-21 (cumul des ventes à distance de biens et des services électroniques, de télécommunication ou de radiodiffusion, sur l'année civile précédente et l'année en cours, et case datée du seuil dépassé : dans un établissement, l'avertissement à 8 000 € et le refus de la vente qui ferait dépasser 10 000 €, ou de toute vente à distance l'année qui suit un dépassement, sans montant ; le cumul ne se lit que dans l'espace de la société) ;
 - LP-04 complétée : preuves d'exonération, visas de détaxe, devis.
 
 **Planificateur** : devis expirés ; rappel de la preuve d'exonération ; orange puis rouge de la preuve de douane (30e et 31e jour, au calendrier de l'établissement) ; régularisation à 150 jours.
@@ -1749,7 +1777,7 @@ Avant nettoyage : 12 unicités, 24 clés, 8 contrôles, 13 déclencheurs, tous d
   - les natures propres à la TVA ne se proposent pas dans un établissement des collectivités ;
   - à Saint-Martin, la preuve de sortie est le MRN, le CN23 ou la référence du document de transport ;
   - un service de la règle générale vendu depuis une collectivité par une société dont le siège est dans un territoire de la TVA est refusé, avec le message de la règle, mot pour mot ;
-  - le cumul des ventes à distance ne compte que les ventes de biens à des particuliers d'autres pays de l'Union, en HT enregistré, avoirs déduits, sans débours, taxe de séjour ni dépôts de garantie, sur tous les établissements de la société.
+  - le cumul des ventes à distance ne compte que les ventes à distance de biens et les services électroniques, de télécommunication ou de radiodiffusion à des particuliers d'autres pays de l'Union (`territoires-et-ventes-hors-de-france.md`, « Vente à distance dans l'Union »), en HT enregistré, avoirs déduits, sans débours, taxe de séjour ni dépôts de garantie, sur tous les établissements de la société.
 - Décisions légales de Claude, dans `cahier/4` : détaxe et deux taux de la restauration à Saint-Martin ; mentions d'un export ou d'une nature hors champ depuis les collectivités.
 
 **Règles à réécrire** : aucune ; la vente à distance (`territoires-et-ventes-hors-de-france.md`, « Ventes hors de France ») et les mentions d'exonération (`documents-de-vente.md`) sont écrites depuis le 08/12 ; vérifier la concordance.
@@ -1761,6 +1789,7 @@ Avant nettoyage : 12 unicités, 24 clés, 8 contrôles, 13 déclencheurs, tous d
   - un devis émis ne change plus ;
   - un envoi rejoué avec le même jeton ne part qu'une fois ;
   - le cumul des ventes à distance : 7 999,99 € sans avertissement, 8 000,00 € avec avertissement, la vente qui ferait passer 10 000,00 € refusée, celle qui l'atteint exactement permise ;
+  - un service électronique, de télécommunication ou de radiodiffusion à un particulier d'un autre pays de l'Union compte dans le cumul ; la case datée du seuil dépassé, ou l'année précédente dépassée, refuse toute vente à distance jusqu'à la fin de l'année qui suit le dépassement (LP-21) ;
   - deux établissements qui vendent en même temps (deux onglets) : la somme ne dépasse jamais le seuil ;
   - aucun établissement ne lit un montant du cumul.
 - Navigateur : chaque geste du devis, de la réponse publique, de la preuve et de la détaxe ; deux onglets pour le seuil.
@@ -1997,7 +2026,7 @@ Avant nettoyage : 21 unicités, 25 clés, 29 contrôles, 21 déclencheurs, dont 
 
 **Services simulés** : `Services.banque`.
 
-**Lectures permises** : LP-19, LP-20, LP-22, LP-23, LP-32, LP-33.
+**Lectures permises** : LP-19, LP-20, LP-22, LP-23, LP-32, LP-33, LP-63 (encaissements du remboursement forfaitaire agricole), LP-64 (CA3 notées) ; LP-62 complétée : l'« À faire » du plafond de l'année précédente et la lecture des cumuls dans l'espace de la société.
 
 **Gestes.**
 - Charges :
@@ -2026,7 +2055,7 @@ Avant nettoyage : 21 unicités, 25 clés, 29 contrôles, 21 déclencheurs, dont 
   - « Mes notes de frais » ;
   - table mensuelle du crédit de TVA (082) ;
   - « Charges de l'établissement » pour un responsable ;
-  - page TVA selon le régime : au régime simplifié agricole, la TVA de chaque mois, la déclaration annuelle et les acomptes trimestriels quand la TVA de l'année précédente dépasse 1 000 € ; au remboursement forfaitaire agricole, la seule liste des ventes de l'année civile à des assujettis, en PDF et en Excel ; en franchise et en activité exonérée, aucune TVA.
+  - page TVA selon le régime : au régime simplifié agricole, la TVA de chaque mois, la déclaration annuelle et les acomptes trimestriels quand la TVA de l'année précédente dépasse 1 000 € ; au remboursement forfaitaire agricole, la seule liste des encaissements de l'année civile, restitutions déduites, de ses livraisons de biens à des clients assujettis (LP-63), en PDF et en Excel ; en franchise et en activité exonérée, aucune TVA.
 
 **Corrections et intégrations.**
 - **S154** ; **S155** (la phrase sur la TVA pour un responsable).
@@ -2050,6 +2079,9 @@ Avant nettoyage : 21 unicités, 25 clés, 29 contrôles, 21 déclencheurs, dont 
   - LP-23 ne réunit que les établissements de Saint-Martin, ne se lit que sur la page « TVA et TGCA » de l'espace de la société, par qui y voit la TVA, jamais dans un établissement ;
   - LP-20 ne rend que le fait du dépassement et son mois, à 999 999,99 € et 1 000 000,00 €, puis à 1 099 999,99 € et 1 100 000,00 € ;
   - LP-33 ne rend qu'un booléen ;
+  - LP-62 ne rend dans l'« À faire » que le fait du plafond de l'année précédente atteint, sans montant, au propriétaire et à l'administrateur qui peut modifier les réglages fiscaux ; les cumuls ne se lisent que dans l'espace de la société, par qui y voit la TVA ;
+  - LP-63 ne liste que les encaissements de livraisons de biens à des clients assujettis de l'année civile, restitutions déduites, avec leurs seuls champs, et seulement au remboursement forfaitaire agricole ;
+  - LP-64 ne rend que les CA3 notées de la société, par qui y voit sa TVA ;
   - LP-32 ne rend que des noms de fournisseurs non archivés ;
   - un vendeur sans la case des notes de frais est refusé ; avec, il ne voit que les siennes ;
   - un administrateur d'une sélection n'ouvre ni les finances ni la TVA de la société.
@@ -2072,7 +2104,8 @@ Avant nettoyage : 21 unicités, 25 clés, 29 contrôles, 21 déclencheurs, dont 
 **Lectures permises.**
 - LP-18 : export comptable de la société, à l'étape 5.
 - LP-26 : téléchargement par période, espace de la société.
-- LP-29 : chiffres clés et graphiques, dont la carte « Écart des prix d'achat », limitée aux colonnes nommées. Pour un compte d'un cabinet et pour l'expert-comptable déclaré, elle lève `Introuvable` partout : c'est la puce « jamais » de la règle.
+- LP-29 : chiffres clés et graphiques, dont la carte « Écart des prix d'achat », limitée aux colonnes nommées.
+- LP-65 : la puce « jamais » de la règle, garde de `LP.graphiquesSociete()` marquée à part : pour un compte d'un cabinet et pour l'expert-comptable déclaré, elle lève `Introuvable` partout, avant toute lecture.
 
 **Gestes.**
 - `preference.tableau_de_bord`, en arrière-plan (1.9).
@@ -2105,7 +2138,7 @@ Avant nettoyage : 21 unicités, 25 clés, 29 contrôles, 21 déclencheurs, dont 
   - `AS` ne voit rien hors de sa sélection ;
   - un responsable sans la case des graphiques est refusé ;
   - un vendeur et un observateur ne reçoivent jamais la case (la base le refuse, module 1) ;
-  - LP-29 lève `Introuvable` pour tous les comptes de cabinet et pour `EC` ;
+  - LP-65 : LP-29 lève `Introuvable` pour tous les comptes de cabinet et pour `EC` ;
   - un CSV désamorce `=SOMME(A1:A9)` en `'=SOMME(A1:A9)` ;
   - un dépôt de garantie et une taxe de séjour ne changent pas le chiffre d'affaires ; un tableau sans établissement « Revente d'articles » n'a ni achats ni « Écart des prix d'achat » ; un établissement de Guyane seul : aucune TVA à payer, pas même zéro.
 - Navigateur :
@@ -2436,7 +2469,7 @@ Chacune applique, dans cet ordre :
   - le gestionnaire de paie ne lit pas les pièces ; l'assistant et la consultation les lisent ;
   - charges du dossier (module 10) : `CC` saisit et valide, `CA` saisit une charge « à valider » et sa validation est refusée, `CM` et `CS` valident, `CL` voit seulement ; un dossier sans signataire valable : validation refusée pour tous ; `EC` saisit et valide tant que le client ne lui a pas retiré « Charges : voir, ajouter, saisir et valider » ;
   - aucun compte d'un cabinet ni `EC` n'ouvre un établissement du client, ni sa caisse, ni ses ventes : « Page introuvable » ;
-  - LP-29 reste introuvable pour tous.
+  - LP-29 reste introuvable pour tous (LP-65).
 - Navigateur : chaque écran du cabinet sur un client lié, une case décochée, un lien terminé ; les écrans de `EC`.
 
 **`cahier/6`** : les règles des 3 tables ; la section « Ce que la maquette ne prouve pas » reçoit `AccesDesCabinets` de PILIQI et ses tests d'isolation SQL.
@@ -2773,12 +2806,12 @@ Dans un module, l'agent Opus code d'abord sa part. L'agent Sonnet rebranche ensu
 | 3 | tout le module (TVA, TGCA, taux) | — | oui | TVA et caisse |
 | 4 | LP-06, déclencheurs des fournisseurs | fiches, listes, VIES simulé | oui | isolation |
 | 5 | `calculs.js` (achat, coût moyen, barème), déclencheurs du stock, LP-04, LP-06 (achats), gestes de validation | écrans, données fictives | oui | TVA et caisse |
-| 6 | `calculs.js` (vente, TVA, TGCA, clôtures), gestes de vente, de caisse et de clôture, registre chaîné, LP-02, LP-03, LP-05, LP-07, LP-15, LP-24 | écrans, PDF, données fictives (par `calculs.js`) | oui | TVA et caisse ; isolation |
+| 6 | `calculs.js` (vente, TVA, TGCA, clôtures), gestes de vente, de caisse et de clôture, registre chaîné, LP-02, LP-03, LP-05, LP-07, LP-15, LP-24, LP-62 | écrans, PDF, données fictives (par `calculs.js`) | oui | TVA et caisse ; isolation |
 | 7 | compteur des ventes à distance, preuves, détaxe, LP-14, LP-21 | écrans du devis et des preuves, page publique | oui | TVA et caisse ; isolation (LP-14) |
 | 8 | calculs de la taxe de séjour, de la retenue, des situations, des dépôts ; gestes des dépôts et `depots_garantie_jamais_plus_rendu_que_recu` | écrans des activités, contrat de location | oui | TVA et caisse ; isolation |
 | 9 | contenu de l'e-reporting, prorata des encaissements, ce qui reste hors du dispositif, LP-17 | écrans, SUPER PDP simulé, factures reçues | oui | TVA et caisse |
-| 10 | tout le calcul (charges, TVA de la période, crédit, prorata, état de la TGCA), LP-19, LP-20, LP-22, LP-32, LP-33 | écrans, banque simulée | oui | TVA et caisse ; isolation |
-| 11 | LP-18, LP-26, LP-29, `Fichiers.csv` | graphiques, téléchargements | oui | isolation |
+| 10 | tout le calcul (charges, TVA de la période, crédit, prorata, état de la TGCA), LP-19, LP-20, LP-22, LP-23, LP-32, LP-33, LP-62 (complétée), LP-63, LP-64 | écrans, banque simulée | oui | TVA et caisse ; isolation |
+| 11 | LP-18, LP-26, LP-29, LP-65, `Fichiers.csv` | graphiques, téléchargements | oui | isolation |
 | 12 | marge, espèces, parts du lot, déclencheurs du livre | écrans du livre et de l'occasion | oui | TVA et caisse |
 | 13 | LP du module, gestes du lien et de l'équipe, déclencheurs | écrans de ÉQUIPE 5.1 | oui | isolation |
 | 14 | toutes les LP du module | écrans du cabinet sur un client, écrans de l'expert-comptable déclaré | oui | isolation |
@@ -2991,7 +3024,7 @@ Les nombres de cette partie sont calculés par script, sur ce fichier et sur `ca
 
 ### 6.5 Lectures permises
 
-61 lectures, LP-01 à LP-61, chacune avec sa fonction et son module (table de 1.7) :
+65 lectures, LP-01 à LP-65, chacune avec sa fonction et son module (table de 1.7), comptée au module qui la crée :
 
 | Module | Nombre | Lectures |
 | --- | --- | --- |
@@ -2999,11 +3032,11 @@ Les nombres de cette partie sont calculés par script, sur ce fichier et sur `ca
 | 2 | 4 | LP-08, LP-09, LP-59, LP-61 |
 | 4 | 1 | LP-06 |
 | 5 | 1 | LP-04 |
-| 6 | 6 | LP-02, LP-03, LP-05, LP-07, LP-15, LP-24 |
+| 6 | 7 | LP-02, LP-03, LP-05, LP-07, LP-15, LP-24, LP-62 |
 | 7 | 2 | LP-14, LP-21 |
 | 9 | 1 | LP-17 |
-| 10 | 6 | LP-19, LP-20, LP-22, LP-23, LP-32, LP-33 |
-| 11 | 3 | LP-18, LP-26, LP-29 |
+| 10 | 8 | LP-19, LP-20, LP-22, LP-23, LP-32, LP-33, LP-63, LP-64 |
+| 11 | 4 | LP-18, LP-26, LP-29, LP-65 |
 | 13 | 16 | LP-11, LP-12, LP-36, LP-37, LP-42, LP-43, LP-44, LP-45, LP-46, LP-48, LP-53, LP-54, LP-55, LP-56, LP-57, LP-60 |
 | 14 | 13 | LP-10, LP-13, LP-25, LP-27, LP-28, LP-30, LP-31, LP-34, LP-35, LP-38, LP-39, LP-47, LP-52 |
 | 15 | 2 | LP-40, LP-51 |

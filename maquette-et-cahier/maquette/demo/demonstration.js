@@ -28,10 +28,14 @@ const Demonstration = (() => {
   const INSTANT = /^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\.[0-9]{3})?Z$/u;
   /* Le secret fixe du mode test : les tests en navigateur retrouvent les mêmes uuid d'une ouverture à l'autre. */
   const SECRET_DES_TESTS = Empreinte.sha256('piliqi-demonstration:tests');
-  const COMPTE_D_ARRIVEE = 'C. Ferrand';
+  /* Le compte d'arrivée, par sa clé de démonstration : le propriétaire de Maison Ferrand. */
+  const COMPTE_D_ARRIVEE = 'cferrand';
 
   let etat = Object.freeze({ demarre: false, mode_test: false, ouverture: null, erreur: null });
   let prete = null;
+  /* Le secret du jeu de données chargé dans la base : celui de la dernière génération des lignes fictives que
+     Persistance a demandée (fictives(secret)), à l'ouverture comme à la remise à zéro. */
+  let secretDuJeu = null;
 
   /** Les paramètres de l'adresse de la page ; une adresse illisible n'en a aucun. */
   function parametresDeLAdresse(fenetre) {
@@ -105,10 +109,34 @@ const Demonstration = (() => {
     }));
   }
 
-  /** L'uuid du compte de ce nom, ou null : « Voir comme » et le parcours guidé désignent une personne par son nom. */
+  /**
+   * L'uuid du compte de ce nom, ou null ; deux comptes peuvent porter le même nom : la demande est alors ambiguë et
+   * lève, au lieu de rendre l'un d'eux. Une personne se désigne par sa clé (compteDuJeuDeDepart) ou par son uuid.
+   */
   function compteDe(nom) {
-    const compte = comptes().find((candidat) => candidat.nom === nom);
-    return compte === undefined ? null : compte.uuid;
+    const trouves = comptes().filter((candidat) => candidat.nom === nom);
+    if (trouves.length > 1) {
+      throw new ErreurTechnique(`Demonstration.compteDe : ${trouves.length} comptes portent ce nom ; désigner le compte par sa clé ou son uuid`, { motif: 'demonstration' });
+    }
+    return trouves.length === 0 ? null : trouves[0].uuid;
+  }
+
+  /** Les comptes du jeu de départ chargé : la table figée clé de démonstration → uuid, vide avant l'ouverture. */
+  function comptesDuJeu() {
+    const table = secretDuJeu === null ? null : FICTIF.comptesDuJeuDeDepart(secretDuJeu);
+    return table === null ? Object.freeze({}) : table;
+  }
+
+  /** La clé de démonstration d'un compte du jeu de départ, par son uuid (« cferrand »), ou null pour un autre compte. */
+  function cleDuJeuDeDepart(uuid) {
+    const trouvee = Object.entries(comptesDuJeu()).find(([, valeur]) => valeur === uuid);
+    return trouvee === undefined ? null : trouvee[0];
+  }
+
+  /** L'uuid du compte du jeu de départ qui a cette clé de démonstration, ou null. */
+  function compteDuJeuDeDepart(cle) {
+    const table = comptesDuJeu();
+    return Object.prototype.hasOwnProperty.call(table, cle) ? table[cle] : null;
   }
 
   const ECHAPPEMENTS = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
@@ -249,7 +277,11 @@ const Demonstration = (() => {
         IDBKeyRange: fenetre.IDBKeyRange === undefined ? null : fenetre.IDBKeyRange,
         fabrique,
         secretNeuf: () => (modeTest ? SECRET_DES_TESTS : secretDuNavigateur(fenetre)),
-        fictives: (secret) => FICTIF.generer(jourAncre, secret),
+        fictives: (secret) => {
+          const lignes = FICTIF.generer(jourAncre, secret);
+          secretDuJeu = secret;
+          return lignes;
+        },
         versionSchema: SCHEMA.version,
         empreinteDonnees,
         jourAncre,
@@ -259,7 +291,7 @@ const Demonstration = (() => {
         etat = Object.freeze({ demarre: true, mode_test: modeTest, ouverture, erreur: null });
         montrerLeBandeau(fenetre, ouverture.bandeau);
         /* Une page sans session s'ouvre sur le propriétaire de Maison Ferrand : « Qui regarde » en choisit un autre. */
-        const arrivee = Session.courante().compte === null ? compteDe(COMPTE_D_ARRIVEE) : null;
+        const arrivee = Session.courante().compte === null ? compteDuJeuDeDepart(COMPTE_D_ARRIVEE) : null;
         return arrivee === null ? etat : serveur('connexion.demonstration', { compte: arrivee }).then(() => etat);
       }, (erreur) => {
         etat = Object.freeze({ demarre: true, mode_test: modeTest, ouverture: null, erreur });
@@ -279,6 +311,8 @@ const Demonstration = (() => {
   return Object.freeze({
     comptes,
     compteDe,
+    cleDuJeuDeDepart,
+    compteDuJeuDeDepart,
     reinitialiser,
     demarrer: (fenetre) => {
       if (prete === null) {

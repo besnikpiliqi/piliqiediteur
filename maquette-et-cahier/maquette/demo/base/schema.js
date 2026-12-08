@@ -1,7 +1,7 @@
 /* Schéma de la base de la maquette, généré par maquette/outils/generer_schema.py depuis cahier/2-base-de-donnees.md.
    Ne pas modifier à la main : changer cahier/2, relancer le script et relire le diff (plan, 1.3 ; contrôle C1). */
 const SCHEMA = Object.freeze({
-  version: 'c7c6d216c6c19fb36a73557d933ceabc8a27f4fafb7eb42a076045cf5918fb03',
+  version: 'f028eb29896eab1a3228ffb9c05506cb2248b2a02f1c5d1529844c925b16f0b7',
   tables: {
     actions_traitees: {
       partie: 6,

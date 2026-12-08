@@ -4,8 +4,8 @@ paths:
   - "tests/Feature/Facturation/**"
   - "resources/views/**/*{pdf,facture,devis,avoir,ticket,recu}*"
   - "resources/views/**/*{pdf,facture,devis,avoir,ticket,recu}*/**"
-  - "**/*{Facture,Devis,Avoir,Ticket,Pdf,Mention,Document}*"
-  - "**/*{Facture,Devis,Avoir,Ticket,Pdf,Mention,Document}*/**"
+  - "**/*{Facture,Devis,Avoir,Ticket,Pdf,Mention,Document,Acompte}*"
+  - "**/*{Facture,Devis,Avoir,Ticket,Pdf,Mention,Document,Acompte}*/**"
 ---
 # Documents de vente
 
@@ -15,7 +15,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
 
 - Documents de vente : une facture émise ne change plus jamais et se corrige par un avoir.
   - Le client (nom, adresse, identifiants) et son type sont figés à l'émission.
-  - Échéance = date d'émission + délai du client, sinon délai du magasin (30 jours, réglable).
+  - Échéance = date d'émission + délai du client, sinon délai de l'établissement (30 jours, réglable).
   - Une facture brouillon n'a pas de numéro : elle est numérotée à son émission. Un brouillon se modifie, et se supprime en entier d'un seul geste.
   - Date de la livraison ou de la prestation :
     - Une facture ou un ticket fait hors de la caisse la porte : un jour ou, pour une prestation de plusieurs jours, une période (« du … au … »).
@@ -23,28 +23,64 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - Une facture rectificative imprime toujours celle de la facture qu'elle rectifie, à défaut le jour de son émission.
     - Un devis peut noter une date prévue, qu'il imprime et que la facture tirée du devis reprend. Une facture qui remplace un ticket prendra la date du ticket.
   - Facture à un professionnel :
-    - Elle exige l'identité légale complète de la société : raison sociale, forme juridique, SIREN, immatriculation (RCS, RM ou mention de dispense), adresse du siège ou, pour un entrepreneur individuel, de l'entreprise, n° de TVA hors franchise, et capital social pour toute société commerciale (SARL, EURL, SAS, SASU, SA, SCA, SE, SNC, SCS et leurs variantes), ainsi que le SIRET et l'adresse du magasin. Les tickets restent possibles.
+    - Elle exige l'identité légale complète de la société : raison sociale, forme juridique, SIREN, immatriculation (RCS, RM ou mention de dispense), adresse du siège ou, pour un entrepreneur individuel, de l'entreprise, n° de TVA hors franchise et hors de Saint-Martin, de Saint-Barthélemy et de Saint-Pierre-et-Miquelon, et capital social pour toute société commerciale (SARL, EURL, SAS, SASU, SA, SCA, SE, SNC, SCS et leurs variantes), ainsi que le SIRET et l'adresse de l'établissement. Les tickets restent possibles.
     - Elle porte les mentions réglables : pénalités de 3 fois le taux d'intérêt légal, indemnité forfaitaire de 40 €, pas d'escompte.
   - Identité imprimée :
-    - L'assurance professionnelle de la société (assureur ou garant avec son adresse, n° de contrat, couverture géographique) est facultative dans tous les types qui ont un magasin ; renseignée, elle s'imprime dans le pied des devis et des factures, tickets et avoirs compris, et se fige à l'émission.
+    - L'assurance professionnelle de la société (assureur ou garant avec son adresse, n° de contrat, couverture géographique) est facultative, sauf dans un établissement « Chantiers », où aucun devis ne s'envoie ni aucune facture ne s'émet sans elle ; renseignée, elle s'imprime dans le pied des devis et des factures, tickets et avoirs compris, et se fige à l'émission.
     - Le capital social est imprimé quand il est renseigné, avec la mention « à capital variable » le cas échéant.
     - La dénomination d'un entrepreneur individuel, sans capital, porte la mention « EI », ajoutée automatiquement quand elle manque.
-    - L'adresse du siège n'est pas répétée quand elle est celle du magasin. Identité et adresses sont figées à l'émission.
+    - L'adresse du siège n'est pas répétée quand elle est celle de l'établissement. Identité et adresses sont figées à l'émission.
   - PDF d'une facture, d'un ticket, d'un avoir ou d'un devis :
     - Une vraie page A4 en portrait, jamais réduite, même pour une seule ligne.
-    - En tête, le magasin qui vend (nom, adresse, SIRET, coordonnées). Dans un pied fixé en bas de chaque page, avec « Page x sur y » : l'identité de la société, son assurance professionnelle quand elle est renseignée et toutes les mentions (catégorie de l'opération, option pour les débits, franchise ou exonération, pénalités, indemnité forfaitaire, escompte, conditions de paiement).
+    - En tête, l'établissement qui vend (nom, adresse, SIRET, coordonnées). Dans un pied fixé en bas de chaque page, avec « Page x sur y » : l'identité de la société, son assurance professionnelle quand elle est renseignée et toutes les mentions (catégorie de l'opération, option pour les débits, franchise ou exonération, régime de la marge, pénalités, indemnité forfaitaire, escompte, conditions de paiement).
     - Chaque ligne porte la référence du produit, entière sur une seule ligne (« Service », en gris, pour un service) ; l'article passe à la ligne.
     - Modèle M6-b : sous l'en-tête, le client et les conditions (règlement, validité d'un devis, documents rectifiés par un avoir) dans deux blocs, puis « Détail des articles et prestations ».
     - Toute facture, tout avoir sur facture et tout devis à un professionnel, et toute vente sans TVA française, qui se paie hors taxe, montrent par ligne, dans l'ordre, la référence, l'article, la quantité, le PU HT, la remise (« — » sans remise), le taux de TVA et le total HT, sans PU TTC ni total TTC par ligne ; en petit sous l'article, le « PU HT exact » enregistré avec ses six décimales.
     - Un ticket, un avoir sur ticket, une facture, un avoir ou un devis d'un particulier ou du client comptoir montrent par ligne la référence, l'article, la quantité, le PU TTC, la remise, le taux de TVA et le total TTC, sans PU HT (modèle P1) ; le reste de leur page est celui de M6-b.
+    - À Saint-Martin, tout document, ticket compris, suit le modèle M6-b, avec la colonne « TGCA » à la place de « TVA » : PU HT et taux de chaque ligne, total HT, TGCA de chaque taux et total TTC (décision du 08/12/2026).
     - Tous montrent en bas, à gauche, le récapitulatif de la base, de la TVA et du TTC de chaque taux, avec le motif de chaque taux à 0 % à côté de lui, puis les règlements ; à droite, le total HT, le total TVA et le net à payer.
+      - Les lignes sur la marge y ont leur propre rangée, « Biens d'occasion (régime de la marge) », avec leur seul total, sans base ni TVA ; le total HT et le total TVA ne comptent que les lignes au régime général, le net à payer toutes les lignes.
+      - Les débours et la taxe de séjour y ont chacun leur rangée, avec leur seul montant, hors base et hors TVA : le total HT et le total TVA ne les comptent pas, le net à payer les compte ; une retenue de garantie se déduit du net à payer, sur sa propre rangée.
     - Le PU HT s'imprime comme partout, celui d'un article : son PU TTC moins sa TVA arrondie au centime (8,32 € pour 9,99 € TTC à 20 %). Le PU TTC s'imprime au centime.
-    - La note de calcul imprimée sous les lignes de toute vente hors franchise en base dit comment chaque ligne se calcule depuis son prix TTC et, sur un document qui montre le PU HT, l'écart qui peut résulter du PU HT d'un article et ce qu'est le PU HT exact (voir « Prix et TVA des ventes »).
+    - La note de calcul imprimée sous les lignes de toute vente hors franchise en base dit comment chaque ligne se calcule depuis son prix TTC et, sur un document qui montre le PU HT, l'écart qui peut résulter du PU HT d'un article et ce qu'est le PU HT exact (voir « Prix et TVA des ventes ») ; elle ne parle que des lignes au régime général ; à Saint-Martin, elle parle de TGCA ; un document de Saint-Barthélemy ou de Saint-Pierre-et-Miquelon, sans taxe, n'en a pas.
+  - Ligne vendue sur la marge (voir « Prix et TVA des ventes ») :
+    - Aucun document que voit le client (ticket, facture, avoir, devis, leur PDF, la page du lien d'un devis, les e-mails) ne montre la TVA, le HT, le PU HT ni le « PU HT exact » d'une ligne sur la marge, même pour un professionnel ; sa colonne du taux dit « Marge ».
+    - Sur un document qui montre le PU HT (modèle M6-b), elle porte « — » dans la colonne du PU HT, sa remise TTC dans celle de la remise (« — » sans remise), « Marge » dans celle du taux et son prix, remise déduite, dans celle du total, avec en petit sous l'article « Régime de la marge : prix sans TVA indiquée » à la place du « PU HT exact » ; le total HT et la TVA du pied ne la comptent pas.
+    - Tout document qui porte une ligne sur la marge écrit dans son pied la mention « Régime particulier – Biens d'occasion » (art. 242 nonies A, I, 16° de l'annexe II au CGI).
+  - Mentions de TVA :
+    - Les mentions qui citent un fondement de TVA citent le CIBS, jamais l'ancien article du CGI, toléré sur les factures jusqu'au 30/06/2028 sans que PILIQI s'en serve :
+      - franchise en base : « TVA non applicable, article L. 233-3 du CIBS » ;
+      - remboursement forfaitaire agricole : « TVA non applicable, franchise agricole, article L. 255-10 du CIBS » ;
+      - export vers un territoire tiers : « Exonération de TVA, art. L. 213-12, 2° et L. 213-14 du CIBS » ;
+      - livraison intracommunautaire : « Exonération de TVA, art. L. 213-12, 1° et L. 213-13 du CIBS » ;
+      - livraison vers un autre territoire français (métropole, Guadeloupe et Martinique, Guyane, La Réunion, Mayotte), assimilé à un territoire tiers : « Exonération de TVA, art. L. 112-5, L. 213-12, 2° et L. 213-14 du CIBS » ;
+      - prestation à un professionnel établi dans un territoire tiers : « TVA non applicable, art. L. 211-92 du CIBS » ;
+      - prestation à un professionnel de l'UE : « Autoliquidation » ;
+      - ligne exonérée par un motif déclaré par la société : « Exonération de TVA, article … du CIBS », l'article de son motif (« Exonération de TVA, article L. 213-98 du CIBS ») ;
+      - établissement hors des territoires de la TVA (Guyane, Mayotte, Saint-Martin, Saint-Barthélemy, Saint-Pierre-et-Miquelon), sur chaque document, à Saint-Martin à côté des lignes de TGCA : « TVA non applicable, article L. 211-7 du CIBS » ;
+      - prestation à un professionnel établi dans un territoire de la TVA, depuis un établissement de ces trois collectivités dont la société a son siège hors des territoires de la TVA : « Autoliquidation », sans TVA (voir « Territoires et ventes hors de France ») ;
+      - sous-traitance de travaux de construction en autoliquidation, dans un établissement « Chantiers » : « Autoliquidation » (art. 242 nonies A de l'annexe II au CGI), sans TVA.
+    - Les règles de forme et de mentions des factures restent au CGI et à son annexe II tant que la partie réglementaire du CIBS n'est pas publiée : les aides qui en parlent citent encore l'annexe II.
+    - Le code de commerce, mentions de L. 441-9 comprises, vaut aussi à Saint-Martin, à Saint-Barthélemy et à Saint-Pierre-et-Miquelon : seules les mentions propres à la TVA y changent.
+    - Les aides et les messages citent l'article du CIBS suivi de l'ancien article du CGI entre parenthèses jusqu'au 30/06/2028, puis le CIBS seul.
+    - La catégorie de l'opération (livraisons de biens, prestations de services, ou les deux) compte une ligne d'article fabriqué ou préparé par l'entreprise comme un bien, sauf la restauration sur place et les repas d'un hébergement, qui sont des services (voir « Prix et TVA des ventes », « Biens et services »).
+    - Une facture, un ticket ou un avoir qui contient un service, émis sous l'option pour les débits de la société en vigueur à sa date d'émission, que son émetteur figé garde, porte la mention « Option pour le paiement de la taxe d'après les débits ».
+  - Saint-Martin (décision du 08/12/2026) :
+    - Chaque document porte le numéro d'identification TGCA de la société (CGI de Saint-Martin, art. 264, II, 2°) ; la facture d'un client assujetti porte aussi le sien (3°), et celle d'un client assujetti ou personne morale, son nom et son adresse (1°) ; la fiche d'un client a un champ « N° d'identification TGCA ».
+    - Le ticket est la facture simplifiée de l'art. 264, II bis, pour un particulier qui paie sur-le-champ ; une facture d'acompte porte sa TGCA comme une facture ; un avoir, qui modifie la facture, en porte les mentions (art. 264, I, 5).
+    - Chaque ligne sans TGCA imprime la mention de son motif (voir « Territoires et ventes hors de France ») : « Exonération de TGCA, article 254 du CGI de Saint-Martin » ; « stock » et « Non soumis à la TGCA, article 251, I, 3° du CGI de Saint-Martin » ; « producteur » et « Non soumis à la TGCA, article 251, I, 2° du CGI de Saint-Martin » ; « Non soumis à la TGCA, article 251, I, 1° du CGI de Saint-Martin (première livraison après importation) » ; « service non utilisé à Saint-Martin », avec le nom et l'adresse du preneur (art. 264, II, 12°) ; « Exonération de TGCA, article 253, … du CGI de Saint-Martin », avec le point de la ligne (« article 253, I, 4° » pour un médicament).
+    - Tant que PILIQI ne signe pas ses PDF, une facture transmise par voie électronique ne tient pas lieu d'original (art. 264, IV) : la facture papier, imprimée et remise ou envoyée par courrier, est l'original ; son PDF envoyé par e-mail porte « Copie » ; une réimpression porte « Duplicata » (voir « Caisse et clôtures »).
   - Émission et règlements :
     - Une facture ou un ticket fait hors de la caisse s'émet et s'encaisse d'un seul geste (« Émettre et encaisser »), en un ou plusieurs modes, en tout ou en partie.
     - Les règlements reçus à l'émission s'impriment par mode (date, mode, référence, montant), avec le crédit d'avoir imputé et le restant dû à l'émission, dans un bloc placé à gauche des totaux.
     - Une vente à un particulier réglée en entier à l'émission n'imprime pas d'échéance ; une facture à un professionnel l'imprime toujours.
     - Les paiements reçus ensuite restent sur la fiche. Chaque encaissement et chaque contre-passation faits après l'émission donnent un reçu de paiement en PDF, qui n'est pas une facture et ne modifie jamais le document.
+  - Acomptes :
+    - Tout acompte reçu avant la facture s'enregistre, dans la caisse sécurisée de l'établissement qui l'encaisse, et désigne toujours le devis qu'il paie, fait au besoin le jour de sa saisie pour un paiement reçu avant tout document de sa vente (voir « Paiements et avoirs, demandes répétées », « Acompte »).
+    - Il donne une facture d'acompte à un professionnel (assujetti ou personne morale), un reçu d'acompte numéroté à un particulier, avec sa TVA par taux, sans jamais la part de TVA d'une ligne sur la marge (voir « Prix et TVA des ventes », « Acomptes »).
+    - La facture d'acompte prend la série des factures de l'établissement ; le reçu d'acompte a sa série « RAC », par établissement et par année, continue et sans trou.
+    - L'une et l'autre sont datées du jour de leur émission, jamais antidatées, et impriment « Date de versement de l'acompte : … » quand ce n'est pas ce jour-là (donnée de facture de l'art. 41 septies D de l'annexe IV au CGI).
+    - La facture finale porte toutes ses lignes et leur TVA, puis déduit chacun de ses acomptes (numéro de sa facture ou de son reçu, date, TTC) et la TVA par taux de leur répartition sur elle, régularisations comprises ; son net à payer est son TTC moins ses acomptes, jamais négatif : un acompte en trop se constate par un avoir d'acompte, qui donne un crédit au client.
   - Devis, états :
     - Seul un devis brouillon jamais numéroté se supprime.
     - Un devis brouillon dont la validité est déjà dépassée ne s'envoie pas.
@@ -55,26 +91,41 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Réponse du client à un devis envoyé :
     - Par un lien secret propre à cet envoi, valable jusqu'à la fin de la validité du devis et caduc dès sa réponse, sa modification ou un nouvel envoi.
     - Il y lit le devis en entier, avec tout ce que son PDF imprime (sauf le « PU HT exact », que seul le PDF écrit), sans PDF, que l'e-mail d'envoi ne porte pas non plus.
-    - Il l'accepte en tapant son nom et en cochant « Bon pour accord », ou le refuse. Sa réponse est enregistrée une seule fois, avec ses traces, et le magasin en est prévenu.
+    - Il l'accepte en tapant son nom et en cochant « Bon pour accord », ou le refuse. Sa réponse est enregistrée une seule fois, avec ses traces, et l'établissement en est prévenu.
     - Un second envoi du formulaire d'acceptation ou de refus (double clic, formulaire renvoyé par le navigateur) montre encore la confirmation de l'acceptation ou « Votre refus est enregistré », jamais « Ce lien n'est plus valable ».
     - Après une acceptation, le même lien ne montre plus que « Devis accepté le … par … » et le PDF du devis signé, tant que le devis garde cette acceptation ; l'e-mail de confirmation porte ce PDF.
-    - Le cadre « Bon pour accord » du PDF d'un devis accepté en ligne porte le cachet « Accepté en ligne », la date et l'heure de l'acceptation, le nom tapé, la référence de l'acceptation (ACC-…, une série par magasin et par année) et le début de l'empreinte du devis accepté, jamais l'adresse IP ni le navigateur ; il reste vide pour tout autre devis (modèle D1).
+    - Le cadre « Bon pour accord » du PDF d'un devis accepté en ligne porte le cachet « Accepté en ligne », la date et l'heure de l'acceptation, le nom tapé, la référence de l'acceptation (ACC-…, une série par établissement et par année) et le début de l'empreinte du devis accepté, jamais l'adresse IP ni le navigateur ; il reste vide pour tout autre devis (modèle D1).
     - L'e-mail d'un envoi dont le lien ne vaut plus à son départ ne part pas ; l'envoi en échec dit sa vraie cause (lien retiré, remplacé par un envoi plus récent, devis accepté ou transformé, refusé ou expiré entre-temps).
     - À un particulier, la page du lien et l'e-mail de confirmation donnent son droit de rétractation de quatorze jours et le formulaire type, et la page recueille sa demande que la prestation commence avant la fin du délai, gardée avec son acceptation et au journal d'audit. Rien de tout cela pour un professionnel.
-    - La conversion en facture reste un geste du magasin.
+    - La conversion en facture reste un geste de l'établissement.
   - Devis de dépannage, réparation ou entretien à domicile (arrêté du 24 janvier 2017) :
-    - Un magasin peut cocher dans ses paramètres (« Factures et devis ») le réglage « Dépannage, réparation ou entretien à domicile », décoché par défaut, avec le prix d'un devis payant, vide pour un devis gratuit.
+    - Un établissement peut cocher dans ses paramètres (« Factures et devis ») le réglage « Dépannage, réparation ou entretien à domicile », décoché par défaut, avec le prix d'un devis payant, vide pour un devis gratuit.
     - Chaque devis à un particulier porte alors : le lieu de l'intervention, obligatoire et prérempli avec l'adresse du client (que celle d'un autre client choisi remplace tant que la personne n'a pas retapé le lieu) ; « Devis gratuit » ou « Devis payant : X € TTC » ; « Vous pouvez conserver les pièces remplacées. ». Les frais de déplacement vont sur une ligne à part.
     - Un devis marqué « signé chez le client » imprime aussi, sur une page à part, le droit de rétractation de quatorze jours et son formulaire.
     - Le lieu s'imprime une ligne par ligne saisie. La modification d'un brouillon enregistré avant que le réglage soit coché préremplit le lieu avec l'adresse du client.
-    - Le réglage et le prix se figent à l'envoi du devis, qui efface le lieu et la case « signé chez le client » d'un devis que le magasin envoie après avoir décoché le réglage (la fiche ne dit jamais ce que le PDF n'imprime pas).
+    - Le réglage et le prix se figent à l'envoi du devis, qui efface le lieu et la case « signé chez le client » d'un devis que l'établissement envoie après avoir décoché le réglage (la fiche ne dit jamais ce que le PDF n'imprime pas).
     - Rien de tout cela ne vaut pour un professionnel.
   - Transformation d'un devis accepté :
     - Un devis accepté se transforme en facture, une seule fois, par un compte autorisé à vendre. La facture reprend ses lignes et ses prix et porte « Établie d'après le devis n° … accepté le … » ; le devis reste, transformé et figé.
+    - Le devis accepté d'un chantier se facture, lui, par situations (voir « Chantiers »).
     - Un devis ne réserve aucun stock : ses lignes et l'avis de son acceptation signalent un stock insuffisant, que l'émission de la facture contrôle.
+  - Chantiers (établissement « Chantiers », décision du 08/12/2026) :
+    - Un chantier réunit un client, une adresse et un devis accepté ; ses factures s'y rattachent.
+    - Une facture de situation est numérotée comme toute facture, calculée comme le dit « Prix et TVA des ventes », et porte son numéro de situation et l'avancement de chacune de ses lignes, et les acomptes qu'elle déduit ; la dernière est la facture de solde.
+    - Un avoir sur une situation imprime, pour chaque ligne qu'il corrige, l'avancement cumulé auquel il la ramène.
+    - Sa retenue de garantie s'imprime avec son taux, son montant et « payable un an après la réception des travaux », ou la caution bancaire ou la consignation qui la remplace ; son échéance se fixe quand la date de réception se note sur le chantier, et elle ne se relance jamais avant.
+    - La mention par laquelle le client certifie les conditions du taux intermédiaire ou réduit des travaux dans un logement (logement achevé depuis plus de deux ans, ni immeuble neuf ni travaux qui le reconstruisent ; voir « Prix et TVA des ventes », « Travaux dans un logement ») s'imprime mot pour mot d'après le modèle publié au BOFiP à la date du devis, dont la référence s'imprime en petit sous la mention ; elle s'accepte avec le devis (« Bon pour accord » du lien de réponse) ou se porte sur la facture, et la copie que l'établissement en garde s'archive avec le document.
+    - Les mentions d'assurance professionnelle y sont obligatoires (voir « Identité imprimée »).
+  - Autres lignes et notes :
+    - Une ligne « Débours » porte la référence de sa pièce (voir « Prix et TVA des ventes »).
+    - La ligne « Taxe de séjour » d'un établissement « Hébergement » montre le tarif (au proportionnel, pour chaque nuit ou groupe de nuits de même prix et de mêmes occupants, le taux, le prix hors taxe de la nuitée, les occupants et la part communale, plafond appliqué), chaque taxe additionnelle, les nuits, les personnes et les personnes exonérées avec leur motif.
+    - Le reçu d'indemnité d'un dépôt de garantie gardé pour un dommage (voir « Prix et TVA des ventes », « Sommes hors vente ») a sa propre série, par établissement et par année, continue et sans trou ; il porte le contrat, le client, le motif, le montant et « Indemnité, hors du champ de la TVA », et n'est ni une facture ni un reçu de paiement.
+    - À Saint-Barthélemy et à Saint-Pierre-et-Miquelon, le document d'hébergement porte les dates d'arrivée et de départ, et sa ligne « Taxe de séjour (5 %) » le prix des nuitées qui en est la base ; sans ligne, il dit l'exonération cochée ou « Taxe collectée par la plateforme » ; à Saint-Barthélemy, il imprime le numéro d'enregistrement à 13 chiffres de l'établissement.
+    - Le ticket ou la facture de PILIQI vaut la note due au client d'un restaurant ou d'un hôtel (à partir de 25 € TTC ou sur demande).
   - Une ligne par produit :
     - Un produit n'a qu'une ligne d'un ticket, d'une facture ou d'un devis : le choisir de nouveau, par le tableau des produits (chaque clic sur sa rangée en ajoute un), la douchette ou une recherche, augmente la quantité de sa ligne, qui garde sa place.
     - Une ligne qui porte une remise ou un autre prix que sa fiche voit sa quantité augmenter, sa remise ou son prix s'appliquant aux articles ajoutés, pour qui est autorisé à accorder des remises et fixer le prix d'un service ; pour les autres, l'ajout est refusé avec un message (de même pour une ligne reprise d'un devis accepté), jamais une seconde ligne.
     - Un service suit la même règle, sauf un service sans prix de référence, saisi à un autre prix, qui a sa propre ligne.
+    - Un produit d'occasion, unique, reste à la quantité 1 : le choisir de nouveau est refusé avec un message, comme la vente d'un objet déjà vendu ou dont le prix de vente n'est pas encore fixé (voir « Achats et stock »).
     - Aucun document ne s'enregistre avec deux lignes du même produit, ni du même service au même prix et au même taux, quel que soit l'écran ou l'API. Un brouillon rouvert garde ses lignes ; seul un nouvel ajout se réunit à une ligne.
     - Un avoir garde une ligne par ligne du document qu'il corrige.

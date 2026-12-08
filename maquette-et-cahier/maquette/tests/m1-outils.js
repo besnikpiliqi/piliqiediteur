@@ -25,7 +25,8 @@ async function ouvrir(fichier, largeur = 1280, schema = 'light') {
     compter: sel => page.evaluate(s => document.querySelectorAll(s).length, sel),
     visibles: sel => page.evaluate(s => [...document.querySelectorAll(s)].filter(e => !e.hidden && e.offsetParent !== null).length, sel),
     uuidDe: code => page.evaluate(c => Lire.ici('etablissements').find(e => e.code === c).uuid, code),
-    uuidDuCompte: nom => page.evaluate(n => Lire.ici('users').find(u => u.name === n).uuid, nom),
+    /** L'uuid du compte que la session lit sous ce nom ; deux comptes du même nom rendent la demande ambiguë : elle lève. */
+    uuidDuCompte: nom => page.evaluate(n => { const l = Lire.ici('users').filter(u => u.name === n); if (l.length !== 1) throw new Error(l.length + ' comptes nommés ' + n); return l[0].uuid; }, nom),
     toast: () => page.evaluate(() => [...document.querySelectorAll('#toasts .toast')].map(t => t.innerText.replace(/\s+/g, ' ')).join(' | ')),
     attendre,
     /** Les appels au serveur faits par `geste` : le nom des gestes appelés, dans l'ordre. */

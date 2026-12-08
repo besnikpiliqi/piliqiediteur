@@ -32,11 +32,29 @@ const { chromium } = require('playwright');
   await click('.carte-membre[aria-label="P. Nouvel"] .menu-gestes__bouton'); await click('.carte-membre[aria-label="P. Nouvel"] [data-a=m1acces]');
   await click('#modal input[name=present][value="1"]'); await fill('#modal [name=nouveau_mdp]', 'Lumiere-2027'); await click('#modal button[type=submit]'); await page.waitForFunction(() => !document.body.hasAttribute('data-occupe'));
   await check('mot de passe choisi', () => Lire.ici('users').find(u => u.name === 'P. Nouvel').mot_de_passe_est_l_identifiant === false);
-  // 4. l'administrateur ne voit aucun identifiant de connexion, dans la liste des comptes comme dans une fiche
+  // 4. l'administrateur ne lit que son propre identifiant, sur sa carte : aucun autre dans la page, texte et attributs compris
   await go('lfontaine', { v: 'soc', t: 'roles' });
-  await check('identifiants cachés (Comptes)', () => !/\b\d{8}\b/.test(document.querySelector('main').innerText));
+  await check('identifiants cachés (Comptes)', () => {
+    const sien = document.querySelector('.carte-membre[aria-label="L. Fontaine"] [aria-label="Identifiant"]');
+    const nombres = document.querySelector('main').outerHTML.replace(/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/giu, '').match(/(?<![0-9])[0-9]{8}(?![0-9])/gu) || [];
+    return sien !== null && document.querySelectorAll('main [aria-label="Identifiant"]').length === 1 && nombres.every(n => n === sien.textContent);
+  });
   await go('lfontaine', { v: 'm', g: 'VIN', t: 'equipe' });
-  await check('identifiants cachés (Équipe)', () => !/\b\d{8}\b/.test(document.querySelector('main').innerText));
+  await check('identifiants cachés (Équipe)', () => !/(?<![0-9])[0-9]{8}(?![0-9])/u.test(document.querySelector('main').outerHTML.replace(/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/giu, '')));
+  // 5. l'administrateur affiche un identifiant : le geste est inscrit au journal d'audit, sans l'identifiant, et le propriétaire est prévenu (mot de passe encore l'identifiant)
+  await go('lfontaine', { v: 'soc', t: 'roles', x: await page.evaluate(() => Lire.ici('users').find(u => u.name === 'A. Morin').uuid) });
+  await check('identifiant caché (fiche)', () => !document.querySelector('main [aria-label="Identifiant"]') && !!document.querySelector('[data-a=m1identifiant]'));
+  await click('.menu-gestes__bouton'); await click('[data-a=m1identifiant]'); await click('#modal button[type=submit]'); await page.waitForFunction(() => !document.body.hasAttribute('data-occupe'));
+  ok.push('toast : ' + await toast());
+  await check('identifiant donné par la confirmation', () => /Identifiant de A\. Morin : \d{8}/.test([...document.querySelectorAll('#toasts .toast')].map(x => x.innerText).join(' ')));
+  const identifiantMontre = ((await toast()).match(/Identifiant de A\. Morin : ([0-9]{8})/u) || [])[1] || null;
+  await go('shaddad', { v: 'soc', t: 'audit' });
+  /* Une seule entrée, sans valeur d'avant ni d'après, qui ne porte pas l'identifiant montré. Hors du mode test, le secret
+     du jeu de données est tiré à l'ouverture : les uuid et l'empreinte d'une ligne ont des chiffres au hasard, on ne
+     cherche donc que l'identifiant montré. */
+  const audit = await page.evaluate(id => { const lignes = Lire.ici('journal_audit').filter(a => a.action === 'identifiant_affiche'); return id !== null && lignes.length === 1 && (lignes[0].anciennes_valeurs ?? null) === null && (lignes[0].nouvelles_valeurs ?? null) === null && !JSON.stringify(lignes).includes(id); }, identifiantMontre);
+  (audit ? ok : errs).push('audit de l’affichage' + (audit ? '' : ' : ÉCHEC'));
+  await check('propriétaire prévenu', () => Lire.ici('notifications').some(n => n.type === 'notification.identifiant_affiche'));
   // 6. télécharger les documents
   await go('shaddad', { v: 's', t: 'dl' });
   await click('[data-a=dltout]'); await click('[data-a=dlgo]');
@@ -67,4 +85,5 @@ const { chromium } = require('playwright');
   await check('journal réservé au propriétaire', () => /Accès refusé/.test(document.querySelector('main').innerText));
   console.log(ok.join('\n')); console.log(errs.length ? 'ERREURS\n' + errs.join('\n') : 'aucune erreur');
   await b.close();
+  process.exit(errs.length ? 1 : 0);
 })();

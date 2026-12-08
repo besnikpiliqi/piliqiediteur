@@ -411,7 +411,7 @@ A.resetok = ecrit('connexion.demonstration', async () => {
   closeModal();
   await Demonstration.reinitialiser();
   S = initState();
-  return { donnees: { compte: Pont.compteDe('C. Ferrand') }, confirmer: () => esc(Messages.texte('demonstration.reinitialisee', {})) };
+  return { donnees: { compte: Pont.compteDe('cferrand') }, confirmer: () => esc(Messages.texte('demonstration.reinitialisee', {})) };
 });
 A.palette = affichage(() => {
   openModal('Rechercher, aller à…', `<input class="in big" id="palq" data-i="pal" placeholder="Un dossier, un écran, une personne…" autocomplete="off" autofocus><div id="palres" class="palres"></div>`, '', 'pal');
@@ -451,7 +451,9 @@ async function distribuer(marque, preparation) {
 }
 function lancer(fn, ...args) {
   const marque = marqueDe(fn);
-  const echec = err => { console.error(err); toast(esc(err.message), 'warn'); };
+  /* Une erreur du code (un gestionnaire qui lève, une carte périmée, un bouton forgé) ne s'affiche jamais telle quelle :
+     l'écran dit la phrase générique du catalogue (refus.base.structure), le détail va à la console seulement. */
+  const echec = err => { console.error('PILIQI (démonstration) : erreur d’un geste', err); toast(esc(Messages.texte('refus.base.structure', {})), 'warn'); };
   if (!estUnGesteReel(marque)) {
     try { fn(...args); } catch (err) { echec(err); }
     return;

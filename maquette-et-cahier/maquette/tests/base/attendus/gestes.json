@@ -98,6 +98,15 @@
         "O@A1": "refus.comptes.ni_soi_ni_le_proprietaire"
       }
     },
+    "compte.afficher_identifiant": {
+      "regle": "comptes-et-equipe.md, « Identifiant de connexion » : il ne se montre qu'à la personne, au propriétaire, au responsable de son établissement pour un compte de vendeur ou d'observateur, et à un administrateur seulement par un geste inscrit au journal d'audit (… ou sa demande de le voir) ; la demande se fait dans l'espace de la société, pour un compte de membre de la portée de l'administrateur ; qui lit déjà l'identifiant n'a rien à demander.",
+      "defaut": "page.pas_ouverte",
+      "comptes": {
+        "P@societe": "refus.comptes.identifiant_deja_lu", "PV@societe": "page.introuvable",
+        "AT@societe": "permis", "AS@societe": "permis",
+        "EC@societe": "page.introuvable", "public": "page.introuvable", "MC@C2": "page.introuvable"
+      }
+    },
     "compte.nommer_responsable": {
       "regle": "comptes-et-equipe.md : le propriétaire nomme les responsables, ou un administrateur autorisé (« nommer et retirer les responsables ») dans un établissement de sa portée ; un responsable ne nomme jamais un responsable ; personne ne change ses propres droits.",
       "defaut": "page.introuvable",

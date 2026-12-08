@@ -140,6 +140,7 @@ const { chromium } = require('playwright');
   t(await ev(() => [...document.querySelectorAll('#liste-factures thead th')].filter(th => getComputedStyle(th).display !== 'none').every(th => th.querySelector('[data-a="lxtri"]'))), 'téléphone : le tri reste, en pastilles');
   await page.click('#liste-factures thead [data-a="lxtri"][data-k="ttc"]'); await W(80);
   t(await ev(() => (S.route.hperrin || {}).tri === 'ttc'), 'téléphone : trier par TTC');
-  console.log(`listes : ${ok} OK, ${ko} échecs`); console.log(errs.length ? errs.join('\n') : 'aucune erreur');
+  console.log(`listes : ${ok} OK, ${ko} échecs`); console.log(ko || errs.length ? 'ERREURS\n' + [...errs, ko + ' échecs'].join('\n') : 'aucune erreur');
   await b.close();
+  process.exit(ko || errs.length ? 1 : 0);
 })();

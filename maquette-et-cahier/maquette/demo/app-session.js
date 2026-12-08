@@ -35,13 +35,22 @@ const AUTEURS = Object.freeze({
   lferrand: { n: 'L. Ferrand', ini: 'LF', sp: 'soc', d: '0702', fn: 'Bonjour' },
   mjoseph: { n: 'M. Joseph', ini: 'MJ', sp: 'soc', d: '0702', fn: 'Bonjour' },
 });
-const CLE_DU_NOM = Object.freeze(Object.fromEntries(Object.entries(AUTEURS).map(([cle, a]) => [a.n, cle])));
-/* Un auteur dont la clé n'est pas dans AUTEURS (un compte créé dans la maquette) : son nom et ses initiales viennent
-   de lui seul, jamais d'un tableau. */
+/**
+ * La clé d'aujourd'hui d'un compte : sa clé de démonstration s'il est du jeu de départ (« cferrand »), sinon « u: »
+ * suivi de son uuid ; jamais son nom, que deux comptes peuvent porter.
+ */
+const cleDuCompte = compte => Demonstration.cleDuJeuDeDepart(compte.uuid) || 'u:' + compte.uuid;
+/* Un auteur dont la clé n'est pas dans AUTEURS (un autre compte du jeu de départ, ou un compte créé dans la maquette) :
+   son nom vient de son compte, lu dans la portée de la session, jamais d'un tableau ; hors de la portée, il n'est pas
+   nommé. */
 const personne = (cle) => {
   const moi = qui();
   if (moi !== null && moi.cle === cle) return moi;
-  return AUTEURS[cle] || { n: String(cle).replace(/^u:/, ''), ini: '?', sp: 'soc', fn: 'Bonjour' };
+  if (AUTEURS[cle]) return AUTEURS[cle];
+  const uuid = String(cle).startsWith('u:') ? String(cle).slice(2) : Demonstration.compteDuJeuDeDepart(cle);
+  const compte = uuid ? Lire.parUuid('users', uuid) : null;
+  const n = compte ? compte.name : 'Un compte';
+  return { n, ini: compte ? n.split(/[\s.]+/).filter(Boolean).map(x => x[0].toUpperCase()).join('').slice(0, 2) : '?', sp: 'soc', fn: 'Bonjour' };
 };
 
 const ROLES_HERITES = Object.freeze({
@@ -78,7 +87,7 @@ let memoQui = null;
  * que dans la portée de la session.
  */
 function decrire(moi, societe, etabs, affectations, lieu) {
-  const cle = CLE_DU_NOM[moi.name] || 'u:' + moi.name;
+  const cle = cleDuCompte(moi);
   const sp = societe.type_activite === 'cabinet' ? 'cab' : 'soc';
   const codeDe = uuid => { const e = etabs.find(x => x.uuid === uuid); return e ? e.code : null; };
   const siennes = affectations.filter(a => a.user === moi.uuid);
@@ -171,8 +180,8 @@ function relier(s) {
 }
 
 const Pont = Object.freeze({
-  /** Le compte (uuid) d'une personne d'aujourd'hui, ou null. */
-  compteDe: cle => (AUTEURS[cle] ? Demonstration.compteDe(AUTEURS[cle].n) : null),
+  /** Le compte (uuid) d'une personne du jeu de départ, par sa clé de démonstration (« cferrand »), ou null. */
+  compteDe: cle => Demonstration.compteDuJeuDeDepart(cle),
   /** Connecte la personne d'aujourd'hui `cle` (geste connexion.demonstration) ; sert aux tests et à « Voir comme ». */
   async regarder(cle) {
     const compte = Pont.compteDe(cle);

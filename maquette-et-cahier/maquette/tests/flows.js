@@ -95,4 +95,5 @@ const { chromium } = require('playwright');
     await page.screenshot({ path: process.env.SHOTS + '/a-paul-chview.png' });
   }
   await b.close();
+  process.exit(fails || errs.length ? 1 : 0);
 })();

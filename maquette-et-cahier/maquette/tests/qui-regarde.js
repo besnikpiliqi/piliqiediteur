@@ -1,6 +1,11 @@
 // « Qui regarde » (démonstration, plan 1.15) : chaque compte du jeu de départ s'ouvre dans son espace avec son
-// menu, par le choix dans la fenêtre ; ni la fenêtre ni les écrans ne montrent un identifiant de connexion ni l'état
-// d'un mot de passe ; le compte d'arrivée est celui de C. Ferrand. Usage : node tests/qui-regarde.js piliqi-demo.html
+// menu, par le choix dans la fenêtre ; la fenêtre ne montre ni identifiant de connexion ni état d'un mot de passe ; les
+// écrans montrent exactement les identifiants que la règle donne à la personne (comptes-et-equipe.md, « Identifiant de
+// connexion » : le sien ; le propriétaire, tous ; le responsable, ceux des vendeurs et des observateurs de son
+// établissement ; un administrateur, aucun autre), calculés d'après les tables de la base, jamais d'après ce que lisent
+// les écrans ; l'état du mot de passe d'un autre compte ne se lit que par le propriétaire et, sur les seules cartes de
+// ses vendeurs et observateurs, par un responsable (un second responsable est créé à Lyon pour le vérifier) ; le compte
+// d'arrivée est celui de C. Ferrand. Usage : node tests/qui-regarde.js piliqi-demo.html
 const { ouvrir } = require('./m1-outils');
 (async () => {
   const t = await ouvrir(process.argv[2]);
@@ -15,7 +20,7 @@ const { ouvrir } = require('./m1-outils');
   await t.step('Demonstration.comptes() ne donne ni identifiant ni état du mot de passe', async () => {
     const champs = await page.evaluate(() => [...new Set(Demonstration.comptes().map(c => Object.keys(c).sort().join(',')))]);
     t.expect(champs.length === 1 && champs[0] === 'etablissements,nom,raison_sociale,role_etablissement,role_societe,societe,statut,type_societe,uuid', 'comptes() : neuf champs, ni identifiant ni mot de passe (' + champs.join(' | ') + ')');
-    t.expect(!/\b\d{8}\b/.test(await page.evaluate(() => JSON.stringify(Demonstration.comptes()))), 'comptes() : aucun nombre de huit chiffres');
+    t.expect(!/(?<![0-9])[0-9]{8}(?![0-9])/u.test(await page.evaluate(() => JSON.stringify(Demonstration.comptes()).replace(/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/giu, ''))), 'comptes() : aucun nombre de huit chiffres, uuid ôtés');
   });
 
   await t.step('la fenêtre « Qui regarde » liste les comptes, sans identifiant ni mot de passe, sans appel au serveur', async () => {
@@ -23,8 +28,10 @@ const { ouvrir } = require('./m1-outils');
     const n = await t.compter('[data-qui-compte]'), total = await page.evaluate(() => Demonstration.comptes().length);
     t.expect(n === total && n >= 25, 'la fenêtre : un bouton par compte (' + n + ' sur ' + total + ')');
     const fenetre = await t.texte('.pop, .pop-wide, #pop');
-    t.expect(!/\b\d{8}\b/.test(fenetre) && !/mot de passe|identifiant/i.test(fenetre), 'la fenêtre : ni identifiant ni mot de passe');
-    t.expect(await page.evaluate(() => [...document.querySelectorAll('[data-qui-compte]')].every(b => b.disabled === (Lire.parUuid('users', b.dataset.quiCompte) === null ? b.disabled : false) || b.disabled)), 'la fenêtre : un compte suspendu ou retiré est grisé');
+    const html = await page.evaluate(() => (document.querySelector('#pop') || document.body).outerHTML.replace(/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/giu, ''));
+    t.expect(!/\b\d{8}\b/.test(fenetre) && !/(?<![0-9])[0-9]{8}(?![0-9])/u.test(html) && !/mot de passe|identifiant/i.test(fenetre), 'la fenêtre : ni identifiant ni mot de passe, ni dans le texte ni dans le code de la page');
+    const grisage = await page.evaluate(() => { const statut = new Map(Demonstration.comptes().map(c => [c.uuid, c.statut])); return [...document.querySelectorAll('[data-qui-compte]')].filter(b => b.disabled !== (statut.get(b.dataset.quiCompte) !== 'actif')).map(b => b.dataset.quiNom); });
+    t.expect(grisage.length === 0, 'la fenêtre : un compte est grisé si et seulement s’il est suspendu ou retiré (' + grisage.join(', ') + ')');
   });
 
   const comptes = await page.evaluate(() => Demonstration.comptes().filter(c => c.statut === 'actif').map(c => ({ uuid: c.uuid, nom: c.nom, role: c.role_societe, societe: c.raison_sociale, etab: c.role_etablissement, cabinet: c.type_societe === 'cabinet' })));
@@ -34,24 +41,52 @@ const { ouvrir } = require('./m1-outils');
       await t.clic(`[data-qui-compte="${c.uuid}"]`);
       await page.waitForFunction(uuid => Session.courante().compte === uuid, c.uuid, { timeout: 5000 });
       await t.attendre(); await page.waitForTimeout(80);
-      const etat = await page.evaluate(() => ({ espace: Session.courante().espace, menu: document.querySelectorAll('#side [data-a], #side .ni').length, nom: (document.querySelector('.who b') || {}).textContent || '', corps: document.querySelector('main').innerText.length, app: document.getElementById('app').innerText }));
+      const etat = await page.evaluate(() => ({ espace: Session.courante().espace, menu: document.querySelectorAll('#side [data-a], #side .ni').length, nom: (document.querySelector('.who b') || {}).textContent || '', corps: document.querySelector('main').innerText.length }));
       t.expect(etat.espace === (c.cabinet ? 'cabinet' : ESPACE_DU_ROLE[c.role]), c.nom + ' : espace ' + etat.espace);
       t.expect(etat.menu >= 3 && etat.corps > 20, c.nom + ' : son menu (' + etat.menu + ' entrées) et sa page s’affichent');
       t.expect(etat.nom === c.nom, c.nom + ' : le nom est dans la barre du haut');
-      t.expect(!/\b\d{8}\b/.test(etat.app.replace(/\b\d{3} \d{3} \d{3}( \d{5})?\b/g, '')), c.nom + ' : aucun identifiant de connexion à l’écran');
-      /* L'état du mot de passe d'un compte (« Mot de passe : … ») ne se lit que chez le propriétaire et, pour un vendeur ou un observateur de son établissement, chez son responsable (plan, colonnes « vue de l'équipe ») : toute autre personne ne le voit sur aucun écran qu'elle ouvre (accueil, Comptes, Équipe d'un établissement de sa portée). */
+      /* L'état du mot de passe d'un compte (« Mot de passe : … ») ne se lit que par le compte lui-même, chez le propriétaire et, pour un vendeur ou un observateur de son établissement, chez son responsable (cahier/2 et plan, colonnes « vue de l'équipe ») : toute autre personne ne le voit sur aucun écran qu'elle ouvre (accueil, Comptes, la fiche de chaque compte, l'Équipe de chaque établissement de sa portée). */
       const pages = await page.evaluate(async () => {
-        const textes = [document.getElementById('app').innerText], p = qui();
-        const visiter = async route => { S.route[S.per] = route; render(); await new Promise(r => setTimeout(r, 60)); textes.push(document.getElementById('app').innerText); };
-        if (p.sp === 'soc' && p.role !== 'vend' && p.role !== 'obs') {
-          const code = (p.mgs && p.mgs[0]) || (Lire.ici('etablissements')[0] || {}).code;
-          if (p.role === 'prop' || p.role === 'admin' || p.role === 'adminp') await visiter({ v: 'soc', t: 'roles' });
-          if (code) await visiter({ v: 'm', g: code, t: 'equipe' });
+        const textes = [], cartes = [], p = qui(), ecarts = [], montres = new Set();
+        /* Les identifiants que la règle donne à la personne, d'après les tables de la base (__piliqi.lire), par uuid de compte. */
+        const brut = (table, filtre = {}) => __piliqi.lire(table, filtre), s = Session.courante(), moi = brut('users').find(u => u.uuid === s.compte);
+        const numeros = new Map(brut('identifiants').map(i => [i.user_id, i.identifiant])), lisibles = new Set([moi.id]);
+        if (moi.role_societe === 'proprietaire') brut('users', { societe_id: moi.societe_id }).forEach(u => lisibles.add(u.id));
+        if (s.espace === 'etablissement') {
+          const ici = brut('etablissements').find(e => e.uuid === s.etablissement), role = brut('affectations', { user_id: moi.id }).filter(a => a.etablissement_id === ici.id && a.role).map(a => a.role)[0];
+          if (role === 'responsable') brut('affectations').filter(a => a.etablissement_id === ici.id && ['vendeur', 'observateur'].includes(a.role)).forEach(a => { if (brut('users', { id: a.user_id })[0].role_societe === 'membre') lisibles.add(a.user_id); });
         }
-        return { n: textes.length, lit: textes.some(x => /Mot de passe : /.test(x)), id: textes.some(x => /\\b\\d{8}\\b/.test(x.replace(/\\b\\d{3} \\d{3} \\d{3}( \\d{5})?\\b/g, ''))) };
+        const attendus = new Map([...lisibles].filter(id => numeros.has(id)).map(id => [brut('users', { id })[0].uuid, numeros.get(id)]));
+        const valeurs = new Set(attendus.values());
+        const lire = (fiche = null) => {
+          const app = document.getElementById('app'), dansLesCartes = [...app.querySelectorAll('.carte-membre')];
+          dansLesCartes.filter(c => /Mot de passe : /.test(c.innerText) && c.dataset.uuid !== p.uuid).forEach(c => cartes.push(c.dataset.role));
+          const copie = app.cloneNode(true); copie.querySelectorAll('.carte-membre').forEach(c => c.remove());
+          textes.push({ tout: app.innerText, horsDesCartes: copie.textContent });
+          /* Tout nombre de huit chiffres du code de la page (texte, attributs, recherche), uuid et SIREN ou SIRET écrits ôtés, est un identifiant que la personne lit. */
+          const html = app.outerHTML.replace(/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/giu, '').replace(/\b\d{3} \d{3} \d{3}( \d{5})?\b/gu, '');
+          (html.match(/(?<![0-9])[0-9]{8}(?![0-9])/gu) || []).filter(n => !valeurs.has(n)).forEach(n => ecarts.push('nombre de huit chiffres qui n’est pas un identifiant lisible : ' + n));
+          /* Chaque identifiant montré l'est sur la carte ou la fiche de son compte ; chaque carte et chaque fiche d'un compte lisible le montre. */
+          app.querySelectorAll('[aria-label="Identifiant"]').forEach(el => {
+            const carte = el.closest('.carte-membre'), proprietaire = el.closest('.carte-proprietaire'), compte = carte ? carte.dataset.uuid : proprietaire ? s.compte : fiche;
+            if (compte === null || attendus.get(compte) !== el.textContent) ecarts.push('identifiant ' + el.textContent + ' montré pour ' + compte); else montres.add(compte);
+          });
+          dansLesCartes.filter(c => attendus.has(c.dataset.uuid)).forEach(c => { const el = c.querySelector('[aria-label="Identifiant"]'); if (!el || el.textContent !== attendus.get(c.dataset.uuid)) ecarts.push('la carte de ' + c.getAttribute('aria-label') + ' ne montre pas son identifiant'); });
+          if (fiche !== null && attendus.has(fiche) && !app.querySelector('[aria-label="Identifiant"]')) ecarts.push('la fiche ' + fiche + ' ne montre pas son identifiant');
+        };
+        const visiter = async route => { S.route[S.per] = route; render(); await new Promise(r => setTimeout(r, 60)); lire(route.v === 'soc' && route.t === 'roles' && route.x ? route.x : null); };
+        lire();
+        if (p.sp === 'soc' && ['prop', 'admin', 'adminp'].includes(p.role)) {
+          await visiter({ v: 'soc', t: 'roles' });
+          for (const u of Lire.ici('users')) await visiter({ v: 'soc', t: 'roles', x: u.uuid });
+        }
+        for (const e of Lire.ici('etablissements')) await visiter({ v: 'm', g: e.code, t: 'equipe' });
+        return { n: textes.length, cartes, horsDesCartes: textes.some(x => /Mot de passe : /.test(x.horsDesCartes)), ecarts, montres: montres.size, attendus: attendus.size, tous: moi.role_societe === 'proprietaire' && s.espace === 'societe' };
       });
-      t.expect(c.role === 'proprietaire' || c.etab === 'responsable' || !pages.lit, c.nom + ' : l’état du mot de passe n’est lu que par le propriétaire et les responsables (' + pages.n + ' écrans ouverts)');
-      t.expect(!pages.id, c.nom + ' : aucun identifiant de connexion sur les ' + pages.n + ' écrans ouverts');
+      const permis = c.role === 'proprietaire' ? null : c.etab === 'responsable' ? ['vendeur', 'observateur'] : [];
+      t.expect(permis === null || (!pages.horsDesCartes && pages.cartes.every(role => permis.includes(role))), c.nom + ' : l’état du mot de passe d’un autre compte n’est lu que par le propriétaire, et par un responsable sur les seules cartes de ses vendeurs et observateurs (' + pages.n + ' écrans ouverts, cartes : ' + (pages.cartes.join(', ') || 'aucune') + ')');
+      t.expect(pages.ecarts.length === 0, c.nom + ' : les ' + pages.n + ' écrans ouverts montrent exactement les identifiants que la personne lit (' + pages.montres + ' montrés ; ' + pages.ecarts.slice(0, 3).join(' | ') + ')');
+      if (pages.tous) t.expect(pages.montres === pages.attendus && pages.attendus >= 1, c.nom + ' : le propriétaire voit, dans l’espace de sa société, l’identifiant de chaque compte (' + pages.montres + ' sur ' + pages.attendus + ')');
     });
   }
 
@@ -71,15 +106,35 @@ const { ouvrir } = require('./m1-outils');
     t.expect(/Répertoire Sirene/.test(await t.texte()), 'la fiche d’un établissement s’ouvre');
     await page.evaluate(() => { S.route[S.per] = { v: 'soc', t: 'roles' }; render(); });
     const lien = await page.$('main [data-a="go"][data-r*=\'"x"\']');
-    if (lien) { await lien.click(); await t.attendre(); t.expect(!/Écran indisponible|introuvable/i.test(await t.texte()) && (await t.texte()).length > 40, 'la fiche d’un compte s’ouvre'); }
+    t.expect(lien !== null, 'Comptes : chaque carte mène à la fiche de son compte');
+    if (lien !== null) {
+      const nom = await page.evaluate(l => l.closest('.carte-membre').getAttribute('aria-label'), lien);
+      await lien.click(); await t.attendre();
+      t.expect(await page.evaluate(n => document.querySelector('main h1') !== null && document.querySelector('main h1').textContent === n, nom), 'la fiche du compte « ' + nom + ' » s’ouvre sur son nom');
+    }
     await page.evaluate(() => { S.route[S.per] = { v: 'soc', t: 'fin' }; render(); });
-    t.expect(/introuvable|n’est pas ouverte|pas ouverte/i.test(await t.texte()) || (await t.texte()).length > 20, 'une page des autres modules ne casse pas la société');
+    const autre = await page.evaluate(() => ({ alerte: (document.querySelector('main [role="alert"]') || { innerText: '' }).innerText.trim(), attendu: Messages.texte('page.introuvable', {}), menu: document.querySelectorAll('#side [data-a="go"][data-r]').length }));
+    t.expect(autre.alerte === autre.attendu && autre.menu === 5, 'une page des autres modules : l’alerte « ' + autre.attendu + ' » du catalogue, et le menu de la société reste (' + autre.alerte + ', ' + autre.menu + ' entrées)');
   });
 
   await t.step('un compte suspendu ou retiré ne se choisit pas', async () => {
     const grises = await page.evaluate(() => Demonstration.comptes().filter(c => c.statut !== 'actif').length);
     await t.clic('[data-a="who"]');
     t.expect(await page.evaluate(() => [...document.querySelectorAll('[data-qui-compte][disabled]')].length) === grises, 'les comptes non actifs sont grisés (' + grises + ')');
+  });
+
+  /* Les données de départ n'ont, dans aucun établissement, un second responsable dont le mot de passe est encore
+     l'identifiant : C. Ferrand en crée un à Lyon, pour que la règle se vérifie carte par carte (revue du rebranchement, I3.3). */
+  await t.step('un responsable ne lit pas l’état du mot de passe d’un autre responsable de son établissement', async () => {
+    const EQUIPE_DE_LYON = { v: 'm', g: 'LYO', t: 'equipe' };
+    await t.aller('cferrand', EQUIPE_DE_LYON);
+    const creation = await page.evaluate(async () => { const lyon = Lire.ici('etablissements').find(e => e.code === 'LYO').uuid; const r = await serveur('compte.creer', { role: 'responsable', etablissement: lyon, nom: 'R. Second' }, { jeton: '00000000-0000-4000-8000-00000000a301' }); return r.ok === true; });
+    t.expect(creation, 'C. Ferrand crée R. Second, responsable à Lyon, son mot de passe encore son identifiant');
+    await t.aller('cferrand', EQUIPE_DE_LYON);
+    t.expect(/Mot de passe : /.test(await t.texte('.carte-membre[aria-label="R. Second"]')), 'le propriétaire lit l’état de son mot de passe sur sa carte');
+    await t.aller('mjoseph', EQUIPE_DE_LYON);
+    const carte = await page.evaluate(() => { const c = document.querySelector('.carte-membre[aria-label="R. Second"]'); return c === null ? null : { role: c.dataset.role, texte: c.innerText }; });
+    t.expect(carte !== null && carte.role === 'responsable' && !/Mot de passe : /.test(carte.texte), 'M. Joseph, responsable à Lyon, voit la carte de R. Second sans l’état de son mot de passe (' + JSON.stringify(carte) + ')');
   });
 
   t.bilan(); await t.fermer();

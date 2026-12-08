@@ -11,12 +11,13 @@ dans une seule fonction appelée tout de suite, la base (constantes JSON, puis l
 fichiers-de-la-page.json), les données fictives (fictif/), le scellement du catalogue des gestes (GESTES.sceller) et la
 démonstration (demonstration.js) : ses noms internes (__base, Moteur, SCHEMA, DECLENCHEURS, FICTIF, Persistance,
 Onglets, Empreinte…) ne sont pas globaux, et seuls les NOMS_PUBLICS sortent de la fermeture, ceux des écrans et des
-tests en navigateur ; l'Horloge n'en sort que par maintenant, jourUtc et avancer (que seul le mode test permet), et le
+tests en navigateur ; l'Horloge n'en sort que par maintenant, jourUtc et avancer (que seul le mode test permet), les
+services simulés par la seule liste des établissements actifs d'un SIREN (Services.insee.etablissements), et le
 serveur par son appel et serveur.appels() (une copie gelée du compteur) : le compteur ne se remet à zéro que par
 window.__piliqi.compteur.remettre. window.__piliqi, l'accès des tests, n'existe qu'en mode test de la page de travail
 (demonstration.js). Les tests de la
 base (Node) chargent les mêmes fichiers un par un (tests/base/charger.js) et scellent le catalogue de même.
-Les contrôles C1 à C15 de outils/verifier.py tournent avant l'écriture : au premier échec, la construction s'arrête avec
+Les contrôles C1 à C16 de outils/verifier.py tournent avant l'écriture : au premier échec, la construction s'arrête avec
 un message qui dit quoi corriger, et rien n'est écrit."""
 import json
 import pathlib
@@ -41,9 +42,9 @@ DECLARATION_DE_PREMIER_NIVEAU = re.compile(r'^(?:const|let|var|class|function\*?
 # Les seuls noms de la base fermée qui restent globaux : les erreurs, le catalogue des gestes (definition, noms), la
 # façade du serveur (son appel et la lecture du compteur), les lectures (Lire, LP), les autorisations, la session des
 # écrans, les messages, la démonstration et la façade de l'Horloge.
-FACADES = {'Horloge': 'HORLOGE_DES_ECRANS', 'serveur': 'SERVEUR_DES_ECRANS'}
+FACADES = {'Horloge': 'HORLOGE_DES_ECRANS', 'serveur': 'SERVEUR_DES_ECRANS', 'Services': 'SERVICES_DES_ECRANS'}
 NOMS_PUBLICS = ('ErreurTechnique', 'RefusBase', 'RefusMetier', 'RefusAutorisation', 'Introuvable', 'GESTES', 'serveur',
-                'Lire', 'LP', 'Autorisations', 'Session', 'Messages', 'Demonstration', 'Horloge')
+                'Lire', 'LP', 'Autorisations', 'Session', 'Messages', 'Demonstration', 'Horloge', 'Services')
 
 
 def lire(chemin):

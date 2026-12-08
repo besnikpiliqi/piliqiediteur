@@ -34,4 +34,11 @@
 - Texte de la certification du client (travaux à 10 % ou 5,5 %) : au lot, modèle de l'administration.
 - Grands totaux perpétuels : place des débours, de la taxe de séjour et des dépôts de garantie.
 - Guyane et Mayotte hors de la facture électronique et de l'e-reporting : à revérifier (DGFiP) avant le premier établissement de ces territoires.
-- Rappels de CLAUDE.md à réécrire (textes proposés dans le compte rendu de l'agent société du 08/12) : « Produit », « Vocabulaire », propriétaire qui vend, produits suivis en stock et articles fabriqués, franchise et activité exonérée, exception 69.20Y du point 2.
+
+# Points ouverts des règles des cabinets, des comptes et de l'isolation (08/12)
+- Membres du cabinet dans l'établissement du cabinet : autorisations d'établissement que le propriétaire coche, jamais précochées ; graphiques (réservés à un administrateur ou un responsable), « Charges : ajouter », téléchargement et portée par établissement à préciser dans la maquette.
+- Côté société : qui signe la lettre de mission (EF-M18-09) — décision de Claude à écrire avec les écrans du cabinet : le propriétaire, avec la double authentification ; qui dépose les pièces dans « Mon cabinet » : le propriétaire et l'administrateur de tous les établissements.
+- Autorisation « Articles fabriqués : créer et modifier » : nom et règle de Claude (`comptes-et-equipe.md`), à montrer dans la maquette.
+- Transmission de la propriété d'un cabinet complétée par analogie ; « Je vends moi-même ici » décochée à la transmission (décision de Claude).
+- Attendent leur lot : page « Stock et occasions » de la société, échéancier du cabinet, lecteur externe, Z de caisse envoyé au cabinet chaque soir.
+- `cahier/2` : RG-BD-05 « d'un client » (le cabinet relie son dossier à la fiche client de son propre établissement) ; `invitations_cabinet.type_activite` devient les établissements et activités choisis ; `controles_livre_cabinet` disparaît (S130).

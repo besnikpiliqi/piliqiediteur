@@ -1731,7 +1731,7 @@ Ce qui vaut pour chaque lot de cette partie :
 - **Isolation** : chaque ligne appartient à la société du cabinet ; un dossier lié lit les pièces du client par `AccesDesCabinets` seulement (L49) ; un dossier non lié ne lit rien d'une société inscrite (S71) ; un collaborateur ne voit que ses dossiers ouverts ; jamais une donnée d'un client chez un autre.
 - **Montants** : centimes entiers ; une écriture est équilibrée au centime ; une écriture validée ne se modifie plus et se corrige par contre-passation (R23).
 - **Lois** : chaque calcul fiscal suit les textes en vigueur à la date de la période, cherchés sur Légifrance, le BOFiP et impots.gouv.fr, et la version des règles fiscales s'affiche (S106).
-- **Recette** : les scénarios R01 à R37 de `cahier/1` § 33, sur le dossier fictif SAS Atelier Morel (SIREN fictif 123 456 789), passent au centime dans la famille `recette` des cas de référence.
+- **Recette** : les scénarios R01 à R37 de `cahier/1` § 33, sur le dossier fictif SAS Atelier Morel (SIREN fictif 001 234 566), passent au centime dans la famille `recette` des cas de référence.
 - **Tests** : pour chaque exigence EF citée, un cas permis et un cas refusé ; pour chaque règle RG, ses limites de part et d'autre ; isolation entre deux cabinets, deux dossiers d'un même cabinet et deux collaborateurs ; concurrence sur chaque validation ; chaque geste de chaque écran en navigateur.
 - **Vérification de l'isolation** : chaque table du lot entre dans `ReglesDIsolation` et dans `app:verifier-isolation`, avec ses clés composées et ses gardes (RG-BD-08).
 - **Fait** : CI verte ; relecture par le relecteur TVA et caisse pour tout calcul fiscal, et par le relecteur de l'isolation.
@@ -1857,7 +1857,7 @@ Ce qui vaut pour chaque lot de cette partie :
 - **Dépend de** : L64.
 - **Écrans** : dans « Écritures » ou « Contrôles ».
 - **Exigences** : `cahier/1` § 17 (format, 18 champs), EF-M13-01 à EF-M13-07, RG-M13-01 à RG-M13-02.
-- **Recette** : R18 (FEC 2026 : fichier `123456789FEC20261231.txt`, 18 champs, totaux égaux à la balance, aucune anomalie avec l'outil Test Compta Demat).
+- **Recette** : R18 (FEC 2026 : fichier `001234566FEC20261231.txt`, 18 champs, totaux égaux à la balance, aucune anomalie avec l'outil Test Compta Demat).
 - **Règles** : S76 (le cabinet lié produit son FEC dans son dossier).
 
 #### L66 · Liasse fiscale, impôt sur les sociétés et EDI-TDFC (M14)

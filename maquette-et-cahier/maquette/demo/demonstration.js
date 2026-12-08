@@ -74,7 +74,9 @@ const Demonstration = (() => {
 
   /**
    * Les comptes que « Qui regarde » propose : tous les comptes fictifs, avec leur société et leurs établissements,
-   * chacun désigné par son uuid, jamais par son id (isolation-et-lectures.md).
+   * chacun désigné par son uuid, jamais par son id (isolation-et-lectures.md). Le sélecteur ne lit de chaque compte que
+   * ce qu'il affiche (uuid, nom, rôle, statut, société, raison sociale, type de société, codes des établissements) :
+   * jamais son identifiant ni l'état de son mot de passe (demonstration.md).
    */
   function comptes() {
     if (!__base.estOuverte()) {
@@ -83,7 +85,6 @@ const Demonstration = (() => {
     const moteur = __base.moteur();
     const societes = new Map(moteur.lignes('societes').map((societe) => [societe.id, societe]));
     const etablissements = new Map(moteur.lignes('etablissements').map((etablissement) => [etablissement.id, etablissement]));
-    const identifiants = new Map(moteur.lignes('identifiants').map((identifiant) => [identifiant.user_id, identifiant]));
     const affectations = moteur.lignes('affectations');
     return Object.freeze(moteur.lignes('users').map((compte) => {
       const societe = societes.get(compte.societe_id);
@@ -98,9 +99,7 @@ const Demonstration = (() => {
         societe: societe.uuid,
         raison_sociale: societe.raison_sociale,
         type_societe: societe.type_activite,
-        identifiant: identifiants.has(compte.id) ? identifiants.get(compte.id).identifiant : null,
         etablissements: Object.freeze(codes),
-        mot_de_passe_est_l_identifiant: compte.mot_de_passe_est_l_identifiant,
       });
     }));
   }

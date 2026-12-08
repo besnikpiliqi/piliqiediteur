@@ -2,7 +2,13 @@
    encadré « Écran proposé », aucun menu « Proposé · cahier des charges » ; la construction de travail (piliqi-demo.html)
    garde les deux. La page publique n'a jamais de mode test : ni window.__piliqi, ni ?horloge=, ni Horloge.avancer,
    même avec ?test=1 ; la page de travail ouvre les trois avec ?test=1 seulement. Dans les deux, « Qui regarde »
-   (Demonstration.comptes) désigne chaque compte et sa société par leur uuid, jamais par un id (isolation-et-lectures.md).
+   (Demonstration.comptes) désigne chaque compte et sa société par leur uuid, jamais par un id (isolation-et-lectures.md),
+   et ne donne de chaque compte que ce que le sélecteur affiche, jamais son identifiant ni l'état de son mot de passe
+   (demonstration.md). Dans les deux, avec ou sans ?test=1, la base est fermée (build.py) : ses noms internes (__base,
+   Moteur, FICTIF, Persistance, DECLENCHEURS…) ne sont ni des noms globaux ni des propriétés de la fenêtre, le
+   catalogue des gestes est scellé (GESTES.declarer lève ; ni le catalogue ni la définition d'un geste ne se
+   remplacent depuis la console, et compte.creer refuse encore à un membre) et l'Horloge n'a que maintenant, jourUtc
+   et avancer.
    Usage : node tests/publique.js piliqi-demo-publique.html piliqi-demo.html */
 const { chromium } = require('playwright');
 (async () => {
@@ -39,9 +45,35 @@ const { chromium } = require('playwright');
       try { Horloge.avancer(0); avance = true; } catch (e) { avance = false; }
       const interdites = (objet) => Object.keys(objet).filter(cle => cle === 'id' || cle.endsWith('_id'));
       const comptes = Demonstration.comptes();
+      const CHAMPS_DE_QUI_REGARDE = ['etablissements', 'nom', 'raison_sociale', 'role_societe', 'societe', 'statut', 'type_societe', 'uuid'];
+      const NOMS_FERMES = ['__base', 'Moteur', 'FICTIF', 'Persistance', 'DECLENCHEURS', 'SCHEMA', 'SqlPredicat', 'Empreinte', 'Numeros', 'REFERENTIELS', 'Onglets', 'MESSAGES_FR', 'TABLES_EN_SERVICE', 'NUMEROS_FICTIFS'];
+      /* un nom global (const d'un script classique) se lit par une expression évaluée ; une propriété, par la fenêtre */
+      const globaux = NOMS_FERMES.filter(nom => { try { return (0, eval)(`typeof ${nom}`) !== 'undefined'; } catch (e) { return true; } });
+      const proprietes = NOMS_FERMES.filter(nom => nom in window);
+      let scelle = false;
+      try { GESTES.declarer('essai.apres_le_chargement', { espace: 'public', action: () => ({}) }); } catch (e) { scelle = e.detail !== undefined && e.detail.motif === 'gestes_scelles'; }
+      /* la console ne défait pas le scellement : ni la cible d'un geste, ni la recherche du catalogue ne se remplacent */
+      const definitionAvant = GESTES.definition('compte.creer');
+      const cibleAvant = definitionAvant.cible;
+      try { definitionAvant.cible = () => null; } catch (e) { /* objet gelé */ }
+      try { GESTES.definition = () => null; } catch (e) { /* objet gelé */ }
+      const inviolable = Object.isFrozen(GESTES) && Object.isFrozen(definitionAvant) && GESTES.definition('compte.creer') === definitionAvant && definitionAvant.cible === cibleAvant;
+      const membre = comptes.find(c => c.role_societe === 'membre' && c.statut === 'actif' && c.type_societe === 'entreprise' && c.etablissements.length > 0);
+      const connexion = await serveur('connexion.demonstration', { compte: membre.uuid });
+      const ici = Session.courante();
+      const creation = await serveur('compte.creer', { role: 'responsable', etablissement: ici.etablissement, nom: 'Nina Essai' }, { jeton: '6f1c2a3b-4d5e-4f60-8a7b-9c0d1e2f3a4b' });
       return {
+        inviolable,
+        refusApres: connexion.ok === true && ici.espace === 'etablissement' && creation.ok === false ? creation.refus.cle_message : JSON.stringify([connexion, ici, creation]),
+        globaux,
+        proprietes,
+        scelle,
+        nonDeclare: GESTES.definition('essai.apres_le_chargement') === null,
+        horloge: Object.keys(Horloge).sort(),
+        champsDesComptes: [...new Set(comptes.map(c => Object.keys(c).sort().join(',')))],
+        champsAttendus: CHAMPS_DE_QUI_REGARDE.join(','),
         piliqi: typeof window.__piliqi,
-        horloge: typeof window.__piliqi === 'object' && typeof window.__piliqi.horloge === 'object',
+        horlogeDesTests: typeof window.__piliqi === 'object' && typeof window.__piliqi.horloge === 'object',
         modeTest: etat.mode_test,
         maintenant: Horloge.maintenant(),
         avance,
@@ -59,6 +91,13 @@ const { chromium } = require('playwright');
     verif(`la page ${nom} n'avance pas l'horloge hors du mode test`, sans.avance === false && sans.modeTest === false);
     verif(`la page ${nom} n'ouvre pas window.__piliqi avec un autre paramètre que test=1`, (await accesDesTests(fichier, '?test=0')).piliqi === 'undefined');
     verif(`« Qui regarde » de la page ${nom} désigne chaque compte et sa société par leur uuid, sans id`, sans.comptes > 0 && sans.clesInterdites.length === 0 && sans.sansUuid === 0, JSON.stringify(sans));
+    for (const [adresse, r] of [['', sans], ['?test=1', await accesDesTests(fichier, '?test=1')]]) {
+      verif(`« Qui regarde » de la page ${nom}${adresse} ne lit de chaque compte que ce qu'il affiche, ni identifiant ni état du mot de passe`, r.champsDesComptes.length === 1 && r.champsDesComptes[0] === r.champsAttendus, JSON.stringify(r.champsDesComptes));
+      verif(`la page ${nom}${adresse} ne rend globaux aucun des noms internes de la base`, r.globaux.length === 0 && r.proprietes.length === 0, JSON.stringify([r.globaux, r.proprietes]));
+      verif(`la page ${nom}${adresse} a scellé le catalogue des gestes`, r.scelle === true && r.nonDeclare === true);
+      verif(`la page ${nom}${adresse} : la console ne remplace ni la cible d'un geste ni le catalogue, et compte.creer refuse encore à un membre`, r.inviolable === true && r.refusApres === 'refus.autorisation', JSON.stringify([r.inviolable, r.refusApres]));
+      verif(`la page ${nom}${adresse} n'ouvre de l'Horloge que maintenant, jourUtc et avancer`, JSON.stringify(r.horloge) === JSON.stringify(['avancer', 'jourUtc', 'maintenant']), JSON.stringify(r.horloge));
+    }
   }
   const publiqueEnTest = await accesDesTests(publique, `?test=1&horloge=${HORLOGE_DEMANDEE}`);
   verif('la page publique n\'ouvre pas window.__piliqi, même avec ?test=1', publiqueEnTest.piliqi === 'undefined', JSON.stringify(publiqueEnTest));
@@ -66,7 +105,7 @@ const { chromium } = require('playwright');
   verif('la page publique ignore ?horloge=, même avec ?test=1', publiqueEnTest.maintenant === ANCRE, publiqueEnTest.maintenant);
   verif('la page publique n\'avance pas l\'horloge, même avec ?test=1', publiqueEnTest.avance === false);
   const travailEnTest = await accesDesTests(travail, `?test=1&horloge=${HORLOGE_DEMANDEE}`);
-  verif('la page de travail ouvre window.__piliqi (et son horloge) en mode test', travailEnTest.horloge === true && travailEnTest.modeTest === true, JSON.stringify(travailEnTest));
+  verif('la page de travail ouvre window.__piliqi (et son horloge) en mode test', travailEnTest.horlogeDesTests === true && travailEnTest.modeTest === true, JSON.stringify(travailEnTest));
   verif('la page de travail suit ?horloge= en mode test', travailEnTest.maintenant === HORLOGE_DEMANDEE, travailEnTest.maintenant);
   verif('la page de travail avance l\'horloge en mode test', travailEnTest.avance === true);
   const p = await observer(publique);

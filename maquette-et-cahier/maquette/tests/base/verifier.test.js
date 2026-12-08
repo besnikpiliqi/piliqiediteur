@@ -31,7 +31,10 @@ function maquetteAPart(fichiers) {
   const racine = fs.mkdtempSync(path.join(os.tmpdir(), 'piliqi-verifier-'));
   const maquette = path.join(racine, 'maquette');
   fs.mkdirSync(path.join(maquette, 'demo'), { recursive: true });
-  Object.entries(fichiers).forEach(([nom, texte]) => fs.writeFileSync(path.join(maquette, 'demo', nom), texte, 'utf8'));
+  Object.entries(fichiers).forEach(([nom, texte]) => {
+    fs.mkdirSync(path.dirname(path.join(maquette, 'demo', nom)), { recursive: true });
+    fs.writeFileSync(path.join(maquette, 'demo', nom), texte, 'utf8');
+  });
   return { maquette, retirer: () => fs.rmSync(racine, { recursive: true, force: true }) };
 }
 
@@ -91,12 +94,39 @@ const APPELS_INTERDITS = Object.freeze([
   ['const t = SCHEMA.tables;', 'SCHEMA.tables'],
   ['tx.inserer(\'users\', {});', 'tx.'],
   ['const base = __base;', '__base'],
+  /* Les contournements du second contrôle (sonde s08) : un alias, une déstructuration, un code fait d'un texte, un accès
+     calculé ou la fenêtre prise comme une valeur, chacun une fois. */
+  ['const D = Demonstration;', 'Demonstration'],
+  ['const { comptes } = Demonstration;', 'Demonstration'],
+  ['const c = Demonstration?.comptes();', 'Demonstration'],
+  ['Demonstration.demarrer(null);', 'Demonstration'],
+  ['const G = GESTES;', 'GESTES'],
+  ['const { declarer } = GESTES;', 'GESTES'],
+  ['GESTES.sceller();', 'GESTES'],
+  ['const f = Function(\'return __ba\' + \'se\')();', 'Function('],
+  ['const f2 = new Function(\'return 1\');', 'Function('],
+  ['const e = eval(\'__ba\' + \'se\');', 'eval('],
+  ['const p = self[\'__pi\' + \'liqi\'];', 'self['],
+  ['const r = Reflect.get(Lire, \'ici\');', 'Reflect.'],
+  ['const s2 = self.sessionStorage;', 'sessionStorage'],
+  ['const v = document.defaultView[\'sessionStor\' + \'age\'];', 'defaultView'],
+  ['const k = (() => 0).constructor(\'return 1\');', 'constructor'],
+  ['setTimeout(\'lire()\', 0);', 'setTimeout ou setInterval d\'un texte'],
+  ['const w2 = window;', 'la fenêtre comme une valeur'],
+  ['const g2 = globalThis;', 'la fenêtre comme une valeur'],
+  ['const s3 = self;', 'la fenêtre comme une valeur'],
+  ['const t2 = window.top;', 'la fenêtre comme une valeur'],
+  ['const t3 = parent;', 'la fenêtre comme une valeur'],
+  /* Un nom interdit atteint par un membre de la fenêtre. */
+  ['const tous3 = window.Demonstration.comptes();', 'Demonstration.comptes'],
+  ['self.GESTES.declarer(\'y\', {});', 'GESTES.declarer'],
 ]);
 
 test('C7 : chaque nom interdit d\'un faux app-essai.js échoue une fois, à sa ligne ; un écran sans eux passe', () => {
   const essai = maquetteAPart({
     'app-essai.js': `/* un écran d'essai : Demonstration.comptes() dans un commentaire ne compte pas */\n${APPELS_INTERDITS.map(([appel]) => appel).join('\n')}\nconst permis = Lire.ici('etablissements'); const texte = 'moteur __base FICTIF';\n`,
-    'app-propre.js': 'const lu = Lire.ici(\'users\');\nconst fenetre = window.innerWidth;\nconst etat = Demonstration.etat();\n',
+    'app-propre.js': 'const lu = Lire.ici(\'users\');\nconst fenetre = window.innerWidth;\nconst etat = Demonstration.etat();\nconst pret = Demonstration.prete();\n'
+      + 'const geste = GESTES.definition(\'x\');\nconst noms = GESTES.noms();\nsetTimeout(() => lu, 0);\nconst haut = window.innerHeight;\nconst c = window.claude === undefined ? null : window.claude;\n',
     'demonstration.js': DEMONSTRATION,
   });
   try {
@@ -120,6 +150,34 @@ test('C7 : demonstration.js ne nomme le moteur que dans Demonstration.comptes et
     assert.deepEqual([...echecs].sort(), [
       `C7 : demonstration.js:${ligne + 2} nomme « __base » hors de Demonstration.comptes et de __piliqi.lire, les deux seules lectures directes permises`,
       `C7 : demonstration.js:${ligne + 4} nomme « moteur » hors de Demonstration.comptes et de __piliqi.lire, les deux seules lectures directes permises`,
+    ].sort());
+  } finally {
+    essai.retirer();
+  }
+});
+
+test('C7 : un fichier des gestes ne nomme jamais le moteur, même par __base : il lit par la transaction et par ses outils', () => {
+  const MESSAGE = 'un geste lit par la transaction dans sa cible et son action, et par ses outils dans son rejeu ; il ne lit jamais le moteur hors de la transaction ni de la portée';
+  const essai = maquetteAPart({
+    'app-vide.js': '\n',
+    'demonstration.js': DEMONSTRATION,
+    'base/gestes.js': '/* le moteur, nommé dans un commentaire, ne compte pas */\nconst O = __base.outils;\nconst lu = moteur.lignes(\'users\');\n',
+    'base/gestes/m99.js': [
+      '/* Un geste d\'essai : le moteur dans un commentaire ne compte pas, ni dans une chaîne. */',
+      'function roleDuRejeu(outils, compte) {',
+      '  return __base.moteur().lire(\'affectations\', { user_id: compte.id })[0];',
+      '}',
+      'const permis = (tx) => tx.lire(\'users\', () => true); const texte = \'moteur\'; const D = __base.droits;',
+      'const { moteur } = __base;',
+      '',
+    ].join('\n'),
+  });
+  try {
+    const echecs = python(`print(json.dumps(verifier.c7_lectures_directes(verifier.chemins(${JSON.stringify(essai.maquette)})), ensure_ascii=False))`);
+    assert.deepEqual([...echecs].sort(), [
+      `C7 : gestes.js:3 nomme « moteur » : ${MESSAGE}`,
+      `C7 : gestes/m99.js:3 nomme « moteur » : ${MESSAGE}`,
+      `C7 : gestes/m99.js:6 nomme « moteur » : ${MESSAGE}`,
     ].sort());
   } finally {
     essai.retirer();

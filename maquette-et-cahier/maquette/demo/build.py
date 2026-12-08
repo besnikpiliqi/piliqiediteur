@@ -6,10 +6,16 @@
                                                proposé » (demonstration.md) ; l'administration de l'éditeur, qui
                                                n'existe pas encore dans la maquette, s'y retirera à sa naissance
 
-La page a six scripts, dans cet ordre : SEED ; PUBLIQUE ; la base (constantes JSON, puis les fichiers de base/ dans
-l'ordre de fichiers-de-la-page.json) ; les données fictives (fictif/) ; la démonstration (demonstration.js) ; les
-app-*.js. Les contrôles C1 à C15 de outils/verifier.py tournent avant l'écriture : au premier échec, la construction
-s'arrête avec un message qui dit quoi corriger, et rien n'est écrit."""
+La page a quatre scripts, dans cet ordre : SEED ; PUBLIQUE ; la base fermée ; les app-*.js. La base fermée réunit,
+dans une seule fonction appelée tout de suite, la base (constantes JSON, puis les fichiers de base/ dans l'ordre de
+fichiers-de-la-page.json), les données fictives (fictif/), le scellement du catalogue des gestes (GESTES.sceller) et la
+démonstration (demonstration.js) : ses noms internes (__base, Moteur, SCHEMA, DECLENCHEURS, FICTIF, Persistance,
+Onglets, Empreinte…) ne sont pas globaux, et seuls les NOMS_PUBLICS sortent de la fermeture, ceux des écrans et des
+tests en navigateur ; l'Horloge n'en sort que par maintenant, jourUtc et avancer (que seul le mode test permet).
+window.__piliqi, l'accès des tests, n'existe qu'en mode test de la page de travail (demonstration.js). Les tests de la
+base (Node) chargent les mêmes fichiers un par un (tests/base/charger.js) et scellent le catalogue de même.
+Les contrôles C1 à C15 de outils/verifier.py tournent avant l'écriture : au premier échec, la construction s'arrête avec
+un message qui dit quoi corriger, et rien n'est écrit."""
 import json
 import pathlib
 import re
@@ -30,6 +36,11 @@ if inconnus:
 APP_CSS = ['app.css', 'app2.css', 'app3.css', 'app4.css', 'app5.css', 'app6.css']
 APP_JS = ['app-core.js', 'app-ui.js', 'app-cab.js', 'app-cab2.js', 'app-soc.js', 'app-fin.js', 'app-fin2.js', 'app-fin3.js', 'app-fin4.js', 'app-real.js', 'app-real2.js', 'app-real3.js', 'app-auts.js', 'app-real4.js', 'app-etab.js', 'app-etab2.js', 'app-vente.js', 'app-clients.js', 'app-listes.js', 'app-cabr.js', 'app-cabr2.js', 'app-cabcli.js', 'app-livre.js', 'app-dash.js', 'app-refonte.js', 'app-compta.js', 'app-zip.js', 'app-occasion.js', 'app-init.js']
 DECLARATION_DE_PREMIER_NIVEAU = re.compile(r'^(?:const|let|var|class|function\*?|async function)\s+([A-Za-z_$][\w$]*)', re.MULTILINE)
+# Les seuls noms de la base fermée qui restent globaux : les erreurs, le catalogue des gestes (definition, noms), le
+# serveur, les lectures (Lire, LP), les autorisations, la session des écrans, les messages, la démonstration et la
+# façade de l'Horloge.
+NOMS_PUBLICS = ('ErreurTechnique', 'RefusBase', 'RefusMetier', 'RefusAutorisation', 'Introuvable', 'GESTES', 'serveur',
+                'Lire', 'LP', 'Autorisations', 'Session', 'Messages', 'Demonstration', 'Horloge')
 
 
 def lire(chemin):
@@ -77,10 +88,24 @@ for nom, texte in (('la base', base_js), ('les données fictives', fictif_js), (
         echouer(f'{nom} : une balise « </script » fermerait le script de la page ; l\'écrire autrement')
 
 noms_de_la_base = noms_de_premier_niveau(base_js) | noms_de_premier_niveau(fictif_js) | noms_de_premier_niveau(demonstration_js)
-collisions = sorted(noms_de_la_base & noms_de_premier_niveau(js))
+absents = sorted(set(NOMS_PUBLICS) - noms_de_la_base)
+if absents:
+    echouer('un nom public de la base fermée n\'est déclaré par aucun fichier de base/, fictif/ ni demonstration.js : ' + ', '.join(absents))
+collisions = sorted(set(NOMS_PUBLICS) & noms_de_premier_niveau(js))
 if collisions:
-    echouer('un nom de premier niveau est déclaré à la fois par la base (base/, fictif/, demonstration.js) et par les app-*.js, ce qui '
-            'arrêterait la page (« Identifier has already been declared ») : ' + ', '.join(collisions) + ' ; renommer celui des app-*.js')
+    echouer('un nom public de la base fermée est déclaré aussi par les app-*.js, ce qui arrêterait la page (« Identifier has '
+            'already been declared ») : ' + ', '.join(collisions) + ' ; renommer celui des app-*.js')
+
+base_fermee_js = '\n'.join([
+    f'const {{ {", ".join(NOMS_PUBLICS)} }} = (() => {{',
+    base_js,
+    fictif_js,
+    'GESTES.sceller();',
+    demonstration_js,
+    'const HORLOGE_DES_ECRANS = Object.freeze({ maintenant: Horloge.maintenant, jourUtc: Horloge.jourUtc, avancer: Horloge.avancer });',
+    'return Object.freeze({ ' + ', '.join(f'{nom}: HORLOGE_DES_ECRANS' if nom == 'Horloge' else nom for nom in NOMS_PUBLICS) + ' });',
+    '})();',
+])
 
 fonts = 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap'
 html = f'''<title>Piliqi Maquette unique</title>
@@ -104,13 +129,7 @@ const SEED = {seed_js};
 const PUBLIQUE = {'true' if PUBLIQUE else 'false'};
 </script>
 <script>
-{base_js}
-</script>
-<script>
-{fictif_js}
-</script>
-<script>
-{demonstration_js}
+{base_fermee_js}
 </script>
 <script>
 {js}

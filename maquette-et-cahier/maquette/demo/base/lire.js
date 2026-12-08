@@ -33,7 +33,11 @@
    (gestes, lectures permises), rend les lignes entières, avec leurs id ; __base.lectures.publique, celui des écrans
    (Lire), rend chaque ligne projetée : sans id ni colonne *_id ni colonne secrète, chaque référence vers une autre
    ligne sous le nom de sa colonne sans « _id », avec l'uuid de la ligne visée quand la session la voit (sinon null),
-   omise quand la table visée n'a pas d'uuid. Une ligne s'y désigne par son uuid (parUuid), jamais par son id. */
+   omise quand la table visée n'a pas d'uuid ; chaque référence qu'une valeur json déclare (cahier/2, « références
+   json ») de même : l'uuid quand la session voit la ligne, sinon null (une liste d'uuid ne garde que ceux qu'elle
+   voit, sans dire combien manquent) ; une colonne « vue de la société », qui dit quelque chose des autres
+   établissements (est_etablissement_principal), ne sort qu'au propriétaire et à l'administrateur de tous les
+   établissements, null pour tout autre compte. Une ligne s'y désigne par son uuid (parUuid), jamais par son id. */
 
 /* Les noms polymorphes (NomsPolymorphes, cahier/2, « Références polymorphes ») : la seule liste, lue dans SCHEMA. */
 __base.definir('polymorphes', (() => {
@@ -234,6 +238,8 @@ __base.definir('lectures', (() => {
   }
 
   const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/u;
+  /** La clé du mémo d'un appel qui garde « voit toute la société » (aucune table ne porte ce nom). */
+  const VOIT_TOUTE_LA_SOCIETE = ' voit toute la société';
 
   /** Vrai quand la valeur a le type de la colonne de clé (une clé forgée d'un autre type ne vise rien). */
   function valeurDeCle(definition, valeur) {
@@ -354,9 +360,10 @@ __base.definir('lectures', (() => {
 
   const projections = new Map();
   /**
-   * Comment une ligne de la table se projette : la liste de ses colonnes, chacune { colonne, cle, sorte, table?, type? } ;
-   * sorte : valeur (recopiée), designation (l'uuid de la ligne), reference (vers `table`) ou polymorphe (vers la table du
-   * nom de la colonne `type`). Les colonnes omises n'y sont pas.
+   * Comment une ligne de la table se projette : la liste de ses colonnes, chacune { colonne, cle, sorte, table?, type?,
+   * references? } ; sorte : valeur (recopiée), designation (l'uuid de la ligne), reference (vers `table`), polymorphe
+   * (vers la table du nom de la colonne `type`), json (une valeur json et ses `references` déclarées) ou
+   * vue_de_la_societe (recopiée pour qui voit toute la société, null sinon). Les colonnes omises n'y sont pas.
    */
   function projectionDe(table) {
     if (!projections.has(table)) {
@@ -391,6 +398,21 @@ __base.definir('lectures', (() => {
           }
           return;
         }
+        if (def.vue_de_la_societe === true) {
+          sortie.push({ colonne, cle: colonne, sorte: 'vue_de_la_societe' });
+          return;
+        }
+        if (Array.isArray(def.references)) {
+          sortie.push({
+            colonne,
+            cle: colonne,
+            sorte: 'json',
+            references: Object.freeze(def.references.map((reference) => Object.freeze({
+              chemin: Object.freeze(reference.chemin.split('.')), liste: reference.liste, table: reference.table,
+            }))),
+          });
+          return;
+        }
         sortie.push({ colonne, cle: colonne, sorte: 'valeur' });
       });
       const cles = sortie.map((element) => element.cle);
@@ -418,12 +440,61 @@ __base.definir('lectures', (() => {
       return memo.get(table);
     }
 
+    /** Les uuid des lignes visibles d'une table, calculés une fois par appel. */
+    function uuidsVisibles(memo, table) {
+      return new Set(visiblesPar(memo, table).values());
+    }
+
+    /** Vrai quand la session voit toute la société : le propriétaire, ou l'administrateur de tous les établissements. */
+    function voitTouteLaSociete(memo) {
+      if (!memo.has(VOIT_TOUTE_LA_SOCIETE)) {
+        const { lecteur, portee } = fournisseur();
+        memo.set(VOIT_TOUTE_LA_SOCIETE, contexte(lecteur, portee).accesATous() === true);
+      }
+      return memo.get(VOIT_TOUTE_LA_SOCIETE);
+    }
+
+    /** Une référence déclarée dans une valeur json : l'uuid quand la session voit la ligne, sinon null. */
+    function projeterLaReference(memo, valeur, reference) {
+      const visibles = uuidsVisibles(memo, reference.table);
+      if (reference.liste) {
+        if (!Array.isArray(valeur)) {
+          return valeur;
+        }
+        return Object.freeze(valeur.filter((element) => typeof element === 'string' && visibles.has(element)));
+      }
+      return typeof valeur === 'string' && visibles.has(valeur) ? valeur : null;
+    }
+
+    /** La valeur json projetée le long du chemin d'une référence ; un chemin absent de la valeur la laisse telle quelle. */
+    function projeterLeChemin(memo, valeur, reference, rang) {
+      if (valeur === null || typeof valeur !== 'object' || Array.isArray(valeur)) {
+        return valeur;
+      }
+      const cle = reference.chemin[rang];
+      if (!Object.prototype.hasOwnProperty.call(valeur, cle)) {
+        return valeur;
+      }
+      const suite = rang === reference.chemin.length - 1
+        ? projeterLaReference(memo, valeur[cle], reference)
+        : projeterLeChemin(memo, valeur[cle], reference, rang + 1);
+      return Object.freeze({ ...valeur, [cle]: suite });
+    }
+
     function projeter(memo, table, ligne) {
       const projetee = {};
       projectionDe(table).forEach((element) => {
         const valeur = ligne[element.colonne];
         if (element.sorte === 'valeur' || element.sorte === 'designation') {
           projetee[element.cle] = valeur;
+          return;
+        }
+        if (element.sorte === 'vue_de_la_societe') {
+          projetee[element.cle] = voitTouteLaSociete(memo) ? valeur : null;
+          return;
+        }
+        if (element.sorte === 'json') {
+          projetee[element.cle] = element.references.reduce((json, reference) => projeterLeChemin(memo, json, reference, 0), valeur);
           return;
         }
         const visee = element.sorte === 'reference' ? element.table : __base.polymorphes.tableDe(ligne[element.type]);

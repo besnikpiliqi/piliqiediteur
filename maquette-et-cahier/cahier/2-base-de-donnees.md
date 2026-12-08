@@ -54,7 +54,9 @@ Chaque table suit ces huit règles ; une table qui en manque une n'entre pas dan
 - Colonne « Défaut » : « — » quand il n'y en a pas ; `true` ou `false` pour un booléen, un nombre pour un entier, un texte JSON pour une colonne json ; une chaîne entre apostrophes est cette chaîne, '' la chaîne vide, et tout autre texte est la chaîne telle qu'écrite.
 - Colonne « Nul » : non (NOT NULL) ou oui. Une colonne `xxx_nom` à côté d'un compte `xxx` garde le nom du compte, figé au moment de l'acte.
 - Colonne secrète : son rôle commence par « secret » (mot de passe, jeton, empreinte d'une demande). Elle ne sort jamais de la base, ni vers un écran, ni vers une adresse, un geste, un fichier ou un message : PILIQI la met dans `$hidden` ; `generer_schema.py` la marque `secret: true` dans `schema.js`, et les lectures des écrans de la maquette la retirent. Chaque module marque celles des tables qu'il met en service.
-- Désignation d'une ligne (`isolation-et-lectures.md`) : aucun identifiant interne ne sort de la base, car un `id` qui se suit laisserait compter ce que créent les autres établissements et sociétés. Une ligne qu'un écran, une adresse, un geste, un fichier ou un message désigne a une colonne `uuid`, unique, tirée au hasard (`Str::uuid()` dans PILIQI ; dans la maquette, tirée d'une graine secrète du jeu de données, jamais calculée depuis l'`id`) ; une table dont la clé primaire `id` est un uuid (notifications) se désigne par lui. PILIQI route par l'uuid (`getRouteKeyName`), chaque geste reçoit et rend des uuid, et `id` comme chaque colonne `*_id` sont dans `$hidden`. Une lecture d'écran rend chaque référence vers une autre ligne (clé étrangère, référence polymorphe, ou colonne d'un compte comme `cree_par`) sous le nom de la colonne sans `_id`, avec l'uuid de la ligne visée quand le lecteur la voit et vide sinon, l'omet quand la table visée n'a pas d'uuid, et omet toute autre colonne `*_id` (`cle_id` du journal d'audit). Une valeur json (`anciennes_valeurs`, `avant_la_nomination`, `data`) ne cite une ligne que par son uuid.
+- Désignation d'une ligne (`isolation-et-lectures.md`) : aucun identifiant interne ne sort de la base, car un `id` qui se suit laisserait compter ce que créent les autres établissements et sociétés. Une ligne qu'un écran, une adresse, un geste, un fichier ou un message désigne a une colonne `uuid`, unique, tirée au hasard (`Str::uuid()` dans PILIQI ; dans la maquette, tirée d'une graine secrète du jeu de données, jamais calculée depuis l'`id`) ; une table dont la clé primaire `id` est un uuid (notifications) se désigne par lui. PILIQI route par l'uuid (`getRouteKeyName`), chaque geste reçoit et rend des uuid, et `id` comme chaque colonne `*_id` sont dans `$hidden`. Une lecture d'écran rend chaque référence vers une autre ligne (clé étrangère, référence polymorphe, ou colonne d'un compte comme `cree_par`) sous le nom de la colonne sans `_id`, avec l'uuid de la ligne visée quand le lecteur la voit et vide sinon, l'omet quand la table visée n'a pas d'uuid, et omet toute autre colonne `*_id` (`cle_id` du journal d'audit). Une valeur json (`anciennes_valeurs`, `avant_la_nomination`, `data`) ne cite une ligne que par son uuid, sous une clé que son rôle déclare (« Références json », ci-dessous), et une lecture d'écran la projette comme une colonne.
+- Références json : une colonne json qui cite des lignes le déclare au début de son rôle, « références json : `chemin` → `table`, `chemin[]` → `table` ; … » (un chemin de clés séparées par des points ; `[]` pour une liste d'uuid ; la table visée a un uuid). `generer_schema.py` les écrit dans `schema.js` (`references`). Une lecture d'écran les projette comme une référence d'une colonne : l'uuid quand le lecteur voit la ligne visée, vide sinon ; une liste ne garde que les uuid que le lecteur voit, sans dire combien manquent ; une autre valeur à la place d'une liste (« tous ») reste. Aucune autre clé d'une valeur json ne porte un uuid : un test de la maquette parcourt toutes les valeurs json écrites par les gestes et le jeu de données. PILIQI fait de même dans la ressource de l'écran (`JsonResource`), jamais par `$casts` seul.
+- Vue de la société : une colonne d'un établissement qui dit quelque chose des autres établissements de la société (`est_etablissement_principal`) commence son rôle par « vue de la société ». `generer_schema.py` la marque `vue_de_la_societe: true` ; une lecture d'écran, et toute lecture permise qui la rend (LP-01), ne la donnent qu'au propriétaire et à l'administrateur de tous les établissements, vide pour tout autre compte, qui ne voit pas si d'autres établissements existent (`CLAUDE.md`, « Produit »).
 
 ## Index des tables
 
@@ -439,7 +441,7 @@ La société est la racine, de type entreprise ou cabinet ; ses établissements 
 | `email` | varchar(150) | oui | — |  |
 | `telephone` | varchar(30) | oui | — |  |
 | `references_acheteur` | json | oui | — |  |
-| `est_etablissement_principal` | boolean | non | false |  |
+| `est_etablissement_principal` | boolean | non | false | vue de la société : dit quel est l'établissement principal, donc qu'il en existe d'autres ; ne sort qu'au propriétaire et à l'administrateur de tous les établissements, vide pour tout autre compte |
 | `statut` | varchar(20) | non | actif |  |
 | `motif_fermeture` | varchar(30) | oui | — |  |
 | `suspendu_le` | timestamptz | oui | — |  |
@@ -736,7 +738,7 @@ La société est la racine, de type entreprise ou cabinet ; ses établissements 
 | `etablissement_id` | bigint | oui | — | vide : tous les établissements, présents et futurs (administrateur seulement) ; ne change jamais |
 | `role` | varchar(20) | oui | — | responsable, vendeur ou observateur pour un compte de membre ; vide pour un administrateur ou un membre du cabinet |
 | `nomme_par` | bigint | oui | — | compte qui a nommé le responsable (le propriétaire, ou un administrateur autorisé) |
-| `avant_la_nomination` | json | oui | — | rôle, cases et auteur de la nomination (l'uuid de son compte) d'un membre qu'un administrateur nomme responsable, tant que le propriétaire peut l'annuler |
+| `avant_la_nomination` | json | oui | — | références json : `nomme_par` → `users` ; rôle, cases et auteur de la nomination (l'uuid de son compte) d'un membre qu'un administrateur nomme responsable, tant que le propriétaire peut l'annuler |
 | `created_at` | timestamptz | oui | — |  |
 | `updated_at` | timestamptz | oui | — |  |
 
@@ -1050,8 +1052,8 @@ La vérification par courrier, les écarts avec le répertoire Sirene et le jour
 | `action` | varchar(60) | non | — |  |
 | `cible_type` | varchar(60) | oui | — | nom de NomsPolymorphes |
 | `cible_id` | bigint | oui | — |  |
-| `anciennes_valeurs` | json | oui | — | ne cite une ligne que par son uuid |
-| `nouvelles_valeurs` | json | oui | — | ne cite une ligne que par son uuid |
+| `anciennes_valeurs` | json | oui | — | références json : `etablissement` → `etablissements`, `portee[]` → `etablissements` ; ne cite une ligne que par son uuid, sous une de ces clés (`portee` : « tous » ou la liste des établissements d'un administrateur) |
+| `nouvelles_valeurs` | json | oui | — | références json : `etablissement` → `etablissements`, `portee[]` → `etablissements` ; ne cite une ligne que par son uuid, sous une de ces clés (`portee` : « tous » ou la liste des établissements d'un administrateur) |
 | `justification` | text | oui | — |  |
 | `operateur` | json | oui | — |  |
 | `cle_id` | varchar(40) | non | — |  |
@@ -4811,7 +4813,7 @@ Ni le cabinet ni l'expert-comptable déclaré ne voient les graphiques du client
 | `type` | varchar(255) | non | — |  |
 | `notifiable_type` | varchar(255) | non | — | référence polymorphe : nom de NomsPolymorphes (utilisateur) |
 | `notifiable_id` | bigint | non | — | référence polymorphe |
-| `data` | json | non | — | clé du message et ses paramètres ; ne cite une ligne que par son uuid (societe, etablissement) |
+| `data` | json | non | — | clé du message et ses paramètres, des textes (noms, dates) ; une ligne n'y serait citée que par son uuid, sous une clé déclarée en « références json » : aucune au module 1 |
 | `read_at` | timestamptz | oui | — |  |
 | `created_at` | timestamptz | oui | — |  |
 | `updated_at` | timestamptz | oui | — |  |
@@ -4822,6 +4824,7 @@ Ni le cabinet ni l'expert-comptable déclaré ne voient les graphiques du client
 - Contraintes : aucune
 - Déclencheurs : aucun
 - Les données (data) qui citent une ligne sont contrôlées par « Références polymorphes ».
+- Destinataires (LP-16, `isolation-et-lectures.md`) : la lecture permise qui dit qui recevra une notification désigne chaque destinataire par son rôle, `{ destinataire: 'proprietaire' }`, jamais par l'uuid de son compte, que le lecteur (un vendeur, un responsable) ne voit pas ; PILIQI fait de même dans la réponse de l'écran.
 
 ## Partie 13 · Production comptable du cabinet (M01 à M17)
 

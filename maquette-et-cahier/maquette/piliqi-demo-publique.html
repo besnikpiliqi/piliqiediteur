@@ -2844,6 +2844,7 @@ const SEED = {"E":[{"id":"e1","d":"0427","j":"AN","dt":"2027-01-01","p":"AN","li
 const PUBLIQUE = true;
 </script>
 <script>
+const { ErreurTechnique, RefusBase, RefusMetier, RefusAutorisation, Introuvable, GESTES, serveur, Lire, LP, Autorisations, Session, Messages, Demonstration, Horloge } = (() => {
 const MESSAGES_FR = Object.freeze({"autorisation.acces_a_tous_les_etablissements":"Accès à tous les établissements de la société","autorisation.equipe.vendeurs_observateurs":"Gérer les vendeurs et les observateurs de l’établissement","autorisation.proprietaire":"Propriétaire de la société","avertissement.etablissements.octroi_de_mer_non_calcule":"La TVA n’existe pas dans ce territoire, et PILIQI ne calcule pas l’octroi de mer de cet établissement.","confirmation.administrateur.creer":"Administrateur :nom créé. Son identifiant est :identifiant ; c’est aussi son premier mot de passe, à lui remettre en main propre.","confirmation.administrateur.portee":"Les établissements de l’administrateur sont enregistrés.","confirmation.autorisations.cocher":"Les autorisations sont enregistrées.","confirmation.compte.annuler_nomination":"La nomination est annulée : le compte retrouve son rôle et ses autorisations d’avant.","confirmation.compte.creer.observateur":"Observateur :nom créé. Son identifiant est :identifiant ; c’est aussi son premier mot de passe, à lui remettre en main propre.","confirmation.compte.creer.responsable":"Responsable :nom créé. Son identifiant est :identifiant ; c’est aussi son premier mot de passe, à lui remettre en main propre.","confirmation.compte.creer.vendeur":"Vendeur :nom créé. Son identifiant est :identifiant ; c’est aussi son premier mot de passe, à lui remettre en main propre.","confirmation.compte.garder_nomination":"La nomination est gardée.","confirmation.compte.modifier":"Le rôle du compte est modifié.","confirmation.compte.nommer_responsable":"Le compte est nommé responsable de l’établissement.","confirmation.compte.reactiver":"Le compte est réactivé.","confirmation.compte.redonner_acces.absent":"L’accès de :nom est redonné : son mot de passe est de nouveau son identifiant, :identifiant, et toutes ses sessions sont fermées.","confirmation.compte.redonner_acces.present":"L’accès de :nom est redonné avec le mot de passe choisi devant vous ; toutes ses sessions sont fermées.","confirmation.compte.reintegrer":"Le compte est réintégré.","confirmation.compte.retirer":"Le compte est retiré : il ne se connecte plus.","confirmation.compte.suspendre":"Le compte est suspendu : il ne se connecte plus jusqu’à sa réactivation.","confirmation.connexion.precedente":"Vous êtes connecté. Dernière connexion : :date.","confirmation.connexion.premiere":"Vous êtes connecté pour la première fois. Choisissez votre propre mot de passe dans votre profil.","confirmation.deconnexion":"Vous êtes déconnecté.","confirmation.etablissement.activites":"Les activités de l’établissement sont enregistrées.","confirmation.etablissement.creer":"Établissement :nom créé.","confirmation.etablissement.fermer":"Établissement :nom fermé.","confirmation.etablissement.modifier":"Les informations de l’établissement sont enregistrées.","confirmation.etablissement.proprietaire_vend.coche":"« Je vends moi-même ici » est cochée : vous vendez dans cet établissement.","confirmation.etablissement.proprietaire_vend.decoche":"« Je vends moi-même ici » est décochée : vous ne vendez plus dans cet établissement.","confirmation.etablissement.rouvrir":"Établissement :nom rouvert.","demonstration.memoire_seule":"Votre navigateur ne garde pas cette démonstration : elle repart de zéro à chaque ouverture.","demonstration.pas_encore":"La démonstration ne fait pas encore ce geste.","demonstration.reinitialisee":"La démonstration est remise à zéro : elle repart des données d’exemple.","demonstration.remise_a_zero.illisible":"Ce que votre navigateur gardait de la démonstration ne se lisait plus : elle repart des données d’exemple.","demonstration.remise_a_zero.version":"La démonstration a changé depuis votre dernière visite : elle repart des données d’exemple.","notification.acces_redonne":":auteur a redonné l’accès de :nom.","notification.compte_cree_par_un_administrateur":":auteur a créé le compte de :nom dans l’établissement :etablissement.","notification.nomination_par_un_administrateur":":auteur a nommé :nom responsable de l’établissement :etablissement. Vous pouvez annuler cette nomination ou la garder.","notification.premiere_connexion":":nom s’est connecté pour la première fois.","page.introuvable":"Page introuvable.","page.pas_ouverte":"Cette page n’est pas ouverte à votre compte.","refus.administrateurs.parametres_avec_tous":"Seul un administrateur de tous les établissements peut gérer les paramètres de la société.","refus.administrateurs.pas_dans_un_cabinet":"Un cabinet d’expertise comptable n’a pas d’administrateur.","refus.administrateurs.pas_un_administrateur":"Ce compte n’est pas un administrateur.","refus.administrateurs.portee_vide":"Choisissez au moins un établissement.","refus.autorisation":"Votre compte n’a pas l’autorisation « :autorisation ».","refus.autorisations.au_dela_des_siennes":"Un responsable ne coche que les autorisations qu’il a lui-même.","refus.autorisations.compte_sans_autorisations":"Ce compte n’a pas d’autorisations à cocher.","refus.autorisations.jamais_au_vendeur":"Les graphiques du tableau de bord et l’ajout de charges ne se cochent jamais à un vendeur ni à un observateur.","refus.autorisations.notes_de_frais_de_l_observateur":"Un observateur ne dépose pas de notes de frais.","refus.autorisations.responsable_sans_case":"Un responsable a toutes les autorisations de son établissement : seules celles du propriétaire se cochent pour lui.","refus.autorisations.sans_objet_ici":"Cette autorisation n’a pas de sens dans cet établissement, qui n’a pas coché l’activité qu’elle suppose.","refus.base.quota":"Le stockage de votre navigateur est plein. « Réinitialiser » remet la démonstration à zéro.","refus.base.structure":"Cette opération n’a pas pu être enregistrée. Rien n’a été modifié.","refus.comptes.acces_du_proprietaire":"L’accès du propriétaire ne se redonne pas ici.","refus.comptes.aucune_nomination_en_attente":"Aucune nomination de ce compte n’attend votre décision.","refus.comptes.decision_du_proprietaire":"Le propriétaire a décidé du statut de ce compte : lui seul peut le changer.","refus.comptes.deja_responsable":"Ce compte est déjà responsable de son établissement.","refus.comptes.deja_retire":"Ce compte est retiré.","refus.comptes.etablissement_de_l_identifiant":"Un compte reste dans l’établissement de son identifiant.","refus.comptes.etablissement_ferme":"Cet établissement est fermé : son équipe ne change plus.","refus.comptes.meme_role":"Ce compte a déjà ce rôle.","refus.comptes.ni_soi_ni_le_proprietaire":"Ce geste ne vise ni votre propre compte, ni celui du propriétaire.","refus.comptes.nom_obligatoire":"Le nom est obligatoire.","refus.comptes.nommer_par_son_geste":"Un vendeur ou un observateur devient responsable par « Nommer responsable ».","refus.comptes.pas_actif":"Ce compte n’est pas actif.","refus.comptes.pas_de_membre_dans_un_cabinet":"Un cabinet d’expertise comptable n’a ni responsable, ni vendeur, ni observateur.","refus.comptes.pas_retire":"Ce compte n’est pas retiré.","refus.comptes.pas_suspendu":"Ce compte n’est pas suspendu.","refus.comptes.pas_un_membre":"Seul un compte d’un établissement peut être nommé responsable.","refus.comptes.present_obligatoire":"L’accès de ce compte se redonne seulement en sa présence, avec un mot de passe qu’il choisit.","refus.comptes.role_fixe":"Le rôle de ce compte ne se change pas.","refus.connexion.impossible":"Ce compte ne peut pas se connecter.","refus.etablissements.adresse_du_repertoire":"L’adresse, la commune et le code postal de l’établissement sont ceux du répertoire Sirene : ils ne se modifient pas ici. Un déménagement passe par un changement de SIRET.","refus.etablissements.adresse_invalide":"L’adresse compte au plus 255 caractères.","refus.etablissements.code_invalide":"Le code de l’établissement compte de 2 à 10 lettres ou chiffres.","refus.etablissements.code_postal_invalide":"Le code postal compte 5 chiffres.","refus.etablissements.commune_et_code_postal":"La commune et le code postal ne sont pas dans le même territoire.","refus.etablissements.commune_invalide":"Le code de la commune n’est pas valide.","refus.etablissements.deja_ferme":"Cet établissement est déjà fermé.","refus.etablissements.delai_de_paiement":"Le délai de paiement est de 0 à 60 jours.","refus.etablissements.delais_de_relance":"Indiquez de 1 à 5 délais de relance, de 1 à 365 jours, chacun plus long que le précédent.","refus.etablissements.email_invalide":"L’adresse e-mail n’est pas valide.","refus.etablissements.etablissements_occasion_avec_articles":"« Objets d’occasion » demande aussi « Revente d’articles ».","refus.etablissements.etablissements_siret_par_societe":"Un établissement de la société a déjà ce SIRET.","refus.etablissements.etablissements_societe_id_code_unique":"Un établissement de la société a déjà ce code.","refus.etablissements.ferme":"Cet établissement est fermé.","refus.etablissements.mention_obligatoire":"Cette mention est obligatoire et compte au plus 500 caractères.","refus.etablissements.ne_se_rouvre_pas":"Cet établissement ne se rouvre pas.","refus.etablissements.nom_obligatoire":"Le nom de l’établissement est obligatoire.","refus.etablissements.pas_ferme":"Cet établissement n’est pas fermé.","refus.etablissements.siret_hors_du_siren":"Ce SIRET n’est pas un établissement de votre société : il ne commence pas par son SIREN.","refus.etablissements.siret_invalide":"Ce SIRET n’est pas valide.","refus.etablissements.siret_reserve":"Ce SIRET reste réservé à l’historique de l’établissement « :etablissement » de la société.","refus.etablissements.telephone_invalide":"Le numéro de téléphone n’est pas valide.","refus.etablissements.territoire_change":"Cette adresse est dans un autre territoire : un déménagement qui change de territoire passe par un nouvel établissement.","refus.etablissements.territoire_hors_de_piliqi":"PILIQI ne couvre pas ce territoire.","refus.etablissements.ville_obligatoire":"La ville est obligatoire.","refus.jeton.autre_demande":"Cette demande a déjà été envoyée avec un autre contenu. Rechargez la page.","refus.mot_de_passe.identifiant":"Le mot de passe ne doit être ni votre identifiant, ni le contenir.","refus.mot_de_passe.incorrect":"Le mot de passe est incorrect.","refus.mot_de_passe.repete":"Le mot de passe ne doit pas être un seul caractère répété.","refus.mot_de_passe.suite":"Le mot de passe ne doit pas être une suite de chiffres.","refus.mot_de_passe.trop_court":"Le mot de passe doit compter au moins 8 caractères.","refus.societe.pas_active":"La société n’est pas active."});
 const TABLES_EN_SERVICE = Object.freeze(["societes","regimes_tva_societe","etablissements","users","identifiants","sirets_etablissements","periodes_activite","affectations","autorisations_affectations","autorisations_societe","referentiel_autorisations_etablissement","referentiel_autorisations_societe","sequences_documents","journal_audit","tetes_journal_audit","traces_audit","actions_traitees","actions_traitees_de_la_societe","notifications"]);
 const NUMEROS_FICTIFS = Object.freeze({"verifie_le":"2026-12-08","regle":"Chaque numéro passe la clé de Luhn (SIREN, SIRET) ou la clé 97 (IBAN) et n'est attribué à aucune entreprise : les SIREN commencent par 00, aucun n'existe au répertoire des entreprises (recherche-entreprises.api.gouv.fr, interrogé le 2026-12-08). Un numéro se vérifie encore avant d'entrer ici ; aucun numéro réel n'est jamais utilisé.","siren":[{"valeur":"001122332","societe":"ATELIER MOREL"},{"valeur":"002233443","societe":"HOTEL DES TILLEULS"},{"valeur":"003344553","societe":"DR A. K."},{"valeur":"004459954","societe":"LEBRUN MOBILE"},{"valeur":"005569900","societe":"MOBILE EXPRESS"},{"valeur":"006679310","societe":"TROC MULTIMEDIA"},{"valeur":"007788995","societe":"MAISON FERRAND"},{"valeur":"008899007","societe":"L. MARCHAND, BOULANGERE"},{"valeur":"009900119","societe":"CABINET EXEMPLE"}],"siret":[{"valeur":"00112233200016","societe":"ATELIER MOREL","etablissement":"Atelier Morel · Grands Champs"},{"valeur":"00223344300015","societe":"HOTEL DES TILLEULS","etablissement":"Hôtel des Tilleuls"},{"valeur":"00334455300015","societe":"DR A. K.","etablissement":"Cabinet médical du Dr A. K."},{"valeur":"00445995400014","societe":"LEBRUN MOBILE","etablissement":"Lyon 3e · Guillotière"},{"valeur":"00556990000011","societe":"MOBILE EXPRESS","etablissement":"Paris 11e · Oberkampf"},{"valeur":"00556990000029","societe":"MOBILE EXPRESS","etablissement":"Montreuil · Croix-de-Chavaux"},{"valeur":"00556990000037","societe":"MOBILE EXPRESS","etablissement":"Vincennes · Château"},{"valeur":"00667931000018","societe":"TROC MULTIMEDIA","etablissement":"Nantes · Talensac"},{"valeur":"00778899500012","societe":"MAISON FERRAND","etablissement":"Lyon · Les Halles"},{"valeur":"00778899500020","societe":"MAISON FERRAND","etablissement":"Fort-de-France · Martinique"},{"valeur":"00778899500046","societe":"MAISON FERRAND","etablissement":"Marigot · Boutique et location de voitures"},{"valeur":"00778899500061","societe":"MAISON FERRAND","etablissement":"Gustavia · Hôtel"},{"valeur":"00778899500079","societe":"MAISON FERRAND","etablissement":"Saint-Pierre · Gîte"},{"valeur":"00889900700010","societe":"L. MARCHAND, BOULANGERE","etablissement":"Boulangerie Marchand"},{"valeur":"00990011900018","societe":"CABINET EXEMPLE","etablissement":"Cabinet Exemple · Lyon 2e"}],"iban":[]});
@@ -3164,7 +3165,7 @@ const Numeros = (() => {
 /* Schéma de la base de la maquette, généré par maquette/outils/generer_schema.py depuis cahier/2-base-de-donnees.md.
    Ne pas modifier à la main : changer cahier/2, relancer le script et relire le diff (plan, 1.3 ; contrôle C1). */
 const SCHEMA = Object.freeze({
-  version: '30a8ba649ee216f00a515c232c6b2b1f0fd93fcb1f93a1eb6903345fb57966fc',
+  version: '57fcfb807ca842fe54b0ed67e4acb7e970cc12c78ec9af7f7cfddcd981550e49',
   tables: {
     actions_traitees: {
       partie: 6,
@@ -3259,7 +3260,7 @@ const SCHEMA = Object.freeze({
         etablissement_id: { type: 'bigint', nul: true, defaut: null },
         role: { type: 'varchar', longueur: 20, nul: true, defaut: null },
         nomme_par: { type: 'bigint', nul: true, defaut: null },
-        avant_la_nomination: { type: 'json', nul: true, defaut: null },
+        avant_la_nomination: { type: 'json', nul: true, defaut: null, references: [{ chemin: 'nomme_par', liste: false, table: 'users' }] },
         created_at: { type: 'timestamptz', nul: true, defaut: null },
         updated_at: { type: 'timestamptz', nul: true, defaut: null },
       },
@@ -5311,7 +5312,7 @@ const SCHEMA = Object.freeze({
         email: { type: 'varchar', longueur: 150, nul: true, defaut: null },
         telephone: { type: 'varchar', longueur: 30, nul: true, defaut: null },
         references_acheteur: { type: 'json', nul: true, defaut: null },
-        est_etablissement_principal: { type: 'boolean', nul: false, defaut: false },
+        est_etablissement_principal: { type: 'boolean', nul: false, defaut: false, vue_de_la_societe: true },
         statut: { type: 'varchar', longueur: 20, nul: false, defaut: 'actif' },
         motif_fermeture: { type: 'varchar', longueur: 30, nul: true, defaut: null },
         suspendu_le: { type: 'timestamptz', nul: true, defaut: null },
@@ -6055,8 +6056,8 @@ const SCHEMA = Object.freeze({
         action: { type: 'varchar', longueur: 60, nul: false, defaut: null },
         cible_type: { type: 'varchar', longueur: 60, nul: true, defaut: null },
         cible_id: { type: 'bigint', nul: true, defaut: null },
-        anciennes_valeurs: { type: 'json', nul: true, defaut: null },
-        nouvelles_valeurs: { type: 'json', nul: true, defaut: null },
+        anciennes_valeurs: { type: 'json', nul: true, defaut: null, references: [{ chemin: 'etablissement', liste: false, table: 'etablissements' }, { chemin: 'portee', liste: true, table: 'etablissements' }] },
+        nouvelles_valeurs: { type: 'json', nul: true, defaut: null, references: [{ chemin: 'etablissement', liste: false, table: 'etablissements' }, { chemin: 'portee', liste: true, table: 'etablissements' }] },
         justification: { type: 'text', nul: true, defaut: null },
         operateur: { type: 'json', nul: true, defaut: null },
         cle_id: { type: 'varchar', longueur: 40, nul: false, defaut: null },
@@ -12833,20 +12834,46 @@ const Session = (() => {
     });
   }
 
-  /** La plume de la session : base/serveur.js la prend une seule fois, à son chargement. */
+  /**
+   * La plume de la session : base/serveur.js la prend une seule fois, à son chargement. Elle lit la session brute et la
+   * remplace dans la transaction du geste, avant sa validation (plan, 1.9, étape 6) : un stockage qui refuse d'écrire
+   * lève, ce qui annule toute la transaction, et la fonction qu'elle rend remet la session d'avant quand la transaction
+   * échoue après coup.
+   */
   function prendreLaPlume() {
     if (plumePrise) {
       throw new ErreurTechnique('la plume de la session est déjà prise', { motif: 'session' });
     }
     plumePrise = true;
     return Object.freeze({
-      ecrire(session) {
-        if (!__base.sessions.bienFormee(session)) {
+      /**
+       * Remplace la session de l'onglet par `session` (null l'efface). Une session mal formée, ou un stockage qui refuse
+       * de lire ou d'écrire, lève une erreur et ne change rien. Rend la fonction qui remet la session d'avant, telle que
+       * le stockage la tenait ; quand le stockage refuse aussi de la remettre, la session s'efface, pour qu'aucune session
+       * d'un geste annulé ne reste ouverte.
+       */
+      remplacer(session) {
+        if (session !== null && !__base.sessions.bienFormee(session)) {
           throw new ErreurTechnique('session mal formée', { motif: 'session' });
         }
-        stockage.setItem(CLE, JSON.stringify(session));
+        const avant = stockage.getItem(CLE);
+        if (session === null) {
+          stockage.removeItem(CLE);
+        } else {
+          stockage.setItem(CLE, JSON.stringify(session));
+        }
+        return () => {
+          try {
+            if (typeof avant === 'string') {
+              stockage.setItem(CLE, avant);
+            } else {
+              stockage.removeItem(CLE);
+            }
+          } catch (erreur) {
+            effacer();
+          }
+        };
       },
-      effacer,
       brute: lireBrute,
     });
   }
@@ -12891,7 +12918,11 @@ const Session = (() => {
    (gestes, lectures permises), rend les lignes entières, avec leurs id ; __base.lectures.publique, celui des écrans
    (Lire), rend chaque ligne projetée : sans id ni colonne *_id ni colonne secrète, chaque référence vers une autre
    ligne sous le nom de sa colonne sans « _id », avec l'uuid de la ligne visée quand la session la voit (sinon null),
-   omise quand la table visée n'a pas d'uuid. Une ligne s'y désigne par son uuid (parUuid), jamais par son id. */
+   omise quand la table visée n'a pas d'uuid ; chaque référence qu'une valeur json déclare (cahier/2, « références
+   json ») de même : l'uuid quand la session voit la ligne, sinon null (une liste d'uuid ne garde que ceux qu'elle
+   voit, sans dire combien manquent) ; une colonne « vue de la société », qui dit quelque chose des autres
+   établissements (est_etablissement_principal), ne sort qu'au propriétaire et à l'administrateur de tous les
+   établissements, null pour tout autre compte. Une ligne s'y désigne par son uuid (parUuid), jamais par son id. */
 
 /* Les noms polymorphes (NomsPolymorphes, cahier/2, « Références polymorphes ») : la seule liste, lue dans SCHEMA. */
 __base.definir('polymorphes', (() => {
@@ -13092,6 +13123,8 @@ __base.definir('lectures', (() => {
   }
 
   const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/u;
+  /** La clé du mémo d'un appel qui garde « voit toute la société » (aucune table ne porte ce nom). */
+  const VOIT_TOUTE_LA_SOCIETE = ' voit toute la société';
 
   /** Vrai quand la valeur a le type de la colonne de clé (une clé forgée d'un autre type ne vise rien). */
   function valeurDeCle(definition, valeur) {
@@ -13212,9 +13245,10 @@ __base.definir('lectures', (() => {
 
   const projections = new Map();
   /**
-   * Comment une ligne de la table se projette : la liste de ses colonnes, chacune { colonne, cle, sorte, table?, type? } ;
-   * sorte : valeur (recopiée), designation (l'uuid de la ligne), reference (vers `table`) ou polymorphe (vers la table du
-   * nom de la colonne `type`). Les colonnes omises n'y sont pas.
+   * Comment une ligne de la table se projette : la liste de ses colonnes, chacune { colonne, cle, sorte, table?, type?,
+   * references? } ; sorte : valeur (recopiée), designation (l'uuid de la ligne), reference (vers `table`), polymorphe
+   * (vers la table du nom de la colonne `type`), json (une valeur json et ses `references` déclarées) ou
+   * vue_de_la_societe (recopiée pour qui voit toute la société, null sinon). Les colonnes omises n'y sont pas.
    */
   function projectionDe(table) {
     if (!projections.has(table)) {
@@ -13249,6 +13283,21 @@ __base.definir('lectures', (() => {
           }
           return;
         }
+        if (def.vue_de_la_societe === true) {
+          sortie.push({ colonne, cle: colonne, sorte: 'vue_de_la_societe' });
+          return;
+        }
+        if (Array.isArray(def.references)) {
+          sortie.push({
+            colonne,
+            cle: colonne,
+            sorte: 'json',
+            references: Object.freeze(def.references.map((reference) => Object.freeze({
+              chemin: Object.freeze(reference.chemin.split('.')), liste: reference.liste, table: reference.table,
+            }))),
+          });
+          return;
+        }
         sortie.push({ colonne, cle: colonne, sorte: 'valeur' });
       });
       const cles = sortie.map((element) => element.cle);
@@ -13276,12 +13325,61 @@ __base.definir('lectures', (() => {
       return memo.get(table);
     }
 
+    /** Les uuid des lignes visibles d'une table, calculés une fois par appel. */
+    function uuidsVisibles(memo, table) {
+      return new Set(visiblesPar(memo, table).values());
+    }
+
+    /** Vrai quand la session voit toute la société : le propriétaire, ou l'administrateur de tous les établissements. */
+    function voitTouteLaSociete(memo) {
+      if (!memo.has(VOIT_TOUTE_LA_SOCIETE)) {
+        const { lecteur, portee } = fournisseur();
+        memo.set(VOIT_TOUTE_LA_SOCIETE, contexte(lecteur, portee).accesATous() === true);
+      }
+      return memo.get(VOIT_TOUTE_LA_SOCIETE);
+    }
+
+    /** Une référence déclarée dans une valeur json : l'uuid quand la session voit la ligne, sinon null. */
+    function projeterLaReference(memo, valeur, reference) {
+      const visibles = uuidsVisibles(memo, reference.table);
+      if (reference.liste) {
+        if (!Array.isArray(valeur)) {
+          return valeur;
+        }
+        return Object.freeze(valeur.filter((element) => typeof element === 'string' && visibles.has(element)));
+      }
+      return typeof valeur === 'string' && visibles.has(valeur) ? valeur : null;
+    }
+
+    /** La valeur json projetée le long du chemin d'une référence ; un chemin absent de la valeur la laisse telle quelle. */
+    function projeterLeChemin(memo, valeur, reference, rang) {
+      if (valeur === null || typeof valeur !== 'object' || Array.isArray(valeur)) {
+        return valeur;
+      }
+      const cle = reference.chemin[rang];
+      if (!Object.prototype.hasOwnProperty.call(valeur, cle)) {
+        return valeur;
+      }
+      const suite = rang === reference.chemin.length - 1
+        ? projeterLaReference(memo, valeur[cle], reference)
+        : projeterLeChemin(memo, valeur[cle], reference, rang + 1);
+      return Object.freeze({ ...valeur, [cle]: suite });
+    }
+
     function projeter(memo, table, ligne) {
       const projetee = {};
       projectionDe(table).forEach((element) => {
         const valeur = ligne[element.colonne];
         if (element.sorte === 'valeur' || element.sorte === 'designation') {
           projetee[element.cle] = valeur;
+          return;
+        }
+        if (element.sorte === 'vue_de_la_societe') {
+          projetee[element.cle] = voitTouteLaSociete(memo) ? valeur : null;
+          return;
+        }
+        if (element.sorte === 'json') {
+          projetee[element.cle] = element.references.reduce((json, reference) => projeterLeChemin(memo, json, reference, 0), valeur);
           return;
         }
         const visee = element.sorte === 'reference' ? element.table : __base.polymorphes.tableDe(ligne[element.type]);
@@ -13375,7 +13473,10 @@ __base.definir('lp', (() => {
   /**
    * Corps de LP-01. Espace d'administration, pour le propriétaire et, dans sa portée, un administrateur : la liste et le tableau de bord
    * des établissements et des membres, limités à la portée de la personne. Les établissements de sa portée, avec leurs
-   * activités, leur période d'activité ouverte et le nombre de leurs responsables, vendeurs et observateurs actifs ; les
+   * activités, leur période d'activité ouverte et le nombre de leurs responsables, vendeurs et observateurs actifs ;
+   * est_etablissement_principal, qui dit quelque chose des autres établissements (cahier/2, « vue de la société »),
+   * seulement au propriétaire et à l'administrateur de tous les établissements, null pour un administrateur d'une
+   * sélection, comme Lire ; les
    * comptes qu'il gère : pour le propriétaire, les administrateurs (avec leur portée) et les comptes de membre, jamais
    * lui-même ni l'expert-comptable de la société ; pour un administrateur, les comptes de membre de sa portée.
    * Hors de l'espace de la société : Introuvable ; un autre compte de l'espace de la société : RefusAutorisation.
@@ -13390,6 +13491,7 @@ __base.definir('lp', (() => {
     }
     const portee = __base.comptes.porteeAdministration(lecteur, moi);
     const dansLaPortee = new Set(portee);
+    const voitTouteLaSociete = __base.comptes.accesATous(lecteur, moi);
     const comptes = lecteur.lire('users', (ligne) => ligne.societe_id === moi.societe_id);
     const membres = comptes.filter((compte) => compte.role_societe === 'membre');
     const affectationDuMembre = (compte) => lecteur.lire('affectations', (ligne) => ligne.user_id === compte.id
@@ -13409,7 +13511,7 @@ __base.definir('lp', (() => {
         territoire: etablissement.territoire,
         statut: etablissement.statut,
         motif_fermeture: etablissement.motif_fermeture,
-        est_etablissement_principal: etablissement.est_etablissement_principal,
+        est_etablissement_principal: voitTouteLaSociete ? etablissement.est_etablissement_principal : null,
         proprietaire_vend: etablissement.proprietaire_vend,
         periode_ouverte: lecteur.lire('periodes_activite', (ligne) => ligne.etablissement_id === etablissement.id && ligne.fin === null).length > 0,
         nombre_responsables: compterLeRole('responsable'),
@@ -13497,9 +13599,12 @@ const LP = (() => {
   }
 
   /**
-   * LP-16 pour les écrans : demande { evenement, etablissement? (uuid) } ; rend [{ compte: uuid }]. L'établissement
-   * nommé est cherché dans la portée de la session : un établissement de la société hors de la portée répond comme un
-   * établissement absent ou d'une autre société (Introuvable), sans oracle d'existence.
+   * LP-16 pour les écrans : demande { evenement, etablissement? (uuid) } ; rend [{ destinataire: 'proprietaire' }], ou
+   * une liste vide quand personne n'est prévenu. Le seul destinataire est le propriétaire : l'enveloppe le dit par ce
+   * mot, jamais par l'uuid de son compte, que la session ne voit pas toujours (cahier/2, « Désignation d'une ligne ») ;
+   * un autre destinataire est une erreur du code. L'établissement nommé est cherché dans la portée de la session : un
+   * établissement de la société hors de la portée répond comme un établissement absent ou d'une autre société
+   * (Introuvable), sans oracle d'existence.
    */
   /* LP-16 */
   function destinatairesNotifications(demande) {
@@ -13521,7 +13626,12 @@ const LP = (() => {
     const destinataires = __base.lp.destinatairesNotifications(lecteur, { user_id: session.user_id, societe_id: session.societe_id }, {
       evenement: demande.evenement, etablissement_id: etablissementId,
     });
-    return __base.sortie.verifier(Object.freeze(destinataires.map((destinataire) => Object.freeze({ compte: lecteur.un('users', destinataire.user_id).uuid }))), 'LP-16');
+    return __base.sortie.verifier(Object.freeze(destinataires.map((destinataire) => {
+      if (lecteur.un('users', destinataire.user_id).role_societe !== 'proprietaire') {
+        throw new ErreurTechnique('LP-16 : un destinataire qui n\'est pas le propriétaire', { motif: 'lp' });
+      }
+      return Object.freeze({ destinataire: 'proprietaire' });
+    })), 'LP-16');
   }
 
   return Object.freeze({ adminEtablissementsEtMembres, destinatairesNotifications });
@@ -13810,13 +13920,24 @@ const Messages = (() => {
    - session : vrai pour les seuls gestes qui changent la session (connexion.*, espace.ouvrir, deconnexion) : leur
      résultat porte la nouvelle session (null pour l'effacer) ;
    - action(tx, donnees, session, outils) : l'écriture, synchrone, dans la transaction du moteur ; rend le résultat ;
-   - cible(tx, donnees, session, outils) : pour un geste à jeton (obligatoire), et pour lui seul, la recherche de la
-     cible dans la portée de la session et le contrôle de l'autorisation, qui lèvent Introuvable ou RefusAutorisation ;
-     le serveur l'appelle avant l'action comme avant le rejeu, et l'action comme le rejeu reçoivent son résultat dans
-     outils.cible : un jeton rejoué ne rend son résultat qu'après les mêmes contrôles qu'une demande neuve ;
-   - rejouer(tx, trace, donnees, session, outils) : pour un geste à jeton (obligatoire), et pour lui seul, le résultat
-     d'une demande déjà traitée, rendu sans rien écrire ;
-   - confirmation(resultat, donnees) : la clé et les paramètres du message de confirmation (facultatif).
+   - cible(tx, donnees, session, outils) : pour un geste à jeton (obligatoire), et pour lui seul, tout contrôle qui porte
+     sur l'auteur : la recherche de la cible dans la portée de la session, ses autorisations et les cases qu'il peut
+     donner, qui lèvent Introuvable, RefusAutorisation ou le refus d'une action ; le serveur l'appelle avant l'action
+     comme avant le rejeu, et l'action comme le rejeu reçoivent son résultat dans outils.cible : un jeton rejoué ne rend
+     son résultat qu'après les mêmes contrôles qu'une demande neuve. Aucun contrôle qui porte sur l'auteur ne va dans
+     l'action, que le rejeu ne refait pas (plan, 1.9) ;
+   - rejouer(trace, donnees, session, outils) : pour un geste à jeton (obligatoire), et pour lui seul, le résultat d'une
+     demande déjà traitée, sans la transaction : il ne lit que par outils.lire (la portée de la session), par
+     outils.resultat (la ligne de la trace, que le serveur a relue dans la portée : il répond Introuvable avant le rejeu
+     quand l'auteur ne la voit plus) et par outils.ecritsParLaDemande(table) (les lignes que cette demande a créées, par
+     le jeton et l'empreinte qu'elles gardent, dans la portée du jeton) ; il n'écrit rien, et le serveur refuse de
+     publier une ligne que l'auteur ne voit pas. Aucun fichier des gestes ne nomme le moteur, même par __base (C7) :
+     la cible et l'action lisent par tx, le rejeu par ses outils ;
+   - confirmation(resultat, donnees) : la clé et les paramètres du message de confirmation (facultatif), calculés dans
+     la transaction, avant sa validation.
+
+   Le catalogue se scelle après le chargement de la page (GESTES.sceller, appelé par build.py et par
+   tests/base/charger.js) : plus aucun geste ne s'y déclare ensuite.
 
    Les outils d'une action (__base.outils) : lectures dans la portée de la session sur la transaction, contrôles des
    saisies, mot de passe, tirage d'un identifiant, journal d'audit chaîné, notifications. */
@@ -13826,13 +13947,17 @@ const GESTES = (() => {
   const ESPACES = Object.freeze(['public', 'lien', 'etablissement', 'societe', 'cabinet']);
   const CHAMPS = Object.freeze(['espace', 'autorisation', 'jeton', 'avant', 'session', 'cible', 'action', 'rejouer', 'confirmation']);
   const catalogue = new Map();
+  let scelle = false;
 
   function erreur(texte) {
     return new ErreurTechnique(`GESTES : ${texte}`, { motif: 'gestes' });
   }
 
-  /** Déclare un geste, une seule fois ; sa définition est gelée. */
+  /** Déclare un geste, une seule fois, avant le scellement du catalogue ; sa définition est gelée. */
   function declarer(nom, definition) {
+    if (scelle) {
+      throw new ErreurTechnique(`GESTES : le catalogue est scellé, ${String(nom)} ne s'y déclare plus après le chargement de la page`, { motif: 'gestes_scelles' });
+    }
     if (typeof nom !== 'string' || !/^[a-z_]+(\.[a-z_]+)*$/u.test(nom) || nom.length > 40) {
       throw erreur(`nom de geste invalide : ${nom}`);
     }
@@ -13879,6 +14004,9 @@ const GESTES = (() => {
         throw erreur(`${nom} : ${champ} n'existe que pour un geste à jeton`);
       }
     });
+    if (typeof definition.rejouer === 'function' && definition.rejouer.length > 4) {
+      throw erreur(`${nom} : rejouer(trace, donnees, session, outils) ne reçoit pas la transaction`);
+    }
     if (definition.session !== undefined && typeof definition.session !== 'boolean') {
       throw erreur(`${nom} : session est un booléen`);
     }
@@ -13906,7 +14034,17 @@ const GESTES = (() => {
     return Object.freeze([...catalogue.keys()].sort());
   }
 
-  return Object.freeze({ ESPACES, declarer, definition, noms });
+  /** Scelle le catalogue, une fois la page chargée : GESTES.declarer lève ensuite, pour tout geste. */
+  function sceller() {
+    scelle = true;
+  }
+
+  /** Vrai une fois le catalogue scellé. */
+  function estScelle() {
+    return scelle;
+  }
+
+  return Object.freeze({ ESPACES, declarer, definition, noms, sceller, estScelle });
 })();
 
 __base.definir('outils', (() => {
@@ -14132,9 +14270,11 @@ __base.definir('outils', (() => {
 
    Deux gestes portent un jeton de la société (actions_traitees_de_la_societe) : compte.creer et administrateur.creer,
    parce qu'« une demande de création répétée après une réponse perdue ne crée jamais un second compte » ; leur jeton
-   et l'empreinte de la demande s'écrivent aussi dans identifiants (jeton_de_creation, empreinte_de_creation). Leur
-   cible (portée et autorisation) se contrôle par `cible`, que le serveur appelle avant l'action comme avant le rejeu :
-   un jeton rejoué par un compte qui ne voit plus la cible ou n'a plus le droit reçoit la réponse d'une demande neuve.
+   et l'empreinte de la demande s'écrivent aussi dans identifiants (jeton_de_creation, empreinte_de_creation). Tout
+   contrôle qui porte sur l'auteur (portée, autorisations, cases qu'il peut donner) se fait dans `cible`, que le serveur
+   appelle avant l'action comme avant le rejeu, et jamais dans l'action (plan, 1.9) : un jeton rejoué par un compte qui
+   ne voit plus la cible ou n'a plus le droit reçoit la réponse d'une demande neuve. Le rejeu rend l'identifiant à qui
+   pourrait encore le voir par cette création (paiements-et-avoirs.md, « Demandes répétées »), sans rien écrire.
 
    Aucun id ne sort ni n'entre (isolation-et-lectures.md) : chaque geste reçoit les uuid des lignes qu'il vise (compte,
    etablissement, etablissements, notification) et rend { type, id } que le serveur rend sous l'uuid de la ligne ; le
@@ -14218,31 +14358,26 @@ __base.definir('outils', (() => {
   }
 
   /**
-   * Le compte créé par une demande déjà traitée, lu dans la portée de la session : hors de sa vue, il est introuvable,
-   * exactement comme une donnée absente, et le rejeu ne rend rien de lui.
-   */
-  function compteDuRejeu(outils, trace) {
-    const compte = outils.lire.un('users', trace.resultat_id);
-    if (compte === null) {
-      throw new Introuvable();
-    }
-    return compte;
-  }
-
-  /**
-   * L'identifiant et le rôle d'aujourd'hui du compte créé par une demande déjà traitée, lus eux aussi dans la portée de
-   * la session : quand la session ne lit plus l'identifiant (un vendeur que le propriétaire a nommé responsable depuis,
-   * pour le responsable qui l'avait créé) ou son affectation, le compte est introuvable au rejeu, comme une donnée
-   * absente ; l'identifiant, qui est aussi le premier mot de passe, ne sort jamais par le rejeu hors de la vue.
+   * L'identifiant du compte créé par une demande déjà traitée (paiements-et-avoirs.md, « Demandes répétées ») : rendu à
+   * qui pourrait encore le voir par cette création, le compte restant dans sa portée (le serveur l'a relu dans la
+   * portée de la session avant le rejeu, outils.resultat) : au propriétaire et au responsable, pour un vendeur ou un
+   * observateur de son établissement, par leur lecture des identifiants ; à l'administrateur qui l'a créé, par les
+   * lignes que sa demande a écrites (outils.ecritsParLaDemande), lui qui ne lit que le sien. Sinon (un
+   * vendeur que le propriétaire a nommé responsable depuis, pour le responsable qui l'avait créé) le compte est
+   * introuvable au rejeu, comme une donnée absente : l'identifiant, qui est aussi le premier mot de passe, ne sort
+   * jamais par le rejeu hors de cette vue.
    */
   function identifiantDuRejeu(outils, compte) {
-    const ligne = outils.lire.ici('identifiants', { user_id: compte.id })[0];
+    const ligne = outils.moi.role_societe === 'administrateur'
+      ? outils.ecritsParLaDemande('identifiants').find((identifiant) => identifiant.user_id === compte.id)
+      : outils.lire.ici('identifiants', { user_id: compte.id })[0];
     if (ligne === undefined) {
       throw new Introuvable();
     }
     return ligne;
   }
 
+  /** Le rôle d'aujourd'hui du compte créé par une demande déjà traitée, lu dans la portée de la session. */
   function roleDuRejeu(outils, compte) {
     if (compte.role_societe !== 'membre') {
       return compte.role_societe;
@@ -14283,12 +14418,12 @@ __base.definir('outils', (() => {
 
   /**
    * Les cases saisies pour un compte de membre (responsable, vendeur, observateur) dans un établissement, contrôlées
-   * pour son rôle et pour l'auteur : elles valent dans l'établissement ; celles d'un responsable ne sont que les trois
-   * que le propriétaire coche seul ; jamais les graphiques ni l'ajout des charges à un vendeur ou à un observateur,
-   * jamais les notes de frais à un observateur ; un responsable ne coche jamais au-delà des siennes ni le livre de
-   * police.
+   * pour son rôle et pour l'établissement : elles valent dans l'établissement ; celles d'un responsable ne sont que les
+   * trois que le propriétaire coche seul ; jamais les graphiques ni l'ajout des charges à un vendeur ou à un
+   * observateur, jamais les notes de frais à un observateur. Ce que l'auteur peut donner se contrôle à part
+   * (verifierLesCasesDeLAuteur).
    */
-  function verifierLesCasesDUnMembre(tx, auteur, role, etablissement, cles) {
+  function verifierLesCasesDUnMembre(tx, role, etablissement, cles) {
     const referentiel = new Set(tx.lire('referentiel_autorisations_etablissement').map((ligne) => ligne.cle));
     const valables = D.casesValables(tx, etablissement);
     cles.forEach((cle) => {
@@ -14303,9 +14438,6 @@ __base.definir('outils', (() => {
       if (cles.some((cle) => !D.CASES_DU_PROPRIETAIRE.includes(cle))) {
         throw O.refus('refus.autorisations.responsable_sans_case');
       }
-      if (cles.length > 0 && auteur.role_societe !== 'proprietaire') {
-        throw new RefusAutorisation({ autorisation: 'proprietaire' });
-      }
       return;
     }
     if (cles.some((cle) => D.CASES_JAMAIS_AU_VENDEUR.includes(cle))) {
@@ -14313,6 +14445,29 @@ __base.definir('outils', (() => {
     }
     if (role === 'observateur' && cles.includes(D.CASE_DES_NOTES_DE_FRAIS)) {
       throw O.refus('refus.autorisations.notes_de_frais_de_l_observateur');
+    }
+  }
+
+  /**
+   * Les cases qu'un auteur donne à un compte de membre qu'il crée, contrôlées pour lui (dans la cible d'un geste à
+   * jeton, plan, 1.9) : une case inconnue est une saisie forgée ; seul le propriétaire coche les cases d'un
+   * responsable ; un responsable ne coche jamais au-delà des siennes ni le livre de police.
+   */
+  function verifierLesCasesDeLAuteur(tx, auteur, role, etablissement, cles) {
+    const referentiel = new Set(tx.lire('referentiel_autorisations_etablissement').map((ligne) => ligne.cle));
+    cles.forEach((cle) => {
+      if (!referentiel.has(cle)) {
+        throw new ErreurTechnique(`case inconnue : ${cle}`, { motif: 'saisie' });
+      }
+    });
+    if (role === 'responsable' && cles.length > 0 && auteur.role_societe !== 'proprietaire') {
+      throw new RefusAutorisation({ autorisation: 'proprietaire' });
+    }
+    if (C.roleDans(tx, auteur, etablissement.id) === 'responsable') {
+      const permises = casesDuResponsable(tx, auteur, etablissement.id);
+      if (cles.some((cle) => !permises.includes(cle))) {
+        throw O.refus('refus.autorisations.au_dela_des_siennes');
+      }
     }
   }
 
@@ -14470,22 +14625,17 @@ __base.definir('outils', (() => {
       } else {
         exigerProprietaireOuResponsable(tx, auteur, etablissement.id);
       }
-      return { role, etablissement };
+      const cases = donnees.autorisations === undefined ? D.modele(tx, role, etablissement) : O.listeDeTextes(donnees.autorisations, 'autorisations');
+      verifierLesCasesDeLAuteur(tx, auteur, role, etablissement, cases);
+      return { role, etablissement, cases };
     },
     action(tx, donnees, session, outils) {
       const auteur = outils.moi;
-      const { role, etablissement } = outils.cible;
+      const { role, etablissement, cases } = outils.cible;
       verifierLaSocieteEntreprise(tx.un('societes', auteur.societe_id), 'refus.comptes.pas_de_membre_dans_un_cabinet');
       verifierEtablissementOuvert(etablissement, 'refus.comptes.etablissement_ferme');
       const nom = O.texteObligatoire(donnees.nom, 255, 'refus.comptes.nom_obligatoire');
-      const cases = donnees.autorisations === undefined ? D.modele(tx, role, etablissement) : O.listeDeTextes(donnees.autorisations, 'autorisations');
-      verifierLesCasesDUnMembre(tx, auteur, role, etablissement, cases);
-      if (C.roleDans(tx, auteur, etablissement.id) === 'responsable') {
-        const permises = casesDuResponsable(tx, auteur, etablissement.id);
-        if (cases.some((cle) => !permises.includes(cle))) {
-          throw O.refus('refus.autorisations.au_dela_des_siennes');
-        }
-      }
+      verifierLesCasesDUnMembre(tx, role, etablissement, cases);
       const maintenant = tx.maintenant();
       const valeur = O.tirerIdentifiant(tx);
       const compte = tx.inserer('users', {
@@ -14517,17 +14667,13 @@ __base.definir('outils', (() => {
       }
       return { type: 'users', id: compte.id, identifiant: valeur, role, nom, etablissement: etablissement.uuid };
     },
-    /* Une fois la cible contrôlée comme pour une demande neuve : l'état enregistré du compte créé, tout entier lu dans
-       la portée de la session (hors de sa vue, il est introuvable, comme une donnée absente) : son identifiant (qui ne
-       change jamais), son rôle et son nom d'aujourd'hui, l'établissement de son identifiant. */
-    rejouer(tx, trace, donnees, session, outils) {
-      const compte = compteDuRejeu(outils, trace);
+    /* Une fois la cible contrôlée comme pour une demande neuve et le compte créé relu dans la portée de la session par
+       le serveur (outils.resultat) : son identifiant (qui ne change jamais), à qui peut encore le voir par cette
+       création, son rôle et son nom d'aujourd'hui, l'établissement de la demande. */
+    rejouer(trace, donnees, session, outils) {
+      const compte = outils.resultat;
       const identifiant = identifiantDuRejeu(outils, compte);
-      const etablissement = outils.lire.un('etablissements', identifiant.etablissement_id);
-      if (etablissement === null) {
-        throw new Introuvable();
-      }
-      return { type: 'users', id: compte.id, identifiant: identifiant.identifiant, role: roleDuRejeu(outils, compte), nom: compte.name, etablissement: etablissement.uuid };
+      return { type: 'users', id: compte.id, identifiant: identifiant.identifiant, role: roleDuRejeu(outils, compte), nom: compte.name, etablissement: outils.cible.etablissement.uuid };
     },
     confirmation: (resultat) => ({ cle_message: `confirmation.compte.creer.${resultat.role}`, parametres: { nom: resultat.nom, identifiant: resultat.identifiant } }),
   });
@@ -14957,10 +15103,10 @@ __base.definir('outils', (() => {
             throw new RefusAutorisation({ autorisation: 'equipe.vendeurs_observateurs' });
           }
         }
-        verifierLesCasesDUnMembre(tx, auteur, etat.role, etablissement, ajoutees);
+        verifierLesCasesDUnMembre(tx, etat.role, etablissement, ajoutees);
       } else if (etat.role === 'responsable') {
         exigerLeProprietaire(auteur);
-        verifierLesCasesDUnMembre(tx, auteur, 'responsable', tx.un('etablissements', etat.etablissementId), voulues);
+        verifierLesCasesDUnMembre(tx, 'responsable', tx.un('etablissements', etat.etablissementId), voulues);
       } else {
         exigerLeProprietaire(auteur);
         const referentiel = new Set(tx.lire('referentiel_autorisations_etablissement').map((ligne) => ligne.cle));
@@ -15122,10 +15268,10 @@ __base.definir('outils', (() => {
       });
       return { type: 'users', id: compte.id, identifiant: valeur, nom };
     },
-    /* Une fois la cible contrôlée comme pour une demande neuve : l'état enregistré de l'administrateur créé, lu dans la
-       portée de la session, son identifiant et son nom d'aujourd'hui. */
-    rejouer(tx, trace, donnees, session, outils) {
-      const compte = compteDuRejeu(outils, trace);
+    /* Une fois la cible contrôlée comme pour une demande neuve et l'administrateur créé relu dans la portée de la
+       session par le serveur (outils.resultat) : son identifiant et son nom d'aujourd'hui. */
+    rejouer(trace, donnees, session, outils) {
+      const compte = outils.resultat;
       return { type: 'users', id: compte.id, identifiant: identifiantDuRejeu(outils, compte).identifiant, nom: compte.name };
     },
     confirmation: (resultat) => ({ cle_message: 'confirmation.administrateur.creer', parametres: { nom: resultat.nom, identifiant: resultat.identifiant } }),
@@ -15745,18 +15891,27 @@ __base.definir('outils', (() => {
    5. appelle `avant` s'il existe (service simulé), dont le résultat s'ajoute aux données ;
    6. passe par la porte de l'enregistrement (persistance.js : une transaction IndexedDB qui rattrape les autres
       onglets, prépare la transaction du moteur, écrit ses changements et ne la valide qu'une fois écrits ; en mémoire
-      seule, tout de suite) ; dans la transaction du moteur : la session de nouveau, sur les tables à jour, puis
-      l'autorisation (par sa clé ou par la fonction du geste), la cible d'un geste à jeton (portée et autorisation,
-      les mêmes contrôles pour une demande neuve et pour un rejeu), le jeton (même jeton, même compte, même geste,
-      même empreinte : le résultat déjà enregistré, sans rien écrire ; sinon refus.jeton.autre_demande), l'action,
-      l'inscription du jeton (le résultat sous son nom polymorphe) ;
-   7. écrit ou efface la session, pour les seuls gestes qui la changent ;
-   8. annonce le numéro de la transaction aux autres onglets ;
-   9. rend { ok: true, resultat, rejoue, confirmation } ou { ok: false, refus: { cle_message, parametres, regle } } ;
-      le résultat, sans la session, désigne sa ligne par { type (son nom polymorphe, ou le nom de sa table quand elle
-      n'en a pas), uuid }, jamais par son id, et aucune réponse ne porte une clé « id », une clé qui finit par « _id » ni
-      une colonne secrète (cahier/2, « Désignation d'une ligne ») : le résultat se vérifie dans la transaction, qu'une
-      telle clé annule, puis la réponse entière ; une erreur du code, rendue en refus.base.structure.
+      seule, tout de suite). Dans la transaction du moteur, toute la réponse se calcule et se vérifie avant la
+      validation : la session de nouveau, sur les tables à jour, puis l'autorisation (par sa clé ou par la fonction du
+      geste) ; la cible d'un geste à jeton, qui porte tout contrôle sur l'auteur (portée, autorisations, cases qu'il
+      peut donner), les mêmes pour une demande neuve et pour un rejeu ; le jeton : même jeton, même compte, même geste,
+      même empreinte, la ligne de la trace (resultat_type, resultat_id) se relit dans la portée de la session,
+      introuvable quand l'auteur ne la voit plus, puis le rejeu rend le résultat déjà enregistré sans la transaction et
+      sans rien écrire ; un autre compte, geste ou empreinte, refus.jeton.autre_demande ; sans trace, l'action puis
+      l'inscription du jeton (le résultat sous son nom polymorphe) ; enfin le résultat publié (une ligne rejouée que
+      l'auteur ne voit pas est introuvable), la confirmation et la réponse entière, vérifiées : une clé interdite ou
+      une erreur du geste annule la transaction ;
+   7. écrit ou efface la session, pour les seuls gestes qui la changent, une fois les contrôles différés de la
+      transaction passés et avant sa validation : une écriture de la session qui échoue jette la transaction, et le
+      refus dit vrai, rien n'est écrit ; une validation qui échoue ensuite (écriture IndexedDB annulée) remet la
+      session d'avant ;
+   8. une fois la transaction validée, annonce son numéro aux autres onglets ; une erreur de l'annonce va à la
+      console : rien d'après la validation ne change un succès en refus ;
+   9. rend la réponse calculée à l'étape 6, { ok: true, resultat, rejoue, confirmation }, ou { ok: false, refus: {
+      cle_message, parametres, regle } } ; le résultat, sans la session, désigne sa ligne par { type (son nom
+      polymorphe, ou le nom de sa table quand elle n'en a pas), uuid }, jamais par son id, et aucune réponse ne porte
+      une clé « id », une clé qui finit par « _id » ni une colonne secrète (cahier/2, « Désignation d'une ligne ») ;
+      une erreur du code, rendue en refus.base.structure.
 
    Chaque refus passe par le catalogue des messages, en français : refus d'une règle de la base (refus.<table>.<règle>),
    refus d'une action (refus.<domaine>.<motif>), autorisation manquante (refus.autorisation, avec le libellé de
@@ -15779,9 +15934,13 @@ const serveur = (() => {
   const PORTE_EN_MEMOIRE = Object.freeze({
     mode: 'memoire',
     ecrire(preparer) {
-      const preparee = preparer(__base.moteur());
-      preparee.valider();
-      return Promise.resolve({ resultat: preparee.resultat, changements: preparee.changements, n: null });
+      try {
+        const preparee = preparer(__base.moteur());
+        preparee.valider();
+        return Promise.resolve({ resultat: preparee.resultat, changements: preparee.changements, n: null });
+      } catch (erreur) {
+        return Promise.reject(erreur);
+      }
     },
     rattraper() {
       return Promise.resolve(null);
@@ -15826,8 +15985,18 @@ const serveur = (() => {
     }
   }
 
+  /** Consigne à la console sans jamais lever : une console défaillante ne change aucune réponse. */
+  function consignerSansLever(texte, detail) {
+    try {
+      consigner(texte, detail);
+      return true;
+    } catch (erreur) {
+      return false;
+    }
+  }
+
   function structure(detail) {
-    consigner('PILIQI (démonstration) : refus.base.structure', detail);
+    consignerSansLever('PILIQI (démonstration) : refus.base.structure', detail);
     return Object.freeze({ cle_message: 'refus.base.structure', parametres: Object.freeze({}), regle: null });
   }
 
@@ -15877,17 +16046,53 @@ const serveur = (() => {
   }
 
   /**
-   * Le corps de la transaction du moteur : la session et l'autorisation de nouveau sur les tables à jour, le jeton,
-   * l'action, l'inscription du jeton. Rend { resultat, rejoue }.
+   * Les lignes d'une table que la demande de la trace a créées : celles qui gardent son jeton et son empreinte
+   * (jeton_de_creation, empreinte_de_creation), dans la portée de son jeton. Seul le rejeu les lit, pour l'auteur même
+   * de la demande (la trace porte son compte), et seulement dans une table qui garde ces deux colonnes.
    */
-  function executer(tx, definition, geste, donnees, empreinte, jeton) {
+  function ecritsParLaDemande(tx, portee, trace, table) {
+    const definition = SCHEMA.tables[table];
+    const colonnes = definition === undefined ? {} : definition.colonnes;
+    if (colonnes.jeton_de_creation === undefined || colonnes.empreinte_de_creation === undefined || colonnes[portee.colonne] === undefined) {
+      throw new ErreurTechnique(`${table} ne garde pas le jeton de la demande qui a créé ses lignes`, { motif: 'jeton' });
+    }
+    return Object.freeze(tx.lire(table, (ligne) => ligne[portee.colonne] === portee.valeur
+      && ligne.jeton_de_creation === trace.jeton && ligne.empreinte_de_creation === trace.empreinte_demande));
+  }
+
+  /**
+   * Le rejeu d'une demande déjà traitée : la ligne de la trace (resultat_type, resultat_id) se relit dans la portée de
+   * la session, et l'auteur qui ne la voit plus reçoit Introuvable, la réponse d'une donnée absente, sans rien d'elle.
+   * Le rejeu du geste ne reçoit pas la transaction : seulement ses lectures dans la portée (outils.lire), la ligne
+   * relue (outils.resultat) et les lignes que cette demande a créées (outils.ecritsParLaDemande).
+   */
+  function rejouer(tx, definition, portee, trace, donnees, session, outils) {
+    const table = __base.polymorphes.tableDe(trace.resultat_type);
+    const ligne = table === null || trace.resultat_id === null ? null : outils.lire.un(table, trace.resultat_id);
+    if (ligne === null) {
+      throw new Introuvable();
+    }
+    return definition.rejouer(trace, donnees, session, Object.freeze({
+      ...outils,
+      resultat: ligne,
+      ecritsParLaDemande: (nom) => ecritsParLaDemande(tx, portee, trace, nom),
+    }));
+  }
+
+  /**
+   * Le corps de la transaction du moteur : la session et l'autorisation de nouveau sur les tables à jour, la cible, le
+   * jeton, l'action ou le rejeu, l'inscription du jeton, puis la réponse entière, confirmation comprise, vérifiée avant
+   * la validation. Rend { reponse, session } : la session, que seule la plume écrit, ne sort pas dans la réponse.
+   */
+  function executer(tx, definition, geste, demande) {
+    const { donnees, completes, empreinte, jeton } = demande;
     const brute = plume.brute();
     const session = brute === null ? __base.sessions.PUBLIQUE : (__base.sessions.valider(tx, brute) || __base.sessions.PUBLIQUE);
     verifierLEspace(definition, session);
     if (typeof definition.autorisation === 'string') {
       verifierLAutorisation(tx, session, definition.autorisation);
     } else if (typeof definition.autorisation === 'function') {
-      const manquante = definition.autorisation(session, donnees, tx);
+      const manquante = definition.autorisation(session, completes, tx);
       if (manquante !== null) {
         throw new RefusAutorisation({ autorisation: manquante });
       }
@@ -15898,34 +16103,41 @@ const serveur = (() => {
       empreinte,
       jeton,
     };
-    const cible = definition.cible === null ? null : definition.cible(tx, donnees, session, Object.freeze({ ...base, cible: null }));
+    const cible = definition.cible === null ? null : definition.cible(tx, completes, session, Object.freeze({ ...base, cible: null }));
     const outils = Object.freeze({ ...base, cible });
-    let trace = null;
-    if (definition.jeton !== null) {
-      const portee = porteeDuJeton(definition, session);
-      trace = portee;
-      const deja = tx.lire(portee.table, (ligne) => ligne[portee.colonne] === portee.valeur && ligne.jeton === jeton)[0] || null;
-      if (deja !== null) {
-        if (deja.empreinte_demande !== empreinte || deja.user_id !== session.user_id || deja.action !== geste) {
-          throw new RefusMetier({ cle_message: 'refus.jeton.autre_demande' });
-        }
-        return { resultat: publier(tx, geste, definition.rejouer(tx, deja, donnees, session, outils)), rejoue: true };
+    const portee = definition.jeton === null ? null : porteeDuJeton(definition, session);
+    const deja = portee === null ? null : (tx.lire(portee.table, (ligne) => ligne[portee.colonne] === portee.valeur && ligne.jeton === jeton)[0] || null);
+    let resultat;
+    if (deja !== null) {
+      if (deja.empreinte_demande !== empreinte || deja.user_id !== session.user_id || deja.action !== geste) {
+        throw new RefusMetier({ cle_message: 'refus.jeton.autre_demande' });
+      }
+      resultat = rejouer(tx, definition, portee, deja, completes, session, outils);
+    } else {
+      resultat = definition.action(tx, completes, session, outils);
+      if (portee !== null) {
+        tx.inserer(portee.table, {
+          [portee.colonne]: portee.valeur,
+          jeton,
+          action: geste,
+          user_id: session.user_id,
+          empreinte_demande: empreinte,
+          resultat_type: __base.polymorphes.nomDe(resultat.type),
+          resultat_id: resultat.id,
+          created_at: tx.maintenant(),
+        });
       }
     }
-    const resultat = definition.action(tx, donnees, session, outils);
-    if (trace !== null) {
-      tx.inserer(trace.table, {
-        [trace.colonne]: trace.valeur,
-        jeton,
-        action: geste,
-        user_id: session.user_id,
-        empreinte_demande: empreinte,
-        resultat_type: __base.polymorphes.nomDe(resultat.type),
-        resultat_id: resultat.id,
-        created_at: tx.maintenant(),
-      });
-    }
-    return { resultat: publier(tx, geste, resultat), rejoue: false };
+    const publication = publier(tx, geste, resultat, deja === null ? null : outils.lire);
+    const confirmation = definition.confirmation === null ? null : definition.confirmation(publication.publie, donnees);
+    const reponse = Object.freeze({
+      ok: true,
+      resultat: publication.publie,
+      rejoue: deja !== null,
+      confirmation: confirmation === null ? null : Object.freeze(confirmation),
+    });
+    __base.sortie.verifier(reponse, 'réponse du serveur');
+    return Object.freeze({ reponse, session: publication.session });
   }
 
   /** Le type d'une table dans une réponse : son nom polymorphe (cahier/2), ou son nom quand elle n'en a pas. */
@@ -15936,8 +16148,9 @@ const serveur = (() => {
   /**
    * Le résultat d'une action tel que la réponse le porte, vérifié dans la transaction (une clé interdite annule tout) :
    * { type (table), id, ... } devient { type (typePublic), uuid, ... } ; la session, que seule la plume lit, reste à part.
+   * Au rejeu, la ligne rendue se lit dans la portée de la session : une ligne que l'auteur ne voit pas est introuvable.
    */
-  function publier(tx, geste, resultat) {
+  function publier(tx, geste, resultat, lecteurDuRejeu) {
     if (resultat === null || typeof resultat !== 'object' || Array.isArray(resultat) || typeof resultat.type !== 'string' || resultat.id === undefined) {
       throw new ErreurTechnique(`${geste} : l'action rend un objet { type, id, ... }`, { motif: 'gestes' });
     }
@@ -15947,17 +16160,33 @@ const serveur = (() => {
     if (ligne === null) {
       throw new ErreurTechnique(`${geste} : le résultat ${type} n'a pas d'uuid`, { motif: 'gestes' });
     }
+    if (lecteurDuRejeu !== null && lecteurDuRejeu.un(type, id) === null) {
+      throw new Introuvable();
+    }
     const publie = Object.freeze({ type: typePublic(type), uuid: ligne[colonne], ...autres });
     __base.sortie.verifier(publie, `résultat de ${geste}`);
     return { publie, session: session === undefined ? null : session };
   }
 
-  /** La réponse, vérifiée : aucune clé interdite (id, *_id, colonne secrète) n'en sort ; sinon refus.base.structure. */
-  function reponse(valeur) {
+  /** Le refus, vérifié : aucune clé interdite (id, *_id, colonne secrète) n'en sort ; sinon refus.base.structure. */
+  function reponseDeRefus(erreur) {
+    const valeur = { ok: false, refus: refusDe(erreur) };
     try {
       return Object.freeze(__base.sortie.verifier(valeur, 'réponse du serveur'));
+    } catch (autre) {
+      return Object.freeze({ ok: false, refus: structure({ message: autre && autre.message }) });
+    }
+  }
+
+  /** Annonce une transaction validée aux autres onglets ; une erreur de l'annonce va à la console, jamais à la réponse. */
+  function annoncer(n) {
+    if (n === null || annonce === null) {
+      return;
+    }
+    try {
+      annonce(n);
     } catch (erreur) {
-      return Object.freeze({ ok: false, refus: structure({ message: erreur && erreur.message }) });
+      consignerSansLever('PILIQI (démonstration) : annonce impossible aux autres onglets', { message: erreur && erreur.message });
     }
   }
 
@@ -15990,26 +16219,32 @@ const serveur = (() => {
         const ajout = await definition.avant(donnees, session);
         completes = Object.freeze({ ...donnees, ...(ajout || {}) });
       }
-      let sortie = null;
-      const ecrit = await porte.ecrire((moteur) => moteur.preparer((tx) => {
-        sortie = executer(tx, definition, geste, completes, empreinte, jeton);
-        return sortie.resultat;
-      }));
-      const { publie, session: nouvelleSession } = sortie.resultat;
-      if (definition.session) {
-        if (nouvelleSession === null) {
-          plume.effacer();
-        } else {
-          plume.ecrire(nouvelleSession);
+      const demande = Object.freeze({ donnees, completes, empreinte, jeton });
+      let restaurer = null;
+      let ecrit;
+      try {
+        ecrit = await porte.ecrire((moteur) => {
+          const preparee = moteur.preparer((tx) => executer(tx, definition, geste, demande));
+          if (definition.session) {
+            try {
+              restaurer = plume.remplacer(preparee.resultat.session);
+            } catch (erreur) {
+              preparee.jeter();
+              throw erreur;
+            }
+          }
+          return preparee;
+        });
+      } catch (erreur) {
+        if (restaurer !== null) {
+          restaurer();
         }
+        throw erreur;
       }
-      if (ecrit.n !== null && annonce !== null) {
-        annonce(ecrit.n);
-      }
-      const confirmation = definition.confirmation === null ? null : definition.confirmation(publie, donnees);
-      return reponse({ ok: true, resultat: publie, rejoue: sortie.rejoue, confirmation: confirmation === null ? null : Object.freeze(confirmation) });
+      annoncer(ecrit.n);
+      return ecrit.resultat.reponse;
     } catch (erreur) {
-      return reponse({ ok: false, refus: refusDe(erreur) });
+      return reponseDeRefus(erreur);
     }
   }
 
@@ -16027,7 +16262,7 @@ const serveur = (() => {
       try {
         return await porte.rattraper();
       } catch (erreur) {
-        consigner('PILIQI (démonstration) : rattrapage impossible', { message: erreur && erreur.message });
+        consignerSansLever('PILIQI (démonstration) : rattrapage impossible', { message: erreur && erreur.message });
         return null;
       }
     });
@@ -16822,8 +17057,6 @@ const Onglets = (() => {
   return Object.freeze({ brancher, annoncer, ecouter, rattraper, erreur });
 })();
 
-</script>
-<script>
 /* Les données fictives de la maquette (plan, 1.15) : chaque module écrit demo/fictif/<module>.js, qui déclare un
    générateur par FICTIF.ajouter('m01', (jourAncre, graine, deja, outils) => ({ table: [lignes, …], … })). Les
    générateurs se jouent dans l'ordre des modules ; chacun rend les lignes de ses tables en ordre de dépendance (parent
@@ -17533,8 +17766,7 @@ FICTIF.ajouter('m01', (jourAncre, graine, deja, outils) => {
   return lignes;
 });
 
-</script>
-<script>
+GESTES.sceller();
 /* Ce qui n'existe que pour la démonstration (plan, 1.2 ; demonstration.md) : le démarrage de la base dans le navigateur,
    le bandeau d'état, la liste des comptes de « Qui regarde » et, en mode test, l'accès des tests (window.__piliqi).
 
@@ -17611,7 +17843,9 @@ const Demonstration = (() => {
 
   /**
    * Les comptes que « Qui regarde » propose : tous les comptes fictifs, avec leur société et leurs établissements,
-   * chacun désigné par son uuid, jamais par son id (isolation-et-lectures.md).
+   * chacun désigné par son uuid, jamais par son id (isolation-et-lectures.md). Le sélecteur ne lit de chaque compte que
+   * ce qu'il affiche (uuid, nom, rôle, statut, société, raison sociale, type de société, codes des établissements) :
+   * jamais son identifiant ni l'état de son mot de passe (demonstration.md).
    */
   function comptes() {
     if (!__base.estOuverte()) {
@@ -17620,7 +17854,6 @@ const Demonstration = (() => {
     const moteur = __base.moteur();
     const societes = new Map(moteur.lignes('societes').map((societe) => [societe.id, societe]));
     const etablissements = new Map(moteur.lignes('etablissements').map((etablissement) => [etablissement.id, etablissement]));
-    const identifiants = new Map(moteur.lignes('identifiants').map((identifiant) => [identifiant.user_id, identifiant]));
     const affectations = moteur.lignes('affectations');
     return Object.freeze(moteur.lignes('users').map((compte) => {
       const societe = societes.get(compte.societe_id);
@@ -17635,9 +17868,7 @@ const Demonstration = (() => {
         societe: societe.uuid,
         raison_sociale: societe.raison_sociale,
         type_societe: societe.type_activite,
-        identifiant: identifiants.has(compte.id) ? identifiants.get(compte.id).identifiant : null,
         etablissements: Object.freeze(codes),
-        mot_de_passe_est_l_identifiant: compte.mot_de_passe_est_l_identifiant,
       });
     }));
   }
@@ -17751,6 +17982,9 @@ if (typeof window !== 'undefined') {
   Demonstration.demarrer(window);
 }
 
+const HORLOGE_DES_ECRANS = Object.freeze({ maintenant: Horloge.maintenant, jourUtc: Horloge.jourUtc, avancer: Horloge.avancer });
+return Object.freeze({ ErreurTechnique, RefusBase, RefusMetier, RefusAutorisation, Introuvable, GESTES, serveur, Lire, LP, Autorisations, Session, Messages, Demonstration, Horloge: HORLOGE_DES_ECRANS });
+})();
 </script>
 <script>
 'use strict';
@@ -18584,7 +18818,8 @@ function renderPal(q) {
      que l'affichage.
    Un écouteur d'événement de la page se branche par ecouter(cible, evenement, gestionnaire, options), jamais par
    addEventListener : le gestionnaire est marqué (affichage, ecrit, reprendreLaMarque ou aiguillage), sinon la page ne
-   démarre pas ; C9 le vérifie aussi dans les sources.
+   démarre pas ; C9 le vérifie aussi dans les sources. La cible est un élément, ou 'fenetre' pour la fenêtre de la
+   page, qu'un écran ne nomme jamais comme une valeur (C7).
    La marque d'une fonction se lit par marqueDe(corps) : { mode, geste }. Une fonction marquée autrement une seconde
    fois, une marque sur autre chose qu'une fonction et un geste absent du catalogue sont des ErreurTechnique : la page
    ne démarre pas sur un registre mal marqué. outils/verifier.py (C9) vérifie que chaque fonction des registres l'est. */
@@ -18626,6 +18861,10 @@ function ecouter(cible, evenement, gestionnaire, options) {
   if (marqueDe(gestionnaire) === null) {
     throw new ErreurTechnique(`ecouter : le gestionnaire de « ${String(evenement)} » n'est pas marqué`, { motif: 'marque' });
   }
+  if (cible === 'fenetre') {
+    addEventListener(evenement, gestionnaire, options);
+    return;
+  }
   cible.addEventListener(evenement, gestionnaire, options);
 }
 
@@ -18640,7 +18879,7 @@ A.bulle = affichage((ds, el) => {
   if (r.bottom + 6 + p.offsetHeight > window.innerHeight - 8) p.style.top = Math.max(8, r.top - 6 - p.offsetHeight) + 'px';
   /* elle se ferme quand la page défile vraiment (le « i » bouge), pas sur le défilement qui l'amène à l'écran */
   const haut = r.top, surDefil = affichage(() => { if (p.dataset.de !== cle || !el.isConnected || Math.abs(el.getBoundingClientRect().top - haut) > 4) { removeEventListener('scroll', surDefil, true); if (p.dataset.de === cle) closePop(); } });
-  ecouter(window, 'scroll', surDefil, true);
+  ecouter('fenetre', 'scroll', surDefil, true);
 });
 A.go = affichage(ds => go(JSON.parse(ds.r)));
 A.as = ecrit('transition.per', ds => {
@@ -22009,7 +22248,7 @@ const normTx = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toL
 const NLIST = () => Object.keys(S.newd || {});
 function regNew() { S.newd = S.newd || {}; S.onb = S.onb || {}; for (const [k, v] of Object.entries(S.newd)) { if (!DOS[k] || !DOS[k].onb) DOS[k] = v; if (!S.onb[k]) S.onb[k] = { mand: {} }; if (!S.L[k]) S.L[k] = { st: 'autonome', sh: {} }; } }
 /* enregistre aussitôt l'état quand la page se ferme ou se recharge (l'enregistrement normal est différé) */
-ecouter(window, 'pagehide', ecrit('transition.tout', () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* stockage indisponible */ } }));
+ecouter('fenetre', 'pagehide', ecrit('transition.tout', () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* stockage indisponible */ } }));
 const tvaRes = (tva, ca) => tva === 'auto' ? (ca > 100000000 ? 'M' : 'T') : tva;
 /* franchise en base : 85 000 € (ventes) ou 37 500 € (prestations de services, professions libérales, location) */
 const frLim = ty => ['is', 'shop', 'ei'].includes(ty) ? 8500000 : 3750000;
@@ -29821,7 +30060,7 @@ function cptJournaux(d, F) {
 let CPT_DL = null, CPT_DL_ETAT = 'inconnu';
 function cptDownloads() {
   if (CPT_DL) return CPT_DL;
-  const c = typeof window !== 'undefined' ? window.claude : null;
+  const c = window.claude === undefined ? null : window.claude;
   if (!c || typeof c.use !== 'function') { CPT_DL_ETAT = 'local'; return (CPT_DL = Promise.resolve(null)); }
   CPT_DL = Promise.resolve(c.use('downloads')).catch(() => null).then(dl => {
     CPT_DL_ETAT = dl ? 'ok' : 'absent';
@@ -30633,7 +30872,7 @@ function marquerDebordements() {
 let debPrevu = false;
 const prevoirDebordements = affichage(() => { if (debPrevu) return; debPrevu = true; requestAnimationFrame(() => { debPrevu = false; marquerDebordements(); }); });
 new MutationObserver(prevoirDebordements).observe(document.body, { childList: true, subtree: true });
-ecouter(window, 'resize', prevoirDebordements);
+ecouter('fenetre', 'resize', prevoirDebordements);
 (function init() {
   try { const t = localStorage.getItem(TKEY); if (t === 'dark' || t === 'light') document.documentElement.dataset.theme = t; } catch (e) { /* ignoré */ }
   S = load() || initState();

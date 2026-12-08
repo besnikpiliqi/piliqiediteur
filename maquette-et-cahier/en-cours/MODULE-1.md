@@ -75,7 +75,126 @@ Revues du socle : `revue-module-1/rapport.md` (I1 à I5, m1 à m5) et `revue-mod
 - Tranché par le coordinateur (08/12/2026) : le rejeu d'une demande dont le résultat est sorti de la vue de son auteur, alors que les contrôles de la demande neuve passent, répond comme une donnée absente, sans rien en rendre (`paiements-et-avoirs.md`, « Demandes répétées », dépôt principal, commit 2a0e1e9e) ; la maquette le fait déjà.
 - `etablissement.suspendre` est placé au module 2, avec les gestes de l'éditeur (accepté par le coordinateur).
 
+### Second contrôle (08/12/2026)
+
+Les points laissés ouverts par le second contrôle de l'isolation (`second-controle/rapport.md`). Pour le rejeu, cette section remplace ce que disent plus haut F1 (`rejouer(tx, trace, …)`, devenu `rejouer(trace, donnees, session, outils)`) et les mutations (`compteDuRejeu`, supprimée : le serveur relit lui-même la ligne de la trace).
+
+- [x] F1-a, rejeu d'une création de compte : il rend l'identifiant à qui pourrait encore le voir par cette création, sans rien écrire. Le propriétaire et le responsable (pour un vendeur ou un observateur de son établissement) le relisent par `outils.lire`. L'administrateur qui l'a créé, qui ne lit que son propre identifiant, le relit par `outils.ecritsParLaDemande('identifiants')`, les lignes qui gardent le jeton et l'empreinte de sa demande, tant que le compte reste dans sa portée. Sinon, `Introuvable` (`base/serveur.js`, `base/gestes/m01.js` `identifiantDuRejeu`). Tests (`jetons.test.js`) :
+  - « rejeu sans changement, pour chaque type d'auteur » : P@societe, P@A1, AT@societe, AT@A2, AS@societe, AS@A1 et R@A1 reçoivent deux fois le résultat enregistré, identifiant compris, sans rien écrire et sans second compte ;
+  - « l'administrateur relit au rejeu l'identifiant que sa demande a créé, et lui seul » : un autre administrateur qui lit le compte reçoit `refus.jeton.autre_demande` ;
+  - « perte de la portée » et « perte du droit » commencent par ce rejeu sans changement.
+- [x] F1-b, contrôles de l'auteur dans `cible` : dans `compte.creer`, `cible` fait aussi `verifierLesCasesDeLAuteur` (case inconnue, cases d'un responsable par le propriétaire seul, `au_dela_des_siennes`) ; `action` ne garde que `verifierLesCasesDUnMembre` (cases valables dans l'établissement et pour le rôle). `administrateur.creer` contrôlait déjà dans `cible` tout ce qui porte sur l'auteur (le propriétaire seul, la portée saisie) ; ses autres contrôles portent sur les données. La règle est écrite au plan 1.9 (« Ce que contrôle la cible, ce que reçoit le rejeu ») et dans l'en-tête de `base/gestes.js`. Test : le scénario « responsable privé d'une case qu'il a donnée » (sonde s02) du test générique de `jetons.test.js`.
+- [x] F1-c, le cadre du serveur au rejeu (`base/serveur.js`, `base/gestes.js`) :
+  - `rejouer(trace, donnees, session, outils)` ne reçoit plus la transaction, et le catalogue refuse un `rejouer` de plus de quatre paramètres ;
+  - le serveur relit la ligne de la trace par `outils.lire` avant `rejouer` (`Introuvable` sinon), puis la ligne que `rejouer` rend (`publier`) ;
+  - `rejouer` reçoit `outils.resultat` et `outils.ecritsParLaDemande` ;
+  - aucun fichier des gestes (`base/gestes.js`, `base/gestes/*.js`) ne nomme le moteur, même par `__base.moteur()` (C7, `outils/verifier.py`) : la cible et l'action lisent par `tx`, le rejeu par ses outils, et le moteur ne s'ouvre par aucun autre chemin.
+
+  Tests (`jetons.test.js`, et `verifier.test.js` pour C7) :
+  - le test générique : pour chaque geste à jeton du catalogue, un scénario par changement de son auteur, et un test qui échoue quand un geste à jeton n'en a pas. Pour `compte.creer` : responsable retiré, suspendu, devenu vendeur ou privé d'une case ; administrateur d'une sélection retiré, suspendu ou sorti de l'établissement ; administrateur de tous les établissements privé du droit de nommer. Pour `administrateur.creer` : le propriétaire qui répète depuis le panneau d'un établissement, avec un test qui montre qu'il ne se retire, ne se suspend ni ne perd sa portée ;
+  - le geste d'essai de s10, dont la cible ne contrôle rien, reçoit `page.introuvable` ;
+  - le rejeu ne reçoit jamais la ligne d'une trace que l'auteur ne lit plus, même quand il rend une autre ligne, lisible ;
+  - une autre ligne, invisible, rendue par le rejeu est introuvable ;
+  - la cible se contrôle au rejeu même quand le résultat reste lisible ;
+  - ce que reçoit le rejeu (quatre paramètres, outils gelés), et `ecritsParLaDemande` sur une table sans jeton de création ;
+  - `ecritsParLaDemande` ne rend ni la ligne d'une autre demande faite avec le même jeton dans une autre portée, ni celle de la même demande faite avec le même jeton dans une autre société (même jeton, même empreinte) ;
+  - C7 : un fichier des gestes qui nomme `moteur`, même par `__base.moteur()` ou par une déstructuration de `__base`, échoue à sa ligne ; `tx.lire` et `__base.droits` passent.
+
+  Les lectures de R2 et de R5 sont retirées : le compte et l'établissement de la demande viennent de `outils.resultat` et de `outils.cible`. R4, le rôle d'aujourd'hui que le rejeu lit dans la portée, est tué par la règle C7 des fichiers des gestes.
+- [x] F4, la base fermée (`build.py`, `base/gestes.js`, `outils/verifier.py`) :
+  - la page construite enferme toute la base dans une seule fermeture et ne rend globaux que les noms publics : ErreurTechnique, RefusBase, RefusMetier, RefusAutorisation, Introuvable, GESTES, serveur, Lire, LP, Autorisations, Session, Messages, Demonstration et une façade de l'Horloge (`maintenant`, `jourUtc`, `avancer`) ;
+  - seul `window.__piliqi` en sort, en mode test de la page de travail ;
+  - le catalogue `GESTES` se scelle une fois les fichiers chargés (`GESTES.sceller()`, motif `gestes_scelles`), et le catalogue comme chaque définition sont gelés ;
+  - C7 refuse les contournements de la sonde s08 : alias et déstructuration de `Demonstration` et de `GESTES`, code fait d'un texte (`Function(`, `eval(`, `constructor`, `setTimeout` ou `setInterval` d'un texte), accès calculé (`self[`, `Reflect.`, `defaultView`) et la fenêtre prise comme une valeur (`window`, `globalThis`, `self`, `top`, `parent`, `frames`, `opener`).
+
+  Tests :
+  - `verifier.test.js` : un échec par contournement de s08 et par nom interdit atteint par un membre de la fenêtre (`window.Demonstration.comptes()`, `self.GESTES.declarer`), et un écran propre qui passe (`window.innerWidth`, `Demonstration.etat()`, `GESTES.definition`, `setTimeout` d'une fonction) ;
+  - `serveur.test.js` : un geste déclaré après le chargement lève (`gestes_scelles`), et ni le catalogue ni une définition ne se changent ;
+  - `tests/publique.js`, dans les deux pages, avec et sans `?test=1` :
+    - aucun nom interne n'est global ;
+    - le catalogue est scellé ;
+    - la console ne remplace ni la cible d'un geste ni le catalogue, et `compte.creer` refuse encore à un membre (`refus.autorisation`) ;
+    - l'Horloge n'ouvre que sa façade.
+- [x] N1, `est_etablissement_principal` : la colonne est déclarée « vue de la société » dans `cahier/2` (`vue_de_la_societe: true` dans `schema.js`). `Lire` et LP-01 ne la rendent qu'au propriétaire et à l'administrateur de tous les établissements ; tout autre compte lit la même valeur vide (`base/lire.js`). Revue des autres colonnes du module 1 : aucun refus ne dépend de `est_etablissement_principal`. Elles restent lisibles parce que :
+  - le propriétaire choisit `code`, qui n'est tiré d'aucune suite ;
+  - le SIRET et son NIC sont publics au répertoire Sirene et s'impriment sur chaque document ;
+  - l'adresse du siège est une mention légale ;
+  - une affectation d'un administrateur de tous les établissements (établissement vide) dit « tous », jamais combien.
+
+  Test : « LP-01 et Lire : est_etablissement_principal ne sort qu'au propriétaire et à l'administrateur de tous les établissements » (`lectures-permises.test.js`).
+- [x] N2, rien après la validation ne change un succès en refus (`base/serveur.js`, plan 1.9, étapes 6 à 9) :
+  - la confirmation se calcule et toute la réponse se vérifie (`__base.sortie.verifier`) dans `executer`, avant la validation ;
+  - la plume écrit la session avant la validation et remet la session d'avant si la validation échoue ;
+  - `annoncer` est enfermée dans un try/catch.
+
+  Tests (`serveur.test.js`, « Rien après la validation ») :
+  - les trois scénarios de s03 : une confirmation qui porterait un id ou qui lève, un stockage de session qui refuse d'écrire, une annonce qui lève ;
+  - une validation qui échoue après l'écriture de la session, sur une porte d'essai puis sur la page publique ;
+  - IndexedDB plein (`refus.base.quota`) : rien n'est écrit et la session d'avant revient.
+- [x] N3, références dans une colonne json :
+  - `cahier/2` déclare chacune (« Références json » : chemin, liste ou valeur, table visée), et `generer_schema.py` les écrit dans `schema.js` (`references`). Une référence vers une table absente, ou vers une table sans uuid, arrête la génération ;
+  - `Lire` projette une référence comme une colonne : l'uuid pour qui voit la ligne visée, vide sinon. Une liste ne garde que les lignes visibles, sans dire combien manquent, et « tous » reste ;
+  - LP-16 rend `{ destinataire: 'proprietaire' }`, jamais l'uuid du compte (`base/lectures-permises.js`, `cahier/2`, table `notifications`).
+
+  Tests :
+  - `isolation.test.js` : `avant_la_nomination.nomme_par` ; une liste d'uuid ; aucune valeur json, écrite par un geste ou par les données fictives, ne porte un uuid sous une clé non déclarée ; le générateur, dont une référence vers une table absente ou sans uuid arrête la génération ;
+  - `lectures-permises.test.js` : les tests LP-16.
+- [x] N4, `Demonstration.comptes()` ne rend que ce que « Qui regarde » affiche : uuid, nom, rôle, statut, société, raison sociale, type de société et codes des établissements, jamais l'identifiant ni l'état du mot de passe (`demo/demonstration.js`). Test : `tests/publique.js`, dans les deux pages.
+- [x] Documents :
+  - `cahier/2` : références json, vue de la société, destinataire de LP-16 ;
+  - `PLAN-BASE-DANS-LE-NAVIGATEUR.md` :
+    - 1.2 : `GESTES` et son scellement, une seule fermeture ;
+    - 1.6 : projection des références json et de la vue de la société, champs de `Demonstration.comptes()`, gestes qui ne lisent le moteur que par `tx` et par leurs outils ;
+    - 1.7 : LP-01 et LP-16 ;
+    - 1.9 : signature de `rejouer`, ce que contrôle la cible et ce que reçoit le rejeu (les trois filtres de `ecritsParLaDemande` compris), étapes 6 à 9, et la règle « Après la validation, aucune étape ne change un succès en refus » ;
+    - 1.16 : C7, fichiers des gestes compris ;
+    - lectures permises du module 1 ;
+  - cette section.
+- [x] Preuves :
+  - sondes du second contrôle, relancées sur ce travail :
+    - telles quelles, 0 écart : s01, s02, s04, s05, s06, s07, s09, s11 et s13 ;
+    - s00, s14b et s14c, qui ne comptent pas d'écarts : sorties conformes ;
+    - s08 : C7 voit ses quatorze essais interdits, et `Lire.ici` passe ;
+    - copies adaptées, hors du dépôt, 0 écart : s03, s10 et s14 (geste d'essai déclaré avant le scellement, `rejouer(trace, …)`), s12 (attend `principal` vide, la règle N1) ;
+  - mutations, en trois passes, chacune sur une copie jetable (`git worktree add --detach`, retirée ensuite) : 55 mutants, 53 tués, 2 survivants équivalents.
+    - Première passe : 49 mutants, 41 tués, 8 survivants.
+    - Seconde passe, après les tests écrits pour quatre de ces survivants :
+      - F1c-1 (la ligne de la trace relue sans la portée), tuée par « le rejeu ne reçoit jamais la ligne d'une trace que l'auteur ne lit plus… » ;
+      - F1c-6 et F1c-7 (`ecritsParLaDemande` sans l'empreinte ou sans la portée du jeton), tuées par le test des lignes écrites par la demande ;
+      - C7 (`Demonstration.comptes` atteint par `window.`), tuée par `verifier.test.js` ;
+      - trois mutants nouveaux, tués : une référence json vers une table absente, ou vers une table sans uuid, qui passe le générateur ; `GESTES.declarer` atteint par `self.` ;
+      - F4-4 et F4-5, relancées sous la suite Node, aussi tuées, par le test du scellement de `serveur.test.js`.
+    - Troisième passe, après la règle C7 des fichiers des gestes :
+      - F1a-2 (l'identifiant relu par l'administrateur sans `ecritsParLaDemande`) et R4 (le rôle lu sans la portée), tuées par `verifier.test.js` (« la maquette elle-même passe ») ; R4 l'est aussi par `build.py`, qui refuse la page. R3, déjà tuée, l'est aussi ;
+      - trois mutants nouveaux de la règle, tués : la règle retirée, `__base.moteur` permis, `base/gestes/*.js` non contrôlés.
+
+    Survivants équivalents :
+    - R5, l'établissement rendu tiré de la demande : la lecture est retirée, et l'établissement vient de `outils.cible`, que la cible a trouvé par cet uuid de la demande, dans la portée. Le mutant rend la même valeur ;
+    - N3-5, la garde de l'enveloppe de LP-16 : le corps ne rend que le propriétaire et `__base.lp` est gelé. La garde dira l'erreur du code le jour où un module ajoutera un destinataire ;
+  - les deux pages reconstruites ; `tests/publique.js` : 43 vérifications, aucun échec ;
+  - tests Node : 2389 au départ, 2420 après, tous verts ;
+  - tests changés, chacun avec la règle qui impose le changement :
+    - `charger.js` et `plateau.js` : `avantLeScellement`, pour qu'un test déclare ses gestes d'essai avant le scellement (F4) ;
+    - `serveur.test.js` :
+      - `AVEC_JETON` : `rejouer(trace)` (F1-c) ;
+      - `pageDEssai` (F4) ;
+      - « chaque refus d'une action passe par le catalogue… » et « avant refuse : rien d'écrit… » déclarent leurs gestes d'essai par `pageDEssai`, avant le scellement (F4), sans changer leurs assertions ;
+    - `jetons.test.js` :
+      - « rejeu après la perte de la portée… » et « rejeu après la perte du droit… » commencent par un rejeu sans changement (F1-a) ;
+      - ces deux tests et « rejeu pendant la suspension de l'auteur… » passent le geste à `rejeuCommeNeuve`, devenu commun au test générique ;
+      - « un geste à jeton déclare cible et rejouer… » déclare ses gestes avant le scellement et refuse aussi un `rejouer` qui prend la transaction (F4, F1-c) ;
+      - « un jeton d'établissement ne se déclare que dans le panneau d'un établissement » déclare avant le scellement, avec la même assertion (F4) ;
+      - `pageAvecUnGesteDEtablissement` : déclaration avant le scellement, `rejouer(trace)` (F4, F1-c) ;
+    - `isolation.test.js` : « lectures : ${type} » attend, par `projectionAttendue`, la colonne « vue de la société » vide pour qui ne voit pas toute la société et les références json projetées (N1, N3) ;
+    - `lectures-permises.test.js` : « LP-16 : le propriétaire actif, son seul uuid… » (devenu « … nommé par le mot proprietaire, jamais par son uuid… ») et « LP-16 : un cabinet prévient son propriétaire » attendent `{ destinataire: 'proprietaire' }` (N3) ;
+    - `verifier.test.js` :
+      - « C7 : chaque nom interdit d'un faux app-essai.js… » compte aussi les contournements de s08 et les noms atteints par la fenêtre, avec un écran propre plus riche (F4) ;
+      - `maquetteAPart` crée les sous-dossiers, pour le faux fichier des gestes (F1-c) ;
+    - `tests/publique.js` : le champ `horloge` du résultat devient `horlogeDesTests`, avec la même assertion, pour laisser `horloge` à la façade (F4).
+
 ### Fin du module
 
 - [ ] Revue indépendante et ses corrections.
 - [ ] `cahier/6` (naissance du fichier), `cahier/3`, `cahier/5`.
+
+Questions de l'agent de la correction du second contrôle, tranchées par le coordinateur (08/12/2026) : la règle C7 qui interdit `moteur` aux fichiers des gestes est gardée ; une liste d'uuid d'une valeur json omet les uuid invisibles, sans en dire le nombre ; les contrôles de l'auteur, dans `cible`, passent avant ceux des données ; `Session` reste public, C7 interdisant aux écrans de le nommer ; les noms `top`, `parent`, `frames` et `opener` restent interdits aux écrans ; la garde de l'enveloppe de LP-16 est gardée, en défense en profondeur. Un dernier contrôle indépendant, court, suit.

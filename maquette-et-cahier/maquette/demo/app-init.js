@@ -13,7 +13,7 @@ function marquerDebordements() {
 let debPrevu = false;
 const prevoirDebordements = affichage(() => { if (debPrevu) return; debPrevu = true; requestAnimationFrame(() => { debPrevu = false; marquerDebordements(); }); });
 new MutationObserver(prevoirDebordements).observe(document.body, { childList: true, subtree: true });
-ecouter(window, 'resize', prevoirDebordements);
+ecouter('fenetre', 'resize', prevoirDebordements);
 (function init() {
   try { const t = localStorage.getItem(TKEY); if (t === 'dark' || t === 'light') document.documentElement.dataset.theme = t; } catch (e) { /* ignoré */ }
   S = load() || initState();

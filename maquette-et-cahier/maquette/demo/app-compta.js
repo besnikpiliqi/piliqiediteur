@@ -172,7 +172,7 @@ function cptJournaux(d, F) {
 let CPT_DL = null, CPT_DL_ETAT = 'inconnu';
 function cptDownloads() {
   if (CPT_DL) return CPT_DL;
-  const c = typeof window !== 'undefined' ? window.claude : null;
+  const c = window.claude === undefined ? null : window.claude;
   if (!c || typeof c.use !== 'function') { CPT_DL_ETAT = 'local'; return (CPT_DL = Promise.resolve(null)); }
   CPT_DL = Promise.resolve(c.use('downloads')).catch(() => null).then(dl => {
     CPT_DL_ETAT = dl ? 'ok' : 'absent';

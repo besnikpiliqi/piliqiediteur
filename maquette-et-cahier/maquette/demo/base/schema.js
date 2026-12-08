@@ -1,7 +1,7 @@
 /* Schéma de la base de la maquette, généré par maquette/outils/generer_schema.py depuis cahier/2-base-de-donnees.md.
    Ne pas modifier à la main : changer cahier/2, relancer le script et relire le diff (plan, 1.3 ; contrôle C1). */
 const SCHEMA = Object.freeze({
-  version: '30a8ba649ee216f00a515c232c6b2b1f0fd93fcb1f93a1eb6903345fb57966fc',
+  version: '57fcfb807ca842fe54b0ed67e4acb7e970cc12c78ec9af7f7cfddcd981550e49',
   tables: {
     actions_traitees: {
       partie: 6,
@@ -96,7 +96,7 @@ const SCHEMA = Object.freeze({
         etablissement_id: { type: 'bigint', nul: true, defaut: null },
         role: { type: 'varchar', longueur: 20, nul: true, defaut: null },
         nomme_par: { type: 'bigint', nul: true, defaut: null },
-        avant_la_nomination: { type: 'json', nul: true, defaut: null },
+        avant_la_nomination: { type: 'json', nul: true, defaut: null, references: [{ chemin: 'nomme_par', liste: false, table: 'users' }] },
         created_at: { type: 'timestamptz', nul: true, defaut: null },
         updated_at: { type: 'timestamptz', nul: true, defaut: null },
       },
@@ -2148,7 +2148,7 @@ const SCHEMA = Object.freeze({
         email: { type: 'varchar', longueur: 150, nul: true, defaut: null },
         telephone: { type: 'varchar', longueur: 30, nul: true, defaut: null },
         references_acheteur: { type: 'json', nul: true, defaut: null },
-        est_etablissement_principal: { type: 'boolean', nul: false, defaut: false },
+        est_etablissement_principal: { type: 'boolean', nul: false, defaut: false, vue_de_la_societe: true },
         statut: { type: 'varchar', longueur: 20, nul: false, defaut: 'actif' },
         motif_fermeture: { type: 'varchar', longueur: 30, nul: true, defaut: null },
         suspendu_le: { type: 'timestamptz', nul: true, defaut: null },
@@ -2892,8 +2892,8 @@ const SCHEMA = Object.freeze({
         action: { type: 'varchar', longueur: 60, nul: false, defaut: null },
         cible_type: { type: 'varchar', longueur: 60, nul: true, defaut: null },
         cible_id: { type: 'bigint', nul: true, defaut: null },
-        anciennes_valeurs: { type: 'json', nul: true, defaut: null },
-        nouvelles_valeurs: { type: 'json', nul: true, defaut: null },
+        anciennes_valeurs: { type: 'json', nul: true, defaut: null, references: [{ chemin: 'etablissement', liste: false, table: 'etablissements' }, { chemin: 'portee', liste: true, table: 'etablissements' }] },
+        nouvelles_valeurs: { type: 'json', nul: true, defaut: null, references: [{ chemin: 'etablissement', liste: false, table: 'etablissements' }, { chemin: 'portee', liste: true, table: 'etablissements' }] },
         justification: { type: 'text', nul: true, defaut: null },
         operateur: { type: 'json', nul: true, defaut: null },
         cle_id: { type: 'varchar', longueur: 40, nul: false, defaut: null },

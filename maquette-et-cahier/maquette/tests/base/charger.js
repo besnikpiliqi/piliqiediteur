@@ -102,19 +102,25 @@ const SANS_HASARD_NI_HEURE_REELLE = new vm.Script(`(() => {
 /**
  * Une page neuve, comme un onglet : tous les fichiers de base/ dans l'ordre de build.py, avec le catalogue des
  * messages, dans un contexte vm à part, sans hasard ni heure réelle ; avec { transitions: true }, aussi les gestes de
- * transition. `console` reçoit ce que la page inscrirait à la
- * console. Rend les noms globaux de la page.
+ * transition. `console` reçoit ce que la page inscrirait à la console. Comme la page construite, le catalogue des
+ * gestes se scelle une fois les fichiers chargés : un test qui déclare ses propres gestes le fait dans
+ * avantLeScellement(noms globaux de la page), appelé juste avant. Rend les noms globaux de la page.
  */
-function chargerLaPage({ console: consoleDeLaPage = { error: () => {} }, transitions = false } = {}) {
+function chargerLaPage({ console: consoleDeLaPage = { error: () => {} }, transitions = false, avantLeScellement = null } = {}) {
   const contexte = vm.createContext({ console: consoleDeLaPage });
   SANS_HASARD_NI_HEURE_REELLE.runInContext(contexte);
   vm.runInContext(`const MESSAGES_FR = Object.freeze(${JSON.stringify(leCatalogue())});`, contexte, { filename: 'messages-fr.json' });
   vm.runInContext(`const TABLES_EN_SERVICE = Object.freeze(${JSON.stringify(JSON.parse(fs.readFileSync(path.join(DOSSIER_DE_LA_BASE, 'tables-en-service.json'), 'utf8')))});`, contexte, { filename: 'tables-en-service.json' });
   vm.runInContext(`const NUMEROS_FICTIFS = Object.freeze(${JSON.stringify(JSON.parse(fs.readFileSync(path.join(DOSSIER_DE_LA_MAQUETTE, 'demo', 'fictif', 'numeros-fictifs.json'), 'utf8')))});`, contexte, { filename: 'numeros-fictifs.json' });
   FICHIERS_DE_LA_PAGE.filter((fichier) => transitions || fichier !== FICHIER_DES_TRANSITIONS).forEach((fichier) => script(fichier).runInContext(contexte));
-  return vm.runInContext(`({ SCHEMA, SqlPredicat, DECLENCHEURS, Moteur, RefusBase, RefusMetier, RefusAutorisation, Introuvable,
+  const page = vm.runInContext(`({ SCHEMA, SqlPredicat, DECLENCHEURS, Moteur, RefusBase, RefusMetier, RefusAutorisation, Introuvable,
     ErreurTechnique, Empreinte, Numeros, REFERENTIELS, __base, Session, Lire, LP, Autorisations, Messages, GESTES, serveur,
     Persistance, Onglets, MESSAGES_FR, TABLES_EN_SERVICE, NUMEROS_FICTIFS, Horloge, FICTIF, globalThis })`, contexte);
+  if (avantLeScellement !== null) {
+    avantLeScellement(page);
+  }
+  page.GESTES.sceller();
+  return page;
 }
 
 const referentiels = new Map();

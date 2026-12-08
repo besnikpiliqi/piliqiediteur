@@ -68,7 +68,7 @@ Tous les nouveaux fichiers sont dans `maquette/demo/`, sauf mention contraire. L
 | `base/lectures-permises.js` | Une fonction par lecture permise hors portée (LP-01 à LP-61). | `LP.<nom>()` |
 | `base/autorisations.js` | Ce que le compte connecté peut faire. | `Autorisations.peut(cle, cible)`, `Autorisations.raison(cle, cible)` |
 | `base/referentiels.js` | Les lignes des référentiels fermés (autorisations, partages, motifs d'exonération, NAF, taux). | `REFERENTIELS` |
-| `base/gestes.js` et `base/gestes/<module>.js` | Le catalogue fermé des gestes qui écrivent : autorisation, portée, jeton, action. | `GESTES.declarer(nom, definition)` |
+| `base/gestes.js` et `base/gestes/<module>.js` | Le catalogue fermé des gestes qui écrivent : autorisation, portée, jeton, cible, action, rejeu, confirmation. | `GESTES.declarer(nom, definition)`, `GESTES.definition(nom)`, `GESTES.noms()`, `GESTES.sceller()` (par `build.py` seulement) |
 | `base/serveur.js` | La seule fonction qui écrit. | `serveur(geste, donnees, options)` |
 | `base/messages.js` et `messages-fr.json` | Le catalogue des messages. | `Messages.texte(cle, parametres)` |
 | `base/horloge.js` | L'heure de la maquette, en UTC. | `Horloge.maintenant()`, `Horloge.avancer(minutes)` (mode test seulement) |
@@ -81,12 +81,21 @@ Tous les nouveaux fichiers sont dans `maquette/demo/`, sauf mention contraire. L
 | `services-simules.js` | INSEE, INPI, recommandé, annuaire de l'Ordre, banque, SUPER PDP, VIES, e-mails, application d'authentification. | `Services.<service>.<appel>()` |
 | `fictif/<module>.js` | Les lignes fictives des tables d'un module. | `FICTIF.ajouter(module, generateur)` |
 | `fictif/numeros-fictifs.json` | La liste vérifiée des SIREN, SIRET et IBAN fictifs. | — |
-| `demonstration.js` | Ce qui n'existe que pour la démonstration : bandeau, « Qui regarde », « Parcours guidé », « Réinitialiser », « Courriers et e-mails envoyés ». | `Demonstration.comptes()` |
+| `demonstration.js` | Ce qui n'existe que pour la démonstration : bandeau, « Qui regarde », « Parcours guidé », « Réinitialiser », « Courriers et e-mails envoyés ». | `Demonstration.comptes()` (seulement ce que « Qui regarde » affiche : jamais l'identifiant ni l'état du mot de passe) |
 | `outils/generer_schema.py` (dans `maquette/`) | Lit `cahier/2`, écrit `base/schema.js`. | — |
 | `outils/verifier.py` (dans `maquette/`) | Les contrôles de chaque construction (1.16). | — |
 | `tests/base/*.test.js` (dans `maquette/`) | Tests Node du moteur, des portées, des autorisations, des gestes. | — |
 
 `build.py` concatène, avant les `app-*.js` et dans cet ordre : `base/empreinte.js`, `base/numeros.js`, `base/schema.js`, `base/sql.js`, `base/declencheurs.js`, `base/declencheurs/p*.js` (ordre des parties), `base/moteur.js`, `base/horloge.js`, `base/calendrier.js`, `base/referentiels.js`, `base/session.js`, `base/lire.js`, `base/lectures-permises.js`, `base/autorisations.js`, `base/messages.js`, `services-simules.js`, `base/gestes.js`, `base/gestes/*.js` (ordre des modules), `base/serveur.js`, `base/planificateur.js`, `base/persistance.js`, `base/onglets.js`, `fictif/*.js` (ordre des modules), `demonstration.js`. Il intègre `messages-fr.json`, `tables-en-service.json`, `numeros-fictifs.json` et `seed.json` comme constantes JSON.
+
+**Une seule fermeture.** `build.py` enferme tout cela dans une seule fonction, appelée une fois : la base, les lignes fictives et `demonstration.js`. Leurs noms internes (`__base`, `Moteur`, `SCHEMA`, `FICTIF`, `Persistance`, `DECLENCHEURS`, `Empreinte`, `SqlPredicat`…) ne sont ni des propriétés de `window` ni des noms globaux, sur la page de travail comme sur la page publique.
+- Seuls sortent les noms de `NOMS_PUBLICS` (`build.py`) : `ErreurTechnique`, `RefusBase`, `RefusMetier`, `RefusAutorisation`, `Introuvable`, `GESTES`, `serveur`, `Lire`, `LP`, `Autorisations`, `Session`, `Messages`, `Demonstration` et `Horloge`.
+- `Horloge` n'y est qu'une façade réduite à `maintenant`, `jourUtc` et `avancer` (mode test).
+- La construction échoue quand un nom public manque, ou quand il porte le nom d'une variable des `app-*.js`.
+- `window.__piliqi` n'existe qu'en mode test de la page de travail ; la page publique ne l'a jamais.
+- Le catalogue se scelle dans la fermeture, après les gestes et les lignes fictives, avant `demonstration.js`. `GESTES.declarer` lève ensuite une `ErreurTechnique` (motif `gestes_scelles`), pour un écran comme pour la console.
+- Les tests Node déclarent leurs gestes d'essai avant le scellement (`avantLeScellement` de `tests/base/charger.js` et de `ouvrirUnePage`).
+- `tests/publique.js` vérifie, sur les deux pages et avec ou sans `?test=1`, ce qui manque : les noms fermés, le scellement, les clés de la façade `Horloge` et les champs de `Demonstration.comptes()`.
 
 ### 1.3 Le schéma, tiré de `cahier/2`
 
@@ -295,6 +304,10 @@ Un déclencheur ne lit que par `tx.lire` et n'écrit jamais : les écritures qui
 
 **Lectures** (`base/lire.js`). Elles rendent des lignes gelées, **projetées** : aucun identifiant interne ne sort de la base (`isolation-et-lectures.md` ; `cahier/2`, « Désignation d'une ligne »). Chaque ligne se désigne par son `uuid` (ou par son `id` quand la clé primaire est un uuid, comme `notifications`) ; chaque référence vers une autre ligne (clé étrangère, référence polymorphe, colonne d'un compte comme `cree_par`) se rend sous le nom de la colonne sans `_id`, avec l'uuid de la ligne visée quand la session la voit et `null` sinon ; ni `id`, ni colonne `*_id`, ni colonne secrète. Les gestes et les lectures permises gardent un lecteur interne, avec les `id` (`__base.lectures.creer`), qu'aucun écran ne reçoit.
 
+Deux sortes de colonnes se projettent à part, d'après leur déclaration dans `cahier/2` :
+- **Références dans une colonne JSON** (« références json : `chemin` → `table` », `[]` pour une liste). Une telle référence se projette comme une colonne : un uuid que la session voit reste, un autre devient `null`, et l'élément d'une liste que la session ne voit pas disparaît de la liste. Un uuid qu'aucune déclaration ne nomme ne s'écrit jamais dans une colonne JSON : un test parcourt toutes les valeurs JSON du monde fictif et des gestes.
+- **Colonnes « vue de la société »** : une colonne d'un établissement qui dit quelque chose des autres établissements (`est_etablissement_principal`). Seuls le propriétaire et un administrateur de tous les établissements la lisent ; tout autre compte lit `null`, par `Lire` comme par LP-01, que l'établissement principal soit le sien ou non.
+
 | Fonction | Ce qu'elle rend |
 | --- | --- |
 | `Lire.ici(table, filtre)` | les lignes projetées de la table dans la portée, filtrées par l'objet `filtre` (égalités sur des clés de la projection : une autre clé, comme `id` ou `societe_id`, est une `ErreurTechnique`) puis par la politique de lecture de la table (ci-dessous) |
@@ -312,9 +325,14 @@ Dans PILIQI, la même règle : les routes et les gestes désignent une ligne par
 - Un établissement que le compte ne peut pas ouvrir est introuvable, même s'il existe.
 
 **Interdits, vérifiés par `verifier.py`** (1.16, C7) :
-- aucun fichier `app-*.js` ne nomme `moteur`, `SCHEMA.tables`, `tx.` ni `__base`, ni rien de ce qui ouvre la base sans portée : `Demonstration.comptes` (les comptes de toutes les sociétés, réservés à « Qui regarde », dans `demonstration.js`), `__piliqi`, `FICTIF`, `Persistance`, `Moteur`, `DECLENCHEURS`, `GESTES.declarer`, `sessionStorage`, `indexedDB`, `Session.brancherStockage`, ni un accès calculé `globalThis[…]` ou `window[…]` ;
-- seuls `base/lire.js`, `base/lectures-permises.js`, `base/autorisations.js`, `base/declencheurs*`, `base/gestes*`, `base/serveur.js` et `base/planificateur.js` lisent le moteur ;
-- `demonstration.js` le fait aussi, seulement dans `Demonstration.comptes()` et `__piliqi.lire`, nommées dans la liste blanche de `verifier.py` ; `Demonstration.comptes()` désigne chaque compte et sa société par leur uuid, jamais par un id. La page publique (`build.py --publique`) n'a jamais de mode test : ni `__piliqi`, ni `?horloge=`, ni `Horloge.avancer`, même avec `?test=1` (`tests/publique.js`).
+- aucun fichier `app-*.js` ne nomme `moteur`, `SCHEMA.tables`, `tx.` ni `__base`, ni rien de ce qui ouvre la base sans portée : `Demonstration.comptes` (les comptes de toutes les sociétés, réservés à « Qui regarde », dans `demonstration.js`), `__piliqi`, `FICTIF`, `Persistance`, `Moteur`, `DECLENCHEURS`, `GESTES.declarer`, `sessionStorage`, `indexedDB`, `Session.brancherStockage`, ni un accès calculé `globalThis[…]`, `window[…]` ou `self[…]` ;
+- ni rien qui contournerait cette liste :
+  - le code évalué (`Function(`, `eval(`, `constructor`, `setTimeout` ou `setInterval` d'un texte) ;
+  - `Reflect.` et `defaultView` ;
+  - la fenêtre prise comme une valeur, pour en faire un alias, un argument ou une déstructuration : `self`, `window` ou `globalThis` sans membre nommé, `window.top` et ses semblables, `top`, `parent`, `frames` ou `opener` ;
+  - `Demonstration` hors de `.etat`, `.prete` et `.bandeau`, et `GESTES` hors de `.definition`, `.noms` et `.ESPACES` : ni alias, ni déstructuration, ni chaînage optionnel ;
+- seuls `base/lire.js`, `base/lectures-permises.js`, `base/autorisations.js`, `base/declencheurs*`, `base/gestes*`, `base/serveur.js` et `base/planificateur.js` lisent le moteur. Les gestes (`base/gestes.js`, `base/gestes/*.js`) ne le lisent que par la transaction (`tx`) dans leur cible et leur action, et par leurs outils dans leur rejeu ; ils ne nomment jamais `moteur`, même par `__base.moteur()`, qui lirait hors de la transaction et de toute portée ;
+- `demonstration.js` le fait aussi, seulement dans `Demonstration.comptes()` et `__piliqi.lire`, nommées dans la liste blanche de `verifier.py` ; `Demonstration.comptes()` désigne chaque compte et sa société par leur uuid, jamais par un id, et ne rend de chaque compte que ce que « Qui regarde » affiche (uuid, nom, rôle dans la société, statut, société, raison sociale, type de société, codes de ses établissements), jamais son identifiant ni l'état de son mot de passe (`demonstration.md`). La page publique (`build.py --publique`) n'a jamais de mode test : ni `__piliqi`, ni `?horloge=`, ni `Horloge.avancer`, même avec `?test=1` (`tests/publique.js`).
 
 ### 1.7 Les lectures permises hors portée
 
@@ -329,7 +347,7 @@ Numérotation, dans l'ordre de `isolation-et-lectures.md` :
 
 | N° | Fonction | Entrée de la règle | Module |
 | --- | --- | --- | --- |
-| LP-01 | `LP.adminEtablissementsEtMembres()` | Espace d'administration : liste et tableau de bord des établissements et des membres, dans la portée de la personne | 1 |
+| LP-01 | `LP.adminEtablissementsEtMembres()` | Espace d'administration : liste et tableau de bord des établissements et des membres, dans la portée de la personne ; `est_etablissement_principal` (vue de la société, 1.6) au propriétaire et à l'administrateur de tous les établissements seulement, `null` pour les autres | 1 |
 | LP-02 | `LP.adminFacturesAEncaisser()` | nombre, restant dû et retard des factures à encaisser de chaque établissement | 6 |
 | LP-03 | `LP.adminAvoirsNonUtilises()` | nombre et montant restant des avoirs non utilisés de chaque établissement | 6 |
 | LP-04 | `LP.adminChosesAFaire()` | nombre des choses à faire de chaque établissement, par groupe | 5 (complétée aux modules 6 et 7) |
@@ -344,7 +362,7 @@ Numérotation, dans l'ordre de `isolation-et-lectures.md` :
 | LP-13 | `LP.compteExpertComptableParLien()` | compte d'expert-comptable que désigne le lien de son mot de passe | 14 |
 | LP-14 | `LP.devisParJeton()` | lien de réponse à un devis et le devis qu'il porte | 7 |
 | LP-15 | `LP.premiereVenteDeLaSociete()` | existence d'une première vente de la société | 6 |
-| LP-16 | `LP.destinatairesNotifications()` | destinataires des notifications | 1 |
+| LP-16 | `LP.destinatairesNotifications()` | destinataires des notifications, chacun désigné par son rôle (`{ destinataire: 'proprietaire' }`), jamais par l'uuid d'un compte | 1 |
 | LP-17 | `LP.adressesDeReception()` | SIRET, adresses SUPER PDP, codes de routage, adresses et références d'acheteur des établissements | 9 |
 | LP-18 | `LP.exportComptableSociete()` | écritures et documents de tous les établissements, pour l'export comptable | 11 |
 | LP-19 | `LP.identifiantsEtablissementsPourTva()` | identifiants de tous les établissements, pour le report du crédit de TVA | 10 |
@@ -425,11 +443,20 @@ GESTES.declarer('facture.emettre', {
   autorisation: 'facture.emettre',       // clé d'un référentiel, ou fonction (session, donnees, tx) => clé manquante ou null
   jeton: 'etablissement',                // 'etablissement' (actions_traitees), 'societe' (actions_traitees_de_la_societe) ou null
   avant: null,                           // appel asynchrone à un service simulé, fait avant la transaction (facultatif)
-  cible(tx, donnees, session, outils) { … },   // geste à jeton : retrouve la cible dans la portée et contrôle le droit
-  action(tx, donnees, session, outils) { … return { type: 'factures', id }; },
-  rejouer(tx, trace, donnees, session, outils) { … },  // geste à jeton : l'état enregistré du résultat, relu dans la portée
+  cible(tx, donnees, session, outils) { … },   // geste à jeton : la cible dans la portée et tout contrôle de l'auteur
+  action(tx, donnees, session, outils) { … return { type: 'factures', id }; },  // l'état des données, puis les écritures
+  rejouer(trace, donnees, session, outils) { … },  // geste à jeton : l'état enregistré du résultat, sans la transaction
+  confirmation(resultat, donnees) { … },      // le message de la réponse, sur le résultat publié (facultatif)
 });
 ```
+
+**Ce que contrôle la cible, ce que reçoit le rejeu.**
+- Tout contrôle qui porte sur l'auteur se fait dans `cible` : sa portée, ses autorisations et les cases qu'il peut donner (`au_dela_des_siennes` compris). `cible` tourne pour la demande neuve comme pour le rejeu ; `action` ne contrôle que l'état des données (statut, valeurs saisies, unicité) avant d'écrire. La demande répétée d'un auteur qui a perdu une portée, un droit ou une case reçoit donc exactement la réponse d'une demande neuve (`paiements-et-avoirs.md`, « Demandes répétées »). Chaque geste à jeton de chaque module suit cette règle, et `tests/base/jetons.test.js` a, pour chacun, ses scénarios d'auteur retiré, suspendu, hors de sa portée ou privé d'un droit (un geste à jeton sans scénario fait échouer le test).
+- `rejouer(trace, donnees, session, outils)` ne reçoit jamais la transaction (le catalogue refuse un `rejouer` de plus de quatre paramètres), et ne lit jamais le moteur par un autre chemin : aucun fichier des gestes ne nomme `moteur`, même par `__base.moteur()` (C7, 1.16). Il reçoit :
+  - `outils.lire`, `outils.moi` et `outils.cible` ;
+  - `outils.resultat` : la ligne de la trace, relue par le serveur dans la portée de la session ;
+  - `outils.ecritsParLaDemande(table)` : les lignes de la table que cette demande a créées (même `jeton_de_creation` et même `empreinte_de_creation` que la trace, dans la portée du jeton), seulement pour une table qui garde ces deux colonnes (sinon `ErreurTechnique`, motif `jeton`). Les trois filtres comptent : une autre demande peut avoir pris le même jeton dans une autre portée, et le jeton vient du client et l'empreinte ne dépend que du geste et des données, si bien que la même demande faite dans une autre société a le même jeton et la même empreinte ; seule la portée l'écarte (`jetons.test.js`).
+- La demande répétée de la création d'un compte rend son identifiant à qui pourrait encore le voir par cette création, sans rien écrire. Le propriétaire et le responsable (pour un vendeur ou un observateur de son établissement) le relisent par `outils.lire`. L'administrateur qui l'a créé, qui ne lit jamais l'identifiant d'un autre compte (`comptes-et-equipe.md`), le relit par `outils.ecritsParLaDemande('identifiants')`, tant que le compte créé reste dans sa portée (`outils.resultat`).
 
 Un geste désigne chaque ligne par son uuid, dans ses données comme dans son résultat : le serveur publie `{ type (nom polymorphe), uuid, … }`, jamais l'`id`, et refuse toute réponse qui porterait une clé `id`, `*_id` ou une colonne secrète (1.6).
 
@@ -456,10 +483,19 @@ S'y ajoutent les gestes du prorata de déduction (module 10), que `charges-et-tv
 3. contrôle l'autorisation (`Autorisations`) ;
 4. appelle `avant` s'il existe (service simulé, asynchrone), dont le résultat s'ajoute aux données ;
 5. ouvre une transaction IndexedDB d'écriture sur `meta`, `lignes` et `journal` (1.13) ; dans son premier rappel, lit `meta.n` et rattrape les changements des autres onglets si `meta.n` est plus grand que le sien ;
-6. dans le même rappel, sans aucune attente : `moteur.transaction(tx => …)`, qui appelle d'abord `cible` (la cible dans la portée de la session, l'autorisation sur elle : un refus ou un introuvable y rend exactement la réponse d'une demande neuve), puis contrôle le jeton (`actions_traitees` : même jeton et même empreinte, rend par `rejouer` l'état enregistré du résultat, relu tout entier dans la portée par `outils.lire` (la ligne désignée et ce qu'il en rend : un identifiant de connexion que la session ne lit plus, celui d'un vendeur nommé responsable depuis pour le responsable qui l'avait créé, le rend introuvable, comme une donnée absente), sans rien écrire ; même jeton et autre empreinte, refuse avec `refus.jeton.autre_demande`), appelle l'action, inscrit le jeton. Un geste à jeton déclare `cible` et `rejouer`, un geste sans jeton ni l'un ni l'autre : le catalogue refuse toute autre déclaration. Un rejeu ne rend donc jamais rien qu'une demande neuve ne rendrait pas à cet instant, à ce compte (F1 de la revue du module 1) ;
-7. écrit les changements et `meta.n + 1` dans la même transaction IndexedDB ; en cas d'erreur, l'abandonne ;
-8. annonce `n` aux autres onglets ;
-9. rend `{ ok: true, resultat }` ou `{ ok: false, refus: { cle_message, parametres, regle } }`.
+6. dans le même rappel, sans aucune attente : `moteur.preparer(tx => …)` (la transaction du moteur, préparée mais pas encore validée), qui relit la session et l'autorisation sur les tables à jour, puis appelle `cible` (la cible dans la portée de la session et tout contrôle de l'auteur : un refus ou un introuvable y rend exactement la réponse d'une demande neuve), puis contrôle le jeton (`actions_traitees` ou `actions_traitees_de_la_societe`) :
+   - même jeton, même empreinte, même compte et même geste : le serveur relit lui-même la ligne de la trace (`resultat_type`, `resultat_id`) par `outils.lire` et lève `Introuvable`, comme pour une donnée absente, quand la session ne la lit plus, avant tout appel de `rejouer` ; `rejouer` rend l'état enregistré du résultat, sans rien écrire, et la ligne qu'il rend se relit encore dans la portée (introuvable sinon). Un identifiant de connexion que la session ne lit plus, celui d'un vendeur nommé responsable depuis pour le responsable qui l'avait créé, rend la demande répétée introuvable ;
+   - même jeton avec une autre empreinte, un autre compte ou un autre geste : `refus.jeton.autre_demande` ;
+   - jeton neuf : appelle l'action et inscrit le jeton.
+
+   Toujours dans la transaction préparée, le serveur publie le résultat (`{ type, uuid, … }`), calcule la confirmation sur le résultat publié et vérifie la réponse entière (aucune clé `id`, `*_id` ni colonne secrète) : un échec y lève, la transaction se jette et rien n'est écrit. Pour un geste qui change la session, la plume écrit ensuite la nouvelle session dans `sessionStorage`, encore avant la validation : un stockage qui refuse d'écrire jette la transaction, et le refus (`refus.base.structure`, « Rien n'a été modifié ») dit vrai.
+
+   Un geste à jeton déclare `cible` et `rejouer`, un geste sans jeton ni l'un ni l'autre : le catalogue refuse toute autre déclaration. Un rejeu ne rend donc jamais rien qu'une demande neuve ne rendrait pas à cet instant, à ce compte (F1 de la revue du module 1 et du second contrôle) ;
+7. écrit les changements et `meta.n + 1` dans la même transaction IndexedDB, puis valide la transaction du moteur ; en cas d'erreur (quota, abandon), jette la transaction du moteur, et la plume remet la session de l'onglet telle qu'elle était avant le geste ;
+8. annonce `n` aux autres onglets ; une annonce qui lève va à la console, jamais à la réponse ;
+9. rend la réponse vérifiée à l'étape 6 : `{ ok: true, resultat, rejoue, confirmation }`, ou `{ ok: false, refus: { cle_message, parametres, regle } }`.
+
+Après la validation, aucune étape ne change un succès en refus : tout ce qui peut échouer (confirmation, vérification de la réponse, écriture de la session) se fait avant elle (`tests/base/serveur.test.js`, « Rien après la validation »).
 
 L'empreinte de la demande est `Empreinte.sha256(Empreinte.json({ geste, donnees }))` : JSON canonique, clés triées, sans le jeton.
 
@@ -705,7 +741,7 @@ La TA (`ETUDE-TYPES-D-ACTIVITE.md`, 7.1) ajoute aussi un établissement à `jmor
 | C4 | Déclencheurs | un déclencheur d'une table en service n'est ni d'une famille ni dans le registre ; un nom du registre n'est dans aucune table |
 | C5 | Cascades | une clé `en cascade` dans une table en service |
 | C6 | Messages | une clé `refus.*`, `confirmation.*`, `avertissement.*` ou `courriel.*` utilisée sans être définie, ou définie sans être utilisée ; une règle d'une table en service qui n'a ni son message `refus.<table>.<règle>` ni sa raison dans `REGLES_AU_MESSAGE_GENERIQUE` de `verifier.py` (clé interne, référence lue dans la portée, valeur du code, préparée par le geste, figée, jamais supprimée, hors du module, référentiel, ou précontrôle avec la clé de son message, que C6 exige au catalogue et dans le code), ou qui a les deux ; une règle de la liste qu'aucune table en service n'a. `cahier/6`, une fois écrit, reprend cette liste en nature « structure » |
-| C7 | Lectures directes | un `app-*.js` qui nomme `moteur`, `SCHEMA.tables`, `tx.`, `__base`, `Demonstration.comptes`, `__piliqi`, `FICTIF`, `Persistance`, `Moteur`, `DECLENCHEURS`, `GESTES.declarer`, `sessionStorage`, `indexedDB`, `Session.brancherStockage`, `globalThis[` ou `window[` ; `demonstration.js` qui nomme `moteur`, `SCHEMA.tables`, `tx.` ou `__base` hors de sa liste blanche (`Demonstration.comptes`, `__piliqi.lire`) |
+| C7 | Lectures directes | un `app-*.js` qui nomme `moteur`, `SCHEMA.tables`, `tx.`, `__base`, `Demonstration.comptes`, `__piliqi`, `FICTIF`, `Persistance`, `Moteur`, `DECLENCHEURS`, `GESTES.declarer`, `sessionStorage`, `indexedDB`, `Session.brancherStockage`, `globalThis[`, `window[` ou `self[`, ou ce qui contournerait cette liste (1.6 : code évalué, `Reflect.`, `defaultView`, la fenêtre comme une valeur, `Demonstration` ou `GESTES` hors de leurs membres permis) ; `demonstration.js` qui nomme `moteur`, `SCHEMA.tables`, `tx.` ou `__base` hors de sa liste blanche (`Demonstration.comptes`, `__piliqi.lire`) ; un fichier des gestes (`base/gestes.js`, `base/gestes/*.js`) qui nomme `moteur`, même par `__base.moteur()` |
 | C8 | `S` | `S.<clé>` lu ou écrit pour une clé que le module a migrée (liste dans `verifier.py`, complétée par chaque module) |
 | C9 | Gestes | une fonction des registres `A`, `F`, `I`, `CH` non marquée `affichage` ou `ecrit` (celle qui suit un commentaire comprise) ; un `ecrit` vers un geste absent du catalogue ; un geste à jeton obligatoire sans jeton ; un écouteur d'événement branché ailleurs que par `ecouter(cible, evenement, gestionnaire)`, ou en propriété `on…`, ou dont le gestionnaire n'est pas marqué `affichage`, `ecrit`, `reprendreLaMarque` ou `aiguillage` (un aiguillage ne fait qu'appeler le gestionnaire marqué d'un registre et n'écrit rien dans `S`) |
 | C10 | Lectures permises | nombre d'entrées de la règle différent du nombre de fonctions `/* LP-NN */` ; un numéro absent ou en double |
@@ -1013,7 +1049,7 @@ Avant nettoyage : 36 unicités, 36 clés, 5 contrôles, 32 déclencheurs, dont 1
 - un régime de TVA pour chaque société validée qui a un établissement d'un territoire de la TVA ;
 - les numéros SIREN, SIRET et IBAN neufs, tous dans `numeros-fictifs.json`.
 
-**Lectures permises** : LP-01 (établissements et membres, page « Établissements » et tableau de bord des membres) et LP-16 (destinataires des notifications).
+**Lectures permises** : LP-01 (établissements et membres, page « Établissements » et tableau de bord des membres ; l'établissement principal, vue de la société, au propriétaire et à l'administrateur de tous les établissements seulement) et LP-16 (destinataires des notifications, désignés par leur rôle : `proprietaire`, jamais par l'uuid d'un compte).
 
 **Gestes.**
 - `connexion.demonstration`, `espace.ouvrir`, `deconnexion` ;

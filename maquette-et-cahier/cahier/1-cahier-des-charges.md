@@ -868,7 +868,7 @@ Piliqi génère pour tout exercice un FEC conforme à l'article A47 A-1 du LPF, 
 
 ### Format à produire
 
-- Nom : SIREN + « FEC » + date de clôture au format AAAAMMJJ, par exemple 123456789FEC20261231.txt.
+- Nom : SIREN + « FEC » + date de clôture au format AAAAMMJJ, par exemple 001234566FEC20261231.txt.
 - Fichier texte ; première ligne = noms des champs ; séparateur tabulation ou barre verticale, jamais le point-virgule.
 - Dates au format AAAAMMJJ ; montants avec une virgule décimale, sans séparateur de milliers.
 - Contenu : à-nouveaux en tête, puis toutes les écritures validées de l'exercice après inventaire, sans les écritures de centralisation ni celles qui soldent les comptes de charges et de produits.
@@ -1400,7 +1400,7 @@ L'assistant de reprise propose la correspondance des comptes et des journaux, co
 
 ## 33. Recette : jeu d'essai SAS Atelier Morel
 
-La recette s'appuie sur un dossier fictif dont tous les résultats sont connus au centime : SAS Atelier Morel, menuiserie, SIREN fictif 123 456 789, exercice 2026 clos le 31/12/2026, et novembre 2027 pour la production courante. Le module est accepté quand les 37 scénarios donnent exactement ces résultats.
+La recette s'appuie sur un dossier fictif dont tous les résultats sont connus au centime : SAS Atelier Morel, menuiserie, SIREN fictif 001 234 566, exercice 2026 clos le 31/12/2026, et novembre 2027 pour la production courante. Le module est accepté quand les 37 scénarios donnent exactement ces résultats.
 
 | N° | Scénario | Données d'entrée | Résultat attendu | En clair |
 | --- | --- | --- | --- | --- |
@@ -1421,7 +1421,7 @@ La recette s'appuie sur un dossier fictif dont tous les résultats sont connus a
 | R15 | Dotations 2027 | Scie 18 500 (01/04/2026, 7 ans) ; raboteuse 12 000 (01/06/2022, 5 ans) ; fourgon 32 000 (01/09/2024, 5 ans) ; poste de CAO 2 400 (01/02/2027, 3 ans) | 2 642,86 + 1 000,00 + 6 400,00 + 733,33 = 10 776,19 | Vérifie l'usure de l'année pour tous les biens. |
 | R16 | Cut-off au 31/12/2027, prorata en mois | FAE de 5 400 HT ; assurance de 4 800 payée le 01/10 pour 12 mois ; contrat de 2 400 HT facturé le 01/11 pour 12 mois | 418 débit 6 480 ; 486 débit 3 600 ; 487 crédit 2 000 ; extournes au 01/01/2028 | Vérifie que charges et produits tombent dans la bonne année. |
 | R17 | Dépréciation d'une créance | 2 980 TTC, risque estimé à 50 % | Reclassement en 416 : 2 980,00 ; base HT 2 483,33 ; dotation 1 241,67 | Vérifie la provision pour un client qui risque de ne pas payer. |
-| R18 | FEC 2026 | Exercice clos | Fichier 123456789FEC20261231.txt ; 18 champs ; totaux égaux à la balance ; aucune anomalie avec Test Compta Demat | Vérifie le fichier pour le fisc avec l'outil officiel. |
+| R18 | FEC 2026 | Exercice clos | Fichier 001234566FEC20261231.txt ; 18 champs ; totaux égaux à la balance ; aucune anomalie avec Test Compta Demat | Vérifie le fichier pour le fisc avec l'outil officiel. |
 | R19 | Revue analytique | 601000 : 286 000 en 2026 contre 251 000 en 2025 | +13,9 %, au-dessus du seuil de 10 % : commentaire obligatoire | Vérifie qu'une forte hausse oblige à donner une explication. |
 | R20 | Contrôle chiffre d'affaires et TVA | 842 000 HT comptabilisés, 838 500 HT déclarés | Écart de 3 500 = hausse des créances de 4 200 TTC divisée par 1,2 : explication acceptée | Vérifie que l'écart entre ventes et TVA déclarée est expliqué. |
 | R21 | Dossier repris du régime simplifié | Dossier au régime simplifié jusqu'au 31/12/2026, exercice civil, chiffre d'affaires 2026 de 640 000 | CA3 trimestrielle dès le 1er trimestre 2027 ; dernière CA12 avant le 04/05/2027 ; aucun acompte en 2027 | Vérifie qu'un ancien dossier au régime simplifié déclare sa TVA chaque trimestre dès 2027 et dépose à temps sa dernière déclaration annuelle. |

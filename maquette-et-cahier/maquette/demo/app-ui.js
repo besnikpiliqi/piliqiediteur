@@ -306,7 +306,8 @@ function renderPal(q) {
      que l'affichage.
    Un écouteur d'événement de la page se branche par ecouter(cible, evenement, gestionnaire, options), jamais par
    addEventListener : le gestionnaire est marqué (affichage, ecrit, reprendreLaMarque ou aiguillage), sinon la page ne
-   démarre pas ; C9 le vérifie aussi dans les sources.
+   démarre pas ; C9 le vérifie aussi dans les sources. La cible est un élément, ou 'fenetre' pour la fenêtre de la
+   page, qu'un écran ne nomme jamais comme une valeur (C7).
    La marque d'une fonction se lit par marqueDe(corps) : { mode, geste }. Une fonction marquée autrement une seconde
    fois, une marque sur autre chose qu'une fonction et un geste absent du catalogue sont des ErreurTechnique : la page
    ne démarre pas sur un registre mal marqué. outils/verifier.py (C9) vérifie que chaque fonction des registres l'est. */
@@ -348,6 +349,10 @@ function ecouter(cible, evenement, gestionnaire, options) {
   if (marqueDe(gestionnaire) === null) {
     throw new ErreurTechnique(`ecouter : le gestionnaire de « ${String(evenement)} » n'est pas marqué`, { motif: 'marque' });
   }
+  if (cible === 'fenetre') {
+    addEventListener(evenement, gestionnaire, options);
+    return;
+  }
   cible.addEventListener(evenement, gestionnaire, options);
 }
 
@@ -362,7 +367,7 @@ A.bulle = affichage((ds, el) => {
   if (r.bottom + 6 + p.offsetHeight > window.innerHeight - 8) p.style.top = Math.max(8, r.top - 6 - p.offsetHeight) + 'px';
   /* elle se ferme quand la page défile vraiment (le « i » bouge), pas sur le défilement qui l'amène à l'écran */
   const haut = r.top, surDefil = affichage(() => { if (p.dataset.de !== cle || !el.isConnected || Math.abs(el.getBoundingClientRect().top - haut) > 4) { removeEventListener('scroll', surDefil, true); if (p.dataset.de === cle) closePop(); } });
-  ecouter(window, 'scroll', surDefil, true);
+  ecouter('fenetre', 'scroll', surDefil, true);
 });
 A.go = affichage(ds => go(JSON.parse(ds.r)));
 A.as = ecrit('transition.per', ds => {

@@ -55,6 +55,9 @@ ENTETE_COLONNES = '| Colonne | Type | Nul | Défaut | Rôle |'
 SEPARATEUR_COLONNES = '| --- | --- | --- | --- | --- |'
 LIGNE_SANS_COLONNES = 'Colonnes : aucune ; la table disparaît avec sa migration de création, sans reprise.'
 PREFIXE_SECRET = 'secret'
+PREFIXE_VUE_DE_LA_SOCIETE = 'vue de la société'
+PREFIXE_REFERENCES_JSON = 'références json : '
+REFERENCE_JSON = r'`([a-z][a-z0-9_]*(?:\.[a-z][a-z0-9_]*)*)(\[\])?` → `([a-z][a-z0-9_]*)`'
 TITRE_DES_NOMS_POLYMORPHES = '### Références polymorphes'
 ENTETE_DES_NOMS_POLYMORPHES = '| Nom polymorphe | Table |'
 SEPARATEUR_DES_NOMS_POLYMORPHES = '| --- | --- |'
@@ -294,7 +297,31 @@ def _lire_colonne(table, numero, ligne):
         if nom == 'id' or nom == 'uuid':
             raise ErreurDeLecture(numero, f'la colonne « {nom} » désigne la ligne : elle n\'est jamais secrète')
         colonne['secret'] = True
+    if cellules[4].startswith(PREFIXE_VUE_DE_LA_SOCIETE):
+        if nom == 'id' or nom == 'uuid' or nom.endswith('_id'):
+            raise ErreurDeLecture(numero, f'la colonne « {nom} » désigne une ligne : elle n\'est pas « vue de la société »')
+        colonne['vue_de_la_societe'] = True
+    if cellules[4].startswith(PREFIXE_REFERENCES_JSON):
+        colonne['references'] = _lire_references_json(numero, colonne, cellules[4][len(PREFIXE_REFERENCES_JSON):])
     table.colonnes[nom] = colonne
+
+
+def _lire_references_json(numero, colonne, texte):
+    """Les références vers d'autres lignes dans une valeur json (cahier/2, « Désignation d'une ligne ») : une liste
+    « `chemin` → `table` », séparée par des virgules et finie par « ; » ou la fin du rôle ; `chemin[]` pour une liste
+    d'uuid. Chacune se projette comme une colonne : l'uuid quand le lecteur voit la ligne, vide sinon."""
+    if colonne['type'] not in ('json', 'jsonb'):
+        raise ErreurDeLecture(numero, 'seule une colonne json ou jsonb a des références json')
+    liste = texte.split(' ; ', 1)[0]
+    references = []
+    for morceau in liste.split(', '):
+        m = re.fullmatch(REFERENCE_JSON, morceau)
+        if not m:
+            raise ErreurDeLecture(numero, f'référence json illisible « {morceau} » (attendu : `chemin` → `table`, ou `chemin[]` → `table`)')
+        if any(reference['chemin'] == m.group(1) for reference in references):
+            raise ErreurDeLecture(numero, f'référence json « {m.group(1)} » écrite deux fois')
+        references.append({'chemin': m.group(1), 'liste': m.group(2) is not None, 'table': m.group(3)})
+    return references
 
 
 def _lire_unicite(table, numero, texte):
@@ -660,11 +687,23 @@ def lire(texte):
     }
 
 
+def _designee(table):
+    """Vrai quand la table se désigne par un uuid : sa colonne uuid, ou sa clé primaire id quand elle est un uuid."""
+    return any(nom in table.colonnes and table.colonnes[nom]['type'] == 'uuid' for nom in ('uuid', 'id'))
+
+
 def _verifier_structure(tables):
     """Contrôles de structure du plan (1.3), chacun bloquant."""
     par_nom = {t.nom: t for t in tables}
     noms_d_index = {}
     for table in tables:
+        for nom, colonne in table.colonnes.items():
+            for reference in colonne.get('references', []):
+                visee = par_nom.get(reference['table'])
+                if visee is None:
+                    raise ErreurDeLecture(table.numero, f'{table.nom}.{nom} : la référence json « {reference["chemin"]} » vise une table qui n\'est pas générée : {reference["table"]}')
+                if not _designee(visee):
+                    raise ErreurDeLecture(table.numero, f'{table.nom}.{nom} : la référence json « {reference["chemin"]} » vise {visee.nom}, qui n\'a pas d\'uuid')
         for unicite in table.unicites:
             if unicite['nom'] in noms_d_index:
                 raise ErreurDeLecture(table.numero, f'nom d\'unicité « {unicite["nom"]} » déjà pris par {noms_d_index[unicite["nom"]]}')

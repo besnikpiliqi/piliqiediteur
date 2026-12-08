@@ -13,14 +13,22 @@
       un uuid absent : même réponse, mêmes tables, mêmes compteurs, même inscription au compteur des appels, console
       vide.
 
+   4. Une référence dans une valeur json se déclare dans cahier/2 (« Références json ») et se lit comme une colonne :
+      l'uuid quand la session voit la ligne, vide sinon ; une liste ne garde que les uuid visibles ; aucune autre clé
+      d'une valeur json, écrite par un geste ou par les données fictives, ne porte un uuid. Une déclaration qui vise une
+      table absente ou sans uuid arrête la génération du schéma. Une colonne « vue de la société »
+      (est_etablissement_principal) se lit vide pour tout compte qui ne voit pas toute la société.
+
    Les positions du lien d'un cabinet avec ses clients (module 13) n'existent pas encore : leurs cas arrivent avec leur
    module. */
 'use strict';
 
 const test = require('node:test');
 const assert = require('node:assert/strict');
+const path = require('node:path');
+const { execFileSync } = require('node:child_process');
 const { ouvrirUnePage, leMonde, SESSIONS, motDePasse, simple } = require('./plateau.js');
-const { TABLES_DU_MODULE_1 } = require('./charger.js');
+const { TABLES_DU_MODULE_1, chargerLaPage, DOSSIER_DE_LA_MAQUETTE, CAHIER_2 } = require('./charger.js');
 const { uuidFictif } = require('./contexte.js');
 const ATTENDUS = require('./attendus/isolation.json');
 
@@ -80,12 +88,44 @@ function designationDe(SCHEMA, table) {
 }
 
 /**
+ * Les comptes qui voient toute leur société (cahier/2, « Vue de la société ») : le propriétaire et l'administrateur de
+ * tous les établissements ; ni l'administrateur d'une sélection, ni un compte de membre, ni l'expert-comptable, ni un
+ * membre du cabinet.
+ */
+const VOIENT_TOUTE_LA_SOCIETE = Object.freeze(['pA', 'adminTousA', 'pB', 'pC']);
+
+/**
+ * Une valeur json projetée le long des références que son rôle déclare (cahier/2, « Références json ») : l'uuid quand
+ * la session voit la ligne visée, vide sinon ; une liste ne garde que les uuid visibles ; une autre valeur à la place
+ * d'une liste reste.
+ */
+function jsonAttendu(SCHEMA, interne, valeur, references) {
+  const visibles = (visee) => new Set(interne.ici(visee).map((ligne) => ligne[designationDe(SCHEMA, visee)]));
+  const suivre = (objet, chemin, reference) => {
+    if (objet === null || typeof objet !== 'object' || Array.isArray(objet) || !Object.prototype.hasOwnProperty.call(objet, chemin[0])) {
+      return objet;
+    }
+    if (chemin.length > 1) {
+      return { ...objet, [chemin[0]]: suivre(objet[chemin[0]], chemin.slice(1), reference) };
+    }
+    const cite = objet[chemin[0]];
+    if (reference.liste) {
+      return { ...objet, [chemin[0]]: Array.isArray(cite) ? cite.filter((uuid) => visibles(reference.table).has(uuid)) : cite };
+    }
+    return { ...objet, [chemin[0]]: typeof cite === 'string' && visibles(reference.table).has(cite) ? cite : null };
+  };
+  return references.reduce((json, reference) => suivre(json, reference.chemin.split('.'), reference), valeur);
+}
+
+/**
  * La projection qu'un écran doit lire d'une ligne visible, recalculée depuis le schéma (plan, 1.6) : chaque colonne
  * recopiée, sauf une colonne secrète (omise), l'id (rendu sous « uuid » quand il est un uuid, omis sinon), une
  * référence vers une table qui a un uuid (rendue sous son nom sans _id, avec l'uuid de la ligne visée quand la session
- * la voit, vide sinon), une référence polymorphe (de même, par la table de son nom) ; toute autre colonne *_id omise.
+ * la voit, vide sinon), une référence polymorphe (de même, par la table de son nom) ; toute autre colonne *_id omise ;
+ * une colonne « vue de la société » vide pour qui ne voit pas toute la société ; une valeur json projetée le long de
+ * ses références déclarées.
  */
-function projectionAttendue(SCHEMA, interne, table, ligne) {
+function projectionAttendue(SCHEMA, interne, table, ligne, voitTouteLaSociete) {
   const definition = SCHEMA.tables[table];
   const references = new Map();
   definition.cles.forEach((cle) => cle.colonnes.forEach((colonne, rang) => {
@@ -126,7 +166,11 @@ function projectionAttendue(SCHEMA, interne, table, ligne) {
       }
       return;
     }
-    attendue[colonne] = ligne[colonne];
+    if (def.vue_de_la_societe === true) {
+      attendue[colonne] = voitTouteLaSociete ? ligne[colonne] : null;
+      return;
+    }
+    attendue[colonne] = Array.isArray(def.references) ? jsonAttendu(SCHEMA, interne, ligne[colonne], def.references) : ligne[colonne];
   });
   return attendue;
 }
@@ -155,6 +199,7 @@ Object.keys(SESSIONS).forEach((type) => {
     const { Lire, SCHEMA } = plateau.page;
     const interne = lecteurInterne(plateau.page);
     const attendu = ATTENDUS.sessions[type];
+    const voitTout = SESSIONS[type] !== null && VOIENT_TOUTE_LA_SOCIETE.includes(SESSIONS[type][0]);
 
     await t.test('ici, compter et ou montrent exactement les lignes de la portée', () => {
       TABLES_LUES.forEach((table) => {
@@ -176,7 +221,7 @@ Object.keys(SESSIONS).forEach((type) => {
     await t.test('Lire rend ces lignes projetées : uuid, références visibles, ni id, ni *_id, ni secret', () => {
       [...TABLES_LUES, ...REFERENTIELS].forEach((table) => {
         const lues = simple(Lire.ici(table));
-        const attendues = simple(interne.ici(table)).map((ligne) => projectionAttendue(SCHEMA, interne, table, ligne));
+        const attendues = simple(interne.ici(table)).map((ligne) => projectionAttendue(SCHEMA, interne, table, ligne, voitTout));
         assert.deepEqual(lues, attendues, table);
         lues.forEach((ligne) => verifierSansIdentifiantInterne(SCHEMA, table, ligne));
       });
@@ -205,7 +250,7 @@ Object.keys(SESSIONS).forEach((type) => {
           if (designation !== null) {
             const publique = Lire.parUuid(table, ligne[designation]);
             if (visible) {
-              assert.deepEqual(simple(publique), projectionAttendue(SCHEMA, interne, table, simple(lue)), `${table} par uuid`);
+              assert.deepEqual(simple(publique), projectionAttendue(SCHEMA, interne, table, simple(lue), voitTout), `${table} par uuid`);
             } else {
               assert.equal(publique, null, `${table} par uuid`);
             }
@@ -409,4 +454,134 @@ test('l\'administrateur de deux établissements a sa case de société dans les 
   assert.equal(page.__base.droits.peut(moteur, adminDeuxA, 'societe.responsables.nommer', ids.A2), true);
   assert.equal(page.__base.droits.peut(moteur, adminDeuxA, 'societe.responsables.nommer', ids.B1), false);
   assert.deepEqual(plateau.consignes, []);
+});
+
+/* ---------- Références dans les valeurs json (cahier/2, « Références json ») ---------- */
+
+const FORME_D_UN_UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/u;
+
+test('une référence d\'une valeur json se lit comme une colonne : avant_la_nomination.nomme_par, l\'uuid pour qui voit le compte, vide sinon', async () => {
+  const plateau = await ouvrirUnePage({ session: 'P@societe' });
+  assert.equal((await plateau.appeler('autorisations.cocher', {
+    compte: plateau.uuids.adminTousA, autorisations: ['client.view'], autorisations_societe: ['societe.responsables.nommer'],
+  })).ok, true);
+  plateau.connecter('AT@societe');
+  assert.equal((await plateau.appeler('compte.nommer_responsable', { compte: plateau.uuids.vendA1 })).ok, true);
+  const [enregistree] = simple(plateau.moteur().lire('affectations', (ligne) => ligne.user_id === plateau.ids.vendA1 && ligne.role === 'responsable'));
+  const cite = enregistree.avant_la_nomination.nomme_par;
+  assert.match(cite, FORME_D_UN_UUID, 'la base garde l\'uuid du compte qui avait nommé le vendeur');
+  const lus = new Map();
+  for (const type of ['P@societe', 'P@A1', 'AT@societe', 'AT@A1', 'AS@societe', 'AS@A1', 'R@A1', 'V@A1']) {
+    plateau.connecter(type);
+    const lue = simple(plateau.page.Lire.parUuid('affectations', enregistree.uuid));
+    assert.notEqual(lue, null, `${type} lit l'affectation nommée`);
+    const voit = plateau.page.Lire.parUuid('users', cite) !== null;
+    assert.deepEqual(lue.avant_la_nomination, { ...enregistree.avant_la_nomination, nomme_par: voit ? cite : null }, type);
+    lus.set(type, lue.avant_la_nomination.nomme_par);
+  }
+  assert.equal(lus.get('P@societe'), cite, 'le propriétaire voit le compte qui avait nommé');
+  assert.equal(lus.get('R@A1'), null, 'le responsable ne lit pas l\'uuid d\'un compte qu\'il ne voit pas');
+  assert.deepEqual(plateau.consignes, []);
+});
+
+test('une liste d\'uuid d\'une valeur json ne garde que les lignes visibles, sans dire combien manquent ; « tous » reste', async () => {
+  const plateau = await ouvrirUnePage({ session: 'P@societe' });
+  plateau.moteur().transaction((tx) => {
+    plateau.page.__base.outils.auditer(tx, {
+      societeId: plateau.ids.A, categorie: 'acces', action: 'essai_references', auteur: tx.un('users', plateau.ids.pA),
+      anciennes: { portee: 'tous', etablissement: plateau.uuids.B1 },
+      nouvelles: { portee: [plateau.uuids.A1, plateau.uuids.B1, plateau.uuids.A2], etablissement: plateau.uuids.A2 },
+    });
+  });
+  const [lue] = simple(plateau.page.Lire.ici('journal_audit')).filter((ligne) => ligne.action === 'essai_references');
+  assert.deepEqual(lue.anciennes_valeurs, { portee: 'tous', etablissement: null }, 'l\'établissement d\'une autre société est vide');
+  assert.deepEqual(lue.nouvelles_valeurs, { portee: [plateau.uuids.A1, plateau.uuids.A2], etablissement: plateau.uuids.A2 }, 'la liste ne garde que les établissements visibles');
+  const [enregistree] = simple(plateau.moteur().lire('journal_audit', (ligne) => ligne.action === 'essai_references'));
+  assert.deepEqual(enregistree.nouvelles_valeurs.portee, [plateau.uuids.A1, plateau.uuids.B1, plateau.uuids.A2], 'la base garde la valeur entière');
+});
+
+/** Les chemins des uuid d'une valeur json : « a.b » pour une clé, « a.b[] » pour un élément d'une liste. */
+function cheminsDesUuid(valeur, chemin = '') {
+  if (typeof valeur === 'string') {
+    return FORME_D_UN_UUID.test(valeur) ? [chemin] : [];
+  }
+  if (Array.isArray(valeur)) {
+    return valeur.flatMap((element) => cheminsDesUuid(element, `${chemin}[]`));
+  }
+  if (valeur !== null && typeof valeur === 'object') {
+    return Object.entries(valeur).flatMap(([cle, sous]) => cheminsDesUuid(sous, chemin === '' ? cle : `${chemin}.${cle}`));
+  }
+  return [];
+}
+
+/** Les uuid de chaque valeur json des lignes données qui ne sont pas sous une clé que cahier/2 déclare. */
+function uuidsNonDeclares(SCHEMA, lignesParTable) {
+  const ecarts = [];
+  Object.entries(lignesParTable).forEach(([table, lignes]) => {
+    Object.entries(SCHEMA.tables[table].colonnes).filter(([, def]) => def.type === 'json' || def.type === 'jsonb').forEach(([colonne, def]) => {
+      const declares = new Set((def.references || []).map((reference) => (reference.liste ? `${reference.chemin}[]` : reference.chemin)));
+      lignes.forEach((ligne) => cheminsDesUuid(ligne[colonne]).filter((chemin) => !declares.has(chemin))
+        .forEach((chemin) => ecarts.push(`${table}.${colonne} : ${chemin}`)));
+    });
+  });
+  return ecarts;
+}
+
+test('cahier/2 : les références json et la vue de la société passent dans le schéma ; une référence vers une table absente ou sans uuid arrête la génération', () => {
+  const { SCHEMA } = chargerLaPage();
+  assert.deepEqual(simple(SCHEMA.tables.affectations.colonnes.avant_la_nomination.references), [{ chemin: 'nomme_par', liste: false, table: 'users' }]);
+  ['anciennes_valeurs', 'nouvelles_valeurs'].forEach((colonne) => assert.deepEqual(simple(SCHEMA.tables.journal_audit.colonnes[colonne].references), [
+    { chemin: 'etablissement', liste: false, table: 'etablissements' }, { chemin: 'portee', liste: true, table: 'etablissements' },
+  ]));
+  assert.equal(SCHEMA.tables.notifications.colonnes.data.references, undefined);
+  assert.equal(SCHEMA.tables.etablissements.colonnes.est_etablissement_principal.vue_de_la_societe, true);
+  const declaration = 'références json : `nomme_par` → `users`';
+  const programme = [
+    'import json, sys',
+    `sys.path.insert(0, ${JSON.stringify(path.join(DOSSIER_DE_LA_MAQUETTE, 'outils'))})`,
+    'import generer_schema',
+    `texte = open(${JSON.stringify(CAHIER_2)}, encoding='utf-8').read()`,
+    `declaration = ${JSON.stringify(declaration)}`,
+    'assert texte.count(declaration) == 1',
+    'def essai(table):',
+    '    try:',
+    '        generer_schema.lire(texte.replace(declaration, declaration.replace("`users`", "`" + table + "`")))',
+    '        return None',
+    '    except generer_schema.ErreurDeLecture as erreur:',
+    '        return str(erreur)',
+    'print(json.dumps({"absente": essai("table_absente"), "sans_uuid": essai("identifiants")}, ensure_ascii=False))',
+  ].join('\n');
+  const env = { ...process.env, PYTHONDONTWRITEBYTECODE: '1', PATH: path.dirname(process.execPath) + path.delimiter + (process.env.PATH || '') };
+  const erreurs = JSON.parse(execFileSync('python3', ['-B', '-c', programme], { encoding: 'utf8', env, maxBuffer: 64 * 1024 * 1024 }));
+  assert.match(erreurs.absente, /affectations\.avant_la_nomination : la référence json « nomme_par » vise une table qui n'est pas générée : table_absente/u);
+  assert.match(erreurs.sans_uuid, /affectations\.avant_la_nomination : la référence json « nomme_par » vise identifiants, qui n'a pas d'uuid/u);
+});
+
+test('aucune valeur json, écrite par un geste ou par les données fictives, ne porte un uuid sous une clé non déclarée', async () => {
+  const plateau = await ouvrirUnePage({ session: 'P@societe' });
+  const jeton = (n) => uuidFictif(3000 + n);
+  const gestes = [
+    ['P@societe', 'autorisations.cocher', { compte: plateau.uuids.adminTousA, autorisations: ['client.view'], autorisations_societe: ['societe.responsables.nommer'] }],
+    ['AT@societe', 'compte.nommer_responsable', { compte: plateau.uuids.vendA1 }],
+    ['P@societe', 'compte.modifier', { compte: plateau.uuids.vendA2, role: 'administrateur', tous: false, etablissements: [plateau.uuids.A1] }],
+    ['P@societe', 'administrateur.portee', { compte: plateau.uuids.adminSelA, tous: false, etablissements: [plateau.uuids.A1, plateau.uuids.A2] }],
+    ['P@societe', 'administrateur.creer', { nom: 'Ada Admin', tous: false, etablissements: [plateau.uuids.A2] }, { jeton: jeton(1) }],
+    ['P@societe', 'compte.modifier', { compte: plateau.uuids.adminSelA, role: 'vendeur', etablissement: plateau.uuids.A2 }],
+    ['P@societe', 'compte.creer', { role: 'vendeur', etablissement: plateau.uuids.A1, nom: 'Victor Vend' }, { jeton: jeton(2) }],
+  ];
+  for (const [session, geste, donnees, options] of gestes) {
+    plateau.connecter(session);
+    const reponse = await plateau.appeler(geste, donnees, options || {});
+    assert.equal(reponse.ok, true, `${geste} : ${JSON.stringify(reponse.refus)}`);
+  }
+  const { SCHEMA } = plateau.page;
+  const tables = Object.keys(SCHEMA.tables).filter((table) => TABLES_DU_MODULE_1.includes(table));
+  const ecrites = Object.fromEntries(tables.map((table) => [table, simple(plateau.moteur().lire(table))]));
+  const portees = ecrites.journal_audit.flatMap((ligne) => [ligne.anciennes_valeurs, ligne.nouvelles_valeurs]).filter((valeur) => valeur !== null && Array.isArray(valeur.portee));
+  assert.ok(portees.length >= 3, 'les gestes ont écrit des portées au journal');
+  assert.deepEqual(uuidsNonDeclares(SCHEMA, ecrites), []);
+  const page = chargerLaPage();
+  const fictives = Object.fromEntries(JSON.parse(JSON.stringify(page.FICTIF.generer('2027-12-03', '66696374697665732d64752d6d6f64756c652d312d2d2d2d2d2d2d2d2d2d2d01'))));
+  assert.ok(fictives.affectations.some((ligne) => ligne.avant_la_nomination !== null), 'les données fictives ont une nomination en attente');
+  assert.deepEqual(uuidsNonDeclares(page.SCHEMA, fictives), []);
 });

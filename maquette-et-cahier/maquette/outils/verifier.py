@@ -463,9 +463,15 @@ def c6_messages(c):
 
 
 # Ce qu'un écran (app-*.js) ne nomme jamais (C7) : le moteur et la base sans portée, et tout ce qui les ouvre autrement
-# (F4 et m5 de la revue du module 1) : la liste des comptes de toutes les sociétés, l'accès des tests, les données
-# fictives, la persistance, la fabrique des moteurs, les déclencheurs, la déclaration d'un geste, les stockages de la
-# base et de la session, et l'accès calculé à un nom global (globalThis[…], window[…]) qui contournerait cette liste.
+# (F4 et m5 de la revue du module 1, F4 du second contrôle) : la liste des comptes de toutes les sociétés, l'accès des
+# tests, les données fictives, la persistance, la fabrique des moteurs, les déclencheurs, la déclaration d'un geste, les
+# stockages de la base et de la session ; l'accès calculé à un nom global (globalThis[…], window[…], self[…],
+# Reflect.…) ; le code fait d'un texte (Function(…), eval(…), constructor, setTimeout ou setInterval d'un texte) ; la
+# fenêtre prise comme une valeur (self, window ou globalThis hors d'un accès à un membre nommé, top, parent, frames,
+# opener, defaultView, window.window…), qui ouvrirait tout le reste par un alias ; Demonstration hors de .etat, .prete
+# et .bandeau, et GESTES hors de .definition, .noms et .ESPACES, ce qui refuse aussi leurs alias et leurs
+# déstructurations. La page construite enferme de plus la base dans une fermeture (build.py) : ces noms n'y sont pas
+# globaux ; C7 garde les écrans de les chercher.
 INTERDITS_DE_C7 = (
     (re.compile(r'(?<![\w$.])moteur\b'), 'moteur'),
     (re.compile(r'SCHEMA\s*\.\s*tables'), 'SCHEMA.tables'),
@@ -473,26 +479,57 @@ INTERDITS_DE_C7 = (
     (re.compile(r'(?<![\w$.])__base\b'), '__base'),
 )
 INTERDITS_DE_C7_AUX_ECRANS = (
-    (re.compile(r'(?<![\w$.])Demonstration\s*(\.\s*comptes\b|\[)'), 'Demonstration.comptes'),
+    (re.compile(r'(?<![\w$])Demonstration\s*(\.\s*comptes\b|\[)'), 'Demonstration.comptes'),
     (re.compile(r'(?<![\w$])__piliqi\b'), '__piliqi'),
     (re.compile(r'(?<![\w$.])FICTIF\b'), 'FICTIF'),
     (re.compile(r'(?<![\w$.])Persistance\b'), 'Persistance'),
     (re.compile(r'(?<![\w$.])Moteur\b'), 'Moteur'),
     (re.compile(r'(?<![\w$.])DECLENCHEURS\b'), 'DECLENCHEURS'),
-    (re.compile(r'(?<![\w$.])GESTES\s*\.\s*declarer\b'), 'GESTES.declarer'),
+    (re.compile(r'(?<![\w$])GESTES\s*\.\s*declarer\b'), 'GESTES.declarer'),
     (re.compile(r'(?<![\w$])sessionStorage\b'), 'sessionStorage'),
     (re.compile(r'(?<![\w$])indexedDB\b'), 'indexedDB'),
     (re.compile(r'(?<![\w$.])Session\s*\.\s*brancherStockage\b'), 'Session.brancherStockage'),
     (re.compile(r'(?<![\w$.])globalThis\s*\['), 'globalThis['),
     (re.compile(r'(?<![\w$.])window\s*\['), 'window['),
+    (re.compile(r'(?<![\w$.])self\s*\['), 'self['),
+    (re.compile(r'(?<![\w$.])Reflect\s*\.'), 'Reflect.'),
+    (re.compile(r'(?<![\w$.])Function\s*\('), 'Function('),
+    (re.compile(r'(?<![\w$.])eval\s*\('), 'eval('),
+    (re.compile(r'(?<![\w$])constructor\b'), 'constructor'),
+    (re.compile(r'(?<![\w$.])(?:setTimeout|setInterval)\s*\(\s*[\'"`]'), 'setTimeout ou setInterval d\'un texte'),
+    (re.compile(r'(?<![\w$])defaultView\b'), 'defaultView'),
+    (re.compile(r'(?<![\w$.])(?:self|window|globalThis)\b(?!\s*(?:\.\s*[A-Za-z_$]|\[))'), 'la fenêtre comme une valeur'),
+    (re.compile(r'(?<![\w$.])(?:self|window|globalThis)\s*\.\s*(?:self|window|globalThis|top|parent|frames|opener)\b'), 'la fenêtre comme une valeur'),
+    (re.compile(r'(?<![\w$.])(?:top|parent|frames|opener)\b'), 'la fenêtre comme une valeur'),
+    (re.compile(r'(?<![\w$])Demonstration\b(?!\s*(?:\.\s*(?:etat|prete|bandeau|comptes)\b|\[))'), 'Demonstration'),
+    (re.compile(r'(?<![\w$])GESTES\b(?!\s*\.\s*(?:definition|noms|ESPACES|declarer)\b)'), 'GESTES'),
+)
+
+
+# Ce qu'un fichier des gestes (base/gestes.js, base/gestes/*.js) ne nomme jamais (C7, second contrôle) : le moteur,
+# même par __base.moteur(). Un geste lit par la transaction (tx) dans sa cible et son action, et par ses outils (la
+# portée de la session) dans son rejeu, qui ne reçoit pas la transaction ; une lecture du moteur se ferait hors de la
+# transaction et hors de toute portée.
+INTERDITS_DE_C7_AUX_GESTES = (
+    (re.compile(r'(?<![\w$])moteur\b'), 'moteur'),
 )
 
 
 def c7_lectures_directes(c):
     """Aucun écran ne lit la base sans portée : les app-*.js ne nomment rien de INTERDITS_DE_C7 ni de
     INTERDITS_DE_C7_AUX_ECRANS ; demonstration.js ne nomme rien de INTERDITS_DE_C7 hors de Demonstration.comptes et de
-    __piliqi.lire, ses deux seules lectures directes permises."""
+    __piliqi.lire, ses deux seules lectures directes permises ; aucun fichier des gestes ne nomme rien de
+    INTERDITS_DE_C7_AUX_GESTES."""
     echecs = []
+    fichiers_des_gestes = [c['demo'] / 'base' / 'gestes.js', *sorted((c['demo'] / 'base' / 'gestes').glob('*.js'))]
+    for chemin in fichiers_des_gestes:
+        if not chemin.is_file():
+            continue
+        propre = sans_commentaires_ni_chaines(lire(chemin))
+        nom_court = chemin.relative_to(c['demo'] / 'base').as_posix()
+        for motif, nom in INTERDITS_DE_C7_AUX_GESTES:
+            for trouve in motif.finditer(propre):
+                echecs.append(f'C7 : {nom_court}:{numero_de_ligne(propre, trouve.start())} nomme « {nom} » : un geste lit par la transaction dans sa cible et son action, et par ses outils dans son rejeu ; il ne lit jamais le moteur hors de la transaction ni de la portée')
     for chemin in sorted(c['demo'].glob('app-*.js')):
         propre = sans_commentaires_ni_chaines(lire(chemin))
         for motif, nom in INTERDITS_DE_C7 + INTERDITS_DE_C7_AUX_ECRANS:

@@ -198,16 +198,17 @@ function stockageEnMemoire() {
  * Une page ouverte sur le monde complété, comme un onglet : { page, ids, uuids, noms (le nom de chaque uuid du
  * monde), horloge, stockage, consignes, ouverture, … }. Options : session (un type de compte de SESSIONS), indexedDB et IDBKeyRange (sinon mémoire seule),
  * horloge, versionSchema et empreinteDonnees (pour une remise à zéro), stockage (celui d'un onglet rechargé), secret
- * (celui que la page tire quand IndexedDB n'en garde pas ; SECRET_DES_PAGES par défaut).
+ * (celui que la page tire quand IndexedDB n'en garde pas ; SECRET_DES_PAGES par défaut), avantLeScellement (les gestes
+ * d'essai d'un test, déclarés avant que le catalogue se scelle, comme dans la page construite).
  */
 async function ouvrirUnePage(options = {}) {
   const {
     session = null, indexedDB = null, IDBKeyRange = null, horloge = horlogeDeTest(), versionSchema = null,
-    empreinteDonnees = EMPREINTE_DES_DONNEES, stockage = stockageEnMemoire(), secret = SECRET_DES_PAGES,
+    empreinteDonnees = EMPREINTE_DES_DONNEES, stockage = stockageEnMemoire(), secret = SECRET_DES_PAGES, avantLeScellement = null,
   } = options;
   const { lignes, ids, uuids, noms } = leMonde();
   const consignes = [];
-  const page = chargerLaPage({ console: { error: (...elements) => consignes.push(elements) } });
+  const page = chargerLaPage({ console: { error: (...elements) => consignes.push(elements) }, avantLeScellement });
   page.Session.brancherStockage(stockage);
   const ouverture = await page.Persistance.ouvrir({
     indexedDB,

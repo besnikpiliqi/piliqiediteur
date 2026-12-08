@@ -9,9 +9,11 @@
 
    Deux gestes portent un jeton de la société (actions_traitees_de_la_societe) : compte.creer et administrateur.creer,
    parce qu'« une demande de création répétée après une réponse perdue ne crée jamais un second compte » ; leur jeton
-   et l'empreinte de la demande s'écrivent aussi dans identifiants (jeton_de_creation, empreinte_de_creation). Leur
-   cible (portée et autorisation) se contrôle par `cible`, que le serveur appelle avant l'action comme avant le rejeu :
-   un jeton rejoué par un compte qui ne voit plus la cible ou n'a plus le droit reçoit la réponse d'une demande neuve.
+   et l'empreinte de la demande s'écrivent aussi dans identifiants (jeton_de_creation, empreinte_de_creation). Tout
+   contrôle qui porte sur l'auteur (portée, autorisations, cases qu'il peut donner) se fait dans `cible`, que le serveur
+   appelle avant l'action comme avant le rejeu, et jamais dans l'action (plan, 1.9) : un jeton rejoué par un compte qui
+   ne voit plus la cible ou n'a plus le droit reçoit la réponse d'une demande neuve. Le rejeu rend l'identifiant à qui
+   pourrait encore le voir par cette création (paiements-et-avoirs.md, « Demandes répétées »), sans rien écrire.
 
    Aucun id ne sort ni n'entre (isolation-et-lectures.md) : chaque geste reçoit les uuid des lignes qu'il vise (compte,
    etablissement, etablissements, notification) et rend { type, id } que le serveur rend sous l'uuid de la ligne ; le
@@ -95,31 +97,26 @@
   }
 
   /**
-   * Le compte créé par une demande déjà traitée, lu dans la portée de la session : hors de sa vue, il est introuvable,
-   * exactement comme une donnée absente, et le rejeu ne rend rien de lui.
-   */
-  function compteDuRejeu(outils, trace) {
-    const compte = outils.lire.un('users', trace.resultat_id);
-    if (compte === null) {
-      throw new Introuvable();
-    }
-    return compte;
-  }
-
-  /**
-   * L'identifiant et le rôle d'aujourd'hui du compte créé par une demande déjà traitée, lus eux aussi dans la portée de
-   * la session : quand la session ne lit plus l'identifiant (un vendeur que le propriétaire a nommé responsable depuis,
-   * pour le responsable qui l'avait créé) ou son affectation, le compte est introuvable au rejeu, comme une donnée
-   * absente ; l'identifiant, qui est aussi le premier mot de passe, ne sort jamais par le rejeu hors de la vue.
+   * L'identifiant du compte créé par une demande déjà traitée (paiements-et-avoirs.md, « Demandes répétées ») : rendu à
+   * qui pourrait encore le voir par cette création, le compte restant dans sa portée (le serveur l'a relu dans la
+   * portée de la session avant le rejeu, outils.resultat) : au propriétaire et au responsable, pour un vendeur ou un
+   * observateur de son établissement, par leur lecture des identifiants ; à l'administrateur qui l'a créé, par les
+   * lignes que sa demande a écrites (outils.ecritsParLaDemande), lui qui ne lit que le sien. Sinon (un
+   * vendeur que le propriétaire a nommé responsable depuis, pour le responsable qui l'avait créé) le compte est
+   * introuvable au rejeu, comme une donnée absente : l'identifiant, qui est aussi le premier mot de passe, ne sort
+   * jamais par le rejeu hors de cette vue.
    */
   function identifiantDuRejeu(outils, compte) {
-    const ligne = outils.lire.ici('identifiants', { user_id: compte.id })[0];
+    const ligne = outils.moi.role_societe === 'administrateur'
+      ? outils.ecritsParLaDemande('identifiants').find((identifiant) => identifiant.user_id === compte.id)
+      : outils.lire.ici('identifiants', { user_id: compte.id })[0];
     if (ligne === undefined) {
       throw new Introuvable();
     }
     return ligne;
   }
 
+  /** Le rôle d'aujourd'hui du compte créé par une demande déjà traitée, lu dans la portée de la session. */
   function roleDuRejeu(outils, compte) {
     if (compte.role_societe !== 'membre') {
       return compte.role_societe;
@@ -160,12 +157,12 @@
 
   /**
    * Les cases saisies pour un compte de membre (responsable, vendeur, observateur) dans un établissement, contrôlées
-   * pour son rôle et pour l'auteur : elles valent dans l'établissement ; celles d'un responsable ne sont que les trois
-   * que le propriétaire coche seul ; jamais les graphiques ni l'ajout des charges à un vendeur ou à un observateur,
-   * jamais les notes de frais à un observateur ; un responsable ne coche jamais au-delà des siennes ni le livre de
-   * police.
+   * pour son rôle et pour l'établissement : elles valent dans l'établissement ; celles d'un responsable ne sont que les
+   * trois que le propriétaire coche seul ; jamais les graphiques ni l'ajout des charges à un vendeur ou à un
+   * observateur, jamais les notes de frais à un observateur. Ce que l'auteur peut donner se contrôle à part
+   * (verifierLesCasesDeLAuteur).
    */
-  function verifierLesCasesDUnMembre(tx, auteur, role, etablissement, cles) {
+  function verifierLesCasesDUnMembre(tx, role, etablissement, cles) {
     const referentiel = new Set(tx.lire('referentiel_autorisations_etablissement').map((ligne) => ligne.cle));
     const valables = D.casesValables(tx, etablissement);
     cles.forEach((cle) => {
@@ -180,9 +177,6 @@
       if (cles.some((cle) => !D.CASES_DU_PROPRIETAIRE.includes(cle))) {
         throw O.refus('refus.autorisations.responsable_sans_case');
       }
-      if (cles.length > 0 && auteur.role_societe !== 'proprietaire') {
-        throw new RefusAutorisation({ autorisation: 'proprietaire' });
-      }
       return;
     }
     if (cles.some((cle) => D.CASES_JAMAIS_AU_VENDEUR.includes(cle))) {
@@ -190,6 +184,29 @@
     }
     if (role === 'observateur' && cles.includes(D.CASE_DES_NOTES_DE_FRAIS)) {
       throw O.refus('refus.autorisations.notes_de_frais_de_l_observateur');
+    }
+  }
+
+  /**
+   * Les cases qu'un auteur donne à un compte de membre qu'il crée, contrôlées pour lui (dans la cible d'un geste à
+   * jeton, plan, 1.9) : une case inconnue est une saisie forgée ; seul le propriétaire coche les cases d'un
+   * responsable ; un responsable ne coche jamais au-delà des siennes ni le livre de police.
+   */
+  function verifierLesCasesDeLAuteur(tx, auteur, role, etablissement, cles) {
+    const referentiel = new Set(tx.lire('referentiel_autorisations_etablissement').map((ligne) => ligne.cle));
+    cles.forEach((cle) => {
+      if (!referentiel.has(cle)) {
+        throw new ErreurTechnique(`case inconnue : ${cle}`, { motif: 'saisie' });
+      }
+    });
+    if (role === 'responsable' && cles.length > 0 && auteur.role_societe !== 'proprietaire') {
+      throw new RefusAutorisation({ autorisation: 'proprietaire' });
+    }
+    if (C.roleDans(tx, auteur, etablissement.id) === 'responsable') {
+      const permises = casesDuResponsable(tx, auteur, etablissement.id);
+      if (cles.some((cle) => !permises.includes(cle))) {
+        throw O.refus('refus.autorisations.au_dela_des_siennes');
+      }
     }
   }
 
@@ -347,22 +364,17 @@
       } else {
         exigerProprietaireOuResponsable(tx, auteur, etablissement.id);
       }
-      return { role, etablissement };
+      const cases = donnees.autorisations === undefined ? D.modele(tx, role, etablissement) : O.listeDeTextes(donnees.autorisations, 'autorisations');
+      verifierLesCasesDeLAuteur(tx, auteur, role, etablissement, cases);
+      return { role, etablissement, cases };
     },
     action(tx, donnees, session, outils) {
       const auteur = outils.moi;
-      const { role, etablissement } = outils.cible;
+      const { role, etablissement, cases } = outils.cible;
       verifierLaSocieteEntreprise(tx.un('societes', auteur.societe_id), 'refus.comptes.pas_de_membre_dans_un_cabinet');
       verifierEtablissementOuvert(etablissement, 'refus.comptes.etablissement_ferme');
       const nom = O.texteObligatoire(donnees.nom, 255, 'refus.comptes.nom_obligatoire');
-      const cases = donnees.autorisations === undefined ? D.modele(tx, role, etablissement) : O.listeDeTextes(donnees.autorisations, 'autorisations');
-      verifierLesCasesDUnMembre(tx, auteur, role, etablissement, cases);
-      if (C.roleDans(tx, auteur, etablissement.id) === 'responsable') {
-        const permises = casesDuResponsable(tx, auteur, etablissement.id);
-        if (cases.some((cle) => !permises.includes(cle))) {
-          throw O.refus('refus.autorisations.au_dela_des_siennes');
-        }
-      }
+      verifierLesCasesDUnMembre(tx, role, etablissement, cases);
       const maintenant = tx.maintenant();
       const valeur = O.tirerIdentifiant(tx);
       const compte = tx.inserer('users', {
@@ -394,17 +406,13 @@
       }
       return { type: 'users', id: compte.id, identifiant: valeur, role, nom, etablissement: etablissement.uuid };
     },
-    /* Une fois la cible contrôlée comme pour une demande neuve : l'état enregistré du compte créé, tout entier lu dans
-       la portée de la session (hors de sa vue, il est introuvable, comme une donnée absente) : son identifiant (qui ne
-       change jamais), son rôle et son nom d'aujourd'hui, l'établissement de son identifiant. */
-    rejouer(tx, trace, donnees, session, outils) {
-      const compte = compteDuRejeu(outils, trace);
+    /* Une fois la cible contrôlée comme pour une demande neuve et le compte créé relu dans la portée de la session par
+       le serveur (outils.resultat) : son identifiant (qui ne change jamais), à qui peut encore le voir par cette
+       création, son rôle et son nom d'aujourd'hui, l'établissement de la demande. */
+    rejouer(trace, donnees, session, outils) {
+      const compte = outils.resultat;
       const identifiant = identifiantDuRejeu(outils, compte);
-      const etablissement = outils.lire.un('etablissements', identifiant.etablissement_id);
-      if (etablissement === null) {
-        throw new Introuvable();
-      }
-      return { type: 'users', id: compte.id, identifiant: identifiant.identifiant, role: roleDuRejeu(outils, compte), nom: compte.name, etablissement: etablissement.uuid };
+      return { type: 'users', id: compte.id, identifiant: identifiant.identifiant, role: roleDuRejeu(outils, compte), nom: compte.name, etablissement: outils.cible.etablissement.uuid };
     },
     confirmation: (resultat) => ({ cle_message: `confirmation.compte.creer.${resultat.role}`, parametres: { nom: resultat.nom, identifiant: resultat.identifiant } }),
   });
@@ -834,10 +842,10 @@
             throw new RefusAutorisation({ autorisation: 'equipe.vendeurs_observateurs' });
           }
         }
-        verifierLesCasesDUnMembre(tx, auteur, etat.role, etablissement, ajoutees);
+        verifierLesCasesDUnMembre(tx, etat.role, etablissement, ajoutees);
       } else if (etat.role === 'responsable') {
         exigerLeProprietaire(auteur);
-        verifierLesCasesDUnMembre(tx, auteur, 'responsable', tx.un('etablissements', etat.etablissementId), voulues);
+        verifierLesCasesDUnMembre(tx, 'responsable', tx.un('etablissements', etat.etablissementId), voulues);
       } else {
         exigerLeProprietaire(auteur);
         const referentiel = new Set(tx.lire('referentiel_autorisations_etablissement').map((ligne) => ligne.cle));
@@ -999,10 +1007,10 @@
       });
       return { type: 'users', id: compte.id, identifiant: valeur, nom };
     },
-    /* Une fois la cible contrôlée comme pour une demande neuve : l'état enregistré de l'administrateur créé, lu dans la
-       portée de la session, son identifiant et son nom d'aujourd'hui. */
-    rejouer(tx, trace, donnees, session, outils) {
-      const compte = compteDuRejeu(outils, trace);
+    /* Une fois la cible contrôlée comme pour une demande neuve et l'administrateur créé relu dans la portée de la
+       session par le serveur (outils.resultat) : son identifiant et son nom d'aujourd'hui. */
+    rejouer(trace, donnees, session, outils) {
+      const compte = outils.resultat;
       return { type: 'users', id: compte.id, identifiant: identifiantDuRejeu(outils, compte).identifiant, nom: compte.name };
     },
     confirmation: (resultat) => ({ cle_message: 'confirmation.administrateur.creer', parametres: { nom: resultat.nom, identifiant: resultat.identifiant } }),

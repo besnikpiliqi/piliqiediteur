@@ -4,8 +4,12 @@
    une clé absente, son détail à la console seulement), l'annulation de tout ce qu'un geste refusé avait écrit, les
    branchements de la persistance, et le déterminisme : deux pages qui jouent la même suite écrivent les mêmes lignes,
    sans hasard ni heure réelle. Le résultat désigne sa ligne par { type (nom polymorphe), uuid }, vérifié dans la
-   transaction : aucune clé « id », « *_id » ni colonne secrète ne sort. Les gestes « essai.* » sont déclarés par le
-   test, dans le catalogue de sa seule page ; un geste d'essai à jeton déclare sa cible et son rejeu (AVEC_JETON). */
+   transaction : aucune clé « id », « *_id » ni colonne secrète ne sort. Rien après la validation ne change un succès
+   en refus : la réponse entière, confirmation comprise, se vérifie avant elle ; la session s'écrit avant elle et
+   revient telle qu'elle était quand elle échoue ; une annonce qui lève ne change pas la réponse. Les gestes « essai.* »
+   sont déclarés par le test, dans le catalogue de sa seule page, avant qu'il se scelle ; scellé, le catalogue refuse
+   toute déclaration, et ni lui ni une définition ne se changent. Un geste d'essai à jeton déclare sa cible et son
+   rejeu (AVEC_JETON). */
 'use strict';
 
 const fs = require('node:fs');
@@ -13,7 +17,7 @@ const path = require('node:path');
 const crypto = require('node:crypto');
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { ouvrirUnePage, simple, INSTANT_DU_MONDE } = require('./plateau.js');
+const { ouvrirUnePage, simple, stockageEnMemoire, INSTANT_DU_MONDE } = require('./plateau.js');
 const { fauxIndexedDB } = require('./faux-navigateur.js');
 const { DOSSIER_DE_LA_BASE, FICHIERS_DE_LA_PAGE, chargerLaPage } = require('./charger.js');
 const { uuidFictif } = require('./contexte.js');
@@ -26,16 +30,24 @@ const TABLE_DU_NOM = chargerLaPage().SCHEMA.nomsPolymorphes;
  */
 const AVEC_JETON = Object.freeze({
   cible: () => null,
-  rejouer: (tx, trace) => ({ type: TABLE_DU_NOM[trace.resultat_type], id: trace.resultat_id }),
+  rejouer: (trace) => ({ type: TABLE_DU_NOM[trace.resultat_type], id: trace.resultat_id }),
 });
 
 const STRUCTURE = Object.freeze({ cle_message: 'refus.base.structure', parametres: {}, regle: null });
 const TEXTE_DE_LA_CONSOLE = 'PILIQI (démonstration) : refus.base.structure';
 
-/** Une page ouverte sur une session, avec les gestes d'essai donnés, le compteur remis à zéro. */
+/**
+ * Une page ouverte sur une session, avec les gestes d'essai donnés (déclarés avant que le catalogue se scelle ; une
+ * fonction reçoit les noms globaux de la page et rend les gestes), le compteur remis à zéro.
+ */
 async function pageDEssai(session, gestes = {}) {
-  const plateau = await ouvrirUnePage({ session });
-  Object.entries(gestes).forEach(([nom, definition]) => plateau.page.GESTES.declarer(nom, definition));
+  const plateau = await ouvrirUnePage({
+    session,
+    avantLeScellement: (page) => {
+      const definitions = typeof gestes === 'function' ? gestes(page) : gestes;
+      Object.entries(definitions).forEach(([nom, definition]) => page.GESTES.declarer(nom, definition));
+    },
+  });
   plateau.page.serveur.remettreLeCompteur();
   return plateau;
 }
@@ -111,6 +123,29 @@ test('des données sans prototype, ou d\'une autre page, sont un objet', async (
   assert.equal((await plateau.appeler('essai.lire_les_donnees', sansPrototype)).resultat.vu, 'Lyon');
   const dUnAutreContexte = plateau.page.globalThis.JSON.parse('{"ville":"Nice"}');
   assert.equal((await plateau.appeler('essai.lire_les_donnees', dUnAutreContexte)).resultat.vu, 'Nice');
+});
+
+test('le catalogue se scelle une fois la page chargée : un geste déclaré ensuite lève, et ni le catalogue ni une définition ne se changent', async () => {
+  const plateau = await ouvrirUnePage({ session: 'V@A1' });
+  const { GESTES } = plateau.page;
+  const leve = (erreur) => erreur.name === 'TypeError';
+  assert.equal(GESTES.estScelle(), true);
+  const noms = GESTES.noms();
+  assert.throws(() => GESTES.declarer('essai.apres_le_chargement', { espace: 'public', action: () => ({}) }), (erreur) => erreur.detail.motif === 'gestes_scelles');
+  assert.equal(GESTES.definition('essai.apres_le_chargement'), null);
+  assert.deepEqual(GESTES.noms(), noms);
+  const creer = GESTES.definition('compte.creer');
+  const { cible } = creer;
+  assert.equal(Object.isFrozen(GESTES), true);
+  assert.equal(Object.isFrozen(creer), true);
+  assert.throws(() => { GESTES.definition = () => null; }, leve);
+  assert.throws(() => { GESTES.declarer = () => null; }, leve);
+  assert.throws(() => { creer.cible = () => null; }, leve);
+  assert.throws(() => { creer.autorisation = null; }, leve);
+  assert.equal(GESTES.definition('compte.creer'), creer);
+  assert.equal(GESTES.definition('compte.creer').cible, cible);
+  const refus = await plateau.appeler('compte.creer', { role: 'vendeur', etablissement: plateau.uuids.A1, nom: 'Nina Nouvelle' }, { jeton: uuidFictif(230) });
+  assert.equal(refus.ok, false, 'le vendeur ne crée toujours pas de compte');
 });
 
 test('l\'origine se contrôle avant le geste, le geste avant les données, les données avant le jeton', async () => {
@@ -194,9 +229,7 @@ test('chaque refus d\'une action passe par le catalogue ; une clé absente rend 
   const lancer = (erreur) => ({ espace: 'societe', action: () => {
     throw erreur();
   } });
-  const plateau = await ouvrirUnePage({ session: 'P@societe' });
-  const { RefusMetier, RefusAutorisation, Introuvable, ErreurTechnique } = plateau.page;
-  const gestes = {
+  const plateau = await pageDEssai('P@societe', ({ RefusMetier, RefusAutorisation, Introuvable, ErreurTechnique }) => ({
     'essai.refus_connu': lancer(() => new RefusMetier({ cle_message: 'refus.comptes.ni_soi_ni_le_proprietaire' })),
     'essai.refus_avec_parametre': lancer(() => new RefusMetier({ cle_message: 'refus.etablissements.ne_se_rouvre_pas', parametres: { date: '2027-12-03' } })),
     'essai.refus_inconnu': lancer(() => new RefusMetier({ cle_message: 'refus.comptes.motif_invente' })),
@@ -207,8 +240,7 @@ test('chaque refus d\'une action passe par le catalogue ; une clé absente rend 
     'essai.technique': lancer(() => new ErreurTechnique('panne du moteur', { motif: 'essai' })),
     'essai.erreur_de_node': lancer(() => new TypeError('lecture de undefined')),
     'essai.valeur_lancee': lancer(() => 'une simple chaîne'),
-  };
-  Object.entries(gestes).forEach(([nom, definition]) => plateau.page.GESTES.declarer(nom, definition));
+  }));
   assert.deepEqual(refusDe(await plateau.appeler('essai.refus_connu')), { cle_message: 'refus.comptes.ni_soi_ni_le_proprietaire', parametres: {}, regle: null });
   const avecDate = refusDe(await plateau.appeler('essai.refus_avec_parametre'));
   assert.deepEqual(avecDate, { cle_message: 'refus.etablissements.ne_se_rouvre_pas', parametres: { date: '2027-12-03' }, regle: null });
@@ -370,9 +402,7 @@ test('avant : son résultat s\'ajoute aux données ; l\'empreinte du jeton reste
 
 test('avant refuse : rien d\'écrit, le jeton reste libre ; une panne du service rend refus.base.structure', async () => {
   let reponseDuService = 'refus';
-  const plateau = await ouvrirUnePage({ session: 'P@societe' });
-  const { RefusMetier } = plateau.page;
-  plateau.page.GESTES.declarer('essai.service_qui_refuse', {
+  const plateau = await pageDEssai('P@societe', ({ RefusMetier }) => ({ 'essai.service_qui_refuse': {
     espace: 'societe',
     jeton: 'societe',
     ...AVEC_JETON,
@@ -389,7 +419,7 @@ test('avant refuse : rien d\'écrit, le jeton reste libre ; une panne du service
       tx.modifier('etablissements', donnees.etablissement_id, { ville: donnees.ville });
       return { type: 'etablissements', id: donnees.etablissement_id };
     },
-  });
+  } }));
   const photo = plateau.photo();
   const donnees = { etablissement_id: plateau.ids.A1 };
   assert.equal(refusDe(await plateau.appeler('essai.service_qui_refuse', donnees, { jeton: uuidFictif(22) })).cle_message, 'refus.comptes.ni_soi_ni_le_proprietaire');
@@ -561,6 +591,141 @@ test('un résultat qui désigne une ligne absente, ou d\'une table sans uuid : r
   assert.deepEqual(refusDe(await plateau.appeler('essai.ligne_absente')), STRUCTURE);
   assert.deepEqual(refusDe(await plateau.appeler('essai.table_sans_uuid')), STRUCTURE);
   consignesDe(plateau).forEach(([, detail]) => assert.match(detail.message, /n'a pas d'uuid/u));
+});
+
+/* ---------- Rien après la validation ne change un succès en refus (plan, 1.9, étapes 6 à 9) ---------- */
+
+/** Un geste d'essai qui écrit le téléphone de l'établissement du panneau, avec la confirmation donnée. */
+function gesteDuTelephone(confirmation) {
+  return {
+    espace: 'etablissement',
+    action: (tx, donnees, session) => {
+      tx.modifier('etablissements', session.etablissement_id, { telephone: '01 02 03 04 05' });
+      return { type: 'etablissements', id: session.etablissement_id };
+    },
+    confirmation,
+  };
+}
+
+test('une confirmation qui porterait un id, ou qui lève : refus.base.structure, et rien n\'est écrit (la réponse se vérifie avant la validation)', async () => {
+  const plateau = await pageDEssai('P@A1', {
+    'essai.confirmation_avec_un_id': gesteDuTelephone(() => ({ cle_message: 'confirmation.deconnexion', parametres: { etablissement_id: 1 } })),
+    'essai.confirmation_qui_leve': gesteDuTelephone(() => {
+      throw new Error('confirmation impossible');
+    }),
+  });
+  const photo = plateau.photo();
+  const telephone = plateau.moteur().un('etablissements', plateau.ids.A1).telephone;
+  for (const geste of ['essai.confirmation_avec_un_id', 'essai.confirmation_qui_leve']) {
+    const reponse = await plateau.appeler(geste);
+    assert.deepEqual(refusDe(reponse), STRUCTURE, geste);
+    assert.match(plateau.texte(reponse.refus), /Rien n’a été modifié/u);
+    assert.equal(plateau.photo(), photo, geste);
+    assert.equal(plateau.moteur().un('etablissements', plateau.ids.A1).telephone, telephone, geste);
+  }
+  const messages = consignesDe(plateau).map(([, detail]) => detail.message);
+  assert.match(messages[0], /\.etablissement_id ne sort jamais de la base/u);
+  assert.equal(messages[1], 'confirmation impossible');
+});
+
+/** Un stockage d'onglet dont l'écriture lève tant que `refuser` est vrai (stockage plein ou bloqué). */
+function stockageQuiRefuse() {
+  const stockage = stockageEnMemoire();
+  const ecrire = stockage.setItem;
+  stockage.refuser = true;
+  stockage.setItem = (cle, valeur) => {
+    if (stockage.refuser) {
+      throw new Error('QuotaExceededError');
+    }
+    ecrire(cle, valeur);
+  };
+  return stockage;
+}
+
+test('la session s\'écrit avant la validation : un stockage qui refuse d\'écrire annule toute la connexion, et le refus dit vrai', async () => {
+  const stockage = stockageQuiRefuse();
+  const plateau = await ouvrirUnePage({ stockage });
+  const photo = plateau.photo();
+  const entrees = plateau.moteur().lire('journal_audit').length;
+  const avant = simple(plateau.moteur().un('users', plateau.ids.vendA2));
+  const reponse = await plateau.appeler('connexion.demonstration', { compte: plateau.uuids.vendA2 });
+  assert.deepEqual(refusDe(reponse), STRUCTURE);
+  assert.match(plateau.texte(reponse.refus), /Rien n’a été modifié/u);
+  assert.equal(plateau.photo(), photo);
+  assert.equal(plateau.moteur().lire('journal_audit').length, entrees);
+  assert.deepEqual(simple(plateau.moteur().un('users', plateau.ids.vendA2)), avant);
+  assert.equal(stockage.getItem('piliqi-session'), null);
+  assert.equal(consignesDe(plateau)[0][1].message, 'QuotaExceededError');
+
+  stockage.refuser = false;
+  const connexion = await plateau.appeler('connexion.demonstration', { compte: plateau.uuids.vendA2 });
+  assert.equal(connexion.ok, true);
+  assert.equal(JSON.parse(stockage.getItem('piliqi-session')).user_id, plateau.ids.vendA2);
+  assert.equal(plateau.moteur().lire('journal_audit').length > entrees, true);
+});
+
+test('une validation qui échoue après l\'écriture de la session remet la session d\'avant', async () => {
+  const plateau = await pageDEssai('P@societe');
+  const avant = plateau.stockage.getItem('piliqi-session');
+  const serveurInterne = plateau.page.__base.serveur;
+  const vues = [];
+  serveurInterne.brancherPorte({
+    mode: 'essai',
+    ecrire(preparer) {
+      const preparee = preparer(plateau.moteur());
+      vues.push(JSON.parse(plateau.stockage.getItem('piliqi-session')).user_id);
+      preparee.jeter();
+      return Promise.reject(new Error('disque plein'));
+    },
+    rattraper: () => Promise.resolve(null),
+  });
+  const photo = plateau.photo();
+  assert.deepEqual(refusDe(await plateau.appeler('connexion.demonstration', { compte: plateau.uuids.vendA2 })), STRUCTURE);
+  assert.deepEqual(vues, [plateau.ids.vendA2], 'la session du geste est écrite avant la validation');
+  assert.equal(plateau.stockage.getItem('piliqi-session'), avant, 'puis remise telle qu\'elle était');
+  assert.equal(plateau.photo(), photo);
+
+  const sansSession = await pageDEssai('public');
+  sansSession.page.__base.serveur.brancherPorte({
+    mode: 'essai',
+    ecrire(preparer) {
+      preparer(sansSession.moteur()).jeter();
+      return Promise.reject(new Error('disque plein'));
+    },
+    rattraper: () => Promise.resolve(null),
+  });
+  assert.deepEqual(refusDe(await sansSession.appeler('connexion.demonstration', { compte: sansSession.uuids.vendA2 })), STRUCTURE);
+  assert.equal(sansSession.stockage.getItem('piliqi-session'), null, 'un onglet sans session le reste');
+});
+
+test('sur IndexedDB plein, la connexion est refusée (refus.base.quota), rien n\'est écrit et la session d\'avant revient', async () => {
+  const disque = fauxIndexedDB();
+  const plateau = await ouvrirUnePage({ session: 'P@societe', indexedDB: disque.indexedDB, IDBKeyRange: disque.IDBKeyRange });
+  const avant = plateau.stockage.getItem('piliqi-session');
+  const photo = plateau.photo();
+  disque.regler({ quota: 0 });
+  const reponse = await plateau.appeler('connexion.demonstration', { compte: plateau.uuids.vendA2 });
+  assert.deepEqual(reponse, { ok: false, refus: { cle_message: 'refus.base.quota', parametres: {}, regle: null } });
+  assert.equal(plateau.stockage.getItem('piliqi-session'), avant);
+  assert.equal(plateau.photo(), photo);
+  assert.equal(plateau.page.Persistance.numero(), 0);
+  disque.regler({ quota: null });
+  assert.equal((await plateau.appeler('connexion.demonstration', { compte: plateau.uuids.vendA2 })).ok, true);
+  assert.equal(JSON.parse(plateau.stockage.getItem('piliqi-session')).user_id, plateau.ids.vendA2);
+});
+
+test('une annonce aux autres onglets qui lève ne change pas la réponse : ok, écrit, la console le dit', async () => {
+  const disque = fauxIndexedDB();
+  const plateau = await ouvrirUnePage({ session: 'P@societe', indexedDB: disque.indexedDB, IDBKeyRange: disque.IDBKeyRange });
+  const serveurInterne = plateau.page.__base.serveur;
+  serveurInterne.brancherAnnonce(() => {
+    throw new Error('canal fermé');
+  });
+  const reponse = await plateau.appeler('compte.suspendre', { compte: plateau.uuids.obsA1 });
+  assert.equal(reponse.ok, true);
+  assert.equal(plateau.moteur().un('users', plateau.ids.obsA1).statut, 'suspendu');
+  assert.equal(plateau.page.Persistance.numero(), 1);
+  assert.deepEqual(consignesDe(plateau), [['PILIQI (démonstration) : annonce impossible aux autres onglets', { message: 'canal fermé' }]]);
 });
 
 test('les outils de l\'action : lectures dans la portée, le compte connecté, l\'empreinte et le jeton', async () => {

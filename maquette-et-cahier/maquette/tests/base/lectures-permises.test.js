@@ -5,8 +5,11 @@
    la portée de la personne (propriétaire : tous ses établissements, les administrateurs avec leur portée et les
    comptes de membre, jamais lui-même ni l'expert-comptable ; administrateur : ses établissements et leurs comptes de
    membre).
-   LP-16 : les destinataires des notifications de la société (le propriétaire actif, sauf quand il est l'auteur), son
-   seul uuid ; l'établissement nommé se cherche dans la portée de la session, sans oracle d'existence.
+   LP-16 : les destinataires des notifications de la société (le propriétaire actif, sauf quand il est l'auteur),
+   nommés par le mot « proprietaire », jamais par l'uuid de son compte, que la session ne voit pas toujours ;
+   l'établissement nommé se cherche dans la portée de la session, sans oracle d'existence.
+   est_etablissement_principal (« vue de la société ») ne sort, par LP-01 comme par Lire, qu'au propriétaire et à
+   l'administrateur de tous les établissements ; tout autre compte lit la même valeur vide.
    Une ligne y est désignée par son uuid, jamais par son id interne (plan, 1.6). */
 'use strict';
 
@@ -90,6 +93,36 @@ test('LP-01, propriétaire d\'une autre société : la sienne seulement', async 
   assert.deepEqual(nomsDesMembres(plateau, lue), ['vendB1']);
 });
 
+test('LP-01 et Lire : est_etablissement_principal ne sort qu\'au propriétaire et à l\'administrateur de tous les établissements', async () => {
+  const principalDeA = (plateau) => plateau.moteur().lire('etablissements', (ligne) => ligne.societe_id === plateau.ids.A && ligne.est_etablissement_principal).map((ligne) => ligne.uuid);
+  const proprietaire = await ouvrirUnePage({ session: 'P@societe' });
+  const [principal] = principalDeA(proprietaire);
+  assert.equal(typeof principal, 'string', 'la société A a un établissement principal');
+  for (const type of ['P@societe', 'AT@societe']) {
+    const plateau = await ouvrirUnePage({ session: type });
+    const lue = lp01(plateau).lue.etablissements;
+    assert.deepEqual(lue.filter((fiche) => fiche.est_etablissement_principal === true).map((fiche) => fiche.uuid), [principal], type);
+    assert.ok(lue.every((fiche) => typeof fiche.est_etablissement_principal === 'boolean'), type);
+    assert.deepEqual(simple(plateau.page.Lire.ici('etablissements')).filter((ligne) => ligne.est_etablissement_principal === true).map((ligne) => ligne.uuid), [principal], type);
+  }
+  for (const type of ['AT@A1', 'P@A1', 'P@A2']) {
+    const plateau = await ouvrirUnePage({ session: type });
+    assert.ok(simple(plateau.page.Lire.ici('etablissements')).every((ligne) => typeof ligne.est_etablissement_principal === 'boolean'), type);
+  }
+  const lusParLesAutres = [];
+  for (const type of ['AS@societe', 'AS@A1', 'R@A1', 'V@A1', 'O@A1', 'V2@A2', 'VB@B1', 'MC@cabinet', 'MC@C1']) {
+    const plateau = await ouvrirUnePage({ session: type });
+    const lignes = simple(plateau.page.Lire.ici('etablissements'));
+    assert.ok(lignes.length > 0, `${type} lit au moins un établissement`);
+    lignes.forEach((ligne) => lusParLesAutres.push([type, ligne.est_etablissement_principal]));
+    if (type === 'AS@societe') {
+      lp01(plateau).lue.etablissements.forEach((fiche) => lusParLesAutres.push([`${type} (LP-01)`, fiche.est_etablissement_principal]));
+    }
+  }
+  assert.deepEqual(lusParLesAutres.filter(([, valeur]) => valeur !== null), [], 'tout compte qui ne voit pas toute la société lit la même valeur vide');
+  assert.ok(lusParLesAutres.some(([type]) => type === 'AS@societe (LP-01)'));
+});
+
 test('LP-01 : un compte suspendu reste dans la liste et ne compte plus', async () => {
   const plateau = await ouvrirUnePage({ session: 'P@societe' });
   assert.equal((await plateau.appeler('compte.suspendre', { compte: plateau.uuids.vendA1 })).ok, true);
@@ -136,11 +169,13 @@ function lp16(plateau, demande) {
   }
 }
 
-test('LP-16 : le propriétaire actif, son seul uuid, pour chaque événement de la liste', async () => {
+test('LP-16 : le propriétaire actif, nommé par le mot proprietaire, jamais par son uuid, pour chaque événement de la liste', async () => {
   const plateau = await ouvrirUnePage({ session: 'V@A1' });
+  assert.equal(plateau.page.Lire.parUuid('users', plateau.uuids.pA), null, 'le vendeur ne voit pas le compte du propriétaire');
   plateau.page.__base.lp.EVENEMENTS_DES_NOTIFICATIONS.forEach((evenement) => {
-    assert.deepEqual(lp16(plateau, { evenement }).lue, [{ compte: plateau.uuids.pA }], evenement);
-    assert.deepEqual(lp16(plateau, { evenement, etablissement: plateau.uuids.A1 }).lue, [{ compte: plateau.uuids.pA }], evenement);
+    assert.deepEqual(lp16(plateau, { evenement }).lue, [{ destinataire: 'proprietaire' }], evenement);
+    assert.deepEqual(lp16(plateau, { evenement, etablissement: plateau.uuids.A1 }).lue, [{ destinataire: 'proprietaire' }], evenement);
+    assert.equal(JSON.stringify(lp16(plateau, { evenement }).lue).includes(plateau.uuids.pA), false, evenement);
   });
   assert.deepEqual(plateau.consignes, []);
 });
@@ -197,7 +232,7 @@ test('LP-16 : le propriétaire n\'est pas prévenu de ses propres gestes', async
 
 test('LP-16 : un cabinet prévient son propriétaire', async () => {
   const plateau = await ouvrirUnePage({ session: 'MC@cabinet' });
-  assert.deepEqual(lp16(plateau, { evenement: 'premiere_connexion' }).lue, [{ compte: plateau.uuids.pC }]);
+  assert.deepEqual(lp16(plateau, { evenement: 'premiere_connexion' }).lue, [{ destinataire: 'proprietaire' }]);
 });
 
 test('LP-16 : un événement hors de la liste, un établissement hors de la portée, d\'une autre société ou absent, une session publique : la même erreur', async () => {

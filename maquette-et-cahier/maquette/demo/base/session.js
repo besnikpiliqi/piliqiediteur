@@ -417,20 +417,46 @@ const Session = (() => {
     });
   }
 
-  /** La plume de la session : base/serveur.js la prend une seule fois, à son chargement. */
+  /**
+   * La plume de la session : base/serveur.js la prend une seule fois, à son chargement. Elle lit la session brute et la
+   * remplace dans la transaction du geste, avant sa validation (plan, 1.9, étape 6) : un stockage qui refuse d'écrire
+   * lève, ce qui annule toute la transaction, et la fonction qu'elle rend remet la session d'avant quand la transaction
+   * échoue après coup.
+   */
   function prendreLaPlume() {
     if (plumePrise) {
       throw new ErreurTechnique('la plume de la session est déjà prise', { motif: 'session' });
     }
     plumePrise = true;
     return Object.freeze({
-      ecrire(session) {
-        if (!__base.sessions.bienFormee(session)) {
+      /**
+       * Remplace la session de l'onglet par `session` (null l'efface). Une session mal formée, ou un stockage qui refuse
+       * de lire ou d'écrire, lève une erreur et ne change rien. Rend la fonction qui remet la session d'avant, telle que
+       * le stockage la tenait ; quand le stockage refuse aussi de la remettre, la session s'efface, pour qu'aucune session
+       * d'un geste annulé ne reste ouverte.
+       */
+      remplacer(session) {
+        if (session !== null && !__base.sessions.bienFormee(session)) {
           throw new ErreurTechnique('session mal formée', { motif: 'session' });
         }
-        stockage.setItem(CLE, JSON.stringify(session));
+        const avant = stockage.getItem(CLE);
+        if (session === null) {
+          stockage.removeItem(CLE);
+        } else {
+          stockage.setItem(CLE, JSON.stringify(session));
+        }
+        return () => {
+          try {
+            if (typeof avant === 'string') {
+              stockage.setItem(CLE, avant);
+            } else {
+              stockage.removeItem(CLE);
+            }
+          } catch (erreur) {
+            effacer();
+          }
+        };
       },
-      effacer,
       brute: lireBrute,
     });
   }

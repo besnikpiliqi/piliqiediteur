@@ -12,13 +12,24 @@
    - session : vrai pour les seuls gestes qui changent la session (connexion.*, espace.ouvrir, deconnexion) : leur
      résultat porte la nouvelle session (null pour l'effacer) ;
    - action(tx, donnees, session, outils) : l'écriture, synchrone, dans la transaction du moteur ; rend le résultat ;
-   - cible(tx, donnees, session, outils) : pour un geste à jeton (obligatoire), et pour lui seul, la recherche de la
-     cible dans la portée de la session et le contrôle de l'autorisation, qui lèvent Introuvable ou RefusAutorisation ;
-     le serveur l'appelle avant l'action comme avant le rejeu, et l'action comme le rejeu reçoivent son résultat dans
-     outils.cible : un jeton rejoué ne rend son résultat qu'après les mêmes contrôles qu'une demande neuve ;
-   - rejouer(tx, trace, donnees, session, outils) : pour un geste à jeton (obligatoire), et pour lui seul, le résultat
-     d'une demande déjà traitée, rendu sans rien écrire ;
-   - confirmation(resultat, donnees) : la clé et les paramètres du message de confirmation (facultatif).
+   - cible(tx, donnees, session, outils) : pour un geste à jeton (obligatoire), et pour lui seul, tout contrôle qui porte
+     sur l'auteur : la recherche de la cible dans la portée de la session, ses autorisations et les cases qu'il peut
+     donner, qui lèvent Introuvable, RefusAutorisation ou le refus d'une action ; le serveur l'appelle avant l'action
+     comme avant le rejeu, et l'action comme le rejeu reçoivent son résultat dans outils.cible : un jeton rejoué ne rend
+     son résultat qu'après les mêmes contrôles qu'une demande neuve. Aucun contrôle qui porte sur l'auteur ne va dans
+     l'action, que le rejeu ne refait pas (plan, 1.9) ;
+   - rejouer(trace, donnees, session, outils) : pour un geste à jeton (obligatoire), et pour lui seul, le résultat d'une
+     demande déjà traitée, sans la transaction : il ne lit que par outils.lire (la portée de la session), par
+     outils.resultat (la ligne de la trace, que le serveur a relue dans la portée : il répond Introuvable avant le rejeu
+     quand l'auteur ne la voit plus) et par outils.ecritsParLaDemande(table) (les lignes que cette demande a créées, par
+     le jeton et l'empreinte qu'elles gardent, dans la portée du jeton) ; il n'écrit rien, et le serveur refuse de
+     publier une ligne que l'auteur ne voit pas. Aucun fichier des gestes ne nomme le moteur, même par __base (C7) :
+     la cible et l'action lisent par tx, le rejeu par ses outils ;
+   - confirmation(resultat, donnees) : la clé et les paramètres du message de confirmation (facultatif), calculés dans
+     la transaction, avant sa validation.
+
+   Le catalogue se scelle après le chargement de la page (GESTES.sceller, appelé par build.py et par
+   tests/base/charger.js) : plus aucun geste ne s'y déclare ensuite.
 
    Les outils d'une action (__base.outils) : lectures dans la portée de la session sur la transaction, contrôles des
    saisies, mot de passe, tirage d'un identifiant, journal d'audit chaîné, notifications. */
@@ -28,13 +39,17 @@ const GESTES = (() => {
   const ESPACES = Object.freeze(['public', 'lien', 'etablissement', 'societe', 'cabinet']);
   const CHAMPS = Object.freeze(['espace', 'autorisation', 'jeton', 'avant', 'session', 'cible', 'action', 'rejouer', 'confirmation']);
   const catalogue = new Map();
+  let scelle = false;
 
   function erreur(texte) {
     return new ErreurTechnique(`GESTES : ${texte}`, { motif: 'gestes' });
   }
 
-  /** Déclare un geste, une seule fois ; sa définition est gelée. */
+  /** Déclare un geste, une seule fois, avant le scellement du catalogue ; sa définition est gelée. */
   function declarer(nom, definition) {
+    if (scelle) {
+      throw new ErreurTechnique(`GESTES : le catalogue est scellé, ${String(nom)} ne s'y déclare plus après le chargement de la page`, { motif: 'gestes_scelles' });
+    }
     if (typeof nom !== 'string' || !/^[a-z_]+(\.[a-z_]+)*$/u.test(nom) || nom.length > 40) {
       throw erreur(`nom de geste invalide : ${nom}`);
     }
@@ -81,6 +96,9 @@ const GESTES = (() => {
         throw erreur(`${nom} : ${champ} n'existe que pour un geste à jeton`);
       }
     });
+    if (typeof definition.rejouer === 'function' && definition.rejouer.length > 4) {
+      throw erreur(`${nom} : rejouer(trace, donnees, session, outils) ne reçoit pas la transaction`);
+    }
     if (definition.session !== undefined && typeof definition.session !== 'boolean') {
       throw erreur(`${nom} : session est un booléen`);
     }
@@ -108,7 +126,17 @@ const GESTES = (() => {
     return Object.freeze([...catalogue.keys()].sort());
   }
 
-  return Object.freeze({ ESPACES, declarer, definition, noms });
+  /** Scelle le catalogue, une fois la page chargée : GESTES.declarer lève ensuite, pour tout geste. */
+  function sceller() {
+    scelle = true;
+  }
+
+  /** Vrai une fois le catalogue scellé. */
+  function estScelle() {
+    return scelle;
+  }
+
+  return Object.freeze({ ESPACES, declarer, definition, noms, sceller, estScelle });
 })();
 
 __base.definir('outils', (() => {

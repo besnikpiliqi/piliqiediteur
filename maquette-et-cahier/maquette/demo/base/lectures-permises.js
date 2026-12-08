@@ -25,7 +25,10 @@ __base.definir('lp', (() => {
   /**
    * Corps de LP-01. Espace d'administration, pour le propriétaire et, dans sa portée, un administrateur : la liste et le tableau de bord
    * des établissements et des membres, limités à la portée de la personne. Les établissements de sa portée, avec leurs
-   * activités, leur période d'activité ouverte et le nombre de leurs responsables, vendeurs et observateurs actifs ; les
+   * activités, leur période d'activité ouverte et le nombre de leurs responsables, vendeurs et observateurs actifs ;
+   * est_etablissement_principal, qui dit quelque chose des autres établissements (cahier/2, « vue de la société »),
+   * seulement au propriétaire et à l'administrateur de tous les établissements, null pour un administrateur d'une
+   * sélection, comme Lire ; les
    * comptes qu'il gère : pour le propriétaire, les administrateurs (avec leur portée) et les comptes de membre, jamais
    * lui-même ni l'expert-comptable de la société ; pour un administrateur, les comptes de membre de sa portée.
    * Hors de l'espace de la société : Introuvable ; un autre compte de l'espace de la société : RefusAutorisation.
@@ -40,6 +43,7 @@ __base.definir('lp', (() => {
     }
     const portee = __base.comptes.porteeAdministration(lecteur, moi);
     const dansLaPortee = new Set(portee);
+    const voitTouteLaSociete = __base.comptes.accesATous(lecteur, moi);
     const comptes = lecteur.lire('users', (ligne) => ligne.societe_id === moi.societe_id);
     const membres = comptes.filter((compte) => compte.role_societe === 'membre');
     const affectationDuMembre = (compte) => lecteur.lire('affectations', (ligne) => ligne.user_id === compte.id
@@ -59,7 +63,7 @@ __base.definir('lp', (() => {
         territoire: etablissement.territoire,
         statut: etablissement.statut,
         motif_fermeture: etablissement.motif_fermeture,
-        est_etablissement_principal: etablissement.est_etablissement_principal,
+        est_etablissement_principal: voitTouteLaSociete ? etablissement.est_etablissement_principal : null,
         proprietaire_vend: etablissement.proprietaire_vend,
         periode_ouverte: lecteur.lire('periodes_activite', (ligne) => ligne.etablissement_id === etablissement.id && ligne.fin === null).length > 0,
         nombre_responsables: compterLeRole('responsable'),
@@ -147,9 +151,12 @@ const LP = (() => {
   }
 
   /**
-   * LP-16 pour les écrans : demande { evenement, etablissement? (uuid) } ; rend [{ compte: uuid }]. L'établissement
-   * nommé est cherché dans la portée de la session : un établissement de la société hors de la portée répond comme un
-   * établissement absent ou d'une autre société (Introuvable), sans oracle d'existence.
+   * LP-16 pour les écrans : demande { evenement, etablissement? (uuid) } ; rend [{ destinataire: 'proprietaire' }], ou
+   * une liste vide quand personne n'est prévenu. Le seul destinataire est le propriétaire : l'enveloppe le dit par ce
+   * mot, jamais par l'uuid de son compte, que la session ne voit pas toujours (cahier/2, « Désignation d'une ligne ») ;
+   * un autre destinataire est une erreur du code. L'établissement nommé est cherché dans la portée de la session : un
+   * établissement de la société hors de la portée répond comme un établissement absent ou d'une autre société
+   * (Introuvable), sans oracle d'existence.
    */
   /* LP-16 */
   function destinatairesNotifications(demande) {
@@ -171,7 +178,12 @@ const LP = (() => {
     const destinataires = __base.lp.destinatairesNotifications(lecteur, { user_id: session.user_id, societe_id: session.societe_id }, {
       evenement: demande.evenement, etablissement_id: etablissementId,
     });
-    return __base.sortie.verifier(Object.freeze(destinataires.map((destinataire) => Object.freeze({ compte: lecteur.un('users', destinataire.user_id).uuid }))), 'LP-16');
+    return __base.sortie.verifier(Object.freeze(destinataires.map((destinataire) => {
+      if (lecteur.un('users', destinataire.user_id).role_societe !== 'proprietaire') {
+        throw new ErreurTechnique('LP-16 : un destinataire qui n\'est pas le propriétaire', { motif: 'lp' });
+      }
+      return Object.freeze({ destinataire: 'proprietaire' });
+    })), 'LP-16');
   }
 
   return Object.freeze({ adminEtablissementsEtMembres, destinatairesNotifications });

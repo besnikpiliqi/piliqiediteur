@@ -97,7 +97,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 5. La TVA de la ligne est sa marge × taux ÷ (1 + taux), arrondie une fois au centime le plus proche (un demi-centime exact au centime supérieur). Son HT est sa marge moins cette TVA. La part hors marge est le reste du prix.
 6. La ligne garde sa marge, son taux, sa TVA, son HT et sa part hors marge. Un avoir les rend à l'identique. La clôture, la TVA à payer, la CA3 et l'e-reporting additionnent ces montants enregistrés.
 7. Sur la CA3, le HT de la marge va en ligne A1 et dans la base de la ligne de son taux ; la part hors marge va en ligne E2. En e-reporting, la marge va dans la catégorie « TVA sur la marge », par jour et par taux.
-8. Aucun ticket, facture, avoir ni devis ne montre la TVA ni le HT d'une ligne sur la marge, même pour un client professionnel : la colonne du taux dit « Marge », et le pied du document porte « Régime particulier – Biens d'occasion ».
+8. Aucun ticket, facture, avoir ni devis ne montre la TVA ni le HT d'une ligne sur la marge, même pour un client professionnel : la colonne du taux dit « Marge », et le pied du document porte « Régime particulier – Biens d'occasion ». Dans le modèle M6-b, la ligne porte « — » dans la colonne du PU HT, « Marge » dans celle du taux et son prix dans celle du total ; le total HT et la TVA du pied ne la comptent pas. Un acompte sur une ligne sur la marge porte sa part de la TVA de la marge, jamais imprimée (S20).
 9. Le vendeur peut sortir une ligne de la marge par la case « TVA sur le prix total » : la ligne suit alors le calcul ordinaire. La globalisation de la marge est un réglage daté de la société, avec un relevé numéroté par période ; elle se code avec la partie 7 de la base. D'ici là, PILIQI calcule objet par objet.
 10. Règles : `prix-et-tva.md` (« TVA sur la marge »), `achats-et-stock.md` (« Livre de police et objets d'occasion »), `documents-de-vente.md`, `charges-et-tva.md` (« Déclaration de TVA (CA3) »), `facture-electronique.md`.
 
@@ -109,6 +109,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Mention : annexe II au CGI, art. 242 nonies A, I, 16°, et directive 2006/112/CE, art. 226, 14).
 - BOI-TVA-SECT-90-20-20 : taux du livre (§ 30), pas de compensation (§ 110), transport « franco » (§ 120), frais financiers (§ 130), pièce du prix d'achat (§ 140), globalisation (§ 240 et suivants).
 - Notice de la CA3 de 2026 : lignes A1 et E2.
+- Aucun article du CIBS qui reprend l'ancien art. 297 E n'a été trouvé dans l'annexe de l'ordonnance n° 2026-671 (relecture de la TVA du 08/12/2026).
 - Exemple : acheté 120,00 €, revendu 180,00 € à 20 % : marge 60,00 €, TVA 10,00 €, HT 50,00 €, hors marge 120,00 €. Acheté 100,00 €, revendu 127,03 € : TVA 4,51 €. Acheté 50,00 €, revendu 40,00 € : TVA 0.
 
 **Questions au professionnel**
@@ -117,8 +118,9 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Les frais de remise en état restent-ils bien hors de la base de la marge ?
 - L'article 297 E, lu seulement à travers le BOFiP, dit-il bien que la TVA ne figure pas sur la facture ?
 - Le code de la catégorie « TVA sur la marge » de l'e-reporting est-il confirmé par les spécifications externes ?
+- Quel article du CIBS reprend l'interdiction de faire apparaître la TVA d'une vente sur la marge ?
 
-**État.** Décision prise. Maquette à mettre à jour (elle compte aujourd'hui les frais de remise en état dans la marge). Réponse d'un professionnel : en attente.
+**État.** Décision prise, complétée le 08/12/2026 (relecture de la TVA : colonnes du modèle M6-b). Maquette à mettre à jour (elle compte aujourd'hui les frais de remise en état dans la marge ; colonnes de M6-b). Réponse d'un professionnel : en attente.
 
 ## S11 · Départ d'un cabinet ou d'une société : restitution et conservation
 
@@ -201,26 +203,29 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Ce que PILIQI fait**
 
-1. Le territoire est celui de l'établissement pour une vente au comptoir. Pour un bien transporté de la métropole continentale vers la Corse, c'est la Corse.
+1. Le territoire est celui de l'établissement pour une vente au comptoir. Pour un bien transporté de la métropole continentale vers la Corse, et pour des travaux sur un immeuble situé en Corse, c'est la Corse ; pour des travaux d'un établissement de Corse sur un immeuble hors de Corse, la métropole continentale. La vente porte la case « Livraison ou exécution en Corse », cochée d'office d'après l'établissement et l'adresse de livraison ou du chantier (code postal qui commence par 20), que l'établissement peut changer ; pour un bien expédié, l'établissement garde la preuve du transport.
 2. Métropole continentale : 20 %, 10 %, 5,5 %, 2,1 %, 0 %. Corse : 20 %, 13 % (produits pétroliers), 10 %, 5,5 %, 2,1 %, 0,9 %, 0 %. Guadeloupe, Martinique et La Réunion : 8,5 %, 2,1 %, 1,75 %, 1,05 %, 0 %.
 3. Le taux de 0 % ne se choisit qu'avec son fondement : le taux nul de la liste, ou une exonération avec son article (D7).
 4. Quand un bien relève de plusieurs taux dérogatoires, PILIQI propose le plus bas et l'établissement le confirme.
 5. La Guyane, Mayotte, Saint-Martin, Saint-Barthélemy et Saint-Pierre-et-Miquelon, où la TVA n'existe pas, entrent dans PILIQI (D11) ; Saint-Martin a sa TGCA, à 4 % ou 2 %.
 6. Exemple, pour 100,00 € TTC : 13 % en Corse, TVA 11,50 € ; 0,9 % en Corse, TVA 0,89 € ; 1,75 % dans les départements d'outre-mer, TVA 1,72 €.
-7. Règles : `prix-et-tva.md` (« Taux de TVA »).
+7. Les taux de la restauration, de l'hébergement et des travaux en Corse et dans les trois départements d'outre-mer suivent D4, D5 et D6.
+8. Règles : `prix-et-tva.md` (« Taux de TVA »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
 - CIBS L. 213-150 et L. 213-151 (anciens CGI 278, 279, 296 et 297) : les taux. L. 213-152 : les règles de la Corse s'appliquent aux livraisons avec transport vers la Corse. L. 213-153 : le taux le plus bas est retenu.
 - Taux particuliers : L. 213-194 (13 % en Corse) ; L. 213-169 et L. 213-231 (0,9 % en Corse, 1,75 % dans les trois départements) ; L. 213-213 et L. 213-231 (1,05 %) ; L. 213-172 et L. 213-191 (taux intermédiaire en Corse).
 - Notice de la CA3 de 2026 : lignes 08, 09, 9B, T6, 10, 11, T1 à T5, TC.
+- BOI-TVA-GEO-10-10, § 10 et § 20 : livraisons avec transport vers la Corse et travaux immobiliers ; CIBS L. 231-35 : immeubles et travaux immobiliers au taux intermédiaire en Corse (relecture de la TVA du 08/12/2026).
 
 **Questions au professionnel**
 
 - La liste des taux de la Corse est-elle complète ?
 - La règle du taux le plus bas s'applique-t-elle bien à tous les cumuls de taux dérogatoires ?
+- Un bien expédié depuis un établissement de Corse vers le continent prend-il bien les taux du continent, comme la case décochée le fait ?
 
-**État.** Décision prise. Réponse d'un professionnel : en attente.
+**État.** Décision prise, complétée le 08/12/2026 (relecture de la TVA : case « Livraison ou exécution en Corse »). Maquette à mettre à jour (case sur la vente). Réponse d'un professionnel : en attente.
 
 ## S14 · Les articles du CIBS dans les mentions et les aides
 
@@ -236,7 +241,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Ce que PILIQI fait**
 
-1. Dès le 01/01/2027, date d'émission dans le calendrier de l'établissement, les mentions citent le CIBS : franchise « TVA non applicable, article L. 233-3 du CIBS » ; export vers un territoire tiers « Exonération de TVA, art. L. 213-12 du CIBS » ; livraison intracommunautaire « Exonération de TVA, art. L. 213-12 et L. 213-13 du CIBS » ; livraison vers un département d'outre-mer « Exonération de TVA, art. L. 211-7 et L. 213-12 du CIBS » ; prestation à un professionnel établi dans un territoire tiers « TVA non applicable, art. L. 211-92 du CIBS ».
+1. Dès le 01/01/2027, date d'émission dans le calendrier de l'établissement, les mentions citent le CIBS : franchise « TVA non applicable, article L. 233-3 du CIBS » ; remboursement forfaitaire agricole « TVA non applicable, franchise agricole, article L. 255-10 du CIBS » ; export vers un territoire tiers « Exonération de TVA, art. L. 213-12, 2° et L. 213-14 du CIBS » ; livraison intracommunautaire « Exonération de TVA, art. L. 213-12, 1° et L. 213-13 du CIBS » ; livraison vers un département d'outre-mer « Exonération de TVA, art. L. 211-7 et L. 213-12, 2° du CIBS » ; prestation à un professionnel établi dans un territoire tiers « TVA non applicable, art. L. 211-92 du CIBS ».
 2. Un assujetti unique relève de L. 234-2.
 3. Les aides et messages citent l'article du CIBS suivi de l'ancien article du CGI entre parenthèses jusqu'au 30/06/2028, puis le CIBS seul. Les aides qui parlent des règles de forme des factures citent encore l'annexe II.
 4. La table des mentions est datée du 01/01/2027. Elle se relit à la parution du décret des mentions (CIBS L. 216-33).
@@ -247,6 +252,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Ordonnance n° 2025-1247, art. 46, modifié par l'ordonnance n° 2026-671, art. 17 : les références au CGI s'entendent comme des références au CIBS, jusqu'au 30/06/2028 pour les factures. Ordonnance n° 2026-671, art. 19 : entrée en vigueur au 01/01/2027.
 - Rescrit BOI-RES-TVA-000253 (07/10/2026), § 3.1, et BOI-ACTU-2026-00126 : report au 30/06/2028.
 - Correspondances (table de 2026) : 293 B → L. 233-3 ; 262 et 262 ter → L. 213-12 et L. 213-13 ; 294 → L. 211-7 ; 259, 1° → L. 211-92 ; 256 C → L. 234-2 ; CGI 293 E, II : déclassé, reste au CGI.
+- CIBS L. 213-12 (1° livraison intra-européenne, 2° exportation), L. 213-13 et L. 213-14 (conditions). L. 213-14 vise un transport « à destination d'un territoire tiers », ce qu'un département d'outre-mer n'est pas (L. 211-7 : territoires de taxation distincts) : la mention de la livraison vers un département d'outre-mer ne le cite pas. L. 255-10 : agriculteur franchisé ; L. 255-22 : l'opération du secteur de la franchise agricole relève d'une exonération dérogatoire ; le libellé de la mention vient de la FAQ de la caisse, pas d'un texte qui l'impose (relecture de la TVA du 08/12/2026).
 - Article douteux : la franchise a deux candidats, L. 233-3 (définition de l'entreprise franchisée, retenu comme la table de concordance) et L. 233-21 (la « dispense »). Aucun texte officiel ne donne encore le libellé de la mention au CIBS.
 
 **Questions au professionnel**
@@ -254,8 +260,11 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - La mention de franchise doit-elle citer L. 233-3 ou L. 233-21 ?
 - Faut-il préférer la référence à l'article 284 de la directive 2006/112/CE, que l'art. 293 E, II admet aussi ?
 - Quel est le libellé officiel des mentions, à la parution du décret de L. 216-33 ?
+- La livraison vers un département d'outre-mer doit-elle citer L. 213-14, ou un autre article qui la regarde comme une exportation ?
+- La mention du remboursement forfaitaire agricole doit-elle citer L. 255-10 (l'agriculteur franchisé) ou L. 255-22 (l'exonération) ?
+- À Saint-Martin, à Saint-Barthélemy et à Saint-Pierre-et-Miquelon, la mention doit-elle citer aussi L. 112-2 (territoires tiers), comme le propose la relecture de la TVA ? La décision de l'éditeur du 08/12/2026 garde L. 211-7 seul ; le point lui est soumis.
 
-**État.** Décision prise. Réponse d'un professionnel : en attente.
+**État.** Décision prise, complétée le 08/12/2026 (relecture de la TVA : alinéas des mentions d'exonération, mention du remboursement forfaitaire agricole). Question à l'éditeur : L. 112-2 dans la mention des trois collectivités. Réponse d'un professionnel : en attente.
 
 ## S15 · Fin du régime simplifié et exercice décalé
 
@@ -274,9 +283,9 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. PILIQI ne calcule jamais de CA12. La dernière se traite dans la comptabilité de la société ou du cabinet.
 2. Exercice civil : la dernière CA12, celle de 2026, se dépose au plus tard le 04/05/2027. Les CA3 commencent en janvier 2027 (mensuel) ou au premier trimestre 2027 (trimestriel).
 3. Exercice ouvert en 2026 et clos entre janvier et novembre 2027 : la société reste au régime simplifié jusqu'à la clôture. Un message donne quatre dates : la dernière CA12E, dans les 3 mois de la clôture ; la première CA3, au premier mois ou trimestre qui suit la clôture ; l'acompte de juillet 2027, dû seulement pour une clôture entre juillet et novembre 2027 et si la TVA exigible de l'exercice précédent dépasse 1 000 € ; aucun acompte en décembre 2027.
-4. Jusqu'à la clôture, la page TVA montre les montants du mois à titre d'information, sans déclaration à remplir.
+4. Jusqu'à la clôture, la page TVA montre les montants du mois à titre d'information, sans déclaration à remplir. Le crédit de départ est alors le crédit à reporter de la dernière CA12E, et la chaîne du crédit part de la première CA3.
 5. PILIQI demande la date de clôture à toute société dont l'exercice ouvert en 2026 n'est pas clos.
-6. Règles : `charges-et-tva.md` (« Fin du régime simplifié »), `societe-et-etablissements.md` (« Identité et réglages communs »).
+6. Règles : `tva-exigible-et-regimes.md` (« Fin du régime simplifié »), `charges-et-tva.md` (« Crédit de TVA de départ »), `societe-et-etablissements.md` (« Identité et réglages communs »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -288,8 +297,9 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - Le message des quatre dates est-il complet et exact pour un exercice décalé ?
 - La société qui ne trouve pas son cas dans le message doit-elle être renvoyée à son comptable ?
+- Le crédit de départ d'un exercice décalé est-il bien celui de la dernière CA12E ?
 
-**État.** Décision prise. Réponse d'un professionnel : en attente.
+**État.** Décision prise, complétée le 08/12/2026 (relecture de la TVA : crédit de départ de l'exercice décalé). Réponse d'un professionnel : en attente.
 
 ## S16 · Rythme de la CA3 : seuils, passage d'office, arrondi à l'euro
 
@@ -309,15 +319,16 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. Quand les ventes que PILIQI voit franchissent un seuil, l'« À faire » le dit aussitôt au propriétaire et à l'administrateur qui peut modifier les réglages fiscaux, avec le mois du dépassement et ce que la déclaration doit reprendre : toutes les opérations depuis le premier jour du trimestre civil en cours. Le changement se valide d'un geste, avec effet au mois du dépassement.
 3. L'option pour le mensuel prend effet le premier jour du trimestre civil qui suit la demande, ou d'un trimestre plus tardif choisi. PILIQI enregistre la date d'effet.
 4. Le rythme règle aussi l'e-reporting : données de transaction une fois par mois au trimestriel, par décade au mensuel ; données de paiement une fois par mois dans les deux cas.
-5. Tout se calcule en centimes. Seule la CA3 s'arrondit à l'euro le plus proche (moins de 0,50 € négligé, 0,50 € et plus compté pour 1 €), une fois, ligne par ligne, au moment où elle se prépare. La TVA déduite s'arrondit catégorie par catégorie. Les totaux sont les sommes des lignes arrondies. La ligne 22 de la déclaration suivante reprend la ligne 27 déposée, en euros.
-6. L'écart entre la TVA nette en centimes et celle déclarée en euros va, en comptabilité, sur un compte d'écart d'arrondi paramétrable. Exemple : 462,48 € calculés, 462 € déclarés, 0,48 € à l'écart.
-7. Règles : `charges-et-tva.md` (« Rythme de la CA3 », « Déclaration de TVA (CA3) »), `societe-et-etablissements.md` (« Rythme de la CA3 »), `facture-electronique.md`.
+5. Tout se calcule en centimes. Seule la CA3 s'arrondit à l'euro le plus proche (moins de 0,50 € négligé, 0,50 € et plus compté pour 1 €), une fois, ligne par ligne, au moment où elle se prépare. La TVA déduite s'arrondit catégorie par catégorie. Les totaux sont les sommes des lignes arrondies. La ligne 22 de la déclaration suivante reprend la ligne 27 déposée, en euros. La taxe de chaque ligne de taux est la plus haute de la somme des TVA enregistrées, arrondie à l'euro, et de la base arrondie × le taux, arrondie de même, comme l'état de la TGCA ; quand le formulaire calcule lui-même la base × le taux et que la TVA enregistrée est plus haute, l'excédent va sur la ligne « Sommes à ajouter ». Exemple : 10 000 tickets de 10,04 € TTC à 20 % : TVA enregistrée 16 700,00 €, base 83 700,00 € ; taxe déclarée 16 740 €.
+6. L'écart entre la TVA nette en centimes et celle déclarée en euros va, en comptabilité, sur un compte d'écart d'arrondi paramétrable. Exemple : 462,48 € calculés, 462 € déclarés, 0,48 € à l'écart. Les débours n'entrent dans aucune ligne ; une vente à distance d'un petit vendeur à distance se déclare comme une vente en France, sur la ligne de son taux.
+7. Règles : `tva-exigible-et-regimes.md` (« Rythme de la CA3 »), `charges-et-tva.md` (« Déclaration de TVA (CA3) »), `societe-et-etablissements.md` (« Rythme de la CA3 »), `facture-electronique.md`.
 
 **Ce sur quoi repose la décision (à confirmer)**
 
 - Actualité d'impots.gouv.fr du 22/09/2026 : seuils, option, relèvement d'office au réel normal mensuel, première déclaration mensuelle au titre du mois du dépassement, fréquences de l'e-reporting.
 - CGI 287 (déclassé, resté au CGI), dans sa rédaction de 2027 : non lue sur Légifrance.
 - Notice de la CA3 de 2026 : arrondi à l'euro, TVA déduite arrondie par catégorie, crédit reporté ligne 22.
+- CIBS L. 212-9, 2° et L. 215-11 : la taxe mentionnée sur une facture est due, et la taxe d'une opération est sa base × son taux ; L. 213-73 et L. 213-74 : débours hors base ; L. 232-16 : petit vendeur à distance. Non vérifiés : le formulaire en ligne calcule-t-il seul la taxe de chaque ligne ; la ligne « Sommes à ajouter » de la notice de 2027 (relecture de la TVA du 08/12/2026).
 - Lecture de PILIQI : le chiffre d'affaires des seuils s'entend hors taxe, comme le formulaire, ce que le texte de l'actualité ne dit pas.
 
 **Questions au professionnel**
@@ -325,8 +336,9 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Le chiffre d'affaires des seuils s'entend-il bien hors taxe ?
 - L'écart d'arrondi, écrit sur un compte paramétrable, convient-il ?
 - La notice de la CA3 de 2027 change-t-elle des numéros de lignes ?
+- La taxe de chaque ligne prise au plus haut de la TVA enregistrée et de la base × le taux convient-elle, et où va l'excédent ?
 
-**État.** Décision prise. Réponse d'un professionnel : en attente.
+**État.** Décision prise, complétée le 08/12/2026 (relecture de la TVA : taxe de chaque ligne au plus haut, débours, ventes à distance). Réponse d'un professionnel : en attente.
 
 ## S17 · Caisse sécurisée et attestation de l'éditeur
 
@@ -377,18 +389,19 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Ce que PILIQI fait**
 
-1. La nature de chaque ligne se choisit à la saisie. Elle donne la TVA déductible proposée, avec une phrase grise qui dit pourquoi : véhicule de tourisme ou mixte (achat, location, réparation, entretien, pièces, accessoires, lubrifiants) 0 €, sauf revente neuve, location, transport de personnes pour autrui ou auto-école, dix places ou plus pour le personnel, aménagement pour chevaux : 100 % ; véhicule utilitaire et son carburant 100 % ; carburant d'un véhicule exclu : gazole et essence (E85 compris) 80 %, GPL et gaz naturel 50 %, carburéacteurs 0 €, électricité de recharge 100 % ; logement fourni sans contrepartie 0 €, sauf gardien ou concierge 100 % ; transport de personnes 0 €, sauf transport du personnel par un contrat permanent 100 % ; toute autre nature : toute la TVA.
+1. La nature de chaque ligne se choisit à la saisie. Elle donne la TVA déductible proposée, avec une phrase grise qui dit pourquoi : véhicule de tourisme ou mixte (achat, location, réparation, entretien, pièces, accessoires, lubrifiants) 0 €, sauf revente neuve, location, transport de personnes pour autrui ou auto-école, dix places ou plus pour le personnel, aménagement pour chevaux : 100 % ; véhicule utilitaire et son carburant 100 % ; carburant d'un véhicule exclu : gazole et essence (E85 compris) 80 %, GPL et gaz naturel 50 %, carburéacteurs 0 €, électricité de recharge 100 % ; logement fourni sans contrepartie 0 €, sauf gardien ou concierge 100 % ; transport de personnes 0 €, sauf transport du personnel par un contrat permanent 100 % ; toute autre nature : toute la TVA. Deux lignes d'une même pièce peuvent avoir deux natures.
 2. La TVA déductible d'une ligne est la TVA écrite sur la pièce du fournisseur × le pourcentage, arrondie une fois au centime le plus proche. Exemple : gazole, TVA de 10,01 € : 8,01 € déductibles ; GPL, TVA de 7,35 € : 3,68 € déductibles.
 3. Cadeaux : la ligne demande le bénéficiaire. PILIQI cumule la valeur TTC par bénéficiaire, par année civile et par nature d'article. Tant que le cumul reste sous le seuil, toute la TVA se déduit. La ligne qui le dépasse, et chaque suivante du même cumul, n'a pas de TVA déductible.
 4. Chaque cadeau du même cumul dont la TVA était déjà déduite reçoit alors une TVA collectée sur la déclaration en cours, au taux du bien, sur sa valeur d'achat HT, par une écriture qui désigne sa charge. Rien ne se reverse. Exemple : trois cadeaux de 30,00 € TTC au même client : le troisième porte le cumul à 90,00 € (au-delà de 73 €) et n'a pas de TVA déductible ; les deux premiers donnent 2 × (25,00 € × 20 %) = 10,00 € de TVA collectée.
 5. Le seuil est un paramètre daté, pris à sa date d'effet de l'arrêté (73 € TTC aujourd'hui), jamais au-delà de la limite légale de 100 €, limite indexée.
-6. Règles : `charges-et-tva.md` (« Propositions, que le comptable corrige toujours », « TVA d'une période »).
+6. Règles : `charges-et-tva.md` (« Propositions, que le comptable corrige toujours »), `tva-exigible-et-regimes.md` (« TVA d'une période »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
 - CIBS (annexe A de l'ordonnance n° 2026-671) : L. 221-36 (ancien CGI, annexe II, art. 206, IV, 2, 6° : véhicules exclus et exceptions) ; L. 221-31 (réparation) ; L. 221-37 (pièces, accessoires, lubrifiants) ; L. 221-38 (carburant : fraction non déductible de 20 % pour gazole et essence, 50 % pour GPL et gaz naturel, 100 % pour les carburéacteurs) ; L. 221-33 (logement) ; L. 221-35 (transport de personnes) ; L. 221-24 à L. 221-27 (cadeaux) ; L. 213-59 (base de la livraison assimilée : valeur d'achat).
 - CGI, annexe IV, art. 28-00 A : 73 € TTC par objet et par an pour un même bénéficiaire. BOI-TVA-DED-30-30-10 et BOI-TVA-DED-30-30-40 (logement de gardiennage, carburant).
 - Articles douteux : L. 221-37 renvoie à la lettre aux véhicules « mentionnés aux 1° à 5° de l'article L. 221-36 », qui sont ceux que l'article excepte. PILIQI l'applique aux véhicules exclus, comme l'ancien texte. Les articles L. 312-2 et L. 312-22 (catégories fiscales des carburants) n'ont pas été lus.
+- Les exclusions et limites du droit à déduction portent sur chaque bien ou service (L. 221-27 pour les cadeaux, par exemple), donc sur chaque ligne d'une pièce (relecture de la TVA du 08/12/2026).
 - Lectures de PILIQI : le cumul de L. 221-27 s'applique au seuil de 73 € ; l'électricité est déductible à 100 % car le tableau de L. 221-38 ne la vise pas. La ligne de la CA3 de la TVA collectée d'une livraison assimilée n'a pas été vérifiée.
 
 **Questions au professionnel**
@@ -398,7 +411,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - La TVA collectée sur les cadeaux déjà déduits va-t-elle sur la ligne de la CA3 que PILIQI retient ?
 - L'électricité de recharge est-elle bien déductible à 100 % ?
 
-**État.** Décision prise. Réponse d'un professionnel : en attente.
+**État.** Décision prise, complétée le 08/12/2026 (relecture de la TVA : nature par ligne). Maquette à mettre à jour (nature choisie ligne par ligne). Réponse d'un professionnel : en attente.
 
 ## S19 · TVA des prestations de services : exigible à l'encaissement
 
@@ -414,27 +427,33 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Ce que PILIQI fait**
 
-1. Pour chaque taux : TVA des services de la facture à ce taux × montant encaissé ÷ TTC de la facture, arrondie une fois au centime le plus proche. L'encaissement qui solde la facture prend le reste.
-2. Sur une facture qui mêle biens et services, l'encaissement se répartit entre eux au prorata de leur TTC. Un avoir sur une facture de services rend la TVA exigible déjà comptée au prorata de ce qu'il annule de l'encaissé.
+1. Une seule répartition des encaissements, gardée à chaque événement (paiement, contre-passation, avoir, utilisation d'un crédit), sert à la TVA exigible, à sa base HT, à la CA3, à la TGCA de Saint-Martin, aux acomptes et à l'e-reporting des paiements. Les parts d'un document, dans l'ordre (services par taux croissant, lignes sur la marge, biens par taux croissant, lignes sans TVA, débours, taxe de séjour), se répartissent en cumul : C(k) = arrondi(E' × (P(1) + … + P(k)) ÷ T), où E' est l'encaissé, au plus le TTC T du document ; la TVA cumulée de chaque part est arrondi(V(k) × E' ÷ T), calculée depuis l'encaissé, jamais depuis la part arrondie ; chaque événement garde la différence avec le cumul précédent. Quand tout est encaissé, le cumul égale la TVA du document : aucun « reste » n'est à prendre.
+2. Un avoir sur un document de services diminue la TVA déjà exigible quand la contrepartie est rendue : pour sa part imputée sur ce qui restait dû, le jour de son émission ; pour le crédit qui reste au client, le jour où il règle une autre vente, à proportion de ce qu'il en règle ; sous l'option pour les débits, le jour de l'avoir. Ce crédit garde sa répartition tant qu'il n'est pas utilisé.
 3. L'option pour les débits est un réglage daté de la société, global pour tous ses services, de tous ses établissements. Elle prend effet par défaut le premier jour du mois qui suit le choix, ou à la date que l'administration a fixée à la société. Chaque facture, ticket ou avoir qui contient un service, émis sous l'option, porte la mention « Option pour le paiement de la taxe d'après les débits ».
 4. Les encaissements de services de particuliers se transmettent en données de paiement, ventilés par taux.
 5. Exemple : facture de services de 1 200,00 € TTC à 20 % (TVA 200,00 €). Encaissement de 500,00 € en mars : TVA exigible 83,33 €, en CA3 de mars. Solde de 700,00 € en avril : 116,67 €, en CA3 d'avril. Sous l'option pour les débits, facture émise en février : 200,00 € en CA3 de février.
-6. Règles : `charges-et-tva.md` (« TVA d'une période », « Régime de TVA daté »), `facture-electronique.md` (« Encaissement des services »), `documents-de-vente.md` (mentions), `prix-et-tva.md` (« Biens et services »).
+6. Une livraison de biens compte au mois de sa date de livraison, celle du document quand il n'en porte pas d'autre ; si ce mois est déjà déclaré, sur la déclaration en cours, avec un message. Exemple : facture du 05/02 pour une livraison du 28/01, 1 200,00 € TTC à 20 % : 200,00 € en CA3 de janvier. La restauration sur place et les repas d'un hébergement sont des services (D4).
+7. Un paiement a une date de réception, au plus tard le jour de sa saisie, qui fixe le mois de sa TVA : un virement reçu le 31/01 et saisi le 02/02 rend la TVA exigible en janvier.
+8. Exemples de la répartition : main-d'œuvre de 120,00 € TTC à 20 % et débours de 29,76 €, 100,00 € reçus : TVA 13,35 €, part 80,13 €, base 66,78 €, débours 19,87 € ; réparation de 60,00 € (TVA 10,00 €) et article de 40,00 € payés 100,00 €, puis la réparation annulée : le crédit de 60,00 € garde sa TVA de 10,00 €, puis rend − 3,33 € le jour où il règle 20,00 € d'une autre vente et − 6,67 € le jour où il règle les 40,00 € restants.
+9. Règles : `tva-exigible-et-regimes.md` (« TVA d'une période », « Répartition des encaissements », « Régime de TVA daté »), `facture-electronique.md` (« Encaissement des services »), `documents-de-vente.md` (mentions), `prix-et-tva.md` (« Biens et services »), `paiements-et-avoirs.md`.
 
 **Ce sur quoi repose la décision (à confirmer)**
 
 - CIBS L. 214-6 (ancien CGI 269, 2, c) : exigibilité à chaque perception, option pour les débits. L. 214-9 : l'option porte sur l'ensemble des opérations de la catégorie. L. 214-10 : modalités fixées par arrêté, non lu. L. 214-2 (ancien CGI 269, 2, a) : exigibilité d'une livraison.
 - CGI, annexe II, art. 242 nonies A, I, 11° bis : mention de l'option pour les débits.
+- CIBS L. 214-6, deuxième alinéa : minoration à la restitution de la contrepartie ; L. 214-2, 2° : exigibilité à la livraison. Relecture de la TVA du 08/12/2026 : une seule répartition, la TVA calculée depuis l'encaissé (depuis la part arrondie, l'exemple de la main-d'œuvre donnerait 13,36 € au lieu de 13,35 €).
 - impots.gouv.fr, fiche « Données de transaction (e-reporting) », août 2026.
 - Non vérifié : la date d'effet par défaut au mois suivant vient de la pratique doctrinale ; la date à partir de laquelle le 11° bis s'impose à une PME n'a pas été vérifiée (PILIQI écrit la mention dès l'option).
 
 **Questions au professionnel**
 
 - La date d'effet de l'option, le premier jour du mois qui suit, convient-elle ?
-- La répartition d'un encaissement entre biens et services, au prorata du TTC, convient-elle ?
+- La répartition cumulée des encaissements, la TVA calculée depuis l'encaissé, convient-elle ?
+- Une part de − 0,01 € sur un paiement positif est-elle acceptée par l'e-reporting des paiements ?
+- Quelle date de réception retenir pour un chèque ?
 - La mention est-elle exigée dès l'option, ou seulement à une date liée au calendrier de la facture électronique ?
 
-**État.** Décision prise. Réponse d'un professionnel : en attente.
+**État.** Décision prise, complétée le 08/12/2026 (relecture de la TVA : répartition cumulée, minoration à la restitution, livraison au mois de sa livraison, date de réception). Maquette à mettre à jour (répartition des encaissements, date de réception). Réponse d'un professionnel : en attente.
 
 ## S20 · Acomptes reçus avant la facture
 
@@ -450,26 +469,28 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Ce que PILIQI fait**
 
-1. L'acompte désigne toujours le devis qu'il paie. Il donne une facture d'acompte à un professionnel (assujetti ou personne morale), un reçu d'acompte numéroté à un particulier.
-2. Sa TVA se calcule une fois, depuis le TTC de l'acompte, répartie au prorata du TTC de chaque taux du devis, et se garde.
-3. La facture finale porte toutes ses lignes et leur TVA, puis déduit chaque acompte (TTC et TVA par taux). La TVA exigible à la livraison est, par taux, celle de la facture moins celle des acomptes.
-4. Exemple : devis de 1 000,00 € TTC à 20 %, acompte de 300,00 € : TVA de l'acompte 50,00 € ; TVA de la facture 166,67 € ; exigible à la livraison 116,67 € pour 583,33 € HT ; reste à payer 700,00 €.
+1. L'acompte désigne toujours le devis qu'il paie. Il donne une facture d'acompte à un professionnel (assujetti ou personne morale), dans la série des factures, un reçu d'acompte numéroté à un particulier, dans sa série « RAC », par établissement et par année.
+2. Sa TVA se calcule une fois et se garde : les acomptes d'un devis se répartissent sur ses parts comme les encaissements d'un document (S19), en cumul ; TVA cumulée de chaque taux = arrondi(TVA de ce taux au devis × acomptes cumulés ÷ TTC du devis). Une ligne sur la marge porte sa part de la TVA de sa marge, jamais imprimée ; les débours, la taxe de séjour et les lignes sans TVA, aucune.
+3. La facture finale porte toutes ses lignes et leur TVA, puis déduit ses acomptes ; ils s'y répartissent de nouveau, et la différence par taux avec la TVA déjà comptée est une régularisation au mois de la facture. La TVA qui reste à chaque taux n'est jamais négative. Le TTC de la facture n'est jamais inférieur à ses acomptes : un acompte en trop se constate par un avoir d'acompte, qui donne un crédit au client.
+4. Exemple : devis de 1 000,00 € TTC à 20 %, acompte de 300,00 € : TVA de l'acompte 50,00 € ; TVA de la facture 166,67 € ; exigible à la livraison 116,67 € pour 583,33 € HT ; reste à payer 700,00 €. Devis de 1 100,00 € (1 000,00 € à 20 %, 100,00 € à 10 %), acompte de 550,00 € : TVA 83,34 € et 4,55 € ; facture finale sans la ligne à 10 % : 91,67 € pour l'acompte, régularisation de + 8,33 € à 20 % et − 4,55 € à 10 %, 75,00 € exigibles à la livraison.
 5. L'acompte d'un bien vendu à un particulier entre dans les données de transaction du jour de son encaissement. Celui d'un service entre dans les données de paiement.
-6. Règles : `documents-de-vente.md` (« Acomptes »), `prix-et-tva.md` (« Acomptes »), `paiements-et-avoirs.md` (« Acompte »), `facture-electronique.md` (« Acomptes »), `caisse-et-clotures.md`.
+6. Règles : `tva-exigible-et-regimes.md` (« Répartition des encaissements »), `documents-de-vente.md` (« Acomptes »), `prix-et-tva.md` (« Acomptes »), `paiements-et-avoirs.md` (« Acompte »), `facture-electronique.md` (« Acomptes »), `caisse-et-clotures.md`.
 
 **Ce sur quoi repose la décision (à confirmer)**
 
 - CIBS L. 214-2, 1° et L. 214-6 (voir S19). L. 216-32 (ancien CGI 289, I, 1, c) : facture pour toute contrepartie perçue avant le fait générateur. L. 216-30 (ancien CGI 289, I, 1, a et b) : facture obligatoire pour un assujetti ou une personne morale.
+- L. 214-2, dernier alinéa, et L. 214-6 : minoration à la restitution. Ancien art. 242 nonies A de l'annexe II au CGI : numéro unique, séquence chronologique et continue, séries distinctes possibles ; le reçu d'acompte n'est pas une facture (relecture de la TVA du 08/12/2026).
 - BOI-TVA-DECLA-30-10-30, § 1 et § 50 ; impots.gouv.fr, fiche e-reporting : « Date de l'acompte versé ».
 - Non lus : les spécifications externes de l'e-reporting (champ exact de l'acompte d'un bien vendu à un particulier) ; BOI-TVA-BASE-20-10. Les arrhes gardées après l'annulation d'une commande ne sont pas traitées.
 
 **Questions au professionnel**
 
-- Le calcul de la TVA de l'acompte, au prorata du TTC de chaque taux du devis, convient-il ?
+- La répartition des acomptes sur la facture finale, avec une régularisation par taux, convient-elle ?
+- La série propre du reçu d'acompte convient-elle ?
 - Comment traiter les arrhes gardées après l'annulation d'une commande ?
 - Où va l'acompte d'un bien vendu à un particulier dans l'e-reporting ?
 
-**État.** Décision prise. Maquette à mettre à jour (son message « ne s'enregistre pas encore » se retire). Réponse d'un professionnel : en attente.
+**État.** Décision prise, complétée le 08/12/2026 (relecture de la TVA : répartition des acomptes, régularisation, avoir d'acompte, séries). Maquette à mettre à jour (son message « ne s'enregistre pas encore » se retire ; régularisation, avoir d'acompte, série « RAC »). Réponse d'un professionnel : en attente.
 
 ## S21 · Rachat sans pièce d'identité
 
@@ -759,17 +780,19 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Ce que PILIQI fait**
 
-1. Régimes : réel normal (CA3, mensuelle ou trimestrielle selon S16) ; franchise en base, sous les plafonds de la loi, avec la mention de S14 ; régime simplifié agricole (exploitant au-delà de 46 000 € de recettes, ou sur option : une déclaration annuelle et des acomptes, la TVA se calculant comme au réel) ; activité exonérée de TVA (toutes les opérations sont exonérées : aucune TVA sur aucune ligne, chaque ligne avec son motif, D7, aucune déclaration).
-2. Le remboursement forfaitaire agricole (exploitant sous 46 000 € de recettes, qui ne facture pas de TVA) se traite comme la franchise : aucune TVA sur ses ventes. PILIQI liste ses ventes à des assujettis, base de la demande de remboursement que l'exploitant fait lui-même.
-3. Société mixte : PILIQI calcule lui-même le prorata de l'année civile depuis les ventes HT de tous les établissements (ventes non exonérées ÷ toutes les ventes, en centimes), l'applique en cours d'année, avec celui de l'année précédente, à la TVA déductible proposée de chaque charge marquée « mixte », et montre à la fin de l'année le prorata définitif, que le cabinet lié ou l'expert-comptable déclaré confirme avant la régularisation. Exemple : 60 000 € de ventes taxées, 40 000 € exonérées : prorata 60 %. Une facture mixte de 240,00 € TTC à 20 % porte 40,00 € de TVA, dont 24,00 € déductibles.
+1. Régimes : réel normal (CA3, mensuelle ou trimestrielle selon S16) ; franchise en base, avec la mention de S14, sous ses plafonds (point 5) ; régime simplifié agricole (exploitant au-delà de 46 000 € de recettes, ou sur option : une déclaration annuelle et des acomptes, la TVA se calculant comme au réel) ; activité exonérée de TVA (toutes les opérations sont exonérées : aucune TVA sur aucune ligne, chaque ligne avec son motif, D7, aucune déclaration).
+2. Le remboursement forfaitaire agricole (exploitant sous 46 000 € de recettes, qui ne facture pas de TVA) se traite comme la franchise : aucune TVA sur ses ventes. PILIQI liste les encaissements de l'année de ses livraisons de biens à des assujettis, restitutions déduites, base de la compensation forfaitaire que l'exploitant demande lui-même (D15).
+3. Société mixte : PILIQI calcule lui-même le prorata de l'année civile sur les bases hors TVA des opérations de tous les établissements dont la TVA est devenue exigible dans l'année (ventes non exonérées ÷ toutes les ventes, en centimes), arrondi par excès au centième ; il l'applique en cours d'année, avec celui de l'année précédente ou, sans lui, un prorata prévisionnel saisi par qui valide les charges, à la TVA déductible proposée de chaque ligne marquée « mixte », et montre à la fin de l'année le prorata définitif, que le cabinet lié ou l'expert-comptable déclaré confirme ou corrige avant la régularisation. L'option de L. 223-15 et les secteurs distincts ne sont pas gérés : la société qui y est tenue corrige le prorata définitif avec un motif. Exemples : 60 000 € de ventes taxées, 40 000 € exonérées : 60 % ; 6 012 000 € et 3 988 000 € : 61 %. Une facture mixte de 240,00 € TTC à 20 % porte 40,00 € de TVA, dont 24,00 € déductibles à 60 %, 24,40 € à 61 %. Un service facturé le 15/12/2027 et payé le 10/01/2028 compte dans le prorata de 2028. Un prévisionnel de 60 % fait déduire 120,00 € d'une TVA mixte de 200,00 €.
 4. Une société qui ne fait que des opérations exonérées mais achète des services à l'étranger doit déclarer la TVA de ces achats (autoliquidation) : ses paramètres fiscaux le lui disent, PILIQI ne fait pas cette déclaration.
-5. Règles : `societe-et-etablissements.md` (« Identité et réglages communs »), `charges-et-tva.md` (« Régime de TVA daté », « Rythme de la CA3 »), `isolation-et-lectures.md` (lecture du prorata), `caisse-et-clotures.md`.
+5. Plafonds de la franchise en base : PILIQI cumule, par année civile, en centimes HT, les ventes des établissements des territoires de la TVA (toutes les opérations ; les services autres que la restauration sur place et l'hébergement), hors débours, taxe de séjour, dépôts, indemnités et exonérations sans droit à déduction, sauf la location d'immeuble, l'assurance, les opérations financières et la vente de terrains quand elles sont l'activité habituelle. Plafonds de 85 000 € et 93 500 €, 37 500 € et 41 250 € ; pour un avocat, un auteur ou un artiste-interprète, ceux de L. 233-10, toutes ses ventes dans PILIQI comptant comme opérations métier ; proratisés en jours l'année du début (début le 01/07/2027 : 47 134,25 € et 42 849,32 €). Avertissement sans montant au plafond de l'année précédente ; refus de toute vente en franchise au 1er janvier qui suit une année au-delà ; refus en franchise de la vente qui ferait dépasser un plafond de l'année en cours, qui se refait avec sa TVA après le choix du régime avec effet ce jour-là (société de services à 41 200,00 € : la vente de 100,00 € qui la porterait à 41 300,00 € porte la TVA). Au choix de la franchise, le propriétaire certifie ses ventes faites ailleurs, et une case datée note un dépassement que PILIQI ne voit pas.
+6. Règles : `societe-et-etablissements.md` (« Identité et réglages communs », « Plafonds de la franchise en base »), `charges-et-tva.md` (« Société mixte »), `tva-exigible-et-regimes.md` (« Régime de TVA daté », « Rythme de la CA3 »), `isolation-et-lectures.md` (lecture du prorata), `caisse-et-clotures.md`.
 
 **Ce sur quoi repose la décision (à confirmer)**
 
 - Actualité d'impots.gouv.fr du 23/09/2026 (loi n° 2025-127, art. 38) ; CGI 298 bis (régime simplifié agricole, remboursement forfaitaire).
 - CIBS L. 233-3 (entreprise franchisée) ; L. 233-9 (plafonds de 85 000 € et 93 500 € ; 37 500 € et 41 250 € pour les services) ; L. 233-10 (plafonds propres aux avocats, auteurs et artistes).
-- Prorata : CIBS L. 223-11, L. 223-12 (ancien CGI, annexe II, art. 206, III), L. 223-15 (option) et L. 223-16 (secteurs distincts). Le prorata provisoire, la régularisation, les opérations exclues (L. 223-13 et L. 223-14) et les secteurs distincts se relisent au lot qui les code.
+- Franchise : CIBS L. 233-3, dernier alinéa (fin au 1er janvier pour un plafond de l'année précédente, à la date du dépassement pour un plafond de l'année en cours) ; L. 233-11 (opérations métier) ; L. 233-13 (plafond ajusté l'année du début) ; L. 233-14 à L. 233-16 (opérations comptées).
+- Prorata : CIBS L. 223-11, L. 223-12 (ancien CGI, annexe II, art. 206, III ; dernier alinéa : opérations dont la taxe est devenue exigible dans l'année), L. 223-13 et L. 223-14 (activité habituelle, opérations exclues), L. 223-15 (option) et L. 223-16 (secteurs distincts) ; L. 226-7 : prorata prévisionnel ; directive 2006/112/CE, art. 175, CGI, annexe II, art. 206, V, 2 et BOI-TVA-DED-20-10-40 : arrondi par excès ; BOI-RES-TVA-000253, § 2.7 : l'annexe reste applicable. Le délai de la régularisation (avant le 25 avril) se relit au lot qui le code, avec la partie réglementaire du CIBS.
 - BOI-TVA-DECLA-30-10-30, § 25.
 - Le formulaire et le calendrier exacts du régime simplifié agricole se relisent sur impots.gouv.fr.
 
@@ -778,8 +801,11 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Le calcul du prorata sur les ventes de toute la société, avec confirmation par le comptable, convient-il ?
 - Les charges « mixtes » se marquent-elles bien ligne par ligne ?
 - Le calendrier et les formulaires du régime simplifié agricole sont-ils bien ceux que PILIQI présentera ?
+- Le prorata prévisionnel saisi par qui valide les charges convient-il ?
+- La perte de la franchise à la date du dépassement, la vente qui dépasse portant la TVA, est-elle bien lue ?
+- Un avocat, un auteur ou un artiste-interprète doit-il pouvoir marquer des ventes « autres opérations » ?
 
-**État.** Décision prise. Maquette à mettre à jour (écrans « Paramètres fiscaux » 100 et 106 : régimes, motifs d'exonération, prorata de déduction). Règle à compléter : `charges-et-tva.md` (application du prorata aux charges « mixtes »). Réponse d'un professionnel : en attente.
+**État.** Décision prise, complétée le 08/12/2026 (relecture de la TVA : plafonds de la franchise, prorata sur la TVA exigible, prévisionnel, arrondi par excès, liste du remboursement forfaitaire). Maquette à mettre à jour (écrans « Paramètres fiscaux » 100 et 106 : régimes, motifs d'exonération, prorata de déduction ; plafonds et cases datées de la franchise ; prorata prévisionnel). Règles écrites : `charges-et-tva.md` (« Société mixte »), `societe-et-etablissements.md` (« Plafonds de la franchise en base »). Réponse d'un professionnel : en attente.
 
 ## D4 · Restauration : sur place, à emporter, boissons alcoolisées
 
@@ -792,28 +818,38 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - La restauration sur place et la vente de denrées préparées pour une consommation immédiate sont au taux intermédiaire (10 %), sauf les boissons alcooliques, au taux normal.
 - Les produits alimentaires qui se conservent sont au taux réduit (5,5 %).
 - La frontière entre « consommation immédiate » et « se conserve » dépend du produit : PILIQI propose, la société décide.
+- La Corse et les trois départements d'outre-mer ont leurs propres taux, que la loi impose : la décision de l'éditeur du 08/12/2026, écrite pour la métropole, change sur ce point.
+- La restauration sur place est une prestation de services : sa TVA est exigible à l'encaissement.
 
 **Ce que PILIQI fait**
 
 1. Chaque ticket ou facture d'un établissement « Restauration » choisit « Sur place » ou « À emporter », et chaque ligne garde ce mode et le taux qu'il lui donne.
-2. Chaque article y a deux taux, proposés dans la liste du territoire et confirmés par la fiche. En métropole, sur place : 10 % pour tout plat et toute boisson sans alcool, 20 % pour toute boisson alcoolisée ; à emporter : 10 % pour un plat ou une boisson à consommer tout de suite, 5,5 % pour un produit alimentaire qui se conserve, 20 % pour l'alcool.
-3. Les titres-restaurant et les chèques-vacances sont des modes de paiement de tout établissement, sans règle de TVA propre.
+2. Chaque article y a deux taux, proposés dans la liste du territoire et confirmés par la fiche. Métropole continentale, sur place : 10 % pour tout plat et toute boisson sans alcool, 20 % pour toute boisson alcoolisée ; à emporter : 10 % pour un plat ou une boisson à consommer tout de suite, 5,5 % pour un produit alimentaire qui se conserve, 20 % pour l'alcool. Corse : sur place, 10 % pour tout, alcool compris ; à emporter, 10 % pour ce qui se consomme tout de suite, 2,1 % pour ce qui se conserve, 20 % pour l'alcool. Guadeloupe, Martinique et La Réunion : 2,1 % pour tout plat, toute boisson sans alcool et tout produit alimentaire, sur place comme à emporter, 0 % pour le pain et le riz à emporter, 8,5 % pour l'alcool. À emporter, les confiseries, certains chocolats, la margarine et le caviar qui se conservent restent au taux normal. Exemples : en Corse, un verre de vin de 6,00 € sur place : TVA 0,55 € ; en Martinique, un plat de 11,00 € sur place : TVA 0,23 €.
+3. Les titres-restaurant et les chèques-vacances sont des modes de paiement de tout établissement, sans règle de TVA propre ; au-delà du plafond journalier d'utilisation des titres-restaurant, paramètre daté, la caisse avertit sans bloquer.
 4. Le ticket vaut la note du restaurant, obligatoire à partir de 25 € TTC ou sur demande.
 5. Exemples : un menu de 25,00 € sur place : TVA 2,27 €, HT 22,73 € ; un pichet de vin de 12,00 € : TVA 2,00 € ; un paquet de biscuits de 3,00 € à emporter : TVA 0,16 €.
-6. Règles : `prix-et-tva.md` (« Taux de TVA »), `catalogue.md`, `societe-et-etablissements.md` (« Activités de l'établissement »), `caisse-et-clotures.md` (modes de paiement).
+6. Une ligne « Sur place » est une prestation de services de restauration : sa TVA est exigible à l'encaissement, et elle compte en services dans la catégorie de l'opération et dans l'e-reporting, données de paiement comprises ; « À emporter » reste une livraison de biens. Exemple : un banquet de 2 200,00 € TTC à 10 %, facturé le 20/01 et payé le 05/03 : 200,00 € de TVA en mars.
+7. Un menu à prix unique qui mêle plusieurs taux garde sur sa fiche ses composants et leur prix TTC à la carte, sans lesquels il ne se vend pas ; son TTC se partage au prorata de ces prix, en cumul par taux croissant, chaque part étant une ligne de son taux. Exemple : menu de 25,00 € sur place, plat à 20,00 € (10 %) et vin à 6,00 € (20 %) : 19,23 € à 10 % (TVA 1,75 €) et 5,77 € à 20 % (TVA 0,96 €).
+8. Règles : `prix-et-tva.md` (« Taux de TVA », « Biens et services »), `tva-exigible-et-regimes.md`, `facture-electronique.md`, `catalogue.md`, `societe-et-etablissements.md` (« Activités de l'établissement »), `caisse-et-clotures.md` (modes de paiement).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
 - CIBS L. 213-262 (ancien CGI 279, a bis, m et n) : taux intermédiaire de la restauration et des denrées préparées pour consommation immédiate, boissons alcooliques au taux normal.
 - CIBS L. 213-159 (ancien CGI 278-0 bis, A, 1°) et L. 213-156 : taux réduit des produits alimentaires.
+- CIBS L. 213-264 (alcool sur place en Corse au taux intermédiaire), L. 213-158 (produits alimentaires en Corse au taux très réduit ; confiseries, chocolats, margarine, caviar au taux normal), L. 213-151 (une seule cellule de 2,1 % dans les départements d'outre-mer, taux normal de 8,5 %), L. 213-165 (pain et riz à taux nul).
+- CIBS L. 211-85 et L. 213-262 ; règlement d'exécution (UE) n° 282/2011, art. 6 ; BOI-TVA-CHAMP-10-10-50-70 : la restauration est un service ; L. 233-9 la nomme parmi les prestations.
+- BOI-TVA-LIQ-30-20-10-20 : un prix unique se ventile par une méthode économiquement rationnelle ; le prorata des prix à la carte des composants est celle que PILIQI retient (décision de Claude).
+- Code du travail, R. 3262-10 : plafond journalier des titres-restaurant, montant de 2027 non relu.
 - Fiche F18960 de service-public.fr (arrêté n° 83-50/A du 03/10/1983) : note obligatoire à partir de 25 € TTC ou sur demande.
 
 **Questions au professionnel**
 
 - Les propositions de taux à emporter conviennent-elles ?
 - Où passe la frontière entre « consommation immédiate » et « se conserve » pour un produit emballé ou réfrigéré ?
+- Le partage d'un menu au prorata des prix à la carte de ses composants convient-il ?
+- Les taux de la Corse et des départements d'outre-mer pour la restauration sont-ils complets ?
 
-**État.** Décision prise. Maquette à mettre à jour (« Nouveau produit » 070 : deux taux en restauration ; écran de la caisse : choix « Sur place / À emporter »). Réponse d'un professionnel : en attente.
+**État.** Décision prise, complétée le 08/12/2026 (relecture de la TVA : taux de la Corse et des départements d'outre-mer, restauration sur place en services, menu, titres-restaurant ; la loi change sur ces points la décision de l'éditeur du 08/12/2026). Maquette à mettre à jour (« Nouveau produit » 070 : deux taux en restauration, composants d'un menu ; écran de la caisse : choix « Sur place / À emporter »). Réponse d'un professionnel : en attente.
 
 ## D5 · Hébergement : taux, taxe de séjour, note, fiche de police
 
@@ -823,16 +859,16 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Pourquoi**
 
-- L'hébergement touristique est au taux intermédiaire (10 %). Le petit-déjeuner suit la restauration (D4).
+- L'hébergement touristique est au taux intermédiaire en métropole continentale (10 %), au taux minoré en Corse (2,1 %) et à 2,1 % dans les trois départements d'outre-mer. Le petit-déjeuner et les repas suivent la restauration (D4).
 - La taxe de séjour est collectée pour la commune : elle n'est ni du chiffre d'affaires ni de la TVA.
 - La fiche de police se garde six mois et ne se remet qu'à la police ou à la gendarmerie : ce n'est ni une vente ni une pièce comptable, et l'ajouter créerait un nouvel effacement dans la liste fermée.
 
 **Ce que PILIQI fait**
 
-1. La nuitée est au taux de l'hébergement de la liste du territoire (10 % en métropole).
-2. Taxe de séjour au réel : l'établissement saisit le tarif voté par sa commune ou son intercommunalité pour chaque catégorie et chaque période, additionnels compris, par personne et par nuit. Chaque ticket ou facture porte une ligne « Taxe de séjour » à part, hors TVA et hors chiffre d'affaires : tarif × personnes non exonérées × nuits, en centimes entiers. Sont exonérés les mineurs, les saisonniers employés dans la commune, les personnes en hébergement d'urgence ou en relogement temporaire, et celles dont le loyer est sous le montant fixé par la commune. La clôture du jour la montre à part. PILIQI établit l'état de chaque période et suit son reversement au comptable public.
+1. La nuitée est au taux de l'hébergement du territoire : 10 % en métropole continentale, 2,1 % en Corse et dans les trois départements d'outre-mer (en Corse, une nuitée de 110,00 € : TVA 2,26 €). Le petit-déjeuner et les repas se vendent « Sur place », l'établissement cochant aussi « Restauration ». En Corse, une pension ou une demi-pension à prix unique se partage, la restauration valant le quart du prix hors taxe : part à 10 % = arrondi(TTC × 1 100 ÷ 4 163) ; 120,00 € : 31,71 € à 10 % (TVA 2,88 €) et 88,29 € à 2,1 % (TVA 1,82 €).
+2. Taxe de séjour au réel : l'établissement saisit, pour chaque catégorie et chaque période, le tarif voté par sa commune ou son intercommunalité, par personne et par nuit, ou, pour un hébergement non classé, le taux voté (1 % à 5 %) et le plafond de la délibération, puis chaque taxe additionnelle avec son pourcentage. Le tarif proportionnel par personne et par nuit est arrondi(taux × HT des nuitées ÷ (nuits × occupants, exonérés compris)), au plus le plafond ; chaque taxe additionnelle, arrondi(part communale × son pourcentage). Chaque ticket ou facture porte une ligne « Taxe de séjour » à part, hors TVA et hors chiffre d'affaires : (part communale + taxes additionnelles) × personnes non exonérées × nuits, en centimes entiers. Sont exonérés les mineurs, les saisonniers employés dans la commune, les personnes en hébergement d'urgence ou en relogement temporaire, et celles dont le loyer est sous le montant fixé par la commune. La clôture du jour la montre à part. PILIQI établit l'état de chaque période et suit son reversement au comptable public.
 3. Taxe de séjour au forfait : rien sur la facture ; c'est une charge de l'établissement.
-4. Exemple : deux adultes et un enfant, trois nuits à 80,00 € TTC : chambre 240,00 € TTC, TVA 21,82 €, HT 218,18 € ; tarif voté de 0,90 € et 10 % départemental : 0,99 € ; taxe de séjour 2 × 3 × 0,99 € = 5,94 € ; total à payer 245,94 €.
+4. Exemple : deux adultes et un enfant, trois nuits à 80,00 € TTC : chambre 240,00 € TTC, TVA 21,82 €, HT 218,18 € ; tarif voté de 0,90 € et 10 % départemental : 0,99 € ; taxe de séjour 2 × 3 × 0,99 € = 5,94 € ; total à payer 245,94 €. Hébergement non classé à 5 %, mêmes personnes, trois nuits à 110,00 € TTC à 10 % (HT 300,00 €) : 5 % × 300,00 € ÷ 9 = 1,67 € et 10 % départemental, 0,17 € : 1,84 € ; taxe de séjour 2 × 3 × 1,84 € = 11,04 €.
 5. Fiche de police : hors de PILIQI, dite à l'inscription d'un établissement « Hébergement ».
 6. Règles : `prix-et-tva.md` (« Taux de TVA », « Sommes hors vente »), `documents-de-vente.md`, `caisse-et-clotures.md`, `emails-audit-fichiers.md` (état de la taxe de séjour), `societe-et-etablissements.md` (« Limites connues »).
 
@@ -841,15 +877,17 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - CIBS L. 213-260 (ancien CGI 279, a) : taux de l'hébergement ; L. 231-23 : hébergement touristique ; L. 231-21 : location d'un logement exonérée, sauf hébergement (D7).
 - Fiche F743 de service-public.fr (vérifiée le 01/01/2026) ; code général des collectivités territoriales, art. L. 2333-26 à L. 2333-47 et L. 3333-1 ; guide pratique de la taxe de séjour, édition 2026.
 - Fiche R41514 de service-public.fr (CESEDA R. 814-1 à R. 814-3 ; arrêté du 01/10/2015) : fiche de police. Fiche F18960 : note d'hôtel.
-- Non relus : la taxe de séjour proportionnelle des hébergements non classés et le contenu de l'état du logeur (CGCT R. 2333-51).
+- CGCT L. 2333-30 : tarif proportionnel de 1 % à 5 % du coût hors taxe de la nuitée par personne, plafonné ; taxes additionnelles calculées sur la part communale. Guide de la taxe de séjour de Versailles : arrondi par personne et par nuit. Non relus : la fiche 6 du guide de la DGCL (en images), le texte exact du plafond, le contenu de l'état du logeur (R. 2333-51). Décisions de Claude : les occupants exonérés comptent dans le nombre d'occupants, chaque part s'arrondit au centime, le plafond est celui que l'établissement saisit d'après la délibération.
+- CIBS L. 213-260, dernier alinéa (hébergement minoré en Corse) et L. 213-151. BOI-TVA-GEO-10-10, § 230 : pension en Corse ; la clé du quart est une décision de Claude, relue au lot qui la code.
 
 **Questions au professionnel**
 
-- La taxe de séjour proportionnelle (hébergements non classés) doit-elle se calculer autrement ?
+- Le calcul de la taxe de séjour proportionnelle (occupants exonérés compris, arrondi par personne et par nuit, taxes additionnelles sur la part communale arrondie) est-il juste ?
+- La clé du quart pour une pension en Corse est-elle juste ?
 - Le contenu de l'état du logeur est-il bien celui que PILIQI établit ?
 - Laisser la fiche de police hors de PILIQI est-il acceptable ?
 
-**État.** Décision prise. Maquette à mettre à jour (« Taxe de séjour » : tarifs, collecte par jour, états et reversements ; la nuitée dans « Créer Facture »). Réponse d'un professionnel : en attente.
+**État.** Décision prise, complétée le 08/12/2026 (relecture de la TVA : taux de la Corse et des départements d'outre-mer, pension en Corse, taxe de séjour proportionnelle et taxes additionnelles). Maquette à mettre à jour (« Taxe de séjour » : tarifs et taux, taxes additionnelles, collecte par jour, états et reversements ; la nuitée dans « Créer Facture »). Réponse d'un professionnel : en attente.
 
 ## D6 · Bâtiment : situations, retenue de garantie, autoliquidation, taux des travaux, assurance
 
@@ -866,10 +904,10 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Ce que PILIQI fait**
 
 1. Chantier : un client, une adresse, un devis accepté ; ses factures s'y rattachent.
-2. Facture de situation : elle facture l'avancement depuis la précédente, ligne par ligne, numérotée comme toute facture et calculée comme toute vente. La dernière est la facture de solde. L'avancement cumulé d'une ligne ne descend jamais : une situation trop forte se corrige par un avoir.
-3. Retenue de garantie : au plus 5 % du TTC de chaque situation, déduite du net à payer sans toucher au TTC ni à la TVA. Elle s'encaisse un an après la réception, sauf caution bancaire ou consignation, que la facture indique, et ne se relance jamais avant. Sa TVA devient exigible avec cet encaissement, ou dès la facture sous l'option pour les débits.
-4. Autoliquidation : quand le client est l'entrepreneur principal assujetti, la facture est émise sans TVA, avec la mention « Autoliquidation ».
-5. Taux de 10 % et 5,5 % pour les travaux dans un logement achevé depuis plus de deux ans : proposés seulement si le devis ou la facture porte la mention par laquelle le client certifie les conditions, acceptée avec le devis ou portée sur la facture. L'établissement en garde la copie, archivée avec le document.
+2. Facture de situation : elle facture l'avancement depuis la précédente, ligne par ligne, numérotée comme toute facture et calculée comme toute vente. La dernière est la facture de solde. Un avoir sur une situation dit, pour chaque ligne qu'il corrige, l'avancement cumulé auquel il la ramène ; une situation ne descend jamais sous l'avancement du dernier document. Exemple : ligne de 20 000,00 € à 10 %, situation n° 1 à 80 % (16 000,00 €) au lieu de 60 % ; l'avoir de 4 000,00 € la ramène à 60 % ; la situation n° 2 à 70 % facture 2 000,00 €.
+3. Retenue de garantie : au plus 5 % du TTC de chaque situation, déduite du net à payer sans toucher au TTC ni à la TVA. Elle s'encaisse un an après la réception, sauf caution bancaire ou consignation, que la facture indique, et ne se relance jamais avant. Sa TVA devient exigible avec cet encaissement, ou dès la facture sous l'option pour les débits. Les acomptes d'un chantier s'imputent sur ses situations dans leur ordre, jusqu'au TTC moins la retenue, calculée avant eux (acompte de 3 000,00 €, TVA 272,73 €, sur la situation de 12 000,00 € : net à payer 8 400,00 €).
+4. Autoliquidation : quand le client est l'entrepreneur principal assujetti, la facture est émise sans TVA, avec la mention « Autoliquidation ». Chez l'entrepreneur principal, la charge autoliquidée se déclare en ligne A2, sa taxe sur la ligne de son taux, déductible en ligne 20 ; chez le sous-traitant, la vente en ligne E2, transmise en AE.
+5. La fiche d'un service porte la case « Travaux dans un logement », recopiée sur la ligne ; elle seule ouvre le taux intermédiaire ou réduit du territoire (10 % ou 5,5 % en métropole continentale, 2,1 % dans les départements d'outre-mer), seulement si le devis ou la facture porte la mention par laquelle le client certifie les conditions, acceptée avec le devis ou portée sur la facture, copiée mot pour mot du modèle publié au BOFiP à la date du devis, avec sa référence. En Corse, tout travail immobilier est à 10 % sans mention ; la mention ne sert qu'au taux de 5,5 %. L'établissement en garde la copie, archivée avec le document.
 6. Assurance professionnelle (assureur, contrat, couverture géographique) : obligatoire pour émettre un devis ou une facture dans un établissement « Chantiers », facultative ailleurs.
 7. Exemple : devis de 20 000,00 € TTC à 10 % ; situation à 60 % : 12 000,00 € TTC, TVA 1 090,91 €, HT 10 909,09 € ; retenue de 5 % : 600,00 € ; net à payer 11 400,00 €.
 8. Règles : `prix-et-tva.md` (« Chantiers », « Taux de TVA »), `documents-de-vente.md` (« Chantiers », « Identité imprimée »), `paiements-et-avoirs.md`, `emails-audit-fichiers.md` (copie de la mention de certification).
@@ -880,15 +918,18 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - CIBS L. 213-248 (ancien CGI 279-0 bis), L. 213-247 et L. 213-244 : taux de 10 % et 5,5 % et leurs conditions ; L. 216-14 : le preneur atteste.
 - Loi n° 2025-127 du 14/02/2025, art. 41 ; loi n° 71-584 du 16/07/1971, art. 1 et 2 : retenue de garantie.
 - Fiche F31808 de service-public.fr : mentions d'assurance de l'artisan. CIBS L. 216-32, L. 214-6 et L. 214-9 : acompte et exigibilité.
-- À recopier : le texte exact de la mention de certification, d'après le modèle publié par l'administration. La retenue se calcule sur le TTC dans l'usage ; un contrat qui dit autrement se saisit à la main (5 % est un plafond).
+- CIBS L. 231-35 : immeubles et travaux immobiliers au taux intermédiaire en Corse ; L. 213-153 : taux le plus bas. Notice de la CA3 : lignes A2, 20 et E2 de l'autoliquidation du bâtiment, à relire dans celle de 2027 (relecture de la TVA du 08/12/2026).
+- À recopier au lot : le texte exact de la mention de certification, mot pour mot d'après le modèle publié au BOFiP à la date du devis, avec sa référence. La retenue se calcule sur le TTC dans l'usage ; un contrat qui dit autrement se saisit à la main (5 % est un plafond).
 
 **Questions au professionnel**
 
 - Le calcul de la retenue sur le TTC convient-il ?
 - Les mentions d'assurance doivent-elles être obligatoires pour tout le bâtiment ?
 - La TVA de la retenue est-elle bien exigible à son seul encaissement, un an après la réception ?
+- L'avancement ramené par l'avoir d'une situation, et l'imputation des acomptes dans l'ordre des situations, conviennent-ils ?
+- Les lignes A2, 20 et E2 sont-elles bien celles de la notice de 2027 ?
 
-**État.** Décision prise. Maquette à mettre à jour (« Chantiers » : liste, fiche, situations, retenues à encaisser ; « Nouvelle situation » ; « Créer Facture » 067 et « Créer Devis » 066 : autoliquidation, retenue de garantie, mention de certification, assurance obligatoire). Réponse d'un professionnel : en attente.
+**État.** Décision prise, complétée le 08/12/2026 (relecture de la TVA : taux de la Corse et des départements d'outre-mer, case « Travaux dans un logement », avoir d'une situation, acomptes d'un chantier, lignes de la CA3, texte de la certification). Maquette à mettre à jour (« Chantiers » : liste, fiche, situations, retenues à encaisser, avoir d'une situation ; « Nouvelle situation » ; « Créer Facture » 067 et « Créer Devis » 066 : autoliquidation, retenue de garantie, mention de certification, assurance obligatoire ; fiche du service : case « Travaux dans un logement »). Réponse d'un professionnel : en attente.
 
 ## D7 · Ventes exonérées : santé, enseignement, location de logement, organismes sans but lucratif
 
@@ -936,7 +977,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Ce que PILIQI fait**
 
 1. Une ligne « Débours » est une somme payée au nom et pour le compte du client, refacturée au centime près sur justificatif, avec la référence de sa pièce.
-2. Elle n'a ni TVA ni remise ; elle s'ajoute au total à payer, sans entrer dans le TTC des ventes ni dans aucun calcul de TVA.
+2. Elle n'a ni TVA ni remise ; elle s'ajoute au total à payer, sans entrer dans le TTC des ventes ni dans aucun calcul de TVA. Elle n'entre dans aucune ligne de la CA3, ni dans le prorata, les plafonds de la franchise ou le rythme de la CA3 ; un encaissement lui donne sa part, sans TVA (S19).
 3. Exemple : un garage refacture 29,76 € de carte grise et 120,00 € TTC de main-d'œuvre à 20 % : TVA 20,00 € seulement sur la main-d'œuvre ; total 149,76 €.
 4. Règles : `prix-et-tva.md` (« Sommes hors vente »), `documents-de-vente.md`.
 
@@ -947,8 +988,9 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Questions au professionnel**
 
 - La décision convient-elle, et faut-il un compte de passage dans PILIQI ?
+- Les débours restent-ils bien hors de toute ligne de la CA3 ?
 
-**État.** Décision prise. Maquette à mettre à jour (« Créer Facture » 067 et « Créer Devis » 066 : lignes de débours). Réponse d'un professionnel : en attente.
+**État.** Décision prise, complétée le 08/12/2026 (relecture de la TVA : hors de la CA3). Maquette à mettre à jour (« Créer Facture » 067 et « Créer Devis » 066 : lignes de débours). Réponse d'un professionnel : en attente.
 
 ## D9 · Objets d'occasion
 
@@ -981,33 +1023,35 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Question.** Que fait PILIQI quand un établissement expédie des biens à des particuliers d'un autre pays de l'Union ?
 
-**Décision de Claude : jusqu'à 10 000 € HT par année civile, la TVA reste française ; PILIQI prévient à 8 000 € et refuse la vente qui ferait dépasser 10 000 €.**
+**Décision de Claude : la TVA reste française tant que le seuil de 10 000 € HT n'est dépassé ni l'année civile précédente ni l'année en cours ; PILIQI prévient à 8 000 € et refuse la vente qui ferait dépasser 10 000 €, et toute vente à distance de l'année qui suit une année au-delà.**
 
 **Pourquoi**
 
 - La loi fixe le lieu de la vente à distance au lieu d'arrivée, avec un seuil de petit vendeur à distance de 10 000 €.
 - Au-delà, la TVA est celle du pays de destination, déclarée par le guichet unique (OSS), que PILIQI ne sait pas encore faire.
 - Le refus est un choix de PILIQI, qui ne sait pas encore appliquer les taux des autres pays.
+- La loi apprécie le seuil sur l'année précédente et sur l'année en cours, services électroniques compris : la décision de l'éditeur du 08/12/2026, qui ne comptait que l'année en cours, change sur ce point.
 
 **Ce que PILIQI fait**
 
 1. La nature d'opération « vente à distance à un particulier d'un autre pays de l'Union » existe, pour un bien expédié par l'établissement.
-2. PILIQI compte, en centimes, ces ventes pour toute la société, sur tous ses établissements. Il prévient à 8 000 € et refuse la vente qui ferait dépasser 10 000 €, avec un message clair. Un lot ajouté après l'étape 14 codera l'OSS.
+2. PILIQI compte, en centimes HT, ces ventes pour toute la société, sur tous ses établissements ; les services électroniques, de télécommunication ou de radiodiffusion à des particuliers d'autres pays de l'Union comptent aussi. Il prévient à 8 000 € et refuse la vente qui ferait dépasser 10 000 €, avec un message clair. Le propriétaire coche la case datée « Le seuil de 10 000 € HT des ventes à distance est dépassé », en ajout seul, à l'arrivée de la société, chaque 1er janvier pour l'année précédente, ou dès un dépassement que PILIQI ne voit pas ; cochée, ou l'année précédente dépassée selon PILIQI, elle fait refuser toute vente à distance jusqu'à la fin de l'année. Un lot ajouté après l'étape 14 codera l'OSS.
 3. Dans un établissement, l'avertissement et le refus ne donnent aucun montant ni aucun autre établissement ; le cumul ne se lit que dans l'espace de la société, par qui voit la TVA de la société.
 4. La vente en ligne en France ne demande rien de plus : facture ou ticket de l'établissement qui expédie, e-reporting des ventes aux particuliers.
-5. Exemple : 9 500 € déjà vendus en Belgique et en Allemagne ; une commande de 800 € vers Liège est refusée (10 300 €) ; une commande de 400 € passe (9 900 €).
-6. Règles : `prix-et-tva.md` (« Vente à distance dans l'Union »), `isolation-et-lectures.md` (lecture permise du cumul).
+5. Exemple : 9 500 € déjà vendus en Belgique et en Allemagne ; une commande de 800 € vers Liège est refusée (10 300 €) ; une commande de 400 € passe (9 900 €). 14 000 € de ventes à distance en 2026 : toute vente à distance de 2027 est refusée dès janvier.
+6. Règles : `territoires-et-ventes-hors-de-france.md` (« Vente à distance dans l'Union »), `isolation-et-lectures.md` (lecture permise du cumul).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
-- CIBS L. 211-142 (ancien CGI 258 A) : lieu de la vente à distance intracommunautaire. L. 232-16 : petit vendeur à distance jusqu'à 10 000 € l'année précédente et l'année en cours, la qualité se perdant à compter de la date du dépassement.
+- CIBS L. 211-142 (ancien CGI 258 A) : lieu de la vente à distance intracommunautaire. L. 232-16 : petit vendeur à distance jusqu'à 10 000 € l'année précédente et l'année en cours, la qualité se perdant à compter de la date du dépassement. L. 232-15 : les services électroniques, de télécommunication et de radiodiffusion comptent dans le seuil.
 
 **Questions au professionnel**
 
 - Le seuil de 10 000 € doit-il se compter hors taxe ?
 - Refuser la vente qui ferait dépasser le seuil, plutôt que d'appliquer le taux du pays de destination, est-il acceptable en attendant l'OSS ?
+- La case datée suffit-elle à suivre les ventes faites hors de PILIQI ?
 
-**État.** Décision prise. Réponse d'un professionnel : en attente.
+**État.** Décision prise, complétée le 08/12/2026 (relecture de la TVA : seuil sur deux années, services électroniques, case datée ; la loi change sur ce point la décision de l'éditeur du 08/12/2026). Maquette à mettre à jour (case datée, refus de l'année qui suit un dépassement). Réponse d'un professionnel : en attente.
 
 ## D11 · Guyane, Mayotte et collectivités d'outre-mer
 
@@ -1035,7 +1079,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. Dans les cinq territoires :
    - aucune ligne de TVA, et la mention « TVA non applicable, article L. 211-7 du CIBS » ;
    - ni CA3, ni `TvaDeLaPeriode`, ni carte de la TVA ;
-   - ni facture électronique ni e-reporting de leurs ventes ;
+   - ni facture électronique ni e-reporting de leurs ventes ; une société sans aucun établissement dans un territoire de la TVA reçoit ses factures électroniques par SUPER PDP sans s'inscrire à l'annuaire comme destinataire obligé ; ces deux lectures se revérifient auprès de la DGFiP et de SUPER PDP avant le premier établissement concerné ;
    - caisse sécurisée et clôtures comme partout (D1) ;
    - des charges seulement « sans TVA », la taxe de leur pièce entrant dans leur coût.
    - En Guyane et à Mayotte, l'octroi de mer n'est pas calculé, ce que dit la création de l'établissement.
@@ -1103,6 +1147,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
   - le seuil de l'octroi de mer interne est-il bien de 300 000 € ?
 - La mention « TVA non applicable, article L. 211-7 du CIBS », qu'aucun texte n'impose, convient-elle dans les cinq territoires ?
 - Un établissement d'une collectivité dont la société a son siège en métropole fait-il le e-reporting de ses ventes ?
+- Une société sans établissement dans un territoire de la TVA peut-elle recevoir ses factures électroniques sans s'inscrire à l'annuaire ?
 - Prestation d'un établissement d'une collectivité à un professionnel de France :
   - le critère du siège, tiré du droit de l'Union, est-il le bon ?
   - refuser la vente quand le siège est en France, plutôt qu'imprimer une autoliquidation, est-il acceptable ?
@@ -1125,7 +1170,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
   - quel est le contenu du formulaire de déclaration ?
 - L'envoi de la lettre recommandée vers Saint-Pierre-et-Miquelon par l'interface marche-t-il ?
 
-**État.** Décision prise. Maquette à mettre à jour (un établissement de Marigot, un hôtel de Gustavia et un gîte de Saint-Pierre ; la page « TVA et TGCA » et leurs états ; les cas chiffrés dans le fichier des cas de référence). Base de données et plan de construction à mettre à jour. Réponse d'un professionnel : en attente.
+**État.** Décision prise, complétée le 08/12/2026 (relecture de la TVA : réception sans annuaire, revérification auprès de la DGFiP et de SUPER PDP). Maquette à mettre à jour (un établissement de Marigot, un hôtel de Gustavia et un gîte de Saint-Pierre ; la page « TVA et TGCA » et leurs états ; les cas chiffrés dans le fichier des cas de référence). Base de données et plan de construction à mettre à jour. Réponse d'un professionnel : en attente.
 
 ## D12 · Micro-entrepreneurs : livre des recettes et registre des achats
 
@@ -1234,17 +1279,23 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. L'exploitant crée sa production au catalogue comme des articles fabriqués ou préparés, vendus comme des biens, sans stock suivi. S'il revend des articles achetés, il coche « Revente d'articles ».
 2. Ses taux sont ceux de ses produits, dans la liste des taux (5,5 % pour la plupart des produits alimentaires, 20 % pour le vin). PILIQI les propose ; la classification d'un produit reste celle de la société.
 3. Exemple : un panier de légumes de 15,00 € au réel : TVA 0,78 €, HT 14,22 €.
-4. Règles : `catalogue.md` (« Article fabriqué ou préparé par l'entreprise »), `societe-et-etablissements.md` (« Identité et réglages communs »), `prix-et-tva.md` (« Taux de TVA »).
+4. Remboursement forfaitaire agricole : ses documents portent « TVA non applicable, franchise agricole, article L. 255-10 du CIBS ». La page TVA liste les encaissements de l'année de ses livraisons de biens à des assujettis, restitutions déduites ; l'exploitant en retire les ventes à un agriculteur franchisé, ajoute ses livraisons intra-européennes à une personne morale non assujettie et applique la règle des animaux de boucherie et de charcuterie.
+5. Le choix du remboursement forfaitaire et son aide préviennent que la vente sur un marché à place fixe avec du personnel dédié, dans un établissement agencé pour la vente au détail, sous une marque avec de la publicité, ou de biens transformés par des méthodes industrielles, sort de la franchise agricole et est taxable, sauf usage habituel et normal de l'agriculture : une société qui en fait choisit un régime qui les taxe.
+6. Régime simplifié agricole : formulaire 3517-AGR-SD (CA12A), calendrier et acomptes relus sur impots.gouv.fr au lot qui les code.
+7. Règles : `catalogue.md` (« Article fabriqué ou préparé par l'entreprise »), `societe-et-etablissements.md` (« Identité et réglages communs »), `prix-et-tva.md` (« Taux de TVA »), `tva-exigible-et-regimes.md` (« Régime de TVA daté »), `documents-de-vente.md` (mentions).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
 - Actualité d'impots.gouv.fr du 23/09/2026 (voir D3) ; CGI 298 bis ; BOI-TVA-DECLA-30-10-30, § 25.
+- CIBS L. 255-10 (agriculteur franchisé), L. 255-16 (opérations hors du secteur de la franchise agricole), L. 255-19 à L. 255-21 (opérations qui donnent lieu à compensation, fait générateur à la perception ou à la restitution), L. 255-22 (exonération dérogatoire). Formulaire 3517-AGR-SD de 2026. Le texte de la mention vient de la FAQ de la caisse, pas d'un texte qui l'impose (relecture de la TVA du 08/12/2026).
 
 **Questions au professionnel**
 
 - Les taux proposés pour les produits agricoles sont-ils justes ?
+- La mention du remboursement forfaitaire doit-elle citer L. 255-10 ou L. 255-22 ?
+- La liste des encaissements suffit-elle à l'exploitant pour sa demande ?
 
-**État.** Décision prise. Réponse d'un professionnel : en attente.
+**État.** Décision prise, complétée le 08/12/2026 (relecture de la TVA : mention, liste des encaissements, avertissement de L. 255-16, formulaire du régime simplifié agricole). Maquette à mettre à jour (mention, liste des encaissements, avertissement). Réponse d'un professionnel : en attente.
 
 ## EQ1 · Un seul signataire par dossier
 
@@ -1696,6 +1747,131 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise. Maquette à mettre à jour (visibilité des dossiers selon l'équipe ; l'équipe du dossier côté client). Réponse d'un professionnel : en attente.
 
+## R1 · Dépôt de garantie gardé
+
+**Question.** Quand un établissement « Location » garde tout ou partie d'un dépôt de garantie, cette somme porte-t-elle de la TVA ?
+
+**Décision de Claude : selon son motif.** La part gardée pour un dommage au bien loué est une indemnité, hors du champ de la TVA ; la part gardée pour régler une facture restée due du même client (loyer, frais) est un paiement de cette facture, dont la TVA est exigible ce jour-là ; le reste se rend.
+
+**Pourquoi**
+
+- Une indemnité qui répare un préjudice, sans service rendu en échange, est hors du champ de la TVA.
+- Une somme gardée pour payer un loyer ou des frais facturés est la contrepartie de cette prestation : c'est un encaissement, qui rend sa TVA exigible.
+- La décision de l'éditeur du 08/12/2026 mettait toute part gardée hors de la TVA : la loi la change pour la part qui règle une facture.
+
+**Ce que PILIQI fait**
+
+1. La part gardée l'est avec son motif, par un compte autorisé à encaisser, jamais au-delà de ce qui reste du dépôt.
+2. Pour un dommage : un reçu d'indemnité numéroté, dans sa propre série par établissement et par année, sans TVA, hors chiffre d'affaires, hors de la CA3 et des plafonds de la franchise.
+3. Pour une facture restée due : un paiement de cette facture, du mode « Dépôt de garantie », imputé sur elle, jamais en espèces ; sa TVA suit la répartition des encaissements (S19).
+4. Le reste se rend. Chaque geste porte son jeton de demande répétée et s'inscrit au journal d'audit ; la caisse et les grands totaux comptent à part les dépôts reçus, rendus et gardés et les indemnités (R3).
+5. Exemple : dépôt de 500,00 €, loyer impayé de 120,00 € TTC à 20 %, rayure réparée pour 80,00 € : 120,00 € réglés par le dépôt (TVA 20,00 € exigible ce jour-là), 80,00 € d'indemnité sans TVA, 300,00 € rendus.
+6. Règles : `prix-et-tva.md` (« Sommes hors vente »), `paiements-et-avoirs.md` (« Dépôts de garantie »), `documents-de-vente.md` (reçu d'indemnité), `caisse-et-clotures.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- BOI-TVA-BASE-10-10-10 : les sommes qui réparent un préjudice ne sont pas la contrepartie d'une opération et n'entrent pas dans la base de la TVA (cité par la relecture de la TVA, paragraphe non relu).
+- CIBS L. 214-6 : la TVA d'une prestation de services est exigible à l'encaissement.
+- Le reçu numéroté de l'indemnité est une décision de Claude : aucun texte relu ne l'impose.
+
+**Questions au professionnel**
+
+- Le reçu d'indemnité numéroté convient-il, ou faut-il un autre document ?
+- Des frais de remise en état chiffrés sur devis et retenus sur le dépôt sont-ils une indemnité ou une prestation taxable ?
+
+**État.** Décision prise le 08/12/2026 (relecture de la TVA ; la loi change sur ce point la décision de l'éditeur du 08/12/2026). Maquette à mettre à jour (« Location » : dépôt gardé avec son motif, reçu d'indemnité, paiement du mode « Dépôt de garantie »). Réponse d'un professionnel : en attente.
+
+## R2 · Détaxe : régularisation au visa
+
+**Question.** Quand le bordereau de détaxe d'un voyageur établi hors de l'Union est visé, comment PILIQI régularise-t-il la TVA du ticket ?
+
+**Décision de Claude : au visa noté, la vente devient une exportation exonérée, par une régularisation sur la déclaration de la période où le visa est noté.**
+
+**Pourquoi**
+
+- Le ticket se fait à la TVA française : l'exonération n'est acquise qu'au visa du bordereau.
+- Une CA3 déjà déposée ne se reprend pas : la régularisation va sur la déclaration en cours.
+
+**Ce que PILIQI fait**
+
+1. Le n° du bordereau se note sur le ticket, qui attend son visa dans l'« À faire ».
+2. La date du visa se note par qui note les bordereaux, une fois par bordereau, inscrite au journal d'audit.
+3. Une régularisation qui désigne le ticket et le bordereau retire sa base HT et sa TVA de la ligne de leur taux et porte la base à la ligne des exportations hors de l'Union, sur la déclaration de la période du visa, où `TvaDeLaPeriode` la compte.
+4. Le visa et le remboursement au voyageur portent chacun leur jeton de demande répétée ; les remboursements de détaxe se comptent à part dans les grands totaux (R3).
+5. Exemple : un ticket de 1 200,00 € TTC à 20 % du 10/03 (TVA 200,00 €, HT 1 000,00 €), visa noté le 20/04 : la CA3 d'avril retire 1 000,00 € de base et 200,00 € de taxe de la ligne de 20 % et porte 1 000,00 € aux exportations.
+6. Règles : `territoires-et-ventes-hors-de-france.md` (« Détaxe »), `tva-exigible-et-regimes.md` (« TVA d'une période »), `paiements-et-avoirs.md`, `caisse-et-clotures.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CIBS L. 213-12, 2° et L. 213-15 : exonération des biens emportés dans ses bagages par un voyageur établi hors de l'Union.
+- Non relus : l'effet de la régularisation dans l'e-reporting, à lire dans les spécifications externes ; la ligne des exportations dans la notice de la CA3 de 2027.
+
+**Questions au professionnel**
+
+- La régularisation sur la déclaration du mois du visa, plutôt que sur celle de la vente, convient-elle ?
+- Comment la régularisation se transmet-elle dans l'e-reporting ?
+
+**État.** Décision prise le 08/12/2026 (relecture de la TVA). Maquette à mettre à jour (date du visa, régularisation sur la page TVA). Réponse d'un professionnel : en attente.
+
+## R3 · Clôtures du mois et de l'exercice, grands totaux
+
+**Question.** Que garde la caisse sécurisée au-delà de la clôture du jour ?
+
+**Décision de Claude : une clôture de chaque mois et de chaque exercice, et des grands totaux perpétuels, chacun à part.**
+
+**Pourquoi**
+
+- La condition de clôture d'un système de caisse demande une clôture au moins annuelle, avec le cumul de la période et un grand total perpétuel.
+- Une somme que la caisse ne compte pas à part (débours, taxe de séjour, dépôts de garantie) se mêlerait au chiffre d'affaires.
+
+**Ce que PILIQI fait**
+
+1. Chaque mois et chaque exercice de l'établissement ont une clôture signée, écrite une seule fois, numérotée, qui ne se modifie ni ne se supprime, produite au lendemain de leur dernière clôture du jour ; elle additionne leurs clôtures du jour sans rien recalculer et garde les grands totaux à sa fin ; l'exercice clos donne une archive signée, conservée dix ans.
+2. Grands totaux perpétuels de l'établissement, en centimes, depuis sa première vente, jamais remis à zéro, chacun à part : ventes TTC, avoirs en moins ; ventes en valeur absolue, avoirs comptés en plus ; TTC et TVA par taux (à Saint-Martin, par taux de TGCA) ; TTC et TVA de la marge, par taux ; acomptes ; débours ; taxe de séjour ; dépôts de garantie reçus, rendus et gardés ; indemnités ; encaissements par mode, contre-passations déduites ; crédits d'avoir utilisés ; remboursements de détaxe.
+3. Règles : `caisse-et-clotures.md` (« Clôtures du mois et de l'exercice »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- BOI-TVA-DECLA-30-10-30 : condition de clôture (cité par la relecture de la TVA, paragraphes non relus) ; BOI-LETTRE-000242 : modèle d'attestation de l'éditeur, page non ouverte.
+- La liste des grands totaux est une décision de Claude.
+
+**Questions au professionnel**
+
+- La liste des grands totaux est-elle complète ?
+- Faut-il garder à part les totaux des débours, de la taxe de séjour et des dépôts de garantie, ou suffit-il qu'ils n'entrent pas dans le chiffre d'affaires ?
+
+**État.** Décision prise le 08/12/2026 (relecture de la TVA). Maquette à mettre à jour (clôtures du mois et de l'exercice, grands totaux). Réponse d'un professionnel : en attente.
+
+## R4 · CA3 déposées hors de PILIQI
+
+**Question.** Une société sans cabinet lié déclare sa TVA hors de PILIQI : comment PILIQI sait-il qu'une période est déclarée, et d'où part le crédit à reporter ?
+
+**Décision de Claude : la société note chaque CA3 qu'elle a déposée.** Un cabinet d'expertise comptable note de même ses propres CA3.
+
+**Pourquoi**
+
+- Sans CA3 déposée, une période ne serait jamais déclarée, et le crédit reporté (ligne 22 de la CA3, qui reprend la ligne 27 de la déclaration précédente) n'aurait pas d'ancre.
+- Le circuit de la CA3 dans PILIQI passe par le cabinet lié ; une société sans cabinet lié, et un cabinet pour sa propre TVA, n'en ont pas.
+
+**Ce que PILIQI fait**
+
+1. La société note chaque CA3 déposée : sa période, sa ligne 27 (crédit à reporter), sa TVA nette due, sa date de dépôt et l'accusé de la DGFiP en pièce jointe.
+2. Seuls le propriétaire et l'expert-comptable déclaré qui voit la TVA de la société la notent, avec la double authentification ; la note porte son jeton de demande répétée, s'inscrit au journal d'audit et ne s'efface jamais ; une erreur se corrige par une nouvelle note de la même période, avec un motif, la dernière valant.
+3. La période est alors déclarée : la page TVA montre le montant noté et son écart avec l'estimation, et sa ligne 27 ancre la chaîne du crédit.
+4. Règles : `charges-et-tva.md` (« CA3 notée »), `tva-exigible-et-regimes.md` (« TVA d'une période »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Notice de la CA3 (3310-CA3-SD) : la ligne 22 reporte le crédit de la ligne 27 de la déclaration précédente, à relire dans la notice de 2027.
+- La note n'est qu'un relevé de ce que la société a déposé : PILIQI ne la transmet pas (décision de Claude).
+
+**Questions au professionnel**
+
+- Les montants notés suffisent-ils à tenir la chaîne du crédit ?
+- Un cabinet d'expertise comptable devrait-il plutôt préparer sa propre CA3 par le circuit d'un client, comme pour un dossier ? Cela demanderait un changement de `cabinets.md` ; le point est soumis à l'éditeur.
+
+**État.** Décision prise le 08/12/2026 (relecture de la TVA). Question à l'éditeur : la CA3 propre d'un cabinet par le circuit d'un client. Maquette à mettre à jour (page TVA sans cabinet lié : CA3 notées de l'année et bouton qui en note une). Réponse d'un professionnel : en attente.
+
 ## Tableau récapitulatif
 
 Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire qu'aucun professionnel n'a encore répondu ; la décision s'applique déjà.
@@ -1705,17 +1881,17 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | LP1 | Le cabinet et le livre de police | Pas d'alerte à chaque rachat ni de confirmation par le cabinet : le rachat est une pièce du journal des achats, traitée dans « Suivi des pièces » | `achats-et-stock.md`, `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | LP2 | Le produit né du livre de police | Chaque objet racheté devient un produit en stock 1, né d'une facture d'achat créée par le livre ; lot d'un professionnel inscrit en une ou plusieurs fois | `achats-et-stock.md`, `prix-et-tva.md` | Décision prise et appliquée dans la maquette (version 30) ; réponse en attente |
 | LP3 | La copie de la pièce d'identité du vendeur | Aucune copie ni photo de la pièce, aucun complément après coup (voir S21) | `achats-et-stock.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
-| S10 | TVA sur la marge des biens d'occasion | Marge objet par objet, taux du bien neuf, TVA arrondie une fois et enregistrée, aucune TVA sur le document du client | `prix-et-tva.md`, `achats-et-stock.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| S10 | TVA sur la marge des biens d'occasion | Marge objet par objet, taux du bien neuf, TVA arrondie une fois et enregistrée, aucune TVA sur le document du client ; colonnes de la ligne sur la marge dans le PDF | `prix-et-tva.md`, `achats-et-stock.md`, `documents-de-vente.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | S11 | Départ d'un cabinet ou d'une société | Export complet sous 30 jours, puis conservation en lecture seule ou effacement au choix du client ; PILIQI ne garde que ses pièces | `outillage.md`, `caisse-et-clotures.md` | Décision prise ; réponse en attente |
 | S12 | Le JET d'un établissement et le cabinet | L'événement 130 s'inscrit au journal des événements à l'ouverture et au retrait des pièces d'un établissement à un cabinet ou à un expert-comptable déclaré | `cabinets.md`, `isolation-et-lectures.md` | Décision prise ; réponse en attente |
-| S13 | Taux de TVA par territoire | Liste datée par territoire, mise à jour à la date d'effet de chaque loi ; taux le plus bas en cas de cumul ; 0 % avec son fondement | `prix-et-tva.md` | Décision prise ; réponse en attente |
-| S14 | Les articles du CIBS dans les mentions | Le CIBS dans les mentions de toute facture émise dès le 01/01/2027 ; le CGI n'est qu'une tolérance jusqu'au 30/06/2028 | `documents-de-vente.md`, `outillage.md` | Décision prise ; réponse en attente |
-| S15 | Fin du régime simplifié et exercice décalé | Aucune CA12 dans PILIQI ; un message de quatre dates pour l'exercice décalé de 2027 | `charges-et-tva.md`, `societe-et-etablissements.md` | Décision prise ; réponse en attente |
-| S16 | Rythme de la CA3, seuils, arrondi | Rythme choisi sans valeur par défaut, passage d'office au mensuel signalé sans blocage, arrondi à l'euro sur la CA3 seulement | `charges-et-tva.md`, `societe-et-etablissements.md` | Décision prise ; réponse en attente |
+| S13 | Taux de TVA par territoire | Liste datée par territoire, mise à jour à la date d'effet de chaque loi ; taux le plus bas en cas de cumul ; 0 % avec son fondement ; case « Livraison ou exécution en Corse » | `prix-et-tva.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| S14 | Les articles du CIBS dans les mentions | Le CIBS dans les mentions de toute facture émise dès le 01/01/2027, avec l'alinéa de chaque exonération ; le CGI n'est qu'une tolérance jusqu'au 30/06/2028 | `documents-de-vente.md`, `outillage.md`, `societe-et-etablissements.md` | Décision prise, complétée le 08/12/2026 ; question à l'éditeur ; réponse en attente |
+| S15 | Fin du régime simplifié et exercice décalé | Aucune CA12 dans PILIQI ; un message de quatre dates pour l'exercice décalé de 2027 ; crédit de départ de la dernière CA12E | `tva-exigible-et-regimes.md`, `charges-et-tva.md`, `societe-et-etablissements.md` | Décision prise, complétée le 08/12/2026 ; réponse en attente |
+| S16 | Rythme de la CA3, seuils, arrondi | Rythme choisi sans valeur par défaut, passage d'office au mensuel signalé sans blocage, arrondi à l'euro sur la CA3 seulement, taxe de chaque ligne au plus haut de la taxe enregistrée et de la base × le taux ; débours hors de la CA3 | `tva-exigible-et-regimes.md`, `charges-et-tva.md`, `societe-et-etablissements.md` | Décision prise, complétée le 08/12/2026 ; réponse en attente |
 | S17 | Caisse sécurisée et attestation | Une attestation de l'éditeur par établissement ; « caisse sécurisée », jamais « certifiée » | `caisse-et-clotures.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
-| S18 | TVA non récupérable sur les charges | Pourcentages de TVA déductible par nature de ligne, corrigés par le comptable ; cadeaux cumulés par bénéficiaire, avec TVA collectée au dépassement | `charges-et-tva.md` | Décision prise ; réponse en attente |
-| S19 | TVA des prestations de services | Exigible à chaque encaissement, calculée une fois, sauf option pour les débits (réglage daté avec sa mention) | `charges-et-tva.md`, `facture-electronique.md` | Décision prise ; réponse en attente |
-| S20 | Acomptes reçus avant la facture | Tout acompte s'enregistre dans la caisse, avec sa TVA exigible à l'encaissement, déduite de la facture finale | `documents-de-vente.md`, `prix-et-tva.md`, `paiements-et-avoirs.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| S18 | TVA non récupérable sur les charges | Pourcentages de TVA déductible par nature de ligne, deux lignes d'une même pièce pouvant avoir deux natures, corrigés par le comptable ; cadeaux cumulés par bénéficiaire, avec TVA collectée au dépassement | `charges-et-tva.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| S19 | TVA des prestations de services | Exigible à chaque encaissement, répartie en cumul sur les parts du document et gardée à chaque événement, restauration sur place comprise, sauf option pour les débits (réglage daté avec sa mention) ; minorée quand la contrepartie est rendue | `tva-exigible-et-regimes.md`, `charges-et-tva.md`, `facture-electronique.md`, `prix-et-tva.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| S20 | Acomptes reçus avant la facture | Tout acompte s'enregistre dans la caisse, avec sa TVA exigible à l'encaissement, répartie sur les parts du devis ; régularisation au mois de la facture finale ; avoir d'acompte | `tva-exigible-et-regimes.md`, `documents-de-vente.md`, `prix-et-tva.md`, `paiements-et-avoirs.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | S21 | Rachat sans pièce d'identité | Pas de rachat sans pièce présentée, aucune copie ni photo de la pièce (remplace LP3) | `achats-et-stock.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | S22 | Effacer l'identité du vendeur au bout de dix ans | L'identité s'efface le lendemain du dixième anniversaire de la clôture de l'exercice de l'inscription ; la ligne reste | `achats-et-stock.md`, `caisse-et-clotures.md` | Décision prise ; réponse en attente |
 | S23 | Dépôt-vente | Objet inscrit au livre, vendu au nom de l'établissement sur la marge, marge = prix − somme due au déposant | `achats-et-stock.md`, `prix-et-tva.md` | Décision prise ; réponse en attente |
@@ -1724,19 +1900,19 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | S26 | Garder l'original d'une pièce reçue | Original gardé octet pour octet 10 ans et accessible ; copie nettoyée pour l'affichage ; PDF de numérisation conforme | `emails-audit-fichiers.md` | Décision prise ; réponse en attente |
 | D1 | Caisse sécurisée : qui y est tenu | Tout établissement a la caisse sécurisée, même quand la loi l'en dispense | `caisse-et-clotures.md` | Décision prise ; réponse en attente |
 | D2 | Facture électronique et e-reporting | Réception pour toutes les sociétés ; seules les opérations non exonérées par les articles 261 à 261 E sont transmises | `facture-electronique.md`, `prix-et-tva.md` | Décision prise ; réponse en attente |
-| D3 | Régimes de TVA | Réel normal, franchise, régime simplifié agricole, activité exonérée ; prorata de déduction calculé par PILIQI pour la société mixte | `societe-et-etablissements.md`, `charges-et-tva.md` | Décision prise ; maquette à mettre à jour ; règle à compléter ; réponse en attente |
-| D4 | Restauration | « Sur place » ou « À emporter » sur chaque vente, deux taux par article | `prix-et-tva.md`, `catalogue.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
-| D5 | Hébergement | Nuitée à 10 %, taxe de séjour à part hors TVA, fiche de police hors de PILIQI | `prix-et-tva.md`, `emails-audit-fichiers.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
-| D6 | Bâtiment | Chantiers, situations, retenue de garantie de 5 % au plus, autoliquidation, certification du client, assurance obligatoire | `prix-et-tva.md`, `documents-de-vente.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| D3 | Régimes de TVA | Réel normal, franchise sous ses plafonds, régime simplifié agricole, activité exonérée ; prorata de déduction calculé par PILIQI pour la société mixte, sur la TVA devenue exigible, arrondi par excès, prévisionnel la première année | `societe-et-etablissements.md`, `charges-et-tva.md`, `tva-exigible-et-regimes.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| D4 | Restauration | « Sur place » ou « À emporter » sur chaque vente, deux taux par article, taux de la Corse et des départements d'outre-mer ; sur place, une prestation de services ; menu partagé au prorata de ses composants | `prix-et-tva.md`, `catalogue.md`, `tva-exigible-et-regimes.md` | Décision prise, complétée le 08/12/2026 ; la loi change la décision de l'éditeur ; maquette à mettre à jour ; réponse en attente |
+| D5 | Hébergement | Nuitée au taux de l'hébergement du territoire, pension partagée en Corse, taxe de séjour à part hors TVA, proportionnelle pour un hébergement non classé, fiche de police hors de PILIQI | `prix-et-tva.md`, `emails-audit-fichiers.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| D6 | Bâtiment | Chantiers, situations, avoir qui ramène l'avancement, acomptes imputés dans l'ordre des situations, retenue de garantie de 5 % au plus, autoliquidation, case « Travaux dans un logement » et certification du client, assurance obligatoire | `prix-et-tva.md`, `documents-de-vente.md`, `charges-et-tva.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | D7 | Ventes exonérées | Ligne exonérée avec son motif, listé par l'article du CIBS et déclaré par la société ; hors facture électronique | `prix-et-tva.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
-| D8 | Débours | Ligne « Débours » hors base de la TVA et hors chiffre d'affaires, avec sa pièce | `prix-et-tva.md`, `documents-de-vente.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| D8 | Débours | Ligne « Débours » hors base de la TVA, hors chiffre d'affaires et hors de la CA3, avec sa pièce | `prix-et-tva.md`, `documents-de-vente.md`, `charges-et-tva.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | D9 | Objets d'occasion | Livre de police, rachats, dépôt-vente et marge s'ouvrent par la case « Objets d'occasion » | `societe-et-etablissements.md`, `achats-et-stock.md` | Décision prise ; réponse en attente |
-| D10 | Vente à distance dans l'Union | TVA française jusqu'à 10 000 € HT par an, avertissement à 8 000 €, refus au-delà | `prix-et-tva.md` | Décision prise ; réponse en attente |
-| D11 | Guyane, Mayotte et collectivités d'outre-mer | Les cinq territoires entrent sans TVA ; TGCA de Saint-Martin calculée comme la TVA, état arrondi à l'euro ; taxe de séjour de 5 % à Saint-Barthélemy et à Saint-Pierre-et-Miquelon ; régime de TVA exigé seulement dans un territoire de la TVA | `prix-et-tva.md`, `societe-et-etablissements.md`, `documents-de-vente.md`, `caisse-et-clotures.md`, `emails-audit-fichiers.md`, `charges-et-tva.md`, `facture-electronique.md`, `outillage.md`, `tableau-de-bord.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| D10 | Vente à distance dans l'Union | TVA française tant que 10 000 € HT ne sont dépassés ni l'année précédente ni l'année en cours, services électroniques compris, avertissement à 8 000 €, refus au-delà, case datée | `territoires-et-ventes-hors-de-france.md` | Décision prise, complétée le 08/12/2026 ; la loi change la décision de l'éditeur ; maquette à mettre à jour ; réponse en attente |
+| D11 | Guyane, Mayotte et collectivités d'outre-mer | Les cinq territoires entrent sans TVA ; TGCA de Saint-Martin calculée comme la TVA, état arrondi à l'euro ; taxe de séjour de 5 % à Saint-Barthélemy et à Saint-Pierre-et-Miquelon ; régime de TVA exigé seulement dans un territoire de la TVA | `prix-et-tva.md`, `societe-et-etablissements.md`, `documents-de-vente.md`, `caisse-et-clotures.md`, `emails-audit-fichiers.md`, `charges-et-tva.md`, `facture-electronique.md`, `outillage.md`, `tableau-de-bord.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | D12 | Micro-entrepreneurs | PILIQI produit le livre des recettes et le registre des achats | `emails-audit-fichiers.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | D13 | Formes juridiques et tailles | La forme ne change que les mentions d'identité ; personnes publiques administratives et assujetti unique refusés | `societe-et-etablissements.md` | Décision prise ; réponse en attente |
 | D14 | Codes d'activité : la NAF 2025 | PILIQI lit le code avec sa nomenclature ; les cabinets sont 69.20Y ou 69.20Z | `societe-et-etablissements.md`, `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
-| D15 | Agriculture | S'inscrit comme toute entreprise ; vend sa production en articles fabriqués ou préparés | `catalogue.md`, `societe-et-etablissements.md` | Décision prise ; réponse en attente |
+| D15 | Agriculture | S'inscrit comme toute entreprise ; vend sa production en articles fabriqués ou préparés ; remboursement forfaitaire avec sa mention et la liste de ses encaissements | `catalogue.md`, `societe-et-etablissements.md`, `tva-exigible-et-regimes.md`, `documents-de-vente.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | EQ1 | Un seul signataire par dossier | Un seul signataire par dossier, responsable de la mission | `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | EQ2 | Professionnel à accès partiel | Jamais signataire dans PILIQI | `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | EQ3 | Dossier sans signataire | Il ne valide rien, ne signe rien et ne transmet rien | `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
@@ -1752,3 +1928,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | EQ13 | Personne politiquement exposée ou pays listé | Accord du responsable du dispositif ou du propriétaire, au journal du dossier | `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | EQ14 | Déclaration de soupçon | Aucun champ, case ni statut dans PILIQI ; l'expert-comptable la fait lui-même | `cabinets.md`, `isolation-et-lectures.md` | Décision prise ; réponse en attente |
 | EQ15 | Secret entre les membres | Un membre ne voit que les dossiers où il a un rôle ; données des salariés réservées à la paie et au signataire | `cabinets.md`, `isolation-et-lectures.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| R1 | Dépôt de garantie gardé | Indemnité pour un dommage, hors TVA, avec son reçu ; paiement taxable du mode « Dépôt de garantie » pour une facture due ; le reste rendu | `prix-et-tva.md`, `paiements-et-avoirs.md`, `documents-de-vente.md` | Décision prise le 08/12/2026 ; la loi change la décision de l'éditeur ; maquette à mettre à jour ; réponse en attente |
+| R2 | Détaxe : régularisation au visa | Au visa noté, la vente devient une exportation exonérée, régularisée sur la déclaration de la période du visa | `territoires-et-ventes-hors-de-france.md`, `tva-exigible-et-regimes.md` | Décision prise le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| R3 | Clôtures du mois et de l'exercice, grands totaux | Clôture signée de chaque mois et de chaque exercice ; grands totaux perpétuels, chacun à part | `caisse-et-clotures.md` | Décision prise le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| R4 | CA3 déposées hors de PILIQI | Une société sans cabinet lié, un cabinet pour sa propre TVA compris, note chaque CA3 déposée, qui ancre la chaîne du crédit | `charges-et-tva.md`, `tva-exigible-et-regimes.md` | Décision prise le 08/12/2026 ; question à l'éditeur ; maquette à mettre à jour ; réponse en attente |

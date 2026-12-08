@@ -16,3 +16,14 @@
   - horloge : l'ancrage au jour du visiteur pour la version publique est reporté (plan 1.12) ;
   - classement `ecrit` statique : un `ecrit` qui n'ouvre qu'une fenêtre (A.chadd) se corrige au rebranchement ;
   - C6 (règle sans message), C8 (clés de S migrées) et C11 (cahier/6) sont en attente.
+
+## Après l'accord de l'éditeur sur le style (08/12/2026)
+- Les images du temps 1 du module 1 sont acceptées (règle `ecrans.md`, commit d7895bb7). Le temps 2 est en cours de dessin, avec les écrans du temps 1 refaits au SIREN fictif 007 788 995.
+- Au rebranchement des écrans du module 1, corriger dans la coque de la maquette (relevé du LISEZMOI des images) :
+  - le contraste du « P » du logo et de l'initiale de la société (3,77:1) ;
+  - le contraste de l'entrée active du menu de la société en clair (3,42:1) ;
+  - le contraste du chiffre de la cloche en sombre (2,77:1) ;
+  - l'en-tête des tableaux et la pastille grise restés blancs en mode sombre ;
+  - les classes sans définition (`bell`, `fi-desc`, `aut-diff`) ;
+  - « Équipe de l'établissement » en cartes sur téléphone.
+- Page des images à republier au même lien après le temps 2 : https://claude.ai/artifact/MrtdZxd5VufoxgSTAMd2iA (copie publiable dans `scratchpad/ecrans-module-1/`, sans `loading="lazy"` ni lien autour des images).

@@ -18,6 +18,8 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
 - Clients, produits, fournisseurs : un client professionnel établi en France a un SIREN (9 chiffres, ou son SIRET de 14 chiffres) ; un client établi à l'étranger, un n° de TVA ou un autre identifiant.
   - Le mode de paiement préféré d'un client est présélectionné à l'encaissement.
   - Une fiche ne se supprime pas : elle s'archive, n'est plus proposée, reste lisible sur les anciens documents et se restaure.
+    - Un service ne s'archive pas : « Proposé à la caisse », décoché, le retire de la caisse et des ventes ; il reste sur ses documents et s'y remet en le recochant ; il n'a ni stock ni achat.
+    - Un produit d'occasion vendu ne s'archive pas : son stock à 0 le sort des produits à vendre (voir « Achats et stock »).
   - Le client comptoir :
     - ne s'archive jamais ;
     - n'apparaît ni dans la liste des clients ni dans leurs sélecteurs, ne se consulte ni ne se modifie ;
@@ -28,11 +30,14 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - Une relance à un particulier, à la main ou automatique, ne parle jamais de pénalités de retard ni de l'indemnité forfaitaire de 40 €.
   - Les recherches ignorent la casse et les accents (« creme » trouve « Crème »).
   - Une référence produit est unique dans l'établissement sans tenir compte de la casse (« ABC » et « abc » sont la même référence) et s'enregistre telle que saisie. Elle est facultative : quand elle manque, y compris pour un produit reçu par l'API, elle se génère comme une séquence de l'établissement, sans code d'établissement ni année.
+    - Une forme de référence est réservée aux numéros des objets d'occasion nés du livre de police : toute autre référence qui la prend, saisie ou reçue par l'API, est refusée.
   - Un produit se cherche aussi par son code-barres scanné.
+  - Quand la liste des produits montre une marge HT, celle d'un objet d'occasion au régime de la marge se calcule depuis sa marge (prix de vente TTC moins prix d'achat, moins la TVA de cette marge), jamais depuis un prix de vente HT.
   - Toute l'équipe qui en a le droit crée un client depuis la vente, dans une fenêtre, sans la quitter.
   - Fournisseurs : un fournisseur facture la société, qui fait livrer l'achat à l'un de ses établissements ; il appartient donc à la société (`BelongsToSociete`), jamais à un établissement, et se propose de lui-même dans chacun de ses établissements.
     - Toute personne autorisée à gérer les fournisseurs dans un établissement crée la fiche, y compris à la saisie d'un achat, et la modifie, pour toute la société ; elle ne l'archive ni ne la restaure jamais. Chaque création, modification, archivage et restauration s'inscrit au journal d'audit.
     - Dans un établissement, modifier une fiche de fournisseur exige aussi « Fournisseurs : voir ».
+      - Cocher « Fournisseurs : modifier » coche aussi « Fournisseurs : voir », et l'enregistrement des autorisations refuse la première case sans la seconde.
     - La page « Fournisseurs » de l'espace de la société, pour le propriétaire et l'administrateur coché « Gérer les fournisseurs de la société », crée, modifie, archive et restaure les fiches ; elle montre les achats et avoirs de chaque établissement, ceux des seuls établissements de sa portée pour un administrateur. Seule elle archive et restaure.
     - Un fournisseur archivé n'est plus proposé dans aucun établissement ni montré dans leur panneau, et reste modifiable dans l'espace de la société ; un achat en brouillon chez lui ne se valide plus avant sa restauration, avec une alerte claire qui ne nomme personne.
     - Le SIRET d'un fournisseur est unique dans la société.

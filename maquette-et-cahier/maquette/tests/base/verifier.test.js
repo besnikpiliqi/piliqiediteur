@@ -157,6 +157,46 @@ test('C6 : la maquette passe ; chaque écart de cahier/6 au catalogue et au code
   uneFois('cle_hors_inconnue', /^C6 : cahier\/6 \(ligne \d+\) classe la clé refus\.inventee\.cle, absente de demo\/messages-fr\.json/u);
 });
 
+test('C10 : la maquette passe ; une ligne de la table 1.7 en moins ou en double, une fonction LP marquée deux fois, ou un compte de la règle faux, échoue', () => {
+  const resultats = python([
+    'import pathlib, re, tempfile',
+    `c = verifier.chemins(${JSON.stringify(DOSSIER_DE_LA_MAQUETTE)})`,
+    'plan = c["plan"].read_text(encoding="utf-8")',
+    'lectures = (c["base"] / "lectures-permises.js").read_text(encoding="utf-8")',
+    'def essai(texte_du_plan=None, texte_des_lectures=None, compte=None):',
+    '    dossier = pathlib.Path(tempfile.mkdtemp(prefix="piliqi-c10-"))',
+    '    copie = dict(c)',
+    '    if texte_du_plan is not None:',
+    '        (dossier / "plan.md").write_text(texte_du_plan, encoding="utf-8")',
+    '        copie["plan"] = dossier / "plan.md"',
+    '    if texte_des_lectures is not None:',
+    '        (dossier / "lectures-permises.js").write_text(texte_des_lectures, encoding="utf-8")',
+    '        copie["base"] = dossier',
+    '    avant = verifier.LECTURES_PERMISES_DE_LA_REGLE',
+    '    if compte is not None:',
+    '        verifier.LECTURES_PERMISES_DE_LA_REGLE = compte',
+    '    try:',
+    '        return verifier.c10_lectures_permises(copie)',
+    '    finally:',
+    '        verifier.LECTURES_PERMISES_DE_LA_REGLE = avant',
+    'derniere = [l for l in plan.splitlines() if re.match(r"^\\|\\s*LP-\\d{2}\\s*\\|", l)][-1]',
+    'marque = re.search(r"/\\* LP-\\d{2} \\*/", lectures).group(0)',
+    'print(json.dumps({',
+    '  "telle_quelle": essai(),',
+    '  "ligne_en_moins": essai(texte_du_plan=plan.replace(derniere + "\\n", "", 1)),',
+    '  "ligne_en_double": essai(texte_du_plan=plan.replace(derniere + "\\n", derniere + "\\n" + derniere + "\\n", 1)),',
+    '  "marque_doublee": essai(texte_des_lectures=lectures + "\\n" + marque + "\\n"),',
+    '  "compte_faux": essai(compte=verifier.LECTURES_PERMISES_DE_LA_REGLE - 1),',
+    '}))',
+  ].join('\n'));
+  assert.deepEqual(resultats.telle_quelle, []);
+  assert.ok(resultats.ligne_en_moins.some((e) => /a 64 lignes ; la règle isolation-et-lectures\.md en a 65/u.test(e)), resultats.ligne_en_moins.join('\n'));
+  assert.ok(resultats.ligne_en_double.some((e) => /sans trou ni doublon/u.test(e)), resultats.ligne_en_double.join('\n'));
+  assert.ok(resultats.marque_doublee.some((e) => /marque LP-\d{2} plus d'une fois/u.test(e)), resultats.marque_doublee.join('\n'));
+  assert.ok(resultats.compte_faux.some((e) => /a 65 lignes ; la règle isolation-et-lectures\.md en a 64/u.test(e)), resultats.compte_faux.join('\n'));
+  assert.ok(resultats.compte_faux.some((e) => /entrées feuilles de lectures permises \(verifier\.py en attend 64\)/u.test(e)), resultats.compte_faux.join('\n'));
+});
+
 test('C11 : la maquette passe ; chaque écart entre cahier/6 et SCHEMA, dans un sens comme dans l\'autre, échoue une fois', () => {
   const resultats = python([
     ESSAIS_DE_CAHIER_6,

@@ -1,10 +1,10 @@
-/* Les lectures permises hors de la portée (plan, 1.7) : une fonction par entrée de la section « Seules lectures
-   permises » de isolation-et-lectures.md, numérotée dans son ordre (/* LP-NN *\/). Chacune vérifie d'abord la session
-   (espace, compte, rôle), sinon lève Introuvable, ou RefusAutorisation quand l'écran est de l'espace courant ; puis lit
-   les tables par le moteur, filtrées par société et par établissement ; et ne rend que les champs que la règle nomme,
-   dans des objets construits champ par champ, jamais une ligne entière. Une ligne y est désignée par son uuid, jamais
-   par son id, et aucune clé « id », « *_id » ni colonne secrète ne sort de l'enveloppe LP des écrans
-   (cahier/2, « Désignation d'une ligne »).
+/* Les lectures permises hors de la portée (plan, 1.7) : une fonction par entrée feuille de la section « Seules
+   lectures permises » de isolation-et-lectures.md, marquée du numéro que lui donne la table 1.7 du plan (/* LP-NN *\/).
+   Chacune vérifie d'abord la session (espace, compte, rôle), sinon lève Introuvable, ou RefusAutorisation quand l'écran
+   est de l'espace courant ; puis lit les tables par le moteur, filtrées par société et par établissement ; et ne rend
+   que les champs que la règle nomme, dans des objets construits champ par champ, jamais une ligne entière. Une ligne y
+   est désignée par son uuid, jamais par son id, et aucune clé « id », « *_id » ni colonne secrète ne sort de
+   l'enveloppe LP des écrans (cahier/2, « Désignation d'une ligne »).
 
    Les modules suivants ajoutent leurs lectures ici, chacune avec son test d'isolation (lectures-permises.test.js). */
 __base.definir('lp', (() => {

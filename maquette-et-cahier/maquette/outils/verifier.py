@@ -1,4 +1,4 @@
-"""Les contrôles de chaque construction de la maquette (plan, 1.16 : C1 à C15).
+"""Les contrôles de chaque construction de la maquette (plan, 1.16 : C1 à C16).
 
 build.py appelle verifier.verifier() avant d'écrire la page ; chaque contrôle rend la liste de ses échecs, chacun un
 message qui dit quoi corriger. Les contrôles qui lisent la page chargée (tables, moteur, messages, gestes, référentiels,
@@ -27,6 +27,7 @@ import types
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import generer_schema  # noqa: E402
+import registre_cahier7  # noqa: E402
 
 TABLES_ATTENDUES = 189
 MODULE_ATTEINT = 1
@@ -34,7 +35,7 @@ CLES_DE_S_MIGREES = ()
 MODULES_AUX_ECRANS_REBRANCHES = ()
 MODULE_DE_LA_FIN_DES_TRANSITIONS = 18
 GESTES_A_JETON = ('compte.creer', 'administrateur.creer')
-LECTURES_PERMISES_DE_LA_REGLE = 53
+LECTURES_PERMISES_DE_LA_REGLE = 65
 PLAFOND_DE_LA_PAGE = 8 * 1024 * 1024
 REGISTRES = ('A', 'F', 'I', 'CH')
 MARQUES = ('affichage(', 'ecrit(', 'reprendreLaMarque(')
@@ -90,6 +91,8 @@ def chemins(maquette):
         'cahier': maquette.parent / 'cahier',
         'plan': maquette.parent / 'PLAN-BASE-DANS-LE-NAVIGATEUR.md',
         'regle': maquette.parent.parent / '.claude' / 'rules' / 'isolation-et-lectures.md',
+        'regles': maquette.parent.parent / '.claude' / 'rules',
+        'claude': maquette.parent.parent / 'CLAUDE.md',
     }
 
 
@@ -939,6 +942,8 @@ def c10_lectures_permises(c):
     for numero in sorted(trouvees - attendues):
         if numero in plan:
             echecs.append(f'C10 : base/lectures-permises.js a la fonction LP-{numero:02d}, que le plan donne au module {plan[numero]} (pas encore livré)')
+    if len(plan) != LECTURES_PERMISES_DE_LA_REGLE:
+        echecs.append(f'C10 : la table des lectures permises du plan (1.7) a {len(plan)} lignes ; la règle isolation-et-lectures.md en a {LECTURES_PERMISES_DE_LA_REGLE} (LECTURES_PERMISES_DE_LA_REGLE) : une ligne par entrée feuille de la règle')
     regle = entrees_de_la_regle(c)
     if regle is None:
         echecs.append('C10 : la section « Seules lectures permises » est introuvable dans .claude/rules/isolation-et-lectures.md')
@@ -1155,8 +1160,16 @@ def c15_taille(html):
     return []
 
 
+def c16_cahier_des_tests(c):
+    """C16 : le registre et les entrées de cahier/7-tests-de-piliqi/ contre les règles de l'éditeur et cahier/6
+    (0-lire-ce-cahier.md, « Le contrôle C16 ») ; les fichiers des modules pas encore écrits vont dans NOTES."""
+    echecs, notes = registre_cahier7.controler(c['regles'], c['claude'], c['cahier'])
+    NOTES.extend(notes)
+    return echecs
+
+
 def verifier(maquette, html, publique=False):
-    """Lance C0 à C15 ; rend la liste des messages d'échec (vide quand tout passe). `NOTES` dit ce qui attend encore."""
+    """Lance C0 à C16 ; rend la liste des messages d'échec (vide quand tout passe). `NOTES` dit ce qui attend encore."""
     c = chemins(maquette)
     del NOTES[:]
     echecs = []
@@ -1165,7 +1178,7 @@ def verifier(maquette, html, publique=False):
     if echecs:
         return echecs
     try:
-        for controle in (c2_compte_des_tables, c3_tables_en_service, c4_declencheurs, c5_cascades, c6_messages, c7_lectures_directes, c7_mode_strict, c8_cles_de_s, c9_gestes, c10_lectures_permises, c11_correspondance, c12_refus_testes, c13_numeros, c14_referentiels):
+        for controle in (c2_compte_des_tables, c3_tables_en_service, c4_declencheurs, c5_cascades, c6_messages, c7_lectures_directes, c7_mode_strict, c8_cles_de_s, c9_gestes, c10_lectures_permises, c11_correspondance, c12_refus_testes, c13_numeros, c14_referentiels, c16_cahier_des_tests):
             echecs += controle(c)
     except RuntimeError as erreur:
         echecs.append(f'Contrôles : {erreur}')

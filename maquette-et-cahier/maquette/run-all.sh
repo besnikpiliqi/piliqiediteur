@@ -1,12 +1,12 @@
 #!/bin/bash
-# Reconstruit la page, passe ses vérifications (build.py appelle outils/verifier.py : C0 à C15), puis les tests de la
+# Reconstruit la page, passe ses vérifications (build.py appelle outils/verifier.py : C0 à C16), puis les tests de la
 # base (Node), puis les tests en navigateur. Le code de sortie vaut 0 seulement si la reconstruction, les tests de la
 # base, le test des routes, les tests du module 1 (établissements, comptes, « Qui regarde », autorisations) et les tests de marquage, de construction publique et de contraste réussissent ; les autres tests en navigateur s'affichent
 # comme avant (leurs dernières lignes).
 cd "$(dirname "$0")"
 F=$PWD/piliqi-demo.html; P=$PWD/piliqi-demo-publique.html; O=$PWD/out; mkdir -p $O
 ECHECS=0
-echo "== reconstruction (vérifications C0 à C15)"
+echo "== reconstruction (vérifications C0 à C16)"
 python3 demo/build.py 2>&1 | tail -8
 [ "${PIPESTATUS[0]}" = "0" ] || ECHECS=1
 echo "== reconstruction publique"

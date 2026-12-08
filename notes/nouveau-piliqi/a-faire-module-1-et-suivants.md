@@ -130,3 +130,35 @@
   - tests existants méthode par méthode et assertion par assertion, `cahier/7-tests-de-piliqi/tests-existants/`, contrôle C18 (Opus xhigh, `scratchpad/tests-existants/copie`, `travail-tests-existants`) ;
   - à lancer ensuite : la revue des décisions datées des notes (`decisions-editeur.md`, `decisions-maquettes-22-11.md`, `decisions/`, la note de reprise) contre les règles, pour qu'aucune décision ne se perde ; puis « C0 à C18 » partout après les fusions.
 - Republication de la maquette (08/12/2026, vers 22 h) : elle n'avait pas été republiée depuis le rebranchement du module 1 (oubli, contre `CLAUDE.md`) ; republiée au même lien (version 3) depuis a09f03b2 (module 1 rebranché, correction 1, cahier des tests du module 1, base en un fichier par table). Désormais : republier après chaque fusion sur la branche de la maquette. La branche distante est à a09f03b2 (worktree `scratchpad/integration`) ; `scratchpad/maquette` reste à c3aaca6b tant que la correction 3 y tourne : après elle, commit puis fusion de la branche distante.
+
+## Ajouté le 08/12/2026 vers 22 h 40 (fichiers sans table)
+- [x] cahier/2 : `0-reglages-et-fonctions-de-la-base.md` (fuseau UTC, fonction `sans_casse_ni_accents`), poussé.
+- [ ] Correction 2 : une seule fonction de pliage dans la maquette, identique à `sans_casse_ni_accents` (5 blocs de diacritiques, æ œ ß ø đ ð ħ ı ł ŀ ŧ þ, apostrophes ’ ‘ ʼ), utilisée par toutes les recherches (`app-ui.js` pnorm l.290, `app-m1.js`, `app-fin4.js`, `app-cabcli.js`), avec un test de la maquette (« oeuf » trouve « Œuf », « creme » trouve « Crème »).
+- [ ] À la relecture de B : `cahier/5` l.663 disait « colonne normalisée indexée, jamais une fonction appliquée à chaque ligne », contraire au code gardé (fonction `sans_casse_ni_accents`, cahier/8 « garder », L06). Décision : la fonction se garde. Vérifier que la réécriture de cahier/5 le dit.
+
+## Décidé le 08/12/2026 vers 22 h 50 (question de l'éditeur sur 0-controle-verifier-isolation.md)
+- [ ] Après la fusion des agents en cours (B, tests existants, correction 3) : déplacer chaque « ### `table` » de « Contrôles par table » de `0-controle-verifier-isolation.md` dans le fichier de sa table (section « ## Contrôle de la nuit »), pour que chaque fichier de table tienne tout ce qui va avec (demande de l'éditeur). `0-controle-verifier-isolation.md` garde les tables connues, les contrôles communs (liens du cabinet, clés composées, déclencheurs, références polymorphes). Adapter `controles.test.js` (lit aujourd'hui « Contrôles par table »), `generer_schema.py` si besoin, cahier/6 l.338, cahier/7 tests-generaux l.747, l'index l.311. Sonnet high, revue par le coordinateur.
+- Consignes prêtes (08/12/2026, vers 23 h) : `scratchpad/correction-2/consigne.md` (Sonnet high, après la fusion de la correction 3 ; décisions du coordinateur écrites dedans : « Fermé le » au calendrier de l'établissement, adresse d'un NIC tapé lue dans la liste du répertoire chargée à l'ouverture, zéro requête pendant la frappe, pliage des recherches identique à `sans_casse_ni_accents`) et `scratchpad/controles-par-table/consigne.md` (Sonnet high, après les fusions de B, des tests existants et de la correction 3). Audit des décisions lancé (Sonnet high, `scratchpad/audit-decisions/`).
+
+## 08/12/2026, vers 23 h 30
+- Fusionnés et poussés sur la branche de la maquette (49b11394), `run-all.sh` TOUT EST VERT (2787 tests de la base, 36 en navigateur), maquette republiée (version 4) :
+  - plan depuis le code existant (754ab66b) : `cahier/8` (2109 fichiers), C17, `cahier/5` réécrit ; `ChargesDeLaSociete` déplacé de L34 en L50 : accepté ;
+  - tests existants (a7b5fd99) : 635 fichiers miroirs, 5626 tests, 52 436 assertions, C18 ; résolution des conflits C17/C18 (8228bc0f) ; C16 et C18 ajoutés au tableau 1.16 de PLAN-BASE ;
+  - règles recopiées (semis supprimé, `CLAUDE.md` b8df496b et 860014ae sur la branche du code).
+- Décision de l'éditeur (08/12/2026, vers 23 h 20) : le semis est supprimé (question posée par le coordinateur). `CLAUDE.md` point 6 réécrit, « implémentation factice pour les tests » dans `cabinets.md` et `societe-et-etablissements.md`, `outillage.md` (qpdf). Branche du code 860014ae.
+- Contradictions des agents, décisions du coordinateur :
+  - « CLAUDE.md dit encore projet vide » : faux, la phrase n'existe plus (seulement dans ETUDE-EQUIPE-CABINET.md l.398, corrigée par les suites).
+  - C17 : liste figée au commit 860014ae de la branche du code (fichiers de code identiques à ceux de la branche de la maquette) ; comparaison avec `git ls-files` tant que le code n'a pas commencé.
+  - Territoires : `cahier/5` L02 et L11 suivent la règle.
+  - `cahier/3` : plus de semis.
+  - Société sans établissement : pas un état permis (la société naît avec son établissement, dans la transaction de l'inscription) ; R5 reste « retirer » ; les entrées de `module-01-socle.md` qui partent d'« une société N sans établissement » partent de l'inscription : à faire par l'agent de `cahier/7`.
+  - « son type d'activité » de `cabinets.md` l.75 : juste (« Type d'activité de la société », `societe-et-etablissements.md` l.127).
+  - Le bloc Laravel Boost de `CLAUDE.md` contre le protocole : le titre « Protocole de rigueur (prioritaire sur toutes les autres règles) » le tranche déjà.
+- Agents en cours : correction 3 (Opus xhigh, `scratchpad/maquette`), fenêtres fixes (Sonnet high, `scratchpad/voile-fixe/copie`, signalement de l'éditeur : le panneau « Rôle et autorisations » défilait avec la page), suite de l'audit des décisions (Opus xhigh, G1 à G10, Q187, Q191, Q202), suites du plan de reprise (Sonnet high, `scratchpad/suites-reprise/copie` : semis retiré dans cahier/3, 5, 7, 8 ; C17 figé ; L02 et L11 ; ETUDE l.398 ; `flows.js` étape 4.1 robuste).
+- Après la correction 3 : reprendre l'agent de `cahier/7` (Opus xhigh) pour :
+  - le texte de la correction 3 ;
+  - les 264 entrées à créer du module 1 et des tests généraux (annexe `scratchpad/tests-existants/assertions-manquantes.md`) ;
+  - une ligne « Tests existants repris » dans chaque entrée, avec C18 qui vérifie le lien dans les deux sens. Les assertions restent dans les fichiers miroirs, sans copie dans les entrées ;
+  - la société sans établissement.
+  Puis lancer la correction 2 (consigne prête) et le déplacement des contrôles par table (consigne prête).
+- Audit des décisions : 15 décisions d'organisation du travail non reprises depuis la réécriture de `CLAUDE.md` du 06/12 (V13, V16, V25, V74, V83, V118, V131, V184, V189, V192, V205, V206, V224, V229, V238) : à soumettre à l'éditeur (remettre ou non).

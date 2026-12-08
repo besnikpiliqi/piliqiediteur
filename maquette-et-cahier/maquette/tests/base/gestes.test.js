@@ -16,7 +16,7 @@
 
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { ouvrirUnePage, SESSIONS, motDePasse, siretAvecCle, simple } = require('./plateau.js');
+const { ouvrirUnePage, SESSIONS, motDePasse, siretAvecCle, simple, REPERTOIRE } = require('./plateau.js');
 const { leCatalogue, lignesDuReferentiel, TABLES_DU_MODULE_1 } = require('./charger.js');
 const { SIRENS, SIRETS, uuidFictif } = require('./contexte.js');
 const ATTENDUS = require('./attendus/gestes.json');
@@ -26,8 +26,9 @@ const { controlesDuCahier, executer } = require('./controles-du-cahier.js');
 const CONTROLES_DU_CAHIER = controlesDuCahier();
 
 const JETON = uuidFictif(100);
-const SIRET_A3 = siretAvecCle(`${SIRENS.A}0003`);
-const SIRET_A4 = siretAvecCle(`${SIRENS.A}0004`);
+/** Les SIRET de A3 et A4, actifs et diffusés au répertoire Sirene simulé du monde (plateau.js, REPERTOIRE). */
+const SIRET_A3 = REPERTOIRE.A3;
+const SIRET_A4 = REPERTOIRE.A4;
 const SIRET_DE_B = siretAvecCle(`${SIRENS.B}0009`);
 const UUID_ABSENT = uuidFictif(4095);
 /** Les clés sous lesquelles une réponse porte un nombre : une quantité ou un délai, jamais une ligne désignée. */
@@ -94,13 +95,14 @@ const DONNEES = Object.freeze({
   'compte.retirer': (uuids) => ({ donnees: { compte: uuids.obsA1 } }),
   'compte.reintegrer': (uuids) => ({ donnees: { compte: uuids.obsA1 }, avant: [['R@A1', 'compte.retirer', { compte: uuids.obsA1 }]] }),
   'compte.redonner_acces': (uuids) => ({ donnees: { compte: uuids.obsA1, present: false } }),
+  'compte.afficher_identifiant': (uuids) => ({ donnees: { compte: uuids.vendA1 } }),
   'compte.nommer_responsable': (uuids) => ({ donnees: { compte: uuids.vendA1 } }),
   'compte.annuler_nomination': (uuids) => ({ donnees: { compte: uuids.vendA1 }, avant: nominationParUnAdministrateur(uuids) }),
   'compte.garder_nomination': (uuids) => ({ donnees: { compte: uuids.vendA1 }, avant: nominationParUnAdministrateur(uuids) }),
   'autorisations.cocher': (uuids) => ({ donnees: { compte: uuids.vendA1, autorisations: ['client.view', 'produit.view', 'client.create'] } }),
   'administrateur.creer': () => ({ donnees: { nom: 'Ada Admin', tous: true }, options: { jeton: JETON } }),
   'administrateur.portee': (uuids) => ({ donnees: { compte: uuids.adminSelA, tous: false, etablissements: [uuids.A1, uuids.A2] } }),
-  'etablissement.creer': () => ({ donnees: { nom: 'Établissement A3', code: 'A3', siret: SIRET_A3, code_postal: '69001', ville: 'Lyon' } }),
+  'etablissement.creer': () => ({ donnees: { nom: 'Établissement A3', code: 'A3', siret: SIRET_A3 } }),
   'etablissement.modifier': (uuids) => ({ donnees: { etablissement: uuids.A1, email: 'contact@exemple.fr' } }),
   'etablissement.activites': (uuids) => ({ donnees: { etablissement: uuids.A2, activites: { restauration: true } } }),
   'etablissement.proprietaire_vend': (uuids, type) => ({ donnees: { etablissement: uuids.A1, coche: true, mot_de_passe: motDePasseDu(type) } }),
@@ -126,7 +128,7 @@ function nominationParUnAdministrateur(uuids) {
 async function preparer(plateau, etapes) {
   for (const etape of etapes || []) {
     if (typeof etape === 'function') {
-      etape(plateau);
+      await etape(plateau);
     } else {
       const [type, geste, donnees, options] = etape;
       plateau.connecter(type);
@@ -232,7 +234,8 @@ Object.entries(ATTENDUS.gestes).forEach(([geste, attendus]) => {
 
 /* ---------- 2. Les scénarios ---------- */
 
-const creation = (valeurs = {}) => ({ nom: 'Établissement A3', code: 'A3', siret: SIRET_A3, code_postal: '69001', ville: 'Lyon', ...valeurs });
+/** La création d'un établissement de A : son nom, son code et son SIRET (A3 par défaut) ; le répertoire Sirene donne le reste. */
+const creation = (valeurs = {}) => ({ nom: 'Établissement A3', code: 'A3', siret: SIRET_A3, ...valeurs });
 const redonner = (uuids, motDePasseChoisi) => ({ compte: uuids.obsA1, present: true, mot_de_passe: motDePasseChoisi });
 const fermerA2 = (uuids) => ['P@societe', 'etablissement.fermer', { etablissement: uuids.A2, motif: 'temporaire', mot_de_passe: motDePasse('pA') }];
 /** Le propriétaire autorise un administrateur à nommer et retirer les responsables (adminSelA dans sa sélection, A1), ou le lui retire. */
@@ -254,8 +257,17 @@ function uuidDuCode(plateau, code) {
   return lire(plateau, 'etablissements', { code })[0].uuid;
 }
 
-/** L'établissement A3, en diffusion partielle au répertoire Sirene (son adresse se tape), à Lyon. */
-const creerA3EnDiffusionPartielle = () => [['P@societe', 'etablissement.creer', creation({ diffusion_partielle: true, code_commune: '69381' })]];
+/**
+ * L'établissement A3, en diffusion partielle au répertoire Sirene, à Lyon (commune 69381) : le répertoire n'en diffuse
+ * ni la voie ni le code postal ; le propriétaire tape ensuite son code postal, 69001, dans ses paramètres.
+ */
+const creerA3EnDiffusionPartielle = () => [['P@societe', 'etablissement.creer', creation({ siret: REPERTOIRE.partielle })], async (plateau) => {
+  plateau.connecter('P@societe');
+  const reponse = await plateau.appeler('etablissement.modifier', { etablissement: uuidDuCode(plateau, 'A3'), code_postal: '69001' });
+  assert.equal(reponse.ok, true, `préparation : code postal de A3 en diffusion partielle : ${JSON.stringify(reponse)}`);
+}];
+/** Un établissement créé : sa ligne, lue par l'uuid de la réponse. */
+const cree = (plateau, reponse) => un(plateau, 'etablissements', plateau.idDe('etablissements', reponse.resultat.uuid));
 
 /** Le SIRET de A3 libéré de son établissement, mais encore réservé à son historique (comme le fera un déménagement). */
 const siretDeA3Libere = (plateau) => {
@@ -369,6 +381,50 @@ const SCENARIOS = [
       assert.equal(plateau.stockage.getItem('piliqi-session'), null);
     },
   }],
+
+  /* Identifiant de connexion (comptes-et-equipe.md, « Identifiant de connexion » : à un administrateur, seulement par
+     un geste inscrit au journal d'audit ; identifiants : vendA1 10000003, son mot de passe encore l'identifiant ;
+     obsA1 10000004, mot de passe choisi) */
+  ['identifiant : un administrateur le demande, le mot de passe encore l\'identifiant : la confirmation le donne, le journal le tait, le propriétaire est prévenu', 'AT@societe', 'compte.afficher_identifiant', (uuids) => ({ compte: uuids.vendA1 }), 'permis', {
+    verifier: (plateau, reponse) => {
+      assert.equal(reponse.confirmation.cle_message, 'confirmation.compte.afficher_identifiant');
+      assert.deepEqual(reponse.confirmation.parametres, { nom: 'Vera Vendeuse', identifiant: '10000003' });
+      verifierLeTexte(plateau.texte(reponse.confirmation));
+      const entrees = lire(plateau, 'journal_audit', (ligne) => ligne.action === 'identifiant_affiche');
+      assert.deepEqual(entrees.map((ligne) => [ligne.categorie, ligne.etablissement_id, ligne.auteur_id, ligne.cible_id, ligne.anciennes_valeurs, ligne.nouvelles_valeurs]),
+        [['acces', plateau.ids.A1, plateau.ids.adminTousA, plateau.ids.vendA1, null, null]]);
+      const notifications = lire(plateau, 'notifications', (ligne) => ligne.type === 'notification.identifiant_affiche');
+      assert.deepEqual(notifications.map((ligne) => ligne.notifiable_id), [plateau.ids.pA]);
+      assert.deepEqual(notifications[0].data, { cle_message: 'notification.identifiant_affiche', parametres: { nom: 'Vera Vendeuse', auteur: 'Alain Tous' } });
+      verifierLeTexte(plateau.texte(notifications[0].data));
+      assert.doesNotMatch(JSON.stringify([entrees, notifications, lire(plateau, 'traces_audit')]), /10000003/u);
+      assert.equal(lire(plateau, 'users', { id: plateau.ids.vendA1 })[0].mot_de_passe_est_l_identifiant, true);
+    },
+  }],
+  ['identifiant : un administrateur le demande, le mot de passe choisi : inscrit au journal, le propriétaire n\'est pas prévenu', 'AS@societe', 'compte.afficher_identifiant', (uuids) => ({ compte: uuids.obsA1 }), 'permis', {
+    verifier: (plateau, reponse) => {
+      assert.deepEqual(reponse.confirmation.parametres, { nom: 'Omar Observateur', identifiant: '10000004' });
+      assert.deepEqual(lire(plateau, 'journal_audit', (ligne) => ligne.action === 'identifiant_affiche').map((ligne) => [ligne.auteur_id, ligne.cible_id]), [[plateau.ids.adminSelA, plateau.ids.obsA1]]);
+      assert.equal(lire(plateau, 'notifications', (ligne) => ligne.type === 'notification.identifiant_affiche').length, 0);
+    },
+  }],
+  ['identifiant : deux demandes, deux entrées au journal', 'AT@societe', 'compte.afficher_identifiant', (uuids) => ({ compte: uuids.obsA1 }), 'permis', {
+    avant: (uuids) => [['AT@societe', 'compte.afficher_identifiant', { compte: uuids.obsA1 }]],
+    verifier: (plateau) => assert.equal(lire(plateau, 'journal_audit', (ligne) => ligne.action === 'identifiant_affiche').length, 2),
+  }],
+  ['identifiant : un compte retiré, demandé par un administrateur', 'AT@societe', 'compte.afficher_identifiant', (uuids) => ({ compte: uuids.obsA1 }), 'permis', {
+    avant: (uuids) => [['P@societe', 'compte.retirer', { compte: uuids.obsA1 }]],
+  }],
+  ['identifiant : le sien, que l\'administrateur lit déjà', 'AT@societe', 'compte.afficher_identifiant', (uuids) => ({ compte: uuids.adminTousA }), 'refus.comptes.identifiant_deja_lu'],
+  ['identifiant : un responsable, demandé par un administrateur', 'AT@societe', 'compte.afficher_identifiant', (uuids) => ({ compte: uuids.respA1 }), 'permis'],
+  ['identifiant : un autre administrateur, que l\'administrateur ne voit pas', 'AT@societe', 'compte.afficher_identifiant', (uuids) => ({ compte: uuids.adminSelA }), 'page.introuvable'],
+  ['identifiant : le propriétaire, que l\'administrateur ne voit pas', 'AT@societe', 'compte.afficher_identifiant', (uuids) => ({ compte: uuids.pA }), 'page.introuvable'],
+  ['identifiant : un compte hors de la sélection de l\'administrateur', 'AS@societe', 'compte.afficher_identifiant', (uuids) => ({ compte: uuids.vendA2 }), 'page.introuvable'],
+  ['identifiant : un compte d\'une autre société', 'AT@societe', 'compte.afficher_identifiant', (uuids) => ({ compte: uuids.vendB1 }), 'page.introuvable'],
+  ['identifiant : l\'id interne du compte', 'AT@societe', 'compte.afficher_identifiant', (uuids, plateau) => ({ compte: plateau.ids.vendA1 }), 'page.introuvable'],
+  ['identifiant : le propriétaire lit déjà celui d\'un administrateur', 'P@societe', 'compte.afficher_identifiant', (uuids) => ({ compte: uuids.adminTousA }), 'refus.comptes.identifiant_deja_lu'],
+  ['identifiant : l\'expert-comptable lit déjà le sien', 'EC@societe', 'compte.afficher_identifiant', (uuids) => ({ compte: uuids.ecA }), 'refus.comptes.identifiant_deja_lu'],
+  ['identifiant : un responsable, depuis le panneau de son établissement', 'R@A1', 'compte.afficher_identifiant', (uuids) => ({ compte: uuids.vendA1 }), 'page.pas_ouverte'],
 
   /* Comptes de membre */
   ['création : nom vide', 'P@societe', 'compte.creer', (uuids) => ({ role: 'vendeur', etablissement: uuids.A1, nom: '   ' }), 'refus.comptes.nom_obligatoire', { options: { jeton: JETON } }],
@@ -633,60 +689,90 @@ const SCENARIOS = [
   ['établissement : nom vide', 'P@societe', 'etablissement.creer', () => creation({ nom: '' }), 'refus.etablissements.nom_obligatoire'],
   ['établissement : nom de 150 caractères', 'P@societe', 'etablissement.creer', () => creation({ nom: 'n'.repeat(150) }), 'permis'],
   ['établissement : nom de 151 caractères', 'P@societe', 'etablissement.creer', () => creation({ nom: 'n'.repeat(151) }), 'refus.etablissements.nom_obligatoire'],
-  ['établissement : ville vide', 'P@societe', 'etablissement.creer', () => creation({ ville: ' ' }), 'refus.etablissements.ville_obligatoire'],
-  ['établissement : ville de 100 caractères', 'P@societe', 'etablissement.creer', () => creation({ ville: 'v'.repeat(100) }), 'permis'],
-  ['établissement : ville de 101 caractères', 'P@societe', 'etablissement.creer', () => creation({ ville: 'v'.repeat(101) }), 'refus.etablissements.ville_obligatoire'],
-  ['établissement : code postal de 4 chiffres', 'P@societe', 'etablissement.creer', () => creation({ code_postal: '6900' }), 'refus.etablissements.code_postal_invalide'],
-  ['établissement : code postal 00100', 'P@societe', 'etablissement.creer', () => creation({ code_postal: '00100' }), 'refus.etablissements.code_postal_invalide'],
-  ['établissement : code postal 01000', 'P@societe', 'etablissement.creer', () => creation({ code_postal: '01000' }), 'permis'],
-  ['établissement : code de commune invalide', 'P@societe', 'etablissement.creer', () => creation({ code_commune: '2C001' }), 'refus.etablissements.commune_invalide'],
-  ['établissement : commune et code postal de territoires différents', 'P@societe', 'etablissement.creer', () => creation({ code_postal: '75001', code_commune: '97801' }), 'refus.etablissements.commune_et_code_postal'],
-  ['établissement : commune de Corse et code postal de métropole', 'P@societe', 'etablissement.creer', () => creation({ code_postal: '69001', code_commune: '2A004' }), 'refus.etablissements.commune_et_code_postal'],
-  ['établissement : code postal invalide avec une commune', 'P@societe', 'etablissement.creer', () => creation({ code_postal: 'abcde', code_commune: '69381' }), 'refus.etablissements.code_postal_invalide'],
-  ['établissement : la commune du répertoire se garde', 'P@societe', 'etablissement.creer', () => creation({ code_commune: '69381' }), 'permis', {
+  ['établissement : ville vide', 'P@societe', 'etablissement.creer', () => creation({ siret: REPERTOIRE.villeVide }), 'refus.etablissements.ville_obligatoire'],
+  ['établissement : ville de 100 caractères', 'P@societe', 'etablissement.creer', () => creation({ siret: REPERTOIRE.ville100 }), 'permis'],
+  ['établissement : ville de 101 caractères', 'P@societe', 'etablissement.creer', () => creation({ siret: REPERTOIRE.ville101 }), 'refus.etablissements.ville_obligatoire'],
+  ['établissement : code postal de 4 chiffres', 'P@societe', 'etablissement.creer', () => creation({ siret: REPERTOIRE.postalA4Chiffres }), 'refus.etablissements.code_postal_invalide'],
+  ['établissement : code postal 00100', 'P@societe', 'etablissement.creer', () => creation({ siret: REPERTOIRE.postal00100 }), 'refus.etablissements.code_postal_invalide'],
+  ['établissement : code postal 01000', 'P@societe', 'etablissement.creer', () => creation({ siret: REPERTOIRE.postal01000 }), 'permis'],
+  ['établissement : code de commune invalide', 'P@societe', 'etablissement.creer', () => creation({ siret: REPERTOIRE.communeInvalide }), 'refus.etablissements.commune_invalide'],
+  ['établissement : commune et code postal de territoires différents', 'P@societe', 'etablissement.creer', () => creation({ siret: REPERTOIRE.communeEtPostalDifferents }), 'refus.etablissements.commune_et_code_postal'],
+  ['établissement : commune de Corse et code postal de métropole', 'P@societe', 'etablissement.creer', () => creation({ siret: REPERTOIRE.communeDeCorsePostalDeMetropole }), 'refus.etablissements.commune_et_code_postal'],
+  ['établissement : code postal invalide avec une commune', 'P@societe', 'etablissement.creer', () => creation({ siret: REPERTOIRE.postalInvalideAvecCommune }), 'refus.etablissements.code_postal_invalide'],
+  ['établissement : la commune du répertoire se garde', 'P@societe', 'etablissement.creer', () => creation(), 'permis', {
     verifier: (plateau, reponse) => {
-      const etablissement = un(plateau, 'etablissements', plateau.idDe('etablissements', reponse.resultat.uuid));
-      assert.deepEqual([etablissement.code_commune, etablissement.code_postal, etablissement.territoire, etablissement.diffusion_partielle], ['69381', '69001', 'metropole', false]);
+      const etablissement = cree(plateau, reponse);
+      assert.deepEqual([etablissement.adresse, etablissement.complement_adresse, etablissement.code_commune, etablissement.code_postal, etablissement.ville, etablissement.territoire, etablissement.diffusion_partielle],
+        ['5 place des Terreaux', null, '69381', '69001', 'Lyon', 'metropole', false]);
     },
   }],
-  ['établissement : sans commune', 'P@societe', 'etablissement.creer', () => creation(), 'permis', {
-    verifier: (plateau, reponse) => assert.equal(un(plateau, 'etablissements', plateau.idDe('etablissements', reponse.resultat.uuid)).code_commune, null),
+  ['établissement : sans commune', 'P@societe', 'etablissement.creer', () => creation({ siret: REPERTOIRE.sansCommune }), 'permis', {
+    verifier: (plateau, reponse) => assert.deepEqual([cree(plateau, reponse).code_commune, cree(plateau, reponse).territoire], [null, 'metropole']),
   }],
-  ['établissement : le code d\'activité et l\'e-mail du répertoire se gardent, l\'établissement est vérifié', 'P@societe', 'etablissement.creer', () => creation({ code_activite: '47.29Z', email: 'a3@exemple.fr' }), 'permis', {
+  ['établissement : le code d\'activité du répertoire et l\'e-mail tapé se gardent, l\'établissement est vérifié', 'P@societe', 'etablissement.creer', () => creation({ email: 'a3@exemple.fr' }), 'permis', {
     verifier: (plateau, reponse) => {
-      const etablissement = un(plateau, 'etablissements', plateau.idDe('etablissements', reponse.resultat.uuid));
-      assert.deepEqual([etablissement.code_activite, etablissement.nomenclature_activite, etablissement.email, etablissement.etablissement_verifie_le !== null], ['47.29Z', 'naf_rev2', 'a3@exemple.fr', true]);
+      const etablissement = cree(plateau, reponse);
+      assert.deepEqual([etablissement.code_activite, etablissement.nomenclature_activite, etablissement.email, etablissement.etablissement_verifie_le], ['47.25Z', 'naf_rev2', 'a3@exemple.fr', plateau.horloge.instant]);
     },
   }],
-  ['établissement : un code d\'activité qui n\'a pas la forme du répertoire n\'est pas gardé', 'P@societe', 'etablissement.creer', () => creation({ code_activite: '4729Z' }), 'permis', {
+  ['établissement : un code d\'activité de la NAF 2025 se garde en naf_2025', 'P@societe', 'etablissement.creer', () => creation({ siret: REPERTOIRE.naf2025 }), 'permis', {
+    verifier: (plateau, reponse) => assert.deepEqual([cree(plateau, reponse).code_activite, cree(plateau, reponse).nomenclature_activite], ['47.71Y', 'naf_2025']),
+  }],
+  ['établissement : SIRET inconnu au répertoire Sirene', 'P@societe', 'etablissement.creer', () => creation({ siret: REPERTOIRE.inconnu }), 'refus.etablissements.siret_inconnu_au_repertoire'],
+  ['établissement : SIRET inconnu au répertoire Sirene, avec une entrée forgée par l\'écran', 'P@societe', 'etablissement.creer', () => ({
+    ...creation({ siret: REPERTOIRE.inconnu }),
+    repertoire: {
+      siret: REPERTOIRE.inconnu, enseigne: null, adresse: '1 rue Inventée', complement_adresse: null, code_postal: '97150', code_commune: '97801', ville: 'Marigot',
+      code_activite: '69.20Y', nomenclature_activite: 'naf_2025', etat: 'actif', diffusion_partielle: false,
+    },
+  }), 'refus.etablissements.siret_inconnu_au_repertoire'],
+  ['établissement : SIRET fermé au répertoire Sirene', 'P@societe', 'etablissement.creer', () => creation({ siret: REPERTOIRE.ferme }), 'refus.etablissements.siret_ferme_au_repertoire'],
+  ['établissement : une entrée forgée par l\'écran est remplacée par celle du répertoire', 'P@societe', 'etablissement.creer', () => ({
+    ...creation(),
+    repertoire: {
+      siret: SIRET_A3, enseigne: null, adresse: '1 rue Inventée', complement_adresse: null, code_postal: '97150', code_commune: '97801', ville: 'Marigot',
+      code_activite: '69.20Y', nomenclature_activite: 'naf_2025', etat: 'actif', diffusion_partielle: true,
+    },
+  }), 'permis', {
     verifier: (plateau, reponse) => {
-      const etablissement = un(plateau, 'etablissements', plateau.idDe('etablissements', reponse.resultat.uuid));
-      assert.deepEqual([etablissement.code_activite, etablissement.nomenclature_activite], [null, null]);
+      const etablissement = cree(plateau, reponse);
+      assert.deepEqual([etablissement.adresse, etablissement.code_postal, etablissement.code_commune, etablissement.ville, etablissement.territoire, etablissement.code_activite, etablissement.nomenclature_activite, etablissement.diffusion_partielle],
+        ['5 place des Terreaux', '69001', '69381', 'Lyon', 'metropole', '47.25Z', 'naf_rev2', false]);
     },
   }],
-  ['établissement : en diffusion partielle, il n\'est pas vérifié au répertoire', 'P@societe', 'etablissement.creer', () => creation({ diffusion_partielle: true }), 'permis', {
-    verifier: (plateau, reponse) => assert.equal(un(plateau, 'etablissements', plateau.idDe('etablissements', reponse.resultat.uuid)).etablissement_verifie_le, null),
-  }],
-  ['établissement : en diffusion partielle, son adresse se tape', 'P@societe', 'etablissement.creer', () => creation({ diffusion_partielle: true, adresse: '3 place Bellecour' }), 'permis', {
+  ['établissement : hors diffusion partielle, une adresse tapée est refusée', 'P@societe', 'etablissement.creer', () => creation({ adresse: '1 rue Inventée' }), 'refus.etablissements.adresse_du_repertoire'],
+  ['établissement : hors diffusion partielle, un complément d\'adresse tapé est refusé', 'P@societe', 'etablissement.creer', () => creation({ complement_adresse: 'Bâtiment B' }), 'refus.etablissements.adresse_du_repertoire'],
+  ['établissement : en diffusion partielle, il est vérifié au répertoire', 'P@societe', 'etablissement.creer', () => creation({ siret: REPERTOIRE.partielle }), 'permis', {
     verifier: (plateau, reponse) => {
-      const etablissement = un(plateau, 'etablissements', plateau.idDe('etablissements', reponse.resultat.uuid));
-      assert.deepEqual([etablissement.diffusion_partielle, etablissement.adresse], [true, '3 place Bellecour']);
+      const etablissement = cree(plateau, reponse);
+      assert.deepEqual([etablissement.etablissement_verifie_le, etablissement.diffusion_partielle, etablissement.adresse, etablissement.code_postal, etablissement.code_commune, etablissement.ville, etablissement.territoire, etablissement.code_activite],
+        [plateau.horloge.instant, true, null, null, '69381', 'Lyon', 'metropole', '47.29Z']);
     },
   }],
-  ['établissement : code de commune de Corse', 'P@societe', 'etablissement.creer', () => creation({ code_postal: '20000', code_commune: '2A004' }), 'permis', { verifier: territoireAttendu('corse') }],
-  ['établissement : code postal de Corse', 'P@societe', 'etablissement.creer', () => creation({ code_postal: '20200' }), 'permis', { verifier: territoireAttendu('corse') }],
-  ['établissement : Monaco', 'P@societe', 'etablissement.creer', () => creation({ code_postal: '98000' }), 'refus.etablissements.territoire_hors_de_piliqi'],
-  ['établissement : Nouvelle-Calédonie', 'P@societe', 'etablissement.creer', () => creation({ code_postal: '98800' }), 'refus.etablissements.territoire_hors_de_piliqi'],
-  ['établissement : commune de Polynésie', 'P@societe', 'etablissement.creer', () => creation({ code_postal: '98714', code_commune: '98735' }), 'refus.etablissements.territoire_hors_de_piliqi'],
-  ['établissement : Saint-Martin', 'P@societe', 'etablissement.creer', () => creation({ code_postal: '97150' }), 'permis', { verifier: territoireAttendu('saint_martin') }],
-  ['établissement : Saint-Barthélemy', 'P@societe', 'etablissement.creer', () => creation({ code_postal: '97133' }), 'permis', { verifier: territoireAttendu('saint_barthelemy') }],
-  ['établissement : Saint-Pierre-et-Miquelon', 'P@societe', 'etablissement.creer', () => creation({ code_postal: '97500' }), 'permis', { verifier: territoireAttendu('saint_pierre_et_miquelon') }],
-  ['établissement : commune de Saint-Martin, code postal de Guadeloupe', 'P@societe', 'etablissement.creer', () => creation({ code_postal: '97150', code_commune: '97801' }), 'permis', { verifier: territoireAttendu('saint_martin') }],
-  ['établissement : Guadeloupe', 'P@societe', 'etablissement.creer', () => creation({ code_postal: '97100' }), 'permis', { verifier: territoireAttendu('guadeloupe') }],
-  ['établissement : Martinique, sans avertissement', 'P@societe', 'etablissement.creer', () => creation({ code_postal: '97200' }), 'permis', { verifier: territoireAttendu('martinique') }],
-  ['établissement : La Réunion', 'P@societe', 'etablissement.creer', () => creation({ code_postal: '97400' }), 'permis', { verifier: territoireAttendu('reunion') }],
-  ['établissement : Guyane, octroi de mer non calculé', 'P@societe', 'etablissement.creer', () => creation({ code_postal: '97300' }), 'permis', { verifier: territoireAttendu('guyane', true) }],
-  ['établissement : Mayotte, octroi de mer non calculé', 'P@societe', 'etablissement.creer', () => creation({ code_postal: '97600' }), 'permis', { verifier: territoireAttendu('mayotte', true) }],
+  ['établissement : en diffusion partielle, son adresse se tape', 'P@societe', 'etablissement.creer', () => creation({ siret: REPERTOIRE.partielle, adresse: '3 place Bellecour', complement_adresse: 'Au fond de la cour' }), 'permis', {
+    verifier: (plateau, reponse) => {
+      const etablissement = cree(plateau, reponse);
+      assert.deepEqual([etablissement.diffusion_partielle, etablissement.adresse, etablissement.complement_adresse, etablissement.code_commune, etablissement.ville], [true, '3 place Bellecour', 'Au fond de la cour', '69381', 'Lyon']);
+    },
+  }],
+  ['établissement : en diffusion partielle, une adresse de 256 caractères', 'P@societe', 'etablissement.creer', () => creation({ siret: REPERTOIRE.partielle, adresse: 'a'.repeat(256) }), 'refus.etablissements.adresse_invalide'],
+  ['établissement : en diffusion partielle, le territoire est celui de la commune du répertoire', 'P@societe', 'etablissement.creer', () => creation({ siret: REPERTOIRE.partielleDeSaintMartin, adresse: '1 rue de Hollande' }), 'permis', {
+    verifier: territoireAttendu('saint_martin'),
+  }],
+  ['établissement : code de commune de Corse', 'P@societe', 'etablissement.creer', () => creation({ siret: REPERTOIRE.communeDeCorse }), 'permis', { verifier: territoireAttendu('corse') }],
+  ['établissement : code postal de Corse', 'P@societe', 'etablissement.creer', () => creation({ siret: REPERTOIRE.postalDeCorse }), 'permis', { verifier: territoireAttendu('corse') }],
+  ['établissement : Monaco', 'P@societe', 'etablissement.creer', () => creation({ siret: REPERTOIRE.monaco }), 'refus.etablissements.territoire_hors_de_piliqi'],
+  ['établissement : Nouvelle-Calédonie', 'P@societe', 'etablissement.creer', () => creation({ siret: REPERTOIRE.nouvelleCaledonie }), 'refus.etablissements.territoire_hors_de_piliqi'],
+  ['établissement : commune de Polynésie', 'P@societe', 'etablissement.creer', () => creation({ siret: REPERTOIRE.polynesie }), 'refus.etablissements.territoire_hors_de_piliqi'],
+  ['établissement : Saint-Martin', 'P@societe', 'etablissement.creer', () => creation({ siret: REPERTOIRE.saintMartin }), 'permis', { verifier: territoireAttendu('saint_martin') }],
+  ['établissement : Saint-Barthélemy', 'P@societe', 'etablissement.creer', () => creation({ siret: REPERTOIRE.saintBarthelemy }), 'permis', { verifier: territoireAttendu('saint_barthelemy') }],
+  ['établissement : Saint-Pierre-et-Miquelon', 'P@societe', 'etablissement.creer', () => creation({ siret: REPERTOIRE.saintPierreEtMiquelon }), 'permis', { verifier: territoireAttendu('saint_pierre_et_miquelon') }],
+  ['établissement : commune de Saint-Martin, code postal de Guadeloupe', 'P@societe', 'etablissement.creer', () => creation({ siret: REPERTOIRE.communeDeSaintMartin }), 'permis', { verifier: territoireAttendu('saint_martin') }],
+  ['établissement : Guadeloupe', 'P@societe', 'etablissement.creer', () => creation({ siret: REPERTOIRE.guadeloupe }), 'permis', { verifier: territoireAttendu('guadeloupe') }],
+  ['établissement : Martinique, sans avertissement', 'P@societe', 'etablissement.creer', () => creation({ siret: REPERTOIRE.martinique }), 'permis', { verifier: territoireAttendu('martinique') }],
+  ['établissement : La Réunion', 'P@societe', 'etablissement.creer', () => creation({ siret: REPERTOIRE.reunion }), 'permis', { verifier: territoireAttendu('reunion') }],
+  ['établissement : Guyane, octroi de mer non calculé', 'P@societe', 'etablissement.creer', () => creation({ siret: REPERTOIRE.guyane }), 'permis', { verifier: territoireAttendu('guyane', true) }],
+  ['établissement : Mayotte, octroi de mer non calculé', 'P@societe', 'etablissement.creer', () => creation({ siret: REPERTOIRE.mayotte }), 'permis', { verifier: territoireAttendu('mayotte', true) }],
   ['établissement : objets d\'occasion sans revente d\'articles', 'P@societe', 'etablissement.creer', () => creation({ activites: { objets_occasion: true } }), 'refus.etablissements.etablissements_occasion_avec_articles'],
   ['établissement : objets d\'occasion avec revente d\'articles', 'P@societe', 'etablissement.creer', () => creation({ activites: { objets_occasion: true, revente_articles: true } }), 'permis'],
   ['établissement : « Je vends moi-même ici » à la création', 'P@societe', 'etablissement.creer', () => creation({ proprietaire_vend: true, mot_de_passe: motDePasse('pA') }), 'permis', {
@@ -959,6 +1045,19 @@ test('saisie forgée : une autorisation de société hors du référentiel rend 
   await verifierLaSaisieForgee(plateau, 'administrateur.creer', { nom: 'Ada Admin', tous: true, autorisations_societe: ['societe.inventee'] }, /case de société inconnue : societe\.inventee/u, { jeton: JETON });
   await verifierLaSaisieForgee(plateau, 'autorisations.cocher', { compte: uuids.adminTousA, autorisations: ['client.view', 'produit.view'], autorisations_societe: ['societe.inventee'] },
     /case de société inconnue : societe\.inventee/u);
+});
+
+test('saisie forgée : à la création d\'un établissement, un champ que donne le répertoire Sirene rend refus.base.structure, rien d\'écrit, le détail à la console', async () => {
+  const plateau = await ouvrirUnePage({ session: 'P@societe' });
+  const forges = {
+    code_commune: '97801', code_postal: '97150', ville: 'Marigot', territoire: 'saint_martin', pays: 'MF', diffusion_partielle: true,
+    code_activite: '69.20Y', nomenclature_activite: 'naf_2025', etablissement_verifie_le: '2026-01-01T00:00:00.000Z', etat: 'actif', enseigne: 'ENSEIGNE INVENTÉE',
+  };
+  for (const [champ, valeur] of Object.entries(forges)) {
+    for (const siret of [SIRET_A3, REPERTOIRE.partielle]) {
+      await verifierLaSaisieForgee(plateau, 'etablissement.creer', { ...creation({ siret }), [champ]: valeur }, new RegExp(`^champ inconnu : ${champ}$`, 'u'));
+    }
+  }
 });
 
 /* ---------- Le code d'un établissement (comptes-et-equipe.md, societe-et-etablissements.md) ---------- */

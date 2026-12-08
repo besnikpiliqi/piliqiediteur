@@ -66,7 +66,7 @@ Tous les nouveaux fichiers sont dans `maquette/demo/`, sauf mention contraire. L
 | `base/session.js` | Le compte connecté, l'espace, la société, l'établissement ou le dossier actifs, leur portée. | `Session.courante()`, `Session.portee()` |
 | `base/lire.js` | Les lectures dans la portée de la session, projetées (uuid, jamais d'id) ; le lecteur interne des gestes. | `Lire.ici`, `Lire.parUuid`, `Lire.ou`, `Lire.compter` |
 | `base/lectures-permises.js` | Une fonction par lecture permise hors portée (LP-01 à LP-65). | `LP.<nom>()` |
-| `base/autorisations.js` | Ce que le compte connecté peut faire. | `Autorisations.peut(cle, cible)`, `Autorisations.raison(cle, cible)` |
+| `base/autorisations.js` | Ce que le compte connecté peut faire, et les gestes que les écrans proposent, décidés par les gardes des gestes (1.8). | `Autorisations.peut(cle, cible)`, `Autorisations.raison(cle, cible)`, `Autorisations.dans(etablissement)`, `Autorisations.deLaSociete()`, `Autorisations.gestesSur(compte, etablissement)`, `Autorisations.casesModifiables(compte, etablissement)`, `Autorisations.gestesSurLEtablissement(etablissement)`, `Autorisations.gestesDeLaSociete()` |
 | `base/referentiels.js` | Les lignes des référentiels fermés (autorisations, partages, motifs d'exonération, NAF, taux). | `REFERENTIELS` |
 | `base/gestes.js` et `base/gestes/<module>.js` | Le catalogue fermé des gestes qui écrivent : autorisation, portée, jeton, cible, action, rejeu, forme de la réponse et table du résultat, confirmation. | `GESTES.declarer(nom, definition)`, `GESTES.definition(nom)`, `GESTES.noms()`, `GESTES.sceller()` (par `build.py` seulement) |
 | `base/serveur.js` | La seule fonction qui écrit. | `serveur(geste, donnees, options)` |
@@ -78,7 +78,7 @@ Tous les nouveaux fichiers sont dans `maquette/demo/`, sauf mention contraire. L
 | `base/numeros.js` | Clés des SIREN, SIRET, IBAN, numéro de TVA. | `Numeros.sirenValide`, `Numeros.siretValide`, `Numeros.ibanValide`, `Numeros.tvaDuSiren` |
 | `base/persistance.js` | IndexedDB : surcouche des lignes, journal, rattrapage. | `Persistance.ouvrir()`, `Persistance.ecrire(changements)`, `Persistance.reinitialiser()` |
 | `base/onglets.js` | BroadcastChannel et rattrapage au retour sur l'onglet. | `Onglets.annoncer(n)`, `Onglets.ecouter(fn)` |
-| `services-simules.js` | INSEE, INPI, recommandé, annuaire de l'Ordre, banque, SUPER PDP, VIES, e-mails, application d'authentification. | `Services.<service>.<appel>()` |
+| `base/services-simules.js` | INSEE, INPI, recommandé, annuaire de l'Ordre, banque, SUPER PDP, VIES, e-mails, application d'authentification (1.11). | `Services.<service>.<appel>()` ; les écrans n'en ont que `Services.insee.etablissements(siren)` |
 | `fictif/<module>.js` | Les lignes fictives des tables d'un module. | `FICTIF.ajouter(module, generateur)` |
 | `fictif/numeros-fictifs.json` | La liste vérifiée des SIREN, SIRET et IBAN fictifs. | — |
 | `demonstration.js` | Ce qui n'existe que pour la démonstration : bandeau, « Qui regarde », « Parcours guidé », « Réinitialiser », « Courriers et e-mails envoyés ». | `Demonstration.comptes()` (seulement ce que « Qui regarde » affiche : jamais l'identifiant ni l'état du mot de passe) |
@@ -86,11 +86,12 @@ Tous les nouveaux fichiers sont dans `maquette/demo/`, sauf mention contraire. L
 | `outils/verifier.py` (dans `maquette/`) | Les contrôles de chaque construction (1.16). | — |
 | `tests/base/*.test.js` (dans `maquette/`) | Tests Node du moteur, des portées, des autorisations, des gestes. | — |
 
-`build.py` concatène, avant les `app-*.js` et dans cet ordre : `base/empreinte.js`, `base/numeros.js`, `base/schema.js`, `base/sql.js`, `base/declencheurs.js`, `base/declencheurs/p*.js` (ordre des parties), `base/moteur.js`, `base/horloge.js`, `base/calendrier.js`, `base/referentiels.js`, `base/session.js`, `base/lire.js`, `base/lectures-permises.js`, `base/autorisations.js`, `base/messages.js`, `services-simules.js`, `base/gestes.js`, `base/gestes/*.js` (ordre des modules), `base/serveur.js`, `base/planificateur.js`, `base/persistance.js`, `base/onglets.js`, `fictif/*.js` (ordre des modules), `demonstration.js`. Il intègre `messages-fr.json`, `tables-en-service.json`, `numeros-fictifs.json` et `seed.json` comme constantes JSON.
+`build.py` concatène, avant les `app-*.js` et dans cet ordre : `base/empreinte.js`, `base/numeros.js`, `base/schema.js`, `base/sql.js`, `base/declencheurs.js`, `base/declencheurs/p*.js` (ordre des parties), `base/moteur.js`, `base/horloge.js`, `base/calendrier.js`, `base/referentiels.js`, `base/session.js`, `base/lire.js`, `base/lectures-permises.js`, `base/autorisations.js`, `base/messages.js`, `base/services-simules.js`, `base/gestes.js`, `base/gestes/*.js` (ordre des modules), `base/serveur.js`, `base/planificateur.js`, `base/persistance.js`, `base/onglets.js`, `fictif/*.js` (ordre des modules), `demonstration.js`. Il intègre `messages-fr.json`, `tables-en-service.json`, `numeros-fictifs.json` et `seed.json` comme constantes JSON.
 
 **Une seule fermeture.** `build.py` enferme tout cela dans une seule fonction, appelée une fois : la base, les lignes fictives et `demonstration.js`. Leurs noms internes (`__base`, `Moteur`, `SCHEMA`, `FICTIF`, `Persistance`, `DECLENCHEURS`, `Empreinte`, `SqlPredicat`…) ne sont ni des propriétés de `window` ni des noms globaux, sur la page de travail comme sur la page publique.
-- Seuls sortent les noms de `NOMS_PUBLICS` (`build.py`) : `ErreurTechnique`, `RefusBase`, `RefusMetier`, `RefusAutorisation`, `Introuvable`, `GESTES`, `serveur`, `Lire`, `LP`, `Autorisations`, `Session`, `Messages`, `Demonstration` et `Horloge`.
+- Seuls sortent les noms de `NOMS_PUBLICS` (`build.py`) : `ErreurTechnique`, `RefusBase`, `RefusMetier`, `RefusAutorisation`, `Introuvable`, `GESTES`, `serveur`, `Lire`, `LP`, `Autorisations`, `Session`, `Messages`, `Demonstration`, `Horloge` et `Services`.
 - `Horloge` n'y est qu'une façade réduite à `maintenant`, `jourUtc` et `avancer` (mode test).
+- `Services` n'y est qu'une façade gelée réduite à `insee.etablissements(siren)`, la liste des établissements actifs d'un SIREN, pour les tuiles de la création d'un établissement (`SERVICES_DES_ECRANS`) : l'entrée d'un SIRET ne se lit que par le serveur.
 - La construction échoue quand un nom public manque, ou quand il porte le nom d'une variable des `app-*.js`.
 - `window.__piliqi` n'existe qu'en mode test de la page de travail ; la page publique ne l'a jamais.
 - Le catalogue se scelle dans la fermeture, après les gestes et les lignes fictives, avant `demonstration.js`. `GESTES.declarer` lève ensuite une `ErreurTechnique` (motif `gestes_scelles`), pour un écran comme pour la console.
@@ -439,7 +440,14 @@ Leurs lignes sont dans `base/referentiels.js`, une seule fois. Le module qui met
 
 `Autorisations.peut(cle, cible)` rend vrai ou faux pour le compte de la session ; `cible` donne l'établissement, le dossier ou la ligne visée. `Autorisations.raison(cle, cible)` rend la clé du message qui dit quelle autorisation manque (`ecrans.md` : « Un geste refusé dit quelle autorisation manque »).
 
-Les écrans masquent ou grisent un bouton par `Autorisations.peut` ; le serveur vérifie de nouveau, toujours. Un test du module 1 force l'appel d'un geste dont le bouton est masqué et attend le refus du serveur.
+Les écrans ne montrent un geste que si la garde du geste lui-même le laisse passer, jamais d'après le nom d'un rôle (S133 ; revue du rebranchement, I1) :
+- chaque geste qu'un écran propose sur un compte, sur un établissement ou dans la société déclare sa garde dans le registre `__base.gardes` (`base/gestes/m01.js`) : les tables `compte`, `etablissement` et `societe` (une entrée par geste proposé, avec le nom du geste et sa garde), `casesModifiables` (les cases d'une grille qu'un compte peut changer) et `passe(fn)`, vrai quand la garde ne lève pas ;
+- la garde est la fonction même que l'action du geste appelle avant d'écrire : ce que l'écran propose et ce que le serveur accepte ne peuvent pas diverger ;
+- `Autorisations.gestesSur(compte, etablissement)`, `Autorisations.casesModifiables(compte, etablissement)`, `Autorisations.gestesSurLEtablissement(etablissement)` et `Autorisations.gestesDeLaSociete()` rendent ce que les gardes laissent passer pour le compte de la session, dans l'espace de la session (`GESTES.definition(geste).espaces`), sur une cible lue dans sa portée ; une cible hors de la portée ne donne rien, et une garde n'écrit jamais ;
+- `Autorisations.peut` et `Autorisations.raison` restent la réponse pour une case d'un référentiel ;
+- le serveur vérifie de nouveau, toujours.
+
+Tests : `tests/base/gestes-des-ecrans.test.js` fait, sur les données fictives, chaque geste proposé et chaque geste caché, pour chaque compte et chaque cible : un geste proposé est accepté, un geste caché est refusé ; `tests/gestes-montres.js` vérifie en navigateur que chaque écran montre exactement les gestes proposés, puis force l'appel d'un geste caché et attend le refus du serveur.
 
 ### 1.9 La fonction serveur et son compteur
 
@@ -558,11 +566,11 @@ Règles :
 
 ### 1.11 Les services simulés
 
-`services-simules.js`. Aucun appel réseau. Chaque service rend ce que rendrait le vrai, avec ses vrais statuts et ses vrais délais. Les délais se montrent comme des dates calculées par `Calendrier` depuis `Horloge`, et le résultat est lisible tout de suite dans la démonstration, avec la phrase « Dans PILIQI, ce courrier arriverait le :date. ».
+`base/services-simules.js`, dans `base/` : il se charge dans Node avec la base, et le serveur le lit pendant un geste. Aucun appel réseau. Chaque service rend ce que rendrait le vrai, avec ses vrais statuts et ses vrais délais. Les délais se montrent comme des dates calculées par `Calendrier` depuis `Horloge`, et le résultat est lisible tout de suite dans la démonstration, avec la phrase « Dans PILIQI, ce courrier arriverait le :date. ».
 
 | Service | Appels | Ce qu'il rend | Module |
 | --- | --- | --- | --- |
-| INSEE (répertoire Sirene) | `Services.insee.unite(siren)`, `Services.insee.etablissements(siren)` | dénomination, forme, NAF, siège, établissements actifs, seulement pour les numéros de `numeros-fictifs.json` ; « inconnu » pour tout autre numéro à la clé juste | 2 |
+| INSEE (répertoire Sirene) | `Services.insee.etablissement(siret)`, `Services.insee.etablissements(siren)`, `Services.insee.unite(siren)` | l'entrée d'un SIRET (enseigne, adresse et complément, code postal, code officiel de commune et ville, code d'activité et sa nomenclature, état actif ou fermé, diffusion partielle) ; les entrées actives d'un SIREN ; dénomination, forme, NAF et siège de l'unité ; seulement pour les numéros de `numeros-fictifs.json` (clé `repertoire` de chaque SIRET) ; « inconnu » pour tout autre numéro à la clé juste | 1 (`etablissement`, `etablissements`) ; 2 (`unite`) |
 | INPI (RNE) | `Services.inpi.dirigeants(siren)` | dirigeants fictifs | 2 |
 | Courrier recommandé | `Services.recommande.envoyer(adresse, objet)` | numéro de suivi, date de dépôt, date de présentation (J+2 jours ouvrés du calendrier) ; le courrier, avec son code, s'affiche dans « Courriers et e-mails envoyés » | 2 |
 | Annuaire de l'Ordre | `Services.ordre.rechercher(numero)` | inscrit, radié ou inconnu, pour les membres fictifs | 13 |
@@ -572,6 +580,13 @@ Règles :
 | VIES | `Services.vies.verifier(numero)` | valide ou invalide, avec un numéro de consultation | 4 |
 | E-mails | `Services.courriel.envoyer(modele, destinataire, parametres)` | l'e-mail s'ajoute à « Courriers et e-mails envoyés » | 1 |
 | Application d'authentification | `Services.authentificateur.code(compte)` | code à six chiffres, affiché dans le bandeau | 2 |
+
+**Le répertoire Sirene au module 1** (revue du rebranchement, F2). `etablissement.creer` lit le SIRET saisi au répertoire avant sa transaction (`avant`), comme PILIQI l'interroge avant la sienne :
+- l'adresse, le code postal, la commune, la ville, le code d'activité et sa nomenclature viennent du répertoire, jamais de l'écran ; le territoire se lit à la commune du répertoire, à défaut à son code postal ;
+- un SIRET inconnu ou fermé au répertoire est refusé (`refus.etablissements.siret_inconnu_au_repertoire`, `refus.etablissements.siret_ferme_au_repertoire`) ;
+- en diffusion partielle, le répertoire ne diffuse ni l'enseigne, ni la voie, ni le complément, ni le code postal ; la commune et le code d'activité restent diffusés, et seule la ligne d'adresse se tape ;
+- tout champ que donne le répertoire, envoyé par un écran, est une saisie forgée (`refus.base.structure`) ;
+- une entrée mal formée arrête la page (`ErreurTechnique`, motif `services`) ; `tests/base/services.test.js` les éprouve.
 
 Les statuts qui arrivent plus tard (SUPER PDP, recommandé) se rangent dans une réserve technique du planificateur (`taches_simulees`, une table de la maquette hors de `cahier/2`, de niveau `technique`, qui n'est pas dans `SCHEMA` et que `verifier.py` autorise par son nom seul), puis s'écrivent dans les tables de `cahier/2` par `serveur('planificateur.tourner')`, d'origine `systeme`.
 
@@ -775,11 +790,12 @@ La TA (`ETUDE-TYPES-D-ACTIVITE.md`, 7.1) ajoute aussi un établissement à `jmor
 
 Les tests de la maquette se lancent sur la machine (`CLAUDE.md`, « Le nouveau PILIQI »). `maquette/run-all.sh` est réécrit au module 1 :
 - `set -euo pipefail` ;
-- d'abord `node --test maquette/tests/base/`, qui doit passer ;
-- puis les tests en navigateur, lancés quatre à la fois (`xargs -P 4`), chacun avec sa sortie dans `out/<test>.log` ;
-- le script finit en échec si un seul test échoue, et imprime la liste des échecs.
+- d'abord la reconstruction de la page de travail et de la page publique (C0 à C16), puis `node --test 'tests/base/*.test.js'` ; chaque étape se lance même après l'échec d'une autre, pour que tout s'affiche ;
+- puis les tests en navigateur, lancés quatre à la fois (`xargs -P 4`), chacun avec sa sortie dans `out/<test>.log` et son code de sortie dans `out/<test>.code` ; leur liste est écrite en entier dans le script (`TESTS_EN_NAVIGATEUR`), et un nouveau test en navigateur s'y ajoute dans le même envoi ;
+- chaque test en navigateur sort avec le code 1 au moindre échec ; un test que la reconstruction n'a pas pu servir compte comme un échec ;
+- le script finit en échec si un seul test échoue, et imprime la liste des échecs ; il ne dit « TOUT EST VERT » qu'avec le code 0.
 
-Aujourd'hui `run-all.sh` imprime les fins de sortie sans jamais échouer : ce défaut est corrigé au module 1.
+Le module 1 l'a réécrit ainsi (revue du rebranchement, I3.12) : avant, vingt-sept tests en navigateur n'avaient aucun code de sortie ou n'étaient pas comptés.
 
 **Tests Node** (`maquette/tests/base/`, rapides, sans navigateur) :
 
@@ -792,6 +808,8 @@ Aujourd'hui `run-all.sh` imprime les fins de sortie sans jamais échouer : ce d�
 | `isolation.test.js` | la matrice d'isolation (ci-dessous) ; les clés simples déclarées de `SCHEMA`, exactement, celles que le contrôle de nuit des clés simples de `cahier/2` excepte, et chaque mutation de `cahier/2` qui arrête la génération (1.3) |
 | `cles-de-la-societe.test.js` | généré depuis `SCHEMA` et `tables-en-service.json` : chaque clé en service vers une table d'une société ou d'un établissement, pointée sur la ligne d'une autre société (ou d'un autre établissement de la société, puis d'une autre société), est refusée par la base, par cette clé, ou, pour une clé simple déclarée, par son déclencheur ; une clé qu'il ne peut pas éprouver (table visée sans ligne d'ailleurs ni fabrique) le fait échouer, sous son nom |
 | `gestes.test.js` | la matrice des gestes par type de compte (ci-dessous) |
+| `gestes-des-ecrans.test.js` | sur les données fictives, pour chaque compte et chaque cible, chaque geste que `Autorisations` propose est accepté par le serveur et chaque geste qu'il cache est refusé (1.8) |
+| `services.test.js` | le répertoire Sirene simulé : chargement, forme et type de chaque champ, nomenclature, état, diffusion partielle, SIRET en double, `etablissement` et `etablissements`, façade des écrans (1.11) |
 | `jetons.test.js` | même jeton et même contenu : un seul enregistrement, même résultat ; même jeton et autre contenu : refus ; jeton d'un autre établissement : sans effet sur celui-ci |
 | `lectures-permises.test.js` | chaque LP : ce qu'elle rend pour un compte permis, champ par champ (aucun champ de plus) ; l'introuvable pour chaque compte non permis |
 | `donnees-fictives.test.js` | chargement par le moteur complet, deux jours d'ancrage |
@@ -992,7 +1010,7 @@ Dix-neuf modules, chacun un lot autonome. Un module ne commence qu'une fois le p
 
 **Architecture livrée.** Tous les fichiers de 1.2, sauf ceux qu'un module suivant remplit :
 - `base/declencheurs/p02.js` à `p16.js` sont créés vides ;
-- `services-simules.js` ne contient que `Services.courriel`.
+- `base/services-simules.js` ne contient que `Services.courriel` et, avancé du module 2 pour la création d'un établissement (revue du rebranchement, F2), le répertoire Sirene : `Services.insee.etablissement(siret)` et `Services.insee.etablissements(siren)` (1.11).
 
 Contenu :
 - `generer_schema.py` ;
@@ -1091,6 +1109,7 @@ Avant nettoyage : 36 unicités, 36 clés, 5 contrôles, 32 déclencheurs, dont 1
 **Gestes.**
 - `connexion.demonstration`, `espace.ouvrir`, `deconnexion` ;
 - `compte.creer`, `compte.modifier`, `compte.suspendre`, `compte.reactiver`, `compte.retirer`, `compte.reintegrer`, `compte.redonner_acces` ;
+- `compte.afficher_identifiant` (revue du rebranchement) : un administrateur demande à voir l'identifiant d'un compte de membre de sa portée, que sa lecture ne lui rend pas ; la demande s'inscrit au journal d'audit, sans l'identifiant, et prévient le propriétaire quand le mot de passe du compte est encore son identifiant ; l'identifiant ne sort que dans la confirmation ; qui le lit déjà reçoit `refus.comptes.identifiant_deja_lu` ;
 - `compte.nommer_responsable`, `compte.annuler_nomination`, `compte.garder_nomination` (le propriétaire garde la nomination faite par un administrateur, qui quitte son « À faire ») ;
 - `autorisations.cocher` : une seule écriture pour toute la grille, à l'enregistrement ; chaque case est un geste d'affichage ;
 - `administrateur.creer`, `administrateur.portee` ;
@@ -1143,11 +1162,14 @@ Avant nettoyage : 36 unicités, 36 clés, 5 contrôles, 32 déclencheurs, dont 1
   - un compte suspendu ne se connecte pas ;
   - suspendre ou retirer un compte ferme ses sessions dans tous les onglets ; le réactiver ou le réintégrer ne les rouvre pas, et une nouvelle connexion marche ; les sessions des autres comptes restent ouvertes ;
   - un administrateur autorisé à nommer et retirer les responsables retire et réintègre un responsable d'un établissement de sa portée, sauf celui que le propriétaire a retiré ; il ne le suspend ni ne le réactive jamais ;
-  - l'ancien propriétaire devenu administrateur n'a pas les cases de vente.
+  - l'ancien propriétaire devenu administrateur n'a pas les cases de vente ;
+  - un administrateur demande l'identifiant d'un vendeur de sa portée : la confirmation le donne, le journal d'audit et les notifications ne le gardent pas, le propriétaire n'est prévenu que si le mot de passe est encore l'identifiant ; qui le lit déjà reçoit `refus.comptes.identifiant_deja_lu` ; un compte hors de sa portée, un autre administrateur ou le propriétaire : introuvable.
 - Navigateur :
-  - `comptes.js` : chaque geste de « Comptes », de la fiche d'un membre et de la grille d'autorisations ;
+  - `comptes.js` : chaque geste de « Comptes », de la fiche d'un membre (« Afficher l'identifiant » compris) et de la grille d'autorisations ;
   - `etablissements.js` : création, activités, fermeture, réouverture ;
-  - `qui-regarde.js` : chaque compte de 1.15 s'ouvre sur son espace, avec son menu ;
+  - `qui-regarde.js` : chaque compte de 1.15 s'ouvre sur son espace, avec son menu ; ses écrans (accueil, « Comptes », la fiche de chaque compte, l'équipe de chaque établissement de sa portée) montrent exactement les identifiants qu'il lit, calculés d'après les tables de la base, et l'état d'un mot de passe seulement à qui le lit ;
+  - `gestes-montres.js` : chaque écran montre exactement les gestes qu'`Autorisations` propose (1.8) ;
+  - `isolation-des-panneaux.js` : le panneau et la barre latérale d'un établissement hors de la portée ne disent rien de lui (revue du rebranchement, F1) ;
   - `affichage-zero-appel.js`, `deux-onglets.js`, `persistance.js` ;
   - les nombres qui changent : 17 personnes deviennent le nombre de comptes de 1.15 créés à ce module, avec la raison.
 

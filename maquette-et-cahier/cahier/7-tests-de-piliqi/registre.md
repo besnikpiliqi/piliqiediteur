@@ -503,6 +503,8 @@ qui l'écrit cite chacune de ses lignes dans les « Règles protégées » d'au 
 | 2 | Décisions de l'éditeur › Comptes et équipe | Une personne qui rejoint une autre société y | `module-01-socle.md` | L12 | action |
 | 2 | Décisions de l'éditeur › Comptes et équipe | Identifiant de connexion : chaque compte, propriétaire compris, | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` | L04 ; L07 | calcul |
 | 3 | Décisions de l'éditeur › Comptes et équipe | Il ne se montre qu'à la personne, au | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` | L04 ; L07 | action, écran ou geste |
+| 3 | Décisions de l'éditeur › Comptes et équipe | Un administrateur ne demande à voir que l'identifiant | `module-01-socle.md` | L04 ; L07 | action, écran ou geste |
+| 3 | Décisions de l'éditeur › Comptes et équipe | La recherche d'un compte par son identifiant ne | `module-01-socle.md` | L04 ; L07 | écran ou geste |
 | 3 | Décisions de l'éditeur › Comptes et équipe | Il se lit dans le profil et ne | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` | L04 ; L07 | action |
 | 2 | Décisions de l'éditeur › Comptes et équipe | Connexion : | `module-02-inscription-et-connexion.md` | L07 | action |
 | 3 | Décisions de l'éditeur › Comptes et équipe | Le propriétaire se connecte avec son adresse e-mail | `module-02-inscription-et-connexion.md` | L07 | action |

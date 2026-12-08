@@ -16,4 +16,5 @@ const { chromium } = require('playwright');
   await page.evaluate(() => { S.route.hperrin = { v: 'm', g: 'MTR', t: 'caisse' }; render(); });
   await page.screenshot({ path: process.argv[3] + '/mob-caisse.png', fullPage: true });
   console.log(errs.length ? errs.join('\n') : 'aucune erreur'); await b.close();
+  process.exit(errs.length ? 1 : 0);
 })();

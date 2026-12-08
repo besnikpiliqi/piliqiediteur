@@ -16,10 +16,11 @@ __base.definir('lp', (() => {
   /**
    * Les événements dont le propriétaire de la société est prévenu (comptes-et-equipe.md) : un compte créé par un
    * administrateur, une nomination de responsable faite par un administrateur, un accès redonné par un autre que lui,
-   * la première connexion d'un compte.
+   * la première connexion d'un compte, l'identifiant d'un compte dont le mot de passe est encore l'identifiant affiché
+   * à un administrateur (compte.afficher_identifiant).
    */
   const EVENEMENTS_DES_NOTIFICATIONS = Object.freeze([
-    'compte_cree_par_un_administrateur', 'nomination_par_un_administrateur', 'acces_redonne', 'premiere_connexion',
+    'compte_cree_par_un_administrateur', 'nomination_par_un_administrateur', 'acces_redonne', 'premiere_connexion', 'identifiant_affiche',
   ]);
 
   /**

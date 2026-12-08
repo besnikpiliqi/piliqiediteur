@@ -5,7 +5,9 @@
      micro-entrepreneuse (« Je vends moi-même ici ») et la société du cabinet, avec son établissement (TA 5) ; ses
      comptes viennent au module 13 ;
    - leurs établissements : ceux de SEED.ETABS, LYN, un pour chacun de 0427, 0512 et 0388 (TA 7.1), un au moins pour
-     chacune des six activités, Marigot, Gustavia (fermé temporairement) et Saint-Pierre pour Maison Ferrand ;
+     chacune des six activités, Marigot, Gustavia (fermé temporairement) et Saint-Pierre pour Maison Ferrand ; leur
+     adresse, leur commune et leur code d'activité sont ceux de leur entrée au répertoire Sirene simulé
+     (Services.insee, numeros-fictifs.json), comme etablissement.creer les écrit ;
    - les comptes des types P, PV, AT, AS, R, V et O de 1.15, leurs identifiants de connexion, affectations et autorisations
      d'après les modèles du référentiel ;
    - un régime de TVA pour chaque société validée qui a un établissement d'un territoire de la TVA ;
@@ -88,21 +90,21 @@ FICTIF.ajouter('m01', (jourAncre, graine, deja, outils) => {
   /* ---------- Les établissements ---------- */
 
   const ETABLISSEMENTS = Object.freeze([
-    { soc: '0427', code: 'ATM', nom: 'Atelier Morel · Grands Champs', siret: '00112233200016', adresse: 'ZA des Grands Champs, lot 12', cp: '69800', ville: 'Saint-Priest', terr: 'metropole', pays: 'FR', activite: '43.32A', activites: ['chantiers'], principal: true, email: 'contact@atelier-morel.example', tel: '04 65 71 00 01' },
-    { soc: '0512', code: 'HTL', nom: 'Hôtel des Tilleuls', siret: '00223344300015', adresse: '3 place des Tilleuls', cp: '21200', ville: 'Beaune', terr: 'metropole', pays: 'FR', activite: '55.10Z', activites: ['hebergement', 'restauration'], principal: true, email: 'accueil@hotel-des-tilleuls.example', tel: '03 53 01 00 02' },
-    { soc: '0388', code: 'DRK', nom: 'Cabinet médical du Dr A. K.', siret: '00334455300015', adresse: 'Cabinet médical, 14 rue Pasteur', cp: '81000', ville: 'Albi', terr: 'metropole', pays: 'FR', activite: '86.21Z', activites: [], principal: true, email: 'secretariat@cabinet-ak.example', tel: '05 36 49 00 03' },
-    { soc: '0633', code: 'LYN', nom: 'Lyon 3e · Guillotière', siret: '00445995400014', adresse: '48 cours Gambetta', cp: '69003', ville: 'Lyon', terr: 'metropole', pays: 'FR', activite: '47.42Z', activites: ['revente_articles'], principal: true, email: 'gambetta@lebrun-mobile.example', tel: '04 65 71 00 04' },
-    { soc: '0641', code: 'PAR', nom: 'Paris 11e · Oberkampf', siret: '00556990000011', adresse: '112 rue Oberkampf', cp: '75011', ville: 'Paris', terr: 'metropole', pays: 'FR', activite: '47.42Z', activites: ['revente_articles'], principal: true, email: 'oberkampf@mobile-express.example', tel: '01 99 00 00 05' },
-    { soc: '0641', code: 'MTR', nom: 'Montreuil · Croix-de-Chavaux', siret: '00556990000029', adresse: '4 place de la Croix-de-Chavaux', cp: '93100', ville: 'Montreuil', terr: 'metropole', pays: 'FR', activite: '47.42Z', activites: ['revente_articles'], principal: false, email: 'montreuil@mobile-express.example', tel: '01 99 00 00 06' },
-    { soc: '0641', code: 'VIN', nom: 'Vincennes · Château', siret: '00556990000037', adresse: '18 avenue du Château', cp: '94300', ville: 'Vincennes', terr: 'metropole', pays: 'FR', activite: '47.79Z', activites: ['revente_articles', 'objets_occasion'], principal: false, email: 'vincennes@mobile-express.example', tel: '01 99 00 00 07' },
-    { soc: '0655', code: 'NTE', nom: 'Nantes · Talensac', siret: '00667931000018', adresse: '7 rue Talensac', cp: '44000', ville: 'Nantes', terr: 'metropole', pays: 'FR', activite: '47.79Z', activites: ['revente_articles', 'objets_occasion'], principal: true, email: 'talensac@troc-multimedia.example', tel: '02 61 91 00 08' },
-    { soc: '0702', code: 'LYO', nom: 'Lyon · Les Halles', siret: '00778899500012', adresse: '102 cours Lafayette', cp: '69003', ville: 'Lyon', terr: 'metropole', pays: 'FR', activite: '47.29Z', activites: ['revente_articles'], principal: true, email: 'halles@maison-ferrand.example', tel: '04 65 71 00 09' },
-    { soc: '0702', code: 'FDF', nom: 'Fort-de-France · Martinique', siret: '00778899500020', adresse: '12 rue Victor Hugo', cp: '97200', ville: 'Fort-de-France', terr: 'martinique', pays: 'FR', activite: '47.29Z', activites: ['revente_articles'], principal: false, email: 'fortdefrance@maison-ferrand.example', tel: '05 36 49 00 10' },
-    { soc: '0702', code: 'MAR', nom: 'Marigot · Boutique et location de voitures', siret: '00778899500046', adresse: '8 rue de la République', cp: '97150', ville: 'Marigot', terr: 'saint_martin', pays: 'MF', activite: '47.19B', activites: ['revente_articles', 'location'], principal: false, email: 'marigot@maison-ferrand.example', tel: '05 36 49 00 11' },
-    { soc: '0702', code: 'GUS', nom: 'Gustavia · Hôtel', siret: '00778899500061', adresse: '12 rue du Roi Oscar II', cp: '97133', ville: 'Gustavia', terr: 'saint_barthelemy', pays: 'BL', activite: '55.10Z', activites: ['hebergement'], principal: false, email: 'gustavia@maison-ferrand.example', tel: '05 36 49 00 12', ferme: 'temporaire' },
-    { soc: '0702', code: 'SPM', nom: 'Saint-Pierre · Gîte', siret: '00778899500079', adresse: '4 rue du Docteur Dunan', cp: '97500', ville: 'Saint-Pierre', terr: 'saint_pierre_et_miquelon', pays: 'PM', activite: '55.20Z', activites: ['hebergement'], principal: false, email: 'saintpierre@maison-ferrand.example', tel: '05 36 49 00 13', hebergeur: '9750000000013' },
-    { soc: 'BOU', code: 'BOU', nom: 'Boulangerie Marchand', siret: '00889900700010', adresse: '5 rue des Fours', cp: '37000', ville: 'Tours', terr: 'metropole', pays: 'FR', activite: '10.71C', activites: ['revente_articles'], principal: true, email: 'boulangerie@marchand.example', tel: '02 61 91 00 14', vend: true },
-    { soc: 'CAB', code: 'CAB', nom: 'Cabinet Exemple · Lyon 2e', siret: '00990011900018', adresse: '18 rue de la République', cp: '69002', ville: 'Lyon', terr: 'metropole', pays: 'FR', activite: '69.20Z', activites: [], principal: true, email: 'contact@cabinet-exemple.example', tel: '04 65 71 00 15' },
+    { soc: '0427', code: 'ATM', nom: 'Atelier Morel · Grands Champs', siret: '00112233200016', terr: 'metropole', pays: 'FR', activites: ['chantiers'], principal: true, email: 'contact@atelier-morel.example', tel: '04 65 71 00 01' },
+    { soc: '0512', code: 'HTL', nom: 'Hôtel des Tilleuls', siret: '00223344300015', terr: 'metropole', pays: 'FR', activites: ['hebergement', 'restauration'], principal: true, email: 'accueil@hotel-des-tilleuls.example', tel: '03 53 01 00 02' },
+    { soc: '0388', code: 'DRK', nom: 'Cabinet médical du Dr A. K.', siret: '00334455300015', terr: 'metropole', pays: 'FR', activites: [], principal: true, email: 'secretariat@cabinet-ak.example', tel: '05 36 49 00 03' },
+    { soc: '0633', code: 'LYN', nom: 'Lyon 3e · Guillotière', siret: '00445995400014', terr: 'metropole', pays: 'FR', activites: ['revente_articles'], principal: true, email: 'gambetta@lebrun-mobile.example', tel: '04 65 71 00 04' },
+    { soc: '0641', code: 'PAR', nom: 'Paris 11e · Oberkampf', siret: '00556990000011', terr: 'metropole', pays: 'FR', activites: ['revente_articles'], principal: true, email: 'oberkampf@mobile-express.example', tel: '01 99 00 00 05' },
+    { soc: '0641', code: 'MTR', nom: 'Montreuil · Croix-de-Chavaux', siret: '00556990000029', terr: 'metropole', pays: 'FR', activites: ['revente_articles'], principal: false, email: 'montreuil@mobile-express.example', tel: '01 99 00 00 06' },
+    { soc: '0641', code: 'VIN', nom: 'Vincennes · Château', siret: '00556990000037', terr: 'metropole', pays: 'FR', activites: ['revente_articles', 'objets_occasion'], principal: false, email: 'vincennes@mobile-express.example', tel: '01 99 00 00 07' },
+    { soc: '0655', code: 'NTE', nom: 'Nantes · Talensac', siret: '00667931000018', terr: 'metropole', pays: 'FR', activites: ['revente_articles', 'objets_occasion'], principal: true, email: 'talensac@troc-multimedia.example', tel: '02 61 91 00 08' },
+    { soc: '0702', code: 'LYO', nom: 'Lyon · Les Halles', siret: '00778899500012', terr: 'metropole', pays: 'FR', activites: ['revente_articles'], principal: true, email: 'halles@maison-ferrand.example', tel: '04 65 71 00 09' },
+    { soc: '0702', code: 'FDF', nom: 'Fort-de-France · Martinique', siret: '00778899500020', terr: 'martinique', pays: 'FR', activites: ['revente_articles'], principal: false, email: 'fortdefrance@maison-ferrand.example', tel: '05 36 49 00 10' },
+    { soc: '0702', code: 'MAR', nom: 'Marigot · Boutique et location de voitures', siret: '00778899500046', terr: 'saint_martin', pays: 'MF', activites: ['revente_articles', 'location'], principal: false, email: 'marigot@maison-ferrand.example', tel: '05 36 49 00 11' },
+    { soc: '0702', code: 'GUS', nom: 'Gustavia · Hôtel', siret: '00778899500061', terr: 'saint_barthelemy', pays: 'BL', activites: ['hebergement'], principal: false, email: 'gustavia@maison-ferrand.example', tel: '05 36 49 00 12', ferme: 'temporaire' },
+    { soc: '0702', code: 'SPM', nom: 'Saint-Pierre · Gîte', siret: '00778899500079', terr: 'saint_pierre_et_miquelon', pays: 'PM', activites: ['hebergement'], principal: false, email: 'saintpierre@maison-ferrand.example', tel: '05 36 49 00 13', hebergeur: '9750000000013' },
+    { soc: 'BOU', code: 'BOU', nom: 'Boulangerie Marchand', siret: '00889900700010', terr: 'metropole', pays: 'FR', activites: ['revente_articles'], principal: true, email: 'boulangerie@marchand.example', tel: '02 61 91 00 14', vend: true },
+    { soc: 'CAB', code: 'CAB', nom: 'Cabinet Exemple · Lyon 2e', siret: '00990011900018', terr: 'metropole', pays: 'FR', activites: [], principal: true, email: 'contact@cabinet-exemple.example', tel: '04 65 71 00 15' },
   ]);
 
   /* ---------- Les comptes ---------- */
@@ -223,12 +225,11 @@ FICTIF.ajouter('m01', (jourAncre, graine, deja, outils) => {
 
   const etablissementId = {};
   const etablissementDe = {};
-  /* Les codes officiels de commune (INSEE) des communes des établissements fictifs. */
-  const CODES_DE_COMMUNE = Object.freeze({
-    ATM: '69290', HTL: '21054', DRK: '81004', LYN: '69383', PAR: '75111', MTR: '93048', VIN: '94080', NTE: '44109', LYO: '69383',
-    FDF: '97209', MAR: '97801', GUS: '97701', SPM: '97502', BOU: '37261', CAB: '69382',
-  });
   ETABLISSEMENTS.forEach((etablissement) => {
+    const sirene = Services.insee.etablissement(etablissement.siret);
+    if (sirene === null || sirene.etat !== 'actif' || sirene.diffusion_partielle) {
+      throw new ErreurTechnique(`fictif m01 : ${etablissement.siret} n'est pas un établissement actif et diffusé du répertoire Sirene simulé`, { motif: 'fictif' });
+    }
     const id = prochain('etablissements');
     etablissementId[`${etablissement.soc}:${etablissement.code}`] = id;
     const societe = SOCIETES.find((candidate) => candidate.cle === etablissement.soc);
@@ -243,14 +244,15 @@ FICTIF.ajouter('m01', (jourAncre, graine, deja, outils) => {
       code: etablissement.code,
       siret: etablissement.siret,
       etablissement_verifie_le: creation,
-      adresse: etablissement.adresse,
-      code_postal: etablissement.cp,
-      code_commune: CODES_DE_COMMUNE[etablissement.code],
-      ville: etablissement.ville,
+      adresse: sirene.adresse,
+      complement_adresse: sirene.complement_adresse,
+      code_postal: sirene.code_postal,
+      code_commune: sirene.code_commune,
+      ville: sirene.ville,
       pays: etablissement.pays,
       territoire: etablissement.terr,
-      code_activite: etablissement.activite,
-      nomenclature_activite: 'naf_rev2',
+      code_activite: sirene.code_activite,
+      nomenclature_activite: sirene.nomenclature_activite,
       ...Object.fromEntries(ACTIVITES.map((activite) => [activite, etablissement.activites.includes(activite)])),
       proprietaire_vend: etablissement.vend === true,
       numero_enregistrement_hebergeur: etablissement.hebergeur === undefined ? null : etablissement.hebergeur,
@@ -295,6 +297,7 @@ FICTIF.ajouter('m01', (jourAncre, graine, deja, outils) => {
     const id = prochain('users');
     compteId[compte.cle] = id;
     compteUuid[compte.cle] = outils.uuid();
+    outils.designerLeCompte(compte.cle, compteUuid[compte.cle]);
     compteDe[compte.cle] = compte;
     const identifiant = compte.ident === null ? tirerIdentifiant(compte) : compte.ident;
     const creation = instant(societe.age - 1);

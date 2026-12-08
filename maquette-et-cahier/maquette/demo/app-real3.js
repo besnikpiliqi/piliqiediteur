@@ -12,20 +12,16 @@
 /* ------------------------------------------------------------------ fiches des sociétés de la maquette (identité, siège, établissements) */
 const FICHE_SOC = {
   '0633': { rs: 'LEBRUN MOBILE', forme: 'sas', cap: 15000, imm: 'RCS Lyon', adr: '48 cours Gambetta', cp: '69003', ville: 'Lyon', valide: '2027-01-12', principal: 'LYN',
-    etabs: { LYN: { nic: '00014', adr: '48 cours Gambetta', cp: '69003', ville: 'Lyon', email: 'gambetta@lebrun-mobile.example' } },
-    sirene: [{ nic: '00022', ens: 'LEBRUN MOBILE PART DIEU', adr: '17 rue du Docteur Bouchut', cp: '69003', ville: 'LYON' }] },
+    etabs: { LYN: { nic: '00014', adr: '48 cours Gambetta', cp: '69003', ville: 'Lyon', email: 'gambetta@lebrun-mobile.example' } } },
   '0641': { rs: 'MOBILE EXPRESS', forme: 'sas', cap: 30000, imm: 'RCS Paris', adr: '112 rue Oberkampf', cp: '75011', ville: 'Paris', valide: '2027-01-08', principal: 'PAR',
     etabs: { PAR: { nic: '00011', adr: '112 rue Oberkampf', cp: '75011', ville: 'Paris', email: 'oberkampf@mobile-express.example' },
       MTR: { nic: '00029', adr: '4 place de la Croix-de-Chavaux', cp: '93100', ville: 'Montreuil', email: 'montreuil@mobile-express.example' },
-      VIN: { nic: '00037', adr: '18 avenue du Château', cp: '94300', ville: 'Vincennes', email: 'vincennes@mobile-express.example' } },
-    sirene: [{ nic: '00045', ens: 'BOUTIQUE NATION', adr: '21 place de la Nation', cp: '75012', ville: 'PARIS' }, { nic: '00060', ens: null, adr: '9 rue de la Roquette', cp: '75011', ville: 'PARIS' }] },
+      VIN: { nic: '00037', adr: '18 avenue du Château', cp: '94300', ville: 'Vincennes', email: 'vincennes@mobile-express.example' } } },
   '0655': { rs: 'TROC MULTIMEDIA', forme: 'sarl', cap: 8000, imm: 'RCS Nantes', adr: '7 rue Talensac', cp: '44000', ville: 'Nantes', valide: '2027-02-03', principal: 'NTE',
-    etabs: { NTE: { nic: '00018', adr: '7 rue Talensac', cp: '44000', ville: 'Nantes', email: 'talensac@troc-multimedia.example' } },
-    sirene: [{ nic: '00026', ens: 'TROC MULTIMEDIA REZE', adr: '2 avenue de la Libération', cp: '44400', ville: 'REZE' }] },
+    etabs: { NTE: { nic: '00018', adr: '7 rue Talensac', cp: '44000', ville: 'Nantes', email: 'talensac@troc-multimedia.example' } } },
   '0702': { rs: 'MAISON FERRAND', forme: 'sas', cap: 50000, imm: 'RCS Lyon', adr: '102 cours Lafayette', cp: '69003', ville: 'Lyon', valide: '2027-01-06', principal: 'LYO',
     etabs: { LYO: { nic: '00012', adr: '102 cours Lafayette', cp: '69003', ville: 'Lyon', email: 'halles@maison-ferrand.example' },
-      FDF: { nic: '00020', adr: '12 rue Victor Hugo', cp: '97200', ville: 'Fort-de-France', terr: 'Martinique', email: 'fortdefrance@maison-ferrand.example' } },
-    sirene: [{ nic: '00038', ens: 'CAVE FERRAND', adr: '5 place des Terreaux', cp: '69001', ville: 'LYON', commune: '69381', ape: '47.25Z' }, { nic: '00053', ens: null, adr: '12 avenue du Général de Gaulle', cp: '97300', ville: 'CAYENNE', commune: '97302', ape: '47.29Z' }] },
+      FDF: { nic: '00020', adr: '12 rue Victor Hugo', cp: '97200', ville: 'Fort-de-France', terr: 'Martinique', email: 'fortdefrance@maison-ferrand.example' } } },
 };
 const sirenBrut = d => DOS[d].siren.replace(/\s/g, '');
 const tvaIntra = d => { const s = sirenBrut(d); return 'FR' + String((12 + 3 * (Number(s) % 97)) % 97).padStart(2, '0') + s; };

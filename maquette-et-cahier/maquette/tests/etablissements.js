@@ -31,8 +31,10 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
     await t.aller('cferrand', LISTE);
     await t.clic('[data-a="m1nouveau"]');
     t.expect(await t.compter('.tuile-sirene:not(.tuile-sirene--saisie)') === 2 && await t.compter('.tuile-sirene--saisie') === 1, 'création : deux établissements du répertoire Sirene disponibles, et la tuile « Saisir un NIC »');
+    t.expect(JSON.stringify(await page.evaluate(() => [...document.querySelectorAll('.tuile-sirene input[name="sirene"]')].map(i => i.value))) === JSON.stringify(['00038', '00053', 'saisie']), 'création : les tuiles sont les établissements actifs et diffusés du répertoire qui ne sont pas encore dans la société, ni pris, ni fermé, ni en diffusion partielle');
     t.expect(await t.sansAppel(async () => { await t.clic('label.tuile-sirene:has(input[value="00053"])'); }), 'choisir dans le répertoire : zéro appel');
     t.expect(/Guyane/.test(await t.texte()) && /octroi de mer/.test(await t.texte()), 'création : territoire Guyane et avertissement de l’octroi de mer');
+    t.expect(/Cayenne/.test(await t.texte('.carte-territoire')) && /97302/.test(await t.texte('.carte-territoire')) && /47\.29Z · NAF rév\. 2/.test(await t.texte('.carte-territoire')), 'création : la commune, son code et le code d’activité avec sa nomenclature, lus au répertoire Sirene');
     t.expect(await page.inputValue('#champ-code') === 'CAY', 'création : code proposé CAY');
     t.expect(await t.sansAppel(async () => { await t.clic('.bulle-i__bouton'); }), 'bulle « i » : zéro appel au serveur');
     t.expect(await t.sansAppel(async () => { for (const v of [2, 3, 4]) await t.clic(`[data-a="m1etape"][data-vers="${v}"]`); }), 'les trois étapes suivantes : zéro appel');
@@ -57,53 +59,85 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
     t.expect(await t.lire('etablissements', { code: 'LYO' }) === 1, 'code pris : rien n’est écrit');
   });
 
-  await t.step('création : « Saisir un NIC », champs sans appel, refus du serveur, puis établissement en diffusion partielle', async () => {
-    const nics = await page.evaluate(() => {
+  await t.step('création : « Saisir un NIC », champs sans appel, NIC lu au répertoire Sirene par le serveur, puis établissement en diffusion partielle', async () => {
+    /* Le répertoire simulé de MAISON FERRAND (numeros-fictifs.json) : 00087 y est fermé, 00095 y est en diffusion partielle
+       (Villeurbanne, 69266, 47.11G de la NAF 2025, sans voie ni code postal) ; un NIC valide hors du répertoire y est inconnu. */
+    const NIC_FERME = '00087', NIC_PARTIEL = '00095';
+    const nics = await page.evaluate(([ferme]) => {
       const siren = String(Lire.parUuid('societes', qui().societe).siren);
       const luhn = siret => [...siret].reverse().reduce((somme, c, i) => { let n = +c; if (i % 2 === 1) { n *= 2; if (n > 9) n -= 9; } return somme + n; }, 0) % 10 === 0;
-      const pris = new Set(Lire.ici('etablissements').map(e => e.siret));
-      const valides = [], invalides = [];
-      for (let n = 1; n < 99999 && (!valides.length || !invalides.length); n++) { const nic = String(n).padStart(5, '0'); if (pris.has(siren + nic)) continue; (luhn(siren + nic) ? valides : invalides).push(nic); }
-      return { valide: valides[0], invalide: invalides[0], lyo: Lire.ici('etablissements').find(e => e.code === 'LYO').siret.slice(9) };
-    });
+      const pris = new Set(Lire.ici('etablissements').map(e => e.siret)), auRepertoire = new Set([...Services.insee.etablissements(siren).map(x => x.siret), siren + ferme]);
+      const inconnus = [], invalides = [];
+      for (let n = 1; n < 99999 && (!inconnus.length || !invalides.length); n++) { const nic = String(n).padStart(5, '0'); if (pris.has(siren + nic) || auRepertoire.has(siren + nic)) continue; (luhn(siren + nic) ? inconnus : invalides).push(nic); }
+      return { inconnu: inconnus[0], invalide: invalides[0], lyo: Lire.ici('etablissements').find(e => e.code === 'LYO').siret.slice(9) };
+    }, [NIC_FERME]);
     await t.aller('cferrand', LISTE);
     await t.clic('[data-a="m1nouveau"]');
     t.expect(await t.sansAppel(async () => { await t.clic('label.tuile-sirene--saisie'); }), 'Saisir un NIC : zéro appel');
-    t.expect(await t.existe('#champ-nic') && await t.existe('#champ-cp') && await t.existe('#champ-adr') && await t.existe('#champ-ville') && await t.existe('#champ-code'), 'Saisir un NIC : NIC, code postal, adresse, ville, nom et code à saisir');
+    t.expect(await t.existe('#champ-nic') && await t.existe('#champ-adr') && await t.existe('#champ-code'), 'Saisir un NIC : NIC, voie de l’adresse, nom et code à saisir');
+    t.expect(!(await t.existe('#champ-cp')) && !(await t.existe('#champ-ville')) && !(await t.existe('#champ-commune')), 'Saisir un NIC : ni code postal, ni ville, ni commune à saisir, le serveur les lit au répertoire');
     t.expect(await t.sansAppel(async () => { await t.clic('[data-a="m1etape"][data-vers="2"]'); }), 'Continuer sans NIC : zéro appel');
     t.expect(/Saisissez le NIC à cinq chiffres/.test(await t.texte('#alerte-assistant')), 'Continuer sans NIC : alerte claire');
     const remplir = async (nic, code) => {
-      await page.fill('#champ-nic', nic); await page.fill('#champ-cp', '69001'); await page.fill('#champ-adr', '8 rue des Capucins'); await page.fill('#champ-ville', 'Villeurbanne Gratte-Ciel');
+      await page.fill('#champ-nic', nic); await page.fill('#champ-adr', '8 rue des Capucins');
       await page.fill('#champ-nom', 'Cave des Capucins'); await page.fill('#champ-code', code);
     };
     const jusqueAuRecapitulatif = async () => { for (const v of [2, 3, 4]) await t.clic(`[data-a="m1etape"][data-vers="${v}"]`); };
+    await remplir('00038', 'CAP');
+    t.expect(await t.sansAppel(async () => { await t.clic('[data-a="m1etape"][data-vers="2"]'); }), 'NIC d’un établissement de la liste : zéro appel');
+    t.expect(/choisissez-le dans la liste/.test(await t.texte('#alerte-assistant')) && await t.existe('#champ-nic'), 'NIC d’un établissement de la liste : l’alerte renvoie à sa tuile, l’étape reste la première');
     await remplir(nics.invalide, 'CAP');
     await page.fill('#champ-adr', '');
     await t.clic('[data-a="m1etape"][data-vers="2"]');
-    t.expect(/^69001 Villeurbanne Gratte-Ciel/.test(await t.texte('.rappel-choix__ligne')), 'étape Activités : sans adresse tapée, la ligne commence au code postal, sans virgule seule');
+    t.expect(/^commune lue au répertoire Sirene à la création/.test(await t.texte('.rappel-choix__ligne')), 'étape Activités : sans voie tapée, la ligne dit que la commune se lit au répertoire, sans virgule seule');
     t.expect(await t.compter('.rappel-choix__marques .pastille--contour') === 0 && !/Proposées d’après le code d’activité/.test(await t.texte()), 'étape Activités : sans code d’activité du répertoire, ni pastille vide ni phrase sans suite');
-    t.expect(/Villeurbanne Gratte-Ciel/.test(await t.texte('.rappel-choix')), 'étape Activités : la ville est écrite comme elle a été tapée');
+    t.expect(/Lu au répertoire Sirene à la création/.test(await t.texte('.rappel-choix')) && !/Métropole/.test(await t.texte('.rappel-choix')), 'étape Activités : le territoire d’un NIC saisi se lit au répertoire, jamais la métropole par défaut');
     await t.clic('[data-a="m1etape"][data-vers="1"]');
-    t.expect(await page.inputValue('#champ-ville') === 'Villeurbanne Gratte-Ciel' && await page.inputValue('#champ-nic') === nics.invalide, 'retour à l’étape 1 : les saisies sont gardées');
+    t.expect(await page.inputValue('#champ-nic') === nics.invalide && await page.inputValue('#champ-adr') === '', 'retour à l’étape 1 : les saisies sont gardées');
+    await page.fill('#champ-adr', '8 rue des Capucins');
     t.expect(await t.sansAppel(jusqueAuRecapitulatif), 'Saisir un NIC : les trois étapes suivantes sans appel');
-    t.expect(/Cave des Capucins/.test(await t.texte()) && /Villeurbanne Gratte-Ciel/.test(await t.texte()) && /Métropole|France métropolitaine/i.test(await t.texte()), 'récapitulatif : le nom, la ville et le territoire du code postal');
+    const recapitulatif = await t.texte();
+    t.expect(/Cave des Capucins/.test(recapitulatif) && /8 rue des Capucins, commune lue au répertoire Sirene à la création/.test(recapitulatif) && /Lu au répertoire Sirene à la création/.test(recapitulatif) && !/Métropole|France métropolitaine/i.test(recapitulatif), 'récapitulatif : le nom, la voie tapée, et le territoire lu au répertoire à la création, sans métropole par défaut');
     await t.remettre();
     await t.clic('[data-a="m1creer"]');
     t.expect((await page.evaluate(() => __piliqi.compteur.lire().map(a => a.geste))).join() === 'etablissement.creer', 'NIC invalide : un appel etablissement.creer');
     t.expect(/Ce SIRET n’est pas valide\./.test(await t.texte('#alerte-assistant')), 'NIC invalide : l’alerte du catalogue');
     t.expect(await t.lire('etablissements', { code: 'CAP' }) === 0, 'NIC invalide : rien n’est écrit');
+    const creerParLeNic = async (nic) => {
+      await t.aller('cferrand', LISTE);
+      await t.clic('[data-a="m1nouveau"]'); await t.clic('label.tuile-sirene--saisie');
+      await remplir(nic, 'CAP'); await jusqueAuRecapitulatif();
+      await t.remettre();
+      await t.clic('[data-a="m1creer"]');
+      return (await page.evaluate(() => __piliqi.compteur.lire().map(a => a.geste))).join();
+    };
+    t.expect(await creerParLeNic(nics.lyo) === 'etablissement.creer' && /déjà ce SIRET/.test(await t.texte('#alerte-assistant')), 'NIC déjà pris : l’alerte du catalogue');
+    t.expect(await creerParLeNic(nics.inconnu) === 'etablissement.creer' && /inconnu au répertoire Sirene/.test(await t.texte('#alerte-assistant')), 'NIC inconnu au répertoire Sirene : un appel, l’alerte du catalogue');
+    t.expect(await t.lire('etablissements', { code: 'CAP' }) === 0, 'NIC inconnu au répertoire Sirene : rien n’est écrit');
+    t.expect(await creerParLeNic(NIC_FERME) === 'etablissement.creer' && /fermé au répertoire Sirene/.test(await t.texte('#alerte-assistant')), 'NIC fermé au répertoire Sirene : un appel, l’alerte du catalogue');
+    t.expect(await t.lire('etablissements', { code: 'CAP' }) === 0, 'NIC fermé au répertoire Sirene : rien n’est écrit');
+    t.expect(await creerParLeNic(NIC_PARTIEL) === 'etablissement.creer', 'NIC en diffusion partielle : un seul appel, etablissement.creer');
+    t.expect(await t.lire('etablissements', {
+      code: 'CAP', adresse: '8 rue des Capucins', complement_adresse: null, code_postal: null, code_commune: '69266', ville: 'Villeurbanne',
+      diffusion_partielle: true, territoire: 'metropole', code_activite: '47.11G', nomenclature_activite: 'naf_2025',
+    }) === 1, 'NIC en diffusion partielle : la voie tapée, la commune, la ville, le territoire et le code d’activité du répertoire');
+    t.expect(await page.evaluate(() => { const e = __piliqi.lire('etablissements', { code: 'CAP' })[0]; return e.etablissement_verifie_le === Horloge.maintenant(); }), 'NIC en diffusion partielle : vérifié au répertoire à l’instant de la création');
+    t.expect(/Cave des Capucins/.test(await t.texte()) && /47\.11G/.test(await t.texte()) && /NAF 2025/.test(await t.texte()), 'NIC en diffusion partielle : la fiche de l’établissement créé, son code d’activité et sa nomenclature');
+  });
+
+  await t.step('création : le territoire montré avant la création se lit comme le serveur le relira, jamais la métropole par défaut', async () => {
     await t.aller('cferrand', LISTE);
-    await t.clic('[data-a="m1nouveau"]'); await t.clic('label.tuile-sirene--saisie');
-    await remplir(nics.lyo, 'CAP'); await jusqueAuRecapitulatif(); await t.clic('[data-a="m1creer"]');
-    t.expect(/déjà ce SIRET/.test(await t.texte('#alerte-assistant')), 'NIC déjà pris : l’alerte du catalogue');
-    await t.aller('cferrand', LISTE);
-    await t.clic('[data-a="m1nouveau"]'); await t.clic('label.tuile-sirene--saisie');
-    await remplir(nics.valide, 'CAP'); await jusqueAuRecapitulatif();
-    await t.remettre();
-    await t.clic('[data-a="m1creer"]');
-    t.expect((await page.evaluate(() => __piliqi.compteur.lire().map(a => a.geste))).join() === 'etablissement.creer', 'NIC valide : un seul appel, etablissement.creer');
-    t.expect(await t.lire('etablissements', { code: 'CAP', ville: 'Villeurbanne Gratte-Ciel', diffusion_partielle: true, territoire: 'metropole', etablissement_verifie_le: null }) === 1, 'NIC valide : établissement en diffusion partielle, non vérifié au répertoire, territoire de son code postal');
-    t.expect(/Cave des Capucins/.test(await t.texte()), 'NIC valide : la fiche de l’établissement créé');
+    const lus = await page.evaluate(() => [
+      { commune: '98735', cp: '98714' }, { commune: '', cp: '98000' }, { commune: '', cp: '98800' }, { commune: '98611', cp: '98600' }, { commune: '', cp: '00100' }, { commune: '', cp: '' },
+      { commune: '2C001', cp: '' }, { commune: '97801', cp: '97150' }, { commune: '', cp: '97150' }, { commune: '2a004', cp: '20000' }, { commune: '', cp: '20200' },
+      { commune: '69381', cp: '69001' }, { commune: '97302', cp: '97300' }, { commune: '97502', cp: '97500' }, { saisie: true },
+    ].map(e => [e.saisie ? null : territoireDeLEntreeM1(e), libelleDuTerritoireM1(e)]));
+    const HORS = 'Hors des territoires de PILIQI';
+    t.expect(JSON.stringify(lus) === JSON.stringify([
+      [null, HORS], [null, HORS], [null, HORS], [null, HORS], [null, HORS], [null, HORS],
+      [null, HORS], ['saint_martin', 'Saint-Martin'], ['saint_martin', 'Saint-Martin'], ['corse', 'Corse'], ['corse', 'Corse'],
+      ['metropole', 'Métropole'], ['guyane', 'Guyane'], ['saint_pierre_et_miquelon', 'Saint-Pierre-et-Miquelon'], [null, 'Lu au répertoire Sirene à la création'],
+    ]), 'territoire montré : Polynésie, Monaco, Nouvelle-Calédonie, Wallis-et-Futuna, codes illisibles hors de PILIQI ; Saint-Martin, Corse, métropole, Guyane et Saint-Pierre-et-Miquelon lus en entier ; un NIC saisi lu au répertoire (' + JSON.stringify(lus) + ')');
   });
 
   await t.step('création : « Continuer » sans choix dit pourquoi, sans appel', async () => {

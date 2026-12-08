@@ -26,4 +26,5 @@ const { chromium } = require('playwright');
   const n = await page.evaluate(ref => document.querySelectorAll(`main tr[data-ligne-achat="${ref}"] .pg-retour`).length, info.ref);
   t(n === 2, 'le second retour s’ajoute sous la ligne, dans l’ordre d’émission (' + n + ')');
   console.log(ok.length + ' vérifications réussies'); console.log(errs.length ? errs.join('\n') : 'aucune erreur'); await b.close();
+  process.exit(errs.length ? 1 : 0);
 })();

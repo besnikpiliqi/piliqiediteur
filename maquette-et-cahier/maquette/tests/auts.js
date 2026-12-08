@@ -98,7 +98,7 @@ const { ouvrir } = require('./m1-outils');
     const vendeur = await unVendeur();
     await ouvrirPanneau(vendeur);
     const v = await etat();
-    t.expect(v.gelees.length === 0, 'pour un vendeur, le propriétaire peut cocher toute case de la grille');
+    t.expect(JSON.stringify(v.gelees) === JSON.stringify(['charges.ajouter', 'tableau_de_bord.graphiques']), 'pour un vendeur, le propriétaire coche toute case de la grille, sauf les graphiques et l’ajout des charges, que la base refuse à un vendeur : figées (' + v.gelees + ')');
     const uuid = await t.uuidDuCompte(vendeur), etab = await t.uuidDe(code);
     const reponse = await refus('autorisations.cocher', { compte: uuid, etablissement: etab, autorisations: ['client.view', 'tableau_de_bord.graphiques'] });
     t.expect(reponse === 'refus.autorisations.jamais_au_vendeur', 'graphiques forcés à un vendeur : refus du catalogue (' + reponse + ')');
@@ -114,4 +114,5 @@ const { ouvrir } = require('./m1-outils');
 
   t.bilan();
   await t.fermer();
+  process.exit(t.erreurs.length ? 1 : 0);
 })();

@@ -86,6 +86,7 @@ const { chromium } = require('playwright');
         scelle,
         nonDeclare: GESTES.definition('essai.apres_le_chargement') === null,
         horloge: Object.keys(Horloge).sort(),
+        services: { cles: Object.keys(Services).sort(), insee: Object.keys(Services.insee).sort(), gele: Object.isFrozen(Services) && Object.isFrozen(Services.insee) },
         champsDesComptes: [...new Set(comptes.map(c => Object.keys(c).sort().join(',')))],
         champsAttendus: CHAMPS_DE_QUI_REGARDE.join(','),
         piliqi: typeof window.__piliqi,
@@ -112,6 +113,7 @@ const { chromium } = require('playwright');
       verif(`la page ${nom}${adresse} ne rend globaux aucun des noms internes de la base`, r.globaux.length === 0 && r.proprietes.length === 0, JSON.stringify([r.globaux, r.proprietes]));
       verif(`la page ${nom}${adresse} a scellé le catalogue des gestes`, r.scelle === true && r.nonDeclare === true);
       verif(`la page ${nom}${adresse} : la console ne remplace ni la cible d'un geste ni le catalogue, et compte.creer refuse encore à un membre`, r.inviolable === true && r.refusApres === 'refus.autorisation', JSON.stringify([r.inviolable, r.refusApres]));
+      verif(`la page ${nom}${adresse} n'ouvre des services simulés que la liste des établissements d'un SIREN au répertoire Sirene, gelée`, JSON.stringify(r.services) === JSON.stringify({ cles: ['insee'], insee: ['etablissements'], gele: true }), JSON.stringify(r.services));
       verif(`la page ${nom}${adresse} n'ouvre de l'Horloge que maintenant, jourUtc et avancer`, JSON.stringify(r.horloge) === JSON.stringify(['avancer', 'jourUtc', 'maintenant']), JSON.stringify(r.horloge));
       verif(`la page ${nom}${adresse} : le serveur des écrans lit le compteur en copie gelée, sans le remettre ni l'ouvrir en global`, r.compteur.lecture === true && r.compteur.sansRemise === true && r.compteur.sansGlobal === true, JSON.stringify(r.compteur));
       verif(`la page ${nom}${adresse} : seul l'accès des tests remet le compteur, en mode test de la page de travail`, r.compteur.remiseDesTests === (nom === 'de travail' && adresse === '?test=1' ? true : null), JSON.stringify(r.compteur));

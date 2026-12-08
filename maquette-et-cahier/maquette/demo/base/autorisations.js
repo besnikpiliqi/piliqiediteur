@@ -219,5 +219,80 @@ const Autorisations = (() => {
     return Object.freeze(ici === null ? [] : __base.droits.deLaSociete(ici.lecteur, ici.compte));
   }
 
-  return Object.freeze({ peut, raison, dans, deLaSociete });
+  /*
+   * Les gestes que les écrans proposent, décidés par les gardes des gestes eux-mêmes (__base.gardes, déclarées par
+   * base/gestes/m01.js, qui se charge après ce fichier : elles se lisent à chaque appel). Chaque garde reçoit le moteur,
+   * les lectures dans la portée de la session et son compte, comme l'action du geste ; un geste dont l'espace n'est pas
+   * celui de la session n'est jamais proposé ; une cible hors de la portée ne donne rien. Une garde n'écrit jamais.
+   */
+
+  /** Le compte de la session, le moteur et les outils d'une garde (lectures dans la portée, compte) ; null sans compte. */
+  function auteurDeLaSession() {
+    const session = __base.session.courante();
+    if (session.user_id === null) {
+      return null;
+    }
+    const lecteur = __base.moteur();
+    return { session, lecteur, outils: Object.freeze({ lire: __base.outils.lirePour(lecteur, session), moi: lecteur.un('users', session.user_id) }) };
+  }
+
+  /** Les clés des gestes d'une table de gardes que la garde laisse passer, dans l'espace de la session. */
+  function gestesPermis(ici, gardes, appeler) {
+    return Object.freeze(Object.entries(gardes)
+      .filter(([, entree]) => GESTES.definition(entree.geste).espaces.includes(ici.session.espace) && __base.gardes.passe(() => appeler(entree.garde)))
+      .map(([cle]) => cle));
+  }
+
+  /**
+   * Les gestes que le compte de la session peut faire sur un compte, par son uuid (etablissement : l'uuid de
+   * l'établissement de sa grille, ou rien) : compte.nommer_responsable, compte.redonner_acces,
+   * compte.afficher_identifiant (un administrateur, pour un compte de membre dont il ne lit pas l'identifiant),
+   * compte.suspendre, compte.reactiver, compte.retirer, compte.reintegrer, compte.modifier (vendeur ↔ observateur) et
+   * autorisations.cocher (au moins une case qu'il peut changer).
+   */
+  function gestesSur(compte, etablissement) {
+    const ici = auteurDeLaSession();
+    const cible = ici === null ? null : ici.outils.lire.parUuid('users', compte);
+    if (cible === null) {
+      return Object.freeze([]);
+    }
+    return gestesPermis(ici, __base.gardes.compte, (garde) => garde(ici.lecteur, ici.outils, cible, etablissement));
+  }
+
+  /** Les cases que le compte de la session peut cocher ou décocher sur un compte, dans la grille d'un établissement. */
+  function casesModifiables(compte, etablissement) {
+    const ici = auteurDeLaSession();
+    const cible = ici === null ? null : ici.outils.lire.parUuid('users', compte);
+    if (cible === null || !GESTES.definition('autorisations.cocher').espaces.includes(ici.session.espace)) {
+      return Object.freeze([]);
+    }
+    return Object.freeze([...__base.gardes.casesModifiables(ici.lecteur, ici.outils, cible, etablissement)]);
+  }
+
+  /**
+   * Les gestes que le compte de la session peut faire sur un établissement, par son uuid : compte.creer.vendeur,
+   * compte.creer.observateur, compte.creer.responsable (un compte de ce rôle dans son équipe), etablissement.fermer,
+   * etablissement.rouvrir, etablissement.proprietaire_vend (la cocher quand elle ne l'est pas, sinon la décocher),
+   * etablissement.activites, etablissement.modifier (nom, e-mail, téléphone) et
+   * etablissement.modifier.code.
+   */
+  function gestesSurLEtablissement(etablissement) {
+    const ici = auteurDeLaSession();
+    const cible = ici === null ? null : ici.outils.lire.parUuid('etablissements', etablissement);
+    if (cible === null) {
+      return Object.freeze([]);
+    }
+    return gestesPermis(ici, __base.gardes.etablissement, (garde) => garde(ici.lecteur, ici.outils, cible, ici.session));
+  }
+
+  /** Les gestes que le compte de la session peut faire dans sa société : etablissement.creer. */
+  function gestesDeLaSociete() {
+    const ici = auteurDeLaSession();
+    if (ici === null) {
+      return Object.freeze([]);
+    }
+    return gestesPermis(ici, __base.gardes.societe, (garde) => garde(ici.lecteur, ici.outils, ici.session));
+  }
+
+  return Object.freeze({ peut, raison, dans, deLaSociete, gestesSur, casesModifiables, gestesSurLEtablissement, gestesDeLaSociete });
 })();

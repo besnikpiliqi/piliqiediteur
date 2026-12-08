@@ -10,7 +10,10 @@
 
    FICTIF.generer(jourAncre, secret, graine) rend la liste [table, lignes] que le moteur charge en bloc à l'ouverture
    (Persistance.ouvrir : fictives(secret)) ; chaque SIREN, SIRET et IBAN qu'un générateur écrit passe sa clé par
-   Numeros.*, à l'entrée de la ligne. Le secret de référence (SECRET_DE_REFERENCE) ne sert qu'à l'empreinte des
+   Numeros.*, à l'entrée de la ligne. Un générateur désigne chaque compte du jeu de départ par sa clé de démonstration
+   (outils.designerLeCompte(cle, uuid), « cferrand », « mjoseph »…) ; FICTIF.comptesDuJeuDeDepart(secret) rend, pour le
+   dernier jeu généré à ce secret, la table figée clé → uuid : la démonstration désigne une personne par son uuid,
+   jamais par son nom, que deux comptes peuvent porter. Le secret de référence (SECRET_DE_REFERENCE) ne sert qu'à l'empreinte des
    données (qui dit qu'un générateur a changé) et aux outils, jamais à la page d'un visiteur. */
 const FICTIF = (() => {
   'use strict';
@@ -21,6 +24,8 @@ const FICTIF = (() => {
   const SECRET_DE_REFERENCE = '0'.repeat(64);
   const MOT_DE_PASSE_DE_DEMONSTRATION = 'PILIQI-demo-2027';
   const generateurs = [];
+  /* Les comptes du jeu de départ de chaque secret généré : clé de démonstration → uuid. */
+  const comptesParSecret = new Map();
 
   function erreur(texte) {
     return new ErreurTechnique(`FICTIF : ${texte}`, { motif: 'fictif' });
@@ -85,10 +90,21 @@ const FICTIF = (() => {
       throw erreur('le secret du jeu de données a 64 chiffres hexadécimaux');
     }
     let tirages = 0;
+    const comptes = {};
     const outils = Object.freeze({
       uuid: () => {
         tirages += 1;
         return Empreinte.uuidDuTirage(Empreinte.tirage(secret, 'fictif', tirages));
+      },
+      /** Désigne un compte du jeu de départ par sa clé de démonstration ; une clé ou un uuid ne se désigne qu'une fois. */
+      designerLeCompte: (cle, uuid) => {
+        if (typeof cle !== 'string' || !/^[a-z0-9]+$/u.test(cle) || typeof uuid !== 'string' || !UUID.test(uuid)) {
+          throw erreur('un compte du jeu de départ se désigne par une clé en lettres minuscules et son uuid');
+        }
+        if (Object.prototype.hasOwnProperty.call(comptes, cle) || Object.values(comptes).includes(uuid)) {
+          throw erreur(`le compte ${cle} est désigné deux fois`);
+        }
+        comptes[cle] = uuid;
       },
     });
     const deja = {};
@@ -118,8 +134,20 @@ const FICTIF = (() => {
         deja[table].push(...lignes);
       });
     });
+    const uuidDesComptes = new Set((deja.users || []).map((ligne) => ligne.uuid));
+    Object.entries(comptes).forEach(([cle, uuid]) => {
+      if (!uuidDesComptes.has(uuid)) {
+        throw erreur(`le compte ${cle} est désigné sans ligne dans users`);
+      }
+    });
+    comptesParSecret.set(secret, Object.freeze({ ...comptes }));
     return ordre.map((table) => [table, deja[table]]);
   }
 
-  return Object.freeze({ MOT_DE_PASSE_DE_DEMONSTRATION, SECRET_DE_REFERENCE, ajouter, modules, dernierId, instantAvant, jourAvant, generer });
+  /** Les comptes du jeu de départ du dernier jeu généré à ce secret : la table figée clé → uuid, ou null s'il n'a pas été généré. */
+  function comptesDuJeuDeDepart(secret) {
+    return comptesParSecret.has(secret) ? comptesParSecret.get(secret) : null;
+  }
+
+  return Object.freeze({ MOT_DE_PASSE_DE_DEMONSTRATION, SECRET_DE_REFERENCE, ajouter, modules, dernierId, instantAvant, jourAvant, generer, comptesDuJeuDeDepart });
 })();

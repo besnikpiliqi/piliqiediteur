@@ -48,4 +48,5 @@ const { chromium } = require('playwright');
   const ks = Object.keys(found); console.log('écrans avec boutons cachés à droite :', ks.length);
   ks.forEach(k => console.log('  ' + k + '\n     ' + found[k].slice(0, 12).join(' | ') + (found[k].length > 12 ? ' … (' + found[k].length + ')' : '')));
   console.log(errs.slice(0, 10).join('\n') || 'aucune erreur'); await b.close();
+  process.exit(errs.length ? 1 : 0);
 })();

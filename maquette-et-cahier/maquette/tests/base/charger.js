@@ -99,23 +99,31 @@ const SANS_HASARD_NI_HEURE_REELLE = new vm.Script(`(() => {
   globalThis.Date = DateSansHeureReelle;
 })();`, { filename: 'sans-hasard-ni-heure-reelle.js' });
 
+/** La liste des numéros fictifs (fictif/numeros-fictifs.json), celle que build.py intègre à la page. */
+function lesNumerosFictifs() {
+  return JSON.parse(fs.readFileSync(path.join(DOSSIER_DE_LA_MAQUETTE, 'demo', 'fictif', 'numeros-fictifs.json'), 'utf8'));
+}
+
 /**
  * Une page neuve, comme un onglet : tous les fichiers de base/ dans l'ordre de build.py, avec le catalogue des
  * messages, dans un contexte vm à part, sans hasard ni heure réelle ; avec { transitions: true }, aussi les gestes de
  * transition. `console` reçoit ce que la page inscrirait à la console. Comme la page construite, le catalogue des
  * gestes se scelle une fois les fichiers chargés : un test qui déclare ses propres gestes le fait dans
- * avantLeScellement(noms globaux de la page), appelé juste avant. Rend les noms globaux de la page.
+ * avantLeScellement(noms globaux de la page), appelé juste avant. `repertoire` ajoute, au chargement, les SIRET d'un
+ * monde de test et leurs entrées au répertoire Sirene simulé (Services.insee), après ceux de numeros-fictifs.json :
+ * la page n'a aucun moyen d'en ajouter une fois chargée. Rend les noms globaux de la page.
  */
-function chargerLaPage({ console: consoleDeLaPage = { error: () => {} }, transitions = false, avantLeScellement = null } = {}) {
+function chargerLaPage({ console: consoleDeLaPage = { error: () => {} }, transitions = false, avantLeScellement = null, repertoire = [] } = {}) {
   const contexte = vm.createContext({ console: consoleDeLaPage });
   SANS_HASARD_NI_HEURE_REELLE.runInContext(contexte);
   vm.runInContext(`const MESSAGES_FR = Object.freeze(${JSON.stringify(leCatalogue())});`, contexte, { filename: 'messages-fr.json' });
   vm.runInContext(`const TABLES_EN_SERVICE = Object.freeze(${JSON.stringify(JSON.parse(fs.readFileSync(path.join(DOSSIER_DE_LA_BASE, 'tables-en-service.json'), 'utf8')))});`, contexte, { filename: 'tables-en-service.json' });
-  vm.runInContext(`const NUMEROS_FICTIFS = Object.freeze(${JSON.stringify(JSON.parse(fs.readFileSync(path.join(DOSSIER_DE_LA_MAQUETTE, 'demo', 'fictif', 'numeros-fictifs.json'), 'utf8')))});`, contexte, { filename: 'numeros-fictifs.json' });
+  const numeros = lesNumerosFictifs();
+  vm.runInContext(`const NUMEROS_FICTIFS = Object.freeze(${JSON.stringify({ ...numeros, siret: [...numeros.siret, ...repertoire] })});`, contexte, { filename: 'numeros-fictifs.json' });
   FICHIERS_DE_LA_PAGE.filter((fichier) => transitions || fichier !== FICHIER_DES_TRANSITIONS).forEach((fichier) => script(fichier).runInContext(contexte));
   const page = vm.runInContext(`({ SCHEMA, SqlPredicat, DECLENCHEURS, Moteur, RefusBase, RefusMetier, RefusAutorisation, Introuvable,
     ErreurTechnique, Empreinte, Numeros, REFERENTIELS, __base, Session, Lire, LP, Autorisations, Messages, GESTES, serveur,
-    Persistance, Onglets, MESSAGES_FR, TABLES_EN_SERVICE, NUMEROS_FICTIFS, Horloge, FICTIF, globalThis })`, contexte);
+    Persistance, Onglets, MESSAGES_FR, TABLES_EN_SERVICE, NUMEROS_FICTIFS, Services, SERVICES_DES_ECRANS, Horloge, FICTIF, globalThis })`, contexte);
   if (avantLeScellement !== null) {
     avantLeScellement(page);
   }

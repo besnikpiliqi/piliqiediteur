@@ -11,4 +11,5 @@ const { chromium } = require('playwright');
   await page.evaluate(() => { S.route.shaddad = { v: 's', t: 'dl' }; render(); });
   await page.screenshot({ path: process.argv[3] + '/m-dl.png' });
   console.log(errs.length ? errs.join('\n') : 'aucune erreur'); await b.close();
+  process.exit(errs.length ? 1 : 0);
 })();

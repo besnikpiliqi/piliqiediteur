@@ -231,9 +231,27 @@ function aFaireDuEtablissement(d, g) {
 }
 
 /* ------------------------------------------------------------------ menu du panneau d'un établissement */
+/**
+ * L'établissement de la route, lu à la base dans la portée de la session (Lire.ici), qui a ses écrans d'aujourd'hui ;
+ * sinon null. Un établissement d'une autre société, ou de la société hors de la portée du compte, n'est pas lu : son
+ * panneau ne montre ni son nom, ni son code, ni son territoire, ni son menu (CLAUDE.md, « Produit » ; ecrans.md).
+ */
+function etablissementLuIci(d, g) {
+  const ici = typeof g === 'string' ? Lire.ici('etablissements').find(e => e.code === g) : undefined;
+  return ici !== undefined && (ETABS[d] || []).some(m => m[0] === g) ? ici : null;
+}
+/** La barre d'un panneau d'établissement hors de la portée : celle de l'espace du compte, sans rien de l'établissement demandé. */
+function barreHorsDeLaPortee(r) {
+  const p = qui();
+  if (['prop', 'admin', 'adminp'].includes(p.role)) return sideSoc(r);
+  const sien = Lire.ici('etablissements').find(e => (ETABS[p.d] || []).some(m => m[0] === e.code));
+  return sien === undefined ? '' : sideEtab({ v: 'm', g: sien.code });
+}
 function sideEtab(r) {
-  const p = qui(), d = p.d, g = r.g, D = droitsEtab(d, g), f = etabFiche(d, g), nav = (lab, icon, t) => fiNav(lab, icon, { v: 'm', g, t }, r);
-  const ten = `<button class="fi-ten" data-a="${etabsVus(d).length > 1 ? 'umenu' : 'go'}" data-r="${esc(RM('dash'))}"><span class="tav">${esc(g.slice(0, 2))}</span><span style="min-width:0"><b>${esc(f.nom)}</b><small>${esc(rsoc(d))} · ${esc(g)}</small></span></button>`;
+  const p = qui(), d = p.d, g = r.g, ici = etablissementLuIci(d, g);
+  if (ici === null) return barreHorsDeLaPortee(r);
+  const D = droitsEtab(d, g), nav = (lab, icon, t) => fiNav(lab, icon, { v: 'm', g, t }, r);
+  const ten = `<button class="fi-ten" data-a="${etabsVus(d).length > 1 ? 'umenu' : 'go'}" data-r="${esc(JSON.stringify({ v: 'm', g: ici.code, t: 'dash' }))}"><span class="tav">${esc(ici.code.slice(0, 2))}</span><span style="min-width:0"><b>${esc(ici.nom)}</b><small>${esc(rsoc(d))} · ${esc(ici.code)}</small></span></button>`;
   let h = ten + nav('Tableau de bord', 'home', 'dash');
   if (D.charges) h += nav('Charges de l’établissement', 'receipt', 'charges');
   h += nav('La société', 'office', 'societe');
@@ -259,7 +277,7 @@ function sideEtab(r) {
 /* ------------------------------------------------------------------ routeur du panneau d'un établissement */
 function viewEtab(r) {
   const d = qui().d, g = r.g;
-  if (!g || !(ETABS[d] || []).some(m => m[0] === g) || !etabsVus(d).some(m => m[0] === g)) return fiPage('Accès refusé', fiSec('', '<p>Cet établissement n’est pas ouvert à votre compte.</p>'));
+  if (etablissementLuIci(d, g) === null) return pasOuverte();
   const D = droitsEtab(d, g), M = etabData(d, g), f = etabFiche(d, g);
   const ro = f.ferme || f.cede ? `<div class="fi-banner warning">${hi('lock', 20)}<div><b>Cet établissement est ${f.cede ? 'cédé' : 'fermé'} : il est en lecture seule.</b> La consultation et les téléchargements restent possibles ; plus aucune vente ni aucun e-mail aux clients.</div></div>` : '';
   const P = {

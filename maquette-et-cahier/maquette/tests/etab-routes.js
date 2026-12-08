@@ -36,4 +36,5 @@ const { chromium } = require('playwright');
   console.log('taille de l’état : ' + Math.round(size / 1024) + ' Ko');
   console.log(errs.length ? errs.join('\n') : 'aucune erreur');
   await b.close();
+  process.exit(errs.length ? 1 : 0);
 })();

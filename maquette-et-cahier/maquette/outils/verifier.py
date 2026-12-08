@@ -506,7 +506,7 @@ def classement_des_cles(catalogue, lu):
 # globalThis hors d'un accès à un membre nommé, top, parent, frames, opener, defaultView, window.window…, et this, qui
 # la donne hors d'une méthode : au premier niveau d'un script, même strict, et dans une flèche qui y est écrite), qui
 # ouvrirait tout le reste par un alias ; le compteur du serveur (__appelsServeur, remettreLeCompteur, serveur.appels),
-# que seul l'accès des tests lit et remet (troisième contrôle) ; Demonstration hors de .etat, .prete, .bandeau, .compteDe (l'uuid du compte d'un nom : « Voir comme » et le parcours guidé) et .reinitialiser (le bouton « Réinitialiser »), et
+# que seul l'accès des tests lit et remet (troisième contrôle) ; Demonstration hors de .etat, .prete, .bandeau, .compteDe (l'uuid du compte d'un nom, qui lève quand deux comptes le portent), .cleDuJeuDeDepart et .compteDuJeuDeDepart (la clé de démonstration d'un compte du jeu de départ et l'inverse : « Voir comme », le parcours guidé, S.per) et .reinitialiser (le bouton « Réinitialiser »), et
 # GESTES hors de .definition, .noms et .ESPACES, ce qui refuse aussi leurs alias et leurs déstructurations. La page
 # construite enferme de plus la base dans une fermeture (build.py) : ces noms n'y sont pas globaux ; C7 garde les
 # écrans de les chercher. Chaque app-*.js commence de plus par 'use strict' (c7_mode_strict).
@@ -544,7 +544,7 @@ INTERDITS_DE_C7_AUX_ECRANS = (
     (re.compile(r'(?<![\w$.])(?:self|window|globalThis)\b(?!\s*(?:\.\s*[A-Za-z_$]|\[))'), 'la fenêtre comme une valeur'),
     (re.compile(r'(?<![\w$.])(?:self|window|globalThis)\s*\.\s*(?:self|window|globalThis|top|parent|frames|opener)\b'), 'la fenêtre comme une valeur'),
     (re.compile(r'(?<![\w$.])(?:top|parent|frames|opener)\b'), 'la fenêtre comme une valeur'),
-    (re.compile(r'(?<![\w$])Demonstration\b(?!\s*(?:\.\s*(?:etat|prete|bandeau|comptes|compteDe|reinitialiser)\b|\[))'), 'Demonstration'),
+    (re.compile(r'(?<![\w$])Demonstration\b(?!\s*(?:\.\s*(?:etat|prete|bandeau|comptes|compteDe|cleDuJeuDeDepart|compteDuJeuDeDepart|reinitialiser)\b|\[))'), 'Demonstration'),
     (re.compile(r'(?<![\w$])GESTES\b(?!\s*\.\s*(?:definition|noms|ESPACES|declarer)\b)'), 'GESTES'),
 )
 

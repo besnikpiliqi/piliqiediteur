@@ -30,6 +30,7 @@
     "base/lectures-permises.js",
     "base/autorisations.js",
     "base/messages.js",
+    "base/services-simules.js",
     "base/gestes.js",
     "base/gestes/m01.js",
     "base/gestes/transitions.js",

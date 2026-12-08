@@ -58,4 +58,5 @@ const { chromium } = require('playwright');
   await b.close();
   console.log(ok + ' vérifications réussies'); ko.forEach(k => console.log('ÉCHEC : ' + k)); errs.forEach(e => console.log(e));
   if (!ko.length && !errs.length) console.log('aucune erreur');
+  process.exit(ko.length || errs.length ? 1 : 0);
 })();

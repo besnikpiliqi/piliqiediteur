@@ -34,4 +34,5 @@ const { chromium } = require('playwright');
   console.log(ok.length + ' vérifications réussies');
   console.log(errs.length ? errs.join('\n') : 'aucune erreur');
   await b.close();
+  process.exit(errs.length ? 1 : 0);
 })();

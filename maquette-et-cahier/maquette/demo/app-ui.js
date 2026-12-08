@@ -293,9 +293,52 @@ function renderPal(q) {
   $('#palres').innerHTML = PAL.length ? PAL.map((x, i) => `<button class="pr${i === 0 ? ' on' : ''}" data-a="palrun" data-i="${i}"><b>${esc(x.l)}</b><small>${esc(x.s)}</small></button>`).join('') : empty('Aucun résultat', 'search');
 }
 
+/* ------------------------------------------------------------------ marques des gestionnaires (plan, 1.9)
+   Chaque fonction des registres A (clic), F (envoi), I (saisie) et CH (changement) se marque, au moment où elle est
+   enregistrée :
+   - affichage(corps) : ne change que l'affichage de données déjà présentes dans la page, n'appelle jamais le serveur ;
+   - ecrit('nom.du.geste', corps) : change des données retenues, par un geste du catalogue GESTES (base/gestes.js).
+     Tant qu'un écran n'est pas rebranché sur la base, le geste est « transition.<clé> » : le corps garde son écriture
+     dans S, et le module qui remplace cette clé de S le remplace par le vrai geste et sa préparation des données ;
+   - reprendreLaMarque(source, corps) : un gestionnaire qui en enveloppe un autre garde sa marque.
+   La marque d'une fonction se lit par marqueDe(corps) : { mode, geste }. Une fonction marquée autrement une seconde
+   fois, une marque sur autre chose qu'une fonction et un geste absent du catalogue sont des ErreurTechnique : la page
+   ne démarre pas sur un registre mal marqué. outils/verifier.py (C9) vérifie que chaque fonction des registres l'est. */
+const MARQUES = new WeakMap();
+function marquer(corps, marque) {
+  if (typeof corps !== 'function') {
+    throw new ErreurTechnique('marque : un gestionnaire est une fonction', { motif: 'marque' });
+  }
+  const deja = MARQUES.get(corps);
+  if (deja !== undefined && (deja.mode !== marque.mode || deja.geste !== marque.geste)) {
+    throw new ErreurTechnique(`marque : ce gestionnaire est déjà marqué ${deja.mode} ${deja.geste}`, { motif: 'marque' });
+  }
+  MARQUES.set(corps, Object.freeze(marque));
+  return corps;
+}
+function affichage(corps) {
+  return marquer(corps, { mode: 'affichage', geste: null });
+}
+function ecrit(geste, corps) {
+  if (GESTES.definition(geste) === null) {
+    throw new ErreurTechnique(`marque : le geste ${String(geste)} n'est pas au catalogue`, { motif: 'marque' });
+  }
+  return marquer(corps, { mode: 'ecrit', geste });
+}
+function marqueDe(corps) {
+  return typeof corps === 'function' && MARQUES.has(corps) ? MARQUES.get(corps) : null;
+}
+function reprendreLaMarque(source, corps) {
+  const marque = marqueDe(source);
+  if (marque === null) {
+    throw new ErreurTechnique('marque : le gestionnaire enveloppé n\'est pas marqué', { motif: 'marque' });
+  }
+  return marquer(corps, { mode: marque.mode, geste: marque.geste });
+}
+
 /* ------------------------------------------------------------------ actions génériques */
 const A = {}, F = {}, I = {}, CH = {};
-A.bulle = (ds, el) => {
+A.bulle = affichage((ds, el) => {
   const p = $('#pop'), cle = ds.t;
   if (p.dataset.de === cle && el.getAttribute('aria-expanded') === 'true') return closePop();
   closePop(); openPop(`<p role="note">${esc(ds.t)}</p>`, el, 'pop-bulle'); p.dataset.de = cle; el.setAttribute('aria-expanded', 'true');
@@ -305,54 +348,54 @@ A.bulle = (ds, el) => {
   /* elle se ferme quand la page défile vraiment (le « i » bouge), pas sur le défilement qui l'amène à l'écran */
   const haut = r.top, surDefil = () => { if (p.dataset.de !== cle || !el.isConnected || Math.abs(el.getBoundingClientRect().top - haut) > 4) { removeEventListener('scroll', surDefil, true); if (p.dataset.de === cle) closePop(); } };
   addEventListener('scroll', surDefil, true);
-};
-A.go = ds => go(JSON.parse(ds.r));
-A.as = ds => {
+});
+A.go = affichage(ds => go(JSON.parse(ds.r)));
+A.as = ecrit('transition.per', ds => {
   S.per = ds.p; closePop(); closeModal();
   if (ds.r) S.route[ds.p] = JSON.parse(ds.r);
   render(); toast(`Vous voyez maintenant Piliqi comme <b>${PER[ds.p].n}</b> · ${PER[ds.p].r}`);
-};
-A.who = (ds, el) => {
+});
+A.who = affichage((ds, el) => {
   const g = ks => ks.map(k => `<button class="pi${k === S.per ? ' on' : ''}" data-a="as" data-p="${k}">${av(k)}<span><b>${PER[k].n}</b><small>${PER[k].r}</small></span>${k === S.per ? ic('check', 16) : ''}</button>`).join('');
   openPop(`<div class="pop-h">Voir Piliqi comme…</div><div class="pop-g">Cabinet Exemple (espace cabinet)</div>${g(['claire', 'paul', 'ines', 'sarah', 'marc'])}<div class="pop-g">Sociétés clientes (menu « Mon cabinet »)</div>${g(['jmorel', 'srenaud', 'drak'])}`, el);
-};
-A.notifs = (ds, el) => {
+});
+A.notifs = affichage((ds, el) => {
   const L = myNotifs().slice(0, 14), rd = S.rd[S.per] || [];
   openPop(`<div class="pop-h">Notifications ${L.length ? btn('Tout marquer comme lu', 'ntall', {}, 'q s') : ''}</div>${L.length ? L.map(n => `<button class="nt${rd.includes(n.id) ? '' : ' new'}" data-a="ntgo" data-id="${n.id}"><span class="ntd"></span><span><span class="ntx">${esc(n.tx)}</span><small>${ftime(n.at)}</small></span></button>`).join('') : empty('Aucune notification', 'bell')}`, el, 'wide');
-};
-A.ntall = () => { S.rd[S.per] = myNotifs().map(n => n.id); closePop(); render(); };
-A.ntgo = ds => { const n = S.nt.find(x => x.id === ds.id); (S.rd[S.per] = S.rd[S.per] || []).push(ds.id); if (n && n.r) go(n.r); else { closePop(); render(); } };
-A.nav = () => { const s = $('#side'); s.classList.toggle('open'); document.body.classList.toggle('nav-open', s.classList.contains('open')); };
-A.navclose = () => closeNav();
-A.mclose = () => closeModal();
-A['mclose-bg'] = (ds, el, e) => { if (e.target === el) closeModal(); };
-A.theme = () => {
+});
+A.ntall = ecrit('transition.rd', () => { S.rd[S.per] = myNotifs().map(n => n.id); closePop(); render(); });
+A.ntgo = ecrit('transition.rd', ds => { const n = S.nt.find(x => x.id === ds.id); (S.rd[S.per] = S.rd[S.per] || []).push(ds.id); if (n && n.r) go(n.r); else { closePop(); render(); } });
+A.nav = affichage(() => { const s = $('#side'); s.classList.toggle('open'); document.body.classList.toggle('nav-open', s.classList.contains('open')); });
+A.navclose = affichage(() => closeNav());
+A.mclose = affichage(() => closeModal());
+A['mclose-bg'] = affichage((ds, el, e) => { if (e.target === el) closeModal(); });
+A.theme = affichage(() => {
   const cur = document.documentElement.dataset.theme || 'auto';
   const nx = cur === 'auto' ? 'dark' : cur === 'dark' ? 'light' : 'auto';
   if (nx === 'auto') delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = nx;
   try { localStorage.setItem(TKEY, nx); } catch (e) { /* ignoré */ }
   toast('Thème : ' + ({ auto: 'automatique', dark: 'sombre', light: 'clair' })[nx]);
-};
-A.tour = () => { S.tourOpen = !S.tourOpen; render(); };
-A.tourclose = () => { S.tourOpen = false; render(); };
-A.introok = () => { S.tourIntro = false; render(); };
-A.tourgo = ds => {
+});
+A.tour = affichage(() => { S.tourOpen = !S.tourOpen; render(); });
+A.tourclose = affichage(() => { S.tourOpen = false; render(); });
+A.introok = affichage(() => { S.tourIntro = false; render(); });
+A.tourgo = ecrit('transition.per', ds => {
   const st = TOUR[+ds.s].steps[+ds.i];
   S.per = st.p; S.route[st.p] = Object.assign({}, st.r);
   if (window.innerWidth < 1100) S.tourOpen = false;
   render(); toast(`Vous êtes maintenant <b>${PER[st.p].n}</b>. ${esc(st.tx)}`);
-};
-A.reset = () => {
+});
+A.reset = affichage(() => {
   openModal('Réinitialiser la démo', '<p>Toutes les actions faites dans la démo seront effacées et les trois dossiers reviendront à leur état du vendredi 3 décembre 2027 à 9 h 12.</p>',
     btn('Annuler', 'mclose', {}, 'q') + btn('Réinitialiser', 'resetok', {}, 'p'));
-};
-A.resetok = () => { S = initState(); lastRK = ''; closeModal(); render(); toast('La démo est revenue à son état initial.'); };
-A.palette = () => {
+});
+A.resetok = ecrit('transition.tout', () => { S = initState(); lastRK = ''; closeModal(); render(); toast('La démo est revenue à son état initial.'); });
+A.palette = affichage(() => {
   openModal('Rechercher, aller à…', `<input class="in big" id="palq" data-i="pal" placeholder="Un dossier, un écran, une personne…" autocomplete="off" autofocus><div id="palres" class="palres"></div>`, '', 'pal');
   renderPal('');
-};
-I.pal = el => renderPal(el.value);
-A.palrun = ds => { const x = PAL[+ds.i]; closeModal(); if (x) x.run(); };
+});
+I.pal = affichage(el => renderPal(el.value));
+A.palrun = affichage(ds => { const x = PAL[+ds.i]; closeModal(); if (x) x.run(); });
 
 /* ------------------------------------------------------------------ événements */
 document.addEventListener('click', e => {

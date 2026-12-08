@@ -134,36 +134,36 @@ function clOuvrirMenu(el, L) {
   openPop(`<div class="cx-menu" role="menu">${L.map(([a, l, icon, data, c]) => `<button type="button" role="menuitem" class="${c || ''}" data-a="${a}" ${dataAttrs(data)}>${hi(icon, 18)}${l}</button>`).join('')}</div>`, el, 'cx-popm');
   const p = $('#pop'), r = el.getBoundingClientRect(); p.style.width = '240px'; p.style.left = Math.max(12, Math.min(window.innerWidth - 252, r.right - 240)) + 'px';
 }
-A.clmenu = (ds, el) => { const { M, d, g } = ctxEtab(), c = M.clients.find(x => x.id === ds.id); if (c) clOuvrirMenu(el, clGestes(droitsEtab(d, g), c)); };
-A.clcols = (ds, el) => {
+A.clmenu = ecrit('transition.md', (ds, el) => { const { M, d, g } = ctxEtab(), c = M.clients.find(x => x.id === ds.id); if (c) clOuvrirMenu(el, clGestes(droitsEtab(d, g), c)); });
+A.clcols = affichage((ds, el) => {
   openPop(`<div class="cx-menu"><p class="cx-mh">Colonnes affichées</p>${CL_COLS.map(([k, l]) => `<label class="fi-chk"><input type="checkbox" data-c="clcol" data-k="${k}"${clCols[k] ? ' checked' : ''}><span>${l}</span></label>`).join('')}</div>`, el, 'cx-popm');
   const p = $('#pop'), r = el.getBoundingClientRect(); p.style.width = '240px'; p.style.left = Math.max(12, Math.min(window.innerWidth - 252, r.right - 240)) + 'px';
-};
-CH.clcol = el => { clCols[el.dataset.k] = el.checked; clMajListe(); };
+});
+CH.clcol = ecrit('transition.md', el => { clCols[el.dataset.k] = el.checked; clMajListe(); });
 const clRoute = o => { const r = Object.assign({}, route(), o); Object.keys(o).forEach(k => { if (o[k] === '' || o[k] == null) delete r[k]; }); return r; };
-A.clf = ds => { clSel.clear(); go(clRoute({ [ds.k]: ds.v, p: '' })); };
-A.cltri = ds => { const r = route(), on = (r.tri || 'nom') === ds.k; go(clRoute({ tri: ds.k, sens: on && r.sens !== 'desc' ? 'desc' : '', p: '' })); };
-A.clpage = ds => go(clRoute({ p: ds.p }));
-CH.clper = el => go(clRoute({ n: el.value, p: '' }));
-CH.clarchf = el => { clSel.clear(); go(clRoute({ arch: el.value, p: '' })); };
-A.clvide = () => { clRech = ''; clSel.clear(); go(clRoute({ f: '', vue: '', arch: '', p: '' })); };
+A.clf = affichage(ds => { clSel.clear(); go(clRoute({ [ds.k]: ds.v, p: '' })); });
+A.cltri = affichage(ds => { const r = route(), on = (r.tri || 'nom') === ds.k; go(clRoute({ tri: ds.k, sens: on && r.sens !== 'desc' ? 'desc' : '', p: '' })); });
+A.clpage = affichage(ds => go(clRoute({ p: ds.p })));
+CH.clper = affichage(el => go(clRoute({ n: el.value, p: '' })));
+CH.clarchf = affichage(el => { clSel.clear(); go(clRoute({ arch: el.value, p: '' })); });
+A.clvide = affichage(() => { clRech = ''; clSel.clear(); go(clRoute({ f: '', vue: '', arch: '', p: '' })); });
 /* la recherche ne redessine que le tableau : le champ garde le curseur */
 function clMajListe() { const box = document.getElementById('cx-liste'); if (!box) return render(); const { M, d, g, r } = ctxEtab(); box.innerHTML = clTableau(d, g, droitsEtab(d, g), M, r); }
-I.clq = el => { clRech = el.value; clMajListe(); };
-CH.clsel = el => { if (el.checked) clSel.add(el.dataset.id); else clSel.delete(el.dataset.id); clMajListe(); };
-CH.clselp = el => { const box = document.getElementById('cx-liste'); box.querySelectorAll('input[data-c="clsel"]').forEach(x => { if (el.checked) clSel.add(x.dataset.id); else clSel.delete(x.dataset.id); }); clMajListe(); };
-A.clselall = () => { const { M, r } = ctxEtab(); clientsDeLaListe(M, r, chiffresDesClients(M)).L.forEach(c => clSel.add(c.id)); clMajListe(); };
-A.clselnone = () => { clSel.clear(); clMajListe(); };
-A.clbarch = () => {
+I.clq = ecrit('transition.md', el => { clRech = el.value; clMajListe(); });
+CH.clsel = ecrit('transition.md', el => { if (el.checked) clSel.add(el.dataset.id); else clSel.delete(el.dataset.id); clMajListe(); });
+CH.clselp = ecrit('transition.md', el => { const box = document.getElementById('cx-liste'); box.querySelectorAll('input[data-c="clsel"]').forEach(x => { if (el.checked) clSel.add(x.dataset.id); else clSel.delete(x.dataset.id); }); clMajListe(); });
+A.clselall = ecrit('transition.md', () => { const { M, r } = ctxEtab(); clientsDeLaListe(M, r, chiffresDesClients(M)).L.forEach(c => clSel.add(c.id)); clMajListe(); });
+A.clselnone = ecrit('transition.md', () => { clSel.clear(); clMajListe(); });
+A.clbarch = ecrit('transition.md', () => {
   const { M } = ctxEtab(), L = M.clients.filter(c => clSel.has(c.id));
   if (!L.length) return;
   fiConfirm({ f: 'clbarch', h: 'Archiver les clients sélectionnés', icon: 'h-archive', ic: 'danger', sc: 'danger', submit: 'Archiver', body: `<p class="fi-desc">Ils ne seront plus proposés pour un nouveau document, restent lisibles sur les anciens, et se restaurent depuis la liste des archivés.</p><p class="fi-desc">${L.map(c => esc(c.nom)).join(', ')}.</p>` });
-};
-F.clbarch = () => {
+});
+F.clbarch = ecrit('transition.md', () => {
   const { M, d, g } = ctxEtab(); if (!clPeutArchiver(droitsEtab(d, g))) return fiRefuse('Vous ne pouvez pas les archiver.');
   M.clients.forEach(c => { if (clSel.has(c.id)) c.arch = true; });
   clSel.clear(); closeModal(); render(); fiNotify('Archivés');
-};
+});
 
 /* ------------------------------------------------------------------ la fiche (ViewClient), en onglets */
 function pgClient(d, g, D, M, r) {
@@ -191,7 +191,7 @@ function pgClient(d, g, D, M, r) {
   h += onglet === 'fiche' ? clOngletFiche(M, D, c) : onglet === 'docs' ? clOngletDocs(M, c, docs, r) : onglet === 'vies' ? clSectionVies(D, c) : clOngletSynthese(M, D, c, docs);
   return `<div class="cx-page">${h}</div>`;
 }
-A.clmenu2 = (ds, el) => { const { M, d, g } = ctxEtab(), c = M.clients.find(x => x.id === ds.id); if (c) clOuvrirMenu(el, clGestes(droitsEtab(d, g), c).filter(([a]) => a !== 'clvente')); };
+A.clmenu2 = ecrit('transition.md', (ds, el) => { const { M, d, g } = ctxEtab(), c = M.clients.find(x => x.id === ds.id); if (c) clOuvrirMenu(el, clGestes(droitsEtab(d, g), c).filter(([a]) => a !== 'clvente')); });
 function clCarte(h, body, o = {}) { return `<section class="cx-card${o.cls ? ' ' + o.cls : ''}"><header>${o.icon ? `<span class="ic">${hi(o.icon, 18)}</span>` : ''}<h2>${h}</h2>${o.acts ? `<span class="sp"></span>${o.acts}` : ''}</header><div class="cx-cb">${body}</div></section>`; }
 function clDl(items, cols = 1) { return `<dl class="cx-dl" style="--cols:${cols}">${items.filter(Boolean).map(([l, v, full]) => `<div${full ? ' class="full"' : ''}><dt>${l}</dt><dd>${v == null || v === '' ? '<span class="cx-ph">—</span>' : v}</dd></div>`).join('')}</dl>`; }
 const clAdresse = c => [c.adr, c.comp, [c.cp, c.ville].filter(Boolean).join(' ')].filter(x => x && String(x).trim()).map(esc).join('<br>');
@@ -355,13 +355,13 @@ function clLire(el) {
   return n;
 }
 /* en tapant : la valeur est gardée ; une erreur déjà affichée disparaît dès que le champ est juste */
-I.clfv = el => { if (clLire(el)) clAppliquer(); };
+I.clfv = ecrit('transition.md', el => { if (clLire(el)) clAppliquer(); });
 /* en quittant le champ : il est contrôlé */
-CH.clchk = el => { const n = clLire(el); if (!n) return; clForm.vu.add(n); if (n === 'type' || n === 'pays' || n === 'fr') ['siren', 'siret', 'autreid'].forEach(k => clForm.vu.delete(k)); clAppliquer(); };
-A.clsom = ds => { const s = document.getElementById(ds.id); if (s) s.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
-A.clencore = () => { const f = document.querySelector('form[data-f="clsave"]'); if (!f) return; f.elements.ensuite.value = '1'; f.requestSubmit(); };
-A.clann = ds => { clForm = null; go(JSON.parse(ds.id ? RM('clients', { x: ds.id }) : RM('clients'))); };
-F.clsave = (fd, f) => {
+CH.clchk = ecrit('transition.md', el => { const n = clLire(el); if (!n) return; clForm.vu.add(n); if (n === 'type' || n === 'pays' || n === 'fr') ['siren', 'siret', 'autreid'].forEach(k => clForm.vu.delete(k)); clAppliquer(); });
+A.clsom = affichage(ds => { const s = document.getElementById(ds.id); if (s) s.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+A.clencore = ecrit('transition.md', () => { const f = document.querySelector('form[data-f="clsave"]'); if (!f) return; f.elements.ensuite.value = '1'; f.requestSubmit(); });
+A.clann = affichage(ds => { clForm = null; go(JSON.parse(ds.id ? RM('clients', { x: ds.id }) : RM('clients'))); });
+F.clsave = ecrit('transition.md', (fd, f) => {
   const { M, d, g } = ctxEtab(), D = droitsEtab(d, g), id = fval(fd, 'id'), c = id ? M.clients.find(x => x.id === id) : null, encore = fval(fd, 'ensuite') === '1';
   f.elements.ensuite.value = '';
   if (c ? !clPeutModifier(D, c) : !peutCreerUnClient(D)) return fiRefuse(c && c.arch ? 'Ce client est archivé : restaurez-le avant de le modifier.' : 'Votre compte ne peut pas faire cela.');
@@ -379,16 +379,16 @@ F.clsave = (fd, f) => {
   M.clients.push(n); clForm = null; fiNotify('Créé');
   if (encore) { render(); setTimeout(() => { const x = document.getElementById('cx-nom'); if (x) x.focus(); }, 30); return; }
   clFlash = n.id; go(JSON.parse(RM('clients')));
-};
+});
 
 /* ------------------------------------------------------------------ gestes */
-A.clnew = ds => {
+A.clnew = ecrit('transition.md', ds => {
   const { d, g } = ctxEtab(); if (!peutCreerUnClient(droitsEtab(d, g))) return fiRefuse('Créer un client demande l’autorisation « Clients : créer ».');
   /* à la caisse, la création rapide (creationRapideSchema) dans une fenêtre ; ailleurs, la page « Créer Client » */
   if (ds.from === 'caisse') return fiModal({ f: 'clnew', h: 'Nouveau client', w: 'w3', submit: 'Créer', hid: { from: 'caisse' }, body: champsCreationRapide({}).replace(/data-c="pvcltype"/g, 'data-c="clrtype"') });
   clForm = null; go(JSON.parse(RM('clients', { x: 'new' })));
-};
-CH.clrtype = el => { const f = el.form, v = {}; ['nom', 'pays', 'siren', 'siret', 'numtva', 'autreid', 'adr', 'comp', 'cp', 'ville', 'tel', 'email'].forEach(k => { if (f.elements[k]) v[k] = f.elements[k].value; }); const t = f.querySelector('input[name="type"]:checked'); v.type = t ? t.value : 'part'; const body = f.querySelector('.fi-grid'); if (body) body.outerHTML = champsCreationRapide(v).replace(/data-c="pvcltype"/g, 'data-c="clrtype"'); };
+});
+CH.clrtype = affichage(el => { const f = el.form, v = {}; ['nom', 'pays', 'siren', 'siret', 'numtva', 'autreid', 'adr', 'comp', 'cp', 'ville', 'tel', 'email'].forEach(k => { if (f.elements[k]) v[k] = f.elements[k].value; }); const t = f.querySelector('input[name="type"]:checked'); v.type = t ? t.value : 'part'; const body = f.querySelector('.fi-grid'); if (body) body.outerHTML = champsCreationRapide(v).replace(/data-c="pvcltype"/g, 'data-c="clrtype"'); });
 /* la création rapide, à la caisse comme dans un devis ou une facture : les règles de la fiche, la première erreur en notification */
 function clCreationRapide(f) {
   const { M, d } = ctxEtab(), type = fval(f, 'type') || 'part', pays = (fval(f, 'pays') || 'FR').toUpperCase();
@@ -399,17 +399,17 @@ function clCreationRapide(f) {
   M.clients.push(c);
   return c;
 }
-F.clnew = f => { const c = clCreationRapide(f); if (!c) return; const { M } = ctxEtab(); closeModal(); panier(M).cl = c.id; render(); fiNotify('Créé'); };
-F.pvclnew = f => { const c = clCreationRapide(f); if (!c) return; closeModal(); avecLaVente(fval(f, 'cle'), (B, M_, D, d) => { B.cl = c.id; delete B.err.cl; ajusterLaNatureAuClient(B, M_, d); }); };
+F.clnew = ecrit('transition.md', f => { const c = clCreationRapide(f); if (!c) return; const { M } = ctxEtab(); closeModal(); panier(M).cl = c.id; render(); fiNotify('Créé'); });
+F.pvclnew = ecrit('transition.md', f => { const c = clCreationRapide(f); if (!c) return; closeModal(); avecLaVente(fval(f, 'cle'), (B, M_, D, d) => { B.cl = c.id; delete B.err.cl; ajusterLaNatureAuClient(B, M_, d); }); });
 /* une facture ou un devis pour ce client : le formulaire s'ouvre avec lui */
-A.clvente = ds => {
+A.clvente = ecrit('transition.md', ds => {
   closePop(); const { M, d, g } = ctxEtab(); if (!clPeutVendre(droitsEtab(d, g))) return fiRefuse('Votre compte ne peut pas créer de vente dans cet établissement.');
   const c = M.clients.find(x => x.id === ds.id); if (!c || c.arch) return;
   const kind = ds.k === 'devis' ? 'devis' : 'facture', B = etatVente(M, kind); B.cl = c.id; delete B.err.cl; ajusterLaNatureAuClient(B, M, d);
   go(JSON.parse(RM(kind === 'devis' ? 'devis' : 'factures', { x: 'new' })));
-};
+});
 /* Vérifier sur VIES : c'est le n° enregistré qui se vérifie ; la vérification se conserve */
-A.clvies = ds => {
+A.clvies = ecrit('transition.md', ds => {
   closePop(); const { M, d, g } = ctxEtab(), c = M.clients.find(x => x.id === ds.id); if (!c) return;
   if (!clPeutModifier(droitsEtab(d, g), c)) return fiRefuse('Vérifier sur VIES demande de pouvoir modifier ce client.');
   if (!clVerifiable(c)) return fiRefuse('VIES ne vérifie que les n° de TVA de l’Union européenne et d’Irlande du Nord.');
@@ -417,19 +417,19 @@ A.clvies = ds => {
   const at = stamp(), num = clTva(c.numtva);
   (c.vies = c.vies || []).push({ at, num, valide: true, ref: 'WAPIAAAAW0SEMIS' });
   render(); fiNotify(`N° de TVA ${esc(num)} valide sur VIES (consultation WAPIAAAAW0SEMIS du ${clQuand(at)}).`);
-};
+});
 /* Archiver (et Restaurer) : depuis la liste, la fiche ou la page de modification */
-A.clarch = ds => {
+A.clarch = ecrit('transition.md', ds => {
   closePop(); const { M } = ctxEtab(), c = M.clients.find(x => x.id === ds.id); if (!c) return;
   if (c.arch) return fiConfirm({ f: 'clarch', h: 'Restaurer client', icon: 'h-uturn', submit: 'Restaurer', hid: { id: c.id }, body: `<p class="fi-desc">${esc(c.nom)} sera de nouveau proposé pour une vente, et pourra se modifier.</p>` });
   fiConfirm({ f: 'clarch', h: 'Archiver ce client', icon: 'h-archive', ic: 'danger', sc: 'danger', submit: 'Archiver', hid: { id: c.id, edit: ds.edit || '' }, body: `<p class="fi-desc">Ce client ne sera plus proposé pour une nouvelle vente. Ses devis, factures, avoirs et paiements restent lisibles, et vous pourrez le restaurer depuis les clients archivés.</p>` });
-};
-F.clarch = f => {
+});
+F.clarch = ecrit('transition.md', f => {
   const { M, d, g } = ctxEtab(), c = M.clients.find(x => x.id === fval(f, 'id')); if (!c) return;
   if (!clPeutArchiver(droitsEtab(d, g))) return fiRefuse('Vous ne pouvez pas l’archiver.');
   c.arch = !c.arch; closeModal(); clSel.delete(c.id);
   if (c.arch && fval(f, 'edit')) { clForm = null; go(JSON.parse(RM('clients'))); } else render();
   fiNotify(c.arch ? 'Client archivé' : 'Restauré');
-};
+});
 /* le cabinet consulte : il lit, trie, cherche et filtre, sans rien changer */
 const GESTES_CLIENTS_LECTURE = { A: ['clf', 'cltri', 'clpage', 'clvide', 'clcols', 'clmenu', 'clmenu2'], CH: ['clarchf', 'clper', 'clcol'], I: ['clq'] };

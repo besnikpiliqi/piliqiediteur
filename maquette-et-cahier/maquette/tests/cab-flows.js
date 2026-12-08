@@ -173,7 +173,7 @@ const { chromium } = require('playwright');
   });
 
   await step('demande envoyée par une société, reçue au cabinet', async () => {
-    await page.evaluate(() => { S.demCab = S.demCab || {}; S.demCab['0388'] = [{ id: 'dcX', cid: 'cabex', nom: NOM_CABINET, siren: '812345678', at: TODAY, st: 'envoyee' }]; });
+    await page.evaluate(() => { S.demCab = S.demCab || {}; S.demCab['0388'] = [{ id: 'dcX', cid: 'cabex', nom: NOM_CABINET, siren: '009900119', at: TODAY, st: 'envoyee' }]; });
     await go('claire', C('inv'));
     expect(await page.$('[data-demande-recue="dcX"]') !== null, 'la demande de la société apparaît au cabinet');
     await click('[data-demande-recue="dcX"] [data-a="cabref"]'); await submit();

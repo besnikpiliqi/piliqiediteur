@@ -1,17 +1,87 @@
-import json, re, pathlib, sys
-here = pathlib.Path(__file__).parent
+"""Construit la page de la maquette (plan, 1.2 et 1.16).
+
+    python3 maquette/demo/build.py             écrit maquette/piliqi-demo.html
+    python3 maquette/demo/build.py --publique  écrit maquette/piliqi-demo-publique.html : la démonstration publique, sans
+                                               les menus « Proposé · cahier des charges », les encadrés « Écran
+                                               proposé » (demonstration.md) ; l'administration de l'éditeur, qui
+                                               n'existe pas encore dans la maquette, s'y retirera à sa naissance
+
+La page a six scripts, dans cet ordre : SEED ; PUBLIQUE ; la base (constantes JSON, puis les fichiers de base/ dans
+l'ordre de fichiers-de-la-page.json) ; les données fictives (fictif/) ; la démonstration (demonstration.js) ; les
+app-*.js. Les contrôles C1 à C15 de outils/verifier.py tournent avant l'écriture : au premier échec, la construction
+s'arrête avec un message qui dit quoi corriger, et rien n'est écrit."""
+import json
+import pathlib
+import re
+import sys
+
 sys.dont_write_bytecode = True
-sys.path.insert(0, str(here.parent / 'outils'))
-import generer_schema
-echec_c1 = generer_schema.controle_c1(here.parent.parent / 'cahier' / '2-base-de-donnees.md', here / 'base' / 'schema.js')
-if echec_c1:
-    print('C1 :', echec_c1, file=sys.stderr)
+ici = pathlib.Path(__file__).parent
+maquette = ici.parent
+sys.path.insert(0, str(maquette / 'outils'))
+import verifier  # noqa: E402
+
+PUBLIQUE = '--publique' in sys.argv[1:]
+inconnus = [argument for argument in sys.argv[1:] if argument != '--publique']
+if inconnus:
+    print('option inconnue :', ' '.join(inconnus), '(seule --publique existe)', file=sys.stderr)
+    sys.exit(2)
+
+APP_CSS = ['app.css', 'app2.css', 'app3.css', 'app4.css', 'app5.css', 'app6.css']
+APP_JS = ['app-core.js', 'app-ui.js', 'app-cab.js', 'app-cab2.js', 'app-soc.js', 'app-fin.js', 'app-fin2.js', 'app-fin3.js', 'app-fin4.js', 'app-real.js', 'app-real2.js', 'app-real3.js', 'app-auts.js', 'app-real4.js', 'app-etab.js', 'app-etab2.js', 'app-vente.js', 'app-clients.js', 'app-listes.js', 'app-cabr.js', 'app-cabr2.js', 'app-cabcli.js', 'app-livre.js', 'app-dash.js', 'app-refonte.js', 'app-compta.js', 'app-zip.js', 'app-occasion.js', 'app-init.js']
+DECLARATION_DE_PREMIER_NIVEAU = re.compile(r'^(?:const|let|var|class|function\*?|async function)\s+([A-Za-z_$][\w$]*)', re.MULTILINE)
+
+
+def lire(chemin):
+    return chemin.read_text(encoding='utf-8')
+
+
+def json_en_ligne(valeur):
+    """Du JSON qu'une balise script peut porter : jamais de « </ » qui la fermerait."""
+    return json.dumps(valeur, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+
+
+def constantes(nom, chemin):
+    return f'const {nom} = Object.freeze({json_en_ligne(json.loads(lire(chemin)))});'
+
+
+def noms_de_premier_niveau(texte):
+    return set(DECLARATION_DE_PREMIER_NIVEAU.findall(texte))
+
+
+def echouer(message):
+    print(message, file=sys.stderr)
     sys.exit(1)
-seed = json.loads((here / 'seed.json').read_text(encoding='utf-8'))
-seed_js = json.dumps(seed, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
-css = '\n'.join((here / f).read_text(encoding='utf-8') for f in ['app.css', 'app2.css', 'app3.css', 'app4.css', 'app5.css', 'app6.css'])
-js = '\n'.join((here / f).read_text(encoding='utf-8') for f in ['app-core.js', 'app-ui.js', 'app-cab.js', 'app-cab2.js', 'app-soc.js', 'app-fin.js', 'app-fin2.js', 'app-fin3.js', 'app-fin4.js', 'app-real.js', 'app-real2.js', 'app-real3.js', 'app-auts.js', 'app-real4.js', 'app-etab.js', 'app-etab2.js', 'app-vente.js', 'app-clients.js', 'app-listes.js', 'app-cabr.js', 'app-cabr2.js', 'app-cabcli.js', 'app-livre.js', 'app-dash.js', 'app-refonte.js', 'app-compta.js', 'app-zip.js', 'app-occasion.js', 'app-init.js'])
-assert '</script' not in js.lower(), 'closing script tag inside JS'
+
+
+liste = json.loads(lire(ici / 'fichiers-de-la-page.json'))
+fichiers_de_la_base = [lire(ici / fichier) for fichier in liste['base']]
+fichiers_fictifs = [lire(ici / fichier) for fichier in liste['fictif']]
+fichiers_de_la_demonstration = [lire(ici / fichier) for fichier in liste['demonstration']]
+
+base_js = '\n'.join([
+    constantes('MESSAGES_FR', ici / 'messages-fr.json'),
+    constantes('TABLES_EN_SERVICE', ici / 'base' / 'tables-en-service.json'),
+    constantes('NUMEROS_FICTIFS', ici / 'fictif' / 'numeros-fictifs.json'),
+    *fichiers_de_la_base,
+])
+fictif_js = '\n'.join(fichiers_fictifs)
+demonstration_js = '\n'.join(fichiers_de_la_demonstration)
+css = '\n'.join(lire(ici / fichier) for fichier in APP_CSS)
+js = '\n'.join(lire(ici / fichier) for fichier in APP_JS)
+seed = json.loads(lire(ici / 'seed.json'))
+seed_js = json_en_ligne(seed)
+
+for nom, texte in (('la base', base_js), ('les données fictives', fictif_js), ('la démonstration', demonstration_js), ('les app-*.js', js)):
+    if '</script' in texte.lower():
+        echouer(f'{nom} : une balise « </script » fermerait le script de la page ; l\'écrire autrement')
+
+noms_de_la_base = noms_de_premier_niveau(base_js) | noms_de_premier_niveau(fictif_js) | noms_de_premier_niveau(demonstration_js)
+collisions = sorted(noms_de_la_base & noms_de_premier_niveau(js))
+if collisions:
+    echouer('un nom de premier niveau est déclaré à la fois par la base (base/, fictif/, demonstration.js) et par les app-*.js, ce qui '
+            'arrêterait la page (« Identifier has already been declared ») : ' + ', '.join(collisions) + ' ; renommer celui des app-*.js')
+
 fonts = 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap'
 html = f'''<title>Piliqi Maquette unique</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -31,9 +101,29 @@ html = f'''<title>Piliqi Maquette unique</title>
 const SEED = {seed_js};
 </script>
 <script>
+const PUBLIQUE = {'true' if PUBLIQUE else 'false'};
+</script>
+<script>
+{base_js}
+</script>
+<script>
+{fictif_js}
+</script>
+<script>
+{demonstration_js}
+</script>
+<script>
 {js}
 </script>
 '''
-out = here.parent / 'piliqi-demo.html'
-out.write_text(html, encoding='utf-8')
-print('written', out, len(html.encode('utf-8')), 'bytes')
+
+echecs = verifier.verifier(maquette, html, publique=PUBLIQUE)
+if echecs:
+    for echec in echecs:
+        print(echec, file=sys.stderr)
+    print(f'La construction s\'arrête : {len(echecs)} contrôle(s) en échec, rien n\'est écrit.', file=sys.stderr)
+    sys.exit(1)
+
+sortie = maquette / ('piliqi-demo-publique.html' if PUBLIQUE else 'piliqi-demo.html')
+sortie.write_text(html, encoding='utf-8')
+print('written', sortie, len(html.encode('utf-8')), 'bytes')

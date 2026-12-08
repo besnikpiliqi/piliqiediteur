@@ -77,7 +77,7 @@ function pgCharges(d, r, mode) {
 }
 
 /* ------------------------------------------------------------------ dépôt d’une charge */
-A.chadd = ds => {
+A.chadd = affichage(ds => {
   const d = ds.d || PER[S.per].d, cab = !isSoc(), sc = scope(), all = ETABS[d] || [];
   const etabs = all.filter(m => cab || !sc.mgs || sc.mgs.includes(m[0]));
   openModal(cab ? 'Saisir une charge' : 'Ajouter une charge', `<form data-f="chadd" id="f-chadd" class="stack"><input type="hidden" name="d" value="${d}">
@@ -93,8 +93,8 @@ A.chadd = ds => {
     </div>
     <p class="muted small">${ic('info', 14)} ${cab ? 'Saisie par le cabinet : la charge est validée aussitôt et apparaît chez la société avec l’origine « Saisie du comptable ».' : 'Le cabinet la reçoit aussitôt. S’il manque quelque chose, il vous la renvoie avec une explication.'}</p></form>`,
     btn('Annuler', 'mclose', {}, 'q') + `<button class="b p" type="submit" form="f-chadd">${ic('upload', 16)}${cab ? 'Enregistrer' : 'Déposer'}</button>`);
-};
-F.chadd = f => {
+});
+F.chadd = ecrit('transition.e', f => {
   const d = f.get('d'), cab = !isSoc(), file = f.get('file'), fn = file && file.name ? file.name : 'ticket-fournitures-etablissement.jpg';
   const nofig = !!f.get('nofig') && !cab, ty = f.get('ty'), r = parseFloat(f.get('r')) || 0, ttc = pc2(f.get('ttc')), four = (f.get('four') || '').trim(), dt = f.get('dt') || TODAY;
   if (!nofig && (!ttc || !four)) return toast('Indiquez le fournisseur et le montant TTC, ou déposez la photo seule.', 'warn');
@@ -113,7 +113,7 @@ F.chadd = f => {
     logA(d, nofig ? 'a déposé une photo de justificatif sans les chiffres' : 'a déposé la charge « ' + four + ' » (' + eur(ttc) + ')');
   }
   tick(1); closeModal(); toast(cab ? 'Charge enregistrée et validée' : 'Charge déposée : le cabinet la reçoit aussitôt', 'ok'); render();
-};
+});
 
 /* ------------------------------------------------------------------ validation par le cabinet */
 function chTot(L, nd, rc) {
@@ -125,7 +125,7 @@ function chTot(L, nd, rc) {
 function lineRows(L, d, nm = 'chcalc') {
   return L.map((l, i) => `<div class="pl-row"><input type="hidden" name="a${i}" value="${l.a || ''}"><label class="fl sm"><span>Montant HT${L.length > 1 ? ' · ligne ' + (i + 1) : ''}</span><input name="ht${i}" inputmode="decimal" value="${l.ht ? inEur(l.ht) : ''}" data-i="${nm}" autocomplete="off"></label><label class="fl xs"><span>TVA</span><select name="r${i}" data-i="${nm}">${rateOpts(l.r, d)}</select></label></div>`).join('');
 }
-A.chval = ds => {
+A.chval = affichage(ds => {
   const p = S.PC.find(x => x.id === ds.id); if (!p) return;
   if (!can('prod')) return toast('Votre rôle ne permet pas de valider.', 'warn');
   const d = p.d, multi = (ETABS[d] || []).length > 1, ty = p.ty || accType(((p.l || [])[0] || {}).a) || 'autres', nofig = !(p.l || []).length;
@@ -139,15 +139,15 @@ A.chval = ds => {
      <div class="chtot">${chTot(L, p.nd, p.rc)}</div>${bkCheck(p)}
      <label class="fl"><span>Note pour la société (facultatif)</span><input name="note" placeholder="Visible dans le détail de la charge"></label>
    </form></div>`, btn('Annuler', 'mclose', {}, 'q') + `<button class="b p" type="submit" form="f-chval">${ic('check', 16)}Valider et comptabiliser</button>`, 'wide');
-};
-I.chcalc = el => {
+});
+I.chcalc = affichage(el => {
   const f = el.closest('form'), n = +f.querySelector('[name=n]').value, p = S.PC.find(x => x.id === (f.querySelector('[name=id]') || {}).value);
   const L = Array.from({ length: n }, (_, i) => ({ ht: pc2(f.querySelector(`[name=ht${i}]`).value), r: parseFloat(f.querySelector(`[name=r${i}]`).value) || 0 }));
   const nd = f.querySelector('[name=nd]');
   f.querySelector('.chtot').innerHTML = chTot(L, nd ? nd.value : null, p ? p.rc : null);
-};
-CH.chty = el => { const f = el.closest('form'), nd = f.querySelector('[name=nd]'); if (!nd) return; const a = autoNd(el.value); nd.value = a || (['hebergement', 'vehicule_tourisme', 'cadeaux'].includes(el.value) ? nd.value : ''); I.chcalc(el); };
-F.chval = f => {
+});
+CH.chty = affichage(el => { const f = el.closest('form'), nd = f.querySelector('[name=nd]'); if (!nd) return; const a = autoNd(el.value); nd.value = a || (['hebergement', 'vehicule_tourisme', 'cadeaux'].includes(el.value) ? nd.value : ''); I.chcalc(el); });
+F.chval = ecrit('transition.b', f => {
   const p = S.PC.find(x => x.id === f.get('id')); if (!p || p.st !== 'todo') return;
   const d = p.d, ty = f.get('ty'), n = +f.get('n'), ty0 = p.ty || accType(((p.l || [])[0] || {}).a);
   const L = Array.from({ length: n }, (_, i) => ({ a: (ty === ty0 && f.get('a' + i)) ? f.get('a' + i) : CHG_ACC[ty], ht: pc2(f.get('ht' + i)), r: parseFloat(f.get('r' + i)) || 0 }));
@@ -164,10 +164,10 @@ F.chval = f => {
   notify('soc:' + d, PER[S.per].n + ' a validé la charge « ' + p.four + ' » (' + eur(p.ttc) + ')' + (p.nd ? ' · TVA ' + (p.nd === 'carb80' ? 'récupérable à 80 %' : 'non récupérable') : ''), { v: 'fin', t: 'charges', m: (p.dt || TODAY).slice(0, 7) }); S.nt[0].mg = p.mg || null;
   logA(d, 'a validé la charge « ' + p.four + ' » (' + tyLab(ty).toLowerCase() + ', ' + eur(p.ttc) + ')' + (bid ? ' et rapproché le paiement' : ''));
   tick(2); closeModal(); toast('Charge validée et comptabilisée (' + esc(e.p) + ')', 'ok'); render();
-};
+});
 
 /* ------------------------------------------------------------------ renvoi à la société, correction, retrait */
-A.chrenv = ds => {
+A.chrenv = affichage(ds => {
   const p = S.PC.find(x => x.id === ds.id); if (!p) return;
   const nofig = !(p.l || []).length, why = ['Facture au nom d’un particulier, pas de la société', 'Montant ou date illisible', 'Mentions obligatoires manquantes (SIREN, numéro de TVA, adresse)', 'Dépense personnelle', 'Autre motif'];
   openModal('Renvoyer la charge à la société', `<form data-f="chrenv" id="f-chrenv" class="stack"><input type="hidden" name="id" value="${p.id}"><p><b>${esc(p.four || 'Photo sans chiffres')}</b>${p.ttc ? ' · ' + eur(p.ttc) : ''} · déposée par ${esc(p.by)} le ${fd(p.recu)}</p>
@@ -175,17 +175,17 @@ A.chrenv = ds => {
     <label class="fl"><span>Explication pour la société</span><textarea name="tx" rows="4" required>${nofig ? 'Pouvez-vous recopier le fournisseur, la date et le montant de ce ticket ? La photo ne permet pas de les lire.' : 'Pouvez-vous demander une facture au nom de ' + esc(DOS[p.d].nom) + ' (avec son numéro SIREN) et la déposer ici ? Sans elle, la TVA ne peut pas être récupérée.'}</textarea></label>
     <p class="muted small">${ic('info', 14)} La charge passe à « ↩ Renvoyée » chez la société, avec votre explication, et une demande apparaît dans « À faire ».</p></form>`,
     btn('Annuler', 'mclose', {}, 'q') + `<button class="b p" type="submit" form="f-chrenv">${ic('send', 16)}Renvoyer</button>`);
-};
-F.chrenv = f => {
+});
+F.chrenv = ecrit('transition.pc', f => {
   const p = S.PC.find(x => x.id === f.get('id')); if (!p) return;
   const d = p.d, tx = (f.get('tx') || '').trim() || f.get('why');
   p.st = 'renv'; p.renv = { par: PER[S.per].n, by: S.per, dt: TODAY, at: stamp(), why: f.get('why'), motif: tx };
   S.req.unshift({ id: uid('q'), d, ty: 'chg', pc: p.id, by: S.per, at: stamp(), st: 'open', due: addDays(TODAY, 7), ti: 'Charge renvoyée : ' + (p.four || 'photo sans chiffres') + (p.ttc ? ' (' + eur(p.ttc) + ')' : ''), tx });
   notify('soc:' + d, PER[S.per].n + ' vous a renvoyé une charge : ' + f.get('why').toLowerCase(), { v: 'fin', t: 'charges', m: (p.dt || TODAY).slice(0, 7) }); S.nt[0].mg = p.mg || null;
   logA(d, 'a renvoyé à la société la charge « ' + (p.four || 'photo sans chiffres') + ' » (' + f.get('why').toLowerCase() + ')'); tick(1); closeModal(); toast('Charge renvoyée : la société voit votre explication', 'ok'); render();
-};
+});
 const FIXF = { pc36: 'facture-casque-audio-SAS-Mobile-Express.pdf' };
-A.chfix = ds => {
+A.chfix = ecrit('transition.ctypes', ds => {
   const p = S.PC.find(x => x.id === ds.id); if (!p || p.st !== 'renv') return;
   if (!(p.l || []).length) return A.chsc(ds);
   openModal('Corriger et redéposer', `<form data-f="chfix" id="f-chfix" class="stack"><input type="hidden" name="id" value="${p.id}">
@@ -194,8 +194,8 @@ A.chfix = ds => {
     <label class="chk"><input type="checkbox" name="sample" value="1" checked><span>Joindre l’exemple « ${esc(FIXF[p.id] || 'justificatif-corrige.pdf')} »</span></label></div>
     <label class="fl"><span>Message au cabinet (facultatif)</span><textarea name="tx" rows="2">${p.id === 'pc36' ? 'Voici la facture refaite au nom de SAS Mobile Express, avec le SIREN.' : ''}</textarea></label></form>`,
     btn('Annuler', 'mclose', {}, 'q') + `<button class="b p" type="submit" form="f-chfix">${ic('upload', 16)}Redéposer</button>`);
-};
-F.chfix = f => {
+});
+F.chfix = ecrit('transition.pc', f => {
   const p = S.PC.find(x => x.id === f.get('id')); if (!p || p.st !== 'renv') return;
   const d = p.d, file = f.get('file'), fn = file && file.name ? file.name : f.get('sample') ? (FIXF[p.id] || 'justificatif-corrige.pdf') : '';
   if (!fn) return toast('Joignez le justificatif corrigé.', 'warn');
@@ -205,9 +205,9 @@ F.chfix = f => {
   S.req.filter(q => q.pc === p.id && q.st === 'open').forEach(q => { q.st = 'answered'; q.ans = { by: S.per, at: stamp(), tx: tx || 'Justificatif corrigé redéposé.', att: [fn] }; });
   notify('cab:' + d, PER[S.per].n + ' a redéposé la charge « ' + p.four + ' » corrigée', { v: 'dos', d, t: 'charges', m: p.dt.slice(0, 7) });
   logA(d, 'a redéposé la charge « ' + p.four + ' » corrigée (' + fn + ')'); tick(1); closeModal(); toast('Charge redéposée : elle repasse « À valider » au cabinet', 'ok'); render();
-};
+});
 const SCPF = { pc35: { four: 'Parking Saint-Ambroise', ttc: 1250, r: 20, ty: 'transport_personnes', dt: '2027-11-30' } };
-A.chsc = ds => {
+A.chsc = affichage(ds => {
   const p = S.PC.find(x => x.id === ds.id); if (!p) return;
   const pf = SCPF[p.id] || { four: '', ttc: 0, r: 20, ty: 'autres', dt: p.dt || TODAY };
   openModal('Compléter les chiffres', `<div class="pgrid m"><div class="pdoc">${docPreview(p)}</div><form data-f="chsc" id="f-chsc" class="stack"><input type="hidden" name="id" value="${p.id}">
@@ -218,8 +218,8 @@ A.chsc = ds => {
    <label class="fl sm"><span>Montant TTC</span><input name="ttc" inputmode="decimal" value="${pf.ttc ? inEur(pf.ttc) : ''}" required></label>
    <label class="fl xs"><span>TVA</span><select name="r">${rateOpts(pf.r, p.d)}</select></label></div></form></div>`,
    btn('Annuler', 'mclose', {}, 'q') + `<button class="b p" type="submit" form="f-chsc">${ic('send', 16)}Envoyer au cabinet</button>`, 'wide');
-};
-F.chsc = f => {
+});
+F.chsc = ecrit('transition.pc', f => {
   const p = S.PC.find(x => x.id === f.get('id')); if (!p) return;
   const ty = f.get('ty'), r = parseFloat(f.get('r')) || 0, ttc = pc2(f.get('ttc')), four = (f.get('four') || '').trim(), dt = f.get('dt') || p.dt || TODAY;
   if (!ttc || !four) return toast('Indiquez le fournisseur et le montant TTC.', 'warn');
@@ -229,13 +229,13 @@ F.chsc = f => {
   if (p.st === 'renv') { p.st = 'todo'; p.renv.fix = { by: S.per, at: stamp(), tx: 'Chiffres complétés' }; S.req.filter(q => q.pc === p.id && q.st === 'open').forEach(q => { q.st = 'answered'; q.ans = { by: S.per, at: stamp(), tx: 'Chiffres complétés : ' + four + ', ' + eur(ttc) + '.' }; }); }
   notify('cab:' + p.d, PER[S.per].n + ' a complété les chiffres d’une charge : ' + four + ' (' + eur(ttc) + ')', { v: 'dos', d: p.d, t: 'charges', m: dt.slice(0, 7) });
   logA(p.d, 'a complété les chiffres de la charge « ' + four + ' » (' + eur(ttc) + ')'); tick(1); closeModal(); toast('Chiffres envoyés : la charge passe « À valider » au cabinet', 'ok'); render();
-};
-A.chdel = ds => {
+});
+A.chdel = ecrit('transition.pc', ds => {
   const p = S.PC.find(x => x.id === ds.id); if (!p || p.st !== 'todo') return;
   p.st = 'del'; p.del = { by: S.per, at: stamp() };
   logA(p.d, 'a retiré la charge « ' + (p.four || 'photo') + ' » avant sa validation'); tick(1); toast('Charge retirée', 'ok'); render();
-};
-A.chcorr = ds => {
+});
+A.chcorr = affichage(ds => {
   if (!can('prod')) return toast('Votre rôle ne permet pas de corriger.', 'warn');
   const x = chargesOf(ds.d).find(y => y.k === ds.k); if (!x || !x.e || !x.e.ch) return;
   const e = x.e, c = e.ch, d = e.d, p = S.PC.find(y => y.id === e.pc);
@@ -251,8 +251,8 @@ A.chcorr = ds => {
     <label class="fl"><span>Motif de la correction (obligatoire, visible par la société)</span><textarea name="motif" rows="2" required></textarea></label>
     ${callout('info', 'Comment la correction est enregistrée', 'L’écriture validée n’est pas supprimée : Piliqi passe une extourne et une nouvelle écriture' + (dec ? ', datées du ' + fd(TODAY) + ' car la TVA de la période d’origine est déjà déclarée (régularisation sur la prochaine déclaration).' : ', à la date d’origine (période pas encore déclarée).'))}</form>`,
     btn('Annuler', 'mclose', {}, 'q') + `<button class="b p" type="submit" form="f-chcorr">${ic('check', 16)}Corriger</button>`, 'wide');
-};
-F.chcorr = f => {
+});
+F.chcorr = ecrit('transition.e', f => {
   const e = S.E.find(x => x.id === f.get('e')); if (!e || !e.ch || e.ch.annul) return;
   const motif = (f.get('motif') || '').trim(); if (!motif) return toast('Le motif de la correction est obligatoire.', 'warn');
   const d = e.d, c = e.ch, p = S.PC.find(x => x.id === e.pc), ty = f.get('ty'), n = +f.get('n');
@@ -268,8 +268,8 @@ F.chcorr = f => {
   if (p) p.e = ne.id;
   notify('soc:' + d, PER[S.per].n + ' a corrigé la charge « ' + (c.four || '') + ' » : ' + motif, { v: 'fin', t: 'charges', m: dt.slice(0, 7) }); S.nt[0].mg = c.mg || null;
   logA(d, 'a corrigé la charge « ' + (c.four || '') + ' » (' + motif + ')'); tick(2); closeModal(); toast('Correction enregistrée : extourne ' + esc(xt.p) + ' et nouvelle écriture ' + esc(ne.p), 'ok'); render();
-};
-A.chview = ds => {
+});
+A.chview = affichage(ds => {
   const x = chargesOf(ds.d).find(y => y.k === ds.k); if (!x) return;
   const p = x.p || (x.e && x.e.pc && S.PC.find(y => y.id === x.e.pc)), c = x.e && x.e.ch, H = [];
   if (p) H.push([p.recu || p.dt, (p.src === 'pa' ? 'Reçue de la plateforme agréée' : 'Déposée par ' + (p.by || 'la société')) + (p.fn ? ' · ' + p.fn : '')]);
@@ -279,7 +279,7 @@ A.chview = ds => {
   const kv = `<ul class="kv"><li><span>État</span><span class="cst ${CST[x.st][2]}"><b aria-hidden="true">${CST[x.st][0]}</b>${CST[x.st][1]}</span></li><li><span>Type</span><span>${esc(tyLab(x.ty))}</span></li>${x.mg ? `<li><span>Établissement</span><span>${esc(etabLab(ds.d, x.mg))}</span></li>` : ''}<li><span>Date</span><span>${x.dt ? fd(x.dt) : '—'}</span></li>${x.st !== 'sc' ? `<li><span>Hors taxes</span><b>${eur(x.ht)}</b></li><li><span>TVA</span><span>${eur(x.tva)}</span></li><li><span>TVA récupérable</span><b>${eur(x.ded)}</b></li><li><span>TTC</span><b>${eur(x.ttc)}</b></li>` : ''}<li><span>Origine</span><span>${esc(x.or === 'pa' ? COR.pa : x.or === 'client' ? (x.by ? 'Déposée par ' + x.by : COR.client) : COR.cab)}</span></li></ul>`;
   const hist = H.length ? `<h3>Historique</h3><ul class="log">${H.sort((a, b) => String(a[0]).localeCompare(String(b[0]))).map(h => `<li><span>${esc(h[1])}<small>${String(h[0]).includes('T') ? ftime(h[0]) : fd(h[0])}</small></span></li>`).join('')}</ul>` : '';
   openModal(esc(x.four || 'Charge'), `<div class="pgrid m"><div class="pdoc">${p && p.kind === 'achat' ? docPreview(p) : `<div class="photo">${ic('book', 36)}<b>Écriture du cabinet</b><span>${esc(x.e ? x.e.lib : '')}</span></div>`}</div><div>${kv}${hist}${x.e ? `<h3>Écriture ${esc(x.e.p)} du ${fd(x.e.dt)}</h3>${entryLines(x.e)}` : ''}</div></div>`, btn('Fermer', 'mclose', {}, 'q'), 'wide');
-};
+});
 
 /* ================================================================== PIÈCES DES BOUTIQUES */
 function zExplain(z) {
@@ -351,13 +351,13 @@ function pieceRow(p, sel, f) {
     p.st === 'ok' ? chip('Comptabilisée', 'ok s') : '', p.st === 'rej' ? chip('Rejetée', 's') : '', p.st === 'renv' ? chip('Renvoyée', 'bad s') : '', p.st === 'del' ? chip('Retirée', 's') : '', p.renv && p.renv.fix && p.st === 'todo' ? chip('Redéposée', 'info s') : '', p.cmt ? chip(ic('chat', 12) + 'Commentaire', 's') : ''].join('');
   return `<button class="pr2${sel && sel.id === p.id ? ' on' : ''}" data-a="go" data-r="${esc(JSON.stringify({ v: 'dos', d: p.d, t: 'pieces', f, x: p.id }))}"><span class="srci" title="${s[0]}">${ic(s[1], 16)}</span><span class="pm"><b>${esc(p.four || 'Photo sans chiffres')}</b><small>${esc(p.num || p.fn)} · ${p.dt ? fds(p.dt) : '—'} · ${s[0]}</small><span class="fl">${fl}</span></span><span class="amt">${nofig ? '—' : eur(pieceAmt(p))}</span></button>`;
 }
-I.pcalc = el => {
+I.pcalc = affichage(el => {
   const f = el.closest('form'), p = S.PC.find(x => x.id === f.querySelector('[name=pid]').value); if (!p) return;
   const L = p.l.map((_, i) => ({ a: f.querySelector(`[name=a${i}]`).value, ht: pc2(f.querySelector(`[name=ht${i}]`).value), r: parseFloat(f.querySelector(`[name=r${i}]`).value) || 0 }));
   const nd = f.querySelector('[name=nd]');
   f.querySelector('.pc-tot').innerHTML = (p.rc || p.nd || p.ty || DOS[p.d].shop) ? pcTot(p, L, nd ? nd.value : null) : propTotals(L, p.ttc);
-};
-F.book = f => {
+});
+F.book = ecrit('transition.b', f => {
   if (!can('prod')) return toast('Votre rôle ne permet pas de comptabiliser.', 'warn');
   const p = S.PC.find(x => x.id === f.get('pid')); if (!p || p.st !== 'todo') return;
   const ov = {};
@@ -380,7 +380,7 @@ F.book = f => {
   tick(2); toast(msg, 'ok');
   const nx = S.PC.find(x => x.d === p.d && x.st === 'todo' && pieceVisible(x));
   go({ v: 'dos', d: p.d, t: 'pieces', f: 'todo', x: nx ? nx.id : undefined });
-};
+});
 
 /* ================================================================== TVA */
 function vatParts(d, p) {
@@ -520,31 +520,31 @@ function tvaHist(d) {
     { h: 'Payée ou crédit', c: 'num', k: x => x.net ? eur0(x.net) : x.cred ? '<span class="muted">Crédit ' + eur0(x.cred) + '</span>' : eur0(0) },
     { h: '<span class="sr">État</span>', k: x => `<span title="${esc(x.acc ? 'Accusé de réception n° ' + x.acc : 'Déposée et payée')}">${stIcon('ok')}<span class="sr">Déposée</span></span>` }], rows, { cls: 'compact' });
 }
-A.tvaprep = ds => {
+A.tvaprep = ecrit('transition.tva', ds => {
   if (!can('prod')) return; const d = ds.d, p = curPer(d);
   if (perOpen(d)) return toast('La période n’est pas terminée : la déclaration se prépare en janvier.', 'warn');
   S.tva[d][p] = { st: 'prep', snap: ca3(d, p), at: stamp(), by: S.per };
   logA(d, 'a préparé la TVA ' + perNom(d) + ' (' + tvaAmtTxt(S.tva[d][p].snap) + ')'); tick(2); toast('Déclaration préparée : vérifiez-la puis envoyez-la au client', 'ok'); render();
-};
-A.tvarecalc = ds => {
+});
+A.tvarecalc = ecrit('transition.req', ds => {
   const d = ds.d, p = curPer(d), T = S.tva[d][p]; if (!T) return; T.snap = ca3(d, p); T.at = stamp();
   if (T.st === 'sent' || T.st === 'okc') { T.st = 'prep'; delete T.okAt; S.req.filter(q => q.d === d && q.ty === 'tva' && q.st === 'open').forEach(q => { q.st = 'cancel'; }); }
   logA(d, 'a recalculé la TVA ' + perNom(d) + ' (' + tvaAmtTxt(T.snap) + ')'); tick(1); toast('Montant recalculé', 'ok'); render();
-};
-A.tvasend = ds => {
+});
+A.tvasend = ecrit('transition.req', ds => {
   const d = ds.d, p = curPer(d), T = S.tva[d][p], D = DOS[d];
   T.st = 'sent'; T.sentAt = stamp(); T.sentBy = S.per;
   S.req.unshift({ id: uid('q'), d, ty: 'tva', ym: p, by: S.per, at: stamp(), st: 'open', due: addDays(perDue(d), -4), ti: 'TVA ' + perNom(d) + ' à approuver : ' + tvaAmtTxt(T.snap), amt: T.snap.L32,
     tx: 'Votre déclaration de TVA ' + perNom(d) + ' est prête. Vérifiez l’explication et donnez votre accord : nous la télétransmettrons aussitôt.' });
   notify('soc:' + d, PER[S.per].n + ' vous demande votre accord sur la TVA ' + perNom(d) + ' (' + tvaAmtTxt(T.snap) + ')', { v: 'fin', t: 'tva' });
   logA(d, 'a envoyé la TVA ' + perNom(d) + ' au client pour accord'); tick(2); toast('Envoyée à ' + PER[D.dir].n + ' pour accord', 'ok'); render();
-};
+});
 const tvaAmtTxt = c => c.L32 ? eur(c.L32) + ' à payer' : c.L27 ? 'crédit de ' + eur(c.L27) : eur(0);
-A.tvaedi = ds => {
+A.tvaedi = ecrit('transition.e', ds => {
   if (!can('edi', 1)) return toast('Télétransmission réservée à Paul R. et Claire D.', 'warn');
   const d = ds.d, T = S.tva[d][curPer(d)]; T.st = 'edi'; T.ediAt = stamp(); T.ediBy = S.per; save(); render();
   setTimeout(() => finishEdi(d), 1500);
-};
+});
 function finishEdi(d) {
   const p = curPer(d), T = S.tva[d][p]; if (!T || T.st !== 'edi') return;
   T.st = 'acc'; T.acc = 'TVA-' + d + '-' + p.slice(2).replace('-', '') + '-' + String(4100 + S.nid);
@@ -554,11 +554,11 @@ function finishEdi(d) {
   logA(d, 'a télétransmis la TVA ' + perNom(d) + ' (' + tvaAmtTxt(T.snap) + ') : acceptée par la DGFiP', T.ediBy);
   tick(1); save(); render(); toast('Accusé de réception de la DGFiP reçu', 'ok');
 }
-A.tvaping = ds => {
+A.tvaping = ecrit('transition.tva', ds => {
   const d = ds.d, T = S.tva[d][curPer(d)]; T.ping = stamp();
   notify('per:paul', PER[S.per].n + ' : la TVA ' + perNom(d) + ' de ' + DOS[d].court + ' a l’accord du client, elle est prête à télétransmettre', { v: 'dos', d, t: 'tva' }, 'edi');
   toast('Paul R. a été prévenu', 'ok'); render();
-};
+});
 
 /* ================================================================== STOCK ET OCCASIONS */
 const regOf = (d, mode) => [...(SEED.REG[d] || []), ...(((S && S.regx) || {})[d] || [])].filter(o => inEtab(d, o.mg, mode));
@@ -614,7 +614,7 @@ function lpView(d, lp, mode, mir, multi) {
       { h: 'Contrôle', k: ctl }]);
   return h + card('Livre de police · ' + plural(lp.length, 'rachat'), table(cols, lp.slice().sort((a, b) => b.n.localeCompare(a.n)), { cls: 'compact' }) + clair('Tenu au jour le jour par la caisse, au moment du rachat : numéro d’ordre, description et numéro de l’objet, prix, identité et pièce d’identité du vendeur, signature. Le cabinet le rapproche chaque mois du registre des objets et des achats comptabilisés.'));
 }
-A.lpid = ds => {
+A.lpid = affichage(ds => {
   const y = ((S.lpx || {})[ds.d] || []).find(z => z.n === ds.n); if (!y) return;
   const pf = ds.n === '2027-147' ? { nat: 'Carte nationale d’identité', num: 'F4KZR29T7', dt: '2019-06-12', aut: 'Préfecture du Rhône' } : { nat: 'Carte nationale d’identité', num: '', dt: '', aut: '' };
   openModal('Compléter la pièce d’identité', `<form data-f="lpid" id="f-lpid" class="stack"><input type="hidden" name="d" value="${ds.d}"><input type="hidden" name="n" value="${esc(y.n)}">${lpRowMini(y)}
@@ -623,20 +623,20 @@ A.lpid = ds => {
    <label class="fl"><span>Par</span><input name="aut" value="${esc(pf.aut)}" required></label>
    <p class="muted small">${ic('shield', 14)} Données personnelles : visibles seulement par la société et son cabinet, conservées pendant la durée légale.</p></form>`,
    btn('Annuler', 'mclose', {}, 'q') + `<button class="b p" type="submit" form="f-lpid">${ic('check', 16)}Enregistrer</button>`);
-};
-F.lpid = f => {
+});
+F.lpid = ecrit('transition.req', f => {
   const d = f.get('d'), y = ((S.lpx || {})[d] || []).find(z => z.n === f.get('n')); if (!y) return;
   const num = (f.get('num') || '').trim(); if (!num) return toast('Indiquez le numéro de la pièce.', 'warn');
   y.v.pid = { nat: f.get('nat'), num, dt: f.get('dt'), aut: (f.get('aut') || '').trim() }; y.fix = { by: S.per, at: stamp() };
   S.req.filter(q => q.d === d && q.st === 'open' && ((q.id === 'q7' && y.n === '2027-147') || q.lp === y.n)).forEach(q => { q.st = 'answered'; q.ans = { by: S.per, at: stamp(), tx: 'Pièce d’identité complétée dans le livre de police (' + y.v.pid.nat.toLowerCase() + ').' }; });
   notify('cab:' + d, PER[S.per].n + ' a complété la pièce d’identité du rachat n° ' + y.n, { v: 'dos', d, t: 'stock', x: 'lp' });
   logA(d, 'a complété la pièce d’identité du rachat n° ' + y.n + ' au livre de police'); tick(1); closeModal(); toast('Livre de police complété : le cabinet est prévenu', 'ok'); render();
-};
-A.lpchk = ds => {
+});
+A.lpchk = ecrit('transition.lpx', ds => {
   const y = ((S.lpx || {})[ds.d] || []).find(z => z.n === ds.n); if (!y || !can('prod')) return;
   y.chk = 1; y.chkBy = S.per; y.chkAt = stamp();
   logA(ds.d, 'a contrôlé la ligne n° ' + y.n + ' du livre de police'); tick(1); toast('Ligne contrôlée', 'ok'); render();
-};
+});
 function depView(d, dep) {
   const due = -sold(balances(d), '467500');
   const stl = y => y.st === 'en_depot' ? chip('En dépôt', 'info s') : y.st === 'restitue' ? chip('Rendu au déposant', 's') : y.rev && y.rev <= TODAY ? chip('Reversé le ' + fds(y.rev), 'ok s') : chip('Vendu · à reverser', 'warn s');

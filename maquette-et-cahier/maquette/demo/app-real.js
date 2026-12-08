@@ -98,7 +98,7 @@ const fx = {
   grid(cols, ...f) { return `<div class="fi-grid full" style="--cols:${cols}">${f.join('')}</div>`; },
   hid(n, v) { return `<input type="hidden" name="${n}" value="${esc(v == null ? '' : v)}">`; },
 };
-CH.fifile = el => { const f = el.files && el.files[0], box = el.closest('.fi-file'); if (!f || !box) return; let s = box.querySelector('.fn'); if (!s) { s = document.createElement('span'); s.className = 'fn'; box.querySelector('span').prepend(s); } s.textContent = f.name; };
+CH.fifile = affichage(el => { const f = el.files && el.files[0], box = el.closest('.fi-file'); if (!f || !box) return; let s = box.querySelector('.fn'); if (!s) { s = document.createElement('span'); s.className = 'fn'; box.querySelector('span').prepend(s); } s.textContent = f.name; });
 /* fenêtre (modal) : en-tête, description, champs, actions du pied */
 function fiModal(o) {
   const id = 'f-' + (o.f || 'x');
@@ -129,11 +129,12 @@ function fiTable(o) {
   const ft = o.foot === false ? '' : `<div class="ft"><span>Affichage de 1 à ${n} sur ${n} résultat${n > 1 ? 's' : ''}</span>${o.per ? `<label style="display:flex;align-items:center;gap:8px">par page <span class="fi-in" style="display:inline-flex"><select aria-label="Par page"><option>${o.per}</option></select></span></label>` : ''}</div>`;
   return `<div class="fi-ta"${o.id ? ` id="${o.id}"` : ''}>${tb}<div class="tw"><table><thead><tr>${th}</tr></thead><tbody>${tr}</tbody></table></div>${ft}</div>`;
 }
-I.fisearch = el => { const q = pnorm(el.value.trim()); el.closest('.fi-ta').querySelectorAll('tbody tr').forEach(tr => { tr.hidden = !!q && !pnorm(tr.textContent).includes(q); }); };
-A.fifilt = () => fiNotify('Les filtres de cette liste sont ceux de PILIQI ; dans la maquette, utilisez la recherche.', 'info');
+I.fisearch = affichage(el => { const q = pnorm(el.value.trim()); el.closest('.fi-ta').querySelectorAll('tbody tr').forEach(tr => { tr.hidden = !!q && !pnorm(tr.textContent).includes(q); }); });
+A.fifilt = affichage(() => fiNotify('Les filtres de cette liste sont ceux de PILIQI ; dans la maquette, utilisez la recherche.', 'info'));
 /* liste d'informations (infolist) */
 function fiIl(items, cols = 2) { return `<dl class="fi-il" style="--cols:${cols}">${items.filter(Boolean).map(([l, v, ph]) => `<div><dt>${l}</dt><dd>${v == null || v === '' ? `<span class="ph">${ph || '—'}</span>` : v}</dd></div>`).join('')}</dl>`; }
-const fiProp = (t) => `<div class="fi-prop">${hi('sparkles', 20)}<div>${t}</div></div>`;
+/* les encadrés « proposé » sont des annotations de travail : la construction publique (build.py --publique, PUBLIQUE) les retire */
+const fiProp = (t) => (PUBLIQUE ? '' : `<div class="fi-prop">${hi('sparkles', 20)}<div>${t}</div></div>`);
 /* champs lus dans un formulaire */
 const fval = (f, k) => (f.get(k) || '').toString().trim();
 const fall = (f, k) => f.getAll(k).map(String);
@@ -204,7 +205,7 @@ function topbar() {
   </header>`;
 }
 /* menu du compte : celui de chaque panneau (userMenuItems) */
-A.umenu = (ds, el) => {
+A.umenu = affichage((ds, el) => {
   const p = PER[S.per], r = route(), pan = panelOf(S.per, r), items = [];
   if (pan === 'soc' || (pan === 'etab' && peutAdministrer())) {
     const L = etabsVus(p.d);
@@ -219,8 +220,8 @@ A.umenu = (ds, el) => {
   items.push(`<button data-a="who">${hi('users', 20)}Changer de personne (démonstration)</button>`);
   items.push(`<button data-a="umout">${hi('logout', 20)}Déconnexion</button>`);
   openPop(`<div class="pop-h">${esc(p.n)}<small style="display:block;font-weight:400;color:var(--tx3)">${esc(p.r)}</small></div><div class="fi-ddl">${items.join('<div class="sep"></div>')}</div>`, el, 'wide');
-};
-A.umout = () => { closePop(); fiNotify('Déconnexion : dans la maquette, choisissez une autre personne dans « Qui regarde ».', 'info'); };
+});
+A.umout = affichage(() => { closePop(); fiNotify('Déconnexion : dans la maquette, choisissez une autre personne dans « Qui regarde ».', 'info'); });
 
 /* ------------------------------------------------------------------ menu latéral */
 function sidebar(r) {

@@ -182,7 +182,7 @@ function cptDownloads() {
   return CPT_DL;
 }
 cptDownloads();
-A.cptcsv = async ds => {
+A.cptcsv = affichage(async ds => {
   const d = ds.d, F = cptF(d), L = lignesDuJournal(d, F), cols = colonnesDuJournal(d, F.j, etablissementsOuverts(d).length > 1 && !F.g).filter(c => c.csv);
   const cell = v => { if (typeof v === 'number') return (v / 100).toFixed(2).replace('.', ','); const s = String(v == null ? '' : v); return /[;"\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; };
   const csv = '\ufeff' + [cols.map(c => c.h).join(';'), ...L.map(p => cols.map(c => { const v = c.csv(p); return c.tot === 'n' || c.tot === 'cp' ? String(v) : cell(v); }).join(';'))].join('\r\n');
@@ -197,7 +197,7 @@ A.cptcsv = async ds => {
   const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
   a.download = filename; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 0);
   fait();
-};
+});
 
 /* ------------------------------------------------------------------ modèle B : le mois, établissement par établissement */
 function cptMoisParMois(d, F) {
@@ -236,7 +236,7 @@ function cptMoisParMois(d, F) {
   }).join('')}</div>`;
   return h;
 }
-A.cptgo = ds => { const C = cptEtat(), F = cptF(ds.d); C.modele = 'A'; F.j = ds.j; F.g = ds.g || ''; render(); };
+A.cptgo = affichage(ds => { const C = cptEtat(), F = cptF(ds.d); C.modele = 'A'; F.j = ds.j; F.g = ds.g || ''; render(); });
 
 /* ------------------------------------------------------------------ modèle C : le suivi des pièces (à traiter, question au client, traitée), les plus récentes d'abord */
 const TYPES_C = [['', 'Toutes'], ['ventes', 'Ventes'], ['achats', 'Achats'], ['avoirs', 'Avoirs'], ['z', 'Journées de caisse']];
@@ -267,34 +267,34 @@ function cptATraiter(d, F) {
     ${bulk}${vus.length ? liste : `<p class="cpt-vide">${hi('checkc', 20)}${F.c === 'todo' ? 'Tout est traité.' : 'Aucune pièce ici.'}</p>`}
     ${L.length > vus.length ? `<div class="cpt-plus">${fiBtn('Afficher ' + Math.min(40, L.length - vus.length) + ' de plus', 'cptplus', { d }, { c: 'gray', sz: 'sm' })}<span>${vus.length} sur ${L.length}</span></div>` : ''}</section>`;
 }
-A.cptst = ds => { const St = cptStatuts(ds.d); St[ds.id] = { s: ds.s, at: stamp(), par: PER[S.per].n }; render(); };
-CH.cptsel = el => { const C = cptEtat(), sel = C.sel[el.dataset.d] || (C.sel[el.dataset.d] = {}); if (el.checked) sel[el.dataset.id] = 1; else delete sel[el.dataset.id]; render(); };
-A.cptall = ds => {
+A.cptst = affichage(ds => { const St = cptStatuts(ds.d); St[ds.id] = { s: ds.s, at: stamp(), par: PER[S.per].n }; render(); });
+CH.cptsel = affichage(el => { const C = cptEtat(), sel = C.sel[el.dataset.d] || (C.sel[el.dataset.d] = {}); if (el.checked) sel[el.dataset.id] = 1; else delete sel[el.dataset.id]; render(); });
+A.cptall = affichage(ds => {
   const C = cptEtat(), F = cptF(ds.d), sel = C.sel[ds.d] || (C.sel[ds.d] = {});
   const vus = piecesC(ds.d).filter(p => dansLeFiltre(F, p, false) && (F.ty ? typeC(p) === F.ty : true) && (F.c === 'all' || statutDe(ds.d, p) === F.c)).slice(0, F.plus);
   const tout = vus.every(p => sel[p.id]); vus.forEach(p => { if (tout) delete sel[p.id]; else sel[p.id] = 1; }); render();
-};
-A.cptbulk = ds => {
+});
+A.cptbulk = affichage(ds => {
   const C = cptEtat(), sel = C.sel[ds.d] || {}, St = cptStatuts(ds.d), ids = Object.keys(sel), at = stamp();
   ids.forEach(id => { St[id] = { s: ds.s, at, par: PER[S.per].n }; }); C.sel[ds.d] = {}; render();
   fiNotify(ds.s === 'ok' ? plur(ids.length, 'pièce marquée traitée', 'pièces marquées traitées') : plur(ids.length, 'pièce remise à traiter', 'pièces remises à traiter'));
-};
-A.cptplus = ds => { cptF(ds.d).plus += 40; render(); };
-A.cptq = ds => {
+});
+A.cptplus = affichage(ds => { cptF(ds.d).plus += 40; render(); });
+A.cptq = affichage(ds => {
   const p = piecesDuClient(ds.d).find(x => x.id === ds.id); if (!p) return;
   fiModal({ f: 'cptq', h: 'Poser une question au client', hid: { d: ds.d, id: ds.id }, submit: 'Envoyer la question', body: `<p class="fi-desc">${esc((p.num ? p.num + ' · ' : '') + nomCourtEtab(ds.d, p.g) + ' · ' + fd(p.date))}. Le client la reçoit dans son espace ; la pièce reste « Question au client » jusqu’à sa réponse.</p>${fx.ta('q', 'Votre question', { req: 1, rows: 4 })}` });
-};
-F.cptq = f => {
+});
+F.cptq = ecrit('transition.nt', f => {
   const d = fval(f, 'd'), id = fval(f, 'id'), q = (fval(f, 'q') || '').trim();
   if (!q) return fiNotify('Écrivez votre question.', 'danger');
   const p = piecesDuClient(d).find(x => x.id === id);
   cptStatuts(d)[id] = { s: 'q', at: stamp(), par: PER[S.per].n, q };
   notify('soc:' + d, PER[S.per].n + ' vous pose une question sur ' + (p && p.num ? p.num : 'une pièce de vos établissements'), { v: 's', t: 'cab' });
   closeModal(); render(); fiNotify('La question est envoyée au client.');
-};
+});
 
 /* ------------------------------------------------------------------ une pièce, en lecture : telle qu'elle a été émise ou reçue */
-A.cptvoir = ds => {
+A.cptvoir = affichage(ds => {
   const d = ds.d, p = piecesDuClient(d).find(x => x.id === ds.id); if (!p) return fiRefuse('Cette pièce n’est pas ouverte à votre cabinet.');
   const g = p.g, M = etabData(d, g), f = etabFiche(d, g), I = FICHE_SOC[d] ? identite(d) : {};
   const tete = (titre, sous) => `<div class="cpt-doc-h"><div><p class="em">${esc(I.rs || rsClient(d))}</p><p>${esc(f.nom)}</p><p class="mu">${esc([f.adr, [f.cp, f.ville].filter(Boolean).join(' ')].filter(Boolean).join(', '))}</p></div><div class="r"><p class="ti">${titre}</p>${sous}</div></div>`;
@@ -343,12 +343,12 @@ A.cptvoir = ds => {
   const foot = (s && s !== 'ok' ? `<button type="button" class="fi-btn" data-a="cptstm" data-d="${d}" data-id="${esc(p.id)}">${hi('check', 18)}Marquer traitée</button>` : '')
     + (s && s !== 'q' ? `<button type="button" class="fi-btn gray" data-a="cptq" data-d="${d}" data-id="${esc(p.id)}">${hi('mail', 18)}Poser une question</button>` : '') + `<button type="button" class="fi-btn gray" data-a="mclose">Fermer</button>`;
   fiModal({ h: esc(titre), w: 'w4', body: `<div class="cpt-doc" data-piece-ouverte="${esc(p.id)}">${h}</div>${x ? `<p class="cpt-qq">${hi('mail', 14)}Votre question, le ${fd(x.at.slice(0, 10))} : « ${esc(x.q)} »</p>` : ''}${s ? `<p class="cpt-dstat">${chip(STATUTS_CPT[s][0], STATUTS_CPT[s][1] + ' s')} <span class="mu">Lecture seule : la pièce est telle que l’établissement l’a émise ou reçue.</span></p>` : `<p class="cpt-dstat mu">Lecture seule : la pièce est telle que l’établissement l’a émise ou reçue.</p>`}`, foot });
-};
-A.cptstm = ds => { A.cptst({ d: ds.d, id: ds.id, s: 'ok' }); closeModal(); fiNotify('Pièce marquée traitée.'); };
+});
+A.cptstm = affichage(ds => { A.cptst({ d: ds.d, id: ds.id, s: 'ok' }); closeModal(); fiNotify('Pièce marquée traitée.'); });
 
 /* ------------------------------------------------------------------ les gestes communs */
-A.cptm = ds => { cptEtat().modele = ds.v; render(); };
-A.cptf = ds => { const F = cptF(ds.d); F[ds.k] = ds.v; if (ds.k === 'c' || ds.k === 'ty' || ds.k === 'g') F.plus = 40; render(); };
+A.cptm = affichage(ds => { cptEtat().modele = ds.v; render(); });
+A.cptf = affichage(ds => { const F = cptF(ds.d); F[ds.k] = ds.v; if (ds.k === 'c' || ds.k === 'ty' || ds.k === 'g') F.plus = 40; render(); });
 
 /* ------------------------------------------------------------------ l'onglet dans le dossier, et les anciennes adresses */
 const dosTabsAvantCompta = dosTabs;
@@ -365,10 +365,10 @@ cabDos = function (r) {
   return dosHead(r.d, tabs, 'vach') + `<div class="tabp">${tVentesAchats(r.d)}</div>`;
 };
 /* l'ancien « Ouvrir l’établissement » mène à la comptabilité de cet établissement */
-A.cabetab = ds => {
+A.cabetab = affichage(ds => {
   if (!lienOuvert(ds.d) || !etablissementsOuverts(ds.d).some(m => m[0] === ds.g)) return fiRefuse('Cet établissement n’est pas ouvert à votre compte.');
   cptF(ds.d).g = ds.g; go({ v: 'dos', d: ds.d, t: 'vach' });
-};
+});
 /* le cabinet n'entre plus dans un établissement : toute adresse d’établissement mène à l'onglet « Ventes et achats » du client */
 function cptRedirige() {
   if (!estCab()) return;

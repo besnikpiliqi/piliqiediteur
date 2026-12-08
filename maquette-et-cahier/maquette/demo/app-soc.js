@@ -59,20 +59,20 @@ function mcNotLinked(d, short = false) {
     ${short ? '' : `<ul class="ticks"><li>Fini les relevés envoyés par e-mail : le cabinet voit votre compte professionnel en lecture seule.</li><li>Vos dépenses sont classées au fil de l’année : la 2035 est prête dès le printemps.</li><li>Demandes, documents et échéances (URSSAF, CFE, 2035) réunis au même endroit.</li><li>Vous choisissez ce que vous partagez, et vous pouvez arrêter à tout moment.</li></ul>`}
     <div class="coa">${L.ask ? chip('Demande envoyée au Cabinet Exemple ' + ftime(L.ask), 'info') : btn(ic('send', 16) + 'Demander une invitation au Cabinet Exemple', 'askinv', {}, 'q')}</div></div></section>`;
 }
-A.askinv = () => {
+A.askinv = ecrit('transition.l', () => {
   const d = PER[S.per].d; S.L[d].ask = stamp();
   notify('cab:' + d, PER[S.per].n + ' souhaite relier son espace Piliqi au cabinet', { v: 'dos', d, t: 'syn' });
   logA(d, 'a demandé à relier son espace Piliqi au cabinet'); tick(1); toast('Le Cabinet Exemple est prévenu', 'ok'); render();
-};
-A.accept = () => {
+});
+A.accept = affichage(() => {
   const d = PER[S.per].d;
   const it = [['banque', 'Mon compte bancaire professionnel', 'En lecture seule : opérations depuis le 1er janvier 2027, puis chaque jour.', 1], ['pieces', 'Mes justificatifs', 'Les factures et photos que je dépose dans Piliqi.', 1], ['fact', 'Mes factures électroniques', 'Factures d’achat reçues par la plateforme agréée.', 1]];
   openModal('Relier mon espace au Cabinet Exemple', `<form data-f="accept" id="f-acc"><p>Choisissez ce que le cabinet peut voir. Vous pourrez changer d’avis à tout moment dans « Liaison et partage ».</p>
     <ul class="shl">${it.map(([k, l, tx, on]) => `<li><label class="tog"><input type="checkbox" name="${k}" value="1"${on ? ' checked' : ''}><span class="sw" aria-hidden="true"></span><span class="sr">${l}</span></label><div><b>${l}</b><p>${tx}</p></div></li>`).join('')}</ul>
     <p class="muted small">${ic('lock', 14)} Le cabinet ne peut faire aucun paiement, ni modifier vos données.</p></form>`,
     btn('Annuler', 'mclose', {}, 'q') + `<button class="b p" type="submit" form="f-acc">${ic('link', 16)}Relier mon espace</button>`);
-};
-F.accept = fd => {
+});
+F.accept = ecrit('transition.l', fd => {
   const d = PER[S.per].d, L = S.L[d];
   L.st = 'liee'; L.since = TODAY; L.sh = { banque: fd.get('banque') ? 1 : 0, pieces: fd.get('pieces') ? 1 : 0, fact: fd.get('fact') ? 1 : 0 };
   const parts = [L.sh.banque && 'compte bancaire', L.sh.pieces && 'justificatifs', L.sh.fact && 'factures électroniques'].filter(Boolean);
@@ -80,7 +80,7 @@ F.accept = fd => {
   notify('cab:' + d, PER[S.per].n + ' a relié son espace Piliqi' + (L.sh.banque ? ' et partagé son compte bancaire' : ''), { v: 'dos', d, t: L.sh.banque ? 'bnc' : 'syn' });
   logA(d, 'a accepté l’invitation et relié son espace Piliqi' + (parts.length ? ' (partage : ' + parts.join(', ') + ')' : ''));
   tick(2); closeModal(); toast('Votre espace est relié au Cabinet Exemple', 'ok'); go({ v: 'mc', t: 'over' });
-};
+});
 
 /* ------------------------------------------------------------------ vue d’ensemble */
 function socTiles(d) {
@@ -157,7 +157,7 @@ function mcTodo(d) {
   if (past.length) h += card('Déjà traité', `<ul class="rql">${past.map(q => { const s = SOC_ST[q.st] || SOC_ST.done; return `<li class="rq"><div class="rqh">${chip(REQ_TY[q.ty] || 'Demande', 's')}${chip(s[0], s[1] + ' s')}<span class="muted small">${ftime(q.ans ? q.ans.at : q.at)}</span></div><b>${esc(q.ti)}</b>${q.ans ? `<p class="muted">${esc(pname(q.ans.by))} : ${esc(q.ans.tx)}</p>${(q.ans.att || []).map(a => `<span class="att">${ic('clip', 12)} ${esc(a)}</span>`).join('')}` : ''}</li>`; }).join('')}</ul>`);
   return h;
 }
-F.answer = fd => {
+F.answer = ecrit('transition.b', fd => {
   const q = S.req.find(x => x.id === fd.get('id')); if (!q || q.st !== 'open') return;
   const d = q.d, f = fd.get('file'), smp = fd.get('sample') ? sampleFor(q) : null;
   const att = [f && f.name ? f.name : '', smp && smp.fn ? smp.fn : ''].filter(Boolean);
@@ -176,15 +176,15 @@ F.answer = fd => {
   notify('cab:' + d, PER[S.per].n + ' a répondu : « ' + q.ti + ' »', { v: 'dos', d, t: 'echanges' });
   logA(d, 'a répondu à la demande « ' + q.ti + ' »' + (att.length ? ' et joint ' + plural(att.length, 'document') : ''));
   tick(2); toast('Réponse envoyée : le cabinet est prévenu', 'ok'); render();
-};
-A.tvaok = ds => {
+});
+A.tvaok = ecrit('transition.req', ds => {
   const q = S.req.find(x => x.id === ds.id), d = q.d, T = S.tva[d][q.ym];
   if (!T || T.st !== 'sent') { toast('Le cabinet a modifié cette déclaration : elle vous sera renvoyée.', 'warn'); return render(); }
   T.st = 'okc'; T.okAt = stamp(); T.okBy = S.per; q.st = 'done'; q.ans = { by: S.per, at: stamp(), tx: 'Accord donné pour ' + eur(T.snap.L32) + '.' };
   notify('cab:' + d, PER[S.per].n + ' a donné son accord sur la TVA de novembre (' + eur(T.snap.L32) + ') : à télétransmettre', { v: 'dos', d, t: 'tva' }, 'tva');
   logA(d, 'a donné son accord sur la TVA de novembre (' + eur(T.snap.L32) + ')'); tick(1); toast('Accord transmis : le cabinet télétransmet votre déclaration', 'ok'); render();
-};
-A.signcli = ds => {
+});
+A.signcli = affichage(ds => {
   const q = S.req.find(x => x.id === ds.id), d = q.d, D = DOS[d];
   openModal(esc(LMD[d].nl || 'Lettre de mission'), `<form data-f="signcli" id="f-sign"><input type="hidden" name="id" value="${q.id}"><div class="paper lmdoc"><div class="pp-h"><b>Cabinet Exemple · Expertise comptable</b><span>${esc(LMD[d].nl || 'Lettre de mission')}</span></div>
     <p><b>Client :</b> ${esc(D.nom)} · SIREN ${D.siren}</p><p><b>Missions confiées :</b></p><ul class="ticks">${D.mission.map(m => `<li>${esc(m)}</li>`).join('')}</ul>
@@ -193,14 +193,14 @@ A.signcli = ds => {
     <label class="fl"><span>Votre nom, pour signer</span><input name="nom" value="${esc(PER[S.per].n)}" required></label>
     <label class="chk"><input type="checkbox" name="ok" value="1" required><span>J’ai lu la lettre de mission et j’accepte les conditions générales du cabinet.</span></label></form>`,
     btn('Annuler', 'mclose', {}, 'q') + `<button class="b p" type="submit" form="f-sign">${ic('pen', 16)}Signer électroniquement</button>`, 'wide');
-};
-F.signcli = fd => {
+});
+F.signcli = ecrit('transition.sign', fd => {
   const q = S.req.find(x => x.id === fd.get('id')), d = q.d;
   S.sign[q.k].cli = stamp(); q.st = 'done'; q.ans = { by: S.per, at: stamp(), tx: 'Signée électroniquement par ' + fd.get('nom') + '.' };
   S.docs.unshift({ id: uid('d'), d, dt: TODAY, ti: (LMD[d].nl || 'Lettre de mission') + ' (signée par les deux parties)', k: 'Mission' });
   notify('cab:' + d, PER[S.per].n + ' a signé la ' + (LMD[d].nl || 'lettre de mission').toLowerCase(), { v: 'dos', d, t: 'mission' });
   logA(d, 'a signé électroniquement la ' + (LMD[d].nl || 'lettre de mission').toLowerCase()); tick(1); closeModal(); toast('Lettre de mission signée : elle est rangée dans vos documents', 'ok'); render();
-};
+});
 function shareBank(d, on) {
   const L = S.L[d]; L.sh.banque = on ? 1 : 0; if (on) L.shAt = stamp();
   S.lh.unshift({ d, by: S.per, at: stamp(), tx: on ? 'Partage du compte bancaire activé (lecture seule)' : 'Partage du compte bancaire arrêté' });
@@ -209,23 +209,23 @@ function shareBank(d, on) {
   notify('cab:' + d, PER[S.per].n + (on ? ' partage désormais son compte bancaire (lecture seule)' : ' a arrêté le partage de son compte bancaire'), { v: 'dos', d, t: 'banque' });
   logA(d, on ? 'a activé le partage de son compte bancaire en lecture seule' : 'a arrêté le partage de son compte bancaire'); tick(1);
 }
-A.shareon = () => { const d = PER[S.per].d; shareBank(d, true); toast('Compte partagé en lecture seule : le cabinet voit vos opérations dès maintenant', 'ok'); render(); };
-F.relsend = fd => {
+A.shareon = ecrit('transition.req', () => { const d = PER[S.per].d; shareBank(d, true); toast('Compte partagé en lecture seule : le cabinet voit vos opérations dès maintenant', 'ok'); render(); });
+F.relsend = ecrit('transition.req', fd => {
   const q = S.req.find(x => x.id === fd.get('id')), d = q.d, cl = tiLab(d, q.tt);
   q.st = 'done'; q.draft = fd.get('draft'); q.ans = { by: S.per, at: stamp(), tx: 'Relance envoyée à ' + cl + '.' };
   notify('cab:' + d, PER[S.per].n + ' a envoyé la relance à ' + cl, { v: 'dos', d, t: 'comptes', x: 'cli' });
   logA(d, 'a envoyé la relance de la facture ' + q.inv + ' à ' + cl); tick(1); toast('Relance envoyée à ' + esc(cl), 'ok'); render();
-};
-A.reqdecl = ds => {
+});
+A.reqdecl = ecrit('transition.req', ds => {
   const q = S.req.find(x => x.id === ds.id); q.st = 'closed'; q.ans = { by: S.per, at: stamp(), tx: 'Pas nécessaire pour le moment.' };
   notify('cab:' + q.d, PER[S.per].n + ' ne souhaite pas relancer ' + tiLab(q.d, q.tt) + ' pour le moment', { v: 'dos', d: q.d, t: 'echanges' });
   logA(q.d, 'a choisi de ne pas relancer ' + tiLab(q.d, q.tt) + ' pour le moment'); tick(1); render();
-};
-CH.upfile = el => {
+});
+CH.upfile = affichage(el => {
   const f = el.files && el.files[0], out = el.closest('form').querySelector('.fname');
   if (out) out.textContent = f ? f.name : (el.closest('.drop') ? 'PDF ou photo · facture, ticket, note de frais' : '');
   const dz = el.closest('.drop'); if (dz) dz.classList.toggle('has', !!f);
-};
+});
 
 /* ------------------------------------------------------------------ messages */
 function mcMsg(d) {
@@ -254,13 +254,13 @@ function uploadCard(d) {
     ${sm ? `<div class="samples"><span class="muted small">Pas de fichier sous la main ? Essayez avec un exemple :</span>${sm}</div>` : ''}`);
 }
 /* Documents → Charges : la page des charges, et sa fenêtre « Ajouter une charge » ouverte */
-A.mcch = () => { const d = PER[S.per].d; go({ v: 'fin', t: 'charges' }); A.chadd({ d, m: '' }); };
+A.mcch = affichage(() => { const d = PER[S.per].d; go({ v: 'fin', t: 'charges' }); A.chadd({ d, m: '' }); });
 function afterUpload(d, fn, p) {
   notify('cab:' + d, PER[S.per].n + ' a déposé « ' + fn + ' »', p ? { v: 'dos', d, t: 'pieces', f: 'todo', x: p.id } : { v: 'dos', d, t: 'syn' });
   logA(d, 'a déposé le justificatif « ' + fn + ' »'); tick(1);
   toast(p ? 'Charge déposée avec sa pièce : le cabinet la reçoit aussitôt' : 'Document envoyé : le cabinet le reçoit immédiatement', 'ok'); render();
 }
-F.upload = (fd, form) => {
+F.upload = ecrit('transition.pc', (fd, form) => {
   const d = PER[S.per].d, f = fd.get('file');
   if (!f || !f.name) return toast('Choisissez d’abord un fichier, ou essayez avec un exemple.', 'warn');
   const cmt = (fd.get('cmt') || '').trim();
@@ -268,12 +268,12 @@ F.upload = (fd, form) => {
   const a = fd.get('a'), N = NAT.find(n => n[0] === a);
   const p = genericPiece(d, { fn: f.name, four: (fd.get('four') || '').trim(), ttc: pc2(fd.get('ttc')), a: a || '606300', r: N ? N[2] : 20, lib: N ? N[1] : 'Dépense à préciser', extra: { demo: 1, cmt: cmt || undefined } });
   void form; afterUpload(d, f.name, p);
-};
-A.upsample = ds => {
+});
+A.upsample = ecrit('transition.pc', ds => {
   const d = PER[S.per].d, s = (UPS[d] || []).find(x => x.k === ds.k); if (!s) return;
   if (!s.def) { S.docs.unshift({ id: uid('d'), d, dt: TODAY, ti: s.fn, k: 'Dépôt', by: S.per }); return afterUpload(d, s.fn); }
   const p = makePiece(d, s.def, s.fn, s.src, { demo: 1, paid: s.paid }); afterUpload(d, s.fn, p);
-};
+});
 const pst = p => p.st === 'ok' ? chip('Comptabilisé', 'ok s') : p.st === 'rej' ? chip('Non retenu', 'warn s') : chip('Reçu par le cabinet', 'info s');
 function pieceSoc(p) {
   const e = p.e && S.E.find(x => x.id === p.e), s = SRCL[p.src] || SRCL.client;
@@ -297,12 +297,12 @@ function mcDocs(d) {
     card('Documents du cabinet', cab.length ? `<ul class="docl">${cab.map(docRow).join('')}</ul>` : empty('Le cabinet n’a pas encore déposé de document', 'file')));
   return h;
 }
-A.docview = ds => {
+A.docview = affichage(ds => {
   const x = S.docs.find(z => z.id === ds.id); if (!x) return;
   const D = DOS[x.d];
   const tx = { Déclaration: 'Dépôt accepté par l’administration. Accusé de réception conservé par le cabinet.', Paie: 'Bulletins de paie du mois, mis à disposition des salariés dans leur coffre-fort numérique.', Juridique: 'Document juridique établi par le cabinet.', Comptes: 'Bilan, compte de résultat et annexe, avec l’attestation de présentation de l’expert-comptable.', Mission: 'Lettre de mission signée électroniquement.', Dépôt: 'Document déposé dans Piliqi et transmis au cabinet.' }[x.k] || '';
   openModal(esc(x.ti), `<div class="paper"><div class="pp-h"><b>${esc(x.ti)}</b><span>${fd(x.dt)}</span></div><p>${esc(D.nom)} · SIREN ${D.siren}</p><p>${esc(tx)}</p>${x.cmt ? `<p class="muted">« ${esc(x.cmt)} »</p>` : ''}</div><p class="muted small">${ic('info', 14)} Aperçu de démonstration : dans Piliqi, le document s’ouvre ici en PDF.</p>`, btn('Fermer', 'mclose', {}, 'q'));
-};
+});
 
 /* ------------------------------------------------------------------ comptabilité */
 function resTable(d) {
@@ -384,13 +384,13 @@ function mcPaie(d) {
     grid('g2', card('Décembre 2027 : vos variables', decB), card('Novembre 2027', `<ul class="kv"><li><span>Bulletins</span><span>7 bulletins publiés le 26/11</span></li><li><span>Net versé le 29/11</span><b>${eur(T.net)}</b></li><li><span>DSN de novembre</span><span>${dsn === 'dep' ? chip('Déposée ' + ftime(P.nov.at), 'ok s') : chip('Prête · dépôt avant le 15/12', 'info s')}</span></li><li class="tot"><span>Charges sociales prélevées le 15/12</span><b>${eur(T.urssaf + T.retraite + T.pas)}</b></li></ul>` + clair('Le 15 décembre, l’Urssaf, la caisse de retraite et la DGFiP (prélèvement à la source) prélèvent les montants déclarés dans la DSN de novembre.'))) +
     card('Bulletins de novembre 2027', bulTable(NB));
 }
-F.vars = fd => {
+F.vars = ecrit('transition.paie', fd => {
   const d = fd.get('d'), e = {};
   SEED.EMP.forEach(x => { e[x.id] = { prime: pc2(fd.get('p_' + x.id)), hs: parseFloat(String(fd.get('h_' + x.id) || '0').replace(',', '.')) || 0, abs: parseFloat(String(fd.get('a_' + x.id) || '0').replace(',', '.')) || 0 }; });
   S.paie[d].dec.vars = { e, note: (fd.get('note') || '').trim(), at: stamp(), by: S.per };
   notify('cab:' + d, PER[S.per].n + ' a envoyé les variables de paie de décembre', { v: 'dos', d, t: 'paie' }, 'paie');
   logA(d, 'a envoyé les variables de paie de décembre'); tick(2); toast('Variables envoyées à Sarah V.', 'ok'); render();
-};
+});
 
 /* ------------------------------------------------------------------ juridique */
 function mcJur(d) {
@@ -441,14 +441,14 @@ function mcLiaison(d) {
       col(card('Ce que le cabinet peut faire', `<ul class="ticks"><li>Voir ce que vous partagez, et rien d’autre.</li><li>Vous envoyer des demandes, des messages et des documents.</li><li>Préparer vos déclarations${D.kind === 'is' ? ' : la TVA n’est déposée qu’après votre accord' : ''}.</li></ul><ul class="ticks no"><li>Faire un paiement ou un virement.</li><li>Modifier vos factures émises.</li></ul>`),
         card('Historique', hist.length ? logList(hist) : `<p class="muted small">Espace relié le ${fd(L.since)}. Aucun changement depuis.</p>`)));
 }
-CH.shtog = el => {
+CH.shtog = ecrit('transition.req', el => {
   const d = PER[S.per].d, k = el.dataset.k, on = el.checked, lab = SHK.find(x => x[0] === k)[1];
   if (k === 'banque') { shareBank(d, on); toast(on ? 'Compte partagé en lecture seule' : 'Partage du compte arrêté', 'ok'); return render(); }
   S.L[d].sh[k] = on ? 1 : 0;
   S.lh.unshift({ d, by: S.per, at: stamp(), tx: (on ? 'Partage activé : ' : 'Partage arrêté : ') + lab.toLowerCase() });
   notify('cab:' + d, PER[S.per].n + (on ? ' partage désormais : ' : ' a arrêté le partage : ') + lab.toLowerCase(), { v: 'dos', d, t: 'syn' });
   logA(d, (on ? 'a activé le partage : ' : 'a arrêté le partage : ') + lab.toLowerCase()); tick(1); toast(on ? 'Partage activé' : 'Partage arrêté', 'ok'); render();
-};
+});
 
 /* ------------------------------------------------------------------ Piliqi de la société : accueil */
 function bncRecAll(d) { const r = Array(12).fill(0); S.B.filter(b => b.d === d && b.st === 'ok' && b.cat && CATS[b.cat][1] === 'rec').forEach(b => { r[+b.dt.slice(5, 7) - 1] += b.m; }); return r; }
@@ -493,7 +493,7 @@ function socVentes(d, r) {
   if (zs.length) h += card('Z de caisse de novembre (ventes aux particuliers)', table([{ h: 'Z', k: e => `<span class="mono">${esc(e.p)}</span>` }, { h: 'Période', k: e => esc(e.lib.replace('Z de caisse du ', '').replace(/ \(.*\)$/, '')) }, { h: 'Total TTC', c: 'num', k: e => eur(entryTotal(e)) }, { h: 'E-reporting', k: () => chip('Transmis', 'ok s') }], zs) + clair('Vos ventes aux particuliers ne donnent pas lieu à une facture électronique : Piliqi transmet leur total à l’administration (e-reporting), obligatoire depuis le 1er septembre 2027.'));
   return h;
 }
-A.newinv = () => {
+A.newinv = affichage(() => {
   const d = PER[S.per].d, cl = Object.entries(Object.assign({}, TI[d], S.ti[d] || {})).filter(([k]) => k[0] === 'C');
   openModal('Nouvelle facture', `<form data-f="newinv" id="f-inv"><div class="fgrid"><label class="fl wide"><span>Client</span><select name="t">${cl.map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join('')}</select></label>
     <label class="fl wide"><span>Désignation</span><input name="lib" required value="${d === '0427' ? 'Étagères murales sur mesure' : d === '0512' ? 'Séminaire de décembre : salle de réunion' : ''}"></label>
@@ -501,15 +501,15 @@ A.newinv = () => {
     <label class="fl"><span>Montant HT (€)</span><input name="ht" inputmode="decimal" required value="${d === '0427' ? '2 450,00' : '1 280,00'}" autocomplete="off"></label></div>
     <p class="muted small">${ic('bolt', 14)} Numéro ${nextInv(d)} attribué automatiquement · échéance à 30 jours · envoyée par la plateforme agréée (facture électronique obligatoire pour les PME depuis le 1er septembre 2027) · comptabilisée aussitôt chez votre cabinet.</p></form>`,
     btn('Annuler', 'mclose', {}, 'q') + `<button class="b p" type="submit" form="f-inv">${ic('send', 16)}Émettre la facture</button>`);
-};
-F.newinv = fd => {
+});
+F.newinv = ecrit('transition.e', fd => {
   const d = PER[S.per].d, t = fd.get('t'), N = INV_NAT[d][+fd.get('a')] || INV_NAT[d][0], a = N[0], r = N[2], ht = pc2(fd.get('ht'));
   if (ht <= 0) return toast('Indiquez le montant hors taxes.', 'warn');
   const tv = tvr(ht, r), num = nextInv(d), tacc = d === '0512' ? (r === 10 ? '445711' : '445712') : d === '0427' ? '445710' : (COLLA[r] || '445712');
   addEntry(d, 'VT', TODAY, num, tiLab(d, t) + ' · ' + (fd.get('lib') || '').trim(), [{ a: '411000', d: ht + tv, t, ech: addDays(TODAY, 30) }, { a, c: ht, r }].concat(tv ? [{ a: tacc, c: tv, r }] : []), Object.assign({ src: 'piliqi' }, N[3] ? { mg: N[3] } : {}));
   logA(d, 'a émis la facture ' + num + ' (' + tiLab(d, t) + ', ' + eur(ht + tv) + ') : envoyée par la plateforme agréée et comptabilisée automatiquement');
   tick(2); closeModal(); toast('Facture ' + num + ' émise : votre client la reçoit, et elle est déjà dans votre comptabilité', 'ok'); go({ v: 'ventes' });
-};
+});
 
 /* ------------------------------------------------------------------ achats */
 function socAchats(d) {

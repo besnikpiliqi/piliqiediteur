@@ -97,7 +97,7 @@ document.addEventListener('keydown', e => {
 
 /* ------------------------------------------------------------------ la recherche d'un tableau : nombre de résultats, message quand rien ne correspond */
 const rechercheAvantRefonte = I.fisearch;
-I.fisearch = el => {
+I.fisearch = affichage(el => {
   rechercheAvantRefonte(el);
   const ta = el.closest('.fi-ta'); if (!ta) return;
   const L = [...ta.querySelectorAll('tbody tr')], vus = L.filter(tr => !tr.hidden).length, q = el.value.trim();
@@ -108,8 +108,8 @@ I.fisearch = el => {
     if (!vide) { vide = document.createElement('div'); vide.className = 'rf-vide'; ta.querySelector('.tw')?.after(vide); }
     vide.innerHTML = `${hi('search', 20)}<span>Aucun résultat pour « ${esc(q)} ».</span><button type="button" class="fi-lk" data-a="rfeff">Effacer la recherche</button>`;
   } else if (vide) vide.remove();
-};
-A.rfeff = (ds, el) => { const ta = el.closest('.fi-ta'), inp = ta && ta.querySelector('[data-i="fisearch"]'); if (inp) { inp.value = ''; I.fisearch(inp); inp.focus(); } };
+});
+A.rfeff = affichage((ds, el) => { const ta = el.closest('.fi-ta'), inp = ta && ta.querySelector('[data-i="fisearch"]'); if (inp) { inp.value = ''; I.fisearch(inp); inp.focus(); } });
 
 /* ------------------------------------------------------------------ le clavier : « / » cherche, « N » crée, Échap ferme */
 const enSaisie = t => t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName));

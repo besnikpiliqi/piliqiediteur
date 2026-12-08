@@ -155,7 +155,7 @@ function autRafraichir(root) {
 }
 const autRacine = el => el.closest('[data-aut]');
 const autCases = (root, sel = '') => [...root.querySelectorAll('.aut-body input[data-c="autchk"]' + sel)];
-CH.autrole = el => {
+CH.autrole = affichage(el => {
   const root = autRacine(el), role = el.value; root.dataset.role = role;
   const resp = role === 'resp';
   root.querySelector('.aut-body').hidden = resp;
@@ -164,18 +164,18 @@ CH.autrole = el => {
   const modele = new Set(modeleDuRole(root.dataset.d, role));
   autCases(root).forEach(x => { x.checked = modele.has(x.dataset.p); x.closest('label').classList.toggle('aut-m', modele.has(x.dataset.p)); });
   autRafraichir(root);
-};
-CH.autchk = el => autRafraichir(autRacine(el));
-CH.autrow = el => { const root = autRacine(el); el.closest('tr').querySelectorAll('input[data-c="autchk"]').forEach(x => { x.checked = el.checked; }); autRafraichir(root); };
-A.autcol = (ds, el) => { const root = autRacine(el), xs = [...root.querySelectorAll(`tr[data-row]:not([hidden]) td[data-col="${ds.col}"] input[data-c="autchk"]`)], tout = xs.every(x => x.checked); xs.forEach(x => { x.checked = !tout; }); autRafraichir(root); };
-A.auttout = (ds, el) => { const root = autRacine(el); root.querySelectorAll('.aut-mx tr[data-row]:not([hidden]) input[data-c="autchk"]').forEach(x => { x.checked = ds.v === '1'; }); autRafraichir(root); };
-A.autmodele = (ds, el) => { const root = autRacine(el), modele = new Set(modeleDuRole(root.dataset.d, root.dataset.role)); autCases(root).forEach(x => { x.checked = modele.has(x.dataset.p); }); autRafraichir(root); };
-I.autq = el => {
+});
+CH.autchk = affichage(el => autRafraichir(autRacine(el)));
+CH.autrow = affichage(el => { const root = autRacine(el); el.closest('tr').querySelectorAll('input[data-c="autchk"]').forEach(x => { x.checked = el.checked; }); autRafraichir(root); });
+A.autcol = affichage((ds, el) => { const root = autRacine(el), xs = [...root.querySelectorAll(`tr[data-row]:not([hidden]) td[data-col="${ds.col}"] input[data-c="autchk"]`)], tout = xs.every(x => x.checked); xs.forEach(x => { x.checked = !tout; }); autRafraichir(root); });
+A.auttout = affichage((ds, el) => { const root = autRacine(el); root.querySelectorAll('.aut-mx tr[data-row]:not([hidden]) input[data-c="autchk"]').forEach(x => { x.checked = ds.v === '1'; }); autRafraichir(root); });
+A.autmodele = affichage((ds, el) => { const root = autRacine(el), modele = new Set(modeleDuRole(root.dataset.d, root.dataset.role)); autCases(root).forEach(x => { x.checked = modele.has(x.dataset.p); }); autRafraichir(root); });
+I.autq = affichage(el => {
   const root = autRacine(el), q = sansAccentsAut(el.value.trim());
   let n = 0;
   root.querySelectorAll('tr[data-row]').forEach(tr => { const vu = !q || tr.dataset.q.includes(q); tr.hidden = !vu; if (vu) n++; });
   root.querySelector('.aut-vide').hidden = n > 0;
-};
+});
 /* à l'ouverture d'une fenêtre qui porte le bloc */
 function autPreparer() { document.querySelectorAll('#modal [data-aut]').forEach(autRafraichir); }
 

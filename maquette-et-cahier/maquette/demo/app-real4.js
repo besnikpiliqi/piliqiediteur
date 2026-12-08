@@ -90,21 +90,21 @@ function pgTelecharger(d) {
   return fiPage('Télécharger les documents', h);
 }
 const dlRe = fn => el => { const E = etatDL(PER[S.per].d); fn(E, el); E.page = Math.max(1, E.page); render(); };
-CH.dldu = dlRe((E, el) => { E.du = el.value; E.page = 1; });
-CH.dlau = dlRe((E, el) => { E.au = el.value; E.page = 1; });
-CH.dltype = dlRe((E, el) => { E.types = el.checked ? [...new Set([...E.types, el.value])] : E.types.filter(x => x !== el.value); E.page = 1; });
-CH.dlorig = dlRe((E, el) => { E.orig = el.value; });
-CH.dlpm = dlRe((E, el) => { E.pm = el.checked; });
-CH.dlchst = dlRe((E, el) => { E.chst = el.value; });
-CH.dlsoc = dlRe((E, el) => { E.socCh = el.checked; });
-CH.dletab = dlRe((E, el) => { E.etabs = el.checked ? [...new Set([...E.etabs, el.value])] : E.etabs.filter(x => x !== el.value); E.page = 1; });
-CH.dlsel = dlRe((E, el) => { E.sel = el.checked ? [...new Set([...E.sel, el.value])] : E.sel.filter(x => x !== el.value); });
-CH.dlfmt = dlRe((E, el) => { E.fmt = el.value; });
-A.dlracc = ds => { const E = etatDL(PER[S.per].d); [E.du, E.au] = bornesDuRaccourci(ds.k); E.page = 1; render(); };
-A.dlpage = ds => { const E = etatDL(PER[S.per].d); E.page = Math.max(1, +ds.p); render(); };
-A.dltout = () => { const d = PER[S.per].d, E = etatDL(d); E.sel = documentsTrouves(d).map(x => x.k); render(); };
-A.dlrien = () => { etatDL(PER[S.per].d).sel = []; render(); };
-A.dlgo = () => {
+CH.dldu = affichage(dlRe((E, el) => { E.du = el.value; E.page = 1; }));
+CH.dlau = affichage(dlRe((E, el) => { E.au = el.value; E.page = 1; }));
+CH.dltype = affichage(dlRe((E, el) => { E.types = el.checked ? [...new Set([...E.types, el.value])] : E.types.filter(x => x !== el.value); E.page = 1; }));
+CH.dlorig = affichage(dlRe((E, el) => { E.orig = el.value; }));
+CH.dlpm = affichage(dlRe((E, el) => { E.pm = el.checked; }));
+CH.dlchst = affichage(dlRe((E, el) => { E.chst = el.value; }));
+CH.dlsoc = affichage(dlRe((E, el) => { E.socCh = el.checked; }));
+CH.dletab = affichage(dlRe((E, el) => { E.etabs = el.checked ? [...new Set([...E.etabs, el.value])] : E.etabs.filter(x => x !== el.value); E.page = 1; }));
+CH.dlsel = affichage(dlRe((E, el) => { E.sel = el.checked ? [...new Set([...E.sel, el.value])] : E.sel.filter(x => x !== el.value); }));
+CH.dlfmt = affichage(dlRe((E, el) => { E.fmt = el.value; }));
+A.dlracc = affichage(ds => { const E = etatDL(PER[S.per].d); [E.du, E.au] = bornesDuRaccourci(ds.k); E.page = 1; render(); });
+A.dlpage = affichage(ds => { const E = etatDL(PER[S.per].d); E.page = Math.max(1, +ds.p); render(); });
+A.dltout = affichage(() => { const d = PER[S.per].d, E = etatDL(d); E.sel = documentsTrouves(d).map(x => x.k); render(); });
+A.dlrien = affichage(() => { etatDL(PER[S.per].d).sel = []; render(); });
+A.dlgo = ecrit('transition.dlh', () => {
   const d = PER[S.per].d, E = etatDL(d), n = E.sel.filter(k => documentsTrouves(d).some(x => x.k === k)).length;
   if (!n) return fiRefuse('Choisissez au moins un document.');
   S.dlh = S.dlh || {}; S.dlh[d] = S.dlh[d] || [];
@@ -112,8 +112,8 @@ A.dlgo = () => {
   audit(d, 'Opérations', 'Documents téléchargés par période', { apres: { du: fd(E.du), au: fd(E.au), format: E.fmt === 'zip' ? 'PDF (ZIP)' : 'Récapitulatif (CSV)', documents: n } });
   notify(S.per, 'Votre téléchargement du ' + fd(E.du) + ' au ' + fd(E.au) + ' est prêt.', { v: 's', t: 'dl' });
   render(); fiNotify('Votre téléchargement se prépare : une notification vous préviendra quand il sera prêt.');
-};
-A.dlfich = () => fiNotify('Dans la maquette, aucun fichier n’est produit.', 'info');
+});
+A.dlfich = affichage(() => fiNotify('Dans la maquette, aucun fichier n’est produit.', 'info'));
 
 /* ------------------------------------------------------------------ Cabinet comptable (CabinetComptable, côté de la société) */
 /* le cabinet ne voit que les pièces comptables des établissements (onglet « Ventes et achats ») et les charges : ni clients, ni fournisseurs, ni produits, et il ne saisit rien dans un établissement */
@@ -122,7 +122,7 @@ const DL_CAB = ['Documents : télécharger les documents par période (ZIP ou CS
 const AIDE_TELECHARGEMENTS = 'Jamais accordé par défaut : vous seul le cochez. Votre cabinet n’y reçoit que les documents que ses autres autorisations lui laissent voir.';
 const TEXTE_JAMAIS = 'Votre cabinet ne voit que les pièces comptables de vos établissements : jamais vos clients, vos fournisseurs ni vos produits, ni la vente, la caisse, les comptes ou les réglages de la société.';
 const TEXTE_DE_LA_DECLARATION = 'Votre expert-comptable n’a pas encore d’espace PILIQI ? Déclarez-le par le SIREN de son cabinet : PILIQI crée un compte pour chaque personne que vous nommez, qui choisit son mot de passe par un lien valable 7 jours envoyé à son adresse professionnelle. Le jour où son cabinet ouvre son espace et est vérifié, il est relié à votre société avec les mêmes autorisations, et ces comptes se ferment.';
-const CABINETS_VERIFIES = [{ id: 'cabex', nom: NOM_CABINET, siren: '812345678', cp: '69002', ville: 'Lyon' }, { id: 'cab2', nom: 'ATLANTIQUE EXPERTISE COMPTABLE', siren: '794512036', cp: '44000', ville: 'Nantes' }, { id: 'cab3', nom: 'FIDUCIAIRE DES HALLES', siren: '532918470', cp: '75001', ville: 'Paris' }, { id: 'cab4', nom: 'COMPTA ANTILLES CONSEIL', siren: '488203915', cp: '97200', ville: 'Fort-de-France' }];
+const CABINETS_VERIFIES = [{ id: 'cabex', nom: NOM_CABINET, siren: '009900119', cp: '69002', ville: 'Lyon' }, { id: 'cab2', nom: 'ATLANTIQUE EXPERTISE COMPTABLE', siren: '794512036', cp: '44000', ville: 'Nantes' }, { id: 'cab3', nom: 'FIDUCIAIRE DES HALLES', siren: '532918470', cp: '75001', ville: 'Paris' }, { id: 'cab4', nom: 'COMPTA ANTILLES CONSEIL', siren: '488203915', cp: '97200', ville: 'Fort-de-France' }];
 function autorisationsCab(d) { S.Lauth = S.Lauth || {}; if (!S.Lauth[d]) S.Lauth[d] = { portee: 'tous', etabs: [], cons: CONSULTATIONS_CAB.slice(), achats: [], dl: [] }; return S.Lauth[d]; }
 function demandesEnvoyees(d) { return ((S.demCab || {})[d] || []).filter(x => x.st === 'envoyee'); }
 function pgSocCabinet(d) {
@@ -133,7 +133,7 @@ function pgSocCabinet(d) {
       ${Au.portee === 'selection' ? fx.cbl('etabs', 'Établissements choisis', etabsVus(d).map(m => [m[0], m[1]]), { vals: Au.etabs, cols: 2 }) + fHelp('Votre cabinet ne voit pas les pièces d’un établissement non coché. Les mêmes autorisations valent dans chaque établissement coché.') : ''}
       ${fx.cbl('cons', 'Consulter', CONSULTATIONS_CAB.map(x => [x, x]), { vals: Au.cons, cols: 2 })}${fx.cbl('dl', 'Téléchargement des documents par période', DL_CAB.map(x => [x, x]), { vals: Au.dl })}${fHelp(AIDE_TELECHARGEMENTS)}<p class="pg-mt">${TEXTE_JAMAIS}</p></form>`;
     const qui = Object.values(PER).filter(x => x.sp === 'cab').map(x => x.n);
-    h += fiSec(`${hi('briefcase', 24)} Votre cabinet : ${NOM_CABINET}`, `<p>SIREN 812345678 · Lyon · inscrit à l’Ordre sous le n° 14-0042871</p><p>Lié depuis le ${fd(L.since)}.</p><p>Ont accès à votre société : ${esc(qui.join(', ').replace(/\.?$/, '.'))}</p><div class="pg-mt">${form}</div><div class="pg-btns pg-mt">${ro ? '' : fiBtn('Enregistrer', '', {}, { submit: 1, form: 'f-cabauth' }) + fiBtn('Mettre fin au lien', 'cabfin', {}, { c: 'danger', icon: 'unlink' })}</div>`);
+    h += fiSec(`${hi('briefcase', 24)} Votre cabinet : ${NOM_CABINET}`, `<p>SIREN 009900119 · Lyon · inscrit à l’Ordre sous le n° 14-0042871</p><p>Lié depuis le ${fd(L.since)}.</p><p>Ont accès à votre société : ${esc(qui.join(', ').replace(/\.?$/, '.'))}</p><div class="pg-mt">${form}</div><div class="pg-btns pg-mt">${ro ? '' : fiBtn('Enregistrer', '', {}, { submit: 1, form: 'f-cabauth' }) + fiBtn('Mettre fin au lien', 'cabfin', {}, { c: 'danger', icon: 'unlink' })}</div>`);
   }
   const dem = demandesEnvoyees(d);
   if (dem.length) h += fiSec(`${hi('inbox', 24)} Demandes en cours`, dem.map(x => `<div class="pg-ligne"><p>Votre demande à ${esc(x.nom)} · SIREN ${esc(x.siren)} · envoyée le ${fd(x.at)}, expire le ${fd(addDays(x.at, 7))}</p>${ro ? '' : fiBtn('Retirer', 'cabretire', { id: x.id }, { sz: 'sm', c: 'danger' })}</div>`).join(''));
@@ -143,8 +143,8 @@ function pgSocCabinet(d) {
   h += fiSec(`${hi('magnify', 24)} Désigner votre cabinet`, `<span class="fi-in pg-recherche"><input type="search" value="${esc(q)}" placeholder="SIREN ou nom du cabinet" data-c="cabq" aria-label="SIREN ou nom du cabinet"></span>${res.map(c => `<div class="pg-ligne"><p>${esc(c.nom)} · SIREN ${esc(c.siren)} · ${esc(c.cp)} ${esc(c.ville)}</p>${ro || (lie && c.id === 'cabex') ? '' : fiBtn('Demander le lien', 'cabdem', { id: c.id }, { sz: 'sm' })}</div>`).join('')}<p class="pg-mt6">Votre expert-comptable n’est pas encore sur PILIQI ?</p><div class="pg-mt">${ro ? '' : fiBtn('L’inviter à créer son espace', 'cabinv', {}, { c: 'gray' })}</div>`, { d: 'Cherchez un cabinet d’expertise comptable vérifié par son SIREN ou par son nom.' });
   return fiPage('Cabinet comptable', h);
 }
-CH.cabq = el => { S.cabq = S.cabq || {}; S.cabq[PER[S.per].d] = el.value; render(); const i = document.querySelector('[data-c="cabq"]'); if (i) { i.focus(); i.setSelectionRange(i.value.length, i.value.length); } };
-F.cabauth = f => {
+CH.cabq = affichage(el => { S.cabq = S.cabq || {}; S.cabq[PER[S.per].d] = el.value; render(); const i = document.querySelector('[data-c="cabq"]'); if (i) { i.focus(); i.setSelectionRange(i.value.length, i.value.length); } });
+F.cabauth = ecrit('transition.lauth', f => {
   const d = PER[S.per].d, Au = autorisationsCab(d), av = JSON.stringify(Au);
   const portee = fval(f, 'portee') || 'tous', etabs = fall(f, 'etabs');
   if (portee === 'selection' && !etabs.length) return fiRefuse('Cochez au moins un établissement.');
@@ -152,38 +152,38 @@ F.cabauth = f => {
   if (S.cabDraft) delete S.cabDraft[d];
   if (JSON.stringify(Au) !== av) audit(d, 'Accès', 'Autorisations du cabinet lié modifiées', { objet: 'Lien avec un cabinet ou déclaration de l’expert-comptable', avant: JSON.parse(av), apres: clone(Au) });
   render(); fiNotify('Les autorisations de votre cabinet sont enregistrées.');
-};
+});
 /* le choix « Tous les établissements / une sélection » redessine le formulaire, comme le champ live() de Filament : le brouillon garde les cases déjà touchées */
-CH.cabportee = el => { const f = new FormData(el.form), d = PER[S.per].d; S.cabDraft = S.cabDraft || {}; S.cabDraft[d] = { portee: el.value, etabs: fall(f, 'etabs'), cons: fall(f, 'cons'), achats: [], dl: fall(f, 'dl') }; render(); };
-A.cabfin = () => fiConfirm({ f: 'cabfin', h: 'Mettre fin au lien', icon: 'h-unlink', ic: 'danger', sc: 'danger', submit: 'Confirmer', body: '<p class="fi-desc">L’accès de votre cabinet à votre société s’arrête aussitôt ; il en est prévenu.</p>' });
-F.cabfin = () => {
+CH.cabportee = affichage(el => { const f = new FormData(el.form), d = PER[S.per].d; S.cabDraft = S.cabDraft || {}; S.cabDraft[d] = { portee: el.value, etabs: fall(f, 'etabs'), cons: fall(f, 'cons'), achats: [], dl: fall(f, 'dl') }; render(); });
+A.cabfin = affichage(() => fiConfirm({ f: 'cabfin', h: 'Mettre fin au lien', icon: 'h-unlink', ic: 'danger', sc: 'danger', submit: 'Confirmer', body: '<p class="fi-desc">L’accès de votre cabinet à votre société s’arrête aussitôt ; il en est prévenu.</p>' }));
+F.cabfin = ecrit('transition.l', () => {
   const d = PER[S.per].d;
   S.L[d].st = 'autonome';
   audit(d, 'Accès', 'Fin du lien avec le cabinet', { objet: 'Lien avec un cabinet ou déclaration de l’expert-comptable', avant: { cabinet: NOM_CABINET } });
   notify('cab:' + d, rsoc(d) + ' a mis fin au lien avec votre cabinet.', { v: 'home' });
   closeModal(); render(); fiNotify('Le lien avec votre cabinet a pris fin.');
-};
-A.cabdem = ds => {
+});
+A.cabdem = affichage(ds => {
   const c = CABINETS_VERIFIES.find(x => x.id === ds.id); if (!c) return;
   fiConfirm({ f: 'cabdem', h: 'Demander le lien', icon: 'h-send', submit: 'Confirmer', hid: { id: c.id }, body: `<p class="fi-desc">Le propriétaire de ce cabinet reçoit votre demande et y répond dans les 7 jours ; tant qu’il ne l’a pas acceptée, il n’a aucun accès à votre société.${S.L[PER[S.per].d].st === 'liee' ? ' S’il l’accepte, le lien avec votre cabinet actuel prendra fin.' : ''}</p>` });
-};
-F.cabdem = f => {
+});
+F.cabdem = ecrit('transition.dem_cab', f => {
   const d = PER[S.per].d, c = CABINETS_VERIFIES.find(x => x.id === fval(f, 'id'));
   S.demCab = S.demCab || {}; S.demCab[d] = S.demCab[d] || [];
   if (S.demCab[d].some(x => x.cid === c.id && x.st === 'envoyee')) { closeModal(); return fiRefuse('Une demande à ce cabinet attend déjà sa réponse.'); }
   S.demCab[d].push({ id: uid('dc'), cid: c.id, nom: c.nom, siren: c.siren, at: TODAY, st: 'envoyee' });
   audit(d, 'Accès', 'Demande de lien envoyée à un cabinet', { apres: { cabinet: c.nom, siren: c.siren } });
   closeModal(); render(); fiNotify('Votre demande est envoyée : le cabinet a 7 jours pour l’accepter.');
-};
-A.cabretire = ds => fiConfirm({ f: 'cabretire', h: 'Retirer', icon: 'h-x', ic: 'danger', sc: 'danger', submit: 'Confirmer', hid: { id: ds.id }, body: '<p class="fi-desc">Votre demande ne vaudra plus.</p>' });
-F.cabretire = f => { const d = PER[S.per].d, x = (S.demCab[d] || []).find(y => y.id === fval(f, 'id')); if (x) { x.st = 'retiree'; audit(d, 'Accès', 'Demande de lien retirée', { avant: { cabinet: x.nom } }); } closeModal(); render(); fiNotify('Votre demande est retirée.'); };
-A.cabinv = () => fiModal({ f: 'cabinv', h: 'L’inviter à créer son espace', submit: 'Envoyer', body: `<p class="fi-desc">Un e-mail l’invite à inscrire son cabinet : le type « Cabinet d’expertise comptable » est définitif, et son cabinet sera vérifié (code d’activité 69.20Z, inscription à l’Ordre) avant tout lien.</p>${fx.text('email', 'Son adresse e-mail', { type: 'email', req: 1, max: 255 })}` });
-F.cabinv = f => { const e = fval(f, 'email').toLowerCase(); if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e)) return fiRefuse('Saisissez une adresse e-mail valide.'); audit(PER[S.per].d, 'Accès', 'Invitation de l’expert-comptable à créer son espace'); closeModal(); fiNotify('L’invitation est envoyée.'); };
-A.cabdecl = () => {
+});
+A.cabretire = affichage(ds => fiConfirm({ f: 'cabretire', h: 'Retirer', icon: 'h-x', ic: 'danger', sc: 'danger', submit: 'Confirmer', hid: { id: ds.id }, body: '<p class="fi-desc">Votre demande ne vaudra plus.</p>' }));
+F.cabretire = ecrit('transition.dem_cab', f => { const d = PER[S.per].d, x = (S.demCab[d] || []).find(y => y.id === fval(f, 'id')); if (x) { x.st = 'retiree'; audit(d, 'Accès', 'Demande de lien retirée', { avant: { cabinet: x.nom } }); } closeModal(); render(); fiNotify('Votre demande est retirée.'); });
+A.cabinv = affichage(() => fiModal({ f: 'cabinv', h: 'L’inviter à créer son espace', submit: 'Envoyer', body: `<p class="fi-desc">Un e-mail l’invite à inscrire son cabinet : le type « Cabinet d’expertise comptable » est définitif, et son cabinet sera vérifié (code d’activité 69.20Z, inscription à l’Ordre) avant tout lien.</p>${fx.text('email', 'Son adresse e-mail', { type: 'email', req: 1, max: 255 })}` }));
+F.cabinv = ecrit('transition.aud', f => { const e = fval(f, 'email').toLowerCase(); if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e)) return fiRefuse('Saisissez une adresse e-mail valide.'); audit(PER[S.per].d, 'Accès', 'Invitation de l’expert-comptable à créer son espace'); closeModal(); fiNotify('L’invitation est envoyée.'); });
+A.cabdecl = affichage(() => {
   const d = PER[S.per].d, lie = S.L[d].st === 'liee';
   fiModal({ f: 'cabdecl', h: 'Déclarer votre expert-comptable', w: 'w3', submit: 'Déclarer', body: `<p class="fi-desc">${TEXTE_DE_LA_DECLARATION}</p>${fx.text('siren', 'SIREN de son cabinet', { req: 1, max: 9, mode: 'numeric' })}${fx.text('name', 'Nom de la personne', { req: 1, max: 255 })}${fx.text('email', 'Son adresse e-mail professionnelle', { type: 'email', req: 1, max: 255, help: 'Le lien part à cette adresse. La personne qui le suit voit les pièces comptables de vos établissements, selon les autorisations ci-dessous.' })}${fx.text('email2', 'Confirmez cette adresse', { type: 'email', req: 1, max: 255 })}${fx.cbl('cons', 'Consulter', CONSULTATIONS_CAB.map(x => [x, x]), { vals: CONSULTATIONS_CAB, cols: 2 })}${fx.cbl('dl', 'Téléchargement des documents par période', DL_CAB.map(x => [x, x]))}${fHelp(AIDE_TELECHARGEMENTS)}${lie ? fx.chk('remplacer', 'Ce cabinet remplacera ' + NOM_CABINET + ', votre cabinet lié : le lien prendra fin.') : ''}${fx.text('mdp', 'Votre mot de passe', { type: 'password', req: 1 })}` });
-};
-F.cabdecl = f => {
+});
+F.cabdecl = affichage(f => {
   const d = PER[S.per].d, siren = fval(f, 'siren').replace(/\s/g, '');
   if (!/^\d{9}$/.test(siren)) return fiRefuse('Le SIREN compte 9 chiffres.');
   if (CABINETS_VERIFIES.some(c => c.siren === siren)) return fiRefuse('Ce cabinet est déjà vérifié sur PILIQI : désignez-le dans « Désigner votre cabinet ».');
@@ -192,7 +192,7 @@ F.cabdecl = f => {
   if (S.L[d].st === 'liee' && !f.get('remplacer')) return fiRefuse('Cochez la case qui confirme le remplacement de votre cabinet lié.');
   if (!fval(f, 'mdp')) return fiRefuse('Saisissez votre mot de passe.');
   return fiRefuse('Le répertoire Sirene de la maquette ne connaît pas ce SIREN comme celui d’un cabinet d’expertise comptable (69.20Z).', 'warning');
-};
+});
 
 /* ------------------------------------------------------------------ Comptes (MembreResource) */
 const AUTS_VENDEUR = MODELE_AUT.vend.map(k => AUT[k]);
@@ -260,9 +260,9 @@ function pgComptes(d) {
   if (prop) cols.push({ h: 'À surveiller', k: m => { const s = signaux(m); return s.length ? s.map(x => fiBadge(x, 'warning')).join(' ') : '<span class="ph">—</span>'; } });
   return fiPage('Comptes', filtres + fiTable({ cols, rows, search: 1, id: 'liste-des-comptes', ra: m => fiLink('Fiche', 'go', { r: JSON.stringify({ v: 'soc', t: 'roles', x: m.id }) }, { icon: 'eye' }), empty: 'Aucun compte', per: 25 }), { acts });
 }
-CH.memfr = el => { S.memf = S.memf || {}; S.memf[S.per] = Object.assign(S.memf[S.per] || {}, { role: el.value }); render(); };
-CH.memfs = el => { S.memf = S.memf || {}; S.memf[S.per] = Object.assign(S.memf[S.per] || {}, { st: el.value }); render(); };
-CH.memfm = el => { S.memf = S.memf || {}; S.memf[S.per] = Object.assign(S.memf[S.per] || {}, { mdp: el.checked }); render(); };
+CH.memfr = affichage(el => { S.memf = S.memf || {}; S.memf[S.per] = Object.assign(S.memf[S.per] || {}, { role: el.value }); render(); });
+CH.memfs = affichage(el => { S.memf = S.memf || {}; S.memf[S.per] = Object.assign(S.memf[S.per] || {}, { st: el.value }); render(); });
+CH.memfm = affichage(el => { S.memf = S.memf || {}; S.memf[S.per] = Object.assign(S.memf[S.per] || {}, { mdp: el.checked }); render(); });
 function pgMembre(d, r) {
   const m = membres(d).find(x => x.id === r.x), prop = estProprietaire(), lui = m && m.per === S.per;
   if (!m || !membresVisibles(d).includes(m)) return fi403();
@@ -289,24 +289,24 @@ function pgMembre(d, r) {
 }
 const leMembre = id => membres(PER[S.per].d).find(x => x.id === id);
 const geste = (cat, action, m, o = {}) => audit(PER[S.per].d, cat, action, Object.assign({ objet: 'Compte : ' + m.n }, o));
-A.nomgarde = ds => { const m = leMembre(ds.id); fiConfirm({ f: 'nomgarde', h: 'Garder la nomination', icon: 'h-check', hid: { id: m.id }, body: `<p class="fi-desc">${esc(m.nomPar)} l’a nommé responsable. En la gardant, vous ne pourrez plus l’annuler en un clic : pour lui retirer ce rôle, vous changerez son rôle comme pour tout responsable.</p>` }); };
-F.nomgarde = f => { const m = leMembre(fval(f, 'id')); m.nomGardee = true; geste('Accès', 'Nomination d’un responsable gardée', m); closeModal(); render(); fiNotify('La nomination est gardée.'); };
-A.nomannule = ds => fiConfirm({ f: 'nomannule', h: 'Annuler la nomination', icon: 'h-x', ic: 'danger', sc: 'danger', hid: { id: ds.id }, body: '<p class="fi-desc">Le rôle de responsable disparaît : la personne retrouve son rôle d’avant, ou, si la nomination avait créé son compte, perd son accès. Aucun document n’est touché.</p>' });
-F.nomannule = f => { const m = leMembre(fval(f, 'id')); geste('Accès', 'Nomination d’un responsable annulée', m, { avant: { role: 'Responsable' }, apres: { role: 'Vendeur' } }); m.rm = 'vend'; m.auts = AUTS_VENDEUR.slice(); delete m.nomPar; closeModal(); render(); fiNotify('La nomination est annulée.'); };
-A.memrole = ds => { const m = leMembre(ds.id); fiModal({ f: 'memrole', h: 'Rôle dans son établissement', w: 'w4', hid: { id: m.id }, body: `<p class="fi-desc">Son établissement ne change pas : ${esc(etabLab(PER[S.per].d, m.mg))}.</p>${autorisationsDuCompte(PER[S.per].d, { roles: ['vend', 'obs', 'resp'], role: m.rm, vals: m.auts || [] })}` }); autPreparer(); };
-F.memrole = f => { const m = leMembre(fval(f, 'id')), av = { role: ROLES_ETAB[m.rm] }; const avant = m.auts || []; m.rm = fval(f, 'rm') || m.rm; m.auts = autsSaisies(f, m.rm, avant); geste('Accès', 'Rôle et autorisations dans l’établissement modifiés', m, { portee: m.mg, avant: av, apres: { role: ROLES_ETAB[m.rm], autorisations: m.auts.length } }); closeModal(); render(); fiNotify('Son rôle est enregistré.'); };
-A.memchg = ds => { const m = leMembre(ds.id), d = PER[S.per].d; fiModal({ f: 'memchg', h: 'Changer de rôle', hid: { id: m.id }, body: `<p class="fi-desc">Le compte garde son identifiant et son historique ; seuls son rôle et ses autorisations changent. Un administrateur ne garde aucune affectation de membre ; ses ventes passées restent à son nom.</p>${fx.sel('role', 'Nouveau rôle', m.role === 'admin' ? [['membre', 'Membre']] : [['admin', 'Administrateur']], { req: 1 })}${m.role === 'admin' ? fx.sel('mg', 'Son établissement, définitif', etabsVus(d).map(x => [x[0], x[1]]), { req: 1, help: 'Choisi une fois pour toutes, parmi les établissements ouverts : un compte de membre ne change jamais d’établissement.' }) : ''}${fx.radio('la', 'La personne est-elle là ?', [['present', 'Oui : elle choisit son mot de passe maintenant'], ['absent', 'Non : elle le choisira à sa prochaine connexion']], { val: 'absent' })}` }); };
-F.memchg = f => { const m = leMembre(fval(f, 'id')), av = ROLE_SOC[m.role][0]; if (m.role === 'admin') { m.role = 'membre'; m.mg = fval(f, 'mg'); m.rm = 'vend'; m.auts = AUTS_VENDEUR.slice(); delete m.portee; delete m.soc; } else { m.role = 'admin'; m.portee = 'tous'; m.soc = []; delete m.mg; delete m.rm; } geste('Accès', 'Changement de rôle', m, { avant: { role: av }, apres: { role: ROLE_SOC[m.role][0] } }); closeModal(); render(); fiNotify('Son rôle est changé.'); };
+A.nomgarde = affichage(ds => { const m = leMembre(ds.id); fiConfirm({ f: 'nomgarde', h: 'Garder la nomination', icon: 'h-check', hid: { id: m.id }, body: `<p class="fi-desc">${esc(m.nomPar)} l’a nommé responsable. En la gardant, vous ne pourrez plus l’annuler en un clic : pour lui retirer ce rôle, vous changerez son rôle comme pour tout responsable.</p>` }); });
+F.nomgarde = ecrit('transition.mem', f => { const m = leMembre(fval(f, 'id')); m.nomGardee = true; geste('Accès', 'Nomination d’un responsable gardée', m); closeModal(); render(); fiNotify('La nomination est gardée.'); });
+A.nomannule = affichage(ds => fiConfirm({ f: 'nomannule', h: 'Annuler la nomination', icon: 'h-x', ic: 'danger', sc: 'danger', hid: { id: ds.id }, body: '<p class="fi-desc">Le rôle de responsable disparaît : la personne retrouve son rôle d’avant, ou, si la nomination avait créé son compte, perd son accès. Aucun document n’est touché.</p>' }));
+F.nomannule = ecrit('transition.mem', f => { const m = leMembre(fval(f, 'id')); geste('Accès', 'Nomination d’un responsable annulée', m, { avant: { role: 'Responsable' }, apres: { role: 'Vendeur' } }); m.rm = 'vend'; m.auts = AUTS_VENDEUR.slice(); delete m.nomPar; closeModal(); render(); fiNotify('La nomination est annulée.'); });
+A.memrole = affichage(ds => { const m = leMembre(ds.id); fiModal({ f: 'memrole', h: 'Rôle dans son établissement', w: 'w4', hid: { id: m.id }, body: `<p class="fi-desc">Son établissement ne change pas : ${esc(etabLab(PER[S.per].d, m.mg))}.</p>${autorisationsDuCompte(PER[S.per].d, { roles: ['vend', 'obs', 'resp'], role: m.rm, vals: m.auts || [] })}` }); autPreparer(); });
+F.memrole = ecrit('transition.mem', f => { const m = leMembre(fval(f, 'id')), av = { role: ROLES_ETAB[m.rm] }; const avant = m.auts || []; m.rm = fval(f, 'rm') || m.rm; m.auts = autsSaisies(f, m.rm, avant); geste('Accès', 'Rôle et autorisations dans l’établissement modifiés', m, { portee: m.mg, avant: av, apres: { role: ROLES_ETAB[m.rm], autorisations: m.auts.length } }); closeModal(); render(); fiNotify('Son rôle est enregistré.'); });
+A.memchg = affichage(ds => { const m = leMembre(ds.id), d = PER[S.per].d; fiModal({ f: 'memchg', h: 'Changer de rôle', hid: { id: m.id }, body: `<p class="fi-desc">Le compte garde son identifiant et son historique ; seuls son rôle et ses autorisations changent. Un administrateur ne garde aucune affectation de membre ; ses ventes passées restent à son nom.</p>${fx.sel('role', 'Nouveau rôle', m.role === 'admin' ? [['membre', 'Membre']] : [['admin', 'Administrateur']], { req: 1 })}${m.role === 'admin' ? fx.sel('mg', 'Son établissement, définitif', etabsVus(d).map(x => [x[0], x[1]]), { req: 1, help: 'Choisi une fois pour toutes, parmi les établissements ouverts : un compte de membre ne change jamais d’établissement.' }) : ''}${fx.radio('la', 'La personne est-elle là ?', [['present', 'Oui : elle choisit son mot de passe maintenant'], ['absent', 'Non : elle le choisira à sa prochaine connexion']], { val: 'absent' })}` }); });
+F.memchg = ecrit('transition.mem', f => { const m = leMembre(fval(f, 'id')), av = ROLE_SOC[m.role][0]; if (m.role === 'admin') { m.role = 'membre'; m.mg = fval(f, 'mg'); m.rm = 'vend'; m.auts = AUTS_VENDEUR.slice(); delete m.portee; delete m.soc; } else { m.role = 'admin'; m.portee = 'tous'; m.soc = []; delete m.mg; delete m.rm; } geste('Accès', 'Changement de rôle', m, { avant: { role: av }, apres: { role: ROLE_SOC[m.role][0] } }); closeModal(); render(); fiNotify('Son rôle est changé.'); });
 function champsAdmin(d, m) { const P = m ? m.portee : 'tous'; return fx.radio('acces', 'Accès', [['tous', 'Tous les établissements, présents et futurs'], ['selection', 'Une sélection d’établissements']], { val: P === 'tous' ? 'tous' : 'selection', req: 1 }) + fx.cbl('etabs', 'Établissements de sa sélection', etabsVus(d).map(x => [x[0], x[1]]), { vals: P === 'tous' ? [] : P, cols: 2 }) + fx.cbl('soc', 'Autorisations de société', Object.entries(AUTS_SOCIETE), { vals: m ? m.soc : [] }) + `<div class="fi-fld full"><span class="lb" style="font-size:14px;font-weight:500">Autorisations dans ses établissements</span></div>` + autorisationsDuCompte(d, { role: 'admin', vals: m && m.auts ? m.auts : null, aide: 'Le modèle de l’administrateur les a précochées : toutes, sauf les paramètres de l’établissement, la vente et celles que vous seul cochez. Elles valent dans chaque établissement de sa portée.', aideVente: 'Jamais précochées pour un administrateur : sans elles, il n’a pas de caisse personnelle.' }); }
-A.admmod = ds => { const m = leMembre(ds.id); fiModal({ f: 'admmod', h: 'Modifier sa portée et ses autorisations', w: 'w4', hid: { id: m.id }, body: champsAdmin(PER[S.per].d, m) }); autPreparer(); };
-F.admmod = f => { const m = leMembre(fval(f, 'id')), acc = fval(f, 'acces'), etabs = fall(f, 'etabs'); if (acc === 'selection' && !etabs.length) return fiRefuse('Choisissez au moins un établissement.'); const av = { portee: m.portee, soc: (m.soc || []).length }; m.portee = acc === 'tous' ? 'tous' : etabs; m.soc = fall(f, 'soc'); m.auts = autsSaisies(f, 'admin', m.auts); geste('Accès', 'Portée et autorisations d’un administrateur modifiées', m, { avant: av, apres: { portee: m.portee, soc: m.soc.length } }); closeModal(); render(); fiNotify('Sa portée et ses autorisations sont enregistrées.'); };
-A.proptr = ds => { const m = leMembre(ds.id); fiModal({ f: 'proptr', h: 'Transmettre la propriété', hid: { id: m.id }, submit: 'Transmettre', body: `<p class="fi-desc">Un lien, valable 24 heures, part à l’adresse que ${esc(m.n)} a renseignée dans son profil : la propriété ne passera que quand il l’aura suivi, connecté à son compte, et vous pourrez annuler d’ici là. Il deviendra alors le propriétaire de la société, avec son adresse pour adresse de connexion ; vous deviendrez administrateur, avec toutes les autorisations d’établissement sauf celles de vente et toutes celles de la société.</p>${fx.text('mdp', 'Votre mot de passe', { type: 'password', req: 1 })}` }); };
-F.proptr = f => { const m = leMembre(fval(f, 'id')); if (!fval(f, 'mdp')) return fiRefuse('Saisissez votre mot de passe.'); if (!m.email) return fiRefuse('Cet administrateur n’a pas encore renseigné son adresse e-mail dans son profil.'); m.transmission = addDays(TODAY, 1); geste('Accès', 'Transmission de la propriété demandée', m); closeModal(); render(); fiNotify('Un lien a été envoyé à l’adresse de cet administrateur : la propriété ne passera que quand il l’aura suivi.'); };
-A.memreint = ds => fiConfirm({ f: 'memreint', h: 'Réintégrer', icon: 'h-check', hid: { id: ds.id }, body: '<p class="fi-desc">Le compte retrouve son rôle et son établissement, avec son identifiant et son historique.</p>' });
-F.memreint = f => { const m = leMembre(fval(f, 'id')); m.st = 'actif'; geste('Accès', 'Compte réintégré', m, { avant: { statut: 'Retiré' }, apres: { statut: 'Actif' } }); closeModal(); render(); fiNotify('Le compte est réintégré : la personne se connecte avec son identifiant et son mot de passe.'); };
+A.admmod = affichage(ds => { const m = leMembre(ds.id); fiModal({ f: 'admmod', h: 'Modifier sa portée et ses autorisations', w: 'w4', hid: { id: m.id }, body: champsAdmin(PER[S.per].d, m) }); autPreparer(); });
+F.admmod = ecrit('transition.mem', f => { const m = leMembre(fval(f, 'id')), acc = fval(f, 'acces'), etabs = fall(f, 'etabs'); if (acc === 'selection' && !etabs.length) return fiRefuse('Choisissez au moins un établissement.'); const av = { portee: m.portee, soc: (m.soc || []).length }; m.portee = acc === 'tous' ? 'tous' : etabs; m.soc = fall(f, 'soc'); m.auts = autsSaisies(f, 'admin', m.auts); geste('Accès', 'Portée et autorisations d’un administrateur modifiées', m, { avant: av, apres: { portee: m.portee, soc: m.soc.length } }); closeModal(); render(); fiNotify('Sa portée et ses autorisations sont enregistrées.'); });
+A.proptr = affichage(ds => { const m = leMembre(ds.id); fiModal({ f: 'proptr', h: 'Transmettre la propriété', hid: { id: m.id }, submit: 'Transmettre', body: `<p class="fi-desc">Un lien, valable 24 heures, part à l’adresse que ${esc(m.n)} a renseignée dans son profil : la propriété ne passera que quand il l’aura suivi, connecté à son compte, et vous pourrez annuler d’ici là. Il deviendra alors le propriétaire de la société, avec son adresse pour adresse de connexion ; vous deviendrez administrateur, avec toutes les autorisations d’établissement sauf celles de vente et toutes celles de la société.</p>${fx.text('mdp', 'Votre mot de passe', { type: 'password', req: 1 })}` }); });
+F.proptr = ecrit('transition.mem', f => { const m = leMembre(fval(f, 'id')); if (!fval(f, 'mdp')) return fiRefuse('Saisissez votre mot de passe.'); if (!m.email) return fiRefuse('Cet administrateur n’a pas encore renseigné son adresse e-mail dans son profil.'); m.transmission = addDays(TODAY, 1); geste('Accès', 'Transmission de la propriété demandée', m); closeModal(); render(); fiNotify('Un lien a été envoyé à l’adresse de cet administrateur : la propriété ne passera que quand il l’aura suivi.'); });
+A.memreint = affichage(ds => fiConfirm({ f: 'memreint', h: 'Réintégrer', icon: 'h-check', hid: { id: ds.id }, body: '<p class="fi-desc">Le compte retrouve son rôle et son établissement, avec son identifiant et son historique.</p>' }));
+F.memreint = ecrit('transition.mem', f => { const m = leMembre(fval(f, 'id')); m.st = 'actif'; geste('Accès', 'Compte réintégré', m, { avant: { statut: 'Retiré' }, apres: { statut: 'Actif' } }); closeModal(); render(); fiNotify('Le compte est réintégré : la personne se connecte avec son identifiant et son mot de passe.'); });
 const AIDE_DU_MOT_DE_PASSE = 'Au moins 8 caractères ; ni son identifiant, ni un seul caractère répété, ni une suite de chiffres.';
-A.memacces = ds => { const m = leMembre(ds.id); fiModal({ f: 'memacces', h: 'Redonner l’accès', hid: { id: m.id }, submit: 'Redonner l’accès', body: `<p class="fi-desc">Toutes ses sessions se ferment. À sa prochaine connexion, la personne verra que son accès a été redonné, par vous, en sa présence, en son absence ou par un lien.</p>${fx.radio('la', 'La personne est-elle là ?', [['present', 'La personne est là : elle tape elle-même son nouveau mot de passe'], ['absent', 'Elle est absente : son mot de passe redevient son identifiant']], { val: 'absent', req: 1 })}${fx.text('mdp1', 'Son nouveau mot de passe, tapé par elle', { type: 'password', help: AIDE_DU_MOT_DE_PASSE })}${fx.text('mdp2', 'Qu’elle le tape une seconde fois', { type: 'password' })}` }); };
-F.memacces = f => {
+A.memacces = affichage(ds => { const m = leMembre(ds.id); fiModal({ f: 'memacces', h: 'Redonner l’accès', hid: { id: m.id }, submit: 'Redonner l’accès', body: `<p class="fi-desc">Toutes ses sessions se ferment. À sa prochaine connexion, la personne verra que son accès a été redonné, par vous, en sa présence, en son absence ou par un lien.</p>${fx.radio('la', 'La personne est-elle là ?', [['present', 'La personne est là : elle tape elle-même son nouveau mot de passe'], ['absent', 'Elle est absente : son mot de passe redevient son identifiant']], { val: 'absent', req: 1 })}${fx.text('mdp1', 'Son nouveau mot de passe, tapé par elle', { type: 'password', help: AIDE_DU_MOT_DE_PASSE })}${fx.text('mdp2', 'Qu’elle le tape une seconde fois', { type: 'password' })}` }); });
+F.memacces = ecrit('transition.mem', f => {
   const m = leMembre(fval(f, 'id')), la = fval(f, 'la') || 'absent';
   if (la === 'present') { const p = fval(f, 'mdp1'); if (p.length < 8 || p.includes(m.ident) || /^(.)\1*$/.test(p) || /^\d+$/.test(p) && '0123456789012345678909876543210'.includes(p)) return fiRefuse(AIDE_DU_MOT_DE_PASSE); if (p !== fval(f, 'mdp2')) return fiRefuse('Les deux mots de passe ne sont pas les mêmes.'); m.mdpId = false; }
   else m.mdpId = true;
@@ -314,33 +314,33 @@ F.memacces = f => {
   geste('Accès', 'Accès redonné', m, { apres: { mode: la === 'present' ? 'en sa présence' : 'en son absence' } });
   closeModal(); render();
   fiNotify(la === 'present' ? 'Accès redonné : la personne se connecte avec le mot de passe qu’elle vient de choisir.' : 'Accès redonné. Son identifiant, qui est de nouveau son mot de passe : ' + m.ident + '. Remettez-le-lui en main propre.');
-};
-A.memident = ds => fiConfirm({ f: 'memident', h: 'Afficher l’identifiant', icon: 'h-eye', hid: { id: ds.id }, body: '<p class="fi-desc">Ce geste s’inscrit au journal d’audit. Si le mot de passe de ce compte est encore son identifiant, le propriétaire en est prévenu.</p>' });
-F.memident = f => { const m = leMembre(fval(f, 'id')), d = PER[S.per].d; geste('Accès', 'Identifiant affiché', m); if (m.mdpId) notify(DOS[d].dir, PER[S.per].n + ' a affiché l’identifiant de ' + m.n + ', dont le mot de passe est encore l’identifiant.', { v: 'soc', t: 'roles', x: m.id }); closeModal(); fiNotify('Identifiant de ' + esc(m.n) + ' : ' + m.ident, 'info'); };
-A.memsusp = ds => fiConfirm({ f: 'memsusp', h: 'Suspendre', icon: 'h-warn', ic: 'warning', sc: 'warning', hid: { id: ds.id }, body: '<p class="fi-desc">La personne n’ouvre plus son établissement dès sa prochaine page, et ses sessions se ferment. Elle garde son rôle et ses autorisations pour sa réactivation.</p>' });
-F.memsusp = f => { const m = leMembre(fval(f, 'id')); m.st = 'suspendu'; geste('Accès', 'Compte suspendu', m, { avant: { statut: 'Actif' }, apres: { statut: 'Suspendu' } }); closeModal(); render(); fiNotify(esc(m.n) + ' est suspendu.'); };
-A.memreact = ds => fiConfirm({ f: 'memreact', h: 'Réactiver', icon: 'h-check', hid: { id: ds.id }, body: '<p class="fi-desc">La personne retrouve son accès, avec son rôle et ses autorisations.</p>' });
-F.memreact = f => { const m = leMembre(fval(f, 'id')); m.st = 'actif'; geste('Accès', 'Compte réactivé', m, { avant: { statut: 'Suspendu' }, apres: { statut: 'Actif' } }); closeModal(); render(); fiNotify(esc(m.n) + ' est réactivé.'); };
-A.memretire = ds => { const m = leMembre(ds.id); fiConfirm({ f: 'memretire', h: 'Retirer de la société', icon: 'h-x', ic: 'danger', sc: 'danger', hid: { id: m.id }, body: `<p class="fi-desc">${esc(m.n)} perd aussitôt tout accès à la société et à son établissement. Son compte et son identifiant restent, avec son historique : la société pourra le réintégrer.</p>` }); };
-F.memretire = f => { const m = leMembre(fval(f, 'id')), av = STATUT[m.st][0]; m.st = 'retire'; geste('Accès', 'Compte retiré de la société', m, { avant: { statut: av }, apres: { statut: 'Retiré' } }); closeModal(); render(); fiNotify(esc(m.n) + ' est retiré de la société.'); };
+});
+A.memident = affichage(ds => fiConfirm({ f: 'memident', h: 'Afficher l’identifiant', icon: 'h-eye', hid: { id: ds.id }, body: '<p class="fi-desc">Ce geste s’inscrit au journal d’audit. Si le mot de passe de ce compte est encore son identifiant, le propriétaire en est prévenu.</p>' }));
+F.memident = ecrit('transition.aud', f => { const m = leMembre(fval(f, 'id')), d = PER[S.per].d; geste('Accès', 'Identifiant affiché', m); if (m.mdpId) notify(DOS[d].dir, PER[S.per].n + ' a affiché l’identifiant de ' + m.n + ', dont le mot de passe est encore l’identifiant.', { v: 'soc', t: 'roles', x: m.id }); closeModal(); fiNotify('Identifiant de ' + esc(m.n) + ' : ' + m.ident, 'info'); });
+A.memsusp = affichage(ds => fiConfirm({ f: 'memsusp', h: 'Suspendre', icon: 'h-warn', ic: 'warning', sc: 'warning', hid: { id: ds.id }, body: '<p class="fi-desc">La personne n’ouvre plus son établissement dès sa prochaine page, et ses sessions se ferment. Elle garde son rôle et ses autorisations pour sa réactivation.</p>' }));
+F.memsusp = ecrit('transition.mem', f => { const m = leMembre(fval(f, 'id')); m.st = 'suspendu'; geste('Accès', 'Compte suspendu', m, { avant: { statut: 'Actif' }, apres: { statut: 'Suspendu' } }); closeModal(); render(); fiNotify(esc(m.n) + ' est suspendu.'); });
+A.memreact = affichage(ds => fiConfirm({ f: 'memreact', h: 'Réactiver', icon: 'h-check', hid: { id: ds.id }, body: '<p class="fi-desc">La personne retrouve son accès, avec son rôle et ses autorisations.</p>' }));
+F.memreact = ecrit('transition.mem', f => { const m = leMembre(fval(f, 'id')); m.st = 'actif'; geste('Accès', 'Compte réactivé', m, { avant: { statut: 'Suspendu' }, apres: { statut: 'Actif' } }); closeModal(); render(); fiNotify(esc(m.n) + ' est réactivé.'); });
+A.memretire = affichage(ds => { const m = leMembre(ds.id); fiConfirm({ f: 'memretire', h: 'Retirer de la société', icon: 'h-x', ic: 'danger', sc: 'danger', hid: { id: m.id }, body: `<p class="fi-desc">${esc(m.n)} perd aussitôt tout accès à la société et à son établissement. Son compte et son identifiant restent, avec son historique : la société pourra le réintégrer.</p>` }); });
+F.memretire = ecrit('transition.mem', f => { const m = leMembre(fval(f, 'id')), av = STATUT[m.st][0]; m.st = 'retire'; geste('Accès', 'Compte retiré de la société', m, { avant: { statut: av }, apres: { statut: 'Retiré' } }); closeModal(); render(); fiNotify(esc(m.n) + ' est retiré de la société.'); });
 /* créer un membre, un administrateur ; nommer un responsable */
 function nouvelIdentifiant(d) { const pris = new Set(Object.values(S.mem || {}).flat().map(m => m.ident)); let i = 0, id; do { id = String(tirage(stamp() + d + i++, 10000000, 99999999)); } while (pris.has(id)); return id; }
-A.memcree = () => { const d = PER[S.per].d; fiModal({ f: 'memcree', h: 'Créer un membre', w: 'w4', submit: 'Créer', body: fx.sel('mg', 'Établissement', etabsVus(d).map(x => [x[0], x[1]]), { req: 1, ph: 'Choisir', help: 'Un compte de membre ne vaut que pour cet établissement : une personne qui travaille dans plusieurs établissements a un compte dans chacun.' }) + fx.text('n', 'Nom complet', { req: 1, max: 255 }) + autorisationsDuCompte(d, { roles: ['vend', 'obs', 'resp'], role: 'vend' }) }); autPreparer(); };
-F.memcree = f => {
+A.memcree = affichage(() => { const d = PER[S.per].d; fiModal({ f: 'memcree', h: 'Créer un membre', w: 'w4', submit: 'Créer', body: fx.sel('mg', 'Établissement', etabsVus(d).map(x => [x[0], x[1]]), { req: 1, ph: 'Choisir', help: 'Un compte de membre ne vaut que pour cet établissement : une personne qui travaille dans plusieurs établissements a un compte dans chacun.' }) + fx.text('n', 'Nom complet', { req: 1, max: 255 }) + autorisationsDuCompte(d, { roles: ['vend', 'obs', 'resp'], role: 'vend' }) }); autPreparer(); });
+F.memcree = ecrit('transition.mem', f => {
   const d = PER[S.per].d, mg = fval(f, 'mg'), n = fval(f, 'n'), rm = fval(f, 'rm') || 'vend';
   if (!mg) return fiRefuse('Choisissez l’établissement.'); if (!n) return fiRefuse('Saisissez le nom complet.');
   const m = mb(uid('mb'), null, n, nouvelIdentifiant(d), 'membre', { mg, rm, auts: autsSaisies(f, rm), mdpId: true, last: null });
   membres(d).push(m); geste('Accès', 'Compte créé', m, { portee: mg, apres: { role: ROLES_ETAB[rm] } });
   closeModal(); render(); compteCree(m, rm === 'resp' ? 'resp' : 'membre');
-};
-A.admcree = () => { fiModal({ f: 'admcree', h: 'Créer un administrateur', w: 'w4', submit: 'Créer', body: `<p class="fi-desc">Il choisira son propre mot de passe à sa première connexion, depuis un poste reconnu d’un établissement de sa portée, ou tout de suite, dans la fenêtre suivante, s’il est là.</p>${fx.text('n', 'Nom complet', { req: 1, max: 255 })}${champsAdmin(PER[S.per].d, null)}` }); autPreparer(); };
-F.admcree = f => {
+});
+A.admcree = affichage(() => { fiModal({ f: 'admcree', h: 'Créer un administrateur', w: 'w4', submit: 'Créer', body: `<p class="fi-desc">Il choisira son propre mot de passe à sa première connexion, depuis un poste reconnu d’un établissement de sa portée, ou tout de suite, dans la fenêtre suivante, s’il est là.</p>${fx.text('n', 'Nom complet', { req: 1, max: 255 })}${champsAdmin(PER[S.per].d, null)}` }); autPreparer(); });
+F.admcree = ecrit('transition.mem', f => {
   const d = PER[S.per].d, n = fval(f, 'n'), acc = fval(f, 'acces'), etabs = fall(f, 'etabs');
   if (!n) return fiRefuse('Saisissez le nom complet.'); if (acc === 'selection' && !etabs.length) return fiRefuse('Choisissez au moins un établissement.');
   const m = mb(uid('mb'), null, n, nouvelIdentifiant(d), 'admin', { portee: acc === 'selection' ? etabs : 'tous', soc: fall(f, 'soc'), auts: autsSaisies(f, 'admin'), mdpId: true, last: null });
   membres(d).push(m); geste('Accès', 'Compte créé', m, { apres: { role: 'Administrateur' } });
   closeModal(); render(); compteCree(m, 'admin');
-};
+});
 function compteCree(m, genre) {
   const id = 'Identifiant : ' + m.ident + '. Mot de passe : le même que l’identifiant.';
   const msg = genre === 'admin' ? id + ' Il n’ouvre le compte que depuis un poste reconnu d’un établissement de sa portée, où la personne choisira son propre mot de passe à sa première connexion. À distance, ou si aucun établissement de sa portée n’a de poste reconnu, elle ne pourra pas se connecter avec son identifiant : si elle est là, qu’elle choisisse son mot de passe maintenant.'
@@ -348,13 +348,13 @@ function compteCree(m, genre) {
       : id + ' Il n’ouvre le compte que depuis un poste reconnu de l’établissement. Remettez-les en main propre ; la personne pourra changer son mot de passe et renseigner son adresse e-mail dans son profil.';
   fiModal({ f: 'comptecree', h: 'Compte créé', hid: { id: m.id }, submit: 'Valider', body: `<p class="fi-desc">${esc(msg)}</p>${fx.radio('ensuite', 'Et maintenant ?', [['remettre', 'Je remets l’identifiant à la personne'], ['present', 'La personne est là : elle choisit son mot de passe maintenant']], { val: 'remettre', req: 1 })}${fx.text('mdp1', 'Son nouveau mot de passe, tapé par elle', { type: 'password', help: AIDE_DU_MOT_DE_PASSE })}${fx.text('mdp2', 'Qu’elle le tape une seconde fois', { type: 'password' })}` });
 }
-F.comptecree = f => {
+F.comptecree = ecrit('transition.mem', f => {
   const m = leMembre(fval(f, 'id'));
   if (fval(f, 'ensuite') === 'present') { const p = fval(f, 'mdp1'); if (p.length < 8 || p.includes(m.ident) || /^(.)\1*$/.test(p)) return fiRefuse(AIDE_DU_MOT_DE_PASSE); if (p !== fval(f, 'mdp2')) return fiRefuse('Les deux mots de passe ne sont pas les mêmes.'); m.mdpId = false; closeModal(); render(); return fiNotify('Son mot de passe est enregistré : la personne se connecte avec son identifiant et ce mot de passe.'); }
   closeModal(); render(); fiNotify('Compte créé : remettez l’identifiant en main propre.');
-};
-A.memnom = () => { const d = PER[S.per].d, P = etablissementsDeLaPortee(d); fiModal({ f: 'memnom', h: 'Nommer un responsable', w: 'w3', submit: 'Nommer', body: `<p class="fi-desc">Un responsable a tous les droits dans son établissement, sans case, et ne vaut que pour cet établissement. Le propriétaire est prévenu de chaque responsable qu’un administrateur nomme, et peut annuler la nomination.</p>${fx.sel('mg', 'Établissement', etabsVus(d).map(x => [x[0], x[1]]), { req: 1, ph: 'Choisir' })}${fx.radio('qui', 'Qui ?', [['existant', 'Un vendeur ou un observateur de cet établissement'], ['nouveau', 'Une nouvelle personne : créer son compte']], { val: 'existant', req: 1 })}${fx.sel('id', 'Personne', membres(d).filter(m => m.role === 'membre' && P.includes(m.mg) && m.rm !== 'resp' && m.st === 'actif').map(m => [m.id, m.n + ' · ' + etabLab(d, m.mg)]), { ph: 'Choisir' })}${fx.text('n', 'Nom complet', { max: 255 })}` }); };
-F.memnom = f => {
+});
+A.memnom = affichage(() => { const d = PER[S.per].d, P = etablissementsDeLaPortee(d); fiModal({ f: 'memnom', h: 'Nommer un responsable', w: 'w3', submit: 'Nommer', body: `<p class="fi-desc">Un responsable a tous les droits dans son établissement, sans case, et ne vaut que pour cet établissement. Le propriétaire est prévenu de chaque responsable qu’un administrateur nomme, et peut annuler la nomination.</p>${fx.sel('mg', 'Établissement', etabsVus(d).map(x => [x[0], x[1]]), { req: 1, ph: 'Choisir' })}${fx.radio('qui', 'Qui ?', [['existant', 'Un vendeur ou un observateur de cet établissement'], ['nouveau', 'Une nouvelle personne : créer son compte']], { val: 'existant', req: 1 })}${fx.sel('id', 'Personne', membres(d).filter(m => m.role === 'membre' && P.includes(m.mg) && m.rm !== 'resp' && m.st === 'actif').map(m => [m.id, m.n + ' · ' + etabLab(d, m.mg)]), { ph: 'Choisir' })}${fx.text('n', 'Nom complet', { max: 255 })}` }); });
+F.memnom = ecrit('transition.mem', f => {
   const d = PER[S.per].d, mg = fval(f, 'mg'), qui = fval(f, 'qui');
   if (!mg) return fiRefuse('Choisissez l’établissement.');
   let m;
@@ -363,7 +363,7 @@ F.memnom = f => {
   if (!estProprietaire()) { m.nomPar = PER[S.per].n; m.nomLe = stamp(); notify(DOS[d].dir, PER[S.per].n + ' a nommé ' + m.n + ' responsable de ' + etabLab(d, mg) + ' : gardez ou annulez cette nomination.', { v: 'soc', t: 'roles', x: m.id }); }
   geste('Accès', 'Responsable nommé', m, { portee: mg, apres: { role: 'Responsable' } });
   closeModal(); render(); fiNotify('Le responsable est nommé.');
-};
+});
 
 /* ------------------------------------------------------------------ Établissements (EtablissementResource : liste, création, gestion) */
 const peutGererLesEtablissements = d => estProprietaire() || (peut(d, 'ETABLISSEMENTS_GERER') && (moi(d) || {}).portee === 'tous');
@@ -387,13 +387,13 @@ function pgEtabNew(d) {
     + fiSec('Établissement', fx.grid(2, fx.text('nom', 'Nom de l’établissement', { req: 1, max: 150, val: N.nom }), fx.text('code', 'Code de l’établissement', { max: 8, val: N.code, help: 'Il figurera dans les numéros de tous ses documents (ex. FAC-LYON1-2026-000001) et ne changera plus après son premier document. Laissé vide, il est tiré du nom de l’établissement.' }), fx.text('email', 'Adresse e-mail de l’établissement', { type: 'email', max: 150, val: N.email })));
   return fiPage('Créer un établissement', `<form data-f="etabnew" id="f-etabnew" class="fi-form pg-stack" novalidate>${body}<div class="pg-btns">${fiBtn('Créer', '', {}, { submit: 1 })}${fiGo('Annuler', JSON.stringify({ v: 'soc', t: 'etabs' }), { c: 'gray' })}</div></form>`, { bc: [['Établissements', { v: 'soc', t: 'etabs' }], ['Créer', null]] });
 }
-CH.etabnet = el => {
+CH.etabnet = ecrit('transition.etab_new', el => {
   const d = PER[S.per].d, N = S.etabNew[d], form = el.form, e = FICHE_SOC[d].sirene.find(x => x.nic === el.value);
   N.nom = form.nom.value; N.code = form.code.value; N.email = form.email.value; N.et = el.value;
   if (e) { N.nic = e.nic; if (!N.nom || N.auto) { N.nom = nomPropose(e); N.code = codePropose(N.nom); N.auto = true; } } else N.nic = '';
   render();
-};
-F.etabnew = f => {
+});
+F.etabnew = ecrit('transition.etab_new', f => {
   const d = PER[S.per].d, N = S.etabNew[d], nic = N.et && N.et !== 'autre' ? N.et : fval(f, 'nic').replace(/\s/g, ''), nom = fval(f, 'nom');
   if (!N.et) return fiRefuse('Choisissez l’établissement dans la liste du répertoire Sirene.');
   if (!/^\d{5}$/.test(nic)) return fiRefuse('Le NIC compte 5 chiffres.');
@@ -409,7 +409,7 @@ F.etabnew = f => {
   audit(d, 'Opérations', 'Établissement créé', { portee: code, objet: 'Établissement', apres: { nom, code, siret: sirenBrut(d) + nic } });
   appliquerReglagesSoc();
   go({ v: 'soc', t: 'etabs', x: code }); fiNotify('L’établissement ' + esc(nom) + ' est créé.');
-};
+});
 function pgEtabEdit(d, r) {
   const g = r.x;
   if (!etablissementsDeLaPortee(d).includes(g)) return fi403();
@@ -426,25 +426,25 @@ function pgEtabEdit(d, r) {
   return fiPage(esc(f.nom), `<form data-f="etabedit" class="fi-form pg-stack" novalidate>${fx.hid('g', g)}${body}${ro ? '' : `<div class="pg-btns">${fiBtn('Sauvegarder les modifications', '', {}, { submit: 1 })}${fiGo('Annuler', JSON.stringify({ v: 'soc', t: 'etabs' }), { c: 'gray' })}</div>`}</form>`, { sub: esc(etatEtab(f)), bc: [['Établissements', { v: 'soc', t: 'etabs' }], [f.nom, null]], acts: acts.join('') });
 }
 function majEtab(d, g, o) { S.etabst = S.etabst || {}; S.etabst[d] = S.etabst[d] || {}; S.etabst[d][g] = Object.assign(S.etabst[d][g] || {}, o); }
-F.etabedit = f => {
+F.etabedit = ecrit('transition.fiche_soc', f => {
   const d = PER[S.per].d, g = fval(f, 'g'), nom = fval(f, 'nom');
   if (!nom) return fiRefuse('Saisissez le nom de l’établissement.');
   const x = ((S.etabx || {})[d] || []).find(m => m.code === g);
   if (x) Object.assign(x, { nom, adr: fval(f, 'adr'), cp: fval(f, 'cp'), ville: fval(f, 'ville'), email: fval(f, 'email') });
   else { const m = (ETABS_ORIG[d] || []).find(y => y[0] === g); if (m) m[1] = nom; const b = FICHE_SOC[d].etabs[g]; Object.assign(b, { adr: fval(f, 'adr'), comp: fval(f, 'comp'), cp: fval(f, 'cp'), ville: fval(f, 'ville'), email: fval(f, 'email') }); }
   audit(d, 'Opérations', 'Établissement modifié', { portee: g, objet: 'Établissement' }); appliquerReglagesSoc(); render(); fiNotify('Sauvegardé');
-};
+});
 const motDePasse = () => fx.text('mdp', 'Votre mot de passe', { type: 'password', req: 1 });
-A.etabsiret = ds => fiModal({ f: 'etabsiret', h: 'Changer de SIRET', hid: { g: ds.g }, submit: 'Confirmer', body: `<p class="fi-desc">L’établissement déménage : son nouveau SIRET, du même SIREN, est contrôlé au répertoire Sirene et prend effet aujourd’hui. L’établissement garde ses documents, son stock, son équipe et son historique ; l’ancien SIRET reste réservé et figure toujours sur les documents déjà émis. Un déménagement dans un autre territoire de TVA passe par un nouvel établissement.</p>${fx.text('nic', 'NIC du nouveau SIRET', { req: 1, max: 5, mode: 'numeric' })}${motDePasse()}` });
-F.etabsiret = f => { const d = PER[S.per].d, nic = fval(f, 'nic'); if (!/^\d{5}$/.test(nic)) return fiRefuse('Le NIC compte 5 chiffres.'); if (!fval(f, 'mdp')) return fiRefuse('Saisissez votre mot de passe.'); if (!FICHE_SOC[d].sirene.some(e => e.nic === nic)) return fiRefuse('Cet établissement n’est pas actif au répertoire Sirene, ou n’appartient pas à votre SIREN.'); return fiRefuse('Cet établissement est libre : dans la maquette, créez plutôt un nouvel établissement avec lui.', 'warning'); };
-A.etabprinc = ds => fiConfirm({ f: 'etabprinc', h: +ds.v ? 'Indiquer comme établissement principal' : 'Ne plus l’indiquer comme établissement principal', icon: 'h-store', hid: { g: ds.g, v: ds.v }, body: +ds.v ? '<p class="fi-desc">Une simple information : l’établissement principal n’a aucun privilège sur vos autres établissements, ni effet sur vos réglages ou vos documents. L’établissement qui l’était ne l’est plus.</p>' : '' });
-F.etabprinc = f => { const d = PER[S.per].d, g = fval(f, 'g'), v = fval(f, 'v') === '1'; if (v) (ETABS[d] || []).forEach(m => majEtab(d, m[0], { principal: false })); majEtab(d, g, { principal: v }); audit(d, 'Opérations', v ? 'Établissement principal indiqué' : 'Établissement principal retiré', { portee: g }); closeModal(); render(); fiNotify(v ? 'L’établissement est indiqué comme établissement principal.' : 'L’établissement n’est plus indiqué comme établissement principal.'); };
-A.etabferme = ds => fiModal({ f: 'etabferme', h: 'Fermer l’établissement', hid: { g: ds.g }, submit: 'Fermer l’établissement', sc: 'warning', body: `<p class="fi-desc">Ses journées de caisse en attente sont clôturées tout de suite, les caisses personnelles encore ouvertes sont fermées automatiquement, et l’établissement passe en lecture seule : plus aucune vente, aucun e-mail aux clients ni ticket Z tant qu’il est fermé. Ses documents, son stock et son équipe restent. Vous pourrez le rouvrir.</p>${fx.radio('motif', 'Motif', [['temporaire', 'Fermé temporairement', 'Travaux, congés, saison : seules ses journées sont clôturées.'], ['cessation', 'Cessation d’activité', 'L’activité de cet établissement s’arrête.']], { req: 1 })}${motDePasse()}` });
-F.etabferme = f => { const d = PER[S.per].d, g = fval(f, 'g'), mo = fval(f, 'motif'); if (!mo) return fiRefuse('Choisissez le motif.'); if (!fval(f, 'mdp')) return fiRefuse('Saisissez votre mot de passe.'); majEtab(d, g, { ferme: mo }); audit(d, 'Opérations', 'Établissement fermé', { portee: g, apres: { motif: mo === 'temporaire' ? 'Fermé temporairement' : 'Cessation d’activité' } }); closeModal(); render(); fiNotify('L’établissement ' + esc(etabLab(d, g)) + ' est fermé.'); };
-A.etabrouvre = ds => fiModal({ f: 'etabrouvre', h: 'Rouvrir l’établissement', hid: { g: ds.g }, submit: 'Rouvrir l’établissement', sc: 'success', body: `<p class="fi-desc">Son établissement est contrôlé au répertoire Sirene. Sa caisse reprend au premier jour non clôturé, avec le même registre, les mêmes séries et les mêmes grands totaux ; aucun ticket Z n’est produit pour ses jours de fermeture. Une suspension décidée par l’éditeur reste en place.</p>${motDePasse()}` });
-F.etabrouvre = f => { const d = PER[S.per].d, g = fval(f, 'g'); if (!fval(f, 'mdp')) return fiRefuse('Saisissez votre mot de passe.'); majEtab(d, g, { ferme: null }); audit(d, 'Opérations', 'Établissement rouvert', { portee: g }); closeModal(); render(); fiNotify('L’établissement ' + esc(etabLab(d, g)) + ' est rouvert.'); };
-A.etabcede = ds => { const d = PER[S.per].d, f = etabFiche(d, ds.g); fiModal({ f: 'etabcede', h: 'Céder l’établissement', hid: { g: ds.g }, submit: 'Céder l’établissement', sc: 'danger', body: `<p class="fi-desc">${f.ferme ? 'La cession est définitive : l’établissement, déjà fermé, ne se rouvrira plus, et il n’est ni rouvert ni recontrôlé au répertoire Sirene pour être cédé.' : 'La cession est définitive : l’établissement est fermé et ne se rouvrira pas. Ses journées en attente sont clôturées.'}</p>${fx.text('nom', 'Retapez le nom de l’établissement : ' + esc(f.nom), { req: 1 })}${motDePasse()}` }); };
-F.etabcede = f => { const d = PER[S.per].d, g = fval(f, 'g'), nom = etabFiche(d, g).nom; if (fval(f, 'nom') !== nom) return fiRefuse('Le nom retapé n’est pas celui de l’établissement.'); if (!fval(f, 'mdp')) return fiRefuse('Saisissez votre mot de passe.'); majEtab(d, g, { ferme: 'cession', cede: true }); audit(d, 'Opérations', 'Établissement cédé', { portee: g }); notify(S.per, 'Cession de ' + nom + ' : la valeur HT de son stock sorti au coût moyen est de ' + enEuros(tirage(d + g + 'stock', 1800000, 6400000)) + '.', { v: 'soc', t: 'etabs', x: g }); closeModal(); render(); fiNotify('L’établissement ' + esc(nom) + ' est cédé : la valeur de son stock sorti vous est remise dans vos notifications.'); };
+A.etabsiret = affichage(ds => fiModal({ f: 'etabsiret', h: 'Changer de SIRET', hid: { g: ds.g }, submit: 'Confirmer', body: `<p class="fi-desc">L’établissement déménage : son nouveau SIRET, du même SIREN, est contrôlé au répertoire Sirene et prend effet aujourd’hui. L’établissement garde ses documents, son stock, son équipe et son historique ; l’ancien SIRET reste réservé et figure toujours sur les documents déjà émis. Un déménagement dans un autre territoire de TVA passe par un nouvel établissement.</p>${fx.text('nic', 'NIC du nouveau SIRET', { req: 1, max: 5, mode: 'numeric' })}${motDePasse()}` }));
+F.etabsiret = affichage(f => { const d = PER[S.per].d, nic = fval(f, 'nic'); if (!/^\d{5}$/.test(nic)) return fiRefuse('Le NIC compte 5 chiffres.'); if (!fval(f, 'mdp')) return fiRefuse('Saisissez votre mot de passe.'); if (!FICHE_SOC[d].sirene.some(e => e.nic === nic)) return fiRefuse('Cet établissement n’est pas actif au répertoire Sirene, ou n’appartient pas à votre SIREN.'); return fiRefuse('Cet établissement est libre : dans la maquette, créez plutôt un nouvel établissement avec lui.', 'warning'); });
+A.etabprinc = affichage(ds => fiConfirm({ f: 'etabprinc', h: +ds.v ? 'Indiquer comme établissement principal' : 'Ne plus l’indiquer comme établissement principal', icon: 'h-store', hid: { g: ds.g, v: ds.v }, body: +ds.v ? '<p class="fi-desc">Une simple information : l’établissement principal n’a aucun privilège sur vos autres établissements, ni effet sur vos réglages ou vos documents. L’établissement qui l’était ne l’est plus.</p>' : '' }));
+F.etabprinc = ecrit('transition.etabst', f => { const d = PER[S.per].d, g = fval(f, 'g'), v = fval(f, 'v') === '1'; if (v) (ETABS[d] || []).forEach(m => majEtab(d, m[0], { principal: false })); majEtab(d, g, { principal: v }); audit(d, 'Opérations', v ? 'Établissement principal indiqué' : 'Établissement principal retiré', { portee: g }); closeModal(); render(); fiNotify(v ? 'L’établissement est indiqué comme établissement principal.' : 'L’établissement n’est plus indiqué comme établissement principal.'); });
+A.etabferme = affichage(ds => fiModal({ f: 'etabferme', h: 'Fermer l’établissement', hid: { g: ds.g }, submit: 'Fermer l’établissement', sc: 'warning', body: `<p class="fi-desc">Ses journées de caisse en attente sont clôturées tout de suite, les caisses personnelles encore ouvertes sont fermées automatiquement, et l’établissement passe en lecture seule : plus aucune vente, aucun e-mail aux clients ni ticket Z tant qu’il est fermé. Ses documents, son stock et son équipe restent. Vous pourrez le rouvrir.</p>${fx.radio('motif', 'Motif', [['temporaire', 'Fermé temporairement', 'Travaux, congés, saison : seules ses journées sont clôturées.'], ['cessation', 'Cessation d’activité', 'L’activité de cet établissement s’arrête.']], { req: 1 })}${motDePasse()}` }));
+F.etabferme = ecrit('transition.etabst', f => { const d = PER[S.per].d, g = fval(f, 'g'), mo = fval(f, 'motif'); if (!mo) return fiRefuse('Choisissez le motif.'); if (!fval(f, 'mdp')) return fiRefuse('Saisissez votre mot de passe.'); majEtab(d, g, { ferme: mo }); audit(d, 'Opérations', 'Établissement fermé', { portee: g, apres: { motif: mo === 'temporaire' ? 'Fermé temporairement' : 'Cessation d’activité' } }); closeModal(); render(); fiNotify('L’établissement ' + esc(etabLab(d, g)) + ' est fermé.'); });
+A.etabrouvre = affichage(ds => fiModal({ f: 'etabrouvre', h: 'Rouvrir l’établissement', hid: { g: ds.g }, submit: 'Rouvrir l’établissement', sc: 'success', body: `<p class="fi-desc">Son établissement est contrôlé au répertoire Sirene. Sa caisse reprend au premier jour non clôturé, avec le même registre, les mêmes séries et les mêmes grands totaux ; aucun ticket Z n’est produit pour ses jours de fermeture. Une suspension décidée par l’éditeur reste en place.</p>${motDePasse()}` }));
+F.etabrouvre = ecrit('transition.etabst', f => { const d = PER[S.per].d, g = fval(f, 'g'); if (!fval(f, 'mdp')) return fiRefuse('Saisissez votre mot de passe.'); majEtab(d, g, { ferme: null }); audit(d, 'Opérations', 'Établissement rouvert', { portee: g }); closeModal(); render(); fiNotify('L’établissement ' + esc(etabLab(d, g)) + ' est rouvert.'); });
+A.etabcede = affichage(ds => { const d = PER[S.per].d, f = etabFiche(d, ds.g); fiModal({ f: 'etabcede', h: 'Céder l’établissement', hid: { g: ds.g }, submit: 'Céder l’établissement', sc: 'danger', body: `<p class="fi-desc">${f.ferme ? 'La cession est définitive : l’établissement, déjà fermé, ne se rouvrira plus, et il n’est ni rouvert ni recontrôlé au répertoire Sirene pour être cédé.' : 'La cession est définitive : l’établissement est fermé et ne se rouvrira pas. Ses journées en attente sont clôturées.'}</p>${fx.text('nom', 'Retapez le nom de l’établissement : ' + esc(f.nom), { req: 1 })}${motDePasse()}` }); });
+F.etabcede = ecrit('transition.etabst', f => { const d = PER[S.per].d, g = fval(f, 'g'), nom = etabFiche(d, g).nom; if (fval(f, 'nom') !== nom) return fiRefuse('Le nom retapé n’est pas celui de l’établissement.'); if (!fval(f, 'mdp')) return fiRefuse('Saisissez votre mot de passe.'); majEtab(d, g, { ferme: 'cession', cede: true }); audit(d, 'Opérations', 'Établissement cédé', { portee: g }); notify(S.per, 'Cession de ' + nom + ' : la valeur HT de son stock sorti au coût moyen est de ' + enEuros(tirage(d + g + 'stock', 1800000, 6400000)) + '.', { v: 'soc', t: 'etabs', x: g }); closeModal(); render(); fiNotify('L’établissement ' + esc(nom) + ' est cédé : la valeur de son stock sorti vous est remise dans vos notifications.'); });
 
 /* ------------------------------------------------------------------ Journal d'audit (JournalAuditResource, AfficheLeJournalDAudit) */
 const ORIGINES_AUDIT = { membre: 'Une personne', editeur: 'L’éditeur', systeme: 'Le système', autre_societe: 'L’autre société', client: 'Un client, par son lien' };
@@ -476,7 +476,7 @@ function pgAudit(d) {
   const filtres = `<div class="pg-filtres pg-mb"><label><span>Catégorie</span><span class="fi-in"><select data-c="audfc"><option value="">Toutes</option>${Object.keys(CAT_AUDIT).map(k => `<option${f.cat === k ? ' selected' : ''}>${k}</option>`).join('')}</select></span></label><label><span>Établissement</span><span class="fi-in"><select data-c="audfp"><option value="">Tous</option><option value="societe"${f.portee === 'societe' ? ' selected' : ''}>La société (hors établissement)</option>${(ETABS[d] || []).map(m => `<option value="${m[0]}"${f.portee === m[0] ? ' selected' : ''}>${esc(m[1])}</option>`).join('')}</select></span></label><label><span>Origine</span><span class="fi-in"><select data-c="audfo"><option value="">Toutes</option>${Object.entries(ORIGINES_AUDIT).map(([k, l]) => `<option value="${k}"${f.orig === k ? ' selected' : ''}>${l}</option>`).join('')}</select></span></label></div>`;
   return fiPage('Journal d’audit', filtres + fiTable({ id: 'journal-audit', search: 1, per: 25, cols: [{ h: 'Date (heure de Paris)', k: x => fd(x.at) + ' ' + x.at.slice(11, 16) }, { h: 'Catégorie', k: x => fiBadge(x.cat, CAT_AUDIT[x.cat]) }, { h: 'Action', k: x => esc(x.action), s: x => x.action }, { h: 'Établissement', k: x => esc(porteeAudit(d, x.portee)) }, { h: 'Auteur', k: x => esc(x.by), s: x => x.by }], rows, ra: x => fiLink('Afficher', 'go', { r: JSON.stringify({ v: 'soc', t: 'audit', x: x.id }) }, { icon: 'eye' }), empty: 'Aucune entrée', eicon: 'clipboard' }));
 }
-['audfc:cat', 'audfp:portee', 'audfo:orig'].forEach(s => { const [k, champ] = s.split(':'); CH[k] = el => { const d = PER[S.per].d; S.audf = S.audf || {}; S.audf[d] = Object.assign(S.audf[d] || {}, { [champ]: el.value }); render(); }; });
+['audfc:cat', 'audfp:portee', 'audfo:orig'].forEach(s => { const [k, champ] = s.split(':'); CH[k] = affichage(el => { const d = PER[S.per].d; S.audf = S.audf || {}; S.audf[d] = Object.assign(S.audf[d] || {}, { [champ]: el.value }); render(); }); });
 const valeursLisibles = o => o && Object.keys(o).length ? `<dl class="pg-vals">${Object.entries(o).map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(typeof v === 'object' ? JSON.stringify(v) : String(v))}</dd>`).join('')}</dl>` : '<span class="ph">Aucune</span>';
 function pgAuditView(d, r) {
   const x = entreesAudit(d).find(y => y.id === r.x);

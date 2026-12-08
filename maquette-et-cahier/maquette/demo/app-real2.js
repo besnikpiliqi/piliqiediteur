@@ -181,10 +181,10 @@ function chargesVues(d, A_, f, sansCase) {
     && (!f.mg || (f.mg === '_soc' ? !x.mg : x.mg === f.mg))
     && (sansCase || !f.ty || (x.ty === f.ty && x.ym === f.ym)));
 }
-CH.chfper = el => { const f = filtresCh(el.dataset.d); f.per = el.value; f.ty = f.ym = null; f.tvm = f.per === 'a2027' ? '2027-11' : f.per.slice(1) + '-12'; render(); };
-CH.chfvue = el => { const f = filtresCh(el.dataset.d); f.vue = el.value; render(); };
-CH.chfmg = el => { const f = filtresCh(el.dataset.d); f.mg = el.value; render(); };
-CH.chftvm = el => { const f = filtresCh(el.dataset.d); f.tvm = el.value; render(); };
+CH.chfper = affichage(el => { const f = filtresCh(el.dataset.d); f.per = el.value; f.ty = f.ym = null; f.tvm = f.per === 'a2027' ? '2027-11' : f.per.slice(1) + '-12'; render(); });
+CH.chfvue = affichage(el => { const f = filtresCh(el.dataset.d); f.vue = el.value; render(); });
+CH.chfmg = affichage(el => { const f = filtresCh(el.dataset.d); f.mg = el.value; render(); });
+CH.chftvm = affichage(el => { const f = filtresCh(el.dataset.d); f.tvm = el.value; render(); });
 
 /* ------------------------------------------------------------------ les totaux de l'année : toutes les charges vues de la période, quelle que soit la vue choisie */
 function totauxDeLAnneeCh(d, A_, f) {
@@ -341,7 +341,7 @@ function listeDuMoisCh(d, A_, f, tous, ms, tys, mode) {
   return fiSec(esc('Charges de ' + nomDuMois(ym)), `<div class="pc-mois" role="group" aria-label="Mois de la liste">${mois}</div>${corps}`,
     { cls: 'pc-liste', id: 'liste-des-charges', attr: `data-liste-du-mois="${ym}"`, d: 'Toutes les charges du mois, type par type, avec leurs gestes. Choisissez le mois ici ; un clic sur une case du tableau le choisit aussi.' });
 }
-A.chlm = ds => { filtresCh(ds.d).lm = ds.ym; render(); };
+A.chlm = affichage(ds => { filtresCh(ds.d).lm = ds.ym; render(); });
 function ligneListeCh(d, A_, x, mode, avecEtab) {
   const e = etatCh(x), q = { d, id: x.id, k: x.k, m: mode }, sc = x.st === 'sc', ds = descEtat(x);
   const vide = t => `<span class="chx-ph">${t}</span>`, m = v => sc ? vide('—') : enEuros(v);
@@ -492,15 +492,15 @@ function ouvrirLaCase(d, ty, ym, mode) {
   fiModal({ h: esc(typeChLab(ty) + ' · ' + nomDuMois(ym)), w: 'wx', d: esc(plur(L.length, 'charge', 'charges') + (f.vue !== 'toutes' ? ' (vue « ' + VUES_CH[f.vue].toLowerCase() + ' »)' : '') + (f.mg ? ', filtre d’établissement de la page' : '') + '.'), body: `<div class="chx" data-case-ouverte="${esc(ty + '|' + ym)}">${tableauCaseCh(d, A_, L, m)}</div>`, foot });
   return true;
 }
-A.chcase = ds => { const f = filtresCh(ds.d); if (f.lm !== ds.ym) { f.lm = ds.ym; render(); } ouvrirLaCase(ds.d, ds.ty, ds.ym, ds.m); };
-A.chcasefin = () => { caseOuverte = null; closeModal(); };
+A.chcase = affichage(ds => { const f = filtresCh(ds.d); if (f.lm !== ds.ym) { f.lm = ds.ym; render(); } ouvrirLaCase(ds.d, ds.ty, ds.ym, ds.m); });
+A.chcasefin = affichage(() => { caseOuverte = null; closeModal(); });
 /* ------------------------------------------------------------------ télécharger l'état des charges */
-A.chetat = (ds, el) => openPop(`<div class="fi-ddl"><button data-a="chetatf" data-d="${ds.d}" data-f="pdf">${hi('doc', 20)}PDF : état des charges</button><button data-a="chetatf" data-d="${ds.d}" data-f="xlsx">${hi('doc-text', 20)}Excel : état des charges</button></div>`, el);
-A.chetatf = ds => {
+A.chetat = affichage((ds, el) => openPop(`<div class="fi-ddl"><button data-a="chetatf" data-d="${ds.d}" data-f="pdf">${hi('doc', 20)}PDF : état des charges</button><button data-a="chetatf" data-d="${ds.d}" data-f="xlsx">${hi('doc-text', 20)}Excel : état des charges</button></div>`, el));
+A.chetatf = ecrit('transition.log', ds => {
   closePop(); const f = filtresCh(ds.d);
   logA(ds.d, 'a téléchargé l’état des charges (' + (f.per === 'a2027' ? 'année 2027' : 'année 2026') + ', vue « ' + VUES_CH[f.vue].toLowerCase() + ' », ' + (ds.f === 'pdf' ? 'PDF' : 'Excel') + ')');
   fiNotify('État des charges ' + (ds.f === 'pdf' ? 'en PDF' : 'en Excel') + ' téléchargé', 'success', 'Avec les filtres de la page. Dans la maquette, aucun fichier n’est produit.');
-};
+});
 
 /* ------------------------------------------------------------------ la fenêtre d'une charge (champs de la charge) */
 function fournisseursProposes(d) { return [...new Set([...Object.values(S.ti[d] || {}), ...Object.values((typeof TI !== 'undefined' && TI[d]) || {}), ...chargesCh(d).map(x => x.four)].filter(v => v && v.length < 60))].sort(); }
@@ -549,14 +549,14 @@ function doublonsHtml(d, ty, ym, x) {
 }
 /* calculs en direct de la fenêtre (calculerDepuisLeHt, suivreLaDeductible) */
 function formState(form) { const g = n => (form.querySelector(`[name="${n}"]`) || {}); return { d: g('d').value, ty: g('ty').value, hf: !!g('hf').checked, util: !!g('util').checked, dt: g('dt').value, dp: g('dp').value }; }
-I.chgl = el => {
+I.chgl = affichage(el => {
   const form = el.closest('form'), row = el.closest('[data-ligne]'), i = row.dataset.ligne, st = formState(form), q = n => row.querySelector(`[name="${n}${i}"]`);
   const k = el.name.replace(/\d+$/, ''), ht = centimes(q('ht').value), r = parseFloat(q('r').value) || 0;
   if (k === 'ht' || k === 'r') { if (ht == null || isNaN(ht)) return; const tva = tvr(ht, r); q('tva').value = saisieEuros(tva); q('ttc').value = saisieEuros(st.hf ? ht : ht + tva); q('ded').value = saisieEuros(st.hf ? tva : rnd(tva * partDeduite(st.ty, st.util))); }
   else if (k === 'tva') { const tva = centimes(q('tva').value); if (ht != null && !isNaN(ht) && tva != null && !isNaN(tva)) { q('ttc').value = saisieEuros(st.hf ? ht : ht + tva); q('ded').value = saisieEuros(st.hf ? tva : rnd(tva * partDeduite(st.ty, st.util))); } }
-};
-I.chgmtva = el => { const t = el.closest('form').querySelector('[name=mtva_touche]'); if (t) t.value = 1; };
-CH.chgty = el => {
+});
+I.chgmtva = affichage(el => { const t = el.closest('form').querySelector('[name=mtva_touche]'); if (t) t.value = 1; });
+CH.chgty = affichage(el => {
   const form = el.closest('form'); if (!form) return; const st = formState(form), A_ = { valide: form.querySelector('[name=val]').value === '1' };
   const u = form.querySelector('.chg-util'); if (u) u.hidden = st.ty !== 'carburant';
   const prop = moisPropose(st.d, st.ty, st.dt, st.dp), m = form.querySelector('[name=mtva]');
@@ -565,14 +565,14 @@ CH.chgty = el => {
   const why = raisonDeduction(st.ty, st.util);
   form.querySelectorAll('[data-ligne]').forEach(row => { const w = row.querySelector('.why'); if (w) w.textContent = why || ''; const t = row.querySelector('[name^="tva"]'); if (t && t.value) I.chgl(t); });
   const db = form.querySelector('.chg-doublons'), id = form.querySelector('[name=id]'); if (db) db.innerHTML = doublonsHtml(st.d, st.ty, (m && m.value) || prop, id ? chargesCh(st.d).find(y => y.id === id.value) : null);
-};
-A.chgladd = (ds, el) => {
+});
+A.chgladd = affichage((ds, el) => {
   const form = el.closest('form'), rep = form.querySelector('.fi-rep'), st = formState(form), n = +rep.dataset.n;
   const used = [...rep.querySelectorAll('[name^="r"]')].map(s => parseFloat(s.value)), r = TAUX_CH.map(t => t[0]).find(v => !used.includes(v));
   rep.insertAdjacentHTML('beforeend', ligneChHtml(st.d, { r: r == null ? 0 : r }, n, { valide: form.querySelector('[name=val]').value === '1' }, st.ty, st.util));
   rep.dataset.n = n + 1; form.querySelector('[name=n]').value = n + 1;
-};
-A.chgldel = (ds, el) => { const row = el.closest('[data-ligne]'), rep = row.parentNode; if (rep.querySelectorAll('[data-ligne]').length > 1) row.remove(); else row.querySelectorAll('input').forEach(i => { i.value = ''; }); };
+});
+A.chgldel = affichage((ds, el) => { const row = el.closest('[data-ligne]'), rep = row.parentNode; if (rep.querySelectorAll('[data-ligne]').length > 1) row.remove(); else row.querySelectorAll('input').forEach(i => { i.value = ''; }); });
 /* lecture de la fenêtre, refus et confirmations (SaisieDeCharge, ChiffrageDUneCharge) */
 function lireCh(f, form, d, A_, x) {
   const ty = fval(f, 'ty'), dt = fval(f, 'dt'), dp = fval(f, 'dp'), hf = !!f.get('hf'), util = ty === 'carburant' && !!f.get('util');
@@ -622,15 +622,15 @@ const libelleOrigine = A_ => A_.comptable ? 'cabinet' : 'client';
 
 /* ------------------------------------------------------------------ gestes sur une charge */
 const chargeDe = ds => chargesCh(ds.d).find(y => y.k === ds.k || y.id === ds.id);
-A.chadd = ds => {
+A.chadd = ecrit('transition.ctypes', ds => {
   const d = ds.d || PER[S.per].d, A_ = accesCh(d, ds.m || (isSoc() ? 'soc' : 'cab'));
   if (!A_.ajoute) return fiRefuse(TX_CH.REFUS);
   const o = {};
   if (ds.ty && (TYPES_PILIQI.includes(ds.ty) || typeSoc(d, ds.ty))) o.ty = ds.ty;
   if (/^\d{4}-\d{2}$/.test(ds.ym || '')) o.dt = ds.ym === TODAY.slice(0, 7) ? TODAY : ds.ym + '-15';
   fiModal({ f: 'chadd', h: 'Ajouter une charge', w: 'w4', hid: { m: ds.m || '' }, submit: A_.comptable ? 'Enregistrer (validée)' : A_.valide ? 'Enregistrer (à valider)' : 'Enregistrer (à valider par le comptable)', body: formCh(d, A_, null, o) });
-};
-F.chadd = (f, form) => {
+});
+F.chadd = ecrit('transition.e', (f, form) => {
   const d = f.get('d'), A_ = accesCh(d, f.get('m') || (isSoc() ? 'soc' : 'cab'));
   const v = lireCh(f, form, d, A_, null); if (!v) return;
   if (A_.comptable && !v.fn) return fiRefuse(TX_CH.REFUS_COMPTABLE_SANS_PIECE);
@@ -640,9 +640,9 @@ F.chadd = (f, form) => {
   else notify('cab:' + d, PER[S.per].n + (v.L.length ? ' a déposé une charge : ' + p.four + ' (' + enEuros(p.ttc) + ')' : ' a déposé une pièce sans chiffres'), { v: 'dos', d, t: 'charges' });
   logA(d, (v.L.length ? 'Charge déposée : ' : 'Charge déposée (pièce sans chiffres) : ') + (p.four || typeChLab(p.ty)) + (p.ttc ? ', ' + enEuros(p.ttc) + ' TTC' : ''));
   tick(1); closeModal(); fiNotify('Charge enregistrée.'); render();
-};
+});
 const SCPF_CH = { pc35: { four: 'Parking Saint-Ambroise', num: 'PSA-301127', ty: 'transport_personnes', dt: '2027-11-30', lines: [{ r: 20, ht: 1042, tva: 208 }] } };
-A.chsc = ds => {
+A.chsc = ecrit('transition.ctypes', ds => {
   const d = ds.d || PER[S.per].d, x = chargeDe(Object.assign({ d }, ds)); if (!x || !x.p) return;
   const A_ = accesCh(d, ds.m || (isSoc() ? 'soc' : 'cab'));
   if (x.st === 'ok') return fiRefuse(TX_CH.REFUS_VALIDEE_SAISIE);
@@ -651,8 +651,8 @@ A.chsc = ds => {
   const xx = pf && !x.L.length ? Object.assign({}, x, { four: pf.four, num: pf.num, ty: pf.ty, dt: pf.dt, L: pf.lines }) : x;
   fiModal({ f: 'chsc', h: 'Écrire les chiffres', w: 'w4', hid: { id: x.id, m: ds.m || '' }, submit: A_.comptable ? 'Enregistrer et valider' : 'Enregistrer',
     d: x.renv ? '<b>Mot du comptable :</b> « ' + esc(x.renv.motif) + ' »' : '', body: formCh(d, A_, xx, {}) });
-};
-F.chsc = (f, form) => {
+});
+F.chsc = ecrit('transition.e', (f, form) => {
   const d = f.get('d'), A_ = accesCh(d, f.get('m') || (isSoc() ? 'soc' : 'cab')), x = chargesCh(d).find(y => y.id === f.get('id')); if (!x || !x.p) return;
   if (x.st === 'ok') return fiRefuse(TX_CH.REFUS_VALIDEE_SAISIE);
   const v = lireCh(f, form, d, A_, x); if (!v) return;
@@ -667,16 +667,16 @@ F.chsc = (f, form) => {
     notify('cab:' + d, PER[S.per].n + ' a écrit les chiffres d’une charge : ' + (p.four || '') + (p.ttc ? ' (' + enEuros(p.ttc) + ')' : ''), { v: 'dos', d, t: 'charges' });
   }
   tick(1); closeModal(); fiNotify('Chiffres enregistrés.'); render();
-};
-A.chval = ds => {
+});
+A.chval = affichage(ds => {
   const d = ds.d || PER[S.per].d, x = chargeDe(Object.assign({ d }, ds)); if (!x) return;
   const A_ = accesCh(d, ds.m || (isSoc() ? 'soc' : 'cab'));
   if (!A_.valide) return fiRefuse(TX_CH.REFUS_VALIDER_DROIT);
   if (x.st === 'ok') return fiRefuse('Cette charge est déjà validée.');
   if (x.st !== 'av') return fiRefuse(TX_CH.REFUS_VALIDER_ETAT);
   fiConfirm({ f: 'chval', h: 'Valider la charge', d: 'Une fois validée, la charge et sa pièce ne s’effacent plus ; elle ne se corrige plus que par « Corriger », avec un motif.', submit: 'Valider', icon: 'h-check', ic: 'success', sc: 'success', hid: { d, id: x.id, m: ds.m || '' } });
-};
-F.chval = f => {
+});
+F.chval = ecrit('transition.e', f => {
   const d = f.get('d'), A_ = accesCh(d, f.get('m') || (isSoc() ? 'soc' : 'cab')), x = chargesCh(d).find(y => y.id === f.get('id')); if (!x || !x.p) return;
   if (!A_.valide) return fiRefuse(TX_CH.REFUS_VALIDER_DROIT);
   if (x.st !== 'av') return fiRefuse(TX_CH.REFUS_VALIDER_ETAT);
@@ -689,14 +689,14 @@ F.chval = f => {
   notify('soc:' + d, PER[S.per].n + ' a validé la charge « ' + (p.four || typeChLab(p.ty)) + ' » (' + enEuros(p.ttc || 0) + ')', { v: 'fin', t: 'charges' }); S.nt[0].mg = p.mg || null;
   logA(d, 'Charge validée : ' + (p.four || typeChLab(p.ty)) + ', ' + enEuros(p.ttc || 0) + ' TTC');
   tick(2); closeModal(); fiNotify('Charge validée.'); render();
-};
-A.chrenv = ds => {
+});
+A.chrenv = affichage(ds => {
   const d = ds.d || PER[S.per].d, x = chargeDe(Object.assign({ d }, ds)); if (!x) return;
   const A_ = accesCh(d, ds.m || 'cab'); if (!A_.renvoie) return fiRefuse(TX_CH.REFUS_RENVOI_DROIT);
   fiModal({ f: 'chrenv', h: 'Renvoyer la charge au client', w: 'w2', submit: 'Renvoyer', sc: 'danger', hid: { d, id: x.id, m: ds.m || '' },
     body: fx.ta('mot', 'Votre mot au client', { req: 1, max: 500, help: 'Par exemple : « pièce illisible », « ce n’est pas la bonne facture ».', val: x.id === 'pc32' ? '' : '' }) });
-};
-F.chrenv = f => {
+});
+F.chrenv = ecrit('transition.req', f => {
   const d = f.get('d'), A_ = accesCh(d, f.get('m') || 'cab'), x = chargesCh(d).find(y => y.id === f.get('id')); if (!x || !x.p) return;
   if (!A_.renvoie) return fiRefuse(TX_CH.REFUS_RENVOI_DROIT);
   if (!['av', 'sc'].includes(x.st)) return fiRefuse('Seule une charge à valider, ou une pièce sans chiffres, se renvoie au client.');
@@ -706,15 +706,15 @@ F.chrenv = f => {
   notify('soc:' + d, PER[S.per].n + ' vous a renvoyé une charge : « ' + mot + ' »', { v: 'fin', t: 'charges' }); S.nt[0].mg = p.mg || null;
   logA(d, 'Charge renvoyée au client : ' + (p.four || 'pièce sans chiffres') + ' (« ' + mot + ' »)');
   tick(1); closeModal(); fiNotify('Charge renvoyée au client.'); render();
-};
-A.chcorr = ds => {
+});
+A.chcorr = ecrit('transition.ctypes', ds => {
   const d = ds.d || PER[S.per].d, x = chargeDe(Object.assign({ d }, ds)); if (!x) return;
   const A_ = accesCh(d, ds.m || (isSoc() ? 'soc' : 'cab'));
   if (!A_.valide) return fiRefuse(TX_CH.REFUS_CORR_DROIT);
   if (x.st !== 'ok' || !x.e) return fiRefuse('Seule une charge validée se corrige ; avant sa validation, ses chiffres se modifient.');
   fiModal({ f: 'chcorr', h: 'Corriger une charge validée', w: 'w4', submit: 'Corriger', hid: { k: x.k, m: ds.m || '' }, d: 'La charge et sa pièce restent ; la correction et son motif s’inscrivent au journal d’audit.', body: formCh(d, A_, x, { piece: false, motif: true }) });
-};
-F.chcorr = (f, form) => {
+});
+F.chcorr = ecrit('transition.e', (f, form) => {
   const d = f.get('d'), A_ = accesCh(d, f.get('m') || (isSoc() ? 'soc' : 'cab')), x = chargesCh(d).find(y => y.k === f.get('k')); if (!x || !x.e) return;
   if (!A_.valide) return fiRefuse(TX_CH.REFUS_CORR_DROIT);
   const motif = fval(f, 'motif'); if (!motif) return fiRefuse(TX_CH.REFUS_SANS_MOTIF);
@@ -733,71 +733,71 @@ F.chcorr = (f, form) => {
   notify('soc:' + d, PER[S.per].n + ' a corrigé la charge « ' + (v.four || '') + ' » : ' + motif, { v: 'fin', t: 'charges' }); S.nt[0].mg = v.mg || null;
   logA(d, 'Charge validée corrigée : ' + (v.four || typeChLab(v.ty)) + ' (avant : ' + avant + ' ; motif : ' + motif + ')');
   tick(2); closeModal(); fiNotify('Charge corrigée.'); render();
-};
-A.chdel = ds => {
+});
+A.chdel = affichage(ds => {
   const d = ds.d || PER[S.per].d, x = chargeDe(Object.assign({ d }, ds)); if (!x) return;
   if (x.st === 'ok') return fiRefuse(TX_CH.REFUS_VALIDEE);
   fiConfirm({ f: 'chdel', h: 'Supprimer la charge', d: 'La charge et sa pièce s’effacent ; la suppression s’inscrit au journal d’audit.', submit: 'Supprimer', icon: 'h-trash', ic: 'danger', sc: 'danger', hid: { d, id: x.id, m: ds.m || '' } });
-};
-F.chdel = f => {
+});
+F.chdel = ecrit('transition.log', f => {
   const d = f.get('d'), A_ = accesCh(d, f.get('m') || (isSoc() ? 'soc' : 'cab')), x = chargesCh(d).find(y => y.id === f.get('id')); if (!x || !x.p) return;
   if (x.st === 'ok') return fiRefuse(TX_CH.REFUS_VALIDEE);
   if (!(x.by === PER[S.per].n || A_.valide || A_.prop)) return fiRefuse(TX_CH.REFUS_SUPPR_DROIT);
   x.p.st = 'del'; x.p.del = { by: S.per, at: stamp() };
   logA(d, 'Charge supprimée : ' + (x.four || typeChLab(x.ty)) + (x.ttc ? ', ' + enEuros(x.ttc) + ' TTC' : ''));
   tick(1); closeModal(); fiNotify('Charge supprimée.'); render();
-};
-A.chview = ds => {
+});
+A.chview = affichage(ds => {
   const d = ds.d || PER[S.per].d, x = chargeDe(Object.assign({ d }, ds)); if (!x) return;
   const p = x.p, e = etatCh(x);
   const il = fiIl([['Type', esc(typeChLab(x.ty))], ['Établissement', x.mg ? esc(etabLab(d, x.mg)) : 'Toute la société'], ['Fournisseur', esc(x.four)], ['N° de la pièce', esc(x.num)], ['Date de la pièce', fd(x.dt)], ['Date de paiement', x.dp ? fd(x.dp) : ''], ['Mois de TVA', esc(ucf(nomDuMois(x.ym)))],
     ['État', `<span class="piliqi-charges__etat"><span class="piliqi-charges__case piliqi-charges__case--${e.v}" aria-hidden="true">${e.s}</span>${e.l}</span>`], ['HT', enEuros(x.ht)], ['TVA', enEuros(x.tva)], ['TTC', enEuros(x.ttc)], ['TVA déductible', enEuros(x.ded)], ['Origine', ORIGINE_CH[x.or]], ['Note', esc(x.note)]], 2);
   const doc = p && p.kind === 'achat' && typeof docPreview === 'function' ? docPreview(p) : `<div class="photo">${hi('doc', 36)}<b>${esc(x.fn || 'Pièce de la charge')}</b></div>`;
   fiModal({ h: esc(x.fn || 'La pièce'), w: 'w4', body: `<div class="pc-piece"><div class="pdoc">${doc}</div><div>${il}</div></div>`, foot: `<button type="button" class="fi-btn gray" data-a="mclose">Fermer</button>` });
-};
+});
 
 /* ------------------------------------------------------------------ types de charge de la société */
 function typesUtilises(d) { const u = new Set(chargesCh(d).map(x => x.ty)); S.PC.filter(p => p.d === d && p.st !== 'del').forEach(p => p.ty && u.add(p.ty)); return u; }
 function typesSupprimables(d) { const u = typesUtilises(d); return typesCh(d).soc.filter(t => !u.has('societe:' + t.id)); }
 const modeTypes = m => m || (isSoc() ? 'soc' : 'cab');
-A.chtypes = ds => {
+A.chtypes = ecrit('transition.ctypes', ds => {
   const d = ds.d, m = modeTypes(ds.m), A_ = accesCh(d, m); if (!A_.types || !A_.act) return fiRefuse(TX_CH.REFUS_TYPES_DROIT);
   const T = typesCh(d), soc = T.soc.slice().sort((a, b) => a.l.localeCompare(b.l));
   fiModal({ f: 'chtypes', h: 'Types de charge', w: 'w4', hid: { d, m }, submit: 'Enregistrer', d: 'Les types habituels ont leur ligne dans le tableau même sans charge, pour voir les mois qui manquent. Un type de la société déjà utilisé ne se supprime pas : il s’archive et n’est plus proposé.',
     body: fx.cbl('hab', 'Types habituels (liste de PILIQI)', TYPES_PILIQI.map(k => [k, CHG_TYPES[k]]), { vals: T.hab, cols: 3 }) + (soc.length ? fx.cbl('archives', 'Types de la société archivés', soc.map(t => [t.id, t.l]), { vals: soc.filter(t => t.arch).map(t => t.id), cols: 2 }) : '') });
-};
-F.chtypes = f => {
+});
+F.chtypes = ecrit('transition.ctypes', f => {
   const d = f.get('d'), T = typesCh(d); if (!accesCh(d, modeTypes(f.get('m'))).types) return fiRefuse(TX_CH.REFUS_TYPES_DROIT);
   T.hab = fall(f, 'hab').filter(k => TYPES_PILIQI.includes(k)); const archives = fall(f, 'archives'); T.soc.forEach(t => { t.arch = archives.includes(t.id) ? 1 : 0; });
   logA(d, 'Types de charge habituels choisis : ' + (T.hab.map(k => CHG_TYPES[k].toLowerCase()).join(', ') || 'aucun'));
   closeModal(); fiNotify('Types de charge enregistrés.'); render();
-};
-A.chtyadd = ds => {
+});
+A.chtyadd = affichage(ds => {
   const d = ds.d, m = modeTypes(ds.m); if (!accesCh(d, m).types) return fiRefuse(TX_CH.REFUS_TYPES_DROIT);
   fiModal({ f: 'chtyadd', h: 'Ajouter un type de charge', w: 'w2', submit: 'Ajouter', hid: { d, m },
     body: fx.text('nom', 'Nom du type', { req: 1, max: 80 }) + fx.sel('nat', 'Nature', [['biens', 'Biens'], ['services', 'Services']], { val: 'services', req: 1, help: 'Biens : la TVA se déduit au mois de la pièce. Services : au mois du paiement, sauf si le fournisseur a opté pour les débits.' }) });
-};
-F.chtyadd = f => {
+});
+F.chtyadd = ecrit('transition.ctypes', f => {
   const d = f.get('d'), nom = fval(f, 'nom').replace(/\s+/g, ' '); if (!accesCh(d, modeTypes(f.get('m'))).types) return fiRefuse(TX_CH.REFUS_TYPES_DROIT);
   if (!nom) return fiRefuse(TX_CH.REFUS_NOM);
   if (TYPES_PILIQI.some(k => pnorm(CHG_TYPES[k]) === pnorm(nom))) return fiRefuse(TX_CH.REFUS_DE_PILIQI);
   const T = typesCh(d); if (T.soc.some(t => pnorm(t.l) === pnorm(nom))) return fiRefuse(TX_CH.REFUS_DEJA);
   T.soc.push({ id: uid('ty'), l: nom, nat: f.get('nat') === 'biens' ? 'biens' : 'services', arch: 0 });
   logA(d, 'Type de charge ajouté : ' + nom); closeModal(); fiNotify('Type ajouté.'); render();
-};
-A.chtydel = ds => {
+});
+A.chtydel = affichage(ds => {
   const d = ds.d, m = modeTypes(ds.m); if (!accesCh(d, m).types) return fiRefuse(TX_CH.REFUS_TYPES_DROIT);
   const L = typesSupprimables(d); if (!L.length) return fiRefuse(TX_CH.REFUS_UTILISE);
   fiModal({ f: 'chtydel', h: 'Supprimer un type de charge', w: 'w2', submit: 'Supprimer', sc: 'danger', hid: { d, m }, d: 'Seul un type de la société qu’aucune charge ne porte se supprime ; un type déjà utilisé s’archive, dans « Types de charge ».',
     body: fx.sel('ty', 'Type de la société', L.map(t => [t.id, t.l]), { req: 1, ph: 'Choisissez une option' }) });
-};
-F.chtydel = f => {
+});
+F.chtydel = ecrit('transition.ctypes', f => {
   const d = f.get('d'), id = f.get('ty'), T = typesCh(d), t = T.soc.find(x => x.id === id);
   if (!accesCh(d, modeTypes(f.get('m'))).types) return fiRefuse(TX_CH.REFUS_TYPES_DROIT);
   if (!t) return fiRefuse('Ce type de charge n’existe pas dans cette société.');
   if (typesUtilises(d).has('societe:' + id)) return fiRefuse(TX_CH.REFUS_UTILISE);
   T.soc = T.soc.filter(x => x.id !== id); logA(d, 'Type de charge supprimé : ' + t.l); closeModal(); fiNotify('Type supprimé.'); render();
-};
+});
 
 /* ------------------------------------------------------------------ crédit de TVA : indiquer, modifier, confirmer, corriger */
 function periodesDeclarables(d) { return periodesCh(d, TODAY.slice(0, 7)).filter(periodeFinie).reverse(); }
@@ -806,14 +806,14 @@ const champSolde = (lab, val) => fx.text('solde', lab, { req: 1, max: 30, ph: '-
 function lireSolde(f) { const s = centimes(f.get('solde')); if (s == null || isNaN(s)) { fiRefuse('Écrivez le solde en euros, par exemple -1 250,00.'); return null; } if (s > 0) { fiRefuse(TX_CR.REFUS_POSITIF); return null; } return s; }
 function credFait(d, log, nt) { if (S.cred && S.cred[d]) { const a = ancreCh(d); if (a) { S.cred[d].st = a.v ? (a.motif ? 'corrige' : 'verifie') : 'a_verifier'; S.cred[d].cabinet = -a.solde; S.cred[d].dtv = a.vat || S.cred[d].dtv; S.cred[d].par = a.vby || S.cred[d].par; } } logA(d, log); tick(1); closeModal(); fiNotify(nt); render(); }
 const modeCredit = d => isSoc() ? (estProprietaire() ? 'declare' : null) : (can('prod') && !MIRV ? 'verifie' : null);
-A.crdecl = ds => {
+A.crdecl = affichage(ds => {
   const d = ds.d, m = modeCredit(d); if (!m) return fiRefuse(TX_CR.REFUS);
   if (creditEnCours(d)) return fiRefuse(TX_CR.REFUS_UN_SEUL);
   const L = periodesDeclarables(d), deja = creditsCh(d).map(c => c.per);
   fiModal({ f: 'crdecl', h: 'Votre crédit de TVA', w: 'w2', hid: { d }, d: esc(TX_CR.CONSEIL),
     body: fx.sel('per', cadenceT(d) ? 'Trimestre de cette déclaration' : 'Mois de cette déclaration', L.map(p => [p, ucf(libPeriode(d, p)) + (deja.includes(p) ? ' (déjà indiqué)' : '')]), { req: 1, val: L.find(p => !deja.includes(p)) || L[0] }) + champSolde('Solde de cette déclaration (négatif pour un crédit, 0 € si aucun)') });
-};
-F.crdecl = f => {
+});
+F.crdecl = ecrit('transition.cred', f => {
   const d = f.get('d'), m = modeCredit(d); if (!m) return fiRefuse(TX_CR.REFUS);
   const per = f.get('per'); if (!periodesDeclarables(d).includes(per)) return fiRefuse('Cette période ne se déclare pas encore.');
   if (creditEnCours(d)) return fiRefuse(TX_CR.REFUS_UN_SEUL);
@@ -822,13 +822,13 @@ F.crdecl = f => {
   creditsCh(d).push({ id: uid('cr'), per, solde: s, by: PER[S.per].n, comme: cab ? 'cab' : 'prop', at: TODAY, v: cab ? 1 : 0, vby: cab ? PER[S.per].n : null, vat: cab ? TODAY : null });
   if (!cab) notify('cab:' + d, PER[S.per].n + ' a indiqué son crédit de TVA : ' + enEuros(s) + ' (déclaration ' + deLaPeriode(d, per) + ')', { v: 'dos', d, t: 'tva' });
   credFait(d, 'Crédit de TVA d’une déclaration indiqué : ' + enEuros(s) + ' (déclaration ' + deLaPeriode(d, per) + ')', 'Crédit de TVA enregistré.');
-};
-A.crmod = ds => {
+});
+A.crmod = affichage(ds => {
   const d = ds.d, c = creditsCh(d).find(x => x.id === ds.id); if (!c) return;
   if (modeCredit(d) !== 'declare') return fiRefuse(TX_CR.REFUS_MODIF_DROIT);
   fiModal({ f: 'crmod', h: 'Modifier le crédit de TVA', w: 'w2', hid: { d, id: c.id }, d: 'Un crédit vérifié par votre comptable repasse « à vérifier ». ' + esc(TX_CR.CONSEIL), body: champPeriodeCredit(d, c.per) + champSolde('Solde de cette déclaration (négatif pour un crédit, 0 € si aucun)', c.solde) });
-};
-F.crmod = f => {
+});
+F.crmod = ecrit('transition.cred', f => {
   const d = f.get('d'), c = creditsCh(d).find(x => x.id === f.get('id')); if (!c) return;
   if (modeCredit(d) !== 'declare') return fiRefuse(TX_CR.REFUS_MODIF_DROIT);
   const per = f.get('per') || c.per; if (!periodesDeclarables(d).includes(per)) return fiRefuse('Cette période ne se déclare pas encore.');
@@ -836,28 +836,28 @@ F.crmod = f => {
   const old = c.solde; Object.assign(c, { per, solde: s, by: PER[S.per].n, comme: 'prop', at: TODAY, v: 0, vby: null, vat: null, motif: null });
   notify('cab:' + d, PER[S.per].n + ' a modifié son crédit de TVA : ' + enEuros(s), { v: 'dos', d, t: 'tva' });
   credFait(d, 'Crédit de TVA d’une déclaration modifié : ' + enEuros(old) + ' → ' + enEuros(s), 'Crédit de TVA modifié.');
-};
-A.credok = ds => {
+});
+A.credok = ecrit('transition.cred_d', ds => {
   const d = ds.d, c = ds.id ? creditsCh(d).find(x => x.id === ds.id) : ancreCh(d); if (!c) return;
   if (modeCredit(d) !== 'verifie') return fiRefuse(TX_CR.REFUS_CONF_DROIT);
   if (c.v) return fiRefuse(TX_CR.REFUS_DEJA_VERIFIE);
   fiConfirm({ f: 'credok', h: 'Confirmer le crédit de TVA', d: 'Vous confirmez ce montant, lu à la ligne « Crédit de TVA à reporter » de la déclaration : il devient « vérifié par le comptable », avec votre nom et la date.', submit: 'Confirmer', icon: 'h-check', ic: 'success', sc: 'success', hid: { d, id: c.id } });
-};
-F.credok = f => {
+});
+F.credok = ecrit('transition.cred', f => {
   const d = f.get('d'), c = creditsCh(d).find(x => x.id === f.get('id')); if (!c) return;
   if (modeCredit(d) !== 'verifie') return fiRefuse(TX_CR.REFUS_CONF_DROIT);
   Object.assign(c, { v: 1, vby: PER[S.per].n, vat: TODAY, motif: null });
   notify('soc:' + d, PER[S.per].n + ' a vérifié votre crédit de TVA : ' + enEuros(c.solde), { v: 'fin', t: 'tva' });
   credFait(d, 'Crédit de TVA vérifié : ' + enEuros(c.solde) + ' (déclaration ' + deLaPeriode(d, c.per) + ')', 'Crédit de TVA vérifié.');
-};
-A.credfix = ds => {
+});
+A.credfix = ecrit('transition.cred_d', ds => {
   const d = ds.d, c = ds.id ? creditsCh(d).find(x => x.id === ds.id) : ancreCh(d); if (!c) return;
   if (modeCredit(d) !== 'verifie') return fiRefuse(TX_CR.REFUS_CORR_DROIT);
   const lu = c.ref != null ? c.ref : c.solde;
   fiModal({ f: 'credfix', h: 'Corriger le crédit de TVA', w: 'w2', hid: { d, id: c.id }, d: 'La correction et son motif s’inscrivent au journal d’audit de la société, avec l’ancien et le nouveau montant.',
     body: champPeriodeCredit(d, c.per) + champSolde('Solde corrigé (négatif pour un crédit, 0 € si aucun)', lu) + fx.ta('motif', 'Motif de la correction', { req: 1, max: 500, val: c.ref != null ? 'Ligne « Crédit de TVA à reporter » de la déclaration ' + deLaPeriode(d, c.per) + ' : ' + enEuros(-c.ref) + '.' : '' }) });
-};
-F.credfix = f => {
+});
+F.credfix = ecrit('transition.cred', f => {
   const d = f.get('d'), c = creditsCh(d).find(x => x.id === f.get('id')); if (!c) return;
   if (modeCredit(d) !== 'verifie') return fiRefuse(TX_CR.REFUS_CORR_DROIT);
   const s = lireSolde(f); if (s == null) return; const motif = fval(f, 'motif');
@@ -867,7 +867,7 @@ F.credfix = f => {
   const old = c.solde; Object.assign(c, { per, solde: s, v: 1, vby: PER[S.per].n, vat: TODAY, motif });
   notify('soc:' + d, PER[S.per].n + ' a corrigé votre crédit de TVA : ' + enEuros(s) + ' au lieu de ' + enEuros(old), { v: 'fin', t: 'tva' });
   credFait(d, 'Crédit de TVA corrigé : ' + enEuros(old) + ' → ' + enEuros(s) + ' (motif : ' + motif + ')', 'Crédit de TVA corrigé.');
-};
+});
 /* la page TVA (société, dossier du cabinet, dossier vu par le cabinet, page TVA d'un client du cabinet) : seule place du bloc du crédit */
 const accesCreditTva = (d, mode) => sansTvaCh(d) ? null : (A_ => A_.credit ? A_ : null)(accesCh(d, mode === 'cab' ? 'cab' : 'soc'));
 function blocCreditTva(d, mode) { const A_ = accesCreditTva(d, mode); return A_ ? blocCreditCh(d, A_) : ''; }
@@ -928,12 +928,12 @@ function revenirALaCase() {
   const c = caseOuverte; if (!ouvrirLaCase(c.d, c.ty, c.ym, c.m)) caseOuverte = null;
 }
 ['chadd', 'chsc', 'chval', 'chrenv', 'chcorr', 'chdel', 'chview'].forEach(k => {
-  const a0 = A[k]; A[k] = (ds, el, e) => { if (!laCaseEstAffichee()) caseOuverte = null; return a0(ds, el, e); };
-  const f0 = F[k]; if (f0) F[k] = (f, form) => { const r = f0(f, form); if (!document.querySelector('#modal').innerHTML.trim()) revenirALaCase(); return r; };
+  const a0 = A[k]; A[k] = reprendreLaMarque(a0, (ds, el, e) => { if (!laCaseEstAffichee()) caseOuverte = null; return a0(ds, el, e); });
+  const f0 = F[k]; if (f0) F[k] = reprendreLaMarque(f0, (f, form) => { const r = f0(f, form); if (!document.querySelector('#modal').innerHTML.trim()) revenirALaCase(); return r; });
 });
 {
   const m0 = A.mclose, b0 = A['mclose-bg'];
   const fermer = () => { if (caseOuverte && !laCaseEstAffichee()) { closeModal(); revenirALaCase(); } else { caseOuverte = null; closeModal(); } };
-  A.mclose = (ds, el, e) => caseOuverte ? fermer() : m0(ds, el, e);
-  A['mclose-bg'] = (ds, el, e) => { if (!caseOuverte) return b0(ds, el, e); if (e && e.target === el) fermer(); };
+  A.mclose = affichage((ds, el, e) => caseOuverte ? fermer() : m0(ds, el, e));
+  A['mclose-bg'] = affichage((ds, el, e) => { if (!caseOuverte) return b0(ds, el, e); if (e && e.target === el) fermer(); });
 }

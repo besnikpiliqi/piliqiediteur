@@ -43,12 +43,21 @@ function chargerLaBase({ parties = true } = {}) {
     Introuvable, ErreurTechnique })`, contexte);
 }
 
-/** Les fichiers de la page dans l'ordre de build.py (plan, 1.2), sans ceux des modules à venir. */
+/** La liste des fichiers de la page (demo/fichiers-de-la-page.json), la même que celle de build.py (plan, 1.2). */
+const LISTE_DES_FICHIERS = JSON.parse(fs.readFileSync(path.join(DOSSIER_DE_LA_MAQUETTE, 'demo', 'fichiers-de-la-page.json'), 'utf8'));
+/**
+ * Les fichiers de la base et des données fictives, dans l'ordre de build.py, par leur chemin depuis demo/base/
+ * (« moteur.js », « ../fictif/m01.js ») ; la démonstration (le DOM) ne se charge pas ici.
+ */
 const FICHIERS_DE_LA_PAGE = Object.freeze([
-  'empreinte.js', 'numeros.js', 'schema.js', 'sql.js', 'declencheurs.js', ...PARTIES, 'moteur.js', 'referentiels.js',
-  'session.js', 'lire.js', 'lectures-permises.js', 'autorisations.js', 'messages.js', 'gestes.js', 'gestes/m01.js',
-  'serveur.js', 'persistance.js', 'onglets.js',
+  ...LISTE_DES_FICHIERS.base.map((fichier) => fichier.replace(/^base\//u, '')),
+  ...LISTE_DES_FICHIERS.fictif.map((fichier) => `../${fichier}`),
 ]);
+/**
+ * Les gestes « transition.<clé> » (gestes/transitions.js) ne servent qu'au marquage des fonctions de l'écran ; la page
+ * des tests de la base ne les charge pas (son catalogue est celui des gestes réels), sauf { transitions: true }.
+ */
+const FICHIER_DES_TRANSITIONS = 'gestes/transitions.js';
 const CATALOGUE = path.join(DOSSIER_DE_LA_MAQUETTE, 'demo', 'messages-fr.json');
 
 const scripts = new Map();
@@ -91,17 +100,20 @@ const SANS_HASARD_NI_HEURE_REELLE = new vm.Script(`(() => {
 
 /**
  * Une page neuve, comme un onglet : tous les fichiers de base/ dans l'ordre de build.py, avec le catalogue des
- * messages, dans un contexte vm à part, sans hasard ni heure réelle. `console` reçoit ce que la page inscrirait à la
+ * messages, dans un contexte vm à part, sans hasard ni heure réelle ; avec { transitions: true }, aussi les gestes de
+ * transition. `console` reçoit ce que la page inscrirait à la
  * console. Rend les noms globaux de la page.
  */
-function chargerLaPage({ console: consoleDeLaPage = { error: () => {} } } = {}) {
+function chargerLaPage({ console: consoleDeLaPage = { error: () => {} }, transitions = false } = {}) {
   const contexte = vm.createContext({ console: consoleDeLaPage });
   SANS_HASARD_NI_HEURE_REELLE.runInContext(contexte);
   vm.runInContext(`const MESSAGES_FR = Object.freeze(${JSON.stringify(leCatalogue())});`, contexte, { filename: 'messages-fr.json' });
-  FICHIERS_DE_LA_PAGE.forEach((fichier) => script(fichier).runInContext(contexte));
+  vm.runInContext(`const TABLES_EN_SERVICE = Object.freeze(${JSON.stringify(JSON.parse(fs.readFileSync(path.join(DOSSIER_DE_LA_BASE, 'tables-en-service.json'), 'utf8')))});`, contexte, { filename: 'tables-en-service.json' });
+  vm.runInContext(`const NUMEROS_FICTIFS = Object.freeze(${JSON.stringify(JSON.parse(fs.readFileSync(path.join(DOSSIER_DE_LA_MAQUETTE, 'demo', 'fictif', 'numeros-fictifs.json'), 'utf8')))});`, contexte, { filename: 'numeros-fictifs.json' });
+  FICHIERS_DE_LA_PAGE.filter((fichier) => transitions || fichier !== FICHIER_DES_TRANSITIONS).forEach((fichier) => script(fichier).runInContext(contexte));
   return vm.runInContext(`({ SCHEMA, SqlPredicat, DECLENCHEURS, Moteur, RefusBase, RefusMetier, RefusAutorisation, Introuvable,
     ErreurTechnique, Empreinte, Numeros, REFERENTIELS, __base, Session, Lire, LP, Autorisations, Messages, GESTES, serveur,
-    Persistance, Onglets, MESSAGES_FR, globalThis })`, contexte);
+    Persistance, Onglets, MESSAGES_FR, TABLES_EN_SERVICE, NUMEROS_FICTIFS, Horloge, FICTIF, globalThis })`, contexte);
 }
 
 const referentiels = new Map();

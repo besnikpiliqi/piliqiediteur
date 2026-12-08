@@ -104,24 +104,24 @@ function lxPage(o, r) {
 }
 function lxMaj(page1 = true) { const o = lxDerniere, box = o && document.getElementById('liste-' + o.id); if (!box) return render(); box.innerHTML = lxTableau(o, page1 ? Object.assign({}, route(), { p: 1 }) : route()); }
 const lxCles = o => [...new Set([...(o.filtres || []).map(f => f.k), ...(o.tuiles || []).filter(t => t.k).map(t => t.k)])];
-A.lxt = ds => { const o = lxDerniere; if (!o) return; if (!ds.k) return go(lxRoute(Object.fromEntries([...o.tuiles.filter(t => t.k).map(t => [t.k, '']), ['p', '']]))); go(lxRoute({ [ds.k]: lxVal(route(), ds.k) === ds.v ? '' : ds.v, p: '' })); };
-A.lxf = ds => go(lxRoute({ [ds.k]: ds.v, p: '' }));
-A.lxtri = ds => {
+A.lxt = affichage(ds => { const o = lxDerniere; if (!o) return; if (!ds.k) return go(lxRoute(Object.fromEntries([...o.tuiles.filter(t => t.k).map(t => [t.k, '']), ['p', '']]))); go(lxRoute({ [ds.k]: lxVal(route(), ds.k) === ds.v ? '' : ds.v, p: '' })); });
+A.lxf = affichage(ds => go(lxRoute({ [ds.k]: ds.v, p: '' })));
+A.lxtri = affichage(ds => {
   const o = lxDerniere, r = route(), c = o && o.cols.find(x => x.k === ds.k); if (!c) return;
   const on = (r.tri || o.tri) === ds.k, sens = r.tri ? r.sens : o.sens;
   go(lxRoute({ tri: ds.k, sens: on ? (sens === 'desc' ? 'asc' : 'desc') : (c.desc ? 'desc' : 'asc'), p: '' }));
-};
-A.lxpage = ds => go(lxRoute({ p: ds.p }));
-A.lxvide = () => { const o = lxDerniere; if (!o) return; lxRech[o.id] = ''; go(lxRoute(Object.fromEntries([...lxCles(o).map(k => [k, '']), ['p', '']]))); };
-A.lxcols = (ds, el) => {
+});
+A.lxpage = affichage(ds => go(lxRoute({ p: ds.p })));
+A.lxvide = affichage(() => { const o = lxDerniere; if (!o) return; lxRech[o.id] = ''; go(lxRoute(Object.fromEntries([...lxCles(o).map(k => [k, '']), ['p', '']]))); });
+A.lxcols = affichage((ds, el) => {
   const o = lxDerniere; if (!o) return;
   openPop(`<div class="cx-menu"><p class="cx-mh">Colonnes affichées</p>${o.cols.filter(c => c.opt).map(c => `<label class="fi-chk"><input type="checkbox" data-c="lxcol" data-k="${c.k}"${lxVue(o, c) ? ' checked' : ''}><span>${c.h}</span></label>`).join('')}</div>`, el, 'cx-popm');
   const p = $('#pop'), b = el.getBoundingClientRect(); p.style.width = '240px'; p.style.left = Math.max(12, Math.min(window.innerWidth - 252, b.right - 240)) + 'px';
-};
-CH.lxcol = el => { const o = lxDerniere; if (!o) return; (lxCols[o.id] = lxCols[o.id] || {})[el.dataset.k] = el.checked; lxMaj(false); };
-CH.lxs = el => go(lxRoute({ [el.dataset.k]: el.value, p: '' }));
-CH.lxper = el => go(lxRoute({ n: el.value, p: '' }));
-I.lxq = el => { lxRech[el.dataset.id] = el.value; lxMaj(); };
+});
+CH.lxcol = affichage(el => { const o = lxDerniere; if (!o) return; (lxCols[o.id] = lxCols[o.id] || {})[el.dataset.k] = el.checked; lxMaj(false); });
+CH.lxs = affichage(el => go(lxRoute({ [el.dataset.k]: el.value, p: '' })));
+CH.lxper = affichage(el => go(lxRoute({ n: el.value, p: '' })));
+I.lxq = affichage(el => { lxRech[el.dataset.id] = el.value; lxMaj(); });
 /* une ligne s'ouvre d'un clic n'importe où, sauf sur un bouton, un lien ou un champ */
 document.addEventListener('click', e => {
   if (e.defaultPrevented || e.button !== 0) return;

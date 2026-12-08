@@ -69,7 +69,7 @@ function band() {
   <button class="bb" data-a="tour">${ic('play', 16)}<span class="hide-s">Parcours guidé</span><span class="pill">${done}/${total}</span></button>
   <button class="bb" data-a="reset" aria-label="Réinitialiser la démonstration">${ic('refresh', 16)}<span class="hide-s">Réinitialiser</span></button></div>`;
 }
-CH.whosel = el => A.as({ p: el.value });
+CH.whosel = ecrit('transition.per', el => A.as({ p: el.value }));
 function topbar() {
   const p = PER[S.per], n = unread().length, soc = p.sp === 'soc';
   return `<header class="top">
@@ -82,10 +82,10 @@ function topbar() {
   <button class="who" data-a="who" aria-label="Changer de personne">${av(S.per)}<span class="who-t"><b>${esc(p.n)}</b><small>${esc(p.r)}</small></span>${ic('down', 14)}</button>
   </header>`;
 }
-A.who = (ds, el) => {
+A.who = affichage((ds, el) => {
   const g = ks => ks.map(k => `<button class="pi${k === S.per ? ' on' : ''}" data-a="as" data-p="${k}">${av(k)}<span><b>${esc(PER[k].n)}</b><small>${esc(PER[k].r)}</small></span>${k === S.per ? ic('check', 16) : ''}</button>`).join('');
   openPop(`<div class="pop-h">Qui regarde ?</div>${WHOG.map(([lab, ks]) => `<div class="pop-g">${esc(lab)}</div>${g(ks)}`).join('')}`, el, 'wide scroll');
-};
+});
 function myNotifs() {
   const p = PER[S.per];
   return S.nt.filter(n => {
@@ -287,21 +287,21 @@ function mirView(d, r) {
   </div><div class="tabp mir">${inner}</div>`;
 }
 const TABN = { syn: 'Synthèse', fiche: 'Fiche du dossier', pieces: 'Pièces', charges: 'Charges', banque: 'Banque', ecr: 'Écritures', comptes: 'Comptes', tva: 'TVA', stock: 'Stock et occasions', ctrl: 'Contrôles', paie: 'Paie', juridique: 'Juridique', bnc: 'Déclaration 2035', echanges: 'Échanges' };
-A.mirask = ds => askModal('Écran « ' + (TABN[ds.t] || 'Synthèse') + ' » du dossier', '');
-A.ask = ds => askModal(ds.ctx || 'Votre dossier', ds.tx || '');
+A.mirask = affichage(ds => askModal('Écran « ' + (TABN[ds.t] || 'Synthèse') + ' » du dossier', ''));
+A.ask = affichage(ds => askModal(ds.ctx || 'Votre dossier', ds.tx || ''));
 function askModal(ctx, tx) {
   const d = PER[S.per].d, D = DOS[d];
   openModal('Poser une question au cabinet', `<form data-f="ask" id="f-ask"><input type="hidden" name="ctx" value="${esc(ctx)}"><p class="muted small">${ic('info', 14)} À propos de : <b>${esc(ctx)}</b> · la question arrive chez ${esc(PER[D.team.cm].n)} et ${esc(PER[D.team.col].n)}, dans la messagerie du dossier.</p>
     <label class="fl"><span>Votre question</span><textarea name="tx" rows="4" required>${esc(tx)}</textarea></label></form>`,
     btn('Annuler', 'mclose', {}, 'q') + `<button class="b p" type="submit" form="f-ask">${ic('send', 16)}Envoyer</button>`);
 }
-F.ask = f => {
+F.ask = ecrit('transition.msg', f => {
   const d = PER[S.per].d, tx = (f.get('tx') || '').trim(); if (!tx) return;
   const full = '[' + f.get('ctx') + '] ' + tx;
   S.msg.push({ id: uid('m'), d, by: S.per, at: stamp(), tx: full });
   notify('cab:' + d, PER[S.per].n + ' pose une question : « ' + (full.length > 80 ? full.slice(0, 80) + '…' : full) + ' »', { v: 'dos', d, t: 'echanges' });
   logA(d, 'a posé une question au cabinet (' + f.get('ctx') + ')'); tick(1); closeModal(); toast('Question envoyée : le cabinet la retrouve dans le dossier', 'ok'); render();
-};
+});
 
 /* ------------------------------------------------------------------ routeur de la société */
 function viewSocProp(r) {
@@ -508,7 +508,7 @@ function mcDecl(d) {
     grid('g2', card('Vos déclarations de TVA 2027', tvaHist(d)), card('Autres échéances', echList(echeances(d).filter(e => !/^TVA /.test(e.ti)), false))) +
     clair('Depuis le 1er janvier 2027, le régime simplifié de TVA (CA12) n’existe plus : ' + (D.tvaPer === 'T' ? 'avec un chiffre d’affaires d’au plus 1 M€, votre CA3 est trimestrielle.' : 'votre TVA est déclarée chaque mois (CA3).'));
 }
-A.tvaok = ds => {
+A.tvaok = ecrit('transition.req', ds => {
   const q = S.req.find(x => x.id === ds.id); if (!q) return;
   const d = q.d, T = S.tva[d][q.ym];
   if (!scope().accord) return toast('L’accord sur la TVA est donné par le propriétaire de la société.', 'warn');
@@ -516,7 +516,7 @@ A.tvaok = ds => {
   T.st = 'okc'; T.okAt = stamp(); T.okBy = S.per; q.st = 'done'; q.ans = { by: S.per, at: stamp(), tx: 'Accord donné pour ' + eur(T.snap.L32) + '.' };
   notify('cab:' + d, PER[S.per].n + ' a donné son accord sur la TVA ' + perNom(d) + ' (' + eur(T.snap.L32) + ') : à télétransmettre', { v: 'dos', d, t: 'tva' }, 'tva');
   logA(d, 'a donné son accord sur la TVA ' + perNom(d) + ' (' + eur(T.snap.L32) + ')'); tick(1); toast('Accord transmis : le cabinet télétransmet votre déclaration', 'ok'); render();
-};
+});
 
 /* ------------------------------------------------------------------ demandes : charges renvoyées, livre de police, preuve de sortie */
 function sampleFor(q) {
@@ -570,10 +570,10 @@ function renderTour() {
   }).join('')}
   <p class="dnote">Chaque étape se coche toute seule quand l’action est faite. Vous pouvez aussi explorer librement : tous les écrans fonctionnent.</p>`;
 }
-A.reset = () => {
+A.reset = affichage(() => {
   openModal('Réinitialiser la démo', '<p>Toutes les actions faites dans la démo seront effacées et les sept dossiers reviendront à leur état du vendredi 3 décembre 2027 à 9 h 12.</p>',
     btn('Annuler', 'mclose', {}, 'q') + btn('Réinitialiser', 'resetok', {}, 'p'));
-};
+});
 
 /* ------------------------------------------------------------------ recherche */
 function paletteItems() {

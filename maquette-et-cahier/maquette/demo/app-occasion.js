@@ -66,7 +66,7 @@ function entrerEnStock(d, g, Z, ctx) {
 /* ------------------------------------------------------------------ « Factures d'achat » : la ligne de lot */
 const ligneLotForm = (l, j) => `<tr class="pg-lot" data-lot><td>Lot d’occasion · ${esc(l.nom)}<small class="blk pg-gris">À inscrire au livre de police après la validation</small></td><td class="r">1 lot</td><td class="r"><span class="fi-in pg-num"><input value="${n2(l.puHt)}" inputmode="decimal" data-c="achp" data-j="${j}" aria-label="Total du lot hors TVA"><span class="sfx">€</span></span></td><td class="r">${l.t ? tauxTxt(l.t) : 'Sans TVA'}</td><td class="r">${enEuros(l.puHt)}</td><td><button type="button" class="ib" data-a="achx" data-j="${j}" aria-label="Retirer le lot">${hi('x', 18)}</button></td></tr>`;
 const blocLotAchat = () => `<div class="pg-lotadd pg-mt"><p class="fi-desc pg-lot-t"><b>Lot d’occasion</b> à inscrire au livre de police${bulleInfo(AIDE_LOT_ACHAT, 'le lot d’occasion')}</p>${fx.grid(3, fx.text('lotnom', 'Description du lot', { max: 120, ph: 'Lot de téléphones' }), fx.text('lottot', 'Total du lot hors TVA', { mode: 'decimal', sfx: '€' }), fx.sel('lottva', 'TVA sur sa facture', [['marge', 'Pas de TVA (régime de la marge)'], ['normal', 'TVA facturée']]))}<div class="pg-row">${fiBtn('Ajouter le lot', 'achlot', {}, { c: 'gray', icon: 'plus' })}</div></div>`;
-A.achlot = (ds, el) => {
+A.achlot = ecrit('transition.md', (ds, el) => {
   const form = el.closest('form'), { d, g, M } = ctxEtab(), B = brouillonDe(M, 'achat:new'); B.L = B.L || [];
   ['four', 'numF', 'date', 'esc', 'notes'].forEach(k => { if (form[k]) B[k] = form[k].value; });
   const nom = form.lotnom.value.trim(), tot = centimes(form.lottot.value), tva = form.lottva.value;
@@ -74,7 +74,7 @@ A.achlot = (ds, el) => {
   if (!(tot > 0)) return fiRefuse('Indiquez le total du lot hors TVA, comme sur la facture.');
   B.L.push({ k: 'lot:' + uid('n'), lot: {}, ref: 'Lot', nom, q: 1, puHt: tot, t: tva === 'normal' ? tauxNormalDuEtab(d, g) : 0 });
   render(); fiNotify('Lot ajouté : il entrera en stock objet par objet, à son inscription au livre de police.');
-};
+});
 /* sur la facture d'achat : ce que le livre a déjà inscrit du lot, et ce qui reste */
 function etatDuLot(d, g, a, l) {
   const ins = l.ins || [], reste = resteDuLot(l);
@@ -96,17 +96,17 @@ function sectionObjet(d, g, M, p) {
     ['Vente', vendu ? 'Vendu le ' + fd(o.dtV || TODAY) + (o.doc ? ' · ' + esc(o.doc) : '') : p.pu == null ? fiBadge('Prix à fixer', 'warning') : 'En vente · ' + enEuros(p.pu)]], 2)
     + '<p class="fi-desc pg-mt">La ligne du livre de police ne change jamais : la vente se lit ici et au registre des objets.</p>');
 }
-A.occprix = ds => {
+A.occprix = ecrit('transition.md', ds => {
   const { M } = ctxEtab(), p = M.produits.find(x => x.id === ds.id);
   if (!p || !p.occ || p.stock <= 0) return fiRefuse('Cet objet est déjà vendu.', 'warning');
   fiModal({ f: 'occprix', h: 'Prix de vente · n° ' + esc(p.occ.lp), hid: { id: p.id }, submit: 'Enregistrer le prix', body: `<p class="fi-desc">${esc(p.nom)}${bulleInfo(AIDE_PRIX_OCC, 'le prix de vente d’un objet d’occasion')}</p>` + fx.text('pu', 'Prix de vente TTC', { req: 1, mode: 'decimal', sfx: '€', val: p.pu != null ? n2(p.pu) : '' }) });
-};
-F.occprix = f => {
+});
+F.occprix = ecrit('transition.md', f => {
   const { M } = ctxEtab(), p = M.produits.find(x => x.id === fval(f, 'id')), pu = centimes(fval(f, 'pu'));
   if (!p || !p.occ || p.stock <= 0) { closeModal(); return fiRefuse('Cet objet est déjà vendu.', 'warning'); }
   if (!(pu > 0)) return fiRefuse('Indiquez le prix de vente TTC.');
   p.pu = pu; closeModal(); render(); fiNotify('Prix enregistré : l’objet n° ' + esc(p.occ.lp) + ' se vend dans la caisse, les devis et les factures.');
-};
+});
 /* à la vente et au retour : le registre des objets suit, la ligne du livre ne bouge pas */
 function occVendus(d, g, M, doc) {
   for (const l of doc.L || []) {

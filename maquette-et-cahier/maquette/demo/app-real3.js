@@ -125,9 +125,9 @@ function chosesAFaireDeLaSociete(d) {
   const rang = { rouge: 0, orange: 1, gris: 2 };
   return out.sort((a, b) => rang[a.u] - rang[b.u]);
 }
-A.afgo = ds => { const r = JSON.parse(ds.r); if (ds.vue) { const f = filtresCh(PER[S.per].d); f.vue = ds.vue; f.ty = f.ym = null; } go(r); };
+A.afgo = affichage(ds => { const r = JSON.parse(ds.r); if (ds.vue) { const f = filtresCh(PER[S.per].d); f.vue = ds.vue; f.ty = f.ym = null; } go(r); });
 /* le bouton du message de la TVA mène au bloc du crédit, sur la page TVA de l'espace où l'on est */
-A.chcredgo = () => {
+A.chcredgo = affichage(() => {
   const el = document.getElementById('credit-de-tva');
   if (el) { el.scrollIntoView({ block: 'start', behavior: 'smooth' }); return; }
   const r = route() || {}; S.scrollTo = 'credit-de-tva';
@@ -135,7 +135,7 @@ A.chcredgo = () => {
   if (r.v === 'dos' && r.d) return go({ v: 'dos', d: r.d, t: 'tva' });
   if (r.v === 'mir') return go({ v: 'mir', t: 'tva' });
   go({ v: 'fin', t: 'tva' });
-};
+});
 function sectionAFaire(d) {
   const L = chosesAFaireDeLaSociete(d);
   if (!L.length) return '';
@@ -190,14 +190,14 @@ function montrerLeLien() {
   fiModal({ h: 'Le lien de votre démonstration', w: 'w2', foot: `<button type="button" class="fi-btn gray" data-a="mclose">Fermer</button>`,
     body: `<div class="pg-lien"><p class="b" data-lien-de-la-demonstration>${esc(LIEN_DEMO())}</p>${fiBtn('Copier le lien', 'demcopie')}<p class="pg-copie" hidden>Lien copié.</p><p>Le lien vous a été envoyé par e-mail. S’il est perdu, renouvelez-le.</p><p class="pg-note">Le lien ne se montre qu’une fois : il n’est gardé nulle part. Il peut rester dans l’historique de votre navigateur et chez une messagerie qui réécrit les liens.</p></div>` });
 }
-A.demcopie = (ds, el) => { const p = el.closest('.pg-lien'); try { navigator.clipboard.writeText(p.querySelector('[data-lien-de-la-demonstration]').textContent); } catch (e) { /* copie refusée par le navigateur */ } p.querySelector('.pg-copie').hidden = false; };
-A.demcree = () => fiConfirm({ f: 'demcree', h: 'Créer ma démonstration', icon: 'h-play', submit: 'Créer ma démonstration', d: '', body: '<p class="fi-desc">Votre démonstration est la copie d’une société fictive de votre activité, que vous et votre équipe pouvez essayer pendant 30 jours ; elle est ensuite supprimée. Rien de votre vraie société n’y entre. Le lien s’affiche une seule fois et part par e-mail à votre adresse de connexion.</p>' });
-F.demcree = () => { const d = PER[S.per].d; S.demo = S.demo || {}; S.demo[d] = { fin: addDays(TODAY, 30), repere: 'D-' + String(tirage(d + stamp(), 1000, 9999)), at: stamp() }; audit(d, 'Accès', 'Démonstration créée'); closeModal(); render(); montrerLeLien(); };
-A.demouvre = () => fiNotify('Votre démonstration s’ouvre dans un nouvel onglet, par un billet signé d’une minute.', 'info', 'Dans la maquette, aucune copie n’est créée.');
-A.demrenouv = () => fiModal({ f: 'demrenouv', h: 'Renouveler le lien', submit: 'Renouveler le lien', body: `<p class="fi-desc">Le lien n’est gardé nulle part : PILIQI en tire un nouveau, l’affiche ici et vous l’envoie par e-mail. L’ancien cessera de marcher dès que la démonstration l’aura reçu, en général en quelques secondes, sur tous les appareils, pour tous ceux à qui vous l’aviez donné, et toutes les visites ouvertes se fermeront, la vôtre comprise : rouvrez-la par « Ouvrir ma démonstration ». Votre démonstration et ce que vous y avez fait restent.</p>${fx.text('mdp', 'Votre mot de passe', { type: 'password', req: 1 })}` });
-F.demrenouv = f => { if (!fval(f, 'mdp')) return fiRefuse('Saisissez votre mot de passe.'); const d = PER[S.per].d; S.demo[d].renouv = stamp(); audit(d, 'Accès', 'Lien de la démonstration renouvelé'); closeModal(); render(); montrerLeLien(); };
-A.demzero = () => fiConfirm({ f: 'demzero', h: 'Recommencer à zéro', icon: 'h-arrows', submit: 'Confirmer', body: '<p class="fi-desc">Votre démonstration repart de la société fictive de départ ; le lien reste le même ; la date de fin ne bouge pas.</p>' });
-F.demzero = () => { const d = PER[S.per].d; S.demo[d].zero = stamp(); audit(d, 'Accès', 'Démonstration remise à zéro'); closeModal(); render(); fiNotify('Votre démonstration repart de zéro : elle se prépare.'); };
+A.demcopie = affichage((ds, el) => { const p = el.closest('.pg-lien'); try { navigator.clipboard.writeText(p.querySelector('[data-lien-de-la-demonstration]').textContent); } catch (e) { /* copie refusée par le navigateur */ } p.querySelector('.pg-copie').hidden = false; });
+A.demcree = affichage(() => fiConfirm({ f: 'demcree', h: 'Créer ma démonstration', icon: 'h-play', submit: 'Créer ma démonstration', d: '', body: '<p class="fi-desc">Votre démonstration est la copie d’une société fictive de votre activité, que vous et votre équipe pouvez essayer pendant 30 jours ; elle est ensuite supprimée. Rien de votre vraie société n’y entre. Le lien s’affiche une seule fois et part par e-mail à votre adresse de connexion.</p>' }));
+F.demcree = ecrit('transition.demo', () => { const d = PER[S.per].d; S.demo = S.demo || {}; S.demo[d] = { fin: addDays(TODAY, 30), repere: 'D-' + String(tirage(d + stamp(), 1000, 9999)), at: stamp() }; audit(d, 'Accès', 'Démonstration créée'); closeModal(); render(); montrerLeLien(); });
+A.demouvre = affichage(() => fiNotify('Votre démonstration s’ouvre dans un nouvel onglet, par un billet signé d’une minute.', 'info', 'Dans la maquette, aucune copie n’est créée.'));
+A.demrenouv = affichage(() => fiModal({ f: 'demrenouv', h: 'Renouveler le lien', submit: 'Renouveler le lien', body: `<p class="fi-desc">Le lien n’est gardé nulle part : PILIQI en tire un nouveau, l’affiche ici et vous l’envoie par e-mail. L’ancien cessera de marcher dès que la démonstration l’aura reçu, en général en quelques secondes, sur tous les appareils, pour tous ceux à qui vous l’aviez donné, et toutes les visites ouvertes se fermeront, la vôtre comprise : rouvrez-la par « Ouvrir ma démonstration ». Votre démonstration et ce que vous y avez fait restent.</p>${fx.text('mdp', 'Votre mot de passe', { type: 'password', req: 1 })}` }));
+F.demrenouv = ecrit('transition.demo', f => { if (!fval(f, 'mdp')) return fiRefuse('Saisissez votre mot de passe.'); const d = PER[S.per].d; S.demo[d].renouv = stamp(); audit(d, 'Accès', 'Lien de la démonstration renouvelé'); closeModal(); render(); montrerLeLien(); });
+A.demzero = affichage(() => fiConfirm({ f: 'demzero', h: 'Recommencer à zéro', icon: 'h-arrows', submit: 'Confirmer', body: '<p class="fi-desc">Votre démonstration repart de la société fictive de départ ; le lien reste le même ; la date de fin ne bouge pas.</p>' }));
+F.demzero = ecrit('transition.demo', () => { const d = PER[S.per].d; S.demo[d].zero = stamp(); audit(d, 'Accès', 'Démonstration remise à zéro'); closeModal(); render(); fiNotify('Votre démonstration repart de zéro : elle se prépare.'); });
 
 /* ------------------------------------------------------------------ graphiques du tableau de bord (GrilleDesGraphiques, modèle « G1 + chiffres de G2 ») */
 const POIDS_ETAB = { PAR: 45, MTR: 31, VIN: 24, LYO: 72, FDF: 28, NTE: 100, LYN: 100 };
@@ -260,14 +260,14 @@ function grilleDesGraphiques(d) {
   const cartes = g.cartes.length ? `<div class="pg-cartes">${g.cartes.map((k, i) => carteGraphique(d, g, k, i, g.cartes.length)).join('')}</div>` : `<p class="pg-gris">Aucun graphique : ajoutez-en un par le menu « Ajouter un graphique ».</p>`;
   return `<div class="pg-graph">${chiffresCles(d, g)}${filtres}${cartes}</div>`;
 }
-CH.grper = el => { reglagesGraphiques().per = el.value; render(); };
-CH.gretab = el => { reglagesGraphiques().etab = el.value; render(); };
-CH.grcmp = el => { reglagesGraphiques().cmp = el.checked; render(); };
-CH.graj = el => { if (el.value) { reglagesGraphiques().cartes.push(el.value); render(); } };
-A.grretire = ds => { const g = reglagesGraphiques(); g.cartes = g.cartes.filter(k => k !== ds.k); render(); };
-A.grmonte = ds => { const L = reglagesGraphiques().cartes, i = L.indexOf(ds.k); if (i > 0) { [L[i - 1], L[i]] = [L[i], L[i - 1]]; render(); } };
-A.grdesc = ds => { const L = reglagesGraphiques().cartes, i = L.indexOf(ds.k); if (i >= 0 && i < L.length - 1) { [L[i + 1], L[i]] = [L[i], L[i + 1]]; render(); } };
-A.grvoir = ds => { const g = reglagesGraphiques(); g.voir[ds.k] = !g.voir[ds.k]; render(); };
+CH.grper = affichage(el => { reglagesGraphiques().per = el.value; render(); });
+CH.gretab = affichage(el => { reglagesGraphiques().etab = el.value; render(); });
+CH.grcmp = affichage(el => { reglagesGraphiques().cmp = el.checked; render(); });
+CH.graj = affichage(el => { if (el.value) { reglagesGraphiques().cartes.push(el.value); render(); } });
+A.grretire = affichage(ds => { const g = reglagesGraphiques(); g.cartes = g.cartes.filter(k => k !== ds.k); render(); });
+A.grmonte = affichage(ds => { const L = reglagesGraphiques().cartes, i = L.indexOf(ds.k); if (i > 0) { [L[i - 1], L[i]] = [L[i], L[i - 1]]; render(); } });
+A.grdesc = affichage(ds => { const L = reglagesGraphiques().cartes, i = L.indexOf(ds.k); if (i >= 0 && i < L.length - 1) { [L[i + 1], L[i]] = [L[i], L[i + 1]]; render(); } });
+A.grvoir = affichage(ds => { const g = reglagesGraphiques(); g.voir[ds.k] = !g.voir[ds.k]; render(); });
 
 /* ------------------------------------------------------------------ le tableau de bord de la société (TableauDeBord) */
 const GROUPES_AF = [['brouillon de facture', 'brouillons de facture'], ['devis qui expire', 'devis qui expirent'], ['achat à valider', 'achats à valider'], ['pièce du fournisseur manquante', 'pièces du fournisseur manquantes'], ['produit en stock bas', 'produits en stock bas'], ['preuve à fournir', 'preuves à fournir']];
@@ -319,8 +319,8 @@ function pgSocId(d) {
       { d: 'Facultative. Renseignée, elle s’imprime dans le pied des devis, factures, tickets et avoirs de tous vos établissements. La loi impose cette mention, sur chaque devis et chaque facture, aux artisans dont l’activité exige une assurance professionnelle, notamment la garantie décennale des travaux du bâtiment.' });
   return fiPage('Identité de la société', `<form data-f="socid" class="fi-form pg-stack" novalidate>${body}${ro ? '' : `<div>${fiBtn('Enregistrer', '', {}, { submit: 1 })}</div>`}</form>`);
 }
-CH.idforme = el => { const I = identite(PER[S.per].d); I.forme = el.value; render(); };
-F.socid = f => {
+CH.idforme = ecrit('transition.ident', el => { const I = identite(PER[S.per].d); I.forme = el.value; render(); });
+F.socid = ecrit('transition.ident', f => {
   const d = PER[S.per].d, I = identite(d), av = Object.assign({}, I);
   const cap = fval(f, 'cap'), capN = cap === '' ? null : Number(cap.replace(/\s/g, '').replace(',', '.'));
   if (cap !== '' && !(capN >= 0)) return fiRefuse('Le capital social doit être un nombre.');
@@ -332,7 +332,7 @@ F.socid = f => {
   const ch = Object.keys(I).filter(k => String(I[k]) !== String(av[k]));
   if (ch.length) audit(d, 'Opérations', 'Identité de la société modifiée', { objet: 'Société', avant: Object.fromEntries(ch.map(k => [k, av[k]])), apres: Object.fromEntries(ch.map(k => [k, I[k]])) });
   render(); fiNotify('Identité de la société enregistrée');
-};
+});
 
 /* ------------------------------------------------------------------ Paramètres fiscaux de la société (ParametresFiscauxSociete) */
 const AIDE_DU_REGIME = 'Obligatoire avant toute vente, facture, avoir, encaissement ou devis numéroté : il dit comment PILIQI calcule votre TVA et à quel rythme vous la déclarez. Déclaration trimestrielle tant que votre chiffre d’affaires, majoré des acquisitions taxables, ne dépasse pas 1 000 000 € l’année précédente et 1 100 000 € l’année en cours ; mensuelle au-delà, ou sur option. Le régime simplifié n’existe plus depuis le 1er janvier 2027 (loi n° 2025-127, art. 38). Le régime donne aussi la cadence de l’e-reporting de tous vos établissements. En franchise, vos ventes sont à 0 % avec la mention « TVA non applicable, art. 293 B du CGI » ; le prix TTC de vos produits ne change pas.';
@@ -344,7 +344,7 @@ function pgSocFisc(d) {
     + fx.tg('au', 'La société est membre d’un assujetti unique (groupe TVA, art. 256 C du CGI)', { on: F.au, dis: ro, help: 'PILIQI ne gère pas encore les sociétés membres d’un assujetti unique (groupe TVA) : aucune vente, facture, avoir, encaissement ni devis numéroté réel n’est possible.' });
   return fiPage('Paramètres fiscaux de la société', `<form data-f="socfisc" class="fi-form" novalidate>${fiSec('', `<div class="fi-grid" style="--cols:1">${body}</div>`)}${ro ? '' : `<div class="pg-mt">${fiBtn('Enregistrer', '', {}, { submit: 1 })}</div>`}</form>`);
 }
-F.socfisc = f => {
+F.socfisc = ecrit('transition.fisc', f => {
   const d = PER[S.per].d, F = fiscal(d), av = Object.assign({}, F), reg = fval(f, 'reg');
   if (!REGIMES.some(x => x[0] === reg)) return fiRefuse('Choisissez le régime de TVA.');
   Object.assign(F, { reg, debits: !!f.get('debits'), au: !!f.get('au') });
@@ -354,7 +354,7 @@ F.socfisc = f => {
     etablissementsDeLaPortee(d).forEach(g => audit(d, 'Opérations', 'Réglage de conformité inscrit au journal des événements de l’établissement', { portee: g, orig: 'systeme', by: 'Le système' }));
   }
   render(); fiNotify('Paramètres fiscaux enregistrés');
-};
+});
 
 /* ------------------------------------------------------------------ Les caisses (LesCaisses) */
 const MODES_ABR = [['cb', 'CB', 'Carte bancaire'], ['esp', 'ESP', 'Espèces'], ['chq', 'CHQ', 'Chèque'], ['vir', 'VIR', 'Virement']];
@@ -385,4 +385,4 @@ function pgSocCaisses(d) {
   }
   return fiPage('Les caisses', h);
 }
-CH.caisjour = el => { S.caisJour = S.caisJour || {}; S.caisJour[S.per] = el.value && el.value <= TODAY ? el.value : ''; render(); };
+CH.caisjour = affichage(el => { S.caisJour = S.caisJour || {}; S.caisJour[S.per] = el.value && el.value <= TODAY ? el.value : ''; render(); });

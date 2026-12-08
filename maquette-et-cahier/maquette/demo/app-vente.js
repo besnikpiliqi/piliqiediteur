@@ -153,7 +153,7 @@ function avecLaVente(cle, fn) {
   if (r !== false) render();
   return r;
 }
-I.pvsync = el => { const f = el.form; if (!f) return; const kind = f.elements.kind ? f.elements.kind.value : 'devis'; const { M } = ctxEtab(); lireLeFormulaireVente(etatVente(M, kind)); };
+I.pvsync = ecrit('transition.md', el => { const f = el.form; if (!f) return; const kind = f.elements.kind ? f.elements.kind.value : 'devis'; const { M } = ctxEtab(); lireLeFormulaireVente(etatVente(M, kind)); });
 CH.pvsync = I.pvsync;
 /* le client change les natures proposées ; une livraison encore vide prend son adresse */
 function ajusterLaNatureAuClient(B, M, d) {
@@ -173,16 +173,16 @@ function convertirLesPrixDesServices(B, avant) {
   S_.forEach(l => { l.pu = b ? puHt(l) : Math.round(l.pu * (100 + l.t) / 100); });
   fiNotify('Le prix des services est converti : ' + (b ? 'la vente sort de la TVA française, il est maintenant sans TVA.' : 'la vente entre dans la TVA française, il comprend maintenant la TVA.') + ' Vérifiez-le.', 'warning');
 }
-A.pvclset = ds => { closePop(); avecLaVente(ds.cle, (B, M, D, d) => { B.cl = ds.id || null; delete B.err.cl; ajusterLaNatureAuClient(B, M, d); if (B.kind === 'caisse') preselectionnerLeModePrefere(B, M); }); };
-CH.pvnat = el => avecLaVente(el.dataset.cle, B => { const avant = B.nat; B.nat = el.value; convertirLesPrixDesServices(B, avant); const { M } = ctxEtab(); preremplirLaLivraison(B, M.clients.find(c => c.id === B.cl)); });
+A.pvclset = ecrit('transition.md', ds => { closePop(); avecLaVente(ds.cle, (B, M, D, d) => { B.cl = ds.id || null; delete B.err.cl; ajusterLaNatureAuClient(B, M, d); if (B.kind === 'caisse') preselectionnerLeModePrefere(B, M); }); });
+CH.pvnat = ecrit('transition.md', el => avecLaVente(el.dataset.cle, B => { const avant = B.nat; B.nat = el.value; convertirLesPrixDesServices(B, avant); const { M } = ctxEtab(); preremplirLaLivraison(B, M.clients.find(c => c.id === B.cl)); }));
 
 /* le menu du client : recherche dans la liste, comme un Select searchable de Filament */
-A.pvclpick = (ds, el) => {
+A.pvclpick = ecrit('transition.md', (ds, el) => {
   const { M } = ctxEtab(), L = M.clients.filter(c => !c.arch).sort((a, b) => a.nom.localeCompare(b.nom));
   openPop(`<div class="pv-pop"><div class="fi-in"><input type="search" placeholder="Commencer à taper pour rechercher…" data-i="pvclq" aria-label="Rechercher un client" autocomplete="off"></div><div class="pv-pop-l" role="listbox">${ds.cle === 'caisse' ? `<button type="button" role="option" data-a="pvclset" data-cle="caisse" data-id="" data-n="client comptoir">Client comptoir</button>` : ''}${L.map(c => `<button type="button" role="option" data-a="pvclset" data-cle="${ds.cle}" data-id="${c.id}" data-n="${esc(pnorm([c.nom, c.siren, c.ville].filter(Boolean).join(' ')))}">${esc(c.nom)}</button>`).join('')}<p class="pv-vide" hidden>Aucun résultat</p></div></div>`, el.closest('.pv-sel'), 'pv-popw');
   setTimeout(() => { const i = document.querySelector('#pop input[data-i="pvclq"]'); if (i) i.focus(); }, 20);
-};
-I.pvclq = el => { const q = pnorm(el.value.trim()); let n = 0; document.querySelectorAll('#pop [data-a="pvclset"]').forEach(b => { const ok = !q || b.dataset.n.includes(q); b.hidden = !ok; if (ok) n++; }); const v = document.querySelector('#pop .pv-vide'); if (v) v.hidden = n > 0; };
+});
+I.pvclq = affichage(el => { const q = pnorm(el.value.trim()); let n = 0; document.querySelectorAll('#pop [data-a="pvclset"]').forEach(b => { const ok = !q || b.dataset.n.includes(q); b.hidden = !ok; if (ok) n++; }); const v = document.querySelector('#pop .pv-vide'); if (v) v.hidden = n > 0; });
 
 /* « Nouveau client » : ClientResource::creationRapideSchema() */
 function champsCreationRapide(v = {}) {
@@ -199,9 +199,9 @@ function champsCreationRapide(v = {}) {
   h += fx.text('tel', 'Telephone', { type: 'tel', max: 30, val: v.tel }) + fx.text('email', 'Email', { type: 'email', max: 150, val: v.email });
   return `<div class="fi-grid" style="--cols:2">${h}</div>`;
 }
-A.pvclnew = ds => { const { d, g } = ctxEtab(); if (!peutCreerUnClient(droitsEtab(d, g))) return fiRefuse('Créer un client demande l’autorisation « Clients : créer ».'); fiModal({ f: 'pvclnew', h: 'Nouveau client', w: 'w3', submit: 'Créer', hid: { cle: ds.cle }, body: champsCreationRapide({}) }); };
-CH.pvcltype = el => { const f = el.form, v = {}; ['nom', 'pays', 'siren', 'siret', 'numtva', 'autreid', 'adr', 'comp', 'cp', 'ville', 'tel', 'email'].forEach(k => { if (f.elements[k]) v[k] = f.elements[k].value; }); const t = f.querySelector('input[name="type"]:checked'); v.type = t ? t.value : 'part'; const body = f.querySelector('.fi-grid'); if (body) body.outerHTML = champsCreationRapide(v); };
-F.pvclnew = f => {
+A.pvclnew = ecrit('transition.md', ds => { const { d, g } = ctxEtab(); if (!peutCreerUnClient(droitsEtab(d, g))) return fiRefuse('Créer un client demande l’autorisation « Clients : créer ».'); fiModal({ f: 'pvclnew', h: 'Nouveau client', w: 'w3', submit: 'Créer', hid: { cle: ds.cle }, body: champsCreationRapide({}) }); });
+CH.pvcltype = affichage(el => { const f = el.form, v = {}; ['nom', 'pays', 'siren', 'siret', 'numtva', 'autreid', 'adr', 'comp', 'cp', 'ville', 'tel', 'email'].forEach(k => { if (f.elements[k]) v[k] = f.elements[k].value; }); const t = f.querySelector('input[name="type"]:checked'); v.type = t ? t.value : 'part'; const body = f.querySelector('.fi-grid'); if (body) body.outerHTML = champsCreationRapide(v); });
+F.pvclnew = ecrit('transition.md', f => {
   const { M } = ctxEtab(), nom = fval(f, 'nom'), type = fval(f, 'type') || 'part', pays = (fval(f, 'pays') || 'FR').toUpperCase(), siren = fval(f, 'siren').replace(/\s/g, ''), siret = fval(f, 'siret').replace(/\s/g, ''), email = fval(f, 'email').toLowerCase();
   if (!nom) return fiRefuse('Le champ nom est obligatoire.');
   if (type === 'pro') {
@@ -215,7 +215,7 @@ F.pvclnew = f => {
   const c = { id: 'cl' + uid('n'), nom, type, siren: siren || (siret ? siret.slice(0, 9) : null), siret: siret || null, numtva: fval(f, 'numtva'), email, tel: fval(f, 'tel'), adr: fval(f, 'adr'), cp: fval(f, 'cp'), ville: fval(f, 'ville'), pays: type === 'pro' ? pays : 'FR', delai: null, mode: 'carte_bancaire', cree: TODAY, arch: false, fr: true };
   M.clients.push(c); closeModal();
   avecLaVente(fval(f, 'cle'), (B, M_, D, d) => { B.cl = c.id; delete B.err.cl; ajusterLaNatureAuClient(B, M_, d); });
-};
+});
 
 /* « Chercher un client » : SelecteurDeClients, sur tout l'écran */
 let rechercheClients = '';
@@ -225,24 +225,24 @@ function tableauDesClients(cle) {
   const dernier = c => { const x = M.docs.filter(y => y.cl === c.id && y.st !== 'brouillon').map(y => y.at).sort().pop(); return x ? fd(x) : '—'; };
   return `<div class="pg-tw pv-sel-t"><table class="pg-t"><thead><tr><th>Nom</th><th>Type</th><th>SIREN ou SIRET</th><th>N° de TVA</th><th>E-mail</th><th>Téléphone</th><th>Ville</th><th class="r">Crédit d’avoir</th><th>Dernier achat</th></tr></thead><tbody>${cle === 'caisse' ? `<tr class="pv-rang" data-a="pvclset2" data-cle="caisse" data-id="" tabindex="0"><td><b>Client comptoir</b></td><td colspan="8" class="pg-gris">Vente anonyme : le client par défaut de la caisse</td></tr>` : ''}${L.length ? L.map(c => `<tr class="pv-rang" data-a="pvclset2" data-cle="${cle}" data-id="${c.id}" tabindex="0"><td><b>${esc(c.nom)}</b></td><td>${fiBadge(c.type === 'pro' ? 'Professionnel' : 'Particulier', c.type === 'pro' ? 'info' : 'gray')}</td><td>${esc(c.siret || c.siren || '—')}</td><td>${esc(c.numtva || '—')}</td><td>${esc(c.email || '—')}</td><td>${esc(c.tel || '—')}</td><td>${esc(c.ville || '—')}</td><td class="r">${enEuros(soldeCrediteur(M, c.id))}</td><td>${dernier(c)}</td></tr>`).join('') : `<tr><td colspan="9" class="pv-vide-t">Aucun client ne correspond.</td></tr>`}</tbody></table></div>`;
 }
-A.pvclcherche = ds => {
+A.pvclcherche = ecrit('transition.md', ds => {
   rechercheClients = '';
   fiModal({ h: 'Chercher un client', w: 'pv-plein', d: 'Cliquez sur le client de la vente.', body: `<div class="pv-fenetre"><div class="pv-tb"><div class="fi-in pv-srch">${hi('search', 20)}<input type="search" placeholder="Nom, SIREN, n° de TVA, e-mail, téléphone, ville..." data-i="pvclq2" data-cle="${ds.cle}" aria-label="Rechercher"></div></div><div class="pv-defile" id="pv-clients">${tableauDesClients(ds.cle)}</div></div>`, foot: `<button type="button" class="fi-btn gray" data-a="mclose">Fermer</button>` });
-};
-I.pvclq2 = el => { rechercheClients = el.value; const box = document.getElementById('pv-clients'); if (box) box.innerHTML = tableauDesClients(el.dataset.cle); };
-A.pvclset2 = ds => { closeModal(); A.pvclset(ds); };
+});
+I.pvclq2 = ecrit('transition.md', el => { rechercheClients = el.value; const box = document.getElementById('pv-clients'); if (box) box.innerHTML = tableauDesClients(el.dataset.cle); });
+A.pvclset2 = ecrit('transition.md', ds => { closeModal(); A.pvclset(ds); });
 
 /* ------------------------------------------------------------------ les gestes d'une ligne */
 const surLaLigne = fn => el => avecLaVente(el.dataset.cle, (B, M, D) => { const l = B.L[+el.dataset.j]; if (!l) return false; return fn(l, el, B, M, D); });
-CH.pvq = surLaLigne((l, el, B, M, D) => {
+CH.pvq = ecrit('transition.md', surLaLigne((l, el, B, M, D) => {
   const q = Math.round(lireNombre(el.value) || 0);
   if (q < 1) { fiRefuse('Le champ quantite doit être supérieur ou égal à 1.'); return; }
   if ((l.rem || (l.kind === 'p' && l.pu !== (M.produits.find(p => p.id === l.k) || {}).pu)) && !D.remise) { fiRefuse('« ' + l.nom + ' » a une remise sur sa ligne : demandez à un responsable de changer sa quantité.'); return; }
   l.q = q;
-});
-CH.pvpu = surLaLigne((l, el, B, M, D) => { if (!D.remise) return false; const v = lireNombre(el.value); if (v == null || v < 0) { fiRefuse('Le champ PU TTC doit être supérieur ou égal à 0.'); return; } l.pu = Math.round(v * 100); reunirLesLignesIdentiques(B, l); });
-CH.pvt = surLaLigne((l, el, B, M, D) => { if (!D.remise || l.kind !== 's') return false; const v = lireNombre(el.value); if (v == null || v < 0 || v > 100) { fiRefuse('Le champ TVA % doit être compris entre 0 et 100.'); return; } l.t = v; reunirLesLignesIdentiques(B, l); });
-CH.pvrem = surLaLigne((l, el, B, M, D) => { if (!D.remise) return false; const v = lireNombre(el.value); if (v == null || v < 0 || v > 100) { fiRefuse('Le champ remise % doit être compris entre 0 et 100.'); return; } l.rem = v; if (l.kind === 's') reunirLesLignesIdentiques(B, l); });
+}));
+CH.pvpu = ecrit('transition.md', surLaLigne((l, el, B, M, D) => { if (!D.remise) return false; const v = lireNombre(el.value); if (v == null || v < 0) { fiRefuse('Le champ PU TTC doit être supérieur ou égal à 0.'); return; } l.pu = Math.round(v * 100); reunirLesLignesIdentiques(B, l); }));
+CH.pvt = ecrit('transition.md', surLaLigne((l, el, B, M, D) => { if (!D.remise || l.kind !== 's') return false; const v = lireNombre(el.value); if (v == null || v < 0 || v > 100) { fiRefuse('Le champ TVA % doit être compris entre 0 et 100.'); return; } l.t = v; reunirLesLignesIdentiques(B, l); }));
+CH.pvrem = ecrit('transition.md', surLaLigne((l, el, B, M, D) => { if (!D.remise) return false; const v = lireNombre(el.value); if (v == null || v < 0 || v > 100) { fiRefuse('Le champ remise % doit être compris entre 0 et 100.'); return; } l.rem = v; if (l.kind === 's') reunirLesLignesIdentiques(B, l); }));
 /* deux lignes du même service au même prix et au même taux se réunissent */
 function reunirLesLignesIdentiques(B, l) {
   if (l.kind !== 's') return;
@@ -251,8 +251,8 @@ function reunirLesLignesIdentiques(B, l) {
   B.L[j].q += l.q; B.L.splice(B.L.indexOf(l), 1);
   fiNotify('Déjà sur une ligne : « ' + l.nom + ' » (' + B.L[j > B.L.length - 1 ? B.L.length - 1 : j].q + '), sa quantité a augmenté.');
 }
-A.pvdel = ds => avecLaVente(ds.cle, B => { B.L.splice(+ds.j, 1); });
-A.pvmove = ds => avecLaVente(ds.cle, B => { const j = +ds.j, k = j + +ds.s; if (k < 0 || k >= B.L.length) return false; [B.L[j], B.L[k]] = [B.L[k], B.L[j]]; });
+A.pvdel = ecrit('transition.md', ds => avecLaVente(ds.cle, B => { B.L.splice(+ds.j, 1); }));
+A.pvmove = ecrit('transition.md', ds => avecLaVente(ds.cle, B => { const j = +ds.j, k = j + +ds.s; if (k < 0 || k >= B.L.length) return false; [B.L[j], B.L[k]] = [B.L[k], B.L[j]]; }));
 /* glisser une ligne par sa poignée, comme le Repeater */
 document.addEventListener('pointerdown', e => {
   const h = e.target.closest && e.target.closest('[data-glisse]'); if (!h) return;
@@ -358,7 +358,7 @@ function casesDesColonnes(D) {
   const vues = colonnesVues(D);
   return COLONNES_DU_SELECTEUR.filter(([k]) => k !== 'benef' || voitLaMarge(D)).map(([k, lab]) => `<label class="fi-chk n"><input type="checkbox" data-c="pvpcol" data-k="${k}"${vues.includes(k) ? ' checked' : ''}><span>${lab}</span></label>`).join('');
 }
-A.pvprod = ds => {
+A.pvprod = ecrit('transition.md', ds => {
   const kind = kindDeCle(ds.cle), { M, d, g } = ctxEtab(), D = droitsEtab(d, g); lireLeFormulaireVente(etatVente(M, kind));
   selection = { cle: ds.cle, kind, ch: {}, q: '', tri: 'nom', n: 50, enStock: false, horsStock: false };
   fiModal({ h: 'Ajouter des produits', w: 'pv-plein pv-prodw', d: 'Cliquez sur les produits à ajouter : chaque clic en ajoute un de plus. Réglez leurs quantités à droite, puis ajoutez-les tous d’un coup ; un produit déjà sur une ligne en augmente la quantité.',
@@ -373,28 +373,28 @@ A.pvprod = ds => {
       <aside class="pv-droite" id="pv-choisis" aria-label="Votre sélection">${basDeLaSelection()}</aside></div>`,
     foot: '' });
   setTimeout(() => { const i = document.querySelector('#modal input[data-i="pvpq"]'); if (i) i.focus(); }, 30);
-};
-A.pvpadd = ds => { if (!selection) return; const { M, d, g } = ctxEtab(), p = M.produits.find(x => x.id === ds.id), D = droitsEtab(d, g); if (p.occ) { const ro = refusObjet(p, { L: [] }, (selection.ch[ds.id] || 0) + 1); if (ro) return fiRefuse(ro); } if (p.suivi && p.stock <= 0 && !vendSansStock(D) && selection.kind !== 'devis') return fiRefuse('« ' + p.nom + ' » est épuisé : seule une personne autorisée à vendre sans stock peut le vendre.'); selection.ch[ds.id] = (selection.ch[ds.id] || 0) + 1; majSelection(); };
-A.pvpx = ds => { delete selection.ch[ds.id]; majSelection(); };
-A.pvpn = ds => {
+});
+A.pvpadd = ecrit('transition.md', ds => { if (!selection) return; const { M, d, g } = ctxEtab(), p = M.produits.find(x => x.id === ds.id), D = droitsEtab(d, g); if (p.occ) { const ro = refusObjet(p, { L: [] }, (selection.ch[ds.id] || 0) + 1); if (ro) return fiRefuse(ro); } if (p.suivi && p.stock <= 0 && !vendSansStock(D) && selection.kind !== 'devis') return fiRefuse('« ' + p.nom + ' » est épuisé : seule une personne autorisée à vendre sans stock peut le vendre.'); selection.ch[ds.id] = (selection.ch[ds.id] || 0) + 1; majSelection(); });
+A.pvpx = ecrit('transition.md', ds => { delete selection.ch[ds.id]; majSelection(); });
+A.pvpn = ecrit('transition.md', ds => {
   const n = (selection.ch[ds.id] || 0) + +ds.n; if (n < 1) return;
   selection.ch[ds.id] = n; majSelection();
   const b = document.querySelector(`#pv-choisis [data-a="pvpn"][data-id="${ds.id}"][data-n="${ds.n}"]`); if (b && !b.disabled) b.focus();
-};
-CH.pvpq = el => { const n = Math.round(lireNombre(el.value) || 0); if (n < 1) delete selection.ch[el.dataset.id]; else selection.ch[el.dataset.id] = n; majSelection(); };
-I.pvpq = el => { selection.q = el.value; majSelection(); };
-CH.pvptri = el => { selection.tri = el.value; majSelection(); };
-A.pvpfilt = (ds, el) => { const f = document.getElementById('pv-filtres'); if (!f) return; f.hidden = !f.hidden; el.setAttribute('aria-expanded', String(!f.hidden)); };
-A.pvpcols = (ds, el) => { const f = document.getElementById('pv-cols'); if (!f) return; f.hidden = !f.hidden; el.setAttribute('aria-expanded', String(!f.hidden)); };
-CH.pvpcol = el => { S.pvCols = S.pvCols || {}; S.pvCols[el.dataset.k] = el.checked; majSelection(); };
-A.pvpst = () => { selection.enStock = !selection.enStock; if (selection.enStock) selection.horsStock = false; majSelection(); };
-A.pvphs = () => { selection.horsStock = !selection.horsStock; if (selection.horsStock) selection.enStock = false; majSelection(); };
-A.pvpplus = () => { selection.n += 50; majSelection(); };
-A.pvpok = () => {
+});
+CH.pvpq = ecrit('transition.md', el => { const n = Math.round(lireNombre(el.value) || 0); if (n < 1) delete selection.ch[el.dataset.id]; else selection.ch[el.dataset.id] = n; majSelection(); });
+I.pvpq = ecrit('transition.md', el => { selection.q = el.value; majSelection(); });
+CH.pvptri = ecrit('transition.md', el => { selection.tri = el.value; majSelection(); });
+A.pvpfilt = affichage((ds, el) => { const f = document.getElementById('pv-filtres'); if (!f) return; f.hidden = !f.hidden; el.setAttribute('aria-expanded', String(!f.hidden)); });
+A.pvpcols = affichage((ds, el) => { const f = document.getElementById('pv-cols'); if (!f) return; f.hidden = !f.hidden; el.setAttribute('aria-expanded', String(!f.hidden)); });
+CH.pvpcol = ecrit('transition.md', el => { S.pvCols = S.pvCols || {}; S.pvCols[el.dataset.k] = el.checked; majSelection(); });
+A.pvpst = ecrit('transition.md', () => { selection.enStock = !selection.enStock; if (selection.enStock) selection.horsStock = false; majSelection(); });
+A.pvphs = ecrit('transition.md', () => { selection.horsStock = !selection.horsStock; if (selection.horsStock) selection.enStock = false; majSelection(); });
+A.pvpplus = ecrit('transition.md', () => { selection.n += 50; majSelection(); });
+A.pvpok = ecrit('transition.md', () => {
   const ids = Object.keys(selection.ch); if (!ids.length) return;
   const s = selection, ok = avecLaVente(s.cle, (B, M, D, d, kind) => { B.kind = kind; delete B.err.lignes; return ajouterLesProduits(B, M, D, ids.map(id => [id, s.ch[id]])) ? undefined : false; });
   if (ok !== false) { closeModal(); render(); }
-};
+});
 
 /* ------------------------------------------------------------------ « Ajouter un service » */
 function listeDesServices(q, coches) {
@@ -414,14 +414,14 @@ function corpsDuService(q, coches, nouveau) {
 }
 const rechercheTapee = q => !!(q && q.trim());
 function etatDuService(f) { return { q: f.elements.recherche ? f.elements.recherche.value : '', coches: [...f.querySelectorAll('input[name="services"]:checked')].map(x => x.value), nouveau: f.elements.nouveau ? f.elements.nouveau.value : '' }; }
-A.pvserv = ds => {
+A.pvserv = ecrit('transition.md', ds => {
   const kind = kindDeCle(ds.cle), { M } = ctxEtab(); lireLeFormulaireVente(etatVente(M, kind));
   fiModal({ f: 'pvserv', h: 'Ajouter un service', w: 'lg', submit: 'Ajouter', hid: { cle: ds.cle }, d: 'Cochez les services réalisés : chacun devient une ligne, ou ajoute 1 à la quantité de sa ligne s’il y est déjà. Un service dont le prix n’est pas fixé arrive toujours sur une nouvelle ligne, où vous saisissez son prix ; saisi au prix d’une autre ligne de ce service, il la rejoint.', body: corpsDuService('', [], '') });
-};
-I.pvsq = el => { const f = el.form, e = etatDuService(f), box = document.getElementById('pv-services'); if (!box) return; const L = listeDesServices(e.q, e.coches); box.innerHTML = L.map(s => `<label class="fi-chk n${e.coches.includes(s.id) ? ' pv-coche-on' : ''}"><input type="checkbox" name="services" value="${s.id}"${e.coches.includes(s.id) ? ' checked' : ''} data-c="pvscoche"><span>${esc(s.nom)}</span></label>`).join('') || '<p class="pg-gris">Aucun service ne correspond.</p>'; };
-CH.pvscoche = el => { const lab = el.closest('label'); if (lab) lab.classList.toggle('pv-coche-on', el.checked); };
-CH.pvsnouv = el => { const f = el.form, e = etatDuService(f), box = document.getElementById('pv-serv-corps'); if (box) { box.outerHTML = corpsDuService(e.q, e.coches, e.nouveau); const i = f.elements.recherche; if (i) i.value = e.q; } };
-F.pvserv = (f, form) => {
+});
+I.pvsq = ecrit('transition.md', el => { const f = el.form, e = etatDuService(f), box = document.getElementById('pv-services'); if (!box) return; const L = listeDesServices(e.q, e.coches); box.innerHTML = L.map(s => `<label class="fi-chk n${e.coches.includes(s.id) ? ' pv-coche-on' : ''}"><input type="checkbox" name="services" value="${s.id}"${e.coches.includes(s.id) ? ' checked' : ''} data-c="pvscoche"><span>${esc(s.nom)}</span></label>`).join('') || '<p class="pg-gris">Aucun service ne correspond.</p>'; });
+CH.pvscoche = affichage(el => { const lab = el.closest('label'); if (lab) lab.classList.toggle('pv-coche-on', el.checked); });
+CH.pvsnouv = ecrit('transition.md', el => { const f = el.form, e = etatDuService(f), box = document.getElementById('pv-serv-corps'); if (box) { box.outerHTML = corpsDuService(e.q, e.coches, e.nouveau); const i = f.elements.recherche; if (i) i.value = e.q; } });
+F.pvserv = ecrit('transition.md', (f, form) => {
   const { M, d, g } = ctxEtab(), D = droitsEtab(d, g), coches = fall(f, 'services'), nom = fval(f, 'nouveau').replace(/\s+/g, ' ').trim();
   if (!coches.length && !nom) return fiRefuse('Cochez au moins un service, ou écrivez le nom d’un nouveau service.');
   const ids = coches.slice();
@@ -446,7 +446,7 @@ F.pvserv = (f, form) => {
     if (completees.length) fiNotify(completees.length === 1 ? 'Déjà sur une ligne : ' + completees[0] + ', sa quantité a augmenté.' : 'Déjà sur une ligne, leur quantité a augmenté : ' + completees.join(', ') + '.');
   });
   if (ok !== false) { closeModal(); render(); }
-};
+});
 
 /* ------------------------------------------------------------------ « Créer » et « Créer & Ajouter un autre » */
 function validerLaVente(B, M, d, kind) {
@@ -479,8 +479,8 @@ function creerLaVente(autre) {
   fiNotify('Créé');
 }
 const N_LIV = B => (NATURES_OP[B.nat].biens ? Object.assign({}, B.liv, { pays: (B.liv.pays || '').toUpperCase() }) : null);
-F.pvcree = () => creerLaVente(false);
-A.pvautre = () => creerLaVente(true);
+F.pvcree = ecrit('transition.md', () => creerLaVente(false));
+A.pvautre = ecrit('transition.md', () => creerLaVente(true));
 
 /* les pages « Créer » des devis et des factures */
 function pgDevisForm(d, g, D, M, r) { return pgVenteForm('devis', d, g, D, M, r); }

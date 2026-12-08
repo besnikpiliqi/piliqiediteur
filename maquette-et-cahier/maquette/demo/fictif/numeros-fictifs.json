@@ -1,0 +1,120 @@
+{
+  "verifie_le": "2026-12-08",
+  "regle": "Chaque numéro passe la clé de Luhn (SIREN, SIRET) ou la clé 97 (IBAN) et n'est attribué à aucune entreprise : les SIREN commencent par 00, aucun n'existe au répertoire des entreprises (recherche-entreprises.api.gouv.fr, interrogé le 2026-12-08). Un numéro se vérifie encore avant d'entrer ici ; aucun numéro réel n'est jamais utilisé.",
+  "siren": [
+    {
+      "valeur": "001122332",
+      "societe": "ATELIER MOREL"
+    },
+    {
+      "valeur": "002233443",
+      "societe": "HOTEL DES TILLEULS"
+    },
+    {
+      "valeur": "003344553",
+      "societe": "DR A. K."
+    },
+    {
+      "valeur": "004459954",
+      "societe": "LEBRUN MOBILE"
+    },
+    {
+      "valeur": "005569900",
+      "societe": "MOBILE EXPRESS"
+    },
+    {
+      "valeur": "006679310",
+      "societe": "TROC MULTIMEDIA"
+    },
+    {
+      "valeur": "007788995",
+      "societe": "MAISON FERRAND"
+    },
+    {
+      "valeur": "008899007",
+      "societe": "L. MARCHAND, BOULANGERE"
+    },
+    {
+      "valeur": "009900119",
+      "societe": "CABINET EXEMPLE"
+    }
+  ],
+  "siret": [
+    {
+      "valeur": "00112233200016",
+      "societe": "ATELIER MOREL",
+      "etablissement": "Atelier Morel · Grands Champs"
+    },
+    {
+      "valeur": "00223344300015",
+      "societe": "HOTEL DES TILLEULS",
+      "etablissement": "Hôtel des Tilleuls"
+    },
+    {
+      "valeur": "00334455300015",
+      "societe": "DR A. K.",
+      "etablissement": "Cabinet médical du Dr A. K."
+    },
+    {
+      "valeur": "00445995400014",
+      "societe": "LEBRUN MOBILE",
+      "etablissement": "Lyon 3e · Guillotière"
+    },
+    {
+      "valeur": "00556990000011",
+      "societe": "MOBILE EXPRESS",
+      "etablissement": "Paris 11e · Oberkampf"
+    },
+    {
+      "valeur": "00556990000029",
+      "societe": "MOBILE EXPRESS",
+      "etablissement": "Montreuil · Croix-de-Chavaux"
+    },
+    {
+      "valeur": "00556990000037",
+      "societe": "MOBILE EXPRESS",
+      "etablissement": "Vincennes · Château"
+    },
+    {
+      "valeur": "00667931000018",
+      "societe": "TROC MULTIMEDIA",
+      "etablissement": "Nantes · Talensac"
+    },
+    {
+      "valeur": "00778899500012",
+      "societe": "MAISON FERRAND",
+      "etablissement": "Lyon · Les Halles"
+    },
+    {
+      "valeur": "00778899500020",
+      "societe": "MAISON FERRAND",
+      "etablissement": "Fort-de-France · Martinique"
+    },
+    {
+      "valeur": "00778899500046",
+      "societe": "MAISON FERRAND",
+      "etablissement": "Marigot · Boutique et location de voitures"
+    },
+    {
+      "valeur": "00778899500061",
+      "societe": "MAISON FERRAND",
+      "etablissement": "Gustavia · Hôtel"
+    },
+    {
+      "valeur": "00778899500079",
+      "societe": "MAISON FERRAND",
+      "etablissement": "Saint-Pierre · Gîte"
+    },
+    {
+      "valeur": "00889900700010",
+      "societe": "L. MARCHAND, BOULANGERE",
+      "etablissement": "Boulangerie Marchand"
+    },
+    {
+      "valeur": "00990011900018",
+      "societe": "CABINET EXEMPLE",
+      "etablissement": "Cabinet Exemple · Lyon 2e"
+    }
+  ],
+  "iban": []
+}

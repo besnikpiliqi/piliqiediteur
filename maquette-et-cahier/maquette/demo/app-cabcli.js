@@ -61,11 +61,11 @@ function confierEquipeDeBase(d) {
   }
 }
 const onbdoAvantEquipe = A.onbdo;
-A.onbdo = function (ds, el) {
+A.onbdo = ecrit('transition.cab', function (ds, el) {
   const avant = lieAuCabinet(ds.d), r = onbdoAvantEquipe(ds, el);
   if (!avant && lieAuCabinet(ds.d)) { confierEquipeDeBase(ds.d); render(); }
   return r;
-};
+});
 
 /* les droits : le propriétaire voit tous les clients ; un collaborateur, ceux de son équipe */
 const dosVisibleAvantEquipe = dosVisible;
@@ -111,7 +111,7 @@ function lienFicheHtml(d, esp, mir) {
 }
 
 /* « Gérer l'équipe » : un rôle par collaborateur, ou « Pas d'accès » ; remplace « Confier » */
-A.cabconfier = ds => {
+A.cabconfier = ecrit('transition.cab', ds => {
   const d = ds.d;
   if (!estProprietaireCab()) return fiRefuse('Seul le propriétaire du cabinet compose l’équipe d’un client.');
   if (!lieAuCabinet(d)) return fiRefuse('Ce client n’est pas lié à votre cabinet.');
@@ -122,8 +122,8 @@ A.cabconfier = ds => {
     return `<div class="ccl-mb" data-collaborateur="${c.id}">${avMembre({ per: c.per, n: c.n, role: 'acc' })}<div class="ccl-mbn"><b>${esc(c.n)}</b><small>${c.st === 'suspendu' ? 'Compte suspendu' : plur(confiesDe(c).length, 'client confié', 'clients confiés')}</small></div>${fx.sel('r_' + c.id, '', opts, { val: dedans ? roleDuCollaborateur(d, c) : '' }).replace('<select', `<select aria-label="${esc('Rôle de ' + c.n)}"`)}</div>`;
   }).join('');
   fiModal({ f: 'cabconfier', h: 'Équipe de ' + esc(rsClient(d)), hid: { d }, body: `<p class="fi-desc">Une personne de l’équipe ouvre ce client, avec son rôle ; vos autres collaborateurs ne le voient pas. Vous voyez tous les clients du cabinet.</p><div class="ccl-mbs"><div class="ccl-mb">${avMembre({ per: P, n: pname(P), role: 'ec' })}<div class="ccl-mbn"><b>${esc(pname(P))}</b><small>${esc(ROLE.ec)} · propriétaire du cabinet</small></div><span class="ccl-mbr">Tous les clients</span></div>${lignes}</div>` });
-};
-F.cabconfier = f => {
+});
+F.cabconfier = ecrit('transition.cab', f => {
   const d = fval(f, 'd'), C = etatCab();
   if (!estProprietaireCab() || !lieAuCabinet(d)) { closeModal(); return fiRefuse('Ce client n’est plus lié à votre cabinet.'); }
   C.roles = C.roles || {}; const R = C.roles[d] = C.roles[d] || {};
@@ -135,7 +135,7 @@ F.cabconfier = f => {
     else delete R[c.id];
   }
   closeModal(); render(); fiNotify('L’équipe de ce client est enregistrée.');
-};
+});
 
 /* ------------------------------------------------------------------ les anciennes adresses (fiche, graphiques, charges, TVA d'un client) mènent au dossier */
 function versLeDossier(r) {
@@ -143,12 +143,12 @@ function versLeDossier(r) {
   S.route[S.per] = nr;
   return viewCab(nr);
 }
-A.cabcharges = ds => {
+A.cabcharges = affichage(ds => {
   const f = filtresCh(ds.d);
   if (ds.vue === 'a_valider') { f.vue = 'a_valider'; f.ty = null; f.ym = null; }
   go({ v: 'dos', d: ds.d, t: 'charges' });
-};
-A.cabtva = ds => { S.scrollTo = 'credit-de-tva'; go({ v: 'dos', d: ds.d, t: 'tva' }); };
+});
+A.cabtva = affichage(ds => { S.scrollTo = 'credit-de-tva'; go({ v: 'dos', d: ds.d, t: 'tva' }); });
 
 /* ------------------------------------------------------------------ « Clients » : la liste, qui ouvre le dossier */
 const filtreClientsCab = () => (S.cclf = S.cclf || { q: '', f: 'tous' });
@@ -238,10 +238,10 @@ function pgClientsCab(r = {}) {
     acts,
   });
 }
-A.cclf = ds => { filtreClientsCab().f = ds.f; render(); };
-I.cclq = el => {
+A.cclf = affichage(ds => { filtreClientsCab().f = ds.f; render(); });
+I.cclq = affichage(el => {
   const F_ = filtreClientsCab(); F_.q = el.value;
   const q = sansAccents(el.value.trim()); let n = 0;
   document.querySelectorAll('[data-liste-des-clients] [data-client]').forEach(li => { const ok = !q || q.split(/\s+/).every(w => li.dataset.q.includes(w)); li.hidden = !ok; if (ok) n++; });
   const v = document.querySelector('[data-ccl-vide]'); if (v) { v.hidden = n > 0; v.textContent = 'Aucun client ne correspond à « ' + el.value + ' ».'; }
-};
+});

@@ -162,13 +162,13 @@ function cabTeam() {
   h += clair('Le client voit dans « Mon cabinet » les personnes affectées à son dossier et leur rôle. Il ne voit jamais les droits internes ni le temps passé par personne.');
   return h;
 }
-A.right = ds => {
+A.right = ecrit('transition.rights', ds => {
   if (!can('team', 1)) return toast('Seule Claire D. peut modifier les droits.', 'warn');
   const R = S.rights[ds.p] || (S.rights[ds.p] = {}), bin = ['edi', 'sign', 'invite', 'valid', 'team'].includes(ds.k);
   R[ds.k] = bin ? (R[ds.k] ? 0 : 1) : ((R[ds.k] || 0) + 1) % 3;
   logA('', 'a modifié les droits de ' + PER[ds.p].n + ' (' + RK.find(x => x[0] === ds.k)[1] + ')');
   render();
-};
+});
 function cabParams() {
   const R = [
     ['TVA', 'Le régime simplifié (CA12 annuelle et acomptes) est supprimé depuis le 1er janvier 2027. Toutes les entreprises redevables déposent des CA3.', 'Piliqi ne prépare plus de CA12. La dernière, pour 2026, devait être déposée au plus tard le 4 mai 2027.'],
@@ -298,26 +298,26 @@ function synBnc(d) {
     grid('g2w', card('Recettes par mois', barChart('rec-' + d, bncMonthly(d), null)), col(card('Avancement de novembre', avancementHtml(d)), side)) +
     card('Activité sur le dossier', logList(S.log.filter(x => x.d === d).slice(0, 8)));
 }
-A.invite = ds => {
+A.invite = ecrit('transition.l', ds => {
   if (!can('invite', 1)) return toast('Votre rôle ne permet pas d’inviter un client.', 'warn');
   const L = S.L[ds.d]; L.st = 'inv'; L.invAt = stamp(); L.invBy = S.per;
   notify('soc:' + ds.d, PER[S.per].n + ' (Cabinet Exemple) vous invite à relier votre espace Piliqi', { v: 'mc', t: 'over' });
   logA(ds.d, ds.re ? 'a relancé l’invitation à relier l’espace Piliqi' : 'a invité le Dr A. K. à relier son espace Piliqi'); tick(2);
   toast(ds.re ? 'Invitation relancée' : 'Invitation envoyée au Dr A. K. : elle apparaît dans son espace Piliqi.', 'ok'); render();
-};
-A.share = ds => {
+});
+A.share = ecrit('transition.req', ds => {
   const d = ds.d;
   S.req.unshift({ id: uid('q'), d, ty: 'share', by: S.per, at: stamp(), st: 'open', due: '2027-12-10', ti: 'Partager votre compte bancaire avec le cabinet',
     tx: 'Bonjour, pour rapprocher novembre sans attendre le relevé, vous pouvez partager votre compte en lecture seule : nous voyons les opérations, nous ne pouvons faire aucun paiement, et vous pouvez arrêter quand vous voulez.' });
   notify('soc:' + d, PER[S.per].n + ' vous propose de partager votre compte bancaire', { v: 'mc', t: 'todo' });
   logA(d, 'a proposé au dirigeant de partager son compte bancaire'); tick(2); toast('Proposition envoyée à ' + PER[DOS[d].dir].n, 'ok'); render();
-};
-A.askstmt = ds => {
+});
+A.askstmt = ecrit('transition.req', ds => {
   const d = ds.d;
   S.req.unshift({ id: uid('q'), d, ty: 'stmt', by: S.per, at: stamp(), st: 'open', due: '2027-12-08', ti: 'Relevé bancaire de novembre', tx: 'Bonjour, pouvez-vous déposer le relevé de novembre (PDF) ? Il nous manque pour rapprocher la banque.' });
   notify('soc:' + d, PER[S.per].n + ' vous demande le relevé bancaire de novembre', { v: 'mc', t: 'todo' });
   logA(d, 'a demandé le relevé bancaire de novembre'); tick(1); toast('Demande envoyée', 'ok'); render();
-};
+});
 
 /* ------------------------------------------------------------------ pièces */
 const pieceAmt = p => (p.kind === 'z' || p.kind === 'zt') ? p.z.tot : p.kind === 'paie' ? p.tot.brut : (p.ttc || 0);
@@ -417,12 +417,12 @@ function bookedInfoBase(p) {
   const e = S.E.find(x => x.id === p.e);
   return callout('ok', 'Comptabilisée', `Validée ${ftime(p.at)} par ${esc(pname(p.byc))}.${p.src !== 'pa' ? ' Le client voit le statut « Comptabilisé » dans ses documents.' : ''}`) + (e ? `<h3>Écriture ${esc(e.p)} du ${fd(e.dt)}</h3>${entryLines(e)}` : '');
 }
-I.pcalc = el => {
+I.pcalc = affichage(el => {
   const f = el.closest('form'), p = S.PC.find(x => x.id === f.querySelector('[name=pid]').value); if (!p) return;
   const L = p.l.map((_, i) => ({ a: f.querySelector(`[name=a${i}]`).value, ht: pc2(f.querySelector(`[name=ht${i}]`).value), r: +f.querySelector(`[name=r${i}]`).value }));
   f.querySelector('.pc-tot').innerHTML = propTotals(L, p.ttc);
-};
-F.book = fd => {
+});
+F.book = ecrit('transition.b', fd => {
   if (!can('prod')) return toast('Votre rôle ne permet pas de comptabiliser.', 'warn');
   const p = S.PC.find(x => x.id === fd.get('pid')); if (!p || p.st !== 'todo') return;
   const ov = {};
@@ -440,36 +440,36 @@ F.book = fd => {
   tick(2); toast(msg, 'ok');
   const nx = S.PC.find(x => x.d === p.d && x.st === 'todo' && pieceVisible(x));
   go({ v: 'dos', d: p.d, t: 'pieces', f: 'todo', x: nx ? nx.id : undefined });
-};
-A.rejpc = ds => {
+});
+A.rejpc = affichage(ds => {
   const p = S.PC.find(x => x.id === ds.id);
   const why = ['Doublon d’une facture déjà comptabilisée', 'Document illisible', 'Facture au nom d’une autre société', 'Dépense personnelle', 'Autre motif'];
   openModal('Rejeter la pièce', `<form data-f="rejpc" id="f-rej"><input type="hidden" name="pid" value="${p.id}"><p><b>${esc(p.four)} ${esc(p.num)}</b> · ${eur(pieceAmt(p))}</p>
     <label class="fl"><span>Motif</span><select name="why">${why.map((w, i) => `<option${(p.dup ? i === 0 : i === 4) ? ' selected' : ''}>${w}</option>`).join('')}</select></label>
     <label class="fl"><span>Message au client (facultatif)</span><textarea name="tx" rows="3">${p.dup ? 'Cette facture nous était déjà parvenue par la plateforme : inutile de l’envoyer en PDF.' : ''}</textarea></label></form>`,
     btn('Annuler', 'mclose', {}, 'q') + `<button class="b p" type="submit" form="f-rej">Rejeter</button>`);
-};
-F.rejpc = fd => {
+});
+F.rejpc = ecrit('transition.pc', fd => {
   const p = S.PC.find(x => x.id === fd.get('pid'));
   p.st = 'rej'; p.rej = { why: fd.get('why'), tx: fd.get('tx'), by: S.per, at: stamp() };
   notify('soc:' + p.d, 'Document « ' + p.fn + ' » non retenu : ' + p.rej.why.toLowerCase(), { v: 'mc', t: 'docs' });
   logA(p.d, 'a rejeté ' + p.four + ' ' + p.num + ' (' + p.rej.why.toLowerCase() + ')'); tick(1); closeModal(); toast('Pièce rejetée, le client est prévenu', 'ok');
   const nx = S.PC.find(x => x.d === p.d && x.st === 'todo' && pieceVisible(x));
   go({ v: 'dos', d: p.d, t: 'pieces', f: 'todo', x: nx ? nx.id : undefined });
-};
-A.askpc = ds => {
+});
+A.askpc = affichage(ds => {
   const p = S.PC.find(x => x.id === ds.id);
   openModal('Poser une question au client', `<form data-f="askpc" id="f-askpc"><input type="hidden" name="pid" value="${p.id}"><p>À propos de <b>${esc(p.four)} ${esc(p.num)}</b> (${eur(pieceAmt(p))})</p>
     <label class="fl"><span>Question</span><textarea name="tx" rows="4" required>Bonjour, pouvez-vous préciser l’objet de cette dépense (${esc(p.four)}, ${eur(pieceAmt(p))}) ?</textarea></label>
     <label class="fl"><span>Réponse attendue avant le</span><input type="date" name="due" value="2027-12-10"></label></form>`,
     btn('Annuler', 'mclose', {}, 'q') + `<button class="b p" type="submit" form="f-askpc">${ic('send', 16)}Envoyer</button>`);
-};
-F.askpc = fd => {
+});
+F.askpc = ecrit('transition.req', fd => {
   const p = S.PC.find(x => x.id === fd.get('pid'));
   S.req.unshift({ id: uid('q'), d: p.d, ty: 'question', pc: p.id, by: S.per, at: stamp(), st: 'open', due: fd.get('due'), ti: 'Question sur ' + p.four + ' ' + p.num, tx: fd.get('tx') });
   notify('soc:' + p.d, PER[S.per].n + ' vous pose une question sur ' + p.four + ' ' + p.num, { v: 'mc', t: 'todo' });
   logA(p.d, 'a posé une question au client sur ' + p.four + ' ' + p.num); tick(1); closeModal(); toast('Question envoyée : elle apparaît dans « À faire » chez le client.', 'ok'); render();
-};
+});
 
 /* ------------------------------------------------------------------ banque */
 function sgText(b) {
@@ -518,33 +518,33 @@ function bankNotShared(d) {
   return shareCallout(d) + grid('g2', card('Pourquoi partager la banque ?', `<ul class="ticks"><li>Les opérations arrivent chaque jour : plus besoin d’attendre le relevé PDF du mois.</li><li>Piliqi rapproche automatiquement les factures, les Z de caisse, les remises de carte et les échéances de prêt.</li><li>Accès en lecture seule : le cabinet ne peut faire aucun paiement.</li><li>Le gérant peut arrêter le partage à tout moment depuis son espace.</li></ul>`),
     d !== '0512' ? card('Historique', '<p>Le partage de la banque a été arrêté par la société : les opérations ne remontent plus au cabinet. Les mois déjà rapprochés restent dans la comptabilité.</p>') : card('Relevés reçus en 2027', table([{ h: 'Mois', k: x => x.m.replace(/^./, c => c.toUpperCase()) }, { h: 'Relevé', k: x => 'PDF reçu le ' + String(3 + (x.i % 4)).padStart(2, '0') + '/' + String(x.i + 2).padStart(2, '0') }, { h: '', k: () => chip('Rapproché', 'ok') }], rows, { cls: 'compact' }) + `<p class="badline">${ic('warn', 14)} Novembre : relevé non reçu</p>`));
 }
-A.bkok = ds => {
+A.bkok = ecrit('transition.b', ds => {
   if (!can('prod')) return toast('Votre rôle ne permet pas de rapprocher.', 'warn');
   const b = S.B.find(x => x.id === ds.id);
   if (applyBank(b)) { logA(b.d, 'a rapproché « ' + b.lib + ' »'); tick(1); toast('Opération rapprochée : écriture créée et facture lettrée', 'ok'); render(); }
-};
-A.bkall = ds => {
+});
+A.bkall = ecrit('transition.b', ds => {
   if (!can('prod')) return;
   let n = 0; bankLines(ds.d).filter(bankReady).forEach(b => { if (applyBank(b)) n++; });
   logA(ds.d, 'a validé ' + plural(n, 'rapprochement') + ' proposé' + (n > 1 ? 's' : '') + ' par Piliqi'); tick(2);
   toast(plural(n, 'opération rapprochée', 'opérations rapprochées') + ' en un clic', 'ok'); render();
-};
-A.bkask = ds => {
+});
+A.bkask = affichage(ds => {
   const b = S.B.find(x => x.id === ds.id), d = b.d, bnc_ = DOS[d].kind === 'bnc';
   const tx = bnc_ ? `Bonjour Docteur, nous voyons un paiement de ${eur(-b.m)} « ${b.lib} » le ${fd(b.dt)}. S’agit-il d’une dépense professionnelle (merci de joindre la facture) ou personnelle ?`
     : `Bonjour, nous voyons une opération de ${eur(Math.abs(b.m))} « ${b.lib} » le ${fd(b.dt)} sans facture correspondante. Pouvez-vous déposer le justificatif ?`;
   openModal('Demander un justificatif', `<form data-f="bkask" id="f-bkask"><input type="hidden" name="id" value="${b.id}"><p>Opération du ${fd(b.dt)} : <b>${esc(b.lib)}</b> (${eur(b.m)})</p>
     <label class="fl"><span>Message</span><textarea name="tx" rows="4">${esc(tx)}</textarea></label><label class="fl"><span>Réponse attendue avant le</span><input type="date" name="due" value="2027-12-10"></label></form>`,
     btn('Annuler', 'mclose', {}, 'q') + `<button class="b p" type="submit" form="f-bkask">${ic('send', 16)}Envoyer la demande</button>`);
-};
-F.bkask = fd => {
+});
+F.bkask = ecrit('transition.req', fd => {
   const b = S.B.find(x => x.id === fd.get('id')), d = b.d;
   S.req.unshift({ id: uid('q'), d, ty: 'bank', bk: b.id, by: S.per, at: stamp(), st: 'open', due: fd.get('due'), ti: 'Justificatif : ' + b.lib.replace(/^(CB|PRLV SEPA|VIR SEPA|VIR|PRLV) /, '') + ' (' + eur(Math.abs(b.m)) + ', le ' + fds(b.dt) + ')', tx: fd.get('tx') });
   notify('soc:' + d, PER[S.per].n + ' vous demande un justificatif pour une opération de ' + eur(Math.abs(b.m)), { v: 'mc', t: 'todo' });
   logA(d, 'a demandé un justificatif pour « ' + b.lib + ' »'); tick(1); closeModal(); toast('Demande envoyée : elle apparaît dans « À faire » chez le client.', 'ok'); render();
-};
+});
 const ACC_MAN = Object.keys(ACC).filter(a => /^(4[0-6]|6|7|108|455)/.test(a));
-A.bkman = ds => {
+A.bkman = affichage(ds => {
   const b = S.B.find(x => x.id === ds.id);
   if (DOS[b.d].kind === 'bnc') return toast('Choisissez la catégorie dans la liste de la ligne.', 'info');
   openModal('Affecter l’opération', `<form data-f="bkman" id="f-bkman"><input type="hidden" name="id" value="${b.id}"><p>${fd(b.dt)} · <b>${esc(b.lib)}</b> · ${eur(b.m)}</p>
@@ -552,14 +552,14 @@ A.bkman = ds => {
     ${b.m < 0 ? `<label class="fl"><span>TVA récupérable</span><select name="r"><option value="0" selected>Sans TVA (pas de facture)</option><option value="20">20 %</option><option value="10">10 %</option><option value="5.5">5,5 %</option></select></label>` : '<input type="hidden" name="r" value="0">'}
     <label class="fl"><span>Libellé de l’écriture</span><input name="lab" value="${esc(b.lib)}"></label><p class="muted small">${ic('info', 14)} Sans justificatif, la TVA ne devrait pas être récupérée : préférez « Demander au client » si vous n’avez pas la facture.</p></form>`,
     btn('Annuler', 'mclose', {}, 'q') + `<button class="b p" type="submit" form="f-bkman">Enregistrer</button>`);
-};
-F.bkman = fd => {
+});
+F.bkman = ecrit('transition.b', fd => {
   const b = S.B.find(x => x.id === fd.get('id'));
   const e = ruleEntry(b.d, b, fd.get('a'), b.m < 0 ? +fd.get('r') : 0, fd.get('lab') || b.lib);
   b.st = 'ok'; b.e = e.id; b.byc = S.per; b.at = stamp();
   S.req.filter(q => q.bk === b.id && q.st === 'open').forEach(q => { q.st = 'closed'; });
   logA(b.d, 'a affecté « ' + b.lib + ' » au compte ' + fd.get('a')); tick(1); closeModal(); toast('Opération comptabilisée et rapprochée', 'ok'); render();
-};
+});
 function catSelect(b) {
   const G = [['rec', 'Recettes'], ['dep', 'Dépenses professionnelles'], ['perso', 'Personnel']];
   return `<select class="cat" data-c="bkcat" data-id="${b.id}" aria-label="Catégorie"${can('prod') ? '' : ' disabled'}>${b.cat ? '' : '<option value="">À catégoriser…</option>'}${G.map(([k, l]) => `<optgroup label="${l}">${Object.entries(CATS).filter(([, v]) => v[1] === k).map(([c, v]) => `<option value="${c}"${c === b.cat ? ' selected' : ''}>${esc(v[0])}</option>`).join('')}</optgroup>`).join('')}</select>`;
@@ -576,10 +576,10 @@ function tRecDep(d, r) {
     <ul class="bk">${list.map(b => `<li class="${b.st}"><span class="bkd">${fds(b.dt)}</span><span class="bkl"><b>${esc(b.lib)}</b><small>${b.st === 'ok' ? (b.auto ? `${ic('spark', 12)} Catégorisée automatiquement` : `${ic('check', 12)} Catégorisée par ${esc(pname(b.byc || 'paul'))}`) : sgText(b)}</small></span><span class="bkm amt ${b.m > 0 ? 'pos' : ''}">${b.m > 0 ? '+' : '−'}${eur(Math.abs(b.m))}</span><span class="bka">${catSelect(b)}${b.st !== 'ok' && !S.req.some(q => q.bk === b.id) ? btn('Demander', 'bkask', { id: b.id }, 'q s', !can('prod')) : ''}</span></li>`).join('')}</ul>`);
   return h + clair('Chaque catégorie correspond à une rubrique de la déclaration 2035 : en changeant une catégorie, la déclaration se met à jour immédiatement.');
 }
-CH.bkcat = el => {
+CH.bkcat = ecrit('transition.b', el => {
   if (!can('prod')) return;
   const b = S.B.find(x => x.id === el.dataset.id); if (!el.value) return;
   b.cat = el.value; b.st = 'ok'; b.auto = 0; b.byc = S.per; b.at = stamp();
   S.req.filter(q => q.bk === b.id && q.st !== 'closed').forEach(q => { q.st = 'closed'; });
   logA(b.d, 'a catégorisé « ' + b.lib + ' » : ' + CATS[b.cat][0]); tick(1); toast('Catégorie enregistrée : la 2035 est à jour', 'ok'); render();
-};
+});

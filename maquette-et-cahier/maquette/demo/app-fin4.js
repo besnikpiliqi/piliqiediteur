@@ -79,7 +79,7 @@ function ncOblig(v) {
 const obList = L => L.length ? `<ul class="obl">${L.map(o => `<li><span class="obd">${esc(o.k)}</span><span><b>${esc(o.ti)}</b><small class="blk muted">${esc(o.sub)}</small></span></li>`).join('')}</ul>` : empty('Aucune obligation dans les douze prochains mois');
 
 /* ------------------------------------------------------------------ assistant « Nouveau client » */
-A.newcli = () => {
+A.newcli = affichage(() => {
   if (!can('invite', 1)) return toast('La création d’un dossier est réservée aux experts-comptables et chefs de mission.', 'warn');
   const opt = (o, v) => Object.entries(o).map(([k, l]) => `<option value="${k}"${k === v ? ' selected' : ''}>${esc(l)}</option>`).join('');
   const team = (role, def) => Object.keys(PER).filter(k => PER[k].sp === 'cab' && (role === 'cm' ? ['claire', 'paul'].includes(k) : ['ines', 'paul'].includes(k))).map(k => `<option value="${k}"${k === def ? ' selected' : ''}>${esc(PER[k].n)}</option>`).join('');
@@ -103,7 +103,7 @@ A.newcli = () => {
     <div class="fg2"><label class="fl"><span>Chef de mission</span><select name="cm">${team('cm', 'paul')}</select></label><label class="fl"><span>Comptable au quotidien</span><select name="col">${team('col', 'ines')}</select></label></div>
   </div><aside class="ncr" id="ncprev">${ncPreview(ncVals(null))}</aside></div></form>`;
   openModal('Nouveau client', body, btn('Annuler', 'mclose', {}, 'q') + `<button class="b p" type="submit" form="f-newcli">${ic('plus', 16)}Créer le dossier</button>`, 'wide scroll');
-};
+});
 function ncVals(f) {
   const g = (n, d) => { if (!f) return d; const el = f.elements[n]; return el ? (el.type === 'checkbox' ? el.checked : el.value) : d; };
   const ty = g('ty', 'is'), m = {};
@@ -122,15 +122,15 @@ function ncPreview(v) {
   <div class="nsec"><b>${ic('cal', 14)}</b> Échéancier généré</div>${obList(ncOblig(v).slice(0, 6))}
   <p class="muted small">${ic('shield', 14)} Règles ${RULES_V} du ${fd(RULES_DT)} · ${plural(mis.length, 'mission')} cochée${mis.length > 1 ? 's' : ''}.</p>`;
 }
-I.ncprev = f => { const el = $('#ncprev'); if (el) el.innerHTML = ncPreview(ncVals(f)); };
-CH.ncprev = f => I.ncprev(f);
-CH.nctype = el => {
+I.ncprev = affichage(f => { const el = $('#ncprev'); if (el) el.innerHTML = ncPreview(ncVals(f)); });
+CH.ncprev = affichage(f => I.ncprev(f));
+CH.nctype = affichage(el => {
   const f = el.form, t = NTY[el.value];
   for (const k of Object.keys(MISL)) { const c = f.elements['m_' + k]; if (c) c.checked = t.m.includes(k) || (k === 'paie' && f.elements.paie.value === 'cab'); }
   f.elements.tva.value = t.tva === 'F' && pc2(f.elements.ca.value) > frLim(el.value) ? 'auto' : t.tva;
   if (el.value === 'bnc' && /^86/.test(f.elements.ape.value)) f.elements.tva.value = 'X';
   I.ncprev(f);
-};
+});
 function ncFill(x) {
   const f = $('#f-newcli'); if (!f) return;
   const set = (n, v) => { if (f.elements[n]) f.elements[n].value = v; };
@@ -143,15 +143,15 @@ function ncFill(x) {
   I.ncprev(f);
   toast('Trouvée dans l’annuaire : <b>' + esc(x.nom) + '</b>', 'ok');
 }
-A.ncpick = ds => ncFill(DIRX[+ds.i]);
-A.ncfind = () => {
+A.ncpick = affichage(ds => ncFill(DIRX[+ds.i]));
+A.ncfind = affichage(() => {
   const f = $('#f-newcli'), q = normTx(f.elements.q.value).replace(/\s/g, '');
   if (!q) return toast('Saisissez un SIREN ou un nom.', 'warn');
   const x = DIRX.find(e => e.siren.replace(/\s/g, '').includes(q) || normTx(e.nom).replace(/\s/g, '').includes(q));
   if (!x) return toast('Aucune entreprise trouvée dans l’annuaire de démonstration : complétez les champs à la main.', 'warn');
   ncFill(x);
-};
-F.newcli = (fd_, f) => {
+});
+F.newcli = ecrit('transition.l', (fd_, f) => {
   const v = ncVals(f);
   if (!v.nom.trim() || !v.siren.trim()) throw new Error('Indiquez au moins la dénomination et le SIREN.');
   const sn = v.siren.replace(/\s/g, '');
@@ -178,7 +178,7 @@ F.newcli = (fd_, f) => {
   if (v.lk === 'inv') logA(d, 'a invité ' + (v.dir || 'le dirigeant') + ' à relier son espace Piliqi');
   closeModal(); toast('Dossier <b>' + d + '</b> créé : plan comptable, journaux, TVA et échéancier sont prêts', 'ok');
   go({ v: 'dos', d, t: 'onb' });
-};
+});
 
 /* ------------------------------------------------------------------ mise en place d'un nouveau dossier */
 function mandList(d) {
@@ -237,7 +237,7 @@ function onbView(d, st) {
     ${['T', 'M', 'F'].includes(D.tva) ? `<p class="muted small">${ic('file', 14)} Facturation électronique : réception depuis le 01/09/2026, émission et e-reporting depuis le 01/09/2027, par la plateforme agréée reliée à Piliqi.</p>` : ''}<p class="muted small">${ic('shield', 14)} Règles ${RULES_V} : les changements de loi s’appliquent seuls à ce dossier.</p>`;
   return h + grid('g2w', card('Étapes', list), '<div>' + card('Paramétré automatiquement', auto, chip(ic('check', 13) + 'Fait', 'ok s')) + card('Prochaines obligations', obList(ncOblig(D).slice(0, 7))) + '</div>');
 }
-A.onbdo = ds => {
+A.onbdo = ecrit('transition.l', ds => {
   const d = ds.d, D = DOS[d], O = S.onb[d], L = S.L[d], k = ds.k, me = S.per;
   if (!O) return;
   const prodK = ['open', 'bank'].includes(k), ok = prodK ? can('prod') : ['lmsig', 'acc', 'bankon'].includes(k) ? can('invite', 1) || can('prod') : can('invite', 1);
@@ -252,9 +252,9 @@ A.onbdo = ds => {
   if (k === 'bank') { O.bank = 'asked'; logA(d, 'a demandé le partage du compte bancaire'); toast('Demande de partage envoyée au client', 'ok'); }
   if (k === 'bankon') { O.bank = 'on'; L.sh.banque = 1; logA(d, 'a partagé son compte bancaire avec le cabinet', D.dirn || 'Le client'); toast('Compte bancaire partagé', 'ok'); }
   render();
-};
-CH.onbm = el => { const O = S.onb[el.dataset.d]; if (!O) return; if (!can('invite', 1)) { toast('Les mandats sont enregistrés par un expert-comptable ou un chef de mission.', 'warn'); return render(); } O.mand[el.dataset.k] = el.checked ? TODAY : 0; logA(el.dataset.d, (el.checked ? 'a enregistré : ' : 'a retiré : ') + mandList(el.dataset.d).find(x => x[0] === el.dataset.k)[1].toLowerCase()); render(); };
-A.onbfec = ds => {
+});
+CH.onbm = ecrit('transition.onb', el => { const O = S.onb[el.dataset.d]; if (!O) return; if (!can('invite', 1)) { toast('Les mandats sont enregistrés par un expert-comptable ou un chef de mission.', 'warn'); return render(); } O.mand[el.dataset.k] = el.checked ? TODAY : 0; logA(el.dataset.d, (el.checked ? 'a enregistré : ' : 'a retiré : ') + mandList(el.dataset.d).find(x => x[0] === el.dataset.k)[1].toLowerCase()); render(); });
+A.onbfec = affichage(ds => {
   if (!can('prod')) return toast('La reprise de la comptabilité est réservée aux collaborateurs comptables du dossier.', 'warn');
   const d = ds.d, D = DOS[d], n = Math.max(180, Math.round(D.ca / 60000)), tot = Math.round(D.ca * 0.62 / 100) * 100, cr = ['T', 'M'].includes(D.tva) ? Math.round(D.ca * 0.0016 / 100) * 100 : 0;
   const fn = 'FEC-' + D.siren.replace(/\s/g, '') + '-20261231.txt';
@@ -263,12 +263,12 @@ A.onbfec = ds => {
     <ul class="kv sm"><li><span>Écritures</span><b>${n.toLocaleString('fr-FR')}</b></li><li><span>Balance d’ouverture au 01/01/2027</span><b>${eur(tot)}</b></li>${cr ? `<li><span>Crédit de TVA à reporter (dernière CA3)</span><b>${eur(cr)}</b></li>` : ''}</ul>
     ${cr ? `<p class="muted small">${ic('info', 14)} Le crédit est reporté en ligne 22 de la première déclaration faite dans Piliqi, comme pour le crédit de départ des autres dossiers.</p>` : ''}`,
     btn('Annuler', 'mclose', {}, 'q') + btn(ic('check', 16) + 'Reprendre la balance d’ouverture', 'onbfecok', { d, n, tot, cr }, 'p'));
-};
-A.onbfecok = ds => {
+});
+A.onbfecok = ecrit('transition.onb', ds => {
   if (!can('prod')) return;
   const d = ds.d, O = S.onb[d]; O.fec = { dt: TODAY, n: +ds.n, tot: +ds.tot, cr: +ds.cr };
   logA(d, 'a repris la comptabilité 2026 (' + ds.n + ' écritures, FEC du confrère)'); closeModal(); toast('Balance d’ouverture reprise', 'ok'); render();
-};
+});
 function onbLM(d) {
   const D = DOS[d], O = S.onb[d] || {}, T = NTY[D.ty];
   const st = O.lm === 'signed' ? chip(ic('check', 13) + 'Signée le ' + fd(O.lmAt.slice(0, 10)), 'ok') : O.lm === 'sent' ? chip('Envoyée · en attente de signature', 'info') : chip('Brouillon généré', 'warn');

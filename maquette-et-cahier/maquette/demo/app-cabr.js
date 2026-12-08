@@ -9,7 +9,7 @@
    ================================================================== */
 
 /* ------------------------------------------------------------------ le cabinet */
-const SIREN_CAB = '812345678';
+const SIREN_CAB = '009900119';
 const cleTvaDe = s => 'FR' + String((12 + 3 * (Number(s) % 97)) % 97).padStart(2, '0') + s;
 const CABINET0 = { rs: NOM_CABINET, forme: 'sas', autre: '', cap: 40000, capv: false, imm: 'RCS Lyon', tva: cleTvaDe(SIREN_CAB), adr: '18 rue de la République', comp: '', cp: '69002', ville: 'Lyon' };
 const VERIF_CAB = { valide: '2026-12-14', code: '69.20Z', nomenc: 'NAFRev2', activiteLe: '2026-12-15', ordre: '14-0042871', conseil: 'Auvergne-Rhône-Alpes', ordreLe: '2026-12-15', voie: 'par l’annuaire de l’Ordre' };
@@ -179,7 +179,7 @@ sideCab = function (r) {
   if (clientsTelechargeables().length) h += nav('Télécharger les documents', 'download', 'dl');
   if (prop) h += nav('Journal d’audit', 'clipboard', 'audit');
   const ancien = sideCabPropose(r).replace('<span class="nl">Tableau de bord</span>', '<span class="nl">Portefeuille</span>').replace('<span class="nl">Journal d’audit</span>', '<span class="nl">Journal des dossiers</span>');
-  return h + `<div class="ng pg-ng-prop">${hi('sparkles', 16)} Proposé · cahier des charges</div>` + ancien;
+  return PUBLIQUE ? h : h + `<div class="ng pg-ng-prop">${hi('sparkles', 16)} Proposé · cahier des charges</div>` + ancien;
 };
 /* les écrans du cahier des charges portent un bandeau « proposé » */
 const viewCabPropose = viewCab;
@@ -226,7 +226,7 @@ function etapesCab() {
     { titre: ETAPES_CAB.demo, faite: demo, etat: demo ? 'Votre démonstration est créée.' : 'Essayez un cabinet fictif, sans rien de votre vrai cabinet.', a: 'cabdemo' },
   ];
 }
-A.cabdemo = () => { const el = document.getElementById('ma-demonstration'); if (el) el.scrollIntoView({ block: 'start', behavior: 'smooth' }); };
+A.cabdemo = affichage(() => { const el = document.getElementById('ma-demonstration'); if (el) el.scrollIntoView({ block: 'start', behavior: 'smooth' }); });
 function maDemonstrationCab() {
   if (!estProprietaireCab()) return '';
   S.demo = S.demo || {};
@@ -244,10 +244,10 @@ function maDemonstrationCab() {
 }
 /* la fenêtre de création dit « cabinet » pour un cabinet (CarteDeLaDemonstration::rienNEntre) */
 const demcreeSoc = A.demcree;
-A.demcree = (ds, el) => {
+A.demcree = affichage((ds, el) => {
   if (!estCab()) return demcreeSoc(ds, el);
   fiConfirm({ f: 'demcree', h: 'Créer ma démonstration', icon: 'h-play', submit: 'Créer ma démonstration', body: '<p class="fi-desc">Votre démonstration est la copie d’un cabinet fictif, que vous et votre équipe pouvez essayer pendant 30 jours ; elle est ensuite supprimée. Rien de votre vrai cabinet n’y entre. Le lien s’affiche une seule fois et part par e-mail à votre adresse de connexion.</p>' });
-};
+});
 function ligneClientDuTableau(d) {
   const f = facturesAEncaisser(d), n = chargesAValider(d), cr = creditAVerifier(d), etabs = etablissementsOuverts(d).length;
   const fact = f === null ? '—' : `${f.nombre} · ${enEuros(f.du)}${f.nr > 0 ? `, dont ${enEuros(f.dr)} en retard` : ''}`;
@@ -267,13 +267,13 @@ function pgDashCab() {
   h += fiSec(`${hi('office', 24)} Vos clients`, table + `<p class="pg-gris pg-mt">${PROCHAINES_ETAPES}</p>`);
   return fiPage(esc(I.rs), h);
 }
-A.cabcharges = ds => {
+A.cabcharges = affichage(ds => {
   const f = filtresCh(ds.d);
   if (ds.vue === 'a_valider') { f.vue = 'a_valider'; f.ty = null; f.ym = null; }
   go({ v: 'c', t: 'clients', x: ds.d, s: 'charges' });
-};
+});
 /* le crédit de TVA d'un client : sa page TVA, ouverte sur le bloc */
-A.cabtva = ds => { S.scrollTo = 'credit-de-tva'; go({ v: 'c', t: 'clients', x: ds.d, s: 'tva' }); };
+A.cabtva = affichage(ds => { S.scrollTo = 'credit-de-tva'; go({ v: 'c', t: 'clients', x: ds.d, s: 'tva' }); });
 
 /* ------------------------------------------------------------------ Vérification du cabinet (VerificationDuCabinet) */
 function pgVerifCab() {
@@ -300,8 +300,8 @@ function pgIdentiteCab() {
     + fiSec(ei ? 'Adresse de l’entreprise' : 'Siège social', fx.grid(2, fx.text('adr', 'Adresse', { val: I.adr, max: 255, full: 1, dis: ro }), fx.text('comp', 'Complément d’adresse', { val: I.comp, max: 255, full: 1, dis: ro }), fx.text('cp', 'Code postal', { val: I.cp, max: 10, dis: ro }), fx.text('ville', 'Ville', { val: I.ville, max: 100, dis: ro })));
   return fiPage('Identité du cabinet', `<form data-f="cabid" class="fi-form pg-stack" novalidate>${body}${ro ? '' : `<div>${fiBtn('Enregistrer', '', {}, { submit: 1 })}</div>`}</form>`);
 }
-CH.cabforme = el => { etatCab().id.forme = el.value; render(); };
-F.cabid = f => {
+CH.cabforme = ecrit('transition.cab', el => { etatCab().id.forme = el.value; render(); });
+F.cabid = ecrit('transition.cab', f => {
   const I = etatCab().id, av = Object.assign({}, I);
   const cap = fval(f, 'cap'), capN = cap === '' ? null : Number(cap.replace(/\s/g, '').replace(',', '.'));
   if (cap !== '' && !(capN >= 0)) return fiRefuse('Le capital social doit être un nombre.');
@@ -312,4 +312,4 @@ F.cabid = f => {
   const ch = Object.keys(I).filter(k => String(I[k]) !== String(av[k]));
   if (ch.length) audit('cab', 'Opérations', 'Identité de la société modifiée', { objet: 'Société', avant: Object.fromEntries(ch.map(k => [k, av[k]])), apres: Object.fromEntries(ch.map(k => [k, I[k]])) });
   render(); fiNotify('Identité de la société enregistrée');
-};
+});

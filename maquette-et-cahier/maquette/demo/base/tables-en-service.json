@@ -1,0 +1,21 @@
+[
+  "societes",
+  "regimes_tva_societe",
+  "etablissements",
+  "users",
+  "identifiants",
+  "sirets_etablissements",
+  "periodes_activite",
+  "affectations",
+  "autorisations_affectations",
+  "autorisations_societe",
+  "referentiel_autorisations_etablissement",
+  "referentiel_autorisations_societe",
+  "sequences_documents",
+  "journal_audit",
+  "tetes_journal_audit",
+  "traces_audit",
+  "actions_traitees",
+  "actions_traitees_de_la_societe",
+  "notifications"
+]

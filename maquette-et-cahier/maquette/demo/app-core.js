@@ -29,19 +29,19 @@ let MIRV = false;
 const can = (k, lvl = 2) => MIRV ? lvl <= (({ prod: 1, paie: 1, jur: 1 })[k] || 0) : ((((S && S.rights) || RIGHTS)[S.per] || {})[k] || 0) >= lvl;
 
 const DOS = {
-  '0427': { id: '0427', nom: 'SAS Atelier Morel', court: 'Atelier Morel', forme: 'SAS au capital de 20 000 €', siren: '123 456 789',
+  '0427': { id: '0427', nom: 'SAS Atelier Morel', court: 'Atelier Morel', forme: 'SAS au capital de 20 000 €', siren: '001 122 332',
     ape: '43.32A · Travaux de menuiserie bois et PVC', adr: 'ZA des Grands Champs, lot 12', act: 'Menuiserie et agencement · 7 salariés',
     regime: 'IS · TVA au réel normal : CA3 mensuelle sur option (trimestrielle par défaut jusqu’à 1 M€ de chiffre d’affaires depuis 2027), exigible sur les débits', ex: '01/01/2027 – 31/12/2027', kind: 'is', tvaDay: 21,
     mission: ['Présentation des comptes annuels', 'Paie et DSN (7 bulletins)', 'Juridique annuel'], dir: 'jmorel',
     team: { ec: 'claire', cm: 'paul', col: 'ines', paie: 'sarah', jur: 'marc' }, hon: 89000, honTxt: '890 € HT par mois (comptabilité, paie, juridique)',
     budget: 142, temps: 118.5, color: 'a' },
-  '0512': { id: '0512', nom: 'SARL Hôtel des Tilleuls', court: 'Hôtel des Tilleuls', forme: 'SARL au capital de 50 000 €', siren: '987 654 321',
+  '0512': { id: '0512', nom: 'SARL Hôtel des Tilleuls', court: 'Hôtel des Tilleuls', forme: 'SARL au capital de 50 000 €', siren: '002 233 443',
     ape: '55.10Z · Hôtels et hébergement similaire', adr: '3 place des Tilleuls', act: 'Hôtel 3 étoiles (24 chambres) et restaurant · 14 salariés',
     regime: 'IS · TVA au réel normal : CA3 mensuelle (chiffre d’affaires supérieur à 1 M€), taux de 10 % et 20 %', ex: '01/01/2027 – 31/12/2027', kind: 'is', tvaDay: 17,
     mission: ['Tenue complète de la comptabilité', 'Présentation des comptes annuels', 'Juridique annuel'], dir: 'srenaud',
     team: { ec: 'claire', cm: 'paul', col: 'ines', jur: 'marc' }, hon: 125000, honTxt: '1 250 € HT par mois (tenue complète)',
     budget: 196, temps: 171, color: 'b', paieExt: true },
-  '0388': { id: '0388', nom: 'Dr A. K., médecin', court: 'Dr A. K.', forme: 'Entreprise individuelle, profession libérale', siren: '345 678 912',
+  '0388': { id: '0388', nom: 'Dr A. K., médecin', court: 'Dr A. K.', forme: 'Entreprise individuelle, profession libérale', siren: '003 344 553',
     ape: '86.21Z · Activité des médecins généralistes', adr: 'Cabinet médical, 14 rue Pasteur', act: 'Médecin généraliste, secteur 1 · sans salarié',
     regime: 'BNC, déclaration contrôlée (2035) · TVA : exonération des soins médicaux (CIBS, art. L. 213-98 ; ancien art. 261, 4, 1° du CGI)', ex: '01/01/2027 – 31/12/2027', kind: 'bnc',
     mission: ['Tenue BNC (recettes et dépenses)', 'Déclaration 2035 et annexes', 'Aide à la déclaration de revenus'], dir: 'drak',

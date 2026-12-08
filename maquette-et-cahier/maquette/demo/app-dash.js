@@ -116,7 +116,7 @@ function dbAFaire(d, g, D, k) {
     : `<div class="db-pills" role="group" aria-label="Filtrer « À faire »">${pills}</div><ul class="db-todo">${vus.map(ligne).join('')}</ul>`;
   return `<section class="db-card" aria-labelledby="db-afaire-t"><div class="db-hd"><h3 id="db-afaire-t">${hi('clipboard', 20)}À faire</h3></div>${corps}</section>`;
 }
-A.dbfilt = ds => { S.dbF = S.dbF || {}; S.dbF[ds.k] = S.dbF[ds.k] === ds.v ? '' : (ds.v || ''); render(); };
+A.dbfilt = affichage(ds => { S.dbF = S.dbF || {}; S.dbF[ds.k] = S.dbF[ds.k] === ds.v ? '' : (ds.v || ''); render(); });
 /* ------------------------------------------------------------------ les dernières ventes */
 function dbDernieresVentes(D, M) {
   const L = M.docs.filter(x => x.st !== 'brouillon' && voitLeDoc(D, x)).sort((a, b) => (b.at + (b.h || '')).localeCompare(a.at + (a.h || '')) || String(b.num).localeCompare(String(a.num))).slice(0, 6);
@@ -164,7 +164,7 @@ function graphiquesDuEtablissement(d, g) {
     ${enCours ? `<p class="db-gnote"><span class="k" aria-hidden="true"></span>${esc(ucf(nomDuMois(mois[mois.length - 1])))} : mois en cours, arrêté au ${fd(TODAY)}.</p>` : ''}
     <button class="fi-lk" data-a="grmvoir" data-k="${esc(k)}">${ouvert ? 'Masquer les chiffres' : 'Voir les chiffres'}</button>${ouvert ? `<div class="pg-tw"><table class="pg-t"><tbody>${mois.map((ym, j) => `<tr><td>${esc(lib(ym, j))}</td><td class="r">${enEuros(v[j])}</td></tr>`).join('')}</tbody></table></div>` : ''}</section>`;
 }
-CH.grmtype = el => { S.grmType = S.grmType || {}; S.grmType[el.dataset.k] = el.value === 'lignes' ? 'lignes' : 'barres'; render(); };
+CH.grmtype = affichage(el => { S.grmType = S.grmType || {}; S.grmType[el.dataset.k] = el.value === 'lignes' ? 'lignes' : 'barres'; render(); });
 /* le tracé : colonnes HTML (cibles de survol pleine hauteur, info-bulle au survol et au clavier), courbe en SVG à trait de 2 px */
 function dbCourbe(v, abr, libs, type, iMax, enCours = -1) {
   const max0 = Math.max(1, ...v), step = [1e5, 2e5, 5e5, 1e6, 2e6, 5e6, 1e7, 2e7, 5e7, 1e8].find(s => max0 / s <= 4) || 2e8, max = Math.ceil(max0 / step) * step;

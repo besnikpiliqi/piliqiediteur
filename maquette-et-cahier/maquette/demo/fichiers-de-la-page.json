@@ -1,0 +1,47 @@
+{
+  "commentaire": "Les fichiers de la page, dans l'ordre de 1.2 du plan : build.py les concatène en trois scripts (la base, les données fictives, la démonstration) avant les app-*.js, tests/base/charger.js charge les deux premiers dans Node, outils/verifier.py vérifie que chaque fichier de base/ et de fictif/ y est.",
+  "base": [
+    "base/empreinte.js",
+    "base/numeros.js",
+    "base/schema.js",
+    "base/sql.js",
+    "base/declencheurs.js",
+    "base/declencheurs/p01.js",
+    "base/declencheurs/p02.js",
+    "base/declencheurs/p03.js",
+    "base/declencheurs/p04.js",
+    "base/declencheurs/p05.js",
+    "base/declencheurs/p06.js",
+    "base/declencheurs/p07.js",
+    "base/declencheurs/p08.js",
+    "base/declencheurs/p09.js",
+    "base/declencheurs/p10.js",
+    "base/declencheurs/p11.js",
+    "base/declencheurs/p12.js",
+    "base/declencheurs/p13.js",
+    "base/declencheurs/p14.js",
+    "base/declencheurs/p15.js",
+    "base/declencheurs/p16.js",
+    "base/moteur.js",
+    "base/horloge.js",
+    "base/referentiels.js",
+    "base/session.js",
+    "base/lire.js",
+    "base/lectures-permises.js",
+    "base/autorisations.js",
+    "base/messages.js",
+    "base/gestes.js",
+    "base/gestes/m01.js",
+    "base/gestes/transitions.js",
+    "base/serveur.js",
+    "base/persistance.js",
+    "base/onglets.js"
+  ],
+  "fictif": [
+    "fictif/fictif.js",
+    "fictif/m01.js"
+  ],
+  "demonstration": [
+    "demonstration.js"
+  ]
+}

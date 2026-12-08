@@ -349,7 +349,7 @@ function boutonZip(d, F) {
     ? fiBtn(Z.lab, 'cptzip', { d }, { c: 'gray', sz: 'sm', icon: 'archive', title: plur(n, Z.un, Z.des) + ' : les documents de la société, dans un seul fichier ZIP' })
     : fiBtn(Z.lab, 'cptzip', { d }, { c: 'gray', sz: 'sm', icon: 'lock', title: 'Le client n’accorde pas le téléchargement des documents à votre cabinet' });
 }
-A.cptzip = async ds => {
+A.cptzip = ecrit('transition.aud', async ds => {
   const d = ds.d, F = cptF(d), Z = ZIP_DU_JOURNAL[F.j];
   if (!Z || !DOS[d] || !cptVoitLesEtablissements(d)) return fiRefuse('Ces pièces ne sont pas ouvertes à votre cabinet.');
   if (!cabTelechargeLesDocuments(d)) return fiRefuse('Ce client n’accorde pas le téléchargement des documents à votre cabinet. Il peut le cocher sur sa page « Cabinet comptable ».', 'warning');
@@ -372,11 +372,11 @@ A.cptzip = async ds => {
     apres: { du: '01/' + F.ym.slice(5, 7) + '/' + an, au: dernier + '/' + F.ym.slice(5, 7) + '/' + an, format: 'PDF (ZIP)', documents: P.length - manquent, journal: Z.des, établissements: etabs.join(', ') } });
   save();
   fiNotify('Le fichier ZIP est enregistré.', 'success', esc(plur(P.length - manquent, Z.un, Z.des) + ' de la société et leur sommaire' + (manquent ? ' ; ' + plur(manquent, 'pièce du fournisseur manque', 'pièces du fournisseur manquent') + ', signalée' + (manquent > 1 ? 's' : '') + ' dans le sommaire' : '')));
-};
+});
 
 /* ------------------------------------------------------------------ dans l’établissement, « Télécharger le PDF » d'une facture, d'un ticket ou d'un avoir donne le même document */
 const pdfAvantSociete = A.pdf;
-A.pdf = async (ds, el) => {
+A.pdf = affichage(async (ds, el) => {
   const r = routeBrute();
   /* seulement le bouton « Télécharger le PDF » : « Envoyer par e-mail » d'un avoir garde son message */
   if (r.v === 'm' && r.x && (r.t === 'factures' || r.t === 'avoirs') && PER[S.per] && PER[S.per].d && el && /Télécharger le PDF/.test(el.textContent)) {
@@ -387,4 +387,4 @@ A.pdf = async (ds, el) => {
     }
   }
   return pdfAvantSociete(ds, el);
-};
+});

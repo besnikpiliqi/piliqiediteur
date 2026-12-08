@@ -68,21 +68,21 @@ function pgTvaClient(d) {
 
 /* Confier : les collaborateurs qui suivent ce client */
 const collaborateursNonRetires = () => etatCab().col.filter(c => c.st !== 'retire').sort((a, b) => a.n.localeCompare(b.n));
-A.cabconfier = ds => {
+A.cabconfier = ecrit('transition.cab', ds => {
   const d = ds.d, vals = collaborateursNonRetires().filter(c => (etatCab().conf[c.id] || []).includes(d)).map(c => c.id);
   fiModal({ f: 'cabconfier', h: 'Confier', hid: { d }, body: fx.cbl('cols', 'Collaborateurs qui suivent ce client', collaborateursNonRetires().map(c => [c.id, c.n]), { vals }) });
-};
-F.cabconfier = f => {
+});
+F.cabconfier = ecrit('transition.cab', f => {
   const d = fval(f, 'd'), voulus = fall(f, 'cols'), C = etatCab();
   for (const c of collaborateursNonRetires()) {
     const avant = (C.conf[c.id] || []).slice(), apres = voulus.includes(c.id) ? [...new Set([...avant, d])] : avant.filter(x => x !== d);
     if (apres.length !== avant.length) { C.conf[c.id] = apres; audit('cab', 'Accès', 'Clients confiés à un collaborateur modifiés', { objet: c.n, avant: { clients: avant.map(rsClient).join(', ') || 'aucun' }, apres: { clients: apres.map(rsClient).join(', ') || 'aucun' } }); }
   }
   closeModal(); render(); fiNotify('Les collaborateurs de ce client sont enregistrés.');
-};
+});
 /* Mettre fin au lien : pour tout le cabinet ; le client est prévenu */
-A.cabfinlien = ds => fiConfirm({ f: 'cabfinlien', h: 'Mettre fin au lien', icon: 'h-unlink', ic: 'danger', sc: 'danger', hid: { d: ds.d }, body: `<p class="fi-desc">${CONFIRMATION_DE_LA_FIN}</p>` });
-F.cabfinlien = f => {
+A.cabfinlien = affichage(ds => fiConfirm({ f: 'cabfinlien', h: 'Mettre fin au lien', icon: 'h-unlink', ic: 'danger', sc: 'danger', hid: { d: ds.d }, body: `<p class="fi-desc">${CONFIRMATION_DE_LA_FIN}</p>` }));
+F.cabfinlien = ecrit('transition.l', f => {
   const d = fval(f, 'd'), C = etatCab();
   if (!S.L[d] || S.L[d].st !== 'liee') { closeModal(); return fiRefuse('Ce lien n’est plus actif.'); }
   S.L[d].st = 'autonome'; S.L[d].fin = TODAY;
@@ -94,9 +94,9 @@ F.cabfinlien = f => {
   const rb = routeBrute();
   if ((rb.v === 'c' && rb.x === d) || (rb.v === 'dos' && rb.d === d && !dosVisible(d))) go({ v: 'c', t: 'clients' }); else render();
   fiNotify('Le lien avec ce client a pris fin.');
-};
+});
 /* Ouvrir l’établissement : le panneau des établissements, pour le compte du cabinet */
-A.cabetab = ds => { if (!lienOuvert(ds.d) || !etablissementsOuverts(ds.d).some(m => m[0] === ds.g)) return fiRefuse('Cet établissement n’est pas ouvert à votre compte.'); ouvrirLeClient(ds.d); go({ v: 'm', g: ds.g, t: 'dash' }); };
+A.cabetab = affichage(ds => { if (!lienOuvert(ds.d) || !etablissementsOuverts(ds.d).some(m => m[0] === ds.g)) return fiRefuse('Cet établissement n’est pas ouvert à votre compte.'); ouvrirLeClient(ds.d); go({ v: 'm', g: ds.g, t: 'dash' }); });
 
 /* ------------------------------------------------------------------ Collaborateurs (CollaborateurResource, ListCollaborateurs, FicheDuCollaborateur) */
 const signauxCol = c => [c.mdpId ? 'Mot de passe : l’identifiant' : null, !c.last ? 'Jamais connecté' : null].filter(Boolean);
@@ -137,9 +137,9 @@ function motDePasseRefuse(f, c) {
   if (m !== m2) return 'Les deux saisies du mot de passe ne sont pas les mêmes.';
   return null;
 }
-CH.colmode = el => { const b = el.form && el.form.querySelector('[data-mdp]'); if (b) { b.hidden = el.value !== 'present'; b.querySelectorAll('input').forEach(i => { i.disabled = b.hidden; }); } };
-A.colcree = () => fiModal({ f: 'colcree', h: 'Créer un collaborateur', submit: 'Créer', body: `<p class="fi-desc">Un compte par collaborateur du cabinet, qui ne voit que les clients que vous lui confiez. Faute de poste reconnu, il ne se connecte pas avec son identifiant : s’il est là, il choisit son mot de passe tout de suite, dans la fenêtre suivante.</p>${fx.text('name', 'Nom complet', { req: 1, max: 255 })}` });
-F.colcree = f => {
+CH.colmode = affichage(el => { const b = el.form && el.form.querySelector('[data-mdp]'); if (b) { b.hidden = el.value !== 'present'; b.querySelectorAll('input').forEach(i => { i.disabled = b.hidden; }); } });
+A.colcree = affichage(() => fiModal({ f: 'colcree', h: 'Créer un collaborateur', submit: 'Créer', body: `<p class="fi-desc">Un compte par collaborateur du cabinet, qui ne voit que les clients que vous lui confiez. Faute de poste reconnu, il ne se connecte pas avec son identifiant : s’il est là, il choisit son mot de passe tout de suite, dans la fenêtre suivante.</p>${fx.text('name', 'Nom complet', { req: 1, max: 255 })}` }));
+F.colcree = ecrit('transition.cab', f => {
   const n = fval(f, 'name');
   if (!n) return fiRefuse('Saisissez le nom complet.');
   const C = etatCab(), pris = new Set(C.col.map(c => c.ident));
@@ -149,59 +149,59 @@ F.colcree = f => {
   C.col.push(c); C.conf[c.id] = [];
   audit('cab', 'Accès', 'Collaborateur du cabinet créé', { objet: n });
   closeModal(); render(); montrerLeCompteCree(c);
-};
+});
 function montrerLeCompteCree(c) {
   fiModal({ f: 'colmdp', h: 'Compte créé', w: 'w3', hid: { id: c.id }, foot: `<button type="submit" class="fi-btn" form="f-colmdp">Terminé</button>`,
     body: `<p class="fi-desc" data-compte-cree>Identifiant : ${esc(c.ident)}. Un cabinet n’a pas de poste reconnu : avec son seul identifiant, le collaborateur ne se connecte pas. Il choisit son mot de passe maintenant, sur cet écran, ou plus tard, quand vous lui redonnerez l’accès en sa présence.</p>${fx.radio('mode', 'Et maintenant ?', [['present', 'La personne est là : elle choisit son mot de passe maintenant'], ['plus_tard', 'Plus tard : je lui redonnerai l’accès en sa présence']], { val: 'present', req: 1, c: 'colmode' })}${champsDuMotDePasse()}` });
 }
-F.colmdp = f => {
+F.colmdp = ecrit('transition.cab', f => {
   const c = leCol(fval(f, 'id'));
   if (!c) return closeModal();
   if (fval(f, 'mode') !== 'present') { closeModal(); render(); return fiNotify('Le compte est créé.'); }
   const refus = motDePasseRefuse(f, c); if (refus) return fiRefuse(refus);
   c.mdpId = false; audit('cab', 'Accès', 'Accès redonné', { objet: c.n });
   closeModal(); render(); fiNotify('Son mot de passe est enregistré : la personne se connecte avec son identifiant et ce mot de passe.');
-};
-A.colacces = ds => fiModal({ f: 'colacces', h: 'Redonner l’accès', w: 'w3', hid: { id: ds.id }, body: `<p class="fi-desc">Toutes ses sessions se ferment. À sa prochaine connexion, la personne verra que son accès a été redonné, par vous, en sa présence, en son absence ou par un lien.</p>${fx.radio('mode', 'La personne est-elle là ?', [['present', 'La personne est là : elle tape elle-même son nouveau mot de passe (un collaborateur ne se connecte jamais avec son identifiant)']], { val: 'present', req: 1 })}${champsDuMotDePasse()}` });
-F.colacces = f => {
+});
+A.colacces = affichage(ds => fiModal({ f: 'colacces', h: 'Redonner l’accès', w: 'w3', hid: { id: ds.id }, body: `<p class="fi-desc">Toutes ses sessions se ferment. À sa prochaine connexion, la personne verra que son accès a été redonné, par vous, en sa présence, en son absence ou par un lien.</p>${fx.radio('mode', 'La personne est-elle là ?', [['present', 'La personne est là : elle tape elle-même son nouveau mot de passe (un collaborateur ne se connecte jamais avec son identifiant)']], { val: 'present', req: 1 })}${champsDuMotDePasse()}` }));
+F.colacces = ecrit('transition.cab', f => {
   const c = leCol(fval(f, 'id')); if (!c) return closeModal();
   const refus = motDePasseRefuse(f, c); if (refus) return fiRefuse(refus);
   c.mdpId = false; audit('cab', 'Accès', 'Accès redonné', { objet: c.n });
   closeModal(); render(); fiNotify('Accès redonné : la personne se connecte avec le mot de passe qu’elle vient de choisir.');
-};
-A.colsusp = ds => fiConfirm({ f: 'colsusp', h: 'Suspendre', icon: 'h-warn', ic: 'warning', sc: 'warning', hid: { id: ds.id }, body: '<p class="fi-desc">La personne n’ouvre plus son établissement dès sa prochaine page, et ses sessions se ferment. Elle garde son rôle et ses autorisations pour sa réactivation.</p>' });
-F.colsusp = f => { const c = leCol(fval(f, 'id')); if (c && c.st === 'actif') { c.st = 'suspendu'; audit('cab', 'Accès', 'Compte suspendu', { objet: c.n }); } closeModal(); render(); };
-A.colreact = ds => fiConfirm({ f: 'colreact', h: 'Réactiver', icon: 'h-check', ic: 'success', sc: 'success', hid: { id: ds.id }, body: '<p class="fi-desc">Voulez-vous vraiment faire cela ?</p>' });
-F.colreact = f => { const c = leCol(fval(f, 'id')); if (c && c.st === 'suspendu') { c.st = 'actif'; audit('cab', 'Accès', 'Compte réactivé', { objet: c.n }); } closeModal(); render(); };
-A.colretire = ds => { const c = leCol(ds.id); fiConfirm({ f: 'colretire', h: 'Retirer du cabinet', icon: 'h-x', ic: 'danger', sc: 'danger', hid: { id: ds.id }, body: `<p class="fi-desc">${esc(c.n)} perd aussitôt tout accès à la société et à son établissement. Son compte et son identifiant restent, avec son historique : la société pourra le réintégrer.</p>` }); };
-F.colretire = f => {
+});
+A.colsusp = affichage(ds => fiConfirm({ f: 'colsusp', h: 'Suspendre', icon: 'h-warn', ic: 'warning', sc: 'warning', hid: { id: ds.id }, body: '<p class="fi-desc">La personne n’ouvre plus son établissement dès sa prochaine page, et ses sessions se ferment. Elle garde son rôle et ses autorisations pour sa réactivation.</p>' }));
+F.colsusp = ecrit('transition.cab', f => { const c = leCol(fval(f, 'id')); if (c && c.st === 'actif') { c.st = 'suspendu'; audit('cab', 'Accès', 'Compte suspendu', { objet: c.n }); } closeModal(); render(); });
+A.colreact = affichage(ds => fiConfirm({ f: 'colreact', h: 'Réactiver', icon: 'h-check', ic: 'success', sc: 'success', hid: { id: ds.id }, body: '<p class="fi-desc">Voulez-vous vraiment faire cela ?</p>' }));
+F.colreact = ecrit('transition.cab', f => { const c = leCol(fval(f, 'id')); if (c && c.st === 'suspendu') { c.st = 'actif'; audit('cab', 'Accès', 'Compte réactivé', { objet: c.n }); } closeModal(); render(); });
+A.colretire = affichage(ds => { const c = leCol(ds.id); fiConfirm({ f: 'colretire', h: 'Retirer du cabinet', icon: 'h-x', ic: 'danger', sc: 'danger', hid: { id: ds.id }, body: `<p class="fi-desc">${esc(c.n)} perd aussitôt tout accès à la société et à son établissement. Son compte et son identifiant restent, avec son historique : la société pourra le réintégrer.</p>` }); });
+F.colretire = ecrit('transition.cab', f => {
   const c = leCol(fval(f, 'id')), C = etatCab();
   if (c && c.st !== 'retire') { c.st = 'retire'; c.retireLe = TODAY; C.conf[c.id] = []; if (C.transm && C.transm.col === c.id) C.transm = null; audit('cab', 'Accès', 'Compte retiré de la société', { objet: c.n }); }
   closeModal(); render();
-};
-A.colreint = ds => fiConfirm({ f: 'colreint', h: 'Réintégrer', icon: 'h-arrows', hid: { id: ds.id }, body: '<p class="fi-desc">Il retrouve son compte, sans aucun client confié.</p>' });
-F.colreint = f => { const c = leCol(fval(f, 'id')); if (c && c.st === 'retire') { c.st = 'actif'; delete c.retireLe; etatCab().conf[c.id] = []; audit('cab', 'Accès', 'Compte réintégré', { objet: c.n }); } closeModal(); render(); };
-A.colconf = ds => { const c = leCol(ds.id); fiModal({ f: 'colconf', h: 'Clients confiés', hid: { id: c.id }, body: fx.cbl('liens', 'Clients liés', liensActifs().slice().sort((a, b) => rsClient(a).localeCompare(rsClient(b))).map(d => [d, rsClient(d) + ' · SIREN ' + sirenClient(d)]), { vals: confiesDe(c) }) + fHelp('Il ouvre les établissements de chaque client coché, selon les autorisations que ce client accorde au cabinet.') }); };
-F.colconf = f => {
+});
+A.colreint = affichage(ds => fiConfirm({ f: 'colreint', h: 'Réintégrer', icon: 'h-arrows', hid: { id: ds.id }, body: '<p class="fi-desc">Il retrouve son compte, sans aucun client confié.</p>' }));
+F.colreint = ecrit('transition.cab', f => { const c = leCol(fval(f, 'id')); if (c && c.st === 'retire') { c.st = 'actif'; delete c.retireLe; etatCab().conf[c.id] = []; audit('cab', 'Accès', 'Compte réintégré', { objet: c.n }); } closeModal(); render(); });
+A.colconf = affichage(ds => { const c = leCol(ds.id); fiModal({ f: 'colconf', h: 'Clients confiés', hid: { id: c.id }, body: fx.cbl('liens', 'Clients liés', liensActifs().slice().sort((a, b) => rsClient(a).localeCompare(rsClient(b))).map(d => [d, rsClient(d) + ' · SIREN ' + sirenClient(d)]), { vals: confiesDe(c) }) + fHelp('Il ouvre les établissements de chaque client coché, selon les autorisations que ce client accorde au cabinet.') }); });
+F.colconf = ecrit('transition.cab', f => {
   const c = leCol(fval(f, 'id')); if (!c) return closeModal();
   const avant = confiesDe(c), apres = fall(f, 'liens').filter(d => liensActifs().includes(d));
   etatCab().conf[c.id] = apres;
   if (avant.slice().sort().join() !== apres.slice().sort().join()) audit('cab', 'Accès', 'Clients confiés à un collaborateur modifiés', { objet: c.n, avant: { clients: avant.map(rsClient).join(', ') || 'aucun' }, apres: { clients: apres.map(rsClient).join(', ') || 'aucun' } });
   closeModal(); render(); fiNotify('Les clients confiés sont enregistrés.');
-};
-A.coltransm = ds => { const c = leCol(ds.id); fiModal({ f: 'coltransm', h: 'Transmettre la propriété du cabinet', sc: 'danger', submit: 'Confirmer', hid: { id: c.id }, body: `<p class="fi-desc">Un lien, valable 24 heures, part à l’adresse que ${esc(c.n)} a renseignée dans son profil : la propriété ne passera que quand il l’aura suivi, connecté à son compte, et vous pourrez annuler d’ici là. Il deviendra alors le propriétaire du cabinet ; vous en deviendrez collaborateur, avec tous les clients du cabinet confiés. Il doit avoir choisi son propre mot de passe et renseigné lui-même son adresse.</p>${fx.text('mdp', 'Votre mot de passe', { type: 'password', req: 1 })}` }); };
-F.coltransm = f => {
+});
+A.coltransm = affichage(ds => { const c = leCol(ds.id); fiModal({ f: 'coltransm', h: 'Transmettre la propriété du cabinet', sc: 'danger', submit: 'Confirmer', hid: { id: c.id }, body: `<p class="fi-desc">Un lien, valable 24 heures, part à l’adresse que ${esc(c.n)} a renseignée dans son profil : la propriété ne passera que quand il l’aura suivi, connecté à son compte, et vous pourrez annuler d’ici là. Il deviendra alors le propriétaire du cabinet ; vous en deviendrez collaborateur, avec tous les clients du cabinet confiés. Il doit avoir choisi son propre mot de passe et renseigné lui-même son adresse.</p>${fx.text('mdp', 'Votre mot de passe', { type: 'password', req: 1 })}` }); });
+F.coltransm = ecrit('transition.cab', f => {
   const c = leCol(fval(f, 'id')); if (!c) return closeModal();
   if (!fval(f, 'mdp')) return fiRefuse('Saisissez votre mot de passe.');
   if (c.mdpId || !c.email || !c.last) return fiRefuse('Ce collaborateur doit avoir choisi son propre mot de passe et renseigné lui-même son adresse.');
   etatCab().transm = { col: c.id, at: stamp() };
   audit('cab', 'Accès', 'Transmission de la propriété demandée', { objet: c.n });
   closeModal(); render(); fiNotify('Un lien a été envoyé à l’adresse de ce collaborateur : la propriété ne passera que quand il l’aura suivi.');
-};
-A.coltrenv = ds => fiConfirm({ f: 'coltrenv', h: 'Renvoyer le lien de transmission', icon: 'h-send', hid: { id: ds.id }, body: '<p class="fi-desc">Un nouveau lien, valable 24 heures, part à son adresse ; le précédent ne sert plus.</p>' });
-F.coltrenv = () => { const T = etatCab().transm; if (T) T.at = stamp(); closeModal(); render(); fiNotify('Un nouveau lien a été envoyé à l’adresse de ce collaborateur.'); };
-A.coltrann = ds => fiConfirm({ f: 'coltrann', h: 'Annuler la transmission', icon: 'h-x', ic: 'danger', sc: 'danger', hid: { id: ds.id }, body: '<p class="fi-desc">Le lien envoyé ne sert plus ; rien n’a changé dans le cabinet.</p>' });
-F.coltrann = f => { const c = leCol(fval(f, 'id')); etatCab().transm = null; audit('cab', 'Accès', 'Transmission de la propriété annulée', { objet: c ? c.n : '' }); closeModal(); render(); fiNotify('La transmission de la propriété est annulée.'); };
+});
+A.coltrenv = affichage(ds => fiConfirm({ f: 'coltrenv', h: 'Renvoyer le lien de transmission', icon: 'h-send', hid: { id: ds.id }, body: '<p class="fi-desc">Un nouveau lien, valable 24 heures, part à son adresse ; le précédent ne sert plus.</p>' }));
+F.coltrenv = ecrit('transition.cab', () => { const T = etatCab().transm; if (T) T.at = stamp(); closeModal(); render(); fiNotify('Un nouveau lien a été envoyé à l’adresse de ce collaborateur.'); });
+A.coltrann = affichage(ds => fiConfirm({ f: 'coltrann', h: 'Annuler la transmission', icon: 'h-x', ic: 'danger', sc: 'danger', hid: { id: ds.id }, body: '<p class="fi-desc">Le lien envoyé ne sert plus ; rien n’a changé dans le cabinet.</p>' }));
+F.coltrann = ecrit('transition.cab', f => { const c = leCol(fval(f, 'id')); etatCab().transm = null; audit('cab', 'Accès', 'Transmission de la propriété annulée', { objet: c ? c.n : '' }); closeModal(); render(); fiNotify('La transmission de la propriété est annulée.'); });
 
 /* ------------------------------------------------------------------ Invitations et demandes (InvitationsEtDemandes) */
 const invitationsVisibles = () => etatCab().inv.filter(i => i.etat === 'Ouverte' || (i.fin && i.fin >= addDays(TODAY, i.etat === 'Refusée' ? -7 : -2))).sort((a, b) => b.at.localeCompare(a.at));
@@ -221,8 +221,8 @@ function pgInvitations() {
     { d: 'Les entreprises qui ont désigné votre cabinet. Une demande sans réponse expire après 7 jours.' });
   return fiPage('Invitations et demandes', h, { acts: fiBtn('Inviter un client', 'cabinviter', {}, { icon: 'send' }) });
 }
-A.cabinviter = () => fiModal({ f: 'cabinviter', h: 'Inviter un client', submit: 'Envoyer', body: `<p class="fi-desc">Un SIREN libre reçoit une invitation à créer son espace, valable 7 jours ; un SIREN déjà inscrit, une demande de rattachement, que son propriétaire voit aussi dans son espace. Dans les deux cas, l’e-mail part à l’adresse que vous saisissez et nomme votre cabinet.</p>${fx.text('siren', 'SIREN du client', { req: 1, max: 9, mode: 'numeric' })}${fx.text('email', 'Adresse e-mail à laquelle part le lien', { type: 'email', req: 1, max: 255 })}${fx.text('mdp', 'Votre mot de passe', { type: 'password', req: 1 })}` });
-F.cabinviter = f => {
+A.cabinviter = affichage(() => fiModal({ f: 'cabinviter', h: 'Inviter un client', submit: 'Envoyer', body: `<p class="fi-desc">Un SIREN libre reçoit une invitation à créer son espace, valable 7 jours ; un SIREN déjà inscrit, une demande de rattachement, que son propriétaire voit aussi dans son espace. Dans les deux cas, l’e-mail part à l’adresse que vous saisissez et nomme votre cabinet.</p>${fx.text('siren', 'SIREN du client', { req: 1, max: 9, mode: 'numeric' })}${fx.text('email', 'Adresse e-mail à laquelle part le lien', { type: 'email', req: 1, max: 255 })}${fx.text('mdp', 'Votre mot de passe', { type: 'password', req: 1 })}` }));
+F.cabinviter = ecrit('transition.cab', f => {
   const siren = fval(f, 'siren').replace(/\s/g, ''), email = fval(f, 'email'), C = etatCab();
   if (!/^\d{9}$/.test(siren)) return fiRefuse('Le SIREN du client doit compter 9 chiffres.');
   if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return fiRefuse('Saisissez une adresse e-mail valide.');
@@ -235,18 +235,18 @@ F.cabinviter = f => {
   else if (d) { C.dem.push({ id: uid('de'), siren, d, at: TODAY, exp: addDays(TODAY, 7), etat: 'En cours' }); audit('cab', 'Accès', 'Rattachement à un cabinet demandé', { objet: 'SIREN ' + siren }); msg = 'Cette entreprise est déjà inscrite sur PILIQI : une demande de rattachement est envoyée à cette adresse, et son propriétaire la voit dans son espace.'; }
   else { C.inv.push({ id: uid('iv'), siren, email, at: TODAY, par: PER[S.per].n, exp: addDays(TODAY, 7), etat: 'Ouverte' }); audit('cab', 'Accès', 'Invitation d’un client envoyée', { objet: 'SIREN ' + siren }); msg = `Invitation envoyée à ${email}.`; }
   closeModal(); render(); fiNotify(esc(msg));
-};
-A.cabinvret = ds => fiConfirm({ f: 'cabinvret', h: 'Retirer', icon: 'h-x', ic: 'danger', sc: 'danger', hid: { id: ds.id }, body: '<p class="fi-desc">Le lien envoyé ne sert plus.</p>' });
-F.cabinvret = f => { const i = etatCab().inv.find(x => x.id === fval(f, 'id')); if (i && i.etat === 'Ouverte') { i.etat = 'Retirée'; i.fin = TODAY; audit('cab', 'Accès', 'Invitation d’un client retirée', { objet: 'SIREN ' + i.siren }); } closeModal(); render(); fiNotify('L’invitation est retirée.'); };
-A.cabdemret = ds => fiConfirm({ f: 'cabdemret', h: 'Retirer', icon: 'h-x', ic: 'danger', sc: 'danger', hid: { id: ds.id }, body: '<p class="fi-desc">Le lien de l’e-mail ne sert plus.</p>' });
-F.cabdemret = f => { const x = etatCab().dem.find(y => y.id === fval(f, 'id')); if (x && x.etat === 'En cours') { x.etat = 'Retirée'; x.fin = TODAY; audit('cab', 'Accès', 'Demande de rattachement retirée', { objet: 'SIREN ' + x.siren }); } closeModal(); render(); fiNotify('La demande est retirée.'); };
+});
+A.cabinvret = affichage(ds => fiConfirm({ f: 'cabinvret', h: 'Retirer', icon: 'h-x', ic: 'danger', sc: 'danger', hid: { id: ds.id }, body: '<p class="fi-desc">Le lien envoyé ne sert plus.</p>' }));
+F.cabinvret = ecrit('transition.cab', f => { const i = etatCab().inv.find(x => x.id === fval(f, 'id')); if (i && i.etat === 'Ouverte') { i.etat = 'Retirée'; i.fin = TODAY; audit('cab', 'Accès', 'Invitation d’un client retirée', { objet: 'SIREN ' + i.siren }); } closeModal(); render(); fiNotify('L’invitation est retirée.'); });
+A.cabdemret = affichage(ds => fiConfirm({ f: 'cabdemret', h: 'Retirer', icon: 'h-x', ic: 'danger', sc: 'danger', hid: { id: ds.id }, body: '<p class="fi-desc">Le lien de l’e-mail ne sert plus.</p>' }));
+F.cabdemret = ecrit('transition.cab', f => { const x = etatCab().dem.find(y => y.id === fval(f, 'id')); if (x && x.etat === 'En cours') { x.etat = 'Retirée'; x.fin = TODAY; audit('cab', 'Accès', 'Demande de rattachement retirée', { objet: 'SIREN ' + x.siren }); } closeModal(); render(); fiNotify('La demande est retirée.'); });
 const laDemandeRecue = id => demandesRecues().find(x => x.id === id);
-A.cabacc = ds => fiConfirm({ f: 'cabacc', h: 'Accepter', icon: 'h-check', ic: 'success', sc: 'success', hid: { id: ds.id }, body: '<p class="fi-desc">Ce client devient votre client, avec les autorisations de consultation par défaut, qu’il réglera ensuite. Vous le confierez à vos collaborateurs.</p>' });
+A.cabacc = affichage(ds => fiConfirm({ f: 'cabacc', h: 'Accepter', icon: 'h-check', ic: 'success', sc: 'success', hid: { id: ds.id }, body: '<p class="fi-desc">Ce client devient votre client, avec les autorisations de consultation par défaut, qu’il réglera ensuite. Vous le confierez à vos collaborateurs.</p>' }));
 function repondreALaDemande(x, st) {
   if (x.src === 'cab') { const y = etatCab().recues.find(z => z.id === x.id); if (y) y.st = st; }
   else { const y = ((S.demCab || {})[x.d] || []).find(z => z.id === x.id); if (y) y.st = st; }
 }
-F.cabacc = f => {
+F.cabacc = ecrit('transition.l', f => {
   const x = laDemandeRecue(fval(f, 'id')); if (!x) { closeModal(); return fiRefuse('Cette demande n’attend plus de réponse.'); }
   const d = x.d;
   repondreALaDemande(x, 'acceptee');
@@ -256,13 +256,13 @@ F.cabacc = f => {
   audit(d, 'Accès', 'Lien avec un cabinet actif', { objet: 'Lien avec un cabinet ou déclaration de l’expert-comptable', by: AUTEUR_CAB(), orig: 'autre_societe' });
   notify('soc:' + d, NOM_CABINET + ' a accepté votre demande : votre cabinet est lié.', { v: 's', t: 'cab' });
   closeModal(); render(); fiNotify('Le lien est actif.');
-};
-A.cabref = ds => fiConfirm({ f: 'cabref', h: 'Refuser', icon: 'h-x', ic: 'danger', sc: 'danger', hid: { id: ds.id }, body: '<p class="fi-desc">Voulez-vous vraiment faire cela ?</p>' });
-F.cabref = f => {
+});
+A.cabref = affichage(ds => fiConfirm({ f: 'cabref', h: 'Refuser', icon: 'h-x', ic: 'danger', sc: 'danger', hid: { id: ds.id }, body: '<p class="fi-desc">Voulez-vous vraiment faire cela ?</p>' }));
+F.cabref = ecrit('transition.cab', f => {
   const x = laDemandeRecue(fval(f, 'id'));
   if (x) { repondreALaDemande(x, 'refusee'); audit('cab', 'Accès', 'Rattachement à un cabinet refusé', { objet: rsClient(x.d) }); notify('soc:' + x.d, NOM_CABINET + ' a refusé votre demande de lien.', { v: 's', t: 'cab' }); }
   closeModal(); render(); fiNotify('La demande est refusée.');
-};
+});
 
 /* ------------------------------------------------------------------ Télécharger les documents (TelechargerLesDocuments du cabinet : un client, puis ses établissements) */
 function clientsTelechargeables() { return liensOuverts().filter(d => autorisationsCab(d).dl.length && etablissementsOuverts(d).length).sort((a, b) => rsClient(a).localeCompare(rsClient(b))); }
@@ -273,17 +273,17 @@ function pgTelechargerCab() {
   const choix = fiSec('', `<div class="pg-row pg-client-dl"><label for="client-des-documents" class="pg-b">Client</label><span class="fi-in"><select id="client-des-documents" data-c="cabdlcli">${L.map(x => `<option value="${x}"${x === d ? ' selected' : ''}>${esc(rsClient(x))} (${esc(sirenClient(x))})</option>`).join('')}</select></span></div>`);
   return pgTelecharger(d).replace('<div class="fi-stack">', '<div class="fi-stack">' + choix);
 }
-CH.cabdlcli = el => { ouvrirLeClient(el.value); render(); };
+CH.cabdlcli = affichage(el => { ouvrirLeClient(el.value); render(); });
 /* le téléchargement d'un compte du cabinet s'inscrit au journal du client, par l'autre société, et sa notification ramène à cette page */
 const dlgoAvantCab = A.dlgo;
-A.dlgo = (ds, el) => {
+A.dlgo = ecrit('transition.aud', (ds, el) => {
   if (!estCab()) return dlgoAvantCab(ds, el);
   const d = PER[S.per].d, n0 = ((S.aud || {})[d] || []).length, t0 = S.nt.length;
   dlgoAvantCab(ds, el);
   if (((S.aud || {})[d] || []).length > n0) Object.assign(S.aud[d][0], { by: AUTEUR_CAB(), orig: 'autre_societe' });
   if (S.nt.length > t0) S.nt[0].r = routeBrute().v === 'm' ? { v: 'm', g: routeBrute().g, t: 'dl' } : { v: 'c', t: 'dl' };
   save();
-};
+});
 
 /* ------------------------------------------------------------------ Journal d'audit du cabinet (JournalAuditDuCabinetResource, sans colonne Établissement) */
 function auditDeDepartCab() {
@@ -312,8 +312,8 @@ function pgAuditCab() {
   return fiPage('Journal d’audit', filtres + fiTable({ id: 'journal-audit-cabinet', search: 1, per: 25, rows, cols: [{ h: 'Date (heure de Paris)', k: x => fd(x.at) + ' ' + x.at.slice(11, 16) }, { h: 'Catégorie', k: x => fiBadge(x.cat, CAT_AUDIT[x.cat]) }, { h: 'Action', k: x => esc(x.action), s: x => x.action + ' ' + (x.objet || '') }, { h: 'Auteur', k: x => esc(x.by), s: x => x.by }],
     ra: x => fiLink('Afficher', 'go', { r: RC('audit', { x: x.id }) }, { icon: 'eye' }), empty: 'Aucune entrée', eicon: 'clipboard' }));
 }
-CH.cabaudc = el => { S.audf = S.audf || {}; S.audf.cab = Object.assign(S.audf.cab || {}, { cat: el.value }); render(); };
-CH.cabaudo = el => { S.audf = S.audf || {}; S.audf.cab = Object.assign(S.audf.cab || {}, { orig: el.value }); render(); };
+CH.cabaudc = affichage(el => { S.audf = S.audf || {}; S.audf.cab = Object.assign(S.audf.cab || {}, { cat: el.value }); render(); });
+CH.cabaudo = affichage(el => { S.audf = S.audf || {}; S.audf.cab = Object.assign(S.audf.cab || {}, { orig: el.value }); render(); });
 function pgAuditCabView(r) {
   const x = entreesAuditCab().find(y => y.id === r.x);
   if (!x) return fiPage('Entrée du journal d’audit', fiSec('', '<p>Cette entrée n’existe pas.</p>'));
@@ -379,12 +379,12 @@ viewEtab = function (r) {
 };
 /* le menu du compte, dans un établissement ouvert par le cabinet : le retour à l'espace du cabinet */
 const umenuAvantCab = A.umenu;
-A.umenu = (ds, el) => {
+A.umenu = affichage((ds, el) => {
   umenuAvantCab(ds, el);
   if (!cabConsulteUnEtablissement()) return;
   const box = document.querySelector('#pop .fi-ddl');
   if (box) box.insertAdjacentHTML('afterbegin', `<button data-a="go" data-r="${esc(RC('clients', { x: clientOuvert() }))}">${hi('briefcase', 20)}Espace du cabinet</button><div class="sep"></div>`);
-};
+});
 
 /* ce que le cabinet peut faire dans un établissement : consulter ; écrire seulement les achats que le client lui accorde */
 const GESTES_CAB = {
@@ -426,5 +426,5 @@ function nettoyerPourLeCabinet(html, D) {
 const REFUS_DU_CABINET = 'Votre cabinet consulte cet établissement : ce geste n’est pas dans les autorisations que ce client lui accorde.';
 for (const [O, type] of [[A, 'A'], [F, 'F'], [CH, 'CH'], [I, 'I']]) for (const k of Object.keys(O)) {
   const fn = O[k];
-  O[k] = function (...a) { if (cabConsulteUnEtablissement() && !gesteDuCabinetPermis(type, k)) { closeModal(); return fiRefuse(REFUS_DU_CABINET, 'warning'); } return fn.apply(this, a); };
+  O[k] = reprendreLaMarque(fn, function (...a) { if (cabConsulteUnEtablissement() && !gesteDuCabinetPermis(type, k)) { closeModal(); return fiRefuse(REFUS_DU_CABINET, 'warning'); } return fn.apply(this, a); });
 }

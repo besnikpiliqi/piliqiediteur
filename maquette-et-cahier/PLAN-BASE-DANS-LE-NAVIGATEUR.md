@@ -171,7 +171,7 @@ Règles de lecture, toutes strictes : une ligne que le script ne sait pas classe
 - une clé d'une table d'un établissement vers une autre table d'un établissement contient `etablissement_id` (clé composée, `CLAUDE.md`, point 2) ;
 - aucune clé d'une table du cabinet ne vise une table d'un établissement (RG-BD-05).
 
-Compte attendu aujourd'hui : 212 tables lues, 196 hors partie 18 (celles de « Tables connues »), 190 générées (196 moins six tables techniques de la partie 17). Le script imprime ce compte. Chaque module qui ajoute ou retire une table dans `cahier/2` donne le nouveau compte attendu, et `verifier.py` le compare.
+Compte attendu aujourd'hui : 212 tables lues, 196 hors partie 18 (celles de « Tables connues »), 189 générées (196 moins six tables techniques de la partie 17 et la table supprimée `controles_livre_cabinet`). Le script imprime ce compte. Chaque module qui ajoute ou retire une table dans `cahier/2` donne le nouveau compte attendu, et `verifier.py` le compare.
 
 **Tables en service.** `base/tables-en-service.json` liste les tables que la maquette remplit et écrit, module par module.
 - Toutes les tables générées existent dans le moteur dès le module 1.
@@ -975,7 +975,7 @@ Avant nettoyage : 36 unicités, 36 clés, 5 contrôles, 32 déclencheurs, dont 1
   - la base de la maquette est ce fichier (C1) ;
   - nouveau compte des tables.
 
-**Déclencheurs nommés à écrire (10).**
+**Déclencheurs nommés à écrire (11).**
 - `societes_type_d_activite_connu_et_fixe`
 - `users_expert_comptable_de_sa_declaration`
 - `users_role_coherent_avec_les_droits`
@@ -986,6 +986,7 @@ Avant nettoyage : 36 unicités, 36 clés, 5 contrôles, 32 déclencheurs, dont 1
 - `autorisations_d_articles_seulement_avec_des_articles`
 - `autorisations_societe_administrateur_seul`
 - `etablissements_activite_gardee_par_ses_documents` (nouveau)
+- `etablissements_activites_gardees_par_les_autorisations` (nouveau : refuse de décocher « Revente d'articles » ou « Objets d'occasion » tant qu'une autorisation qui en dépend reste cochée)
 
 **Données fictives** (`fictif/m01.js`) :
 - les sociétés des dossiers 0427, 0512, 0388, 0633, 0641, 0655 et 0702, et la société de la boulangère ;

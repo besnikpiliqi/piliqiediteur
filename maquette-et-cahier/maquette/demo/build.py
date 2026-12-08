@@ -1,5 +1,12 @@
-import json, re, pathlib
+import json, re, pathlib, sys
 here = pathlib.Path(__file__).parent
+sys.dont_write_bytecode = True
+sys.path.insert(0, str(here.parent / 'outils'))
+import generer_schema
+echec_c1 = generer_schema.controle_c1(here.parent.parent / 'cahier' / '2-base-de-donnees.md', here / 'base' / 'schema.js')
+if echec_c1:
+    print('C1 :', echec_c1, file=sys.stderr)
+    sys.exit(1)
 seed = json.loads((here / 'seed.json').read_text(encoding='utf-8'))
 seed_js = json.dumps(seed, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
 css = '\n'.join((here / f).read_text(encoding='utf-8') for f in ['app.css', 'app2.css', 'app3.css', 'app4.css', 'app5.css', 'app6.css'])

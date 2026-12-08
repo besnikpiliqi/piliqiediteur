@@ -2,9 +2,13 @@
 
 8 décembre 2026
 
-Ce fichier tient toutes les tables du nouveau PILIQI : celles du code d'aujourd'hui, sous leur nouveau nom, et celles que la maquette et le cahier des charges ajoutent, chacune avec ses colonnes, ses clés, ses contraintes, ses gardes et son isolation. Il applique les décisions de l'éditeur du 7 décembre 2026 : établissement au lieu de magasin partout ; disparition de l'ancien site de démonstration ; le cabinet et l'expert-comptable déclaré hors des établissements du client, qui lisent des pièces de son dossier selon huit cases et ne voient aucun graphique. Le protocole de rigueur prime sur lui : une seule migration de création par table, pas de semis, fournisseurs de la société, montants en centimes entiers.
+Ce fichier tient toutes les tables du nouveau PILIQI : celles du code d'aujourd'hui, sous leur nouveau nom, et celles que la maquette et le cahier des charges ajoutent, chacune avec ses colonnes, ses clés, ses contraintes, ses gardes et son isolation. Il applique les décisions de l'éditeur du 7 décembre 2026 : établissement au lieu de magasin partout ; disparition de l'ancien site de démonstration ; le cabinet et l'expert-comptable déclaré hors des établissements du client, qui lisent des pièces de son dossier selon huit cases et ne voient aucun graphique. Celles du 8 décembre 2026 (deux types de société, activités cochées par chaque établissement, « Je vends moi-même ici », territoires, équipe du cabinet, établissement du cabinet) s'y écrivent table par table, au module de la maquette qui met chacune en service.
 
-Compte vérifié : les migrations de `database/migrations` créent 93 tables (86 des 88 fichiers de migration en créent) ; chacune figure une fois dans l'index, sous son nouveau nom : 51 existent, 39 sont à changer, 3 sont supprimées. La table `migrations`, créée par Laravel, s'y ajoute en portée technique, hors de l'index. Les bases du registre et de la démonstration, supprimées, comptent 13 tables de plus. La maquette et le cahier ajoutent 105 tables nouvelles ; une table du cahier du 6 décembre 2026, `controles_livre_cabinet`, est supprimée avant d'avoir existé. En tout : 212 lignes dans l'index, dont 51 existent, 39 à changer, 105 nouvelles et 17 supprimées.
+Ce qui prime (S125) : le protocole de rigueur de `CLAUDE.md` prime sur ce fichier et sur la maquette (une seule migration de création par table, pas de semis, fournisseurs de la société, montants en centimes entiers) ; ce fichier et la maquette priment sur une règle de `.claude/rules/` qu'ils contredisent, et cette règle se réécrit avec le changement ; une contradiction entre la maquette et ce fichier, ou un point qu'aucun des deux ne tranche, se soumet à l'éditeur.
+
+Compte vérifié : les migrations de `database/migrations` créent 93 tables (86 des 88 fichiers de migration en créent) ; chacune figure une fois dans l'index, sous son nouveau nom : 48 existent, 42 sont à changer, 3 sont supprimées. La table `migrations`, créée par Laravel, s'y ajoute en portée technique, hors de l'index. Les bases du registre et de la démonstration, supprimées, comptent 13 tables de plus. La maquette et le cahier ajoutent 105 tables nouvelles ; une table du cahier du 6 décembre 2026, `controles_livre_cabinet`, est supprimée avant d'avoir existé. En tout : 212 lignes dans l'index, dont 48 existent, 42 à changer, 105 nouvelles et 17 supprimées.
+
+Base de la maquette (contrôle C1) : ce fichier est la seule déclaration des tables de la maquette. `maquette/outils/generer_schema.py` lit chaque table des parties 1 à 17 et écrit `maquette/demo/base/schema.js` ; la construction de la maquette s'arrête dès que ce schéma n'est plus, octet pour octet, celui que donne ce fichier. Le script lit 212 tables, 196 hors de la partie 18 (celles de « Tables connues ») et en génère 189 : il écarte les six tables techniques de la partie 17 autres que `password_reset_tokens`, et `controles_livre_cabinet`, supprimée avant d'avoir existé, sans colonnes. Il s'arrête sur toute ligne d'une table qu'il ne sait pas lire, avec son numéro.
 
 Notation : « (etablissement\_id, facture\_id) → factures (etablissement\_id, id) » est une clé étrangère composée vers l'unicité (etablissement\_id, id) de la table factures. « a → t (id) » est une clé simple.
 
@@ -35,8 +39,8 @@ Chaque table suit ces huit règles ; une table qui en manque une n'entre pas dan
 3. RG-BD-03 · Table d'un établissement. Elle porte `etablissement_id` non nul vers etablissements et une unicité (etablissement\_id, id), qu'une table existante ne porte aujourd'hui que si une autre table la vise, et qu'une table de jonction sans `id`, gardée par sa clé primaire, ne porte pas. Toute référence vers une autre table d'un établissement est une clé composée (etablissement\_id, x\_id) : une facture ne peut pas viser le client d'un autre établissement, même de la même société. Une ligne qui vise aussi une fiche de la société porte `societe_id` et la clé (societe\_id, etablissement\_id) → etablissements (societe\_id, id). Modèle : BelongsToEtablissement, filtré par EtablissementScope.
 4. RG-BD-04 · Table d'un lien. Elle est de la société cliente (S41) : `societe_id` du client et `lien_id`, avec (societe\_id, lien\_id) → liens\_cabinet (societe\_id, id). Quand le cabinet y écrit, elle porte aussi `cabinet_id`, avec (cabinet\_id, lien\_id) → liens\_cabinet (cabinet\_id, id), et vise les comptes du cabinet par (cabinet\_id, user\_id) → users (societe\_id, id). Une ligne d'un établissement s'y vise par (societe\_id, etablissement\_id) → etablissements (societe\_id, id), puis (etablissement\_id, x\_id) → sa table ; toute lecture est filtrée en plus par les établissements ouverts au lien.
 5. RG-BD-05 · Le cabinet hors des établissements. Aucune table du cabinet ne tient de clé vers une table d'un établissement. Une table du cabinet qui vise une ligne de la société cliente le fait par un pont : `client_societe_id` et `lien_id`, avec (client\_societe\_id, lien\_id) → liens\_cabinet (societe\_id, id) et (societe\_id, lien\_id) → liens\_cabinet (cabinet\_id, id), puis (client\_societe\_id, x\_id) → sa table. Le cabinet lié et l'expert-comptable déclaré lisent une pièce d'un établissement seulement si le lien est actif ou la déclaration en cours, la case accordée et l'établissement ouvert (tous\_les\_etablissements, ou une ligne de etablissements\_cabinet) ; la requête et la politique le vérifient toutes les deux. Ils n'écrivent dans aucune table d'un établissement : les gardes « auteur de l'établissement » le refusent en base.
-6. RG-BD-06 · Unicités. Une règle unique ou exists est limitée à l'établissement ou à la société, sauf la liste fermée du logiciel : SIREN, SIRET réservé, identifiant de connexion, adresse e-mail de connexion d'un propriétaire. Aucune unicité ne porte, hors de la société qui le déclare, sur le SIREN déclaré pour son expert-comptable, ni sur le SIREN d'un dossier de cabinet, unique dans le cabinet seulement (S71). Les uuid tirés au hasard et les jetons hachés sont uniques dans toute la base parce qu'ils servent de clé d'accès : ce ne sont pas des unicités métier et ils ne révèlent rien.
-7. RG-BD-07 · Rien ne disparaît. Toutes les clés sont en restrictOnDelete ; une société, un établissement et une pièce émise ne se suppriment jamais, une fiche s'archive. Une erreur se corrige par un avoir, une contre-passation, une extourne ou une mention datée. Seuls s'effacent les éléments de la liste fermée des effacements (traces et codes après leur conservation, fichiers d'un brouillon). La suppression en cascade des lignes d'un brouillon, que porte le schéma réel, est un écart sans décision (voir la fin de ce fichier).
+6. RG-BD-06 · Unicités. Règles `unique`/`exists` : limitées à l'établissement ou à la société, sauf les unicités voulues dans tout le logiciel (SIREN, SIRET réservé, identifiant de connexion, adresse e-mail de connexion d'un propriétaire). En base, ce sont societes\_siren\_unique, sirets\_etablissements\_siret\_reserve, identifiants\_identifiant\_unique et users\_adresse\_de\_connexion ; aucun écran ni aucun message ne les révèle à un tiers, hors les quatre exceptions du protocole de rigueur (`CLAUDE.md`, point 2). Aucune règle d'unicité ne porte, hors de la société qui le déclare, sur le SIREN qu'une société déclare pour son expert-comptable, ni sur le SIREN d'un dossier de cabinet, unique dans le cabinet seulement (S71). Les uuid tirés au hasard et les jetons hachés sont uniques dans toute la base parce qu'ils servent de clé d'accès : ce ne sont pas des unicités métier et ils ne révèlent rien.
+7. RG-BD-07 · Rien ne disparaît. Toutes les clés sont en restrictOnDelete ; une société, un établissement et une pièce émise ne se suppriment jamais, une fiche s'archive. Une erreur se corrige par un avoir, une contre-passation, une extourne ou une mention datée. Seuls s'effacent les éléments de la liste fermée des effacements (traces et codes après leur conservation, fichiers d'un brouillon). Une action qui supprime un brouillon supprime ses lignes, puis le brouillon, dans la même transaction. Aucune clé n'est en cascade : chaque module de la maquette retire « ; en cascade » des tables qu'il met en service (écart 4, tranché).
 8. RG-BD-08 · Contrôle. Chaque table entre dans `ReglesDIsolation` et dans `php artisan app:verifier-isolation` (contrôles Laravel et SQL), qui tourne chaque nuit, en production comme en développement, doit trouver zéro problème et prévient l'éditeur au moindre problème. Chaque lot qui crée ou change une table la tient à jour (section « Contrôle »).
 
 ## Conventions de ce fichier
@@ -45,27 +49,29 @@ Chaque table suit ces huit règles ; une table qui en manque une n'entre pas dan
 - Montants : `bigint` en centimes entiers ; aucun total ne s'obtient par une somme que la base ferait sur une colonne décimale. Coût moyen et coût unitaire du stock : `bigint` en dix-millièmes d'euro (S149). Taux de TVA, remises et escomptes : `smallint` en centièmes de point (2000 = 20 %), comme lignes\_de\_charge.taux. Les colonnes qui changeaient de type le disent dans leur rôle (« était decimal »).
 - Instants : `timestamptz`, enregistrés et comparés en UTC ; un jour du calendrier d'un établissement est une `date`. Les colonnes `timestamp` du code deviennent `timestamptz`.
 - États : existe (la table garde son schéma, au renommage près), à changer (ce qui change est dit), nouvelle (sa source dans le cahier, la maquette ou une décision est citée), supprimée (pourquoi). Le renommage « magasin » en « établissement » (tables, colonnes, déclencheurs, contraintes, index, modèles, scopes) et le passage à `timestamptz` valent pour toutes les tables et ne font pas, seuls, une table « à changer ».
-- Trois études sont ouvertes : les types d'activité de toutes les entreprises de France et le propriétaire qui vend ; l'équipe et les rôles du cabinet ; les dix-sept points de loi S10 à S26. Une table qu'elles touchent est écrite telle que le cahier la voit aujourd'hui et marquée « à revoir après l'étude … » ; leur issue n'est pas écrite ici.
+- Les trois études (types d'activité et propriétaire qui vend ; équipe et rôles du cabinet ; points de loi S10 à S26) sont closes, leurs décisions écrites dans `.claude/rules/` et `cahier/4`. Une table encore marquée « à revoir après l'étude … » attend le module de la maquette qui la met en service : il l'écrit à jour de ces décisions et retire la marque.
+- Sous ses quatre listes, une table écrit une phrase par déclencheur nommé (« - Ce que font ses déclencheurs : », puis « `nom` : ce qu'il refuse ») et, pour un référentiel, ses lignes (« - Lignes : », puis un tableau dont l'en-tête nomme toutes ses colonnes, dans leur ordre). Un déclencheur d'une famille (ajout seul, sans suppression, colonne figée, effacement après expiration ou après conservation, gardes des documents émis, de la vente et du régime de TVA) n'a de phrase que quand une option change sa règle.
+- Colonne « Défaut » : « — » quand il n'y en a pas ; `true` ou `false` pour un booléen, un nombre pour un entier, un texte JSON pour une colonne json ; une chaîne entre apostrophes est cette chaîne, '' la chaîne vide, et tout autre texte est la chaîne telle qu'écrite.
 - Colonne « Nul » : non (NOT NULL) ou oui. Une colonne `xxx_nom` à côté d'un compte `xxx` garde le nom du compte, figé au moment de l'acte.
 
 ## Index des tables
 
 | Table | Ancien nom | Partie | Niveau | État | Ce qui change, d'où elle vient, ou pourquoi elle disparaît | Étude |
 | --- | --- | --- | --- | --- | --- | --- |
-| `societes` | `societes` | 1 | Racine | à changer | capital_social en centimes ; regime_tva et option_debits_tva passent dans regimes_tva_societe, datés (S101) | à revoir après l'étude des types d'activité |
-| `regimes_tva_societe` | — | 1 | Société | nouvelle | S101 (régime de TVA daté) ; EF-M01-12 (paramètre fiscal historisé) | à revoir après l'étude des types d'activité |
-| `etablissements` | `magasins` | 1 | Société | à changer | prix_du_devis_de_depannage en centimes | à revoir après l'étude des types d'activité |
-| `users` | `users` | 1 | Société | existe | — | à revoir après l'étude des types d'activité ; à revoir après l'étude de l'équipe du cabinet |
+| `societes` | `societes` | 1 | Racine | à changer | capital_social en centimes ; regime_tva et option_debits_tva passent dans regimes_tva_societe, datés (S101) ; type_activite prend deux valeurs, entreprise et cabinet ; code d'activité et sa nomenclature, lus au répertoire Sirene | — |
+| `regimes_tva_societe` | — | 1 | Société | nouvelle | S101 (régime de TVA daté) ; EF-M01-12 (paramètre fiscal historisé) ; cinq régimes, le rythme de la CA3 à part | — |
+| `etablissements` | `magasins` | 1 | Société | à changer | prix_du_devis_de_depannage en centimes ; six activités cochées et « Je vends moi-même ici » ; code d'activité et sa nomenclature ; liste des territoires ; numéro d'enregistrement d'un hébergement ; la garde etablissements_jamais_dans_un_cabinet disparaît (un cabinet a ses établissements) | — |
+| `users` | `users` | 1 | Société | à changer | le rôle membre_cabinet remplace collaborateur ; cree_par, acces_redonne_par et statut_change_par deviennent des clés composées vers un compte de la même société | — |
 | `doubles_authentifications` | — | 1 | Société | nouvelle | S79 ; RG-DR-02 ; RG-M18-03 | à revoir après l'étude de l'équipe du cabinet |
 | `codes_de_secours` | — | 1 | Société | nouvelle | S79 | — |
 | `identifiants` | `identifiants` | 1 | Société | existe | — | — |
 | `sirets_etablissements` | `sirets_magasins` | 1 | Société | existe | Renommage seul. | — |
 | `periodes_activite` | `periodes_activite` | 1 | Établissement | existe | — | — |
-| `affectations` | `affectations` | 1 | Société | existe | — | à revoir après l'étude des types d'activité |
-| `autorisations_affectations` | `autorisations_affectations` | 1 | Dérivée | existe | — | — |
+| `affectations` | `affectations` | 1 | Société | à changer | nomme_par devient une clé composée vers un compte de la même société ; rôles responsable, vendeur et observateur ; affectation sans rôle d'un membre du cabinet dans un établissement de son cabinet | — |
+| `autorisations_affectations` | `autorisations_affectations` | 1 | Dérivée | à changer | ses lignes ne s'effacent plus en cascade avec leur affectation (écart 4, RG-BD-07) | — |
 | `autorisations_societe` | `autorisations_societe` | 1 | Société | existe | — | — |
-| `referentiel_autorisations_etablissement` | `referentiel_autorisations_magasin` | 1 | Site (globale) | à changer | deux clés s'ajoutent : « Livre de police : inscrire un rachat » (S83, famille articles, jamais précochée) et « Charges : déposer mes notes de frais » (S82, famille commune, cochée d'office dans le modèle du vendeur) | — |
-| `referentiel_autorisations_societe` | `referentiel_autorisations_societe` | 1 | Site (globale) | à changer | une clé s'ajoute : « Paie » (S84), que le propriétaire coche pour un compte de sa société | — |
+| `referentiel_autorisations_etablissement` | `referentiel_autorisations_magasin` | 1 | Site (globale) | à changer | trois clés s'ajoutent : « Livre de police : inscrire un rachat » (S83), « Charges : déposer mes notes de frais » (S82) et « Articles fabriqués : créer et modifier » ; charges.valider en sort ; libellé, famille et modèles du vendeur et de l'observateur en base | — |
+| `referentiel_autorisations_societe` | `referentiel_autorisations_societe` | 1 | Site (globale) | à changer | une clé s'ajoute : « Paie » (S84), que le propriétaire coche pour un administrateur ; le libellé en base | — |
 | `demandes_inscription` | `demandes_inscription` | 1 | Site (globale) | existe | — | — |
 | `transmissions_propriete` | `transmissions_propriete` | 1 | Société | existe | — | — |
 | `sequences_documents` | `sequences_documents` | 1 | Établissement | existe | — | — |
@@ -267,24 +273,24 @@ Chaque table suit ces huit règles ; une table qui en manque une n'entre pas dan
 
 ## Partie 1 · Socle : sociétés, établissements, comptes
 
-La société est la racine ; ses établissements (un SIRET chacun) portent ses ventes, sa caisse et son stock ; chaque compte appartient pour toujours à une seule société. Le régime de TVA devient daté (S101) et la double authentification s'ajoute (S79).
+La société est la racine, de type entreprise ou cabinet ; ses établissements (un SIRET chacun) portent ses ventes, sa caisse et son stock, chacun avec son territoire et les activités qu'il coche ; chaque compte appartient pour toujours à une seule société. Le régime de TVA devient daté (S101) et la double authentification s'ajoute (S79).
 
 | Table | Niveau | État | Rôle |
 | --- | --- | --- | --- |
-| `societes` | Racine | à changer | capital_social en centimes ; regime_tva et option_debits_tva passent dans regimes_tva_societe, datés (S101) |
-| `regimes_tva_societe` | Société | nouvelle | Le régime de TVA de la société, sa cadence et l'option pour les débits, chacun avec sa date d'effet, en ajout seul. |
-| `etablissements` | Société | à changer | prix_du_devis_de_depannage en centimes |
-| `users` | Société | existe | User, sans scope (lu par l'authentification), sa société fixée pour toujours |
+| `societes` | Racine | à changer | capital_social en centimes ; regime_tva et option_debits_tva passent dans regimes_tva_societe, datés (S101) ; type_activite prend deux valeurs, entreprise et cabinet ; code d'activité et sa nomenclature, lus au répertoire Sirene |
+| `regimes_tva_societe` | Société | nouvelle | Le régime de TVA de la société, le rythme de sa CA3 et l'option pour les débits, chaque changement daté, en ajout seul. |
+| `etablissements` | Société | à changer | prix_du_devis_de_depannage en centimes ; six activités cochées et « Je vends moi-même ici » ; code d'activité et sa nomenclature ; liste des territoires ; numéro d'enregistrement d'un hébergement ; la garde etablissements_jamais_dans_un_cabinet disparaît (un cabinet a ses établissements) |
+| `users` | Société | à changer | le rôle membre_cabinet remplace collaborateur ; cree_par, acces_redonne_par et statut_change_par deviennent des clés composées vers un compte de la même société |
 | `doubles_authentifications` | Société | nouvelle | Le secret de l'application d'authentification d'un compte (codes à six chiffres). |
 | `codes_de_secours` | Société | nouvelle | Les codes de secours de la double authentification, hachés, chacun utilisable une fois. |
 | `identifiants` | Société | existe | Identifiant · BelongsToSociete |
 | `sirets_etablissements` | Société | existe | SiretEtablissement, sans scope (lu par la vérification des SIRET) |
 | `periodes_activite` | Établissement | existe | PeriodeActivite, sans scope (lue par les clôtures, établissement explicite) |
-| `affectations` | Société | existe | Affectation, sans scope (lue par les droits du compte, société explicite) |
-| `autorisations_affectations` | Dérivée | existe | aucun : lue par Affectation |
+| `affectations` | Société | à changer | nomme_par devient une clé composée vers un compte de la même société ; rôles responsable, vendeur et observateur ; affectation sans rôle d'un membre du cabinet dans un établissement de son cabinet |
+| `autorisations_affectations` | Dérivée | à changer | ses lignes ne s'effacent plus en cascade avec leur affectation (écart 4, RG-BD-07) |
 | `autorisations_societe` | Société | existe | aucun : lue par User, société explicite |
-| `referentiel_autorisations_etablissement` | Site (globale) | à changer | deux clés s'ajoutent : « Livre de police : inscrire un rachat » (S83, famille articles, jamais précochée) et « Charges : déposer mes notes de frais » (S82, famille commune, cochée d'office dans le modèle du vendeur) |
-| `referentiel_autorisations_societe` | Site (globale) | à changer | une clé s'ajoute : « Paie » (S84), que le propriétaire coche pour un compte de sa société |
+| `referentiel_autorisations_etablissement` | Site (globale) | à changer | trois clés s'ajoutent : « Livre de police : inscrire un rachat » (S83), « Charges : déposer mes notes de frais » (S82) et « Articles fabriqués : créer et modifier » ; charges.valider en sort ; libellé, famille et modèles du vendeur et de l'observateur en base |
+| `referentiel_autorisations_societe` | Site (globale) | à changer | une clé s'ajoute : « Paie » (S84), que le propriétaire coche pour un administrateur ; le libellé en base |
 | `demandes_inscription` | Site (globale) | existe | DemandeInscription, sans scope (avant toute société) |
 | `transmissions_propriete` | Société | existe | TransmissionPropriete · BelongsToSociete |
 | `sequences_documents` | Établissement | existe | SequenceDocument, sans scope (verrou de numérotation, établissement explicite) |
@@ -294,15 +300,16 @@ La société est la racine ; ses établissements (un SIRET chacun) portent ses v
 - Ancien nom : `societes`
 - Niveau : Racine · portée `RACINE`
 - Modèle et scope : Societe, sans scope (racine)
-- État : à changer : capital_social en centimes ; regime_tva et option_debits_tva passent dans regimes_tva_societe, datés (S101)
-- Étude : à revoir après l'étude des types d'activité
+- État : à changer : capital_social en centimes ; regime_tva et option_debits_tva passent dans regimes_tva_societe, datés (S101) ; type_activite prend deux valeurs, entreprise et cabinet ; code d'activité et sa nomenclature, lus au répertoire Sirene
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
 | `uuid` | uuid | non | — | unique |
 | `siren` | varchar(9) | non | — |  |
-| `type_activite` | varchar(20) | non | — |  |
+| `type_activite` | varchar(20) | non | — | entreprise ou cabinet (cabinet d'expertise comptable), choisi à l'inscription, définitif |
+| `code_activite` | varchar(6) | oui | — | code d'activité de la société, tel que le répertoire Sirene le donne |
+| `nomenclature_activite` | varchar(10) | oui | — | nomenclature du code : naf_rev2 (NAF rév. 2) ou naf_2025 (NAF 2025) |
 | `raison_sociale` | varchar(200) | oui | — |  |
 | `forme_juridique` | varchar(30) | oui | — |  |
 | `forme_juridique_autre` | varchar(100) | oui | — |  |
@@ -332,18 +339,23 @@ La société est la racine ; ses établissements (un SIRET chacun) portent ses v
 | `created_at` | timestamptz | oui | — |  |
 | `updated_at` | timestamptz | oui | — |  |
 
-- Unicités : 
+- Unicités :
   - (uuid)
   - societes_siren_unique : (siren) où close_le IS NULL AND statut <> 'revoquee'
 - Clés étrangères : aucune
-- Contraintes : 
+- Contraintes :
   - `societes_types_de_charge_habituels_liste` : `jsonb_typeof(types_de_charge_habituels) = 'array'`
-- Déclencheurs : 
+  - `societes_code_activite_et_nomenclature` : `num_nonnulls(code_activite, nomenclature_activite) <> 1 AND (nomenclature_activite IS NULL OR nomenclature_activite IN ('naf_rev2', 'naf_2025'))`
+- Déclencheurs :
   - `societes_sans_suppression_delete`
   - `societes_sans_suppression_truncate`
   - `societes_type_d_activite_connu_et_fixe`
   - `societes_verification_conservee_jusqu_au_figee`
-- type_activite (commerce, services, cabinet) est à revoir après l'étude des types d'activité, qui doit couvrir toutes les entreprises de France.
+- Ce que font ses déclencheurs :
+  - `societes_type_d_activite_connu_et_fixe` : refuse un type hors de cette liste (entreprise, cabinet) et tout changement du type, d'aucun type vers aucun autre.
+  - `societes_verification_conservee_jusqu_au_figee` : la date ne se pose que sur une société révoquée ou résiliée (statut revoquee ou resiliee), puis ne change ni ne s'efface plus.
+- societes_siren_unique est l'unicité « SIREN » de la liste fermée (RG-BD-06) : une inscription close ou une société révoquée libère son SIREN.
+- Le code d'activité ne bloque que le cabinet d'expertise comptable (69.20Y ou 69.20Z), que l'inscription contrôle avant tout courrier (module 2), jamais la base : une revérification au répertoire Sirene le met à jour sans rien bloquer.
 - Les gardes garde_regime_tva_* lisent le régime en vigueur à la date de l'opération dans regimes_tva_societe, plus dans societes.
 
 ### `regimes_tva_societe`
@@ -352,45 +364,47 @@ La société est la racine ; ses établissements (un SIRET chacun) portent ses v
 - Niveau : Société · portée `SOCIETE`
 - Modèle et scope : RegimeTvaSociete · BelongsToSociete
 - État : nouvelle
-- Source : S101 (régime de TVA daté) ; EF-M01-12 (paramètre fiscal historisé)
-- Étude : à revoir après l'étude des types d'activité
-- Rôle : Le régime de TVA de la société, sa cadence et l'option pour les débits, chacun avec sa date d'effet, en ajout seul.
+- Source : S101 (régime de TVA daté) ; EF-M01-12 (paramètre fiscal historisé) ; `societe-et-etablissements.md`, « Identité et réglages communs » (cinq régimes, le rythme de la CA3 à part)
+- Rôle : Le régime de TVA de la société, le rythme de sa CA3 et l'option pour les débits, chaque changement daté, en ajout seul.
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
 | `societe_id` | bigint | non | — | société de la ligne |
-| `regime` | varchar(30) | non | — | reel_normal_mensuel, reel_normal_trimestriel ou franchise_en_base |
-| `option_debits` | boolean | non | false | option pour les débits (services) |
-| `date_effet` | date | non | — | premier jour de son calendrier où il s'applique |
+| `regime` | varchar(40) | non | — | reel_normal, franchise_en_base, simplifie_agricole, remboursement_forfaitaire_agricole ou activite_exoneree |
+| `rythme_ca3` | varchar(12) | oui | — | mensuel ou trimestriel, au réel normal seulement, choisi sans valeur par défaut |
+| `option_debits` | boolean | non | false | option pour les débits (services), au réel normal ou au régime simplifié agricole |
+| `date_effet` | date | non | — | premier jour de son calendrier où la ligne s'applique |
 | `motif` | varchar(255) | oui | — | pourquoi il change (choix, passage d'office rappelé, seuil) |
-| `saisi_par` | bigint | non | — | compte qui l'a saisi (le propriétaire) |
+| `saisi_par` | bigint | non | — | compte qui l'a saisi : le propriétaire, ou un administrateur autorisé à régler les paramètres de la société |
 | `saisi_par_nom` | varchar(255) | non | — | nom du compte, figé |
 | `created_at` | timestamptz | non | — | instant de l'inscription |
 
-- Unicités : 
+- Unicités :
   - (societe_id, id)
   - (societe_id, date_effet)
-- Clés étrangères : 
+- Clés étrangères :
   - societe_id → societes (id)
   - (societe_id, saisi_par) → users (societe_id, id)
-- Contraintes : 
-  - `regimes_tva_societe_regime_connu` : `regime IN ('reel_normal_mensuel', 'reel_normal_trimestriel', 'franchise_en_base')`
-  - `regimes_tva_societe_debits_au_reel` : `NOT option_debits OR regime <> 'franchise_en_base'`
-- Déclencheurs : 
+- Contraintes :
+  - `regimes_tva_societe_regime_connu` : `regime IN ('reel_normal', 'franchise_en_base', 'simplifie_agricole', 'remboursement_forfaitaire_agricole', 'activite_exoneree')`
+  - `regimes_tva_societe_rythme_du_reel` : `(regime = 'reel_normal' AND rythme_ca3 IS NOT NULL AND rythme_ca3 IN ('mensuel', 'trimestriel')) OR (regime <> 'reel_normal' AND rythme_ca3 IS NULL)`
+  - `regimes_tva_societe_debits_au_reel` : `NOT option_debits OR regime IN ('reel_normal', 'simplifie_agricole')`
+- Déclencheurs :
   - `regimes_tva_societe_ajout_seul_delete`
   - `regimes_tva_societe_ajout_seul_truncate`
   - `regimes_tva_societe_ajout_seul_update`
+- Chaque changement du régime, du rythme de la CA3 ou de l'option pour les débits ajoute une ligne datée qui recopie les deux autres réglages ; une fois choisi, le régime ne redevient jamais vide.
+- Le remboursement forfaitaire agricole se traite comme la franchise en base, sauf sa page TVA (module 10) ; le régime simplifié d'imposition, supprimé au 01/01/2027, n'a aucune valeur.
 - La TVA à payer, la chaîne du report et le crédit de départ lisent le régime en vigueur pour chaque période (S101).
-- Aucune opération commerciale réelle tant qu'aucune ligne n'existe pour la société : les gardes garde_regime_tva_* le vérifient.
+- Aucune opération commerciale réelle d'un établissement d'un territoire de la TVA tant qu'aucune ligne n'existe pour la société : les gardes garde_regime_tva_* le vérifient. Une société dont aucun établissement n'est dans un territoire de la TVA n'en choisit pas.
 
 ### `etablissements`
 
 - Ancien nom : `magasins`
 - Niveau : Société · portée `SOCIETE`
 - Modèle et scope : Etablissement · BelongsToSociete (sans scope dans le panneau de l'établissement, qui le choisit par son uuid)
-- État : à changer : prix_du_devis_de_depannage en centimes
-- Étude : à revoir après l'étude des types d'activité
+- État : à changer : prix_du_devis_de_depannage en centimes ; six activités cochées et « Je vends moi-même ici » ; code d'activité et sa nomenclature ; liste des territoires ; numéro d'enregistrement d'un hébergement ; la garde etablissements_jamais_dans_un_cabinet disparaît (un cabinet a ses établissements)
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
@@ -406,7 +420,17 @@ La société est la racine ; ses établissements (un SIRET chacun) portent ses v
 | `code_postal` | varchar(10) | oui | — |  |
 | `ville` | varchar(100) | oui | — |  |
 | `pays` | varchar(2) | non | FR |  |
-| `territoire` | varchar(20) | oui | — |  |
+| `territoire` | varchar(30) | oui | — | fixé par le premier contrôle concluant au répertoire Sirene, lu à la commune ; territoires de la TVA : metropole, corse, guadeloupe, martinique, reunion ; hors des territoires de la TVA : guyane, mayotte, saint_martin, saint_barthelemy, saint_pierre_et_miquelon |
+| `code_activite` | varchar(6) | oui | — | code d'activité de l'établissement, tel que le répertoire Sirene le donne ; il propose les activités à la création |
+| `nomenclature_activite` | varchar(10) | oui | — | naf_rev2 ou naf_2025 |
+| `revente_articles` | boolean | non | false | activité « Revente d'articles » |
+| `objets_occasion` | boolean | non | false | activité « Objets d'occasion », qui exige « Revente d'articles » |
+| `restauration` | boolean | non | false | activité « Restauration » |
+| `hebergement` | boolean | non | false | activité « Hébergement » |
+| `chantiers` | boolean | non | false | activité « Chantiers » |
+| `location` | boolean | non | false | activité « Location » |
+| `proprietaire_vend` | boolean | non | false | « Je vends moi-même ici », cochée par le propriétaire seul : elle lui donne dans cet établissement les autorisations de vente et une caisse personnelle |
+| `numero_enregistrement_hebergeur` | char(13) | oui | — | numéro d'enregistrement à 13 chiffres d'un meublé de tourisme ou d'une chambre d'hôtes (Saint-Barthélemy, Saint-Pierre-et-Miquelon) |
 | `email` | varchar(150) | oui | — |  |
 | `telephone` | varchar(30) | oui | — |  |
 | `references_acheteur` | json | oui | — |  |
@@ -429,40 +453,50 @@ La société est la racine ; ses établissements (un SIRET chacun) portent ses v
 | `created_at` | timestamptz | oui | — |  |
 | `updated_at` | timestamptz | oui | — |  |
 
-- Unicités : 
+- Unicités :
   - (uuid)
   - (societe_id, code)
   - (societe_id, id)
   - etablissements_un_principal_par_societe : (societe_id) où est_etablissement_principal
   - etablissements_siret_par_societe : (societe_id, siret) où siret_libere_le IS NULL
-- Clés étrangères : 
+- Clés étrangères :
   - societe_id → societes (id)
-- Contraintes : 
+- Contraintes :
   - `etablissements_prix_du_devis_de_depannage` : `prix_du_devis_de_depannage IS NULL OR prix_du_devis_de_depannage > 0`
   - `etablissements_delai_paiement_jours_au_moins_0` : `delai_paiement_jours >= 0`
-- Déclencheurs : 
+  - `etablissements_territoire_connu` : `territoire IN ('metropole', 'corse', 'guadeloupe', 'martinique', 'reunion', 'guyane', 'mayotte', 'saint_martin', 'saint_barthelemy', 'saint_pierre_et_miquelon')`
+  - `etablissements_code_activite_et_nomenclature` : `num_nonnulls(code_activite, nomenclature_activite) <> 1 AND (nomenclature_activite IS NULL OR nomenclature_activite IN ('naf_rev2', 'naf_2025'))`
+  - `etablissements_occasion_avec_articles` : `NOT objets_occasion OR revente_articles`
+  - `etablissements_numero_enregistrement_a_13_chiffres` : `numero_enregistrement_hebergeur IS NULL OR numero_enregistrement_hebergeur ~ '^[0-9]{13}$'`
+- Déclencheurs :
   - `etablissements_sans_suppression_delete`
   - `etablissements_sans_suppression_truncate`
   - `etablissements_siret_libere_le_figee`
   - `etablissements_territoire_figee`
-  - `etablissements_jamais_dans_un_cabinet`
-- etablissements_jamais_dans_un_cabinet : un cabinet n'a pas d'établissement dans PILIQI à ce jour ; l'étude des types d'activité le revoit.
-- territoire figé dès le premier numéro de document autre qu'un produit ; siret_libere_le figé une fois posé.
+  - `etablissements_activite_gardee_par_ses_documents`
+  - `etablissements_activites_gardees_par_les_autorisations`
+- Ce que font ses déclencheurs :
+  - `etablissements_territoire_figee` : une fois posé, le territoire se remplace par un autre, jamais par vide, tant que l'établissement n'a aucune ligne de sequences_documents d'un autre type que produit (aucun document numéroté : procédure de l'éditeur), puis ne change plus.
+  - `etablissements_activite_gardee_par_ses_documents` : refuse de décocher une activité dont dépend un document de l'établissement ; il ne lit encore aucune table, chaque module lui ajoutant celles qu'il met en service (« Revente d'articles » au module 5, « Restauration » au module 6, « Hébergement », « Chantiers » et « Location » au module 8, « Objets d'occasion » au module 12).
+  - `etablissements_activites_gardees_par_les_autorisations` : refuse de décocher « Revente d'articles » tant qu'une affectation à cet établissement porte une autorisation de la famille articles, ou qu'une affectation à tous les établissements en porte une sans qu'un autre établissement de la société coche « Revente d'articles », et refuse de même de décocher « Objets d'occasion » tant que livre_police.inscrire est ainsi cochée.
+- Le territoire fixe le calendrier, la taxe et les taux de l'établissement, la Corse à part de la métropole pour ses taux ; un déménagement qui change de territoire passe par un nouvel établissement.
+- Les activités se cochent à la création de l'établissement, puis par le propriétaire ou un administrateur autorisé à créer les établissements ; l'action qui décoche une activité retire d'abord, dans la même transaction, les autorisations qui n'y ont plus de sens.
+- proprietaire_vend : la base refuse toute vente et tout encaissement du propriétaire dans un établissement où elle n'est pas cochée au moment de la vente (garde_vente_*, module 6) ; elle se décoche quand la caisse du propriétaire y est fermée, et la transmission de la propriété la décoche partout.
+- Un cabinet d'expertise comptable a ses établissements, comme toute société, et y facture ses honoraires (`honoraires_a_facturer`, module 17) : la garde etablissements_jamais_dans_un_cabinet disparaît (écart 1).
 
 ### `users`
 
 - Ancien nom : `users`
 - Niveau : Société · portée `SOCIETE`
 - Modèle et scope : User, sans scope (lu par l'authentification), sa société fixée pour toujours
-- État : existe
-- Étude : à revoir après l'étude des types d'activité ; à revoir après l'étude de l'équipe du cabinet
+- État : à changer : le rôle membre_cabinet remplace collaborateur ; cree_par, acces_redonne_par et statut_change_par deviennent des clés composées vers un compte de la même société
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
 | `uuid` | uuid | non | — | unique |
 | `societe_id` | bigint | non | — |  |
-| `role_societe` | varchar(20) | non | membre |  |
+| `role_societe` | varchar(20) | non | membre | proprietaire, administrateur, membre (responsable, vendeur ou observateur d'un établissement, d'après son affectation), membre_cabinet (membre d'un cabinet d'expertise comptable) ou expert_comptable (personne de l'expert-comptable que la société déclare) |
 | `statut` | varchar(20) | non | actif |  |
 | `statut_change_par` | bigint | oui | — |  |
 | `statut_decide_par_le_proprietaire` | boolean | non | false |  |
@@ -488,24 +522,28 @@ La société est la racine ; ses établissements (un SIRET chacun) portent ses v
 | `created_at` | timestamptz | oui | — |  |
 | `updated_at` | timestamptz | oui | — |  |
 
-- Unicités : 
+- Unicités :
   - (uuid)
   - (nouvelle_adresse_jeton_hache)
   - (societe_id, id)
   - users_un_proprietaire_par_societe : (societe_id) où role_societe = 'proprietaire'
   - users_adresse_de_connexion : (email) où role_societe = 'proprietaire'
-- Clés étrangères : 
+- Clés étrangères :
   - societe_id → societes (id)
-  - cree_par → users (id)
-  - acces_redonne_par → users (id)
-  - statut_change_par → users (id)
+  - (societe_id, cree_par) → users (societe_id, id)
+  - (societe_id, acces_redonne_par) → users (societe_id, id)
+  - (societe_id, statut_change_par) → users (societe_id, id)
 - Contraintes : aucune
-- Déclencheurs : 
+- Déclencheurs :
   - `users_expert_comptable_de_sa_declaration`
   - `users_role_coherent_avec_les_droits`
-- role_societe : proprietaire, administrateur, membre, collaborateur (compte d'un cabinet), expert_comptable (déclaré par la société). Les rôles du cabinet sont à revoir après l'étude de l'équipe du cabinet ; le propriétaire qui vend, après l'étude des types d'activité.
-- Décision du 7 décembre 2026 : un collaborateur ou un expert-comptable déclaré n'a ni affectation, ni case d'établissement, ni autorisation de société (users_role_coherent_avec_les_droits) ; il n'ouvre aucun panneau d'établissement.
-- users_adresse_de_connexion est l'unicité « adresse e-mail de connexion d'un propriétaire » de la liste fermée.
+- Ce que font ses déclencheurs :
+  - `users_expert_comptable_de_sa_declaration` : refuse un compte expert_comptable non retiré dont la déclaration (comptes_expert_comptable, puis liens_cabinet) n'est plus en attente, ou qui n'a pas d'adresse, et tout compte qui prend ou quitte le rôle expert_comptable ; un compte encore sans ligne de comptes_expert_comptable passe, cette ligne s'écrivant dans la même transaction (module 14).
+  - `users_role_coherent_avec_les_droits` : refuse un rôle hors de la liste ; un compte qui devient proprietaire ou expert_comptable avec une affectation ou une autorisation de société ; un membre_cabinet hors d'une société de type cabinet, et un administrateur, un membre ou un expert_comptable dans une société de type cabinet ; un membre_cabinet qui a une autorisation de société, ou une affectation avec un rôle ou à tous les établissements ; un compte qui devient administrateur avec une affectation avec un rôle, ou membre avec une affectation sans rôle ou une autorisation de société ; un propriétaire dont l'adresse est posée sans date de confirmation ; mot_de_passe_est_l_identifiant vrai pour un proprietaire, un expert_comptable ou un membre_cabinet.
+- users_adresse_de_connexion est l'unicité « adresse e-mail de connexion d'un propriétaire » de la liste fermée (RG-BD-06) ; la clôture d'une inscription efface l'adresse de son propriétaire.
+- Un expert_comptable n'a ni affectation, ni case d'établissement, ni autorisation de société, et n'ouvre aucun panneau d'établissement (décision du 7 décembre 2026).
+- Un membre_cabinet n'a d'affectations, sans rôle, que dans les établissements de son cabinet, avec les autorisations d'établissement que le propriétaire du cabinet lui coche, jamais précochées ; il n'a aucune autorisation de société et n'ouvre jamais son compte avec son identifiant (`cabinets.md`, « Équipe du cabinet »).
+- La double authentification d'un compte est dans doubles_authentifications, obligatoire pour tout compte d'un cabinet (module 2).
 
 ### `doubles_authentifications`
 
@@ -580,24 +618,28 @@ La société est la racine ; ses établissements (un SIRET chacun) portent ses v
 | `identifiant` | char(8) | non | — | unique |
 | `societe_id` | bigint | non | — |  |
 | `user_id` | bigint | non | — | unique |
-| `etablissement_id` | bigint | oui | — |  |
+| `etablissement_id` | bigint | oui | — | établissement d'un compte de membre, qu'il ne quitte jamais : posé la première fois que le compte devient membre, définitif ensuite |
 | `jeton_de_creation` | uuid | oui | — |  |
 | `empreinte_de_creation` | char(64) | oui | — |  |
 | `created_at` | timestamptz | oui | — |  |
 
-- Unicités : 
+- Unicités :
   - (identifiant)
   - (user_id)
   - (societe_id, jeton_de_creation)
-- Clés étrangères : 
+- Clés étrangères :
   - societe_id → societes (id)
   - (societe_id, user_id) → users (societe_id, id)
   - (societe_id, etablissement_id) → etablissements (societe_id, id)
-- Contraintes : aucune
-- Déclencheurs : 
+- Contraintes :
+  - `identifiants_forme` : `identifiant ~ '^[1-9][0-9]{7}$'`
+- Déclencheurs :
   - `garde_identifiants`
   - `garde_identifiants_vidage`
-- identifiant est l'unicité « identifiant de connexion » de la liste fermée.
+- Ce que font ses déclencheurs :
+  - `garde_identifiants` : refuse toute suppression, et toute modification autre que la pose de etablissement_id, de vide à un établissement, une seule fois ; id, identifiant, societe_id, user_id, jeton_de_creation, empreinte_de_creation et created_at ne changent jamais.
+  - `garde_identifiants_vidage` : refuse le vidage de la table (TRUNCATE).
+- identifiant est l'unicité « identifiant de connexion » de la liste fermée (RG-BD-06) : 8 chiffres tirés au hasard, jamais redonnés, même après le retrait du compte.
 
 ### `sirets_etablissements`
 
@@ -668,56 +710,63 @@ La société est la racine ; ses établissements (un SIRET chacun) portent ses v
 - Ancien nom : `affectations`
 - Niveau : Société · portée `SOCIETE`
 - Modèle et scope : Affectation, sans scope (lue par les droits du compte, société explicite)
-- État : existe
-- Étude : à revoir après l'étude des types d'activité
+- État : à changer : nomme_par devient une clé composée vers un compte de la même société ; rôles responsable, vendeur et observateur ; affectation sans rôle d'un membre du cabinet dans un établissement de son cabinet
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
 | `societe_id` | bigint | non | — |  |
 | `user_id` | bigint | non | — |  |
-| `etablissement_id` | bigint | oui | — |  |
-| `role` | varchar(20) | oui | — |  |
-| `nomme_par` | bigint | oui | — |  |
+| `etablissement_id` | bigint | oui | — | vide : tous les établissements, présents et futurs (administrateur seulement) |
+| `role` | varchar(20) | oui | — | responsable, vendeur ou observateur pour un compte de membre ; vide pour un administrateur ou un membre du cabinet |
+| `nomme_par` | bigint | oui | — | compte qui a nommé le responsable (le propriétaire, ou un administrateur autorisé) |
 | `avant_la_nomination` | json | oui | — |  |
 | `created_at` | timestamptz | oui | — |  |
 | `updated_at` | timestamptz | oui | — |  |
 
-- Unicités : 
+- Unicités :
   - (user_id, etablissement_id)
   - affectations_une_globale : (user_id) où etablissement_id IS NULL
   - affectations_un_etablissement_par_membre : (user_id) où role IS NOT NULL
-- Clés étrangères : 
+- Clés étrangères :
   - societe_id → societes (id)
-  - nomme_par → users (id)
+  - (societe_id, nomme_par) → users (societe_id, id)
   - (societe_id, user_id) → users (societe_id, id)
   - (societe_id, etablissement_id) → etablissements (societe_id, id)
 - Contraintes : aucune
-- Déclencheurs : 
+- Déclencheurs :
   - `affectations_coherentes_avec_le_role`
-- Aucune affectation pour un collaborateur d'un cabinet ni pour un expert-comptable déclaré : affectations_coherentes_avec_le_role le refuse (décision du 7 décembre 2026).
+- Ce que font ses déclencheurs :
+  - `affectations_coherentes_avec_le_role` : refuse un rôle autre que vide, responsable, vendeur ou observateur ; une affectation du propriétaire ou d'un expert_comptable ; une affectation sans rôle hors d'un administrateur ou d'un membre_cabinet, ou avec un rôle pour l'un d'eux ; une affectation à tous les établissements hors d'un administrateur ; un administrateur affecté à la fois à tous les établissements et à une sélection ; une affectation de membre hors de l'établissement de son identifiant ; une affectation qui devient celle d'un responsable avec d'autres cases que documents.telecharger, tableau_de_bord.graphiques et charges.ajouter, celle d'un vendeur ou d'un observateur avec tableau_de_bord.graphiques ou charges.ajouter, ou celle d'un observateur avec charges.notes_de_frais.
+- Un membre du cabinet n'est affecté qu'à un établissement de son cabinet, ce que garantit la clé composée (societe_id, etablissement_id).
+- Toute action qui supprime une affectation (un établissement retiré de la sélection d'un administrateur, un changement de rôle) supprime d'abord ses autorisations, puis l'affectation, dans la même transaction (écart 4, RG-BD-07) ; un compte retiré de la société garde son rôle et son établissement.
 
 ### `autorisations_affectations`
 
 - Ancien nom : `autorisations_affectations`
 - Niveau : Dérivée · portée `DERIVEE`
 - Modèle et scope : aucun : lue par Affectation
-- État : existe
+- État : à changer : ses lignes ne s'effacent plus en cascade avec leur affectation (écart 4, RG-BD-07)
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
 | `affectation_id` | bigint | non | — |  |
 | `autorisation` | varchar(60) | non | — |  |
 
-- Unicités : 
+- Unicités :
   - clé primaire (affectation_id, autorisation)
-- Clés étrangères : 
-  - affectation_id → affectations (id) ; en cascade
+- Clés étrangères :
+  - affectation_id → affectations (id)
   - autorisation → referentiel_autorisations_etablissement (cle)
 - Contraintes : aucune
-- Déclencheurs : 
+- Déclencheurs :
   - `autorisations_affectations_sans_responsable`
   - `autorisations_d_articles_seulement_avec_des_articles`
+- Ce que font ses déclencheurs :
+  - `autorisations_affectations_sans_responsable` : refuse sur l'affectation d'un responsable toute case autre que documents.telecharger, tableau_de_bord.graphiques et charges.ajouter, que le propriétaire coche seul ; tableau_de_bord.graphiques et charges.ajouter sur l'affectation d'un vendeur ou d'un observateur ; charges.notes_de_frais sur celle d'un observateur.
+  - `autorisations_d_articles_seulement_avec_des_articles` : une autorisation de la famille articles n'existe que dans un établissement qui coche « Revente d'articles » : refusée sur l'affectation d'un établissement qui ne la coche pas, et sur une affectation à tous les établissements quand aucun établissement de la société ne la coche ; livre_police.inscrire de même avec « Objets d'occasion ».
+- Toute action qui supprime une affectation supprime d'abord ses autorisations, puis l'affectation, dans la même transaction (écart 4).
+- Concurrence : chaque garde prend en partage (FOR SHARE) la ligne de l'affectation qu'elle lit, et celle des articles l'établissement dont l'activité permet la case ; un changement de rôle ou une activité décochée attend donc la fin de l'écriture de la case, puis la voit.
 
 ### `autorisations_societe`
 
@@ -732,52 +781,137 @@ La société est la racine ; ses établissements (un SIRET chacun) portent ses v
 | `user_id` | bigint | non | — |  |
 | `autorisation` | varchar(60) | non | — |  |
 
-- Unicités : 
+- Unicités :
   - clé primaire (user_id, autorisation)
-- Clés étrangères : 
+- Clés étrangères :
   - societe_id → societes (id)
   - (societe_id, user_id) → users (societe_id, id)
   - autorisation → referentiel_autorisations_societe (cle)
 - Contraintes : aucune
-- Déclencheurs : 
+- Déclencheurs :
   - `autorisations_societe_administrateur_seul`
+- Ce que font ses déclencheurs :
+  - `autorisations_societe_administrateur_seul` : refuse une autorisation de société pour un compte qui n'est pas administrateur.
 
 ### `referentiel_autorisations_etablissement`
 
 - Ancien nom : `referentiel_autorisations_magasin`
 - Niveau : Site (globale) · portée `GLOBALE`
 - Modèle et scope : aucun : référentiel
-- État : à changer : deux clés s'ajoutent : « Livre de police : inscrire un rachat » (S83, famille articles, jamais précochée) et « Charges : déposer mes notes de frais » (S82, famille commune, cochée d'office dans le modèle du vendeur)
+- État : à changer : trois clés s'ajoutent : « Livre de police : inscrire un rachat » (S83), « Charges : déposer mes notes de frais » (S82) et « Articles fabriqués : créer et modifier » ; charges.valider en sort ; libellé, famille et modèles du vendeur et de l'observateur en base
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
 | `cle` | varchar(60) | non | — | clé primaire |
-| `famille` | varchar(20) | non | — |  |
+| `libelle` | varchar(200) | non | — | libellé de la case dans la grille des autorisations |
+| `famille` | varchar(20) | non | — | articles (seulement dans un établissement qui coche « Revente d'articles ») ou commune |
+| `modele_vendeur` | boolean | non | false | précochée par le modèle du vendeur |
+| `modele_observateur` | boolean | non | false | précochée par le modèle de l'observateur |
 
-- Unicités : 
+- Unicités :
   - clé primaire (cle)
 - Clés étrangères : aucune
-- Contraintes : aucune
+- Contraintes :
+  - `referentiel_autorisations_etablissement_famille_connue` : `famille IN ('articles', 'commune')`
 - Déclencheurs : aucun
-- Ses lignes viennent de PermissionRegistry::toutes(), écrites par sa migration de création.
+- Lignes :
+
+| `cle` | `libelle` | `famille` | `modele_vendeur` | `modele_observateur` |
+| --- | --- | --- | --- | --- |
+| `client.view` | Clients : voir | commune | true | true |
+| `client.create` | Clients : créer | commune | true | false |
+| `client.update` | Clients : modifier | commune | true | false |
+| `client.archiver` | Clients : archiver et restaurer | commune | false | false |
+| `fournisseur.view` | Fournisseurs : voir | articles | false | true |
+| `fournisseur.create` | Fournisseurs : créer | articles | false | false |
+| `fournisseur.update` | Fournisseurs : modifier | articles | false | false |
+| `produit.view` | Produits : voir | articles | true | true |
+| `produit.create` | Produits : créer | articles | false | false |
+| `produit.update` | Produits : modifier | articles | false | false |
+| `produit.archiver` | Produits : archiver et restaurer | articles | false | false |
+| `produit.ajuster_stock` | Produits : gérer le stock (alertes de stock bas ou négatif) | articles | false | false |
+| `produit.voir_valeur_stock` | Produits : voir la valeur totale du stock | articles | false | false |
+| `prix_vente.regler` | Prix de vente : régler le barème automatique | articles | false | false |
+| `service.view` | Services : voir | commune | true | true |
+| `service.create` | Services : créer | commune | false | false |
+| `service.update` | Services : modifier | commune | false | false |
+| `stock.vendre_sans_stock` | Stock : vendre sans stock, après un avertissement | articles | false | false |
+| `vente.remises_et_prix` | Ventes : accorder des remises et fixer le prix d’un service | commune | false | false |
+| `devis.view` | Devis : voir | commune | true | true |
+| `devis.create` | Devis : créer | commune | true | false |
+| `devis.update` | Devis : modifier, et supprimer un brouillon jamais envoyé | commune | true | false |
+| `devis.envoyer` | Devis : envoyer (numéroter, envoyer par e-mail) | commune | true | false |
+| `facture.view` | Factures : voir (les siennes) | commune | true | true |
+| `facture.view_toutes` | Factures : voir celles de toute l’équipe | commune | false | false |
+| `facture.create` | Factures : créer | commune | true | false |
+| `facture.emettre` | Factures : émettre | commune | true | false |
+| `facture.envoyer` | Factures : envoyer par e-mail et relancer | commune | true | false |
+| `facture.justifier` | Factures : noter les preuves d’exonération et les bordereaux de détaxe | commune | true | false |
+| `relances.regler` | Relances : régler les relances automatiques | commune | false | false |
+| `parametres.gerer` | Paramètres de l’établissement : coordonnées, références d’acheteur, échéance et mentions des factures | commune | false | false |
+| `paiement.view` | Paiements : voir | commune | true | false |
+| `paiement.creer` | Paiements : enregistrer | commune | true | false |
+| `paiement.contre_passer` | Paiements : contre-passer une saisie erronée | commune | false | false |
+| `avoir.view` | Avoirs : voir | commune | false | false |
+| `avoir.creer` | Avoirs : créer | commune | false | false |
+| `avoir.envoyer` | Avoirs : envoyer par e-mail | commune | false | false |
+| `cloture_caisse.view` | Clôture de caisse : voir (les siennes) | commune | false | false |
+| `cloture_caisse.view_toutes` | Clôture de caisse : voir celles de toute l’équipe | commune | false | false |
+| `cloture_caisse.gerer` | Clôture de caisse : clôturer manuellement | commune | false | false |
+| `facture_achat.view` | Factures d’achat : voir | articles | false | true |
+| `facture_achat.creer` | Factures d’achat : créer | articles | false | false |
+| `facture_achat.valider` | Factures d’achat : valider | articles | false | false |
+| `avoir_fournisseur.view` | Avoirs fournisseur : voir | articles | false | true |
+| `avoir_fournisseur.creer` | Avoirs fournisseur : créer | articles | false | false |
+| `caisse_securisee.consulter` | Caisse sécurisée : consulter le registre et exporter le journal des événements | commune | false | false |
+| `documents.telecharger` | Documents : télécharger les documents par période (ZIP ou CSV) | commune | false | false |
+| `tableau_de_bord.graphiques` | Tableau de bord : voir les graphiques | commune | false | false |
+| `charges.ajouter` | Charges : ajouter (déposer leurs pièces et écrire leurs chiffres, sans les valider) | commune | false | false |
+| `livre_police.inscrire` | Livre de police : inscrire un rachat | articles | false | false |
+| `charges.notes_de_frais` | Charges : déposer mes notes de frais | commune | true | false |
+| `articles_fabriques.gerer` | Articles fabriqués : créer et modifier | commune | false | false |
+
+- Ses lignes sont celles-ci, écrites par sa migration de création ; PILIQI et la maquette (`base/referentiels.js`, contrôle C14) n'en connaissent pas d'autres.
+- Autorisations de vente : facture.create, facture.emettre, paiement.creer et stock.vendre_sans_stock ; le propriétaire les exerce seulement où il a coché « Je vends moi-même ici », et elles ne sont jamais précochées pour un administrateur.
+- Cochées par le propriétaire seul, seules cases possibles d'un responsable, qui a toutes les autres sans case : documents.telecharger, tableau_de_bord.graphiques et charges.ajouter.
+- Jamais à un vendeur ni à un observateur : tableau_de_bord.graphiques et charges.ajouter ; jamais à un observateur : charges.notes_de_frais.
+- Modèle de l'administrateur : toutes les clés, sauf parametres.gerer, les autorisations de vente et celles que le propriétaire coche seul ; l'ancien propriétaire devenu administrateur reçoit toutes les autorisations d'établissement sauf celles de vente.
+- Un modèle ne précoche, dans un établissement qui ne coche pas « Revente d'articles », que ses clés de la famille commune ; livre_police.inscrire et articles_fabriques.gerer ne sont jamais précochées.
+- facture.justifier est de la famille commune : tout établissement vend hors de France, des biens dès qu'il vend des articles, achetés ou fabriqués (`societe-et-etablissements.md`, « Activités de l'établissement »).
+- charges.valider (« Charges : voir, ajouter, saisir et valider ») n'est pas une autorisation d'établissement : seuls le cabinet lié et l'expert-comptable déclaré la reçoivent, par referentiel_autorisations_cabinet. Un établissement n'archive ni ne restaure une fiche de fournisseur : l'autorisation de société societe.fournisseurs.gerer le fait.
 
 ### `referentiel_autorisations_societe`
 
 - Ancien nom : `referentiel_autorisations_societe`
 - Niveau : Site (globale) · portée `GLOBALE`
 - Modèle et scope : aucun : référentiel
-- État : à changer : une clé s'ajoute : « Paie » (S84), que le propriétaire coche pour un compte de sa société
+- État : à changer : une clé s'ajoute : « Paie » (S84), que le propriétaire coche pour un administrateur ; le libellé en base
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
 | `cle` | varchar(60) | non | — | clé primaire |
+| `libelle` | varchar(200) | non | — | libellé de la case dans la grille des autorisations d'un administrateur |
 
-- Unicités : 
+- Unicités :
   - clé primaire (cle)
 - Clés étrangères : aucune
 - Contraintes : aucune
 - Déclencheurs : aucun
-- Ses lignes viennent de AutorisationsSociete::toutes(), écrites par sa migration de création.
+- Lignes :
+
+| `cle` | `libelle` |
+| --- | --- |
+| `societe.etablissements.gerer` | Établissements : créer (avec tous les établissements), modifier, fermer et rouvrir |
+| `societe.responsables.nommer` | Responsables : nommer et retirer les responsables de ses établissements, créer leur compte et leur redonner l’accès (un responsable a tous les droits de son établissement) |
+| `societe.parametres.gerer` | Paramètres de la société : identité légale, siège, TVA et fin d’exercice (avec tous les établissements) |
+| `societe.acces.redonner` | Accès : redonner l’accès aux vendeurs et aux observateurs de ses établissements (la personne présente choisit son mot de passe ; absente, il redevient son identifiant) |
+| `societe.plateforme.suivre` | Plateforme agréée : être prévenu d’une facture de ses établissements que la plateforme n’a pas reçue après toutes les tentatives automatiques, et la relancer |
+| `societe.fournisseurs.gerer` | Fournisseurs de la société : créer, modifier, archiver et restaurer leurs fiches |
+| `societe.paie` | Paie : lire la paie et le foyer fiscal du dirigeant |
+
+- Ses lignes sont celles-ci, écrites par sa migration de création ; PILIQI et la maquette (`base/referentiels.js`, contrôle C14) n'en connaissent pas d'autres.
+- Modèle de l'administrateur : societe.etablissements.gerer, que le propriétaire décoche à son gré ; les autres ne sont jamais précochées.
+- societe.parametres.gerer exige l'accès à tous les établissements, comme la création d'un établissement par societe.etablissements.gerer ; les autres valent pour les établissements de la portée de l'administrateur.
 
 ### `demandes_inscription`
 
@@ -844,20 +978,21 @@ La société est la racine ; ses établissements (un SIRET chacun) portent ses v
 | `id` | bigint identité | non | — | clé primaire |
 | `etablissement_id` | bigint | non | — |  |
 | `type_document` | varchar(40) | non | — |  |
-| `period_key` | varchar(20) | non |  |  |
-| `prefixe` | varchar(30) | non |  |  |
+| `period_key` | varchar(20) | non | '' |  |
+| `prefixe` | varchar(30) | non | '' |  |
 | `prochain_numero` | bigint | non | 1 |  |
 | `rembourrage` | smallint | non | 6 |  |
 | `created_at` | timestamptz | oui | — |  |
 | `updated_at` | timestamptz | oui | — |  |
 
 - Unicités : 
-  - (etablissement_id, type_document, period_key)
+  - sequences_documents_unique : (etablissement_id, type_document, period_key)
 - Clés étrangères : 
   - etablissement_id → etablissements (id)
 - Contraintes : aucune
 - Déclencheurs : aucun
 - Une suite par établissement, par type de document et par période ; le livre de police y prend la suite de ses numéros d'ordre (type livre_de_police).
+- sequences_documents_unique porte le nom que lui donne le schéma réel : le nom de Laravel dépasserait les 63 octets d'un nom de PostgreSQL.
 
 ## Partie 2 · Vérification de la société et journal d'audit
 
@@ -1227,8 +1362,8 @@ Décision du 7 décembre 2026 : le cabinet lié et l'expert-comptable déclaré 
 | `partages_dossier`, `referentiel_partages_dossier` | — | nouvelles | le second jeu du client (banque, justificatifs, factures électroniques reçues, paie, juridique), hors des pièces des établissements (S73) |
 | `equipes_dossier` (`clients_confies`) | le client lié confié à un collaborateur | changée | elle devient l'équipe du dossier, lié ou non ; à revoir après l'étude de l'équipe du cabinet |
 | `comptes_expert_comptable` | les comptes de l'expert-comptable attachés à la déclaration | gardée | l'expert-comptable lit les pièces sur la page « Ventes et achats » de l'espace de la société, sans suivi, sans question et sans graphique |
-| `users` | les rôles collaborateur et expert\_comptable | gardée | users\_role\_coherent\_avec\_les\_droits les tient déjà sans affectation, sans case d'établissement et sans autorisation de société |
-| `affectations`, `autorisations_affectations`, `autorisations_societe` | — | gardées | affectations\_coherentes\_avec\_le\_role refuse déjà toute affectation d'un collaborateur ou d'un expert-comptable déclaré |
+| `users` | les rôles collaborateur et expert\_comptable | changée | membre\_cabinet remplace collaborateur : un membre du cabinet n'est affecté, sans rôle, qu'aux établissements de son cabinet, sans autorisation de société ; un expert-comptable déclaré n'a ni affectation, ni case d'établissement, ni autorisation de société (users\_role\_coherent\_avec\_les\_droits) |
+| `affectations`, `autorisations_affectations`, `autorisations_societe` | — | changées | affectations\_coherentes\_avec\_le\_role refuse toute affectation d'un expert-comptable déclaré, et la clé composée (societe\_id, etablissement\_id) toute affectation d'un membre du cabinet hors des établissements de son cabinet ; autorisations\_affectations ne s'efface plus en cascade |
 | `fournisseurs` | la garde magasins\_ouverts\_a\_l\_expert\_comptable, qui laissait l'expert-comptable écrire une fiche | changée | fournisseurs\_jamais\_ecrits\_par\_un\_comptable refuse toute écriture d'un compte d'un cabinet ou d'un expert-comptable déclaré (RG-M18-07) |
 | `factures_achat`, `avoirs_fournisseur`, `inventaires_ouverture`, `mouvements_stock`, `pieces_fournisseur` | la même garde, qui laissait l'expert-comptable écrire dans un établissement ouvert | changées | la garde « auteur de l'établissement » la remplace : l'auteur est un compte de la société de l'établissement, jamais un collaborateur d'un cabinet ni un expert-comptable déclaré |
 | `telechargements_documents` | la même garde, pour le téléchargement par période | changée | un téléchargement du cabinet ou de l'expert-comptable vise son lien et passe par la case « téléchargement par période » ; il ne reçoit que les pièces des cases cochées |
@@ -1911,8 +2046,8 @@ Les clients, les produits et les services sont d'un établissement ; les fournis
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
 | `etablissement_id` | bigint | non | — |  |
-| `nom` | varchar(Service::LONGUEUR_MAXIMALE_NOM) | non | — |  |
-| `nom_normalise` | varchar(Service::LONGUEUR_MAXIMALE_CLE) | non | — |  |
+| `nom` | varchar(150) | non | — |  |
+| `nom_normalise` | varchar(255) | non | — |  |
 | `prix_ttc` | bigint | oui | — | centimes ; était decimal(12,2) |
 | `taux_tva` | smallint | oui | — | centièmes de point (2000 = 20 %) ; était decimal(5,2) |
 | `frais_accessoires` | boolean | non | false |  |
@@ -2334,7 +2469,7 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
   - (etablissement_id, client_id) → clients (etablissement_id, id)
 - Contraintes : 
   - `devis_depannage_d_un_particulier` : `(lieu_d_intervention IS NULL AND NOT signe_chez_le_client) OR type_client = 'particulier'`
-  - `devis_prix_du_devis_de_depannage` : `prix_du_devis_de_depannage IS NULL OR (depannage_a_domicile IS TRUE AND prix_du_devis_de_depannage > 0)`
+  - `devis_prix_du_devis_de_depannage` : `prix_du_devis_de_depannage IS NULL OR (depannage_a_domicile IS NOT DISTINCT FROM TRUE AND prix_du_devis_de_depannage > 0)`
   - `devis_sans_depannage_sans_lieu` : `depannage_a_domicile IS DISTINCT FROM FALSE OR (lieu_d_intervention IS NULL AND NOT signe_chez_le_client)`
   - `devis_periode_de_l_operation` : `date_operation_debut IS NULL OR (date_operation_fin IS NOT NULL AND date_operation_debut < date_operation_fin)`
 - Déclencheurs : 
@@ -2853,7 +2988,7 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
 
 - Unicités : 
   - (avoir_id, facture_id, paiement_id)
-  - avoir_allocations_emission_unique : (avoir_id, facture_id) où paiement_id is null
+  - avoir_allocations_emission_unique : (avoir_id, facture_id) où paiement_id IS NULL
 - Clés étrangères : 
   - etablissement_id → etablissements (id)
   - (etablissement_id, avoir_id) → avoirs (etablissement_id, id)
@@ -5391,7 +5526,6 @@ La production du cabinet (dossiers, exercices, écritures, rapprochements, révi
   - societe_id → societes (id)
   - (societe_id, dossier_id) → dossiers_cabinet (societe_id, id)
   - (societe_id, cree_par) → users (societe_id, id)
-  - (societe_id, dossier_id) → dossiers_cabinet (societe_id, id)
 - Contraintes : aucune
 - Déclencheurs : aucun
 
@@ -5421,7 +5555,6 @@ La production du cabinet (dossiers, exercices, écritures, rapprochements, révi
   - (societe_id, id)
 - Clés étrangères : 
   - societe_id → societes (id)
-  - (societe_id, dossier_id) → dossiers_cabinet (societe_id, id)
   - (societe_id, dossier_id) → dossiers_cabinet (societe_id, id)
 - Contraintes : aucune
 - Déclencheurs : aucun
@@ -7856,12 +7989,12 @@ Colonnes : aucune ; la table disparaît avec sa migration de création, sans rep
 
 ## Écarts sans décision
 
-Points où le schéma réel et le cahier se contredisent sans qu'une décision de l'éditeur, le protocole ou une décision notée ne tranche. Ce fichier écrit ce qui est dit pour chacun, en attendant la décision.
+Points où le schéma réel et le cahier se contredisent sans qu'une décision de l'éditeur, le protocole ou une décision notée ne tranche. Ce fichier écrit ce qui est dit pour chacun, en attendant la décision ; un écart tranché le dit et garde son numéro.
 
-1. Factures d'honoraires du cabinet. Le cahier fait émettre les factures d'honoraires par une plateforme agréée (EF-M17-05) ; dans PILIQI une facture n'existe que dans un établissement, et un cabinet n'a pas d'établissement à ce jour (garde etablissements\_jamais\_dans\_un\_cabinet). Ce fichier n'écrit que les honoraires convenus (honoraires\_dossier), aucune table de factures d'honoraires.
+1. Factures d'honoraires du cabinet. Tranché par l'étude des types d'activité (décision du 8 décembre 2026) : un cabinet d'expertise comptable a ses établissements, comme toute société, et y facture ses honoraires avec le moteur de vente de toutes les sociétés (`honoraires_a_facturer`, module 17 de la maquette) ; la garde etablissements\_jamais\_dans\_un\_cabinet disparaît. Les honoraires convenus restent dans honoraires\_dossier.
 2. Ce que la société garde à la fin du lien. RG-LI-10 dit que la société garde toutes ses données ; S40 fait de la production du cabinet une donnée du cabinet et ne copie chez le client que les livrables remis. Pour la paie (salariés, bulletins non remis, DSN), les registres légaux de la société (registre des décisions, mouvements de titres, registre unique du personnel) et les bénéficiaires effectifs, rien ne dit s'ils sont des livrables remis ou s'ils restent au seul cabinet. Ce fichier les met dans la société du cabinet, avec une copie dans documents\_remis pour ce qui est remis.
 3. Prix unitaires HT à six décimales. Le schéma réel garde prix\_unitaire\_ht en decimal(18,6) (lignes de devis, de facture, d'avoir, d'achat, d'avoir fournisseur) ; le protocole veut des montants en centimes entiers et ne dit rien d'un prix unitaire plus fin que le centime. Ce fichier écrit un bigint en millionièmes d'euro.
-4. Suppression en cascade des lignes d'un brouillon. RG-BD-07 du cahier met toutes les clés en restrictOnDelete ; le schéma réel supprime en cascade les lignes avec leur document (lignes\_devis, lignes\_facture, lignes\_avoir, lignes\_achat, lignes\_avoir\_fournisseur, lignes\_inventaire\_ouverture, taux\_factures\_achat, taux\_avoirs\_fournisseur), les autorisations avec leur affectation (autorisations\_affectations) et les événements avec leur transmission (evenements\_transmission\_pdp), les gardes refusant la suppression d'un document émis. Ce fichier garde ces cascades telles quelles ; aucune table nouvelle n'en porte.
+4. Suppression en cascade des lignes d'un brouillon. Tranché pour toutes les tables (RG-BD-07) : aucune clé n'est en cascade. Une action qui supprime un brouillon supprime ses lignes, puis le brouillon, dans la même transaction ; une action qui supprime une affectation supprime ses autorisations, puis l'affectation. Le schéma réel supprime en cascade les lignes avec leur document (lignes\_devis, lignes\_facture, lignes\_avoir, lignes\_achat, lignes\_avoir\_fournisseur, lignes\_inventaire\_ouverture, taux\_factures\_achat, taux\_avoirs\_fournisseur) et les événements avec leur transmission (evenements\_transmission\_pdp) : chaque module de la maquette retire « ; en cascade » des tables qu'il met en service, comme le module 1 pour autorisations\_affectations.
 
 ## Contrôle : `app:verifier-isolation`
 
@@ -7875,7 +8008,7 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | --- | --- | --- |
 | `societes` | RACINE | 4 |
 | `regimes_tva_societe` | SOCIETE | 3 |
-| `etablissements` | SOCIETE | 5 |
+| `etablissements` | SOCIETE | 6 |
 | `users` | SOCIETE | 2 |
 | `doubles_authentifications` | SOCIETE | 0 |
 | `codes_de_secours` | SOCIETE | 1 |
@@ -8072,7 +8205,7 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 
 ### Contrôles par table
 
-Pour chaque table d'un établissement, d'une société, d'un lien ou du cabinet : la clé de sa portée, puis chaque référence. Une table d'un établissement qui cite un compte refuse aussi un collaborateur d'un cabinet et un expert-comptable déclaré (décision du 7 décembre 2026), sauf la colonne qui inscrit leur lecture au journal des événements (S12).
+Pour chaque table d'un établissement, d'une société, d'un lien ou du cabinet : la clé de sa portée, puis chaque référence. Une table d'un établissement qui cite un compte refuse aussi un expert-comptable déclaré, compte de la société sans établissement (décision du 7 décembre 2026), sauf la colonne qui inscrit sa lecture au journal des événements (S12) ; un compte d'un cabinet n'est d'aucune société cliente, et le contrôle de la société le refuse dans les établissements d'un client, un membre du cabinet n'agissant que dans les établissements de son cabinet.
 
 #### `regimes_tva_societe`
 
@@ -8147,11 +8280,11 @@ select t.id from sirets_etablissements t join etablissements r on r.id = t.etabl
 -- Clé de sa portée
 select 'periodes_activite' where not exists (select 1 from pg_constraint c where c.conrelid = 'periodes_activite'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
 -- Compte cité
-select t.id from periodes_activite t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.ouverte_par where u.societe_id <> e.societe_id or u.role_societe in ('collaborateur', 'expert_comptable');
+select t.id from periodes_activite t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.ouverte_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from periodes_activite t join affectations a on a.user_id = t.ouverte_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 -- Compte cité
-select t.id from periodes_activite t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.fermee_par where u.societe_id <> e.societe_id or u.role_societe in ('collaborateur', 'expert_comptable');
+select t.id from periodes_activite t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.fermee_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from periodes_activite t join affectations a on a.user_id = t.fermee_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 ```
@@ -8445,9 +8578,9 @@ select 'clients' where not exists (select 1 from pg_constraint c where c.conreli
 -- Clé de sa portée
 select 'fournisseurs' where not exists (select 1 from pg_constraint c where c.conrelid = 'fournisseurs'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
 -- Compte cité
-select t.id from fournisseurs t join users u on u.id = t.cree_par where (u.societe_id <> t.societe_id or u.role_societe in ('collaborateur', 'expert_comptable'));
+select t.id from fournisseurs t join users u on u.id = t.cree_par where (u.societe_id <> t.societe_id or u.role_societe = 'expert_comptable');
 -- Compte cité
-select t.id from fournisseurs t join users u on u.id = t.modifie_par where (u.societe_id <> t.societe_id or u.role_societe in ('collaborateur', 'expert_comptable'));
+select t.id from fournisseurs t join users u on u.id = t.modifie_par where (u.societe_id <> t.societe_id or u.role_societe = 'expert_comptable');
 -- Établissement dans la société de la ligne
 select t.id from fournisseurs t join etablissements r on r.id = t.cree_dans_etablissement_id where r.societe_id <> t.societe_id;
 -- Établissement dans la société de la ligne
@@ -8480,7 +8613,7 @@ select 'services' where not exists (select 1 from pg_constraint c where c.conrel
 -- Clé de sa portée
 select 'consultations_vies' where not exists (select 1 from pg_constraint c where c.conrelid = 'consultations_vies'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
 -- Compte cité
-select t.id from consultations_vies t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.consultee_par where u.societe_id <> e.societe_id or u.role_societe in ('collaborateur', 'expert_comptable');
+select t.id from consultations_vies t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.consultee_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from consultations_vies t join affectations a on a.user_id = t.consultee_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 -- Référence entre lignes
@@ -8493,11 +8626,11 @@ select t.id from consultations_vies t join clients r on r.id = t.client_id where
 -- Clé de sa portée
 select 'postes_reconnus' where not exists (select 1 from pg_constraint c where c.conrelid = 'postes_reconnus'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
 -- Compte cité
-select t.id from postes_reconnus t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.reconnu_par where u.societe_id <> e.societe_id or u.role_societe in ('collaborateur', 'expert_comptable');
+select t.id from postes_reconnus t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.reconnu_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from postes_reconnus t join affectations a on a.user_id = t.reconnu_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 -- Compte cité
-select t.id from postes_reconnus t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.retire_par where u.societe_id <> e.societe_id or u.role_societe in ('collaborateur', 'expert_comptable');
+select t.id from postes_reconnus t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.retire_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from postes_reconnus t join affectations a on a.user_id = t.retire_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 ```
@@ -8508,7 +8641,7 @@ select t.id from postes_reconnus t join affectations a on a.user_id = t.retire_p
 -- Clé de sa portée
 select 'clotures_caisse' where not exists (select 1 from pg_constraint c where c.conrelid = 'clotures_caisse'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
 -- Compte cité
-select t.id from clotures_caisse t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.cree_par where u.societe_id <> e.societe_id or u.role_societe in ('collaborateur', 'expert_comptable');
+select t.id from clotures_caisse t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.cree_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from clotures_caisse t join affectations a on a.user_id = t.cree_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 ```
@@ -8519,11 +8652,11 @@ select t.id from clotures_caisse t join affectations a on a.user_id = t.cree_par
 -- Clé de sa portée
 select 'clotures_caisse_personnelles' where not exists (select 1 from pg_constraint c where c.conrelid = 'clotures_caisse_personnelles'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
 -- Compte cité
-select t.id from clotures_caisse_personnelles t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.vendeur_id where u.societe_id <> e.societe_id or u.role_societe in ('collaborateur', 'expert_comptable');
+select t.id from clotures_caisse_personnelles t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.vendeur_id where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from clotures_caisse_personnelles t join affectations a on a.user_id = t.vendeur_id and a.role is not null where a.etablissement_id <> t.etablissement_id;
 -- Compte cité
-select t.id from clotures_caisse_personnelles t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.fermee_par where u.societe_id <> e.societe_id or u.role_societe in ('collaborateur', 'expert_comptable');
+select t.id from clotures_caisse_personnelles t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.fermee_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from clotures_caisse_personnelles t join affectations a on a.user_id = t.fermee_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 ```
@@ -8609,7 +8742,7 @@ select t.id from lignes_devis t join services r on r.id = t.service_id where r.e
 -- Clé de sa portée
 select 'factures' where not exists (select 1 from pg_constraint c where c.conrelid = 'factures'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
 -- Compte cité
-select t.id from factures t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.cree_par where u.societe_id <> e.societe_id or u.role_societe in ('collaborateur', 'expert_comptable');
+select t.id from factures t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.cree_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from factures t join affectations a on a.user_id = t.cree_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 -- Référence entre lignes
@@ -8643,7 +8776,7 @@ select t.id from lignes_facture t join services r on r.id = t.service_id where r
 -- Clé de sa portée
 select 'preuves_operation' where not exists (select 1 from pg_constraint c where c.conrelid = 'preuves_operation'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
 -- Compte cité
-select t.id from preuves_operation t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.note_par where u.societe_id <> e.societe_id or u.role_societe in ('collaborateur', 'expert_comptable');
+select t.id from preuves_operation t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.note_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from preuves_operation t join affectations a on a.user_id = t.note_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 -- Référence entre lignes
@@ -8656,7 +8789,7 @@ select t.id from preuves_operation t join factures r on r.id = t.facture_id wher
 -- Clé de sa portée
 select 'bordereaux_detaxe' where not exists (select 1 from pg_constraint c where c.conrelid = 'bordereaux_detaxe'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
 -- Compte cité
-select t.id from bordereaux_detaxe t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.note_par where u.societe_id <> e.societe_id or u.role_societe in ('collaborateur', 'expert_comptable');
+select t.id from bordereaux_detaxe t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.note_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from bordereaux_detaxe t join affectations a on a.user_id = t.note_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 -- Référence entre lignes
@@ -8669,7 +8802,7 @@ select t.id from bordereaux_detaxe t join factures r on r.id = t.facture_id wher
 -- Clé de sa portée
 select 'visas_detaxe' where not exists (select 1 from pg_constraint c where c.conrelid = 'visas_detaxe'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
 -- Compte cité
-select t.id from visas_detaxe t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.note_par where u.societe_id <> e.societe_id or u.role_societe in ('collaborateur', 'expert_comptable');
+select t.id from visas_detaxe t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.note_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from visas_detaxe t join affectations a on a.user_id = t.note_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 -- Référence entre lignes
@@ -8682,7 +8815,7 @@ select t.id from visas_detaxe t join bordereaux_detaxe r on r.id = t.bordereau_d
 -- Clé de sa portée
 select 'recus_paiement' where not exists (select 1 from pg_constraint c where c.conrelid = 'recus_paiement'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
 -- Compte cité
-select t.id from recus_paiement t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.cree_par where u.societe_id <> e.societe_id or u.role_societe in ('collaborateur', 'expert_comptable');
+select t.id from recus_paiement t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.cree_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from recus_paiement t join affectations a on a.user_id = t.cree_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 -- Référence entre lignes
@@ -8695,7 +8828,7 @@ select t.id from recus_paiement t join clients r on r.id = t.client_id where r.e
 -- Clé de sa portée
 select 'paiements' where not exists (select 1 from pg_constraint c where c.conrelid = 'paiements'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
 -- Compte cité
-select t.id from paiements t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.cree_par where u.societe_id <> e.societe_id or u.role_societe in ('collaborateur', 'expert_comptable');
+select t.id from paiements t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.cree_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from paiements t join affectations a on a.user_id = t.cree_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 -- Référence entre lignes
@@ -8734,7 +8867,7 @@ select t.id from lignes_recu_paiement t join factures r on r.id = t.facture_id w
 -- Clé de sa portée
 select 'avoirs' where not exists (select 1 from pg_constraint c where c.conrelid = 'avoirs'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
 -- Compte cité
-select t.id from avoirs t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.cree_par where u.societe_id <> e.societe_id or u.role_societe in ('collaborateur', 'expert_comptable');
+select t.id from avoirs t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.cree_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from avoirs t join affectations a on a.user_id = t.cree_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 -- Référence entre lignes
@@ -8775,7 +8908,7 @@ select t.id from avoir_allocations t join paiements r on r.id = t.paiement_id wh
 -- Clé de sa portée
 select 'paniers_caisse' where not exists (select 1 from pg_constraint c where c.conrelid = 'paniers_caisse'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
 -- Compte cité
-select t.id from paniers_caisse t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.user_id where u.societe_id <> e.societe_id or u.role_societe in ('collaborateur', 'expert_comptable');
+select t.id from paniers_caisse t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.user_id where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from paniers_caisse t join affectations a on a.user_id = t.user_id and a.role is not null where a.etablissement_id <> t.etablissement_id;
 -- Référence entre lignes
@@ -8788,7 +8921,7 @@ select t.id from paniers_caisse t join clients r on r.id = t.client_id where r.e
 -- Clé de sa portée
 select 'envois_documents' where not exists (select 1 from pg_constraint c where c.conrelid = 'envois_documents'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
 -- Compte cité
-select t.id from envois_documents t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.envoye_par where u.societe_id <> e.societe_id or u.role_societe in ('collaborateur', 'expert_comptable');
+select t.id from envois_documents t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.envoye_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from envois_documents t join affectations a on a.user_id = t.envoye_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 ```
@@ -8826,7 +8959,7 @@ select t.enregistrement_fiscal_id from traces_evenements t join enregistrements_
 -- Clé de sa portée
 select 'actions_traitees' where not exists (select 1 from pg_constraint c where c.conrelid = 'actions_traitees'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
 -- Compte cité
-select t.id from actions_traitees t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.user_id where u.societe_id <> e.societe_id or u.role_societe in ('collaborateur', 'expert_comptable');
+select t.id from actions_traitees t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.user_id where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from actions_traitees t join affectations a on a.user_id = t.user_id and a.role is not null where a.etablissement_id <> t.etablissement_id;
 ```
@@ -8837,7 +8970,7 @@ select t.id from actions_traitees t join affectations a on a.user_id = t.user_id
 -- Clé de sa portée
 select 'liens_des_devis' where not exists (select 1 from pg_constraint c where c.conrelid = 'liens_des_devis'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
 -- Compte cité
-select t.id from liens_des_devis t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.retire_par where u.societe_id <> e.societe_id or u.role_societe in ('collaborateur', 'expert_comptable');
+select t.id from liens_des_devis t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.retire_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from liens_des_devis t join affectations a on a.user_id = t.retire_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 -- Référence entre lignes
@@ -8863,7 +8996,7 @@ select t.id from reponses_des_devis t join liens_des_devis r on r.id = t.lien_du
 -- Clé de sa portée
 select 'factures_achat' where not exists (select 1 from pg_constraint c where c.conrelid = 'factures_achat'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
 -- Compte cité
-select t.id from factures_achat t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.cree_par where u.societe_id <> e.societe_id or u.role_societe in ('collaborateur', 'expert_comptable');
+select t.id from factures_achat t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.cree_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from factures_achat t join affectations a on a.user_id = t.cree_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 -- Établissement dans la société de la ligne
@@ -8893,7 +9026,7 @@ select t.id from lignes_achat t join objets_rachetes r on r.id = t.objet_rachete
 -- Clé de sa portée
 select 'avoirs_fournisseur' where not exists (select 1 from pg_constraint c where c.conrelid = 'avoirs_fournisseur'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
 -- Compte cité
-select t.id from avoirs_fournisseur t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.cree_par where u.societe_id <> e.societe_id or u.role_societe in ('collaborateur', 'expert_comptable');
+select t.id from avoirs_fournisseur t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.cree_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from avoirs_fournisseur t join affectations a on a.user_id = t.cree_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 -- Référence entre lignes
@@ -8919,7 +9052,7 @@ select t.id from lignes_avoir_fournisseur t join produits r on r.id = t.produit_
 -- Clé de sa portée
 select 'taux_factures_achat' where not exists (select 1 from pg_constraint c where c.conrelid = 'taux_factures_achat'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
 -- Compte cité
-select t.id from taux_factures_achat t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.ecart_confirme_par where u.societe_id <> e.societe_id or u.role_societe in ('collaborateur', 'expert_comptable');
+select t.id from taux_factures_achat t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.ecart_confirme_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from taux_factures_achat t join affectations a on a.user_id = t.ecart_confirme_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 -- Référence entre lignes
@@ -8932,7 +9065,7 @@ select t.id from taux_factures_achat t join factures_achat r on r.id = t.facture
 -- Clé de sa portée
 select 'taux_avoirs_fournisseur' where not exists (select 1 from pg_constraint c where c.conrelid = 'taux_avoirs_fournisseur'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
 -- Compte cité
-select t.id from taux_avoirs_fournisseur t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.ecart_confirme_par where u.societe_id <> e.societe_id or u.role_societe in ('collaborateur', 'expert_comptable');
+select t.id from taux_avoirs_fournisseur t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.ecart_confirme_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from taux_avoirs_fournisseur t join affectations a on a.user_id = t.ecart_confirme_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 -- Référence entre lignes
@@ -8945,7 +9078,7 @@ select t.id from taux_avoirs_fournisseur t join avoirs_fournisseur r on r.id = t
 -- Clé de sa portée
 select 'pieces_fournisseur' where not exists (select 1 from pg_constraint c where c.conrelid = 'pieces_fournisseur'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
 -- Compte cité
-select t.id from pieces_fournisseur t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.ajoutee_par where u.societe_id <> e.societe_id or u.role_societe in ('collaborateur', 'expert_comptable');
+select t.id from pieces_fournisseur t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.ajoutee_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from pieces_fournisseur t join affectations a on a.user_id = t.ajoutee_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 -- Référence entre lignes
@@ -8960,11 +9093,11 @@ select t.id from pieces_fournisseur t join avoirs_fournisseur r on r.id = t.avoi
 -- Clé de sa portée
 select 'inventaires_ouverture' where not exists (select 1 from pg_constraint c where c.conrelid = 'inventaires_ouverture'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
 -- Compte cité
-select t.id from inventaires_ouverture t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.cree_par where u.societe_id <> e.societe_id or u.role_societe in ('collaborateur', 'expert_comptable');
+select t.id from inventaires_ouverture t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.cree_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from inventaires_ouverture t join affectations a on a.user_id = t.cree_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 -- Compte cité
-select t.id from inventaires_ouverture t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.valide_par where u.societe_id <> e.societe_id or u.role_societe in ('collaborateur', 'expert_comptable');
+select t.id from inventaires_ouverture t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.valide_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from inventaires_ouverture t join affectations a on a.user_id = t.valide_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 ```
@@ -8986,7 +9119,7 @@ select t.id from lignes_inventaire_ouverture t join produits r on r.id = t.produ
 -- Clé de sa portée
 select 'mouvements_stock' where not exists (select 1 from pg_constraint c where c.conrelid = 'mouvements_stock'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
 -- Compte cité
-select t.id from mouvements_stock t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.cree_par where u.societe_id <> e.societe_id or u.role_societe in ('collaborateur', 'expert_comptable');
+select t.id from mouvements_stock t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.cree_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from mouvements_stock t join affectations a on a.user_id = t.cree_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 -- Référence entre lignes
@@ -9027,11 +9160,11 @@ select t.id from livres_police t join etablissements r on r.id = t.etablissement
 -- Référence entre lignes
 select t.id from livres_police t join declarations_prealables r on r.id = t.declaration_id where r.societe_id <> t.societe_id;
 -- Compte cité
-select t.id from livres_police t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.ouvert_par where u.societe_id <> e.societe_id or u.role_societe in ('collaborateur', 'expert_comptable');
+select t.id from livres_police t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.ouvert_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from livres_police t join affectations a on a.user_id = t.ouvert_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 -- Compte cité
-select t.id from livres_police t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.clos_par where u.societe_id <> e.societe_id or u.role_societe in ('collaborateur', 'expert_comptable');
+select t.id from livres_police t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.clos_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from livres_police t join affectations a on a.user_id = t.clos_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 ```
@@ -9050,7 +9183,7 @@ select t.id from rachats t join fournisseurs r on r.id = t.fournisseur_id where 
 -- Référence entre lignes
 select t.id from rachats t join lignes_achat r on r.id = t.ligne_achat_id where r.etablissement_id <> t.etablissement_id;
 -- Compte cité
-select t.id from rachats t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.inscrit_par where u.societe_id <> e.societe_id or u.role_societe in ('collaborateur', 'expert_comptable');
+select t.id from rachats t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.inscrit_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from rachats t join affectations a on a.user_id = t.inscrit_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 ```
@@ -9074,7 +9207,7 @@ select t.id from mentions_rachat t join rachats r on r.id = t.rachat_id where r.
 -- Référence entre lignes
 select t.id from mentions_rachat t join objets_rachetes r on r.id = t.objet_rachete_id where r.etablissement_id <> t.etablissement_id;
 -- Compte cité
-select t.id from mentions_rachat t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.ecrite_par where u.societe_id <> e.societe_id or u.role_societe in ('collaborateur', 'expert_comptable');
+select t.id from mentions_rachat t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.ecrite_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from mentions_rachat t join affectations a on a.user_id = t.ecrite_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 ```
@@ -9089,7 +9222,7 @@ select t.id from pieces_rachat t join rachats r on r.id = t.rachat_id where r.et
 -- Référence entre lignes
 select t.id from pieces_rachat t join mentions_rachat r on r.id = t.mention_id where r.etablissement_id <> t.etablissement_id;
 -- Compte cité
-select t.id from pieces_rachat t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.ajoutee_par where u.societe_id <> e.societe_id or u.role_societe in ('collaborateur', 'expert_comptable');
+select t.id from pieces_rachat t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.ajoutee_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from pieces_rachat t join affectations a on a.user_id = t.ajoutee_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 ```
@@ -9102,7 +9235,7 @@ select 'presentations_livre' where not exists (select 1 from pg_constraint c whe
 -- Référence entre lignes
 select t.id from presentations_livre t join livres_police r on r.id = t.livre_id where r.etablissement_id <> t.etablissement_id;
 -- Compte cité
-select t.id from presentations_livre t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.presente_par where u.societe_id <> e.societe_id or u.role_societe in ('collaborateur', 'expert_comptable');
+select t.id from presentations_livre t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.presente_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from presentations_livre t join affectations a on a.user_id = t.presente_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 ```
@@ -10252,8 +10385,6 @@ select t.id from ecritures t where t.statut = 'validee' and t.numero > 1 and not
 select t.id from suivis_pieces_cabinet t join liens_cabinet l on l.id = t.lien_id where not (l.tous_les_etablissements or exists (select 1 from etablissements_cabinet o where o.lien_id = t.lien_id and o.etablissement_id = t.etablissement_id));
 -- dossiers_cabinet : le lien du dossier est un lien de ce cabinet
 select t.id from dossiers_cabinet t join liens_cabinet l on l.id = t.lien_id where l.cabinet_id <> t.societe_id;
--- etablissements : un cabinet n'a aucun établissement
-select e.id from etablissements e join societes s on s.id = e.societe_id where s.type_activite = 'cabinet';
 ```
 
 ### Clés composées

@@ -1,0 +1,801 @@
+"""Schéma de la base de la maquette, tiré de `cahier/2-base-de-donnees.md` (plan de la base dans le navigateur, 1.3).
+
+    python3 maquette/outils/generer_schema.py cahier/2-base-de-donnees.md maquette/demo/base/schema.js
+
+Le script lit chaque table des parties 1 à 17 de `cahier/2`, hors les tables techniques de la partie 17
+(sauf `password_reset_tokens`) et les tables supprimées, et écrit `base/schema.js`. Toute ligne d'une table
+qu'il ne sait pas classer l'arrête, avec son numéro : il ne saute jamais une ligne.
+
+`build.py` l'importe pour le contrôle C1 : le schéma regénéré en mémoire doit être, octet pour octet,
+celui du dépôt.
+"""
+
+import hashlib
+import json
+import pathlib
+import re
+import sys
+
+MESSAGE_C1 = "le schéma de la maquette n'est plus celui de `cahier/2` : relancer `generer_schema.py` et relire le diff"
+
+PARTIE_DES_TABLES_TECHNIQUES = 17
+PARTIE_DES_TABLES_SUPPRIMEES = 18
+TABLES_TECHNIQUES_GARDEES = ('password_reset_tokens',)
+
+NIVEAUX = {
+    'Racine': ('racine', 'RACINE'),
+    'Société': ('societe', 'SOCIETE'),
+    'Établissement': ('etablissement', 'ETABLISSEMENT'),
+    'Lien (société cliente)': ('lien', 'SOCIETE'),
+    'Lien et établissement (société cliente)': ('lien_etablissement', 'SOCIETE'),
+    'Cabinet (société du cabinet)': ('cabinet', 'SOCIETE'),
+    'Dérivée': ('derivee', 'DERIVEE'),
+    'Site (globale)': ('site', 'GLOBALE'),
+    'Technique': ('technique', 'TECHNIQUE'),
+}
+
+METADONNEES = ('Ancien nom', 'Niveau', 'Modèle et scope', 'État', 'Étude', 'Source', 'Rôle')
+LISTES = ('Unicités', 'Clés étrangères', 'Contraintes', 'Déclencheurs')
+LISTES_VIDES = {
+    'Unicités': ('aucune', 'aucune autre que la clé primaire'),
+    'Clés étrangères': ('aucune',),
+    'Contraintes': ('aucune',),
+    'Déclencheurs': ('aucun',),
+}
+TITRE_PHRASES = 'Ce que font ses déclencheurs'
+TITRE_LIGNES = 'Lignes'
+TITRES_RESERVES = METADONNEES + LISTES + (TITRE_PHRASES, TITRE_LIGNES, 'Colonnes')
+
+ENTETE_COLONNES = '| Colonne | Type | Nul | Défaut | Rôle |'
+SEPARATEUR_COLONNES = '| --- | --- | --- | --- | --- |'
+LIGNE_SANS_COLONNES = 'Colonnes : aucune ; la table disparaît avec sa migration de création, sans reprise.'
+
+TYPES_SIMPLES = ('bigint', 'integer', 'smallint', 'boolean', 'date', 'timestamptz', 'text', 'json', 'jsonb', 'uuid')
+BORNES_ENTIERS = {
+    'smallint': (-32768, 32767),
+    'integer': (-2147483648, 2147483647),
+    'bigint': (-9007199254740991, 9007199254740991),
+}
+
+SUFFIXE_CASCADE = ' ; en cascade'
+SUFFIXE_COMPTE_DU_CABINET = ' ; ou un compte du cabinet lié, vérifié par « Comptes cités »'
+TABLE_DU_SUFFIXE_COMPTE_DU_CABINET = 'remboursements_credit_tva'
+
+MOTS_DES_PREDICATS = ('AND', 'OR', 'NOT', 'IS', 'NULL', 'IN', 'BETWEEN', 'DISTINCT', 'FROM', 'TRUE', 'FALSE')
+FONCTIONS_DES_PREDICATS = ('num_nonnulls', 'jsonb_typeof', 'substr')
+JETON_DE_PREDICAT = re.compile(
+    r"\s*(?:(?P<chaine>'(?:[^']|'')*')|(?P<entier>[0-9]+)|(?P<mot>[A-Za-z_][A-Za-z0-9_]*)"
+    r"|(?P<operateur><>|<=|>=|=|<|>|~|\+|-|\(|\)|,))"
+)
+
+FAMILLES_DE_DECLENCHEURS = (
+    ('ajoutSeul', r'{t}_ajout_seul_(?:delete|update|truncate)'),
+    ('sansSuppression', r'{t}_sans_suppression_(?:delete|truncate)'),
+    ('figee', r'{t}_[a-z0-9_]+_(?:figee|fige|figes|figees)'),
+    ('effacementApresExpiration', r'{t}_effacement_apres_expiration_(?:delete|update|truncate)'),
+    ('suppressionApresConservation', r'{t}_suppression_apres_conservation_(?:delete|truncate)'),
+    ('gardeDocumentsEmis', r'garde_documents_emis_{t}'),
+    ('gardeVente', r'garde_vente_{t}'),
+    ('gardeRegimeTva', r'garde_regime_tva_{t}'),
+)
+
+NOM = r'[a-z][a-z0-9_]*'
+
+
+class ErreurDeLecture(Exception):
+    """Une ligne de `cahier/2` que le script ne sait pas classer, ou une règle de structure violée."""
+
+    def __init__(self, numero, message):
+        super().__init__(f'cahier/2, ligne {numero} : {message}')
+        self.numero = numero
+
+
+def famille_du_declencheur(table, nom):
+    """Rend le nom de la famille du déclencheur (plan, 1.5), ou None pour un déclencheur nommé."""
+    for famille, motif in FAMILLES_DE_DECLENCHEURS:
+        if re.fullmatch(motif.format(t=re.escape(table)), nom):
+            return famille
+    return None
+
+
+def _cellules(ligne):
+    if not (ligne.startswith('| ') and ligne.endswith(' |')):
+        return None
+    return [cellule.strip() for cellule in ligne[2:-2].split(' | ')]
+
+
+def _code(texte):
+    """Rend le texte d'une cellule `entre accents graves`, ou None."""
+    m = re.fullmatch(r'`([^`]+)`', texte)
+    return m.group(1) if m else None
+
+
+def _lire_type(numero, texte):
+    if texte == 'bigint identité':
+        return {'type': 'identite'}
+    m = re.fullmatch(r'(varchar|char)\(([1-9][0-9]*)\)', texte)
+    if m:
+        return {'type': m.group(1), 'longueur': int(m.group(2))}
+    if texte in TYPES_SIMPLES:
+        return {'type': texte}
+    raise ErreurDeLecture(numero, f'type inconnu « {texte} »')
+
+
+def _type_de_base(colonne):
+    return 'bigint' if colonne['type'] == 'identite' else colonne['type']
+
+
+def _lire_valeur(numero, colonne, texte, quoi):
+    """Lit un défaut ou une valeur d'une ligne de référentiel selon le type de sa colonne ; « — » vaut NULL."""
+    if texte in ('—', ''):
+        return None
+    sorte = colonne['type']
+    if sorte == 'boolean':
+        if texte not in ('true', 'false'):
+            raise ErreurDeLecture(numero, f'{quoi} « {texte} » : un booléen s\'écrit true ou false')
+        return texte == 'true'
+    if sorte in BORNES_ENTIERS:
+        if not re.fullmatch(r'-?[0-9]+', texte):
+            raise ErreurDeLecture(numero, f'{quoi} « {texte} » : un entier est attendu')
+        valeur = int(texte)
+        minimum, maximum = BORNES_ENTIERS[sorte]
+        if not minimum <= valeur <= maximum:
+            raise ErreurDeLecture(numero, f'{quoi} « {texte} » hors des bornes du type {sorte}')
+        return valeur
+    if sorte in ('json', 'jsonb'):
+        try:
+            valeur = json.loads(texte)
+        except ValueError:
+            raise ErreurDeLecture(numero, f'{quoi} « {texte} » : texte JSON illisible') from None
+        if not isinstance(valeur, (list, dict)):
+            raise ErreurDeLecture(numero, f'{quoi} « {texte} » : un tableau ou un objet JSON est attendu')
+        return valeur
+    if sorte in ('varchar', 'char', 'text'):
+        valeur = _code(texte)
+        if valeur is None:
+            m = re.fullmatch(r"'((?:[^']|'')*)'", texte)
+            valeur = m.group(1).replace("''", "'") if m else texte
+        if 'longueur' in colonne and len(valeur) > colonne['longueur']:
+            raise ErreurDeLecture(numero, f'{quoi} « {valeur} » plus long que {colonne["longueur"]} caractères')
+        return valeur
+    raise ErreurDeLecture(numero, f'{quoi} « {texte} » : le type {sorte} ne prend pas de valeur écrite ici')
+
+
+def _lire_liste_de_colonnes(numero, texte, colonnes, expressions_permises):
+    """Lit « a, b, md5(c) » ; chaque nom doit être une colonne de la table."""
+    resultat = []
+    for morceau in [m.strip() for m in texte.split(',')]:
+        m = re.fullmatch(r'md5\((' + NOM + r')\)', morceau)
+        if m and expressions_permises:
+            nom = m.group(1)
+            element = {'expression': 'md5', 'colonne': nom}
+        elif re.fullmatch(NOM, morceau):
+            nom = morceau
+            element = nom
+        else:
+            raise ErreurDeLecture(numero, f'« {morceau} » n\'est ni une colonne ni md5(colonne)')
+        if nom not in colonnes:
+            raise ErreurDeLecture(numero, f'colonne inconnue « {nom} »')
+        resultat.append(element)
+    return resultat
+
+
+def verifier_predicat(numero, texte, colonnes):
+    """Liste blanche de la grammaire fermée des prédicats (plan, 1.4) : tout autre mot, opérateur ou fonction arrête le script.
+
+    Le module 1b remplace cette liste par la compilation du prédicat par `SqlPredicat.compiler` dans Node.
+    """
+    jetons = []
+    position = 0
+    while position < len(texte):
+        if texte[position:].strip() == '':
+            break
+        m = JETON_DE_PREDICAT.match(texte, position)
+        if not m or m.end() == position:
+            raise ErreurDeLecture(numero, f'prédicat hors de la grammaire, à « {texte[position:].strip()} »')
+        position = m.end()
+        if m.group('chaine') is not None:
+            jetons.append(('chaine', m.group('chaine')))
+        elif m.group('entier') is not None:
+            jetons.append(('entier', m.group('entier')))
+        elif m.group('mot') is not None:
+            jetons.append(('mot', m.group('mot')))
+        else:
+            jetons.append(('operateur', m.group('operateur')))
+    profondeur = 0
+    for rang, (sorte, valeur) in enumerate(jetons):
+        suivant = jetons[rang + 1] if rang + 1 < len(jetons) else (None, None)
+        if sorte == 'mot':
+            if valeur in MOTS_DES_PREDICATS:
+                if valeur == 'IS':
+                    reste = [v for _, v in jetons[rang + 1:rang + 4]]
+                    if not (reste[:1] == ['NULL'] or reste[:2] == ['NOT', 'NULL'] or reste[:2] == ['DISTINCT', 'FROM']
+                            or reste[:3] == ['NOT', 'DISTINCT', 'FROM']):
+                        raise ErreurDeLecture(numero, f'« IS » suivi de « {" ".join(reste)} » hors de la grammaire')
+            elif valeur in FONCTIONS_DES_PREDICATS:
+                if suivant != ('operateur', '('):
+                    raise ErreurDeLecture(numero, f'la fonction {valeur} doit être suivie de ses arguments')
+            elif valeur not in colonnes:
+                raise ErreurDeLecture(numero, f'« {valeur} » n\'est ni un mot de la grammaire ni une colonne de la table')
+        elif sorte == 'operateur':
+            if valeur == '(':
+                profondeur += 1
+            elif valeur == ')':
+                profondeur -= 1
+                if profondeur < 0:
+                    raise ErreurDeLecture(numero, 'parenthèse fermante sans ouvrante dans le prédicat')
+    if profondeur != 0:
+        raise ErreurDeLecture(numero, 'parenthèses déséquilibrées dans le prédicat')
+    if not jetons:
+        raise ErreurDeLecture(numero, 'prédicat vide')
+
+
+class _Table:
+    def __init__(self, nom, partie, numero):
+        self.nom = nom
+        self.partie = partie
+        self.numero = numero
+        self.lignes_du_texte = []
+        self.metadonnees = {}
+        self.niveau = None
+        self.etat = None
+        self.supprimee = False
+        self.colonnes = {}
+        self.cle_primaire_des_roles = []
+        self.cle_primaire_listee = None
+        self.unicites = []
+        self.cles = []
+        self.notes = []
+        self.controles = []
+        self.declencheurs = []
+        self.phrases = {}
+        self.titre_phrases_vu = False
+        self.entete_lignes = None
+        self.lignes = []
+
+
+def _lire_metadonnee(table, numero, titre, valeur):
+    if titre in table.metadonnees:
+        raise ErreurDeLecture(numero, f'« {titre} » écrit deux fois')
+    table.metadonnees[titre] = valeur
+    if titre == 'Niveau':
+        m = re.fullmatch(r'(.+) · portée `([A-Z]+)`', valeur)
+        if not m or m.group(1) not in NIVEAUX:
+            raise ErreurDeLecture(numero, f'niveau inconnu « {valeur} »')
+        niveau, portee = NIVEAUX[m.group(1)]
+        if m.group(2) != portee:
+            raise ErreurDeLecture(numero, f'la portée du niveau « {m.group(1)} » est `{portee}`, pas `{m.group(2)}`')
+        table.niveau = niveau
+    if titre == 'État':
+        m = re.fullmatch(r'(existe|nouvelle|à changer|supprimée)(?: : .+)?', valeur)
+        if not m:
+            raise ErreurDeLecture(numero, f'état inconnu « {valeur} »')
+        table.etat = m.group(1)
+        table.supprimee = m.group(1) == 'supprimée'
+
+
+def _lire_colonne(table, numero, ligne):
+    cellules = _cellules(ligne)
+    if cellules is None or len(cellules) != 5:
+        raise ErreurDeLecture(numero, 'une ligne du tableau des colonnes a cinq cases : colonne, type, nul, défaut, rôle')
+    nom = _code(cellules[0])
+    if nom is None or not re.fullmatch(NOM, nom):
+        raise ErreurDeLecture(numero, f'nom de colonne illisible « {cellules[0]} »')
+    if nom in table.colonnes:
+        raise ErreurDeLecture(numero, f'colonne « {nom} » écrite deux fois')
+    colonne = _lire_type(numero, cellules[1])
+    if cellules[2] not in ('non', 'oui'):
+        raise ErreurDeLecture(numero, f'« Nul » vaut non ou oui, pas « {cellules[2]} »')
+    colonne['nul'] = cellules[2] == 'oui'
+    if colonne['type'] == 'identite':
+        if colonne['nul']:
+            raise ErreurDeLecture(numero, 'une colonne identité n\'est jamais nulle')
+        if cellules[3] not in ('—', ''):
+            raise ErreurDeLecture(numero, 'une colonne identité n\'a pas de défaut')
+        colonne['defaut'] = None
+    else:
+        colonne['defaut'] = _lire_valeur(numero, colonne, cellules[3], 'défaut')
+    if cellules[4].startswith('clé primaire'):
+        table.cle_primaire_des_roles.append(nom)
+    table.colonnes[nom] = colonne
+
+
+def _lire_unicite(table, numero, texte):
+    m = re.fullmatch(r'clé primaire \(([^()]+)\)', texte)
+    if m:
+        if table.cle_primaire_listee is not None:
+            raise ErreurDeLecture(numero, 'clé primaire écrite deux fois')
+        table.cle_primaire_listee = _lire_liste_de_colonnes(numero, m.group(1), table.colonnes, False)
+        return
+    m = re.fullmatch(r'(?:(' + NOM + r') : )?\(((?:[^()]|\([a-z0-9_]+\))+)\)(.*)', texte)
+    if not m:
+        raise ErreurDeLecture(numero, f'unicité illisible « {texte} »')
+    nom, colonnes, reste = m.group(1), m.group(2), m.group(3)
+    liste = _lire_liste_de_colonnes(numero, colonnes, table.colonnes, True)
+    unicite = {'nom': None, 'colonnes': liste, 'ou': None}
+    if reste.startswith(' où '):
+        if nom is None:
+            raise ErreurDeLecture(numero, 'une unicité partielle porte un nom')
+        unicite['ou'] = reste[len(' où '):]
+        verifier_predicat(numero, unicite['ou'], table.colonnes)
+    elif reste == ' NULLS NOT DISTINCT':
+        unicite['nuls_distincts'] = False
+    elif reste != '':
+        raise ErreurDeLecture(numero, f'suite d\'unicité inconnue « {reste.strip()} »')
+    if nom is None:
+        if any(isinstance(c, dict) for c in liste):
+            raise ErreurDeLecture(numero, 'une unicité sur une expression porte un nom')
+        nom = f'{table.nom}_{"_".join(liste)}_unique'
+    unicite['nom'] = nom
+    table.unicites.append(unicite)
+
+
+def _lire_cle(table, numero, texte):
+    suppression = None
+    note = None
+    if texte.endswith(SUFFIXE_CASCADE):
+        texte = texte[:-len(SUFFIXE_CASCADE)]
+        suppression = 'cascade'
+    elif texte.endswith(SUFFIXE_COMPTE_DU_CABINET):
+        if table.nom != TABLE_DU_SUFFIXE_COMPTE_DU_CABINET:
+            raise ErreurDeLecture(numero, 'le suffixe « ou un compte du cabinet lié » n\'est connu que dans remboursements_credit_tva')
+        texte = texte[:-len(SUFFIXE_COMPTE_DU_CABINET)]
+        note = SUFFIXE_COMPTE_DU_CABINET[len(' ; '):]
+    m = re.fullmatch(r'(?:(' + NOM + r')|\(([a-z0-9_, ]+)\)) → (' + NOM + r') \(([a-z0-9_, ]+)\)', texte)
+    if not m:
+        raise ErreurDeLecture(numero, f'clé étrangère illisible « {texte} »')
+    sources = [m.group(1)] if m.group(1) else _lire_liste_de_colonnes(numero, m.group(2), table.colonnes, False)
+    if sources[0] not in table.colonnes:
+        raise ErreurDeLecture(numero, f'colonne inconnue « {sources[0]} »')
+    vers = [c.strip() for c in m.group(4).split(',')]
+    if len(vers) != len(sources):
+        raise ErreurDeLecture(numero, 'une clé étrangère vise autant de colonnes qu\'elle en part')
+    cle = {'nom': f'{table.nom}_{"_".join(sources)}_foreign', 'colonnes': sources, 'table': m.group(3), 'vers': vers}
+    if suppression:
+        cle['suppression'] = suppression
+    if note is not None:
+        cle['raison'] = note
+        table.notes.append(cle)
+    else:
+        table.cles.append(cle)
+
+
+def _lire_controle(table, numero, texte):
+    m = re.fullmatch(r'`(' + NOM + r')` : `(.+)`', texte)
+    if not m:
+        raise ErreurDeLecture(numero, f'contrainte illisible « {texte} »')
+    verifier_predicat(numero, m.group(2), table.colonnes)
+    table.controles.append({'nom': m.group(1), 'sql': m.group(2)})
+
+
+def _lire_declencheur(table, numero, texte):
+    m = re.fullmatch(r'`(' + NOM + r')`', texte)
+    if not m:
+        raise ErreurDeLecture(numero, f'déclencheur illisible « {texte} »')
+    if m.group(1) in table.declencheurs:
+        raise ErreurDeLecture(numero, f'déclencheur « {m.group(1)} » écrit deux fois')
+    table.declencheurs.append(m.group(1))
+
+
+def _lire_phrase(table, numero, texte):
+    m = re.fullmatch(r'`(' + NOM + r')` : (.+)', texte)
+    if not m:
+        raise ErreurDeLecture(numero, f'phrase de déclencheur illisible « {texte} » (« `nom` : phrase »)')
+    nom = m.group(1)
+    if nom not in table.declencheurs:
+        raise ErreurDeLecture(numero, f'« {nom} » n\'est pas un déclencheur de la table')
+    if nom in table.phrases:
+        raise ErreurDeLecture(numero, f'deux phrases pour « {nom} »')
+    table.phrases[nom] = m.group(2)
+
+
+def _lire_ligne_de_referentiel(table, numero, ligne):
+    cellules = _cellules(ligne)
+    if table.entete_lignes is None:
+        if cellules is None:
+            raise ErreurDeLecture(numero, 'le tableau des lignes commence par l\'en-tête de ses colonnes')
+        noms = [_code(c) for c in cellules]
+        if noms != list(table.colonnes):
+            raise ErreurDeLecture(numero, 'l\'en-tête des lignes nomme toutes les colonnes de la table, dans leur ordre')
+        table.entete_lignes = noms
+        return 'separateur'
+    if cellules is None or len(cellules) != len(table.entete_lignes):
+        raise ErreurDeLecture(numero, f'une ligne du référentiel a {len(table.entete_lignes)} cases')
+    valeurs = {}
+    for nom, cellule in zip(table.entete_lignes, cellules):
+        colonne = table.colonnes[nom]
+        valeur = _lire_valeur(numero, colonne, cellule, f'valeur de « {nom} »')
+        if valeur is None and not colonne['nul']:
+            raise ErreurDeLecture(numero, f'« {nom} » n\'est jamais nul')
+        valeurs[nom] = valeur
+    table.lignes.append((numero, valeurs))
+    return 'lignes'
+
+
+def _lire_table(table, lignes):
+    """Lit le bloc d'une table, ligne par ligne, dans l'ordre fixe de `cahier/2`."""
+    etape = 'metadonnees'
+    liste = None
+    listes_vues = []
+    for numero, ligne in lignes:
+        if etape == 'metadonnees':
+            if ligne == '':
+                continue
+            m = re.fullmatch(r'- ([^:]+?) : (.+)', ligne)
+            if m and m.group(1) in METADONNEES:
+                _lire_metadonnee(table, numero, m.group(1), m.group(2))
+                continue
+            if ligne == ENTETE_COLONNES:
+                etape = 'separateur_colonnes'
+                continue
+            if ligne == LIGNE_SANS_COLONNES:
+                if not table.supprimee:
+                    raise ErreurDeLecture(numero, 'seule une table supprimée n\'a aucune colonne')
+                etape = 'fin'
+                continue
+            raise ErreurDeLecture(numero, f'ligne inattendue avant le tableau des colonnes : « {ligne} »')
+        if etape == 'separateur_colonnes':
+            if ligne != SEPARATEUR_COLONNES:
+                raise ErreurDeLecture(numero, 'l\'en-tête des colonnes est suivi de « | --- | --- | --- | --- | --- | »')
+            etape = 'colonnes'
+            continue
+        if etape == 'colonnes':
+            if ligne == '':
+                if not table.colonnes:
+                    raise ErreurDeLecture(numero, 'tableau des colonnes vide')
+                etape = 'listes'
+                continue
+            _lire_colonne(table, numero, ligne)
+            continue
+        if etape in ('separateur_lignes', 'lignes', 'avant_lignes'):
+            if etape == 'avant_lignes':
+                if ligne != '':
+                    raise ErreurDeLecture(numero, '« - Lignes : » est suivi d\'une ligne vide, puis du tableau des lignes')
+                etape = 'lignes'
+                continue
+            if etape == 'separateur_lignes':
+                if ligne != '| ' + ' | '.join(['---'] * len(table.entete_lignes)) + ' |':
+                    raise ErreurDeLecture(numero, 'l\'en-tête des lignes est suivi de sa ligne de séparation')
+                etape = 'lignes'
+                continue
+            if ligne == '':
+                if not table.lignes:
+                    raise ErreurDeLecture(numero, 'tableau des lignes vide')
+                etape = 'listes'
+                liste = None
+                continue
+            etape = 'separateur_lignes' if _lire_ligne_de_referentiel(table, numero, ligne) == 'separateur' else 'lignes'
+            continue
+        if etape == 'fin':
+            if ligne != '':
+                raise ErreurDeLecture(numero, f'ligne inattendue après « Colonnes : aucune » : « {ligne} »')
+            continue
+        # étape « listes » : les quatre listes dans leur ordre, puis les phrases, les lignes et les notes.
+        if ligne == '':
+            continue
+        if ligne.startswith('  - '):
+            texte = ligne[4:]
+            if liste == 'Unicités':
+                _lire_unicite(table, numero, texte)
+            elif liste == 'Clés étrangères':
+                _lire_cle(table, numero, texte)
+            elif liste == 'Contraintes':
+                _lire_controle(table, numero, texte)
+            elif liste == 'Déclencheurs':
+                _lire_declencheur(table, numero, texte)
+            elif liste == TITRE_PHRASES:
+                _lire_phrase(table, numero, texte)
+            else:
+                raise ErreurDeLecture(numero, 'élément de liste hors de toute liste')
+            continue
+        m = re.fullmatch(r'- ([^:]+?) :(?: (.*))?', ligne.rstrip(' '))
+        titre = m.group(1) if m else None
+        if titre in LISTES:
+            attendue = LISTES[len(listes_vues)] if len(listes_vues) < len(LISTES) else None
+            if titre != attendue:
+                raise ErreurDeLecture(numero, f'« - {titre} : » attendu à sa place : {", ".join(LISTES)}, une fois chacune')
+            listes_vues.append(titre)
+            reste = (m.group(2) or '').strip()
+            if reste == '':
+                liste = titre
+            elif reste in LISTES_VIDES[titre]:
+                liste = None
+            else:
+                raise ErreurDeLecture(numero, f'« - {titre} : » est suivi de ses éléments ou de « {LISTES_VIDES[titre][0]} »')
+            continue
+        if len(listes_vues) < len(LISTES):
+            raise ErreurDeLecture(numero, f'ligne inattendue avant la fin des quatre listes : « {ligne} »')
+        if titre == TITRE_PHRASES and (m.group(2) or '').strip() == '':
+            if table.titre_phrases_vu:
+                raise ErreurDeLecture(numero, f'« - {TITRE_PHRASES} : » écrit deux fois')
+            table.titre_phrases_vu = True
+            liste = TITRE_PHRASES
+            continue
+        if titre == TITRE_LIGNES and (m.group(2) or '').strip() == '':
+            if table.entete_lignes is not None or table.lignes:
+                raise ErreurDeLecture(numero, f'« - {TITRE_LIGNES} : » écrit deux fois')
+            etape = 'avant_lignes'
+            liste = None
+            continue
+        if titre in TITRES_RESERVES:
+            raise ErreurDeLecture(numero, f'« - {titre} : » n\'est pas à sa place')
+        if ligne.startswith('- '):
+            liste = None
+            continue
+        raise ErreurDeLecture(numero, f'ligne inattendue : « {ligne} »')
+    if etape in ('metadonnees', 'separateur_colonnes'):
+        raise ErreurDeLecture(table.numero, f'la table {table.nom} n\'a pas de tableau des colonnes')
+    if etape in ('avant_lignes', 'separateur_lignes') or (etape == 'lignes' and not table.lignes):
+        raise ErreurDeLecture(table.numero, f'la table {table.nom} a « - Lignes : » sans tableau des lignes')
+    if etape != 'fin' and len(listes_vues) != len(LISTES):
+        raise ErreurDeLecture(table.numero, f'la table {table.nom} n\'a pas ses quatre listes : {", ".join(LISTES)}')
+    for titre in ('Niveau', 'État'):
+        if titre not in table.metadonnees:
+            raise ErreurDeLecture(table.numero, f'la table {table.nom} n\'a pas de ligne « - {titre} : »')
+    if table.titre_phrases_vu:
+        sans_phrase = [n for n in table.declencheurs if famille_du_declencheur(table.nom, n) is None and n not in table.phrases]
+        if sans_phrase:
+            raise ErreurDeLecture(table.numero, f'déclencheur nommé sans phrase dans {table.nom} : {", ".join(sans_phrase)}')
+    if etape != 'fin':
+        _fixer_cle_primaire(table)
+
+
+def _fixer_cle_primaire(table):
+    identites = [n for n, c in table.colonnes.items() if c['type'] == 'identite']
+    if table.cle_primaire_listee is not None:
+        cle = table.cle_primaire_listee
+        if table.cle_primaire_des_roles and table.cle_primaire_des_roles != cle:
+            raise ErreurDeLecture(table.numero, f'{table.nom} : la clé primaire listée et les rôles « clé primaire » diffèrent')
+    elif table.cle_primaire_des_roles:
+        cle = table.cle_primaire_des_roles
+    else:
+        raise ErreurDeLecture(table.numero, f'{table.nom} n\'a pas de clé primaire')
+    if identites and identites != cle:
+        raise ErreurDeLecture(table.numero, f'{table.nom} : la colonne identité est sa clé primaire')
+    for nom in cle:
+        if table.colonnes[nom]['nul']:
+            raise ErreurDeLecture(table.numero, f'{table.nom} : la colonne « {nom} » de la clé primaire n\'est jamais nulle')
+    table.unicites.insert(0, {'nom': f'{table.nom}_pkey', 'colonnes': list(cle), 'ou': None})
+    vus = set()
+    for unicite in table.unicites:
+        if unicite['nom'] in vus:
+            raise ErreurDeLecture(table.numero, f'{table.nom} : unicité « {unicite["nom"]} » écrite deux fois')
+        vus.add(unicite['nom'])
+    lignes_vues = set()
+    for numero, valeurs in table.lignes:
+        valeur_de_la_cle = tuple(valeurs[n] for n in cle)
+        if valeur_de_la_cle in lignes_vues:
+            raise ErreurDeLecture(numero, f'{table.nom} : ligne en double pour la clé primaire {valeur_de_la_cle}')
+        lignes_vues.add(valeur_de_la_cle)
+
+
+def lire(texte):
+    """Lit `cahier/2` et rend un dictionnaire : tables générées (dans l'ordre du fichier), comptes et empreinte."""
+    lignes = texte.split('\n')
+    partie = None
+    blocs = []
+    courant = None
+    lues = 0
+    hors_partie_18 = 0
+    for numero, ligne in enumerate(lignes, 1):
+        if ligne.startswith('## '):
+            m = re.fullmatch(r'## Partie ([0-9]+) · .+', ligne)
+            partie = int(m.group(1)) if m else None
+            courant = None
+            continue
+        if ligne.startswith('### '):
+            courant = None
+            if partie is None or not ligne.startswith('### `'):
+                continue
+            m = re.fullmatch(r'### `([a-z][a-z0-9_.]*)`', ligne)
+            if not m:
+                raise ErreurDeLecture(numero, f'en-tête de table illisible « {ligne} »')
+            lues += 1
+            if partie == PARTIE_DES_TABLES_SUPPRIMEES:
+                continue
+            if not re.fullmatch(NOM, m.group(1)):
+                raise ErreurDeLecture(numero, f'nom de table illisible « {m.group(1)} »')
+            hors_partie_18 += 1
+            courant = _Table(m.group(1), partie, numero)
+            courant.lignes_du_texte.append((numero, ligne))
+            blocs.append(courant)
+            continue
+        if courant is not None:
+            courant.lignes_du_texte.append((numero, ligne))
+    tables = []
+    techniques_ecartees = []
+    supprimees_ecartees = []
+    noms_vus = set()
+    for table in blocs:
+        if table.nom in noms_vus:
+            raise ErreurDeLecture(table.numero, f'table « {table.nom} » écrite deux fois')
+        noms_vus.add(table.nom)
+        _lire_table(table, table.lignes_du_texte[1:])
+        if table.partie == PARTIE_DES_TABLES_TECHNIQUES and table.nom not in TABLES_TECHNIQUES_GARDEES:
+            techniques_ecartees.append(table.nom)
+        elif table.supprimee:
+            supprimees_ecartees.append(table.nom)
+        else:
+            tables.append(table)
+    _verifier_structure(tables)
+    texte_des_tables = '\n'.join(
+        '\n'.join(l for _, l in table.lignes_du_texte).rstrip('\n') for table in tables
+    )
+    return {
+        'tables': tables,
+        'lues': lues,
+        'hors_partie_18': hors_partie_18,
+        'techniques_ecartees': techniques_ecartees,
+        'supprimees_ecartees': supprimees_ecartees,
+        'version': hashlib.sha256(texte_des_tables.encode('utf-8')).hexdigest(),
+    }
+
+
+def _verifier_structure(tables):
+    """Contrôles de structure du plan (1.3), chacun bloquant."""
+    par_nom = {t.nom: t for t in tables}
+    noms_d_index = {}
+    for table in tables:
+        for unicite in table.unicites:
+            if unicite['nom'] in noms_d_index:
+                raise ErreurDeLecture(table.numero, f'nom d\'unicité « {unicite["nom"]} » déjà pris par {noms_d_index[unicite["nom"]]}')
+            noms_d_index[unicite['nom']] = table.nom
+        noms_des_regles = [u['nom'] for u in table.unicites] + [c['nom'] for c in table.cles] + [c['nom'] for c in table.controles]
+        for nom in noms_des_regles:
+            if noms_des_regles.count(nom) > 1:
+                raise ErreurDeLecture(table.numero, f'{table.nom} : deux règles portent le nom « {nom} »')
+        if table.niveau == 'etablissement':
+            colonne = table.colonnes.get('etablissement_id')
+            if colonne is None or colonne['nul']:
+                raise ErreurDeLecture(table.numero, f'{table.nom}, table d\'un établissement, a etablissement_id non nul (RG-BD-03)')
+        if table.niveau in ('societe', 'cabinet', 'lien', 'lien_etablissement'):
+            colonne = table.colonnes.get('societe_id')
+            if colonne is None or colonne['nul']:
+                raise ErreurDeLecture(table.numero, f'{table.nom}, table d\'une société, a societe_id non nul (RG-BD-02)')
+        for cle in table.cles + table.notes:
+            cible = par_nom.get(cle['table'])
+            if cible is None:
+                raise ErreurDeLecture(table.numero, f'{cle["nom"]} vise une table qui n\'est pas générée : {cle["table"]}')
+            for source in cle['colonnes']:
+                if source not in table.colonnes:
+                    raise ErreurDeLecture(table.numero, f'{cle["nom"]} part d\'une colonne inconnue : {source}')
+            for nom in cle['vers']:
+                if nom not in cible.colonnes:
+                    raise ErreurDeLecture(table.numero, f'{cle["nom"]} vise une colonne inconnue : {cible.nom}.{nom}')
+            ensembles = [set(u['colonnes']) for u in cible.unicites
+                         if u['ou'] is None and all(isinstance(c, str) for c in u['colonnes']) and len(u['colonnes']) == len(cle['vers'])]
+            if set(cle['vers']) not in ensembles:
+                raise ErreurDeLecture(table.numero, f'{cle["nom"]} vise ({", ".join(cle["vers"])}) de {cible.nom}, qui n\'est ni sa clé primaire ni une unicité non partielle')
+            for source, nom in zip(cle['colonnes'], cle['vers']):
+                if _type_de_base(table.colonnes[source]) != _type_de_base(cible.colonnes[nom]):
+                    raise ErreurDeLecture(table.numero, f'{cle["nom"]} : {source} et {cible.nom}.{nom} ne sont pas du même type')
+            if table.niveau == 'etablissement' and cible.niveau == 'etablissement' and 'etablissement_id' not in cle['colonnes']:
+                raise ErreurDeLecture(table.numero, f'{cle["nom"]} vise une table d\'un établissement sans etablissement_id (clé composée)')
+            if table.niveau == 'cabinet' and cible.niveau == 'etablissement':
+                raise ErreurDeLecture(table.numero, f'{cle["nom"]} : une table du cabinet ne vise jamais une table d\'un établissement (RG-BD-05)')
+
+
+def lignes_du_referentiel(texte, nom_de_table):
+    """Rend les lignes de la liste « - Lignes : » d'une table, chacune un dictionnaire colonne → valeur (contrôle C14)."""
+    for table in lire(texte)['tables']:
+        if table.nom == nom_de_table:
+            return [valeurs for _, valeurs in table.lignes]
+    raise KeyError(nom_de_table)
+
+
+def _js(valeur):
+    """Écrit une valeur en JavaScript, de façon stable."""
+    if valeur is None:
+        return 'null'
+    if valeur is True:
+        return 'true'
+    if valeur is False:
+        return 'false'
+    if isinstance(valeur, int):
+        return str(valeur)
+    if isinstance(valeur, str):
+        if "'" in valeur and '"' not in valeur:
+            return '"' + valeur.replace('\\', '\\\\') + '"'
+        return "'" + valeur.replace('\\', '\\\\').replace("'", "\\'") + "'"
+    if isinstance(valeur, list):
+        return '[' + ', '.join(_js(v) for v in valeur) + ']'
+    if isinstance(valeur, dict):
+        if not valeur:
+            return '{}'
+        return '{ ' + ', '.join(f'{_cle_js(k)}: {_js(v)}' for k, v in valeur.items()) + ' }'
+    raise TypeError(type(valeur))
+
+
+def _cle_js(cle):
+    return cle if re.fullmatch(r'[A-Za-z_$][A-Za-z0-9_$]*', cle) else _js(cle)
+
+
+def _liste_js(nom, elements, retrait):
+    if not elements:
+        return f'{retrait}{nom}: [],'
+    return '\n'.join([f'{retrait}{nom}: ['] + [f'{retrait}  {_js(e)},' for e in elements] + [f'{retrait}],'])
+
+
+def generer(texte):
+    """Rend le texte de `base/schema.js`."""
+    cahier = lire(texte)
+    sortie = [
+        '/* Schéma de la base de la maquette, généré par maquette/outils/generer_schema.py depuis cahier/2-base-de-donnees.md.',
+        '   Ne pas modifier à la main : changer cahier/2, relancer le script et relire le diff (plan, 1.3 ; contrôle C1). */',
+        'const SCHEMA = Object.freeze({',
+        f"  version: '{cahier['version']}',",
+        '  tables: {',
+    ]
+    for table in sorted(cahier['tables'], key=lambda t: t.nom):
+        sortie.append(f'    {table.nom}: {{')
+        sortie.append(f'      partie: {table.partie},')
+        sortie.append(f"      niveau: '{table.niveau}',")
+        sortie.append('      colonnes: {')
+        for nom, colonne in table.colonnes.items():
+            sortie.append(f'        {nom}: {_js(colonne)},')
+        sortie.append('      },')
+        sortie.append(_liste_js('unicites', table.unicites, '      '))
+        sortie.append(_liste_js('cles', table.cles, '      '))
+        sortie.append(_liste_js('controles', table.controles, '      '))
+        sortie.append(_liste_js('declencheurs', table.declencheurs, '      '))
+        if table.notes:
+            sortie.append(_liste_js('notes', table.notes, '      '))
+        sortie.append('    },')
+    sortie += [
+        '  },',
+        '});',
+        '(function gelerEnProfondeur(objet) {',
+        '  Object.values(objet).forEach((valeur) => {',
+        "    if (valeur !== null && typeof valeur === 'object') {",
+        '      Object.freeze(valeur);',
+        '      gelerEnProfondeur(valeur);',
+        '    }',
+        '  });',
+        '})(SCHEMA);',
+        '',
+    ]
+    return '\n'.join(sortie)
+
+
+def compte(texte):
+    """Rend la phrase du compte des tables, imprimée par le script."""
+    cahier = lire(texte)
+    return (
+        f"{cahier['lues']} tables lues, {cahier['hors_partie_18']} hors partie 18, {len(cahier['tables'])} générées "
+        f"({len(cahier['techniques_ecartees'])} techniques de la partie 17 écartées : {', '.join(cahier['techniques_ecartees'])} ; "
+        f"{len(cahier['supprimees_ecartees'])} supprimée écartée : {', '.join(cahier['supprimees_ecartees']) or 'aucune'})"
+    )
+
+
+def controle_c1(chemin_du_cahier, chemin_du_schema):
+    """Contrôle C1 : rend None si le schéma du dépôt est celui que donne `cahier/2`, sinon le message d'échec."""
+    try:
+        attendu = generer(pathlib.Path(chemin_du_cahier).read_text(encoding='utf-8'))
+    except ErreurDeLecture as erreur:
+        return f'{MESSAGE_C1} ({erreur})'
+    chemin = pathlib.Path(chemin_du_schema)
+    if not chemin.exists() or chemin.read_bytes() != attendu.encode('utf-8'):
+        return MESSAGE_C1
+    return None
+
+
+def main(arguments):
+    if len(arguments) != 2:
+        print('usage : python3 maquette/outils/generer_schema.py cahier/2-base-de-donnees.md maquette/demo/base/schema.js', file=sys.stderr)
+        return 2
+    texte = pathlib.Path(arguments[0]).read_text(encoding='utf-8')
+    try:
+        schema = generer(texte)
+    except ErreurDeLecture as erreur:
+        print(erreur, file=sys.stderr)
+        return 1
+    sortie = pathlib.Path(arguments[1])
+    sortie.parent.mkdir(parents=True, exist_ok=True)
+    sortie.write_bytes(schema.encode('utf-8'))
+    print(compte(texte))
+    print('écrit', sortie, len(schema.encode('utf-8')), 'octets')
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main(sys.argv[1:]))

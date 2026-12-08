@@ -8,3 +8,11 @@
 - Module 7 (devis, hors de France) : maquette/demo/app-vente.js l. 18 (`livraison_dom`) cite l'article 294 du CGI et ne traite que la métropole vers un DOM : suivre la correction « livraison vers un autre territoire français » (L. 112-5, L. 213-12 2°, L. 213-14) du second contrôle.
 - Tables nouvelles des corrections de la TVA (compte rendu de la correction du 08/12, partie 5, et du second contrôle) : à écrire dans cahier/2 par les modules qui les mettent en service (M5, M6, M7, M8, M10) ; cahier/6 : lignes listées dans ce compte rendu.
 - Revue du module 1 (points de 1b) : clés simples vers users (actions_traitees*.user_id, periodes_activite.ouverte_par/fermee_par, journal_audit.auteur_id) acceptent un compte d'une autre société (voulu pour les auteurs d'un cabinet, contrôle de nuit « Compte cité ») ; `autorisations_d_articles_seulement_avec_des_articles` ne couvre pas un changement de affectations.etablissement_id ; NOT NULL vérifié après les déclencheurs (ordre de PostgreSQL) au lieu d'avant (plan) ; 7 déclencheurs « figée » sans colonne, 45 non codés, 8 clés en cascade dans des modules suivants ; run-all.sh doit lancer `node --test 'tests/base/*.test.js'`.
+- Après 1d (compte rendu de l'agent, 08/12) :
+  - badges en mode clair sous 4,5:1 (primary 3,58, warning 3,07, success 3,15, danger 4,41) : à corriger (lisibilité clair et sombre) ;
+  - SIREN encore non fictifs ou invalides : second cabinet de CABINETS_VERIFIES (794512036, invalide), invitations de app-cabr.js, inscription de app-fin4.js, SIREN calculés dans app-etab.js l. 71 : tous en numéros fictifs « 00… » valides (modules 2 et 13) ;
+  - cahier/1 §33 et cahier/5 citent l'ancien SIREN 123 456 789 ; LISEZMOI et images du module 1 citent 753 118 902 : nouveaux numéros (Maison Ferrand 007 788 995) ;
+  - comptes du plan à mettre au réel : 563 fonctions de registre (603 définitions) contre 597 ; règle des lectures permises : 53 feuilles contre 61 ;
+  - horloge : l'ancrage au jour du visiteur pour la version publique est reporté (plan 1.12) ;
+  - classement `ecrit` statique : un `ecrit` qui n'ouvre qu'une fenêtre (A.chadd) se corrige au rebranchement ;
+  - C6 (règle sans message), C8 (clés de S migrées) et C11 (cahier/6) sont en attente.

@@ -1,0 +1,696 @@
+/* ==================================================================
+   PILIQI · module 1 · composants des écrans neufs
+   Établissements de la société (liste, création en étapes) et équipe de
+   l'établissement. Feuille écrite à la main, sans outil Node, chargée
+   après les feuilles de la maquette (app.css à app6.css) dont elle
+   reprend les jetons : gris --g*, couleur du panneau --p*, surfaces --sf,
+   textes --tx, traits --ln et --ring.
+   Chaque couleur de texte est contrôlée AA sur son fond (4,5:1, 3:1 pour
+   les grands textes), et chaque bordure qui porte un état à 3:1, en mode
+   clair et en mode sombre.
+   Le mode sombre est écrit deux fois, comme la maquette : sous
+   « prefers-color-scheme: dark » sans choix clair, et sous
+   :root[data-theme="dark"].
+   ================================================================== */
+
+/* ------------------------------------------------------------------ 0. coque sans bandeau de démonstration */
+/* PILIQI n'a pas le bandeau « Démonstration » : la barre du haut (64 px) colle au bord. */
+:root{--top:64px}
+.top{top:0}
+/* La cloche de la barre du haut bascule autour de son anneau quand une notification arrive. */
+.bell .i{transform-origin:50% 4px}
+
+/* ------------------------------------------------------------------ 1. jetons du module */
+:root{
+  --m1-rayon:14px;
+  --m1-rayon-petit:10px;
+  --m1-ombre:0 1px 2px rgba(16,24,40,.06),0 0 0 1px var(--ring);
+  --m1-ombre-survol:0 10px 28px -12px rgba(16,24,40,.24),0 0 0 1px var(--ring2);
+  --m1-ombre-menu:0 18px 44px -14px rgba(16,24,40,.30),0 0 0 1px var(--ring2);
+  --m1-trait:var(--g200);
+  --m1-bord-etat:var(--g500);
+  --m1-fond-doux:var(--g50);
+  --m1-fond-gris:var(--g100);
+  --m1-texte-gris:var(--g600);
+  /* états : fond, texte, point */
+  --m1-ok-fond:#ECFDF5; --m1-ok-texte:#047857; --m1-ok-point:#10B981;
+  --m1-att-fond:#FFFBEB; --m1-att-texte:#B45309; --m1-att-point:#F59E0B;
+  --m1-dan-fond:#FEF2F2; --m1-dan-texte:#B91C1C; --m1-dan-point:#EF4444;
+  --m1-inf-fond:#EFF6FF; --m1-inf-texte:#1D4ED8; --m1-inf-point:#3B82F6;
+  --m1-neu-fond:#F3F4F6; --m1-neu-texte:#374151; --m1-neu-point:#9CA3AF;
+  /* activités : icône et fond de l'icône */
+  --m1-revente:#2563EB; --m1-revente-fond:#EFF6FF;
+  --m1-occasion:#0F766E; --m1-occasion-fond:#F0FDFA;
+  --m1-restauration:#E11D48; --m1-restauration-fond:#FFF1F2;
+  --m1-hebergement:#7C3AED; --m1-hebergement-fond:#F5F3FF;
+  --m1-chantiers:#B45309; --m1-chantiers-fond:#FFFBEB;
+  --m1-location:#0E7490; --m1-location-fond:#ECFEFF;
+  /* rôles */
+  --m1-role-proprietaire:#6D28D9; --m1-role-proprietaire-fond:#F5F3FF;
+  --m1-role-responsable:#4338CA; --m1-role-responsable-fond:#EEF2FF;
+  --m1-role-vendeur:#0369A1; --m1-role-vendeur-fond:#F0F9FF;
+  --m1-role-observateur:#374151; --m1-role-observateur-fond:#F3F4F6;
+}
+/* Couleur du panneau : vert dans l'administration de la société, indigo dans un établissement.
+   Le bouton principal vert prend le vert 700 : le blanc sur le vert 600 n'atteint pas 4,5:1. */
+body[data-sp="soc"]{--p300:#6EE7B7; --p800:#065F46; --m1-bouton:var(--p700); --m1-bouton-survol:var(--p800)}
+body[data-sp="etab"]{--p300:#A5B4FC; --p800:#3730A3; --m1-bouton:var(--p600); --m1-bouton-survol:var(--p700)}
+body{--m1-accent-texte:var(--p700); --m1-accent-fond:var(--p50); --m1-accent-trait:var(--p600); --m1-interrupteur:var(--m1-bouton)}
+
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --m1-ombre:0 1px 2px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.08);
+    --m1-ombre-survol:0 12px 30px -12px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.16);
+    --m1-ombre-menu:0 20px 48px -12px rgba(0,0,0,.85),0 0 0 1px rgba(255,255,255,.14);
+    --m1-trait:rgba(255,255,255,.08);
+    --m1-bord-etat:var(--g500);
+    --m1-fond-doux:#0B1120;
+    --m1-fond-gris:rgba(255,255,255,.06);
+    --m1-texte-gris:var(--g300);
+    --m1-ok-fond:rgba(16,185,129,.14); --m1-ok-texte:#6EE7B7; --m1-ok-point:#34D399;
+    --m1-att-fond:rgba(245,158,11,.14); --m1-att-texte:#FCD34D; --m1-att-point:#FBBF24;
+    --m1-dan-fond:rgba(239,68,68,.16); --m1-dan-texte:#FCA5A5; --m1-dan-point:#F87171;
+    --m1-inf-fond:rgba(59,130,246,.16); --m1-inf-texte:#93C5FD; --m1-inf-point:#60A5FA;
+    --m1-neu-fond:rgba(255,255,255,.08); --m1-neu-texte:#D1D5DB; --m1-neu-point:#9CA3AF;
+    --m1-revente:#93C5FD; --m1-revente-fond:rgba(59,130,246,.16);
+    --m1-occasion:#5EEAD4; --m1-occasion-fond:rgba(20,184,166,.16);
+    --m1-restauration:#FDA4AF; --m1-restauration-fond:rgba(244,63,94,.16);
+    --m1-hebergement:#C4B5FD; --m1-hebergement-fond:rgba(139,92,246,.18);
+    --m1-chantiers:#FCD34D; --m1-chantiers-fond:rgba(245,158,11,.16);
+    --m1-location:#67E8F9; --m1-location-fond:rgba(6,182,212,.16);
+    --m1-role-proprietaire:#C4B5FD; --m1-role-proprietaire-fond:rgba(139,92,246,.18);
+    --m1-role-responsable:#A5B4FC; --m1-role-responsable-fond:rgba(99,102,241,.20);
+    --m1-role-vendeur:#7DD3FC; --m1-role-vendeur-fond:rgba(14,165,233,.16);
+    --m1-role-observateur:#D1D5DB; --m1-role-observateur-fond:rgba(255,255,255,.08);
+  }
+  :root:not([data-theme="light"]) body{--m1-accent-texte:var(--p300); --m1-accent-fond:color-mix(in srgb,var(--p500) 16%,transparent); --m1-accent-trait:var(--p400); --m1-interrupteur:var(--p500)}
+  :root:not([data-theme="light"]) body[data-sp="soc"]{--m1-bouton:var(--p700); --m1-bouton-survol:var(--p600)}
+  :root:not([data-theme="light"]) body[data-sp="etab"]{--m1-bouton:var(--p600); --m1-bouton-survol:var(--p500)}
+}
+:root[data-theme="dark"]{
+  --m1-ombre:0 1px 2px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.08);
+  --m1-ombre-survol:0 12px 30px -12px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.16);
+  --m1-ombre-menu:0 20px 48px -12px rgba(0,0,0,.85),0 0 0 1px rgba(255,255,255,.14);
+  --m1-trait:rgba(255,255,255,.08);
+  --m1-bord-etat:var(--g500);
+  --m1-fond-doux:#0B1120;
+  --m1-fond-gris:rgba(255,255,255,.06);
+  --m1-texte-gris:var(--g300);
+  --m1-ok-fond:rgba(16,185,129,.14); --m1-ok-texte:#6EE7B7; --m1-ok-point:#34D399;
+  --m1-att-fond:rgba(245,158,11,.14); --m1-att-texte:#FCD34D; --m1-att-point:#FBBF24;
+  --m1-dan-fond:rgba(239,68,68,.16); --m1-dan-texte:#FCA5A5; --m1-dan-point:#F87171;
+  --m1-inf-fond:rgba(59,130,246,.16); --m1-inf-texte:#93C5FD; --m1-inf-point:#60A5FA;
+  --m1-neu-fond:rgba(255,255,255,.08); --m1-neu-texte:#D1D5DB; --m1-neu-point:#9CA3AF;
+  --m1-revente:#93C5FD; --m1-revente-fond:rgba(59,130,246,.16);
+  --m1-occasion:#5EEAD4; --m1-occasion-fond:rgba(20,184,166,.16);
+  --m1-restauration:#FDA4AF; --m1-restauration-fond:rgba(244,63,94,.16);
+  --m1-hebergement:#C4B5FD; --m1-hebergement-fond:rgba(139,92,246,.18);
+  --m1-chantiers:#FCD34D; --m1-chantiers-fond:rgba(245,158,11,.16);
+  --m1-location:#67E8F9; --m1-location-fond:rgba(6,182,212,.16);
+  --m1-role-proprietaire:#C4B5FD; --m1-role-proprietaire-fond:rgba(139,92,246,.18);
+  --m1-role-responsable:#A5B4FC; --m1-role-responsable-fond:rgba(99,102,241,.20);
+  --m1-role-vendeur:#7DD3FC; --m1-role-vendeur-fond:rgba(14,165,233,.16);
+  --m1-role-observateur:#D1D5DB; --m1-role-observateur-fond:rgba(255,255,255,.08);
+}
+:root[data-theme="dark"] body{--m1-accent-texte:var(--p300); --m1-accent-fond:color-mix(in srgb,var(--p500) 16%,transparent); --m1-accent-trait:var(--p400); --m1-interrupteur:var(--p500)}
+:root[data-theme="dark"] body[data-sp="soc"]{--m1-bouton:var(--p700); --m1-bouton-survol:var(--p600)}
+:root[data-theme="dark"] body[data-sp="etab"]{--m1-bouton:var(--p600); --m1-bouton-survol:var(--p500)}
+
+/* ------------------------------------------------------------------ 2. page, en-tête, fil d'Ariane */
+.page-m1{display:grid;gap:20px;min-width:0;max-width:1180px}
+.entete-page{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 20px;min-width:0}
+.entete-page__titres{flex:1 1 300px;min-width:0}
+.entete-page__titre{display:flex;align-items:center;gap:10px;margin:0;font-size:28px;line-height:34px;font-weight:700;letter-spacing:-.03em;color:var(--tx)}
+.titre-nu{margin:0;font:inherit;letter-spacing:inherit;color:inherit}
+.entete-page__sous-titre{margin:4px 0 0;font-size:15px;line-height:22px;color:var(--tx2)}
+.entete-page__actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.fil-ariane{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 6px;font-size:14px;line-height:20px;color:var(--tx2)}
+.fil-ariane a{color:var(--tx2);text-decoration:none}
+.fil-ariane a:hover{color:var(--tx)}
+.fil-ariane .i{width:14px;height:14px;color:var(--tx3)}
+
+/* ------------------------------------------------------------------ 3. boutons */
+.bouton{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:38px;padding:8px 14px;border:0;border-radius:10px;font:600 14px/20px var(--f-b);white-space:nowrap;cursor:pointer;text-decoration:none;transition:background-color .15s ease,box-shadow .15s ease}
+.bouton .i{width:18px;height:18px;stroke-width:1.7}
+.bouton:focus-visible{outline:2px solid var(--p500);outline-offset:2px}
+.bouton--principal{background:var(--m1-bouton);color:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.12),inset 0 1px 0 rgba(255,255,255,.12)}
+.bouton--principal:hover{background:var(--m1-bouton-survol)}
+.bouton--secondaire{background:var(--sf);color:var(--tx);box-shadow:0 1px 2px rgba(16,24,40,.05),0 0 0 1px var(--ring2)}
+.bouton--secondaire:hover{background:var(--m1-fond-doux)}
+.bouton--discret{background:transparent;color:var(--tx2);padding:8px 10px}
+.bouton--discret:hover{background:var(--m1-fond-gris);color:var(--tx)}
+.bouton--petit{min-height:34px;padding:6px 12px;font-size:13.5px;border-radius:9px}
+.bouton__touche{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 5px;border-radius:5px;font:600 11px/1 var(--f-b);background:rgba(0,0,0,.2);box-shadow:inset 0 0 0 1px rgba(255,255,255,.28);color:inherit}
+
+/* ------------------------------------------------------------------ 4. champ de recherche */
+.champ-recherche{display:flex;align-items:center;gap:8px;height:38px;padding:0 8px 0 12px;border-radius:10px;background:var(--sf);box-shadow:0 1px 2px rgba(16,24,40,.05),inset 0 0 0 1px var(--m1-bord-etat);color:var(--tx2);min-width:0}
+.champ-recherche:focus-within{box-shadow:inset 0 0 0 2px var(--p500)}
+.champ-recherche .i{width:18px;height:18px;flex:none}
+.champ-recherche input{flex:1;min-width:0;border:0;outline:0;background:transparent;font:400 14px/20px var(--f-b);color:var(--tx)}
+.champ-recherche input::placeholder{color:var(--tx2);opacity:1}
+.champ-recherche__touche{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:6px;font:600 11.5px/1 var(--f-b);color:var(--tx2);background:var(--m1-fond-doux);box-shadow:inset 0 0 0 1px var(--ring2)}
+
+/* ------------------------------------------------------------------ 5. chiffres clés */
+.chiffres{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.chiffre{display:flex;gap:14px;align-items:flex-start;padding:16px 18px;border-radius:var(--m1-rayon);background:var(--sf);box-shadow:var(--m1-ombre);min-width:0}
+.chiffre__icone{display:grid;place-items:center;width:40px;height:40px;border-radius:11px;flex:none;background:var(--m1-accent-fond);color:var(--m1-accent-texte)}
+.chiffre__icone .i{width:20px;height:20px}
+.chiffre__icone--ok{background:var(--m1-ok-fond);color:var(--m1-ok-texte)}
+.chiffre__icone--attention{background:var(--m1-att-fond);color:var(--m1-att-texte)}
+.chiffre__icone--info{background:var(--m1-inf-fond);color:var(--m1-inf-texte)}
+.chiffre__texte{display:grid;gap:2px;min-width:0}
+.chiffre__libelle{font-size:13px;line-height:18px;font-weight:500;color:var(--tx2)}
+.chiffre__valeur{display:flex;align-items:baseline;gap:6px;font-size:26px;line-height:32px;font-weight:700;letter-spacing:-.02em;color:var(--tx);font-variant-numeric:tabular-nums}
+.chiffre__valeur small{font-size:14px;font-weight:600;letter-spacing:0;color:var(--tx2)}
+.chiffre__detail{font-size:12.5px;line-height:18px;color:var(--tx2)}
+.jauge{display:block;height:6px;margin-top:8px;border-radius:999px;background:var(--m1-fond-gris);overflow:hidden}
+.jauge__barre{display:block;height:100%;border-radius:999px;background:var(--m1-ok-point)}
+.jauge__barre--accent{background:var(--m1-accent-trait)}
+
+/* ------------------------------------------------------------------ 6. barre d'outils : filtres et recherche */
+.barre-outils{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;min-width:0}
+.barre-outils .champ-recherche{flex:0 1 280px;margin-left:auto}
+.filtres{display:flex;flex-wrap:wrap;align-items:center;gap:6px;min-width:0}
+.filtres__separateur{width:1px;height:22px;margin:0 4px;background:var(--m1-trait)}
+.filtre{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 11px;border:0;border-radius:999px;background:var(--sf);box-shadow:0 0 0 1px var(--ring2);color:var(--tx2);font:500 13px/1 var(--f-b);white-space:nowrap;cursor:pointer;flex:none}
+.filtre:hover{color:var(--tx);box-shadow:0 0 0 1px var(--g400)}
+.filtre:focus-visible{outline:2px solid var(--p500);outline-offset:2px}
+.filtre__nombre{display:inline-grid;place-items:center;min-width:22px;height:20px;padding:0 6px;border-radius:999px;background:var(--m1-fond-gris);color:var(--tx);font-size:12px;font-weight:600;font-variant-numeric:tabular-nums}
+.filtre--actif{background:var(--tx);color:var(--sf);box-shadow:none}
+.filtre--actif:hover{color:var(--sf);box-shadow:none}
+.filtre--actif .filtre__nombre{background:rgba(255,255,255,.18);color:inherit}
+.filtre__point{width:8px;height:8px;border-radius:50%;flex:none;background:var(--m1-neu-point)}
+.filtre__point--ok{background:var(--m1-ok-point)}
+.filtre__point--attention{background:var(--m1-att-point)}
+.filtre .i{width:16px;height:16px}
+
+/* ------------------------------------------------------------------ 7. pastilles d'état (un mot et une couleur) */
+.pastille{display:inline-flex;align-items:center;gap:6px;min-height:24px;padding:2px 10px;border-radius:999px;font:600 12.5px/18px var(--f-b);white-space:nowrap;background:var(--m1-neu-fond);color:var(--m1-neu-texte)}
+.pastille .i{width:14px;height:14px;stroke-width:2}
+.pastille__point{width:7px;height:7px;border-radius:50%;flex:none;background:var(--m1-neu-point)}
+.pastille--neutre{background:var(--m1-neu-fond);color:var(--m1-neu-texte)}
+.pastille--ok{background:var(--m1-ok-fond);color:var(--m1-ok-texte)} .pastille--ok .pastille__point{background:var(--m1-ok-point)}
+.pastille--attention{background:var(--m1-att-fond);color:var(--m1-att-texte)} .pastille--attention .pastille__point{background:var(--m1-att-point)}
+.pastille--danger{background:var(--m1-dan-fond);color:var(--m1-dan-texte)} .pastille--danger .pastille__point{background:var(--m1-dan-point)}
+.pastille--info{background:var(--m1-inf-fond);color:var(--m1-inf-texte)} .pastille--info .pastille__point{background:var(--m1-inf-point)}
+.pastille--accent{background:var(--m1-accent-fond);color:var(--m1-accent-texte)} .pastille--accent .pastille__point{background:var(--m1-accent-trait)}
+.pastille--contour{background:transparent;box-shadow:inset 0 0 0 1px var(--ring2);color:var(--tx2)}
+.pastille--petite{min-height:22px;padding:1px 8px;font-size:12px}
+
+/* Rôle d'un compte : une étiquette, pas un état. */
+.etiquette-role{display:inline-flex;align-items:center;min-height:22px;padding:1px 9px;border-radius:7px;font:600 12px/18px var(--f-b);white-space:nowrap}
+.etiquette-role--proprietaire{background:var(--m1-role-proprietaire-fond);color:var(--m1-role-proprietaire)}
+.etiquette-role--responsable{background:var(--m1-role-responsable-fond);color:var(--m1-role-responsable)}
+.etiquette-role--vendeur{background:var(--m1-role-vendeur-fond);color:var(--m1-role-vendeur)}
+.etiquette-role--observateur{background:var(--m1-role-observateur-fond);color:var(--m1-role-observateur)}
+
+/* Chiffres de largeur fixe sur une ligne : SIRET, identifiants, codes, numéros. */
+.nombre-fixe{font-variant-numeric:tabular-nums;font-feature-settings:"tnum" 1;white-space:nowrap;letter-spacing:.01em}
+
+/* ------------------------------------------------------------------ 8. activités (pastille à icône) */
+.activites{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.activite{display:inline-flex;align-items:center;gap:7px;min-height:30px;padding:3px 11px 3px 4px;border-radius:999px;background:var(--m1-fond-doux);box-shadow:inset 0 0 0 1px var(--ring);font:500 13px/18px var(--f-b);color:var(--tx);white-space:nowrap}
+.activite__icone{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;flex:none;background:var(--m1-act-fond);color:var(--m1-act)}
+.activite__icone .i{width:14px;height:14px;stroke-width:1.9}
+.activite--revente{--m1-act:var(--m1-revente); --m1-act-fond:var(--m1-revente-fond)}
+.activite--occasion{--m1-act:var(--m1-occasion); --m1-act-fond:var(--m1-occasion-fond)}
+.activite--restauration{--m1-act:var(--m1-restauration); --m1-act-fond:var(--m1-restauration-fond)}
+.activite--hebergement{--m1-act:var(--m1-hebergement); --m1-act-fond:var(--m1-hebergement-fond)}
+.activite--chantiers{--m1-act:var(--m1-chantiers); --m1-act-fond:var(--m1-chantiers-fond)}
+.activite--location{--m1-act:var(--m1-location); --m1-act-fond:var(--m1-location-fond)}
+
+/* ------------------------------------------------------------------ 9. bulle « i » (s'ouvre au clic, au toucher et au clavier, sans appel au serveur) */
+.bulle-i{position:relative;display:inline-flex;vertical-align:middle;font-weight:400}
+.bulle-i__bouton{list-style:none;display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;cursor:pointer;color:var(--tx2);box-shadow:inset 0 0 0 1.5px var(--m1-bord-etat);font:700 11.5px/1 var(--f-b);font-style:normal}
+.bulle-i__bouton::-webkit-details-marker{display:none}
+.bulle-i__bouton:hover{color:var(--tx);box-shadow:inset 0 0 0 1.5px var(--tx2)}
+.bulle-i__bouton:focus-visible{outline:2px solid var(--p500);outline-offset:2px}
+.bulle-i[open]>.bulle-i__bouton{background:var(--tx);color:var(--sf);box-shadow:none}
+.bulle-i__texte{position:absolute;z-index:40;top:28px;left:-12px;width:min(320px,calc(100vw - 48px));padding:12px 14px;border-radius:12px;background:var(--sf);box-shadow:var(--m1-ombre-menu);font:400 13.5px/20px var(--f-b);letter-spacing:0;color:var(--tx);text-align:left;white-space:normal}
+.bulle-i--vers-la-gauche .bulle-i__texte{left:auto;right:-12px}
+.bulle-i__texte b{font-weight:600}
+.bulle-i__texte p{margin:0}
+.bulle-i__texte p+p{margin-top:6px}
+
+/* ------------------------------------------------------------------ 10. menu des gestes « ⋯ » */
+.menu-gestes{position:relative;display:inline-flex}
+.menu-gestes__bouton{list-style:none;display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;cursor:pointer;color:var(--tx2);background:var(--sf);box-shadow:0 1px 2px rgba(16,24,40,.05),0 0 0 1px var(--ring2)}
+.menu-gestes__bouton::-webkit-details-marker{display:none}
+.menu-gestes__bouton:hover{color:var(--tx);background:var(--m1-fond-doux)}
+.menu-gestes__bouton:focus-visible{outline:2px solid var(--p500);outline-offset:2px}
+.menu-gestes__bouton .i{width:18px;height:18px}
+.menu-gestes[open]>.menu-gestes__bouton{background:var(--m1-fond-gris);color:var(--tx)}
+.menu-gestes__liste{position:absolute;z-index:40;top:40px;right:0;display:grid;gap:2px;min-width:236px;padding:6px;border-radius:12px;background:var(--sf);box-shadow:var(--m1-ombre-menu)}
+.menu-gestes__geste{display:flex;align-items:center;gap:10px;width:100%;min-height:36px;padding:7px 10px;border:0;border-radius:8px;background:transparent;font:500 14px/20px var(--f-b);color:var(--tx);text-align:left;cursor:pointer;white-space:nowrap}
+.menu-gestes__geste .i{width:18px;height:18px;color:var(--tx2)}
+.menu-gestes__geste:hover,.menu-gestes__geste:focus-visible{background:var(--m1-fond-gris);outline:0}
+.menu-gestes__geste--attention,.menu-gestes__geste--attention .i{color:var(--m1-att-texte)}
+.menu-gestes__geste--danger,.menu-gestes__geste--danger .i{color:var(--m1-dan-texte)}
+.menu-gestes__separateur{height:1px;margin:4px 6px;background:var(--m1-trait)}
+
+/* ------------------------------------------------------------------ 11. cartes d'établissement (administration de la société) */
+.grille-cartes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:stretch}
+.carte-etab{display:flex;flex-direction:column;gap:16px;padding:18px 20px 16px;border-radius:16px;background:var(--sf);box-shadow:var(--m1-ombre);min-width:0;transition:box-shadow .15s ease}
+.carte-etab:hover{box-shadow:var(--m1-ombre-survol)}
+.carte-etab__tete{display:flex;align-items:flex-start;gap:14px;min-width:0}
+.code-etab{display:grid;place-items:center;width:48px;height:48px;border-radius:13px;flex:none;background:var(--m1-accent-fond);color:var(--m1-accent-texte);font:700 14px/1 var(--f-b);letter-spacing:.04em;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--m1-accent-trait) 22%,transparent)}
+.code-etab--gris{background:var(--m1-neu-fond);color:var(--m1-neu-texte);box-shadow:inset 0 0 0 1px var(--ring2)}
+.carte-etab__titres{flex:1;min-width:0;display:grid;gap:3px}
+.carte-etab__nom{margin:0;font-size:16.5px;line-height:22px;font-weight:650;letter-spacing:-.01em;color:var(--tx)}
+.carte-etab__lieu{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;margin:0;font-size:13.5px;line-height:20px;color:var(--tx2)}
+.carte-etab__lieu .i{width:15px;height:15px;color:var(--tx2)}
+.carte-etab__marques{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.carte-etab__donnees{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:4px 16px;padding:12px 14px;border-radius:12px;background:var(--m1-fond-doux);box-shadow:inset 0 0 0 1px var(--ring)}
+.donnee{display:grid;gap:2px;min-width:0}
+.donnee__libelle{font-size:12px;line-height:16px;font-weight:500;color:var(--tx2)}
+.donnee__valeur{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 8px;font-size:14.5px;line-height:20px;font-weight:600;color:var(--tx)}
+.donnee__valeur small{font-size:12px;font-weight:500;color:var(--tx2)}
+.carte-etab__pied{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:14px;border-top:1px solid var(--m1-trait);min-width:0}
+.carte-etab__meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;min-width:0;font-size:13px;line-height:18px;color:var(--tx2)}
+.carte-etab__meta span{display:inline-flex;align-items:center;gap:6px}
+.carte-etab__meta .i{width:16px;height:16px}
+.carte-etab__meta-ok{color:var(--m1-ok-texte);font-weight:500}
+.carte-etab__gestes{display:flex;align-items:center;gap:8px;flex:none}
+.carte-etab--fermee .carte-etab__nom,.carte-etab--fermee .donnee__valeur{color:var(--tx2)}
+.carte-etab--fermee{background:var(--m1-fond-doux)}
+
+/* ------------------------------------------------------------------ 12. cartes et sections génériques */
+.carte{display:grid;gap:16px;padding:20px 22px;border-radius:16px;background:var(--sf);box-shadow:var(--m1-ombre);min-width:0}
+.carte__tete{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;min-width:0}
+.carte__titre{display:flex;align-items:center;gap:8px;margin:0;font-size:17px;line-height:24px;font-weight:650;letter-spacing:-.01em;color:var(--tx)}
+.carte__titre .i{width:20px;height:20px;color:var(--tx2)}
+.carte__sous-titre{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:2px 0 0;font-size:13.5px;line-height:20px;color:var(--tx2)}
+.carte__sous-titre .i{width:16px;height:16px;color:var(--m1-accent-texte)}
+.carte__compte{flex:none;align-self:flex-start;font-size:13px;font-weight:600;color:var(--tx2);font-variant-numeric:tabular-nums;white-space:nowrap;background:var(--m1-fond-gris);border-radius:999px;padding:4px 11px}
+
+/* ------------------------------------------------------------------ 13. étapes d'un assistant */
+.etapes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:0;padding:18px 22px;border-radius:16px;background:var(--sf);box-shadow:var(--m1-ombre);list-style:none}
+.etape{position:relative;display:grid;justify-items:start;align-content:start;gap:10px;min-width:0;padding-right:12px}
+.etape:not(:last-child)::after{content:'';position:absolute;left:46px;right:10px;top:16px;height:2px;border-radius:2px;background:var(--m1-trait)}
+.etape--faite:not(:last-child)::after{background:var(--m1-accent-trait)}
+.etape__rond{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--sf);box-shadow:inset 0 0 0 2px var(--m1-bord-etat);font:700 14px/1 var(--f-b);color:var(--tx2);font-variant-numeric:tabular-nums}
+.etape__rond .i{width:18px;height:18px}
+.etape--faite .etape__rond{background:var(--m1-accent-trait);box-shadow:none;color:var(--sf)}
+.etape--en-cours .etape__rond{background:var(--m1-bouton);box-shadow:0 0 0 5px var(--m1-accent-fond);color:#FFFFFF}
+.etape__textes{display:grid;gap:1px;min-width:0;max-width:100%}
+.etape__nom{font-size:14px;line-height:20px;font-weight:600;color:var(--tx2)}
+.etape--en-cours .etape__nom,.etape--faite .etape__nom{color:var(--tx)}
+.etape__detail{font-size:12.5px;line-height:18px;color:var(--tx2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.etape__detail--accent{color:var(--m1-accent-texte);font-weight:600}
+/* Sur un téléphone, les étapes deviennent « Étape 2 sur 4 » et une barre. */
+.etapes-court{display:none}
+.etapes-court__ligne{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:0}
+.etapes-court__etape{font-size:13px;line-height:18px;font-weight:600;color:var(--m1-accent-texte)}
+.etapes-court__nom{display:block;margin-top:2px;font-size:17px;line-height:24px;font-weight:650;color:var(--tx)}
+.etapes-court__suite{font-size:12.5px;line-height:18px;color:var(--tx2);white-space:nowrap}
+.etapes-court__barre{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-top:10px}
+.etapes-court__trait{display:block;height:6px;border-radius:999px;background:var(--m1-fond-gris);box-shadow:inset 0 0 0 1px var(--m1-bord-etat)}
+.etapes-court__trait--fait{background:var(--m1-accent-trait);box-shadow:none}
+
+/* ------------------------------------------------------------------ 14. rappel du choix de l'étape précédente */
+.rappel-choix{display:flex;align-items:center;gap:14px;padding:14px 18px;border-radius:14px;background:var(--sf);box-shadow:var(--m1-ombre);min-width:0}
+.rappel-choix__textes{flex:1;min-width:0;display:grid;gap:2px}
+.rappel-choix__nom{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;margin:0;font-size:15.5px;line-height:22px;font-weight:650;color:var(--tx)}
+.rappel-choix__ligne{margin:0;font-size:13.5px;line-height:20px;color:var(--tx2)}
+.rappel-choix__marques{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
+
+/* ------------------------------------------------------------------ 15. tuiles à choisir : établissements du répertoire Sirene */
+.tuiles-sirene{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.tuile-sirene{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;padding:16px 18px;border-radius:14px;background:var(--sf);box-shadow:0 1px 2px rgba(16,24,40,.05),0 0 0 1px var(--ring2);cursor:pointer;min-width:0}
+.tuile-sirene:hover{box-shadow:var(--m1-ombre-survol)}
+.tuile-sirene:has(input:focus-visible){outline:2px solid var(--p500);outline-offset:2px}
+.tuile-sirene__radio{grid-row:span 3;display:grid;place-items:center;width:22px;height:22px;margin-top:1px;border-radius:50%;background:var(--sf);box-shadow:inset 0 0 0 2px var(--m1-bord-etat)}
+.tuile-sirene__radio::after{content:'';width:10px;height:10px;border-radius:50%;background:transparent}
+.tuile-sirene__nom{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0;font-size:15.5px;line-height:22px;font-weight:650;color:var(--tx)}
+.tuile-sirene__adresse{margin:0;font-size:13.5px;line-height:20px;color:var(--tx2)}
+.tuile-sirene__donnees{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-top:6px;font-size:13px;line-height:18px;color:var(--tx2)}
+.tuile-sirene__donnees b{font-weight:600;color:var(--tx)}
+.tuile-sirene--choisie{background:var(--m1-accent-fond);box-shadow:inset 0 0 0 2px var(--m1-accent-trait)}
+.tuile-sirene--choisie:hover{box-shadow:inset 0 0 0 2px var(--m1-accent-trait)}
+.tuile-sirene--choisie .tuile-sirene__radio{box-shadow:inset 0 0 0 2px var(--m1-accent-trait)}
+.tuile-sirene--choisie .tuile-sirene__radio::after{background:var(--m1-accent-trait)}
+.tuile-sirene--saisie{align-content:center;background:transparent;box-shadow:none;border:1.5px dashed var(--m1-bord-etat)}
+.tuile-sirene__icone{grid-row:span 2;display:grid;place-items:center;width:22px;height:22px;color:var(--tx2)}
+.tuile-sirene__icone .i{width:20px;height:20px}
+.deja-crees{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding-top:4px;font-size:13px;line-height:18px;color:var(--tx2)}
+.deja-crees__titre{display:inline-flex;align-items:center;gap:6px;font-weight:600;color:var(--tx2)}
+.deja-crees__titre .i{width:16px;height:16px}
+.deja-crees__code{display:inline-flex;align-items:center;gap:6px;min-height:26px;padding:2px 10px 2px 4px;border-radius:999px;background:var(--m1-fond-gris);color:var(--tx2);font-weight:500}
+.deja-crees__code b{display:inline-grid;place-items:center;min-width:34px;height:20px;padding:0 5px;border-radius:999px;background:var(--sf);box-shadow:inset 0 0 0 1px var(--ring2);color:var(--tx);font-size:11.5px;font-weight:700;letter-spacing:.03em}
+
+/* ------------------------------------------------------------------ 16. carte du territoire et champs */
+.deux-colonnes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:16px;align-items:start}
+.carte-territoire{display:grid;gap:14px}
+.carte-territoire__tete{display:flex;align-items:center;gap:14px}
+.carte-territoire__icone{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;flex:none;background:var(--m1-inf-fond);color:var(--m1-inf-texte)}
+.carte-territoire__icone .i{width:24px;height:24px}
+.carte-territoire__libelle{display:flex;align-items:center;gap:6px;margin:0;font-size:12.5px;line-height:18px;font-weight:600;color:var(--tx2)}
+.carte-territoire__nom{margin:2px 0 0;font-size:22px;line-height:28px;font-weight:700;letter-spacing:-.02em;color:var(--tx)}
+.liste-donnees{display:grid;gap:0;margin:0;padding:0;list-style:none}
+.liste-donnees li{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid var(--m1-trait);font-size:13.5px;line-height:20px;min-width:0}
+.liste-donnees li:first-child{border-top:0;padding-top:0}
+.liste-donnees span{color:var(--tx2)}
+.liste-donnees b{font-weight:600;color:var(--tx);text-align:right}
+.champs{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:14px 14px}
+.champ{display:grid;gap:6px;min-width:0}
+.champ--large{grid-column:1/-1}
+.champ__libelle{display:flex;align-items:center;gap:6px;font-size:13.5px;line-height:20px;font-weight:600;color:var(--tx)}
+.champ__facultatif{font-weight:500;color:var(--tx2)}
+.champ__saisie{display:block;width:100%;height:40px;padding:0 12px;border:0;border-radius:10px;background:var(--sf);box-shadow:inset 0 0 0 1px var(--m1-bord-etat);font:500 14.5px/20px var(--f-b);color:var(--tx);min-width:0}
+.champ__saisie:focus{outline:0;box-shadow:inset 0 0 0 2px var(--p500)}
+.champ__saisie--code{font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.apercu-numero{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;font-size:12.5px;line-height:18px;color:var(--tx2)}
+.apercu-numero__valeur{display:inline-flex;align-items:center;min-height:24px;padding:2px 9px;border-radius:7px;background:var(--m1-fond-gris);color:var(--tx);font-weight:600}
+.apercu-numero__valeur b{font-weight:700;color:var(--m1-accent-texte)}
+
+/* ------------------------------------------------------------------ 17. tuiles d'activité (cases à cocher en grand) */
+.tuiles-activites{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tuile-activite{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:start;align-content:start;gap:4px 14px;padding:16px 16px 16px 16px;border-radius:14px;background:var(--sf);box-shadow:0 1px 2px rgba(16,24,40,.05),0 0 0 1px var(--ring2);cursor:pointer;min-width:0}
+.tuile-activite:hover{box-shadow:var(--m1-ombre-survol)}
+.tuile-activite:has(input:focus-visible){outline:2px solid var(--p500);outline-offset:2px}
+.tuile-activite__icone{grid-row:span 2;display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--m1-act-fond);color:var(--m1-act)}
+.tuile-activite__icone .i{width:22px;height:22px;stroke-width:1.7}
+.tuile-activite__nom{display:block;padding-right:30px;font-size:15px;line-height:21px;font-weight:650;color:var(--tx)}
+.tuile-activite__detail{display:block;font-size:13px;line-height:18px;color:var(--tx2)}
+.tuile-activite__marques{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.tuile-activite__case{position:absolute;top:14px;right:14px;display:grid;place-items:center;width:22px;height:22px;border-radius:7px;background:var(--sf);box-shadow:inset 0 0 0 2px var(--m1-bord-etat);color:transparent}
+.tuile-activite__case .i{width:15px;height:15px;stroke-width:3}
+.tuile-activite:has(input:checked){background:var(--m1-accent-fond);box-shadow:inset 0 0 0 2px var(--m1-accent-trait)}
+.tuile-activite:has(input:checked) .tuile-activite__case{background:var(--m1-accent-trait);box-shadow:none;color:var(--sf)}
+.marque-proposee{display:inline-flex;align-items:center;gap:5px;min-height:22px;padding:1px 9px 1px 7px;border-radius:999px;background:var(--sf);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--m1-accent-trait) 40%,transparent);font:600 12px/18px var(--f-b);color:var(--m1-accent-texte);white-space:nowrap}
+.marque-proposee .i{width:13px;height:13px;stroke-width:1.9}
+.marque-lien{display:inline-flex;align-items:center;gap:5px;min-height:22px;padding:1px 9px 1px 7px;border-radius:999px;background:var(--m1-fond-gris);font:500 12px/18px var(--f-b);color:var(--tx2);white-space:nowrap}
+.marque-lien .i{width:13px;height:13px;stroke-width:1.9}
+.inclus{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:14px 16px;border-radius:12px;background:var(--m1-fond-doux);box-shadow:inset 0 0 0 1px var(--ring)}
+.inclus__titre{display:flex;flex:1 1 100%;align-items:center;gap:6px;font-size:13.5px;line-height:20px;font-weight:600;color:var(--tx)}
+.inclus__element{display:inline-flex;align-items:center;gap:5px;font-size:13px;line-height:18px;color:var(--tx2);white-space:nowrap}
+.inclus__element .i{width:15px;height:15px;stroke-width:2.2;color:var(--m1-ok-texte)}
+
+/* ------------------------------------------------------------------ 18. pied d'un assistant */
+.pied-assistant{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;border-radius:14px;background:var(--sf);box-shadow:var(--m1-ombre)}
+.pied-assistant__etape{font-size:13.5px;line-height:20px;color:var(--tx2);font-variant-numeric:tabular-nums}
+.pied-assistant__boutons{display:flex;flex-wrap:wrap;gap:10px;margin-left:auto}
+
+/* ------------------------------------------------------------------ 19. équipe : carte du propriétaire, interrupteur */
+.carte-proprietaire{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center;gap:18px 24px;padding:22px 24px;border-radius:18px;background:linear-gradient(120deg,color-mix(in srgb,var(--p600) 12%,var(--sf)) 0%,var(--sf) 64%);box-shadow:var(--m1-ombre);min-width:0}
+.carte-proprietaire__identite{display:flex;align-items:center;gap:16px;min-width:0}
+.carte-proprietaire__textes{display:grid;gap:3px;min-width:0}
+.carte-proprietaire__nom{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0;font-size:20px;line-height:26px;font-weight:700;letter-spacing:-.015em;color:var(--tx)}
+.carte-proprietaire__nom small{font-size:14px;font-weight:500;letter-spacing:0;color:var(--tx2)}
+.carte-proprietaire__ligne{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;margin:0;font-size:13.5px;line-height:20px;color:var(--tx2)}
+.carte-proprietaire__ligne span{display:inline-flex;align-items:center;gap:6px}
+.carte-proprietaire__ligne .i{width:16px;height:16px}
+.tuile-interrupteur{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:6px 14px;padding:14px 16px;border-radius:14px;background:var(--sf);box-shadow:0 1px 2px rgba(16,24,40,.05),0 0 0 1px var(--ring2);min-width:0}
+.tuile-interrupteur__icone{display:grid;place-items:center;width:40px;height:40px;border-radius:11px;background:var(--m1-accent-fond);color:var(--m1-accent-texte)}
+.tuile-interrupteur__icone .i{width:20px;height:20px}
+.tuile-interrupteur__textes{display:grid;gap:3px;min-width:0}
+.tuile-interrupteur__titre{display:flex;align-items:center;gap:6px;margin:0;font-size:15px;line-height:21px;font-weight:650;color:var(--tx)}
+.tuile-interrupteur__etat{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0}
+.interrupteur{position:relative;display:inline-block;width:48px;height:28px;flex:none;border:0;border-radius:999px;padding:0;background:var(--m1-bord-etat);cursor:pointer;transition:background-color .15s ease}
+.interrupteur::after{content:'';position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#FFFFFF;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:transform .15s ease}
+.interrupteur[aria-checked="true"]{background:var(--m1-interrupteur)}
+.interrupteur[aria-checked="true"]::after{transform:translateX(20px)}
+.interrupteur:focus-visible{outline:2px solid var(--p500);outline-offset:3px}
+
+/* ------------------------------------------------------------------ 20. équipe : cartes des personnes */
+.avatar{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;flex:none;font:700 14px/1 var(--f-b);letter-spacing:.02em}
+.avatar--grand{width:56px;height:56px;font-size:17px}
+.avatar--proprietaire{background:var(--m1-role-proprietaire-fond);color:var(--m1-role-proprietaire);box-shadow:0 0 0 4px color-mix(in srgb,var(--m1-role-proprietaire) 14%,transparent)}
+.avatar--responsable{background:var(--m1-role-responsable-fond);color:var(--m1-role-responsable)}
+.avatar--vendeur{background:var(--m1-role-vendeur-fond);color:var(--m1-role-vendeur)}
+.avatar--observateur{background:var(--m1-role-observateur-fond);color:var(--m1-role-observateur)}
+.grille-membres{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:stretch}
+.carte-membre{display:flex;flex-direction:column;gap:14px;padding:18px 20px 16px;border-radius:16px;background:var(--sf);box-shadow:var(--m1-ombre);min-width:0;transition:box-shadow .15s ease}
+.carte-membre:hover{box-shadow:var(--m1-ombre-survol)}
+.carte-membre__tete{display:flex;align-items:flex-start;gap:14px;min-width:0}
+.carte-membre__titres{flex:1;min-width:0;display:grid;gap:5px}
+.carte-membre__nom{margin:0;font-size:16px;line-height:22px;font-weight:650;color:var(--tx)}
+.carte-membre__ligne{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:0;font-size:13px;line-height:18px;color:var(--tx2)}
+.carte-membre__ligne span{display:inline-flex;align-items:center;gap:5px}
+.carte-membre__ligne .i{width:15px;height:15px}
+.carte-membre__autorisations{display:grid;gap:6px;padding:12px 14px;border-radius:12px;background:var(--m1-fond-doux);box-shadow:inset 0 0 0 1px var(--ring)}
+.carte-membre__compte{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:0;font-size:13px;line-height:18px;color:var(--tx2)}
+.carte-membre__compte b{font-size:15px;font-weight:700;color:var(--tx);font-variant-numeric:tabular-nums}
+.carte-membre__compte .nombre-fixe{color:var(--tx2)}
+.carte-membre__en-plus{display:flex;align-items:center;gap:6px;margin:0;font-size:12.5px;line-height:18px;color:var(--tx2)}
+.carte-membre__en-plus .i{width:14px;height:14px;stroke-width:2.2;color:var(--m1-ok-texte)}
+.carte-membre__alerte{display:flex;align-items:center;gap:8px;margin:0;padding:9px 12px;border-radius:10px;font-size:13px;line-height:18px;font-weight:500;background:var(--m1-att-fond);color:var(--m1-att-texte)}
+.carte-membre__alerte .i{width:16px;height:16px;flex:none}
+.carte-membre__alerte--info{background:var(--m1-inf-fond);color:var(--m1-inf-texte)}
+.carte-membre__pied{display:flex;align-items:center;justify-content:flex-end;gap:8px;margin-top:auto;min-width:0}
+.carte-membre__pied .bouton--secondaire{flex:1 1 auto}
+.carte-membre__connexion{display:flex;align-items:center;gap:6px;min-width:0;margin:0;font-size:12.5px;line-height:18px;color:var(--tx2)}
+.carte-membre__connexion .i{width:15px;height:15px;flex:none}
+.carte-membre--suspendu{background:var(--m1-fond-doux)}
+.carte-membre--suspendu .carte-membre__nom{color:var(--tx2)}
+
+/* ------------------------------------------------------------------ 21. largeurs : la zone de contenu, puis le téléphone */
+@container main (max-width:720px){
+  .chiffres{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@container main (max-width:860px){
+  .grille-cartes,.grille-membres,.tuiles-sirene,.deux-colonnes{grid-template-columns:minmax(0,1fr)}
+  .tuiles-activites{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .carte-proprietaire{grid-template-columns:minmax(0,1fr)}
+}
+@container main (max-width:620px){
+  .page-m1{gap:16px}
+  .entete-page{align-items:stretch}
+  .entete-page__titre{font-size:24px;line-height:30px}
+  .entete-page__actions{width:100%}
+  .entete-page__actions .bouton--principal{flex:1 1 auto}
+  .entete-page__actions .champ-recherche{flex:1 1 100%}
+  .chiffres{gap:10px}
+  .chiffre{flex-direction:column;gap:10px;padding:14px}
+  .chiffre__icone{width:34px;height:34px;border-radius:10px}
+  .chiffre__icone .i{width:18px;height:18px}
+  .chiffre__valeur{font-size:22px;line-height:28px}
+  .barre-outils .champ-recherche{flex:1 1 100%;margin-left:0}
+  .filtres{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:2px 16px;scroll-padding:16px}
+  .filtres::-webkit-scrollbar{display:none}
+  .barre-outils{min-width:0;width:100%}
+  .carte-etab,.carte-membre{padding:16px}
+  .carte-etab__donnees{grid-template-columns:minmax(0,1fr) auto}
+  .carte-etab__pied{flex-wrap:wrap}
+  .carte-etab__gestes{width:100%}
+  .carte-etab__gestes .bouton--secondaire{flex:1 1 auto}
+  .tuiles-activites{grid-template-columns:minmax(0,1fr)}
+  .tuile-activite{grid-template-columns:auto minmax(0,1fr);padding:14px}
+  .tuile-activite__icone{width:40px;height:40px}
+  .etapes{display:none}
+  .etapes-court{display:block;padding:16px;border-radius:16px;background:var(--sf);box-shadow:var(--m1-ombre)}
+  .rappel-choix{flex-wrap:wrap;padding:14px 16px}
+  .rappel-choix__marques{justify-content:flex-start;width:100%}
+  .carte{padding:16px}
+  .champs{grid-template-columns:minmax(0,1fr) 120px}
+  .pied-assistant{padding:12px 14px}
+  .pied-assistant__etape{display:none}
+  .pied-assistant__boutons{width:100%}
+  .pied-assistant__boutons .bouton{flex:1 1 0}
+  .carte-proprietaire{padding:18px 16px}
+  .tuile-interrupteur{grid-template-columns:minmax(0,1fr) auto;padding:14px}
+  .tuile-interrupteur__icone{display:none}
+  .carte-membre__tete{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:6px 12px}
+  .carte-membre__titres{display:contents}
+  .carte-membre__tete>.avatar{grid-column:1;grid-row:1 / span 3;align-self:start}
+  .carte-membre__nom{grid-column:2;grid-row:1}
+  .carte-membre__tete>.pastille{grid-column:3;grid-row:1}
+  .carte-membre__ligne{grid-column:2 / -1;grid-row:2}
+  .carte-membre__connexion{grid-column:2 / -1;grid-row:3}
+  .menu-gestes__liste{min-width:220px}
+  .bulle-i{position:static}
+  .bulle-i .bulle-i__texte{top:auto;left:16px;right:16px;width:auto;margin-top:28px}
+}
+@media (max-width:640px){
+  .main{padding-bottom:48px}
+}
+@media (prefers-reduced-motion:reduce){
+  .carte-etab,.carte-membre,.bouton,.interrupteur,.interrupteur::after{transition:none}
+}
+
+/* ==================================================================
+   Temps 2 : fiche d'un établissement, fin de la création, fenêtres,
+   « Rôle et autorisations », refus. Règles ajoutées sans changer celles
+   du temps 1 ; mêmes jetons, mêmes contrôles de contraste.
+   ================================================================== */
+
+/* ------------------------------------------------------------------ 22. en-tête d'une fiche, pied d'une carte, valeurs verrouillées */
+.entete-page__marques{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.carte__pied{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:10px;padding-top:14px;border-top:1px solid var(--m1-trait)}
+.marque-verrou{display:inline-flex;align-items:center;gap:5px;min-height:22px;padding:1px 9px 1px 7px;border-radius:999px;background:var(--m1-fond-gris);font:500 12px/18px var(--f-b);color:var(--tx2);white-space:nowrap}
+.marque-verrou .i{width:13px;height:13px;stroke-width:1.9}
+.valeur-verrouillee{display:flex;align-items:center;gap:8px;min-height:40px;padding:0 12px;border-radius:10px;background:var(--m1-fond-gris);font:600 14.5px/20px var(--f-b);color:var(--tx);min-width:0}
+.valeur-verrouillee .i{width:16px;height:16px;flex:none;color:var(--tx2)}
+.valeur-verrouillee--code{font-weight:700;letter-spacing:.08em}
+.champ__saisie--erreur,.champ__saisie--erreur:focus{box-shadow:inset 0 0 0 2px var(--m1-dan-point)}
+.champ__aide{margin:0;font-size:12.5px;line-height:18px;color:var(--tx2)}
+
+/* ------------------------------------------------------------------ 23. alertes : refus et avertissements, au bon endroit */
+.alerte{display:flex;align-items:flex-start;gap:10px;margin:0;padding:12px 14px;border-radius:12px;font:500 14px/20px var(--f-b);background:var(--m1-neu-fond);color:var(--m1-neu-texte);box-shadow:inset 0 0 0 1px color-mix(in srgb,currentColor 24%,transparent)}
+.alerte .i{width:20px;height:20px;flex:none}
+.alerte__texte{display:grid;gap:4px;min-width:0}
+.alerte__texte p{margin:0}
+.alerte--danger{background:var(--m1-dan-fond);color:var(--m1-dan-texte)}
+.alerte--attention{background:var(--m1-att-fond);color:var(--m1-att-texte)}
+.alerte--info{background:var(--m1-inf-fond);color:var(--m1-inf-texte)}
+.carte-proprietaire>.alerte{grid-column:1/-1}
+
+/* ------------------------------------------------------------------ 24. tuiles d'activité verrouillées ou en lecture seule */
+.tuile-activite--verrouillee{cursor:not-allowed}
+.tuiles-activites--lecture .tuile-activite{cursor:default}
+.tuiles-activites--lecture .tuile-activite:hover{box-shadow:0 1px 2px rgba(16,24,40,.05),0 0 0 1px var(--ring2)}
+.tuiles-activites--lecture .tuile-activite:has(input:checked):hover{box-shadow:inset 0 0 0 2px var(--m1-accent-trait)}
+
+/* ------------------------------------------------------------------ 25. « Votre vente » et récapitulatif de la création */
+.avantages{display:flex;flex-wrap:wrap;gap:8px}
+.avantage{display:inline-flex;align-items:center;gap:8px;min-height:34px;padding:4px 12px 4px 5px;border-radius:999px;background:var(--m1-fond-doux);box-shadow:inset 0 0 0 1px var(--ring);font:500 13px/18px var(--f-b);color:var(--tx)}
+.avantage__icone{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;flex:none;background:var(--m1-accent-fond);color:var(--m1-accent-texte)}
+.avantage__icone .i{width:15px;height:15px;stroke-width:1.9}
+.recapitulatif{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+
+/* ------------------------------------------------------------------ 26. voile, fenêtre et panneau latéral */
+#app:has(>.voile){position:relative}
+.voile{position:absolute;z-index:70;top:0;left:0;right:0;min-height:100%;display:flex;background:rgba(15,23,42,.5)}
+.voile--centre{justify-content:center;align-items:flex-start;padding:120px 16px 48px}
+.voile--droite{justify-content:flex-end;align-items:stretch}
+.bouton-fermer{display:inline-grid;place-items:center;width:36px;height:36px;flex:none;border:0;border-radius:10px;background:transparent;color:var(--tx2);cursor:pointer}
+.bouton-fermer:hover{background:var(--m1-fond-gris);color:var(--tx)}
+.bouton-fermer:focus-visible{outline:2px solid var(--p500);outline-offset:2px}
+.bouton-fermer .i{width:20px;height:20px}
+.fenetre{width:min(560px,100%);display:grid;gap:18px;padding:22px 24px;border-radius:18px;background:var(--sf);box-shadow:var(--m1-ombre-menu);container:fenetre / inline-size}
+.fenetre__tete{display:flex;align-items:flex-start;gap:14px;min-width:0}
+.fenetre__icone{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;flex:none;background:var(--m1-accent-fond);color:var(--m1-accent-texte)}
+.fenetre__icone .i{width:22px;height:22px}
+.fenetre__titres{flex:1;min-width:0;display:grid;gap:2px}
+.fenetre__titre{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0;font-size:18px;line-height:25px;font-weight:700;letter-spacing:-.015em;color:var(--tx)}
+.fenetre__sous-titre{margin:0;font-size:13.5px;line-height:20px;color:var(--tx2)}
+.fenetre__pied{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:10px;padding-top:16px;border-top:1px solid var(--m1-trait)}
+.panneau-lateral{width:min(780px,100%);display:flex;flex-direction:column;background:var(--bg);box-shadow:-24px 0 48px -24px rgba(15,23,42,.45),0 0 0 1px var(--ring2);container:panneau / inline-size}
+.panneau-lateral__tete{display:flex;align-items:flex-start;gap:14px;padding:20px 24px;background:var(--sf);border-bottom:1px solid var(--m1-trait)}
+.panneau-lateral__titres{flex:1;min-width:0;display:grid;gap:4px}
+.panneau-lateral__surtitre{margin:0;font-size:12.5px;line-height:18px;font-weight:600;color:var(--tx2)}
+.panneau-lateral__nom{margin:0;font-size:20px;line-height:26px;font-weight:700;letter-spacing:-.015em;color:var(--tx)}
+.panneau-lateral__corps{flex:1;display:grid;align-content:start;gap:16px;padding:20px 24px 28px}
+.panneau-lateral__pied{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:16px 24px;background:var(--sf);border-top:1px solid var(--m1-trait)}
+.panneau-lateral__pied .bouton--discret{margin-right:auto}
+
+.panneau-lateral .barre-outils .champ-recherche{flex:1 1 100%;margin-left:0}
+/* ------------------------------------------------------------------ 27. tuiles à choisir : rôle du compte */
+.tuiles-choix{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.tuile-choix{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:2px 12px;padding:14px 16px;border-radius:14px;background:var(--sf);box-shadow:0 1px 2px rgba(16,24,40,.05),0 0 0 1px var(--ring2);cursor:pointer;min-width:0}
+.tuile-choix:hover{box-shadow:var(--m1-ombre-survol)}
+.tuile-choix:has(input:focus-visible){outline:2px solid var(--p500);outline-offset:2px}
+.tuile-choix__icone{grid-row:span 2;display:grid;place-items:center;width:40px;height:40px;border-radius:11px;background:var(--m1-tuile-fond);color:var(--m1-tuile)}
+.tuile-choix__icone .i{width:20px;height:20px}
+.tuile-choix--vendeur{--m1-tuile:var(--m1-role-vendeur); --m1-tuile-fond:var(--m1-role-vendeur-fond)}
+.tuile-choix--observateur{--m1-tuile:var(--m1-role-observateur); --m1-tuile-fond:var(--m1-role-observateur-fond)}
+.tuile-choix__nom{font-size:15px;line-height:21px;font-weight:650;color:var(--tx)}
+.tuile-choix__detail{grid-column:2;font-size:13px;line-height:18px;color:var(--tx2)}
+.tuile-choix__radio{grid-column:3;grid-row:1 / span 2;display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--sf);box-shadow:inset 0 0 0 2px var(--m1-bord-etat)}
+.tuile-choix__radio::after{content:'';width:10px;height:10px;border-radius:50%;background:transparent}
+.tuile-choix:has(input:checked){background:var(--m1-accent-fond);box-shadow:inset 0 0 0 2px var(--m1-accent-trait)}
+.tuile-choix:has(input:checked) .tuile-choix__radio{box-shadow:inset 0 0 0 2px var(--m1-accent-trait)}
+.tuile-choix:has(input:checked) .tuile-choix__radio::after{background:var(--m1-accent-trait)}
+
+/* ------------------------------------------------------------------ 28. autorisations : compteur, groupes, puces à cocher */
+.resume-autorisations{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:8px 18px;padding:16px 18px;border-radius:14px;background:var(--sf);box-shadow:var(--m1-ombre);min-width:0}
+.resume-autorisations__nombre{grid-row:span 2;margin:0;font-size:34px;line-height:40px;font-weight:700;letter-spacing:-.03em;color:var(--tx);font-variant-numeric:tabular-nums;white-space:nowrap}
+.resume-autorisations__nombre small{font-size:15px;font-weight:600;letter-spacing:0;color:var(--tx2)}
+.resume-autorisations__ligne{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0;font-size:13.5px;line-height:20px;color:var(--tx2)}
+.resume-autorisations .jauge{margin-top:0}
+.legende{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;line-height:18px;color:var(--tx2);white-space:nowrap}
+.point-modele{display:inline-block;width:7px;height:7px;border-radius:50%;flex:none;background:var(--m1-accent-trait)}
+.groupe-autorisations{display:grid;border-radius:16px;background:var(--sf);box-shadow:var(--m1-ombre);overflow:hidden;min-width:0}
+.groupe-autorisations__tete{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;padding:14px 18px}
+.groupe-autorisations__titre{display:flex;align-items:center;gap:8px;margin:0;font-size:15px;line-height:22px;font-weight:650;color:var(--tx)}
+.groupe-autorisations__titre .i{width:18px;height:18px;color:var(--tx2)}
+.groupe-autorisations--vente .groupe-autorisations__tete{background:var(--m1-accent-fond)}
+.groupe-autorisations--vente .groupe-autorisations__titre .i{color:var(--m1-accent-texte)}
+.groupe-autorisations__note{display:flex;align-items:flex-start;gap:8px;margin:0;padding:12px 18px;border-top:1px solid var(--m1-trait);font-size:13px;line-height:18px;color:var(--tx2)}
+.groupe-autorisations__note .i{width:16px;height:16px;flex:none;margin-top:1px}
+.ligne-autorisations{display:grid;grid-template-columns:196px minmax(0,1fr);align-items:start;gap:8px 16px;padding:12px 18px;border-top:1px solid var(--m1-trait)}
+.ligne-autorisations--seule{grid-template-columns:minmax(0,1fr)}
+.ligne-autorisations__domaine{display:flex;align-items:center;gap:10px;min-width:0;min-height:32px}
+.ligne-autorisations__icone{display:grid;place-items:center;width:30px;height:30px;border-radius:9px;flex:none;background:var(--m1-fond-gris);color:var(--tx2)}
+.ligne-autorisations__icone .i{width:17px;height:17px}
+.ligne-autorisations__textes{display:grid;flex:1;min-width:0}
+.ligne-autorisations__nom{min-width:0;font-size:14px;line-height:20px;font-weight:600;color:var(--tx)}
+.ligne-autorisations__compte{font-size:12.5px;line-height:18px;font-weight:600;color:var(--tx2);font-variant-numeric:tabular-nums;white-space:nowrap}
+.ligne-autorisations__puces{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.puce-autorisation{display:inline-flex;align-items:center;gap:7px;min-height:32px;max-width:100%;padding:4px 11px 4px 7px;border-radius:9px;background:var(--sf);box-shadow:inset 0 0 0 1px var(--ring2);font:500 13px/18px var(--f-b);color:var(--tx);cursor:pointer}
+.puce-autorisation:has(input:focus-visible){outline:2px solid var(--p500);outline-offset:2px}
+.puce-autorisation__case{display:grid;place-items:center;width:18px;height:18px;flex:none;border-radius:5px;background:var(--sf);box-shadow:inset 0 0 0 1.5px var(--m1-bord-etat);color:transparent}
+.puce-autorisation__case .i{width:12px;height:12px;stroke-width:3.2}
+.puce-autorisation:has(input:checked){background:var(--m1-accent-fond);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--m1-accent-trait) 55%,transparent)}
+.puce-autorisation:has(input:checked) .puce-autorisation__case{background:var(--m1-accent-trait);box-shadow:none;color:var(--sf)}
+.puce-autorisation--verrouillee{cursor:not-allowed;background:var(--m1-fond-doux);color:var(--tx2)}
+.puce-autorisation--verrouillee>.i{width:16px;height:16px;flex:none;color:var(--tx2)}
+
+/* ------------------------------------------------------------------ 29. mode sombre du voile */
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]) .voile{background:rgba(0,0,0,.66)}
+  :root:not([data-theme="light"]) .panneau-lateral{box-shadow:-24px 0 48px -24px rgba(0,0,0,.9),0 0 0 1px var(--ring2)}
+}
+:root[data-theme="dark"] .voile{background:rgba(0,0,0,.66)}
+:root[data-theme="dark"] .panneau-lateral{box-shadow:-24px 0 48px -24px rgba(0,0,0,.9),0 0 0 1px var(--ring2)}
+
+/* ------------------------------------------------------------------ 30. largeurs des écrans du temps 2 */
+@container main (max-width:860px){
+  .recapitulatif{grid-template-columns:minmax(0,1fr)}
+}
+@container main (max-width:620px){
+  .carte__pied .bouton{flex:1 1 auto}
+  .entete-page__marques{margin-top:8px}
+  .champ--seul-sur-telephone{grid-column:1/-1}
+}
+@container panneau (max-width:620px){
+  .panneau-lateral__tete{padding:16px}
+  .panneau-lateral__corps{padding:16px 16px 24px;gap:14px}
+  .panneau-lateral__pied{padding:14px 16px}
+  .panneau-lateral__pied .bouton{flex:1 1 auto}
+  .panneau-lateral__pied .bouton--discret{flex:1 1 100%;margin-right:0}
+  .tuiles-choix{grid-template-columns:minmax(0,1fr)}
+  .resume-autorisations{padding:14px 16px;gap:6px 14px}
+  .resume-autorisations__nombre{font-size:28px;line-height:34px}
+  .groupe-autorisations__tete{padding:12px 14px}
+  .groupe-autorisations__note{padding:12px 14px}
+  .ligne-autorisations{grid-template-columns:minmax(0,1fr);gap:8px;padding:12px 14px}
+  .ligne-autorisations__textes{display:flex;align-items:baseline;gap:10px}
+  .ligne-autorisations__nom{flex:1}
+  .barre-outils .champ-recherche{flex:1 1 100%;margin-left:0}
+  .bulle-i{position:static}
+  .bulle-i .bulle-i__texte{top:auto;left:16px;right:16px;width:auto;margin-top:28px}
+}
+@container fenetre (max-width:460px){
+  .fenetre__pied .bouton{flex:1 1 0}
+}
+@media (max-width:640px){
+  .voile--centre{padding:72px 12px 32px}
+  .fenetre{padding:18px 16px;border-radius:16px}
+}
+
+/* ------------------------------------------------------------------ 31. confirmation du retrait d'une activité : les autorisations perdues, compte par compte */
+.fenetre--retrait{width:min(620px,100%)}
+.fenetre__icone--attention{background:var(--m1-att-fond);color:var(--m1-att-texte)}
+.fenetre__texte{margin:0;font:400 14.5px/22px var(--f-b);color:var(--tx2)}
+.retrait{display:grid;gap:10px}
+.retrait__titre{margin:0;font:650 14px/20px var(--f-b);color:var(--tx)}
+.retrait__comptes{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.retrait__compte{display:grid;gap:10px;padding:12px 14px;border-radius:14px;background:var(--m1-fond-doux);box-shadow:inset 0 0 0 1px var(--ring)}
+.retrait__tete{display:flex;align-items:center;gap:12px;min-width:0}
+.retrait__tete .avatar{width:38px;height:38px;font-size:13px}
+.retrait__qui{flex:1;min-width:0;display:grid;gap:3px}
+.retrait__nom{margin:0;display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;font:650 15px/20px var(--f-b);color:var(--tx)}
+.retrait__nombre{flex:none;font:600 12.5px/18px var(--f-b);color:var(--m1-dan-texte);white-space:nowrap}
+.retrait__acces{display:flex;align-items:center;gap:5px;margin:0;font-size:12.5px;line-height:18px;color:var(--tx2)}
+.retrait__acces .i{width:14px;height:14px;flex:none}
+.retrait__autorisations{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.retrait__autorisation{display:inline-flex;align-items:center;gap:6px;min-height:30px;max-width:100%;padding:3px 11px 3px 8px;border-radius:9px;background:var(--m1-dan-fond);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--m1-dan-texte) 24%,transparent);font:600 13px/18px var(--f-b);color:var(--m1-dan-texte)}
+.retrait__autorisation .i{width:14px;height:14px;flex:none;stroke-width:2.4}
+.etiquette-role--administrateur{background:var(--m1-accent-fond);color:var(--m1-accent-texte)}
+.avatar--administrateur{background:var(--m1-accent-fond);color:var(--m1-accent-texte)}
+@container fenetre (max-width:460px){
+  .fenetre--retrait .fenetre__pied{flex-direction:column-reverse}
+  .fenetre--retrait .fenetre__pied .bouton{flex:1 1 auto;white-space:normal;text-align:center}
+  .retrait__tete{align-items:flex-start}
+}

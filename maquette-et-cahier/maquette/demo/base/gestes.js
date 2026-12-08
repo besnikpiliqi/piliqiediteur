@@ -31,14 +31,28 @@
      écriture, même par une transaction qu'il aurait reçue, lève et annule tout. Aucun fichier des gestes ne nomme le
      moteur, même par __base (C7) : la cible et l'action lisent par tx, le rejeu par ses outils ;
    - reponse : pour un geste à jeton (obligatoire), et pour lui seul, la forme de son résultat, champ par champ, hors de
-     type, id et session : 'valeur' (des données, ni fonction ni objet qui en porte, et aucun uuid, ni dans un texte ni
-     dans une clé, à aucune profondeur : une ligne se désigne par { reference }) ou { reference: '<table>' } (l'uuid
-     d'une ligne de cette table, ou null). Le serveur la tient pour la demande neuve comme pour le rejeu : seuls ses champs
-     sortent, un champ non déclaré, une clé symbole ou un uuid dans un champ 'valeur' est une erreur du code ; chaque
-     référence se relit dans la portée de la session, et une ligne que l'auteur ne voit pas rend Introuvable, sans rien
+     type, id et session :
+     - 'valeur' : des données, ni fonction ni objet qui en porte, et aucun uuid, ni dans un texte ni dans une clé, à
+       aucune profondeur (une ligne se désigne par { reference }) ; jamais un texte libre tapé par un utilisateur, qui
+       peut porter n'importe quoi : il sort par { colonne }, ou l'écran le relit par { reference } ;
+     - { reference: '<table>' } : l'uuid d'une ligne de cette table, ou null ;
+     - { colonne: '<colonne>' } : une colonne de la ligne même du résultat, de la table `resultat`, que le serveur lit
+       lui-même sur cette ligne relue dans la portée de la session, telle que Lire la montre (une colonne « vue de la
+       société » ou « vue de l'équipe » sort null au lecteur qu'elle ne nomme pas) ; ni l'action ni le rejeu ne la
+       rendent ; jamais id, uuid, *_id, une référence vers une autre ligne (qui passe par { reference }) ni une colonne
+       secrète.
+     Le serveur la tient pour la demande neuve comme pour le rejeu : seuls ses champs sortent, dans son ordre ; un champ
+     non déclaré, un champ { colonne } rendu par l'action ou le rejeu, une clé symbole ou un uuid dans un champ 'valeur'
+     est une erreur du code ; chaque référence se relit dans la portée de la session, et une ligne que l'auteur ne voit
+     pas, ou une ligne du résultat qu'il ne voit pas quand la forme en lit une colonne, rend Introuvable, sans rien
      rendre ;
-   - confirmation(resultat, donnees) : la clé et les paramètres du message de confirmation (facultatif), calculés dans
-     la transaction, avant sa validation.
+   - resultat : pour un geste à jeton dont la forme lit une colonne ({ colonne }), et pour lui seul, la table de la ligne
+     de son résultat (une table désignée par un uuid, qui a une politique de lecture) ; le serveur refuse un résultat
+     d'une autre table ;
+   - confirmation : la clé et les paramètres du message de confirmation (facultatif), calculés dans la transaction,
+     avant sa validation ; confirmation(reponse) pour un geste à jeton, sur la réponse mise en forme (exactement ce qui
+     sort : type public, uuid, champs de la forme, colonnes lues comme Lire les montre), jamais sur le résultat brut ;
+     confirmation(resultat, donnees) pour un geste sans jeton, sur le résultat publié et les données de la demande.
 
    Le catalogue se scelle après le chargement de la page (GESTES.sceller, appelé par build.py et par
    tests/base/charger.js) : plus aucun geste ne s'y déclare ensuite.
@@ -49,7 +63,7 @@ const GESTES = (() => {
   'use strict';
 
   const ESPACES = Object.freeze(['public', 'lien', 'etablissement', 'societe', 'cabinet']);
-  const CHAMPS = Object.freeze(['espace', 'autorisation', 'jeton', 'avant', 'session', 'cible', 'action', 'rejouer', 'reponse', 'confirmation']);
+  const CHAMPS = Object.freeze(['espace', 'autorisation', 'jeton', 'avant', 'session', 'cible', 'action', 'rejouer', 'reponse', 'resultat', 'confirmation']);
   /** Les champs du résultat que le serveur lit lui-même, hors de la forme de la réponse. */
   const CHAMPS_DU_SERVEUR = Object.freeze(['type', 'id', 'uuid', 'session']);
   const catalogue = new Map();
@@ -68,14 +82,42 @@ const GESTES = (() => {
     return (colonnes.uuid !== undefined && colonnes.uuid.type === 'uuid') || (colonnes.id !== undefined && colonnes.id.type === 'uuid');
   }
 
+  /** Vrai pour un objet simple dont la seule clé est `cle` : { reference: … } ou { colonne: … }. */
+  function sorteA(sorte, cle) {
+    return sorte !== null && typeof sorte === 'object' && !Array.isArray(sorte) && Object.keys(sorte).join(',') === cle;
+  }
+
   /**
-   * La forme de la réponse d'un geste à jeton, contrôlée et gelée : un objet simple, champ → 'valeur' ou
-   * { reference: '<table>' } ; aucun champ que le serveur lit lui-même (type, id, uuid, session) ni qui finit par
-   * « _id » ; une référence vise une table du schéma désignée par un uuid.
+   * La table de la ligne du résultat d'un geste à jeton (resultat), qu'il déclare quand la forme de sa réponse lit une
+   * colonne de cette ligne ({ colonne }), et alors seulement : une table du schéma désignée par un uuid, qui a une
+   * politique de lecture ; null sinon.
    */
-  function formeDeLaReponse(nom, reponse) {
+  function tableDuResultat(nom, definition, reponse) {
+    const resultat = definition.resultat === undefined ? null : definition.resultat;
+    const litUneColonne = reponse !== null && typeof reponse === 'object'
+      && Object.values(reponse).some((sorte) => sorte !== null && typeof sorte === 'object' && Object.prototype.hasOwnProperty.call(sorte, 'colonne'));
+    if (resultat === null && litUneColonne) {
+      throw erreur(`${nom} : la forme de la réponse lit une colonne de la ligne du résultat : le geste déclare la table de cette ligne (resultat)`);
+    }
+    if (resultat !== null && !litUneColonne) {
+      throw erreur(`${nom} : resultat n'existe que pour un geste dont la forme de la réponse lit une colonne de la ligne du résultat ({ colonne })`);
+    }
+    if (resultat !== null && (!aUnUuid(resultat) || !__base.lectures.TABLES_AVEC_POLITIQUE.includes(resultat))) {
+      throw erreur(`${nom} : resultat est une table du schéma désignée par un uuid, qui a une politique de lecture`);
+    }
+    return resultat;
+  }
+
+  /**
+   * La forme de la réponse d'un geste à jeton, contrôlée et gelée : un objet simple, champ → 'valeur',
+   * { reference: '<table>' } ou { colonne: '<colonne>' } ; aucun champ que le serveur lit lui-même (type, id, uuid,
+   * session) ni qui finit par « _id » ; une référence vise une table du schéma désignée par un uuid ; une colonne est
+   * une valeur que Lire montre de la ligne même du résultat, dans la table `resultat` (tableDuResultat) :
+   * __base.lectures.valeurDeLaLigne, ni id, ni uuid, ni *_id, ni référence vers une autre ligne, ni colonne secrète.
+   */
+  function formeDeLaReponse(nom, reponse, resultat) {
     if (reponse === null || typeof reponse !== 'object' || Array.isArray(reponse)) {
-      throw erreur(`${nom} : reponse est un objet champ → 'valeur' ou { reference: '<table>' }`);
+      throw erreur(`${nom} : reponse est un objet champ → 'valeur', { reference: '<table>' } ou { colonne: '<colonne>' }`);
     }
     return Object.freeze(Object.fromEntries(Object.keys(reponse).map((champ) => {
       if (!/^[a-z][a-z0-9_]*$/u.test(champ) || CHAMPS_DU_SERVEUR.includes(champ) || champ.endsWith('_id')) {
@@ -85,10 +127,16 @@ const GESTES = (() => {
       if (sorte === 'valeur') {
         return [champ, 'valeur'];
       }
-      if (sorte === null || typeof sorte !== 'object' || Array.isArray(sorte) || Object.keys(sorte).join(',') !== 'reference' || !aUnUuid(sorte.reference)) {
-        throw erreur(`${nom} : le champ ${champ} de reponse vaut 'valeur' ou { reference: '<table du schéma désignée par un uuid>' }`);
+      if (sorteA(sorte, 'reference') && aUnUuid(sorte.reference)) {
+        return [champ, Object.freeze({ reference: sorte.reference })];
       }
-      return [champ, Object.freeze({ reference: sorte.reference })];
+      if (sorteA(sorte, 'colonne')) {
+        if (!__base.lectures.valeurDeLaLigne(resultat, sorte.colonne)) {
+          throw erreur(`${nom} : le champ ${champ} de reponse lit ${String(sorte.colonne)}, qui n'est pas une valeur de la ligne de ${resultat} que Lire montre (ni id, ni uuid, ni *_id, ni référence vers une autre ligne, ni colonne secrète, ni colonne d'une autre table)`);
+        }
+        return [champ, Object.freeze({ colonne: sorte.colonne })];
+      }
+      throw erreur(`${nom} : le champ ${champ} de reponse vaut 'valeur' ou { reference: '<table du schéma désignée par un uuid>' }, ou { colonne: '<colonne de la ligne du résultat>' }`);
     })));
   }
 
@@ -153,7 +201,8 @@ const GESTES = (() => {
     if (jeton === null && reponse !== null) {
       throw erreur(`${nom} : reponse n'existe que pour un geste à jeton`);
     }
-    const forme = reponse === null ? null : formeDeLaReponse(nom, reponse);
+    const resultat = tableDuResultat(nom, definition, reponse);
+    const forme = reponse === null ? null : formeDeLaReponse(nom, reponse, resultat);
     if (definition.session !== undefined && typeof definition.session !== 'boolean') {
       throw erreur(`${nom} : session est un booléen`);
     }
@@ -171,6 +220,7 @@ const GESTES = (() => {
       action: definition.action,
       rejouer: definition.rejouer || null,
       reponse: forme,
+      resultat,
       confirmation: definition.confirmation || null,
     }));
   }

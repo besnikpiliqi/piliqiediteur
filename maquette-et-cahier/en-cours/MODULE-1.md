@@ -288,7 +288,7 @@ Décisions du coordinateur :
     - dans un champ `'valeur'`, `donneesSeules` les refusait déjà.
   - Uuid dans un champ `'valeur'` : `porteUnUuid` (`serveur.js`) refuse un uuid dans un texte ou dans une clé, à toute profondeur, en minuscules comme en majuscules, même au milieu d'un texte (« une ligne se désigne par { reference } »).
     - L'identifiant de connexion n'a jamais ce format : 8 chiffres, contrôle `identifiants_forme` de la base (`^[1-9][0-9]{7}$`). Le rôle non plus : une liste fermée.
-    - Le nom saisi, si : `texteObligatoire` l'accepte. Un nom au format uuid, ou qui en contient un, rend donc `refus.base.structure` à `compte.creer` et `administrateur.creer` : c'est une question à l'éditeur.
+    - Le nom saisi, si : `texteObligatoire` l'accepte. Un nom au format uuid, ou qui en contient un, rendait donc `refus.base.structure` à `compte.creer` et `administrateur.creer` : régression tranchée par le coordinateur (le nom sort par `{ colonne }`, voir plus bas).
   - Un geste à jeton ne change jamais la session : `GESTES.declarer` refuse `session: true` avec un jeton.
   - En-têtes de `gestes.js` et `serveur.js`, commentaire de `__base.sortie` ; plan, 1.9 (forme de la réponse, réponse vérifiée, gestes à jeton).
 - [x] Tests ajoutés, 7 :
@@ -308,7 +308,30 @@ Décisions du coordinateur :
     - 11 des miens, dont l'annulation de chaque point : les deux couches des clés symbole, le contrôle des uuid, le refus de `session: true`.
   - sondes : c01 à 0 écart ; t01 à 0 écart ; c02 b (variante uuid) et c refusés, 1 écart restant, la variante « nom » de b, risque de revue déjà noté.
   - tests Node : 2447 avant, 2454 après, tous verts. `run-all.sh` : « TOUT EST VERT ».
-- Question à l'éditeur : un nom de compte saisi au format uuid. Recommandation : un refus de saisie métier, en français, à la création du compte.
+- Un nom de compte saisi au format uuid : tranché par le coordinateur, sans règle nouvelle ni refus de saisie (le nom sort par `{ colonne }`, lu par `Lire` sur la ligne du compte ; au rejeu, il se lit tel qu'il est alors, comme la visibilité de la ligne).
+
+Régression relevée par le coordinateur après `81432ab8` : `nom` est déclaré `'valeur'` dans la forme de `compte.creer` et de `administrateur.creer` ; un nom tapé qui contient un uuid donne donc une erreur technique (`refus.base.structure`) au lieu de créer le compte. Décision : le contrôle des uuid des champs `'valeur'` reste ; une colonne de la ligne du résultat se déclare `{ colonne }`, lue par le serveur sur cette seule ligne, relue dans la portée par `Lire` (projection comprise) ; la confirmation se construit sur la réponse mise en forme, jamais sur le résultat brut.
+
+- [x] Corrections (08/12/2026), non commitées :
+  - Nouvelle sorte de champ de la forme, `{ colonne: '<colonne>' }` : une colonne de la ligne même du résultat, que le serveur lit lui-même ; ni l'action ni le rejeu ne la rendent, sinon c'est une erreur du code.
+    - Le geste déclare alors la table de cette ligne, `resultat`, et alors seulement (`gestes.js`, `tableDuResultat`, `formeDeLaReponse`) : une table désignée par un uuid, qui a une politique de lecture.
+    - La colonne est une valeur de cette ligne que `Lire` montre (`lire.js`, `__base.lectures.valeurDeLaLigne`) : le catalogue refuse id, uuid, `*_id`, une colonne de type uuid, une référence vers une autre ligne (`cree_par`), un json qui déclare des références, une colonne secrète, inexistante ou d'une autre table, une table sans politique.
+    - `serveur.js` : `lecturesDeLaReponse` (la portée, et la projection de `Lire` sur la transaction et la session validée) ; `ligneCommeLire` relit la seule ligne `{ type, uuid }` du résultat, projetée, `Introuvable` quand l'auteur ne la voit pas, dès la demande neuve ; un résultat d'une autre table que `resultat` est une erreur du code ; `champsDeLaForme` suit l'ordre de la forme ; `valeurRendue` garde les contrôles des champs `'valeur'` (uuid compris) et `{ reference }`.
+    - Au rejeu, la colonne se lit sur la ligne telle qu'elle est alors : un nom changé entre la demande neuve et le rejeu sort changé (lu, non testé).
+  - La confirmation d'un geste à jeton reçoit la seule réponse mise en forme, `confirmation(reponse)`, exactement ce qui sort ; celle d'un geste sans jeton, qui n'a pas de forme, garde `confirmation(resultat, donnees)`. L'ordre ne change pas : résultat, forme, confirmation, `__base.sortie.verifier`, validation.
+  - `compte.creer` et `administrateur.creer` : `nom: { colonne: 'name' }` et `resultat: 'users'` ; l'action et le rejeu ne rendent plus `nom` ; les confirmations lisent `reponse.nom`. Le catalogue n'a pas d'autre geste à jeton.
+  - En-têtes de `gestes.js` et `serveur.js`, commentaire des deux gestes ; plan, 1.9 : bloc de déclaration, les trois sortes, la convention (un texte libre tapé ne sort jamais dans un champ `'valeur'`), la confirmation, l'étape 6.
+- [x] Tests ajoutés, 5, dans `jetons.test.js` :
+  - un nom qui porte un uuid (exact, en majuscules, au milieu d'un texte, celui d'un compte invisible de l'auteur ou d'une autre société) crée le compte, par `compte.creer` (P@societe, R@A1) et par `administrateur.creer` ; réponse rejouée identique à la neuve, nom compris et dans le même ordre ; la confirmation et son texte portent le nom ;
+  - rejeu d'un compte au nom qui porte un uuid, que l'auteur ne voit plus (nommé responsable, devenu administrateur) : `page.introuvable`, sans le nom, l'uuid ni l'identifiant ;
+  - `mot_de_passe_est_l_identifiant`, « vue de l'équipe », lue par `{ colonne }` : sa valeur pour P@societe, P@A1, R@A1 et le compte lui-même, `null` pour AT et AS, à la demande neuve comme au rejeu ; la confirmation ne reçoit qu'un argument, gelé, égal à la réponse (ni `id`, ni données) ;
+  - seule la ligne du résultat se lit : invisible, `page.introuvable` dès la demande neuve, sans rien d'elle ; un champ `{ colonne }` rendu par l'action ou le rejeu, ou un résultat d'une autre table, est refusé sans rien écrire, jeton libre ;
+  - les refus de déclaration de `{ colonne }` et de `resultat` (27 cas), la forme gardée copiée et gelée.
+- [x] Test existant changé : « E2 : chaque geste à jeton du catalogue déclare la forme de sa réponse » attend `nom: { colonne: 'name' }` et `resultat: 'users'` (règle : la décision du coordinateur, un texte libre tapé ne sort jamais dans un champ `'valeur'`). Aucun test existant n'attendait le refus d'un nom au format uuid.
+- [x] Preuves :
+  - mutations : 24 mutants, 24 tués, dont la colonne lue brute dans la transaction et par le lecteur de la portée sans projection, lue sur une autre ligne, la confirmation sur le résultat brut ou avec les données, le contrôle des uuid des `'valeur'` retiré, le rejeu ou l'action qui rend lui-même `nom`, chaque refus de déclaration ;
+  - sondes : `nom-au-format-uuid` crée le compte (ok partout) ; t01, t04, c01 et c07 à 0 écart ; c02 à 1 écart, la variante « nom » de b, un geste d'essai qui sort le nom d'une autre ligne par un champ `'valeur'`, ce que la convention interdit et que le serveur ne peut pas reconnaître ;
+  - tests Node : 2454 avant, 2459 après, tous verts. `run-all.sh` : « TOUT EST VERT ».
 
 ### Fin du module
 

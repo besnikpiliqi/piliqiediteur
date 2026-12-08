@@ -21,7 +21,8 @@ Il sert de référence à la session qui construira ces écrans et ces tables da
   - les règles, dans `.claude/rules/` de la branche du code ;
   - les tables et leur isolation, dans `cahier/2-base-de-donnees.md` ;
   - la procédure de construction, dans `cahier/3-realisation.md` ;
-  - le plan de construction, dans l'ordre des lots ;
+  - le tableau de correspondance entre chaque règle de la base, la réaction de la maquette et leurs tests, dans `cahier/6-correspondance-base-maquette.md` ;
+  - le plan de construction, dans `cahier/5-plan-de-construction.md`, dans l'ordre des lots ;
   - l'état du chantier, dans `ETAT.md`.
 - Aucun code de PILIQI ne s'écrit avant que l'éditeur dise « commence à créer le code ». Le code suit alors le plan noté, lot par lot, dans une branche de travail du code.
 
@@ -59,7 +60,9 @@ maquette-et-cahier/
 │   ├── 1-cahier-des-charges.md                     onglet principal (36 sections, modules M01 à M25)
 │   ├── 2-base-de-donnees.md                        tables, clés, isolation (RG-BD, RG-OCC)
 │   ├── 3-realisation.md                            de la table à l'écran : migration, modèle…
-│   └── 4-a-faire-verifier-par-un-professionnel.md  décisions LP1, LP2, LP3 en attente d'avis
+│   ├── 4-a-faire-verifier-par-un-professionnel.md  décisions de Claude sur chaque point de loi
+│   ├── 5-plan-de-construction.md                   le plan qui construit PILIQI de A à Z
+│   └── 6-correspondance-base-maquette.md           chaque règle de la base, sa réaction dans la maquette, leurs tests
 └── maquette/
     ├── piliqi-demo.html      la maquette construite : un seul fichier, à ouvrir dans un navigateur
     ├── demo/                 sources : app-*.js, app*.css, seed.json, build.py, gen*.py

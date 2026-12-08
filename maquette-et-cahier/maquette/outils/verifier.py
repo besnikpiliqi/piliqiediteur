@@ -1,4 +1,4 @@
-"""Les contrôles de chaque construction de la maquette (plan, 1.16 : C1 à C16).
+"""Les contrôles de chaque construction de la maquette (plan, 1.16 : C0 à C17).
 
 build.py appelle verifier.verifier() avant d'écrire la page ; chaque contrôle rend la liste de ses échecs, chacun un
 message qui dit quoi corriger. Les contrôles qui lisent la page chargée (tables, moteur, messages, gestes, référentiels,
@@ -93,6 +93,7 @@ def chemins(maquette):
         'regle': maquette.parent.parent / '.claude' / 'rules' / 'isolation-et-lectures.md',
         'regles': maquette.parent.parent / '.claude' / 'rules',
         'claude': maquette.parent.parent / 'CLAUDE.md',
+        'depot': maquette.resolve().parent.parent,
     }
 
 
@@ -1168,8 +1169,72 @@ def c16_cahier_des_tests(c):
     return echecs
 
 
+# ---------------------------------------------------------------------------------------------------------------------
+# C17 : la reprise du code existant (cahier/8-reprise-du-code-existant/, décision de l'éditeur du 08/12/2026).
+# ---------------------------------------------------------------------------------------------------------------------
+
+REPRISE = '8-reprise-du-code-existant'
+INDEX_DE_LA_REPRISE = '0-index.md'
+HORS_DE_LA_REPRISE = ('maquette-et-cahier/', '.claude/', 'notes/')
+FICHIERS_HORS_DE_LA_REPRISE = ('CLAUDE.md',)
+LIGNE_DE_LA_REPRISE = re.compile(r'^\| `([^`]+)` \| ')
+
+
+def liste_de_reference(depot):
+    """La liste de référence de cahier/8 : les fichiers que git suit à la racine du dépôt, hors maquette-et-cahier/,
+    .claude/, notes/ et CLAUDE.md. Git absent ou dossier hors d'un dépôt : RuntimeError, que verifier() rend en échec."""
+    try:
+        sortie = subprocess.run(['git', '-C', str(depot), 'ls-files', '-z'], capture_output=True, check=True).stdout
+    except (OSError, subprocess.CalledProcessError) as erreur:
+        raise RuntimeError(f'C17 : la liste de référence de cahier/{REPRISE}/ se lit par « git ls-files » à la racine du dépôt ({depot}), qui a échoué : {erreur}') from erreur
+    return sorted(f for f in sortie.decode('utf-8').split('\0')
+                  if f and not f.startswith(HORS_DE_LA_REPRISE) and f not in FICHIERS_HORS_DE_LA_REPRISE)
+
+
+def lignes_de_la_reprise(dossier):
+    """Chaque fichier cité en première colonne d'un tableau de cahier/8 (hors 0-index.md) : {fichier: [« partie.md, ligne N »]}."""
+    cites = {}
+    for partie in sorted(pathlib.Path(dossier).glob('*.md')):
+        if partie.name == INDEX_DE_LA_REPRISE:
+            continue
+        for numero, ligne in enumerate(lire(partie).splitlines(), 1):
+            trouve = LIGNE_DE_LA_REPRISE.match(ligne)
+            if trouve:
+                cites.setdefault(trouve.group(1), []).append(f'{partie.name}, ligne {numero}')
+    return cites
+
+
+def controler_la_reprise(liste, dossier, depot):
+    """C17 sur une liste de référence et un dossier de cahier/8 : chaque fichier de la liste y a exactement une ligne,
+    et chaque fichier cité est un fichier de la liste, présent dans le dépôt."""
+    dossier = pathlib.Path(dossier)
+    if not dossier.is_dir():
+        return [f'C17 : cahier/{REPRISE}/ absent ; chaque fichier du code existant y a sa ligne (décision de l\'éditeur du 08/12/2026)']
+    cites = lignes_de_la_reprise(dossier)
+    reference = set(liste)
+    echecs = []
+    for fichier in liste:
+        lieux = cites.get(fichier, [])
+        if not lieux:
+            echecs.append(f'C17 : `{fichier}` absent de cahier/{REPRISE}/ ; lui écrire sa ligne (sort, lot, ce qui change) dans la partie de son dossier')
+        elif len(lieux) > 1:
+            echecs.append(f'C17 : `{fichier}` cité {len(lieux)} fois dans cahier/{REPRISE}/ ({" ; ".join(lieux)}) ; une seule ligne par fichier')
+    for fichier, lieux in sorted(cites.items()):
+        if fichier not in reference:
+            echecs.append(f'C17 : `{fichier}`, cité dans cahier/{REPRISE}/ ({" ; ".join(lieux)}), n\'est pas un fichier du dépôt hors maquette-et-cahier/, .claude/, notes/ et CLAUDE.md ; corriger son chemin ou retirer sa ligne')
+        elif not (pathlib.Path(depot) / fichier).is_file():
+            echecs.append(f'C17 : `{fichier}`, cité dans cahier/{REPRISE}/ ({" ; ".join(lieux)}), n\'existe plus dans la copie de travail')
+    return echecs
+
+
+def c17_reprise_du_code_existant(c):
+    """C17 : chaque fichier de la liste de référence figure exactement une fois dans cahier/8, et chaque fichier cité
+    existe (cahier/8-reprise-du-code-existant/0-index.md, « Méthode »)."""
+    return controler_la_reprise(liste_de_reference(c['depot']), c['cahier'] / REPRISE, c['depot'])
+
+
 def verifier(maquette, html, publique=False):
-    """Lance C0 à C16 ; rend la liste des messages d'échec (vide quand tout passe). `NOTES` dit ce qui attend encore."""
+    """Lance C0 à C17 ; rend la liste des messages d'échec (vide quand tout passe). `NOTES` dit ce qui attend encore."""
     c = chemins(maquette)
     del NOTES[:]
     echecs = []
@@ -1178,7 +1243,7 @@ def verifier(maquette, html, publique=False):
     if echecs:
         return echecs
     try:
-        for controle in (c2_compte_des_tables, c3_tables_en_service, c4_declencheurs, c5_cascades, c6_messages, c7_lectures_directes, c7_mode_strict, c8_cles_de_s, c9_gestes, c10_lectures_permises, c11_correspondance, c12_refus_testes, c13_numeros, c14_referentiels, c16_cahier_des_tests):
+        for controle in (c2_compte_des_tables, c3_tables_en_service, c4_declencheurs, c5_cascades, c6_messages, c7_lectures_directes, c7_mode_strict, c8_cles_de_s, c9_gestes, c10_lectures_permises, c11_correspondance, c12_refus_testes, c13_numeros, c14_referentiels, c16_cahier_des_tests, c17_reprise_du_code_existant):
             echecs += controle(c)
     except RuntimeError as erreur:
         echecs.append(f'Contrôles : {erreur}')

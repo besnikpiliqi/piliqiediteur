@@ -25,6 +25,7 @@ Il sert de référence à la session qui construira ces écrans et ces tables da
   - le plan de construction, dans `cahier/5-plan-de-construction.md`, dans l'ordre des lots ;
   - l'état du chantier, dans `ETAT.md`.
 - Aucun code de PILIQI ne s'écrit avant que l'éditeur dise « commence à créer le code ». Le code suit alors le plan noté, lot par lot, dans une branche de travail du code.
+- PILIQI part de son code existant (décision de l'éditeur du 8 décembre 2026) : ce qui suit la maquette se garde, avec ses tests ; ce qui diffère s'adapte ; ce qui manque s'ajoute ; seul l'ancien site de démonstration se retire. `cahier/8-reprise-du-code-existant/` dit ce que devient chaque fichier du code existant, et le contrôle C17 de chaque construction de la maquette vérifie qu'aucun n'y manque ni n'y figure deux fois.
 
 Ce dossier ne change aucun fichier de PILIQI. La branche `claude/sauvegarde-maquette-cahier` part de `claude/saas-invoice-editor-architecture-q6eizh` (commit `e5db4e81`) et n'ajoute que ce dossier.
 
@@ -61,8 +62,10 @@ maquette-et-cahier/
 │   ├── 2-base-de-donnees/                          un fichier par table (clés, isolation), 0-index.md, parties (RG-BD, RG-OCC)
 │   ├── 3-realisation.md                            de la table à l'écran : migration, modèle…
 │   ├── 4-a-faire-verifier-par-un-professionnel.md  décisions de Claude sur chaque point de loi
-│   ├── 5-plan-de-construction.md                   le plan qui construit PILIQI de A à Z
-│   └── 6-correspondance-base-maquette.md           chaque règle de la base, sa réaction dans la maquette, leurs tests
+│   ├── 5-plan-de-construction.md                   le plan qui construit PILIQI de A à Z, à partir du code existant
+│   ├── 6-correspondance-base-maquette.md           chaque règle de la base, sa réaction dans la maquette, leurs tests
+│   ├── 7-tests-de-piliqi/                          le cahier des tests de PILIQI
+│   └── 8-reprise-du-code-existant/                 ce que devient chaque fichier du code existant, et dans quel lot
 └── maquette/
     ├── piliqi-demo.html      la maquette construite : un seul fichier, à ouvrir dans un navigateur
     ├── demo/                 sources : app-*.js, app*.css, seed.json, build.py, gen*.py

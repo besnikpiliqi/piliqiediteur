@@ -1,4 +1,4 @@
-/* Les contrôles C6, C7, C9 et C11 de outils/verifier.py (plan, 1.16 ; I3, I4, F4 et m5 de la revue du module 1),
+/* Les contrôles C6, C7, C9, C11 et C17 de outils/verifier.py (plan, 1.16 ; I3, I4, F4 et m5 de la revue du module 1),
    lancés par python3 sur la maquette ou sur une copie à part, dans un dossier temporaire du système :
    - C6 lit la nature et le message de chaque règle dans cahier/6 et échoue une fois par écart, dans les deux sens : une
      règle sans message ni ligne, une ligne « structure » d'une règle qui a son message, une ligne « métier » sans son
@@ -20,7 +20,10 @@
      marqué, et un aiguillage qui écrit dans S ; il accepte les gestionnaires marqués, nommés marqués et de registre ;
    - troisième contrôle : C7 refuse chaque contournement de la sonde t08 (this, (0, eval), import(…)) et le compteur du
      serveur, et exige 'use strict' en tête de chaque app-*.js, dont la concaténation se lit en mode strict (sonde
-     t08b) ; C9 refuse dans l'action d'un geste à jeton tout contrôle de son auteur (E1). */
+     t08b) ; C9 refuse dans l'action d'un geste à jeton tout contrôle de son auteur (E1) ;
+   - C17 (décision de l'éditeur du 08/12/2026) refuse, sur un petit dépôt fictif, un fichier de la liste de référence
+     oublié dans cahier/8 (une ligne de 0-index.md ne compte pas), cité deux fois, un fichier cité hors de la liste ou
+     disparu, cahier/8 absent, et la lecture de la liste hors d'un dépôt git ; le dépôt lui-même passe. */
 'use strict';
 
 const test = require('node:test');
@@ -719,4 +722,66 @@ test('C9 (E1) : l\'action d\'un geste à jeton ne contrôle jamais son auteur, n
     essai.retirer();
   }
   assert.deepEqual(python(`print(json.dumps(verifier.c9_controles_dans_l_action(verifier.chemins(${JSON.stringify(DOSSIER_DE_LA_MAQUETTE)})), ensure_ascii=False))`), [], 'la maquette elle-même passe');
+});
+
+/* C17 (décision de l'éditeur du 08/12/2026) : chaque fichier de la liste de référence a exactement une ligne dans
+   cahier/8-reprise-du-code-existant/, et chaque fichier cité existe. Le contrôle pur s'éprouve sur un petit dépôt
+   fictif, dans un dossier temporaire du système ; le dépôt lui-même passe. */
+const ESSAIS_DE_CAHIER_8 = [
+  'import pathlib, shutil, tempfile',
+  'LISTE = ["app/A.php", "app/B.php", "tests/CTest.php"]',
+  'ENTETE = "| Fichier | Sort | Lot | Ce qui change |\\n| --- | --- | --- | --- |\\n"',
+  'def ligne(fichier):',
+  '    return f"| `{fichier}` | garder | L01 | rien |\\n"',
+  'def essai(parties, absents=(), sans_dossier=False):',
+  '    racine = pathlib.Path(tempfile.mkdtemp(prefix="piliqi-cahier8-"))',
+  '    try:',
+  '        for fichier in LISTE:',
+  '            if fichier not in absents:',
+  '                (racine / fichier).parent.mkdir(parents=True, exist_ok=True)',
+  '                (racine / fichier).write_text("<?php\\n", encoding="utf-8")',
+  '        dossier = racine / "cahier" / verifier.REPRISE',
+  '        if not sans_dossier:',
+  '            dossier.mkdir(parents=True)',
+  '            for nom, fichiers in parties.items():',
+  '                (dossier / nom).write_text("# Partie\\n\\n" + ENTETE + "".join(ligne(f) for f in fichiers), encoding="utf-8")',
+  '        return verifier.controler_la_reprise(LISTE, dossier, racine)',
+  '    finally:',
+  '        shutil.rmtree(racine)',
+  'def hors_d_un_depot():',
+  '    racine = pathlib.Path(tempfile.mkdtemp(prefix="piliqi-sans-git-"))',
+  '    try:',
+  '        verifier.liste_de_reference(racine)',
+  '        return "aucune erreur"',
+  '    except RuntimeError as erreur:',
+  '        return str(erreur).split(" (")[0]',
+  '    finally:',
+  '        shutil.rmtree(racine)',
+].join('\n');
+
+test('C17 : chaque fichier de la liste de référence a une seule ligne dans cahier/8, et chaque fichier cité existe ; un oubli, un doublon, un fichier inconnu ou disparu échouent en le nommant', () => {
+  const resultats = python(`${ESSAIS_DE_CAHIER_8}
+print(json.dumps({
+  'complet': essai({'a.md': ['app/A.php', 'app/B.php'], 'b.md': ['tests/CTest.php']}),
+  'oubli': essai({'a.md': ['app/A.php'], 'b.md': ['tests/CTest.php']}),
+  'oubli_cite_par_l_index': essai({'0-index.md': ['app/B.php'], 'a.md': ['app/A.php'], 'b.md': ['tests/CTest.php']}),
+  'doublon': essai({'a.md': ['app/A.php', 'app/B.php'], 'b.md': ['tests/CTest.php', 'app/B.php']}),
+  'inconnu': essai({'a.md': ['app/A.php', 'app/B.php'], 'b.md': ['tests/CTest.php', 'app/Inexistant.php']}),
+  'disparu': essai({'a.md': ['app/A.php', 'app/B.php'], 'b.md': ['tests/CTest.php']}, absents=('app/B.php',)),
+  'sans_dossier': essai({}, sans_dossier=True),
+  'hors_d_un_depot': hors_d_un_depot(),
+}, ensure_ascii=False))`);
+  const dossier = 'cahier/8-reprise-du-code-existant/';
+  assert.deepEqual(resultats.complet, [], 'chaque fichier une fois : C17 passe');
+  assert.deepEqual(resultats.oubli, [`C17 : \`app/B.php\` absent de ${dossier} ; lui écrire sa ligne (sort, lot, ce qui change) dans la partie de son dossier`]);
+  assert.deepEqual(resultats.oubli_cite_par_l_index, [`C17 : \`app/B.php\` absent de ${dossier} ; lui écrire sa ligne (sort, lot, ce qui change) dans la partie de son dossier`], 'une ligne de 0-index.md ne compte pas');
+  assert.deepEqual(resultats.doublon, [`C17 : \`app/B.php\` cité 2 fois dans ${dossier} (a.md, ligne 6 ; b.md, ligne 6) ; une seule ligne par fichier`]);
+  assert.deepEqual(resultats.inconnu, [`C17 : \`app/Inexistant.php\`, cité dans ${dossier} (b.md, ligne 6), n'est pas un fichier du dépôt hors maquette-et-cahier/, .claude/, notes/ et CLAUDE.md ; corriger son chemin ou retirer sa ligne`]);
+  assert.deepEqual(resultats.disparu, [`C17 : \`app/B.php\`, cité dans ${dossier} (a.md, ligne 6), n'existe plus dans la copie de travail`]);
+  assert.deepEqual(resultats.sans_dossier, [`C17 : ${dossier} absent ; chaque fichier du code existant y a sa ligne (décision de l'éditeur du 08/12/2026)`]);
+  assert.equal(resultats.hors_d_un_depot, `C17 : la liste de référence de ${dossier} se lit par « git ls-files » à la racine du dépôt`, 'hors d\'un dépôt git, C17 échoue au lieu de passer en silence');
+  const depot = python(`c = verifier.chemins(${JSON.stringify(DOSSIER_DE_LA_MAQUETTE)})
+print(json.dumps({'liste': len(verifier.liste_de_reference(c['depot'])), 'echecs': verifier.c17_reprise_du_code_existant(c)}, ensure_ascii=False))`);
+  assert.ok(depot.liste > 0, 'la liste de référence du dépôt n\'est pas vide');
+  assert.deepEqual(depot.echecs, [], 'le dépôt lui-même passe');
 });

@@ -54,3 +54,7 @@
 - Dépôt de garantie : ne paie jamais un loyer impayé (choix strict).
 - Société sans établissement dans un territoire de la TVA : réception par SUPER PDP sans inscription à l'annuaire à revérifier ; établissement d'une collectivité dont le siège est en métropole : ventes non transmises, à revérifier (DGFiP, SUPER PDP).
 - Rappels de CLAUDE.md : régime de TVA des seuls établissements d'un territoire de la TVA ; jetons des dépôts de garantie ; TGCA dans le rappel des montants ; exception d'arrondi de l'état de la TGCA.
+
+# Points ouverts des règles des collectivités d'outre-mer (08/12)
+- Guyane et Mayotte, à étendre comme les trois collectivités (décision de Claude : oui, tout ce qui vaut « hors des territoires de la TVA ») : note de calcul, aucun aperçu de l'e-reporting, aides sur l'obligation de la caisse, aucun n° de TVA sur les documents, natures propres à la TVA non proposées, nature « Prestation à un professionnel établi dans un territoire de la TVA ».
+- Non tranchés par l'étude : TVA sur la marge et « Objets d'occasion » à Saint-Martin et dans les établissements sans taxe ; mention de l'option pour les débits à Saint-Martin ; détaxe et deux taux de la restauration à Saint-Martin ; mise en page sans taxe à Saint-Barthélemy et Saint-Pierre-et-Miquelon ; mentions d'un export ou d'une nature hors champ depuis ces collectivités (exonération française qui n'y existe pas) ; l'avoir de Saint-Martin et la règle « Copie » ; refus par la base d'une vente sans n° TGCA.

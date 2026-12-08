@@ -13,9 +13,12 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
 
 - Paiements et avoirs : le montant d'un paiement est égal au total imputé sur les factures, ou sur le reçu d'un acompte.
   - Modes de règlement :
-    - Une vente se règle en un ou plusieurs modes (espèces, carte bancaire, chèque, virement, prélèvement ; le prélèvement n'est pas proposé à la caisse), d'un seul geste, à la caisse comme sur une facture, chaque part étant un paiement.
+    - Une vente se règle en un ou plusieurs modes (espèces, carte bancaire, chèque, virement, prélèvement, titre-restaurant, chèque-vacances ; le prélèvement n'est pas proposé à la caisse), d'un seul geste, à la caisse comme sur une facture, chaque part étant un paiement.
+    - Les titres-restaurant et les chèques-vacances sont des modes de tout établissement, sans règle de TVA propre (décision du 08/12/2026).
     - À la caisse, les parts et le crédit d'avoir égalent exactement le total à payer, et seule la part en espèces rend la monnaie.
     - Sur une facture, leur somme ne dépasse jamais le restant dû.
+  - Qui encaisse :
+    - Un compte autorisé à vendre dans l'établissement, le propriétaire seulement dans un établissement où il a coché « Je vends moi-même ici », ses paiements étant alors à son nom, comme ceux de tout vendeur ; ailleurs, il n'encaisse pas (voir « Comptes et équipe »).
   - Acompte :
     - Un acompte reçu avant la facture est un paiement d'un mode, imputé sur sa facture d'acompte ou son reçu d'acompte ; la facture finale le déduit de son net à payer, et ses paiements ne portent que sur ce qui reste (voir « Documents de vente »).
   - Crédit d'avoir :
@@ -31,10 +34,18 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - Un avoir fait au client comptoir sert de bon d'avoir : son numéro permet d'imputer son crédit sur une prochaine vente à la caisse, quel qu'en soit le client, ou sur un ticket du client comptoir resté dû, avec au moins une part payée, qui signe l'imputation et dont la contre-passation la rend au bon (les bons n'y règlent donc jamais seuls tout ce qui reste dû).
     - Son crédit ne s'impute jamais sur une autre facture ; plusieurs bons peuvent régler une même vente.
   - Facture en retard :
-    - Une facture en retard le reste tant qu'un montant reste dû après l'échéance, et seulement jusque-là.
+    - Une facture en retard le reste tant qu'un montant reste dû après l'échéance, et seulement jusque-là ; la retenue de garantie d'une facture de situation a sa propre échéance et ne la met en retard qu'après elle.
     - Réglée ou soldée par un avoir, même après son échéance, elle n'est plus dite en retard nulle part (liste, filtre, « À faire », totaux).
+  - Retenue de garantie (établissement « Chantiers », décision du 08/12/2026) :
+    - C'est la dernière part du dû de sa facture de situation (voir « Prix et TVA des ventes ») : elle s'encaisse comme tout paiement, imputé sur cette facture, qu'il solde ; elle n'est due qu'à son échéance, un an après la réception des travaux, sauf caution bancaire ou consignation (voir « Documents de vente »), et ne se relance jamais avant.
+    - Son encaissement rend exigible la TVA de sa part de services, sauf sous l'option pour les débits (voir « Charges et TVA »).
+  - Dépôts de garantie (établissement « Location », décision du 08/12/2026) :
+    - Un dépôt reçu, rendu ou gardé n'est ni une vente ni un paiement (voir « Prix et TVA des ventes ») : il ne s'impute sur aucune facture, n'en règle aucune et ne compte dans aucun encaissement des factures.
+    - Il désigne son contrat de location et son client ; il se reçoit et se rend, en un mode de règlement, par un compte autorisé à encaisser dans l'établissement, dans sa caisse ouverte, qui le compte à part (voir « Caisse et clôtures ») ; un dépôt rendu en espèces sort de cette caisse, et jamais plus n'est rendu que ce qui a été reçu.
+    - La part gardée pour un dommage, avec son motif, se traite comme une indemnité (voir « Prix et TVA des ventes ») ; le reste se rend.
+    - Un dépôt enregistré par erreur se corrige par une contre-passation liée, comme un paiement.
 
-- Demandes répétées : chaque émission, vente à la caisse, émission de devis, paiement, contre-passation, avoir, envoi, fermeture de caisse, clôture du jour et validation d'achat porte un jeton unique, lié au contenu de la demande (celui de la caisse est celui de son panier).
+- Demandes répétées : chaque émission, vente à la caisse, émission de devis, paiement, contre-passation, avoir, dépôt de garantie reçu, rendu ou gardé, envoi, fermeture de caisse, clôture du jour et validation d'achat porte un jeton unique, lié au contenu de la demande (celui de la caisse est celui de son panier).
   - Une demande répétée après une réponse perdue renvoie le résultat déjà enregistré, sans doublon.
   - Le même jeton avec une demande différente est refusé.
   - Les autres gestes sont protégés par leur état ou une contrainte d'unicité.

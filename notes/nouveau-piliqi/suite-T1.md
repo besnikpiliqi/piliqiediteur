@@ -23,3 +23,15 @@
 - app-real3.js : info-bulle « exigibilité des services viendra avec la comptabilité » contredit S19, S98.
 - app-fin2.js : compteur sur le menu TVA (aucun menu n'affiche de nombre).
 - Tableau de bord de l'établissement : un seul graphique ; S153 garde les dix-neuf.
+
+# Points ouverts des règles de la société et des types (08/12)
+- Vente à distance : l'année précédente (L. 232-16) que PILIQI ne voit pas ; seuil écrit en HT.
+- Remboursement forfaitaire agricole : sous quel régime, quelle mention (pas L. 233-3).
+- Taxe de séjour : fraction de centime avec les taxes additionnelles ; taxe proportionnelle des hébergements non classés ; état du logeur (R. 2333-51).
+- Acomptes d'un chantier : quelle situation les déduit.
+- Taux de la restauration et de l'hébergement dans les DOM : à relire.
+- Ligne « travaux dans un logement » : comment elle se marque (fiche du service ?) dans la maquette.
+- Texte de la certification du client (travaux à 10 % ou 5,5 %) : au lot, modèle de l'administration.
+- Grands totaux perpétuels : place des débours, de la taxe de séjour et des dépôts de garantie.
+- Guyane et Mayotte hors de la facture électronique et de l'e-reporting : à revérifier (DGFiP) avant le premier établissement de ces territoires.
+- Rappels de CLAUDE.md à réécrire (textes proposés dans le compte rendu de l'agent société du 08/12) : « Produit », « Vocabulaire », propriétaire qui vend, produits suivis en stock et articles fabriqués, franchise et activité exonérée, exception 69.20Y du point 2.

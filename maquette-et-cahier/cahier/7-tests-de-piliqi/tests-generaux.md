@@ -701,7 +701,7 @@ Chacun est écrit en L03 et couvre chaque table qu'un lot ajoute sans rien écri
 - **Données de départ** : les classes de `app/Domain/Tenancy/LecturesPermises/` ; `.claude/rules/isolation-et-lectures.md`
   du dépôt ; `tests/Fixtures/lots-faits.json`.
 - **Geste** : lire la constante `REGLE` de chaque classe (les premiers mots de la puce qu'elle sert, comme l'extrait du
-  registre) et sa constante `NUMERO` (`LP-01` à `LP-61`, numéro de la maquette) ; lire les sous-puces de « Seules
+  registre) et sa constante `NUMERO` (`LP-01` à `LP-65`, numéro de la maquette) ; lire les sous-puces de « Seules
   lectures permises ».
 - **Résultat attendu** : chaque `REGLE` désigne une puce de cette partie, mot pour mot ; chaque numéro est unique ;
   chaque classe déclare les champs qu'elle rend (`CHAMPS`) et rien d'autre ne sort de sa requête (le test de chaque
@@ -904,11 +904,12 @@ Chacun est écrit en L03 et couvre chaque table qu'un lot ajoute sans rien écri
 - **Geste** : ouvrir `/app/{uuid de B1}`, `/societe/{uuid de B}`, `/cabinet/{uuid de C}` (P de A n'y a rien), puis les
   mêmes adresses avec un uuid tiré qui n'existe pas, et un uuid mal formé.
 - **Résultat attendu** : statut 404 et la page « Page introuvable. » (clé `page.introuvable`) dans les trois cas,
-  identiques hors du jeton CSRF (même corps, mêmes en-têtes) ; rien ne dit que B ou B1 existe.
-  Attend le choix de l'éditeur : `cahier/5` (2.5, L06, S105) montre ici « Accès refusé » ; ce test suit la maquette
-  et `ecrans.md`.
-- **Variantes d'isolation** : AS de A sur `/app/{uuid de A2}` (hors de sa portée) : la même page ; V de A1 sur
-  `/societe/{uuid de A}` : la même page ; un compte de C sur `/app/{uuid de A1}` : la même page.
+  identiques hors du jeton CSRF (même corps, mêmes en-têtes) ; rien ne dit que B ou B1 existe ; aucune page ne
+  s'intitule « Accès refusé » (décision de l'éditeur du 08/12/2026).
+- **Variantes d'isolation** : AS de A sur `/app/{uuid de A2}` (hors de sa portée) : la même page ; un compte de C sur
+  `/app/{uuid de A1}` : la même page ; V de A1 sur `/societe/{uuid de A}`, l'espace de sa propre société qu'il n'a
+  pas : statut 403 et « Cette page n’est pas ouverte à votre compte. » (clé `page.pas_ouverte`), comme
+  `test_ecran_non_ouvert_au_compte`.
 
 ### `tests/Feature/Socle/PagesRefuseesTest` · `test_fiche_d_un_autre_etablissement_page_introuvable`
 
@@ -933,9 +934,9 @@ Chacun est écrit en L03 et couvre chaque table qu'un lot ajoute sans rien écri
 - **Données de départ** : `JeuDIsolation` ; V et O de A1.
 - **Geste** : ouvrir chaque écran de `/app/{uuid de A1}` que l'autorisation du compte ne lui ouvre pas.
 - **Résultat attendu** : statut 403 et la page « Cette page n’est pas ouverte à votre compte. » (clé `page.pas_ouverte`),
-  en français ; un geste refusé (Livewire) rend l'alerte `refus.autorisation` qui nomme l'autorisation qui manque.
-  Attend le choix de l'éditeur : `cahier/5` (2.5, L05, L10, S105) montre ici « Accès refusé » ; ce test suit la
-  maquette et `ecrans.md`.
+  en français ; un geste refusé (Livewire) rend l'alerte `refus.autorisation` qui nomme l'autorisation qui manque ;
+  aucune page ne s'intitule « Accès refusé », ni dans son titre, ni dans celui de l'onglet, ni dans son texte
+  (décision de l'éditeur du 08/12/2026).
 - **Variantes d'isolation** : le même écran dans A2 pour un compte de A1 seul : « Page introuvable. » (A2 n'est pas
   dans sa portée) ; jamais « pas ouverte », qui dirait que A2 existe.
 

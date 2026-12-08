@@ -9,7 +9,7 @@ const { chromium } = require('playwright');
   let ok = 0; const ko = [];
   const t = (nom, v) => { if (v) ok++; else ko.push(nom); };
   const click = async sel => { const el = await page.$(sel); if (!el) throw new Error('absent : ' + sel); await el.click(); await W(); };
-  const qui = async (per, r) => { await ev(([per, r]) => { S.per = per; S.tourOpen = false; closeModal(); S.route[per] = r; render(); }, [per, r]); await W(); };
+  const qui = async (per, r) => { await ev(async ([per, r]) => { await Pont.regarder(per); S.tourOpen = false; closeModal(); S.route[per] = r; render(); }, [per, r]); await W(); };
   const laCase = (ty, ym) => ev(([ty, ym]) => { const tr = document.querySelector(`main [data-type-de-charge="${ty}"]`); if (!tr) return null; const c = tr.querySelector(`[data-ym="${ym}"]`); return c ? (c.dataset.case || 'vide') : 'absente'; }, [ty, ym]);
   const remplir = async (ty, four, num, ht) => {
     await ev(ty => { const s = document.querySelector('#modal select[name="ty"]'); s.value = ty; s.dispatchEvent(new Event('change', { bubbles: true })); }, ty); await W();

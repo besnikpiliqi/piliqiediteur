@@ -7,7 +7,7 @@ const { chromium } = require('playwright');
   const errs = []; page.on('pageerror', e => errs.push('pageerror: ' + e.message)); page.on('console', m => { if (m.type() === 'error') errs.push('console: ' + m.text()); });
   await page.goto('file://' + file); await page.waitForTimeout(400);
   for (const [name, per, r, act] of L) {
-    await page.evaluate(([per, r]) => { S.per = per; S.route[per] = r; S.tourOpen = false; closeModal(); render(); }, [per, r]);
+    await page.evaluate(async ([per, r]) => { await Pont.regarder(per); S.route[per] = r; S.tourOpen = false; closeModal(); render(); }, [per, r]);
     await page.waitForTimeout(150);
     if (act) { for (const a of act) { if (a.startsWith('click:')) { const el = await page.$(a.slice(6)); if (!el) { errs.push(name + ' absent ' + a); continue; } await el.click(); await page.waitForTimeout(200); } else if (a.startsWith('eval:')) { await page.evaluate(a.slice(5)); await page.waitForTimeout(150); } } }
     const txt = await page.evaluate(() => document.querySelector('main').innerText);

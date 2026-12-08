@@ -28,7 +28,7 @@ function releveDe(d, g, M, jour, n) {
   const s = d + g + jour + n, auto = !f && !!z && tirage(s + 'f', 0, 7) === 0, resp = !f && !!z && !auto && tirage(s + 'r', 0, 5) === 0 && vendeursDeDepart(d, g).length > 1;
   const fin = f ? f.at : !z ? null : auto ? z.le.slice(0, 16) : jour + 'T19:' + String(tirage(s + 'h', 5, 55)).padStart(2, '0');
   const mode = f ? f.mode : jour === TODAY ? null : auto ? 'automatique' : resp ? 'responsable' : 'vendeur';
-  const qui = f ? f.par : resp ? (responsableDe(d, g) || PER[DOS[d].dir].n) : n;
+  const qui = f ? f.par : resp ? (responsableDe(d, g) || personne(DOS[d].dir).n) : n;
   const reste = docs.reduce((t, x) => t + etatFact(M, x).reste, 0);
   return { n, jour, deb: jour + 'T' + (docs[0] ? heureDe(docs[0]) : '09:00'), fin, mode, qui, nb: docs.length, ttc, par: ['cb', 'esp', 'chq', 'vir'].filter(k => par[k]).map(k => [k, par[k]]), enc, credit, reste };
 }
@@ -58,9 +58,9 @@ function pgReleves(d, g, D, M, r) {
 }
 CH.relj = affichage(el => { S.relj = S.relj || {}; S.relj[S.per + route().g] = el.value; render(); });
 A.relfermer = affichage(() => fiConfirm({ f: 'relfermer', h: 'Fermer ma caisse', icon: 'h-lock', submit: 'Fermer ma caisse', body: '<p class="fi-desc">Votre relevé s’arrête maintenant : vos ventes suivantes ouvriront une nouvelle caisse. Vérifiez le contenu de votre tiroir avec le relevé.</p>' }));
-F.relfermer = ecrit('transition.md', () => { const { M } = ctxEtab(), n = PER[S.per].n; fermeturesDe(M).push({ jour: TODAY, n, at: stamp().slice(0, 16), mode: 'vendeur', par: n }); journalEtab(M, 'Caisse fermée', n, null, 'Par le vendeur'); closeModal(); render(); fiNotify('Votre caisse est fermée.'); });
-A.relfermerv = ecrit('transition.md', () => { const { d, g } = ctxEtab(), L = caissesOuvertes(d, g).filter(n => n !== PER[S.per].n); fiModal({ f: 'relfermerv', h: 'Fermer la caisse d’un vendeur', submit: 'Fermer sa caisse', body: `<p class="fi-desc">Pour un vendeur parti sans fermer la sienne. Son relevé s’arrête maintenant et porte votre nom.</p>${fx.sel('n', 'Vendeur', L.map(n => [n, n]), { req: 1 })}` }); });
-F.relfermerv = ecrit('transition.md', f => { const { M } = ctxEtab(), n = fval(f, 'n'); if (!n) return fiRefuse('Choisissez le vendeur.'); fermeturesDe(M).push({ jour: TODAY, n, at: stamp().slice(0, 16), mode: 'responsable', par: PER[S.per].n }); journalEtab(M, 'Caisse fermée', PER[S.per].n, null, 'Caisse de ' + n); closeModal(); render(); fiNotify('Caisse de ' + esc(n) + ' fermée'); });
+F.relfermer = ecrit('transition.md', () => { const { M } = ctxEtab(), n = qui().n; fermeturesDe(M).push({ jour: TODAY, n, at: stamp().slice(0, 16), mode: 'vendeur', par: n }); journalEtab(M, 'Caisse fermée', n, null, 'Par le vendeur'); closeModal(); render(); fiNotify('Votre caisse est fermée.'); });
+A.relfermerv = ecrit('transition.md', () => { const { d, g } = ctxEtab(), L = caissesOuvertes(d, g).filter(n => n !== qui().n); fiModal({ f: 'relfermerv', h: 'Fermer la caisse d’un vendeur', submit: 'Fermer sa caisse', body: `<p class="fi-desc">Pour un vendeur parti sans fermer la sienne. Son relevé s’arrête maintenant et porte votre nom.</p>${fx.sel('n', 'Vendeur', L.map(n => [n, n]), { req: 1 })}` }); });
+F.relfermerv = ecrit('transition.md', f => { const { M } = ctxEtab(), n = fval(f, 'n'); if (!n) return fiRefuse('Choisissez le vendeur.'); fermeturesDe(M).push({ jour: TODAY, n, at: stamp().slice(0, 16), mode: 'responsable', par: qui().n }); journalEtab(M, 'Caisse fermée', qui().n, null, 'Caisse de ' + n); closeModal(); render(); fiNotify('Caisse de ' + esc(n) + ' fermée'); });
 
 /* ------------------------------------------------------------------ clôtures de caisse (ClotureCaisseResource) : une par journée, à minuit au plus tard */
 function cloturesDe(d, g, M) {
@@ -93,8 +93,8 @@ A.zclot = ecrit('transition.md', () => {
 F.zclot = ecrit('transition.md', () => {
   const { d, g, M } = ctxEtab(), at = stamp().slice(0, 19);
   caissesOuvertes(d, g).forEach(n => fermeturesDe(M).push({ jour: TODAY, n, at: at.slice(0, 16), mode: 'automatique', par: null }));
-  M.clotJour.push(TODAY); M.clotMan = M.clotMan || {}; M.clotMan[TODAY] = { par: PER[S.per].n, at };
-  journalEtab(M, 'Clôture de la journée', PER[S.per].n, 'Journée du ' + fd(TODAY), '');
+  M.clotJour.push(TODAY); M.clotMan = M.clotMan || {}; M.clotMan[TODAY] = { par: qui().n, at };
+  journalEtab(M, 'Clôture de la journée', qui().n, 'Journée du ' + fd(TODAY), '');
   closeModal(); render(); fiNotify('La journée du ' + fd(TODAY) + ' est clôturée.');
 });
 function pgCloture(d, g, D, M, r) {
@@ -145,7 +145,7 @@ function registreDe(d, g, M) {
   M.pays.forEach(p => { const x = M.docs.find(y => p.al[0] && y.id === p.al[0].f); E.push({ ch: 'Paiements', code: p.cp ? 'CONTRE_PASSATION' : 'PAIEMENT', at: p.at + 'T' + (x && x.at === p.at ? heureDe(x) : '15:00') + ':3' + (p.id.length % 10), op: p.par, doc: p.al.map(a => numDoc(M, a.f)).join(', '), info: enEuros(p.m) }); });
   cloturesDe(d, g, M).forEach(z => E.push({ ch: 'Clôtures', code: 'CLOTURE_JOURNEE', at: z.le.length > 16 ? z.le : z.le + ':00', op: z.par || 'Automatique', doc: z.num, info: enEuros(z.ttc) }));
   M.journal.forEach(j => E.push({ ch: 'Événements', code: { 'Abandon de vente': 'ABANDON_VENTE', 'Caisse fermée': 'FERMETURE_CAISSE', 'Clôture de la journée': 'CLOTURE_DEMANDEE' }[j.type] || 'EVENEMENT', at: j.at, op: j.op, doc: j.doc || '', info: j.type + (j.info ? ' · ' + j.info : '') }));
-  E.push({ ch: 'Événements', code: 'OUVERTURE_REGISTRE', at: '2027-01-15T08:00:00', op: PER[DOS[d].dir].n, doc: '', info: 'Ouverture du registre de l’établissement' });
+  E.push({ ch: 'Événements', code: 'OUVERTURE_REGISTRE', at: '2027-01-15T08:00:00', op: personne(DOS[d].dir).n, doc: '', info: 'Ouverture du registre de l’établissement' });
   E.sort((a, b) => a.at.localeCompare(b.at));
   const seq = {}; let prec = '0'.repeat(64);
   E.forEach((e, i) => { seq[e.ch] = (seq[e.ch] || 0) + 1; e.seq = seq[e.ch]; e.id = 'r' + i; e.prec = prec; e.sig = empreinte(g + e.ch + e.seq + e.at + e.doc + e.info + prec); prec = e.sig; });
@@ -169,7 +169,7 @@ F.regexp = ecrit('transition.md', f => {
   const { d, g, M } = ctxEtab(), du = fval(f, 'du'), au = fval(f, 'au');
   if (!du || !au || du > au) return fiRefuse('Choisissez une période : son premier jour, puis son dernier.');
   const E = registreDe(d, g, M).filter(e => e.at.slice(0, 10) >= du && e.at.slice(0, 10) <= au);
-  journalEtab(M, 'Export du journal', PER[S.per].n, null, du + ' → ' + au);
+  journalEtab(M, 'Export du journal', qui().n, null, du + ' → ' + au);
   closeModal(); fiNotify('Journal exporté : ' + plur(E.length, 'ligne', 'lignes') + '.', 'success', 'Dans la maquette, aucun fichier n’est produit : dans PILIQI, le CSV porte chaque ligne avec sa signature et la précédente.');
 });
 function pgEnreg(d, g, D, M, r) {
@@ -327,7 +327,7 @@ F.achnew = ecrit('transition.md', f => {
   if (M.achats.some(a => a.four === four && a.numF === numF)) return fiRefuse('Ce fournisseur a déjà une facture d’achat avec ce numéro.');
   if (!(B.L || []).length) return fiRefuse('Ajoutez au moins un produit reçu ou un lot d’occasion.');
   const pf = f.get('piece'), t = totAchat(B.L);
-  const a = { id: 'ac' + uid('n'), num: null, four, numF, date: fval(f, 'date') || TODAY, val: null, st: 'brouillon', src: 'manuelle', piece: pf && pf.name ? pf.name : null, esc: lireEuros(fval(f, 'esc')), notes: fval(f, 'notes'), L: clone(B.L), ...t, par: PER[S.per].n };
+  const a = { id: 'ac' + uid('n'), num: null, four, numF, date: fval(f, 'date') || TODAY, val: null, st: 'brouillon', src: 'manuelle', piece: pf && pf.name ? pf.name : null, esc: lireEuros(fval(f, 'esc')), notes: fval(f, 'notes'), L: clone(B.L), ...t, par: qui().n };
   M.achats.push(a); delete M.br['achat:new'];
   go(JSON.parse(RM('achats', { x: a.id }))); fiNotify('Facture d’achat créée : validez-la à la réception des produits.');
 });
@@ -385,7 +385,7 @@ F.avfnew = ecrit('transition.md', f => {
   if (trop) return fiRefuse('Au plus ' + resteARetourner(M, a, trop) + ' « ' + esc(trop.nom) + ' » à retourner : le reste est déjà retourné ou n’est plus en stock.');
   const L = a.L.map((l, j) => Object.assign({}, l, { q: Math.max(0, Math.round(+fval(f, 'q' + j) || 0)) })).filter(l => l.q > 0);
   if (!L.length) return fiRefuse('Retournez au moins un produit.');
-  const t = totAchat(L), x = { id: 'avf' + uid('n'), num: (M.seq.AVF++, 'AVF-' + g + '-2027-' + String(M.seq.AVF).padStart(6, '0')), achat: a.id, numF, at: TODAY, motif, L, ...t, par: PER[S.per].n, src: 'manuelle' };
+  const t = totAchat(L), x = { id: 'avf' + uid('n'), num: (M.seq.AVF++, 'AVF-' + g + '-2027-' + String(M.seq.AVF).padStart(6, '0')), achat: a.id, numF, at: TODAY, motif, L, ...t, par: qui().n, src: 'manuelle' };
   L.forEach(l => { const p = M.produits.find(y => y.id === l.k); if (p) p.stock -= l.q; });
   M.avf.push(x); closeModal(); render(); fiNotify('Avoir fournisseur ' + esc(x.num) + ' émis.');
 });
@@ -474,47 +474,13 @@ A.prx = ecrit('transition.md', (ds, el) => { const { M } = ctxEtab(), R = M.para
 F.prel = ecrit('transition.md', (f, form) => { const { M } = ctxEtab(), R = M.params.rel, J = lireJours(form, R); if (J.some(j => !(j >= 1))) return fiRefuse('Un palier vaut au moins un jour.'); if (new Set(J).size !== J.length) return fiRefuse('Deux paliers ont le même nombre de jours.'); R.jours = J.sort((a, b) => a - b); R.actif = !!f.get('actif'); R.part = !!f.get('part'); render(); fiNotify('Enregistré'); });
 
 /* ------------------------------------------------------------------ Équipe de l’établissement (EquipeDuEtablissement) et Postes reconnus */
-function pgEquipe(d, g, D, M, r) {
-  const L = membres(d).filter(m => m.role === 'membre' && m.mg === g), resp = D.resp && !D.prop;
-  const voit = m => D.prop || m.per === S.per || (D.resp && m.rm !== 'resp');
-  const peutAgir = m => m.per !== S.per && (D.prop || (D.resp && m.rm !== 'resp'));
-  const cols = [{ h: 'Nom', k: m => esc(m.n), s: m => m.n }, { h: 'Identifiant', k: m => voit(m) ? esc(m.ident) : '<span class="ph">—</span>' }, { h: 'Rôle', k: m => fiBadge(ROLES_ETAB[m.rm], m.rm === 'resp' ? 'primary' : m.rm === 'vend' ? 'info' : 'gray') + (m.nomPar && !m.nomGardee ? ' <small class="pg-gris">nommé par ' + esc(m.nomPar) + '</small>' : '') }, { h: 'Statut', k: m => fiBadge(...STATUT[m.st]) }, { h: 'À surveiller', k: m => { const s = signaux(m); return s.length ? s.map(x => fiBadge(x, 'warning')).join(' ') : '<span class="ph">—</span>'; } }];
-  const ra = m => {
-    if (!D.equipe && !D.nommer && !D.redonne) return '';
-    const a = [];
-    if (m.st === 'retire') return '';
-    if (peutAgir(m) && m.rm !== 'resp') a.push(fiLink('Rôle et autorisations', 'eqrole', { id: m.id }));
-    if (D.nommer && m.rm !== 'resp' && m.st === 'actif') a.push(fiLink('Nommer responsable', 'eqnom', { id: m.id }));
-    if ((peutAgir(m) || (D.redonne && m.rm !== 'resp')) && m.st === 'actif') a.push(fiLink('Redonner l’accès', 'memacces', { id: m.id }));
-    if (peutAgir(m) && m.st === 'actif') a.push(fiLink('Suspendre', 'memsusp', { id: m.id }, { c: 'warning' }));
-    if (peutAgir(m) && m.st === 'suspendu') a.push(fiLink('Réactiver', 'memreact', { id: m.id }, { c: 'success' }));
-    if (peutAgir(m)) a.push(fiLink('Retirer de l’établissement', 'eqretire', { id: m.id }, { c: 'danger' }));
-    return a.join('');
-  };
-  void resp;
-  return fiPage('Équipe de l’établissement', fiTable({ id: 'equipe', rows: L, cols, ra, search: 1, empty: 'Personne dans cet établissement' }), { acts: D.equipe ? fiBtn('Créer un compte', 'eqcree', {}, { icon: 'plus' }) : '', sub: 'Les comptes de cet établissement. Un compte ne vaut que pour un établissement : une personne qui travaille dans plusieurs établissements a un compte dans chacun.' });
-}
-A.eqrole = ecrit('transition.md', ds => { const m = leMembre(ds.id), { d } = ctxEtab(); fiModal({ f: 'memrole', h: 'Rôle et autorisations · ' + esc(m.n), w: 'w4', hid: { id: m.id }, body: `${autorisationsDuCompte(d, { roles: estProprietaire() ? ['vend', 'obs', 'resp'] : ['vend', 'obs'], role: m.rm, vals: m.auts || [] })}${fHelp('Le rôle n’est qu’un modèle qui précoche des autorisations. Seuls le propriétaire et les administrateurs qui en ont l’autorisation nomment un responsable.')}` }); autPreparer(); });
-A.eqnom = affichage(ds => { const m = leMembre(ds.id); fiConfirm({ f: 'eqnom', h: 'Nommer responsable', icon: 'h-user', hid: { id: m.id }, submit: 'Nommer responsable', body: `<p class="fi-desc">${esc(m.n)} aura tous les droits de l’établissement, sans case : la vente, les achats, l’équipe et les réglages de l’établissement.${estProprietaire() ? '' : ' Le propriétaire en est prévenu, et peut annuler la nomination d’un clic.'}</p>` }); });
-F.eqnom = ecrit('transition.mem', f => { const m = leMembre(fval(f, 'id')), d = PER[S.per].d; m.rm = 'resp'; m.auts = []; if (!estProprietaire()) { m.nomPar = PER[S.per].n; m.nomLe = stamp(); notify(DOS[d].dir, PER[S.per].n + ' a nommé ' + m.n + ' responsable de l’établissement ' + etabLab(d, m.mg) + '.', { v: 'soc', t: 'roles', x: m.id }); } geste('Accès', 'Responsable nommé', m, { portee: m.mg }); closeModal(); render(); fiNotify(esc(m.n) + ' est nommé responsable.'); });
-A.eqretire = affichage(ds => { const m = leMembre(ds.id); fiConfirm({ f: 'eqretire', h: 'Retirer de l’établissement', icon: 'h-x', ic: 'danger', sc: 'danger', hid: { id: m.id }, body: `<p class="fi-desc">${esc(m.n)} perd aussitôt l’accès à l’établissement. Son compte et son historique restent : ses ventes passées gardent son nom.</p>` }); });
-F.eqretire = ecrit('transition.mem', f => { const m = leMembre(fval(f, 'id')), av = STATUT[m.st][0]; m.st = 'retire'; geste('Accès', 'Compte retiré de l’établissement', m, { portee: m.mg, avant: { statut: av }, apres: { statut: 'Retiré' } }); closeModal(); render(); fiNotify(esc(m.n) + ' est retiré de l’établissement.'); });
-A.eqcree = ecrit('transition.md', () => { const { d, g } = ctxEtab(), D = droitsEtab(d, g); fiModal({ f: 'eqcree', h: 'Créer un compte', w: 'w4', submit: 'Créer', body: `<p class="fi-desc">Le compte ne vaut que pour ${esc(etabLab(d, g))}. PILIQI lui donne un identifiant de 8 chiffres, qui est aussi son premier mot de passe : remettez-le en main propre.</p>${fx.text('n', 'Nom complet', { req: 1, max: 255 })}${autorisationsDuCompte(d, { roles: ['vend', 'obs'].concat(D.nommer ? ['resp'] : []), role: 'vend' })}` }); autPreparer(); });
-F.eqcree = ecrit('transition.md', f => {
-  const { d, g } = ctxEtab(), n = fval(f, 'n'), rm = fval(f, 'rm') || 'vend';
-  if (!n) return fiRefuse('Saisissez le nom complet.');
-  if (rm === 'resp' && !droitsEtab(d, g).nommer) return fiRefuse('Seuls le propriétaire et les administrateurs autorisés nomment un responsable.');
-  const ident = nouvelIdentifiant(d), m = mb('m' + uid('n'), null, n, ident, 'membre', { mg: g, rm, auts: autsSaisies(f, rm), mdpId: true, last: null });
-  membres(d).push(m); geste('Accès', 'Compte créé', m, { portee: g });
-  closeModal(); render(); fiNotify('Compte créé. Son identifiant, qui est aussi son premier mot de passe : ' + ident, 'success', 'Remettez-le en main propre : la personne choisira son mot de passe à sa première connexion.');
-});
 function pgPostes(d, g, D, M) {
   const ici = M.postes.find(p => p.moi && !p.retire);
   return fiPage('Postes reconnus', fiTable({ id: 'postes', rows: M.postes, cols: [{ h: 'Poste', k: p => esc(p.nom) }, { h: '<span class="sr">Ce navigateur</span>', k: p => p.moi && !p.retire ? fiBadge('Ce navigateur', 'info') : '' }, { h: 'Reconnu par', k: p => esc(p.par) }, { h: 'Le', k: p => fd(p.le) }, { h: 'Retiré', k: p => p.retire ? fd(p.retire) : '<span class="ph">—</span>' }],
     ra: p => p.retire ? '' : fiLink('Retirer', 'poret', { id: p.id }, { c: 'danger' }), empty: 'Aucun poste reconnu', eicon: 'desktop' }), { sub: 'Un compte dont le mot de passe est encore son identifiant ne s’ouvre que sur un poste reconnu de l’établissement.', acts: ici ? '' : fiBtn('Reconnaître ce navigateur', 'ponew', {}, { icon: 'plus' }) });
 }
 A.ponew = affichage(() => fiModal({ f: 'ponew', h: 'Reconnaître ce navigateur', submit: 'Reconnaître', body: fx.text('nom', 'Nom du poste', { req: 1, max: 60, ph: 'Caisse 1' }) }));
-F.ponew = ecrit('transition.md', f => { const { M } = ctxEtab(), nom = fval(f, 'nom'); if (!nom) return fiRefuse('Saisissez le nom du poste.'); M.postes.forEach(p => { p.moi = false; }); M.postes.push({ id: 'po' + uid('n'), nom, moi: true, par: PER[S.per].n, le: TODAY, retire: null }); closeModal(); render(); fiNotify('Ce navigateur est reconnu comme un poste de l’établissement.'); });
+F.ponew = ecrit('transition.md', f => { const { M } = ctxEtab(), nom = fval(f, 'nom'); if (!nom) return fiRefuse('Saisissez le nom du poste.'); M.postes.forEach(p => { p.moi = false; }); M.postes.push({ id: 'po' + uid('n'), nom, moi: true, par: qui().n, le: TODAY, retire: null }); closeModal(); render(); fiNotify('Ce navigateur est reconnu comme un poste de l’établissement.'); });
 A.poret = affichage(ds => fiConfirm({ f: 'poret', h: 'Retirer', icon: 'h-x', ic: 'danger', sc: 'danger', hid: { id: ds.id }, body: '<p class="fi-desc">Ce poste n’ouvrira plus aucun compte dont le mot de passe est encore son identifiant.</p>' }));
 F.poret = ecrit('transition.md', f => { const { M } = ctxEtab(), p = M.postes.find(x => x.id === fval(f, 'id')); p.retire = TODAY; p.moi = false; closeModal(); render(); fiNotify('Le poste est retiré.'); });
 

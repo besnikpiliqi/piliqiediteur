@@ -138,6 +138,11 @@ FICTIF.ajouter('m01', (jourAncre, graine, deja, outils) => {
     { cle: 'droux', soc: '0702', nom: 'D. Roux', role: 'membre', ident: '91836240', etab: 'LYO', roleEtab: 'vendeur', par: 'cferrand', mdpId: true, derniere: [4, '09:02:00'] },
     { cle: 'avidal', soc: '0702', nom: 'A. Vidal', role: 'membre', ident: null, etab: 'LYO', roleEtab: 'observateur', par: 'cferrand', derniere: [2, '14:10:00'] },
     { cle: 'lmarchand', soc: 'BOU', nom: 'L. Marchand', role: 'proprietaire', email: 'l.marchand@boulangerie-marchand.example', ident: null, derniere: [0, '06:55:00'] },
+    { cle: 'claire', soc: 'CAB', nom: 'Claire D.', role: 'proprietaire', email: 'claire.d@cabinet-exemple.example', ident: null, derniere: [0, '07:10:00'] },
+    { cle: 'paul', soc: 'CAB', nom: 'Paul R.', role: 'membre_cabinet', etab: 'CAB', ident: null, par: 'claire', derniere: [0, '07:20:00'] },
+    { cle: 'ines', soc: 'CAB', nom: 'Inès B.', role: 'membre_cabinet', etab: 'CAB', ident: null, par: 'claire', derniere: [0, '07:25:00'] },
+    { cle: 'sarah', soc: 'CAB', nom: 'Sarah V.', role: 'membre_cabinet', etab: 'CAB', ident: null, par: 'claire', derniere: [1, '16:40:00'] },
+    { cle: 'marc', soc: 'CAB', nom: 'Marc L.', role: 'membre_cabinet', etab: 'CAB', ident: null, par: 'claire', derniere: [1, '15:50:00'] },
   ]);
 
   /* ---------- Contrôles à l'entrée des numéros ---------- */
@@ -218,6 +223,11 @@ FICTIF.ajouter('m01', (jourAncre, graine, deja, outils) => {
 
   const etablissementId = {};
   const etablissementDe = {};
+  /* Les codes officiels de commune (INSEE) des communes des établissements fictifs. */
+  const CODES_DE_COMMUNE = Object.freeze({
+    ATM: '69290', HTL: '21054', DRK: '81004', LYN: '69383', PAR: '75111', MTR: '93048', VIN: '94080', NTE: '44109', LYO: '69383',
+    FDF: '97209', MAR: '97801', GUS: '97701', SPM: '97502', BOU: '37261', CAB: '69382',
+  });
   ETABLISSEMENTS.forEach((etablissement) => {
     const id = prochain('etablissements');
     etablissementId[`${etablissement.soc}:${etablissement.code}`] = id;
@@ -235,6 +245,7 @@ FICTIF.ajouter('m01', (jourAncre, graine, deja, outils) => {
       etablissement_verifie_le: creation,
       adresse: etablissement.adresse,
       code_postal: etablissement.cp,
+      code_commune: CODES_DE_COMMUNE[etablissement.code],
       ville: etablissement.ville,
       pays: etablissement.pays,
       territoire: etablissement.terr,
@@ -390,6 +401,8 @@ FICTIF.ajouter('m01', (jourAncre, graine, deja, outils) => {
         autorisations: permises.filter((ligne) => ligne.modele_vendeur).map((ligne) => ligne.cle).sort(),
       };
       ajouterLAffectation(compte, { etablissement_id: etablissement.id, role: compte.roleEtab, nomme_par: nommePar, avant_la_nomination: avant }, cases);
+    } else if (compte.role === 'membre_cabinet') {
+      ajouterLAffectation(compte, { etablissement_id: etablissementDe[compte.etab].id, role: null }, []);
     }
   });
 

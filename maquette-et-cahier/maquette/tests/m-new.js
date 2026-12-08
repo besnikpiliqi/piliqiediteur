@@ -7,7 +7,7 @@ const { chromium } = require('playwright');
     const errs = []; page.on('pageerror', e => errs.push(e.message));
     await page.goto('file://' + file); await page.evaluate(() => localStorage.clear()); await page.reload(); await page.waitForTimeout(300);
     if (dark) await page.evaluate(() => { document.documentElement.dataset.theme = 'dark'; });
-    await page.evaluate(() => { S.tourOpen = false; S.per = 'paul'; S.route.paul = { v: 'home' }; render(); A.newcli(); A.ncpick({ i: 0 }); document.querySelectorAll('#toasts > *').forEach(t => t.remove()); });
+    await page.evaluate(async () => { S.tourOpen = false; await Pont.regarder('paul'); S.route.paul = { v: 'home' }; render(); A.newcli(); A.ncpick({ i: 0 }); document.querySelectorAll('#toasts > *').forEach(t => t.remove()); });
     await page.waitForTimeout(150);
     const ov = await page.evaluate(() => ({ sw: document.documentElement.scrollWidth, mw: document.querySelector('.mod').scrollWidth, mcw: document.querySelector('.mod').clientWidth }));
     await page.screenshot({ path: `${out}/${tag}-wizard.png`, fullPage: false });

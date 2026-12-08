@@ -255,7 +255,7 @@ test('C9 : sans définition d\'ecouter, tout addEventListener échoue', () => {
 test('C9 : la maquette elle-même passe, et chacun de ses écouteurs est marqué', () => {
   const [decompte, echecs] = python(`print(json.dumps(verifier.c9_ecouteurs(verifier.chemins(${JSON.stringify(DOSSIER_DE_LA_MAQUETTE)})), ensure_ascii=False))`);
   assert.deepEqual(echecs, []);
-  assert.deepEqual(decompte, { ecouter: 23, affichage: 10, aiguillage: 10, ecrit: 1, nom: 2 });
+  assert.deepEqual(decompte, { ecouter: 27, affichage: 10, aiguillage: 14, ecrit: 1, nom: 2 });
 });
 
 test('C9 : une fonction de registre écrite juste après un commentaire est vue au premier niveau, marquée ou non', () => {

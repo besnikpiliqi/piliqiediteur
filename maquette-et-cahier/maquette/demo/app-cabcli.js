@@ -42,9 +42,9 @@ function equipeDuDossier(d) {
 /* les écrans qui lisent DOS[d].team (avatars, paie, miroir) lisent désormais cette équipe */
 function equipeEnRoles(d) {
   const E = equipeDuDossier(d), o = {};
-  for (const m of E) if (m.per && PER[m.per] && !o[m.role]) o[m.role] = m.per;
+  for (const m of E) if (m.per && personne(m.per) && !o[m.role]) o[m.role] = m.per;
   if (!o.ec) o.ec = PROPRIETAIRE_CAB;
-  const autre = (E.find(m => m.per && PER[m.per] && !m.prop) || {}).per || o.ec;
+  const autre = (E.find(m => m.per && personne(m.per) && !m.prop) || {}).per || o.ec;
   if (!o.cm) Object.defineProperty(o, 'cm', { value: autre, enumerable: false });
   if (!o.col) Object.defineProperty(o, 'col', { value: o.cm, enumerable: false });
   return o;
@@ -82,7 +82,7 @@ const cabDosAvantEquipe = cabDos;
 cabDos = function (r) { return r && DOS[r.d] && estCab() && !dosVisible(r.d) ? fiPage('Accès refusé', fiSec('', '<p>Ce client n’est pas dans votre équipe : le propriétaire du cabinet compose l’équipe de chaque client.</p>')) : cabDosAvantEquipe(r); };
 
 function avMembre(m, sz = '') {
-  if (m.per && PER[m.per]) return av(m.per, sz);
+  if (m.per && personne(m.per)) return av(m.per, sz);
   const ini = m.n.split(/[\s.]+/).filter(Boolean).map(x => x[0]).join('').slice(0, 2).toUpperCase();
   return `<span class="av av-cab ${sz}" title="${esc(m.n + (ROLE[m.role] ? ' · ' + ROLE[m.role] : ''))}">${esc(ini)}</span>`;
 }

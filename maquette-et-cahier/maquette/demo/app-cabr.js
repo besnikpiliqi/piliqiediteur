@@ -16,14 +16,14 @@ const CABINET0 = { rs: NOM_CABINET, forme: 'sas', autre: '', cap: 40000, capv: f
 const VERIF_CAB = { valide: '2026-12-14', code: '69.20Z', nomenc: 'NAFRev2', activiteLe: '2026-12-15', ordre: '14-0042871', conseil: 'Auvergne-Rhône-Alpes', ordreLe: '2026-12-15', voie: 'par l’annuaire de l’Ordre' };
 const PROPRIETAIRE_CAB = 'claire';
 const estProprietaireCab = () => S.per === PROPRIETAIRE_CAB;
-const estCab = () => (PER[S.per] || {}).sp === 'cab';
+const estCab = () => (qui() || {}).sp === 'cab';
 const routeBrute = () => (S && S.route && S.route[S.per]) || {};
 const TEXTE_NON_VERIFIE = 'Votre cabinet doit être validé, contrôlé 69.20Z et vérifié à l’Ordre avant d’inviter ou de lier un client.';
 const CONFIRMATION_DE_LA_FIN = 'L’accès à ce client s’arrête aussitôt pour tout le cabinet, vous compris ; ses collaborateurs en sont prévenus, et le client aussi.';
 const SANS_ETABLISSEMENT = 'Ce client n’a encore aucun établissement dans PILIQI : ses chiffres clés et ses graphiques s’afficheront avec son premier établissement.';
 const PROCHAINES_ETAPES = 'Les écritures, l’export comptable, l’état de TVA et les rapports de chaque client s’afficheront ici avec les prochaines étapes de PILIQI.';
 const ORIGINE_DU_LIEN = { inv: 'Invitation du cabinet acceptée', dem: 'Demande de rattachement du cabinet', desig: 'Désignation par le client', decl: 'Expert-comptable déclaré par le client' };
-const AUTEUR_CAB = () => PER[S.per].n + ' (' + NOM_CABINET + ')';
+const AUTEUR_CAB = () => qui().n + ' (' + NOM_CABINET + ')';
 
 /* les collaborateurs (CollaborateurResource) : un compte par personne, qui ne voit que les clients confiés */
 const colb = (id, per, n, ident, o = {}) => Object.assign({ id, per, n, ident, st: 'actif', email: '', last: '2027-12-02T18:30', mdpId: false, creeLe: '2027-01-04' }, o);
@@ -105,7 +105,7 @@ function origineDuLien(d) {
   const L = S.L[d] || {};
   if (L.orig) return L;
   if (DOS[d].shop) { const p = membres(d).find(m => m.role === 'prop'); return { orig: 'desig', par: p ? p.n : null, rep: 'Claire D.' }; }
-  return { orig: 'inv', par: 'Claire D.', rep: DOS[d].dir && PER[DOS[d].dir] ? PER[DOS[d].dir].n : null };
+  return { orig: 'inv', par: 'Claire D.', rep: DOS[d].dir && personne(DOS[d].dir) ? personne(DOS[d].dir).n : null };
 }
 
 /* les factures à encaisser et les charges à valider de chaque client (TableauDeBordDesClients) */
@@ -134,34 +134,23 @@ function creditAVerifier(d) {
 }
 
 /* ------------------------------------------------------------------ le client dont un écran d’établissement ou de téléchargement est ouvert */
-/* les écrans d’établissement, repris tels quels, lisent la société par PER[S.per].d : pour un compte du cabinet, c'est le client ouvert */
-for (const per of Object.keys(PER)) {
-  if (PER[per].sp !== 'cab') continue;
-  Object.defineProperty(PER[per], 'd', { configurable: true, enumerable: false, get() {
-    if (!S || S.per !== per) return undefined;
-    const r = routeBrute();
-    if (r.v === 'm' || (r.v === 'c' && r.t === 'dl')) return (S.cabCtx || {})[per];
-    if (r.v === 'c' && r.t === 'dash') return 'cab';
-    return undefined;
-  } });
-}
 const clientOuvert = () => (S.cabCtx || {})[S.per];
 function ouvrirLeClient(d) { S.cabCtx = S.cabCtx || {}; S.cabCtx[S.per] = d; }
 const cabConsulteUnEtablissement = () => estCab() && routeBrute().v === 'm';
 
 /* ------------------------------------------------------------------ la coque : page d'accueil, panneau, portée */
 const homeAvantCab = home;
-home = function (per) { return PER[per] && PER[per].sp === 'cab' ? { v: 'c', t: 'dash' } : homeAvantCab(per); };
+home = function (per) { return personne(per) && personne(per).sp === 'cab' ? { v: 'c', t: 'dash' } : homeAvantCab(per); };
 const panelOfAvantCab = panelOf;
-panelOf = function (per, r) { return PER[per].sp === 'cab' && r && r.v === 'm' ? 'etab' : panelOfAvantCab(per, r); };
-const scopeAvantCab = scope;
-scope = function () {
-  const p = PER[S.per] || {};
+panelOf = function (per, r) { return personne(per).sp === 'cab' && r && r.v === 'm' ? 'etab' : panelOfAvantCab(per, r); };
+const perimetreAvantCab = perimetre;
+perimetre = function () {
+  const p = qui() || {};
   if (p.sp === 'cab') {
     const r = routeBrute();
     if (r.v === 'm' || r.v === 'c') { const d = clientOuvert(); return { role: 'cab', mgs: d && DOS[d] ? etablissementsOuverts(d).map(m => m[0]) : [], d: p.d, lab: 'Cabinet', fin: 0, tva: 0, cab: 0, accord: 0, chg: 'none', stock: 0 }; }
   }
-  return scopeAvantCab();
+  return perimetreAvantCab();
 };
 const etabsVusAvantCab = etabsVus;
 etabsVus = function (d) { return estCab() && DOS[d] ? etablissementsOuverts(d) : etabsVusAvantCab(d); };
@@ -209,7 +198,7 @@ const lienC = (lab, t, o = {}, cls = '') => `<button type="button" class="fi-lk 
 /* ------------------------------------------------------------------ bienvenue (filament.bienvenue, libelleDuRoleDeSociete) */
 const libelleDuRoleCab = () => (estProprietaireCab() ? 'Propriétaire du cabinet ' : 'Collaborateur du cabinet ') + etatCab().id.rs;
 function bienvenueCab() {
-  const p = PER[S.per];
+  const p = qui();
   return fiSec('', `<div class="pg-bienvenue">${av(S.per)}<div class="t"><h2>Bonjour ${esc(p.n)}</h2><p>${esc(libelleDuRoleCab())}</p></div>${fiBtn('Déconnexion', 'umout', {}, { c: 'gray', icon: 'logout' })}</div>`);
 }
 

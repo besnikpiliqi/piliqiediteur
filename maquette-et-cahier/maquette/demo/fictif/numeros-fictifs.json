@@ -114,6 +114,16 @@
       "valeur": "00990011900018",
       "societe": "CABINET EXEMPLE",
       "etablissement": "Cabinet Exemple · Lyon 2e"
+    },
+    {
+      "valeur": "00778899500038",
+      "societe": "MAISON FERRAND",
+      "etablissement": "Cave Ferrand · Terreaux (répertoire Sirene simulé)"
+    },
+    {
+      "valeur": "00778899500053",
+      "societe": "MAISON FERRAND",
+      "etablissement": "Cayenne (répertoire Sirene simulé)"
     }
   ],
   "iban": []

@@ -38,7 +38,7 @@ function logList(L, showD = false) {
   return `<ul class="log">${L.map(x => `<li>${av(x.by, 'sm')}<span><b>${esc(pname(x.by))}</b> ${esc(x.tx)}<small>${showD && DOS[x.d] ? dchip(x.d) + ' ' : ''}${ftime(x.at)}</small></span></li>`).join('')}</ul>`;
 }
 function teamHtml(d) {
-  return `<ul class="team-l">${Object.entries(DOS[d].team).map(([k, p]) => `<li>${av(p)}<span><b>${PER[p].n}</b><small>${ROLE[k]}</small></span></li>`).join('')}</ul>` +
+  return `<ul class="team-l">${Object.entries(DOS[d].team).map(([k, p]) => `<li>${av(p)}<span><b>${personne(p).n}</b><small>${ROLE[k]}</small></span></li>`).join('')}</ul>` +
     (DOS[d].paieExt ? `<p class="muted small">${ic('info', 14)} Paie confiée à un prestataire extérieur : le cabinet comptabilise chaque mois le journal de paie reçu.</p>` : '');
 }
 function entryLines(e) {
@@ -97,7 +97,7 @@ function avancementHtml(d) {
   return `<div class="avb"><b>${Math.round(A.pct)} %</b>${meter(A.pct)}</div><ul class="kv">${A.rows.map(r => `<li><span>${r[0]}</span><span>${r[1]}</span></li>`).join('')}</ul>`;
 }
 function cabHome() {
-  const p = PER[S.per], T = tasks();
+  const p = qui(), T = tasks();
   const DL = DLIST.filter(dosVisible);
   const pcs = S.PC.filter(x => x.st === 'todo' && pieceVisible(x) && DL.includes(x.d)).length;
   const bk = DL.reduce((s, d) => s + (bankOn(d) ? bankLines(d).filter(b => b.st !== 'ok').length : 0), 0);
@@ -149,8 +149,8 @@ function cabMsgs(r) {
   return pageHead('Messagerie', 'Les messages sont rattachés au dossier : toute l’équipe du cabinet les voit, le client les retrouve dans « Mon cabinet ».') + `<div class="msgs"><div class="cvl">${conv}</div><div class="cvt">${card(esc(DOS[d].nom), body)}</div></div>`;
 }
 function thread(d) {
-  const M = S.msg.filter(m => m.d === d), me = PER[S.per].sp;
-  return `<div class="chat">${M.length ? M.map(m => { const mine = PER[m.by].sp === me; return `<div class="bub${mine ? ' me' : ''}">${av(m.by, 'sm')}<div class="bb2"><div class="bh"><b>${esc(pname(m.by))}</b><small>${ftime(m.at)}</small></div><p>${esc(m.tx)}</p></div></div>`; }).join('') : empty('Aucun message pour le moment', 'chat')}</div>
+  const M = S.msg.filter(m => m.d === d), me = qui().sp;
+  return `<div class="chat">${M.length ? M.map(m => { const mine = personne(m.by).sp === me; return `<div class="bub${mine ? ' me' : ''}">${av(m.by, 'sm')}<div class="bb2"><div class="bh"><b>${esc(pname(m.by))}</b><small>${ftime(m.at)}</small></div><p>${esc(m.tx)}</p></div></div>`; }).join('') : empty('Aucun message pour le moment', 'chat')}</div>
   <form class="cmp" data-f="msg"><input type="hidden" name="d" value="${d}"><label class="sr" for="tx-${d}">Votre message</label><textarea id="tx-${d}" name="tx" rows="2" placeholder="Écrire un message…" required></textarea><button class="b p" type="submit">${ic('send', 16)}<span>Envoyer</span></button></form>`;
 }
 const RK = [['prod', 'Production comptable'], ['edi', 'Télétransmission (EDI)'], ['sign', 'Signature des missions'], ['paie', 'Paie et DSN'], ['jur', 'Juridique'], ['invite', 'Inviter un client'], ['valid', 'Publier un conseil'], ['team', 'Gérer l’équipe']];
@@ -158,8 +158,8 @@ function cabTeam() {
   const ed = can('team', 1);
   const cell = (p, k) => { const v = ((S.rights[p] || {})[k] || 0); const lab = v === 2 ? 'Modifier' : v === 1 ? (['edi', 'sign', 'invite', 'valid', 'team'].includes(k) ? 'Autorisé' : 'Consulter') : '—'; const c = v ? (v === 2 || ['edi', 'sign', 'invite', 'valid', 'team'].includes(k) ? 'ok' : 'info') : ''; return ed && p !== 'claire' ? `<button class="rc" data-a="right" data-p="${p}" data-k="${k}" title="Cliquer pour changer">${chip(lab, c)}</button>` : chip(lab, c); };
   let h = pageHead('Équipe et droits', ed ? 'Vous pouvez modifier les droits en cliquant sur une case. Les écrans et les boutons s’adaptent aussitôt.' : 'Seule Claire D., associée, peut modifier les droits.');
-  h += card('Droits par personne', table([{ h: 'Personne', k: p => `<span class="who2">${av(p, 'sm')}<span><b>${PER[p].n}</b><small class="blk muted">${PER[p].r}</small></span></span>` }].concat(RK.map(([k, l]) => ({ h: l, k: p => cell(p, k) }))), ['claire', 'paul', 'ines', 'sarah', 'marc']));
-  h += card('Affectation des dossiers', table([{ h: 'Dossier', k: d => dchip(d) + ' ' + esc(DOS[d].nom) }].concat(Object.keys(ROLE).map(k => ({ h: ROLE[k], k: d => DOS[d].team[k] ? `<span class="who2">${av(DOS[d].team[k], 'xs')} ${PER[DOS[d].team[k]].n}</span>` : '<span class="muted">—</span>' }))), DLIST));
+  h += card('Droits par personne', table([{ h: 'Personne', k: p => `<span class="who2">${av(p, 'sm')}<span><b>${personne(p).n}</b><small class="blk muted">${personne(p).r}</small></span></span>` }].concat(RK.map(([k, l]) => ({ h: l, k: p => cell(p, k) }))), ['claire', 'paul', 'ines', 'sarah', 'marc']));
+  h += card('Affectation des dossiers', table([{ h: 'Dossier', k: d => dchip(d) + ' ' + esc(DOS[d].nom) }].concat(Object.keys(ROLE).map(k => ({ h: ROLE[k], k: d => DOS[d].team[k] ? `<span class="who2">${av(DOS[d].team[k], 'xs')} ${personne(DOS[d].team[k]).n}</span>` : '<span class="muted">—</span>' }))), DLIST));
   h += clair('Le client voit dans « Mon cabinet » les personnes affectées à son dossier et leur rôle. Il ne voit jamais les droits internes ni le temps passé par personne.');
   return h;
 }
@@ -167,7 +167,7 @@ A.right = ecrit('transition.rights', ds => {
   if (!can('team', 1)) return toast('Seule Claire D. peut modifier les droits.', 'warn');
   const R = S.rights[ds.p] || (S.rights[ds.p] = {}), bin = ['edi', 'sign', 'invite', 'valid', 'team'].includes(ds.k);
   R[ds.k] = bin ? (R[ds.k] ? 0 : 1) : ((R[ds.k] || 0) + 1) % 3;
-  logA('', 'a modifié les droits de ' + PER[ds.p].n + ' (' + RK.find(x => x[0] === ds.k)[1] + ')');
+  logA('', 'a modifié les droits de ' + personne(ds.p).n + ' (' + RK.find(x => x[0] === ds.k)[1] + ')');
   render();
 });
 function cabParams() {
@@ -198,7 +198,7 @@ function cabJur() {
       { h: 'Comptes 2026', k: d => `Approuvés le ${fd(JUR[d].ag)} · déposés le ${fd(JUR[d].dep)}` },
       { h: 'Comptes 2027', k: d => S.jur[d].ag ? chip('Approbation prévue le ' + fd(S.jur[d].ag), 'ok') : chip('À programmer avant le 30/06/2028', 'warn') },
       { h: '', k: d => goBtn('Ouvrir', { v: 'dos', d, t: 'juridique' }, 'q s') },
-    ], L)) + card('Dernières actions', logList(S.log.filter(x => L.includes(x.d) && (PER[x.by] && x.by === 'marc' || /assembl|approbation|juridique/i.test(x.tx))).slice(0, 6), true));
+    ], L)) + card('Dernières actions', logList(S.log.filter(x => L.includes(x.d) && (personne(x.by) && x.by === 'marc' || /assembl|approbation|juridique/i.test(x.tx))).slice(0, 6), true));
 }
 
 /* ------------------------------------------------------------------ dossier */
@@ -248,7 +248,7 @@ function shareCallout(d) {
   if (S.L[d].pdf) return callout('info', 'Relevé de novembre reçu en PDF', 'La banque de novembre est rapprochée à partir du relevé déposé par le gérant. En décembre, il faudra de nouveau attendre le relevé : le partage en lecture seule l’éviterait.',
     q ? chip('Proposition de partage envoyée ' + ftime(q.at), 'info') : can('prod') ? btn(ic('send', 16) + 'Proposer le partage', 'share', { d }, 'q s') : '');
   return callout('warn', 'Banque non partagée', 'Le relevé de novembre n’est pas arrivé : la banque ne peut pas être rapprochée et les paiements par carte restent sans contrepartie. Le dirigeant peut partager son compte en lecture seule depuis son espace Piliqi.',
-    (q ? chip('Proposition envoyée ' + ftime(q.at) + ' · en attente de ' + esc(PER[DOS[d].dir].n), 'info') : can('prod') ? btn(ic('send', 16) + 'Proposer le partage', 'share', { d }, 'p s') : '') +
+    (q ? chip('Proposition envoyée ' + ftime(q.at) + ' · en attente de ' + esc(personne(DOS[d].dir).n), 'info') : can('prod') ? btn(ic('send', 16) + 'Proposer le partage', 'share', { d }, 'p s') : '') +
     (qs ? chip('Relevé PDF demandé ' + ftime(qs.at) + ' · en attente', 'info') : can('prod') ? btn('Demander le relevé en PDF', 'askstmt', { d }, 'q s') : ''));
 }
 function ctrlSummary(d) {
@@ -302,7 +302,7 @@ function synBnc(d) {
 A.invite = ecrit('transition.l', ds => {
   if (!can('invite', 1)) return toast('Votre rôle ne permet pas d’inviter un client.', 'warn');
   const L = S.L[ds.d]; L.st = 'inv'; L.invAt = stamp(); L.invBy = S.per;
-  notify('soc:' + ds.d, PER[S.per].n + ' (Cabinet Exemple) vous invite à relier votre espace Piliqi', { v: 'mc', t: 'over' });
+  notify('soc:' + ds.d, qui().n + ' (Cabinet Exemple) vous invite à relier votre espace Piliqi', { v: 'mc', t: 'over' });
   logA(ds.d, ds.re ? 'a relancé l’invitation à relier l’espace Piliqi' : 'a invité le Dr A. K. à relier son espace Piliqi'); tick(2);
   toast(ds.re ? 'Invitation relancée' : 'Invitation envoyée au Dr A. K. : elle apparaît dans son espace Piliqi.', 'ok'); render();
 });
@@ -310,13 +310,13 @@ A.share = ecrit('transition.req', ds => {
   const d = ds.d;
   S.req.unshift({ id: uid('q'), d, ty: 'share', by: S.per, at: stamp(), st: 'open', due: '2027-12-10', ti: 'Partager votre compte bancaire avec le cabinet',
     tx: 'Bonjour, pour rapprocher novembre sans attendre le relevé, vous pouvez partager votre compte en lecture seule : nous voyons les opérations, nous ne pouvons faire aucun paiement, et vous pouvez arrêter quand vous voulez.' });
-  notify('soc:' + d, PER[S.per].n + ' vous propose de partager votre compte bancaire', { v: 'mc', t: 'todo' });
-  logA(d, 'a proposé au dirigeant de partager son compte bancaire'); tick(2); toast('Proposition envoyée à ' + PER[DOS[d].dir].n, 'ok'); render();
+  notify('soc:' + d, qui().n + ' vous propose de partager votre compte bancaire', { v: 'mc', t: 'todo' });
+  logA(d, 'a proposé au dirigeant de partager son compte bancaire'); tick(2); toast('Proposition envoyée à ' + personne(DOS[d].dir).n, 'ok'); render();
 });
 A.askstmt = ecrit('transition.req', ds => {
   const d = ds.d;
   S.req.unshift({ id: uid('q'), d, ty: 'stmt', by: S.per, at: stamp(), st: 'open', due: '2027-12-08', ti: 'Relevé bancaire de novembre', tx: 'Bonjour, pouvez-vous déposer le relevé de novembre (PDF) ? Il nous manque pour rapprocher la banque.' });
-  notify('soc:' + d, PER[S.per].n + ' vous demande le relevé bancaire de novembre', { v: 'mc', t: 'todo' });
+  notify('soc:' + d, qui().n + ' vous demande le relevé bancaire de novembre', { v: 'mc', t: 'todo' });
   logA(d, 'a demandé le relevé bancaire de novembre'); tick(1); toast('Demande envoyée', 'ok'); render();
 });
 
@@ -468,7 +468,7 @@ A.askpc = affichage(ds => {
 F.askpc = ecrit('transition.req', fd => {
   const p = S.PC.find(x => x.id === fd.get('pid'));
   S.req.unshift({ id: uid('q'), d: p.d, ty: 'question', pc: p.id, by: S.per, at: stamp(), st: 'open', due: fd.get('due'), ti: 'Question sur ' + p.four + ' ' + p.num, tx: fd.get('tx') });
-  notify('soc:' + p.d, PER[S.per].n + ' vous pose une question sur ' + p.four + ' ' + p.num, { v: 'mc', t: 'todo' });
+  notify('soc:' + p.d, qui().n + ' vous pose une question sur ' + p.four + ' ' + p.num, { v: 'mc', t: 'todo' });
   logA(p.d, 'a posé une question au client sur ' + p.four + ' ' + p.num); tick(1); closeModal(); toast('Question envoyée : elle apparaît dans « À faire » chez le client.', 'ok'); render();
 });
 
@@ -541,7 +541,7 @@ A.bkask = affichage(ds => {
 F.bkask = ecrit('transition.req', fd => {
   const b = S.B.find(x => x.id === fd.get('id')), d = b.d;
   S.req.unshift({ id: uid('q'), d, ty: 'bank', bk: b.id, by: S.per, at: stamp(), st: 'open', due: fd.get('due'), ti: 'Justificatif : ' + b.lib.replace(/^(CB|PRLV SEPA|VIR SEPA|VIR|PRLV) /, '') + ' (' + eur(Math.abs(b.m)) + ', le ' + fds(b.dt) + ')', tx: fd.get('tx') });
-  notify('soc:' + d, PER[S.per].n + ' vous demande un justificatif pour une opération de ' + eur(Math.abs(b.m)), { v: 'mc', t: 'todo' });
+  notify('soc:' + d, qui().n + ' vous demande un justificatif pour une opération de ' + eur(Math.abs(b.m)), { v: 'mc', t: 'todo' });
   logA(d, 'a demandé un justificatif pour « ' + b.lib + ' »'); tick(1); closeModal(); toast('Demande envoyée : elle apparaît dans « À faire » chez le client.', 'ok'); render();
 });
 const ACC_MAN = Object.keys(ACC).filter(a => /^(4[0-6]|6|7|108|455)/.test(a));

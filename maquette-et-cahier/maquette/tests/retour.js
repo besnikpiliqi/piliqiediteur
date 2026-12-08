@@ -6,7 +6,7 @@ const { chromium } = require('playwright');
   const errs = [], ok = []; page.on('pageerror', e => errs.push('pageerror: ' + e.message));
   const t = (c, m) => (c ? ok : errs).push((c ? '' : 'ÉCHEC : ') + m);
   await page.goto('file://' + file); await page.waitForTimeout(300);
-  const info = await page.evaluate(() => { localStorage.clear(); S = initState(); S.tourOpen = false; S.per = 'hperrin'; S.route.hperrin = { v: 'm', g: 'MTR', t: 'dash' }; render();
+  const info = await page.evaluate(async () => { localStorage.clear(); S = initState(); S.tourOpen = false; await Pont.regarder('hperrin'); S.route.hperrin = { v: 'm', g: 'MTR', t: 'dash' }; render();
     const M = etabData('0641', 'MTR'), x = M.avf[0], a = M.achats.find(y => y.id === x.achat); return { a: a.id, num: a.num, k: x.L[0].k, ref: x.L[0].ref, q: x.L[0].q, avf: x.num, recu: a.L.find(l => l.k === x.L[0].k).q }; });
   await page.evaluate(id => { S.route.hperrin = { v: 'm', g: 'MTR', t: 'achats', x: id }; render(); }, info.a);
   const ligne = await page.innerText(`main tr[data-ligne-achat="${info.ref}"]`);

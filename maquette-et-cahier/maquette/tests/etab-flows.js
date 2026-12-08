@@ -7,7 +7,7 @@ const { chromium } = require('playwright');
   page.on('pageerror', e => errs.push('pageerror: ' + e.message)); page.on('console', m => { if (m.type() === 'error') errs.push('console: ' + m.text()); });
   await page.goto('file://' + file); await page.waitForTimeout(400);
   await page.evaluate(() => { localStorage.clear(); S = initState(); S.tourOpen = false; render(); });
-  const go = (per, r) => page.evaluate(([per, r]) => { S.per = per; S.route[per] = r; S.tourOpen = false; closeModal(); document.querySelectorAll('.toast').forEach(t => t.remove()); render(); }, [per, r]);
+  const go = (per, r) => page.evaluate(async ([per, r]) => { await Pont.regarder(per); S.route[per] = r; S.tourOpen = false; closeModal(); document.querySelectorAll('.toast').forEach(t => t.remove()); render(); }, [per, r]);
   const click = async sel => { const el = await page.$(sel); if (!el) throw new Error('absent : ' + sel); await el.click(); await page.waitForTimeout(120); };
   const submit = () => click('#modal button[type=submit]');
   const toast = () => page.evaluate(() => [...document.querySelectorAll('.toast')].map(t => t.innerText.replace(/\s+/g, ' ')).pop() || '');
@@ -158,12 +158,12 @@ const { chromium } = require('playwright');
     await go('hperrin', R('services', { x: 'new' })); await page.fill('input[name=nom]', 'Nettoyage'); await click('form[data-f="svsave"] button[type=submit]'); expect((await toast()) === 'Service créé', 'service créé');
   });
   await step('équipe et postes', async () => {
-    await go('hperrin', R('equipe')); await click('[data-a="eqcree"]'); await page.fill('#modal [name=n]', 'Z. Test'); await submit();
-    expect(/Compte créé. Son identifiant, qui est aussi son premier mot de passe : \d{8}/.test(await toast()), 'compte créé dans l’établissement');
-    const nom = await page.evaluate(() => !!document.querySelector('[data-a="eqnom"]')); expect(!nom, 'un responsable ne nomme pas de responsable');
+    await go('hperrin', R('equipe')); await click('[data-a="m1comptenew"]'); await page.fill('#modal [name=nom]', 'Z. Test'); await submit();
+    expect(/Vendeur Z\. Test créé\. Son identifiant est \d{8}/.test(await toast()), 'compte créé dans l’établissement');
+    const nom = await page.evaluate(() => !!document.querySelector('[data-a="m1nommer"]')); expect(!nom, 'un responsable ne nomme pas de responsable');
     await go('hperrin', R('postes')); await click('[data-a="poret"]'); await submit(); expect((await toast()) === 'Le poste est retiré.', 'poste retiré');
     await click('[data-a="ponew"]'); await page.fill('#modal [name=nom]', 'Caisse 2'); await submit(); expect(/reconnu comme un poste/.test(await toast()), 'navigateur reconnu');
-    await go('shaddad', { v: 'm', g: 'MTR', t: 'equipe' }); const ok2 = await page.evaluate(() => !!document.querySelector('[data-a="eqnom"]')); expect(ok2, 'le propriétaire nomme un responsable');
+    await go('shaddad', { v: 'm', g: 'MTR', t: 'equipe' }); const ok2 = await page.evaluate(() => !!document.querySelector('[data-a="m1nommer"]')); expect(ok2, 'le propriétaire nomme un responsable');
   });
   await step('réglages', async () => {
     await go('hperrin', R('pfact')); await page.fill('input[name=delai]', '75'); await click('form[data-f="pfact"] button[type=submit]'); expect(/de 0 à 60 jours/.test(await toast()), 'délai plafonné à 60 jours');

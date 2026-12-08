@@ -83,7 +83,7 @@ const obList = L => L.length ? `<ul class="obl">${L.map(o => `<li><span class="o
 A.newcli = affichage(() => {
   if (!can('invite', 1)) return toast('La création d’un dossier est réservée aux experts-comptables et chefs de mission.', 'warn');
   const opt = (o, v) => Object.entries(o).map(([k, l]) => `<option value="${k}"${k === v ? ' selected' : ''}>${esc(l)}</option>`).join('');
-  const team = (role, def) => Object.keys(PER).filter(k => PER[k].sp === 'cab' && (role === 'cm' ? ['claire', 'paul'].includes(k) : ['ines', 'paul'].includes(k))).map(k => `<option value="${k}"${k === def ? ' selected' : ''}>${esc(PER[k].n)}</option>`).join('');
+  const team = (role, def) => Object.keys(AUTEURS).filter(k => personne(k).sp === 'cab' && (role === 'cm' ? ['claire', 'paul'].includes(k) : ['ines', 'paul'].includes(k))).map(k => `<option value="${k}"${k === def ? ' selected' : ''}>${esc(personne(k).n)}</option>`).join('');
   const body = `<form data-f="newcli" id="f-newcli" class="ncf" data-i="ncprev" data-c="ncprev">
   <div class="ncgrid"><div class="ncl">
     <div class="nsec"><b>1</b> L’entreprise</div>
@@ -282,7 +282,7 @@ function onbLM(d) {
   <h4>Exercice et régimes</h4><p>${esc(D.ex)} · ${esc(T.imp)} (${esc(T.cat)}) · TVA : ${esc(lcf(TVAL[D.tva]))}.</p>
   <h4>Qui fait quoi</h4><p>Le client dépose ses pièces et répond aux demandes dans son espace Piliqi ; le cabinet saisit, contrôle, prépare les déclarations et ne les télétransmet qu’après l’accord du client.</p>
   <h4>Honoraires</h4><p>${esc(D.honTxt)}, révisables chaque année, prélevés par mandat SEPA.</p>
-  <h4>Équipe</h4><p>${Object.entries(D.team).map(([k, p]) => esc(PER[p].n) + ' (' + esc(ROLE[k].toLowerCase()) + ')').join(', ')}.</p>
+  <h4>Équipe</h4><p>${Object.entries(D.team).map(([k, p]) => esc(personne(p).n) + ' (' + esc(ROLE[k].toLowerCase()) + ')').join(', ')}.</p>
   <footer>Conditions générales de l’Ordre des experts-comptables · vigilance contre le blanchiment (LCB-FT) · protection des données (RGPD)</footer></article>
   ${O.lm === 'signed' ? '' : `<div class="acts">${O.lm === 'sent' ? btn('Signée par le client (démo)', 'onbdo', { d, k: 'lmsig' }, 'q') : btn(ic('send', 16) + 'Envoyer pour signature', 'onbdo', { d, k: 'lm' }, 'p', !O.lcb, O.lcb ? '' : 'Identifiez d’abord le client')}</div>`}`;
 }
@@ -291,7 +291,7 @@ function onbLM(d) {
 function effOf(D) { if (D.eff != null) return D.eff; const m = /(\d+)\s+salarié/.exec(D.act || ''); return m ? +m[1] : 0; }
 function pgFiche(d) {
   const D = DOS[d], J = (typeof JUR !== 'undefined' && JUR[d]) || null, L = S.L[d] || { st: 'autonome', sh: {} }, O = (S.onb || {})[d], cr = (S.cred || {})[d], N = !!D.onb, mir = MIRV;
-  const eff = effOf(D), dirP = D.dir && PER[D.dir];
+  const eff = effOf(D), dirP = D.dir && personne(D.dir);
   const kvl = R => `<ul class="kv">${R.filter(Boolean).map(([k, v]) => `<li><span>${k}</span><span>${v}</span></li>`).join('')}</ul>`;
   const ident = kvl([['Dénomination', `<b>${esc(D.nom)}</b>`], ['Forme', esc(J ? J.forme + ' au capital de ' + J.cap : D.forme)], ['SIREN', `<span class="mono">${esc(D.siren)}</span>`], ['Activité', esc(D.ape)], ['Siège', esc(D.adr)],
     D.cre ? ['Création', fd(D.cre)] : null, ['Dirigeant', esc(J ? J.dir : N ? (D.dirn + (D.dirq ? ', ' + D.dirq : '')) : dirP ? dirP.n + ', ' + (D.kind === 'bnc' ? 'titulaire' : 'dirigeant') : '—')],

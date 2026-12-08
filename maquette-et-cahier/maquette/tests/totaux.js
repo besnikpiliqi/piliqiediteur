@@ -6,8 +6,8 @@ const { chromium } = require('playwright');
   const errs = [], ok = [];
   page.on('pageerror', e => errs.push('pageerror: ' + e.message));
   await page.goto('file://' + file); await page.waitForTimeout(300);
-  const voir = (per, r) => page.evaluate(([per, r]) => {
-    localStorage.clear(); S = initState(); S.tourOpen = false; S.per = per; S.route[per] = r; render();
+  const voir = (per, r) => page.evaluate(async ([per, r]) => {
+    localStorage.clear(); S = initState(); S.tourOpen = false; await Pont.regarder(per); S.route[per] = r; render();
     const T = document.querySelector('main [data-totaux-de-l-annee]');
     if (!T) return null;
     const v = k => { const x = T.querySelector(`[data-total="${k}"] .v`); return x ? x.textContent.replace(/\s/g, ' ').trim() : null; };

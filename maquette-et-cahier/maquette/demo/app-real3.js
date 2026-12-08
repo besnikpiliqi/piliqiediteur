@@ -25,7 +25,7 @@ const FICHE_SOC = {
   '0702': { rs: 'MAISON FERRAND', forme: 'sas', cap: 50000, imm: 'RCS Lyon', adr: '102 cours Lafayette', cp: '69003', ville: 'Lyon', valide: '2027-01-06', principal: 'LYO',
     etabs: { LYO: { nic: '00012', adr: '102 cours Lafayette', cp: '69003', ville: 'Lyon', email: 'halles@maison-ferrand.example' },
       FDF: { nic: '00020', adr: '12 rue Victor Hugo', cp: '97200', ville: 'Fort-de-France', terr: 'Martinique', email: 'fortdefrance@maison-ferrand.example' } },
-    sirene: [{ nic: '00038', ens: 'CAVE FERRAND', adr: '5 place des Terreaux', cp: '69001', ville: 'LYON' }] },
+    sirene: [{ nic: '00038', ens: 'CAVE FERRAND', adr: '5 place des Terreaux', cp: '69001', ville: 'LYON', commune: '69381', ape: '47.25Z' }, { nic: '00053', ens: null, adr: '12 avenue du Général de Gaulle', cp: '97300', ville: 'CAYENNE', commune: '97302', ape: '47.29Z' }] },
 };
 const sirenBrut = d => DOS[d].siren.replace(/\s/g, '');
 const tvaIntra = d => { const s = sirenBrut(d); return 'FR' + String((12 + 3 * (Number(s) % 97)) % 97).padStart(2, '0') + s; };
@@ -59,7 +59,8 @@ function appliquerReglagesSoc() {
     if (!f) { DOS[d].tvaPer = o.tvaPer; DOS[d].regime = o.regime; }
     else if (f.reg === 'franchise_en_base') { DOS[d].tvaPer = o.tvaPer; DOS[d].regime = 'IS · TVA : franchise en base de TVA (art. 293 B du CGI)'; }
     else { DOS[d].tvaPer = f.reg === 'reel_normal_trimestriel' ? 'T' : 'M'; DOS[d].regime = o.regime.replace(/CA3 (mensuelle|trimestrielle)( sur option)?/, f.reg === 'reel_normal_trimestriel' ? 'CA3 trimestrielle' : 'CA3 mensuelle'); }
-    const extra = ((S && S.etabx && S.etabx[d]) || []).map(m => [m.code, m.nom, m.ville]);
+    const connus = new Set(ETABS_ORIG[d].map(m => m[0]));
+    const extra = lesEtablissementsDeLaBase(d).filter(e => !connus.has(e.code)).map(e => [e.code, e.nom, e.ville]);
     ETABS[d] = ETABS_ORIG[d].map(m => m.slice()).concat(extra);
   }
 }
@@ -67,9 +68,11 @@ const renderSansReglagesSoc = render;
 render = function () { appliquerReglagesSoc(); renderSansReglagesSoc(); };
 /* les établissements : fiche (SIRET, adresse, territoire) et état */
 function etabFiche(d, g) {
-  const F = FICHE_SOC[d], base = F.etabs[g], x = ((S.etabx || {})[d] || []).find(m => m.code === g), st = ((S.etabst || {})[d] || {})[g] || {};
+  const F = FICHE_SOC[d] || { etabs: {}, principal: null }, base = F.etabs[g], b = lesEtablissementsDeLaBase(d).find(e => e.code === g) || null;
+  const x = b ? { code: b.code, nom: b.nom, nic: String(b.siret).slice(9), adr: b.adresse || '', cp: b.code_postal || '', ville: b.ville || '', email: b.email || '', terr: TERRITOIRES_M1[b.territoire] || 'Métropole' } : null;
   const m = base || x || { nic: '00099', adr: '', cp: '', ville: '' };
-  return Object.assign({ code: g, nom: etabLab(d, g), siret: sirenBrut(d) + m.nic, terr: m.terr || 'Métropole', principal: (st.principal != null ? st.principal : F.principal === g), ferme: st.ferme || null, cede: !!st.cede, email: m.email || '' }, m, { nom: (x && x.nom) || etabLab(d, g) });
+  const ferme = b && b.statut !== 'actif' ? (b.motif_fermeture === 'cessation' ? 'cessation' : 'temporaire') : null;
+  return Object.assign({ code: g, nom: etabLab(d, g), siret: sirenBrut(d) + m.nic, terr: m.terr || 'Métropole', principal: b ? b.est_etablissement_principal === true : F.principal === g, ferme, cede: false, email: m.email || '' }, m, { nom: (b && b.nom) || etabLab(d, g) });
 }
 function etatEtab(f) {
   if (f.cede) return 'Cédé';
@@ -80,24 +83,24 @@ function etatEtab(f) {
 const etablissementsDeLaPortee = d => etabsVus(d).map(m => m[0]);
 function audit(d, cat, action, o = {}) {
   S.aud = S.aud || {}; S.aud[d] = S.aud[d] || [];
-  S.aud[d].unshift(Object.assign({ id: uid('au'), at: stamp(), cat, action, portee: 'societe', by: PER[S.per].n, orig: 'membre' }, o));
+  S.aud[d].unshift(Object.assign({ id: uid('au'), at: stamp(), cat, action, portee: 'societe', by: qui().n, orig: 'membre' }, o));
 }
 
 /* ------------------------------------------------------------------ bienvenue (filament.bienvenue) */
 function libelleDuRoleDeSociete(d) {
-  const sc = scope();
+  const sc = perimetre();
   if (sc.role === 'prop') return 'Propriétaire de ' + identite(d).rs;
   return 'Administrateur';
 }
 function bienvenue(d) {
-  const p = PER[S.per];
+  const p = qui();
   return fiSec('', `<div class="pg-bienvenue">${av(S.per)}<div class="t"><h2>Bonjour ${esc(p.n)}</h2><p>${esc(libelleDuRoleDeSociete(d))}</p></div>${fiBtn('Déconnexion', 'umout', {}, { c: 'gray', icon: 'logout' })}</div>`);
 }
 
 /* ------------------------------------------------------------------ « À faire » de l'espace de la société (ChosesAFaireDeLaSociete) */
 const URGENCE = { rouge: ['Urgent', 'danger'], orange: ['En attente', 'warning'], gris: ['Pour information', 'gray'] };
 function chosesAFaireDeLaSociete(d) {
-  const sc = scope(), prop = sc.role === 'prop', out = [];
+  const sc = perimetre(), prop = sc.role === 'prop', out = [];
   /* TVA : le crédit de TVA, pour le propriétaire seul */
   if (prop && !sansTvaCh(d)) {
     const anc = ancreCh(d);
@@ -126,7 +129,7 @@ function chosesAFaireDeLaSociete(d) {
   const rang = { rouge: 0, orange: 1, gris: 2 };
   return out.sort((a, b) => rang[a.u] - rang[b.u]);
 }
-A.afgo = affichage(ds => { const r = JSON.parse(ds.r); if (ds.vue) { const f = filtresCh(PER[S.per].d); f.vue = ds.vue; f.ty = f.ym = null; } go(r); });
+A.afgo = affichage(ds => { const r = JSON.parse(ds.r); if (ds.vue) { const f = filtresCh(qui().d); f.vue = ds.vue; f.ty = f.ym = null; } go(r); });
 /* le bouton du message de la TVA mène au bloc du crédit, sur la page TVA de l'espace où l'on est */
 A.chcredgo = affichage(() => {
   const el = document.getElementById('credit-de-tva');
@@ -149,7 +152,7 @@ function sectionAFaire(d) {
 
 /* ------------------------------------------------------------------ vos premières étapes (propriétaire, tant qu'il en reste une) */
 function etapesDuProprietaire(d) {
-  if (scope().role !== 'prop') return [];
+  if (perimetre().role !== 'prop') return [];
   const F = fiscal(d), nbEtab = (ETABS[d] || []).length, nbComptes = membres(d).filter(m => m.role !== 'prop' && m.st !== 'retire').length, anc = ancreCh(d);
   const L = [
     { titre: 'Saisir le code du courrier recommandé', faite: true, etat: 'Validée le ' + fd(FICHE_SOC[d].valide) + '.', r: { v: 's', t: 'verif' } },
@@ -172,7 +175,7 @@ function sectionEtapes(d) {
 
 /* ------------------------------------------------------------------ « Ma démonstration » (MaDemonstration, propriétaire seul) */
 function maDemonstration(d) {
-  if (scope().role !== 'prop') return '';
+  if (perimetre().role !== 'prop') return '';
   S.demo = S.demo || {};
   const D = S.demo[d], P = [], notes = [];
   let boutons = '';
@@ -193,12 +196,12 @@ function montrerLeLien() {
 }
 A.demcopie = affichage((ds, el) => { const p = el.closest('.pg-lien'); try { navigator.clipboard.writeText(p.querySelector('[data-lien-de-la-demonstration]').textContent); } catch (e) { /* copie refusée par le navigateur */ } p.querySelector('.pg-copie').hidden = false; });
 A.demcree = affichage(() => fiConfirm({ f: 'demcree', h: 'Créer ma démonstration', icon: 'h-play', submit: 'Créer ma démonstration', d: '', body: '<p class="fi-desc">Votre démonstration est la copie d’une société fictive de votre activité, que vous et votre équipe pouvez essayer pendant 30 jours ; elle est ensuite supprimée. Rien de votre vraie société n’y entre. Le lien s’affiche une seule fois et part par e-mail à votre adresse de connexion.</p>' }));
-F.demcree = ecrit('transition.demo', () => { const d = PER[S.per].d; S.demo = S.demo || {}; S.demo[d] = { fin: addDays(TODAY, 30), repere: 'D-' + String(tirage(d + stamp(), 1000, 9999)), at: stamp() }; audit(d, 'Accès', 'Démonstration créée'); closeModal(); render(); montrerLeLien(); });
+F.demcree = ecrit('transition.demo', () => { const d = qui().d; S.demo = S.demo || {}; S.demo[d] = { fin: addDays(TODAY, 30), repere: 'D-' + String(tirage(d + stamp(), 1000, 9999)), at: stamp() }; audit(d, 'Accès', 'Démonstration créée'); closeModal(); render(); montrerLeLien(); });
 A.demouvre = affichage(() => fiNotify('Votre démonstration s’ouvre dans un nouvel onglet, par un billet signé d’une minute.', 'info', 'Dans la maquette, aucune copie n’est créée.'));
 A.demrenouv = affichage(() => fiModal({ f: 'demrenouv', h: 'Renouveler le lien', submit: 'Renouveler le lien', body: `<p class="fi-desc">Le lien n’est gardé nulle part : PILIQI en tire un nouveau, l’affiche ici et vous l’envoie par e-mail. L’ancien cessera de marcher dès que la démonstration l’aura reçu, en général en quelques secondes, sur tous les appareils, pour tous ceux à qui vous l’aviez donné, et toutes les visites ouvertes se fermeront, la vôtre comprise : rouvrez-la par « Ouvrir ma démonstration ». Votre démonstration et ce que vous y avez fait restent.</p>${fx.text('mdp', 'Votre mot de passe', { type: 'password', req: 1 })}` }));
-F.demrenouv = ecrit('transition.demo', f => { if (!fval(f, 'mdp')) return fiRefuse('Saisissez votre mot de passe.'); const d = PER[S.per].d; S.demo[d].renouv = stamp(); audit(d, 'Accès', 'Lien de la démonstration renouvelé'); closeModal(); render(); montrerLeLien(); });
+F.demrenouv = ecrit('transition.demo', f => { if (!fval(f, 'mdp')) return fiRefuse('Saisissez votre mot de passe.'); const d = qui().d; S.demo[d].renouv = stamp(); audit(d, 'Accès', 'Lien de la démonstration renouvelé'); closeModal(); render(); montrerLeLien(); });
 A.demzero = affichage(() => fiConfirm({ f: 'demzero', h: 'Recommencer à zéro', icon: 'h-arrows', submit: 'Confirmer', body: '<p class="fi-desc">Votre démonstration repart de la société fictive de départ ; le lien reste le même ; la date de fin ne bouge pas.</p>' }));
-F.demzero = ecrit('transition.demo', () => { const d = PER[S.per].d; S.demo[d].zero = stamp(); audit(d, 'Accès', 'Démonstration remise à zéro'); closeModal(); render(); fiNotify('Votre démonstration repart de zéro : elle se prépare.'); });
+F.demzero = ecrit('transition.demo', () => { const d = qui().d; S.demo[d].zero = stamp(); audit(d, 'Accès', 'Démonstration remise à zéro'); closeModal(); render(); fiNotify('Votre démonstration repart de zéro : elle se prépare.'); });
 
 /* ------------------------------------------------------------------ graphiques du tableau de bord (GrilleDesGraphiques, modèle « G1 + chiffres de G2 ») */
 const POIDS_ETAB = { PAR: 45, MTR: 31, VIN: 24, LYO: 72, FDF: 28, NTE: 100, LYN: 100 };
@@ -219,7 +222,7 @@ const GRAPHIQUES = [['ca_mois', 'Chiffre d’affaires HT par mois'], ['ventes_ac
   ['stock', 'Valeur du stock au coût moyen'], ['panier', 'Nombre de ventes et panier moyen'], ['avoirs', 'Avoirs émis par mois'], ['jours', 'Ventes par jour de la semaine'], ['art_serv', 'Articles et services'], ['ecart', 'Écart des prix d’achat']];
 const DESC_GRAPHIQUE = { ca_mois: 'Les ventes HT émises, moins les avoirs émis, mois par mois.', ventes_achats: 'Les ventes HT nettes des avoirs et les achats de marchandises HT (factures d’achat validées, nettes des avoirs fournisseur).', tva_mois: 'La TVA collectée des ventes (nette des avoirs), moins la TVA déductible des achats et des charges validées.', ca_etab: 'Les ventes HT nettes des avoirs de chaque établissement, sur la période.' };
 function reglagesGraphiques(d) { S.graph = S.graph || {}; const k = S.per; if (!S.graph[k]) S.graph[k] = { per: 'douze', etab: '', cmp: false, cartes: ['ca_mois', 'tva_mois', 'ca_etab'], voir: {} }; return S.graph[k]; }
-function voitLesGraphiques(d) { const sc = scope(); return sc.role === 'prop' || (sc.role === 'admin'); }
+function voitLesGraphiques(d) { const sc = perimetre(); return sc.role === 'prop' || (sc.role === 'admin'); }
 function barresSvg(series, labels, o = {}) {
   const W = 640, H = 220, pl = 64, pb = 28, pt = 12, max = Math.max(1, ...series.flatMap(s => s.v.map(Math.abs))), n = labels.length, k = series.length;
   const bw = Math.max(4, Math.min(28, ((W - pl - 8) / n - 6) / k)), x0 = i => pl + (W - pl - 8) * (i + 0.5) / n, y = v => pt + (H - pt - pb) * (1 - Math.max(0, v) / max);
@@ -279,7 +282,7 @@ function aFaireDuEtablissement(d, g) {
   return out;
 }
 function pgSocDash(d) {
-  const sc = scope(), prop = sc.role === 'prop', etabs = etabsVus(d), I = identite(d);
+  const sc = perimetre(), prop = sc.role === 'prop', etabs = etabsVus(d), I = identite(d);
   let h = bienvenue(d) + sectionAFaire(d) + sectionEtapes(d) + maDemonstration(d);
   if (!sansTvaCh(d) && ['prop', 'admin'].includes(sc.role)) h += messageTvaHtml(messageTva(d, false, prop));
   if (voitLesGraphiques(d)) h += grilleDesGraphiques(d);
@@ -320,9 +323,9 @@ function pgSocId(d) {
       { d: 'Facultative. Renseignée, elle s’imprime dans le pied des devis, factures, tickets et avoirs de tous vos établissements. La loi impose cette mention, sur chaque devis et chaque facture, aux artisans dont l’activité exige une assurance professionnelle, notamment la garantie décennale des travaux du bâtiment.' });
   return fiPage('Identité de la société', `<form data-f="socid" class="fi-form pg-stack" novalidate>${body}${ro ? '' : `<div>${fiBtn('Enregistrer', '', {}, { submit: 1 })}</div>`}</form>`);
 }
-CH.idforme = ecrit('transition.ident', el => { const I = identite(PER[S.per].d); I.forme = el.value; render(); });
+CH.idforme = ecrit('transition.ident', el => { const I = identite(qui().d); I.forme = el.value; render(); });
 F.socid = ecrit('transition.ident', f => {
-  const d = PER[S.per].d, I = identite(d), av = Object.assign({}, I);
+  const d = qui().d, I = identite(d), av = Object.assign({}, I);
   const cap = fval(f, 'cap'), capN = cap === '' ? null : Number(cap.replace(/\s/g, '').replace(',', '.'));
   if (cap !== '' && !(capN >= 0)) return fiRefuse('Le capital social doit être un nombre.');
   const ass = fval(f, 'ass'), autresAss = ['ctr', 'assAdr', 'couv'].some(k => fval(f, k));
@@ -346,7 +349,7 @@ function pgSocFisc(d) {
   return fiPage('Paramètres fiscaux de la société', `<form data-f="socfisc" class="fi-form" novalidate>${fiSec('', `<div class="fi-grid" style="--cols:1">${body}</div>`)}${ro ? '' : `<div class="pg-mt">${fiBtn('Enregistrer', '', {}, { submit: 1 })}</div>`}</form>`);
 }
 F.socfisc = ecrit('transition.fisc', f => {
-  const d = PER[S.per].d, F = fiscal(d), av = Object.assign({}, F), reg = fval(f, 'reg');
+  const d = qui().d, F = fiscal(d), av = Object.assign({}, F), reg = fval(f, 'reg');
   if (!REGIMES.some(x => x[0] === reg)) return fiRefuse('Choisissez le régime de TVA.');
   Object.assign(F, { reg, debits: !!f.get('debits'), au: !!f.get('au') });
   const ch = Object.keys(F).filter(k => F[k] !== av[k]);
@@ -367,7 +370,7 @@ function relevesDuJour(d, g, jour) {
   return V.map((n, i) => {
     const s = d + g + jour + n, nb = tirage(s + 'n', 6, 31), ttc = nb * tirage(s + 't', 2400, 9800), cb = Math.round(ttc * tirage(s + 'cb', 58, 78) / 100), esp = Math.round(ttc * tirage(s + 'e', 8, 20) / 100), chq = tirage(s + 'q', 0, 3) === 0 ? tirage(s + 'qm', 3000, 12000) : 0;
     const credit = tirage(s + 'c', 0, 4) === 0 ? tirage(s + 'cm', 1500, 5000) : 0, enc = Math.min(ttc - credit, cb + esp + chq), vir = Math.max(0, Math.min(ttc - credit - enc, tirage(s + 'v', 0, 1) ? tirage(s + 'vm', 0, 9000) : 0)), reste = ttc - credit - enc - vir;
-    const auto = tirage(s + 'f', 0, 9) === 0, mode = auto ? 'Fermée automatiquement' : i === 0 && tirage(s + 'r', 0, 3) === 0 ? 'Fermée par ' + PER[DOS[d].dir].n : 'Fermée par le vendeur';
+    const auto = tirage(s + 'f', 0, 9) === 0, mode = auto ? 'Fermée automatiquement' : i === 0 && tirage(s + 'r', 0, 3) === 0 ? 'Fermée par ' + personne(DOS[d].dir).n : 'Fermée par le vendeur';
     return { n, deb: jour + 'T0' + (9 + (i % 2)) + ':0' + i, fin: auto ? addDays(jour, 1) + 'T03:00' : jour + 'T19:' + String(10 + i * 7).padStart(2, '0'), mode, nb, ttc, par: [['cb', cb], ['esp', esp], ['chq', chq], ['vir', vir]].filter(x => x[1] > 0), credit, reste };
   });
 }

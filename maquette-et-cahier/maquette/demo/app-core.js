@@ -3,20 +3,10 @@
    Piliqi · démonstration « Espace cabinet » — moteur
    Date simulée : vendredi 3 décembre 2027. Données fictives.
    =================================================================== */
-const TODAY = '2027-12-03', VERSION = 'piliqi-demo-2027-v9', KEY = 'piliqi-demo-state', TKEY = 'piliqi-demo-theme';
+const TODAY = '2027-12-03', VERSION = 'piliqi-demo-2027-v10', KEY = 'piliqi-demo-state', TKEY = 'piliqi-demo-theme';
 const MOIS = ['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
 const ACC = SEED.ACC, TI = SEED.TI, CATS = SEED.CATS;
 
-const PER = {
-  claire: { n: 'Claire D.', r: 'Expert-comptable associée', sp: 'cab', ini: 'CD', fn: 'Claire' },
-  paul:   { n: 'Paul R.', r: 'Chef de mission', sp: 'cab', ini: 'PR', fn: 'Paul' },
-  ines:   { n: 'Inès B.', r: 'Collaboratrice comptable', sp: 'cab', ini: 'IB', fn: 'Inès' },
-  sarah:  { n: 'Sarah V.', r: 'Gestionnaire de paie', sp: 'cab', ini: 'SV', fn: 'Sarah' },
-  marc:   { n: 'Marc L.', r: 'Juriste', sp: 'cab', ini: 'ML', fn: 'Marc' },
-  jmorel: { n: 'J. Morel', r: 'Président · SAS Atelier Morel', sp: 'soc', d: '0427', ini: 'JM', fn: 'J. Morel' },
-  srenaud:{ n: 'S. Renaud', r: 'Gérant · SARL Hôtel des Tilleuls', sp: 'soc', d: '0512', ini: 'SR', fn: 'S. Renaud' },
-  drak:   { n: 'Dr A. K.', r: 'Médecin généraliste', sp: 'soc', d: '0388', ini: 'AK', fn: 'Docteur' },
-};
 /* droits : 2 = modifier, 1 = consulter */
 const RIGHTS = {
   claire: { prod: 2, edi: 1, sign: 1, paie: 2, jur: 2, team: 1, invite: 1, valid: 1 },
@@ -81,15 +71,15 @@ const tiLab = (d, t) => (S && S.ti && S.ti[d] && S.ti[d][t]) || (TI[d] && TI[d][
 /* ------------------------------------------------------------------ état */
 let S;
 function load() {
-  try { const raw = localStorage.getItem(KEY); if (raw) { const s = JSON.parse(raw); if (s && s.v === VERSION) return s; } } catch (e) { /* stockage indisponible */ }
+  try { const raw = localStorage.getItem(KEY); if (raw) { const s = JSON.parse(raw); if (s && s.v === VERSION) return relier(s); } } catch (e) { /* stockage indisponible */ }
   return null;
 }
 let saveTimer = null;
 function save() { clearTimeout(saveTimer); saveTimer = setTimeout(() => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* ignoré */ } }, 120); }
 
 function initState() {
-  return extendState({
-    v: VERSION, clock: 0, nid: 100, per: 'ines', route: {}, E: clone(SEED.E), B: clone(SEED.B), PC: clone(SEED.PC),
+  return relier(extendState({
+    v: VERSION, clock: 0, nid: 100, route: {}, E: clone(SEED.E), B: clone(SEED.B), PC: clone(SEED.PC),
     L: { '0427': { st: 'liee', since: '2027-01-11', sh: { fact: 1, pieces: 1, banque: 1, paie: 1, jur: 1 } },
          '0512': { st: 'liee', since: '2027-03-15', sh: { fact: 1, pieces: 1, banque: 0, paie: 0, jur: 1 } },
          '0388': { st: 'autonome', sh: {} } },
@@ -148,7 +138,7 @@ function initState() {
       { id: 'd10', d: '0512', dt: '2027-04-28', ti: 'Comptes annuels 2026 et attestation de l’expert-comptable', k: 'Comptes' },
       { id: 'd11', d: '0512', dt: '2027-03-15', ti: 'Lettre de mission 2027 (signée)', k: 'Mission' },
     ],
-  });
+  }));
 }
 
 /* ------------------------------------------------------------------ calculs comptables */
@@ -304,7 +294,7 @@ function isCalc(base) { if (base <= 0) return 0; const a = Math.min(base, 425000
 function notify(to, tx, r, tag = 'prod') { S.nt.unshift({ id: uid('t'), to, tag, at: stamp(), tx, r }); }
 function logA(d, tx, by = S.per) { S.log.unshift({ d, by, at: stamp(), tx }); }
 function myNotifs() {
-  const p = PER[S.per];
+  const p = qui();
   return S.nt.filter(n => {
     if (n.to === 'per:' + S.per) return true;
     if (p.sp === 'soc') return n.to === 'soc:' + p.d;

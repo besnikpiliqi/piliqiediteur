@@ -7,7 +7,7 @@ const { chromium } = require('playwright');
   let ok = 0, ko = 0; const t = (c, m) => { if (c) ok++; else { ko++; console.log('ÉCHEC', m); } };
   await page.goto('file://' + file); await page.waitForTimeout(300);
   await page.evaluate(() => { localStorage.clear(); S = initState(); S.tourOpen = false; render(); });
-  const go = (per, r) => page.evaluate(([per, r]) => { S.per = per; S.route[per] = r; closeModal(); closePop(); render(); window.scrollTo(0, 0); }, [per, r]);
+  const go = (per, r) => page.evaluate(async ([per, r]) => { await Pont.regarder(per); S.route[per] = r; closeModal(); closePop(); render(); window.scrollTo(0, 0); }, [per, r]);
   const W = (n = 120) => page.waitForTimeout(n);
   const ev = (f, a) => page.evaluate(f, a);
   const lignes = id => ev(id => [...document.querySelectorAll('#liste-' + id + ' tbody tr')].map(tr => tr.dataset.id), id);
@@ -123,7 +123,7 @@ const { chromium } = require('playwright');
   t(st.every(a => a === '2027-12-03'), 'tuile « Aujourd’hui » : les paiements du jour');
 
   /* le cabinet n'entre plus dans l’établissement : la liste des factures mène à « Ventes et achats » du client */
-  await ev(() => { localStorage.clear(); S = initState(); S.tourOpen = false; ouvrirLeClient('0641'); S.per = 'claire'; S.route.claire = { v: 'm', g: 'MTR', t: 'factures' }; render(); });
+  await ev(async () => { localStorage.clear(); S = initState(); S.tourOpen = false; ouvrirLeClient('0641'); await Pont.regarder('claire'); S.route.claire = { v: 'm', g: 'MTR', t: 'factures' }; render(); });
   await W(200);
   t(await ev(() => S.route.claire.v === 'dos' && S.route.claire.t === 'vach' && !document.querySelector('#liste-factures') && !!document.querySelector('.cpt')), 'cabinet : la liste des factures de l’établissement mène à « Ventes et achats »');
 

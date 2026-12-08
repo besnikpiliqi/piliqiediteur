@@ -8,7 +8,7 @@ const { chromium } = require('playwright');
   page.on('pageerror', e => errs.push('pageerror: ' + e.message));
   await page.goto('file://' + file); await page.waitForTimeout(300);
   await page.evaluate(() => { localStorage.clear(); S = initState(); S.tourOpen = false; render(); });
-  const go = (per, r) => page.evaluate(([per, r]) => { S.per = per; S.route[per] = r; closeModal(); document.querySelectorAll('.toast').forEach(t => t.remove()); render(); }, [per, r]);
+  const go = (per, r) => page.evaluate(async ([per, r]) => { await Pont.regarder(per); S.route[per] = r; closeModal(); document.querySelectorAll('.toast').forEach(t => t.remove()); render(); }, [per, r]);
   const t = (c, m) => (c ? ok : errs).push((c ? '' : 'ÉCHEC : ') + m);
   const has = sel => page.evaluate(s => !!document.querySelector(s), sel);
   const txt = () => page.evaluate(() => document.querySelector('main').innerText);
@@ -123,7 +123,7 @@ const { chromium } = require('playwright');
   });
 
   await step('plus de visite des établissements', async () => {
-    await page.evaluate(() => { S.per = 'claire'; ouvrirLeClient('0641'); S.route.claire = { v: 'm', g: 'MTR', t: 'clients' }; render(); });
+    await page.evaluate(async () => { await Pont.regarder('claire'); ouvrirLeClient('0641'); S.route.claire = { v: 'm', g: 'MTR', t: 'clients' }; render(); });
     t(await page.evaluate(() => JSON.stringify(S.route.claire) === JSON.stringify({ v: 'dos', d: '0641', t: 'vach' }) && cptF('0641').g === 'MTR'), 'une adresse d’établissement mène à « Ventes et achats », sur cet établissement');
     t(!(await page.evaluate(() => /Place de marché en ligne|Distrimobile France/.test(document.querySelector('main').innerText.replace(/Nom sur la pièce[\s\S]*/, '')))), 'ni la liste des clients ni celle des fournisseurs');
     await page.evaluate(() => { S.route.claire = { v: 'c', t: 'clients' }; render(); A.cabetab({ d: '0641', g: 'VIN' }); });
@@ -148,9 +148,9 @@ const { chromium } = require('playwright');
     const m = await page.evaluate(() => { const b = document.querySelector('.modal, #modal, [role=dialog]'); return b ? b.innerText : ''; });
     t(m && !/Achats et stock|Clients : voir|entre dans vos établissements/.test(m), 'la déclaration de l’expert-comptable suit les mêmes cases');
     await page.evaluate(() => closeModal());
-    const L = await page.evaluate(() => { const A_ = autorisationsCab('0641'); A_.cons.push('Clients : voir'); A_.achats.push('Factures d’achat : créer'); S.per = 'claire'; return autorisationsListe('0641'); });
+    const L = await page.evaluate(async () => { const A_ = autorisationsCab('0641'); A_.cons.push('Clients : voir'); A_.achats.push('Factures d’achat : créer'); await Pont.regarder('claire'); return autorisationsListe('0641'); });
     t(!L.includes('Clients : voir') && !L.includes('Factures d’achat : créer'), 'une ancienne autorisation enregistrée ne compte plus (' + L.join(', ') + ')');
-    const fiche = await page.evaluate(() => { S.per = 'claire'; return pgFicheClient('0641'); });
+    const fiche = await page.evaluate(async () => { await Pont.regarder('claire'); return pgFicheClient('0641'); });
     t(!/Ouvrir l’établissement/.test(fiche) && /Ventes et achats/.test(fiche), 'la fiche du client mène à « Ventes et achats », plus à « Ouvrir l’établissement »');
   });
 
@@ -191,7 +191,7 @@ const { chromium } = require('playwright');
     let parti = false; const ecoute = () => { parti = true; }; page.on('download', ecoute);
     await click('[data-a="cptzip"]'); await page.waitForTimeout(300); page.off('download', ecoute);
     t(!parti && await page.evaluate(() => routeBrute().v === 'dos' && /n’accorde pas le téléchargement/.test(document.body.innerText)), 'et dit pourquoi au clic, sans rien télécharger');
-    await page.evaluate(() => { S.per = 'shaddad'; const M = etabData('0641', 'PAR'), x = M.docs.find(y => y.st === 'emise' && y.ty === 'facture'); S.route.shaddad = { v: 'm', g: 'PAR', t: 'factures', x: x.id }; render(); });
+    await page.evaluate(async () => { await Pont.regarder('shaddad'); const M = etabData('0641', 'PAR'), x = M.docs.find(y => y.st === 'emise' && y.ty === 'facture'); S.route.shaddad = { v: 'm', g: 'PAR', t: 'factures', x: x.id }; render(); });
     const [dm] = await Promise.all([page.waitForEvent('download', { timeout: 5000 }), page.click('main button[data-a="pdf"]')]);
     t(/^FAC-PAR-\d{4}-\d{6}\.pdf$/.test(dm.suggestedFilename()), 'dans l’établissement, « Télécharger le PDF » donne le même document (' + dm.suggestedFilename() + ')');
   });
@@ -206,7 +206,7 @@ const { chromium } = require('playwright');
   await step('téléphone : rien ne déborde', async () => {
     await page.setViewportSize({ width: 390, height: 844 });
     for (const m of ['A', 'B', 'C']) {
-      await page.evaluate(m => { S.per = 'claire'; S.route.claire = { v: 'dos', d: '0641', t: 'vach' }; S.cpt.modele = m; render(); }, m); await page.waitForTimeout(80);
+      await page.evaluate(async m => { await Pont.regarder('claire'); S.route.claire = { v: 'dos', d: '0641', t: 'vach' }; S.cpt.modele = m; render(); }, m); await page.waitForTimeout(80);
       const w = await page.evaluate(() => document.documentElement.scrollWidth);
       t(w <= 390, 'modèle ' + m + ' : largeur ' + w);
     }

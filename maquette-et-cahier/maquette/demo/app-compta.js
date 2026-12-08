@@ -268,7 +268,7 @@ function cptATraiter(d, F) {
     ${bulk}${vus.length ? liste : `<p class="cpt-vide">${hi('checkc', 20)}${F.c === 'todo' ? 'Tout est traité.' : 'Aucune pièce ici.'}</p>`}
     ${L.length > vus.length ? `<div class="cpt-plus">${fiBtn('Afficher ' + Math.min(40, L.length - vus.length) + ' de plus', 'cptplus', { d }, { c: 'gray', sz: 'sm' })}<span>${vus.length} sur ${L.length}</span></div>` : ''}</section>`;
 }
-A.cptst = affichage(ds => { const St = cptStatuts(ds.d); St[ds.id] = { s: ds.s, at: stamp(), par: PER[S.per].n }; render(); });
+A.cptst = affichage(ds => { const St = cptStatuts(ds.d); St[ds.id] = { s: ds.s, at: stamp(), par: qui().n }; render(); });
 CH.cptsel = affichage(el => { const C = cptEtat(), sel = C.sel[el.dataset.d] || (C.sel[el.dataset.d] = {}); if (el.checked) sel[el.dataset.id] = 1; else delete sel[el.dataset.id]; render(); });
 A.cptall = affichage(ds => {
   const C = cptEtat(), F = cptF(ds.d), sel = C.sel[ds.d] || (C.sel[ds.d] = {});
@@ -277,7 +277,7 @@ A.cptall = affichage(ds => {
 });
 A.cptbulk = affichage(ds => {
   const C = cptEtat(), sel = C.sel[ds.d] || {}, St = cptStatuts(ds.d), ids = Object.keys(sel), at = stamp();
-  ids.forEach(id => { St[id] = { s: ds.s, at, par: PER[S.per].n }; }); C.sel[ds.d] = {}; render();
+  ids.forEach(id => { St[id] = { s: ds.s, at, par: qui().n }; }); C.sel[ds.d] = {}; render();
   fiNotify(ds.s === 'ok' ? plur(ids.length, 'pièce marquée traitée', 'pièces marquées traitées') : plur(ids.length, 'pièce remise à traiter', 'pièces remises à traiter'));
 });
 A.cptplus = affichage(ds => { cptF(ds.d).plus += 40; render(); });
@@ -289,8 +289,8 @@ F.cptq = ecrit('transition.nt', f => {
   const d = fval(f, 'd'), id = fval(f, 'id'), q = (fval(f, 'q') || '').trim();
   if (!q) return fiNotify('Écrivez votre question.', 'danger');
   const p = piecesDuClient(d).find(x => x.id === id);
-  cptStatuts(d)[id] = { s: 'q', at: stamp(), par: PER[S.per].n, q };
-  notify('soc:' + d, PER[S.per].n + ' vous pose une question sur ' + (p && p.num ? p.num : 'une pièce de vos établissements'), { v: 's', t: 'cab' });
+  cptStatuts(d)[id] = { s: 'q', at: stamp(), par: qui().n, q };
+  notify('soc:' + d, qui().n + ' vous pose une question sur ' + (p && p.num ? p.num : 'une pièce de vos établissements'), { v: 's', t: 'cab' });
   closeModal(); render(); fiNotify('La question est envoyée au client.');
 });
 

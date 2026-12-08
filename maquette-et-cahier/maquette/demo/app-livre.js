@@ -51,10 +51,7 @@ const declDe = d => { S.decl = S.decl || {}; if (S.decl[d] === undefined) S.decl
 const livresDe = d => { S.livres = S.livres || {}; if (!S.livres[d]) S.livres[d] = clone(LIVRES0[d] || []).map(l => Object.assign({ st: 'ouvert' }, l)); return S.livres[d]; };
 const livreDe = (d, mg) => livresDe(d).find(l => l.mg === mg);
 const autorisesDe = d => { S.rachatOk = S.rachatOk || {}; if (!S.rachatOk[d]) S.rachatOk[d] = clone(RACHAT_AUTORISE0[d] || {}); return S.rachatOk[d]; };
-function etablissementsDe(d) {
-  const ex = ((S && S.etabx && S.etabx[d]) || []).map(m => [m.code, m.nom, m.ville]);
-  return [...(ETABS[d] || []), ...ex.filter(m => !(ETABS[d] || []).some(x => x[0] === m[0]))];
-}
+const etablissementsDe = d => ETABS[d] || [];
 const libEtab = (d, g) => { const m = etablissementsDe(d).find(x => x[0] === g); return m ? m[1] : g; };
 const lignesDu = (d, mg) => ((S.lpx || {})[d] || []).filter(y => (y.mg || (etablissementsDe(d)[0] || [])[0]) === mg).sort((a, b) => a.n.localeCompare(b.n, 'fr', { numeric: true }));
 function prochainNumero(d, mg) {
@@ -65,14 +62,14 @@ function prochainNumero(d, mg) {
 }
 
 /* ------------------------------------------------------------------ les droits */
-const socDe = d => isSoc() && !MIRV && scope().d === d;
+const socDe = d => estSociete() && !MIRV && perimetre().d === d;
 /* ouvrir un livre : le propriétaire et les administrateurs de toute la société ; le clore : le propriétaire */
-const ouvreLesLivres = d => socDe(d) && scope().stock === 'all';
-const clotLesLivres = d => socDe(d) && scope().role === 'prop';
-const vendeurAutorise = d => socDe(d) && scope().role === 'vend' && !!autorisesDe(d)[S.per];
+const ouvreLesLivres = d => socDe(d) && perimetre().stock === 'all';
+const clotLesLivres = d => socDe(d) && perimetre().role === 'prop';
+const vendeurAutorise = d => socDe(d) && perimetre().role === 'vend' && !!autorisesDe(d)[S.per];
 function inscritDansLeLivre(d, mg) {
   if (!socDe(d)) return false;
-  const sc = scope(), dansSonEtablissement = !sc.mgs || sc.mgs.includes(mg);
+  const sc = perimetre(), dansSonEtablissement = !sc.mgs || sc.mgs.includes(mg);
   if (sc.stock === 'all') return true;
   if (sc.stock === 'etab') return dansSonEtablissement;
   return vendeurAutorise(d) && dansSonEtablissement;
@@ -80,7 +77,7 @@ function inscritDansLeLivre(d, mg) {
 
 /* ------------------------------------------------------------------ l'écran : un livre par établissement */
 function lpView(d, lp, mode, mir, multi, seul) {
-  const cab = mode === 'cab', sc = scope();
+  const cab = mode === 'cab', sc = perimetre();
   const vus = etablissementsDe(d).filter(m => seul ? m[0] === seul : cab || mir || inEtab(d, m[0], mode));
   S.lpSel = S.lpSel || {};
   const avecLivre = vus.filter(m => livreDe(d, m[0]));
@@ -130,7 +127,7 @@ function lpView(d, lp, mode, mir, multi, seul) {
   return h + reglesDuLivre(cab);
 }
 function vendeursAutorisesHtml(d, g) {
-  const V = Object.entries(PER).filter(([k, p]) => p.sp === 'soc' && p.d === d && p.role === 'vend' && (!p.mgs || p.mgs.includes(g)));
+  const V = lesPersonnesDeLaSociete().filter(p => p.d === d && p.role === 'vend' && (!p.mgs || p.mgs.includes(g))).map(p => [p.cle, p]);
   if (!V.length) return '';
   const A_ = autorisesDe(d);
   return `<div class="lpv" data-vendeurs-autorises><span class="muted small">Vendeurs de cet établissement qui inscrivent un rachat :</span>${V.map(([k, p]) => `<label class="lpv-i"><input type="checkbox" data-c="lpvend" data-d="${d}" data-p="${k}"${A_[k] ? ' checked' : ''}> ${esc(p.n)}</label>`).join('')}<span class="muted small">Le responsable de l’établissement inscrit toujours les rachats de son établissement.</span></div>`;
@@ -158,8 +155,8 @@ CH.lpvend = ecrit('transition.rachat_ok', el => {
   const d = el.dataset.d; if (!ouvreLesLivres(d)) return;
   const A_ = autorisesDe(d), p = el.dataset.p;
   if (el.checked) A_[p] = 1; else delete A_[p];
-  logA(d, (el.checked ? 'a autorisé ' : 'a retiré à ') + PER[p].n + (el.checked ? ' à inscrire' : ' le droit d’inscrire') + ' les rachats au livre de police');
-  toast(el.checked ? PER[p].n + ' peut inscrire les rachats de son établissement' : PER[p].n + ' n’inscrit plus de rachats', 'ok'); render();
+  logA(d, (el.checked ? 'a autorisé ' : 'a retiré à ') + personne(p).n + (el.checked ? ' à inscrire' : ' le droit d’inscrire') + ' les rachats au livre de police');
+  toast(el.checked ? personne(p).n + ' peut inscrire les rachats de son établissement' : personne(p).n + ' n’inscrit plus de rachats', 'ok'); render();
 });
 const PIECES = ['Carte nationale d’identité', 'Passeport', 'Titre de séjour', 'Permis de conduire'];
 A.lpnew = ecrit('transition.lpx', ds => {
@@ -272,13 +269,13 @@ F.lpnew = ecrit('transition.lpx', f => {
   if (sig && !nomBon) return toast('Joignez le bon de rachat signé : une photo ou un PDF. Si le vendeur ne l’a pas signé, décochez la case.', 'warn');
   if (sig && !BON_OK.test(nomBon)) return toast('Le bon signé se joint en PDF ou en photo (JPG, PNG, HEIC).', 'warn');
   const h = clock(), vend = pro ? vpro.vend : { nom: v('nom').toUpperCase(), pre: v('pre'), qual: 'Particulier', dom: v('dom'), pid: { nat: v('nat'), num: v('num'), dt: v('pdt'), aut: v('aut') } };
-  if (nomPid) vend.pid.copie = { f: nomPid, at: stamp(), by: PER[S.per] ? PER[S.per].n : S.per };
+  if (nomPid) vend.pid.copie = { f: nomPid, at: stamp(), by: qui() ? qui().n : S.per };
   const n0 = prochainNumero(d, g), nDer = numeroPlus(n0, nb - 1), lotInfo = lot ? { de: n0, a: nDer, nb, total: prix } : null;
   S.lpx = S.lpx || {}; S.regx = S.regx || {};
   const Z = [];
   O.forEach((o, i) => {
     const n = numeroPlus(n0, i), pa = lot ? o.po : prix;
-    const y = { n, dt: TODAY, h, mg: g, obj: o.obj, imei: o.ser && o.estImei ? o.ser : null, sn: o.ser && !o.estImei ? o.ser : null, etat: o.etat, prov: v('prov'), prix: pa, pay: v('pay'), sig: sig ? 1 : 0, v: Object.assign({}, vend, vend.pid ? { pid: Object.assign({}, vend.pid) } : {}, vend.rep ? { rep: Object.assign({}, vend.rep, vend.rep.pid ? { pid: Object.assign({}, vend.rep.pid) } : {}) } : {}), by: PER[S.per].n, at: stamp() };
+    const y = { n, dt: TODAY, h, mg: g, obj: o.obj, imei: o.ser && o.estImei ? o.ser : null, sn: o.ser && !o.estImei ? o.ser : null, etat: o.etat, prov: v('prov'), prix: pa, pay: v('pay'), sig: sig ? 1 : 0, v: Object.assign({}, vend, vend.pid ? { pid: Object.assign({}, vend.pid) } : {}, vend.rep ? { rep: Object.assign({}, vend.rep, vend.rep.pid ? { pid: Object.assign({}, vend.rep.pid) } : {}) } : {}), by: qui().n, at: stamp() };
     if (lotInfo) y.lot = Object.assign({}, lotInfo);
     if (sig) y.bon = { f: nomBon, at: y.at, by: y.by };
     if (o.hs) y.hs = 1;
@@ -351,8 +348,8 @@ F.lpdecl = ecrit('transition.decl', f => {
     if (!pj) return toast('C’est déjà le récépissé enregistré.', 'info');
     return joindreRecepisse(d, avant, pj);
   }
-  const hist = avant ? [...(avant.hist || []), { num: avant.num, dt: avant.dt, pref: avant.pref, fin: TODAY, par: PER[S.per].n, motif, piece: avant.piece || null }] : [];
-  S.decl[d] = { num, dt, pref, by: PER[S.per].n, at: stamp(), hist, piece: pj || (motif === 'erreur' && avant && avant.piece) || null };
+  const hist = avant ? [...(avant.hist || []), { num: avant.num, dt: avant.dt, pref: avant.pref, fin: TODAY, par: qui().n, motif, piece: avant.piece || null }] : [];
+  S.decl[d] = { num, dt, pref, by: qui().n, at: stamp(), hist, piece: pj || (motif === 'erreur' && avant && avant.piece) || null };
   logA(d, avant ? 'a changé le récépissé de la déclaration préalable (n° ' + avant.num + ' → n° ' + num + ', ' + (motif === 'erreur' ? 'erreur de saisie corrigée' : 'nouveau récépissé') + ')' : 'a indiqué le récépissé de la déclaration préalable n° ' + num); tick(1);
   closeModal(); toast(avant ? 'Récépissé changé : l’ancien reste dans l’historique.' : 'Déclaration préalable indiquée : elle vaut pour les livres de tous les établissements.', 'ok'); render();
 });
@@ -384,7 +381,7 @@ F.lppap = ecrit('transition.livres', f => {
   const d = f.get('d'), g = f.get('g'), L = livreDe(d, g); if (!L || !ouvreLesLivres(d)) { closeModal(); return; }
   const r = lireLeLivrePapier(f, L.ouv); if (!r.ok) return toast(r.msg, 'warn');
   if ((L.papier || null) === r.papier && (L.papLieu || '') === r.papLieu) return toast('Rien n’a changé.', 'info');
-  L.papHist = [...(L.papHist || []), { papier: L.papier || null, papLieu: L.papLieu || '', at: stamp(), par: PER[S.per].n }];
+  L.papHist = [...(L.papHist || []), { papier: L.papier || null, papLieu: L.papLieu || '', at: stamp(), par: qui().n }];
   L.papier = r.papier; L.papLieu = r.papLieu;
   logA(d, r.papier ? 'a indiqué l’ancien livre papier de ' + libEtab(d, g) + ' (clos le ' + fd(r.papier) + ')' : 'a indiqué que ' + libEtab(d, g) + ' ne tenait pas de livre papier'); tick(1);
   closeModal(); toast('Ancien livre papier enregistré.', 'ok'); render();
@@ -400,7 +397,7 @@ A.lpouvrir = affichage(ds => {
       <div class="fgrid"><label class="fl"><span>N° du récépissé</span><input name="rnum" required></label><label class="fl sm"><span>Du</span><input type="date" name="rdt" required max="${TODAY}"></label></div>
       <label class="fl"><span>Préfecture</span><input name="rpref" required placeholder="Préfecture de …"></label>${champRecepisse(null)}`}
     ${champsDuLivrePapier(false, '', '', TODAY)}
-    <p class="muted small">${ic('book', 14)} Un livre par établissement ouvert au public. Tenu dans PILIQI, il ne demande ni cote ni paraphe : ses lignes ne se modifient plus et toute correction s’ajoute en mention datée. Il commence aujourd’hui, le ${fd(TODAY)}, au nom de ${esc(PER[S.per].n)}.</p></form>`,
+    <p class="muted small">${ic('book', 14)} Un livre par établissement ouvert au public. Tenu dans PILIQI, il ne demande ni cote ni paraphe : ses lignes ne se modifient plus et toute correction s’ajoute en mention datée. Il commence aujourd’hui, le ${fd(TODAY)}, au nom de ${esc(qui().n)}.</p></form>`,
     btn('Annuler', 'mclose', {}, 'q') + `<button class="b p" type="submit" form="f-lpouvrir">${ic('book', 16)}Ouvrir le livre</button>`);
 });
 F.lpouvrir = ecrit('transition.decl', f => {
@@ -412,8 +409,8 @@ F.lpouvrir = ecrit('transition.decl', f => {
   }
   const pap = lireLeLivrePapier(f, TODAY); if (!pap.ok) return toast(pap.msg, 'warn');
   const pj = declDe(d) ? null : fichierRecepisse(f); if (typeof pj === 'string') return toast(pj, 'warn');
-  if (!declDe(d)) { S.decl[d] = { num: f.get('rnum').trim(), dt: f.get('rdt'), pref: f.get('rpref').trim(), by: PER[S.per].n, at: stamp(), hist: [], piece: pj || null }; logA(d, 'a indiqué le récépissé de la déclaration préalable n° ' + S.decl[d].num); }
-  livresDe(d).push({ mg: g, ouv: TODAY, by: PER[S.per].n, st: 'ouvert', papier: pap.papier, papLieu: pap.papLieu });
+  if (!declDe(d)) { S.decl[d] = { num: f.get('rnum').trim(), dt: f.get('rdt'), pref: f.get('rpref').trim(), by: qui().n, at: stamp(), hist: [], piece: pj || null }; logA(d, 'a indiqué le récépissé de la déclaration préalable n° ' + S.decl[d].num); }
+  livresDe(d).push({ mg: g, ouv: TODAY, by: qui().n, st: 'ouvert', papier: pap.papier, papLieu: pap.papLieu });
   S.lpSel = S.lpSel || {}; S.lpSel[d] = g;
   logA(d, 'a ouvert le livre de police de ' + libEtab(d, g)); tick(1);
   closeModal(); toast('Livre de police de ' + esc(libEtab(d, g)) + ' ouvert : l’établissement peut inscrire ses rachats.', 'ok'); render();
@@ -435,17 +432,17 @@ F.lpid = affichage(f => {
   const d = f.get('d'), y = ((S.lpx || {})[d] || []).find(z => z.n === f.get('n'));
   const avant = y && y.v && y.v.pid;
   lpidAvantMention(f);
-  if (y && !avant && y.v.pid) y.compl = (y.compl || []).concat({ at: stamp(), by: PER[S.per] ? PER[S.per].n : S.per, tx: 'pièce d’identité ajoutée (' + y.v.pid.nat.toLowerCase() + ')' });
+  if (y && !avant && y.v.pid) y.compl = (y.compl || []).concat({ at: stamp(), by: qui() ? qui().n : S.per, tx: 'pièce d’identité ajoutée (' + y.v.pid.nat.toLowerCase() + ')' });
   render();
 });
 
 /* ------------------------------------------------------------------ dans l'espace d'un établissement : le livre de Cet établissement, pour qui y inscrit les rachats
    (le responsable de l’établissement, un vendeur que la société autorise, le propriétaire et les administrateurs) */
 Object.assign(ICONS, { 'h-book-open': '<path d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25"/>' });
-const livreAuEtablissement = (d, g) => !!d && !estCab() && isSoc() && rachete(d) && etabsVus(d).some(m => m[0] === g) && inscritDansLeLivre(d, g);
+const livreAuEtablissement = (d, g) => !!d && !estCab() && estSociete() && rachete(d) && etabsVus(d).some(m => m[0] === g) && inscritDansLeLivre(d, g);
 const sideEtabAvantLivre = sideEtab;
 sideEtab = function (r) {
-  const h = sideEtabAvantLivre(r), d = (PER[S.per] || {}).d, g = r.g;
+  const h = sideEtabAvantLivre(r), d = (qui() || {}).d, g = r.g;
   if (!livreAuEtablissement(d, g)) return h;
   const item = `<div class="ng">Occasions</div>` + fiNav('Livre de police', 'book-open', { v: 'm', g, t: 'police' }, r);
   const i = h.indexOf('<div class="ng">Paramètres</div>');
@@ -454,7 +451,7 @@ sideEtab = function (r) {
 const viewEtabAvantLivre = viewEtab;
 viewEtab = function (r) {
   if (r.t !== 'police' || estCab()) return viewEtabAvantLivre(r);
-  const d = (PER[S.per] || {}).d, g = r.g;
+  const d = (qui() || {}).d, g = r.g;
   if (!livreAuEtablissement(d, g)) return fi403();
   return fiPage('Livre de police', `<div class="lp-etab" data-livre-du-etablissement="${g}">${lpView(d, (S.lpx || {})[d] || [], 'soc', false, false, g)}</div>`,
     { sub: 'Inscrivez chaque rachat à un particulier au moment où il a lieu, avec sa pièce d’identité.' });
@@ -490,7 +487,7 @@ function bonHtml(b) {
 function bonDuFormulaire(form) {
   const v = k => ((form.querySelector(`[name="${k}"]`) || {}).value || '').trim(), d = v('d'), g = v('g');
   const base = form.querySelector('[data-lp-base]').dataset.lpBase, O = [...form.querySelectorAll('.lp-o')], lot = O.length > 1, prix = centimesLp(v('prix'));
-  return { d, g, dt: TODAY, h: clock(), par: (PER[S.per] || {}).n || '', pay: v('pay'), prov: v('prov'), prix,
+  return { d, g, dt: TODAY, h: clock(), par: (qui() || {}).n || '', pay: v('pay'), prov: v('prov'), prix,
     vend: { nom: v('nom').toUpperCase(), pre: v('pre'), qual: 'Particulier', dom: v('dom') }, pid: { nat: v('nat'), num: v('num'), dt: v('pdt'), aut: v('aut') },
     objets: O.map((o, i) => { const q = k => ((o.querySelector(`[name="${k}"]`) || {}).value || '').trim(); const hs = q('hs') === '1', ser = q('ser').replace(/[\s-]/g, ''); return { n: numeroPlus(base, i), obj: q('obj'), ser, hs, sans: hs && !ser, ph: lirePhotos(q('phn')).length, phs: lirePhotos(q('phn')), etat: [q('etg'), q('etat')].filter(Boolean).join(' · '), prix: lot ? centimesLp(q('po')) : prix }; }) };
 }
@@ -555,7 +552,7 @@ F.lpbonadd = ecrit('transition.lpx', f => {
   const fic = f.get('bon'), nom = fic && fic.name ? String(fic.name) : '';
   if (!nom) return toast('Choisissez la photo ou le PDF du bon signé.', 'warn');
   if (!BON_OK.test(nom)) return toast('Le bon signé se joint en PDF ou en photo (JPG, PNG, HEIC).', 'warn');
-  const at = stamp(), by = PER[S.per] ? PER[S.per].n : S.per, Y = lignesDuRachat(d, y);
+  const at = stamp(), by = qui() ? qui().n : S.per, Y = lignesDuRachat(d, y);
   Y.forEach(z => { z.bon = { f: nom, at, by }; z.sig = 1; z.compl = (z.compl || []).concat({ at, by, tx: 'bon de rachat signé joint (' + nom + ')' }); });
   /* la facture d'achat créée par l'inscription reçoit le bon signé comme pièce */
   const Mb = etabData(d, y.mg), ach = y.ach && Mb.achats.find(a => a.id === y.ach); if (ach && !ach.piece) { ach.piece = nom; garderLeEtablissement(d, y.mg, Mb); }
@@ -614,7 +611,7 @@ F.lpnumadd = ecrit('transition.lpx', f => {
   if (estImei && !imeiValide(ser)) return toast('Cet IMEI n’est pas valide : il faut 15 chiffres avec une clé de contrôle exacte (tapez *#06# sur le téléphone).', 'warn');
   const y0 = ((S.lpx || {})[d] || []).find(z => z !== y && numeroDe(z) === ser);
   if (y0) return toast('Ce numéro est déjà inscrit au livre (n° ' + y0.n + ') : vérifiez qu’il ne s’agit pas du même appareil.', 'warn');
-  const at = stamp(), by = PER[S.per] ? PER[S.per].n : S.per;
+  const at = stamp(), by = qui() ? qui().n : S.per;
   y.numAj = { ser, imei: estImei, at, by };
   y.compl = (y.compl || []).concat({ at, by, tx: 'numéro ajouté : ' + (estImei ? 'IMEI ' : 'n° de série ') + ser });
   const o = ((S.regx || {})[d] || []).find(x => x.lp === y.n); if (o) { if (estImei) o.imei = ser; else o.sn = ser; o.sansNum = 0; }
@@ -677,7 +674,7 @@ F.lpphadd = ecrit('transition.log', f => {
   const P = lirePhotos(f.get('phn')), deja = (y.photos || []).length;
   if (!P.length) return toast('Choisissez au moins une photo.', 'warn');
   if (deja + P.length > PHOTOS_MAX) return toast('Dix photos au plus par objet : il en a déjà ' + deja + '.', 'warn');
-  const at = stamp(), by = PER[S.per] ? PER[S.per].n : S.per;
+  const at = stamp(), by = qui() ? qui().n : S.per;
   y.photos = (y.photos || []).concat(P.map(x => ({ f: x, at, by })));
   y.compl = (y.compl || []).concat({ at, by, tx: plur(P.length, 'photo ajoutée', 'photos ajoutées') });
   logA(d, 'a ajouté ' + plur(P.length, 'photo', 'photos') + ' de l’objet du rachat n° ' + y.n + ' au livre de police'); tick(1);
@@ -762,7 +759,7 @@ function factureHtml(d, y) {
 }
 A.lpfac = affichage(ds => {
   const y = ((S.lpx || {})[ds.d] || []).find(z => z.n === ds.n); if (!y || !y.fac) return;
-  const F_ = y.fac, lien = F_.mode === 'lien', aller = lien && !estCab() && !MIRV && isSoc();
+  const F_ = y.fac, lien = F_.mode === 'lien', aller = lien && !estCab() && !MIRV && estSociete();
   openModal('Facture du vendeur · ' + (y.lot ? 'lot n° ' + esc(y.lot.de) + ' à ' + esc(y.lot.a) : 'n° ' + esc(y.n)), `<div class="stack">
     <p class="lp-bonf">${ic('clip', 16)}<span><b>${lien ? 'Facture d’achat ' + esc(F_.num || '(brouillon)') : esc(F_.f)}</b><small class="blk muted">${lien ? 'Liée à la facture déjà saisie dans « Factures d’achat »' : 'Jointe à l’inscription'}${y.by ? ' par ' + esc(y.by) : ''}, le ${fd(y.dt)}</small></span>${lien ? (aller ? `<button type="button" class="b q s" data-a="go" data-r="${esc(JSON.stringify({ v: 'm', g: y.mg, t: 'achats', x: F_.ach }))}">Ouvrir la facture d’achat</button>` : '') : btn('Ouvrir le fichier', 'pdf', {}, 'q s')}</p>
     <ul class="kv"><li><span>Fournisseur</span><b>${esc(F_.fourNom || y.v.nom)}</b></li><li><span>SIRET</span><span>${esc(y.v.siret || '—')}</span></li>${y.v.rep ? `<li><span>Représentant présent</span><span>${esc(texteRepresentant(y.v.rep))}</span></li>` : ''}<li><span>N° de sa facture</span><span>${esc(F_.numF || '')}</span></li><li><span>Du</span><span>${F_.date ? fd(F_.date) : '—'}</span></li>${lien ? `<li><span>Montant de la facture</span><span>${enEuros(F_.ttc)}</span></li>` : ''}<li><span>TVA</span><span>${F_.tva === 'normal' ? 'Facturée : déductible, revente en TVA normale' : 'Pas de TVA : revente sur la marge'}</span></li><li><span>Inscrit au livre</span><span>${y.lot ? 'n° ' + esc(y.lot.de) + ' à ' + esc(y.lot.a) + ' · ' + eur(y.lot.total) : 'n° ' + esc(y.n) + ' · ' + eur(y.prix)}</span></li></ul></div>`,
@@ -822,7 +819,7 @@ function ficheRachat(d, y) {
   const vend = pro
     ? L('Dénomination', esc(v.nom)) + L('Qualité', chip('Professionnel', 'info s')) + L('SIRET', esc(v.siret || '—')) + L('Siège', esc(v.dom || '—')) + (v.rep ? L('Représentant présent', esc(texteRepresentant(v.rep))) : '') + L('Sa facture', factureTexte(y))
     : L('Nom et prénoms', esc([v.nom, v.pre].filter(Boolean).join(' '))) + L('Qualité', chip(esc(v.qual || 'Particulier'), 'qp s')) + L('Domicile', esc(v.dom || '—')) + L('Pièce d’identité', v.pid ? pieceTexte(v.pid) + suiteDeLaPiece(v.pid) : ko('Manquante')) + (y.achNum ? L('Facture d’achat', esc(y.achNum) + '<span class="blk muted">Créée par l’inscription : son n° de facture est le n° de police</span>') : '');
-  const ctl = z => z.chk ? 'Contrôlé par le cabinet' + (z.chkAt ? ' le ' + fd(String(z.chkAt).slice(0, 10)) : '') + (z.chkBy && PER[z.chkBy] ? ' (' + esc(PER[z.chkBy].n) + ')' : '') : sansPieceLp(z) ? ko('Pièce manquante') : 'À contrôler par le cabinet';
+  const ctl = z => z.chk ? 'Contrôlé par le cabinet' + (z.chkAt ? ' le ' + fd(String(z.chkAt).slice(0, 10)) : '') + (z.chkBy && personne(z.chkBy) ? ' (' + esc(personne(z.chkBy).n) + ')' : '') : sansPieceLp(z) ? ko('Pièce manquante') : 'À contrôler par le cabinet';
   const objet = z => {
     const num = z.imei || z.sn, P = (z.photos || []).map(p => p.f);
     const numTx = num ? `<span class="mono">${esc(num)}</span>` : 'Illisible au rachat (hors service)' + (z.numAj ? `<span class="blk">Ajouté le ${fd(z.numAj.at.slice(0, 10))} par ${esc(z.numAj.by)} : <span class="mono">${esc(z.numAj.ser)}</span></span>` : '');
@@ -836,7 +833,7 @@ function ficheRachat(d, y) {
   const bon = pro ? L('Bon de rachat', 'Remplacé par la facture du vendeur')
     : y.bon ? L('Bon signé', `${esc(y.bon.f)}<span class="blk">joint le ${fd(String(y.bon.at).slice(0, 10))}${y.bon.by ? ' par ' + esc(y.bon.by) : ''}${lot ? ', pour les ' + Y.length + ' objets du lot' : ''}</span>`)
     : L('Bon signé', ko('Manquant'));
-  const qui = (PER[S.per] || {}).n || '';
+  const auteur = (qui() || {}).n || '';
   return `<article class="lp-bonp lp-fiche" aria-label="Fiche du rachat">
     <header><div><b>Fiche du rachat</b><span>${lot ? 'Lot de ' + Y.length + ' objets · ' : ''}${nums} au livre de police</span></div><div class="lp-bonp-soc"><b>${esc(D.nom || '')}</b><span>${esc(libEtab(d, y.mg))}${D.siren ? ' · SIREN ' + esc(D.siren) : ''}</span></div></header>
     <p class="lp-bonp-dt">Inscrit le ${fd(y.dt)}${y.h ? ' à ' + esc(y.h) : ''}${y.by ? ' par ' + esc(y.by) : ''}</p>
@@ -845,7 +842,7 @@ function ficheRachat(d, y) {
     <h4>Le prix</h4><dl>${L(lot ? 'Prix total du lot' : 'Prix', eur(lot ? y.lot.total : y.prix))}${L('Règlement', PAY_FI[y.pay] || esc(y.pay || ''))}${L('Provenance déclarée', esc(y.prov || ''))}</dl>
     <h4>${pro ? 'La pièce du rachat' : 'Le bon de rachat'}</h4><dl>${bon}</dl>
     ${M.length ? `<h4>Mentions datées</h4><ul class="lp-fi-m">${M.map(c => `<li>Le ${fd(String(c.at).slice(0, 10))}${String(c.at).length > 15 ? ' à ' + String(c.at).slice(11, 16) : ''}, par ${esc(c.by)}${c.n ? ' (n° ' + esc(c.n) + ')' : ''} : ${esc(c.tx)}</li>`).join('')}</ul>` : ''}
-    <small>Fiche tirée du livre de police le ${fd(TODAY)} à ${clock()}${qui ? ' par ' + esc(qui) : ''}. Une ligne du livre ne se modifie pas : toute correction y figure en mention datée. Données visibles par la société et son cabinet, conservées dix ans, puis effacées.</small>
+    <small>Fiche tirée du livre de police le ${fd(TODAY)} à ${clock()}${auteur ? ' par ' + esc(auteur) : ''}. Une ligne du livre ne se modifie pas : toute correction y figure en mention datée. Données visibles par la société et son cabinet, conservées dix ans, puis effacées.</small>
   </article>`;
 }
 A.lpfiche = ecrit('transition.lpx', ds => {
@@ -870,11 +867,11 @@ function fichierRecepisse(f) {
   if (!nom) return null;
   if (!BON_OK.test(nom)) return 'Le récépissé se joint en PDF ou en photo (JPG, PNG, HEIC).';
   try { RECEP_VUS[nom] = URL.createObjectURL(fic); } catch (e) { /* aperçu impossible : le nom suffit */ }
-  return { f: nom, at: stamp(), by: PER[S.per].n };
+  return { f: nom, at: stamp(), by: qui().n };
 }
 function joindreRecepisse(d, decl, pj) {
   const avant = decl.piece;
-  if (avant) decl.piecesAvant = (decl.piecesAvant || []).concat(Object.assign({}, avant, { fin: TODAY, par: PER[S.per].n }));
+  if (avant) decl.piecesAvant = (decl.piecesAvant || []).concat(Object.assign({}, avant, { fin: TODAY, par: qui().n }));
   decl.piece = pj;
   logA(d, (avant ? 'a remplacé le fichier du récépissé de la déclaration préalable n° ' : 'a joint le récépissé de la déclaration préalable n° ') + decl.num + ' (' + pj.f + ')'); tick(1);
   closeModal(); toast(avant ? 'Fichier du récépissé remplacé : l’ancien reste dans l’historique.' : 'Récépissé joint : il se revoit et s’imprime depuis le livre.', 'ok'); render();
@@ -932,13 +929,13 @@ function livrePresente(d, g, du, au) {
   const piece = y => y.v.pro ? `Facture n° ${esc((y.fac || {}).numF || '')} du ${(y.fac || {}).date ? fd(y.fac.date) : '—'}` : y.v.pid ? `${esc(y.v.pid.nat)}<span class="blk">n° ${esc(y.v.pid.num)}, ${fd(y.v.pid.dt)}</span><span class="blk">${esc(y.v.pid.aut)}</span>` : '<b class="lp-fi-ko">Manquante</b>';
   const objet = y => `<b>${esc(y.obj)}</b><span class="blk">${y.imei ? 'IMEI ' + esc(y.imei) : y.sn ? 'N° de série ' + esc(y.sn) : 'Sans numéro (hors service)'}</span>${y.etat ? `<span class="blk">${esc(y.etat)}</span>` : ''}${y.prov ? `<span class="blk">Provenance : ${esc(y.prov)}</span>` : ''}${y.lot ? `<span class="blk">Lot n° ${esc(y.lot.de)} à ${esc(y.lot.a)}</span>` : ''}${(y.photos || []).length ? `<span class="blk">${plur(y.photos.length, 'photo', 'photos')}</span>` : ''}`;
   const ment = y => (y.compl || []).map(c => `<span class="blk">${fd(String(c.at).slice(0, 10))}, ${esc(c.by)} : ${esc(c.tx)}</span>`).join('') || '—';
-  const qui = (PER[S.per] || {}).n || '';
+  const auteur = (qui() || {}).n || '';
   const periode = `${du ? 'du ' + fd(du) : 'depuis l’ouverture'} ${au ? 'au ' + fd(au) : ''}`.trim();
   return `<article class="lp-bonp lp-livrep" aria-label="Livre de police présenté">
     <header><div><b>Livre de police · ${esc(libEtab(d, g))}</b><span>Registre des objets mobiliers achetés (art. 321-7 et R. 321-3 du code pénal)</span></div><div class="lp-bonp-soc"><b>${esc(D.nom || '')}</b><span>${D.siren ? 'SIREN ' + esc(D.siren) : ''}${D.adr ? ' · ' + esc(D.adr) : ''}</span></div></header>
     <dl class="lp-livrep-g"><div><dt>Déclaration préalable</dt><dd>${decl ? `récépissé n° ${esc(decl.num)} du ${fd(decl.dt)}, ${esc(decl.pref)}` : 'pas encore indiquée'}</dd></div><div><dt>Tenu dans PILIQI</dt><dd>depuis le ${L.ouv ? fd(L.ouv) : '—'}${L.by ? ', ouvert par ' + esc(L.by) : ''}${L.st === 'clos' ? ' · clos le ' + fd(L.clos) : ''}</dd></div><div><dt>Ancien livre papier</dt><dd>${L.papier ? 'clos le ' + fd(L.papier) + (L.papLieu ? ', ' + esc(L.papLieu) : '') : 'aucun'}</dd></div><div><dt>Période</dt><dd>${esc(periode)} · ${plural(Y.length, 'ligne')}${Y.length ? ` (n° ${esc(Y[0].n)} à ${esc(Y[Y.length - 1].n)})` : ''}</dd></div></dl>
     ${Y.length ? `<div class="lp-livrep-tw"><table><thead><tr><th>N° d’ordre</th><th>Date</th><th>Objet</th><th class="num">Prix</th><th>Règlement</th><th>Vendeur</th><th>Pièce d’identité ou facture</th><th>Mentions datées</th></tr></thead><tbody>${Y.map(y => `<tr><td class="mono">${esc(y.n)}</td><td>${fd(y.dt)}<span class="blk">${esc(y.h || '')}</span></td><td>${objet(y)}</td><td class="num">${eur(y.prix)}</td><td>${PAY[y.pay] || esc(y.pay || '')}</td><td>${vend(y)}</td><td>${piece(y)}</td><td>${ment(y)}</td></tr>`).join('')}</tbody></table></div>` : '<p class="lp-bonp-dt">Aucune ligne sur cette période.</p>'}
-    <small>Produit par PILIQI le ${fd(TODAY)} à ${clock()}${qui ? ' par ' + esc(qui) : ''}. Chaque ligne est inscrite au moment du rachat et ne se modifie plus : toute correction figure en mention datée. À présenter sur demande aux services de police, de gendarmerie ou des douanes. Données conservées dix ans après leur inscription.</small>
+    <small>Produit par PILIQI le ${fd(TODAY)} à ${clock()}${auteur ? ' par ' + esc(auteur) : ''}. Chaque ligne est inscrite au moment du rachat et ne se modifie plus : toute correction figure en mention datée. À présenter sur demande aux services de police, de gendarmerie ou des douanes. Données conservées dix ans après leur inscription.</small>
   </article>`;
 }
 function presenterLeLivre(d, g) {
@@ -1066,7 +1063,7 @@ F.lpid = ecrit('transition.req', f => {
   const fic = f.get('pidf'), nom = fic && fic.name ? String(fic.name) : '';
   if (!nom) return toast('Joignez la copie de la pièce d’identité, en photo ou en PDF : elle prouve que la pièce a été vue après le rachat.', 'warn');
   if (!BON_OK.test(nom)) return toast('La copie de la pièce d’identité se joint en PDF ou en photo (JPG, PNG, HEIC).', 'warn');
-  const at = stamp(), by = PER[S.per] ? PER[S.per].n : S.per;
+  const at = stamp(), by = qui() ? qui().n : S.per;
   const tx = 'pièce d’identité ajoutée : ' + nat + ' n° ' + num + ', délivrée le ' + fd(dt) + ' par ' + aut + ' ; copie jointe (' + nom + ')';
   lignesDuRachat(d, y).forEach(z => { z.v = Object.assign({}, z.v, { pid: { nat, num, dt, aut, aj: { at, by }, copie: { f: nom, at, by } } }); z.compl = (z.compl || []).concat({ at, by, tx }); });
   S.req.filter(q => q.d === d && q.st === 'open' && ((q.id === 'q7' && y.n === '2027-147') || q.lp === y.n)).forEach(q => { q.st = 'answered'; q.ans = { by: S.per, at, tx: 'Pièce d’identité complétée dans le livre de police (' + String(nat).toLowerCase() + '), copie jointe.' }; });

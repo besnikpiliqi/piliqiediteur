@@ -7,7 +7,7 @@ const { chromium } = require('playwright');
   let ok = 0, ko = 0; const t = (c, m) => { if (c) ok++; else { ko++; console.log('ÉCHEC', m); } };
   await p.goto('file://' + file); await p.waitForTimeout(300);
   await p.evaluate(() => { localStorage.clear(); S = initState(); S.tourOpen = false; render(); });
-  const go = (per, r) => p.evaluate(([per, r]) => { S.per = per; S.route[per] = r; closeModal(); render(); }, [per, r]);
+  const go = (per, r) => p.evaluate(async ([per, r]) => { await Pont.regarder(per); S.route[per] = r; closeModal(); render(); }, [per, r]);
   const W = () => p.waitForTimeout(120);
   const popTxt = () => p.evaluate(() => { const x = document.querySelector('#pop'); return x && x.classList.contains('pop-bulle') ? x.innerText : ''; });
   /* caisse de Vincennes, T. Girard (vendeur sans droit de remise) : un produit, un service */

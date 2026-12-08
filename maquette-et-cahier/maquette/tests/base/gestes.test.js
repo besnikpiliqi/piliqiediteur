@@ -627,6 +627,21 @@ const SCENARIOS = [
   ['établissement : sans commune', 'P@societe', 'etablissement.creer', () => creation(), 'permis', {
     verifier: (plateau, reponse) => assert.equal(un(plateau, 'etablissements', plateau.idDe('etablissements', reponse.resultat.uuid)).code_commune, null),
   }],
+  ['établissement : le code d\'activité et l\'e-mail du répertoire se gardent, l\'établissement est vérifié', 'P@societe', 'etablissement.creer', () => creation({ code_activite: '47.29Z', email: 'a3@exemple.fr' }), 'permis', {
+    verifier: (plateau, reponse) => {
+      const etablissement = un(plateau, 'etablissements', plateau.idDe('etablissements', reponse.resultat.uuid));
+      assert.deepEqual([etablissement.code_activite, etablissement.nomenclature_activite, etablissement.email, etablissement.etablissement_verifie_le !== null], ['47.29Z', 'naf_rev2', 'a3@exemple.fr', true]);
+    },
+  }],
+  ['établissement : un code d\'activité qui n\'a pas la forme du répertoire n\'est pas gardé', 'P@societe', 'etablissement.creer', () => creation({ code_activite: '4729Z' }), 'permis', {
+    verifier: (plateau, reponse) => {
+      const etablissement = un(plateau, 'etablissements', plateau.idDe('etablissements', reponse.resultat.uuid));
+      assert.deepEqual([etablissement.code_activite, etablissement.nomenclature_activite], [null, null]);
+    },
+  }],
+  ['établissement : en diffusion partielle, il n\'est pas vérifié au répertoire', 'P@societe', 'etablissement.creer', () => creation({ diffusion_partielle: true }), 'permis', {
+    verifier: (plateau, reponse) => assert.equal(un(plateau, 'etablissements', plateau.idDe('etablissements', reponse.resultat.uuid)).etablissement_verifie_le, null),
+  }],
   ['établissement : en diffusion partielle, son adresse se tape', 'P@societe', 'etablissement.creer', () => creation({ diffusion_partielle: true, adresse: '3 place Bellecour' }), 'permis', {
     verifier: (plateau, reponse) => {
       const etablissement = un(plateau, 'etablissements', plateau.idDe('etablissements', reponse.resultat.uuid));

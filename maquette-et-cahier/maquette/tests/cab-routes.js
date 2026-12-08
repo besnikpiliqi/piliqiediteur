@@ -14,7 +14,7 @@ const { chromium } = require('playwright');
   for (const per of ['claire', 'paul', 'ines', 'sarah', 'marc']) {
     for (const t of T) {
       cur = per + '/c/' + t;
-      const res = await page.evaluate(([per, t]) => { S.per = per; S.route[per] = { v: 'c', t }; S.tourOpen = false; closeModal(); render(); const m = document.querySelector('main'); return { txt: m.innerText, h1: (m.querySelector('h1') || {}).textContent, rows: [...m.querySelectorAll('[data-a="go"][data-r]')].map(x => x.dataset.r).filter(r => /"x":/.test(r)) }; }, [per, t]);
+      const res = await page.evaluate(async ([per, t]) => { await Pont.regarder(per); S.route[per] = { v: 'c', t }; S.tourOpen = false; closeModal(); render(); const m = document.querySelector('main'); return { txt: m.innerText, h1: (m.querySelector('h1') || {}).textContent, rows: [...m.querySelectorAll('[data-a="go"][data-r]')].map(x => x.dataset.r).filter(r => /"x":/.test(r)) }; }, [per, t]);
       n++; check(res.txt);
       if (res.h1 === 'Accès refusé' || /403/.test(res.h1 || '')) (refus[per] = refus[per] || []).push(t);
       for (const r of [...new Set(res.rows)].slice(0, 12)) {
@@ -25,7 +25,7 @@ const { chromium } = require('playwright');
     }
     // le menu réel puis les écrans proposés
     cur = per + ' menu';
-    const side = await page.evaluate(per => { S.per = per; S.route[per] = { v: 'c', t: 'dash' }; render(); const nav = document.querySelector('.fi-side, aside.side, nav.side, #side') || document.body; return { labs: [...document.querySelectorAll('[data-a="go"] .nl')].map(x => x.textContent), rs: [...document.querySelectorAll('.fi-side [data-a="go"][data-r], aside [data-a="go"][data-r]')].map(x => x.dataset.r) }; }, per);
+    const side = await page.evaluate(async per => { await Pont.regarder(per); S.route[per] = { v: 'c', t: 'dash' }; render(); const nav = document.querySelector('.fi-side, aside.side, nav.side, #side') || document.body; return { labs: [...document.querySelectorAll('[data-a="go"] .nl')].map(x => x.textContent), rs: [...document.querySelectorAll('.fi-side [data-a="go"][data-r], aside [data-a="go"][data-r]')].map(x => x.dataset.r) }; }, per);
     menus[per] = side.labs.join(' | ');
     for (const r of [...new Set(side.rs)].filter(r => !/"v":"c"/.test(r))) {
       cur = per + ' proposé ' + r;

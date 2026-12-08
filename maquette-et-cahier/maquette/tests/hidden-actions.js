@@ -6,15 +6,15 @@ const { chromium } = require('playwright');
   const errs = []; page.on('pageerror', e => errs.push(e.message));
   await page.goto('file://' + file); await page.waitForTimeout(400);
   await page.evaluate(() => { localStorage.clear(); S = initState(); S.tourOpen = false; render(); });
-  const pers = await page.evaluate(() => Object.keys(PER));
+  const pers = await page.evaluate(() => Object.keys(AUTEURS));
   const found = {}; let n = 0; const pageOverflow = [];
   for (const per of pers) {
-    const start = await page.evaluate(per => { S.per = per; closeModal(); render(); return JSON.stringify(S.route[per] || {}); }, per);
+    const start = await page.evaluate(async per => { await Pont.regarder(per); closeModal(); render(); return JSON.stringify(S.route[per] || {}); }, per);
     const todo = [start], seen = new Set();
     while (todo.length && seen.size < 90) {
       const r = todo.shift(); if (seen.has(r)) continue; seen.add(r);
       const res = await page.evaluate(async ([per, r]) => {
-        S.per = per; S.route[per] = JSON.parse(r); closeModal();
+        await Pont.regarder(per); S.route[per] = JSON.parse(r); closeModal();
         try { render(); } catch (e) { return { err: e.message }; }
         await new Promise(ok => requestAnimationFrame(() => requestAnimationFrame(ok)));
         const main = document.querySelector('main') || document.body;

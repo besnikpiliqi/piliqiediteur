@@ -31,6 +31,8 @@
   "confirmation.etablissement.rouvrir": "Établissement :nom rouvert.",
   "demonstration.memoire_seule": "Votre navigateur ne garde pas cette démonstration : elle repart de zéro à chaque ouverture.",
   "demonstration.pas_encore": "La démonstration ne fait pas encore ce geste.",
+  "demonstration.qui_regarde.maintenant": "Vous voyez maintenant PILIQI comme :nom.",
+  "demonstration.qui_regarde.titre": "Voir PILIQI comme…",
   "demonstration.reinitialisee": "La démonstration est remise à zéro : elle repart des données d’exemple.",
   "demonstration.remise_a_zero.illisible": "Ce que votre navigateur gardait de la démonstration ne se lisait plus : elle repart des données d’exemple.",
   "demonstration.remise_a_zero.version": "La démonstration a changé depuis votre dernière visite : elle repart des données d’exemple.",

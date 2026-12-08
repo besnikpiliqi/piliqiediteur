@@ -5,7 +5,7 @@
 const OPEN0 = { '0388': 1234000 };
 const addDays = (iso, n) => new Date(Date.parse(iso + 'T12:00:00') + n * 864e5).toISOString().slice(0, 10);
 function bankBal(d) { return (OPEN0[d] != null ? OPEN0[d] : SEED.STMT[d]) + S.B.filter(b => b.d === d).reduce((s, b) => s + b.m, 0); }
-const mcHead = (ti, sub = '', extra = '') => `<div class="eyebrow">${ic('brief', 14)} Mon cabinet${S.L[PER[S.per].d].st === 'liee' ? ' · Cabinet Exemple' : ''}</div>` + pageHead(ti, sub, extra);
+const mcHead = (ti, sub = '', extra = '') => `<div class="eyebrow">${ic('brief', 14)} Mon cabinet${S.L[qui().d].st === 'liee' ? ' · Cabinet Exemple' : ''}</div>` + pageHead(ti, sub, extra);
 const SOC_ST = { answered: ['Répondu · en cours au cabinet', 'info'], done: ['Fait', 'ok'], closed: ['Traité par le cabinet', 'ok'], cancel: ['Annulé par le cabinet', ''] };
 const htFrom = (ttc, r) => { const h = rnd(ttc * 100 / (100 + r)); for (const k of [0, -1, 1, -2, 2]) if (h + k + tvr(h + k, r) === ttc) return h + k; return h; };
 function newTiers(d, nom) {
@@ -16,19 +16,19 @@ function newTiers(d, nom) {
 }
 function makePiece(d, def, fn, src = 'client', extra = {}) {
   const ttc = def.l.reduce((s, l) => s + l.ht + tvr(l.ht, l.r), 0);
-  const p = Object.assign({ id: uid('pc'), d, src, by: PER[S.per].n, recu: TODAY, fn, four: def.four, t: def.t || newTiers(d, def.four), num: def.num, dt: def.dt, ech: def.ech || def.dt,
+  const p = Object.assign({ id: uid('pc'), d, src, by: qui().n, recu: TODAY, fn, four: def.four, t: def.t || newTiers(d, def.four), num: def.num, dt: def.dt, ech: def.ech || def.dt,
     l: clone(def.l), ttc, conf: def.conf, st: 'todo', kind: 'achat', lib: def.lib }, extra);
   S.PC.push(p); return p;
 }
 function genericPiece(d, o) {
   const r = o.r != null ? o.r : 20, ht = o.ttc ? htFrom(o.ttc, r) : 0, four = o.four || 'Fournisseur à identifier';
   return makePiece(d, { four, num: o.num || 'Sans numéro', dt: o.dt || TODAY, lib: o.lib || 'Dépense à préciser', l: [{ a: o.a || '606300', ht, r }], conf: o.ttc ? 80 : 0 }, o.fn, 'client',
-    Object.assign({ note: o.ttc ? 'Montant et nature indiqués par ' + PER[S.per].n + ' au dépôt : à vérifier sur le document.' : 'Montant non indiqué au dépôt : à lire sur le document.' }, o.extra || {}));
+    Object.assign({ note: o.ttc ? 'Montant et nature indiqués par ' + qui().n + ' au dépôt : à vérifier sur le document.' : 'Montant non indiqué au dépôt : à lire sur le document.' }, o.extra || {}));
 }
 
 /* ------------------------------------------------------------------ routeur société */
 function viewSoc(r) {
-  const d = PER[S.per].d;
+  const d = qui().d;
   switch (r.v) {
     case 'acc': return socAcc(d);
     case 'ventes': return socVentes(d, r);
@@ -61,12 +61,12 @@ function mcNotLinked(d, short = false) {
     <div class="coa">${L.ask ? chip('Demande envoyée au Cabinet Exemple ' + ftime(L.ask), 'info') : btn(ic('send', 16) + 'Demander une invitation au Cabinet Exemple', 'askinv', {}, 'q')}</div></div></section>`;
 }
 A.askinv = ecrit('transition.l', () => {
-  const d = PER[S.per].d; S.L[d].ask = stamp();
-  notify('cab:' + d, PER[S.per].n + ' souhaite relier son espace Piliqi au cabinet', { v: 'dos', d, t: 'syn' });
+  const d = qui().d; S.L[d].ask = stamp();
+  notify('cab:' + d, qui().n + ' souhaite relier son espace Piliqi au cabinet', { v: 'dos', d, t: 'syn' });
   logA(d, 'a demandé à relier son espace Piliqi au cabinet'); tick(1); toast('Le Cabinet Exemple est prévenu', 'ok'); render();
 });
 A.accept = affichage(() => {
-  const d = PER[S.per].d;
+  const d = qui().d;
   const it = [['banque', 'Mon compte bancaire professionnel', 'En lecture seule : opérations depuis le 1er janvier 2027, puis chaque jour.', 1], ['pieces', 'Mes justificatifs', 'Les factures et photos que je dépose dans Piliqi.', 1], ['fact', 'Mes factures électroniques', 'Factures d’achat reçues par la plateforme agréée.', 1]];
   openModal('Relier mon espace au Cabinet Exemple', `<form data-f="accept" id="f-acc"><p>Choisissez ce que le cabinet peut voir. Vous pourrez changer d’avis à tout moment dans « Liaison et partage ».</p>
     <ul class="shl">${it.map(([k, l, tx, on]) => `<li><label class="tog"><input type="checkbox" name="${k}" value="1"${on ? ' checked' : ''}><span class="sw" aria-hidden="true"></span><span class="sr">${l}</span></label><div><b>${l}</b><p>${tx}</p></div></li>`).join('')}</ul>
@@ -74,11 +74,11 @@ A.accept = affichage(() => {
     btn('Annuler', 'mclose', {}, 'q') + `<button class="b p" type="submit" form="f-acc">${ic('link', 16)}Relier mon espace</button>`);
 });
 F.accept = ecrit('transition.l', fd => {
-  const d = PER[S.per].d, L = S.L[d];
+  const d = qui().d, L = S.L[d];
   L.st = 'liee'; L.since = TODAY; L.sh = { banque: fd.get('banque') ? 1 : 0, pieces: fd.get('pieces') ? 1 : 0, fact: fd.get('fact') ? 1 : 0 };
   const parts = [L.sh.banque && 'compte bancaire', L.sh.pieces && 'justificatifs', L.sh.fact && 'factures électroniques'].filter(Boolean);
   S.lh.unshift({ d, by: S.per, at: stamp(), tx: 'Espace relié au Cabinet Exemple' + (parts.length ? ' · partage : ' + parts.join(', ') : '') });
-  notify('cab:' + d, PER[S.per].n + ' a relié son espace Piliqi' + (L.sh.banque ? ' et partagé son compte bancaire' : ''), { v: 'dos', d, t: L.sh.banque ? 'bnc' : 'syn' });
+  notify('cab:' + d, qui().n + ' a relié son espace Piliqi' + (L.sh.banque ? ' et partagé son compte bancaire' : ''), { v: 'dos', d, t: L.sh.banque ? 'bnc' : 'syn' });
   logA(d, 'a accepté l’invitation et relié son espace Piliqi' + (parts.length ? ' (partage : ' + parts.join(', ') + ')' : ''));
   tick(2); closeModal(); toast('Votre espace est relié au Cabinet Exemple', 'ok'); go({ v: 'mc', t: 'over' });
 });
@@ -174,7 +174,7 @@ F.answer = ecrit('transition.b', fd => {
   }
   if (q.ty === 'stmt' && att.length) S.L[d].pdf = '2027-11-30';
   if (q.ty === 'question' && att.length) att.forEach(a => S.docs.unshift({ id: uid('d'), d, dt: TODAY, ti: a, k: 'Dépôt', by: S.per }));
-  notify('cab:' + d, PER[S.per].n + ' a répondu : « ' + q.ti + ' »', { v: 'dos', d, t: 'echanges' });
+  notify('cab:' + d, qui().n + ' a répondu : « ' + q.ti + ' »', { v: 'dos', d, t: 'echanges' });
   logA(d, 'a répondu à la demande « ' + q.ti + ' »' + (att.length ? ' et joint ' + plural(att.length, 'document') : ''));
   tick(2); toast('Réponse envoyée : le cabinet est prévenu', 'ok'); render();
 });
@@ -182,7 +182,7 @@ A.tvaok = ecrit('transition.req', ds => {
   const q = S.req.find(x => x.id === ds.id), d = q.d, T = S.tva[d][q.ym];
   if (!T || T.st !== 'sent') { toast('Le cabinet a modifié cette déclaration : elle vous sera renvoyée.', 'warn'); return render(); }
   T.st = 'okc'; T.okAt = stamp(); T.okBy = S.per; q.st = 'done'; q.ans = { by: S.per, at: stamp(), tx: 'Accord donné pour ' + eur(T.snap.L32) + '.' };
-  notify('cab:' + d, PER[S.per].n + ' a donné son accord sur la TVA de novembre (' + eur(T.snap.L32) + ') : à télétransmettre', { v: 'dos', d, t: 'tva' }, 'tva');
+  notify('cab:' + d, qui().n + ' a donné son accord sur la TVA de novembre (' + eur(T.snap.L32) + ') : à télétransmettre', { v: 'dos', d, t: 'tva' }, 'tva');
   logA(d, 'a donné son accord sur la TVA de novembre (' + eur(T.snap.L32) + ')'); tick(1); toast('Accord transmis : le cabinet télétransmet votre déclaration', 'ok'); render();
 });
 A.signcli = affichage(ds => {
@@ -191,7 +191,7 @@ A.signcli = affichage(ds => {
     <p><b>Client :</b> ${esc(D.nom)} · SIREN ${D.siren}</p><p><b>Missions confiées :</b></p><ul class="ticks">${D.mission.map(m => `<li>${esc(m)}</li>`).join('')}</ul>
     <p><b>Honoraires :</b> ${esc(D.honTxt)}, prélevés le 25 de chaque mois.</p><p><b>Vos engagements :</b> transmettre les pièces au fil de l’eau, répondre aux demandes du cabinet, donner votre accord sur les déclarations.</p>
     <p class="muted small">Signée par Claire D., expert-comptable, ${ftime(S.sign[q.k].cab)}.</p></div>
-    <label class="fl"><span>Votre nom, pour signer</span><input name="nom" value="${esc(PER[S.per].n)}" required></label>
+    <label class="fl"><span>Votre nom, pour signer</span><input name="nom" value="${esc(qui().n)}" required></label>
     <label class="chk"><input type="checkbox" name="ok" value="1" required><span>J’ai lu la lettre de mission et j’accepte les conditions générales du cabinet.</span></label></form>`,
     btn('Annuler', 'mclose', {}, 'q') + `<button class="b p" type="submit" form="f-sign">${ic('pen', 16)}Signer électroniquement</button>`, 'wide');
 });
@@ -199,7 +199,7 @@ F.signcli = ecrit('transition.sign', fd => {
   const q = S.req.find(x => x.id === fd.get('id')), d = q.d;
   S.sign[q.k].cli = stamp(); q.st = 'done'; q.ans = { by: S.per, at: stamp(), tx: 'Signée électroniquement par ' + fd.get('nom') + '.' };
   S.docs.unshift({ id: uid('d'), d, dt: TODAY, ti: (LMD[d].nl || 'Lettre de mission') + ' (signée par les deux parties)', k: 'Mission' });
-  notify('cab:' + d, PER[S.per].n + ' a signé la ' + (LMD[d].nl || 'lettre de mission').toLowerCase(), { v: 'dos', d, t: 'mission' });
+  notify('cab:' + d, qui().n + ' a signé la ' + (LMD[d].nl || 'lettre de mission').toLowerCase(), { v: 'dos', d, t: 'mission' });
   logA(d, 'a signé électroniquement la ' + (LMD[d].nl || 'lettre de mission').toLowerCase()); tick(1); closeModal(); toast('Lettre de mission signée : elle est rangée dans vos documents', 'ok'); render();
 });
 function shareBank(d, on) {
@@ -207,19 +207,19 @@ function shareBank(d, on) {
   S.lh.unshift({ d, by: S.per, at: stamp(), tx: on ? 'Partage du compte bancaire activé (lecture seule)' : 'Partage du compte bancaire arrêté' });
   if (on) S.req.filter(q => q.d === d && q.ty === 'share' && q.st === 'open').forEach(q => { q.st = 'done'; q.ans = { by: S.per, at: stamp(), tx: 'Partage activé.' }; });
   if (on) S.req.filter(q => q.d === d && q.ty === 'stmt' && q.st === 'open').forEach(q => { q.st = 'done'; q.ans = { by: S.per, at: stamp(), tx: 'Plus nécessaire : le compte bancaire est désormais partagé avec le cabinet.' }; });
-  notify('cab:' + d, PER[S.per].n + (on ? ' partage désormais son compte bancaire (lecture seule)' : ' a arrêté le partage de son compte bancaire'), { v: 'dos', d, t: 'banque' });
+  notify('cab:' + d, qui().n + (on ? ' partage désormais son compte bancaire (lecture seule)' : ' a arrêté le partage de son compte bancaire'), { v: 'dos', d, t: 'banque' });
   logA(d, on ? 'a activé le partage de son compte bancaire en lecture seule' : 'a arrêté le partage de son compte bancaire'); tick(1);
 }
-A.shareon = ecrit('transition.req', () => { const d = PER[S.per].d; shareBank(d, true); toast('Compte partagé en lecture seule : le cabinet voit vos opérations dès maintenant', 'ok'); render(); });
+A.shareon = ecrit('transition.req', () => { const d = qui().d; shareBank(d, true); toast('Compte partagé en lecture seule : le cabinet voit vos opérations dès maintenant', 'ok'); render(); });
 F.relsend = ecrit('transition.req', fd => {
   const q = S.req.find(x => x.id === fd.get('id')), d = q.d, cl = tiLab(d, q.tt);
   q.st = 'done'; q.draft = fd.get('draft'); q.ans = { by: S.per, at: stamp(), tx: 'Relance envoyée à ' + cl + '.' };
-  notify('cab:' + d, PER[S.per].n + ' a envoyé la relance à ' + cl, { v: 'dos', d, t: 'comptes', x: 'cli' });
+  notify('cab:' + d, qui().n + ' a envoyé la relance à ' + cl, { v: 'dos', d, t: 'comptes', x: 'cli' });
   logA(d, 'a envoyé la relance de la facture ' + q.inv + ' à ' + cl); tick(1); toast('Relance envoyée à ' + esc(cl), 'ok'); render();
 });
 A.reqdecl = ecrit('transition.req', ds => {
   const q = S.req.find(x => x.id === ds.id); q.st = 'closed'; q.ans = { by: S.per, at: stamp(), tx: 'Pas nécessaire pour le moment.' };
-  notify('cab:' + q.d, PER[S.per].n + ' ne souhaite pas relancer ' + tiLab(q.d, q.tt) + ' pour le moment', { v: 'dos', d: q.d, t: 'echanges' });
+  notify('cab:' + q.d, qui().n + ' ne souhaite pas relancer ' + tiLab(q.d, q.tt) + ' pour le moment', { v: 'dos', d: q.d, t: 'echanges' });
   logA(q.d, 'a choisi de ne pas relancer ' + tiLab(q.d, q.tt) + ' pour le moment'); tick(1); render();
 });
 CH.upfile = affichage(el => {
@@ -255,14 +255,14 @@ function uploadCard(d) {
     ${sm ? `<div class="samples"><span class="muted small">Pas de fichier sous la main ? Essayez avec un exemple :</span>${sm}</div>` : ''}`);
 }
 /* Documents → Charges : la page des charges, et sa fenêtre « Ajouter une charge » ouverte */
-A.mcch = affichage(() => { const d = PER[S.per].d; go({ v: 'fin', t: 'charges' }); A.chadd({ d, m: '' }); });
+A.mcch = affichage(() => { const d = qui().d; go({ v: 'fin', t: 'charges' }); A.chadd({ d, m: '' }); });
 function afterUpload(d, fn, p) {
-  notify('cab:' + d, PER[S.per].n + ' a déposé « ' + fn + ' »', p ? { v: 'dos', d, t: 'pieces', f: 'todo', x: p.id } : { v: 'dos', d, t: 'syn' });
+  notify('cab:' + d, qui().n + ' a déposé « ' + fn + ' »', p ? { v: 'dos', d, t: 'pieces', f: 'todo', x: p.id } : { v: 'dos', d, t: 'syn' });
   logA(d, 'a déposé le justificatif « ' + fn + ' »'); tick(1);
   toast(p ? 'Charge déposée avec sa pièce : le cabinet la reçoit aussitôt' : 'Document envoyé : le cabinet le reçoit immédiatement', 'ok'); render();
 }
 F.upload = ecrit('transition.pc', (fd, form) => {
-  const d = PER[S.per].d, f = fd.get('file');
+  const d = qui().d, f = fd.get('file');
   if (!f || !f.name) return toast('Choisissez d’abord un fichier, ou essayez avec un exemple.', 'warn');
   const cmt = (fd.get('cmt') || '').trim();
   if (DOS[d].kind === 'bnc') { S.docs.unshift({ id: uid('d'), d, dt: TODAY, ti: f.name, k: 'Dépôt', by: S.per, cmt }); return afterUpload(d, f.name); }
@@ -271,7 +271,7 @@ F.upload = ecrit('transition.pc', (fd, form) => {
   void form; afterUpload(d, f.name, p);
 });
 A.upsample = ecrit('transition.pc', ds => {
-  const d = PER[S.per].d, s = (UPS[d] || []).find(x => x.k === ds.k); if (!s) return;
+  const d = qui().d, s = (UPS[d] || []).find(x => x.k === ds.k); if (!s) return;
   if (!s.def) { S.docs.unshift({ id: uid('d'), d, dt: TODAY, ti: s.fn, k: 'Dépôt', by: S.per }); return afterUpload(d, s.fn); }
   const p = makePiece(d, s.def, s.fn, s.src, { demo: 1, paid: s.paid }); afterUpload(d, s.fn, p);
 });
@@ -389,7 +389,7 @@ F.vars = ecrit('transition.paie', fd => {
   const d = fd.get('d'), e = {};
   SEED.EMP.forEach(x => { e[x.id] = { prime: pc2(fd.get('p_' + x.id)), hs: parseFloat(String(fd.get('h_' + x.id) || '0').replace(',', '.')) || 0, abs: parseFloat(String(fd.get('a_' + x.id) || '0').replace(',', '.')) || 0 }; });
   S.paie[d].dec.vars = { e, note: (fd.get('note') || '').trim(), at: stamp(), by: S.per };
-  notify('cab:' + d, PER[S.per].n + ' a envoyé les variables de paie de décembre', { v: 'dos', d, t: 'paie' }, 'paie');
+  notify('cab:' + d, qui().n + ' a envoyé les variables de paie de décembre', { v: 'dos', d, t: 'paie' }, 'paie');
   logA(d, 'a envoyé les variables de paie de décembre'); tick(2); toast('Variables envoyées à Sarah V.', 'ok'); render();
 });
 
@@ -443,18 +443,18 @@ function mcLiaison(d) {
         card('Historique', hist.length ? logList(hist) : `<p class="muted small">Espace relié le ${fd(L.since)}. Aucun changement depuis.</p>`)));
 }
 CH.shtog = ecrit('transition.req', el => {
-  const d = PER[S.per].d, k = el.dataset.k, on = el.checked, lab = SHK.find(x => x[0] === k)[1];
+  const d = qui().d, k = el.dataset.k, on = el.checked, lab = SHK.find(x => x[0] === k)[1];
   if (k === 'banque') { shareBank(d, on); toast(on ? 'Compte partagé en lecture seule' : 'Partage du compte arrêté', 'ok'); return render(); }
   S.L[d].sh[k] = on ? 1 : 0;
   S.lh.unshift({ d, by: S.per, at: stamp(), tx: (on ? 'Partage activé : ' : 'Partage arrêté : ') + lab.toLowerCase() });
-  notify('cab:' + d, PER[S.per].n + (on ? ' partage désormais : ' : ' a arrêté le partage : ') + lab.toLowerCase(), { v: 'dos', d, t: 'syn' });
+  notify('cab:' + d, qui().n + (on ? ' partage désormais : ' : ' a arrêté le partage : ') + lab.toLowerCase(), { v: 'dos', d, t: 'syn' });
   logA(d, (on ? 'a activé le partage : ' : 'a arrêté le partage : ') + lab.toLowerCase()); tick(1); toast(on ? 'Partage activé' : 'Partage arrêté', 'ok'); render();
 });
 
 /* ------------------------------------------------------------------ Piliqi de la société : accueil */
 function bncRecAll(d) { const r = Array(12).fill(0); S.B.filter(b => b.d === d && b.st === 'ok' && b.cat && CATS[b.cat][1] === 'rec').forEach(b => { r[+b.dt.slice(5, 7) - 1] += b.m; }); return r; }
 function socAcc(d) {
-  const p = PER[S.per], D = DOS[d], L = S.L[d], bal = bankBal(d);
+  const p = qui(), D = DOS[d], L = S.L[d], bal = bankBal(d);
   let h = pageHead('Bonjour ' + p.fn, fdl(TODAY) + ' · ' + esc(D.nom));
   if (D.kind === 'bnc') { const B = bnc(d, false); h += `<div class="tiles">${tile('Solde du compte professionnel', eur0(bal), 'Au ' + fd(TODAY))}${tile('Recettes 2027', eur0(B.rec), 'Janvier à novembre')}${tile('Dépenses professionnelles', eur0(B.dep))}${tile('Bénéfice estimé', eur0(B.res))}</div>`; }
   else { const K = kpis(d), ca = monthly(d, '70', -1); h += `<div class="tiles">${tile('Solde bancaire', eur0(bal), 'Au ' + fd(TODAY))}${tile('Ventes de novembre', eur0(ca[10]), 'Hors taxes')}${tile('Clients à encaisser', eur0(K.cli))}${tile('Fournisseurs à payer', eur0(K.fou))}</div>`; }
@@ -495,7 +495,7 @@ function socVentes(d, r) {
   return h;
 }
 A.newinv = affichage(() => {
-  const d = PER[S.per].d, cl = Object.entries(Object.assign({}, TI[d], S.ti[d] || {})).filter(([k]) => k[0] === 'C');
+  const d = qui().d, cl = Object.entries(Object.assign({}, TI[d], S.ti[d] || {})).filter(([k]) => k[0] === 'C');
   openModal('Nouvelle facture', `<form data-f="newinv" id="f-inv"><div class="fgrid"><label class="fl wide"><span>Client</span><select name="t">${cl.map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join('')}</select></label>
     <label class="fl wide"><span>Désignation</span><input name="lib" required value="${d === '0427' ? 'Étagères murales sur mesure' : d === '0512' ? 'Séminaire de décembre : salle de réunion' : ''}"></label>
     <label class="fl"><span>Nature</span><select name="a">${INV_NAT[d].map((n, i) => `<option value="${i}">${n[1]} (${n[2] ? 'TVA ' + String(n[2]).replace('.', ',') + ' %' : 'sans TVA'})</option>`).join('')}</select></label>
@@ -504,7 +504,7 @@ A.newinv = affichage(() => {
     btn('Annuler', 'mclose', {}, 'q') + `<button class="b p" type="submit" form="f-inv">${ic('send', 16)}Émettre la facture</button>`);
 });
 F.newinv = ecrit('transition.e', fd => {
-  const d = PER[S.per].d, t = fd.get('t'), N = INV_NAT[d][+fd.get('a')] || INV_NAT[d][0], a = N[0], r = N[2], ht = pc2(fd.get('ht'));
+  const d = qui().d, t = fd.get('t'), N = INV_NAT[d][+fd.get('a')] || INV_NAT[d][0], a = N[0], r = N[2], ht = pc2(fd.get('ht'));
   if (ht <= 0) return toast('Indiquez le montant hors taxes.', 'warn');
   const tv = tvr(ht, r), num = nextInv(d), tacc = d === '0512' ? (r === 10 ? '445711' : '445712') : d === '0427' ? '445710' : (COLLA[r] || '445712');
   addEntry(d, 'VT', TODAY, num, tiLab(d, t) + ' · ' + (fd.get('lib') || '').trim(), [{ a: '411000', d: ht + tv, t, ech: addDays(TODAY, 30) }, { a, c: ht, r }].concat(tv ? [{ a: tacc, c: tv, r }] : []), Object.assign({ src: 'piliqi' }, N[3] ? { mg: N[3] } : {}));

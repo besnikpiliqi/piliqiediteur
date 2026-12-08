@@ -476,7 +476,7 @@ function creerLaVente(autre) {
   lireLeFormulaireVente(B);
   if (!validerLaVente(B, M, d, kind)) { render(); setTimeout(() => { const x = document.querySelector('main .er'); if (x) x.scrollIntoView({ block: 'center' }); }, 30); return; }
   const L = clone(lignesCalculees(B)).map(l => ({ k: l.k, ref: l.ref, nom: l.nom, q: l.q, pu: l.pu, t: l.t, rem: l.rem || 0 }));
-  const commun = { cl: B.cl, L, nat: B.nat, dfin: B.dfin || null, ddeb: B.ddeb || null, liv: N_LIV(B), cond: B.cond || '', notes: B.notes || '', par: PER[S.per].n, ...calcDoc(L) };
+  const commun = { cl: B.cl, L, nat: B.nat, dfin: B.dfin || null, ddeb: B.ddeb || null, liv: N_LIV(B), cond: B.cond || '', notes: B.notes || '', par: qui().n, ...calcDoc(L) };
   if (kind === 'devis') M.devis.push(Object.assign({ id: 'dv' + uid('n'), num: null, cree: TODAY, at: null, val: B.val || '', st: 'brouillon', acc: null, fact: null }, commun));
   else M.docs.push(Object.assign({ id: 'f' + uid('n'), num: null, ty: 'facture', at: TODAY, h: stamp().slice(11, 16), ech: null, st: 'brouillon', env: false, rel: 0 }, commun));
   delete M.br[Lb.cle];

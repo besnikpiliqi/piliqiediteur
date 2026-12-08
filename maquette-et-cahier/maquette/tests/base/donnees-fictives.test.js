@@ -49,7 +49,7 @@ test('les données fictives du module 1 couvrent les 19 tables du module, sauf l
   });
   assert.equal(lignes.societes.length, 9);
   assert.equal(lignes.etablissements.length, 15);
-  assert.equal(lignes.users.length, 26);
+  assert.equal(lignes.users.length, 31);
 });
 
 test('toutes les lignes passent le moteur avec ses déclencheurs, et le moteur les relit à l\'identique', () => {
@@ -210,7 +210,7 @@ test('chaque ligne d\'une table à uuid donne le sien, tiré du secret : le mêm
   const autres = uuidsDe(page, lignesDe(page, ANCRE, AUTRE_SECRET));
   assert.deepEqual(encore, premiers, 'le même secret donne les mêmes uuid');
   const tous = Object.values(premiers).flat();
-  assert.ok(tous.length >= 9 + 15 + 26, 'sociétés, établissements et comptes ont leur uuid');
+  assert.ok(tous.length >= 9 + 15 + 31, 'sociétés, établissements et comptes ont leur uuid');
   tous.forEach((uuid) => assert.match(uuid, /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/u));
   assert.equal(new Set(tous).size, tous.length, 'aucun uuid en double');
   const autresTous = new Set(Object.values(autres).flat());

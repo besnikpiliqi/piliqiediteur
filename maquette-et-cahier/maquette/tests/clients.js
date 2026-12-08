@@ -7,7 +7,7 @@ const { chromium } = require('playwright');
   page.on('pageerror', e => errs.push('pageerror: ' + e.message)); page.on('console', m => { if (m.type() === 'error') errs.push('console: ' + m.text()); });
   await page.goto('file://' + file); await page.waitForTimeout(400);
   await page.evaluate(() => { localStorage.clear(); S = initState(); S.tourOpen = false; render(); });
-  const go = (per, r) => page.evaluate(([per, r]) => { S.per = per; S.route[per] = r; S.tourOpen = false; closeModal(); closePop(); document.querySelectorAll('.toast').forEach(t => t.remove()); render(); }, [per, r]);
+  const go = (per, r) => page.evaluate(async ([per, r]) => { await Pont.regarder(per); S.route[per] = r; S.tourOpen = false; closeModal(); closePop(); document.querySelectorAll('.toast').forEach(t => t.remove()); render(); }, [per, r]);
   const click = async sel => { const el = await page.$(sel); if (!el) throw new Error('absent : ' + sel); await el.click(); await page.waitForTimeout(150); };
   const toast = () => page.evaluate(() => [...document.querySelectorAll('.toast')].map(t => t.innerText.replace(/\s+/g, ' ')).pop() || '');
   const main = () => page.evaluate(() => document.querySelector('main').innerText);
@@ -168,18 +168,18 @@ const { chromium } = require('playwright');
     expect(!st.ck && !st.edit && st.nouveau, 'vendeur : créer oui, modifier et archiver non ' + JSON.stringify(st));
   });
   await step('cabinet : plus de liste des clients de l’établissement', async () => {
-    const res = await page.evaluate(() => {
-      S.per = 'claire'; ouvrirLeClient('0641'); S.route[S.per] = { v: 'm', g: 'MTR', t: 'clients' }; closeModal(); render();
+    const res = await page.evaluate(async () => {
+      await Pont.regarder('claire'); ouvrirLeClient('0641'); S.route[S.per] = { v: 'm', g: 'MTR', t: 'clients' }; closeModal(); render();
       const a = { r: S.route[S.per], liste: !!document.querySelector('#cx-liste') };
       S.route[S.per] = { v: 'm', g: 'MTR', t: 'clients', x: 'clue' }; render();
       return Object.assign(a, { r2: S.route[S.per], fiche: /Coordonnées|E-mail/.test(document.querySelector('main').innerText.split('Seulement les pièces')[0]) });
     });
     expect(res.r.v === 'dos' && res.r.t === 'vach' && !res.liste, 'cabinet : la liste des clients mène à « Ventes et achats » ' + JSON.stringify(res.r));
     expect(res.r2.v === 'dos' && !res.fiche, 'cabinet : la fiche d’un client de l’établissement ne s’ouvre pas');
-    await page.evaluate(() => { S.per = 'hperrin'; S.route.hperrin = { v: 'm', g: 'MTR', t: 'clients' }; closeModal(); render(); });
+    await page.evaluate(async () => { await Pont.regarder('hperrin'); S.route.hperrin = { v: 'm', g: 'MTR', t: 'clients' }; closeModal(); render(); });
   });
   if (outdir) {
-    await page.evaluate(() => { S.per = 'hperrin'; S.route.hperrin = { v: 'm', g: 'MTR', t: 'clients' }; closeModal(); render(); });
+    await page.evaluate(async () => { await Pont.regarder('hperrin'); S.route.hperrin = { v: 'm', g: 'MTR', t: 'clients' }; closeModal(); render(); });
   }
   console.log(ok.length + ' contrôles réussis'); if (errs.length) { console.log(errs.join('\n')); process.exitCode = 1; }
   await b.close();

@@ -24,11 +24,11 @@ const { chromium } = require('playwright');
     page.on('console', m => { if (m.type() === 'error') erreurs.push(fichier + ' console: ' + m.text()); });
     await page.goto('file://' + fichier + '?test=1');
     await page.waitForTimeout(400);
-    const r = await page.evaluate(() => {
-      const vue = (per, route) => { S.per = per; S.route[per] = route; render(); const m = document.querySelector('#main'); const s = document.querySelector('.side'); return { prop: !!m.querySelector('.fi-prop'), menu: s ? s.textContent.includes('Proposé · cahier des charges') : false, texte: m.textContent.includes('Écran proposé') }; };
-      const cab = Object.keys(PER).find(k => PER[k].sp === 'cab');
-      const soc = Object.keys(PER).find(k => PER[k].sp === 'soc');
-      return { publique: PUBLIQUE, cabMenu: vue(cab, { v: 'home' }), cabPropose: vue(cab, { v: 'msgs' }), socPropose: vue(soc, { v: 'rights' }), titre: document.title };
+    const r = await page.evaluate(async () => {
+      const vue = async (per, route) => { await Pont.regarder(per); S.route[per] = route; render(); const m = document.querySelector('#main'); const s = document.querySelector('.side'); return { prop: !!m.querySelector('.fi-prop'), menu: s ? s.textContent.includes('Proposé · cahier des charges') : false, texte: m.textContent.includes('Écran proposé') }; };
+      const cab = Object.keys(AUTEURS).find(k => personne(k).sp === 'cab');
+      const soc = Object.keys(AUTEURS).find(k => personne(k).sp === 'soc');
+      return { publique: PUBLIQUE, cabMenu: await vue(cab, { v: 'home' }), cabPropose: await vue(cab, { v: 'msgs' }), socPropose: await vue(soc, { v: 'rights' }), titre: document.title };
     });
     await page.close();
     return r;
@@ -46,7 +46,7 @@ const { chromium } = require('playwright');
       try { Horloge.avancer(0); avance = true; } catch (e) { avance = false; }
       const interdites = (objet) => Object.keys(objet).filter(cle => cle === 'id' || cle.endsWith('_id'));
       const comptes = Demonstration.comptes();
-      const CHAMPS_DE_QUI_REGARDE = ['etablissements', 'nom', 'raison_sociale', 'role_societe', 'societe', 'statut', 'type_societe', 'uuid'];
+      const CHAMPS_DE_QUI_REGARDE = ['etablissements', 'nom', 'raison_sociale', 'role_etablissement', 'role_societe', 'societe', 'statut', 'type_societe', 'uuid'];
       const NOMS_FERMES = ['__base', 'Moteur', 'FICTIF', 'Persistance', 'DECLENCHEURS', 'SCHEMA', 'SqlPredicat', 'Empreinte', 'Numeros', 'REFERENTIELS', 'Onglets', 'MESSAGES_FR', 'TABLES_EN_SERVICE', 'NUMEROS_FICTIFS'];
       /* un nom global (const d'un script classique) se lit par une expression évaluée ; une propriété, par la fenêtre */
       const globaux = NOMS_FERMES.filter(nom => { try { return (0, eval)(`typeof ${nom}`) !== 'undefined'; } catch (e) { return true; } });

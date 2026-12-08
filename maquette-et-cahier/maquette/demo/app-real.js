@@ -154,19 +154,20 @@ const saisieEuros = c => c == null ? '' : (c / 100).toFixed(2).replace('.', ',')
 /* ------------------------------------------------------------------ panneaux : qui ouvre quoi (voir SocietePolicy, CabinetPanelProvider) */
 /* l'espace de la société n'est ouvert qu'au propriétaire et aux administrateurs ; responsables et vendeurs n'ont que leur établissement */
 const realSoc = d => !!(DOS[d] && DOS[d].shop);
-const peutAdministrer = () => ['prop', 'admin', 'adminp'].includes(scope().role);
-const estProprietaire = () => scope().role === 'prop';
-const gereLesParametres = () => ['prop', 'admin'].includes(scope().role);
+const peutAdministrer = () => ['prop', 'admin', 'adminp'].includes(perimetre().role);
+const estProprietaire = () => perimetre().role === 'prop';
+const gereLesParametres = () => ['prop', 'admin'].includes(perimetre().role);
 function panelOf(per, r) {
-  const p = PER[per];
+  const p = personne(per);
   if (p.sp === 'cab') return 'cab';
+  if (societeSansDossierM1()) return 'soc';
   if (r && r.v === 'm') return 'etab';
   if (!realSoc(p.d)) return 'socp';
   return ['resp', 'vend'].includes(p.role) ? 'etab' : 'soc';
 }
-function etabsVus(d) { const sc = scope(), all = ETABS[d] || []; return all.filter(m => !sc.mgs || sc.mgs.includes(m[0])); }
+function etabsVus(d) { const sc = perimetre(), all = ETABS[d] || []; return all.filter(m => !sc.mgs || sc.mgs.includes(m[0])); }
 function home(per) {
-  const p = PER[per];
+  const p = personne(per);
   if (p.sp === 'soc' && realSoc(p.d) && ['resp', 'vend'].includes(p.role)) return { v: 'm', g: (p.mgs || [])[0] || ((ETABS[p.d] || [])[0] || [])[0], t: 'dash' };
   if (p.sp === 'soc') return { v: 'acc' };
   if (per === 'sarah') return { v: 'dos', d: '0427', t: 'paie' };
@@ -175,7 +176,7 @@ function home(per) {
 }
 function render() {
   regNew();
-  const p = PER[S.per];
+  const p = qui();
   let r = route();
   const pan = panelOf(S.per, r);
   if (pan === 'etab' && r.v !== 'm' && typeof viewEtab === 'function') { r = home(S.per); S.route[S.per] = r; }
@@ -194,7 +195,7 @@ function render() {
   save();
 }
 function topbar() {
-  const p = PER[S.per], n = unread().length, r = route(), pan = panelOf(S.per, r);
+  const p = qui(), n = unread().length, r = route(), pan = panelOf(S.per, r);
   const ctx = pan === 'cab' ? 'Espace du cabinet' : pan === 'etab' ? 'Établissement' : pan === 'socp' ? 'Espace client (proposé)' : 'Administration de la société';
   return `<header class="top">
   <button class="ib ham" data-a="nav" aria-label="Ouvrir le menu">${ic('menu')}</button>
@@ -207,7 +208,7 @@ function topbar() {
 }
 /* menu du compte : celui de chaque panneau (userMenuItems) */
 A.umenu = affichage((ds, el) => {
-  const p = PER[S.per], r = route(), pan = panelOf(S.per, r), items = [];
+  const p = qui(), r = route(), pan = panelOf(S.per, r), items = [];
   if (pan === 'soc' || (pan === 'etab' && peutAdministrer())) {
     const L = etabsVus(p.d);
     if (pan === 'soc' && L.length) items.push(`<div class="hd">Mes établissements</div>` + L.map(m => `<button data-a="go" data-r="${esc(JSON.stringify({ v: 'm', g: m[0], t: 'dash' }))}">${hi('store', 20)}${esc(m[1])} (${esc(m[0])})</button>`).join(''));
@@ -233,7 +234,8 @@ function sidebar(r) {
 }
 const fiNav = (lab, icon, rt, cur, badge = 0) => navItem(lab, 'h-' + icon, rt, cur, badge);
 function sideSoc(r) {
-  const p = PER[S.per], d = p.d, D = DOS[d], sc = scope();
+  if (societeSansDossierM1()) return menuSansDossierM1(r);
+  const p = qui(), d = p.d, D = DOS[d], sc = perimetre();
   const ten = `<button class="fi-ten" data-a="go" data-r="${esc(JSON.stringify({ v: 'acc' }))}"><span class="tav">${esc(rsoc(d).slice(0, 2))}</span><span style="min-width:0"><b>${esc(rsoc(d))}</b><small>SIREN ${esc(D.siren)}</small></span></button>`;
   let h = ten + fiNav('Tableau de bord', 'home', { v: 'acc' }, r);
   if (estProprietaire()) h += fiNav('Cabinet comptable', 'briefcase', { v: 's', t: 'cab' }, r);
@@ -250,7 +252,7 @@ function sideSoc(r) {
   /* ajouts du cahier des charges : le travail avec le cabinet, proposé */
   if (sc.cab) {
     const L = S.L[d], linked = L.st === 'liee', todo = S.req.filter(q => q.d === d && q.st === 'open').length;
-    const unreadMsg = S.msg.filter(m => m.d === d && PER[m.by] && PER[m.by].sp === 'cab' && !(S.rd['msg:' + S.per] || []).includes(m.id)).length;
+    const unreadMsg = S.msg.filter(m => m.d === d && personne(m.by) && personne(m.by).sp === 'cab' && !(S.rd['msg:' + S.per] || []).includes(m.id)).length;
     h += `<div class="ng prop">Avec votre cabinet ${fiBadge('proposé', 'primary')}</div>`;
     h += navItem('Vue d’ensemble', 'eye', { v: 'mc', t: 'over' }, r);
     if (linked) {
@@ -268,8 +270,9 @@ function sideSoc(r) {
 const rsoc = d => (DOS[d].court || DOS[d].nom).toUpperCase();
 /* le routeur de la société : écrans réels d’abord, ajouts proposés ensuite */
 function viewSoc(r) {
-  const p = PER[S.per], d = p.d;
-  if (!realSoc(d)) return viewSocProp(r);
+  const p = qui(), d = p.d;
+  if (societeSansDossierM1()) return viewSansDossierM1(r);
+  if (!realSoc(d)) return ecranDuModule1(r) || viewSocProp(r);
   if (!peutAdministrer()) return fiPage('Accès refusé', fiSec('', '<p>Votre compte n’ouvre que votre établissement.</p>'));
   if (r.v === 'acc') return pgSocDash(d, r);
   if (r.v === 's') {
@@ -285,7 +288,7 @@ function viewSoc(r) {
     switch (r.t) {
       case 'roles': return r.x ? pgMembre(d, r) : pgComptes(d, r);
       case 'id': return gereLesParametres() ? pgSocId(d, r) : fi403();
-      case 'etabs': return r.x === 'new' ? pgEtabNew(d, r) : r.x ? pgEtabEdit(d, r) : pgEtabs(d, r);
+      case 'etabs': return r.x === 'new' ? pgEtabNew() : r.x ? pgEtabFiche(r.x) : pgEtabs();
       case 'audit': return estProprietaire() ? (r.x != null ? pgAuditView(d, r) : pgAudit(d, r)) : fi403();
     }
   }

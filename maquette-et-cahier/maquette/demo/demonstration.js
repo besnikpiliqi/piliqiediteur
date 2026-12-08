@@ -28,6 +28,7 @@ const Demonstration = (() => {
   const INSTANT = /^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\.[0-9]{3})?Z$/u;
   /* Le secret fixe du mode test : les tests en navigateur retrouvent les mêmes uuid d'une ouverture à l'autre. */
   const SECRET_DES_TESTS = Empreinte.sha256('piliqi-demonstration:tests');
+  const COMPTE_D_ARRIVEE = 'C. Ferrand';
 
   let etat = Object.freeze({ demarre: false, mode_test: false, ouverture: null, erreur: null });
   let prete = null;
@@ -88,13 +89,13 @@ const Demonstration = (() => {
     const affectations = moteur.lignes('affectations');
     return Object.freeze(moteur.lignes('users').map((compte) => {
       const societe = societes.get(compte.societe_id);
-      const codes = affectations
-        .filter((affectation) => affectation.user_id === compte.id && affectation.etablissement_id !== null)
-        .map((affectation) => etablissements.get(affectation.etablissement_id).code);
+      const siennes = affectations.filter((affectation) => affectation.user_id === compte.id && affectation.etablissement_id !== null);
+      const codes = siennes.map((affectation) => etablissements.get(affectation.etablissement_id).code);
       return Object.freeze({
         uuid: compte.uuid,
         nom: compte.name,
         role_societe: compte.role_societe,
+        role_etablissement: siennes.length > 0 && siennes[0].role !== null ? siennes[0].role : null,
         statut: compte.statut,
         societe: societe.uuid,
         raison_sociale: societe.raison_sociale,
@@ -102,6 +103,79 @@ const Demonstration = (() => {
         etablissements: Object.freeze(codes),
       });
     }));
+  }
+
+  /** L'uuid du compte de ce nom, ou null : « Voir comme » et le parcours guidé désignent une personne par son nom. */
+  function compteDe(nom) {
+    const compte = comptes().find((candidat) => candidat.nom === nom);
+    return compte === undefined ? null : compte.uuid;
+  }
+
+  const ECHAPPEMENTS = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+  const echapper = (texte) => String(texte).replace(/[&<>"']/gu, (caractere) => ECHAPPEMENTS[caractere]);
+  const ROLES_D_ETABLISSEMENT = Object.freeze({ responsable: 'Responsable', vendeur: 'Vendeur', observateur: 'Observateur' });
+  const ROLES_DE_SOCIETE = Object.freeze({
+    proprietaire: 'Propriétaire', administrateur: 'Administrateur', expert_comptable: 'Expert-comptable de la société', membre_cabinet: 'Membre du cabinet',
+  });
+  const initialesDe = (nom) => nom.split(/[\s.]+/u).filter((mot) => mot !== '').map((mot) => mot[0].toUpperCase()).join('').slice(0, 2);
+
+  /** Ce que « Qui regarde » écrit sous le nom d'un compte : son rôle, et ses établissements s'il en a. Jamais son identifiant ni son mot de passe. */
+  function libelleDuRole(compte) {
+    const role = compte.role_societe === 'membre' ? (ROLES_D_ETABLISSEMENT[compte.role_etablissement] || 'Membre') : ROLES_DE_SOCIETE[compte.role_societe];
+    const lieu = compte.role_societe === 'membre' || compte.role_societe === 'administrateur' ? compte.etablissements.join(', ') : '';
+    return lieu === '' ? role : `${role} · ${lieu}`;
+  }
+
+  /** Le contenu de la fenêtre « Voir PILIQI comme… » : les comptes de chaque société, le compte regardé coché, les comptes suspendus ou retirés dits tels. */
+  function contenuDuSelecteur() {
+    const actuel = Session.courante().compte;
+    const groupes = new Map();
+    comptes().forEach((compte) => {
+      if (!groupes.has(compte.societe)) {
+        groupes.set(compte.societe, { raison: compte.raison_sociale, type: compte.type_societe, comptes: [] });
+      }
+      groupes.get(compte.societe).comptes.push(compte);
+    });
+    const ordre = [...groupes.values()].sort((a, b) => (a.type === b.type ? a.raison.localeCompare(b.raison, 'fr') : (a.type === 'cabinet' ? -1 : 1)));
+    const rang = { proprietaire: 0, administrateur: 1, membre_cabinet: 2, membre: 2, expert_comptable: 3 };
+    return `<div class="pop-h">${Messages.texte('demonstration.qui_regarde.titre', {})}</div>${ordre.map((groupe) => `<div class="pop-g">${echapper(groupe.raison)} · ${groupe.type === 'cabinet' ? 'Cabinet d’expertise comptable' : 'Entreprise'}</div>${
+      groupe.comptes.slice().sort((a, b) => rang[a.role_societe] - rang[b.role_societe]).map((compte) => {
+        const actif = compte.statut === 'actif';
+        const marque = compte.uuid === actuel ? ' on' : '';
+        return `<button type="button" class="pi${marque}" data-qui-compte="${compte.uuid}" data-qui-nom="${echapper(compte.nom)}" data-qui-role="${echapper(libelleDuRole(compte))}"${actif ? '' : ' disabled'}><span class="av av-${groupe.type === 'cabinet' ? 'cab' : 'soc'}" aria-hidden="true">${echapper(initialesDe(compte.nom))}</span><span><b>${echapper(compte.nom)}</b><small>${echapper(libelleDuRole(compte))}${actif ? '' : ` · ${compte.statut === 'suspendu' ? 'suspendu' : 'retiré'}`}</small></span></button>`;
+      }).join('')}`).join('')}`;
+  }
+
+  /** Branche « Qui regarde » : le bouton de la barre du haut et le choix d'un compte (capture, avant les écouteurs de la page). */
+  function brancherLeSelecteur(fenetre) {
+    fenetre.document.addEventListener('click', (evenement) => {
+      const cible = evenement.target;
+      if (cible === null || typeof cible.closest !== 'function') {
+        return;
+      }
+      const choix = cible.closest('[data-qui-compte]');
+      if (choix !== null) {
+        evenement.stopPropagation();
+        evenement.preventDefault();
+        fenetre.closePop();
+        serveur('connexion.demonstration', { compte: choix.dataset.quiCompte }).then((reponse) => {
+          if (reponse.ok) {
+            fenetre.closeModal();
+            fenetre.render();
+            fenetre.toast(echapper(Messages.texte('demonstration.qui_regarde.maintenant', { nom: choix.dataset.quiNom }) + ' · ' + choix.dataset.quiRole), 'ok');
+          } else {
+            fenetre.toast(Messages.texte(reponse.refus.cle_message, reponse.refus.parametres), 'warn');
+          }
+        });
+        return;
+      }
+      const ouvrir = cible.closest('[data-a="who"]');
+      if (ouvrir !== null) {
+        evenement.stopPropagation();
+        fenetre.closePop();
+        fenetre.openPop(contenuDuSelecteur(), ouvrir, 'wide');
+      }
+    }, true);
   }
 
   /** Le bandeau d'état : créé seulement quand l'ouverture a quelque chose à dire. */
@@ -167,6 +241,9 @@ const Demonstration = (() => {
       if (modeTest) {
         brancherLAccesDesTests(fenetre);
       }
+      if (fenetre.document !== undefined && fenetre.document !== null) {
+        brancherLeSelecteur(fenetre);
+      }
       return Persistance.ouvrir({
         indexedDB: fenetre.indexedDB === undefined ? null : fenetre.indexedDB,
         IDBKeyRange: fenetre.IDBKeyRange === undefined ? null : fenetre.IDBKeyRange,
@@ -181,7 +258,9 @@ const Demonstration = (() => {
         Onglets.brancher({ BroadcastChannel: fenetre.BroadcastChannel, document: fenetre.document });
         etat = Object.freeze({ demarre: true, mode_test: modeTest, ouverture, erreur: null });
         montrerLeBandeau(fenetre, ouverture.bandeau);
-        return etat;
+        /* Une page sans session s'ouvre sur le propriétaire de Maison Ferrand : « Qui regarde » en choisit un autre. */
+        const arrivee = Session.courante().compte === null ? compteDe(COMPTE_D_ARRIVEE) : null;
+        return arrivee === null ? etat : serveur('connexion.demonstration', { compte: arrivee }).then(() => etat);
       }, (erreur) => {
         etat = Object.freeze({ demarre: true, mode_test: modeTest, ouverture: null, erreur });
         return etat;
@@ -192,8 +271,15 @@ const Demonstration = (() => {
     }
   }
 
+  /** « Réinitialiser » (plan, 1.13) : vide la base et la remet aux données fictives ; l'écran reconnecte ensuite le compte d'arrivée. */
+  function reinitialiser() {
+    return Persistance.reinitialiser().then(() => undefined);
+  }
+
   return Object.freeze({
     comptes,
+    compteDe,
+    reinitialiser,
     demarrer: (fenetre) => {
       if (prete === null) {
         prete = demarrer(fenetre);

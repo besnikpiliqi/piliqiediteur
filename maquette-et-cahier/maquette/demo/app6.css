@@ -330,9 +330,8 @@
 /* classes utilisées par les écrans, sans règle jusqu'ici ; les jetons suivent le mode clair ou sombre */
 .bell{position:relative;overflow:visible}
 .fi-desc{margin:0 0 12px;font-size:14px;line-height:20px;color:var(--tx2)}
-.aut-diff{display:inline-flex;align-items:center;gap:6px;min-height:24px;font-size:12px;line-height:16px;color:var(--tx2)}
-:root[data-theme="dark"] .fi-desc,:root[data-theme="dark"] .aut-diff{color:var(--g300)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .fi-desc,:root:not([data-theme="light"]) .aut-diff{color:var(--g300)}}
+:root[data-theme="dark"] .fi-desc{color:var(--g300)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .fi-desc{color:var(--g300)}}
 /* contraste d'au moins 4,5 : 1 — le « P » du logo et l'initiale de la société (« MA ») en teinte 700, l'entrée active du menu en clair, le chiffre de la pastille de la cloche en sombre */
 .brand .logo,.fi-ten .tav{background:var(--p700)}
 .ni.on,.ni.on .i{color:var(--p700)}

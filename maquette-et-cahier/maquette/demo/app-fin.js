@@ -45,28 +45,6 @@ Object.assign(DOS, {
     feats: { dom: 1, oss: 1, aic: 1, exp: 1, multi: 1 } },
 });
 DOS['0427'].tvaPer = 'M'; DOS['0512'].tvaPer = 'M';
-Object.assign(PER, {
-  nlebrun: { n: 'N. Lebrun', r: 'Propriétaire · SAS Lebrun Mobile', sp: 'soc', d: '0633', ini: 'NL', fn: 'Bonjour', role: 'prop' },
-  shaddad: { n: 'S. Haddad', r: 'Propriétaire · SAS Mobile Express', sp: 'soc', d: '0641', ini: 'SH', fn: 'Bonjour', role: 'prop' },
-  lfontaine: { n: 'L. Fontaine', r: 'Administrateur, tous les établissements · Mobile Express', sp: 'soc', d: '0641', ini: 'LF', fn: 'Bonjour', role: 'admin' },
-  hperrin: { n: 'H. Perrin', r: 'Responsable de l’établissement de Montreuil', sp: 'soc', d: '0641', ini: 'HP', fn: 'Bonjour', role: 'resp', mgs: ['MTR'] },
-  tgirard: { n: 'T. Girard', r: 'Vendeur · établissement de Vincennes', sp: 'soc', d: '0641', ini: 'TG', fn: 'Bonjour', role: 'vend', mgs: ['VIN'] },
-  jmasson: { n: 'J. Masson', r: 'Propriétaire · SARL Troc Multimédia', sp: 'soc', d: '0655', ini: 'JM', fn: 'Bonjour', role: 'prop' },
-  cferrand: { n: 'C. Ferrand', r: 'Propriétaire · SAS Maison Ferrand', sp: 'soc', d: '0702', ini: 'CF', fn: 'Bonjour', role: 'prop' },
-  lferrand: { n: 'L. Ferrand', r: 'Administrateur, une partie des établissements (Fort-de-France)', sp: 'soc', d: '0702', ini: 'LF', fn: 'Bonjour', role: 'adminp', mgs: ['FDF'] },
-  mjoseph: { n: 'M. Joseph', r: 'Responsable de l’établissement des Halles (Lyon)', sp: 'soc', d: '0702', ini: 'MJ', fn: 'Bonjour', role: 'resp', mgs: ['LYO'] },
-});
-/* rôles côté société (les mêmes que dans Piliqi) */
-const CROLE = {
-  prop: { lab: 'Propriétaire', fin: 1, tva: 1, cab: 1, accord: 1, chg: 'all', stock: 'all' },
-  admin: { lab: 'Administrateur, tous les établissements', fin: 1, tva: 1, cab: 1, accord: 0, chg: 'all', stock: 'all' },
-  adminp: { lab: 'Administrateur, une partie des établissements', fin: 0, tva: 0, cab: 0, accord: 0, chg: 'etab', stock: 'etab' },
-  resp: { lab: 'Responsable d’un établissement', fin: 0, tva: 0, cab: 0, accord: 0, chg: 'etab', stock: 'etab' },
-  vend: { lab: 'Vendeur', fin: 0, tva: 0, cab: 0, accord: 0, chg: 'own', stock: 0 },
-};
-function scope() { const p = PER[S.per] || {}; return Object.assign({ role: p.role || 'prop', mgs: p.mgs || null, d: p.d }, CROLE[p.role || 'prop']); }
-const isSoc = () => (PER[S.per] || {}).sp === 'soc';
-
 /* ------------------------------------------------------------------ périodes de TVA */
 function perMonths(p) { if (/-T\d$/.test(p)) { const q = +p.slice(-1), y = p.slice(0, 4); return [1, 2, 3].map(i => y + '-' + String(3 * q - 3 + i).padStart(2, '0')); } return [p]; }
 function curPer(d) { const D = DOS[d]; return D && D.tvaPer === 'T' ? '2027-T4' : '2027-11'; }

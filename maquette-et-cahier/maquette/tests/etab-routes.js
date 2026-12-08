@@ -12,7 +12,7 @@ const { chromium } = require('playwright');
   for (const [per, d, g] of P) {
     for (const t of T) {
       cur = per + '/' + g + '/' + t;
-      const res = await page.evaluate(([per, g, t]) => { S.per = per; S.route[per] = { v: 'm', g, t }; S.tourOpen = false; closeModal(); render(); const m = document.querySelector('main'); return { txt: m.innerText, h1: (m.querySelector('h1') || {}).textContent, side: document.querySelector('aside, .side, nav') ? 1 : 0, rows: [...m.querySelectorAll('[data-a="go"][data-r]')].map(x => x.dataset.r).filter(r => /"x":/.test(r)).slice(0, 2) }; }, [per, g, t]);
+      const res = await page.evaluate(async ([per, g, t]) => { await Pont.regarder(per); S.route[per] = { v: 'm', g, t }; S.tourOpen = false; closeModal(); render(); const m = document.querySelector('main'); return { txt: m.innerText, h1: (m.querySelector('h1') || {}).textContent, side: document.querySelector('aside, .side, nav') ? 1 : 0, rows: [...m.querySelectorAll('[data-a="go"][data-r]')].map(x => x.dataset.r).filter(r => /"x":/.test(r)).slice(0, 2) }; }, [per, g, t]);
       n++;
       if (/undefined|NaN|\[object Object\]|Écran indisponible|Infinity/.test(res.txt)) errs.push(cur + ' texte suspect : ' + (res.txt.match(/.{0,60}(undefined|NaN|\[object Object\]|Écran indisponible|Infinity).{0,60}/) || [''])[0]);
       if (res.h1 === 'Accès refusé') (refus[per] = refus[per] || []).push(t);
@@ -27,7 +27,7 @@ const { chromium } = require('playwright');
   // formulaires de création et d'édition
   for (const [t, o] of [['devis', { x: 'new' }], ['factures', { x: 'new' }], ['avoirs', { x: 'new' }], ['paiements', { x: 'new' }], ['produits', { x: 'new' }], ['services', { x: 'new' }], ['fournisseurs', { x: 'new' }], ['achats', { x: 'new' }], ['produits', { x: 'p0', e: 1 }], ['clients', { x: 'cl0', e: 1 }], ['fournisseurs', { x: 'fo0', e: 1 }]]) {
     cur = 'hperrin form ' + t + JSON.stringify(o);
-    const tx = await page.evaluate(([t, o]) => { S.per = 'hperrin'; S.route.hperrin = Object.assign({ v: 'm', g: 'MTR', t }, o); render(); return document.querySelector('main').innerText; }, [t, o]); n++;
+    const tx = await page.evaluate(async ([t, o]) => { await Pont.regarder('hperrin'); S.route.hperrin = Object.assign({ v: 'm', g: 'MTR', t }, o); render(); return document.querySelector('main').innerText; }, [t, o]); n++;
     if (/undefined|NaN|\[object Object\]|Infinity/.test(tx)) errs.push(cur + ' texte suspect : ' + (tx.match(/.{0,60}(undefined|NaN|\[object Object\]|Infinity).{0,60}/) || [''])[0]);
   }
   console.log(n + ' écrans ouverts');

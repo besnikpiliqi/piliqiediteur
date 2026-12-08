@@ -8,10 +8,10 @@ const { chromium } = require('playwright');
   const W = ms => page.waitForTimeout(ms || 150), ev = (fn, a) => page.evaluate(fn, a);
   let ok = 0; const ko = []; const t = (n, v) => { if (v) ok++; else ko.push(n); };
   const click = async sel => { const el = await page.$(sel); if (!el) throw new Error('absent : ' + sel); await el.click(); await W(); };
-  const info = await ev(() => ({ etabs: ETABS['0641'].map(m => m[0]), resp: Object.keys(PER).filter(k => PER[k].d === '0641') }));
+  const info = await ev(() => ({ etabs: ETABS['0641'].map(m => m[0]), resp: Object.keys(AUTEURS).filter(k => personne(k).d === '0641') }));
   console.log(JSON.stringify(info));
   const g = info.etabs[0];
-  await ev(([g]) => { S.per = 'shaddad'; S.tourOpen = false; closeModal(); S.route.shaddad = { v: 'm', g, t: 'devis', x: 'new' }; render(); }, [g]); await W(300);
+  await ev(async ([g]) => { await Pont.regarder('shaddad'); S.tourOpen = false; closeModal(); S.route.shaddad = { v: 'm', g, t: 'devis', x: 'new' }; render(); }, [g]); await W(300);
   let p = await ev(() => { const m = document.querySelector('main'); return { h1: m.querySelector('h1').textContent, secs: [...m.querySelectorAll('.fi-sec h3')].map(x => x.textContent), btns: [...m.querySelectorAll('.pg-btns button')].map(x => x.textContent.trim()), acts: [...m.querySelectorAll('.pv-acts button')].map(x => x.textContent.trim()), scan: !!m.querySelector('input[data-scan]'), txt: m.innerText }; });
   t('titre Créer Devis', p.h1 === 'Créer Devis'); t('sections Devis, Lignes', p.secs.join('|') === 'Devis|Lignes'); t('boutons', p.btns.join('|') === 'Créer|Créer & Ajouter un autre|Annuler');
   t('deux boutons d’ajout', p.acts.join('|') === 'Ajouter un produit|Ajouter un service'); t('douchette', p.scan); t('Totaux', /Total HT 0,00 € · TVA 0,00 € · Total TTC 0,00 €/.test(p.txt));
@@ -100,16 +100,16 @@ const { chromium } = require('playwright');
   p = await ev(() => ({ n: ctxEtab().M.devis.length, r: JSON.stringify(route()), last: ctxEtab().M.devis.slice(-1)[0] }));
   t('devis créé', p.n === avant + 1); t('retour à la liste', !/"x":"new"/.test(p.r)); t('devis brouillon sans numéro', p.last.st === 'brouillon' && p.last.num === null);
   // facture : responsable de l’établissement
-  const resp = 'hperrin', gr = await ev(() => { S.per = 'hperrin'; return scope().mgs[0]; });
+  const resp = 'hperrin', gr = await ev(async () => { await Pont.regarder('hperrin'); return perimetre().mgs[0]; });
   console.log('responsable : ' + resp);
   if (resp) {
-    await ev(([per, g]) => { S.per = per; closeModal(); S.route[per] = { v: 'm', g, t: 'factures', x: 'new' }; render(); }, [resp, gr]); await W(300);
+    await ev(async ([per, g]) => { await Pont.regarder(per); closeModal(); S.route[per] = { v: 'm', g, t: 'factures', x: 'new' }; render(); }, [resp, gr]); await W(300);
     await page.screenshot({ path: out + '/pv-facture.png', fullPage: true });
     p = await ev(() => ({ h1: document.querySelector('main h1').textContent, ech: /Fixée à l’émission : date d’émission \+ \d+ jours?/.test(document.querySelector('main').innerText) }));
     t('Créer Facture', p.h1 === 'Créer Facture'); t('échéance annoncée', p.ech);
   }
   // mobile
-  await page.setViewportSize({ width: 390, height: 844 }); await ev(([g]) => { S.per = 'shaddad'; closeModal(); S.route.shaddad = { v: 'm', g, t: 'devis', x: 'new' }; render(); }, [g]); await W(300);
+  await page.setViewportSize({ width: 390, height: 844 }); await ev(async ([g]) => { await Pont.regarder('shaddad'); closeModal(); S.route.shaddad = { v: 'm', g, t: 'devis', x: 'new' }; render(); }, [g]); await W(300);
   t('mobile sans débordement', await ev(() => document.documentElement.scrollWidth <= innerWidth + 1));
   await page.screenshot({ path: out + '/pv-mobile.png', fullPage: true });
   console.log('formulaire de vente : ' + ok + ' OK, ' + ko.length + ' échecs' + (ko.length ? '\n - ' + ko.join('\n - ') : ''));

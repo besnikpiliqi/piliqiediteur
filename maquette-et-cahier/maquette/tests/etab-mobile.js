@@ -8,7 +8,7 @@ const { chromium } = require('playwright');
   const X = [['factures', 'f5'], ['clotures', 'z2027-11-30'], ['registre', 'r40'], ['devis', 'dv1'], ['achats', 'ac0'], ['produits', 'p0'], ['ereporting', 'er2027-11-30'], ['devis', 'new'], ['factures', 'new'], ['avoirs', 'new'], ['achats', 'new']];
   let deb = 0;
   for (const r of T.map(t => ({ v: 'm', g: 'MTR', t })).concat(X.map(([t, x]) => ({ v: 'm', g: 'MTR', t, x })))) {
-    const w = await page.evaluate(r => { S.per = 'hperrin'; S.route.hperrin = r; S.tourOpen = false; closeModal(); render(); if (r.t === 'caisse' && A.caadd) { A.caadd({ k: 'p2' }); A.caadd({ k: 's1' }); } return document.documentElement.scrollWidth; }, r);
+    const w = await page.evaluate(async r => { await Pont.regarder('hperrin'); S.route.hperrin = r; S.tourOpen = false; closeModal(); render(); if (r.t === 'caisse' && A.caadd) { A.caadd({ k: 'p2' }); A.caadd({ k: 's1' }); } return document.documentElement.scrollWidth; }, r);
     if (w > 390) { deb++; console.log(JSON.stringify(r), 'DÉBORDE ' + w); }
     const mw = await page.evaluate(() => document.querySelector('main').getBoundingClientRect().width); if (mw < 380) { deb++; console.log(JSON.stringify(r), 'colonne étroite ' + mw); }
   }

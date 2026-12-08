@@ -32,22 +32,16 @@ Object.assign(INV_NAT, {
   '0655': [['707500', 'Accessoires et pièces', 20], ['706800', 'Commissions de dépôt-vente', 20]],
   '0702': [['707010', 'Épicerie fine · Lyon', 5.5, 'LYO'], ['707020', 'Vins et spiritueux · Lyon', 20, 'LYO'], ['706210', 'Ateliers et dégustations · Lyon', 20, 'LYO'], ['707010', 'Épicerie fine · Fort-de-France', 2.1, 'FDF'], ['707020', 'Rhums et spiritueux · Fort-de-France', 8.5, 'FDF'], ['707010', 'Envoi vers La Réunion ou la métropole (exportation, preuve de sortie à garder)', 0, 'FDF']],
 });
-const WHOG = [
-  ['Cabinet Exemple · espace du cabinet', ['claire', 'paul', 'ines', 'sarah', 'marc']],
-  ['SAS Atelier Morel · menuiserie', ['jmorel']], ['SARL Hôtel des Tilleuls · hôtel-restaurant', ['srenaud']], ['Dr A. K. · médecin', ['drak']],
-  ['SAS Lebrun Mobile · téléphonie, Lyon', ['nlebrun']], ['SAS Mobile Express · 3 boutiques de téléphonie', ['shaddad', 'lfontaine', 'hperrin', 'tgirard']],
-  ['SARL Troc Multimédia · occasion et dépôt-vente', ['jmasson']], ['SAS Maison Ferrand · épicerie fine, Lyon et Martinique', ['cferrand', 'lferrand', 'mjoseph']],
-];
 const sub = o => { const r = Object.assign({}, route(), o); Object.keys(r).forEach(k => { if (r[k] == null || r[k] === '') delete r[k]; }); return r; };
 const rateL = r => r ? String(r).replace('.', ',') + ' %' : 'Sans TVA';
 const ng = (t, x = '') => `<div class="ng">${t}${x}</div>`;
 function socLock(tx) { return `<div class="lockbox">${ic('lock', 22)}<div><b>Réservé à d’autres rôles</b><p>${tx || 'Votre rôle dans la société ne donne pas accès à cet écran.'} Les rôles se règlent dans « La société › Comptes et rôles ».</p></div></div>`; }
 
 /* ------------------------------------------------------------------ coque */
-function home(per) { const p = PER[per]; if (p.sp === 'soc') return { v: 'acc' }; if (per === 'sarah') return { v: 'dos', d: '0427', t: 'paie' }; if (per === 'marc') return { v: 'jur' }; return { v: 'home' }; }
+function home(per) { const p = personne(per); if (p.sp === 'soc') return { v: 'acc' }; if (per === 'sarah') return { v: 'dos', d: '0427', t: 'paie' }; if (per === 'marc') return { v: 'jur' }; return { v: 'home' }; }
 function render() {
   regNew();
-  const p = PER[S.per];
+  const p = qui();
   document.body.dataset.sp = p.sp;
   const r = route(), rk = JSON.stringify([S.per, r]), same = rk === lastRK, y = window.scrollY;
   lastRK = rk; markSeen(r);
@@ -61,18 +55,16 @@ function render() {
   if (same) window.scrollTo(0, y); else window.scrollTo(0, 0);
   save();
 }
-function whoOptions() { return WHOG.map(([lab, ks]) => `<optgroup label="${esc(lab)}">${ks.map(k => `<option value="${k}"${k === S.per ? ' selected' : ''}>${esc(PER[k].n + ' · ' + PER[k].r)}</option>`).join('')}</optgroup>`).join(''); }
 function band() {
   const { done, total } = tourProgress();
   return `<div class="band"><span class="bdot"></span><b class="hide-s">Démonstration</b><span class="bt hide-s">${fdl(TODAY)}, ${clock()} · données fictives</span>
-  <label class="qr"><span>Qui regarde</span><select data-c="whosel" aria-label="Qui regarde l’écran">${whoOptions()}</select></label><span class="sp"></span>
-  <button class="bb rv hide-s" data-a="go" data-r="${esc(JSON.stringify(PER[S.per].sp === 'cab' ? { v: 'params' } : { v: 'soc', t: 'id' }))}" title="Règles fiscales et sociales tenues à jour automatiquement">${ic('shield', 15)}<span>Règles à jour · ${RULES_V}</span></button>
+  <button class="bb qr" data-a="who" aria-haspopup="true"><span class="hide-s">Qui regarde</span><b>${esc(qui().n)}</b>${ic('down', 14)}</button><span class="sp"></span>
+  <button class="bb rv hide-s" data-a="go" data-r="${esc(JSON.stringify(qui().sp === 'cab' ? { v: 'params' } : { v: 'soc', t: 'id' }))}" title="Règles fiscales et sociales tenues à jour automatiquement">${ic('shield', 15)}<span>Règles à jour · ${RULES_V}</span></button>
   <button class="bb" data-a="tour">${ic('play', 16)}<span class="hide-s">Parcours guidé</span><span class="pill">${done}/${total}</span></button>
   <button class="bb" data-a="reset" aria-label="Réinitialiser la démonstration">${ic('refresh', 16)}<span class="hide-s">Réinitialiser</span></button></div>`;
 }
-CH.whosel = ecrit('transition.per', el => A.as({ p: el.value }));
 function topbar() {
-  const p = PER[S.per], n = unread().length, soc = p.sp === 'soc';
+  const p = qui(), n = unread().length, soc = p.sp === 'soc';
   return `<header class="top">
   <button class="ib ham" data-a="nav" aria-label="Ouvrir le menu">${ic('menu')}</button>
   <div class="brand"><span class="logo" aria-hidden="true">P</span><span class="bn">PILIQI</span><span class="bctx">${soc ? 'Espace de la société · <b>' + esc(DOS[p.d].nom) + '</b>' : 'Espace du cabinet · <b>Cabinet Exemple</b>'}</span></div>
@@ -83,17 +75,13 @@ function topbar() {
   <button class="who" data-a="who" aria-label="Changer de personne">${av(S.per)}<span class="who-t"><b>${esc(p.n)}</b><small>${esc(p.r)}</small></span>${ic('down', 14)}</button>
   </header>`;
 }
-A.who = affichage((ds, el) => {
-  const g = ks => ks.map(k => `<button class="pi${k === S.per ? ' on' : ''}" data-a="as" data-p="${k}">${av(k)}<span><b>${esc(PER[k].n)}</b><small>${esc(PER[k].r)}</small></span>${k === S.per ? ic('check', 16) : ''}</button>`).join('');
-  openPop(`<div class="pop-h">Qui regarde ?</div>${WHOG.map(([lab, ks]) => `<div class="pop-g">${esc(lab)}</div>${g(ks)}`).join('')}`, el, 'wide scroll');
-});
 function myNotifs() {
-  const p = PER[S.per];
+  const p = qui();
   return S.nt.filter(n => {
     if (n.to === 'per:' + S.per) return true;
     if (p.sp === 'soc') {
       if (n.to !== 'soc:' + p.d) return false;
-      const sc = scope(); if (sc.cab) return true;
+      const sc = perimetre(); if (sc.cab) return true;
       return !!(n.r && n.r.v === 'fin' && ['charges', 'stock'].includes(n.r.t) && (sc.chg === 'all' || (n.mg && (sc.mgs || []).includes(n.mg))));
     }
     if (!n.to.startsWith('cab:')) return false;
@@ -103,7 +91,7 @@ function myNotifs() {
     return !!RIGHTS[S.per];
   });
 }
-function sidebar(r) { return PER[S.per].sp === 'cab' ? sideCab(r) : sideSoc(r); }
+function sidebar(r) { return qui().sp === 'cab' ? sideCab(r) : sideSoc(r); }
 function sideCab(r) {
   let h = '';
   if (S.per === 'sarah') {
@@ -130,11 +118,15 @@ function sideCab(r) {
   return h + sideFoot();
 }
 function sideSocProp(r) {
-  const p = PER[S.per], d = p.d, D = DOS[d], L = S.L[d], linked = L.st === 'liee', sc = scope(), bk = D.kind === 'bnc';
+  const p = qui(), d = p.d, D = DOS[d], L = S.L[d], linked = L.st === 'liee', sc = perimetre(), bk = D.kind === 'bnc';
   const todo = S.req.filter(q => q.d === d && q.st === 'open').length;
-  const unreadMsg = S.msg.filter(m => m.d === d && PER[m.by] && PER[m.by].sp === 'cab' && !(S.rd['msg:' + S.per] || []).includes(m.id)).length;
+  const unreadMsg = S.msg.filter(m => m.d === d && personne(m.by) && personne(m.by).sp === 'cab' && !(S.rd['msg:' + S.per] || []).includes(m.id)).length;
   const chg = chScope(d, chargesOf(d), 'soc'), nch = chg.filter(x => x.st === 'renv' || (x.st === 'sc' && x.p && (x.p.by === p.n || sc.chg === 'all'))).length;
   let h = navItem('Tableau de bord', 'home', { v: 'acc' }, r);
+  if (['prop', 'admin', 'adminp'].includes(p.role)) {
+    h += ng('La société') + fiNav('Comptes', 'users', { v: 'soc', t: 'roles' }, r) + fiNav('Établissements', 'store', { v: 'soc', t: 'etabs' }, r);
+    if (p.role === 'prop') h += fiNav('Journal d’audit', 'clipboard', { v: 'soc', t: 'audit' }, r);
+  }
   h += ng('Finances');
   if (D.kind === 'is') h += navItem('Charges', 'receipt', { v: 'fin', t: 'charges' }, r, nch);
   if (D.kind === 'is' && sc.tva) h += navItem('TVA', 'scale', { v: 'fin', t: 'tva' }, r, ((S.tva[d] || {})[curPer(d)] || {}).st === 'sent' && sc.accord ? 1 : 0);
@@ -172,10 +164,10 @@ function sideSocProp(r) {
   return h + sideFoot();
 }
 function sideFoot() {
-  const p = PER[S.per];
+  const p = qui();
   if (p.sp === 'cab') return `<div class="sfoot">Espace du cabinet. Le sélecteur « Qui regarde », en haut, fait passer côté société : chaque action apparaît aussitôt de l’autre côté.</div>`;
-  const sc = scope();
-  return `<div class="sfoot"><b>${esc(CROLE[sc.role].lab)}</b>${sc.mgs ? ' · ' + sc.mgs.map(g => esc(etabLab(p.d, g))).join(', ') : ''}<br>${sc.cab ? '« Mon cabinet » réunit tout le travail du cabinet, banque comprise. « Le dossier vu par le cabinet » montre les mêmes écrans que votre comptable, en lecture.' : 'Vous voyez les écrans de votre périmètre. Le cabinet ne peut jamais toucher à la vente, à la caisse, aux comptes ni aux réglages de la société.'}</div>`;
+  const sc = perimetre();
+  return `<div class="sfoot"><b>${esc(DROITS_HERITES[sc.role].lab)}</b>${sc.mgs ? ' · ' + sc.mgs.map(g => esc(etabLab(p.d, g))).join(', ') : ''}<br>${sc.cab ? '« Mon cabinet » réunit tout le travail du cabinet, banque comprise. « Le dossier vu par le cabinet » montre les mêmes écrans que votre comptable, en lecture.' : 'Vous voyez les écrans de votre périmètre. Le cabinet ne peut jamais toucher à la vente, à la caisse, aux comptes ni aux réglages de la société.'}</div>`;
 }
 function viewCab(r) {
   switch (r.v) {
@@ -267,7 +259,7 @@ function mirTabs(d) {
   return T;
 }
 function mirView(d, r) {
-  const sc = scope();
+  const sc = perimetre();
   if (!sc.cab) return socLock('Le dossier tenu par le cabinet est réservé au propriétaire et aux administrateurs de toute la société.');
   if (S.L[d].st !== 'liee') return mcHead('Le dossier vu par le cabinet', 'Disponible dès que votre espace est relié au cabinet.') + mcNotLinked(d);
   const tabs = mirTabs(d); let t = r.t || 'syn';
@@ -283,7 +275,7 @@ function mirView(d, r) {
     <div class="crumb"><span>Mon cabinet</span><span aria-hidden="true">›</span><span>Le dossier vu par le cabinet</span></div>
     <div class="dtop"><span class="dcode c-${D.color}">${d}</span><div class="dtt"><h1>${esc(D.nom)}</h1><p class="sub">Les écrans de votre comptable, à l’identique. Vous lisez tout ; vous agissez seulement là où le cabinet attend une réponse.</p></div>
     <div class="pha">${btn(ic('chat', 16) + '<span>Poser une question sur cet écran</span>', 'mirask', { t }, 'p')}</div></div>
-    <div class="mirbar">${ic('eye', 15)}<span><b>Lecture seule</b> · même dossier, mêmes chiffres, au même instant que ${esc(PER[D.team.cm].n)} et ${esc(PER[D.team.col].n)}.</span></div>
+    <div class="mirbar">${ic('eye', 15)}<span><b>Lecture seule</b> · même dossier, mêmes chiffres, au même instant que ${esc(personne(D.team.cm).n)} et ${esc(personne(D.team.col).n)}.</span></div>
     <nav class="tabs" aria-label="Onglets du dossier">${tabs.map(x => `<button class="tab${x.k === t ? ' on' : ''}" data-a="go" data-r="${esc(JSON.stringify({ v: 'mir', t: x.k }))}"${x.k === t ? ' aria-current="page"' : ''}>${x.l}${x.n ? `<span class="tn${x.bad ? ' bad' : ''}">${x.n}</span>` : ''}</button>`).join('')}</nav>
   </div><div class="tabp mir">${inner}</div>`;
 }
@@ -291,22 +283,22 @@ const TABN = { syn: 'Synthèse', fiche: 'Fiche du dossier', pieces: 'Pièces', c
 A.mirask = affichage(ds => askModal('Écran « ' + (TABN[ds.t] || 'Synthèse') + ' » du dossier', ''));
 A.ask = affichage(ds => askModal(ds.ctx || 'Votre dossier', ds.tx || ''));
 function askModal(ctx, tx) {
-  const d = PER[S.per].d, D = DOS[d];
-  openModal('Poser une question au cabinet', `<form data-f="ask" id="f-ask"><input type="hidden" name="ctx" value="${esc(ctx)}"><p class="muted small">${ic('info', 14)} À propos de : <b>${esc(ctx)}</b> · la question arrive chez ${esc(PER[D.team.cm].n)} et ${esc(PER[D.team.col].n)}, dans la messagerie du dossier.</p>
+  const d = qui().d, D = DOS[d];
+  openModal('Poser une question au cabinet', `<form data-f="ask" id="f-ask"><input type="hidden" name="ctx" value="${esc(ctx)}"><p class="muted small">${ic('info', 14)} À propos de : <b>${esc(ctx)}</b> · la question arrive chez ${esc(personne(D.team.cm).n)} et ${esc(personne(D.team.col).n)}, dans la messagerie du dossier.</p>
     <label class="fl"><span>Votre question</span><textarea name="tx" rows="4" required>${esc(tx)}</textarea></label></form>`,
     btn('Annuler', 'mclose', {}, 'q') + `<button class="b p" type="submit" form="f-ask">${ic('send', 16)}Envoyer</button>`);
 }
 F.ask = ecrit('transition.msg', f => {
-  const d = PER[S.per].d, tx = (f.get('tx') || '').trim(); if (!tx) return;
+  const d = qui().d, tx = (f.get('tx') || '').trim(); if (!tx) return;
   const full = '[' + f.get('ctx') + '] ' + tx;
   S.msg.push({ id: uid('m'), d, by: S.per, at: stamp(), tx: full });
-  notify('cab:' + d, PER[S.per].n + ' pose une question : « ' + (full.length > 80 ? full.slice(0, 80) + '…' : full) + ' »', { v: 'dos', d, t: 'echanges' });
+  notify('cab:' + d, qui().n + ' pose une question : « ' + (full.length > 80 ? full.slice(0, 80) + '…' : full) + ' »', { v: 'dos', d, t: 'echanges' });
   logA(d, 'a posé une question au cabinet (' + f.get('ctx') + ')'); tick(1); closeModal(); toast('Question envoyée : le cabinet la retrouve dans le dossier', 'ok'); render();
 });
 
 /* ------------------------------------------------------------------ routeur de la société */
 function viewSocProp(r) {
-  const d = PER[S.per].d, sc = scope(), D = DOS[d];
+  const d = qui().d, sc = perimetre(), D = DOS[d];
   switch (r.v) {
     case 'acc': return socDash(d, r);
     case 'fin': return finView(d, r);
@@ -329,7 +321,7 @@ function mcView(d, r) {
 }
 function mcBank(d, r) { return `<div class="eyebrow">${ic('brief', 14)} Mon cabinet · Cabinet Exemple</div>` + socBanque(d, r); }
 function finView(d, r) {
-  const sc = scope(), D = DOS[d];
+  const sc = perimetre(), D = DOS[d];
   switch (r.t) {
     case 'charges': return D.kind === 'is' ? pgCharges(d, r, 'soc') : socLock();
     case 'tva': return sc.tva ? pgTva(d, r, 'soc') : socLock('La TVA est réservée au propriétaire et aux administrateurs de toute la société.');
@@ -355,7 +347,7 @@ function salesBy(d, from, to, mg) {
 function socDash(d, r) {
   const D = DOS[d];
   if (!D.shop) return socAcc(d);
-  const p = PER[S.per], sc = scope(), etabs = (ETABS[d] || []).filter(m => !sc.mgs || sc.mgs.includes(m[0]));
+  const p = qui(), sc = perimetre(), etabs = (ETABS[d] || []).filter(m => !sc.mgs || sc.mgs.includes(m[0]));
   let h = pageHead('Tableau de bord', fdl(TODAY) + ' · ' + esc(D.nom) + (sc.mgs ? ' · ' + sc.mgs.map(g => esc(etabLab(d, g))).join(', ') : ''));
   const chg = chScope(d, chargesOf(d), 'soc'), me = p.n;
   const mine = chg.filter(x => x.st !== 'ok' && x.p && x.p.by === me);
@@ -402,7 +394,7 @@ function caSeries(d) {
 
 /* ------------------------------------------------------------------ ventes et caisses (boutiques) */
 function socVentesShop(d, r) {
-  const D = DOS[d], sc = scope(), etabs = (ETABS[d] || [['', D.court]]).filter(m => !sc.mgs || sc.mgs.includes(m[0]));
+  const D = DOS[d], sc = perimetre(), etabs = (ETABS[d] || [['', D.court]]).filter(m => !sc.mgs || sc.mgs.includes(m[0]));
   const m = r.m || '2027-11', from = m + '-01', to = m + '-31';
   const acc = {}, by = (a, g, v) => { const o = acc[a] || (acc[a] = {}); o[g] = (o[g] || 0) + v; };
   for (const e of S.E) {
@@ -429,22 +421,9 @@ function socVentesShop(d, r) {
 
 /* ------------------------------------------------------------------ pages « La société » */
 function socAdmin(d, r) {
-  const D = DOS[d], sc = scope(), t = r.t || 'id';
-  if (t === 'etabs' && D.shop) {
-    const etabs = (ETABS[d] || []).filter(m => !sc.mgs || sc.mgs.includes(m[0]));
-    const team = g => Object.keys(PER).filter(k => PER[k].d === d && (!PER[k].mgs || PER[k].mgs.includes(g)));
-    return pageHead(etabs.length > 1 ? 'Établissements' : 'Établissement', 'Les points de vente de la société, leurs caisses et leur équipe.') + etabs.map(m => card(esc(m[1]), `<ul class="kv"><li><span>Ville</span><span>${esc(m[2] || m[1])}</span></li><li><span>Caisse</span><span>Logiciel de caisse certifié · Z transmis chaque soir</span></li><li><span>TVA</span><span>${m[0] === 'FDF' ? 'Taux des DOM : 8,5 % et 2,1 %' : 'Taux de métropole'}</span></li></ul><div class="who-l">${team(m[0]).map(k => `<span class="who2">${av(k, 'sm')}<span><b>${esc(PER[k].n)}</b><small class="blk muted">${esc(CROLE[PER[k].role || 'prop'].lab)}</small></span></span>`).join('')}</div>`)).join('');
-  }
-  if (t === 'roles' && (sc.role === 'prop' || sc.role === 'admin')) {
-    const ppl = Object.keys(PER).filter(k => PER[k].d === d);
-    const yes = b => b ? chip('Oui', 'ok s') : chip('Non', 's');
-    return pageHead('Comptes et rôles', 'Qui voit quoi dans l’espace de la société. Le cabinet lié n’est pas un utilisateur de la société : il voit ce que vous partagez.') +
-      card('Les personnes de la société', table([{ h: 'Personne', k: k => `<span class="who2">${av(k, 'sm')}<span><b>${esc(PER[k].n)}</b><small class="blk muted">${esc(PER[k].r)}</small></span></span>` },
-        { h: 'Rôle', k: k => esc(CROLE[PER[k].role || 'prop'].lab) }, { h: 'Établissements', k: k => PER[k].mgs ? PER[k].mgs.map(g => esc(etabLab(d, g))).join(', ') : 'Tous' },
-        { h: 'Charges', k: k => ({ all: 'Toutes', etab: 'De ses établissements', own: 'Ses dépôts' })[CROLE[PER[k].role || 'prop'].chg] }, { h: 'TVA', k: k => yes(CROLE[PER[k].role || 'prop'].tva) },
-        { h: 'Mon cabinet', k: k => yes(CROLE[PER[k].role || 'prop'].cab) }, { h: 'Accord sur la TVA', k: k => yes(CROLE[PER[k].role || 'prop'].accord) }], ppl)) +
-      (S.L[d].st !== 'liee' ? card('Le cabinet', `<p>Aucun cabinet n’est encore relié à votre espace Piliqi.</p>`) : card('Le cabinet lié', `<div class="who2">${av('paul')}<span><b>Cabinet Exemple</b><small class="blk muted">Relié depuis le ${fd(S.L[d].since || '2027-01-01')} · expert-comptable : Claire D.</small></span></div>` + callout('info', 'Ce que le cabinet ne peut jamais faire', 'Il ne voit ni vos clients, ni vos fournisseurs, ni vos produits ; jamais la vente, l’encaissement, la caisse, les comptes ni les réglages de la société. Il prépare, il valide les charges et les déclarations, il vous pose des questions : c’est tout.')));
-  }
+  const D = DOS[d], sc = perimetre(), t = r.t || 'id';
+  /* Comptes et Établissements sont les écrans du module 1 (ecranDuModule1), réservés à qui administre la société. */
+  if (t === 'etabs' || t === 'roles') return socLock('Les comptes et les établissements de la société sont réservés au propriétaire et à ses administrateurs.');
   if (t === 'audit' && (sc.role === 'prop' || sc.role === 'admin')) return pageHead('Journal d’audit', 'Toutes les actions sur la société et son dossier comptable, y compris celles du cabinet.') + card('Dernières actions', logList(S.log.filter(x => x.d === d).slice(0, 40)) + clair('Une charge validée n’est jamais supprimée : une correction ajoute une ligne, avec son motif.'));
   const cr = S.cred[d];
   return pageHead('Identité et paramètres fiscaux', 'Les informations de la société, utilisées par Piliqi et par le cabinet.') + grid('g2',
@@ -512,10 +491,10 @@ function mcDecl(d) {
 A.tvaok = ecrit('transition.req', ds => {
   const q = S.req.find(x => x.id === ds.id); if (!q) return;
   const d = q.d, T = S.tva[d][q.ym];
-  if (!scope().accord) return toast('L’accord sur la TVA est donné par le propriétaire de la société.', 'warn');
+  if (!perimetre().accord) return toast('L’accord sur la TVA est donné par le propriétaire de la société.', 'warn');
   if (!T || T.st !== 'sent') { toast('Le cabinet a modifié cette déclaration : elle vous sera renvoyée.', 'warn'); return render(); }
   T.st = 'okc'; T.okAt = stamp(); T.okBy = S.per; q.st = 'done'; q.ans = { by: S.per, at: stamp(), tx: 'Accord donné pour ' + eur(T.snap.L32) + '.' };
-  notify('cab:' + d, PER[S.per].n + ' a donné son accord sur la TVA ' + perNom(d) + ' (' + eur(T.snap.L32) + ') : à télétransmettre', { v: 'dos', d, t: 'tva' }, 'tva');
+  notify('cab:' + d, qui().n + ' a donné son accord sur la TVA ' + perNom(d) + ' (' + eur(T.snap.L32) + ') : à télétransmettre', { v: 'dos', d, t: 'tva' }, 'tva');
   logA(d, 'a donné son accord sur la TVA ' + perNom(d) + ' (' + eur(T.snap.L32) + ')'); tick(1); toast('Accord transmis : le cabinet télétransmet votre déclaration', 'ok'); render();
 });
 
@@ -579,14 +558,14 @@ A.reset = affichage(() => {
 /* ------------------------------------------------------------------ recherche */
 function paletteItems() {
   const it = [];
-  Object.keys(PER).forEach(k => it.push({ l: 'Qui regarde : ' + PER[k].n, s: PER[k].r, run: () => A.as({ p: k }) }));
-  if (PER[S.per].sp === 'cab') {
+  it.push({ l: 'Qui regarde : choisir un compte', s: 'Voir PILIQI comme une autre personne', run: () => { const b = document.querySelector('[data-a="who"]'); if (b) b.click(); } });
+  if (qui().sp === 'cab') {
     DLIST.filter(dosVisible).forEach(d => dosTabs(d).forEach(t => it.push({ l: DOS[d].court + ' › ' + t.l, s: 'Dossier ' + d + ' · ' + DOS[d].nom, run: () => go({ v: 'dos', d, t: t.k }) })));
     NLIST().filter(dosVisible).forEach(d => [['onb', 'Mise en place'], ['fiche', 'Fiche du dossier'], ['mission', 'Lettre de mission']].forEach(([t, l]) => it.push({ l: DOS[d].court + ' › ' + l, s: 'Dossier ' + d + ' · ' + DOS[d].nom, run: () => go({ v: 'dos', d, t }) })));
     if (can('invite', 1)) it.push({ l: 'Nouveau client', s: 'Créer un dossier de tout type', run: () => A.newcli() });
     [['home', 'Tableau de bord'], ['queue', 'À traiter'], ['ech', 'Échéancier'], ['msgs', 'Messagerie'], ['team', 'Collaborateurs et droits'], ['params', 'Veille et mises à jour'], ['audit', 'Journal d’audit']].forEach(([v, l]) => it.push({ l, s: 'Cabinet', run: () => go({ v }) }));
   } else {
-    const d = PER[S.per].d, D = DOS[d], sc = scope();
+    const d = qui().d, D = DOS[d], sc = perimetre();
     it.push({ l: 'Tableau de bord', s: D.nom, run: () => go({ v: 'acc' }) });
     [['charges', 'Charges', D.kind === 'is'], ['tva', 'TVA', sc.tva && D.kind === 'is'], ['stock', 'Stock et occasions', sc.stock && (SEED.REG[d] || []).length], ['treso', 'Trésorerie', sc.fin], ['impots', 'Impôts et taxes', sc.fin], ['remu', 'Rémunérations', sc.fin], ['assoc', 'Associés et dividendes', sc.fin]]
       .forEach(([t, l, ok]) => { if (ok) it.push({ l, s: 'Finances · ' + D.nom, run: () => go({ v: 'fin', t }) }); });

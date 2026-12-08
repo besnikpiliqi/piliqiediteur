@@ -7,7 +7,7 @@ const { chromium } = require('playwright');
   page.on('pageerror', e => errs.push('pageerror: ' + e.message)); page.on('console', m => { if (m.type() === 'error') errs.push('console: ' + m.text()); });
   await page.goto('file://' + file); await page.waitForTimeout(400);
   await page.evaluate(() => { localStorage.clear(); S = initState(); S.tourOpen = false; render(); });
-  const go = (per, r) => page.evaluate(([per, r]) => { S.per = per; S.route[per] = r; S.tourOpen = false; closeModal(); document.querySelectorAll('.toast').forEach(t => t.remove()); render(); }, [per, r]);
+  const go = (per, r) => page.evaluate(async ([per, r]) => { await Pont.regarder(per); S.route[per] = r; S.tourOpen = false; closeModal(); document.querySelectorAll('.toast').forEach(t => t.remove()); render(); }, [per, r]);
   const click = async sel => { const el = await page.$(sel); if (!el) throw new Error('absent : ' + sel); await el.click(); await page.waitForTimeout(120); };
   const submit = () => click('#modal button[type=submit]');
   const toast = () => page.evaluate(() => [...document.querySelectorAll('.toast')].map(t => t.innerText.replace(/\s+/g, ' ')).pop() || '');
@@ -98,7 +98,7 @@ const { chromium } = require('playwright');
   });
 
   await step('collaborateur : ne voit que ses clients', async () => {
-    const [vus, tous] = await page.evaluate(() => { S.per = 'marc'; const a = liensOuverts().slice(); S.per = 'claire'; return [a, liensActifs()]; });
+    const [vus, tous] = await page.evaluate(async () => { await Pont.regarder('marc'); const a = liensOuverts().slice(); await Pont.regarder('claire'); return [a, liensActifs()]; });
     expect(vus.length > 0 && vus.length < tous.length, 'Marc voit ' + vus.length + ' client(s) sur ' + tous.length);
     await go('paul', C('collab'));
     expect(/Accès refusé|403/.test(await main()), 'Paul : Collaborateurs refusé');
@@ -115,7 +115,7 @@ const { chromium } = require('playwright');
     await go('claire', C('collab', { x: 'k1' }));
     await click('[data-a="colsusp"]'); await submit();
     let st = await page.evaluate(() => S.cab.col.find(c => c.id === 'k1').st); expect(st === 'suspendu', 'Paul suspendu');
-    const vus = await page.evaluate(() => { S.per = 'paul'; const a = liensOuverts().length; S.per = 'claire'; return a; });
+    const vus = await page.evaluate(async () => { await Pont.regarder('paul'); const a = liensOuverts().length; await Pont.regarder('claire'); return a; });
     expect(vus === 0, 'Paul suspendu : aucun client');
     await click('[data-a="colreact"]'); await submit();
     st = await page.evaluate(() => S.cab.col.find(c => c.id === 'k1').st); expect(st === 'actif', 'Paul réactivé');
@@ -211,8 +211,9 @@ const { chromium } = require('playwright');
 
   await step('barre du haut : « Qui regarde » change de personne', async () => {
     await go('claire', C('clients'));
-    const opt = await page.evaluate(() => [...document.querySelectorAll('select[data-c="whosel"] option')].map(o => o.value).find(v => v === 'hperrin'));
-    await page.selectOption('select[data-c="whosel"]', opt);
+    await page.click('[data-a="who"]');
+    await page.click('[data-qui-nom="H. Perrin"]');
+    await page.waitForFunction(() => !document.body.dataset.occupe && document.querySelector('.who-t b') && document.querySelector('.who-t b').textContent === 'H. Perrin');
     const per = await page.evaluate(() => S.per); expect(per === 'hperrin', '« Qui regarde » change de personne : ' + per);
   });
 

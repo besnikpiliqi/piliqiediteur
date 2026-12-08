@@ -3,8 +3,8 @@ const { chromium } = require('playwright');
   const b = await chromium.launch(); const page = await b.newPage();
   page.on('pageerror', e => console.log('pageerror', e.message));
   await page.goto('file://' + process.argv[2]); await page.evaluate(() => localStorage.clear()); await page.reload(); await page.waitForTimeout(300);
-  const r = await page.evaluate(() => {
-    S.per = 'paul'; S.route.paul = { v: 'home' }; render();
+  const r = await page.evaluate(async () => {
+    await Pont.regarder('paul'); S.route.paul = { v: 'home' }; render();
     A.newcli(); A.ncpick({ i: 6 }); $('#f-newcli').requestSubmit();
     const d = S.route.paul.d, before = onbSteps(d).map(s => s.k + ':' + (s.ok ? 1 : 0)).join(' ');
     for (const k of ['lcb', 'lm', 'lmsig', 'open', 'acc', 'bank', 'bankon']) A.onbdo({ d, k });

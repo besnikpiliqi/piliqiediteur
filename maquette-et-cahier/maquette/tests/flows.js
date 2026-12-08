@@ -85,12 +85,12 @@ const { chromium } = require('playwright');
   const prog = await ev(() => tourProgress());
   console.log(`\nParcours : ${prog.done}/${prog.total} · échecs ${fails} · erreurs ${errs.length}`);
   // contrôle de rôle : M. Joseph (responsable des Halles) ne voit pas la TVA de Maison Ferrand
-  const mj = await ev(() => { S.per = 'mjoseph'; S.route.mjoseph = { v: 'fin', t: 'tva' }; render(); return { nav: !!document.querySelector('#side [data-r*="\\"tva\\""]'), lock: !!document.querySelector('main .lockbox, main .lock') , txt: document.querySelector('main').innerText.slice(0, 120) }; });
+  const mj = await ev(async () => { await Pont.regarder('mjoseph'); S.route.mjoseph = { v: 'fin', t: 'tva' }; render(); return { nav: !!document.querySelector('#side [data-r*="\\"tva\\""]'), lock: !!document.querySelector('main .lockbox, main .lock') , txt: document.querySelector('main').innerText.slice(0, 120) }; });
   console.log('M. Joseph / TVA :', JSON.stringify(mj));
   if (process.env.SHOTS) {
     const L = [['a-shaddad-charges', 'shaddad', { v: 'fin', t: 'charges' }], ['a-shaddad-tva', 'shaddad', { v: 'fin', t: 'tva' }], ['a-cferrand-tva', 'cferrand', { v: 'fin', t: 'tva' }], ['a-ines-0633-marge', 'ines', { v: 'dos', d: '0633', t: 'stock', x: 'marge' }], ['a-nlebrun-lp', 'nlebrun', { v: 'fin', t: 'stock', x: 'lp' }]];
-    for (const [nm, per, r] of L) { await ev(([per, r]) => { S.tourOpen = false; S.per = per; S.route[per] = r; render(); window.scrollTo(0, 0); }, [per, r]); await W(200); await page.screenshot({ path: process.env.SHOTS + '/' + nm + '.png', fullPage: true }); }
-    await ev(() => { S.per = 'paul'; S.route.paul = { v: 'dos', d: '0641', t: 'charges' }; render(); });
+    for (const [nm, per, r] of L) { await ev(async ([per, r]) => { S.tourOpen = false; await Pont.regarder(per); S.route[per] = r; render(); window.scrollTo(0, 0); }, [per, r]); await W(200); await page.screenshot({ path: process.env.SHOTS + '/' + nm + '.png', fullPage: true }); }
+    await ev(async () => { await Pont.regarder('paul'); S.route.paul = { v: 'dos', d: '0641', t: 'charges' }; render(); });
     await click('main [data-a="chview"][data-id="pc32"], main [data-a="chview"]'); await W(200);
     await page.screenshot({ path: process.env.SHOTS + '/a-paul-chview.png' });
   }

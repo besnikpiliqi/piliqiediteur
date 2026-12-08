@@ -380,8 +380,8 @@ const pdfAvantSociete = A.pdf;
 A.pdf = affichage(async (ds, el) => {
   const r = routeBrute();
   /* seulement le bouton « Télécharger le PDF » : « Envoyer par e-mail » d'un avoir garde son message */
-  if (r.v === 'm' && r.x && (r.t === 'factures' || r.t === 'avoirs') && PER[S.per] && PER[S.per].d && el && /Télécharger le PDF/.test(el.textContent)) {
-    const d = PER[S.per].d, M = etabData(d, r.g), avoir = r.t === 'avoirs', x = avoir ? M.avoirs.find(y => y.id === r.x) : M.docs.find(y => y.id === r.x);
+  if (r.v === 'm' && r.x && (r.t === 'factures' || r.t === 'avoirs') && qui() && qui().d && el && /Télécharger le PDF/.test(el.textContent)) {
+    const d = qui().d, M = etabData(d, r.g), avoir = r.t === 'avoirs', x = avoir ? M.avoirs.find(y => y.id === r.x) : M.docs.find(y => y.id === r.x);
     if (x && x.num && (avoir || x.st === 'emise')) {
       if (await enregistrerLeFichier(x.num + '.pdf', pdfDeLaVente(d, r.g, x, avoir), 'application/pdf')) fiNotify('Le PDF est enregistré.', 'success', esc((avoir ? 'Avoir ' : x.ty === 'ticket' ? 'Ticket ' : 'Facture ') + x.num));
       return;

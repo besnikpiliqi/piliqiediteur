@@ -12,7 +12,7 @@ const { chromium } = require('playwright');
   await page.waitForTimeout(600);
   const shots = JSON.parse(list);
   for (const [name, per, r, opts] of shots) {
-    await page.evaluate(([per, r]) => { S.tourOpen = false; S.per = per; S.route[per] = r; render(); window.scrollTo(0, 0); }, [per, r]);
+    await page.evaluate(async ([per, r]) => { S.tourOpen = false; await Pont.regarder(per); S.route[per] = r; render(); window.scrollTo(0, 0); }, [per, r]);
     if (opts && opts.dark) await page.evaluate(() => { document.documentElement.dataset.theme = 'dark'; });
     else await page.evaluate(() => { delete document.documentElement.dataset.theme; });
     await page.waitForTimeout(150);

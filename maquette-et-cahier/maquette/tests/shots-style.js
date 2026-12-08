@@ -4,7 +4,7 @@ const { chromium } = require('playwright');
   const [ancien, actuel, out] = process.argv.slice(2);
   const b = await chromium.launch(); const errs = [];
   const ouvrir = async (file, w = 1440, h = 900) => { const p = await b.newPage({ viewport: { width: w, height: h }, deviceScaleFactor: 2, locale: 'fr-FR' }); p.on('pageerror', e => errs.push(file.split('/').pop() + ' : ' + e.message)); await p.goto('file://' + file); await p.evaluate(() => localStorage.clear()); await p.reload(); await p.waitForTimeout(400); return p; };
-  const aller = (p, per, r) => p.evaluate(([per, r]) => { S.per = per; S.tourOpen = false; closeModal(); S.route[per] = r; render(); }, [per, r]);
+  const aller = (p, per, r) => p.evaluate(async ([per, r]) => { await Pont.regarder(per); S.tourOpen = false; closeModal(); S.route[per] = r; render(); }, [per, r]);
   const W = p => p.waitForTimeout(250);
   const haut = async (p, path) => { const h = await p.evaluate(() => Math.max(document.documentElement.scrollHeight, document.body.scrollHeight)); await p.setViewportSize({ width: 1440, height: Math.min(h, 4000) }); await p.waitForTimeout(200); await p.screenshot({ path, type: 'jpeg', quality: 82 }); await p.setViewportSize({ width: 1440, height: 900 }); };
   // 1. ancien formulaire de devis, rempli

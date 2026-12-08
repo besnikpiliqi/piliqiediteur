@@ -7,7 +7,7 @@ const { chromium } = require('playwright');
   page.on('pageerror', e => errs.push('pageerror: ' + e.message));
   await page.goto('file://' + file); await page.waitForTimeout(300);
   await page.evaluate(() => { localStorage.clear(); S = initState(); S.tourOpen = false; render(); });
-  const go = (per, r) => page.evaluate(([per, r]) => { S.per = per; S.route[per] = r; closeModal(); document.querySelectorAll('.toast').forEach(t => t.remove()); render(); }, [per, r]);
+  const go = (per, r) => page.evaluate(async ([per, r]) => { await Pont.regarder(per); S.route[per] = r; closeModal(); document.querySelectorAll('.toast').forEach(t => t.remove()); render(); }, [per, r]);
   const t = (c, m) => (c ? ok : errs).push((c ? '' : 'ÉCHEC : ') + m);
   const has = sel => page.evaluate(s => !!document.querySelector(s), sel);
   const click = async sel => { const el = await page.$(sel); if (!el) throw new Error('absent : ' + sel); await el.click(); await page.waitForTimeout(120); };
@@ -276,8 +276,17 @@ const { chromium } = require('playwright');
     t(await page.evaluate(() => typeof A.lpnew === 'function' && (A.lpnew({ d: '0641', g: 'PAR' }), !document.querySelector('#f-lpnew'))), 'cabinet : le geste « Nouveau rachat » est refusé même appelé directement');
   });
 
+  /* Un établissement de plus pour la société 0641 : créé par le geste du serveur, comme l'écran « Créer un établissement » (la base remplace S.etabx). */
+  const creerEtab = (code, nom, ville, nic) => page.evaluate(async ([code, nom, ville, nic]) => {
+    await Pont.regarder('shaddad');
+    const repertoire = FICHE_SOC['0641'].sirene.find(x => x.nic === nic);
+    const r = await serveur('etablissement.creer', { nom, code, siret: sirenBrut('0641') + nic, adresse: repertoire.adr, code_postal: repertoire.cp, ville, activites: {} });
+    if (!r.ok) throw new Error('création de ' + code + ' refusée : ' + r.refus.cle_message);
+    render();
+  }, [code, nom, ville, nic]);
+
   await step('ouvrir un livre pour un nouvel établissement, puis le clore', async () => {
-    await page.evaluate(() => { S.etabx = S.etabx || {}; S.etabx['0641'] = [{ code: 'BAG', nom: 'Bagnolet · Gallieni', ville: 'Bagnolet' }]; });
+    await creerEtab('BAG', 'Bagnolet · Gallieni', 'Bagnolet', '00045');
     await go('shaddad', STOCK_LP);
     await click('main [data-a="lpouvrir"]');
     await submit();
@@ -391,7 +400,7 @@ const { chromium } = require('playwright');
   });
 
   await step('ouvrir un livre avec son ancien livre papier', async () => {
-    await page.evaluate(() => { S.etabx['0641'].push({ code: 'ROS', nom: 'Rosny · Grand Ciel', ville: 'Rosny-sous-Bois' }); });
+    await creerEtab('ROS', 'Rosny · Grand Ciel', 'Rosny-sous-Bois', '00060');
     await go('shaddad', STOCK_LP); await click('main [data-a="lpouvrir"]');
     await page.selectOption('#modal [name="g"]', 'ROS');
     await page.check('#modal [name="pap"]'); await page.fill('#modal [name="papdt"]', '2027-11-30'); await submit();

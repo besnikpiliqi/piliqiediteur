@@ -5,7 +5,7 @@ const { chromium } = require('playwright');
   const errs = []; page.on('pageerror', e => errs.push(e.message));
   await page.goto('file://' + process.argv[2]); await page.waitForTimeout(400);
   const MT = ['dash', 'clients', 'devis', 'factures', 'avoirs', 'paiements', 'releves', 'clotures', 'ereporting', 'registre', 'dl', 'produits', 'services', 'fournisseurs', 'achats', 'avf', 'inventaire'];
-  const faux = await page.evaluate(MT => { localStorage.clear(); S = initState(); S.tourOpen = false; S.per = 'claire'; const out = [];
+  const faux = await page.evaluate(async MT => { localStorage.clear(); S = initState(); S.tourOpen = false; await Pont.regarder('claire'); const out = [];
     for (const [d, g] of [['0641', 'MTR'], ['0702', 'FDF'], ['0633', 'LYN']]) for (const t of MT) for (const x of [null, 'new']) {
       ouvrirLeClient(d); S.route.claire = Object.assign({ v: 'm', g, t }, x ? { x } : {}); render();
       const r = S.route.claire;

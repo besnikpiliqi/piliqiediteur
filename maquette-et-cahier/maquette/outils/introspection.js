@@ -19,15 +19,21 @@ const DOSSIER_DES_CAS = path.join(__dirname, '..', 'tests', 'base', 'cas');
 const JOUR_D_ANCRAGE = '2027-12-03';
 const COLONNES_DE_NUMEROS = /(^|_)(siren|siret|iban)($|_)/u;
 
-/** Les sources de demo/base/, sous-dossiers compris. */
+/** Les sources de demo/base/, sous-dossiers compris, puis celles de demo/ qui disent un message à l'écran (demonstration.js et les app-*.js). */
 function sources(dossier = DOSSIER_DE_LA_BASE) {
-  return fs.readdirSync(dossier, { withFileTypes: true }).flatMap((entree) => {
+  const base = fs.readdirSync(dossier, { withFileTypes: true }).flatMap((entree) => {
     const chemin = path.join(dossier, entree.name);
     if (entree.isDirectory()) {
       return sources(chemin);
     }
     return entree.name.endsWith('.js') ? [fs.readFileSync(chemin, 'utf8')] : [];
   });
+  if (dossier !== DOSSIER_DE_LA_BASE) {
+    return base;
+  }
+  const demo = path.dirname(DOSSIER_DE_LA_BASE);
+  const ecrans = fs.readdirSync(demo).filter((nom) => nom === 'demonstration.js' || /^app-.*\.js$/u.test(nom));
+  return [...base, ...ecrans.map((nom) => fs.readFileSync(path.join(demo, nom), 'utf8'))];
 }
 
 function reglesDe(definition) {

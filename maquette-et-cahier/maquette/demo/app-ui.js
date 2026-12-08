@@ -58,8 +58,8 @@ const tile = (lab, val, sub = '', k = '') => `<div class="tile ${k}"><div class=
 const card = (ti, body, extra = '', cls = '') => `<section class="card ${cls}">${ti ? `<div class="ch"><h3>${ti}</h3>${extra ? `<div class="cx">${extra}</div>` : ''}</div>` : ''}${body}</section>`;
 const empty = (t, i = 'check') => `<div class="empty">${ic(i, 20)}<span>${t}</span></div>`;
 const clair = t => `<div class="clair"><span class="clair-k">En clair</span><span>${t}</span></div>`;
-const av = (per, sz = '') => { const p = PER[per]; return `<span class="av av-${p ? p.sp : 'x'} ${sz}" title="${esc(p ? p.n + ' · ' + p.r : per)}">${p ? p.ini : '?'}</span>`; };
-const pname = per => (PER[per] ? PER[per].n : per);
+const av = (per, sz = '') => { const p = personne(per); return `<span class="av av-${p ? p.sp : 'x'} ${sz}" title="${esc(p ? p.n + ' · ' + p.r : per)}">${p ? p.ini : '?'}</span>`; };
+const pname = per => (personne(per) ? personne(per).n : per);
 const meter = (v, k = '') => `<span class="meter ${k}" role="meter" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(v)}"><i style="width:${Math.max(0, Math.min(100, v))}%"></i></span>`;
 const stIcon = st => st === 'ok' ? `<span class="sti ok">${ic('check', 14)}</span>` : st === 'bad' ? `<span class="sti bad">${ic('warn', 14)}</span>` : `<span class="sti warn">${ic('info', 14)}</span>`;
 function table(cols, rows, opt = {}) {
@@ -86,13 +86,13 @@ function barChart(id, vals, prev, opt = {}) {
 
 /* ------------------------------------------------------------------ navigation */
 let lastRK = '';
-function home(per) { const p = PER[per]; if (p.sp === 'soc') return { v: 'mc', t: 'over' }; if (per === 'sarah') return { v: 'dos', d: '0427', t: 'paie' }; if (per === 'marc') return { v: 'jur' }; return { v: 'home' }; }
+function home(per) { const p = personne(per); if (p.sp === 'soc') return { v: 'mc', t: 'over' }; if (per === 'sarah') return { v: 'dos', d: '0427', t: 'paie' }; if (per === 'marc') return { v: 'jur' }; return { v: 'home' }; }
 function route() { return S.route[S.per] || home(S.per); }
 function go(r) { S.route[S.per] = Object.assign({}, r); closePop(); closeNav(); save(); render(); }
 function markSeen(r) { const k = [S.per, r.v, r.d || '', r.t || ''].join(':'); S.seen[k] = 1; if (k === 'jmorel:mc::docs' && S.PC.some(p => p.d === '0427' && p.demo && p.st === 'ok')) S.seen['tour1:docs-ok'] = 1; }
 
 function render() {
-  const p = PER[S.per];
+  const p = qui();
   document.body.dataset.sp = p.sp;
   const r = route(), rk = JSON.stringify([S.per, r]), same = rk === lastRK, y = window.scrollY;
   lastRK = rk; markSeen(r);
@@ -112,7 +112,7 @@ function band() {
   <button class="bb" data-a="reset">${ic('refresh', 16)}<span class="hide-s">Réinitialiser</span></button></div>`;
 }
 function topbar() {
-  const p = PER[S.per], n = unread().length;
+  const p = qui(), n = unread().length;
   return `<header class="top">
   <button class="ib ham" data-a="nav" aria-label="Ouvrir le menu">${ic('menu')}</button>
   <div class="brand"><span class="logo" aria-hidden="true">p</span><span class="bn">Piliqi</span><span class="bctx">${p.sp === 'cab' ? 'Espace cabinet · Cabinet Exemple' : esc(DOS[p.d].nom)}</span></div>
@@ -128,7 +128,7 @@ function navItem(lab, icn, r, cur, badge = 0, extra = '') {
   return `<button class="ni${on ? ' on' : ''}" data-a="go" data-r="${esc(JSON.stringify(r))}">${ic(icn)}<span class="nl">${lab}</span>${extra}</button>`;
 }
 function sidebar(r) {
-  const p = PER[S.per];
+  const p = qui();
   if (p.sp === 'cab') {
     let h = '';
     if (S.per === 'sarah') {
@@ -163,7 +163,7 @@ function sidebar(r) {
   }
   const d = p.d, L = S.L[d], linked = L.st === 'liee';
   const todo = S.req.filter(q => q.d === d && q.st === 'open').length;
-  const unreadMsg = S.msg.filter(m => m.d === d && PER[m.by].sp === 'cab' && !(S.rd['msg:' + S.per] || []).includes(m.id)).length;
+  const unreadMsg = S.msg.filter(m => m.d === d && personne(m.by).sp === 'cab' && !(S.rd['msg:' + S.per] || []).includes(m.id)).length;
   const bk = DOS[d].kind === 'bnc';
   let h = navItem('Accueil', 'home', { v: 'acc' }, r) + navItem(bk ? 'Recettes' : 'Ventes', 'tag', { v: 'ventes' }, r) + navItem(bk ? 'Dépenses' : 'Achats et dépenses', 'cart', { v: 'achats' }, r) + navItem('Banque', 'bank', { v: 'banque' }, r);
   h += `<div class="ng mc-h">${ic('brief', 16)} Mon cabinet${linked ? '' : L.st === 'inv' ? ' <span class="chip info s">1 invitation</span>' : ''}</div>`;
@@ -182,7 +182,7 @@ function sidebar(r) {
   return h + sideFoot();
 }
 function sideFoot() {
-  const p = PER[S.per];
+  const p = qui();
   return `<div class="sfoot">${p.sp === 'cab' ? 'Vous êtes dans l’espace du cabinet. Utilisez « Voir comme » pour passer côté client.' : (DOS[p.d] && DOS[p.d].kind === 'bnc' ? 'Ceci est l’espace Piliqi du ' + esc(p.n) + ', profession libérale. Une fois relié, le menu « Mon cabinet » montre tout le travail de l’expert-comptable sur le dossier.' : 'Ceci est l’espace Piliqi de la société. Le menu « Mon cabinet » montre tout le travail du cabinet sur le dossier.')}</div>`;
 }
 
@@ -273,12 +273,12 @@ function renderTour() {
 /* ------------------------------------------------------------------ palette de commandes */
 function paletteItems() {
   const it = [];
-  Object.keys(PER).forEach(k => it.push({ l: 'Voir comme ' + PER[k].n, s: PER[k].r, run: () => A.as({ p: k }) }));
-  if (PER[S.per].sp === 'cab') {
+  it.push({ l: 'Qui regarde : choisir un compte', s: 'Voir PILIQI comme une autre personne', run: () => { const b = document.querySelector('[data-a="who"]'); if (b) b.click(); } });
+  if (qui().sp === 'cab') {
     DLIST.forEach(d => dosTabs(d).forEach(t => it.push({ l: DOS[d].court + ' › ' + t.l, s: 'Dossier ' + d + ' · ' + DOS[d].nom, run: () => go({ v: 'dos', d, t: t.k }) })));
     [['home', 'Tableau de bord'], ['queue', 'À traiter'], ['ech', 'Échéancier'], ['msgs', 'Messagerie'], ['team', 'Équipe et droits'], ['params', 'Règles 2027']].forEach(([v, l]) => it.push({ l, s: 'Cabinet', run: () => go({ v }) }));
   } else {
-    const d = PER[S.per].d, bnc = DOS[d].kind === 'bnc';
+    const d = qui().d, bnc = DOS[d].kind === 'bnc';
     [['acc', 'Accueil'], ['ventes', bnc ? 'Recettes' : 'Ventes'], ['achats', bnc ? 'Dépenses' : 'Achats et dépenses'], ['banque', 'Banque']].forEach(([v, l]) => it.push({ l, s: DOS[d].nom, run: () => go({ v }) }));
     [['over', 'Vue d’ensemble'], ['todo', 'À faire'], ['msg', 'Messages'], ['docs', 'Documents'], ['compta', 'Comptabilité'], ['decl', 'Déclarations'], ['paie', 'Paie'], ['jur', 'Juridique'], ['mission', 'Mission et honoraires'], ['liaison', 'Liaison et partage']].forEach(([t, l]) => it.push({ l: 'Mon cabinet › ' + l, s: DOS[d].nom, run: () => go({ v: 'mc', t }) }));
   }
@@ -371,14 +371,12 @@ A.bulle = affichage((ds, el) => {
   ecouter('fenetre', 'scroll', surDefil, true);
 });
 A.go = affichage(ds => go(JSON.parse(ds.r)));
-A.as = ecrit('transition.per', ds => {
-  S.per = ds.p; closePop(); closeModal();
-  if (ds.r) S.route[ds.p] = JSON.parse(ds.r);
-  render(); toast(`Vous voyez maintenant Piliqi comme <b>${PER[ds.p].n}</b> · ${PER[ds.p].r}`);
-});
-A.who = affichage((ds, el) => {
-  const g = ks => ks.map(k => `<button class="pi${k === S.per ? ' on' : ''}" data-a="as" data-p="${k}">${av(k)}<span><b>${PER[k].n}</b><small>${PER[k].r}</small></span>${k === S.per ? ic('check', 16) : ''}</button>`).join('');
-  openPop(`<div class="pop-h">Voir Piliqi comme…</div><div class="pop-g">Cabinet Exemple (espace cabinet)</div>${g(['claire', 'paul', 'ines', 'sarah', 'marc'])}<div class="pop-g">Sociétés clientes (menu « Mon cabinet »)</div>${g(['jmorel', 'srenaud', 'drak'])}`, el);
+/* « Voir comme » : connecte un compte de la base (geste connexion.demonstration) ; le compte se désigne par son uuid ou,
+   pour le parcours guidé et la palette, par la personne d'aujourd'hui (Pont.compteDe). */
+A.as = ecrit('connexion.demonstration', ds => {
+  const compte = ds.compte || Pont.compteDe(ds.p);
+  if (compte === null || compte === undefined) throw new ErreurTechnique('Voir comme : personne inconnue', { motif: 'pont' });
+  return { donnees: { compte }, apres: () => { closePop(); closeModal(); if (ds.r) S.route[qui().cle] = JSON.parse(ds.r); }, confirmer: () => { const p = qui(); return esc(Messages.texte('demonstration.qui_regarde.maintenant', { nom: p.n }) + ' · ' + p.r); } };
 });
 A.notifs = affichage((ds, el) => {
   const L = myNotifs().slice(0, 14), rd = S.rd[S.per] || [];
@@ -400,23 +398,69 @@ A.theme = affichage(() => {
 A.tour = affichage(() => { S.tourOpen = !S.tourOpen; render(); });
 A.tourclose = affichage(() => { S.tourOpen = false; render(); });
 A.introok = affichage(() => { S.tourIntro = false; render(); });
-A.tourgo = ecrit('transition.per', ds => {
+A.tourgo = ecrit('connexion.demonstration', ds => {
   const st = TOUR[+ds.s].steps[+ds.i];
-  S.per = st.p; S.route[st.p] = Object.assign({}, st.r);
-  if (window.innerWidth < 1100) S.tourOpen = false;
-  render(); toast(`Vous êtes maintenant <b>${PER[st.p].n}</b>. ${esc(st.tx)}`);
+  return { donnees: { compte: Pont.compteDe(st.p) }, apres: () => { S.route[qui().cle] = Object.assign({}, st.r); if (window.innerWidth < 1100) S.tourOpen = false; }, confirmer: () => `Vous êtes maintenant <b>${esc(qui().n)}</b>. ${esc(st.tx)}` };
 });
 A.reset = affichage(() => {
   openModal('Réinitialiser la démo', '<p>Toutes les actions faites dans la démo seront effacées et les trois dossiers reviendront à leur état du vendredi 3 décembre 2027 à 9 h 12.</p>',
     btn('Annuler', 'mclose', {}, 'q') + btn('Réinitialiser', 'resetok', {}, 'p'));
 });
-A.resetok = ecrit('transition.tout', () => { S = initState(); lastRK = ''; closeModal(); render(); toast('La démo est revenue à son état initial.'); });
+/* « Réinitialiser » vide la base, remet les données fictives, puis reconnecte le compte d'arrivée (connexion.demonstration). */
+A.resetok = ecrit('connexion.demonstration', async () => {
+  closeModal();
+  await Demonstration.reinitialiser();
+  S = initState();
+  return { donnees: { compte: Pont.compteDe('C. Ferrand') }, confirmer: () => esc(Messages.texte('demonstration.reinitialisee', {})) };
+});
 A.palette = affichage(() => {
   openModal('Rechercher, aller à…', `<input class="in big" id="palq" data-i="pal" placeholder="Un dossier, un écran, une personne…" autocomplete="off" autofocus><div id="palres" class="palres"></div>`, '', 'pal');
   renderPal('');
 });
 I.pal = affichage(el => renderPal(el.value));
 A.palrun = affichage(ds => { const x = PAL[+ds.i]; closeModal(); if (x) x.run(); });
+
+/* ------------------------------------------------------------------ le distributeur (plan, 1.9)
+   Un gestionnaire marqué d'un geste du catalogue ne parle pas au serveur lui-même : il PRÉPARE la demande et rend
+   { donnees, jeton?, apres?(reponse), confirmer?(reponse) }, ou rien quand il n'y a rien à envoyer (un champ manquant qu'il
+   a déjà dit). Le distributeur appelle le serveur, montre le refus en alerte claire, en français, à l'endroit du geste
+   (fiRefuse), annonce la confirmation du catalogue, exécute apres puis affiche de nouveau l'écran. Les gestionnaires
+   d'affichage et ceux qui écrivent encore dans S (transition.<clé>) s'exécutent tels quels, sans le serveur. */
+const estUnGesteReel = marque => marque !== null && marque.mode === 'ecrit' && !marque.geste.startsWith('transition.');
+let gestesEnCours = 0;
+function occuper(delta) {
+  gestesEnCours += delta;
+  if (gestesEnCours > 0) document.body.dataset.occupe = '1'; else delete document.body.dataset.occupe;
+}
+async function distribuer(marque, preparation) {
+  const p = await preparation;
+  if (p === null || p === undefined) return null;
+  const reponse = await serveur(marque.geste, p.donnees, p.jeton === undefined ? {} : { jeton: p.jeton });
+  if (!reponse.ok) {
+    const texte = Messages.texte(reponse.refus.cle_message, reponse.refus.parametres);
+    if (p.alerte) montrerLAlerte(p.alerte, texte); else fiRefuse(texte);
+    return reponse;
+  }
+  if (p.apres) await p.apres(reponse);
+  const c = reponse.confirmation;
+  if (p.confirmer) toast(p.confirmer(reponse), 'ok');
+  else if (c) toast(esc(Messages.texte(c.cle_message, c.parametres)), 'ok');
+  lastRK = '';
+  render();
+  return reponse;
+}
+function lancer(fn, ...args) {
+  const marque = marqueDe(fn);
+  const echec = err => { console.error(err); toast(esc(err.message), 'warn'); };
+  if (!estUnGesteReel(marque)) {
+    try { fn(...args); } catch (err) { echec(err); }
+    return;
+  }
+  occuper(1);
+  let preparation;
+  try { preparation = Promise.resolve(fn(...args)); } catch (err) { preparation = Promise.reject(err); }
+  distribuer(marque, preparation).catch(echec).finally(() => occuper(-1));
+}
 
 /* ------------------------------------------------------------------ événements */
 ecouter(document, 'click', aiguillage(e => {
@@ -426,16 +470,16 @@ ecouter(document, 'click', aiguillage(e => {
   const fn = A[t.dataset.a];
   if (!fn) return;
   if (!t.closest('#pop') && !['who', 'notifs', 'bulle'].includes(t.dataset.a)) closePop();
-  try { fn(t.dataset, t, e); } catch (err) { console.error(err); toast(esc(err.message), 'warn'); }
+  lancer(fn, t.dataset, t, e);
 }));
 ecouter(document, 'submit', aiguillage(e => {
   const f = e.target.closest('form[data-f]'); if (!f) return;
   e.preventDefault();
   const fn = F[f.dataset.f];
-  if (fn) { try { fn(new FormData(f), f); } catch (err) { console.error(err); toast(esc(err.message), 'warn'); } }
+  if (fn) lancer(fn, new FormData(f), f);
 }));
-ecouter(document, 'input', aiguillage(e => { const t = e.target.closest('[data-i]'); if (t && I[t.dataset.i]) I[t.dataset.i](t, e); }));
-ecouter(document, 'change', aiguillage(e => { const t = e.target.closest('[data-c]'); if (t && CH[t.dataset.c]) CH[t.dataset.c](t, e); }));
+ecouter(document, 'input', aiguillage(e => { const t = e.target.closest('[data-i]'); if (t && I[t.dataset.i]) lancer(I[t.dataset.i], t, e); }));
+ecouter(document, 'change', aiguillage(e => { const t = e.target.closest('[data-c]'); if (t && CH[t.dataset.c]) lancer(CH[t.dataset.c], t, e); }));
 ecouter(document, 'keydown', aiguillage(e => {
   if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); A.palette(); }
   if (e.key === 'Escape') { closePop(); closeModal(); closeNav(); }

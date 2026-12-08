@@ -66,7 +66,7 @@ const vendeursDeDepart = (d, g) => (MEMBRES0[d] || []).filter(m => m.role === 'm
 const mkDoc = x => { const c = calcDoc(x.L); return Object.assign(x, { ht: c.ht, tva: c.tva, ttc: c.ttc }); };
 function genEtab(d, g) {
   let i = 0; const R = (a, b) => tirage(d + g + ':' + (i++), a, b);
-  const cat = catalogueDe(d, g), V = vendeursDeDepart(d, g), vend = V.length ? V : [PER[DOS[d].dir].n], fiche = etabFiche(d, g);
+  const cat = catalogueDe(d, g), V = vendeursDeDepart(d, g), vend = V.length ? V : [personne(DOS[d].dir).n], fiche = etabFiche(d, g);
   const M = { v: 2, seq: { TK: R(5000, 9000), FAC: R(380, 420), AV: R(20, 40), DEV: R(60, 90), ACH: R(70, 95), AVF: R(3, 8), REC: R(200, 260), INV: 0 }, docs: [], pays: [], avoirs: [], devis: [], achats: [], avf: [], inv: [], releves: [], clotJour: [], journal: [], pan: {} };
   const num = (pre, w = 6) => pre + '-' + g + '-2027-' + String(++M.seq[pre]).padStart(w, '0');
   M.clients = Object.entries((SEED.TI || {})[d] || {}).filter(([k]) => k[0] === 'C').map(([k, nom], j) => ({ id: 'cl' + j, nom, type: 'pro', siren: String(R(300000000, 999999999)), email: 'compta@' + pnorm(nom).replace(/[^a-z]/g, '').slice(0, 14) + '.example', tel: '01 ' + R(40, 79) + ' ' + R(10, 99) + ' ' + R(10, 99) + ' ' + R(10, 99), ville: fiche.ville || VILLES_CL[j % VILLES_CL.length], adr: R(2, 80) + ' rue du Commerce', cp: fiche.cp || '75011', pays: 'FR', fr: true, delai: [30, 45, 30, 60][j % 4], mode: 'virement', cree: '2027-0' + R(1, 9) + '-1' + R(0, 9), arch: false }))
@@ -135,8 +135,8 @@ function genEtab(d, g) {
   M.avf.push({ id: 'avf0', num: num('AVF'), achat: a0.id, numF: 'AV-' + R(1000, 9999), at: addDays(a0.val, 6), motif: 'Produit livré abîmé', L: [{ k: l0.k, ref: l0.ref, nom: l0.nom, q: 1, puHt: l0.puHt, t: l0.t }], ht: l0.puHt, tva: Math.round(l0.puHt * l0.t / 100), ttc: l0.puHt + Math.round(l0.puHt * l0.t / 100), par: vend[0], src: 'manuelle' });
   const ouv = { PAR: '2027-01-11', MTR: '2027-01-12', VIN: '2027-01-13', LYO: '2027-01-08', FDF: '2027-01-09', LYN: '2027-01-14', NTE: '2027-02-05' }[g] || '2027-01-15';
   const Li = M.produits.map(p => ({ k: p.id, ref: p.ref, nom: p.nom, q: R(4, 30), cu: p.cmup }));
-  M.inv.push({ id: 'in0', num: 'INV-' + g + '-2027-0001', st: 'valide', L: Li, val: Li.reduce((s, l) => s + l.q * l.cu, 0), par: vend[0], le: ouv, vpar: PER[DOS[d].dir].n, notes: 'Stock compté à l’ouverture de l’établissement.' });
-  M.postes = [{ id: 'po0', nom: 'Caisse 1', moi: true, par: vend[0], le: ouv, retire: null }, { id: 'po1', nom: 'Comptoir arrière', moi: false, par: vend[0], le: addDays(ouv, 20), retire: null }, { id: 'po2', nom: 'Ancienne tablette', moi: false, par: PER[DOS[d].dir].n, le: ouv, retire: '2027-06-30' }];
+  M.inv.push({ id: 'in0', num: 'INV-' + g + '-2027-0001', st: 'valide', L: Li, val: Li.reduce((s, l) => s + l.q * l.cu, 0), par: vend[0], le: ouv, vpar: personne(DOS[d].dir).n, notes: 'Stock compté à l’ouverture de l’établissement.' });
+  M.postes = [{ id: 'po0', nom: 'Caisse 1', moi: true, par: vend[0], le: ouv, retire: null }, { id: 'po1', nom: 'Comptoir arrière', moi: false, par: vend[0], le: addDays(ouv, 20), retire: null }, { id: 'po2', nom: 'Ancienne tablette', moi: false, par: personne(DOS[d].dir).n, le: ouv, retire: '2027-06-30' }];
   M.params = { email: (fiche.email || g.toLowerCase() + '@etablissement.example'), tel: '01 ' + R(40, 79) + ' ' + R(10, 99) + ' ' + R(10, 99) + ' ' + R(10, 99), refs: ['CLI-' + R(1000, 9999)], delai: 30, dep: false, prixDevis: '', bareme: { actif: d !== '0702', paliers: [[10, 8], [50, 15], [200, 40]], au: 60, arrondi: true, formule: 'neuf' }, rel: { actif: true, part: false, jours: [7, 15, 30] } };
   /* un client professionnel de l'Union, ajouté après les ventes pour ne rien changer à leur tirage : son n° se vérifie sur VIES */
   if (d === '0641') M.clients.push({ id: 'clue', nom: 'Atelier Mobile Bruxelles SRL', type: 'pro', pays: 'BE', fr: false, siren: null, siret: null, numtva: 'BE0412345678', autreid: '', email: 'achats@ateliermobile.example', tel: '+32 2 555 01 23', adr: 'Rue Haute 120', comp: '', cp: '1000', ville: 'Bruxelles', delai: 30, mode: 'virement', notes: 'Rachète nos pièces détachées pour ses réparations.', cree: '2027-09-14', arch: false, vies: [{ at: '2027-09-14T10:41', num: 'BE0412345678', valide: true, ref: 'WAPIAAAAW0SEMIS' }] });
@@ -151,7 +151,7 @@ function etabData(d, g) {
   if (!c[k]) c[k] = genEtab(d, g);
   return c[k];
 }
-const ctxEtab = () => { const r = route(), d = PER[S.per].d, M = etabData(d, r.g); S.md = S.md || {}; S.md[d + ':' + r.g] = M; return { d, g: r.g, r, M }; };
+const ctxEtab = () => { const r = route(), d = qui().d, M = etabData(d, r.g); S.md = S.md || {}; S.md[d + ':' + r.g] = M; return { d, g: r.g, r, M }; };
 /* index des paiements, crédits et documents d'un établissement, refait quand ils changent */
 const IDX = new WeakMap();
 function indexDe(M) {
@@ -172,10 +172,10 @@ const heureDe = x => x.h || '09:00';
 
 /* ------------------------------------------------------------------ ce que la personne peut faire dans cet établissement */
 function droitsEtab(d, g) {
-  const sc = scope(), me = moi(d), role = sc.role, prop = role === 'prop', admin = role === 'admin' || role === 'adminp';
+  const sc = perimetre(), me = moi(d), role = sc.role, prop = role === 'prop', admin = role === 'admin' || role === 'adminp';
   const resp = role === 'resp' || !!(me && me.role === 'membre' && me.mg === g && me.rm === 'resp'), vend = role === 'vend';
   const socAuts = (me && me.soc) || [];
-  return { prop, admin, resp, vend, nom: PER[S.per].n,
+  return { prop, admin, resp, vend, nom: qui().n,
     vente: resp || vend, toutes: !vend, remise: prop || admin || resp, contre: !vend, achats: !vend, valideAchats: !vend, params: prop || resp || admin,
     equipe: prop || resp, equipeVoit: !vend, nommer: prop || (admin && socAuts.includes('RESPONSABLES_NOMMER')), redonne: prop || resp || (admin && socAuts.includes('ACCES_REDONNER')),
     graph: prop || role === 'admin', dl: prop || admin || resp, charges: resp, cloture: prop || resp || admin, preuves: !admin || true, archive: !vend, ecritClients: true };
@@ -232,7 +232,7 @@ function aFaireDuEtablissement(d, g) {
 
 /* ------------------------------------------------------------------ menu du panneau d'un établissement */
 function sideEtab(r) {
-  const p = PER[S.per], d = p.d, g = r.g, D = droitsEtab(d, g), f = etabFiche(d, g), nav = (lab, icon, t) => fiNav(lab, icon, { v: 'm', g, t }, r);
+  const p = qui(), d = p.d, g = r.g, D = droitsEtab(d, g), f = etabFiche(d, g), nav = (lab, icon, t) => fiNav(lab, icon, { v: 'm', g, t }, r);
   const ten = `<button class="fi-ten" data-a="${etabsVus(d).length > 1 ? 'umenu' : 'go'}" data-r="${esc(RM('dash'))}"><span class="tav">${esc(g.slice(0, 2))}</span><span style="min-width:0"><b>${esc(f.nom)}</b><small>${esc(rsoc(d))} · ${esc(g)}</small></span></button>`;
   let h = ten + nav('Tableau de bord', 'home', 'dash');
   if (D.charges) h += nav('Charges de l’établissement', 'receipt', 'charges');
@@ -258,7 +258,7 @@ function sideEtab(r) {
 
 /* ------------------------------------------------------------------ routeur du panneau d'un établissement */
 function viewEtab(r) {
-  const d = PER[S.per].d, g = r.g;
+  const d = qui().d, g = r.g;
   if (!g || !(ETABS[d] || []).some(m => m[0] === g) || !etabsVus(d).some(m => m[0] === g)) return fiPage('Accès refusé', fiSec('', '<p>Cet établissement n’est pas ouvert à votre compte.</p>'));
   const D = droitsEtab(d, g), M = etabData(d, g), f = etabFiche(d, g);
   const ro = f.ferme || f.cede ? `<div class="fi-banner warning">${hi('lock', 20)}<div><b>Cet établissement est ${f.cede ? 'cédé' : 'fermé'} : il est en lecture seule.</b> La consultation et les téléchargements restent possibles ; plus aucune vente ni aucun e-mail aux clients.</div></div>` : '';
@@ -271,7 +271,7 @@ function viewEtab(r) {
     produits: () => r.x ? pgProduit(d, g, D, M, r) : pgProduits(d, g, D, M, r), services: () => r.x ? pgService(d, g, D, M, r) : pgServices(d, g, D, M, r),
     fournisseurs: () => D.achats ? (r.x ? pgFournisseur(d, g, D, M, r) : pgFournisseurs(d, g, D, M, r)) : fi403(), achats: () => D.achats ? (r.x ? pgAchat(d, g, D, M, r) : pgAchats(d, g, D, M, r)) : fi403(),
     avf: () => D.achats ? (r.x ? pgAvf(d, g, D, M, r) : pgAvfs(d, g, D, M, r)) : fi403(), inventaire: () => D.achats ? (r.x ? pgInventaire(d, g, D, M, r) : pgInventaires(d, g, D, M, r)) : fi403(),
-    coord: () => D.params ? pgCoord(d, g, D, M) : fi403(), equipe: () => D.equipeVoit ? pgEquipe(d, g, D, M, r) : fi403(), postes: () => D.equipe ? pgPostes(d, g, D, M) : fi403(),
+    coord: () => D.params ? pgCoord(d, g, D, M) : fi403(), equipe: () => D.equipeVoit ? pgEquipe(r) : fi403(), postes: () => D.equipe ? pgPostes(d, g, D, M) : fi403(),
     pfact: () => D.params ? pgParamFact(d, g, D, M) : fi403(), pprix: () => D.params ? pgParamPrix(d, g, D, M) : fi403(), prel: () => D.params ? pgParamRel(d, g, D, M) : fi403(),
     societe: () => pgLaSociete(d), charges: () => D.charges ? pgCharges(d, r, 'etab') : fi403(),
   };
@@ -344,7 +344,7 @@ CH.capb = ecrit('transition.md', el => { const { M } = ctxEtab(); panier(M).part
 A.capadd = ecrit('transition.md', () => { const { M } = ctxEtab(); panier(M).parts.push({ mode: 'especes', m: '' }); render(); });
 A.capx = ecrit('transition.md', ds => { const { M } = ctxEtab(); panier(M).parts.splice(+ds.j, 1); render(); });
 A.caab = affichage(() => fiConfirm({ f: 'caab', h: 'Abandonner la vente ?', icon: 'h-x', ic: 'danger', sc: 'danger', submit: 'Oui, abandonner la vente', body: '<p class="fi-desc">Les lignes saisies sont effacées. Pour la sécurité de la caisse, l’abandon est inscrit au journal des événements avec votre nom, le nombre d’articles et le montant.</p>' }));
-F.caab = ecrit('transition.md', () => { const { M } = ctxEtab(), P = etatVente(M, 'caisse'), c = totauxVente(P), n = nbArticles(P.L); journalEtab(M, 'Abandon de vente', PER[S.per].n, null, n + (n > 1 ? ' articles, ' : ' article, ') + enEuros(c.ttc)); M.pan[S.per] = null; closeModal(); render(); fiNotify('Vente abandonnée'); });
+F.caab = ecrit('transition.md', () => { const { M } = ctxEtab(), P = etatVente(M, 'caisse'), c = totauxVente(P), n = nbArticles(P.L); journalEtab(M, 'Abandon de vente', qui().n, null, n + (n > 1 ? ' articles, ' : ' article, ') + enEuros(c.ttc)); M.pan[S.per] = null; closeModal(); render(); fiNotify('Vente abandonnée'); });
 A.caenc = ecrit('transition.md', () => {
   const { d, g, M } = ctxEtab(), D = droitsEtab(d, g), P = etatVente(M, 'caisse');
   if (!P.L.length) { P.err = { lignes: 'Ajoutez au moins un produit ou un service.' }; render(); return fiRefuse('Ajoutez au moins un produit ou un service.'); }
@@ -364,18 +364,18 @@ A.caenc = ecrit('transition.md', () => {
   if (autres > du) return fiRefuse('Seule la part en espèces rend la monnaie.');
   if (tot < du) return fiRefuse('Les parts et le crédit d’avoir doivent égaler exactement le total à payer : il manque ' + enEuros(du - tot) + '.');
   for (const x of parts.filter(y => y.mode === 'bon')) { const a = M.avoirs.find(y => y.num === x.bon && y.bon); if (!a) return fiRefuse('Ce bon d’avoir est inconnu dans cet établissement.'); if (a.ttc - a.al.reduce((s, y) => s + y.m, 0) < x.m) return fiRefuse('Ce bon d’avoir n’a plus assez de crédit.'); }
-  const doc = mkDoc({ id: 'f' + uid('x'), num: 'TK-' + g + '-2027-' + String(++M.seq.TK).padStart(6, '0'), ty: 'ticket', cl, L: P.L.map(l => ({ k: l.k, ref: l.ref, nom: l.nom, q: l.q, pu: l.pu, t: l.t, rem: l.rem || 0 })), at: TODAY, h: stamp().slice(11, 16), par: PER[S.per].n, st: 'emise' });
+  const doc = mkDoc({ id: 'f' + uid('x'), num: 'TK-' + g + '-2027-' + String(++M.seq.TK).padStart(6, '0'), ty: 'ticket', cl, L: P.L.map(l => ({ k: l.k, ref: l.ref, nom: l.nom, q: l.q, pu: l.pu, t: l.t, rem: l.rem || 0 })), at: TODAY, h: stamp().slice(11, 16), par: qui().n, st: 'emise' });
   M.docs.push(doc);
   let reste = du;
   for (const x of parts) {
     const m = x.mode === 'especes' ? Math.min(x.m, reste) : x.m; reste -= m;
     if (x.mode === 'bon') { const a = M.avoirs.find(y => y.num === x.bon); a.al.push({ f: doc.id, m }); continue; }
-    M.pays.push({ id: 'pa' + M.pays.length + '_' + uid('x'), at: TODAY, cl, mode: x.mode, m, ref: '', par: PER[S.per].n, al: [{ f: doc.id, m }], cp: null });
+    M.pays.push({ id: 'pa' + M.pays.length + '_' + uid('x'), at: TODAY, cl, mode: x.mode, m, ref: '', par: qui().n, al: [{ f: doc.id, m }], cp: null });
   }
   if (credit) { let r = credit; for (const a of M.avoirs.filter(y => y.cl === cl)) { const dispo = a.ttc - a.al.reduce((s, y) => s + y.m, 0); if (dispo > 0 && r > 0) { const m = Math.min(dispo, r); a.al.push({ f: doc.id, m }); r -= m; } } }
   P.L.forEach(l => { const p = M.produits.find(y => y.id === l.k); if (p && p.suivi) p.stock -= l.q; });
   occVendus(d, g, M, doc);
-  journalEtab(M, 'Ticket émis', PER[S.per].n, doc.num, enEuros(doc.ttc));
+  journalEtab(M, 'Ticket émis', qui().n, doc.num, enEuros(doc.ttc));
   M.derniere = M.derniere || {}; M.derniere[S.per] = { id: doc.id, num: doc.num };
   M.pan[S.per] = null; closeModal(); render();
   fiNotify('Vente encaissée : ' + esc(doc.num), 'success', esp > du - autres ? 'Monnaie à rendre : ' + enEuros(esp - (du - autres)) : '');
@@ -419,7 +419,7 @@ F.dvnew = ecrit('transition.md', f => {
   if (!cl) return fiRefuse('Choisissez le client.');
   if (!B.L.length) return fiRefuse('Ajoutez au moins une ligne.');
   const val = fval(f, 'val'); if (val < TODAY) return fiRefuse('La date de validité est déjà passée.');
-  const x = { id: 'dv' + uid('n'), num: null, cl, L: clone(B.L), cree: TODAY, at: null, val, st: 'brouillon', acc: null, fact: null, par: PER[S.per].n, cond: fval(f, 'cond'), notes: fval(f, 'notes'), ...calcDoc(B.L) };
+  const x = { id: 'dv' + uid('n'), num: null, cl, L: clone(B.L), cree: TODAY, at: null, val, st: 'brouillon', acc: null, fact: null, par: qui().n, cond: fval(f, 'cond'), notes: fval(f, 'notes'), ...calcDoc(B.L) };
   M.devis.push(x); delete M.br['devis:new'];
   go(JSON.parse(RM('devis', { x: x.id }))); fiNotify('Devis créé');
 });
@@ -443,7 +443,7 @@ A.pdf = affichage(() => fiNotify('Dans la maquette, le PDF n’est pas produit :
 A.dvenv = ecrit('transition.md', ds => { const x = devisDe(ds.id); fiModal({ f: 'dvenv', h: 'Envoyer par e-mail', hid: { id: x.id }, submit: 'Envoyer', body: `<p class="fi-desc">Le client reçoit un lien secret propre à cet envoi, pour lire le devis en entier et l’accepter ou le refuser en ligne${x.val ? `, jusqu’au ${fd(x.val)}` : ''}. Un nouvel envoi rend caduc le lien précédent.</p>${fx.text('email', 'Adresse e-mail du client', { type: 'email', val: (ctxEtab().M.clients.find(c => c.id === x.cl) || {}).email || '', req: 1 })}${fx.ta('message', 'Message (facultatif)', { help: 'Ajouté au texte de l’e-mail, avant votre signature.' })}` }); });
 F.dvenv = ecrit('transition.md', f => { const { M, g } = ctxEtab(), x = devisDe(fval(f, 'id')); if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(fval(f, 'email'))) return fiRefuse('Saisissez une adresse e-mail valide.'); if (x.val && x.val < TODAY) return fiRefuse('La validité de ce devis est dépassée : il ne s’envoie pas.'); if (!x.num) x.num = (M.seq.DEV++, 'DEV-' + g + '-2027-' + String(M.seq.DEV).padStart(6, '0')); x.st = 'envoye'; x.at = TODAY; closeModal(); render(); fiNotify('Le devis ' + esc(x.num) + ' est envoyé.'); });
 A.dvacc = affichage(ds => fiConfirm({ f: 'dvacc', h: 'Accepter', icon: 'h-check', hid: { id: ds.id }, body: '<p class="fi-desc">Le client a accepté ce devis autrement qu’en ligne (signé dans l’établissement, par courrier) : notez son acceptation.</p>' }));
-F.dvacc = ecrit('transition.md', f => { const x = devisDe(fval(f, 'id')); x.st = 'accepte'; x.acc = { le: TODAY, nom: 'Noté par ' + PER[S.per].n, ref: '—' }; closeModal(); render(); fiNotify('Le devis ' + esc(x.num) + ' est accepté.'); });
+F.dvacc = ecrit('transition.md', f => { const x = devisDe(fval(f, 'id')); x.st = 'accepte'; x.acc = { le: TODAY, nom: 'Noté par ' + qui().n, ref: '—' }; closeModal(); render(); fiNotify('Le devis ' + esc(x.num) + ' est accepté.'); });
 A.dvref = affichage(ds => fiConfirm({ f: 'dvref', h: 'Refuser', icon: 'h-x', ic: 'danger', sc: 'danger', hid: { id: ds.id }, body: '<p class="fi-desc">Un devis refusé reste figé et ne s’envoie plus.</p>' }));
 F.dvref = ecrit('transition.md', f => { const x = devisDe(fval(f, 'id')); x.st = 'refuse'; closeModal(); render(); fiNotify('Le devis ' + esc(x.num) + ' est refusé.'); });
 A.dvlien = affichage(ds => fiConfirm({ f: 'dvlien', h: 'Retirer le lien de réponse', icon: 'h-unlink', hid: { id: ds.id }, body: '<p class="fi-desc">Le client ne pourra plus accepter ni refuser ce devis en ligne. Un nouvel envoi par e-mail lui donnera un nouveau lien.</p>' }));
@@ -451,7 +451,7 @@ F.dvlien = affichage(() => { closeModal(); fiNotify('Le lien de réponse est ret
 A.dvconv = affichage(ds => fiConfirm({ f: 'dvconv', h: 'Transformer en facture', icon: 'h-doc', submit: 'Transformer en facture', hid: { id: ds.id }, body: '<p class="fi-desc">La facture reprend ses lignes et ses prix et porte « Établie d’après le devis n° … accepté le … ». Le devis reste, transformé et figé. Un devis ne réserve aucun stock : l’émission de la facture le contrôle.</p>' }));
 F.dvconv = ecrit('transition.md', f => {
   const { M } = ctxEtab(), x = devisDe(fval(f, 'id')), cl = M.clients.find(c => c.id === x.cl) || {};
-  const doc = { id: 'f' + uid('n'), num: null, ty: 'facture', cl: x.cl, L: clone(x.L), at: TODAY, h: stamp().slice(11, 16), ech: null, par: PER[S.per].n, st: 'brouillon', env: false, rel: 0, devis: x.id, ht: x.ht, tva: x.tva, ttc: x.ttc };
+  const doc = { id: 'f' + uid('n'), num: null, ty: 'facture', cl: x.cl, L: clone(x.L), at: TODAY, h: stamp().slice(11, 16), ech: null, par: qui().n, st: 'brouillon', env: false, rel: 0, devis: x.id, ht: x.ht, tva: x.tva, ttc: x.ttc };
   M.docs.push(doc); x.st = 'converti'; x.fact = doc.id; closeModal();
   go(JSON.parse(RM('factures', { x: doc.id }))); fiNotify('Le devis ' + esc(x.num) + ' est transformé en facture brouillon : vérifiez-la, puis émettez-la.');
   void cl;
@@ -471,7 +471,7 @@ F.fnew = ecrit('transition.md', f => {
   const { M } = ctxEtab(), B = brouillonDe(M, 'fact:new'), cl = fval(f, 'cl');
   if (!cl) return fiRefuse('Choisissez le client.');
   if (!B.L.length) return fiRefuse('Ajoutez au moins une ligne.');
-  const x = { id: 'f' + uid('n'), num: null, ty: 'facture', cl, L: clone(B.L), at: TODAY, h: stamp().slice(11, 16), ech: null, par: PER[S.per].n, st: 'brouillon', env: false, rel: 0, cond: fval(f, 'cond'), notes: fval(f, 'notes'), ...calcDoc(B.L) };
+  const x = { id: 'f' + uid('n'), num: null, ty: 'facture', cl, L: clone(B.L), at: TODAY, h: stamp().slice(11, 16), ech: null, par: qui().n, st: 'brouillon', env: false, rel: 0, cond: fval(f, 'cond'), notes: fval(f, 'notes'), ...calcDoc(B.L) };
   M.docs.push(x); delete M.br['fact:new'];
   go(JSON.parse(RM('factures', { x: x.id }))); fiNotify('Facture brouillon créée : émettez-la pour lui donner son numéro.');
 });
@@ -508,14 +508,14 @@ F.femet = ecrit('transition.md', f => {
   x.num = (M.seq.FAC++, 'FAC-' + g + '-2027-' + String(M.seq.FAC).padStart(6, '0')); x.st = 'emise'; x.at = TODAY; x.h = stamp().slice(11, 16); x.ech = addDays(TODAY, cl && cl.delai != null ? cl.delai : M.params.delai);
   x.L.forEach(l => { const p = M.produits.find(y => y.id === l.k); if (p && p.suivi) p.stock -= l.q; });
   occVendus(ctxEtab().d, g, M, x);
-  if (m) M.pays.push({ id: 'pa' + uid('n'), at: TODAY, cl: x.cl, mode: fval(f, 'mode'), m, ref: fval(f, 'ref'), par: PER[S.per].n, al: [{ f: x.id, m }], cp: null });
-  journalEtab(M, 'Facture émise', PER[S.per].n, x.num, enEuros(x.ttc));
+  if (m) M.pays.push({ id: 'pa' + uid('n'), at: TODAY, cl: x.cl, mode: fval(f, 'mode'), m, ref: fval(f, 'ref'), par: qui().n, al: [{ f: x.id, m }], cp: null });
+  journalEtab(M, 'Facture émise', qui().n, x.num, enEuros(x.ttc));
   closeModal(); render(); fiNotify('La facture ' + esc(x.num) + ' est émise.');
 });
 A.fsupp = affichage(ds => fiConfirm({ f: 'fsupp', h: 'Supprimer', icon: 'h-x', ic: 'danger', sc: 'danger', hid: { id: ds.id }, body: '<p class="fi-desc">Un brouillon se supprime en entier d’un seul geste. Il n’a pas de numéro : rien ne manque dans la série.</p>' }));
 F.fsupp = ecrit('transition.md', f => { const { M } = ctxEtab(); M.docs = M.docs.filter(y => y.id !== fval(f, 'id')); closeModal(); go(JSON.parse(RM('factures'))); fiNotify('Brouillon supprimé'); });
 A.fenc = ecrit('transition.md', ds => { const x = docDe(ds.id), e = etatFact(ctxEtab().M, x); fiModal({ f: 'fenc', h: 'Encaisser', hid: { id: x.id }, submit: 'Encaisser', body: `<p class="fi-desc">Restant dû : <b>${enEuros(e.reste)}</b>. Un encaissement fait après l’émission donne un reçu de paiement en PDF, qui n’est pas une facture et ne modifie jamais le document.</p>${fx.sel('mode', 'Mode de paiement', Object.entries(MODES_PAIEMENT).map(([k, [l]]) => [k, l]), { val: 'virement' })}${fx.text('m', 'Montant', { val: n2(e.reste), mode: 'decimal', sfx: '€', req: 1 })}${fx.text('ref', 'Référence', { max: 100 })}${fx.text('recu', 'Reçu le', { type: 'date', val: TODAY, maxd: TODAY })}` }); });
-F.fenc = ecrit('transition.md', f => { const { M } = ctxEtab(), x = docDe(fval(f, 'id')), e = etatFact(M, x), m = lireEuros(fval(f, 'm')) || 0; if (m <= 0) return fiRefuse('Saisissez un montant.'); if (m > e.reste) return fiRefuse('Un paiement ne dépasse jamais le restant dû (' + enEuros(e.reste) + ').'); M.pays.push({ id: 'pa' + uid('n'), at: fval(f, 'recu') || TODAY, cl: x.cl, mode: fval(f, 'mode'), m, ref: fval(f, 'ref'), par: PER[S.per].n, al: [{ f: x.id, m }], cp: null }); journalEtab(M, 'Paiement enregistré', PER[S.per].n, x.num, enEuros(m)); closeModal(); render(); fiNotify('Paiement de ' + enEuros(m) + ' enregistré : son reçu est prêt.'); });
+F.fenc = ecrit('transition.md', f => { const { M } = ctxEtab(), x = docDe(fval(f, 'id')), e = etatFact(M, x), m = lireEuros(fval(f, 'm')) || 0; if (m <= 0) return fiRefuse('Saisissez un montant.'); if (m > e.reste) return fiRefuse('Un paiement ne dépasse jamais le restant dû (' + enEuros(e.reste) + ').'); M.pays.push({ id: 'pa' + uid('n'), at: fval(f, 'recu') || TODAY, cl: x.cl, mode: fval(f, 'mode'), m, ref: fval(f, 'ref'), par: qui().n, al: [{ f: x.id, m }], cp: null }); journalEtab(M, 'Paiement enregistré', qui().n, x.num, enEuros(m)); closeModal(); render(); fiNotify('Paiement de ' + enEuros(m) + ' enregistré : son reçu est prêt.'); });
 A.fenv = ecrit('transition.md', ds => { const x = docDe(ds.id), cl = ctxEtab().M.clients.find(c => c.id === x.cl); fiModal({ f: 'fenv', h: 'Envoyer par e-mail', hid: { id: x.id }, submit: 'Envoyer', body: `<p class="fi-desc">Le document part par e-mail, PDF en pièce jointe ; s’il ne part pas, vous en serez prévenu.</p>${fx.text('email', 'Adresse e-mail', { type: 'email', req: 1, val: cl ? cl.email : '' })}${fx.ta('message', 'Message (facultatif)', { help: 'Ajouté au texte de l’e-mail, avant votre signature.' })}` }); });
 F.fenv = ecrit('transition.md', f => { const { M } = ctxEtab(), x = docDe(fval(f, 'id')); if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(fval(f, 'email'))) return fiRefuse('Saisissez une adresse e-mail valide.'); if (etabFiche(ctxEtab().d, ctxEtab().g).ferme) return fiRefuse('Cet établissement est fermé : aucun e-mail ne part aux clients.'); x.env = true; closeModal(); render(); fiNotify('L’e-mail part : vous serez prévenu s’il échoue.'); void M; });
 A.frel = ecrit('transition.md', ds => { const x = docDe(ds.id), cl = ctxEtab().M.clients.find(c => c.id === x.cl); fiConfirm({ f: 'frel', h: 'Relancer', icon: 'h-bell', hid: { id: x.id }, submit: 'Relancer', body: `<p class="fi-desc">Le client reçoit par e-mail, avec la facture, un rappel de ce qu’il reste à payer${cl && cl.type === 'pro' ? ', les pénalités de retard et l’indemnité forfaitaire de 40 €' : ''}.${cl && cl.type !== 'pro' ? ' Une relance à un particulier ne parle jamais de pénalités ni d’indemnité forfaitaire.' : ''}</p>` }); });
@@ -550,14 +550,14 @@ F.avnew = ecrit('transition.md', f => {
   if (!B.L || !B.L.length) return fiRefuse('Cherchez le document à créditer et gardez au moins une ligne.');
   if (!motif) return fiRefuse('Saisissez le motif de l’avoir.');
   const L = B.L.map(l => ({ f: l.f, k: l.k, ref: l.ref, nom: l.nom, q: l.q, pu: l.pu, t: l.t, rem: l.rem || 0 })), c = calcDoc(L), docs = [...new Set(L.map(l => l.f))], cl = (M.docs.find(x => x.id === docs[0]) || {}).cl;
-  const a = { id: 'av' + uid('n'), num: (M.seq.AV++, 'AV-' + g + '-2027-' + String(M.seq.AV).padStart(6, '0')), at: TODAY, par: PER[S.per].n, cl: cl == null ? null : cl, docs, L, motif, ...c, al: [], bon: cl == null };
+  const a = { id: 'av' + uid('n'), num: (M.seq.AV++, 'AV-' + g + '-2027-' + String(M.seq.AV).padStart(6, '0')), at: TODAY, par: qui().n, cl: cl == null ? null : cl, docs, L, motif, ...c, al: [], bon: cl == null };
   /* le crédit s'impute d'abord sur ce qui reste dû des documents corrigés */
   let reste = a.ttc;
   for (const id of docs) { const x = M.docs.find(y => y.id === id), e = etatFact(M, x); const m = Math.min(e.reste, reste); if (m > 0) { a.al.push({ f: id, m }); reste -= m; } }
   if (cl != null) for (const x of M.docs.filter(y => y.cl === cl && y.st === 'emise' && !docs.includes(y.id)).sort((p, q) => p.at.localeCompare(q.at))) { const e = etatFact(M, x), m = Math.min(e.reste, reste); if (m > 0) { a.al.push({ f: x.id, m }); reste -= m; } }
   L.forEach(l => { const p = M.produits.find(y => y.id === l.k); if (p && p.suivi) p.stock += l.q; });
   occRendus(ctxEtab().d, M, L);
-  M.avoirs.push(a); delete M.br['avoir:new']; journalEtab(M, 'Avoir émis', PER[S.per].n, a.num, enEuros(a.ttc));
+  M.avoirs.push(a); delete M.br['avoir:new']; journalEtab(M, 'Avoir émis', qui().n, a.num, enEuros(a.ttc));
   go(JSON.parse(RM('avoirs', { x: a.id }))); fiNotify('L’avoir ' + esc(a.num) + ' est émis' + (a.bon ? ' : son numéro sert de bon d’avoir.' : '.'));
 });
 function pgAvoir(d, g, D, M, r) {
@@ -592,7 +592,7 @@ F.pnew = ecrit('transition.md', f => {
   for (const a of al) { const x = M.docs.find(y => y.id === a.f); if (a.m > etatFact(M, x).reste) return fiRefuse('Un montant imputé dépasse le restant dû de ' + x.num + '.'); }
   const tot = al.reduce((s, a) => s + a.m, 0);
   if (tot !== m) return fiRefuse('Le montant reçu doit égaler le total imputé : reste ' + enEuros(m - tot) + ' à imputer.');
-  M.pays.push({ id: 'pa' + uid('n'), at: fval(f, 'recu') || TODAY, cl: B.cl, mode: fval(f, 'mode'), m, ref: fval(f, 'ref'), par: PER[S.per].n, al, cp: null });
+  M.pays.push({ id: 'pa' + uid('n'), at: fval(f, 'recu') || TODAY, cl: B.cl, mode: fval(f, 'mode'), m, ref: fval(f, 'ref'), par: qui().n, al, cp: null });
   delete M.br['pay:new']; go(JSON.parse(RM('paiements'))); fiNotify('Paiement enregistré');
 });
 function pgPaiement(d, g, D, M, r) {
@@ -608,7 +608,7 @@ F.pacp = ecrit('transition.md', f => {
   const { M } = ctxEtab(), p = M.pays.find(y => y.id === fval(f, 'id')), motif = fval(f, 'motif');
   if (!motif) return fiRefuse('Saisissez le motif.');
   if (M.pays.some(q => q.cp === p.id)) return fiRefuse('Ce paiement est déjà contre-passé.');
-  M.pays.push({ id: 'pa' + uid('n'), at: TODAY, cl: p.cl, mode: p.mode, m: -p.m, ref: 'Contre-passation', par: PER[S.per].n, al: p.al.map(a => ({ f: a.f, m: -a.m })), cp: p.id, motif });
-  journalEtab(M, 'Contre-passation d’un paiement', PER[S.per].n, p.al.map(a => numDoc(M, a.f)).join(', '), enEuros(p.m));
+  M.pays.push({ id: 'pa' + uid('n'), at: TODAY, cl: p.cl, mode: p.mode, m: -p.m, ref: 'Contre-passation', par: qui().n, al: p.al.map(a => ({ f: a.f, m: -a.m })), cp: p.id, motif });
+  journalEtab(M, 'Contre-passation d’un paiement', qui().n, p.al.map(a => numDoc(M, a.f)).join(', '), enEuros(p.m));
   closeModal(); render(); fiNotify('Le paiement est contre-passé : enregistrez le bon paiement.');
 });

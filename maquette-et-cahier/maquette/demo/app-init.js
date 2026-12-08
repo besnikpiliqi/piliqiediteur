@@ -15,8 +15,10 @@ let debPrevu = false;
 const prevoirDebordements = affichage(() => { if (debPrevu) return; debPrevu = true; requestAnimationFrame(() => { debPrevu = false; marquerDebordements(); }); });
 new MutationObserver(prevoirDebordements).observe(document.body, { childList: true, subtree: true });
 ecouter('fenetre', 'resize', prevoirDebordements);
-(function init() {
+(async function init() {
   try { const t = localStorage.getItem(TKEY); if (t === 'dark' || t === 'light') document.documentElement.dataset.theme = t; } catch (e) { /* ignoré */ }
+  /* la base s'ouvre avant le premier affichage : l'écran lit le compte connecté dans ses tables */
+  await Demonstration.prete();
   S = load() || initState();
   if (window.innerWidth < 1100 && !S.tourIntro) S.tourOpen = false;
   render();

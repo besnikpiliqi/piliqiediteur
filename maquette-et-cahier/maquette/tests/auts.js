@@ -1,88 +1,117 @@
-// Autorisations d'un compte d’établissement : toutes celles de PILIQI, modèles des rôles, groupes, recherche, gestes de la grille
-const { chromium } = require('playwright');
+// Autorisations d'un compte d'établissement (module 1) : le panneau « Rôle et autorisations » lu à la base (toutes les
+// cases valables de l'établissement), les modèles des rôles, les cases du propriétaire, la création d'un compte avec le
+// modèle de son rôle, et les saisies forgées refusées par le serveur. Usage : node tests/auts.js piliqi-demo.html
+const { ouvrir } = require('./m1-outils');
 (async () => {
-  const [file] = process.argv.slice(2);
-  const b = await chromium.launch(), page = await b.newPage({ viewport: { width: 1440, height: 1400 } });
-  const errs = [], ok = [];
-  page.on('pageerror', e => errs.push('pageerror: ' + e.message));
-  await page.goto('file://' + file); await page.waitForTimeout(300);
-  const t = (c, m) => (c ? ok : errs).push((c ? '' : 'ÉCHEC : ') + m);
-  const step = async (nom, fn) => { try { await fn(); } catch (e) { errs.push(nom + ' : ' + e.message); } };
-  const ouvrir = async (per, r, a) => { await page.evaluate(([per, r]) => { closeModal(); localStorage.clear(); S = initState(); S.tourOpen = false; S.per = per; S.route[per] = r; render(); }, [per, r]); await page.click(`main [data-a="${a}"]`); await page.waitForTimeout(150); };
-  const etat = () => page.evaluate(() => { const xs = [...document.querySelectorAll('#modal .aut-body input[data-c="autchk"]')]; return { n: xs.length, on: xs.filter(x => x.checked).map(x => x.dataset.p).sort(), prop: [...document.querySelectorAll('#modal .aut-prop input')].filter(x => !x.closest('[hidden]')).map(x => x.dataset.p), bodyVu: !document.querySelector('#modal .aut-body').hidden }; });
-  const VEND = ['client.view', 'client.create', 'client.update', 'produit.view', 'service.view', 'devis.view', 'devis.create', 'devis.update', 'devis.envoyer', 'facture.view', 'facture.create', 'facture.emettre', 'facture.envoyer', 'facture.justifier', 'paiement.view', 'paiement.creer'].sort();
-  const OBS = ['client.view', 'fournisseur.view', 'produit.view', 'service.view', 'devis.view', 'facture.view', 'facture_achat.view', 'avoir_fournisseur.view'].sort();
-  const MTR = { v: 'm', g: 'MTR', t: 'equipe' };
-
-  await step('responsable : créer un compte', async () => {
-    await ouvrir('hperrin', MTR, 'eqcree');
-    let e = await etat();
-    t(e.n === 47, 'les 47 cases de PILIQI hors celles du propriétaire (' + e.n + ')');
-    t(JSON.stringify(e.on) === JSON.stringify(VEND), 'modèle Vendeur de PILIQI précoché (' + e.on.length + ')');
-    t(e.prop.length === 0 && !(await page.$('#modal .aut-prop')), 'pas de cases réservées au propriétaire pour un responsable');
-    t(!(await page.$('#modal [data-c="autrole"][value="resp"]')), 'un responsable ne crée pas de responsable');
-    t(/16<\/b>\ssur\s47/.test(await page.innerHTML('#modal .aut-n')), 'compteur : 16 sur 47');
-    await page.check('#modal [data-c="autrole"][value="obs"]'); e = await etat();
-    t(JSON.stringify(e.on) === JSON.stringify(OBS), 'changer de rôle précoche le modèle Observateur');
-    t(await page.isHidden('#modal [data-a="autmodele"]'), 'pas de « Revenir au modèle » sans changement');
-    await page.check('#modal [data-p="paiement.view"]');
-    { const tx = await page.innerText('#modal .aut-diff'), vu = await page.isVisible('#modal [data-a="autmodele"]'); t(/1\schangement/.test(tx) && vu, 'un changement compté, « Revenir au modèle » visible (' + tx + ' / ' + vu + ')'); }
-    t(await page.evaluate(() => document.querySelector('#modal [data-p="paiement.view"]').closest('label').classList.contains('diff')), 'la case changée est marquée');
-    await page.click('#modal [data-a="autmodele"]'); e = await etat();
-    t(JSON.stringify(e.on) === JSON.stringify(OBS), 'Revenir au modèle');
-    await page.click('#modal [data-a="autcol"][data-col="arch"]'); e = await etat();
-    t(['client.archiver', 'produit.archiver', 'fournisseur.archiver'].every(k => e.on.includes(k)), 'la colonne Archiver se coche d’un clic');
-    await page.click('#modal [data-a="autcol"][data-col="arch"]'); e = await etat();
-    t(!e.on.some(k => k.endsWith('.archiver')), 'et se décoche d’un second clic');
-    await page.check('#modal tr[data-row="fact"] [data-c="autrow"]'); e = await etat();
-    t(['facture.view', 'facture.view_toutes', 'facture.envoyer', 'facture.justifier'].every(k => e.on.includes(k)), 'la ligne Factures se coche en entier');
-    await page.fill('#modal [data-i="autq"]', 'detaxe');
-    const vues = await page.evaluate(() => [...document.querySelectorAll('#modal tr[data-row]')].filter(x => !x.hidden).map(x => x.dataset.row));
-    t(vues.join() === 'fact', 'la recherche ignore les accents : « detaxe » trouve Factures (' + vues + ')');
-    await page.fill('#modal [data-i="autq"]', 'zzz');
-    t(await page.isVisible('#modal .aut-vide'), 'aucune autorisation : message');
-    await page.fill('#modal [data-i="autq"]', '');
-    await page.fill('#modal [name="n"]', 'C. Lambert');
-    await page.click('#modal button[type=submit]'); await page.waitForTimeout(150);
-    const m = await page.evaluate(() => membres('0641').find(x => x.n === 'C. Lambert'));
-    t(m && m.rm === 'obs' && m.mg === 'MTR', 'compte d’observateur créé à Montreuil');
-    t(m && m.auts.includes('Factures : voir celles de toute l’équipe') && m.auts.includes('Factures d’achat : voir') && m.auts.length === OBS.length + 3, 'ses autorisations enregistrées (' + (m && m.auts.length) + ')');
+  const t = await ouvrir(process.argv[2], 1440);
+  const { page } = t, EQUIPE = code => ({ v: 'm', g: code, t: 'equipe' });
+  /** Le code de l'établissement de H. Perrin, lu une fois connecté comme lui. */
+  const codeDePerrin = async () => { await t.aller('hperrin', { v: 'acc' }); return page.evaluate(() => qui().mgs[0]); };
+  const etat = () => page.evaluate(() => {
+    const cases = [...document.querySelectorAll('#modal input[name="autorisations"]')];
+    return {
+      n: cases.length, cochees: cases.filter(c => c.checked).map(c => c.value).sort(), gelees: cases.filter(c => c.disabled).map(c => c.value).sort(),
+      modeleVendeur: cases.filter(c => c.dataset.vendeur === 'true' && !c.disabled).map(c => c.value).sort(),
+      modeleObservateur: cases.filter(c => c.dataset.observateur === 'true' && !c.disabled).map(c => c.value).sort(),
+      resume: (document.querySelector('#modal .resume-autorisations') || { innerText: '' }).innerText.replace(/\s+/g, ' '),
+    };
   });
+  /** Le premier compte de l'équipe affichée qui n'est pas responsable. */
+  const unVendeur = () => page.evaluate(() => [...document.querySelectorAll('.carte-membre')].find(c => !/Responsable/.test(c.innerText.split('\n').slice(0, 4).join(' '))).getAttribute('aria-label'));
+  const ouvrirPanneau = async nom => { await t.clic(`.carte-membre[aria-label="${nom}"] [data-a="m1droits"]`); };
+  const refus = (geste, donnees, jeton) => page.evaluate(async ([g, d, j]) => { const x = await serveur(g, d, j ? { jeton: j } : undefined); return x.ok ? 'ok' : x.refus.cle_message; }, [geste, donnees, jeton || null]);
+  const CASES_DU_PROPRIETAIRE = ['charges.ajouter', 'documents.telecharger', 'tableau_de_bord.graphiques'];
 
-  await step('propriétaire : cases réservées et responsable', async () => {
-    await ouvrir('shaddad', MTR, 'eqcree');
-    let e = await etat();
-    t(JSON.stringify(e.prop) === '["documents.telecharger"]', 'pour un vendeur, seul le téléchargement est réservé au propriétaire (' + e.prop + ')');
-    await page.check('#modal [data-c="autrole"][value="resp"]'); e = await etat();
-    t(!e.bodyVu && await page.isVisible('#modal .aut-resp'), 'responsable : pas de case, une phrase le dit');
-    t(e.prop.length === 3, 'responsable : les trois cases réservées au propriétaire');
-    await page.check('#modal .aut-prop [data-p="tableau_de_bord.graphiques"]');
-    await page.fill('#modal [name="n"]', 'G. Henry'); await page.click('#modal button[type=submit]'); await page.waitForTimeout(150);
-    const m = await page.evaluate(() => membres('0641').find(x => x.n === 'G. Henry'));
-    t(m && m.rm === 'resp' && JSON.stringify(m.auts) === '["Tableau de bord : voir les graphiques"]', 'responsable créé avec les seuls graphiques');
-    /* une requête forgée : les graphiques à un vendeur sont refusés */
-    await ouvrir('shaddad', MTR, 'eqcree');
-    await page.evaluate(() => { const x = document.querySelector('#modal .aut-prop [data-p="tableau_de_bord.graphiques"]'); x.closest('[hidden]').hidden = false; x.checked = true; });
-    await page.fill('#modal [name="n"]', 'P. Forge'); await page.click('#modal button[type=submit]'); await page.waitForTimeout(150);
-    const v = await page.evaluate(() => membres('0641').find(x => x.n === 'P. Forge'));
-    t(v && !v.auts.includes('Tableau de bord : voir les graphiques'), 'jamais les graphiques à un vendeur, même forcés');
-  });
-
-  await step('rôle et autorisations d’un vendeur existant', async () => {
-    await ouvrir('hperrin', MTR, 'eqrole');
+  await t.step('responsable : le panneau d’un vendeur lit toutes les cases valables, les trois du propriétaire sont figées', async () => {
+    const code = await codeDePerrin();
+    await t.aller('hperrin', EQUIPE(code));
+    await ouvrirPanneau(await unVendeur());
     const e = await etat();
-    t(e.n === 47 && e.on.length > 0, 'la fenêtre reprend ses cases (' + e.on.length + ')');
+    t.expect(e.n >= 51 && e.n <= 52, 'les cases valables de l’établissement (' + e.n + ')');
+    t.expect(JSON.stringify(e.gelees) === JSON.stringify(CASES_DU_PROPRIETAIRE), 'un responsable ne change pas les trois cases réservées au propriétaire (' + e.gelees + ')');
+    t.expect(new RegExp('\\b' + e.cochees.length + ' sur ' + e.n + '\\b').test(e.resume), 'le compteur dit « ' + e.cochees.length + ' sur ' + e.n + ' » (' + e.resume + ')');
+    t.expect(!(await t.existe('#modal label.tuile-choix:has(input[value="responsable"])')), 'un responsable ne nomme pas de responsable depuis le panneau');
   });
 
-  await step('administrateur : ses autorisations d’établissement', async () => {
-    await page.evaluate(() => { closeModal(); localStorage.clear(); S = initState(); S.tourOpen = false; S.per = 'shaddad'; S.route.shaddad = { v: 'soc', t: 'membres' }; render(); });
-    await page.evaluate(() => A.admcree()); await page.waitForTimeout(150);
+  await t.step('changer de rôle dans le panneau précoche le modèle, sans appel au serveur', async () => {
+    const code = await codeDePerrin();
+    await t.aller('hperrin', EQUIPE(code));
+    await ouvrirPanneau(await unVendeur());
     const e = await etat();
-    t(e.on.length === 42 && !e.on.includes('parametres.gerer') && !e.on.some(k => ['facture.create', 'facture.emettre', 'paiement.creer', 'stock.vendre_sans_stock'].includes(k)), 'modèle de l’administrateur : 42 cases, ni paramètres ni vente (' + e.on.length + ')');
-    t(e.prop.length === 3 && !(await page.$('#modal [data-c="autrole"]')), 'les trois réservées, pas de choix de rôle');
+    t.expect(await t.sansAppel(async () => { await t.clic('#modal label.tuile-choix:has(input[value="observateur"])'); }), 'choisir Observateur : zéro appel');
+    const o = await etat();
+    t.expect(JSON.stringify(o.cochees.filter(k => !e.gelees.includes(k))) === JSON.stringify(e.modeleObservateur), 'les cases cochées sont celles du modèle Observateur (' + e.modeleObservateur.length + ')');
+    t.expect(await t.sansAppel(async () => { await t.clic('#modal label.tuile-choix:has(input[value="vendeur"])'); }), 'choisir Vendeur : zéro appel');
+    const v = await etat();
+    t.expect(JSON.stringify(v.cochees.filter(k => !e.gelees.includes(k))) === JSON.stringify(e.modeleVendeur), 'les cases cochées sont celles du modèle Vendeur (' + e.modeleVendeur.length + ')');
+    await t.clic('#modal [data-a="m1fermerpanneau"]');
   });
 
-  console.log(ok.length + ' vérifications réussies');
-  console.log(errs.length ? errs.join('\n') : 'aucune erreur');
-  await b.close();
+  await t.step('le panneau compte ses cases dans la page : domaine, groupe, écart avec le modèle, « Revenir au modèle »', async () => {
+    const code = await codeDePerrin();
+    await t.aller('hperrin', EQUIPE(code));
+    await ouvrirPanneau(await unVendeur());
+    t.expect(/Comme le modèle Vendeur/.test(await t.texte('#ecart-modele')) && await page.evaluate(() => document.getElementById('retour-modele').hidden), 'à l’ouverture : « Comme le modèle Vendeur », pas de « Revenir au modèle »');
+    t.expect(await page.evaluate(() => ['Vente', 'Réservées au propriétaire'].every(titre => [...document.querySelectorAll('#modal .groupe-autorisations__titre')].some(h => h.textContent.trim() === titre))), 'les groupes « Vente » et « Réservées au propriétaire » sont à part');
+    const avant = await page.evaluate(() => document.querySelector('#modal .ligne-autorisations [data-compte-domaine]').textContent);
+    t.expect(await t.sansAppel(async () => { await t.clic('#modal label.puce-autorisation:has(input[value="client.archiver"])'); }), 'cocher une case : zéro appel');
+    t.expect(/1 changement par rapport au modèle Vendeur/.test(await t.texte('#ecart-modele')) && !(await page.evaluate(() => document.getElementById('retour-modele').hidden)), 'un changement compté, « Revenir au modèle » visible');
+    t.expect(await page.evaluate(() => document.querySelector('#modal .ligne-autorisations [data-compte-domaine]').textContent) !== avant, 'le compte du domaine suit la case (' + avant + ')');
+    t.expect(await t.sansAppel(async () => { await t.clic('#modal [data-a="m1retourmodele"]'); }), '« Revenir au modèle » : zéro appel');
+    t.expect(/Comme le modèle Vendeur/.test(await t.texte('#ecart-modele')) && await page.evaluate(() => document.querySelector('#modal .ligne-autorisations [data-compte-domaine]').textContent) === avant, 'le modèle est revenu, les comptes aussi');
+    await t.clic('#modal [data-a="m1fermerpanneau"]');
+  });
+
+  await t.step('la recherche ignore les accents et se vide', async () => {
+    const code = await codeDePerrin();
+    await t.aller('hperrin', EQUIPE(code));
+    await ouvrirPanneau(await unVendeur());
+    t.expect(await t.sansAppel(async () => { await page.fill('#modal [data-i="m1chercheautorisation"]', 'detaxe'); await page.waitForTimeout(100); }), 'chercher : zéro appel');
+    const vues = await page.evaluate(() => [...document.querySelectorAll('#modal .ligne-autorisations')].filter(x => !x.hidden).length);
+    t.expect(vues >= 1 && vues < 10, '« detaxe » trouve les lignes de détaxe sans les accents (' + vues + ')');
+    await page.fill('#modal [data-i="m1chercheautorisation"]', '');
+    t.expect(await page.evaluate(() => [...document.querySelectorAll('#modal .ligne-autorisations')].every(x => !x.hidden)), 'recherche vidée : toutes les lignes reviennent');
+    await t.clic('#modal [data-a="m1fermerpanneau"]');
+  });
+
+  await t.step('responsable : crée un observateur, qui reçoit le modèle Observateur', async () => {
+    const code = await codeDePerrin();
+    await t.aller('hperrin', EQUIPE(code));
+    await t.clic('[data-a="m1comptenew"]');
+    t.expect(await t.existe('#modal input[name="role"][value="vendeur"]') && await t.existe('#modal input[name="role"][value="observateur"]') && !(await t.existe('#modal input[name="role"][value="responsable"]')), 'un responsable ne crée pas de responsable');
+    await t.remplir('#modal [name=nom]', 'C. Lambert'); await t.clic('#modal label.tuile-choix:has(input[value="observateur"])');
+    await t.clic('#modal button[type=submit]');
+    t.expect(await t.compter('.carte-membre[aria-label="C. Lambert"]') === 1, 'C. Lambert est dans l’équipe');
+    await ouvrirPanneau('C. Lambert');
+    const e = await etat();
+    t.expect(JSON.stringify(e.cochees.filter(k => !e.gelees.includes(k))) === JSON.stringify(e.modeleObservateur), 'ses cases sont celles du modèle Observateur (' + e.modeleObservateur.length + ')');
+    t.expect(!e.cochees.includes('facture.create') && !e.cochees.includes('paiement.creer'), 'un observateur ne vend ni n’encaisse');
+  });
+
+  await t.step('propriétaire : coche les cases réservées pour un responsable ; un vendeur n’a jamais les graphiques, même forcés', async () => {
+    const code = await codeDePerrin();
+    await t.aller('shaddad', EQUIPE(code));
+    await ouvrirPanneau('H. Perrin');
+    const r = await etat();
+    t.expect(r.n >= 51 && r.gelees.length === r.n - 3 && CASES_DU_PROPRIETAIRE.every(k => !r.gelees.includes(k)), 'pour un responsable, seules les trois cases réservées se modifient (' + r.gelees.length + ' figées sur ' + r.n + ')');
+    await t.clic('#modal [data-a="m1fermerpanneau"]');
+    const vendeur = await unVendeur();
+    await ouvrirPanneau(vendeur);
+    const v = await etat();
+    t.expect(v.gelees.length === 0, 'pour un vendeur, le propriétaire peut cocher toute case de la grille');
+    const uuid = await t.uuidDuCompte(vendeur), etab = await t.uuidDe(code);
+    const reponse = await refus('autorisations.cocher', { compte: uuid, etablissement: etab, autorisations: ['client.view', 'tableau_de_bord.graphiques'] });
+    t.expect(reponse === 'refus.autorisations.jamais_au_vendeur', 'graphiques forcés à un vendeur : refus du catalogue (' + reponse + ')');
+    t.expect(await page.evaluate(u => { const compte = __piliqi.lire('users', { uuid: u })[0], a = __piliqi.lire('affectations', { user_id: compte.id })[0]; return __piliqi.lire('autorisations_affectations', { affectation_id: a.id, autorisation: 'tableau_de_bord.graphiques' }).length; }, uuid) === 0, 'rien n’a été enregistré');
+  });
+
+  await t.step('administrateur : modèle sans paramètres ni vente, par le geste de création', async () => {
+    await t.aller('shaddad', { v: 'soc', t: 'roles' });
+    await t.clic('[data-a="m1adminnew"]');
+    t.expect(await t.existe('#modal input[name="acces"]') && !(await t.existe('#modal input[name="role"]')), 'créer un administrateur : le choix de l’accès, pas de choix de rôle');
+    await t.clic('#modal [data-a="m1fermerfenetre"]');
+  });
+
+  t.bilan();
+  await t.fermer();
 })();

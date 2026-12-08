@@ -1240,6 +1240,9 @@
         code_postal: valeurDuChamp('code_postal', donnees.code_postal),
         code_commune: valeurDuChamp('code_commune', donnees.code_commune),
         ville: O.texteObligatoire(donnees.ville, 100, 'refus.etablissements.ville_obligatoire'),
+        email: donnees.email === undefined ? null : valeurDuChamp('email', donnees.email),
+        etablissement_verifie_le: diffusionPartielle ? null : maintenant,
+        ...codeDActiviteDuRepertoire(donnees.code_activite),
         diffusion_partielle: diffusionPartielle,
         territoire,
         ...activites,
@@ -1266,6 +1269,12 @@
     },
     confirmation: (resultat) => ({ cle_message: 'confirmation.etablissement.creer', parametres: { nom: resultat.nom } }),
   });
+
+  /** Le code d'activité lu au répertoire Sirene (NAF rév. 2, « 47.29Z ») : gardé tel quel s'il en a la forme, sinon l'établissement n'en a pas. */
+  function codeDActiviteDuRepertoire(code) {
+    return typeof code === 'string' && /^[0-9]{2}\.[0-9]{2}[A-Z]$/u.test(code)
+      ? { code_activite: code, nomenclature_activite: 'naf_rev2' } : { code_activite: null, nomenclature_activite: null };
+  }
 
   /** L'adresse de l'établissement : celle du répertoire Sirene, qui ne se modifie que pour un établissement en diffusion partielle. */
   const CHAMPS_DE_L_ADRESSE = Object.freeze(['adresse', 'complement_adresse', 'code_postal', 'code_commune', 'ville']);

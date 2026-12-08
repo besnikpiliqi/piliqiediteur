@@ -56,7 +56,7 @@ function entrerEnStock(d, g, Z, ctx) {
     const L = Z.map((z, i) => ({ k: P[i].id, ref: z.y.n, nom: z.y.obj, q: 1, puHt: z.y.prix, t: 0 }));
     M.seq.ACH++;
     a = { id, num: 'ACH-' + g + '-2027-' + String(M.seq.ACH).padStart(6, '0'), four: null, vend: 'Particulier · ' + [ctx.vend.nom, ctx.vend.pre].filter(Boolean).join(' '), numF: n0 === nDer ? n0 : n0 + ' à ' + nDer,
-      date: TODAY, val: TODAY, st: 'validee', src: 'livre', piece: ctx.bon || null, esc: 0, notes: '', L, ...totAchat(L), par: PER[S.per].n, livre: [{ de: n0, a: nDer, mg: g }], pay: ctx.pay };
+      date: TODAY, val: TODAY, st: 'validee', src: 'livre', piece: ctx.bon || null, esc: 0, notes: '', L, ...totAchat(L), par: qui().n, livre: [{ de: n0, a: nDer, mg: g }], pay: ctx.pay };
     M.achats.push(a);
     Z.forEach(z => { z.y.ach = a.id; z.y.achNum = a.num; });
   }

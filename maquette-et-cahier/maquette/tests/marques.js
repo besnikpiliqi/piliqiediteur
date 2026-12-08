@@ -60,7 +60,7 @@ const { chromium } = require('playwright');
   verif('une marque sur autre chose qu\'une fonction est refusée', sondes.pasUneFonction === 'ErreurTechnique', String(sondes.pasUneFonction));
   verif('reprendreLaMarque copie la marque sur l\'enveloppe', sondes.copie && sondes.original);
   verif('fermer une fenêtre n\'écrit rien', sondes.mclose);
-  verif('changer de compte écrit, par transition.per', sondes.as === 'transition.per', String(sondes.as));
+  verif('changer de compte écrit, par connexion.demonstration', sondes.as === 'connexion.demonstration', String(sondes.as));
   verif('ecouter refuse un gestionnaire non marqué', sondes.ecouteurSansMarque === 'ErreurTechnique', String(sondes.ecouteurSansMarque));
   verif('ecouter branche un gestionnaire marqué affichage ou aiguillage', sondes.appels === 2, String(sondes.appels));
   verif('aiguillage marque son gestionnaire', sondes.aiguillage);

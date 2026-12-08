@@ -44,7 +44,7 @@ function dbEcart(a, b, quoi) {
 /* ------------------------------------------------------------------ l'écran */
 function pgEtabDash(d, g, D, M) {
   S.dbF = S.dbF || {};
-  const p = PER[S.per], f = etabFiche(d, g), cab = !!D.cab, k = S.per + '|' + g, role = libelleDuRoleDansLeEtablissement(d, g, D);
+  const p = qui(), f = etabFiche(d, g), cab = !!D.cab, k = S.per + '|' + g, role = libelleDuRoleDansLeEtablissement(d, g, D);
   let h = '';
 
   /* 1. le bonjour, la date, les raccourcis selon les droits, la déconnexion */

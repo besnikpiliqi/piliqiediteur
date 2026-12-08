@@ -113,7 +113,7 @@ A.relance = ecrit('transition.req', ds => {
     ti: 'Relancer ' + cl + ' : facture ' + o.e.p + ' (' + eur(o.amt) + ', échue depuis ' + n + ' jours)',
     tx: 'Cette facture est échue depuis ' + n + ' jours. Nous avons préparé un courriel de relance : relisez-le et envoyez-le en un clic.',
     draft: 'Bonjour,\n\nSauf erreur de notre part, la facture ' + o.e.p + ' du ' + fd(o.e.dt) + ', d’un montant de ' + eur(o.amt) + ', reste impayée à ce jour (échéance du ' + fd(o.ech) + ').\nPourriez-vous procéder à son règlement ?\n\nCordialement,\n' + DOS[d].nom });
-  notify('soc:' + d, PER[S.per].n + ' vous propose de relancer ' + cl + ' (' + eur(o.amt) + ')', { v: 'mc', t: 'todo' });
+  notify('soc:' + d, qui().n + ' vous propose de relancer ' + cl + ' (' + eur(o.amt) + ')', { v: 'mc', t: 'todo' });
   logA(d, 'a proposé une relance pour la facture ' + o.e.p + ' (' + cl + ')'); tick(1); toast('Relance proposée au client', 'ok'); render();
 });
 
@@ -160,7 +160,7 @@ function tTva(d) {
   let act = '';
   if (st === 'todo') act = can('prod') ? btn(ic('receipt', 16) + 'Préparer la déclaration', 'tvaprep', { d }, 'p') : '';
   else if (st === 'prep') act = can('prod') ? btn(ic('send', 16) + 'Envoyer au client pour accord', 'tvasend', { d }, 'p', changed) + `<span class="muted small">Le client reçoit le montant et une explication en clair.</span>` : '';
-  else if (st === 'sent') act = `<span class="muted">${ic('info', 14)} En attente de l’accord de ${PER[D.dir].n} (envoyée ${ftime(T.sentAt)})</span>`;
+  else if (st === 'sent') act = `<span class="muted">${ic('info', 14)} En attente de l’accord de ${personne(D.dir).n} (envoyée ${ftime(T.sentAt)})</span>`;
   else if (st === 'okc') act = can('edi', 1) ? btn(ic('send', 16) + 'Télétransmettre à la DGFiP', 'tvaedi', { d }, 'p', changed) : `<span class="muted">${ic('lock', 14)} Télétransmission réservée à Paul R. et Claire D.</span>` + btn('Prévenir Paul R.', 'tvaping', { d }, 'q s', !!T.ping);
   else if (st === 'edi') act = `<span class="muted spin">${ic('refresh', 14)} Transmission EDI-TVA en cours…</span>`;
   else act = `${chip('Accusé de réception n° ' + T.acc, 'ok')}<span class="muted small">Déposée ${ftime(T.ediAt)} par ${esc(pname(T.ediBy))} · prélèvement le ${fd(due)} · écriture de liquidation passée</span>`;
@@ -186,8 +186,8 @@ A.tvasend = ecrit('transition.req', ds => {
   T.st = 'sent'; T.sentAt = stamp(); T.sentBy = S.per;
   S.req.unshift({ id: uid('q'), d, ty: 'tva', ym: '2027-11', by: S.per, at: stamp(), st: 'open', due: '2027-12-' + String(D.tvaDay - 4).padStart(2, '0'), ti: 'TVA de novembre à approuver : ' + eur(T.snap.L32), amt: T.snap.L32,
     tx: 'Votre déclaration de TVA de novembre est prête. Vérifiez l’explication ci-dessous et donnez votre accord : nous la télétransmettrons aussitôt.' });
-  notify('soc:' + d, PER[S.per].n + ' vous demande votre accord sur la TVA de novembre (' + eur(T.snap.L32) + ')', { v: 'mc', t: 'todo' });
-  logA(d, 'a envoyé la TVA de novembre au client pour accord'); tick(2); toast('Envoyée à ' + PER[D.dir].n + ' pour accord', 'ok'); render();
+  notify('soc:' + d, qui().n + ' vous demande votre accord sur la TVA de novembre (' + eur(T.snap.L32) + ')', { v: 'mc', t: 'todo' });
+  logA(d, 'a envoyé la TVA de novembre au client pour accord'); tick(2); toast('Envoyée à ' + personne(D.dir).n + ' pour accord', 'ok'); render();
 });
 A.tvaedi = ecrit('transition.e', ds => {
   if (!can('edi', 1)) return toast('Télétransmission réservée à Paul R. et Claire D.', 'warn');
@@ -205,7 +205,7 @@ function finishEdi(d) {
 }
 A.tvaping = ecrit('transition.tva', ds => {
   const d = ds.d, T = S.tva[d]['2027-11']; T.ping = stamp();
-  notify('per:paul', PER[S.per].n + ' : la TVA de novembre de ' + DOS[d].court + ' a l’accord du client, elle est prête à télétransmettre', { v: 'dos', d, t: 'tva' }, 'edi');
+  notify('per:paul', qui().n + ' : la TVA de novembre de ' + DOS[d].court + ' a l’accord du client, elle est prête à télétransmettre', { v: 'dos', d, t: 'tva' }, 'edi');
   toast('Paul R. a été prévenu', 'ok'); render();
 });
 
@@ -268,7 +268,7 @@ A.paiepub = ecrit('transition.paie', ds => {
   notify('soc:' + d, 'Vos 7 bulletins de décembre sont disponibles (net à verser : ' + eur(paieTot(dec.buls).net) + ')', { v: 'mc', t: 'paie' });
   logA(d, 'a publié les 7 bulletins de paie de décembre'); tick(2); toast('Bulletins publiés et écriture de paie passée', 'ok'); render();
 });
-A.paierel = ecrit('transition.paie', ds => { S.paie[ds.d].dec.rel = stamp(); notify('soc:' + ds.d, PER[S.per].n + ' vous rappelle d’envoyer les variables de paie de décembre (avant le 20/12)', { v: 'mc', t: 'paie' }); logA(ds.d, 'a relancé le client pour les variables de paie de décembre'); tick(1); toast('Rappel envoyé à ' + PER[DOS[ds.d].dir].n, 'ok'); render(); });
+A.paierel = ecrit('transition.paie', ds => { S.paie[ds.d].dec.rel = stamp(); notify('soc:' + ds.d, qui().n + ' vous rappelle d’envoyer les variables de paie de décembre (avant le 20/12)', { v: 'mc', t: 'paie' }); logA(ds.d, 'a relancé le client pour les variables de paie de décembre'); tick(1); toast('Rappel envoyé à ' + personne(DOS[ds.d].dir).n, 'ok'); render(); });
 
 /* ------------------------------------------------------------------ juridique */
 function tJurD(d) {
@@ -290,7 +290,7 @@ A.agprog = affichage(ds => {
 });
 F.agprog = ecrit('transition.jur', fd => {
   const d = fd.get('d'); S.jur[d].ag = fd.get('dt'); S.jur[d].mode = fd.get('mode');
-  notify('soc:' + d, PER[S.per].n + ' a programmé l’approbation de vos comptes 2027 le ' + fd_(fd.get('dt')), { v: 'mc', t: 'jur' }, 'jur');
+  notify('soc:' + d, qui().n + ' a programmé l’approbation de vos comptes 2027 le ' + fd_(fd.get('dt')), { v: 'mc', t: 'jur' }, 'jur');
   logA(d, 'a programmé l’approbation des comptes 2027 le ' + fd_(fd.get('dt'))); tick(2); closeModal(); toast('Approbation programmée : la société est prévenue', 'ok'); render();
 });
 const fd_ = iso => fd(iso);
@@ -321,7 +321,7 @@ function isRes(d, E) {
 function tConseil(d) {
   const E = isEst(d), A_ = S.adv[d], w = can('valid', 1);
   const f = (n, l, v, help) => `<label class="fl"><span>${l}</span><input name="${n}" inputmode="decimal" value="${inEur(v)}" data-i="iscalc" autocomplete="off">${help ? `<small class="muted">${help}</small>` : ''}</label>`;
-  return (A_ ? callout('ok', 'Conseil publié dans l’espace du client', `Publié ${ftime(A_.pub)} par ${esc(pname(A_.by))} : impôt estimé ${eur0(A_.is)}. ${PER[DOS[d].dir].n} le voit en haut de « Mon cabinet ».`) : '') +
+  return (A_ ? callout('ok', 'Conseil publié dans l’espace du client', `Publié ${ftime(A_.pub)} par ${esc(pname(A_.by))} : impôt estimé ${eur0(A_.is)}. ${personne(DOS[d].dir).n} le voit en haut de « Mon cabinet ».`) : '') +
     grid('g2', card('Estimation de l’impôt sur les sociétés 2027', `<form class="stack" data-f="ispub" data-d="${d}"><input type="hidden" name="d" value="${d}">
       <div class="fgrid">${f('dec', 'Résultat estimé de décembre (€)', E.dec, 'Par défaut : moyenne des 11 premiers mois')}${f('dot', 'Amortissements de l’année (€)', E.dot, d === '0427' ? 'Calculés à partir du tableau des immobilisations' : 'Repris du plan d’amortissement')}${f('rei', 'Réintégrations fiscales (€)', 0, 'Amendes, part non déductible…')}</div>
       <div class="isres">${isRes(d, E)}</div>
@@ -340,7 +340,7 @@ F.ispub = ecrit('transition.adv', fd => {
   if (!can('valid', 1)) return toast('Publication réservée à Claire D. et Paul R.', 'warn');
   const d = fd.get('d'), E = isEst(d, { dec: pc2(fd.get('dec')), dot: pc2(fd.get('dot')), rei: pc2(fd.get('rei')) });
   S.adv[d] = Object.assign({ pub: stamp(), by: S.per, tx: (fd.get('tx') || '').trim() || isTxt(d, E) }, E);
-  notify('soc:' + d, PER[S.per].n + ' a publié un conseil : votre impôt 2027 est estimé à ' + eur0(E.is), { v: 'mc', t: 'over' });
+  notify('soc:' + d, qui().n + ' a publié un conseil : votre impôt 2027 est estimé à ' + eur0(E.is), { v: 'mc', t: 'over' });
   logA(d, 'a publié l’estimation de l’impôt 2027 et le conseil sur le 4e acompte'); tick(2); toast('Conseil publié dans l’espace du client', 'ok'); render();
 });
 
@@ -389,14 +389,14 @@ function tMission(d) {
   }
   const m0 = d === '0427' ? 1 : (M.s27 && M.s27.startsWith('2027') ? +M.s27.slice(5, 7) : 1), months = d === '0388' ? [] : Array.from({ length: 11 }, (_, i) => i + 1).filter(m => m >= m0);
   return grid('g2', col(card('Lettre de mission', `<ul class="ticks">${D.mission.map(m => `<li>${esc(m)}</li>`).join('')}</ul><ul class="kv"><li><span>Honoraires</span><span>${esc(D.honTxt)}</span></li><li><span>Lettre 2027</span><span>${M.s27 ? 'Signée le ' + fd(M.s27) : 'Pas encore signée'}</span></li></ul>`), sign),
-    col(card('Temps passé en 2027', `<div class="avb"><b>${NF1.format(D.temps)} h</b><span class="muted">sur ${D.budget} h budgétées</span>${meter(pct, pct > 90 ? 'warn' : '')}</div><ul class="kv">${Object.entries(T).map(([p, v]) => `<li><span class="who2">${av(p, 'xs')} ${PER[p].n}</span><span>${NF1.format(D.temps * v / 100)} h</span></li>`).join('')}</ul><p class="muted small">${ic('lock', 14)} Interne au cabinet : le client ne voit pas le temps passé.</p>`),
+    col(card('Temps passé en 2027', `<div class="avb"><b>${NF1.format(D.temps)} h</b><span class="muted">sur ${D.budget} h budgétées</span>${meter(pct, pct > 90 ? 'warn' : '')}</div><ul class="kv">${Object.entries(T).map(([p, v]) => `<li><span class="who2">${av(p, 'xs')} ${personne(p).n}</span><span>${NF1.format(D.temps * v / 100)} h</span></li>`).join('')}</ul><p class="muted small">${ic('lock', 14)} Interne au cabinet : le client ne voit pas le temps passé.</p>`),
       months.length ? card('Honoraires facturés', `<p>${plural(months.length, 'facture')} de ${eur0(D.hon)} HT, prélevées le 25 du mois : ${eur0(D.hon * months.length)} HT depuis ${MOIS[months[0] - 1]}.</p>` + table([{ h: 'Facture', k: m => `<span class="mono">CE-2027-${String(m).padStart(2, '0')}-${d}</span>` }, { h: 'Mois', k: m => MOIS[m - 1] }, { h: 'Montant HT', c: 'num', k: () => eur(D.hon) }, { h: '', k: () => chip('Payée', 'ok s') }], months.slice(-4).reverse(), { cls: 'compact' })) : ''));
 }
 A.signcab = ecrit('transition.sign', ds => {
   if (!can('sign', 1)) return toast('La signature des lettres de mission est réservée à Claire D.', 'warn');
   const k = ds.k, d = k.slice(0, 4); S.sign[k].cab = stamp();
   S.req.unshift({ id: uid('q'), d, ty: 'sign', k, by: S.per, at: stamp(), st: 'open', due: '2027-12-17', ti: (LMD[d].nl || 'Lettre de mission') + ' à signer', tx: DOS[d].kind === 'bnc' ? 'Votre lettre de mission : tenue des recettes et des dépenses, déclaration 2035 et aide à la déclaration de revenus. Forfait annuel de 2 160 € HT, soit 180 € HT par mois.' : 'Votre lettre de mission : ' + DOS[d].mission.join(', ').toLowerCase() + '. Honoraires : ' + DOS[d].honTxt + '.' });
-  notify('soc:' + d, PER[S.per].n + ' vous a envoyé votre lettre de mission à signer', { v: 'mc', t: 'todo' });
+  notify('soc:' + d, qui().n + ' vous a envoyé votre lettre de mission à signer', { v: 'mc', t: 'todo' });
   logA(d, 'a signé la lettre de mission et l’a envoyée pour signature'); tick(2); toast('Lettre de mission signée et envoyée', 'ok'); render();
 });
 
@@ -423,20 +423,20 @@ function tEch(d) {
   const rank = { answered: 0, open: 1 };
   const Q = S.req.filter(q => q.d === d).sort((a, b) => (rank[a.st] ?? 2) - (rank[b.st] ?? 2) || b.at.localeCompare(a.at));
   const form = can('prod') ? card('Nouvelle demande au client', `<form data-f="newreq" class="stack"><input type="hidden" name="d" value="${d}"><label class="fl"><span>Objet</span><input name="ti" required placeholder="Ex. : contrat de prêt du nouvel atelier"></label><label class="fl"><span>Message</span><textarea name="tx" rows="3" required></textarea></label><div class="row"><label class="fl"><span>Réponse attendue avant le</span><input type="date" name="due" value="2027-12-10"></label><button class="b p" type="submit">${ic('send', 16)}Envoyer</button></div></form>`) : '';
-  return grid('g2', col(card('Demandes au client', Q.length ? `<ul class="rql">${Q.map(reqCab).join('')}</ul>` : empty('Aucune demande')), form), card('Messages avec ' + PER[DOS[d].dir].n, thread(d)));
+  return grid('g2', col(card('Demandes au client', Q.length ? `<ul class="rql">${Q.map(reqCab).join('')}</ul>` : empty('Aucune demande')), form), card('Messages avec ' + personne(DOS[d].dir).n, thread(d)));
 }
 A.reqclose = ecrit('transition.req', ds => { const q = S.req.find(x => x.id === ds.id); q.st = 'closed'; logA(q.d, 'a clos la demande « ' + q.ti + ' »'); tick(1); render(); });
 F.newreq = ecrit('transition.req', fd => {
   const d = fd.get('d');
   S.req.unshift({ id: uid('q'), d, ty: 'question', by: S.per, at: stamp(), st: 'open', due: fd.get('due'), ti: fd.get('ti'), tx: fd.get('tx') });
-  notify('soc:' + d, PER[S.per].n + ' vous a envoyé une demande : ' + fd.get('ti'), { v: 'mc', t: 'todo' });
+  notify('soc:' + d, qui().n + ' vous a envoyé une demande : ' + fd.get('ti'), { v: 'mc', t: 'todo' });
   logA(d, 'a envoyé une demande : « ' + fd.get('ti') + ' »'); tick(1); toast('Demande envoyée au client', 'ok'); render();
 });
 F.msg = ecrit('transition.msg', fd => {
   const d = fd.get('d'), texte = (fd.get('tx') || '').trim(); if (!texte) return;
   S.msg.push({ id: uid('m'), d, by: S.per, at: stamp(), tx: texte }); tick(1);
-  const cab = PER[S.per].sp === 'cab';
-  notify(cab ? 'soc:' + d : 'cab:' + d, PER[S.per].n + ' : « ' + (texte.length > 70 ? texte.slice(0, 70) + '…' : texte) + ' »', cab ? { v: 'mc', t: 'msg' } : { v: 'dos', d, t: 'echanges' });
+  const cab = qui().sp === 'cab';
+  notify(cab ? 'soc:' + d : 'cab:' + d, qui().n + ' : « ' + (texte.length > 70 ? texte.slice(0, 70) + '…' : texte) + ' »', cab ? { v: 'mc', t: 'msg' } : { v: 'dos', d, t: 'echanges' });
   render();
   const c = document.querySelector('.chat'); if (c) c.scrollTop = c.scrollHeight;
 });

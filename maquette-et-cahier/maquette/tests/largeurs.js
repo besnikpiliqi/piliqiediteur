@@ -9,7 +9,7 @@ const { chromium } = require('playwright');
     const page = await b.newPage({ viewport: { width: w, height: 860 } });
     const errs = []; page.on('pageerror', e => errs.push(e.message));
     await page.goto('file://' + file); await page.waitForTimeout(300);
-    await page.evaluate(() => { localStorage.clear(); S = initState(); S.tourOpen = false; S.per = 'paul'; S.route.paul = { v: 'dos', d: '0427', t: 'charges' }; render(); ouvrirLaCase('0427', 'fournitures', '2027-11', 'cab'); });
+    await page.evaluate(async () => { localStorage.clear(); S = initState(); S.tourOpen = false; await Pont.regarder('paul'); S.route.paul = { v: 'dos', d: '0427', t: 'charges' }; render(); ouvrirLaCase('0427', 'fournitures', '2027-11', 'cab'); });
     await page.waitForTimeout(150);
     const v = page.locator('#modal tr[data-charge] button[data-a="chval"]').first();
     await v.scrollIntoViewIfNeeded();
@@ -23,13 +23,13 @@ const { chromium } = require('playwright');
     t(await page.evaluate(() => chargesCh('0427').some(x => x.four === 'Quincaillerie Martel' && x.st === 'ok')), w + ' : la charge n’est pas validée');
     t(/Charge validée/.test(await page.evaluate(() => document.body.innerText)), w + ' : notification « Charge validée. » absente');
     // le tableau de bord du cabinet : le lien des charges à valider se voit
-    await page.evaluate(() => { closeModal(); S.per = 'claire'; S.route.claire = { v: 'c', t: 'dash' }; render(); });
+    await page.evaluate(async () => { closeModal(); await Pont.regarder('claire'); S.route.claire = { v: 'c', t: 'dash' }; render(); });
     await page.waitForTimeout(150);
     const lien = page.locator('[data-vos-clients] [data-charges-a-valider] button').first();
     await lien.scrollIntoViewIfNeeded();
     t(await lien.evaluate(el => { const r = el.getBoundingClientRect(), wr = el.closest('.pg-tw').getBoundingClientRect(); return r.width > 0 && r.left >= wr.left - 1 && r.right <= wr.right + 1 && r.right <= innerWidth; }), w + ' : « charges à valider » caché au tableau de bord');
     // une liste d’établissement : « Afficher » reste visible
-    await page.evaluate(() => { S.per = 'mjoseph'; S.route.mjoseph = { v: 'm', g: 'LYO', t: 'factures' }; render(); });
+    await page.evaluate(async () => { await Pont.regarder('mjoseph'); S.route.mjoseph = { v: 'm', g: 'LYO', t: 'factures' }; render(); });
     await page.waitForTimeout(150);
     const aff = page.locator('#liste-factures tbody tr td:last-child button').first();
     t(await aff.evaluate(el => { const r = el.getBoundingClientRect(), wr = el.closest('.cx-tw').getBoundingClientRect(); return r.right <= wr.right + 1 && r.left >= wr.left - 1; }), w + ' : « Voir » caché dans la liste des factures');

@@ -6,7 +6,7 @@
    ================================================================== */
 
 /* ------------------------------------------------------------------ Clients (ClientDuCabinetResource) */
-const nomDuProprietaire = d => { if (DOS[d].shop) { const p = membres(d).find(m => m.role === 'prop'); return p ? p.n : null; } return DOS[d].dir && PER[DOS[d].dir] ? PER[DOS[d].dir].n : null; };
+const nomDuProprietaire = d => { if (DOS[d].shop) { const p = membres(d).find(m => m.role === 'prop'); return p ? p.n : null; } return DOS[d].dir && personne(DOS[d].dir) ? personne(DOS[d].dir).n : null; };
 function actionsClient(d) {
   const L = [fiLink('Ouvrir', 'go', { r: RC('clients', { x: d }) }, { icon: 'eye' })];
   if (etablissementsOuverts(d).length) L.push(fiLink('Graphiques', 'go', { r: RC('clients', { x: d, s: 'graph' }) }, { icon: 'chart' }));
@@ -234,7 +234,7 @@ F.cabinviter = ecrit('transition.cab', f => {
   else if (C.inv.some(i => i.siren === siren && i.etat === 'Ouverte')) msg = `Une invitation est déjà ouverte pour ce SIREN à ${email} : elle n’est pas renvoyée.`;
   else if (C.dem.some(x => x.siren === siren && x.etat === 'En cours')) msg = 'Une demande de rattachement est déjà en cours pour ce SIREN : son propriétaire la voit dans son espace.';
   else if (d) { C.dem.push({ id: uid('de'), siren, d, at: TODAY, exp: addDays(TODAY, 7), etat: 'En cours' }); audit('cab', 'Accès', 'Rattachement à un cabinet demandé', { objet: 'SIREN ' + siren }); msg = 'Cette entreprise est déjà inscrite sur PILIQI : une demande de rattachement est envoyée à cette adresse, et son propriétaire la voit dans son espace.'; }
-  else { C.inv.push({ id: uid('iv'), siren, email, at: TODAY, par: PER[S.per].n, exp: addDays(TODAY, 7), etat: 'Ouverte' }); audit('cab', 'Accès', 'Invitation d’un client envoyée', { objet: 'SIREN ' + siren }); msg = `Invitation envoyée à ${email}.`; }
+  else { C.inv.push({ id: uid('iv'), siren, email, at: TODAY, par: qui().n, exp: addDays(TODAY, 7), etat: 'Ouverte' }); audit('cab', 'Accès', 'Invitation d’un client envoyée', { objet: 'SIREN ' + siren }); msg = `Invitation envoyée à ${email}.`; }
   closeModal(); render(); fiNotify(esc(msg));
 });
 A.cabinvret = affichage(ds => fiConfirm({ f: 'cabinvret', h: 'Retirer', icon: 'h-x', ic: 'danger', sc: 'danger', hid: { id: ds.id }, body: '<p class="fi-desc">Le lien envoyé ne sert plus.</p>' }));
@@ -251,7 +251,7 @@ F.cabacc = ecrit('transition.l', f => {
   const x = laDemandeRecue(fval(f, 'id')); if (!x) { closeModal(); return fiRefuse('Cette demande n’attend plus de réponse.'); }
   const d = x.d;
   repondreALaDemande(x, 'acceptee');
-  S.L[d] = Object.assign({}, S.L[d] || {}, { st: 'liee', since: TODAY, sh: (S.L[d] && S.L[d].sh && Object.keys(S.L[d].sh).length) ? S.L[d].sh : { fact: 1, pieces: 1, banque: 0, paie: 0, jur: 1 }, orig: 'desig', par: nomDuProprietaire(d), rep: PER[S.per].n });
+  S.L[d] = Object.assign({}, S.L[d] || {}, { st: 'liee', since: TODAY, sh: (S.L[d] && S.L[d].sh && Object.keys(S.L[d].sh).length) ? S.L[d].sh : { fact: 1, pieces: 1, banque: 0, paie: 0, jur: 1 }, orig: 'desig', par: nomDuProprietaire(d), rep: qui().n });
   delete S.L[d].fin;
   audit('cab', 'Accès', 'Lien avec un cabinet actif', { objet: rsClient(d) });
   audit(d, 'Accès', 'Lien avec un cabinet actif', { objet: 'Lien avec un cabinet ou déclaration de l’expert-comptable', by: AUTEUR_CAB(), orig: 'autre_societe' });
@@ -279,7 +279,7 @@ CH.cabdlcli = affichage(el => { ouvrirLeClient(el.value); render(); });
 const dlgoAvantCab = A.dlgo;
 A.dlgo = ecrit('transition.aud', (ds, el) => {
   if (!estCab()) return dlgoAvantCab(ds, el);
-  const d = PER[S.per].d, n0 = ((S.aud || {})[d] || []).length, t0 = S.nt.length;
+  const d = qui().d, n0 = ((S.aud || {})[d] || []).length, t0 = S.nt.length;
   dlgoAvantCab(ds, el);
   if (((S.aud || {})[d] || []).length > n0) Object.assign(S.aud[d][0], { by: AUTEUR_CAB(), orig: 'autre_societe' });
   if (S.nt.length > t0) S.nt[0].r = routeBrute().v === 'm' ? { v: 'm', g: routeBrute().g, t: 'dl' } : { v: 'c', t: 'dl' };
@@ -306,6 +306,10 @@ function auditDeDepartCab() {
   ];
   return A0.filter(x => x[0] <= stamp()).map(([at, cat, action, by, orig, objet], i) => ({ id: 'c0' + i, at, cat, action, portee: 'societe', by, orig, objet }));
 }
+/* Les mots du journal d'audit du cabinet (espace cabinet, module 13) ; celui de la société est lu dans la base (app-m1.js). */
+const ORIGINES_AUDIT = { membre: 'Une personne', editeur: 'L’éditeur', systeme: 'Le système', autre_societe: 'L’autre société', client: 'Un client, par son lien' };
+const CAT_AUDIT = { 'Opérations': 'info', 'Accès': 'warning', 'Vérification': 'success' };
+const valeursLisibles = o => o && Object.keys(o).length ? `<dl class="pg-vals">${Object.entries(o).map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(typeof v === 'object' ? JSON.stringify(v) : String(v))}</dd>`).join('')}</dl>` : '<span class="ph">Aucune</span>';
 function entreesAuditCab() { return (((S.aud || {}).cab) || []).concat(auditDeDepartCab()).sort((a, b) => b.at.localeCompare(a.at)).map((x, i, all) => Object.assign({ seq: all.length - i }, x)); }
 function pgAuditCab() {
   S.audf = S.audf || {}; const f = S.audf.cab || {}, rows = entreesAuditCab().filter(x => (!f.cat || x.cat === f.cat) && (!f.orig || x.orig === f.orig));
@@ -333,7 +337,7 @@ droitsEtab = function (d, g) {
   const A_ = autorisationsCab(d), c = k => A_.cons.includes(k);
   const voir = { clients: c('Clients : voir'), fournisseurs: c('Fournisseurs : voir'), produits: c('Produits : voir'), services: c('Services : voir'), devis: c('Devis : voir'), factures: c('Factures : voir toutes celles de l’établissement'), paiements: c('Paiements : voir'), avoirs: c('Avoirs : voir'),
     clotures: c('Clôtures de caisse : voir toutes celles de l’établissement'), achats: c('Factures d’achat : voir'), avf: c('Avoirs fournisseur : voir'), registre: c('Caisse sécurisée : consulter le registre et exporter le journal des événements') };
-  return { cab: true, voir, prop: false, admin: false, resp: false, vend: false, nom: PER[S.per].n, vente: false, toutes: true, remise: false, contre: false, achats: A_.achats.length > 0, valideAchats: A_.achats.includes('Factures d’achat : valider'),
+  return { cab: true, voir, prop: false, admin: false, resp: false, vend: false, nom: qui().n, vente: false, toutes: true, remise: false, contre: false, achats: A_.achats.length > 0, valideAchats: A_.achats.includes('Factures d’achat : valider'),
     params: false, equipe: false, equipeVoit: false, nommer: false, redonne: false, graph: false, dl: A_.dl.length > 0, charges: false, cloture: false, preuves: false, archive: false, ecritClients: false };
 };
 const libelleDuRoleDansLeEtablissementAvantCab = libelleDuRoleDansLeEtablissement;

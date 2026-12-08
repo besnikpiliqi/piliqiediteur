@@ -6,39 +6,37 @@ const { chromium } = require('playwright');
   const errs = [], ok = [];
   page.on('pageerror', e => errs.push('pageerror: ' + e.message)); page.on('console', m => { if (m.type() === 'error') errs.push('console: ' + m.text()); });
   await page.goto('file://' + file); await page.waitForTimeout(400);
-  const go = async (per, r) => { await page.evaluate(([per, r]) => { localStorage.clear(); S.per = per; S.route[per] = r; S.tourOpen = false; closeModal(); render(); }, [per, r]); await page.waitForTimeout(120); };
+  const go = async (per, r) => { await page.evaluate(async ([per, r]) => { localStorage.clear(); await Pont.regarder(per); S.route[per] = r; S.tourOpen = false; closeModal(); render(); }, [per, r]); await page.waitForTimeout(120); };
   const click = async sel => { await page.click(sel); await page.waitForTimeout(150); };
   const fill = async (sel, v) => { await page.fill(sel, v); };
   const check = async (lab, fn) => { const v = await page.evaluate(fn); (v ? ok : errs).push(lab + (v ? '' : ' : ÉCHEC')); };
   const toast = () => page.evaluate(() => [...document.querySelectorAll('#toasts .toast')].map(t => t.innerText).join(' | '));
 
-  // 1. créer un établissement
-  await go('shaddad', { v: 'soc', t: 'etabs', x: 'new' });
-  await click('input[value="00045"]');
+  // 1. créer un établissement : les quatre étapes, puis le geste du serveur
+  await go('shaddad', { v: 'soc', t: 'etabs' });
+  await click('[data-a=m1nouveau]');
+  await click('label.tuile-sirene:has(input[value="00045"])');
   await check('nom proposé', () => document.querySelector('[name=nom]').value === 'Boutique Nation');
-  await click('form[data-f=etabnew] button[type=submit]');
-  await check('établissement créé', () => (S.etabx['0641'] || []).some(m => m.nic === '00045') && S.route.shaddad.x && ETABS['0641'].some(m => m[0] === S.route.shaddad.x));
-  // 2. fermer puis rouvrir cet établissement
-  await click('[data-a=etabferme]'); await click('#modal input[value=temporaire]'); await fill('#modal [name=mdp]', 'x'); await click('#modal button[type=submit]');
-  await check('établissement fermé', () => etabFiche('0641', S.route.shaddad.x).ferme === 'temporaire');
-  await click('[data-a=etabrouvre]'); await fill('#modal [name=mdp]', 'x'); await click('#modal button[type=submit]');
-  await check('établissement rouvert', () => !etabFiche('0641', S.route.shaddad.x).ferme);
-  // 3. créer un membre, la personne choisit son mot de passe
-  await go('shaddad', { v: 'soc', t: 'roles' });
-  await click('[data-a=memcree]'); await page.selectOption('#modal [name=mg]', 'VIN'); await fill('#modal [name=n]', 'P. Nouvel'); await click('#modal button[type=submit]');
-  await check('compte créé', () => membres('0641').some(m => m.n === 'P. Nouvel' && m.mg === 'VIN'));
-  await click('#modal input[value=present]'); await fill('#modal [name=mdp1]', 'Lumiere-2027'); await fill('#modal [name=mdp2]', 'Lumiere-2027'); await click('#modal button[type=submit]');
-  await check('mot de passe choisi', () => membres('0641').find(m => m.n === 'P. Nouvel').mdpId === false);
-  // 4. garder la nomination de K. Benali
-  await go('shaddad', { v: 'soc', t: 'roles', x: 'm41e' });
-  await click('[data-a=nomgarde]'); await click('#modal button[type=submit]');
-  await check('nomination gardée', () => membres('0641').find(m => m.id === 'm41e').nomGardee === true);
-  // 5. l'administrateur affiche un identifiant (audité) et ne voit pas les autres
-  await go('lfontaine', { v: 'soc', t: 'roles', x: 'm41f' });
-  await check('identifiant caché', () => !document.querySelector('main').innerText.includes('31872064'));
-  await click('[data-a=memident]'); await click('#modal button[type=submit]');
-  ok.push('toast : ' + await toast());
-  await check('audit de l’affichage', () => (S.aud['0641'] || []).some(a => a.action === 'Identifiant affiché'));
+  for (const vers of [2, 3, 4]) await click('[data-a=m1etape][data-vers="' + vers + '"]');
+  await click('[data-a=m1creer]'); await page.waitForFunction(() => !document.body.hasAttribute('data-occupe'));
+  await check('établissement créé', () => Lire.ici('etablissements').some(e => e.siret.endsWith('00045') && S.route.shaddad.x === e.uuid) && ETABS['0641'].some(m => m[0] === Lire.parUuid('etablissements', S.route.shaddad.x).code));
+  // 2. fermer puis rouvrir cet établissement : le mot de passe se redonne dans la fenêtre
+  await click('.menu-gestes__bouton'); await click('[data-a=m1fermer]'); await click('#modal label:has(input[value=temporaire])'); await fill('#modal [name=mdp]', 'PILIQI-demo-2027'); await click('#modal button[type=submit]'); await page.waitForFunction(() => !document.body.hasAttribute('data-occupe'));
+  await check('établissement fermé', () => Lire.parUuid('etablissements', S.route.shaddad.x).statut !== 'actif');
+  await click('.menu-gestes__bouton'); await click('[data-a=m1rouvrir]'); await fill('#modal [name=mdp]', 'PILIQI-demo-2027'); await click('#modal button[type=submit]'); await page.waitForFunction(() => !document.body.hasAttribute('data-occupe'));
+  await check('établissement rouvert', () => Lire.parUuid('etablissements', S.route.shaddad.x).statut === 'actif');
+  // 3. créer un compte dans un établissement, puis lui redonner l'accès : la personne choisit son mot de passe
+  await go('shaddad', { v: 'm', g: 'VIN', t: 'equipe' });
+  await click('[data-a=m1comptenew]'); await fill('#modal [name=nom]', 'P. Nouvel'); await click('#modal button[type=submit]'); await page.waitForFunction(() => !document.body.hasAttribute('data-occupe'));
+  await check('compte créé', () => Lire.ici('users').some(u => u.name === 'P. Nouvel' && u.mot_de_passe_est_l_identifiant === true));
+  await click('.carte-membre[aria-label="P. Nouvel"] .menu-gestes__bouton'); await click('.carte-membre[aria-label="P. Nouvel"] [data-a=m1acces]');
+  await click('#modal input[name=present][value="1"]'); await fill('#modal [name=nouveau_mdp]', 'Lumiere-2027'); await click('#modal button[type=submit]'); await page.waitForFunction(() => !document.body.hasAttribute('data-occupe'));
+  await check('mot de passe choisi', () => Lire.ici('users').find(u => u.name === 'P. Nouvel').mot_de_passe_est_l_identifiant === false);
+  // 4. l'administrateur ne voit aucun identifiant de connexion, dans la liste des comptes comme dans une fiche
+  await go('lfontaine', { v: 'soc', t: 'roles' });
+  await check('identifiants cachés (Comptes)', () => !/\b\d{8}\b/.test(document.querySelector('main').innerText));
+  await go('lfontaine', { v: 'm', g: 'VIN', t: 'equipe' });
+  await check('identifiants cachés (Équipe)', () => !/\b\d{8}\b/.test(document.querySelector('main').innerText));
   // 6. télécharger les documents
   await go('shaddad', { v: 's', t: 'dl' });
   await click('[data-a=dltout]'); await click('[data-a=dlgo]');
@@ -64,7 +62,7 @@ const { chromium } = require('playwright');
   await go('lferrand', { v: 'soc', t: 'id' });
   await check('lferrand sans identité', () => /Accès refusé/.test(document.querySelector('main').innerText));
   await go('lferrand', { v: 'soc', t: 'etabs' });
-  await check('lferrand ne crée pas d’établissement', () => !/Créer un établissement/.test(document.querySelector('header.fi-hd').innerText));
+  await check('lferrand ne crée pas d’établissement', () => !document.querySelector('[data-a=m1nouveau]') && /Établissements/.test(document.querySelector('main').innerText));
   await go('lfontaine', { v: 'soc', t: 'audit' });
   await check('journal réservé au propriétaire', () => /Accès refusé/.test(document.querySelector('main').innerText));
   console.log(ok.join('\n')); console.log(errs.length ? 'ERREURS\n' + errs.join('\n') : 'aucune erreur');

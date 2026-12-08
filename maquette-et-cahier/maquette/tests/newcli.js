@@ -8,7 +8,7 @@ const { chromium } = require('playwright');
   const W = ms => page.waitForTimeout(ms || 100);
   const ev = (fn, a) => page.evaluate(fn, a);
   const click = async sel => { const el = await page.$(sel); if (!el) throw new Error('absent : ' + sel); await el.click(); await W(); };
-  await ev(() => { S.tourOpen = false; S.per = 'paul'; S.route.paul = { v: 'home' }; render(); });
+  await ev(async () => { S.tourOpen = false; await Pont.regarder('paul'); S.route.paul = { v: 'home' }; render(); });
   const shot = async n => { if (outdir) await page.screenshot({ path: outdir + '/' + n + '.png' }); };
   const n = await ev(() => DIRX.length);
   for (let i = 0; i < n; i++) {
@@ -41,17 +41,17 @@ const { chromium } = require('playwright');
   }
   // persistance : rechargement de la page
   await page.reload(); await W(500);
-  const after = await ev(() => { S.per = 'paul'; S.route.paul = { v: 'home' }; render(); return { nl: NLIST(), side: document.querySelectorAll('#side [data-r*="onb"]').length, home: !!document.querySelector('main').innerText.match(/Dossiers en mise en place/) }; });
+  const after = await ev(async () => { await Pont.regarder('paul'); S.route.paul = { v: 'home' }; render(); return { nl: NLIST(), side: document.querySelectorAll('#side [data-r*="onb"]').length, home: !!document.querySelector('main').innerText.match(/Dossiers en mise en place/) }; });
   console.log('après rechargement :', JSON.stringify(after));
   await shot('n-home');
   // tous les écrans des nouveaux dossiers, pour chaque personne du cabinet
-  const bad = await ev(() => { const out = []; for (const per of Object.keys(PER).filter(k => PER[k].sp === 'cab')) for (const d of NLIST()) for (const t of ['onb', 'fiche', 'mission']) { S.per = per; S.route[per] = { v: 'dos', d, t }; try { render(); const m = document.querySelector('main').innerText; if (/indisponible|undefined|NaN/.test(m)) out.push(per + ' ' + d + ' ' + t + ' : ' + (m.match(/.{0,40}(indisponible|undefined|NaN).{0,40}/) || [''])[0]); } catch (e) { out.push(per + ' ' + d + ' ' + t + ' : ' + e.message); } } return out; });
+  const bad = await ev(async () => { const out = []; for (const per of Object.keys(AUTEURS).filter(k => personne(k).sp === 'cab')) for (const d of NLIST()) for (const t of ['onb', 'fiche', 'mission']) { await Pont.regarder(per); S.route[per] = { v: 'dos', d, t }; try { render(); const m = document.querySelector('main').innerText; if (/indisponible|undefined|NaN/.test(m)) out.push(per + ' ' + d + ' ' + t + ' : ' + (m.match(/.{0,40}(indisponible|undefined|NaN).{0,40}/) || [''])[0]); } catch (e) { out.push(per + ' ' + d + ' ' + t + ' : ' + e.message); } } return out; });
   console.log('écrans en défaut :', bad.length); bad.slice(0, 10).forEach(x => console.log('  ' + x));
   // fiche des dossiers existants, côté cabinet et dans le miroir du client
-  const fiche = await ev(() => { const out = []; for (const d of DLIST) { S.per = 'paul'; S.route.paul = { v: 'dos', d, t: 'fiche' }; render(); const m = document.querySelector('main').innerText; if (/undefined|NaN|indisponible/.test(m)) out.push('cab ' + d); } return out; });
+  const fiche = await ev(async () => { const out = []; for (const d of DLIST) { await Pont.regarder('paul'); S.route.paul = { v: 'dos', d, t: 'fiche' }; render(); const m = document.querySelector('main').innerText; if (/undefined|NaN|indisponible/.test(m)) out.push('cab ' + d); } return out; });
   console.log('fiches existantes en défaut :', JSON.stringify(fiche));
-  await ev(() => { S.per = 'paul'; S.route.paul = { v: 'dos', d: '0641', t: 'fiche' }; render(); }); await shot('n-fiche-0641');
-  await ev(() => { S.per = 'shaddad'; S.route.shaddad = { v: 'mir', t: 'fiche' }; render(); });
+  await ev(async () => { await Pont.regarder('paul'); S.route.paul = { v: 'dos', d: '0641', t: 'fiche' }; render(); }); await shot('n-fiche-0641');
+  await ev(async () => { await Pont.regarder('shaddad'); S.route.shaddad = { v: 'mir', t: 'fiche' }; render(); });
   const mir = await ev(() => ({ txt: document.querySelector('main').innerText.slice(0, 200), budget: /Budget temps/.test(document.querySelector('main').innerText) }));
   console.log('miroir fiche :', JSON.stringify(mir));
   console.log('erreurs :', errs.length); errs.slice(0, 10).forEach(e => console.log('  ' + e));

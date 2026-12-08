@@ -8,7 +8,7 @@ const { chromium } = require('playwright');
   page.on('pageerror', e => errs.push('pageerror: ' + e.message));
   await page.goto('file://' + file); await page.waitForTimeout(300);
   await page.evaluate(() => { localStorage.clear(); S = initState(); S.tourOpen = false; render(); });
-  const go = (per, r) => page.evaluate(([per, r]) => { S.per = per; S.route[per] = r; closeModal(); document.querySelectorAll('.toast').forEach(t => t.remove()); render(); }, [per, r]);
+  const go = (per, r) => page.evaluate(async ([per, r]) => { await Pont.regarder(per); S.route[per] = r; closeModal(); document.querySelectorAll('.toast').forEach(t => t.remove()); render(); }, [per, r]);
   const t = (c, m) => (c ? ok : errs).push((c ? '' : 'ÉCHEC : ') + m);
   const has = sel => page.evaluate(s => !!document.querySelector(s), sel);
   const txt = () => page.evaluate(() => document.querySelector('main').innerText);
@@ -116,7 +116,7 @@ const { chromium } = require('playwright');
   });
 
   await step('cabinet : n’entre plus dans l’établissement', async () => {
-    await page.evaluate(() => { S.per = 'claire'; ouvrirLeClient('0641'); S.route.claire = { v: 'm', g: 'MTR', t: 'dash' }; render(); });
+    await page.evaluate(async () => { await Pont.regarder('claire'); ouvrirLeClient('0641'); S.route.claire = { v: 'm', g: 'MTR', t: 'dash' }; render(); });
     t(await page.evaluate(() => S.route.claire.v === 'dos' && S.route.claire.t === 'vach'), 'le tableau de bord de l’établissement mène à « Ventes et achats » du client');
     t(!(await has('main .db')) && await has('main .cpt'), 'ni tableau de bord de l’établissement, ni raccourcis : la comptabilité seulement');
   });

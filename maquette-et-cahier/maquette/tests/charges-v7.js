@@ -9,7 +9,7 @@ const { chromium } = require('playwright');
   let ok = 0; const ko = [];
   const t = (nom, v) => { if (v) ok++; else ko.push(nom); };
   const click = async sel => { const el = await page.$(sel); if (!el) throw new Error('absent : ' + sel); await el.click(); await W(); };
-  const qui = async (per, r) => { await ev(([per, r]) => { S.per = per; S.tourOpen = false; closeModal(); S.route[per] = r; render(); }, [per, r]); await W(); };
+  const qui = async (per, r) => { await ev(async ([per, r]) => { await Pont.regarder(per); S.tourOpen = false; closeModal(); S.route[per] = r; render(); }, [per, r]); await W(); };
   const ordre = () => ev(() => { const m = document.querySelector('main'), f = m.querySelector('.pc-filt'), a = m.querySelector('[data-gestes-des-charges]'), g = m.querySelector('[data-tableau-des-mois]');
     return { f: !!f, a: !!a, avant: !!(f && a && (f.compareDocumentPosition(a) & 4)), apres: !!(a && g && (a.compareDocumentPosition(g) & 4)), btns: a ? [...a.querySelectorAll('[data-a]')].map(x => x.dataset.a) : [], liste: !!m.querySelector('#liste-des-charges, [data-a="chcaseoff"]') }; });
 
@@ -51,7 +51,7 @@ const { chromium } = require('playwright');
   await click('main [data-a="chtypes"]');
   t('types : « Types de la société archivés », non coché', await ev(() => { const x = [...document.querySelectorAll('#modal input[name="archives"]')].find(x => x.closest('label').textContent.includes('Abonnement logiciel caisse')); return !!x && !x.checked && /Types de la société archivés/.test(document.querySelector('#modal').innerText); }));
   await ev(() => { [...document.querySelectorAll('#modal input[name="archives"]')].find(x => x.closest('label').textContent.includes('Abonnement logiciel caisse')).checked = true; }); await click('#modal button[form]');
-  t('types : coché → archivé, plus proposé', await ev(() => { const t = typesCh(PER[S.per].d).soc.find(x => x.l === 'Abonnement logiciel caisse'); return !!t && t.arch === 1 && !Object.values(typeOptionsCh(PER[S.per].d, 'fournitures')).flat().some(o => o[1].includes('Abonnement logiciel caisse')); }));
+  t('types : coché → archivé, plus proposé', await ev(() => { const t = typesCh(qui().d).soc.find(x => x.l === 'Abonnement logiciel caisse'); return !!t && t.arch === 1 && !Object.values(typeOptionsCh(qui().d, 'fournitures')).flat().some(o => o[1].includes('Abonnement logiciel caisse')); }));
   // 4. point vide → ajouter, type et mois choisis
   const vide = await ev(() => { const b = document.querySelector('main [data-a="chadd"][data-ym]'); return b ? { ty: b.dataset.ty, ym: b.dataset.ym } : null; });
   t('point vide cliquable', !!vide);
@@ -67,7 +67,7 @@ const { chromium } = require('playwright');
     const autre = await ev(m => { const b = [...document.querySelectorAll('main [data-a="chlm"]')].find(x => x.dataset.ym !== m && !x.classList.contains('vide')); return b ? b.dataset.ym : null; }, L0);
     t('liste : un autre mois à choisir', !!autre);
     if (autre) { await click(`main [data-a="chlm"][data-ym="${autre}"]`); t('liste : le mois choisi', await ev(m => document.querySelector('main [data-liste-du-mois]').dataset.listeDuMois === m && document.querySelector('main [data-a="chlm"][data-ym="' + m + '"]').getAttribute('aria-pressed') === 'true', autre)); }
-    t('liste : chaque ligne est du mois', await ev(() => { const m = document.querySelector('main [data-liste-du-mois]').dataset.listeDuMois, d = PER[S.per].d; return [...document.querySelectorAll('main #liste-des-charges tr[data-charge]')].every(tr => chargesCh(d).some(x => x.id === tr.dataset.charge && x.ym === m)); }));
+    t('liste : chaque ligne est du mois', await ev(() => { const m = document.querySelector('main [data-liste-du-mois]').dataset.listeDuMois, d = qui().d; return [...document.querySelectorAll('main #liste-des-charges tr[data-charge]')].every(tr => chargesCh(d).some(x => x.id === tr.dataset.charge && x.ym === m)); }));
     t('liste : aucun nombre sur les boutons de mois', await ev(() => [...document.querySelectorAll('main [data-a="chlm"]')].every(b => !/\d/.test(b.textContent))));
     const c = await ev(() => { const b = document.querySelector('main [data-a="chcase"]'); return { ty: b.dataset.ty, ym: b.dataset.ym }; });
     await click(`main [data-a="chcase"][data-ty="${c.ty}"][data-ym="${c.ym}"]`);
@@ -77,10 +77,10 @@ const { chromium } = require('playwright');
   // 5. crédit de TVA, sur la page TVA : déjà indiqué → pas de bouton « Indiquer », seulement « Modifier »
   await qui(await ev(() => S.per), { v: 'fin', t: 'tva' });
   t('crédit : sur la page TVA, en pleine largeur', await ev(() => { const el = document.querySelector('main #credit-de-tva, main [data-message-de-la-tva]'); return !!el && el.getBoundingClientRect().width > document.querySelector('main').getBoundingClientRect().width * 0.6; }));
-  const cr = await ev(() => ({ indiquer: !!document.querySelector('main [data-a="crdecl"]'), modifier: !!document.querySelector('main [data-a="crmod"]'), credit: creditsCh(PER[S.per].d).length }));
+  const cr = await ev(() => ({ indiquer: !!document.querySelector('main [data-a="crdecl"]'), modifier: !!document.querySelector('main [data-a="crmod"]'), credit: creditsCh(qui().d).length }));
   t('crédit : déjà indiqué → pas de « Indiquer »', cr.credit ? !cr.indiquer : cr.indiquer);
   if (cr.modifier) { await click('main [data-a="crmod"]'); t('crédit : Modifier propose la déclaration', await ev(() => !!document.querySelector('#modal select[name="per"]'))); await click('#modal [data-a="mclose"]'); }
-  const refus = await ev(() => { const n = document.querySelectorAll('#toasts .fi-nt').length; A.crdecl({ d: PER[S.per].d }); return { modal: !!document.querySelector('#modal form[data-f="crdecl"]'), toast: document.querySelectorAll('#toasts .fi-nt').length > n }; });
+  const refus = await ev(() => { const n = document.querySelectorAll('#toasts .fi-nt').length; A.crdecl({ d: qui().d }); return { modal: !!document.querySelector('#modal form[data-f="crdecl"]'), toast: document.querySelectorAll('#toasts .fi-nt').length > n }; });
   t('crédit : un second crédit est refusé', cr.credit ? !refus.modal && refus.toast : true);
   // 6. comptable (cabinet) : les mêmes gestes, au même endroit
   for (const [per, d] of [['paul', '0641'], ['claire', '0702']]) {

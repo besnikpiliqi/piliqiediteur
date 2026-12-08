@@ -15,10 +15,10 @@ function rateOpts(r, d) {
   const dom = (DOS[d].feats || {}).dom || r === 8.5 || r === 2.1;
   return [0, 2.1, 5.5, 8.5, 10, 20].filter(v => dom || (v !== 2.1 && v !== 8.5)).map(v => `<option value="${v}"${v === r ? ' selected' : ''}>${v ? String(v).replace('.', ',') + ' %' + (v === 2.1 || v === 8.5 ? ' (DOM)' : '') : 'Sans TVA'}</option>`).join('');
 }
-const inEtab = (d, mg, mode) => { if (mode === 'cab' || !isSoc()) return true; const sc = scope(); return !sc.mgs || sc.mgs.includes(mg || ((ETABS[d] || [])[0] || [])[0]); };
+const inEtab = (d, mg, mode) => { if (mode === 'cab' || !estSociete()) return true; const sc = perimetre(); return !sc.mgs || sc.mgs.includes(mg || ((ETABS[d] || [])[0] || [])[0]); };
 function chScope(d, L, mode) {
-  if (mode === 'cab' || !isSoc()) return L;
-  const sc = scope(), me = PER[S.per].n;
+  if (mode === 'cab' || !estSociete()) return L;
+  const sc = perimetre(), me = qui().n;
   if (sc.chg === 'all') return L;
   if (sc.chg === 'etab') return L.filter(x => x.mg && (sc.mgs || []).includes(x.mg));
   return L.filter(x => x.by === me);
@@ -31,7 +31,7 @@ function declared(d, dt) {
 
 /* ================================================================== CHARGES */
 function pgCharges(d, r, mode) {
-  const D = DOS[d], cab = mode === 'cab', mir = r.v === 'mir', sc = scope(), me = PER[S.per].n;
+  const D = DOS[d], cab = mode === 'cab', mir = r.v === 'mir', sc = perimetre(), me = qui().n;
   const all = chScope(d, chargesOf(d), mode).filter(x => (x.dt || TODAY) >= '2027-01-01');
   const multi = (ETABS[d] || []).length > 1, m = r.m || '2027-11', ty = r.ty || '';
   const cnt = k => all.filter(x => x.st === k).length, val = all.filter(x => x.st === 'ok');
@@ -79,7 +79,7 @@ function pgCharges(d, r, mode) {
 
 /* ------------------------------------------------------------------ dépôt d’une charge */
 A.chadd = affichage(ds => {
-  const d = ds.d || PER[S.per].d, cab = !isSoc(), sc = scope(), all = ETABS[d] || [];
+  const d = ds.d || qui().d, cab = !estSociete(), sc = perimetre(), all = ETABS[d] || [];
   const etabs = all.filter(m => cab || !sc.mgs || sc.mgs.includes(m[0]));
   openModal(cab ? 'Saisir une charge' : 'Ajouter une charge', `<form data-f="chadd" id="f-chadd" class="stack"><input type="hidden" name="d" value="${d}">
     <div class="attrow"><label class="b q s filebtn">${ic('clip', 16)}Photo ou PDF du justificatif<input type="file" name="file" accept=".pdf,image/*" data-c="upfile"></label><span class="fname muted small">Exemple joint : « ticket-fournitures-etablissement.jpg »</span></div>
@@ -96,21 +96,21 @@ A.chadd = affichage(ds => {
     btn('Annuler', 'mclose', {}, 'q') + `<button class="b p" type="submit" form="f-chadd">${ic('upload', 16)}${cab ? 'Enregistrer' : 'Déposer'}</button>`);
 });
 F.chadd = ecrit('transition.e', f => {
-  const d = f.get('d'), cab = !isSoc(), file = f.get('file'), fn = file && file.name ? file.name : 'ticket-fournitures-etablissement.jpg';
+  const d = f.get('d'), cab = !estSociete(), file = f.get('file'), fn = file && file.name ? file.name : 'ticket-fournitures-etablissement.jpg';
   const nofig = !!f.get('nofig') && !cab, ty = f.get('ty'), r = parseFloat(f.get('r')) || 0, ttc = pc2(f.get('ttc')), four = (f.get('four') || '').trim(), dt = f.get('dt') || TODAY;
   if (!nofig && (!ttc || !four)) return toast('Indiquez le fournisseur et le montant TTC, ou déposez la photo seule.', 'warn');
   const ht = r ? rnd(ttc / (1 + r / 100)) : ttc, multi = (ETABS[d] || []).length > 1, mg = multi ? (f.get('mg') || null) : null;
-  const p = { id: uid('pc'), d, src: cab ? 'cabinet' : 'client', by: PER[S.per].n, recu: TODAY, fn, four: nofig ? null : four, t: null, num: nofig ? null : 'Ticket du ' + fds(dt), dt, ech: dt,
+  const p = { id: uid('pc'), d, src: cab ? 'cabinet' : 'client', by: qui().n, recu: TODAY, fn, four: nofig ? null : four, t: null, num: nofig ? null : 'Ticket du ' + fds(dt), dt, ech: dt,
     l: nofig ? [] : [{ a: CHG_ACC[ty], ht, r }], ttc: nofig ? null : ttc, conf: nofig ? 0 : 92, st: 'todo', kind: 'achat', paid: 'cb', ty: nofig ? null : ty, mg, lib: nofig ? 'Photo d’un justificatif (déposée sans les chiffres)' : tyLab(ty) };
   if (nofig) p.sc = 1;
   const nd = nofig ? null : autoNd(ty, ttc); if (nd) p.nd = nd;
   S.PC.push(p);
   if (cab) {
     bookPiece(p);
-    notify('soc:' + d, PER[S.per].n + ' a saisi une charge : ' + four + ' (' + eur(ttc) + ')', { v: 'fin', t: 'charges', m: dt.slice(0, 7) }); S.nt[0].mg = mg;
+    notify('soc:' + d, qui().n + ' a saisi une charge : ' + four + ' (' + eur(ttc) + ')', { v: 'fin', t: 'charges', m: dt.slice(0, 7) }); S.nt[0].mg = mg;
     logA(d, 'a saisi la charge « ' + four + ' » (' + eur(ttc) + ')');
   } else {
-    notify('cab:' + d, PER[S.per].n + (nofig ? ' a déposé une photo de justificatif sans les chiffres' : ' a déposé une charge : ' + four + ' (' + eur(ttc) + ')'), { v: 'dos', d, t: 'charges', m: dt.slice(0, 7) });
+    notify('cab:' + d, qui().n + (nofig ? ' a déposé une photo de justificatif sans les chiffres' : ' a déposé une charge : ' + four + ' (' + eur(ttc) + ')'), { v: 'dos', d, t: 'charges', m: dt.slice(0, 7) });
     logA(d, nofig ? 'a déposé une photo de justificatif sans les chiffres' : 'a déposé la charge « ' + four + ' » (' + eur(ttc) + ')');
   }
   tick(1); closeModal(); toast(cab ? 'Charge enregistrée et validée' : 'Charge déposée : le cabinet la reçoit aussitôt', 'ok'); render();
@@ -162,7 +162,7 @@ F.chval = ecrit('transition.b', f => {
   if (e.ch) { if (note) e.ch.note = note; if (changed && (p.l || []).length) e.ch.adj = 1; }
   const bid = f.get('bk'); if (bid) { const b = S.B.find(x => x.id === bid); if (b) applyBank(b); }
   S.req.filter(q => q.pc === p.id && q.st !== 'done' && q.st !== 'cancel').forEach(q => { q.st = 'closed'; });
-  notify('soc:' + d, PER[S.per].n + ' a validé la charge « ' + p.four + ' » (' + eur(p.ttc) + ')' + (p.nd ? ' · TVA ' + (p.nd === 'carb80' ? 'récupérable à 80 %' : 'non récupérable') : ''), { v: 'fin', t: 'charges', m: (p.dt || TODAY).slice(0, 7) }); S.nt[0].mg = p.mg || null;
+  notify('soc:' + d, qui().n + ' a validé la charge « ' + p.four + ' » (' + eur(p.ttc) + ')' + (p.nd ? ' · TVA ' + (p.nd === 'carb80' ? 'récupérable à 80 %' : 'non récupérable') : ''), { v: 'fin', t: 'charges', m: (p.dt || TODAY).slice(0, 7) }); S.nt[0].mg = p.mg || null;
   logA(d, 'a validé la charge « ' + p.four + ' » (' + tyLab(ty).toLowerCase() + ', ' + eur(p.ttc) + ')' + (bid ? ' et rapproché le paiement' : ''));
   tick(2); closeModal(); toast('Charge validée et comptabilisée (' + esc(e.p) + ')', 'ok'); render();
 });
@@ -180,9 +180,9 @@ A.chrenv = affichage(ds => {
 F.chrenv = ecrit('transition.pc', f => {
   const p = S.PC.find(x => x.id === f.get('id')); if (!p) return;
   const d = p.d, tx = (f.get('tx') || '').trim() || f.get('why');
-  p.st = 'renv'; p.renv = { par: PER[S.per].n, by: S.per, dt: TODAY, at: stamp(), why: f.get('why'), motif: tx };
+  p.st = 'renv'; p.renv = { par: qui().n, by: S.per, dt: TODAY, at: stamp(), why: f.get('why'), motif: tx };
   S.req.unshift({ id: uid('q'), d, ty: 'chg', pc: p.id, by: S.per, at: stamp(), st: 'open', due: addDays(TODAY, 7), ti: 'Charge renvoyée : ' + (p.four || 'photo sans chiffres') + (p.ttc ? ' (' + eur(p.ttc) + ')' : ''), tx });
-  notify('soc:' + d, PER[S.per].n + ' vous a renvoyé une charge : ' + f.get('why').toLowerCase(), { v: 'fin', t: 'charges', m: (p.dt || TODAY).slice(0, 7) }); S.nt[0].mg = p.mg || null;
+  notify('soc:' + d, qui().n + ' vous a renvoyé une charge : ' + f.get('why').toLowerCase(), { v: 'fin', t: 'charges', m: (p.dt || TODAY).slice(0, 7) }); S.nt[0].mg = p.mg || null;
   logA(d, 'a renvoyé à la société la charge « ' + (p.four || 'photo sans chiffres') + ' » (' + f.get('why').toLowerCase() + ')'); tick(1); closeModal(); toast('Charge renvoyée : la société voit votre explication', 'ok'); render();
 });
 const FIXF = { pc36: 'facture-casque-audio-SAS-Mobile-Express.pdf' };
@@ -204,7 +204,7 @@ F.chfix = ecrit('transition.pc', f => {
   p.renv.fix = { by: S.per, at: stamp(), fn, tx }; p.st = 'todo'; p.fn = fn; p.recu = TODAY; p.conf = 97;
   if (p.id === 'pc36') { p.four = 'Boutique en ligne'; p.note = 'Facture refaite au nom de SAS Mobile Express, avec son SIREN : la TVA est récupérable.'; }
   S.req.filter(q => q.pc === p.id && q.st === 'open').forEach(q => { q.st = 'answered'; q.ans = { by: S.per, at: stamp(), tx: tx || 'Justificatif corrigé redéposé.', att: [fn] }; });
-  notify('cab:' + d, PER[S.per].n + ' a redéposé la charge « ' + p.four + ' » corrigée', { v: 'dos', d, t: 'charges', m: p.dt.slice(0, 7) });
+  notify('cab:' + d, qui().n + ' a redéposé la charge « ' + p.four + ' » corrigée', { v: 'dos', d, t: 'charges', m: p.dt.slice(0, 7) });
   logA(d, 'a redéposé la charge « ' + p.four + ' » corrigée (' + fn + ')'); tick(1); closeModal(); toast('Charge redéposée : elle repasse « À valider » au cabinet', 'ok'); render();
 });
 const SCPF = { pc35: { four: 'Parking Saint-Ambroise', ttc: 1250, r: 20, ty: 'transport_personnes', dt: '2027-11-30' } };
@@ -228,7 +228,7 @@ F.chsc = ecrit('transition.pc', f => {
   Object.assign(p, { four, ty, ttc, dt, ech: dt, num: 'Ticket du ' + fds(dt), l: [{ a: CHG_ACC[ty], ht, r }], lib: tyLab(ty) + ' · ' + four, conf: 100 });
   const nd = autoNd(ty, ttc); if (nd) p.nd = nd;
   if (p.st === 'renv') { p.st = 'todo'; p.renv.fix = { by: S.per, at: stamp(), tx: 'Chiffres complétés' }; S.req.filter(q => q.pc === p.id && q.st === 'open').forEach(q => { q.st = 'answered'; q.ans = { by: S.per, at: stamp(), tx: 'Chiffres complétés : ' + four + ', ' + eur(ttc) + '.' }; }); }
-  notify('cab:' + p.d, PER[S.per].n + ' a complété les chiffres d’une charge : ' + four + ' (' + eur(ttc) + ')', { v: 'dos', d: p.d, t: 'charges', m: dt.slice(0, 7) });
+  notify('cab:' + p.d, qui().n + ' a complété les chiffres d’une charge : ' + four + ' (' + eur(ttc) + ')', { v: 'dos', d: p.d, t: 'charges', m: dt.slice(0, 7) });
   logA(p.d, 'a complété les chiffres de la charge « ' + four + ' » (' + eur(ttc) + ')'); tick(1); closeModal(); toast('Chiffres envoyés : la charge passe « À valider » au cabinet', 'ok'); render();
 });
 A.chdel = ecrit('transition.pc', ds => {
@@ -267,7 +267,7 @@ F.chcorr = ecrit('transition.e', f => {
   if (ne.ch) { ne.ch.prev = e.id; ne.ch.by = c.by; ne.ch.vby = c.vby; ne.ch.vat = c.vat; }
   e.ch.annul = { by: S.per, at: stamp(), motif, ne: ne.id, xt: xt.id };
   if (p) p.e = ne.id;
-  notify('soc:' + d, PER[S.per].n + ' a corrigé la charge « ' + (c.four || '') + ' » : ' + motif, { v: 'fin', t: 'charges', m: dt.slice(0, 7) }); S.nt[0].mg = c.mg || null;
+  notify('soc:' + d, qui().n + ' a corrigé la charge « ' + (c.four || '') + ' » : ' + motif, { v: 'fin', t: 'charges', m: dt.slice(0, 7) }); S.nt[0].mg = c.mg || null;
   logA(d, 'a corrigé la charge « ' + (c.four || '') + ' » (' + motif + ')'); tick(2); closeModal(); toast('Correction enregistrée : extourne ' + esc(xt.p) + ' et nouvelle écriture ' + esc(ne.p), 'ok'); render();
 });
 A.chview = affichage(ds => {
@@ -375,7 +375,7 @@ F.book = ecrit('transition.b', f => {
   const what = p.kind === 'zt' ? 'le Z de caisse du ' + zNorm(p.z).per + (p.mg || p.z.mg ? ' (' + etabLab(p.d, p.mg || p.z.mg) + ')' : '') : p.kind === 'z' ? 'le Z de caisse du ' + p.z.per : p.kind === 'paie' ? 'le journal de paie de novembre' : (p.four || 'la pièce') + ' ' + (p.num || '');
   logA(p.d, 'a comptabilisé ' + what + (bid ? ' et rapproché le paiement' : ''));
   if (p.src !== 'pa' && p.src !== 'caisse') {
-    if (e.ch) { notify('soc:' + p.d, PER[S.per].n + ' a validé la charge « ' + p.four + ' » (' + eur(p.ttc || 0) + ')', { v: 'fin', t: 'charges', m: (p.dt || TODAY).slice(0, 7) }); S.nt[0].mg = p.mg || null; }
+    if (e.ch) { notify('soc:' + p.d, qui().n + ' a validé la charge « ' + p.four + ' » (' + eur(p.ttc || 0) + ')', { v: 'fin', t: 'charges', m: (p.dt || TODAY).slice(0, 7) }); S.nt[0].mg = p.mg || null; }
     else notify('soc:' + p.d, 'Votre document « ' + p.fn + ' » a été comptabilisé', { v: 'mc', t: 'docs' });
   }
   tick(2); toast(msg, 'ok');
@@ -452,15 +452,15 @@ function tvaCabAct(d, T, st, changed, due) {
   const D = DOS[d];
   if (st === 'todo') return can('prod') ? btn(ic('receipt', 16) + 'Préparer la déclaration', 'tvaprep', { d }, 'p') : '';
   if (st === 'prep') return can('prod') ? btn(ic('send', 16) + 'Envoyer au client pour accord', 'tvasend', { d }, 'p', changed) + `<span class="muted small">Le client voit la même page, avec un bouton « Donner mon accord ».</span>` : '';
-  if (st === 'sent') return `<span class="muted">${ic('info', 14)} En attente de l’accord de ${esc(PER[D.dir].n)} (envoyée ${ftime(T.sentAt)})</span>`;
+  if (st === 'sent') return `<span class="muted">${ic('info', 14)} En attente de l’accord de ${esc(personne(D.dir).n)} (envoyée ${ftime(T.sentAt)})</span>`;
   if (st === 'okc') return can('edi', 1) ? btn(ic('send', 16) + 'Télétransmettre à la DGFiP', 'tvaedi', { d }, 'p', changed) : `<span class="muted">${ic('lock', 14)} Télétransmission réservée à Paul R. et Claire D.</span>` + btn('Prévenir Paul R.', 'tvaping', { d }, 'q s', !!T.ping);
   if (st === 'edi') return `<span class="muted spin">${ic('refresh', 14)} Transmission EDI-TVA en cours…</span>`;
   return `${chip('Accusé de réception n° ' + esc(T.acc), 'ok')}<span class="muted small">Déposée ${ftime(T.ediAt)} par ${esc(pname(T.ediBy))} · ${T.snap.L32 ? 'prélèvement le ' + fd(due) : 'crédit de ' + eur(T.snap.L27 || 0) + ' reporté sur la déclaration suivante'} · écriture de liquidation passée</span>`;
 }
 function tvaSocAct(d, T, st, due, p) {
-  const sc = scope(), q = S.req.find(x => x.d === d && x.ty === 'tva' && x.ym === p && x.st === 'open');
+  const sc = perimetre(), q = S.req.find(x => x.d === d && x.ty === 'tva' && x.ym === p && x.st === 'open');
   if (st === 'sent' && q) return sc.accord ? btn(ic('check', 16) + 'Donner mon accord', 'tvaok', { id: q.id }, 'p') + btn(ic('chat', 16) + 'Poser une question', 'ask', { ctx: 'TVA ' + perNom(d) }, 'q') + `<span class="muted small">Le cabinet télétransmet dès votre accord.</span>`
-    : `<span class="muted">${ic('info', 14)} L’accord est donné par ${esc(PER[DOS[d].dir].n)}, propriétaire de la société.</span>`;
+    : `<span class="muted">${ic('info', 14)} L’accord est donné par ${esc(personne(DOS[d].dir).n)}, propriétaire de la société.</span>`;
   if (st === 'todo' || st === 'prep') return `<span class="muted">${ic('info', 14)} ${st === 'todo' ? 'Le cabinet prépare la déclaration à partir de la comptabilité.' : 'Préparée par le cabinet : elle vous sera envoyée pour accord.'}</span>`;
   if (st === 'okc') return `<span class="muted">${ic('check', 14)} Accord donné : le cabinet télétransmet.</span>`;
   if (st === 'edi') return `<span class="muted spin">${ic('refresh', 14)} Télétransmission en cours…</span>`;
@@ -537,8 +537,8 @@ A.tvasend = ecrit('transition.req', ds => {
   T.st = 'sent'; T.sentAt = stamp(); T.sentBy = S.per;
   S.req.unshift({ id: uid('q'), d, ty: 'tva', ym: p, by: S.per, at: stamp(), st: 'open', due: addDays(perDue(d), -4), ti: 'TVA ' + perNom(d) + ' à approuver : ' + tvaAmtTxt(T.snap), amt: T.snap.L32,
     tx: 'Votre déclaration de TVA ' + perNom(d) + ' est prête. Vérifiez l’explication et donnez votre accord : nous la télétransmettrons aussitôt.' });
-  notify('soc:' + d, PER[S.per].n + ' vous demande votre accord sur la TVA ' + perNom(d) + ' (' + tvaAmtTxt(T.snap) + ')', { v: 'fin', t: 'tva' });
-  logA(d, 'a envoyé la TVA ' + perNom(d) + ' au client pour accord'); tick(2); toast('Envoyée à ' + PER[D.dir].n + ' pour accord', 'ok'); render();
+  notify('soc:' + d, qui().n + ' vous demande votre accord sur la TVA ' + perNom(d) + ' (' + tvaAmtTxt(T.snap) + ')', { v: 'fin', t: 'tva' });
+  logA(d, 'a envoyé la TVA ' + perNom(d) + ' au client pour accord'); tick(2); toast('Envoyée à ' + personne(D.dir).n + ' pour accord', 'ok'); render();
 });
 const tvaAmtTxt = c => c.L32 ? eur(c.L32) + ' à payer' : c.L27 ? 'crédit de ' + eur(c.L27) : eur(0);
 A.tvaedi = ecrit('transition.e', ds => {
@@ -557,7 +557,7 @@ function finishEdi(d) {
 }
 A.tvaping = ecrit('transition.tva', ds => {
   const d = ds.d, T = S.tva[d][curPer(d)]; T.ping = stamp();
-  notify('per:paul', PER[S.per].n + ' : la TVA ' + perNom(d) + ' de ' + DOS[d].court + ' a l’accord du client, elle est prête à télétransmettre', { v: 'dos', d, t: 'tva' }, 'edi');
+  notify('per:paul', qui().n + ' : la TVA ' + perNom(d) + ' de ' + DOS[d].court + ' a l’accord du client, elle est prête à télétransmettre', { v: 'dos', d, t: 'tva' }, 'edi');
   toast('Paul R. a été prévenu', 'ok'); render();
 });
 
@@ -599,7 +599,7 @@ function regView(d, reg, r, multi) {
   return h;
 }
 function lpView(d, lp, mode, mir, multi) {
-  const cab = mode === 'cab', sc = scope(), canFix = !cab && (mir || sc.stock === 'all' || sc.stock === 'etab');
+  const cab = mode === 'cab', sc = perimetre(), canFix = !cab && (mir || sc.stock === 'all' || sc.stock === 'etab');
   const noid = lp.filter(y => !y.v || !y.v.pid);
   let h = noid.length ? callout('bad', plural(noid.length, 'rachat') + ' sans pièce d’identité', 'L’identité du vendeur et la pièce d’identité présentée sont obligatoires pour tout objet acheté à un particulier (art. 321-7 du code pénal).' + (cab ? ' La société a été sollicitée.' : ' Complétez la ligne : le cabinet est prévenu aussitôt.')) : '';
   const ctl = y => {
@@ -630,7 +630,7 @@ F.lpid = ecrit('transition.req', f => {
   const num = (f.get('num') || '').trim(); if (!num) return toast('Indiquez le numéro de la pièce.', 'warn');
   y.v.pid = { nat: f.get('nat'), num, dt: f.get('dt'), aut: (f.get('aut') || '').trim() }; y.fix = { by: S.per, at: stamp() };
   S.req.filter(q => q.d === d && q.st === 'open' && ((q.id === 'q7' && y.n === '2027-147') || q.lp === y.n)).forEach(q => { q.st = 'answered'; q.ans = { by: S.per, at: stamp(), tx: 'Pièce d’identité complétée dans le livre de police (' + y.v.pid.nat.toLowerCase() + ').' }; });
-  notify('cab:' + d, PER[S.per].n + ' a complété la pièce d’identité du rachat n° ' + y.n, { v: 'dos', d, t: 'stock', x: 'lp' });
+  notify('cab:' + d, qui().n + ' a complété la pièce d’identité du rachat n° ' + y.n, { v: 'dos', d, t: 'stock', x: 'lp' });
   logA(d, 'a complété la pièce d’identité du rachat n° ' + y.n + ' au livre de police'); tick(1); closeModal(); toast('Livre de police complété : le cabinet est prévenu', 'ok'); render();
 });
 A.lpchk = ecrit('transition.lpx', ds => {
@@ -651,7 +651,7 @@ function margeView(d, reg) {
   const rows = YM27.filter(ym => ym <= '2027-11').map(ym => Object.assign({ ym }, margeOf(reg, ym))).filter(x => x.n);
   const tot = rows.reduce((s, x) => ({ n: s.n + x.n, pv: s.pv + x.pv, pa: s.pa + x.pa, mt: s.mt + x.mt, tva: s.tva + x.tva, mb: s.mb + x.mb }), { n: 0, pv: 0, pa: 0, mt: 0, tva: 0, mb: 0 });
   const ex = reg.find(o => o.st === 'vendu' && o.reg === 'marge' && o.pv > o.pa);
-  const c = (isSoc() && scope().mgs) ? null : controls(d).find(x => x.ti === 'TVA sur marge : registre et caisses');
+  const c = (estSociete() && perimetre().mgs) ? null : controls(d).find(x => x.ti === 'TVA sur marge : registre et caisses');
   const cols = [{ h: 'Mois', k: x => mlab(x.ym) }, { h: 'Objets vendus', c: 'num', k: x => x.n }, { h: 'Prix de vente TTC', c: 'num', k: x => eur(x.pv) }, { h: 'Prix d’achat', c: 'num', k: x => eur(x.pa) }, { h: 'Marge TTC', c: 'num', k: x => eur(x.mt) }, { h: 'TVA sur marge', c: 'num', k: x => `<b>${eur(x.tva)}</b>` }, { h: 'Marge HT', c: 'num', k: x => eur(x.mb) }];
   return (c ? callout(c.st === 'ok' ? 'ok' : 'warn', c.ti, esc(c.tx)) : '') + card('TVA sur marge par mois', table(cols, rows, { cls: 'compact', foot: `<tr class="tot"><td><b>Total</b></td><td class="num"><b>${tot.n}</b></td><td class="num"><b>${eur(tot.pv)}</b></td><td class="num"><b>${eur(tot.pa)}</b></td><td class="num"><b>${eur(tot.mt)}</b></td><td class="num"><b>${eur(tot.tva)}</b></td><td class="num"><b>${eur(tot.mb)}</b></td></tr>` }) +
     (ex ? clair(`Exemple : ${ex.mod} acheté ${eur(ex.pa)} et revendu ${eur(ex.pv)}. Marge TTC ${eur(ex.pv - ex.pa)} ; TVA = ${eur(ex.pv - ex.pa)} × 20/120 = ${eur(ex.tva)} ; marge HT ${eur(ex.mb)}. Le prix d’achat n’est pas taxé : il va en ligne E2 de la CA3 (pour un objet vendu à perte, tout le prix) ; la marge HT va en ligne A1 et dans la base de la ligne 08, avec sa TVA.`) : ''));

@@ -7,7 +7,7 @@ const { chromium } = require('playwright');
     const page = await b.newPage({ viewport: { width: w, height: 900 } });
     page.on('pageerror', e => errs.push('pageerror: ' + e.message));
     await page.goto('file://' + file); await page.evaluate(() => localStorage.clear()); await page.reload(); await page.waitForTimeout(300);
-    await page.evaluate(([per, r]) => { S.per = per; S.tourOpen = false; S.route[per] = r; render(); }, [per, r]); await page.waitForTimeout(200);
+    await page.evaluate(async ([per, r]) => { await Pont.regarder(per); S.tourOpen = false; S.route[per] = r; render(); }, [per, r]); await page.waitForTimeout(200);
     const m = await page.evaluate(() => { const g = document.querySelector('main .pc-grid'), th = [...g.querySelectorAll('thead th')].pop(), gr = g.getBoundingClientRect(), tr = th.getBoundingClientRect(); return { dec: th.textContent, visible: tr.right <= gr.right + 1, defile: g.scrollWidth > g.clientWidth }; });
     if (m.dec === 'Déc.' && m.visible && !m.defile) ok++; else ko.push(per + ' ' + w + ' : ' + JSON.stringify(m));
     if (w === 1024) await page.screenshot({ path: out + '/charges-' + per + '-1024.png', clip: await page.evaluate(() => { const r = document.querySelector('main [data-tableau-des-mois]').closest('section, .fi-sec, .sec') || document.querySelector('main [data-tableau-des-mois]'); const b = r.getBoundingClientRect(); return { x: b.x, y: b.y + window.scrollY, width: b.width, height: Math.min(b.height, 700) }; }), fullPage: true });

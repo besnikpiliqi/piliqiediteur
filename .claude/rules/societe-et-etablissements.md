@@ -31,7 +31,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
 - Société et établissements : chaque société (un SIREN, un seul compte PILIQI) s'inscrit avec son seul propriétaire et naît avec au moins un établissement (décision du 08/12/2026).
   - Premier établissement :
     - Sur la page du lien d'inscription, une fois le SIREN contrôlé au répertoire Sirene, PILIQI montre la liste des établissements actifs du SIREN (nom, adresse, code d'activité) ; le propriétaire coche ceux qu'il gère dans PILIQI, au moins un, le siège étant coché d'avance quand il est seul ; pour chacun, PILIQI propose un code et les activités de son code d'activité, que le propriétaire confirme ; la saisie du NIC reste possible.
-    - Une société invitée par un cabinet d'expertise comptable fait le même choix sur la page de son invitation.
+    - Pour une société invitée par un cabinet d'expertise comptable, le cabinet fait ce choix en invitant ; la personne invitée le voit sur la page de son invitation, sans le changer, et refuse l'invitation s'il ne convient pas (voir « Cabinets d'expertise comptable »).
     - Un établissement en diffusion partielle (nom et adresse cachés au public) : son NIC se saisit à la main et son adresse se tape ; le courrier recommandé part toujours à l'adresse lue au registre national des entreprises.
     - Un commerçant ambulant, un artisan qui travaille chez ses clients ou un consultant à domicile a pour établissement celui du répertoire (souvent son domicile) : ses ventes sur les marchés ou chez le client sont celles de cet établissement.
   - Création des autres établissements :
@@ -96,7 +96,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Clôture de l'inscription :
     - Sans code au bout de 30 jours, ou par la procédure de l'éditeur, pour un refus ou pour un type d'activité choisi par erreur, à la demande de son propriétaire, l'inscription est close et le SIREN libéré.
     - L'adresse de son propriétaire cesse alors d'être une adresse de connexion, ce qu'un e-mail sans l'identifiant annonce à cette adresse : ce compte ne se connecte plus qu'avec son identifiant, l'adresse peut servir à une nouvelle inscription, et la propriété de l'inscription close ne se transmet plus (une transmission en attente s'annule).
-  - Avant la validation, aucune opération commerciale réelle (ticket, facture, avoir, paiement, devis numéroté, PDF d'un document, e-mail à un client, transmission). La société se configure (identité, établissements et leurs activités, équipe, catalogue et, dans un établissement qui a coché « Revente d'articles », achats) ; un cabinet d'expertise comptable configure de même son identité, ses établissements et ses collaborateurs.
+  - Avant la validation, aucune opération commerciale réelle (ticket, facture, avoir, paiement, devis numéroté, PDF d'un document, e-mail à un client, transmission). La société se configure (identité, établissements et leurs activités, équipe, catalogue et, dans un établissement qui a coché « Revente d'articles », achats) ; un cabinet d'expertise comptable configure de même son identité, ses établissements et les membres du cabinet.
   - Contrôle de chaque établissement :
     - Chaque nouvel établissement, changement de SIRET ou réouverture est contrôlé au répertoire Sirene avant toute vente.
     - Le premier contrôle concluant fixe le territoire de l'établissement, lu à la commune de son établissement (à défaut à son code postal), qui ne change plus ; aucun document de l'établissement n'est numéroté avant.

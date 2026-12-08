@@ -21,7 +21,7 @@ Décision de l'éditeur du 08/12/2026 : PILIQI ne repart pas de zéro ; une fois
 - **garder** : le nouveau PILIQI garde ce comportement tel quel ; les assertions se gardent telles quelles. Pour le module 1 et les tests généraux, la clé dit l'entrée sous laquelle le test continue.
 - **adapter** : le test reste et change ; « Ce qui change » dit quoi, par un code ci-dessous, et la règle de `.claude/rules/`, de `CLAUDE.md` ou l'écran ou le message de la maquette qui le change. Chaque assertion se garde, réécrite selon ces codes (par exemple « magasin » → « établissement », un refus qui devient « Page introuvable »).
 - **remplacer** : une entrée de `cahier/7` reprend le test et le fait disparaître comme test à part ; la clé la nomme. Ses assertions y sont portées, ou listées au compte rendu de l'état des lieux pour y être écrites.
-- **retirer** : seulement ce que le site de démonstration était, ou ce qu'une règle ou la maquette condamne ; l'entrée cite la règle et dit ce que l'assertion devient dans le nouveau PILIQI.
+- **retirer** : seulement ce que le site de démonstration était, le semis, supprimé (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6), ou ce qu'une règle ou la maquette condamne ; l'entrée cite la règle et dit ce que l'assertion devient dans le nouveau PILIQI.
 
 Les sorts se décident en lisant chaque fichier (son commentaire de classe, ses noms de tests, ses assertions), puis chaque test : un script relève dans le corps du test, son `setUp`, ses fournisseurs, les constantes de classe qu'il lit et ses assertions développées les marques de chaque code (`Magasin`, une page Livewire ou Filament, `assertForbidden()` ou « Accès refusé », `Collaborateur`, `TypeDActivite`, la démonstration…), et chaque test condamné ou partiellement touché par une règle a été lu et tranché à la main (vente du propriétaire, cabinet sans établissement, cabinet dans le panneau de son client, site de démonstration). Un test sans aucune de ces marques est « garder ».
 
@@ -47,6 +47,7 @@ Les sorts se décident en lisant chaque fichier (son commentaire de classe, ses 
 - **R3** : le test vérifie qu'un cabinet d'expertise comptable n'a jamais de magasin : un cabinet a désormais ses propres établissements. Règle : `CLAUDE.md`, « Produit » (« qui a, comme toute société, au moins un établissement, où il facture ses honoraires ») ; `cabinets.md`. Ce que l'assertion devient : un cabinet crée son établissement comme toute société (module 1, `Feature/Tenancy/CreerUnEtablissementTest`, variante du cabinet) ; la base n'a plus de garde qui refuse un établissement dans un cabinet.
 - **R4** : le test vérifie qu'un compte d'un cabinet lié, ou l'expert-comptable déclaré, écrit ou lit dans un établissement de son client ce que la règle lui interdit : une fiche de fournisseur, un achat, une pièce, un inventaire, les fiches des fournisseurs, les chiffres clés ou les graphiques du client. Règle : `cabinets.md`, « Le cabinet hors des établissements de son client (décision du 07/12/2026) » : « Ils ne voient ni les fiches des clients, des fournisseurs, des produits ou des services… », « Ils ne saisissent rien dans un établissement (ni vente, ni achat, ni fournisseur, ni inventaire, ni produit, ni réglage), et la base le refuse », « Ni le cabinet lié ni l'expert-comptable déclaré ne voient les chiffres clés ni les graphiques du tableau de bord de leur client ». Ce que l'assertion devient : le même geste est refusé : la base refuse l'écriture au nom d'un compte d'un cabinet ou de l'expert-comptable déclaré, et le panneau de l'établissement du client rend `page.introuvable` ; le cabinet ne lit que les pièces des huit cases, dans le dossier du client (« Ventes et achats »), au module 14.
 - **R5** : le test part d'une société inscrite sans aucun établissement : cet état n'existe plus. Règle : `societe-et-etablissements.md`, « Société et établissements » : « naît avec au moins un établissement (décision du 08/12/2026) » ; module 1, `tests/Feature/Inscription/PremierEtablissementTest` · `test_etablissements_choisis_a_l_inscription` (« au moins un »). Ce que l'assertion devient : l'inscription crée le ou les établissements cochés (module 1, `PremierEtablissementTest`) ; aucun écran ni aucune redirection « aucun établissement » ne sert à une société ; le cas réel qui reste, un compte sans établissement actif (tous fermés, ou aucun dans sa portée), est celui des tests « sans établissement actif ».
+- **R6** : le test vérifie le semis (`php artisan db:seed`, `SemisComplet`, ses états et ses comptes, son refus hors du développement, son mot de passe, `SemisEnCours`) : le semis est supprimé. Règle : `CLAUDE.md`, point 6, décision de l'éditeur du 08/12/2026 : « Le premier lot du code retire tout le semis (`database/seeders/`, `SemisComplet`, ses tests du groupe `semis`, la tâche « Semis complet » de la CI) ; aucun lot n'en recrée. » Ce que l'assertion devient : rien : le semis n'existe plus ; une table se remplit par les gestes de l'écran, ou par les fabriques dans les tests ; l'absence du semis est vérifiée par `tests/Unit/Qualite/SemisAbsentTest` · `test_aucun_semis` (tests généraux). Un test retiré n'a pas de clé de module (« — »).
 
 ## Comment le fichier d'un module reprend les tests existants qui lui reviennent
 
@@ -56,7 +57,7 @@ Les sorts se décident en lisant chaque fichier (son commentaire de classe, ses 
 4. Une assertion que l'entrée choisie ne porte pas encore se liste au compte rendu du module, avec le texte à écrire, comme le présent état des lieux l'a fait pour le module 1 et les tests généraux. Une entrée marquée « Entrée à créer » attend son entrée nouvelle, au nom proposé.
 5. Le module garde le sort, ou le change en disant pourquoi (une règle nouvelle, une décision de l'éditeur) : le contrôle C18 ne laisse aucun test sans entrée ni aucune entrée sans test.
 
-Pour le module 1 et les tests généraux, déjà écrits, chaque test « garder », « adapter » ou « remplacer » cite l'entrée la plus proche, choisie parmi les fichiers de test du cahier qui reprennent son fichier, d'après les mots de son nom, de ses gestes et de ses assertions ; 264 tests n'y ont pas d'entrée qui les porte vraiment et sont marqués « Entrée à créer ». Les assertions que l'entrée citée ne porte pas sont listées au compte rendu de l'état des lieux, avec le texte à écrire : les deux fichiers sont produits par un autre travail et ne se modifient pas ici.
+Pour le module 1 et les tests généraux, déjà écrits, chaque test « garder », « adapter » ou « remplacer » cite l'entrée la plus proche, choisie parmi les fichiers de test du cahier qui reprennent son fichier, d'après les mots de son nom, de ses gestes et de ses assertions ; 255 tests n'y ont pas d'entrée qui les porte vraiment et sont marqués « Entrée à créer ». Les assertions que l'entrée citée ne porte pas sont listées au compte rendu de l'état des lieux, avec le texte à écrire : les deux fichiers sont produits par un autre travail et ne se modifient pas ici.
 
 ## Le contrôle C18
 
@@ -64,7 +65,7 @@ Pour le module 1 et les tests généraux, déjà écrits, chaque test « garder 
 
 ## Totaux
 
-- Fichiers de `tests/` : 635 (600 en PHP), dont 557 avec des tests ; sorts des fichiers : garder 125, adapter 453, remplacer 2, retirer 55.
+- Fichiers de `tests/` : 635 (600 en PHP), dont 557 avec des tests ; sorts des fichiers : garder 123, adapter 451, remplacer 2, retirer 59.
 - Tests : 5626 (5269 méthodes PHPUnit, 357 tests Pest).
 - Appels d'assertion écrits dans le code de `tests/` : 22057 ; développés test par test (chaque test reçoit aussi ceux des aides qu'il appelle, de son `setUp` et de son `tearDown`) : 52436 assertions dans les entrées.
 
@@ -72,10 +73,10 @@ Pour le module 1 et les tests généraux, déjà écrits, chaque test « garder 
 
 | Sort | Tests | Assertions |
 |---|---:|---:|
-| garder | 892 | 5013 |
-| adapter | 4448 | 44394 |
+| garder | 884 | 4970 |
+| adapter | 4445 | 43956 |
 | remplacer | 8 | 34 |
-| retirer | 278 | 2995 |
+| retirer | 289 | 3476 |
 | **Total** | **5626** | **52436** |
 
 ### Par module
@@ -96,8 +97,8 @@ Pour le module 1 et les tests généraux, déjà écrits, chaque test « garder 
 | 14 | 11 | 213 | 0 | 35 | 259 | 3149 |
 | 15 | 0 | 11 | 0 | 0 | 11 | 91 |
 | 19 | 19 | 166 | 0 | 233 | 418 | 5189 |
-| tests généraux | 217 | 117 | 8 | 0 | 342 | 2569 |
-| **Total** | 892 | 4448 | 8 | 278 | **5626** | **52436** |
+| tests généraux | 209 | 114 | 8 | 11 | 342 | 2569 |
+| **Total** | 884 | 4445 | 8 | 289 | **5626** | **52436** |
 
 ### Par dossier de tests
 
@@ -107,14 +108,14 @@ Pour le module 1 et les tests généraux, déjà écrits, chaque test « garder 
 | `Browser` | 8 | 0 | 30 | 0 | 0 | 30 | 410 |
 | `Browser/Balayage` | 7 | 0 | 20 | 0 | 3 | 23 | 1128 |
 | `Browser/Demonstration` | 3 | 0 | 0 | 0 | 8 | 8 | 278 |
-| `Browser/Parcours` | 52 | 0 | 283 | 0 | 13 | 296 | 11994 |
+| `Browser/Parcours` | 52 | 0 | 282 | 0 | 14 | 296 | 11994 |
 | `Browser/Support` | 17 | 0 | 0 | 0 | 0 | 0 | 0 |
-| `Feature` | 9 | 32 | 6 | 0 | 0 | 38 | 450 |
+| `Feature` | 9 | 25 | 4 | 0 | 9 | 38 | 450 |
 | `Feature/Achats` | 16 | 5 | 181 | 0 | 0 | 186 | 1215 |
 | `Feature/Authorization` | 31 | 33 | 195 | 0 | 1 | 229 | 1775 |
 | `Feature/Cabinets` | 24 | 63 | 315 | 0 | 25 | 403 | 4065 |
 | `Feature/CaisseSecurisee` | 16 | 38 | 205 | 0 | 0 | 243 | 1318 |
-| `Feature/Calendrier` | 10 | 39 | 58 | 0 | 0 | 97 | 624 |
+| `Feature/Calendrier` | 10 | 38 | 58 | 0 | 1 | 97 | 624 |
 | `Feature/Catalogue` | 6 | 3 | 30 | 0 | 0 | 33 | 154 |
 | `Feature/Charges` | 12 | 4 | 117 | 0 | 0 | 121 | 1167 |
 | `Feature/Contacts` | 11 | 5 | 97 | 0 | 2 | 104 | 874 |
@@ -149,15 +150,15 @@ Pour le module 1 et les tests généraux, déjà écrits, chaque test « garder 
 
 | Code | Tests |
 |---|---:|
-| A1 | 3964 |
-| A2 | 1870 |
+| A1 | 3961 |
+| A2 | 1869 |
 | A3 | 261 |
-| A4 | 521 |
+| A4 | 520 |
 | A5 | 263 |
 | A6 | 30 |
 | A7 | 7 |
 | A8 | 123 |
-| A9 | 11 |
+| A9 | 10 |
 | A10 | 77 |
 | A11 | 39 |
 | A12 | 3 |
@@ -166,6 +167,7 @@ Pour le module 1 et les tests généraux, déjà écrits, chaque test « garder 
 | R3 (retirer) | 4 |
 | R4 (retirer) | 15 |
 | R5 (retirer) | 8 |
+| R6 (retirer) | 11 |
 
 ## La preuve que l'extraction n'a rien perdu
 

@@ -1,20 +1,20 @@
 # `tests/Feature/DatabaseSeederTest.php`
 
-- **Sort du fichier** : garder
+- **Sort du fichier** : retirer
 - **Module** : tests généraux (7)
-- **Objet** : Semis d'un poste de développement : arrêté, son code reste tel quel (`CLAUDE.md`, point 6) ; ses tests ne tournent qu'à la main.
-- **Tests** : 7 ; **assertions** (développées dans les aides) : 37 ; sorts : garder 7
+- **Objet** : Semis d'un poste de développement : supprimé (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6).
+- **Tests** : 7 ; **assertions** (développées dans les aides) : 37 ; sorts : retirer 7
 
 ## `test_le_semis_est_refuse_en_production_sans_rien_ecrire`
 
 - **Ligne** : 41
-- **Sort** : garder
+- **Sort** : retirer
 - **Module** : tests généraux
-- **Clé** : `tests/Unit/Qualite/OrganisationDesTestsTest` · `test_chaque_test_de_concurrence_dans_son_groupe`
-- **Entrée à créer** : `tests/Feature/DatabaseSeederTest` · `test_le_semis_est_refuse_en_production_sans_rien_ecrire` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : —
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
-- **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
+- **Raison du retrait** : le test vérifie le semis, supprimé (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6) : « Le premier lot du code retire tout le semis (`database/seeders/`, `SemisComplet`, ses tests du groupe `semis`, la tâche « Semis complet » de la CI) ; aucun lot n'en recrée. »
+- **Ce que les assertions deviennent** : rien : le semis n'existe plus ; une table se remplit par les gestes de l'écran, ou par les fabriques dans les tests ; l'absence du semis est vérifiée par `tests/Unit/Qualite/SemisAbsentTest` · `test_aucun_semis` (tests généraux).
 - **Assertions** (5) :
 
 ~~~~~
@@ -28,13 +28,13 @@
 ## `test_le_semis_est_refuse_avec_un_fournisseur_reel_sans_rien_ecrire`
 
 - **Ligne** : 71
-- **Sort** : garder
+- **Sort** : retirer
 - **Module** : tests généraux
-- **Clé** : `tests/Unit/Qualite/OrganisationDesTestsTest` · `test_chaque_test_de_concurrence_dans_son_groupe`
-- **Entrée à créer** : `tests/Feature/DatabaseSeederTest` · `test_le_semis_est_refuse_avec_un_fournisseur_reel_sans_rien_ecrire` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : —
 - **Données de départ** : préparation : setUp, DataProvider ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
-- **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
+- **Raison du retrait** : le test vérifie le semis, supprimé (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6) : « Le premier lot du code retire tout le semis (`database/seeders/`, `SemisComplet`, ses tests du groupe `semis`, la tâche « Semis complet » de la CI) ; aucun lot n'en recrée. »
+- **Ce que les assertions deviennent** : rien : le semis n'existe plus ; une table se remplit par les gestes de l'écran, ou par les fabriques dans les tests ; l'absence du semis est vérifiée par `tests/Unit/Qualite/SemisAbsentTest` · `test_aucun_semis` (tests généraux).
 - **Assertions** (5) :
 
 ~~~~~
@@ -48,13 +48,13 @@
 ## `test_le_semis_est_refuse_sans_qpdf_en_disant_quoi_ecrire_sans_rien_ecrire`
 
 - **Ligne** : 86
-- **Sort** : garder
+- **Sort** : retirer
 - **Module** : tests généraux
-- **Clé** : `tests/Unit/Qualite/OrganisationDesTestsTest` · `test_chaque_test_de_concurrence_dans_son_groupe`
-- **Entrée à créer** : `tests/Feature/DatabaseSeederTest` · `test_le_semis_est_refuse_sans_qpdf_en_disant_quoi_ecrire_sans_rien_ecrire` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : —
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
-- **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
+- **Raison du retrait** : le test vérifie le semis, supprimé (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6) : « Le premier lot du code retire tout le semis (`database/seeders/`, `SemisComplet`, ses tests du groupe `semis`, la tâche « Semis complet » de la CI) ; aucun lot n'en recrée. »
+- **Ce que les assertions deviennent** : rien : le semis n'existe plus ; une table se remplit par les gestes de l'écran, ou par les fabriques dans les tests ; l'absence du semis est vérifiée par `tests/Unit/Qualite/SemisAbsentTest` · `test_aucun_semis` (tests généraux).
 - **Assertions** (6) :
 
 ~~~~~
@@ -69,13 +69,13 @@
 ## `test_le_semis_est_refuse_dans_une_base_qui_a_deja_des_societes`
 
 - **Ligne** : 98
-- **Sort** : garder
+- **Sort** : retirer
 - **Module** : tests généraux
-- **Clé** : `tests/Unit/Qualite/OrganisationDesTestsTest` · `test_chaque_test_de_concurrence_dans_son_groupe`
-- **Entrée à créer** : `tests/Feature/DatabaseSeederTest` · `test_le_semis_est_refuse_dans_une_base_qui_a_deja_des_societes` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : —
 - **Données de départ** : préparation : setUp ; aides : `inscrireUneSociete()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
-- **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
+- **Raison du retrait** : le test vérifie le semis, supprimé (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6) : « Le premier lot du code retire tout le semis (`database/seeders/`, `SemisComplet`, ses tests du groupe `semis`, la tâche « Semis complet » de la CI) ; aucun lot n'en recrée. »
+- **Ce que les assertions deviennent** : rien : le semis n'existe plus ; une table se remplit par les gestes de l'écran, ou par les fabriques dans les tests ; l'absence du semis est vérifiée par `tests/Unit/Qualite/SemisAbsentTest` · `test_aucun_semis` (tests généraux).
 - **Assertions** (4) :
 
 ~~~~~
@@ -88,12 +88,13 @@
 ## `test_un_mot_de_passe_commun_hors_de_la_regle_est_refuse_sans_rien_ecrire`
 
 - **Ligne** : 119
-- **Sort** : garder
+- **Sort** : retirer
 - **Module** : tests généraux
-- **Clé** : `tests/Unit/Qualite/OrganisationDesTestsTest` · `test_phpunit_hors_du_navigateur_et_pest_dedans`
+- **Clé** : —
 - **Données de départ** : préparation : setUp, DataProvider ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
-- **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
+- **Raison du retrait** : le test vérifie le semis, supprimé (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6) : « Le premier lot du code retire tout le semis (`database/seeders/`, `SemisComplet`, ses tests du groupe `semis`, la tâche « Semis complet » de la CI) ; aucun lot n'en recrée. »
+- **Ce que les assertions deviennent** : rien : le semis n'existe plus ; une table se remplit par les gestes de l'écran, ou par les fabriques dans les tests ; l'absence du semis est vérifiée par `tests/Unit/Qualite/SemisAbsentTest` · `test_aucun_semis` (tests généraux).
 - **Assertions** (5) :
 
 ~~~~~
@@ -107,13 +108,13 @@
 ## `test_le_mot_de_passe_commun_va_a_chaque_compte_sauf_s_il_contient_son_identifiant`
 
 - **Ligne** : 128
-- **Sort** : garder
+- **Sort** : retirer
 - **Module** : tests généraux
-- **Clé** : `tests/Unit/Qualite/OrganisationDesTestsTest` · `test_chaque_test_de_concurrence_dans_son_groupe`
-- **Entrée à créer** : `tests/Feature/DatabaseSeederTest` · `test_le_mot_de_passe_commun_va_a_chaque_compte_sauf_s_il_contient_son_identifiant` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : —
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
-- **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
+- **Raison du retrait** : le test vérifie le semis, supprimé (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6) : « Le premier lot du code retire tout le semis (`database/seeders/`, `SemisComplet`, ses tests du groupe `semis`, la tâche « Semis complet » de la CI) ; aucun lot n'en recrée. »
+- **Ce que les assertions deviennent** : rien : le semis n'existe plus ; une table se remplit par les gestes de l'écran, ou par les fabriques dans les tests ; l'absence du semis est vérifiée par `tests/Unit/Qualite/SemisAbsentTest` · `test_aucun_semis` (tests généraux).
 - **Assertions** (7) :
 
 ~~~~~
@@ -129,13 +130,13 @@
 ## `test_sans_mot_de_passe_commun_chaque_compte_recoit_un_mot_de_passe_tire_au_hasard`
 
 - **Ligne** : 145
-- **Sort** : garder
+- **Sort** : retirer
 - **Module** : tests généraux
-- **Clé** : `tests/Unit/Qualite/OrganisationDesTestsTest` · `test_phpunit_hors_du_navigateur_et_pest_dedans`
-- **Entrée à créer** : `tests/Feature/DatabaseSeederTest` · `test_sans_mot_de_passe_commun_chaque_compte_recoit_un_mot_de_passe_tire_au_hasard` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : —
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
-- **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
+- **Raison du retrait** : le test vérifie le semis, supprimé (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6) : « Le premier lot du code retire tout le semis (`database/seeders/`, `SemisComplet`, ses tests du groupe `semis`, la tâche « Semis complet » de la CI) ; aucun lot n'en recrée. »
+- **Ce que les assertions deviennent** : rien : le semis n'existe plus ; une table se remplit par les gestes de l'écran, ou par les fabriques dans les tests ; l'absence du semis est vérifiée par `tests/Unit/Qualite/SemisAbsentTest` · `test_aucun_semis` (tests généraux).
 - **Assertions** (5) :
 
 ~~~~~

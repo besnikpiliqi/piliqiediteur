@@ -569,6 +569,8 @@ Départage : le protocole (décision 2 : semis arrêté, aucun test de PILIQI su
 
 À changer : RG-BD-08 ne garde que `app:verifier-isolation` ; l'étape 11 (semis) se retire de cahier/3 et du README ; l'étape 12 devient *base recréée, Pint et Larastan sur la machine ; tests, vérification de l'isolation et captures dans la CI seulement* ; `--seed` disparaît ; REPRODUIRE retire les tests lancés sur la machine et les captures côte à côte. La question du relevé sur le remplissage des bases modèles tombe avec elles (décision 3).
 
+Fait (décision de l'éditeur du 08/12/2026 : semis supprimé, `CLAUDE.md` point 6) : l'étape 11 de cahier/3 et du README devient « La fabrique » (`database/factories`, un état par état de la table, pour les tests ; aucun semis), les fabriques restant pour les tests ; l'étape 12 est celle écrite ci-dessus.
+
 Citations :
 - `CLAUDE.md:18` : « Semis : arrêté. Aucun lot ne crée ni ne met à jour le semis »
 - `cahier/2-base-de-donnees.md:26` : « Chaque nouvelle table entre dans `app:verifier-isolation` (Laravel et SQL) et dans le semis, qui doit trouver zéro problème. »

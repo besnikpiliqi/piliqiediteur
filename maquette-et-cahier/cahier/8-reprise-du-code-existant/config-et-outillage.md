@@ -6,20 +6,20 @@
 | --- | --- | --- | --- |
 | `.editorconfig` | garder | L01 | rien |
 | `.env.demonstration.example` | retirer | L01 | retiré : réglages de l'ancien site de démonstration, remplacé par la maquette (décision de l'éditeur du 07/12/2026, `demonstration.md`) |
-| `.env.example` | adapter | L01 | retire les réglages de l'ancien site de démonstration, remplacé par la maquette (décision de l'éditeur du 07/12/2026, `demonstration.md`) (`PILIQI_SITE`, registre, copies) ; PostgreSQL 18 ; « magasin » → « établissement » ; perd ses renvois aux fichiers retirés (`SiteDePiliqi`) |
+| `.env.example` | adapter | L01 | retire les réglages de l'ancien site de démonstration, remplacé par la maquette (décision de l'éditeur du 07/12/2026, `demonstration.md`) (`PILIQI_SITE`, registre, copies) ; PostgreSQL 18 ; « magasin » → « établissement » ; perd ses renvois aux fichiers retirés (`SiteDePiliqi`); retire `PILIQI_SEMIS_MOT_DE_PASSE` et les phrases sur le semis, supprimé |
 | `.gitattributes` | garder | L01 | rien |
 | `.github/dependabot.yml` | garder | L01 | arrêté (`open-pull-requests-limit: 0`) |
 | `.github/workflows/audit-quotidien.yml` | garder | L01 | rien : l'audit des dépendances chaque jour à 05:17 UTC (2.9) |
-| `.github/workflows/tests.yml` | adapter | L01 | retire la tâche « Bases modèles de la démonstration » (ancien site de démonstration, remplacé par la maquette (décision de l'éditeur du 07/12/2026, `demonstration.md`)) ; garde les tâches de 2.9 ; la tâche « Semis complet » ne tourne qu'à la main (protocole, point 6) |
+| `.github/workflows/tests.yml` | adapter | L01 | retire la tâche « Bases modèles de la démonstration » (ancien site de démonstration, remplacé par la maquette (décision de l'éditeur du 07/12/2026, `demonstration.md`)) ; garde les tâches de 2.9 ; retire la tâche « Semis complet » (semis supprimé (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6)) |
 | `.gitignore` | adapter | L01 | retire les dossiers de l'ancien site de démonstration, remplacé par la maquette (décision de l'éditeur du 07/12/2026, `demonstration.md`) |
 | `AGENTS.md` | garder | L01 | rien |
-| `README.md` | adapter | L01 | réécrit comme 2.1 et L01 : installation du poste Windows (XAMPP, PHP 8.5, PostgreSQL 18 en UTF8 et `C.UTF-8`), commandes permises sur le poste ; retire l'ancien site de démonstration, remplacé par la maquette (décision de l'éditeur du 07/12/2026, `demonstration.md`) ; perd ses renvois aux fichiers retirés (`BasesModelesTest`, `CreerUneCopie`, `DemonstrationTestCase`, `OuvrirLaCopie`, `TachesDesSites`, `TestCaseDuNavigateurDeLaDemonstration`) |
+| `README.md` | adapter | L01 | réécrit comme 2.1 et L01 : installation du poste Windows (XAMPP, PHP 8.5, PostgreSQL 18 en UTF8 et `C.UTF-8`), commandes permises sur le poste ; retire l'ancien site de démonstration, remplacé par la maquette (décision de l'éditeur du 07/12/2026, `demonstration.md`) ; perd ses renvois aux fichiers retirés (`BasesModelesTest`, `CreerUneCopie`, `DemonstrationTestCase`, `OuvrirLaCopie`, `TachesDesSites`, `TestCaseDuNavigateurDeLaDemonstration`); retire ses parties sur le semis supprimé (`migrate:fresh --seed`, le groupe de tests `semis`, la liste des comptes semés, les nombres de lignes semées) |
 | `artisan` | garder | L01 | rien |
 | `boost.json` | garder | L01 | rien |
-| `bootstrap/app.php` | adapter | L01 | retire les tâches et les routes de l'ancien site de démonstration, remplacé par la maquette (décision de l'éditeur du 07/12/2026, `demonstration.md`) (copies, registre, messages) ; garde le planificateur à l'heure de Paris, sans tâche quotidienne entre 2 h et 3 h (L02) ; « magasin » → « établissement » ; perd ses renvois aux fichiers retirés (`ConstruireLesModelesDeLaDemonstration`, `CopieEnLectureSeule`, `LireLEtatDeLaDemonstration`, `MarquerLesFinsDesDemonstrations`, `MesurerLesCopiesDeLaDemonstration`, `NettoyerLaDemonstration` et 13 autres) |
+| `bootstrap/app.php` | adapter | L01 | retire les tâches et les routes de l'ancien site de démonstration, remplacé par la maquette (décision de l'éditeur du 07/12/2026, `demonstration.md`) (copies, registre, messages) ; garde le planificateur à l'heure de Paris, sans tâche quotidienne entre 2 h et 3 h (L02) ; « magasin » → « établissement » ; perd ses renvois aux fichiers retirés (`ConstruireLesModelesDeLaDemonstration`, `CopieEnLectureSeule`, `LireLEtatDeLaDemonstration`, `MarquerLesFinsDesDemonstrations`, `MesurerLesCopiesDeLaDemonstration`, `NettoyerLaDemonstration` et 13 autres); perd aussi son renvoi à `SemisEnCours` (le `skip` des tâches planifiées pendant le semis, « Semis supprimé ») |
 | `bootstrap/cache/.gitignore` | garder | L01 | rien |
 | `bootstrap/providers.php` | adapter | L01 | retire `SiteDeDemonstrationServiceProvider` ; `SiteDePiliqiServiceProvider` devient `ConfigurationDuServeurServiceProvider` ; perd ses renvois aux fichiers retirés (`SiteDeDemonstrationServiceProvider`) |
-| `composer.json` | adapter | L01 | versions de 2.2 ; « magasin » → « établissement » dans les scripts |
+| `composer.json` | adapter | L01 | versions de 2.2 ; « magasin » → « établissement » dans les scripts; retire l'autochargement `Database\Seeders\` du dossier `database/seeders/` supprimé |
 | `composer.lock` | garder | L01 | rien |
 | `config/app.php` | garder | L01 | rien |
 | `config/auth.php` | garder | L07 | rien |
@@ -36,7 +36,7 @@
 | `config/livewire.php` | garder | L06 | rien |
 | `config/logging.php` | garder | L01 | rien |
 | `config/mail.php` | adapter | L01 | L01 : retire le transport « demonstration » de l'ancien site de démonstration, remplacé par la maquette (décision de l'éditeur du 07/12/2026, `demonstration.md`) ; perd ses renvois aux fichiers retirés (`TransportDeLaDemonstration`) · L08 : rien d'autre : il suit déjà la maquette et les règles |
-| `config/piliqi.php` | adapter | L01 | retire `site` (`PILIQI_SITE`) de l'ancien site de démonstration, remplacé par la maquette (décision de l'éditeur du 07/12/2026, `demonstration.md`) ; perd ses renvois aux fichiers retirés (`SiteDePiliqi`) |
+| `config/piliqi.php` | adapter | L01 | retire `site` (`PILIQI_SITE`) de l'ancien site de démonstration, remplacé par la maquette (décision de l'éditeur du 07/12/2026, `demonstration.md`) ; perd ses renvois aux fichiers retirés (`SiteDePiliqi`); retire `semis_mot_de_passe` (`PILIQI_SEMIS_MOT_DE_PASSE`) du semis supprimé |
 | `config/queue.php` | adapter | L01 | retire les files des copies et du registre de l'ancien site de démonstration, remplacé par la maquette (décision de l'éditeur du 07/12/2026, `demonstration.md`) ; perd ses renvois aux fichiers retirés (`TravauxDesCopies`) |
 | `config/services.php` | adapter | L01 | L01 : retire les pilotes de l'ancien site de démonstration, remplacé par la maquette (décision de l'éditeur du 07/12/2026, `demonstration.md`) · L09 : rien d'autre : il suit déjà la maquette et les règles |
 | `config/session.php` | adapter | L01 | L01 : retire le témoin `piliqi-demo-session` de l'ancien site de démonstration, remplacé par la maquette (décision de l'éditeur du 07/12/2026, `demonstration.md`) · L07 : rien d'autre : il suit déjà la maquette et les règles |
@@ -44,7 +44,7 @@
 | `package-lock.json` | garder | L01 | rien |
 | `package.json` | garder | L01 | rien |
 | `phpstan.neon` | garder | L01 | rien |
-| `phpunit.xml` | adapter | L01 | retire la suite et le groupe de l'ancien site de démonstration, remplacé par la maquette (décision de l'éditeur du 07/12/2026, `demonstration.md`) ; groupes de 2.8 |
+| `phpunit.xml` | adapter | L01 | retire la suite et le groupe de l'ancien site de démonstration, remplacé par la maquette (décision de l'éditeur du 07/12/2026, `demonstration.md`) ; groupes de 2.8; retire aussi le groupe `semis` et sa phrase (semis supprimé) |
 | `psalm-temoin.xml` | garder | L01 | rien |
 | `psalm.xml` | garder | L01 | rien |
 | `routes/demonstration.php` | retirer | L01 | retiré : routes de l'ancien site de démonstration, remplacé par la maquette (décision de l'éditeur du 07/12/2026, `demonstration.md`) |

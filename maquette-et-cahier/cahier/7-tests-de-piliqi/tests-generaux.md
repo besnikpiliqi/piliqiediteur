@@ -303,6 +303,32 @@ clé :
     `lang/fr.json`.
 - **Variantes d'isolation** : sans objet.
 
+### `tests/Unit/Qualite/SemisAbsentTest` · `test_aucun_semis`
+
+- **Lot** : L01 ; il lit le dépôt à chaque course, donc aucun lot ne recrée un semis sans que la CI le refuse.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `CLAUDE.md` · 6. Semis : supprimé (décision de l'éditeur du
+- **Données de départ** : le dépôt (`database/`, `app/`, `config/`, `routes/`, `tests/`, `phpunit.xml`,
+  `composer.json`, `.github/workflows/`, `README.md`, `.env.example`), hors `tests/Qualite/Temoins/` et ce fichier de
+  test ; les fabriques de `database/factories/` restent et ne sont pas visées.
+- **Geste** : lister `database/` ; lire `composer.json` (autoload et autoload-dev), `phpunit.xml`, chaque fichier de
+  `.github/workflows/` et `app/Console/` ; chercher dans les fichiers de code, de configuration et de commande les
+  mots que le semis employait.
+- **Résultat attendu** :
+  - `database/seeders/` n'existe pas, et aucun fichier de `database/` ne définit une classe de l'espace de noms
+    `Database\Seeders\` ;
+  - `composer.json` n'autocharge pas `Database\Seeders\` ;
+  - `phpunit.xml` ne déclare aucun groupe `semis` ni suite de semis, et aucun fichier de test n'a l'attribut de
+    groupe `semis` ;
+  - aucune tâche « Semis complet » dans la CI, aucun appel à `db:seed`, à `migrate:fresh --seed` ni à `--seed` dans la
+    CI, le dépôt, ni les commandes de `composer.json` ;
+  - aucune classe `SemisEnCours`, aucun réglage `semis_mot_de_passe` ni `piliqi.semis` ;
+  - le message nomme chaque fichier et chaque ligne trouvés ;
+  - la migration complète (`migrate:fresh`) laisse toutes les tables vides ; seules les lignes qu'une migration de
+    référentiel écrit (autorisations, codes) y sont.
+- **Variantes d'isolation** : sans objet.
+
 ### `tests/Unit/Qualite/OrganisationDesTestsTest` · `test_phpunit_hors_du_navigateur_et_pest_dedans`
 
 - **Lot** : L01.

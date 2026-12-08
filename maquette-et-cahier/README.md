@@ -122,8 +122,8 @@ Pour les voir, il faut ouvrir le doc publié.
    8. la policy ;
    9. l'écran Filament ;
    10. la lecture du cabinet ;
-   11. le semis ;
-   12. `migrate:fresh --seed`, `app:verifier-isolation`, les tests et Pint.
+   11. la fabrique (jamais de semis) ;
+   12. `migrate:fresh`, Pint et Larastan sur la machine, puis les tests et `app:verifier-isolation` dans la CI.
 4. Ordre de construction proposé, partie par partie de l'onglet 2 :
    1. **Partie 2** : le nouveau `referentiel_autorisations_cabinet`, limité aux huit cases du client, et la migration qui retire les autres lignes.
    2. **Partie 3** : `suivis_pieces_cabinet` et `questions_pieces`, pour l'onglet « Ventes et achats » du cabinet, qui lit les pièces de l'établissement sans les copier.

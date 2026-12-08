@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Module 1 · images</title>
+<style>
+:root{
+  --fond:#F6F7F9;--surface:#FFFFFF;--texte:#111827;--texte-2:#4B5563;--trait:#E5E7EB;
+  --accent:#047857;--accent-fond:#ECFDF5;--indigo:#4338CA;--indigo-fond:#EEF2FF;
+  --ombre:0 1px 2px rgba(16,24,40,.06),0 0 0 1px rgba(16,24,40,.06);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --fond:#0B0F17;--surface:#131A26;--texte:#F3F4F6;--texte-2:#AEB6C2;--trait:#263042;
+    --accent:#6EE7B7;--accent-fond:rgba(16,185,129,.14);--indigo:#A5B4FC;--indigo-fond:rgba(99,102,241,.16);
+    --ombre:0 0 0 1px rgba(255,255,255,.08);
+  }
+}
+:root[data-theme="dark"]{
+  --fond:#0B0F17;--surface:#131A26;--texte:#F3F4F6;--texte-2:#AEB6C2;--trait:#263042;
+  --accent:#6EE7B7;--accent-fond:rgba(16,185,129,.14);--indigo:#A5B4FC;--indigo-fond:rgba(99,102,241,.16);
+  --ombre:0 0 0 1px rgba(255,255,255,.08);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--texte);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.page{max-width:1320px;margin:0 auto;padding:32px 16px 64px}
+h1{margin:0 0 4px;font-size:28px;line-height:1.2;letter-spacing:-.02em}
+.chapeau{margin:0 0 20px;color:var(--texte-2);max-width:90ch}
+.sommaire{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 32px;padding:0;list-style:none}
+.sommaire a{display:inline-block;padding:6px 12px;border-radius:999px;background:var(--surface);box-shadow:var(--ombre);color:var(--texte);text-decoration:none;font-weight:600;font-size:14px}
+.sommaire__groupe{flex-basis:100%;margin-top:8px;font-size:13px;font-weight:700;color:var(--texte-2)}
+.groupe{margin:48px 0 6px;font-size:22px;letter-spacing:-.01em}
+.groupe__chapeau{margin:0 0 16px;color:var(--texte-2)}
+.ecran{margin:16px 0 32px;padding:20px;border-radius:18px;background:var(--surface);box-shadow:var(--ombre)}
+.ecran__tete{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin:0 0 6px}
+.ecran h3{margin:0;font-size:19px;letter-spacing:-.01em}
+.espace{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;font-weight:600}
+.espace--societe{background:var(--accent-fond);color:var(--accent)}
+.espace--etablissement{background:var(--indigo-fond);color:var(--indigo)}
+.fichier{font:600 12.5px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--texte-2)}
+.ecran p{margin:0 0 14px;color:var(--texte-2);max-width:90ch}
+.ecran p a{color:var(--texte)}
+code{font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.grille{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.grille--telephone{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:14px}
+figure{margin:0;min-width:0}
+.cadre{border-radius:12px;overflow:hidden;box-shadow:var(--ombre);background:var(--fond)}
+.cadre img{display:block;width:100%;height:auto}
+figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
+@media (max-width:760px){
+  .grille{grid-template-columns:minmax(0,1fr)}
+  .grille--telephone{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+</style>
+</head>
+<body>
+<main class="page">
+  <h1>Module 1 · nouveaux écrans</h1>
+  <p class="chapeau">20 écrans, chacun en mode clair et sombre, à 1280 px et à 390 px (80 images, au facteur 2). Données fictives de <code>m01.js</code>&nbsp;: SAS Maison Ferrand, SIREN 007 788 995. Chaque écran s’ouvre aussi en page HTML autonome&nbsp;; les choix, les contrastes mesurés et les corrections à faire sont dans <code>LISEZMOI.md</code>.</p>
+  <ul class="sommaire">
+    <li class="sommaire__groupe">Temps 1, refait avec le SIREN 007 788 995</li>
+    <li><a href="#A-etablissements">Établissements</a></li>
+    <li><a href="#A-creation-etape-1">Créer un établissement · étape 1, Répertoire Sirene</a></li>
+    <li><a href="#A-creation">Créer un établissement · étape 2, Activités</a></li>
+    <li><a href="#B-equipe">Équipe de l’établissement</a></li>
+    <li class="sommaire__groupe">Temps 2 · création, étapes 3 et 4, et territoires</li>
+    <li><a href="#A-creation-etape-3">Créer un établissement · étape 3, Votre vente</a></li>
+    <li><a href="#A-creation-etape-4">Créer un établissement · étape 4, Récapitulatif</a></li>
+    <li><a href="#A-creation-guyane">Créer un établissement · Cayenne</a></li>
+    <li><a href="#A-creation-bulle">Créer un établissement · bulle du territoire</a></li>
+    <li class="sommaire__groupe">Temps 2 · l’établissement, l’équipe et les autorisations</li>
+    <li><a href="#A-modification">Fiche d’un établissement</a></li>
+    <li><a href="#B-autorisations-vendeur">Rôle et autorisations · vendeur</a></li>
+    <li><a href="#B-autorisations-observateur">Rôle et autorisations · observateur</a></li>
+    <li><a href="#B-autorisations-vendeur-occasion">Rôle et autorisations · établissement « Objets d’occasion »</a></li>
+    <li><a href="#B-cocher-je-vends">Cocher « Je vends moi-même ici »</a></li>
+    <li class="sommaire__groupe">Temps 2 · refus</li>
+    <li><a href="#C1-refus-caisse-ouverte">Refus · décocher « Je vends moi-même ici », caisse ouverte</a></li>
+    <li><a href="#C2-refus-mot-de-passe">Refus · mauvais mot de passe</a></li>
+    <li><a href="#C3-refus-activite-utilisee">Refus · décocher une activité utilisée</a></li>
+    <li><a href="#C4-refus-occasion-sans-revente">Refus · « Objets d’occasion » sans « Revente d’articles »</a></li>
+    <li><a href="#C5-refus-activites-administrateur">Refus · administrateur d’une sélection</a></li>
+    <li class="sommaire__groupe">Temps 3 · confirmation du retrait d’une activité</li>
+    <li><a href="#A-modification-decocher-revente">Décocher « Revente d’articles »</a></li>
+    <li><a href="#A-modification-decocher-occasion">Décocher « Objets d’occasion »</a></li>
+  </ul>
+<h2 class="groupe">Temps 1, refait avec le SIREN 007 788 995</h2>
+<p class="groupe__chapeau">Le dessin accepté le 08/12/2026, seules les données changent : celles de <code>m01.js</code>.</p>
+  <section class="ecran" id="A-etablissements">
+    <div class="ecran__tete"><h3>Établissements</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">A-etablissements</span></div>
+    <p>Les cinq établissements de Maison Ferrand : Lyon, Fort-de-France, Marigot, Gustavia (fermé temporairement) et Saint-Pierre ; quatre chiffres, filtres par état et par territoire, menu « ⋯ » de Fort-de-France ouvert. <a href="A-etablissements.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="A-etablissements-clair-1280.png" alt="Établissements, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A-etablissements-sombre-1280.png" alt="Établissements, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="A-etablissements-clair-390.png" alt="Établissements, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A-etablissements-sombre-390.png" alt="Établissements, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="A-creation-etape-1">
+    <div class="ecran__tete"><h3>Créer un établissement · étape 1, Répertoire Sirene</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">A-creation-etape-1</span></div>
+    <p>Les établissements du SIREN encore libres au répertoire (Cave Ferrand, choisie, et Cayenne), ceux déjà dans PILIQI en rappel, le territoire lu au code de commune, le nom, le code et l’aperçu des numéros. <a href="A-creation-etape-1.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="A-creation-etape-1-clair-1280.png" alt="Créer un établissement · étape 1, Répertoire Sirene, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A-creation-etape-1-sombre-1280.png" alt="Créer un établissement · étape 1, Répertoire Sirene, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="A-creation-etape-1-clair-390.png" alt="Créer un établissement · étape 1, Répertoire Sirene, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A-creation-etape-1-sombre-390.png" alt="Créer un établissement · étape 1, Répertoire Sirene, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="A-creation">
+    <div class="ecran__tete"><h3>Créer un établissement · étape 2, Activités</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">A-creation</span></div>
+    <p>Les six activités en tuiles ; « Revente d’articles » proposée et cochée d’après le code 47.25Z ; ce que tout établissement a sans case, en une ligne. <a href="A-creation.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="A-creation-clair-1280.png" alt="Créer un établissement · étape 2, Activités, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A-creation-sombre-1280.png" alt="Créer un établissement · étape 2, Activités, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="A-creation-clair-390.png" alt="Créer un établissement · étape 2, Activités, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A-creation-sombre-390.png" alt="Créer un établissement · étape 2, Activités, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="B-equipe">
+    <div class="ecran__tete"><h3>Équipe de l’établissement</h3><span class="espace espace--etablissement">Panneau de l’établissement</span><span class="fichier">B-equipe</span></div>
+    <p>Lyon · Les Halles, vue par le propriétaire : sa carte et « Je vends moi-même ici » (décochée), puis M. Joseph, D. Roux et A. Vidal ; menu « ⋯ » de D. Roux ouvert. <a href="B-equipe.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="B-equipe-clair-1280.png" alt="Équipe de l’établissement, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="B-equipe-sombre-1280.png" alt="Équipe de l’établissement, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="B-equipe-clair-390.png" alt="Équipe de l’établissement, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="B-equipe-sombre-390.png" alt="Équipe de l’établissement, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+<h2 class="groupe">Temps 2 · création, étapes 3 et 4, et territoires</h2>
+  <section class="ecran" id="A-creation-etape-3">
+    <div class="ecran__tete"><h3>Créer un établissement · étape 3, Votre vente</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">A-creation-etape-3</span></div>
+    <p>Le propriétaire coche pour lui-même « Je vends moi-même ici » dans le nouvel établissement : ce que la case ouvre, en pastilles, et son mot de passe redemandé. <a href="A-creation-etape-3.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="A-creation-etape-3-clair-1280.png" alt="Créer un établissement · étape 3, Votre vente, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A-creation-etape-3-sombre-1280.png" alt="Créer un établissement · étape 3, Votre vente, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="A-creation-etape-3-clair-390.png" alt="Créer un établissement · étape 3, Votre vente, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A-creation-etape-3-sombre-390.png" alt="Créer un établissement · étape 3, Votre vente, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="A-creation-etape-4">
+    <div class="ecran__tete"><h3>Créer un établissement · étape 4, Récapitulatif</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">A-creation-etape-4</span></div>
+    <p>L’établissement, ses activités, sa vente et ses numéros, chacun avec « Modifier » ; le code et le territoire qui ne changeront plus ; « Créer l’établissement ». <a href="A-creation-etape-4.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="A-creation-etape-4-clair-1280.png" alt="Créer un établissement · étape 4, Récapitulatif, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A-creation-etape-4-sombre-1280.png" alt="Créer un établissement · étape 4, Récapitulatif, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="A-creation-etape-4-clair-390.png" alt="Créer un établissement · étape 4, Récapitulatif, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A-creation-etape-4-sombre-390.png" alt="Créer un établissement · étape 4, Récapitulatif, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="A-creation-guyane">
+    <div class="ecran__tete"><h3>Créer un établissement · Cayenne</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">A-creation-guyane</span></div>
+    <p>Cayenne choisie : territoire Guyane, sans TVA, et l’avertissement du catalogue sur l’octroi de mer, que PILIQI ne calcule pas. <a href="A-creation-guyane.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="A-creation-guyane-clair-1280.png" alt="Créer un établissement · Cayenne, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A-creation-guyane-sombre-1280.png" alt="Créer un établissement · Cayenne, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="A-creation-guyane-clair-390.png" alt="Créer un établissement · Cayenne, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A-creation-guyane-sombre-390.png" alt="Créer un établissement · Cayenne, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="A-creation-bulle">
+    <div class="ecran__tete"><h3>Créer un établissement · bulle du territoire</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">A-creation-bulle</span></div>
+    <p>L’étape 1 avec la bulle « i » du territoire ouverte : lu au code de commune entier, à défaut au code postal entier, fixé par le premier contrôle concluant. <a href="A-creation-bulle.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="A-creation-bulle-clair-1280.png" alt="Créer un établissement · bulle du territoire, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A-creation-bulle-sombre-1280.png" alt="Créer un établissement · bulle du territoire, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="A-creation-bulle-clair-390.png" alt="Créer un établissement · bulle du territoire, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A-creation-bulle-sombre-390.png" alt="Créer un établissement · bulle du territoire, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+<h2 class="groupe">Temps 2 · l’établissement, l’équipe et les autorisations</h2>
+  <section class="ecran" id="A-modification">
+    <div class="ecran__tete"><h3>Fiche d’un établissement</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">A-modification</span></div>
+    <p>Lyon · Les Halles : le répertoire Sirene en lecture seule (l’adresse ne se change que pour un établissement en diffusion partielle), le nom, le code, l’e-mail et le téléphone, les activités, et « Votre vente » en lecture, avec le lien vers l’équipe. <a href="A-modification.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="A-modification-clair-1280.png" alt="Fiche d’un établissement, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A-modification-sombre-1280.png" alt="Fiche d’un établissement, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="A-modification-clair-390.png" alt="Fiche d’un établissement, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A-modification-sombre-390.png" alt="Fiche d’un établissement, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="B-autorisations-vendeur">
+    <div class="ecran__tete"><h3>Rôle et autorisations · vendeur</h3><span class="espace espace--etablissement">Panneau de l’établissement</span><span class="fichier">B-autorisations-vendeur</span></div>
+    <p>Le tiroir de D. Roux : le rôle en deux tuiles, 17 autorisations sur 51 comme le modèle Vendeur, la recherche, les cases par domaine, les cases jamais données à un vendeur verrouillées. <a href="B-autorisations-vendeur.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="B-autorisations-vendeur-clair-1280.png" alt="Rôle et autorisations · vendeur, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="B-autorisations-vendeur-sombre-1280.png" alt="Rôle et autorisations · vendeur, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="B-autorisations-vendeur-clair-390.png" alt="Rôle et autorisations · vendeur, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="B-autorisations-vendeur-sombre-390.png" alt="Rôle et autorisations · vendeur, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="B-autorisations-observateur">
+    <div class="ecran__tete"><h3>Rôle et autorisations · observateur</h3><span class="espace espace--etablissement">Panneau de l’établissement</span><span class="fichier">B-autorisations-observateur</span></div>
+    <p>Le tiroir d’A. Vidal : 8 sur 51 comme le modèle Observateur ; « Déposer mes notes de frais » verrouillée, avec sa raison. <a href="B-autorisations-observateur.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="B-autorisations-observateur-clair-1280.png" alt="Rôle et autorisations · observateur, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="B-autorisations-observateur-sombre-1280.png" alt="Rôle et autorisations · observateur, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="B-autorisations-observateur-clair-390.png" alt="Rôle et autorisations · observateur, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="B-autorisations-observateur-sombre-390.png" alt="Rôle et autorisations · observateur, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="B-autorisations-vendeur-occasion">
+    <div class="ecran__tete"><h3>Rôle et autorisations · établissement « Objets d’occasion »</h3><span class="espace espace--etablissement">Panneau de l’établissement</span><span class="fichier">B-autorisations-vendeur-occasion</span></div>
+    <p>Vincennes · Château (SAS Mobile Express), vu par S. Haddad : T. Girard, 18 sur 52, une de plus que le modèle, « Livre de police : inscrire un rachat ». <a href="B-autorisations-vendeur-occasion.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="B-autorisations-vendeur-occasion-clair-1280.png" alt="Rôle et autorisations · établissement « Objets d’occasion », mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="B-autorisations-vendeur-occasion-sombre-1280.png" alt="Rôle et autorisations · établissement « Objets d’occasion », mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="B-autorisations-vendeur-occasion-clair-390.png" alt="Rôle et autorisations · établissement « Objets d’occasion », mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="B-autorisations-vendeur-occasion-sombre-390.png" alt="Rôle et autorisations · établissement « Objets d’occasion », mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="B-cocher-je-vends">
+    <div class="ecran__tete"><h3>Cocher « Je vends moi-même ici »</h3><span class="espace espace--etablissement">Panneau de l’établissement</span><span class="fichier">B-cocher-je-vends</span></div>
+    <p>La fenêtre ouverte depuis la carte du propriétaire : ce que la case ouvre, son mot de passe, « Cocher ». <a href="B-cocher-je-vends.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="B-cocher-je-vends-clair-1280.png" alt="Cocher « Je vends moi-même ici », mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="B-cocher-je-vends-sombre-1280.png" alt="Cocher « Je vends moi-même ici », mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="B-cocher-je-vends-clair-390.png" alt="Cocher « Je vends moi-même ici », mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="B-cocher-je-vends-sombre-390.png" alt="Cocher « Je vends moi-même ici », mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+<h2 class="groupe">Temps 2 · refus</h2>
+<p class="groupe__chapeau">Chaque refus s’affiche en alerte, à l’endroit du geste.</p>
+  <section class="ecran" id="C1-refus-caisse-ouverte">
+    <div class="ecran__tete"><h3>Refus · décocher « Je vends moi-même ici », caisse ouverte</h3><span class="espace espace--etablissement">Panneau de l’établissement</span><span class="fichier">C1-refus-caisse-ouverte</span></div>
+    <p>Le propriétaire vend à Lyon et sa caisse personnelle est ouverte depuis 08:30 : la case ne se décoche pas. Texte proposé, absent du catalogue. <a href="C1-refus-caisse-ouverte.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="C1-refus-caisse-ouverte-clair-1280.png" alt="Refus · décocher « Je vends moi-même ici », caisse ouverte, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="C1-refus-caisse-ouverte-sombre-1280.png" alt="Refus · décocher « Je vends moi-même ici », caisse ouverte, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="C1-refus-caisse-ouverte-clair-390.png" alt="Refus · décocher « Je vends moi-même ici », caisse ouverte, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="C1-refus-caisse-ouverte-sombre-390.png" alt="Refus · décocher « Je vends moi-même ici », caisse ouverte, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="C2-refus-mot-de-passe">
+    <div class="ecran__tete"><h3>Refus · mauvais mot de passe</h3><span class="espace espace--etablissement">Panneau de l’établissement</span><span class="fichier">C2-refus-mot-de-passe</span></div>
+    <p>« Le mot de passe est incorrect. » (<code>refus.mot_de_passe.incorrect</code>), sous le champ, dans la fenêtre. <a href="C2-refus-mot-de-passe.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="C2-refus-mot-de-passe-clair-1280.png" alt="Refus · mauvais mot de passe, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="C2-refus-mot-de-passe-sombre-1280.png" alt="Refus · mauvais mot de passe, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="C2-refus-mot-de-passe-clair-390.png" alt="Refus · mauvais mot de passe, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="C2-refus-mot-de-passe-sombre-390.png" alt="Refus · mauvais mot de passe, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="C3-refus-activite-utilisee">
+    <div class="ecran__tete"><h3>Refus · décocher une activité utilisée</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">C3-refus-activite-utilisee</span></div>
+    <p>Lyon a déjà des documents : « Revente d’articles » et le code sont verrouillés. Texte proposé, absent du catalogue. <a href="C3-refus-activite-utilisee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="C3-refus-activite-utilisee-clair-1280.png" alt="Refus · décocher une activité utilisée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="C3-refus-activite-utilisee-sombre-1280.png" alt="Refus · décocher une activité utilisée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="C3-refus-activite-utilisee-clair-390.png" alt="Refus · décocher une activité utilisée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="C3-refus-activite-utilisee-sombre-390.png" alt="Refus · décocher une activité utilisée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="C4-refus-occasion-sans-revente">
+    <div class="ecran__tete"><h3>Refus · « Objets d’occasion » sans « Revente d’articles »</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">C4-refus-occasion-sans-revente</span></div>
+    <p>« « Objets d’occasion » demande aussi « Revente d’articles ». » (<code>refus.etablissements.etablissements_occasion_avec_articles</code>), à l’étape 2. <a href="C4-refus-occasion-sans-revente.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="C4-refus-occasion-sans-revente-clair-1280.png" alt="Refus · « Objets d’occasion » sans « Revente d’articles », mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="C4-refus-occasion-sans-revente-sombre-1280.png" alt="Refus · « Objets d’occasion » sans « Revente d’articles », mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="C4-refus-occasion-sans-revente-clair-390.png" alt="Refus · « Objets d’occasion » sans « Revente d’articles », mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="C4-refus-occasion-sans-revente-sombre-390.png" alt="Refus · « Objets d’occasion » sans « Revente d’articles », mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="C5-refus-activites-administrateur">
+    <div class="ecran__tete"><h3>Refus · administrateur d’une sélection</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">C5-refus-activites-administrateur</span></div>
+    <p>L. Ferrand, administrateur de Fort-de-France seulement, touche une activité : <code>refus.autorisation</code> avec « Accès à tous les établissements de la société ». Son menu, son code verrouillé, sans « Établissement principal » ni « Votre vente ». <a href="C5-refus-activites-administrateur.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="C5-refus-activites-administrateur-clair-1280.png" alt="Refus · administrateur d’une sélection, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="C5-refus-activites-administrateur-sombre-1280.png" alt="Refus · administrateur d’une sélection, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="C5-refus-activites-administrateur-clair-390.png" alt="Refus · administrateur d’une sélection, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="C5-refus-activites-administrateur-sombre-390.png" alt="Refus · administrateur d’une sélection, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+<h2 class="groupe">Temps 3 · confirmation du retrait d’une activité</h2>
+<p class="groupe__chapeau">La fenêtre qui s’ouvre avant l’enregistrement, quand on décoche une activité dont des autorisations dépendent. Textes proposés, absents du catalogue.</p>
+  <section class="ecran" id="A-modification-decocher-revente">
+    <div class="ecran__tete"><h3>Décocher « Revente d’articles »</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">A-modification-decocher-revente</span></div>
+    <p>Lyon · Les Halles : D. Roux (1 autorisation, « Produits : voir ») et A. Vidal (4 autorisations) perdent les autorisations de la famille articles ; « Annuler » ou « Décocher et retirer ces autorisations ». <a href="A-modification-decocher-revente.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="A-modification-decocher-revente-clair-1280.png" alt="Décocher « Revente d’articles », mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A-modification-decocher-revente-sombre-1280.png" alt="Décocher « Revente d’articles », mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="A-modification-decocher-revente-clair-390.png" alt="Décocher « Revente d’articles », mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A-modification-decocher-revente-sombre-390.png" alt="Décocher « Revente d’articles », mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="A-modification-decocher-occasion">
+    <div class="ecran__tete"><h3>Décocher « Objets d’occasion »</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">A-modification-decocher-occasion</span></div>
+    <p>Vincennes · Château (SAS Mobile Express), vu par S. Haddad : T. Girard et L. Fontaine, administrateur de tous les établissements, perdent « Livre de police : inscrire un rachat ». <a href="A-modification-decocher-occasion.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="A-modification-decocher-occasion-clair-1280.png" alt="Décocher « Objets d’occasion », mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A-modification-decocher-occasion-sombre-1280.png" alt="Décocher « Objets d’occasion », mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="A-modification-decocher-occasion-clair-390.png" alt="Décocher « Objets d’occasion », mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A-modification-decocher-occasion-sombre-390.png" alt="Décocher « Objets d’occasion », mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+</main>
+</body>
+</html>

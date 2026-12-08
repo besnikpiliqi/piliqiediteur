@@ -69,28 +69,1572 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 ## LP3 · La copie de la pièce d'identité du vendeur
 
-**Question.** L'établissement peut-il garder une copie (photo ou PDF) de la pièce d'identité du vendeur particulier, et faut-il l'exiger ?
+**Question.** L'établissement peut-il garder une copie (photo ou PDF) de la pièce d'identité du vendeur particulier, ou compléter la pièce après le rachat ?
 
-**Décision de Claude : oui, avec deux cas.**
+**Décision de Claude : non.** PILIQI ne garde aucune copie ni photo de la pièce, et un rachat sans pièce présentée sur le moment est refusé. Le point est traité avec S21, qui en donne les raisons, ce que PILIQI fait et les questions au professionnel.
 
-1. À l'inscription, la copie est facultative : le vendeur est là, la pièce est vue au comptoir, et le livre en garde la nature, le numéro, la date et l'autorité.
-2. Quand la pièce manquait et qu'on la complète après le rachat, la copie est obligatoire : elle prouve que la pièce a bien été vue depuis. La pièce et sa copie s'ajoutent en mention datée ; la ligne d'origine ne change pas.
+**État.** Décision prise (voir S21). Maquette à mettre à jour : retirer le bouton « Copie de la pièce » et le geste « Compléter la pièce d'identité » (version 31). Réponse d'un professionnel : en attente.
+
+## S10 · TVA sur la marge des biens d'occasion
+
+**Question.** Comment PILIQI calcule-t-il, enregistre-t-il et montre-t-il la TVA d'un objet d'occasion revendu sur la marge ?
+
+**Décision de Claude : objet par objet, sur la marge, avec le taux que le bien aurait neuf.** La TVA se calcule une seule fois, à l'enregistrement de la vente, et aucune TVA ne figure sur le document du client.
+
+**Pourquoi**
+
+- La loi taxe la différence entre le prix de vente et le prix d'achat, pas le prix total.
+- Un bien d'occasion garde le taux réduit de sa catégorie : un livre reste à 5,5 %.
+- Une marge négative ne diminue pas la marge d'une autre vente : la loi ne permet pas de compenser.
+- Une division exacte donne le même résultat pour tous. Les coefficients arrondis du BOFiP (0,833 ; 0,909 ; 0,948) s'écartent de quelques centimes.
 
 **Ce que PILIQI fait**
 
-- Un bouton « Copie de la pièce » (photo ou PDF) dans l'inscription et dans « Compléter la pièce d'identité ».
-- Dans le livre, la ligne montre « Ajoutée en mention le … » et un lien vers la copie ; la fiche du rachat les reprend.
-- Seuls la société et son cabinet voient la copie. Elle n'entre ni dans le ZIP du cabinet ni dans le PDF « Présenter le livre », et elle s'efface avec la ligne du livre.
+1. Le régime de la marge s'applique de plein droit à la revente d'un objet acheté à un particulier, à un assujetti non redevable ou à un revendeur qui a lui-même appliqué la marge. Il s'applique aussi à un objet vendu en dépôt-vente au nom de l'établissement (S23).
+2. Le taux est celui que le bien aurait neuf dans le territoire de l'établissement (S13). Seul le taux de 5,5 % des objets d'art ne s'applique jamais sur la marge.
+3. La marge d'une ligne est son prix TTC, remise déduite, moins le prix d'achat de l'objet : le prix facturé ou inscrit au livre de police, transport compris s'il est stipulé « franco ». Les frais de remise en état n'y entrent pas, car ils portent leur propre TVA déductible. Les commissions et frais financiers de l'achat n'en sortent pas.
+4. Une marge négative donne une base nulle. Un objet sans pièce justifiant son prix d'achat se vend avec la TVA sur le prix total.
+5. La TVA de la ligne est sa marge × taux ÷ (1 + taux), arrondie une fois au centime le plus proche (un demi-centime exact au centime supérieur). Son HT est sa marge moins cette TVA. La part hors marge est le reste du prix.
+6. La ligne garde sa marge, son taux, sa TVA, son HT et sa part hors marge. Un avoir les rend à l'identique. La clôture, la TVA à payer, la CA3 et l'e-reporting additionnent ces montants enregistrés.
+7. Sur la CA3, le HT de la marge va en ligne A1 et dans la base de la ligne de son taux ; la part hors marge va en ligne E2. En e-reporting, la marge va dans la catégorie « TVA sur la marge », par jour et par taux.
+8. Aucun ticket, facture, avoir ni devis ne montre la TVA ni le HT d'une ligne sur la marge, même pour un client professionnel : la colonne du taux dit « Marge », et le pied du document porte « Régime particulier – Biens d'occasion ».
+9. Le vendeur peut sortir une ligne de la marge par la case « TVA sur le prix total » : la ligne suit alors le calcul ordinaire. La globalisation de la marge est un réglage daté de la société, avec un relevé numéroté par période ; elle se code avec la partie 7 de la base. D'ici là, PILIQI calcule objet par objet.
+10. Règles : `prix-et-tva.md` (« TVA sur la marge »), `achats-et-stock.md` (« Livre de police et objets d'occasion »), `documents-de-vente.md`, `charges-et-tva.md` (« Déclaration de TVA (CA3) »), `facture-electronique.md`.
 
 **Ce sur quoi repose la décision (à confirmer)**
 
-- Le code pénal (art. R. 321-3) demande les références de la pièce, pas sa copie.
-- Une copie de pièce d'identité est une donnée sensible : on ne la garde que si elle sert, ici pour prouver un ajout fait après coup.
+- CIBS L. 252-12 (ancien CGI 297 A, I) : la base est la contrevaleur « minorée des contreparties versées à son fournisseur » ; un résultat négatif donne une base nulle.
+- CIBS L. 252-8 (ancien CGI 297 C) : l'option pour le régime général, opération par opération. CIBS L. 252-14 (ancien CGI 297 A, II) : la globalisation, facultative. CIBS L. 252-15 : pas de taux dérogatoire des objets d'art (L. 213-223) sur la marge. CIBS L. 252-5 : l'assujetti-revendeur, intermédiaire opaque compris.
+- CGI 297 E et 297 F (restés au CGI), lus dans le BOI-TVA-SECT-90-80 : pas de TVA sur la facture ; suivi distinct de chaque régime.
+- Mention : annexe II au CGI, art. 242 nonies A, I, 16°, et directive 2006/112/CE, art. 226, 14).
+- BOI-TVA-SECT-90-20-20 : taux du livre (§ 30), pas de compensation (§ 110), transport « franco » (§ 120), frais financiers (§ 130), pièce du prix d'achat (§ 140), globalisation (§ 240 et suivants).
+- Notice de la CA3 de 2026 : lignes A1 et E2.
+- Exemple : acheté 120,00 €, revendu 180,00 € à 20 % : marge 60,00 €, TVA 10,00 €, HT 50,00 €, hors marge 120,00 €. Acheté 100,00 €, revendu 127,03 € : TVA 4,51 €. Acheté 50,00 €, revendu 40,00 € : TVA 0.
 
 **Questions au professionnel**
 
-- Garder une copie au comptoir, même facultative, est-il permis, ou vaut-il mieux l'interdire et ne garder que les références ?
-- Pour une pièce complétée après coup, la copie suffit-elle, ou faut-il aussi une mention signée par le vendeur ?
-- Combien de temps garder la copie : autant que la ligne du livre, ou moins ?
+- Le calcul par division exacte convient-il, plutôt que les coefficients du BOFiP ?
+- Les frais de remise en état restent-ils bien hors de la base de la marge ?
+- L'article 297 E, lu seulement à travers le BOFiP, dit-il bien que la TVA ne figure pas sur la facture ?
+- Le code de la catégorie « TVA sur la marge » de l'e-reporting est-il confirmé par les spécifications externes ?
 
-**État.** Décision prise et appliquée dans la maquette (version 31). Réponse d'un professionnel : en attente.
+**État.** Décision prise. Maquette à mettre à jour (elle compte aujourd'hui les frais de remise en état dans la marge). Réponse d'un professionnel : en attente.
+
+## S11 · Départ d'un cabinet ou d'une société : restitution et conservation
+
+**Question.** Quand une société ou un cabinet quitte PILIQI, que doit rendre PILIQI, que garde-t-il, et qu'efface-t-il ?
+
+**Décision de Claude : export complet sous 30 jours, puis au choix du client, avec une conservation en lecture seule par défaut.** PILIQI ne garde que ses propres pièces.
+
+**Pourquoi**
+
+- Pour les données de sa comptabilité, de ses ventes, de ses clients et de son livre de police, la société (ou le cabinet pour son propre dossier) est responsable du traitement. PILIQI est son sous-traitant.
+- Le RGPD laisse le choix au client : supprimer les données ou les renvoyer, « selon le choix du responsable du traitement ».
+- L'obligation de garder les pièces pendant 10 ans pèse sur la société, qui les reçoit dans l'export. Elle ne pèse pas sur PILIQI.
+
+**Ce que PILIQI fait**
+
+1. À la demande de départ, PILIQI livre l'export complet dans les 30 jours. Il contient les archives signées de la caisse de chaque établissement, avec leurs clôtures, leur journal des événements techniques et de quoi vérifier les signatures. La société les garde et peut les présenter lors d'un contrôle.
+2. Après l'export, le responsable du traitement choisit. Par défaut, si rien n'est choisi : conservation en lecture seule jusqu'au terme du délai légal de chaque pièce, puis effacement. Sur instruction écrite : effacement immédiat.
+3. PILIQI garde dans tous les cas ses seules pièces : ses factures d'abonnement, sa comptabilité, l'attestation de l'éditeur délivrée et l'attestation de départ.
+4. L'attestation de départ dit, pour chaque catégorie, ce qui est effacé, ce qui est gardé, pourquoi et jusqu'à quand.
+5. Règles : `outillage.md` (« Réversibilité »), `caisse-et-clotures.md` (liste fermée des effacements).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- RGPD (règlement 2016/679), art. 28.3.g (choix du responsable de traitement), art. 5.1.e (durée limitée), art. 17.3.b (pas d'effacement quand une loi impose de conserver).
+- Durées de 10 ans : livre des procédures fiscales (LPF) L. 102 B, portée à 10 ans par la loi n° 2026-534 du 25/06/2026, art. 36, pour les pièces dont le délai expire après le 01/01/2027 (texte lu par service-public.gouv.fr, pas sur Légifrance) ; code de commerce L. 123-22 ; code pénal R. 321-6-1 pour le registre du livre de police.
+- CIBS L. 216-38 (ancien CGI 289, I, 4 et V) : conservation de l'original et du double des factures. CIBS L. 216-40 : l'assujetti conserve et archive les données de la caisse.
+- BOI-TVA-DECLA-30-10-30, § 250 : l'archive peut être gardée sur un support externe ou un stockage distant.
+
+**Questions au professionnel**
+
+- PILIQI est-il bien sous-traitant au sens du RGPD pour ces données, et le contrat doit-il l'écrire ainsi ?
+- Le code de commerce L. 123-22 ne dit pas d'où part le délai de 10 ans : faut-il prendre la clôture de l'exercice ?
+- L'obligation de conserver pèse-t-elle bien sur la société, et non sur PILIQI, une fois l'export livré ?
+- Le décret n° 2012-432 (conservation des dossiers du cabinet) change-t-il quelque chose pour un cabinet qui part ?
+
+**État.** Décision prise. Réponse d'un professionnel : en attente.
+
+## S12 · Le journal des événements techniques (JET) d'un établissement et le cabinet
+
+**Question.** Le journal des événements techniques de l'établissement doit-il inscrire le moment où un cabinet lié, ou l'expert-comptable déclaré, obtient ou perd l'accès aux pièces de l'établissement ?
+
+**Décision de Claude : oui, par l'événement 130, à l'ouverture et au retrait des pièces d'un établissement.** C'est un choix de PILIQI, que la loi permet sans l'imposer.
+
+**Pourquoi**
+
+- Le BOFiP admet « toute technique » qui détecte et trace les accès aux données de la caisse. L'ouverture des pièces à un tiers en est un.
+- Aucun compte d'un cabinet n'entre dans un établissement. Le cabinet lit les pièces du client dans le dossier du client. L'événement dit donc quand cette lecture devient possible ou cesse de l'être.
+- Le journal s'écrit en ajout seul et se garde 10 ans.
+
+**Ce que PILIQI fait**
+
+1. Quand un lien avec un cabinet, ou la déclaration d'un expert-comptable, ouvre ou retire les pièces d'un établissement, l'événement 130 s'inscrit au journal des événements de cet établissement : le lien, et les identifiants des établissements ouverts ou retirés.
+2. Il s'inscrit aussi quand le client ajoute ou retire un établissement de la sélection, à l'acceptation d'une demande, à la fin d'un lien et à la révocation. Le geste peut venir du cabinet : l'écriture se fait depuis le contexte de la société cliente.
+3. Le journal d'audit du client, et celui du cabinet pour un cabinet lié, inscrivent le même geste.
+4. Règles : `cabinets.md` (les huit cases et les établissements ouverts), `isolation-et-lectures.md` (lecture permise pour l'événement 130).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CIBS L. 216-40 (ancien CGI 286, I, 3° bis) : les procédés de caisse « satisfont à des conditions d'inaltérabilité et de sécurisation, ainsi qu'aux conditions de conservation et d'archivage des données ».
+- BOI-TVA-DECLA-30-10-30 : § 120 (« toute technique » qui détecte tout accès ou modification et trace toute modification), § 240 (traçabilité de la génération des archives).
+
+**Questions au professionnel**
+
+- Une inscription à l'ouverture et au retrait suffit-elle, ou faut-il aussi inscrire chaque lecture d'une pièce ?
+- La décision convient-elle ?
+
+**État.** Décision prise. Réponse d'un professionnel : en attente.
+
+## S13 · Taux de TVA par territoire
+
+**Question.** Quels taux de TVA PILIQI propose-t-il, et comment suit-il leurs changements ?
+
+**Décision de Claude : une liste datée par territoire, mise à jour d'elle-même à la date d'effet de chaque loi publiée.** Le taux d'une ligne se choisit dans la liste en vigueur à la date de l'opération, dans le territoire où elle est située.
+
+**Pourquoi**
+
+- La TVA diffère entre la métropole continentale, la Corse et les trois départements d'outre-mer qui forment des territoires de taxation distincts.
+- Tous les biens à 5,5 % ne passent pas à 2,1 % en Corse : le froid fourni par réseau, par exemple, reste au taux réduit.
+- Un bien qui relève de plusieurs taux dérogatoires prend le plus bas : la loi le dit.
+
+**Ce que PILIQI fait**
+
+1. Le territoire est celui de l'établissement pour une vente au comptoir. Pour un bien transporté de la métropole continentale vers la Corse, c'est la Corse.
+2. Métropole continentale : 20 %, 10 %, 5,5 %, 2,1 %, 0 %. Corse : 20 %, 13 % (produits pétroliers), 10 %, 5,5 %, 2,1 %, 0,9 %, 0 %. Guadeloupe, Martinique et La Réunion : 8,5 %, 2,1 %, 1,75 %, 1,05 %, 0 %.
+3. Le taux de 0 % ne se choisit qu'avec son fondement : le taux nul de la liste, ou une exonération avec son article (D7).
+4. Quand un bien relève de plusieurs taux dérogatoires, PILIQI propose le plus bas et l'établissement le confirme.
+5. La Guyane et Mayotte, où la TVA n'existe pas, entrent dans PILIQI (D11).
+6. Exemple, pour 100,00 € TTC : 13 % en Corse, TVA 11,50 € ; 0,9 % en Corse, TVA 0,89 € ; 1,75 % dans les départements d'outre-mer, TVA 1,72 €.
+7. Règles : `prix-et-tva.md` (« Taux de TVA »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CIBS L. 213-150 et L. 213-151 (anciens CGI 278, 279, 296 et 297) : les taux. L. 213-152 : les règles de la Corse s'appliquent aux livraisons avec transport vers la Corse. L. 213-153 : le taux le plus bas est retenu.
+- Taux particuliers : L. 213-194 (13 % en Corse) ; L. 213-169 et L. 213-231 (0,9 % en Corse, 1,75 % dans les trois départements) ; L. 213-213 et L. 213-231 (1,05 %) ; L. 213-172 et L. 213-191 (taux intermédiaire en Corse).
+- Notice de la CA3 de 2026 : lignes 08, 09, 9B, T6, 10, 11, T1 à T5, TC.
+
+**Questions au professionnel**
+
+- La liste des taux de la Corse est-elle complète ?
+- La règle du taux le plus bas s'applique-t-elle bien à tous les cumuls de taux dérogatoires ?
+
+**État.** Décision prise. Réponse d'un professionnel : en attente.
+
+## S14 · Les articles du CIBS dans les mentions et les aides
+
+**Question.** Quel article de loi PILIQI cite-t-il sur les factures et dans ses aides, depuis le passage de la TVA au code des impositions sur les biens et services (CIBS) ?
+
+**Décision de Claude : le CIBS sur toute facture émise à partir du 01/01/2027, jamais l'ancien article du CGI.** Une facture émise avant 2027 garde le CGI et ne change jamais.
+
+**Pourquoi**
+
+- La TVA passe au CIBS le 01/01/2027 (ordonnance n° 2025-1247, annexe remplacée par l'ordonnance n° 2026-671). Seule la numérotation de 2026 se cite : celle de 2025 n'est jamais entrée en vigueur.
+- Les anciennes références au CGI restent tolérées sur les factures jusqu'au 30/06/2028 (date reportée du 31/12/2027). PILIQI ne s'en sert pas.
+- Les règles de forme et de mentions des factures restent au CGI et à son annexe II, tant que la partie réglementaire du CIBS n'est pas publiée.
+
+**Ce que PILIQI fait**
+
+1. Dès le 01/01/2027, date d'émission dans le calendrier de l'établissement, les mentions citent le CIBS : franchise « TVA non applicable, article L. 233-3 du CIBS » ; export « Exonération de TVA, art. L. 213-12 du CIBS » ; livraison intracommunautaire « Exonération de TVA, art. L. 213-12 et L. 213-13 du CIBS » ; livraison vers un département d'outre-mer « Exonération de TVA, art. L. 211-7 et L. 213-12 du CIBS » ; prestation à un professionnel hors Union « TVA non applicable, art. L. 211-92 du CIBS ».
+2. Un assujetti unique relève de L. 234-2.
+3. Les aides et messages citent l'article du CIBS suivi de l'ancien article du CGI entre parenthèses jusqu'au 30/06/2028, puis le CIBS seul. Les aides qui parlent des règles de forme des factures citent encore l'annexe II.
+4. La table des mentions est datée du 01/01/2027. Elle se relit à la parution du décret des mentions (CIBS L. 216-33).
+5. Règles : `documents-de-vente.md` (mentions), `outillage.md` (mentions des factures), `facture-electronique.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Ordonnance n° 2025-1247, art. 46, modifié par l'ordonnance n° 2026-671, art. 17 : les références au CGI s'entendent comme des références au CIBS, jusqu'au 30/06/2028 pour les factures. Ordonnance n° 2026-671, art. 19 : entrée en vigueur au 01/01/2027.
+- Rescrit BOI-RES-TVA-000253 (07/10/2026), § 3.1, et BOI-ACTU-2026-00126 : report au 30/06/2028.
+- Correspondances (table de 2026) : 293 B → L. 233-3 ; 262 et 262 ter → L. 213-12 et L. 213-13 ; 294 → L. 211-7 ; 259, 1° → L. 211-92 ; 256 C → L. 234-2 ; CGI 293 E, II : déclassé, reste au CGI.
+- Article douteux : la franchise a deux candidats, L. 233-3 (définition de l'entreprise franchisée, retenu comme la table de concordance) et L. 233-21 (la « dispense »). Aucun texte officiel ne donne encore le libellé de la mention au CIBS.
+
+**Questions au professionnel**
+
+- La mention de franchise doit-elle citer L. 233-3 ou L. 233-21 ?
+- Faut-il préférer la référence à l'article 284 de la directive 2006/112/CE, que l'art. 293 E, II admet aussi ?
+- Quel est le libellé officiel des mentions, à la parution du décret de L. 216-33 ?
+
+**État.** Décision prise. Réponse d'un professionnel : en attente.
+
+## S15 · Fin du régime simplifié et exercice décalé
+
+**Question.** Que fait PILIQI pour les sociétés qui étaient au régime simplifié de TVA, supprimé le 01/01/2027, en particulier celles dont l'exercice n'est pas l'année civile ?
+
+**Décision de Claude : aucun régime simplifié, aucune CA12 dans PILIQI ; un message qui donne les dates à la société dont l'exercice se clôt en 2027.** Le régime simplifié agricole, lui, demeure (D3).
+
+**Pourquoi**
+
+- La loi n° 2025-127 (art. 38) supprime le régime simplifié d'imposition en matière de TVA à compter du 01/01/2027.
+- Une société à exercice décalé reste au régime simplifié jusqu'à la clôture de son exercice 2026/2027.
+- PILIQI ne voit ni la clôture ni la dernière déclaration annuelle : il informe, il ne déclare pas.
+
+**Ce que PILIQI fait**
+
+1. PILIQI ne calcule jamais de CA12. La dernière se traite dans la comptabilité de la société ou du cabinet.
+2. Exercice civil : la dernière CA12, celle de 2026, se dépose au plus tard le 04/05/2027. Les CA3 commencent en janvier 2027 (mensuel) ou au premier trimestre 2027 (trimestriel).
+3. Exercice ouvert en 2026 et clos entre janvier et novembre 2027 : la société reste au régime simplifié jusqu'à la clôture. Un message donne quatre dates : la dernière CA12E, dans les 3 mois de la clôture ; la première CA3, au premier mois ou trimestre qui suit la clôture ; l'acompte de juillet 2027, dû seulement pour une clôture entre juillet et novembre 2027 et si la TVA exigible de l'exercice précédent dépasse 1 000 € ; aucun acompte en décembre 2027.
+4. Jusqu'à la clôture, la page TVA montre les montants du mois à titre d'information, sans déclaration à remplir.
+5. PILIQI demande la date de clôture à toute société dont l'exercice ouvert en 2026 n'est pas clos.
+6. Règles : `charges-et-tva.md` (« Fin du régime simplifié »), `societe-et-etablissements.md` (« Identité et réglages communs »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Actualité d'impots.gouv.fr du 22/09/2026 (modifiée le 23/09/2026) : suppression, dates de dépôt, acomptes.
+- Loi n° 2025-127 du 14/02/2025, art. 38, connue par l'actualité et par le rescrit, pas lue sur Légifrance.
+- BOI-RES-TVA-000253, § 2.4 : CGI 302 septies A abrogé avec le régime simplifié ; CGI 287 déclassé et maintenu.
+
+**Questions au professionnel**
+
+- Le message des quatre dates est-il complet et exact pour un exercice décalé ?
+- La société qui ne trouve pas son cas dans le message doit-elle être renvoyée à son comptable ?
+
+**État.** Décision prise. Réponse d'un professionnel : en attente.
+
+## S16 · Rythme de la CA3 : seuils, passage d'office, arrondi à l'euro
+
+**Question.** Qui choisit le rythme de la CA3, que fait PILIQI quand un seuil est dépassé, et comment la CA3 s'arrondit-elle ?
+
+**Décision de Claude : le rythme se choisit sans valeur par défaut, le passage au mensuel est d'office dès le mois du dépassement et se valide d'un geste, et seule la CA3 s'arrondit à l'euro.**
+
+**Pourquoi**
+
+- La loi fixe le rythme : trimestriel quand le chiffre d'affaires (acquisitions taxables comprises) n'excède ni 1 000 000 € l'année précédente ni 1 100 000 € l'année en cours ; mensuel au-delà, ou sur option.
+- Le passage au mensuel est une obligation de l'entreprise, qui joue sans attendre l'administration.
+- PILIQI ne voit ni les acquisitions taxables ni les ventes faites ailleurs : il alerte, il ne change rien seul et ne bloque rien.
+
+**Ce que PILIQI fait**
+
+1. Le rythme se choisit dans les réglages fiscaux de la société, sans valeur par défaut. PILIQI compte les seuils en HT, sur les ventes de tous les établissements.
+2. Quand les ventes que PILIQI voit franchissent un seuil, l'« À faire » le dit aussitôt au propriétaire et à l'administrateur qui peut modifier les réglages fiscaux, avec le mois du dépassement et ce que la déclaration doit reprendre : toutes les opérations depuis le premier jour du trimestre civil en cours. Le changement se valide d'un geste, avec effet au mois du dépassement.
+3. L'option pour le mensuel prend effet le premier jour du trimestre civil qui suit la demande, ou d'un trimestre plus tardif choisi. PILIQI enregistre la date d'effet.
+4. Le rythme règle aussi l'e-reporting : données de transaction une fois par mois au trimestriel, par décade au mensuel ; données de paiement une fois par mois dans les deux cas.
+5. Tout se calcule en centimes. Seule la CA3 s'arrondit à l'euro le plus proche (moins de 0,50 € négligé, 0,50 € et plus compté pour 1 €), une fois, ligne par ligne, au moment où elle se prépare. La TVA déduite s'arrondit catégorie par catégorie. Les totaux sont les sommes des lignes arrondies. La ligne 22 de la déclaration suivante reprend la ligne 27 déposée, en euros.
+6. L'écart entre la TVA nette en centimes et celle déclarée en euros va, en comptabilité, sur un compte d'écart d'arrondi paramétrable. Exemple : 462,48 € calculés, 462 € déclarés, 0,48 € à l'écart.
+7. Règles : `charges-et-tva.md` (« Rythme de la CA3 », « Déclaration de TVA (CA3) »), `societe-et-etablissements.md` (« Rythme de la CA3 »), `facture-electronique.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Actualité d'impots.gouv.fr du 22/09/2026 : seuils, option, relèvement d'office au réel normal mensuel, première déclaration mensuelle au titre du mois du dépassement, fréquences de l'e-reporting.
+- CGI 287 (déclassé, resté au CGI), dans sa rédaction de 2027 : non lue sur Légifrance.
+- Notice de la CA3 de 2026 : arrondi à l'euro, TVA déduite arrondie par catégorie, crédit reporté ligne 22.
+- Lecture de PILIQI : le chiffre d'affaires des seuils s'entend hors taxe, comme le formulaire, ce que le texte de l'actualité ne dit pas.
+
+**Questions au professionnel**
+
+- Le chiffre d'affaires des seuils s'entend-il bien hors taxe ?
+- L'écart d'arrondi, écrit sur un compte paramétrable, convient-il ?
+- La notice de la CA3 de 2027 change-t-elle des numéros de lignes ?
+
+**État.** Décision prise. Réponse d'un professionnel : en attente.
+
+## S17 · Caisse sécurisée et attestation de l'éditeur
+
+**Question.** Comment PILIQI prouve-t-il que sa caisse est conforme, et comment en parle-t-il ?
+
+**Décision de Claude : une attestation individuelle de l'éditeur par établissement, et le mot « caisse sécurisée », jamais « certifiée ».**
+
+**Pourquoi**
+
+- La loi n° 2026-103 (art. 125) rétablit l'attestation individuelle de l'éditeur, conforme à un modèle de l'administration, à côté du certificat d'un organisme accrédité.
+- PILIQI n'a pas de certificat d'un organisme accrédité : il ne peut pas dire « certifiée ».
+- Le BOFiP permet une seule attestation pour des caisses absolument identiques d'une même entité. Une par établissement est permise et suit le SIRET.
+
+**Ce que PILIQI fait**
+
+1. Il délivre une attestation de l'éditeur par établissement, même pour plusieurs établissements d'une même société, conforme au modèle de l'administration.
+2. Il dit partout « caisse sécurisée ».
+3. L'attestation et les aides citent l'art. L. 216-40 du CIBS (ancien CGI 286, I, 3° bis) pour l'obligation de la caisse, et les art. 286, I, 3° bis et 1770 duodecies du CGI, dans leur rédaction issue de la loi n° 2026-103, pour la preuve par l'attestation.
+4. Le volet 2 est signé par le représentant légal de la société ou son mandataire.
+5. Règles : `caisse-et-clotures.md` (« Attestation »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Loi n° 2026-103 du 19/02/2026, art. 125 : complète le 3° bis du I de l'art. 286 du CGI par « ou par une attestation individuelle de l'éditeur, conforme à un modèle fixé par l'administration », et l'art. 1770 duodecies.
+- BOI-ACTU-2026-00073 : attestation rétablie à compter du 21/02/2026. BOI-TVA-DECLA-30-10-30, § 270 et § 280.
+- BOI-RES-TVA-000253, § 2.7 : une modification apportée au seul CGI avant 2027 reste applicable après le 01/01/2027.
+- Point à surveiller : l'ordonnance n° 2025-1247 (art. 9, 9°) réécrit l'art. 1770 duodecies sans le mot « attestation » ; la loi n° 2026-103, postérieure, le rétablit. Les versions consolidées de 286 et de 1770 duodecies au 01/01/2027 n'ont pas été lues. Le décret prévu par L. 216-40 n'est pas paru.
+
+**Questions au professionnel**
+
+- L'attestation individuelle reste-t-elle valable après le 01/01/2027, malgré la réécriture de l'art. 1770 duodecies par l'ordonnance ?
+- Une attestation par établissement convient-elle, ou une seule par société suffit-elle ?
+- Le décret de L. 216-40, à sa parution, garde-t-il l'attestation ?
+
+**État.** Décision prise. Maquette à mettre à jour (EF-M18-17 et les écrans disent encore « certifiée »). Réponse d'un professionnel : en attente.
+
+## S18 · TVA non récupérable sur les charges
+
+**Question.** Quelle part de la TVA d'une charge PILIQI propose-t-il comme déductible, selon la nature de la charge ?
+
+**Décision de Claude : un tableau de pourcentages par nature de ligne, que le comptable corrige toujours, jamais au-delà de la TVA écrite sur la facture du fournisseur.**
+
+**Pourquoi**
+
+- La loi exclut de la déduction certains biens et services : véhicules de tourisme, logement fourni sans contrepartie, transport de personnes, cadeaux de plus de faible valeur, une fraction du carburant.
+- Les exceptions de la loi changent le résultat (véhicule revendu neuf, gardien logé, transport du personnel). La ligne les choisit.
+- Le dépassement du seuil des cadeaux a un effet sur les cadeaux déjà déduits : la loi les assimile à une livraison à titre onéreux.
+
+**Ce que PILIQI fait**
+
+1. La nature de chaque ligne se choisit à la saisie. Elle donne la TVA déductible proposée, avec une phrase grise qui dit pourquoi : véhicule de tourisme ou mixte (achat, location, réparation, entretien, pièces, accessoires, lubrifiants) 0 €, sauf revente neuve, location, transport de personnes pour autrui ou auto-école, dix places ou plus pour le personnel, aménagement pour chevaux : 100 % ; véhicule utilitaire et son carburant 100 % ; carburant d'un véhicule exclu : gazole et essence (E85 compris) 80 %, GPL et gaz naturel 50 %, carburéacteurs 0 €, électricité de recharge 100 % ; logement fourni sans contrepartie 0 €, sauf gardien ou concierge 100 % ; transport de personnes 0 €, sauf transport du personnel par un contrat permanent 100 % ; toute autre nature : toute la TVA.
+2. La TVA déductible d'une ligne est la TVA écrite sur la pièce du fournisseur × le pourcentage, arrondie une fois au centime le plus proche. Exemple : gazole, TVA de 10,01 € : 8,01 € déductibles ; GPL, TVA de 7,35 € : 3,68 € déductibles.
+3. Cadeaux : la ligne demande le bénéficiaire. PILIQI cumule la valeur TTC par bénéficiaire, par année civile et par nature d'article. Tant que le cumul reste sous le seuil, toute la TVA se déduit. La ligne qui le dépasse, et chaque suivante du même cumul, n'a pas de TVA déductible.
+4. Chaque cadeau du même cumul dont la TVA était déjà déduite reçoit alors une TVA collectée sur la déclaration en cours, au taux du bien, sur sa valeur d'achat HT, par une écriture qui désigne sa charge. Rien ne se reverse. Exemple : trois cadeaux de 30,00 € TTC au même client : le troisième porte le cumul à 90,00 € (au-delà de 73 €) et n'a pas de TVA déductible ; les deux premiers donnent 2 × (25,00 € × 20 %) = 10,00 € de TVA collectée.
+5. Le seuil est un paramètre daté, pris à sa date d'effet de l'arrêté (73 € TTC aujourd'hui), jamais au-delà de la limite légale de 100 €, limite indexée.
+6. Règles : `charges-et-tva.md` (« Propositions, que le comptable corrige toujours », « TVA d'une période »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CIBS (annexe A de l'ordonnance n° 2026-671) : L. 221-36 (ancien CGI, annexe II, art. 206, IV, 2, 6° : véhicules exclus et exceptions) ; L. 221-31 (réparation) ; L. 221-37 (pièces, accessoires, lubrifiants) ; L. 221-38 (carburant : fraction non déductible de 20 % pour gazole et essence, 50 % pour GPL et gaz naturel, 100 % pour les carburéacteurs) ; L. 221-33 (logement) ; L. 221-35 (transport de personnes) ; L. 221-24 à L. 221-27 (cadeaux) ; L. 213-59 (base de la livraison assimilée : valeur d'achat).
+- CGI, annexe IV, art. 28-00 A : 73 € TTC par objet et par an pour un même bénéficiaire. BOI-TVA-DED-30-30-10 et BOI-TVA-DED-30-30-40 (logement de gardiennage, carburant).
+- Articles douteux : L. 221-37 renvoie à la lettre aux véhicules « mentionnés aux 1° à 5° de l'article L. 221-36 », qui sont ceux que l'article excepte. PILIQI l'applique aux véhicules exclus, comme l'ancien texte. Les articles L. 312-2 et L. 312-22 (catégories fiscales des carburants) n'ont pas été lus.
+- Lectures de PILIQI : le cumul de L. 221-27 s'applique au seuil de 73 € ; l'électricité est déductible à 100 % car le tableau de L. 221-38 ne la vise pas. La ligne de la CA3 de la TVA collectée d'une livraison assimilée n'a pas été vérifiée.
+
+**Questions au professionnel**
+
+- L. 221-37 vise-t-il bien les véhicules exclus (et non ceux qu'il excepte) ?
+- Le cumul des cadeaux s'apprécie-t-il bien par bénéficiaire, par année civile et par nature d'article, au seuil de 73 € ?
+- La TVA collectée sur les cadeaux déjà déduits va-t-elle sur la ligne de la CA3 que PILIQI retient ?
+- L'électricité de recharge est-elle bien déductible à 100 % ?
+
+**État.** Décision prise. Réponse d'un professionnel : en attente.
+
+## S19 · TVA des prestations de services : exigible à l'encaissement
+
+**Question.** À quel moment la TVA d'une prestation de services devient-elle exigible, et comment PILIQI la répartit-il sur chaque encaissement ?
+
+**Décision de Claude : exigible à chaque encaissement, sauf option pour les débits, calculée une seule fois à l'enregistrement de l'encaissement.**
+
+**Pourquoi**
+
+- Pour un service, la loi rend la TVA exigible à chaque perception d'une contrepartie. Pour une livraison de biens, elle l'est à la livraison, ou plus tôt à l'acompte.
+- La TVA à payer, la CA3 et l'e-reporting suivent cette exigibilité : un service compte dans le mois de son encaissement, pas dans celui de sa facture.
+- La société peut opter pour les débits : la TVA est alors exigible à l'émission de la facture.
+
+**Ce que PILIQI fait**
+
+1. Pour chaque taux : TVA des services de la facture à ce taux × montant encaissé ÷ TTC de la facture, arrondie une fois au centime le plus proche. L'encaissement qui solde la facture prend le reste.
+2. Sur une facture qui mêle biens et services, l'encaissement se répartit entre eux au prorata de leur TTC. Un avoir sur une facture de services rend la TVA exigible déjà comptée au prorata de ce qu'il annule de l'encaissé.
+3. L'option pour les débits est un réglage daté de la société, global pour tous ses services, de tous ses établissements. Elle prend effet par défaut le premier jour du mois qui suit le choix, ou à la date que l'administration a fixée à la société. Chaque facture, ticket ou avoir qui contient un service, émis sous l'option, porte la mention « Option pour le paiement de la taxe d'après les débits ».
+4. Les encaissements de services de particuliers se transmettent en données de paiement, ventilés par taux.
+5. Exemple : facture de services de 1 200,00 € TTC à 20 % (TVA 200,00 €). Encaissement de 500,00 € en mars : TVA exigible 83,33 €, en CA3 de mars. Solde de 700,00 € en avril : 116,67 €, en CA3 d'avril. Sous l'option pour les débits, facture émise en février : 200,00 € en CA3 de février.
+6. Règles : `charges-et-tva.md` (« TVA d'une période », « Régime de TVA daté »), `facture-electronique.md` (« Encaissement des services »), `documents-de-vente.md` (mentions), `prix-et-tva.md` (« Biens et services »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CIBS L. 214-6 (ancien CGI 269, 2, c) : exigibilité à chaque perception, option pour les débits. L. 214-9 : l'option porte sur l'ensemble des opérations de la catégorie. L. 214-10 : modalités fixées par arrêté, non lu. L. 214-2 (ancien CGI 269, 2, a) : exigibilité d'une livraison.
+- CGI, annexe II, art. 242 nonies A, I, 11° bis : mention de l'option pour les débits.
+- impots.gouv.fr, fiche « Données de transaction (e-reporting) », août 2026.
+- Non vérifié : la date d'effet par défaut au mois suivant vient de la pratique doctrinale ; la date à partir de laquelle le 11° bis s'impose à une PME n'a pas été vérifiée (PILIQI écrit la mention dès l'option).
+
+**Questions au professionnel**
+
+- La date d'effet de l'option, le premier jour du mois qui suit, convient-elle ?
+- La répartition d'un encaissement entre biens et services, au prorata du TTC, convient-elle ?
+- La mention est-elle exigée dès l'option, ou seulement à une date liée au calendrier de la facture électronique ?
+
+**État.** Décision prise. Réponse d'un professionnel : en attente.
+
+## S20 · Acomptes reçus avant la facture
+
+**Question.** Comment PILIQI enregistre-t-il un acompte, et comment sa TVA se retrouve-t-elle sur la facture finale ?
+
+**Décision de Claude : tout acompte s'enregistre dans la caisse sécurisée, avec sa TVA exigible à l'encaissement, qu'il s'agisse d'un bien ou d'un service.**
+
+**Pourquoi**
+
+- La loi rend la TVA exigible à la perception d'une contrepartie avant le fait générateur : un acompte d'un bien comme d'un service.
+- Une facture est obligatoire pour un acompte reçu d'un assujetti ou d'une personne morale.
+- La facture finale ne doit pas compter deux fois la TVA déjà déclarée.
+
+**Ce que PILIQI fait**
+
+1. L'acompte désigne toujours le devis qu'il paie. Il donne une facture d'acompte à un professionnel (assujetti ou personne morale), un reçu d'acompte numéroté à un particulier.
+2. Sa TVA se calcule une fois, depuis le TTC de l'acompte, répartie au prorata du TTC de chaque taux du devis, et se garde.
+3. La facture finale porte toutes ses lignes et leur TVA, puis déduit chaque acompte (TTC et TVA par taux). La TVA exigible à la livraison est, par taux, celle de la facture moins celle des acomptes.
+4. Exemple : devis de 1 000,00 € TTC à 20 %, acompte de 300,00 € : TVA de l'acompte 50,00 € ; TVA de la facture 166,67 € ; exigible à la livraison 116,67 € pour 583,33 € HT ; reste à payer 700,00 €.
+5. L'acompte d'un bien vendu à un particulier entre dans les données de transaction du jour de son encaissement. Celui d'un service entre dans les données de paiement.
+6. Règles : `documents-de-vente.md` (« Acomptes »), `prix-et-tva.md` (« Acomptes »), `paiements-et-avoirs.md` (« Acompte »), `facture-electronique.md` (« Acomptes »), `caisse-et-clotures.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CIBS L. 214-2, 1° et L. 214-6 (voir S19). L. 216-32 (ancien CGI 289, I, 1, c) : facture pour toute contrepartie perçue avant le fait générateur. L. 216-30 (ancien CGI 289, I, 1, a et b) : facture obligatoire pour un assujetti ou une personne morale.
+- BOI-TVA-DECLA-30-10-30, § 1 et § 50 ; impots.gouv.fr, fiche e-reporting : « Date de l'acompte versé ».
+- Non lus : les spécifications externes de l'e-reporting (champ exact de l'acompte d'un bien vendu à un particulier) ; BOI-TVA-BASE-20-10. Les arrhes gardées après l'annulation d'une commande ne sont pas traitées.
+
+**Questions au professionnel**
+
+- Le calcul de la TVA de l'acompte, au prorata du TTC de chaque taux du devis, convient-il ?
+- Comment traiter les arrhes gardées après l'annulation d'une commande ?
+- Où va l'acompte d'un bien vendu à un particulier dans l'e-reporting ?
+
+**État.** Décision prise. Maquette à mettre à jour (son message « ne s'enregistre pas encore » se retire). Réponse d'un professionnel : en attente.
+
+## S21 · Rachat sans pièce d'identité
+
+**Question.** Un établissement peut-il enregistrer un rachat à un particulier sans pièce d'identité, la compléter après, ou garder une copie de la pièce ?
+
+**Décision de Claude : non. Un rachat ne s'enregistre qu'avec la pièce présentée sur le moment, et PILIQI ne garde aucune copie ni photo de la pièce.** Cette décision remplace celle de LP3.
+
+**Pourquoi**
+
+- Le code pénal veut que le registre permette d'identifier les personnes qui ont vendu : leur identité et les références de la pièce qu'elles produisent. Il ne demande pas la copie de la pièce.
+- Une copie de pièce d'identité est une donnée sensible. Le RGPD limite les données à ce qui est nécessaire (art. 5.1.c).
+- Un registre électronique doit être intangible : une erreur se corrige par une mention datée, jamais en changeant la ligne.
+
+**Ce que PILIQI fait**
+
+1. Un rachat à un particulier, ou un dépôt, ne s'enregistre qu'avec, au moment même : le nom, les prénoms, la qualité et le domicile du vendeur ; la nature, le numéro et la date de délivrance de la pièce d'identité qu'il produit, avec l'autorité qui l'a établie ; la description de chaque objet (numéro de série s'il en a un) ; le prix de chaque objet ou du lot et le mode de règlement.
+2. Sans pièce produite, le rachat est refusé. La « pièce oubliée complétée après » disparaît.
+3. PILIQI ne demande ni ne garde aucune copie ni photo de la pièce. Le bouton « Copie de la pièce » n'existe pas.
+4. Une erreur de saisie se corrige par une mention datée ajoutée à la ligne ; la ligne d'origine ne change pas.
+5. Règles : `achats-et-stock.md` (« Livre de police et objets d'occasion », « Le rachat »), `cabinets.md` (le cabinet ne voit ni le numéro ni la copie de la pièce).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code pénal, art. R. 321-3 : nom, prénoms, qualité et domicile, et « la nature, le numéro et la date de délivrance de la pièce d'identité produite », avec l'autorité.
+- Code pénal, art. 321-7 : l'omission de tenir le registre jour par jour est punie de six mois d'emprisonnement et de 30 000 € d'amende. Art. R. 321-4 (numéro d'ordre), R. 321-5 (prix et mode de règlement), R. 321-6-1 (intégrité et intangibilité).
+- RGPD, art. 5.1.c. L'avis de la CNIL sur la copie d'une pièce d'identité n'a pas été lu : la décision n'en dépend pas, puisqu'aucune copie n'est prise.
+
+**Questions au professionnel**
+
+- Un rachat peut-il vraiment se refuser faute de pièce, ou la loi admet-elle un autre justificatif du vendeur ?
+- Ne garder aucune copie de la pièce suffit-il à prouver que la pièce a été vue ?
+
+**État.** Décision prise. Maquette à mettre à jour (retirer la copie de la pièce, le bouton « Copie de la pièce » appliqué à la version 31, et le geste « Compléter la pièce d'identité » après le rachat). Réponse d'un professionnel : en attente.
+
+## S22 · Effacer l'identité du vendeur au bout de dix ans
+
+**Question.** Quand l'identité du vendeur s'efface-t-elle de la ligne du livre de police, et que reste-t-il ?
+
+**Décision de Claude : le lendemain du dixième anniversaire de la clôture de l'exercice de l'inscription.** La ligne reste, sans l'identité.
+
+**Pourquoi**
+
+- Le registre se garde 10 ans à compter de l'enregistrement. Le point de départ choisi, la clôture de l'exercice, est le plus tardif des départs possibles : la date tombe toujours après les 10 ans du registre.
+- La ligne sert aussi de pièce justificative du prix d'achat, base de la marge.
+- Le RGPD veut une durée de conservation limitée, sauf obligation légale (art. 5.1.e et 17.3.b).
+
+**Ce que PILIQI fait**
+
+1. L'identité du vendeur (nom, prénoms, domicile, nature, numéro, date et autorité de la pièce) s'efface de la ligne le lendemain du dixième anniversaire de la clôture de l'exercice de son inscription.
+2. La ligne reste, avec son numéro d'ordre, sa date, la qualité du vendeur (particulier ou professionnel), ses objets, ses prix et son mode de règlement.
+3. Cet effacement entre dans la liste fermée des effacements. La base ne permet sur la ligne que lui, par une seule fonction, inscrite au journal d'audit.
+4. Exemple : rachat inscrit le 15/03/2027, exercice clos le 31/12/2027. Le registre se garde au moins jusqu'au 15/03/2037. L'identité s'efface le 01/01/2038.
+5. Il n'y a plus de copie de la pièce à effacer (S21).
+6. Règles : `achats-et-stock.md` (« Livre de police et objets d'occasion »), `caisse-et-clotures.md` (liste fermée des effacements).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code pénal, art. R. 321-6-1 : les données sont conservées 10 ans à compter de leur enregistrement. Art. R. 321-6 : le registre papier se garde 5 ans à compter de sa clôture.
+- LPF L. 102 B, porté à 10 ans par la loi n° 2026-534, art. 36 (lu par service-public.gouv.fr) ; code de commerce L. 123-22, qui ne donne pas le point de départ de son délai.
+- BOI-TVA-SECT-90-20-20, § 140 : le prix d'achat justifié est la condition de la marge.
+- Non lus : art. R. 321-8 à R. 321-12 du code pénal. Si l'administration tenait le livre de police pour un « registre » du LPF L. 102 B, son délai partirait de « la dernière opération mentionnée » : PILIQI ne retient pas cette lecture.
+
+**Questions au professionnel**
+
+- Le point de départ à la clôture de l'exercice convient-il ?
+- Le livre de police relève-t-il du délai de son propre texte (code pénal) ou aussi de celui du LPF L. 102 B ?
+- Les art. R. 321-8 à R. 321-12 du code pénal changent-ils quelque chose ?
+
+**État.** Décision prise. Réponse d'un professionnel : en attente.
+
+## S23 · Dépôt-vente
+
+**Question.** Comment PILIQI traite-t-il un objet reçu en dépôt-vente, à l'entrée, à la vente et quand il est invendu ?
+
+**Décision de Claude : l'établissement vend en son propre nom, sur la marge, avec l'objet inscrit au livre de police ; PILIQI ne gère jamais la vente au nom du déposant.**
+
+**Pourquoi**
+
+- L'établissement qui vend en son nom propre agit comme un intermédiaire opaque : la loi y voit un achat au déposant suivi d'une revente.
+- Il est alors assujetti-revendeur : la vente suit le régime de la marge (S10).
+- Le registre doit identifier les objets et les personnes qui les ont apportés, y compris en dépôt.
+
+**Ce que PILIQI fait**
+
+1. À l'entrée, l'objet s'inscrit au livre comme un rachat (S21), avec l'identité du déposant et une estimation de sa valeur vénale. Le contrat de dépôt est le document qui justifie son entrée au grand livre du stock.
+2. L'objet est marqué « en dépôt ». Il reste la propriété du déposant jusqu'à la vente : il ne compte pas dans la valeur du stock de l'établissement ni dans la régularisation annuelle du stock en globalisation.
+3. À la vente, l'établissement vend en son propre nom, avec un ticket ou une facture à son nom. La marge est le prix de vente moins la somme nette due au déposant, connue à la vente même si elle se verse plus tard.
+4. Exemple : objet vendu 100,00 €, 70,00 € dus au déposant, à 20 % : marge 30,00 €, TVA 5,00 €, HT 25,00 €, hors marge 70,00 €.
+5. Un invendu rendu au déposant sort du stock par un document de restitution, inscrit au livre.
+6. Le règlement au déposant suit le plafond des espèces (S25).
+7. La vente au nom du déposant, où l'établissement ne serait taxé que sur sa commission, n'existe pas dans PILIQI.
+8. Règles : `achats-et-stock.md` (« Le dépôt-vente »), `prix-et-tva.md` (« TVA sur la marge »). Le dépôt-vente se construit avec la partie 7 de la base de données.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CIBS L. 211-99 (intermédiaire opaque) ; L. 211-101 (ancien CGI 256, V, 1°) : les deux opérations sont réputées effectuées successivement ; L. 252-5 : l'assujetti-revendeur, y compris intermédiaire opaque ; L. 252-12 : la base de la marge.
+- BOI-TVA-SECT-90-20-20, § 160 : la marge est le montant facturé moins le montant net reversé au commettant.
+- Code pénal : art. 321-7, R. 321-3 (« remis en dépôt »), R. 321-5 (estimation de la valeur vénale pour un dépôt).
+
+**Questions au professionnel**
+
+- L'exclusion de la vente au nom du déposant convient-elle ?
+- L'objet en dépôt doit-il rester hors de la valeur du stock de l'établissement ?
+
+**État.** Décision prise. Réponse d'un professionnel : en attente.
+
+## S24 · Partage du prix d'un lot entre ses objets
+
+**Question.** Comment partager entre ses objets le prix d'un lot acheté en une fois, puisque la marge se calcule objet par objet ?
+
+**Décision de Claude : PILIQI propose un partage objectif, que l'établissement peut changer avant de valider ; à la validation, il se fige.** Cette décision répond à la question de répartition posée dans LP1 et LP2.
+
+**Pourquoi**
+
+- Aucun texte officiel ne dit comment partager le prix d'un lot d'objets identifiés. Le prorata des prix de revente prévus est un partage objectif.
+- Une fois figé, le partage ne peut plus être déplacé vers des objets déjà vendus.
+- Pour un lot dont la nature était inconnue à l'achat, le BOFiP tolère de fixer la base à la moitié du prix de vente.
+
+**Ce que PILIQI fait**
+
+1. PILIQI propose un partage au prorata des prix de revente prévus, saisis à l'inscription, ou à parts égales s'il n'y en a pas. Il arrondit au centime par la méthode du plus fort reste : la somme des parts égale toujours le prix du lot.
+2. Exemple : 10 000 centimes partagés selon 9 000, 6 000 et 3 000 : 5 000, 3 333 et 1 667.
+3. L'établissement peut changer les parts avant de valider l'inscription. Ensuite, le partage se fige.
+4. Lot hétérogène dont la nature des objets était inconnue à l'achat (une cave, un local vidé) : l'objet trié et revendu peut prendre, à la place d'une part du prix, un prix d'achat réputé égal à son prix de vente TTC ÷ (2 + taux), arrondi au centime le plus proche. Exemple : vendu 150,00 € TTC à 20 % : prix d'achat réputé 68,18 €, marge 81,82 €, TVA 13,64 €, HT 68,18 €.
+5. Un objet sans prix d'achat justifié se vend avec la TVA sur le prix total (S10).
+6. Règles : `achats-et-stock.md` (« Le partage du prix d'un lot »), `prix-et-tva.md` (« TVA sur la marge »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code pénal, art. R. 321-5 : prix d'achat et mode de règlement « de chaque objet ou lot d'objets ». CIBS L. 252-12 : la base de chaque livraison.
+- BOI-TVA-SECT-90-20-20 : § 50 (lots hétérogènes : base fixée à la moitié du prix de cession) ; § 170 (coefficient particulier, exemple 150 € → 68,18 €).
+- Le choix du prorata, du plus fort reste et du gel à la validation est celui de PILIQI.
+
+**Questions au professionnel**
+
+- Le prorata des prix de revente prévus convient-il, ou faut-il préférer des parts égales ?
+- Le partage peut-il rester libre jusqu'à la validation de l'inscription ?
+- La tolérance du lot hétérogène s'applique-t-elle à tout lot dont la nature est inconnue ?
+
+**État.** Décision prise. Réponse d'un professionnel : en attente.
+
+## S25 · Plafond des espèces d'un lot inscrit en plusieurs fois
+
+**Question.** Comment le plafond de 1 000 € pour les paiements en espèces s'applique-t-il à un lot racheté en plusieurs inscriptions ou payé en plusieurs fois ?
+
+**Décision de Claude : le plafond s'apprécie sur le montant global du lot.** L'achat de métaux ne se paie jamais en espèces.
+
+**Pourquoi**
+
+- L'établissement qui paie un vendeur ou un déposant agit pour son activité professionnelle : le plafond de 1 000 € s'applique.
+- Le BOFiP veut que tous les règlements partiels d'une dette de plus de 1 000 € se fassent par chèque barré, virement ou carte.
+- L'achat de métaux obéit à une règle plus stricte, quel que soit le montant.
+
+**Ce que PILIQI fait**
+
+1. Un rachat ou un lot dont le prix total dépasse 1 000,00 € ne se paie pas en espèces, même en partie, quel que soit le nombre de ses inscriptions ou de ses règlements, qui s'additionnent. 1 000,00 € tout rond reste permis. Pour un professionnel, le prix du lot est le TTC de sa facture d'achat.
+2. Un achat de métaux, au poids ou pour sa matière, ne se paie jamais en espèces, seulement par chèque barré ou par virement à un compte au nom du vendeur. Tout ce qui s'achète au poids ou pour sa matière est traité comme du métal ; le reste comme un objet d'occasion.
+3. Le règlement d'un déposant suit le même plafond.
+4. Exemple : lot de 1 500,00 € inscrit en deux fois (900,00 € puis 600,00 €) : aucune espèce sur les deux inscriptions.
+5. Règles : `achats-et-stock.md` (« Les espèces »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code monétaire et financier, art. L. 112-6 et D. 112-3, lus seulement dans le BOI-CF-CPF-30-30 (« 1 000 euros lorsque le débiteur ... agit pour les besoins d'une activité professionnelle » ; « montant global de la transaction » ; § 60 : achat de métaux par chèque barré ou virement).
+- Lecture de PILIQI : le BOFiP ne dit pas si le rachat d'un bijou en métal précieux, revendu comme objet, est un « achat de métaux ».
+
+**Questions au professionnel**
+
+- Le rachat d'un bijou d'occasion en métal précieux, revendu comme objet, est-il un « achat de métaux » ?
+- Le plafond s'applique-t-il bien à un lot inscrit en plusieurs fois ?
+
+**État.** Décision prise. Réponse d'un professionnel : en attente.
+
+## S26 · Garder l'original d'une pièce reçue
+
+**Question.** PILIQI doit-il garder le fichier reçu tel quel, et comment permet-il de le présenter à l'administration ?
+
+**Décision de Claude : l'original est gardé octet pour octet pendant 10 ans, et reste accessible à la société, qui peut le présenter lors d'un contrôle.** Une copie nettoyée sert à l'affichage de tous les jours.
+
+**Pourquoi**
+
+- La loi veut que la société conserve l'original d'une facture, avec l'authenticité de son origine, l'intégrité de son contenu et sa lisibilité, pendant 10 ans.
+- Une pièce reçue doit pouvoir se présenter à l'administration : ne garder que l'empreinte ne suffit pas.
+- Les métadonnées d'une photo, position GPS comprise, sont sensibles : elles ne s'affichent pas.
+
+**Ce que PILIQI fait**
+
+1. Le fichier reçu se garde tel quel, octet pour octet, avec son empreinte SHA-256 et l'instant de sa réception (UTC), pendant 10 ans. Il ne change jamais ; ses métadonnées se gardent avec lui sans s'afficher.
+2. Le propriétaire peut le télécharger, et l'original entre dans le téléchargement des documents par période, pour qu'il puisse le présenter lors d'un contrôle fiscal.
+3. Une photo est décodée et réenregistrée sans ses métadonnées dans une copie nettoyée, qui sert à l'affichage et au téléchargement de tous les jours.
+4. Une photo de facture papier est aussi rangée dans un PDF, sans aucun traitement de l'image, avec une compression sans perte seulement si elle est nécessaire, son empreinte et son horodatage. L'aide rappelle à la société les conditions qui dépendent d'elle (copie complète, lisible, aux couleurs fidèles) avant de jeter le papier.
+5. Règles : `emails-audit-fichiers.md` (« Fichiers reçus », « Téléchargement des documents par période »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CIBS L. 216-38 (ancien CGI 289, I, 4 et V) : le destinataire conserve l'original de la facture, dans les conditions du LPF L. 102 B, L. 102 B bis et L. 102 C. LPF L. 102 B bis : conservation qui assure l'authenticité de l'origine, l'intégrité du contenu et la lisibilité. LPF L. 102 B : 10 ans (loi n° 2026-534, art. 36, lue par service-public.gouv.fr).
+- CIBS L. 216-36 : formats des factures (anciens CGI 289, VI et VII).
+- LPF, art. A. 102 B-2 : copie conforme à l'original en image et en contenu, aucun traitement sur l'image, compression sans perte, format PDF ou PDF/A-3, empreinte numérique, horodatage.
+- RGPD, art. 17.3.b : les métadonnées de l'original se gardent avec lui, au titre de l'obligation légale.
+- Non lu : BOI-CF-COM-10-10-30 sur la numérisation.
+
+**Questions au professionnel**
+
+- Une photo prise au téléphone satisfait-elle « la copie conforme à l'original en image et en contenu » ?
+- Garder les métadonnées d'une photo avec l'original, sans les afficher, est-il admis au regard du RGPD ?
+- Le PDF de numérisation de PILIQI suffit-il pour jeter le papier ?
+
+**État.** Décision prise. Réponse d'un professionnel : en attente.
+
+## D1 · Caisse sécurisée : qui y est tenu
+
+**Question.** Quelles entreprises la loi oblige-t-elle à utiliser une caisse sécurisée, et lesquelles PILIQI y soumet-il ?
+
+**Décision de Claude : tout établissement a la caisse sécurisée, ses clôtures et son ticket Z, même quand la loi l'en dispense.**
+
+**Pourquoi**
+
+- La loi impose un logiciel ou système de caisse sécurisé à tout assujetti qui enregistre des ventes sans obligation de facture, c'est-à-dire des ventes aux particuliers, même s'il vend aussi aux professionnels.
+- Elle en dispense l'entreprise en franchise en base, l'exploitant agricole au remboursement forfaitaire, l'assujetti qui ne fait que des opérations exonérées, et celui dont tous les clients paient par un établissement de crédit.
+- Une règle unique est plus simple et sans risque. Elle sert le jour où la dispense tombe (passage de la franchise au réel, première vente taxée).
+
+**Ce que PILIQI fait**
+
+1. Tout établissement, cabinet d'expertise comptable compris, a la caisse sécurisée, ses clôtures et son ticket Z.
+2. Les factures payées par des particuliers passent par la caisse sécurisée comme les tickets, car tout logiciel qui enregistre des encaissements de particuliers est concerné, même un logiciel de facturation.
+3. Les règles propres aux discothèques et à la billetterie ne sont pas décrites par la loi : ces établissements utilisent la caisse commune. Leurs particularités sont une limite connue.
+4. Règles : `caisse-et-clotures.md` (« Caisse et clôtures : une seule caisse par établissement »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CIBS L. 216-40 (ancien CGI 286, I, 3° bis) : conditions d'inaltérabilité, de sécurisation, de conservation et d'archivage ; obligations adaptées pour les discothèques et les spectacles.
+- BOI-TVA-DECLA-30-10-30 (25/03/2026) : § 10 (assujettis qui enregistrent des opérations avec des non-assujettis), § 25 (exclus), § 35 et 37 (paiements par un établissement de crédit), § 40 (logiciel de facturation).
+- Attestation de l'éditeur : voir S17.
+
+**Questions au professionnel**
+
+- Faut-il vraiment imposer la caisse à un établissement que la loi dispense ?
+- Comment la loi adapte-t-elle les obligations pour une discothèque ou une billetterie ?
+
+**État.** Décision prise. Réponse d'un professionnel : en attente.
+
+## D2 · Facture électronique et e-reporting : qui, quand, quelles opérations
+
+**Question.** Qui doit recevoir, émettre et transmettre en facture électronique et en e-reporting, à quelle date, et pour quelles opérations ?
+
+**Décision de Claude : PILIQI reçoit les factures électroniques pour toutes les sociétés, et n'émet ni ne transmet que les opérations imposables non exonérées par les articles 261 à 261 E du CGI.**
+
+**Pourquoi**
+
+- Toute entreprise doit pouvoir recevoir des factures électroniques depuis le 01/09/2026, même celle qui ne fait que des opérations exonérées (un médecin, un ostéopathe).
+- Les grandes entreprises et les ETI émettent depuis le 01/09/2026 ; les PME, TPE et micro-entreprises au plus tard le 01/09/2027.
+- Une opération exonérée par les articles 261 à 261 E du CGI sort de la facture électronique et de l'e-reporting.
+
+**Ce que PILIQI fait**
+
+1. PILIQI reçoit pour toutes les sociétés, quelle que soit leur activité.
+2. Une ligne exonérée par un motif de ces articles ne part ni en facture électronique ni en e-reporting, et reste dans la caisse, les clôtures et les relevés. L'export et la livraison intracommunautaire, exonérés par d'autres articles, partent comme aujourd'hui.
+3. Les quatre mentions nouvelles du 01/09/2026 valent pour tous : SIREN du client professionnel, adresse de livraison si elle diffère, nature des opérations (biens, services ou les deux), option pour les débits.
+4. Un franchisé transmet son e-reporting tous les deux mois. Les données de paiement ne se transmettent que pour la TVA exigible à l'encaissement (services), jamais pour les débits ni l'autoliquidation.
+5. Exemple : un kinésithérapeute vend 40 séances exonérées de 50,00 € et 3 paires de semelles taxées à 20 % de 60,00 € TTC. Les séances ne partent pas ; les semelles vendues à des particuliers (180,00 € TTC, TVA 30,00 €) partent dans l'e-reporting.
+6. Règles : `facture-electronique.md`, `prix-et-tva.md` (« Ventes exonérées et franchise »), `caisse-et-clotures.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- FAQ « Je découvre la facturation électronique » (version du 01/09/2026), questions 1.2 et 2.2 : seules les opérations non exonérées par les articles 261 à 261 E du CGI relèvent du dispositif ; la réception est généralisée pour toutes les entreprises.
+- Fiche F31808 de service-public.fr (vérifiée le 11/08/2026) : les quatre mentions.
+- Le numéro du CIBS qui reprend chaque exonération des articles 261 à 261 E se relit un par un quand la liste des motifs se code (D7).
+
+**Questions au professionnel**
+
+- Les opérations exonérées par les articles 261 à 261 E sont-elles bien hors du dispositif ?
+- Faut-il, pour chaque motif d'exonération, vérifier le numéro du CIBS qui reprend l'article ?
+
+**État.** Décision prise. Réponse d'un professionnel : en attente.
+
+## D3 · Régimes de TVA : ce que PILIQI propose
+
+**Question.** Quels régimes de TVA la société choisit-elle dans ses réglages fiscaux, et comment PILIQI traite-t-il une société qui fait à la fois des ventes taxées et des ventes exonérées ?
+
+**Décision de Claude : quatre régimes, avec le rythme de la CA3 réglé à part, et un prorata de déduction annuel calculé par PILIQI pour la société qui fait les deux.**
+
+**Pourquoi**
+
+- Le régime simplifié d'imposition n'existe plus depuis le 01/01/2027, mais le régime simplifié agricole demeure.
+- Une société qui ne fait que des opérations exonérées n'a aucune TVA à déclarer.
+- Le CIBS prévoit pour la société mixte un « prorata forfaitaire annuel unique » : la part, dans toutes ses ventes de l'année civile, de celles qui ne sont pas exonérées.
+
+**Ce que PILIQI fait**
+
+1. Régimes : réel normal (CA3, mensuelle ou trimestrielle selon S16) ; franchise en base, sous les plafonds de la loi, avec la mention de S14 ; régime simplifié agricole (exploitant au-delà de 46 000 € de recettes, ou sur option : une déclaration annuelle et des acomptes, la TVA se calculant comme au réel) ; activité exonérée de TVA (toutes les opérations sont exonérées : aucune TVA sur aucune ligne, chaque ligne avec son motif, D7, aucune déclaration).
+2. Le remboursement forfaitaire agricole (exploitant sous 46 000 € de recettes, qui ne facture pas de TVA) se traite comme la franchise : aucune TVA sur ses ventes. PILIQI liste ses ventes à des assujettis, base de la demande de remboursement que l'exploitant fait lui-même.
+3. Société mixte : PILIQI calcule lui-même le prorata de l'année civile depuis les ventes HT de tous les établissements (ventes non exonérées ÷ toutes les ventes, en centimes), l'applique en cours d'année, avec celui de l'année précédente, à la TVA déductible proposée de chaque charge marquée « mixte », et montre à la fin de l'année le prorata définitif, que le cabinet lié ou l'expert-comptable déclaré confirme avant la régularisation. Exemple : 60 000 € de ventes taxées, 40 000 € exonérées : prorata 60 %. Une facture mixte de 240,00 € TTC à 20 % porte 40,00 € de TVA, dont 24,00 € déductibles.
+4. Une société qui ne fait que des opérations exonérées mais achète des services à l'étranger doit déclarer la TVA de ces achats (autoliquidation) : ses paramètres fiscaux le lui disent, PILIQI ne fait pas cette déclaration.
+5. Règles : `societe-et-etablissements.md` (« Identité et réglages communs »), `charges-et-tva.md` (« Régime de TVA daté », « Rythme de la CA3 »), `isolation-et-lectures.md` (lecture du prorata), `caisse-et-clotures.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Actualité d'impots.gouv.fr du 23/09/2026 (loi n° 2025-127, art. 38) ; CGI 298 bis (régime simplifié agricole, remboursement forfaitaire).
+- CIBS L. 233-3 (entreprise franchisée) ; L. 233-9 (plafonds de 85 000 € et 93 500 € ; 37 500 € et 41 250 € pour les services) ; L. 233-10 (plafonds propres aux avocats, auteurs et artistes).
+- Prorata : CIBS L. 223-11, L. 223-12 (ancien CGI, annexe II, art. 206, III), L. 223-15 (option) et L. 223-16 (secteurs distincts). Le prorata provisoire, la régularisation, les opérations exclues (L. 223-13 et L. 223-14) et les secteurs distincts se relisent au lot qui les code.
+- BOI-TVA-DECLA-30-10-30, § 25.
+- Le formulaire et le calendrier exacts du régime simplifié agricole se relisent sur impots.gouv.fr.
+
+**Questions au professionnel**
+
+- Le calcul du prorata sur les ventes de toute la société, avec confirmation par le comptable, convient-il ?
+- Les charges « mixtes » se marquent-elles bien ligne par ligne ?
+- Le calendrier et les formulaires du régime simplifié agricole sont-ils bien ceux que PILIQI présentera ?
+
+**État.** Décision prise. Maquette à mettre à jour (écrans « Paramètres fiscaux » 100 et 106 : régimes, motifs d'exonération, prorata de déduction). Règle à compléter : `charges-et-tva.md` (application du prorata aux charges « mixtes »). Réponse d'un professionnel : en attente.
+
+## D4 · Restauration : sur place, à emporter, boissons alcoolisées
+
+**Question.** Comment PILIQI gère-t-il les deux taux de TVA d'un restaurant, selon que l'on mange sur place ou à emporter ?
+
+**Décision de Claude : une case « Restauration » de l'établissement fait choisir « Sur place » ou « À emporter » sur chaque ticket ou facture, et chaque article a deux taux.**
+
+**Pourquoi**
+
+- La restauration sur place et la vente de denrées préparées pour une consommation immédiate sont au taux intermédiaire (10 %), sauf les boissons alcooliques, au taux normal.
+- Les produits alimentaires qui se conservent sont au taux réduit (5,5 %).
+- La frontière entre « consommation immédiate » et « se conserve » dépend du produit : PILIQI propose, la société décide.
+
+**Ce que PILIQI fait**
+
+1. Chaque ticket ou facture d'un établissement « Restauration » choisit « Sur place » ou « À emporter », et chaque ligne garde ce mode et le taux qu'il lui donne.
+2. Chaque article y a deux taux, proposés dans la liste du territoire et confirmés par la fiche. En métropole, sur place : 10 % pour tout plat et toute boisson sans alcool, 20 % pour toute boisson alcoolisée ; à emporter : 10 % pour un plat ou une boisson à consommer tout de suite, 5,5 % pour un produit alimentaire qui se conserve, 20 % pour l'alcool.
+3. Les titres-restaurant et les chèques-vacances sont des modes de paiement de tout établissement, sans règle de TVA propre.
+4. Le ticket vaut la note du restaurant, obligatoire à partir de 25 € TTC ou sur demande.
+5. Exemples : un menu de 25,00 € sur place : TVA 2,27 €, HT 22,73 € ; un pichet de vin de 12,00 € : TVA 2,00 € ; un paquet de biscuits de 3,00 € à emporter : TVA 0,16 €.
+6. Règles : `prix-et-tva.md` (« Taux de TVA »), `catalogue.md`, `societe-et-etablissements.md` (« Activités de l'établissement »), `caisse-et-clotures.md` (modes de paiement).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CIBS L. 213-262 (ancien CGI 279, a bis, m et n) : taux intermédiaire de la restauration et des denrées préparées pour consommation immédiate, boissons alcooliques au taux normal.
+- CIBS L. 213-159 (ancien CGI 278-0 bis, A, 1°) et L. 213-156 : taux réduit des produits alimentaires.
+- Fiche F18960 de service-public.fr (arrêté n° 83-50/A du 03/10/1983) : note obligatoire à partir de 25 € TTC ou sur demande.
+
+**Questions au professionnel**
+
+- Les propositions de taux à emporter conviennent-elles ?
+- Où passe la frontière entre « consommation immédiate » et « se conserve » pour un produit emballé ou réfrigéré ?
+
+**État.** Décision prise. Maquette à mettre à jour (« Nouveau produit » 070 : deux taux en restauration ; écran de la caisse : choix « Sur place / À emporter »). Réponse d'un professionnel : en attente.
+
+## D5 · Hébergement : taux, taxe de séjour, note, fiche de police
+
+**Question.** Comment PILIQI gère-t-il une nuitée, la taxe de séjour, la note de l'hôtel et la fiche de police ?
+
+**Décision de Claude : une case « Hébergement » ouvre les nuitées et la taxe de séjour ; la fiche de police reste hors de PILIQI.**
+
+**Pourquoi**
+
+- L'hébergement touristique est au taux intermédiaire (10 %). Le petit-déjeuner suit la restauration (D4).
+- La taxe de séjour est collectée pour la commune : elle n'est ni du chiffre d'affaires ni de la TVA.
+- La fiche de police se garde six mois et ne se remet qu'à la police ou à la gendarmerie : ce n'est ni une vente ni une pièce comptable, et l'ajouter créerait un nouvel effacement dans la liste fermée.
+
+**Ce que PILIQI fait**
+
+1. La nuitée est au taux de l'hébergement de la liste du territoire (10 % en métropole).
+2. Taxe de séjour au réel : l'établissement saisit le tarif voté par sa commune ou son intercommunalité pour chaque catégorie et chaque période, additionnels compris, par personne et par nuit. Chaque ticket ou facture porte une ligne « Taxe de séjour » à part, hors TVA et hors chiffre d'affaires : tarif × personnes non exonérées × nuits, en centimes entiers. Sont exonérés les mineurs, les saisonniers employés dans la commune, les personnes en hébergement d'urgence ou en relogement temporaire, et celles dont le loyer est sous le montant fixé par la commune. La clôture du jour la montre à part. PILIQI établit l'état de chaque période et suit son reversement au comptable public.
+3. Taxe de séjour au forfait : rien sur la facture ; c'est une charge de l'établissement.
+4. Exemple : deux adultes et un enfant, trois nuits à 80,00 € TTC : chambre 240,00 € TTC, TVA 21,82 €, HT 218,18 € ; tarif voté de 0,90 € et 10 % départemental : 0,99 € ; taxe de séjour 2 × 3 × 0,99 € = 5,94 € ; total à payer 245,94 €.
+5. Fiche de police : hors de PILIQI, dite à l'inscription d'un établissement « Hébergement ».
+6. Règles : `prix-et-tva.md` (« Taux de TVA », « Sommes hors vente »), `documents-de-vente.md`, `caisse-et-clotures.md`, `emails-audit-fichiers.md` (état de la taxe de séjour), `societe-et-etablissements.md` (« Limites connues »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CIBS L. 213-260 (ancien CGI 279, a) : taux de l'hébergement ; L. 231-23 : hébergement touristique ; L. 231-21 : location d'un logement exonérée, sauf hébergement (D7).
+- Fiche F743 de service-public.fr (vérifiée le 01/01/2026) ; code général des collectivités territoriales, art. L. 2333-26 à L. 2333-47 et L. 3333-1 ; guide pratique de la taxe de séjour, édition 2026.
+- Fiche R41514 de service-public.fr (CESEDA R. 814-1 à R. 814-3 ; arrêté du 01/10/2015) : fiche de police. Fiche F18960 : note d'hôtel.
+- Non relus : la taxe de séjour proportionnelle des hébergements non classés et le contenu de l'état du logeur (CGCT R. 2333-51).
+
+**Questions au professionnel**
+
+- La taxe de séjour proportionnelle (hébergements non classés) doit-elle se calculer autrement ?
+- Le contenu de l'état du logeur est-il bien celui que PILIQI établit ?
+- Laisser la fiche de police hors de PILIQI est-il acceptable ?
+
+**État.** Décision prise. Maquette à mettre à jour (« Taxe de séjour » : tarifs, collecte par jour, états et reversements ; la nuitée dans « Créer Facture »). Réponse d'un professionnel : en attente.
+
+## D6 · Bâtiment : situations, retenue de garantie, autoliquidation, taux des travaux, assurance
+
+**Question.** Que demande un établissement de bâtiment, au-delà de ce qu'ont tous les établissements ?
+
+**Décision de Claude : une case « Chantiers » ouvre le chantier, les factures de situation, la retenue de garantie, l'autoliquidation, la certification du client pour les taux réduits et l'assurance obligatoire.**
+
+**Pourquoi**
+
+- Les travaux se facturent à l'avancement ; la loi plafonne la retenue de garantie à 5 % et la libère un an après la réception.
+- L'autoliquidation de la sous-traitance déplace la TVA vers l'entrepreneur principal.
+- Depuis le 01/03/2025, le client certifie lui-même, par une mention sur le devis ou la facture, les conditions des taux de 10 % et 5,5 % : l'attestation 1301-SD est supprimée.
+
+**Ce que PILIQI fait**
+
+1. Chantier : un client, une adresse, un devis accepté ; ses factures s'y rattachent.
+2. Facture de situation : elle facture l'avancement depuis la précédente, ligne par ligne, numérotée comme toute facture et calculée comme toute vente. La dernière est la facture de solde. L'avancement cumulé d'une ligne ne descend jamais : une situation trop forte se corrige par un avoir.
+3. Retenue de garantie : au plus 5 % du TTC de chaque situation, déduite du net à payer sans toucher au TTC ni à la TVA. Elle s'encaisse un an après la réception, sauf caution bancaire ou consignation, que la facture indique, et ne se relance jamais avant. Sa TVA devient exigible avec cet encaissement, ou dès la facture sous l'option pour les débits.
+4. Autoliquidation : quand le client est l'entrepreneur principal assujetti, la facture est émise sans TVA, avec la mention « Autoliquidation ».
+5. Taux de 10 % et 5,5 % pour les travaux dans un logement achevé depuis plus de deux ans : proposés seulement si le devis ou la facture porte la mention par laquelle le client certifie les conditions, acceptée avec le devis ou portée sur la facture. L'établissement en garde la copie, archivée avec le document.
+6. Assurance professionnelle (assureur, contrat, couverture géographique) : obligatoire pour émettre un devis ou une facture dans un établissement « Chantiers », facultative ailleurs.
+7. Exemple : devis de 20 000,00 € TTC à 10 % ; situation à 60 % : 12 000,00 € TTC, TVA 1 090,91 €, HT 10 909,09 € ; retenue de 5 % : 600,00 € ; net à payer 11 400,00 €.
+8. Règles : `prix-et-tva.md` (« Chantiers », « Taux de TVA »), `documents-de-vente.md` (« Chantiers », « Identité imprimée »), `paiements-et-avoirs.md`, `emails-audit-fichiers.md` (copie de la mention de certification).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CIBS L. 231-38 (ancien CGI 283, 2 nonies) : autoliquidation des travaux de construction par un sous-traitant (loi n° 75-1334) ; mention « Autoliquidation » : annexe II au CGI, art. 242 nonies A.
+- CIBS L. 213-248 (ancien CGI 279-0 bis), L. 213-247 et L. 213-244 : taux de 10 % et 5,5 % et leurs conditions ; L. 216-14 : le preneur atteste.
+- Loi n° 2025-127 du 14/02/2025, art. 41 ; loi n° 71-584 du 16/07/1971, art. 1 et 2 : retenue de garantie.
+- Fiche F31808 de service-public.fr : mentions d'assurance de l'artisan. CIBS L. 216-32, L. 214-6 et L. 214-9 : acompte et exigibilité.
+- À recopier : le texte exact de la mention de certification, d'après le modèle publié par l'administration. La retenue se calcule sur le TTC dans l'usage ; un contrat qui dit autrement se saisit à la main (5 % est un plafond).
+
+**Questions au professionnel**
+
+- Le calcul de la retenue sur le TTC convient-il ?
+- Les mentions d'assurance doivent-elles être obligatoires pour tout le bâtiment ?
+- La TVA de la retenue est-elle bien exigible à son seul encaissement, un an après la réception ?
+
+**État.** Décision prise. Maquette à mettre à jour (« Chantiers » : liste, fiche, situations, retenues à encaisser ; « Nouvelle situation » ; « Créer Facture » 067 et « Créer Devis » 066 : autoliquidation, retenue de garantie, mention de certification, assurance obligatoire). Réponse d'un professionnel : en attente.
+
+## D7 · Ventes exonérées : santé, enseignement, location de logement, organismes sans but lucratif
+
+**Question.** Comment une ligne exonérée de TVA se saisit-elle, et que devient-elle dans les documents ?
+
+**Décision de Claude : une ligne peut être exonérée avec son motif, choisi dans une liste datée qui cite l'article du CIBS ; la liste ne s'ouvre qu'aux motifs que la société a déclarés.**
+
+**Pourquoi**
+
+- Une exonération se justifie par un article de loi : le motif s'imprime sur le document.
+- Une société qui ne déclare aucun motif ne doit jamais voir la case.
+- Une ligne exonérée n'entre pas dans la facture électronique ni dans l'e-reporting (D2), mais reste dans la caisse, les clôtures et les relevés.
+
+**Ce que PILIQI fait**
+
+1. Le motif s'imprime sur le ticket ou la facture, par exemple « Exonération de TVA, article L. 213-98 du CIBS ». Une ligne exonérée n'a pas de TVA : son HT est son TTC.
+2. Premiers motifs : soins à finalité thérapeutique des professions de santé, ostéopathes, chiropracteurs, psychologues, psychothérapeutes et psychanalystes (L. 213-98) ; prothèses dentaires (L. 213-100) ; enseignement scolaire, supérieur et organismes listés (L. 213-87 à L. 213-89) ; location d'un logement, hors hébergement (L. 231-21). Les autres (formation professionnelle continue, organismes sans but lucratif, assurance, opérations bancaires) s'ajoutent, chacun relu dans le CIBS.
+3. Les professionnels de santé gardent leur logiciel agréé SESAM-Vitale pour les feuilles de soins électroniques et le tiers payant. PILIQI rapproche à la banque les recettes de l'Assurance maladie et leur sert pour le reste : réception des factures électroniques, charges, ventes au patient hors tiers payant, ventes taxées, cabinet.
+4. Règles : `prix-et-tva.md` (« Ventes exonérées et franchise »), `societe-et-etablissements.md` (« Limites connues »), `facture-electronique.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CIBS L. 213-98 (ancien CGI 261, 4, 1°, sauf biologie et prothèses) ; L. 213-100 (prothèses dentaires) ; L. 213-87 à L. 213-89 (ancien CGI 261, 4, 4°) ; L. 231-21 (ancien CGI 261 D, 4°).
+- FAQ de la facturation électronique, question 1.2 (voir D2).
+- À relire : la note ou la facture qu'un professionnel de santé doit remettre au patient (seuil, contenu) relève du code de la santé publique ; PILIQI la produit comme une facture exonérée.
+
+**Questions au professionnel**
+
+- Quels motifs d'exonération faut-il ajouter, et avec quel article du CIBS ?
+- La note remise au patient par un professionnel de santé a-t-elle un contenu imposé ?
+
+**État.** Décision prise. Maquette à mettre à jour (« Créer Facture » 067 et « Créer Devis » 066 : lignes exonérées avec motif ; « Paramètres fiscaux » 100 et 106 : motifs d'exonération). Réponse d'un professionnel : en attente.
+
+## D8 · Débours
+
+**Question.** Comment facturer des frais payés au nom et pour le compte du client ?
+
+**Décision de Claude : toute facture, dans tout établissement, peut porter une ligne « Débours », hors base de la TVA et hors chiffre d'affaires.**
+
+**Pourquoi**
+
+- Les sommes remboursées à un intermédiaire pour des dépenses engagées au nom et pour le compte du client ne sont pas une contrepartie de son service.
+- La loi demande une justification : la pièce du fournisseur du client, refacturée à l'euro près.
+
+**Ce que PILIQI fait**
+
+1. Une ligne « Débours » est une somme payée au nom et pour le compte du client, refacturée au centime près sur justificatif, avec la référence de sa pièce.
+2. Elle n'a ni TVA ni remise ; elle s'ajoute au total à payer, sans entrer dans le TTC des ventes ni dans aucun calcul de TVA.
+3. Exemple : un garage refacture 29,76 € de carte grise et 120,00 € TTC de main-d'œuvre à 20 % : TVA 20,00 € seulement sur la main-d'œuvre ; total 149,76 €.
+4. Règles : `prix-et-tva.md` (« Sommes hors vente »), `documents-de-vente.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CIBS L. 213-73 : les sommes remboursées à un intermédiaire pour les dépenses engagées au nom et pour le compte du client ne sont pas une contrepartie. L. 213-74 : conditions (compte de passage, justification).
+
+**Questions au professionnel**
+
+- La décision convient-elle, et faut-il un compte de passage dans PILIQI ?
+
+**État.** Décision prise. Maquette à mettre à jour (« Créer Facture » 067 et « Créer Devis » 066 : lignes de débours). Réponse d'un professionnel : en attente.
+
+## D9 · Objets d'occasion
+
+**Question.** Comment le livre de police, les rachats, le dépôt-vente et la TVA sur la marge s'ouvrent-ils à un établissement ?
+
+**Décision de Claude : par la case « Objets d'occasion » de l'établissement, qui suppose « Revente d'articles ».**
+
+**Pourquoi**
+
+- Rien de nouveau en droit : les règles sont celles de S10 et de S21 à S25.
+- Un établissement qui ne tient pas d'objets d'occasion n'a pas à porter un livre de police.
+
+**Ce que PILIQI fait**
+
+1. Un établissement qui ne coche pas « Objets d'occasion » n'a ni livre de police, ni rachat, ni dépôt-vente, ni vente sur la marge.
+2. La base refuse la case « Objets d'occasion » sans « Revente d'articles ».
+3. Règles : `societe-et-etablissements.md` (« Activités de l'établissement »), `achats-et-stock.md` (« Livre de police et objets d'occasion »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CIBS L. 252-12 (ancien CGI 297 A) ; voir S10 et S21 à S25.
+
+**Questions au professionnel**
+
+- La décision convient-elle ? Les points ouverts sont ceux de S10 et de S21 à S25.
+
+**État.** Décision prise. Réponse d'un professionnel : en attente.
+
+## D10 · Vente à distance aux particuliers des autres pays de l'Union
+
+**Question.** Que fait PILIQI quand un établissement expédie des biens à des particuliers d'un autre pays de l'Union ?
+
+**Décision de Claude : jusqu'à 10 000 € HT par année civile, la TVA reste française ; PILIQI prévient à 8 000 € et refuse la vente qui ferait dépasser 10 000 €.**
+
+**Pourquoi**
+
+- La loi fixe le lieu de la vente à distance au lieu d'arrivée, avec un seuil de petit vendeur à distance de 10 000 €.
+- Au-delà, la TVA est celle du pays de destination, déclarée par le guichet unique (OSS), que PILIQI ne sait pas encore faire.
+- Le refus est un choix de PILIQI, qui ne sait pas encore appliquer les taux des autres pays.
+
+**Ce que PILIQI fait**
+
+1. La nature d'opération « vente à distance à un particulier d'un autre pays de l'Union » existe, pour un bien expédié par l'établissement.
+2. PILIQI compte, en centimes, ces ventes pour toute la société, sur tous ses établissements. Il prévient à 8 000 € et refuse la vente qui ferait dépasser 10 000 €, avec un message clair. Un lot ajouté après l'étape 14 codera l'OSS.
+3. Dans un établissement, l'avertissement et le refus ne donnent aucun montant ni aucun autre établissement ; le cumul ne se lit que dans l'espace de la société, par qui voit la TVA de la société.
+4. La vente en ligne en France ne demande rien de plus : facture ou ticket de l'établissement qui expédie, e-reporting des ventes aux particuliers.
+5. Exemple : 9 500 € déjà vendus en Belgique et en Allemagne ; une commande de 800 € vers Liège est refusée (10 300 €) ; une commande de 400 € passe (9 900 €).
+6. Règles : `prix-et-tva.md` (« Vente à distance dans l'Union »), `isolation-et-lectures.md` (lecture permise du cumul).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CIBS L. 211-142 (ancien CGI 258 A) : lieu de la vente à distance intracommunautaire. L. 232-16 : petit vendeur à distance jusqu'à 10 000 € l'année précédente et l'année en cours, la qualité se perdant à compter de la date du dépassement.
+
+**Questions au professionnel**
+
+- Le seuil de 10 000 € doit-il se compter hors taxe ?
+- Refuser la vente qui ferait dépasser le seuil, plutôt que d'appliquer le taux du pays de destination, est-il acceptable en attendant l'OSS ?
+
+**État.** Décision prise. Réponse d'un professionnel : en attente.
+
+## D11 · Guyane, Mayotte et collectivités d'outre-mer
+
+**État.** Entrée écrite avec l'étude des lois des collectivités d'outre-mer.
+
+## D12 · Micro-entrepreneurs : livre des recettes et registre des achats
+
+**Question.** Comment PILIQI aide-t-il un micro-entrepreneur à tenir ses livres obligatoires ?
+
+**Décision de Claude : PILIQI produit de lui-même le livre des recettes et le registre des achats, à partir des ventes et des achats enregistrés.**
+
+**Pourquoi**
+
+- Un micro-entrepreneur tient un livre des recettes chronologique et, s'il vend des marchandises ou de l'hébergement, un registre des achats. Ils se gardent 10 ans, la forme électronique étant admise.
+- Rien d'autre ne change pour lui : franchise (D3), mention « EI » (D13), règles communes.
+
+**Ce que PILIQI fait**
+
+1. Il produit le livre des recettes (chronologique, ventes de moins de 76 € regroupées par jour) et, s'il vend des marchandises ou de l'hébergement, le registre des achats, par période, en PDF et en tableur.
+2. Ils se téléchargent dans « Télécharger les documents », comme les autres documents par période.
+3. Règles : `emails-audit-fichiers.md` (« Téléchargement des documents par période »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Fiche F23266 de service-public.fr : livre des recettes (ventes de moins de 76 € regroupées par jour), registre des achats, conservation 10 ans, forme électronique admise.
+
+**Questions au professionnel**
+
+- Le regroupement par jour des ventes de moins de 76 € est-il bien celui que la loi admet ?
+- Le registre des achats doit-il contenir d'autres informations ?
+
+**État.** Décision prise. Maquette à mettre à jour (« Télécharger les documents » : livre des recettes et registre des achats du micro-entrepreneur). Réponse d'un professionnel : en attente.
+
+## D13 · Formes juridiques et tailles : ce qui change
+
+**Question.** La forme juridique ou la taille d'une entreprise change-t-elle ce que PILIQI lui permet ?
+
+**Décision de Claude : presque rien ; la forme ne change que les mentions d'identité des documents, et seuls deux types d'entités sont refusés.**
+
+**Pourquoi**
+
+- La loi demande « Entrepreneur individuel » ou « EI » pour un entrepreneur individuel (micro-entrepreneur compris), et le capital social pour les EURL, SARL, SA, SNC et SAS.
+- Les recettes d'une personne publique administrative passent par un comptable public et la comptabilité publique, que PILIQI ne tient pas.
+- Un assujetti unique TVA déclare pour tout son groupe : PILIQI refuse déjà toute opération commerciale à une société qui en est membre.
+
+**Ce que PILIQI fait**
+
+1. SARL, EURL, SAS, SASU, SA, SCA, SE, SNC, SCS, SEL, SCP, SCM, SCI, GIE, coopératives, associations, indivisions et entrepreneurs individuels s'inscrivent de la même façon. La forme ne change que les mentions d'identité des documents.
+2. La société a toujours un seul propriétaire dans PILIQI, même avec plusieurs associés ou cogérants : les autres sont administrateurs.
+3. Une association assujettie est acceptée comme toute entreprise. Ses ventes exonérées passent par les motifs (D7). Le courrier recommandé part au nom de son représentant, à l'adresse du répertoire Sirene, quand le registre national des entreprises ne la connaît pas.
+4. Refusées à l'inscription, avec la raison : une personne morale de droit public soumise au droit administratif (catégorie de niveau I « 7 », par exemple une commune ou un établissement public administratif) ; un assujetti unique à la TVA (catégorie « 2800 »). Une personne morale de droit public soumise au droit commercial (niveau I « 4 », par exemple un établissement public industriel et commercial, une régie) est acceptée.
+5. La taille ne change que la date d'entrée dans la facture électronique (D2) et le rythme de la CA3 (S16).
+6. Règles : `societe-et-etablissements.md` (« Vérification de la société », « Identité et réglages communs »), `documents-de-vente.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Fiche F31808 de service-public.fr : mention de l'entrepreneur individuel, capital social.
+- Nomenclature des catégories juridiques de l'INSEE (mise à jour du 01/09/2022) : niveaux I « 4 » et « 7 », catégorie « 2800 ». Elle se relit à chaque mise à jour.
+
+**Questions au professionnel**
+
+- Refuser une personne morale de droit public administratif convient-il ?
+- Les EPIC et les régies peuvent-ils tenir leur comptabilité dans PILIQI ?
+
+**État.** Décision prise. Réponse d'un professionnel : en attente.
+
+## D14 · Codes d'activité : la NAF 2025 au 01/01/2027
+
+**Question.** Comment PILIQI gère-t-il le changement de nomenclature des codes d'activité au 01/01/2027, notamment pour reconnaître un cabinet d'expertise comptable ?
+
+**Décision de Claude : PILIQI lit et garde le code tel que le répertoire Sirene le donne, avec sa nomenclature, et accepte 69.20Y (NAF 2025) et 69.20Z (NAF rév. 2) pour les cabinets.**
+
+**Pourquoi**
+
+- Dès le 01/01/2027, le répertoire Sirene donne les codes de la NAF 2025. L'ancien code 69.20Z « Activités comptables » devient 69.20Y.
+- Tant qu'une unité active porte encore un code de la NAF rév. 2, il faut accepter les deux.
+
+**Ce que PILIQI fait**
+
+1. Le contrôle d'un cabinet à l'inscription accepte 69.20Y ou 69.20Z. Il en va de même du SIREN de l'expert-comptable que déclare une société. Un code absent ou d'une autre nomenclature est contrôlé par l'éditeur.
+2. Les avertissements du code d'activité et les cases proposées pour chaque établissement se fondent sur une table versionnée des codes des deux nomenclatures.
+3. Le code d'activité ne bloque que le cabinet (69.20Y ou 69.20Z exigé) et la personne morale de droit public administratif (D13). Ailleurs, il propose les activités de l'établissement et affiche des avertissements.
+4. Règles : `societe-et-etablissements.md` (« Code d'activité »), `cabinets.md` (« Cabinets d'expertise comptable »), `isolation-et-lectures.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- INSEE, « La NAF 2025 » (mise à jour du 02/12/2026) : la NAF 2025 devient la référence du code APE dans Sirene au 01/01/2027 (décret n° 2025-736 du 31/07/2025). Tables de correspondance NAF rév. 2 → NAF 2025 : 69.20Z → 69.20Y, correspondance unique.
+- À surveiller : la date à laquelle plus aucune unité active ne porte de code de la NAF rév. 2.
+
+**Questions au professionnel**
+
+- Un cabinet d'expertise comptable porte-t-il toujours le code 69.20Y, ou d'autres codes sont-ils possibles ?
+- À quelle date faut-il cesser d'accepter 69.20Z ?
+
+**État.** Décision prise. Maquette à mettre à jour (« Identité du cabinet » 212 : code 69.20Y). Réponse d'un professionnel : en attente.
+
+## D15 · Agriculture
+
+**Question.** Un exploitant agricole peut-il utiliser PILIQI, et avec quels taux et quel régime ?
+
+**Décision de Claude : il s'inscrit comme toute entreprise et vend sa production comme des articles fabriqués ou préparés, sans stock suivi.**
+
+**Pourquoi**
+
+- Une production agricole ne s'achète pas : elle ne peut pas naître d'une facture d'achat.
+- Son régime de TVA est l'un de ceux de D3, régime simplifié agricole ou remboursement forfaitaire compris.
+
+**Ce que PILIQI fait**
+
+1. L'exploitant crée sa production au catalogue comme des articles fabriqués ou préparés, vendus comme des biens, sans stock suivi. S'il revend des articles achetés, il coche « Revente d'articles ».
+2. Ses taux sont ceux de ses produits, dans la liste des taux (5,5 % pour la plupart des produits alimentaires, 20 % pour le vin). PILIQI les propose ; la classification d'un produit reste celle de la société.
+3. Exemple : un panier de légumes de 15,00 € au réel : TVA 0,78 €, HT 14,22 €.
+4. Règles : `catalogue.md` (« Article fabriqué ou préparé par l'entreprise »), `societe-et-etablissements.md` (« Identité et réglages communs »), `prix-et-tva.md` (« Taux de TVA »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Actualité d'impots.gouv.fr du 23/09/2026 (voir D3) ; CGI 298 bis ; BOI-TVA-DECLA-30-10-30, § 25.
+
+**Questions au professionnel**
+
+- Les taux proposés pour les produits agricoles sont-ils justes ?
+
+**État.** Décision prise. Réponse d'un professionnel : en attente.
+
+## EQ1 · Un seul signataire par dossier
+
+**Question.** Un dossier de cabinet peut-il avoir plusieurs signataires, ou un seul ?
+
+**Décision de Claude : un seul signataire par dossier, le responsable de la mission.** Une cosignature se fait hors de PILIQI.
+
+**Pourquoi**
+
+- La loi permet plusieurs signataires (la norme professionnelle NP 2300 parle de « signataire(s) »). Un seul est un choix de PILIQI.
+- Un seul garant donne un seul mandat pour la télétransmission, un seul destinataire des alertes, une seule personne qui tient la vigilance anti-blanchiment.
+- Le glossaire de l'Ordre parle, au singulier, du « responsable de la mission », garant de sa réalisation et du rapport émis au nom de la structure.
+
+**Ce que PILIQI fait**
+
+1. Chaque dossier a au plus un signataire en production. C'est un membre du cabinet ou le propriétaire dont la qualité est vérifiée et en cours (EQ9).
+2. Le propriétaire du cabinet le désigne seul, dossier par dossier, en composant l'équipe.
+3. Le signataire signe seul pour le cabinet la lettre de mission, l'attestation de présentation, les rapports et les attestations. Il fait seul la clôture définitive de l'exercice, vise la révision au niveau 3 et tient la vigilance du dossier. Chaque télétransmission et chaque dépôt de DSN se fait au titre de son mandat.
+4. Dans un petit cabinet, l'expert-comptable seul est signataire et fait tout le travail : supervision et revue par la même personne sont permises.
+5. Règles : `cabinets.md` (« Équipe du cabinet », « Signataire »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Ordonnance n° 45-2138 du 19/09/1945, art. 12 : les travaux sont assortis de la signature personnelle de l'expert-comptable et du visa ou de la signature sociale.
+- NP 2300, § 22 et A9 : le rapport identifie le ou les signataires. Glossaire de l'Ordre (arrêté du 30/05/2024), « Responsable de la mission ». Norme de management de la qualité, A33 : supervision et revue par la même personne dans une petite structure.
+
+**Questions au professionnel**
+
+- Un seul signataire par dossier suffit-il, ou faut-il admettre la cosignature dans PILIQI ?
+- Qui signe si le signataire quitte le cabinet en cours d'exercice ?
+
+**État.** Décision prise. Maquette à mettre à jour (écran « Membres et équipes » ; fenêtre « Équipe du dossier » ; le propriétaire n'est plus signataire d'office). Réponse d'un professionnel : en attente.
+
+## EQ2 · Professionnel à accès partiel (art. 26-0)
+
+**Question.** Un professionnel autorisé à exercer seulement une partie de l'expertise comptable peut-il être signataire d'un dossier dans PILIQI ?
+
+**Décision de Claude : jamais signataire dans PILIQI.** Il signe hors de PILIQI ce que son autorisation couvre.
+
+**Pourquoi**
+
+- PILIQI ne peut pas lire l'étendue de l'autorisation d'un professionnel à accès partiel : il ne peut pas vérifier que le dossier entre dans son champ.
+- La loi lui donne la responsabilité de ses travaux, mais l'autorisation varie d'un professionnel à l'autre.
+
+**Ce que PILIQI fait**
+
+1. Le propriétaire peut déclarer la qualité « professionnel autorisé à exercer partiellement » avec le n° d'inscription et le conseil régional. L'éditeur la vérifie.
+2. La base refuse cette qualité comme signataire d'un dossier. Il prend tout autre rôle.
+3. Règles : `cabinets.md` (« Équipe du cabinet », qualité d'un membre).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Ordonnance n° 45-2138, art. 12 (responsabilité) et art. 26-0 (professionnels à accès partiel, liste à part au tableau).
+- Section du tableau de l'Ordre : listes distinctes pour les professionnels à accès partiel.
+
+**Questions au professionnel**
+
+- Un professionnel à accès partiel peut-il signer, au sens de l'art. 12, un document qui entre dans son champ ?
+- Comment PILIQI pourrait-il lire l'étendue de son autorisation ?
+
+**État.** Décision prise. Maquette à mettre à jour (fiche d'un membre avec sa qualité). Réponse d'un professionnel : en attente.
+
+## EQ3 · Dossier sans signataire
+
+**Question.** Que peut faire un dossier de cabinet qui n'a pas de signataire valable ?
+
+**Décision de Claude : il ne valide rien.** Il n'accepte que la collecte des pièces, la saisie en brouillard et les questions au client.
+
+**Pourquoi**
+
+- Une production sans expert-comptable qui en réponde serait un exercice illégal (ordonnance du 19/09/1945, art. 20).
+- Seul un expert-comptable inscrit, ou un salarié autorisé, répond d'un dossier (art. 3 et 12).
+- Un membre peut préparer, mais personne ne peut valider ni signer sans garant.
+
+**Ce que PILIQI fait**
+
+1. Sans signataire valable (aucun signataire, ou signataire radié ou suspendu), le dossier refuse : toute validation, toute CA3 envoyée ou télétransmise, tout visa, toute clôture, toute publication et toute signature.
+2. Le propriétaire en est prévenu dans son « À faire ». La liste d'étapes du propriétaire montre « Déclarer les experts-comptables du cabinet » tant qu'aucun membre inscrit n'est vérifié.
+3. Un propriétaire non inscrit peut créer le cabinet et ses dossiers ; le cabinet ne produit qu'avec un signataire inscrit et vérifié (EQ7).
+4. Règles : `cabinets.md` (« Équipe du cabinet », « Sans signataire valable »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Ordonnance n° 45-2138, art. 2, 3, 12 et 20. Décret n° 2012-432, art. 148 (compétence des membres de l'équipe). Norme de management de la qualité (arrêté du 30/05/2024), § 27 et § 30 : le responsable de la mission garantit la réalisation de la mission.
+
+**Questions au professionnel**
+
+- Faut-il autoriser un autre geste (par exemple une proposition de CA3) sans signataire ?
+- Un dossier sans signataire depuis longtemps doit-il avertir aussi le client ?
+
+**État.** Décision prise. Maquette à mettre à jour (bannière « Ce dossier n'a pas de signataire » ; boutons de validation absents ; étape « Déclarer les experts-comptables du cabinet »). Réponse d'un professionnel : en attente.
+
+## EQ4 · Ratio de quinze comptables par professionnel
+
+**Question.** PILIQI doit-il bloquer un cabinet qui dépasse quinze comptables salariés par expert-comptable ?
+
+**Décision de Claude : un avis au propriétaire, jamais un refus.**
+
+**Pourquoi**
+
+- La loi fixe un ratio de quinze comptables salariés au plus par membre de l'ordre, en équivalent temps plein, stagiaires exclus.
+- PILIQI ignore le temps de travail, le personnel hors de PILIQI et qui compte comme « comptable salarié » : il ne peut pas appliquer le ratio avec certitude.
+
+**Ce que PILIQI fait**
+
+1. Sur la page de l'équipe, un avis prévient le propriétaire quand ses membres actifs non inscrits qui ont un rôle comptable, stagiaires exclus, dépassent quinze fois ses membres inscrits et vérifiés.
+2. L'avis ne bloque aucun geste.
+3. Règles : `cabinets.md` (« Équipe du cabinet »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Ordonnance n° 45-2138, art. 19 ; décret n° 2012-432, art. 132 et 133 : quinze fois le nombre de membres de l'ordre ; équivalent temps plein ; le nombre de salariés à temps partiel ne dépasse pas le double ; les stagiaires n'entrent pas dans le calcul.
+
+**Questions au professionnel**
+
+- L'avis suffit-il, ou le ratio doit-il être contrôlé autrement ?
+- Quels membres comptent comme « comptables salariés » ?
+
+**État.** Décision prise. Maquette à mettre à jour (avis sur la page « Membres et équipes »). Réponse d'un professionnel : en attente.
+
+## EQ5 · Conservation des éléments anti-blanchiment
+
+**Question.** Combien de temps PILIQI garde-t-il le dossier de vigilance anti-blanchiment d'un client du cabinet ?
+
+**Décision de Claude : dix ans, comme tout le dossier de travail du cabinet.**
+
+**Pourquoi**
+
+- La loi dit cinq ans « sous réserve de dispositions plus contraignantes » : à compter de la fin de la relation pour l'identification, à compter de l'exécution pour les opérations.
+- Les livres et pièces du cabinet se gardent 10 ans. PILIQI garde 10 ans, sans purge, tout le dossier du cabinet, ce qui couvre largement les cinq ans.
+- La responsabilité du cabinet peut demander de prouver sa vigilance au-delà de cinq ans.
+
+**Ce que PILIQI fait**
+
+1. Dossiers, équipes, rôles et leur historique se gardent 10 ans, sans purge, même après la fin du lien ou le retrait d'un membre, hors les effacements listés.
+2. Le cabinet est responsable du traitement des données de ses dossiers.
+3. À confirmer au regard du RGPD (minimisation des données).
+4. Règles : `cabinets.md` (« Dossiers du cabinet »), `caisse-et-clotures.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code monétaire et financier, art. L. 561-12 : cinq ans, sous réserve de dispositions plus contraignantes. Norme de management de la qualité, § 28 : durée appropriée. Code de commerce L. 123-22 : 10 ans.
+- NPLAB, § 16.
+
+**Questions au professionnel**
+
+- Garder les éléments de vigilance dix ans plutôt que cinq est-il compatible avec la minimisation du RGPD ?
+
+**État.** Décision prise. Réponse d'un professionnel : en attente.
+
+## EQ6 · Lecteur externe
+
+**Question.** Un cabinet peut-il ouvrir le dossier d'un client à un tiers en lecture (commissaire aux comptes, banquier) ?
+
+**Décision de Claude : non, aucun lecteur externe.** Le client transmet lui-même ses documents publiés.
+
+**Pourquoi**
+
+- Le cabinet est tenu au secret professionnel (ordonnance, art. 21 ; code pénal, art. 226-13) : il ne peut pas ouvrir le dossier d'un client à un tiers.
+- Un compte n'appartient qu'à une seule société : un lecteur sans société casserait l'isolation.
+- Le commissaire aux comptes tient son droit de communication du client, pas du cabinet. Le banquier reçoit du client la plaquette ou l'attestation publiée, que le client télécharge dans son espace.
+
+**Ce que PILIQI fait**
+
+1. Il n'existe aucun rôle de lecteur externe.
+2. Si un tel accès est un jour voulu, c'est le client qui le donne, par un compte de sa société.
+3. Règles : `cabinets.md` (un compte d'un cabinet appartient au cabinet ; les comptes d'une société, par `comptes-et-equipe.md`).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Ordonnance n° 45-2138, art. 21 : secret professionnel des experts-comptables, des salariés autorisés, des stagiaires et des professionnels à accès partiel. Code pénal, art. 226-13. Décret n° 2012-432, art. 147 : devoir de discrétion.
+
+**Questions au professionnel**
+
+- Un commissaire aux comptes peut-il recevoir, sur ordre du client, un accès à la production du cabinet ?
+- La décision convient-elle ?
+
+**État.** Décision prise. Maquette à mettre à jour (retirer le lecteur externe du tableau des rôles et de `COMPTES.md`). Réponse d'un professionnel : en attente.
+
+## EQ7 · Propriétaire non inscrit
+
+**Question.** Le propriétaire d'un cabinet dans PILIQI doit-il être expert-comptable inscrit ?
+
+**Décision de Claude : non.** Il gère la structure et les liens, ne signe jamais, et le cabinet ne produit qu'avec un signataire inscrit.
+
+**Pourquoi**
+
+- La loi permet à une association de gestion et de comptabilité d'être dirigée par des personnes qui ne sont pas experts-comptables. Les représentants légaux d'une société d'expertise comptable sont des experts-comptables, mais le propriétaire dans PILIQI n'est pas forcément le représentant légal : un cabinet peut confier ses outils à un directeur administratif.
+- Le cas courant est celui de l'expert-comptable qui exerce seul : le propriétaire est lui-même inscrit.
+- Le lien de PILIQI est un accord d'accès aux données entre deux sociétés, pas l'acceptation de la mission, qui est l'acte du signataire.
+
+**Ce que PILIQI fait**
+
+1. Le propriétaire non inscrit garde tous les gestes qui lui sont réservés : membres, qualités, rôles, dossiers, liens avec les clients, méthodes, journal d'audit, transmission de la propriété.
+2. Il n'est jamais signataire et ne signe rien.
+3. PILIQI lui propose de déclarer sa qualité avec le numéro d'inscription déjà vérifié du cabinet quand il est inscrit.
+4. La liste d'étapes du propriétaire montre « Créer vos membres et déclarer vos experts-comptables » tant qu'aucun membre inscrit n'est vérifié.
+5. Règles : `cabinets.md` (« Équipe du cabinet »), `comptes-et-equipe.md` (transmission de la propriété).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Ordonnance n° 45-2138, art. 7 (société d'expertise comptable : deux tiers des droits de vote, représentants légaux experts-comptables) et art. 7 ter (association de gestion et de comptabilité, au moins 300 adhérents, dirigeants non tenus d'être experts-comptables).
+- Norme de lutte anti-blanchiment, § 11 et § 25 : l'acceptation de la mission est l'acte du responsable de la mission.
+
+**Questions au professionnel**
+
+- Une personne non inscrite peut-elle gérer les comptes d'un cabinet dans un logiciel sans enfreindre la loi ?
+- Doit-on exiger que le propriétaire soit le représentant légal du cabinet ?
+
+**État.** Décision prise. Maquette à mettre à jour (liste d'étapes « Créer vos membres et déclarer vos experts-comptables » ; « Composer l'équipe de chaque dossier »). Réponse d'un professionnel : en attente.
+
+## EQ8 · Télétransmission et DSN
+
+**Question.** Au nom de qui un cabinet télétransmet-il une CA3 ou dépose-t-il une DSN ?
+
+**Décision de Claude : toujours au titre du mandat du signataire du dossier.** Le chef de mission ou le signataire télétransmet la CA3 après l'accord du client ; le gestionnaire de paie dépose la DSN.
+
+**Pourquoi**
+
+- Le mandat implicite couvre les démarches fiscales et sociales du « professionnel de l'expertise comptable, personne physique, inscrit au tableau de l'ordre ».
+- Rien ne doit partir sans un professionnel inscrit qui en réponde.
+- Une CA3 ne part qu'avec l'accord du client.
+
+**Ce que PILIQI fait**
+
+1. Chaque envoi enregistre le nom du signataire du dossier dont il exerce le mandat.
+2. Sans signataire valable, rien ne part (EQ3). Une CA3 ne part qu'après l'accord du client, donné par le propriétaire du client avec la double authentification.
+3. Le chef de mission valide la CA3 et l'envoie au client pour accord ; il la télétransmet après cet accord. Le collaborateur comptable la prépare sans la valider ni l'envoyer.
+4. Le gestionnaire de paie établit la paie et dépose la DSN, au titre du mandat du signataire.
+5. Règles : `cabinets.md` (« Signataire », rôles d'un dossier), `charges-et-tva.md` (« Déclaration de TVA (CA3) »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Décret n° 2012-432, art. 151, al. 4 : mandat implicite du professionnel inscrit, démarches auprès de la sécurité sociale et de l'administration fiscale, adhésion aux téléprocédures et choix d'un partenaire EDI.
+
+**Questions au professionnel**
+
+- Le mandat implicite couvre-t-il la télétransmission faite par un chef de mission non signataire ?
+- La DSN déposée par un gestionnaire de paie est-elle bien couverte par le mandat du signataire ?
+
+**État.** Décision prise. Maquette à mettre à jour (la télétransmission de la TVA enregistre le mandat du signataire). Réponse d'un professionnel : en attente.
+
+## EQ9 · Qualités admises comme signataire
+
+**Question.** Quelles qualités professionnelles permettent d'être signataire d'un dossier ?
+
+**Décision de Claude : l'expert-comptable inscrit, quel que soit son mode d'exercice, et le salarié autorisé d'une association de gestion et de comptabilité, vérifiés et en cours.** La radiation ou la suspension constatée retire le rôle.
+
+**Pourquoi**
+
+- Seul un expert-comptable inscrit au tableau peut exercer. L'exercice à titre individuel, comme salarié ou comme mandataire social sont compatibles : un salarié inscrit est un expert-comptable.
+- Les salariés autorisés des articles 83 ter et 83 quater signent aussi, sous leur propre responsabilité.
+- Le professionnel à accès partiel (EQ2) et le stagiaire (EQ11) ne signent pas dans PILIQI.
+
+**Ce que PILIQI fait**
+
+1. Le propriétaire déclare la qualité de chaque membre, avec le n° d'inscription et le conseil régional. PILIQI la vérifie comme l'inscription du cabinet : annuaire de l'Ordre quand il offre un accès automatique utilisable, sinon procédure de l'éditeur, inscrite au journal d'audit.
+2. La base refuse comme signataire toute ligne sans une qualité d'expert-comptable inscrit ou de salarié autorisé, vérifiée et non retirée.
+3. Le n° d'inscription est unique dans le cabinet, jamais dans tout le logiciel : un même expert-comptable peut exercer dans plusieurs structures.
+4. La radiation ou la suspension, constatée par l'annuaire ou par l'éditeur, retire la qualité vérifiée et, dans la même transaction, chaque rôle de signataire. Le propriétaire et l'équipe de chaque dossier touché en sont prévenus.
+5. Le client ne voit que la qualité vérifiée du signataire de son dossier. Un titre déclaré et non vérifié ne sort jamais du cabinet.
+6. Règles : `cabinets.md` (« Équipe du cabinet », qualité d'un membre), `isolation-et-lectures.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Ordonnance n° 45-2138 : art. 3 (inscription), art. 12 (modes d'exercice compatibles, responsabilité, signature), art. 83 ter et 83 quater (salariés d'une association de gestion et de comptabilité autorisés par la commission d'inscription, lus par un extrait de recherche pour l'art. 83 ter).
+- Section du tableau de l'Ordre (conseil régional des Pays de la Loire) ; annuaire officiel de l'Ordre, dont l'usage automatique pour vérifier un membre reste à établir.
+
+**Questions au professionnel**
+
+- Les salariés autorisés des articles 83 ter et 83 quater doivent-ils être admis comme signataires ?
+- L'annuaire de l'Ordre donne-t-il un accès automatique au n° d'inscription ?
+
+**État.** Décision prise. Maquette à mettre à jour (fiche d'un membre : qualité, n° d'inscription et état de la vérification ; le signataire se choisit parmi les seuls membres inscrits et vérifiés). Réponse d'un professionnel : en attente.
+
+## EQ10 · Forme de la signature
+
+**Question.** Comment un document du cabinet est-il signé dans PILIQI ?
+
+**Décision de Claude : signature électronique du signataire, sous double authentification, avec ses références et celles du cabinet.** Le document signé est figé.
+
+**Pourquoi**
+
+- Les travaux doivent être assortis de la signature personnelle de l'expert-comptable et du visa ou de la signature sociale.
+- La norme de l'attestation de présentation admet la signature électronique du rapport.
+- Un document signé ne change plus : il engage la responsabilité du signataire.
+
+**Ce que PILIQI fait**
+
+1. Chaque document signé porte le nom du signataire, sa qualité, son n° d'inscription et son conseil régional, puis la dénomination et le n° d'inscription du cabinet, qui tiennent lieu de signature sociale.
+2. La signature demande la double authentification, redemandée à chaque signature.
+3. Le signataire signe seul la lettre de mission pour le cabinet, l'attestation de présentation, les rapports et les attestations.
+4. Le document signé est figé, avec l'empreinte de son PDF.
+5. Règles : `cabinets.md` (« Signataire »), `comptes-et-equipe.md` (double authentification).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Ordonnance n° 45-2138, art. 12 (version du 16/02/2022). NP 2300, § 22 et A9 : le rapport identifie les signataires, la signature peut être électronique.
+
+**Questions au professionnel**
+
+- La signature électronique avec le nom, le n° d'inscription et le conseil régional suffit-elle ?
+- La dénomination et le n° d'inscription du cabinet valent-ils signature sociale ?
+
+**État.** Décision prise. Maquette à mettre à jour (bloc de signature des documents). Réponse d'un professionnel : en attente.
+
+## EQ11 · Stagiaire
+
+**Question.** Un expert-comptable stagiaire peut-il être signataire ?
+
+**Décision de Claude : jamais.** Il prend tout autre rôle, sous le signataire du dossier, qui supervise.
+
+**Pourquoi**
+
+- L'article 12 de l'ordonnance ne cite pas le stagiaire parmi ceux qui signent.
+- Les stagiaires ne sont pas membres de l'ordre. Le stage dure trois ans, sous la responsabilité d'un maître de stage agréé.
+- Ils n'entrent pas dans le calcul du ratio de quinze (EQ4).
+
+**Ce que PILIQI fait**
+
+1. La qualité de stagiaire n'est jamais admise pour le signataire : la base refuse.
+2. La qualité de stagiaire ne se vérifie pas et n'ouvre aucun droit.
+3. Le stagiaire prend tout autre rôle (collaborateur comptable, assistant, consultation, gestionnaire de paie, juriste).
+4. Règles : `cabinets.md` (« Équipe du cabinet », qualité d'un membre).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Ordonnance n° 45-2138, art. 12 ; décret n° 2012-432, art. 67, 69 et 76 (stagiaires non membres de l'ordre ; stage de trois ans).
+
+**Questions au professionnel**
+
+- Un stagiaire peut-il être chef de mission ?
+
+**État.** Décision prise. Maquette à mettre à jour (fiche d'un membre : qualité stagiaire). Réponse d'un professionnel : en attente.
+
+## EQ12 · Identification avant la lettre de mission
+
+**Question.** Quand l'identification du client doit-elle être faite par rapport à la lettre de mission ?
+
+**Décision de Claude : la lettre de mission ne se signe qu'après l'identification du client et du bénéficiaire effectif et le niveau de risque, enregistrés par le signataire.**
+
+**Pourquoi**
+
+- La loi impose d'identifier le client et le bénéficiaire effectif avant d'entrer en relation.
+- Le responsable de la mission décide d'accepter la mission, fixe le niveau de risque et le réexamine.
+- Il peut confier à son équipe la collecte des éléments, mais il en assure personnellement la responsabilité.
+
+**Ce que PILIQI fait**
+
+1. Le signataire tient la vigilance du dossier : identification du client et de son bénéficiaire effectif, niveau de risque, décision d'accepter ou de garder la mission.
+2. Le chef de mission et le collaborateur comptable y déposent les éléments qu'ils recueillent, sans la lire.
+3. La lettre de mission ne se signe qu'une fois l'identification et le niveau de risque enregistrés. Avec la vigilance (M17, deuxième lot), cette règle s'applique ; avant ce lot, le dossier sans lettre signée reste signalé en rouge.
+4. Règles : `cabinets.md` (« Signataire »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code monétaire et financier, art. L. 561-5 (identification avant la relation d'affaires). Décret n° 2012-432, art. 151 (contrat écrit). NPLAB (arrêté du 07/12/2020), § 11, § 25 et A11.
+
+**Questions au professionnel**
+
+- L'identification doit-elle toujours précéder la signature de la lettre de mission ?
+- Qui peut recueillir les éléments d'identification ?
+
+**État.** Décision prise. Maquette à mettre à jour (vigilance du dossier, avec le deuxième lot de M17). Réponse d'un professionnel : en attente.
+
+## EQ13 · Personne politiquement exposée ou pays listé
+
+**Question.** Qui accepte ou garde une mission pour un client qui est une personne politiquement exposée ou situé dans un pays listé ?
+
+**Décision de Claude : l'accord du responsable du dispositif anti-blanchiment ou du propriétaire, inscrit au journal du dossier.**
+
+**Pourquoi**
+
+- Pour ces clients, la norme demande une décision de l'organe exécutif ou d'une personne qu'il habilite.
+- Le responsable du dispositif est une personne de position hiérarchique élevée désignée par la structure ; à défaut, c'est le représentant légal.
+
+**Ce que PILIQI fait**
+
+1. Pour un client PPE ou d'un pays listé, accepter ou garder la mission demande, en plus de la décision du signataire, l'accord du responsable du dispositif ou du propriétaire, inscrit au journal du dossier.
+2. Le responsable du dispositif est désigné par le propriétaire parmi les membres actifs, un à la fois. Tant que personne n'est désigné, c'est le propriétaire.
+3. Il lit la fiche et la vigilance de tous les dossiers, et rien d'autre de ces dossiers.
+4. Règles : `cabinets.md` (« Équipe du cabinet », responsable du dispositif anti-blanchiment).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code monétaire et financier, art. L. 561-32 : le dispositif et la personne responsable (version du 30/12/2024). NPLAB, § 11, § 14 et § 15.
+
+**Questions au professionnel**
+
+- L'accord du propriétaire non inscrit vaut-il accord de la personne habilitée ?
+
+**État.** Décision prise. Maquette à mettre à jour (vigilance du dossier ; désignation du responsable du dispositif sur « Membres et équipes »). Réponse d'un professionnel : en attente.
+
+## EQ14 · Déclaration de soupçon
+
+**Question.** PILIQI doit-il garder trace d'une déclaration de soupçon faite à TRACFIN ?
+
+**Décision de Claude : non. PILIQI n'a aucun champ, aucune case ni aucun statut qui dirait qu'une déclaration a été faite.** L'expert-comptable la fait lui-même, hors de PILIQI.
+
+**Pourquoi**
+
+- La déclaration est confidentielle. Il est interdit d'en révéler l'existence au client ou à des tiers.
+- Les experts-comptables s'acquittent personnellement de l'obligation de déclaration, sur la plateforme Ermes de TRACFIN.
+- Sa copie n'est pas gardée dans le dossier permanent. Une trace dans PILIQI pourrait la révéler.
+
+**Ce que PILIQI fait**
+
+1. La vigilance d'un dossier ne se lit que par le signataire, le responsable du dispositif et le propriétaire. Le client ne la voit jamais.
+2. PILIQI n'a aucun champ, case ni statut de déclaration de soupçon, et n'envoie rien à TRACFIN.
+3. Règles : `cabinets.md` (« Équipe du cabinet »), `isolation-et-lectures.md` (la vigilance n'est jamais lue depuis la société du client).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code monétaire et financier, art. L. 561-18 (confidentialité) et R. 561-23, IV (déclaration faite personnellement par l'expert-comptable), lus par extraits de recherche. NPLAB, § 47, § 48 et A48.
+
+**Questions au professionnel**
+
+- La décision convient-elle, ou faut-il un autre moyen de rappeler à l'expert-comptable qu'une déclaration est à faire, sans en révéler l'existence ?
+
+**État.** Décision prise. Réponse d'un professionnel : en attente.
+
+## EQ15 · Secret entre les membres
+
+**Question.** Ce que voit un membre du cabinet : tous les dossiers, ou seulement les siens ?
+
+**Décision de Claude : un membre ne voit que les dossiers où il a un rôle, et dans chacun ce que ses rôles ouvrent.** Les données personnelles des salariés ne se lisent que par le gestionnaire de paie et le signataire, chaque consultation tracée.
+
+**Pourquoi**
+
+- Le secret professionnel et le devoir de discrétion s'imposent aux membres du cabinet.
+- Le professionnel doit s'assurer que les membres de l'équipe qui reçoivent des travaux ont une compétence appropriée et respectent la discrétion.
+- Les données des salariés d'un client sont particulièrement sensibles.
+
+**Ce que PILIQI fait**
+
+1. Un membre ne voit que les dossiers où il a un rôle. Le propriétaire voit tous les dossiers en lecture, hors les données personnelles des salariés. Les honoraires et la rentabilité de tout le cabinet se lisent par le propriétaire, ceux d'un dossier par son signataire et son chef de mission.
+2. Les rôles partagent entre les membres ce que le client accorde au cabinet (les huit cases) ; ils ne l'étendent jamais. Le gestionnaire de paie et le juriste ne lisent pas les pièces des établissements.
+3. Le client ne lit de l'équipe que les noms et les rôles sur son dossier, et la qualité vérifiée du signataire.
+4. Règles : `cabinets.md` (« Équipe du cabinet », « Un membre du cabinet ne voit que les dossiers où il a un rôle »), `isolation-et-lectures.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Ordonnance n° 45-2138, art. 21 (secret professionnel). Décret n° 2012-432, art. 147 et 148 (discrétion, compétence des membres de l'équipe). Code pénal, art. 226-13.
+
+**Questions au professionnel**
+
+- Le propriétaire doit-il pouvoir lire les données personnelles des salariés d'un dossier où il n'a pas de rôle de paie ?
+- Un membre en consultation peut-il lire la paie d'un dossier ?
+
+**État.** Décision prise. Maquette à mettre à jour (visibilité des dossiers selon l'équipe ; l'équipe du dossier côté client). Réponse d'un professionnel : en attente.
+
+## Tableau récapitulatif
+
+Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire qu'aucun professionnel n'a encore répondu ; la décision s'applique déjà.
+
+| Code | Sujet | Décision | Règles | État |
+|---|---|---|---|---|
+| LP1 | Le cabinet et le livre de police | Pas d'alerte à chaque rachat ni de confirmation par le cabinet : le rachat est une pièce du journal des achats, traitée dans « Suivi des pièces » | `achats-et-stock.md`, `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| LP2 | Le produit né du livre de police | Chaque objet racheté devient un produit en stock 1, né d'une facture d'achat créée par le livre ; lot d'un professionnel inscrit en une ou plusieurs fois | `achats-et-stock.md`, `prix-et-tva.md` | Décision prise et appliquée dans la maquette (version 30) ; réponse en attente |
+| LP3 | La copie de la pièce d'identité du vendeur | Aucune copie ni photo de la pièce, aucun complément après coup (voir S21) | `achats-et-stock.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| S10 | TVA sur la marge des biens d'occasion | Marge objet par objet, taux du bien neuf, TVA arrondie une fois et enregistrée, aucune TVA sur le document du client | `prix-et-tva.md`, `achats-et-stock.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| S11 | Départ d'un cabinet ou d'une société | Export complet sous 30 jours, puis conservation en lecture seule ou effacement au choix du client ; PILIQI ne garde que ses pièces | `outillage.md`, `caisse-et-clotures.md` | Décision prise ; réponse en attente |
+| S12 | Le JET d'un établissement et le cabinet | L'événement 130 s'inscrit au journal des événements à l'ouverture et au retrait des pièces d'un établissement à un cabinet ou à un expert-comptable déclaré | `cabinets.md`, `isolation-et-lectures.md` | Décision prise ; réponse en attente |
+| S13 | Taux de TVA par territoire | Liste datée par territoire, mise à jour à la date d'effet de chaque loi ; taux le plus bas en cas de cumul ; 0 % avec son fondement | `prix-et-tva.md` | Décision prise ; réponse en attente |
+| S14 | Les articles du CIBS dans les mentions | Le CIBS dans les mentions de toute facture émise dès le 01/01/2027 ; le CGI n'est qu'une tolérance jusqu'au 30/06/2028 | `documents-de-vente.md`, `outillage.md` | Décision prise ; réponse en attente |
+| S15 | Fin du régime simplifié et exercice décalé | Aucune CA12 dans PILIQI ; un message de quatre dates pour l'exercice décalé de 2027 | `charges-et-tva.md`, `societe-et-etablissements.md` | Décision prise ; réponse en attente |
+| S16 | Rythme de la CA3, seuils, arrondi | Rythme choisi sans valeur par défaut, passage d'office au mensuel signalé sans blocage, arrondi à l'euro sur la CA3 seulement | `charges-et-tva.md`, `societe-et-etablissements.md` | Décision prise ; réponse en attente |
+| S17 | Caisse sécurisée et attestation | Une attestation de l'éditeur par établissement ; « caisse sécurisée », jamais « certifiée » | `caisse-et-clotures.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| S18 | TVA non récupérable sur les charges | Pourcentages de TVA déductible par nature de ligne, corrigés par le comptable ; cadeaux cumulés par bénéficiaire, avec TVA collectée au dépassement | `charges-et-tva.md` | Décision prise ; réponse en attente |
+| S19 | TVA des prestations de services | Exigible à chaque encaissement, calculée une fois, sauf option pour les débits (réglage daté avec sa mention) | `charges-et-tva.md`, `facture-electronique.md` | Décision prise ; réponse en attente |
+| S20 | Acomptes reçus avant la facture | Tout acompte s'enregistre dans la caisse, avec sa TVA exigible à l'encaissement, déduite de la facture finale | `documents-de-vente.md`, `prix-et-tva.md`, `paiements-et-avoirs.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| S21 | Rachat sans pièce d'identité | Pas de rachat sans pièce présentée, aucune copie ni photo de la pièce (remplace LP3) | `achats-et-stock.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| S22 | Effacer l'identité du vendeur au bout de dix ans | L'identité s'efface le lendemain du dixième anniversaire de la clôture de l'exercice de l'inscription ; la ligne reste | `achats-et-stock.md`, `caisse-et-clotures.md` | Décision prise ; réponse en attente |
+| S23 | Dépôt-vente | Objet inscrit au livre, vendu au nom de l'établissement sur la marge, marge = prix − somme due au déposant | `achats-et-stock.md`, `prix-et-tva.md` | Décision prise ; réponse en attente |
+| S24 | Partage du prix d'un lot | Partage proposé au prorata des prix prévus, modifiable, figé à la validation ; lot hétérogène à la moitié du prix | `achats-et-stock.md`, `prix-et-tva.md` | Décision prise ; réponse en attente |
+| S25 | Plafond des espèces d'un lot | Aucune espèce pour un lot de plus de 1 000 € ; jamais d'espèces pour un achat de métaux | `achats-et-stock.md` | Décision prise ; réponse en attente |
+| S26 | Garder l'original d'une pièce reçue | Original gardé octet pour octet 10 ans et accessible ; copie nettoyée pour l'affichage ; PDF de numérisation conforme | `emails-audit-fichiers.md` | Décision prise ; réponse en attente |
+| D1 | Caisse sécurisée : qui y est tenu | Tout établissement a la caisse sécurisée, même quand la loi l'en dispense | `caisse-et-clotures.md` | Décision prise ; réponse en attente |
+| D2 | Facture électronique et e-reporting | Réception pour toutes les sociétés ; seules les opérations non exonérées par les articles 261 à 261 E sont transmises | `facture-electronique.md`, `prix-et-tva.md` | Décision prise ; réponse en attente |
+| D3 | Régimes de TVA | Réel normal, franchise, régime simplifié agricole, activité exonérée ; prorata de déduction calculé par PILIQI pour la société mixte | `societe-et-etablissements.md`, `charges-et-tva.md` | Décision prise ; maquette à mettre à jour ; règle à compléter ; réponse en attente |
+| D4 | Restauration | « Sur place » ou « À emporter » sur chaque vente, deux taux par article | `prix-et-tva.md`, `catalogue.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| D5 | Hébergement | Nuitée à 10 %, taxe de séjour à part hors TVA, fiche de police hors de PILIQI | `prix-et-tva.md`, `emails-audit-fichiers.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| D6 | Bâtiment | Chantiers, situations, retenue de garantie de 5 % au plus, autoliquidation, certification du client, assurance obligatoire | `prix-et-tva.md`, `documents-de-vente.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| D7 | Ventes exonérées | Ligne exonérée avec son motif, listé par l'article du CIBS et déclaré par la société ; hors facture électronique | `prix-et-tva.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| D8 | Débours | Ligne « Débours » hors base de la TVA et hors chiffre d'affaires, avec sa pièce | `prix-et-tva.md`, `documents-de-vente.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| D9 | Objets d'occasion | Livre de police, rachats, dépôt-vente et marge s'ouvrent par la case « Objets d'occasion » | `societe-et-etablissements.md`, `achats-et-stock.md` | Décision prise ; réponse en attente |
+| D10 | Vente à distance dans l'Union | TVA française jusqu'à 10 000 € HT par an, avertissement à 8 000 €, refus au-delà | `prix-et-tva.md` | Décision prise ; réponse en attente |
+| D11 | Guyane, Mayotte et collectivités d'outre-mer | Écrite plus tard, avec l'étude des lois des collectivités d'outre-mer | `prix-et-tva.md`, `societe-et-etablissements.md` | Entrée à écrire |
+| D12 | Micro-entrepreneurs | PILIQI produit le livre des recettes et le registre des achats | `emails-audit-fichiers.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| D13 | Formes juridiques et tailles | La forme ne change que les mentions d'identité ; personnes publiques administratives et assujetti unique refusés | `societe-et-etablissements.md` | Décision prise ; réponse en attente |
+| D14 | Codes d'activité : la NAF 2025 | PILIQI lit le code avec sa nomenclature ; les cabinets sont 69.20Y ou 69.20Z | `societe-et-etablissements.md`, `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| D15 | Agriculture | S'inscrit comme toute entreprise ; vend sa production en articles fabriqués ou préparés | `catalogue.md`, `societe-et-etablissements.md` | Décision prise ; réponse en attente |
+| EQ1 | Un seul signataire par dossier | Un seul signataire par dossier, responsable de la mission | `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| EQ2 | Professionnel à accès partiel | Jamais signataire dans PILIQI | `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| EQ3 | Dossier sans signataire | Il ne valide rien, ne signe rien et ne transmet rien | `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| EQ4 | Ratio de quinze comptables | Un avis au propriétaire, jamais un refus | `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| EQ5 | Conservation anti-blanchiment | Dix ans, comme le dossier de travail | `cabinets.md`, `caisse-et-clotures.md` | Décision prise ; réponse en attente |
+| EQ6 | Lecteur externe | Aucun ; le client transmet lui-même ses documents | `cabinets.md`, `comptes-et-equipe.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| EQ7 | Propriétaire non inscrit | Admis ; il gère la structure et les liens, ne signe jamais | `cabinets.md`, `comptes-et-equipe.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| EQ8 | Télétransmission et DSN | Toujours au titre du mandat du signataire ; rien ne part sans signataire valable | `cabinets.md`, `charges-et-tva.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| EQ9 | Qualités admises comme signataire | Expert-comptable inscrit et salarié autorisé d'une AGC, vérifiés et en cours | `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| EQ10 | Forme de la signature | Signature électronique du signataire, double authentification, références du signataire et du cabinet, document figé | `cabinets.md`, `comptes-et-equipe.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| EQ11 | Stagiaire | Jamais signataire ; tout autre rôle, sous le signataire | `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| EQ12 | Identification avant la lettre de mission | La lettre de mission ne se signe qu'après l'identification et le niveau de risque | `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| EQ13 | Personne politiquement exposée ou pays listé | Accord du responsable du dispositif ou du propriétaire, au journal du dossier | `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| EQ14 | Déclaration de soupçon | Aucun champ, case ni statut dans PILIQI ; l'expert-comptable la fait lui-même | `cabinets.md`, `isolation-et-lectures.md` | Décision prise ; réponse en attente |
+| EQ15 | Secret entre les membres | Un membre ne voit que les dossiers où il a un rôle ; données des salariés réservées à la paie et au signataire | `cabinets.md`, `isolation-et-lectures.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |

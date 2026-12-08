@@ -395,7 +395,7 @@ Texte prêt à recopier :
 - « à la fin d'un lien, les clients confiés de ce lien, effacés depuis le contexte du client » disparaît. Le dossier et son équipe restent au cabinet (RG-LI-10, RG-BD-07) ; l'accès aux pièces s'arrête avec le lien.
 - Journal des événements des établissements (S12) : « ces comptes, les établissements des clients de chacun » devient « les membres de l'équipe du dossier qui lisent les pièces ».
 
-**Noms pour la construction** (le plan repart d'un projet vide ; l'ancien code ne reste que dans l'historique de git) :
+**Noms pour la construction** (le plan part du code existant, décision de l'éditeur du 08/12/2026 : quand l'étude est acceptée, ces noms remplacent ceux du code existant, fichier par fichier, dans `cahier/8-reprise-du-code-existant/`) :
 - la catégorie du compte s'appelle « membre du cabinet », valeur `membre_cabinet` de `role_societe` ; aucune classe, ressource ni table ne porte plus « collaborateur » pour un compte ;
 - il n'y a plus de « clients confiés » : l'accès d'un membre à un client vient de son rôle dans l'équipe du dossier (`roles_dossier`) ;
 - les gardes en base des cabinets et des droits, et les tests des cabinets, portent sur les qualités, les dossiers et leurs rôles.

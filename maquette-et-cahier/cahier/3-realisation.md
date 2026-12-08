@@ -37,7 +37,7 @@ Les niveaux « lien » et « cabinet » de l'onglet « Base de données » sont,
 
 ## De A à Z
 
-Pour chaque nouvelle table, dans cet ordre. Une étape n'est faite que quand la suivante peut s'appuyer dessus.
+Pour chaque nouvelle table, dans cet ordre. Une étape n'est faite que quand la suivante peut s'appuyer dessus. Pour une table qui existe déjà (« Existe », « À changer »), chaque étape part du fichier existant que désigne `cahier/8-reprise-du-code-existant/` (décision de l'éditeur du 08/12/2026 : PILIQI part de son code existant).
 
 1. **La table dans l'onglet « Base de données »** : son niveau, ses clés, ce qu'elle garde, son état (« Nouvelle », « À changer »). L'éditeur la valide avant toute ligne de code.
 2. **La migration** : les colonnes, les clés composées, les unicités limitées à l'établissement ou à la société, les contraintes CHECK, les index partiels, les gardes en base.

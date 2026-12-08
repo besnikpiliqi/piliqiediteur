@@ -1,6 +1,6 @@
 /* Ce que verifier.py (plan, 1.16) ne peut lire que dans la page : charge la base de la maquette comme les tests Node
    (tests/base/charger.js, un contexte vm sans hasard ni heure réelle) et écrit en JSON, sur la sortie standard :
-   - les tables de SCHEMA et leurs règles (C2 à C5, C11, C12) ;
+   - les tables de SCHEMA, leurs règles et la partie de cahier/2 de chacune (C2 à C5, C11, C12) ;
    - le moteur sur les tables en service, ses écarts au registre des déclencheurs et ses cascades (C4, C5) ;
    - les clés de messages que le code écrit ou compose, celles du catalogue et celles des règles de la base (C6) ;
    - le catalogue des gestes, avec leur jeton (C9) ;
@@ -53,6 +53,7 @@ sortie.tables = Object.keys(SCHEMA.tables);
 sortie.version_du_schema = SCHEMA.version;
 sortie.tables_en_service = [...TABLES_EN_SERVICE];
 sortie.regles = Object.fromEntries(sortie.tables.map((table) => [table, reglesDe(SCHEMA.tables[table])]));
+sortie.parties = Object.fromEntries(sortie.tables.map((table) => [table, SCHEMA.tables[table].partie]));
 
 /* C4 et C5 */
 sortie.ecarts_au_registre = DECLENCHEURS.ecartsAuSchema(SCHEMA);

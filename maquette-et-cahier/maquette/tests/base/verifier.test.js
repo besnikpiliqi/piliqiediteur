@@ -1,7 +1,14 @@
-/* Les contrôles C6, C7 et C9 de outils/verifier.py (plan, 1.16 ; I3, I4, F4 et m5 de la revue du module 1), lancés
-   par python3 sur la maquette ou sur une copie à part, dans un dossier temporaire du système :
-   - C6 échoue dans les deux sens : une règle sans message ni raison, une règle listée qui a son message, une règle
-     listée qui n'existe pas, un précontrôle dont le message manque, une raison inconnue ; la maquette telle quelle passe ;
+/* Les contrôles C6, C7, C9 et C11 de outils/verifier.py (plan, 1.16 ; I3, I4, F4 et m5 de la revue du module 1),
+   lancés par python3 sur la maquette ou sur une copie à part, dans un dossier temporaire du système :
+   - C6 lit la nature et le message de chaque règle dans cahier/6 et échoue une fois par écart, dans les deux sens : une
+     règle sans message ni ligne, une ligne « structure » d'une règle qui a son message, une ligne « métier » sans son
+     message ou avec un autre, une ligne d'une règle qu'aucune table en service n'a, un précontrôle dont le message
+     manque ou est générique, une raison inconnue, une raison avec un autre message que refus.base.structure, cahier/6
+     absent ; la maquette telle quelle passe ;
+   - C11 compare cahier/6 à SCHEMA dans les deux sens : une règle en service sans ligne, une ligne d'une règle absente
+     de SCHEMA ou d'une table qui n'est pas en service, une ligne en double, une autre sorte, une autre partie, une
+     ligne illisible, une règle absente de SCHEMA dans la section des phrases, une section absente, cahier/6 absent ;
+     un faux cahier/6 échoue dans les deux sens, la maquette telle quelle passe ;
    - C7 refuse chaque nom interdit d'un faux app-essai.js, un échec par appel, et le moteur hors de la liste blanche
      de demonstration.js ;
    - C9 refuse un écouteur branché par addEventListener, en propriété on…, ou par ecouter avec un gestionnaire non
@@ -44,39 +51,168 @@ function maquetteAPart(fichiers) {
 
 const DEMONSTRATION = fs.readFileSync(path.join(DOSSIER_DE_LA_MAQUETTE, 'demo', 'demonstration.js'), 'utf8');
 
-test('C6 : la maquette passe ; chaque écart de REGLES_AU_MESSAGE_GENERIQUE, dans un sens comme dans l\'autre, échoue une fois', () => {
+/** Les fonctions Python des essais de cahier/6 : `essai(controle, changement)` lance le contrôle sur une copie de
+    cahier/6 que `changement` a changée (None : pas de cahier/6), dans un dossier temporaire, et rend ses échecs, sans
+    ceux des clés de message du catalogue ; `changer`, `retirer`, `doubler`, `ajouter_apres` et `deplacer_apres`
+    changent la ligne d'une règle, la première qui commence par son nom (celle de sa section de partie). */
+const ESSAIS_DE_CAHIER_6 = [
+  'import pathlib, shutil, tempfile',
+  `c = verifier.chemins(${JSON.stringify(DOSSIER_DE_LA_MAQUETTE)})`,
+  'vrai = (c["cahier"] / verifier.CORRESPONDANCE).read_text(encoding="utf-8")',
+  'def essai(controle, changement):',
+  '    dossier = pathlib.Path(tempfile.mkdtemp(prefix="piliqi-cahier6-"))',
+  '    try:',
+  '        texte = changement(vrai)',
+  '        if texte is not None:',
+  '            (dossier / verifier.CORRESPONDANCE).write_text(texte, encoding="utf-8")',
+  '        copie = dict(c)',
+  '        copie["cahier"] = dossier',
+  '        del verifier.NOTES[:]',
+  '        return [e for e in controle(copie) if not e.startswith("C6 : la clé de message")]',
+  '    finally:',
+  '        shutil.rmtree(dossier)',
+  'def ligne(texte, regle):',
+  '    return next(l for l in texte.split("\\n") if l.startswith("| `" + regle + "` | "))',
+  'def changer(regle, avant, apres):',
+  '    def changement(texte):',
+  '        l = ligne(texte, regle)',
+  '        assert avant in l, (regle, avant)',
+  '        return texte.replace(l, l.replace(avant, apres, 1), 1)',
+  '    return changement',
+  'def retirer(regle):',
+  '    return lambda texte: texte.replace(ligne(texte, regle) + "\\n", "", 1)',
+  'def doubler(regle):',
+  '    return lambda texte: texte.replace(ligne(texte, regle), ligne(texte, regle) + "\\n" + ligne(texte, regle), 1)',
+  'def ajouter_apres(regle, nouvelle):',
+  '    return lambda texte: texte.replace(ligne(texte, regle), ligne(texte, regle) + "\\n" + nouvelle, 1)',
+  'def deplacer_apres(regle, cible):',
+  '    def changement(texte):',
+  '        deplacee = ligne(texte, regle)',
+  '        texte = texte.replace(deplacee + "\\n", "", 1)',
+  '        return texte.replace(ligne(texte, cible), ligne(texte, cible) + "\\n" + deplacee, 1)',
+  '    return changement',
+].join('\n');
+
+const STATUT = 'users_statut_connu';
+const SIRET = 'etablissements_siret_par_societe';
+
+test('C6 : la maquette passe ; chaque écart de cahier/6 au catalogue et au code, dans un sens comme dans l\'autre, échoue une fois', () => {
   const resultats = python([
-    `c = verifier.chemins(${JSON.stringify(DOSSIER_DE_LA_MAQUETTE)})`,
-    'origine = dict(verifier.REGLES_AU_MESSAGE_GENERIQUE)',
-    'def essai(changement):',
-    '    verifier.REGLES_AU_MESSAGE_GENERIQUE.clear()',
-    '    verifier.REGLES_AU_MESSAGE_GENERIQUE.update(origine)',
-    '    changement(verifier.REGLES_AU_MESSAGE_GENERIQUE)',
-    '    return [e for e in verifier.c6_messages(c) if not e.startswith("C6 : la clé de message")]',
+    ESSAIS_DE_CAHIER_6,
+    'C6 = verifier.c6_messages',
     'resultats = {',
-    '  "telle_quelle": essai(lambda r: None),',
-    '  "retiree": essai(lambda r: r.pop("users.users_statut_connu")),',
-    '  "avec_son_message": essai(lambda r: r.update({"etablissements.etablissements_siret_par_societe": "valeur_du_code"})),',
-    '  "inexistante": essai(lambda r: r.update({"etablissements.regle_inexistante": "valeur_du_code"})),',
-    '  "precontrole_sans_message": essai(lambda r: r.update({"users.users_statut_connu": ("precontrole", "refus.comptes.message_absent")})),',
-    '  "precontrole_mal_forme": essai(lambda r: r.update({"users.users_statut_connu": ("autre", "refus.comptes.pas_actif")})),',
-    '  "raison_inconnue": essai(lambda r: r.update({"users.users_statut_connu": "parce_que"})),',
+    '  "telle_quelle": essai(C6, lambda t: t),',
+    `  "retiree": essai(C6, retirer("${STATUT}")),`,
+    `  "structure_avec_son_message": essai(C6, changer("${SIRET}", "unicité · métier | ", "unicité · structure · valeur du code | ")),`,
+    `  "metier_sans_message": essai(C6, changer("${STATUT}", "contrôle · structure · valeur du code | ", "contrôle · métier | ")),`,
+    `  "metier_autre_message": essai(C6, changer("${SIRET}", "\`refus.etablissements.${SIRET}\`", "\`refus.base.structure\`")),`,
+    `  "inexistante": essai(C6, ajouter_apres("${SIRET}", ligne(vrai, "${SIRET}").replace("\`${SIRET}\`", "\`regle_inexistante\`"))),`,
+    `  "precontrole_sans_message": essai(C6, lambda t: changer("${STATUT}", "\`refus.base.structure\`", "\`refus.comptes.message_absent\`")(changer("${STATUT}", "structure · valeur du code | ", "structure · précontrôle | ")(t))),`,
+    `  "precontrole_generique": essai(C6, changer("${STATUT}", "structure · valeur du code | ", "structure · précontrôle | ")),`,
+    `  "raison_inconnue": essai(C6, changer("${STATUT}", "structure · valeur du code | ", "structure · parce que | ")),`,
+    `  "raison_autre_message": essai(C6, changer("${STATUT}", "\`refus.base.structure\`", "\`refus.comptes.pas_actif\`")),`,
+    '  "absent": essai(C6, lambda t: None),',
     '}',
     'print(json.dumps(resultats, ensure_ascii=False))',
   ].join('\n'));
   assert.deepEqual(resultats.telle_quelle, []);
-  assert.equal(resultats.retiree.length, 1);
-  assert.match(resultats.retiree[0], /users_statut_connu de users n'a ni message refus\.users\.users_statut_connu ni raison/u);
-  assert.equal(resultats.avec_son_message.length, 1);
-  assert.match(resultats.avec_son_message[0], /etablissements_siret_par_societe de etablissements a son message .* et figure dans REGLES_AU_MESSAGE_GENERIQUE/u);
-  assert.equal(resultats.inexistante.length, 1);
-  assert.match(resultats.inexistante[0], /etablissements\.regle_inexistante de REGLES_AU_MESSAGE_GENERIQUE n'est la règle d'aucune table en service/u);
-  assert.equal(resultats.precontrole_sans_message.length, 1);
-  assert.match(resultats.precontrole_sans_message[0], /refus\.comptes\.message_absent, absente du catalogue ou du code/u);
-  assert.equal(resultats.precontrole_mal_forme.length, 1);
-  assert.match(resultats.precontrole_mal_forme[0], /est \('precontrole', clé du message\)/u);
-  assert.equal(resultats.raison_inconnue.length, 1);
-  assert.match(resultats.raison_inconnue[0], /la raison « parce_que » de users\.users_statut_connu/u);
+  const uneFois = (nom, motif) => {
+    assert.equal(resultats[nom].length, 1, `${nom} : ${JSON.stringify(resultats[nom])}`);
+    assert.match(resultats[nom][0], motif, nom);
+  };
+  uneFois('retiree', /users_statut_connu de users n'a ni message refus\.users\.users_statut_connu ni ligne dans cahier\/6/u);
+  uneFois('structure_avec_son_message', /etablissements_siret_par_societe de etablissements a son message refus\.etablissements\.etablissements_siret_par_societe et est « structure »/u);
+  uneFois('metier_sans_message', /users_statut_connu de users est « métier » \(cahier\/6, ligne \d+\) et n'a pas son message refus\.users\.users_statut_connu/u);
+  uneFois('metier_autre_message', /est « métier » \(cahier\/6, ligne \d+\) et sa colonne Message donne refus\.base\.structure ; y écrire refus\.etablissements\.etablissements_siret_par_societe/u);
+  uneFois('inexistante', /donne une nature à la règle regle_inexistante de etablissements, qui n'est la règle d'aucune table en service/u);
+  uneFois('precontrole_sans_message', /le précontrôle de la règle users_statut_connu de users \(cahier\/6, ligne \d+\) refuse par refus\.comptes\.message_absent, absente du catalogue ou du code/u);
+  uneFois('precontrole_generique', /refuse par refus\.base\.structure, absente du catalogue ou du code, ou générique/u);
+  uneFois('raison_inconnue', /la raison « parce que » de la règle users_statut_connu de users/u);
+  uneFois('raison_autre_message', /est « structure · valeur du code » \(cahier\/6, ligne \d+\) et sa colonne Message donne refus\.comptes\.pas_actif ; y écrire refus\.base\.structure/u);
+  uneFois('absent', /cahier\/6-correspondance-base-maquette\.md n'existe pas ; C6 y lit la nature/u);
+});
+
+test('C11 : la maquette passe ; chaque écart entre cahier/6 et SCHEMA, dans un sens comme dans l\'autre, échoue une fois', () => {
+  const resultats = python([
+    ESSAIS_DE_CAHIER_6,
+    'C11 = verifier.c11_correspondance',
+    'donnees = verifier.introspection(c)',
+    'hors_service = next(t for t in donnees["tables"] if t not in donnees["tables_en_service"] and donnees["regles"][t]["unicites"])',
+    'regle_hors_service = donnees["regles"][hors_service]["unicites"][0]',
+    'resultats = {',
+    '  "telle_quelle": essai(C11, lambda t: t),',
+    '  "notes": list(verifier.NOTES),',
+    `  "regle_sans_ligne": essai(C11, retirer("${STATUT}")),`,
+    `  "ligne_sans_regle": essai(C11, ajouter_apres("${STATUT}", ligne(vrai, "${STATUT}").replace("\`${STATUT}\`", "\`users_statut_inconnu\`"))),`,
+    `  "table_hors_service": essai(C11, ajouter_apres("${STATUT}", ligne(vrai, "${STATUT}").replace("\`${STATUT}\` | users | contrôle", "\`" + regle_hors_service + "\` | " + hors_service + " | unicité"))),`,
+    `  "doublon": essai(C11, doubler("${STATUT}")),`,
+    `  "autre_sorte": essai(C11, changer("${STATUT}", "| contrôle · structure", "| clé · structure")),`,
+    `  "autre_partie": essai(C11, deplacer_apres("notifications_pkey", "${STATUT}")),`,
+    `  "illisible": essai(C11, changer("${STATUT}", "contrôle · structure · valeur du code", "contrôle")),`,
+    '  "phrase_sans_regle": essai(C11, lambda t: t.replace("`rachats.rachats_lot_dans_son_total`", "`rachats.rachats_lot_inexistant`", 1)),',
+    '  "phrase_table_inconnue": essai(C11, lambda t: t.replace("`rachats.rachats_lot_dans_son_total`", "`table_inconnue.regle`", 1)),',
+    '  "phrase_illisible": essai(C11, lambda t: t.replace("`rachats.rachats_lot_dans_son_total`", "rachats_lot_dans_son_total", 1)),',
+    '  "section_absente": essai(C11, lambda t: t.replace("\\n## Démonstration seule\\n", "\\n## Démonstration\\n", 1)),',
+    '  "absent": essai(C11, lambda t: None),',
+    '}',
+    'print(json.dumps(resultats, ensure_ascii=False))',
+  ].join('\n'));
+  assert.deepEqual(resultats.telle_quelle, []);
+  assert.equal(resultats.notes.filter((note) => note.startsWith('C11 : ')).length, 1, 'le sens « phrase → ligne » qui attend se dit dans NOTES');
+  const uneFois = (nom, motif) => {
+    assert.equal(resultats[nom].length, 1, `${nom} : ${JSON.stringify(resultats[nom])}`);
+    assert.match(resultats[nom][0], motif, nom);
+  };
+  uneFois('regle_sans_ligne', /^C11 : la règle users_statut_connu de users n'a pas de ligne dans cahier\/6 ; l'y écrire, dans la section de la partie 1$/u);
+  uneFois('ligne_sans_regle', /^C11 : cahier\/6 \(ligne \d+\) nomme la règle users_statut_inconnu de users, absente de SCHEMA/u);
+  uneFois('table_hors_service', /a une ligne pour la règle .+, table qui n'est pas en service/u);
+  uneFois('doublon', /^C11 : la règle users_statut_connu de users a deux lignes dans cahier\/6 \(lignes (\d+) et (?!\1)\d+\)/u);
+  uneFois('autre_sorte', /users_statut_connu de users est « contrôle » dans SCHEMA et « clé » dans cahier\/6/u);
+  uneFois('autre_partie', /la règle notifications_pkey de notifications est dans la section de la partie 1 de cahier\/6 \(ligne \d+\), et sa table dans la partie 12 de cahier\/2/u);
+  assert.equal(resultats.illisible.length, 2, JSON.stringify(resultats.illisible));
+  assert.match(resultats.illisible[0], /^C11 : la ligne \d+ de cahier\/6 est illisible : la nature s'écrit/u);
+  assert.match(resultats.illisible[1], /la règle users_statut_connu de users n'a pas de ligne dans cahier\/6/u);
+  uneFois('phrase_sans_regle', /la phrase de `achats-et-stock\.md` \(cahier\/6, ligne \d+\) nomme la règle rachats_lot_inexistant de rachats, absente de SCHEMA/u);
+  uneFois('phrase_table_inconnue', /nomme la règle regle de table_inconnue, absente de SCHEMA/u);
+  uneFois('phrase_illisible', /^C11 : la ligne \d+ de cahier\/6 est illisible : les règles s'écrivent `table\.règle`/u);
+  uneFois('section_absente', /^C11 : cahier\/6 n'a pas de section « Démonstration seule »/u);
+  uneFois('absent', /^C11 : cahier\/6-correspondance-base-maquette\.md n'existe pas/u);
+});
+
+test('C11 : un faux cahier/6 échoue dans les deux sens : ses règles inventées, et chaque règle en service qu\'il oublie', () => {
+  const faux = [
+    '# Correspondance entre la base et la maquette',
+    '',
+    '## Partie 1 · Socle : sociétés, établissements, comptes',
+    '',
+    '| Règle | Table | Nature | Réaction de la maquette | Message | Test de la maquette | Test de PILIQI |',
+    '| --- | --- | --- | --- | --- | --- | --- |',
+    '| `users_statut_connu` | users | contrôle · structure · valeur du code | réaction | `refus.base.structure` | aucun | aucun |',
+    '| `users_couleur_preferee` | users | contrôle · métier | réaction | `refus.users.users_couleur_preferee` | aucun | aucun |',
+    '',
+    '## Ce que la maquette ne prouve pas',
+    '',
+    '## Ce que les règles disent que la base refuse',
+    '',
+    '| Fichier | Phrase | Règles de `cahier/2` | État |',
+    '| --- | --- | --- | --- |',
+    '| `cabinets.md` | « la base refuse tout » | `users.users_regle_inventee` | tenue |',
+    '',
+    '## Démonstration seule',
+    '',
+  ].join('\n');
+  const [echecs, attendues] = python([
+    ESSAIS_DE_CAHIER_6,
+    `echecs = essai(verifier.c11_correspondance, lambda t: ${JSON.stringify(faux)})`,
+    'attendues = len(verifier.regles_en_service(verifier.introspection(c)))',
+    'print(json.dumps([echecs, attendues], ensure_ascii=False))',
+  ].join('\n'));
+  assert.ok(echecs.some((echec) => /nomme la règle users_couleur_preferee de users, absente de SCHEMA/u.test(echec)), 'ligne → règle');
+  assert.ok(echecs.some((echec) => /nomme la règle users_regle_inventee de users, absente de SCHEMA/u.test(echec)), 'phrase → règle');
+  const oubliees = echecs.filter((echec) => /n'a pas de ligne dans cahier\/6/u.test(echec));
+  assert.equal(oubliees.length, attendues - 1, 'règle → ligne : chaque règle en service sauf users_statut_connu');
+  assert.ok(!echecs.some((echec) => echec.includes('users_statut_connu de users n\'a pas de ligne')));
+  assert.equal(echecs.length, oubliees.length + 2);
 });
 
 /** Les appels qu'un écran ne fait jamais (C7), un par ligne du faux app-essai.js, avec le nom que C7 donne. */

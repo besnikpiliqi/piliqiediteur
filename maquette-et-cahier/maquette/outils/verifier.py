@@ -12,9 +12,10 @@ Les constantes en tête sont ce que « chaque module complète » (plan, 1.16) :
 - CLES_DE_S_MIGREES (C8) : les clés de S dont les écrans sont rebranchés sur les tables ;
 - MODULES_AUX_ECRANS_REBRANCHES (C9) : les modules dont les écrans n'écrivent plus par un geste de transition ;
 - GESTES_A_JETON (C9) : les gestes qui portent un jeton (paiements-et-avoirs.md) ;
-- LECTURES_PERMISES_DE_LA_REGLE (C10) : le nombre d'entrées feuilles de la section « Seules lectures permises » ;
-- REGLES_AU_MESSAGE_GENERIQUE (C6) : chaque règle d'une table en service qui n'a pas son message refus.<table>.<règle>,
-  avec la raison pour laquelle aucun geste ne montre la phrase générique (refus.base.structure) à sa place."""
+- LECTURES_PERMISES_DE_LA_REGLE (C10) : le nombre d'entrées feuilles de la section « Seules lectures permises ».
+
+La nature et le message de chaque règle d'une table en service (C6) sont dans cahier/6-correspondance-base-maquette.md
+(plan, 1.19), que C11 compare à SCHEMA dans les deux sens."""
 import hashlib
 import json
 import pathlib
@@ -37,161 +38,20 @@ PLAFOND_DE_LA_PAGE = 8 * 1024 * 1024
 REGISTRES = ('A', 'F', 'I', 'CH')
 MARQUES = ('affichage(', 'ecrit(', 'reprendreLaMarque(')
 
-# Les raisons pour lesquelles une règle de la base n'a pas de message à elle (C6, I3 de la revue du module 1) : aucun
-# geste ne l'atteint, ou le geste refuse avant elle avec son propre message (« Une erreur métier s'affiche partout en
-# alerte claire, en français, qui dit pourquoi le geste est refusé », ecrans.md).
-RAISONS_DU_MESSAGE_GENERIQUE = {
-    'designation': 'clé primaire, uuid ou unicité (…, id) qui porte les clés composées : la base les remplit, aucune saisie ne les atteint',
-    'reference_lue': 'clé étrangère : le geste n\'écrit que des lignes lues dans la portée de sa session (une autre est introuvable avant l\'écriture) ou le compte de la session',
-    'valeur_du_code': 'valeur que le code calcule, tire ou prend dans une liste fermée, jamais saisie telle quelle (une valeur forgée hors de la liste est refusée avant l\'écriture, en erreur de structure détaillée à la console)',
-    'prepare_par_le_geste': 'le geste fait d\'abord ce que la règle exige (il retire les cases ou les affectations qui la heurteraient, n\'ajoute que ce qui manque) ; ses propres refus viennent avant',
-    'figee': 'colonne que le code écrit une seule fois : aucun geste ne la change',
-    'jamais_supprime': 'suppression, vidage ou modification d\'une ligne en ajout seul : aucun geste ne le fait, la base le refuse en défense',
-    'hors_module': 'colonne ou table qu\'aucun geste du module atteint n\'écrit : le module qui l\'écrira donnera son message ou son contrôle',
-    'referentiel': 'référentiel écrit par sa migration, qu\'aucun geste n\'écrit',
-}
-
-# Chaque règle sans message, et sa raison ; ('precontrole', clé) : le geste contrôle avant l'écriture et refuse avec ce
-# message, que C6 exige au catalogue et dans le code.
-REGLES_AU_MESSAGE_GENERIQUE = {
-    'societes.societes_pkey': 'designation',
-    'societes.societes_uuid_unique': 'designation',
-    'societes.societes_siren_unique': 'hors_module',
-    'societes.societes_types_de_charge_habituels_liste': 'hors_module',
-    'societes.societes_code_activite_et_nomenclature': 'hors_module',
-    'societes.societes_statut_connu': 'hors_module',
-    'societes.societes_sans_suppression_delete': 'jamais_supprime',
-    'societes.societes_sans_suppression_truncate': 'jamais_supprime',
-    'societes.societes_type_d_activite_connu_et_fixe': 'figee',
-    'societes.societes_verification_conservee_jusqu_au_figee': 'hors_module',
-    'regimes_tva_societe.regimes_tva_societe_pkey': 'designation',
-    'regimes_tva_societe.regimes_tva_societe_societe_id_id_unique': 'designation',
-    'regimes_tva_societe.regimes_tva_societe_societe_id_date_effet_unique': 'hors_module',
-    'regimes_tva_societe.regimes_tva_societe_societe_id_foreign': 'hors_module',
-    'regimes_tva_societe.regimes_tva_societe_societe_id_saisi_par_foreign': 'hors_module',
-    'regimes_tva_societe.regimes_tva_societe_regime_connu': 'hors_module',
-    'regimes_tva_societe.regimes_tva_societe_rythme_du_reel': 'hors_module',
-    'regimes_tva_societe.regimes_tva_societe_debits_au_reel': 'hors_module',
-    'regimes_tva_societe.regimes_tva_societe_ajout_seul_delete': 'jamais_supprime',
-    'regimes_tva_societe.regimes_tva_societe_ajout_seul_truncate': 'jamais_supprime',
-    'regimes_tva_societe.regimes_tva_societe_ajout_seul_update': 'jamais_supprime',
-    'etablissements.etablissements_pkey': 'designation',
-    'etablissements.etablissements_uuid_unique': 'designation',
-    'etablissements.etablissements_societe_id_id_unique': 'designation',
-    'etablissements.etablissements_un_principal_par_societe': 'valeur_du_code',
-    'etablissements.etablissements_societe_id_foreign': 'reference_lue',
-    'etablissements.etablissements_prix_du_devis_de_depannage': 'hors_module',
-    'etablissements.etablissements_delai_paiement_jours_au_moins_0': ('precontrole', 'refus.etablissements.delai_de_paiement'),
-    'etablissements.etablissements_territoire_connu': ('precontrole', 'refus.etablissements.territoire_hors_de_piliqi'),
-    'etablissements.etablissements_code_activite_et_nomenclature': 'hors_module',
-    'etablissements.etablissements_numero_enregistrement_a_13_chiffres': 'hors_module',
-    'etablissements.etablissements_statut_connu': 'valeur_du_code',
-    'etablissements.etablissements_motif_fermeture_connu': 'valeur_du_code',
-    'etablissements.etablissements_sans_suppression_delete': 'jamais_supprime',
-    'etablissements.etablissements_sans_suppression_truncate': 'jamais_supprime',
-    'etablissements.etablissements_siret_libere_le_figee': 'hors_module',
-    'etablissements.etablissements_territoire_figee': ('precontrole', 'refus.etablissements.territoire_change'),
-    'etablissements.etablissements_activite_gardee_par_ses_documents': 'hors_module',
-    'etablissements.etablissements_activites_gardees_par_les_autorisations': 'prepare_par_le_geste',
-    'users.users_pkey': 'designation',
-    'users.users_uuid_unique': 'designation',
-    'users.users_nouvelle_adresse_jeton_hache_unique': 'hors_module',
-    'users.users_societe_id_id_unique': 'designation',
-    'users.users_un_proprietaire_par_societe': 'hors_module',
-    'users.users_adresse_de_connexion': 'hors_module',
-    'users.users_societe_id_foreign': 'reference_lue',
-    'users.users_societe_id_cree_par_foreign': 'reference_lue',
-    'users.users_societe_id_acces_redonne_par_foreign': 'reference_lue',
-    'users.users_societe_id_statut_change_par_foreign': 'reference_lue',
-    'users.users_statut_connu': 'valeur_du_code',
-    'users.users_expert_comptable_de_sa_declaration': 'hors_module',
-    'users.users_role_coherent_avec_les_droits': 'prepare_par_le_geste',
-    'users.users_sessions_fermees_sans_retour': 'valeur_du_code',
-    'identifiants.identifiants_pkey': 'designation',
-    'identifiants.identifiants_identifiant_unique': 'valeur_du_code',
-    'identifiants.identifiants_user_id_unique': 'valeur_du_code',
-    'identifiants.identifiants_societe_id_jeton_de_creation_unique': ('precontrole', 'refus.jeton.autre_demande'),
-    'identifiants.identifiants_societe_id_foreign': 'reference_lue',
-    'identifiants.identifiants_societe_id_user_id_foreign': 'reference_lue',
-    'identifiants.identifiants_societe_id_etablissement_id_foreign': 'reference_lue',
-    'identifiants.identifiants_forme': 'valeur_du_code',
-    'identifiants.garde_identifiants': 'figee',
-    'identifiants.garde_identifiants_vidage': 'jamais_supprime',
-    'sirets_etablissements.sirets_etablissements_pkey': 'designation',
-    'sirets_etablissements.sirets_etablissements_siret_reserve': ('precontrole', 'refus.etablissements.siret_reserve'),
-    'sirets_etablissements.sirets_etablissements_un_actuel': 'valeur_du_code',
-    'sirets_etablissements.sirets_etablissements_societe_id_foreign': 'reference_lue',
-    'sirets_etablissements.sirets_etablissements_societe_id_etablissement_id_foreign': 'reference_lue',
-    'sirets_etablissements.sirets_etablissements_sans_suppression_delete': 'jamais_supprime',
-    'sirets_etablissements.sirets_etablissements_sans_suppression_truncate': 'jamais_supprime',
-    'periodes_activite.periodes_activite_pkey': 'designation',
-    'periodes_activite.periodes_activite_une_ouverte': ('precontrole', 'refus.etablissements.pas_ferme'),
-    'periodes_activite.periodes_activite_etablissement_id_foreign': 'reference_lue',
-    'periodes_activite.periodes_activite_ouverte_par_foreign': 'reference_lue',
-    'periodes_activite.periodes_activite_fermee_par_foreign': 'reference_lue',
-    'periodes_activite.periodes_activite_sans_suppression_delete': 'jamais_supprime',
-    'periodes_activite.periodes_activite_sans_suppression_truncate': 'jamais_supprime',
-    'affectations.affectations_pkey': 'designation',
-    'affectations.affectations_uuid_unique': 'designation',
-    'affectations.affectations_user_id_etablissement_id_unique': 'prepare_par_le_geste',
-    'affectations.affectations_une_globale': 'prepare_par_le_geste',
-    'affectations.affectations_un_etablissement_par_membre': ('precontrole', 'refus.comptes.etablissement_de_l_identifiant'),
-    'affectations.affectations_societe_id_foreign': 'reference_lue',
-    'affectations.affectations_societe_id_nomme_par_foreign': 'reference_lue',
-    'affectations.affectations_societe_id_user_id_foreign': 'reference_lue',
-    'affectations.affectations_societe_id_etablissement_id_foreign': 'reference_lue',
-    'affectations.affectations_coherentes_avec_le_role': 'prepare_par_le_geste',
-    'affectations.affectations_etablissement_jamais_change': 'figee',
-    'autorisations_affectations.autorisations_affectations_pkey': 'prepare_par_le_geste',
-    'autorisations_affectations.autorisations_affectations_affectation_id_foreign': 'reference_lue',
-    'autorisations_affectations.autorisations_affectations_autorisation_foreign': 'valeur_du_code',
-    'autorisations_affectations.autorisations_affectations_sans_responsable': ('precontrole', 'refus.autorisations.responsable_sans_case'),
-    'autorisations_affectations.autorisations_d_articles_seulement_avec_des_articles': ('precontrole', 'refus.autorisations.sans_objet_ici'),
-    'autorisations_societe.autorisations_societe_pkey': 'prepare_par_le_geste',
-    'autorisations_societe.autorisations_societe_societe_id_foreign': 'reference_lue',
-    'autorisations_societe.autorisations_societe_societe_id_user_id_foreign': 'reference_lue',
-    'autorisations_societe.autorisations_societe_autorisation_foreign': 'valeur_du_code',
-    'autorisations_societe.autorisations_societe_administrateur_seul': ('precontrole', 'refus.administrateurs.pas_un_administrateur'),
-    'referentiel_autorisations_etablissement.referentiel_autorisations_etablissement_pkey': 'referentiel',
-    'referentiel_autorisations_etablissement.referentiel_autorisations_etablissement_famille_connue': 'referentiel',
-    'referentiel_autorisations_societe.referentiel_autorisations_societe_pkey': 'referentiel',
-    'sequences_documents.sequences_documents_pkey': 'hors_module',
-    'sequences_documents.sequences_documents_unique': 'hors_module',
-    'sequences_documents.sequences_documents_etablissement_id_foreign': 'hors_module',
-    'journal_audit.journal_audit_pkey': 'designation',
-    'journal_audit.journal_audit_uuid_unique': 'designation',
-    'journal_audit.journal_audit_societe_id_id_unique': 'designation',
-    'journal_audit.journal_audit_sequence_etablissement': 'valeur_du_code',
-    'journal_audit.journal_audit_sequence_societe': 'valeur_du_code',
-    'journal_audit.journal_audit_societe_id_foreign': 'reference_lue',
-    'journal_audit.journal_audit_auteur_id_foreign': 'reference_lue',
-    'journal_audit.journal_audit_societe_id_etablissement_id_foreign': 'reference_lue',
-    'journal_audit.journal_audit_effacement_apres_expiration_delete': 'jamais_supprime',
-    'journal_audit.journal_audit_effacement_apres_expiration_truncate': 'jamais_supprime',
-    'journal_audit.journal_audit_effacement_apres_expiration_update': 'jamais_supprime',
-    'tetes_journal_audit.tetes_journal_audit_pkey': 'designation',
-    'tetes_journal_audit.tetes_journal_audit_etablissement': 'valeur_du_code',
-    'tetes_journal_audit.tetes_journal_audit_societe': 'valeur_du_code',
-    'tetes_journal_audit.tetes_journal_audit_societe_id_foreign': 'reference_lue',
-    'tetes_journal_audit.tetes_journal_audit_societe_id_etablissement_id_foreign': 'reference_lue',
-    'tetes_journal_audit.tetes_journal_audit_sans_suppression_delete': 'jamais_supprime',
-    'tetes_journal_audit.tetes_journal_audit_sans_suppression_truncate': 'jamais_supprime',
-    'traces_audit.traces_audit_pkey': 'designation',
-    'traces_audit.traces_audit_societe_id_foreign': 'reference_lue',
-    'traces_audit.traces_audit_societe_id_entree_audit_id_foreign': 'reference_lue',
-    'traces_audit.traces_audit_effacement_apres_expiration_delete': 'jamais_supprime',
-    'traces_audit.traces_audit_effacement_apres_expiration_truncate': 'jamais_supprime',
-    'traces_audit.traces_audit_effacement_apres_expiration_update': 'jamais_supprime',
-    'actions_traitees.actions_traitees_pkey': 'designation',
-    'actions_traitees.actions_traitees_etablissement_id_jeton_unique': ('precontrole', 'refus.jeton.autre_demande'),
-    'actions_traitees.actions_traitees_etablissement_id_foreign': 'reference_lue',
-    'actions_traitees.actions_traitees_user_id_foreign': 'reference_lue',
-    'actions_traitees_de_la_societe.actions_traitees_de_la_societe_pkey': 'designation',
-    'actions_traitees_de_la_societe.actions_traitees_de_la_societe_societe_id_jeton_unique': ('precontrole', 'refus.jeton.autre_demande'),
-    'actions_traitees_de_la_societe.actions_traitees_de_la_societe_societe_id_foreign': 'reference_lue',
-    'actions_traitees_de_la_societe.actions_traitees_de_la_societe_user_id_foreign': 'reference_lue',
-    'notifications.notifications_pkey': 'designation',
-}
+# cahier/6-correspondance-base-maquette.md (plan, 1.19 ; C6 et C11) : une section « Partie <numéro> · <titre> » par partie de
+# cahier/2, une ligne par règle d'une table en service. La nature d'une règle est sa sorte, puis « métier » (un geste
+# l'atteint et montre son message refus.<table>.<règle>), « structure · précontrôle » (le geste refuse avant elle par la
+# clé de la colonne Message, que C6 exige au catalogue et dans le code) ou « structure · <raison> » (aucun geste ne
+# l'atteint ; un refus qui viendrait quand même montre refus.base.structure). Les raisons, expliquées dans « Lire ce
+# tableau » de cahier/6, sont celles de RAISONS_DU_MESSAGE_GENERIQUE (I3 de la revue du module 1 : « Une erreur métier
+# s'affiche partout en alerte claire, en français, qui dit pourquoi le geste est refusé », ecrans.md).
+CORRESPONDANCE = '6-correspondance-base-maquette.md'
+SORTES_DE_LA_CORRESPONDANCE = {'unicites': 'unicité', 'cles': 'clé', 'controles': 'contrôle', 'declencheurs': 'déclencheur'}
+RAISONS_DU_MESSAGE_GENERIQUE = ('désignation', 'référence lue', 'valeur du code', 'préparée par le geste', 'figée', 'jamais supprimée', 'hors du module', 'référentiel')
+ENTETE_DES_REGLES = ('Règle', 'Table', 'Nature', 'Réaction de la maquette', 'Message', 'Test de la maquette', 'Test de PILIQI')
+ENTETE_DES_PHRASES = ('Fichier', 'Phrase', 'Règles de `cahier/2`', 'État')
+SECTION_DES_PHRASES = 'Ce que les règles disent que la base refuse'
+SECTIONS_DE_LA_CORRESPONDANCE = ('Ce que la maquette ne prouve pas', SECTION_DES_PHRASES, 'Démonstration seule')
 
 NOTES = []
 
@@ -422,10 +282,91 @@ def c5_cascades(c):
     return [f'C5 : la clé {cle} est en cascade dans une table en service ; PILIQI n\'a aucune cascade (retirer « ; en cascade » de cahier/2 et faire retirer les lignes filles par l\'action)' for cle in introspection(c)['cascades']]
 
 
+def regles_en_service(donnees):
+    """Chaque règle d'une table en service : (table, règle, sorte au sens de cahier/6)."""
+    return [(table, regle, sorte) for table in donnees['tables_en_service'] for cle, sorte in SORTES_DE_LA_CORRESPONDANCE.items() for regle in donnees['regles'][table][cle]]
+
+
+def cellules(ligne):
+    """Les cellules d'une ligne de tableau « | a | b | » ; aucune cellule de cahier/6 ne contient de « | »."""
+    return [cellule.strip() for cellule in ligne.strip()[1:-1].split('|')]
+
+
+def ligne_de_regle(valeurs):
+    """Une ligne de règle de cahier/6, ou la raison pour laquelle elle est illisible."""
+    if len(valeurs) != len(ENTETE_DES_REGLES):
+        return None, f'{len(valeurs)} cellules au lieu de {len(ENTETE_DES_REGLES)}'
+    regle = re.fullmatch(r'`([a-z_0-9]+)`', valeurs[0])
+    table = re.fullmatch(r'[a-z_0-9]+', valeurs[1])
+    nature = re.fullmatch(r'(unicité|clé|contrôle|déclencheur) · (?:métier|structure · (.+))', valeurs[2])
+    message = re.fullmatch(r'`([a-z_0-9.]+)`', valeurs[4])
+    if regle is None or table is None:
+        return None, 'la règle s\'écrit `nom`, suivie du nom de sa table'
+    if nature is None:
+        return None, 'la nature s\'écrit « <sorte> · métier » ou « <sorte> · structure · <raison> », la sorte étant unicité, clé, contrôle ou déclencheur'
+    if message is None:
+        return None, 'le message s\'écrit `clé`'
+    return {'regle': regle.group(1), 'table': valeurs[1], 'sorte': nature.group(1), 'raison': nature.group(2), 'message': message.group(1)}, None
+
+
+def ligne_de_phrase(valeurs):
+    """Une ligne de la section des phrases de cahier/6, ou la raison pour laquelle elle est illisible."""
+    if len(valeurs) != len(ENTETE_DES_PHRASES):
+        return None, f'{len(valeurs)} cellules au lieu de {len(ENTETE_DES_PHRASES)}'
+    if valeurs[2] == 'aucune':
+        return {'fichier': valeurs[0], 'regles': []}, None
+    regles = [re.fullmatch(r'`([a-z_0-9]+)\.([a-z_0-9]+)`', morceau) for morceau in valeurs[2].split(' ; ')]
+    if any(trouve is None for trouve in regles):
+        return None, 'les règles s\'écrivent `table.règle`, séparées par « ; », ou « aucune »'
+    return {'fichier': valeurs[0], 'regles': [(trouve.group(1), trouve.group(2)) for trouve in regles]}, None
+
+
+def lire_la_correspondance(c):
+    """Lit cahier/6 ; rend None s'il n'existe pas, sinon les lignes des règles (sections « Partie <numéro> · <titre> », chacune avec
+    sa partie), celles de la section des phrases, les titres des sections et les lignes illisibles, chaque ligne avec son
+    numéro dans le fichier."""
+    chemin = c['cahier'] / CORRESPONDANCE
+    if not chemin.is_file():
+        return None
+    lu = {'regles': [], 'phrases': [], 'sections': [], 'illisibles': []}
+    section = None
+    for numero, ligne in enumerate(lire(chemin).splitlines(), start=1):
+        if ligne.startswith('## '):
+            titre = ligne[3:].strip()
+            lu['sections'].append(titre)
+            partie = re.match(r'Partie (\d+) · ', titre)
+            section = ('partie', int(partie.group(1))) if partie else (('phrases', None) if titre == SECTION_DES_PHRASES else None)
+            continue
+        if section is None or not ligne.startswith('|'):
+            continue
+        valeurs = cellules(ligne)
+        if all(re.fullmatch(r':?-{3,}:?', valeur) for valeur in valeurs):
+            continue
+        if section[0] == 'phrases':
+            if tuple(valeurs) == ENTETE_DES_PHRASES:
+                continue
+            lue, raison = ligne_de_phrase(valeurs)
+            cible = 'phrases'
+        else:
+            if tuple(valeurs) == ENTETE_DES_REGLES:
+                continue
+            lue, raison = ligne_de_regle(valeurs)
+            cible = 'regles'
+        if lue is None:
+            lu['illisibles'].append((numero, raison))
+        else:
+            lue['numero'] = numero
+            lue['partie'] = section[1]
+            lu[cible].append(lue)
+    return lu
+
+
 def c6_messages(c):
-    """Chaque clé de message utilisée est au catalogue, et l'inverse ; chaque règle d'une table en service a son message
-    refus.<table>.<règle> ou une raison dans REGLES_AU_MESSAGE_GENERIQUE, jamais les deux ; chaque règle de la liste
-    existe ; le message d'un précontrôle est au catalogue et dans le code."""
+    """Chaque clé de message utilisée est au catalogue, et l'inverse. Chaque règle d'une table en service a son message
+    refus.<table>.<règle> ou une ligne « structure » dans cahier/6, jamais les deux : « métier » exige ce message au
+    catalogue et dans la colonne Message ; « structure · précontrôle », une clé de refus du catalogue que le code écrit ;
+    « structure · <raison> », une raison de RAISONS_DU_MESSAGE_GENERIQUE et refus.base.structure. Une ligne pour une
+    règle qu'aucune table en service n'a échoue aussi."""
     echecs = []
     donnees = introspection(c)
     messages = donnees['messages']
@@ -436,29 +377,42 @@ def c6_messages(c):
         echecs.append(f'C6 : la clé de message {cle} est utilisée et absente de demo/messages-fr.json ; l\'y ajouter')
     for cle in sorted(catalogue - usage - regles):
         echecs.append(f'C6 : la clé de message {cle} est dans demo/messages-fr.json et aucun code ne l\'utilise ; la retirer ou écrire le code qui s\'en sert')
+    lu = lire_la_correspondance(c)
+    if lu is None:
+        echecs.append(f'C6 : cahier/{CORRESPONDANCE} n\'existe pas ; C6 y lit la nature et le message de chaque règle d\'une table en service (plan, 1.19)')
+        return echecs
+    lignes = {}
+    for ligne in lu['regles']:
+        lignes.setdefault((ligne['table'], ligne['regle']), ligne)
     existantes = set()
-    for table in donnees['tables_en_service']:
-        definition = donnees['regles'][table]
-        for sorte in ('unicites', 'cles', 'controles', 'declencheurs'):
-            for regle in definition[sorte]:
-                nom = f'{table}.{regle}'
-                existantes.add(nom)
-                a_son_message = f'refus.{table}.{regle}' in catalogue
-                listee = nom in REGLES_AU_MESSAGE_GENERIQUE
-                if a_son_message and listee:
-                    echecs.append(f'C6 : la règle {regle} de {table} a son message refus.{table}.{regle} et figure dans REGLES_AU_MESSAGE_GENERIQUE ; la retirer de la liste')
-                elif not a_son_message and not listee:
-                    echecs.append(f'C6 : la règle {regle} de {table} n\'a ni message refus.{table}.{regle} ni raison dans REGLES_AU_MESSAGE_GENERIQUE (outils/verifier.py) ; écrire son message, ou contrôler avant l\'écriture avec un message et l\'y inscrire en précontrôle, ou y écrire pourquoi aucun geste ne l\'atteint')
-    for nom, raison in sorted(REGLES_AU_MESSAGE_GENERIQUE.items()):
-        if nom not in existantes:
-            echecs.append(f'C6 : la règle {nom} de REGLES_AU_MESSAGE_GENERIQUE n\'est la règle d\'aucune table en service ; la retirer de la liste')
-        if isinstance(raison, tuple):
-            if len(raison) != 2 or raison[0] != 'precontrole':
-                echecs.append(f'C6 : la raison de {nom} est (\'precontrole\', clé du message) ou une clé de RAISONS_DU_MESSAGE_GENERIQUE')
-            elif raison[1] not in catalogue or raison[1] not in messages['ecrites']:
-                echecs.append(f'C6 : le précontrôle de {nom} refuse par {raison[1]}, absente du catalogue ou du code ; l\'écrire, ou corriger la liste')
+    for table, regle, _ in regles_en_service(donnees):
+        existantes.add((table, regle))
+        propre = f'refus.{table}.{regle}'
+        a_son_message = propre in catalogue
+        ligne = lignes.get((table, regle))
+        if ligne is None:
+            if not a_son_message:
+                echecs.append(f'C6 : la règle {regle} de {table} n\'a ni message {propre} ni ligne dans cahier/6 ; écrire son message, ou contrôler avant l\'écriture avec un message et l\'y noter « structure · précontrôle », ou y écrire pourquoi aucun geste ne l\'atteint')
+            continue
+        ou = f'cahier/6, ligne {ligne["numero"]}'
+        raison = ligne['raison']
+        if raison is None:
+            if not a_son_message:
+                echecs.append(f'C6 : la règle {regle} de {table} est « métier » ({ou}) et n\'a pas son message {propre} dans demo/messages-fr.json ; l\'y écrire, ou noter la règle « structure »')
+            elif ligne['message'] != propre:
+                echecs.append(f'C6 : la règle {regle} de {table} est « métier » ({ou}) et sa colonne Message donne {ligne["message"]} ; y écrire {propre}')
+        elif a_son_message:
+            echecs.append(f'C6 : la règle {regle} de {table} a son message {propre} et est « structure » ({ou}) ; la noter « métier », ou retirer son message')
+        elif raison == 'précontrôle':
+            if ligne['message'] == 'refus.base.structure' or ligne['message'] not in catalogue or ligne['message'] not in messages['ecrites']:
+                echecs.append(f'C6 : le précontrôle de la règle {regle} de {table} ({ou}) refuse par {ligne["message"]}, absente du catalogue ou du code, ou générique ; écrire le message du précontrôle, ou corriger la ligne')
         elif raison not in RAISONS_DU_MESSAGE_GENERIQUE:
-            echecs.append(f'C6 : la raison « {raison} » de {nom} n\'est pas dans RAISONS_DU_MESSAGE_GENERIQUE')
+            echecs.append(f'C6 : la raison « {raison} » de la règle {regle} de {table} ({ou}) n\'est ni « précontrôle » ni l\'une de RAISONS_DU_MESSAGE_GENERIQUE')
+        elif ligne['message'] != 'refus.base.structure':
+            echecs.append(f'C6 : la règle {regle} de {table} est « structure · {raison} » ({ou}) et sa colonne Message donne {ligne["message"]} ; y écrire refus.base.structure')
+    for (table, regle), ligne in sorted(lignes.items()):
+        if (table, regle) not in existantes:
+            echecs.append(f'C6 : cahier/6 (ligne {ligne["numero"]}) donne une nature à la règle {regle} de {table}, qui n\'est la règle d\'aucune table en service ; retirer la ligne')
     return echecs
 
 
@@ -915,34 +869,46 @@ def c10_lectures_permises(c):
     return echecs
 
 
-def lignes_de_correspondance(chemin):
-    lignes = []
-    for ligne in lire(chemin).splitlines():
-        trouve = re.match(r'^\|\s*`([^`]+)`\s*\|\s*([a-z_0-9]+)\s*\|\s*([^|]*?)\s*\|', ligne)
-        if trouve:
-            lignes.append({'regle': trouve.group(1), 'table': trouve.group(2), 'nature': trouve.group(3)})
-    return lignes
-
-
 def c11_correspondance(c):
-    cahier_6 = c['cahier'] / '6-correspondance-base-maquette.md'
-    if not cahier_6.is_file():
-        NOTES.append('C11 : cahier/6-correspondance-base-maquette.md n\'est pas encore écrit ; le contrôle attend sa naissance (plan, 1.19).')
-        return []
+    """cahier/6 (plan, 1.19) a ses sections, et une ligne par règle d'une table en service ; chacune de ses lignes est
+    lisible et nomme, une seule fois, une règle de SCHEMA d'une table en service, avec sa sorte, dans la section de la
+    partie de sa table ; chaque règle que nomme la section « Ce que les règles disent que la base refuse » est dans
+    SCHEMA. Le sens « phrase des règles → ligne de cahier/6 » attend des règles à jour sur la branche (NOTES)."""
+    lu = lire_la_correspondance(c)
+    if lu is None:
+        return [f'C11 : cahier/{CORRESPONDANCE} n\'existe pas ; l\'écrire (plan, 1.19), une ligne par règle de chaque table en service']
     echecs = []
     donnees = introspection(c)
-    ecrites = {(ligne['table'], ligne['regle']) for ligne in lignes_de_correspondance(cahier_6)}
-    voulues = set()
-    for table in donnees['tables_en_service']:
-        definition = donnees['regles'][table]
-        for sorte in ('unicites', 'cles', 'controles', 'declencheurs'):
-            for regle in definition[sorte]:
-                voulues.add((table, regle))
-    for table, regle in sorted(voulues - ecrites):
-        echecs.append(f'C11 : la règle {regle} de {table} n\'a pas de ligne dans cahier/6')
-    toutes = {(table, regle) for table, definition in donnees['regles'].items() for sorte in ('unicites', 'cles', 'controles', 'declencheurs') for regle in definition[sorte]}
-    for table, regle in sorted(ecrites - toutes):
-        echecs.append(f'C11 : cahier/6 nomme la règle {regle} de {table}, absente de SCHEMA')
+    for numero, raison in lu['illisibles']:
+        echecs.append(f'C11 : la ligne {numero} de cahier/6 est illisible : {raison}')
+    for titre in SECTIONS_DE_LA_CORRESPONDANCE:
+        if titre not in lu['sections']:
+            echecs.append(f'C11 : cahier/6 n\'a pas de section « {titre} » (plan, 1.19) ; l\'écrire')
+    voulues = {(table, regle): sorte for table, regle, sorte in regles_en_service(donnees)}
+    toutes = {(table, regle): sorte for table, definition in donnees['regles'].items() for cle, sorte in SORTES_DE_LA_CORRESPONDANCE.items() for regle in definition[cle]}
+    vues = {}
+    for ligne in lu['regles']:
+        table, regle, numero = ligne['table'], ligne['regle'], ligne['numero']
+        if (table, regle) in vues:
+            echecs.append(f'C11 : la règle {regle} de {table} a deux lignes dans cahier/6 (lignes {vues[(table, regle)]} et {numero}) ; n\'en garder qu\'une')
+            continue
+        vues[(table, regle)] = numero
+        if (table, regle) not in toutes:
+            echecs.append(f'C11 : cahier/6 (ligne {numero}) nomme la règle {regle} de {table}, absente de SCHEMA ; corriger son nom, ou retirer la ligne')
+        elif (table, regle) not in voulues:
+            echecs.append(f'C11 : cahier/6 (ligne {numero}) a une ligne pour la règle {regle} de {table}, table qui n\'est pas en service ; retirer la ligne, ou mettre la table en service')
+        else:
+            if ligne['sorte'] != toutes[(table, regle)]:
+                echecs.append(f'C11 : la règle {regle} de {table} est « {toutes[(table, regle)]} » dans SCHEMA et « {ligne["sorte"]} » dans cahier/6 (ligne {numero}) ; corriger sa nature')
+            if ligne['partie'] != donnees['parties'][table]:
+                echecs.append(f'C11 : la règle {regle} de {table} est dans la section de la partie {ligne["partie"]} de cahier/6 (ligne {numero}), et sa table dans la partie {donnees["parties"][table]} de cahier/2 ; l\'y déplacer')
+    for table, regle in sorted(set(voulues) - set(vues)):
+        echecs.append(f'C11 : la règle {regle} de {table} n\'a pas de ligne dans cahier/6 ; l\'y écrire, dans la section de la partie {donnees["parties"][table]}')
+    for ligne in lu['phrases']:
+        for table, regle in ligne['regles']:
+            if (table, regle) not in toutes:
+                echecs.append(f'C11 : la phrase de {ligne["fichier"]} (cahier/6, ligne {ligne["numero"]}) nomme la règle {regle} de {table}, absente de SCHEMA ; corriger son nom, ou écrire la règle dans cahier/2')
+    NOTES.append('C11 : le sens « phrase des règles → ligne de cahier/6 » (plan, 1.16) attend que la branche porte les règles de l\'éditeur à jour (.claude/rules/ de la branche date d\'avant leur réécriture) ; cahier/6 cite chaque phrase mot pour mot depuis ces règles.')
     return echecs
 
 

@@ -50,3 +50,26 @@
   - `operations_bancaires_dossier_une_source` : `num_nonnulls(releve_id, operation_bancaire_id) = 1`
   - `operations_bancaires_dossier_pont_entier` : `operation_bancaire_id IS NULL OR (client_societe_id IS NOT NULL AND lien_id IS NOT NULL)`
 - Déclencheurs : aucun
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'operations_bancaires_dossier' where not exists (select 1 from pg_constraint c where c.conrelid = 'operations_bancaires_dossier'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from operations_bancaires_dossier t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from operations_bancaires_dossier t join comptes_bancaires_dossier r on r.id = t.compte_bancaire_dossier_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from operations_bancaires_dossier t join releves_bancaires r on r.id = t.releve_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from operations_bancaires_dossier t join liens_cabinet r on r.id = t.lien_id where r.societe_id <> t.client_societe_id;
+-- Référence entre lignes
+select t.id from operations_bancaires_dossier t join liens_cabinet r on r.id = t.lien_id where r.cabinet_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from operations_bancaires_dossier t join operations_bancaires r on r.id = t.operation_bancaire_id where r.societe_id <> t.client_societe_id;
+-- Référence entre lignes
+select t.id from operations_bancaires_dossier t join ecritures r on r.id = t.ecriture_id where r.societe_id <> t.societe_id;
+```

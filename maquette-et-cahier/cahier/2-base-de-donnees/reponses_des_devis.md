@@ -42,3 +42,16 @@
   - `reponses_des_devis_ajout_seul_delete`
   - `reponses_des_devis_ajout_seul_truncate`
   - `reponses_des_devis_ajout_seul_update`
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'reponses_des_devis' where not exists (select 1 from pg_constraint c where c.conrelid = 'reponses_des_devis'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from reponses_des_devis t join devis r on r.id = t.devis_id where r.etablissement_id <> t.etablissement_id;
+-- Référence entre lignes
+select t.id from reponses_des_devis t join liens_des_devis r on r.id = t.lien_du_devis_id where r.etablissement_id <> t.etablissement_id;
+```

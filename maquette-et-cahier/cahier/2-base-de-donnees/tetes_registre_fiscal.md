@@ -32,3 +32,15 @@
   - etablissement_id → etablissements (id)
 - Contraintes : aucune
 - Déclencheurs : aucun
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'tetes_registre_fiscal' where not exists (select 1 from pg_constraint c where c.conrelid = 'tetes_registre_fiscal'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
+-- Chaînes
+-- tetes_registre_fiscal : la tête de chaque chaîne est son dernier maillon, dans son établissement
+select t.id from tetes_registre_fiscal t cross join lateral jsonb_each(coalesce(t.chaines::jsonb, '{}'::jsonb)) as c(key, value) where (c.value ->> 'sequence')::bigint > 0 and not exists (select 1 from enregistrements_fiscaux e where e.etablissement_id = t.etablissement_id and e.chaine = c.key and e.sequence = (c.value ->> 'sequence')::bigint and e.signature = c.value ->> 'signature');
+```

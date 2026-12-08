@@ -38,3 +38,16 @@
   - `lignes_recu_paiement_ajout_seul_delete`
   - `lignes_recu_paiement_ajout_seul_truncate`
   - `lignes_recu_paiement_ajout_seul_update`
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'lignes_recu_paiement' where not exists (select 1 from pg_constraint c where c.conrelid = 'lignes_recu_paiement'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from lignes_recu_paiement t join recus_paiement r on r.id = t.recu_paiement_id where r.etablissement_id <> t.etablissement_id;
+-- Référence entre lignes
+select t.id from lignes_recu_paiement t join factures r on r.id = t.facture_id where r.etablissement_id <> t.etablissement_id;
+```

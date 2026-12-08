@@ -44,3 +44,22 @@
 - Contraintes : 
   - `propositions_ecriture_confiance` : `confiance BETWEEN 0 AND 10000`
 - Déclencheurs : aucun
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'propositions_ecriture' where not exists (select 1 from pg_constraint c where c.conrelid = 'propositions_ecriture'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from propositions_ecriture t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from propositions_ecriture t join pieces_dossier r on r.id = t.piece_dossier_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from propositions_ecriture t join journaux_dossier r on r.id = t.journal_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from propositions_ecriture t join tiers_dossier r on r.id = t.tiers_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from propositions_ecriture t join ecritures r on r.id = t.ecriture_id where r.societe_id <> t.societe_id;
+```

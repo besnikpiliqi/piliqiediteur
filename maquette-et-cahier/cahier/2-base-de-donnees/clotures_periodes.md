@@ -55,3 +55,16 @@
   - `clotures_periodes_signee`
 - clotures_periodes_signee : la clôture est signée dans enregistrements_fiscaux, comme clotures_caisse_signee.
 - À la fermeture définitive d'un établissement et à la résiliation de la société, les clôtures finales s'écrivent sans attendre la fin de la période.
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'clotures_periodes' where not exists (select 1 from pg_constraint c where c.conrelid = 'clotures_periodes'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from clotures_periodes t join clotures_caisse r on r.id = t.premiere_cloture_id where r.etablissement_id <> t.etablissement_id;
+-- Référence entre lignes
+select t.id from clotures_periodes t join clotures_caisse r on r.id = t.derniere_cloture_id where r.etablissement_id <> t.etablissement_id;
+```

@@ -36,3 +36,14 @@
 - Déclencheurs : aucun
 - user_id est une clé composée vers un compte de la société : le serveur n'y écrit que le compte de la session, de la société, et la base refuse le compte d'une autre société. Si le module 14 fait écrire ici les jetons des gestes sur les charges au nom d'un compte du cabinet lié (partie 3, « Revue des tables »), il déclare la clé simple avec sa raison et son déclencheur, comme journal_audit, et le contrôle « Compte cité » de cette table admet alors le cabinet lié.
 - Un jeton déjà traité ne rend son résultat qu'après les mêmes contrôles de portée et d'autorisation qu'une demande neuve (`paiements-et-avoirs.md`).
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'actions_traitees_de_la_societe' where not exists (select 1 from pg_constraint c where c.conrelid = 'actions_traitees_de_la_societe'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Compte cité
+select t.id from actions_traitees_de_la_societe t join users u on u.id = t.user_id where u.societe_id <> t.societe_id;
+```

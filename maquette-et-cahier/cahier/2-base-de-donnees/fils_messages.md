@@ -38,3 +38,16 @@
 - Déclencheurs : 
   - `fils_messages_ouvert_par_le_cabinet_ou_le_client_lie`
 - fils_messages_ouvert_par_le_cabinet_ou_le_client_lie : refuse un compte (ouvert_par) qui n'est ni du cabinet (societe_id) ni de la société cliente du dossier, que désigne son lien (liens_cabinet).
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'fils_messages' where not exists (select 1 from pg_constraint c where c.conrelid = 'fils_messages'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from fils_messages t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
+-- Compte cité
+select t.id from fils_messages t join users u on u.id = t.ouvert_par where u.societe_id <> t.societe_id and not exists (select 1 from liens_cabinet l where l.cabinet_id = t.societe_id and l.societe_id = u.societe_id);
+```

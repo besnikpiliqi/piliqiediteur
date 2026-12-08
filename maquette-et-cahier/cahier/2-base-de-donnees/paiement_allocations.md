@@ -35,3 +35,16 @@
   - `paiement_allocations_ajout_seul_delete`
   - `paiement_allocations_ajout_seul_truncate`
   - `paiement_allocations_ajout_seul_update`
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'paiement_allocations' where not exists (select 1 from pg_constraint c where c.conrelid = 'paiement_allocations'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from paiement_allocations t join paiements r on r.id = t.paiement_id where r.etablissement_id <> t.etablissement_id;
+-- Référence entre lignes
+select t.id from paiement_allocations t join factures r on r.id = t.facture_id where r.etablissement_id <> t.etablissement_id;
+```

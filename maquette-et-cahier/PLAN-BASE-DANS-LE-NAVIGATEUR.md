@@ -110,7 +110,7 @@ Tous les nouveaux fichiers sont dans `maquette/demo/`, sauf mention contraire. L
    - le niveau (« - Niveau : X · portée `Y` ») ;
    - les colonnes du tableau « | Colonne | Type | Nul | Défaut | Rôle | » ;
    - les listes « - Unicités : », « - Clés étrangères : », « - Contraintes : », « - Déclencheurs : » (« aucune » ou « aucun » quand elles sont vides).
-3. Écarte toute la partie 18 (`0-tables-supprimees.md`) et toute la partie 17, sauf `password_reset_tokens`. Lit la liste des noms polymorphes dans `0-controle-verifier-isolation.md`.
+3. Écarte toute la partie 18 (`0-tables-supprimees.md`) et toute la partie 17, sauf `password_reset_tokens`. Lit la liste des noms polymorphes dans `0-controle-verifier-isolation.md`. Contrôle la section « ## Contrôle de la nuit » qui finit le fichier de chaque table (phrase d'introduction, puis un bloc SQL qui a au moins une requête) sans la mettre dans le schéma ni dans sa version, exige cette section pour toute table d'une société, d'un établissement, d'un lien ou du cabinet, et refuse toute section « ### `table` » restée sous « Contrôles par table » du fichier commun.
 4. Écrit `base/schema.js` : `const SCHEMA = Object.freeze({ version: '<sha256 du texte des descriptions des tables lues, chacune sous « ### `nom` », et de la liste des noms polymorphes>', tables: { … } })`, les tables dans l'ordre alphabétique, les clés de chaque objet dans un ordre fixe, une table par bloc, pour que chaque changement se lise dans le diff de git.
 
 Forme d'une table dans `SCHEMA.tables` :

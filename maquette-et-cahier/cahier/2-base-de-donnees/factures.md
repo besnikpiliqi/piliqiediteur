@@ -84,3 +84,31 @@
   - `garde_documents_emis_factures`
   - `garde_vente_factures`
 - garde_vente_factures refuse une vente au nom du propriétaire, d'un compte d'un cabinet ou d'un expert-comptable déclaré ; le propriétaire qui vend est à revoir après l'étude des types d'activité.
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'factures' where not exists (select 1 from pg_constraint c where c.conrelid = 'factures'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
+-- Compte cité
+select t.id from factures t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.cree_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
+-- Compte cité : un membre l'est de cet établissement
+select t.id from factures t join affectations a on a.user_id = t.cree_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
+-- Référence entre lignes
+select t.id from factures t join factures r on r.id = t.facture_rectifiee_id where r.etablissement_id <> t.etablissement_id;
+-- Référence entre lignes
+select t.id from factures t join clients r on r.id = t.client_id where r.etablissement_id <> t.etablissement_id;
+-- Référence entre lignes
+select t.id from factures t join devis r on r.id = t.devis_id where r.etablissement_id <> t.etablissement_id;
+-- Référence entre lignes
+select t.id from factures t join consultations_vies r on r.id = t.consultation_vies_id where r.etablissement_id <> t.etablissement_id;
+-- Référence entre lignes
+select t.id from factures t join clotures_caisse r on r.id = t.cloture_caisse_id where r.etablissement_id <> t.etablissement_id;
+-- Établissement dans la société de la ligne
+select t.id from factures t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
+-- Ventes et encaissements
+-- factures émises (ticket ou facture)
+select t.id from factures t join etablissements m on m.id = t.etablissement_id left join users u on u.id = t.cree_par where t.numero is not null and (u.id is null or not (u.societe_id = m.societe_id and ((u.role_societe = 'membre' and (exists (select 1 from affectations a where a.user_id = u.id and a.role is not null and a.etablissement_id = m.id) or exists (select 1 from identifiants i where i.user_id = u.id and i.etablissement_id = m.id))) or (u.role_societe = 'administrateur' and exists (select 1 from affectations a where a.user_id = u.id and a.role is null and (a.etablissement_id is null or a.etablissement_id = m.id))))));
+```

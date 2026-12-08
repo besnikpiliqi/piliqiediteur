@@ -27,3 +27,13 @@
   - transmission_pdp_id → transmissions_pdp (id) ; en cascade
 - Contraintes : aucune
 - Déclencheurs : aucun
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Tables dérivées et racine
+-- evenements_transmission_pdp : sa transmission porte l'établissement
+select v.id from evenements_transmission_pdp v left join transmissions_pdp t on t.id = v.transmission_pdp_id where t.id is null;
+```

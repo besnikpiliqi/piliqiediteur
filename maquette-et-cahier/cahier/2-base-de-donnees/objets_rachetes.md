@@ -50,3 +50,14 @@
 - objets_rachetes_parts_egales_au_prix : la somme des parts égale le prix du rachat au centime près (S24).
 - objets_rachetes_imei_unique_en_stock : un IMEI est unique parmi les objets encore en stock de l'établissement ; le message ne cite jamais une ligne d'un autre établissement (S152).
 - Le produit né de l'objet le vise par produits.objet_rachete_id, unique ; la ligne de la facture du livre, par lignes_achat.objet_rachete_id, unique.
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'objets_rachetes' where not exists (select 1 from pg_constraint c where c.conrelid = 'objets_rachetes'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from objets_rachetes t join rachats r on r.id = t.rachat_id where r.etablissement_id <> t.etablissement_id;
+```

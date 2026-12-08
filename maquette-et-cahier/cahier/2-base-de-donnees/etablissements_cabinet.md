@@ -31,3 +31,16 @@
   - `liens_cabinet_tous_les_etablissements_ou_une_selection_etablissements`
   - `etablissements_cabinet_d_un_lien_actif`
 - Gardée : elle choisit de quels établissements les pièces entrent sous les huit cases quand le lien n'ouvre pas tous les établissements ; elle n'ouvre plus aucun écran.
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'etablissements_cabinet' where not exists (select 1 from pg_constraint c where c.conrelid = 'etablissements_cabinet'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.lien_id, t.etablissement_id from etablissements_cabinet t join liens_cabinet r on r.id = t.lien_id where r.societe_id <> t.societe_id;
+-- Établissement dans la société de la ligne
+select t.lien_id, t.etablissement_id from etablissements_cabinet t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
+```

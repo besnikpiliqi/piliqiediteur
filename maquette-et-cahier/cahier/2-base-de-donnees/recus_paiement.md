@@ -41,3 +41,20 @@
   - `recus_paiement_ajout_seul_delete`
   - `recus_paiement_ajout_seul_truncate`
   - `recus_paiement_ajout_seul_update`
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'recus_paiement' where not exists (select 1 from pg_constraint c where c.conrelid = 'recus_paiement'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
+-- Compte cité
+select t.id from recus_paiement t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.cree_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
+-- Compte cité : un membre l'est de cet établissement
+select t.id from recus_paiement t join affectations a on a.user_id = t.cree_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
+-- Référence entre lignes
+select t.id from recus_paiement t join clients r on r.id = t.client_id where r.etablissement_id <> t.etablissement_id;
+-- Établissement dans la société de la ligne
+select t.id from recus_paiement t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
+```

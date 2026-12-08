@@ -39,3 +39,14 @@
   - (societe_id, dossier_id) → dossiers_cabinet (societe_id, id)
 - Contraintes : aucune
 - Déclencheurs : aucun
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'beneficiaires_effectifs' where not exists (select 1 from pg_constraint c where c.conrelid = 'beneficiaires_effectifs'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from beneficiaires_effectifs t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
+```

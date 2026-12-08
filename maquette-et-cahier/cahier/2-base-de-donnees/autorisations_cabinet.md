@@ -29,3 +29,14 @@
 - Contraintes : aucune
 - Déclencheurs : aucun
 - Toutes cochées par défaut sauf le téléchargement par période (S70) ; le propriétaire seul les règle (S129).
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'autorisations_cabinet' where not exists (select 1 from pg_constraint c where c.conrelid = 'autorisations_cabinet'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.lien_id, t.autorisation from autorisations_cabinet t join liens_cabinet r on r.id = t.lien_id where r.societe_id <> t.societe_id;
+```

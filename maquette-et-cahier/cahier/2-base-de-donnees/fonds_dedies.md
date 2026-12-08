@@ -36,3 +36,16 @@
   - (societe_id, exercice_id) → exercices_dossier (societe_id, id)
 - Contraintes : aucune
 - Déclencheurs : aucun
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'fonds_dedies' where not exists (select 1 from pg_constraint c where c.conrelid = 'fonds_dedies'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from fonds_dedies t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from fonds_dedies t join exercices_dossier r on r.id = t.exercice_id where r.societe_id <> t.societe_id;
+```

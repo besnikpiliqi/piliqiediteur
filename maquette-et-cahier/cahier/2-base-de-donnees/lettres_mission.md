@@ -50,3 +50,20 @@
   - `lettres_mission_signee_figee`
   - `lettres_mission_signataire_du_client_lie`
 - lettres_mission_signataire_du_client_lie : refuse un signataire du client (signee_client_par) qui n'est pas un compte de la société cliente du dossier, que désigne son lien (liens_cabinet).
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'lettres_mission' where not exists (select 1 from pg_constraint c where c.conrelid = 'lettres_mission'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from lettres_mission t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
+-- Compte cité
+select t.id from lettres_mission t join users r on r.id = t.signee_cabinet_par where r.societe_id <> t.societe_id;
+-- Compte cité
+select t.id from lettres_mission t join users u on u.id = t.signee_client_par where u.societe_id <> t.societe_id and not exists (select 1 from liens_cabinet l where l.cabinet_id = t.societe_id and l.societe_id = u.societe_id);
+-- Référence entre lignes
+select t.id from lettres_mission t join lettres_mission r on r.id = t.remplacee_par_id where r.societe_id <> t.societe_id;
+```

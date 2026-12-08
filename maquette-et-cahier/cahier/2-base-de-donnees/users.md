@@ -76,3 +76,18 @@
 - Un membre_cabinet n'a d'affectations, sans rôle, que dans les établissements de son cabinet, avec les autorisations d'établissement que le propriétaire du cabinet lui coche, jamais précochées ; il n'a aucune autorisation de société et n'ouvre jamais son compte avec son identifiant (`cabinets.md`, « Équipe du cabinet »).
 - La double authentification d'un compte est dans doubles_authentifications, obligatoire pour tout compte d'un cabinet (module 2).
 - numero_des_sessions est le seul moyen de fermer les sessions d'un compte (`comptes-et-equipe.md`, « Suspension et retrait » et « Accès perdu ») : PILIQI le garde dans la session à la connexion et le compare à celui du compte à chaque requête, comme la maquette à chaque appel (`base/session.js`) ; une session dont le numéro n'est plus celui du compte est fermée, et la suspension, le retrait et l'accès redonné effacent aussi remember_token. users_sessions_fermees_sans_retour garantit en base qu'aucune de ces écritures n'oublie de l'augmenter et qu'il ne redescend jamais.
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'users' where not exists (select 1 from pg_constraint c where c.conrelid = 'users'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Compte cité
+select t.id from users t join users u on u.id = t.cree_par where u.societe_id <> t.societe_id;
+-- Compte cité
+select t.id from users t join users u on u.id = t.acces_redonne_par where u.societe_id <> t.societe_id;
+-- Compte cité
+select t.id from users t join users u on u.id = t.statut_change_par where u.societe_id <> t.societe_id;
+```

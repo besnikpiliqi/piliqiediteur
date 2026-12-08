@@ -65,3 +65,21 @@
 - Le régime de la marge (S10) est à revoir après l'étude des points de loi ; produits_seulement_avec_des_articles, après l'étude des types d'activité.
 - produits_reference_d_objet_reservee : la forme de référence d'un objet d'occasion est refusée à la saisie manuelle (S51).
 - dernier_mouvement_stock_id est une référence polymorphe contrôlée par « Références polymorphes » (mouvements_stock du même établissement).
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'produits' where not exists (select 1 from pg_constraint c where c.conrelid = 'produits'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
+-- Établissement dans la société de la ligne
+select t.id from produits t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from produits t join fournisseurs r on r.id = t.fournisseur_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from produits t join objets_rachetes r on r.id = t.objet_rachete_id where r.etablissement_id <> t.etablissement_id;
+-- Références polymorphes
+-- produits.dernier_mouvement_stock_id
+select t.id from produits t left join mouvements_stock m on m.id = t.dernier_mouvement_stock_id where t.dernier_mouvement_stock_id is not null and m.etablissement_id is distinct from t.etablissement_id;
+```

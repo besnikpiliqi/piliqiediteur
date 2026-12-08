@@ -41,3 +41,22 @@
   - (societe_id, question_id) → questions_dossier (societe_id, id)
 - Contraintes : aucune
 - Déclencheurs : aucun
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'points_en_suspens' where not exists (select 1 from pg_constraint c where c.conrelid = 'points_en_suspens'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from points_en_suspens t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from points_en_suspens t join exercices_dossier r on r.id = t.exercice_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from points_en_suspens t join revisions_cycle r on r.id = t.revision_cycle_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from points_en_suspens t join exercices_dossier r on r.id = t.reporte_vers_exercice_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from points_en_suspens t join questions_dossier r on r.id = t.question_id where r.societe_id <> t.societe_id;
+```

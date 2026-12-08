@@ -41,3 +41,16 @@
 - Déclencheurs : 
   - `valeurs_declaration_d_une_declaration_en_preparation`
 - Seules les lignes de la CA3 déposée s'arrondissent à l'euro, une fois, au dépôt (S16).
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'valeurs_declaration' where not exists (select 1 from pg_constraint c where c.conrelid = 'valeurs_declaration'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from valeurs_declaration t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from valeurs_declaration t join declarations_fiscales r on r.id = t.declaration_id where r.societe_id <> t.societe_id;
+```

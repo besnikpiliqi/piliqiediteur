@@ -42,3 +42,14 @@
 - Déclencheurs : 
   - `connexions_pdp_par_le_proprietaire`
 - connexions_pdp_par_le_proprietaire : accorde_par est le propriétaire de la société.
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'connexions_pdp' where not exists (select 1 from pg_constraint c where c.conrelid = 'connexions_pdp'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Compte cité
+select t.id from connexions_pdp t join users r on r.id = t.accorde_par where r.societe_id <> t.societe_id;
+```

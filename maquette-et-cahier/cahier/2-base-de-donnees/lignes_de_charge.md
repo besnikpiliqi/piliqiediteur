@@ -40,3 +40,14 @@
 - Déclencheurs : 
   - `charges_coherente_lignes`
   - `lignes_de_charge_d_une_charge_validee`
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'lignes_de_charge' where not exists (select 1 from pg_constraint c where c.conrelid = 'lignes_de_charge'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from lignes_de_charge t join charges r on r.id = t.charge_id where r.societe_id <> t.societe_id;
+```

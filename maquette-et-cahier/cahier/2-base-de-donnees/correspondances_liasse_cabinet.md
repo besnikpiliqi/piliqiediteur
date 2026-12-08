@@ -41,3 +41,14 @@
   - `correspondances_liasse_cabinet_ajout_seul_delete`
   - `correspondances_liasse_cabinet_ajout_seul_truncate`
   - `correspondances_liasse_cabinet_ajout_seul_update`
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'correspondances_liasse_cabinet' where not exists (select 1 from pg_constraint c where c.conrelid = 'correspondances_liasse_cabinet'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Compte cité
+select t.id from correspondances_liasse_cabinet t join users r on r.id = t.adaptee_par where r.societe_id <> t.societe_id;
+```

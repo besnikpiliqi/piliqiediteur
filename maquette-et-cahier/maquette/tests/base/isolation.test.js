@@ -28,6 +28,10 @@
       cahier/2 (app:verifier-isolation) excepte exactement celles-là. L'épreuve de chaque clé en service, ligne d'une
       autre société contre la base, est dans cles-de-la-societe.test.js.
 
+   6. Le contrôle de nuit de chaque table est dans la section « ## Contrôle de la nuit » du fichier de sa table : toute
+      table d'une société, d'un établissement, d'un lien ou du cabinet l'a, son bloc SQL a au moins une requête, elle
+      n'entre pas dans la version du schéma, et plus aucune section « ### `table` » ne reste dans le fichier commun.
+
    Les positions du lien d'un cabinet avec ses clients (module 13) n'existent pas encore : leurs cas arrivent avec leur
    module. */
 'use strict';
@@ -717,6 +721,76 @@ test('cahier/2 : une clé vers une table d\'une société sans sa société, ver
   assert.match(erreurs.entete_migration, /^identifiants\.md, ligne 6 : la migration existante est le chemin d'un fichier de `database\/migrations\/`$/u);
   assert.match(erreurs.entete_etat, /^identifiants\.md, ligne 7 : « État » est « existe » dans l'index$/u);
   assert.match(erreurs.index_etat, /^partie-01-socle\.md, ligne \d+ : identifiants : la partie, le niveau et l'état de ce tableau sont ceux de l'index/u);
+});
+
+test('cahier/2 : le contrôle de nuit de chaque table est dans le fichier de sa table ; une section de table restée dans le fichier commun, un bloc sans requête, ou une table contrôlée sans sa section arrête la génération', () => {
+  const programme = [
+    ...PROGRAMME_DU_DOSSIER,
+    'COMMUN = "0-controle-verifier-isolation.md"',
+    'SECTION = "\\n## Contrôle de la nuit\\n"',
+    'def retouche(fichier, transforme):',
+    '    copie = dict(fichiers)',
+    '    copie[fichier] = transforme(fichiers[fichier])',
+    '    return copie',
+    'def essai(fichier, transforme):',
+    '    try:',
+    '        generer_schema.lire(retouche(fichier, transforme))',
+    '        return None',
+    '    except generer_schema.ErreurDeLecture as erreur:',
+    '        return str(erreur)',
+    'def sans_section(t):',
+    '    assert SECTION in t',
+    '    return t[:t.index(SECTION)]',
+    'def sans_requete(t):',
+    '    avant, apres = t.split("\\n```sql\\n")',
+    '    return avant + "\\n```sql\\n" + "\\n".join(l for l in apres.split("\\n") if not l.startswith("select "))',
+    'def sans_phrase(t):',
+    '    phrase = "Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.\\n\\n"',
+    '    assert phrase in t',
+    '    return t.replace(phrase, "")',
+    'def requete_changee(t):',
+    '    assert t.count("select ") >= 1',
+    '    return t.replace("select ", "select  ", 1)',
+    'def ancien_regroupement(t):',
+    '    avant = "\\n## Tables dérivées et racine"',
+    '    assert avant in t',
+    '    return t.replace(avant, "\\n### `periodes_activite`\\n\\n```sql\\n-- Clé de sa portée\\nselect 1;\\n```\\n" + avant)',
+    'niveaux = {"societe": "regimes_tva_societe", "etablissement": "periodes_activite", "lien": "liens_cabinet", "lien_etablissement": "suivis_pieces_cabinet", "cabinet": "cabinets"}',
+    'version = generer_schema.lire(fichiers)["version"]',
+    'resultats = {',
+    '    "telle_quelle": essai("periodes_activite.md", lambda t: t),',
+    '    "ancien_regroupement": essai(COMMUN, ancien_regroupement),',
+    '    "titre_commun_absent": essai(COMMUN, lambda t: t.replace("\\n## Contrôles par table\\n", "\\n## Contrôles\\n")),',
+    '    "sans_requete": essai("periodes_activite.md", sans_requete),',
+    '    "sans_bloc": essai("periodes_activite.md", lambda t: sans_section(t) + SECTION + "\\n" + "Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.\\n"),',
+    '    "bloc_non_ferme": essai("periodes_activite.md", lambda t: t.rstrip("\\n").removesuffix("```")),',
+    '    "sans_phrase": essai("periodes_activite.md", sans_phrase),',
+    '    "section_en_double": essai("periodes_activite.md", lambda t: t + SECTION + "\\nautre\\n"),',
+    '    "texte_apres_le_bloc": essai("periodes_activite.md", lambda t: t + "\\n- une note\\n"),',
+    '    "section_d_une_derivee": essai("notifications.md", sans_requete),',
+    '    "version_inchangee": generer_schema.lire(retouche("periodes_activite.md", requete_changee))["version"] == version,',
+    '}',
+    'for niveau, table in niveaux.items():',
+    '    resultats["sans_section_" + niveau] = essai(table + ".md", sans_section)',
+    '    resultats["niveau_" + niveau] = [t.niveau for t in generer_schema.lire(fichiers)["tables"] if t.nom == table][0]',
+    'print(json.dumps(resultats, ensure_ascii=False))',
+  ].join('\n');
+  const env = { ...process.env, PYTHONDONTWRITEBYTECODE: '1', PATH: path.dirname(process.execPath) + path.delimiter + (process.env.PATH || '') };
+  const resultats = JSON.parse(execFileSync('python3', ['-B', '-c', programme], { encoding: 'utf8', env, maxBuffer: 64 * 1024 * 1024 }));
+  assert.equal(resultats.telle_quelle, null);
+  assert.match(resultats.ancien_regroupement, /^0-controle-verifier-isolation\.md, ligne \d+ : « ### `periodes_activite` » sous « ## Contrôles par table » : les contrôles d'une table sont dans « ## Contrôle de la nuit » du fichier de sa table$/u);
+  assert.match(resultats.titre_commun_absent, /^0-controle-verifier-isolation\.md, ligne 1 : « ## Contrôles par table » est écrit une fois$/u);
+  assert.match(resultats.sans_requete, /^periodes_activite\.md, ligne \d+ : periodes_activite : le bloc SQL de « ## Contrôle de la nuit » n'a aucune requête/u);
+  assert.match(resultats.sans_bloc, /^periodes_activite\.md, ligne \d+ : periodes_activite : « ## Contrôle de la nuit » est suivi d'une ligne vide, de la phrase .*, d'une ligne vide, puis du bloc SQL$/u);
+  assert.match(resultats.bloc_non_ferme, /^periodes_activite\.md, ligne \d+ : periodes_activite : « ## Contrôle de la nuit » est un bloc SQL/u);
+  assert.match(resultats.sans_phrase, /^periodes_activite\.md, ligne \d+ : periodes_activite : « ## Contrôle de la nuit » est suivi d'une ligne vide, de la phrase/u);
+  assert.match(resultats.section_en_double, /^periodes_activite\.md, ligne \d+ : « ## Contrôle de la nuit » est écrit une fois dans periodes_activite\.md$/u);
+  assert.match(resultats.texte_apres_le_bloc, /^periodes_activite\.md, ligne \d+ : periodes_activite : « ## Contrôle de la nuit » est un bloc SQL/u);
+  assert.match(resultats.section_d_une_derivee, /^notifications\.md, ligne \d+ : notifications : le bloc SQL de « ## Contrôle de la nuit » n'a aucune requête/u);
+  assert.equal(resultats.version_inchangee, true, 'le texte de la section n\'entre pas dans la version du schéma');
+  assert.deepEqual(['societe', 'etablissement', 'lien', 'lien_etablissement', 'cabinet'].map((niveau) => resultats[`niveau_${niveau}`]), ['societe', 'etablissement', 'lien', 'lien_etablissement', 'cabinet']);
+  ['societe', 'etablissement', 'lien', 'lien_etablissement', 'cabinet'].forEach((niveau) => assert.match(resultats[`sans_section_${niveau}`],
+    /^[a-z_]+\.md, ligne 1 : [a-z_]+, table d'un niveau contrôlé chaque nuit, n'a pas de section « ## Contrôle de la nuit » ; l'écrire à la fin de [a-z_]+\.md$/u, niveau));
 });
 
 test('aucune valeur json, écrite par un geste ou par les données fictives, ne porte un uuid sous une clé non déclarée', async () => {

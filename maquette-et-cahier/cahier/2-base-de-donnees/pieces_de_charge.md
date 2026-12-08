@@ -49,3 +49,16 @@
   - `pieces_de_charge_effacees_avant_la_validation`
   - `pieces_de_charge_jamais_modifiees`
 - S26 : garder l'original tel qu'il est reçu est à revoir après l'étude des points de loi.
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'pieces_de_charge' where not exists (select 1 from pg_constraint c where c.conrelid = 'pieces_de_charge'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Compte cité
+select t.id from pieces_de_charge t join users u on u.id = t.ajoutee_par where u.societe_id <> t.societe_id and not exists (select 1 from liens_cabinet l where l.societe_id = t.societe_id and l.cabinet_id = u.societe_id);
+-- Référence entre lignes
+select t.id from pieces_de_charge t join charges r on r.id = t.charge_id where r.societe_id <> t.societe_id;
+```

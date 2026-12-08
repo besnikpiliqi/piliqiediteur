@@ -44,3 +44,12 @@
 - Déclencheurs : aucun
 - Le retour de la plateforme se rattache d'abord par reference_depot (uuid tiré au hasard, sans signification), puis l'identifiant externe se cherche dans l'établissement trouvé.
 - transmissible_type et transmissible_id désignent une facture, un avoir ou une clôture journalière du même établissement ; « Références polymorphes » le vérifie.
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'transmissions_pdp' where not exists (select 1 from pg_constraint c where c.conrelid = 'transmissions_pdp'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
+```

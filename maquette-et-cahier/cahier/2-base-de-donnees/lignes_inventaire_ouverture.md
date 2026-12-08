@@ -44,3 +44,16 @@
   - `lignes_inventaire_ouverture_regime_connu` : `regime_tva IN ('normal', 'marge')`
   - `lignes_inventaire_ouverture_objet_d_occasion` : `regime_tva = 'normal' OR (quantite = 1 AND numero_ancien_livre IS NOT NULL)`
 - Déclencheurs : aucun
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'lignes_inventaire_ouverture' where not exists (select 1 from pg_constraint c where c.conrelid = 'lignes_inventaire_ouverture'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from lignes_inventaire_ouverture t join inventaires_ouverture r on r.id = t.inventaire_ouverture_id where r.etablissement_id <> t.etablissement_id;
+-- Référence entre lignes
+select t.id from lignes_inventaire_ouverture t join produits r on r.id = t.produit_id where r.etablissement_id <> t.etablissement_id;
+```

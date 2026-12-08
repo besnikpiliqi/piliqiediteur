@@ -55,3 +55,18 @@
 - Déclencheurs : 
   - `garde_documents_emis_lignes_facture`
 - Le calcul de la marge (S10 : taux du territoire, base sans les frais de remise en état, marge négative non compensée) est à revoir après l'étude des points de loi.
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'lignes_facture' where not exists (select 1 from pg_constraint c where c.conrelid = 'lignes_facture'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from lignes_facture t join factures r on r.id = t.facture_id where r.etablissement_id <> t.etablissement_id;
+-- Référence entre lignes
+select t.id from lignes_facture t join produits r on r.id = t.produit_id where r.etablissement_id <> t.etablissement_id;
+-- Référence entre lignes
+select t.id from lignes_facture t join services r on r.id = t.service_id where r.etablissement_id <> t.etablissement_id;
+```

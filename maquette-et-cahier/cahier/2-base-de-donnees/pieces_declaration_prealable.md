@@ -48,3 +48,16 @@
   - `pieces_declaration_prealable_sans_suppression_truncate`
   - `pieces_declaration_prealable_jamais_modifiees`
 - S26 : garder l'original tel qu'il est reçu est à revoir après l'étude des points de loi.
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'pieces_declaration_prealable' where not exists (select 1 from pg_constraint c where c.conrelid = 'pieces_declaration_prealable'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from pieces_declaration_prealable t join declarations_prealables r on r.id = t.declaration_id where r.societe_id <> t.societe_id;
+-- Compte cité
+select t.id from pieces_declaration_prealable t join users r on r.id = t.deposee_par where r.societe_id <> t.societe_id;
+```

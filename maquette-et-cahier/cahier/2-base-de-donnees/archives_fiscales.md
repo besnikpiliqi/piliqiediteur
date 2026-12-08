@@ -42,3 +42,14 @@
   - `archives_fiscales_ajout_seul_delete`
   - `archives_fiscales_ajout_seul_truncate`
   - `archives_fiscales_ajout_seul_update`
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'archives_fiscales' where not exists (select 1 from pg_constraint c where c.conrelid = 'archives_fiscales'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from archives_fiscales t join clotures_periodes r on r.id = t.cloture_periode_id where r.etablissement_id <> t.etablissement_id;
+```

@@ -770,7 +770,7 @@ Chacun est écrit en L03 et couvre chaque table qu'un lot ajoute sans rien écri
 ### `tests/Feature/Tenancy/VerifierIsolationTest` · `test_chaque_defaut_plante_est_trouve_et_nomme`
 
 - **Lot** : L03 ; chaque lot qui crée une table ajoute au fournisseur de données un défaut planté par contrôle de sa
-  table (« Contrôles par table » de `cahier/2-base-de-donnees/0-controle-verifier-isolation.md`).
+  table (la section « ## Contrôle de la nuit » du fichier de la table dans `cahier/2-base-de-donnees/` ; les contrôles communs sont dans `0-controle-verifier-isolation.md`).
 - **Groupe** : aucun.
 - **Règles protégées** :
   - `CLAUDE.md` · 2. À chaque modification, vérifier l'isolation des sociétés

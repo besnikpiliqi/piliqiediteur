@@ -46,3 +46,16 @@
 - Contraintes : 
   - `imports_ecritures_taille_au_moins_0` : `taille >= 0`
 - Déclencheurs : aucun
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'imports_ecritures' where not exists (select 1 from pg_constraint c where c.conrelid = 'imports_ecritures'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from imports_ecritures t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
+-- Compte cité
+select t.id from imports_ecritures t join users r on r.id = t.importe_par where r.societe_id <> t.societe_id;
+```

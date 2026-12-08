@@ -43,3 +43,22 @@
   - (societe_id, extourne_ecriture_id) → ecritures (societe_id, id)
 - Contraintes : aucune
 - Déclencheurs : aucun
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'travaux_inventaire' where not exists (select 1 from pg_constraint c where c.conrelid = 'travaux_inventaire'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from travaux_inventaire t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from travaux_inventaire t join exercices_dossier r on r.id = t.exercice_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from travaux_inventaire t join pieces_dossier r on r.id = t.piece_dossier_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from travaux_inventaire t join ecritures r on r.id = t.ecriture_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from travaux_inventaire t join ecritures r on r.id = t.extourne_ecriture_id where r.societe_id <> t.societe_id;
+```

@@ -34,3 +34,12 @@
 - Déclencheurs : aucun
 - Une suite par établissement, par type de document et par période ; le livre de police y prend la suite de ses numéros d'ordre (type livre_de_police).
 - sequences_documents_unique porte le nom que lui donne le schéma réel : le nom de Laravel dépasserait les 63 octets d'un nom de PostgreSQL.
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'sequences_documents' where not exists (select 1 from pg_constraint c where c.conrelid = 'sequences_documents'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
+```

@@ -41,3 +41,18 @@
 - Contraintes : 
   - `rapprochements_bancaires_ecart` : `ecart = solde_releve - solde_comptable`
 - Déclencheurs : aucun
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'rapprochements_bancaires' where not exists (select 1 from pg_constraint c where c.conrelid = 'rapprochements_bancaires'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from rapprochements_bancaires t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
+-- Compte cité
+select t.id from rapprochements_bancaires t join users r on r.id = t.etabli_par where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from rapprochements_bancaires t join comptes_bancaires_dossier r on r.id = t.compte_bancaire_dossier_id where r.societe_id <> t.societe_id;
+```

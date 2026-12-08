@@ -49,3 +49,20 @@
   - `lignes_ecriture_un_sens` : `debit >= 0 AND credit >= 0 AND (debit = 0 OR credit = 0)`
 - Déclencheurs : 
   - `lignes_ecriture_d_une_ecriture_en_brouillard`
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'lignes_ecriture' where not exists (select 1 from pg_constraint c where c.conrelid = 'lignes_ecriture'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from lignes_ecriture t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from lignes_ecriture t join ecritures r on r.id = t.ecriture_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from lignes_ecriture t join comptes_dossier r on r.id = t.compte_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from lignes_ecriture t join tiers_dossier r on r.id = t.tiers_id where r.societe_id <> t.societe_id;
+```

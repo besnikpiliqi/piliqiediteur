@@ -43,3 +43,20 @@
   - (societe_id, compte_id) → comptes_dossier (societe_id, id)
 - Contraintes : aucune
 - Déclencheurs : aucun
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'lettrages' where not exists (select 1 from pg_constraint c where c.conrelid = 'lettrages'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from lettrages t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
+-- Compte cité
+select t.id from lettrages t join users r on r.id = t.lettre_par where r.societe_id <> t.societe_id;
+-- Compte cité
+select t.id from lettrages t join users r on r.id = t.delettre_par where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from lettrages t join comptes_dossier r on r.id = t.compte_id where r.societe_id <> t.societe_id;
+```

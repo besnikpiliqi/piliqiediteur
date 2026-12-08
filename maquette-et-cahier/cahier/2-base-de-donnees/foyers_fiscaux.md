@@ -42,3 +42,20 @@
   - `foyers_fiscaux_pont_entier` : `dirigeant_id IS NULL OR (client_societe_id IS NOT NULL AND lien_id IS NOT NULL)`
 - Déclencheurs : 
   - `foyers_fiscaux_d_un_dossier_foyer`
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'foyers_fiscaux' where not exists (select 1 from pg_constraint c where c.conrelid = 'foyers_fiscaux'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from foyers_fiscaux t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from foyers_fiscaux t join liens_cabinet r on r.id = t.lien_id where r.societe_id <> t.client_societe_id;
+-- Référence entre lignes
+select t.id from foyers_fiscaux t join liens_cabinet r on r.id = t.lien_id where r.cabinet_id <> t.societe_id;
+-- Compte cité
+select t.id from foyers_fiscaux t join users r on r.id = t.dirigeant_id where r.societe_id <> t.client_societe_id;
+```

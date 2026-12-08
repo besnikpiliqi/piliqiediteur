@@ -47,3 +47,25 @@
   - `demandes_documents_statut_connu` : `statut IN ('demandee', 'recue', 'traitee')`
   - `demandes_documents_recue_avec_sa_piece` : `(statut = 'demandee') = (piece_deposee_id IS NULL)`
 - Déclencheurs : aucun
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'demandes_documents' where not exists (select 1 from pg_constraint c where c.conrelid = 'demandes_documents'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from demandes_documents t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
+-- Compte cité
+select t.id from demandes_documents t join users r on r.id = t.demandee_par where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from demandes_documents t join liens_cabinet r on r.id = t.lien_id where r.societe_id <> t.client_societe_id;
+-- Référence entre lignes
+select t.id from demandes_documents t join liens_cabinet r on r.id = t.lien_id where r.cabinet_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from demandes_documents t join pieces_deposees r on r.id = t.piece_deposee_id where r.societe_id <> t.client_societe_id;
+-- Références polymorphes
+-- demandes_documents.cible : une ligne du même dossier du cabinet
+select t.id from demandes_documents t where not exists (select 1 from operations_bancaires_dossier r where t.cible_type = 'operation_bancaire' and r.id = t.cible_id and r.societe_id = t.societe_id and r.dossier_id = t.dossier_id union all select 1 from pieces_dossier r where t.cible_type = 'piece_manquante' and r.id = t.cible_id and r.societe_id = t.societe_id and r.dossier_id = t.dossier_id union all select 1 from points_en_suspens r where t.cible_type = 'question_revision' and r.id = t.cible_id and r.societe_id = t.societe_id and r.dossier_id = t.dossier_id union all select 1 from ecritures r where t.cible_type = 'ecriture' and r.id = t.cible_id and r.societe_id = t.societe_id and r.dossier_id = t.dossier_id);
+```

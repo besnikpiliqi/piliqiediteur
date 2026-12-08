@@ -34,3 +34,14 @@
   - `preferences_tableau_de_bord_reglages_objet` : `jsonb_typeof(reglages) = 'object'`
   - `preferences_tableau_de_bord_ecran_connu` : `ecran IN ('societe', 'etablissement')`
 - Déclencheurs : aucun
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'preferences_tableau_de_bord' where not exists (select 1 from pg_constraint c where c.conrelid = 'preferences_tableau_de_bord'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Compte cité
+select t.id from preferences_tableau_de_bord t join users r on r.id = t.user_id where r.societe_id <> t.societe_id;
+```

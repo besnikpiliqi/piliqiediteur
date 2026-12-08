@@ -34,3 +34,14 @@
 - Contraintes : aucune
 - Déclencheurs : 
   - `codes_de_secours_utilise_le_figee`
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'codes_de_secours' where not exists (select 1 from pg_constraint c where c.conrelid = 'codes_de_secours'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Compte cité
+select t.id from codes_de_secours t join users r on r.id = t.user_id where r.societe_id <> t.societe_id;
+```

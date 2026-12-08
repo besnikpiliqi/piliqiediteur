@@ -45,24 +45,25 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - La note de calcul imprimée sous les lignes de toute vente hors franchise en base dit comment chaque ligne se calcule depuis son prix TTC et, sur un document qui montre le PU HT, l'écart qui peut résulter du PU HT d'un article et ce qu'est le PU HT exact (voir « Prix et TVA des ventes ») ; elle ne parle que des lignes au régime général ; à Saint-Martin, elle parle de TGCA ; un document de Saint-Barthélemy ou de Saint-Pierre-et-Miquelon, sans taxe, n'en a pas.
   - Ligne vendue sur la marge (voir « Prix et TVA des ventes ») :
     - Aucun document que voit le client (ticket, facture, avoir, devis, leur PDF, la page du lien d'un devis, les e-mails) ne montre la TVA, le HT, le PU HT ni le « PU HT exact » d'une ligne sur la marge, même pour un professionnel ; sa colonne du taux dit « Marge ».
-    - Sur un document qui montre le PU HT (modèle M6-b), elle porte dans les colonnes des prix son prix et son total, avec en petit sous l'article « Régime de la marge : prix sans TVA indiquée » à la place du « PU HT exact ».
+    - Sur un document qui montre le PU HT (modèle M6-b), elle porte « — » dans la colonne du PU HT, sa remise TTC dans celle de la remise (« — » sans remise), « Marge » dans celle du taux et son prix, remise déduite, dans celle du total, avec en petit sous l'article « Régime de la marge : prix sans TVA indiquée » à la place du « PU HT exact » ; le total HT et la TVA du pied ne la comptent pas.
     - Tout document qui porte une ligne sur la marge écrit dans son pied la mention « Régime particulier – Biens d'occasion » (art. 242 nonies A, I, 16° de l'annexe II au CGI).
   - Mentions de TVA :
     - Les mentions qui citent un fondement de TVA citent le CIBS, jamais l'ancien article du CGI, toléré sur les factures jusqu'au 30/06/2028 sans que PILIQI s'en serve :
       - franchise en base : « TVA non applicable, article L. 233-3 du CIBS » ;
-      - export vers un territoire tiers : « Exonération de TVA, art. L. 213-12 du CIBS » ;
-      - livraison intracommunautaire : « Exonération de TVA, art. L. 213-12 et L. 213-13 du CIBS » ;
-      - livraison vers un DOM, territoire de taxation distinct : « Exonération de TVA, art. L. 211-7 et L. 213-12 du CIBS » ;
+      - remboursement forfaitaire agricole : « TVA non applicable, franchise agricole, article L. 255-10 du CIBS » ;
+      - export vers un territoire tiers : « Exonération de TVA, art. L. 213-12, 2° et L. 213-14 du CIBS » ;
+      - livraison intracommunautaire : « Exonération de TVA, art. L. 213-12, 1° et L. 213-13 du CIBS » ;
+      - livraison vers un DOM, territoire de taxation distinct qui n'est pas un territoire tiers : « Exonération de TVA, art. L. 211-7 et L. 213-12, 2° du CIBS » ;
       - prestation à un professionnel établi dans un territoire tiers : « TVA non applicable, art. L. 211-92 du CIBS » ;
       - prestation à un professionnel de l'UE : « Autoliquidation » ;
       - ligne exonérée par un motif déclaré par la société : « Exonération de TVA, article … du CIBS », l'article de son motif (« Exonération de TVA, article L. 213-98 du CIBS ») ;
       - établissement hors des territoires de la TVA (Guyane, Mayotte, Saint-Martin, Saint-Barthélemy, Saint-Pierre-et-Miquelon), sur chaque document, à Saint-Martin à côté des lignes de TGCA : « TVA non applicable, article L. 211-7 du CIBS » ;
-      - prestation à un professionnel établi dans un territoire de la TVA, depuis un établissement de ces trois collectivités dont la société a son siège hors des territoires de la TVA : « Autoliquidation », sans TVA (voir « Prix et TVA des ventes ») ;
+      - prestation à un professionnel établi dans un territoire de la TVA, depuis un établissement de ces trois collectivités dont la société a son siège hors des territoires de la TVA : « Autoliquidation », sans TVA (voir « Territoires et ventes hors de France ») ;
       - sous-traitance de travaux de construction en autoliquidation, dans un établissement « Chantiers » : « Autoliquidation » (art. 242 nonies A de l'annexe II au CGI), sans TVA.
     - Les règles de forme et de mentions des factures restent au CGI et à son annexe II tant que la partie réglementaire du CIBS n'est pas publiée : les aides qui en parlent citent encore l'annexe II.
     - Le code de commerce, mentions de L. 441-9 comprises, vaut aussi à Saint-Martin, à Saint-Barthélemy et à Saint-Pierre-et-Miquelon : seules les mentions propres à la TVA y changent.
     - Les aides et les messages citent l'article du CIBS suivi de l'ancien article du CGI entre parenthèses jusqu'au 30/06/2028, puis le CIBS seul.
-    - La catégorie de l'opération (livraisons de biens, prestations de services, ou les deux) compte une ligne d'article fabriqué ou préparé par l'entreprise comme un bien.
+    - La catégorie de l'opération (livraisons de biens, prestations de services, ou les deux) compte une ligne d'article fabriqué ou préparé par l'entreprise comme un bien, sauf la restauration sur place et les repas d'un hébergement, qui sont des services (voir « Prix et TVA des ventes », « Biens et services »).
     - Une facture, un ticket ou un avoir qui contient un service, émis sous l'option pour les débits de la société en vigueur à sa date d'émission, que son émetteur figé garde, porte la mention « Option pour le paiement de la taxe d'après les débits ».
   - Saint-Martin (décision du 08/12/2026) :
     - Chaque document porte le numéro d'identification TGCA de la société (CGI de Saint-Martin, art. 264, II, 2°) ; la facture d'un client assujetti porte aussi le sien (3°), et celle d'un client assujetti ou personne morale, son nom et son adresse (1°) ; la fiche d'un client a un champ « N° d'identification TGCA ».
@@ -76,8 +77,9 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - Les paiements reçus ensuite restent sur la fiche. Chaque encaissement et chaque contre-passation faits après l'émission donnent un reçu de paiement en PDF, qui n'est pas une facture et ne modifie jamais le document.
   - Acomptes :
     - Tout acompte reçu avant la facture s'enregistre, dans la caisse sécurisée de l'établissement qui l'encaisse, et désigne toujours le devis qu'il paie.
-    - Il donne une facture d'acompte à un professionnel (assujetti ou personne morale), un reçu d'acompte numéroté à un particulier, avec sa TVA par taux (voir « Prix et TVA des ventes »).
-    - La facture finale porte toutes ses lignes et leur TVA, puis déduit chacun de ses acomptes (numéro de sa facture ou de son reçu, date, TTC et TVA par taux) ; son net à payer est son TTC moins ses acomptes.
+    - Il donne une facture d'acompte à un professionnel (assujetti ou personne morale), un reçu d'acompte numéroté à un particulier, avec sa TVA par taux, sans jamais la part de TVA d'une ligne sur la marge (voir « Prix et TVA des ventes », « Acomptes »).
+    - La facture d'acompte prend la série des factures de l'établissement ; le reçu d'acompte a sa série « RAC », par établissement et par année, continue et sans trou.
+    - La facture finale porte toutes ses lignes et leur TVA, puis déduit chacun de ses acomptes (numéro de sa facture ou de son reçu, date, TTC) et la TVA par taux de leur répartition sur elle, régularisations comprises ; son net à payer est son TTC moins ses acomptes, jamais négatif : un acompte en trop se constate par un avoir d'acompte, qui donne un crédit au client.
   - Devis, états :
     - Seul un devis brouillon jamais numéroté se supprime.
     - Un devis brouillon dont la validité est déjà dépassée ne s'envoie pas.
@@ -108,13 +110,15 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - Un devis ne réserve aucun stock : ses lignes et l'avis de son acceptation signalent un stock insuffisant, que l'émission de la facture contrôle.
   - Chantiers (établissement « Chantiers », décision du 08/12/2026) :
     - Un chantier réunit un client, une adresse et un devis accepté ; ses factures s'y rattachent.
-    - Une facture de situation est numérotée comme toute facture, calculée comme le dit « Prix et TVA des ventes », et porte son numéro de situation et l'avancement de chacune de ses lignes ; la dernière est la facture de solde.
+    - Une facture de situation est numérotée comme toute facture, calculée comme le dit « Prix et TVA des ventes », et porte son numéro de situation et l'avancement de chacune de ses lignes, et les acomptes qu'elle déduit ; la dernière est la facture de solde.
+    - Un avoir sur une situation imprime, pour chaque ligne qu'il corrige, l'avancement cumulé auquel il la ramène.
     - Sa retenue de garantie s'imprime avec son taux, son montant et « payable un an après la réception des travaux », ou la caution bancaire ou la consignation qui la remplace ; son échéance se fixe quand la date de réception se note sur le chantier, et elle ne se relance jamais avant.
-    - La mention par laquelle le client certifie les conditions des taux de 10 % et 5,5 % (logement achevé depuis plus de deux ans, ni immeuble neuf ni travaux qui le reconstruisent) s'imprime d'après le modèle de l'administration ; elle s'accepte avec le devis (« Bon pour accord » du lien de réponse) ou se porte sur la facture, et la copie que l'établissement en garde s'archive avec le document.
+    - La mention par laquelle le client certifie les conditions du taux intermédiaire ou réduit des travaux dans un logement (logement achevé depuis plus de deux ans, ni immeuble neuf ni travaux qui le reconstruisent ; voir « Prix et TVA des ventes », « Travaux dans un logement ») s'imprime mot pour mot d'après le modèle publié au BOFiP à la date du devis, dont la référence s'imprime en petit sous la mention ; elle s'accepte avec le devis (« Bon pour accord » du lien de réponse) ou se porte sur la facture, et la copie que l'établissement en garde s'archive avec le document.
     - Les mentions d'assurance professionnelle y sont obligatoires (voir « Identité imprimée »).
   - Autres lignes et notes :
     - Une ligne « Débours » porte la référence de sa pièce (voir « Prix et TVA des ventes »).
-    - La ligne « Taxe de séjour » d'un établissement « Hébergement » montre le tarif, les nuits, les personnes et les personnes exonérées avec leur motif.
+    - La ligne « Taxe de séjour » d'un établissement « Hébergement » montre le tarif (au proportionnel, le taux, le prix des nuitées, les occupants et la part communale), chaque taxe additionnelle, les nuits, les personnes et les personnes exonérées avec leur motif.
+    - Le reçu d'indemnité d'un dépôt de garantie gardé pour un dommage (voir « Prix et TVA des ventes », « Sommes hors vente ») a sa propre série, par établissement et par année, continue et sans trou ; il porte le contrat, le client, le motif, le montant et « Indemnité, hors du champ de la TVA », et n'est ni une facture ni un reçu de paiement.
     - À Saint-Barthélemy et à Saint-Pierre-et-Miquelon, le document d'hébergement porte les dates d'arrivée et de départ, et sa ligne « Taxe de séjour (5 %) » le prix des nuitées qui en est la base ; sans ligne, il dit l'exonération cochée ou « Taxe collectée par la plateforme » ; à Saint-Barthélemy, il imprime le numéro d'enregistrement à 13 chiffres de l'établissement.
     - Le ticket ou la facture de PILIQI vaut la note due au client d'un restaurant ou d'un hôtel (à partir de 25 € TTC ou sur demande).
   - Une ligne par produit :

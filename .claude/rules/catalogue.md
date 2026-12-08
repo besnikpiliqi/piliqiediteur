@@ -23,10 +23,12 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - Un produit d'occasion vendu ne s'archive pas : son stock à 0 le sort des produits à vendre (voir « Achats et stock »).
   - Article fabriqué ou préparé par l'entreprise (pain, plat, meuble, panier de légumes ; décision du 08/12/2026) :
     - tout établissement en crée au catalogue, à côté des produits et des services, par qui gère le catalogue de l'établissement (l'autorisation se règle dans « Comptes et équipe ») ;
-    - il se vend comme un bien (voir « Prix et TVA des ventes »), à son prix TTC et au taux de sa fiche, saisis à sa création et modifiables ensuite, sans barème, sans fournisseur, sans achat ni coût moyen ;
+    - il se vend à son prix TTC et au taux de sa fiche, saisis à sa création et modifiables ensuite, sans barème, sans fournisseur, sans achat ni coût moyen ;
+    - sa vente est une livraison de biens, sauf, dans un établissement « Restauration », une vente « Sur place », qui est une prestation de services de restauration, comme l'impose la loi (voir « Prix et TVA des ventes », « Biens et services ») ;
     - il n'a jamais de stock : la base refuse tout mouvement de stock pour lui (voir « Achats et stock ») ;
     - sa référence suit la règle des références des produits, et sa fiche s'archive et se restaure comme celle d'un produit.
-  - Dans un établissement qui a coché « Restauration », chaque produit et chaque article fabriqué a deux taux, sur place et à emporter, que PILIQI propose et que la fiche garde une fois confirmés (voir « Prix et TVA des ventes »).
+  - Dans un établissement qui a coché « Restauration », chaque produit et chaque article fabriqué a deux taux, sur place et à emporter, que PILIQI propose et que la fiche garde une fois confirmés (voir « Prix et TVA des ventes ») ; un menu à prix unique qui mêle plusieurs taux garde sur sa fiche ses composants et leur prix TTC à la carte, sans lesquels il ne se vend pas.
+  - Dans un établissement qui a coché « Chantiers », la fiche d'un service porte la case « Travaux dans un logement », recopiée sur chaque ligne qui le vend (voir « Prix et TVA des ventes », « Taux de TVA »).
   - Le client comptoir :
     - ne s'archive jamais ;
     - n'apparaît ni dans la liste des clients ni dans leurs sélecteurs, ne se consulte ni ne se modifie ;

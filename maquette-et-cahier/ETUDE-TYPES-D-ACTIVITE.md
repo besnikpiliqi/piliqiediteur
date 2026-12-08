@@ -1,6 +1,6 @@
 # Étude des types d'activité : toute entreprise de France dans PILIQI
 
-> Proposition de Claude du 07/12/2026, en réponse à Q1 de `CONTRADICTIONS.md` (« toute société doit pouvoir tout faire »). Rien n'est encore écrit dans les règles, la maquette, le cahier ni la base : ces fichiers ne changent qu'après les réponses de l'éditeur (partie 8). « Magasin » et « établissement » désignent ici la même chose.
+> Proposition de Claude du 07/12/2026, en réponse à Q1 de `CONTRADICTIONS.md` (« toute société doit pouvoir tout faire »). Rien n'est encore écrit dans les règles, la maquette, le cahier ni la base : ces fichiers changent d'après les réponses de l'éditeur du 8 décembre 2026 (avant la partie 8). « Magasin » et « établissement » désignent ici la même chose.
 >
 > Chaque point de droit est tranché comme dans `LOIS-S10-S26.md` (Décision, Textes, Exemple chiffré, Reste incertain). Le CIBS se cite dans sa numérotation de 2026 (ordonnance n° 2026-671 du 27/07/2026, table de concordance de 2026), suivi de l'ancien article du CGI entre parenthèses. Chaque article du CIBS cité a été relu dans le texte du JO de cette ordonnance, sauf L. 112-4 (livre I), que cite L. 211-7.
 

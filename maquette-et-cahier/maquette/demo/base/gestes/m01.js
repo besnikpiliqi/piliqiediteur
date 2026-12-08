@@ -404,20 +404,22 @@
           etablissementId: etablissement.id, parametres: { nom, auteur: auteur.name, etablissement: etablissement.nom },
         });
       }
-      return { type: 'users', id: compte.id, identifiant: valeur, role, nom, etablissement: etablissement.uuid };
+      return { type: 'users', id: compte.id, identifiant: valeur, role, etablissement: etablissement.uuid };
     },
     /* Une fois la cible contrôlée comme pour une demande neuve et le compte créé relu dans la portée de la session par
        le serveur (outils.resultat) : son identifiant (qui ne change jamais), à qui peut encore le voir par cette
-       création, son rôle et son nom d'aujourd'hui, l'établissement de la demande. */
+       création, son rôle d'aujourd'hui, l'établissement de la demande ; son nom, le serveur le lit lui-même. */
     rejouer(trace, donnees, session, outils) {
       const compte = outils.resultat;
       const identifiant = identifiantDuRejeu(outils, compte);
-      return { type: 'users', id: compte.id, identifiant: identifiant.identifiant, role: roleDuRejeu(outils, compte), nom: compte.name, etablissement: outils.cible.etablissement.uuid };
+      return { type: 'users', id: compte.id, identifiant: identifiant.identifiant, role: roleDuRejeu(outils, compte), etablissement: outils.cible.etablissement.uuid };
     },
-    /* Le compte créé (type, uuid), son identifiant, son rôle, son nom et l'établissement de la demande, relu dans la
-       portée de la session. */
-    reponse: { identifiant: 'valeur', role: 'valeur', nom: 'valeur', etablissement: { reference: 'etablissements' } },
-    confirmation: (resultat) => ({ cle_message: `confirmation.compte.creer.${resultat.role}`, parametres: { nom: resultat.nom, identifiant: resultat.identifiant } }),
+    /* Le compte créé (type, uuid), son identifiant, son rôle, son nom d'aujourd'hui (le texte tapé, que le serveur lit
+       sur la ligne du compte, relue dans la portée de la session) et l'établissement de la demande, relu dans la portée
+       de la session. */
+    reponse: { identifiant: 'valeur', role: 'valeur', nom: { colonne: 'name' }, etablissement: { reference: 'etablissements' } },
+    resultat: 'users',
+    confirmation: (reponse) => ({ cle_message: `confirmation.compte.creer.${reponse.role}`, parametres: { nom: reponse.nom, identifiant: reponse.identifiant } }),
   });
 
   GESTES.declarer('compte.modifier', {
@@ -1008,17 +1010,19 @@
         societeId: auteur.societe_id, categorie: 'acces', action: 'administrateur_cree', auteur, cibleType: 'users', cibleId: compte.id,
         nouvelles: { nom, portee: decrireLaPortee(tx, portee), autorisations_societe: casesPosees.apres },
       });
-      return { type: 'users', id: compte.id, identifiant: valeur, nom };
+      return { type: 'users', id: compte.id, identifiant: valeur };
     },
     /* Une fois la cible contrôlée comme pour une demande neuve et l'administrateur créé relu dans la portée de la
-       session par le serveur (outils.resultat) : son identifiant et son nom d'aujourd'hui. */
+       session par le serveur (outils.resultat) : son identifiant ; son nom, le serveur le lit lui-même. */
     rejouer(trace, donnees, session, outils) {
       const compte = outils.resultat;
-      return { type: 'users', id: compte.id, identifiant: identifiantDuRejeu(outils, compte).identifiant, nom: compte.name };
+      return { type: 'users', id: compte.id, identifiant: identifiantDuRejeu(outils, compte).identifiant };
     },
-    /* L'administrateur créé (type, uuid), son identifiant et son nom. */
-    reponse: { identifiant: 'valeur', nom: 'valeur' },
-    confirmation: (resultat) => ({ cle_message: 'confirmation.administrateur.creer', parametres: { nom: resultat.nom, identifiant: resultat.identifiant } }),
+    /* L'administrateur créé (type, uuid), son identifiant et son nom d'aujourd'hui (le texte tapé, que le serveur lit
+       sur la ligne du compte, relue dans la portée de la session). */
+    reponse: { identifiant: 'valeur', nom: { colonne: 'name' } },
+    resultat: 'users',
+    confirmation: (reponse) => ({ cle_message: 'confirmation.administrateur.creer', parametres: { nom: reponse.nom, identifiant: reponse.identifiant } }),
   });
 
   GESTES.declarer('administrateur.portee', {

@@ -1059,8 +1059,12 @@ test('E2 : chaque geste à jeton du catalogue déclare la forme de sa réponse, 
     const definition = page.GESTES.definition(nom);
     assert.equal(definition.reponse !== null, definition.jeton !== null, nom);
   });
-  assert.deepEqual(simple(page.GESTES.definition('compte.creer').reponse), { identifiant: 'valeur', role: 'valeur', nom: 'valeur', etablissement: { reference: 'etablissements' } });
-  assert.deepEqual(simple(page.GESTES.definition('administrateur.creer').reponse), { identifiant: 'valeur', nom: 'valeur' });
+  /* Le nom tapé sort par { colonne: 'name' }, lu par le serveur sur la ligne du compte créé, jamais par un champ
+     'valeur' (décision du coordinateur après 81432ab8 : un texte libre tapé ne sort jamais dans un champ 'valeur'). */
+  assert.deepEqual(simple(page.GESTES.definition('compte.creer').reponse), { identifiant: 'valeur', role: 'valeur', nom: { colonne: 'name' }, etablissement: { reference: 'etablissements' } });
+  assert.equal(page.GESTES.definition('compte.creer').resultat, 'users');
+  assert.deepEqual(simple(page.GESTES.definition('administrateur.creer').reponse), { identifiant: 'valeur', nom: { colonne: 'name' } });
+  assert.equal(page.GESTES.definition('administrateur.creer').resultat, 'users');
 });
 
 test('E2 : seuls les champs de la forme sortent, à la demande neuve comme au rejeu ; un autre champ est une erreur du code qui n\'écrit rien et laisse le jeton libre', async () => {
@@ -1376,4 +1380,239 @@ test('E1 (sonde t02) : le droit de l\'auteur contrôlé dans l\'action lève dè
   assert.equal((await plateau.appeler('autorisations.cocher', { ...DROIT_DE_NOMMER.AT(plateau.uuids), autorisations_societe: [] })).ok, true);
   const rejeu = await rejeuCommeNeuve(plateau, 'essai.droit_dans_l_action', {}, JETON, uuidFictif(390), sessionDeLAdministrateur);
   assert.equal(rejeu.refus.cle_message, 'refus.autorisation');
+});
+
+/* ---------- Un texte tapé dans la réponse (08/12/2026, après 81432ab8) : le nom d'un compte sort par { colonne },
+   lu par le serveur sur la seule ligne du résultat, relue dans la portée et projetée comme Lire la montre ; la
+   confirmation d'un geste à jeton se construit sur la réponse mise en forme ---------- */
+
+/** Des noms qui portent un uuid : exact, en majuscules, au milieu d'un texte ; l'uuid d'une ligne invisible de l'auteur ou d'une autre société. */
+function nomsAuFormatUuid(uuids) {
+  return [
+    '8002d5d0-139b-4a4f-aee4-14c44c1aa768',
+    '8002D5D0-139B-4A4F-AEE4-14C44C1AA768',
+    'Jean 8002d5d0-139b-4a4f-aee4-14c44c1aa768 Dupont',
+    uuids.vendA2,
+    `Voir ${uuids.vendB1.toUpperCase()}`,
+  ];
+}
+
+test('un nom qui porte un uuid crée le compte, par compte.creer (propriétaire, responsable) et par administrateur.creer ; la réponse rejouée est la réponse neuve, nom compris, dans le même ordre ; la confirmation porte le nom', async () => {
+  const creations = [
+    ['P@societe', 'compte.creer', (plateau, nom) => ({ role: 'vendeur', etablissement: plateau.uuids.A1, nom }), ['type', 'uuid', 'identifiant', 'role', 'nom', 'etablissement'], 'confirmation.compte.creer.vendeur'],
+    ['R@A1', 'compte.creer', (plateau, nom) => ({ role: 'observateur', etablissement: plateau.uuids.A1, nom }), ['type', 'uuid', 'identifiant', 'role', 'nom', 'etablissement'], 'confirmation.compte.creer.observateur'],
+    ['P@societe', 'administrateur.creer', (plateau, nom) => ({ nom, tous: true }), ['type', 'uuid', 'identifiant', 'nom'], 'confirmation.administrateur.creer'],
+  ];
+  let rang = 0;
+  for (const [session, geste, donneesDe, cles, message] of creations) {
+    const plateau = await ouvrirUnePage({ session });
+    assert.equal(plateau.page.Lire.parUuid('users', plateau.uuids.vendA2) === null, session === 'R@A1', `${session} : l'uuid de vendA2, invisible du responsable de A1`);
+    for (const nom of nomsAuFormatUuid(plateau.uuids)) {
+      const jeton = uuidFictif(600 + rang);
+      rang += 1;
+      const donnees = donneesDe(plateau, nom);
+      const neuve = await plateau.appeler(geste, donnees, { jeton });
+      assert.equal(neuve.ok, true, `${session} ${geste} « ${nom} » : ${JSON.stringify(neuve)}`);
+      assert.equal(neuve.rejoue, false);
+      assert.deepEqual(Object.keys(neuve.resultat), cles, 'les champs de la forme, dans son ordre');
+      assert.equal(neuve.resultat.nom, nom);
+      assert.equal(lire(plateau, 'users', { uuid: neuve.resultat.uuid })[0].name, nom, 'le compte est créé sous le nom tapé');
+      assert.deepEqual(neuve.confirmation, { cle_message: message, parametres: { nom, identifiant: neuve.resultat.identifiant } });
+      assert.equal(plateau.texte(neuve.confirmation).includes(nom), true, 'le message de confirmation porte le nom');
+      const photo = plateau.photo();
+      const compteurs = JSON.stringify(plateau.moteur().compteurs());
+      const rejeu = await plateau.appeler(geste, donnees, { jeton });
+      assert.equal(JSON.stringify(rejeu), JSON.stringify({ ...neuve, rejoue: true }), `${session} ${geste} « ${nom} » : la réponse rejouée est la réponse neuve, champ pour champ et dans le même ordre`);
+      assert.equal(plateau.photo(), photo, 'le rejeu n\'écrit rien');
+      assert.equal(JSON.stringify(plateau.moteur().compteurs()), compteurs);
+    }
+    assert.deepEqual(plateau.consignes, [], session);
+  }
+});
+
+test('rejeu d\'un compte au nom qui porte un uuid, que l\'auteur ne voit plus : introuvable, comme une donnée absente, sans son nom ni son identifiant, rien d\'écrit', async () => {
+  const changements = [
+    ['nommé responsable', (plateau, uuid) => ['compte.nommer_responsable', { compte: uuid, etablissement: plateau.uuids.A1 }]],
+    ['devenu administrateur', (plateau, uuid) => ['compte.modifier', { compte: uuid, role: 'administrateur', tous: false, etablissements: [plateau.uuids.A1] }]],
+  ];
+  for (const [rang, [etiquette, changement]] of changements.entries()) {
+    const plateau = await ouvrirUnePage({ session: 'R@A1' });
+    const nom = `Jean ${plateau.uuids.vendA2} ${etiquette}`;
+    const donnees = { role: 'vendeur', etablissement: plateau.uuids.A1, nom };
+    const jeton = uuidFictif(640 + rang);
+    const premiere = await plateau.appeler('compte.creer', donnees, { jeton });
+    assert.equal(premiere.ok, true, etiquette);
+    assert.equal(premiere.resultat.nom, nom);
+    plateau.connecter('P@societe');
+    const [geste, donneesDuChangement] = changement(plateau, premiere.resultat.uuid);
+    assert.equal((await plateau.appeler(geste, donneesDuChangement)).ok, true, etiquette);
+    plateau.connecter('R@A1');
+    const photo = plateau.photo();
+    const rejeu = await plateau.appeler('compte.creer', donnees, { jeton });
+    assert.deepEqual(rejeu, INTROUVABLE, etiquette);
+    const texte = JSON.stringify(rejeu);
+    assert.equal(texte.includes(nom) || texte.includes(plateau.uuids.vendA2) || texte.includes(premiere.resultat.identifiant) || texte.includes(premiere.resultat.uuid), false, etiquette);
+    assert.equal(plateau.photo(), photo);
+    assert.deepEqual(plateau.consignes, []);
+  }
+});
+
+/**
+ * Un geste d'essai à jeton de société sur un compte que l'auteur lit (donnees.compte), dont la forme lit le nom et
+ * mot_de_passe_est_l_identifiant (« vue de l'équipe ») de la ligne du résultat ; sa confirmation garde ce qu'elle
+ * reçoit dans `recues`.
+ */
+function gesteQuiLitDesColonnes(page, recues) {
+  return {
+    espace: ['societe', 'etablissement'],
+    jeton: 'societe',
+    cible: () => null,
+    action(tx, donnees, session, outils) {
+      const compte = outils.lire.parUuid('users', donnees.compte);
+      if (compte === null) {
+        throw new page.Introuvable();
+      }
+      return { type: 'users', id: compte.id };
+    },
+    rejouer: (trace) => ({ type: 'users', id: trace.resultat_id }),
+    reponse: { nom: { colonne: 'name' }, provisoire: { colonne: 'mot_de_passe_est_l_identifiant' } },
+    resultat: 'users',
+    confirmation: (...recu) => {
+      recues.push(recu);
+      return { cle_message: 'confirmation.deconnexion', parametres: {} };
+    },
+  };
+}
+
+test('{ colonne } : une colonne « vue de l\'équipe » sort comme Lire la montre, null au lecteur que la règle ne nomme pas, sa valeur au lecteur qu\'elle nomme, à la demande neuve comme au rejeu ; la confirmation ne reçoit que la réponse mise en forme', async () => {
+  const recues = [];
+  const plateau = await pageAvecDesGestesDEssai('P@societe', (page) => ({ 'essai.colonnes': gesteQuiLitDesColonnes(page, recues) }));
+  const { ids } = plateau;
+  assert.equal(plateau.moteur().un('users', ids.vendA1).mot_de_passe_est_l_identifiant, true, 'vendA1 a l\'identifiant pour mot de passe');
+  ['pA', 'adminTousA', 'adminSelA', 'respA1'].forEach((nom) => assert.equal(plateau.moteur().un('users', ids[nom]).mot_de_passe_est_l_identifiant, false, `${nom}, l'auteur, ne l'a pas`));
+  /* comptes-et-equipe.md : le compte lui-même, le propriétaire, et le responsable d'un vendeur de son établissement ;
+     aucun administrateur. */
+  const lecteurs = [['P@societe', true], ['P@A1', true], ['R@A1', true], ['V@A1', true], ['AT@societe', null], ['AT@A1', null], ['AS@societe', null], ['AS@A1', null]];
+  for (const [rang, [session, attendu]] of lecteurs.entries()) {
+    plateau.connecter(session);
+    assert.equal(simple(plateau.page.Lire.parUuid('users', plateau.uuids.vendA1)).mot_de_passe_est_l_identifiant, attendu, `${session} : ce que Lire montre`);
+    const jeton = uuidFictif(650 + rang);
+    const avant = recues.length;
+    const neuve = await plateau.appeler('essai.colonnes', { compte: plateau.uuids.vendA1 }, { jeton });
+    assert.deepEqual(neuve, {
+      ok: true,
+      resultat: { type: 'utilisateur', uuid: plateau.uuids.vendA1, nom: 'Vera Vendeuse', provisoire: attendu },
+      rejoue: false,
+      confirmation: { cle_message: 'confirmation.deconnexion', parametres: {} },
+    }, session);
+    const rejeu = await plateau.appeler('essai.colonnes', { compte: plateau.uuids.vendA1 }, { jeton });
+    assert.equal(JSON.stringify(rejeu), JSON.stringify({ ...neuve, rejoue: true }), `${session} : au rejeu`);
+    assert.equal(recues.length, avant + 2, 'une confirmation par réponse');
+    recues.slice(avant).forEach((recu) => {
+      assert.equal(recu.length, 1, 'la confirmation d\'un geste à jeton ne reçoit que la réponse mise en forme, ni les données ni le résultat brut');
+      assert.equal(Object.isFrozen(recu[0]), true);
+      assert.deepEqual(Object.keys(recu[0]), ['type', 'uuid', 'nom', 'provisoire'], 'ni id ni autre champ brut');
+      assert.deepEqual(simple(recu[0]), neuve.resultat, `${session} : exactement ce qui sort`);
+    });
+  }
+  assert.deepEqual(plateau.consignes, []);
+});
+
+test('{ colonne } : seule la ligne du résultat se lit ; invisible de l\'auteur, elle est introuvable dès la demande neuve, sans rien d\'elle ; un champ { colonne } rendu par l\'action ou le rejeu, ou un résultat d\'une autre table que celle déclarée, est une erreur du code qui n\'écrit rien et laisse le jeton libre', async () => {
+  const { ids } = leMonde();
+  let rendu = () => ({ type: 'users', id: ids.respA1 });
+  const plateau = await pageAvecDesGestesDEssai('R@A1', () => ({
+    'essai.colonne': {
+      ...gesteDEssai({
+        action: () => rendu(),
+        rejouer: (trace) => ({ ...rendu(), id: trace.resultat_id }),
+        reponse: { nom: { colonne: 'name' } },
+      }),
+      resultat: 'users',
+    },
+  }));
+  assert.equal(plateau.page.Lire.parUuid('users', plateau.uuids.vendA2), null, 'R@A1 ne voit pas le vendeur de A2');
+
+  rendu = () => ({ type: 'users', id: ids.vendA2 });
+  const photo = plateau.photo();
+  const invisible = await plateau.appeler('essai.colonne', { essai: 'invisible' }, { jeton: uuidFictif(670) });
+  assert.deepEqual(invisible, INTROUVABLE);
+  assert.equal(JSON.stringify(invisible).includes('Valentin') || JSON.stringify(invisible).includes(plateau.uuids.vendA2), false);
+  assert.equal(plateau.photo(), photo, 'rien d\'écrit, la trace comprise');
+  assert.deepEqual(tracesDu(plateau, uuidFictif(670)), []);
+
+  const refuses = [
+    [() => ({ type: 'users', id: ids.respA1, nom: 'Rémi Responsable' }), 'essai.colonne : le champ nom de la réponse est une colonne de la ligne du résultat, que le serveur lit lui-même : ni l\'action ni le rejeu ne le rendent'],
+    [() => ({ type: 'users', id: ids.respA1, nom: null }), 'essai.colonne : le champ nom de la réponse est une colonne de la ligne du résultat, que le serveur lit lui-même : ni l\'action ni le rejeu ne le rendent'],
+    [() => ({ type: 'etablissements', id: ids.A1 }), 'essai.colonne : le résultat est une ligne de etablissements, et la forme de la réponse lit les colonnes d\'une ligne de users'],
+  ];
+  for (const [rang, [resultat, message]] of refuses.entries()) {
+    rendu = resultat;
+    const jeton = uuidFictif(671 + rang);
+    assert.equal((await refuseSansRienEcrire(plateau, 'essai.colonne', { essai: rang }, jeton, { actions_traitees: 1 })).message, message, `cas ${rang}`);
+    rendu = () => ({ type: 'users', id: ids.respA1 });
+    assert.equal((await plateau.appeler('essai.colonne', { essai: rang }, { jeton })).rejoue, false, 'le jeton refusé reste libre');
+  }
+
+  rendu = () => ({ type: 'users', id: ids.respA1 });
+  const jeton = uuidFictif(680);
+  assert.deepEqual((await plateau.appeler('essai.colonne', { essai: 'rejeu' }, { jeton })).resultat, { type: 'utilisateur', uuid: plateau.uuids.respA1, nom: 'Rémi Responsable' });
+  for (const [resultat, message] of refuses.slice(0, 2)) {
+    rendu = resultat;
+    const avant = plateau.photo();
+    assert.deepEqual(await plateau.appeler('essai.colonne', { essai: 'rejeu' }, { jeton }), STRUCTURE, 'au rejeu');
+    assert.equal(derniereConsigne(plateau).message, message);
+    assert.equal(plateau.photo(), avant);
+  }
+});
+
+test('{ colonne } : une colonne de la ligne même du résultat, que Lire montre, dans la table que le geste déclare (resultat) ; id, uuid, *_id, une référence, une colonne secrète, inexistante ou d\'une autre table, et une table sans politique de lecture se refusent à la déclaration', async () => {
+  const refus = [];
+  let sansPolitique = null;
+  await ouvrirUnePage({
+    avantLeScellement: (page) => {
+      const tables = page.SCHEMA.tables;
+      sansPolitique = Object.keys(tables).find((table) => tables[table].colonnes.uuid !== undefined && tables[table].colonnes.uuid.type === 'uuid'
+        && !page.__base.lectures.TABLES_AVEC_POLITIQUE.includes(table));
+      const aJeton = { espace: 'societe', jeton: 'societe', cible: () => null, action: () => ({}), rejouer: () => ({}) };
+      const COLONNE = /qui n'est pas une valeur de la ligne de/u;
+      const TABLE = /resultat est une table du schéma désignée par un uuid, qui a une politique de lecture/u;
+      const cas = [
+        ...[
+          ['id', 'users'], ['uuid', 'users'], ['societe_id', 'users'], ['compte_id', 'users'], ['cree_par', 'users'], ['statut_change_par', 'users'],
+          ['password', 'users'], ['jeton_acces_redonne', 'users'], ['inexistante', 'users'], ['nom', 'users'], ['est_etablissement_principal', 'users'],
+          ['name', 'etablissements'], ['avant_la_nomination', 'affectations'], ['nomme_par', 'affectations'], ['Name', 'users'], [12, 'users'], [null, 'users'],
+        ].map(([colonne, resultat]) => [{ ...aJeton, reponse: { nom: { colonne } }, resultat }, COLONNE]),
+        [{ ...aJeton, reponse: { nom: { colonne: 'name' } } }, /le geste déclare la table de cette ligne \(resultat\)/u],
+        [{ ...aJeton, reponse: { nom: { colonne: 'name' } }, resultat: null }, /le geste déclare la table de cette ligne \(resultat\)/u],
+        [{ ...aJeton, reponse: { nom: 'valeur' }, resultat: 'users' }, /resultat n'existe que pour un geste dont la forme de la réponse lit une colonne/u],
+        [{ espace: 'societe', action: () => ({}), resultat: 'users' }, /resultat n'existe que pour un geste dont la forme de la réponse lit une colonne/u],
+        [{ ...aJeton, reponse: { nom: { colonne: 'name' } }, resultat: sansPolitique }, TABLE],
+        [{ ...aJeton, reponse: { nom: { colonne: 'identifiant' } }, resultat: 'identifiants' }, TABLE],
+        [{ ...aJeton, reponse: { nom: { colonne: 'action' } }, resultat: 'actions_traitees' }, TABLE],
+        [{ ...aJeton, reponse: { nom: { colonne: 'name' } }, resultat: 'tables_inconnues' }, TABLE],
+        [{ ...aJeton, reponse: { nom: { colonne: 'name', aussi: 'valeur' } }, resultat: 'users' }, /vaut 'valeur' ou \{ reference/u],
+        [{ ...aJeton, reponse: { nom: { colonne: 'name', reference: 'users' } }, resultat: 'users' }, /vaut 'valeur' ou \{ reference/u],
+      ];
+      cas.forEach(([definition, message], rang) => {
+        const nom = `essai.colonne_${String.fromCharCode(97 + Math.floor(rang / 26), 97 + (rang % 26))}`;
+        assert.throws(() => page.GESTES.declarer(nom, definition), (erreur) => erreur.detail.motif === 'gestes' && message.test(erreur.message), `${nom} : ${JSON.stringify(definition.reponse)} ${String(definition.resultat)}`);
+        assert.equal(page.GESTES.definition(nom), null);
+        refus.push(nom);
+      });
+      const forme = { nom: { colonne: 'name' }, provisoire: { colonne: 'mot_de_passe_est_l_identifiant' }, compte: { reference: 'users' }, n: 'valeur' };
+      page.GESTES.declarer('essai.colonnes_justes', { ...aJeton, reponse: forme, resultat: 'users' });
+      forme.nom.colonne = 'email';
+      const gardee = page.GESTES.definition('essai.colonnes_justes');
+      assert.equal(Object.isFrozen(gardee.reponse.nom) && Object.isFrozen(gardee.reponse.provisoire), true, 'la forme gardée est gelée');
+      assert.deepEqual(simple(gardee.reponse), { nom: { colonne: 'name' }, provisoire: { colonne: 'mot_de_passe_est_l_identifiant' }, compte: { reference: 'users' }, n: 'valeur' }, 'la forme gardée est une copie');
+      assert.equal(gardee.resultat, 'users');
+      page.GESTES.declarer('essai.colonne_de_la_societe', { ...aJeton, reponse: { principal: { colonne: 'est_etablissement_principal' }, nom: { colonne: 'nom' } }, resultat: 'etablissements' });
+      assert.equal(page.GESTES.definition('essai.colonne_de_la_societe').resultat, 'etablissements');
+      page.GESTES.declarer('essai.sans_colonne', { ...aJeton, reponse: { nom: 'valeur' } });
+      assert.equal(page.GESTES.definition('essai.sans_colonne').resultat, null, 'sans { colonne }, aucune table du résultat');
+    },
+  });
+  assert.notEqual(sansPolitique, undefined);
+  assert.equal(refus.length, 27);
 });

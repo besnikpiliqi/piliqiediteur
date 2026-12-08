@@ -13404,6 +13404,25 @@ __base.definir('lectures', (() => {
     return projections.get(table);
   }
 
+  /** Les sortes d'une colonne qui sont une valeur de la ligne même (projectionDe), et non une ligne désignée. */
+  const SORTES_D_UNE_VALEUR_DE_LA_LIGNE = Object.freeze(['valeur', 'vue_de_la_societe', 'vue_de_l_equipe']);
+
+  /**
+   * Vrai quand Lire montre `colonne` comme une valeur de la ligne même de `table` : la table a une politique de lecture,
+   * et la colonne est dans sa projection, recopiée ou « vue de la société » ou « vue de l'équipe », et n'est pas de type
+   * uuid. C'est ce qu'un champ { colonne } de la forme de la réponse d'un geste à jeton peut lire (gestes.js). Jamais
+   * donc : id (une désignation, ou omise), une colonne *_id ou toute autre référence vers une autre ligne (comme
+   * cree_par), une valeur json qui déclare des références, uuid ni une autre colonne de type uuid, une colonne secrète
+   * (omise), ni une colonne d'une autre table ou d'une table sans politique.
+   */
+  function valeurDeLaLigne(table, colonne) {
+    if (!Object.prototype.hasOwnProperty.call(POLITIQUES, table)) {
+      return false;
+    }
+    const element = projectionDe(table).find((candidat) => candidat.colonne === colonne);
+    return element !== undefined && SORTES_D_UNE_VALEUR_DE_LA_LIGNE.includes(element.sorte) && definitionDe(table).colonnes[colonne].type !== 'uuid';
+  }
+
   /**
    * Le lecteur des écrans (Lire) pour un fournisseur de { lecteur, portee } : les lignes visibles, projetées ; une
    * référence vers une ligne que la session ne voit pas vaut null, comme une référence vide.
@@ -13556,7 +13575,7 @@ __base.definir('lectures', (() => {
   }
 
   return Object.freeze({
-    creer, publique, projectionDe, designation, tablesSansPolitique, TABLES_AVEC_POLITIQUE: Object.freeze(Object.keys(POLITIQUES).sort()),
+    creer, publique, projectionDe, designation, valeurDeLaLigne, tablesSansPolitique, TABLES_AVEC_POLITIQUE: Object.freeze(Object.keys(POLITIQUES).sort()),
   });
 })());
 
@@ -14059,14 +14078,28 @@ const Messages = (() => {
      écriture, même par une transaction qu'il aurait reçue, lève et annule tout. Aucun fichier des gestes ne nomme le
      moteur, même par __base (C7) : la cible et l'action lisent par tx, le rejeu par ses outils ;
    - reponse : pour un geste à jeton (obligatoire), et pour lui seul, la forme de son résultat, champ par champ, hors de
-     type, id et session : 'valeur' (des données, ni fonction ni objet qui en porte, et aucun uuid, ni dans un texte ni
-     dans une clé, à aucune profondeur : une ligne se désigne par { reference }) ou { reference: '<table>' } (l'uuid
-     d'une ligne de cette table, ou null). Le serveur la tient pour la demande neuve comme pour le rejeu : seuls ses champs
-     sortent, un champ non déclaré, une clé symbole ou un uuid dans un champ 'valeur' est une erreur du code ; chaque
-     référence se relit dans la portée de la session, et une ligne que l'auteur ne voit pas rend Introuvable, sans rien
+     type, id et session :
+     - 'valeur' : des données, ni fonction ni objet qui en porte, et aucun uuid, ni dans un texte ni dans une clé, à
+       aucune profondeur (une ligne se désigne par { reference }) ; jamais un texte libre tapé par un utilisateur, qui
+       peut porter n'importe quoi : il sort par { colonne }, ou l'écran le relit par { reference } ;
+     - { reference: '<table>' } : l'uuid d'une ligne de cette table, ou null ;
+     - { colonne: '<colonne>' } : une colonne de la ligne même du résultat, de la table `resultat`, que le serveur lit
+       lui-même sur cette ligne relue dans la portée de la session, telle que Lire la montre (une colonne « vue de la
+       société » ou « vue de l'équipe » sort null au lecteur qu'elle ne nomme pas) ; ni l'action ni le rejeu ne la
+       rendent ; jamais id, uuid, *_id, une référence vers une autre ligne (qui passe par { reference }) ni une colonne
+       secrète.
+     Le serveur la tient pour la demande neuve comme pour le rejeu : seuls ses champs sortent, dans son ordre ; un champ
+     non déclaré, un champ { colonne } rendu par l'action ou le rejeu, une clé symbole ou un uuid dans un champ 'valeur'
+     est une erreur du code ; chaque référence se relit dans la portée de la session, et une ligne que l'auteur ne voit
+     pas, ou une ligne du résultat qu'il ne voit pas quand la forme en lit une colonne, rend Introuvable, sans rien
      rendre ;
-   - confirmation(resultat, donnees) : la clé et les paramètres du message de confirmation (facultatif), calculés dans
-     la transaction, avant sa validation.
+   - resultat : pour un geste à jeton dont la forme lit une colonne ({ colonne }), et pour lui seul, la table de la ligne
+     de son résultat (une table désignée par un uuid, qui a une politique de lecture) ; le serveur refuse un résultat
+     d'une autre table ;
+   - confirmation : la clé et les paramètres du message de confirmation (facultatif), calculés dans la transaction,
+     avant sa validation ; confirmation(reponse) pour un geste à jeton, sur la réponse mise en forme (exactement ce qui
+     sort : type public, uuid, champs de la forme, colonnes lues comme Lire les montre), jamais sur le résultat brut ;
+     confirmation(resultat, donnees) pour un geste sans jeton, sur le résultat publié et les données de la demande.
 
    Le catalogue se scelle après le chargement de la page (GESTES.sceller, appelé par build.py et par
    tests/base/charger.js) : plus aucun geste ne s'y déclare ensuite.
@@ -14077,7 +14110,7 @@ const GESTES = (() => {
   'use strict';
 
   const ESPACES = Object.freeze(['public', 'lien', 'etablissement', 'societe', 'cabinet']);
-  const CHAMPS = Object.freeze(['espace', 'autorisation', 'jeton', 'avant', 'session', 'cible', 'action', 'rejouer', 'reponse', 'confirmation']);
+  const CHAMPS = Object.freeze(['espace', 'autorisation', 'jeton', 'avant', 'session', 'cible', 'action', 'rejouer', 'reponse', 'resultat', 'confirmation']);
   /** Les champs du résultat que le serveur lit lui-même, hors de la forme de la réponse. */
   const CHAMPS_DU_SERVEUR = Object.freeze(['type', 'id', 'uuid', 'session']);
   const catalogue = new Map();
@@ -14096,14 +14129,42 @@ const GESTES = (() => {
     return (colonnes.uuid !== undefined && colonnes.uuid.type === 'uuid') || (colonnes.id !== undefined && colonnes.id.type === 'uuid');
   }
 
+  /** Vrai pour un objet simple dont la seule clé est `cle` : { reference: … } ou { colonne: … }. */
+  function sorteA(sorte, cle) {
+    return sorte !== null && typeof sorte === 'object' && !Array.isArray(sorte) && Object.keys(sorte).join(',') === cle;
+  }
+
   /**
-   * La forme de la réponse d'un geste à jeton, contrôlée et gelée : un objet simple, champ → 'valeur' ou
-   * { reference: '<table>' } ; aucun champ que le serveur lit lui-même (type, id, uuid, session) ni qui finit par
-   * « _id » ; une référence vise une table du schéma désignée par un uuid.
+   * La table de la ligne du résultat d'un geste à jeton (resultat), qu'il déclare quand la forme de sa réponse lit une
+   * colonne de cette ligne ({ colonne }), et alors seulement : une table du schéma désignée par un uuid, qui a une
+   * politique de lecture ; null sinon.
    */
-  function formeDeLaReponse(nom, reponse) {
+  function tableDuResultat(nom, definition, reponse) {
+    const resultat = definition.resultat === undefined ? null : definition.resultat;
+    const litUneColonne = reponse !== null && typeof reponse === 'object'
+      && Object.values(reponse).some((sorte) => sorte !== null && typeof sorte === 'object' && Object.prototype.hasOwnProperty.call(sorte, 'colonne'));
+    if (resultat === null && litUneColonne) {
+      throw erreur(`${nom} : la forme de la réponse lit une colonne de la ligne du résultat : le geste déclare la table de cette ligne (resultat)`);
+    }
+    if (resultat !== null && !litUneColonne) {
+      throw erreur(`${nom} : resultat n'existe que pour un geste dont la forme de la réponse lit une colonne de la ligne du résultat ({ colonne })`);
+    }
+    if (resultat !== null && (!aUnUuid(resultat) || !__base.lectures.TABLES_AVEC_POLITIQUE.includes(resultat))) {
+      throw erreur(`${nom} : resultat est une table du schéma désignée par un uuid, qui a une politique de lecture`);
+    }
+    return resultat;
+  }
+
+  /**
+   * La forme de la réponse d'un geste à jeton, contrôlée et gelée : un objet simple, champ → 'valeur',
+   * { reference: '<table>' } ou { colonne: '<colonne>' } ; aucun champ que le serveur lit lui-même (type, id, uuid,
+   * session) ni qui finit par « _id » ; une référence vise une table du schéma désignée par un uuid ; une colonne est
+   * une valeur que Lire montre de la ligne même du résultat, dans la table `resultat` (tableDuResultat) :
+   * __base.lectures.valeurDeLaLigne, ni id, ni uuid, ni *_id, ni référence vers une autre ligne, ni colonne secrète.
+   */
+  function formeDeLaReponse(nom, reponse, resultat) {
     if (reponse === null || typeof reponse !== 'object' || Array.isArray(reponse)) {
-      throw erreur(`${nom} : reponse est un objet champ → 'valeur' ou { reference: '<table>' }`);
+      throw erreur(`${nom} : reponse est un objet champ → 'valeur', { reference: '<table>' } ou { colonne: '<colonne>' }`);
     }
     return Object.freeze(Object.fromEntries(Object.keys(reponse).map((champ) => {
       if (!/^[a-z][a-z0-9_]*$/u.test(champ) || CHAMPS_DU_SERVEUR.includes(champ) || champ.endsWith('_id')) {
@@ -14113,10 +14174,16 @@ const GESTES = (() => {
       if (sorte === 'valeur') {
         return [champ, 'valeur'];
       }
-      if (sorte === null || typeof sorte !== 'object' || Array.isArray(sorte) || Object.keys(sorte).join(',') !== 'reference' || !aUnUuid(sorte.reference)) {
-        throw erreur(`${nom} : le champ ${champ} de reponse vaut 'valeur' ou { reference: '<table du schéma désignée par un uuid>' }`);
+      if (sorteA(sorte, 'reference') && aUnUuid(sorte.reference)) {
+        return [champ, Object.freeze({ reference: sorte.reference })];
       }
-      return [champ, Object.freeze({ reference: sorte.reference })];
+      if (sorteA(sorte, 'colonne')) {
+        if (!__base.lectures.valeurDeLaLigne(resultat, sorte.colonne)) {
+          throw erreur(`${nom} : le champ ${champ} de reponse lit ${String(sorte.colonne)}, qui n'est pas une valeur de la ligne de ${resultat} que Lire montre (ni id, ni uuid, ni *_id, ni référence vers une autre ligne, ni colonne secrète, ni colonne d'une autre table)`);
+        }
+        return [champ, Object.freeze({ colonne: sorte.colonne })];
+      }
+      throw erreur(`${nom} : le champ ${champ} de reponse vaut 'valeur' ou { reference: '<table du schéma désignée par un uuid>' }, ou { colonne: '<colonne de la ligne du résultat>' }`);
     })));
   }
 
@@ -14181,7 +14248,8 @@ const GESTES = (() => {
     if (jeton === null && reponse !== null) {
       throw erreur(`${nom} : reponse n'existe que pour un geste à jeton`);
     }
-    const forme = reponse === null ? null : formeDeLaReponse(nom, reponse);
+    const resultat = tableDuResultat(nom, definition, reponse);
+    const forme = reponse === null ? null : formeDeLaReponse(nom, reponse, resultat);
     if (definition.session !== undefined && typeof definition.session !== 'boolean') {
       throw erreur(`${nom} : session est un booléen`);
     }
@@ -14199,6 +14267,7 @@ const GESTES = (() => {
       action: definition.action,
       rejouer: definition.rejouer || null,
       reponse: forme,
+      resultat,
       confirmation: definition.confirmation || null,
     }));
   }
@@ -14844,20 +14913,22 @@ __base.definir('outils', (() => {
           etablissementId: etablissement.id, parametres: { nom, auteur: auteur.name, etablissement: etablissement.nom },
         });
       }
-      return { type: 'users', id: compte.id, identifiant: valeur, role, nom, etablissement: etablissement.uuid };
+      return { type: 'users', id: compte.id, identifiant: valeur, role, etablissement: etablissement.uuid };
     },
     /* Une fois la cible contrôlée comme pour une demande neuve et le compte créé relu dans la portée de la session par
        le serveur (outils.resultat) : son identifiant (qui ne change jamais), à qui peut encore le voir par cette
-       création, son rôle et son nom d'aujourd'hui, l'établissement de la demande. */
+       création, son rôle d'aujourd'hui, l'établissement de la demande ; son nom, le serveur le lit lui-même. */
     rejouer(trace, donnees, session, outils) {
       const compte = outils.resultat;
       const identifiant = identifiantDuRejeu(outils, compte);
-      return { type: 'users', id: compte.id, identifiant: identifiant.identifiant, role: roleDuRejeu(outils, compte), nom: compte.name, etablissement: outils.cible.etablissement.uuid };
+      return { type: 'users', id: compte.id, identifiant: identifiant.identifiant, role: roleDuRejeu(outils, compte), etablissement: outils.cible.etablissement.uuid };
     },
-    /* Le compte créé (type, uuid), son identifiant, son rôle, son nom et l'établissement de la demande, relu dans la
-       portée de la session. */
-    reponse: { identifiant: 'valeur', role: 'valeur', nom: 'valeur', etablissement: { reference: 'etablissements' } },
-    confirmation: (resultat) => ({ cle_message: `confirmation.compte.creer.${resultat.role}`, parametres: { nom: resultat.nom, identifiant: resultat.identifiant } }),
+    /* Le compte créé (type, uuid), son identifiant, son rôle, son nom d'aujourd'hui (le texte tapé, que le serveur lit
+       sur la ligne du compte, relue dans la portée de la session) et l'établissement de la demande, relu dans la portée
+       de la session. */
+    reponse: { identifiant: 'valeur', role: 'valeur', nom: { colonne: 'name' }, etablissement: { reference: 'etablissements' } },
+    resultat: 'users',
+    confirmation: (reponse) => ({ cle_message: `confirmation.compte.creer.${reponse.role}`, parametres: { nom: reponse.nom, identifiant: reponse.identifiant } }),
   });
 
   GESTES.declarer('compte.modifier', {
@@ -15448,17 +15519,19 @@ __base.definir('outils', (() => {
         societeId: auteur.societe_id, categorie: 'acces', action: 'administrateur_cree', auteur, cibleType: 'users', cibleId: compte.id,
         nouvelles: { nom, portee: decrireLaPortee(tx, portee), autorisations_societe: casesPosees.apres },
       });
-      return { type: 'users', id: compte.id, identifiant: valeur, nom };
+      return { type: 'users', id: compte.id, identifiant: valeur };
     },
     /* Une fois la cible contrôlée comme pour une demande neuve et l'administrateur créé relu dans la portée de la
-       session par le serveur (outils.resultat) : son identifiant et son nom d'aujourd'hui. */
+       session par le serveur (outils.resultat) : son identifiant ; son nom, le serveur le lit lui-même. */
     rejouer(trace, donnees, session, outils) {
       const compte = outils.resultat;
-      return { type: 'users', id: compte.id, identifiant: identifiantDuRejeu(outils, compte).identifiant, nom: compte.name };
+      return { type: 'users', id: compte.id, identifiant: identifiantDuRejeu(outils, compte).identifiant };
     },
-    /* L'administrateur créé (type, uuid), son identifiant et son nom. */
-    reponse: { identifiant: 'valeur', nom: 'valeur' },
-    confirmation: (resultat) => ({ cle_message: 'confirmation.administrateur.creer', parametres: { nom: resultat.nom, identifiant: resultat.identifiant } }),
+    /* L'administrateur créé (type, uuid), son identifiant et son nom d'aujourd'hui (le texte tapé, que le serveur lit
+       sur la ligne du compte, relue dans la portée de la session). */
+    reponse: { identifiant: 'valeur', nom: { colonne: 'name' } },
+    resultat: 'users',
+    confirmation: (reponse) => ({ cle_message: 'confirmation.administrateur.creer', parametres: { nom: reponse.nom, identifiant: reponse.identifiant } }),
   });
 
   GESTES.declarer('administrateur.portee', {
@@ -16089,9 +16162,10 @@ __base.definir('outils', (() => {
       geste à jeton lève quand elle lit un droit de son auteur : ce contrôle va dans la cible, que le rejeu refait),
       puis l'inscription du jeton (le résultat sous son nom polymorphe). Enfin le résultat publié (une ligne rejouée
       que l'auteur ne voit pas est introuvable ; d'un geste à jeton, seulement les champs de la forme de sa réponse,
-      chaque référence relue dans la portée de la session, introuvable sinon, et aucun uuid dans un champ 'valeur'),
-      la confirmation et la réponse entière, vérifiées : une clé interdite, une clé symbole ou une erreur du geste
-      annule la transaction ;
+      dans son ordre : chaque référence relue dans la portée de la session, introuvable sinon ; chaque colonne de la
+      ligne du résultat lue par le serveur sur cette ligne, relue dans la portée et projetée comme Lire la montre ;
+      aucun uuid dans un champ 'valeur'), la confirmation (sur la réponse mise en forme, pour un geste à jeton) et la
+      réponse entière, vérifiées : une clé interdite, une clé symbole ou une erreur du geste annule la transaction ;
    7. écrit ou efface la session, pour les seuls gestes qui la changent, une fois les contrôles différés de la
       transaction passés et avant sa validation : une écriture de la session qui échoue jette la transaction, et le
       refus dit vrai, rien n'est écrit ; jusqu'à la validation, l'onglet lit encore la session d'avant
@@ -16391,11 +16465,12 @@ const serveur = (() => {
     const { donnees, completes, empreinte, jeton } = demande;
     const { session, base, cible, portee, deja } = tx.enLectureSeule(() => controler(tx, definition, geste, demande));
     const outils = Object.freeze({ ...base, cible });
+    const lectures = lecturesDeLaReponse(tx, session, outils.lire);
     if (deja !== null) {
       if (deja.empreinte_demande !== empreinte || deja.user_id !== session.user_id || deja.action !== geste) {
         throw new RefusMetier({ cle_message: 'refus.jeton.autre_demande' });
       }
-      return tx.enLectureSeule(() => repondre(tx, definition, geste, donnees, rejouer(tx, definition, portee, deja, completes, session, outils), true, outils.lire));
+      return tx.enLectureSeule(() => repondre(tx, definition, geste, donnees, rejouer(tx, definition, portee, deja, completes, session, outils), true, lectures));
     }
     const resultat = portee === null
       ? definition.action(tx, completes, session, outils)
@@ -16412,21 +16487,42 @@ const serveur = (() => {
         created_at: tx.maintenant(),
       });
     }
-    return repondre(tx, definition, geste, donnees, resultat, false, outils.lire);
+    return repondre(tx, definition, geste, donnees, resultat, false, lectures);
   }
 
-  /** La réponse d'un succès, vérifiée : le résultat publié, la confirmation ; rend { reponse, session }. */
-  function repondre(tx, definition, geste, donnees, resultat, rejoue, lecteur) {
-    const publication = publier(tx, definition, geste, resultat, rejoue, lecteur);
-    const confirmation = definition.confirmation === null ? null : definition.confirmation(publication.publie, donnees);
+  /**
+   * Les deux lectures de la réponse, dans la portée de la session et sur la transaction (les écritures de l'action
+   * comprises) : dansLaPortee, les lignes entières (outils.lire), qui relit une ligne désignée ; commeLire, les lignes
+   * projetées comme Lire les montre aux écrans (sans id ; une colonne « vue de la société » ou « vue de l'équipe » null
+   * au lecteur qu'elle ne nomme pas), qui lit les colonnes de la ligne du résultat ({ colonne }).
+   */
+  function lecturesDeLaReponse(tx, session, lire) {
+    return Object.freeze({
+      dansLaPortee: lire,
+      commeLire: __base.lectures.publique(() => ({ lecteur: tx, portee: __base.sessions.porteeDe(tx, session) })),
+    });
+  }
+
+  /**
+   * La réponse d'un succès, vérifiée : le résultat publié, puis la confirmation, et la réponse entière ; rend
+   * { reponse, session }. La confirmation d'un geste à jeton se calcule sur la réponse mise en forme, exactement ce qui
+   * sort (confirmation(reponse)), jamais sur le résultat brut ; celle d'un geste sans jeton, sur le résultat publié et
+   * les données de la demande (confirmation(resultat, donnees)).
+   */
+  function repondre(tx, definition, geste, donnees, resultat, rejoue, lectures) {
+    const { publie, session } = publier(tx, definition, geste, resultat, rejoue, lectures);
+    let confirmation = null;
+    if (definition.confirmation !== null) {
+      confirmation = definition.jeton === null ? definition.confirmation(publie, donnees) : definition.confirmation(publie);
+    }
     const reponse = Object.freeze({
       ok: true,
-      resultat: publication.publie,
+      resultat: publie,
       rejoue,
       confirmation: confirmation === null ? null : Object.freeze(confirmation),
     });
     __base.sortie.verifier(reponse, 'réponse du serveur');
-    return Object.freeze({ reponse, session: publication.session });
+    return Object.freeze({ reponse, session });
   }
 
   /** Le type d'une table dans une réponse : son nom polymorphe (cahier/2), ou son nom quand elle n'en a pas. */
@@ -16448,40 +16544,78 @@ const serveur = (() => {
     return Object.entries(valeur).some(([cle, sous]) => UUID_DANS_UN_TEXTE.test(cle) || porteUnUuid(sous));
   }
 
+  /** Vrai pour un champ de la forme qui lit une colonne de la ligne du résultat ({ colonne }). */
+  function estUneColonne(sorte) {
+    return typeof sorte === 'object' && Object.prototype.hasOwnProperty.call(sorte, 'colonne');
+  }
+
   /**
-   * Les champs d'un résultat d'un geste à jeton, tenus à la forme de sa réponse (definition.reponse) : seuls ses champs
-   * sortent, et un champ non déclaré, une valeur qui n'est pas des données, ou un champ 'valeur' qui porte un uuid (une
-   * ligne se désigne par { reference }, relue dans la portée), est une erreur du code ; une référence est null ou
-   * l'uuid d'une ligne de sa table que la session voit, relue par `lecteur` (la portée de la session), sinon
-   * Introuvable, sans rien rendre.
+   * La valeur d'un champ 'valeur' ou { reference } que rend l'action ou le rejeu : une valeur qui n'est pas des données,
+   * ou un champ 'valeur' qui porte un uuid (une ligne se désigne par { reference }, relue dans la portée), est une erreur
+   * du code ; une référence est null ou l'uuid d'une ligne de sa table que la session voit, relue dans la portée de la
+   * session, sinon Introuvable, sans rien rendre.
    */
-  function champsDeLaForme(definition, geste, champs, lecteur) {
+  function valeurRendue(geste, champ, sorte, valeur, lectures) {
+    if (sorte === 'valeur') {
+      if (!donneesSeules(valeur)) {
+        throw new ErreurTechnique(`${geste} : le champ ${champ} de la réponse n'est pas une valeur de données`, { motif: 'gestes' });
+      }
+      if (porteUnUuid(valeur)) {
+        throw new ErreurTechnique(`${geste} : le champ ${champ} de la réponse porte un uuid, que jamais un champ 'valeur' ne porte : une ligne se désigne par { reference }`, { motif: 'gestes' });
+      }
+      return valeur;
+    }
+    if (valeur === null) {
+      return null;
+    }
+    if (typeof valeur !== 'string') {
+      throw new ErreurTechnique(`${geste} : le champ ${champ} de la réponse désigne une ligne de ${sorte.reference} par son uuid`, { motif: 'gestes' });
+    }
+    if (lectures.dansLaPortee.parUuid(sorte.reference, valeur) === null) {
+      throw new Introuvable();
+    }
+    return valeur;
+  }
+
+  /**
+   * La ligne du résultat ({ type: table, uuid }) telle que Lire la montre à la session, pour une forme qui en lit des
+   * colonnes : relue dans la portée de la session et projetée (une colonne « vue de la société » ou « vue de l'équipe »
+   * vaut null au lecteur qu'elle ne nomme pas), jamais lue telle quelle dans la transaction ; Introuvable quand la
+   * session ne la voit pas. Un résultat d'une autre table que celle que le geste déclare (resultat) est une erreur du
+   * code.
+   */
+  function ligneCommeLire(definition, geste, lectures, { type, uuid }) {
+    if (type !== definition.resultat) {
+      throw new ErreurTechnique(`${geste} : le résultat est une ligne de ${type}, et la forme de la réponse lit les colonnes d'une ligne de ${definition.resultat}`, { motif: 'gestes' });
+    }
+    const ligne = lectures.commeLire.parUuid(type, uuid);
+    if (ligne === null) {
+      throw new Introuvable();
+    }
+    return ligne;
+  }
+
+  /**
+   * Les champs du résultat d'un geste à jeton, tenus à la forme de sa réponse (definition.reponse), dans son ordre :
+   * un champ que la forme ne déclare pas, ou un champ { colonne } que l'action ou le rejeu rend, est une erreur du code ;
+   * un champ 'valeur' ou { reference } sort quand l'action ou le rejeu le rend (valeurRendue) ; un champ { colonne }
+   * sort toujours, lu par le serveur sur la seule ligne du résultat (`ligne`, { type: table, uuid }), telle que Lire la
+   * montre à la session (ligneCommeLire).
+   */
+  function champsDeLaForme(definition, geste, champs, lectures, ligne) {
     const forme = definition.reponse;
-    Object.entries(champs).forEach(([champ, valeur]) => {
+    Object.keys(champs).forEach((champ) => {
       if (!Object.prototype.hasOwnProperty.call(forme, champ)) {
         throw new ErreurTechnique(`${geste} : le champ ${champ} n'est pas dans la forme de la réponse`, { motif: 'gestes' });
       }
-      const sorte = forme[champ];
-      if (sorte === 'valeur') {
-        if (!donneesSeules(valeur)) {
-          throw new ErreurTechnique(`${geste} : le champ ${champ} de la réponse n'est pas une valeur de données`, { motif: 'gestes' });
-        }
-        if (porteUnUuid(valeur)) {
-          throw new ErreurTechnique(`${geste} : le champ ${champ} de la réponse porte un uuid, que jamais un champ 'valeur' ne porte : une ligne se désigne par { reference }`, { motif: 'gestes' });
-        }
-        return;
-      }
-      if (valeur === null) {
-        return;
-      }
-      if (typeof valeur !== 'string') {
-        throw new ErreurTechnique(`${geste} : le champ ${champ} de la réponse désigne une ligne de ${sorte.reference} par son uuid`, { motif: 'gestes' });
-      }
-      if (lecteur.parUuid(sorte.reference, valeur) === null) {
-        throw new Introuvable();
+      if (estUneColonne(forme[champ])) {
+        throw new ErreurTechnique(`${geste} : le champ ${champ} de la réponse est une colonne de la ligne du résultat, que le serveur lit lui-même : ni l'action ni le rejeu ne le rendent`, { motif: 'gestes' });
       }
     });
-    return champs;
+    const lue = definition.resultat === null ? null : ligneCommeLire(definition, geste, lectures, ligne);
+    return Object.fromEntries(Object.entries(forme)
+      .filter(([champ, sorte]) => estUneColonne(sorte) || Object.prototype.hasOwnProperty.call(champs, champ))
+      .map(([champ, sorte]) => [champ, estUneColonne(sorte) ? lue[sorte.colonne] : valeurRendue(geste, champ, sorte, champs[champ], lectures)]));
   }
 
   /**
@@ -16492,7 +16626,7 @@ const serveur = (() => {
    * Aucun résultat, à la demande neuve comme au rejeu, ne porte une clé symbole, que la forme ne lit pas et que le reste
    * de l'objet recopierait : ici, au premier niveau ; plus bas, __base.sortie.verifier la refuse.
    */
-  function publier(tx, definition, geste, resultat, rejoue, lecteur) {
+  function publier(tx, definition, geste, resultat, rejoue, lectures) {
     if (resultat === null || typeof resultat !== 'object' || Array.isArray(resultat) || typeof resultat.type !== 'string' || resultat.id === undefined) {
       throw new ErreurTechnique(`${geste} : l'action rend un objet { type, id, ... }`, { motif: 'gestes' });
     }
@@ -16505,11 +16639,12 @@ const serveur = (() => {
     if (ligne === null) {
       throw new ErreurTechnique(`${geste} : le résultat ${type} n'a pas d'uuid`, { motif: 'gestes' });
     }
-    if (rejoue && lecteur.un(type, id) === null) {
+    if (rejoue && lectures.dansLaPortee.un(type, id) === null) {
       throw new Introuvable();
     }
-    const champs = definition.reponse === null ? autres : champsDeLaForme(definition, geste, autres, lecteur);
-    const publie = Object.freeze({ type: typePublic(type), uuid: ligne[colonne], ...champs });
+    const uuid = ligne[colonne];
+    const champs = definition.reponse === null ? autres : champsDeLaForme(definition, geste, autres, lectures, { type, uuid });
+    const publie = Object.freeze({ type: typePublic(type), uuid, ...champs });
     __base.sortie.verifier(publie, `résultat de ${geste}`);
     return { publie, session: session === undefined ? null : session };
   }

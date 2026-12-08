@@ -441,6 +441,25 @@ __base.definir('lectures', (() => {
     return projections.get(table);
   }
 
+  /** Les sortes d'une colonne qui sont une valeur de la ligne même (projectionDe), et non une ligne désignée. */
+  const SORTES_D_UNE_VALEUR_DE_LA_LIGNE = Object.freeze(['valeur', 'vue_de_la_societe', 'vue_de_l_equipe']);
+
+  /**
+   * Vrai quand Lire montre `colonne` comme une valeur de la ligne même de `table` : la table a une politique de lecture,
+   * et la colonne est dans sa projection, recopiée ou « vue de la société » ou « vue de l'équipe », et n'est pas de type
+   * uuid. C'est ce qu'un champ { colonne } de la forme de la réponse d'un geste à jeton peut lire (gestes.js). Jamais
+   * donc : id (une désignation, ou omise), une colonne *_id ou toute autre référence vers une autre ligne (comme
+   * cree_par), une valeur json qui déclare des références, uuid ni une autre colonne de type uuid, une colonne secrète
+   * (omise), ni une colonne d'une autre table ou d'une table sans politique.
+   */
+  function valeurDeLaLigne(table, colonne) {
+    if (!Object.prototype.hasOwnProperty.call(POLITIQUES, table)) {
+      return false;
+    }
+    const element = projectionDe(table).find((candidat) => candidat.colonne === colonne);
+    return element !== undefined && SORTES_D_UNE_VALEUR_DE_LA_LIGNE.includes(element.sorte) && definitionDe(table).colonnes[colonne].type !== 'uuid';
+  }
+
   /**
    * Le lecteur des écrans (Lire) pour un fournisseur de { lecteur, portee } : les lignes visibles, projetées ; une
    * référence vers une ligne que la session ne voit pas vaut null, comme une référence vide.
@@ -593,7 +612,7 @@ __base.definir('lectures', (() => {
   }
 
   return Object.freeze({
-    creer, publique, projectionDe, designation, tablesSansPolitique, TABLES_AVEC_POLITIQUE: Object.freeze(Object.keys(POLITIQUES).sort()),
+    creer, publique, projectionDe, designation, valeurDeLaLigne, tablesSansPolitique, TABLES_AVEC_POLITIQUE: Object.freeze(Object.keys(POLITIQUES).sort()),
   });
 })());
 

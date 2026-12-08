@@ -122,7 +122,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - Tant qu'aucun document de l'établissement n'est numéroté, l'éditeur corrige le territoire par sa procédure, inscrite au journal des événements de l'établissement et au journal d'audit ; ensuite, la société ferme l'ancien établissement pour cessation et en ouvre un nouveau sur le même établissement, dont l'éditeur libère le SIRET par sa procédure.
     - Une revérification négative après la validation alerte le propriétaire et l'éditeur sans rien bloquer ; chaque écart relevé après la validation reste, une seule fois, dans l'« À faire » de l'espace de la société jusqu'à ce que le propriétaire, ou, pour un établissement, un administrateur qui peut rouvrir cet établissement, dise « C'est vérifié », geste inscrit au journal d'audit.
   - La même procédure postale sert à récupérer le compte du propriétaire et à libérer un SIREN ou un SIRET pris à tort ; un titulaire évincé obtient, par la procédure de l'éditeur, la révocation de la société qui a pris son SIREN.
-  - Chaque fournisseur externe (INSEE, INPI, envoi recommandé, annuaire de l'Ordre des experts-comptables, SUPER PDP, antivirus) est derrière une interface, avec une implémentation factice pour les tests et le semis ; ses clés ne sont jamais dans le dépôt.
+  - Chaque fournisseur externe (INSEE, INPI, envoi recommandé, annuaire de l'Ordre des experts-comptables, SUPER PDP, antivirus) est derrière une interface, avec une implémentation factice pour les tests ; ses clés ne sont jamais dans le dépôt.
 
 - Type d'activité de la société (décision du 08/12/2026) : à l'inscription, un menu sans valeur par défaut fait choisir le type d'activité de la société.
   - Les types, dans cet ordre :

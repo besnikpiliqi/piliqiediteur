@@ -1596,7 +1596,7 @@ le contrôle C18 de `maquette/outils/verifier.py` le vérifie (`0-lire-ce-cahier
 | 1 | Protocole de rigueur (prioritaire sur toutes les autres règles) | 3. Tests : Claude ne lance aucun test | `tests-generaux.md` | L01 ; CT1 | général |
 | 1 | Protocole de rigueur (prioritaire sur toutes les autres règles) | 4. Si un test échoue dans la CI, | `tests-generaux.md` | L01 | général |
 | 1 | Protocole de rigueur (prioritaire sur toutes les autres règles) | 5. Avant chaque commit, lancer `vendor/bin/pint --dirty --format agent`. | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte ; la tâche Pint de la CI refuse un fichier mal formaté |
-| 1 | Protocole de rigueur (prioritaire sur toutes les autres règles) | 6. Semis : arrêté. Aucun lot ne crée | `tests-generaux.md` | L03 ; CT1 | général |
+| 1 | Protocole de rigueur (prioritaire sur toutes les autres règles) | 6. Semis : supprimé (décision de l'éditeur du | `tests-generaux.md` | L03 ; CT1 | général |
 | 1 | Protocole de rigueur (prioritaire sur toutes les autres règles) | 7. Types : jamais de `@var`, `@phpstan-var` ni | `tests-generaux.md` | L01 | général |
 | 1 | Protocole de rigueur (prioritaire sur toutes les autres règles) | 8. Écrans et gestes : pas de maquette, | `tests-generaux.md` ; `module-01-socle.md` ; `module-19-ecrans-communs.md` | L06 ; L86 | écran ou geste |
 | 1 | Protocole de rigueur (prioritaire sur toutes les autres règles) | 9. Modèles des agents (paramètres `model` et `effort` | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (modèles des agents) |

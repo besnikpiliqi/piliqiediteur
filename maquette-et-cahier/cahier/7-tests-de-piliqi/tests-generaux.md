@@ -603,7 +603,7 @@ Chacun est écrit en L03 et couvre chaque table qu'un lot ajoute sans rien écri
   - `demonstration.md` · Ses tables sont celles de la base de
   - `cahier/2` · RG-BD-08
 - **Données de départ** : `tests/Fixtures/schema-du-cahier.json`, copie de `SCHEMA` de la maquette (tiré de
-  `cahier/2` par `generer_schema.py`), jamais modifiée à la main : pour chaque table, ses colonnes, leur type, leur
+  `cahier/2-base-de-donnees/` par `generer_schema.py`), jamais modifiée à la main : pour chaque table, ses colonnes, leur type, leur
   nullité, ses unicités, ses clés et ses contrôles, avec leurs noms ; `tests/Fixtures/lots-faits.json`.
 - **Geste** : pour chaque table du fichier qu'un lot fait a créée, comparer au catalogue de PostgreSQL.
 - **Résultat attendu** : mêmes tables, mêmes colonnes (nom, type, `NOT NULL`), mêmes contraintes sous les mêmes noms ;
@@ -744,7 +744,7 @@ Chacun est écrit en L03 et couvre chaque table qu'un lot ajoute sans rien écri
 ### `tests/Feature/Tenancy/VerifierIsolationTest` · `test_chaque_defaut_plante_est_trouve_et_nomme`
 
 - **Lot** : L03 ; chaque lot qui crée une table ajoute au fournisseur de données un défaut planté par contrôle de sa
-  table (« Contrôles par table » de `cahier/2`).
+  table (« Contrôles par table » de `cahier/2-base-de-donnees/0-controle-verifier-isolation.md`).
 - **Groupe** : aucun.
 - **Règles protégées** :
   - `CLAUDE.md` · 2. À chaque modification, vérifier l'isolation des sociétés

@@ -5,3 +5,21 @@
 - S102 : listes de l'établissement en cartes sur téléphone ; images téléphone à refaire.
 - S57 : listes chargées par période ; une autre période ou la recherche dans toutes les périodes ouvre une nouvelle page.
 - Q3 (éditeur) : app-cabr2.js montre encore la grille des graphiques au cabinet : à retirer (ni cabinet ni expert-comptable déclaré ne voient les graphiques).
+
+# Points ouverts des règles d'argent (pour le relecteur TVA et caisse)
+- CLAUDE.md « Ensuite plus rien ne s'arrondit » : exception de l'arrondi de la CA3 à l'euro (S16) ; « aucune TVA ne s'affiche en franchise en base » : ajouter l'activité exonérée (S96) ; rappels « ligne par ligne » et « jamais recalculer la TVA d'un total » : exceptions de la marge et de la globalisation.
+- Base HT d'un encaissement de services : part TTC (facture-electronique.md, cumul par taux) et TVA (S19, prorata du TTC) : une seule répartition gardée ?
+- Société sans cabinet lié : aucune période « déclarée » ; peut-elle noter ses déclarations faites hors de PILIQI (S94, S98) ?
+- Exercice décalé (S15) : d'où vient le crédit de départ, où commence la chaîne ?
+- Guyane et Mayotte dans TvaDeLaPeriode et la CA3 d'une société qui a d'autres établissements.
+- Nature de charge par ligne (S18) : maquette à aligner (travaille par type).
+- Recharges (débours) et ventes à distance (OSS) dans la CA3 : non tranché.
+- Corse : taux appliqués à un bien livré depuis la métropole : mécanisme à concevoir.
+- Modèle M6-b : ligne sur la marge dans les colonnes « PU HT » et « Total HT » : image à faire accepter.
+- Acomptes : acompte sur devis avec ligne sur la marge, devis annulé après acompte (« rien n'est remboursé »), série du reçu d'acompte, écran absent de la maquette.
+- Codes e-reporting de la marge (TMA1) à relire.
+- societe-et-etablissements.md : régime « activité exonérée », régime daté, fin du simplifié (S15), alerte 1 100 000 € (S16), ligne 95 (S96) — confiés à l'agent société.
+# Corrections maquette repérées (charges)
+- app-real3.js : info-bulle « exigibilité des services viendra avec la comptabilité » contredit S19, S98.
+- app-fin2.js : compteur sur le menu TVA (aucun menu n'affiche de nombre).
+- Tableau de bord de l'établissement : un seul graphique ; S153 garde les dix-neuf.

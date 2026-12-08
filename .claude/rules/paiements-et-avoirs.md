@@ -2,8 +2,8 @@
 paths:
   - "app/Domain/Facturation/**"
   - "tests/Feature/Facturation/**"
-  - "**/*{Paiement,Avoir,Encaissement,ContrePassation,Imputation,Credit,Recu,Jeton,Repet}*"
-  - "**/*{Paiement,Avoir,Encaissement,ContrePassation,Imputation,Credit,Recu,Jeton,Repet}*/**"
+  - "**/*{Paiement,Avoir,Encaissement,ContrePassation,Imputation,Credit,Recu,Jeton,Repet,Acompte}*"
+  - "**/*{Paiement,Avoir,Encaissement,ContrePassation,Imputation,Credit,Recu,Jeton,Repet,Acompte}*/**"
 ---
 # Paiements et avoirs, demandes répétées
 
@@ -11,11 +11,13 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
 
 ## Décisions de l'éditeur
 
-- Paiements et avoirs : le montant d'un paiement est égal au total imputé sur les factures.
+- Paiements et avoirs : le montant d'un paiement est égal au total imputé sur les factures, ou sur le reçu d'un acompte.
   - Modes de règlement :
     - Une vente se règle en un ou plusieurs modes (espèces, carte bancaire, chèque, virement, prélèvement ; le prélèvement n'est pas proposé à la caisse), d'un seul geste, à la caisse comme sur une facture, chaque part étant un paiement.
     - À la caisse, les parts et le crédit d'avoir égalent exactement le total à payer, et seule la part en espèces rend la monnaie.
     - Sur une facture, leur somme ne dépasse jamais le restant dû.
+  - Acompte :
+    - Un acompte reçu avant la facture est un paiement d'un mode, imputé sur sa facture d'acompte ou son reçu d'acompte ; la facture finale le déduit de son net à payer, et ses paiements ne portent que sur ce qui reste (voir « Documents de vente »).
   - Crédit d'avoir :
     - Il ne fait entrer aucun argent : il s'affiche comme le mode « Avoir » (le crédit du client, imputé d'office, ou un bon d'avoir, dont on saisit le numéro) et s'enregistre comme une imputation, jamais comme un paiement d'un mode.
   - Correction d'un paiement :

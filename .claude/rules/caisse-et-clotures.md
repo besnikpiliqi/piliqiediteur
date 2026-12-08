@@ -20,6 +20,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - L'établissement clôture sa journée par un bouton, selon les autorisations, sans jamais être bloqué par une caisse personnelle restée ouverte : la clôture du jour la ferme d'office, avec la mention « fermée automatiquement » sur son relevé, et son minuit ferme toute caisse personnelle qui ne l'a pas été.
     - Le propriétaire, un responsable ou une personne autorisée à clôturer la journée peut aussi la fermer pour le vendeur.
     - Le bouton « Fermer ma caisse » reste toujours visible ; sans vente ni encaissement à fermer, il est grisé, avec la bulle « Aucune vente ni encaissement à fermer. » (décision du 07/12/2026).
+    - Le relevé d'une caisse personnelle compte à part de ses encaissements les sorties d'espèces des rachats qu'elle a payés, chacune justifiée par son rachat (décision du 07/12/2026, voir « Achats et stock »).
     - La fenêtre de confirmation prévient qu'ensuite plus aucune vente n'est possible ce jour-là, et la caisse refuse toute vente jusqu'à son minuit.
     - Sans clôture manuelle, la clôture automatique le fait, passé son minuit, et les journées manquées sont rattrapées dans l'ordre.
     - Un ticket Z est produit chaque jour du calendrier, dimanches et jours de fermeture habituelle compris, à partir de la première vente de l'établissement, même à zéro, tant que l'établissement n'est pas fermé, et numéroté selon l'année de la journée clôturée. Rien n'est déclaré à l'administration pour un jour sans opération.
@@ -27,18 +28,20 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - Toutes les ventes et leurs règlements entrent dans les clôtures et les grands totaux.
     - Chaque clôture du jour garde, calculés une seule fois depuis les montants enregistrés et jamais recalculés :
       - ses ventes aux particuliers et leurs avoirs, chacun avec son nombre et ses montants par taux, puis leur net, qui est la base de l'e-reporting ;
+      - les lignes sur la marge de ses ventes et de leurs avoirs, qui n'entrent dans aucun montant par taux des lignes au régime général ni dans leur net : à part, par taux, avec le HT et la TVA de leur marge et leur part hors marge ;
+      - les acomptes reçus, avec leur TVA par taux ; un même montant ne compte qu'une fois dans les ventes et les grands totaux, pour tout client : l'acompte au jour de son encaissement, sa vente finale pour ce qui reste après ses acomptes, la part de biens de l'acompte d'un particulier entrant ainsi dans le net de son jour ;
       - les factures aux professionnels et leurs avoirs, à titre d'information ;
       - les encaissements par mode de paiement, contre-passations déduites, chaque paiement comptant dans une seule clôture : celle du jour où il est enregistré, ou la suivante s'il l'est après la clôture de ce jour ;
       - le crédit d'avoir utilisé, à part des encaissements ;
       - les grands totaux perpétuels de l'établissement après le dernier document qu'elle compte.
-    - Ventes et encaissements diffèrent quand un client garde un crédit d'avoir ou paie plus tard.
+    - Ventes et encaissements diffèrent quand un client garde un crédit d'avoir, verse un acompte ou paie plus tard.
   - Ticket Z :
     - Un ticket Z s'écrit en une seule fois, numéroté, et ne se modifie ni ne se supprime.
     - Tout son contenu, séquences comprises, est signé au journal des événements ; la dernière journée close, la clôture précédente et ce que compte une clôture se lisent au registre signé.
     - Un ticket Z qui n'a pas été produit par la clôture de sa journée arrête la clôture de l'établissement et prévient l'éditeur ; il est retiré sur pièces par la procédure de l'éditeur, inscrite au journal d'audit et au journal des événements de l'établissement, puis le vrai ticket Z de la journée est produit.
   - Fiche d'une clôture :
     - Elle ouvre chaque ticket et chaque avoir qu'elle compte pour qui peut voir ce document ; une personne qui ne voit que ses ventes y voit les totaux de l'établissement et le détail de ses seuls documents.
-    - Elle montre aussi, en français, l'aperçu de ce que l'e-reporting déclarera pour la journée (totaux par catégorie et par taux, opérations non soumises à la TVA en France comprises) : une vente en franchise en base, comme une vente en France à 0 % hors franchise, s'y range en livraison de biens ou en prestation de services selon la nature de la ligne, au taux 0 % ; un export ou une livraison vers un DOM à un particulier s'y range parmi les opérations non soumises à la TVA en France, au taux 0 %.
+    - Elle montre aussi, en français, l'aperçu de ce que l'e-reporting déclarera pour la journée (totaux par catégorie et par taux, opérations non soumises à la TVA en France comprises) : une vente en franchise en base, comme une vente en France à 0 % hors franchise, s'y range en livraison de biens ou en prestation de services selon la nature de la ligne, au taux 0 % ; un export ou une livraison vers un DOM à un particulier s'y range parmi les opérations non soumises à la TVA en France, au taux 0 % ; une ligne sur la marge, dans la catégorie « TVA sur la marge », par taux, avec le HT et la TVA de sa marge.
   - Menus :
     - Le menu des relevés de caisse s'appelle « Ma caisse » pour qui tient une caisse sans voir les relevés de toute l'équipe, « Les caisses » pour les autres, qui y voient aussi les caisses encore ouvertes.
     - Dans l'espace d'administration, la page « Les caisses » réunit, pour le propriétaire et chaque administrateur, les relevés et les caisses encore ouvertes de chaque établissement de sa portée où il voit les relevés de toute l'équipe.
@@ -58,7 +61,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - À la fermeture définitive d'un établissement (cessation, cession) : clôtures mensuelle et de l'exercice et archive signées finales. Une fermeture temporaire ne clôture que ses journées ; une réouverture après une cessation garde les clôtures finales déjà faites.
     - À la résiliation de la société : clôtures journalière, mensuelle et de l'exercice et archive signées finales, automatiques.
   - Conservation et effacements :
-    - Les documents, registres, journaux des événements et le journal d'audit des opérations se conservent 10 ans, sans aucune purge, même après la résiliation.
+    - Les documents, registres, journaux des événements et le journal d'audit des opérations se conservent 10 ans, sans aucune purge, même après la résiliation, hors les effacements ci-dessous.
     - Seules s'effacent, à leur échéance :
       - les traces techniques (adresse IP et navigateur, après 1 an) ;
       - les copies de pièces de la vérification (dès la décision) ;
@@ -68,7 +71,11 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
       - les invitations d'un cabinet, acceptées ou non, 48 heures après leur fin, et 7 jours après pour une invitation refusée (l'acceptation et le refus restent prouvés au journal d'audit) ;
       - les entrées d'audit de gestion des accès (après 5 ans) ;
       - les vérifications d'une société, ses codes de courrier et les entrées d'audit de sa vérification (5 ans après la fin de la relation) ;
+      - l'identité du vendeur d'une ligne du livre de police (nom, prénoms, domicile, nature, numéro, date et autorité de la pièce), le lendemain du dixième anniversaire de la clôture de l'exercice de son inscription ; la ligne reste, avec son numéro d'ordre, sa date, la qualité du vendeur, ses objets, ses prix et son mode de règlement, et la base ne permet sur elle que cet effacement, par une seule fonction, journalisée ;
+      - après la livraison de l'export complet d'une société ou d'un cabinet qui part, ses données : aussitôt sur son instruction écrite, sinon chacune au terme de son délai légal, gardée jusque-là en lecture seule ; PILIQI ne garde que ses propres pièces (factures d'abonnement, comptabilité, attestation de l'éditeur délivrée, attestation de départ).
   - Mode d'entraînement de la caisse : aucun. La démonstration publique est une page à part, hors de PILIQI, qui n'enregistre rien (`demonstration.md`) ; le journal des événements n'écrit jamais de JET 100 ni 105.
   - Attestation :
     - Une attestation de l'éditeur par établissement, même pour plusieurs établissements d'une même société.
+    - C'est une attestation individuelle, conforme au modèle de l'administration ; PILIQI dit partout « caisse sécurisée », jamais « certifiée », faute de certificat d'un organisme accrédité.
+    - L'attestation et les aides citent, pour l'obligation de la caisse, l'art. L. 216-40 du CIBS (ancien art. 286, I, 3° bis du CGI) et, pour la preuve par l'attestation, les art. 286, I, 3° bis et 1770 duodecies du CGI, dans leur rédaction issue de la loi n° 2026-103 du 19/02/2026.
     - Le volet 2 de chacune est signé par le représentant légal de la société ou son mandataire, dans l'application par le propriétaire qui a validé la société en saisissant le code du courrier recommandé envoyé au nom du représentant légal, ou à la main ; un propriétaire devenu propriétaire par transmission signe à la main.

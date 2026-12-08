@@ -5,8 +5,8 @@ paths:
   - "app/Domain/Achats/**"
   - "tests/Feature/Facturation/**"
   - "tests/Feature/Achats/**"
-  - "**/*{Prix,Tva,Taux,Arrondi,Remise,Montant,Bareme,Calcul,Exoneration,Detaxe,Export,Vies,Nature}*"
-  - "**/*{Prix,Tva,Taux,Arrondi,Remise,Montant,Bareme,Calcul,Exoneration,Detaxe,Export,Vies,Nature}*/**"
+  - "**/*{Prix,Tva,Taux,Arrondi,Remise,Montant,Bareme,Calcul,Exoneration,Detaxe,Export,Vies,Nature,Marge,Occasion,DepotVente,Acompte}*"
+  - "**/*{Prix,Tva,Taux,Arrondi,Remise,Montant,Bareme,Calcul,Exoneration,Detaxe,Export,Vies,Nature,Marge,Occasion,DepotVente,Acompte}*/**"
 ---
 # Prix et TVA des ventes, ventes hors de France
 
@@ -26,7 +26,15 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - Ces trois formules restent celles du nouveau PILIQI (décision du 07/12/2026) ; le bouton « Essayer le barème » montre le prix obtenu avant tout enregistrement, sans rien écrire.
     - Un prix qui deviendrait 0 € (pour un prix en 9, un prix sous 5 €) reste tel quel.
   - Taux de TVA
-    - Le taux de TVA se saisit librement, 20 % par défaut (8,5 % pour un établissement dont le territoire est la Guadeloupe, la Martinique ou La Réunion).
+    - Le taux de TVA se choisit dans la liste des taux en vigueur, à la date de l'opération, dans le territoire où elle est située, 20 % par défaut (8,5 % pour un établissement dont le territoire est la Guadeloupe, la Martinique ou La Réunion).
+      - Ce territoire est celui de l'établissement pour une vente au comptoir ; pour un bien transporté de la métropole continentale vers la Corse, c'est la Corse.
+      - Métropole continentale : 20 %, 10 %, 5,5 %, 2,1 % et 0 %.
+      - Corse : 20 %, 13 % (produits pétroliers), 10 %, 5,5 %, 2,1 %, 0,9 % et 0 %.
+      - Guadeloupe, Martinique et La Réunion : 8,5 %, 2,1 %, 1,75 %, 1,05 % et 0 %.
+      - La liste est datée et se met à jour d'elle-même à la date d'effet de chaque loi publiée.
+    - 0 % se choisit seulement avec son fondement : le taux nul de la liste, ou une exonération avec son article.
+    - Un bien qui relève de plusieurs taux dérogatoires prend le plus bas, que PILIQI propose et que l'établissement confirme.
+    - Guyane et Mayotte (décision du 08/12/2026) : la TVA n'y existe pas ; un établissement de ces territoires vend sans aucune ligne de TVA, avec la mention « TVA non applicable, article L. 211-7 du CIBS », n'a pas de déclaration de TVA et ne transmet ses ventes ni en facture électronique ni en e-reporting ; l'octroi de mer n'est pas calculé, ce que dit la création de l'établissement. Saint-Martin, Saint-Barthélemy et Saint-Pierre-et-Miquelon restent hors de PILIQI : la création d'un établissement de leurs communes est refusée, avec cette raison.
     - Une ligne de produit prend le taux de sa fiche.
   - Remises et prix dérogatoires
     - Accorder une remise, fixer le prix d'un service (son prix de référence au catalogue comme celui d'une ligne) et fixer le prix d'une ligne de produit différent de sa fiche exigent l'autorisation « accorder des remises et fixer le prix d'un service ».
@@ -38,6 +46,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Calcul d'une vente
     - Toute vente, à un particulier comme à un professionnel, ticket, facture, avoir ou devis, se calcule une seule fois, à son enregistrement, depuis les prix TTC, ligne par ligne.
     - Le TTC de chaque ligne est quantité × PU TTC, remise déduite, la remise arrondie une fois au centime ; le TTC payé est la somme des lignes.
+    - Seule exception légale : la TVA et le HT d'une ligne vendue sur la marge se calculent sur sa marge, à part des lignes au régime général (voir « TVA sur la marge ») ; tout ce qui suit sur la TVA et le HT ne vaut que pour ces dernières.
     - La TVA de chaque ligne est son TTC × taux ÷ (1 + taux), arrondie une fois au centime le plus proche (un demi-centime exact s'arrondit au centime supérieur) ; son HT est son TTC moins cette TVA : chaque ligne retombe pile sur son TTC.
     - Pour chaque taux, la TVA du taux est celle du TTC de ses lignes, arrondie de même, et non son TTC moins son HT arrondi : un article seul à 9,99 € fait 8,32 € HT, comme son PU HT affiché.
     - Quand la somme des TVA des lignes d'un taux s'écarte de celle du taux, l'écart se corrige d'un centime par ligne au plus, sur autant de lignes qu'il faut.
@@ -53,6 +62,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - La quantité × le PU HT, remise déduite, s'écarte du HT de la ligne de moins de deux centimes, jusqu'à 10 000 articles, même sur une ligne qui reçoit le centime d'ajustement ; une ligne d'avoir ne reçoit le centime d'un avoir que s'il l'y garde.
     - Il reste celui de la facture électronique.
   - PU HT affiché
+    - Une ligne sur la marge ne montre nulle part de PU HT ni de « PU HT exact ».
     - Partout où PILIQI le montre (fiches des produits et des services, caisse, lignes des formulaires de vente, où il ne se saisit jamais, fiches et listes, PDF des factures, avoirs, devis et ventes sans TVA française, page publique du devis, aides et messages), le PU HT d'une vente est celui d'un article, calculé comme la ligne d'un seul article, par une seule fonction du domaine, jamais tel qu'il est enregistré.
     - Il vaut son PU TTC moins la TVA d'un article, cette TVA étant le PU TTC × taux ÷ (1 + taux) arrondie une fois au centime le plus proche, un demi-centime exact au centime supérieur (9,99 € TTC à 20 % : TVA 1,67 €, PU HT 8,32 € ; 10,00 € : 8,33 € ; 0,99 € : 0,82 €).
     - Seul le PDF d'un document qui montre le PU HT écrit aussi en petit, sous chaque article, son « PU HT exact » enregistré, avec ses six décimales, celui de la facture électronique (modèle M6-b).
@@ -66,19 +76,45 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - Bornes : ce qui reste garde une TVA à un centime au plus de celle de son TTC, et l'une et l'autre un HT à moins de deux centimes de leur quantité × le PU HT, remise déduite.
     - L'avoir qui solde une ligne, comme celui qui la rend en entier, en rend donc une TVA à un centime au plus de celle de son TTC.
     - Faute d'assez de lignes rendues en partie qui puissent recevoir un centime (un avoir qui ne rend que des lignes entières, par exemple), l'avoir garde les montants de ses lignes, leurs écarts s'additionnent, et la TVA d'un taux peut s'écarter de plusieurs centimes de celle de son TTC (9 articles différents à 25,00 € TTC à 20 %, dont les trois premiers ont reçu le centime à la vente, rendus en entier : 62,52 € HT et 12,48 € de TVA pour 75,00 €, dont la TVA est 12,50 €).
+  - Acomptes
+    - La TVA d'un acompte reçu avant la facture, quand la vente en porte, est exigible à son encaissement, pour un bien comme pour un service ; elle se calcule une seule fois, à son enregistrement, et se garde.
+    - Son TTC se répartit entre les taux au prorata du TTC de chaque taux du devis qu'il paie, en parts calculées en cumul dans l'ordre des taux, arrondies chacune au centime le plus proche (un demi-centime exact au centime supérieur), leur somme égalant l'acompte ; la TVA de chaque part est sa part × taux ÷ (1 + taux), arrondie une fois de même.
+    - La facture finale se calcule comme toute vente, sur toutes ses lignes, puis déduit le TTC et la TVA de ses acomptes ; la TVA exigible à la livraison est, par taux, celle de la facture moins celle de ses acomptes.
+    - Exemple : un devis de 1 000,00 € TTC à 20 % et un acompte de 300,00 € : TVA de l'acompte 50,00 € ; TVA de la facture 166,67 € ; exigible à la livraison 116,67 € pour 583,33 € HT ; reste à payer 700,00 €.
   - Ventes exonérées et franchise
     - Une vente exonérée (export, livraison vers un DOM, livraison intracommunautaire) se paie au prix hors taxe, calculé de la même façon, sans TVA.
-    - Un établissement en franchise en base vend à 0 % au même prix TTC, avec la mention « TVA non applicable, art. 293 B du CGI ».
+    - Un établissement en franchise en base vend à 0 % au même prix TTC, avec la mention « TVA non applicable, article L. 233-3 du CIBS » (voir « Documents de vente » pour les mentions).
+  - TVA sur la marge (biens d'occasion)
+    - Hors franchise en base, se taxent de plein droit sur la marge la revente d'un objet d'occasion acheté à un particulier, à un assujetti qui n'est pas redevable de la TVA ou à un assujetti-revendeur qui a lui-même appliqué la marge, et la vente d'un objet reçu en dépôt-vente.
+    - Taux : celui que le bien aurait neuf dans le territoire de l'établissement, pris dans la liste des taux (le taux normal par défaut, 5,5 % pour un livre en métropole), jamais le taux réduit des objets d'art, qui ne vaut pas sur la marge.
+    - Base, objet par objet : la marge d'une ligne est son TTC, remise déduite, moins le prix d'achat de l'objet.
+      - Le prix d'achat est celui que facture le vendeur ou qu'inscrit le livre de police (pour un objet d'un lot, sa part du prix : voir « Achats et stock »), transport compris s'il est stipulé « franco » ; ni les frais de remise en état (qui portent leur propre TVA, déductible), ni les commissions, ni les frais financiers de l'achat ne s'en déduisent.
+      - Une marge négative donne une base nulle et ne réduit la marge d'aucune autre ligne.
+      - Un objet dont le prix d'achat n'a aucune pièce justificative se vend au régime général, TVA sur le prix total.
+    - Calcul : la ligne se calcule une seule fois, à son enregistrement, sur sa marge.
+      - Sa TVA est sa base (sa marge, zéro si elle est négative) × taux ÷ (1 + taux), division exacte, jamais les coefficients arrondis du BOFiP, arrondie une fois au centime le plus proche (un demi-centime exact au centime supérieur) ; son HT est cette base moins cette TVA ; sa part hors marge est son TTC moins cette base.
+      - Les lignes sur la marge se totalisent à part, par taux : elles n'entrent ni dans la TVA d'un taux des lignes au régime général, ni dans son ajustement d'un centime.
+      - Exemples à 20 % en métropole : acheté 120,00 €, vendu 180,00 € : marge 60,00 €, TVA 10,00 €, HT 50,00 €, hors marge 120,00 € ; acheté 100,00 €, vendu 127,03 € : TVA 4,51 € ; acheté 50,00 €, vendu 40,00 € : TVA 0, hors marge 40,00 €. Un livre acheté 3,00 €, vendu 8,00 € à 5,5 % : TVA 0,26 €. À La Réunion, 120,00 € puis 180,00 € à 8,5 % : TVA 4,70 €.
+    - La ligne garde sa marge, son taux, sa TVA, son HT et sa part hors marge. Un objet étant unique (quantité 1), un avoir rend sa ligne entière, ces montants à l'identique, sans les bornes ni le centime d'un retour partiel. Clôture, TVA à payer, CA3 et e-reporting additionnent ces montants enregistrés.
+    - Option pour le régime général : la case « TVA sur le prix total » d'une ligne de vente la sort de la marge, opération par opération ; la ligne suit alors le calcul ordinaire, depuis son TTC.
+    - Aucun document que voit le client ne montre la TVA ni le HT d'une ligne sur la marge (voir « Documents de vente »).
+    - Dépôt-vente : un objet déposé se vend seulement au nom de l'établissement, sur la marge, jamais au nom du déposant à la commission ; sa marge est le prix de vente moins la somme nette due au déposant, connue à la vente, même versée plus tard (vendu 100,00 €, 70,00 € dus : marge 30,00 €, TVA 5,00 €, HT 25,00 €, hors marge 70,00 €).
+    - Globalisation : un réglage daté de la société, facultatif, qui prend effet le premier jour d'une période de déclaration.
+      - La ligne n'a alors ni marge ni TVA propres.
+      - À la clôture de la période, un relevé de la marge globale, document numéroté qui ne change plus, calcule une seule fois, par taux, (ventes TTC de la période − achats de la période − excédent reporté) × taux ÷ (1 + taux), arrondi une fois ; un résultat négatif donne zéro, et l'excédent d'achats passe à la période suivante ; le relevé de décembre comprend la régularisation annuelle du stock.
+      - C'est la seule exception écrite à la règle qui interdit de recalculer la TVA d'un total.
+    - L'option pour le régime général et la globalisation se codent avec le registre des objets et le dépôt-vente (partie 7 de la base de données) ; d'ici là, PILIQI calcule objet par objet.
   - Achats
     - Un achat garde les montants qu'écrit la facture du fournisseur, seule TVA déductible : son PU HT s'enregistre avec au plus six décimales et s'affiche tel qu'il est enregistré, comme le coût unitaire d'un inventaire d'ouverture.
     - PILIQI propose le HT de chaque ligne (quantité × PU HT, remise déduite, arrondi une fois) et la TVA de chaque taux (total HT du taux × taux, arrondi une fois) ; la personne les remplace par ceux de la facture.
+    - Un achat importé d'une facture électronique prend ses totaux de la facture, sans les proposer ni les laisser changer, même quand ses lignes se saisissent à la main (voir « Facture électronique »).
     - PILIQI accepte ces montants sans rien demander jusqu'à 0,02 € d'écart par ligne pour le HT et 1 centime par ligne du taux pour la TVA.
     - Au-delà, une confirmation, inscrite au journal d'audit, marque le document « TVA à vérifier », marque visible de tous ceux qui voient les achats.
     - La TVA du taux se répartit sur ses lignes par cumul, l'écart avec le calcul de PILIQI au prorata de leur HT.
     - Un avoir fournisseur garde de même les montants de la note d'avoir du fournisseur, qui prime : PILIQI propose, pour tous les articles d'une ligne retournés jusqu'ici, la TVA de leur HT moins ce que les retours précédents ont rendu, avec les mêmes tolérances, sans jamais rendre plus que la TVA restante du taux sur la facture d'achat.
   - Sommes enregistrées
     - Ensuite plus rien ne s'arrondit ni ne se recalcule : les documents affichent les montants tels qu'ils sont enregistrés.
-    - Une clôture, un relevé, un tableau de bord ou une déclaration additionne les montants enregistrés de ses documents, sans jamais recalculer la TVA d'un total ; cette somme peut donc s'écarter de « TTC ÷ (1 + taux) » d'au plus un demi-centime par document et par taux (deux tickets de 25,00 € font 41,66 € HT et 8,34 € de TVA).
+    - Une clôture, un relevé, un tableau de bord ou une déclaration additionne les montants enregistrés de ses documents, sans jamais recalculer la TVA d'un total (seule exception : le relevé de la marge globale, voir « TVA sur la marge ») ; cette somme peut donc s'écarter de « TTC ÷ (1 + taux) » d'au plus un demi-centime par document et par taux (deux tickets de 25,00 € font 41,66 € HT et 8,34 € de TVA).
     - Les montants se calculent en centimes entiers, et aucun total ne s'obtient par une somme que la base de données ferait sur une colonne décimale.
 
 - Ventes hors de France : dans une société de services, qui n'a pas d'articles, seules les natures qui ne portent pas sur des biens sont proposées et acceptées, et ni preuve d'export ou de livraison ni bordereau de détaxe n'y existe.

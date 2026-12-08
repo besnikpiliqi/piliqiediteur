@@ -6,7 +6,7 @@ Ce fichier tient toutes les tables du nouveau PILIQI : celles du code d'aujourd'
 
 Ce qui prime (S125) : le protocole de rigueur de `CLAUDE.md` prime sur ce fichier et sur la maquette (une seule migration de création par table, pas de semis, fournisseurs de la société, montants en centimes entiers) ; ce fichier et la maquette priment sur une règle de `.claude/rules/` qu'ils contredisent, et cette règle se réécrit avec le changement ; une contradiction entre la maquette et ce fichier, ou un point qu'aucun des deux ne tranche, se soumet à l'éditeur.
 
-Compte vérifié : les migrations de `database/migrations` créent 93 tables (86 des 88 fichiers de migration en créent) ; chacune figure une fois dans l'index, sous son nouveau nom : 48 existent, 42 sont à changer, 3 sont supprimées. La table `migrations`, créée par Laravel, s'y ajoute en portée technique, hors de l'index. Les bases du registre et de la démonstration, supprimées, comptent 13 tables de plus. La maquette et le cahier ajoutent 105 tables nouvelles ; une table du cahier du 6 décembre 2026, `controles_livre_cabinet`, est supprimée avant d'avoir existé. En tout : 212 lignes dans l'index, dont 48 existent, 42 à changer, 105 nouvelles et 17 supprimées.
+Compte vérifié : les migrations de `database/migrations` créent 93 tables (86 des 88 fichiers de migration en créent) ; chacune figure une fois dans l'index, sous son nouveau nom : 46 existent, 44 sont à changer, 3 sont supprimées. La table `migrations`, créée par Laravel, s'y ajoute en portée technique, hors de l'index. Les bases du registre et de la démonstration, supprimées, comptent 13 tables de plus. La maquette et le cahier ajoutent 105 tables nouvelles ; une table du cahier du 6 décembre 2026, `controles_livre_cabinet`, est supprimée avant d'avoir existé. En tout : 212 lignes dans l'index, dont 46 existent, 44 à changer, 105 nouvelles et 17 supprimées.
 
 Base de la maquette (contrôle C1) : ce fichier est la seule déclaration des tables de la maquette. `maquette/outils/generer_schema.py` lit chaque table des parties 1 à 17 et écrit `maquette/demo/base/schema.js` ; la construction de la maquette s'arrête dès que ce schéma n'est plus, octet pour octet, celui que donne ce fichier. Le script lit 212 tables, 196 hors de la partie 18 (celles de « Tables connues ») et en génère 189 : il écarte les six tables techniques de la partie 17 autres que `password_reset_tokens`, et `controles_livre_cabinet`, supprimée avant d'avoir existé, sans colonnes. Il s'arrête sur toute ligne d'une table qu'il ne sait pas lire, avec son numéro.
 
@@ -75,9 +75,9 @@ Chaque table suit ces huit règles ; une table qui en manque une n'entre pas dan
 | `demandes_inscription` | `demandes_inscription` | 1 | Site (globale) | existe | — | — |
 | `transmissions_propriete` | `transmissions_propriete` | 1 | Société | existe | — | — |
 | `sequences_documents` | `sequences_documents` | 1 | Établissement | existe | — | — |
-| `journal_audit` | `journal_audit` | 2 | Société | existe | — | — |
+| `journal_audit` | `journal_audit` | 2 | Société | à changer | l'unicité (societe_id, id), que vise traces_audit (RG-BD-02) | — |
 | `tetes_journal_audit` | `tetes_journal_audit` | 2 | Société | existe | — | — |
-| `traces_audit` | `traces_audit` | 2 | Société | existe | — | — |
+| `traces_audit` | `traces_audit` | 2 | Société | à changer | entree_audit_id devient la clé composée (societe_id, entree_audit_id) vers journal_audit (societe_id, id) (RG-BD-02) | — |
 | `verifications_societe` | `verifications_societe` | 2 | Société | existe | — | — |
 | `codes_confirmation` | `codes_confirmation` | 2 | Société | à changer | l'unicité d'un code actif se limite à la société : (societe_id, motif) au lieu de (siren, motif), hors de la liste fermée (protocole, point 2) | — |
 | `pieces_verification` | `pieces_verification` | 2 | Société | existe | — | à revoir après l'étude des points de loi S10 à S26 |
@@ -1000,9 +1000,9 @@ La vérification par courrier, les écarts avec le répertoire Sirene et le jour
 
 | Table | Niveau | État | Rôle |
 | --- | --- | --- | --- |
-| `journal_audit` | Société | existe | EntreeAudit · BelongsToSociete |
+| `journal_audit` | Société | à changer | EntreeAudit · BelongsToSociete |
 | `tetes_journal_audit` | Société | existe | TeteJournalAudit, sans scope (verrou de chaîne, société explicite) |
-| `traces_audit` | Société | existe | TraceAudit · BelongsToSociete |
+| `traces_audit` | Société | à changer | TraceAudit · BelongsToSociete |
 | `verifications_societe` | Société | existe | VerificationSociete · BelongsToSociete |
 | `codes_confirmation` | Société | à changer | l'unicité d'un code actif se limite à la société : (societe_id, motif) au lieu de (siren, motif), hors de la liste fermée (protocole, point 2) |
 | `pieces_verification` | Société | existe | PieceVerification · BelongsToSociete |
@@ -1015,7 +1015,7 @@ La vérification par courrier, les écarts avec le répertoire Sirene et le jour
 - Ancien nom : `journal_audit`
 - Niveau : Société · portée `SOCIETE`
 - Modèle et scope : EntreeAudit · BelongsToSociete
-- État : existe
+- État : à changer : l'unicité (societe_id, id), que vise traces_audit (RG-BD-02)
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
@@ -1040,6 +1040,7 @@ La vérification par courrier, les écarts avec le répertoire Sirene et le jour
 | `created_at` | timestamptz | non | — |  |
 
 - Unicités : 
+  - (societe_id, id)
   - journal_audit_sequence_etablissement : (etablissement_id, categorie, sequence) où etablissement_id IS NOT NULL
   - journal_audit_sequence_societe : (societe_id, categorie, sequence) où etablissement_id IS NULL
 - Clés étrangères : 
@@ -1051,6 +1052,8 @@ La vérification par courrier, les écarts avec le répertoire Sirene et le jour
   - `journal_audit_effacement_apres_expiration_delete`
   - `journal_audit_effacement_apres_expiration_truncate`
   - `journal_audit_effacement_apres_expiration_update`
+- Ce que font ses déclencheurs :
+  - `journal_audit_effacement_apres_expiration_delete` : laisse effacer une entrée dont expire_le est passée et, sans expire_le, une entrée de la catégorie verification dont la société, révoquée ou résiliée (statut revoquee ou resiliee), a passé sa date verification_conservee_jusqu_au ; refuse toute autre suppression.
 - auteur_id peut être un compte du cabinet lié ou de l'expert-comptable déclaré : un export CSV de « Ventes et achats » s'écrit au journal du client (cahier, partie 4).
 - S111 ajoute des catégories, pas de colonne : écritures comptables, livre de police, consultations des données des salariés et des foyers fiscaux, valeur avant et après d'un paramètre.
 
@@ -1090,7 +1093,7 @@ La vérification par courrier, les écarts avec le répertoire Sirene et le jour
 - Ancien nom : `traces_audit`
 - Niveau : Société · portée `SOCIETE`
 - Modèle et scope : TraceAudit · BelongsToSociete
-- État : existe
+- État : à changer : entree_audit_id devient la clé composée (societe_id, entree_audit_id) vers journal_audit (societe_id, id) (RG-BD-02)
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
@@ -1104,8 +1107,8 @@ La vérification par courrier, les écarts avec le répertoire Sirene et le jour
 - Unicités : 
   - clé primaire (entree_audit_id)
 - Clés étrangères : 
-  - entree_audit_id → journal_audit (id)
   - societe_id → societes (id)
+  - (societe_id, entree_audit_id) → journal_audit (societe_id, id)
 - Contraintes : aucune
 - Déclencheurs : 
   - `traces_audit_effacement_apres_expiration_delete`

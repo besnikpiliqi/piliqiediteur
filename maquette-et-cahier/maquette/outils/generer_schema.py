@@ -8,12 +8,17 @@ qu'il ne sait pas classer l'arrête, avec son numéro : il ne saute jamais une l
 
 `build.py` l'importe pour le contrôle C1 : le schéma regénéré en mémoire doit être, octet pour octet,
 celui du dépôt.
+
+Chaque prédicat (contraintes et unicités partielles) se compile par `SqlPredicat.compiler` de `base/sql.js`,
+dans Node (`compiler_predicats.js`), le même code que la page : un prédicat hors de la grammaire arrête le script.
 """
 
 import hashlib
 import json
 import pathlib
 import re
+import shutil
+import subprocess
 import sys
 
 MESSAGE_C1 = "le schéma de la maquette n'est plus celui de `cahier/2` : relancer `generer_schema.py` et relire le diff"
@@ -61,12 +66,8 @@ SUFFIXE_CASCADE = ' ; en cascade'
 SUFFIXE_COMPTE_DU_CABINET = ' ; ou un compte du cabinet lié, vérifié par « Comptes cités »'
 TABLE_DU_SUFFIXE_COMPTE_DU_CABINET = 'remboursements_credit_tva'
 
-MOTS_DES_PREDICATS = ('AND', 'OR', 'NOT', 'IS', 'NULL', 'IN', 'BETWEEN', 'DISTINCT', 'FROM', 'TRUE', 'FALSE')
-FONCTIONS_DES_PREDICATS = ('num_nonnulls', 'jsonb_typeof', 'substr')
-JETON_DE_PREDICAT = re.compile(
-    r"\s*(?:(?P<chaine>'(?:[^']|'')*')|(?P<entier>[0-9]+)|(?P<mot>[A-Za-z_][A-Za-z0-9_]*)"
-    r"|(?P<operateur><>|<=|>=|=|<|>|~|\+|-|\(|\)|,))"
-)
+COMPILATEUR_DES_PREDICATS = pathlib.Path(__file__).resolve().parent / 'compiler_predicats.js'
+DELAI_DE_NODE = 120
 
 FAMILLES_DE_DECLENCHEURS = (
     ('ajoutSeul', r'{t}_ajout_seul_(?:delete|update|truncate)'),
@@ -88,6 +89,10 @@ class ErreurDeLecture(Exception):
     def __init__(self, numero, message):
         super().__init__(f'cahier/2, ligne {numero} : {message}')
         self.numero = numero
+
+
+class ErreurDeNode(Exception):
+    """Node, qui compile les prédicats par `SqlPredicat.compiler`, est absent ou a échoué : rien n'est généré."""
 
 
 def famille_du_declencheur(table, nom):
@@ -180,54 +185,37 @@ def _lire_liste_de_colonnes(numero, texte, colonnes, expressions_permises):
     return resultat
 
 
-def verifier_predicat(numero, texte, colonnes):
-    """Liste blanche de la grammaire fermée des prédicats (plan, 1.4) : tout autre mot, opérateur ou fonction arrête le script.
+def compiler_les_predicats(predicats):
+    """Compile chaque prédicat par `SqlPredicat.compiler` dans Node ; lève ErreurDeLecture au premier refusé.
 
-    Le module 1b remplace cette liste par la compilation du prédicat par `SqlPredicat.compiler` dans Node.
+    `predicats` est une liste de (numéro de ligne, texte, colonnes de la table). Un seul processus Node pour tous.
     """
-    jetons = []
-    position = 0
-    while position < len(texte):
-        if texte[position:].strip() == '':
-            break
-        m = JETON_DE_PREDICAT.match(texte, position)
-        if not m or m.end() == position:
-            raise ErreurDeLecture(numero, f'prédicat hors de la grammaire, à « {texte[position:].strip()} »')
-        position = m.end()
-        if m.group('chaine') is not None:
-            jetons.append(('chaine', m.group('chaine')))
-        elif m.group('entier') is not None:
-            jetons.append(('entier', m.group('entier')))
-        elif m.group('mot') is not None:
-            jetons.append(('mot', m.group('mot')))
-        else:
-            jetons.append(('operateur', m.group('operateur')))
-    profondeur = 0
-    for rang, (sorte, valeur) in enumerate(jetons):
-        suivant = jetons[rang + 1] if rang + 1 < len(jetons) else (None, None)
-        if sorte == 'mot':
-            if valeur in MOTS_DES_PREDICATS:
-                if valeur == 'IS':
-                    reste = [v for _, v in jetons[rang + 1:rang + 4]]
-                    if not (reste[:1] == ['NULL'] or reste[:2] == ['NOT', 'NULL'] or reste[:2] == ['DISTINCT', 'FROM']
-                            or reste[:3] == ['NOT', 'DISTINCT', 'FROM']):
-                        raise ErreurDeLecture(numero, f'« IS » suivi de « {" ".join(reste)} » hors de la grammaire')
-            elif valeur in FONCTIONS_DES_PREDICATS:
-                if suivant != ('operateur', '('):
-                    raise ErreurDeLecture(numero, f'la fonction {valeur} doit être suivie de ses arguments')
-            elif valeur not in colonnes:
-                raise ErreurDeLecture(numero, f'« {valeur} » n\'est ni un mot de la grammaire ni une colonne de la table')
-        elif sorte == 'operateur':
-            if valeur == '(':
-                profondeur += 1
-            elif valeur == ')':
-                profondeur -= 1
-                if profondeur < 0:
-                    raise ErreurDeLecture(numero, 'parenthèse fermante sans ouvrante dans le prédicat')
-    if profondeur != 0:
-        raise ErreurDeLecture(numero, 'parenthèses déséquilibrées dans le prédicat')
-    if not jetons:
-        raise ErreurDeLecture(numero, 'prédicat vide')
+    if not predicats:
+        return
+    node = shutil.which('node')
+    if node is None:
+        raise ErreurDeNode('Node est nécessaire pour compiler les prédicats de `cahier/2` par `SqlPredicat.compiler` : '
+                           'la commande « node » est introuvable')
+    entree = json.dumps(
+        [{'numero': numero, 'texte': texte, 'colonnes': colonnes} for numero, texte, colonnes in predicats],
+        ensure_ascii=False,
+    ).encode('utf-8')
+    try:
+        resultat = subprocess.run(
+            [node, str(COMPILATEUR_DES_PREDICATS)], input=entree, capture_output=True, timeout=DELAI_DE_NODE, check=False,
+        )
+    except (OSError, subprocess.TimeoutExpired) as erreur:
+        raise ErreurDeNode(f'Node n\'a pas pu compiler les prédicats de `cahier/2` : {erreur}') from None
+    if resultat.returncode != 0:
+        raison = resultat.stderr.decode('utf-8', 'replace').strip() or f'code de sortie {resultat.returncode}'
+        raise ErreurDeNode(f'Node n\'a pas pu compiler les prédicats de `cahier/2` : {raison}')
+    try:
+        refus = json.loads(resultat.stdout.decode('utf-8'))
+    except ValueError:
+        raise ErreurDeNode('Node a rendu une réponse illisible en compilant les prédicats de `cahier/2`') from None
+    if refus:
+        premier = min(refus, key=lambda r: r['numero'])
+        raise ErreurDeLecture(premier['numero'], f'prédicat refusé par SqlPredicat.compiler : {premier["erreur"]}')
 
 
 class _Table:
@@ -247,6 +235,7 @@ class _Table:
         self.cles = []
         self.notes = []
         self.controles = []
+        self.predicats = []
         self.declencheurs = []
         self.phrases = {}
         self.titre_phrases_vu = False
@@ -317,7 +306,7 @@ def _lire_unicite(table, numero, texte):
         if nom is None:
             raise ErreurDeLecture(numero, 'une unicité partielle porte un nom')
         unicite['ou'] = reste[len(' où '):]
-        verifier_predicat(numero, unicite['ou'], table.colonnes)
+        table.predicats.append((numero, unicite['ou']))
     elif reste == ' NULLS NOT DISTINCT':
         unicite['nuls_distincts'] = False
     elif reste != '':
@@ -364,7 +353,7 @@ def _lire_controle(table, numero, texte):
     m = re.fullmatch(r'`(' + NOM + r')` : `(.+)`', texte)
     if not m:
         raise ErreurDeLecture(numero, f'contrainte illisible « {texte} »')
-    verifier_predicat(numero, m.group(2), table.colonnes)
+    table.predicats.append((numero, m.group(2)))
     table.controles.append({'nom': m.group(1), 'sql': m.group(2)})
 
 
@@ -617,6 +606,7 @@ def lire(texte):
             supprimees_ecartees.append(table.nom)
         else:
             tables.append(table)
+    compiler_les_predicats([(numero, texte, table.colonnes) for table in blocs for numero, texte in table.predicats])
     _verifier_structure(tables)
     texte_des_tables = '\n'.join(
         '\n'.join(l for _, l in table.lignes_du_texte).rstrip('\n') for table in tables
@@ -773,6 +763,8 @@ def controle_c1(chemin_du_cahier, chemin_du_schema):
         attendu = generer(pathlib.Path(chemin_du_cahier).read_text(encoding='utf-8'))
     except ErreurDeLecture as erreur:
         return f'{MESSAGE_C1} ({erreur})'
+    except ErreurDeNode as erreur:
+        return f'contrôle impossible : {erreur}'
     chemin = pathlib.Path(chemin_du_schema)
     if not chemin.exists() or chemin.read_bytes() != attendu.encode('utf-8'):
         return MESSAGE_C1
@@ -786,7 +778,7 @@ def main(arguments):
     texte = pathlib.Path(arguments[0]).read_text(encoding='utf-8')
     try:
         schema = generer(texte)
-    except ErreurDeLecture as erreur:
+    except (ErreurDeLecture, ErreurDeNode) as erreur:
         print(erreur, file=sys.stderr)
         return 1
     sortie = pathlib.Path(arguments[1])

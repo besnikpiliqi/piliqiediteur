@@ -1,7 +1,7 @@
 /* Schéma de la base de la maquette, généré par maquette/outils/generer_schema.py depuis cahier/2-base-de-donnees.md.
    Ne pas modifier à la main : changer cahier/2, relancer le script et relire le diff (plan, 1.3 ; contrôle C1). */
 const SCHEMA = Object.freeze({
-  version: '70e52c9dce5ceb5edb82554841118c6ef4f87a5d4d63018fc9944dd8c58d05c7',
+  version: '6bd034f2fdcbf39894aa084958acef86a575482e9be1506baf335dde3354b17e',
   tables: {
     actions_traitees: {
       partie: 6,
@@ -2895,6 +2895,7 @@ const SCHEMA = Object.freeze({
       },
       unicites: [
         { nom: 'journal_audit_pkey', colonnes: ['id'], ou: null },
+        { nom: 'journal_audit_societe_id_id_unique', colonnes: ['societe_id', 'id'], ou: null },
         { nom: 'journal_audit_sequence_etablissement', colonnes: ['etablissement_id', 'categorie', 'sequence'], ou: 'etablissement_id IS NOT NULL' },
         { nom: 'journal_audit_sequence_societe', colonnes: ['societe_id', 'categorie', 'sequence'], ou: 'etablissement_id IS NULL' },
       ],
@@ -5899,8 +5900,8 @@ const SCHEMA = Object.freeze({
         { nom: 'traces_audit_pkey', colonnes: ['entree_audit_id'], ou: null },
       ],
       cles: [
-        { nom: 'traces_audit_entree_audit_id_foreign', colonnes: ['entree_audit_id'], table: 'journal_audit', vers: ['id'] },
         { nom: 'traces_audit_societe_id_foreign', colonnes: ['societe_id'], table: 'societes', vers: ['id'] },
+        { nom: 'traces_audit_societe_id_entree_audit_id_foreign', colonnes: ['societe_id', 'entree_audit_id'], table: 'journal_audit', vers: ['societe_id', 'id'] },
       ],
       controles: [],
       declencheurs: [

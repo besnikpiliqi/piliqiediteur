@@ -23,7 +23,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - Une facture rectificative imprime toujours celle de la facture qu'elle rectifie, à défaut le jour de son émission.
     - Un devis peut noter une date prévue, qu'il imprime et que la facture tirée du devis reprend. Une facture qui remplace un ticket prendra la date du ticket.
   - Facture à un professionnel :
-    - Elle exige l'identité légale complète de la société : raison sociale, forme juridique, SIREN, immatriculation (RCS, RM ou mention de dispense), adresse du siège ou, pour un entrepreneur individuel, de l'entreprise, n° de TVA hors franchise, et capital social pour toute société commerciale (SARL, EURL, SAS, SASU, SA, SCA, SE, SNC, SCS et leurs variantes), ainsi que le SIRET et l'adresse de l'établissement. Les tickets restent possibles.
+    - Elle exige l'identité légale complète de la société : raison sociale, forme juridique, SIREN, immatriculation (RCS, RM ou mention de dispense), adresse du siège ou, pour un entrepreneur individuel, de l'entreprise, n° de TVA hors franchise et hors de Saint-Martin, de Saint-Barthélemy et de Saint-Pierre-et-Miquelon, et capital social pour toute société commerciale (SARL, EURL, SAS, SASU, SA, SCA, SE, SNC, SCS et leurs variantes), ainsi que le SIRET et l'adresse de l'établissement. Les tickets restent possibles.
     - Elle porte les mentions réglables : pénalités de 3 fois le taux d'intérêt légal, indemnité forfaitaire de 40 €, pas d'escompte.
   - Identité imprimée :
     - L'assurance professionnelle de la société (assureur ou garant avec son adresse, n° de contrat, couverture géographique) est facultative, sauf dans un établissement « Chantiers », où aucun devis ne s'envoie ni aucune facture ne s'émet sans elle ; renseignée, elle s'imprime dans le pied des devis et des factures, tickets et avoirs compris, et se fige à l'émission.
@@ -37,11 +37,12 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - Modèle M6-b : sous l'en-tête, le client et les conditions (règlement, validité d'un devis, documents rectifiés par un avoir) dans deux blocs, puis « Détail des articles et prestations ».
     - Toute facture, tout avoir sur facture et tout devis à un professionnel, et toute vente sans TVA française, qui se paie hors taxe, montrent par ligne, dans l'ordre, la référence, l'article, la quantité, le PU HT, la remise (« — » sans remise), le taux de TVA et le total HT, sans PU TTC ni total TTC par ligne ; en petit sous l'article, le « PU HT exact » enregistré avec ses six décimales.
     - Un ticket, un avoir sur ticket, une facture, un avoir ou un devis d'un particulier ou du client comptoir montrent par ligne la référence, l'article, la quantité, le PU TTC, la remise, le taux de TVA et le total TTC, sans PU HT (modèle P1) ; le reste de leur page est celui de M6-b.
+    - À Saint-Martin, tout document, ticket compris, suit le modèle M6-b, avec la colonne « TGCA » à la place de « TVA » : PU HT et taux de chaque ligne, total HT, TGCA de chaque taux et total TTC (décision du 08/12/2026).
     - Tous montrent en bas, à gauche, le récapitulatif de la base, de la TVA et du TTC de chaque taux, avec le motif de chaque taux à 0 % à côté de lui, puis les règlements ; à droite, le total HT, le total TVA et le net à payer.
       - Les lignes sur la marge y ont leur propre rangée, « Biens d'occasion (régime de la marge) », avec leur seul total, sans base ni TVA ; le total HT et le total TVA ne comptent que les lignes au régime général, le net à payer toutes les lignes.
       - Les débours et la taxe de séjour y ont chacun leur rangée, avec leur seul montant, hors base et hors TVA : le total HT et le total TVA ne les comptent pas, le net à payer les compte ; une retenue de garantie se déduit du net à payer, sur sa propre rangée.
     - Le PU HT s'imprime comme partout, celui d'un article : son PU TTC moins sa TVA arrondie au centime (8,32 € pour 9,99 € TTC à 20 %). Le PU TTC s'imprime au centime.
-    - La note de calcul imprimée sous les lignes de toute vente hors franchise en base dit comment chaque ligne se calcule depuis son prix TTC et, sur un document qui montre le PU HT, l'écart qui peut résulter du PU HT d'un article et ce qu'est le PU HT exact (voir « Prix et TVA des ventes ») ; elle ne parle que des lignes au régime général.
+    - La note de calcul imprimée sous les lignes de toute vente hors franchise en base dit comment chaque ligne se calcule depuis son prix TTC et, sur un document qui montre le PU HT, l'écart qui peut résulter du PU HT d'un article et ce qu'est le PU HT exact (voir « Prix et TVA des ventes ») ; elle ne parle que des lignes au régime général ; à Saint-Martin, elle parle de TGCA ; un document de Saint-Barthélemy ou de Saint-Pierre-et-Miquelon, sans taxe, n'en a pas.
   - Ligne vendue sur la marge (voir « Prix et TVA des ventes ») :
     - Aucun document que voit le client (ticket, facture, avoir, devis, leur PDF, la page du lien d'un devis, les e-mails) ne montre la TVA, le HT, le PU HT ni le « PU HT exact » d'une ligne sur la marge, même pour un professionnel ; sa colonne du taux dit « Marge ».
     - Sur un document qui montre le PU HT (modèle M6-b), elle porte dans les colonnes des prix son prix et son total, avec en petit sous l'article « Régime de la marge : prix sans TVA indiquée » à la place du « PU HT exact ».
@@ -49,18 +50,25 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Mentions de TVA :
     - Les mentions qui citent un fondement de TVA citent le CIBS, jamais l'ancien article du CGI, toléré sur les factures jusqu'au 30/06/2028 sans que PILIQI s'en serve :
       - franchise en base : « TVA non applicable, article L. 233-3 du CIBS » ;
-      - export hors UE : « Exonération de TVA, art. L. 213-12 du CIBS » ;
+      - export vers un territoire tiers : « Exonération de TVA, art. L. 213-12 du CIBS » ;
       - livraison intracommunautaire : « Exonération de TVA, art. L. 213-12 et L. 213-13 du CIBS » ;
       - livraison vers un DOM, territoire de taxation distinct : « Exonération de TVA, art. L. 211-7 et L. 213-12 du CIBS » ;
-      - prestation à un professionnel hors UE : « TVA non applicable, art. L. 211-92 du CIBS » ;
+      - prestation à un professionnel établi dans un territoire tiers : « TVA non applicable, art. L. 211-92 du CIBS » ;
       - prestation à un professionnel de l'UE : « Autoliquidation » ;
       - ligne exonérée par un motif déclaré par la société : « Exonération de TVA, article … du CIBS », l'article de son motif (« Exonération de TVA, article L. 213-98 du CIBS ») ;
-      - établissement de Guyane ou de Mayotte : « TVA non applicable, article L. 211-7 du CIBS » ;
+      - établissement hors des territoires de la TVA (Guyane, Mayotte, Saint-Martin, Saint-Barthélemy, Saint-Pierre-et-Miquelon), sur chaque document, à Saint-Martin à côté des lignes de TGCA : « TVA non applicable, article L. 211-7 du CIBS » ;
+      - prestation à un professionnel établi dans un territoire de la TVA, depuis un établissement de ces trois collectivités dont la société a son siège hors des territoires de la TVA : « Autoliquidation », sans TVA (voir « Prix et TVA des ventes ») ;
       - sous-traitance de travaux de construction en autoliquidation, dans un établissement « Chantiers » : « Autoliquidation » (art. 242 nonies A de l'annexe II au CGI), sans TVA.
     - Les règles de forme et de mentions des factures restent au CGI et à son annexe II tant que la partie réglementaire du CIBS n'est pas publiée : les aides qui en parlent citent encore l'annexe II.
+    - Le code de commerce, mentions de L. 441-9 comprises, vaut aussi à Saint-Martin, à Saint-Barthélemy et à Saint-Pierre-et-Miquelon : seules les mentions propres à la TVA y changent.
     - Les aides et les messages citent l'article du CIBS suivi de l'ancien article du CGI entre parenthèses jusqu'au 30/06/2028, puis le CIBS seul.
     - La catégorie de l'opération (livraisons de biens, prestations de services, ou les deux) compte une ligne d'article fabriqué ou préparé par l'entreprise comme un bien.
     - Une facture, un ticket ou un avoir qui contient un service, émis sous l'option pour les débits de la société en vigueur à sa date d'émission, que son émetteur figé garde, porte la mention « Option pour le paiement de la taxe d'après les débits ».
+  - Saint-Martin (décision du 08/12/2026) :
+    - Chaque document porte le numéro d'identification TGCA de la société (CGI de Saint-Martin, art. 264, II, 2°) ; la facture d'un client assujetti porte aussi le sien (3°), et celle d'un client assujetti ou personne morale, son nom et son adresse (1°) ; la fiche d'un client a un champ « N° d'identification TGCA ».
+    - Le ticket est la facture simplifiée de l'art. 264, II bis, pour un particulier qui paie sur-le-champ ; une facture d'acompte porte sa TGCA comme une facture ; un avoir, qui modifie la facture, en porte les mentions (art. 264, I, 5).
+    - Chaque ligne sans TGCA imprime la mention de son motif (voir « Territoires et ventes hors de France ») : « Exonération de TGCA, article 254 du CGI de Saint-Martin » ; « stock » et « Non soumis à la TGCA, article 251, I, 3° du CGI de Saint-Martin » ; « producteur » et « Non soumis à la TGCA, article 251, I, 2° du CGI de Saint-Martin » ; « Non soumis à la TGCA, article 251, I, 1° du CGI de Saint-Martin (première livraison après importation) » ; « service non utilisé à Saint-Martin », avec le nom et l'adresse du preneur (art. 264, II, 12°) ; « Exonération de TGCA, article 253, … du CGI de Saint-Martin », avec le point de la ligne (« article 253, I, 4° » pour un médicament).
+    - Tant que PILIQI ne signe pas ses PDF, une facture transmise par voie électronique ne tient pas lieu d'original (art. 264, IV) : la facture papier, imprimée et remise ou envoyée par courrier, est l'original ; son PDF envoyé par e-mail porte « Copie » ; une réimpression porte « Duplicata » (voir « Caisse et clôtures »).
   - Émission et règlements :
     - Une facture ou un ticket fait hors de la caisse s'émet et s'encaisse d'un seul geste (« Émettre et encaisser »), en un ou plusieurs modes, en tout ou en partie.
     - Les règlements reçus à l'émission s'impriment par mode (date, mode, référence, montant), avec le crédit d'avoir imputé et le restant dû à l'émission, dans un bloc placé à gauche des totaux.
@@ -107,6 +115,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Autres lignes et notes :
     - Une ligne « Débours » porte la référence de sa pièce (voir « Prix et TVA des ventes »).
     - La ligne « Taxe de séjour » d'un établissement « Hébergement » montre le tarif, les nuits, les personnes et les personnes exonérées avec leur motif.
+    - À Saint-Barthélemy et à Saint-Pierre-et-Miquelon, le document d'hébergement porte les dates d'arrivée et de départ, et sa ligne « Taxe de séjour (5 %) » le prix des nuitées qui en est la base ; sans ligne, il dit l'exonération cochée ou « Taxe collectée par la plateforme » ; à Saint-Barthélemy, il imprime le numéro d'enregistrement à 13 chiffres de l'établissement.
     - Le ticket ou la facture de PILIQI vaut la note due au client d'un restaurant ou d'un hôtel (à partir de 25 € TTC ou sur demande).
   - Une ligne par produit :
     - Un produit n'a qu'une ligne d'un ticket, d'une facture ou d'un devis : le choisir de nouveau, par le tableau des produits (chaque clic sur sa rangée en ajoute un), la douchette ou une recherche, augmente la quantité de sa ligne, qui garde sa place.

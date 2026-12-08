@@ -16,6 +16,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Les relances automatiques ne partent qu'aux clients professionnels, sauf si l'établissement coche « Relancer aussi les particuliers » ; une relance à un particulier ne parle jamais de pénalités de retard ni de l'indemnité forfaitaire de 40 €.
   - Les alertes de stock bas ou négatif vont au propriétaire de la société, aux responsables de l'établissement et à toute autre personne qui a accès à l'établissement et y est autorisée à gérer le stock (administrateurs, vendeurs et observateurs), jamais à un compte d'un cabinet.
   - Un envoi d'e-mail raté repart aussitôt, puis 30 secondes et 2 minutes plus tard ; sa cause se dit en clair et l'expéditeur est prévenu.
+  - Le PDF d'une facture d'un établissement de Saint-Martin envoyé par e-mail porte « Copie » : l'original est la facture papier (voir « Documents de vente »).
   - Les e-mails du cabinet suivent les mêmes plafonds : au plus 60 e-mails par heure et par compte du cabinet, 200 par heure et par cabinet, une relance par jour et par question.
   - L'adresse de collecte d'un dossier et la réception des e-mails viennent dans un lot à part, leur service soumis à l'éditeur (`outillage.md`).
 
@@ -44,6 +45,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
 - Exports : les éditions et les listes s'exportent en CSV et en XLSX, avec le même outil que l'état des charges.
   - Tout CSV et tout tableur fait précéder d'une apostrophe un texte qui commence comme une formule (la cellule `=SOMME(A1:A9)` s'écrit `'=SOMME(A1:A9)`).
   - Chaque export s'inscrit au journal d'audit de la société dont il sort les données, au nom du compte qui l'a fait (pour un cabinet, au journal d'audit du client, au nom du compte du cabinet).
+  - Le téléchargement de l'état de la TGCA (PDF ou Excel, « document de travail », nommé selon la règle de la collectivité de Saint-Martin, NIF_TGCA_AAAA_MM) et celui d'un état de la taxe de séjour s'inscrivent au journal d'audit de la société, comme l'état des charges : période, établissement, format, jamais leur contenu (décision du 08/12/2026).
 
 - Fichiers reçus : toute pièce reçue, d'où qu'elle vienne, est contrôlée avant d'être enregistrée : pièce du fournisseur, à l'écran ou par l'API, pièce de la vérification de la société, pièces du livre de police (photos, bon signé, récépissé), copie de la mention de certification d'un client d'un établissement « Chantiers », pièces du cabinet et de la société, pièces jointes des messages, e-mails reçus.
   - Type lu dans son contenu (PDF, JPEG ou PNG), nom réécrit avec l'extension de ce type, sans caractère invisible.

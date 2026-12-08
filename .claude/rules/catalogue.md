@@ -17,6 +17,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
 
 - Clients, produits, fournisseurs : un client professionnel établi en France a un SIREN (9 chiffres, ou son SIRET de 14 chiffres) ; un client établi à l'étranger, un n° de TVA ou un autre identifiant.
   - Le mode de paiement préféré d'un client est présélectionné à l'encaissement.
+  - Dans un établissement de Saint-Martin, la fiche d'un client professionnel garde son numéro d'identification TGCA et, s'il le donne, son engagement daté de comptabiliser en stock les biens qu'il achète, en ajout seul, chaque engagement avec sa date et qui l'a noté ; une ligne « stock » sans TGCA ne se vend qu'à un client qui a les deux (voir « Territoires et ventes hors de France »).
   - Une fiche ne se supprime pas : elle s'archive, n'est plus proposée, reste lisible sur les anciens documents et se restaure.
     - Un service ne s'archive pas : « Proposé à la caisse », décoché, le retire de la caisse et des ventes ; il reste sur ses documents et s'y remet en le recochant ; il n'a ni stock ni achat.
     - Un produit d'occasion vendu ne s'archive pas : son stock à 0 le sort des produits à vendre (voir « Achats et stock »).

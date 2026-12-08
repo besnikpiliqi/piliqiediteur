@@ -276,7 +276,7 @@ test('une erreur après des écritures annule toute la transaction ; le compteur
       jeton: 'societe',
       action: (tx, donnees, session) => {
         tx.modifier('etablissements', donnees.etablissement_id, { ville: 'Lyon' });
-        tx.modifier('users', donnees.user_id, { statut: 'suspendu' });
+        tx.modifier('users', donnees.user_id, { statut: 'suspendu', numero_des_sessions: tx.un('users', donnees.user_id).numero_des_sessions + 1 });
         tx.inserer('identifiants', { identifiant: '10000099', societe_id: session.societe_id, user_id: donnees.user_id, etablissement_id: null, created_at: tx.maintenant() });
         throw new Error('panne après trois écritures');
       },
@@ -448,7 +448,7 @@ test('la session se relit dans la transaction : un compte suspendu entre le cont
       espace: 'etablissement',
       jeton: 'etablissement',
       avant: async (donnees, session) => {
-        plateau.moteur().transaction((tx) => tx.modifier('users', session.user_id, { statut: 'suspendu' }));
+        plateau.moteur().transaction((tx) => tx.modifier('users', session.user_id, { statut: 'suspendu', numero_des_sessions: tx.un('users', session.user_id).numero_des_sessions + 1 }));
         return null;
       },
       action: () => {

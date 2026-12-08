@@ -281,6 +281,7 @@ Un déclencheur ne lit que par `tx.lire` et n'écrit jamais : les écritures qui
   - `lien` : page d'un lien, comme une réponse à un devis.
 - La session vit dans `sessionStorage` (clé `piliqi-session`), une par onglet, comme un vrai poste.
 - Elle ne change que par les gestes `connexion.*`, `espace.ouvrir` et `deconnexion`. Ce sont des gestes du serveur, parce qu'ils sont inscrits (dernière connexion, journal d'audit) ou refusés (compte suspendu).
+- Elle porte le numéro des sessions du compte (`users.numero_des_sessions`), reçu à sa connexion, et ne tient que tant qu'il est le même. La suspension, le retrait et l'accès redonné l'augmentent de un, dans la même écriture que le statut ou l'accès : toutes les sessions du compte se ferment aussitôt, dans tous les onglets, et ne reviennent pas à la réactivation ni à la réintégration, qui ne le changent pas (`comptes-et-equipe.md`, « Suspension et retrait » et « Accès perdu »).
 
 **Portée**, calculée par `Session.portee()` à chaque lecture, depuis les tables :
 
@@ -950,6 +951,7 @@ Avant nettoyage : 36 unicités, 36 clés, 5 contrôles, 32 déclencheurs, dont 1
 - `users` :
   - les valeurs de `role_societe` sont `proprietaire`, `administrateur`, `membre`, `membre_cabinet` (ÉQUIPE 5.3, au lieu de `collaborateur`) et `expert_comptable` ;
   - la phrase de `users_role_coherent_avec_les_droits` les nomme ;
+  - ajouter `numero_des_sessions integer`, non nulle, défaut 0 : la suspension, le retrait et l'accès redonné l'augmentent de un et ferment ainsi toutes les sessions du compte, qui ne reviennent pas à la réactivation ni à la réintégration (1.6 ; décision de Claude du 08/12/2026, étape 1d) ;
   - `affectations.role` prend `responsable`, `vendeur` et `observateur` (S134), dans la phrase de `affectations_coherentes_avec_le_role`.
 - `autorisations_affectations` :
   - retirer « ; en cascade » ;
@@ -975,10 +977,11 @@ Avant nettoyage : 36 unicités, 36 clés, 5 contrôles, 32 déclencheurs, dont 1
   - la base de la maquette est ce fichier (C1) ;
   - nouveau compte des tables.
 
-**Déclencheurs nommés à écrire (11).**
+**Déclencheurs nommés à écrire (12).**
 - `societes_type_d_activite_connu_et_fixe`
 - `users_expert_comptable_de_sa_declaration`
 - `users_role_coherent_avec_les_droits`
+- `users_sessions_fermees_sans_retour` (nouveau, étape 1d : refuse toute baisse de `numero_des_sessions`, et toute suspension, tout retrait ou tout accès redonné qui ne l'augmente pas)
 - `garde_identifiants`
 - `garde_identifiants_vidage`
 - `affectations_coherentes_avec_le_role`
@@ -1053,6 +1056,8 @@ Avant nettoyage : 36 unicités, 36 clés, 5 contrôles, 32 déclencheurs, dont 1
   - un vendeur forge `compte.creer` : refus `refus.autorisation` ;
   - un `user_id` d'une autre société dans `autorisations.cocher` : introuvable, même message qu'un `id` qui n'existe pas ;
   - un compte suspendu ne se connecte pas ;
+  - suspendre ou retirer un compte ferme ses sessions dans tous les onglets ; le réactiver ou le réintégrer ne les rouvre pas, et une nouvelle connexion marche ; les sessions des autres comptes restent ouvertes ;
+  - un administrateur autorisé à nommer et retirer les responsables retire et réintègre un responsable d'un établissement de sa portée, sauf celui que le propriétaire a retiré ; il ne le suspend ni ne le réactive jamais ;
   - l'ancien propriétaire devenu administrateur n'a pas les cases de vente.
 - Navigateur :
   - `comptes.js` : chaque geste de « Comptes », de la fiche d'un membre et de la grille d'autorisations ;

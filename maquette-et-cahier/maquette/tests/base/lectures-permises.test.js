@@ -120,7 +120,7 @@ test('LP-01 : l\'expert-comptable de la société n\'ouvre pas la page ; hors de
 
 test('LP-01 : une session qui ne tient plus est publique', async () => {
   const plateau = await ouvrirUnePage({ session: 'AS@societe' });
-  plateau.moteur().transaction((tx) => tx.modifier('users', plateau.ids.adminSelA, { statut: 'suspendu' }));
+  plateau.moteur().transaction((tx) => tx.modifier('users', plateau.ids.adminSelA, { statut: 'suspendu', numero_des_sessions: 1 }));
   assert.ok(lp01(plateau).erreur instanceof plateau.page.Introuvable);
 });
 
@@ -190,6 +190,6 @@ test('LP-16 : un acteur forgé (compte d\'une autre société, compte absent) es
 
 test('LP-16 : un propriétaire suspendu par l\'éditeur n\'est pas prévenu', async () => {
   const plateau = await ouvrirUnePage({ session: 'V@A1' });
-  plateau.moteur().transaction((tx) => tx.modifier('users', plateau.ids.pA, { statut: 'suspendu' }));
+  plateau.moteur().transaction((tx) => tx.modifier('users', plateau.ids.pA, { statut: 'suspendu', numero_des_sessions: 1 }));
   assert.deepEqual(lp16(plateau, { evenement: 'premiere_connexion' }).lue, []);
 });

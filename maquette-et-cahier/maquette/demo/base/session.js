@@ -3,9 +3,15 @@
    (base/lire.js), chaque lecture permise (base/lectures-permises.js), chaque autorisation (base/autorisations.js) et
    chaque geste (base/serveur.js) la recalculent depuis les tables, à chaque appel, sans rien garder entre deux.
 
-   Une session enregistrée qui ne tient plus (compte suspendu ou retiré, accès redonné depuis la connexion,
+   Une session enregistrée qui ne tient plus (compte suspendu ou retiré, sessions du compte fermées depuis la connexion,
    établissement qui n'est plus ouvert au compte, espace qui n'est pas le sien) est effacée et vaut « public » :
    tout ce qui ne se prouve pas depuis les tables se ferme.
+
+   Fermer les sessions d'un compte (comptes-et-equipe.md, « Suspension et retrait » et « Accès perdu ») : chaque
+   session porte le numéro des sessions du compte (users.numero_des_sessions) reçu à sa connexion, et ne tient que tant
+   qu'il est le même. La suspension, le retrait et l'accès redonné l'augmentent de un, dans la même écriture que le
+   statut ou l'accès : toutes les sessions du compte, dans tous les onglets, sont fermées aussitôt, et ne reviennent
+   pas à la réactivation ni à la réintégration, qui ne le changent pas ; la personne se reconnecte.
 
    Elle vit dans le stockage de l'onglet (sessionStorage, clé piliqi-session), branché une seule fois par le
    démarrage de la page ; sans lui, en mémoire. Elle ne s'écrit que par la plume, que base/serveur.js prend une fois, à
@@ -186,10 +192,14 @@ __base.definir('sessions', (() => {
   const PUBLIQUE = Object.freeze({
     user_id: null, espace: 'public', societe_id: null, etablissement_id: null, dossier_id: null, deux_facteurs_le: null, connecte_le: null,
   });
-  const CHAMPS = Object.freeze(['user_id', 'espace', 'societe_id', 'etablissement_id', 'dossier_id', 'deux_facteurs_le', 'connecte_le', 'acces_redonne_le']);
+  const CHAMPS = Object.freeze(['user_id', 'espace', 'societe_id', 'etablissement_id', 'dossier_id', 'deux_facteurs_le', 'connecte_le', 'numero_des_sessions']);
 
   function entierPositif(valeur) {
     return Number.isSafeInteger(valeur) && valeur > 0;
+  }
+
+  function entierNaturel(valeur) {
+    return Number.isSafeInteger(valeur) && valeur >= 0;
   }
 
   function instantOuNul(valeur) {
@@ -207,20 +217,20 @@ __base.definir('sessions', (() => {
     }
     return entierPositif(brute.user_id) && ESPACES_CONNECTES.includes(brute.espace) && entierPositif(brute.societe_id)
       && (brute.etablissement_id === null || entierPositif(brute.etablissement_id)) && brute.dossier_id === null
-      && instantOuNul(brute.deux_facteurs_le) && instantOuNul(brute.connecte_le) && instantOuNul(brute.acces_redonne_le);
+      && instantOuNul(brute.deux_facteurs_le) && instantOuNul(brute.connecte_le) && entierNaturel(brute.numero_des_sessions);
   }
 
   /**
-   * La session, si elle tient encore d'après les tables du lecteur : compte actif de cette société, accès pas
-   * redonné depuis la connexion, espace du compte, établissement qu'il ouvre (dans l'espace d'un établissement
-   * seulement). Sinon null.
+   * La session, si elle tient encore d'après les tables du lecteur : compte actif de cette société, sessions du compte
+   * pas fermées depuis la connexion (même numéro des sessions), espace du compte, établissement qu'il ouvre (dans
+   * l'espace d'un établissement seulement). Sinon null.
    */
   function valider(lecteur, brute) {
     if (!bienFormee(brute)) {
       return null;
     }
     const compte = lecteur.un('users', brute.user_id);
-    if (compte === null || compte.statut !== 'actif' || compte.societe_id !== brute.societe_id || compte.acces_redonne_le !== brute.acces_redonne_le) {
+    if (compte === null || compte.statut !== 'actif' || compte.societe_id !== brute.societe_id || compte.numero_des_sessions !== brute.numero_des_sessions) {
       return null;
     }
     const societe = lecteur.un('societes', compte.societe_id);
@@ -268,7 +278,7 @@ __base.definir('sessions', (() => {
     });
   }
 
-  /** La session à enregistrer pour un compte, telle que la plume l'écrit. */
+  /** La session à enregistrer pour un compte, telle que la plume l'écrit, avec le numéro des sessions du compte. */
   function nouvelle(compte, { espace, etablissementId, deuxFacteursLe, connecteLe }) {
     return Object.freeze({
       user_id: compte.id,
@@ -278,7 +288,7 @@ __base.definir('sessions', (() => {
       dossier_id: null,
       deux_facteurs_le: deuxFacteursLe,
       connecte_le: connecteLe,
-      acces_redonne_le: compte.acces_redonne_le,
+      numero_des_sessions: compte.numero_des_sessions,
     });
   }
 

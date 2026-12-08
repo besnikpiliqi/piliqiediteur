@@ -1,7 +1,8 @@
-/* La session et sa portée (plan, 1.6 et 1.11 ; étape 1c) : elle se relit depuis les tables à chaque appel ; une
-   session qui ne tient plus (compte suspendu, retiré, accès redonné depuis, établissement qu'il n'ouvre pas, espace
-   qui n'est pas le sien, champ forgé) vaut « public » et s'efface ; seuls connexion.demonstration, espace.ouvrir et
-   deconnexion l'écrivent, par la plume que le serveur a prise. */
+/* La session et sa portée (plan, 1.6 et 1.11 ; étapes 1c et 1d) : elle se relit depuis les tables à chaque appel ;
+   une session qui ne tient plus (compte suspendu, retiré, sessions du compte fermées depuis, numéro des sessions
+   forgé, établissement qu'il n'ouvre pas, espace qui n'est pas le sien, champ forgé) vaut « public » et s'efface ;
+   seuls connexion.demonstration, espace.ouvrir et deconnexion l'écrivent, par la plume que le serveur a prise. La
+   fermeture des sessions par les gestes est dans fermeture-des-sessions.test.js. */
 'use strict';
 
 const test = require('node:test');
@@ -19,10 +20,11 @@ function ecrire(plateau, brute) {
 }
 
 function sessionDe(plateau, nom, espace, etablissement) {
+  const compte = plateau.moteur().un('users', plateau.ids[nom]);
   return {
-    user_id: plateau.ids[nom], espace, societe_id: plateau.moteur().un('users', plateau.ids[nom]).societe_id,
+    user_id: plateau.ids[nom], espace, societe_id: compte.societe_id,
     etablissement_id: etablissement === null ? null : plateau.ids[etablissement], dossier_id: null,
-    deux_facteurs_le: INSTANT_DU_MONDE, connecte_le: INSTANT_DU_MONDE, acces_redonne_le: null,
+    deux_facteurs_le: INSTANT_DU_MONDE, connecte_le: INSTANT_DU_MONDE, numero_des_sessions: compte.numero_des_sessions,
   };
 }
 
@@ -48,12 +50,39 @@ test('une session qui tient : la portée se lit dans les tables', async () => {
   assert.equal(cabinet.page.Session.portee().role_societe, 'membre_cabinet');
 });
 
-/** Les sessions brutes qui ne tiennent pas : [cas, préparation de la brute, écriture dans les tables]. */
+test('les sessions brutes de référence des cas qui suivent tiennent, chacune avec le numéro des sessions de son compte', async () => {
+  const plateau = await ouvrirUnePage();
+  [['vendA1', 'etablissement', 'A1'], ['pA', 'societe', null], ['pA', 'etablissement', 'A1']].forEach(([nom, espace, etablissement]) => {
+    const brute = sessionDe(plateau, nom, espace, etablissement);
+    assert.equal(brute.numero_des_sessions, 0, 'le monde n\'a fermé aucune session');
+    ecrire(plateau, brute);
+    assert.equal(plateau.page.Session.courante().user_id, plateau.ids[nom], `${nom} ${espace}`);
+  });
+});
+
+/**
+ * Les sessions brutes qui ne tiennent pas : [cas, préparation de la brute, écriture dans les tables]. La brute se
+ * prépare avant l'écriture, comme une session ouverte avant que les tables changent.
+ */
 const QUI_NE_TIENNENT_PAS = [
   ['compte absent', (p) => ({ ...sessionDe(p, 'vendA1', 'etablissement', 'A1'), user_id: 999999 })],
-  ['compte suspendu', (p) => sessionDe(p, 'vendA1', 'etablissement', 'A1'), (tx, ids) => tx.modifier('users', ids.vendA1, { statut: 'suspendu' })],
-  ['compte retiré', (p) => sessionDe(p, 'vendA1', 'etablissement', 'A1'), (tx, ids) => tx.modifier('users', ids.vendA1, { statut: 'retire' })],
-  ['accès redonné depuis la connexion', (p) => sessionDe(p, 'vendA1', 'etablissement', 'A1'), (tx, ids) => tx.modifier('users', ids.vendA1, { acces_redonne_le: '2027-12-03T09:00:00.000Z' })],
+  ['compte suspendu, la session au numéro du compte (le statut seul la refuse)', (p) => ({ ...sessionDe(p, 'vendA1', 'etablissement', 'A1'), numero_des_sessions: 1 }),
+    (tx, ids) => tx.modifier('users', ids.vendA1, { statut: 'suspendu', numero_des_sessions: 1 })],
+  ['compte retiré, la session au numéro du compte (le statut seul la refuse)', (p) => ({ ...sessionDe(p, 'vendA1', 'etablissement', 'A1'), numero_des_sessions: 1 }),
+    (tx, ids) => tx.modifier('users', ids.vendA1, { statut: 'retire', numero_des_sessions: 1 })],
+  ['sessions du compte fermées depuis la connexion', (p) => sessionDe(p, 'vendA1', 'etablissement', 'A1'), (tx, ids) => tx.modifier('users', ids.vendA1, { numero_des_sessions: 1 })],
+  ['numéro des sessions forgé, plus grand que celui du compte', (p) => ({ ...sessionDe(p, 'vendA1', 'etablissement', 'A1'), numero_des_sessions: 1 })],
+  ['numéro des sessions d\'avant une fermeture, plus petit que celui du compte', (p) => ({ ...sessionDe(p, 'vendA1', 'etablissement', 'A1'), numero_des_sessions: 1 }),
+    (tx, ids) => tx.modifier('users', ids.vendA1, { numero_des_sessions: 2 })],
+  ['numéro des sessions négatif', (p) => ({ ...sessionDe(p, 'vendA1', 'etablissement', 'A1'), numero_des_sessions: -1 })],
+  ['numéro des sessions en texte', (p) => ({ ...sessionDe(p, 'vendA1', 'etablissement', 'A1'), numero_des_sessions: '0' })],
+  ['numéro des sessions décimal', (p) => ({ ...sessionDe(p, 'vendA1', 'etablissement', 'A1'), numero_des_sessions: 0.5 })],
+  ['numéro des sessions nul', (p) => ({ ...sessionDe(p, 'vendA1', 'etablissement', 'A1'), numero_des_sessions: null })],
+  ['ancien champ de l\'accès redonné à la place du numéro', (p) => {
+    const brute = sessionDe(p, 'vendA1', 'etablissement', 'A1');
+    delete brute.numero_des_sessions;
+    return { ...brute, acces_redonne_le: null };
+  }],
   ['établissement qu\'il n\'ouvre pas', (p) => sessionDe(p, 'vendA1', 'etablissement', 'A2')],
   ['établissement d\'une autre société', (p) => sessionDe(p, 'pA', 'etablissement', 'B1')],
   ['établissement absent', (p) => ({ ...sessionDe(p, 'pA', 'etablissement', 'A1'), etablissement_id: 999999 })],
@@ -67,7 +96,7 @@ const QUI_NE_TIENNENT_PAS = [
   ['champ en trop', (p) => ({ ...sessionDe(p, 'pA', 'societe', null), role_societe: 'proprietaire' })],
   ['champ manquant', (p) => {
     const brute = sessionDe(p, 'pA', 'societe', null);
-    delete brute.acces_redonne_le;
+    delete brute.numero_des_sessions;
     return brute;
   }],
   ['identifiant en texte', (p) => ({ ...sessionDe(p, 'pA', 'societe', null), user_id: String(p.ids.pA) })],
@@ -78,10 +107,11 @@ const QUI_NE_TIENNENT_PAS = [
 QUI_NE_TIENNENT_PAS.forEach(([cas, brute, changement]) => {
   test(`une session qui ne tient plus vaut « public » et s'efface : ${cas}`, async () => {
     const plateau = await ouvrirUnePage();
+    const ouverte = brute(plateau);
     if (changement !== undefined) {
       plateau.moteur().transaction((tx) => changement(tx, plateau.ids));
     }
-    ecrire(plateau, brute(plateau));
+    ecrire(plateau, ouverte);
     assert.deepEqual(simple(plateau.page.Session.courante()), PUBLIQUE);
     assert.equal(plateau.stockage.getItem('piliqi-session'), null);
     assert.equal(plateau.page.Lire.ici('societes').length, 0);
@@ -148,6 +178,7 @@ test('connexion.demonstration : chaque compte arrive dans son espace', async () 
     assert.equal(session.deux_facteurs_le, plateau.horloge.instant);
     const compte = plateau.moteur().un('users', plateau.ids[nom]);
     assert.equal(compte.derniere_connexion_le, plateau.horloge.instant);
+    assert.equal(JSON.parse(plateau.stockage.getItem('piliqi-session')).numero_des_sessions, compte.numero_des_sessions, 'la session porte le numéro des sessions du compte');
     const entrees = simple(plateau.moteur().lire('journal_audit', (ligne) => ligne.cible_id === plateau.ids[nom] && ligne.action === 'connexion_depuis_le_bandeau'));
     assert.equal(entrees.length, 1, nom);
     assert.equal(entrees[0].categorie, 'acces');
@@ -185,6 +216,7 @@ test('espace.ouvrir : le panneau d\'un établissement ouvert, l\'espace de la so
   assert.equal(vers.ok, true);
   assert.deepEqual([plateau.page.Session.courante().espace, plateau.page.Session.courante().etablissement_id], ['etablissement', plateau.ids.A2]);
   assert.equal(plateau.page.Session.courante().connecte_le, INSTANT_DU_MONDE, 'l\'instant de la connexion se garde');
+  assert.equal(JSON.parse(plateau.stockage.getItem('piliqi-session')).numero_des_sessions, 0, 'le numéro des sessions se garde');
   assert.equal((await plateau.appeler('espace.ouvrir', { espace: 'societe' })).ok, true);
   assert.equal(plateau.page.Session.courante().espace, 'societe');
   assert.equal((await plateau.appeler('espace.ouvrir', { espace: 'cabinet' })).refus.cle_message, 'page.pas_ouverte');

@@ -242,5 +242,5 @@ test('users_expert_comptable_de_sa_declaration : la déclaration qui n\'est plus
   moteur.transaction((tx) => tx.modifier('users', ids.expert, { name: 'Élise Comptable-Martin' }));
   moteur.transaction((tx) => tx.modifier('liens_cabinet', ids.lien, { etat: 'actif' }));
   assert.throws(() => moteur.transaction((tx) => tx.modifier('users', ids.expert, { name: 'Élise' })), refus('users_expert_comptable_de_sa_declaration', 'declaration_plus_en_attente'));
-  moteur.transaction((tx) => tx.modifier('users', ids.expert, { statut: 'retire' }));
+  moteur.transaction((tx) => tx.modifier('users', ids.expert, { statut: 'retire', numero_des_sessions: 1 }));
 });

@@ -1,4 +1,4 @@
-/* Déclencheurs de la partie 1 de cahier/2 (socle) : les onze déclencheurs nommés du module 1 et les options des
+/* Déclencheurs de la partie 1 de cahier/2 (socle) : les douze déclencheurs nommés du module 1 et les options des
    colonnes figées dont la phrase change la règle. Chacun suit sa phrase de cahier/2, citée au-dessus de son code ;
    chaque branche de la phrase a son motif (parametres.motif du refus). */
 (() => {
@@ -13,6 +13,7 @@
   const CASE_DU_LIVRE_DE_POLICE = 'livre_police.inscrire';
   const FAMILLE_ARTICLES = 'articles';
   const STATUTS_DE_FIN_DE_RELATION = ['revoquee', 'resiliee'];
+  const STATUTS_QUI_FERMENT_LES_SESSIONS = ['suspendu', 'retire'];
 
   /** Le rôle de société du compte `id`, ou '' s'il n'existe pas (la clé étrangère refuse alors l'écriture). */
   function roleDuCompte(tx, id) {
@@ -187,6 +188,27 @@
       }
       if (nouvelle.mot_de_passe_est_l_identifiant === true && ['proprietaire', 'expert_comptable', 'membre_cabinet'].includes(role)) {
         throw DECLENCHEURS.refus('users', regle, 'mot_de_passe_identifiant_interdit');
+      }
+    },
+  });
+
+  /* users_sessions_fermees_sans_retour : « refuse toute baisse de numero_des_sessions, et toute modification qui passe
+     le statut à suspendu ou retire, ou qui donne à acces_redonne_le une nouvelle valeur non nulle, sans augmenter
+     numero_des_sessions ; l'effacement de acces_redonne_le, la réactivation et la réintégration ne le demandent pas. » */
+  DECLENCHEURS.ajouter('users_sessions_fermees_sans_retour', {
+    table: 'users',
+    moments: ['modification'],
+    verifier(ancienne, nouvelle) {
+      const regle = 'users_sessions_fermees_sans_retour';
+      if (nouvelle.numero_des_sessions < ancienne.numero_des_sessions) {
+        throw DECLENCHEURS.refus('users', regle, 'numero_qui_baisse');
+      }
+      const augmente = nouvelle.numero_des_sessions > ancienne.numero_des_sessions;
+      if (!augmente && nouvelle.statut !== ancienne.statut && STATUTS_QUI_FERMENT_LES_SESSIONS.includes(nouvelle.statut)) {
+        throw DECLENCHEURS.refus('users', regle, 'statut_sans_fermeture');
+      }
+      if (!augmente && nouvelle.acces_redonne_le !== null && !DECLENCHEURS.memeValeur(nouvelle.acces_redonne_le, ancienne.acces_redonne_le)) {
+        throw DECLENCHEURS.refus('users', regle, 'acces_redonne_sans_fermeture');
       }
     },
   });

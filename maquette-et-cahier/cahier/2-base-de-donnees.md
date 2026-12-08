@@ -61,7 +61,7 @@ Chaque table suit ces huit règles ; une table qui en manque une n'entre pas dan
 | `societes` | `societes` | 1 | Racine | à changer | capital_social en centimes ; regime_tva et option_debits_tva passent dans regimes_tva_societe, datés (S101) ; type_activite prend deux valeurs, entreprise et cabinet ; code d'activité et sa nomenclature, lus au répertoire Sirene | — |
 | `regimes_tva_societe` | — | 1 | Société | nouvelle | S101 (régime de TVA daté) ; EF-M01-12 (paramètre fiscal historisé) ; cinq régimes, le rythme de la CA3 à part | — |
 | `etablissements` | `magasins` | 1 | Société | à changer | prix_du_devis_de_depannage en centimes ; six activités cochées et « Je vends moi-même ici » ; code d'activité et sa nomenclature ; liste des territoires ; numéro d'enregistrement d'un hébergement ; la garde etablissements_jamais_dans_un_cabinet disparaît (un cabinet a ses établissements) | — |
-| `users` | `users` | 1 | Société | à changer | le rôle membre_cabinet remplace collaborateur ; cree_par, acces_redonne_par et statut_change_par deviennent des clés composées vers un compte de la même société | — |
+| `users` | `users` | 1 | Société | à changer | le rôle membre_cabinet remplace collaborateur ; cree_par, acces_redonne_par et statut_change_par deviennent des clés composées vers un compte de la même société ; numero_des_sessions ferme toutes les sessions du compte à sa suspension, à son retrait et à chaque accès redonné | — |
 | `doubles_authentifications` | — | 1 | Société | nouvelle | S79 ; RG-DR-02 ; RG-M18-03 | à revoir après l'étude de l'équipe du cabinet |
 | `codes_de_secours` | — | 1 | Société | nouvelle | S79 | — |
 | `identifiants` | `identifiants` | 1 | Société | existe | — | — |
@@ -280,7 +280,7 @@ La société est la racine, de type entreprise ou cabinet ; ses établissements 
 | `societes` | Racine | à changer | capital_social en centimes ; regime_tva et option_debits_tva passent dans regimes_tva_societe, datés (S101) ; type_activite prend deux valeurs, entreprise et cabinet ; code d'activité et sa nomenclature, lus au répertoire Sirene |
 | `regimes_tva_societe` | Société | nouvelle | Le régime de TVA de la société, le rythme de sa CA3 et l'option pour les débits, chaque changement daté, en ajout seul. |
 | `etablissements` | Société | à changer | prix_du_devis_de_depannage en centimes ; six activités cochées et « Je vends moi-même ici » ; code d'activité et sa nomenclature ; liste des territoires ; numéro d'enregistrement d'un hébergement ; la garde etablissements_jamais_dans_un_cabinet disparaît (un cabinet a ses établissements) |
-| `users` | Société | à changer | le rôle membre_cabinet remplace collaborateur ; cree_par, acces_redonne_par et statut_change_par deviennent des clés composées vers un compte de la même société |
+| `users` | Société | à changer | le rôle membre_cabinet remplace collaborateur ; cree_par, acces_redonne_par et statut_change_par deviennent des clés composées vers un compte de la même société ; numero_des_sessions ferme toutes les sessions du compte à sa suspension, à son retrait et à chaque accès redonné |
 | `doubles_authentifications` | Société | nouvelle | Le secret de l'application d'authentification d'un compte (codes à six chiffres). |
 | `codes_de_secours` | Société | nouvelle | Les codes de secours de la double authentification, hachés, chacun utilisable une fois. |
 | `identifiants` | Société | existe | Identifiant · BelongsToSociete |
@@ -489,7 +489,7 @@ La société est la racine, de type entreprise ou cabinet ; ses établissements 
 - Ancien nom : `users`
 - Niveau : Société · portée `SOCIETE`
 - Modèle et scope : User, sans scope (lu par l'authentification), sa société fixée pour toujours
-- État : à changer : le rôle membre_cabinet remplace collaborateur ; cree_par, acces_redonne_par et statut_change_par deviennent des clés composées vers un compte de la même société
+- État : à changer : le rôle membre_cabinet remplace collaborateur ; cree_par, acces_redonne_par et statut_change_par deviennent des clés composées vers un compte de la même société ; numero_des_sessions ferme toutes les sessions du compte à sa suspension, à son retrait et à chaque accès redonné
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
@@ -519,6 +519,7 @@ La société est la racine, de type entreprise ou cabinet ; ses établissements 
 | `nouvelle_adresse_jeton_hache` | char(64) | oui | — | unique |
 | `nouvelle_adresse_expire_le` | timestamptz | oui | — |  |
 | `remember_token` | varchar(100) | oui | — |  |
+| `numero_des_sessions` | integer | non | 0 | numéro des sessions du compte : chaque session reçoit celui du compte à sa connexion et ne vaut que tant qu'il est le même ; la suspension, le retrait et chaque accès redonné l'augmentent de un, dans la même écriture que le statut ou l'accès, et ferment ainsi aussitôt toutes les sessions du compte, qui ne reviennent pas à sa réactivation ni à sa réintégration (la personne se reconnecte) |
 | `created_at` | timestamptz | oui | — |  |
 | `updated_at` | timestamptz | oui | — |  |
 
@@ -537,13 +538,16 @@ La société est la racine, de type entreprise ou cabinet ; ses établissements 
 - Déclencheurs :
   - `users_expert_comptable_de_sa_declaration`
   - `users_role_coherent_avec_les_droits`
+  - `users_sessions_fermees_sans_retour`
 - Ce que font ses déclencheurs :
   - `users_expert_comptable_de_sa_declaration` : refuse un compte expert_comptable non retiré dont la déclaration (comptes_expert_comptable, puis liens_cabinet) n'est plus en attente, ou qui n'a pas d'adresse, et tout compte qui prend ou quitte le rôle expert_comptable ; un compte encore sans ligne de comptes_expert_comptable passe, cette ligne s'écrivant dans la même transaction (module 14).
   - `users_role_coherent_avec_les_droits` : refuse un rôle hors de la liste ; un compte qui devient proprietaire ou expert_comptable avec une affectation ou une autorisation de société ; un membre_cabinet hors d'une société de type cabinet, et un administrateur, un membre ou un expert_comptable dans une société de type cabinet ; un membre_cabinet qui a une autorisation de société, ou une affectation avec un rôle ou à tous les établissements ; un compte qui devient administrateur avec une affectation avec un rôle, ou membre avec une affectation sans rôle ou une autorisation de société ; un propriétaire dont l'adresse est posée sans date de confirmation ; mot_de_passe_est_l_identifiant vrai pour un proprietaire, un expert_comptable ou un membre_cabinet.
+  - `users_sessions_fermees_sans_retour` : refuse toute baisse de numero_des_sessions, et toute modification qui passe le statut à suspendu ou retire, ou qui donne à acces_redonne_le une nouvelle valeur non nulle, sans augmenter numero_des_sessions ; l'effacement de acces_redonne_le, la réactivation et la réintégration ne le demandent pas.
 - users_adresse_de_connexion est l'unicité « adresse e-mail de connexion d'un propriétaire » de la liste fermée (RG-BD-06) ; la clôture d'une inscription efface l'adresse de son propriétaire.
 - Un expert_comptable n'a ni affectation, ni case d'établissement, ni autorisation de société, et n'ouvre aucun panneau d'établissement (décision du 7 décembre 2026).
 - Un membre_cabinet n'a d'affectations, sans rôle, que dans les établissements de son cabinet, avec les autorisations d'établissement que le propriétaire du cabinet lui coche, jamais précochées ; il n'a aucune autorisation de société et n'ouvre jamais son compte avec son identifiant (`cabinets.md`, « Équipe du cabinet »).
 - La double authentification d'un compte est dans doubles_authentifications, obligatoire pour tout compte d'un cabinet (module 2).
+- numero_des_sessions est le seul moyen de fermer les sessions d'un compte (`comptes-et-equipe.md`, « Suspension et retrait » et « Accès perdu ») : PILIQI le garde dans la session à la connexion et le compare à celui du compte à chaque requête, comme la maquette à chaque appel (`base/session.js`) ; une session dont le numéro n'est plus celui du compte est fermée, et la suspension, le retrait et l'accès redonné effacent aussi remember_token. users_sessions_fermees_sans_retour garantit en base qu'aucune de ces écritures n'oublie de l'augmenter et qu'il ne redescend jamais.
 
 ### `doubles_authentifications`
 
@@ -8012,7 +8016,7 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `societes` | RACINE | 4 |
 | `regimes_tva_societe` | SOCIETE | 3 |
 | `etablissements` | SOCIETE | 6 |
-| `users` | SOCIETE | 2 |
+| `users` | SOCIETE | 3 |
 | `doubles_authentifications` | SOCIETE | 0 |
 | `codes_de_secours` | SOCIETE | 1 |
 | `identifiants` | SOCIETE | 2 |

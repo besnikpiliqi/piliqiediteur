@@ -179,6 +179,10 @@ Object.entries(ATTENDUS.gestes).forEach(([geste, attendus]) => {
 const creation = (valeurs = {}) => ({ nom: 'Établissement A3', code: 'A3', siret: SIRET_A3, code_postal: '69001', ville: 'Lyon', ...valeurs });
 const redonner = (ids, motDePasseChoisi) => ({ user_id: ids.obsA1, present: true, mot_de_passe: motDePasseChoisi });
 const fermerA2 = (ids) => ['P@societe', 'etablissement.fermer', { etablissement_id: ids.A2, motif: 'temporaire', mot_de_passe: motDePasse('pA') }];
+/** Le propriétaire autorise un administrateur à nommer et retirer les responsables (adminSelA dans sa sélection, A1), ou le lui retire. */
+const nommerLesResponsables = (ids, nom, autorise = true) => ['P@societe', 'autorisations.cocher', nom === 'adminTousA'
+  ? { user_id: ids.adminTousA, autorisations: ['client.view', 'produit.view'], autorisations_societe: autorise ? ['societe.responsables.nommer'] : [] }
+  : { user_id: ids.adminSelA, etablissement_id: ids.A1, autorisations: ['livre_police.inscrire'], autorisations_societe: autorise ? ['societe.responsables.nommer'] : [] }];
 
 /** Écrit directement dans le moteur ce qu'un module à venir écrira (fermeture par cession, suspension de la société). */
 function ecrireDirectement(table, cle, valeurs) {
@@ -267,11 +271,18 @@ const SCENARIOS = [
     'refus.autorisation:societe.responsables.nommer'],
   ['accès : un administrateur, par un autre que le propriétaire', 'AT@societe', 'compte.redonner_acces', (ids) => ({ user_id: ids.adminSelA, present: false }), 'page.introuvable'],
   ['accès : les sessions du compte se ferment', 'P@societe', 'compte.redonner_acces', (ids) => ({ user_id: ids.obsA1, present: false }), 'permis', {
+    avant: () => [(plateau) => {
+      plateau.connecter('O@A1');
+      plateau.sessionDAvant = plateau.stockage.getItem('piliqi-session');
+    }],
     verifier: (plateau) => {
-      const brute = plateau.page.__base.sessions.nouvelle({ ...plateau.page.__base.moteur().un('users', plateau.ids.obsA1), acces_redonne_le: null }, {
-        espace: 'etablissement', etablissementId: plateau.ids.A1, deuxFacteursLe: null, connecteLe: null,
-      });
-      assert.equal(plateau.page.__base.sessions.valider(plateau.moteur(), brute), null);
+      const compte = un(plateau, 'users', plateau.ids.obsA1);
+      assert.deepEqual([compte.numero_des_sessions, compte.remember_token], [1, null]);
+      assert.equal(JSON.parse(plateau.sessionDAvant).numero_des_sessions, 0);
+      assert.equal(plateau.page.__base.sessions.valider(plateau.moteur(), JSON.parse(plateau.sessionDAvant)), null);
+      plateau.stockage.setItem('piliqi-session', plateau.sessionDAvant);
+      assert.equal(plateau.page.Session.courante().user_id, null);
+      assert.equal(plateau.stockage.getItem('piliqi-session'), null);
     },
   }],
 
@@ -366,6 +377,41 @@ const SCENARIOS = [
     { avant: (ids) => [['P@societe', 'autorisations.cocher', { user_id: ids.adminTousA, autorisations: ['client.view', 'produit.view'], autorisations_societe: ['societe.responsables.nommer'] }]] }],
   ['statut : un responsable suspendu par un administrateur', 'AT@societe', 'compte.suspendre', (ids) => ({ user_id: ids.respA1 }), 'refus.autorisation:proprietaire',
     { avant: (ids) => [['P@societe', 'autorisations.cocher', { user_id: ids.adminTousA, autorisations: ['client.view', 'produit.view'], autorisations_societe: ['societe.responsables.nommer'] }]] }],
+  ['statut : un responsable suspendu par le propriétaire, réactivé par un administrateur qui nomme les responsables', 'AT@societe', 'compte.reactiver', (ids) => ({ user_id: ids.respA1 }),
+    'refus.autorisation:proprietaire', { avant: (ids) => [nommerLesResponsables(ids, 'adminTousA'), ['P@societe', 'compte.suspendre', { user_id: ids.respA1 }]] }],
+  ['statut : un responsable réintégré par l\'administrateur qui l\'a retiré, autorisé à nommer et retirer les responsables', 'AT@societe', 'compte.reintegrer', (ids) => ({ user_id: ids.respA1 }), 'permis', {
+    avant: (ids) => [nommerLesResponsables(ids, 'adminTousA'), ['AT@societe', 'compte.retirer', { user_id: ids.respA1 }]],
+    verifier: (plateau, reponse) => {
+      assert.equal(reponse.confirmation.cle_message, 'confirmation.compte.reintegrer');
+      const compte = un(plateau, 'users', plateau.ids.respA1);
+      assert.deepEqual([compte.statut, compte.statut_change_par, compte.statut_decide_par_le_proprietaire], ['actif', plateau.ids.adminTousA, false]);
+      assert.equal(compte.numero_des_sessions, 1, 'la réintégration ne rouvre pas les sessions fermées au retrait');
+      assert.equal(un(plateau, 'affectations', plateau.ids.affRespA1).role, 'responsable', 'il garde son rôle et son établissement');
+      const entrees = lire(plateau, 'journal_audit', (ligne) => ligne.action === 'compte_reintegre' && ligne.cible_id === plateau.ids.respA1);
+      assert.deepEqual(entrees.map((ligne) => [ligne.auteur_id, ligne.etablissement_id]), [[plateau.ids.adminTousA, plateau.ids.A1]]);
+    },
+  }],
+  ['statut : un responsable retiré par un autre administrateur autorisé, réintégré par un administrateur autorisé dans sa sélection', 'AS@societe', 'compte.reintegrer', (ids) => ({ user_id: ids.respA1 }), 'permis', {
+    avant: (ids) => [nommerLesResponsables(ids, 'adminTousA'), nommerLesResponsables(ids, 'adminSelA'), ['AT@societe', 'compte.retirer', { user_id: ids.respA1 }]],
+    verifier: (plateau) => assert.equal(un(plateau, 'users', plateau.ids.respA1).statut_change_par, plateau.ids.adminSelA),
+  }],
+  ['statut : un responsable retiré par le propriétaire, réintégré par un administrateur autorisé', 'AT@societe', 'compte.reintegrer', (ids) => ({ user_id: ids.respA1 }), 'refus.comptes.decision_du_proprietaire',
+    { avant: (ids) => [nommerLesResponsables(ids, 'adminTousA'), ['P@societe', 'compte.retirer', { user_id: ids.respA1 }]] }],
+  ['statut : un responsable réintégré par un administrateur qui n\'est plus autorisé à nommer les responsables', 'AT@societe', 'compte.reintegrer', (ids) => ({ user_id: ids.respA1 }),
+    'refus.autorisation:societe.responsables.nommer',
+    { avant: (ids) => [nommerLesResponsables(ids, 'adminTousA'), ['AT@societe', 'compte.retirer', { user_id: ids.respA1 }], nommerLesResponsables(ids, 'adminTousA', false)] }],
+  ['statut : un responsable réintégré par un administrateur jamais autorisé', 'AS@societe', 'compte.reintegrer', (ids) => ({ user_id: ids.respA1 }), 'refus.autorisation:societe.responsables.nommer',
+    { avant: (ids) => [nommerLesResponsables(ids, 'adminTousA'), ['AT@societe', 'compte.retirer', { user_id: ids.respA1 }]] }],
+  ['statut : un responsable hors de la sélection de l\'administrateur autorisé, même réponse qu\'un compte absent', 'AS@societe', 'compte.reintegrer', (ids) => ({ user_id: ids.vendA2 }), 'page.introuvable', {
+    avant: (ids) => [
+      nommerLesResponsables(ids, 'adminTousA'), nommerLesResponsables(ids, 'adminSelA'),
+      ['P@societe', 'compte.nommer_responsable', { user_id: ids.vendA2 }], ['AT@societe', 'compte.retirer', { user_id: ids.vendA2 }],
+    ],
+  }],
+  ['statut : un compte absent, réintégré par un administrateur autorisé', 'AS@societe', 'compte.reintegrer', () => ({ user_id: ABSENT }), 'page.introuvable',
+    { avant: (ids) => [nommerLesResponsables(ids, 'adminSelA')] }],
+  ['statut : un vendeur retiré, réintégré par un administrateur autorisé à nommer les responsables', 'AT@societe', 'compte.reintegrer', (ids) => ({ user_id: ids.vendA1 }),
+    'refus.autorisation:equipe.vendeurs_observateurs', { avant: (ids) => [nommerLesResponsables(ids, 'adminTousA'), ['R@A1', 'compte.retirer', { user_id: ids.vendA1 }]] }],
   ['statut : la session d\'un compte suspendu ne tient plus', 'R@A1', 'compte.suspendre', (ids) => ({ user_id: ids.vendA1 }), 'permis', {
     verifier: (plateau) => {
       plateau.connecter('V@A1');

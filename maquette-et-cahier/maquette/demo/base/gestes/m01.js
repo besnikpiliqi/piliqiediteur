@@ -79,6 +79,15 @@
     return { role: compte.role_societe, affectation: null, etablissementId: null };
   }
 
+  /**
+   * Les valeurs qui ferment toutes les sessions d'un compte (comptes-et-equipe.md, « Suspension et retrait » et « Accès
+   * perdu ») : le numéro des sessions du compte augmente de un, et « Se souvenir de moi » s'efface. Elles s'écrivent
+   * dans la même écriture que le statut ou l'accès qui les ferme ; rien ne les rouvre, la personne se reconnecte.
+   */
+  function sessionsFermees(compte) {
+    return { numero_des_sessions: compte.numero_des_sessions + 1, remember_token: null };
+  }
+
   function identifiantDu(tx, compte) {
     const ligne = tx.lire('identifiants', (identifiant) => identifiant.user_id === compte.id && identifiant.societe_id === compte.societe_id)[0];
     return ligne === undefined ? null : ligne;
@@ -448,19 +457,20 @@
     confirmation: () => ({ cle_message: 'confirmation.compte.modifier', parametres: {} }),
   });
 
-  /** Les transitions du statut d'un compte. */
+  /** Les transitions du statut d'un compte ; la suspension et le retrait ferment toutes ses sessions. */
   const TRANSITIONS = Object.freeze({
-    'compte.suspendre': { de: ['actif'], vers: 'suspendu', refus: 'refus.comptes.pas_actif', action: 'compte_suspendu', geste: 'suspendre' },
-    'compte.reactiver': { de: ['suspendu'], vers: 'actif', refus: 'refus.comptes.pas_suspendu', action: 'compte_reactive', geste: 'reactiver' },
-    'compte.retirer': { de: ['actif', 'suspendu'], vers: 'retire', refus: 'refus.comptes.deja_retire', action: 'compte_retire', geste: 'retirer' },
-    'compte.reintegrer': { de: ['retire'], vers: 'actif', refus: 'refus.comptes.pas_retire', action: 'compte_reintegre', geste: 'reintegrer' },
+    'compte.suspendre': { de: ['actif'], vers: 'suspendu', refus: 'refus.comptes.pas_actif', action: 'compte_suspendu', geste: 'suspendre', fermeLesSessions: true },
+    'compte.reactiver': { de: ['suspendu'], vers: 'actif', refus: 'refus.comptes.pas_suspendu', action: 'compte_reactive', geste: 'reactiver', fermeLesSessions: false },
+    'compte.retirer': { de: ['actif', 'suspendu'], vers: 'retire', refus: 'refus.comptes.deja_retire', action: 'compte_retire', geste: 'retirer', fermeLesSessions: true },
+    'compte.reintegrer': { de: ['retire'], vers: 'actif', refus: 'refus.comptes.pas_retire', action: 'compte_reintegre', geste: 'reintegrer', fermeLesSessions: false },
   });
 
   /**
    * L'autorité de l'auteur pour changer le statut d'un compte : un vendeur ou un observateur, par le propriétaire ou un
-   * responsable de son établissement ; un responsable, par le propriétaire, ou, pour le retirer seulement, par un
-   * administrateur autorisé à nommer les responsables dans un établissement de sa portée ; tout autre compte, par le
-   * propriétaire seul.
+   * responsable de son établissement ; un responsable, par le propriétaire, ou, pour le retirer ou le réintégrer
+   * seulement, par un administrateur autorisé à nommer et retirer les responsables dans un établissement de sa portée
+   * (un responsable retiré par le propriétaire ne se réintègre que par lui : refus.comptes.decision_du_proprietaire,
+   * dans le geste) ; tout autre compte, par le propriétaire seul.
    */
   function exigerLAutoriteSurLeStatut(tx, auteur, cible, geste) {
     exigerNiSoiNiLeProprietaire(auteur, cible);
@@ -472,7 +482,7 @@
       exigerProprietaireOuResponsable(tx, auteur, etat.etablissementId);
       return;
     }
-    if (etat.role === 'responsable' && geste === 'retirer' && auteur.role_societe === 'administrateur') {
+    if (etat.role === 'responsable' && (geste === 'retirer' || geste === 'reintegrer') && auteur.role_societe === 'administrateur') {
       if (!D.peut(tx, auteur, 'societe.responsables.nommer', etat.etablissementId)) {
         throw new RefusAutorisation({ autorisation: 'societe.responsables.nommer' });
       }
@@ -488,7 +498,9 @@
       jeton: null,
       /* Suspendre, réactiver, retirer, réintégrer : un compte suspendu ou retiré par le propriétaire n'est réactivé ou
          réintégré que par lui, et un compte qu'il a suspendu ne se retire que par lui ; un compte retiré garde son rôle
-         et son établissement ; le réintégrer suit les règles de la création de ce rôle. */
+         et son établissement ; le réintégrer suit les règles de la création de ce rôle. La suspension et le retrait
+         ferment aussitôt toutes les sessions du compte, dans la même écriture que le statut ; la réactivation et la
+         réintégration ne les rouvrent pas. */
       action(tx, donnees, session, outils) {
         const auteur = outils.moi;
         const cible = compteVise(outils, donnees);
@@ -506,7 +518,11 @@
         }
         const maintenant = tx.maintenant();
         tx.modifier('users', cible.id, {
-          statut: transition.vers, statut_change_par: auteur.id, statut_decide_par_le_proprietaire: auteur.role_societe === 'proprietaire', updated_at: maintenant,
+          statut: transition.vers,
+          statut_change_par: auteur.id,
+          statut_decide_par_le_proprietaire: auteur.role_societe === 'proprietaire',
+          ...(transition.fermeLesSessions ? sessionsFermees(cible) : {}),
+          updated_at: maintenant,
         });
         O.auditer(tx, {
           societeId: cible.societe_id, etablissementId: etat.etablissementId, categorie: 'acces', action: transition.action, auteur,
@@ -583,7 +599,7 @@
         acces_redonne_par: auteur.id,
         acces_redonne_mode: mode,
         signaler_le_prochain_mot_de_passe: auteur.role_societe !== 'proprietaire',
-        remember_token: null,
+        ...sessionsFermees(cible),
         updated_at: maintenant,
       });
       O.auditer(tx, {

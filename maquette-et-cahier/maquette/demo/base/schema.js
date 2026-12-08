@@ -1,7 +1,7 @@
 /* Schéma de la base de la maquette, généré par maquette/outils/generer_schema.py depuis cahier/2-base-de-donnees.md.
    Ne pas modifier à la main : changer cahier/2, relancer le script et relire le diff (plan, 1.3 ; contrôle C1). */
 const SCHEMA = Object.freeze({
-  version: '6bd034f2fdcbf39894aa084958acef86a575482e9be1506baf335dde3354b17e',
+  version: '394b2f4c3b66f97cf0c07876d8a92ba4a6372275c2be9a487746cb63f6ad7978',
   tables: {
     actions_traitees: {
       partie: 6,
@@ -6152,6 +6152,7 @@ const SCHEMA = Object.freeze({
         nouvelle_adresse_jeton_hache: { type: 'char', longueur: 64, nul: true, defaut: null },
         nouvelle_adresse_expire_le: { type: 'timestamptz', nul: true, defaut: null },
         remember_token: { type: 'varchar', longueur: 100, nul: true, defaut: null },
+        numero_des_sessions: { type: 'integer', nul: false, defaut: 0 },
         created_at: { type: 'timestamptz', nul: true, defaut: null },
         updated_at: { type: 'timestamptz', nul: true, defaut: null },
       },
@@ -6173,6 +6174,7 @@ const SCHEMA = Object.freeze({
       declencheurs: [
         'users_expert_comptable_de_sa_declaration',
         'users_role_coherent_avec_les_droits',
+        'users_sessions_fermees_sans_retour',
       ],
     },
     valeurs_declaration: {

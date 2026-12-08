@@ -86,12 +86,16 @@ module.exports = {
       permises: [{ titre: 'créé par le propriétaire de la société', ecrire: nouveau('A', 'administrateur', (c) => ({ cree_par: c.ids.pA })) }],
     },
     users_societe_id_acces_redonne_par_foreign: {
-      refusees: [{ titre: 'accès redonné par le compte d\'une autre société', motif: 'cible_absente', ecrire: modifier('vendA1', (c) => ({ acces_redonne_par: c.ids.pC, acces_redonne_le: c.horloge.instant })) }],
-      permises: [{ titre: 'accès redonné par le propriétaire', ecrire: modifier('vendA1', (c) => ({ acces_redonne_par: c.ids.pA, acces_redonne_le: c.horloge.instant })) }],
+      refusees: [{
+        titre: 'accès redonné par le compte d\'une autre société',
+        motif: 'cible_absente',
+        ecrire: modifier('vendA1', (c) => ({ acces_redonne_par: c.ids.pC, acces_redonne_le: c.horloge.instant, numero_des_sessions: 1 })),
+      }],
+      permises: [{ titre: 'accès redonné par le propriétaire', ecrire: modifier('vendA1', (c) => ({ acces_redonne_par: c.ids.pA, acces_redonne_le: c.horloge.instant, numero_des_sessions: 1 })) }],
     },
     users_societe_id_statut_change_par_foreign: {
-      refusees: [{ titre: 'statut changé par le compte d\'une autre société', motif: 'cible_absente', ecrire: modifier('vendA1', (c) => ({ statut: 'suspendu', statut_change_par: c.ids.vendB1 })) }],
-      permises: [{ titre: 'statut changé par un administrateur de la société', ecrire: modifier('vendA1', (c) => ({ statut: 'suspendu', statut_change_par: c.ids.adminTousA })) }],
+      refusees: [{ titre: 'statut changé par le compte d\'une autre société', motif: 'cible_absente', ecrire: modifier('vendA1', (c) => ({ statut: 'suspendu', statut_change_par: c.ids.vendB1, numero_des_sessions: 1 })) }],
+      permises: [{ titre: 'statut changé par un administrateur de la société', ecrire: modifier('vendA1', (c) => ({ statut: 'suspendu', statut_change_par: c.ids.adminTousA, numero_des_sessions: 1 })) }],
     },
     users_expert_comptable_de_sa_declaration: {
       refusees: [
@@ -101,7 +105,7 @@ module.exports = {
       ],
       permises: [
         { titre: 'un expert-comptable avec son adresse, encore sans ligne de comptes_expert_comptable', ecrire: nouveau('A', 'expert_comptable', { email: 'nouvel.expert@exemple.fr' }) },
-        { titre: 'un expert-comptable retiré, sans adresse', ecrire: modifier('ecA', { statut: 'retire', email: null }) },
+        { titre: 'un expert-comptable retiré, sans adresse', ecrire: modifier('ecA', { statut: 'retire', email: null, numero_des_sessions: 1 }) },
         { titre: 'l\'expert-comptable qui garde son rôle', ecrire: modifier('ecA', { name: 'Élise Comptable-Martin' }) },
       ],
     },
@@ -162,6 +166,70 @@ module.exports = {
           ecrire: modifier('adminTousA', { role_societe: 'proprietaire' }),
         },
         { titre: 'un membre sans affectation qui devient administrateur', avant: (ctx) => ecrire(ctx, nouveau('A', 'membre')), ecrire: (tx) => tx.modifier('users', tx.lire('users', { name: 'Nouveau Compte' })[0].id, { role_societe: 'administrateur' }) },
+      ],
+    },
+    users_sessions_fermees_sans_retour: {
+      refusees: [
+        { titre: 'le numéro des sessions qui baisse de un', motif: 'numero_qui_baisse', avant: (ctx) => ecrire(ctx, modifier('vendA1', { numero_des_sessions: 2 })), ecrire: modifier('vendA1', { numero_des_sessions: 1 }) },
+        { titre: 'le numéro des sessions qui revient à zéro', motif: 'numero_qui_baisse', avant: (ctx) => ecrire(ctx, modifier('vendA1', { numero_des_sessions: 1 })), ecrire: modifier('vendA1', { numero_des_sessions: 0 }) },
+        { titre: 'une suspension qui fait baisser le numéro', motif: 'numero_qui_baisse', avant: (ctx) => ecrire(ctx, modifier('vendA1', { numero_des_sessions: 1 })), ecrire: modifier('vendA1', { statut: 'suspendu', numero_des_sessions: 0 }) },
+        { titre: 'une suspension sans fermeture', motif: 'statut_sans_fermeture', ecrire: modifier('vendA1', { statut: 'suspendu' }) },
+        { titre: 'un retrait sans fermeture', motif: 'statut_sans_fermeture', ecrire: modifier('vendA1', { statut: 'retire' }) },
+        {
+          titre: 'le retrait d\'un compte suspendu, sans nouvelle fermeture',
+          motif: 'statut_sans_fermeture',
+          avant: (ctx) => ecrire(ctx, modifier('vendA1', { statut: 'suspendu', numero_des_sessions: 1 })),
+          ecrire: modifier('vendA1', { statut: 'retire' }),
+        },
+        {
+          titre: 'un accès redonné sans fermeture',
+          motif: 'acces_redonne_sans_fermeture',
+          ecrire: modifier('vendA1', (c) => ({ acces_redonne_le: c.horloge.instant, acces_redonne_par: c.ids.pA, acces_redonne_mode: 'absent' })),
+        },
+        {
+          titre: 'un second accès redonné, une milliseconde plus tard, sans fermeture',
+          motif: 'acces_redonne_sans_fermeture',
+          avant: (ctx) => ecrire(ctx, modifier('vendA1', { acces_redonne_le: '2027-12-03T09:00:00.000Z', acces_redonne_par: ctx.ids.pA, numero_des_sessions: 1 })),
+          ecrire: modifier('vendA1', { acces_redonne_le: '2027-12-03T09:00:00.001Z' }),
+        },
+      ],
+      permises: [
+        { titre: 'une modification sans statut ni accès, le numéro inchangé', ecrire: modifier('vendA1', { name: 'Vera Vendeuse-Martin' }) },
+        { titre: 'le numéro des sessions qui augmente de un, sans autre changement', ecrire: modifier('vendA1', { numero_des_sessions: 1 }) },
+        { titre: 'une suspension qui augmente le numéro de un', ecrire: modifier('vendA1', { statut: 'suspendu', numero_des_sessions: 1 }) },
+        { titre: 'un retrait qui l\'augmente de deux', ecrire: modifier('vendA1', { statut: 'retire', numero_des_sessions: 2 }) },
+        {
+          titre: 'le retrait d\'un compte suspendu, qui augmente de nouveau le numéro',
+          avant: (ctx) => ecrire(ctx, modifier('vendA1', { statut: 'suspendu', numero_des_sessions: 1 })),
+          ecrire: modifier('vendA1', { statut: 'retire', numero_des_sessions: 2 }),
+        },
+        {
+          titre: 'la réactivation, le numéro inchangé',
+          avant: (ctx) => ecrire(ctx, modifier('vendA1', { statut: 'suspendu', numero_des_sessions: 1 })),
+          ecrire: modifier('vendA1', { statut: 'actif' }),
+        },
+        {
+          titre: 'la réintégration, le numéro inchangé',
+          avant: (ctx) => ecrire(ctx, modifier('vendA1', { statut: 'retire', numero_des_sessions: 1 })),
+          ecrire: modifier('vendA1', { statut: 'actif' }),
+        },
+        {
+          titre: 'un compte suspendu réécrit sans changer de statut, le numéro inchangé',
+          avant: (ctx) => ecrire(ctx, modifier('vendA1', { statut: 'suspendu', numero_des_sessions: 1 })),
+          ecrire: modifier('vendA1', { statut: 'suspendu', name: 'Vera Vendeuse-Martin' }),
+        },
+        { titre: 'un accès redonné qui augmente le numéro de un', ecrire: modifier('vendA1', (c) => ({ acces_redonne_le: c.horloge.instant, acces_redonne_par: c.ids.pA, numero_des_sessions: 1 })) },
+        {
+          titre: 'le même instant d\'accès redonné réécrit, le numéro inchangé',
+          avant: (ctx) => ecrire(ctx, modifier('vendA1', { acces_redonne_le: '2027-12-03T09:00:00.000Z', acces_redonne_par: ctx.ids.pA, numero_des_sessions: 1 })),
+          ecrire: modifier('vendA1', { acces_redonne_le: '2027-12-03T09:00:00.000Z', name: 'Vera Vendeuse-Martin' }),
+        },
+        {
+          titre: 'l\'effacement de l\'accès redonné, le numéro inchangé',
+          avant: (ctx) => ecrire(ctx, modifier('vendA1', { acces_redonne_le: '2027-12-03T09:00:00.000Z', acces_redonne_par: ctx.ids.pA, numero_des_sessions: 1 })),
+          ecrire: modifier('vendA1', { acces_redonne_le: null, acces_redonne_par: null }),
+        },
+        { titre: 'un nouveau compte créé suspendu (l\'insertion n\'a aucune session à fermer)', ecrire: nouveau('A', 'administrateur', { statut: 'suspendu' }) },
       ],
     },
   },

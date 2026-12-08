@@ -2,7 +2,7 @@
 
 8 décembre 2026
 
-Ce plan construit PILIQI de A à Z, depuis un projet vide, lot par lot. Il s'appuie sur la maquette (`ECRANS.md`, `COMPTES.md`, `REPRODUIRE.md`), sur le cahier (`cahier/1` à `cahier/4`) et sur les règles de `.claude/rules/`. Il ne dépend jamais de l'ancien code : chaque lot décrit ce qu'il faut écrire.
+Ce plan construit PILIQI de A à Z, lot par lot, à partir de son code existant (décision de l'éditeur du 08/12/2026) : ce qui est fait et suit la maquette se garde, avec ses tests ; ce qui diffère s'adapte ; ce qui manque s'ajoute ; seul l'ancien site de démonstration se retire, remplacé par la maquette. Il s'appuie sur la maquette (`ECRANS.md`, `COMPTES.md`, `REPRODUIRE.md`), sur le cahier (`cahier/1` à `cahier/4`), sur l'état des lieux du code existant (`cahier/8-reprise-du-code-existant/`) et sur les règles de `.claude/rules/`. Chaque lot dit ce qu'il garde, adapte, remplace, retire et ajoute du code existant (« Code existant »), puis l'état qu'il atteint (« Ce que le lot écrit »).
 
 ## 1. Principes
 
@@ -13,14 +13,20 @@ Ce plan construit PILIQI de A à Z, depuis un projet vide, lot par lot. Il s'app
 3. Viennent enfin les règles de `.claude/rules/`.
 4. Une contradiction entre la maquette et le cahier, ou un point qu'aucun des deux ne tranche, se soumet à l'éditeur avant le lot qu'il touche (marque « Entrée », 1.5).
 
-### 1.2 Partir de zéro
+### 1.2 Partir du code existant
 
-- Le lot L01 retire tout l'ancien code de la branche principale et crée un projet Laravel vide. L'ancien code ne reste que dans l'historique de git.
-- Aucun lot ne lit l'ancien code pour décider. Le plan, le cahier, la base de données, les règles et la maquette suffisent.
+- PILIQI part de son code existant, là où il s'est arrêté (décision de l'éditeur du 08/12/2026). Ce qui est fait et suit la maquette se garde, avec ses tests. Ce qui diffère s'adapte : les écrans comme ceux de la maquette, « établissement » partout, la structure société → établissements → membres, les règles nouvelles. Ce qui manque s'ajoute. Seul l'ancien site de démonstration se retire, remplacé par la maquette (`demonstration.md`, « La démonstration de PILIQI est sa maquette »).
+- `cahier/8-reprise-du-code-existant/` dit, fichier par fichier, ce que devient chaque fichier du dépôt (garder, adapter, remplacer, retirer), dans quel lot, et ce qui change. Le contrôle C17 de la maquette vérifie que chaque fichier y figure une fois et une seule, et que chaque fichier cité existe. Chaque lot de la partie 3 en tire sa partie « Code existant ».
+- « Ce que le lot écrit » décrit l'état que le lot atteint. Le lot part du fichier existant que `cahier/8` lui donne, et n'écrit de neuf que ce qui manque.
+- Chaque test existant se reprend avec toutes ses assertions. Un test d'une règle qui a changé s'adapte à la règle nouvelle, jamais en s'affaiblissant (protocole, points 3 et 4). `cahier/7-tests-de-piliqi/tests-existants/` décrit chaque fichier de test existant, méthode par méthode et assertion par assertion.
+- Une règle, la maquette ou le cahier qui contredit le code existant l'emporte : le code s'adapte. Le code existant ne tranche jamais un point que la maquette, le cahier et les règles laissent ouvert : ce point se soumet à l'éditeur (1.1, point 4).
+- L01 fait la reprise préalable, que tous les lots suivants supposent : le retrait de l'ancien site de démonstration, le renommage « magasin » → « établissement » de tout le dépôt, le contexte actif sous son nom (`ContexteActif`), et l'outillage de la partie 2. Chaque autre changement se fait dans le lot qui le demande. Un fichier retiré par un autre lot perd ses renvois dans ce même lot. La CI de chaque lot reste verte (protocole, point 3).
+- Le code existant d'un lot plus loin dans l'ordre reste en place, renommé par L01, et ses tests restent verts jusqu'à ce lot.
+- L'ordre des lots de la partie 3 ne change pas pour la reprise. La reprise préalable tient tout entière dans L01, qui vient déjà en premier. Le code existant des lots suivants ne fait qu'avancer une partie de leur travail.
 - Le code ne commence que quand l'éditeur dit « commence à créer le code ». Ensuite, les lots se codent dans l'ordre de la partie 3, sans rien demander à l'éditeur.
 - Une question qui reste à l'éditeur est une condition d'entrée d'un lot, écrite dans ce plan (marques de 1.5). Un lot dont une condition d'entrée manque ne commence pas. Le lot suivant dont les dépendances sont faites passe avant lui.
 - Les réponses de l'éditeur du 8 décembre 2026 à l'étude des types d'activité (TA, 1.6) valent dès maintenant : deux types, « Entreprise » et « Cabinet d'expertise comptable » ; six activités cochées par établissement ; le propriétaire vend lui-même dans les établissements où il coche « Je vends moi-même ici » ; les articles fabriqués ou préparés par l'entreprise se vendent comme des biens, sans stock suivi. Le reste de l'étude est une décision de Claude, appliquée telle quelle. Les règles, `cahier/1`, `cahier/2` et la maquette ne les portent pas encore : chaque lot qu'elles touchent a pour « Entrée » leur report, et attend les écrans que TA, partie 7.1, ajoute ou change (5.1).
-- « Établissement » remplace l'ancien mot partout : tables (`etablissements`, `etablissements_cabinet`), colonnes (`etablissement_id`), traits et scopes (`BelongsToEtablissement`, `EtablissementScope`), locataire du panneau `app` (`Etablissement`), routes, textes des écrans, messages, tests et commentaires. L'ancien mot ne s'écrit nulle part.
+- « Établissement » remplace l'ancien mot partout : tables (`etablissements`, `etablissements_cabinet`), colonnes (`etablissement_id`), traits et scopes (`BelongsToEtablissement`, `EtablissementScope`), locataire du panneau `app` (`Etablissement`), routes, textes des écrans, messages, tests et commentaires. L01 fait ce renommage dans tout le dépôt. L'ancien mot ne s'écrit plus nulle part.
 - Une table se cite sous son nom de l'index de `cahier/2`, jamais sous un ancien nom.
 
 ### 1.3 Ce que chaque lot respecte toujours
@@ -35,7 +41,7 @@ Ce plan construit PILIQI de A à Z, depuis un projet vide, lot par lot. Il s'app
   - aucun écran ni aucun message ne laisse deviner un autre établissement ni une autre société.
 - **Montants** : centimes entiers, TVA calculée une seule fois, ligne par ligne, depuis le TTC (`prix-et-tva.md`, « Calcul d'une vente ») ; aucun total par une somme de la base sur une colonne décimale ; rien ne se recalcule ensuite.
 - **Base** : une seule migration de création par table, avec son schéma final ; jamais de migration de reprise (S121) ; la base se recrée sur le poste par `php artisan migrate:fresh`.
-- **Semis** : arrêté. Le projet vide n'a ni semis ni base modèle de démonstration, et le plan n'en crée aucun : les clauses du point 6 du protocole sur le code du semis et les bases modèles n'ont rien à quoi s'appliquer. La vérification de l'isolation (`app:verifier-isolation`) reste : L03 la crée, et chaque lot qui crée ou change une table la tient à jour.
+- **Semis** : arrêté (protocole, point 6). Aucun lot ne crée ni ne met à jour le semis (`php artisan db:seed`, `SemisComplet`, ses tests du groupe `semis`). La tâche « Semis complet » de la CI ne tourne qu'à la main. Le code du semis reste tel quel (`cahier/8-reprise-du-code-existant/`, lot « — »). La vérification de l'isolation de toute la base (`app:verifier-isolation`), par Laravel et par SQL, reste : elle existe déjà, chaque lot qui crée ou change une table la tient à jour, et elle tourne chaque nuit, en production comme en développement, en prévenant l'éditeur au moindre problème. Le semis nomme des classes que L01 renomme ou retire : la façon de tenir ensemble le point 6 du protocole et la reprise est une « Entrée » de L01.
 - **Tests** : Claude ne lance aucun test sur le poste. Avant le commit, seuls Pint (`vendor/bin/pint --dirty --format agent`) et Larastan (`vendor/bin/phpstan analyse --no-progress --memory-limit=3G`) se lancent. La CI de GitHub passe tous les tests, à chaque envoi. Un lot n'est fait que quand sa CI est verte.
 - **CI rouge** : chaque lot lit la CI de la tête poussée, toutes ses courses, à son début et avant son commit. Rouge à cause du code de PILIQI, il corrige la cause de chaque échec dans un commit à part, « Réparation de la CI rouge de <commit> », envoyé avec le lot. Jamais un test affaibli, sauté ni supprimé. Avant la mise en production, l'échec de la tâche « Audit des dépendances » ne bloque rien : le compte rendu le signale en une ligne.
 - **Types** : jamais de `@var`, `@phpstan-var` ni `@psalm-var` hors d'une déclaration de propriété ou de constante ; jamais de `@phpstan-ignore` ni d'`ignoreErrors` (protocole, point 7).
@@ -46,9 +52,9 @@ Ce plan construit PILIQI de A à Z, depuis un projet vide, lot par lot. Il s'app
 
 ### 1.4 Les étapes de chaque lot
 
-Elles reprennent « De A à Z » de `cahier/3`, sans le semis.
+Elles reprennent « De A à Z » de `cahier/3`, sans le semis. Chaque étape part du code existant que la partie « Code existant » du lot désigne : « écrire » y veut dire adapter le fichier existant quand `cahier/8` en donne un, et l'écrire sinon.
 
-1. Lire la feuille de route, le fichier de règles de chaque thème du lot en entier, les parties du cahier citées, les écrans cités dans la maquette, et la CI de la tête poussée.
+1. Lire la feuille de route, le fichier de règles de chaque thème du lot en entier, les parties du cahier citées, les écrans cités dans la maquette, les lignes du lot dans `cahier/8-reprise-du-code-existant/` et les fichiers qu'elles citent, les fichiers de `cahier/7-tests-de-piliqi/tests-existants/` des tests existants du lot, et la CI de la tête poussée.
 2. Écrire chaque migration : colonnes, clés composées, unicités limitées, contraintes CHECK, index partiels, gardes en base posées par `DeclencheursDeProtection`, chaque fonction de garde avec son `search_path` fixé.
 3. Inscrire la portée, les références et les gardes de chaque table dans `ReglesDIsolation`.
 4. Écrire les énumérations (`app/Domain/<Domaine>/Enums`).
@@ -59,7 +65,7 @@ Elles reprennent « De A à Z » de `cahier/3`, sans le semis.
 9. Écrire chaque écran Filament, dans son panneau : il appelle l'action et n'écrit jamais lui-même.
 10. Écrire chaque lecture du cabinet, par `AccesDesCabinets`, filtrée par le lien, jamais par le scope du client.
 11. Mettre à jour `app:verifier-isolation` (contrôles de la table, de ses références et de ses gardes).
-12. Écrire les tests de la liste du lot.
+12. Adapter les tests existants du lot comme le disent leurs fichiers de `cahier/7-tests-de-piliqi/tests-existants/`, chacun avec toutes ses assertions, puis écrire les tests de la liste du lot qu'ils ne portent pas.
 13. Lancer Pint et Larastan ; commit ; envoi ; relecture adversariale (Opus) ; corrections ; CI verte.
 14. Compte rendu : ce qui est fait, chaque geste qui appelle le serveur et les données qu'il retient, la ligne « Audit des dépendances » s'il y a lieu, la case cochée dans `.claude/feuille-de-route.md` quand l'étape de la feuille de route est entièrement faite.
 
@@ -83,12 +89,14 @@ Quatre marques, toujours écrites de la même façon, disent ce qui attend autre
 
 ## 2. Socle technique
 
-### 2.1 Le projet vide
+### 2.1 Le dépôt existant
 
 - Branche du premier lot : `lot/socle`, partie de la branche principale.
-- Le lot retire tout du dépôt, sauf `.claude/` (règles, feuille de route, réglages), `CLAUDE.md`, `AGENTS.md` et `.github/dependabot.yml` (arrêté : `open-pull-requests-limit: 0`).
-- Il crée un projet Laravel 13 neuf, sans kit de démarrage, à la racine du dépôt.
-- La licence est propriétaire (`"license": "proprietary"` dans `composer.json`, `"license": "UNLICENSED"` dans `package.json`).
+- Le dépôt garde son code : Laravel 13, Filament 3, les trois panneaux, les domaines, les migrations, les fabriques et les tests existants (`cahier/8-reprise-du-code-existant/`).
+- L01 en retire l'ancien site de démonstration, comme le veut `demonstration.md` (« le premier lot du code supprime ce site ») : son code, ses commandes et ses tâches, son réglage `PILIQI_SITE`, ses tables (`cahier/2`, partie 18), ses tests et ses lignes de la matrice des décisions. Il le fait dans un commit à part, « Retrait de l'ancien site de démonstration ».
+- Les seuls autres fichiers retirés sont ceux qu'une règle condamne, chacun dans le lot qui touche son domaine (`cahier/8`, sort « retirer »).
+- `.claude/`, `CLAUDE.md`, `AGENTS.md` et `.github/dependabot.yml` (arrêté : `open-pull-requests-limit: 0`) restent tels quels.
+- La licence reste propriétaire (`"license": "proprietary"` dans `composer.json`, `"license": "UNLICENSED"` dans `package.json`).
 
 ### 2.2 Versions exactes
 
@@ -135,23 +143,27 @@ Aucune mise à jour pendant le développement (`outillage.md`, « Paquets : pend
 
 ### 2.4 Arborescence du code
 
+L'arborescence est celle du code existant, renommée par L01 (`cahier/8-reprise-du-code-existant/`) :
+
 | Dossier | Contenu |
 | --- | --- |
-| `app/Domain/<Domaine>/` | `Models`, `Actions`, `Services`, `Support`, `Enums`, `Exceptions` |
-| `app/Domain/Tenancy/` | `Concerns/BelongsToEtablissement.php`, `Concerns/BelongsToSociete.php`, `Scopes/EtablissementScope.php`, `Scopes/SocieteScope.php`, `ContexteActif.php`, `ReglesDIsolation.php`, `LecturesPermises/` |
-| `app/Domain/Authorization/` | `PermissionRegistry.php`, référentiels, `AccesDesCabinets.php` |
-| `app/Domain/Calendrier/` | `Calendrier.php`, `Territoire.php` (énumération), casts `Instant` et `JourCivil` |
+| `app/Domain/<Domaine>/` | `Models`, `Actions`, `Services`, `Support`, `Enums`, `Exceptions`, `Concerns`, `Rules` |
+| `app/Domain/Tenancy/` | `Concerns/BelongsToEtablissement.php`, `Concerns/BelongsToSociete.php`, `Scopes/EtablissementScope.php`, `Scopes/SocieteScope.php`, `Services/ContexteActif.php` (L01 renomme `TenantContext`), `Isolation/` (`ReglesDIsolation.php` et la vérification de l'isolation), `Enums/Territoire.php` ; aussi le journal d'audit, l'inscription et les notifications |
+| `app/Domain/Authorization/` | `PermissionRegistry.php`, `ControleDesDroits.php`, `LecteurDesDroits.php` |
+| `app/Domain/Cabinets/` | le cabinet, ses dossiers et ses liens ; `Services/AccesDesCabinets.php` |
+| `app/Domain/Calendrier/` | `Calendrier.php`, casts `Instant` et `JourCivil` (`Casts/`) |
+| `app/Integrations/` | les services extérieurs derrière une interface, chacun avec sa fausse implémentation : `Sirene`, `Rne`, `Vies`, `Pdp` (SUPER PDP), `Antivirus`, `Courriel`, `EnvoiRecommande`, `Ordre` |
 | `app/Policies/` | une policy par modèle exposé |
-| `app/Filament/App/`, `app/Filament/Societe/`, `app/Filament/Cabinet/` | les trois panneaux |
+| `app/Filament/App/`, `app/Filament/Societe/`, `app/Filament/Cabinet/` | les trois panneaux ; `app/Filament/Concerns/` pour ce qu'ils partagent |
 | `app/Console/Commands/` | `app:verifier-isolation`, `caisse:*`, `editeur:*` |
 | `database/migrations/` | une migration de création par table |
-| `resources/css/piliqi/` | feuilles de style écrites à la main |
+| `resources/css/` | feuilles de style écrites à la main |
 | `tests/Unit`, `tests/Feature` | PHPUnit |
 | `tests/Browser` | Pest et son module browser |
 | `tests/Qualite/` | contrôles de qualité (2.10) |
-| `tests/Fixtures/cas-de-reference/` | cas de référence (2.11) |
+| `tests/Fixtures/cas-de-reference/` | cas de référence (2.11), ajoutés par L01 |
 
-Domaines : `Tenancy`, `Authorization`, `Calendrier`, `Audit`, `Fichiers`, `Notifications`, `Inscription`, `Catalogue`, `Achats`, `Stock`, `Facturation`, `CaisseSecurisee`, `Charges`, `Tva`, `Comptabilite`, `Integrations` (SUPER PDP), `Occasion`, `Cabinets`, `Production` (dossiers du cabinet), `Paie`, `Juridique`, `Conseil`, `Rgpd`, `Api`, `Abonnements`, `Editeur`.
+Domaines existants, gardés : `Tenancy`, `Authorization`, `Calendrier`, `Fichiers`, `Recherche`, `Contacts` (clients et fournisseurs), `Catalogue`, `Achats`, `Stock`, `Facturation`, `CaisseSecurisee`, `Charges`, `TableauDeBord`, `Cabinets` ; `Demonstration` se retire en L01. Domaines que les lots ajoutent : `Tva`, `Comptabilite`, `Occasion`, `Production` (dossiers du cabinet), `Paie`, `Juridique`, `Conseil`, `Rgpd`, `Api`, `Abonnements`, `Editeur`.
 
 ### 2.5 Panneaux et routes
 
@@ -212,12 +224,12 @@ Fichier `.github/workflows/tests.yml`, sur l'image `ubuntu-24.04` fixée (le `qp
 | Couverture et mutation | lancée à la main seulement jusqu'à l'étape 15 (L85) |
 
 - Le fichier `.github/workflows/audit-quotidien.yml` lance l'audit des dépendances chaque jour à 05:17 UTC.
-- Les tâches « Semis complet » et « Bases modèles de la démonstration » n'existent plus.
+- La tâche « Semis complet » reste et ne tourne qu'à la main (protocole, point 6). La tâche « Bases modèles de la démonstration » se retire avec l'ancien site de démonstration (L01).
 - Chaque action GitHub est fixée par son empreinte de commit.
 
 ### 2.10 Contrôles de qualité
 
-`tests/Qualite/qualite.php`, écrit dans L01, avec ces commandes :
+`tests/Qualite/qualite.php` existe et se garde (`cahier/8`), avec ces commandes :
 
 | Commande | Contrôle |
 | --- | --- |
@@ -320,8 +332,8 @@ L01 → L02 → L03 → L04 → L05 → L06 → L07 → L08 → L09 → L10 → 
 | 14 · Échanges entre le cabinet et le client lié (M18) | 6 | L52 (`questions_dossier`, `demandes_documents`, `fils_messages`, `messages`), L56 (`pieces_deposees`), L67 (`documents_remis`) |
 | 15 · Autres missions du cabinet (M19 à M25) | 20 | L71 à L76 |
 | 16 · Référentiels du site | 8 | L16 (`taux_tva_territoires`), L06 (`versions_des_regles`), L54 (`pcg_comptes`), L60 et L66 (`formulaires_fiscaux`, `cases_formulaires`, `correspondances_liasse`), L71 (`parametres_paie`, `conventions_collectives`) |
-| 17 · Tables techniques | 7 | L01 (`sessions`, `cache`, `cache_locks`, `jobs`, `job_batches`, `failed_jobs`), L07 (`password_reset_tokens`) |
-| 18 · Tables supprimées | 16 | aucun : L01 n'en crée aucune |
+| 17 · Tables techniques | 7 | L01 (`sessions`, `cache`, `cache_locks`, `jobs`, `job_batches`, `failed_jobs`), L07 (`password_reset_tokens`) ; elles existent toutes et se gardent |
+| 18 · Tables supprimées | 16 | L01 retire leurs migrations existantes, avec l'ancien site de démonstration (`cahier/8`, `database.md`) |
 
 Ce que `cahier/2` ne décrit pas encore, en « Entrée » du lot qui en a besoin :
 
@@ -341,37 +353,46 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 
 ### 3.3 Socle et fondations
 
-#### L01 · Projet neuf et outillage
+#### L01 · Reprise du code existant et outillage
 
-- **But** : poser tout le socle technique de la partie 2 dans un dépôt vidé.
+- **But** : préparer le code existant pour tous les lots suivants : retirer l'ancien site de démonstration, renommer « magasin » en « établissement » dans tout le dépôt, mettre l'outillage de la partie 2 à jour, sans qu'aucun comportement ne change ni qu'aucun test ne s'affaiblisse.
 - **Dépend de** : la phrase de l'éditeur « commence à créer le code ».
-- **Écrans** : aucun.
-- **Tables** : les tables techniques du cadre (sessions, cache, files d'attente, jobs échoués, lots de jobs), de portée technique ; une migration du socle qui règle le fuseau par défaut de la base à UTC.
-- **Ce que le lot écrit** :
-  - le retrait de l'ancien code (2.1), dans un commit à part « Retrait de l'ancien PILIQI » ;
-  - le projet Laravel 13 neuf, `composer.json` et `composer.lock` aux versions de 2.2, `package.json` et `package-lock.json` (Playwright 1.65.1) ;
-  - `config/app.php` : fuseau UTC, langue `fr`, langue de repli `fr` ; `lang/fr` complet (validation, pagination, mots de passe), en français clair ;
-  - `.env.example` pour PostgreSQL 18 ; `config/database.php` qui impose la session en UTC ;
-  - `phpunit.xml` (suites `Unit` et `Feature`, groupes de 2.8, connexion PostgreSQL) ; `tests/Pest.php` pour `tests/Browser` seulement ;
-  - `phpstan.neon` identique à `seuils.json` ; `pint.json` (préréglage Laravel) ; `psalm.xml` et `tools/psalm/composer.json` (analyse des flux, avec le greffon qui marque comme venues de l'extérieur les saisies des écrans Livewire et Filament) ;
-  - `tests/Qualite/qualite.php`, `parties.php`, `seuils.json`, `resume-des-tests.php`, `macros.stub` (2.10) ;
-  - `.github/workflows/tests.yml` et `audit-quotidien.yml` (2.9) ; `.github/dependabot.yml` arrêté ;
-  - `Tests\Support\CasDeReference` (lecture des deux fichiers de 2.11, contrôle de leur format) ;
-  - `README.md` : installation du poste Windows (XAMPP, PHP 8.5, PostgreSQL 18 en UTF8 et `C.UTF-8`, `composer install`, `.env`, `php artisan key:generate`, `php artisan migrate:fresh`), et la liste des commandes permises sur le poste (Pint, Larastan, artisan).
-- **Règles appliquées** : `outillage.md` en entier ; `demonstration.md`, « Ses calculs écrivent les cas de référence » ; protocole, points 3, 5, 6 et 7.
+- **Entrée** : la réponse de l'éditeur sur le semis. Le point 6 du protocole garde son code tel quel, alors que L01 renomme et retire des classes qu'il nomme, et que Larastan analyse `database/` (`phpstan.neon`).
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-autres.md`, `app-domain-cabinets.md`, `app-domain-caisse-charges-tableau.md`, `app-domain-demonstration.md`, `app-domain-facturation.md`, `app-domain-tenancy.md`, `app-filament.md`, `app-http-console-et-autres.md`, `config-et-outillage.md`, `database.md`, `resources-public-lang.md`, `tests-browser.md`, `tests-feature-1.md`, `tests-feature-2.md`, `tests-unit-et-appuis.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - garde tels quels 64 fichiers : `.editorconfig`, `.gitattributes`, `dependabot.yml`, `audit-quotidien.yml`, `AGENTS.md` et 59 autres ;
+  - adapte 731 fichiers : outillage et configuration (17 : `.env.example`, `tests.yml`, `README.md`, `HotesDeConfiance.php` et 13 autres) ; retrait de l'ancien site de démonstration (64 : `.env.example`, `tests.yml`, `.gitignore`, `README.md` et 60 autres) ; renvois aux fichiers retirés ou remplacés (59 : `.env.example`, `README.md`, `DiagnostiquerCaisseSecurisee.php`, `SurveillerLaFileDAttente.php` et 55 autres) ; renommages (681 : `.env.example`, `ClotureAutomatiqueCaisse.php`, `AnnulerLaCession.php`, `CloreLInscription.php` et 677 autres) ;
+  - retire 153 fichiers, l'ancien site de démonstration, remplacé par la maquette (`demonstration.md`) : `.env.demonstration.example`, `ConstruireLesModelesDeLaDemonstration.php`, `EpinglerLaCleDuJournalDAudit.php`, `GenererCleDesMessagesDeLaDemonstration.php` et 149 autres ;
+  - tests : 543 fichiers de tests existants (34 gardés avec toutes leurs assertions, 457 adaptés comme le dit leur ligne, jamais affaiblis, 52 retirés avec ce qu'ils testent), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
+- **Écrans** : aucun écran nouveau. Les écrans existants changent seulement de mot (« établissement ») et perdent leurs renvois à l'ancien site de démonstration (bandeau, carte « Ma démonstration », pied de page qui dit le site servi).
+- **Tables** : les tables techniques du cadre (sessions, cache, files d'attente, jobs échoués, lots de jobs) et la migration du socle qui règle le fuseau par défaut de la base à UTC existent et se gardent. Les migrations des tables de l'ancien site de démonstration (`cahier/2`, partie 18) se retirent. Chaque autre migration renomme « magasin » en « établissement » (tables `etablissements`, `sirets_etablissements`, `referentiel_autorisations_etablissement`, `etablissements_cabinet` ; colonnes `etablissement_id`), sans rien d'autre : les colonnes nouvelles viennent avec leur lot.
+- **Ce que le lot écrit**, en trois commits :
+  - « Retrait de l'ancien site de démonstration » : chaque fichier que `cahier/8` retire en L01, et chaque renvoi d'un fichier gardé vers eux (« perd ses renvois aux fichiers retirés ») ; `SiteDePiliqiServiceProvider` devient `ConfigurationDuServeurServiceProvider` et ne garde que les refus du site réel qui valent en production ; `HotesDeConfiance` passe dans `app/Http/` ; la tâche « Bases modèles de la démonstration » de la CI et le groupe de tests `copies` se retirent ;
+  - « Renommage magasin → établissement » : fichiers, classes, traits et scopes (`BelongsToEtablissement`, `EtablissementScope`), locataire du panneau `app` (`Etablissement`), tables, colonnes, clés, gardes, routes, textes, messages, tests et commentaires, comme `cahier/8` le dit ligne par ligne ; `TenantContext` devient `ContexteActif`, avec ses compagnons (`AvecLeContexteActif`, `ContexteActifAbsentException`, `LierLeContexteActifAuLocataire`) ;
+  - « Outillage du socle » : les versions de 2.2 vérifiées dans `composer.lock` et `package-lock.json` ; `config/app.php` (fuseau UTC, langue `fr`, langue de repli `fr`) et `lang/fr` complet (validation, pagination, mots de passe) ; `.env.example` pour PostgreSQL 18 ; `config/database.php` qui impose la session en UTC ; `phpunit.xml` (groupes de 2.8) ; `phpstan.neon` identique à `seuils.json` ; `pint.json` (préréglage Laravel), qui manque ; `psalm.xml` et `tools/psalm` ; `tests/Qualite/` (2.10) ; `.github/workflows/tests.yml` (2.9) ; `Tests\Support\CasDeReference` (lecture des deux fichiers de 2.11, contrôle de leur format), qui manque ; `README.md` : installation du poste Windows (XAMPP, PHP 8.5, PostgreSQL 18 en UTF8 et `C.UTF-8`, `composer install`, `.env`, `php artisan key:generate`, `php artisan migrate:fresh`), et la liste des commandes permises sur le poste (Pint, Larastan, artisan), sans l'ancien site de démonstration.
+- **Règles appliquées** : `outillage.md` en entier ; `demonstration.md`, « La démonstration de PILIQI est sa maquette » et « Ses calculs écrivent les cas de référence » ; `CLAUDE.md`, « Vocabulaire » ; protocole, points 2, 3, 5, 6 et 7.
 - **Tests** :
+  - chaque test existant que `cahier/8` garde ou adapte en L01 passe, renommé, avec toutes ses assertions (`cahier/7-tests-de-piliqi/tests-existants/`) ;
+  - aucune route, aucune classe, aucune vue, aucune commande ni aucun réglage de l'ancien site de démonstration ne reste (test qui lit les routes, la configuration et le code) ;
+  - aucun fichier du dépôt n'écrit plus l'ancien mot « magasin », hors le code du semis tant que l'éditeur n'a pas répondu à l'« Entrée » (test qui lit le dépôt) ;
   - la configuration lue est en UTC, en `fr`, sur PostgreSQL ;
   - la base est en UTF8, collation `C.UTF-8`, et la session en UTC ; une migration qui poserait une heure par défaut en base est refusée par un test qui lit le catalogue ;
   - `CasDeReference` : un fichier valide se lit ; un montant non entier, un taux non textuel, une famille inconnue, un identifiant en double sont refusés avec un message clair (fichier d'essai dans `tests/Fixtures/cas-de-reference-essai/`) ;
   - `qualite.php` : un `@var` en ligne, un `@phpstan-ignore`, un `ignoreErrors`, un seuil qui baisse, un niveau de Larastan qui baisse, un chemin retiré sont chacun refusés ; un fichier conforme passe ;
   - `resume-des-tests.php` : un rapport avec un test sauté échoue ; un rapport sans saut passe.
-- **Vérification de l'isolation** : aucune table métier ; la commande arrive en L03.
+- **Vérification de l'isolation** : `app:verifier-isolation` existe et suit le renommage : chaque table, colonne, clé et garde renommée l'est aussi dans `ReglesDIsolation` ; les tables de l'ancien site de démonstration en sortent.
 - **Fait** : toutes les tâches de la CI vertes sur `lot/socle`.
 
 #### L02 · Calendrier et instants
 
 - **But** : la seule classe qui connaît un fuseau, et les types des instants et des jours.
 - **Dépend de** : L01.
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-autres.md`, `app-domain-tenancy.md`, `tests-browser.md`, `tests-feature-1.md`, `tests-unit-et-appuis.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - garde tels quels 2 fichiers : `Instant.php`, `JourCivil.php` ;
+  - reçoit de L01, déjà renommés, 1 fichier, qu'il garde ensuite tels quels : `Calendrier.php` ;
+  - adapte 1 fichier : règles nouvelles (1 : `Territoire.php`) ;
+  - tests : 12 fichiers de tests existants (11 gardés avec toutes leurs assertions, 1 adapté comme le dit sa ligne, jamais affaibli), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** : aucun.
 - **Tables** : aucune.
 - **Ce que le lot écrit** :
@@ -397,6 +418,12 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **But** : les deux premières tables, toute l'infrastructure de l'isolation et la vérification de nuit.
 - **Dépend de** : L02.
 - **Entrée** : `cahier/2`, partie 1, validée.
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-caisse-charges-tableau.md`, `app-domain-tenancy.md`, `app-http-console-et-autres.md`, `database.md`, `tests-browser.md`, `tests-feature-1.md`, `tests-feature-2.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - garde tels quels 9 fichiers : `ProblemeDIsolation.php`, `RapportDIsolation.php`, `ResultatDUnControle.php`, `SchemaDeLaBase.php`, `VerificationDeLIsolation.php` et 4 autres ;
+  - reçoit de L01, déjà renommés, 14 fichiers, qu'il garde ensuite tels quels : `VerifierLIsolation.php`, `DeclencheursDeProtection.php`, `AgitDansLaSociete.php`, `BelongsToMagasin.php`, `BelongsToSociete.php` et 9 autres ;
+  - adapte 9 fichiers : règles nouvelles (5 : `ControlesDeLApplication.php`, `ControlesDeLaBase.php`, `ReglesDIsolation.php`, `Magasin.php` et 1 autre) ; tables changées comme `cahier/2` (2 : `0001_01_00_000000_create_societes_table.php`, `0001_01_01_000000_create_magasins_table.php`) ; montants en centimes (2 : `Magasin.php`, `Societe.php`) ; fabriques qui passent par les actions (2 : `MagasinFactory.php`, `SocieteFactory.php`) ;
+  - tests : 14 fichiers de tests existants (14 gardés avec toutes leurs assertions), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** : aucun.
 - **Tables** : `societes` (racine) et `etablissements` (portée société), `cahier/2`, partie 1. Le SIREN est unique tant que la société n'est ni close ni révoquée ; le SIRET est unique dans la société ; un SIRET réservé est unique dans tout le logiciel (liste fermée du protocole) ; un seul établissement principal par société ; chaque établissement porte son `Territoire`.
 - **Modèles et infrastructure** : `Societe` (sans scope), `Etablissement` (`BelongsToSociete`) ; `BelongsToEtablissement`, `BelongsToSociete`, `EtablissementScope`, `SocieteScope` ; `ContexteActif` ; `ReglesDIsolation` ; `DeclencheursDeProtection` ; la commande `app:verifier-isolation`.
@@ -429,6 +456,12 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **But** : les comptes, les affectations et les autorisations, avec leurs référentiels en base.
 - **Dépend de** : L03.
 - **Entrée** : `cahier/2`, partie 1, validée.
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-autres.md`, `app-domain-tenancy.md`, `app-http-console-et-autres.md`, `database.md`, `tests-feature-1.md`, `tests-feature-2.md`, `tests-unit-et-appuis.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - garde tels quels 6 fichiers : `OperateurCourant.php`, `FigeLeNomDeSesAuteurs.php`, `SourceDeHasard.php`, `StatutCompte.php`, `CompteConnecte.php` et 1 autre ;
+  - reçoit de L01, déjà renommés, 15 fichiers, qu'il garde ensuite tels quels : `AutorisationsSociete.php`, `LecteurDesDroits.php`, `CompteCree.php`, `Affectation.php`, `Identifiant.php` et 10 autres ;
+  - adapte 12 fichiers : règles nouvelles (6 : `ControleDesDroits.php`, `PermissionRegistry.php`, `RoleMagasin.php`, `RoleSociete.php` et 2 autres) ; tables changées comme `cahier/2` (5 : `0001_01_01_000001_create_users_table.php`, `2026_10_02_095000_create_referentiel_autorisations_magasin_table.php`, `2026_10_02_095001_create_referentiel_autorisations_societe_table.php`, `2026_10_02_100005_create_affectations_table.php` et 1 autre) ; fabriques qui passent par les actions (1 : `UserFactory.php`) ;
+  - tests : 33 fichiers de tests existants (33 gardés avec toutes leurs assertions), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** : aucun ; les écrans des comptes viennent en L12.
 - **Tables** : `users`, `affectations`, `autorisations_affectations`, `autorisations_societe`, `referentiel_autorisations_etablissement`, `referentiel_autorisations_societe` (`cahier/2`, partie 1).
 - **Modèles, policies, autorisations** :
@@ -455,6 +488,12 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **But** : le journal d'audit chaîné, en ajout seul, dès les fondations ; chaque lot suivant y inscrit ses actions importantes.
 - **Dépend de** : L04.
 - **Entrée** : `cahier/2`, partie 2 (`journal_audit`, `tetes_journal_audit`, `traces_audit`), validée.
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-tenancy.md`, `app-filament.md`, `app-http-console-et-autres.md`, `config-et-outillage.md`, `database.md`, `tests-feature-2.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - garde tels quels 4 fichiers : `VerifierJournalAudit.php`, `JournalAuditNonConfigureException.php`, `TraceAudit.php`, `EntreeAuditPolicy.php` ;
+  - reçoit de L01, déjà renommés, 10 fichiers, qu'il garde ensuite tels quels : `PurgerJournalAudit.php`, `PurgerTraces.php`, `CategorieAudit.php`, `EntreeAudit.php`, `TeteJournalAudit.php` et 5 autres ;
+  - adapte 7 fichiers : règles nouvelles (1 : `ActionAuditee.php`) ; écrans refaits comme la maquette (4 : `AfficheLeJournalDAudit.php`, `JournalAuditResource.php`, `ListEntreesAudit.php`, `VoirEntreeAudit.php`) ; tables changées comme `cahier/2` (2 : `2026_10_02_100008_create_journal_audit_table.php`, `2026_10_02_100010_create_traces_audit_table.php`) ;
+  - tests : 2 fichiers de tests existants (2 gardés avec toutes leurs assertions), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** : 102 « Journal d'audit » (`{"v":"soc","t":"audit"}`), vu par `jmorel`, `srenaud`, `drak`, `nlebrun`, `shaddad`, `jmasson`, `cferrand` (propriétaires) ; il reste au propriétaire (S137).
 - **Tables** : `journal_audit` (portée société, établissement facultatif), séquence unique par établissement, ou par société quand l'établissement est vide ; la table des traces (adresse IP, navigateur), à part, effacées après un an.
 - **Modèles, policies, autorisations** : `EntreeDAudit` (`BelongsToSociete`), `TraceDAudit` ; l'action `InscrireAuJournal`, appelée dans la transaction de chaque geste ; policy : le propriétaire seul.
@@ -475,6 +514,12 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 
 - **But** : les trois panneaux, leur style tiré de la maquette, et tout ce qui est commun aux écrans.
 - **Dépend de** : L04, L05.
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-autres.md`, `app-domain-tenancy.md`, `app-filament.md`, `app-http-console-et-autres.md`, `config-et-outillage.md`, `database.md`, `resources-public-lang.md`, `tests-browser.md`, `tests-feature-1.md`, `tests-feature-2.md`, `tests-unit-et-appuis.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - garde tels quels 25 fichiers : `RechercheSansAccents.php`, `EntetesDeConfiance.php`, `RequeteDuModele.php`, `SensDuTri.php`, `TemoinsEnTableau.php` et 20 autres ;
+  - reçoit de L01, déjà renommés, 14 fichiers, qu'il garde ensuite tels quels : `GereLesExceptionsMetier.php`, `PrendLeCalendrierDuMagasin.php`, `RevientALaListeSiLeDocumentEstSupprime.php`, `SignaleUneLigneDisparue.php`, `SupprimeEnMasseLigneParLigne.php` et 9 autres ;
+  - adapte 13 fichiers : règles nouvelles (11 : `AjouterLesEnTetesDeSecurite.php`, `VerifierLeJetonCsrf.php`, `deux-modes.css`, `rangees-choisies.css` et 7 autres) ; écrans refaits comme la maquette (2 : `CouleursLisibles.php`, `TableauEntry.php`) ;
+  - tests : 34 fichiers de tests existants (33 gardés avec toutes leurs assertions, 1 adapté comme le dit sa ligne, jamais affaibli), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute la table nouvelle `versions_des_regles`, les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** : la coquille de chaque écran : barre du haut (« Bonjour », rôle, cloche, bascule clair et sombre), menu de chaque panneau selon les droits, fil d'Ariane, cartes sur téléphone, pied de page ; la page d'un écran non ouvert, « Cette page n'est pas ouverte à votre compte. », et la page « Page introuvable » (S105) ; les bulles d'information (S104) ; la palette Ctrl K (S108) ; la version des règles affichée (S106).
 - **Ce que le lot écrit** :
   - les panneaux `app`, `societe`, `cabinet` de 2.5, le choix du locataire par `uuid`, le refus d'un locataire étranger ;
@@ -502,6 +547,12 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **But** : entrer dans PILIQI, en sortir, gérer son profil, ses postes et son accès.
 - **Dépend de** : L06.
 - **Entrée** : `cahier/2`, parties 1 (`doubles_authentifications`, `codes_de_secours`), 6 (`postes_reconnus`) et 17 (`password_reset_tokens`), validées.
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-tenancy.md`, `app-filament.md`, `app-http-console-et-autres.md`, `config-et-outillage.md`, `database.md`, `resources-public-lang.md`, `tests-browser.md`, `tests-feature-2.md`, `tests-unit-et-appuis.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - garde tels quels 16 fichiers : `ChangerSonMotDePasseAction.php`, `ChoisirSonMotDePasseParLeLienAction.php`, `ConfirmerNouvelleAdresseAction.php`, `DemanderUneNouvelleAdresseAction.php`, `AdresseChangeeMail.php` et 11 autres ;
+  - reçoit de L01, déjà renommés, 11 fichiers, qu'il garde ensuite tels quels : `PosteReconnu.php`, `FournisseurDesComptes.php`, `JetonsDuLien.php`, `LimitationDesConnexions.php`, `PostesReconnus.php` et 6 autres ;
+  - adapte 9 fichiers : règles nouvelles (2 : `choisir-son-mot-de-passe.blade.php`, `page-du-lien.blade.php`) ; écrans refaits comme la maquette (7 : `ChoisirSonMotDePasse.php`, `Connexion.php`, `DemandeDeLien.php`, `ModifierProfil.php` et 3 autres) ;
+  - tests : 11 fichiers de tests existants (11 gardés avec toutes leurs assertions), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute les tables nouvelles `doubles_authentifications`, `codes_de_secours`, les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** :
   - 024 et 062 « Postes reconnus » (`{"v":"m","g":"MTR","t":"postes"}`, `{"v":"m","g":"LYO","t":"postes"}`), vus par `hperrin` et `mjoseph` ;
   - connexion, profil, mot de passe oublié, premier mot de passe, double authentification.
@@ -526,6 +577,12 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **But** : les quatre services communs que tous les lots suivants appellent.
 - **Dépend de** : L05, L06.
 - **Entrée** : `cahier/2`, parties 6 (`actions_traitees`, les jetons des demandes) et 12 (`notifications`), validées ; les e-mails envoyés et les fichiers reçus, que `cahier/2` ne décrit pas encore.
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-autres.md`, `app-domain-tenancy.md`, `app-filament.md`, `app-http-console-et-autres.md`, `config-et-outillage.md`, `database.md`, `resources-public-lang.md`, `tests-browser.md`, `tests-feature-1.md`, `tests-feature-2.md`, `tests-unit-et-appuis.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - garde tels quels 35 fichiers : `EssayerUnCourriel.php`, `CelluleDeTableur.php`, `EnTetesDesFichiers.php`, `ContenuActif.php`, `FichierRefuseException.php` et 30 autres ;
+  - reçoit de L01, déjà renommés, 16 fichiers, qu'il garde ensuite tels quels : `PurgerActionsTraitees.php`, `AnalyseurDePdf.php`, `ControleDesFichiers.php`, `RaisonDuRefus.php`, `ActionTraitee.php` et 11 autres ;
+  - adapte 10 fichiers : règles nouvelles (9 : `SurveillerLaFileDAttente.php`, `PasUnDomaineReserve.php`, `AntivirusFactice.php`, `CourrielsServiceProvider.php` et 5 autres) ; écrans refaits comme la maquette (1 : `CartesDesNotifications.php`) ;
+  - tests : 24 fichiers de tests existants (23 gardés avec toutes leurs assertions, 1 adapté comme le dit sa ligne, jamais affaibli), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** : la cloche de chaque panneau ; la carte qui montre toute seule une notification arrivée pendant qu'une page est ouverte (modèle A, 8 secondes, barre de temps, lien « Voir ») ; la confirmation brève d'un geste, sans barre ni lien.
 - **Ce que le lot écrit** :
   - e-mails : files d'attente, limites (60 par heure et par membre, 200 par heure et par établissement), nouvel essai aussitôt, puis après 30 secondes et 2 minutes ; refus des domaines réservés en production ; un e-mail demandé ne part que si la personne a encore le droit au moment de l'envoi ;
@@ -552,6 +609,12 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **But** : une société naît par un lien, se vérifie par courrier recommandé et devient validée.
 - **Dépend de** : L07, L08.
 - **Entrée** : `cahier/2`, parties 1 (`demandes_inscription`) et 2 (`verifications_societe`, `codes_confirmation`, `pieces_verification`, `ecarts_sirene`, `echanges_interfaces`), validées.
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-tenancy.md`, `app-filament.md`, `app-http-console-et-autres.md`, `config-et-outillage.md`, `database.md`, `resources-public-lang.md`, `tests-browser.md`, `tests-feature-1.md`, `tests-feature-2.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - garde tels quels 58 fichiers : `CloreInscriptionsSansCode.php`, `ConsulterLesPieces.php`, `EnvoyerUnCourrier.php`, `ExaminerLesPieces.php`, `EffacerPiecesVerification.php` et 53 autres ;
+  - reçoit de L01, déjà renommés, 39 fichiers, qu'il garde ensuite tels quels : `CloreLInscription.php`, `CorrigerLeSiren.php`, `ExaminerLeSiren.php`, `ProcedureDeLEditeur.php`, `RevoquerLaSociete.php` et 34 autres ;
+  - adapte 12 fichiers : règles nouvelles (8 : `TypeDActivite.php`, `ControleSirene.php`, `AvertissementsDuCodeDActivite.php`, `GardesDesTypesDActivite.php` et 4 autres) ; écrans refaits comme la maquette (3 : `InscriptionSociete.php`, `IdentiteSociete.php`, `VerificationSociete.php`) ; tables changées comme `cahier/2` (1 : `2026_10_02_100013_create_codes_confirmation_table.php`) ; montants en centimes (1 : `ModifierIdentiteSocieteAction.php`) ;
+  - tests : 22 fichiers de tests existants (19 gardés avec toutes leurs assertions, 3 adaptés comme le dit leur ligne, jamais affaiblis), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** :
   - 104 « Vérification de la société » (`{"v":"s","t":"verif"}`), vu par `nlebrun`, `shaddad`, `lfontaine`, `jmasson`, `cferrand`, `lferrand` ;
   - 100 « Identité et paramètres fiscaux » (`{"v":"soc","t":"id"}`), vu par `jmorel`, `srenaud`, `drak`, `nlebrun`, `shaddad`, `lfontaine`, `jmasson`, `cferrand` (partie identité ; la partie fiscale en L10) ;
@@ -585,6 +648,12 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **But** : les réglages communs de la société, dont le régime de TVA, obligatoire avant toute opération commerciale.
 - **Dépend de** : L09.
 - **Entrée** : `cahier/2`, partie 1 (`regimes_tva_societe`), validée.
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-tenancy.md`, `app-filament.md`, `tests-browser.md`, `tests-feature-2.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - garde tels quels 1 fichier : `CadenceDeLaTva.php` ;
+  - reçoit de L01, déjà renommés, 2 fichiers, qu'il garde ensuite tels quels : `ExercicesDeLaSociete.php`, `GardesDuRegimeDeTva.php` ;
+  - adapte 3 fichiers : règles nouvelles (2 : `ModifierParametresFiscauxSocieteAction.php`, `RegimeTva.php`) ; écrans refaits comme la maquette (1 : `ParametresFiscauxSociete.php`) ;
+  - tests : 5 fichiers de tests existants (5 gardés avec toutes leurs assertions), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute la table nouvelle `regimes_tva_societe`, les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** :
   - 106 « Paramètres fiscaux de la société » (`{"v":"s","t":"fisc"}`), vu par `nlebrun`, `shaddad`, `lfontaine`, `jmasson`, `cferrand` ;
   - la partie fiscale de 100 « Identité et paramètres fiscaux ».
@@ -606,6 +675,12 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **But** : créer, ouvrir, fermer, rouvrir, céder un établissement, et sa page « La société ».
 - **Dépend de** : L10.
 - **Entrée** : `cahier/2`, partie 1 (`sirets_etablissements`, `periodes_activite`), validée.
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-tenancy.md`, `app-filament.md`, `app-http-console-et-autres.md`, `database.md`, `resources-public-lang.md`, `tests-browser.md`, `tests-feature-1.md`, `tests-feature-2.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - garde tels quels 1 fichier : `NicValide.php` ;
+  - reçoit de L01, déjà renommés, 33 fichiers, qu'il garde ensuite tels quels : `AnnulerLaCession.php`, `CorrigerLeTerritoire.php`, `LibererLeSiret.php`, `LibererUnSiretSaisiParErreur.php`, `AnnulerCessionAction.php` et 28 autres ;
+  - adapte 11 fichiers : règles nouvelles (5 : `CreerEtablissementAction.php`, `ModifierEtablissementAction.php`, `LaSociete.php`, `formulaire-de-parametres.blade.php` et 1 autre) ; écrans refaits comme la maquette (5 : `CoordonneesMagasin.php`, `MagasinResource.php`, `CreerMagasin.php`, `ListMagasins.php` et 1 autre) ; tables changées comme `cahier/2` (1 : `2026_10_02_100003_create_sirets_magasins_table.php`) ;
+  - tests : 14 fichiers de tests existants (14 gardés avec toutes leurs assertions), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** :
   - 105 « Établissements » (`{"v":"soc","t":"mags"}`), vu par `nlebrun`, `shaddad`, `lfontaine`, `jmasson`, `cferrand`, `lferrand` ;
   - 022 et 060 « Coordonnées » (`{"v":"m","g":"MTR","t":"coord"}`, `{"v":"m","g":"LYO","t":"coord"}`), vus par `hperrin` et `mjoseph` ;
@@ -627,6 +702,12 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **But** : la page Comptes unique, l'équipe de chaque établissement, la transmission de la propriété.
 - **Dépend de** : L11.
 - **Entrée** : `cahier/2`, partie 1 (`transmissions_propriete`), validée.
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-tenancy.md`, `app-filament.md`, `app-http-console-et-autres.md`, `database.md`, `resources-public-lang.md`, `tests-feature-1.md`, `tests-feature-2.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - garde tels quels 10 fichiers : `AfficherLIdentifiantAction.php`, `AnnulerLaTransmissionDeLaProprieteAction.php`, `DemanderLaTransmissionDeLaProprieteAction.php`, `ModeDAccesRedonne.php`, `TransmissionDeLaProprieteMail.php` et 5 autres ;
+  - reçoit de L01, déjà renommés, 19 fichiers, qu'il garde ensuite tels quels : `AccepterLaTransmissionDeLaProprieteAction.php`, `AnnulerUneNominationAction.php`, `ChangerLeRoleDeSocieteAction.php`, `ChangerStatutCompteAction.php`, `CreerAdministrateurAction.php` et 14 autres ;
+  - adapte 9 fichiers : règles nouvelles (2 : `saisie-protegee.blade.php`, `accepter-la-transmission.blade.php`) ; écrans refaits comme la maquette (7 : `EquipeDuMagasinResource.php`, `EditMembreDuMagasin.php`, `ListEquipeDuMagasin.php`, `AccepterLaTransmission.php` et 3 autres) ;
+  - tests : 12 fichiers de tests existants (10 gardés avec toutes leurs assertions, 2 adaptés comme le dit leur ligne, jamais affaiblis), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** :
   - 101 « Comptes et rôles » (`{"v":"soc","t":"roles"}`), vu par `jmorel`, `srenaud`, `drak`, `nlebrun`, `shaddad`, `lfontaine`, `jmasson`, `cferrand`, `lferrand` ; une seule page Comptes, avec les colonnes de droits lues dans les cases (S138) ;
   - 023 et 061 « Équipe de l'établissement » (`{"v":"m","t":"equipe"}`), vus par `hperrin` et `mjoseph` ;
@@ -653,6 +734,12 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **But** : la fiche client de chaque établissement, le client comptoir et la recherche.
 - **Dépend de** : L12.
 - **Entrée** : `cahier/2`, partie 5 (`clients`, `consultations_vies`), validée.
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-autres.md`, `app-domain-facturation.md`, `app-domain-tenancy.md`, `app-filament.md`, `app-http-console-et-autres.md`, `database.md`, `resources-public-lang.md`, `tests-feature-1.md`, `tests-unit-et-appuis.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - garde tels quels 3 fichiers : `TypeClient.php`, `NomDuPays.php`, `ResultatVies.php` ;
+  - reçoit de L01, déjà renommés, 22 fichiers, qu'il garde ensuite tels quels : `ArchiverUneFicheAction.php`, `CreerUneFicheAction.php`, `ModifierUneFicheAction.php`, `VerifierNumeroTvaAction.php`, `Proposable.php` et 17 autres ;
+  - adapte 7 fichiers : règles nouvelles (1 : `FauxVies.php`) ; écrans refaits comme la maquette (5 : `ClientResource.php`, `CreateClient.php`, `EditClient.php`, `ListClients.php` et 1 autre) ; fabriques qui passent par les actions (1 : `ClientFactory.php`) ;
+  - tests : 7 fichiers de tests existants (7 gardés avec toutes leurs assertions), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** :
   - 005, 031 et 044 « Clients » (`{"v":"m","t":"clients"}`), vus par `hperrin`, `tgirard`, `mjoseph` ;
   - 074 « Créer Client » (`{"v":"m","g":"MTR","t":"clients","x":"new"}`), vu par `hperrin` ;
@@ -660,7 +747,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **Tables** : clients (portée établissement), avec le client comptoir créé avec l'établissement.
 - **Modèles, policies, autorisations** : `Client` (`BelongsToEtablissement`) ; autorisations « Clients : voir », « Clients : créer », « Clients : modifier », « Clients : archiver » ; policy qui compare l'établissement, puis la case.
 - **Règles appliquées** : `catalogue.md`, « Clients, produits, fournisseurs », « Le mode de paiement préféré », « Une fiche ne se supprime pas », « Le client comptoir » et ses sous-puces, « Les recherches ignorent la casse et les accents », « Toute l'équipe qui en a le droit crée un client depuis la vente » ; `ecrans.md`, « Après chaque enregistrement, l'écran revient à la liste » ; S159.
-- **Calculs** : clé de contrôle du SIREN (Luhn) ; recherche sans casse ni accents par une colonne normalisée indexée, jamais par une fonction appliquée à chaque ligne.
+- **Calculs** : clé de contrôle du SIREN (Luhn) ; recherche sans casse ni accents : la colonne et le terme passent par la fonction SQL existante `sans_casse_ni_accents` (migration `2026_10_02_100001_create_fonction_sans_casse_ni_accents.php`, `RechercheSansAccents` et son test, gardés en L06 : `cahier/8-reprise-du-code-existant/`, `cahier/2-base-de-donnees/0-reglages-et-fonctions-de-la-base.md`).
 - **Tests** :
   - professionnel en France : SIREN de 9 chiffres ou SIRET de 14 chiffres, clé juste et fausse ; à l'étranger : n° de TVA ou autre identifiant ;
   - archiver, restaurer ; une fiche archivée reste lisible sur ses documents et n'est plus proposée ;
@@ -677,6 +764,11 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **But** : les fiches des fournisseurs, propres à la société, proposées dans chacun de ses établissements.
 - **Dépend de** : L12.
 - **Entrée** : `cahier/2`, partie 5 (`fournisseurs`), validée.
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-autres.md`, `app-filament.md`, `app-http-console-et-autres.md`, `database.md`, `tests-browser.md`, `tests-feature-1.md`, `tests-feature-2.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - reçoit de L01, déjà renommés, 4 fichiers, qu'il garde ensuite tels quels : `GererLesFournisseursDeLaSocieteAction.php`, `Fournisseur.php`, `SiretDeFournisseurDejaPris.php`, `FournisseurPolicy.php` ;
+  - adapte 11 fichiers : écrans refaits comme la maquette (9 : `FournisseurResource.php`, `CreateFournisseur.php`, `EditFournisseur.php`, `ListFournisseurs.php` et 5 autres) ; tables changées comme `cahier/2` (1 : `2026_10_02_200002_create_fournisseurs_table.php`) ; fabriques qui passent par les actions (1 : `FournisseurFactory.php`) ;
+  - tests : 11 fichiers de tests existants (11 gardés avec toutes leurs assertions), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** :
   - 017 et 056 « Fournisseurs » (`{"v":"m","t":"fournisseurs"}`), vus par `hperrin` et `mjoseph` ;
   - 072 « Nouveau fournisseur » (`{"v":"m","g":"MTR","t":"fournisseurs","x":"new"}`), vu par `hperrin` ;
@@ -703,6 +795,12 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **But** : les services vendus par chaque établissement.
 - **Dépend de** : L12.
 - **Entrée** : `cahier/2`, partie 5 (`services`), validée.
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-autres.md`, `app-filament.md`, `app-http-console-et-autres.md`, `database.md`, `tests-feature-1.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - garde tels quels 1 fichier : `ServiceFactory.php` ;
+  - reçoit de L01, déjà renommés, 2 fichiers, qu'il garde ensuite tels quels : `TrouverOuCreerServiceAction.php`, `ServicePolicy.php` ;
+  - adapte 4 fichiers : écrans refaits comme la maquette (2 : `ServiceResource.php`, `ManageServices.php`) ; tables changées comme `cahier/2` (1 : `2026_10_02_200005_create_services_table.php`) ; montants en centimes (1 : `Service.php`) ;
+  - tests : 1 fichier de tests existant (1 gardé avec toutes ses assertions), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** :
   - 016, 038 et 055 « Services » (`{"v":"m","t":"services"}`), vus par `hperrin`, `tgirard`, `mjoseph` ;
   - 071 « Nouveau service » (`{"v":"m","g":"MTR","t":"services","x":"new"}`), vu par `hperrin`.
@@ -721,6 +819,12 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 
 - **But** : le seul calcul de toute vente (ticket, facture, avoir, devis), écrit une fois, utilisé partout.
 - **Dépend de** : L02.
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-facturation.md`, `tests-browser.md`, `tests-feature-2.md`, `tests-unit-et-appuis.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - garde tels quels 4 fichiers : `MontantAuCentime.php`, `LignesRetirees.php`, `QuantiteEntiere.php`, `TerritoireFiscal.php` ;
+  - reçoit de L01, déjà renommés, 4 fichiers, qu'il garde ensuite tels quels : `NatureLigne.php`, `TerritoireTva.php`, `ContexteDeVente.php`, `DerogationsDePrix.php` ;
+  - adapte 3 fichiers : règles nouvelles (2 : `CalculateurLigne.php`, `SaisieDecimale.php`) ; montants en centimes (3 : `CalculateurLigne.php`, `DocumentChiffre.php`, `SaisieDecimale.php`) ;
+  - tests : 18 fichiers de tests existants (18 gardés avec toutes leurs assertions), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute la table nouvelle `taux_tva_territoires`, les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** : aucun ; les écrans de vente l'appellent.
 - **Tables** : aucune.
 - **Ce que le lot écrit** (`app/Domain/Facturation/Services/`, partie `calculs`) :
@@ -758,6 +862,12 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **But** : la saisie et la validation d'une facture d'achat, la naissance des produits, le grand livre du stock en ajout seul et le coût moyen.
 - **Dépend de** : L14, L16, L08.
 - **Entrée** : `cahier/2`, parties 5 (`produits`) et 7 (`factures_achat`, `lignes_achat`, `taux_factures_achat`, `pieces_fournisseur`, `mouvements_stock`), validées ; les écarts 3 et 4 de `cahier/2` tranchés (3.2).
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-autres.md`, `app-domain-facturation.md`, `app-filament.md`, `app-http-console-et-autres.md`, `database.md`, `resources-public-lang.md`, `tests-browser.md`, `tests-feature-1.md`, `tests-feature-2.md`, `tests-unit-et-appuis.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - garde tels quels 12 fichiers : `SourceFactureAchat.php`, `StatutFactureAchat.php`, `FactureAchatValidee.php`, `ConfirmationDesEcartsRequiseException.php`, `IncrementerStockApresValidationFactureAchat.php` et 7 autres ;
+  - reçoit de L01, déjà renommés, 32 fichiers, qu'il garde ensuite tels quels : `CreerFactureAchatAction.php`, `JoindreDesPiecesAction.php`, `RetirerUnePieceAction.php`, `SupprimerFactureAchatAction.php`, `ValiderFactureAchatAction.php` et 27 autres ;
+  - adapte 22 fichiers : règles nouvelles (1 : `Produit.php`) ; écrans refaits comme la maquette (9 : `FactureAchatResource.php`, `CreateFactureAchat.php`, `EditFactureAchat.php`, `ListFacturesAchat.php` et 5 autres) ; tables changées comme `cahier/2` (6 : `2026_10_02_200003_create_produits_table.php`, `2026_10_02_200004_create_mouvements_stock_table.php`, `2026_10_07_100001_create_factures_achat_table.php`, `2026_10_07_100002_create_lignes_achat_table.php` et 2 autres) ; montants en centimes (6 : `PrixDAchat.php`, `FactureAchat.php`, `LigneAchat.php`, `TauxFactureAchat.php` et 2 autres) ; fabriques qui passent par les actions (1 : `ProduitFactory.php`) ;
+  - tests : 34 fichiers de tests existants (34 gardés avec toutes leurs assertions), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** :
   - 018 et 057 « Factures d'achat » (`{"v":"m","t":"achats"}`), vus par `hperrin` et `mjoseph` ;
   - 073 « Nouvelle facture d'achat » (`{"v":"m","g":"MTR","t":"achats","x":"new"}`), vu par `hperrin`, avec la création du produit depuis la ligne d'achat, à la validation, et la fenêtre de création d'un fournisseur ;
@@ -800,6 +910,12 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **But** : rendre au fournisseur, et corriger un achat validé saisi à la main.
 - **Dépend de** : L17.
 - **Entrée** : `cahier/2`, partie 7 (`avoirs_fournisseur`, `lignes_avoir_fournisseur`, `taux_avoirs_fournisseur`), validée ; les écarts 3 et 4 de `cahier/2` tranchés (3.2).
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-autres.md`, `app-filament.md`, `app-http-console-et-autres.md`, `database.md`, `tests-browser.md`, `tests-feature-1.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - garde tels quels 6 fichiers : `SourceAvoirFournisseur.php`, `StatutAvoirFournisseur.php`, `AvoirFournisseurEmis.php`, `DecrementerStockApresEmissionAvoirFournisseur.php`, `ChiffrageDUnAvoirFournisseur.php` et 1 autre ;
+  - reçoit de L01, déjà renommés, 5 fichiers, qu'il garde ensuite tels quels : `CreerAvoirFournisseurAction.php`, `EmettreAvoirFournisseurAction.php`, `EnregistrerAvoirFournisseurAction.php`, `ModifierFactureAchatAction.php`, `AvoirFournisseurPolicy.php` ;
+  - adapte 9 fichiers : écrans refaits comme la maquette (3 : `AvoirFournisseurResource.php`, `ListAvoirsFournisseur.php`, `ViewAvoirFournisseur.php`) ; tables changées comme `cahier/2` (3 : `2026_10_07_100003_create_avoirs_fournisseur_table.php`, `2026_10_07_100004_create_lignes_avoir_fournisseur_table.php`, `2026_10_07_100008_create_taux_avoirs_fournisseur_table.php`) ; montants en centimes (3 : `AvoirFournisseur.php`, `LigneAvoirFournisseur.php`, `TauxAvoirFournisseur.php`) ;
+  - tests : 3 fichiers de tests existants (3 gardés avec toutes leurs assertions), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** :
   - 019 et 058 « Avoirs fournisseur » (`{"v":"m","t":"avf"}`), vus par `hperrin` et `mjoseph` ;
   - la création d'un avoir depuis la fiche d'une facture d'achat ; sous chaque ligne de la facture, en orange, ce qui en a été retourné et par quel avoir.
@@ -823,6 +939,12 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **But** : le stock du démarrage d'un établissement et le barème des prix de vente.
 - **Dépend de** : L17.
 - **Entrée** : `cahier/2`, partie 7 (`inventaires_ouverture`, `lignes_inventaire_ouverture`), validée ; l'écart 4 de `cahier/2` tranché (3.2).
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-autres.md`, `app-filament.md`, `app-http-console-et-autres.md`, `database.md`, `resources-public-lang.md`, `tests-browser.md`, `tests-feature-2.md`, `tests-unit-et-appuis.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - garde tels quels 2 fichiers : `StatutInventaireOuverture.php`, `InventaireOuvertureFactory.php` ;
+  - reçoit de L01, déjà renommés, 7 fichiers, qu'il garde ensuite tels quels : `ArrondiDuPrixDeVente.php`, `BaremePrixDeVente.php`, `CreerInventaireOuvertureAction.php`, `ModifierInventaireOuvertureAction.php`, `SupprimerInventaireOuvertureAction.php` et 2 autres ;
+  - adapte 16 fichiers : règles nouvelles (3 : `arrondi-du-prix-de-vente.css`, `arrondi-du-prix-de-vente.css`, `essai-du-bareme.blade.php`) ; écrans refaits comme la maquette (6 : `ParametresPrixDeVente.php`, `InventaireOuvertureResource.php`, `CreateInventaireOuverture.php`, `EditInventaireOuverture.php` et 2 autres) ; tables changées comme `cahier/2` (2 : `2026_10_07_100005_create_inventaires_ouverture_table.php`, `2026_10_07_100006_create_lignes_inventaire_ouverture_table.php`) ; montants en centimes (5 : `EssaiDuBareme.php`, `ExemplesDArrondi.php`, `InventaireOuverture.php`, `LigneInventaireOuverture.php` et 1 autre) ;
+  - tests : 11 fichiers de tests existants (11 gardés avec toutes leurs assertions), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** :
   - 020 et 059 « Inventaire d'ouverture » (`{"v":"m","t":"inventaire"}`), vus par `hperrin` et `mjoseph` ; plusieurs inventaires jusqu'à la première vente ;
   - 026 et 064 « Prix de vente » (`{"v":"m","t":"pprix"}`), vus par `hperrin` et `mjoseph`, avec « Essayer le barème ».
@@ -853,6 +975,12 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **But** : le cœur de la caisse sécurisée (art. 286 du CGI, puis L. 216-39 et L. 216-40 du CIBS), avant toute vente : chaque document de vente, chaque encaissement et chaque clôture s'y inscriront, signés et chaînés.
 - **Dépend de** : L02, L05, L08, L11.
 - **Entrée** : `cahier/2`, partie 6 (`tetes_registre_fiscal`, `enregistrements_fiscaux`, `traces_evenements`), validée.
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-caisse-charges-tableau.md`, `app-filament.md`, `app-http-console-et-autres.md`, `config-et-outillage.md`, `database.md`, `resources-public-lang.md`, `tests-browser.md`, `tests-feature-1.md`, `tests-unit-et-appuis.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - garde tels quels 9 fichiers : `GenererCleFiscale.php`, `DeclenchementVerification.php`, `DonneeFiscaleInalterableException.php`, `ModuleFiscalNonConfigureException.php`, `RefusFiscalException.php` et 4 autres ;
+  - reçoit de L01, déjà renommés, 25 fichiers, qu'il garde ensuite tels quels : `VerifierIntegriteFiscale.php`, `ExporterJournalDesEvenementsAction.php`, `VerifierIntegriteAction.php`, `HorodateSonEmission.php`, `ProtegeLesDonneesValidees.php` et 20 autres ;
+  - adapte 9 fichiers : règles nouvelles (4 : `CodeEvenement.php`, `RegistreFiscal.php`, `VerificateurIntegrite.php`, `contenu-signe.blade.php`) ; écrans refaits comme la maquette (4 : `EnregistrementFiscalResource.php`, `ListEnregistrementsFiscaux.php`, `ViewEnregistrementFiscal.php`, `ConformiteApercu.php`) ; montants en centimes (2 : `JournaliseSesParametresDeConformite.php`, `VerificateurIntegrite.php`) ;
+  - tests : 24 fichiers de tests existants (24 gardés avec toutes leurs assertions), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** : 013 et 052 « Caisse sécurisée » (`{"v":"m","t":"registre"}`), vus par `hperrin` et `mjoseph` : l'état de la chaîne, le journal des événements, la vérification.
 - **Tables** : le registre signé et le journal des événements (JET) de chaque établissement (portée établissement, ajout seul) ; les clés de signature (portée technique, clé privée hors de la base).
 - **Ce que le lot écrit** (`app/Domain/CaisseSecurisee/`) :
@@ -880,6 +1008,12 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **But** : la première vente de PILIQI, la facture, avec tout ce que la loi attache à une vente dès la première : numérotation, mentions, PDF, registre signé, ticket Z de chaque jour.
 - **Dépend de** : L13, L15, L16, L17, L20.
 - **Entrée** : `cahier/2`, partie 6 (`factures`, `lignes_facture`, `preuves_operation`, `bordereaux_detaxe`, `visas_detaxe`, `clotures_caisse`) et `sequences_documents` de la partie 1, validées ; les écarts 3 et 4 de `cahier/2` tranchés (3.2).
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-autres.md`, `app-domain-facturation.md`, `app-filament.md`, `app-http-console-et-autres.md`, `config-et-outillage.md`, `database.md`, `resources-public-lang.md`, `tests-browser.md`, `tests-feature-1.md`, `tests-feature-2.md`, `tests-unit-et-appuis.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - garde tels quels 25 fichiers : `FigeLeClient.php`, `VentileLaTvaParTaux.php`, `CategorieOperation.php`, `StatutFacture.php`, `FactureEmise.php` et 20 autres ;
+  - reçoit de L01, déjà renommés, 55 fichiers, qu'il garde ensuite tels quels : `ClotureAutomatiqueCaisse.php`, `AjouterPreuveOperationAction.php`, `CloturerCaisseAction.php`, `CloturerLesJourneesAction.php`, `CreerFactureAction.php` et 50 autres ;
+  - adapte 32 fichiers : règles nouvelles (11 : `EmettreFactureAction.php`, `Facture.php`, `LigneFacture.php`, `Emetteur.php` et 7 autres) ; écrans refaits comme la maquette (14 : `FicheDUnDocument.php`, `SelecteurDeClients.php`, `SelecteurDeProduits.php`, `ParametresFactures.php` et 10 autres) ; tables changées comme `cahier/2` (3 : `2026_10_03_000002_create_clotures_caisse_table.php`, `2026_10_03_100003_create_factures_table.php`, `2026_10_03_100004_create_lignes_facture_table.php`) ; montants en centimes (7 : `ClotureCaisse.php`, `Facture.php`, `LigneFacture.php`, `SelecteurDeProduits.php` et 3 autres) ; fabriques qui passent par les actions (1 : `ClotureCaisseFactory.php`) ;
+  - tests : 64 fichiers de tests existants (64 gardés avec toutes leurs assertions), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** :
   - 007, 033 et 046 « Factures » (`{"v":"m","t":"factures"}`), vus par `hperrin`, `tgirard`, `mjoseph` ;
   - 067 « Créer Facture » (`{"v":"m","g":"MTR","t":"factures","x":"new"}`), vu par `hperrin` ;
@@ -934,6 +1068,12 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **But** : encaisser, corriger un encaissement, imputer le crédit d'avoir.
 - **Dépend de** : L21.
 - **Entrée** : `cahier/2`, partie 6 (`recus_paiement`, `paiements`, `paiement_allocations`, `lignes_recu_paiement`), validée ; les écarts 3 et 4 de `cahier/2` tranchés (3.2).
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-facturation.md`, `app-filament.md`, `app-http-console-et-autres.md`, `database.md`, `resources-public-lang.md`, `tests-browser.md`, `tests-feature-2.md`, `tests-unit-et-appuis.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - garde tels quels 8 fichiers : `ModePaiement.php`, `NatureRecuPaiement.php`, `ApercuDuReglement.php`, `PartDeReglement.php`, `ReglementComptant.php` et 3 autres ;
+  - reçoit de L01, déjà renommés, 9 fichiers, qu'il garde ensuite tels quels : `ContrePasserPaiementAction.php`, `EncaisserEnPlusieursModesAction.php`, `RecuPaiement.php`, `RecuPaiementPdfGenerator.php`, `RecusDePaiement.php` et 4 autres ;
+  - adapte 10 fichiers : règles nouvelles (1 : `EnregistrerPaiementAction.php`) ; écrans refaits comme la maquette (3 : `PaiementResource.php`, `CreatePaiement.php`, `ListPaiements.php`) ; tables changées comme `cahier/2` (3 : `2026_10_04_100001_create_paiements_table.php`, `2026_10_04_100002_create_paiement_allocations_table.php`, `2026_10_04_100003_create_lignes_recu_paiement_table.php`) ; montants en centimes (3 : `LigneRecuPaiement.php`, `Paiement.php`, `PaiementAllocation.php`) ;
+  - tests : 14 fichiers de tests existants (14 gardés avec toutes leurs assertions), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** :
   - 009, 035 et 048 « Paiements » (`{"v":"m","t":"paiements"}`), vus par `hperrin`, `tgirard`, `mjoseph` ;
   - 069 « Nouveau paiement » (`{"v":"m","g":"MTR","t":"paiements","x":"new"}`), vu par `hperrin` ;
@@ -962,6 +1102,12 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **But** : corriger une vente par un avoir, sans jamais rembourser.
 - **Dépend de** : L22.
 - **Entrée** : `cahier/2`, partie 6 (`avoirs`, `lignes_avoir`, `avoir_allocations`), validée ; les écarts 3 et 4 de `cahier/2` tranchés (3.2).
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-facturation.md`, `app-filament.md`, `app-http-console-et-autres.md`, `database.md`, `resources-public-lang.md`, `tests-feature-2.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - garde tels quels 9 fichiers : `AppliquerAvoirsDisponiblesAction.php`, `ImputerAvoirSurSesFacturesAction.php`, `MotifDeRegularisation.php`, `StatutAvoir.php`, `AvoirEmis.php` et 4 autres ;
+  - reçoit de L01, déjà renommés, 8 fichiers, qu'il garde ensuite tels quels : `CreerAvoirAction.php`, `EmettreAvoirAction.php`, `EnregistrerAvoirAction.php`, `FaireLAvoirDeRegularisationAction.php`, `AvoirPdfGenerator.php` et 3 autres ;
+  - adapte 10 fichiers : écrans refaits comme la maquette (4 : `AvoirResource.php`, `CreateAvoir.php`, `ListAvoirs.php`, `ViewAvoir.php`) ; tables changées comme `cahier/2` (3 : `2026_10_05_100001_create_avoirs_table.php`, `2026_10_05_100002_create_lignes_avoir_table.php`, `2026_10_12_100001_create_avoir_allocations_table.php`) ; montants en centimes (3 : `Avoir.php`, `AvoirAllocation.php`, `LigneAvoir.php`) ;
+  - tests : 8 fichiers de tests existants (8 gardés avec toutes leurs assertions), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** :
   - 008, 034 et 047 « Avoirs » (`{"v":"m","t":"avoirs"}`), vus par `hperrin`, `tgirard`, `mjoseph` ;
   - 068 « Nouvel avoir » (`{"v":"m","g":"MTR","t":"avoirs","x":"new"}`), vu par `hperrin`.
@@ -987,6 +1133,12 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **But** : la vente rapide au comptoir, les tickets, les caisses personnelles et leurs relevés.
 - **Dépend de** : L23.
 - **Entrée** : `cahier/2`, partie 6 (`clotures_caisse_personnelles`, `clotures_caisse_personnelles_factures`, `clotures_caisse_personnelles_paiements`, `paniers_caisse`), validée ; les écarts 3 et 4 de `cahier/2` tranchés (3.2).
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-facturation.md`, `app-filament.md`, `app-http-console-et-autres.md`, `database.md`, `resources-public-lang.md`, `tests-browser.md`, `tests-feature-2.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - garde tels quels 2 fichiers : `ModeFermetureCaisse.php`, `ClotureCaissePersonnelleFactory.php` ;
+  - reçoit de L01, déjà renommés, 12 fichiers, qu'il garde ensuite tels quels : `FermerLesCaissesPersonnellesAction.php`, `FermerSaCaisseAction.php`, `PanierCaisse.php`, `CaissesDeLaSociete.php`, `PanierDeCaisse.php` et 7 autres ;
+  - adapte 12 fichiers : règles nouvelles (5 : `EnregistrerVenteCaisseAction.php`, `Caisse.php`, `releves-de-caisse.css`, `releves-de-caisse.css` et 1 autre) ; écrans refaits comme la maquette (5 : `Caisse.php`, `ClotureCaissePersonnelleResource.php`, `ListClotureCaissePersonnelles.php`, `CaissesOuvertesDeLEquipeApercu.php` et 1 autre) ; tables changées comme `cahier/2` (1 : `2026_10_09_100001_create_clotures_caisse_personnelles_table.php`) ; montants en centimes (2 : `ClotureCaissePersonnelle.php`, `Caisse.php`) ; fabriques qui passent par les actions (1 : `PanierCaisseFactory.php`) ;
+  - tests : 11 fichiers de tests existants (11 gardés avec toutes leurs assertions), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** :
   - 004, 030 et 043 « Caisse » (`{"v":"m","t":"caisse"}`), vus par `hperrin`, `tgirard`, `mjoseph` ;
   - 010 et 049 « Les caisses » (`{"v":"m","t":"releves"}`), vus par `hperrin` et `mjoseph` ; 036 « Ma caisse » (`{"v":"m","g":"VIN","t":"releves"}`), vu par `tgirard` ;
@@ -1019,6 +1171,12 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **But** : le devis, sa réponse en ligne par le client et sa transformation en facture.
 - **Dépend de** : L21.
 - **Entrée** : `cahier/2`, partie 6 (`devis`, `lignes_devis`, `liens_des_devis`, `reponses_des_devis`), validée ; les écarts 3 et 4 de `cahier/2` tranchés (3.2).
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-facturation.md`, `app-filament.md`, `app-http-console-et-autres.md`, `database.md`, `resources-public-lang.md`, `tests-browser.md`, `tests-feature-2.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - garde tels quels 3 fichiers : `ReponseAuDevis.php`, `StatutDevis.php`, `LienDuDevisInvalideException.php` ;
+  - reçoit de L01, déjà renommés, 25 fichiers, qu'il garde ensuite tels quels : `ExpirerDevis.php`, `AccepterDevisAction.php`, `CreerDevisAction.php`, `CreerFactureDepuisDevisAction.php`, `EmettreDevisAction.php` et 20 autres ;
+  - adapte 10 fichiers : écrans refaits comme la maquette (5 : `DevisResource.php`, `CreateDevis.php`, `EditDevis.php`, `ListDevis.php` et 1 autre) ; tables changées comme `cahier/2` (2 : `2026_10_03_100001_create_devis_table.php`, `2026_10_03_100002_create_lignes_devis_table.php`) ; montants en centimes (2 : `Devis.php`, `LigneDevis.php`) ; fabriques qui passent par les actions (1 : `DevisFactory.php`) ;
+  - tests : 10 fichiers de tests existants (10 gardés avec toutes leurs assertions), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** :
   - 006, 032 et 045 « Devis » (`{"v":"m","t":"devis"}`), vus par `hperrin`, `tgirard`, `mjoseph` ;
   - 066 « Créer Devis » (`{"v":"m","g":"MTR","t":"devis","x":"new"}`), vu par `hperrin` ;
@@ -1042,6 +1200,12 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **But** : la fin de la caisse sécurisée (étape 3) : clôtures mensuelles et d'exercice avec totaux perpétuels, archives signées, attestation de l'éditeur.
 - **Dépend de** : L24.
 - **Entrée** : `cahier/2`, parties 6 (`clotures_periodes`, `archives_fiscales`) et 2 (`changements_fin_exercice`), validées.
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-facturation.md`, `app-domain-tenancy.md`, `app-http-console-et-autres.md`, `database.md`, `tests-feature-1.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - garde tels quels 3 fichiers : `ChangerLaFinDExercice.php`, `OrganeDeLaDecision.php`, `ChangementFinExercice.php` ;
+  - reçoit de L01, déjà renommés, 5 fichiers, qu'il garde ensuite tels quels : `RetirerUnTicketZNonSigne.php`, `RetirerUnTicketZNonSigneAction.php`, `TicketZNonSigneException.php`, `ChangerFinExerciceAction.php`, `2026_10_02_100016_create_changements_fin_exercice_table.php` ;
+  - adapte 1 fichier : règles nouvelles (1 : `DiagnostiquerCaisseSecurisee.php`) ;
+  - tests : 2 fichiers de tests existants (2 gardés avec toutes leurs assertions), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute les tables nouvelles `clotures_periodes`, `archives_fiscales`, les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** : la liste et la fiche des clôtures mensuelle et d'exercice dans 011 et 050, avec le téléchargement de l'archive signée (S147) ; l'attestation de l'établissement et son volet 2.
 - **Ce que le lot écrit** :
   - clôtures du mois et de l'exercice calculées depuis le registre, avec les grands totaux perpétuels ;
@@ -1072,6 +1236,12 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **But** : envoyer devis, factures, avoirs et reçus par e-mail ; relancer les factures impayées.
 - **Dépend de** : L25, L26, L08.
 - **Entrée** : `cahier/2`, partie 6 (`envois_documents`), validée.
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-facturation.md`, `app-filament.md`, `app-http-console-et-autres.md`, `database.md`, `resources-public-lang.md`, `tests-browser.md`, `tests-feature-2.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - garde tels quels 2 fichiers : `EstEnvoyeParEmail.php`, `StatutEnvoi.php` ;
+  - reçoit de L01, déjà renommés, 12 fichiers, qu'il garde ensuite tels quels : `MarquerFacturesEnRetard.php`, `RelancerFacturesImpayees.php`, `EnvoyerDocumentAction.php`, `DocumentEnvoyable.php`, `NatureEnvoi.php` et 7 autres ;
+  - adapte 3 fichiers : écrans refaits comme la maquette (1 : `ParametresRelances.php`) ; tables changées comme `cahier/2` (1 : `2026_10_13_100002_create_envois_documents_table.php`) ; fabriques qui passent par les actions (1 : `EnvoiDocumentFactory.php`) ;
+  - tests : 12 fichiers de tests existants (12 gardés avec toutes leurs assertions), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** : 027 et 065 « Relances » (`{"v":"m","t":"prel"}`), vus par `hperrin` et `mjoseph` ; « Envoyer par e-mail » et « Relancer » sur les fiches.
 - **Règles appliquées** : `emails-audit-fichiers.md`, « E-mails », « Les relances partent dans l'ordre », « Les relances automatiques ne partent qu'aux clients professionnels » ; `catalogue.md`, « Les relances automatiques ne partent qu'aux clients professionnels » et ses sous-puces ; `comptes-et-equipe.md`, « Un e-mail demandé par une personne » ; `paiements-et-avoirs.md`, « Demandes répétées » (l'envoi porte un jeton).
 - **Tests** :
@@ -1089,6 +1259,12 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **But** : préparer en arrière-plan un fichier des documents d'une période, pour qui en a la case.
 - **Dépend de** : L26, L18.
 - **Entrée** : `cahier/2`, partie 12 (`telechargements_documents`), validée.
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-facturation.md`, `app-domain-tenancy.md`, `app-filament.md`, `app-http-console-et-autres.md`, `database.md`, `resources-public-lang.md`, `tests-browser.md`, `tests-feature-2.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - garde tels quels 5 fichiers : `FormatDuTelechargement.php`, `OrigineDesAchats.php`, `AucunePieceDeChargeAServirException.php`, `StatutDuTelechargement.php`, `indisponible.blade.php` ;
+  - reçoit de L01, déjà renommés, 13 fichiers, qu'il garde ensuite tels quels : `EffacerTelechargementsDeDocuments.php`, `TypeDeDocumentTelechargeable.php`, `ArchiveDesDocuments.php`, `ChoixDesCharges.php`, `DocumentTrouve.php` et 8 autres ;
+  - adapte 6 fichiers : règles nouvelles (2 : `TelechargementDeDocuments.php`, `vos-telechargements.blade.php`) ; écrans refaits comme la maquette (3 : `TelechargerLesDocuments.php`, `TelechargerLesDocuments.php`, `VosTelechargements.php`) ; tables changées comme `cahier/2` (1 : `2026_10_14_100006_create_telechargements_documents_table.php`) ;
+  - tests : 5 fichiers de tests existants (5 gardés avec toutes leurs assertions), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** :
   - 014 et 053 « Télécharger les documents » (`{"v":"m","t":"dl"}`), vus par `hperrin` et `mjoseph`, s'ils ont la case ;
   - 108 « Télécharger les documents » de la société (`{"v":"s","t":"dl"}`), vu par `nlebrun`, `shaddad`, `lfontaine`, `jmasson`, `cferrand`, `lferrand`.
@@ -1109,6 +1285,13 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **But** : le tableau de bord de chaque établissement, son « À faire », son « À surveiller », ses chiffres clés et ses dix-neuf graphiques.
 - **Dépend de** : L19, L24, L25, L27.
 - **Entrée** : `cahier/2`, partie 12 (`preferences_tableau_de_bord`), validée.
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-caisse-charges-tableau.md`, `app-domain-facturation.md`, `app-domain-tenancy.md`, `app-filament.md`, `database.md`, `resources-public-lang.md`, `tests-browser.md`, `tests-feature-2.md`, `tests-unit-et-appuis.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - garde tels quels 10 fichiers : `TypeDeGraphique.php`, `PreferencesDuTableauDeBord.php`, `PreferencesDesGraphiques.php`, `CarteDuTableauDeBord.php`, `DessinDeLEcartDesPrixDAchat.php` et 5 autres ;
+  - reçoit de L01, déjà renommés, 25 fichiers, qu'il garde ensuite tels quels : `ChiffreDAffaires.php`, `Graphique.php`, `PeriodeDuTableauDeBord.php`, `SourceDesGraphiques.php`, `AchatsDuTableauDeBord.php` et 20 autres ;
+  - adapte 17 fichiers : règles nouvelles (9 : `EcranDuTableauDeBord.php`, `PerimetreDesGraphiques.php`, `TableauDeBordDeLaSociete.php`, `FicheDuClient.php` et 5 autres) ; écrans refaits comme la maquette (4 : `AFaireApercu.php`, `BienvenueApercu.php`, `FacturesApercu.php`, `GraphiquesDuMagasin.php`) ; tables changées comme `cahier/2` (1 : `2026_10_14_100009_create_preferences_tableau_de_bord_table.php`) ; montants en centimes (2 : `CalculDesSeries.php`, `EcritureDesEcarts.php`) ; renvois aux fichiers retirés ou remplacés (2 : `ClientDuCabinetResource.php`, `GrilleDesGraphiques.php`) ;
+  - retire 2 fichiers, ce que `cabinets.md` condamne (ni le cabinet ni l'expert-comptable déclaré ne voient les graphiques ni les chiffres clés de leur client) : `GraphiquesDuClient.php`, `graphiques-du-client.blade.php` ;
+  - tests : 33 fichiers de tests existants (28 gardés avec toutes leurs assertions, 5 adaptés comme le dit leur ligne, jamais affaiblis), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** : 001, 028 et 040 « Tableau de bord » (`{"v":"m","t":"dash"}`), vus par `hperrin`, `tgirard`, `mjoseph`.
 - **Ce que le lot écrit** : au-dessus, les nouveautés de la maquette (Aujourd'hui avec le TTC en premier, raccourcis, dernières ventes, stock à surveiller) ; puis les quatre chiffres clés du mois, les filtres, « À faire » et « À surveiller » avec toutes leurs entrées, les dix-neuf graphiques (S153).
 - **Règles appliquées** : `tableau-de-bord.md` en entier ; `isolation-et-lectures.md`, « Chiffres clés et graphiques du tableau de bord » ; S93 ; S153 ; S155 ; Q3 (ni le cabinet ni l'expert-comptable déclaré ne voient de graphiques).
@@ -1128,6 +1311,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **But** : la case « Restauration » d'un établissement : « Sur place » ou « À emporter » sur chaque vente, deux taux par article (TA, D4).
 - **Dépend de** : L17, L24.
 - **Entrée** : TA, D4 et parties 3.2 et 7.2, reporté dans `prix-et-tva.md` et `catalogue.md` (deux taux en restauration) ; `cahier/2`, partie 5 (`produits`, `taux_a_emporter`) et partie 6 (`mode_consommation` des lignes de ticket et de facture), complétées d'après TA, partie 7.3, et validées.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L30) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : le choix « Sur place / À emporter » sur l'écran de la caisse et dans « Créer Facture » d'un établissement « Restauration » ; les deux taux sur la fiche d'un article et dans « Nouvel article fabriqué » (L17). Aucun n'est encore dans la maquette.
 - **Tables** : `produits` et les lignes de ticket et de facture, colonnes de TA, partie 7.3 (portée établissement).
 - **Ce que le lot écrit** :
@@ -1158,6 +1342,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **But** : la case « Hébergement » d'un établissement : les nuitées et la taxe de séjour au réel, avec ses tarifs, ses états et ses reversements (TA, D5).
 - **Dépend de** : L30, L21, L24, L28.
 - **Entrée** : TA, D5 et partie 7.2, reporté dans `documents-de-vente.md` (ligne de taxe de séjour), `caisse-et-clotures.md` (taxe de séjour montrée à part dans la clôture) et `emails-audit-fichiers.md` (état de la taxe de séjour dans les téléchargements) ; les autorisations de saisir les tarifs et de reverser, écrites dans `comptes-et-equipe.md` avec ce report ; `cahier/2`, partie 6, complétée de `tarifs_taxe_sejour`, `taxes_sejour` et `etats_taxe_sejour` (TA, partie 7.3), et validée.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L31) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : « Taxe de séjour » de l'établissement (tarifs par catégorie et par période, taxe collectée par jour, états et reversements) ; la nuitée dans 067 « Créer Facture ». Aucun n'est encore dans la maquette.
 - **Tables** : `tarifs_taxe_sejour`, `taxes_sejour`, `etats_taxe_sejour` (portée établissement).
 - **Ce que le lot écrit** :
@@ -1188,6 +1373,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **But** : la case « Chantiers » d'un établissement : chantiers, factures de situation, retenue de garantie, autoliquidation de la sous-traitance, taux des travaux dans les logements, assurance obligatoire (TA, D6).
 - **Dépend de** : L21, L22, L25, L27.
 - **Entrée** : TA, D6 et partie 7.2, reporté dans `documents-de-vente.md` (situations, retenue de garantie, mention de certification du client, assurance obligatoire), `paiements-et-avoirs.md` (encaissement de la retenue de garantie) et `prix-et-tva.md` (autoliquidation de la sous-traitance, taux de 10 % et 5,5 % des travaux) ; ce qui se passe au-delà du devis initial (avenant, travaux supplémentaires), écrit dans `documents-de-vente.md` ; le texte exact de la mention de certification, recopié sur le modèle publié par l'administration (TA, D6, « Reste incertain ») ; `cahier/2`, partie 6, complétée de `chantiers`, `retenues_garantie` et des colonnes de chantier de `factures` (TA, partie 7.3), et validée.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L32) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : « Chantiers » (liste, fiche avec son devis, ses situations et ses retenues à encaisser) ; « Nouvelle situation » ; dans 067 « Créer Facture » et 066 « Créer Devis », l'autoliquidation, la retenue de garantie, la mention de certification du client et les mentions d'assurance. Aucun n'est encore dans la maquette.
 - **Tables** : `chantiers`, `retenues_garantie` ; `factures` gagne le chantier, le numéro de situation et la mention de certification (portée établissement).
 - **Ce que le lot écrit** :
@@ -1220,6 +1406,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **But** : la case « Location » d'un établissement : les contrats de location à durée et les dépôts de garantie reçus, rendus et gardés (TA, partie 3.2).
 - **Dépend de** : L13, L22, L24.
 - **Entrée** : TA, parties 3.2 et 7.2, reporté dans `paiements-et-avoirs.md` (un dépôt de garantie n'est ni une vente ni le paiement d'une facture), `caisse-et-clotures.md` (dépôts de garantie montrés à part dans la clôture) et `prix-et-tva.md` (la part gardée pour un dommage traitée comme une indemnité) ; `cahier/2`, partie 6, complétée de `depots_garantie` (TA, partie 7.3) et de la table des contrats de location à durée, que TA, partie 7.3, ne décrit pas, et validée.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L33) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : « Dépôts de garantie » (reçus, rendus, gardés) et le contrat de location. Aucun n'est encore dans la maquette.
 - **Tables** : `depots_garantie` et la table des contrats (portée établissement).
 - **Ce que le lot écrit** :
@@ -1245,6 +1432,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 
 - **But** : la campagne de l'étape « 1 bis », sur tout ce que L01 à L33 ont construit.
 - **Dépend de** : L33.
+- **Code existant** : aucun fichier de `cahier/8-reprise-du-code-existant/` n'est à la campagne ; elle relance les tests des lots faits, tests existants compris, tels que les décrivent leurs fichiers de `cahier/7-tests-de-piliqi/tests-existants/`.
 - **Ce que la campagne fait** :
   - un environnement isolé, recréé au commit testé ;
   - des sociétés fictives : par société un propriétaire qui vend dans un établissement où il a coché « Je vends moi-même ici » et pas dans un autre, au moins un administrateur sans vente et un administrateur autorisé à vendre dans deux établissements ; par établissement au moins un responsable et deux vendeurs, dont une même personne avec un compte dans deux établissements ;
@@ -1262,6 +1450,12 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **But** : les frais de la société, déposés, saisis et validés, avec leur TVA déductible.
 - **Dépend de** : L28, L17.
 - **Entrée** : `cahier/2`, parties 10 (`types_de_charge_de_la_societe`, `charges`, `lignes_de_charge`, `pieces_de_charge`) et 12 (`actions_traitees_de_la_societe`), validées, au niveau société, établissement facultatif, et lien (S154).
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-caisse-charges-tableau.md`, `app-domain-tenancy.md`, `app-filament.md`, `database.md`, `resources-public-lang.md`, `tests-browser.md`, `tests-feature-1.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - garde tels quels 18 fichiers : `GererLesTypesDeChargeAction.php`, `EtatDeLaCharge.php`, `FormatDeLEtat.php`, `NatureDeCharge.php`, `OrigineDeLaCharge.php` et 13 autres ;
+  - reçoit de L01, déjà renommés, 26 fichiers, qu'il garde ensuite tels quels : `CorrigerUneChargeAction.php`, `DeposerUneChargeAction.php`, `RenvoyerUneChargeAction.php`, `SaisirUneChargeAction.php`, `SupprimerUneChargeAction.php` et 21 autres ;
+  - adapte 9 fichiers : règles nouvelles (5 : `Charge.php`, `ChargesDeLaSociete.php`, `charges.css`, `charges.css` et 1 autre) ; écrans refaits comme la maquette (3 : `ChargesDuMagasin.php`, `PageDesCharges.php`, `Charges.php`) ; tables changées comme `cahier/2` (1 : `2026_10_15_100002_create_charges_table.php`) ; montants en centimes (1 : `PageDesCharges.php`) ;
+  - tests : 11 fichiers de tests existants (11 gardés avec toutes leurs assertions), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** :
   - 080 « Charges » (`{"v":"fin","t":"charges"}`), vu par `jmorel`, `srenaud`, `nlebrun`, `shaddad`, `lfontaine`, `jmasson`, `cferrand`, `lferrand` ;
   - 002 et 041 « Charges de l'établissement » (`{"v":"m","t":"charges"}`), vus par `hperrin` et `mjoseph` ;
@@ -1293,6 +1487,12 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **But** : la TVA de chaque période, réelle et estimée, son report, le crédit de départ, et la page TVA.
 - **Dépend de** : L34.
 - **Entrée** : `cahier/2`, partie 10 (`credits_de_tva`, `remboursements_credit_tva`), validée.
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-caisse-charges-tableau.md`, `database.md`, `resources-public-lang.md`, `tests-browser.md`, `tests-feature-1.md`, `tests-unit-et-appuis.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - garde tels quels 16 fichiers : `ConfirmerUnCreditDeTvaAction.php`, `CorrigerUnCreditDeTvaAction.php`, `DeclarerUnCreditDeTvaAction.php`, `ModifierUnCreditDeTvaAction.php`, `VerifierLeSeuilDuTrimestrielAction.php` et 11 autres ;
+  - reçoit de L01, déjà renommés, 6 fichiers, qu'il garde ensuite tels quels : `LectureDeLaTva.php`, `CreditsDeTva.php`, `MessagesDuCreditDeTva.php`, `SeuilDuTrimestriel.php`, `TvaDeLaPeriode.php` et 1 autre ;
+  - adapte 1 fichier : règles nouvelles (1 : `message-du-credit.blade.php`) ;
+  - tests : 5 fichiers de tests existants (5 gardés avec toutes leurs assertions), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute la table nouvelle `remboursements_credit_tva`, l'écran 081, qu'aucune ligne de `cahier/8` ne cite, les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** : 081 « TVA » (`{"v":"fin","t":"tva"}`), vu par `jmorel`, `srenaud`, `nlebrun`, `shaddad`, `lfontaine`, `jmasson`, `cferrand` ; le bloc du crédit de TVA sur cette page (S97) ; le message de la TVA au tableau de bord de la société.
 - **Ce que le lot écrit** : `TvaDeLaPeriode`, la seule fonction qui donne la TVA d'une période à tous les écrans (S98) : l'estimation tant que la période n'est pas déclarée, puis le montant de la déclaration déposée, avec l'écart ; la chaîne du report du crédit ; le crédit de départ ; le message de la TVA.
 - **Règles appliquées** : `tva-exigible-et-regimes.md`, « TVA d'une période », « Répartition des encaissements », « Régime de TVA daté » ; `charges-et-tva.md`, « Report du crédit de TVA », « Crédit de TVA de départ », « Message de la TVA », « Tableau de bord et page des charges » ; `isolation-et-lectures.md`, « Déclarations du crédit de TVA de la société » ; S16 (arrondi à l'euro ligne par ligne sur la CA3 seulement) ; S19 (services exigibles à l'encaissement) ; S81 ; Q5 (la période de l'arrivée est estimée en partie).
@@ -1320,6 +1520,11 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **But** : l'accueil de l'espace de la société et ses vues d'ensemble.
 - **Dépend de** : L29, L35.
 - **Entrée** : `cahier/2`, partie 12, validée ; la règle de la trésorerie et d'« Aujourd'hui », nouveautés sans règle (`CONTRADICTIONS.md`, partie 8), écrite dans `tableau-de-bord.md`.
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-facturation.md`, `app-domain-tenancy.md`, `app-filament.md`, `resources-public-lang.md`, `tests-feature-2.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - reçoit de L01, déjà renommés, 2 fichiers, qu'il garde ensuite tels quels : `FacturesAEncaisserDeLaSociete.php`, `tableau-de-bord.blade.php` ;
+  - adapte 2 fichiers : règles nouvelles (2 : `ChosesAFaireDeLaSociete.php`, `TableauDeBord.php`) ; écrans refaits comme la maquette (1 : `TableauDeBord.php`) ;
+  - tests : 3 fichiers de tests existants (3 gardés avec toutes leurs assertions), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute les écrans 082, 086, 087, qu'aucune ligne de `cahier/8` ne cite, les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** :
   - 075 « Bonjour » (`{"v":"acc"}`), vu par `jmorel`, `srenaud`, `drak`, `nlebrun`, `shaddad`, `lfontaine`, `hperrin`, `tgirard`, `jmasson`, `cferrand`, `lferrand`, `mjoseph`, chacun selon ses droits ;
   - 086 « Ventes » (`{"v":"ventes"}`) et 087 « Achats et dépenses » (`{"v":"achats"}`), vus par `jmorel`, `srenaud`, `drak` ;
@@ -1341,6 +1546,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **But** : l'étape 5 côté société : les écritures générées depuis chaque document, les journaux par établissement, le plan de comptes de la société et son export comptable (FEC), produit et téléchargé par le propriétaire ou l'expert-comptable déclaré (S76).
 - **Dépend de** : L26, L34, L35.
 - **Entrée** : les écritures, le plan de comptes et les exports de la société, que `cahier/2` ne décrit pas encore : leurs tables, ou la décision qu'ils se calculent depuis les documents.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L37) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : l'export comptable dans 108 « Télécharger les documents ».
 - **Ce que le lot écrit** :
   - les journaux des ventes, des achats, de la caisse et de la banque, par établissement ;
@@ -1367,6 +1573,12 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **But** : relier chaque société à la plateforme agréée et donner son adresse de réception à chaque établissement.
 - **Dépend de** : L11, L08.
 - **Entrée** : `cahier/2`, partie 9 (`connexions_pdp`, `adresses_reception_pdp`), validée.
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-tenancy.md`, `app-http-console-et-autres.md`, `database.md`, `tests-feature-2.md`, `tests-unit-et-appuis.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - reçoit de L01, déjà renommés, 2 fichiers, qu'il garde ensuite tels quels : `PdpGatewayInterface.php`, `FakePdpGateway.php` ;
+  - adapte 1 fichier : tables changées comme `cahier/2` (1 : `2026_10_02_100018_create_mandats_pdp_table.php`) ; renommages (1 : `2026_10_02_100018_create_mandats_pdp_table.php`) ;
+  - remplace `CreerMandatPdpAction.php` par `ConnecterSuperPdpAction.php`, `RevokerMandatPdpAction.php` par `DeconnecterSuperPdpAction.php`, `StatutMandatPdp.php` par `StatutConnexionPdp.php`, `MandatPdp.php` par `ConnexionPdp.php`, `ResultatMandatPdp.php` par `ResultatConnexionPdp.php`, `MandatPdpFactory.php` par `ConnexionPdpFactory.php` ;
+  - tests : 2 fichiers de tests existants (1 gardé avec toutes ses assertions, 1 adapté comme le dit sa ligne, jamais affaibli), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute la table nouvelle `adresses_reception_pdp`, les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** : la connexion à la plateforme agréée, geste réservé au propriétaire ; l'adresse de réception de chaque établissement ; la case « suivre la plateforme agréée ».
 - **Ce que le lot écrit** :
   - OAuth 2.1 par code d'autorisation : `https://api.superpdp.tech/oauth2/authorize` et `/oauth2/token`, retour sur `/superpdp/retour` ; réglages `SUPERPDP_URL`, `SUPERPDP_CLIENT_ID`, `SUPERPDP_CLIENT_SECRET`, `SUPERPDP_REDIRECT_URI` ;
@@ -1387,6 +1599,12 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **But** : émettre factures et avoirs par la plateforme, en Factur-X, et suivre chaque dépôt.
 - **Dépend de** : L38, L23.
 - **Entrée** : `cahier/2`, partie 9 (`transmissions_pdp`, `evenements_transmission_pdp`), validée.
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-facturation.md`, `app-http-console-et-autres.md`, `database.md`, `tests-browser.md`, `tests-feature-2.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - garde tels quels 3 fichiers : `ResultatSoumissionPdp.php`, `StatutTransmissionPdp.php`, `2026_10_03_100006_create_evenements_transmission_pdp_table.php` ;
+  - reçoit de L01, déjà renommés, 7 fichiers, qu'il garde ensuite tels quels : `RelancerTransmissionsPdp.php`, `RelancerLaTransmissionAction.php`, `SubmitFactureToPdpJob.php`, `DeclencherTransmissionPdpApresEmissionFacture.php`, `TransmissionNonAboutie.php` et 2 autres ;
+  - adapte 1 fichier : tables changées comme `cahier/2` (1 : `2026_10_03_100005_create_transmissions_pdp_table.php`) ;
+  - tests : 2 fichiers de tests existants (2 gardés avec toutes leurs assertions), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** : l'état de transmission sur la fiche de chaque facture et de chaque avoir (déposé, accusé de réception, rejeté, non transmis : incident technique) ; le bouton qui transmet les factures émises avant la connexion.
 - **Règles appliquées** : `facture-electronique.md`, « Les factures aux clients publics », « Le crédit d'avoir compte dans le montant déjà payé », « Une vente à 0 % se transmet avec la catégorie de son motif », « Le code de date d'exigibilité de la TVA », « Une facture rejetée est redéposée », « Une transmission interrompue par une panne » ; `prix-et-tva.md`, « PU HT enregistré » (celui de la facture électronique).
 - **Tests** :
@@ -1406,6 +1624,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **But** : recevoir, attribuer à l'établissement, importer en brouillon d'achat ou en charge à valider.
 - **Dépend de** : L38, L17, L34.
 - **Entrée** : `cahier/2`, partie 9, validée.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L40) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : la liste « À attribuer » de la société ; les factures reçues de chaque établissement ; refuser ou contester.
 - **Règles appliquées** : `facture-electronique.md`, « Attribution d'une facture reçue », « Import d'une facture reçue » ; `achats-et-stock.md`, « Une facture d'achat reçue automatiquement ne se modifie jamais », « Une facture d'achat et un inventaire d'ouverture n'ont qu'une ligne par produit » (deux lignes du même produit d'une facture reçue passent en saisie manuelle) ; feuille de route, étape 2 (une facture de frais devient une charge « à valider » déjà remplie, origine « plateforme agréée », qu'une clé unique (société, identifiant du fournisseur, numéro de pièce) empêche de saisir deux fois) ; S91.
 - **Tests** :
@@ -1425,6 +1644,12 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **But** : déclarer les ventes aux particuliers et les encaissements des services.
 - **Dépend de** : L39, L26.
 - **Entrée** : `cahier/2`, partie 9, validée.
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-facturation.md`, `app-filament.md`, `tests-browser.md`, `tests-feature-2.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - garde tels quels 3 fichiers : `CategorieEReporting.php`, `ApercuEReporting.php`, `EncaissementsDesPrestations.php` ;
+  - reçoit de L01, déjà renommés, 1 fichier, qu'il garde ensuite tels quels : `EReportingDesParticuliers.php` ;
+  - adapte 3 fichiers : écrans refaits comme la maquette (3 : `EReportingResource.php`, `ListEReporting.php`, `ViewEReporting.php`) ;
+  - tests : 2 fichiers de tests existants (2 gardés avec toutes leurs assertions), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** : 012 et 051 « E-reporting » (`{"v":"m","t":"ereporting"}`), vus par `hperrin` et `mjoseph`, avec l'état réel de chaque envoi (déposé, accusé de réception, rejeté) ; l'aperçu de l'e-reporting sur la fiche d'une clôture (L21).
 - **Règles appliquées** : `facture-electronique.md`, « Encaissement des services » et toutes ses sous-puces, « Les ventes aux particuliers sont déclarées par clôture journalière » ; `caisse-et-clotures.md`, « Fiche d'une clôture » ; feuille de route, étape 2 (cadence selon le régime à partir du 1er septembre 2027) ; S144 ; S19.
 - **Calculs** :
@@ -1448,6 +1673,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 
 - **But** : relancer CT1 sur tout ce que L01 à L41 ont construit (étapes 2, 3 et 5 de la feuille de route).
 - **Dépend de** : L41.
+- **Code existant** : aucun fichier de `cahier/8-reprise-du-code-existant/` n'est à la campagne ; elle relance les tests des lots faits, tests existants compris, tels que les décrivent leurs fichiers de `cahier/7-tests-de-piliqi/tests-existants/`.
 - **Ce que la campagne fait** : comme CT1, avec en plus la plateforme agréée remplacée par sa fausse implémentation, les clôtures du mois et de l'exercice, et l'export comptable.
 - **Fait** : CI verte et rapport publié.
 
@@ -1460,6 +1686,7 @@ Selon S52, l'étape 14 se partage : le livre de police, les objets d'occasion et
 - **But** : le livre de police de chaque établissement, ses rachats à des particuliers et à des professionnels, et leur entrée en stock.
 - **Dépend de** : L24, L17, L18.
 - **Entrée** : `cahier/2`, partie 8 et `clotures_caisse_personnelles_rachats` de la partie 6, validées, avec les prix en centimes entiers (S151) et le lien entre rachat et achat de S48.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L42) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** :
   - 021 et 039 « Livre de police » (`{"v":"m","t":"police"}`), vus par `hperrin` et `tgirard` (vendeur autorisé) ;
   - 077 « Stock et occasions · Livre de police » (`{"v":"fin","t":"stock","x":"lp"}`), vu par `jmorel`, `srenaud`, `drak`, `nlebrun`, `shaddad`, `lfontaine`, `hperrin`, `tgirard`, `jmasson`, `cferrand`, `lferrand`, `mjoseph`, chacun selon ses droits : déclaration préalable, ouverture et clôture d'un livre, ancien livre papier, vendeurs autorisés, « Présenter le livre ».
@@ -1496,6 +1723,7 @@ Selon S52, l'étape 14 se partage : le livre de police, les objets d'occasion et
 - **But** : vendre un objet d'occasion sur la marge, objet par objet, à la caisse et sur facture.
 - **Dépend de** : L42, L35.
 - **Entrée** : `cahier/2`, parties 5 (`produits`, leur origine et leur régime de TVA) et 8, validées.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L43) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : la vente sur la marge dans 004, 030, 043 et 067 ; 079 « Stock et occasions · TVA sur marge » (`{"v":"fin","t":"stock","x":"marge"}`), pour la part objet par objet ; la ligne d'inventaire d'ouverture d'un objet d'occasion (S50) dans 020 et 059.
 - **Règles appliquées** : S10 (marge au taux du bien dans le territoire, 5,5 % pour un livre, jamais celui des objets d'art ; prix d'achat facturé sans frais de remise en état ; TVA arrondie une fois par ligne et enregistrée ; aucune TVA sur la facture ; mention « Régime particulier – Biens d'occasion ») ; `cahier/4`, LP2 ; S49, S50, S51 ; S24 (lot hétérogène) ; S88 (tout objet d'occasion vendu sur la marge passe par le livre, même acheté à un commerçant, seul ou en lot).
 - **Calculs** (centimes) :
@@ -1521,6 +1749,7 @@ Selon S52, l'étape 14 se partage : le livre de police, les objets d'occasion et
 - **But** : le registre des objets, le dépôt-vente et la globalisation de la marge.
 - **Dépend de** : L43.
 - **Entrée** : les tables du registre des objets, du dépôt-vente, de la globalisation et de son option, que `cahier/2` ne décrit pas encore, écrites et validées.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L44) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** :
   - 076 « Stock et occasions · Registre des objets » (`{"v":"fin","t":"stock","x":"reg"}`) et 078 « Stock et occasions · Dépôt-vente » (`{"v":"fin","t":"stock","x":"dep"}`), vus par `jmorel`, `srenaud`, `drak`, `nlebrun`, `shaddad`, `lfontaine`, `hperrin`, `tgirard`, `jmasson`, `cferrand`, `lferrand`, `mjoseph`, chacun selon ses droits ;
   - 079 « Stock et occasions · TVA sur marge », pour la globalisation ;
@@ -1542,6 +1771,7 @@ Selon S52, l'étape 14 se partage : le livre de police, les objets d'occasion et
 - **But** : les ventes à distance aux particuliers des autres pays de l'Union au-delà de 10 000 € par année civile, à la TVA du pays de destination, déclarées par le guichet unique OSS (TA, D10 : « Un lot ajouté après l'étape 14 code l'OSS »).
 - **Dépend de** : L44, L21, L35, L41.
 - **Entrée** : les règles de l'OSS (taux de chaque pays, déclaration, paiement, mentions de la facture), cherchées sur les textes en vigueur (Légifrance, BOFiP, impots.gouv.fr) et écrites dans `prix-et-tva.md` et `charges-et-tva.md` ; leurs tables dans `cahier/2`, écrites et validées. Aucune n'existe à ce jour.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L45) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : la déclaration OSS de la société et le choix du pays de destination d'une vente à distance. Aucun n'est dans la maquette.
 - **Ce que le lot écrit** : la levée du refus de L21 au-delà de 1 000 000 de ventes à distance dans l'année, remplacée par la TVA du pays de destination ; la déclaration du guichet unique, d'après les règles écrites en entrée.
 - **Calculs** : ceux des règles écrites en entrée, avec leurs exemples chiffrés dans `regles.json`.
@@ -1559,6 +1789,11 @@ Le cabinet n'entre jamais dans un établissement de son client : il lit les piè
 - **But** : un cabinet s'inscrit comme une société, de type « Cabinet d'expertise comptable », avec son établissement, et se fait vérifier.
 - **Dépend de** : L09, L12.
 - **Entrée** : `cahier/2`, partie 3 (`cabinets`), validée.
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-cabinets.md`, `app-filament.md`, `app-http-console-et-autres.md`, `config-et-outillage.md`, `database.md`, `resources-public-lang.md`, `tests-browser.md`, `tests-feature-1.md`, `tests-feature-2.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - garde tels quels 19 fichiers : `RefuserLInscriptionALOrdre.php`, `RetirerLInscriptionALOrdre.php`, `VerifierLInscriptionALOrdre.php`, `ConstaterLInscriptionALOrdreAction.php`, `RefuserLInscriptionALOrdreAction.php` et 14 autres ;
+  - adapte 3 fichiers : règles nouvelles (1 : `verification-du-cabinet.blade.php`) ; écrans refaits comme la maquette (2 : `IdentiteDuCabinet.php`, `VerificationDuCabinet.php`) ;
+  - tests : 7 fichiers de tests existants (7 gardés avec toutes leurs assertions), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** :
   - 211 « Vérification du cabinet » (`{"v":"c","t":"verif"}`), vu par `claire`, `paul`, `ines`, `sarah`, `marc` ;
   - 212 « Identité du cabinet » (`{"v":"c","t":"id"}`), vu par `claire` ;
@@ -1580,6 +1815,11 @@ Le cabinet n'entre jamais dans un établissement de son client : il lit les piè
 - **But** : les comptes du cabinet, créés par son propriétaire, avec leurs rôles.
 - **Dépend de** : L46.
 - **Entrée** : `cahier/2`, partie 3 (`equipes_dossier`, ancien `clients_confies`, qui porte le rôle de chaque personne sur un dossier), validée.
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-cabinets.md`, `app-filament.md`, `database.md`, `tests-feature-1.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - adapte 5 fichiers : règles nouvelles (1 : `CreerCollaborateurAction.php`) ; écrans refaits comme la maquette (3 : `CollaborateurResource.php`, `FicheDuCollaborateur.php`, `ListCollaborateurs.php`) ; tables changées comme `cahier/2` (1 : `2026_10_02_100025_create_clients_confies_table.php`) ; renommages (1 : `2026_10_02_100025_create_clients_confies_table.php`) ;
+  - remplace `ConfierDesClientsAction.php` par `ComposerLEquipeDuDossierAction.php`, `ClientConfie.php` par `EquipeDossier.php` ;
+  - tests : 2 fichiers de tests existants (1 gardé avec toutes ses assertions, 1 adapté comme le dit sa ligne, jamais affaibli), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** :
   - 210 « Collaborateurs » (`{"v":"c","t":"collab"}`), vu par `claire` ;
   - 219 « Équipe et droits » (`{"v":"team"}`), vu par `claire`, `paul`, `ines`, `sarah`, `marc`.
@@ -1600,6 +1840,13 @@ Le cabinet n'entre jamais dans un établissement de son client : il lit les piè
 - **But** : le cabinet tient un dossier par SIREN, lié ou non à une société PILIQI ; il invite, demande le rattachement, et le lien naît.
 - **Dépend de** : L47.
 - **Entrée** : `cahier/2`, partie 3 (`dossiers_cabinet`, `invitations_cabinet`, `liens_cabinet`), validée, d'après `en-cours/CLIENT-PAS-SUR-PILIQI.md`.
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-cabinets.md`, `app-filament.md`, `app-http-console-et-autres.md`, `database.md`, `resources-public-lang.md`, `tests-browser.md`, `tests-feature-1.md`, `tests-feature-2.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - garde tels quels 24 fichiers : `ExpirerInvitationsDesCabinets.php`, `PurgerInvitationsDesCabinets.php`, `InviterUneEntrepriseAction.php`, `RefuserLInvitationAction.php`, `RefuserLaDemandeDeLienAction.php` et 19 autres ;
+  - reçoit de L01, déjà renommés, 14 fichiers, qu'il garde ensuite tels quels : `AccepterLInvitationAction.php`, `AccepterLaDemandeDeLienAction.php`, `DesignerUnCabinetAction.php`, `LienCabinet.php`, `EnvoiDesLiensDesCabinets.php` et 9 autres ;
+  - adapte 8 fichiers : règles nouvelles (4 : `TableauDeBordDuCabinet.php`, `AccepterLInvitationDuCabinetController.php`, `invitations-et-demandes.blade.php`, `cabinet-comptable.blade.php`) ; écrans refaits comme la maquette (4 : `InvitationsEtDemandes.php`, `TableauDeBordDuCabinet.php`, `CabinetComptable.php`, `RattachementDUnCabinet.php`) ; tables changées comme `cahier/2` (1 : `2026_10_02_100022_create_invitations_cabinet_table.php`) ;
+  - remplace `ClientDuCabinetResource.php` par `DossierResource.php`, `ChargesDuClient.php` par `ChargesDuDossier.php`, `FicheDuClient.php` par `FicheDuDossier.php`, `ListClientsDuCabinet.php` par `ListDossiers.php`, `fiche-du-client.blade.php` par `fiche-du-dossier.blade.php` ;
+  - tests : 8 fichiers de tests existants (7 gardés avec toutes leurs assertions, 1 adapté comme le dit sa ligne, jamais affaibli), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute la table nouvelle `dossiers_cabinet`, les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** :
   - 110 « Bonjour Claire » (`{"v":"home"}`) et 209 « Cabinet Exemple » (`{"v":"c","t":"dash"}`), vus par `claire`, `paul`, `ines`, `sarah`, `marc` ;
   - 213 « Clients » (`{"v":"c","t":"clients"}`), vu par `claire`, `paul`, `ines`, `marc` : « Nouveau client », « Inviter sur PILIQI », « Inviter par SIREN », invitations et demandes ;
@@ -1636,6 +1883,11 @@ Le cabinet n'entre jamais dans un établissement de son client : il lit les piè
 - **But** : ce que le client ouvre à son cabinet, et la lecture de ses pièces dans le dossier.
 - **Dépend de** : L48, L34, L26, L18, L42.
 - **Entrée** : `cahier/2`, parties 3 (`autorisations_cabinet`, `referentiel_autorisations_cabinet`, `partages_dossier`, `referentiel_partages_dossier`, `etablissements_cabinet`) et 4 (`suivis_pieces_cabinet`, `questions_pieces`), validées.
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-cabinets.md`, `app-filament.md`, `database.md`, `tests-feature-1.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - reçoit de L01, déjà renommés, 2 fichiers, qu'il garde ensuite tels quels : `ReglerLesAutorisationsDuCabinetAction.php`, `GardesDesCabinets.php` ;
+  - adapte 5 fichiers : règles nouvelles (1 : `AccesDesCabinets.php`) ; écrans refaits comme la maquette (2 : `TelechargerLesDocuments.php`, `ChargesDuClient.php`) ; tables changées comme `cahier/2` (2 : `2026_10_02_100024_create_autorisations_cabinet_table.php`, `2026_10_02_100026_create_magasins_cabinet_table.php`) ;
+  - tests : 7 fichiers de tests existants (6 gardés avec toutes leurs assertions, 1 adapté comme le dit sa ligne, jamais affaibli), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute les tables nouvelles `referentiel_autorisations_cabinet`, `partages_dossier`, `referentiel_partages_dossier`, `suivis_pieces_cabinet`, `questions_pieces`, les écrans 145, 151, 159, 165, 173, 179, 187, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, qu'aucune ligne de `cahier/8` ne cite, les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** :
   - les cases du lien dans 103 et 099 ;
   - « Ventes et achats » d'un dossier lié : 145, 159, 173, 187 (`{"v":"dos","t":"vach"}`), avec Journaux, Mois par mois, Suivi des pièces ;
@@ -1672,6 +1924,14 @@ Le cabinet n'entre jamais dans un établissement de son client : il lit les piè
 - **But** : la société dont l'expert-comptable n'a pas encore d'espace le déclare et lui crée ses comptes.
 - **Dépend de** : L49.
 - **Entrée** : `cahier/2`, partie 3 (`comptes_expert_comptable`), validée.
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-cabinets.md`, `app-domain-caisse-charges-tableau.md`, `app-domain-facturation.md`, `app-domain-tenancy.md`, `app-filament.md`, `app-http-console-et-autres.md`, `database.md`, `resources-public-lang.md`, `tests-browser.md`, `tests-feature-1.md`, `tests-feature-2.md`, `tests-unit-et-appuis.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - garde tels quels 17 fichiers : `RattacherLesExpertsComptables.php`, `AjouterUnExpertComptableAction.php`, `ChoisirLeMotDePasseDeLExpertComptableAction.php`, `CorrigerLAdresseDeLExpertComptableAction.php`, `InviterSonCabinetACreerSonEspaceAction.php` et 12 autres ;
+  - reçoit de L01, déjà renommés, 9 fichiers, qu'il garde ensuite tels quels : `RattacherUneDeclarationAction.php`, `LienDuMotDePasseDeLExpertComptableMail.php`, `ExpertsComptablesDeclares.php`, `2026_10_02_100027_create_comptes_expert_comptable_table.php`, `lien-expert-comptable-invalide.blade.php` et 4 autres ;
+  - adapte 23 fichiers : règles nouvelles (2 : `DeclarerSonExpertComptableAction.php`, `MenerUnCompteSansMagasin.php`) ; renvois aux fichiers retirés ou remplacés (21 : `CorrigerUneChargeAction.php`, `DeposerUneChargeAction.php`, `RenvoyerUneChargeAction.php`, `SaisirUneChargeAction.php` et 17 autres) ;
+  - remplace `ChargesDeLaSociete.php` par `Charges.php` ;
+  - retire 4 fichiers, ce que `cabinets.md` condamne (« Le cabinet hors des établissements de son client » : l'expert-comptable déclaré passe à l'espace de la société) : `AucunMagasin.php`, `TableauDeBordDeLaSociete.php`, `aucun-magasin.blade.php`, `tableau-de-bord-de-la-societe.blade.php` ;
+  - tests : 19 fichiers de tests existants (4 gardés avec toutes leurs assertions, 15 adaptés comme le dit leur ligne, jamais affaiblis), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** : la déclaration dans 103 ; la page « Ventes et achats » de l'espace de la société, en lecture seule (S77) ; les pages Charges et TVA pour ses comptes ; le lien de 7 jours où la personne choisit son mot de passe.
 - **Règles appliquées** : `cabinets.md`, « L'expert-comptable déclaré par une société », « Une société dont l'expert-comptable n'a pas encore d'espace », « Seul le propriétaire de la société déclare », « Le SIREN déclaré doit exister », « Le SIREN d'un cabinet déjà vérifié », « Déclarer remplace », « Pour chaque personne », « Ce compte n'a jamais son identifiant pour mot de passe », « PILIQI envoie à cette adresse un lien valable 7 jours », « Tant que la déclaration attend son cabinet », « La déclaration naît », « Le jour où un cabinet de ce SIREN est inscrit », « L'expert-comptable entre désormais », « Jusque-là, le cabinet n'apprend rien », « La déclaration prend fin aussi » ; `comptes-et-equipe.md`, « Expert-comptable de la société » ; protocole, point 2 (quatrième exception, et aucune unicité du SIREN déclaré hors de la société).
 - **Tests** :
@@ -1690,6 +1950,11 @@ Le cabinet n'entre jamais dans un établissement de son client : il lit les piè
 - **But** : qui lit quel journal d'audit, côté cabinet.
 - **Dépend de** : L49.
 - **Entrée** : `cahier/2`, parties 2 (`journal_audit`, `traces_audit`) et 12 (`telechargements_documents`), validées, pour le cabinet et ses dossiers.
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-cabinets.md`, `app-filament.md`, `tests-feature-2.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - reçoit de L01, déjà renommés, 1 fichier, qu'il garde ensuite tels quels : `IdentiteDansLeJournal.php` ;
+  - adapte 3 fichiers : écrans refaits comme la maquette (3 : `JournalAuditDuCabinetResource.php`, `ListEntreesDuJournal.php`, `VoirEntreeDuJournal.php`) ;
+  - tests : 1 fichier de tests existant (1 gardé avec toutes ses assertions), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** :
   - 215 « Journal d'audit » du cabinet entier (`{"v":"c","t":"audit"}`), vu par `claire` ;
   - 221 « Journal d'audit » des dossiers (`{"v":"audit"}`), vu par `claire`, `paul`, `ines`.
@@ -1708,6 +1973,7 @@ Le cabinet n'entre jamais dans un établissement de son client : il lit les piè
 - **But** : les échanges entre le cabinet et son client, et la vue « Mon cabinet » de la société.
 - **Dépend de** : L49.
 - **Entrée** : `cahier/2`, partie 14 (`questions_dossier`, `demandes_documents`, `fils_messages`, `messages`), validée.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L52) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** :
   - 218 « Messagerie » (`{"v":"msgs"}`), vu par `claire`, `paul`, `ines`, `sarah`, `marc` ;
   - « Échanges » de chaque dossier : 122, 134, 141, 155, 169, 183, 196 (`{"v":"dos","t":"echanges"}`), vus par `claire`, `paul`, `ines`, `sarah`, `marc` ;
@@ -1742,6 +2008,9 @@ Ce qui vaut pour chaque lot de cette partie :
 
 - **But** : le portefeuille des dossiers, la fiche en sept onglets, l'assistant de création, les exercices.
 - **Dépend de** : L48, L51.
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-filament.md`, `resources-public-lang.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - adapte 2 fichiers : écrans refaits comme la maquette (2 : `FicheDuClient.php`, `fiche-du-client.blade.php`) ;
+  - ajoute les écrans 123, 135, 142, 156, 170, 184, qu'aucune ligne de `cahier/8` ne cite, les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** : « Synthèse » 111, 123, 135, 142, 156, 170, 184 (`{"v":"dos","t":"syn"}`) ; « Fiche » 112, 124, 136, 143, 157, 171, 185 (`{"v":"dos","t":"fiche"}`).
 - **Exigences** : `cahier/1` § 5, EF-M01-01 à EF-M01-18, RG-M01-01 à RG-M01-06 ; E-M01-01 à E-M01-03.
 - **Recette** : R21, pour les paramètres fiscaux datés du dossier repris (le calcul de la déclaration se rejoue en L60).
@@ -1752,6 +2021,7 @@ Ce qui vaut pour chaque lot de cette partie :
 
 - **But** : le plan de comptes du dossier, les fiches de tiers, la grille des journaux et des périodes.
 - **Dépend de** : L53.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L54) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : « Comptes » 117, 129, 149, 163, 177, 191 (`{"v":"dos","t":"comptes"}`).
 - **Exigences** : `cahier/1` § 6, EF-M02-01 à EF-M02-11, RG-M02-01 à RG-M02-04 ; E-M02-01 à E-M02-03.
 - **Recette** : R22 et R23, scénarios de M02 (`cahier/1` § 6), se jouent en L55, dès que la saisie existe.
@@ -1761,6 +2031,7 @@ Ce qui vaut pour chaque lot de cette partie :
 
 - **But** : la saisie au kilomètre, la saisie guidée, les modèles et abonnements, l'import.
 - **Dépend de** : L54.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L55) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : « Écritures » 116, 128, 148, 162, 176, 190 (`{"v":"dos","t":"ecr"}`).
 - **Exigences** : `cahier/1` § 8, EF-M04-01 à EF-M04-13, RG-M04-01 à RG-M04-07 ; E-M04-01 à E-M04-04.
 - **Recette** : R08 (3 factures de 312 000, 18 650 et 300 000 HT à 20 % : débit = crédit = 756 780) ; R22 et R23, scénarios de M02 joués ici : R22 (facture du 15/09/2027 saisie le 01/12/2027, septembre clôturé : écriture au 01/10/2027, date de survenance 15/09/2027) ; R23 (écriture validée : modification refusée, contre-passation proposée et liée).
@@ -1771,6 +2042,7 @@ Ce qui vaut pour chaque lot de cette partie :
 
 - **But** : la file des pièces à traiter, leur proposition d'écriture, les pièces manquantes ; les pièces de PILIQI d'un client lié arrivent d'elles-mêmes.
 - **Dépend de** : L55, L49.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L56) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : « Pièces » 113, 125, 144, 158, 172, 186 (`{"v":"dos","t":"pieces"}`).
 - **Exigences** : `cahier/1` § 7, EF-M03-01 à EF-M03-11, RG-M03-01 à RG-M03-04 ; E-M03-01 à E-M03-03.
 - **Règles** : S45 (pour les ventes d'un établissement PILIQI, la CA3 reprend la répartition des encaissements de l'e-reporting ; le lettrage ne sert qu'aux ventes faites hors de PILIQI) ; S90 (le cabinet peut recevoir, pour ses dossiers non liés, les factures d'autres plateformes agréées) ; S113, S114.
@@ -1781,6 +2053,7 @@ Ce qui vaut pour chaque lot de cette partie :
 
 - **But** : le flux bancaire, les règles d'affectation, le rapprochement.
 - **Dépend de** : L56.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L57) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : « Banque » 115, 127, 147, 161, 175, 189 (`{"v":"dos","t":"banque"}`) ; 092 « Banque » de la société (`{"v":"mc","t":"banque"}`), vu par `jmorel`, `srenaud`, `nlebrun`, `shaddad`, `lfontaine`, `jmasson`, `cferrand`, où la société dépose une pièce sur la ligne demandée.
 - **Exigences** : `cahier/1` § 9, EF-M05-01 à EF-M05-11, RG-M05-01 à RG-M05-04 ; E-M05-01 à E-M05-03 ; formats CFONB, CAMT et OFX (`cahier/1` § 30).
 - **Recette** : R10 (512, novembre 2027, ouverture 4 138 020 au débit : débits 1 653 000, crédits 4 186 940, solde 1 604 080 au débit) ; R11 (relevé 1 190 030, remise de 348 000 non créditée, prélèvements de 64 250 et 1 800 non comptabilisés : 1 538 030 des deux côtés, écart 0) ; R27, scénario de M18 joué ici avec l'écran Banque de la société (pièce du virement de 45 000 déposée par la société sur la ligne : demande passée à « reçu »).
@@ -1790,6 +2063,7 @@ Ce qui vaut pour chaque lot de cette partie :
 
 - **But** : lettrer les comptes de tiers, à la main et automatiquement, et la balance âgée.
 - **Dépend de** : L57.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L58) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : dans « Comptes » (L54) ; la balance âgée.
 - **Exigences** : `cahier/1` § 10, EF-M06-01 à EF-M06-10, RG-M06-01 à RG-M06-03 ; E-M06-01 à E-M06-03.
 - **Recette** : R12 (client C0108, 3 factures, 3 règlements dont un acompte : lettres A et B soldées, c partiel, solde 328 000 au débit) ; R13 (5 clients au 30/11/2027 : total 2 196 200, plus de 90 jours 298 000).
@@ -1799,6 +2073,7 @@ Ce qui vaut pour chaque lot de cette partie :
 
 - **But** : consultation de compte, journal, centralisateur, grand livre, balance, recherche d'écritures.
 - **Dépend de** : L58.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L59) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : dans « Comptes » et « Écritures ».
 - **Exigences** : `cahier/1` § 11, EF-M07-01 à EF-M07-08, RG-M07-01 à RG-M07-03 ; E-M07-01 à E-M07-03 ; exports PDF et XLSX (S112).
 - **Recette** : R01 (balance 2026 à six colonnes : ouverture 24 460 000, mouvements 342 333 000, clôture 109 592 000, débit égal au crédit dans chaque paire) ; R02 (bénéfice 2026 de 9 815 000) ; R10, rejoué sur le grand livre du 512 (L57).
@@ -1808,6 +2083,7 @@ Ce qui vaut pour chaque lot de cette partie :
 
 - **But** : la déclaration de TVA du dossier, son accord par le propriétaire du client, sa télétransmission, l'IS et l'échéancier fiscal.
 - **Dépend de** : L59, L35, L41.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L60) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : « TVA » 118, 130, 150, 164, 178, 192 (`{"v":"dos","t":"tva"}`) ; 094 « Déclarations » de la société (`{"v":"mc","t":"decl"}`), vu par `jmorel`, `srenaud`, `nlebrun`, `shaddad`, `lfontaine`, `jmasson`, `cferrand` ; 217 « Échéancier » (`{"v":"ech"}`), vu par `claire`, `paul`, `ines`, `sarah`, `marc`.
 - **Exigences** : `cahier/1` § 12, EF-M08-01 à EF-M08-21 (dont la marge EF-M08-15, la TVA estimée, les droits à déduction, OSS, DOM, recharges et dépôt-vente), RG-M08-01 à RG-M08-04 (RG-M08-01 : montants déclarés arrondis à l'euro, écart sur un compte paramétrable) ; E-M08-01 et E-M08-03 ; E-M08-02 (acomptes et solde d'IS) se code en L66, une fois le résultat fiscal calculé.
 - **Règles** : S80 (le propriétaire seul donne l'accord sur la CA3 préparée par le cabinet, ou pose une question ; le cabinet télétransmet dès l'accord ; une société sans cabinet lié ne prépare pas sa CA3 dans PILIQI) ; S98, S99, S100 ; S15, S16 ; Q5.
@@ -1819,6 +2095,7 @@ Ce qui vaut pour chaque lot de cette partie :
 
 - **But** : le fichier des immobilisations, les plans d'amortissement, les dotations.
 - **Dépend de** : L59.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L61) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : le fichier, la fiche et la génération des dotations (E-M09-01 à E-M09-03).
 - **Exigences** : `cahier/1` § 13, EF-M09-01 à EF-M09-12, RG-M09-01 à RG-M09-04.
 - **Recette** : R14 (1 850 000 HT, mise en service le 01/04/2026, linéaire sur 7 ans : 2026 198 214 ; 2027 264 286 ; VNC au 31/12/2027 1 387 500 ; dernière annuité en 2033 66 070) ; R15 (dotations 2027 : 264 286 + 100 000 + 640 000 + 73 333 = 1 077 619).
@@ -1828,6 +2105,7 @@ Ce qui vaut pour chaque lot de cette partie :
 
 - **But** : charges et produits à rattacher, provisions, extournes.
 - **Dépend de** : L61.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L62) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : dans « Écritures » et « Contrôles ».
 - **Exigences** : `cahier/1` § 14, EF-M10-01 à EF-M10-09, RG-M10-01 à RG-M10-03.
 - **Recette** : R16 (au 31/12/2027 : 418 débit 648 000, 486 débit 360 000, 487 crédit 200 000, extournes au 01/01/2028) ; R17 (créance de 298 000 TTC, risque 50 % : reclassement en 416 de 298 000, base HT 248 333, dotation 124 167).
@@ -1837,6 +2115,7 @@ Ce qui vaut pour chaque lot de cette partie :
 
 - **But** : le tableau de bord du dossier, les feuilles maîtresses, la revue analytique, la supervision, la file « À traiter ».
 - **Dépend de** : L62.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L63) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : « Contrôles » 119, 131, 139, 152, 166, 180, 193 (`{"v":"dos","t":"ctrl"}`) ; 216 « À traiter » (`{"v":"queue"}`), vu par `claire`, `paul`, `ines`.
 - **Exigences** : `cahier/1` § 15, EF-M11-01 à EF-M11-13, RG-M11-01 à RG-M11-03 ; E-M11-01 à E-M11-04.
 - **Recette** : R19 (601000 : 28 600 000 en 2026 contre 25 100 000 en 2025, +13,9 %, au-dessus du seuil de 10 % : commentaire obligatoire) ; R20 (84 200 000 HT comptabilisés, 83 850 000 déclarés : écart de 350 000 expliqué par la hausse des créances de 420 000 TTC ÷ 1,2).
@@ -1846,6 +2125,7 @@ Ce qui vaut pour chaque lot de cette partie :
 
 - **But** : l'assistant de clôture, les à-nouveaux, l'affectation du résultat.
 - **Dépend de** : L63.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L64) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : l'assistant de clôture (E-M12-01).
 - **Exigences** : `cahier/1` § 16, EF-M12-01 à EF-M12-08, RG-M12-01 à RG-M12-04.
 - **Recette** : R04 (120 crédité de 9 815 000, à-nouveaux 2027 équilibrés à 34 777 000) ; R05 (assemblée du 25/06/2027, dividendes de 4 000 000 : 120 débit 9 815 000, 457 crédit 4 000 000, 110 crédit 5 815 000, 1061 inchangé, déjà à 10 % du capital de 2 000 000) ; R24 (compte 471 à 45 000 : clôture refusée, motif affiché, lien vers l'opération en attente).
@@ -1856,6 +2136,7 @@ Ce qui vaut pour chaque lot de cette partie :
 
 - **But** : générer, contrôler et importer le FEC du dossier.
 - **Dépend de** : L64.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L65) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : dans « Écritures » ou « Contrôles ».
 - **Exigences** : `cahier/1` § 17 (format, 18 champs), EF-M13-01 à EF-M13-07, RG-M13-01 à RG-M13-02.
 - **Recette** : R18 (FEC 2026 : fichier `001234566FEC20261231.txt`, 18 champs, totaux égaux à la balance, aucune anomalie avec l'outil Test Compta Demat).
@@ -1865,6 +2146,7 @@ Ce qui vaut pour chaque lot de cette partie :
 
 - **But** : le résultat fiscal, l'impôt sur les sociétés et ses acomptes, la liasse et les déclarations annuelles, leur télétransmission.
 - **Dépend de** : L65.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L66) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : « Conseil et IS » 120, 132, 153, 167, 181, 194 (`{"v":"dos","t":"conseil"}`), pour l'IS, vus par `claire`, `paul`, `ines`, `sarah` ; la liasse (E-M14-01).
 - **Exigences** : `cahier/1` § 18, EF-M14-01 à EF-M14-10, RG-M14-01 à RG-M14-02 ; E-M08-02 (acomptes et solde d'IS, `cahier/1` § 12).
 - **Calculs** : IS au taux réduit de 15 % jusqu'au plafond de la loi, puis 25 %, d'après les textes en vigueur pour l'exercice.
@@ -1875,6 +2157,7 @@ Ce qui vaut pour chaque lot de cette partie :
 
 - **But** : composer la plaquette et les états financiers, l'attestation, et les publier dans l'espace de la société.
 - **Dépend de** : L66.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L67) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : E-M15-01, E-M15-02 ; la publication dans 091 « Documents » de la société.
 - **Exigences** : `cahier/1` § 19, EF-M15-01 à EF-M15-09, RG-M15-01 à RG-M15-03.
 - **Recette** : R07 (soldes intermédiaires 2026 : valeur ajoutée 49 850 000, 59,2 % ; EBE 14 880 000, 17,7 % ; résultat d'exploitation 12 735 000 ; résultat net 9 815 000, 11,7 % ; CAF 11 960 000). L'attestation de présentation (EF-M15-04) ne se signe qu'après le visa de la révision (RG-M15-02).
@@ -1885,6 +2168,7 @@ Ce qui vaut pour chaque lot de cette partie :
 
 - **But** : l'approbation des comptes et leur dépôt au greffe.
 - **Dépend de** : L67.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L68) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : dans « Conseil et IS » et « Juridique ».
 - **Exigences** : `cahier/1` § 20, EF-M16-01 à EF-M16-05, RG-M16-01 à RG-M16-02.
 - **Marques** : « Attend le choix de l'éditeur : dépôt au guichet unique et au greffe, signature eIDAS (`cahier/1` § 30, S116) ». « Attend l'écran de la maquette : approbation et dépôt ».
@@ -1894,6 +2178,7 @@ Ce qui vaut pour chaque lot de cette partie :
 - **But** : le portefeuille de production, l'échéancier du portefeuille, le temps, les lettres de mission et les honoraires, la veille.
 - **Dépend de** : L68.
 - **Entrée** : `cahier/2`, partie 13 (`lettres_mission`, `missions_dossier`, `vigilances_lcbft`, `temps_passes`, `honoraires_dossier`, `taches_dossier`) ; l'écart 1 de `cahier/2` (factures d'honoraires du cabinet), tranché par TA, partie 5, et `honoraires_a_facturer` (TA, partie 7.3) reportés dans `cahier/2` (3.2).
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L69) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : « Mission » 121, 133, 140, 154, 168, 182, 195 (`{"v":"dos","t":"mission"}`) ; 097 « Mission et honoraires » de la société (`{"v":"mc","t":"mission"}`), vu par `jmorel`, `srenaud`, `nlebrun`, `shaddad`, `lfontaine`, `jmasson`, `cferrand` ; 220 « Veille et mises à jour » (`{"v":"params"}`), vu par `claire`, `paul`, `ines`, `sarah`, `marc` ; le portefeuille de production complète 209.
 - **Exigences** : `cahier/1` § 21, EF-M17-01 à EF-M17-09, RG-M17-01 à RG-M17-02 ; E-M17-01 à E-M17-03 ; la vigilance contre le blanchiment, jamais visible de la société (R29, joué en L70).
 - **Règles** : `cabinets.md`, « L'abonnement d'un cabinet et la facturation des clients » (renvoi à L83) ; S106.
@@ -1904,6 +2189,10 @@ Ce qui vaut pour chaque lot de cette partie :
 
 - **But** : la société lit en lecture seule la production de son cabinet ; ce qui reste à chacun quand le lien s'arrête.
 - **Dépend de** : L69.
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-cabinets.md`, `tests-feature-1.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - reçoit de L01, déjà renommés, 1 fichier, qu'il garde ensuite tels quels : `MettreFinAuLienAction.php` ;
+  - tests : 1 fichier de tests existant (1 gardé avec toutes ses assertions), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute les écrans 093, 098, qu'aucune ligne de `cahier/8` ne cite, les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** : 098 « SAS Atelier Morel », vue miroir (`{"v":"mir"}`), et 093 « Comptabilité » (`{"v":"mc","t":"compta"}`), vus par `jmorel`, `srenaud`, `nlebrun`, `shaddad`, `lfontaine`, `jmasson`, `cferrand`.
 - **Exigences** : `cahier/1` § 22, EF-M18-01 à EF-M18-18, RG-M18-01 à RG-M18-07 ; `cahier/1` § 32 (réversibilité au départ) ; une nouvelle lecture permise, filtrée par le lien, ajoutée à `isolation-et-lectures.md` avant le code (S40).
 - **Règles** : S11 (au départ, export sous 30 jours avec les archives signées ; puis, au choix du client, conservation en lecture seule jusqu'aux délais légaux ou effacement ; PILIQI ne garde que ses propres pièces) ; S40.
@@ -1923,6 +2212,7 @@ Ce qui vaut pour chaque lot de cette partie : les mêmes règles qu'en 3.9 (entr
 
 - **But** : la fiche salarié, les bulletins, la DSN, les entrées et sorties, les écritures de paie, la lecture par la société.
 - **Dépend de** : L70.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L71) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** :
   - 222 « Atelier Morel · Paie et DSN » (`{"v":"dos","t":"paie"}`), vu par `paul`, `ines`, `sarah`, `marc` ;
   - 095 « Paie » de la société (`{"v":"mc","t":"paie"}`), vu par `jmorel` ;
@@ -1938,6 +2228,7 @@ Ce qui vaut pour chaque lot de cette partie : les mêmes règles qu'en 3.9 (entr
 
 - **But** : le dossier juridique, les opérations par étapes jusqu'au Kbis, les registres, l'approbation annuelle.
 - **Dépend de** : L71, L68.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L72) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** :
   - 223 à 228 « Juridique » des dossiers (`{"v":"dos","t":"juridique"}`), vus par `paul`, `ines`, `marc` (227 par `paul`, `ines`) ;
   - 229 « Juridique » du cabinet (`{"v":"jur"}`), vu par `marc` ;
@@ -1951,6 +2242,7 @@ Ce qui vaut pour chaque lot de cette partie : les mêmes règles qu'en 3.9 (entr
 
 - **But** : le prévisionnel, les simulations, le pilotage, les dossiers de financement, d'évaluation, de transmission et de prévention.
 - **Dépend de** : L72.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L73) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : « Conseil et IS » 120, 132, 153, 167, 181, 194 (`{"v":"dos","t":"conseil"}`), pour le conseil, vus par `claire`, `paul`, `ines`, `sarah` ; la publication dans 091 « Documents » de la société.
 - **Exigences** : `cahier/1` § 25, EF-M21-01 à EF-M21-10, RG-M21-01 à RG-M21-03 ; E-M21-01 à E-M21-04.
 - **Recette** : R33 (prévisionnel 2028, trésorerie de 1 840 000 au 01/01/2028 : fin avril −1 100 000, mois en rouge et alerte ; fin juin 2 304 500 ; aucune écriture comptable créée).
@@ -1961,6 +2253,7 @@ Ce qui vaut pour chaque lot de cette partie : les mêmes règles qu'en 3.9 (entr
 
 - **But** : le dossier « foyer fiscal » du dirigeant, à part de la société, les revenus repris de PILIQI, les annexes, la validation par le dirigeant.
 - **Dépend de** : L73, L71.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L74) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : E-M22-01 à E-M22-03 ; dans l'espace de la société, « Ma déclaration de revenus », visible du seul dirigeant concerné (`cahier/1` § 4.4).
 - **Exigences** : `cahier/1` § 26, EF-M22-01 à EF-M22-10, RG-M22-01 à RG-M22-03 ; reprise des déclarations N-1 des dirigeants (`cahier/1` § 32).
 - **Isolation** : le foyer est un dossier du cabinet, à part de celui de la société ; il ne se lit que par le dirigeant concerné et les rôles habilités du cabinet ; les autres associés n'y ont pas accès (RG-M22-01) ; un montant repris garde le lien vers sa source et se corrige à la source (RG-M22-02).
@@ -1972,6 +2265,7 @@ Ce qui vaut pour chaque lot de cette partie : les mêmes règles qu'en 3.9 (entr
 
 - **But** : les attestations particulières, l'assistance au contrôle fiscal et URSSAF, les missions d'assurance, chacune avec sa lettre de mission et son rapport.
 - **Dépend de** : L74.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L75) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : dans « Mission » (L69) ; E-M23-01 à E-M23-03.
 - **Exigences** : `cahier/1` § 27, EF-M23-01 à EF-M23-07, RG-M23-01 à RG-M23-03.
 - **Recette** : R35 (attestation de chiffre d'affaires 2026, exercice clôturé définitivement : 84 200 000 repris des écritures validées, avec la date d'extraction ; une fois signée, l'attestation est figée et publiée dans l'espace de la société).
@@ -1982,6 +2276,7 @@ Ce qui vaut pour chaque lot de cette partie : les mêmes règles qu'en 3.9 (entr
 
 - **But** : le référentiel de chaque dossier (PCG, BNC, SCI, LMNP, associations, agricole) et la consolidation.
 - **Dépend de** : L75.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L76) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : 137 « Dr A. K. · Recettes et dépenses » (`{"v":"dos","t":"banque"}` du dossier en BNC) et 138 « Dr A. K. · Déclaration 2035 » (`{"v":"dos","t":"bnc"}`), vus par `claire`, `paul`, `ines`, `sarah`.
 - **Exigences** : `cahier/1` § 28, EF-M24-01 à EF-M24-06, RG-M24-01 à RG-M24-02.
 - **Règles** : S96 (régime « activité exonérée de TVA », traité comme la franchise en base : aucune TVA affichée ni crédit de TVA ; un dossier en BNC n'a pas de page Charges).
@@ -1994,6 +2289,7 @@ Ce qui vaut pour chaque lot de cette partie : les mêmes règles qu'en 3.9 (entr
 
 - **But** : détecter, préparer et transmettre les déclarations moins courantes de chaque dossier, et les montrer à la société.
 - **Dépend de** : L76.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L77) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** :
   - 083 « Impôts et taxes » (`{"v":"fin","t":"impots"}`), vu par `jmorel`, `srenaud`, `drak` : impôt sur les sociétés (L66), échéances fiscales, coût de la paie et déclarations sociales (L71) ;
   - 085 « Associés et dividendes » (`{"v":"fin","t":"assoc"}`), vu par `jmorel`, `srenaud` : capital et associés (L72), dividendes, déclaration 2035 (L76) ;
@@ -2012,6 +2308,7 @@ La maquette ne montre aucun écran de ces étapes, hors l'inventaire d'ouverture
 - **But** : l'inventaire de comptage, les fiches de comptage et de casse, les catégories, les unités, l'import d'un catalogue et d'un inventaire d'ouverture.
 - **Dépend de** : L19, L77.
 - **Entrée** : les tables du stock avancé (fiches de comptage et de casse, leurs lignes, catégories, unités, imports), que `cahier/2` ne décrit pas encore, écrites et validées.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L78) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : 020 et 059 « Inventaire » (`{"v":"m","t":"inventaire"}`, L19) gagnent le comptage ; les fiches de casse, les catégories, les unités et l'import attendent leur image.
 - **Ce que le lot écrit** :
   - la fiche de comptage et la fiche de casse : documents numérotés de l'établissement, avec un motif, validés par le propriétaire, un responsable de l'établissement ou un compte à qui l'autorisation « ajuster le stock » est cochée ;
@@ -2038,6 +2335,7 @@ La maquette ne montre aucun écran de ces étapes, hors l'inventaire d'ouverture
 - **But** : les pièces jointes isolées par établissement, les contacts des clients et des fournisseurs, les coordonnées bancaires des fournisseurs.
 - **Dépend de** : L78, L13, L14.
 - **Entrée** : les tables des pièces jointes, des contacts et des coordonnées bancaires des fournisseurs, que `cahier/2` ne décrit pas encore, écrites et validées.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L79) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : sur les fiches client (005, 031, 044) et fournisseur (017, 056) ; ils attendent leur image.
 - **Ce que le lot écrit** :
   - une pièce jointe appartient à l'établissement du document ou de la fiche qui la porte ; une pièce jointe d'une fiche fournisseur appartient à la société ;
@@ -2054,6 +2352,9 @@ La maquette ne montre aucun écran de ces étapes, hors l'inventaire d'ouverture
 - **But** : l'export et l'anonymisation des clients, les durées de conservation et leurs effacements, le sort des sociétés jamais validées, la démonstration publique sans traceur, l'analyse d'impact de la vérification par courrier.
 - **Dépend de** : L79.
 - **Entrée** : les tables des demandes d'export et d'anonymisation et de leur suivi, que `cahier/2` ne décrit pas encore, écrites et validées.
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `config-et-outillage.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - garde tels quels 1 fichier : `conservation.php` ;
+  - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** : la demande d'export et d'anonymisation d'un client ; elle attend son image.
 - **Ce que le lot écrit** :
   - l'export des données d'un client de l'établissement, et son anonymisation sur la fiche ; les documents émis gardent leurs mentions, conservés à part comme documents légaux ;
@@ -2072,6 +2373,7 @@ La maquette ne montre aucun écran de ces étapes, hors l'inventaire d'ouverture
 
 - **But** : relancer la campagne sur tout ce que L01 à L80 ont construit, comme le demande l'étape 9.
 - **Dépend de** : L80.
+- **Code existant** : aucun fichier de `cahier/8-reprise-du-code-existant/` n'est à la campagne ; elle relance les tests des lots faits, tests existants compris, tels que les décrivent leurs fichiers de `cahier/7-tests-de-piliqi/tests-existants/`.
 - **Ce que la campagne fait** : comme CT1, avec en plus un cabinet d'expertise comptable vérifié, son propriétaire et deux collaborateurs, lié à deux des sociétés, chacun des collaborateurs avec un dossier ouvert ; un dossier d'un client qui n'est pas sur PILIQI ; l'isolation entre deux cabinets, entre deux dossiers d'un même cabinet et entre deux collaborateurs ; les effacements de L80 à leur échéance.
 - **Marques** : « À revoir après une étude : équipe et rôles du cabinet (Q2) ; client pas sur PILIQI (en cours) ».
 - **Fait** : CI verte et rapport publié.
@@ -2081,6 +2383,7 @@ La maquette ne montre aucun écran de ces étapes, hors l'inventaire d'ouverture
 - **But** : l'API publique, ses jetons, ses ressources, ses limites de débit, sa pagination, et les webhooks.
 - **Dépend de** : CT3.
 - **Entrée** : l'accord de l'éditeur sur l'API publique REST, ses webhooks et OAuth 2.0 (`outillage.md`, « chaque service extérieur du cahier ») ; les tables de l'API (jetons, abonnements aux webhooks, envois), que `cahier/2` ne décrit pas encore, écrites et validées.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L81) ; le lot écrit tout ce qu'il décrit.
 - **Ce que le lot écrit** :
   - les jetons, chacun lié à une seule société ou à un seul établissement et à des autorisations cochées ; un jeton ne lit et n'écrit que dans sa portée ;
   - les ressources de la version 1, chaque écriture par la même action que l'écran, avec sa validation, son jeton de demande et sa relecture des fiches ;
@@ -2097,6 +2400,7 @@ La maquette ne montre aucun écran de ces étapes, hors l'inventaire d'ouverture
 - **But** : la couche des intégrations, branchée sur les événements de PILIQI : paiement en ligne, outils comptables, outils du client.
 - **Dépend de** : L81.
 - **Entrée** : l'accord de l'éditeur sur chaque service (`outillage.md`) ; la règle qui dit au nom de qui s'enregistre un paiement reçu en ligne, tranchée dans la maquette avant le lot (aucune règle ne le dit aujourd'hui, et la base refuse tout encaissement au nom du propriétaire hors des établissements où il a coché « Je vends moi-même ici »).
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L82) ; le lot écrit tout ce qu'il décrit.
 - **Ce que le lot écrit** : une interface par service, sa fausse implémentation, son journal des échanges ; chaque paiement reçu passe par l'action de paiement de L22, avec son jeton, dans la caisse sécurisée.
 - **Règles appliquées** : `paiements-et-avoirs.md` ; `caisse-et-clotures.md` ; S116.
 - **Tests** : un événement rejoué sans doublon ; un paiement en ligne d'un établissement jamais imputé dans un autre ; une notification du prestataire dont la signature est fausse, refusée ; concurrence entre un paiement en ligne et un paiement au comptoir sur la même facture.
@@ -2109,6 +2413,7 @@ La maquette ne montre aucun écran de ces étapes, hors l'inventaire d'ouverture
 - **But** : les abonnements de chaque société pour ses établissements, leurs plans et limites, la facturation des sociétés par l'éditeur, l'abonnement d'un cabinet et la facturation des clients qu'il invite.
 - **Dépend de** : L82.
 - **Entrée** : les plans, leurs limites, leurs fonctionnalités et leurs prix, décidés par l'éditeur ; l'abonnement d'un cabinet et la facturation des clients qu'il invite ou qui le rejoignent par la déclaration de leur expert-comptable, décidés à cette étape (`cabinets.md`, « L'abonnement d'un cabinet ») ; les tables des plans, des abonnements et des factures de l'éditeur, que `cahier/2` ne décrit pas encore, écrites et validées.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L83) ; le lot écrit tout ce qu'il décrit.
 - **Ce que le lot écrit** : les plans, les abonnements, leurs périodes, la suspension, la résiliation et la réactivation au niveau de la société ; l'abonnement d'un établissement s'arrête à sa fermeture et reprend à sa réouverture, d'après ses périodes d'activité (L11) ; une société non validée n'est jamais facturée ; toute société naît avec au moins un établissement, et l'établissement d'un cabinet compte comme celui de toute société (TA, parties 4 et 5) ; les factures de l'éditeur suivent les mêmes lois que celles des sociétés, facture électronique comprise.
 - **Règles appliquées** : `societe-et-etablissements.md`, « Une société sans établissement ne vend rien et n'est jamais facturée », que TA, partie 4, rend sans objet ; `cabinets.md` ; feuille de route, étape 12.
 - **Calculs** : le prix d'une période partielle suit la règle des plans, écrite dans la maquette avant le lot ; un établissement fermé toute la période n'est pas facturé.
@@ -2122,6 +2427,7 @@ La maquette ne montre aucun écran de ces étapes, hors l'inventaire d'ouverture
 - **But** : les écrans de l'éditeur, qui reprennent ses commandes `editeur:*`, et ses statistiques.
 - **Dépend de** : L83.
 - **Entrée** : la lecture de l'éditeur dans les données d'un établissement, explicite et auditée, ajoutée à `isolation-et-lectures.md` avant le code ; les tables des comptes et des opérations de l'éditeur, que `cahier/2` ne décrit pas encore, écrites et validées.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L84) ; le lot écrit tout ce qu'il décrit.
 - **Ce que le lot écrit** :
   - les comptes de l'éditeur, distincts de ceux des sociétés, et l'authentification de ses opérateurs (2.6) ;
   - les écrans des sociétés, des établissements, des comptes, des abonnements et de la suspension d'une société ou d'un établissement ;
@@ -2138,6 +2444,7 @@ La maquette ne montre aucun écran de ces étapes, hors l'inventaire d'ouverture
 
 - **But** : relancer la campagne sur tout ce que L01 à L84 ont construit, comme le demande l'étape 13.
 - **Dépend de** : L84.
+- **Code existant** : aucun fichier de `cahier/8-reprise-du-code-existant/` n'est à la campagne ; elle relance les tests des lots faits, tests existants compris, tels que les décrivent leurs fichiers de `cahier/7-tests-de-piliqi/tests-existants/`.
 - **Ce que la campagne fait** : comme CT3, avec en plus l'API, les intégrations par leurs fausses implémentations, les abonnements et les procédures de l'éditeur.
 - **Fait** : CI verte et rapport publié.
 
@@ -2147,6 +2454,7 @@ La maquette ne montre aucun écran de ces étapes, hors l'inventaire d'ouverture
 
 - **But** : passer une seule fois, sur tout le code, l'analyse statique au plus strict, la couverture et les tests de mutation.
 - **Dépend de** : CT4.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L85) ; le lot écrit tout ce qu'il décrit.
 - **Ce que le lot écrit** :
   - Larastan avec ses règles strictes, ses règles de dépréciation et ses options encore inactives ; chaque erreur corrigée à sa cause, jamais par un commentaire de type (protocole, point 7) ;
   - Psalm au niveau 1 sur tout le code, en plus de l'analyse des flux ;
@@ -2160,6 +2468,9 @@ La maquette ne montre aucun écran de ces étapes, hors l'inventaire d'ouverture
 
 - **But** : la matrice complète des tests en navigateur, compte par compte, et la finition des écrans.
 - **Dépend de** : L85.
+- **Code existant** (`cahier/8-reprise-du-code-existant/` : `tests-browser.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
+  - tests : 10 fichiers de tests existants (10 gardés avec toutes leurs assertions), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
+  - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Ce que le lot écrit** :
   - pour chaque compte de `COMPTES.md` et chaque écran d'`ECRANS.md`, chaque action permise réussit et chaque action refusée est absente ou refusée par le serveur, avec une alerte claire ;
   - les gestes d'affichage comptés à zéro requête ;
@@ -2175,6 +2486,7 @@ La maquette ne montre aucun écran de ces étapes, hors l'inventaire d'ouverture
 
 - **But** : tout ce que la mise en ligne demande, hors le déploiement lui-même.
 - **Dépend de** : L86.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L87) ; le lot écrit tout ce qu'il décrit.
 - **Ce que le lot écrit** :
   - PostgreSQL avec deux rôles : le propriétaire des tables, qui lance les migrations, et le compte de l'application, privé de UPDATE, DELETE et TRUNCATE sur les tables en ajout seul, sans TEMPORARY sur la base ni CREATE sur le schéma public, chaque fonction de garde avec son `search_path` fixé ; une tâche de la CI migre avec le propriétaire puis lance, sous le compte de l'application, les tests du groupe `protections` ;
   - le fuseau par défaut de la base à UTC, posé par les migrations et contrôlé par `caisse:diagnostiquer` ;
@@ -2197,6 +2509,7 @@ La maquette ne montre aucun écran de ces étapes, hors l'inventaire d'ouverture
 
 - **But** : la campagne finale sur une machine dédiée, au volume complet.
 - **Dépend de** : L87.
+- **Code existant** : aucun fichier de `cahier/8-reprise-du-code-existant/` n'est à la campagne ; elle relance les tests des lots faits, tests existants compris, tels que les décrivent leurs fichiers de `cahier/7-tests-de-piliqi/tests-existants/`.
 - **Ce que la campagne fait** : comme CT4, au volume de `cahier/1` § 31 (1 000 dossiers par cabinet, un million de lignes par exercice et par dossier, ENF-07), avec les temps de réponse d'ENF-03 à ENF-06 et d'ENF-24 mesurés, et les protections sous le compte de l'application.
 - **Marques** : « Attend le choix de l'éditeur : machine dédiée au volume complet (service payant, `outillage.md`) ».
 - **Fait** : CI verte et rapport publié.
@@ -2205,6 +2518,7 @@ La maquette ne montre aucun écran de ces étapes, hors l'inventaire d'ouverture
 
 - **But** : déployer PILIQI et mettre en ligne la démonstration publique.
 - **Dépend de** : CT5.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L88) ; le lot écrit tout ce qu'il décrit.
 - **Ce que le lot écrit** :
   - le déploiement, avec les caches de configuration et de routes refaits sur chaque serveur ;
   - la démonstration publique, construite depuis la version de la maquette que réalise entièrement le code mis en production ; cette version (le champ `version` du fichier des cas de référence) s'écrit dans ce plan, à cette ligne, au moment de la mise en ligne, et la démonstration se remplace à chaque mise en production ;
@@ -2219,7 +2533,7 @@ La maquette ne montre aucun écran de ces étapes, hors l'inventaire d'ouverture
 
 ## 4. Tableaux de couverture
 
-Ces tableaux se relisent à chaque changement de la maquette, du cahier ou des règles. Les tableaux 4.3 et 4.4 se tirent du texte des lots de la partie 3.
+Ces tableaux se relisent à chaque changement de la maquette, du cahier ou des règles. Les tableaux 4.3 et 4.4 se tirent du texte des lots de la partie 3 ; le tableau 4.6, de `cahier/8-reprise-du-code-existant/`.
 
 ### 4.1 Étapes de la feuille de route
 
@@ -2528,8 +2842,8 @@ Le protocole et `ecrans.md` valent pour chaque lot (1.3) ; le tableau donne les 
 | `isolation-et-lectures.md` | L03, L06, L09, L10, L14, L24, L25, L28, L29, L34, L35, L36, L38, L46, L49, L70, L84 |
 | `comptes-et-equipe.md` | L04, L07, L08, L09, L12, L21, L22, L24, L26, L27, L31, L34, L38, L47, L50, L71, L84 |
 | `societe-et-etablissements.md` | L03, L09, L10, L11, L46, L83, L84 |
-| `cabinets.md` | L46, L47, L48, L49, L50, L51, L69, L83, L84 |
-| `demonstration.md` | L01, L80, L88 |
+| `cabinets.md` | L04, L11, L29, L46, L47, L48, L49, L50, L51, L69, L83, L84 |
+| `demonstration.md` | L01, L08, L80, L88 |
 | `catalogue.md` | L13, L14, L15, L17, L24, L27, L30, L78, L79, L81 |
 | `documents-de-vente.md` | L21, L22, L23, L25, L31, L32, L81 |
 | `prix-et-tva.md` | L15, L16, L17, L18, L19, L21, L23, L24, L30, L31, L32, L33, L39, L45 |
@@ -2565,6 +2879,60 @@ Le protocole et `ecrans.md` valent pour chaque lot (1.3) ; le tableau donne les 
   - le reste dans le lot qui tient déjà son domaine : types et inscription (L09), régimes et motifs (L10), activités et territoires (L11), propriétaire qui vend (L07, L12, L20, L21, L22, L24, L29), article fabriqué (L17), débours, exonérations et ventes à distance (L16, L21), titres-restaurant (L22), livre des recettes (L28), prorata (L34, L35), facture électronique (L39, L40, L41), livre de police (L42), cabinet et son établissement (L46 à L50, L69), stock (L78), abonnements (L83), démonstration (L88) ;
   - les règles, `cahier/1`, `cahier/2` et la maquette ne portent pas encore TA : chaque lot touché a leur report en « Entrée », et « Attend l'écran de la maquette » pour les écrans de TA, partie 7.1.
 - **`cahier/2`** : réécrit le 8 décembre 2026, pendant l'écriture de ce plan, après l'acceptation de TA mais sans la porter encore (il garde `type_activite` « à revoir après l'étude des types d'activité ») ; 3.2 donne ses dix-huit parties et leurs lots, ce qu'il ne décrit pas encore (L08, L37, L44, L78 à L84), ce que TA y ajoute, et ses quatre écarts : le premier tranché par TA, les trois autres sans décision, chacun en « Entrée » des lots qu'il touche.
+- **Code existant** (décision de l'éditeur du 08/12/2026) : chaque fichier du dépôt, hors `maquette-et-cahier/`, `.claude/`, les notes et `CLAUDE.md`, a sa ligne dans `cahier/8-reprise-du-code-existant/`, avec son sort et son lot (C17) ; 4.6 en donne les totaux. Seul le semis n'a pas de lot (« — », protocole, point 6) ; la façon de le tenir avec la reprise est l'« Entrée » de L01. Les seuls fichiers retirés hors de l'ancien site de démonstration sont ceux que `cabinets.md` condamne, en L29 et L50 ; un test qui y renvoie reporte ses assertions sur ce qui les remplace, ou les change en refus, dans le même lot : aucune ne se perd. 4.4 compte aussi, pour chaque règle, les lots où la reprise l'applique.
+
+### 4.6 Code existant
+
+Les 2109 fichiers de la liste de référence de `cahier/8-reprise-du-code-existant/` : 586 à garder, 1298 à adapter, 14 à remplacer, 211 à retirer. Un fichier compte dans son lot principal ; la dernière colonne compte aussi les fichiers qu'un lot reçoit d'un autre (renommés par L01, ou qui perdent un renvoi). Un lot absent du tableau n'a aucun code existant.
+
+| Lot | Fichiers | Garder | Adapter | Remplacer | Retirer | Lignes qui citent le lot |
+| --- | --- | --- | --- | --- | --- | --- |
+| L01 | 1268 | 98 | 965 | 0 | 205 | 1491 |
+| L02 | 4 | 2 | 2 | 0 | 0 | 16 |
+| L03 | 20 | 11 | 9 | 0 | 0 | 46 |
+| L04 | 20 | 8 | 12 | 0 | 0 | 66 |
+| L05 | 11 | 4 | 7 | 0 | 0 | 23 |
+| L06 | 44 | 30 | 14 | 0 | 0 | 86 |
+| L07 | 27 | 18 | 9 | 0 | 0 | 47 |
+| L08 | 56 | 45 | 11 | 0 | 0 | 85 |
+| L09 | 78 | 63 | 15 | 0 | 0 | 131 |
+| L10 | 4 | 1 | 3 | 0 | 0 | 11 |
+| L11 | 12 | 1 | 11 | 0 | 0 | 59 |
+| L12 | 21 | 10 | 11 | 0 | 0 | 50 |
+| L13 | 11 | 4 | 7 | 0 | 0 | 39 |
+| L14 | 11 | 0 | 11 | 0 | 0 | 26 |
+| L15 | 5 | 1 | 4 | 0 | 0 | 8 |
+| L16 | 15 | 12 | 3 | 0 | 0 | 29 |
+| L17 | 38 | 16 | 22 | 0 | 0 | 100 |
+| L18 | 15 | 6 | 9 | 0 | 0 | 23 |
+| L19 | 22 | 6 | 16 | 0 | 0 | 36 |
+| L20 | 24 | 15 | 9 | 0 | 0 | 67 |
+| L21 | 70 | 38 | 32 | 0 | 0 | 176 |
+| L22 | 21 | 11 | 10 | 0 | 0 | 41 |
+| L23 | 19 | 9 | 10 | 0 | 0 | 35 |
+| L24 | 14 | 2 | 12 | 0 | 0 | 37 |
+| L25 | 13 | 3 | 10 | 0 | 0 | 48 |
+| L26 | 4 | 3 | 1 | 0 | 0 | 11 |
+| L27 | 5 | 2 | 3 | 0 | 0 | 29 |
+| L28 | 11 | 5 | 6 | 0 | 0 | 29 |
+| L29 | 39 | 21 | 16 | 0 | 2 | 87 |
+| L34 | 28 | 20 | 8 | 0 | 0 | 64 |
+| L35 | 18 | 17 | 1 | 0 | 0 | 28 |
+| L36 | 2 | 0 | 2 | 0 | 0 | 7 |
+| L38 | 9 | 1 | 2 | 6 | 0 | 11 |
+| L39 | 4 | 3 | 1 | 0 | 0 | 13 |
+| L41 | 6 | 3 | 3 | 0 | 0 | 9 |
+| L46 | 26 | 23 | 3 | 0 | 0 | 29 |
+| L47 | 8 | 0 | 6 | 2 | 0 | 9 |
+| L48 | 39 | 25 | 9 | 5 | 0 | 59 |
+| L49 | 5 | 0 | 5 | 0 | 0 | 14 |
+| L50 | 27 | 17 | 5 | 1 | 4 | 73 |
+| L51 | 3 | 0 | 3 | 0 | 0 | 5 |
+| L53 | 0 | 0 | 0 | 0 | 0 | 2 |
+| L70 | 0 | 0 | 0 | 0 | 0 | 2 |
+| L80 | 1 | 1 | 0 | 0 | 0 | 1 |
+| L86 | 2 | 2 | 0 | 0 | 0 | 10 |
+| — | 29 | 29 | 0 | 0 | 0 | 29 |
 
 ## 5. Ce qui attend une étude en cours
 

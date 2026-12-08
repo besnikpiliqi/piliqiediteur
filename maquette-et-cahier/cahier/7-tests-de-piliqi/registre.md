@@ -23,6 +23,11 @@ Colonnes :
 Une ligne qui nomme un fichier de `cahier/7` encore à écrire (un module pas encore conçu) attend ce fichier : le module
 qui l'écrit cite chacune de ses lignes dans les « Règles protégées » d'au moins une de ses entrées.
 
+Les tests du PILIQI existant ont leur état des lieux dans `tests-existants/` (un fichier par fichier de `tests/` ; méthode
+et totaux dans `tests-existants/0-index.md`) : chaque fichier de module reprend, en plus des lignes de ce registre qui le
+nomment, les tests existants qui lui reviennent, et cite dans `tests-existants/` la clé de l'entrée qui porte chacun ;
+le contrôle C18 de `maquette/outils/verifier.py` le vérifie (`0-lire-ce-cahier.md`, « Le contrôle C18 »).
+
 ## `achats-et-stock.md`
 
 | Niv. | Section | Extrait | Cahier des tests | Lots | Sorte |
@@ -760,6 +765,7 @@ qui l'écrit cite chacune de ses lignes dans les « Règles protégées » d'au 
 | 2 | Décisions de l'éditeur › Écrans | Un geste d'écran qui ne change que l'affichage | `tests-generaux.md` ; `module-01-socle.md` ; `module-19-ecrans-communs.md` | L06 ; L86 | écran ou geste |
 | 2 | Décisions de l'éditeur › Écrans | Un geste qui change une préférence retenue en | `module-11-tableaux-de-bord.md` ; `module-19-ecrans-communs.md` | L29 ; L36 ; L86 | écran ou geste |
 | 2 | Décisions de l'éditeur › Écrans | Seuls les gestes qui changent ce que la | `module-11-tableaux-de-bord.md` ; `module-19-ecrans-communs.md` | L29 ; L36 ; L86 | écran ou geste |
+| 2 | Décisions de l'éditeur › Écrans | Afficher un écran ou proposer un geste n'écrit | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L11 ; L86 | écran ou geste |
 | 2 | Décisions de l'éditeur › Écrans | Après chaque enregistrement, l'écran revient à la liste | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L06 ; L86 | écran ou geste |
 | 2 | Décisions de l'éditeur › Écrans | Une liste charge les lignes de sa période, | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L06 ; L86 | écran ou geste |
 | 2 | Décisions de l'éditeur › Écrans | Les quantités de produits s'affichent et se saisissent | `tests-generaux.md` ; `module-01-socle.md` ; `module-19-ecrans-communs.md` | L06 ; L86 | écran ou geste |
@@ -1267,12 +1273,13 @@ qui l'écrit cite chacune de ses lignes dans les « Règles protégées » d'au 
 | 2 | Décisions de l'éditeur › Société et établissements | Premier établissement : | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` | L09 ; L11 | action |
 | 3 | Décisions de l'éditeur › Société et établissements | Sur la page du lien d'inscription, une fois | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` | L09 ; L11 | action |
 | 3 | Décisions de l'éditeur › Société et établissements | Pour une société invitée par un cabinet d'expertise | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` | L09 ; L11 | action |
-| 3 | Décisions de l'éditeur › Société et établissements | Un établissement en diffusion partielle (nom et adresse | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` | L09 ; L11 | action |
+| 3 | Décisions de l'éditeur › Société et établissements | Un établissement en diffusion partielle (adresse exacte cachée | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` | L09 ; L11 | action |
 | 3 | Décisions de l'éditeur › Société et établissements | Un commerçant ambulant, un artisan qui travaille chez | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` | L09 ; L11 | action |
 | 2 | Décisions de l'éditeur › Société et établissements | Création des autres établissements : | `module-01-socle.md` | L11 | action |
 | 3 | Décisions de l'éditeur › Société et établissements | Ils se créent dans l'espace d'administration de la | `module-01-socle.md` | L11 | action |
 | 3 | Décisions de l'éditeur › Société et établissements | Le SIRET, à clé de contrôle valide, actif | `module-01-socle.md` | L11 | action |
 | 3 | Décisions de l'éditeur › Société et établissements | À la création, PILIQI propose la liste des | `module-01-socle.md` | L11 | action |
+| 3 | Décisions de l'éditeur › Société et établissements | La liste des établissements du répertoire ne se | `module-01-socle.md` | L11 | action |
 | 3 | Décisions de l'éditeur › Société et établissements | Aucun établissement ne rejoint une société par la | `module-01-socle.md` | L11 | action |
 | 2 | Décisions de l'éditeur › Société et établissements | Territoires : | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` ; `module-03-parametres-fiscaux.md` ; `module-06-ventes-et-caisse.md` | L02 ; L09 ; L10 ; L11 ; L16 | action |
 | 3 | Décisions de l'éditeur › Société et établissements | Les territoires de la TVA sont la métropole, | `module-01-socle.md` ; `module-03-parametres-fiscaux.md` | L02 ; L10 ; L11 | action |
@@ -1591,7 +1598,7 @@ qui l'écrit cite chacune de ses lignes dans les « Règles protégées » d'au 
 | 1 | Protocole de rigueur (prioritaire sur toutes les autres règles) | 3. Tests : Claude ne lance aucun test | `tests-generaux.md` | L01 ; CT1 | général |
 | 1 | Protocole de rigueur (prioritaire sur toutes les autres règles) | 4. Si un test échoue dans la CI, | `tests-generaux.md` | L01 | général |
 | 1 | Protocole de rigueur (prioritaire sur toutes les autres règles) | 5. Avant chaque commit, lancer `vendor/bin/pint --dirty --format agent`. | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte ; la tâche Pint de la CI refuse un fichier mal formaté |
-| 1 | Protocole de rigueur (prioritaire sur toutes les autres règles) | 6. Semis : arrêté. Aucun lot ne crée | `tests-generaux.md` | L03 ; CT1 | général |
+| 1 | Protocole de rigueur (prioritaire sur toutes les autres règles) | 6. Semis : supprimé (décision de l'éditeur du | `tests-generaux.md` | L03 ; CT1 | général |
 | 1 | Protocole de rigueur (prioritaire sur toutes les autres règles) | 7. Types : jamais de `@var`, `@phpstan-var` ni | `tests-generaux.md` | L01 | général |
 | 1 | Protocole de rigueur (prioritaire sur toutes les autres règles) | 8. Écrans et gestes : pas de maquette, | `tests-generaux.md` ; `module-01-socle.md` ; `module-19-ecrans-communs.md` | L06 ; L86 | écran ou geste |
 | 1 | Protocole de rigueur (prioritaire sur toutes les autres règles) | 9. Modèles des agents (paramètres `model` et `effort` | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (modèles des agents) |

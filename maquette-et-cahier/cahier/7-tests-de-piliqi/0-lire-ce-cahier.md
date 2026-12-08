@@ -33,12 +33,20 @@ code qu'ils protègent. Un test qu'aucune entrée ne décrit ne s'écrit pas : l
 | `module-17-production-comptable-2.md` | module 17 : TVA du dossier, immobilisations, inventaire, révision, clôture, FEC, liasse, plaquette, greffe, gestion du cabinet | quand le module 17 est conçu |
 | `module-18-autres-missions.md` | module 18 : social et paie, juridique, conseil, fiscalité du dirigeant, missions et secteurs particuliers | quand le module 18 est conçu |
 | `module-19-ecrans-communs.md` | module 19 : stock avancé, pièces jointes, données personnelles, API, intégrations, abonnements, administration de l'éditeur, matrice des écrans, démonstration publique | quand le module 19 est conçu |
+| `tests-existants/` | l'état des lieux des tests du PILIQI existant (`tests/`) : un fichier par fichier de `tests/`, au chemin miroir ; pour chaque test, son sort (garder, adapter, remplacer, retirer), son module, sa clé dans ce cahier et toutes ses assertions ; la méthode et les totaux dans `tests-existants/0-index.md` | maintenant (décision de l'éditeur du 08/12/2026), tenu à jour par chaque module |
 
 Chaque module de la maquette (`PLAN-BASE-DANS-LE-NAVIGATEUR.md`, partie 2) écrit son fichier quand il est conçu, dans
 le même envoi que la maquette, `cahier/2` et `cahier/6` : les règles de la base et leurs clés, les gestes, les écrans
 et les calculs du module. Les lots de chaque module sont ceux de sa « Phase de `cahier/5` » ; L35 et L57 vont au
 module 10 (qui les conçoit), L45 au module 7. L85, L87 et les campagnes CT1 à CT5 n'ont pas de module : leurs tests
 sont dans `tests-generaux.md`.
+
+Le code part du PILIQI existant (décision de l'éditeur du 08/12/2026) : chaque fichier de module reprend aussi les tests
+existants qui lui reviennent, ceux que `tests-existants/` range dans son module. Il écrit une entrée qui porte chacune de
+leurs assertions, telle quelle pour un test « garder », réécrite selon ses codes pour un test « adapter » (ou nomme
+l'entrée qui le reprend, pour un test « remplacer »), puis remplace dans `tests-existants/` « à reprendre par le module N »
+par la clé de cette entrée ; un test « retirer » n'a pas d'entrée, sa raison est écrite dans `tests-existants/`. Le
+contrôle C18 le vérifie (ci-dessous).
 
 ## Une entrée
 
@@ -152,3 +160,21 @@ a la sorte « aucun test : <raison> », dite franchement.
 
 Les notes de C16 disent aussi, pour chaque fichier de module pas encore écrit, combien de lignes du registre
 l'attendent.
+
+## Le contrôle C18
+
+`maquette/outils/verifier.py` lance aussi C18 à chaque construction de la maquette. Il relit les tests de `tests/` (les
+méthodes PHPUnit `test…` ou `#[Test]` des classes que `phpunit.xml` lance, chaque `test(` et `it(` de Pest) et échoue
+quand :
+
+1. un fichier de `tests/` n'a pas son état des lieux dans `tests-existants/`, au chemin miroir, avec son titre et son
+   « Sort du fichier », ou un fichier de `tests-existants/` ne désigne aucun fichier de `tests/` ;
+2. un test n'a pas d'entrée, en a deux, ou une entrée désigne un test qui n'existe pas (ou s'écrit `## `nom`` pour un
+   test Pest, `## « description »` pour une méthode PHPUnit) ;
+3. une entrée n'a pas de sort (garder, adapter, remplacer, retirer), de module (1 à 19, ou « tests généraux ») ou de
+   clé ;
+4. une entrée « garder », « adapter » ou « remplacer » d'un module dont le fichier est écrit (aujourd'hui le module 1,
+   et les tests généraux) cite une clé qui n'est pas une entrée de ce fichier ; pour un module dont le fichier attend,
+   sa clé n'est pas « à reprendre par le module N ».
+
+Ainsi, quand un module écrit son fichier, chaque test existant qui lui revient doit y trouver son entrée.

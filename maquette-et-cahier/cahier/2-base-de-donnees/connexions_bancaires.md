@@ -1,0 +1,41 @@
+# `connexions_bancaires`
+
+- Partie : [11 · Banque de la société](partie-11-banque-de-la-societe.md)
+- Niveau : Société
+- Nom dans le code existant : aucun (nouvelle table)
+- Migration existante : aucune (nouvelle table)
+- État : nouvelle
+- Ce qui change : Section 4.2 du cahier (une seule connexion bancaire) ; EF-M05-01 ; S73, S116
+
+## Description
+
+- Ancien nom : aucun (nouvelle table)
+- Niveau : Société · portée `SOCIETE`
+- Modèle et scope : ConnexionBancaire · BelongsToSociete
+- État : nouvelle
+- Source : Section 4.2 du cahier (une seule connexion bancaire) ; EF-M05-01 ; S73, S116
+- Rôle : La connexion de la société à un agrégateur bancaire agréé.
+
+| Colonne | Type | Nul | Défaut | Rôle |
+| --- | --- | --- | --- | --- |
+| `id` | bigint identité | non | — | clé primaire |
+| `societe_id` | bigint | non | — | société de la ligne |
+| `agregateur` | varchar(60) | non | — | service agréé |
+| `reference_externe` | varchar(100) | oui | — | identifiant donné par le service |
+| `statut` | varchar(20) | non | demandee | demandee, active, expiree ou retiree |
+| `consentement_expire_le` | timestamptz | oui | — | fin du consentement DSP2 |
+| `accordee_par` | bigint | non | — | propriétaire |
+| `accordee_par_nom` | varchar(255) | non | — | nom du compte, figé |
+| `created_at` | timestamptz | oui | — | création |
+| `updated_at` | timestamptz | oui | — | dernière modification |
+
+- Unicités : 
+  - (societe_id, id)
+  - connexions_bancaires_une_active : (societe_id) où statut = 'active'
+- Clés étrangères : 
+  - societe_id → societes (id)
+  - (societe_id, accordee_par) → users (societe_id, id)
+- Contraintes : 
+  - `connexions_bancaires_statut_connu` : `statut IN ('demandee', 'active', 'expiree', 'retiree')`
+- Déclencheurs : 
+  - `connexions_bancaires_par_le_proprietaire`

@@ -1,7 +1,7 @@
-/* Les contrôles de la vérification de l'isolation (cahier/2, « Contrôles par table »), rejoués sur le moteur d'une page.
+/* Les contrôles de la vérification de l'isolation (cahier/2, 0-controle-verifier-isolation.md, « Contrôles par table »), rejoués sur le moteur d'une page.
 
    La vérification nocturne de PILIQI (php artisan app:verifier-isolation) lance chaque requête de cette partie de
-   cahier/2 sur PostgreSQL ; une requête qui rend une ligne signale une faute d'isolation que la base n'a pas refusée
+   cahier/2 (0-controle-verifier-isolation.md) sur PostgreSQL ; une requête qui rend une ligne signale une faute d'isolation que la base n'a pas refusée
    (une clé simple vers users, par exemple). La maquette n'a pas de PostgreSQL : ce fichier lit les mêmes requêtes dans
    cahier/2, pour les tables du module 1, et les exécute sur les lignes du moteur, avec un interprète de la seule forme
    qu'elles ont :
@@ -17,22 +17,22 @@
 'use strict';
 
 const fs = require('node:fs');
-const { CAHIER_2, TABLES_DU_MODULE_1 } = require('./charger.js');
+const { FICHIER_DU_CONTROLE, TABLES_DU_MODULE_1 } = require('./charger.js');
 
 const TITRE_DE_LA_PORTEE = 'Clé de sa portée';
 const MOTS = Object.freeze(['select', 'from', 'join', 'on', 'where', 'and', 'or', 'not', 'exists', 'is', 'null']);
 
 /** Les contrôles des tables du module 1 : [{ table, titre, requete }], dans l'ordre de cahier/2. */
 function controlesDuCahier() {
-  const texte = fs.readFileSync(CAHIER_2, 'utf8');
-  const debut = texte.indexOf('\n### Contrôles par table');
+  const texte = fs.readFileSync(FICHIER_DU_CONTROLE, 'utf8');
+  const debut = texte.indexOf('\n## Contrôles par table');
   if (debut === -1) {
-    throw new Error('cahier/2 n\'a pas de partie « Contrôles par table »');
+    throw new Error('0-controle-verifier-isolation.md n\'a pas de partie « Contrôles par table »');
   }
-  const fin = texte.indexOf('\n### ', debut + 1);
+  const fin = texte.indexOf('\n## ', debut + 1);
   const partie = texte.slice(debut, fin === -1 ? texte.length : fin);
   const controles = [];
-  partie.split('\n#### ').slice(1).forEach((section) => {
+  partie.split('\n### ').slice(1).forEach((section) => {
     const nom = /^`([a-z_]+)`/u.exec(section);
     if (nom === null) {
       throw new Error(`section de « Contrôles par table » sans nom de table : ${section.slice(0, 60)}`);

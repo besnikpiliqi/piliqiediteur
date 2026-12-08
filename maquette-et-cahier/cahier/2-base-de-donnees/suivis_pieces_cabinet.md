@@ -1,0 +1,64 @@
+# `suivis_pieces_cabinet`
+
+- Partie : [4 · Ventes et achats vus par le cabinet](partie-04-ventes-et-achats-vus-par-le-cabinet.md)
+- Niveau : Lien et établissement (société cliente)
+- Nom dans le code existant : aucun (nouvelle table)
+- Migration existante : aucune (nouvelle table)
+- État : nouvelle
+- Ce qui change : EF-M18-18 ; S41 ; S130 ; cahier, partie 3 de la version du 6 décembre 2026
+- Voir aussi : [Revue des tables qui ouvraient les établissements au cabinet et à l'expert-comptable](partie-03-cabinet-et-dossiers.md)
+
+## Description
+
+- Ancien nom : aucun (nouvelle table)
+- Niveau : Lien et établissement (société cliente) · portée `SOCIETE`
+- Modèle et scope : SuiviPieceCabinet · BelongsToSociete (société cliente), lecture filtrée par les établissements ouverts au lien
+- État : nouvelle
+- Source : EF-M18-18 ; S41 ; S130 ; cahier, partie 3 de la version du 6 décembre 2026
+- Rôle : Le suivi d'une pièce par le cabinet lié : à traiter, question au client, traitée.
+
+| Colonne | Type | Nul | Défaut | Rôle |
+| --- | --- | --- | --- | --- |
+| `id` | bigint identité | non | — | clé primaire |
+| `societe_id` | bigint | non | — | société cliente |
+| `cabinet_id` | bigint | non | — | société du cabinet du lien |
+| `lien_id` | bigint | non | — | lien entre le cabinet et le client |
+| `etablissement_id` | bigint | non | — | établissement de la ligne |
+| `facture_id` | bigint | oui | — | facture ou ticket de vente |
+| `avoir_id` | bigint | oui | — |  |
+| `paiement_id` | bigint | oui | — |  |
+| `cloture_caisse_id` | bigint | oui | — |  |
+| `facture_achat_id` | bigint | oui | — | dont un rachat au livre de police |
+| `avoir_fournisseur_id` | bigint | oui | — |  |
+| `statut` | varchar(20) | non | a_traiter | a_traiter, question ou traitee |
+| `traitee_par` | bigint | oui | — | compte du cabinet qui l'a marquée traitée |
+| `traitee_par_nom` | varchar(255) | oui | — | nom du compte, figé |
+| `traitee_le` | timestamptz | oui | — |  |
+| `created_at` | timestamptz | oui | — | création |
+| `updated_at` | timestamptz | oui | — | dernière modification |
+
+- Unicités : 
+  - (societe_id, id)
+  - (cabinet_id, id)
+  - suivis_pieces_cabinet_une_par_piece : (lien_id, etablissement_id, facture_id, avoir_id, paiement_id, cloture_caisse_id, facture_achat_id, avoir_fournisseur_id) NULLS NOT DISTINCT
+- Clés étrangères : 
+  - societe_id → societes (id)
+  - (societe_id, lien_id) → liens_cabinet (societe_id, id)
+  - (cabinet_id, lien_id) → liens_cabinet (cabinet_id, id)
+  - (societe_id, etablissement_id) → etablissements (societe_id, id)
+  - (etablissement_id, facture_id) → factures (etablissement_id, id)
+  - (etablissement_id, avoir_id) → avoirs (etablissement_id, id)
+  - (etablissement_id, paiement_id) → paiements (etablissement_id, id)
+  - (etablissement_id, cloture_caisse_id) → clotures_caisse (etablissement_id, id)
+  - (etablissement_id, facture_achat_id) → factures_achat (etablissement_id, id)
+  - (etablissement_id, avoir_fournisseur_id) → avoirs_fournisseur (etablissement_id, id)
+  - (cabinet_id, traitee_par) → users (societe_id, id)
+  - cabinet_id → societes (id)
+- Contraintes : 
+  - `suivis_pieces_cabinet_une_seule_piece` : `num_nonnulls(facture_id, avoir_id, paiement_id, cloture_caisse_id, facture_achat_id, avoir_fournisseur_id) = 1`
+  - `suivis_pieces_cabinet_statut_connu` : `statut IN ('a_traiter', 'question', 'traitee')`
+  - `suivis_pieces_cabinet_traitee_datee` : `(statut = 'traitee') = (traitee_le IS NOT NULL AND traitee_par IS NOT NULL)`
+- Déclencheurs : 
+  - `suivis_pieces_cabinet_lien_actif_et_case_cochee`
+- suivis_pieces_cabinet_lien_actif_et_case_cochee refuse une ligne quand le lien n'est pas actif, l'établissement pas ouvert au lien ou la case de la pièce pas cochée.
+- Les tickets d'une journée et les encaissements d'un jour se suivent pièce par pièce : l'écran les regroupe, la base non.

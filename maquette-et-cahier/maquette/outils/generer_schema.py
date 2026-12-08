@@ -1,10 +1,15 @@
-"""Schéma de la base de la maquette, tiré de `cahier/2-base-de-donnees.md` (plan de la base dans le navigateur, 1.3).
+"""Schéma de la base de la maquette, tiré du dossier `cahier/2-base-de-donnees/` (plan de la base dans le navigateur, 1.3).
 
-    python3 maquette/outils/generer_schema.py cahier/2-base-de-donnees.md maquette/demo/base/schema.js
+    python3 maquette/outils/generer_schema.py cahier/2-base-de-donnees maquette/demo/base/schema.js
 
-Le script lit chaque table des parties 1 à 17 de `cahier/2`, hors les tables techniques de la partie 17
-(sauf `password_reset_tokens`) et les tables supprimées, et écrit `base/schema.js`. Toute ligne d'une table
-qu'il ne sait pas classer l'arrête, avec son numéro : il ne saute jamais une ligne.
+Le dossier a un fichier par table (`etablissements.md`), un fichier par partie (`partie-NN-….md`), `0-index.md`,
+`0-tables-supprimees.md` et `0-controle-verifier-isolation.md`. Le script lit l'index, le tableau de chaque partie et le
+fichier de chaque table des parties 1 à 17, hors les tables techniques de la partie 17 (sauf `password_reset_tokens`)
+et les tables supprimées, et écrit `base/schema.js`. L'en-tête d'un fichier de table (partie, niveau, nom dans le code
+existant, migration existante, état, ce qui change, et « Voir aussi » quand un texte d'une autre partie la concerne)
+doit dire ce que dit l'index, et sa description (sous « ## Description ») le même niveau et le même ancien nom.
+Toute ligne d'une table qu'il ne sait pas classer l'arrête, avec son fichier et son numéro de ligne : il ne saute
+jamais une ligne.
 
 `build.py` l'importe pour le contrôle C1 : le schéma regénéré en mémoire doit être, octet pour octet,
 celui du dépôt.
@@ -20,6 +25,17 @@ import re
 import shutil
 import subprocess
 import sys
+
+FICHIER_DE_L_INDEX = '0-index.md'
+FICHIER_DES_TABLES_SUPPRIMEES = '0-tables-supprimees.md'
+FICHIER_DU_CONTROLE = '0-controle-verifier-isolation.md'
+TITRE_DE_L_INDEX = '## Index des tables'
+ENTETE_DE_L_INDEX = '| Table | Ancien nom | Partie | Niveau | État | Ce qui change, d\'où elle vient, ou pourquoi elle disparaît | Étude |'
+SEPARATEUR_DE_L_INDEX = '| --- | --- | --- | --- | --- | --- | --- |'
+ENTETE_DU_RECAPITULATIF = '| Table | Niveau | État | Rôle |'
+ETIQUETTES_DE_L_ENTETE = ('Partie', 'Niveau', 'Nom dans le code existant', 'Migration existante', 'État', 'Ce qui change')
+DEBUT_DE_VOIR_AUSSI = '- Voir aussi : '
+TITRE_DE_LA_DESCRIPTION = '## Description'
 
 MESSAGE_C1 = "le schéma de la maquette n'est plus celui de `cahier/2` : relancer `generer_schema.py` et relire le diff"
 
@@ -60,7 +76,8 @@ PREFIXE_VUE_DE_L_EQUIPE = 'vue de l\'équipe'
 TABLE_DE_LA_VUE_DE_L_EQUIPE = 'users'
 PREFIXE_REFERENCES_JSON = 'références json : '
 REFERENCE_JSON = r'`([a-z][a-z0-9_]*(?:\.[a-z][a-z0-9_]*)*)(\[\])?` → `([a-z][a-z0-9_]*)`'
-TITRE_DES_NOMS_POLYMORPHES = '### Références polymorphes'
+TITRE_DES_NOMS_POLYMORPHES = '## Références polymorphes'
+TITRE_DES_NOMS_POLYMORPHES_DE_L_EMPREINTE = '### Références polymorphes'
 ENTETE_DES_NOMS_POLYMORPHES = '| Nom polymorphe | Table |'
 SEPARATEUR_DES_NOMS_POLYMORPHES = '| --- | --- |'
 
@@ -95,11 +112,21 @@ FAMILLES_DE_DECLENCHEURS = (
 NOM = r'[a-z][a-z0-9_]*'
 
 
+class Ligne(int):
+    """Le numéro d'une ligne, avec le fichier du dossier où elle est."""
+
+    def __new__(cls, numero, fichier):
+        ligne = super().__new__(cls, numero)
+        ligne.fichier = fichier
+        return ligne
+
+
 class ErreurDeLecture(Exception):
-    """Une ligne de `cahier/2` que le script ne sait pas classer, ou une règle de structure violée."""
+    """Une ligne du dossier `cahier/2` que le script ne sait pas classer, ou une règle de structure violée."""
 
     def __init__(self, numero, message):
-        super().__init__(f'cahier/2, ligne {numero} : {message}')
+        fichier = getattr(numero, 'fichier', 'cahier/2')
+        super().__init__(f'{fichier}, ligne {int(numero)} : {message}')
         self.numero = numero
 
 
@@ -200,7 +227,7 @@ def _lire_liste_de_colonnes(numero, texte, colonnes, expressions_permises):
 def compiler_les_predicats(predicats):
     """Compile chaque prédicat par `SqlPredicat.compiler` dans Node ; lève ErreurDeLecture au premier refusé.
 
-    `predicats` est une liste de (numéro de ligne, texte, colonnes de la table). Un seul processus Node pour tous.
+    `predicats` est une liste de (numéro de ligne (Ligne), texte, colonnes de la table). Un seul processus Node pour tous.
     """
     if not predicats:
         return
@@ -209,7 +236,7 @@ def compiler_les_predicats(predicats):
         raise ErreurDeNode('Node est nécessaire pour compiler les prédicats de `cahier/2` par `SqlPredicat.compiler` : '
                            'la commande « node » est introuvable')
     entree = json.dumps(
-        [{'numero': numero, 'texte': texte, 'colonnes': colonnes} for numero, texte, colonnes in predicats],
+        [{'numero': int(numero), 'rang': rang, 'texte': texte, 'colonnes': colonnes} for rang, (numero, texte, colonnes) in enumerate(predicats)],
         ensure_ascii=False,
     ).encode('utf-8')
     try:
@@ -226,8 +253,8 @@ def compiler_les_predicats(predicats):
     except ValueError:
         raise ErreurDeNode('Node a rendu une réponse illisible en compilant les prédicats de `cahier/2`') from None
     if refus:
-        premier = min(refus, key=lambda r: r['numero'])
-        raise ErreurDeLecture(premier['numero'], f'prédicat refusé par SqlPredicat.compiler : {premier["erreur"]}')
+        premier = min(refus, key=lambda r: r['rang'])
+        raise ErreurDeLecture(predicats[premier['rang']][0], f'prédicat refusé par SqlPredicat.compiler : {premier["erreur"]}')
 
 
 class _Table:
@@ -606,67 +633,237 @@ def _fixer_cle_primaire(table):
 
 
 def _lire_les_noms_polymorphes(lignes, noms_des_tables):
-    """La liste fermée de NomsPolymorphes (section « Références polymorphes ») : nom → table, dans l'ordre du fichier."""
+    """La liste fermée de NomsPolymorphes (section « Références polymorphes » du contrôle) : nom → table, dans l'ordre du fichier.
+
+    Le texte rendu avec les noms sert à l'empreinte, sous son titre au niveau « ### »."""
     debuts = [rang for rang, ligne in enumerate(lignes) if ligne == TITRE_DES_NOMS_POLYMORPHES]
     if len(debuts) != 1:
-        raise ErreurDeLecture(1, f'« {TITRE_DES_NOMS_POLYMORPHES} » est écrit une fois, avec la liste des noms polymorphes')
+        raise ErreurDeLecture(Ligne(1, FICHIER_DU_CONTROLE), f'« {TITRE_DES_NOMS_POLYMORPHES} » est écrit une fois, avec la liste des noms polymorphes')
     rang = debuts[0] + 1
     while rang < len(lignes) and lignes[rang] != ENTETE_DES_NOMS_POLYMORPHES:
         if lignes[rang].startswith('#'):
-            raise ErreurDeLecture(rang + 1, f'la section « Références polymorphes » commence par la liste « {ENTETE_DES_NOMS_POLYMORPHES} »')
+            raise ErreurDeLecture(Ligne(rang + 1, FICHIER_DU_CONTROLE), f'la section « Références polymorphes » commence par la liste « {ENTETE_DES_NOMS_POLYMORPHES} »')
         rang += 1
     if rang + 1 >= len(lignes) or lignes[rang + 1] != SEPARATEUR_DES_NOMS_POLYMORPHES:
-        raise ErreurDeLecture(rang + 1, f'la liste des noms polymorphes a l\'en-tête « {ENTETE_DES_NOMS_POLYMORPHES} » et sa ligne de séparation')
+        raise ErreurDeLecture(Ligne(rang + 1, FICHIER_DU_CONTROLE), f'la liste des noms polymorphes a l\'en-tête « {ENTETE_DES_NOMS_POLYMORPHES} » et sa ligne de séparation')
     noms = {}
     rang += 2
     while rang < len(lignes) and lignes[rang] != '':
         cellules = _cellules(lignes[rang])
         if cellules is None or len(cellules) != 2 or not re.fullmatch(NOM, cellules[0]) or not re.fullmatch(NOM, cellules[1]):
-            raise ErreurDeLecture(rang + 1, 'une ligne des noms polymorphes a deux cases : le nom, puis sa table')
+            raise ErreurDeLecture(Ligne(rang + 1, FICHIER_DU_CONTROLE), 'une ligne des noms polymorphes a deux cases : le nom, puis sa table')
         if cellules[0] in noms or cellules[1] in noms.values():
-            raise ErreurDeLecture(rang + 1, f'nom polymorphe ou table écrits deux fois : {cellules[0]}, {cellules[1]}')
+            raise ErreurDeLecture(Ligne(rang + 1, FICHIER_DU_CONTROLE), f'nom polymorphe ou table écrits deux fois : {cellules[0]}, {cellules[1]}')
         if cellules[1] not in noms_des_tables:
-            raise ErreurDeLecture(rang + 1, f'la table {cellules[1]} du nom polymorphe {cellules[0]} n\'est pas une table de ce fichier')
+            raise ErreurDeLecture(Ligne(rang + 1, FICHIER_DU_CONTROLE), f'la table {cellules[1]} du nom polymorphe {cellules[0]} n\'est pas une table de ce dossier')
         noms[cellules[0]] = cellules[1]
         rang += 1
     if not noms:
-        raise ErreurDeLecture(rang + 1, 'la liste des noms polymorphes est vide')
-    return noms, '\n'.join(lignes[debuts[0]:rang])
+        raise ErreurDeLecture(Ligne(rang + 1, FICHIER_DU_CONTROLE), 'la liste des noms polymorphes est vide')
+    return noms, '\n'.join([TITRE_DES_NOMS_POLYMORPHES_DE_L_EMPREINTE] + lignes[debuts[0] + 1:rang])
 
 
-def lire(texte):
-    """Lit `cahier/2` et rend un dictionnaire : tables générées (dans l'ordre du fichier), comptes et empreinte."""
+def lignes_du_fichier(texte):
+    """Les lignes d'un fichier du dossier : un fichier finit par un saut de ligne, qui ne compte pas comme une ligne."""
     lignes = texte.split('\n')
-    partie = None
+    if lignes[-1] == '':
+        lignes.pop()
+    return lignes
+
+
+def lire_dossier(chemin):
+    """Lit chaque fichier .md du dossier `cahier/2-base-de-donnees/` : nom de fichier → texte."""
+    dossier = pathlib.Path(chemin)
+    if not dossier.is_dir():
+        raise ErreurDeLecture(Ligne(1, str(chemin)), 'le dossier de la base de données du cahier est introuvable')
+    return {f.name: f.read_text(encoding='utf-8') for f in sorted(dossier.glob('*.md'))}
+
+
+def _lire_l_index(fichiers):
+    """Le tableau d'« Index des tables » de `0-index.md` : nom → (cellules, rang de la ligne), dans l'ordre du fichier."""
+    if FICHIER_DE_L_INDEX not in fichiers:
+        raise ErreurDeLecture(Ligne(1, FICHIER_DE_L_INDEX), f'{FICHIER_DE_L_INDEX} est introuvable dans le dossier')
+    lignes = lignes_du_fichier(fichiers[FICHIER_DE_L_INDEX])
+    debut = [rang for rang, ligne in enumerate(lignes) if ligne == TITRE_DE_L_INDEX]
+    if len(debut) != 1:
+        raise ErreurDeLecture(Ligne(1, FICHIER_DE_L_INDEX), f'« {TITRE_DE_L_INDEX} » est écrit une fois')
+    index = {}
+    rang = debut[0] + 1
+    while rang < len(lignes) and not lignes[rang].startswith('## '):
+        ligne = lignes[rang]
+        numero = Ligne(rang + 1, FICHIER_DE_L_INDEX)
+        if ligne.startswith('| ') and ligne not in (ENTETE_DE_L_INDEX, SEPARATEUR_DE_L_INDEX):
+            cellules = _cellules(ligne)
+            if cellules is None or len(cellules) != 7:
+                raise ErreurDeLecture(numero, 'une ligne de l\'index a sept cases : table, ancien nom, partie, niveau, état, ce qui change, étude')
+            nom, fichier = _nom_et_lien_de_table(numero, cellules[0])
+            if nom in index:
+                raise ErreurDeLecture(numero, f'table « {nom} » écrite deux fois dans l\'index')
+            etat = cellules[4]
+            if etat not in ('existe', 'à changer', 'nouvelle', 'supprimée'):
+                raise ErreurDeLecture(numero, f'état inconnu « {etat} » dans l\'index')
+            if (etat == 'supprimée') != (fichier is None):
+                raise ErreurDeLecture(numero, f'{nom} : une table en service a son lien, une table supprimée n\'en a pas')
+            if not cellules[2].isdigit():
+                raise ErreurDeLecture(numero, f'{nom} : la partie « {cellules[2]} » n\'est pas un numéro')
+            index[nom] = (cellules, numero)
+        rang += 1
+    if not index:
+        raise ErreurDeLecture(Ligne(debut[0] + 1, FICHIER_DE_L_INDEX), 'l\'index n\'a aucune table')
+    return index
+
+
+def _nom_et_lien_de_table(numero, cellule):
+    """« `nom` » → (nom, None) ; « [`nom`](nom.md) » → (nom, 'nom.md')."""
+    m = re.fullmatch(r'`([a-z][a-z0-9_.]*)`', cellule)
+    if m:
+        return m.group(1), None
+    m = re.fullmatch(r'\[`([a-z][a-z0-9_.]*)`\]\(([a-z][a-z0-9_]*\.md)\)', cellule)
+    if not m or m.group(2) != m.group(1) + '.md':
+        raise ErreurDeLecture(numero, f'nom de table illisible « {cellule} » : `nom`, ou [`nom`](nom.md)')
+    return m.group(1), m.group(2)
+
+
+def _lire_une_partie(nom_du_fichier, fichiers):
+    """Un fichier de partie : (numéro, titre, lignes du tableau des tables [(nom, lié, niveau, état, rang)], sections supprimées)."""
+    lignes = lignes_du_fichier(fichiers[nom_du_fichier])
+    m = re.fullmatch(r'partie-([0-9]{2})-[a-z0-9-]+\.md', nom_du_fichier)
+    numero_de_partie = int(m.group(1))
+    m = re.fullmatch(r'# Partie ([0-9]+) · (.+)', lignes[0]) if lignes else None
+    if not m or int(m.group(1)) != numero_de_partie:
+        raise ErreurDeLecture(Ligne(1, nom_du_fichier), f'le fichier commence par « # Partie {numero_de_partie} · … »')
+    titre = m.group(2)
+    entetes = [rang for rang, ligne in enumerate(lignes) if ligne == ENTETE_DU_RECAPITULATIF]
+    if not entetes:
+        raise ErreurDeLecture(Ligne(1, nom_du_fichier), f'la partie n\'a pas son tableau « {ENTETE_DU_RECAPITULATIF} »')
+    tables = []
+    rang = entetes[0] + 2
+    while rang < len(lignes) and lignes[rang].startswith('| '):
+        numero = Ligne(rang + 1, nom_du_fichier)
+        cellules = _cellules(lignes[rang])
+        if cellules is None or len(cellules) != 4:
+            raise ErreurDeLecture(numero, 'une ligne du tableau d\'une partie a quatre cases : table, niveau, état, rôle')
+        nom, fichier = _nom_et_lien_de_table(numero, cellules[0])
+        tables.append((nom, fichier is not None, cellules[1], cellules[2], numero))
+        rang += 1
+    supprimees = []
+    titres = [rang for rang, ligne in enumerate(lignes) if ligne.startswith('#')]
+    for k, rang in enumerate(titres):
+        m = re.fullmatch(r'## `([a-z][a-z0-9_.]*)`', lignes[rang])
+        if m:
+            fin = titres[k + 1] if k + 1 < len(titres) else len(lignes)
+            supprimees.append((m.group(1), rang, lignes[rang + 1:fin]))
+    return numero_de_partie, titre, tables, supprimees
+
+
+def _lire_l_entete_d_une_table(nom, fichiers, cellules):
+    """L'en-tête d'un fichier de table, contrôlé contre sa ligne `cellules` de l'index ; rend le rang de la ligne « ## Description »."""
+    lignes = lignes_du_fichier(fichiers[nom + '.md'])
+    fichier = nom + '.md'
+    if len(lignes) < len(ETIQUETTES_DE_L_ENTETE) + 5 or lignes[0] != f'# `{nom}`' or lignes[1] != '':
+        raise ErreurDeLecture(Ligne(1, fichier), f'le fichier commence par « # `{nom}` », une ligne vide, puis l\'en-tête')
+    valeurs = {}
+    for k, etiquette in enumerate(ETIQUETTES_DE_L_ENTETE):
+        ligne = lignes[2 + k]
+        debut = f'- {etiquette} : '
+        if not ligne.startswith(debut):
+            raise ErreurDeLecture(Ligne(3 + k, fichier), f'l\'en-tête a « - {etiquette} : » à cette ligne')
+        valeurs[etiquette] = ligne[len(debut):]
+    fin = 2 + len(ETIQUETTES_DE_L_ENTETE)
+    if lignes[fin].startswith(DEBUT_DE_VOIR_AUSSI):
+        for lien in lignes[fin][len(DEBUT_DE_VOIR_AUSSI):].split(' ; '):
+            m = re.fullmatch(r'\[(.+)\]\((partie-[0-9]{2}-[a-z0-9-]+\.md)\)', lien)
+            if not m or m.group(2) not in fichiers or f'## {m.group(1)}' not in lignes_du_fichier(fichiers[m.group(2)]):
+                raise ErreurDeLecture(Ligne(fin + 1, fichier), f'« Voir aussi » : [titre d\'une section](fichier de partie), la section étant dans ce fichier : « {lien} »')
+        fin += 1
+    if lignes[fin] != '' or lignes[fin + 1] != TITRE_DE_LA_DESCRIPTION:
+        raise ErreurDeLecture(Ligne(fin + 1, fichier), f'l\'en-tête est suivi d\'une ligne vide, puis de « {TITRE_DE_LA_DESCRIPTION} »')
+    m = re.fullmatch(r'\[([0-9]+) · (.+)\]\((partie-[0-9]{2}-[a-z0-9-]+\.md)\)', valeurs['Partie'])
+    if not m or m.group(3) not in fichiers or int(m.group(1)) != int(cellules[2]):
+        raise ErreurDeLecture(Ligne(3, fichier), f'« Partie » : [{cellules[2]} · titre](fichier de la partie {cellules[2]}), d\'après l\'index')
+    if f'# Partie {m.group(1)} · {m.group(2)}' != lignes_du_fichier(fichiers[m.group(3)])[0]:
+        raise ErreurDeLecture(Ligne(3, fichier), f'« Partie » : le titre n\'est pas celui de {m.group(3)}')
+    attendu_nom = 'aucun (nouvelle table)' if cellules[1] == '—' else cellules[1]
+    if valeurs['Nom dans le code existant'] != attendu_nom:
+        raise ErreurDeLecture(Ligne(5, fichier), f'« Nom dans le code existant » est « {attendu_nom} » dans l\'index')
+    migration = valeurs['Migration existante']
+    if cellules[1] == '—':
+        if migration != 'aucune (nouvelle table)':
+            raise ErreurDeLecture(Ligne(6, fichier), 'une table nouvelle n\'a pas de migration existante : « aucune (nouvelle table) »')
+    elif not re.fullmatch(r'`database/migrations/[0-9A-Za-z_]+\.php`', migration):
+        raise ErreurDeLecture(Ligne(6, fichier), 'la migration existante est le chemin d\'un fichier de `database/migrations/`')
+    for etiquette, voulu in (('Niveau', cellules[3]), ('État', cellules[4]), ('Ce qui change', cellules[5])):
+        if valeurs[etiquette] != voulu:
+            raise ErreurDeLecture(Ligne(3 + ETIQUETTES_DE_L_ENTETE.index(etiquette), fichier), f'« {etiquette} » est « {voulu} » dans l\'index')
+    return fin + 1
+
+
+def lire(fichiers):
+    """Lit le dossier `cahier/2-base-de-donnees/` (nom de fichier → texte) et rend un dictionnaire : tables générées
+    (dans l'ordre des parties, puis de leur tableau), comptes et empreinte."""
+    index = _lire_l_index(fichiers)
+    noms_de_partie = {}
+    for nom in fichiers:
+        m = re.fullmatch(r'partie-([0-9]{2})-[a-z0-9-]+\.md', nom)
+        if m:
+            noms_de_partie[int(m.group(1))] = nom
+    if sorted(noms_de_partie) != list(range(1, PARTIE_DES_TABLES_SUPPRIMEES)):
+        raise ErreurDeLecture(Ligne(1, FICHIER_DE_L_INDEX), f'le dossier a un fichier de partie pour chaque partie de 1 à {PARTIE_DES_TABLES_SUPPRIMEES - 1}')
+    for nom in (FICHIER_DES_TABLES_SUPPRIMEES, FICHIER_DU_CONTROLE):
+        if nom not in fichiers:
+            raise ErreurDeLecture(Ligne(1, FICHIER_DE_L_INDEX), f'{nom} est introuvable dans le dossier')
+    # Les sections de la partie 18 : une par table supprimée, jamais lue plus loin.
+    supprimees_de_la_partie_18 = [m.group(1) for ligne in lignes_du_fichier(fichiers[FICHIER_DES_TABLES_SUPPRIMEES])
+                                  if (m := re.fullmatch(r'## `([a-z][a-z0-9_.]*)`', ligne))]
     blocs = []
-    courant = None
-    lues = 0
+    lues = len(supprimees_de_la_partie_18)
     hors_partie_18 = 0
-    for numero, ligne in enumerate(lignes, 1):
-        if ligne.startswith('## '):
-            m = re.fullmatch(r'## Partie ([0-9]+) · .+', ligne)
-            partie = int(m.group(1)) if m else None
-            courant = None
-            continue
-        if ligne.startswith('### '):
-            courant = None
-            if partie is None or not ligne.startswith('### `'):
-                continue
-            m = re.fullmatch(r'### `([a-z][a-z0-9_.]*)`', ligne)
-            if not m:
-                raise ErreurDeLecture(numero, f'en-tête de table illisible « {ligne} »')
+    vues = set(supprimees_de_la_partie_18)
+    for numero_de_partie in sorted(noms_de_partie):
+        nom_du_fichier = noms_de_partie[numero_de_partie]
+        _, _, tableau, supprimees = _lire_une_partie(nom_du_fichier, fichiers)
+        sections = {nom: (rang, corps) for nom, rang, corps in supprimees}
+        for nom, lie, niveau, etat, numero in tableau:
+            if nom not in index:
+                raise ErreurDeLecture(numero, f'{nom} n\'est pas dans l\'index')
+            cellules = index[nom][0]
+            if int(cellules[2]) != numero_de_partie or cellules[3] != niveau or cellules[4] != etat:
+                raise ErreurDeLecture(numero, f'{nom} : la partie, le niveau et l\'état de ce tableau sont ceux de l\'index ({cellules[2]}, {cellules[3]}, {cellules[4]})')
+            if nom in vues:
+                raise ErreurDeLecture(numero, f'table « {nom} » écrite deux fois')
+            vues.add(nom)
             lues += 1
-            if partie == PARTIE_DES_TABLES_SUPPRIMEES:
-                continue
-            if not re.fullmatch(NOM, m.group(1)):
-                raise ErreurDeLecture(numero, f'nom de table illisible « {m.group(1)} »')
             hors_partie_18 += 1
-            courant = _Table(m.group(1), partie, numero)
-            courant.lignes_du_texte.append((numero, ligne))
-            blocs.append(courant)
-            continue
-        if courant is not None:
-            courant.lignes_du_texte.append((numero, ligne))
+            if lie:
+                fichier = nom + '.md'
+                if fichier not in fichiers:
+                    raise ErreurDeLecture(numero, f'{nom} est liée à {fichier}, qui n\'est pas dans le dossier')
+                rang_de_la_description = _lire_l_entete_d_une_table(nom, fichiers, cellules)
+                lignes = lignes_du_fichier(fichiers[fichier])
+                table = _Table(nom, numero_de_partie, Ligne(1, fichier))
+                table.lignes_du_texte.append((Ligne(1, fichier), f'### `{nom}`'))
+                table.lignes_du_texte.extend((Ligne(k + 1, fichier), ligne) for k, ligne in enumerate(lignes) if k > rang_de_la_description)
+                blocs.append(table)
+            else:
+                if nom not in sections:
+                    raise ErreurDeLecture(numero, f'{nom} : table supprimée sans sa section « ## `{nom}` » dans {nom_du_fichier}')
+                rang, corps = sections[nom]
+                table = _Table(nom, numero_de_partie, Ligne(rang + 1, nom_du_fichier))
+                table.lignes_du_texte.append((table.numero, f'### `{nom}`'))
+                debut_du_corps = rang + 2
+                table.lignes_du_texte.extend((Ligne(debut_du_corps + k, nom_du_fichier), ligne) for k, ligne in enumerate(corps))
+                blocs.append(table)
+        if len(sections) != sum(1 for _n, lie, *_ in tableau if not lie):
+            raise ErreurDeLecture(Ligne(1, nom_du_fichier), 'une table supprimée du tableau a sa section, et chaque section est une ligne du tableau')
+    if vues != set(index):
+        raise ErreurDeLecture(Ligne(1, FICHIER_DE_L_INDEX), f'l\'index et les fichiers de partie diffèrent : {", ".join(sorted(vues ^ set(index)))}')
+    for nom, (cellules, numero) in index.items():
+        if (int(cellules[2]) == PARTIE_DES_TABLES_SUPPRIMEES) != (nom in supprimees_de_la_partie_18):
+            raise ErreurDeLecture(numero, f'{nom} : l\'index et {FICHIER_DES_TABLES_SUPPRIMEES} ne sont pas d\'accord sur la partie 18')
+    attendus = {nom + '.md' for nom, (cellules, _n) in index.items() if cellules[4] != 'supprimée'}
+    en_trop = sorted(nom for nom in fichiers if nom not in attendus and not nom.startswith('partie-') and not nom.startswith('0-'))
+    if en_trop:
+        raise ErreurDeLecture(Ligne(1, en_trop[0]), 'ce fichier n\'est ni une table de l\'index, ni une partie, ni un fichier 0-')
     tables = []
     techniques_ecartees = []
     supprimees_ecartees = []
@@ -682,11 +879,20 @@ def lire(texte):
             supprimees_ecartees.append(table.nom)
         else:
             tables.append(table)
+    for table in tables:
+        cellules = index[table.nom][0]
+        ancien_nom = table.metadonnees.get('Ancien nom')
+        if ancien_nom != ('aucun (nouvelle table)' if cellules[1] == '—' else cellules[1]):
+            raise ErreurDeLecture(table.numero, f'« Ancien nom » de la description est « {ancien_nom} » ; l\'index dit « {cellules[1]} »')
+        niveau = table.metadonnees.get('Niveau', '').split(' · portée ')[0]
+        if niveau != cellules[3]:
+            raise ErreurDeLecture(table.numero, f'« Niveau » de la description est « {niveau} » ; l\'index dit « {cellules[3]} »')
     compiler_les_predicats([(numero, texte, table.colonnes) for table in blocs for numero, texte in table.predicats])
     _verifier_structure(tables)
-    noms_polymorphes, texte_des_noms = _lire_les_noms_polymorphes(lignes, {table.nom for table in blocs if not table.supprimee})
+    lignes_du_controle = lignes_du_fichier(fichiers[FICHIER_DU_CONTROLE])
+    noms_polymorphes, texte_des_noms = _lire_les_noms_polymorphes(lignes_du_controle, {table.nom for table in blocs if not table.supprimee})
     texte_des_tables = '\n'.join(
-        '\n'.join(l for _, l in table.lignes_du_texte).rstrip('\n') for table in tables
+        '\n'.join(ligne for _, ligne in table.lignes_du_texte).rstrip('\n') for table in tables
     ) + '\n' + texte_des_noms
     return {
         'noms_polymorphes': noms_polymorphes,
@@ -815,9 +1021,9 @@ def _verifier_la_portee_de_la_cle(table, cle, cible):
                                             'gardée par `déclencheur` » (CLAUDE.md, point 2)')
 
 
-def lignes_du_referentiel(texte, nom_de_table):
+def lignes_du_referentiel(fichiers, nom_de_table):
     """Rend les lignes de la liste « - Lignes : » d'une table, chacune un dictionnaire colonne → valeur (contrôle C14)."""
-    for table in lire(texte)['tables']:
+    for table in lire(fichiers)['tables']:
         if table.nom == nom_de_table:
             return [valeurs for _, valeurs in table.lignes]
     raise KeyError(nom_de_table)
@@ -856,11 +1062,11 @@ def _liste_js(nom, elements, retrait):
     return '\n'.join([f'{retrait}{nom}: ['] + [f'{retrait}  {_js(e)},' for e in elements] + [f'{retrait}],'])
 
 
-def generer(texte):
-    """Rend le texte de `base/schema.js`."""
-    cahier = lire(texte)
+def generer(fichiers):
+    """Rend le texte de `base/schema.js`, d'après les fichiers du dossier (nom → texte)."""
+    cahier = lire(fichiers)
     sortie = [
-        '/* Schéma de la base de la maquette, généré par maquette/outils/generer_schema.py depuis cahier/2-base-de-donnees.md.',
+        '/* Schéma de la base de la maquette, généré par maquette/outils/generer_schema.py depuis cahier/2-base-de-donnees/.',
         '   Ne pas modifier à la main : changer cahier/2, relancer le script et relire le diff (plan, 1.3 ; contrôle C1). */',
         'const SCHEMA = Object.freeze({',
         f"  version: '{cahier['version']}',",
@@ -899,9 +1105,9 @@ def generer(texte):
     return '\n'.join(sortie)
 
 
-def compte(texte):
+def compte(fichiers):
     """Rend la phrase du compte des tables, imprimée par le script."""
-    cahier = lire(texte)
+    cahier = lire(fichiers)
     return (
         f"{cahier['lues']} tables lues, {cahier['hors_partie_18']} hors partie 18, {len(cahier['tables'])} générées "
         f"({len(cahier['techniques_ecartees'])} techniques de la partie 17 écartées : {', '.join(cahier['techniques_ecartees'])} ; "
@@ -909,10 +1115,10 @@ def compte(texte):
     )
 
 
-def controle_c1(chemin_du_cahier, chemin_du_schema):
-    """Contrôle C1 : rend None si le schéma du dépôt est celui que donne `cahier/2`, sinon le message d'échec."""
+def controle_c1(chemin_du_dossier, chemin_du_schema):
+    """Contrôle C1 : rend None si le schéma du dépôt est celui que donne le dossier `cahier/2`, sinon le message d'échec."""
     try:
-        attendu = generer(pathlib.Path(chemin_du_cahier).read_text(encoding='utf-8'))
+        attendu = generer(lire_dossier(chemin_du_dossier))
     except ErreurDeLecture as erreur:
         return f'{MESSAGE_C1} ({erreur})'
     except ErreurDeNode as erreur:
@@ -925,18 +1131,18 @@ def controle_c1(chemin_du_cahier, chemin_du_schema):
 
 def main(arguments):
     if len(arguments) != 2:
-        print('usage : python3 maquette/outils/generer_schema.py cahier/2-base-de-donnees.md maquette/demo/base/schema.js', file=sys.stderr)
+        print('usage : python3 maquette/outils/generer_schema.py cahier/2-base-de-donnees maquette/demo/base/schema.js', file=sys.stderr)
         return 2
-    texte = pathlib.Path(arguments[0]).read_text(encoding='utf-8')
     try:
-        schema = generer(texte)
+        fichiers = lire_dossier(arguments[0])
+        schema = generer(fichiers)
     except (ErreurDeLecture, ErreurDeNode) as erreur:
         print(erreur, file=sys.stderr)
         return 1
     sortie = pathlib.Path(arguments[1])
     sortie.parent.mkdir(parents=True, exist_ok=True)
     sortie.write_bytes(schema.encode('utf-8'))
-    print(compte(texte))
+    print(compte(fichiers))
     print('écrit', sortie, len(schema.encode('utf-8')), 'octets')
     return 0
 

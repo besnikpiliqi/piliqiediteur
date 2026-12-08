@@ -101,17 +101,17 @@ Tous les nouveaux fichiers sont dans `maquette/demo/`, sauf mention contraire. L
 
 ### 1.3 Le schéma, tiré de `cahier/2`
 
-`cahier/2` est la seule déclaration des tables et de leurs règles. La maquette ne les recopie jamais à la main.
+`cahier/2` (le dossier `cahier/2-base-de-donnees/`, un fichier par table) est la seule déclaration des tables et de leurs règles. La maquette ne les recopie jamais à la main.
 
-`maquette/outils/generer_schema.py cahier/2-base-de-donnees.md maquette/demo/base/schema.js` :
+`maquette/outils/generer_schema.py cahier/2-base-de-donnees maquette/demo/base/schema.js` :
 
-1. Lit chaque table sous l'en-tête `### \`nom\`` des parties 1 à 17.
-2. Lit, pour chacune :
+1. Lit l'index (`0-index.md`), le tableau de chaque fichier de partie (`partie-NN-….md`, de 1 à 17) et le fichier de chaque table de ces parties (`nom.md` : un en-tête, puis sa description sous « ## Description »), et vérifie que l'en-tête de chaque table dit ce que dit l'index (partie, niveau, nom dans le code existant, état, ce qui change) et que sa description dit le même niveau et le même ancien nom.
+2. Lit, pour chacune, dans sa description :
    - le niveau (« - Niveau : X · portée `Y` ») ;
    - les colonnes du tableau « | Colonne | Type | Nul | Défaut | Rôle | » ;
    - les listes « - Unicités : », « - Clés étrangères : », « - Contraintes : », « - Déclencheurs : » (« aucune » ou « aucun » quand elles sont vides).
-3. Écarte toute la partie 18 (tables supprimées) et toute la partie 17, sauf `password_reset_tokens`.
-4. Écrit `base/schema.js` : `const SCHEMA = Object.freeze({ version: '<sha256 du texte des tables lues>', tables: { … } })`, les tables dans l'ordre alphabétique, les clés de chaque objet dans un ordre fixe, une table par bloc, pour que chaque changement se lise dans le diff de git.
+3. Écarte toute la partie 18 (`0-tables-supprimees.md`) et toute la partie 17, sauf `password_reset_tokens`. Lit la liste des noms polymorphes dans `0-controle-verifier-isolation.md`.
+4. Écrit `base/schema.js` : `const SCHEMA = Object.freeze({ version: '<sha256 du texte des descriptions des tables lues, chacune sous « ### `nom` », et de la liste des noms polymorphes>', tables: { … } })`, les tables dans l'ordre alphabétique, les clés de chaque objet dans un ordre fixe, une table par bloc, pour que chaque changement se lise dans le diff de git.
 
 Forme d'une table dans `SCHEMA.tables` :
 
@@ -181,7 +181,10 @@ Règles de lecture, toutes strictes : une ligne que le script ne sait pas classe
 - une table de niveau société ou cabinet a `societe_id` non nul (RG-BD-02) ;
 - une clé d'une table d'un établissement, d'une société, d'un cabinet ou d'un lien vers une table d'un établissement contient `etablissement_id` : clé composée (etablissement_id, …) vers une unicité (etablissement_id, id) (`CLAUDE.md`, point 2) ; seule passe l'ancre, la clé `etablissement_id → etablissements (id)` d'une table d'un établissement qui n'a pas `societe_id` ;
 - une clé d'une de ces tables vers une table d'une société porte la société de la ligne : une paire de ses colonnes va de `societe_id`, `cabinet_id` ou `client_societe_id` à la colonne de la société de la cible (clé composée (societe_id, …) vers une unicité (societe_id, id)). Seule passe la clé simple vers `users (id)` que `cahier/2` déclare par le suffixe « ; clé simple : <raison> ; gardée par `<déclencheur>` » : le déclencheur est un déclencheur nommé de la table, jamais d'une famille, et sa phrase refuse tout compte d'une autre société (14 clés aujourd'hui, chacune pour le compte de l'autre côté d'un lien entre un cabinet et son client, listées par `isolation.test.js`). Une déclaration sur une autre clé, sans raison, sans déclencheur, avec un déclencheur absent ou d'une famille, ou sur une clé qui n'a pas à porter de société, arrête le script, comme une clé simple non déclarée (`isolation.test.js`, mutations de `cahier/2`) ;
-- aucune clé d'une table du cabinet ne vise une table d'un établissement (RG-BD-05).
+- aucune clé d'une table du cabinet ne vise une table d'un établissement (RG-BD-05) ;
+- l'en-tête de chaque fichier de table dit ce que dit l'index, et la description le même niveau et le même ancien nom ; chaque fichier de partie liste les mêmes tables que l'index ; chaque table de l'index a son fichier, et chaque fichier de table est dans l'index.
+
+Un échec cite le fichier du dossier et sa ligne : `periodes_activite.md, ligne 1 : …`.
 
 Compte attendu aujourd'hui : 212 tables lues, 196 hors partie 18 (celles de « Tables connues »), 189 générées (196 moins six tables techniques de la partie 17 et la table supprimée `controles_livre_cabinet`). Le script imprime ce compte. Chaque module qui ajoute ou retire une table dans `cahier/2` donne le nouveau compte attendu, et `verifier.py` le compare.
 
@@ -790,12 +793,15 @@ La TA (`ETUDE-TYPES-D-ACTIVITE.md`, 7.1) ajoute aussi un établissement à `jmor
 | C13 | Numéros | un SIREN, un SIRET ou un IBAN de `fictif/` ou de `seed.json` absent de `numeros-fictifs.json`, ou dont la clé est fausse |
 | C14 | Référentiels | lignes de `base/referentiels.js` différentes de la liste « - Lignes : » de la table dans `cahier/2` |
 | C15 | Taille | page de plus de 8 Mo (le plafond d'un artifact est de 16 Mo ; la moitié laisse la place aux modules suivants) |
+| C16 | Cahier des tests | une puce de règle de `.claude/rules/` ou de `CLAUDE.md` sans sa ligne au registre de `cahier/7` (`registre.md`), une ligne du registre mal formée ou qui renvoie à un fichier ou à un lot absent, ou un nom de test de PILIQI de `cahier/6` sans entrée dans `cahier/7` (`outils/registre_cahier7.py`) |
+| C17 | Reprise du code existant | un fichier de la liste de référence (`git ls-files` à la racine du dépôt, hors `maquette-et-cahier/`, `.claude/`, `notes/` et `CLAUDE.md`) n'a pas sa ligne dans `cahier/8-reprise-du-code-existant/`, ou l'a deux fois ; un fichier cité en première colonne n'est pas de cette liste, ou n'existe plus ; `cahier/8` absent ; `git ls-files` qui échoue (décision de l'éditeur du 08/12/2026 : PILIQI part du code existant) |
+| C18 | Tests existants | un test de `tests/` (PHPUnit ou Pest) sans entrée, ou avec deux, dans `cahier/7-tests-de-piliqi/tests-existants/` au chemin miroir de son fichier ; une entrée d'un test qui n'existe pas, sans sort ou sans module ; un fichier de `tests/` sans fichier miroir ou sans « Sort du fichier » ; une entrée gardée, adaptée ou remplacée d'un module écrit dont la clé n'est pas une entrée de son fichier de `cahier/7` |
 
 ### 1.17 Les tests
 
 Les tests de la maquette se lancent sur la machine (`CLAUDE.md`, « Le nouveau PILIQI »). `maquette/run-all.sh` est réécrit au module 1 :
 - `set -euo pipefail` ;
-- d'abord la reconstruction de la page de travail et de la page publique (C0 à C16), puis `node --test 'tests/base/*.test.js'` ; chaque étape se lance même après l'échec d'une autre, pour que tout s'affiche ;
+- d'abord la reconstruction de la page de travail et de la page publique (C0 à C18), puis `node --test 'tests/base/*.test.js'` ; chaque étape se lance même après l'échec d'une autre, pour que tout s'affiche ;
 - puis les tests en navigateur, lancés quatre à la fois (`xargs -P 4`), chacun avec sa sortie dans `out/<test>.log` et son code de sortie dans `out/<test>.code` ; leur liste est écrite en entier dans le script (`TESTS_EN_NAVIGATEUR`), et un nouveau test en navigateur s'y ajoute dans le même envoi ;
 - chaque test en navigateur sort avec le code 1 au moindre échec ; un test que la reconstruction n'a pas pu servir compte comme un échec ;
 - le script finit en échec si un seul test échoue, et imprime la liste des échecs ; il ne dit « TOUT EST VERT » qu'avec le code 0.
@@ -989,7 +995,7 @@ Dix-neuf modules, chacun un lot autonome. Un module ne commence qu'une fois le p
 - Tableau des numéros de `CONTRADICTIONS.md` : chaque S fait est marqué « fait dans la maquette, module N ».
 
 **Fin du module.**
-- `python3 maquette/demo/build.py` passe C1 à C16.
+- `python3 maquette/demo/build.py` passe C0 à C18.
 - `bash maquette/run-all.sh` est vert.
 - La revue indépendante (partie 3) est faite, et chaque point qu'elle relève est corrigé.
 - L'agent principal republie la page au même lien.
@@ -1019,7 +1025,7 @@ Dix-neuf modules, chacun un lot autonome. Un module ne commence qu'une fois le p
 
 Contenu :
 - `generer_schema.py` ;
-- `verifier.py`, avec C1 à C16 ;
+- `verifier.py`, avec C0 à C18 ;
 - `run-all.sh`, réécrit (1.17) ;
 - `build.py`, avec l'ordre de 1.2 et l'option `--publique` (elle retire les menus « Proposé · cahier des charges », l'encadré « Écran proposé » et l'administration de l'éditeur, `demonstration.md`) ;
 - `__piliqi` en mode test ;
@@ -1071,8 +1077,8 @@ Avant nettoyage : 36 unicités, 36 clés, 5 contrôles, 32 déclencheurs, dont 1
   - et `societe.paie` (S84).
 - RG-BD-06 : écrire la liste fermée des unicités du logiciel mot pour mot comme `CLAUDE.md`, point 2 (S122).
 - RG-BD-07 : ajouter « Une action qui supprime un brouillon supprime ses lignes, puis le brouillon, dans la même transaction. » (écart 4, tranché ici pour toutes les tables).
-- En tête de `cahier/2` :
-  - la base de la maquette est ce fichier (C1) ;
+- En tête de `cahier/2` (`cahier/2-base-de-donnees/0-index.md`) :
+  - la base de la maquette est ce dossier (C1) ;
   - nouveau compte des tables.
 
 **Déclencheurs nommés à écrire (13).**
@@ -2849,7 +2855,7 @@ Dans un module, l'agent Opus code d'abord sa part. L'agent Sonnet rebranche ensu
 | **IndexedDB ou BroadcastChannel indisponibles** dans le cadre de claude.ai (origine opaque) ou en navigation privée. | Repli en mémoire seule, avec un message du bandeau (1.13). Sans `BroadcastChannel`, rattrapage au retour sur l'onglet. Après la première publication du module 1, l'agent principal ouvre la page publiée et lit le bandeau ; le compte rendu dit ce qui marche. Sous file://, Playwright a déjà montré IndexedDB, `BroadcastChannel` entre deux pages et un quota d'environ 10,7 Go. |
 | **Le moteur diverge de PostgreSQL** (NULL, ordre des déclencheurs, types). | Sémantique du NULL écrite et testée point par point (1.4). Grammaire SQL fermée. `cahier/6` nomme, pour chaque règle, le test de PILIQI qui vérifiera le refus de la vraie base (`tests/AuditIntegriteSql`). |
 | **Un déclencheur mal transcrit.** `cahier/2` ne donne que son nom. | Une phrase par déclencheur dans `cahier/2`, écrite avant le code ; un fichier de cas avec le refus et le permis de part et d'autre ; la revue compare les déclencheurs nom par nom (chaque module les liste). |
-| **`cahier/2` change pendant un module.** | C1 échoue. L'agent relance `generer_schema.py`, relit le diff et adapte. Le script refuse toute ligne qu'il ne sait pas classer. |
+| **`cahier/2` change pendant un module.** | C1 échoue. L'agent relance `generer_schema.py`, relit le diff et adapte. Le script refuse toute ligne qu'il ne sait pas classer, et cite le fichier du dossier et la ligne (`etablissements.md, ligne 14 : …`). |
 | **Déterminisme.** Hasard, date réelle. | `Horloge` en mode test, `Empreinte.uuid`, tirage de `genEtab` ; `donnees-fictives.test.js` avec deux jours d'ancrage. Aucun test ne dépend de l'heure réelle. |
 | **Tests à deux onglets instables.** | La sérialisation vient de la transaction IndexedDB, pas du temps. Le test attend l'annonce de l'autre onglet (événement), avec un délai maximal de 5 secondes, jamais une pause fixe. |
 | **Lectures lentes sur de grosses tables.** | `Lire.ici` passe par l'index de la portée. `tests/ouverture.js` mesure aussi la liste des factures d'un établissement de 2 289 documents : moins de 100 ms. |

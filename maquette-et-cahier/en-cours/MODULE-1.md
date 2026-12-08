@@ -13,7 +13,7 @@ Plan : `PLAN-BASE-DANS-LE-NAVIGATEUR.md`, sections 1.3 et 2.0, et « Module 1 ·
 ### 1a · Nettoyage de `cahier/2`, générateur, schéma
 
 - [x] `maquette/outils/generer_schema.py` écrit, lancé sur `cahier/2` tel quel pour relever tout ce qui l'arrête.
-- [x] Nettoyage de `cahier/2` pour les 19 tables du module (liste « Nettoyage » du module 1, étape 2 de 2.0) et en-tête du fichier, RG-BD-06, RG-BD-07, écarts, index, « Tables connues », « Contrôles par table ».
+- [x] Nettoyage de `cahier/2` pour les 19 tables du module (liste « Nettoyage » du module 1, étape 2 de 2.0) et en-tête du fichier (`0-index.md`), RG-BD-06, RG-BD-07, écarts, index, « Tables connues » et « Contrôles par table » (`0-controle-verifier-isolation.md`).
 - [x] Lignes de `cahier/2` hors des 19 tables qui arrêtaient le générateur, corrigées.
 - [x] `maquette/demo/base/schema.js` généré.
 - [x] Contrôle C1 branché dans `maquette/demo/build.py`, sans rien changer d'autre à la page (page reconstruite identique, octet pour octet, à la page d'avant).
@@ -92,7 +92,7 @@ Revues du socle : `revue-module-1/rapport.md` (I1 à I5, m1 à m5) et `revue-mod
 
 À trancher plus tard :
 - La réservation d'un SIRET par un établissement d'une autre société du même SIREN se tranche au module 2, avec LP-61 ; au module 1, seule la réservation par un établissement de la même société a son message.
-- `actions_traitees_de_la_societe.user_id` reste une clé simple pour admettre, au module 14, les jetons des gestes sur les charges au nom d'un compte du cabinet lié ; le contrôle de nuit « Compte cité » de cette table (`u.societe_id <> t.societe_id`, `cahier/2`, vers la ligne 9408) signalerait ce compte : le module 14 tranche entre les deux (`cahier/2` le note à la table).
+- `actions_traitees_de_la_societe.user_id` reste une clé simple pour admettre, au module 14, les jetons des gestes sur les charges au nom d'un compte du cabinet lié ; le contrôle de nuit « Compte cité » de cette table (`u.societe_id <> t.societe_id`, `cahier/2-base-de-donnees/0-controle-verifier-isolation.md`, ligne 1434) signalerait ce compte : le module 14 tranche entre les deux (`cahier/2-base-de-donnees/actions_traitees_de_la_societe.md` le note).
 - Tranché par le coordinateur (08/12/2026) : le rejeu d'une demande dont le résultat est sorti de la vue de son auteur, alors que les contrôles de la demande neuve passent, répond comme une donnée absente, sans rien en rendre (`paiements-et-avoirs.md`, « Demandes répétées », dépôt principal, commit 2a0e1e9e) ; la maquette le fait déjà.
 - `etablissement.suspendre` est placé au module 2, avec les gestes de l'éditeur (accepté par le coordinateur).
 

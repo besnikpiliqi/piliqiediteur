@@ -1,3 +1,4 @@
+'use strict';
 /* ===================================================================
    Maquette unique (2/2) : écrans partagés cabinet / société
    (Charges, TVA, Stock et occasions), pièces des boutiques,

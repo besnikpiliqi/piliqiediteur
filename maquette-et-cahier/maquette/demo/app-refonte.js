@@ -1,3 +1,4 @@
+'use strict';
 /* ==================================================================
    REFONTE · vague 1 : le socle commun à tous les écrans de PILIQI
    Rien n'est retiré : chaque écran garde ses colonnes, ses boutons, ses
@@ -146,4 +147,4 @@ function apresRenduRefonte() {
   marquerRecherche(root);
 }
 const renderAvantRefonte = render;
-render = function () { renderAvantRefonte.apply(this, arguments); try { apresRenduRefonte(); } catch (e) { console.warn('refonte', e); } };
+render = function (...a) { renderAvantRefonte(...a); try { apresRenduRefonte(); } catch (e) { console.warn('refonte', e); } };

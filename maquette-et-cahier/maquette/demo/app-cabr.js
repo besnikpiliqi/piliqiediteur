@@ -1,3 +1,4 @@
+'use strict';
 /* ==================================================================
    ESPACE DU CABINET : les écrans réels du panneau « cabinet » de PILIQI
    (CabinetPanelProvider, dépôt en lecture seule) : tableau de bord,

@@ -1,3 +1,4 @@
+'use strict';
 /* ==================================================================
    CHARGES : la page réelle de PILIQI (App\Filament\PageDesCharges,
    modèle C1). La même page sert la société (propriétaire,

@@ -15,16 +15,25 @@
    - cible(tx, donnees, session, outils) : pour un geste à jeton (obligatoire), et pour lui seul, tout contrôle qui porte
      sur l'auteur : la recherche de la cible dans la portée de la session, ses autorisations et les cases qu'il peut
      donner, qui lèvent Introuvable, RefusAutorisation ou le refus d'une action ; le serveur l'appelle avant l'action
-     comme avant le rejeu, et l'action comme le rejeu reçoivent son résultat dans outils.cible : un jeton rejoué ne rend
-     son résultat qu'après les mêmes contrôles qu'une demande neuve. Aucun contrôle qui porte sur l'auteur ne va dans
-     l'action, que le rejeu ne refait pas (plan, 1.9) ;
+     comme avant le rejeu, dans la transaction en lecture seule, et l'action comme le rejeu reçoivent son résultat dans
+     outils.cible, qui n'est que des données (ni fonction, ni transaction, ni lecteur : le serveur le vérifie) : un
+     jeton rejoué ne rend son résultat qu'après les mêmes contrôles qu'une demande neuve. Aucun contrôle qui porte sur
+     l'auteur ne va dans l'action, que le rejeu ne refait pas (plan, 1.9) : C9 refuse dans l'action d'un geste à jeton
+     tout appel d'un contrôle de l'auteur, et le serveur y lève quand l'action lit un droit de son auteur (son
+     affectation, une case de son affectation, une autorisation de société) ;
    - rejouer(trace, donnees, session, outils) : pour un geste à jeton (obligatoire), et pour lui seul, le résultat d'une
      demande déjà traitée, sans la transaction : il ne lit que par outils.lire (la portée de la session), par
      outils.resultat (la ligne de la trace, que le serveur a relue dans la portée : il répond Introuvable avant le rejeu
      quand l'auteur ne la voit plus) et par outils.ecritsParLaDemande(table) (les lignes que cette demande a créées, par
      le jeton et l'empreinte qu'elles gardent, dans la portée du jeton) ; il n'écrit rien, et le serveur refuse de
-     publier une ligne que l'auteur ne voit pas. Aucun fichier des gestes ne nomme le moteur, même par __base (C7) :
-     la cible et l'action lisent par tx, le rejeu par ses outils ;
+     publier une ligne que l'auteur ne voit pas. Le serveur l'appelle dans la transaction en lecture seule : une
+     écriture, même par une transaction qu'il aurait reçue, lève et annule tout. Aucun fichier des gestes ne nomme le
+     moteur, même par __base (C7) : la cible et l'action lisent par tx, le rejeu par ses outils ;
+   - reponse : pour un geste à jeton (obligatoire), et pour lui seul, la forme de son résultat, champ par champ, hors de
+     type, id et session : 'valeur' (des données, ni fonction ni objet qui en porte) ou { reference: '<table>' } (l'uuid
+     d'une ligne de cette table, ou null). Le serveur la tient pour la demande neuve comme pour le rejeu : seuls ses champs
+     sortent, un champ non déclaré est une erreur du code ; chaque référence se relit dans la portée de la session, et
+     une ligne que l'auteur ne voit pas rend Introuvable, sans rien rendre ;
    - confirmation(resultat, donnees) : la clé et les paramètres du message de confirmation (facultatif), calculés dans
      la transaction, avant sa validation.
 
@@ -37,12 +46,47 @@ const GESTES = (() => {
   'use strict';
 
   const ESPACES = Object.freeze(['public', 'lien', 'etablissement', 'societe', 'cabinet']);
-  const CHAMPS = Object.freeze(['espace', 'autorisation', 'jeton', 'avant', 'session', 'cible', 'action', 'rejouer', 'confirmation']);
+  const CHAMPS = Object.freeze(['espace', 'autorisation', 'jeton', 'avant', 'session', 'cible', 'action', 'rejouer', 'reponse', 'confirmation']);
+  /** Les champs du résultat que le serveur lit lui-même, hors de la forme de la réponse. */
+  const CHAMPS_DU_SERVEUR = Object.freeze(['type', 'id', 'uuid', 'session']);
   const catalogue = new Map();
   let scelle = false;
 
   function erreur(texte) {
     return new ErreurTechnique(`GESTES : ${texte}`, { motif: 'gestes' });
+  }
+
+  /** Vrai pour une table du schéma qui désigne ses lignes par un uuid (sa colonne uuid, ou son id quand il en est un). */
+  function aUnUuid(table) {
+    if (typeof table !== 'string' || !Object.prototype.hasOwnProperty.call(SCHEMA.tables, table)) {
+      return false;
+    }
+    const colonnes = SCHEMA.tables[table].colonnes;
+    return (colonnes.uuid !== undefined && colonnes.uuid.type === 'uuid') || (colonnes.id !== undefined && colonnes.id.type === 'uuid');
+  }
+
+  /**
+   * La forme de la réponse d'un geste à jeton, contrôlée et gelée : un objet simple, champ → 'valeur' ou
+   * { reference: '<table>' } ; aucun champ que le serveur lit lui-même (type, id, uuid, session) ni qui finit par
+   * « _id » ; une référence vise une table du schéma désignée par un uuid.
+   */
+  function formeDeLaReponse(nom, reponse) {
+    if (reponse === null || typeof reponse !== 'object' || Array.isArray(reponse)) {
+      throw erreur(`${nom} : reponse est un objet champ → 'valeur' ou { reference: '<table>' }`);
+    }
+    return Object.freeze(Object.fromEntries(Object.keys(reponse).map((champ) => {
+      if (!/^[a-z][a-z0-9_]*$/u.test(champ) || CHAMPS_DU_SERVEUR.includes(champ) || champ.endsWith('_id')) {
+        throw erreur(`${nom} : reponse ne déclare pas le champ ${champ} (type, id, uuid et session sont au serveur ; aucun *_id ne sort)`);
+      }
+      const sorte = reponse[champ];
+      if (sorte === 'valeur') {
+        return [champ, 'valeur'];
+      }
+      if (sorte === null || typeof sorte !== 'object' || Array.isArray(sorte) || Object.keys(sorte).join(',') !== 'reference' || !aUnUuid(sorte.reference)) {
+        throw erreur(`${nom} : le champ ${champ} de reponse vaut 'valeur' ou { reference: '<table du schéma désignée par un uuid>' }`);
+      }
+      return [champ, Object.freeze({ reference: sorte.reference })];
+    })));
   }
 
   /** Déclare un geste, une seule fois, avant le scellement du catalogue ; sa définition est gelée. */
@@ -99,6 +143,14 @@ const GESTES = (() => {
     if (typeof definition.rejouer === 'function' && definition.rejouer.length > 4) {
       throw erreur(`${nom} : rejouer(trace, donnees, session, outils) ne reçoit pas la transaction`);
     }
+    const reponse = definition.reponse === undefined ? null : definition.reponse;
+    if (jeton !== null && reponse === null) {
+      throw erreur(`${nom} : un geste à jeton déclare la forme de sa réponse (reponse), que le serveur tient au rejeu comme à la demande neuve`);
+    }
+    if (jeton === null && reponse !== null) {
+      throw erreur(`${nom} : reponse n'existe que pour un geste à jeton`);
+    }
+    const forme = reponse === null ? null : formeDeLaReponse(nom, reponse);
     if (definition.session !== undefined && typeof definition.session !== 'boolean') {
       throw erreur(`${nom} : session est un booléen`);
     }
@@ -112,6 +164,7 @@ const GESTES = (() => {
       cible: definition.cible || null,
       action: definition.action,
       rejouer: definition.rejouer || null,
+      reponse: forme,
       confirmation: definition.confirmation || null,
     }));
   }

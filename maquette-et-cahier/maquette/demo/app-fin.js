@@ -1,3 +1,4 @@
+'use strict';
 /* ===================================================================
    Piliqi · maquette unique — sociétés boutiques, rôles, TVA générique,
    charges reliées au cabinet. Chargé après app-soc.js (surcharge des

@@ -1,3 +1,4 @@
+'use strict';
 /* ------------------------------------------------------------------ démarrage */
 /* le cabinet lit, trie et filtre la liste des clients d'un établissement, sans rien y changer */
 for (const t of ['A', 'CH', 'I']) GESTES_CLIENTS_LECTURE[t].forEach(k => GESTES_CAB[t].add(k));

@@ -1,3 +1,4 @@
+'use strict';
 /* ===================================================================
    Espace cabinet (1/2) : aides communes, pages du cabinet, dossier,
    synthèse, pièces, banque

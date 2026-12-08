@@ -1,14 +1,19 @@
 /* La session et sa portée (plan, 1.6 et 1.11 ; étapes 1c et 1d) : elle se relit depuis les tables à chaque appel ;
    une session qui ne tient plus (compte suspendu, retiré, sessions du compte fermées depuis, numéro des sessions
    forgé, établissement qu'il n'ouvre pas, espace qui n'est pas le sien, champ forgé) vaut « public » et s'efface ;
-   seuls connexion.demonstration, espace.ouvrir et deconnexion l'écrivent, par la plume que le serveur a prise. La
-   fermeture des sessions par les gestes est dans fermeture-des-sessions.test.js. */
+   seuls connexion.demonstration, espace.ouvrir et deconnexion l'écrivent, par la plume que le serveur a prise ;
+   jusqu'à la validation de sa transaction, l'onglet lit la session d'avant, et une session d'un geste annulé que le
+   stockage refuse de remettre et d'effacer ne se lit plus (troisième contrôle, N2). La fermeture des sessions par les
+   gestes est dans fermeture-des-sessions.test.js. */
 'use strict';
 
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const { ouvrirUnePage, simple, INSTANT_DU_MONDE } = require('./plateau.js');
 const { chargerLaPage } = require('./charger.js');
+const { fauxIndexedDB, laisserPasser } = require('./faux-navigateur.js');
+
+const CLE = 'piliqi-session';
 
 const PUBLIQUE = Object.freeze({
   user_id: null, espace: 'public', societe_id: null, etablissement_id: null, dossier_id: null, deux_facteurs_le: null, connecte_le: null,
@@ -276,4 +281,121 @@ test('deux onglets ont chacun leur session', async () => {
   await premier.appeler('espace.ouvrir', { espace: 'etablissement', etablissement: premier.uuids.A2 });
   assert.equal(second.page.__base.session.courante().user_id, second.ids.vendA1);
   assert.equal(second.page.__base.session.courante().etablissement_id, second.ids.A1);
+});
+
+/* ---------- La session écrite attend la validation de sa transaction (troisième contrôle, N2) ---------- */
+
+/**
+ * Un stockage d'onglet en mémoire dont on règle les pannes : `ecrituresPermises` écritures ou effacements réussissent
+ * encore (Infinity : toutes), puis chacun lève ; `lectures` compte les getItem.
+ */
+function stockageQuiTombe() {
+  const valeurs = new Map();
+  const etat = { ecrituresPermises: Infinity, lectures: 0 };
+  const consommer = (nom) => {
+    if (etat.ecrituresPermises <= 0) {
+      throw Object.assign(new Error(`${nom} refusé`), { name: 'QuotaExceededError' });
+    }
+    etat.ecrituresPermises -= 1;
+  };
+  return {
+    etat,
+    getItem: (cle) => {
+      etat.lectures += 1;
+      return valeurs.has(cle) ? valeurs.get(cle) : null;
+    },
+    setItem: (cle, valeur) => {
+      consommer('setItem');
+      valeurs.set(cle, String(valeur));
+    },
+    removeItem: (cle) => {
+      consommer('removeItem');
+      valeurs.delete(cle);
+    },
+  };
+}
+
+/** Appelle un geste et relève, à chaque tour de la boucle des événements jusqu'à sa réponse, ce que l'onglet lit. */
+async function lecturesPendant(plateau, geste, donnees) {
+  const vues = [];
+  const ecrites = new Set();
+  let reponse = null;
+  const promesse = plateau.appeler(geste, donnees).then((recue) => {
+    reponse = recue;
+  });
+  while (reponse === null) {
+    vues.push(JSON.stringify([simple(plateau.page.Session.courante()).compte, plateau.page.__base.session.courante().user_id]));
+    ecrites.add(plateau.stockage.getItem(CLE));
+    await laisserPasser(1);
+  }
+  await promesse;
+  return { reponse, vues: [...new Set(vues)].map((vue) => JSON.parse(vue)), ecrites: [...ecrites] };
+}
+
+test('N2 a : tant que sa transaction n\'est pas validée, la session écrite ne se lit pas ; IndexedDB plein, la connexion est refusée et la session d\'avant revient', async () => {
+  const disque = fauxIndexedDB();
+  const plateau = await ouvrirUnePage({ session: 'P@societe', indexedDB: disque.indexedDB, IDBKeyRange: disque.IDBKeyRange });
+  const avant = plateau.stockage.getItem(CLE);
+  const photo = plateau.photo();
+  disque.regler({ quota: 0 });
+  const refusee = await lecturesPendant(plateau, 'connexion.demonstration', { compte: plateau.uuids.vendA2 });
+  assert.equal(refusee.reponse.ok, false);
+  assert.equal(refusee.ecrites.some((texte) => texte !== null && JSON.parse(texte).user_id === plateau.ids.vendA2), true, 'la nouvelle session est écrite dans le stockage avant la validation');
+  assert.deepEqual(refusee.vues, [[plateau.uuids.pA, plateau.ids.pA]], 'l\'onglet ne lit que la session d\'avant');
+  assert.equal(plateau.stockage.getItem(CLE), avant);
+  assert.equal(plateau.photo(), photo);
+
+  disque.regler({ quota: null });
+  const validee = await lecturesPendant(plateau, 'connexion.demonstration', { compte: plateau.uuids.vendA2 });
+  assert.equal(validee.reponse.ok, true);
+  assert.deepEqual(validee.vues, [[plateau.uuids.pA, plateau.ids.pA]], 'même quand elle sera validée, la session écrite attend sa validation');
+  assert.equal(simple(plateau.page.Session.courante()).compte, plateau.uuids.vendA2);
+  assert.equal(plateau.page.__base.session.courante().user_id, plateau.ids.vendA2);
+});
+
+test('N2 c : le stockage refuse de remettre puis d\'effacer la session d\'un geste annulé ; l\'onglet n\'en lit plus aucune, jusqu\'à la prochaine écriture réussie', async () => {
+  const disque = fauxIndexedDB();
+  const stockage = stockageQuiTombe();
+  const plateau = await ouvrirUnePage({ session: 'P@societe', indexedDB: disque.indexedDB, IDBKeyRange: disque.IDBKeyRange, stockage });
+  const photo = plateau.photo();
+  disque.regler({ quota: 0 });
+  stockage.etat.ecrituresPermises = 1;
+  const reponse = await plateau.appeler('connexion.demonstration', { compte: plateau.uuids.vendA2 });
+  assert.equal(reponse.ok, false);
+  assert.equal(plateau.photo(), photo);
+  assert.equal(JSON.parse(stockage.getItem(CLE)).user_id, plateau.ids.vendA2, 'le stockage garde la session du geste annulé, qui tiendrait');
+  assert.deepEqual(simple(plateau.page.Session.courante()), {
+    espace: 'public', compte: null, societe: null, etablissement: null, dossier: null, deux_facteurs_le: null, connecte_le: null,
+  });
+  assert.deepEqual(simple(plateau.page.__base.session.courante()), PUBLIQUE);
+  assert.equal(simple(plateau.page.Session.portee()).compte, null);
+  const lectures = stockage.etat.lectures;
+  assert.equal((await plateau.appeler('deconnexion', {})).refus.cle_message, 'page.introuvable', 'le serveur ne lit pas non plus la session annulée');
+  assert.equal(stockage.etat.lectures, lectures, 'la session annulée ne se relit pas dans le stockage');
+
+  stockage.etat.ecrituresPermises = Infinity;
+  disque.regler({ quota: 0 });
+  assert.equal((await plateau.appeler('connexion.demonstration', { compte: plateau.uuids.vendA1 })).ok, false);
+  assert.equal(stockage.getItem(CLE), null, 'un geste suivant annulé efface la session annulée : il ne la remet pas');
+  assert.deepEqual(simple(plateau.page.__base.session.courante()), PUBLIQUE);
+
+  disque.regler({ quota: null });
+  assert.equal((await plateau.appeler('connexion.demonstration', { compte: plateau.uuids.vendA1 })).ok, true);
+  assert.equal(simple(plateau.page.Session.courante()).compte, plateau.uuids.vendA1, 'la prochaine écriture réussie se lit');
+});
+
+test('N2 c : une session qui ne tient plus et que le stockage refuse d\'effacer ne se lit plus, jusqu\'à la prochaine écriture réussie', async () => {
+  const stockage = stockageQuiTombe();
+  const plateau = await ouvrirUnePage({ session: 'V@A1', stockage });
+  const brute = JSON.parse(stockage.getItem(CLE));
+  stockage.setItem(CLE, JSON.stringify({ ...brute, numero_des_sessions: brute.numero_des_sessions + 1 }));
+  stockage.etat.ecrituresPermises = 0;
+  assert.deepEqual(simple(plateau.page.__base.session.courante()), PUBLIQUE);
+  assert.notEqual(stockage.getItem(CLE), null, 'le stockage a refusé de l\'effacer');
+  const lectures = stockage.etat.lectures;
+  assert.deepEqual(simple(plateau.page.__base.session.courante()), PUBLIQUE);
+  assert.equal(stockage.etat.lectures, lectures, 'l\'onglet ne relit plus la session qu\'il n\'a pas pu effacer');
+  stockage.etat.ecrituresPermises = Infinity;
+  assert.equal((await plateau.appeler('connexion.demonstration', { compte: plateau.uuids.vendA1 })).ok, true);
+  assert.equal(plateau.page.__base.session.courante().user_id, plateau.ids.vendA1);
 });

@@ -3165,7 +3165,7 @@ const Numeros = (() => {
 /* Schéma de la base de la maquette, généré par maquette/outils/generer_schema.py depuis cahier/2-base-de-donnees.md.
    Ne pas modifier à la main : changer cahier/2, relancer le script et relire le diff (plan, 1.3 ; contrôle C1). */
 const SCHEMA = Object.freeze({
-  version: '57fcfb807ca842fe54b0ed67e4acb7e970cc12c78ec9af7f7cfddcd981550e49',
+  version: 'd24abd495db9156d0cbdec9118f21cf8b67dfd5bfa559f6716d9050798542ce3',
   tables: {
     actions_traitees: {
       partie: 6,
@@ -9311,7 +9311,7 @@ const SCHEMA = Object.freeze({
         email: { type: 'varchar', longueur: 255, nul: true, defaut: null },
         email_verified_at: { type: 'timestamptz', nul: true, defaut: null },
         password: { type: 'varchar', longueur: 255, nul: false, defaut: null, secret: true },
-        mot_de_passe_est_l_identifiant: { type: 'boolean', nul: false, defaut: false },
+        mot_de_passe_est_l_identifiant: { type: 'boolean', nul: false, defaut: false, vue_de_l_equipe: true },
         code_du_courrier_saisi_le: { type: 'timestamptz', nul: true, defaut: null },
         cree_par: { type: 'bigint', nul: true, defaut: null },
         premiere_connexion_le: { type: 'timestamptz', nul: true, defaut: null },
@@ -11705,6 +11705,7 @@ const Moteur = (() => {
         maintenant: horloge(),
         enEchec: null,
         fermee: false,
+        lectureSeule: false,
       };
     }
 
@@ -12007,7 +12008,13 @@ const Moteur = (() => {
       return numero;
     }
 
-    /** L'interface d'une transaction ; chaque appel qui échoue met la transaction en échec, comme PostgreSQL. */
+    /**
+     * L'interface d'une transaction ; chaque appel qui échoue met la transaction en échec, comme PostgreSQL. Pendant
+     * enLectureSeule(fn), comme dans une transaction READ ONLY de PostgreSQL, toute écriture (insertion, modification,
+     * suppression, vidage, verrou, numéro suivant) et tout tirage (tirer, uuid) lève avant d'agir, sans qu'aucun
+     * compteur n'avance, et met la transaction en échec : le serveur y fait ses contrôles, la cible d'un geste et le
+     * rejeu d'une demande déjà traitée (base/serveur.js).
+     */
     function interfaceDe(etatTx) {
       const garder = (operation) => (...argumentsDeLOperation) => {
         if (etatTx.fermee) {
@@ -12023,12 +12030,18 @@ const Moteur = (() => {
           throw erreur;
         }
       };
+      const ecrire = (nom, operation) => garder((...argumentsDeLOperation) => {
+        if (etatTx.lectureSeule) {
+          throw technique(`${nom} : la transaction est en lecture seule (contrôles, cible et rejeu d'un geste)`, { motif: 'lecture_seule' });
+        }
+        return operation(...argumentsDeLOperation);
+      });
       return Object.freeze({
-        inserer: garder((table, valeurs) => inserer(etatTx, table, valeurs)),
-        modifier: garder((table, cle, valeurs) => modifier(etatTx, table, cle, valeurs)),
-        supprimer: garder((table, cle) => supprimer(etatTx, table, cle)),
-        vider: garder((table) => vider(etatTx, table)),
-        verrouiller: garder((table, cle) => {
+        inserer: ecrire('inserer', (table, valeurs) => inserer(etatTx, table, valeurs)),
+        modifier: ecrire('modifier', (table, cle, valeurs) => modifier(etatTx, table, cle, valeurs)),
+        supprimer: ecrire('supprimer', (table, cle) => supprimer(etatTx, table, cle)),
+        vider: ecrire('vider', (table) => vider(etatTx, table)),
+        verrouiller: ecrire('verrouiller', (table, cle) => {
           compileeDe(table, true);
           if (unDans(etatTx, table, cle) === null) {
             throw technique(`${table} : ligne introuvable à verrouiller`, { table, motif: 'ligne_introuvable' });
@@ -12036,10 +12049,22 @@ const Moteur = (() => {
         }),
         lire: garder((table, filtre) => lireDans(etatTx, table, filtre)),
         un: garder((table, cle) => unDans(etatTx, table, cle)),
-        numeroSuivant: garder((etablissementId, typeDocument, cleDePeriode) => numeroSuivant(etatTx, etablissementId, typeDocument, cleDePeriode)),
+        numeroSuivant: ecrire('numeroSuivant', (etablissementId, typeDocument, cleDePeriode) => numeroSuivant(etatTx, etablissementId, typeDocument, cleDePeriode)),
         maintenant: () => etatTx.maintenant,
-        tirer: garder(() => tirer()),
-        uuid: garder(() => tirerUnUuid()),
+        tirer: ecrire('tirer', () => tirer()),
+        uuid: ecrire('uuid', () => tirerUnUuid()),
+        enLectureSeule: garder((fn) => {
+          if (typeof fn !== 'function') {
+            throw technique('enLectureSeule(fn) : fn est une fonction');
+          }
+          const avant = etatTx.lectureSeule;
+          etatTx.lectureSeule = true;
+          try {
+            return fn();
+          } finally {
+            etatTx.lectureSeule = avant;
+          }
+        }),
       });
     }
 
@@ -12733,6 +12758,17 @@ const Session = (() => {
   let stockage = stockageEnMemoire();
   let stockageBranche = false;
   let plumePrise = false;
+  /**
+   * L'écriture de la session qui attend la validation de sa transaction (la plume) : { avant }, le texte de la session
+   * d'avant (null sans session), que l'onglet lit jusqu'à la validation ; null quand aucune n'attend.
+   */
+  let enAttente = null;
+  /**
+   * Vrai quand le stockage garde une session que l'onglet ne doit plus lire (une session d'un geste annulé, ou une
+   * session qui ne tient plus) et qu'il refuse de la remettre ou de l'effacer : la lecture rend alors « aucune
+   * session », jusqu'à la prochaine écriture ou au prochain effacement réussi.
+   */
+  let annulee = false;
 
   /** Branche le stockage de l'onglet (sessionStorage), une seule fois, avant toute lecture. */
   function brancherStockage(nouveau) {
@@ -12746,12 +12782,23 @@ const Session = (() => {
     stockageBranche = true;
   }
 
+  /**
+   * La session brute que l'onglet lit : la session d'avant tant qu'une écriture attend sa validation, aucune quand la
+   * session est annulée, sinon celle du stockage ; null quand il n'y en a pas, ou quand le stockage refuse de la lire.
+   */
   function lireBrute() {
-    let texte = null;
-    try {
-      texte = stockage.getItem(CLE);
-    } catch (erreur) {
+    if (annulee) {
       return null;
+    }
+    let texte = null;
+    if (enAttente !== null) {
+      texte = enAttente.avant;
+    } else {
+      try {
+        texte = stockage.getItem(CLE);
+      } catch (erreur) {
+        return null;
+      }
     }
     if (typeof texte !== 'string') {
       return null;
@@ -12763,11 +12810,21 @@ const Session = (() => {
     }
   }
 
+  /**
+   * Efface la session que lit l'onglet, qui ne tient plus. Pendant une écriture en attente, c'est la session d'avant :
+   * elle ne reviendra pas si la transaction échoue (le stockage, qui tient déjà la nouvelle, n'est pas touché). Un
+   * stockage qui refuse d'effacer annule la session : l'onglet n'en lit plus aucune.
+   */
   function effacer() {
+    if (enAttente !== null) {
+      enAttente.avant = null;
+      return;
+    }
     try {
       stockage.removeItem(CLE);
+      annulee = false;
     } catch (erreur) {
-      /* Un stockage bloqué ne garde rien : il n'y a rien à effacer. */
+      annulee = true;
     }
   }
 
@@ -12836,9 +12893,9 @@ const Session = (() => {
 
   /**
    * La plume de la session : base/serveur.js la prend une seule fois, à son chargement. Elle lit la session brute et la
-   * remplace dans la transaction du geste, avant sa validation (plan, 1.9, étape 6) : un stockage qui refuse d'écrire
-   * lève, ce qui annule toute la transaction, et la fonction qu'elle rend remet la session d'avant quand la transaction
-   * échoue après coup.
+   * remplace dans la transaction du geste, avant sa validation (plan, 1.9, étape 7) : un stockage qui refuse d'écrire
+   * lève, ce qui annule toute la transaction ; la session écrite attend la validation, l'onglet lisant jusque-là la
+   * session d'avant, et l'écriture qu'elle rend se valide avec la transaction ou s'annule quand la transaction échoue.
    */
   function prendreLaPlume() {
     if (plumePrise) {
@@ -12847,32 +12904,53 @@ const Session = (() => {
     plumePrise = true;
     return Object.freeze({
       /**
-       * Remplace la session de l'onglet par `session` (null l'efface). Une session mal formée, ou un stockage qui refuse
-       * de lire ou d'écrire, lève une erreur et ne change rien. Rend la fonction qui remet la session d'avant, telle que
-       * le stockage la tenait ; quand le stockage refuse aussi de la remettre, la session s'efface, pour qu'aucune session
-       * d'un geste annulé ne reste ouverte.
+       * Écrit `session` (null l'efface) dans le stockage de l'onglet, en attente de la validation de la transaction :
+       * jusque-là, l'onglet lit encore la session d'avant. Une session mal formée, une écriture qui attend déjà, ou un
+       * stockage qui refuse de lire ou d'écrire, lève une erreur et ne change rien. Rend l'écriture : valider() la rend
+       * lisible ; annuler() remet la session d'avant, ou l'efface quand le stockage refuse de la remettre, ou l'annule
+       * quand il refuse aussi de l'effacer (l'onglet ne lit alors aucune session) : aucune session d'un geste annulé ne
+       * reste ouverte. L'une ou l'autre ne compte qu'une fois.
        */
       remplacer(session) {
         if (session !== null && !__base.sessions.bienFormee(session)) {
           throw new ErreurTechnique('session mal formée', { motif: 'session' });
         }
-        const avant = stockage.getItem(CLE);
+        if (enAttente !== null) {
+          throw new ErreurTechnique('une écriture de la session attend déjà la validation de sa transaction', { motif: 'session' });
+        }
+        const avant = annulee ? null : stockage.getItem(CLE);
         if (session === null) {
           stockage.removeItem(CLE);
         } else {
           stockage.setItem(CLE, JSON.stringify(session));
         }
-        return () => {
-          try {
-            if (typeof avant === 'string') {
-              stockage.setItem(CLE, avant);
-            } else {
-              stockage.removeItem(CLE);
+        const attente = { avant: typeof avant === 'string' ? avant : null };
+        enAttente = attente;
+        return Object.freeze({
+          valider() {
+            if (enAttente !== attente) {
+              return;
             }
-          } catch (erreur) {
-            effacer();
-          }
-        };
+            enAttente = null;
+            annulee = false;
+          },
+          annuler() {
+            if (enAttente !== attente) {
+              return;
+            }
+            enAttente = null;
+            try {
+              if (attente.avant === null) {
+                stockage.removeItem(CLE);
+              } else {
+                stockage.setItem(CLE, attente.avant);
+              }
+              annulee = false;
+            } catch (erreur) {
+              effacer();
+            }
+          },
+        });
       },
       brute: lireBrute,
     });
@@ -12922,7 +13000,10 @@ const Session = (() => {
    json ») de même : l'uuid quand la session voit la ligne, sinon null (une liste d'uuid ne garde que ceux qu'elle
    voit, sans dire combien manquent) ; une colonne « vue de la société », qui dit quelque chose des autres
    établissements (est_etablissement_principal), ne sort qu'au propriétaire et à l'administrateur de tous les
-   établissements, null pour tout autre compte. Une ligne s'y désigne par son uuid (parUuid), jamais par son id. */
+   établissements, null pour tout autre compte ; une colonne « vue de l'équipe » d'un compte
+   (mot_de_passe_est_l_identifiant) ne sort qu'au compte lui-même, au propriétaire et, dans le panneau d'un
+   établissement, au responsable pour un vendeur ou un observateur de cet établissement, null pour tout autre compte.
+   Une ligne s'y désigne par son uuid (parUuid), jamais par son id. */
 
 /* Les noms polymorphes (NomsPolymorphes, cahier/2, « Références polymorphes ») : la seule liste, lue dans SCHEMA. */
 __base.definir('polymorphes', (() => {
@@ -13123,8 +13204,10 @@ __base.definir('lectures', (() => {
   }
 
   const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/u;
-  /** La clé du mémo d'un appel qui garde « voit toute la société » (aucune table ne porte ce nom). */
-  const VOIT_TOUTE_LA_SOCIETE = ' voit toute la société';
+  /** La clé du mémo d'un appel qui garde le contexte de la session (aucune table ne porte ce nom). */
+  const CONTEXTE_DE_L_APPEL = ' contexte de l\'appel';
+  /** Les rôles d'un compte dont le responsable de son établissement lit une colonne « vue de l'équipe ». */
+  const ROLES_VUS_PAR_LE_RESPONSABLE = Object.freeze(['vendeur', 'observateur']);
 
   /** Vrai quand la valeur a le type de la colonne de clé (une clé forgée d'un autre type ne vise rien). */
   function valeurDeCle(definition, valeur) {
@@ -13247,8 +13330,10 @@ __base.definir('lectures', (() => {
   /**
    * Comment une ligne de la table se projette : la liste de ses colonnes, chacune { colonne, cle, sorte, table?, type?,
    * references? } ; sorte : valeur (recopiée), designation (l'uuid de la ligne), reference (vers `table`), polymorphe
-   * (vers la table du nom de la colonne `type`), json (une valeur json et ses `references` déclarées) ou
-   * vue_de_la_societe (recopiée pour qui voit toute la société, null sinon). Les colonnes omises n'y sont pas.
+   * (vers la table du nom de la colonne `type`), json (une valeur json et ses `references` déclarées),
+   * vue_de_la_societe (recopiée pour qui voit toute la société, null sinon) ou vue_de_l_equipe (recopiée pour le
+   * compte lui-même, le propriétaire et le responsable d'un vendeur ou d'un observateur, null sinon). Les colonnes
+   * omises n'y sont pas.
    */
   function projectionDe(table) {
     if (!projections.has(table)) {
@@ -13285,6 +13370,10 @@ __base.definir('lectures', (() => {
         }
         if (def.vue_de_la_societe === true) {
           sortie.push({ colonne, cle: colonne, sorte: 'vue_de_la_societe' });
+          return;
+        }
+        if (def.vue_de_l_equipe === true) {
+          sortie.push({ colonne, cle: colonne, sorte: 'vue_de_l_equipe' });
           return;
         }
         if (Array.isArray(def.references)) {
@@ -13330,13 +13419,31 @@ __base.definir('lectures', (() => {
       return new Set(visiblesPar(memo, table).values());
     }
 
+    /** Le contexte de la session, construit une fois par appel. */
+    function contexteDe(memo) {
+      if (!memo.has(CONTEXTE_DE_L_APPEL)) {
+        const { lecteur, portee } = fournisseur();
+        memo.set(CONTEXTE_DE_L_APPEL, contexte(lecteur, portee));
+      }
+      return memo.get(CONTEXTE_DE_L_APPEL);
+    }
+
     /** Vrai quand la session voit toute la société : le propriétaire, ou l'administrateur de tous les établissements. */
     function voitTouteLaSociete(memo) {
-      if (!memo.has(VOIT_TOUTE_LA_SOCIETE)) {
-        const { lecteur, portee } = fournisseur();
-        memo.set(VOIT_TOUTE_LA_SOCIETE, contexte(lecteur, portee).accesATous() === true);
+      return contexteDe(memo).accesATous() === true;
+    }
+
+    /**
+     * Vrai quand la session lit une colonne « vue de l'équipe » du compte `compte` (cahier/2 ; comptes-et-equipe.md,
+     * « Premier mot de passe ») : le compte lui-même (son profil), le propriétaire, et, dans le panneau d'un
+     * établissement, son responsable pour un compte qui y est vendeur ou observateur ; aucun autre compte.
+     */
+    function voitLEquipe(memo, compte) {
+      const c = contexteDe(memo);
+      if (compte.id === c.portee.user_id || estProprietaire(c)) {
+        return true;
       }
-      return memo.get(VOIT_TOUTE_LA_SOCIETE);
+      return dansLEspace(c, 'etablissement') && c.roleIci() === 'responsable' && ROLES_VUS_PAR_LE_RESPONSABLE.includes(roleIciDe(c, compte));
     }
 
     /** Une référence déclarée dans une valeur json : l'uuid quand la session voit la ligne, sinon null. */
@@ -13376,6 +13483,10 @@ __base.definir('lectures', (() => {
         }
         if (element.sorte === 'vue_de_la_societe') {
           projetee[element.cle] = voitTouteLaSociete(memo) ? valeur : null;
+          return;
+        }
+        if (element.sorte === 'vue_de_l_equipe') {
+          projetee[element.cle] = voitLEquipe(memo, ligne) ? valeur : null;
           return;
         }
         if (element.sorte === 'json') {
@@ -13476,9 +13587,11 @@ __base.definir('lp', (() => {
    * activités, leur période d'activité ouverte et le nombre de leurs responsables, vendeurs et observateurs actifs ;
    * est_etablissement_principal, qui dit quelque chose des autres établissements (cahier/2, « vue de la société »),
    * seulement au propriétaire et à l'administrateur de tous les établissements, null pour un administrateur d'une
-   * sélection, comme Lire ; les
-   * comptes qu'il gère : pour le propriétaire, les administrateurs (avec leur portée) et les comptes de membre, jamais
-   * lui-même ni l'expert-comptable de la société ; pour un administrateur, les comptes de membre de sa portée.
+   * sélection, comme Lire ; les comptes qu'il gère : pour le propriétaire, les administrateurs (avec leur portée) et
+   * les comptes de membre, jamais lui-même ni l'expert-comptable de la société ; pour un administrateur, les comptes de
+   * membre de sa portée. mot_de_passe_est_l_identifiant (cahier/2, « vue de l'équipe » ; comptes-et-equipe.md, « Premier
+   * mot de passe ») seulement au propriétaire, null pour un administrateur : la liste de l'équipe ne l'indique qu'au
+   * propriétaire et, dans le panneau de son établissement, au responsable d'un vendeur ou d'un observateur (Lire).
    * Hors de l'espace de la société : Introuvable ; un autre compte de l'espace de la société : RefusAutorisation.
    */
   function adminEtablissementsEtMembres(lecteur, session) {
@@ -13492,6 +13605,7 @@ __base.definir('lp', (() => {
     const portee = __base.comptes.porteeAdministration(lecteur, moi);
     const dansLaPortee = new Set(portee);
     const voitTouteLaSociete = __base.comptes.accesATous(lecteur, moi);
+    const voitLEquipe = moi.role_societe === 'proprietaire';
     const comptes = lecteur.lire('users', (ligne) => ligne.societe_id === moi.societe_id);
     const membres = comptes.filter((compte) => compte.role_societe === 'membre');
     const affectationDuMembre = (compte) => lecteur.lire('affectations', (ligne) => ligne.user_id === compte.id
@@ -13538,7 +13652,7 @@ __base.definir('lp', (() => {
           etablissements: tous ? null : Object.freeze(affectations.map((affectation) => affectation.etablissement_id).sort((a, b) => a - b).map(uuidDe)),
           statut: compte.statut,
           derniere_connexion_le: compte.derniere_connexion_le,
-          mot_de_passe_est_l_identifiant: compte.mot_de_passe_est_l_identifiant,
+          mot_de_passe_est_l_identifiant: voitLEquipe ? compte.mot_de_passe_est_l_identifiant : null,
         }));
       });
     }
@@ -13556,7 +13670,7 @@ __base.definir('lp', (() => {
         etablissements: null,
         statut: compte.statut,
         derniere_connexion_le: compte.derniere_connexion_le,
-        mot_de_passe_est_l_identifiant: compte.mot_de_passe_est_l_identifiant,
+        mot_de_passe_est_l_identifiant: voitLEquipe ? compte.mot_de_passe_est_l_identifiant : null,
       }));
     });
     return Object.freeze({ etablissements: Object.freeze(etablissements), membres: Object.freeze(lesMembres) });
@@ -13923,16 +14037,25 @@ const Messages = (() => {
    - cible(tx, donnees, session, outils) : pour un geste à jeton (obligatoire), et pour lui seul, tout contrôle qui porte
      sur l'auteur : la recherche de la cible dans la portée de la session, ses autorisations et les cases qu'il peut
      donner, qui lèvent Introuvable, RefusAutorisation ou le refus d'une action ; le serveur l'appelle avant l'action
-     comme avant le rejeu, et l'action comme le rejeu reçoivent son résultat dans outils.cible : un jeton rejoué ne rend
-     son résultat qu'après les mêmes contrôles qu'une demande neuve. Aucun contrôle qui porte sur l'auteur ne va dans
-     l'action, que le rejeu ne refait pas (plan, 1.9) ;
+     comme avant le rejeu, dans la transaction en lecture seule, et l'action comme le rejeu reçoivent son résultat dans
+     outils.cible, qui n'est que des données (ni fonction, ni transaction, ni lecteur : le serveur le vérifie) : un
+     jeton rejoué ne rend son résultat qu'après les mêmes contrôles qu'une demande neuve. Aucun contrôle qui porte sur
+     l'auteur ne va dans l'action, que le rejeu ne refait pas (plan, 1.9) : C9 refuse dans l'action d'un geste à jeton
+     tout appel d'un contrôle de l'auteur, et le serveur y lève quand l'action lit un droit de son auteur (son
+     affectation, une case de son affectation, une autorisation de société) ;
    - rejouer(trace, donnees, session, outils) : pour un geste à jeton (obligatoire), et pour lui seul, le résultat d'une
      demande déjà traitée, sans la transaction : il ne lit que par outils.lire (la portée de la session), par
      outils.resultat (la ligne de la trace, que le serveur a relue dans la portée : il répond Introuvable avant le rejeu
      quand l'auteur ne la voit plus) et par outils.ecritsParLaDemande(table) (les lignes que cette demande a créées, par
      le jeton et l'empreinte qu'elles gardent, dans la portée du jeton) ; il n'écrit rien, et le serveur refuse de
-     publier une ligne que l'auteur ne voit pas. Aucun fichier des gestes ne nomme le moteur, même par __base (C7) :
-     la cible et l'action lisent par tx, le rejeu par ses outils ;
+     publier une ligne que l'auteur ne voit pas. Le serveur l'appelle dans la transaction en lecture seule : une
+     écriture, même par une transaction qu'il aurait reçue, lève et annule tout. Aucun fichier des gestes ne nomme le
+     moteur, même par __base (C7) : la cible et l'action lisent par tx, le rejeu par ses outils ;
+   - reponse : pour un geste à jeton (obligatoire), et pour lui seul, la forme de son résultat, champ par champ, hors de
+     type, id et session : 'valeur' (des données, ni fonction ni objet qui en porte) ou { reference: '<table>' } (l'uuid
+     d'une ligne de cette table, ou null). Le serveur la tient pour la demande neuve comme pour le rejeu : seuls ses champs
+     sortent, un champ non déclaré est une erreur du code ; chaque référence se relit dans la portée de la session, et
+     une ligne que l'auteur ne voit pas rend Introuvable, sans rien rendre ;
    - confirmation(resultat, donnees) : la clé et les paramètres du message de confirmation (facultatif), calculés dans
      la transaction, avant sa validation.
 
@@ -13945,12 +14068,47 @@ const GESTES = (() => {
   'use strict';
 
   const ESPACES = Object.freeze(['public', 'lien', 'etablissement', 'societe', 'cabinet']);
-  const CHAMPS = Object.freeze(['espace', 'autorisation', 'jeton', 'avant', 'session', 'cible', 'action', 'rejouer', 'confirmation']);
+  const CHAMPS = Object.freeze(['espace', 'autorisation', 'jeton', 'avant', 'session', 'cible', 'action', 'rejouer', 'reponse', 'confirmation']);
+  /** Les champs du résultat que le serveur lit lui-même, hors de la forme de la réponse. */
+  const CHAMPS_DU_SERVEUR = Object.freeze(['type', 'id', 'uuid', 'session']);
   const catalogue = new Map();
   let scelle = false;
 
   function erreur(texte) {
     return new ErreurTechnique(`GESTES : ${texte}`, { motif: 'gestes' });
+  }
+
+  /** Vrai pour une table du schéma qui désigne ses lignes par un uuid (sa colonne uuid, ou son id quand il en est un). */
+  function aUnUuid(table) {
+    if (typeof table !== 'string' || !Object.prototype.hasOwnProperty.call(SCHEMA.tables, table)) {
+      return false;
+    }
+    const colonnes = SCHEMA.tables[table].colonnes;
+    return (colonnes.uuid !== undefined && colonnes.uuid.type === 'uuid') || (colonnes.id !== undefined && colonnes.id.type === 'uuid');
+  }
+
+  /**
+   * La forme de la réponse d'un geste à jeton, contrôlée et gelée : un objet simple, champ → 'valeur' ou
+   * { reference: '<table>' } ; aucun champ que le serveur lit lui-même (type, id, uuid, session) ni qui finit par
+   * « _id » ; une référence vise une table du schéma désignée par un uuid.
+   */
+  function formeDeLaReponse(nom, reponse) {
+    if (reponse === null || typeof reponse !== 'object' || Array.isArray(reponse)) {
+      throw erreur(`${nom} : reponse est un objet champ → 'valeur' ou { reference: '<table>' }`);
+    }
+    return Object.freeze(Object.fromEntries(Object.keys(reponse).map((champ) => {
+      if (!/^[a-z][a-z0-9_]*$/u.test(champ) || CHAMPS_DU_SERVEUR.includes(champ) || champ.endsWith('_id')) {
+        throw erreur(`${nom} : reponse ne déclare pas le champ ${champ} (type, id, uuid et session sont au serveur ; aucun *_id ne sort)`);
+      }
+      const sorte = reponse[champ];
+      if (sorte === 'valeur') {
+        return [champ, 'valeur'];
+      }
+      if (sorte === null || typeof sorte !== 'object' || Array.isArray(sorte) || Object.keys(sorte).join(',') !== 'reference' || !aUnUuid(sorte.reference)) {
+        throw erreur(`${nom} : le champ ${champ} de reponse vaut 'valeur' ou { reference: '<table du schéma désignée par un uuid>' }`);
+      }
+      return [champ, Object.freeze({ reference: sorte.reference })];
+    })));
   }
 
   /** Déclare un geste, une seule fois, avant le scellement du catalogue ; sa définition est gelée. */
@@ -14007,6 +14165,14 @@ const GESTES = (() => {
     if (typeof definition.rejouer === 'function' && definition.rejouer.length > 4) {
       throw erreur(`${nom} : rejouer(trace, donnees, session, outils) ne reçoit pas la transaction`);
     }
+    const reponse = definition.reponse === undefined ? null : definition.reponse;
+    if (jeton !== null && reponse === null) {
+      throw erreur(`${nom} : un geste à jeton déclare la forme de sa réponse (reponse), que le serveur tient au rejeu comme à la demande neuve`);
+    }
+    if (jeton === null && reponse !== null) {
+      throw erreur(`${nom} : reponse n'existe que pour un geste à jeton`);
+    }
+    const forme = reponse === null ? null : formeDeLaReponse(nom, reponse);
     if (definition.session !== undefined && typeof definition.session !== 'boolean') {
       throw erreur(`${nom} : session est un booléen`);
     }
@@ -14020,6 +14186,7 @@ const GESTES = (() => {
       cible: definition.cible || null,
       action: definition.action,
       rejouer: definition.rejouer || null,
+      reponse: forme,
       confirmation: definition.confirmation || null,
     }));
   }
@@ -14675,6 +14842,9 @@ __base.definir('outils', (() => {
       const identifiant = identifiantDuRejeu(outils, compte);
       return { type: 'users', id: compte.id, identifiant: identifiant.identifiant, role: roleDuRejeu(outils, compte), nom: compte.name, etablissement: outils.cible.etablissement.uuid };
     },
+    /* Le compte créé (type, uuid), son identifiant, son rôle, son nom et l'établissement de la demande, relu dans la
+       portée de la session. */
+    reponse: { identifiant: 'valeur', role: 'valeur', nom: 'valeur', etablissement: { reference: 'etablissements' } },
     confirmation: (resultat) => ({ cle_message: `confirmation.compte.creer.${resultat.role}`, parametres: { nom: resultat.nom, identifiant: resultat.identifiant } }),
   });
 
@@ -15274,6 +15444,8 @@ __base.definir('outils', (() => {
       const compte = outils.resultat;
       return { type: 'users', id: compte.id, identifiant: identifiantDuRejeu(outils, compte).identifiant, nom: compte.name };
     },
+    /* L'administrateur créé (type, uuid), son identifiant et son nom. */
+    reponse: { identifiant: 'valeur', nom: 'valeur' },
     confirmation: (resultat) => ({ cle_message: 'confirmation.administrateur.creer', parametres: { nom: resultat.nom, identifiant: resultat.identifiant } }),
   });
 
@@ -15882,7 +16054,9 @@ __base.definir('outils', (() => {
 /* La seule fonction qui écrit (plan, 1.9) : serveur(geste, donnees, { jeton, origine }) rend une promesse. Dans un
    onglet, les appels passent un par un, dans une file : un appel ne commence qu'après la fin du précédent. Chaque appel,
    à son tour dans la file :
-   1. s'inscrit au compteur (__appelsServeur : { geste, origine }), même s'il est refusé ensuite ;
+   1. s'inscrit au compteur, même s'il est refusé ensuite : { geste, origine }, gardé dans ce fichier ; serveur.appels()
+      en rend une copie gelée, et seule la page de travail en mode test le remet à zéro (window.__piliqi : la page
+      construite ne donne aux écrans qu'un serveur sans remise à zéro, build.py) ;
    2. contrôle l'origine (geste, systeme ou onglet), le geste (déclaré au catalogue), les données (un objet simple) et,
       quand le geste en porte un, la forme du jeton (un uuid) : sinon refus.base.structure ;
    3. contrôle la session (espace exigé ; sans session, introuvable ; un autre espace, page pas ouverte), puis
@@ -15892,19 +16066,24 @@ __base.definir('outils', (() => {
    6. passe par la porte de l'enregistrement (persistance.js : une transaction IndexedDB qui rattrape les autres
       onglets, prépare la transaction du moteur, écrit ses changements et ne la valide qu'une fois écrits ; en mémoire
       seule, tout de suite). Dans la transaction du moteur, toute la réponse se calcule et se vérifie avant la
-      validation : la session de nouveau, sur les tables à jour, puis l'autorisation (par sa clé ou par la fonction du
-      geste) ; la cible d'un geste à jeton, qui porte tout contrôle sur l'auteur (portée, autorisations, cases qu'il
-      peut donner), les mêmes pour une demande neuve et pour un rejeu ; le jeton : même jeton, même compte, même geste,
-      même empreinte, la ligne de la trace (resultat_type, resultat_id) se relit dans la portée de la session,
-      introuvable quand l'auteur ne la voit plus, puis le rejeu rend le résultat déjà enregistré sans la transaction et
-      sans rien écrire ; un autre compte, geste ou empreinte, refus.jeton.autre_demande ; sans trace, l'action puis
-      l'inscription du jeton (le résultat sous son nom polymorphe) ; enfin le résultat publié (une ligne rejouée que
-      l'auteur ne voit pas est introuvable), la confirmation et la réponse entière, vérifiées : une clé interdite ou
-      une erreur du geste annule la transaction ;
+      validation. D'abord, la transaction en lecture seule (une écriture ou un tirage lève et annule tout) : la session
+      de nouveau, sur les tables à jour, puis l'autorisation (par sa clé ou par la fonction du geste) ; la cible d'un
+      geste à jeton, qui porte tout contrôle sur l'auteur (portée, autorisations, cases qu'il peut donner), la même
+      pour une demande neuve et pour un rejeu, et qui ne rend que des données (ni fonction, ni transaction, ni
+      lecteur) ; la trace du jeton. Même jeton, même compte, même geste, même empreinte : la ligne de la trace
+      (resultat_type, resultat_id) se relit dans la portée de la session, introuvable quand l'auteur ne la voit plus,
+      puis le rejeu rend le résultat déjà enregistré sans la transaction, toujours en lecture seule, et sa réponse se
+      publie de même ; un autre compte, geste ou empreinte, refus.jeton.autre_demande. Sans trace, l'action (celle d'un
+      geste à jeton lève quand elle lit un droit de son auteur : ce contrôle va dans la cible, que le rejeu refait),
+      puis l'inscription du jeton (le résultat sous son nom polymorphe). Enfin le résultat publié (une ligne rejouée
+      que l'auteur ne voit pas est introuvable ; d'un geste à jeton, seulement les champs de la forme de sa réponse,
+      chaque référence relue dans la portée de la session, introuvable sinon), la confirmation et la réponse entière,
+      vérifiées : une clé interdite ou une erreur du geste annule la transaction ;
    7. écrit ou efface la session, pour les seuls gestes qui la changent, une fois les contrôles différés de la
       transaction passés et avant sa validation : une écriture de la session qui échoue jette la transaction, et le
-      refus dit vrai, rien n'est écrit ; une validation qui échoue ensuite (écriture IndexedDB annulée) remet la
-      session d'avant ;
+      refus dit vrai, rien n'est écrit ; jusqu'à la validation, l'onglet lit encore la session d'avant
+      (Session.courante, Lire) ; une validation qui échoue ensuite (écriture IndexedDB annulée) remet la session d'avant
+      (base/session.js, la plume) ;
    8. une fois la transaction validée, annonce son numéro aux autres onglets ; une erreur de l'annonce va à la
       console : rien d'après la validation ne change un succès en refus ;
    9. rend la réponse calculée à l'étape 6, { ok: true, resultat, rejoue, confirmation }, ou { ok: false, refus: {
@@ -15925,10 +16104,10 @@ const serveur = (() => {
   const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/u;
   const ORIGINES = Object.freeze(['geste', 'systeme', 'onglet']);
   const plume = Session.prendreLaPlume();
-
-  if (!Array.isArray(globalThis.__appelsServeur)) {
-    globalThis.__appelsServeur = [];
-  }
+  /** Le compteur des appels de l'onglet, { geste, origine } gelés, que serveur.appels() copie. */
+  const appels = [];
+  /** Les tables des droits d'un compte : ses affectations, les cases de ses affectations, ses autorisations de société. */
+  const TABLES_DES_DROITS = Object.freeze(['affectations', 'autorisations_affectations', 'autorisations_societe']);
 
   /** La porte de l'enregistrement en mémoire seule : la transaction préparée se valide tout de suite. */
   const PORTE_EN_MEMOIRE = Object.freeze({
@@ -15962,6 +16141,34 @@ const serveur = (() => {
     }
     const prototype = Object.getPrototypeOf(valeur);
     return prototype === null || (Object.getPrototypeOf(prototype) === null && Object.prototype.toString.call(valeur) === '[object Object]');
+  }
+
+  /**
+   * Vrai quand la valeur n'est que des données, à toute profondeur : null, un texte, un nombre fini, un booléen, ou un
+   * tableau ou un objet simple dont chaque propriété est une valeur (aucun accesseur, aucun symbole) de données, sans
+   * cycle. Une fonction, ou un objet qui en porte une (une transaction, un lecteur), n'en est pas : rien ne passe par
+   * elle de la cible au rejeu. Un accesseur n'a pas de valeur dans sa description : il se lit comme undefined, qui
+   * n'est pas une donnée.
+   */
+  function donneesSeules(valeur, parents = []) {
+    if (valeur === null || typeof valeur === 'string' || typeof valeur === 'boolean') {
+      return true;
+    }
+    if (typeof valeur === 'number') {
+      return Number.isFinite(valeur);
+    }
+    if (typeof valeur !== 'object' || parents.includes(valeur) || (!Array.isArray(valeur) && !estObjetSimple(valeur))) {
+      return false;
+    }
+    if (Object.getOwnPropertySymbols(valeur).length > 0) {
+      return false;
+    }
+    return Object.getOwnPropertyNames(valeur).every((cle) => {
+      if (Array.isArray(valeur) && cle === 'length') {
+        return true;
+      }
+      return donneesSeules(Object.getOwnPropertyDescriptor(valeur, cle).value, [...parents, valeur]);
+    });
   }
 
   /** Une session sans compte n'ouvre rien : introuvable ; un autre espace que celui du geste : page pas ouverte. */
@@ -16061,10 +16268,11 @@ const serveur = (() => {
   }
 
   /**
-   * Le rejeu d'une demande déjà traitée : la ligne de la trace (resultat_type, resultat_id) se relit dans la portée de
-   * la session, et l'auteur qui ne la voit plus reçoit Introuvable, la réponse d'une donnée absente, sans rien d'elle.
-   * Le rejeu du geste ne reçoit pas la transaction : seulement ses lectures dans la portée (outils.lire), la ligne
-   * relue (outils.resultat) et les lignes que cette demande a créées (outils.ecritsParLaDemande).
+   * Le rejeu d'une demande déjà traitée, appelé dans la transaction en lecture seule : la ligne de la trace
+   * (resultat_type, resultat_id) se relit dans la portée de la session, et l'auteur qui ne la voit plus reçoit
+   * Introuvable, la réponse d'une donnée absente, sans rien d'elle. Le rejeu du geste ne reçoit pas la transaction :
+   * seulement ses lectures dans la portée (outils.lire), la ligne relue (outils.resultat) et les lignes que cette
+   * demande a créées (outils.ecritsParLaDemande).
    */
   function rejouer(tx, definition, portee, trace, donnees, session, outils) {
     const table = __base.polymorphes.tableDe(trace.resultat_type);
@@ -16080,12 +16288,59 @@ const serveur = (() => {
   }
 
   /**
-   * Le corps de la transaction du moteur : la session et l'autorisation de nouveau sur les tables à jour, la cible, le
-   * jeton, l'action ou le rejeu, l'inscription du jeton, puis la réponse entière, confirmation comprise, vérifiée avant
-   * la validation. Rend { reponse, session } : la session, que seule la plume écrit, ne sort pas dans la réponse.
+   * Lève quand des lignes que lit l'action d'un geste à jeton sont des droits de son auteur (son affectation, une case
+   * de son affectation, une autorisation de société) : un contrôle de l'auteur va dans la cible, que le rejeu refait
+   * (plan, 1.9) ; rend les lignes.
    */
-  function executer(tx, definition, geste, demande) {
-    const { donnees, completes, empreinte, jeton } = demande;
+  function sansLesDroitsDeLAuteur(tx, auteurId, table, lignes) {
+    if (!TABLES_DES_DROITS.includes(table) || lignes.length === 0) {
+      return lignes;
+    }
+    const affectations = table === 'autorisations_affectations'
+      ? new Set(tx.lire('affectations', (ligne) => ligne.user_id === auteurId).map((ligne) => ligne.id))
+      : null;
+    const deLAuteur = (ligne) => (affectations === null ? ligne.user_id === auteurId : affectations.has(ligne.affectation_id));
+    if (lignes.some(deLAuteur)) {
+      throw new ErreurTechnique(`l'action d'un geste à jeton lit un droit de son auteur (${table}) : ce contrôle va dans la cible, que le rejeu refait`, { motif: 'gestes' });
+    }
+    return lignes;
+  }
+
+  /** La transaction que reçoit l'action d'un geste à jeton : la même, sauf ses lectures des droits de l'auteur. */
+  function transactionDeLAction(tx, auteurId) {
+    return Object.freeze({
+      ...tx,
+      lire: (table, filtre) => sansLesDroitsDeLAuteur(tx, auteurId, table, tx.lire(table, filtre)),
+      un: (table, cle) => {
+        const ligne = tx.un(table, cle);
+        sansLesDroitsDeLAuteur(tx, auteurId, table, ligne === null ? [] : [ligne]);
+        return ligne;
+      },
+    });
+  }
+
+  /** Les lectures dans la portée que reçoit l'action d'un geste à jeton : les mêmes, sauf les droits de l'auteur. */
+  function lecturesDeLAction(lire, tx, auteurId) {
+    const une = (ligne, table) => {
+      sansLesDroitsDeLAuteur(tx, auteurId, table, ligne === null ? [] : [ligne]);
+      return ligne;
+    };
+    return Object.freeze({
+      ici: (table, filtre) => sansLesDroitsDeLAuteur(tx, auteurId, table, lire.ici(table, filtre)),
+      un: (table, cle) => une(lire.un(table, cle), table),
+      parUuid: (table, uuid) => une(lire.parUuid(table, uuid), table),
+      ou: (table, predicat) => sansLesDroitsDeLAuteur(tx, auteurId, table, lire.ou(table, predicat)),
+      compter: (table, filtre) => sansLesDroitsDeLAuteur(tx, auteurId, table, lire.ici(table, filtre)).length,
+    });
+  }
+
+  /**
+   * Ce qui se contrôle dans la transaction en lecture seule, avant toute écriture : la session de nouveau, sur les
+   * tables à jour, l'autorisation, la cible (des données seulement) et la trace du jeton. Rend { session, base, cible,
+   * portee, deja }.
+   */
+  function controler(tx, definition, geste, demande) {
+    const { completes, empreinte, jeton } = demande;
     const brute = plume.brute();
     const session = brute === null ? __base.sessions.PUBLIQUE : (__base.sessions.valider(tx, brute) || __base.sessions.PUBLIQUE);
     verifierLEspace(definition, session);
@@ -16104,36 +16359,55 @@ const serveur = (() => {
       jeton,
     };
     const cible = definition.cible === null ? null : definition.cible(tx, completes, session, Object.freeze({ ...base, cible: null }));
-    const outils = Object.freeze({ ...base, cible });
+    if (!donneesSeules(cible)) {
+      throw new ErreurTechnique(`${geste} : la cible ne rend que des données (ni fonction, ni transaction, ni lecteur)`, { motif: 'gestes' });
+    }
     const portee = definition.jeton === null ? null : porteeDuJeton(definition, session);
     const deja = portee === null ? null : (tx.lire(portee.table, (ligne) => ligne[portee.colonne] === portee.valeur && ligne.jeton === jeton)[0] || null);
-    let resultat;
+    return { session, base, cible, portee, deja };
+  }
+
+  /**
+   * Le corps de la transaction du moteur : les contrôles en lecture seule, puis le rejeu (en lecture seule, jusqu'à la
+   * réponse) ou l'action et l'inscription du jeton, puis la réponse entière, confirmation comprise, vérifiée avant la
+   * validation. Rend { reponse, session } : la session, que seule la plume écrit, ne sort pas dans la réponse.
+   */
+  function executer(tx, definition, geste, demande) {
+    const { donnees, completes, empreinte, jeton } = demande;
+    const { session, base, cible, portee, deja } = tx.enLectureSeule(() => controler(tx, definition, geste, demande));
+    const outils = Object.freeze({ ...base, cible });
     if (deja !== null) {
       if (deja.empreinte_demande !== empreinte || deja.user_id !== session.user_id || deja.action !== geste) {
         throw new RefusMetier({ cle_message: 'refus.jeton.autre_demande' });
       }
-      resultat = rejouer(tx, definition, portee, deja, completes, session, outils);
-    } else {
-      resultat = definition.action(tx, completes, session, outils);
-      if (portee !== null) {
-        tx.inserer(portee.table, {
-          [portee.colonne]: portee.valeur,
-          jeton,
-          action: geste,
-          user_id: session.user_id,
-          empreinte_demande: empreinte,
-          resultat_type: __base.polymorphes.nomDe(resultat.type),
-          resultat_id: resultat.id,
-          created_at: tx.maintenant(),
-        });
-      }
+      return tx.enLectureSeule(() => repondre(tx, definition, geste, donnees, rejouer(tx, definition, portee, deja, completes, session, outils), true, outils.lire));
     }
-    const publication = publier(tx, geste, resultat, deja === null ? null : outils.lire);
+    const resultat = portee === null
+      ? definition.action(tx, completes, session, outils)
+      : definition.action(transactionDeLAction(tx, session.user_id), completes, session, Object.freeze({ ...outils, lire: lecturesDeLAction(outils.lire, tx, session.user_id) }));
+    if (portee !== null) {
+      tx.inserer(portee.table, {
+        [portee.colonne]: portee.valeur,
+        jeton,
+        action: geste,
+        user_id: session.user_id,
+        empreinte_demande: empreinte,
+        resultat_type: __base.polymorphes.nomDe(resultat.type),
+        resultat_id: resultat.id,
+        created_at: tx.maintenant(),
+      });
+    }
+    return repondre(tx, definition, geste, donnees, resultat, false, outils.lire);
+  }
+
+  /** La réponse d'un succès, vérifiée : le résultat publié, la confirmation ; rend { reponse, session }. */
+  function repondre(tx, definition, geste, donnees, resultat, rejoue, lecteur) {
+    const publication = publier(tx, definition, geste, resultat, rejoue, lecteur);
     const confirmation = definition.confirmation === null ? null : definition.confirmation(publication.publie, donnees);
     const reponse = Object.freeze({
       ok: true,
       resultat: publication.publie,
-      rejoue: deja !== null,
+      rejoue,
       confirmation: confirmation === null ? null : Object.freeze(confirmation),
     });
     __base.sortie.verifier(reponse, 'réponse du serveur');
@@ -16146,11 +16420,44 @@ const serveur = (() => {
   }
 
   /**
+   * Les champs d'un résultat d'un geste à jeton, tenus à la forme de sa réponse (definition.reponse) : seuls ses champs
+   * sortent, et un champ non déclaré, ou une valeur qui n'est pas des données, est une erreur du code ; une référence
+   * est null ou l'uuid d'une ligne de sa table que la session voit, relue par `lecteur` (la portée de la session),
+   * sinon Introuvable, sans rien rendre.
+   */
+  function champsDeLaForme(definition, geste, champs, lecteur) {
+    const forme = definition.reponse;
+    Object.entries(champs).forEach(([champ, valeur]) => {
+      if (!Object.prototype.hasOwnProperty.call(forme, champ)) {
+        throw new ErreurTechnique(`${geste} : le champ ${champ} n'est pas dans la forme de la réponse`, { motif: 'gestes' });
+      }
+      const sorte = forme[champ];
+      if (sorte === 'valeur') {
+        if (!donneesSeules(valeur)) {
+          throw new ErreurTechnique(`${geste} : le champ ${champ} de la réponse n'est pas une valeur de données`, { motif: 'gestes' });
+        }
+        return;
+      }
+      if (valeur === null) {
+        return;
+      }
+      if (typeof valeur !== 'string') {
+        throw new ErreurTechnique(`${geste} : le champ ${champ} de la réponse désigne une ligne de ${sorte.reference} par son uuid`, { motif: 'gestes' });
+      }
+      if (lecteur.parUuid(sorte.reference, valeur) === null) {
+        throw new Introuvable();
+      }
+    });
+    return champs;
+  }
+
+  /**
    * Le résultat d'une action tel que la réponse le porte, vérifié dans la transaction (une clé interdite annule tout) :
    * { type (table), id, ... } devient { type (typePublic), uuid, ... } ; la session, que seule la plume lit, reste à part.
    * Au rejeu, la ligne rendue se lit dans la portée de la session : une ligne que l'auteur ne voit pas est introuvable.
+   * Le résultat d'un geste à jeton ne porte que les champs de la forme de sa réponse, à la demande neuve comme au rejeu.
    */
-  function publier(tx, geste, resultat, lecteurDuRejeu) {
+  function publier(tx, definition, geste, resultat, rejoue, lecteur) {
     if (resultat === null || typeof resultat !== 'object' || Array.isArray(resultat) || typeof resultat.type !== 'string' || resultat.id === undefined) {
       throw new ErreurTechnique(`${geste} : l'action rend un objet { type, id, ... }`, { motif: 'gestes' });
     }
@@ -16160,10 +16467,11 @@ const serveur = (() => {
     if (ligne === null) {
       throw new ErreurTechnique(`${geste} : le résultat ${type} n'a pas d'uuid`, { motif: 'gestes' });
     }
-    if (lecteurDuRejeu !== null && lecteurDuRejeu.un(type, id) === null) {
+    if (rejoue && lecteur.un(type, id) === null) {
       throw new Introuvable();
     }
-    const publie = Object.freeze({ type: typePublic(type), uuid: ligne[colonne], ...autres });
+    const champs = definition.reponse === null ? autres : champsDeLaForme(definition, geste, autres, lecteur);
+    const publie = Object.freeze({ type: typePublic(type), uuid: ligne[colonne], ...champs });
     __base.sortie.verifier(publie, `résultat de ${geste}`);
     return { publie, session: session === undefined ? null : session };
   }
@@ -16192,7 +16500,7 @@ const serveur = (() => {
 
   async function traiter(geste, donnees, options) {
     const origine = options.origine === undefined ? 'geste' : options.origine;
-    globalThis.__appelsServeur.push(Object.freeze({ geste, origine }));
+    appels.push(Object.freeze({ geste, origine }));
     try {
       if (!ORIGINES.includes(origine)) {
         throw new ErreurTechnique(`origine inconnue : ${origine}`, { motif: 'serveur' });
@@ -16220,24 +16528,40 @@ const serveur = (() => {
         completes = Object.freeze({ ...donnees, ...(ajout || {}) });
       }
       const demande = Object.freeze({ donnees, completes, empreinte, jeton });
-      let restaurer = null;
+      let ecriture = null;
       let ecrit;
       try {
         ecrit = await porte.ecrire((moteur) => {
           const preparee = moteur.preparer((tx) => executer(tx, definition, geste, demande));
-          if (definition.session) {
-            try {
-              restaurer = plume.remplacer(preparee.resultat.session);
-            } catch (erreur) {
-              preparee.jeter();
-              throw erreur;
-            }
+          if (!definition.session) {
+            return preparee;
           }
-          return preparee;
+          try {
+            ecriture = plume.remplacer(preparee.resultat.session);
+          } catch (erreur) {
+            preparee.jeter();
+            throw erreur;
+          }
+          /* La session écrite ne se lit qu'une fois la transaction validée ; jetée, la session d'avant revient. */
+          return Object.freeze({
+            resultat: preparee.resultat,
+            changements: preparee.changements,
+            valider() {
+              preparee.valider();
+              ecriture.valider();
+            },
+            jeter() {
+              try {
+                preparee.jeter();
+              } finally {
+                ecriture.annuler();
+              }
+            },
+          });
         });
       } catch (erreur) {
-        if (restaurer !== null) {
-          restaurer();
+        if (ecriture !== null) {
+          ecriture.annuler();
         }
         throw erreur;
       }
@@ -16255,16 +16579,15 @@ const serveur = (() => {
     return promesse;
   }
 
-  /** Rattrape les transactions des autres onglets, dans la file, avec l'origine « onglet ». */
+  /**
+   * Rattrape les transactions des autres onglets, dans la file, avec l'origine « onglet » ; rend le numéro atteint. Un
+   * rattrapage qui échoue rejette la promesse : Onglets.rattraper, seul à l'appeler, garde l'erreur et l'écrit à la
+   * console ; la file, elle, continue.
+   */
   function rattraper() {
-    const promesse = file.then(async () => {
-      globalThis.__appelsServeur.push(Object.freeze({ geste: 'onglet.rattraper', origine: 'onglet' }));
-      try {
-        return await porte.rattraper();
-      } catch (erreur) {
-        consignerSansLever('PILIQI (démonstration) : rattrapage impossible', { message: erreur && erreur.message });
-        return null;
-      }
+    const promesse = file.then(() => {
+      appels.push(Object.freeze({ geste: 'onglet.rattraper', origine: 'onglet' }));
+      return porte.rattraper();
     });
     file = promesse.then(() => undefined, () => undefined);
     return promesse;
@@ -16304,9 +16627,14 @@ const serveur = (() => {
     mode: () => porte.mode,
   }));
 
-  appeler.appels = () => globalThis.__appelsServeur;
+  /** Les appels inscrits au compteur de l'onglet : une copie gelée, que rien ne change. */
+  appeler.appels = () => Object.freeze([...appels]);
+  /**
+   * Remet le compteur à zéro. La page construite ne la donne pas aux écrans (build.py, SERVEUR_DES_ECRANS) : seul
+   * window.__piliqi.compteur.remettre, en mode test de la page de travail, l'appelle (demonstration.js).
+   */
   appeler.remettreLeCompteur = () => {
-    globalThis.__appelsServeur.length = 0;
+    appels.length = 0;
   };
   return Object.freeze(appeler);
 })();
@@ -17983,7 +18311,8 @@ if (typeof window !== 'undefined') {
 }
 
 const HORLOGE_DES_ECRANS = Object.freeze({ maintenant: Horloge.maintenant, jourUtc: Horloge.jourUtc, avancer: Horloge.avancer });
-return Object.freeze({ ErreurTechnique, RefusBase, RefusMetier, RefusAutorisation, Introuvable, GESTES, serveur, Lire, LP, Autorisations, Session, Messages, Demonstration, Horloge: HORLOGE_DES_ECRANS });
+const SERVEUR_DES_ECRANS = Object.freeze(Object.assign((geste, donnees, options) => serveur(geste, donnees, options), { appels: serveur.appels }));
+return Object.freeze({ ErreurTechnique, RefusBase, RefusMetier, RefusAutorisation, Introuvable, GESTES, serveur: SERVEUR_DES_ECRANS, Lire, LP, Autorisations, Session, Messages, Demonstration, Horloge: HORLOGE_DES_ECRANS });
 })();
 </script>
 <script>
@@ -18510,6 +18839,7 @@ function dosVisible(d) {
   return true;
 }
 
+'use strict';
 /* ===================================================================
    Interface : composants, coquille, navigation, parcours guidé
    =================================================================== */
@@ -18971,6 +19301,7 @@ function showTip(bc) {
 }
 function hideTip(ch) { if (ch) ch.querySelector('.tip').hidden = true; }
 
+'use strict';
 /* ===================================================================
    Espace cabinet (1/2) : aides communes, pages du cabinet, dossier,
    synthèse, pièces, banque
@@ -19557,6 +19888,7 @@ CH.bkcat = ecrit('transition.b', el => {
   logA(b.d, 'a catégorisé « ' + b.lib + ' » : ' + CATS[b.cat][0]); tick(1); toast('Catégorie enregistrée : la 2035 est à jour', 'ok'); render();
 });
 
+'use strict';
 /* ===================================================================
    Espace cabinet (2/2) : écritures, comptes, TVA, contrôles, paie,
    juridique, conseil, 2035, mission, échanges
@@ -19999,6 +20331,7 @@ F.msg = ecrit('transition.msg', fd => {
   const c = document.querySelector('.chat'); if (c) c.scrollTop = c.scrollHeight;
 });
 
+'use strict';
 /* ===================================================================
    Espace société : Accueil, Ventes, Achats, Banque et menu « Mon cabinet »
    =================================================================== */
@@ -20557,6 +20890,7 @@ function socBanque(d, r) {
 }
 
 
+'use strict';
 /* ===================================================================
    Piliqi · maquette unique — sociétés boutiques, rôles, TVA générique,
    charges reliées au cabinet. Chargé après app-soc.js (surcharge des
@@ -20918,6 +21252,7 @@ function tasks(per) {
   return t.sort((a, b) => a.pr - b.pr);
 }
 
+'use strict';
 /* ===================================================================
    Maquette unique (1/2) : coque Piliqi, « Qui regarde », rôles de la
    société, menu « Mon cabinet » (banque comprise), dossier vu par le
@@ -21517,6 +21852,7 @@ function paletteItems() {
   return it;
 }
 
+'use strict';
 /* ===================================================================
    Maquette unique (2/2) : écrans partagés cabinet / société
    (Charges, TVA, Stock et occasions), pièces des boutiques,
@@ -22207,6 +22543,7 @@ function cabVeille() {
         card('Ce qui se met à jour tout seul', `<ul class="ticks"><li>Les calculs : CA3, TVA sur marge, autoliquidation, IS, acomptes.</li><li>Les contrôles de chaque dossier et leurs explications « En clair ».</li><li>L’échéancier de chaque client, au jour près.</li><li>Les écrans de la société : ce qu’elle voit change en même temps que ce que voit le cabinet.</li></ul>`)));
 }
 
+'use strict';
 /* ==================================================================
    Piliqi · maquette unique — fiche dossier complète et création d'un
    client de tout type : société à l'IS, commerce avec caisse, EI au
@@ -22570,6 +22907,7 @@ TOUR.push({ ti: 'Un nouveau client, de A à Z', steps: [
   { tx: 'Paul R. identifie le client (vigilance LCB-FT) et lui envoie la lettre de mission générée.', p: 'paul', get r() { return firstNew(); }, ok: () => NLIST().some(d => S.onb[d] && S.onb[d].lm) },
   { tx: 'Lettre au confrère, reprise du FEC, mandats, liaison Piliqi et banque : le dossier est prêt.', p: 'paul', get r() { return firstNew(); }, ok: () => NLIST().some(d => onbLeft(d) === 0) } ] });
 
+'use strict';
 /* ==================================================================
    ÉCRANS RÉELS DE PILIQI (dépôt, lecture seule) : boîte à outils façon
    Filament 3, coque des trois panneaux (société, établissement, cabinet).
@@ -22867,6 +23205,7 @@ function viewSoc(r) {
 }
 const fi403 = () => fiPage('Accès refusé', fiSec('', '<p>Cette page n’est pas ouverte à votre compte.</p>'));
 
+'use strict';
 /* ==================================================================
    CHARGES : la page réelle de PILIQI (App\Filament\PageDesCharges,
    modèle C1). La même page sert la société (propriétaire,
@@ -23807,6 +24146,7 @@ function revenirALaCase() {
   A['mclose-bg'] = affichage((ds, el, e) => { if (!caseOuverte) return b0(ds, el, e); if (e && e.target === el) fermer(); });
 }
 
+'use strict';
 /* ==================================================================
    ESPACE DE LA SOCIÉTÉ : les écrans réels de PILIQI (dépôt, lecture
    seule), remplis avec les données de la maquette. Chaque écran garde
@@ -24196,6 +24536,7 @@ function pgSocCaisses(d) {
 }
 CH.caisjour = affichage(el => { S.caisJour = S.caisJour || {}; S.caisJour[S.per] = el.value && el.value <= TODAY ? el.value : ''; render(); });
 
+'use strict';
 /* ==================================================================
    AUTORISATIONS D'UN COMPTE DANS UN ÉTABLISSEMENT — toutes celles de PILIQI
    (PermissionRegistry : libellés, familles, modèles des rôles), dans un
@@ -24389,6 +24730,7 @@ function autsSaisies(f, rm, avant = []) {
   return [...new Set(v)];
 }
 
+'use strict';
 /* ==================================================================
    ESPACE DE LA SOCIÉTÉ (suite) : Télécharger les documents, Cabinet
    comptable, Comptes (MembreResource), Établissements (EtablissementResource),
@@ -24880,6 +25222,7 @@ function pgAuditView(d, r) {
   return fiPage('Entrée du journal d’audit', h, { bc: [['Journal d’audit', { v: 'soc', t: 'audit' }], ['Afficher', null]] });
 }
 
+'use strict';
 /* ==================================================================
    PANNEAU D'UN ÉTABLISSEMENT (panneau « App » de PILIQI, Filament) : menu,
    tableau de bord, caisse, clients, devis, factures, avoirs, paiements.
@@ -25494,6 +25837,7 @@ F.pacp = ecrit('transition.md', f => {
   closeModal(); render(); fiNotify('Le paiement est contre-passé : enregistrez le bon paiement.');
 });
 
+'use strict';
 /* ==================================================================
    PANNEAU D'UN ÉTABLISSEMENT (suite) : Ma caisse / Les caisses, Clôtures,
    E-reporting, Caisse sécurisée, Télécharger les documents, Produits,
@@ -26029,6 +26373,7 @@ function save() {
   }, 120);
 }
 
+'use strict';
 /* ==================================================================================================
    Formulaires de vente de l’établissement, tels que PILIQI les montre (lecture du dépôt, sans rien y changer) :
    DevisResource::form et FactureResource::form, AjouteDesLignesDeVente (douchette, lignes en Repeater de
@@ -26521,6 +26866,7 @@ A.pvautre = ecrit('transition.md', () => creerLaVente(true));
 function pgDevisForm(d, g, D, M, r) { return pgVenteForm('devis', d, g, D, M, r); }
 function pgFactureForm(d, g, D, M, r) { if (!D.vente) return fi403(); return pgVenteForm('facture', d, g, D, M, r); }
 
+'use strict';
 /* ==================================================================
    Clients de l’établissement (ClientResource de PILIQI) : liste, fiche, création, modification.
    Les champs, les règles, les messages et les droits sont ceux de PILIQI. La présentation
@@ -26957,6 +27303,7 @@ F.clarch = ecrit('transition.md', f => {
 /* le cabinet consulte : il lit, trie, cherche et filtre, sans rien changer */
 const GESTES_CLIENTS_LECTURE = { A: ['clf', 'cltri', 'clpage', 'clvide', 'clcols', 'clmenu', 'clmenu2'], CH: ['clarchf', 'clper', 'clcol'], I: ['clq'] };
 
+'use strict';
 /* ------------------------------------------------------------------ les listes de l’établissement, sur le modèle de « Clients »
    Produits, services, devis, factures, avoirs, paiements, fournisseurs, factures d'achat et avoirs fournisseur :
    des compteurs qui filtrent, la recherche, le tri d'un clic sur l'en-tête, les colonnes au choix, une vraie
@@ -27487,6 +27834,7 @@ function pgEreports(d, g, D, M, r) {
   return fiPage('E-reporting', `<div class="fi-banner info">${hi('info', 20)}<div>Les totaux journaliers des ventes aux particuliers, préparés chaque nuit pour la plateforme agréée. Ils ne sont <b>pas encore transmis</b> : la transmission s’ouvrira avec la plateforme, à l’étape 2.</div></div>` + `<div class="pg-mt">${lxPage(o, r)}</div>`);
 }
 
+'use strict';
 /* ==================================================================
    ESPACE DU CABINET : les écrans réels du panneau « cabinet » de PILIQI
    (CabinetPanelProvider, dépôt en lecture seule) : tableau de bord,
@@ -27803,6 +28151,7 @@ F.cabid = ecrit('transition.cab', f => {
   render(); fiNotify('Identité de la société enregistrée');
 });
 
+'use strict';
 /* ==================================================================
    ESPACE DU CABINET (suite) : clients, collaborateurs, invitations et
    demandes, téléchargement, journal d'audit, et l’établissement d'un client
@@ -28231,9 +28580,10 @@ function nettoyerPourLeCabinet(html, D) {
 const REFUS_DU_CABINET = 'Votre cabinet consulte cet établissement : ce geste n’est pas dans les autorisations que ce client lui accorde.';
 for (const [O, type] of [[A, 'A'], [F, 'F'], [CH, 'CH'], [I, 'I']]) for (const k of Object.keys(O)) {
   const fn = O[k];
-  O[k] = reprendreLaMarque(fn, function (...a) { if (cabConsulteUnEtablissement() && !gesteDuCabinetPermis(type, k)) { closeModal(); return fiRefuse(REFUS_DU_CABINET, 'warning'); } return fn.apply(this, a); });
+  O[k] = reprendreLaMarque(fn, function (...a) { if (cabConsulteUnEtablissement() && !gesteDuCabinetPermis(type, k)) { closeModal(); return fiRefuse(REFUS_DU_CABINET, 'warning'); } return fn(...a); });
 }
 
+'use strict';
 /* ==================================================================
    ESPACE DU CABINET : LES CLIENTS, REPENSÉS
    - une seule liste, « Clients », qui ouvre le dossier du client ; le
@@ -28482,6 +28832,7 @@ I.cclq = affichage(el => {
   const v = document.querySelector('[data-ccl-vide]'); if (v) { v.hidden = n > 0; v.textContent = 'Aucun client ne correspond à « ' + el.value + ' ».'; }
 });
 
+'use strict';
 /* ==================================================================
    LIVRE DE POLICE (registre des objets mobiliers) — écran proposé
    Les règles (code pénal, art. 321-7, 321-8 et R. 321-1 à R. 321-12) :
@@ -29558,6 +29909,7 @@ F.lpid = ecrit('transition.req', f => {
   toast('Pièce d’identité ajoutée en mention datée, avec sa copie : la ligne d’origine reste visible. Le cabinet est prévenu.', 'ok'); render();
 });
 
+'use strict';
 /* ==================================================================
    TABLEAU DE BORD DE L’ÉTABLISSEMENT — refonte
    Rien n'est retiré de l'écran d'avant : le bonjour et la déconnexion, « À faire » (mêmes phrases, mêmes liens),
@@ -29736,6 +30088,7 @@ function dbCourbe(v, abr, libs, type, iMax, enCours = -1) {
   return `<div class="chart db-chart"><div class="tip" hidden></div><div class="plot" role="group" aria-label="Chiffre d’affaires HT par mois, ${type === 'lignes' ? 'en lignes' : 'en barres'}">${grille.join('')}${ligne}<div class="bars">${cols}</div></div></div>`;
 }
 
+'use strict';
 /* ==================================================================
    REFONTE · vague 1 : le socle commun à tous les écrans de PILIQI
    Rien n'est retiré : chaque écran garde ses colonnes, ses boutons, ses
@@ -29884,8 +30237,9 @@ function apresRenduRefonte() {
   marquerRecherche(root);
 }
 const renderAvantRefonte = render;
-render = function () { renderAvantRefonte.apply(this, arguments); try { apresRenduRefonte(); } catch (e) { console.warn('refonte', e); } };
+render = function (...a) { renderAvantRefonte(...a); try { apresRenduRefonte(); } catch (e) { console.warn('refonte', e); } };
 
+'use strict';
 /* ==================================================================
    ESPACE DU CABINET : LA COMPTABILITÉ DES ÉTABLISSEMENTS D'UN CLIENT
    - le cabinet ne voit plus l’établissement « comme le client » : plus de
@@ -30267,8 +30621,9 @@ function cptRedirige() {
   else S.route[S.per] = { v: 'c', t: 'clients' };
 }
 const renderAvantCompta = render;
-render = function () { cptRedirige(); return renderAvantCompta.apply(this, arguments); };
+render = function (...a) { cptRedirige(); return renderAvantCompta(...a); };
 
+'use strict';
 /* ==================================================================
    « VENTES ET ACHATS » : LES PIÈCES DU MOIS EN UN CLIC (ZIP)
    - dans la vue « Journaux », à côté de « Exporter (CSV) », un bouton
@@ -30660,6 +31015,7 @@ A.pdf = affichage(async (ds, el) => {
   return pdfAvantSociete(ds, el);
 });
 
+'use strict';
 /* ==================================================================
    OBJETS D'OCCASION : un produit naît d'une facture d'achat, et le livre de police la fait naître ou la référence
    - acheté à un particulier : l'inscription au livre crée la facture d'achat, validée tout de suite ;
@@ -30857,6 +31213,7 @@ function sectionLivreDeLAchat(d, g, D, M, a) {
   return fiSec('Livre de police', `<p class="fi-desc">${desc} ${bulleInfo('Chaque objet inscrit devient un produit, compté une seule fois en stock. La ligne du lot, elle, n’entre pas en stock.', 'le stock des objets')}</p><div class="pg-tw"><table class="pg-t"><thead><tr><th>N° de police</th><th>Objet</th><th class="r">Prix payé</th><th>Produit</th></tr></thead><tbody>${rows}</tbody></table></div>`);
 }
 
+'use strict';
 /* ------------------------------------------------------------------ démarrage */
 /* le cabinet lit, trie et filtre la liste des clients d'un établissement, sans rien y changer */
 for (const t of ['A', 'CH', 'I']) GESTES_CLIENTS_LECTURE[t].forEach(k => GESTES_CAB[t].add(k));

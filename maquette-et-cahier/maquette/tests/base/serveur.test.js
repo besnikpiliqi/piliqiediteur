@@ -25,12 +25,14 @@ const { uuidFictif } = require('./contexte.js');
 /** Les tables des noms polymorphes (cahier/2), pour rejouer un résultat enregistré sous son nom polymorphe. */
 const TABLE_DU_NOM = chargerLaPage().SCHEMA.nomsPolymorphes;
 /**
- * Ce qu'un geste d'essai à jeton déclare en plus : une cible sans recherche et le rejeu du résultat enregistré (un
- * geste à jeton contrôle sa cible avant l'action comme avant le rejeu, isolation F1).
+ * Ce qu'un geste d'essai à jeton déclare en plus : une cible sans recherche, le rejeu du résultat enregistré (un
+ * geste à jeton contrôle sa cible avant l'action comme avant le rejeu, isolation F1) et la forme de sa réponse, sans
+ * autre champ que la ligne rendue (troisième contrôle, E2).
  */
 const AVEC_JETON = Object.freeze({
   cible: () => null,
   rejouer: (trace) => ({ type: TABLE_DU_NOM[trace.resultat_type], id: trace.resultat_id }),
+  reponse: {},
 });
 
 const STRUCTURE = Object.freeze({ cle_message: 'refus.base.structure', parametres: {}, regle: null });
@@ -89,6 +91,20 @@ test('le compteur inscrit chaque appel, avec son origine, même refusé ; il se 
   assert.match(consignes[1][1].message, /origine inconnue : clavier/u);
   plateau.page.serveur.remettreLeCompteur();
   assert.deepEqual(plateau.appels(), []);
+});
+
+test('le compteur se lit en copie gelée, que rien ne change ; aucun compteur global (troisième contrôle)', async () => {
+  const plateau = await pageDEssai('P@societe');
+  await plateau.appeler('espace.ouvrir', { espace: 'societe' });
+  const vue = plateau.page.serveur.appels();
+  assert.equal(Object.isFrozen(vue), true);
+  assert.equal(vue.every((appel) => Object.isFrozen(appel)), true);
+  assert.throws(() => vue.push({ geste: 'faux', origine: 'geste' }), { name: 'TypeError' });
+  assert.throws(() => { vue.length = 0; }, { name: 'TypeError' });
+  assert.notEqual(plateau.page.serveur.appels(), vue, 'chaque lecture est une nouvelle copie');
+  assert.deepEqual(plateau.appels(), [{ geste: 'espace.ouvrir', origine: 'geste' }]);
+  assert.equal(Object.isFrozen(plateau.page.serveur), true);
+  assert.equal('__appelsServeur' in plateau.page.globalThis, false, 'le compteur n\'est plus un nom global');
 });
 
 test('le compteur est celui de la page : un autre onglet a le sien', async () => {
@@ -366,6 +382,7 @@ test('avant : son résultat s\'ajoute aux données ; l\'empreinte du jeton reste
       espace: 'societe',
       jeton: 'societe',
       ...AVEC_JETON,
+      reponse: { societe: { reference: 'societes' } },
       avant: async (donnees, session) => {
         vus.push(['avant', donnees.ville, session.user_id]);
         return { ville: donnees.ville.toUpperCase(), reference: `R-${donnees.ville}` };
@@ -734,6 +751,7 @@ test('les outils de l\'action : lectures dans la portée, le compte connecté, l
       espace: 'etablissement',
       jeton: 'etablissement',
       ...AVEC_JETON,
+      reponse: { etablissements: 'valeur', empreinte: 'valeur', jeton_recu: 'valeur', cible: 'valeur' },
       action: (tx, donnees, session, outils) => ({
         type: 'users',
         id: outils.moi.id,
@@ -812,10 +830,9 @@ test('les branchements : porte, annonce et console se contrôlent ; mode dit la 
   assert.deepEqual(refusDe(await plateau.appeler('essai.ecrire', { etablissement_id: plateau.ids.A1, ville: 'Brest' })), STRUCTURE);
   assert.equal(plateau.photo(), photo);
   assert.deepEqual(annonces, [8]);
-  assert.equal(await serveurInterne.rattraper(), null);
+  await assert.rejects(serveurInterne.rattraper(), { message: 'disque illisible' }, 'un rattrapage qui échoue rejette : Onglets.rattraper garde l\'erreur');
   assert.deepEqual(consignes, [
     [TEXTE_DE_LA_CONSOLE, { message: 'disque plein' }],
-    ['PILIQI (démonstration) : rattrapage impossible', { message: 'disque illisible' }],
   ]);
   assert.deepEqual(plateau.consignes, [], 'la console branchée remplace celle de la page');
 

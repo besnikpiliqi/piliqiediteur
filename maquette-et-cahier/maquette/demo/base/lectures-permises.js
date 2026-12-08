@@ -28,9 +28,11 @@ __base.definir('lp', (() => {
    * activités, leur période d'activité ouverte et le nombre de leurs responsables, vendeurs et observateurs actifs ;
    * est_etablissement_principal, qui dit quelque chose des autres établissements (cahier/2, « vue de la société »),
    * seulement au propriétaire et à l'administrateur de tous les établissements, null pour un administrateur d'une
-   * sélection, comme Lire ; les
-   * comptes qu'il gère : pour le propriétaire, les administrateurs (avec leur portée) et les comptes de membre, jamais
-   * lui-même ni l'expert-comptable de la société ; pour un administrateur, les comptes de membre de sa portée.
+   * sélection, comme Lire ; les comptes qu'il gère : pour le propriétaire, les administrateurs (avec leur portée) et
+   * les comptes de membre, jamais lui-même ni l'expert-comptable de la société ; pour un administrateur, les comptes de
+   * membre de sa portée. mot_de_passe_est_l_identifiant (cahier/2, « vue de l'équipe » ; comptes-et-equipe.md, « Premier
+   * mot de passe ») seulement au propriétaire, null pour un administrateur : la liste de l'équipe ne l'indique qu'au
+   * propriétaire et, dans le panneau de son établissement, au responsable d'un vendeur ou d'un observateur (Lire).
    * Hors de l'espace de la société : Introuvable ; un autre compte de l'espace de la société : RefusAutorisation.
    */
   function adminEtablissementsEtMembres(lecteur, session) {
@@ -44,6 +46,7 @@ __base.definir('lp', (() => {
     const portee = __base.comptes.porteeAdministration(lecteur, moi);
     const dansLaPortee = new Set(portee);
     const voitTouteLaSociete = __base.comptes.accesATous(lecteur, moi);
+    const voitLEquipe = moi.role_societe === 'proprietaire';
     const comptes = lecteur.lire('users', (ligne) => ligne.societe_id === moi.societe_id);
     const membres = comptes.filter((compte) => compte.role_societe === 'membre');
     const affectationDuMembre = (compte) => lecteur.lire('affectations', (ligne) => ligne.user_id === compte.id
@@ -90,7 +93,7 @@ __base.definir('lp', (() => {
           etablissements: tous ? null : Object.freeze(affectations.map((affectation) => affectation.etablissement_id).sort((a, b) => a - b).map(uuidDe)),
           statut: compte.statut,
           derniere_connexion_le: compte.derniere_connexion_le,
-          mot_de_passe_est_l_identifiant: compte.mot_de_passe_est_l_identifiant,
+          mot_de_passe_est_l_identifiant: voitLEquipe ? compte.mot_de_passe_est_l_identifiant : null,
         }));
       });
     }
@@ -108,7 +111,7 @@ __base.definir('lp', (() => {
         etablissements: null,
         statut: compte.statut,
         derniere_connexion_le: compte.derniere_connexion_le,
-        mot_de_passe_est_l_identifiant: compte.mot_de_passe_est_l_identifiant,
+        mot_de_passe_est_l_identifiant: voitLEquipe ? compte.mot_de_passe_est_l_identifiant : null,
       }));
     });
     return Object.freeze({ etablissements: Object.freeze(etablissements), membres: Object.freeze(lesMembres) });

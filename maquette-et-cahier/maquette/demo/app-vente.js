@@ -1,3 +1,4 @@
+'use strict';
 /* ==================================================================================================
    Formulaires de vente de l’établissement, tels que PILIQI les montre (lecture du dépôt, sans rien y changer) :
    DevisResource::form et FactureResource::form, AjouteDesLignesDeVente (douchette, lignes en Repeater de

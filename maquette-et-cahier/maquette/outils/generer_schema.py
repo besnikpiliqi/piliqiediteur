@@ -56,6 +56,8 @@ SEPARATEUR_COLONNES = '| --- | --- | --- | --- | --- |'
 LIGNE_SANS_COLONNES = 'Colonnes : aucune ; la table disparaît avec sa migration de création, sans reprise.'
 PREFIXE_SECRET = 'secret'
 PREFIXE_VUE_DE_LA_SOCIETE = 'vue de la société'
+PREFIXE_VUE_DE_L_EQUIPE = 'vue de l\'équipe'
+TABLE_DE_LA_VUE_DE_L_EQUIPE = 'users'
 PREFIXE_REFERENCES_JSON = 'références json : '
 REFERENCE_JSON = r'`([a-z][a-z0-9_]*(?:\.[a-z][a-z0-9_]*)*)(\[\])?` → `([a-z][a-z0-9_]*)`'
 TITRE_DES_NOMS_POLYMORPHES = '### Références polymorphes'
@@ -301,6 +303,12 @@ def _lire_colonne(table, numero, ligne):
         if nom == 'id' or nom == 'uuid' or nom.endswith('_id'):
             raise ErreurDeLecture(numero, f'la colonne « {nom} » désigne une ligne : elle n\'est pas « vue de la société »')
         colonne['vue_de_la_societe'] = True
+    if cellules[4].startswith(PREFIXE_VUE_DE_L_EQUIPE):
+        if table.nom != TABLE_DE_LA_VUE_DE_L_EQUIPE:
+            raise ErreurDeLecture(numero, f'« vue de l\'équipe » n\'est connue que dans {TABLE_DE_LA_VUE_DE_L_EQUIPE}, pas dans {table.nom}')
+        if nom == 'id' or nom == 'uuid' or nom.endswith('_id'):
+            raise ErreurDeLecture(numero, f'la colonne « {nom} » désigne une ligne : elle n\'est pas « vue de l\'équipe »')
+        colonne['vue_de_l_equipe'] = True
     if cellules[4].startswith(PREFIXE_REFERENCES_JSON):
         colonne['references'] = _lire_references_json(numero, colonne, cellules[4][len(PREFIXE_REFERENCES_JSON):])
     table.colonnes[nom] = colonne

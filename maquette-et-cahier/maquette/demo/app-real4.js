@@ -1,3 +1,4 @@
+'use strict';
 /* ==================================================================
    ESPACE DE LA SOCIÉTÉ (suite) : Télécharger les documents, Cabinet
    comptable, Comptes (MembreResource), Établissements (EtablissementResource),

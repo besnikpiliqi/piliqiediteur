@@ -1,3 +1,4 @@
+'use strict';
 /* ------------------------------------------------------------------ les listes de l’établissement, sur le modèle de « Clients »
    Produits, services, devis, factures, avoirs, paiements, fournisseurs, factures d'achat et avoirs fournisseur :
    des compteurs qui filtrent, la recherche, le tri d'un clic sur l'en-tête, les colonnes au choix, une vraie

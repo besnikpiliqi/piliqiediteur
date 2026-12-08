@@ -1,3 +1,4 @@
+'use strict';
 /* ==================================================================
    ÉCRANS RÉELS DE PILIQI (dépôt, lecture seule) : boîte à outils façon
    Filament 3, coque des trois panneaux (société, établissement, cabinet).

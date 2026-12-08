@@ -12,6 +12,8 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const crypto = require('node:crypto');
+const fs = require('node:fs');
+const path = require('node:path');
 const { ouvrirUnePage, simple, leMonde } = require('./plateau.js');
 const { uuidFictif, empreinte } = require('./contexte.js');
 
@@ -376,28 +378,31 @@ test('l\'administrateur relit au rejeu l\'identifiant que sa demande a créé, e
  * portée, privé du droit ou d'une case qu'il a donnée) : le rejeu reçoit exactement la réponse d'une demande neuve et
  * n'écrit rien. `droits` : ce que le propriétaire donne avant (DROIT_DE_NOMMER) ; `changement` : le geste du propriétaire
  * après la demande, null quand seule la session de la répétition change (`repetition`, un autre type de session) ;
- * `toujoursLu` : le compte créé reste lisible de l'auteur, ce qui prouve que c'est le contrôle de l'auteur qui refuse.
- * Un geste à jeton absent de ce tableau fait échouer le test.
+ * `toujoursLu` : le compte créé reste lisible de l'auteur, ce qui prouve que c'est le contrôle de l'auteur qui refuse ;
+ * `droit` : ce que l'auteur perd, un droit qu'exige la cible du geste (sa clé d'autorisation ou de refus) ou un état
+ * (compte actif, portée, espace). Un geste à jeton absent de ce tableau, ou un droit qu'exige sa cible sans scénario qui
+ * le retire (troisième contrôle, E1), fait échouer le test.
  */
 const REJEUX_DE_CHAQUE_GESTE_A_JETON = Object.freeze({
   'compte.creer': [
     {
-      nom: 'responsable retiré', auteur: 'R@A1', droits: [], attendu: 'page.introuvable', toujoursLu: false,
+      nom: 'responsable retiré', auteur: 'R@A1', droits: [], attendu: 'page.introuvable', toujoursLu: false, droit: 'compte actif',
       donnees: (plateau) => ({ role: 'vendeur', etablissement: plateau.uuids.A1, nom: 'Nina Nouvelle' }),
       changement: (plateau) => ['compte.retirer', { compte: plateau.uuids.respA1 }],
     },
     {
-      nom: 'responsable suspendu', auteur: 'R@A1', droits: [], attendu: 'page.introuvable', toujoursLu: false,
+      nom: 'responsable suspendu', auteur: 'R@A1', droits: [], attendu: 'page.introuvable', toujoursLu: false, droit: 'compte actif',
       donnees: (plateau) => ({ role: 'vendeur', etablissement: plateau.uuids.A1, nom: 'Nina Nouvelle' }),
       changement: (plateau) => ['compte.suspendre', { compte: plateau.uuids.respA1 }],
     },
     {
-      nom: 'responsable devenu vendeur', auteur: 'R@A1', droits: [], attendu: 'refus.autorisation', toujoursLu: false,
+      nom: 'responsable devenu vendeur', auteur: 'R@A1', droits: [], attendu: 'refus.autorisation', toujoursLu: false, droit: 'equipe.vendeurs_observateurs',
       donnees: (plateau) => ({ role: 'vendeur', etablissement: plateau.uuids.A1, nom: 'Nina Nouvelle' }),
       changement: (plateau) => ['compte.modifier', { compte: plateau.uuids.respA1, role: 'vendeur' }],
     },
     {
       nom: 'responsable privé d\'une case qu\'il a donnée', auteur: 'R@A1', droits: [], attendu: 'refus.autorisations.au_dela_des_siennes', toujoursLu: true,
+      droit: 'refus.autorisations.au_dela_des_siennes',
       donnees: (plateau) => ({
         role: 'vendeur', etablissement: plateau.uuids.A1, nom: 'Vera Vend',
         autorisations: [...simple(plateau.page.__base.droits.modele(plateau.moteur(), 'vendeur', plateau.moteur().un('etablissements', plateau.ids.A1))), 'documents.telecharger'],
@@ -409,29 +414,37 @@ const REJEUX_DE_CHAQUE_GESTE_A_JETON = Object.freeze({
       },
     },
     {
-      nom: 'administrateur d\'une sélection retiré', auteur: 'AS@A1', droits: ['AS'], attendu: 'page.introuvable', toujoursLu: false,
+      nom: 'administrateur d\'une sélection retiré', auteur: 'AS@A1', droits: ['AS'], attendu: 'page.introuvable', toujoursLu: false, droit: 'compte actif',
       donnees: (plateau) => ({ role: 'responsable', etablissement: plateau.uuids.A1, nom: 'Rita Resp' }),
       changement: (plateau) => ['compte.retirer', { compte: plateau.uuids.adminSelA }],
     },
     {
-      nom: 'administrateur d\'une sélection suspendu', auteur: 'AS@societe', droits: ['AS'], attendu: 'page.introuvable', toujoursLu: false,
+      nom: 'administrateur d\'une sélection suspendu', auteur: 'AS@societe', droits: ['AS'], attendu: 'page.introuvable', toujoursLu: false, droit: 'compte actif',
       donnees: (plateau) => ({ role: 'responsable', etablissement: plateau.uuids.A1, nom: 'Rita Resp' }),
       changement: (plateau) => ['compte.suspendre', { compte: plateau.uuids.adminSelA }],
     },
     {
-      nom: 'administrateur d\'une sélection sorti de l\'établissement', auteur: 'AS@societe', droits: ['AS'], attendu: 'page.introuvable', toujoursLu: false,
+      nom: 'administrateur d\'une sélection sorti de l\'établissement', auteur: 'AS@societe', droits: ['AS'], attendu: 'page.introuvable', toujoursLu: false, droit: 'portée',
       donnees: (plateau) => ({ role: 'responsable', etablissement: plateau.uuids.A1, nom: 'Rita Resp' }),
       changement: (plateau) => ['administrateur.portee', { compte: plateau.uuids.adminSelA, tous: false, etablissements: [plateau.uuids.A2] }],
     },
     {
       nom: 'administrateur de tous les établissements privé du droit de nommer', auteur: 'AT@societe', droits: ['AT'], attendu: 'refus.autorisation', toujoursLu: true,
+      droit: 'societe.responsables.nommer',
       donnees: (plateau) => ({ role: 'responsable', etablissement: plateau.uuids.A2, nom: 'Rita Resp' }),
       changement: (plateau) => ['autorisations.cocher', { compte: plateau.uuids.adminTousA, autorisations: ['client.view', 'produit.view'], autorisations_societe: [] }],
+    },
+    {
+      nom: 'administrateur d\'une sélection privé du droit de nommer', auteur: 'AS@societe', droits: ['AS'], attendu: 'refus.autorisation', toujoursLu: true,
+      droit: 'societe.responsables.nommer',
+      donnees: (plateau) => ({ role: 'responsable', etablissement: plateau.uuids.A1, nom: 'Rita Resp' }),
+      changement: (plateau) => ['autorisations.cocher', { ...DROIT_DE_NOMMER.AS(plateau.uuids), autorisations_societe: [] }],
     },
   ],
   'administrateur.creer': [
     {
       nom: 'propriétaire répétant depuis le panneau d\'un établissement', auteur: 'P@societe', repetition: 'P@A1', droits: [], attendu: 'page.pas_ouverte', toujoursLu: true,
+      droit: 'espace',
       donnees: () => ({ nom: 'Ada Admin', tous: true }),
       changement: null,
     },
@@ -442,6 +455,76 @@ test('chaque geste à jeton du catalogue a ses scénarios de rejeu', async () =>
   const { page } = await ouvrirUnePage();
   const gestesAJeton = [...page.GESTES.noms()].filter((nom) => page.GESTES.definition(nom).jeton !== null).sort();
   assert.deepEqual(gestesAJeton, Object.keys(REJEUX_DE_CHAQUE_GESTE_A_JETON).sort());
+});
+
+/** Le texte des fichiers des gestes (demo/base/gestes/), où se lisent les fonctions qu'appelle la cible d'un geste. */
+const SOURCE_DES_GESTES = (() => {
+  const dossier = path.join(__dirname, '..', '..', 'demo', 'base', 'gestes');
+  return fs.readdirSync(dossier).filter((nom) => nom.endsWith('.js')).sort().map((nom) => fs.readFileSync(path.join(dossier, nom), 'utf8')).join('\n');
+})();
+
+/** Le bloc entre l'accolade ouvrante à `debut` et l'accolade qui la ferme. */
+function blocDepuis(source, debut) {
+  let profondeur = 0;
+  for (let rang = debut; rang < source.length; rang += 1) {
+    if (source[rang] === '{') {
+      profondeur += 1;
+    } else if (source[rang] === '}') {
+      profondeur -= 1;
+      if (profondeur === 0) {
+        return source.slice(debut, rang + 1);
+      }
+    }
+  }
+  throw new Error(`bloc sans fin à ${debut}`);
+}
+
+/**
+ * Les droits qu'exige la cible d'un geste : les clés d'autorisation de ses refus (RefusAutorisation, D.peut) et ses
+ * refus d'autorisations (refus.autorisations.*), lus dans son texte et dans celui des fonctions des fichiers des gestes
+ * qu'elle appelle, de proche en proche.
+ */
+function droitsExigesPar(definition) {
+  const fonctions = new Map([...SOURCE_DES_GESTES.matchAll(/function\s+([A-Za-z_$][\w$]*)\s*\(/gu)]
+    .map((trouve) => [trouve[1], blocDepuis(SOURCE_DES_GESTES, SOURCE_DES_GESTES.indexOf('{', trouve.index))]));
+  const textes = [definition.cible.toString()];
+  const suivies = new Set();
+  for (let rang = 0; rang < textes.length; rang += 1) {
+    for (const [, nom] of textes[rang].matchAll(/(?<![\w$.])([A-Za-z_$][\w$]*)\s*\(/gu)) {
+      if (fonctions.has(nom) && !suivies.has(nom)) {
+        suivies.add(nom);
+        textes.push(fonctions.get(nom));
+      }
+    }
+  }
+  const texte = textes.join('\n');
+  const droits = new Set([
+    ...[...texte.matchAll(/autorisation:\s*'([^']+)'/gu)].map((trouve) => trouve[1]),
+    ...[...texte.matchAll(/D\.peut\([^,()]+,[^,()]+,\s*'([^']+)'/gu)].map((trouve) => trouve[1]),
+    ...[...texte.matchAll(/'(refus\.autorisations\.[a-z_.]+)'/gu)].map((trouve) => trouve[1]),
+  ]);
+  return [...droits].sort();
+}
+
+/** Les droits qu'aucun geste du module 1 ne retire à leur titulaire, avec la raison. */
+const DROITS_QUI_NE_SE_PERDENT_PAS = Object.freeze({
+  proprietaire: 'aucun geste du module 1 ne transmet la propriété : le propriétaire ne perd jamais ce droit',
+});
+
+test('E1 : chaque droit qu\'exige la cible d\'un geste à jeton a son scénario de rejeu qui le retire', async () => {
+  const { page } = await ouvrirUnePage();
+  assert.deepEqual(droitsExigesPar(page.GESTES.definition('compte.creer')),
+    ['equipe.vendeurs_observateurs', 'proprietaire', 'refus.autorisations.au_dela_des_siennes', 'societe.responsables.nommer'], 'la lecture des droits de la cible');
+  assert.deepEqual(droitsExigesPar(page.GESTES.definition('administrateur.creer')), ['proprietaire']);
+  for (const [geste, scenarios] of Object.entries(REJEUX_DE_CHAQUE_GESTE_A_JETON)) {
+    const retires = new Set(scenarios.map((scenario) => scenario.droit));
+    assert.equal(scenarios.every((scenario) => typeof scenario.droit === 'string'), true, `${geste} : chaque scénario dit ce que l'auteur perd`);
+    droitsExigesPar(page.GESTES.definition(geste))
+      .filter((droit) => !Object.prototype.hasOwnProperty.call(DROITS_QUI_NE_SE_PERDENT_PAS, droit))
+      .forEach((droit) => assert.equal(retires.has(droit), true, `${geste} : aucun scénario ne retire ${droit}`));
+  }
+  const retiresDeCompteCreer = REJEUX_DE_CHAQUE_GESTE_A_JETON['compte.creer'].filter((scenario) => scenario.droit === 'societe.responsables.nommer').map((scenario) => scenario.auteur);
+  assert.deepEqual(retiresDeCompteCreer, ['AT@societe', 'AS@societe'], 'le droit de nommer, retiré à chaque sorte d\'administrateur');
 });
 
 for (const [geste, scenarios] of Object.entries(REJEUX_DE_CHAQUE_GESTE_A_JETON)) {
@@ -494,8 +577,11 @@ async function pageAvecDesGestesDEssai(session, gestes) {
   });
 }
 
-/** Un geste d'essai qui désigne un compte que l'auteur lit, et dont la cible ne contrôle rien (comme le dit s10). */
-function gesteSurUnCompte(page, rejouer) {
+/**
+ * Un geste d'essai qui désigne un compte que l'auteur lit, et dont la cible ne contrôle rien (comme le dit s10) ; sa
+ * réponse n'a d'autre champ que ceux de `reponse` (aucun par défaut, troisième contrôle, E2).
+ */
+function gesteSurUnCompte(page, rejouer, reponse = {}) {
   return {
     espace: 'etablissement',
     jeton: 'etablissement',
@@ -508,6 +594,7 @@ function gesteSurUnCompte(page, rejouer) {
       return { type: 'users', id: compte.id };
     },
     rejouer,
+    reponse,
   };
 }
 
@@ -533,7 +620,7 @@ test('le rejeu ne reçoit jamais la ligne d\'une trace que l\'auteur ne lit plus
     'essai.rejeu_de_l_auteur': gesteSurUnCompte(page, (trace, donnees, session, outils) => {
       recues.push(outils.resultat.name);
       return { type: 'users', id: session.user_id, nom_du_compte_vise: outils.resultat.name };
-    }),
+    }, { nom_du_compte_vise: 'valeur' }),
   }));
   const donnees = { compte: plateau.uuids.vendA1 };
   assert.equal((await plateau.appeler('essai.rejeu_de_l_auteur', donnees, { jeton: JETON })).ok, true);
@@ -579,6 +666,7 @@ test('la cible se contrôle au rejeu comme pour une demande neuve, même quand l
       },
       action: (tx, donnees, session, outils) => ({ type: 'users', id: outils.moi.id }),
       rejouer: (trace) => ({ type: 'users', id: trace.resultat_id }),
+      reponse: {},
     },
   }));
   const donnees = { etablissement: plateau.uuids.A1 };
@@ -628,6 +716,7 @@ test('le rejeu reçoit la trace, les données, la session et ses outils, jamais 
 test('ecritsParLaDemande ne rend que les lignes que cette demande a écrites, dans la portée de son jeton : ni celles d\'une autre demande au même jeton, ni celles de la même demande faite dans une autre société', async () => {
   const vues = [];
   const lignesDeLaDemande = (outils) => vues.push(outils.ecritsParLaDemande('identifiants').map((ligne) => ligne.etablissement_id));
+  const completesDansLEtablissement = (donnees, session, outils) => ({ ...donnees, etablissement: outils.lire.un('etablissements', session.etablissement_id).uuid });
   const plateau = await pageAvecDesGestesDEssai('R@A1', (page) => {
     const creer = page.GESTES.definition('compte.creer');
     return {
@@ -637,20 +726,20 @@ test('ecritsParLaDemande ne rend que les lignes que cette demande a écrites, da
       }),
       /* La création d'un compte de l'établissement de la session : ses données ne nomment pas l'établissement, et la
          même demande, faite avec le même jeton dans une autre société, écrit des lignes au même jeton et à la même
-         empreinte. */
+         empreinte. Les contrôles de l'auteur sont ceux de la cible de compte.creer, dans la cible du geste (aucun
+         contrôle de l'auteur dans l'action, troisième contrôle, E1). */
       'essai.compte_de_l_etablissement': {
         espace: 'etablissement',
         jeton: 'etablissement',
-        cible: () => null,
-        action(tx, donnees, session, outils) {
-          const completes = { ...donnees, etablissement: outils.lire.un('etablissements', session.etablissement_id).uuid };
-          const cible = creer.cible(tx, completes, session, outils);
-          return { type: 'users', id: creer.action(tx, completes, session, Object.freeze({ ...outils, cible })).id };
-        },
+        cible: (tx, donnees, session, outils) => creer.cible(tx, completesDansLEtablissement(donnees, session, outils), session, outils),
+        action: (tx, donnees, session, outils) => ({
+          type: 'users', id: creer.action(tx, completesDansLEtablissement(donnees, session, outils), session, outils).id,
+        }),
         rejouer(trace, donnees, session, outils) {
           lignesDeLaDemande(outils);
           return { type: 'users', id: trace.resultat_id };
         },
+        reponse: {},
       },
     };
   });
@@ -711,6 +800,7 @@ async function pageAvecUnGesteDEtablissement(session) {
         return { type: 'etablissements', id: ici.etablissement_id };
       },
       rejouer: (trace) => ({ type: 'etablissements', id: trace.resultat_id }),
+      reponse: {},
     }),
   });
 }
@@ -765,4 +855,361 @@ test('un jeton d\'établissement ne se déclare que dans le panneau d\'un établ
     },
   });
   assert.equal(essaye, true);
+});
+
+/* ---------- Le cadre du serveur, troisième contrôle : rien n'écrit hors de l'action (E3), la forme de la réponse
+   (E2), aucun contrôle de l'auteur dans l'action (E1) ---------- */
+
+const STRUCTURE = Object.freeze({ ok: false, refus: Object.freeze({ cle_message: 'refus.base.structure', parametres: {}, regle: null }) });
+const INTROUVABLE = Object.freeze({ ok: false, refus: Object.freeze({ cle_message: 'page.introuvable', parametres: {}, regle: null }) });
+
+/** Les traces d'un jeton, dans les deux tables des demandes traitées. */
+function tracesDu(plateau, jeton) {
+  return [...lire(plateau, 'actions_traitees', { jeton }), ...lire(plateau, 'actions_traitees_de_la_societe', { jeton })];
+}
+
+/** La dernière consigne de la console : { message, motif }. */
+function derniereConsigne(plateau) {
+  const [, detail] = simple(plateau.consignes.at(-1));
+  return { message: detail.message, motif: detail.detail === undefined ? undefined : detail.detail.motif };
+}
+
+/**
+ * Appelle un geste qui doit être refusé comme une erreur du code : refus.base.structure, rien d'écrit, le jeton libre,
+ * aucun compteur ni tirage avancé hors de `avances` ({ table: n }, les identités prises avant l'erreur, qu'une séquence
+ * de PostgreSQL ne rend pas) ; rend la consigne de la console.
+ */
+async function refuseSansRienEcrire(plateau, geste, donnees, jeton, avances = {}) {
+  const photo = plateau.photo();
+  const avant = simple(plateau.moteur().compteurs());
+  const attendus = Object.fromEntries(Object.entries(avant).map(([table, valeur]) => [table, valeur + (avances[table] || 0)]));
+  assert.deepEqual(await plateau.appeler(geste, donnees, { jeton }), STRUCTURE, geste);
+  assert.equal(plateau.photo(), photo, `${geste} : rien d'écrit`);
+  assert.deepEqual(simple(plateau.moteur().compteurs()), attendus, `${geste} : aucun autre compteur ni tirage n'avance`);
+  assert.deepEqual(tracesDu(plateau, jeton), [], `${geste} : le jeton reste libre`);
+  return derniereConsigne(plateau);
+}
+
+/** Un geste d'essai à jeton d'établissement sur le compte connecté, dont on donne la cible, le rejeu et la forme. */
+function gesteDEssai({ cible = () => null, rejouer = (trace) => ({ type: 'users', id: trace.resultat_id }), action = (tx, donnees, session, outils) => ({ type: 'users', id: outils.moi.id }), reponse = {}, autorisation = null } = {}) {
+  return { espace: 'etablissement', jeton: 'etablissement', autorisation, cible, action, rejouer, reponse };
+}
+
+test('E3 : les contrôles et la cible se font en lecture seule ; une cible ou une autorisation qui écrit, numérote ou tire est refusée, sans rien écrire ni avancer', async () => {
+  const plateau = await pageAvecDesGestesDEssai('R@A1', () => ({
+    'essai.cible_qui_modifie': gesteDEssai({
+      cible: (tx, donnees, session) => {
+        tx.modifier('etablissements', session.etablissement_id, { telephone: '09 09 09 09 09' });
+        return null;
+      },
+    }),
+    'essai.cible_qui_insere': gesteDEssai({
+      cible: (tx, donnees, session) => tx.inserer('sequences_documents', { etablissement_id: session.etablissement_id, type_document: 'devis' }) && null,
+    }),
+    'essai.cible_qui_numerote': gesteDEssai({ cible: (tx, donnees, session) => ({ numero: tx.numeroSuivant(session.etablissement_id, 'facture', '2031') }) }),
+    'essai.cible_qui_tire': gesteDEssai({ cible: (tx) => ({ tirage: tx.uuid() }) }),
+    'essai.autorisation_qui_ecrit': gesteDEssai({
+      autorisation: (session, donnees, tx) => {
+        tx.modifier('etablissements', session.etablissement_id, { telephone: '09 09 09 09 09' });
+        return null;
+      },
+    }),
+  }));
+  const gestes = ['essai.cible_qui_modifie', 'essai.cible_qui_insere', 'essai.cible_qui_numerote', 'essai.cible_qui_tire', 'essai.autorisation_qui_ecrit'];
+  for (const [rang, geste] of gestes.entries()) {
+    const consigne = await refuseSansRienEcrire(plateau, geste, {}, uuidFictif(300 + rang));
+    assert.equal(consigne.motif, 'lecture_seule', geste);
+  }
+  assert.equal((await plateau.appeler('essai.cible_qui_numerote', {}, { jeton: uuidFictif(300) })).ok, false);
+  assert.equal(plateau.moteur().lire('sequences_documents', { etablissement_id: plateau.ids.A1, period_key: '2031' }).length, 0, 'aucun numéro pris');
+});
+
+test('E3 : le rejeu n\'écrit jamais, même par la transaction que la cible lui a laissée ; aucun compteur ni tirage n\'avance', async () => {
+  let laissee = null;
+  const laisser = (tx) => {
+    laissee = tx;
+    return null;
+  };
+  const ecritures = {
+    'essai.rejeu_qui_modifie': (session) => laissee.modifier('etablissements', session.etablissement_id, { telephone: '09 09 09 09 09' }),
+    'essai.rejeu_qui_insere': (session) => laissee.inserer('sequences_documents', { etablissement_id: session.etablissement_id, type_document: 'devis' }),
+    'essai.rejeu_qui_numerote': (session) => laissee.numeroSuivant(session.etablissement_id, 'facture', '2031'),
+    'essai.rejeu_qui_tire': () => laissee.tirer(),
+  };
+  const plateau = await pageAvecDesGestesDEssai('R@A1', () => Object.fromEntries(Object.entries(ecritures).map(([geste, ecrire]) => [geste, gesteDEssai({
+    cible: laisser,
+    rejouer: (trace, donnees, session) => {
+      ecrire(session);
+      return { type: 'users', id: trace.resultat_id };
+    },
+  })])));
+  for (const [rang, geste] of Object.keys(ecritures).entries()) {
+    const jeton = uuidFictif(310 + rang);
+    assert.equal((await plateau.appeler(geste, {}, { jeton })).ok, true, geste);
+    const photo = plateau.photo();
+    const compteurs = JSON.stringify(plateau.moteur().compteurs());
+    assert.deepEqual(await plateau.appeler(geste, {}, { jeton }), STRUCTURE, geste);
+    assert.equal(derniereConsigne(plateau).motif, 'lecture_seule', geste);
+    assert.equal(plateau.photo(), photo, `${geste} : rien d'écrit`);
+    assert.equal(JSON.stringify(plateau.moteur().compteurs()), compteurs, `${geste} : aucun compteur ni tirage n'avance`);
+  }
+});
+
+test('E3 : la cible ne rend que des données : ni transaction, ni fonction, ni lecteur, ni objet qui n\'est pas simple', async () => {
+  const rendus = {
+    'essai.cible_transaction': (tx) => ({ tx }),
+    'essai.cible_fonction': () => () => null,
+    'essai.cible_methode': () => ({ lire() {} }),
+    'essai.cible_lecteur': (tx, donnees, session, outils) => ({ lire: outils.lire }),
+    'essai.cible_date': () => ({ le: new Date(0) }),
+    'essai.cible_accesseur': () => Object.defineProperty({}, 'ligne', { get: () => 1, enumerable: true }),
+    'essai.cible_symbole': () => ({ [Symbol('cache')]: 1 }),
+    'essai.cible_nombre_infini': () => ({ n: Infinity }),
+  };
+  const plateau = await pageAvecDesGestesDEssai('R@A1', () => ({
+    ...Object.fromEntries(Object.entries(rendus).map(([geste, cible]) => [geste, gesteDEssai({ cible })])),
+    'essai.cible_lignes': gesteDEssai({ cible: (tx, donnees, session, outils) => ({ ici: outils.lire.un('etablissements', session.etablissement_id), comptes: [outils.moi], n: 3, rien: null }) }),
+  }));
+  for (const [rang, geste] of Object.keys(rendus).entries()) {
+    const consigne = await refuseSansRienEcrire(plateau, geste, {}, uuidFictif(320 + rang));
+    assert.match(consigne.message, /la cible ne rend que des données/u, geste);
+  }
+  assert.equal((await plateau.appeler('essai.cible_lignes', {}, { jeton: uuidFictif(330) })).ok, true, 'des lignes lues, des listes et des nombres sont des données');
+  assert.equal((await plateau.appeler('essai.cible_lignes', {}, { jeton: uuidFictif(330) })).rejoue, true);
+});
+
+test('E3 (sonde t02) : une transaction passée au rejeu par la cible est refusée dès la cible, et rien ne s\'écrit', async () => {
+  const plateau = await pageAvecDesGestesDEssai('R@A1', () => ({
+    'essai.rejeu_qui_ecrit': gesteDEssai({
+      cible: (tx) => ({ tx }),
+      rejouer(trace, donnees, session, outils) {
+        outils.cible.tx.modifier('etablissements', session.etablissement_id, { telephone: '09 09 09 09 09' });
+        return { type: 'users', id: trace.resultat_id };
+      },
+    }),
+  }));
+  const photo = plateau.photo();
+  assert.deepEqual(await plateau.appeler('essai.rejeu_qui_ecrit', {}, { jeton: JETON }), STRUCTURE);
+  assert.deepEqual(await plateau.appeler('essai.rejeu_qui_ecrit', {}, { jeton: JETON }), STRUCTURE);
+  assert.equal(plateau.photo(), photo);
+  assert.equal(plateau.moteur().un('etablissements', plateau.ids.A1).telephone === '09 09 09 09 09', false);
+});
+
+test('E2 : un geste à jeton déclare la forme de sa réponse, et lui seul ; une forme mal faite ne se déclare pas', async () => {
+  const refus = [];
+  let sansUuid = null;
+  await ouvrirUnePage({
+    avantLeScellement: (page) => {
+      const tables = page.SCHEMA.tables;
+      sansUuid = Object.keys(tables).find((table) => tables[table].colonnes.uuid === undefined && (tables[table].colonnes.id === undefined || tables[table].colonnes.id.type !== 'uuid'));
+      const aJeton = { espace: 'societe', jeton: 'societe', cible: () => null, action: () => ({}), rejouer: () => ({}) };
+      const cas = [
+        ['essai.sans_forme', aJeton, /un geste à jeton déclare la forme de sa réponse/u],
+        ['essai.forme_nulle', { ...aJeton, reponse: null }, /un geste à jeton déclare la forme de sa réponse/u],
+        ['essai.forme_sans_jeton', { espace: 'societe', action: () => ({}), reponse: {} }, /reponse n'existe que pour un geste à jeton/u],
+        ['essai.forme_texte', { ...aJeton, reponse: 'valeur' }, /reponse est un objet/u],
+        ['essai.forme_liste', { ...aJeton, reponse: [] }, /reponse est un objet/u],
+        ...['type', 'id', 'uuid', 'session', 'compte_id', 'Nom', '1champ', 'nom-court'].map((champ, rang) => [`essai.forme_champ_${'abcdefgh'[rang]}`, { ...aJeton, reponse: { [champ]: 'valeur' } }, /reponse ne déclare pas le champ/u]),
+        ...['texte', null, {}, ['valeur'], { reference: 'tables_inconnues' }, { reference: sansUuid }, { reference: 'users', aussi: 'valeur' }, { table: 'users' }]
+          .map((sorte, rang) => [`essai.forme_sorte_${'abcdefgh'[rang]}`, { ...aJeton, reponse: { nom: sorte } }, /vaut 'valeur' ou \{ reference/u]),
+      ];
+      cas.forEach(([nom, definition, message]) => {
+        assert.throws(() => page.GESTES.declarer(nom, definition), (erreur) => erreur.detail.motif === 'gestes' && message.test(erreur.message), nom);
+        refus.push(nom);
+      });
+      const forme = { nom: 'valeur', compte: { reference: 'users' } };
+      page.GESTES.declarer('essai.forme_juste', { ...aJeton, reponse: forme });
+      forme.nom = { reference: 'users' };
+      const gardee = page.GESTES.definition('essai.forme_juste').reponse;
+      assert.equal(Object.isFrozen(gardee) && Object.isFrozen(gardee.compte), true, 'la forme gardée est gelée');
+      assert.deepEqual(simple(gardee), { nom: 'valeur', compte: { reference: 'users' } }, 'la forme gardée est une copie');
+    },
+  });
+  assert.notEqual(sansUuid, undefined);
+  assert.equal(refus.length, 21);
+});
+
+test('E2 : chaque geste à jeton du catalogue déclare la forme de sa réponse, et aucun autre', async () => {
+  const { page } = await ouvrirUnePage();
+  page.GESTES.noms().forEach((nom) => {
+    const definition = page.GESTES.definition(nom);
+    assert.equal(definition.reponse !== null, definition.jeton !== null, nom);
+  });
+  assert.deepEqual(simple(page.GESTES.definition('compte.creer').reponse), { identifiant: 'valeur', role: 'valeur', nom: 'valeur', etablissement: { reference: 'etablissements' } });
+  assert.deepEqual(simple(page.GESTES.definition('administrateur.creer').reponse), { identifiant: 'valeur', nom: 'valeur' });
+});
+
+test('E2 : seuls les champs de la forme sortent, à la demande neuve comme au rejeu ; un autre champ est une erreur du code qui n\'écrit rien et laisse le jeton libre', async () => {
+  let enPlus = () => ({});
+  const plateau = await pageAvecDesGestesDEssai('R@A1', () => ({
+    'essai.forme': gesteDEssai({
+      action: (tx, donnees, session, outils) => ({ type: 'users', id: outils.moi.id, ...enPlus(outils) }),
+      rejouer: (trace, donnees, session, outils) => ({ type: 'users', id: trace.resultat_id, ...enPlus(outils) }),
+      reponse: { nom: 'valeur', compte: { reference: 'users' } },
+    }),
+  }));
+  const vendA1 = plateau.uuids.vendA1;
+  const respA1 = plateau.uuids.respA1;
+
+  enPlus = () => ({ nom: 'Rose', compte: vendA1 });
+  const pleine = await plateau.appeler('essai.forme', { essai: 1 }, { jeton: uuidFictif(340) });
+  assert.deepEqual(simple(pleine.resultat), { type: 'utilisateur', uuid: respA1, nom: 'Rose', compte: vendA1 });
+  enPlus = () => ({});
+  assert.deepEqual(simple((await plateau.appeler('essai.forme', { essai: 2 }, { jeton: uuidFictif(341) })).resultat), { type: 'utilisateur', uuid: respA1 }, 'un champ de la forme peut manquer');
+  enPlus = () => ({ compte: null });
+  assert.equal((await plateau.appeler('essai.forme', { essai: 3 }, { jeton: uuidFictif(342) })).resultat.compte, null, 'une référence vaut null');
+
+  const champsRefuses = [
+    [{ autre: 1 }, /le champ autre n'est pas dans la forme de la réponse/u],
+    [{ nom: () => 'Rose' }, /le champ nom de la réponse n'est pas une valeur de données/u],
+    [{ nom: { texte: 'Rose', lire() {} } }, /le champ nom de la réponse n'est pas une valeur de données/u],
+    [{ nom: new Date(0) }, /le champ nom de la réponse n'est pas une valeur de données/u],
+    [{ compte: 12 }, /le champ compte de la réponse désigne une ligne de users par son uuid/u],
+  ];
+  for (const [rang, [champs, message]] of champsRefuses.entries()) {
+    enPlus = () => champs;
+    const jeton = uuidFictif(343 + rang);
+    assert.match((await refuseSansRienEcrire(plateau, 'essai.forme', { essai: 10 + rang }, jeton, { actions_traitees: 1 })).message, message, 'la trace, insérée avant la réponse, a pris son identité');
+    enPlus = () => ({});
+    assert.equal((await plateau.appeler('essai.forme', { essai: 10 + rang }, { jeton })).rejoue, false, 'le jeton refusé reste libre');
+  }
+
+  enPlus = () => ({ nom: 'Rose' });
+  const jeton = uuidFictif(350);
+  assert.equal((await plateau.appeler('essai.forme', { essai: 20 }, { jeton })).ok, true);
+  for (const [champs, message] of champsRefuses) {
+    enPlus = () => champs;
+    const photo = plateau.photo();
+    assert.deepEqual(await plateau.appeler('essai.forme', { essai: 20 }, { jeton }), STRUCTURE, 'au rejeu');
+    assert.match(derniereConsigne(plateau).message, message);
+    assert.equal(plateau.photo(), photo);
+  }
+});
+
+test('E2 : une référence de la réponse se relit dans la portée de la session ; une ligne que l\'auteur ne voit pas rend Introuvable, à la demande neuve comme au rejeu, sans rien d\'elle', async () => {
+  let compte = null;
+  const plateau = await pageAvecDesGestesDEssai('R@A1', () => ({
+    'essai.reference': gesteDEssai({
+      action: (tx, donnees, session, outils) => ({ type: 'users', id: outils.moi.id, compte: compte() }),
+      rejouer: (trace) => ({ type: 'users', id: trace.resultat_id, compte: compte() }),
+      reponse: { compte: { reference: 'users' } },
+    }),
+  }));
+  const ailleurs = plateau.uuids.vendA2;
+  assert.equal(plateau.page.Lire.parUuid('users', ailleurs), null, 'R@A1 ne voit pas le vendeur de A2');
+
+  compte = () => ailleurs;
+  const photo = plateau.photo();
+  const neuve = await plateau.appeler('essai.reference', {}, { jeton: uuidFictif(360) });
+  assert.deepEqual(neuve, INTROUVABLE);
+  assert.equal(plateau.photo(), photo, 'rien d\'écrit, la trace comprise');
+  assert.deepEqual(tracesDu(plateau, uuidFictif(360)), []);
+
+  compte = () => plateau.uuids.vendA1;
+  const premiere = await plateau.appeler('essai.reference', {}, { jeton: uuidFictif(361) });
+  assert.equal(premiere.resultat.compte, plateau.uuids.vendA1);
+  compte = () => ailleurs;
+  const rejeu = await plateau.appeler('essai.reference', {}, { jeton: uuidFictif(361) });
+  assert.deepEqual(rejeu, INTROUVABLE);
+  assert.equal(JSON.stringify(rejeu).includes(ailleurs), false);
+  assert.deepEqual(plateau.consignes, []);
+});
+
+test('E2 (sonde t02) : au rejeu, un champ annexe tiré d\'une ligne que l\'auteur ne voit pas ne sort pas', async () => {
+  const { ids } = leMonde();
+  const plateau = await pageAvecDesGestesDEssai('R@A1', () => ({
+    'essai.champ_annexe': gesteDEssai({
+      cible: (tx) => ({ autre: tx.un('users', ids.vendA2) }),
+      rejouer: (trace, donnees, session, outils) => ({ type: 'users', id: trace.resultat_id, autre: outils.cible.autre.uuid, nom_autre: outils.cible.autre.name }),
+    }),
+  }));
+  assert.equal((await plateau.appeler('essai.champ_annexe', {}, { jeton: JETON })).ok, true);
+  const rejeu = await plateau.appeler('essai.champ_annexe', {}, { jeton: JETON });
+  assert.deepEqual(rejeu, STRUCTURE);
+  const texte = JSON.stringify(rejeu);
+  assert.equal(texte.includes(plateau.uuids.vendA2) || texte.includes(plateau.moteur().un('users', ids.vendA2).name), false);
+});
+
+test('E1 : l\'action d\'un geste à jeton ne lit aucun droit de son auteur (affectation, case, autorisation de société), ni par tx ni par ses lectures ; elle lève, sans rien écrire', async () => {
+  const { ids } = leMonde();
+  const plateau = await pageAvecDesGestesDEssai('R@A1', () => {
+    const lisant = (lecture) => gesteDEssai({
+      action: (tx, donnees, session, outils) => {
+        lecture(tx, outils, donnees);
+        return { type: 'users', id: outils.moi.id };
+      },
+    });
+    return {
+      'essai.affectation_tx_lire': lisant((tx, outils) => tx.lire('affectations', (ligne) => ligne.user_id === outils.moi.id)),
+      'essai.affectation_tx_un': lisant((tx, outils, donnees) => tx.un('affectations', donnees.affectation)),
+      'essai.cases_tx_lire': lisant((tx, outils, donnees) => tx.lire('autorisations_affectations', (ligne) => ligne.affectation_id === donnees.affectation)),
+      'essai.affectation_lire_ici': lisant((tx, outils) => outils.lire.ici('affectations')),
+      'essai.affectation_lire_un': lisant((tx, outils, donnees) => outils.lire.un('affectations', donnees.affectation)),
+      'essai.affectation_lire_compter': lisant((tx, outils) => outils.lire.compter('affectations')),
+      'essai.affectation_lire_par_uuid': lisant((tx, outils, donnees) => outils.lire.parUuid('affectations', donnees.ligne)),
+      'essai.affectation_lire_ou': lisant((tx, outils) => outils.lire.ou('affectations', () => true)),
+      'essai.affectation_d_un_autre': lisant((tx) => tx.lire('affectations', (ligne) => ligne.user_id === ids.vendA1)),
+      'essai.cases_d_un_autre': lisant((tx) => {
+        const [autre] = tx.lire('affectations', { user_id: ids.vendA1 });
+        if (tx.lire('autorisations_affectations', (ligne) => ligne.affectation_id === autre.id).length === 0) {
+          throw new Error('le vendeur de A1 a des cases');
+        }
+      }),
+      'essai.droits_dans_la_cible': gesteDEssai({
+        cible: (tx, donnees, session, outils) => ({ cases: tx.lire('autorisations_affectations', (ligne) => ligne.affectation_id === donnees.affectation).length, ici: outils.lire.ici('affectations').length }),
+      }),
+    };
+  });
+  const [affectation] = lire(plateau, 'affectations', { user_id: plateau.ids.respA1 });
+  const donnees = { affectation: affectation.id, ligne: affectation.uuid };
+  const lisantLesDroits = [
+    ['essai.affectation_tx_lire', 'affectations'], ['essai.affectation_tx_un', 'affectations'], ['essai.cases_tx_lire', 'autorisations_affectations'],
+    ['essai.affectation_lire_ici', 'affectations'], ['essai.affectation_lire_un', 'affectations'], ['essai.affectation_lire_compter', 'affectations'],
+    ['essai.affectation_lire_par_uuid', 'affectations'], ['essai.affectation_lire_ou', 'affectations'],
+  ];
+  for (const [rang, [geste, table]] of lisantLesDroits.entries()) {
+    const consigne = await refuseSansRienEcrire(plateau, geste, donnees, uuidFictif(370 + rang));
+    assert.equal(consigne.message, `l'action d'un geste à jeton lit un droit de son auteur (${table}) : ce contrôle va dans la cible, que le rejeu refait`, geste);
+  }
+  for (const [rang, geste] of ['essai.affectation_d_un_autre', 'essai.cases_d_un_autre', 'essai.droits_dans_la_cible'].entries()) {
+    assert.equal((await plateau.appeler(geste, donnees, { jeton: uuidFictif(380 + rang) })).ok, true, `${geste} : les droits d'un autre compte, ou ceux de l'auteur lus par la cible`);
+  }
+});
+
+test('E1 : sans jeton, l\'action lit les droits de son auteur (elle n\'a pas de rejeu)', async () => {
+  const plateau = await pageAvecDesGestesDEssai('R@A1', () => ({
+    'essai.sans_jeton': {
+      espace: 'etablissement',
+      action: (tx, donnees, session, outils) => ({ type: 'users', id: outils.moi.id, n: tx.lire('affectations', (ligne) => ligne.user_id === outils.moi.id).length + outils.lire.ici('affectations').length }),
+    },
+  }));
+  const reponse = await plateau.appeler('essai.sans_jeton', {});
+  assert.equal(reponse.ok, true);
+  assert.equal(reponse.resultat.n > 1, true);
+});
+
+test('E1 (sonde t02) : le droit de l\'auteur contrôlé dans l\'action lève dès qu\'il l\'a ; perdu, le même jeton et un jeton neuf reçoivent la même réponse', async () => {
+  const plateau = await pageAvecDesGestesDEssai('P@societe', (page) => ({
+    'essai.droit_dans_l_action': {
+      espace: ['societe', 'etablissement'], jeton: 'societe', autorisation: null, reponse: {},
+      cible: () => null,
+      action(tx, donnees, session, outils) {
+        if (tx.lire('autorisations_societe', (ligne) => ligne.user_id === outils.moi.id && ligne.autorisation === 'societe.responsables.nommer').length === 0) {
+          throw new page.RefusAutorisation({ autorisation: 'societe.responsables.nommer' });
+        }
+        return { type: 'users', id: outils.moi.id };
+      },
+      rejouer: (trace) => ({ type: 'users', id: trace.resultat_id }),
+    },
+  }));
+  assert.equal((await plateau.appeler('autorisations.cocher', DROIT_DE_NOMMER.AT(plateau.uuids))).ok, true);
+  plateau.connecter('AT@societe');
+  const consigne = await refuseSansRienEcrire(plateau, 'essai.droit_dans_l_action', {}, JETON);
+  assert.match(consigne.message, /lit un droit de son auteur \(autorisations_societe\)/u);
+  plateau.consignes.splice(0);
+  const sessionDeLAdministrateur = plateau.stockage.getItem(CLE_DE_LA_SESSION);
+  plateau.connecter('P@societe');
+  assert.equal((await plateau.appeler('autorisations.cocher', { ...DROIT_DE_NOMMER.AT(plateau.uuids), autorisations_societe: [] })).ok, true);
+  const rejeu = await rejeuCommeNeuve(plateau, 'essai.droit_dans_l_action', {}, JETON, uuidFictif(390), sessionDeLAdministrateur);
+  assert.equal(rejeu.refus.cle_message, 'refus.autorisation');
 });

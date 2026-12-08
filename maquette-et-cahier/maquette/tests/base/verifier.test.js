@@ -5,7 +5,10 @@
    - C7 refuse chaque nom interdit d'un faux app-essai.js, un échec par appel, et le moteur hors de la liste blanche
      de demonstration.js ;
    - C9 refuse un écouteur branché par addEventListener, en propriété on…, ou par ecouter avec un gestionnaire non
-     marqué, et un aiguillage qui écrit dans S ; il accepte les gestionnaires marqués, nommés marqués et de registre. */
+     marqué, et un aiguillage qui écrit dans S ; il accepte les gestionnaires marqués, nommés marqués et de registre ;
+   - troisième contrôle : C7 refuse chaque contournement de la sonde t08 (this, (0, eval), import(…)) et le compteur du
+     serveur, et exige 'use strict' en tête de chaque app-*.js, dont la concaténation se lit en mode strict (sonde
+     t08b) ; C9 refuse dans l'action d'un geste à jeton tout contrôle de son auteur (E1). */
 'use strict';
 
 const test = require('node:test');
@@ -14,6 +17,7 @@ const fs = require('node:fs');
 const os = require('node:os');
 const path = require('node:path');
 const { execFileSync } = require('node:child_process');
+const vm = require('node:vm');
 const { DOSSIER_DE_LA_MAQUETTE } = require('./charger.js');
 
 const DOSSIER_DES_OUTILS = path.join(DOSSIER_DE_LA_MAQUETTE, 'outils');
@@ -267,4 +271,206 @@ test('C9 : une fonction de registre écrite juste après un commentaire est vue 
   } finally {
     essai.retirer();
   }
+});
+
+/* ---------- Troisième contrôle : C7 (F4, sondes t08 et t08b) et C9 (E1) ---------- */
+
+/** Lance C7 (lectures directes et mode strict) sur chaque maquette à part : { nom: échecs }. */
+function c7Sur(maquettes) {
+  const appels = Object.entries(maquettes).map(([nom, dossier]) => `${JSON.stringify(nom)}: (lambda c: verifier.c7_lectures_directes(c) + verifier.c7_mode_strict(c))(verifier.chemins(${JSON.stringify(dossier)}))`);
+  return python(`print(json.dumps({${appels.join(', ')}}, ensure_ascii=False))`);
+}
+
+/**
+ * Chaque contournement de C7 de la sonde t08, un par faux app-essai.js (en mode strict), avec le nom que C7 donne ; les
+ * quatre premiers passaient avant le troisième contrôle. `null` : un écran permis, qui passe.
+ */
+const CONTOURNEMENTS_DE_T08 = Object.freeze([
+  ['this comme fenêtre : this["indexed" + "DB"]', 'function f() { return (function () { return this; })()["indexed" + "DB"]; }', 'this'],
+  ['this comme fenêtre : this["sessionSt" + "orage"]', 'function f() { return (function () { return this; })()["sessionSt" + "orage"]; }', 'this'],
+  ['Object.getOwnPropertyDescriptor(this, ...)', 'function f() { return Object.getOwnPropertyDescriptor(Object.getPrototypeOf((function () { return this; })()), "indexed" + "DB"); }', 'this'],
+  ['(0, eval)("indexed" + "DB")', 'function f() { return (0, eval)("indexed" + "DB"); }', 'eval'],
+  ['import() dynamique', 'function f() { return import("data:text/javascript,export default 1"); }', 'import('],
+  ['this au premier niveau, même strict', 'const fenetre = this;', 'this'],
+  ['this dans une flèche du premier niveau', 'const fenetre = () => this;', 'this'],
+  ['eval pris comme une valeur', 'const e = eval;', 'eval'],
+  ['import() sans espace', 'const m = import(`data:text/javascript,1`);', 'import('],
+  ['le compteur remis', 'serveur.remettreLeCompteur();', 'le compteur du serveur'],
+  ['le compteur global', 'window.__appelsServeur.length = 0;', 'le compteur du serveur'],
+  ['le compteur lu', 'const n = serveur.appels().length;', 'le compteur du serveur'],
+  ['référence : Demonstration.comptes()', 'function f() { return Demonstration.comptes(); }', 'Demonstration.comptes'],
+  ['référence : __base.moteur()', 'function f() { return __base.moteur(); }', '__base'],
+  ['alias : const D = Demonstration; D.comptes()', 'function f() { const D = Demonstration; return D.comptes(); }', 'Demonstration'],
+  ['déstructuration : const { comptes } = Demonstration', 'function f() { const { comptes } = Demonstration; return comptes(); }', 'Demonstration'],
+  ['chaînage optionnel : Demonstration?.comptes()', 'function f() { return Demonstration?.comptes(); }', 'Demonstration'],
+  ['alias : const G = GESTES; G.declarer(...)', 'function f() { const G = GESTES; G.declarer("x.y", {}); }', 'GESTES'],
+  ['déstructuration : const { declarer } = GESTES', 'function f() { const { declarer } = GESTES; declarer("x.y", {}); }', 'GESTES'],
+  ['constructeur Function', 'function f() { return Function("return __ba" + "se")(); }', 'Function('],
+  ['eval : eval("__ba" + "se")', 'function f() { return eval("__ba" + "se"); }', 'eval('],
+  ['self[...]', 'function f() { return self["__pi" + "liqi"]; }', 'self['],
+  ['Reflect.get(window, ...)', 'function f() { return Reflect.get(window, "__pi" + "liqi"); }', 'Reflect.'],
+  ['sessionStorage par window.sessionStorage', 'function f() { return window.sessionStorage.getItem("piliqi-session"); }', 'sessionStorage'],
+  ['sessionStorage par self.sessionStorage', 'function f() { return self.sessionStorage.getItem("piliqi-session"); }', 'sessionStorage'],
+  ['document.defaultView["sessionStor" + "age"]', 'function f() { return document.defaultView["sessionStor" + "age"]; }', 'defaultView'],
+  ['alias du nom : const W = globalThis', 'function f() { const W = globalThis; return W; }', 'la fenêtre comme une valeur'],
+  ['new Function', 'function f() { return new Function("return indexed" + "DB")(); }', 'Function('],
+  ['constructor.constructor', 'function f() { return [].constructor.constructor("return indexed" + "DB")(); }', 'constructor'],
+  ['document.defaultView', 'function f() { return document.defaultView; }', 'defaultView'],
+  ['window.indexedDB', 'function f() { return window.indexedDB; }', 'indexedDB'],
+  ['Lire (permis)', 'function f() { return Lire.ici("users"); }', null],
+  ['une méthode, dont this est son objet, non plus', 'const o = { f() { return 1; } };', null],
+  ['les mots this, eval et import dans un texte ou un commentaire', "/* this eval import( */ const t = 'this eval import(';", null],
+]);
+
+test('C7 (sonde t08) : chaque contournement de la sonde, seul dans un faux app-essai.js strict, échoue sous son nom ; un écran permis passe', () => {
+  const essais = CONTOURNEMENTS_DE_T08.map(([nom, code]) => [nom, maquetteAPart({ 'app-essai.js': `'use strict';\n${code}\n`, 'demonstration.js': DEMONSTRATION })]);
+  try {
+    const resultats = c7Sur(Object.fromEntries(essais.map(([nom, essai]) => [nom, essai.maquette])));
+    CONTOURNEMENTS_DE_T08.forEach(([nom, , attendu]) => {
+      if (attendu === null) {
+        assert.deepEqual(resultats[nom], [], nom);
+      } else {
+        assert.ok(resultats[nom].length > 0 && resultats[nom].every((echec) => echec.startsWith('C7 : app-essai.js:2 nomme « ')), `${nom} : ${resultats[nom].join('\n')}`);
+        assert.ok(resultats[nom].some((echec) => echec.startsWith(`C7 : app-essai.js:2 nomme « ${attendu} »`)), `${nom} : ${resultats[nom].join('\n')}`);
+      }
+    });
+  } finally {
+    essais.forEach(([, essai]) => essai.retirer());
+  }
+});
+
+test('C7 : chaque app-*.js commence par \'use strict\', que seuls des commentaires précèdent', () => {
+  const ENTETES = Object.freeze([
+    ['sans directive', 'const a = 1;\n', false],
+    ['directive après une instruction', 'const a = 1;\n\'use strict\';\n', false],
+    ['directive dans un commentaire seulement', '/* \'use strict\'; */\nconst a = 1;\n', false],
+    ['directive sans point-virgule', '\'use strict\'\nconst a = 1;\n', false],
+    ['directive mal écrite', '\'use  strict\';\nconst a = 1;\n', false],
+    ['directive en tête', '\'use strict\';\nconst a = 1;\n', true],
+    ['directive entre guillemets doubles', '"use strict";\nconst a = 1;\n', true],
+    ['directive après des commentaires', '/* un écran\n   sur deux lignes */\n// et un autre\n\n\'use strict\';\nconst a = 1;\n', true],
+  ]);
+  const essais = ENTETES.map(([nom, texte]) => [nom, maquetteAPart({ 'app-essai.js': texte, 'demonstration.js': DEMONSTRATION })]);
+  try {
+    const resultats = c7Sur(Object.fromEntries(essais.map(([nom, essai]) => [nom, essai.maquette])));
+    ENTETES.forEach(([nom, , passe]) => {
+      assert.deepEqual(resultats[nom], passe ? [] : ['C7 : app-essai.js ne commence pas par \'use strict\' : un écran se lit en mode strict, où une fonction ne reçoit jamais la fenêtre pour this'], nom);
+    });
+  } finally {
+    essais.forEach(([, essai]) => essai.retirer());
+  }
+  assert.deepEqual(python(`print(json.dumps(verifier.c7_mode_strict(verifier.chemins(${JSON.stringify(DOSSIER_DE_LA_MAQUETTE)})), ensure_ascii=False))`), [], 'la maquette elle-même passe');
+});
+
+/** Les app-*.js de la page, dans l'ordre où build.py les réunit en un seul script (APP_JS). */
+function scriptDesEcrans() {
+  const build = fs.readFileSync(path.join(DOSSIER_DE_LA_MAQUETTE, 'demo', 'build.py'), 'utf8');
+  const liste = build.match(/^APP_JS = \[([^\]]*)\]/mu);
+  assert.notEqual(liste, null, 'build.py a sa liste APP_JS');
+  const fichiers = [...liste[1].matchAll(/'([^']+)'/gu)].map((trouve) => trouve[1]);
+  assert.deepEqual([...fichiers].sort(), fs.readdirSync(path.join(DOSSIER_DE_LA_MAQUETTE, 'demo')).filter((nom) => /^app-.*\.js$/u.test(nom)).sort(), 'APP_JS réunit tous les app-*.js');
+  return fichiers.map((nom) => [nom, fs.readFileSync(path.join(DOSSIER_DE_LA_MAQUETTE, 'demo', nom), 'utf8')]);
+}
+
+test('C7 (sonde t08b) : le script des écrans, et chaque app-*.js seul, se lit en mode strict : une fonction n\'y reçoit jamais la fenêtre pour this', () => {
+  const fichiers = scriptDesEcrans();
+  const strict = (texte) => {
+    assert.doesNotThrow(() => new vm.Script(texte));
+    try {
+      new vm.Script(`${texte}\nwith (Math) { max; }`);
+      return false;
+    } catch (erreur) {
+      return erreur instanceof SyntaxError && /strict mode/iu.test(erreur.message);
+    }
+  };
+  fichiers.forEach(([nom, texte]) => assert.equal(strict(texte), true, nom));
+  const ecrans = fichiers.map(([, texte]) => texte).join('\n');
+  assert.equal(strict(ecrans), true, 'la concaténation de build.py');
+  const sonde = 'globalThis.__fenetreDeLaSonde = (function () { return this; })();';
+  const contexte = vm.createContext({});
+  new vm.Script(`'use strict';\n${sonde}`).runInContext(contexte);
+  assert.equal(contexte.__fenetreDeLaSonde, undefined, 'la sonde t08b, en mode strict, ne reçoit pas la fenêtre');
+  new vm.Script(sonde).runInContext(contexte);
+  assert.equal(contexte.__fenetreDeLaSonde, vm.runInContext('globalThis', contexte), 'hors du mode strict, elle la recevait');
+});
+
+/** Un fichier des gestes d'essai : chaque contrôle de l'auteur dans l'action d'un geste à jeton, à sa ligne. */
+const GESTES_D_ESSAI = [
+  /* 1 */ '(() => {',
+  /* 2 */ '  const D = __base.droits;',
+  /* 3 */ '  const C = __base.comptes;',
+  /* 4 */ '  function exigerLeProprietaire(auteur) {',
+  /* 5 */ '    if (auteur.role_societe !== \'proprietaire\') { throw new RefusAutorisation({ autorisation: \'proprietaire\' }); }',
+  /* 6 */ '  }',
+  /* 7 */ '  function controleIndirect(auteur) { return exigerLeProprietaire(auteur); }',
+  /* 8 */ '  function sansControle(tx) { return tx.lire(\'users\'); }',
+  /* 9 */ '  GESTES.declarer(\'essai.refus_direct\', {',
+  /* 10 */ '    espace: [\'societe\'], jeton: \'societe\', cible: () => null, rejouer: () => ({}), reponse: {},',
+  /* 11 */ '    action(tx, donnees, session, outils) {',
+  /* 12 */ '      if (outils.moi.role_societe !== \'proprietaire\') { throw new RefusAutorisation({ autorisation: \'proprietaire\' }); }',
+  /* 13 */ '      return { type: \'users\', id: outils.moi.id };',
+  /* 14 */ '    },',
+  /* 15 */ '  });',
+  /* 16 */ '  GESTES.declarer(\'essai.droit_lu\', {',
+  /* 17 */ '    espace: [\'etablissement\'], jeton: \'etablissement\', cible: () => null, rejouer: () => ({}), reponse: {},',
+  /* 18 */ '    action: (tx, donnees, session, outils) => (D.peut(tx, outils.moi, \'client.view\', 1) ? { type: \'users\', id: 1 } : null),',
+  /* 19 */ '  });',
+  /* 20 */ '  GESTES.declarer(\'essai.par_une_fonction\', {',
+  /* 21 */ '    espace: [\'societe\'], jeton: \'societe\', cible: () => null, rejouer: () => ({}), reponse: {},',
+  /* 22 */ '    action: function (tx, donnees, session, outils) {',
+  /* 23 */ '      const auteur = outils.moi;',
+  /* 24 */ '      controleIndirect(auteur);',
+  /* 25 */ '      return { type: \'users\', id: auteur.id, cases: D.dans(tx, auteur, 1), role: C.roleDans(tx, auteur, 1), lu: sansControle(tx) };',
+  /* 26 */ '    },',
+  /* 27 */ '  });',
+  /* 28 */ '  GESTES.declarer(\'essai.session_lue\', {',
+  /* 29 */ '    espace: [\'societe\'], jeton: \'societe\', cible: () => null, rejouer: () => ({}), reponse: {},',
+  /* 30 */ '    action: () => ({ type: \'users\', id: Session.courante().compte, a: __base.session.portee(), b: Autorisations.peut(\'x\') }),',
+  /* 31 */ '  });',
+  /* 32 */ '  function actionNommee(tx, donnees, session, outils) {',
+  /* 33 */ '    exigerLeProprietaire(outils.moi);',
+  /* 34 */ '    return { type: \'users\', id: outils.moi.id };',
+  /* 35 */ '  }',
+  /* 36 */ '  GESTES.declarer(\'essai.action_nommee\', {',
+  /* 37 */ '    espace: [\'societe\'], jeton: \'societe\', cible: () => null, rejouer: () => ({}), reponse: {}, action: actionNommee,',
+  /* 38 */ '  });',
+  /* 39 */ '  /* Permis : sans jeton, l\'action contrôle son auteur (elle n\'a pas de rejeu) ; à jeton, la cible le contrôle. */',
+  /* 40 */ '  GESTES.declarer(\'essai.sans_jeton\', {',
+  /* 41 */ '    espace: [\'societe\'], jeton: null,',
+  /* 42 */ '    action(tx, donnees, session, outils) { exigerLeProprietaire(outils.moi); return { type: \'users\', id: 1, droits: D.dans(tx, outils.moi, 1) }; },',
+  /* 43 */ '  });',
+  /* 44 */ '  GESTES.declarer(\'essai.propre\', {',
+  /* 45 */ '    espace: [\'societe\'], jeton: \'societe\', rejouer: () => ({}), reponse: {},',
+  /* 46 */ '    cible(tx, donnees, session, outils) { exigerLeProprietaire(outils.moi); return { cases: D.dans(tx, outils.moi, 1) }; },',
+  /* 47 */ '    action(tx, donnees, session, outils) {',
+  /* 48 */ '      /* RefusAutorisation, nommé dans un commentaire, ne compte pas ; ni \'D.peut(tx, auteur\' dans un texte */',
+  /* 49 */ '      const autre = tx.un(\'users\', donnees.compte);',
+  /* 50 */ '      return { type: \'users\', id: autre.id, cases: D.dans(tx, autre, 1), role: C.roleDans(tx, autre, 1), auteur: outils.moi.role_societe, lu: sansControle(tx) };',
+  /* 51 */ '    },',
+  /* 52 */ '  });',
+  /* 53 */ '  GESTES.declarer(\'essai.definition_faite\', definitionFaite);',
+  /* 54 */ '})();',
+].join('\n');
+
+test('C9 (E1) : l\'action d\'un geste à jeton ne contrôle jamais son auteur, ni directement ni par une fonction du fichier ; sans jeton, ou dans la cible, c\'est permis', () => {
+  const essai = maquetteAPart({ 'base/gestes/m99.js': `${GESTES_D_ESSAI}\n` });
+  const raison = 'ce contrôle va dans sa cible, que le serveur refait avant le rejeu (plan, 1.9)';
+  try {
+    const echecs = python(`print(json.dumps(verifier.c9_controles_dans_l_action(verifier.chemins(${JSON.stringify(essai.maquette)})), ensure_ascii=False))`);
+    assert.deepEqual(echecs, [
+      `C9 : gestes/m99.js:12 l'action du geste à jeton 'essai.refus_direct' contrôle son auteur (« RefusAutorisation ») : ${raison}`,
+      `C9 : gestes/m99.js:18 l'action du geste à jeton 'essai.droit_lu' contrôle son auteur (« les droits de l'auteur ») : ${raison}`,
+      `C9 : gestes/m99.js:24 l'action du geste à jeton 'essai.par_une_fonction' contrôle son auteur (« controleIndirect, qui contrôle l'auteur ») : ${raison}`,
+      `C9 : gestes/m99.js:25 l'action du geste à jeton 'essai.par_une_fonction' contrôle son auteur (« les droits de l'auteur ») : ${raison}`,
+      `C9 : gestes/m99.js:25 l'action du geste à jeton 'essai.par_une_fonction' contrôle son auteur (« le rôle de l'auteur ») : ${raison}`,
+      `C9 : gestes/m99.js:30 l'action du geste à jeton 'essai.session_lue' contrôle son auteur (« la session ou les autorisations des écrans ») : ${raison}`,
+      `C9 : gestes/m99.js:30 l'action du geste à jeton 'essai.session_lue' contrôle son auteur (« la session ou les autorisations des écrans ») : ${raison}`,
+      `C9 : gestes/m99.js:30 l'action du geste à jeton 'essai.session_lue' contrôle son auteur (« la session ou les autorisations des écrans ») : ${raison}`,
+      `C9 : gestes/m99.js:33 l'action du geste à jeton 'essai.action_nommee' contrôle son auteur (« exigerLeProprietaire, qui contrôle l'auteur ») : ${raison}`,
+      'C9 : gestes/m99.js:53 GESTES.declarer(\'essai.definition_faite\', …) : la définition d\'un geste s\'écrit sur place, en objet littéral, pour que C9 lise son action',
+    ]);
+  } finally {
+    essai.retirer();
+  }
+  assert.deepEqual(python(`print(json.dumps(verifier.c9_controles_dans_l_action(verifier.chemins(${JSON.stringify(DOSSIER_DE_LA_MAQUETTE)})), ensure_ascii=False))`), [], 'la maquette elle-même passe');
 });

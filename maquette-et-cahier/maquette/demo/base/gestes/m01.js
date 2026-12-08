@@ -414,6 +414,9 @@
       const identifiant = identifiantDuRejeu(outils, compte);
       return { type: 'users', id: compte.id, identifiant: identifiant.identifiant, role: roleDuRejeu(outils, compte), nom: compte.name, etablissement: outils.cible.etablissement.uuid };
     },
+    /* Le compte créé (type, uuid), son identifiant, son rôle, son nom et l'établissement de la demande, relu dans la
+       portée de la session. */
+    reponse: { identifiant: 'valeur', role: 'valeur', nom: 'valeur', etablissement: { reference: 'etablissements' } },
     confirmation: (resultat) => ({ cle_message: `confirmation.compte.creer.${resultat.role}`, parametres: { nom: resultat.nom, identifiant: resultat.identifiant } }),
   });
 
@@ -1013,6 +1016,8 @@
       const compte = outils.resultat;
       return { type: 'users', id: compte.id, identifiant: identifiantDuRejeu(outils, compte).identifiant, nom: compte.name };
     },
+    /* L'administrateur créé (type, uuid), son identifiant et son nom. */
+    reponse: { identifiant: 'valeur', nom: 'valeur' },
     confirmation: (resultat) => ({ cle_message: 'confirmation.administrateur.creer', parametres: { nom: resultat.nom, identifiant: resultat.identifiant } }),
   });
 

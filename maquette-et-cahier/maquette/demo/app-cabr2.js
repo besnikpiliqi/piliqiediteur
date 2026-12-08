@@ -1,3 +1,4 @@
+'use strict';
 /* ==================================================================
    ESPACE DU CABINET (suite) : clients, collaborateurs, invitations et
    demandes, téléchargement, journal d'audit, et l’établissement d'un client
@@ -426,5 +427,5 @@ function nettoyerPourLeCabinet(html, D) {
 const REFUS_DU_CABINET = 'Votre cabinet consulte cet établissement : ce geste n’est pas dans les autorisations que ce client lui accorde.';
 for (const [O, type] of [[A, 'A'], [F, 'F'], [CH, 'CH'], [I, 'I']]) for (const k of Object.keys(O)) {
   const fn = O[k];
-  O[k] = reprendreLaMarque(fn, function (...a) { if (cabConsulteUnEtablissement() && !gesteDuCabinetPermis(type, k)) { closeModal(); return fiRefuse(REFUS_DU_CABINET, 'warning'); } return fn.apply(this, a); });
+  O[k] = reprendreLaMarque(fn, function (...a) { if (cabConsulteUnEtablissement() && !gesteDuCabinetPermis(type, k)) { closeModal(); return fiRefuse(REFUS_DU_CABINET, 'warning'); } return fn(...a); });
 }

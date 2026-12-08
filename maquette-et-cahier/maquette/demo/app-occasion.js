@@ -1,3 +1,4 @@
+'use strict';
 /* ==================================================================
    OBJETS D'OCCASION : un produit naît d'une facture d'achat, et le livre de police la fait naître ou la référence
    - acheté à un particulier : l'inscription au livre crée la facture d'achat, validée tout de suite ;

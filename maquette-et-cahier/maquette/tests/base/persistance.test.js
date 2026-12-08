@@ -281,15 +281,14 @@ test('deux onglets : un rattrapage qui échoue garde son erreur, sans promesse r
   const surveiller = (raison) => rejets.push(raison);
   process.on('unhandledRejection', surveiller);
   try {
-    const compteur = second.page.globalThis.__appelsServeur;
-    second.page.globalThis.__appelsServeur = Object.freeze({ push: () => { throw new Error('compteur indisponible'); } });
+    disque.regler({ lecture: 'leve' });
     assert.equal((await premier.appeler('compte.suspendre', { compte: premier.uuids.vendA1 })).ok, true);
     await laisserPasser();
-    assert.deepEqual(simple(second.page.Onglets.erreur()), { message: 'compteur indisponible' });
+    assert.deepEqual(simple(second.page.Onglets.erreur()), { message: 'Persistance : transaction impossible' });
     assert.equal(second.consignes.length, 1);
     assert.equal(second.consignes[0][0], 'PILIQI (démonstration) : le rattrapage des onglets a échoué');
     assert.equal(second.moteur().un('users', second.ids.vendA1).statut, 'actif', 'rien n\'est rattrapé');
-    second.page.globalThis.__appelsServeur = compteur;
+    disque.regler({ lecture: 'normale' });
     assert.equal(await second.page.Onglets.rattraper(), 1);
     assert.equal(second.page.Onglets.erreur(), null);
     assert.equal(second.moteur().un('users', second.ids.vendA1).statut, 'suspendu');

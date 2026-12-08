@@ -7,8 +7,9 @@
    (demonstration.md). Dans les deux, avec ou sans ?test=1, la base est fermée (build.py) : ses noms internes (__base,
    Moteur, FICTIF, Persistance, DECLENCHEURS…) ne sont ni des noms globaux ni des propriétés de la fenêtre, le
    catalogue des gestes est scellé (GESTES.declarer lève ; ni le catalogue ni la définition d'un geste ne se
-   remplacent depuis la console, et compte.creer refuse encore à un membre) et l'Horloge n'a que maintenant, jourUtc
-   et avancer.
+   remplacent depuis la console, et compte.creer refuse encore à un membre), l'Horloge n'a que maintenant, jourUtc
+   et avancer, et le serveur des écrans ne donne du compteur qu'une copie gelée, sans remise à zéro ni compteur global ;
+   seul window.__piliqi.compteur.remettre, en mode test de la page de travail, le remet à zéro (troisième contrôle).
    Usage : node tests/publique.js piliqi-demo-publique.html piliqi-demo.html */
 const { chromium } = require('playwright');
 (async () => {
@@ -62,7 +63,22 @@ const { chromium } = require('playwright');
       const connexion = await serveur('connexion.demonstration', { compte: membre.uuid });
       const ici = Session.courante();
       const creation = await serveur('compte.creer', { role: 'responsable', etablissement: ici.etablissement, nom: 'Nina Essai' }, { jeton: '6f1c2a3b-4d5e-4f60-8a7b-9c0d1e2f3a4b' });
+      /* le compteur du serveur : les écrans le lisent en copie gelée et ne le remettent pas ; seul l'accès des tests le remet */
+      const vue = serveur.appels();
+      try { vue.push({ geste: 'faux', origine: 'geste' }); } catch (e) { /* copie gelée */ }
+      try { serveur.remettreLeCompteur = () => null; } catch (e) { /* façade gelée */ }
+      const compteur = {
+        lecture: Object.isFrozen(vue) && vue.length >= 2 && serveur.appels().length === vue.length && !serveur.appels().some(appel => appel.geste === 'faux'),
+        sansRemise: typeof serveur.remettreLeCompteur === 'undefined' && Object.isFrozen(serveur),
+        sansGlobal: typeof window.__appelsServeur === 'undefined' && !('__appelsServeur' in window),
+        remiseDesTests: null,
+      };
+      if (typeof window.__piliqi === 'object') {
+        window.__piliqi.compteur.remettre();
+        compteur.remiseDesTests = serveur.appels().length === 0 && window.__piliqi.compteur.lire().length === 0;
+      }
       return {
+        compteur,
         inviolable,
         refusApres: connexion.ok === true && ici.espace === 'etablissement' && creation.ok === false ? creation.refus.cle_message : JSON.stringify([connexion, ici, creation]),
         globaux,
@@ -97,6 +113,8 @@ const { chromium } = require('playwright');
       verif(`la page ${nom}${adresse} a scellé le catalogue des gestes`, r.scelle === true && r.nonDeclare === true);
       verif(`la page ${nom}${adresse} : la console ne remplace ni la cible d'un geste ni le catalogue, et compte.creer refuse encore à un membre`, r.inviolable === true && r.refusApres === 'refus.autorisation', JSON.stringify([r.inviolable, r.refusApres]));
       verif(`la page ${nom}${adresse} n'ouvre de l'Horloge que maintenant, jourUtc et avancer`, JSON.stringify(r.horloge) === JSON.stringify(['avancer', 'jourUtc', 'maintenant']), JSON.stringify(r.horloge));
+      verif(`la page ${nom}${adresse} : le serveur des écrans lit le compteur en copie gelée, sans le remettre ni l'ouvrir en global`, r.compteur.lecture === true && r.compteur.sansRemise === true && r.compteur.sansGlobal === true, JSON.stringify(r.compteur));
+      verif(`la page ${nom}${adresse} : seul l'accès des tests remet le compteur, en mode test de la page de travail`, r.compteur.remiseDesTests === (nom === 'de travail' && adresse === '?test=1' ? true : null), JSON.stringify(r.compteur));
     }
   }
   const publiqueEnTest = await accesDesTests(publique, `?test=1&horloge=${HORLOGE_DEMANDEE}`);
@@ -106,6 +124,7 @@ const { chromium } = require('playwright');
   verif('la page publique n\'avance pas l\'horloge, même avec ?test=1', publiqueEnTest.avance === false);
   const travailEnTest = await accesDesTests(travail, `?test=1&horloge=${HORLOGE_DEMANDEE}`);
   verif('la page de travail ouvre window.__piliqi (et son horloge) en mode test', travailEnTest.horlogeDesTests === true && travailEnTest.modeTest === true, JSON.stringify(travailEnTest));
+  verif('la page de travail remet le compteur par window.__piliqi.compteur.remettre en mode test', travailEnTest.compteur.remiseDesTests === true, JSON.stringify(travailEnTest.compteur));
   verif('la page de travail suit ?horloge= en mode test', travailEnTest.maintenant === HORLOGE_DEMANDEE, travailEnTest.maintenant);
   verif('la page de travail avance l\'horloge en mode test', travailEnTest.avance === true);
   const p = await observer(publique);

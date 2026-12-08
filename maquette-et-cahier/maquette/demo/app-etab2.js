@@ -1,3 +1,4 @@
+'use strict';
 /* ==================================================================
    PANNEAU D'UN ÉTABLISSEMENT (suite) : Ma caisse / Les caisses, Clôtures,
    E-reporting, Caisse sécurisée, Télécharger les documents, Produits,

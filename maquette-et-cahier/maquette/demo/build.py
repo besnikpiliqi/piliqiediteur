@@ -11,8 +11,10 @@ dans une seule fonction appelée tout de suite, la base (constantes JSON, puis l
 fichiers-de-la-page.json), les données fictives (fictif/), le scellement du catalogue des gestes (GESTES.sceller) et la
 démonstration (demonstration.js) : ses noms internes (__base, Moteur, SCHEMA, DECLENCHEURS, FICTIF, Persistance,
 Onglets, Empreinte…) ne sont pas globaux, et seuls les NOMS_PUBLICS sortent de la fermeture, ceux des écrans et des
-tests en navigateur ; l'Horloge n'en sort que par maintenant, jourUtc et avancer (que seul le mode test permet).
-window.__piliqi, l'accès des tests, n'existe qu'en mode test de la page de travail (demonstration.js). Les tests de la
+tests en navigateur ; l'Horloge n'en sort que par maintenant, jourUtc et avancer (que seul le mode test permet), et le
+serveur par son appel et serveur.appels() (une copie gelée du compteur) : le compteur ne se remet à zéro que par
+window.__piliqi.compteur.remettre. window.__piliqi, l'accès des tests, n'existe qu'en mode test de la page de travail
+(demonstration.js). Les tests de la
 base (Node) chargent les mêmes fichiers un par un (tests/base/charger.js) et scellent le catalogue de même.
 Les contrôles C1 à C15 de outils/verifier.py tournent avant l'écriture : au premier échec, la construction s'arrête avec
 un message qui dit quoi corriger, et rien n'est écrit."""
@@ -36,9 +38,10 @@ if inconnus:
 APP_CSS = ['app.css', 'app2.css', 'app3.css', 'app4.css', 'app5.css', 'app6.css']
 APP_JS = ['app-core.js', 'app-ui.js', 'app-cab.js', 'app-cab2.js', 'app-soc.js', 'app-fin.js', 'app-fin2.js', 'app-fin3.js', 'app-fin4.js', 'app-real.js', 'app-real2.js', 'app-real3.js', 'app-auts.js', 'app-real4.js', 'app-etab.js', 'app-etab2.js', 'app-vente.js', 'app-clients.js', 'app-listes.js', 'app-cabr.js', 'app-cabr2.js', 'app-cabcli.js', 'app-livre.js', 'app-dash.js', 'app-refonte.js', 'app-compta.js', 'app-zip.js', 'app-occasion.js', 'app-init.js']
 DECLARATION_DE_PREMIER_NIVEAU = re.compile(r'^(?:const|let|var|class|function\*?|async function)\s+([A-Za-z_$][\w$]*)', re.MULTILINE)
-# Les seuls noms de la base fermée qui restent globaux : les erreurs, le catalogue des gestes (definition, noms), le
-# serveur, les lectures (Lire, LP), les autorisations, la session des écrans, les messages, la démonstration et la
-# façade de l'Horloge.
+# Les seuls noms de la base fermée qui restent globaux : les erreurs, le catalogue des gestes (definition, noms), la
+# façade du serveur (son appel et la lecture du compteur), les lectures (Lire, LP), les autorisations, la session des
+# écrans, les messages, la démonstration et la façade de l'Horloge.
+FACADES = {'Horloge': 'HORLOGE_DES_ECRANS', 'serveur': 'SERVEUR_DES_ECRANS'}
 NOMS_PUBLICS = ('ErreurTechnique', 'RefusBase', 'RefusMetier', 'RefusAutorisation', 'Introuvable', 'GESTES', 'serveur',
                 'Lire', 'LP', 'Autorisations', 'Session', 'Messages', 'Demonstration', 'Horloge')
 
@@ -103,7 +106,8 @@ base_fermee_js = '\n'.join([
     'GESTES.sceller();',
     demonstration_js,
     'const HORLOGE_DES_ECRANS = Object.freeze({ maintenant: Horloge.maintenant, jourUtc: Horloge.jourUtc, avancer: Horloge.avancer });',
-    'return Object.freeze({ ' + ', '.join(f'{nom}: HORLOGE_DES_ECRANS' if nom == 'Horloge' else nom for nom in NOMS_PUBLICS) + ' });',
+    'const SERVEUR_DES_ECRANS = Object.freeze(Object.assign((geste, donnees, options) => serveur(geste, donnees, options), { appels: serveur.appels }));',
+    'return Object.freeze({ ' + ', '.join(f'{nom}: {FACADES[nom]}' if nom in FACADES else nom for nom in NOMS_PUBLICS) + ' });',
     '})();',
 ])
 

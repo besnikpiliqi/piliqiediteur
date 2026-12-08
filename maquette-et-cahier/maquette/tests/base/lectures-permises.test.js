@@ -10,6 +10,9 @@
    l'établissement nommé se cherche dans la portée de la session, sans oracle d'existence.
    est_etablissement_principal (« vue de la société ») ne sort, par LP-01 comme par Lire, qu'au propriétaire et à
    l'administrateur de tous les établissements ; tout autre compte lit la même valeur vide.
+   mot_de_passe_est_l_identifiant (« vue de l'équipe ») ne sort, par Lire, qu'au compte lui-même, au propriétaire et,
+   dans le panneau de son établissement, au responsable d'un vendeur ou d'un observateur ; par LP-01, qu'au
+   propriétaire ; tout autre lecteur lit la valeur vide pour tout autre compte.
    Une ligne y est désignée par son uuid, jamais par son id interne (plan, 1.6). */
 'use strict';
 
@@ -19,6 +22,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { ouvrirUnePage, simple } = require('./plateau.js');
 const { DOSSIER_DE_LA_BASE } = require('./charger.js');
+const { uuidFictif } = require('./contexte.js');
 
 const CHAMPS_D_UN_ETABLISSEMENT = Object.freeze([
   'uuid', 'code', 'nom', 'ville', 'territoire', 'statut', 'motif_fermeture', 'est_etablissement_principal', 'proprietaire_vend',
@@ -121,6 +125,106 @@ test('LP-01 et Lire : est_etablissement_principal ne sort qu\'au propriétaire e
   }
   assert.deepEqual(lusParLesAutres.filter(([, valeur]) => valeur !== null), [], 'tout compte qui ne voit pas toute la société lit la même valeur vide');
   assert.ok(lusParLesAutres.some(([type]) => type === 'AS@societe (LP-01)'));
+});
+
+/**
+ * Qui lit qu'un compte a encore son identifiant pour mot de passe (comptes-et-equipe.md, « Premier mot de passe » :
+ * son profil le lui rappelle, et la liste de l'équipe l'indique au propriétaire et, pour un vendeur ou un observateur,
+ * au responsable de son établissement ; cahier/2, « vue de l'équipe ») : [session, compte lu]. Tout autre couple d'un
+ * lecteur et d'un compte qu'il voit lit la valeur vide. respBis est un second responsable de A1, créé par le test.
+ */
+const LECTEURS_DU_MOT_DE_PASSE = Object.freeze([
+  ['P@societe', 'pA'], ['P@societe', 'adminTousA'], ['P@societe', 'adminSelA'], ['P@societe', 'adminDeuxA'], ['P@societe', 'respA1'],
+  ['P@societe', 'respBis'], ['P@societe', 'vendA1'], ['P@societe', 'obsA1'], ['P@societe', 'vendA2'], ['P@societe', 'ecA'],
+  ['P@A1', 'pA'], ['P@A1', 'adminTousA'], ['P@A1', 'adminSelA'], ['P@A1', 'adminDeuxA'], ['P@A1', 'respA1'], ['P@A1', 'respBis'],
+  ['P@A1', 'vendA1'], ['P@A1', 'obsA1'],
+  ['P@A2', 'pA'], ['P@A2', 'adminTousA'], ['P@A2', 'adminDeuxA'], ['P@A2', 'vendA2'],
+  ['AT@societe', 'adminTousA'], ['AT@A1', 'adminTousA'], ['AT@A2', 'adminTousA'], ['AS@societe', 'adminSelA'], ['AS@A1', 'adminSelA'],
+  ['R@A1', 'respA1'], ['R@A1', 'vendA1'], ['R@A1', 'obsA1'],
+  ['V@A1', 'vendA1'], ['O@A1', 'obsA1'], ['V2@A2', 'vendA2'], ['EC@societe', 'ecA'],
+  ['PV@societe', 'pB'], ['PV@societe', 'vendB1'], ['PV@B1', 'pB'], ['PV@B1', 'vendB1'], ['VB@B1', 'vendB1'],
+  ['CP@cabinet', 'pC'], ['CP@cabinet', 'mcC'], ['CP@C1', 'pC'], ['CP@C1', 'mcC'], ['MC@cabinet', 'mcC'], ['MC@C1', 'mcC'],
+]);
+
+/** Ce que chaque lecteur doit voir, au moins, parmi les comptes : un couple qui manque ne prouverait rien. */
+const COMPTES_VUS_AU_MOINS = Object.freeze({
+  'P@societe': ['adminTousA', 'adminSelA', 'respA1', 'respBis', 'vendA1', 'obsA1', 'vendA2'],
+  'AT@societe': ['respA1', 'respBis', 'vendA1', 'obsA1', 'vendA2'],
+  'AT@A1': ['respA1', 'respBis', 'vendA1', 'obsA1'],
+  'AS@societe': ['respA1', 'respBis', 'vendA1', 'obsA1'],
+  'AS@A1': ['respA1', 'respBis', 'vendA1', 'obsA1'],
+  'R@A1': ['respA1', 'respBis', 'vendA1', 'obsA1'],
+  'V@A1': ['vendA1'],
+  'O@A1': ['obsA1'],
+  'EC@societe': ['ecA'],
+  'CP@cabinet': ['mcC'],
+  'MC@cabinet': ['mcC'],
+});
+
+/**
+ * Une page de P@societe où respBis, second responsable de A1, vient d'être créé (son mot de passe est son identifiant)
+ * et où chaque compte qui le peut a encore son identifiant pour mot de passe : une valeur lue vaut true, false (le
+ * propriétaire, l'expert-comptable et le membre du cabinet ne l'ont jamais) ou vide.
+ */
+async function pageDuMotDePasse() {
+  const plateau = await ouvrirUnePage({ session: 'P@societe' });
+  const cree = await plateau.appeler('compte.creer', { role: 'responsable', etablissement: plateau.uuids.A1, nom: 'Rose Seconde' }, { jeton: uuidFictif(3101) });
+  assert.equal(cree.ok, true, JSON.stringify(cree));
+  const noms = { ...plateau.noms, [cree.resultat.uuid]: 'respBis' };
+  plateau.moteur().transaction((tx) => ['adminTousA', 'adminSelA', 'adminDeuxA', 'respA1', 'obsA1', 'vendA2', 'vendB1']
+    .forEach((nom) => tx.modifier('users', plateau.ids[nom], { mot_de_passe_est_l_identifiant: true })));
+  const enBase = Object.fromEntries(plateau.moteur().lignes('users').map((compte) => [noms[compte.uuid], compte.mot_de_passe_est_l_identifiant]));
+  return { plateau, noms, enBase };
+}
+
+test('Lire : mot_de_passe_est_l_identifiant ne sort qu\'au compte lui-même, au propriétaire et au responsable d\'un vendeur ou d\'un observateur de son établissement', async () => {
+  const { plateau, noms, enBase } = await pageDuMotDePasse();
+  const permis = new Set(LECTEURS_DU_MOT_DE_PASSE.map(([type, nom]) => `${type} ${nom}`));
+  const ecarts = [];
+  const vus = new Set();
+  const lecteurs = [...new Set(LECTEURS_DU_MOT_DE_PASSE.map(([type]) => type)), 'MC@C2', 'public'];
+  lecteurs.forEach((type) => {
+    plateau.connecter(type);
+    const lues = simple(plateau.page.Lire.ici('users'));
+    lues.forEach((ligne) => {
+      const nom = noms[ligne.uuid];
+      vus.add(`${type} ${nom}`);
+      const attendue = permis.has(`${type} ${nom}`) ? enBase[nom] : null;
+      if (ligne.mot_de_passe_est_l_identifiant !== attendue) {
+        ecarts.push([type, nom, ligne.mot_de_passe_est_l_identifiant, attendue]);
+      }
+      const parUuid = simple(plateau.page.Lire.parUuid('users', ligne.uuid));
+      if (parUuid.mot_de_passe_est_l_identifiant !== attendue) {
+        ecarts.push([`${type} (parUuid)`, nom, parUuid.mot_de_passe_est_l_identifiant, attendue]);
+      }
+    });
+  });
+  assert.deepEqual(ecarts, []);
+  assert.deepEqual([...permis].filter((couple) => !vus.has(couple)), [], 'chaque couple permis est lu');
+  Object.entries(COMPTES_VUS_AU_MOINS).forEach(([type, comptes]) => comptes.forEach((nom) => assert.ok(vus.has(`${type} ${nom}`), `${type} voit ${nom}`)));
+  [['AT@societe', 'vendA1'], ['AS@A1', 'obsA1'], ['R@A1', 'respBis'], ['AT@A1', 'respA1']].forEach(([type, nom]) => {
+    assert.equal(enBase[nom], true, `${nom} a encore son identifiant pour mot de passe`);
+    assert.ok(vus.has(`${type} ${nom}`) && !permis.has(`${type} ${nom}`), `${type} lit ${nom} sans son mot de passe`);
+  });
+});
+
+test('LP-01 : mot_de_passe_est_l_identifiant ne sort qu\'au propriétaire ; un administrateur lit la valeur vide pour chaque membre', async () => {
+  const { plateau, noms, enBase } = await pageDuMotDePasse();
+  const parType = {};
+  ['P@societe', 'AT@societe', 'AS@societe', 'PV@societe'].forEach((type) => {
+    plateau.connecter(type);
+    parType[type] = Object.fromEntries(lp01(plateau).lue.membres.map((membre) => [noms[membre.uuid], membre.mot_de_passe_est_l_identifiant]));
+  });
+  assert.deepEqual(parType['P@societe'], Object.fromEntries(['adminDeuxA', 'adminSelA', 'adminTousA', 'obsA1', 'respA1', 'respBis', 'vendA1', 'vendA2'].map((nom) => [nom, enBase[nom]])));
+  assert.ok(Object.values(parType['P@societe']).every((valeur) => valeur === true), 'chaque compte de la liste a encore son identifiant pour mot de passe');
+  assert.deepEqual(parType['AT@societe'], { obsA1: null, respA1: null, respBis: null, vendA1: null, vendA2: null }, 'administrateur de tous les établissements');
+  assert.deepEqual(parType['AS@societe'], { obsA1: null, respA1: null, respBis: null, vendA1: null }, 'administrateur d\'une sélection');
+  assert.deepEqual(parType['PV@societe'], { vendB1: true }, 'le propriétaire d\'une autre société, pour la sienne');
+  for (const type of ['R@A1', 'V@A1', 'O@A1', 'EC@societe', 'MC@cabinet', 'CP@cabinet', 'AT@A1', 'public']) {
+    plateau.connecter(type);
+    const { erreur } = lp01(plateau);
+    assert.ok(erreur instanceof plateau.page.Introuvable || erreur instanceof plateau.page.RefusAutorisation, `${type} ne lit pas LP-01`);
+  }
 });
 
 test('LP-01 : un compte suspendu reste dans la liste et ne compte plus', async () => {

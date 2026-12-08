@@ -1,3 +1,4 @@
+'use strict';
 /* ==================================================================
    Clients de l’établissement (ClientResource de PILIQI) : liste, fiche, création, modification.
    Les champs, les règles, les messages et les droits sont ceux de PILIQI. La présentation

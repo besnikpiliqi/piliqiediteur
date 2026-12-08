@@ -511,6 +511,7 @@ const Moteur = (() => {
         maintenant: horloge(),
         enEchec: null,
         fermee: false,
+        lectureSeule: false,
       };
     }
 
@@ -813,7 +814,13 @@ const Moteur = (() => {
       return numero;
     }
 
-    /** L'interface d'une transaction ; chaque appel qui échoue met la transaction en échec, comme PostgreSQL. */
+    /**
+     * L'interface d'une transaction ; chaque appel qui échoue met la transaction en échec, comme PostgreSQL. Pendant
+     * enLectureSeule(fn), comme dans une transaction READ ONLY de PostgreSQL, toute écriture (insertion, modification,
+     * suppression, vidage, verrou, numéro suivant) et tout tirage (tirer, uuid) lève avant d'agir, sans qu'aucun
+     * compteur n'avance, et met la transaction en échec : le serveur y fait ses contrôles, la cible d'un geste et le
+     * rejeu d'une demande déjà traitée (base/serveur.js).
+     */
     function interfaceDe(etatTx) {
       const garder = (operation) => (...argumentsDeLOperation) => {
         if (etatTx.fermee) {
@@ -829,12 +836,18 @@ const Moteur = (() => {
           throw erreur;
         }
       };
+      const ecrire = (nom, operation) => garder((...argumentsDeLOperation) => {
+        if (etatTx.lectureSeule) {
+          throw technique(`${nom} : la transaction est en lecture seule (contrôles, cible et rejeu d'un geste)`, { motif: 'lecture_seule' });
+        }
+        return operation(...argumentsDeLOperation);
+      });
       return Object.freeze({
-        inserer: garder((table, valeurs) => inserer(etatTx, table, valeurs)),
-        modifier: garder((table, cle, valeurs) => modifier(etatTx, table, cle, valeurs)),
-        supprimer: garder((table, cle) => supprimer(etatTx, table, cle)),
-        vider: garder((table) => vider(etatTx, table)),
-        verrouiller: garder((table, cle) => {
+        inserer: ecrire('inserer', (table, valeurs) => inserer(etatTx, table, valeurs)),
+        modifier: ecrire('modifier', (table, cle, valeurs) => modifier(etatTx, table, cle, valeurs)),
+        supprimer: ecrire('supprimer', (table, cle) => supprimer(etatTx, table, cle)),
+        vider: ecrire('vider', (table) => vider(etatTx, table)),
+        verrouiller: ecrire('verrouiller', (table, cle) => {
           compileeDe(table, true);
           if (unDans(etatTx, table, cle) === null) {
             throw technique(`${table} : ligne introuvable à verrouiller`, { table, motif: 'ligne_introuvable' });
@@ -842,10 +855,22 @@ const Moteur = (() => {
         }),
         lire: garder((table, filtre) => lireDans(etatTx, table, filtre)),
         un: garder((table, cle) => unDans(etatTx, table, cle)),
-        numeroSuivant: garder((etablissementId, typeDocument, cleDePeriode) => numeroSuivant(etatTx, etablissementId, typeDocument, cleDePeriode)),
+        numeroSuivant: ecrire('numeroSuivant', (etablissementId, typeDocument, cleDePeriode) => numeroSuivant(etatTx, etablissementId, typeDocument, cleDePeriode)),
         maintenant: () => etatTx.maintenant,
-        tirer: garder(() => tirer()),
-        uuid: garder(() => tirerUnUuid()),
+        tirer: ecrire('tirer', () => tirer()),
+        uuid: ecrire('uuid', () => tirerUnUuid()),
+        enLectureSeule: garder((fn) => {
+          if (typeof fn !== 'function') {
+            throw technique('enLectureSeule(fn) : fn est une fonction');
+          }
+          const avant = etatTx.lectureSeule;
+          etatTx.lectureSeule = true;
+          try {
+            return fn();
+          } finally {
+            etatTx.lectureSeule = avant;
+          }
+        }),
       });
     }
 

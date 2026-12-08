@@ -124,11 +124,12 @@ function texteDeCle(cle) {
 
 /**
  * La fabrique d'un faux IndexedDB : { indexedDB, IDBKeyRange, bases, regler }. `regler` change son comportement :
- * ouverture: 'normale' | 'leve' | 'erreur' ; quota: nombre d'écritures encore permises (null : sans limite).
+ * ouverture: 'normale' | 'leve' | 'erreur' ; quota: nombre d'écritures encore permises (null : sans limite) ;
+ * lecture: 'normale' | 'leve' (une transaction en lecture seule, celle du rattrapage, lève à sa création).
  */
 function fauxIndexedDB() {
   const bases = new Map();
-  const reglages = { ouverture: 'normale', quota: null };
+  const reglages = { ouverture: 'normale', quota: null, lecture: 'normale' };
   const file = [];
   let enCours = null;
 
@@ -325,6 +326,9 @@ function fauxIndexedDB() {
     }
 
     transaction(noms, mode = 'readonly') {
+      if (mode === 'readonly' && reglages.lecture === 'leve') {
+        throw erreurNommee('InvalidStateError');
+      }
       const liste = Array.isArray(noms) ? [...noms] : [noms];
       liste.forEach((nom) => {
         if (!this.base.compartiments.has(nom)) {

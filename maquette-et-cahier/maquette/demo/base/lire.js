@@ -37,7 +37,10 @@
    json ») de même : l'uuid quand la session voit la ligne, sinon null (une liste d'uuid ne garde que ceux qu'elle
    voit, sans dire combien manquent) ; une colonne « vue de la société », qui dit quelque chose des autres
    établissements (est_etablissement_principal), ne sort qu'au propriétaire et à l'administrateur de tous les
-   établissements, null pour tout autre compte. Une ligne s'y désigne par son uuid (parUuid), jamais par son id. */
+   établissements, null pour tout autre compte ; une colonne « vue de l'équipe » d'un compte
+   (mot_de_passe_est_l_identifiant) ne sort qu'au compte lui-même, au propriétaire et, dans le panneau d'un
+   établissement, au responsable pour un vendeur ou un observateur de cet établissement, null pour tout autre compte.
+   Une ligne s'y désigne par son uuid (parUuid), jamais par son id. */
 
 /* Les noms polymorphes (NomsPolymorphes, cahier/2, « Références polymorphes ») : la seule liste, lue dans SCHEMA. */
 __base.definir('polymorphes', (() => {
@@ -238,8 +241,10 @@ __base.definir('lectures', (() => {
   }
 
   const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/u;
-  /** La clé du mémo d'un appel qui garde « voit toute la société » (aucune table ne porte ce nom). */
-  const VOIT_TOUTE_LA_SOCIETE = ' voit toute la société';
+  /** La clé du mémo d'un appel qui garde le contexte de la session (aucune table ne porte ce nom). */
+  const CONTEXTE_DE_L_APPEL = ' contexte de l\'appel';
+  /** Les rôles d'un compte dont le responsable de son établissement lit une colonne « vue de l'équipe ». */
+  const ROLES_VUS_PAR_LE_RESPONSABLE = Object.freeze(['vendeur', 'observateur']);
 
   /** Vrai quand la valeur a le type de la colonne de clé (une clé forgée d'un autre type ne vise rien). */
   function valeurDeCle(definition, valeur) {
@@ -362,8 +367,10 @@ __base.definir('lectures', (() => {
   /**
    * Comment une ligne de la table se projette : la liste de ses colonnes, chacune { colonne, cle, sorte, table?, type?,
    * references? } ; sorte : valeur (recopiée), designation (l'uuid de la ligne), reference (vers `table`), polymorphe
-   * (vers la table du nom de la colonne `type`), json (une valeur json et ses `references` déclarées) ou
-   * vue_de_la_societe (recopiée pour qui voit toute la société, null sinon). Les colonnes omises n'y sont pas.
+   * (vers la table du nom de la colonne `type`), json (une valeur json et ses `references` déclarées),
+   * vue_de_la_societe (recopiée pour qui voit toute la société, null sinon) ou vue_de_l_equipe (recopiée pour le
+   * compte lui-même, le propriétaire et le responsable d'un vendeur ou d'un observateur, null sinon). Les colonnes
+   * omises n'y sont pas.
    */
   function projectionDe(table) {
     if (!projections.has(table)) {
@@ -400,6 +407,10 @@ __base.definir('lectures', (() => {
         }
         if (def.vue_de_la_societe === true) {
           sortie.push({ colonne, cle: colonne, sorte: 'vue_de_la_societe' });
+          return;
+        }
+        if (def.vue_de_l_equipe === true) {
+          sortie.push({ colonne, cle: colonne, sorte: 'vue_de_l_equipe' });
           return;
         }
         if (Array.isArray(def.references)) {
@@ -445,13 +456,31 @@ __base.definir('lectures', (() => {
       return new Set(visiblesPar(memo, table).values());
     }
 
+    /** Le contexte de la session, construit une fois par appel. */
+    function contexteDe(memo) {
+      if (!memo.has(CONTEXTE_DE_L_APPEL)) {
+        const { lecteur, portee } = fournisseur();
+        memo.set(CONTEXTE_DE_L_APPEL, contexte(lecteur, portee));
+      }
+      return memo.get(CONTEXTE_DE_L_APPEL);
+    }
+
     /** Vrai quand la session voit toute la société : le propriétaire, ou l'administrateur de tous les établissements. */
     function voitTouteLaSociete(memo) {
-      if (!memo.has(VOIT_TOUTE_LA_SOCIETE)) {
-        const { lecteur, portee } = fournisseur();
-        memo.set(VOIT_TOUTE_LA_SOCIETE, contexte(lecteur, portee).accesATous() === true);
+      return contexteDe(memo).accesATous() === true;
+    }
+
+    /**
+     * Vrai quand la session lit une colonne « vue de l'équipe » du compte `compte` (cahier/2 ; comptes-et-equipe.md,
+     * « Premier mot de passe ») : le compte lui-même (son profil), le propriétaire, et, dans le panneau d'un
+     * établissement, son responsable pour un compte qui y est vendeur ou observateur ; aucun autre compte.
+     */
+    function voitLEquipe(memo, compte) {
+      const c = contexteDe(memo);
+      if (compte.id === c.portee.user_id || estProprietaire(c)) {
+        return true;
       }
-      return memo.get(VOIT_TOUTE_LA_SOCIETE);
+      return dansLEspace(c, 'etablissement') && c.roleIci() === 'responsable' && ROLES_VUS_PAR_LE_RESPONSABLE.includes(roleIciDe(c, compte));
     }
 
     /** Une référence déclarée dans une valeur json : l'uuid quand la session voit la ligne, sinon null. */
@@ -491,6 +520,10 @@ __base.definir('lectures', (() => {
         }
         if (element.sorte === 'vue_de_la_societe') {
           projetee[element.cle] = voitTouteLaSociete(memo) ? valeur : null;
+          return;
+        }
+        if (element.sorte === 'vue_de_l_equipe') {
+          projetee[element.cle] = voitLEquipe(memo, ligne) ? valeur : null;
           return;
         }
         if (element.sorte === 'json') {

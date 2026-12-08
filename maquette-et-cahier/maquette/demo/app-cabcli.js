@@ -1,3 +1,4 @@
+'use strict';
 /* ==================================================================
    ESPACE DU CABINET : LES CLIENTS, REPENSÉS
    - une seule liste, « Clients », qui ouvre le dossier du client ; le

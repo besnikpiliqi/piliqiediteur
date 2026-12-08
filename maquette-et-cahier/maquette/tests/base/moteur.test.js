@@ -455,6 +455,66 @@ test('une transaction qui a échoué refuse tout, puis rend l\'erreur d\'origine
   assert.equal(photo(moteur), avant);
 });
 
+test('enLectureSeule (troisième contrôle, E3) : comme READ ONLY, toute écriture et tout tirage lèvent avant d\'agir, sans qu\'aucun compteur n\'avance ; la transaction est en échec', () => {
+  const { moteur, ids } = monde();
+  const sequence = inserer(moteur, 'sequences_documents', { etablissement_id: ids.A2, type_document: 'devis' });
+  const avant = photo(moteur);
+  const compteurs = simple(moteur.compteurs());
+  const ecritures = {
+    inserer: (tx) => tx.inserer('sequences_documents', { etablissement_id: ids.A2, type_document: 'avoir' }),
+    modifier: (tx) => tx.modifier('etablissements', ids.A2, { nom: 'Autre nom' }),
+    supprimer: (tx) => tx.supprimer('sequences_documents', sequence.id),
+    vider: (tx) => tx.vider('sequences_documents'),
+    verrouiller: (tx) => tx.verrouiller('etablissements', ids.A2),
+    numeroSuivant: (tx) => tx.numeroSuivant(ids.A1, 'facture', '2031'),
+    tirer: (tx) => tx.tirer(),
+    uuid: (tx) => tx.uuid(),
+  };
+  Object.entries(ecritures).forEach(([nom, ecriture]) => {
+    assert.throws(() => moteur.transaction((tx) => tx.enLectureSeule(() => ecriture(tx))), erreurTechnique('lecture_seule', new RegExp(`^${nom} : la transaction est en lecture seule`, 'u')), nom);
+    assert.throws(() => moteur.transaction((tx) => {
+      try {
+        tx.enLectureSeule(() => ecriture(tx));
+      } catch (refus) {
+        assert.equal(refus.detail.motif, 'lecture_seule');
+      }
+      assert.throws(() => tx.lire('etablissements', {}), erreurTechnique(undefined, /a échoué/u));
+      return 'fini';
+    }), erreurTechnique('lecture_seule'), `${nom} : rattrapée, l'écriture refusée laisse la transaction en échec`);
+  });
+  assert.equal(photo(moteur), avant);
+  assert.deepEqual(simple(moteur.compteurs()), compteurs, 'ni compteur d\'identité ni tirage n\'avance');
+  const temoin = monde().moteur;
+  temoin.fixerCompteurs(compteurs);
+  assert.equal(moteur.transaction((tx) => tx.tirer()).resultat, temoin.transaction((tx) => tx.tirer()).resultat, 'le tirage suivant est celui qu\'il aurait été');
+  assert.equal(moteur.transaction((tx) => tx.numeroSuivant(ids.A1, 'facture', '2031')).resultat, 1, 'aucun numéro n\'a été pris');
+});
+
+test('enLectureSeule : la lecture reste ; l\'écriture revient après, même imbriquée ; fn est une fonction', () => {
+  const { moteur, ids } = monde();
+  const { resultat } = moteur.transaction((tx) => {
+    const lu = tx.enLectureSeule(() => [tx.un('etablissements', ids.A2).nom, tx.lire('etablissements', { id: ids.A2 }).length, tx.maintenant()]);
+    return lu;
+  });
+  assert.equal(resultat[0], 'Établissement A2');
+  assert.equal(resultat[1], 1);
+  assert.equal(resultat[2], INSTANT_DU_MONDE);
+  const ecrit = moteur.transaction((tx) => {
+    tx.enLectureSeule(() => tx.enLectureSeule(() => tx.lire('etablissements', {})));
+    tx.modifier('etablissements', ids.A2, { nom: 'Après la lecture' });
+    return tx.un('etablissements', ids.A2).nom;
+  });
+  assert.equal(ecrit.resultat, 'Après la lecture');
+  assert.equal(moteur.un('etablissements', ids.A2).nom, 'Après la lecture');
+  assert.throws(() => moteur.transaction((tx) => tx.enLectureSeule(() => {
+    tx.enLectureSeule(() => tx.un('etablissements', ids.A2));
+    return tx.vider('sequences_documents');
+  })), erreurTechnique('lecture_seule', /^vider :/u), 'la lecture seule imbriquée rend celle qui l\'entoure');
+  ['fn', null, {}].forEach((fn) => {
+    assert.throws(() => moteur.transaction((tx) => tx.enLectureSeule(fn)), erreurTechnique(undefined, /enLectureSeule\(fn\) : fn est une fonction/u));
+  });
+});
+
 test('ni transaction imbriquée, ni promesse, ni tx gardée après la fin', () => {
   const { moteur, ids } = monde();
   const avant = photo(moteur);

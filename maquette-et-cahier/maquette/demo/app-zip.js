@@ -1,3 +1,4 @@
+'use strict';
 /* ==================================================================
    « VENTES ET ACHATS » : LES PIÈCES DU MOIS EN UN CLIC (ZIP)
    - dans la vue « Journaux », à côté de « Exporter (CSV) », un bouton

@@ -1,3 +1,4 @@
+'use strict';
 /* ==================================================================
    AUTORISATIONS D'UN COMPTE DANS UN ÉTABLISSEMENT — toutes celles de PILIQI
    (PermissionRegistry : libellés, familles, modèles des rôles), dans un

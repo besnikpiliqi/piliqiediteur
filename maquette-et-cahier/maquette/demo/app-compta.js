@@ -1,3 +1,4 @@
+'use strict';
 /* ==================================================================
    ESPACE DU CABINET : LA COMPTABILITÉ DES ÉTABLISSEMENTS D'UN CLIENT
    - le cabinet ne voit plus l’établissement « comme le client » : plus de
@@ -379,4 +380,4 @@ function cptRedirige() {
   else S.route[S.per] = { v: 'c', t: 'clients' };
 }
 const renderAvantCompta = render;
-render = function () { cptRedirige(); return renderAvantCompta.apply(this, arguments); };
+render = function (...a) { cptRedirige(); return renderAvantCompta(...a); };

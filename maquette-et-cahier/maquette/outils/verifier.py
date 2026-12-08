@@ -466,12 +466,15 @@ def c6_messages(c):
 # (F4 et m5 de la revue du module 1, F4 du second contrôle) : la liste des comptes de toutes les sociétés, l'accès des
 # tests, les données fictives, la persistance, la fabrique des moteurs, les déclencheurs, la déclaration d'un geste, les
 # stockages de la base et de la session ; l'accès calculé à un nom global (globalThis[…], window[…], self[…],
-# Reflect.…) ; le code fait d'un texte (Function(…), eval(…), constructor, setTimeout ou setInterval d'un texte) ; la
-# fenêtre prise comme une valeur (self, window ou globalThis hors d'un accès à un membre nommé, top, parent, frames,
-# opener, defaultView, window.window…), qui ouvrirait tout le reste par un alias ; Demonstration hors de .etat, .prete
-# et .bandeau, et GESTES hors de .definition, .noms et .ESPACES, ce qui refuse aussi leurs alias et leurs
-# déstructurations. La page construite enferme de plus la base dans une fermeture (build.py) : ces noms n'y sont pas
-# globaux ; C7 garde les écrans de les chercher.
+# Reflect.…) ; le code fait d'un texte (Function(…), eval, même pris comme une valeur ((0, eval)(…)), import(…)
+# dynamique, constructor, setTimeout ou setInterval d'un texte) ; la fenêtre prise comme une valeur (self, window ou
+# globalThis hors d'un accès à un membre nommé, top, parent, frames, opener, defaultView, window.window…, et this, qui
+# la donne hors d'une méthode : au premier niveau d'un script, même strict, et dans une flèche qui y est écrite), qui
+# ouvrirait tout le reste par un alias ; le compteur du serveur (__appelsServeur, remettreLeCompteur, serveur.appels),
+# que seul l'accès des tests lit et remet (troisième contrôle) ; Demonstration hors de .etat, .prete et .bandeau, et
+# GESTES hors de .definition, .noms et .ESPACES, ce qui refuse aussi leurs alias et leurs déstructurations. La page
+# construite enferme de plus la base dans une fermeture (build.py) : ces noms n'y sont pas globaux ; C7 garde les
+# écrans de les chercher. Chaque app-*.js commence de plus par 'use strict' (c7_mode_strict).
 INTERDITS_DE_C7 = (
     (re.compile(r'(?<![\w$.])moteur\b'), 'moteur'),
     (re.compile(r'SCHEMA\s*\.\s*tables'), 'SCHEMA.tables'),
@@ -495,6 +498,11 @@ INTERDITS_DE_C7_AUX_ECRANS = (
     (re.compile(r'(?<![\w$.])Reflect\s*\.'), 'Reflect.'),
     (re.compile(r'(?<![\w$.])Function\s*\('), 'Function('),
     (re.compile(r'(?<![\w$.])eval\s*\('), 'eval('),
+    (re.compile(r'(?<![\w$.])eval\b(?!\s*\()'), 'eval'),
+    (re.compile(r'(?<![\w$.])import\s*\('), 'import('),
+    (re.compile(r'(?<![\w$.])this\b'), 'this'),
+    (re.compile(r'(?<![\w$])(?:__appelsServeur|remettreLeCompteur)\b'), 'le compteur du serveur'),
+    (re.compile(r'(?<![\w$])serveur\s*\.\s*appels\b'), 'le compteur du serveur'),
     (re.compile(r'(?<![\w$])constructor\b'), 'constructor'),
     (re.compile(r'(?<![\w$.])(?:setTimeout|setInterval)\s*\(\s*[\'"`]'), 'setTimeout ou setInterval d\'un texte'),
     (re.compile(r'(?<![\w$])defaultView\b'), 'defaultView'),
@@ -548,6 +556,20 @@ def c7_lectures_directes(c):
         for trouve in motif.finditer(propre):
             if not any(debut <= trouve.start() < fin for debut, fin in autorises):
                 echecs.append(f'C7 : demonstration.js:{numero_de_ligne(propre, trouve.start())} nomme « {nom} » hors de Demonstration.comptes et de __piliqi.lire, les deux seules lectures directes permises')
+    return echecs
+
+
+MODE_STRICT_EN_TETE = re.compile(r'\A\s*(?:(?://[^\n]*(?:\n|\Z)|/\*.*?\*/)\s*)*([\'"])use strict\1\s*;', re.S)
+
+
+def c7_mode_strict(c):
+    """Chaque app-*.js commence par la directive 'use strict' (seuls des commentaires la précèdent) : les écrans se
+    lisent en mode strict, quel que soit l'ordre de APP_JS, et une fonction n'y reçoit jamais la fenêtre pour this
+    (troisième contrôle, F4)."""
+    echecs = []
+    for chemin in sorted(c['demo'].glob('app-*.js')):
+        if not MODE_STRICT_EN_TETE.match(lire(chemin)):
+            echecs.append(f'C7 : {chemin.name} ne commence pas par \'use strict\' : un écran se lit en mode strict, où une fonction ne reçoit jamais la fenêtre pour this')
     return echecs
 
 
@@ -702,9 +724,111 @@ def transitions_declarees(c):
     return {cle: int(module) for cle, module in re.findall(r'^\s+([a-z_]+):\s*(\d+),', bloc.group(1), re.M)} if bloc else {}
 
 
+# Ce qui, dans l'action d'un geste à jeton, contrôle son auteur (C9, troisième contrôle, E1) : un refus d'autorisation,
+# une lecture des droits ou du rôle de l'auteur (auteur, moi ou outils.moi passés à __base.droits.peut, .dans,
+# .deLaSociete, ou à __base.comptes.roleDans, .affectationDans, par leurs alias), la session ou les autorisations des
+# écrans. Ces contrôles vont dans la cible, que le serveur refait avant le rejeu ; l'action, que le rejeu ne refait pas,
+# n'en garde aucun. Le serveur lève de plus quand l'action lit un droit de son auteur (base/serveur.js).
+AUTEUR_DANS_UN_APPEL = r'\(\s*[^,()]+,\s*(?:auteur|moi|outils\s*\.\s*moi)\b'
+
+
+def marqueurs_de_l_auteur(propre):
+    """Les motifs, nommés, d'un contrôle de l'auteur dans un fichier des gestes mis à blanc, avec les alias qu'il donne
+    à __base.droits et à __base.comptes."""
+    def alias_de(partie):
+        noms = re.findall(rf'(?<![\w$.])(?:const|let|var)\s+([A-Za-z_$][\w$]*)\s*=\s*__base\s*\.\s*{partie}\b', propre)
+        return '|'.join([rf'__base\s*\.\s*{partie}', *(re.escape(nom) for nom in noms)])
+    return (
+        (re.compile(r'(?<![\w$.])RefusAutorisation\b'), 'RefusAutorisation'),
+        (re.compile(rf'(?<![\w$.])(?:{alias_de("droits")})\s*\.\s*(?:peut|dans|deLaSociete)\s*{AUTEUR_DANS_UN_APPEL}'), 'les droits de l\'auteur'),
+        (re.compile(rf'(?<![\w$.])(?:{alias_de("comptes")})\s*\.\s*(?:roleDans|affectationDans)\s*{AUTEUR_DANS_UN_APPEL}'), 'le rôle de l\'auteur'),
+        (re.compile(r'(?<![\w$.])(?:__base\s*\.\s*session|Session|Autorisations)\s*\.'), 'la session ou les autorisations des écrans'),
+    )
+
+
+def fonctions_locales(propre):
+    """{ nom: (debut, corps) } des fonctions déclarées par « function nom(…) { … } » dans un texte mis à blanc."""
+    fonctions = {}
+    for trouve in re.finditer(r'(?<![\w$.])function\s+([A-Za-z_$][\w$]*)\s*\(', propre):
+        parametres = corps_entre_parentheses(propre, trouve.end() - 1)
+        accolade = propre.find('{', trouve.end() - 1 + len(parametres))
+        if accolade >= 0:
+            fonctions[trouve.group(1)] = (trouve.start(), corps_entre_accolades(propre, accolade))
+    return fonctions
+
+
+def proprietes_de_premier_niveau(propre, ouverture):
+    """{ nom: (debut, fin) } des propriétés de l'objet littéral dont l'accolade s'ouvre à `ouverture` (texte mis à
+    blanc) : chacune de son nom à la virgule ou à l'accolade qui la ferme ; une propagation (...x) n'en est pas une."""
+    fin_de_l_objet = ouverture + len(corps_entre_accolades(propre, ouverture)) - 1
+    proprietes = {}
+    profondeur = 0
+    debut = ouverture + 1
+    for i in range(ouverture + 1, fin_de_l_objet + 1):
+        caractere = propre[i]
+        fin_d_une_propriete = i == fin_de_l_objet or (caractere == ',' and profondeur == 0)
+        if fin_d_une_propriete:
+            nom = re.match(r'\s*(?:async\s+)?([A-Za-z_$][\w$]*)\s*[:(]', propre[debut:i])
+            if nom:
+                proprietes[nom.group(1)] = (debut + nom.start(1), i)
+            debut = i + 1
+        elif caractere in '([{':
+            profondeur += 1
+        elif caractere in ')]}':
+            profondeur -= 1
+    return proprietes
+
+
+def c9_controles_dans_l_action(c):
+    """Aucune action d'un geste à jeton (base/gestes/*.js) ne contrôle son auteur, ni directement ni par une fonction du
+    même fichier qui le fait (de proche en proche) : la définition du geste s'écrit sur place, en objet littéral, pour que
+    ce contrôle la lise."""
+    echecs = []
+    for chemin in sorted((c['demo'] / 'base' / 'gestes').glob('*.js')):
+        brut = lire(chemin)
+        propre = sans_commentaires_ni_chaines(brut)
+        nom_court = chemin.relative_to(c['demo'] / 'base').as_posix()
+        marqueurs = marqueurs_de_l_auteur(propre)
+        fonctions = fonctions_locales(propre)
+        signalees = {nom for nom, (_, corps) in fonctions.items() if any(motif.search(corps) for motif, _ in marqueurs)}
+        while True:
+            nouvelles = {nom for nom, (_, corps) in fonctions.items() if nom not in signalees
+                         and any(re.search(rf'(?<![\w$.]){re.escape(autre)}\s*\(', corps) for autre in signalees)}
+            if not nouvelles:
+                break
+            signalees |= nouvelles
+        for trouve in re.finditer(r'(?<![\w$.])GESTES\s*\.\s*declarer\s*\(', propre):
+            arguments = arguments_d_un_appel(propre, trouve.end() - 1)
+            endroit = f'{nom_court}:{numero_de_ligne(propre, trouve.start())}'
+            debut_du_nom = re.compile(r'\s*').match(propre, trouve.end()).end()
+            fin_du_nom = debut_du_nom + len(arguments[0])
+            nom_brut = brut[debut_du_nom:fin_du_nom]
+            if len(arguments) < 2 or not arguments[1].startswith('{'):
+                echecs.append(f'C9 : {endroit} GESTES.declarer({nom_brut}, …) : la définition d\'un geste s\'écrit sur place, en objet littéral, pour que C9 lise son action')
+                continue
+            proprietes = proprietes_de_premier_niveau(propre, propre.index('{', propre.index(',', fin_du_nom)))
+            if 'jeton' not in proprietes or not re.search(r'jeton\s*:\s*([\'"])(?:etablissement|societe)\1', brut[slice(*proprietes['jeton'])]):
+                continue
+            if 'action' not in proprietes:
+                continue
+            debut, fin = proprietes['action']
+            texte = propre[debut:fin]
+            reference = re.fullmatch(r'action\s*:\s*([A-Za-z_$][\w$]*)\s*', texte)
+            if reference and reference.group(1) in fonctions:
+                debut, corps = fonctions[reference.group(1)]
+                texte = corps
+                debut = propre.index(corps, debut)
+            constats = [(m.start(), nom) for motif, nom in marqueurs for m in motif.finditer(texte)]
+            constats += [(m.start(), f'{m.group(1)}, qui contrôle l\'auteur') for m in re.finditer(r'(?<![\w$.])([A-Za-z_$][\w$]*)\s*\(', texte) if m.group(1) in signalees]
+            for position, nom in sorted(constats):
+                echecs.append(f'C9 : {nom_court}:{numero_de_ligne(propre, debut + position)} l\'action du geste à jeton {nom_brut} contrôle son auteur (« {nom} ») : ce contrôle va dans sa cible, que le serveur refait avant le rejeu (plan, 1.9)')
+    return echecs
+
+
 def c9_gestes(c):
     definitions, echecs = registres_marques(c)
     echecs += c9_ecouteurs(c)[1]
+    echecs += c9_controles_dans_l_action(c)
     gestes = {geste['nom']: geste for geste in introspection(c)['gestes']}
     transitions = transitions_declarees(c)
     for definition in definitions:
@@ -901,7 +1025,7 @@ def verifier(maquette, html, publique=False):
     if echecs:
         return echecs
     try:
-        for controle in (c2_compte_des_tables, c3_tables_en_service, c4_declencheurs, c5_cascades, c6_messages, c7_lectures_directes, c8_cles_de_s, c9_gestes, c10_lectures_permises, c11_correspondance, c12_refus_testes, c13_numeros, c14_referentiels):
+        for controle in (c2_compte_des_tables, c3_tables_en_service, c4_declencheurs, c5_cascades, c6_messages, c7_lectures_directes, c7_mode_strict, c8_cles_de_s, c9_gestes, c10_lectures_permises, c11_correspondance, c12_refus_testes, c13_numeros, c14_referentiels):
             echecs += controle(c)
     except RuntimeError as erreur:
         echecs.append(f'Contrôles : {erreur}')

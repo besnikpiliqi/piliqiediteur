@@ -1,7 +1,7 @@
 /* Schéma de la base de la maquette, généré par maquette/outils/generer_schema.py depuis cahier/2-base-de-donnees.md.
    Ne pas modifier à la main : changer cahier/2, relancer le script et relire le diff (plan, 1.3 ; contrôle C1). */
 const SCHEMA = Object.freeze({
-  version: '57fcfb807ca842fe54b0ed67e4acb7e970cc12c78ec9af7f7cfddcd981550e49',
+  version: 'd24abd495db9156d0cbdec9118f21cf8b67dfd5bfa559f6716d9050798542ce3',
   tables: {
     actions_traitees: {
       partie: 6,
@@ -6147,7 +6147,7 @@ const SCHEMA = Object.freeze({
         email: { type: 'varchar', longueur: 255, nul: true, defaut: null },
         email_verified_at: { type: 'timestamptz', nul: true, defaut: null },
         password: { type: 'varchar', longueur: 255, nul: false, defaut: null, secret: true },
-        mot_de_passe_est_l_identifiant: { type: 'boolean', nul: false, defaut: false },
+        mot_de_passe_est_l_identifiant: { type: 'boolean', nul: false, defaut: false, vue_de_l_equipe: true },
         code_du_courrier_saisi_le: { type: 'timestamptz', nul: true, defaut: null },
         cree_par: { type: 'bigint', nul: true, defaut: null },
         premiere_connexion_le: { type: 'timestamptz', nul: true, defaut: null },

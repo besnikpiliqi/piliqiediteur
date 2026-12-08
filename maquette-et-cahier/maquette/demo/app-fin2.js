@@ -1,3 +1,4 @@
+'use strict';
 /* ===================================================================
    Maquette unique (1/2) : coque Piliqi, « Qui regarde », rôles de la
    société, menu « Mon cabinet » (banque comprise), dossier vu par le

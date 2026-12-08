@@ -316,6 +316,17 @@ const Session = (() => {
   let stockage = stockageEnMemoire();
   let stockageBranche = false;
   let plumePrise = false;
+  /**
+   * L'écriture de la session qui attend la validation de sa transaction (la plume) : { avant }, le texte de la session
+   * d'avant (null sans session), que l'onglet lit jusqu'à la validation ; null quand aucune n'attend.
+   */
+  let enAttente = null;
+  /**
+   * Vrai quand le stockage garde une session que l'onglet ne doit plus lire (une session d'un geste annulé, ou une
+   * session qui ne tient plus) et qu'il refuse de la remettre ou de l'effacer : la lecture rend alors « aucune
+   * session », jusqu'à la prochaine écriture ou au prochain effacement réussi.
+   */
+  let annulee = false;
 
   /** Branche le stockage de l'onglet (sessionStorage), une seule fois, avant toute lecture. */
   function brancherStockage(nouveau) {
@@ -329,12 +340,23 @@ const Session = (() => {
     stockageBranche = true;
   }
 
+  /**
+   * La session brute que l'onglet lit : la session d'avant tant qu'une écriture attend sa validation, aucune quand la
+   * session est annulée, sinon celle du stockage ; null quand il n'y en a pas, ou quand le stockage refuse de la lire.
+   */
   function lireBrute() {
-    let texte = null;
-    try {
-      texte = stockage.getItem(CLE);
-    } catch (erreur) {
+    if (annulee) {
       return null;
+    }
+    let texte = null;
+    if (enAttente !== null) {
+      texte = enAttente.avant;
+    } else {
+      try {
+        texte = stockage.getItem(CLE);
+      } catch (erreur) {
+        return null;
+      }
     }
     if (typeof texte !== 'string') {
       return null;
@@ -346,11 +368,21 @@ const Session = (() => {
     }
   }
 
+  /**
+   * Efface la session que lit l'onglet, qui ne tient plus. Pendant une écriture en attente, c'est la session d'avant :
+   * elle ne reviendra pas si la transaction échoue (le stockage, qui tient déjà la nouvelle, n'est pas touché). Un
+   * stockage qui refuse d'effacer annule la session : l'onglet n'en lit plus aucune.
+   */
   function effacer() {
+    if (enAttente !== null) {
+      enAttente.avant = null;
+      return;
+    }
     try {
       stockage.removeItem(CLE);
+      annulee = false;
     } catch (erreur) {
-      /* Un stockage bloqué ne garde rien : il n'y a rien à effacer. */
+      annulee = true;
     }
   }
 
@@ -419,9 +451,9 @@ const Session = (() => {
 
   /**
    * La plume de la session : base/serveur.js la prend une seule fois, à son chargement. Elle lit la session brute et la
-   * remplace dans la transaction du geste, avant sa validation (plan, 1.9, étape 6) : un stockage qui refuse d'écrire
-   * lève, ce qui annule toute la transaction, et la fonction qu'elle rend remet la session d'avant quand la transaction
-   * échoue après coup.
+   * remplace dans la transaction du geste, avant sa validation (plan, 1.9, étape 7) : un stockage qui refuse d'écrire
+   * lève, ce qui annule toute la transaction ; la session écrite attend la validation, l'onglet lisant jusque-là la
+   * session d'avant, et l'écriture qu'elle rend se valide avec la transaction ou s'annule quand la transaction échoue.
    */
   function prendreLaPlume() {
     if (plumePrise) {
@@ -430,32 +462,53 @@ const Session = (() => {
     plumePrise = true;
     return Object.freeze({
       /**
-       * Remplace la session de l'onglet par `session` (null l'efface). Une session mal formée, ou un stockage qui refuse
-       * de lire ou d'écrire, lève une erreur et ne change rien. Rend la fonction qui remet la session d'avant, telle que
-       * le stockage la tenait ; quand le stockage refuse aussi de la remettre, la session s'efface, pour qu'aucune session
-       * d'un geste annulé ne reste ouverte.
+       * Écrit `session` (null l'efface) dans le stockage de l'onglet, en attente de la validation de la transaction :
+       * jusque-là, l'onglet lit encore la session d'avant. Une session mal formée, une écriture qui attend déjà, ou un
+       * stockage qui refuse de lire ou d'écrire, lève une erreur et ne change rien. Rend l'écriture : valider() la rend
+       * lisible ; annuler() remet la session d'avant, ou l'efface quand le stockage refuse de la remettre, ou l'annule
+       * quand il refuse aussi de l'effacer (l'onglet ne lit alors aucune session) : aucune session d'un geste annulé ne
+       * reste ouverte. L'une ou l'autre ne compte qu'une fois.
        */
       remplacer(session) {
         if (session !== null && !__base.sessions.bienFormee(session)) {
           throw new ErreurTechnique('session mal formée', { motif: 'session' });
         }
-        const avant = stockage.getItem(CLE);
+        if (enAttente !== null) {
+          throw new ErreurTechnique('une écriture de la session attend déjà la validation de sa transaction', { motif: 'session' });
+        }
+        const avant = annulee ? null : stockage.getItem(CLE);
         if (session === null) {
           stockage.removeItem(CLE);
         } else {
           stockage.setItem(CLE, JSON.stringify(session));
         }
-        return () => {
-          try {
-            if (typeof avant === 'string') {
-              stockage.setItem(CLE, avant);
-            } else {
-              stockage.removeItem(CLE);
+        const attente = { avant: typeof avant === 'string' ? avant : null };
+        enAttente = attente;
+        return Object.freeze({
+          valider() {
+            if (enAttente !== attente) {
+              return;
             }
-          } catch (erreur) {
-            effacer();
-          }
-        };
+            enAttente = null;
+            annulee = false;
+          },
+          annuler() {
+            if (enAttente !== attente) {
+              return;
+            }
+            enAttente = null;
+            try {
+              if (attente.avant === null) {
+                stockage.removeItem(CLE);
+              } else {
+                stockage.setItem(CLE, attente.avant);
+              }
+              annulee = false;
+            } catch (erreur) {
+              effacer();
+            }
+          },
+        });
       },
       brute: lireBrute,
     });

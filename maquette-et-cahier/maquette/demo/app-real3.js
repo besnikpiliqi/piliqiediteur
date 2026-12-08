@@ -1,3 +1,4 @@
+'use strict';
 /* ==================================================================
    ESPACE DE LA SOCIÉTÉ : les écrans réels de PILIQI (dépôt, lecture
    seule), remplis avec les données de la maquette. Chaque écran garde

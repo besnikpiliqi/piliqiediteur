@@ -1,3 +1,4 @@
+'use strict';
 /* ==================================================================
    Piliqi · maquette unique — fiche dossier complète et création d'un
    client de tout type : société à l'IS, commerce avec caisse, EI au

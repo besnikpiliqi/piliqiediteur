@@ -1,3 +1,4 @@
+'use strict';
 /* ==================================================================
    PANNEAU D'UN ÉTABLISSEMENT (panneau « App » de PILIQI, Filament) : menu,
    tableau de bord, caisse, clients, devis, factures, avoirs, paiements.

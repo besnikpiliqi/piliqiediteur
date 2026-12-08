@@ -1,3 +1,4 @@
+'use strict';
 /* ==================================================================
    LIVRE DE POLICE (registre des objets mobiliers) — écran proposé
    Les règles (code pénal, art. 321-7, 321-8 et R. 321-1 à R. 321-12) :

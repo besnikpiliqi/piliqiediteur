@@ -192,6 +192,87 @@ Les points laissés ouverts par le second contrôle de l'isolation (`second-cont
       - `maquetteAPart` crée les sous-dossiers, pour le faux fichier des gestes (F1-c) ;
     - `tests/publique.js` : le champ `horloge` du résultat devient `horlogeDesTests`, avec la même assertion, pour laisser `horloge` à la façade (F4).
 
+### Troisième contrôle (08/12/2026)
+
+Contrôle indépendant court, sur `c14d34cf` (rapport : `notes/nouveau-piliqi/revue-module-1-troisieme-controle.md`, sondes dans `notes/nouveau-piliqi/troisieme-controle/sondes/`).
+
+- Fermés : F1-a, F1-b, N1, N3, N4 ; aucune fuite nouvelle due aux corrections ; le rejeu, après une perte ou sans changement, tient (34 cas, 0 écart).
+- Fermés en partie, avec des faiblesses mineures, préventives, sans lecture d'une autre société ni d'un autre établissement :
+  - F1-c : un contrôle de l'auteur peut encore rester dans l'action (E1) ; les champs annexes du résultat rejoué ne se relisent pas (E2) ; un rejeu peut écrire (E3) ;
+  - F4 : C7 laisse passer `this` pris comme fenêtre, l'`eval` indirect et `import(…)`, par lesquels un écran lit la base IndexedDB de l'origine ;
+  - N2 : pendant l'écriture dans IndexedDB, les écrans lisent déjà la nouvelle session ; la remise de la session peut échouer et laisser ouverte une session refusée.
+- Hors des huit points, antérieur : LP-01 donne à un administrateur l'état du mot de passe des membres, que `comptes-et-equipe.md` réserve au propriétaire et au responsable pour un vendeur ou un observateur de son établissement.
+- `__appelsServeur` est global et modifiable, `serveur.remettreLeCompteur` public : un écran peut fausser le compteur « zéro requête » des tests en navigateur.
+
+Décision du coordinateur : tout se corrige maintenant (agent Opus, effort xhigh), chaque cas des sondes `t02`, `t05`, `t08`, `t08b`, `t09` porté dans les tests de la maquette ; puis un second contrôle étroit, sur le correctif seul.
+
+- [x] Corrections (08/12/2026), non commitées :
+  - LP-01 : `users.mot_de_passe_est_l_identifiant` devient une colonne « vue de l'équipe », nouvelle convention de `cahier/2`, suivie par le générateur et le schéma.
+    - `Lire` la rend au compte lui-même, au propriétaire, et au responsable d'un établissement pour un vendeur ou un observateur de cet établissement ; tout autre lecteur lit `null`.
+    - LP-01 ne la rend qu'au propriétaire.
+  - E3 : le moteur a `tx.enLectureSeule(fn)`, qui agit comme READ ONLY.
+    - Toute écriture, tout verrou, tout numéro et tout tirage y lève avant d'agir, sans avancer aucun compteur, et met la transaction en échec.
+    - Le serveur y fait, dans cet ordre, la session, l'autorisation, la cible et la lecture de la trace, puis le rejeu et sa réponse.
+    - La cible ne rend que des données : ni fonction, ni transaction, ni lecteur, ni accesseur.
+  - E2 : chaque geste à jeton déclare `reponse`, la forme de son résultat, et lui seul.
+    - Chaque champ vaut `'valeur'` ou `{ reference: '<table désignée par un uuid>' }`. `type`, `id`, `uuid`, `session` et tout `*_id` ne se déclarent pas.
+    - Le serveur tient cette forme à la demande neuve comme au rejeu. Un champ non déclaré, ou une valeur qui n'est pas des données, est une erreur du code qui annule tout.
+    - Chaque référence se relit dans la portée de la session ; sinon, `page.introuvable`.
+    - `compte.creer` et `administrateur.creer` déclarent leur forme.
+  - E1, au serveur : l'action d'un geste à jeton reçoit une transaction et des lectures qui lèvent quand elles rendent un droit de son auteur (affectations, cases, autorisations de société).
+  - E1, contrôle C9 :
+    - dans cette action, directement ou par une fonction du même fichier, C9 refuse `RefusAutorisation`, la lecture des droits ou du rôle de l'auteur, ainsi que la session et les autorisations des écrans ;
+    - il exige que la définition d'un geste s'écrive en objet littéral.
+  - E1, scénarios : `REJEUX_DE_CHAQUE_GESTE_A_JETON` a un scénario par droit qu'exige la cible, lu dans son texte. Un test de couverture le vérifie, et un scénario nouveau couvre l'administrateur d'une sélection privé du droit de nommer.
+  - N2 : la session écrite attend la validation de sa transaction.
+    - Jusque-là, `Session.courante()`, `Lire` et le serveur lisent la session d'avant. Une fois la transaction validée, la nouvelle se lit.
+    - Si la transaction est annulée, la session d'avant revient. Si le stockage refuse de la remettre, la session s'efface.
+    - Si le stockage refuse aussi de l'effacer, une marque en mémoire fait lire « aucune session » jusqu'à la prochaine écriture réussie.
+    - `effacer()` pose cette marque au lieu de taire l'erreur.
+  - Compteur : il est gardé dans `base/serveur.js`, et `serveur.appels()` en rend une copie gelée.
+    - Les écrans n'ont qu'une façade gelée (`SERVEUR_DES_ECRANS`, dans `build.py`), sans remise à zéro.
+    - Seul `__piliqi.compteur.remettre` remet le compteur à zéro, en mode test de la page de travail. `__appelsServeur` n'existe plus.
+    - Un rattrapage des onglets qui échoue rejette désormais sa promesse. `Onglets.rattraper`, son seul appelant, garde l'erreur.
+  - F4/C7 : C7 refuse aux écrans `eval`, même pris comme une valeur, `import(`, `this` et les noms du compteur.
+    - Chaque `app-*.js` commence par `'use strict'` : la directive est ajoutée à 28 fichiers.
+    - Trois `fn.apply(this, …)` de `app-cabr2.js`, `app-compta.js` et `app-refonte.js` deviennent des appels aux paramètres du reste.
+  - Plan : 1.4, 1.6, 1.9 (forme de la réponse, lecture seule, R1 et C9, compteur), 1.16 et 1.17.
+- [x] Tests ajoutés :
+  - `jetons.test.js`, 14 tests : E3 ×4, E2 ×5, E1 ×4, et le scénario nouveau. Les cas des sondes t02 E1, E2 et E3 y sont portés.
+  - `session.test.js`, 3 tests, qui portent t05 a et c.
+  - `moteur.test.js`, 2 tests.
+  - `serveur.test.js`, 1 test (le compteur gelé).
+  - `verifier.test.js`, 4 tests.
+    - C7 porte les 34 contournements de t08, chacun dans un faux `app-essai.js`.
+    - Un test vérifie l'en-tête `'use strict'`.
+    - Un test porte t08b : script des écrans en mode strict, et sonde par `vm`.
+    - Un test C9 utilise un faux fichier des gestes, qui doit échouer dix fois.
+  - `lectures-permises.test.js`, 2 tests, et `isolation.test.js`, 1 test : LP-01, qui porte t09.
+  - `tests/publique.js` : 9 vérifications du compteur sur les deux pages.
+- [x] Tests existants changés, chacun avec la règle qui l'impose :
+  - `jetons.test.js` :
+    - chaque scénario de `REJEUX_DE_CHAQUE_GESTE_A_JETON` dit le droit qu'il retire (E1) ;
+    - `gesteSurUnCompte`, `pageAvecUnGesteDEtablissement`, « le rejeu ne reçoit jamais la ligne d'une trace… » et « la cible se contrôle au rejeu… » déclarent `reponse` (E2) ;
+    - « ecritsParLaDemande ne rend que les lignes… » : son geste d'essai appelle `creer.cible` dans sa cible et non plus dans son action, avec les mêmes assertions (E1 : aucun contrôle de l'auteur dans l'action).
+  - `serveur.test.js` :
+    - `AVEC_JETON`, « avant : son résultat s'ajoute aux données… » et « les outils de l'action… » déclarent `reponse` (E2) ;
+    - « les branchements… » attend que `rattraper()` rejette, et non plus qu'il rende `null` en écrivant « rattrapage impossible » à la console (compteur ; voir le point suivant).
+  - `persistance.test.js` :
+    - « deux onglets : un rattrapage qui échoue garde son erreur… » provoque l'échec par le faux IndexedDB (`lecture: 'leve'`, ajouté à `faux-navigateur.js`), et non plus en remplaçant `__appelsServeur`, qui n'existe plus. Il attend le message de l'erreur réelle.
+    - Le compteur était le seul chemin vers cet échec : `serveur.rattraper` taisait celui de la porte, contre le contrat d'`Onglets.rattraper`.
+  - `isolation.test.js`, « lectures : ${type} » : la projection attendue connaît la vue de l'équipe (LP-01, `comptes-et-equipe.md`).
+  - Les en-têtes de `session.test.js`, `verifier.test.js` et `tests/publique.js` changent aussi, sans changer leurs assertions.
+- [x] Preuves :
+  - mutations : 50 mutants, 50 tués, soit 8 pour LP-01 et 42 pour les autres points.
+    - E3-M7 survivait d'abord : il était équivalent, car la clause qu'il retirait de `donneesSeules` était redondante.
+    - La clause est retirée, et la mutation de la forme réduite (un accesseur lu comme une donnée) est tuée.
+  - sondes à 0 écart : t01, t04, t06, t07, t09 ; t02, t05 et t10 après une adaptation de leurs gestes d'essai ou de leur lecture, sans changer aucune attente.
+  - t06b : plus aucune propriété de la fenêtre hors des écrans (`__appelsServeur` avant).
+  - t08 : C7 voit ses 25 essais interdits (5 passaient avant), et `Lire` passe.
+  - t08b : un écran qui tente `this` dans une fonction lit `undefined`. C'était déjà le cas avant ce correctif, `app-core.js` ouvrant le script des écrans par `'use strict'` ; la règle par fichier en fait une garantie.
+  - tests Node : 2420 au départ, 2447 après, tous verts. `tests/publique.js` : 43 vérifications au départ (second contrôle), 52 après.
+  - `run-all.sh` : « TOUT EST VERT ».
+
 ### Fin du module
 
 - [ ] Revue indépendante et ses corrections.

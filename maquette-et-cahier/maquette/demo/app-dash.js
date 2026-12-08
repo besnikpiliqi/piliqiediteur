@@ -1,3 +1,4 @@
+'use strict';
 /* ==================================================================
    TABLEAU DE BORD DE L’ÉTABLISSEMENT — refonte
    Rien n'est retiré de l'écran d'avant : le bonjour et la déconnexion, « À faire » (mêmes phrases, mêmes liens),

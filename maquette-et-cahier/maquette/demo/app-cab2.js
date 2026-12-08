@@ -1,3 +1,4 @@
+'use strict';
 /* ===================================================================
    Espace cabinet (2/2) : écritures, comptes, TVA, contrôles, paie,
    juridique, conseil, 2035, mission, échanges

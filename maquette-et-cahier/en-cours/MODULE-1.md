@@ -2,7 +2,7 @@
 
 Plan : `PLAN-BASE-DANS-LE-NAVIGATEUR.md`, sections 1.3 et 2.0, et « Module 1 · Socle ». Une session qui reprend lit ce fichier, puis la ligne « Où j'en suis », puis la section du plan de l'étape en cours.
 
-**Où j'en suis** : 1a et 1b faites, rien de commité (le coordinateur commite). 1b : `maquette/demo/base/sql.js`, `moteur.js`, `declencheurs.js`, `declencheurs/p01.js` à `p16.js`, `maquette/outils/compiler_predicats.js`, `generer_schema.py` qui compile chaque prédicat par Node (schéma identique octet pour octet), `tests/base/` (`charger.js`, `contexte.js`, quatre fichiers de tests, `cas/` des 19 tables : 739 tests verts). `cahier/2` corrigé (phrase de `journal_audit_effacement_apres_expiration_delete`, unicité (societe_id, id) de journal_audit, clé composée de traces_audit, états et en-tête 46/44) et `schema.js` régénéré. Page de la maquette identique à celle de la tête (`cmp`) ; `run-all.sh` : mêmes résultats qu'avant (journal identique, hors les lignes de `time`). Prochaine étape : 1c (session et serveur).
+**Où j'en suis** : 1a, 1b et 1c faites et commitées. 1c : `maquette/demo/base/empreinte.js`, `numeros.js`, `referentiels.js`, `session.js`, `lire.js`, `lectures-permises.js` (LP-01, LP-16), `autorisations.js`, `messages.js`, `gestes.js`, `gestes/m01.js`, `serveur.js`, `persistance.js`, `onglets.js` et `demo/messages-fr.json` ; `tests/base/charger.js` charge toute la page, `plateau.js` (monde complété, sessions des types de compte), `faux-navigateur.js` (faux IndexedDB, BroadcastChannel, document), `attendus/` (matrice des gestes, isolation) et dix fichiers de tests de 1c (gestes, isolation, jetons, lectures permises, session, serveur, persistance et deux onglets, empreinte, référentiels, catalogue) : 1917 tests verts par `node --test 'tests/base/*.test.js'` (739 de 1b, 1178 de 1c). `cahier/2` inchangé en 1c. Page de la maquette identique à celle de la tête (`cmp`) ; `run-all.sh` : journal identique (hors les lignes de `time`). Prochaine étape : 1d.
 
 ## Étapes
 
@@ -24,12 +24,14 @@ Plan : `PLAN-BASE-DANS-LE-NAVIGATEUR.md`, sections 1.3 et 2.0, et « Module 1 ·
 
 ### 1c · Session et serveur
 
-- [ ] `base/session.js`, `base/lire.js`, `base/autorisations.js`, `base/serveur.js`, `base/persistance.js`, `base/onglets.js`.
-- [ ] Lectures permises LP-01 et LP-16, et leurs tests.
+- [x] `base/session.js`, `base/lire.js`, `base/autorisations.js`, `base/serveur.js`, `base/persistance.js`, `base/onglets.js` (avec `empreinte.js`, `numeros.js`, `referentiels.js`, `messages.js`, `gestes.js`, `gestes/m01.js` et `demo/messages-fr.json`).
+- [x] Lectures permises LP-01 et LP-16, et leurs tests.
+- [x] Tests Node de 1.17 de 1c : isolation de chaque lecture et de chaque écriture (même réponse qu'une donnée absente), gestes et autorisations (permis et refusés, avec la bonne phrase), jetons, lectures permises, session, serveur, persistance (rechargement, remises à zéro, quota, deux onglets), empreinte, référentiels, catalogue ; aucun ne dépend du hasard ni de l'heure réelle. Restent pour 1d : `donnees-fictives.test.js` (avec `fictif/m01.js`) et la réécriture de `run-all.sh`.
 
 ### 1d · Vérifications et écrans
 
 - [ ] `verifier.py` (C1 à C15), marquage `affichage` ou `ecrit` des fonctions, `fictif/m01.js`.
+- [ ] Suspension et retrait d'un compte : ils ferment aussitôt toutes ses sessions, qui ne reviennent pas à la réactivation ou à la réintégration (règle de `comptes-et-equipe.md`, décision de Claude du 08/12/2026, prise après la question de 1c) ; en 1c, la session d'un compte suspendu est seulement refusée tant qu'il l'est. Test : suspendre, réactiver, la session reste fermée.
 - [ ] Rebranchement des écrans du module (1.18) et tests en navigateur.
 
 ### Fin du module

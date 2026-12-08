@@ -1,0 +1,157 @@
+/* Les lectures permises hors de la portée (plan, 1.7) : une fonction par entrée de la section « Seules lectures
+   permises » de isolation-et-lectures.md, numérotée dans son ordre (/* LP-NN *\/). Chacune vérifie d'abord la session
+   (espace, compte, rôle), sinon lève Introuvable, ou RefusAutorisation quand l'écran est de l'espace courant ; puis lit
+   les tables par le moteur, filtrées par société et par établissement ; et ne rend que les champs que la règle nomme,
+   dans des objets construits champ par champ, jamais une ligne entière.
+
+   Les modules suivants ajoutent leurs lectures ici, chacune avec son test d'isolation (lectures-permises.test.js). */
+__base.definir('lp', (() => {
+  'use strict';
+
+  const ROLES_DE_MEMBRE = Object.freeze(['responsable', 'vendeur', 'observateur']);
+  const ACTIVITES = Object.freeze(['revente_articles', 'objets_occasion', 'restauration', 'hebergement', 'chantiers', 'location']);
+
+  /**
+   * Les événements dont le propriétaire de la société est prévenu (comptes-et-equipe.md) : un compte créé par un
+   * administrateur, une nomination de responsable faite par un administrateur, un accès redonné par un autre que lui,
+   * la première connexion d'un compte.
+   */
+  const EVENEMENTS_DES_NOTIFICATIONS = Object.freeze([
+    'compte_cree_par_un_administrateur', 'nomination_par_un_administrateur', 'acces_redonne', 'premiere_connexion',
+  ]);
+
+  /**
+   * Corps de LP-01. Espace d'administration, pour le propriétaire et, dans sa portée, un administrateur : la liste et le tableau de bord
+   * des établissements et des membres, limités à la portée de la personne. Les établissements de sa portée, avec leurs
+   * activités, leur période d'activité ouverte et le nombre de leurs responsables, vendeurs et observateurs actifs ; les
+   * comptes qu'il gère : pour le propriétaire, les administrateurs (avec leur portée) et les comptes de membre, jamais
+   * lui-même ni l'expert-comptable de la société ; pour un administrateur, les comptes de membre de sa portée.
+   * Hors de l'espace de la société : Introuvable ; un autre compte de l'espace de la société : RefusAutorisation.
+   */
+  function adminEtablissementsEtMembres(lecteur, session) {
+    if (session.user_id === null || session.espace !== 'societe') {
+      throw new Introuvable();
+    }
+    const moi = lecteur.un('users', session.user_id);
+    if (moi.role_societe !== 'proprietaire' && moi.role_societe !== 'administrateur') {
+      throw new RefusAutorisation({ autorisation: 'page.pas_ouverte' });
+    }
+    const portee = __base.comptes.porteeAdministration(lecteur, moi);
+    const dansLaPortee = new Set(portee);
+    const comptes = lecteur.lire('users', (ligne) => ligne.societe_id === moi.societe_id);
+    const membres = comptes.filter((compte) => compte.role_societe === 'membre');
+    const affectationDuMembre = (compte) => lecteur.lire('affectations', (ligne) => ligne.user_id === compte.id
+      && ligne.societe_id === moi.societe_id && ROLES_DE_MEMBRE.includes(ligne.role))[0] || null;
+
+    const etablissements = portee.map((id) => lecteur.un('etablissements', id)).map((etablissement) => {
+      const compterLeRole = (role) => membres.filter((compte) => {
+        const affectation = affectationDuMembre(compte);
+        return compte.statut === 'actif' && affectation !== null && affectation.etablissement_id === etablissement.id && affectation.role === role;
+      }).length;
+      const fiche = {
+        id: etablissement.id,
+        uuid: etablissement.uuid,
+        code: etablissement.code,
+        nom: etablissement.nom,
+        ville: etablissement.ville,
+        territoire: etablissement.territoire,
+        statut: etablissement.statut,
+        motif_fermeture: etablissement.motif_fermeture,
+        est_etablissement_principal: etablissement.est_etablissement_principal,
+        proprietaire_vend: etablissement.proprietaire_vend,
+        periode_ouverte: lecteur.lire('periodes_activite', (ligne) => ligne.etablissement_id === etablissement.id && ligne.fin === null).length > 0,
+        nombre_responsables: compterLeRole('responsable'),
+        nombre_vendeurs: compterLeRole('vendeur'),
+        nombre_observateurs: compterLeRole('observateur'),
+      };
+      ACTIVITES.forEach((activite) => {
+        fiche[activite] = etablissement[activite];
+      });
+      return Object.freeze(fiche);
+    });
+
+    const lesMembres = [];
+    if (moi.role_societe === 'proprietaire') {
+      comptes.filter((compte) => compte.role_societe === 'administrateur').forEach((compte) => {
+        const affectations = lecteur.lire('affectations', (ligne) => ligne.user_id === compte.id && ligne.societe_id === moi.societe_id);
+        const tous = affectations.some((affectation) => affectation.etablissement_id === null);
+        lesMembres.push(Object.freeze({
+          id: compte.id,
+          uuid: compte.uuid,
+          name: compte.name,
+          role_societe: compte.role_societe,
+          role: null,
+          etablissement_id: null,
+          etablissements: tous ? null : Object.freeze(affectations.map((affectation) => affectation.etablissement_id).sort((a, b) => a - b)),
+          statut: compte.statut,
+          derniere_connexion_le: compte.derniere_connexion_le,
+          mot_de_passe_est_l_identifiant: compte.mot_de_passe_est_l_identifiant,
+        }));
+      });
+    }
+    membres.forEach((compte) => {
+      const affectation = affectationDuMembre(compte);
+      if (affectation === null || !dansLaPortee.has(affectation.etablissement_id)) {
+        return;
+      }
+      lesMembres.push(Object.freeze({
+        id: compte.id,
+        uuid: compte.uuid,
+        name: compte.name,
+        role_societe: compte.role_societe,
+        role: affectation.role,
+        etablissement_id: affectation.etablissement_id,
+        etablissements: null,
+        statut: compte.statut,
+        derniere_connexion_le: compte.derniere_connexion_le,
+        mot_de_passe_est_l_identifiant: compte.mot_de_passe_est_l_identifiant,
+      }));
+    });
+    return Object.freeze({ etablissements: Object.freeze(etablissements), membres: Object.freeze(lesMembres) });
+  }
+
+  /**
+   * Corps de LP-16. Société : les destinataires des notifications. Pour un événement de la liste, le propriétaire actif de la société
+   * de l'acteur, sauf quand il est l'acteur lui-même ; seul son user_id. L'acteur est un compte connecté de la société,
+   * et l'établissement nommé, s'il y en a un, est de sa société ; sinon Introuvable.
+   */
+  function destinatairesNotifications(lecteur, acteur, { evenement, etablissement_id: etablissementId = null } = {}) {
+    if (acteur === null || typeof acteur !== 'object' || !Number.isSafeInteger(acteur.user_id) || !Number.isSafeInteger(acteur.societe_id)) {
+      throw new Introuvable();
+    }
+    const auteur = lecteur.un('users', acteur.user_id);
+    if (auteur === null || auteur.societe_id !== acteur.societe_id || !EVENEMENTS_DES_NOTIFICATIONS.includes(evenement)) {
+      throw new Introuvable();
+    }
+    if (etablissementId !== null) {
+      const etablissement = Number.isSafeInteger(etablissementId) ? lecteur.un('etablissements', etablissementId) : null;
+      if (etablissement === null || etablissement.societe_id !== acteur.societe_id) {
+        throw new Introuvable();
+      }
+    }
+    return Object.freeze(lecteur.lire('users', (ligne) => ligne.societe_id === acteur.societe_id && ligne.role_societe === 'proprietaire'
+      && ligne.statut === 'actif' && ligne.id !== acteur.user_id).map((ligne) => Object.freeze({ user_id: ligne.id })));
+  }
+
+  return Object.freeze({ EVENEMENTS_DES_NOTIFICATIONS, adminEtablissementsEtMembres, destinatairesNotifications });
+})());
+
+const LP = (() => {
+  'use strict';
+
+  /* LP-01 */
+  function adminEtablissementsEtMembres() {
+    return __base.lp.adminEtablissementsEtMembres(__base.moteur(), Session.courante());
+  }
+
+  /* LP-16 */
+  function destinatairesNotifications(demande) {
+    const session = Session.courante();
+    if (session.user_id === null) {
+      throw new Introuvable();
+    }
+    return __base.lp.destinatairesNotifications(__base.moteur(), { user_id: session.user_id, societe_id: session.societe_id }, demande);
+  }
+
+  return Object.freeze({ adminEtablissementsEtMembres, destinatairesNotifications });
+})();

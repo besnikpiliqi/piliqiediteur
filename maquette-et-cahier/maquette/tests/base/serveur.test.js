@@ -1,0 +1,680 @@
+/* Le serveur de la page (plan, 1.9 et 1.10 ; étape 1c) : le compteur des appels, la file, les contrôles dans leur
+   ordre (origine, geste, données, jeton, espace, autorisation, avant, transaction : session, autorisation et jeton de
+   nouveau, action), la traduction de chaque refus par le catalogue (refus.base.structure pour une erreur technique ou
+   une clé absente, son détail à la console seulement), l'annulation de tout ce qu'un geste refusé avait écrit, les
+   branchements de la persistance, et le déterminisme : deux pages qui jouent la même suite écrivent les mêmes lignes,
+   sans hasard ni heure réelle. Les gestes « essai.* » sont déclarés par le test, dans le catalogue de sa seule page. */
+'use strict';
+
+const fs = require('node:fs');
+const path = require('node:path');
+const crypto = require('node:crypto');
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const { ouvrirUnePage, simple, INSTANT_DU_MONDE } = require('./plateau.js');
+const { fauxIndexedDB } = require('./faux-navigateur.js');
+const { DOSSIER_DE_LA_BASE, FICHIERS_DE_LA_PAGE } = require('./charger.js');
+const { uuidFictif } = require('./contexte.js');
+
+const STRUCTURE = Object.freeze({ cle_message: 'refus.base.structure', parametres: {}, regle: null });
+const TEXTE_DE_LA_CONSOLE = 'PILIQI (démonstration) : refus.base.structure';
+
+/** Une page ouverte sur une session, avec les gestes d'essai donnés, le compteur remis à zéro. */
+async function pageDEssai(session, gestes = {}) {
+  const plateau = await ouvrirUnePage({ session });
+  Object.entries(gestes).forEach(([nom, definition]) => plateau.page.GESTES.declarer(nom, definition));
+  plateau.page.serveur.remettreLeCompteur();
+  return plateau;
+}
+
+/** Le refus d'une réponse, en vérifiant qu'elle n'a que lui. */
+function refusDe(reponse) {
+  assert.deepEqual(Object.keys(reponse).sort(), ['ok', 'refus']);
+  assert.equal(reponse.ok, false);
+  assert.deepEqual(Object.keys(reponse.refus).sort(), ['cle_message', 'parametres', 'regle']);
+  return reponse.refus;
+}
+
+/** Ce que la console de la page a reçu, en objets simples. */
+function consignesDe(plateau) {
+  return plateau.consignes.map((elements) => simple(elements));
+}
+
+/* ---------- Le compteur et l'origine ---------- */
+
+test('le compteur inscrit chaque appel, avec son origine, même refusé ; il se remet à zéro', async () => {
+  const plateau = await pageDEssai('P@societe');
+  assert.equal((await plateau.appeler('espace.ouvrir', { espace: 'societe' })).ok, true);
+  assert.equal((await plateau.appeler('espace.ouvrir', { espace: 'societe' }, { origine: 'systeme' })).ok, true);
+  assert.equal((await plateau.appeler('espace.ouvrir', { espace: 'societe' }, { origine: 'onglet' })).ok, true);
+  assert.deepEqual(refusDe(await plateau.appeler('geste.inconnu', {})), STRUCTURE);
+  assert.deepEqual(refusDe(await plateau.appeler('espace.ouvrir', { espace: 'societe' }, { origine: 'clavier' })), STRUCTURE);
+  assert.deepEqual(plateau.appels(), [
+    { geste: 'espace.ouvrir', origine: 'geste' },
+    { geste: 'espace.ouvrir', origine: 'systeme' },
+    { geste: 'espace.ouvrir', origine: 'onglet' },
+    { geste: 'geste.inconnu', origine: 'geste' },
+    { geste: 'espace.ouvrir', origine: 'clavier' },
+  ]);
+  assert.equal(await plateau.page.__base.serveur.rattraper(), null, 'en mémoire seule, rien à rattraper');
+  assert.deepEqual(plateau.appels().at(-1), { geste: 'onglet.rattraper', origine: 'onglet' });
+  const consignes = consignesDe(plateau);
+  assert.deepEqual(consignes.map(([texte]) => texte), [TEXTE_DE_LA_CONSOLE, TEXTE_DE_LA_CONSOLE]);
+  assert.match(consignes[0][1].message, /geste absent du catalogue : geste\.inconnu/u);
+  assert.match(consignes[1][1].message, /origine inconnue : clavier/u);
+  plateau.page.serveur.remettreLeCompteur();
+  assert.deepEqual(plateau.appels(), []);
+});
+
+test('le compteur est celui de la page : un autre onglet a le sien', async () => {
+  const premier = await pageDEssai('P@societe');
+  const second = await pageDEssai('V@A1');
+  await premier.appeler('espace.ouvrir', { espace: 'societe' });
+  assert.equal(premier.appels().length, 1);
+  assert.deepEqual(second.appels(), []);
+});
+
+/* ---------- Le geste, ses données, son jeton ---------- */
+
+test('un geste absent du catalogue, des données qui ne sont pas un objet : refus.base.structure, rien d\'écrit', async () => {
+  const plateau = await pageDEssai('P@societe');
+  const photo = plateau.photo();
+  assert.deepEqual(refusDe(await plateau.appeler('compte.inventer', {})), STRUCTURE);
+  assert.deepEqual(refusDe(await plateau.appeler('', {})), STRUCTURE);
+  for (const donnees of [null, [], 'texte', 42, true, new Map(), new Date('2027-12-03T08:12:00.000Z')]) {
+    assert.deepEqual(refusDe(await plateau.appeler('compte.suspendre', donnees)), STRUCTURE, String(donnees));
+  }
+  assert.equal(plateau.photo(), photo);
+  assert.equal(plateau.consignes.length, 9);
+  consignesDe(plateau).slice(2).forEach(([, detail]) => assert.match(detail.message, /compte\.suspendre : les données sont un objet/u));
+});
+
+test('des données sans prototype, ou d\'une autre page, sont un objet', async () => {
+  const plateau = await pageDEssai('P@societe', {
+    'essai.lire_les_donnees': { espace: 'societe', action: (tx, donnees) => ({ type: 'societes', id: 1, vu: donnees.ville }) },
+  });
+  const sansPrototype = Object.create(null);
+  sansPrototype.ville = 'Lyon';
+  assert.equal((await plateau.appeler('essai.lire_les_donnees', sansPrototype)).resultat.vu, 'Lyon');
+  const dUnAutreContexte = plateau.page.globalThis.JSON.parse('{"ville":"Nice"}');
+  assert.equal((await plateau.appeler('essai.lire_les_donnees', dUnAutreContexte)).resultat.vu, 'Nice');
+});
+
+test('l\'origine se contrôle avant le geste, le geste avant les données, les données avant le jeton', async () => {
+  const plateau = await pageDEssai('public');
+  await plateau.appeler('geste.inconnu', null, { origine: 'clavier' });
+  await plateau.appeler('geste.inconnu', null);
+  await plateau.appeler('compte.creer', null);
+  await plateau.appeler('compte.creer', {});
+  assert.deepEqual(consignesDe(plateau).map(([, detail]) => detail.message), [
+    'origine inconnue : clavier',
+    'geste absent du catalogue : geste.inconnu',
+    'compte.creer : les données sont un objet',
+    'compte.creer : jeton absent ou mal formé',
+  ]);
+});
+
+test('le jeton se contrôle avant la session : sans jeton, même un visiteur reçoit refus.base.structure', async () => {
+  const plateau = await pageDEssai('public');
+  assert.deepEqual(refusDe(await plateau.appeler('compte.creer', {}, { jeton: 'pas-un-uuid' })), STRUCTURE);
+  assert.equal(refusDe(await plateau.appeler('compte.creer', {}, { jeton: uuidFictif(9) })).cle_message, 'page.introuvable');
+});
+
+/* ---------- L'espace et l'autorisation ---------- */
+
+test('l\'espace : sans session, introuvable ; un autre espace, page pas ouverte ; l\'action ne tourne pas', async () => {
+  const appels = [];
+  const definition = { espace: 'etablissement', action: (tx, donnees, session) => {
+    appels.push(session.user_id);
+    return { type: 'etablissements', id: session.etablissement_id };
+  } };
+  const visiteur = await pageDEssai('public', { 'essai.dans_le_panneau': definition });
+  assert.equal(refusDe(await visiteur.appeler('essai.dans_le_panneau')).cle_message, 'page.introuvable');
+  const proprietaire = await pageDEssai('P@societe', { 'essai.dans_le_panneau': definition });
+  const refus = refusDe(await proprietaire.appeler('essai.dans_le_panneau'));
+  assert.deepEqual(refus, { cle_message: 'page.pas_ouverte', parametres: {}, regle: null });
+  assert.equal(proprietaire.texte(refus), 'Cette page n’est pas ouverte à votre compte.');
+  assert.deepEqual(appels, []);
+  const vendeur = await pageDEssai('V@A1', { 'essai.dans_le_panneau': definition });
+  assert.equal((await vendeur.appeler('essai.dans_le_panneau')).ok, true);
+  assert.deepEqual(appels, [vendeur.ids.vendA1]);
+});
+
+test('une autorisation par clé : la case du compte dans l\'établissement, avec son libellé dans le refus', async () => {
+  const definition = { espace: 'etablissement', autorisation: 'produit.view', action: (tx, donnees, session) => ({ type: 'etablissements', id: session.etablissement_id }) };
+  const vendeur = await pageDEssai('V@A1', { 'essai.voir_les_produits': definition });
+  assert.equal((await vendeur.appeler('essai.voir_les_produits')).ok, true);
+  const observateur = await pageDEssai('O@A1', { 'essai.voir_les_produits': definition });
+  const refus = refusDe(await observateur.appeler('essai.voir_les_produits'));
+  assert.deepEqual(refus, { cle_message: 'refus.autorisation', parametres: { autorisation: 'Produits : voir' }, regle: null });
+  assert.equal(observateur.texte(refus), 'Votre compte n’a pas l’autorisation « Produits : voir ».');
+  const proprietaire = await pageDEssai('P@A1', { 'essai.voir_les_produits': definition });
+  assert.equal((await proprietaire.appeler('essai.voir_les_produits')).ok, true);
+});
+
+test('une autorisation par fonction : elle reçoit la session, les données et la transaction ; null laisse passer', async () => {
+  const recus = [];
+  const plateau = await pageDEssai('V@A1', {
+    'essai.autorisation_calculee': {
+      espace: 'etablissement',
+      autorisation: (session, donnees, tx) => {
+        recus.push([session.user_id, session.etablissement_id, donnees.cle, tx.un('etablissements', session.etablissement_id).code]);
+        return donnees.cle;
+      },
+      action: (tx, donnees, session) => ({ type: 'etablissements', id: session.etablissement_id }),
+    },
+  });
+  assert.equal((await plateau.appeler('essai.autorisation_calculee', { cle: null })).ok, true);
+  assert.deepEqual(refusDe(await plateau.appeler('essai.autorisation_calculee', { cle: 'client.create' })), {
+    cle_message: 'refus.autorisation', parametres: { autorisation: 'Clients : créer' }, regle: null,
+  });
+  assert.deepEqual(refusDe(await plateau.appeler('essai.autorisation_calculee', { cle: 'page.pas_ouverte' })), { cle_message: 'page.pas_ouverte', parametres: {}, regle: null });
+  assert.deepEqual(refusDe(await plateau.appeler('essai.autorisation_calculee', { cle: 'autorisation.inventee' })), STRUCTURE);
+  assert.deepEqual(recus, [[plateau.ids.vendA1, plateau.ids.A1, null, 'A1'], [plateau.ids.vendA1, plateau.ids.A1, 'client.create', 'A1'],
+    [plateau.ids.vendA1, plateau.ids.A1, 'page.pas_ouverte', 'A1'], [plateau.ids.vendA1, plateau.ids.A1, 'autorisation.inventee', 'A1']]);
+  assert.match(consignesDe(plateau)[0][1].message, /autorisation inconnue : autorisation\.inventee/u);
+});
+
+/* ---------- La traduction des refus ---------- */
+
+test('chaque refus d\'une action passe par le catalogue ; une clé absente rend refus.base.structure', async () => {
+  const lancer = (erreur) => ({ espace: 'societe', action: () => {
+    throw erreur();
+  } });
+  const plateau = await ouvrirUnePage({ session: 'P@societe' });
+  const { RefusMetier, RefusAutorisation, Introuvable, ErreurTechnique } = plateau.page;
+  const gestes = {
+    'essai.refus_connu': lancer(() => new RefusMetier({ cle_message: 'refus.comptes.ni_soi_ni_le_proprietaire' })),
+    'essai.refus_avec_parametre': lancer(() => new RefusMetier({ cle_message: 'refus.etablissements.ne_se_rouvre_pas', parametres: { date: '2027-12-03' } })),
+    'essai.refus_inconnu': lancer(() => new RefusMetier({ cle_message: 'refus.comptes.motif_invente' })),
+    'essai.introuvable': lancer(() => new Introuvable()),
+    'essai.pas_ouverte': lancer(() => new RefusAutorisation({ autorisation: 'page.pas_ouverte' })),
+    'essai.page_inventee': lancer(() => new RefusAutorisation({ autorisation: 'page.inventee' })),
+    'essai.case_de_societe': lancer(() => new RefusAutorisation({ autorisation: 'societe.responsables.nommer' })),
+    'essai.technique': lancer(() => new ErreurTechnique('panne du moteur', { motif: 'essai' })),
+    'essai.erreur_de_node': lancer(() => new TypeError('lecture de undefined')),
+    'essai.valeur_lancee': lancer(() => 'une simple chaîne'),
+  };
+  Object.entries(gestes).forEach(([nom, definition]) => plateau.page.GESTES.declarer(nom, definition));
+  assert.deepEqual(refusDe(await plateau.appeler('essai.refus_connu')), { cle_message: 'refus.comptes.ni_soi_ni_le_proprietaire', parametres: {}, regle: null });
+  const avecDate = refusDe(await plateau.appeler('essai.refus_avec_parametre'));
+  assert.deepEqual(avecDate, { cle_message: 'refus.etablissements.ne_se_rouvre_pas', parametres: { date: '2027-12-03' }, regle: null });
+  assert.ok(!plateau.texte(avecDate).includes('{date}'));
+  assert.deepEqual(refusDe(await plateau.appeler('essai.refus_inconnu')), STRUCTURE);
+  assert.deepEqual(refusDe(await plateau.appeler('essai.introuvable')), { cle_message: 'page.introuvable', parametres: {}, regle: null });
+  assert.deepEqual(refusDe(await plateau.appeler('essai.pas_ouverte')), { cle_message: 'page.pas_ouverte', parametres: {}, regle: null });
+  assert.deepEqual(refusDe(await plateau.appeler('essai.page_inventee')), STRUCTURE, 'une page absente du catalogue n\'arrive jamais à l\'écran');
+  const deSociete = refusDe(await plateau.appeler('essai.case_de_societe'));
+  assert.equal(deSociete.cle_message, 'refus.autorisation');
+  assert.equal(typeof deSociete.parametres.autorisation, 'string');
+  assert.ok(deSociete.parametres.autorisation.length > 0);
+  assert.deepEqual(refusDe(await plateau.appeler('essai.technique')), STRUCTURE);
+  assert.deepEqual(refusDe(await plateau.appeler('essai.erreur_de_node')), STRUCTURE);
+  assert.deepEqual(refusDe(await plateau.appeler('essai.valeur_lancee')), STRUCTURE);
+  const details = consignesDe(plateau).map(([texte, detail]) => [texte, detail]);
+  assert.deepEqual(details.map(([texte]) => texte), Array(5).fill(TEXTE_DE_LA_CONSOLE));
+  assert.deepEqual(details[0][1], { cle_message: 'refus.comptes.motif_invente' });
+  assert.deepEqual(details[1][1], { autorisation: 'page.inventee' });
+  assert.deepEqual(details[2][1], { message: 'panne du moteur', detail: { motif: 'essai' } });
+  assert.deepEqual(details[3][1], { message: 'lecture de undefined' });
+  assert.deepEqual(details[4][1], {}, 'une valeur lancée qui n\'est pas une erreur n\'a ni message ni détail');
+});
+
+test('une règle de la base absente du catalogue (le SIREN d\'une autre société) : refus.base.structure, détail à la console seulement', async () => {
+  const plateau = await pageDEssai('P@societe', {
+    'essai.siren_d_une_autre_societe': {
+      espace: 'societe',
+      action: (tx, donnees, session) => {
+        const ailleurs = tx.un('societes', donnees.societe_id);
+        tx.modifier('etablissements', donnees.etablissement_id, { ville: 'Lyon' });
+        tx.modifier('societes', session.societe_id, { siren: ailleurs.siren });
+        return { type: 'societes', id: session.societe_id };
+      },
+    },
+  });
+  const photo = plateau.photo();
+  const compteurs = simple(plateau.moteur().compteurs());
+  const reponse = await plateau.appeler('essai.siren_d_une_autre_societe', { societe_id: plateau.ids.B, etablissement_id: plateau.ids.A1 });
+  assert.deepEqual(refusDe(reponse), STRUCTURE);
+  const texte = plateau.texte(reponse.refus);
+  const siren = plateau.moteur().un('societes', plateau.ids.B).siren;
+  assert.ok(!texte.includes(siren) && !texte.includes('Société') && !JSON.stringify(reponse).includes(siren), 'rien de l\'autre société à l\'écran');
+  assert.equal(plateau.photo(), photo, 'la ville changée avant le refus est annulée');
+  assert.deepEqual(simple(plateau.moteur().compteurs()), compteurs);
+  const [[texteDeLaConsole, detail]] = consignesDe(plateau);
+  assert.equal(texteDeLaConsole, TEXTE_DE_LA_CONSOLE);
+  assert.equal(detail.table, 'societes');
+  assert.equal(typeof detail.regle, 'string');
+  assert.ok(detail.regle.startsWith('societes_'), detail.regle);
+});
+
+test('une règle de la base du catalogue : sa clé, sa règle et ses paramètres', async () => {
+  const plateau = await pageDEssai('P@societe', {
+    'essai.code_deja_pris': {
+      espace: 'societe',
+      action: (tx, donnees) => {
+        tx.modifier('etablissements', donnees.etablissement_id, { code: tx.un('etablissements', donnees.autre_id).code });
+        return { type: 'etablissements', id: donnees.etablissement_id };
+      },
+    },
+  });
+  const photo = plateau.photo();
+  const refus = refusDe(await plateau.appeler('essai.code_deja_pris', { etablissement_id: plateau.ids.A2, autre_id: plateau.ids.A1 }));
+  assert.equal(refus.cle_message, 'refus.etablissements.etablissements_societe_id_code_unique');
+  assert.equal(refus.regle, 'etablissements_societe_id_code_unique');
+  assert.equal(typeof plateau.texte(refus), 'string');
+  assert.equal(plateau.photo(), photo);
+  assert.deepEqual(plateau.consignes, []);
+});
+
+/* ---------- Tout ou rien ---------- */
+
+test('une erreur après des écritures annule toute la transaction ; le compteur d\'identité avance, comme en PostgreSQL', async () => {
+  const plateau = await pageDEssai('P@societe', {
+    'essai.ecrire_puis_tomber': {
+      espace: 'societe',
+      jeton: 'societe',
+      action: (tx, donnees, session) => {
+        tx.modifier('etablissements', donnees.etablissement_id, { ville: 'Lyon' });
+        tx.modifier('users', donnees.user_id, { statut: 'suspendu' });
+        tx.inserer('identifiants', { identifiant: '10000099', societe_id: session.societe_id, user_id: donnees.user_id, etablissement_id: null, created_at: tx.maintenant() });
+        throw new Error('panne après trois écritures');
+      },
+    },
+  });
+  const photo = plateau.photo();
+  const compteurs = simple(plateau.moteur().compteurs());
+  const reponse = await plateau.appeler('essai.ecrire_puis_tomber', { etablissement_id: plateau.ids.A1, user_id: plateau.ids.adminTousA }, { jeton: uuidFictif(20) });
+  assert.deepEqual(refusDe(reponse), STRUCTURE);
+  assert.equal(plateau.photo(), photo);
+  assert.deepEqual(simple(plateau.moteur().compteurs()), { ...compteurs, identifiants: compteurs.identifiants + 1 }, 'une séquence de PostgreSQL ne recule pas à l\'annulation');
+  assert.equal(plateau.moteur().lire('identifiants', (ligne) => ligne.identifiant === '10000099').length, 0);
+  assert.equal(plateau.moteur().lire('actions_traitees_de_la_societe', (ligne) => ligne.jeton === uuidFictif(20)).length, 0, 'le jeton d\'une demande refusée ne s\'inscrit pas');
+});
+
+test('une action qui ne rend pas un objet : refus.base.structure, ses écritures annulées', async () => {
+  const valeurs = [null, undefined, [], 3, 'texte', true];
+  const plateau = await pageDEssai('P@societe', {
+    'essai.mauvais_resultat': {
+      espace: 'societe',
+      action: (tx, donnees) => {
+        tx.modifier('etablissements', donnees.etablissement_id, { ville: 'Lyon' });
+        return valeurs[donnees.rang];
+      },
+    },
+  });
+  const photo = plateau.photo();
+  for (let rang = 0; rang < valeurs.length; rang += 1) {
+    assert.deepEqual(refusDe(await plateau.appeler('essai.mauvais_resultat', { etablissement_id: plateau.ids.A1, rang })), STRUCTURE, String(valeurs[rang]));
+  }
+  assert.equal(plateau.photo(), photo);
+  consignesDe(plateau).forEach(([, detail]) => assert.match(detail.message, /essai\.mauvais_resultat : l'action rend un objet/u));
+});
+
+/* ---------- avant, la file, la revalidation ---------- */
+
+test('avant : son résultat s\'ajoute aux données ; l\'empreinte du jeton reste celle de la demande', async () => {
+  const vus = [];
+  const plateau = await pageDEssai('P@societe', {
+    'essai.avec_un_service': {
+      espace: 'societe',
+      jeton: 'societe',
+      avant: async (donnees, session) => {
+        vus.push(['avant', donnees.ville, session.user_id]);
+        return { ville: donnees.ville.toUpperCase(), reference: `R-${donnees.ville}` };
+      },
+      action: (tx, donnees, session) => {
+        vus.push(['action', donnees.ville, donnees.reference]);
+        tx.modifier('etablissements', donnees.etablissement_id, { ville: donnees.ville });
+        return { type: 'etablissements', id: donnees.etablissement_id, societe: session.societe_id };
+      },
+    },
+    'essai.service_sans_reponse': {
+      espace: 'societe',
+      avant: async () => null,
+      action: (tx, donnees) => ({ type: 'etablissements', id: donnees.etablissement_id, cles: Object.keys(donnees).sort() }),
+    },
+  });
+  const donnees = { etablissement_id: plateau.ids.A1, ville: 'Lyon' };
+  const reponse = await plateau.appeler('essai.avec_un_service', donnees, { jeton: uuidFictif(21) });
+  assert.equal(reponse.ok, true);
+  assert.equal(reponse.rejoue, false);
+  assert.deepEqual(vus, [['avant', 'Lyon', plateau.ids.pA], ['action', 'LYON', 'R-Lyon']]);
+  assert.equal(plateau.moteur().un('etablissements', plateau.ids.A1).ville, 'LYON');
+  const [trace] = simple(plateau.moteur().lire('actions_traitees_de_la_societe', (ligne) => ligne.jeton === uuidFictif(21)));
+  const attendue = crypto.createHash('sha256').update(plateau.page.Empreinte.json({ geste: 'essai.avec_un_service', donnees })).digest('hex');
+  assert.equal(trace.empreinte_demande, attendue);
+  assert.deepEqual([trace.action, trace.user_id, trace.resultat_type, trace.resultat_id], ['essai.avec_un_service', plateau.ids.pA, 'etablissements', plateau.ids.A1]);
+  const rejeu = await plateau.appeler('essai.avec_un_service', donnees, { jeton: uuidFictif(21) });
+  assert.equal(rejeu.rejoue, true);
+  assert.deepEqual(rejeu.resultat, { type: 'etablissements', id: plateau.ids.A1 });
+  assert.equal(vus.length, 3, 'avant tourne au rejeu (le service est appelé avant la transaction), l\'action non');
+  assert.deepEqual((await plateau.appeler('essai.service_sans_reponse', { etablissement_id: plateau.ids.A1 })).resultat.cles, ['etablissement_id']);
+});
+
+test('avant refuse : rien d\'écrit, le jeton reste libre ; une panne du service rend refus.base.structure', async () => {
+  let reponseDuService = 'refus';
+  const plateau = await ouvrirUnePage({ session: 'P@societe' });
+  const { RefusMetier } = plateau.page;
+  plateau.page.GESTES.declarer('essai.service_qui_refuse', {
+    espace: 'societe',
+    jeton: 'societe',
+    avant: async () => {
+      if (reponseDuService === 'refus') {
+        throw new RefusMetier({ cle_message: 'refus.comptes.ni_soi_ni_le_proprietaire' });
+      }
+      if (reponseDuService === 'panne') {
+        throw new Error('service injoignable');
+      }
+      return { ville: 'Lyon' };
+    },
+    action: (tx, donnees) => {
+      tx.modifier('etablissements', donnees.etablissement_id, { ville: donnees.ville });
+      return { type: 'etablissements', id: donnees.etablissement_id };
+    },
+  });
+  const photo = plateau.photo();
+  const donnees = { etablissement_id: plateau.ids.A1 };
+  assert.equal(refusDe(await plateau.appeler('essai.service_qui_refuse', donnees, { jeton: uuidFictif(22) })).cle_message, 'refus.comptes.ni_soi_ni_le_proprietaire');
+  reponseDuService = 'panne';
+  assert.deepEqual(refusDe(await plateau.appeler('essai.service_qui_refuse', donnees, { jeton: uuidFictif(22) })), STRUCTURE);
+  assert.equal(plateau.photo(), photo);
+  reponseDuService = 'reponse';
+  const reponse = await plateau.appeler('essai.service_qui_refuse', donnees, { jeton: uuidFictif(22) });
+  assert.equal(reponse.ok, true);
+  assert.equal(reponse.rejoue, false);
+});
+
+test('la file : un appel ne commence qu\'après la fin du précédent, même quand avant attend', async () => {
+  const ordre = [];
+  let liberer = null;
+  const attente = new Promise((resoudre) => {
+    liberer = resoudre;
+  });
+  const plateau = await pageDEssai('P@societe', {
+    'essai.lent': {
+      espace: 'societe',
+      avant: async () => {
+        ordre.push('lent:avant');
+        await attente;
+        ordre.push('lent:libere');
+        return null;
+      },
+      action: () => {
+        ordre.push('lent:action');
+        return { type: 'societes', id: 1 };
+      },
+    },
+    'essai.rapide': {
+      espace: 'societe',
+      avant: async () => {
+        ordre.push('rapide:avant');
+        return null;
+      },
+      action: () => {
+        ordre.push('rapide:action');
+        return { type: 'societes', id: 2 };
+      },
+    },
+    'essai.tombe': {
+      espace: 'societe',
+      action: () => {
+        ordre.push('tombe:action');
+        throw new Error('panne');
+      },
+    },
+  });
+  const lent = plateau.appeler('essai.lent');
+  const tombe = plateau.appeler('essai.tombe');
+  const rapide = plateau.appeler('essai.rapide');
+  for (let tour = 0; tour < 20; tour += 1) {
+    await new Promise((resoudre) => {
+      setImmediate(resoudre);
+    });
+  }
+  assert.deepEqual(ordre, ['lent:avant'], 'les suivants attendent');
+  assert.equal(plateau.appels().length, 1, 'un appel ne s\'inscrit au compteur qu\'à son tour');
+  liberer();
+  const reponses = await Promise.all([lent, tombe, rapide]);
+  assert.deepEqual(reponses.map((reponse) => reponse.ok), [true, false, true]);
+  assert.deepEqual(ordre, ['lent:avant', 'lent:libere', 'lent:action', 'tombe:action', 'rapide:avant', 'rapide:action']);
+  assert.deepEqual(plateau.appels().map((appel) => appel.geste), ['essai.lent', 'essai.tombe', 'essai.rapide']);
+});
+
+test('la session se relit dans la transaction : un compte suspendu entre le contrôle et l\'écriture est introuvable', async () => {
+  let action = 0;
+  const plateau = await pageDEssai('V@A1', {
+    'essai.suspendu_entre_temps': {
+      espace: 'etablissement',
+      jeton: 'etablissement',
+      avant: async (donnees, session) => {
+        plateau.moteur().transaction((tx) => tx.modifier('users', session.user_id, { statut: 'suspendu' }));
+        return null;
+      },
+      action: () => {
+        action += 1;
+        return { type: 'users', id: 1 };
+      },
+    },
+  });
+  const refus = refusDe(await plateau.appeler('essai.suspendu_entre_temps', {}, { jeton: uuidFictif(23) }));
+  assert.equal(refus.cle_message, 'page.introuvable');
+  assert.equal(action, 0);
+  assert.equal(plateau.moteur().lire('actions_traitees', (ligne) => ligne.jeton === uuidFictif(23)).length, 0);
+});
+
+test('l\'autorisation se relit dans la transaction : une case décochée entre le contrôle et l\'écriture refuse', async () => {
+  let action = 0;
+  const plateau = await pageDEssai('V@A1', {
+    'essai.case_decochee_entre_temps': {
+      espace: 'etablissement',
+      autorisation: 'produit.view',
+      avant: async () => {
+        const affectation = plateau.moteur().lire('affectations', (ligne) => ligne.user_id === plateau.ids.vendA1)[0];
+        plateau.moteur().transaction((tx) => tx.supprimer('autorisations_affectations', { affectation_id: affectation.id, autorisation: 'produit.view' }));
+        return null;
+      },
+      action: () => {
+        action += 1;
+        return { type: 'users', id: 1 };
+      },
+    },
+  });
+  assert.deepEqual(refusDe(await plateau.appeler('essai.case_decochee_entre_temps')), {
+    cle_message: 'refus.autorisation', parametres: { autorisation: 'Produits : voir' }, regle: null,
+  });
+  assert.equal(action, 0);
+});
+
+/* ---------- Le résultat ---------- */
+
+test('la réponse : ok, résultat sans session, rejoue, confirmation calculée sur le résultat publié', async () => {
+  const recus = [];
+  const plateau = await pageDEssai('P@societe', {
+    'essai.avec_confirmation': {
+      espace: 'societe',
+      action: (tx, donnees, session) => ({ type: 'societes', id: session.societe_id, session: 'jamais publiée', nom: donnees.nom }),
+      confirmation: (resultat, donnees) => {
+        recus.push([Object.keys(resultat).sort(), donnees.nom]);
+        return { cle_message: 'confirmation.deconnexion', parametres: {} };
+      },
+    },
+    'essai.sans_confirmation': { espace: 'societe', action: () => ({ type: 'societes', id: 3 }) },
+  });
+  const reponse = await plateau.appeler('essai.avec_confirmation', { nom: 'Ada' });
+  assert.deepEqual(reponse, {
+    ok: true, resultat: { type: 'societes', id: plateau.ids.A, nom: 'Ada' }, rejoue: false, confirmation: { cle_message: 'confirmation.deconnexion', parametres: {} },
+  });
+  assert.deepEqual(recus, [[['id', 'nom', 'type'], 'Ada']]);
+  assert.deepEqual(await plateau.appeler('essai.sans_confirmation'), { ok: true, resultat: { type: 'societes', id: 3 }, rejoue: false, confirmation: null });
+  assert.equal(plateau.stockage.getItem('piliqi-session') !== null, true, 'un geste qui ne change pas la session ne la touche pas');
+});
+
+test('les outils de l\'action : lectures dans la portée, le compte connecté, l\'empreinte et le jeton', async () => {
+  const plateau = await pageDEssai('V@A1', {
+    'essai.outils': {
+      espace: 'etablissement',
+      jeton: 'etablissement',
+      action: (tx, donnees, session, outils) => ({
+        type: 'users',
+        id: outils.moi.id,
+        etablissements: outils.lire.ici('etablissements').map((ligne) => ligne.code),
+        empreinte: outils.empreinte,
+        jeton: outils.jeton,
+      }),
+    },
+  });
+  const reponse = await plateau.appeler('essai.outils', { a: 1 }, { jeton: uuidFictif(24) });
+  assert.equal(reponse.resultat.id, plateau.ids.vendA1);
+  assert.deepEqual(reponse.resultat.etablissements, ['A1']);
+  assert.equal(reponse.resultat.empreinte, plateau.page.Empreinte.sha256(plateau.page.Empreinte.json({ geste: 'essai.outils', donnees: { a: 1 } })));
+  assert.equal(reponse.resultat.jeton, uuidFictif(24));
+});
+
+/* ---------- Les branchements ---------- */
+
+test('les branchements : porte, annonce et console se contrôlent ; mode dit la porte', async () => {
+  const plateau = await pageDEssai('P@societe', {
+    'essai.ecrire': {
+      espace: 'societe',
+      action: (tx, donnees) => {
+        tx.modifier('etablissements', donnees.etablissement_id, { ville: donnees.ville });
+        return { type: 'etablissements', id: donnees.etablissement_id };
+      },
+    },
+  });
+  const serveurInterne = plateau.page.__base.serveur;
+  assert.equal(serveurInterne.mode(), 'memoire');
+  [null, {}, { ecrire: () => null }, { rattraper: () => null }, 'porte'].forEach((porte) => {
+    assert.throws(() => serveurInterne.brancherPorte(porte), (erreur) => erreur.detail.motif === 'serveur');
+  });
+  ['annonce', 3, {}].forEach((annonce) => {
+    assert.throws(() => serveurInterne.brancherAnnonce(annonce), (erreur) => erreur.detail.motif === 'serveur');
+  });
+  [null, 'console', {}].forEach((console) => {
+    assert.throws(() => serveurInterne.brancherConsole(console), (erreur) => erreur.detail.motif === 'serveur');
+  });
+  const annonces = [];
+  serveurInterne.brancherAnnonce((n) => annonces.push(n));
+  assert.equal((await plateau.appeler('essai.ecrire', { etablissement_id: plateau.ids.A1, ville: 'Lyon' })).ok, true);
+  assert.deepEqual(annonces, [], 'en mémoire seule, aucun numéro à annoncer');
+
+  let prochain = 7;
+  serveurInterne.brancherPorte({
+    mode: 'essai',
+    ecrire(preparer) {
+      const preparee = preparer(plateau.moteur());
+      preparee.valider();
+      prochain += 1;
+      return Promise.resolve({ resultat: preparee.resultat, changements: preparee.changements, n: prochain });
+    },
+    rattraper: () => Promise.resolve(41),
+  });
+  assert.equal(serveurInterne.mode(), 'essai');
+  assert.equal((await plateau.appeler('essai.ecrire', { etablissement_id: plateau.ids.A1, ville: 'Nice' })).ok, true);
+  assert.deepEqual(annonces, [8]);
+  assert.equal(await serveurInterne.rattraper(), 41);
+
+  serveurInterne.brancherPorte({
+    mode: 'essai',
+    ecrire(preparer) {
+      const preparee = preparer(plateau.moteur());
+      preparee.jeter();
+      return Promise.reject(new Error('disque plein'));
+    },
+    rattraper: () => Promise.reject(new Error('disque illisible')),
+  });
+  const photo = plateau.photo();
+  const consignes = [];
+  serveurInterne.brancherConsole((texte, detail) => consignes.push([texte, simple(detail)]));
+  assert.deepEqual(refusDe(await plateau.appeler('essai.ecrire', { etablissement_id: plateau.ids.A1, ville: 'Brest' })), STRUCTURE);
+  assert.equal(plateau.photo(), photo);
+  assert.deepEqual(annonces, [8]);
+  assert.equal(await serveurInterne.rattraper(), null);
+  assert.deepEqual(consignes, [
+    [TEXTE_DE_LA_CONSOLE, { message: 'disque plein' }],
+    ['PILIQI (démonstration) : rattrapage impossible', { message: 'disque illisible' }],
+  ]);
+  assert.deepEqual(plateau.consignes, [], 'la console branchée remplace celle de la page');
+
+  serveurInterne.porteEnMemoire();
+  serveurInterne.brancherAnnonce(null);
+  assert.equal(serveurInterne.mode(), 'memoire');
+  assert.equal((await plateau.appeler('essai.ecrire', { etablissement_id: plateau.ids.A1, ville: 'Brest' })).ok, true);
+  assert.equal(plateau.moteur().un('etablissements', plateau.ids.A1).ville, 'Brest');
+});
+
+test('sur IndexedDB, la porte est celle de la persistance et chaque écriture s\'annonce par son numéro', async () => {
+  const disque = fauxIndexedDB();
+  const plateau = await ouvrirUnePage({ session: 'P@societe', indexedDB: disque.indexedDB, IDBKeyRange: disque.IDBKeyRange });
+  const serveurInterne = plateau.page.__base.serveur;
+  assert.equal(serveurInterne.mode(), 'indexeddb');
+  const annonces = [];
+  serveurInterne.brancherAnnonce((n) => annonces.push(n));
+  assert.equal((await plateau.appeler('compte.suspendre', { user_id: plateau.ids.obsA1 })).ok, true);
+  assert.equal((await plateau.appeler('compte.suspendre', { user_id: plateau.ids.obsA1 })).ok, false);
+  assert.equal((await plateau.appeler('compte.reactiver', { user_id: plateau.ids.obsA1 })).ok, true);
+  assert.deepEqual(annonces, [1, 2], 'un geste refusé n\'écrit rien et ne s\'annonce pas');
+  assert.equal(plateau.page.Persistance.numero(), 2);
+});
+
+/* ---------- Déterminisme ---------- */
+
+/** La même suite de gestes, de plusieurs comptes, avec jetons, notifications, journal d'audit et mots de passe. */
+async function jouerLaSuite(plateau) {
+  const reponses = [];
+  const jouer = async (session, geste, donnees, options = {}) => {
+    plateau.connecter(session);
+    reponses.push(await plateau.appeler(geste, donnees, options));
+  };
+  const { ids } = plateau;
+  await jouer('public', 'connexion.demonstration', { user_id: ids.vendA2 });
+  await jouer('P@societe', 'compte.creer', { role: 'vendeur', etablissement_id: ids.A1, nom: 'Nina Nouvelle' }, { jeton: uuidFictif(30) });
+  await jouer('P@societe', 'administrateur.creer', { nom: 'Ada Admin', tous: true }, { jeton: uuidFictif(31) });
+  await jouer('R@A1', 'compte.suspendre', { user_id: ids.obsA1 });
+  await jouer('P@societe', 'compte.redonner_acces', { user_id: ids.vendA1, present: false });
+  await jouer('AT@societe', 'compte.nommer_responsable', { user_id: ids.vendA1 });
+  await jouer('P@societe', 'etablissement.modifier', { etablissement_id: ids.A1, ville: 'Lyon' });
+  await jouer('V@A1', 'compte.suspendre', { user_id: ids.obsA1 });
+  return reponses;
+}
+
+test('deux pages qui jouent la même suite écrivent les mêmes lignes et rendent les mêmes réponses', async () => {
+  const premiere = await ouvrirUnePage();
+  const seconde = await ouvrirUnePage();
+  const reponsesDeLaPremiere = await jouerLaSuite(premiere);
+  const reponsesDeLaSeconde = await jouerLaSuite(seconde);
+  assert.deepEqual(reponsesDeLaPremiere, reponsesDeLaSeconde);
+  assert.ok(reponsesDeLaPremiere.filter((reponse) => reponse.ok).length >= 6, JSON.stringify(reponsesDeLaPremiere));
+  assert.equal(premiere.photo(), seconde.photo());
+  assert.deepEqual(simple(premiere.moteur().compteurs()), simple(seconde.moteur().compteurs()));
+  assert.ok(premiere.moteur().lire('notifications').length > 0);
+});
+
+test('l\'heure de la page est celle de son horloge, jamais l\'heure réelle', async () => {
+  const plateau = await ouvrirUnePage();
+  plateau.horloge.instant = '2028-02-29T23:59:59.000Z';
+  assert.equal((await plateau.appeler('connexion.demonstration', { user_id: plateau.ids.vendA1 })).ok, true);
+  assert.equal(plateau.moteur().un('users', plateau.ids.vendA1).derniere_connexion_le, '2028-02-29T23:59:59.000Z');
+  assert.equal(plateau.page.Session.courante().connecte_le, '2028-02-29T23:59:59.000Z');
+  assert.notEqual(INSTANT_DU_MONDE, plateau.horloge.instant);
+});
+
+test('dans la page, Math.random, Date.now et new Date() lèvent ; new Date(instant) reste permis', async () => {
+  const plateau = await ouvrirUnePage();
+  const { globalThis: page } = plateau.page;
+  assert.throws(() => page.Math.random(), /Math\.random/u);
+  assert.throws(() => page.Date.now(), /Date\.now/u);
+  assert.throws(() => new page.Date(), /new Date\(\)/u);
+  assert.equal(new page.Date('2027-12-03T08:12:00.000Z').toISOString(), '2027-12-03T08:12:00.000Z');
+  assert.equal(typeof page.crypto, 'undefined');
+  assert.equal(typeof page.setTimeout, 'undefined');
+});
+
+test('aucun fichier de la base ne lit le hasard ni l\'heure réelle', () => {
+  const interdits = [/Math\.random\s*\(/u, /Date\.now\s*\(/u, /new Date\(\s*\)/u, /performance\.now/u, /crypto\.getRandomValues/u, /crypto\.randomUUID/u];
+  FICHIERS_DE_LA_PAGE.forEach((fichier) => {
+    const texte = fs.readFileSync(path.join(DOSSIER_DE_LA_BASE, fichier), 'utf8');
+    interdits.forEach((motif) => assert.ok(!motif.test(texte), `${fichier} : ${motif}`));
+  });
+});

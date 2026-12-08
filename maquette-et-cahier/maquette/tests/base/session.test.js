@@ -1,0 +1,221 @@
+/* La session et sa portée (plan, 1.6 et 1.11 ; étape 1c) : elle se relit depuis les tables à chaque appel ; une
+   session qui ne tient plus (compte suspendu, retiré, accès redonné depuis, établissement qu'il n'ouvre pas, espace
+   qui n'est pas le sien, champ forgé) vaut « public » et s'efface ; seuls connexion.demonstration, espace.ouvrir et
+   deconnexion l'écrivent, par la plume que le serveur a prise. */
+'use strict';
+
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const { ouvrirUnePage, simple, INSTANT_DU_MONDE } = require('./plateau.js');
+const { chargerLaPage } = require('./charger.js');
+
+const PUBLIQUE = Object.freeze({
+  user_id: null, espace: 'public', societe_id: null, etablissement_id: null, dossier_id: null, deux_facteurs_le: null, connecte_le: null,
+});
+
+/** Écrit une session brute dans le stockage de l'onglet. */
+function ecrire(plateau, brute) {
+  plateau.stockage.setItem('piliqi-session', typeof brute === 'string' ? brute : JSON.stringify(brute));
+}
+
+function sessionDe(plateau, nom, espace, etablissement) {
+  return {
+    user_id: plateau.ids[nom], espace, societe_id: plateau.moteur().un('users', plateau.ids[nom]).societe_id,
+    etablissement_id: etablissement === null ? null : plateau.ids[etablissement], dossier_id: null,
+    deux_facteurs_le: INSTANT_DU_MONDE, connecte_le: INSTANT_DU_MONDE, acces_redonne_le: null,
+  };
+}
+
+test('sans session : public, et rien dans la portée', async () => {
+  const plateau = await ouvrirUnePage();
+  assert.deepEqual(simple(plateau.page.Session.courante()), PUBLIQUE);
+  assert.deepEqual(simple(plateau.page.Session.portee()), {
+    espace: 'public', user_id: null, role_societe: null, societe_id: null, type_societe: null, etablissement_id: null, dossier_id: null,
+  });
+});
+
+test('une session qui tient : la portée se lit dans les tables', async () => {
+  const plateau = await ouvrirUnePage({ session: 'R@A1' });
+  assert.deepEqual(simple(plateau.page.Session.courante()), {
+    user_id: plateau.ids.respA1, espace: 'etablissement', societe_id: plateau.ids.A, etablissement_id: plateau.ids.A1, dossier_id: null,
+    deux_facteurs_le: INSTANT_DU_MONDE, connecte_le: INSTANT_DU_MONDE,
+  });
+  assert.deepEqual(simple(plateau.page.Session.portee()), {
+    espace: 'etablissement', user_id: plateau.ids.respA1, role_societe: 'membre', societe_id: plateau.ids.A, type_societe: 'entreprise', etablissement_id: plateau.ids.A1, dossier_id: null,
+  });
+  const cabinet = await ouvrirUnePage({ session: 'MC@cabinet' });
+  assert.equal(cabinet.page.Session.portee().type_societe, 'cabinet');
+  assert.equal(cabinet.page.Session.portee().role_societe, 'membre_cabinet');
+});
+
+/** Les sessions brutes qui ne tiennent pas : [cas, préparation de la brute, écriture dans les tables]. */
+const QUI_NE_TIENNENT_PAS = [
+  ['compte absent', (p) => ({ ...sessionDe(p, 'vendA1', 'etablissement', 'A1'), user_id: 999999 })],
+  ['compte suspendu', (p) => sessionDe(p, 'vendA1', 'etablissement', 'A1'), (tx, ids) => tx.modifier('users', ids.vendA1, { statut: 'suspendu' })],
+  ['compte retiré', (p) => sessionDe(p, 'vendA1', 'etablissement', 'A1'), (tx, ids) => tx.modifier('users', ids.vendA1, { statut: 'retire' })],
+  ['accès redonné depuis la connexion', (p) => sessionDe(p, 'vendA1', 'etablissement', 'A1'), (tx, ids) => tx.modifier('users', ids.vendA1, { acces_redonne_le: '2027-12-03T09:00:00.000Z' })],
+  ['établissement qu\'il n\'ouvre pas', (p) => sessionDe(p, 'vendA1', 'etablissement', 'A2')],
+  ['établissement d\'une autre société', (p) => sessionDe(p, 'pA', 'etablissement', 'B1')],
+  ['établissement absent', (p) => ({ ...sessionDe(p, 'pA', 'etablissement', 'A1'), etablissement_id: 999999 })],
+  ['espace de la société pour un compte de membre', (p) => sessionDe(p, 'vendA1', 'societe', null)],
+  ['panneau d\'un établissement pour l\'expert-comptable', (p) => sessionDe(p, 'ecA', 'etablissement', 'A1')],
+  ['espace du cabinet pour une entreprise', (p) => sessionDe(p, 'pA', 'cabinet', null)],
+  ['espace de la société pour un cabinet', (p) => sessionDe(p, 'pC', 'societe', null)],
+  ['société forgée', (p) => ({ ...sessionDe(p, 'pA', 'societe', null), societe_id: p.ids.B })],
+  ['établissement dans l\'espace de la société', (p) => ({ ...sessionDe(p, 'pA', 'societe', null), etablissement_id: p.ids.A1 })],
+  ['espace public écrit', (p) => ({ ...sessionDe(p, 'pA', 'societe', null), espace: 'public' })],
+  ['champ en trop', (p) => ({ ...sessionDe(p, 'pA', 'societe', null), role_societe: 'proprietaire' })],
+  ['champ manquant', (p) => {
+    const brute = sessionDe(p, 'pA', 'societe', null);
+    delete brute.acces_redonne_le;
+    return brute;
+  }],
+  ['identifiant en texte', (p) => ({ ...sessionDe(p, 'pA', 'societe', null), user_id: String(p.ids.pA) })],
+  ['instant mal écrit', (p) => ({ ...sessionDe(p, 'pA', 'societe', null), connecte_le: '2027-12-03 08:12' })],
+  ['dossier forgé', (p) => ({ ...sessionDe(p, 'pA', 'societe', null), dossier_id: 1 })],
+];
+
+QUI_NE_TIENNENT_PAS.forEach(([cas, brute, changement]) => {
+  test(`une session qui ne tient plus vaut « public » et s'efface : ${cas}`, async () => {
+    const plateau = await ouvrirUnePage();
+    if (changement !== undefined) {
+      plateau.moteur().transaction((tx) => changement(tx, plateau.ids));
+    }
+    ecrire(plateau, brute(plateau));
+    assert.deepEqual(simple(plateau.page.Session.courante()), PUBLIQUE);
+    assert.equal(plateau.stockage.getItem('piliqi-session'), null);
+    assert.equal(plateau.page.Lire.ici('societes').length, 0);
+    const reponse = await plateau.appeler('compte.suspendre', { user_id: plateau.ids.obsA1 });
+    assert.equal(reponse.refus.cle_message, 'page.introuvable');
+  });
+});
+
+test('un texte illisible dans le stockage vaut « public »', async () => {
+  const plateau = await ouvrirUnePage();
+  ecrire(plateau, '{pas du json');
+  assert.deepEqual(simple(plateau.page.Session.courante()), PUBLIQUE);
+});
+
+test('un stockage qui lève vaut « public », sans erreur', async () => {
+  const stockage = {
+    getItem: () => {
+      throw new Error('stockage bloqué');
+    },
+    setItem: () => {
+      throw new Error('stockage bloqué');
+    },
+    removeItem: () => {
+      throw new Error('stockage bloqué');
+    },
+  };
+  const plateau = await ouvrirUnePage({ stockage });
+  assert.deepEqual(simple(plateau.page.Session.courante()), PUBLIQUE);
+  const reponse = await plateau.appeler('compte.suspendre', { user_id: plateau.ids.obsA1 });
+  assert.equal(reponse.refus.cle_message, 'page.introuvable');
+});
+
+test('avant l\'ouverture de la base, toute session vaut « public »', () => {
+  const page = chargerLaPage();
+  const valeurs = new Map([['piliqi-session', JSON.stringify({ user_id: 1001 })]]);
+  page.Session.brancherStockage({ getItem: (cle) => valeurs.get(cle) || null, setItem: () => {}, removeItem: () => {} });
+  assert.deepEqual(simple(page.Session.courante()), PUBLIQUE);
+});
+
+test('le stockage se branche une seule fois ; la plume est déjà prise par le serveur', () => {
+  const page = chargerLaPage();
+  assert.throws(() => page.Session.brancherStockage({}), (erreur) => erreur.detail.motif === 'session');
+  assert.throws(() => page.Session.brancherStockage(null), (erreur) => erreur.detail.motif === 'session');
+  const stockage = { getItem: () => null, setItem: () => {}, removeItem: () => {} };
+  page.Session.brancherStockage(stockage);
+  assert.throws(() => page.Session.brancherStockage(stockage), (erreur) => erreur.detail.motif === 'session');
+  assert.throws(() => page.Session.prendreLaPlume(), (erreur) => erreur.detail.motif === 'session');
+});
+
+/* ---------- Les gestes qui écrivent la session ---------- */
+
+test('connexion.demonstration : chaque compte arrive dans son espace', async () => {
+  const arrivees = [
+    ['pA', 'societe', null], ['adminTousA', 'societe', null], ['ecA', 'societe', null], ['vendA1', 'etablissement', 'A1'],
+    ['vendA2', 'etablissement', 'A2'], ['pC', 'cabinet', null], ['mcC', 'cabinet', null], ['vendB1', 'etablissement', 'B1'],
+  ];
+  for (const [nom, espace, etablissement] of arrivees) {
+    const plateau = await ouvrirUnePage({ session: nom === 'vendB1' ? 'P@societe' : null });
+    const reponse = await plateau.appeler('connexion.demonstration', { user_id: plateau.ids[nom] });
+    assert.equal(reponse.ok, true, nom);
+    assert.equal(reponse.resultat.session, undefined, 'la session ne sort pas du serveur');
+    const session = simple(plateau.page.Session.courante());
+    assert.deepEqual([session.user_id, session.espace, session.etablissement_id], [plateau.ids[nom], espace, etablissement === null ? null : plateau.ids[etablissement]], nom);
+    assert.equal(session.deux_facteurs_le, plateau.horloge.instant);
+    const compte = plateau.moteur().un('users', plateau.ids[nom]);
+    assert.equal(compte.derniere_connexion_le, plateau.horloge.instant);
+    const entrees = simple(plateau.moteur().lire('journal_audit', (ligne) => ligne.cible_id === plateau.ids[nom] && ligne.action === 'connexion_depuis_le_bandeau'));
+    assert.equal(entrees.length, 1, nom);
+    assert.equal(entrees[0].categorie, 'acces');
+    assert.equal(entrees[0].etablissement_id, null);
+    assert.deepEqual(plateau.consignes, []);
+  }
+});
+
+test('connexion.demonstration : chaque inscription au journal d\'audit suit la précédente de sa chaîne', async () => {
+  const plateau = await ouvrirUnePage();
+  const chaineDeA = () => simple(plateau.moteur().lire('journal_audit', (ligne) => ligne.societe_id === plateau.ids.A && ligne.etablissement_id === null && ligne.categorie === 'acces'))
+    .sort((a, b) => a.sequence - b.sequence);
+  const avant = chaineDeA();
+  await plateau.appeler('connexion.demonstration', { user_id: plateau.ids.vendA1 });
+  await plateau.appeler('connexion.demonstration', { user_id: plateau.ids.pA });
+  const apres = chaineDeA();
+  assert.ok(apres.length >= avant.length + 2);
+  assert.deepEqual(apres.map((ligne) => ligne.sequence), apres.map((_, rang) => rang + 1));
+  apres.slice(avant.length).forEach((entree) => {
+    const precedente = apres[entree.sequence - 2];
+    const contenu = { ...entree };
+    delete contenu.id;
+    delete contenu.empreinte;
+    assert.equal(entree.empreinte, plateau.page.Empreinte.hmac('piliqi-demonstration', `${precedente.empreinte}\n${plateau.page.Empreinte.json(contenu)}`));
+  });
+  const tete = simple(plateau.moteur().lire('tetes_journal_audit', (ligne) => ligne.societe_id === plateau.ids.A && ligne.etablissement_id === null && ligne.categorie === 'acces'));
+  assert.equal(tete.length, 1);
+  assert.equal(tete[0].sequence, apres[apres.length - 1].sequence);
+  assert.equal(tete[0].empreinte, apres[apres.length - 1].empreinte);
+});
+
+test('espace.ouvrir : le panneau d\'un établissement ouvert, l\'espace de la société, jamais un autre', async () => {
+  const plateau = await ouvrirUnePage({ session: 'P@societe' });
+  const vers = await plateau.appeler('espace.ouvrir', { espace: 'etablissement', etablissement_id: plateau.ids.A2 });
+  assert.equal(vers.ok, true);
+  assert.deepEqual([plateau.page.Session.courante().espace, plateau.page.Session.courante().etablissement_id], ['etablissement', plateau.ids.A2]);
+  assert.equal(plateau.page.Session.courante().connecte_le, INSTANT_DU_MONDE, 'l\'instant de la connexion se garde');
+  assert.equal((await plateau.appeler('espace.ouvrir', { espace: 'societe' })).ok, true);
+  assert.equal(plateau.page.Session.courante().espace, 'societe');
+  assert.equal((await plateau.appeler('espace.ouvrir', { espace: 'cabinet' })).refus.cle_message, 'page.pas_ouverte');
+  assert.equal((await plateau.appeler('espace.ouvrir', { espace: 'etablissement', etablissement_id: plateau.ids.B1 })).refus.cle_message, 'page.introuvable');
+  assert.equal((await plateau.appeler('espace.ouvrir', { espace: 'inconnu' })).refus.cle_message, 'refus.base.structure');
+  assert.equal(plateau.consignes.length, 1);
+  assert.equal(plateau.page.Session.courante().espace, 'societe');
+
+  const vendeur = await ouvrirUnePage({ session: 'V@A1' });
+  assert.equal((await vendeur.appeler('espace.ouvrir', { espace: 'societe' })).refus.cle_message, 'page.pas_ouverte');
+  assert.equal((await vendeur.appeler('espace.ouvrir', { espace: 'etablissement', etablissement_id: vendeur.ids.A2 })).refus.cle_message, 'page.introuvable');
+  const cabinet = await ouvrirUnePage({ session: 'MC@cabinet' });
+  assert.equal((await cabinet.appeler('espace.ouvrir', { espace: 'etablissement', etablissement_id: cabinet.ids.C1 })).ok, true);
+  assert.equal((await cabinet.appeler('espace.ouvrir', { espace: 'cabinet' })).ok, true);
+  assert.equal((await cabinet.appeler('espace.ouvrir', { espace: 'societe' })).refus.cle_message, 'page.pas_ouverte');
+});
+
+test('deconnexion : la session s\'efface', async () => {
+  const plateau = await ouvrirUnePage({ session: 'V@A1' });
+  const reponse = await plateau.appeler('deconnexion');
+  assert.equal(reponse.ok, true);
+  assert.equal(reponse.confirmation.cle_message, 'confirmation.deconnexion');
+  assert.equal(plateau.stockage.getItem('piliqi-session'), null);
+  assert.deepEqual(simple(plateau.page.Session.courante()), PUBLIQUE);
+  assert.equal((await plateau.appeler('deconnexion')).refus.cle_message, 'page.introuvable');
+});
+
+test('deux onglets ont chacun leur session', async () => {
+  const premier = await ouvrirUnePage({ session: 'P@societe' });
+  const second = await ouvrirUnePage({ session: 'V@A1' });
+  await premier.appeler('espace.ouvrir', { espace: 'etablissement', etablissement_id: premier.ids.A2 });
+  assert.equal(second.page.Session.courante().user_id, second.ids.vendA1);
+  assert.equal(second.page.Session.courante().etablissement_id, second.ids.A1);
+});

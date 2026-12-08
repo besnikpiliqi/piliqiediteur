@@ -1,0 +1,237 @@
+{
+  "lecture": "Matrice des gestes (plan, 1.17), écrite depuis .claude/rules/ (comptes-et-equipe.md, societe-et-etablissements.md, cabinets.md, demonstration.md), jamais depuis le code. Pour chaque geste du catalogue et chaque type de compte de tests/base/plateau.js : « permis », ou la clé du refus ; « refus.autorisation:<clé> » nomme l'autorisation dont le libellé est attendu. « defaut » vaut pour les types de compte absents de « comptes ». Règles communes : sans session, tout geste d'un espace connecté est introuvable ; un espace que le geste n'a pas donne page.pas_ouverte ; une cible hors de la portée de la session (autre société, autre établissement vu du panneau, compte ou établissement que le compte ne voit pas) est introuvable, avant toute autorisation qui la vise. Les données de chaque geste sont dans gestes.test.js (DONNEES).",
+  "gestes": {
+    "connexion.demonstration": {
+      "regle": "demonstration.md : « Qui regarde » connecte n'importe quel compte de la démonstration, depuis n'importe quel écran, comme la connexion de PILIQI.",
+      "defaut": "permis",
+      "comptes": {}
+    },
+    "espace.ouvrir": {
+      "regle": "comptes-et-equipe.md, isolation : le propriétaire ouvre tous les établissements de sa société, un administrateur ceux de sa portée, un compte de membre le sien ; l'expert-comptable de la société et les comptes d'un cabinet n'ouvrent jamais un établissement de la société.",
+      "defaut": "page.introuvable",
+      "comptes": {
+        "P@societe": "permis", "P@A1": "permis", "P@A2": "permis",
+        "AT@societe": "permis", "AT@A1": "permis", "AT@A2": "permis",
+        "AS@societe": "permis", "AS@A1": "permis",
+        "R@A1": "permis", "V@A1": "permis", "O@A1": "permis"
+      }
+    },
+    "deconnexion": {
+      "regle": "Tout compte connecté se déconnecte ; sans session, il n'y a rien à fermer.",
+      "defaut": "permis",
+      "comptes": { "public": "page.introuvable" }
+    },
+    "compte.creer": {
+      "regle": "comptes-et-equipe.md, « Vendeurs et observateurs » : seuls le propriétaire et un responsable de l'établissement les créent ; un administrateur ne crée ni ne gère jamais les vendeurs et les observateurs. Geste de l'espace de la société ou du panneau.",
+      "defaut": "page.introuvable",
+      "comptes": {
+        "P@societe": "permis", "P@A1": "permis",
+        "AT@societe": "refus.autorisation:equipe.vendeurs_observateurs", "AT@A1": "refus.autorisation:equipe.vendeurs_observateurs",
+        "AS@societe": "refus.autorisation:equipe.vendeurs_observateurs", "AS@A1": "refus.autorisation:equipe.vendeurs_observateurs",
+        "R@A1": "permis",
+        "V@A1": "refus.autorisation:equipe.vendeurs_observateurs", "O@A1": "refus.autorisation:equipe.vendeurs_observateurs",
+        "CP@cabinet": "page.pas_ouverte", "MC@cabinet": "page.pas_ouverte"
+      }
+    },
+    "compte.modifier": {
+      "regle": "comptes-et-equipe.md : un vendeur devient observateur par le propriétaire ou un responsable de son établissement ; personne ne modifie ses propres droits ; un administrateur ne gère pas les vendeurs et les observateurs.",
+      "defaut": "page.introuvable",
+      "comptes": {
+        "P@societe": "permis", "P@A1": "permis",
+        "AT@societe": "refus.autorisation:equipe.vendeurs_observateurs", "AT@A1": "refus.autorisation:equipe.vendeurs_observateurs",
+        "AS@societe": "refus.autorisation:equipe.vendeurs_observateurs", "AS@A1": "refus.autorisation:equipe.vendeurs_observateurs",
+        "R@A1": "permis",
+        "V@A1": "refus.comptes.ni_soi_ni_le_proprietaire",
+        "CP@cabinet": "page.pas_ouverte", "MC@cabinet": "page.pas_ouverte"
+      }
+    },
+    "compte.suspendre": {
+      "regle": "comptes-et-equipe.md : un responsable suspend les vendeurs et les observateurs de son établissement, le propriétaire tout compte ; un administrateur ne les gère pas ; personne ne se suspend lui-même.",
+      "defaut": "page.introuvable",
+      "comptes": {
+        "P@societe": "permis", "P@A1": "permis",
+        "AT@societe": "refus.autorisation:equipe.vendeurs_observateurs", "AT@A1": "refus.autorisation:equipe.vendeurs_observateurs",
+        "AS@societe": "refus.autorisation:equipe.vendeurs_observateurs", "AS@A1": "refus.autorisation:equipe.vendeurs_observateurs",
+        "R@A1": "permis",
+        "O@A1": "refus.comptes.ni_soi_ni_le_proprietaire"
+      }
+    },
+    "compte.reactiver": {
+      "regle": "comptes-et-equipe.md : le compte suspendu par son responsable se réactive par le propriétaire ou par un responsable de son établissement ; la session du compte suspendu ne tient plus.",
+      "defaut": "page.introuvable",
+      "comptes": {
+        "P@societe": "permis", "P@A1": "permis",
+        "AT@societe": "refus.autorisation:equipe.vendeurs_observateurs", "AT@A1": "refus.autorisation:equipe.vendeurs_observateurs",
+        "AS@societe": "refus.autorisation:equipe.vendeurs_observateurs", "AS@A1": "refus.autorisation:equipe.vendeurs_observateurs",
+        "R@A1": "permis"
+      }
+    },
+    "compte.retirer": {
+      "regle": "comptes-et-equipe.md : un responsable retire les vendeurs et les observateurs de son établissement, le propriétaire tout compte ; un administrateur ne retire qu'un responsable ; personne ne se retire lui-même.",
+      "defaut": "page.introuvable",
+      "comptes": {
+        "P@societe": "permis", "P@A1": "permis",
+        "AT@societe": "refus.autorisation:equipe.vendeurs_observateurs", "AT@A1": "refus.autorisation:equipe.vendeurs_observateurs",
+        "AS@societe": "refus.autorisation:equipe.vendeurs_observateurs", "AS@A1": "refus.autorisation:equipe.vendeurs_observateurs",
+        "R@A1": "permis",
+        "O@A1": "refus.comptes.ni_soi_ni_le_proprietaire"
+      }
+    },
+    "compte.reintegrer": {
+      "regle": "comptes-et-equipe.md : réintégrer suit les règles de la création du rôle (le propriétaire ou un responsable de l'établissement pour un observateur) ; la session du compte retiré ne tient plus.",
+      "defaut": "page.introuvable",
+      "comptes": {
+        "P@societe": "permis", "P@A1": "permis",
+        "AT@societe": "refus.autorisation:equipe.vendeurs_observateurs", "AT@A1": "refus.autorisation:equipe.vendeurs_observateurs",
+        "AS@societe": "refus.autorisation:equipe.vendeurs_observateurs", "AS@A1": "refus.autorisation:equipe.vendeurs_observateurs",
+        "R@A1": "permis"
+      }
+    },
+    "compte.redonner_acces": {
+      "regle": "comptes-et-equipe.md : le propriétaire redonne l'accès à tout compte, un responsable aux vendeurs et observateurs de son établissement, un administrateur seulement si le propriétaire l'y autorise (« redonner l'accès aux vendeurs et aux observateurs ») ; personne à lui-même.",
+      "defaut": "page.introuvable",
+      "comptes": {
+        "P@societe": "permis", "P@A1": "permis",
+        "AT@societe": "refus.autorisation:societe.acces.redonner", "AT@A1": "refus.autorisation:societe.acces.redonner",
+        "AS@societe": "refus.autorisation:societe.acces.redonner", "AS@A1": "refus.autorisation:societe.acces.redonner",
+        "R@A1": "permis",
+        "O@A1": "refus.comptes.ni_soi_ni_le_proprietaire"
+      }
+    },
+    "compte.nommer_responsable": {
+      "regle": "comptes-et-equipe.md : le propriétaire nomme les responsables, ou un administrateur autorisé (« nommer et retirer les responsables ») dans un établissement de sa portée ; un responsable ne nomme jamais un responsable ; personne ne change ses propres droits.",
+      "defaut": "page.introuvable",
+      "comptes": {
+        "P@societe": "permis", "P@A1": "permis",
+        "AT@societe": "refus.autorisation:societe.responsables.nommer", "AT@A1": "refus.autorisation:societe.responsables.nommer",
+        "AS@societe": "refus.autorisation:societe.responsables.nommer", "AS@A1": "refus.autorisation:societe.responsables.nommer",
+        "R@A1": "refus.autorisation:societe.responsables.nommer",
+        "V@A1": "refus.comptes.ni_soi_ni_le_proprietaire",
+        "CP@cabinet": "page.pas_ouverte", "MC@cabinet": "page.pas_ouverte"
+      }
+    },
+    "compte.annuler_nomination": {
+      "regle": "comptes-et-equipe.md : la nomination faite par un administrateur, le propriétaire l'annule en un clic ; l'administrateur annule sa propre nomination faite par erreur ; personne d'autre.",
+      "defaut": "page.introuvable",
+      "comptes": {
+        "P@societe": "permis", "P@A1": "permis",
+        "AT@societe": "permis", "AT@A1": "permis",
+        "AS@societe": "refus.autorisation:proprietaire", "AS@A1": "refus.autorisation:proprietaire",
+        "R@A1": "refus.autorisation:proprietaire",
+        "V@A1": "refus.comptes.ni_soi_ni_le_proprietaire",
+        "CP@cabinet": "page.pas_ouverte", "MC@cabinet": "page.pas_ouverte"
+      }
+    },
+    "compte.garder_nomination": {
+      "regle": "comptes-et-equipe.md : seul le propriétaire garde la nomination faite par un administrateur.",
+      "defaut": "page.introuvable",
+      "comptes": {
+        "P@societe": "permis", "P@A1": "permis",
+        "AT@societe": "refus.autorisation:proprietaire", "AT@A1": "refus.autorisation:proprietaire",
+        "AS@societe": "refus.autorisation:proprietaire", "AS@A1": "refus.autorisation:proprietaire",
+        "R@A1": "refus.autorisation:proprietaire",
+        "V@A1": "refus.comptes.ni_soi_ni_le_proprietaire",
+        "CP@cabinet": "page.pas_ouverte", "MC@cabinet": "page.pas_ouverte"
+      }
+    },
+    "autorisations.cocher": {
+      "regle": "comptes-et-equipe.md : les cases d'un vendeur, le propriétaire et un responsable de l'établissement les cochent (le responsable jamais au-delà des siennes) ; un administrateur de tous les établissements ne coche que le livre de police ; personne ne modifie ses propres droits.",
+      "defaut": "page.introuvable",
+      "comptes": {
+        "P@societe": "permis", "P@A1": "permis",
+        "AT@societe": "refus.autorisation:equipe.vendeurs_observateurs", "AT@A1": "refus.autorisation:equipe.vendeurs_observateurs",
+        "AS@societe": "refus.autorisation:equipe.vendeurs_observateurs", "AS@A1": "refus.autorisation:equipe.vendeurs_observateurs",
+        "R@A1": "permis",
+        "V@A1": "refus.comptes.ni_soi_ni_le_proprietaire"
+      }
+    },
+    "administrateur.creer": {
+      "regle": "comptes-et-equipe.md, « Administrateurs » : seul le propriétaire les crée, dans l'espace de la société ; un cabinet n'en a pas.",
+      "defaut": "page.pas_ouverte",
+      "comptes": {
+        "P@societe": "permis", "PV@societe": "permis",
+        "AT@societe": "refus.autorisation:proprietaire", "AS@societe": "refus.autorisation:proprietaire", "EC@societe": "refus.autorisation:proprietaire",
+        "public": "page.introuvable"
+      }
+    },
+    "administrateur.portee": {
+      "regle": "comptes-et-equipe.md, « Administrateurs » : seul le propriétaire choisit l'accès d'un administrateur, dans l'espace de la société.",
+      "defaut": "page.pas_ouverte",
+      "comptes": {
+        "P@societe": "permis", "PV@societe": "page.introuvable",
+        "AT@societe": "refus.autorisation:proprietaire", "AS@societe": "refus.autorisation:proprietaire", "EC@societe": "refus.autorisation:proprietaire",
+        "public": "page.introuvable"
+      }
+    },
+    "etablissement.creer": {
+      "regle": "societe-et-etablissements.md et comptes-et-equipe.md : le propriétaire, ou un administrateur autorisé à créer les établissements avec l'accès à tous, crée un établissement de sa société, d'un SIRET de son SIREN ; le propriétaire d'un cabinet crée ceux de son cabinet. Geste de l'espace de la société ou du cabinet.",
+      "defaut": "page.pas_ouverte",
+      "comptes": {
+        "P@societe": "permis", "PV@societe": "refus.etablissements.siret_hors_du_siren",
+        "AT@societe": "permis",
+        "AS@societe": "refus.autorisation:societe.etablissements.gerer", "EC@societe": "refus.autorisation:societe.etablissements.gerer",
+        "CP@cabinet": "refus.etablissements.siret_hors_du_siren", "MC@cabinet": "refus.autorisation:societe.etablissements.gerer",
+        "public": "page.introuvable"
+      }
+    },
+    "etablissement.modifier": {
+      "regle": "societe-et-etablissements.md : dans le panneau, les paramètres de l'établissement par qui a « Paramètres de l'établissement » (le responsable a tous les droits de son établissement) ; dans l'espace de la société, par le propriétaire ou un administrateur autorisé dans sa portée.",
+      "defaut": "page.introuvable",
+      "comptes": {
+        "P@societe": "permis", "P@A1": "permis",
+        "AT@societe": "permis", "AT@A1": "refus.autorisation:parametres.gerer",
+        "AS@societe": "refus.autorisation:societe.etablissements.gerer", "AS@A1": "refus.autorisation:parametres.gerer",
+        "R@A1": "permis",
+        "V@A1": "refus.autorisation:parametres.gerer", "O@A1": "refus.autorisation:parametres.gerer"
+      }
+    },
+    "etablissement.activites": {
+      "regle": "comptes-et-equipe.md : le propriétaire, ou l'administrateur autorisé à créer les établissements avec l'accès à tous, coche les activités ; un responsable jamais. Geste de l'espace de la société.",
+      "defaut": "page.introuvable",
+      "comptes": {
+        "P@societe": "permis", "AT@societe": "permis",
+        "P@A1": "page.pas_ouverte", "P@A2": "page.pas_ouverte", "PV@B1": "page.pas_ouverte",
+        "AT@A1": "page.pas_ouverte", "AT@A2": "page.pas_ouverte", "AS@A1": "page.pas_ouverte",
+        "R@A1": "page.pas_ouverte", "V@A1": "page.pas_ouverte", "O@A1": "page.pas_ouverte", "V2@A2": "page.pas_ouverte", "VB@B1": "page.pas_ouverte",
+        "CP@C1": "page.pas_ouverte", "MC@C1": "page.pas_ouverte"
+      }
+    },
+    "etablissement.proprietaire_vend": {
+      "regle": "comptes-et-equipe.md : « Je vends moi-même ici », le propriétaire la coche seul, en redonnant son mot de passe.",
+      "defaut": "page.introuvable",
+      "comptes": {
+        "P@societe": "permis", "P@A1": "permis",
+        "AT@societe": "refus.autorisation:proprietaire", "AT@A1": "refus.autorisation:proprietaire",
+        "AS@societe": "refus.autorisation:proprietaire", "AS@A1": "refus.autorisation:proprietaire",
+        "R@A1": "refus.autorisation:proprietaire", "V@A1": "refus.autorisation:proprietaire", "O@A1": "refus.autorisation:proprietaire"
+      }
+    },
+    "etablissement.fermer": {
+      "regle": "societe-et-etablissements.md : la société ferme elle-même un établissement (propriétaire, ou administrateur autorisé dans sa portée), son mot de passe redemandé. Geste de l'espace de la société.",
+      "defaut": "page.introuvable",
+      "comptes": {
+        "P@societe": "permis", "AT@societe": "permis",
+        "P@A1": "page.pas_ouverte", "P@A2": "page.pas_ouverte", "PV@B1": "page.pas_ouverte",
+        "AT@A1": "page.pas_ouverte", "AT@A2": "page.pas_ouverte", "AS@A1": "page.pas_ouverte",
+        "R@A1": "page.pas_ouverte", "V@A1": "page.pas_ouverte", "O@A1": "page.pas_ouverte", "V2@A2": "page.pas_ouverte", "VB@B1": "page.pas_ouverte",
+        "CP@C1": "page.pas_ouverte", "MC@C1": "page.pas_ouverte"
+      }
+    },
+    "etablissement.rouvrir": {
+      "regle": "societe-et-etablissements.md : la société rouvre elle-même un établissement fermé temporairement (propriétaire, ou administrateur autorisé dans sa portée), son mot de passe redemandé. Geste de l'espace de la société.",
+      "defaut": "page.introuvable",
+      "comptes": {
+        "P@societe": "permis", "AT@societe": "permis",
+        "P@A1": "page.pas_ouverte", "P@A2": "page.pas_ouverte", "PV@B1": "page.pas_ouverte",
+        "AT@A1": "page.pas_ouverte", "AT@A2": "page.pas_ouverte", "AS@A1": "page.pas_ouverte",
+        "R@A1": "page.pas_ouverte", "V@A1": "page.pas_ouverte", "O@A1": "page.pas_ouverte", "V2@A2": "page.pas_ouverte", "VB@B1": "page.pas_ouverte",
+        "CP@C1": "page.pas_ouverte", "MC@C1": "page.pas_ouverte"
+      }
+    },
+    "notification.lue": {
+      "regle": "Une notification ne se lit et ne se marque lue que par son destinataire, dans tout espace où il est connecté.",
+      "defaut": "page.introuvable",
+      "comptes": { "P@societe": "permis", "P@A1": "permis", "P@A2": "permis" }
+    }
+  }
+}

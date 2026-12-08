@@ -1,0 +1,650 @@
+/* Les gestes et les autorisations (plan, 1.17 ; étape 1c).
+
+   1. La matrice : chaque geste du catalogue, pour chaque type de compte de plateau.js, rend ce que
+      attendus/gestes.json écrit depuis les règles (permis, ou la clé du refus et le libellé de l'autorisation qui
+      manque). Un refus ne change rien aux tables ; chaque texte se lit en entier (aucun :paramètre laissé) ; la console
+      reste vide.
+   2. Les scénarios : chaque refus d'une action et chaque règle de la base qu'un geste du module 1 peut atteindre, avec
+      leurs limites de part et d'autre (longueurs, délais, codes postaux, territoires, mots de passe).
+   3. La couverture : chaque clé refus.* du catalogue est atteinte ici, ou dans le fichier de tests que la liste nomme,
+      ou est une clé défensive dont le chemin est fermé avant elle (le test le montre). */
+'use strict';
+
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const { ouvrirUnePage, SESSIONS, motDePasse, siretAvecCle, simple } = require('./plateau.js');
+const { leCatalogue, lignesDuReferentiel } = require('./charger.js');
+const { SIRENS, SIRETS, uuidFictif } = require('./contexte.js');
+const ATTENDUS = require('./attendus/gestes.json');
+
+const JETON = uuidFictif(100);
+const SIRET_A3 = siretAvecCle(`${SIRENS.A}0003`);
+const SIRET_A4 = siretAvecCle(`${SIRENS.A}0004`);
+const SIRET_DE_B = siretAvecCle(`${SIRENS.B}0009`);
+const ABSENT = 999999;
+
+/** Les clés de refus atteintes par ce fichier (matrice et scénarios). */
+const ATTEINTES = new Set();
+
+/** Le libellé attendu d'une autorisation : celui de cahier/2 pour une case, sinon celui du catalogue. */
+function libelleAttendu(cle) {
+  const ligne = [
+    ...lignesDuReferentiel('referentiel_autorisations_etablissement'),
+    ...lignesDuReferentiel('referentiel_autorisations_societe'),
+  ].find((candidate) => candidate.cle === cle);
+  if (ligne !== undefined) {
+    return ligne.libelle;
+  }
+  const texte = leCatalogue()[`autorisation.${cle}`];
+  assert.equal(typeof texte, 'string', `libellé absent : autorisation.${cle}`);
+  return texte;
+}
+
+/** Un texte rendu se lit en entier : aucun paramètre :nom n'y reste. */
+function verifierLeTexte(texte) {
+  assert.equal(typeof texte, 'string');
+  assert.ok(texte.length > 0);
+  assert.doesNotMatch(texte, /:[a-z_]+/u, `paramètre laissé dans « ${texte} »`);
+}
+
+/** Les lignes d'une table du moteur de la page, en objets simples de ce processus. */
+function lire(plateau, table, filtre) {
+  return simple(plateau.moteur().lire(table, filtre));
+}
+
+/** Une ligne du moteur de la page, en objet simple de ce processus. */
+function un(plateau, table, cle) {
+  return simple(plateau.moteur().un(table, cle));
+}
+
+/** Le compte d'un type de session, et son mot de passe de démonstration. */
+function compteDu(type) {
+  return SESSIONS[type] === null ? null : SESSIONS[type][0];
+}
+
+function motDePasseDu(type) {
+  const compte = compteDu(type);
+  return compte === null ? 'aucun-compte' : motDePasse(compte);
+}
+
+/* ---------- 1. La matrice ---------- */
+
+/**
+ * Les données de chaque geste de la matrice, pour une session : { donnees, options, avant } ; avant : les gestes qui
+ * préparent le cas, chacun [type de session, geste, données, options].
+ */
+const DONNEES = Object.freeze({
+  'connexion.demonstration': (ids) => ({ donnees: { user_id: ids.obsA1 } }),
+  'espace.ouvrir': (ids) => ({ donnees: { espace: 'etablissement', etablissement_id: ids.A1 } }),
+  deconnexion: () => ({ donnees: {} }),
+  'compte.creer': (ids) => ({ donnees: { role: 'vendeur', etablissement_id: ids.A1, nom: 'Nina Nouvelle' }, options: { jeton: JETON } }),
+  'compte.modifier': (ids) => ({ donnees: { user_id: ids.vendA1, role: 'observateur' } }),
+  'compte.suspendre': (ids) => ({ donnees: { user_id: ids.obsA1 } }),
+  'compte.reactiver': (ids) => ({ donnees: { user_id: ids.obsA1 }, avant: [['R@A1', 'compte.suspendre', { user_id: ids.obsA1 }]] }),
+  'compte.retirer': (ids) => ({ donnees: { user_id: ids.obsA1 } }),
+  'compte.reintegrer': (ids) => ({ donnees: { user_id: ids.obsA1 }, avant: [['R@A1', 'compte.retirer', { user_id: ids.obsA1 }]] }),
+  'compte.redonner_acces': (ids) => ({ donnees: { user_id: ids.obsA1, present: false } }),
+  'compte.nommer_responsable': (ids) => ({ donnees: { user_id: ids.vendA1 } }),
+  'compte.annuler_nomination': (ids) => ({ donnees: { user_id: ids.vendA1 }, avant: nominationParUnAdministrateur(ids) }),
+  'compte.garder_nomination': (ids) => ({ donnees: { user_id: ids.vendA1 }, avant: nominationParUnAdministrateur(ids) }),
+  'autorisations.cocher': (ids) => ({ donnees: { user_id: ids.vendA1, autorisations: ['client.view', 'produit.view', 'client.create'] } }),
+  'administrateur.creer': () => ({ donnees: { nom: 'Ada Admin', tous: true }, options: { jeton: JETON } }),
+  'administrateur.portee': (ids) => ({ donnees: { user_id: ids.adminSelA, tous: false, etablissements: [ids.A1, ids.A2] } }),
+  'etablissement.creer': () => ({ donnees: { nom: 'Établissement A3', code: 'A3', siret: SIRET_A3, code_postal: '69001', ville: 'Lyon' } }),
+  'etablissement.modifier': (ids) => ({ donnees: { etablissement_id: ids.A1, ville: 'Lyon' } }),
+  'etablissement.activites': (ids) => ({ donnees: { etablissement_id: ids.A2, activites: { restauration: true } } }),
+  'etablissement.proprietaire_vend': (ids, type) => ({ donnees: { etablissement_id: ids.A1, coche: true, mot_de_passe: motDePasseDu(type) } }),
+  'etablissement.fermer': (ids, type) => ({ donnees: { etablissement_id: ids.A2, motif: 'temporaire', mot_de_passe: motDePasseDu(type) } }),
+  'etablissement.rouvrir': (ids, type) => ({
+    donnees: { etablissement_id: ids.A2, mot_de_passe: motDePasseDu(type) },
+    avant: [['P@societe', 'etablissement.fermer', { etablissement_id: ids.A2, motif: 'temporaire', mot_de_passe: motDePasse('pA') }]],
+  }),
+  'notification.lue': () => ({ donnees: { notification_id: uuidFictif(3) } }),
+});
+
+/** Un administrateur autorisé à nommer les responsables nomme vendA1 : la nomination attend la décision du propriétaire. */
+function nominationParUnAdministrateur(ids) {
+  return [
+    ['P@societe', 'autorisations.cocher', {
+      user_id: ids.adminTousA, autorisations: ['client.view', 'produit.view'], autorisations_societe: ['societe.etablissements.gerer', 'societe.responsables.nommer'],
+    }],
+    ['AT@societe', 'compte.nommer_responsable', { user_id: ids.vendA1 }],
+  ];
+}
+
+/** Joue les gestes qui préparent un cas ; chacun doit passer. */
+async function preparer(plateau, etapes) {
+  for (const etape of etapes || []) {
+    if (typeof etape === 'function') {
+      etape(plateau);
+    } else {
+      const [type, geste, donnees, options] = etape;
+      plateau.connecter(type);
+      const reponse = await plateau.appeler(geste, donnees, options);
+      assert.equal(reponse.ok, true, `préparation ${type} ${geste} : ${JSON.stringify(reponse)}`);
+    }
+  }
+}
+
+/** Vérifie une réponse contre l'attendu : « permis », une clé de refus, ou « refus.autorisation:<clé> ». */
+function verifierLaReponse(plateau, reponse, attendu, avant) {
+  if (attendu === 'permis') {
+    assert.equal(reponse.ok, true, JSON.stringify(reponse));
+    if (reponse.confirmation !== null) {
+      verifierLeTexte(plateau.texte(reponse.confirmation));
+    }
+  } else {
+    assert.equal(reponse.ok, false, `refus attendu (${attendu}) : ${JSON.stringify(reponse)}`);
+    const separateur = attendu.indexOf(':');
+    const cle = separateur === -1 ? attendu : attendu.slice(0, separateur);
+    assert.equal(reponse.refus.cle_message, cle, JSON.stringify(reponse.refus));
+    if (separateur !== -1) {
+      assert.deepEqual(reponse.refus.parametres, { autorisation: libelleAttendu(attendu.slice(separateur + 1)) });
+    }
+    assert.equal(plateau.photo(), avant, 'un refus ne change rien aux tables');
+    verifierLeTexte(plateau.texte(reponse.refus));
+    ATTEINTES.add(cle);
+  }
+  assert.deepEqual(plateau.consignes, [], 'la console reste vide');
+}
+
+test('le catalogue des gestes est celui de la matrice', async () => {
+  const plateau = await ouvrirUnePage();
+  assert.deepEqual([...plateau.page.GESTES.noms()], Object.keys(ATTENDUS.gestes).sort());
+  assert.deepEqual(Object.keys(DONNEES).sort(), Object.keys(ATTENDUS.gestes).sort());
+  Object.values(ATTENDUS.gestes).forEach((attendu) => {
+    Object.keys(attendu.comptes).forEach((type) => assert.ok(Object.prototype.hasOwnProperty.call(SESSIONS, type), `type inconnu : ${type}`));
+  });
+});
+
+Object.entries(ATTENDUS.gestes).forEach(([geste, attendus]) => {
+  test(`matrice : ${geste}`, async (t) => {
+    for (const type of Object.keys(SESSIONS)) {
+      const attendu = Object.prototype.hasOwnProperty.call(attendus.comptes, type) ? attendus.comptes[type] : attendus.defaut;
+      await t.test(`${type} : ${attendu}`, async () => {
+        const plateau = await ouvrirUnePage();
+        const { donnees, options = {}, avant = [] } = DONNEES[geste](plateau.ids, type);
+        await preparer(plateau, avant);
+        plateau.connecter(type);
+        const photo = plateau.photo();
+        const reponse = await plateau.appeler(geste, donnees, options);
+        verifierLaReponse(plateau, reponse, attendu, photo);
+      });
+    }
+  });
+});
+
+/* ---------- 2. Les scénarios ---------- */
+
+const creation = (valeurs = {}) => ({ nom: 'Établissement A3', code: 'A3', siret: SIRET_A3, code_postal: '69001', ville: 'Lyon', ...valeurs });
+const redonner = (ids, motDePasseChoisi) => ({ user_id: ids.obsA1, present: true, mot_de_passe: motDePasseChoisi });
+const fermerA2 = (ids) => ['P@societe', 'etablissement.fermer', { etablissement_id: ids.A2, motif: 'temporaire', mot_de_passe: motDePasse('pA') }];
+
+/** Écrit directement dans le moteur ce qu'un module à venir écrira (fermeture par cession, suspension de la société). */
+function ecrireDirectement(table, cle, valeurs) {
+  return (plateau) => {
+    plateau.moteur().transaction((tx) => {
+      tx.modifier(table, typeof cle === 'string' ? plateau.ids[cle] : cle, valeurs);
+    });
+  };
+}
+
+/**
+ * Les scénarios : [nom, session, geste, données ((ids, plateau) → objet), attendu, { avant, options, verifier }]. « verifier »
+ * reçoit le plateau et la réponse d'un cas permis.
+ */
+const SCENARIOS = [
+  /* Connexion */
+  ['connexion : compte absent', 'public', 'connexion.demonstration', () => ({ user_id: ABSENT }), 'refus.connexion.impossible'],
+  ['connexion : identifiant forgé en texte', 'public', 'connexion.demonstration', (ids) => ({ user_id: String(ids.obsA1) }), 'refus.connexion.impossible'],
+  ['connexion : compte suspendu, même réponse qu\'un compte absent', 'public', 'connexion.demonstration', (ids) => ({ user_id: ids.obsA1 }), 'refus.connexion.impossible',
+    { avant: (ids) => [['R@A1', 'compte.suspendre', { user_id: ids.obsA1 }]] }],
+  ['connexion : première connexion, le propriétaire est prévenu', 'public', 'connexion.demonstration', (ids) => ({ user_id: ids.obsA1 }), 'permis', {
+    verifier: (plateau, reponse) => {
+      assert.equal(reponse.confirmation.cle_message, 'confirmation.connexion.premiere');
+      const notifications = lire(plateau, 'notifications', (ligne) => ligne.type === 'notification.premiere_connexion');
+      assert.deepEqual(notifications.map((ligne) => ligne.notifiable_id), [plateau.ids.pA]);
+      assert.deepEqual(notifications[0].data, { cle_message: 'notification.premiere_connexion', parametres: { nom: 'Omar Observateur' } });
+      verifierLeTexte(plateau.texte(notifications[0].data));
+      assert.equal(plateau.page.Session.courante().user_id, plateau.ids.obsA1);
+      assert.equal(plateau.page.Session.courante().etablissement_id, plateau.ids.A1);
+    },
+  }],
+  ['connexion : la suivante donne la date de la précédente', 'public', 'connexion.demonstration', (ids) => ({ user_id: ids.obsA1 }), 'permis', {
+    avant: (ids) => [['public', 'connexion.demonstration', { user_id: ids.obsA1 }]],
+    verifier: (plateau, reponse) => {
+      assert.equal(reponse.confirmation.cle_message, 'confirmation.connexion.precedente');
+      assert.deepEqual(reponse.confirmation.parametres, { date: plateau.horloge.instant });
+      assert.equal(lire(plateau, 'notifications', (ligne) => ligne.type === 'notification.premiere_connexion').length, 1);
+    },
+  }],
+  ['connexion : le propriétaire n\'est pas prévenu de sa propre première connexion', 'public', 'connexion.demonstration', (ids) => ({ user_id: ids.pB }), 'permis', {
+    verifier: (plateau) => assert.equal(lire(plateau, 'notifications', (ligne) => ligne.type === 'notification.premiere_connexion').length, 0),
+  }],
+
+  /* Mots de passe choisis (accès redonné en présence de la personne ; identifiant de obsA1 : 10000004) */
+  ['mot de passe : 7 caractères', 'P@societe', 'compte.redonner_acces', (ids) => redonner(ids, 'Abcdef7'), 'refus.mot_de_passe.trop_court'],
+  ['mot de passe : 8 caractères', 'P@societe', 'compte.redonner_acces', (ids) => redonner(ids, 'Abcdefg8'), 'permis', {
+    verifier: (plateau, reponse) => {
+      assert.equal(reponse.confirmation.cle_message, 'confirmation.compte.redonner_acces.present');
+      const compte = un(plateau, 'users', plateau.ids.obsA1);
+      assert.equal(plateau.page.Empreinte.verifierMotDePasse('Abcdefg8', compte.password), true);
+      assert.equal(compte.mot_de_passe_est_l_identifiant, false);
+      assert.equal(compte.acces_redonne_mode, 'present');
+    },
+  }],
+  ['mot de passe : l\'identifiant lui-même', 'P@societe', 'compte.redonner_acces', (ids) => redonner(ids, '10000004'), 'refus.mot_de_passe.identifiant'],
+  ['mot de passe : contient l\'identifiant', 'P@societe', 'compte.redonner_acces', (ids) => redonner(ids, 'x10000004y'), 'refus.mot_de_passe.identifiant'],
+  ['mot de passe : un caractère répété', 'P@societe', 'compte.redonner_acces', (ids) => redonner(ids, 'aaaaaaaa'), 'refus.mot_de_passe.repete'],
+  ['mot de passe : presque répété', 'P@societe', 'compte.redonner_acces', (ids) => redonner(ids, 'aaaaaaab'), 'permis'],
+  ['mot de passe : suite croissante', 'P@societe', 'compte.redonner_acces', (ids) => redonner(ids, '12345678'), 'refus.mot_de_passe.suite'],
+  ['mot de passe : suite décroissante', 'P@societe', 'compte.redonner_acces', (ids) => redonner(ids, '98765432'), 'refus.mot_de_passe.suite'],
+  ['mot de passe : suite de dix chiffres', 'P@societe', 'compte.redonner_acces', (ids) => redonner(ids, '0123456789'), 'refus.mot_de_passe.suite'],
+  ['mot de passe : chiffres qui ne se suivent pas', 'P@societe', 'compte.redonner_acces', (ids) => redonner(ids, '12345679'), 'permis'],
+  ['mot de passe redemandé : faux', 'P@societe', 'etablissement.proprietaire_vend', (ids) => ({ etablissement_id: ids.A1, coche: true, mot_de_passe: 'faux' }), 'refus.mot_de_passe.incorrect'],
+  ['mot de passe redemandé : faux pour fermer', 'P@societe', 'etablissement.fermer', (ids) => ({ etablissement_id: ids.A2, motif: 'temporaire', mot_de_passe: motDePasse('pB') }), 'refus.mot_de_passe.incorrect'],
+
+  /* Accès redonné */
+  ['accès : absent, le mot de passe redevient l\'identifiant', 'R@A1', 'compte.redonner_acces', (ids) => ({ user_id: ids.obsA1, present: false }), 'permis', {
+    verifier: (plateau, reponse) => {
+      assert.equal(reponse.confirmation.cle_message, 'confirmation.compte.redonner_acces.absent');
+      assert.deepEqual(reponse.confirmation.parametres, { nom: 'Omar Observateur', identifiant: '10000004' });
+      const compte = un(plateau, 'users', plateau.ids.obsA1);
+      assert.equal(plateau.page.Empreinte.verifierMotDePasse('10000004', compte.password), true);
+      assert.equal(compte.signaler_le_prochain_mot_de_passe, true);
+      const notifications = lire(plateau, 'notifications', (ligne) => ligne.type === 'notification.acces_redonne');
+      assert.deepEqual(notifications.map((ligne) => ligne.notifiable_id), [plateau.ids.pA]);
+      verifierLeTexte(plateau.texte(notifications[0].data));
+    },
+  }],
+  ['accès : celui du propriétaire ne se redonne pas ici', 'P@societe', 'compte.redonner_acces', (ids) => ({ user_id: ids.pA, present: false }), 'refus.comptes.acces_du_proprietaire'],
+  ['accès : un membre du cabinet doit être présent', 'CP@cabinet', 'compte.redonner_acces', (ids) => ({ user_id: ids.mcC, present: false }), 'refus.comptes.present_obligatoire'],
+  ['accès : un membre du cabinet présent', 'CP@cabinet', 'compte.redonner_acces', (ids) => ({ user_id: ids.mcC, present: true, mot_de_passe: 'Choisi-par-Marc' }), 'permis'],
+  ['accès : l\'expert-comptable reçoit un lien, au module 14', 'P@societe', 'compte.redonner_acces', (ids) => ({ user_id: ids.ecA, present: false }), 'demonstration.pas_encore'],
+  ['accès : compte retiré', 'P@societe', 'compte.redonner_acces', (ids) => ({ user_id: ids.obsA1, present: false }), 'refus.comptes.deja_retire',
+    { avant: (ids) => [['P@societe', 'compte.retirer', { user_id: ids.obsA1 }]] }],
+  ['accès : un responsable, par un administrateur qui ne nomme pas les responsables', 'AT@societe', 'compte.redonner_acces', (ids) => ({ user_id: ids.respA1, present: false }),
+    'refus.autorisation:societe.responsables.nommer'],
+  ['accès : un administrateur, par un autre que le propriétaire', 'AT@societe', 'compte.redonner_acces', (ids) => ({ user_id: ids.adminSelA, present: false }), 'page.introuvable'],
+  ['accès : les sessions du compte se ferment', 'P@societe', 'compte.redonner_acces', (ids) => ({ user_id: ids.obsA1, present: false }), 'permis', {
+    verifier: (plateau) => {
+      const brute = plateau.page.__base.sessions.nouvelle({ ...plateau.page.__base.moteur().un('users', plateau.ids.obsA1), acces_redonne_le: null }, {
+        espace: 'etablissement', etablissementId: plateau.ids.A1, deuxFacteursLe: null, connecteLe: null,
+      });
+      assert.equal(plateau.page.__base.sessions.valider(plateau.moteur(), brute), null);
+    },
+  }],
+
+  /* Comptes de membre */
+  ['création : nom vide', 'P@societe', 'compte.creer', (ids) => ({ role: 'vendeur', etablissement_id: ids.A1, nom: '   ' }), 'refus.comptes.nom_obligatoire', { options: { jeton: JETON } }],
+  ['création : nom de 256 caractères', 'P@societe', 'compte.creer', (ids) => ({ role: 'vendeur', etablissement_id: ids.A1, nom: 'n'.repeat(256) }), 'refus.comptes.nom_obligatoire', { options: { jeton: JETON } }],
+  ['création : nom de 255 caractères', 'P@societe', 'compte.creer', (ids) => ({ role: 'vendeur', etablissement_id: ids.A1, nom: 'n'.repeat(255) }), 'permis', { options: { jeton: JETON } }],
+  ['création : nom d\'un caractère', 'P@societe', 'compte.creer', (ids) => ({ role: 'observateur', etablissement_id: ids.A1, nom: 'É' }), 'permis', {
+    options: { jeton: JETON },
+    verifier: (plateau, reponse) => {
+      assert.equal(reponse.confirmation.cle_message, 'confirmation.compte.creer.observateur');
+      assert.match(reponse.resultat.identifiant, /^[1-9][0-9]{7}$/u);
+      const compte = un(plateau, 'users', reponse.resultat.id);
+      assert.equal(plateau.page.Empreinte.verifierMotDePasse(reponse.resultat.identifiant, compte.password), true);
+      assert.equal(compte.mot_de_passe_est_l_identifiant, true);
+      const affectation = lire(plateau, 'affectations', { user_id: compte.id })[0];
+      const modele = lignesDuReferentiel('referentiel_autorisations_etablissement').filter((ligne) => ligne.modele_observateur).map((ligne) => ligne.cle).sort();
+      assert.deepEqual(lire(plateau, 'autorisations_affectations', { affectation_id: affectation.id }).map((ligne) => ligne.autorisation).sort(), modele);
+    },
+  }],
+  ['création : dans un établissement fermé', 'P@societe', 'compte.creer', (ids) => ({ role: 'vendeur', etablissement_id: ids.A2, nom: 'Nina Nouvelle' }), 'refus.comptes.etablissement_ferme',
+    { options: { jeton: JETON }, avant: (ids) => [fermerA2(ids)] }],
+  ['création : un vendeur dans un cabinet', 'CP@C1', 'compte.creer', (ids) => ({ role: 'vendeur', etablissement_id: ids.C1, nom: 'Nina Nouvelle' }), 'refus.comptes.pas_de_membre_dans_un_cabinet', { options: { jeton: JETON } }],
+  ['création : un responsable, par un responsable', 'R@A1', 'compte.creer', (ids) => ({ role: 'responsable', etablissement_id: ids.A1, nom: 'Nina Nouvelle' }), 'refus.autorisation:societe.responsables.nommer', { options: { jeton: JETON } }],
+  ['création : un responsable, par le propriétaire', 'P@A1', 'compte.creer', (ids) => ({ role: 'responsable', etablissement_id: ids.A1, nom: 'Nina Nouvelle' }), 'permis', {
+    options: { jeton: JETON },
+    verifier: (plateau, reponse) => assert.equal(reponse.confirmation.cle_message, 'confirmation.compte.creer.responsable'),
+  }],
+  ['création : un responsable, par un administrateur qui nomme, prévient le propriétaire', 'AT@A1', 'compte.creer', (ids) => ({ role: 'responsable', etablissement_id: ids.A1, nom: 'Nina Nouvelle' }), 'permis', {
+    options: { jeton: JETON },
+    avant: (ids) => [['P@societe', 'autorisations.cocher', { user_id: ids.adminTousA, autorisations: ['client.view', 'produit.view'], autorisations_societe: ['societe.responsables.nommer'] }]],
+    verifier: (plateau) => {
+      const notifications = lire(plateau, 'notifications', (ligne) => ligne.type === 'notification.compte_cree_par_un_administrateur');
+      assert.deepEqual(notifications.map((ligne) => ligne.notifiable_id), [plateau.ids.pA]);
+      assert.deepEqual(notifications[0].data.parametres, { nom: 'Nina Nouvelle', auteur: 'Alain Tous', etablissement: 'Établissement A1' });
+    },
+  }],
+  ['création : une case au-delà de celles du responsable', 'R@A1', 'compte.creer', (ids) => ({ role: 'vendeur', etablissement_id: ids.A1, nom: 'Nina Nouvelle', autorisations: ['client.view', 'livre_police.inscrire'] }),
+    'refus.autorisations.au_dela_des_siennes', { options: { jeton: JETON } }],
+  ['création : l\'ajout des charges à un observateur', 'P@societe', 'compte.creer', (ids) => ({ role: 'observateur', etablissement_id: ids.A1, nom: 'Nina Nouvelle', autorisations: ['charges.ajouter'] }),
+    'refus.autorisations.jamais_au_vendeur', { options: { jeton: JETON } }],
+  ['création : une case d\'articles là où l\'activité n\'est pas cochée', 'P@societe', 'compte.creer', (ids) => ({ role: 'vendeur', etablissement_id: ids.A2, nom: 'Nina Nouvelle', autorisations: ['produit.view'] }),
+    'refus.autorisations.sans_objet_ici', { options: { jeton: JETON } }],
+  ['création : dans un établissement d\'une autre société', 'P@societe', 'compte.creer', (ids) => ({ role: 'vendeur', etablissement_id: ids.B1, nom: 'Nina Nouvelle' }), 'page.introuvable', { options: { jeton: JETON } }],
+
+  ['rôle : le même', 'P@societe', 'compte.modifier', (ids) => ({ user_id: ids.vendA1, role: 'vendeur' }), 'refus.comptes.meme_role'],
+  ['rôle : responsable par ce geste', 'P@societe', 'compte.modifier', (ids) => ({ user_id: ids.vendA1, role: 'responsable' }), 'refus.comptes.nommer_par_son_geste'],
+  ['rôle : celui de l\'expert-comptable', 'P@societe', 'compte.modifier', (ids) => ({ user_id: ids.ecA, role: 'vendeur' }), 'refus.comptes.role_fixe'],
+  ['rôle : compte retiré', 'P@societe', 'compte.modifier', (ids) => ({ user_id: ids.obsA1, role: 'vendeur' }), 'refus.comptes.deja_retire',
+    { avant: (ids) => [['P@societe', 'compte.retirer', { user_id: ids.obsA1 }]] }],
+  ['rôle : un responsable ne change pas son propre rôle', 'R@A1', 'compte.modifier', (ids) => ({ user_id: ids.respA1, role: 'vendeur' }), 'refus.comptes.ni_soi_ni_le_proprietaire'],
+  ['rôle : un responsable redevient vendeur', 'P@societe', 'compte.modifier', (ids) => ({ user_id: ids.respA1, role: 'vendeur' }), 'permis', {
+    verifier: (plateau) => {
+      const affectation = un(plateau, 'affectations', plateau.ids.affRespA1);
+      assert.equal(affectation.role, 'vendeur');
+      const cases = lire(plateau, 'autorisations_affectations', { affectation_id: affectation.id }).map((ligne) => ligne.autorisation);
+      assert.ok(cases.includes('documents.telecharger'));
+    },
+  }],
+  ['rôle : un vendeur devient administrateur, son identifiant garde son établissement', 'P@societe', 'compte.modifier', (ids) => ({ user_id: ids.obsA1, role: 'administrateur', tous: true }), 'permis', {
+    verifier: (plateau) => {
+      assert.equal(un(plateau, 'users', plateau.ids.obsA1).role_societe, 'administrateur');
+      assert.equal(un(plateau, 'identifiants', plateau.ids.idObsA1).etablissement_id, plateau.ids.A1);
+    },
+  }],
+  ['rôle : un ancien membre redevient membre dans un autre établissement', 'P@societe', 'compte.modifier', (ids) => ({ user_id: ids.obsA1, role: 'vendeur', etablissement_id: ids.A2 }),
+    'refus.comptes.etablissement_de_l_identifiant', { avant: (ids) => [['P@societe', 'compte.modifier', { user_id: ids.obsA1, role: 'administrateur', tous: true }]] }],
+  ['rôle : un ancien membre redevient membre dans l\'établissement de son identifiant', 'P@societe', 'compte.modifier', (ids) => ({ user_id: ids.obsA1, role: 'vendeur', etablissement_id: ids.A1 }),
+    'permis', { avant: (ids) => [['P@societe', 'compte.modifier', { user_id: ids.obsA1, role: 'administrateur', tous: true }]] }],
+  ['rôle : un administrateur devient membre, l\'établissement choisi la première fois', 'P@societe', 'compte.modifier', (ids) => ({ user_id: ids.adminTousA, role: 'vendeur', etablissement_id: ids.A2 }), 'permis', {
+    verifier: (plateau) => {
+      assert.equal(un(plateau, 'identifiants', plateau.ids.idAdminTousA).etablissement_id, plateau.ids.A2);
+      assert.equal(lire(plateau, 'autorisations_societe', { user_id: plateau.ids.adminTousA }).length, 0);
+    },
+  }],
+
+  ['statut : soi-même', 'P@societe', 'compte.suspendre', (ids) => ({ user_id: ids.pA }), 'refus.comptes.ni_soi_ni_le_proprietaire'],
+  ['statut : soi-même, par un responsable', 'R@A1', 'compte.suspendre', (ids) => ({ user_id: ids.respA1 }), 'refus.comptes.ni_soi_ni_le_proprietaire'],
+  ['statut : le propriétaire, que le panneau d\'un responsable ne montre pas', 'R@A1', 'compte.suspendre', (ids) => ({ user_id: ids.pA }), 'page.introuvable'],
+  ['statut : réactiver un compte actif', 'P@societe', 'compte.reactiver', (ids) => ({ user_id: ids.obsA1 }), 'refus.comptes.pas_suspendu'],
+  ['statut : réintégrer un compte actif', 'P@societe', 'compte.reintegrer', (ids) => ({ user_id: ids.obsA1 }), 'refus.comptes.pas_retire'],
+  ['statut : retirer deux fois', 'P@societe', 'compte.retirer', (ids) => ({ user_id: ids.obsA1 }), 'refus.comptes.deja_retire', { avant: (ids) => [['P@societe', 'compte.retirer', { user_id: ids.obsA1 }]] }],
+  ['statut : suspendu par le propriétaire, réactivé par un responsable', 'R@A1', 'compte.reactiver', (ids) => ({ user_id: ids.vendA1 }), 'refus.comptes.decision_du_proprietaire',
+    { avant: (ids) => [['P@societe', 'compte.suspendre', { user_id: ids.vendA1 }]] }],
+  ['statut : suspendu par le propriétaire, retiré par un responsable', 'R@A1', 'compte.retirer', (ids) => ({ user_id: ids.vendA1 }), 'refus.comptes.decision_du_proprietaire',
+    { avant: (ids) => [['P@societe', 'compte.suspendre', { user_id: ids.vendA1 }]] }],
+  ['statut : suspendu par un responsable, réactivé par lui', 'R@A1', 'compte.reactiver', (ids) => ({ user_id: ids.vendA1 }), 'permis',
+    { avant: (ids) => [['R@A1', 'compte.suspendre', { user_id: ids.vendA1 }]] }],
+  ['statut : réintégrer dans un établissement fermé', 'P@societe', 'compte.reintegrer', (ids) => ({ user_id: ids.vendA2 }), 'refus.comptes.etablissement_ferme',
+    { avant: (ids) => [['P@societe', 'compte.retirer', { user_id: ids.vendA2 }], fermerA2(ids)] }],
+  ['statut : un responsable retiré par un administrateur qui nomme les responsables', 'AT@societe', 'compte.retirer', (ids) => ({ user_id: ids.respA1 }), 'permis',
+    { avant: (ids) => [['P@societe', 'autorisations.cocher', { user_id: ids.adminTousA, autorisations: ['client.view', 'produit.view'], autorisations_societe: ['societe.responsables.nommer'] }]] }],
+  ['statut : un responsable suspendu par un administrateur', 'AT@societe', 'compte.suspendre', (ids) => ({ user_id: ids.respA1 }), 'refus.autorisation:proprietaire',
+    { avant: (ids) => [['P@societe', 'autorisations.cocher', { user_id: ids.adminTousA, autorisations: ['client.view', 'produit.view'], autorisations_societe: ['societe.responsables.nommer'] }]] }],
+  ['statut : la session d\'un compte suspendu ne tient plus', 'R@A1', 'compte.suspendre', (ids) => ({ user_id: ids.vendA1 }), 'permis', {
+    verifier: (plateau) => {
+      plateau.connecter('V@A1');
+      assert.equal(plateau.page.Session.courante().user_id, null);
+      assert.equal(plateau.stockage.getItem('piliqi-session'), null);
+    },
+  }],
+
+  ['nomination : un compte suspendu', 'P@societe', 'compte.nommer_responsable', (ids) => ({ user_id: ids.vendA1 }), 'refus.comptes.pas_actif', { avant: (ids) => [['P@societe', 'compte.suspendre', { user_id: ids.vendA1 }]] }],
+  ['nomination : déjà responsable', 'P@societe', 'compte.nommer_responsable', (ids) => ({ user_id: ids.respA1 }), 'refus.comptes.deja_responsable'],
+  ['nomination : un administrateur', 'P@societe', 'compte.nommer_responsable', (ids) => ({ user_id: ids.adminTousA }), 'refus.comptes.pas_un_membre'],
+  ['nomination : dans un établissement fermé', 'P@societe', 'compte.nommer_responsable', (ids) => ({ user_id: ids.vendA2 }), 'refus.comptes.etablissement_ferme', { avant: (ids) => [fermerA2(ids)] }],
+  ['nomination : par le propriétaire, rien n\'attend', 'P@societe', 'compte.annuler_nomination', (ids) => ({ user_id: ids.respA1 }), 'refus.comptes.aucune_nomination_en_attente'],
+  ['nomination : garder sans nomination en attente', 'P@societe', 'compte.garder_nomination', (ids) => ({ user_id: ids.respA1 }), 'refus.comptes.aucune_nomination_en_attente'],
+  ['nomination : annulée, le compte retrouve son rôle et ses cases', 'P@societe', 'compte.annuler_nomination', (ids) => ({ user_id: ids.vendA1 }), 'permis', {
+    avant: nominationParUnAdministrateur,
+    verifier: (plateau) => {
+      const affectation = un(plateau, 'affectations', plateau.ids.affVendA1);
+      assert.equal(affectation.role, 'vendeur');
+      assert.equal(affectation.nomme_par, plateau.ids.pA);
+      assert.equal(affectation.avant_la_nomination, null);
+      assert.deepEqual(lire(plateau, 'autorisations_affectations', { affectation_id: affectation.id }).map((ligne) => ligne.autorisation).sort(), ['client.view', 'produit.view']);
+      const notifications = lire(plateau, 'notifications', (ligne) => ligne.type === 'notification.nomination_par_un_administrateur');
+      assert.deepEqual(notifications.map((ligne) => ligne.notifiable_id), [plateau.ids.pA]);
+      verifierLeTexte(plateau.texte(notifications[0].data));
+    },
+  }],
+
+  /* Autorisations */
+  ['cases : au-delà de celles du responsable', 'R@A1', 'autorisations.cocher', (ids) => ({ user_id: ids.vendA1, autorisations: ['client.view', 'produit.view', 'livre_police.inscrire'] }), 'refus.autorisations.au_dela_des_siennes'],
+  ['cases : une case cochée au responsable', 'R@A1', 'autorisations.cocher', (ids) => ({ user_id: ids.vendA1, autorisations: ['client.view', 'produit.view', 'documents.telecharger'] }), 'permis'],
+  ['cases : l\'expert-comptable n\'en a pas', 'P@societe', 'autorisations.cocher', (ids) => ({ user_id: ids.ecA, autorisations: [] }), 'refus.autorisations.compte_sans_autorisations'],
+  ['cases : l\'ajout des charges à un vendeur', 'P@A1', 'autorisations.cocher', (ids) => ({ user_id: ids.vendA1, autorisations: ['client.view', 'produit.view', 'charges.ajouter'] }), 'refus.autorisations.jamais_au_vendeur'],
+  ['cases : les graphiques à un vendeur', 'P@A1', 'autorisations.cocher', (ids) => ({ user_id: ids.vendA1, autorisations: ['client.view', 'tableau_de_bord.graphiques'] }), 'refus.autorisations.jamais_au_vendeur'],
+  ['cases : le téléchargement à un vendeur', 'P@A1', 'autorisations.cocher', (ids) => ({ user_id: ids.vendA1, autorisations: ['client.view', 'documents.telecharger'] }), 'permis'],
+  ['cases : les notes de frais d\'un observateur', 'P@A1', 'autorisations.cocher', (ids) => ({ user_id: ids.obsA1, autorisations: ['client.view', 'charges.notes_de_frais'] }), 'refus.autorisations.notes_de_frais_de_l_observateur'],
+  ['cases : les notes de frais d\'un vendeur', 'P@A1', 'autorisations.cocher', (ids) => ({ user_id: ids.vendA1, autorisations: ['client.view', 'charges.notes_de_frais'] }), 'permis'],
+  ['cases : un responsable, hors de celles du propriétaire', 'P@A1', 'autorisations.cocher', (ids) => ({ user_id: ids.respA1, autorisations: ['documents.telecharger', 'client.view'] }), 'refus.autorisations.responsable_sans_case'],
+  ['cases : un responsable, celles du propriétaire', 'P@A1', 'autorisations.cocher', (ids) => ({ user_id: ids.respA1, autorisations: ['documents.telecharger', 'tableau_de_bord.graphiques'] }), 'permis'],
+  ['cases : une case d\'articles sans « Revente d\'articles »', 'P@societe', 'autorisations.cocher', (ids) => ({ user_id: ids.vendA2, autorisations: ['client.view', 'produit.view'] }), 'refus.autorisations.sans_objet_ici'],
+  ['cases : une case commune sans activité', 'P@societe', 'autorisations.cocher', (ids) => ({ user_id: ids.vendA2, autorisations: ['client.view', 'client.create'] }), 'permis'],
+  ['cases : le livre de police d\'un administrateur, sans « Objets d\'occasion »', 'P@societe', 'autorisations.cocher', (ids) => ({ user_id: ids.adminSelA, etablissement_id: ids.A2, autorisations: ['livre_police.inscrire'] }),
+    'refus.autorisations.sans_objet_ici', { avant: (ids) => [['P@societe', 'administrateur.portee', { user_id: ids.adminSelA, tous: false, etablissements: [ids.A2] }]] }],
+  ['cases : une case commune d\'un administrateur', 'P@societe', 'autorisations.cocher', (ids) => ({ user_id: ids.adminSelA, etablissement_id: ids.A2, autorisations: ['client.view'] }),
+    'permis', { avant: (ids) => [['P@societe', 'administrateur.portee', { user_id: ids.adminSelA, tous: false, etablissements: [ids.A2] }]] }],
+  ['cases : le livre de police, par l\'administrateur de tous les établissements', 'AT@societe', 'autorisations.cocher', (ids) => ({ user_id: ids.vendA1, autorisations: ['client.view', 'produit.view', 'livre_police.inscrire'] }), 'permis'],
+  ['cases : d\'un vendeur, dans un autre établissement que le sien', 'P@societe', 'autorisations.cocher', (ids) => ({ user_id: ids.vendA1, etablissement_id: ids.A2, autorisations: ['client.view'] }), 'page.introuvable'],
+  ['cases : d\'un administrateur, là où il n\'est pas affecté', 'P@societe', 'autorisations.cocher', (ids) => ({ user_id: ids.adminSelA, etablissement_id: ids.A2, autorisations: ['client.view'] }), 'page.introuvable'],
+
+  /* Administrateurs */
+  ['administrateur : paramètres de la société sans l\'accès à tous', 'P@societe', 'administrateur.creer', (ids) => ({ nom: 'Ada Admin', tous: false, etablissements: [ids.A1], autorisations_societe: ['societe.parametres.gerer'] }),
+    'refus.administrateurs.parametres_avec_tous', { options: { jeton: JETON } }],
+  ['administrateur : paramètres de la société avec l\'accès à tous', 'P@societe', 'administrateur.creer', () => ({ nom: 'Ada Admin', tous: true, autorisations_societe: ['societe.parametres.gerer'] }), 'permis', {
+    options: { jeton: JETON },
+    verifier: (plateau, reponse) => {
+      assert.deepEqual(lire(plateau, 'autorisations_societe', { user_id: reponse.resultat.id }).map((ligne) => ligne.autorisation), ['societe.parametres.gerer']);
+      assert.equal(lire(plateau, 'identifiants', { user_id: reponse.resultat.id })[0].etablissement_id, null);
+    },
+  }],
+  ['administrateur : aucun établissement choisi', 'P@societe', 'administrateur.creer', () => ({ nom: 'Ada Admin', tous: false, etablissements: [] }), 'refus.administrateurs.portee_vide', { options: { jeton: JETON } }],
+  ['administrateur : un établissement choisi', 'P@societe', 'administrateur.creer', (ids) => ({ nom: 'Ada Admin', tous: false, etablissements: [ids.A2] }), 'permis', {
+    options: { jeton: JETON },
+    verifier: (plateau, reponse) => {
+      const affectations = lire(plateau, 'affectations', { user_id: reponse.resultat.id });
+      assert.deepEqual(affectations.map((ligne) => ligne.etablissement_id), [plateau.ids.A2]);
+      assert.deepEqual(lire(plateau, 'autorisations_societe', { user_id: reponse.resultat.id }).map((ligne) => ligne.autorisation), ['societe.etablissements.gerer']);
+    },
+  }],
+  ['administrateur : un établissement d\'une autre société', 'P@societe', 'administrateur.creer', (ids) => ({ nom: 'Ada Admin', tous: false, etablissements: [ids.B1] }), 'page.introuvable', { options: { jeton: JETON } }],
+  ['administrateur : la portée d\'un vendeur', 'P@societe', 'administrateur.portee', (ids) => ({ user_id: ids.vendA1, tous: true }), 'refus.administrateurs.pas_un_administrateur'],
+  ['administrateur : sans l\'accès à tous, les paramètres de la société partent', 'P@societe', 'administrateur.portee', (ids) => ({ user_id: ids.adminTousA, tous: false, etablissements: [ids.A1] }), 'permis', {
+    avant: (ids) => [['P@societe', 'autorisations.cocher', { user_id: ids.adminTousA, autorisations: ['client.view', 'produit.view'], autorisations_societe: ['societe.etablissements.gerer', 'societe.parametres.gerer'] }]],
+    verifier: (plateau) => {
+      assert.deepEqual(lire(plateau, 'autorisations_societe', { user_id: plateau.ids.adminTousA }).map((ligne) => ligne.autorisation), ['societe.etablissements.gerer']);
+      assert.deepEqual(lire(plateau, 'affectations', { user_id: plateau.ids.adminTousA }).map((ligne) => ligne.etablissement_id), [plateau.ids.A1]);
+    },
+  }],
+
+  /* Établissements : création */
+  ['établissement : SIRET dont la clé est fausse', 'P@societe', 'etablissement.creer', () => creation({ siret: SIRETS.libreA1 }), 'refus.etablissements.siret_invalide'],
+  ['établissement : SIRET de 13 chiffres', 'P@societe', 'etablissement.creer', () => creation({ siret: SIRET_A3.slice(0, 13) }), 'refus.etablissements.siret_invalide'],
+  ['établissement : SIRET avec des espaces', 'P@societe', 'etablissement.creer', () => creation({ siret: `${SIRET_A3.slice(0, 3)} ${SIRET_A3.slice(3, 6)} ${SIRET_A3.slice(6, 9)} ${SIRET_A3.slice(9)}` }), 'permis', {
+    verifier: (plateau, reponse) => {
+      const etablissement = un(plateau, 'etablissements', reponse.resultat.id);
+      assert.equal(etablissement.siret, SIRET_A3);
+      assert.equal(etablissement.territoire, 'metropole');
+      assert.equal(etablissement.est_etablissement_principal, false);
+      assert.deepEqual(reponse.resultat.avertissements, []);
+      assert.equal(lire(plateau, 'sirets_etablissements', { etablissement_id: etablissement.id }).length, 1);
+      assert.equal(lire(plateau, 'periodes_activite', { etablissement_id: etablissement.id }).length, 0, 'la société n\'est pas validée');
+    },
+  }],
+  ['établissement : SIRET d\'une autre société', 'P@societe', 'etablissement.creer', () => creation({ siret: SIRET_DE_B }), 'refus.etablissements.siret_hors_du_siren'],
+  ['établissement : SIRET déjà dans la société', 'P@societe', 'etablissement.creer', () => creation({ code: 'A4' }), 'refus.etablissements.etablissements_siret_par_societe',
+    { avant: () => [['P@societe', 'etablissement.creer', creation()]] }],
+  ['établissement : un autre SIRET', 'P@societe', 'etablissement.creer', () => creation({ code: 'A4', siret: SIRET_A4 }), 'permis', { avant: () => [['P@societe', 'etablissement.creer', creation()]] }],
+  ['établissement : code déjà pris', 'P@societe', 'etablissement.creer', () => creation({ code: 'A1' }), 'refus.etablissements.etablissements_societe_id_code_unique'],
+  ['établissement : code déjà pris, en minuscules', 'P@societe', 'etablissement.creer', () => creation({ code: 'a1' }), 'refus.etablissements.etablissements_societe_id_code_unique'],
+  ['établissement : code d\'un caractère', 'P@societe', 'etablissement.creer', () => creation({ code: 'A' }), 'refus.etablissements.code_invalide'],
+  ['établissement : code de 2 caractères', 'P@societe', 'etablissement.creer', () => creation({ code: 'a3' }), 'permis', {
+    verifier: (plateau, reponse) => assert.equal(un(plateau, 'etablissements', reponse.resultat.id).code, 'A3'),
+  }],
+  ['établissement : code de 10 caractères', 'P@societe', 'etablissement.creer', () => creation({ code: 'ABCDEFGHIJ' }), 'permis'],
+  ['établissement : code de 11 caractères', 'P@societe', 'etablissement.creer', () => creation({ code: 'ABCDEFGHIJK' }), 'refus.etablissements.code_invalide'],
+  ['établissement : code avec un tiret', 'P@societe', 'etablissement.creer', () => creation({ code: 'A-3' }), 'refus.etablissements.code_invalide'],
+  ['établissement : nom vide', 'P@societe', 'etablissement.creer', () => creation({ nom: '' }), 'refus.etablissements.nom_obligatoire'],
+  ['établissement : nom de 150 caractères', 'P@societe', 'etablissement.creer', () => creation({ nom: 'n'.repeat(150) }), 'permis'],
+  ['établissement : nom de 151 caractères', 'P@societe', 'etablissement.creer', () => creation({ nom: 'n'.repeat(151) }), 'refus.etablissements.nom_obligatoire'],
+  ['établissement : ville vide', 'P@societe', 'etablissement.creer', () => creation({ ville: ' ' }), 'refus.etablissements.ville_obligatoire'],
+  ['établissement : ville de 100 caractères', 'P@societe', 'etablissement.creer', () => creation({ ville: 'v'.repeat(100) }), 'permis'],
+  ['établissement : ville de 101 caractères', 'P@societe', 'etablissement.creer', () => creation({ ville: 'v'.repeat(101) }), 'refus.etablissements.ville_obligatoire'],
+  ['établissement : code postal de 4 chiffres', 'P@societe', 'etablissement.creer', () => creation({ code_postal: '6900' }), 'refus.etablissements.code_postal_invalide'],
+  ['établissement : code postal 00100', 'P@societe', 'etablissement.creer', () => creation({ code_postal: '00100' }), 'refus.etablissements.code_postal_invalide'],
+  ['établissement : code postal 01000', 'P@societe', 'etablissement.creer', () => creation({ code_postal: '01000' }), 'permis'],
+  ['établissement : code de commune invalide', 'P@societe', 'etablissement.creer', () => creation({ code_commune: '2C001' }), 'refus.etablissements.commune_invalide'],
+  ['établissement : code de commune de Corse', 'P@societe', 'etablissement.creer', () => creation({ code_postal: '20000', code_commune: '2A004' }), 'permis', { verifier: territoireAttendu('corse') }],
+  ['établissement : code postal de Corse', 'P@societe', 'etablissement.creer', () => creation({ code_postal: '20200' }), 'permis', { verifier: territoireAttendu('corse') }],
+  ['établissement : Monaco', 'P@societe', 'etablissement.creer', () => creation({ code_postal: '98000' }), 'refus.etablissements.territoire_hors_de_piliqi'],
+  ['établissement : Nouvelle-Calédonie', 'P@societe', 'etablissement.creer', () => creation({ code_postal: '98800' }), 'refus.etablissements.territoire_hors_de_piliqi'],
+  ['établissement : commune de Polynésie', 'P@societe', 'etablissement.creer', () => creation({ code_postal: '98714', code_commune: '98735' }), 'refus.etablissements.territoire_hors_de_piliqi'],
+  ['établissement : Saint-Martin', 'P@societe', 'etablissement.creer', () => creation({ code_postal: '97150' }), 'permis', { verifier: territoireAttendu('saint_martin') }],
+  ['établissement : Saint-Barthélemy', 'P@societe', 'etablissement.creer', () => creation({ code_postal: '97133' }), 'permis', { verifier: territoireAttendu('saint_barthelemy') }],
+  ['établissement : Saint-Pierre-et-Miquelon', 'P@societe', 'etablissement.creer', () => creation({ code_postal: '97500' }), 'permis', { verifier: territoireAttendu('saint_pierre_et_miquelon') }],
+  ['établissement : commune de Saint-Martin, code postal de Guadeloupe', 'P@societe', 'etablissement.creer', () => creation({ code_postal: '97150', code_commune: '97801' }), 'permis', { verifier: territoireAttendu('saint_martin') }],
+  ['établissement : Guadeloupe', 'P@societe', 'etablissement.creer', () => creation({ code_postal: '97100' }), 'permis', { verifier: territoireAttendu('guadeloupe') }],
+  ['établissement : Martinique, sans avertissement', 'P@societe', 'etablissement.creer', () => creation({ code_postal: '97200' }), 'permis', { verifier: territoireAttendu('martinique') }],
+  ['établissement : La Réunion', 'P@societe', 'etablissement.creer', () => creation({ code_postal: '97400' }), 'permis', { verifier: territoireAttendu('reunion') }],
+  ['établissement : Guyane, octroi de mer non calculé', 'P@societe', 'etablissement.creer', () => creation({ code_postal: '97300' }), 'permis', { verifier: territoireAttendu('guyane', true) }],
+  ['établissement : Mayotte, octroi de mer non calculé', 'P@societe', 'etablissement.creer', () => creation({ code_postal: '97600' }), 'permis', { verifier: territoireAttendu('mayotte', true) }],
+  ['établissement : objets d\'occasion sans revente d\'articles', 'P@societe', 'etablissement.creer', () => creation({ activites: { objets_occasion: true } }), 'refus.etablissements.etablissements_occasion_avec_articles'],
+  ['établissement : objets d\'occasion avec revente d\'articles', 'P@societe', 'etablissement.creer', () => creation({ activites: { objets_occasion: true, revente_articles: true } }), 'permis'],
+  ['établissement : « Je vends moi-même ici » à la création', 'P@societe', 'etablissement.creer', () => creation({ proprietaire_vend: true, mot_de_passe: motDePasse('pA') }), 'permis', {
+    verifier: (plateau, reponse) => assert.equal(un(plateau, 'etablissements', reponse.resultat.id).proprietaire_vend, true),
+  }],
+  ['établissement : « Je vends moi-même ici » sans le mot de passe', 'P@societe', 'etablissement.creer', () => creation({ proprietaire_vend: true }), 'refus.mot_de_passe.incorrect'],
+  ['établissement : par un administrateur sans l\'accès à tous', 'AS@societe', 'etablissement.creer', () => creation(), 'refus.autorisation:acces_a_tous_les_etablissements', {
+    avant: (ids) => [['P@societe', 'autorisations.cocher', { user_id: ids.adminSelA, etablissement_id: ids.A1, autorisations: ['livre_police.inscrire'], autorisations_societe: ['societe.etablissements.gerer'] }]],
+  }],
+  ['établissement : société qui n\'est plus active', 'P@societe', 'etablissement.creer', () => creation(), 'refus.societe.pas_active', { avant: () => [ecrireDirectement('societes', 'A', { statut: 'suspendue' })] }],
+
+  /* Établissements : paramètres */
+  ['paramètres : adresse de 255 caractères', 'P@A1', 'etablissement.modifier', (ids) => ({ etablissement_id: ids.A1, adresse: 'a'.repeat(255) }), 'permis'],
+  ['paramètres : adresse de 256 caractères', 'P@A1', 'etablissement.modifier', (ids) => ({ etablissement_id: ids.A1, adresse: 'a'.repeat(256) }), 'refus.etablissements.adresse_invalide'],
+  ['paramètres : complément d\'adresse de 256 caractères', 'P@A1', 'etablissement.modifier', (ids) => ({ etablissement_id: ids.A1, complement_adresse: 'a'.repeat(256) }), 'refus.etablissements.adresse_invalide'],
+  ['paramètres : e-mail invalide', 'P@A1', 'etablissement.modifier', (ids) => ({ etablissement_id: ids.A1, email: 'pas-une-adresse' }), 'refus.etablissements.email_invalide'],
+  ['paramètres : e-mail valide', 'P@A1', 'etablissement.modifier', (ids) => ({ etablissement_id: ids.A1, email: 'Contact@Exemple.fr' }), 'permis', {
+    verifier: (plateau) => assert.equal(un(plateau, 'etablissements', plateau.ids.A1).email, 'contact@exemple.fr'),
+  }],
+  ['paramètres : téléphone de 5 caractères', 'P@A1', 'etablissement.modifier', (ids) => ({ etablissement_id: ids.A1, telephone: '12345' }), 'refus.etablissements.telephone_invalide'],
+  ['paramètres : téléphone de 6 caractères', 'P@A1', 'etablissement.modifier', (ids) => ({ etablissement_id: ids.A1, telephone: '123456' }), 'permis'],
+  ['paramètres : téléphone avec des lettres', 'P@A1', 'etablissement.modifier', (ids) => ({ etablissement_id: ids.A1, telephone: '01 23 AB 45' }), 'refus.etablissements.telephone_invalide'],
+  ['paramètres : téléphone international', 'P@A1', 'etablissement.modifier', (ids) => ({ etablissement_id: ids.A1, telephone: '+33 1 23 45 67 89' }), 'permis'],
+  ['paramètres : délai de paiement de -1 jour', 'P@A1', 'etablissement.modifier', (ids) => ({ etablissement_id: ids.A1, delai_paiement_jours: -1 }), 'refus.etablissements.delai_de_paiement'],
+  ['paramètres : délai de paiement de 0 jour', 'P@A1', 'etablissement.modifier', (ids) => ({ etablissement_id: ids.A1, delai_paiement_jours: 0 }), 'permis'],
+  ['paramètres : délai de paiement de 60 jours', 'P@A1', 'etablissement.modifier', (ids) => ({ etablissement_id: ids.A1, delai_paiement_jours: 60 }), 'permis'],
+  ['paramètres : délai de paiement de 61 jours', 'P@A1', 'etablissement.modifier', (ids) => ({ etablissement_id: ids.A1, delai_paiement_jours: 61 }), 'refus.etablissements.delai_de_paiement'],
+  ['paramètres : délai de paiement non entier', 'P@A1', 'etablissement.modifier', (ids) => ({ etablissement_id: ids.A1, delai_paiement_jours: 1.5 }), 'refus.etablissements.delai_de_paiement'],
+  ['paramètres : aucun délai de relance', 'P@A1', 'etablissement.modifier', (ids) => ({ etablissement_id: ids.A1, delais_relance: [] }), 'refus.etablissements.delais_de_relance'],
+  ['paramètres : relance à 0 jour', 'P@A1', 'etablissement.modifier', (ids) => ({ etablissement_id: ids.A1, delais_relance: [0] }), 'refus.etablissements.delais_de_relance'],
+  ['paramètres : relance à 1 jour', 'P@A1', 'etablissement.modifier', (ids) => ({ etablissement_id: ids.A1, delais_relance: [1] }), 'permis'],
+  ['paramètres : relance à 365 jours', 'P@A1', 'etablissement.modifier', (ids) => ({ etablissement_id: ids.A1, delais_relance: [365] }), 'permis'],
+  ['paramètres : relance à 366 jours', 'P@A1', 'etablissement.modifier', (ids) => ({ etablissement_id: ids.A1, delais_relance: [366] }), 'refus.etablissements.delais_de_relance'],
+  ['paramètres : deux relances le même jour', 'P@A1', 'etablissement.modifier', (ids) => ({ etablissement_id: ids.A1, delais_relance: [10, 10] }), 'refus.etablissements.delais_de_relance'],
+  ['paramètres : cinq relances', 'P@A1', 'etablissement.modifier', (ids) => ({ etablissement_id: ids.A1, delais_relance: [1, 2, 3, 4, 5] }), 'permis'],
+  ['paramètres : six relances', 'P@A1', 'etablissement.modifier', (ids) => ({ etablissement_id: ids.A1, delais_relance: [1, 2, 3, 4, 5, 6] }), 'refus.etablissements.delais_de_relance'],
+  ['paramètres : mention vide', 'P@A1', 'etablissement.modifier', (ids) => ({ etablissement_id: ids.A1, mention_escompte: '' }), 'refus.etablissements.mention_obligatoire'],
+  ['paramètres : mention de 500 caractères', 'P@A1', 'etablissement.modifier', (ids) => ({ etablissement_id: ids.A1, mention_penalites_retard: 'm'.repeat(500) }), 'permis'],
+  ['paramètres : mention de 501 caractères', 'P@A1', 'etablissement.modifier', (ids) => ({ etablissement_id: ids.A1, mention_indemnite_recouvrement: 'm'.repeat(501) }), 'refus.etablissements.mention_obligatoire'],
+  ['paramètres : code postal invalide', 'P@A1', 'etablissement.modifier', (ids) => ({ etablissement_id: ids.A1, code_postal: 'abcde' }), 'refus.etablissements.code_postal_invalide'],
+  ['paramètres : déménagement dans le même territoire', 'P@A1', 'etablissement.modifier', (ids) => ({ etablissement_id: ids.A1, code_postal: '13001' }), 'permis'],
+  ['paramètres : déménagement dans un autre territoire', 'P@A1', 'etablissement.modifier', (ids) => ({ etablissement_id: ids.A1, code_postal: '97150' }), 'refus.etablissements.territoire_change'],
+  ['paramètres : déménagement en Corse', 'P@societe', 'etablissement.modifier', (ids) => ({ etablissement_id: ids.A1, code_postal: '20000', code_commune: '2A004' }), 'refus.etablissements.territoire_change'],
+  ['paramètres : le nom, depuis le panneau', 'R@A1', 'etablissement.modifier', (ids) => ({ etablissement_id: ids.A1, nom: 'Nouveau nom' }), 'refus.autorisation:societe.etablissements.gerer'],
+  ['paramètres : le nom et le code, depuis l\'espace de la société', 'P@societe', 'etablissement.modifier', (ids) => ({ etablissement_id: ids.A1, nom: 'Nouveau nom', code: 'n1' }), 'permis', {
+    verifier: (plateau, reponse) => {
+      assert.deepEqual(reponse.resultat.champs_changes, ['code', 'nom']);
+      assert.equal(un(plateau, 'etablissements', plateau.ids.A1).code, 'N1');
+    },
+  }],
+  ['paramètres : le code d\'un autre établissement', 'P@societe', 'etablissement.modifier', (ids) => ({ etablissement_id: ids.A1, code: 'A2' }), 'refus.etablissements.etablissements_societe_id_code_unique'],
+  ['paramètres : établissement fermé', 'P@societe', 'etablissement.modifier', (ids) => ({ etablissement_id: ids.A2, ville: 'Lyon' }), 'refus.etablissements.ferme', { avant: (ids) => [fermerA2(ids)] }],
+
+  /* Établissements : activités, « Je vends moi-même ici », fermeture */
+  ['activités : objets d\'occasion sans revente d\'articles', 'P@societe', 'etablissement.activites', (ids) => ({ etablissement_id: ids.A2, activites: { objets_occasion: true } }), 'refus.etablissements.etablissements_occasion_avec_articles'],
+  ['activités : établissement fermé', 'P@societe', 'etablissement.activites', (ids) => ({ etablissement_id: ids.A2, activites: { restauration: true } }), 'refus.etablissements.ferme', { avant: (ids) => [fermerA2(ids)] }],
+  ['activités : décocher les objets d\'occasion retire le livre de police', 'P@societe', 'etablissement.activites', (ids) => ({ etablissement_id: ids.A1, activites: { revente_articles: true } }), 'permis', {
+    verifier: (plateau, reponse) => {
+      assert.equal(reponse.resultat.autorisations_retirees, 1);
+      assert.equal(lire(plateau, 'autorisations_affectations', { affectation_id: plateau.ids.affAdminSelA }).length, 0);
+    },
+  }],
+  ['activités : décocher la revente retire les cases d\'articles', 'P@societe', 'etablissement.activites', (ids) => ({ etablissement_id: ids.A1, activites: {} }), 'permis', {
+    verifier: (plateau) => {
+      assert.deepEqual(lire(plateau, 'autorisations_affectations', { affectation_id: plateau.ids.affVendA1 }).map((ligne) => ligne.autorisation), ['client.view']);
+      assert.deepEqual(lire(plateau, 'autorisations_affectations', { affectation_id: plateau.ids.affAdminTousA }).map((ligne) => ligne.autorisation), ['client.view']);
+    },
+  }],
+  ['je vends : cocher dans un établissement fermé', 'P@societe', 'etablissement.proprietaire_vend', (ids) => ({ etablissement_id: ids.A2, coche: true, mot_de_passe: motDePasse('pA') }), 'refus.etablissements.ferme', { avant: (ids) => [fermerA2(ids)] }],
+  ['je vends : décocher dans un établissement fermé', 'P@societe', 'etablissement.proprietaire_vend', (ids) => ({ etablissement_id: ids.A2, coche: false, mot_de_passe: motDePasse('pA') }), 'permis', {
+    avant: (ids) => [fermerA2(ids)],
+    verifier: (plateau, reponse) => assert.equal(reponse.confirmation.cle_message, 'confirmation.etablissement.proprietaire_vend.decoche'),
+  }],
+  ['fermeture : deux fois', 'P@societe', 'etablissement.fermer', (ids) => ({ etablissement_id: ids.A2, motif: 'cessation', mot_de_passe: motDePasse('pA') }), 'refus.etablissements.deja_ferme', { avant: (ids) => [fermerA2(ids)] }],
+  ['fermeture : la période d\'activité ouverte se ferme', 'P@societe', 'etablissement.fermer', (ids) => ({ etablissement_id: ids.A1, motif: 'cessation', mot_de_passe: motDePasse('pA') }), 'permis', {
+    verifier: (plateau) => {
+      const periode = un(plateau, 'periodes_activite', plateau.ids.periodeA1);
+      assert.equal(periode.fin, plateau.horloge.instant);
+      assert.equal(periode.motif_fin, 'cessation');
+    },
+  }],
+  ['réouverture : un établissement ouvert', 'P@societe', 'etablissement.rouvrir', (ids) => ({ etablissement_id: ids.A1, mot_de_passe: motDePasse('pA') }), 'refus.etablissements.pas_ferme'],
+  ['réouverture : un établissement cédé', 'P@societe', 'etablissement.rouvrir', (ids) => ({ etablissement_id: ids.A2, mot_de_passe: motDePasse('pA') }), 'refus.etablissements.ne_se_rouvre_pas',
+    { avant: () => [ecrireDirectement('etablissements', 'A2', { statut: 'ferme', motif_fermeture: 'cession' })] }],
+  ['réouverture : société qui n\'est plus active', 'P@societe', 'etablissement.rouvrir', (ids) => ({ etablissement_id: ids.A2, mot_de_passe: motDePasse('pA') }), 'refus.societe.pas_active',
+    { avant: (ids) => [fermerA2(ids), ecrireDirectement('societes', 'A', { statut: 'suspendue' })] }],
+
+  /* Notifications */
+  ['notification : absente', 'P@societe', 'notification.lue', () => ({ notification_id: uuidFictif(4) }), 'page.introuvable'],
+  ['notification : celle du propriétaire d\'une autre société', 'P@societe', 'notification.lue', (ids, plateau) => ({ notification_id: lire(plateau, 'notifications', { notifiable_id: ids.pB })[0].id }),
+    'page.introuvable', { avant: (ids) => [['public', 'connexion.demonstration', { user_id: ids.vendB1 }]] }],
+  ['notification : forgée d\'un autre type', 'P@societe', 'notification.lue', (ids) => ({ notification_id: ids.pA }), 'page.introuvable'],
+  ['notification : lue, puis relue', 'P@societe', 'notification.lue', () => ({ notification_id: uuidFictif(3) }), 'permis', {
+    avant: () => [['P@societe', 'notification.lue', { notification_id: uuidFictif(3) }]],
+    verifier: (plateau) => assert.equal(un(plateau, 'notifications', uuidFictif(3)).read_at, plateau.horloge.instant),
+  }],
+];
+
+/** Vérifie le territoire écrit, et l'avertissement de l'octroi de mer en Guyane et à Mayotte seulement. */
+function territoireAttendu(territoire, avertissement = false) {
+  return (plateau, reponse) => {
+    assert.equal(un(plateau, 'etablissements', reponse.resultat.id).territoire, territoire);
+    assert.deepEqual(reponse.resultat.avertissements, avertissement ? [{ cle_message: 'avertissement.etablissements.octroi_de_mer_non_calcule', parametres: {} }] : []);
+    reponse.resultat.avertissements.forEach((message) => verifierLeTexte(plateau.texte(message)));
+  };
+}
+
+SCENARIOS.forEach(([nom, session, geste, donnees, attendu, { avant = () => [], options = {}, verifier = null } = {}]) => {
+  test(`scénario : ${nom}`, async () => {
+    const plateau = await ouvrirUnePage();
+    await preparer(plateau, avant(plateau.ids));
+    plateau.connecter(session);
+    const photo = plateau.photo();
+    const reponse = await plateau.appeler(geste, donnees(plateau.ids, plateau), options);
+    verifierLaReponse(plateau, reponse, attendu, photo);
+    if (verifier !== null) {
+      verifier(plateau, reponse);
+      assert.deepEqual(plateau.consignes, []);
+    }
+  });
+});
+
+/* ---------- 3. La couverture des refus ---------- */
+
+/** Les clés atteintes par un autre fichier de tests. */
+const ATTEINTES_AILLEURS = Object.freeze({
+  'refus.base.quota': 'persistance.test.js',
+  'refus.base.structure': 'serveur.test.js',
+  'refus.jeton.autre_demande': 'jetons.test.js',
+});
+
+/** Les clés défensives : le chemin du geste est fermé avant elles ; le test le montre. */
+const CLES_DEFENSIVES = Object.freeze({
+  'refus.administrateurs.pas_dans_un_cabinet': async () => {
+    const plateau = await ouvrirUnePage({ session: 'CP@cabinet' });
+    const reponse = await plateau.appeler('administrateur.creer', { nom: 'Ada Admin', tous: true }, { jeton: JETON });
+    assert.equal(reponse.refus.cle_message, 'page.pas_ouverte', 'un cabinet n\'a pas d\'espace de société : administrateur.creer ne s\'y ouvre pas');
+    const ici = await ouvrirUnePage({ session: 'CP@C1' });
+    assert.equal((await ici.appeler('administrateur.creer', { nom: 'Ada Admin', tous: true }, { jeton: JETON })).refus.cle_message, 'page.pas_ouverte');
+  },
+});
+
+test('chaque clé refus.* du catalogue est atteinte, ou défensive et fermée avant elle', async () => {
+  for (const verifier of Object.values(CLES_DEFENSIVES)) {
+    await verifier();
+  }
+  const refus = Object.keys(leCatalogue()).filter((cle) => cle.startsWith('refus.') || cle === 'demonstration.pas_encore');
+  const manquantes = refus.filter((cle) => !ATTEINTES.has(cle) && !Object.prototype.hasOwnProperty.call(ATTEINTES_AILLEURS, cle)
+    && !Object.prototype.hasOwnProperty.call(CLES_DEFENSIVES, cle));
+  assert.deepEqual(manquantes, []);
+  Object.keys(ATTEINTES_AILLEURS).forEach((cle) => assert.ok(refus.includes(cle), cle));
+  Object.keys(CLES_DEFENSIVES).forEach((cle) => assert.ok(refus.includes(cle), cle));
+});

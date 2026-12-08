@@ -1,5 +1,6 @@
 /* Chargement de la base de la maquette pour les tests Node (plan, 1.17) : les fichiers de demo/base/, dans l'ordre de
-   build.py, dans un contexte vm à part ; les lignes des référentiels, lues dans cahier/2 par generer_schema.py.
+   build.py, dans un contexte vm à part (le moteur seul, ou toute la page avec son catalogue des messages) ; les lignes
+   des référentiels, lues dans cahier/2 par generer_schema.py.
    Ce fichier n'est pas un test : node --test ne lance que les fichiers *.test.js. */
 'use strict';
 
@@ -42,6 +43,67 @@ function chargerLaBase({ parties = true } = {}) {
     Introuvable, ErreurTechnique })`, contexte);
 }
 
+/** Les fichiers de la page dans l'ordre de build.py (plan, 1.2), sans ceux des modules à venir. */
+const FICHIERS_DE_LA_PAGE = Object.freeze([
+  'empreinte.js', 'numeros.js', 'schema.js', 'sql.js', 'declencheurs.js', ...PARTIES, 'moteur.js', 'referentiels.js',
+  'session.js', 'lire.js', 'lectures-permises.js', 'autorisations.js', 'messages.js', 'gestes.js', 'gestes/m01.js',
+  'serveur.js', 'persistance.js', 'onglets.js',
+]);
+const CATALOGUE = path.join(DOSSIER_DE_LA_MAQUETTE, 'demo', 'messages-fr.json');
+
+const scripts = new Map();
+function script(fichier) {
+  if (!scripts.has(fichier)) {
+    scripts.set(fichier, new vm.Script(source(fichier), { filename: fichier }));
+  }
+  return scripts.get(fichier);
+}
+
+let catalogue = null;
+/** Le catalogue des messages, tel que build.py l'intégrera (constante MESSAGES_FR). */
+function leCatalogue() {
+  if (catalogue === null) {
+    catalogue = JSON.parse(fs.readFileSync(CATALOGUE, 'utf8'));
+  }
+  return catalogue;
+}
+
+/**
+ * Aucun test ne dépend du hasard ni de l'heure réelle : dans la page, Math.random, Date.now et new Date() sans
+ * argument lèvent une erreur ; new Date(instant) reste permis (calculs sur un instant donné). La page n'a ni crypto ni
+ * minuterie.
+ */
+const SANS_HASARD_NI_HEURE_REELLE = new vm.Script(`(() => {
+  const interdit = (nom) => () => { throw new Error('la base de la maquette ne lit ni le hasard ni l\\'heure réelle : ' + nom); };
+  Math.random = interdit('Math.random');
+  const DateDuMoteur = Date;
+  class DateSansHeureReelle extends DateDuMoteur {
+    constructor(...valeurs) {
+      if (valeurs.length === 0) {
+        interdit('new Date()')();
+      }
+      super(...valeurs);
+    }
+  }
+  DateSansHeureReelle.now = interdit('Date.now');
+  globalThis.Date = DateSansHeureReelle;
+})();`, { filename: 'sans-hasard-ni-heure-reelle.js' });
+
+/**
+ * Une page neuve, comme un onglet : tous les fichiers de base/ dans l'ordre de build.py, avec le catalogue des
+ * messages, dans un contexte vm à part, sans hasard ni heure réelle. `console` reçoit ce que la page inscrirait à la
+ * console. Rend les noms globaux de la page.
+ */
+function chargerLaPage({ console: consoleDeLaPage = { error: () => {} } } = {}) {
+  const contexte = vm.createContext({ console: consoleDeLaPage });
+  SANS_HASARD_NI_HEURE_REELLE.runInContext(contexte);
+  vm.runInContext(`const MESSAGES_FR = Object.freeze(${JSON.stringify(leCatalogue())});`, contexte, { filename: 'messages-fr.json' });
+  FICHIERS_DE_LA_PAGE.forEach((fichier) => script(fichier).runInContext(contexte));
+  return vm.runInContext(`({ SCHEMA, SqlPredicat, DECLENCHEURS, Moteur, RefusBase, RefusMetier, RefusAutorisation, Introuvable,
+    ErreurTechnique, Empreinte, Numeros, REFERENTIELS, __base, Session, Lire, LP, Autorisations, Messages, GESTES, serveur,
+    Persistance, Onglets, MESSAGES_FR, globalThis })`, contexte);
+}
+
 const referentiels = new Map();
 /** Les lignes de la liste « - Lignes : » d'un référentiel de cahier/2, lues par generer_schema.py (sans __pycache__). */
 function lignesDuReferentiel(table) {
@@ -60,4 +122,6 @@ function lignesDuReferentiel(table) {
   return referentiels.get(table);
 }
 
-module.exports = { chargerLaBase, lignesDuReferentiel, TABLES_DU_MODULE_1, DOSSIER_DE_LA_BASE, CAHIER_2 };
+module.exports = {
+  chargerLaBase, chargerLaPage, leCatalogue, lignesDuReferentiel, TABLES_DU_MODULE_1, FICHIERS_DE_LA_PAGE, DOSSIER_DE_LA_BASE, CAHIER_2, CATALOGUE,
+};

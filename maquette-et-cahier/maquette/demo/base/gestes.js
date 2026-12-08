@@ -1,0 +1,299 @@
+/* Le catalogue fermé des gestes qui écrivent (plan, 1.9) et les outils de leurs actions.
+
+   Chaque geste se déclare une fois, par GESTES.declarer(nom, definition) :
+   - espace : l'espace, ou la liste des espaces, que la session doit avoir (public, lien, etablissement, societe,
+     cabinet) ;
+   - autorisation : la clé d'un référentiel que le compte doit avoir dans l'établissement de la session (ou dans la
+     société), une fonction (session, donnees, tx) => clé manquante ou null, ou null quand l'action contrôle elle-même
+     l'autorisation, après avoir trouvé sa cible dans la portée ;
+   - jeton : 'etablissement' (actions_traitees), 'societe' (actions_traitees_de_la_societe) ou null ;
+   - avant : appel asynchrone à un service simulé, fait avant la transaction, dont le résultat s'ajoute aux données
+     (facultatif) ;
+   - session : vrai pour les seuls gestes qui changent la session (connexion.*, espace.ouvrir, deconnexion) : leur
+     résultat porte la nouvelle session (null pour l'effacer) ;
+   - action(tx, donnees, session, outils) : l'écriture, synchrone, dans la transaction du moteur ; rend le résultat ;
+   - rejouer(tx, trace, session, outils) : le résultat d'une demande déjà traitée, rendu sans rien écrire
+     (facultatif ; sinon { type, id } de la trace) ;
+   - confirmation(resultat, donnees) : la clé et les paramètres du message de confirmation (facultatif).
+
+   Les outils d'une action (__base.outils) : lectures dans la portée de la session sur la transaction, contrôles des
+   saisies, mot de passe, tirage d'un identifiant, journal d'audit chaîné, notifications. */
+const GESTES = (() => {
+  'use strict';
+
+  const ESPACES = Object.freeze(['public', 'lien', 'etablissement', 'societe', 'cabinet']);
+  const CHAMPS = Object.freeze(['espace', 'autorisation', 'jeton', 'avant', 'session', 'action', 'rejouer', 'confirmation']);
+  const catalogue = new Map();
+
+  function erreur(texte) {
+    return new ErreurTechnique(`GESTES : ${texte}`, { motif: 'gestes' });
+  }
+
+  /** Déclare un geste, une seule fois ; sa définition est gelée. */
+  function declarer(nom, definition) {
+    if (typeof nom !== 'string' || !/^[a-z_]+(\.[a-z_]+)*$/u.test(nom) || nom.length > 40) {
+      throw erreur(`nom de geste invalide : ${nom}`);
+    }
+    if (catalogue.has(nom)) {
+      throw erreur(`geste déjà déclaré : ${nom}`);
+    }
+    if (definition === null || typeof definition !== 'object') {
+      throw erreur(`${nom} : la définition est un objet`);
+    }
+    Object.keys(definition).forEach((champ) => {
+      if (!CHAMPS.includes(champ)) {
+        throw erreur(`${nom} : champ inconnu ${champ}`);
+      }
+    });
+    const espaces = Array.isArray(definition.espace) ? definition.espace : [definition.espace];
+    if (espaces.length === 0 || espaces.some((espace) => !ESPACES.includes(espace))) {
+      throw erreur(`${nom} : espace inconnu`);
+    }
+    const autorisation = definition.autorisation === undefined ? null : definition.autorisation;
+    if (autorisation !== null && typeof autorisation !== 'string' && typeof autorisation !== 'function') {
+      throw erreur(`${nom} : autorisation est une clé, une fonction ou null`);
+    }
+    const jeton = definition.jeton === undefined ? null : definition.jeton;
+    if (![null, 'etablissement', 'societe'].includes(jeton)) {
+      throw erreur(`${nom} : jeton vaut etablissement, societe ou null`);
+    }
+    if (jeton === 'etablissement' && espaces.some((espace) => espace !== 'etablissement')) {
+      throw erreur(`${nom} : un jeton d'établissement n'existe que dans le panneau d'un établissement`);
+    }
+    if (typeof definition.action !== 'function') {
+      throw erreur(`${nom} : action est une fonction`);
+    }
+    ['avant', 'rejouer', 'confirmation'].forEach((champ) => {
+      if (definition[champ] !== undefined && definition[champ] !== null && typeof definition[champ] !== 'function') {
+        throw erreur(`${nom} : ${champ} est une fonction ou null`);
+      }
+    });
+    if (definition.session !== undefined && typeof definition.session !== 'boolean') {
+      throw erreur(`${nom} : session est un booléen`);
+    }
+    catalogue.set(nom, Object.freeze({
+      nom,
+      espaces: Object.freeze([...espaces]),
+      autorisation,
+      jeton,
+      avant: definition.avant || null,
+      session: definition.session === true,
+      action: definition.action,
+      rejouer: definition.rejouer || null,
+      confirmation: definition.confirmation || null,
+    }));
+  }
+
+  /** La définition d'un geste, ou null s'il n'est pas au catalogue. */
+  function definition(nom) {
+    return typeof nom === 'string' && catalogue.has(nom) ? catalogue.get(nom) : null;
+  }
+
+  /** Les noms des gestes du catalogue, triés. */
+  function noms() {
+    return Object.freeze([...catalogue.keys()].sort());
+  }
+
+  return Object.freeze({ ESPACES, declarer, definition, noms });
+})();
+
+__base.definir('outils', (() => {
+  'use strict';
+
+  const CLE_DU_JOURNAL = 'piliqi-demonstration';
+  const CLE_ID_DU_JOURNAL = 'demonstration';
+  const DUREES_DE_CONSERVATION_EN_ANNEES = Object.freeze({ operations: 10, acces: 5, verification: null });
+  const IDENTIFIANTS_TRIVIAUX = Object.freeze(['12345678', '23456789', '98765432', '87654321', '76543210']);
+  const ESSAIS_D_IDENTIFIANT = 1000;
+
+  function refus(cle, parametres = {}) {
+    return new RefusMetier({ cle_message: cle, parametres });
+  }
+
+  /** Un identifiant de ligne d'une saisie : un entier positif, sinon la cible est introuvable (comme un id absent). */
+  function entier(valeur) {
+    if (!Number.isSafeInteger(valeur) || valeur <= 0) {
+      throw new Introuvable();
+    }
+    return valeur;
+  }
+
+  /** Un booléen d'une saisie ; un autre type est un défaut de l'écran. */
+  function booleen(valeur, nom) {
+    if (typeof valeur !== 'boolean') {
+      throw new ErreurTechnique(`saisie : ${nom} est un booléen`, { motif: 'saisie' });
+    }
+    return valeur;
+  }
+
+  /** Une liste de textes d'une saisie, sans doublon ; un autre type est un défaut de l'écran. */
+  function listeDeTextes(valeur, nom) {
+    if (!Array.isArray(valeur) || valeur.some((element) => typeof element !== 'string')) {
+      throw new ErreurTechnique(`saisie : ${nom} est une liste de textes`, { motif: 'saisie' });
+    }
+    return [...new Set(valeur)].sort();
+  }
+
+  /** Un texte obligatoire, sans espaces autour, d'au plus `maximum` caractères ; sinon le refus `cle`. */
+  function texteObligatoire(valeur, maximum, cle) {
+    if (typeof valeur !== 'string') {
+      throw refus(cle);
+    }
+    const nettoye = valeur.trim();
+    if (nettoye === '' || Array.from(nettoye).length > maximum) {
+      throw refus(cle);
+    }
+    return nettoye;
+  }
+
+  /** Un texte facultatif : null quand il est vide ; sinon comme texteObligatoire. */
+  function texteFacultatif(valeur, maximum, cle) {
+    if (valeur === undefined || valeur === null || (typeof valeur === 'string' && valeur.trim() === '')) {
+      return null;
+    }
+    return texteObligatoire(valeur, maximum, cle);
+  }
+
+  /** Refuse un mot de passe qui n'est pas celui du compte (geste qui le redemande). */
+  function exigerLeMotDePasse(compte, motDePasse) {
+    if (!Empreinte.verifierMotDePasse(typeof motDePasse === 'string' ? motDePasse : '', compte.password)) {
+      throw refus('refus.mot_de_passe.incorrect');
+    }
+  }
+
+  /**
+   * La règle d'un mot de passe choisi par la personne (comptes-et-equipe.md) : au moins 8 caractères ; ni l'identifiant
+   * du compte, ni une chaîne qui le contient ; ni un seul caractère répété ; ni une suite de chiffres croissante ou
+   * décroissante. Le premier reproche refuse le geste.
+   */
+  function exigerLaRegleDuMotDePasse(motDePasse, identifiant) {
+    if (typeof motDePasse !== 'string' || Array.from(motDePasse).length < 8) {
+      throw refus('refus.mot_de_passe.trop_court');
+    }
+    if (identifiant !== null && identifiant !== '' && motDePasse.includes(identifiant)) {
+      throw refus('refus.mot_de_passe.identifiant');
+    }
+    if (/^(.)\1*$/su.test(motDePasse)) {
+      throw refus('refus.mot_de_passe.repete');
+    }
+    if (/^[0-9]{2,}$/u.test(motDePasse)) {
+      const pas = Number(motDePasse[1]) - Number(motDePasse[0]);
+      if (Math.abs(pas) === 1 && Array.from(motDePasse).every((chiffre, rang) => rang === 0 || Number(chiffre) - Number(motDePasse[rang - 1]) === pas)) {
+        throw refus('refus.mot_de_passe.suite');
+      }
+    }
+  }
+
+  /**
+   * Tire l'identifiant de connexion d'un nouveau compte, de 10 000 000 à 99 999 999, depuis une graine (la maquette ne
+   * tire rien au hasard) : jamais une valeur triviale, jamais une valeur déjà prise. Le contrôle de l'unicité, qui dans
+   * PILIQI se fait par l'index unique dans un point de sauvegarde, se fait ici par le moteur avant l'insertion : il ne
+   * rend qu'un oui ou un non et ne se montre jamais.
+   */
+  function tirerIdentifiant(tx, graine) {
+    for (let essai = 0; essai < ESSAIS_D_IDENTIFIANT; essai += 1) {
+      const valeur = String(10000000 + (parseInt(Empreinte.sha256(`identifiant:${graine}:${essai}`).slice(0, 12), 16) % 90000000));
+      const trivial = /^(\d)\1{7}$/u.test(valeur) || IDENTIFIANTS_TRIVIAUX.includes(valeur);
+      if (!trivial && tx.lire('identifiants', { identifiant: valeur }).length === 0) {
+        return valeur;
+      }
+    }
+    throw new ErreurTechnique('aucun identifiant libre n\'a pu être tiré', { motif: 'identifiant' });
+  }
+
+  /** L'instant `n` années plus tard, au même jour et à la même heure UTC (un 29 février passe au 1er mars). */
+  function ajouterDesAnnees(instant, annees) {
+    const date = new Date(instant);
+    date.setUTCFullYear(date.getUTCFullYear() + annees);
+    return date.toISOString();
+  }
+
+  function sansValeurIndefinie(valeurs) {
+    return valeurs === null ? null : JSON.parse(Empreinte.json(valeurs));
+  }
+
+  /**
+   * Inscrit une entrée au journal d'audit, chaînée dans sa chaîne (l'établissement, ou la société quand
+   * etablissement_id est null) et sa catégorie : séquence suivante de la tête, empreinte HMAC-SHA256 de l'empreinte
+   * précédente, d'un saut de ligne et du contenu canonique (comme JournalAudit de PILIQI, avec la clé publique de la
+   * démonstration ; la vraie signature est vérifiée à l'étape 15). Jamais un identifiant ni un mot de passe dans les
+   * valeurs. Rend l'entrée.
+   */
+  function auditer(tx, { societeId, etablissementId = null, categorie, action, auteur = null, origine = 'membre', cibleType = null, cibleId = null, anciennes = null, nouvelles = null }) {
+    if (!Object.prototype.hasOwnProperty.call(DUREES_DE_CONSERVATION_EN_ANNEES, categorie)) {
+      throw new ErreurTechnique(`catégorie d'audit inconnue : ${categorie}`, { motif: 'audit' });
+    }
+    const maintenant = tx.maintenant();
+    const chaine = (ligne) => ligne.societe_id === societeId && ligne.categorie === categorie
+      && (etablissementId === null ? ligne.etablissement_id === null : ligne.etablissement_id === etablissementId);
+    let tete = tx.lire('tetes_journal_audit', chaine)[0] || null;
+    if (tete === null) {
+      tete = tx.inserer('tetes_journal_audit', {
+        societe_id: societeId, etablissement_id: etablissementId, categorie, sequence: 0, empreinte: null, created_at: maintenant, updated_at: maintenant,
+      });
+    }
+    const duree = DUREES_DE_CONSERVATION_EN_ANNEES[categorie];
+    const contenu = {
+      societe_id: societeId,
+      etablissement_id: etablissementId,
+      categorie,
+      sequence: tete.sequence + 1,
+      origine,
+      auteur_id: auteur === null ? null : auteur.id,
+      auteur_libelle: auteur === null ? null : auteur.name,
+      action,
+      cible_type: cibleType,
+      cible_id: cibleId,
+      anciennes_valeurs: sansValeurIndefinie(anciennes),
+      nouvelles_valeurs: sansValeurIndefinie(nouvelles),
+      justification: null,
+      operateur: null,
+      cle_id: CLE_ID_DU_JOURNAL,
+      expire_le: duree === null ? null : ajouterDesAnnees(maintenant, duree),
+      created_at: maintenant,
+    };
+    const empreinte = Empreinte.hmac(CLE_DU_JOURNAL, `${tete.empreinte === null ? '' : tete.empreinte}\n${Empreinte.json(contenu)}`);
+    const entree = tx.inserer('journal_audit', { ...contenu, empreinte });
+    tx.modifier('tetes_journal_audit', tete.id, { sequence: entree.sequence, empreinte, updated_at: maintenant });
+    return entree;
+  }
+
+  /**
+   * Prévient les destinataires d'un événement (LP-16) : une notification par destinataire, de type
+   * notification.<événement>, dont les données sont la clé du message et ses paramètres (jamais un identifiant).
+   * L'identifiant de la notification se tire de l'événement, de sa cible, de l'instant et de son rang, et passe une
+   * valeur déjà prise.
+   */
+  function prevenir(tx, acteur, evenement, { etablissementId = null, cibleId = null, parametres = {} } = {}) {
+    const destinataires = __base.lp.destinatairesNotifications(tx, acteur, { evenement, etablissement_id: etablissementId });
+    const maintenant = tx.maintenant();
+    return destinataires.map(({ user_id: destinataire }, rang) => {
+      let essai = 0;
+      let id = null;
+      do {
+        id = Empreinte.uuid(`notifications:${evenement}:${destinataire}:${cibleId}:${maintenant}:${rang}:${essai}`);
+        essai += 1;
+      } while (tx.un('notifications', id) !== null);
+      return tx.inserer('notifications', {
+        id,
+        type: `notification.${evenement}`,
+        notifiable_type: 'users',
+        notifiable_id: destinataire,
+        data: { cle_message: `notification.${evenement}`, parametres },
+        read_at: null,
+        created_at: maintenant,
+        updated_at: maintenant,
+      });
+    });
+  }
+
+  /** Les lectures dans la portée de la session, sur la transaction en cours (les écritures de l'action comprises). */
+  function lirePour(tx, session) {
+    return __base.lectures.creer(() => ({ lecteur: tx, portee: __base.sessions.porteeDe(tx, session) }));
+  }
+
+  return Object.freeze({
+    refus, entier, booleen, listeDeTextes, texteObligatoire, texteFacultatif, exigerLeMotDePasse, exigerLaRegleDuMotDePasse,
+    tirerIdentifiant, ajouterDesAnnees, auditer, prevenir, lirePour,
+  });
+})());

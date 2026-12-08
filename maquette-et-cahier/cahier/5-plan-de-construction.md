@@ -168,7 +168,7 @@ Trois panneaux Filament, chacun avec son locataire lu dans l'adresse par son `uu
 - Panneau `societe` : `acc` → accueil ; `fin` + `t` → `finances/<t>` ; `ventes` → `ventes` ; `achats` → `achats-et-depenses` ; `mc` + `t` → `mon-cabinet/<t>` ; `mir` → `mon-cabinet/dossier` ; `soc` + `t` et `s` + `t` → `societe/<t>`.
 - Panneau `cabinet` : `home` → accueil ; `dos` + `d` + `t` → `dossiers/{uuid}/<t>` (le `d` de la maquette est le numéro d'ordre du dossier, jamais son adresse) ; `c` + `t` → `cabinet/<t>` ; `queue` → `a-traiter` ; `ech` → `echeancier` ; `msgs` → `messagerie` ; `team` → `equipe` ; `params` → `veille` ; `audit` → `journal-des-dossiers` ; `jur` → `juridique`.
 - Hors panneaux : `/connexion`, `/inscription/{jeton}`, `/invitation-cabinet/{jeton}`, `/devis/{jeton}` (réponse du client), `/superpdp/retour` (retour OAuth). Chaque route publique a sa limite de débit.
-- Un compte qui ouvre un locataire où il n'a rien reçoit la page « Accès refusé » (S105), qui ne dit pas si le locataire existe.
+- Un compte qui ouvre un locataire où il n'a rien reçoit la page « Page introuvable » (S105), la même que pour un locataire qui n'existe pas : elle ne dit pas si le locataire existe.
 
 ### 2.6 Authentification
 
@@ -465,7 +465,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - chaîne continue par établissement et par société ; une entrée modifiée en base est trouvée par la vérification ;
   - deux inscriptions en même temps dans la même chaîne gardent une séquence sans trou ni doublon (groupe `concurrence`) ;
   - les traces s'effacent au bout d'un an jour pour jour, l'entrée reste ;
-  - écran 102 : le propriétaire voit son journal ; un administrateur, un responsable, un vendeur reçoivent « Accès refusé » ; filtres et période (gestes qui changent ce que la page contient : appel au serveur, qui retient le choix du compte, protocole, point 8, et que le compte rendu du lot nomme) ; déplier une entrée (zéro requête) ; heure répétée affichée avec sa mention ;
+  - écran 102 : le propriétaire voit son journal ; un administrateur, un responsable, un vendeur reçoivent la page « Cette page n'est pas ouverte à votre compte. » ; filtres et période (gestes qui changent ce que la page contient : appel au serveur, qui retient le choix du compte, protocole, point 8, et que le compte rendu du lot nomme) ; déplier une entrée (zéro requête) ; heure répétée affichée avec sa mention ;
   - isolation : aucune entrée d'une autre société ne se lit, même par une adresse forgée.
 - **Vérification de l'isolation** : chaînes du journal.
 - **Marques** : « À revoir après une étude : anciennes maquettes n° 32 (heures en UTC, heure d'été et d'hiver) ».
@@ -475,7 +475,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 
 - **But** : les trois panneaux, leur style tiré de la maquette, et tout ce qui est commun aux écrans.
 - **Dépend de** : L04, L05.
-- **Écrans** : la coquille de chaque écran : barre du haut (« Bonjour », rôle, cloche, bascule clair et sombre), menu de chaque panneau selon les droits, fil d'Ariane, cartes sur téléphone, pied de page ; la page « Accès refusé » (S105) ; les bulles d'information (S104) ; la palette Ctrl K (S108) ; la version des règles affichée (S106).
+- **Écrans** : la coquille de chaque écran : barre du haut (« Bonjour », rôle, cloche, bascule clair et sombre), menu de chaque panneau selon les droits, fil d'Ariane, cartes sur téléphone, pied de page ; la page d'un écran non ouvert, « Cette page n'est pas ouverte à votre compte. », et la page « Page introuvable » (S105) ; les bulles d'information (S104) ; la palette Ctrl K (S108) ; la version des règles affichée (S106).
 - **Ce que le lot écrit** :
   - les panneaux `app`, `societe`, `cabinet` de 2.5, le choix du locataire par `uuid`, le refus d'un locataire étranger ;
   - les feuilles de style à la main (S56) : gris Gray de la maquette (S55), contrôle du contraste AA par `App\Filament\CouleursLisibles`, police Inter servie par PILIQI, jamais par un autre site (S157) ;
@@ -485,7 +485,8 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - Ctrl K : la palette liste les écrans permis au compte, sans appel au serveur, sans chercher de fiches.
 - **Règles appliquées** : `ecrans.md` en entier, dont « Écrans : une erreur métier », « Aucune page ne charge rien d'un autre site », « Aucun formulaire ne part vers un autre site », « Aucun écran n'utilise une classe de style absente », « Chaque écran, chaque fenêtre, chaque menu déroulant ouvert », « Le menu de l'espace de la société ne montre à un administrateur » ; `isolation-et-lectures.md`, « Espace d'administration ».
 - **Tests** :
-  - chaque panneau refuse un locataire d'une autre société et un locataire inexistant, avec la même page « Accès refusé » ;
+  - chaque panneau refuse un locataire d'une autre société et un locataire inexistant, avec la même page « Page introuvable » ;
+  - un écran de l'espace courant que le compte n'a pas montre « Cette page n'est pas ouverte à votre compte. » ; aucune page ne s'intitule « Accès refusé » ;
   - le menu de chaque rôle ne montre que ses entrées ;
   - aucune page ne demande une ressource d'un autre site (le test en navigateur liste les requêtes) ;
   - contraste AA de chaque couleur, en clair et en sombre ;
@@ -593,7 +594,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - aucune opération commerciale tant que le régime n'est pas choisi (vérifié dès L21) ;
   - un régime daté se lit pour chaque période ; un changement ne réécrit jamais la période passée ;
   - franchise en base : aucune ligne de TVA, pas même zéro, sur aucun écran (vérifié aussi dans les lots des ventes) ;
-  - la case « Paramètres de la société » ouvre 100 et 106 (S133) ; sans elle, « Accès refusé » ;
+  - la case « Paramètres de la société » ouvre 100 et 106 (S133) ; sans elle, « Cette page n'est pas ouverte à votre compte. » ;
   - isolation : les réglages d'une société ne se lisent jamais d'une autre ;
   - navigateur : chaque geste de 106 et de 100 (partie fiscale).
 - **Types d'activité (TA)** : les motifs d'exonération que la société déclare, pris dans le référentiel des motifs, chacun avec son article du CIBS (TA, D7) ; une société qui n'en déclare aucun ne voit jamais la case « exonérée » ; la société mixte et son prorata de déduction, calculé en L35 (TA, D3). Entrée : TA reporté dans `societe-et-etablissements.md` et `charges-et-tva.md`, et dans `cahier/2` (régime à cinq valeurs, `motifs_exoneration_societe`, `referentiel_motifs_exoneration`). Tests : chaque régime choisi, avec sa date d'effet ; « Aucune TVA à déclarer » : aucune ligne de TVA, chaque ligne avec son motif (vérifié en L21) ; un motif non déclaré n'est jamais proposé.
@@ -2162,7 +2163,7 @@ La maquette ne montre aucun écran de ces étapes, hors l'inventaire d'ouverture
 - **Ce que le lot écrit** :
   - pour chaque compte de `COMPTES.md` et chaque écran d'`ECRANS.md`, chaque action permise réussit et chaque action refusée est absente ou refusée par le serveur, avec une alerte claire ;
   - les gestes d'affichage comptés à zéro requête ;
-  - la finition : version des écrans (S54), gris (S55), cartes sur téléphone (S102), clavier, chiffres alignés, états et confirmations (S107), palette Ctrl K (S108), bulles d'information (S104), page « Accès refusé » (S105) ; clavier seul dans la saisie et les écrans de production (ENF-18) ; WCAG 2.1 niveau AA dans l'espace de la société et sur téléphone (ENF-19) ; Chromium, plus le petit groupe sous Firefox et WebKit (S58, ENF-20) ;
+  - la finition : version des écrans (S54), gris (S55), cartes sur téléphone (S102), clavier, chiffres alignés, états et confirmations (S107), palette Ctrl K (S108), bulles d'information (S104), pages « Cette page n'est pas ouverte à votre compte. » et « Page introuvable » (S105) ; clavier seul dans la saisie et les écrans de production (ENF-18) ; WCAG 2.1 niveau AA dans l'espace de la société et sur téléphone (ENF-19) ; Chromium, plus le petit groupe sous Firefox et WebKit (S58, ENF-20) ;
   - la double authentification des propriétaires et des administrateurs que demande l'étape 15, dans la forme de S79 codée en L07.
 - **Règles appliquées** : `ecrans.md` en entier ; protocole, point 8 ; S54, S55, S58, S102, S104, S105, S107, S108 ; S79.
 - **Tests** : la matrice elle-même, dans `tests/Browser`, groupe par panneau.
@@ -2702,7 +2703,7 @@ Quarante-neuf règles. Chacune s'écrit dans son fichier de `.claude/rules/` ava
 | S102 | Sur téléphone, des cartes | L06, L86 | marque « À revoir » en L06, L86 |
 | S103 | La cloche marque lue la notification ouverte | L08 | marque « À revoir » en L08 |
 | S104 | Les bulles d'information | L06, L86 | marque « À revoir » en L06, L86 |
-| S105 | La page Accès refusé | L06, L86 | marque « À revoir » en L06, L86 |
+| S105 | La page d'un écran non ouvert et la page introuvable (décision de l'éditeur du 08/12/2026 : « Cette page n'est pas ouverte à votre compte. », jamais « Accès refusé ») | L06, L86 | marque « À revoir » en L06, L86 |
 | S106 | La version des règles affichée | L06, L69 | marque « À revoir » en L06 |
 | S107 | Clavier, chiffres alignés, états, confirmations | L06, L86 | marque « À revoir » en L06, L86 |
 | S108 | La palette Ctrl K | L06, L86 | marque « À revoir » en L06, L86 |

@@ -16,24 +16,25 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - Le propriétaire ne valide que quand aucun comptable ne valide les charges de sa société (ni lien actif avec un cabinet vérifié, ni déclaration d'expert-comptable avec un compte actif, qui ont « Charges : voir, ajouter, saisir et valider ») ; sa validation est « validée par le propriétaire ».
     - L'administrateur et le responsable à qui le propriétaire coche « Charges : ajouter » déposent et saisissent dans leur portée, sans jamais valider.
     - Le cabinet lié (son propriétaire et le collaborateur à qui le client est confié) et l'expert-comptable déclaré ont par défaut « Charges : voir, ajouter, saisir et valider », que le client retire à son gré ; ils voient, ajoutent, valident, corrigent et renvoient au client les charges de « Toute la société » et des établissements qu'il leur ouvre ; une charge qu'ils ajoutent avec ses chiffres et sa pièce naît validée.
-    - Les vendeurs et les observateurs n'ont rien ; un responsable ne voit jamais les charges de « Toute la société » ni d'un autre établissement.
+    - Le vendeur à qui « Charges : déposer mes notes de frais » est cochée ne dépose que ses notes de frais et ne voit que les siennes, sans TVA ni validation ; l'observateur n'a jamais de charges ; un responsable ne voit jamais les charges de « Toute la société » ni d'un autre établissement.
   - Page des charges
-    - Elle montre d'abord un tableau « type de charge × mois » : une case par charge, son état (✓ validée, ! à valider, ◦ pièce sans chiffres, ↩ renvoyée), le nombre et l'état le moins avancé quand il y en a plusieurs ; un clic filtre la liste.
+    - En tête, les totaux de l'année : charges validées HT, TVA récupérée et part non récupérable, charges à valider (dont les pièces sans chiffres) et charges renvoyées, sur toutes celles que la personne voit pour la période et l'établissement choisis, quelle que soit la vue.
+    - Puis un tableau « type de charge × mois » : une case par charge, son état (✓ validée, ! à valider, ◦ pièce sans chiffres, ↩ renvoyée), le nombre et l'état le moins avancé quand il y en a plusieurs ; un clic sur une case ouvre ses charges, une par ligne, et choisit le mois de la liste ; un clic sur une case vide ajoute une charge de ce type et de ce mois, pour qui peut en ajouter.
     - Un type sans charge de l'année n'a pas de ligne, sauf les types de la liste de PILIQI que la société coche « habituels » (le loyer et l'électricité par défaut).
-    - Puis la liste, triée par mois puis par type, 50 par page.
+    - Puis la liste des charges du mois choisi, type par type, 50 par page.
   - Fenêtre « Ajouter une charge »
     - La pièce (PDF, JPEG, PNG) est contrôlée comme une pièce du fournisseur, facultative au dépôt, obligatoire pour valider : une TVA ne se déduit pas sans pièce.
     - Le type : la liste de PILIQI, que la société complète de ses types, par son propriétaire ou l'administrateur coché, jamais par le comptable, qui ne touche pas non plus aux types « habituels », réglages de la société ; un type qu'aucune charge ne porte se supprime, un type qui sert s'archive.
     - Le fournisseur : texte libre ou un fournisseur de la société, sans fiche nouvelle ; une société sans établissement n'a que le texte libre.
     - Le n° et la date de la pièce, la date de paiement, l'établissement, l'autoliquidation d'un fournisseur établi hors de France, une note.
     - Le mois de TVA est proposé, et suivi en direct tant que personne ne l'a changé, fixé par qui valide ; le client le voit sans l'écrire, comme la TVA déductible proposée de chaque ligne.
-    - Une ligne par taux (20 %, 10 %, 8,5 %, 5,5 %, 2,1 %, 0 % ou sans TVA) : la TVA (HT × taux, arrondie une fois) et le TTC se calculent depuis le HT, se recopient de la pièce à un centime près sans question, au-delà après une confirmation qui marque la ligne « TVA à vérifier ».
+    - Une ligne par taux, pris dans la liste datée des taux en vigueur à la date de la pièce (métropole continentale, Corse, Guadeloupe, Martinique et La Réunion), ou 0 % ou sans TVA : la TVA (HT × taux, arrondie une fois) et le TTC se calculent depuis le HT, se recopient de la pièce à un centime près sans question, au-delà après une confirmation qui marque la ligne « TVA à vérifier ».
     - La fenêtre dit si une charge du même type est déjà saisie pour ce mois.
     - Une seconde charge du même fournisseur avec le même numéro est refusée dans la société ; une charge sans numéro du même fournisseur, du même mois et du même TTC demande une confirmation.
   - Circuit d'une charge
     - Déposée par le client, une charge est « à valider », ou « pièce sans chiffres ».
     - Renvoyée au client avec un mot obligatoire, elle revient « à valider » quand il la corrige.
-    - Validée, elle ne s'efface jamais, ni sa pièce, et ne change que par « Corriger », avec un motif, par qui valide (la base le garantit) ; avant, qui l'a déposée ou qui valide la supprime.
+    - Validée, elle ne se modifie ni ne s'efface jamais, ni sa pièce (la base le garantit) ; « Corriger », par qui valide et avec un motif, crée une extourne et une charge nouvelle, liées à elle et que la société voit, toutes deux au mois de TVA de la charge, ou au mois en cours quand celui de la charge est déjà déclaré. Avant la validation, qui l'a déposée ou qui valide la supprime.
     - Chaque geste porte son jeton de demande répétée et s'inscrit au journal d'audit de la société (catégorie « opérations ») avec les anciennes et les nouvelles valeurs.
     - Une société révoquée ou close ne fait plus que les consulter ; une société suspendue ou résiliée les dépose et les fait valider encore.
   - « À faire »
@@ -42,30 +43,53 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - Le propriétaire sans comptable a « N charges à valider ».
     - Chaque ligne mène à la liste filtrée.
   - Propositions, que le comptable corrige toujours
-    - La TVA déductible proposée est toute la TVA de la ligne, sauf 0 € pour un véhicule de tourisme (achat, location, entretien), l'hébergement du dirigeant ou du personnel, le transport de personnes et les cadeaux (déductibles seulement jusqu'à 73 € TTC par bénéficiaire et par an), et 80 % pour le carburant d'un véhicule de tourisme (100 % d'un véhicule utilitaire), chaque fois avec une phrase grise qui dit pourquoi.
+    - La nature de chaque ligne, que propose le type de la charge et que la ligne peut changer, donne sa TVA déductible proposée, chaque fois avec une phrase grise qui dit pourquoi :
+      - véhicule conçu pour transporter des personnes, ou des personnes et des marchandises (tourisme, mixte) : 0 € sur son achat, sa location, sa réparation, son entretien, ses pièces, ses accessoires et ses lubrifiants ; 100 % quand il est revendu neuf, donné en location, affecté au transport de personnes pour autrui ou à l'auto-école, de dix places ou plus pour transporter le personnel, ou aménagé pour les chevaux ;
+      - véhicule utilitaire (marchandises seulement) et son carburant : 100 % ;
+      - carburant d'un véhicule exclu : 80 % pour le gazole et l'essence (E85 compris), 50 % pour le GPL et le gaz naturel, 0 € pour les carburéacteurs, 100 % pour l'électricité de recharge ;
+      - logement fourni sans contrepartie au dirigeant ou au personnel : 0 €, sauf pour la personne dont les fonctions imposent de résider en permanence sur le lieu de travail (gardien, concierge) : 100 % ;
+      - transport de personnes et ses services accessoires (train, avion, car, taxi) : 0 €, sauf le transport du personnel sur le lieu de travail par un contrat permanent : 100 % ;
+      - cadeau : voir ci-dessous ;
+      - toute autre nature : toute la TVA de la ligne.
+    - La TVA déductible d'une ligne est sa TVA, telle que l'écrit la pièce du fournisseur, × ce pourcentage, arrondie une fois au centime le plus proche (un demi-centime au centime supérieur), jamais plus que cette TVA.
+    - Cadeaux : la ligne demande le bénéficiaire, et PILIQI cumule leur valeur TTC par bénéficiaire, par année civile et par nature d'article.
+      - Tant que le cumul ne dépasse pas le seuil, toute la TVA se déduit ; la ligne qui le fait dépasser, et chaque suivante du même cumul, n'a pas de TVA déductible.
+      - Chaque cadeau du même cumul dont la TVA était déjà déduite reçoit alors, sur la déclaration en cours, une TVA collectée au taux du bien sur sa valeur d'achat HT, arrondie une fois, par une écriture qui désigne sa charge ; rien ne se reverse.
+      - Le seuil est un paramètre daté, pris à sa date d'effet (73 € TTC aujourd'hui), jamais au-delà de la limite légale (100 €, indexée).
     - Le mois de TVA proposé est celui de la pièce pour des biens (fournitures, carburant, véhicule, cadeaux, eau) ; pour des services (loyer, électricité et gaz, téléphone, honoraires, entretien…), celui du paiement s'il est saisi, sinon celui de la pièce, « à confirmer au paiement ».
     - Un fournisseur établi hors de France est autoliquidé : la TVA de la ligne, saisie HT au taux choisi, est à la fois due et déductible, sans effet sur la TVA à payer.
-  - TVA à payer d'un mois
-    - `TvaDeLaPeriode` : chaque vente et chaque achat dans le mois de son établissement, chaque charge dans son mois de TVA, en centimes additionnés dans le code.
-    - Réelle : TVA collectée des ventes nettes des avoirs et de l'autoliquidation des charges validées, moins la TVA déductible des achats de marchandises et des charges validées.
+  - TVA d'une période
+    - `TvaDeLaPeriode` est la seule fonction qui donne la TVA d'une période à tous les écrans : l'estimation tant que la période n'est pas déclarée, puis le montant de sa CA3 déposée, un écart entre les deux s'affichant. Une période est déclarée quand sa CA3 est déposée (accusé de réception de la DGFiP).
+    - Elle additionne en centimes, dans le code, les montants enregistrés, chacun dans le mois de son établissement : une livraison de biens au mois de sa vente, et un acompte au mois de son encaissement, la vente ne comptant alors que la TVA qui reste ; une prestation de services au mois de chacun de ses encaissements, ou, sous l'option pour les débits, au mois de sa facture ; chaque achat ; chaque charge dans son mois de TVA.
+    - La TVA exigible d'un encaissement de services se calcule une fois, à son enregistrement, et se garde :
+      - pour chaque taux, la TVA des services de la facture à ce taux × le montant encaissé ÷ le TTC de la facture, arrondie une fois au centime le plus proche (un demi-centime au centime supérieur) ;
+      - l'encaissement qui solde la facture prend le reste, pour que leur somme égale au centime la TVA de la facture ;
+      - sur une facture qui mêle biens et services, l'encaissement se répartit entre eux au prorata de leur TTC ;
+      - un avoir sur une facture de services rend la TVA exigible déjà comptée au prorata de ce qu'il annule de l'encaissé ;
+      - sa base HT est la part du TTC encaissé à ce taux moins cette TVA.
+    - Pour les ventes d'un établissement de PILIQI, la CA3 reprend cette répartition des encaissements, la même que celle de l'e-reporting ; le lettrage du cabinet ne sert qu'aux ventes faites hors de PILIQI.
+    - Réelle : TVA collectée des ventes nettes des avoirs (la TVA sur la marge telle qu'enregistrée, ou, en globalisation, celle du relevé de la marge globale de la période), de l'autoliquidation des charges validées et des cadeaux déjà déduits, moins la TVA déductible des achats de marchandises et des charges validées.
     - Estimée : avec aussi les charges à valider.
-    - Aucune TVA ne s'affiche en franchise en base (ni carte, ni graphique, ni tableau, ni message, pas même zéro) ni avant le choix du régime.
+    - Aucune TVA ne s'affiche en franchise en base ni en activité exonérée de TVA (ni carte, ni graphique, ni tableau, ni message, pas même zéro) ni avant le choix du régime.
   - Report du crédit de TVA
     - Au réel normal, le crédit de TVA se reporte.
     - Pour chaque période (le mois, ou le trimestre civil au trimestriel, ses trois mois additionnés), la TVA de la période moins le crédit reporté de la période d'avant est, positive, la TVA à payer, négative, le crédit à reporter sur la période suivante.
+    - Le crédit reporté d'une période (ligne 22 de sa CA3) est la ligne 27 de la CA3 déposée de la période d'avant (crédit à reporter), ou, pour la période qui suit celle de la déclaration de départ, le crédit de départ ; la chaîne calculée ne sert qu'aux périodes dont la CA3 n'est pas déposée, en repartant de la dernière déposée, et un écart entre elle et une CA3 déposée s'affiche.
     - La réelle et l'estimation ont chacune leur chaîne, en centimes, sans jamais recalculer la TVA d'un total.
-    - L'estimation d'une période se montre dès qu'elle change son résultat, par ses charges à valider ou par le crédit estimé qu'une période d'avant lui reporte, jamais pour la période déclarée qui sert de point de départ.
-    - La chaîne part de la période de l'arrivée de la société dans PILIQI (le jour de sa création), quelle que soit la période affichée, et se calcule à chaque affichage, rien n'étant gardé d'autre que les déclarations.
+    - L'estimation d'une période se montre dès qu'elle change son résultat, par ses charges à valider ou par le crédit estimé qu'une période d'avant lui reporte, jamais pour une période déclarée ni pour celle de la déclaration de départ.
+    - La chaîne part de la période de l'arrivée de la société dans PILIQI (le jour de sa création), quelle que soit la période affichée, lit pour chaque période le régime en vigueur et se calcule à chaque affichage, rien n'étant gardé d'autre que les déclarations du crédit de départ et les CA3 déposées.
     - Au trimestriel, le résultat d'un trimestre compte toujours ses trois mois (ceux déjà commencés pour le trimestre en cours), quel que soit le mois choisi ou la fin de la période affichée.
     - Le report du crédit ne se montre que sur une TVA qui compte toute la société (tous ses établissements, et ses charges de « Toute la société »), jamais dans le panneau d'un établissement ni sur un seul établissement choisi, qui disent « sans le report du crédit de TVA ».
     - Les remboursements de crédit demandés n'y sont pas, ce que dit une phrase grise.
+    - Avec la page TVA révisée de la maquette, une demande de remboursement notée (ligne 26) sortira son montant de la chaîne du report, avec ses états : demandée, accordée, refusée ; d'ici là, la règle ci-dessus tient.
   - Crédit de TVA de départ
     - La société indique le crédit de TVA de l'une de ses déclarations déposées, pour une période de son choix depuis celle de son arrivée, une fois cette période terminée : son solde, négatif pour un crédit, 0 € sans crédit.
     - Un solde positif est refusé : « Une TVA à payer de votre déclaration a été payée avec elle : elle ne se reporte pas. Saisissez votre crédit en négatif, ou 0 € si vous n'en avez pas. »
-    - La déclaration la plus récente de la cadence de son régime sert de point de départ : sa période prend ce crédit pour crédit à reporter, et chaque période suivante part de lui.
+    - La déclaration la plus récente de la cadence du régime en vigueur à sa période sert de point de départ : sa période prend ce crédit pour crédit à reporter, et chaque période suivante part de lui.
     - Tant qu'aucune n'est indiquée, la TVA est une estimation sans crédit déclaré, et rien ne se bloque.
     - L'indiquent et le changent le propriétaire et le comptable qui a « Charges : voir, ajouter, saisir et valider » (le cabinet lié, son propriétaire et le collaborateur à qui le client est confié, ou l'expert-comptable déclaré), jamais un administrateur, un responsable, un vendeur ni un observateur.
     - Le comptable le confirme ou le corrige avec un motif obligatoire, et ce qu'il saisit naît vérifié.
+    - Quand la comptabilité du cabinet lié a la déclaration d'avant l'arrivée, PILIQI compare le crédit de départ à sa ligne 27 et montre l'écart au comptable.
     - Saisi par le propriétaire, il est « à vérifier par votre comptable » quand la société en a un, « non vérifié par un comptable » sinon, son état se lisant à chaque affichage ; il repasse à vérifier quand le propriétaire le change.
     - Chaque geste porte son jeton de demande répétée et s'inscrit au journal d'audit de la société (catégorie « opérations », anciennes et nouvelles valeurs) ; une déclaration ne s'efface jamais (la base le garantit).
     - Une société révoquée ou close ne fait plus que les consulter, et rien ne lui demande plus d'en indiquer une.
@@ -73,16 +97,55 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - La période de l'arrivée, commencée avant PILIQI : la page TVA estime la seule part passée dans PILIQI, marquée « partielle », et dit que la société et son comptable complètent le reste hors de PILIQI (décision du 07/12/2026).
   - Message de la TVA
     - États : régime à choisir ; crédit en attente de sa première déclaration possible, à indiquer, à vérifier, non vérifié ou vérifié.
-    - Il se lit au tableau de bord de la société, sur la page d'un client dans l'espace du cabinet, sur « Tableau de bord de la société » de l'expert-comptable déclaré et sous la TVA de la page des charges.
-    - Il montre le montant du crédit seulement à qui peut l'indiquer ou voit la TVA de toute la société ; à qui ne voit que la carte de la TVA (un administrateur ou un comptable à qui il manque un établissement ou les charges), il se montre sans le montant ni le bouton.
+    - Il se lit au tableau de bord de la société, sur la page d'un client dans l'espace du cabinet, sur « Tableau de bord de la société » de l'expert-comptable déclaré et en haut de la page TVA tant que le crédit n'est pas vérifié ; la page des charges n'a plus que son lien vers la page TVA.
+    - Il montre le montant du crédit seulement à qui peut l'indiquer ou voit la TVA de toute la société ; à qui ne voit que la carte de la TVA (un comptable à qui il manque un établissement ou les charges), il se montre sans le montant ni le bouton.
     - Il parle du côté de la société (« votre ») ou de son comptable (« la société »).
-    - Le bloc du crédit, avec ses déclarations, leurs gestes, leurs auteurs et leurs dates, est sur la page des charges, jamais dans un établissement.
+    - Le bloc du crédit, avec ses déclarations, leurs gestes, leurs auteurs et leurs dates, est sur la page TVA, sur toute la largeur, jamais dans un établissement.
     - L'étape « Votre TVA avant PILIQI : avez-vous un crédit de TVA ? » de la liste du propriétaire et les lignes de son « À faire » le rappellent.
     - Le comptable a « Crédit de TVA de départ à vérifier » dans le sien (tableau de bord du cabinet, colonne du client, et page de l'expert-comptable déclaré).
+  - Page « TVA »
+    - Elle est dans l'espace de la société et existe même sans cabinet lié ; elle se montre au propriétaire, à l'administrateur de tous les établissements et au comptable, jamais à un administrateur d'une sélection d'établissements, à un responsable, à un vendeur ni à un observateur.
+    - Elle porte le bloc du crédit de TVA ; avec un cabinet lié, aussi la CA3 de la période, avec son échéance, les étapes de son circuit et chaque ligne avec ce qu'elle veut dire, puis les déclarations de TVA de l'année.
+  - Déclaration de TVA (CA3)
+    - Le cabinet lié prépare la CA3 de la société dans PILIQI ; une société sans cabinet lié ne la prépare pas dans PILIQI : elle voit l'estimation et son crédit, et déclare hors de PILIQI.
+    - Circuit : à préparer, préparée, envoyée au client, accord du client, télétransmise, accusé de réception de la DGFiP.
+    - Seul le propriétaire donne l'accord de la société sur une CA3 préparée par le cabinet lié, ou pose une question à la place, avec la double authentification (voir « Comptes et équipe ») ; le cabinet télétransmet dès l'accord, et l'accusé de la DGFiP revient dans les deux espaces ; après une transmission de la propriété, l'accord passe au nouveau propriétaire.
+    - Une CA3 préparée fige ses montants ; si l'un d'eux change avant la télétransmission, le cabinet la recalcule, l'accord déjà donné tombe et elle se renvoie pour accord.
+    - Une CA3 qui attend l'accord entre dans l'« À faire » du propriétaire.
+    - Chaque geste du circuit porte son jeton de demande répétée et s'inscrit au journal d'audit de la société.
+    - Elle reprend les montants enregistrés que compte `TvaDeLaPeriode` :
+      - chaque base et chaque taxe sur la ligne de son taux et de son territoire (notice de 2026 : 08 à 20 %, 9B à 10 %, 09 à 5,5 % et T6 à 2,1 % en métropole continentale ; en Corse, 08 et 09 à 20 % et 5,5 %, TC à 13 %, T3 à 10 %, T4 à 2,1 % et T5 à 0,9 % ; en Guadeloupe, en Martinique et à La Réunion, 10 à 8,5 %, 11 à 2,1 %, T1 à 1,75 % et T2 à 1,05 %), les numéros se relisant à chaque nouvelle notice ;
+      - une vente sur la marge, dépôt-vente compris : le HT de sa marge en ligne A1 et dans la base de la ligne de son taux, sa part hors marge en ligne E2.
+    - Arrondi : tout se calcule et s'enregistre en centimes ; seule la CA3 s'arrondit, à l'euro le plus proche (moins de 0,50 € négligé, 0,50 € et plus compté pour 1 €), une fois, au moment où elle se prépare :
+      - chaque base et chaque taxe de chaque ligne, depuis la somme en centimes de ses montants enregistrés, et la TVA déduite, catégorie par catégorie ;
+      - ses totaux sont les sommes de ces lignes arrondies, comme le formulaire les fait ;
+      - la ligne 22 de la déclaration suivante reprend la ligne 27 déposée, en euros ;
+      - l'écart entre la TVA nette en centimes et celle déclarée en euros va, en comptabilité, sur un compte d'écart d'arrondi paramétrable.
+  - Régime de TVA daté
+    - Le régime de TVA, le rythme de la CA3 et l'option pour les débits s'enregistrent avec une date d'effet, en ajout seul ; `TvaDeLaPeriode`, la chaîne du report, le crédit de départ et la CA3 lisent le régime en vigueur pour chaque période.
+    - PILIQI ajoute le régime « activité exonérée de TVA » (par exemple des soins médicaux), traité comme la franchise en base : aucune TVA affichée, ni crédit de TVA.
+    - L'option pour les débits vaut pour tous les services de la société, de tous ses établissements ; elle prend effet par défaut le premier jour du mois qui suit le choix, ou à la date que l'administration a fixée à la société.
+  - Rythme de la CA3
+    - Il se choisit dans les réglages fiscaux de la société, sans valeur par défaut : trimestriel quand le chiffre d'affaires, acquisitions taxables comprises, n'excède ni 1 000 000 € sur l'année civile précédente, ni 1 100 000 € sur l'année en cours ; mensuel au-delà, ou sur option.
+    - PILIQI compte ces seuils en HT, sur les ventes de tous les établissements de la société.
+    - Le passage au mensuel est d'office, dès le mois du dépassement : la première CA3 mensuelle couvre toutes les opérations depuis le premier jour du trimestre civil en cours jusqu'à la fin de ce mois.
+    - Quand les ventes que PILIQI voit franchissent un seuil, l'« À faire » le dit aussitôt au propriétaire et à l'administrateur qui peut modifier les réglages fiscaux, en nommant le mois du dépassement et ce que la déclaration doit reprendre ; le changement de rythme se valide d'un geste, avec effet au mois du dépassement ; sans ce geste, PILIQI ne change rien et ne bloque rien, puisqu'il ne voit ni les acquisitions taxables ni les ventes faites ailleurs.
+    - L'option pour le mensuel prend effet le premier jour du trimestre civil qui suit la demande, ou d'un trimestre plus tardif choisi par la société.
+  - Fin du régime simplifié
+    - PILIQI n'a pas de régime simplifié et ne calcule jamais de CA12 ; la dernière CA12 se traite dans la comptabilité de la société ou du cabinet.
+    - Exercice civil : la dernière CA12, celle de 2026, se dépose au plus tard le 04/05/2027 ; les CA3 commencent en janvier 2027 au mensuel, au premier trimestre 2027 au trimestriel.
+    - Exercice ouvert en 2026 et clos entre janvier et novembre 2027 : la société reste au régime simplifié jusqu'à cette clôture, son rythme de CA3 prenant effet au premier mois ou au premier trimestre qui la suit ; PILIQI le dit par un message de quatre dates :
+      - la dernière CA12E, à déposer dans les 3 mois de la clôture ;
+      - la première CA3, au titre du premier mois ou du premier trimestre qui suit la clôture ;
+      - l'acompte de juillet 2027, dû seulement pour une clôture entre juillet et novembre 2027 et si la TVA exigible de l'exercice précédent dépasse 1 000 € ;
+      - aucun acompte en décembre 2027.
+    - Jusqu'à cette clôture, la page TVA montre la TVA de chaque mois à titre d'information, sans déclaration à remplir.
+    - PILIQI demande la date de clôture de l'exercice à toute société dont l'exercice ouvert en 2026 n'est pas encore clos, pour savoir si elle est concernée et quand commence sa première CA3.
   - Tableau de bord et page des charges
     - Au tableau de bord, la carte de la TVA montre la réelle et, dessous, « estimation avec les charges à valider » ; son graphique ajoute la TVA déductible des charges et l'estimation en pointillés, pour qui voit les charges ; sinon ils gardent le calcul des ventes et des achats et disent « sans les charges ».
+    - La TVA à payer ne se montre qu'à qui voit la TVA de la société : le propriétaire, l'administrateur de tous les établissements et le comptable ; les autres comptes ne voient que la TVA déductible de leurs seules charges, avec « La TVA déductible de vos seules charges. La TVA à payer de la société est réservée au propriétaire et aux administrateurs de toute la société. »
     - Chaque TVA ne compte que les charges des établissements qu'elle compte, et celles de « Toute la société » seulement quand elle compte tous les établissements de la personne, sinon elle le dit.
-    - La page des charges montre aussi, sous son tableau, la TVA du mois choisi (collectée, déductible des achats et des charges validées, à payer réelle et estimée, puis le report du crédit de sa période) telle que le tableau de bord de la personne la compte, ou, pour qui ne voit pas les graphiques, la TVA déductible de ses seules charges.
+    - La page des charges montre aussi, sous sa liste, la TVA du mois choisi (collectée, déductible des achats et des charges validées, à payer réelle et estimée, puis le report du crédit de sa période) pour ce qu'elle montre, ou, pour qui ne voit pas la TVA de la société, la TVA déductible de ses seules charges, et un lien vers la page TVA.
   - Téléchargement de l'état des charges
     - Un bouton « Télécharger », à droite des filtres de la page des charges, donne l'état des charges (modèle E3) en PDF ou en Excel, avec les filtres de la page et seulement les charges qu'elle montre à la personne, lues par les mêmes requêtes.
     - PDF, A4 à l'horizontale : le tableau « type de charge × mois » avec la pastille colorée et le TTC de chaque case, la liste des charges de la vue, la TVA de chaque mois telle que la page la compte, avec le report du crédit quand elle le montre, et la mention « document de travail, n'est pas une déclaration de TVA ».

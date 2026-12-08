@@ -39,7 +39,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Les factures aux clients publics et aux professionnels non assujettis restent hors plateforme, avec un message. Une vente à un professionnel non assujetti entre dans l'e-reporting du jour, comme une vente à un particulier ; le message d'une facture à un client public dit de la déposer sur Chorus Pro.
   - Le crédit d'avoir compte dans le montant déjà payé (« dont X € imputés de l'avoir N »).
   - Une vente à 0 % se transmet avec la catégorie de son motif :
-    - l'export vers un territoire tiers et la livraison vers un DOM en G (VATEX-EU-G) ;
+    - l'export vers un territoire tiers et la livraison vers un autre territoire français en G (VATEX-EU-G) ;
     - d'un établissement d'un territoire de la TVA vers Saint-Martin, Saint-Barthélemy ou Saint-Pierre-et-Miquelon (décision du 08/12/2026), le bien expédié en G (VATEX-EU-G), comme un export, et la prestation à un professionnel qui y est établi en O (VATEX-EU-O), dans l'e-reporting de l'établissement qui vend ;
     - la livraison intracommunautaire en K (VATEX-EU-IC) ;
     - la prestation à un professionnel établi dans un territoire tiers en O (VATEX-EU-O, avec le n° de TVA de la société, que l'e-reporting international exige, règle G2.33, et « TVA non applicable, art. L. 211-92 du CIBS ») ;

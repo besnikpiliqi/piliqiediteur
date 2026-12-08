@@ -53,7 +53,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
       - remboursement forfaitaire agricole : « TVA non applicable, franchise agricole, article L. 255-10 du CIBS » ;
       - export vers un territoire tiers : « Exonération de TVA, art. L. 213-12, 2° et L. 213-14 du CIBS » ;
       - livraison intracommunautaire : « Exonération de TVA, art. L. 213-12, 1° et L. 213-13 du CIBS » ;
-      - livraison vers un DOM, territoire de taxation distinct qui n'est pas un territoire tiers : « Exonération de TVA, art. L. 211-7 et L. 213-12, 2° du CIBS » ;
+      - livraison vers un autre territoire français (métropole, Guadeloupe et Martinique, Guyane, La Réunion, Mayotte), assimilé à un territoire tiers : « Exonération de TVA, art. L. 112-5, L. 213-12, 2° et L. 213-14 du CIBS » ;
       - prestation à un professionnel établi dans un territoire tiers : « TVA non applicable, art. L. 211-92 du CIBS » ;
       - prestation à un professionnel de l'UE : « Autoliquidation » ;
       - ligne exonérée par un motif déclaré par la société : « Exonération de TVA, article … du CIBS », l'article de son motif (« Exonération de TVA, article L. 213-98 du CIBS ») ;
@@ -76,9 +76,10 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - Une vente à un particulier réglée en entier à l'émission n'imprime pas d'échéance ; une facture à un professionnel l'imprime toujours.
     - Les paiements reçus ensuite restent sur la fiche. Chaque encaissement et chaque contre-passation faits après l'émission donnent un reçu de paiement en PDF, qui n'est pas une facture et ne modifie jamais le document.
   - Acomptes :
-    - Tout acompte reçu avant la facture s'enregistre, dans la caisse sécurisée de l'établissement qui l'encaisse, et désigne toujours le devis qu'il paie.
+    - Tout acompte reçu avant la facture s'enregistre, dans la caisse sécurisée de l'établissement qui l'encaisse, et désigne toujours le devis qu'il paie, fait au besoin le jour de sa saisie pour un paiement reçu avant tout document de sa vente (voir « Paiements et avoirs, demandes répétées », « Acompte »).
     - Il donne une facture d'acompte à un professionnel (assujetti ou personne morale), un reçu d'acompte numéroté à un particulier, avec sa TVA par taux, sans jamais la part de TVA d'une ligne sur la marge (voir « Prix et TVA des ventes », « Acomptes »).
     - La facture d'acompte prend la série des factures de l'établissement ; le reçu d'acompte a sa série « RAC », par établissement et par année, continue et sans trou.
+    - L'une et l'autre sont datées du jour de leur émission, jamais antidatées, et impriment « Date de versement de l'acompte : … » quand ce n'est pas ce jour-là (donnée de facture de l'art. 41 septies D de l'annexe IV au CGI).
     - La facture finale porte toutes ses lignes et leur TVA, puis déduit chacun de ses acomptes (numéro de sa facture ou de son reçu, date, TTC) et la TVA par taux de leur répartition sur elle, régularisations comprises ; son net à payer est son TTC moins ses acomptes, jamais négatif : un acompte en trop se constate par un avoir d'acompte, qui donne un crédit au client.
   - Devis, états :
     - Seul un devis brouillon jamais numéroté se supprime.
@@ -117,7 +118,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - Les mentions d'assurance professionnelle y sont obligatoires (voir « Identité imprimée »).
   - Autres lignes et notes :
     - Une ligne « Débours » porte la référence de sa pièce (voir « Prix et TVA des ventes »).
-    - La ligne « Taxe de séjour » d'un établissement « Hébergement » montre le tarif (au proportionnel, le taux, le prix des nuitées, les occupants et la part communale), chaque taxe additionnelle, les nuits, les personnes et les personnes exonérées avec leur motif.
+    - La ligne « Taxe de séjour » d'un établissement « Hébergement » montre le tarif (au proportionnel, pour chaque nuit ou groupe de nuits de même prix et de mêmes occupants, le taux, le prix hors taxe de la nuitée, les occupants et la part communale, plafond appliqué), chaque taxe additionnelle, les nuits, les personnes et les personnes exonérées avec leur motif.
     - Le reçu d'indemnité d'un dépôt de garantie gardé pour un dommage (voir « Prix et TVA des ventes », « Sommes hors vente ») a sa propre série, par établissement et par année, continue et sans trou ; il porte le contrat, le client, le motif, le montant et « Indemnité, hors du champ de la TVA », et n'est ni une facture ni un reçu de paiement.
     - À Saint-Barthélemy et à Saint-Pierre-et-Miquelon, le document d'hébergement porte les dates d'arrivée et de départ, et sa ligne « Taxe de séjour (5 %) » le prix des nuitées qui en est la base ; sans ligne, il dit l'exonération cochée ou « Taxe collectée par la plateforme » ; à Saint-Barthélemy, il imprime le numéro d'enregistrement à 13 chiffres de l'établissement.
     - Le ticket ou la facture de PILIQI vaut la note due au client d'un restaurant ou d'un hôtel (à partir de 25 € TTC ou sur demande).

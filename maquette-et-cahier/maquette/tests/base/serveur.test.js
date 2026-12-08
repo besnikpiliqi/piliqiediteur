@@ -287,7 +287,7 @@ test('une règle de la base absente du catalogue (le SIREN d\'une autre sociét�
       espace: 'societe',
       action: (tx, donnees, session) => {
         const ailleurs = tx.un('societes', donnees.societe_id);
-        tx.modifier('etablissements', donnees.etablissement_id, { ville: 'Lyon' });
+        tx.modifier('etablissements', donnees.etablissement_id, { nom: 'Lyon' });
         tx.modifier('societes', session.societe_id, { siren: ailleurs.siren });
         return { type: 'societes', id: session.societe_id };
       },
@@ -300,7 +300,7 @@ test('une règle de la base absente du catalogue (le SIREN d\'une autre sociét�
   const texte = plateau.texte(reponse.refus);
   const siren = plateau.moteur().un('societes', plateau.ids.B).siren;
   assert.ok(!texte.includes(siren) && !texte.includes('Société') && !JSON.stringify(reponse).includes(siren), 'rien de l\'autre société à l\'écran');
-  assert.equal(plateau.photo(), photo, 'la ville changée avant le refus est annulée');
+  assert.equal(plateau.photo(), photo, 'le nom changé avant le refus est annulé');
   assert.deepEqual(simple(plateau.moteur().compteurs()), compteurs);
   const [[texteDeLaConsole, detail]] = consignesDe(plateau);
   assert.equal(texteDeLaConsole, TEXTE_DE_LA_CONSOLE);
@@ -337,7 +337,7 @@ test('une erreur après des écritures annule toute la transaction ; le compteur
       jeton: 'societe',
       ...AVEC_JETON,
       action: (tx, donnees, session) => {
-        tx.modifier('etablissements', donnees.etablissement_id, { ville: 'Lyon' });
+        tx.modifier('etablissements', donnees.etablissement_id, { nom: 'Lyon' });
         tx.modifier('users', donnees.user_id, { statut: 'suspendu', numero_des_sessions: tx.un('users', donnees.user_id).numero_des_sessions + 1 });
         tx.inserer('identifiants', { identifiant: '10000099', societe_id: session.societe_id, user_id: donnees.user_id, etablissement_id: null, created_at: tx.maintenant() });
         throw new Error('panne après trois écritures');
@@ -360,7 +360,7 @@ test('une action qui ne rend pas un objet : refus.base.structure, ses écritures
     'essai.mauvais_resultat': {
       espace: 'societe',
       action: (tx, donnees) => {
-        tx.modifier('etablissements', donnees.etablissement_id, { ville: 'Lyon' });
+        tx.modifier('etablissements', donnees.etablissement_id, { nom: 'Lyon' });
         return valeurs[donnees.rang];
       },
     },
@@ -389,7 +389,7 @@ test('avant : son résultat s\'ajoute aux données ; l\'empreinte du jeton reste
       },
       action: (tx, donnees, session) => {
         vus.push(['action', donnees.ville, donnees.reference]);
-        tx.modifier('etablissements', donnees.etablissement_id, { ville: donnees.ville });
+        tx.modifier('etablissements', donnees.etablissement_id, { nom: donnees.ville });
         return { type: 'etablissements', id: donnees.etablissement_id, societe: tx.un('societes', session.societe_id).uuid };
       },
     },
@@ -404,7 +404,7 @@ test('avant : son résultat s\'ajoute aux données ; l\'empreinte du jeton reste
   assert.equal(reponse.ok, true);
   assert.equal(reponse.rejoue, false);
   assert.deepEqual(vus, [['avant', 'Lyon', plateau.ids.pA], ['action', 'LYON', 'R-Lyon']]);
-  assert.equal(plateau.moteur().un('etablissements', plateau.ids.A1).ville, 'LYON');
+  assert.equal(plateau.moteur().un('etablissements', plateau.ids.A1).nom, 'LYON');
   const [trace] = simple(plateau.moteur().lire('actions_traitees_de_la_societe', (ligne) => ligne.jeton === uuidFictif(21)));
   const attendue = crypto.createHash('sha256').update(plateau.page.Empreinte.json({ geste: 'essai.avec_un_service', donnees })).digest('hex');
   assert.equal(trace.empreinte_demande, attendue);
@@ -433,7 +433,7 @@ test('avant refuse : rien d\'écrit, le jeton reste libre ; une panne du service
       return { ville: 'Lyon' };
     },
     action: (tx, donnees) => {
-      tx.modifier('etablissements', donnees.etablissement_id, { ville: donnees.ville });
+      tx.modifier('etablissements', donnees.etablissement_id, { nom: donnees.ville });
       return { type: 'etablissements', id: donnees.etablissement_id };
     },
   } }));
@@ -821,7 +821,7 @@ test('les branchements : porte, annonce et console se contrôlent ; mode dit la 
     'essai.ecrire': {
       espace: 'societe',
       action: (tx, donnees) => {
-        tx.modifier('etablissements', donnees.etablissement_id, { ville: donnees.ville });
+        tx.modifier('etablissements', donnees.etablissement_id, { nom: donnees.ville });
         return { type: 'etablissements', id: donnees.etablissement_id };
       },
     },
@@ -883,7 +883,7 @@ test('les branchements : porte, annonce et console se contrôlent ; mode dit la 
   serveurInterne.brancherAnnonce(null);
   assert.equal(serveurInterne.mode(), 'memoire');
   assert.equal((await plateau.appeler('essai.ecrire', { etablissement_id: plateau.ids.A1, ville: 'Brest' })).ok, true);
-  assert.equal(plateau.moteur().un('etablissements', plateau.ids.A1).ville, 'Brest');
+  assert.equal(plateau.moteur().un('etablissements', plateau.ids.A1).nom, 'Brest');
 });
 
 test('sur IndexedDB, la porte est celle de la persistance et chaque écriture s\'annonce par son numéro', async () => {

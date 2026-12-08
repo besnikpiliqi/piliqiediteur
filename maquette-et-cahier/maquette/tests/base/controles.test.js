@@ -2,8 +2,10 @@
    (controles-du-cahier.js ; isolation.md de la revue du module 1, « Clés simples vers users ») :
    1. chaque contrôle des tables du module 1 se lit, et l'interprète suit la logique à trois valeurs de SQL ;
    2. sur le monde des tests, aucun ne rend de ligne ;
-   3. un compte d'une autre société écrit dans une clé simple vers users, que la base accepte, est trouvé par son
-      contrôle, et par lui seul.
+   3. un compte d'une autre société dans une clé vers users des tables du module 1 est refusé par la base elle-même
+      (clé composée, ou déclencheur de la clé simple déclarée de journal_audit) ; écrit hors de la base (rejeu du
+      journal, comme une écriture SQL qui contournerait clés et déclencheurs), il est trouvé par le contrôle de sa table,
+      et par lui seul.
    gestes.test.js les rejoue après chaque geste permis de sa matrice et de ses scénarios. */
 'use strict';
 
@@ -24,7 +26,7 @@ function moteurDe(tables) {
 
 test('chaque contrôle des tables du module 1 se lit, sous un titre connu', () => {
   const controles = controlesDuCahier();
-  assert.equal(controles.length, 22);
+  assert.equal(controles.length, 24);
   controles.forEach(({ table, titre, requete }) => {
     assert.ok(TITRES.includes(titre), `${table} : titre inconnu « ${titre} »`);
     const arbre = analyser(requete);
@@ -73,14 +75,35 @@ test('sur le monde des tests, aucun contrôle ne rend de ligne', async () => {
   });
 });
 
-test('un compte d\'une autre société dans la clé simple de actions_traitees_de_la_societe : la base l\'accepte, son contrôle le trouve', async () => {
+test('un compte d\'une autre société dans une clé vers users du module 1 : la base le refuse elle-même, rien n\'est écrit', async () => {
+  const plateau = await ouvrirUnePage({ session: 'P@societe' });
+  const { ids } = plateau;
+  const photo = plateau.photo();
+  const [traitee] = plateau.moteur().lire('actions_traitees_de_la_societe', { societe_id: ids.A });
+  const [periode] = plateau.moteur().lire('periodes_activite', { societe_id: ids.A });
+  const [action] = plateau.moteur().lire('actions_traitees', { societe_id: ids.A });
+  const essais = [
+    ['actions_traitees_de_la_societe_societe_id_user_id_foreign', (tx) => tx.modifier('actions_traitees_de_la_societe', traitee.id, { user_id: ids.pB })],
+    ['periodes_activite_societe_id_ouverte_par_foreign', (tx) => tx.modifier('periodes_activite', periode.id, { ouverte_par: ids.pB })],
+    ['periodes_activite_societe_id_fermee_par_foreign', (tx) => tx.modifier('periodes_activite', periode.id, { fin: '2027-12-02T23:00:00.000Z', fermee_par: ids.mcC })],
+    ['actions_traitees_societe_id_user_id_foreign', (tx) => tx.modifier('actions_traitees', action.id, { user_id: ids.vendB1 })],
+    ['journal_audit_auteur_de_la_societe_ou_de_son_cabinet', (tx) => tx.inserer('journal_audit', {
+      societe_id: ids.A, etablissement_id: null, categorie: 'acces', sequence: 999, origine: 'cabinet', auteur_id: ids.mcC, action: 'connexion',
+      cle_id: 'journal-1', empreinte: 'e'.repeat(64), created_at: '2027-12-03T08:12:00.000Z',
+    })],
+  ];
+  essais.forEach(([regle, ecrire]) => {
+    assert.throws(() => plateau.moteur().transaction(ecrire), (erreur) => erreur.name === 'RefusBase' && erreur.regle === regle, regle);
+    assert.equal(plateau.photo(), photo, `${regle} : rien n'est écrit`);
+  });
+});
+
+test('écrit hors de la base, un compte d\'une autre société dans actions_traitees_de_la_societe est trouvé par son contrôle, et par lui seul', async () => {
   const plateau = await ouvrirUnePage({ session: 'P@societe' });
   const reponse = await plateau.appeler('compte.creer', { role: 'vendeur', etablissement: plateau.uuids.A1, nom: 'Nina Nouvelle' }, { jeton: uuidFictif(400) });
   assert.equal(reponse.ok, true, JSON.stringify(reponse));
   const [traitee] = plateau.moteur().lire('actions_traitees_de_la_societe', { jeton: uuidFictif(400) });
-  plateau.moteur().transaction((tx) => {
-    tx.modifier('actions_traitees_de_la_societe', traitee.id, { user_id: plateau.ids.pB });
-  });
+  plateau.moteur().appliquer([{ type: 'modification', table: 'actions_traitees_de_la_societe', cle: traitee.id, ligne: { ...traitee, user_id: plateau.ids.pB } }]);
   const trouves = controlesDuCahier().map((controle) => [controle, executer(plateau.moteur(), controle.requete)]).filter(([, lignes]) => lignes.length > 0);
   assert.deepEqual(trouves.map(([controle, lignes]) => [controle.table, controle.titre, lignes]), [['actions_traitees_de_la_societe', 'Compte cité', [[traitee.id]]]]);
 });

@@ -7,6 +7,11 @@
 
    Moments : insertion, modification, suppression, vidage (TRUNCATE, une fois pour toute la table, sans ligne).
 
+   Un déclencheur nommé peut être différé (differe: true), comme un CONSTRAINT TRIGGER … DEFERRABLE INITIALLY DEFERRED
+   de PostgreSQL : chaque écriture réussie de sa table l'inscrit avec ses deux lignes, et le moteur le fait passer à la
+   fin de la transaction, avant de la valider, dans l'ordre des écritures ; il lit alors l'état final de la transaction.
+   Il ne vise que des lignes : jamais le vidage.
+
    Les familles gardeDocumentsEmis, gardeVente et gardeRegimeTva n'ont pas encore leur phrase dans cahier/2 (module 6) :
    resoudre() refuse de les servir, et le moteur refuse de démarrer avec une table en service qui en porte une. */
 const DECLENCHEURS = (() => {
@@ -98,8 +103,9 @@ const DECLENCHEURS = (() => {
   }
 
   /**
-   * Inscrit un déclencheur nommé : { table, moments, verifier(ancienne, nouvelle, tx) }.
-   * Un nom de famille, un nom déjà inscrit ou un moment inconnu est refusé.
+   * Inscrit un déclencheur nommé : { table, moments, verifier(ancienne, nouvelle, tx), differe }, differe facultatif
+   * (false par défaut). Un nom de famille, un nom déjà inscrit, un moment inconnu ou un déclencheur différé au vidage
+   * est refusé.
    */
   function ajouter(nom, definition) {
     verifierNom(nom);
@@ -121,7 +127,14 @@ const DECLENCHEURS = (() => {
     if (typeof definition.verifier !== 'function') {
       throw erreur(`${nom} : verifier est une fonction`);
     }
-    nommes.set(nom, Object.freeze({ table: definition.table, moments: Object.freeze([...definition.moments]), verifier: definition.verifier }));
+    if (definition.differe !== undefined && typeof definition.differe !== 'boolean') {
+      throw erreur(`${nom} : differe est vrai ou faux`);
+    }
+    const differe = definition.differe === true;
+    if (differe && definition.moments.includes('vidage')) {
+      throw erreur(`${nom} : un déclencheur différé ne vise que des lignes (insertion, modification, suppression), jamais le vidage`);
+    }
+    nommes.set(nom, Object.freeze({ table: definition.table, moments: Object.freeze([...definition.moments]), verifier: definition.verifier, differe }));
   }
 
   /**
@@ -250,8 +263,9 @@ const DECLENCHEURS = (() => {
   }
 
   /**
-   * Rend le déclencheur `nom` de `table` : { nom, famille, moments, verifier }, ou lève une erreur s'il n'est ni d'une
-   * famille codée ni inscrit pour cette table. `definitionDeLaTable` est SCHEMA.tables[table].
+   * Rend le déclencheur `nom` de `table` : { nom, famille, moments, verifier, differe }, ou lève une erreur s'il n'est ni
+   * d'une famille codée ni inscrit pour cette table. `definitionDeLaTable` est SCHEMA.tables[table]. Un déclencheur
+   * d'une famille n'est jamais différé.
    */
   function resoudre(table, nom, definitionDeLaTable) {
     verifierNom(table);
@@ -262,7 +276,7 @@ const DECLENCHEURS = (() => {
         throw erreur(`${nom} : la famille ${trouve.famille} n'est pas encore codée (sa phrase s'écrit dans cahier/2 au module 6)`);
       }
       const implementation = implementerFamille(table, nom, trouve, definitionDeLaTable);
-      return Object.freeze({ nom, famille: trouve.famille, moments: Object.freeze(implementation.moments), verifier: implementation.verifier });
+      return Object.freeze({ nom, famille: trouve.famille, moments: Object.freeze(implementation.moments), verifier: implementation.verifier, differe: false });
     }
     const definition = nommes.get(nom);
     if (definition === undefined) {
@@ -271,7 +285,7 @@ const DECLENCHEURS = (() => {
     if (definition.table !== table) {
       throw erreur(`${nom} est inscrit pour la table ${definition.table}, pas pour ${table}`);
     }
-    return Object.freeze({ nom, famille: null, moments: definition.moments, verifier: definition.verifier });
+    return Object.freeze({ nom, famille: null, moments: definition.moments, verifier: definition.verifier, differe: definition.differe });
   }
 
   /**

@@ -31,9 +31,17 @@ module.exports = {
       refusees: [{ titre: 'une société qui n\'existe pas', motif: 'cible_absente', ecrire: nouveau((c) => ({ societe_id: c.ids.C + 100 })) }],
       permises: [{ titre: 'une société qui existe', ecrire: nouveau() }],
     },
-    actions_traitees_de_la_societe_user_id_foreign: {
-      refusees: [{ titre: 'un compte qui n\'existe pas', motif: 'cible_absente', ecrire: nouveau((c) => ({ user_id: c.ids.mcC + 100 })) }],
-      permises: [{ titre: 'un compte qui existe', ecrire: nouveau() }],
+    actions_traitees_de_la_societe_societe_id_user_id_foreign: {
+      refusees: [
+        { titre: 'un compte qui n\'existe pas', motif: 'cible_absente', ecrire: nouveau((c) => ({ user_id: c.ids.mcC + 100 })) },
+        { titre: 'le compte d\'une autre société', motif: 'cible_absente', ecrire: nouveau((c) => ({ user_id: c.ids.pB })) },
+        { titre: 'un membre d\'un cabinet', motif: 'cible_absente', ecrire: nouveau((c) => ({ user_id: c.ids.mcC })) },
+        { titre: 'le compte d\'une autre société posé ensuite', motif: 'cible_absente', ecrire: (tx, ctx) => tx.modifier('actions_traitees_de_la_societe', ctx.ids.actionSocA, { user_id: ctx.ids.pB }) },
+      ],
+      permises: [
+        { titre: 'un compte de la société', ecrire: nouveau() },
+        { titre: 'le compte d\'une autre société dans sa société', ecrire: nouveau((c) => ({ societe_id: c.ids.B, user_id: c.ids.pB })) },
+      ],
     },
   },
 };

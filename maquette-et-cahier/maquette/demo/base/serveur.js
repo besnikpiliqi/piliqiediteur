@@ -339,6 +339,7 @@ const serveur = (() => {
       : definition.action(transactionDeLAction(tx, session.user_id), completes, session, Object.freeze({ ...outils, lire: lecturesDeLAction(outils.lire, tx, session.user_id) }));
     if (portee !== null) {
       tx.inserer(portee.table, {
+        societe_id: session.societe_id,
         [portee.colonne]: portee.valeur,
         jeton,
         action: geste,

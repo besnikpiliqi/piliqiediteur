@@ -272,6 +272,9 @@ const CHAMPS_DE_L_ADRESSE = Object.freeze([
 /** La société A, mise par l'éditeur dans un autre statut (module de l'éditeur). */
 const societeA = (statut) => ecrireDirectement('societes', 'A', { statut });
 
+/** La société A validée (module 2) : la création et la réouverture d'un établissement lui ouvrent une période d'activité. */
+const societeAValidee = ecrireDirectement('societes', 'A', { validee_le: '2027-01-01T00:00:00.000Z' });
+
 /**
  * Les scénarios : [nom, session, geste, données ((uuids, plateau) → objet), attendu, { avant, options, verifier }]. « verifier »
  * reçoit le plateau et la réponse d'un cas permis.
@@ -439,8 +442,14 @@ const SCENARIOS = [
       assert.equal(lire(plateau, 'autorisations_societe', { user_id: plateau.ids.adminTousA }).length, 0);
     },
   }],
+  ['rôle : un vendeur devient observateur dans un établissement fermé', 'P@societe', 'compte.modifier', (uuids) => ({ compte: uuids.vendA2, role: 'observateur' }),
+    'refus.comptes.etablissement_ferme', { avant: (uuids) => [fermerA2(uuids)] }],
+  ['rôle : un vendeur devient administrateur dans un établissement fermé', 'P@societe', 'compte.modifier', (uuids) => ({ compte: uuids.vendA2, role: 'administrateur', tous: true }),
+    'refus.comptes.etablissement_ferme', { avant: (uuids) => [fermerA2(uuids)] }],
+  ['rôle : un administrateur devient membre dans un établissement fermé', 'P@societe', 'compte.modifier', (uuids) => ({ compte: uuids.adminTousA, role: 'vendeur', etablissement: uuids.A2 }),
+    'refus.comptes.etablissement_ferme', { avant: (uuids) => [fermerA2(uuids)] }],
 
-  ['statut : soi-même', 'P@societe', 'compte.suspendre', (uuids) => ({ compte: uuids.pA }), 'refus.comptes.ni_soi_ni_le_proprietaire'],
+  ['statut : soi-même','P@societe', 'compte.suspendre', (uuids) => ({ compte: uuids.pA }), 'refus.comptes.ni_soi_ni_le_proprietaire'],
   ['statut : soi-même, par un responsable', 'R@A1', 'compte.suspendre', (uuids) => ({ compte: uuids.respA1 }), 'refus.comptes.ni_soi_ni_le_proprietaire'],
   ['statut : le propriétaire, que le panneau d\'un responsable ne montre pas', 'R@A1', 'compte.suspendre', (uuids) => ({ compte: uuids.pA }), 'page.introuvable'],
   ['statut : réactiver un compte actif', 'P@societe', 'compte.reactiver', (uuids) => ({ compte: uuids.obsA1 }), 'refus.comptes.pas_suspendu'],
@@ -505,6 +514,16 @@ const SCENARIOS = [
   ['nomination : déjà responsable', 'P@societe', 'compte.nommer_responsable', (uuids) => ({ compte: uuids.respA1 }), 'refus.comptes.deja_responsable'],
   ['nomination : un administrateur', 'P@societe', 'compte.nommer_responsable', (uuids) => ({ compte: uuids.adminTousA }), 'refus.comptes.pas_un_membre'],
   ['nomination : dans un établissement fermé', 'P@societe', 'compte.nommer_responsable', (uuids) => ({ compte: uuids.vendA2 }), 'refus.comptes.etablissement_ferme', { avant: (uuids) => [fermerA2(uuids)] }],
+  ['nomination : annulée dans un établissement fermé', 'P@societe', 'compte.annuler_nomination', (uuids) => ({ compte: uuids.vendA2 }), 'refus.comptes.etablissement_ferme', {
+    avant: (uuids) => [nommerLesResponsables(uuids, 'adminTousA'), ['AT@societe', 'compte.nommer_responsable', { compte: uuids.vendA2 }], fermerA2(uuids)],
+  }],
+  ['nomination : écrite au nom de l\'administrateur qui nomme, dans la société de la session', 'AT@societe', 'compte.nommer_responsable', (uuids) => ({ compte: uuids.vendA1 }), 'permis', {
+    avant: (uuids) => [nommerLesResponsables(uuids, 'adminTousA')],
+    verifier: (plateau) => {
+      const affectation = un(plateau, 'affectations', plateau.ids.affVendA1);
+      assert.deepEqual([affectation.societe_id, affectation.role, affectation.nomme_par], [plateau.ids.A, 'responsable', plateau.ids.adminTousA]);
+    },
+  }],
   ['nomination : par le propriétaire, rien n\'attend', 'P@societe', 'compte.annuler_nomination', (uuids) => ({ compte: uuids.respA1 }), 'refus.comptes.aucune_nomination_en_attente'],
   ['nomination : garder sans nomination en attente', 'P@societe', 'compte.garder_nomination', (uuids) => ({ compte: uuids.respA1 }), 'refus.comptes.aucune_nomination_en_attente'],
   ['nomination : annulée, le compte retrouve son rôle et ses cases', 'P@societe', 'compte.annuler_nomination', (uuids) => ({ compte: uuids.vendA1 }), 'permis', {
@@ -570,6 +589,12 @@ const SCENARIOS = [
       assert.deepEqual(lire(plateau, 'affectations', { user_id: plateau.ids.adminTousA }).map((ligne) => ligne.etablissement_id), [plateau.ids.A1]);
     },
   }],
+  ['administrateur : sa portée vidée', 'P@societe', 'administrateur.portee', (uuids) => ({ compte: uuids.adminSelA, tous: false, etablissements: [] }), 'refus.administrateurs.portee_vide'],
+  ['administrateur : un vendeur qui le devient sans établissement', 'P@societe', 'compte.modifier', (uuids) => ({ compte: uuids.vendA1, role: 'administrateur', tous: false, etablissements: [] }),
+    'refus.administrateurs.portee_vide'],
+  ['administrateur : paramètres de la société cochés à un administrateur d\'une sélection', 'P@societe', 'autorisations.cocher', (uuids) => ({
+    compte: uuids.adminSelA, etablissement: uuids.A1, autorisations: ['livre_police.inscrire'], autorisations_societe: ['societe.parametres.gerer'],
+  }), 'refus.administrateurs.parametres_avec_tous'],
 
   /* Établissements : création */
   ['établissement : SIRET dont la clé est fausse', 'P@societe', 'etablissement.creer', () => creation({ siret: SIRETS.libreA1 }), 'refus.etablissements.siret_invalide'],
@@ -788,6 +813,65 @@ const SCENARIOS = [
     [`société ${statut} : son équipe se gère, un compte se suspend`, 'R@A1', 'compte.suspendre', (uuids) => ({ compte: uuids.obsA1 }), 'permis', { avant: () => [societeA(statut)] }],
   ]),
 
+  /* Ce que les gestes écrivent : la société de la session, l'établissement lu dans sa portée et le compte connecté,
+     jamais une valeur de la demande (cahier/6, clés « référence lue ») */
+  ['écrit : un établissement créé, dans la société de la session, avec sa réservation de SIRET et sa période ouverte par son auteur', 'AT@societe', 'etablissement.creer', () => creation(), 'permis', {
+    avant: () => [societeAValidee],
+    verifier: (plateau, reponse) => {
+      const etablissement = un(plateau, 'etablissements', plateau.idDe('etablissements', reponse.resultat.uuid));
+      assert.equal(etablissement.societe_id, plateau.ids.A);
+      assert.deepEqual(lire(plateau, 'sirets_etablissements', { etablissement_id: etablissement.id }).map((ligne) => [ligne.societe_id, ligne.siret]), [[plateau.ids.A, SIRET_A3]]);
+      assert.deepEqual(lire(plateau, 'periodes_activite', { etablissement_id: etablissement.id }).map((ligne) => [ligne.societe_id, ligne.ouverte_par, ligne.ouverte_par_nom, ligne.fin]),
+        [[plateau.ids.A, plateau.ids.adminTousA, un(plateau, 'users', plateau.ids.adminTousA).name, null]]);
+    },
+  }],
+  ['écrit : une fermeture ferme la période au nom de son auteur', 'AT@societe', 'etablissement.fermer', (uuids) => ({ etablissement: uuids.A1, motif: 'temporaire', mot_de_passe: motDePasse('adminTousA') }), 'permis', {
+    verifier: (plateau) => {
+      const periode = un(plateau, 'periodes_activite', plateau.ids.periodeA1);
+      assert.deepEqual([periode.societe_id, periode.fermee_par, periode.fermee_par_nom, periode.fin],
+        [plateau.ids.A, plateau.ids.adminTousA, un(plateau, 'users', plateau.ids.adminTousA).name, plateau.horloge.instant]);
+    },
+  }],
+  ['écrit : une réouverture ouvre la période au nom de son auteur', 'AT@societe', 'etablissement.rouvrir', (uuids) => ({ etablissement: uuids.A1, mot_de_passe: motDePasse('adminTousA') }), 'permis', {
+    avant: (uuids) => [societeAValidee, ['P@societe', 'etablissement.fermer', { etablissement: uuids.A1, motif: 'temporaire', mot_de_passe: motDePasse('pA') }]],
+    verifier: (plateau) => {
+      assert.equal(un(plateau, 'periodes_activite', plateau.ids.periodeA1).fermee_par, plateau.ids.pA);
+      assert.deepEqual(lire(plateau, 'periodes_activite', (ligne) => ligne.etablissement_id === plateau.ids.A1 && ligne.fin === null).map((ligne) => [ligne.societe_id, ligne.ouverte_par, ligne.ouverte_par_nom]),
+        [[plateau.ids.A, plateau.ids.adminTousA, un(plateau, 'users', plateau.ids.adminTousA).name]]);
+    },
+  }],
+  ['écrit : un compte créé, son identifiant et son affectation, dans la société de la session, au nom de leur auteur', 'R@A1', 'compte.creer', (uuids) => ({ role: 'vendeur', etablissement: uuids.A1, nom: 'Nina Nouvelle' }), 'permis', {
+    options: { jeton: JETON },
+    verifier: (plateau, reponse) => {
+      const compteId = plateau.idDe('users', reponse.resultat.uuid);
+      const compte = un(plateau, 'users', compteId);
+      assert.deepEqual([compte.societe_id, compte.cree_par], [plateau.ids.A, plateau.ids.respA1]);
+      assert.deepEqual(lire(plateau, 'identifiants', { user_id: compteId }).map((ligne) => [ligne.societe_id, ligne.etablissement_id]), [[plateau.ids.A, plateau.ids.A1]]);
+      assert.deepEqual(lire(plateau, 'affectations', { user_id: compteId }).map((ligne) => [ligne.societe_id, ligne.etablissement_id, ligne.role, ligne.nomme_par]),
+        [[plateau.ids.A, plateau.ids.A1, 'vendeur', plateau.ids.respA1]]);
+    },
+  }],
+  ['écrit : un administrateur créé, avec ses affectations et ses autorisations de société, dans la société de la session, au nom de son auteur', 'P@societe', 'administrateur.creer',
+    () => ({ nom: 'Ada Admin', tous: true, autorisations_societe: ['societe.etablissements.gerer', 'societe.parametres.gerer'] }), 'permis', {
+      options: { jeton: JETON },
+      verifier: (plateau, reponse) => {
+        const compteId = plateau.idDe('users', reponse.resultat.uuid);
+        const compte = un(plateau, 'users', compteId);
+        assert.deepEqual([compte.societe_id, compte.cree_par], [plateau.ids.A, plateau.ids.pA]);
+        assert.deepEqual(lire(plateau, 'identifiants', { user_id: compteId }).map((ligne) => [ligne.societe_id, ligne.etablissement_id]), [[plateau.ids.A, null]]);
+        assert.deepEqual(lire(plateau, 'affectations', { user_id: compteId }).map((ligne) => [ligne.societe_id, ligne.etablissement_id, ligne.role, ligne.nomme_par]),
+          [[plateau.ids.A, null, null, plateau.ids.pA]]);
+        assert.deepEqual(lire(plateau, 'autorisations_societe', { user_id: compteId }).map((ligne) => [ligne.societe_id, ligne.autorisation]).sort(),
+          [[plateau.ids.A, 'societe.etablissements.gerer'], [plateau.ids.A, 'societe.parametres.gerer']]);
+      },
+    }],
+  ['écrit : un accès redonné au nom de son auteur', 'R@A1', 'compte.redonner_acces', (uuids) => ({ compte: uuids.obsA1, present: false }), 'permis', {
+    verifier: (plateau) => {
+      const compte = un(plateau, 'users', plateau.ids.obsA1);
+      assert.deepEqual([compte.societe_id, compte.acces_redonne_par], [plateau.ids.A, plateau.ids.respA1]);
+    },
+  }],
+
   /* Notifications */
   ['notification : absente', 'P@societe', 'notification.lue', () => ({ notification: uuidFictif(4) }), 'page.introuvable'],
   ['notification : celle du propriétaire d\'une autre société', 'P@societe', 'notification.lue', (uuids, plateau) => ({ notification: lire(plateau, 'notifications', { notifiable_id: plateau.ids.pB })[0].id }),
@@ -821,6 +905,45 @@ SCENARIOS.forEach(([nom, session, geste, donnees, attendu, { avant = () => [], o
       assert.deepEqual(plateau.consignes, []);
     }
   });
+});
+
+/* ---------- Les saisies forgées hors des listes du code (cahier/6, « valeur du code ») ---------- */
+
+/** Une demande forgée : refus.base.structure, rien d'écrit, son seul détail à la console. */
+async function verifierLaSaisieForgee(plateau, geste, donnees, detail, options = {}) {
+  const photo = plateau.photo();
+  const deja = plateau.consignes.length;
+  const reponse = await plateau.appeler(geste, donnees, options);
+  assert.equal(reponse.ok, false, JSON.stringify(reponse));
+  assert.deepEqual(simple(reponse.refus), { cle_message: 'refus.base.structure', parametres: {}, regle: null });
+  assert.equal(plateau.photo(), photo, 'rien n\'est écrit');
+  verifierLeTexte(plateau.texte(reponse.refus));
+  const nouvelles = plateau.consignes.slice(deja).map((elements) => simple(elements));
+  assert.equal(nouvelles.length, 1, JSON.stringify(nouvelles));
+  assert.match(nouvelles[0][1].message, detail);
+}
+
+test('saisie forgée : un motif de fermeture hors de la liste rend refus.base.structure, rien d\'écrit, le détail à la console', async () => {
+  const plateau = await ouvrirUnePage({ session: 'P@societe' });
+  for (const motif of ['cession', 'autre', 'TEMPORAIRE', '']) {
+    await verifierLaSaisieForgee(plateau, 'etablissement.fermer', { etablissement: plateau.uuids.A2, motif, mot_de_passe: motDePasse('pA') }, /etablissement\.fermer : motif inconnu/u);
+  }
+});
+
+test('saisie forgée : une case hors du référentiel rend refus.base.structure, rien d\'écrit, le détail à la console', async () => {
+  const plateau = await ouvrirUnePage({ session: 'P@societe' });
+  const { uuids } = plateau;
+  await verifierLaSaisieForgee(plateau, 'autorisations.cocher', { compte: uuids.vendA1, autorisations: ['client.view', 'produit.view', 'case.inventee'] }, /case inconnue : case\.inventee/u);
+  await verifierLaSaisieForgee(plateau, 'autorisations.cocher', { compte: uuids.adminTousA, autorisations: ['client.view', 'case.inventee'] }, /case inconnue : case\.inventee/u);
+  await verifierLaSaisieForgee(plateau, 'administrateur.creer', { nom: 'Ada Admin', tous: true, autorisations: ['case.inventee'] }, /case inconnue : case\.inventee/u, { jeton: JETON });
+});
+
+test('saisie forgée : une autorisation de société hors du référentiel rend refus.base.structure, rien d\'écrit, le détail à la console', async () => {
+  const plateau = await ouvrirUnePage({ session: 'P@societe' });
+  const { uuids } = plateau;
+  await verifierLaSaisieForgee(plateau, 'administrateur.creer', { nom: 'Ada Admin', tous: true, autorisations_societe: ['societe.inventee'] }, /case de société inconnue : societe\.inventee/u, { jeton: JETON });
+  await verifierLaSaisieForgee(plateau, 'autorisations.cocher', { compte: uuids.adminTousA, autorisations: ['client.view', 'produit.view'], autorisations_societe: ['societe.inventee'] },
+    /case de société inconnue : societe\.inventee/u);
 });
 
 /* ---------- Le code d'un établissement (comptes-et-equipe.md, societe-et-etablissements.md) ---------- */

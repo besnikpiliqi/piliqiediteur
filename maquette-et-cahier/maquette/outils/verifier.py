@@ -22,6 +22,7 @@ import pathlib
 import re
 import subprocess
 import sys
+import types
 
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
@@ -51,7 +52,31 @@ RAISONS_DU_MESSAGE_GENERIQUE = ('désignation', 'référence lue', 'valeur du co
 ENTETE_DES_REGLES = ('Règle', 'Table', 'Nature', 'Réaction de la maquette', 'Message', 'Test de la maquette', 'Test de PILIQI')
 ENTETE_DES_PHRASES = ('Fichier', 'Phrase', 'Règles de `cahier/2`', 'État')
 SECTION_DES_PHRASES = 'Ce que les règles disent que la base refuse'
-SECTIONS_DE_LA_CORRESPONDANCE = ('Ce que la maquette ne prouve pas', SECTION_DES_PHRASES, 'Démonstration seule')
+# Les clés de refus et de page du catalogue qu'aucune règle de la base ne tient (C6 : chacune classée une fois, ici ou
+# dans la colonne Message d'une règle) : un contrôle du geste, du serveur, de l'autorisation ou de la connexion, ou la
+# longueur que tient le type de la colonne.
+SECTION_HORS_DE_LA_BASE = 'Contrôles hors de la base'
+SECTION_DU_TYPE = 'Tenues par le type de leur colonne'
+ENTETE_HORS_DE_LA_BASE = ('Clé', 'Ce qui le tient', 'Test de la maquette', 'Test de PILIQI')
+ENTETE_DU_TYPE = ('Clé', 'Colonne et type', 'Test de la maquette', 'Test de PILIQI')
+PREFIXES_CLASSES = ('refus.', 'page.')
+SECTIONS_DE_LA_CORRESPONDANCE = ('Ce que la maquette ne prouve pas', SECTION_DES_PHRASES, SECTION_HORS_DE_LA_BASE, SECTION_DU_TYPE, 'Démonstration seule')
+# Les tests que cite cahier/6, « `fichier.test.js` · « nom » », chacun tel que node --test l'écrit (C11). Un nom écrit en
+# toutes lettres se lit dans son fichier ; un nom composé par un gabarit se recompose ici depuis les mêmes données que
+# le test : les cas de regles.test.js (introspection), les scénarios de gestes.test.js et les clés qu'éprouve
+# cles-de-la-societe.test.js (generer_schema.portee_de_la_cle). Chaque gabarit doit être, tel quel, dans son fichier.
+CITATION_D_UN_TEST = re.compile(r'`([a-z0-9-]+\.test\.js)` · « (.+?) »(?= ; `|\s*\||\)(?:\s?[;.,]|$)|$)')
+TITRE_ECRIT = re.compile(r'(?<![\w$.])(?:t\.)?test\(\s*(?:\'((?:[^\'\\\n]|\\.)*)\'|"((?:[^"\\\n]|\\.)*)"|`((?:[^`\\]|\\.)*)`)')
+GABARITS_DE_REGLES = {
+    'refusees': ('`${table}.${regle} refuse : ${refusee.titre}`', '{table}.{regle} refuse : {titre}'),
+    'permises': ('`${table}.${regle} permet : ${permise.titre}`', '{table}.{regle} permet : {titre}'),
+}
+GABARIT_SANS_REFUS = ('`${table}.${regle} : aucune écriture ne l\'atteint seule (${cas.sans_refus})`', '{table}.{regle} : aucune écriture ne l\'atteint seule ({titre})')
+GABARIT_DES_SCENARIOS = '`scénario : ${nom}`'
+GABARIT_DES_CLES = '`${table}.${cle.nom} : la ligne ${portee === \'societe\' ? \'d\\\'une autre société\' : \'d\\\'un autre établissement\'} est refusée par la base`'
+TITRE_D_UNE_CLE = {'societe': '{table}.{cle} : la ligne d\'une autre société est refusée par la base',
+                   'etablissement': '{table}.{cle} : la ligne d\'un autre établissement est refusée par la base'}
+FICHIER_DES_CLES = 'cles-de-la-societe.test.js'
 
 NOTES = []
 
@@ -299,14 +324,25 @@ def ligne_de_regle(valeurs):
     regle = re.fullmatch(r'`([a-z_0-9]+)`', valeurs[0])
     table = re.fullmatch(r'[a-z_0-9]+', valeurs[1])
     nature = re.fullmatch(r'(unicité|clé|contrôle|déclencheur) · (?:métier|structure · (.+))', valeurs[2])
-    message = re.fullmatch(r'`([a-z_0-9.]+)`', valeurs[4])
+    messages = [re.fullmatch(r'`([a-z_0-9.]+)`', morceau) for morceau in valeurs[4].split(' ; ')]
     if regle is None or table is None:
         return None, 'la règle s\'écrit `nom`, suivie du nom de sa table'
     if nature is None:
         return None, 'la nature s\'écrit « <sorte> · métier » ou « <sorte> · structure · <raison> », la sorte étant unicité, clé, contrôle ou déclencheur'
-    if message is None:
-        return None, 'le message s\'écrit `clé`'
-    return {'regle': regle.group(1), 'table': valeurs[1], 'sorte': nature.group(1), 'raison': nature.group(2), 'message': message.group(1)}, None
+    if any(message is None for message in messages):
+        return None, 'le message s\'écrit `clé`, ou, pour un précontrôle, `clé` ; `clé`'
+    return {'regle': regle.group(1), 'table': valeurs[1], 'sorte': nature.group(1), 'raison': nature.group(2),
+            'messages': [message.group(1) for message in messages], 'tests': valeurs[5]}, None
+
+
+def ligne_hors_de_la_base(valeurs, entete):
+    """Une ligne des sections des clés qu'aucune règle de la base ne tient, ou la raison pour laquelle elle est illisible."""
+    if len(valeurs) != len(entete):
+        return None, f'{len(valeurs)} cellules au lieu de {len(entete)}'
+    cle = re.fullmatch(r'`((?:refus|page)\.[a-z_0-9.]+)`', valeurs[0])
+    if cle is None:
+        return None, 'la clé s\'écrit `refus.…` ou `page.…`'
+    return {'cle': cle.group(1)}, None
 
 
 def ligne_de_phrase(valeurs):
@@ -323,19 +359,29 @@ def ligne_de_phrase(valeurs):
 
 def lire_la_correspondance(c):
     """Lit cahier/6 ; rend None s'il n'existe pas, sinon les lignes des règles (sections « Partie <numéro> · <titre> », chacune avec
-    sa partie), celles de la section des phrases, les titres des sections et les lignes illisibles, chaque ligne avec son
-    numéro dans le fichier."""
+    sa partie), celles de la section des phrases, celles des clés qu'aucune règle ne tient (SECTION_HORS_DE_LA_BASE et
+    SECTION_DU_TYPE), les tests cités dans tout le fichier, les titres des sections et les lignes illisibles, chaque
+    ligne avec son numéro dans le fichier."""
     chemin = c['cahier'] / CORRESPONDANCE
     if not chemin.is_file():
         return None
-    lu = {'regles': [], 'phrases': [], 'sections': [], 'illisibles': []}
+    lu = {'regles': [], 'phrases': [], 'hors_de_la_base': [], 'citations': [], 'sections': [], 'illisibles': []}
     section = None
+    sections_hors_de_la_base = {SECTION_HORS_DE_LA_BASE: ENTETE_HORS_DE_LA_BASE, SECTION_DU_TYPE: ENTETE_DU_TYPE}
     for numero, ligne in enumerate(lire(chemin).splitlines(), start=1):
+        lu['citations'] += [{'numero': numero, 'fichier': fichier, 'nom': nom} for fichier, nom in CITATION_D_UN_TEST.findall(ligne)]
         if ligne.startswith('## '):
             titre = ligne[3:].strip()
             lu['sections'].append(titre)
             partie = re.match(r'Partie (\d+) · ', titre)
-            section = ('partie', int(partie.group(1))) if partie else (('phrases', None) if titre == SECTION_DES_PHRASES else None)
+            if partie:
+                section = ('partie', int(partie.group(1)))
+            elif titre == SECTION_DES_PHRASES:
+                section = ('phrases', None)
+            elif titre in sections_hors_de_la_base:
+                section = ('hors_de_la_base', titre)
+            else:
+                section = None
             continue
         if section is None or not ligne.startswith('|'):
             continue
@@ -347,6 +393,12 @@ def lire_la_correspondance(c):
                 continue
             lue, raison = ligne_de_phrase(valeurs)
             cible = 'phrases'
+        elif section[0] == 'hors_de_la_base':
+            entete = sections_hors_de_la_base[section[1]]
+            if tuple(valeurs) == entete:
+                continue
+            lue, raison = ligne_hors_de_la_base(valeurs, entete)
+            cible = 'hors_de_la_base'
         else:
             if tuple(valeurs) == ENTETE_DES_REGLES:
                 continue
@@ -364,9 +416,11 @@ def lire_la_correspondance(c):
 def c6_messages(c):
     """Chaque clé de message utilisée est au catalogue, et l'inverse. Chaque règle d'une table en service a son message
     refus.<table>.<règle> ou une ligne « structure » dans cahier/6, jamais les deux : « métier » exige ce message au
-    catalogue et dans la colonne Message ; « structure · précontrôle », une clé de refus du catalogue que le code écrit ;
-    « structure · <raison> », une raison de RAISONS_DU_MESSAGE_GENERIQUE et refus.base.structure. Une ligne pour une
-    règle qu'aucune table en service n'a échoue aussi."""
+    catalogue et dans la colonne Message ; « structure · précontrôle », une ou plusieurs clés de refus du catalogue que
+    le code écrit ; « structure · <raison> », une raison de RAISONS_DU_MESSAGE_GENERIQUE et refus.base.structure. Une
+    ligne pour une règle qu'aucune table en service n'a échoue aussi. Chaque clé refus.… ou page.… du catalogue est
+    classée une fois : dans la colonne Message d'une ou de plusieurs règles, ou sur une seule ligne des sections des
+    clés qu'aucune règle ne tient, jamais aux deux ; une ligne de ces sections nomme une clé du catalogue."""
     echecs = []
     donnees = introspection(c)
     messages = donnees['messages']
@@ -396,23 +450,47 @@ def c6_messages(c):
             continue
         ou = f'cahier/6, ligne {ligne["numero"]}'
         raison = ligne['raison']
+        donne = ' ; '.join(ligne['messages'])
         if raison is None:
             if not a_son_message:
                 echecs.append(f'C6 : la règle {regle} de {table} est « métier » ({ou}) et n\'a pas son message {propre} dans demo/messages-fr.json ; l\'y écrire, ou noter la règle « structure »')
-            elif ligne['message'] != propre:
-                echecs.append(f'C6 : la règle {regle} de {table} est « métier » ({ou}) et sa colonne Message donne {ligne["message"]} ; y écrire {propre}')
+            elif ligne['messages'] != [propre]:
+                echecs.append(f'C6 : la règle {regle} de {table} est « métier » ({ou}) et sa colonne Message donne {donne} ; y écrire {propre}')
         elif a_son_message:
             echecs.append(f'C6 : la règle {regle} de {table} a son message {propre} et est « structure » ({ou}) ; la noter « métier », ou retirer son message')
         elif raison == 'précontrôle':
-            if ligne['message'] == 'refus.base.structure' or ligne['message'] not in catalogue or ligne['message'] not in messages['ecrites']:
-                echecs.append(f'C6 : le précontrôle de la règle {regle} de {table} ({ou}) refuse par {ligne["message"]}, absente du catalogue ou du code, ou générique ; écrire le message du précontrôle, ou corriger la ligne')
+            for message in ligne['messages']:
+                if message == 'refus.base.structure' or message not in catalogue or message not in messages['ecrites']:
+                    echecs.append(f'C6 : le précontrôle de la règle {regle} de {table} ({ou}) refuse par {message}, absente du catalogue ou du code, ou générique ; écrire le message du précontrôle, ou corriger la ligne')
         elif raison not in RAISONS_DU_MESSAGE_GENERIQUE:
             echecs.append(f'C6 : la raison « {raison} » de la règle {regle} de {table} ({ou}) n\'est ni « précontrôle » ni l\'une de RAISONS_DU_MESSAGE_GENERIQUE')
-        elif ligne['message'] != 'refus.base.structure':
-            echecs.append(f'C6 : la règle {regle} de {table} est « structure · {raison} » ({ou}) et sa colonne Message donne {ligne["message"]} ; y écrire refus.base.structure')
+        elif ligne['messages'] != ['refus.base.structure']:
+            echecs.append(f'C6 : la règle {regle} de {table} est « structure · {raison} » ({ou}) et sa colonne Message donne {donne} ; y écrire refus.base.structure')
     for (table, regle), ligne in sorted(lignes.items()):
         if (table, regle) not in existantes:
             echecs.append(f'C6 : cahier/6 (ligne {ligne["numero"]}) donne une nature à la règle {regle} de {table}, qui n\'est la règle d\'aucune table en service ; retirer la ligne')
+    echecs += classement_des_cles(catalogue, lu)
+    return echecs
+
+
+def classement_des_cles(catalogue, lu):
+    """C6 : chaque clé refus.… ou page.… du catalogue est classée une fois dans cahier/6 (voir c6_messages)."""
+    echecs = []
+    des_regles = {message for ligne in lu['regles'] for message in ligne['messages']}
+    hors = {}
+    for ligne in lu['hors_de_la_base']:
+        hors.setdefault(ligne['cle'], []).append(ligne['numero'])
+    for cle in sorted(k for k in catalogue if k.startswith(PREFIXES_CLASSES)):
+        numeros = hors.get(cle, [])
+        if cle not in des_regles and not numeros:
+            echecs.append(f'C6 : la clé {cle} du catalogue n\'est classée nulle part dans cahier/6 : ni dans la colonne Message d\'une règle, ni dans « {SECTION_HORS_DE_LA_BASE} » ou « {SECTION_DU_TYPE} » ; l\'y classer')
+        elif cle in des_regles and numeros:
+            echecs.append(f'C6 : la clé {cle} est le message d\'une règle et a aussi sa ligne hors de la base dans cahier/6 (ligne {numeros[0]}) ; ne la classer qu\'une fois')
+        elif len(numeros) > 1:
+            echecs.append(f'C6 : la clé {cle} a {len(numeros)} lignes hors de la base dans cahier/6 (lignes {", ".join(map(str, numeros))}) ; n\'en garder qu\'une')
+    for cle, numeros in sorted(hors.items()):
+        if cle not in catalogue:
+            echecs.append(f'C6 : cahier/6 (ligne {numeros[0]}) classe la clé {cle}, absente de demo/messages-fr.json ; corriger son nom, ou retirer la ligne')
     return echecs
 
 
@@ -869,11 +947,84 @@ def c10_lectures_permises(c):
     return echecs
 
 
+def _sans_echappements(texte):
+    """Le texte d'une chaîne JavaScript sans ses échappements (\\' → ', \\\\ → \\)."""
+    return re.sub(r'\\(.)', r'\1', texte)
+
+
+def _motif_d_un_gabarit(gabarit):
+    """Le motif des noms que compose un gabarit JavaScript `…${x}…` : chaque ${…} vaut un texte non vide."""
+    return re.compile('.+'.join(re.escape(_sans_echappements(morceau)) for morceau in re.split(r'\$\{[^}]*\}', gabarit)), re.S)
+
+
+def tables_de_la_structure(donnees):
+    """Les tables de SCHEMA (introspection) comme generer_schema les lit : nom, niveau, colonnes et clés."""
+    return {nom: types.SimpleNamespace(nom=nom, niveau=table['niveau'], colonnes=set(table['colonnes']), cles=table['cles'])
+            for nom, table in donnees['structure'].items()}
+
+
+def cles_eprouvees(donnees):
+    """Les clés des tables en service qu'éprouve cles-de-la-societe.test.js : (table, clé, nom de son test)."""
+    tables = tables_de_la_structure(donnees)
+    eprouvees = []
+    for nom in donnees['tables_en_service']:
+        for cle in tables[nom].cles:
+            portee = generer_schema.portee_de_la_cle(tables[nom], cle, tables[cle['table']])
+            if portee is not None:
+                eprouvees.append((nom, cle['nom'], TITRE_D_UNE_CLE[portee].format(table=nom, cle=cle['nom'])))
+    return eprouvees
+
+
+def noms_des_tests(c, donnees):
+    """Les noms des tests de tests/base/, par fichier : { 'noms': noms exacts, 'motifs': motifs des gabarits }, et les
+    échecs des gabarits que cahier/6 suppose et qui ne sont plus dans leur fichier. regles.test.js et
+    cles-de-la-societe.test.js n'ont que des noms exacts, recomposés depuis les cas et depuis les clés ; gestes.test.js
+    ajoute « scénario : <nom> » pour chaque nom de SCENARIOS, écrit ou composé par un gabarit."""
+    textes = {chemin.name: lire(chemin) for chemin in sorted((c['maquette'] / 'tests' / 'base').glob('*.test.js'))}
+    echecs = []
+    noms = {}
+    for fichier, texte in textes.items():
+        ecrits = [''.join(groupes) for groupes in TITRE_ECRIT.findall(texte)]
+        noms[fichier] = {'noms': {_sans_echappements(nom) for nom in ecrits if '${' not in nom},
+                         'motifs': [_motif_d_un_gabarit(nom) for nom in ecrits if '${' in nom]}
+
+    def gabarit(fichier, attendu):
+        if attendu not in textes.get(fichier, ''):
+            echecs.append(f'C11 : le gabarit {attendu} n\'est plus dans tests/base/{fichier}, et cahier/6 cite les tests qu\'il compose ; le remettre, ou changer verifier.py avec lui')
+
+    for attendu, _ in (*GABARITS_DE_REGLES.values(), GABARIT_SANS_REFUS):
+        gabarit('regles.test.js', attendu)
+    regles = {'noms': {nom for nom in noms.get('regles.test.js', {'noms': set()})['noms']}, 'motifs': []}
+    for table in donnees['tables_en_service']:
+        for regle, cas in (donnees['cas'].get(table) or {}).items():
+            for sorte, (_, modele) in GABARITS_DE_REGLES.items():
+                regles['noms'] |= {modele.format(table=table, regle=regle, titre=titre) for titre in cas[sorte]}
+            if cas['sans_refus'] is not None:
+                regles['noms'].add(GABARIT_SANS_REFUS[1].format(table=table, regle=regle, titre=cas['sans_refus']))
+    noms['regles.test.js'] = regles
+    gabarit(FICHIER_DES_CLES, GABARIT_DES_CLES)
+    noms[FICHIER_DES_CLES] = {'noms': noms.get(FICHIER_DES_CLES, {'noms': set()})['noms'] | {titre for _, _, titre in cles_eprouvees(donnees)}, 'motifs': []}
+    gabarit('gestes.test.js', GABARIT_DES_SCENARIOS)
+    bloc = re.search(r'^const SCENARIOS = \[\n(.*?)^\];', textes.get('gestes.test.js', ''), re.M | re.S)
+    if bloc is not None:
+        scenarios = re.findall(r"^\s*\[\s*(?:'((?:[^'\\\n]|\\.)*)'|`((?:[^`\\]|\\.)*)`)\s*,", bloc.group(1), re.M)
+        scenarios += re.findall(r"^\s+()`((?:[^`\\]|\\.)*\$\{(?:[^`\\]|\\.)*)`\s*,", bloc.group(1), re.M)
+        for ecrit, compose in scenarios:
+            if compose:
+                noms['gestes.test.js']['motifs'].append(_motif_d_un_gabarit('scénario : ' + compose))
+            else:
+                noms['gestes.test.js']['noms'].add('scénario : ' + _sans_echappements(ecrit))
+    return noms, echecs
+
+
 def c11_correspondance(c):
     """cahier/6 (plan, 1.19) a ses sections, et une ligne par règle d'une table en service ; chacune de ses lignes est
     lisible et nomme, une seule fois, une règle de SCHEMA d'une table en service, avec sa sorte, dans la section de la
     partie de sa table ; chaque règle que nomme la section « Ce que les règles disent que la base refuse » est dans
-    SCHEMA. Le sens « phrase des règles → ligne de cahier/6 » attend des règles à jour sur la branche (NOTES)."""
+    SCHEMA. Chaque test cité (« `fichier.test.js` · « nom » ») existe sous ce nom (noms_des_tests) ; chaque clé
+    qu'éprouve cles-de-la-societe.test.js cite son test sur la ligne de sa règle ; chaque ligne des sections des clés
+    qu'aucune règle ne tient est lisible. Le sens « phrase des règles → ligne de cahier/6 » attend des règles à jour sur
+    la branche (NOTES)."""
     lu = lire_la_correspondance(c)
     if lu is None:
         return [f'C11 : cahier/{CORRESPONDANCE} n\'existe pas ; l\'écrire (plan, 1.19), une ligne par règle de chaque table en service']
@@ -908,6 +1059,19 @@ def c11_correspondance(c):
         for table, regle in ligne['regles']:
             if (table, regle) not in toutes:
                 echecs.append(f'C11 : la phrase de {ligne["fichier"]} (cahier/6, ligne {ligne["numero"]}) nomme la règle {regle} de {table}, absente de SCHEMA ; corriger son nom, ou écrire la règle dans cahier/2')
+    noms, gabarits = noms_des_tests(c, donnees)
+    echecs += gabarits
+    for citation in lu['citations']:
+        connus = noms.get(citation['fichier'])
+        if connus is None:
+            echecs.append(f'C11 : cahier/6 (ligne {citation["numero"]}) cite {citation["fichier"]}, qui n\'est pas un fichier de tests/base/ ; corriger son nom')
+        elif citation['nom'] not in connus['noms'] and not any(motif.fullmatch(citation['nom']) for motif in connus['motifs']):
+            echecs.append(f'C11 : cahier/6 (ligne {citation["numero"]}) cite le test « {citation["nom"]} » de {citation["fichier"]}, qui n\'existe pas ; écrire son nom tel que node --test l\'écrit')
+    lignes = {(ligne['table'], ligne['regle']): ligne for ligne in lu['regles']}
+    for table, cle, titre in cles_eprouvees(donnees):
+        ligne = lignes.get((table, cle))
+        if ligne is not None and f'`{FICHIER_DES_CLES}` · « {titre} »' not in ligne['tests']:
+            echecs.append(f'C11 : la clé {cle} de {table} est éprouvée par {FICHIER_DES_CLES} ; sa ligne de cahier/6 (ligne {ligne["numero"]}) ne cite pas « {titre} » ; l\'y citer')
     NOTES.append('C11 : le sens « phrase des règles → ligne de cahier/6 » (plan, 1.16) attend que la branche porte les règles de l\'éditeur à jour (.claude/rules/ de la branche date d\'avant leur réécriture) ; cahier/6 cite chaque phrase mot pour mot depuis ces règles.')
     return echecs
 
@@ -926,7 +1090,7 @@ def c12_refus_testes(c):
                 cas_de_la_regle = cas.get(regle)
                 if cas_de_la_regle is None:
                     echecs.append(f'C12 : la règle {regle} de {table} n\'est pas dans tests/base/cas/{table}.js ; y écrire un cas refusé (ou sans_refus, avec sa raison)')
-                elif cas_de_la_regle['refusees'] == 0 and cas_de_la_regle['sans_refus'] is None:
+                elif not cas_de_la_regle['refusees'] and cas_de_la_regle['sans_refus'] is None:
                     echecs.append(f'C12 : la règle {regle} de {table} n\'a aucun cas refusé dans tests/base/cas/{table}.js ; en écrire un (ou sans_refus, avec sa raison)')
     return echecs
 

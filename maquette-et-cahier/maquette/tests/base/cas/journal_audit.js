@@ -63,7 +63,11 @@ module.exports = {
       refusees: [{ titre: 'un auteur qui n\'existe pas', motif: 'cible_absente', ecrire: nouveau((c) => ({ auteur_id: c.ids.mcC + 100 })) }],
       permises: [
         { titre: 'un auteur de la société', ecrire: nouveau() },
-        { titre: 'un auteur d\'un cabinet (un membre du cabinet qui suit la société)', ecrire: nouveau((c) => ({ origine: 'cabinet', auteur_id: c.ids.mcC })) },
+        {
+          titre: 'un auteur d\'une autre société, chargé sans déclencheurs (la clé reste simple : un compte du cabinet lié à la société écrit dans son journal)',
+          sans_declencheurs: true,
+          charger: (ctx) => [['journal_audit', [{ id: ctx.ids.jSocB + 1, ...ligne(ctx, { origine: 'cabinet', auteur_id: ctx.ids.mcC }) }]]],
+        },
         { titre: 'sans auteur (l\'éditeur ou le système)', ecrire: nouveau({ origine: 'editeur', auteur_id: null, auteur_libelle: 'Éditeur' }) },
       ],
     },
@@ -92,6 +96,18 @@ module.exports = {
     journal_audit_effacement_apres_expiration_truncate: {
       sans_refus: 'vidage_d_une_table_visee',
       permises: [{ titre: 'une insertion n\'est pas un vidage', ecrire: nouveau() }],
+    },
+    journal_audit_auteur_de_la_societe_ou_de_son_cabinet: {
+      refusees: [
+        { titre: 'un membre d\'un cabinet qui ne suit pas la société', motif: 'auteur_hors_de_la_societe', ecrire: nouveau((c) => ({ origine: 'cabinet', auteur_id: c.ids.mcC })) },
+        { titre: 'le propriétaire d\'une autre société', motif: 'auteur_hors_de_la_societe', ecrire: nouveau((c) => ({ auteur_id: c.ids.pB })) },
+        { titre: 'un membre d\'une autre société dans une entrée d\'établissement', motif: 'auteur_hors_de_la_societe', ecrire: nouveau((c) => ({ etablissement_id: c.ids.A1, categorie: 'operations', sequence: 2, auteur_id: c.ids.vendB1 })) },
+      ],
+      permises: [
+        { titre: 'un compte de la société', ecrire: nouveau() },
+        { titre: 'l\'expert-comptable déclaré de la société', ecrire: nouveau((c) => ({ auteur_id: c.ids.ecA })) },
+        { titre: 'sans auteur (l\'éditeur ou un traitement)', ecrire: nouveau({ origine: 'editeur', auteur_id: null, auteur_libelle: 'Éditeur' }) },
+      ],
     },
     journal_audit_effacement_apres_expiration_update: {
       refusees: [

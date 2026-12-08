@@ -1,22 +1,20 @@
 # `tests/Browser/Parcours/DonneesSemeesTest.php`
 
-- **Sort du fichier** : adapter
+- **Sort du fichier** : retirer
 - **Module** : tests généraux (1)
-- **Objet** : Écrans communs : styles, temps de réponse, gestes sans attente.
-- **Tests** : 1 ; **assertions** (développées dans les aides) : 201 ; sorts : adapter 1
+- **Objet** : Semis d'un poste de développement : supprimé (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6).
+- **Tests** : 1 ; **assertions** (développées dans les aides) : 201 ; sorts : retirer 1
 
 ## « chaque rôle de la liste du semis se connecte et retrouve ses propres données »
 
 - **Ligne** : 44
-- **Sort** : adapter
+- **Sort** : retirer
 - **Module** : tests généraux
-- **Clé** : `tests/Unit/Qualite/OrganisationDesTestsTest` · `test_phpunit_hors_du_navigateur_et_pest_dedans`
-- **Entrée à créer** : `tests/Browser/Parcours/DonneesSemeesTest` · `test_chaque_role_de_la_liste_du_semis_se_connecte_et_retrouve_ses_propres_donnees` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : `$this->seConnecter($proprietaire, MOT_DE_PASSE_DU_SEMIS, saisie: SemisComplet::ADRESSE_COMMERCE)` ; `$this->seConnecter(compteSeme('Nadia Benali'), MOT_DE_PASSE_DU_SEMIS, onglet: $onglet)` ; `$this->seConnecter(compteSeme('Camille Laurent'), MOT_DE_PASSE_DU_SEMIS, onglet: $onglet)` ; `$this->seConnecter(compteSeme('Hugo Lefebvre'), MOT_DE_PASSE_DU_SEMIS, onglet: $onglet)` ; `$this->seConnecter(compteSeme('Lucas Moreau'), MOT_DE_PASSE_DU_SEMIS, onglet: $onglet)` ; `$this->seConnecter(compteSeme('Paul Lefèvre'), MOT_DE_PASSE_DU_SEMIS, onglet: $onglet, panneau: 'ca…`.
 - **Geste** : `$this->artisan('db:seed')`.
-- **Ce qui change** :
-  - A1 : « magasin » devient « établissement » (`CLAUDE.md`, « Vocabulaire »).
-  - A2 : l'écran se code comme celui de la maquette, la règle protégée reste (`ecrans.md`).
+- **Raison du retrait** : le test vérifie le semis, supprimé (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6) : « Le premier lot du code retire tout le semis (`database/seeders/`, `SemisComplet`, ses tests du groupe `semis`, la tâche « Semis complet » de la CI) ; aucun lot n'en recrée. »
+- **Ce que les assertions deviennent** : rien : le semis n'existe plus ; une table se remplit par les gestes de l'écran, ou par les fabriques dans les tests ; l'absence du semis est vérifiée par `tests/Unit/Qualite/SemisAbsentTest` · `test_aucun_semis` (tests généraux).
 - **Assertions** (201) :
 
 ~~~~~

@@ -20,6 +20,13 @@
       (est_etablissement_principal) se lit vide pour tout compte qui ne voit pas toute la société ; une colonne « vue
       de l'équipe » (mot_de_passe_est_l_identifiant) vide pour tout compte autre que le compte lui-même, le
       propriétaire et le responsable d'un vendeur ou d'un observateur de son établissement.
+   5. Toute clé d'une table d'un établissement, d'une société, d'un cabinet ou d'un lien vers une table d'une société
+      porte la société de la ligne, et toute clé vers une table d'un établissement son établissement (CLAUDE.md,
+      point 2) : sinon la génération du schéma s'arrête. Seule passe la clé simple vers users que cahier/2 déclare
+      (« ; clé simple : raison ; gardée par `déclencheur` »), avec sa raison et un déclencheur nommé de sa table ; les
+      clés de SCHEMA ainsi déclarées sont exactement les quatorze attendues, et le contrôle de nuit des clés simples de
+      cahier/2 (app:verifier-isolation) excepte exactement celles-là. L'épreuve de chaque clé en service, ligne d'une
+      autre société contre la base, est dans cles-de-la-societe.test.js.
 
    Les positions du lien d'un cabinet avec ses clients (module 13) n'existent pas encore : leurs cas arrivent avec leur
    module. */
@@ -27,6 +34,7 @@
 
 const test = require('node:test');
 const assert = require('node:assert/strict');
+const fs = require('node:fs');
 const path = require('node:path');
 const { execFileSync } = require('node:child_process');
 const { ouvrirUnePage, leMonde, SESSIONS, motDePasse, simple } = require('./plateau.js');
@@ -614,6 +622,102 @@ test('cahier/2 : la vue de l\'équipe passe dans le schéma, seulement dans user
   const erreurs = JSON.parse(execFileSync('python3', ['-B', '-c', programme], { encoding: 'utf8', env, maxBuffer: 64 * 1024 * 1024 }));
   assert.match(erreurs.autre_table, /« vue de l'équipe » n'est connue que dans users, pas dans etablissements/u);
   assert.match(erreurs.designation, /la colonne « societe_id » désigne une ligne : elle n'est pas « vue de l'équipe »/u);
+});
+
+const CLES_SIMPLES_DECLAREES = Object.freeze([
+  'charges.charges_renvoyee_par_foreign → charges_comptes_de_la_societe_ou_de_son_cabinet',
+  'charges.charges_validee_par_compte_foreign → charges_comptes_de_la_societe_ou_de_son_cabinet',
+  'declarations_fiscales.declarations_fiscales_accord_par_foreign → declarations_fiscales_accord_du_proprietaire',
+  'fils_messages.fils_messages_ouvert_par_foreign → fils_messages_ouvert_par_le_cabinet_ou_le_client_lie',
+  'journal_audit.journal_audit_auteur_id_foreign → journal_audit_auteur_de_la_societe_ou_de_son_cabinet',
+  'lettres_mission.lettres_mission_signee_client_par_foreign → lettres_mission_signataire_du_client_lie',
+  'liens_cabinet.liens_cabinet_demande_par_foreign → liens_cabinet_comptes_des_deux_societes',
+  'liens_cabinet.liens_cabinet_repondu_par_foreign → liens_cabinet_comptes_des_deux_societes',
+  'liens_cabinet.liens_cabinet_termine_par_foreign → liens_cabinet_comptes_des_deux_societes',
+  'messages.messages_auteur_id_foreign → messages_auteur_du_cabinet_ou_du_client_lie',
+  'questions_dossier.questions_dossier_repondue_par_foreign → questions_dossier_reponse_du_client_lie',
+  'remboursements_credit_tva.remboursements_credit_tva_saisi_par_foreign → remboursements_credit_tva_compte_de_la_societe_ou_de_son_cabinet',
+  'signatures_electroniques.signatures_electroniques_signataire_id_foreign → signatures_electroniques_signataire_du_cabinet_ou_du_client_lie',
+  'telechargements_documents.telechargements_documents_demande_par_foreign → telechargements_documents_demandeur_de_la_societe_ou_de_son_cabinet',
+]);
+
+test('cahier/2 : les clés simples vers users déclarées, chacune gardée par son déclencheur, sont exactement les quatorze attendues', () => {
+  const { SCHEMA } = chargerLaPage();
+  const declarees = Object.entries(SCHEMA.tables).flatMap(([table, definition]) => definition.cles
+    .filter((cle) => cle.exception !== undefined)
+    .map((cle) => `${table}.${cle.nom} → ${cle.exception.declencheur}`));
+  assert.deepEqual(declarees.sort(), [...CLES_SIMPLES_DECLAREES]);
+  Object.entries(SCHEMA.tables).forEach(([table, definition]) => definition.cles.filter((cle) => cle.exception !== undefined).forEach((cle) => {
+    assert.deepEqual([cle.colonnes.length, cle.table, [...cle.vers]], [1, 'users', ['id']], cle.nom);
+    assert.ok(definition.declencheurs.includes(cle.exception.declencheur), `${table} : ${cle.exception.declencheur}`);
+    assert.ok(cle.exception.raison.length > 0, cle.nom);
+  }));
+});
+
+test('cahier/2 : le contrôle de nuit des clés simples (app:verifier-isolation) excepte exactement les quatorze clés simples déclarées', () => {
+  const debut = 'select c.conrelid::regclass, c.conname from pg_constraint c join pg_attribute a on a.attrelid = c.conrelid and a.attnum = c.conkey[1] where c.contype = \'f\' and array_length(c.conkey, 1) = 1 and a.attname not in (\'societe_id\', \'cabinet_id\', \'client_societe_id\')';
+  const controles = fs.readFileSync(CAHIER_2, 'utf8').split('\n').filter((ligne) => ligne.startsWith(debut));
+  assert.equal(controles.length, 1, 'un seul contrôle de nuit des clés simples');
+  const excepte = /and c\.conname not in \(([^)]*)\);$/u.exec(controles[0]);
+  assert.ok(excepte !== null, 'le contrôle finit par la liste des clés simples déclarées');
+  const noms = excepte[1].split(', ').map((nom) => /^'([a-z0-9_]+)'$/u.exec(nom)[1]);
+  assert.deepEqual([...noms].sort(), CLES_SIMPLES_DECLAREES.map((entree) => entree.split(' → ')[0].split('.')[1]).sort());
+});
+
+test('cahier/2 : une clé vers une table d\'une société sans sa société, vers une table d\'un établissement sans son établissement, ou une clé simple mal déclarée arrête la génération', () => {
+  const gardee = ' ; clé simple : un compte du cabinet lié écrit au journal du client ; gardée par `journal_audit_auteur_de_la_societe_ou_de_son_cabinet`';
+  const programme = [
+    'import json, sys',
+    `sys.path.insert(0, ${JSON.stringify(path.join(DOSSIER_DE_LA_MAQUETTE, 'outils'))})`,
+    'import generer_schema',
+    `texte = open(${JSON.stringify(CAHIER_2)}, encoding='utf-8').read()`,
+    'def essai(table, remplace, par):',
+    '    titre = "\\n### `" + table + "`\\n"',
+    '    assert texte.count(titre) == 1, table',
+    '    debut = texte.index(titre) + 1',
+    '    fin = texte.index("\\n### ", debut + 1)',
+    '    morceau = texte[debut:fin]',
+    '    assert morceau.count(remplace) == 1, (table, remplace)',
+    '    try:',
+    '        generer_schema.lire(texte[:debut] + morceau.replace(remplace, par) + texte[fin:])',
+    '        return None',
+    '    except generer_schema.ErreurDeLecture as erreur:',
+    '        return str(erreur)',
+    `gardee = ${JSON.stringify(gardee)}`,
+    'print(json.dumps({',
+    '    "telle_quelle": essai("journal_audit", gardee, gardee),',
+    '    "users_simple": essai("periodes_activite", "(societe_id, ouverte_par) → users (societe_id, id)", "ouverte_par → users (id)"),',
+    '    "etablissements_simple": essai("identifiants", "(societe_id, etablissement_id) → etablissements (societe_id, id)", "etablissement_id → etablissements (id)"),',
+    '    "ancre_avec_societe_id": essai("periodes_activite", "(societe_id, etablissement_id) → etablissements (societe_id, id)", "etablissement_id → etablissements (id)"),',
+    '    "lien_simple": essai("suivis_pieces_cabinet", "(societe_id, lien_id) → liens_cabinet (societe_id, id)\\n  - (cabinet_id, lien_id) → liens_cabinet (cabinet_id, id)", "lien_id → liens_cabinet (id)"),',
+    '    "etablissement_sans_etablissement_id": essai("suivis_pieces_cabinet", "(etablissement_id, facture_id) → factures (etablissement_id, id)", "facture_id → factures (id)"),',
+    '    "etablissement_croise": essai("suivis_pieces_cabinet", "(etablissement_id, facture_id) → factures (etablissement_id, id)", "(etablissement_id, facture_id) → factures (id, etablissement_id)"),',
+    '    "sans_declencheur": essai("journal_audit", gardee, " ; clé simple : un compte du cabinet lié écrit au journal du client"),',
+    '    "sans_raison": essai("journal_audit", gardee, " ; clé simple :  ; gardée par `journal_audit_auteur_de_la_societe_ou_de_son_cabinet`"),',
+    '    "declencheur_absent": essai("journal_audit", gardee, gardee.replace("journal_audit_auteur_de_la_societe_ou_de_son_cabinet", "journal_audit_auteur_absent")),',
+    '    "declencheur_d_une_famille": essai("journal_audit", gardee, gardee.replace("journal_audit_auteur_de_la_societe_ou_de_son_cabinet", "journal_audit_effacement_apres_expiration_update")),',
+    '    "sur_une_cle_composee": essai("periodes_activite", "(societe_id, ouverte_par) → users (societe_id, id)", "(societe_id, ouverte_par) → users (societe_id, id) ; clé simple : essai ; gardée par `periodes_activite_sans_suppression_delete`"),',
+    '    "vers_une_autre_table": essai("identifiants", "(societe_id, etablissement_id) → etablissements (societe_id, id)", "etablissement_id → etablissements (id) ; clé simple : essai ; gardée par `identifiants_sans_suppression_delete`"),',
+    '    "sans_objet": essai("notifications", "- Clés étrangères : aucune", "- Clés étrangères :\\n  - notifiable_id → users (id) ; clé simple : essai ; gardée par `notifications_essai`"),',
+    '}, ensure_ascii=False))',
+  ].join('\n');
+  const env = { ...process.env, PYTHONDONTWRITEBYTECODE: '1', PATH: path.dirname(process.execPath) + path.delimiter + (process.env.PATH || '') };
+  const erreurs = JSON.parse(execFileSync('python3', ['-B', '-c', programme], { encoding: 'utf8', env, maxBuffer: 64 * 1024 * 1024 }));
+  const sansSaSociete = (nom, cible) => new RegExp(`${nom} vise ${cible}, une table d'une société, sans la société de la ligne : clé composée \\(societe_id, …\\)`, 'u');
+  assert.equal(erreurs.telle_quelle, null);
+  assert.match(erreurs.users_simple, sansSaSociete('periodes_activite_ouverte_par_foreign', 'users'));
+  assert.match(erreurs.etablissements_simple, sansSaSociete('identifiants_etablissement_id_foreign', 'etablissements'));
+  assert.match(erreurs.ancre_avec_societe_id, sansSaSociete('periodes_activite_etablissement_id_foreign', 'etablissements'));
+  assert.match(erreurs.lien_simple, sansSaSociete('suivis_pieces_cabinet_lien_id_foreign', 'liens_cabinet'));
+  assert.match(erreurs.etablissement_sans_etablissement_id, /suivis_pieces_cabinet_facture_id_foreign vise une table d'un établissement sans etablissement_id \(clé composée\)/u);
+  assert.match(erreurs.etablissement_croise, /suivis_pieces_cabinet_etablissement_id_facture_id_foreign vise une table d'un établissement sans etablissement_id \(clé composée\)/u);
+  assert.match(erreurs.sans_declencheur, /une clé simple déclarée donne sa raison et le déclencheur qui refuse tout compte d'une autre société/u);
+  assert.match(erreurs.sans_raison, /une clé simple déclarée donne sa raison et le déclencheur qui refuse tout compte d'une autre société/u);
+  assert.match(erreurs.declencheur_absent, /journal_audit_auteur_id_foreign est gardée par « journal_audit_auteur_absent », qui n'est pas un déclencheur nommé de journal_audit/u);
+  assert.match(erreurs.declencheur_d_une_famille, /journal_audit_auteur_id_foreign est gardée par « journal_audit_effacement_apres_expiration_update », qui n'est pas un déclencheur nommé de journal_audit/u);
+  assert.match(erreurs.sur_une_cle_composee, /periodes_activite_societe_id_ouverte_par_foreign : seule une clé simple vers users se déclare « clé simple »/u);
+  assert.match(erreurs.vers_une_autre_table, /identifiants_etablissement_id_foreign : seule une clé simple vers users se déclare « clé simple »/u);
+  assert.match(erreurs.sans_objet, /notifications_notifiable_id_foreign : « clé simple » déclarée sans objet, la clé n'a pas à porter de société/u);
 });
 
 test('aucune valeur json, écrite par un geste ou par les données fictives, ne porte un uuid sous une clé non déclarée', async () => {

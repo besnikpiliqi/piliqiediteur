@@ -3,7 +3,10 @@
 
 const ecrire = (ctx, fn) => ctx.moteur.transaction((tx) => fn(tx, ctx));
 const nouveau = (surcharges = {}) => (tx, ctx) => tx.inserer('etablissements', ctx.etablissement(ctx.ids.A, 'A3', ctx.SIRETS.libreA1, typeof surcharges === 'function' ? surcharges(ctx) : surcharges));
-const modifier = (cle, valeurs) => (tx, ctx) => tx.modifier('etablissements', ctx.ids[cle], valeurs);
+const modifier = (cle, valeurs) => (tx, ctx) => tx.modifier('etablissements', ctx.ids[cle], typeof valeurs === 'function' ? valeurs(ctx) : valeurs);
+
+/** Ferme A2 avec le motif donné (avant le cas). */
+const fermerA2 = (motif) => (ctx) => ecrire(ctx, modifier('A2', { statut: 'ferme', motif_fermeture: motif }));
 
 /** Retire les autorisations d'articles des affectations de A1 (le livre de police d'Agnès, produit.view de Vera). */
 function sansArticlesDansA1(ctx) {
@@ -55,7 +58,11 @@ module.exports = {
     etablissements_societe_id_code_unique: {
       refusees: [{ titre: 'le code d\'un autre établissement de la société', ecrire: (tx, ctx) => tx.inserer('etablissements', ctx.etablissement(ctx.ids.A, 'A1', ctx.SIRETS.libreA1)) }],
       permises: [
-        { titre: 'le même code en minuscules', ecrire: (tx, ctx) => tx.inserer('etablissements', ctx.etablissement(ctx.ids.A, 'a1', ctx.SIRETS.libreA1)) },
+        {
+          titre: 'le code qu\'un autre établissement de la société vient de quitter',
+          avant: (ctx) => ecrire(ctx, modifier('A1', { code: 'A9' })),
+          ecrire: (tx, ctx) => tx.inserer('etablissements', ctx.etablissement(ctx.ids.A, 'A1', ctx.SIRETS.libreA1)),
+        },
         { titre: 'le même code dans une autre société', ecrire: (tx, ctx) => tx.inserer('etablissements', ctx.etablissement(ctx.ids.B, 'A1', '10000000200021')) },
       ],
     },
@@ -82,7 +89,14 @@ module.exports = {
           avant: (ctx) => ecrire(ctx, modifier('A1', { siret_libere_le: '2027-12-01T00:00:00.000Z' })),
           ecrire: (tx, ctx) => tx.inserer('etablissements', ctx.etablissement(ctx.ids.A, 'A3', ctx.SIRETS.A1)),
         },
-        { titre: 'le même SIRET dans une autre société (la réservation est dans sirets_etablissements)', ecrire: (tx, ctx) => tx.inserer('etablissements', ctx.etablissement(ctx.ids.B, 'B2', ctx.SIRETS.A1)) },
+        {
+          titre: 'le même SIRET dans une nouvelle société du même SIREN, l\'ancienne révoquée (la réservation est dans sirets_etablissements)',
+          avant: (ctx) => ecrire(ctx, (tx) => tx.modifier('societes', ctx.ids.A, { statut: 'revoquee' })),
+          ecrire: (tx, ctx) => {
+            const reprise = tx.inserer('societes', ctx.societe(ctx.SIRENS.A, 'entreprise'));
+            return tx.inserer('etablissements', ctx.etablissement(reprise.id, 'A1', ctx.SIRETS.A1));
+          },
+        },
       ],
     },
     etablissements_societe_id_foreign: {
@@ -99,9 +113,100 @@ module.exports = {
         { titre: 'sans prix', ecrire: nouveau({ prix_du_devis_de_depannage: null }) },
       ],
     },
-    etablissements_delai_paiement_jours_au_moins_0: {
-      refusees: [{ titre: 'un délai de -1 jour', ecrire: nouveau({ delai_paiement_jours: -1 }) }],
-      permises: [{ titre: 'un délai de 0 jour', ecrire: nouveau({ delai_paiement_jours: 0 }) }],
+    etablissements_delai_paiement_jours_de_0_a_60: {
+      refusees: [
+        { titre: 'un délai de -1 jour', ecrire: nouveau({ delai_paiement_jours: -1 }) },
+        { titre: 'un délai de 61 jours', ecrire: nouveau({ delai_paiement_jours: 61 }) },
+        { titre: 'un délai de 61 jours posé ensuite', ecrire: modifier('A2', { delai_paiement_jours: 61 }) },
+      ],
+      permises: [
+        { titre: 'un délai de 0 jour', ecrire: nouveau({ delai_paiement_jours: 0 }) },
+        { titre: 'un délai de 60 jours', ecrire: nouveau({ delai_paiement_jours: 60 }) },
+        { titre: 'le délai par défaut (30 jours)', ecrire: nouveau() },
+      ],
+    },
+    etablissements_nom_non_vide: {
+      refusees: [
+        { titre: 'un nom vide', ecrire: nouveau({ nom: '' }) },
+        { titre: 'un nom fait d\'espaces', ecrire: nouveau({ nom: '   ' }) },
+        { titre: 'un nom vidé ensuite', ecrire: modifier('A2', { nom: ' ' }) },
+      ],
+      permises: [
+        { titre: 'un nom d\'une lettre', ecrire: nouveau({ nom: 'X' }) },
+        { titre: 'un nom de 150 caractères', ecrire: nouveau({ nom: 'N'.repeat(150) }) },
+      ],
+    },
+    etablissements_code_forme: {
+      refusees: [
+        { titre: 'un code d\'un caractère', ecrire: nouveau({ code: 'A' }) },
+        { titre: 'un code en minuscules', ecrire: nouveau({ code: 'a3' }) },
+        { titre: 'un code avec un tiret', ecrire: nouveau({ code: 'A-3' }) },
+        { titre: 'un code avec un espace', ecrire: nouveau({ code: 'A 3' }) },
+        { titre: 'un code vide', ecrire: nouveau({ code: '' }) },
+        { titre: 'un code passé en minuscules ensuite', ecrire: modifier('A2', { code: 'a2' }) },
+      ],
+      permises: [
+        { titre: 'deux caractères', ecrire: nouveau({ code: 'A3' }) },
+        { titre: 'dix caractères', ecrire: nouveau({ code: 'A123456789' }) },
+        { titre: 'des chiffres seuls', ecrire: nouveau({ code: '42' }) },
+      ],
+    },
+    etablissements_siret_forme: {
+      refusees: [
+        { titre: 'treize chiffres', ecrire: nouveau({ siret: '1000000010003' }) },
+        { titre: 'quatorze caractères dont une lettre', ecrire: nouveau({ siret: '1000000010003A' }) },
+        { titre: 'le SIREN avec des espaces', ecrire: nouveau({ siret: '100000001 0003' }) },
+      ],
+      permises: [{ titre: 'quatorze chiffres', ecrire: nouveau() }],
+    },
+    etablissements_code_postal_forme: {
+      refusees: [
+        { titre: 'quatre chiffres', ecrire: nouveau({ code_postal: '7500' }) },
+        { titre: 'six chiffres', ecrire: nouveau({ code_postal: '750011' }) },
+        { titre: 'une lettre', ecrire: nouveau({ code_postal: '7500A' }) },
+        { titre: 'avec un espace', ecrire: nouveau({ code_postal: '75 001' }) },
+      ],
+      permises: [
+        { titre: 'cinq chiffres', ecrire: nouveau({ code_postal: '75001' }) },
+        { titre: 'un code postal d\'outre-mer', ecrire: nouveau({ code_postal: '97200', territoire: 'martinique' }) },
+        { titre: 'sans code postal (diffusion partielle)', ecrire: nouveau({ code_postal: null, diffusion_partielle: true }) },
+      ],
+    },
+    etablissements_code_commune_forme: {
+      refusees: [
+        { titre: 'quatre chiffres', ecrire: nouveau({ code_commune: '7510' }) },
+        { titre: 'une Corse inconnue (2C)', ecrire: nouveau({ code_commune: '2C004' }) },
+        { titre: 'la Corse en minuscules', ecrire: nouveau({ code_commune: '2a004' }) },
+        { titre: 'des lettres', ecrire: nouveau({ code_commune: 'PARIS' }) },
+      ],
+      permises: [
+        { titre: 'cinq chiffres', ecrire: nouveau({ code_commune: '75101' }) },
+        { titre: 'la Corse-du-Sud', ecrire: nouveau({ code_commune: '2A004', territoire: 'corse' }) },
+        { titre: 'la Haute-Corse', ecrire: nouveau({ code_commune: '2B033', territoire: 'corse' }) },
+        { titre: 'sans code commune', ecrire: nouveau({ code_commune: null }) },
+      ],
+    },
+    etablissements_ville_non_vide: {
+      refusees: [
+        { titre: 'une ville vide', ecrire: nouveau({ ville: '' }) },
+        { titre: 'une ville faite d\'espaces', ecrire: nouveau({ ville: '  ' }) },
+      ],
+      permises: [
+        { titre: 'une ville', ecrire: nouveau({ ville: 'Paris' }) },
+        { titre: 'sans ville (diffusion partielle)', ecrire: nouveau({ ville: null, diffusion_partielle: true }) },
+      ],
+    },
+    etablissements_mentions_non_vides: {
+      refusees: [
+        { titre: 'la mention des pénalités de retard vide', ecrire: nouveau({ mention_penalites_retard: '' }) },
+        { titre: 'la mention de l\'indemnité de recouvrement faite d\'espaces', ecrire: nouveau({ mention_indemnite_recouvrement: '   ' }) },
+        { titre: 'la mention de l\'escompte vide', ecrire: nouveau({ mention_escompte: '' }) },
+        { titre: 'une mention vidée ensuite', ecrire: modifier('A2', { mention_escompte: ' ' }) },
+      ],
+      permises: [
+        { titre: 'les trois mentions écrites', ecrire: nouveau() },
+        { titre: 'une mention changée', ecrire: modifier('A2', { mention_escompte: 'Escompte de 1 % pour paiement à 8 jours.' }) },
+      ],
     },
     etablissements_territoire_connu: {
       refusees: [
@@ -190,6 +295,114 @@ module.exports = {
         { titre: 'changer le territoire d\'un établissement sans document numéroté (seule une séquence de produits)', ecrire: modifier('A2', { territoire: 'martinique' }) },
         { titre: 'poser le territoire', avant: (ctx) => ecrire(ctx, nouveau({ territoire: null })), ecrire: (tx) => tx.modifier('etablissements', tx.lire('etablissements', { code: 'A3' })[0].id, { territoire: 'reunion' }) },
         { titre: 'garder le territoire d\'un établissement qui a un document numéroté', ecrire: modifier('A1', { territoire: 'metropole', nom: 'Boutique' }) },
+      ],
+    },
+    etablissements_siret_du_siren: {
+      refusees: [
+        { titre: 'le SIRET d\'un autre SIREN, à la création', motif: 'hors_du_siren', ecrire: nouveau({ siret: '10000000200031' }) },
+        { titre: 'le SIRET d\'un autre SIREN, posé ensuite', motif: 'hors_du_siren', ecrire: modifier('A2', { siret: '10000000200041' }) },
+        { titre: 'le SIREN de la société ailleurs que devant', motif: 'hors_du_siren', ecrire: nouveau({ siret: '00100000001003' }) },
+      ],
+      permises: [
+        { titre: 'un SIRET du SIREN de la société', ecrire: nouveau() },
+        { titre: 'un nouveau SIRET du SIREN (déménagement)', ecrire: modifier('A2', (ctx) => ({ siret: ctx.SIRETS.libreA2 })) },
+        { titre: 'un SIRET d\'un établissement de B dans B', ecrire: (tx, ctx) => tx.inserer('etablissements', ctx.etablissement(ctx.ids.B, 'B2', '10000000200021')) },
+      ],
+    },
+    etablissements_delais_relance_forme: {
+      refusees: [
+        { titre: 'une liste vide', motif: 'hors_forme', ecrire: nouveau({ delais_relance: [] }) },
+        { titre: 'six délais', motif: 'hors_forme', ecrire: nouveau({ delais_relance: [5, 10, 15, 20, 25, 30] }) },
+        { titre: 'un délai de 0 jour', motif: 'hors_forme', ecrire: nouveau({ delais_relance: [0, 15] }) },
+        { titre: 'un délai de 366 jours', motif: 'hors_forme', ecrire: nouveau({ delais_relance: [15, 366] }) },
+        { titre: 'deux délais égaux', motif: 'hors_forme', ecrire: nouveau({ delais_relance: [15, 15] }) },
+        { titre: 'des délais qui reculent', motif: 'hors_forme', ecrire: nouveau({ delais_relance: [30, 15] }) },
+        { titre: 'un demi-jour', motif: 'hors_forme', ecrire: nouveau({ delais_relance: [15.5] }) },
+        { titre: 'un délai écrit en texte', motif: 'hors_forme', ecrire: nouveau({ delais_relance: ['15'] }) },
+        { titre: 'un objet au lieu d\'une liste', motif: 'hors_forme', ecrire: nouveau({ delais_relance: { premier: 15 } }) },
+        { titre: 'une liste vidée ensuite', motif: 'hors_forme', ecrire: modifier('A2', { delais_relance: [] }) },
+      ],
+      permises: [
+        { titre: 'un seul délai d\'un jour', ecrire: nouveau({ delais_relance: [1] }) },
+        { titre: 'cinq délais jusqu\'à 365 jours', ecrire: nouveau({ delais_relance: [1, 30, 60, 90, 365] }) },
+        { titre: 'les délais par défaut', ecrire: nouveau() },
+        { titre: 'des délais changés ensuite', ecrire: modifier('A2', { delais_relance: [10, 20] }) },
+      ],
+    },
+    etablissements_ferme_en_lecture_seule: {
+      refusees: [
+        { titre: 'renommer un établissement fermé', motif: 'colonne_figee', parametres: { colonne: 'nom' }, avant: fermerA2('temporaire'), ecrire: modifier('A2', { nom: 'Atelier' }) },
+        { titre: 'cocher une activité d\'un établissement fermé', motif: 'colonne_figee', parametres: { colonne: 'revente_articles' }, avant: fermerA2('cessation'), ecrire: modifier('A2', { revente_articles: true }) },
+        { titre: 'suspendre un établissement fermé', motif: 'colonne_figee', parametres: { colonne: 'statut' }, avant: fermerA2('temporaire'), ecrire: modifier('A2', { statut: 'suspendu', motif_fermeture: null }) },
+        { titre: 'renommer un établissement à sa réouverture', motif: 'colonne_figee', parametres: { colonne: 'nom' }, avant: fermerA2('temporaire'), ecrire: modifier('A2', { statut: 'actif', motif_fermeture: null, nom: 'Atelier' }) },
+        { titre: 'passer d\'une fermeture temporaire à une cessation', motif: 'motif_autre_que_cession', avant: fermerA2('temporaire'), ecrire: modifier('A2', { motif_fermeture: 'cessation' }) },
+        { titre: 'effacer le motif sans rouvrir', motif: 'motif_autre_que_cession', avant: fermerA2('cessation'), ecrire: modifier('A2', { motif_fermeture: null }) },
+        { titre: 'cocher « Je vends moi-même ici » dans un établissement fermé', motif: 'vente_du_proprietaire_cochee', avant: fermerA2('temporaire'), ecrire: modifier('A2', { proprietaire_vend: true }) },
+      ],
+      permises: [
+        { titre: 'rouvrir un établissement fermé temporairement', avant: fermerA2('temporaire'), ecrire: modifier('A2', { statut: 'actif', motif_fermeture: null }) },
+        { titre: 'rouvrir un établissement fermé pour cessation', avant: fermerA2('cessation'), ecrire: modifier('A2', { statut: 'actif', motif_fermeture: null }) },
+        { titre: 'passer une fermeture à une cession', avant: fermerA2('temporaire'), ecrire: modifier('A2', { motif_fermeture: 'cession' }) },
+        { titre: 'libérer le SIRET d\'un établissement fermé', avant: fermerA2('cessation'), ecrire: modifier('A2', { siret_libere_le: '2027-12-03T09:00:00.000Z' }) },
+        {
+          titre: 'décocher « Je vends moi-même ici » dans un établissement fermé',
+          avant: (ctx) => {
+            ecrire(ctx, modifier('A2', { proprietaire_vend: true }));
+            fermerA2('temporaire')(ctx);
+          },
+          ecrire: modifier('A2', { proprietaire_vend: false, updated_at: '2027-12-03T09:00:00.000Z' }),
+        },
+        { titre: 'renommer un établissement suspendu', avant: (ctx) => ecrire(ctx, modifier('A2', { statut: 'suspendu' })), ecrire: modifier('A2', { nom: 'Atelier' }) },
+        { titre: 'renommer un établissement ouvert', ecrire: modifier('A2', { nom: 'Atelier' }) },
+      ],
+    },
+    etablissements_cede_ne_se_rouvre_pas: {
+      refusees: [
+        { titre: 'rouvrir un établissement cédé', motif: 'cede', avant: fermerA2('cession'), ecrire: modifier('A2', { statut: 'actif', motif_fermeture: null }) },
+        { titre: 'rouvrir un établissement cédé en gardant le motif', motif: 'cede', avant: fermerA2('cession'), ecrire: modifier('A2', { statut: 'actif' }) },
+        { titre: 'changer le motif d\'un établissement cédé', motif: 'cede', avant: fermerA2('cession'), ecrire: modifier('A2', { motif_fermeture: 'temporaire' }) },
+      ],
+      permises: [
+        { titre: 'libérer le SIRET d\'un établissement cédé', avant: fermerA2('cession'), ecrire: modifier('A2', { siret_libere_le: '2027-12-03T09:00:00.000Z' }) },
+        { titre: 'fermer un établissement pour une cession', ecrire: modifier('A2', { statut: 'ferme', motif_fermeture: 'cession' }) },
+        { titre: 'rouvrir un établissement fermé temporairement', avant: fermerA2('temporaire'), ecrire: modifier('A2', { statut: 'actif', motif_fermeture: null }) },
+      ],
+    },
+    etablissements_adresse_du_repertoire: {
+      refusees: [
+        ...[['adresse', '3 rue de la Paix'], ['complement_adresse', 'Bâtiment B'], ['code_postal', '69001'], ['code_commune', '69381'], ['ville', 'Lyon']].map(([colonne, valeur]) => ({
+          titre: `changer la colonne ${colonne} sans changer de SIRET`, motif: 'hors_diffusion_partielle', parametres: { colonne }, ecrire: modifier('A2', { [colonne]: valeur }),
+        })),
+        {
+          titre: 'effacer la ville d\'un établissement qui n\'est pas en diffusion partielle',
+          motif: 'hors_diffusion_partielle',
+          parametres: { colonne: 'ville' },
+          ecrire: (tx, ctx) => {
+            const ligne = tx.inserer('etablissements', ctx.etablissement(ctx.ids.A, 'A3', ctx.SIRETS.libreA1, { adresse: '1 rue du Port', code_postal: '75001', ville: 'Paris' }));
+            return tx.modifier('etablissements', ligne.id, { ville: null });
+          },
+        },
+        {
+          titre: 'changer l\'adresse en passant en diffusion partielle dans la même écriture',
+          motif: 'hors_diffusion_partielle',
+          parametres: { colonne: 'ville' },
+          ecrire: modifier('A2', { diffusion_partielle: true, ville: 'Lyon' }),
+        },
+      ],
+      permises: [
+        { titre: 'changer l\'adresse avec le SIRET (déménagement)', ecrire: modifier('A2', (ctx) => ({ siret: ctx.SIRETS.libreA2, adresse: '3 rue de la Paix', code_postal: '69001', code_commune: '69381', ville: 'Lyon' })) },
+        {
+          titre: 'changer l\'adresse d\'un établissement en diffusion partielle',
+          avant: (ctx) => ecrire(ctx, modifier('A2', { diffusion_partielle: true })),
+          ecrire: modifier('A2', { adresse: '3 rue de la Paix', code_postal: '69001', ville: 'Lyon' }),
+        },
+        {
+          titre: 'changer l\'adresse en sortant de la diffusion partielle (l\'ancienne ligne y était)',
+          avant: (ctx) => ecrire(ctx, modifier('A2', { diffusion_partielle: true })),
+          ecrire: modifier('A2', { diffusion_partielle: false, adresse: '3 rue de la Paix', code_postal: '69001', ville: 'Lyon' }),
+        },
+        { titre: 'écrire la même adresse', ecrire: modifier('A2', { adresse: null, ville: null }) },
+        { titre: 'créer un établissement avec son adresse', ecrire: nouveau({ adresse: '1 rue du Port', code_postal: '75001', code_commune: '75101', ville: 'Paris' }) },
       ],
     },
     etablissements_activite_gardee_par_ses_documents: {

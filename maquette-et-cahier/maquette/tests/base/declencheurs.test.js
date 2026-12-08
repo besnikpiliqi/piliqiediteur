@@ -1,12 +1,13 @@
 /* Tests de base/declencheurs.js et des parties (plan, 1.17) : chaque famille sur une table qui la porte ; les familles
    pas encore codées refusent de démarrer ; le registre et ses refus ; les branches des déclencheurs nommés que les
-   tables du module 1 ne peuvent pas atteindre seules (déclaration de l'expert-comptable, documents d'une activité). */
+   tables du module 1 ne peuvent pas atteindre seules (déclaration de l'expert-comptable, documents d'une activité, auteur
+   d'un cabinet lié dans le journal d'audit) ; les déclencheurs différés au registre. */
 'use strict';
 
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const { chargerLaBase, TABLES_DU_MODULE_1 } = require('./charger.js');
-const { monde, photo, horlogeDeTest, creerMoteur, ecrireLeMonde, INSTANT_DU_MONDE } = require('./contexte.js');
+const { monde, photo, horlogeDeTest, creerMoteur, ecrireLeMonde, empreinte, INSTANT_DU_MONDE } = require('./contexte.js');
 
 function refus(regle, motif, table) {
   return (erreur) => {
@@ -175,6 +176,27 @@ test('le registre refuse un nom de famille, un doublon, un moment inconnu, une o
   assert.throws(() => DECLENCHEURS.ajouterDocumentsDUneActivite('location', 'contrats_location', verifier), /lit déjà/);
 });
 
+test('le registre : un déclencheur différé ne vise que des lignes ; differe est vrai ou faux ; resoudre le rend', () => {
+  const base = chargerLaBase({ parties: false });
+  const verifier = () => undefined;
+  assert.throws(() => base.DECLENCHEURS.ajouter('societes_differe_vide', { table: 'societes', moments: ['suppression', 'vidage'], verifier, differe: true }), /jamais le vidage/);
+  assert.throws(() => base.DECLENCHEURS.ajouter('societes_differe_texte', { table: 'societes', moments: ['insertion'], verifier, differe: 'oui' }), /differe est vrai ou faux/);
+  base.DECLENCHEURS.ajouter('societes_differe', { table: 'societes', moments: ['insertion'], verifier, differe: true });
+  base.DECLENCHEURS.ajouter('societes_immediat', { table: 'societes', moments: ['insertion'], verifier, differe: false });
+  base.DECLENCHEURS.ajouter('societes_par_defaut', { table: 'societes', moments: ['insertion'], verifier });
+  const definition = { ...base.SCHEMA.tables.societes, declencheurs: ['societes_differe', 'societes_immediat', 'societes_par_defaut'] };
+  assert.equal(base.DECLENCHEURS.resoudre('societes', 'societes_differe', definition).differe, true);
+  assert.equal(base.DECLENCHEURS.resoudre('societes', 'societes_immediat', definition).differe, false);
+  assert.equal(base.DECLENCHEURS.resoudre('societes', 'societes_par_defaut', definition).differe, false);
+  assert.equal(base.DECLENCHEURS.resoudre('societes', 'societes_sans_suppression_delete', base.SCHEMA.tables.societes).differe, false, 'une famille n\'est jamais différée');
+  const parties = chargerLaBase();
+  const differes = TABLES_DU_MODULE_1.flatMap((table) => parties.SCHEMA.tables[table].declencheurs
+    .filter((nom) => parties.DECLENCHEURS.resoudre(table, nom, parties.SCHEMA.tables[table]).differe)
+    .map((nom) => `${table}.${nom}`));
+  assert.deepEqual(differes.sort(), ['affectations.affectations_portee_de_l_administrateur', 'users.users_administrateur_avec_une_portee'],
+    'les deux seuls déclencheurs différés des tables en service');
+});
+
 test('resoudre : un déclencheur nommé d\'une autre table, ou sans code, est refusé ; une colonne figée doit exister', () => {
   const base = chargerLaBase();
   assert.throws(() => base.DECLENCHEURS.resoudre('users', 'garde_identifiants', base.SCHEMA.tables.users), /inscrit pour la table identifiants/);
@@ -243,4 +265,33 @@ test('users_expert_comptable_de_sa_declaration : la déclaration qui n\'est plus
   moteur.transaction((tx) => tx.modifier('liens_cabinet', ids.lien, { etat: 'actif' }));
   assert.throws(() => moteur.transaction((tx) => tx.modifier('users', ids.expert, { name: 'Élise' })), refus('users_expert_comptable_de_sa_declaration', 'declaration_plus_en_attente'));
   moteur.transaction((tx) => tx.modifier('users', ids.expert, { statut: 'retire', numero_des_sessions: 1 }));
+});
+
+test('journal_audit_auteur_de_la_societe_ou_de_son_cabinet : un compte du cabinet que liens_cabinet lie à la société signe son journal, pas un autre', () => {
+  const base = chargerLaBase();
+  const schema = JSON.parse(JSON.stringify(base.SCHEMA));
+  schema.tables.liens_cabinet.declencheurs = [];
+  const horloge = horlogeDeTest();
+  const moteur = creerMoteur(base, horloge, [...TABLES_DU_MODULE_1, 'liens_cabinet'], schema);
+  const ids = ecrireLeMonde(moteur);
+  let sequence = 2;
+  const signer = (societe, auteur) => moteur.transaction((tx) => {
+    sequence += 1;
+    return tx.inserer('journal_audit', {
+      societe_id: societe, etablissement_id: null, categorie: 'acces', sequence, origine: 'cabinet', auteur_id: auteur, action: 'connexion',
+      cle_id: 'journal-1', empreinte: empreinte(90 + sequence), created_at: horloge.instant,
+    });
+  });
+  const lier = (societe, uuid) => moteur.transaction((tx) => tx.inserer('liens_cabinet', {
+    uuid, societe_id: societe, cabinet_id: ids.C, origine: 'invitation', etat: 'actif', demande_le: tx.maintenant(), actif_depuis: tx.maintenant(),
+  }));
+  const refusAuteur = refus('journal_audit_auteur_de_la_societe_ou_de_son_cabinet', 'auteur_hors_de_la_societe', 'journal_audit');
+  assert.throws(() => signer(ids.A, ids.mcC), refusAuteur, 'sans lien, le membre du cabinet ne signe pas le journal de A');
+  sequence -= 1;
+  lier(ids.B, '00000000-0000-4000-8000-0000000000b1');
+  assert.throws(() => signer(ids.A, ids.mcC), refusAuteur, 'le lien du cabinet avec B n\'ouvre pas le journal de A');
+  sequence -= 1;
+  lier(ids.A, '00000000-0000-4000-8000-0000000000a1');
+  assert.equal(signer(ids.A, ids.mcC).resultat.auteur_id, ids.mcC, 'lié à A, le membre du cabinet signe le journal de A');
+  assert.throws(() => signer(ids.A, ids.pB), refusAuteur, 'le propriétaire de B ne signe jamais le journal de A');
 });

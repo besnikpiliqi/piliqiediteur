@@ -173,6 +173,22 @@ test('~ cherche l\'expression régulière telle qu\'écrite, ancres comprises', 
   assert.equal(evaluer('c ~ \'^[0-9]{4}$\'', { c: '12' }), false);
 });
 
+test('~ et \\S : un caractère qui n\'est pas un espace ; seule séquence d\'échappement, jamais entre crochets', () => {
+  assert.equal(evaluer('t ~ \'\\S\'', { t: 'a' }), true);
+  assert.equal(evaluer('t ~ \'\\S\'', { t: ' a ' }), true, 'un texte entouré d\'espaces a un caractère');
+  assert.equal(evaluer('t ~ \'\\S\'', { t: '' }), false, 'un texte vide');
+  assert.equal(evaluer('t ~ \'\\S\'', { t: '   ' }), false, 'des espaces seuls');
+  assert.equal(evaluer('t ~ \'\\S\'', { t: '\t\n' }), false, 'une tabulation et un saut de ligne');
+  assert.equal(evaluer('t ~ \'\\S\''), null, 'NULL reste inconnu');
+  assert.equal(evaluer('t ~ \'^\\S+$\'', { t: 'abc' }), true);
+  refuse('t ~ \'\\s\'', /sort des caractères permis/);
+  refuse('t ~ \'\\d\'', /sort des caractères permis/);
+  refuse('t ~ \'\\.\'', /sort des caractères permis/);
+  refuse('t ~ \'[\\S]\'', /sort des caractères permis/);
+  refuse('t ~ \'^[a\\S]+$\'', /sort des caractères permis/);
+  refuse('t ~ \'a\\\'', /sort des caractères permis/);
+});
+
 test('+ et - sur des entiers, dans la largeur de leurs types', () => {
   assert.equal(evaluer('n + 1 = 3', { n: 2 }), true);
   assert.equal(evaluer('n - m = 1', { n: 5, m: 4 }), true);

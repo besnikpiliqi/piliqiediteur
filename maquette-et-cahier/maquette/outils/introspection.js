@@ -1,12 +1,15 @@
 /* Ce que verifier.py (plan, 1.16) ne peut lire que dans la page : charge la base de la maquette comme les tests Node
    (tests/base/charger.js, un contexte vm sans hasard ni heure réelle) et écrit en JSON, sur la sortie standard :
    - les tables de SCHEMA, leurs règles et la partie de cahier/2 de chacune (C2 à C5, C11, C12) ;
+   - le niveau, les colonnes et les clés de chaque table, d'où C11 tire la portée de chaque clé
+     (generer_schema.portee_de_la_cle) et les tests qu'en écrit cles-de-la-societe.test.js ;
    - le moteur sur les tables en service, ses écarts au registre des déclencheurs et ses cascades (C4, C5) ;
    - les clés de messages que le code écrit ou compose, celles du catalogue et celles des règles de la base (C6) ;
    - le catalogue des gestes, avec leur jeton (C9) ;
    - les lignes des référentiels (C14) ;
    - les numéros que portent les lignes fictives (C13) ;
-   - les cas de refus de chaque table en service (C12).
+   - les cas de chaque table en service, avec leurs titres : C12 compte les refusés, C11 en tire les noms des tests de
+     regles.test.js que cite cahier/6.
    Il n'écrit rien d'autre et ne modifie aucun fichier. */
 'use strict';
 
@@ -48,6 +51,14 @@ sortie.version_du_schema = SCHEMA.version;
 sortie.tables_en_service = [...TABLES_EN_SERVICE];
 sortie.regles = Object.fromEntries(sortie.tables.map((table) => [table, reglesDe(SCHEMA.tables[table])]));
 sortie.parties = Object.fromEntries(sortie.tables.map((table) => [table, SCHEMA.tables[table].partie]));
+sortie.structure = Object.fromEntries(sortie.tables.map((table) => {
+  const definition = SCHEMA.tables[table];
+  return [table, {
+    niveau: definition.niveau,
+    colonnes: Object.keys(definition.colonnes),
+    cles: definition.cles.map((cle) => ({ nom: cle.nom, colonnes: [...cle.colonnes], table: cle.table, vers: [...cle.vers] })),
+  }];
+}));
 
 /* C4 et C5 */
 sortie.ecarts_au_registre = DECLENCHEURS.ecartsAuSchema(SCHEMA);
@@ -109,7 +120,7 @@ sortie.numeros_valides = {
 };
 sortie.siret_de_chaque_siren = NUMEROS_FICTIFS.siret.map((entree) => [entree.valeur, NUMEROS_FICTIFS.siren.some((siren) => entree.valeur.startsWith(siren.valeur))]);
 
-/* C12 */
+/* C11 et C12 */
 sortie.cas = Object.fromEntries(TABLES_EN_SERVICE.map((table) => {
   const chemin = path.join(DOSSIER_DES_CAS, `${table}.js`);
   if (!fs.existsSync(chemin)) {
@@ -117,7 +128,8 @@ sortie.cas = Object.fromEntries(TABLES_EN_SERVICE.map((table) => {
   }
   const { regles } = require(chemin);
   return [table, Object.fromEntries(Object.entries(regles).map(([nom, cas]) => [nom, {
-    refusees: Array.isArray(cas.refusees) ? cas.refusees.length : 0,
+    refusees: Array.isArray(cas.refusees) ? cas.refusees.map((refusee) => refusee.titre) : [],
+    permises: Array.isArray(cas.permises) ? cas.permises.map((permise) => permise.titre) : [],
     sans_refus: typeof cas.sans_refus === 'string' ? cas.sans_refus : null,
   }]))];
 }));

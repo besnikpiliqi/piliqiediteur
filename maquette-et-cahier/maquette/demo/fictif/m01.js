@@ -432,6 +432,7 @@ FICTIF.ajouter('m01', (jourAncre, graine, deja, outils) => {
     const ferme = etablissement.ferme !== undefined;
     lignes.periodes_activite.push({
       id: prochain('periodes_activite'),
+      societe_id: societeId[etablissement.soc],
       etablissement_id: id,
       debut: creation,
       fin: ferme ? instant(40) : null,

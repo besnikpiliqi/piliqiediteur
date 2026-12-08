@@ -3,12 +3,17 @@
    - C6 lit la nature et le message de chaque règle dans cahier/6 et échoue une fois par écart, dans les deux sens : une
      règle sans message ni ligne, une ligne « structure » d'une règle qui a son message, une ligne « métier » sans son
      message ou avec un autre, une ligne d'une règle qu'aucune table en service n'a, un précontrôle dont le message
-     manque ou est générique, une raison inconnue, une raison avec un autre message que refus.base.structure, cahier/6
-     absent ; la maquette telle quelle passe ;
+     manque ou est générique (une clé absente parmi plusieurs), une raison inconnue, une raison avec un autre message
+     que refus.base.structure, cahier/6 absent ; chaque clé refus.… ou page.… du catalogue classée une fois : une clé
+     classée nulle part, classée à la fois dans la colonne Message et hors de la base, deux fois hors de la base, une
+     ligne hors de la base pour une clé absente du catalogue ; la maquette telle quelle passe ;
    - C11 compare cahier/6 à SCHEMA dans les deux sens : une règle en service sans ligne, une ligne d'une règle absente
      de SCHEMA ou d'une table qui n'est pas en service, une ligne en double, une autre sorte, une autre partie, une
-     ligne illisible, une règle absente de SCHEMA dans la section des phrases, une section absente, cahier/6 absent ;
-     un faux cahier/6 échoue dans les deux sens, la maquette telle quelle passe ;
+     ligne illisible (une ligne hors de la base comprise), une règle absente de SCHEMA dans la section des phrases, une
+     section absente, cahier/6 absent ; chaque test cité existe : un nom de regles.test.js inventé, un scénario
+     inventé, un fichier inconnu, le test d'une clé cité avec l'autre portée ; la ligne d'une clé éprouvée par
+     cles-de-la-societe.test.js sans son test, un gabarit retiré de son fichier ; un faux cahier/6 échoue dans les deux
+     sens, la maquette telle quelle passe ;
    - C7 refuse chaque nom interdit d'un faux app-essai.js, un échec par appel, et le moteur hors de la liste blanche
      de demonstration.js ;
    - C9 refuse un écouteur branché par addEventListener, en propriété on…, ou par ecouter avec un gestionnaire non
@@ -95,6 +100,10 @@ const ESSAIS_DE_CAHIER_6 = [
 
 const STATUT = 'users_statut_connu';
 const SIRET = 'etablissements_siret_par_societe';
+const PORTEE = 'affectations_portee_de_l_administrateur';
+const MEME_ROLE = 'refus.comptes.meme_role';
+const ACCES = 'users_societe_id_acces_redonne_par_foreign';
+const TITRE_ACCES = `users.${ACCES} : la ligne d'une autre société est refusée par la base`;
 
 test('C6 : la maquette passe ; chaque écart de cahier/6 au catalogue et au code, dans un sens comme dans l\'autre, échoue une fois', () => {
   const resultats = python([
@@ -111,7 +120,12 @@ test('C6 : la maquette passe ; chaque écart de cahier/6 au catalogue et au code
     `  "precontrole_generique": essai(C6, changer("${STATUT}", "structure · valeur du code | ", "structure · précontrôle | ")),`,
     `  "raison_inconnue": essai(C6, changer("${STATUT}", "structure · valeur du code | ", "structure · parce que | ")),`,
     `  "raison_autre_message": essai(C6, changer("${STATUT}", "\`refus.base.structure\`", "\`refus.comptes.pas_actif\`")),`,
+    `  "precontrole_une_cle_absente": essai(C6, changer("${PORTEE}", "| \`refus.administrateurs.portee_vide\` |", "| \`refus.administrateurs.portee_vide\` ; \`refus.comptes.message_absent\` |")),`,
     '  "absent": essai(C6, lambda t: None),',
+    `  "cle_classee_nulle_part": essai(C6, retirer("${MEME_ROLE}")),`,
+    `  "cle_classee_deux_fois": essai(C6, ajouter_apres("${MEME_ROLE}", "| \`refus.administrateurs.portee_vide\` | ce qui le tient | aucun | aucun |")),`,
+    `  "cle_deux_lignes_hors": essai(C6, doubler("${MEME_ROLE}")),`,
+    `  "cle_hors_inconnue": essai(C6, ajouter_apres("${MEME_ROLE}", "| \`refus.inventee.cle\` | ce qui le tient | aucun | aucun |")),`,
     '}',
     'print(json.dumps(resultats, ensure_ascii=False))',
   ].join('\n'));
@@ -123,13 +137,24 @@ test('C6 : la maquette passe ; chaque écart de cahier/6 au catalogue et au code
   uneFois('retiree', /users_statut_connu de users n'a ni message refus\.users\.users_statut_connu ni ligne dans cahier\/6/u);
   uneFois('structure_avec_son_message', /etablissements_siret_par_societe de etablissements a son message refus\.etablissements\.etablissements_siret_par_societe et est « structure »/u);
   uneFois('metier_sans_message', /users_statut_connu de users est « métier » \(cahier\/6, ligne \d+\) et n'a pas son message refus\.users\.users_statut_connu/u);
-  uneFois('metier_autre_message', /est « métier » \(cahier\/6, ligne \d+\) et sa colonne Message donne refus\.base\.structure ; y écrire refus\.etablissements\.etablissements_siret_par_societe/u);
+  /* Son message propre, retiré de la colonne Message, n'est plus classé nulle part : le second échec du même écart. */
+  assert.equal(resultats.metier_autre_message.length, 2, JSON.stringify(resultats.metier_autre_message));
+  assert.match(resultats.metier_autre_message[0], /est « métier » \(cahier\/6, ligne \d+\) et sa colonne Message donne refus\.base\.structure ; y écrire refus\.etablissements\.etablissements_siret_par_societe/u);
+  assert.match(resultats.metier_autre_message[1], /^C6 : la clé refus\.etablissements\.etablissements_siret_par_societe du catalogue n'est classée nulle part dans cahier\/6/u);
   uneFois('inexistante', /donne une nature à la règle regle_inexistante de etablissements, qui n'est la règle d'aucune table en service/u);
   uneFois('precontrole_sans_message', /le précontrôle de la règle users_statut_connu de users \(cahier\/6, ligne \d+\) refuse par refus\.comptes\.message_absent, absente du catalogue ou du code/u);
   uneFois('precontrole_generique', /refuse par refus\.base\.structure, absente du catalogue ou du code, ou générique/u);
   uneFois('raison_inconnue', /la raison « parce que » de la règle users_statut_connu de users/u);
-  uneFois('raison_autre_message', /est « structure · valeur du code » \(cahier\/6, ligne \d+\) et sa colonne Message donne refus\.comptes\.pas_actif ; y écrire refus\.base\.structure/u);
+  /* refus.comptes.pas_actif a sa ligne hors de la base : écrite aussi dans la colonne Message, elle est classée deux fois. */
+  assert.equal(resultats.raison_autre_message.length, 2, JSON.stringify(resultats.raison_autre_message));
+  assert.match(resultats.raison_autre_message[0], /est « structure · valeur du code » \(cahier\/6, ligne \d+\) et sa colonne Message donne refus\.comptes\.pas_actif ; y écrire refus\.base\.structure/u);
+  assert.match(resultats.raison_autre_message[1], /^C6 : la clé refus\.comptes\.pas_actif est le message d'une règle et a aussi sa ligne hors de la base dans cahier\/6 \(ligne \d+\)/u);
   uneFois('absent', /cahier\/6-correspondance-base-maquette\.md n'existe pas ; C6 y lit la nature/u);
+  uneFois('precontrole_une_cle_absente', /le précontrôle de la règle affectations_portee_de_l_administrateur de affectations \(cahier\/6, ligne \d+\) refuse par refus\.comptes\.message_absent, absente du catalogue ou du code/u);
+  uneFois('cle_classee_nulle_part', /^C6 : la clé refus\.comptes\.meme_role du catalogue n'est classée nulle part dans cahier\/6 : ni dans la colonne Message d'une règle, ni dans « Contrôles hors de la base » ou « Tenues par le type de leur colonne »/u);
+  uneFois('cle_classee_deux_fois', /^C6 : la clé refus\.administrateurs\.portee_vide est le message d'une règle et a aussi sa ligne hors de la base dans cahier\/6 \(ligne \d+\)/u);
+  uneFois('cle_deux_lignes_hors', /^C6 : la clé refus\.comptes\.meme_role a 2 lignes hors de la base dans cahier\/6 \(lignes (\d+), (?!\1)\d+\)/u);
+  uneFois('cle_hors_inconnue', /^C6 : cahier\/6 \(ligne \d+\) classe la clé refus\.inventee\.cle, absente de demo\/messages-fr\.json/u);
 });
 
 test('C11 : la maquette passe ; chaque écart entre cahier/6 et SCHEMA, dans un sens comme dans l\'autre, échoue une fois', () => {
@@ -154,6 +179,12 @@ test('C11 : la maquette passe ; chaque écart entre cahier/6 et SCHEMA, dans un 
     '  "phrase_illisible": essai(C11, lambda t: t.replace("`rachats.rachats_lot_dans_son_total`", "rachats_lot_dans_son_total", 1)),',
     '  "section_absente": essai(C11, lambda t: t.replace("\\n## Démonstration seule\\n", "\\n## Démonstration\\n", 1)),',
     '  "absent": essai(C11, lambda t: None),',
+    `  "hors_illisible": essai(C11, lambda t: t.replace("| \`${MEME_ROLE}\` | ", "| ${MEME_ROLE} | ", 1)),`,
+    `  "nom_invente": essai(C11, changer("${STATUT}", "« users.users_statut_connu refuse : un statut vide »", "« users.users_statut_connu refuse : un statut inventé »")),`,
+    `  "scenario_invente": essai(C11, changer("${STATUT}", "« scénario : statut : la session d'un compte suspendu ne tient plus »", "« scénario : statut : la session d'un compte inventé »")),`,
+    `  "fichier_inconnu": essai(C11, changer("${STATUT}", "\`gestes.test.js\` · « scénario : statut : la session", "\`inconnu.test.js\` · « scénario : statut : la session")),`,
+    `  "cle_sans_son_test": essai(C11, changer("${ACCES}", " ; \`cles-de-la-societe.test.js\` · « ${TITRE_ACCES} »", "")),`,
+    `  "cle_autre_portee": essai(C11, changer("${ACCES}", "« ${TITRE_ACCES} »", "« ${TITRE_ACCES.replace('d\'une autre société', 'd\'un autre établissement')} »")),`,
     '}',
     'print(json.dumps(resultats, ensure_ascii=False))',
   ].join('\n'));
@@ -177,6 +208,41 @@ test('C11 : la maquette passe ; chaque écart entre cahier/6 et SCHEMA, dans un 
   uneFois('phrase_illisible', /^C11 : la ligne \d+ de cahier\/6 est illisible : les règles s'écrivent `table\.règle`/u);
   uneFois('section_absente', /^C11 : cahier\/6 n'a pas de section « Démonstration seule »/u);
   uneFois('absent', /^C11 : cahier\/6-correspondance-base-maquette\.md n'existe pas/u);
+  uneFois('hors_illisible', /^C11 : la ligne \d+ de cahier\/6 est illisible : la clé s'écrit `refus\.…` ou `page\.…`$/u);
+  uneFois('nom_invente', /^C11 : cahier\/6 \(ligne \d+\) cite le test « users\.users_statut_connu refuse : un statut inventé » de regles\.test\.js, qui n'existe pas/u);
+  uneFois('scenario_invente', /^C11 : cahier\/6 \(ligne \d+\) cite le test « scénario : statut : la session d'un compte inventé » de gestes\.test\.js, qui n'existe pas/u);
+  uneFois('fichier_inconnu', /^C11 : cahier\/6 \(ligne \d+\) cite inconnu\.test\.js, qui n'est pas un fichier de tests\/base\//u);
+  uneFois('cle_sans_son_test', /^C11 : la clé users_societe_id_acces_redonne_par_foreign de users est éprouvée par cles-de-la-societe\.test\.js ; sa ligne de cahier\/6 \(ligne \d+\) ne cite pas « users\.users_societe_id_acces_redonne_par_foreign : la ligne d'une autre société est refusée par la base »/u);
+  /* Le titre d'une clé se compose depuis sa portée : cité avec l'autre, il n'existe pas, et la ligne n'a plus le sien. */
+  assert.equal(resultats.cle_autre_portee.length, 2, JSON.stringify(resultats.cle_autre_portee));
+  assert.match(resultats.cle_autre_portee[0], /cite le test « users\.users_societe_id_acces_redonne_par_foreign : la ligne d'un autre établissement est refusée par la base » de cles-de-la-societe\.test\.js, qui n'existe pas/u);
+  assert.match(resultats.cle_autre_portee[1], /^C11 : la clé users_societe_id_acces_redonne_par_foreign de users est éprouvée par cles-de-la-societe\.test\.js ; sa ligne de cahier\/6 \(ligne \d+\) ne cite pas/u);
+});
+
+test('C11 : un gabarit que cahier/6 suppose, retiré de son fichier de tests, échoue une fois chacun', () => {
+  const echecs = python([
+    'import pathlib, shutil, tempfile',
+    `c = verifier.chemins(${JSON.stringify(DOSSIER_DE_LA_MAQUETTE)})`,
+    'donnees = verifier.introspection(c)',
+    'racine = pathlib.Path(tempfile.mkdtemp(prefix="piliqi-gabarits-"))',
+    'try:',
+    '    copie = dict(c)',
+    '    copie["maquette"] = racine',
+    '    shutil.copytree(c["maquette"] / "tests" / "base", racine / "tests" / "base")',
+    '    telle_quelle = verifier.noms_des_tests(copie, donnees)[1]',
+    '    for fichier, gabarit in (("gestes.test.js", verifier.GABARIT_DES_SCENARIOS), (verifier.FICHIER_DES_CLES, verifier.GABARIT_DES_CLES)):',
+    '        chemin = racine / "tests" / "base" / fichier',
+    '        texte = chemin.read_text(encoding="utf-8")',
+    '        assert texte.count(gabarit) == 1, fichier',
+    '        chemin.write_text(texte.replace(gabarit, gabarit.replace(" : ", " - ", 1)), encoding="utf-8")',
+    '    print(json.dumps([telle_quelle, verifier.noms_des_tests(copie, donnees)[1]], ensure_ascii=False))',
+    'finally:',
+    '    shutil.rmtree(racine)',
+  ].join('\n'));
+  assert.deepEqual(echecs[0], []);
+  assert.equal(echecs[1].length, 2, JSON.stringify(echecs[1]));
+  assert.match(echecs[1][0], /^C11 : le gabarit `\$\{table\}\.\$\{cle\.nom\} : la ligne .+ n'est plus dans tests\/base\/cles-de-la-societe\.test\.js/u);
+  assert.match(echecs[1][1], /^C11 : le gabarit `scénario : \$\{nom\}` n'est plus dans tests\/base\/gestes\.test\.js/u);
 });
 
 test('C11 : un faux cahier/6 échoue dans les deux sens : ses règles inventées, et chaque règle en service qu\'il oublie', () => {
@@ -189,6 +255,10 @@ test('C11 : un faux cahier/6 échoue dans les deux sens : ses règles inventées
     '| --- | --- | --- | --- | --- | --- | --- |',
     '| `users_statut_connu` | users | contrôle · structure · valeur du code | réaction | `refus.base.structure` | aucun | aucun |',
     '| `users_couleur_preferee` | users | contrôle · métier | réaction | `refus.users.users_couleur_preferee` | aucun | aucun |',
+    '',
+    '## Contrôles hors de la base',
+    '',
+    '## Tenues par le type de leur colonne',
     '',
     '## Ce que la maquette ne prouve pas',
     '',

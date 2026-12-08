@@ -1,13 +1,14 @@
 /* Schéma de la base de la maquette, généré par maquette/outils/generer_schema.py depuis cahier/2-base-de-donnees.md.
    Ne pas modifier à la main : changer cahier/2, relancer le script et relire le diff (plan, 1.3 ; contrôle C1). */
 const SCHEMA = Object.freeze({
-  version: 'd24abd495db9156d0cbdec9118f21cf8b67dfd5bfa559f6716d9050798542ce3',
+  version: 'c7c6d216c6c19fb36a73557d933ceabc8a27f4fafb7eb42a076045cf5918fb03',
   tables: {
     actions_traitees: {
       partie: 6,
       niveau: 'etablissement',
       colonnes: {
         id: { type: 'identite', nul: false, defaut: null },
+        societe_id: { type: 'bigint', nul: false, defaut: null },
         etablissement_id: { type: 'bigint', nul: false, defaut: null },
         jeton: { type: 'uuid', nul: false, defaut: null, secret: true },
         action: { type: 'varchar', longueur: 40, nul: false, defaut: null },
@@ -22,8 +23,8 @@ const SCHEMA = Object.freeze({
         { nom: 'actions_traitees_etablissement_id_jeton_unique', colonnes: ['etablissement_id', 'jeton'], ou: null },
       ],
       cles: [
-        { nom: 'actions_traitees_etablissement_id_foreign', colonnes: ['etablissement_id'], table: 'etablissements', vers: ['id'] },
-        { nom: 'actions_traitees_user_id_foreign', colonnes: ['user_id'], table: 'users', vers: ['id'] },
+        { nom: 'actions_traitees_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
+        { nom: 'actions_traitees_societe_id_user_id_foreign', colonnes: ['societe_id', 'user_id'], table: 'users', vers: ['societe_id', 'id'] },
       ],
       controles: [],
       declencheurs: [],
@@ -48,7 +49,7 @@ const SCHEMA = Object.freeze({
       ],
       cles: [
         { nom: 'actions_traitees_de_la_societe_societe_id_foreign', colonnes: ['societe_id'], table: 'societes', vers: ['id'] },
-        { nom: 'actions_traitees_de_la_societe_user_id_foreign', colonnes: ['user_id'], table: 'users', vers: ['id'] },
+        { nom: 'actions_traitees_de_la_societe_societe_id_user_id_foreign', colonnes: ['societe_id', 'user_id'], table: 'users', vers: ['societe_id', 'id'] },
       ],
       controles: [],
       declencheurs: [],
@@ -75,7 +76,6 @@ const SCHEMA = Object.freeze({
         { nom: 'adresses_reception_pdp_une_en_cours', colonnes: ['etablissement_id'], ou: "statut <> 'retiree'" },
       ],
       cles: [
-        { nom: 'adresses_reception_pdp_etablissement_id_foreign', colonnes: ['etablissement_id'], table: 'etablissements', vers: ['id'] },
         { nom: 'adresses_reception_pdp_societe_id_foreign', colonnes: ['societe_id'], table: 'societes', vers: ['id'] },
         { nom: 'adresses_reception_pdp_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
         { nom: 'adresses_reception_pdp_societe_id_connexion_id_foreign', colonnes: ['societe_id', 'connexion_id'], table: 'connexions_pdp', vers: ['societe_id', 'id'] },
@@ -117,6 +117,8 @@ const SCHEMA = Object.freeze({
       declencheurs: [
         'affectations_coherentes_avec_le_role',
         'affectations_etablissement_jamais_change',
+        'affectations_dans_un_etablissement_ouvert',
+        'affectations_portee_de_l_administrateur',
       ],
     },
     annuites_amortissement: {
@@ -306,6 +308,7 @@ const SCHEMA = Object.freeze({
       controles: [],
       declencheurs: [
         'autorisations_societe_administrateur_seul',
+        'autorisations_societe_parametres_avec_tous',
       ],
     },
     avoir_allocations: {
@@ -345,6 +348,7 @@ const SCHEMA = Object.freeze({
       colonnes: {
         id: { type: 'identite', nul: false, defaut: null },
         etablissement_id: { type: 'bigint', nul: false, defaut: null },
+        societe_id: { type: 'bigint', nul: false, defaut: null },
         client_id: { type: 'bigint', nul: false, defaut: null },
         type_client: { type: 'varchar', longueur: 20, nul: false, defaut: null },
         franchise_en_base: { type: 'boolean', nul: false, defaut: false },
@@ -381,8 +385,8 @@ const SCHEMA = Object.freeze({
         { nom: 'avoirs_etablissement_id_id_unique', colonnes: ['etablissement_id', 'id'], ou: null },
       ],
       cles: [
-        { nom: 'avoirs_etablissement_id_foreign', colonnes: ['etablissement_id'], table: 'etablissements', vers: ['id'] },
-        { nom: 'avoirs_cree_par_foreign', colonnes: ['cree_par'], table: 'users', vers: ['id'] },
+        { nom: 'avoirs_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
+        { nom: 'avoirs_societe_id_cree_par_foreign', colonnes: ['societe_id', 'cree_par'], table: 'users', vers: ['societe_id', 'id'] },
         { nom: 'avoirs_etablissement_id_client_id_foreign', colonnes: ['etablissement_id', 'client_id'], table: 'clients', vers: ['etablissement_id', 'id'] },
         { nom: 'avoirs_etablissement_id_cloture_caisse_id_foreign', colonnes: ['etablissement_id', 'cloture_caisse_id'], table: 'clotures_caisse', vers: ['etablissement_id', 'id'] },
       ],
@@ -398,6 +402,7 @@ const SCHEMA = Object.freeze({
       colonnes: {
         id: { type: 'identite', nul: false, defaut: null },
         etablissement_id: { type: 'bigint', nul: false, defaut: null },
+        societe_id: { type: 'bigint', nul: false, defaut: null },
         facture_achat_id: { type: 'bigint', nul: false, defaut: null },
         cree_par: { type: 'bigint', nul: true, defaut: null },
         cree_par_nom: { type: 'varchar', longueur: 255, nul: true, defaut: null },
@@ -422,8 +427,8 @@ const SCHEMA = Object.freeze({
         { nom: 'avoirs_fournisseur_etablissement_id_id_unique', colonnes: ['etablissement_id', 'id'], ou: null },
       ],
       cles: [
-        { nom: 'avoirs_fournisseur_etablissement_id_foreign', colonnes: ['etablissement_id'], table: 'etablissements', vers: ['id'] },
-        { nom: 'avoirs_fournisseur_cree_par_foreign', colonnes: ['cree_par'], table: 'users', vers: ['id'] },
+        { nom: 'avoirs_fournisseur_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
+        { nom: 'avoirs_fournisseur_societe_id_cree_par_foreign', colonnes: ['societe_id', 'cree_par'], table: 'users', vers: ['societe_id', 'id'] },
         { nom: 'avoirs_fournisseur_etablissement_id_facture_achat_id_foreign', colonnes: ['etablissement_id', 'facture_achat_id'], table: 'factures_achat', vers: ['etablissement_id', 'id'] },
       ],
       controles: [],
@@ -492,6 +497,7 @@ const SCHEMA = Object.freeze({
       colonnes: {
         id: { type: 'identite', nul: false, defaut: null },
         etablissement_id: { type: 'bigint', nul: false, defaut: null },
+        societe_id: { type: 'bigint', nul: false, defaut: null },
         facture_id: { type: 'bigint', nul: false, defaut: null },
         numero: { type: 'varchar', longueur: 30, nul: false, defaut: null },
         note_par: { type: 'bigint', nul: true, defaut: null },
@@ -503,8 +509,8 @@ const SCHEMA = Object.freeze({
         { nom: 'bordereaux_detaxe_etablissement_id_id_unique', colonnes: ['etablissement_id', 'id'], ou: null },
       ],
       cles: [
-        { nom: 'bordereaux_detaxe_etablissement_id_foreign', colonnes: ['etablissement_id'], table: 'etablissements', vers: ['id'] },
-        { nom: 'bordereaux_detaxe_note_par_foreign', colonnes: ['note_par'], table: 'users', vers: ['id'] },
+        { nom: 'bordereaux_detaxe_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
+        { nom: 'bordereaux_detaxe_societe_id_note_par_foreign', colonnes: ['societe_id', 'note_par'], table: 'users', vers: ['societe_id', 'id'] },
         { nom: 'bordereaux_detaxe_etablissement_id_facture_id_foreign', colonnes: ['etablissement_id', 'facture_id'], table: 'factures', vers: ['etablissement_id', 'id'] },
       ],
       controles: [],
@@ -694,9 +700,9 @@ const SCHEMA = Object.freeze({
       ],
       cles: [
         { nom: 'charges_societe_id_foreign', colonnes: ['societe_id'], table: 'societes', vers: ['id'] },
-        { nom: 'charges_deposee_par_foreign', colonnes: ['deposee_par'], table: 'users', vers: ['id'] },
-        { nom: 'charges_validee_par_compte_foreign', colonnes: ['validee_par_compte'], table: 'users', vers: ['id'] },
-        { nom: 'charges_renvoyee_par_foreign', colonnes: ['renvoyee_par'], table: 'users', vers: ['id'] },
+        { nom: 'charges_societe_id_deposee_par_foreign', colonnes: ['societe_id', 'deposee_par'], table: 'users', vers: ['societe_id', 'id'] },
+        { nom: 'charges_validee_par_compte_foreign', colonnes: ['validee_par_compte'], table: 'users', vers: ['id'], exception: { raison: 'le cabinet lié valide et renvoie les charges du client', declencheur: 'charges_comptes_de_la_societe_ou_de_son_cabinet' } },
+        { nom: 'charges_renvoyee_par_foreign', colonnes: ['renvoyee_par'], table: 'users', vers: ['id'], exception: { raison: 'le cabinet lié valide et renvoie les charges du client', declencheur: 'charges_comptes_de_la_societe_ou_de_son_cabinet' } },
         { nom: 'charges_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
         { nom: 'charges_societe_id_type_de_la_societe_id_foreign', colonnes: ['societe_id', 'type_de_la_societe_id'], table: 'types_de_charge_de_la_societe', vers: ['societe_id', 'id'] },
         { nom: 'charges_societe_id_charge_corrigee_id_foreign', colonnes: ['societe_id', 'charge_corrigee_id'], table: 'charges', vers: ['societe_id', 'id'] },
@@ -722,6 +728,7 @@ const SCHEMA = Object.freeze({
         'charges_validee_figee',
         'charges_validee_jamais_effacee',
         'charges_correction_d_une_charge_validee',
+        'charges_comptes_de_la_societe_ou_de_son_cabinet',
       ],
     },
     chronologies_controle: {
@@ -800,6 +807,7 @@ const SCHEMA = Object.freeze({
       colonnes: {
         id: { type: 'identite', nul: false, defaut: null },
         etablissement_id: { type: 'bigint', nul: false, defaut: null },
+        societe_id: { type: 'bigint', nul: false, defaut: null },
         cree_par: { type: 'bigint', nul: true, defaut: null },
         cree_par_nom: { type: 'varchar', longueur: 255, nul: true, defaut: null },
         numero: { type: 'varchar', longueur: 40, nul: false, defaut: null },
@@ -823,8 +831,8 @@ const SCHEMA = Object.freeze({
         { nom: 'clotures_caisse_etablissement_id_id_unique', colonnes: ['etablissement_id', 'id'], ou: null },
       ],
       cles: [
-        { nom: 'clotures_caisse_etablissement_id_foreign', colonnes: ['etablissement_id'], table: 'etablissements', vers: ['id'] },
-        { nom: 'clotures_caisse_cree_par_foreign', colonnes: ['cree_par'], table: 'users', vers: ['id'] },
+        { nom: 'clotures_caisse_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
+        { nom: 'clotures_caisse_societe_id_cree_par_foreign', colonnes: ['societe_id', 'cree_par'], table: 'users', vers: ['societe_id', 'id'] },
       ],
       controles: [
         { nom: 'clotures_caisse_nombre_ventes_au_moins_0', sql: 'nombre_ventes >= 0' },
@@ -843,6 +851,7 @@ const SCHEMA = Object.freeze({
       colonnes: {
         id: { type: 'identite', nul: false, defaut: null },
         etablissement_id: { type: 'bigint', nul: false, defaut: null },
+        societe_id: { type: 'bigint', nul: false, defaut: null },
         vendeur_id: { type: 'bigint', nul: false, defaut: null },
         vendeur_nom: { type: 'varchar', longueur: 255, nul: false, defaut: null },
         mode_fermeture: { type: 'varchar', longueur: 20, nul: false, defaut: null },
@@ -867,9 +876,9 @@ const SCHEMA = Object.freeze({
         { nom: 'clotures_caisse_personnelles_etablissement_id_id_unique', colonnes: ['etablissement_id', 'id'], ou: null },
       ],
       cles: [
-        { nom: 'clotures_caisse_personnelles_etablissement_id_foreign', colonnes: ['etablissement_id'], table: 'etablissements', vers: ['id'] },
-        { nom: 'clotures_caisse_personnelles_vendeur_id_foreign', colonnes: ['vendeur_id'], table: 'users', vers: ['id'] },
-        { nom: 'clotures_caisse_personnelles_fermee_par_foreign', colonnes: ['fermee_par'], table: 'users', vers: ['id'] },
+        { nom: 'clotures_caisse_personnelles_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
+        { nom: 'clotures_caisse_personnelles_societe_id_vendeur_id_foreign', colonnes: ['societe_id', 'vendeur_id'], table: 'users', vers: ['societe_id', 'id'] },
+        { nom: 'clotures_caisse_personnelles_societe_id_fermee_par_foreign', colonnes: ['societe_id', 'fermee_par'], table: 'users', vers: ['societe_id', 'id'] },
       ],
       controles: [
         { nom: 'ccp_auteur_selon_le_mode', sql: "(mode_fermeture = 'automatique') = (fermee_par IS NULL)" },
@@ -1064,7 +1073,7 @@ const SCHEMA = Object.freeze({
       ],
       cles: [
         { nom: 'codes_confirmation_societe_id_foreign', colonnes: ['societe_id'], table: 'societes', vers: ['id'] },
-        { nom: 'codes_confirmation_demande_par_foreign', colonnes: ['demande_par'], table: 'users', vers: ['id'] },
+        { nom: 'codes_confirmation_societe_id_demande_par_foreign', colonnes: ['societe_id', 'demande_par'], table: 'users', vers: ['societe_id', 'id'] },
       ],
       controles: [
         { nom: 'codes_confirmation_tentatives_au_moins_0', sql: 'tentatives >= 0' },
@@ -1293,6 +1302,7 @@ const SCHEMA = Object.freeze({
       colonnes: {
         id: { type: 'identite', nul: false, defaut: null },
         etablissement_id: { type: 'bigint', nul: false, defaut: null },
+        societe_id: { type: 'bigint', nul: false, defaut: null },
         client_id: { type: 'bigint', nul: false, defaut: null },
         numero_tva: { type: 'varchar', longueur: 20, nul: false, defaut: null },
         valide: { type: 'boolean', nul: false, defaut: null },
@@ -1309,8 +1319,8 @@ const SCHEMA = Object.freeze({
         { nom: 'consultations_vies_etablissement_id_id_unique', colonnes: ['etablissement_id', 'id'], ou: null },
       ],
       cles: [
-        { nom: 'consultations_vies_etablissement_id_foreign', colonnes: ['etablissement_id'], table: 'etablissements', vers: ['id'] },
-        { nom: 'consultations_vies_consultee_par_foreign', colonnes: ['consultee_par'], table: 'users', vers: ['id'] },
+        { nom: 'consultations_vies_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
+        { nom: 'consultations_vies_societe_id_consultee_par_foreign', colonnes: ['societe_id', 'consultee_par'], table: 'users', vers: ['societe_id', 'id'] },
         { nom: 'consultations_vies_etablissement_id_client_id_foreign', colonnes: ['etablissement_id', 'client_id'], table: 'clients', vers: ['etablissement_id', 'id'] },
       ],
       controles: [],
@@ -1469,8 +1479,8 @@ const SCHEMA = Object.freeze({
       ],
       cles: [
         { nom: 'credits_de_tva_societe_id_foreign', colonnes: ['societe_id'], table: 'societes', vers: ['id'] },
-        { nom: 'credits_de_tva_saisi_par_foreign', colonnes: ['saisi_par'], table: 'users', vers: ['id'] },
-        { nom: 'credits_de_tva_verifie_par_foreign', colonnes: ['verifie_par'], table: 'users', vers: ['id'] },
+        { nom: 'credits_de_tva_societe_id_saisi_par_foreign', colonnes: ['societe_id', 'saisi_par'], table: 'users', vers: ['societe_id', 'id'] },
+        { nom: 'credits_de_tva_societe_id_verifie_par_foreign', colonnes: ['societe_id', 'verifie_par'], table: 'users', vers: ['societe_id', 'id'] },
       ],
       controles: [
         { nom: 'credits_de_tva_cadence_connue', sql: "cadence IN ('mensuelle', 'trimestrielle')" },
@@ -1544,7 +1554,7 @@ const SCHEMA = Object.freeze({
       cles: [
         { nom: 'declarations_fiscales_societe_id_foreign', colonnes: ['societe_id'], table: 'societes', vers: ['id'] },
         { nom: 'declarations_fiscales_societe_id_dossier_id_foreign', colonnes: ['societe_id', 'dossier_id'], table: 'dossiers_cabinet', vers: ['societe_id', 'id'] },
-        { nom: 'declarations_fiscales_accord_par_foreign', colonnes: ['accord_par'], table: 'users', vers: ['id'] },
+        { nom: 'declarations_fiscales_accord_par_foreign', colonnes: ['accord_par'], table: 'users', vers: ['id'], exception: { raison: "le propriétaire de la société cliente donne l'accord", declencheur: 'declarations_fiscales_accord_du_proprietaire' } },
         { nom: 'declarations_fiscales_societe_id_preparee_par_foreign', colonnes: ['societe_id', 'preparee_par'], table: 'users', vers: ['societe_id', 'id'] },
         { nom: 'declarations_fiscales_societe_id_exercice_id_foreign', colonnes: ['societe_id', 'exercice_id'], table: 'exercices_dossier', vers: ['societe_id', 'id'] },
       ],
@@ -1882,7 +1892,7 @@ const SCHEMA = Object.freeze({
       ],
       cles: [
         { nom: 'ecarts_sirene_societe_id_foreign', colonnes: ['societe_id'], table: 'societes', vers: ['id'] },
-        { nom: 'ecarts_sirene_verifie_par_foreign', colonnes: ['verifie_par'], table: 'users', vers: ['id'] },
+        { nom: 'ecarts_sirene_societe_id_verifie_par_foreign', colonnes: ['societe_id', 'verifie_par'], table: 'users', vers: ['societe_id', 'id'] },
         { nom: 'ecarts_sirene_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
       ],
       controles: [],
@@ -1912,7 +1922,6 @@ const SCHEMA = Object.freeze({
         { nom: 'echanges_interfaces_societe_id_interface_cle_de_rejeu_unique', colonnes: ['societe_id', 'interface', 'cle_de_rejeu'], ou: null },
       ],
       cles: [
-        { nom: 'echanges_interfaces_etablissement_id_foreign', colonnes: ['etablissement_id'], table: 'etablissements', vers: ['id'] },
         { nom: 'echanges_interfaces_societe_id_foreign', colonnes: ['societe_id'], table: 'societes', vers: ['id'] },
         { nom: 'echanges_interfaces_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
       ],
@@ -2013,6 +2022,7 @@ const SCHEMA = Object.freeze({
       colonnes: {
         id: { type: 'identite', nul: false, defaut: null },
         etablissement_id: { type: 'bigint', nul: false, defaut: null },
+        societe_id: { type: 'bigint', nul: false, defaut: null },
         chaine: { type: 'varchar', longueur: 20, nul: false, defaut: null },
         sequence: { type: 'bigint', nul: false, defaut: null },
         type: { type: 'varchar', longueur: 30, nul: false, defaut: null },
@@ -2034,8 +2044,8 @@ const SCHEMA = Object.freeze({
         { nom: 'enregistrements_fiscaux_etablissement_id_id_unique', colonnes: ['etablissement_id', 'id'], ou: null },
       ],
       cles: [
-        { nom: 'enregistrements_fiscaux_etablissement_id_foreign', colonnes: ['etablissement_id'], table: 'etablissements', vers: ['id'] },
-        { nom: 'enregistrements_fiscaux_operateur_id_foreign', colonnes: ['operateur_id'], table: 'users', vers: ['id'] },
+        { nom: 'enregistrements_fiscaux_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
+        { nom: 'enregistrements_fiscaux_societe_id_operateur_id_foreign', colonnes: ['societe_id', 'operateur_id'], table: 'users', vers: ['societe_id', 'id'] },
       ],
       controles: [],
       declencheurs: [
@@ -2052,6 +2062,7 @@ const SCHEMA = Object.freeze({
       colonnes: {
         id: { type: 'identite', nul: false, defaut: null },
         etablissement_id: { type: 'bigint', nul: false, defaut: null },
+        societe_id: { type: 'bigint', nul: false, defaut: null },
         document_type: { type: 'varchar', longueur: 255, nul: false, defaut: null },
         document_id: { type: 'bigint', nul: false, defaut: null },
         destinataire: { type: 'varchar', longueur: 254, nul: false, defaut: null },
@@ -2076,8 +2087,8 @@ const SCHEMA = Object.freeze({
         { nom: 'envois_documents_relance_unique', colonnes: ['etablissement_id', 'document_type', 'document_id', 'niveau_relance'], ou: null },
       ],
       cles: [
-        { nom: 'envois_documents_etablissement_id_foreign', colonnes: ['etablissement_id'], table: 'etablissements', vers: ['id'] },
-        { nom: 'envois_documents_envoye_par_foreign', colonnes: ['envoye_par'], table: 'users', vers: ['id'] },
+        { nom: 'envois_documents_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
+        { nom: 'envois_documents_societe_id_envoye_par_foreign', colonnes: ['societe_id', 'envoye_par'], table: 'users', vers: ['societe_id', 'id'] },
       ],
       controles: [
         { nom: 'envois_documents_niveau_relance_au_moins_0', sql: 'niveau_relance >= 0' },
@@ -2105,7 +2116,7 @@ const SCHEMA = Object.freeze({
       ],
       cles: [
         { nom: 'equipes_dossier_societe_id_foreign', colonnes: ['societe_id'], table: 'societes', vers: ['id'] },
-        { nom: 'equipes_dossier_confie_par_foreign', colonnes: ['confie_par'], table: 'users', vers: ['id'] },
+        { nom: 'equipes_dossier_societe_id_confie_par_foreign', colonnes: ['societe_id', 'confie_par'], table: 'users', vers: ['societe_id', 'id'] },
         { nom: 'equipes_dossier_societe_id_user_id_foreign', colonnes: ['societe_id', 'user_id'], table: 'users', vers: ['societe_id', 'id'] },
         { nom: 'equipes_dossier_societe_id_dossier_id_foreign', colonnes: ['societe_id', 'dossier_id'], table: 'dossiers_cabinet', vers: ['societe_id', 'id'] },
       ],
@@ -2180,7 +2191,14 @@ const SCHEMA = Object.freeze({
       ],
       controles: [
         { nom: 'etablissements_prix_du_devis_de_depannage', sql: 'prix_du_devis_de_depannage IS NULL OR prix_du_devis_de_depannage > 0' },
-        { nom: 'etablissements_delai_paiement_jours_au_moins_0', sql: 'delai_paiement_jours >= 0' },
+        { nom: 'etablissements_delai_paiement_jours_de_0_a_60', sql: 'delai_paiement_jours BETWEEN 0 AND 60' },
+        { nom: 'etablissements_nom_non_vide', sql: "nom ~ '\\S'" },
+        { nom: 'etablissements_code_forme', sql: "code ~ '^[A-Z0-9]{2,10}$'" },
+        { nom: 'etablissements_siret_forme', sql: "siret ~ '^[0-9]{14}$'" },
+        { nom: 'etablissements_code_postal_forme', sql: "code_postal IS NULL OR code_postal ~ '^[0-9]{5}$'" },
+        { nom: 'etablissements_code_commune_forme', sql: "code_commune IS NULL OR code_commune ~ '^([0-9]{5}|2[AB][0-9]{3})$'" },
+        { nom: 'etablissements_ville_non_vide', sql: "ville IS NULL OR ville ~ '\\S'" },
+        { nom: 'etablissements_mentions_non_vides', sql: "mention_penalites_retard ~ '\\S' AND mention_indemnite_recouvrement ~ '\\S' AND mention_escompte ~ '\\S'" },
         { nom: 'etablissements_territoire_connu', sql: "territoire IN ('metropole', 'corse', 'guadeloupe', 'martinique', 'reunion', 'guyane', 'mayotte', 'saint_martin', 'saint_barthelemy', 'saint_pierre_et_miquelon')" },
         { nom: 'etablissements_code_activite_et_nomenclature', sql: "num_nonnulls(code_activite, nomenclature_activite) <> 1 AND (nomenclature_activite IS NULL OR nomenclature_activite IN ('naf_rev2', 'naf_2025'))" },
         { nom: 'etablissements_occasion_avec_articles', sql: 'NOT objets_occasion OR revente_articles' },
@@ -2195,6 +2213,11 @@ const SCHEMA = Object.freeze({
         'etablissements_territoire_figee',
         'etablissements_activite_gardee_par_ses_documents',
         'etablissements_activites_gardees_par_les_autorisations',
+        'etablissements_siret_du_siren',
+        'etablissements_delais_relance_forme',
+        'etablissements_ferme_en_lecture_seule',
+        'etablissements_cede_ne_se_rouvre_pas',
+        'etablissements_adresse_du_repertoire',
       ],
     },
     etablissements_cabinet: {
@@ -2279,6 +2302,7 @@ const SCHEMA = Object.freeze({
       colonnes: {
         id: { type: 'identite', nul: false, defaut: null },
         etablissement_id: { type: 'bigint', nul: false, defaut: null },
+        societe_id: { type: 'bigint', nul: false, defaut: null },
         client_id: { type: 'bigint', nul: false, defaut: null },
         devis_id: { type: 'bigint', nul: true, defaut: null },
         devis_numero: { type: 'varchar', longueur: 40, nul: true, defaut: null },
@@ -2330,8 +2354,8 @@ const SCHEMA = Object.freeze({
         { nom: 'factures_facture_rectifiee_id_unique', colonnes: ['facture_rectifiee_id'], ou: null },
       ],
       cles: [
-        { nom: 'factures_etablissement_id_foreign', colonnes: ['etablissement_id'], table: 'etablissements', vers: ['id'] },
-        { nom: 'factures_cree_par_foreign', colonnes: ['cree_par'], table: 'users', vers: ['id'] },
+        { nom: 'factures_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
+        { nom: 'factures_societe_id_cree_par_foreign', colonnes: ['societe_id', 'cree_par'], table: 'users', vers: ['societe_id', 'id'] },
         { nom: 'factures_etablissement_id_facture_rectifiee_id_foreign', colonnes: ['etablissement_id', 'facture_rectifiee_id'], table: 'factures', vers: ['etablissement_id', 'id'] },
         { nom: 'factures_etablissement_id_client_id_foreign', colonnes: ['etablissement_id', 'client_id'], table: 'clients', vers: ['etablissement_id', 'id'] },
         { nom: 'factures_etablissement_id_devis_id_foreign', colonnes: ['etablissement_id', 'devis_id'], table: 'devis', vers: ['etablissement_id', 'id'] },
@@ -2395,8 +2419,7 @@ const SCHEMA = Object.freeze({
         { nom: 'factures_achat_rachat_id_unique', colonnes: ['rachat_id'], ou: null },
       ],
       cles: [
-        { nom: 'factures_achat_etablissement_id_foreign', colonnes: ['etablissement_id'], table: 'etablissements', vers: ['id'] },
-        { nom: 'factures_achat_cree_par_foreign', colonnes: ['cree_par'], table: 'users', vers: ['id'] },
+        { nom: 'factures_achat_societe_id_cree_par_foreign', colonnes: ['societe_id', 'cree_par'], table: 'users', vers: ['societe_id', 'id'] },
         { nom: 'factures_achat_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
         { nom: 'factures_achat_societe_id_fournisseur_id_foreign', colonnes: ['societe_id', 'fournisseur_id'], table: 'fournisseurs', vers: ['societe_id', 'id'] },
         { nom: 'factures_achat_etablissement_id_rachat_id_foreign', colonnes: ['etablissement_id', 'rachat_id'], table: 'rachats', vers: ['etablissement_id', 'id'] },
@@ -2501,10 +2524,12 @@ const SCHEMA = Object.freeze({
       cles: [
         { nom: 'fils_messages_societe_id_foreign', colonnes: ['societe_id'], table: 'societes', vers: ['id'] },
         { nom: 'fils_messages_societe_id_dossier_id_foreign', colonnes: ['societe_id', 'dossier_id'], table: 'dossiers_cabinet', vers: ['societe_id', 'id'] },
-        { nom: 'fils_messages_ouvert_par_foreign', colonnes: ['ouvert_par'], table: 'users', vers: ['id'] },
+        { nom: 'fils_messages_ouvert_par_foreign', colonnes: ['ouvert_par'], table: 'users', vers: ['id'], exception: { raison: 'un compte du cabinet ou du client lié ouvre le fil', declencheur: 'fils_messages_ouvert_par_le_cabinet_ou_le_client_lie' } },
       ],
       controles: [],
-      declencheurs: [],
+      declencheurs: [
+        'fils_messages_ouvert_par_le_cabinet_ou_le_client_lie',
+      ],
     },
     fonds_dedies: {
       partie: 15,
@@ -2608,8 +2633,8 @@ const SCHEMA = Object.freeze({
       ],
       cles: [
         { nom: 'fournisseurs_societe_id_foreign', colonnes: ['societe_id'], table: 'societes', vers: ['id'] },
-        { nom: 'fournisseurs_cree_par_foreign', colonnes: ['cree_par'], table: 'users', vers: ['id'] },
-        { nom: 'fournisseurs_modifie_par_foreign', colonnes: ['modifie_par'], table: 'users', vers: ['id'] },
+        { nom: 'fournisseurs_societe_id_cree_par_foreign', colonnes: ['societe_id', 'cree_par'], table: 'users', vers: ['societe_id', 'id'] },
+        { nom: 'fournisseurs_societe_id_modifie_par_foreign', colonnes: ['societe_id', 'modifie_par'], table: 'users', vers: ['societe_id', 'id'] },
         { nom: 'fournisseurs_societe_id_cree_dans_etablissement_id_foreign', colonnes: ['societe_id', 'cree_dans_etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
         { nom: 'fournisseurs_societe_id_modifie_dans_etablissement_id_foreign', colonnes: ['societe_id', 'modifie_dans_etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
       ],
@@ -2807,6 +2832,7 @@ const SCHEMA = Object.freeze({
       colonnes: {
         id: { type: 'identite', nul: false, defaut: null },
         etablissement_id: { type: 'bigint', nul: false, defaut: null },
+        societe_id: { type: 'bigint', nul: false, defaut: null },
         cree_par: { type: 'bigint', nul: true, defaut: null },
         cree_par_nom: { type: 'varchar', longueur: 255, nul: true, defaut: null },
         valide_par: { type: 'bigint', nul: true, defaut: null },
@@ -2825,9 +2851,9 @@ const SCHEMA = Object.freeze({
         { nom: 'inventaires_ouverture_etablissement_id_id_unique', colonnes: ['etablissement_id', 'id'], ou: null },
       ],
       cles: [
-        { nom: 'inventaires_ouverture_etablissement_id_foreign', colonnes: ['etablissement_id'], table: 'etablissements', vers: ['id'] },
-        { nom: 'inventaires_ouverture_cree_par_foreign', colonnes: ['cree_par'], table: 'users', vers: ['id'] },
-        { nom: 'inventaires_ouverture_valide_par_foreign', colonnes: ['valide_par'], table: 'users', vers: ['id'] },
+        { nom: 'inventaires_ouverture_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
+        { nom: 'inventaires_ouverture_societe_id_cree_par_foreign', colonnes: ['societe_id', 'cree_par'], table: 'users', vers: ['societe_id', 'id'] },
+        { nom: 'inventaires_ouverture_societe_id_valide_par_foreign', colonnes: ['societe_id', 'valide_par'], table: 'users', vers: ['societe_id', 'id'] },
       ],
       controles: [],
       declencheurs: [
@@ -2910,7 +2936,7 @@ const SCHEMA = Object.freeze({
       ],
       cles: [
         { nom: 'journal_audit_societe_id_foreign', colonnes: ['societe_id'], table: 'societes', vers: ['id'] },
-        { nom: 'journal_audit_auteur_id_foreign', colonnes: ['auteur_id'], table: 'users', vers: ['id'] },
+        { nom: 'journal_audit_auteur_id_foreign', colonnes: ['auteur_id'], table: 'users', vers: ['id'], exception: { raison: 'un compte du cabinet lié écrit au journal du client', declencheur: 'journal_audit_auteur_de_la_societe_ou_de_son_cabinet' } },
         { nom: 'journal_audit_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
       ],
       controles: [],
@@ -2918,6 +2944,7 @@ const SCHEMA = Object.freeze({
         'journal_audit_effacement_apres_expiration_delete',
         'journal_audit_effacement_apres_expiration_truncate',
         'journal_audit_effacement_apres_expiration_update',
+        'journal_audit_auteur_de_la_societe_ou_de_son_cabinet',
       ],
     },
     journaux_dossier: {
@@ -3010,12 +3037,13 @@ const SCHEMA = Object.freeze({
         { nom: 'lettres_mission_societe_id_foreign', colonnes: ['societe_id'], table: 'societes', vers: ['id'] },
         { nom: 'lettres_mission_societe_id_dossier_id_foreign', colonnes: ['societe_id', 'dossier_id'], table: 'dossiers_cabinet', vers: ['societe_id', 'id'] },
         { nom: 'lettres_mission_societe_id_signee_cabinet_par_foreign', colonnes: ['societe_id', 'signee_cabinet_par'], table: 'users', vers: ['societe_id', 'id'] },
-        { nom: 'lettres_mission_signee_client_par_foreign', colonnes: ['signee_client_par'], table: 'users', vers: ['id'] },
+        { nom: 'lettres_mission_signee_client_par_foreign', colonnes: ['signee_client_par'], table: 'users', vers: ['id'], exception: { raison: 'le compte du client lié signe la lettre de mission du cabinet', declencheur: 'lettres_mission_signataire_du_client_lie' } },
         { nom: 'lettres_mission_societe_id_remplacee_par_id_foreign', colonnes: ['societe_id', 'remplacee_par_id'], table: 'lettres_mission', vers: ['societe_id', 'id'] },
       ],
       controles: [],
       declencheurs: [
         'lettres_mission_signee_figee',
+        'lettres_mission_signataire_du_client_lie',
       ],
     },
     liens_cabinet: {
@@ -3059,9 +3087,9 @@ const SCHEMA = Object.freeze({
       cles: [
         { nom: 'liens_cabinet_societe_id_foreign', colonnes: ['societe_id'], table: 'societes', vers: ['id'] },
         { nom: 'liens_cabinet_cabinet_id_foreign', colonnes: ['cabinet_id'], table: 'societes', vers: ['id'] },
-        { nom: 'liens_cabinet_demande_par_foreign', colonnes: ['demande_par'], table: 'users', vers: ['id'] },
-        { nom: 'liens_cabinet_repondu_par_foreign', colonnes: ['repondu_par'], table: 'users', vers: ['id'] },
-        { nom: 'liens_cabinet_termine_par_foreign', colonnes: ['termine_par'], table: 'users', vers: ['id'] },
+        { nom: 'liens_cabinet_demande_par_foreign', colonnes: ['demande_par'], table: 'users', vers: ['id'], exception: { raison: 'le compte de la société cliente ou du cabinet, selon le côté qui agit', declencheur: 'liens_cabinet_comptes_des_deux_societes' } },
+        { nom: 'liens_cabinet_repondu_par_foreign', colonnes: ['repondu_par'], table: 'users', vers: ['id'], exception: { raison: 'le compte de la société cliente ou du cabinet, selon le côté qui agit', declencheur: 'liens_cabinet_comptes_des_deux_societes' } },
+        { nom: 'liens_cabinet_termine_par_foreign', colonnes: ['termine_par'], table: 'users', vers: ['id'], exception: { raison: 'le compte de la société cliente ou du cabinet, selon le côté qui agit', declencheur: 'liens_cabinet_comptes_des_deux_societes' } },
       ],
       controles: [],
       declencheurs: [
@@ -3070,6 +3098,7 @@ const SCHEMA = Object.freeze({
         'liens_cabinet_sans_suppression_truncate',
         'liens_cabinet_tous_les_etablissements_ou_une_selection_liens',
         'liens_entre_un_cabinet_et_un_client',
+        'liens_cabinet_comptes_des_deux_societes',
       ],
     },
     liens_des_devis: {
@@ -3078,6 +3107,7 @@ const SCHEMA = Object.freeze({
       colonnes: {
         id: { type: 'identite', nul: false, defaut: null },
         etablissement_id: { type: 'bigint', nul: false, defaut: null },
+        societe_id: { type: 'bigint', nul: false, defaut: null },
         devis_id: { type: 'bigint', nul: false, defaut: null },
         envoi_document_id: { type: 'bigint', nul: false, defaut: null },
         jeton_hache: { type: 'char', longueur: 64, nul: false, defaut: null },
@@ -3094,8 +3124,8 @@ const SCHEMA = Object.freeze({
         { nom: 'liens_des_devis_etablissement_id_id_unique', colonnes: ['etablissement_id', 'id'], ou: null },
       ],
       cles: [
-        { nom: 'liens_des_devis_etablissement_id_foreign', colonnes: ['etablissement_id'], table: 'etablissements', vers: ['id'] },
-        { nom: 'liens_des_devis_retire_par_foreign', colonnes: ['retire_par'], table: 'users', vers: ['id'] },
+        { nom: 'liens_des_devis_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
+        { nom: 'liens_des_devis_societe_id_retire_par_foreign', colonnes: ['societe_id', 'retire_par'], table: 'users', vers: ['societe_id', 'id'] },
         { nom: 'liens_des_devis_etablissement_id_devis_id_foreign', colonnes: ['etablissement_id', 'devis_id'], table: 'devis', vers: ['etablissement_id', 'id'] },
         { nom: 'liens_des_devis_etablissement_id_envoi_document_id_foreign', colonnes: ['etablissement_id', 'envoi_document_id'], table: 'envois_documents', vers: ['etablissement_id', 'id'] },
       ],
@@ -3539,12 +3569,11 @@ const SCHEMA = Object.freeze({
         { nom: 'livres_police_un_ouvert', colonnes: ['etablissement_id'], ou: 'clos_le IS NULL' },
       ],
       cles: [
-        { nom: 'livres_police_etablissement_id_foreign', colonnes: ['etablissement_id'], table: 'etablissements', vers: ['id'] },
         { nom: 'livres_police_societe_id_foreign', colonnes: ['societe_id'], table: 'societes', vers: ['id'] },
         { nom: 'livres_police_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
         { nom: 'livres_police_societe_id_declaration_id_foreign', colonnes: ['societe_id', 'declaration_id'], table: 'declarations_prealables', vers: ['societe_id', 'id'] },
-        { nom: 'livres_police_ouvert_par_foreign', colonnes: ['ouvert_par'], table: 'users', vers: ['id'] },
-        { nom: 'livres_police_clos_par_foreign', colonnes: ['clos_par'], table: 'users', vers: ['id'] },
+        { nom: 'livres_police_societe_id_ouvert_par_foreign', colonnes: ['societe_id', 'ouvert_par'], table: 'users', vers: ['societe_id', 'id'] },
+        { nom: 'livres_police_societe_id_clos_par_foreign', colonnes: ['societe_id', 'clos_par'], table: 'users', vers: ['societe_id', 'id'] },
       ],
       controles: [
         { nom: 'livres_police_papier_avec_son_lieu', sql: '(papier_clos_le IS NULL) = (papier_lieu IS NULL)' },
@@ -3592,6 +3621,7 @@ const SCHEMA = Object.freeze({
       colonnes: {
         id: { type: 'identite', nul: false, defaut: null },
         etablissement_id: { type: 'bigint', nul: false, defaut: null },
+        societe_id: { type: 'bigint', nul: false, defaut: null },
         rachat_id: { type: 'bigint', nul: false, defaut: null },
         nature: { type: 'varchar', longueur: 20, nul: false, defaut: null },
         texte: { type: 'text', nul: false, defaut: null },
@@ -3606,10 +3636,10 @@ const SCHEMA = Object.freeze({
         { nom: 'mentions_rachat_etablissement_id_id_unique', colonnes: ['etablissement_id', 'id'], ou: null },
       ],
       cles: [
-        { nom: 'mentions_rachat_etablissement_id_foreign', colonnes: ['etablissement_id'], table: 'etablissements', vers: ['id'] },
+        { nom: 'mentions_rachat_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
         { nom: 'mentions_rachat_etablissement_id_rachat_id_foreign', colonnes: ['etablissement_id', 'rachat_id'], table: 'rachats', vers: ['etablissement_id', 'id'] },
         { nom: 'mentions_rachat_etablissement_id_objet_rachete_id_foreign', colonnes: ['etablissement_id', 'objet_rachete_id'], table: 'objets_rachetes', vers: ['etablissement_id', 'id'] },
-        { nom: 'mentions_rachat_ecrite_par_foreign', colonnes: ['ecrite_par'], table: 'users', vers: ['id'] },
+        { nom: 'mentions_rachat_societe_id_ecrite_par_foreign', colonnes: ['societe_id', 'ecrite_par'], table: 'users', vers: ['societe_id', 'id'] },
       ],
       controles: [
         { nom: 'mentions_rachat_nature_connue', sql: "nature IN ('complement', 'correction')" },
@@ -3645,7 +3675,7 @@ const SCHEMA = Object.freeze({
       cles: [
         { nom: 'messages_societe_id_foreign', colonnes: ['societe_id'], table: 'societes', vers: ['id'] },
         { nom: 'messages_societe_id_dossier_id_foreign', colonnes: ['societe_id', 'dossier_id'], table: 'dossiers_cabinet', vers: ['societe_id', 'id'] },
-        { nom: 'messages_auteur_id_foreign', colonnes: ['auteur_id'], table: 'users', vers: ['id'] },
+        { nom: 'messages_auteur_id_foreign', colonnes: ['auteur_id'], table: 'users', vers: ['id'], exception: { raison: 'un compte du cabinet ou du client lié écrit le message', declencheur: 'messages_auteur_du_cabinet_ou_du_client_lie' } },
         { nom: 'messages_societe_id_fil_id_foreign', colonnes: ['societe_id', 'fil_id'], table: 'fils_messages', vers: ['societe_id', 'id'] },
         { nom: 'messages_client_societe_id_lien_id_foreign', colonnes: ['client_societe_id', 'lien_id'], table: 'liens_cabinet', vers: ['societe_id', 'id'] },
         { nom: 'messages_societe_id_lien_id_foreign', colonnes: ['societe_id', 'lien_id'], table: 'liens_cabinet', vers: ['cabinet_id', 'id'] },
@@ -3656,6 +3686,7 @@ const SCHEMA = Object.freeze({
         'messages_ajout_seul_delete',
         'messages_ajout_seul_truncate',
         'messages_ajout_seul_update',
+        'messages_auteur_du_cabinet_ou_du_client_lie',
       ],
     },
     missions_dossier: {
@@ -3719,6 +3750,7 @@ const SCHEMA = Object.freeze({
       colonnes: {
         id: { type: 'identite', nul: false, defaut: null },
         etablissement_id: { type: 'bigint', nul: false, defaut: null },
+        societe_id: { type: 'bigint', nul: false, defaut: null },
         produit_id: { type: 'bigint', nul: false, defaut: null },
         type: { type: 'varchar', longueur: 30, nul: false, defaut: null },
         quantite: { type: 'integer', nul: false, defaut: null },
@@ -3737,8 +3769,8 @@ const SCHEMA = Object.freeze({
         { nom: 'mouvements_stock_objet_rachete_id_unique', colonnes: ['objet_rachete_id'], ou: null },
       ],
       cles: [
-        { nom: 'mouvements_stock_etablissement_id_foreign', colonnes: ['etablissement_id'], table: 'etablissements', vers: ['id'] },
-        { nom: 'mouvements_stock_cree_par_foreign', colonnes: ['cree_par'], table: 'users', vers: ['id'] },
+        { nom: 'mouvements_stock_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
+        { nom: 'mouvements_stock_societe_id_cree_par_foreign', colonnes: ['societe_id', 'cree_par'], table: 'users', vers: ['societe_id', 'id'] },
         { nom: 'mouvements_stock_etablissement_id_produit_id_foreign', colonnes: ['etablissement_id', 'produit_id'], table: 'produits', vers: ['etablissement_id', 'id'] },
         { nom: 'mouvements_stock_etablissement_id_objet_rachete_id_foreign', colonnes: ['etablissement_id', 'objet_rachete_id'], table: 'objets_rachetes', vers: ['etablissement_id', 'id'] },
       ],
@@ -3981,6 +4013,7 @@ const SCHEMA = Object.freeze({
       colonnes: {
         id: { type: 'identite', nul: false, defaut: null },
         etablissement_id: { type: 'bigint', nul: false, defaut: null },
+        societe_id: { type: 'bigint', nul: false, defaut: null },
         client_id: { type: 'bigint', nul: false, defaut: null },
         mode_paiement: { type: 'varchar', longueur: 20, nul: false, defaut: null },
         montant: { type: 'bigint', nul: false, defaut: null },
@@ -4000,8 +4033,8 @@ const SCHEMA = Object.freeze({
         { nom: 'paiements_etablissement_id_id_unique', colonnes: ['etablissement_id', 'id'], ou: null },
       ],
       cles: [
-        { nom: 'paiements_etablissement_id_foreign', colonnes: ['etablissement_id'], table: 'etablissements', vers: ['id'] },
-        { nom: 'paiements_cree_par_foreign', colonnes: ['cree_par'], table: 'users', vers: ['id'] },
+        { nom: 'paiements_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
+        { nom: 'paiements_societe_id_cree_par_foreign', colonnes: ['societe_id', 'cree_par'], table: 'users', vers: ['societe_id', 'id'] },
         { nom: 'paiements_etablissement_id_client_id_foreign', colonnes: ['etablissement_id', 'client_id'], table: 'clients', vers: ['etablissement_id', 'id'] },
         { nom: 'paiements_etablissement_id_contre_passe_paiement_id_foreign', colonnes: ['etablissement_id', 'contre_passe_paiement_id'], table: 'paiements', vers: ['etablissement_id', 'id'] },
         { nom: 'paiements_etablissement_id_recu_paiement_id_foreign', colonnes: ['etablissement_id', 'recu_paiement_id'], table: 'recus_paiement', vers: ['etablissement_id', 'id'] },
@@ -4020,6 +4053,7 @@ const SCHEMA = Object.freeze({
       colonnes: {
         id: { type: 'identite', nul: false, defaut: null },
         etablissement_id: { type: 'bigint', nul: false, defaut: null },
+        societe_id: { type: 'bigint', nul: false, defaut: null },
         user_id: { type: 'bigint', nul: false, defaut: null },
         client_id: { type: 'bigint', nul: true, defaut: null },
         jeton: { type: 'uuid', nul: false, defaut: null },
@@ -4033,8 +4067,8 @@ const SCHEMA = Object.freeze({
         { nom: 'paniers_caisse_etablissement_id_user_id_unique', colonnes: ['etablissement_id', 'user_id'], ou: null },
       ],
       cles: [
-        { nom: 'paniers_caisse_etablissement_id_foreign', colonnes: ['etablissement_id'], table: 'etablissements', vers: ['id'] },
-        { nom: 'paniers_caisse_user_id_foreign', colonnes: ['user_id'], table: 'users', vers: ['id'] },
+        { nom: 'paniers_caisse_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
+        { nom: 'paniers_caisse_societe_id_user_id_foreign', colonnes: ['societe_id', 'user_id'], table: 'users', vers: ['societe_id', 'id'] },
         { nom: 'paniers_caisse_etablissement_id_client_id_foreign', colonnes: ['etablissement_id', 'client_id'], table: 'clients', vers: ['etablissement_id', 'id'] },
       ],
       controles: [],
@@ -4173,6 +4207,7 @@ const SCHEMA = Object.freeze({
       niveau: 'etablissement',
       colonnes: {
         id: { type: 'identite', nul: false, defaut: null },
+        societe_id: { type: 'bigint', nul: false, defaut: null },
         etablissement_id: { type: 'bigint', nul: false, defaut: null },
         debut: { type: 'timestamptz', nul: false, defaut: null },
         fin: { type: 'timestamptz', nul: true, defaut: null },
@@ -4189,9 +4224,9 @@ const SCHEMA = Object.freeze({
         { nom: 'periodes_activite_une_ouverte', colonnes: ['etablissement_id'], ou: 'fin IS NULL' },
       ],
       cles: [
-        { nom: 'periodes_activite_etablissement_id_foreign', colonnes: ['etablissement_id'], table: 'etablissements', vers: ['id'] },
-        { nom: 'periodes_activite_ouverte_par_foreign', colonnes: ['ouverte_par'], table: 'users', vers: ['id'] },
-        { nom: 'periodes_activite_fermee_par_foreign', colonnes: ['fermee_par'], table: 'users', vers: ['id'] },
+        { nom: 'periodes_activite_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
+        { nom: 'periodes_activite_societe_id_ouverte_par_foreign', colonnes: ['societe_id', 'ouverte_par'], table: 'users', vers: ['societe_id', 'id'] },
+        { nom: 'periodes_activite_societe_id_fermee_par_foreign', colonnes: ['societe_id', 'fermee_par'], table: 'users', vers: ['societe_id', 'id'] },
       ],
       controles: [],
       declencheurs: [
@@ -4263,7 +4298,7 @@ const SCHEMA = Object.freeze({
       ],
       cles: [
         { nom: 'pieces_de_charge_societe_id_foreign', colonnes: ['societe_id'], table: 'societes', vers: ['id'] },
-        { nom: 'pieces_de_charge_ajoutee_par_foreign', colonnes: ['ajoutee_par'], table: 'users', vers: ['id'] },
+        { nom: 'pieces_de_charge_societe_id_ajoutee_par_foreign', colonnes: ['societe_id', 'ajoutee_par'], table: 'users', vers: ['societe_id', 'id'] },
         { nom: 'pieces_de_charge_societe_id_charge_id_foreign', colonnes: ['societe_id', 'charge_id'], table: 'charges', vers: ['societe_id', 'id'] },
       ],
       controles: [
@@ -4406,6 +4441,7 @@ const SCHEMA = Object.freeze({
         id: { type: 'identite', nul: false, defaut: null },
         uuid: { type: 'uuid', nul: false, defaut: null },
         etablissement_id: { type: 'bigint', nul: false, defaut: null },
+        societe_id: { type: 'bigint', nul: false, defaut: null },
         facture_achat_id: { type: 'bigint', nul: true, defaut: null },
         avoir_fournisseur_id: { type: 'bigint', nul: true, defaut: null },
         nom: { type: 'varchar', longueur: 255, nul: false, defaut: null },
@@ -4428,8 +4464,8 @@ const SCHEMA = Object.freeze({
         { nom: 'pieces_fournisseur_avoir_fournisseur_id_empreinte_unique', colonnes: ['avoir_fournisseur_id', 'empreinte'], ou: null },
       ],
       cles: [
-        { nom: 'pieces_fournisseur_etablissement_id_foreign', colonnes: ['etablissement_id'], table: 'etablissements', vers: ['id'] },
-        { nom: 'pieces_fournisseur_ajoutee_par_foreign', colonnes: ['ajoutee_par'], table: 'users', vers: ['id'] },
+        { nom: 'pieces_fournisseur_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
+        { nom: 'pieces_fournisseur_societe_id_ajoutee_par_foreign', colonnes: ['societe_id', 'ajoutee_par'], table: 'users', vers: ['societe_id', 'id'] },
         { nom: 'pieces_fournisseur_etablissement_id_facture_achat_id_foreign', colonnes: ['etablissement_id', 'facture_achat_id'], table: 'factures_achat', vers: ['etablissement_id', 'id'] },
         { nom: 'pieces_fournisseur_etablissement_id_avoir_fournisseur_id_foreign', colonnes: ['etablissement_id', 'avoir_fournisseur_id'], table: 'avoirs_fournisseur', vers: ['etablissement_id', 'id'] },
       ],
@@ -4449,6 +4485,7 @@ const SCHEMA = Object.freeze({
       colonnes: {
         id: { type: 'identite', nul: false, defaut: null },
         etablissement_id: { type: 'bigint', nul: false, defaut: null },
+        societe_id: { type: 'bigint', nul: false, defaut: null },
         rachat_id: { type: 'bigint', nul: false, defaut: null },
         nature: { type: 'varchar', longueur: 20, nul: false, defaut: null },
         mention_id: { type: 'bigint', nul: true, defaut: null },
@@ -4470,10 +4507,10 @@ const SCHEMA = Object.freeze({
         { nom: 'pieces_rachat_etablissement_id_id_unique', colonnes: ['etablissement_id', 'id'], ou: null },
       ],
       cles: [
-        { nom: 'pieces_rachat_etablissement_id_foreign', colonnes: ['etablissement_id'], table: 'etablissements', vers: ['id'] },
+        { nom: 'pieces_rachat_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
         { nom: 'pieces_rachat_etablissement_id_rachat_id_foreign', colonnes: ['etablissement_id', 'rachat_id'], table: 'rachats', vers: ['etablissement_id', 'id'] },
         { nom: 'pieces_rachat_etablissement_id_mention_id_foreign', colonnes: ['etablissement_id', 'mention_id'], table: 'mentions_rachat', vers: ['etablissement_id', 'id'] },
-        { nom: 'pieces_rachat_ajoutee_par_foreign', colonnes: ['ajoutee_par'], table: 'users', vers: ['id'] },
+        { nom: 'pieces_rachat_societe_id_ajoutee_par_foreign', colonnes: ['societe_id', 'ajoutee_par'], table: 'users', vers: ['societe_id', 'id'] },
       ],
       controles: [
         { nom: 'pieces_rachat_nature_connue', sql: "nature IN ('photo_objet', 'bon_signe', 'piece_identite')" },
@@ -4512,7 +4549,7 @@ const SCHEMA = Object.freeze({
       ],
       cles: [
         { nom: 'pieces_verification_societe_id_foreign', colonnes: ['societe_id'], table: 'societes', vers: ['id'] },
-        { nom: 'pieces_verification_deposee_par_foreign', colonnes: ['deposee_par'], table: 'users', vers: ['id'] },
+        { nom: 'pieces_verification_societe_id_deposee_par_foreign', colonnes: ['societe_id', 'deposee_par'], table: 'users', vers: ['societe_id', 'id'] },
       ],
       controles: [
         { nom: 'pieces_verification_taille_au_moins_0', sql: 'taille >= 0' },
@@ -4590,6 +4627,7 @@ const SCHEMA = Object.freeze({
       colonnes: {
         id: { type: 'identite', nul: false, defaut: null },
         etablissement_id: { type: 'bigint', nul: false, defaut: null },
+        societe_id: { type: 'bigint', nul: false, defaut: null },
         nom: { type: 'varchar', longueur: 100, nul: false, defaut: null },
         jeton_hache: { type: 'char', longueur: 64, nul: false, defaut: null },
         reconnu_par: { type: 'bigint', nul: false, defaut: null },
@@ -4605,9 +4643,9 @@ const SCHEMA = Object.freeze({
         { nom: 'postes_reconnus_jeton_hache_unique', colonnes: ['jeton_hache'], ou: null },
       ],
       cles: [
-        { nom: 'postes_reconnus_etablissement_id_foreign', colonnes: ['etablissement_id'], table: 'etablissements', vers: ['id'] },
-        { nom: 'postes_reconnus_reconnu_par_foreign', colonnes: ['reconnu_par'], table: 'users', vers: ['id'] },
-        { nom: 'postes_reconnus_retire_par_foreign', colonnes: ['retire_par'], table: 'users', vers: ['id'] },
+        { nom: 'postes_reconnus_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
+        { nom: 'postes_reconnus_societe_id_reconnu_par_foreign', colonnes: ['societe_id', 'reconnu_par'], table: 'users', vers: ['societe_id', 'id'] },
+        { nom: 'postes_reconnus_societe_id_retire_par_foreign', colonnes: ['societe_id', 'retire_par'], table: 'users', vers: ['societe_id', 'id'] },
       ],
       controles: [],
       declencheurs: [],
@@ -4644,6 +4682,7 @@ const SCHEMA = Object.freeze({
       colonnes: {
         id: { type: 'identite', nul: false, defaut: null },
         etablissement_id: { type: 'bigint', nul: false, defaut: null },
+        societe_id: { type: 'bigint', nul: false, defaut: null },
         livre_id: { type: 'bigint', nul: false, defaut: null },
         periode_du: { type: 'date', nul: false, defaut: null },
         periode_au: { type: 'date', nul: false, defaut: null },
@@ -4657,9 +4696,9 @@ const SCHEMA = Object.freeze({
         { nom: 'presentations_livre_etablissement_id_id_unique', colonnes: ['etablissement_id', 'id'], ou: null },
       ],
       cles: [
-        { nom: 'presentations_livre_etablissement_id_foreign', colonnes: ['etablissement_id'], table: 'etablissements', vers: ['id'] },
+        { nom: 'presentations_livre_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
         { nom: 'presentations_livre_etablissement_id_livre_id_foreign', colonnes: ['etablissement_id', 'livre_id'], table: 'livres_police', vers: ['etablissement_id', 'id'] },
-        { nom: 'presentations_livre_presente_par_foreign', colonnes: ['presente_par'], table: 'users', vers: ['id'] },
+        { nom: 'presentations_livre_societe_id_presente_par_foreign', colonnes: ['societe_id', 'presente_par'], table: 'users', vers: ['societe_id', 'id'] },
       ],
       controles: [
         { nom: 'presentations_livre_dans_l_ordre', sql: 'periode_du <= periode_au' },
@@ -4677,6 +4716,7 @@ const SCHEMA = Object.freeze({
       colonnes: {
         id: { type: 'identite', nul: false, defaut: null },
         etablissement_id: { type: 'bigint', nul: false, defaut: null },
+        societe_id: { type: 'bigint', nul: false, defaut: null },
         facture_id: { type: 'bigint', nul: false, defaut: null },
         type: { type: 'varchar', longueur: 30, nul: false, defaut: null },
         reference: { type: 'varchar', longueur: 100, nul: false, defaut: null },
@@ -4690,8 +4730,8 @@ const SCHEMA = Object.freeze({
         { nom: 'preuves_operation_pkey', colonnes: ['id'], ou: null },
       ],
       cles: [
-        { nom: 'preuves_operation_etablissement_id_foreign', colonnes: ['etablissement_id'], table: 'etablissements', vers: ['id'] },
-        { nom: 'preuves_operation_note_par_foreign', colonnes: ['note_par'], table: 'users', vers: ['id'] },
+        { nom: 'preuves_operation_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
+        { nom: 'preuves_operation_societe_id_note_par_foreign', colonnes: ['societe_id', 'note_par'], table: 'users', vers: ['societe_id', 'id'] },
         { nom: 'preuves_operation_etablissement_id_facture_id_foreign', colonnes: ['etablissement_id', 'facture_id'], table: 'factures', vers: ['etablissement_id', 'id'] },
       ],
       controles: [],
@@ -4736,7 +4776,6 @@ const SCHEMA = Object.freeze({
         { nom: 'produits_objet_rachete_id_unique', colonnes: ['objet_rachete_id'], ou: null },
       ],
       cles: [
-        { nom: 'produits_etablissement_id_foreign', colonnes: ['etablissement_id'], table: 'etablissements', vers: ['id'] },
         { nom: 'produits_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
         { nom: 'produits_societe_id_fournisseur_id_foreign', colonnes: ['societe_id', 'fournisseur_id'], table: 'fournisseurs', vers: ['societe_id', 'id'] },
         { nom: 'produits_etablissement_id_objet_rachete_id_foreign', colonnes: ['etablissement_id', 'objet_rachete_id'], table: 'objets_rachetes', vers: ['etablissement_id', 'id'] },
@@ -4821,7 +4860,7 @@ const SCHEMA = Object.freeze({
         { nom: 'questions_dossier_societe_id_foreign', colonnes: ['societe_id'], table: 'societes', vers: ['id'] },
         { nom: 'questions_dossier_societe_id_dossier_id_foreign', colonnes: ['societe_id', 'dossier_id'], table: 'dossiers_cabinet', vers: ['societe_id', 'id'] },
         { nom: 'questions_dossier_societe_id_posee_par_foreign', colonnes: ['societe_id', 'posee_par'], table: 'users', vers: ['societe_id', 'id'] },
-        { nom: 'questions_dossier_repondue_par_foreign', colonnes: ['repondue_par'], table: 'users', vers: ['id'] },
+        { nom: 'questions_dossier_repondue_par_foreign', colonnes: ['repondue_par'], table: 'users', vers: ['id'], exception: { raison: 'le compte du client lié répond à la question du cabinet', declencheur: 'questions_dossier_reponse_du_client_lie' } },
         { nom: 'questions_dossier_client_societe_id_lien_id_foreign', colonnes: ['client_societe_id', 'lien_id'], table: 'liens_cabinet', vers: ['societe_id', 'id'] },
         { nom: 'questions_dossier_societe_id_lien_id_foreign', colonnes: ['societe_id', 'lien_id'], table: 'liens_cabinet', vers: ['cabinet_id', 'id'] },
         { nom: 'questions_dossier_client_societe_id_piece_deposee_id_foreign', colonnes: ['client_societe_id', 'piece_deposee_id'], table: 'pieces_deposees', vers: ['societe_id', 'id'] },
@@ -4830,7 +4869,9 @@ const SCHEMA = Object.freeze({
         { nom: 'questions_dossier_reponse_entiere', sql: '(reponse IS NULL) = (repondue_le IS NULL) AND (reponse IS NULL) = (repondue_par IS NULL)' },
         { nom: 'questions_dossier_pont_entier', sql: 'piece_deposee_id IS NULL OR (client_societe_id IS NOT NULL AND lien_id IS NOT NULL)' },
       ],
-      declencheurs: [],
+      declencheurs: [
+        'questions_dossier_reponse_du_client_lie',
+      ],
     },
     questions_pieces: {
       partie: 4,
@@ -4940,13 +4981,12 @@ const SCHEMA = Object.freeze({
         { nom: 'rachats_etablissement_id_numero_unique', colonnes: ['etablissement_id', 'numero'], ou: null },
       ],
       cles: [
-        { nom: 'rachats_etablissement_id_foreign', colonnes: ['etablissement_id'], table: 'etablissements', vers: ['id'] },
         { nom: 'rachats_societe_id_foreign', colonnes: ['societe_id'], table: 'societes', vers: ['id'] },
         { nom: 'rachats_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
         { nom: 'rachats_etablissement_id_livre_id_foreign', colonnes: ['etablissement_id', 'livre_id'], table: 'livres_police', vers: ['etablissement_id', 'id'] },
         { nom: 'rachats_societe_id_fournisseur_id_foreign', colonnes: ['societe_id', 'fournisseur_id'], table: 'fournisseurs', vers: ['societe_id', 'id'] },
         { nom: 'rachats_etablissement_id_ligne_achat_id_foreign', colonnes: ['etablissement_id', 'ligne_achat_id'], table: 'lignes_achat', vers: ['etablissement_id', 'id'] },
-        { nom: 'rachats_inscrit_par_foreign', colonnes: ['inscrit_par'], table: 'users', vers: ['id'] },
+        { nom: 'rachats_societe_id_inscrit_par_foreign', colonnes: ['societe_id', 'inscrit_par'], table: 'users', vers: ['societe_id', 'id'] },
       ],
       controles: [
         { nom: 'rachats_qualite_connue', sql: "vendeur_qualite IN ('particulier', 'professionnel')" },
@@ -5005,6 +5045,7 @@ const SCHEMA = Object.freeze({
       colonnes: {
         id: { type: 'identite', nul: false, defaut: null },
         etablissement_id: { type: 'bigint', nul: false, defaut: null },
+        societe_id: { type: 'bigint', nul: false, defaut: null },
         client_id: { type: 'bigint', nul: false, defaut: null },
         numero: { type: 'varchar', longueur: 40, nul: false, defaut: null },
         nature: { type: 'varchar', longueur: 20, nul: false, defaut: null },
@@ -5021,8 +5062,8 @@ const SCHEMA = Object.freeze({
         { nom: 'recus_paiement_etablissement_id_id_unique', colonnes: ['etablissement_id', 'id'], ou: null },
       ],
       cles: [
-        { nom: 'recus_paiement_etablissement_id_foreign', colonnes: ['etablissement_id'], table: 'etablissements', vers: ['id'] },
-        { nom: 'recus_paiement_cree_par_foreign', colonnes: ['cree_par'], table: 'users', vers: ['id'] },
+        { nom: 'recus_paiement_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
+        { nom: 'recus_paiement_societe_id_cree_par_foreign', colonnes: ['societe_id', 'cree_par'], table: 'users', vers: ['societe_id', 'id'] },
         { nom: 'recus_paiement_etablissement_id_client_id_foreign', colonnes: ['etablissement_id', 'client_id'], table: 'clients', vers: ['etablissement_id', 'id'] },
       ],
       controles: [],
@@ -5257,6 +5298,7 @@ const SCHEMA = Object.freeze({
       ],
       cles: [
         { nom: 'remboursements_credit_tva_societe_id_foreign', colonnes: ['societe_id'], table: 'societes', vers: ['id'] },
+        { nom: 'remboursements_credit_tva_saisi_par_foreign', colonnes: ['saisi_par'], table: 'users', vers: ['id'], exception: { raison: 'le compte du cabinet lié saisit la demande', declencheur: 'remboursements_credit_tva_compte_de_la_societe_ou_de_son_cabinet' } },
       ],
       controles: [
         { nom: 'remboursements_credit_tva_cadence_connue', sql: "cadence IN ('mensuelle', 'trimestrielle')" },
@@ -5269,9 +5311,7 @@ const SCHEMA = Object.freeze({
         'remboursements_credit_tva_d_une_societe_au_reel',
         'remboursements_credit_tva_sans_suppression_delete',
         'remboursements_credit_tva_sans_suppression_truncate',
-      ],
-      notes: [
-        { nom: 'remboursements_credit_tva_societe_id_saisi_par_foreign', colonnes: ['societe_id', 'saisi_par'], table: 'users', vers: ['societe_id', 'id'], raison: 'ou un compte du cabinet lié, vérifié par « Comptes cités »' },
+        'remboursements_credit_tva_compte_de_la_societe_ou_de_son_cabinet',
       ],
     },
     reponses_des_devis: {
@@ -5478,10 +5518,12 @@ const SCHEMA = Object.freeze({
       cles: [
         { nom: 'signatures_electroniques_societe_id_foreign', colonnes: ['societe_id'], table: 'societes', vers: ['id'] },
         { nom: 'signatures_electroniques_societe_id_dossier_id_foreign', colonnes: ['societe_id', 'dossier_id'], table: 'dossiers_cabinet', vers: ['societe_id', 'id'] },
-        { nom: 'signatures_electroniques_signataire_id_foreign', colonnes: ['signataire_id'], table: 'users', vers: ['id'] },
+        { nom: 'signatures_electroniques_signataire_id_foreign', colonnes: ['signataire_id'], table: 'users', vers: ['id'], exception: { raison: 'le signataire est un compte du cabinet ou du client lié', declencheur: 'signatures_electroniques_signataire_du_cabinet_ou_du_client_lie' } },
       ],
       controles: [],
-      declencheurs: [],
+      declencheurs: [
+        'signatures_electroniques_signataire_du_cabinet_ou_du_client_lie',
+      ],
     },
     sirets_etablissements: {
       partie: 1,
@@ -5599,7 +5641,6 @@ const SCHEMA = Object.freeze({
         { nom: 'suivis_pieces_cabinet_une_par_piece', colonnes: ['lien_id', 'etablissement_id', 'facture_id', 'avoir_id', 'paiement_id', 'cloture_caisse_id', 'facture_achat_id', 'avoir_fournisseur_id'], ou: null, nuls_distincts: false },
       ],
       cles: [
-        { nom: 'suivis_pieces_cabinet_etablissement_id_foreign', colonnes: ['etablissement_id'], table: 'etablissements', vers: ['id'] },
         { nom: 'suivis_pieces_cabinet_societe_id_foreign', colonnes: ['societe_id'], table: 'societes', vers: ['id'] },
         { nom: 'suivis_pieces_cabinet_societe_id_lien_id_foreign', colonnes: ['societe_id', 'lien_id'], table: 'liens_cabinet', vers: ['societe_id', 'id'] },
         { nom: 'suivis_pieces_cabinet_cabinet_id_lien_id_foreign', colonnes: ['cabinet_id', 'lien_id'], table: 'liens_cabinet', vers: ['cabinet_id', 'id'] },
@@ -5654,6 +5695,7 @@ const SCHEMA = Object.freeze({
       colonnes: {
         id: { type: 'identite', nul: false, defaut: null },
         etablissement_id: { type: 'bigint', nul: false, defaut: null },
+        societe_id: { type: 'bigint', nul: false, defaut: null },
         avoir_fournisseur_id: { type: 'bigint', nul: false, defaut: null },
         taux_tva: { type: 'smallint', nul: false, defaut: null },
         base_ht: { type: 'bigint', nul: false, defaut: null },
@@ -5673,8 +5715,8 @@ const SCHEMA = Object.freeze({
         { nom: 'taux_avoirs_fournisseur_avoir_fournisseur_id_taux_tva_unique', colonnes: ['avoir_fournisseur_id', 'taux_tva'], ou: null },
       ],
       cles: [
-        { nom: 'taux_avoirs_fournisseur_etablissement_id_foreign', colonnes: ['etablissement_id'], table: 'etablissements', vers: ['id'] },
-        { nom: 'taux_avoirs_fournisseur_ecart_confirme_par_foreign', colonnes: ['ecart_confirme_par'], table: 'users', vers: ['id'] },
+        { nom: 'taux_avoirs_fournisseur_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
+        { nom: 'taux_avoirs_fournisseur_societe_id_ecart_confirme_par_foreign', colonnes: ['societe_id', 'ecart_confirme_par'], table: 'users', vers: ['societe_id', 'id'] },
         { nom: 'taux_avoirs_fournisseur_etablissement_id_avoir_fournisseur_id_foreign', colonnes: ['etablissement_id', 'avoir_fournisseur_id'], table: 'avoirs_fournisseur', vers: ['etablissement_id', 'id'], suppression: 'cascade' },
       ],
       controles: [],
@@ -5686,6 +5728,7 @@ const SCHEMA = Object.freeze({
       colonnes: {
         id: { type: 'identite', nul: false, defaut: null },
         etablissement_id: { type: 'bigint', nul: false, defaut: null },
+        societe_id: { type: 'bigint', nul: false, defaut: null },
         facture_achat_id: { type: 'bigint', nul: false, defaut: null },
         taux_tva: { type: 'smallint', nul: false, defaut: null },
         base_ht: { type: 'bigint', nul: false, defaut: null },
@@ -5705,8 +5748,8 @@ const SCHEMA = Object.freeze({
         { nom: 'taux_factures_achat_facture_achat_id_taux_tva_unique', colonnes: ['facture_achat_id', 'taux_tva'], ou: null },
       ],
       cles: [
-        { nom: 'taux_factures_achat_etablissement_id_foreign', colonnes: ['etablissement_id'], table: 'etablissements', vers: ['id'] },
-        { nom: 'taux_factures_achat_ecart_confirme_par_foreign', colonnes: ['ecart_confirme_par'], table: 'users', vers: ['id'] },
+        { nom: 'taux_factures_achat_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
+        { nom: 'taux_factures_achat_societe_id_ecart_confirme_par_foreign', colonnes: ['societe_id', 'ecart_confirme_par'], table: 'users', vers: ['societe_id', 'id'] },
         { nom: 'taux_factures_achat_etablissement_id_facture_achat_id_foreign', colonnes: ['etablissement_id', 'facture_achat_id'], table: 'factures_achat', vers: ['etablissement_id', 'id'], suppression: 'cascade' },
       ],
       controles: [],
@@ -5768,7 +5811,7 @@ const SCHEMA = Object.freeze({
       ],
       cles: [
         { nom: 'telechargements_documents_societe_id_foreign', colonnes: ['societe_id'], table: 'societes', vers: ['id'] },
-        { nom: 'telechargements_documents_demande_par_foreign', colonnes: ['demande_par'], table: 'users', vers: ['id'] },
+        { nom: 'telechargements_documents_demande_par_foreign', colonnes: ['demande_par'], table: 'users', vers: ['id'], exception: { raison: 'un compte du cabinet lié demande les pièces des huit cases', declencheur: 'telechargements_documents_demandeur_de_la_societe_ou_de_son_cabinet' } },
         { nom: 'telechargements_documents_societe_id_lien_id_foreign', colonnes: ['societe_id', 'lien_id'], table: 'liens_cabinet', vers: ['societe_id', 'id'] },
       ],
       controles: [
@@ -5777,6 +5820,7 @@ const SCHEMA = Object.freeze({
       ],
       declencheurs: [
         'telechargements_documents_par_la_case_du_lien',
+        'telechargements_documents_demandeur_de_la_societe_ou_de_son_cabinet',
       ],
     },
     temps_passes: {
@@ -6127,7 +6171,7 @@ const SCHEMA = Object.freeze({
       ],
       cles: [
         { nom: 'types_de_charge_de_la_societe_societe_id_foreign', colonnes: ['societe_id'], table: 'societes', vers: ['id'] },
-        { nom: 'types_de_charge_de_la_societe_cree_par_foreign', colonnes: ['cree_par'], table: 'users', vers: ['id'] },
+        { nom: 'types_de_charge_de_la_societe_societe_id_cree_par_foreign', colonnes: ['societe_id', 'cree_par'], table: 'users', vers: ['societe_id', 'id'] },
       ],
       controles: [],
       declencheurs: [],
@@ -6182,11 +6226,13 @@ const SCHEMA = Object.freeze({
       ],
       controles: [
         { nom: 'users_statut_connu', sql: "statut IN ('actif', 'suspendu', 'retire')" },
+        { nom: 'users_nom_non_vide', sql: "name ~ '\\S'" },
       ],
       declencheurs: [
         'users_expert_comptable_de_sa_declaration',
         'users_role_coherent_avec_les_droits',
         'users_sessions_fermees_sans_retour',
+        'users_administrateur_avec_une_portee',
       ],
     },
     valeurs_declaration: {
@@ -6281,7 +6327,7 @@ const SCHEMA = Object.freeze({
       ],
       cles: [
         { nom: 'verifications_societe_societe_id_foreign', colonnes: ['societe_id'], table: 'societes', vers: ['id'] },
-        { nom: 'verifications_societe_auteur_id_foreign', colonnes: ['auteur_id'], table: 'users', vers: ['id'] },
+        { nom: 'verifications_societe_societe_id_auteur_id_foreign', colonnes: ['societe_id', 'auteur_id'], table: 'users', vers: ['societe_id', 'id'] },
         { nom: 'verifications_societe_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
       ],
       controles: [],
@@ -6345,6 +6391,7 @@ const SCHEMA = Object.freeze({
       colonnes: {
         id: { type: 'identite', nul: false, defaut: null },
         etablissement_id: { type: 'bigint', nul: false, defaut: null },
+        societe_id: { type: 'bigint', nul: false, defaut: null },
         bordereau_detaxe_id: { type: 'bigint', nul: false, defaut: null },
         date_visa: { type: 'date', nul: false, defaut: null },
         note_par: { type: 'bigint', nul: true, defaut: null },
@@ -6356,8 +6403,8 @@ const SCHEMA = Object.freeze({
         { nom: 'visas_detaxe_etablissement_id_bordereau_detaxe_id_unique', colonnes: ['etablissement_id', 'bordereau_detaxe_id'], ou: null },
       ],
       cles: [
-        { nom: 'visas_detaxe_etablissement_id_foreign', colonnes: ['etablissement_id'], table: 'etablissements', vers: ['id'] },
-        { nom: 'visas_detaxe_note_par_foreign', colonnes: ['note_par'], table: 'users', vers: ['id'] },
+        { nom: 'visas_detaxe_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
+        { nom: 'visas_detaxe_societe_id_note_par_foreign', colonnes: ['societe_id', 'note_par'], table: 'users', vers: ['societe_id', 'id'] },
         { nom: 'visas_detaxe_etablissement_id_bordereau_detaxe_id_foreign', colonnes: ['etablissement_id', 'bordereau_detaxe_id'], table: 'bordereaux_detaxe', vers: ['etablissement_id', 'id'] },
       ],
       controles: [],

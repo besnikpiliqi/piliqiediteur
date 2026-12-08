@@ -19,9 +19,34 @@ function membreDeA2(ctx) {
   });
 }
 const idDeNadia = (tx) => tx.lire('users', { name: 'Nadia Membre' })[0].id;
-/** Un nouveau compte de `societe` avec le rôle `role`, sans affectation. */
+/** Un nouveau compte de `societe` avec le rôle `role`, sans affectation (un membre du cabinet, qui n'en a pas besoin). */
 const compteSansAffectation = (societe, role, nom) => (ctx) => ecrire(ctx, (tx) => tx.inserer('users', ctx.compte(ctx.ids[societe], role, nom)));
 const idDuCompte = (tx, nom) => tx.lire('users', { name: nom })[0].id;
+/**
+ * Arthur, nouvel administrateur de A, inséré dans la transaction du cas avec sa première affectation (sans rôle) à
+ * `etablissement` (null : tous les établissements) : un administrateur n'est jamais sans affectation à la fin d'une
+ * transaction (users_administrateur_avec_une_portee).
+ */
+const arthurAffecte = (etablissement) => (tx, ctx) => {
+  const arthur = tx.inserer('users', ctx.compte(ctx.ids.A, 'administrateur', 'Arthur Admin'));
+  return tx.inserer('affectations', ligne(ctx, { user_id: arthur.id, etablissement_id: etablissement === null ? null : ctx.ids[etablissement] }));
+};
+/** Bérénice, administratrice de B affectée à B1 seul (avant le cas). */
+const bereniceDeB1 = (ctx) => ecrire(ctx, (tx) => {
+  const berenice = tx.inserer('users', ctx.compte(ctx.ids.B, 'administrateur', 'Bérénice Admin'));
+  tx.inserer('affectations', { societe_id: ctx.ids.B, user_id: berenice.id, etablissement_id: ctx.ids.B1, role: null });
+});
+/** Ferme ou suspend un établissement (avant le cas). */
+const fermer = (cle, statut = 'ferme') => (ctx) => ecrire(ctx, (tx) => tx.modifier('etablissements', ctx.ids[cle], statut === 'ferme' ? { statut, motif_fermeture: 'temporaire' } : { statut }));
+/** Retire une affectation et ses cases, dans la transaction du cas. */
+const retirer = (cle) => (tx, ctx) => {
+  tx.lire('autorisations_affectations', { affectation_id: ctx.ids[cle] })
+    .forEach((ligneDeCase) => tx.supprimer('autorisations_affectations', { affectation_id: ligneDeCase.affectation_id, autorisation: ligneDeCase.autorisation }));
+  return tx.supprimer('affectations', ctx.ids[cle]);
+};
+/** Agnès (adminSelA) affectée en plus à A2, avant le cas. */
+const agnesAussiDansA2 = (ctx) => ecrire(ctx, (tx) => tx.inserer('affectations', ligne(ctx)));
+const idAgnesDansA2 = (tx, ctx) => tx.lire('affectations', { user_id: ctx.ids.adminSelA, etablissement_id: ctx.ids.A2 })[0].id;
 
 module.exports = {
   table: 'affectations',
@@ -58,16 +83,12 @@ module.exports = {
       refusees: [{ titre: 'le même compte affecté deux fois au même établissement', ecrire: nouveau((c) => ({ etablissement_id: c.ids.A1 })) }],
       permises: [
         { titre: 'le même compte affecté à un autre établissement', ecrire: nouveau() },
-        { titre: 'un autre compte affecté au même établissement', avant: compteSansAffectation('A', 'administrateur', 'Arthur Admin'), ecrire: (tx, ctx) => tx.inserer('affectations', ligne(ctx, { user_id: idDuCompte(tx, 'Arthur Admin'), etablissement_id: ctx.ids.A1 })) },
+        { titre: 'un autre compte affecté au même établissement', ecrire: arthurAffecte('A1') },
       ],
     },
     affectations_une_globale: {
       refusees: [{ titre: 'une seconde affectation à tous les établissements pour le même compte', ecrire: nouveau((c) => ({ user_id: c.ids.adminTousA, etablissement_id: null })) }],
-      permises: [{
-        titre: 'une affectation à tous les établissements pour un autre administrateur',
-        avant: compteSansAffectation('A', 'administrateur', 'Arthur Admin'),
-        ecrire: (tx, ctx) => tx.inserer('affectations', ligne(ctx, { user_id: idDuCompte(tx, 'Arthur Admin'), etablissement_id: null })),
-      }],
+      permises: [{ titre: 'une affectation à tous les établissements pour un autre administrateur', ecrire: arthurAffecte(null) }],
     },
     affectations_un_etablissement_par_membre: {
       refusees: [{
@@ -102,7 +123,7 @@ module.exports = {
       refusees: [{
         titre: 'le compte d\'une autre société',
         motif: 'cible_absente',
-        avant: compteSansAffectation('B', 'administrateur', 'Bérénice Admin'),
+        avant: bereniceDeB1,
         ecrire: (tx, ctx) => tx.inserer('affectations', ligne(ctx, { user_id: idDuCompte(tx, 'Bérénice Admin') })),
       }],
       permises: [{ titre: 'un compte de la société', ecrire: nouveau() }],
@@ -119,7 +140,7 @@ module.exports = {
       ],
       permises: [
         { titre: 'un établissement de la société', ecrire: nouveau() },
-        { titre: 'tous les établissements', avant: compteSansAffectation('A', 'administrateur', 'Arthur Admin'), ecrire: (tx, ctx) => tx.inserer('affectations', ligne(ctx, { user_id: idDuCompte(tx, 'Arthur Admin'), etablissement_id: null })) },
+        { titre: 'tous les établissements', ecrire: arthurAffecte(null) },
       ],
     },
     affectations_coherentes_avec_le_role: {
@@ -166,6 +187,83 @@ module.exports = {
           ecrire: modifier('affRespA1', (c) => ({ nomme_par: c.ids.adminTousA })),
         },
         { titre: 'un vendeur avec les notes de frais', avant: ajouterUneCase('affVendA1', 'charges.notes_de_frais'), ecrire: modifier('affVendA1', (c) => ({ nomme_par: c.ids.adminTousA })) },
+      ],
+    },
+    affectations_dans_un_etablissement_ouvert: {
+      refusees: [
+        {
+          titre: 'un vendeur ajouté dans un établissement fermé',
+          motif: 'membre_ajoute',
+          avant: (ctx) => { membreDeA2(ctx); fermer('A2')(ctx); },
+          ecrire: (tx, ctx) => tx.inserer('affectations', ligne(ctx, { user_id: idDeNadia(tx), role: 'vendeur', nomme_par: ctx.ids.pA })),
+        },
+        {
+          titre: 'un vendeur ajouté dans un établissement suspendu',
+          motif: 'membre_ajoute',
+          avant: (ctx) => { membreDeA2(ctx); fermer('A2', 'suspendu')(ctx); },
+          ecrire: (tx, ctx) => tx.inserer('affectations', ligne(ctx, { user_id: idDeNadia(tx), role: 'vendeur', nomme_par: ctx.ids.pA })),
+        },
+        { titre: 'un vendeur retiré d\'un établissement fermé', motif: 'membre_retire', avant: fermer('A1'), ecrire: retirer('affVendA1') },
+        { titre: 'un vendeur qui devient observateur dans un établissement fermé', motif: 'role_ou_compte_change', avant: fermer('A1'), ecrire: modifier('affVendA1', { role: 'observateur' }) },
+        { titre: 'un responsable qui devient vendeur dans un établissement suspendu', motif: 'role_ou_compte_change', avant: fermer('A1', 'suspendu'), ecrire: modifier('affRespA1', { role: 'vendeur' }) },
+        { titre: 'l\'affectation d\'un vendeur passée à un autre membre dans un établissement fermé', motif: 'role_ou_compte_change', avant: fermer('A1'), ecrire: modifier('affVendA1', (c) => ({ user_id: c.ids.obsA1 })) },
+      ],
+      permises: [
+        { titre: 'un vendeur ajouté dans un établissement ouvert', avant: membreDeA2, ecrire: (tx, ctx) => tx.inserer('affectations', ligne(ctx, { user_id: idDeNadia(tx), role: 'vendeur', nomme_par: ctx.ids.pA })) },
+        { titre: 'un vendeur retiré d\'un établissement ouvert', ecrire: retirer('affVendA1') },
+        { titre: 'une affectation sans rôle d\'un administrateur ajoutée dans un établissement fermé', avant: fermer('A2'), ecrire: nouveau() },
+        {
+          titre: 'une affectation sans rôle d\'un administrateur retirée d\'un établissement fermé',
+          avant: (ctx) => { agnesAussiDansA2(ctx); fermer('A2')(ctx); },
+          ecrire: (tx, ctx) => tx.supprimer('affectations', idAgnesDansA2(tx, ctx)),
+        },
+        { titre: 'l\'affectation d\'un vendeur d\'un établissement fermé réécrite sans changer de rôle ni de compte', avant: fermer('A1'), ecrire: modifier('affVendA1', (c) => ({ role: 'vendeur', nomme_par: c.ids.adminTousA })) },
+      ],
+    },
+    affectations_portee_de_l_administrateur: {
+      refusees: [
+        { titre: 'la seule affectation d\'un administrateur retirée', motif: 'administrateur_sans_affectation', ecrire: retirer('affAdminSelA') },
+        {
+          titre: 'la seule affectation d\'un administrateur passée à un autre administrateur',
+          motif: 'administrateur_sans_affectation',
+          avant: (ctx) => ecrire(ctx, arthurAffecte('A2')),
+          ecrire: (tx, ctx) => tx.modifier('affectations', ctx.ids.affAdminSelA, { user_id: idDuCompte(tx, 'Arthur Admin') }),
+        },
+        {
+          titre: 'l\'affectation à tous les établissements remplacée par une sélection pour un administrateur qui gère les paramètres de la société',
+          motif: 'parametres_sans_acces_a_tous',
+          avant: (ctx) => ecrire(ctx, (tx) => tx.inserer('autorisations_societe', { societe_id: ctx.ids.A, user_id: ctx.ids.adminTousA, autorisation: 'societe.parametres.gerer' })),
+          ecrire: (tx, ctx) => {
+            retirer('affAdminTousA')(tx, ctx);
+            return tx.inserer('affectations', ligne(ctx, { user_id: ctx.ids.adminTousA, etablissement_id: ctx.ids.A1 }));
+          },
+        },
+      ],
+      permises: [
+        {
+          titre: 'une sélection remplacée par une autre dans la même transaction',
+          ecrire: (tx, ctx) => {
+            retirer('affAdminSelA')(tx, ctx);
+            return tx.inserer('affectations', ligne(ctx));
+          },
+        },
+        {
+          titre: 'une sélection remplacée par tous les établissements dans la même transaction',
+          ecrire: (tx, ctx) => {
+            retirer('affAdminSelA')(tx, ctx);
+            return tx.inserer('affectations', ligne(ctx, { etablissement_id: null }));
+          },
+        },
+        { titre: 'une affectation d\'administrateur retirée, une autre restant', avant: agnesAussiDansA2, ecrire: (tx, ctx) => tx.supprimer('affectations', idAgnesDansA2(tx, ctx)) },
+        {
+          titre: 'l\'affectation à tous les établissements remplacée par une sélection pour un administrateur qui ne gère pas les paramètres',
+          ecrire: (tx, ctx) => {
+            retirer('affAdminTousA')(tx, ctx);
+            return tx.inserer('affectations', ligne(ctx, { user_id: ctx.ids.adminTousA, etablissement_id: ctx.ids.A1 }));
+          },
+        },
+        { titre: 'l\'affectation d\'un membre retirée', ecrire: retirer('affVendA1') },
+        { titre: 'une affectation d\'administrateur réécrite pour le même compte', ecrire: modifier('affAdminSelA', (c) => ({ user_id: c.ids.adminSelA })) },
       ],
     },
   },

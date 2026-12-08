@@ -159,7 +159,7 @@ Règles de lecture, toutes strictes : une ligne que le script ne sait pas classe
 - **Clés étrangères** :
   - « a → t (id) » et « (a, b) → t (c, d) » donnent le nom de Laravel `<table>_<a>_<b>_foreign` ;
   - le suffixe « ; en cascade » donne `suppression: 'cascade'` ;
-  - le script connaît exactement un autre suffixe, celui de `remboursements_credit_tva.saisi_par` (« ; ou un compte du cabinet lié, vérifié par « Comptes cités » ») : une clé composée vers `users (societe_id, id)` refuserait le compte du cabinet, qui est d'une autre société. Le script n'en fait donc pas de clé et la note dans `SCHEMA` (`notes`). Le module 10 réécrit cette ligne de `cahier/2` en clé simple `saisi_par → users (id)` et en déclencheur nommé `remboursements_credit_tva_saisi_par_autorise`, et le suffixe disparaît. Tout autre suffixe arrête le script.
+  - le script connaît exactement un autre suffixe, « ; clé simple : <raison> ; gardée par `<déclencheur>` », qui déclare une clé simple vers `users (id)` pour un compte de l'autre côté d'un lien entre un cabinet et son client, qu'une clé composée vers `users (societe_id, id)` refuserait, puisqu'il est d'une autre société : la clé se garde dans `SCHEMA` avec son `exception` (raison et déclencheur), et ses contrôles sont ceux de « Contrôles de structure faits par le script » ci-dessous. `remboursements_credit_tva.saisi_par` se déclare ainsi depuis les corrections de `cahier/6` du module 1 (08/12/2026), gardée par `remboursements_credit_tva_compte_de_la_societe_ou_de_son_cabinet`. Tout autre suffixe arrête le script.
 - **Contraintes** : « `nom` : `sql` ». Le SQL passe par `SqlPredicat.compiler` (1.4) au moment de la génération (le script appelle Node) ; un prédicat qu'il refuse arrête le script.
 - **Niveau** : la correspondance est fermée :
   - Racine donne `racine` ;
@@ -177,7 +177,8 @@ Règles de lecture, toutes strictes : une ligne que le script ne sait pas classe
 - chaque clé étrangère part de colonnes de sa table et vise une table générée, sur les colonnes d'une unicité non partielle ou de la clé primaire de cette table ;
 - une table de niveau établissement a `etablissement_id` non nul (RG-BD-03) ;
 - une table de niveau société ou cabinet a `societe_id` non nul (RG-BD-02) ;
-- une clé d'une table d'un établissement vers une autre table d'un établissement contient `etablissement_id` (clé composée, `CLAUDE.md`, point 2) ;
+- une clé d'une table d'un établissement, d'une société, d'un cabinet ou d'un lien vers une table d'un établissement contient `etablissement_id` : clé composée (etablissement_id, …) vers une unicité (etablissement_id, id) (`CLAUDE.md`, point 2) ; seule passe l'ancre, la clé `etablissement_id → etablissements (id)` d'une table d'un établissement qui n'a pas `societe_id` ;
+- une clé d'une de ces tables vers une table d'une société porte la société de la ligne : une paire de ses colonnes va de `societe_id`, `cabinet_id` ou `client_societe_id` à la colonne de la société de la cible (clé composée (societe_id, …) vers une unicité (societe_id, id)). Seule passe la clé simple vers `users (id)` que `cahier/2` déclare par le suffixe « ; clé simple : <raison> ; gardée par `<déclencheur>` » : le déclencheur est un déclencheur nommé de la table, jamais d'une famille, et sa phrase refuse tout compte d'une autre société (14 clés aujourd'hui, chacune pour le compte de l'autre côté d'un lien entre un cabinet et son client, listées par `isolation.test.js`). Une déclaration sur une autre clé, sans raison, sans déclencheur, avec un déclencheur absent ou d'une famille, ou sur une clé qui n'a pas à porter de société, arrête le script, comme une clé simple non déclarée (`isolation.test.js`, mutations de `cahier/2`) ;
 - aucune clé d'une table du cabinet ne vise une table d'un établissement (RG-BD-05).
 
 Compte attendu aujourd'hui : 212 tables lues, 196 hors partie 18 (celles de « Tables connues »), 189 générées (196 moins six tables techniques de la partie 17 et la table supprimée `controles_livre_cabinet`). Le script imprime ce compte. Chaque module qui ajoute ou retire une table dans `cahier/2` donne le nouveau compte attendu, et `verifier.py` le compare.
@@ -211,9 +212,10 @@ Compte attendu aujourd'hui : 212 tables lues, 196 hors partie 18 (celles de « T
 4. `NOT NULL`, sur la ligne que les déclencheurs ont pu compléter (PostgreSQL le vérifie après eux) ;
 5. contrôles ;
 6. unicités ;
-7. clés étrangères (sortantes à l'insertion et à la modification, entrantes à la suppression).
+7. clés étrangères (sortantes à l'insertion et à la modification, entrantes à la suppression) ;
+8. inscription des déclencheurs différés de la table, qui passeront à la fin de la transaction.
 
-Toutes les règles sont immédiates. `cahier/2` ne déclare aucune contrainte différée : une action insère le parent avant ses lignes, exactement comme l'action de PILIQI le fera.
+Toutes les règles sont immédiates, sauf les déclencheurs que `cahier/2` dit « différé à la fin de la transaction (CONSTRAINT TRIGGER … DEFERRABLE INITIALLY DEFERRED) » (`differe: true`, 1.5) : aujourd'hui `users_administrateur_avec_une_portee` et `affectations_portee_de_l_administrateur`, qui laissent l'action donner à un administrateur ses affectations dans la même transaction que sa création ou que son changement de rôle ou de portée. Le moteur inscrit chacun une fois par écriture faite et le fait passer à la fin de la transaction, avant sa validation, dans l'ordre d'inscription, sur l'état final ; son refus annule toute la transaction, même les écritures faites après ; `charger` les fait passer avec les déclencheurs, et pas sans eux (`declencheurs.test.js`, « déclencheur différé : … »). Aucune unicité ni aucune clé n'est différée : une action insère le parent avant ses lignes, exactement comme l'action de PILIQI le fera.
 
 **Sémantique du NULL de PostgreSQL**, à suivre à la lettre (chaque point a son test Node, module 1) :
 - un contrôle passe quand son prédicat vaut vrai **ou inconnu** (NULL) : `x > 0` avec `x` nul passe, `NULL IN (…)` passe ;
@@ -277,7 +279,7 @@ DECLENCHEURS.ajouter('produits_nes_sans_stock', {
 });
 ```
 
-Un déclencheur ne lit que par `tx.lire` et n'écrit jamais : les écritures qui en suivent d'autres (un mouvement de stock après une ligne d'achat) se font dans l'action, et le déclencheur vérifie qu'elles sont cohérentes. Chaque module liste ses déclencheurs nommés par leur nom, pour qu'un relecteur les compare un par un.
+Un déclencheur nommé est différé (`differe: true`, 1.4) seulement quand sa phrase de `cahier/2` le dit ; une famille ne l'est jamais, et un déclencheur différé ne vaut pas pour le vidage (le registre refuse la déclaration). Un déclencheur ne lit que par `tx.lire` et n'écrit jamais : les écritures qui en suivent d'autres (un mouvement de stock après une ligne d'achat) se font dans l'action, et le déclencheur vérifie qu'elles sont cohérentes. Chaque module liste ses déclencheurs nommés par leur nom, pour qu'un relecteur les compare un par un.
 
 ### 1.6 La session et les portées
 
@@ -509,7 +511,7 @@ S'y ajoutent les gestes du prorata de déduction (module 10), que `charges-et-tv
 8. annonce `n` aux autres onglets ; une annonce qui lève va à la console, jamais à la réponse ;
 9. rend la réponse vérifiée à l'étape 6 : `{ ok: true, resultat, rejoue, confirmation }`, ou `{ ok: false, refus: { cle_message, parametres, regle } }`.
 
-Après la validation, aucune étape ne change un succès en refus : tout ce qui peut échouer (confirmation, vérification de la réponse, écriture de la session) se fait avant elle (`tests/base/serveur.test.js`, « Rien après la validation »).
+Après la validation, aucune étape ne change un succès en refus : tout ce qui peut échouer (confirmation, vérification de la réponse, écriture de la session) se fait avant elle. `tests/base/serveur.test.js` le prouve, section « Rien après la validation ne change un succès en refus » : « une confirmation qui porterait un id, ou qui lève : refus.base.structure, et rien n'est écrit (la réponse se vérifie avant la validation) » ; « une clé symbole ne sort jamais, même d'un geste sans jeton : au premier niveau du résultat, plus bas, dans une liste, non énumérable, ou dans la confirmation ; refus.base.structure, rien d'écrit (contrôle du correctif) » ; « la session s'écrit avant la validation : un stockage qui refuse d'écrire annule toute la connexion, et le refus dit vrai » ; « une validation qui échoue après l'écriture de la session remet la session d'avant » ; « sur IndexedDB plein, la connexion est refusée (refus.base.quota), rien n'est écrit et la session d'avant revient » ; « une annonce aux autres onglets qui lève ne change pas la réponse : ok, écrit, la console le dit ».
 
 L'empreinte de la demande est `Empreinte.sha256(Empreinte.json({ geste, donnees }))` : JSON canonique, clés triées, sans le jeton.
 
@@ -754,12 +756,12 @@ La TA (`ETUDE-TYPES-D-ACTIVITE.md`, 7.1) ajoute aussi un établissement à `jmor
 | C3 | Tables en service | une table de `tables-en-service.json` n'existe pas dans `SCHEMA` |
 | C4 | Déclencheurs | un déclencheur d'une table en service n'est ni d'une famille ni dans le registre ; un nom du registre n'est dans aucune table |
 | C5 | Cascades | une clé `en cascade` dans une table en service |
-| C6 | Messages | une clé `refus.*`, `confirmation.*`, `avertissement.*` ou `courriel.*` utilisée sans être définie, ou définie sans être utilisée ; une règle d'une table en service qui n'a ni son message `refus.<table>.<règle>` ni sa ligne de nature « structure » dans `cahier/6` (1.19), ou qui a les deux ; une ligne « métier » sans ce message au catalogue ou dont la colonne Message en donne un autre ; une ligne « structure · précontrôle » dont la clé n'est pas au catalogue, n'est pas écrite par le code ou est `refus.base.structure` ; une ligne « structure · <raison> » dont la raison n'est pas l'une de `RAISONS_DU_MESSAGE_GENERIQUE` de `verifier.py` (désignation, référence lue, valeur du code, préparée par le geste, figée, jamais supprimée, hors du module, référentiel) ou dont le message n'est pas `refus.base.structure` ; une ligne d'une règle qu'aucune table en service n'a ; `cahier/6` absent |
+| C6 | Messages | une clé `refus.*`, `confirmation.*`, `avertissement.*` ou `courriel.*` utilisée sans être définie, ou définie sans être utilisée ; une règle d'une table en service qui n'a ni son message `refus.<table>.<règle>` ni sa ligne de nature « structure » dans `cahier/6` (1.19), ou qui a les deux ; une ligne « métier » sans ce message au catalogue ou dont la colonne Message en donne un autre ; une ligne « structure · précontrôle » dont la clé n'est pas au catalogue, n'est pas écrite par le code ou est `refus.base.structure` ; une ligne « structure · <raison> » dont la raison n'est pas l'une de `RAISONS_DU_MESSAGE_GENERIQUE` de `verifier.py` (désignation, référence lue, valeur du code, préparée par le geste, figée, jamais supprimée, hors du module, référentiel) ou dont le message n'est pas `refus.base.structure` ; une ligne d'une règle qu'aucune table en service n'a ; `cahier/6` absent ; une clé `refus.*` ou `page.*` du catalogue qui n'est pas classée exactement une fois dans `cahier/6` : dans la colonne Message d'une ou de plusieurs règles (un précontrôle peut en donner plusieurs, chacune au catalogue et écrite par le code), ou sur une seule ligne de « Contrôles hors de la base » ou de « Tenues par le type de leur colonne » (1.19), jamais aux deux ; une ligne de ces sections pour une clé absente du catalogue |
 | C7 | Lectures directes | un `app-*.js` qui nomme `moteur`, `SCHEMA.tables`, `tx.`, `__base`, `Demonstration.comptes`, `__piliqi`, `FICTIF`, `Persistance`, `Moteur`, `DECLENCHEURS`, `GESTES.declarer`, `sessionStorage`, `indexedDB`, `Session.brancherStockage`, `globalThis[`, `window[` ou `self[`, ou ce qui contournerait cette liste (1.6 : code évalué, `eval` même pris comme une valeur, `import(`, `Reflect.`, `defaultView`, la fenêtre comme une valeur, `this` compris, `Demonstration` ou `GESTES` hors de leurs membres permis), ou le compteur du serveur ; un `app-*.js` qui ne commence pas par `'use strict'` ; `demonstration.js` qui nomme `moteur`, `SCHEMA.tables`, `tx.` ou `__base` hors de sa liste blanche (`Demonstration.comptes`, `__piliqi.lire`) ; un fichier des gestes (`base/gestes.js`, `base/gestes/*.js`) qui nomme `moteur`, même par `__base.moteur()` |
 | C8 | `S` | `S.<clé>` lu ou écrit pour une clé que le module a migrée (liste dans `verifier.py`, complétée par chaque module) |
 | C9 | Gestes | une fonction des registres `A`, `F`, `I`, `CH` non marquée `affichage` ou `ecrit` (celle qui suit un commentaire comprise) ; un `ecrit` vers un geste absent du catalogue ; un geste à jeton obligatoire sans jeton ; un écouteur d'événement branché ailleurs que par `ecouter(cible, evenement, gestionnaire)`, ou en propriété `on…`, ou dont le gestionnaire n'est pas marqué `affichage`, `ecrit`, `reprendreLaMarque` ou `aiguillage` (un aiguillage ne fait qu'appeler le gestionnaire marqué d'un registre et n'écrit rien dans `S`) ; l'action d'un geste à jeton qui contrôle son auteur (`RefusAutorisation`, droits ou rôle de l'auteur, session des écrans), directement ou par une fonction du fichier, ou un geste dont la définition n'est pas un objet écrit sur place (1.9) |
 | C10 | Lectures permises | nombre d'entrées de la règle différent du nombre de fonctions `/* LP-NN */` ; un numéro absent ou en double |
-| C11 | Correspondance | `cahier/6` absent, ou sans l'une de ses sections « Ce que la maquette ne prouve pas », « Ce que les règles disent que la base refuse » et « Démonstration seule » ; une règle d'une table en service sans ligne dans `cahier/6`, ou une ligne de `cahier/6` sans règle dans `SCHEMA`, pour une table qui n'est pas en service, en double, d'une autre sorte que dans `SCHEMA`, hors de la section de la partie de sa table, ou illisible (1.19) ; une ligne de la section des phrases qui nomme une règle absente de `SCHEMA`. Le sens « phrase « la base refuse » des règles sans sa ligne » attend que la branche porte les règles de l'éditeur à jour : `verifier.py` le dit dans `NOTES` |
+| C11 | Correspondance | `cahier/6` absent, ou sans l'une de ses sections « Ce que la maquette ne prouve pas », « Ce que les règles disent que la base refuse », « Contrôles hors de la base », « Tenues par le type de leur colonne » et « Démonstration seule » ; une règle d'une table en service sans ligne dans `cahier/6`, ou une ligne de `cahier/6` sans règle dans `SCHEMA`, pour une table qui n'est pas en service, en double, d'une autre sorte que dans `SCHEMA`, hors de la section de la partie de sa table, ou illisible (1.19), une ligne des deux sections des clés hors de la base comprise ; une ligne de la section des phrases qui nomme une règle absente de `SCHEMA` ; un test cité (« `fichier.test.js` · « nom » ») absent de `tests/base/` sous ce nom exact, tel que `node --test` l'écrit, lu statiquement : un titre écrit en toutes lettres dans son fichier, un nom recomposé depuis les mêmes données que le test (les cas de `regles.test.js`, les clés qu'éprouve `cles-de-la-societe.test.js`, les noms de `SCENARIOS` de `gestes.test.js`, pour lesquels le gabarit « scénario : ${nom} » ne vaut pas motif), ou un titre composé par un autre gabarit qui écrit au moins une lettre hors de ses `${…}` ; un gabarit que `verifier.py` recompose, absent de son fichier ; la ligne d'une clé qu'éprouve `cles-de-la-societe.test.js` qui ne cite pas son test. Le sens « phrase « la base refuse » des règles sans sa ligne » attend que la branche porte les règles de l'éditeur à jour : `verifier.py` le dit dans `NOTES` |
 | C12 | Refus testés | une règle d'une table en service, de nature « métier », sans cas de refus dans `tests/base/cas/` |
 | C13 | Numéros | un SIREN, un SIRET ou un IBAN de `fictif/` ou de `seed.json` absent de `numeros-fictifs.json`, ou dont la clé est fausse |
 | C14 | Référentiels | lignes de `base/referentiels.js` différentes de la liste « - Lignes : » de la table dans `cahier/2` |
@@ -783,7 +785,8 @@ Aujourd'hui `run-all.sh` imprime les fins de sortie sans jamais échouer : ce d�
 | `moteur.test.js` | types, `NOT NULL`, longueurs ; sémantique du NULL (1.4, un test par point) ; unicités simples, composées, partielles, `md5` ; clés simples et composées, MATCH SIMPLE ; suppression refusée d'une ligne visée ; annulation complète d'une transaction ; ordre des contrôles ; compteurs `identite` qui avancent même annulés ; numéros de document sans trou après une annulation |
 | `declencheurs.test.js` | chaque famille sur une table qui la porte |
 | `regles.test.js` | pour chaque table en service, chaque règle : le cas permis et le cas refusé, avec la clé du message attendu, lus dans `tests/base/cas/<table>.js` |
-| `isolation.test.js` | la matrice d'isolation (ci-dessous) |
+| `isolation.test.js` | la matrice d'isolation (ci-dessous) ; les clés simples déclarées de `SCHEMA`, exactement, celles que le contrôle de nuit des clés simples de `cahier/2` excepte, et chaque mutation de `cahier/2` qui arrête la génération (1.3) |
+| `cles-de-la-societe.test.js` | généré depuis `SCHEMA` et `tables-en-service.json` : chaque clé en service vers une table d'une société ou d'un établissement, pointée sur la ligne d'une autre société (ou d'un autre établissement de la société, puis d'une autre société), est refusée par la base, par cette clé, ou, pour une clé simple déclarée, par son déclencheur ; une clé qu'il ne peut pas éprouver (table visée sans ligne d'ailleurs ni fabrique) le fait échouer, sous son nom |
 | `gestes.test.js` | la matrice des gestes par type de compte (ci-dessous) |
 | `jetons.test.js` | même jeton et même contenu : un seul enregistrement, même résultat ; même jeton et autre contenu : refus ; jeton d'un autre établissement : sans effet sur celui-ci |
 | `lectures-permises.test.js` | chaque LP : ce qu'elle rend pour un compte permis, champ par champ (aucun champ de plus) ; l'introuvable pour chaque compte non permis |
@@ -890,9 +893,11 @@ Quand le module se termine :
 - **Règle** : le nom de la règle en base.
 - **Nature** : unicité, clé, contrôle ou déclencheur, suivi de « métier » (un geste peut l'atteindre ; message `refus.<table>.<règle>`), de « structure · précontrôle » (le geste refuse avant elle, par la clé de la colonne Message) ou de « structure · <raison> » (aucun geste ne l'atteint ; le moteur la vérifie ; message `refus.base.structure`). Un précontrôle est classé « structure » (C6). Les raisons sont celles de `RAISONS_DU_MESSAGE_GENERIQUE` de `verifier.py`, expliquées dans « Lire ce tableau » de `cahier/6`.
 - **Réaction** : le geste refusé, ou le calcul qui l'évite.
-- **Message** : la clé du catalogue, ou `refus.base.structure`.
-- **Test de la maquette** : le fichier et le nom exact du test, tel que `node --test` l'écrit.
+- **Message** : la clé du catalogue, ou `refus.base.structure` ; un précontrôle peut en donner plusieurs, séparées par « ; », chacune au catalogue et écrite par le code.
+- **Test de la maquette** : le fichier et le nom exact du test, tel que `node --test` l'écrit (C11 le vérifie) ; une clé vers une table d'une société ou d'un établissement cite aussi son test de `cles-de-la-societe.test.js`.
 - **Test de PILIQI** : le nom du test de PILIQI qui vérifiera le refus de la vraie base, `tests/Feature/<Domaine>/ReglesDeLaBase/<Modèle>Test` · `test_<règle>`, un test par règle, puis ceux des gestes, ceux du groupe `concurrence` marqués. Le nom suit l'arborescence de `cahier/5`, 2.4 et 2.8. Ce test n'existe pas encore : son nom est une commande du plan de construction.
+
+**Sections « Contrôles hors de la base » et « Tenues par le type de leur colonne ».** Chaque clé `refus.*` et `page.*` du catalogue qu'aucune règle de la base ne tient y a sa ligne, une seule : un contrôle du geste, de la portée, de l'autorisation ou de la connexion, que PILIQI tient par ses actions, ses policies ou son authentification, avec le test de la maquette et celui de PILIQI (« Clé | Ce qui le tient | Test de la maquette | Test de PILIQI ») ; ou une longueur que tient le type d'une colonne (« Clé | Colonne et type | Test de la maquette | Test de PILIQI »). Avec la colonne Message des règles, chaque clé du catalogue est ainsi classée exactement une fois (C6).
 
 **Section « Comportement du serveur de la maquette ».** Une ligne par règle du serveur (1.9) que PILIQI doit tenir de même : demande répétée et jeton, rejeu contrôlé comme une demande neuve (E1), lecture seule (E3), forme de la réponse (E2), aucune sortie d'`id`, session écrite avant la validation (N2), session et autorisation relues dans la transaction, refus de la base ; avec l'endroit où `cahier/5` le place, le test de la maquette et le test de PILIQI.
 
@@ -902,11 +907,12 @@ Quand le module se termine :
 - concurrence entre deux vrais postes (groupe `concurrence`) ;
 - vraie signature de la caisse ;
 - copie du catalogue des messages (`lang/fr.json`) ;
-- `app:verifier-isolation`.
+- `app:verifier-isolation` ;
+- les clés de la société dans le schéma réel : un test de PILIQI lit le schéma de PostgreSQL et refuse toute clé simple entre tables d'une société ou d'un établissement hors des exceptions que `cahier/2` déclare (`tests/Feature/Tenancy/SchemaDesClesTest`), un test par clé l'éprouve comme `cles-de-la-societe.test.js` (`tests/Feature/Tenancy/ClesDeLaSocieteTest`), et la vérification de nuit `app:verifier-isolation` cherche un compte d'une autre société dans chaque clé simple déclarée.
 
 **Section « Ce que les règles disent que la base refuse ».** Une ligne par phrase de `.claude/rules/` et de `CLAUDE.md` qui dit que la base refuse, garantit, tient ou n'accepte que quelque chose (30 à la naissance de `cahier/6` : 9 dans `achats-et-stock.md`, 4 dans `cabinets.md`, 1 dans `caisse-et-clotures.md`, 1 dans `catalogue.md`, 4 dans `charges-et-tva.md`, 3 dans `comptes-et-equipe.md`, 6 dans `societe-et-etablissements.md`, 2 dans `CLAUDE.md`). Chaque ligne donne le fichier, la phrase mot pour mot, les règles de `cahier/2` qui la tiennent (`table.règle`, ou « aucune ») et son état. Une phrase sans règle est une correction à faire dans `cahier/2`, dans le module de son thème.
 
-**Section « Écarts à corriger ».** Chaque refus de la maquette sans règle de la base, chaque réaction sans test du geste, chaque phrase des règles sans règle de la base et chaque classement à préciser, avec sa correction proposée.
+**Section « Écarts à corriger ».** Chaque refus de la maquette sans règle de la base ni ligne hors de la base, chaque réaction sans test du geste, chaque phrase des règles sans règle de la base et chaque classement à préciser, avec sa correction proposée ; une correction reportée à un module suivant y garde sa ligne, sous ce module.
 
 **Section « Démonstration seule ».**
 - `Demonstration.comptes()` : lecture de tous les comptes fictifs pour « Qui regarde », absente de PILIQI.
@@ -1057,6 +1063,15 @@ Avant nettoyage : 36 unicités, 36 clés, 5 contrôles, 32 déclencheurs, dont 1
 - `etablissements_activite_gardee_par_ses_documents` (nouveau)
 - `etablissements_activites_gardees_par_les_autorisations` (nouveau : refuse de décocher « Revente d'articles » ou « Objets d'occasion » tant qu'une autorisation qui en dépend reste cochée)
 
+**Écarts de `cahier/6` corrigés (08/12/2026).** Les refus de la maquette sans règle de la base et les clés simples vers `users` relevés par `cahier/6` deviennent des règles de `cahier/2`, chacune avec ses cas dans `tests/base/cas/`, sa ligne de `cahier/6` et son test de PILIQI :
+- contrôles : `etablissements_nom_non_vide`, `etablissements_code_forme`, `etablissements_siret_forme`, `etablissements_code_postal_forme`, `etablissements_code_commune_forme`, `etablissements_ville_non_vide`, `etablissements_mentions_non_vides`, `users_nom_non_vide` ; `etablissements_delai_paiement_jours_au_moins_0` devient `etablissements_delai_paiement_jours_de_0_a_60` ;
+- déclencheurs nommés (dix de plus, vingt-trois en tout) : `etablissements_siret_du_siren`, `etablissements_delais_relance_forme`, `etablissements_ferme_en_lecture_seule`, `etablissements_cede_ne_se_rouvre_pas`, `etablissements_adresse_du_repertoire`, `users_administrateur_avec_une_portee` (différé, 1.4), `affectations_dans_un_etablissement_ouvert`, `affectations_portee_de_l_administrateur` (différé), `autorisations_societe_parametres_avec_tous`, `journal_audit_auteur_de_la_societe_ou_de_son_cabinet` (garde de la clé simple `journal_audit.auteur_id`) ;
+- clés composées : `periodes_activite` et `actions_traitees` portent `societe_id`, celle de leur établissement, et leurs clés vers `etablissements` et `users` deviennent (societe_id, …) ; `actions_traitees_de_la_societe.user_id` devient (societe_id, user_id) ; chaque nouvelle clé a son contrôle dans `app:verifier-isolation` ;
+- la règle générale des clés (1.3) arrête la génération pour toute clé simple non déclarée entre tables d'une société ou d'un établissement : `cahier/2` corrige aussi celles des tables des modules suivants, en clés composées, ou en clés simples déclarées avec le déclencheur qui les garde (`charges`, `fils_messages`, `journal_audit`, `lettres_mission`, `liens_cabinet`, `messages`, `questions_dossier`, `remboursements_credit_tva`, `signatures_electroniques`, `telechargements_documents`, et `declarations_fiscales`, déjà gardée) ; le module qui met une de ces tables en service code son déclencheur (C4 refuse un déclencheur d'une table en service qui n'est ni d'une famille ni dans le registre) ;
+- `tests/base/cles-de-la-societe.test.js` (1.17) éprouve chaque clé en service vers une table d'une société ou d'un établissement ;
+- les refus sans règle de la base ont leur ligne dans « Contrôles hors de la base » ou « Tenues par le type de leur colonne » (1.19) ; les réactions sans test du geste ont leurs scénarios dans `gestes.test.js` ;
+- reportés au module 2 : `refus.societe.pas_active` (statuts de la société) et `sirets_etablissements_siret_reserve` (« Écarts à corriger » de `cahier/6`).
+
 **Données fictives** (`fictif/m01.js`) :
 - les sociétés des dossiers 0427, 0512, 0388, 0633, 0641, 0655 et 0702, et la société de la boulangère ;
 - la société du cabinet, avec son établissement (TA 5) ;
@@ -1132,7 +1147,7 @@ Avant nettoyage : 36 unicités, 36 clés, 5 contrôles, 32 déclencheurs, dont 1
   - `affichage-zero-appel.js`, `deux-onglets.js`, `persistance.js` ;
   - les nombres qui changent : 17 personnes deviennent le nombre de comptes de 1.15 créés à ce module, avec la raison.
 
-**`cahier/6`.** Le fichier naît, avec ses trois sections (1.19) et une ligne par règle des 19 tables (77 aujourd'hui avant nettoyage, plus celles qu'il ajoute).
+**`cahier/6`.** Le fichier naît, avec ses sections (1.19) et une ligne par règle des 19 tables (77 aujourd'hui avant nettoyage, plus celles qu'il ajoute ; 158 après les corrections du 08/12/2026), et chaque clé `refus.*` et `page.*` du catalogue classée une fois.
 
 **`cahier/3`.**
 - « Le socle » : la maquette garde la même base que PILIQI.
@@ -1930,9 +1945,7 @@ Collectivités (`territoires-et-ventes-hors-de-france.md`) :
 Avant nettoyage : 21 unicités, 25 clés, 29 contrôles, 21 déclencheurs, dont 12 nommés.
 
 **Nettoyage de `cahier/2`.**
-- `remboursements_credit_tva.saisi_par` :
-  - clé simple `saisi_par → users (id)` ;
-  - déclencheur nommé `remboursements_credit_tva_saisi_par_autorise` : un compte de la société, ou un compte du cabinet dont le lien avec la société est actif et accorde « Charges : voir, ajouter, saisir et valider » (1.3).
+- `remboursements_credit_tva.saisi_par` : la clé simple `saisi_par → users (id)` et son déclencheur nommé `remboursements_credit_tva_compte_de_la_societe_ou_de_son_cabinet` sont dans `cahier/2` depuis le module 1 (1.3) ; le module 10 complète sa phrase : un compte de la société, ou un compte du cabinet dont le lien avec la société est actif et accorde « Charges : voir, ajouter, saisir et valider ».
 - `charges` :
   - le niveau et la phrase de S154 ;
   - charges dans toute société et tout établissement, cabinet compris ;
@@ -1945,8 +1958,9 @@ Avant nettoyage : 21 unicités, 25 clés, 29 contrôles, 21 déclencheurs, dont 
 - `credits_de_tva` : la phrase cite AM-9 (crédit comme somme à recevoir).
 - État de la TGCA (Saint-Martin) : la page « TVA » devient « TVA et TGCA » quand la société a un établissement de Saint-Martin ; l'état reprend les lignes 01 à 11 du formulaire 46460 depuis les montants enregistrés, avec son exception d'arrondi à l'euro ; avertissement à 2 000 € au trimestriel. La TVA de la période, la CA3, le report du crédit et les seuils de la CA3 ne comptent jamais un établissement hors des territoires de la TVA. Une taxe locale payée à un fournisseur entre dans le montant de la charge.
 
-**Déclencheurs nommés à écrire (16).**
+**Déclencheurs nommés à écrire (17).**
 - Charges :
+  - `charges_comptes_de_la_societe_ou_de_son_cabinet` (nommé dans `cahier/2` au module 1, garde de la clé simple déclarée `validee_par_compte` et `renvoyee_par`, codé ici)
   - `charges_coherente`
   - `charges_d_une_societe_a_etablissements`
   - `charges_validee_jamais_effacee`
@@ -1962,7 +1976,7 @@ Avant nettoyage : 21 unicités, 25 clés, 29 contrôles, 21 déclencheurs, dont 
 - Crédit de TVA :
   - `credits_de_tva_d_une_societe_au_reel`
   - `remboursements_credit_tva_d_une_societe_au_reel`
-  - `remboursements_credit_tva_saisi_par_autorise` (nouveau)
+  - `remboursements_credit_tva_compte_de_la_societe_ou_de_son_cabinet` (nommé dans `cahier/2` au module 1, garde de la clé simple déclarée `saisi_par`, codé ici)
 - Prorata :
   - `prorata_deduction_fige_une_fois_confirme` (nouveau)
 - Banque :
@@ -2053,7 +2067,7 @@ Avant nettoyage : 21 unicités, 25 clés, 29 contrôles, 21 déclencheurs, dont 
 
 **Phase de `cahier/5`** : 3.5 (L28, téléchargement des documents par période ; L29, tableau de bord de l'établissement) et 3.6 (L36, accueil de la société ; L37 pour l'export comptable, LP-18).
 
-**Tables mises en service (2)** : `preferences_tableau_de_bord`, `telechargements_documents`. Avant nettoyage : 2 unicités, 5 clés, 4 contrôles, 1 déclencheur nommé (`telechargements_documents_par_la_case_du_lien`, codé ici et testé au module 14 avec les comptes du cabinet).
+**Tables mises en service (2)** : `preferences_tableau_de_bord`, `telechargements_documents`. Avant nettoyage : 2 unicités, 5 clés, 4 contrôles, 1 déclencheur nommé (`telechargements_documents_par_la_case_du_lien`, codé ici et testé au module 14 avec les comptes du cabinet). S'y ajoute `telechargements_documents_demandeur_de_la_societe_ou_de_son_cabinet` (nommé dans `cahier/2` au module 1, garde de la clé simple déclarée `demande_par`, codé ici).
 
 **Lectures permises.**
 - LP-18 : export comptable de la société, à l'étape 5.
@@ -2253,7 +2267,7 @@ Avant nettoyage : 18 unicités, 24 clés, 7 contrôles, 15 déclencheurs, dont 9
 
   La section « Écarts sans décision » se retire de `cahier/2`.
 
-**Déclencheurs nommés à écrire (13).**
+**Déclencheurs nommés à écrire (14).**
 - Les 9 de `cahier/2` :
   - `cabinets_de_type_cabinet`
   - `dossiers_cabinet_d_un_cabinet`
@@ -2269,6 +2283,7 @@ Avant nettoyage : 18 unicités, 24 clés, 7 contrôles, 15 déclencheurs, dont 9
   - `equipes_dossier_donne_par_le_proprietaire`
   - `cabinets_responsable_lcbft_membre_actif`
   - `qualites_membres_d_un_membre_du_cabinet`
+- Nommé dans `cahier/2` au module 1 : `liens_cabinet_comptes_des_deux_societes` (nommé dans `cahier/2` au module 1, garde de la clé simple déclarée `demande_par`, `repondu_par` et `termine_par`, codé ici)
 
 **Données fictives.**
 - Le cabinet de `claire`, sa vérification et ses membres (`CP` à `CB` de 1.15) ;
@@ -2445,7 +2460,10 @@ Avant nettoyage : 12 unicités, 53 clés, 9 contrôles, 11 déclencheurs, dont 5
 - `documents_remis` : la remise au fil de l'eau de l'écart 2 (module 13), avec la liste des natures remises (livrables, doubles des bulletins, registres légaux, bénéficiaires effectifs).
 - `fils_messages` et `messages` : qui voit un fil (S163).
 
-**Déclencheurs nommés à écrire (5).**
+**Déclencheurs nommés à écrire (8).**
+- `fils_messages_ouvert_par_le_cabinet_ou_le_client_lie` (nommé dans `cahier/2` au module 1, garde de la clé simple déclarée `ouvert_par`, codé ici)
+- `messages_auteur_du_cabinet_ou_du_client_lie` (nommé dans `cahier/2` au module 1, garde de la clé simple déclarée `auteur_id`, codé ici)
+- `questions_dossier_reponse_du_client_lie` (nommé dans `cahier/2` au module 1, garde de la clé simple déclarée `repondue_par`, codé ici)
 - `suivis_pieces_cabinet_lien_actif_et_case_cochee`
 - `questions_pieces_reponse_d_un_compte_qui_voit_la_piece`
 - `pieces_deposees_jamais_modifiees`
@@ -2509,7 +2527,8 @@ Avant nettoyage : 12 unicités, 53 clés, 9 contrôles, 11 déclencheurs, dont 5
 - `lettres_mission` : signée par le signataire du dossier et, côté client, par le propriétaire avec la double authentification (`suite-T1.md`).
 - `pcg_comptes` : liste « - Lignes : » limitée, dans la maquette, aux comptes qu'elle utilise ; PILIQI charge le plan entier (même règle que la NAF, module 2).
 
-**Déclencheurs nommés à écrire (7).**
+**Déclencheurs nommés à écrire (8).**
+- `lettres_mission_signataire_du_client_lie` (nommé dans `cahier/2` au module 1, garde de la clé simple déclarée `signee_client_par`, codé ici)
 - `exercices_dossier_jamais_rouverts`
 - `comptes_dossier_comptes_supprimes_refuses`
 - `ecritures_numerotation_sans_trou`
@@ -2581,7 +2600,7 @@ Les fonctions comptables de `app-core.js` deviennent des actions ou des lectures
 
 **Nettoyage de `cahier/2`.** `signatures_electroniques` (ÉQUIPE 5.3) : nom, qualité, n° d'inscription et conseil régional du signataire figés, n° d'inscription du cabinet figé, empreinte du PDF.
 
-**Déclencheurs nommés à écrire (2)** : `declarations_fiscales_accord_du_proprietaire`, `valeurs_declaration_d_une_declaration_en_preparation`.
+**Déclencheurs nommés à écrire (3)** : `declarations_fiscales_accord_du_proprietaire` (garde de la clé simple déclarée `accord_par`), `valeurs_declaration_d_une_declaration_en_preparation`, `signatures_electroniques_signataire_du_cabinet_ou_du_client_lie` (nommé dans `cahier/2` au module 1, garde de la clé simple déclarée `signataire_id`, codé ici).
 
 **Lectures permises.**
 - LP-41 : identité légale d'un client lié, pour créer sa fiche client dans l'établissement du cabinet, depuis la lettre de mission.

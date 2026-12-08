@@ -431,7 +431,9 @@
        - responsable → vendeur ou observateur, compte de membre → administrateur, administrateur → compte de membre :
          par le propriétaire seul ; un administrateur qui devient membre l'est dans l'établissement de son identifiant,
          choisi la première fois parmi les établissements ouverts, et définitif ensuite.
-       La nomination d'un responsable a son geste (compte.nommer_responsable). */
+       L'équipe d'un établissement qui n'est pas ouvert ne change plus : aucun de ces changements n'y touche un compte de
+       membre (affectations_dans_un_etablissement_ouvert). La nomination d'un responsable a son geste
+       (compte.nommer_responsable). */
     action(tx, donnees, session, outils) {
       const auteur = outils.moi;
       const cible = compteVise(outils, donnees);
@@ -463,6 +465,7 @@
           exigerProprietaireOuResponsable(tx, auteur, avant.etablissementId);
         }
         const etablissement = tx.un('etablissements', avant.etablissementId);
+        verifierEtablissementOuvert(etablissement, 'refus.comptes.etablissement_ferme');
         const interdites = nouveau === 'observateur' ? [...D.CASES_JAMAIS_AU_VENDEUR, D.CASE_DES_NOTES_DE_FRAIS] : D.CASES_JAMAIS_AU_VENDEUR;
         const retirees = supprimerLesCases(tx, avant.affectation.id, (cle) => interdites.includes(cle));
         tx.modifier('affectations', avant.affectation.id, { role: nouveau, avant_la_nomination: null, updated_at: maintenant });
@@ -482,6 +485,7 @@
       if (cible.role_societe === 'membre') {
         const portee = porteeSaisie(tx, outils, donnees);
         const etablissementId = avant.etablissementId;
+        verifierEtablissementOuvert(tx.un('etablissements', etablissementId), 'refus.comptes.etablissement_ferme');
         supprimerLesCases(tx, avant.affectation.id);
         tx.supprimer('affectations', avant.affectation.id);
         tx.modifier('users', cible.id, { role_societe: 'administrateur', updated_at: maintenant });
@@ -749,7 +753,8 @@
     autorisation: null,
     jeton: null,
     /* Le propriétaire annule en un clic la nomination faite par un administrateur ; l'administrateur annule la sienne
-       faite par erreur. Le compte retrouve son rôle et ses cases d'avant. */
+       faite par erreur. Le compte retrouve son rôle et ses cases d'avant, seulement dans un établissement ouvert : l'équipe
+       d'un établissement fermé ne change plus (affectations_dans_un_etablissement_ouvert). */
     action(tx, donnees, session, outils) {
       const auteur = outils.moi;
       const cible = compteVise(outils, donnees);
@@ -758,11 +763,12 @@
       if (auteur.role_societe !== 'proprietaire' && etat.affectation.nomme_par !== auteur.id) {
         throw new RefusAutorisation({ autorisation: 'proprietaire' });
       }
+      const etablissement = tx.un('etablissements', etat.etablissementId);
+      verifierEtablissementOuvert(etablissement, 'refus.comptes.etablissement_ferme');
       const avant = etat.affectation.avant_la_nomination;
       supprimerLesCases(tx, etat.affectation.id);
       const nommeAvant = avant.nomme_par === null ? null : O.ligneParUuid(tx, 'users', avant.nomme_par);
       tx.modifier('affectations', etat.affectation.id, { role: avant.role, nomme_par: nommeAvant === null ? null : nommeAvant.id, avant_la_nomination: null, updated_at: tx.maintenant() });
-      const etablissement = tx.un('etablissements', etat.etablissementId);
       cocherLesCases(tx, etat.affectation.id, avant.autorisations.filter((cle) => D.casesValables(tx, etablissement).includes(cle)));
       O.auditer(tx, {
         societeId: cible.societe_id, etablissementId: etat.etablissementId, categorie: 'acces', action: 'nomination_annulee', auteur,
@@ -1190,7 +1196,7 @@
     }
     const maintenant = tx.maintenant();
     return tx.inserer('periodes_activite', {
-      etablissement_id: etablissement.id, debut: maintenant, ouverte_par: auteur.id, ouverte_par_nom: auteur.name, created_at: maintenant, updated_at: maintenant,
+      societe_id: etablissement.societe_id, etablissement_id: etablissement.id, debut: maintenant, ouverte_par: auteur.id, ouverte_par_nom: auteur.name, created_at: maintenant, updated_at: maintenant,
     });
   }
 

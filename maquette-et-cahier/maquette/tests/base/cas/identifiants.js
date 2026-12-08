@@ -10,9 +10,12 @@ const ligne = (ctx, surcharges = {}) => ({
 const nouveau = (surcharges = {}) => (tx, ctx) => tx.inserer('identifiants', ligne(ctx, valeur(ctx, surcharges)));
 const modifier = (cle, valeurs) => (tx, ctx) => tx.modifier('identifiants', ctx.ids[cle], valeur(ctx, valeurs));
 
-/** Un administrateur de B, sans identifiant. */
+/** Un administrateur de B, sans identifiant, affecté à tous les établissements de B dans la même transaction. */
 function administrateurDeB(ctx) {
-  ecrire(ctx, (tx) => tx.inserer('users', ctx.compte(ctx.ids.B, 'administrateur', 'Bérénice Admin', { cree_par: ctx.ids.pB })));
+  ecrire(ctx, (tx) => {
+    const compte = tx.inserer('users', ctx.compte(ctx.ids.B, 'administrateur', 'Bérénice Admin', { cree_par: ctx.ids.pB }));
+    tx.inserer('affectations', { societe_id: ctx.ids.B, user_id: compte.id, etablissement_id: null, role: null });
+  });
 }
 const idDeBerenice = (tx) => tx.lire('users', { name: 'Bérénice Admin' })[0].id;
 

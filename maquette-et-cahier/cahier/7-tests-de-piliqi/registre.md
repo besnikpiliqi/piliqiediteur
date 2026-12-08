@@ -23,6 +23,11 @@ Colonnes :
 Une ligne qui nomme un fichier de `cahier/7` encore à écrire (un module pas encore conçu) attend ce fichier : le module
 qui l'écrit cite chacune de ses lignes dans les « Règles protégées » d'au moins une de ses entrées.
 
+Les tests du PILIQI existant ont leur état des lieux dans `tests-existants/` (un fichier par fichier de `tests/` ; méthode
+et totaux dans `tests-existants/0-index.md`) : chaque fichier de module reprend, en plus des lignes de ce registre qui le
+nomment, les tests existants qui lui reviennent, et cite dans `tests-existants/` la clé de l'entrée qui porte chacun ;
+le contrôle C18 de `maquette/outils/verifier.py` le vérifie (`0-lire-ce-cahier.md`, « Le contrôle C18 »).
+
 ## `achats-et-stock.md`
 
 | Niv. | Section | Extrait | Cahier des tests | Lots | Sorte |

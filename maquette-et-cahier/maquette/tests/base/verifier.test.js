@@ -20,7 +20,13 @@
      marqué, et un aiguillage qui écrit dans S ; il accepte les gestionnaires marqués, nommés marqués et de registre ;
    - troisième contrôle : C7 refuse chaque contournement de la sonde t08 (this, (0, eval), import(…)) et le compteur du
      serveur, et exige 'use strict' en tête de chaque app-*.js, dont la concaténation se lit en mode strict (sonde
-     t08b) ; C9 refuse dans l'action d'un geste à jeton tout contrôle de son auteur (E1). */
+     t08b) ; C9 refuse dans l'action d'un geste à jeton tout contrôle de son auteur (E1) ;
+   - C18 rapproche les tests de tests/ (PHPUnit et Pest) de leur état des lieux, cahier/7-tests-de-piliqi/tests-existants/ :
+     la copie elle-même passe ; sur un faux tests/ et son faux état des lieux, dans un dossier temporaire, l'état des lieux
+     juste passe, et un test oublié, une entrée en double, une entrée d'un test inexistant, une entrée sans sort, sans
+     module, avec la clé d'une entrée absente du fichier du module 1 ou une clé au lieu de « à reprendre par le module N »,
+     un titre PHPUnit donné à un test Pest, un fichier sans état des lieux, un état des lieux sans fichier, un titre ou un
+     sort du fichier manquant échouent chacun une fois. */
 'use strict';
 
 const test = require('node:test');
@@ -719,4 +725,143 @@ test('C9 (E1) : l\'action d\'un geste à jeton ne contrôle jamais son auteur, n
     essai.retirer();
   }
   assert.deepEqual(python(`print(json.dumps(verifier.c9_controles_dans_l_action(verifier.chemins(${JSON.stringify(DOSSIER_DE_LA_MAQUETTE)})), ensure_ascii=False))`), [], 'la maquette elle-même passe');
+});
+
+/* Un faux tests/ et son faux état des lieux, pour C18 : une classe de base abstraite, une classe PHPUnit (deux méthodes
+   test… et une méthode #[Test], une méthode d'aide et une classe abstraite qui ne comptent pas), un fichier Pest
+   (test( et it(, un jeu de données), une fixture, et cahier/7 avec le module 1 et les tests généraux. */
+const FAUX_TESTS = {
+  'tests/TestCase.php': '<?php\n\nnamespace Tests;\n\nabstract class TestCase extends \\Illuminate\\Foundation\\Testing\\TestCase\n{\n}\n',
+  'tests/Feature/Socle/ExempleTest.php': [
+    '<?php', '', 'namespace Tests\\Feature\\Socle;', '', 'use PHPUnit\\Framework\\Attributes\\Test;', 'use Tests\\TestCase;', '',
+    'class ExempleTest extends TestCase', '{',
+    '    public function test_un(): void', '    {', '        $this->assertTrue(true);', '    }', '',
+    '    public function test_deux(): void', '    {', "        $this->assertSame('a', 'a');", '    }', '',
+    '    #[Test]', '    public function troisieme(): void', '    {', '        $this->aide();', '    }', '',
+    '    private function aide(): void', '    {', '        $this->assertNull(null);', '    }', '}', '',
+    'abstract class BaseAbstraiteTest extends TestCase', '{', '    public function test_jamais_lance(): void', '    {', '    }', '}', '',
+  ].join('\n'),
+  'tests/Browser/ParcoursTest.php': [
+    '<?php', '', "test('un geste dans la page', function (): void {", "    expect(1)->toBe(1);", '});', '',
+    "it('marche avec des données', function (int $n): void {", '    expect($n)->toBeInt();', '})->with([1, 2]);', '',
+  ].join('\n'),
+  'tests/Fixtures/donnees.json': '{}\n',
+};
+const CLE_DU_MODULE_1 = '`tests/Feature/Socle/ExempleTest` · `test_exemple`';
+const CLE_GENERALE = '`tests/Unit/Qualite/QualiteTest` · `test_seuils`';
+const FAUX_CAHIER_7 = {
+  'module-01-socle.md': `# Module 1\n\n### ${CLE_DU_MODULE_1}\n\n- **Lot** : L01\n`,
+  'tests-generaux.md': `# Tests généraux\n\n### ${CLE_GENERALE}\n\n- **Lot** : L01\n`,
+};
+const ENTREE = (titre, sort, module, cle) => [titre, '', '- **Ligne** : 1', `- **Sort** : ${sort}`, `- **Module** : ${module}`, `- **Clé** : ${cle}`,
+  '- **Assertions** (1) :', '', '~~~~~', '## `test_dans_un_bloc` (ne compte pas : dans un bloc)', '1. $this->assertTrue(true)', '~~~~~', ''].join('\n');
+const FAUX_ETAT_DES_LIEUX = {
+  'TestCase.md': '# `tests/TestCase.php`\n\n- **Sort du fichier** : adapter\n- **Module** : tests généraux\n',
+  'Fixtures/donnees.json.md': '# `tests/Fixtures/donnees.json`\n\n- **Sort du fichier** : garder\n- **Module** : 1\n',
+  'Feature/Socle/ExempleTest.md': ['# `tests/Feature/Socle/ExempleTest.php`', '', '- **Sort du fichier** : adapter', '',
+    ENTREE('## `test_un`', 'garder', '1', CLE_DU_MODULE_1),
+    ENTREE('## `test_deux`', 'adapter', 'tests généraux', CLE_GENERALE),
+    ENTREE('## `troisieme`', 'retirer', '19', '—')].join('\n'),
+  'Browser/ParcoursTest.md': ['# `tests/Browser/ParcoursTest.php`', '', '- **Sort du fichier** : adapter', '',
+    ENTREE('## « un geste dans la page »', 'adapter', '5', 'à reprendre par le module 5'),
+    ENTREE('## « marche avec des données »', 'remplacer', '1', CLE_DU_MODULE_1)].join('\n'),
+};
+
+test('C18 : la copie passe ; sur un faux tests/, un test oublié, en double, inexistant, sans sort, sans module, ou dont la clé n\'existe pas, échoue une fois', () => {
+  const racine = fs.mkdtempSync(path.join(os.tmpdir(), 'piliqi-c18-'));
+  try {
+    Object.entries(FAUX_TESTS).forEach(([nom, texte]) => {
+      fs.mkdirSync(path.dirname(path.join(racine, nom)), { recursive: true });
+      fs.writeFileSync(path.join(racine, nom), texte, 'utf8');
+    });
+    const cahier7 = path.join(racine, 'cahier', '7-tests-de-piliqi');
+    Object.entries(FAUX_CAHIER_7).forEach(([nom, texte]) => {
+      fs.mkdirSync(cahier7, { recursive: true });
+      fs.writeFileSync(path.join(cahier7, nom), texte, 'utf8');
+    });
+    const resultats = python([
+      'import pathlib, shutil',
+      `racine = pathlib.Path(${JSON.stringify(racine)})`,
+      `etat = ${JSON.stringify(FAUX_ETAT_DES_LIEUX)}`,
+      'c = {"tests": racine / "tests", "cahier": racine / "cahier"}',
+      'dossier = racine / "cahier" / "7-tests-de-piliqi" / "tests-existants"',
+      'def essai(changer=lambda e: e):',
+      '    if dossier.exists():',
+      '        shutil.rmtree(dossier)',
+      '    for nom, texte in changer(dict(etat)).items():',
+      '        (dossier / nom).parent.mkdir(parents=True, exist_ok=True)',
+      '        (dossier / nom).write_text(texte, encoding="utf-8")',
+      '    return verifier.c18_tests_existants(c)',
+      'def remplacer(nom, avant, apres, fois=1):',
+      '    def changement(e):',
+      '        assert avant in e[nom], (nom, avant)',
+      '        e[nom] = e[nom].replace(avant, apres, fois)',
+      '        return e',
+      '    return changement',
+      'def sans(nom):',
+      '    def changement(e):',
+      '        del e[nom]',
+      '        return e',
+      '    return changement',
+      'def avec(nom, texte):',
+      '    def changement(e):',
+      '        e[nom] = texte',
+      '        return e',
+      '    return changement',
+      'E = "Feature/Socle/ExempleTest.md"',
+      'P = "Browser/ParcoursTest.md"',
+      'un = etat[E][etat[E].index("## `test_un`"):etat[E].index("## `test_deux`")]',
+      'tests, problemes = verifier.tests_existants(racine / "tests")',
+      'print(json.dumps({',
+      '  "tests": sorted([r, n, s] for r, n, _, s in tests), "problemes": problemes,',
+      '  "juste": essai(),',
+      '  "oublie": essai(remplacer(E, un, "")),',
+      '  "en_double": essai(remplacer(E, un, un + un)),',
+      '  "inexistant": essai(remplacer(E, un, un + un.replace("test_un", "test_inconnu"))),',
+      '  "sans_sort": essai(remplacer(E, "- **Sort** : garder\\n", "")),',
+      '  "sort_inconnu": essai(remplacer(E, "- **Sort** : garder", "- **Sort** : conserver")),',
+      '  "sans_module": essai(remplacer(E, "- **Module** : tests généraux\\n", "")),',
+      '  "cle_absente": essai(remplacer(E, "- **Clé** : " + ' + JSON.stringify(CLE_DU_MODULE_1) + ', "- **Clé** : `tests/Feature/Socle/ExempleTest` · `test_inconnu`")),',
+      '  "cle_d_un_autre_fichier": essai(remplacer(E, "- **Clé** : " + ' + JSON.stringify(CLE_GENERALE) + ', "- **Clé** : " + ' + JSON.stringify(CLE_DU_MODULE_1) + ')),',
+      '  "cle_d_un_module_non_ecrit": essai(remplacer(P, "à reprendre par le module 5", "`tests/Feature/Achats/AchatTest` · `test_achat`")),',
+      '  "mauvais_numero": essai(remplacer(P, "à reprendre par le module 5", "à reprendre par le module 6")),',
+      '  "titre_phpunit_d_un_pest": essai(remplacer(P, "## « un geste dans la page »", "## `un geste dans la page`")),',
+      '  "fichier_sans_etat": essai(sans(P)),',
+      '  "etat_sans_fichier": essai(avec("Feature/Socle/AutreTest.md", "# `tests/Feature/Socle/AutreTest.php`\\n\\n- **Sort du fichier** : garder\\n")),',
+      '  "mauvais_titre": essai(remplacer("TestCase.md", "# `tests/TestCase.php`", "# `tests/Base.php`")),',
+      '  "sans_sort_du_fichier": essai(remplacer("TestCase.md", "- **Sort du fichier** : adapter\\n", "")),',
+      '}, ensure_ascii=False))',
+    ].join('\n'));
+    assert.deepEqual(resultats.problemes, []);
+    assert.deepEqual(resultats.tests, [
+      ['tests/Browser/ParcoursTest.php', 'marche avec des données', 'pest'],
+      ['tests/Browser/ParcoursTest.php', 'un geste dans la page', 'pest'],
+      ['tests/Feature/Socle/ExempleTest.php', 'test_deux', 'phpunit'],
+      ['tests/Feature/Socle/ExempleTest.php', 'test_un', 'phpunit'],
+      ['tests/Feature/Socle/ExempleTest.php', 'troisieme', 'phpunit'],
+    ], 'les tests de PHPUnit et de Pest, sans l\'aide ni la classe abstraite');
+    assert.deepEqual(resultats.juste, []);
+    const uneFois = (nom, motif) => {
+      assert.equal(resultats[nom].length, 1, `${nom} : ${JSON.stringify(resultats[nom])}`);
+      assert.match(resultats[nom][0], motif, nom);
+    };
+    uneFois('oublie', /^C18 : le test test_un \(tests\/Feature\/Socle\/ExempleTest\.php, ligne 10\) n'a pas d'entrée dans tests-existants\/Feature\/Socle\/ExempleTest\.md$/u);
+    uneFois('en_double', /^C18 : tests-existants\/Feature\/Socle\/ExempleTest\.md, ligne \d+ : test_un a deux entrées \(lignes \d+ et \d+\)/u);
+    uneFois('inexistant', /^C18 : tests-existants\/Feature\/Socle\/ExempleTest\.md, ligne \d+ : l'entrée test_inconnu ne désigne aucun test de tests\/Feature\/Socle\/ExempleTest\.php/u);
+    uneFois('sans_sort', /: test_un n'a pas de sort parmi garder, adapter, remplacer, retirer$/u);
+    uneFois('sort_inconnu', /: test_un n'a pas de sort parmi garder, adapter, remplacer, retirer$/u);
+    uneFois('sans_module', /: test_deux n'a pas de module \(1 à 19, ou « tests généraux »\)$/u);
+    uneFois('cle_absente', /: test_un \(garder\) cite la clé « `tests\/Feature\/Socle\/ExempleTest` · `test_inconnu` », qui n'est pas une entrée de module-01-socle\.md/u);
+    uneFois('cle_d_un_autre_fichier', /: test_deux \(adapter\) cite la clé « `tests\/Feature\/Socle\/ExempleTest` · `test_exemple` », qui n'est pas une entrée de tests-generaux\.md/u);
+    uneFois('cle_d_un_module_non_ecrit', /: un geste dans la page est du module 5, dont le fichier de cahier\/7 n'est pas écrit ; sa clé s'écrit « à reprendre par le module 5 »$/u);
+    uneFois('mauvais_numero', /: un geste dans la page est du module 5, dont le fichier de cahier\/7 n'est pas écrit ; sa clé s'écrit « à reprendre par le module 5 »$/u);
+    uneFois('titre_phpunit_d_un_pest', /: un geste dans la page s'écrit « ## `nom` » pour une méthode PHPUnit, « ## « description » » pour un test Pest$/u);
+    uneFois('fichier_sans_etat', /^C18 : tests\/Browser\/ParcoursTest\.php n'a pas son état des lieux tests-existants\/Browser\/ParcoursTest\.md$/u);
+    uneFois('etat_sans_fichier', /^C18 : tests-existants\/Feature\/Socle\/AutreTest\.md ne désigne aucun fichier de tests\/ ; le retirer, ou corriger son chemin$/u);
+    uneFois('mauvais_titre', /^C18 : tests-existants\/TestCase\.md ne s'ouvre pas sur le titre « # `tests\/TestCase\.php` »$/u);
+    uneFois('sans_sort_du_fichier', /^C18 : tests-existants\/TestCase\.md n'a pas de « Sort du fichier » parmi garder, adapter, remplacer, retirer$/u);
+  } finally {
+    fs.rmSync(racine, { recursive: true, force: true });
+  }
+  assert.deepEqual(python(`print(json.dumps(verifier.c18_tests_existants(verifier.chemins(${JSON.stringify(DOSSIER_DE_LA_MAQUETTE)})), ensure_ascii=False))`), [], 'la copie elle-même passe');
 });

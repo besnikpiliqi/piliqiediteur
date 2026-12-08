@@ -820,7 +820,7 @@ async function pageAvecUnGesteDEtablissement(session) {
       jeton: 'etablissement',
       cible: () => null,
       action(tx, donnees, ici) {
-        tx.modifier('etablissements', ici.etablissement_id, { ville: donnees.ville });
+        tx.modifier('etablissements', ici.etablissement_id, { nom: donnees.ville });
         return { type: 'etablissements', id: ici.etablissement_id };
       },
       rejouer: (trace) => ({ type: 'etablissements', id: trace.resultat_id }),

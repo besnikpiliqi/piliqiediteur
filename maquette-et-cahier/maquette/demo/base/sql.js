@@ -8,7 +8,9 @@
    - AND, OR, NOT, en logique à trois valeurs ;
    - IS NULL, IS NOT NULL, IS DISTINCT FROM, IS NOT DISTINCT FROM ;
    - IN (…), NOT IN (…), sur une liste de littéraux ; BETWEEN … AND … ;
-   - ~ (expression régulière, recherche comme dans PostgreSQL, écrite telle quelle, ancres comprises) ;
+   - ~ (expression régulière, recherche comme dans PostgreSQL, écrite telle quelle, ancres comprises), faite de lettres,
+     de chiffres, de ^ $ [ ] ( ) | { } , ? * + - et de la seule classe \S hors des crochets (un caractère qui n'est pas un
+     espace : un texte fait seulement d'espaces ne la trouve pas) ;
    - + et - sur des entiers ;
    - les fonctions num_nonnulls(…), jsonb_typeof(…) et substr(texte, début, longueur).
    Tout autre mot, opérateur ou fonction fait échouer SqlPredicat.compiler, donc la génération du schéma.
@@ -46,7 +48,35 @@ const SqlPredicat = (() => {
   };
   const RANG_DES_LARGEURS = { smallint: 0, integer: 1, bigint: 2 };
   const CARACTERES_DES_EXPRESSIONS = /^[A-Za-z0-9^$[\]()|{},?*+-]*$/;
+  /**
+   * La seule séquence d'échappement permise dans une expression régulière : \S, un caractère qui n'est pas un espace,
+   * hors des crochets (PostgreSQL refuse \S dans une classe entre crochets).
+   */
+  const ECHAPPEMENT_PERMIS = 'S';
   const EXPRESSIONS = new WeakMap();
+
+  /**
+   * L'expression régulière sans ses \S ; une autre séquence d'échappement, ou \S entre crochets, laisse sa barre
+   * oblique inverse, que CARACTERES_DES_EXPRESSIONS refuse ensuite.
+   */
+  function sansEchappements(expression) {
+    let reste = '';
+    let dansLesCrochets = false;
+    for (let i = 0; i < expression.length; i += 1) {
+      const c = expression[i];
+      if (c === '\\' && expression[i + 1] === ECHAPPEMENT_PERMIS && !dansLesCrochets) {
+        i += 1;
+        continue;
+      }
+      if (c === '[') {
+        dansLesCrochets = true;
+      } else if (c === ']') {
+        dansLesCrochets = false;
+      }
+      reste += c;
+    }
+    return reste;
+  }
 
   /* ---------- Découpage en jetons ---------- */
 
@@ -424,8 +454,8 @@ const SqlPredicat = (() => {
       if (motif.sorte !== 'litteral' || motif.type !== 'inconnu') {
         throw new ErreurDePredicat(`« ~ » attend une expression régulière écrite entre apostrophes, à la position ${position}`);
       }
-      if (!CARACTERES_DES_EXPRESSIONS.test(motif.valeur)) {
-        throw new ErreurDePredicat(`l'expression régulière « ${motif.valeur} » sort des caractères permis (lettres, chiffres, ^ $ [ ] ( ) | { } , ? * + -)`);
+      if (!CARACTERES_DES_EXPRESSIONS.test(sansEchappements(motif.valeur))) {
+        throw new ErreurDePredicat(`l'expression régulière « ${motif.valeur} » sort des caractères permis (lettres, chiffres, ^ $ [ ] ( ) | { } , ? * + - et \\S hors des crochets)`);
       }
       let expression;
       try {

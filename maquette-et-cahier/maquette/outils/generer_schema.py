@@ -72,8 +72,11 @@ BORNES_ENTIERS = {
 }
 
 SUFFIXE_CASCADE = ' ; en cascade'
-SUFFIXE_COMPTE_DU_CABINET = ' ; ou un compte du cabinet lié, vérifié par « Comptes cités »'
-TABLE_DU_SUFFIXE_COMPTE_DU_CABINET = 'remboursements_credit_tva'
+MARQUE_DE_L_EXCEPTION = ' ; clé simple : '
+NIVEAUX_D_UNE_SOCIETE = ('etablissement', 'societe', 'cabinet', 'lien', 'lien_etablissement')
+NIVEAUX_DES_TABLES_D_UNE_SOCIETE = ('societe', 'cabinet', 'lien', 'lien_etablissement')
+COLONNES_DE_LA_SOCIETE = ('societe_id', 'cabinet_id', 'client_societe_id')
+TABLE_DES_COMPTES = 'users'
 
 COMPILATEUR_DES_PREDICATS = pathlib.Path(__file__).resolve().parent / 'compiler_predicats.js'
 DELAI_DE_NODE = 120
@@ -242,7 +245,6 @@ class _Table:
         self.cle_primaire_listee = None
         self.unicites = []
         self.cles = []
-        self.notes = []
         self.controles = []
         self.predicats = []
         self.declencheurs = []
@@ -364,15 +366,17 @@ def _lire_unicite(table, numero, texte):
 
 def _lire_cle(table, numero, texte):
     suppression = None
-    note = None
-    if texte.endswith(SUFFIXE_CASCADE):
+    exception = None
+    if MARQUE_DE_L_EXCEPTION in texte:
+        texte, declaration = texte.split(MARQUE_DE_L_EXCEPTION, 1)
+        d = re.fullmatch(r'([^;`]*[^;` ]) ; gardée par `(' + NOM + r')`', declaration)
+        if not d:
+            raise ErreurDeLecture(numero, 'une clé simple déclarée donne sa raison et le déclencheur qui refuse tout compte '
+                                          'd\'une autre société : « ; clé simple : raison ; gardée par `déclencheur` »')
+        exception = {'raison': d.group(1), 'declencheur': d.group(2)}
+    elif texte.endswith(SUFFIXE_CASCADE):
         texte = texte[:-len(SUFFIXE_CASCADE)]
         suppression = 'cascade'
-    elif texte.endswith(SUFFIXE_COMPTE_DU_CABINET):
-        if table.nom != TABLE_DU_SUFFIXE_COMPTE_DU_CABINET:
-            raise ErreurDeLecture(numero, 'le suffixe « ou un compte du cabinet lié » n\'est connu que dans remboursements_credit_tva')
-        texte = texte[:-len(SUFFIXE_COMPTE_DU_CABINET)]
-        note = SUFFIXE_COMPTE_DU_CABINET[len(' ; '):]
     m = re.fullmatch(r'(?:(' + NOM + r')|\(([a-z0-9_, ]+)\)) → (' + NOM + r') \(([a-z0-9_, ]+)\)', texte)
     if not m:
         raise ErreurDeLecture(numero, f'clé étrangère illisible « {texte} »')
@@ -385,11 +389,11 @@ def _lire_cle(table, numero, texte):
     cle = {'nom': f'{table.nom}_{"_".join(sources)}_foreign', 'colonnes': sources, 'table': m.group(3), 'vers': vers}
     if suppression:
         cle['suppression'] = suppression
-    if note is not None:
-        cle['raison'] = note
-        table.notes.append(cle)
-    else:
-        table.cles.append(cle)
+    if exception is not None:
+        if len(sources) != 1 or m.group(3) != TABLE_DES_COMPTES:
+            raise ErreurDeLecture(numero, f'{cle["nom"]} : seule une clé simple vers {TABLE_DES_COMPTES} se déclare « clé simple »')
+        cle['exception'] = exception
+    table.cles.append(cle)
 
 
 def _lire_controle(table, numero, texte):
@@ -502,7 +506,7 @@ def _lire_table(table, lignes):
             if ligne != '':
                 raise ErreurDeLecture(numero, f'ligne inattendue après « Colonnes : aucune » : « {ligne} »')
             continue
-        # étape « listes » : les quatre listes dans leur ordre, puis les phrases, les lignes et les notes.
+        # étape « listes » : les quatre listes dans leur ordre, puis les phrases, les lignes et les notes de la table.
         if ligne == '':
             continue
         if ligne.startswith('  - '):
@@ -728,7 +732,7 @@ def _verifier_structure(tables):
             colonne = table.colonnes.get('societe_id')
             if colonne is None or colonne['nul']:
                 raise ErreurDeLecture(table.numero, f'{table.nom}, table d\'une société, a societe_id non nul (RG-BD-02)')
-        for cle in table.cles + table.notes:
+        for cle in table.cles:
             cible = par_nom.get(cle['table'])
             if cible is None:
                 raise ErreurDeLecture(table.numero, f'{cle["nom"]} vise une table qui n\'est pas générée : {cle["table"]}')
@@ -745,10 +749,70 @@ def _verifier_structure(tables):
             for source, nom in zip(cle['colonnes'], cle['vers']):
                 if _type_de_base(table.colonnes[source]) != _type_de_base(cible.colonnes[nom]):
                     raise ErreurDeLecture(table.numero, f'{cle["nom"]} : {source} et {cible.nom}.{nom} ne sont pas du même type')
-            if table.niveau == 'etablissement' and cible.niveau == 'etablissement' and 'etablissement_id' not in cle['colonnes']:
-                raise ErreurDeLecture(table.numero, f'{cle["nom"]} vise une table d\'un établissement sans etablissement_id (clé composée)')
             if table.niveau == 'cabinet' and cible.niveau == 'etablissement':
                 raise ErreurDeLecture(table.numero, f'{cle["nom"]} : une table du cabinet ne vise jamais une table d\'un établissement (RG-BD-05)')
+            _verifier_la_portee_de_la_cle(table, cle, cible)
+
+
+def _colonne_de_la_societe(table, colonne):
+    """Vrai quand `colonne` de `table` porte une société : societe_id, ou une colonne dont la clé simple vise societes (id)."""
+    return colonne == 'societe_id' or any(c['colonnes'] == [colonne] and c['table'] == 'societes' and c['vers'] == ['id'] for c in table.cles)
+
+
+def est_ancre(table, cle):
+    """La clé d'une table d'un établissement sans societe_id vers son établissement : etablissement_id → etablissements (id)."""
+    return (table.niveau == 'etablissement' and 'societe_id' not in table.colonnes and cle['colonnes'] == ['etablissement_id']
+            and cle['table'] == 'etablissements' and cle['vers'] == ['id'])
+
+
+def portee_de_la_cle(table, cle, cible):
+    """Ce que la clé d'une ligne de `table` vers `cible` doit porter de la ligne (CLAUDE.md, point 2) : 'societe' vers une
+    table d'une société, 'etablissement' vers une table d'un établissement, None pour une table qui n'est pas d'une
+    société (référentiel, table dérivée), la clé de la société de la ligne (vers societes) et l'ancre (est_ancre).
+    cles-de-la-societe.test.js éprouve contre la base chaque clé en service qui a une portée, et C11 exige sa ligne dans
+    cahier/6."""
+    if table.niveau not in NIVEAUX_D_UNE_SOCIETE or cle['table'] == 'societes' or est_ancre(table, cle):
+        return None
+    if cible.niveau in NIVEAUX_DES_TABLES_D_UNE_SOCIETE:
+        return 'societe'
+    if cible.niveau == 'etablissement':
+        return 'etablissement'
+    return None
+
+
+def lie_a_sa_societe(table, cle, cible):
+    """Vrai quand une paire de colonnes de la clé va d'une colonne de la société de la ligne (societe_id, cabinet_id,
+    client_societe_id) à la colonne de la société de la cible (societe_id, ou une colonne dont la clé vise societes)."""
+    return any(source in COLONNES_DE_LA_SOCIETE and _colonne_de_la_societe(cible, vers) for source, vers in zip(cle['colonnes'], cle['vers']))
+
+
+def lie_a_son_etablissement(cle):
+    """Vrai quand une paire de colonnes de la clé va de etablissement_id de la ligne à etablissement_id de la cible."""
+    return ('etablissement_id', 'etablissement_id') in zip(cle['colonnes'], cle['vers'])
+
+
+def _verifier_la_portee_de_la_cle(table, cle, cible):
+    """CLAUDE.md, point 2 : toute clé d'une table d'un établissement, d'une société, d'un cabinet ou d'un lien vers une
+    table d'une société porte la société de la ligne (clé composée vers une unicité (societe_id, id)), et vers une table
+    d'un établissement son établissement (clé composée (etablissement_id, …) vers une unicité (etablissement_id, id)) ;
+    seules passent la clé d'une table d'un établissement vers son établissement (est_ancre) et la clé simple vers users
+    que cahier/2 déclare, avec sa raison et le déclencheur nommé de la table qui refuse tout compte d'une autre société
+    (sa phrase est exigée comme celle de tout déclencheur nommé)."""
+    portee = portee_de_la_cle(table, cle, cible)
+    if portee == 'etablissement' and not lie_a_son_etablissement(cle):
+        raise ErreurDeLecture(table.numero, f'{cle["nom"]} vise une table d\'un établissement sans etablissement_id (clé composée)')
+    exception = cle.get('exception')
+    if exception is not None:
+        if portee != 'societe':
+            raise ErreurDeLecture(table.numero, f'{cle["nom"]} : « clé simple » déclarée sans objet, la clé n\'a pas à porter de société')
+        if exception['declencheur'] not in table.declencheurs or famille_du_declencheur(table.nom, exception['declencheur']) is not None:
+            raise ErreurDeLecture(table.numero, f'{cle["nom"]} est gardée par « {exception["declencheur"]} », qui n\'est pas un déclencheur '
+                                                f'nommé de {table.nom}')
+        return
+    if portee == 'societe' and not lie_a_sa_societe(table, cle, cible):
+        raise ErreurDeLecture(table.numero, f'{cle["nom"]} vise {cible.nom}, une table d\'une société, sans la société de la ligne : '
+                                            'clé composée (societe_id, …) vers une unicité (societe_id, id), ou « ; clé simple : raison ; '
+                                            'gardée par `déclencheur` » (CLAUDE.md, point 2)')
 
 
 def lignes_du_referentiel(texte, nom_de_table):
@@ -814,8 +878,6 @@ def generer(texte):
         sortie.append(_liste_js('cles', table.cles, '      '))
         sortie.append(_liste_js('controles', table.controles, '      '))
         sortie.append(_liste_js('declencheurs', table.declencheurs, '      '))
-        if table.notes:
-            sortie.append(_liste_js('notes', table.notes, '      '))
         sortie.append('    },')
     sortie.append('  },')
     sortie.append('  nomsPolymorphes: {')

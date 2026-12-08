@@ -10,7 +10,7 @@ Compte vérifié : les migrations de `database/migrations` créent 93 tables (86
 
 Base de la maquette (contrôle C1) : ce fichier est la seule déclaration des tables de la maquette. `maquette/outils/generer_schema.py` lit chaque table des parties 1 à 17 et écrit `maquette/demo/base/schema.js` ; la construction de la maquette s'arrête dès que ce schéma n'est plus, octet pour octet, celui que donne ce fichier. Le script lit 212 tables, 196 hors de la partie 18 (celles de « Tables connues ») et en génère 189 : il écarte les six tables techniques de la partie 17 autres que `password_reset_tokens`, et `controles_livre_cabinet`, supprimée avant d'avoir existé, sans colonnes. Il s'arrête sur toute ligne d'une table qu'il ne sait pas lire, avec son numéro.
 
-Notation : « (etablissement\_id, facture\_id) → factures (etablissement\_id, id) » est une clé étrangère composée vers l'unicité (etablissement\_id, id) de la table factures. « a → t (id) » est une clé simple.
+Notation : « (etablissement\_id, facture\_id) → factures (etablissement\_id, id) » est une clé étrangère composée vers l'unicité (etablissement\_id, id) de la table factures. « a → t (id) » est une clé simple. Toute clé d'une table d'un établissement, d'une société, d'un lien ou du cabinet vers une table d'une société porte la société de la ligne : (societe\_id, …), ou le pont du cabinet (cabinet\_id, client\_societe\_id), vers une unicité (societe\_id, id) ; seules en sont exemptées la clé etablissement\_id → etablissements (id) d'une table d'un établissement sans societe\_id, et la clé simple vers users déclarée « ; clé simple : raison ; gardée par \`déclencheur\` », dont le déclencheur nommé de la table refuse tout compte d'une autre société hors de la raison. Le générateur du schéma de la maquette refuse toute autre clé.
 
 ## Les niveaux
 
@@ -471,7 +471,14 @@ La société est la racine, de type entreprise ou cabinet ; ses établissements 
   - societe_id → societes (id)
 - Contraintes :
   - `etablissements_prix_du_devis_de_depannage` : `prix_du_devis_de_depannage IS NULL OR prix_du_devis_de_depannage > 0`
-  - `etablissements_delai_paiement_jours_au_moins_0` : `delai_paiement_jours >= 0`
+  - `etablissements_delai_paiement_jours_de_0_a_60` : `delai_paiement_jours BETWEEN 0 AND 60`
+  - `etablissements_nom_non_vide` : `nom ~ '\S'`
+  - `etablissements_code_forme` : `code ~ '^[A-Z0-9]{2,10}$'`
+  - `etablissements_siret_forme` : `siret ~ '^[0-9]{14}$'`
+  - `etablissements_code_postal_forme` : `code_postal IS NULL OR code_postal ~ '^[0-9]{5}$'`
+  - `etablissements_code_commune_forme` : `code_commune IS NULL OR code_commune ~ '^([0-9]{5}|2[AB][0-9]{3})$'`
+  - `etablissements_ville_non_vide` : `ville IS NULL OR ville ~ '\S'`
+  - `etablissements_mentions_non_vides` : `mention_penalites_retard ~ '\S' AND mention_indemnite_recouvrement ~ '\S' AND mention_escompte ~ '\S'`
   - `etablissements_territoire_connu` : `territoire IN ('metropole', 'corse', 'guadeloupe', 'martinique', 'reunion', 'guyane', 'mayotte', 'saint_martin', 'saint_barthelemy', 'saint_pierre_et_miquelon')`
   - `etablissements_code_activite_et_nomenclature` : `num_nonnulls(code_activite, nomenclature_activite) <> 1 AND (nomenclature_activite IS NULL OR nomenclature_activite IN ('naf_rev2', 'naf_2025'))`
   - `etablissements_occasion_avec_articles` : `NOT objets_occasion OR revente_articles`
@@ -485,10 +492,22 @@ La société est la racine, de type entreprise ou cabinet ; ses établissements 
   - `etablissements_territoire_figee`
   - `etablissements_activite_gardee_par_ses_documents`
   - `etablissements_activites_gardees_par_les_autorisations`
+  - `etablissements_siret_du_siren`
+  - `etablissements_delais_relance_forme`
+  - `etablissements_ferme_en_lecture_seule`
+  - `etablissements_cede_ne_se_rouvre_pas`
+  - `etablissements_adresse_du_repertoire`
 - Ce que font ses déclencheurs :
   - `etablissements_territoire_figee` : une fois posé, le territoire se remplace par un autre, jamais par vide, tant que l'établissement n'a aucune ligne de sequences_documents d'un autre type que produit (aucun document numéroté : procédure de l'éditeur), puis ne change plus.
   - `etablissements_activite_gardee_par_ses_documents` : refuse de décocher une activité dont dépend un document de l'établissement ; il ne lit encore aucune table, chaque module lui ajoutant celles qu'il met en service (« Revente d'articles » au module 5, « Restauration » au module 6, « Hébergement », « Chantiers » et « Location » au module 8, « Objets d'occasion » au module 12).
   - `etablissements_activites_gardees_par_les_autorisations` : refuse de décocher « Revente d'articles » tant qu'une affectation à cet établissement porte une autorisation de la famille articles, ou qu'une affectation à tous les établissements en porte une sans qu'un autre établissement de la société coche « Revente d'articles », et refuse de même de décocher « Objets d'occasion » tant que livre_police.inscrire est ainsi cochée.
+  - `etablissements_siret_du_siren` : refuse, à l'insertion comme à la modification, un SIRET qui ne commence pas par le SIREN de la société de l'établissement ; une société absente est refusée par la clé societe_id.
+  - `etablissements_delais_relance_forme` : refuse des délais de relance (delais_relance) qui ne sont pas une liste de 1 à 5 nombres entiers de jours, chacun de 1 à 365 et plus grand que le précédent.
+  - `etablissements_ferme_en_lecture_seule` : refuse toute modification d'un établissement fermé (statut ferme avant l'écriture), hors sa réouverture, qui ne change que statut (vers actif), motif_fermeture et updated_at ; resté fermé, il ne change que pour passer motif_fermeture à cession, poser siret_libere_le, décocher « Je vends moi-même ici » (proprietaire_vend, de vrai à faux) et écrire updated_at.
+  - `etablissements_cede_ne_se_rouvre_pas` : refuse qu'un établissement fermé pour une cession (motif_fermeture cession avant l'écriture) change de statut ou de motif : il ne se rouvre jamais.
+  - `etablissements_adresse_du_repertoire` : refuse tout changement de l'adresse, du complément, du code postal, de la commune (code_commune) et de la ville, sauf pour un établissement en diffusion partielle (diffusion_partielle avant l'écriture) et dans l'écriture qui change son SIRET (déménagement, contrôlé au répertoire Sirene).
+- Les formes du nom, du code, du SIRET, du code postal, de la commune, de la ville et des mentions sont celles que les gestes contrôlent avant d'écrire (le code en majuscules, la commune de cinq chiffres ou 2A, 2B suivi de trois chiffres) : la base les tient aussi, un texte fait seulement d'espaces étant vide. La ville reste facultative en base, pour les établissements que charge la procédure de l'éditeur ; le geste de création l'exige. La longueur de l'adresse et du complément est celle de leur type varchar(255).
+- Le délai de paiement est de 0 à 60 jours après la date d'émission de la facture (plafond de l'article L441-10 du code de commerce), 30 jours par défaut.
 - Le territoire fixe le calendrier, la taxe et les taux de l'établissement, la Corse à part de la métropole pour ses taux ; un déménagement qui change de territoire passe par un nouvel établissement.
 - L'adresse, le complément, le code postal, la commune et la ville sont ceux du répertoire Sirene, montrés en lecture seule à la création comme sur la fiche (décision du 8 décembre 2026) : aucun geste ne les change, hors un établissement en diffusion partielle (diffusion_partielle), dont l'adresse se tape et se modifie, sa commune restant dans son territoire. À la création, la commune et le code postal sont du même territoire, et la commune se garde (code_commune). Un déménagement passe par un changement de SIRET, contrôlé au répertoire.
 - Le code se choisit et se change seulement par le propriétaire ou un administrateur autorisé ayant accès à tous les établissements : l'unicité (societe_id, code) ne se révèle jamais à qui ne les voit pas tous.
@@ -548,14 +567,17 @@ La société est la racine, de type entreprise ou cabinet ; ses établissements 
   - (societe_id, statut_change_par) → users (societe_id, id)
 - Contraintes :
   - `users_statut_connu` : `statut IN ('actif', 'suspendu', 'retire')`
+  - `users_nom_non_vide` : `name ~ '\S'`
 - Déclencheurs :
   - `users_expert_comptable_de_sa_declaration`
   - `users_role_coherent_avec_les_droits`
   - `users_sessions_fermees_sans_retour`
+  - `users_administrateur_avec_une_portee`
 - Ce que font ses déclencheurs :
   - `users_expert_comptable_de_sa_declaration` : refuse un compte expert_comptable non retiré dont la déclaration (comptes_expert_comptable, puis liens_cabinet) n'est plus en attente, ou qui n'a pas d'adresse, et tout compte qui prend ou quitte le rôle expert_comptable ; un compte encore sans ligne de comptes_expert_comptable passe, cette ligne s'écrivant dans la même transaction (module 14).
   - `users_role_coherent_avec_les_droits` : refuse un rôle hors de la liste ; un compte qui devient proprietaire ou expert_comptable avec une affectation ou une autorisation de société ; un membre_cabinet hors d'une société de type cabinet, et un administrateur, un membre ou un expert_comptable dans une société de type cabinet ; un membre_cabinet qui a une autorisation de société, ou une affectation avec un rôle ou à tous les établissements ; un compte qui devient administrateur avec une affectation avec un rôle, ou membre avec une affectation sans rôle ou une autorisation de société ; un propriétaire dont l'adresse est posée sans date de confirmation ; mot_de_passe_est_l_identifiant vrai pour un proprietaire, un expert_comptable ou un membre_cabinet.
   - `users_sessions_fermees_sans_retour` : refuse toute baisse de numero_des_sessions, et toute modification qui passe le statut à suspendu ou retire, ou qui donne à acces_redonne_le une nouvelle valeur non nulle, sans augmenter numero_des_sessions ; l'effacement de acces_redonne_le, la réactivation et la réintégration ne le demandent pas.
+  - `users_administrateur_avec_une_portee` : différé à la fin de la transaction (CONSTRAINT TRIGGER … DEFERRABLE INITIALLY DEFERRED) : refuse un compte inséré ou modifié qui est encore administrateur à la fin de la transaction sans aucune affectation, ni à tous les établissements ni à une sélection ; la création d'un administrateur et le passage d'un membre au rôle d'administrateur écrivent le compte, puis ses affectations, dans la même transaction.
 - users_adresse_de_connexion est l'unicité « adresse e-mail de connexion d'un propriétaire » de la liste fermée (RG-BD-06) ; la clôture d'une inscription efface l'adresse de son propriétaire.
 - Un expert_comptable n'a ni affectation, ni case d'établissement, ni autorisation de société, et n'ouvre aucun panneau d'établissement (décision du 7 décembre 2026).
 - Un membre_cabinet n'a d'affectations, sans rôle, que dans les établissements de son cabinet, avec les autorisations d'établissement que le propriétaire du cabinet lui coche, jamais précochées ; il n'a aucune autorisation de société et n'ouvre jamais son compte avec son identifiant (`cabinets.md`, « Équipe du cabinet »).
@@ -695,11 +717,12 @@ La société est la racine, de type entreprise ou cabinet ; ses établissements 
 - Ancien nom : `periodes_activite`
 - Niveau : Établissement · portée `ETABLISSEMENT`
 - Modèle et scope : PeriodeActivite, sans scope (lue par les clôtures, établissement explicite)
-- État : existe
+- État : à changer : societe_id s'ajoute ; ouverte_par et fermee_par deviennent des clés composées vers un compte de la même société
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
+| `societe_id` | bigint | non | — | société de l'établissement |
 | `etablissement_id` | bigint | non | — |  |
 | `debut` | timestamptz | non | — |  |
 | `fin` | timestamptz | oui | — |  |
@@ -714,14 +737,14 @@ La société est la racine, de type entreprise ou cabinet ; ses établissements 
 - Unicités : 
   - periodes_activite_une_ouverte : (etablissement_id) où fin IS NULL
 - Clés étrangères : 
-  - etablissement_id → etablissements (id)
-  - ouverte_par → users (id)
-  - fermee_par → users (id)
+  - (societe_id, etablissement_id) → etablissements (societe_id, id)
+  - (societe_id, ouverte_par) → users (societe_id, id)
+  - (societe_id, fermee_par) → users (societe_id, id)
 - Contraintes : aucune
 - Déclencheurs : 
   - `periodes_activite_sans_suppression_delete`
   - `periodes_activite_sans_suppression_truncate`
-- ouverte_par et fermee_par restent des clés simples vers users : la table, d'un établissement, ne porte pas societe_id, que RG-BD-03 n'exige que d'une ligne qui vise une fiche de la société ; chaque geste n'y écrit que le compte de la session, et « Comptes cités » vérifie chaque nuit qu'il est de la société de l'établissement, jamais un expert-comptable, et qu'un compte de membre l'est de cet établissement.
+- ouverte_par et fermee_par sont des clés composées vers un compte de la société de l'établissement : la ligne porte societe_id, celle de son établissement, que tient la clé (societe_id, etablissement_id) ; la base refuse ainsi le compte d'une autre société. Seuls le propriétaire et les administrateurs de la société ouvrent et ferment une période ; « Comptes cités » vérifie chaque nuit que le compte n'est pas un expert-comptable et qu'un compte de membre l'est de cet établissement.
 
 ### `affectations`
 
@@ -757,9 +780,13 @@ La société est la racine, de type entreprise ou cabinet ; ses établissements 
 - Déclencheurs :
   - `affectations_coherentes_avec_le_role`
   - `affectations_etablissement_jamais_change`
+  - `affectations_dans_un_etablissement_ouvert`
+  - `affectations_portee_de_l_administrateur`
 - Ce que font ses déclencheurs :
   - `affectations_etablissement_jamais_change` : refuse toute modification de etablissement_id, de vide à un établissement, d'un établissement à un autre ou d'un établissement à vide : un compte de membre ne quitte jamais son établissement, et un changement de portée d'un administrateur supprime puis insère ses affectations (les gardes des cases d'articles ne lisent ainsi que des affectations posées une fois).
   - `affectations_coherentes_avec_le_role` : refuse un rôle autre que vide, responsable, vendeur ou observateur ; une affectation du propriétaire ou d'un expert_comptable ; une affectation sans rôle hors d'un administrateur ou d'un membre_cabinet, ou avec un rôle pour l'un d'eux ; une affectation à tous les établissements hors d'un administrateur ; un administrateur affecté à la fois à tous les établissements et à une sélection ; une affectation de membre hors de l'établissement de son identifiant ; une affectation qui devient celle d'un responsable avec d'autres cases que documents.telecharger, tableau_de_bord.graphiques et charges.ajouter, celle d'un vendeur ou d'un observateur avec tableau_de_bord.graphiques ou charges.ajouter, ou celle d'un observateur avec charges.notes_de_frais.
+  - `affectations_dans_un_etablissement_ouvert` : dans un établissement qui n'est pas actif (fermé ou suspendu), refuse l'insertion et la suppression d'une affectation avec un rôle (responsable, vendeur ou observateur), et tout changement du rôle ou du compte d'une affectation qui en a un : l'équipe d'un établissement fermé ne change plus. Les affectations sans rôle d'un administrateur ou d'un membre du cabinet n'en sont pas.
+  - `affectations_portee_de_l_administrateur` : différé à la fin de la transaction (CONSTRAINT TRIGGER … DEFERRABLE INITIALLY DEFERRED) : pour le compte de chaque affectation supprimée, ou dont le compte change, refuse qu'un compte encore administrateur à la fin de la transaction reste sans affectation, ou garde societe.parametres.gerer sans son affectation à tous les établissements ; un changement de portée supprime puis insère les affectations, et retire les paramètres de la société, dans la même transaction.
 - Un membre du cabinet n'est affecté qu'à un établissement de son cabinet, ce que garantit la clé composée (societe_id, etablissement_id).
 - Toute action qui supprime une affectation (un établissement retiré de la sélection d'un administrateur, un changement de rôle) supprime d'abord ses autorisations, puis l'affectation, dans la même transaction (écart 4, RG-BD-07) ; un compte retiré de la société garde son rôle et son établissement.
 
@@ -812,8 +839,10 @@ La société est la racine, de type entreprise ou cabinet ; ses établissements 
 - Contraintes : aucune
 - Déclencheurs :
   - `autorisations_societe_administrateur_seul`
+  - `autorisations_societe_parametres_avec_tous`
 - Ce que font ses déclencheurs :
   - `autorisations_societe_administrateur_seul` : refuse une autorisation de société pour un compte qui n'est pas administrateur.
+  - `autorisations_societe_parametres_avec_tous` : refuse societe.parametres.gerer pour un compte qui n'a pas d'affectation à tous les établissements (affectation sans établissement) ; affectations_portee_de_l_administrateur refuse de retirer cette affectation à qui la garde.
 
 ### `referentiel_autorisations_etablissement`
 
@@ -1069,16 +1098,18 @@ La vérification par courrier, les écarts avec le répertoire Sirene et le jour
   - journal_audit_sequence_societe : (societe_id, categorie, sequence) où etablissement_id IS NULL
 - Clés étrangères : 
   - societe_id → societes (id)
-  - auteur_id → users (id)
+  - auteur_id → users (id) ; clé simple : un compte du cabinet lié écrit au journal du client ; gardée par `journal_audit_auteur_de_la_societe_ou_de_son_cabinet`
   - (societe_id, etablissement_id) → etablissements (societe_id, id)
 - Contraintes : aucune
 - Déclencheurs : 
   - `journal_audit_effacement_apres_expiration_delete`
   - `journal_audit_effacement_apres_expiration_truncate`
   - `journal_audit_effacement_apres_expiration_update`
+  - `journal_audit_auteur_de_la_societe_ou_de_son_cabinet`
 - Ce que font ses déclencheurs :
   - `journal_audit_effacement_apres_expiration_delete` : laisse effacer une entrée dont expire_le est passée et, sans expire_le, une entrée de la catégorie verification dont la société, révoquée ou résiliée (statut revoquee ou resiliee), a passé sa date verification_conservee_jusqu_au ; refuse toute autre suppression.
-- auteur_id peut être un compte du cabinet lié ou de l'expert-comptable déclaré : un export CSV de « Ventes et achats » s'écrit au journal du client (cahier, partie 4). C'est pourquoi sa clé vers users reste simple ; « Comptes cités » vérifie chaque nuit qu'il est de la société ou de son cabinet lié.
+  - `journal_audit_auteur_de_la_societe_ou_de_son_cabinet` : à l'insertion, refuse un auteur (auteur_id) qui n'est ni un compte de la société de l'entrée ni un compte d'un cabinet que liens_cabinet lie à cette société ; un auteur vide (l'éditeur, un traitement) passe, un compte absent est refusé par la clé auteur_id. Une entrée ne se modifie jamais (journal_audit_effacement_apres_expiration_update).
+- auteur_id peut être un compte du cabinet lié ou de l'expert-comptable déclaré : un export CSV de « Ventes et achats » s'écrit au journal du client (cahier, partie 4). C'est pourquoi sa clé vers users reste simple : une clé composée (societe_id, auteur_id) refuserait le compte du cabinet, d'une autre société. Le déclencheur journal_audit_auteur_de_la_societe_ou_de_son_cabinet refuse à l'écriture tout autre compte, et « Comptes cités » le vérifie chaque nuit.
 - S111 ajoute des catégories, pas de colonne : écritures comptables, livre de police, consultations des données des salariés et des foyers fiscaux, valeur avant et après d'un paramètre.
 
 ### `tetes_journal_audit`
@@ -1165,7 +1196,7 @@ La vérification par courrier, les écarts avec le répertoire Sirene et le jour
 - Unicités : aucune autre que la clé primaire
 - Clés étrangères : 
   - societe_id → societes (id)
-  - auteur_id → users (id)
+  - (societe_id, auteur_id) → users (societe_id, id)
   - (societe_id, etablissement_id) → etablissements (societe_id, id)
 - Contraintes : aucune
 - Déclencheurs : 
@@ -1208,7 +1239,7 @@ La vérification par courrier, les écarts avec le répertoire Sirene et le jour
   - codes_confirmation_un_actif : (societe_id, motif) où utilise_le IS NULL AND annule_le IS NULL
 - Clés étrangères : 
   - societe_id → societes (id)
-  - demande_par → users (id)
+  - (societe_id, demande_par) → users (societe_id, id)
 - Contraintes : 
   - `codes_confirmation_tentatives_au_moins_0` : `tentatives >= 0`
 - Déclencheurs : 
@@ -1246,7 +1277,7 @@ La vérification par courrier, les écarts avec le répertoire Sirene et le jour
 - Unicités : aucune autre que la clé primaire
 - Clés étrangères : 
   - societe_id → societes (id)
-  - deposee_par → users (id)
+  - (societe_id, deposee_par) → users (societe_id, id)
 - Contraintes : 
   - `pieces_verification_taille_au_moins_0` : `taille >= 0`
 - Déclencheurs : 
@@ -1279,7 +1310,7 @@ La vérification par courrier, les écarts avec le répertoire Sirene et le jour
   - ecarts_sirene_motif_unique : (societe_id, md5(motif))
 - Clés étrangères : 
   - societe_id → societes (id)
-  - verifie_par → users (id)
+  - (societe_id, verifie_par) → users (societe_id, id)
   - (societe_id, etablissement_id) → etablissements (societe_id, id)
 - Contraintes : aucune
 - Déclencheurs : aucun
@@ -1347,7 +1378,6 @@ La vérification par courrier, les écarts avec le répertoire Sirene et le jour
   - (societe_id, id)
   - (societe_id, interface, cle_de_rejeu)
 - Clés étrangères : 
-  - etablissement_id → etablissements (id)
   - societe_id → societes (id)
   - (societe_id, etablissement_id) → etablissements (societe_id, id)
 - Contraintes : 
@@ -1523,7 +1553,7 @@ Décision du 7 décembre 2026 : le cabinet lié et l'expert-comptable déclaré 
   - (societe_id, id)
 - Clés étrangères : 
   - societe_id → societes (id)
-  - confie_par → users (id)
+  - (societe_id, confie_par) → users (societe_id, id)
   - (societe_id, user_id) → users (societe_id, id)
   - (societe_id, dossier_id) → dossiers_cabinet (societe_id, id)
 - Contraintes : 
@@ -1620,9 +1650,9 @@ Décision du 7 décembre 2026 : le cabinet lié et l'expert-comptable déclaré 
 - Clés étrangères : 
   - societe_id → societes (id)
   - cabinet_id → societes (id)
-  - demande_par → users (id)
-  - repondu_par → users (id)
-  - termine_par → users (id)
+  - demande_par → users (id) ; clé simple : le compte de la société cliente ou du cabinet, selon le côté qui agit ; gardée par `liens_cabinet_comptes_des_deux_societes`
+  - repondu_par → users (id) ; clé simple : le compte de la société cliente ou du cabinet, selon le côté qui agit ; gardée par `liens_cabinet_comptes_des_deux_societes`
+  - termine_par → users (id) ; clé simple : le compte de la société cliente ou du cabinet, selon le côté qui agit ; gardée par `liens_cabinet_comptes_des_deux_societes`
 - Contraintes : aucune
 - Déclencheurs : 
   - `liens_cabinet_declaration_sans_compte_ouvert`
@@ -1630,6 +1660,8 @@ Décision du 7 décembre 2026 : le cabinet lié et l'expert-comptable déclaré 
   - `liens_cabinet_sans_suppression_truncate`
   - `liens_cabinet_tous_les_etablissements_ou_une_selection_liens`
   - `liens_entre_un_cabinet_et_un_client`
+  - `liens_cabinet_comptes_des_deux_societes`
+- liens_cabinet_comptes_des_deux_societes : refuse un compte (demande_par, repondu_par, termine_par) qui n'est ni de la société cliente (societe_id) ni du cabinet (cabinet_id) du lien.
 - cabinet_id vise la société du cabinet (SOCIETES_VISEES) ; unique (cabinet_id, id) rend possibles les clés (cabinet_id, lien_id) des tables du cabinet.
 - Un lien actif ou une déclaration n'ouvre aucun écran d'établissement : il ouvre la lecture des pièces que cochent les huit cases, dans les établissements ouverts (tous_les_etablissements ou etablissements_cabinet).
 
@@ -1826,7 +1858,6 @@ L'onglet « Ventes et achats » ne copie aucune pièce : il lit les tables de l'
   - (cabinet_id, id)
   - suivis_pieces_cabinet_une_par_piece : (lien_id, etablissement_id, facture_id, avoir_id, paiement_id, cloture_caisse_id, facture_achat_id, avoir_fournisseur_id) NULLS NOT DISTINCT
 - Clés étrangères : 
-  - etablissement_id → etablissements (id)
   - societe_id → societes (id)
   - (societe_id, lien_id) → liens_cabinet (societe_id, id)
   - (cabinet_id, lien_id) → liens_cabinet (cabinet_id, id)
@@ -1985,8 +2016,8 @@ Les clients, les produits et les services sont d'un établissement ; les fournis
   - (societe_id, id)
 - Clés étrangères : 
   - societe_id → societes (id)
-  - cree_par → users (id)
-  - modifie_par → users (id)
+  - (societe_id, cree_par) → users (societe_id, id)
+  - (societe_id, modifie_par) → users (societe_id, id)
   - (societe_id, cree_dans_etablissement_id) → etablissements (societe_id, id)
   - (societe_id, modifie_dans_etablissement_id) → etablissements (societe_id, id)
 - Contraintes : aucune
@@ -2042,7 +2073,6 @@ Les clients, les produits et les services sont d'un établissement ; les fournis
   - (etablissement_id, id)
   - (objet_rachete_id)
 - Clés étrangères : 
-  - etablissement_id → etablissements (id)
   - (societe_id, etablissement_id) → etablissements (societe_id, id)
   - (societe_id, fournisseur_id) → fournisseurs (societe_id, id)
   - (etablissement_id, objet_rachete_id) → objets_rachetes (etablissement_id, id)
@@ -2103,6 +2133,7 @@ Les clients, les produits et les services sont d'un établissement ; les fournis
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
 | `etablissement_id` | bigint | non | — |  |
+| `societe_id` | bigint | non | — | société de son établissement, que tient la clé (societe_id, etablissement_id) : elle lie chaque compte cité à cette société |
 | `client_id` | bigint | non | — |  |
 | `numero_tva` | varchar(20) | non | — |  |
 | `valide` | boolean | non | — |  |
@@ -2117,8 +2148,8 @@ Les clients, les produits et les services sont d'un établissement ; les fournis
 - Unicités : 
   - (etablissement_id, id)
 - Clés étrangères : 
-  - etablissement_id → etablissements (id)
-  - consultee_par → users (id)
+  - (societe_id, etablissement_id) → etablissements (societe_id, id)
+  - (societe_id, consultee_par) → users (societe_id, id)
   - (etablissement_id, client_id) → clients (etablissement_id, id)
 - Contraintes : aucune
 - Déclencheurs : 
@@ -2174,6 +2205,7 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
 | `etablissement_id` | bigint | non | — |  |
+| `societe_id` | bigint | non | — | société de son établissement, que tient la clé (societe_id, etablissement_id) : elle lie chaque compte cité à cette société |
 | `nom` | varchar(100) | non | — |  |
 | `jeton_hache` | char(64) | non | — | unique |
 | `reconnu_par` | bigint | non | — |  |
@@ -2187,9 +2219,9 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
 - Unicités : 
   - (jeton_hache)
 - Clés étrangères : 
-  - etablissement_id → etablissements (id)
-  - reconnu_par → users (id)
-  - retire_par → users (id)
+  - (societe_id, etablissement_id) → etablissements (societe_id, id)
+  - (societe_id, reconnu_par) → users (societe_id, id)
+  - (societe_id, retire_par) → users (societe_id, id)
 - Contraintes : aucune
 - Déclencheurs : aucun
 
@@ -2204,6 +2236,7 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
 | `etablissement_id` | bigint | non | — |  |
+| `societe_id` | bigint | non | — | société de son établissement, que tient la clé (societe_id, etablissement_id) : elle lie chaque compte cité à cette société |
 | `cree_par` | bigint | oui | — |  |
 | `cree_par_nom` | varchar(255) | oui | — |  |
 | `numero` | varchar(40) | non | — |  |
@@ -2225,8 +2258,8 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
   - (etablissement_id, numero)
   - (etablissement_id, id)
 - Clés étrangères : 
-  - etablissement_id → etablissements (id)
-  - cree_par → users (id)
+  - (societe_id, etablissement_id) → etablissements (societe_id, id)
+  - (societe_id, cree_par) → users (societe_id, id)
 - Contraintes : 
   - `clotures_caisse_nombre_ventes_au_moins_0` : `nombre_ventes >= 0`
   - `clotures_caisse_nombre_avoirs_au_moins_0` : `nombre_avoirs >= 0`
@@ -2247,6 +2280,7 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
 | `etablissement_id` | bigint | non | — |  |
+| `societe_id` | bigint | non | — | société de son établissement, que tient la clé (societe_id, etablissement_id) : elle lie chaque compte cité à cette société |
 | `vendeur_id` | bigint | non | — |  |
 | `vendeur_nom` | varchar(255) | non | — |  |
 | `mode_fermeture` | varchar(20) | non | — |  |
@@ -2269,9 +2303,9 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
 - Unicités : 
   - (etablissement_id, id)
 - Clés étrangères : 
-  - etablissement_id → etablissements (id)
-  - vendeur_id → users (id)
-  - fermee_par → users (id)
+  - (societe_id, etablissement_id) → etablissements (societe_id, id)
+  - (societe_id, vendeur_id) → users (societe_id, id)
+  - (societe_id, fermee_par) → users (societe_id, id)
 - Contraintes : 
   - `ccp_auteur_selon_le_mode` : `(mode_fermeture = 'automatique') = (fermee_par IS NULL)`
   - `clotures_caisse_personnelles_nombre_ventes_au_moins_0` : `nombre_ventes >= 0`
@@ -2554,6 +2588,7 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
 | `etablissement_id` | bigint | non | — |  |
+| `societe_id` | bigint | non | — | société de son établissement, que tient la clé (societe_id, etablissement_id) : elle lie chaque compte cité à cette société |
 | `client_id` | bigint | non | — |  |
 | `devis_id` | bigint | oui | — |  |
 | `devis_numero` | varchar(40) | oui | — |  |
@@ -2603,8 +2638,8 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
   - (etablissement_id, id)
   - (facture_rectifiee_id)
 - Clés étrangères : 
-  - etablissement_id → etablissements (id)
-  - cree_par → users (id)
+  - (societe_id, etablissement_id) → etablissements (societe_id, id)
+  - (societe_id, cree_par) → users (societe_id, id)
   - (etablissement_id, facture_rectifiee_id) → factures (etablissement_id, id)
   - (etablissement_id, client_id) → clients (etablissement_id, id)
   - (etablissement_id, devis_id) → devis (etablissement_id, id)
@@ -2679,6 +2714,7 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
 | `etablissement_id` | bigint | non | — |  |
+| `societe_id` | bigint | non | — | société de son établissement, que tient la clé (societe_id, etablissement_id) : elle lie chaque compte cité à cette société |
 | `facture_id` | bigint | non | — |  |
 | `type` | varchar(30) | non | — |  |
 | `reference` | varchar(100) | non | — |  |
@@ -2690,8 +2726,8 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
 
 - Unicités : aucune autre que la clé primaire
 - Clés étrangères : 
-  - etablissement_id → etablissements (id)
-  - note_par → users (id)
+  - (societe_id, etablissement_id) → etablissements (societe_id, id)
+  - (societe_id, note_par) → users (societe_id, id)
   - (etablissement_id, facture_id) → factures (etablissement_id, id)
 - Contraintes : aucune
 - Déclencheurs : 
@@ -2710,6 +2746,7 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
 | `etablissement_id` | bigint | non | — |  |
+| `societe_id` | bigint | non | — | société de son établissement, que tient la clé (societe_id, etablissement_id) : elle lie chaque compte cité à cette société |
 | `facture_id` | bigint | non | — |  |
 | `numero` | varchar(30) | non | — |  |
 | `note_par` | bigint | oui | — |  |
@@ -2719,8 +2756,8 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
 - Unicités : 
   - (etablissement_id, id)
 - Clés étrangères : 
-  - etablissement_id → etablissements (id)
-  - note_par → users (id)
+  - (societe_id, etablissement_id) → etablissements (societe_id, id)
+  - (societe_id, note_par) → users (societe_id, id)
   - (etablissement_id, facture_id) → factures (etablissement_id, id)
 - Contraintes : aucune
 - Déclencheurs : 
@@ -2739,6 +2776,7 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
 | `etablissement_id` | bigint | non | — |  |
+| `societe_id` | bigint | non | — | société de son établissement, que tient la clé (societe_id, etablissement_id) : elle lie chaque compte cité à cette société |
 | `bordereau_detaxe_id` | bigint | non | — |  |
 | `date_visa` | date | non | — |  |
 | `note_par` | bigint | oui | — |  |
@@ -2748,8 +2786,8 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
 - Unicités : 
   - (etablissement_id, bordereau_detaxe_id)
 - Clés étrangères : 
-  - etablissement_id → etablissements (id)
-  - note_par → users (id)
+  - (societe_id, etablissement_id) → etablissements (societe_id, id)
+  - (societe_id, note_par) → users (societe_id, id)
   - (etablissement_id, bordereau_detaxe_id) → bordereaux_detaxe (etablissement_id, id)
 - Contraintes : aucune
 - Déclencheurs : 
@@ -2768,6 +2806,7 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
 | `etablissement_id` | bigint | non | — |  |
+| `societe_id` | bigint | non | — | société de son établissement, que tient la clé (societe_id, etablissement_id) : elle lie chaque compte cité à cette société |
 | `client_id` | bigint | non | — |  |
 | `numero` | varchar(40) | non | — |  |
 | `nature` | varchar(20) | non | — |  |
@@ -2782,8 +2821,8 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
   - (etablissement_id, numero)
   - (etablissement_id, id)
 - Clés étrangères : 
-  - etablissement_id → etablissements (id)
-  - cree_par → users (id)
+  - (societe_id, etablissement_id) → etablissements (societe_id, id)
+  - (societe_id, cree_par) → users (societe_id, id)
   - (etablissement_id, client_id) → clients (etablissement_id, id)
 - Contraintes : aucune
 - Déclencheurs : 
@@ -2803,6 +2842,7 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
 | `etablissement_id` | bigint | non | — |  |
+| `societe_id` | bigint | non | — | société de son établissement, que tient la clé (societe_id, etablissement_id) : elle lie chaque compte cité à cette société |
 | `client_id` | bigint | non | — |  |
 | `mode_paiement` | varchar(20) | non | — |  |
 | `montant` | bigint | non | — | centimes ; était decimal(12,2) |
@@ -2820,8 +2860,8 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
   - (contre_passe_paiement_id)
   - (etablissement_id, id)
 - Clés étrangères : 
-  - etablissement_id → etablissements (id)
-  - cree_par → users (id)
+  - (societe_id, etablissement_id) → etablissements (societe_id, id)
+  - (societe_id, cree_par) → users (societe_id, id)
   - (etablissement_id, client_id) → clients (etablissement_id, id)
   - (etablissement_id, contre_passe_paiement_id) → paiements (etablissement_id, id)
   - (etablissement_id, recu_paiement_id) → recus_paiement (etablissement_id, id)
@@ -2905,6 +2945,7 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
 | `etablissement_id` | bigint | non | — |  |
+| `societe_id` | bigint | non | — | société de son établissement, que tient la clé (societe_id, etablissement_id) : elle lie chaque compte cité à cette société |
 | `client_id` | bigint | non | — |  |
 | `type_client` | varchar(20) | non | — |  |
 | `franchise_en_base` | boolean | non | false |  |
@@ -2939,8 +2980,8 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
   - (etablissement_id, numero)
   - (etablissement_id, id)
 - Clés étrangères : 
-  - etablissement_id → etablissements (id)
-  - cree_par → users (id)
+  - (societe_id, etablissement_id) → etablissements (societe_id, id)
+  - (societe_id, cree_par) → users (societe_id, id)
   - (etablissement_id, client_id) → clients (etablissement_id, id)
   - (etablissement_id, cloture_caisse_id) → clotures_caisse (etablissement_id, id)
 - Contraintes : aucune
@@ -3038,6 +3079,7 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
 | `etablissement_id` | bigint | non | — |  |
+| `societe_id` | bigint | non | — | société de son établissement, que tient la clé (societe_id, etablissement_id) : elle lie chaque compte cité à cette société |
 | `user_id` | bigint | non | — |  |
 | `client_id` | bigint | oui | — |  |
 | `jeton` | uuid | non | — |  |
@@ -3049,8 +3091,8 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
 - Unicités : 
   - (etablissement_id, user_id)
 - Clés étrangères : 
-  - etablissement_id → etablissements (id)
-  - user_id → users (id)
+  - (societe_id, etablissement_id) → etablissements (societe_id, id)
+  - (societe_id, user_id) → users (societe_id, id)
   - (etablissement_id, client_id) → clients (etablissement_id, id)
 - Contraintes : aucune
 - Déclencheurs : aucun
@@ -3066,6 +3108,7 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
 | `etablissement_id` | bigint | non | — |  |
+| `societe_id` | bigint | non | — | société de son établissement, que tient la clé (societe_id, etablissement_id) : elle lie chaque compte cité à cette société |
 | `document_type` | varchar(255) | non | — | référence polymorphe |
 | `document_id` | bigint | non | — | référence polymorphe |
 | `destinataire` | varchar(254) | non | — |  |
@@ -3088,8 +3131,8 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
   - (etablissement_id, id)
   - envois_documents_relance_unique : (etablissement_id, document_type, document_id, niveau_relance)
 - Clés étrangères : 
-  - etablissement_id → etablissements (id)
-  - envoye_par → users (id)
+  - (societe_id, etablissement_id) → etablissements (societe_id, id)
+  - (societe_id, envoye_par) → users (societe_id, id)
 - Contraintes : 
   - `envois_documents_niveau_relance_au_moins_0` : `niveau_relance >= 0`
   - `envois_documents_tentatives_au_moins_0` : `tentatives >= 0`
@@ -3133,6 +3176,7 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
 | `etablissement_id` | bigint | non | — |  |
+| `societe_id` | bigint | non | — | société de son établissement, que tient la clé (societe_id, etablissement_id) : elle lie chaque compte cité à cette société |
 | `chaine` | varchar(20) | non | — |  |
 | `sequence` | bigint | non | — |  |
 | `type` | varchar(30) | non | — |  |
@@ -3152,8 +3196,8 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
   - (etablissement_id, chaine, sequence)
   - (etablissement_id, id)
 - Clés étrangères : 
-  - etablissement_id → etablissements (id)
-  - operateur_id → users (id)
+  - (societe_id, etablissement_id) → etablissements (societe_id, id)
+  - (societe_id, operateur_id) → users (societe_id, id)
 - Contraintes : aucune
 - Déclencheurs : 
   - `enregistrements_fiscaux_ajout_seul_delete`
@@ -3195,11 +3239,12 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
 - Ancien nom : `actions_traitees`
 - Niveau : Établissement · portée `ETABLISSEMENT`
 - Modèle et scope : ActionTraitee · BelongsToEtablissement
-- État : existe
+- État : à changer : societe_id s'ajoute ; user_id devient une clé composée vers un compte de la même société
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
+| `societe_id` | bigint | non | — | société de l'établissement |
 | `etablissement_id` | bigint | non | — |  |
 | `jeton` | uuid | non | — | secret : jeton de la demande |
 | `action` | varchar(40) | non | — |  |
@@ -3212,11 +3257,11 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
 - Unicités : 
   - (etablissement_id, jeton)
 - Clés étrangères : 
-  - etablissement_id → etablissements (id)
-  - user_id → users (id)
+  - (societe_id, etablissement_id) → etablissements (societe_id, id)
+  - (societe_id, user_id) → users (societe_id, id)
 - Contraintes : aucune
 - Déclencheurs : aucun
-- user_id reste une clé simple vers users : la table, d'un établissement, ne porte pas societe_id (RG-BD-03) ; le serveur n'y écrit que le compte de la session, et « Comptes cités » vérifie chaque nuit qu'il est de la société de l'établissement, jamais un expert-comptable, et qu'un compte de membre l'est de cet établissement.
+- user_id est une clé composée vers un compte de la société de l'établissement : la ligne porte societe_id, celle de son établissement, que tient la clé (societe_id, etablissement_id) ; le serveur n'y écrit que le compte de la session, et la base refuse le compte d'une autre société (un compte d'un cabinet n'ouvre jamais l'établissement d'un client). « Comptes cités » vérifie chaque nuit que le compte n'est pas un expert-comptable et qu'un compte de membre l'est de cet établissement.
 - Un jeton déjà traité ne rend son résultat qu'après les mêmes contrôles de portée et d'autorisation qu'une demande neuve (`paiements-et-avoirs.md`) : un compte qui ne voit plus la cible ou n'a plus le droit reçoit exactement la réponse d'une demande neuve.
 
 ### `liens_des_devis`
@@ -3230,6 +3275,7 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
 | `etablissement_id` | bigint | non | — |  |
+| `societe_id` | bigint | non | — | société de son établissement, que tient la clé (societe_id, etablissement_id) : elle lie chaque compte cité à cette société |
 | `devis_id` | bigint | non | — |  |
 | `envoi_document_id` | bigint | non | — |  |
 | `jeton_hache` | char(64) | non | — | unique |
@@ -3244,8 +3290,8 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
   - (envoi_document_id)
   - (etablissement_id, id)
 - Clés étrangères : 
-  - etablissement_id → etablissements (id)
-  - retire_par → users (id)
+  - (societe_id, etablissement_id) → etablissements (societe_id, id)
+  - (societe_id, retire_par) → users (societe_id, id)
   - (etablissement_id, devis_id) → devis (etablissement_id, id)
   - (etablissement_id, envoi_document_id) → envois_documents (etablissement_id, id)
 - Contraintes : aucune
@@ -3355,8 +3401,7 @@ Un achat garde les montants qu'écrit la facture du fournisseur (S149). Une fact
   - (etablissement_id, id)
   - (rachat_id)
 - Clés étrangères : 
-  - etablissement_id → etablissements (id)
-  - cree_par → users (id)
+  - (societe_id, cree_par) → users (societe_id, id)
   - (societe_id, etablissement_id) → etablissements (societe_id, id)
   - (societe_id, fournisseur_id) → fournisseurs (societe_id, id)
   - (etablissement_id, rachat_id) → rachats (etablissement_id, id)
@@ -3430,6 +3475,7 @@ Un achat garde les montants qu'écrit la facture du fournisseur (S149). Une fact
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
 | `etablissement_id` | bigint | non | — |  |
+| `societe_id` | bigint | non | — | société de son établissement, que tient la clé (societe_id, etablissement_id) : elle lie chaque compte cité à cette société |
 | `facture_achat_id` | bigint | non | — |  |
 | `cree_par` | bigint | oui | — |  |
 | `cree_par_nom` | varchar(255) | oui | — |  |
@@ -3452,8 +3498,8 @@ Un achat garde les montants qu'écrit la facture du fournisseur (S149). Une fact
   - (etablissement_id, numero)
   - (etablissement_id, id)
 - Clés étrangères : 
-  - etablissement_id → etablissements (id)
-  - cree_par → users (id)
+  - (societe_id, etablissement_id) → etablissements (societe_id, id)
+  - (societe_id, cree_par) → users (societe_id, id)
   - (etablissement_id, facture_achat_id) → factures_achat (etablissement_id, id)
 - Contraintes : aucune
 - Déclencheurs : 
@@ -3511,6 +3557,7 @@ Un achat garde les montants qu'écrit la facture du fournisseur (S149). Une fact
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
 | `etablissement_id` | bigint | non | — |  |
+| `societe_id` | bigint | non | — | société de son établissement, que tient la clé (societe_id, etablissement_id) : elle lie chaque compte cité à cette société |
 | `facture_achat_id` | bigint | non | — |  |
 | `taux_tva` | smallint | non | — | centièmes de point (2000 = 20 %) ; était decimal(5,2) |
 | `base_ht` | bigint | non | — | centimes ; était decimal(12,2) |
@@ -3528,8 +3575,8 @@ Un achat garde les montants qu'écrit la facture du fournisseur (S149). Une fact
 - Unicités : 
   - (facture_achat_id, taux_tva)
 - Clés étrangères : 
-  - etablissement_id → etablissements (id)
-  - ecart_confirme_par → users (id)
+  - (societe_id, etablissement_id) → etablissements (societe_id, id)
+  - (societe_id, ecart_confirme_par) → users (societe_id, id)
   - (etablissement_id, facture_achat_id) → factures_achat (etablissement_id, id) ; en cascade
 - Contraintes : aucune
 - Déclencheurs : aucun
@@ -3545,6 +3592,7 @@ Un achat garde les montants qu'écrit la facture du fournisseur (S149). Une fact
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
 | `etablissement_id` | bigint | non | — |  |
+| `societe_id` | bigint | non | — | société de son établissement, que tient la clé (societe_id, etablissement_id) : elle lie chaque compte cité à cette société |
 | `avoir_fournisseur_id` | bigint | non | — |  |
 | `taux_tva` | smallint | non | — | centièmes de point (2000 = 20 %) ; était decimal(5,2) |
 | `base_ht` | bigint | non | — | centimes ; était decimal(12,2) |
@@ -3562,8 +3610,8 @@ Un achat garde les montants qu'écrit la facture du fournisseur (S149). Une fact
 - Unicités : 
   - (avoir_fournisseur_id, taux_tva)
 - Clés étrangères : 
-  - etablissement_id → etablissements (id)
-  - ecart_confirme_par → users (id)
+  - (societe_id, etablissement_id) → etablissements (societe_id, id)
+  - (societe_id, ecart_confirme_par) → users (societe_id, id)
   - (etablissement_id, avoir_fournisseur_id) → avoirs_fournisseur (etablissement_id, id) ; en cascade
 - Contraintes : aucune
 - Déclencheurs : aucun
@@ -3581,6 +3629,7 @@ Un achat garde les montants qu'écrit la facture du fournisseur (S149). Une fact
 | `id` | bigint identité | non | — | clé primaire |
 | `uuid` | uuid | non | — | unique |
 | `etablissement_id` | bigint | non | — |  |
+| `societe_id` | bigint | non | — | société de son établissement, que tient la clé (societe_id, etablissement_id) : elle lie chaque compte cité à cette société |
 | `facture_achat_id` | bigint | oui | — |  |
 | `avoir_fournisseur_id` | bigint | oui | — |  |
 | `nom` | varchar(255) | non | — |  |
@@ -3601,8 +3650,8 @@ Un achat garde les montants qu'écrit la facture du fournisseur (S149). Une fact
   - (facture_achat_id, empreinte)
   - (avoir_fournisseur_id, empreinte)
 - Clés étrangères : 
-  - etablissement_id → etablissements (id)
-  - ajoutee_par → users (id)
+  - (societe_id, etablissement_id) → etablissements (societe_id, id)
+  - (societe_id, ajoutee_par) → users (societe_id, id)
   - (etablissement_id, facture_achat_id) → factures_achat (etablissement_id, id)
   - (etablissement_id, avoir_fournisseur_id) → avoirs_fournisseur (etablissement_id, id)
 - Contraintes : 
@@ -3626,6 +3675,7 @@ Un achat garde les montants qu'écrit la facture du fournisseur (S149). Une fact
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
 | `etablissement_id` | bigint | non | — |  |
+| `societe_id` | bigint | non | — | société de son établissement, que tient la clé (societe_id, etablissement_id) : elle lie chaque compte cité à cette société |
 | `cree_par` | bigint | oui | — |  |
 | `cree_par_nom` | varchar(255) | oui | — |  |
 | `valide_par` | bigint | oui | — |  |
@@ -3642,9 +3692,9 @@ Un achat garde les montants qu'écrit la facture du fournisseur (S149). Une fact
   - (etablissement_id, numero)
   - (etablissement_id, id)
 - Clés étrangères : 
-  - etablissement_id → etablissements (id)
-  - cree_par → users (id)
-  - valide_par → users (id)
+  - (societe_id, etablissement_id) → etablissements (societe_id, id)
+  - (societe_id, cree_par) → users (societe_id, id)
+  - (societe_id, valide_par) → users (societe_id, id)
 - Contraintes : aucune
 - Déclencheurs : 
   - `inventaires_ouverture_seulement_avec_des_articles`
@@ -3700,6 +3750,7 @@ Un achat garde les montants qu'écrit la facture du fournisseur (S149). Une fact
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
 | `etablissement_id` | bigint | non | — |  |
+| `societe_id` | bigint | non | — | société de son établissement, que tient la clé (societe_id, etablissement_id) : elle lie chaque compte cité à cette société |
 | `produit_id` | bigint | non | — |  |
 | `type` | varchar(30) | non | — |  |
 | `quantite` | integer | non | — |  |
@@ -3716,8 +3767,8 @@ Un achat garde les montants qu'écrit la facture du fournisseur (S149). Une fact
 - Unicités : 
   - (objet_rachete_id)
 - Clés étrangères : 
-  - etablissement_id → etablissements (id)
-  - cree_par → users (id)
+  - (societe_id, etablissement_id) → etablissements (societe_id, id)
+  - (societe_id, cree_par) → users (societe_id, id)
   - (etablissement_id, produit_id) → produits (etablissement_id, id)
   - (etablissement_id, objet_rachete_id) → objets_rachetes (etablissement_id, id)
 - Contraintes : aucune
@@ -3857,12 +3908,11 @@ La déclaration préalable appartient à la société ; le livre, ses rachats et
   - (etablissement_id, id)
   - livres_police_un_ouvert : (etablissement_id) où clos_le IS NULL
 - Clés étrangères : 
-  - etablissement_id → etablissements (id)
   - societe_id → societes (id)
   - (societe_id, etablissement_id) → etablissements (societe_id, id)
   - (societe_id, declaration_id) → declarations_prealables (societe_id, id)
-  - ouvert_par → users (id)
-  - clos_par → users (id)
+  - (societe_id, ouvert_par) → users (societe_id, id)
+  - (societe_id, clos_par) → users (societe_id, id)
 - Contraintes : 
   - `livres_police_papier_avec_son_lieu` : `(papier_clos_le IS NULL) = (papier_lieu IS NULL)`
   - `livres_police_clos_entier` : `(clos_le IS NULL) = (clos_par IS NULL)`
@@ -3918,13 +3968,12 @@ La déclaration préalable appartient à la société ; le livre, ses rachats et
   - (etablissement_id, id)
   - (etablissement_id, numero)
 - Clés étrangères : 
-  - etablissement_id → etablissements (id)
   - societe_id → societes (id)
   - (societe_id, etablissement_id) → etablissements (societe_id, id)
   - (etablissement_id, livre_id) → livres_police (etablissement_id, id)
   - (societe_id, fournisseur_id) → fournisseurs (societe_id, id)
   - (etablissement_id, ligne_achat_id) → lignes_achat (etablissement_id, id)
-  - inscrit_par → users (id)
+  - (societe_id, inscrit_par) → users (societe_id, id)
 - Contraintes : 
   - `rachats_qualite_connue` : `vendeur_qualite IN ('particulier', 'professionnel')`
   - `rachats_professionnel_par_sa_facture` : `(vendeur_qualite = 'professionnel') = (fournisseur_id IS NOT NULL AND ligne_achat_id IS NOT NULL)`
@@ -4005,6 +4054,7 @@ La déclaration préalable appartient à la société ; le livre, ses rachats et
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
 | `etablissement_id` | bigint | non | — | établissement de la ligne |
+| `societe_id` | bigint | non | — | société de son établissement, que tient la clé (societe_id, etablissement_id) : elle lie chaque compte cité à cette société |
 | `rachat_id` | bigint | non | — |  |
 | `nature` | varchar(20) | non | — | complement ou correction |
 | `texte` | text | non | — |  |
@@ -4017,10 +4067,10 @@ La déclaration préalable appartient à la société ; le livre, ses rachats et
 - Unicités : 
   - (etablissement_id, id)
 - Clés étrangères : 
-  - etablissement_id → etablissements (id)
+  - (societe_id, etablissement_id) → etablissements (societe_id, id)
   - (etablissement_id, rachat_id) → rachats (etablissement_id, id)
   - (etablissement_id, objet_rachete_id) → objets_rachetes (etablissement_id, id)
-  - ecrite_par → users (id)
+  - (societe_id, ecrite_par) → users (societe_id, id)
 - Contraintes : 
   - `mentions_rachat_nature_connue` : `nature IN ('complement', 'correction')`
   - `mentions_rachat_correction_d_un_objet` : `nature = 'complement' OR objet_rachete_id IS NOT NULL`
@@ -4044,6 +4094,7 @@ La déclaration préalable appartient à la société ; le livre, ses rachats et
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
 | `etablissement_id` | bigint | non | — | établissement de la ligne |
+| `societe_id` | bigint | non | — | société de son établissement, que tient la clé (societe_id, etablissement_id) : elle lie chaque compte cité à cette société |
 | `rachat_id` | bigint | non | — |  |
 | `nature` | varchar(20) | non | — | photo_objet, bon_signe ou piece_identite |
 | `mention_id` | bigint | oui | — | mention qui l'ajoute après le rachat |
@@ -4063,10 +4114,10 @@ La déclaration préalable appartient à la société ; le livre, ses rachats et
 - Unicités : 
   - (etablissement_id, id)
 - Clés étrangères : 
-  - etablissement_id → etablissements (id)
+  - (societe_id, etablissement_id) → etablissements (societe_id, id)
   - (etablissement_id, rachat_id) → rachats (etablissement_id, id)
   - (etablissement_id, mention_id) → mentions_rachat (etablissement_id, id)
-  - ajoutee_par → users (id)
+  - (societe_id, ajoutee_par) → users (societe_id, id)
 - Contraintes : 
   - `pieces_rachat_nature_connue` : `nature IN ('photo_objet', 'bon_signe', 'piece_identite')`
   - `pieces_rachat_taille_au_moins_0` : `taille >= 0`
@@ -4090,6 +4141,7 @@ La déclaration préalable appartient à la société ; le livre, ses rachats et
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
 | `etablissement_id` | bigint | non | — | établissement de la ligne |
+| `societe_id` | bigint | non | — | société de son établissement, que tient la clé (societe_id, etablissement_id) : elle lie chaque compte cité à cette société |
 | `livre_id` | bigint | non | — |  |
 | `periode_du` | date | non | — | premier jour présenté |
 | `periode_au` | date | non | — | dernier jour présenté |
@@ -4101,9 +4153,9 @@ La déclaration préalable appartient à la société ; le livre, ses rachats et
 - Unicités : 
   - (etablissement_id, id)
 - Clés étrangères : 
-  - etablissement_id → etablissements (id)
+  - (societe_id, etablissement_id) → etablissements (societe_id, id)
   - (etablissement_id, livre_id) → livres_police (etablissement_id, id)
-  - presente_par → users (id)
+  - (societe_id, presente_par) → users (societe_id, id)
 - Contraintes : 
   - `presentations_livre_dans_l_ordre` : `periode_du <= periode_au`
 - Déclencheurs : 
@@ -4206,7 +4258,6 @@ Chaque société a une seule connexion à SUPER PDP, faite par son propriétaire
   - (etablissement_id, id)
   - adresses_reception_pdp_une_en_cours : (etablissement_id) où statut <> 'retiree'
 - Clés étrangères : 
-  - etablissement_id → etablissements (id)
   - societe_id → societes (id)
   - (societe_id, etablissement_id) → etablissements (societe_id, id)
   - (societe_id, connexion_id) → connexions_pdp (societe_id, id)
@@ -4313,7 +4364,7 @@ Les charges sont des pièces de la société, établissement facultatif (S154). 
   - (societe_id, nom_cle)
 - Clés étrangères : 
   - societe_id → societes (id)
-  - cree_par → users (id)
+  - (societe_id, cree_par) → users (societe_id, id)
 - Contraintes : aucune
 - Déclencheurs : aucun
 - Les types de charge restent à la société : le comptable ne les gère pas (S154).
@@ -4377,9 +4428,9 @@ Les charges sont des pièces de la société, établissement facultatif (S154). 
   - charges_identifiant_et_numero_uniques : (societe_id, fournisseur_identifiant, numero_piece_cle) où fournisseur_identifiant IS NOT NULL AND numero_piece_cle IS NOT NULL
 - Clés étrangères : 
   - societe_id → societes (id)
-  - deposee_par → users (id)
-  - validee_par_compte → users (id)
-  - renvoyee_par → users (id)
+  - (societe_id, deposee_par) → users (societe_id, id)
+  - validee_par_compte → users (id) ; clé simple : le cabinet lié valide et renvoie les charges du client ; gardée par `charges_comptes_de_la_societe_ou_de_son_cabinet`
+  - renvoyee_par → users (id) ; clé simple : le cabinet lié valide et renvoie les charges du client ; gardée par `charges_comptes_de_la_societe_ou_de_son_cabinet`
   - (societe_id, etablissement_id) → etablissements (societe_id, id)
   - (societe_id, type_de_la_societe_id) → types_de_charge_de_la_societe (societe_id, id)
   - (societe_id, charge_corrigee_id) → charges (societe_id, id)
@@ -4403,6 +4454,8 @@ Les charges sont des pièces de la société, établissement facultatif (S154). 
   - `charges_validee_figee`
   - `charges_validee_jamais_effacee`
   - `charges_correction_d_une_charge_validee`
+  - `charges_comptes_de_la_societe_ou_de_son_cabinet`
+- charges_comptes_de_la_societe_ou_de_son_cabinet : refuse un compte (validee_par_compte, renvoyee_par) qui n'est ni un compte de la société de la ligne ni un compte d'un cabinet que liens_cabinet lie à cette société.
 - validee_par : cabinet, expert_comptable ou proprietaire ; le propriétaire ne valide que quand aucun comptable ne valide les charges de sa société.
 - deposee_par peut être un vendeur, pour ses seules notes de frais (« Charges : déposer mes notes de frais », S82).
 - Si le mois de TVA de la charge est déjà déclaré (S98), l'extourne et la charge nouvelle prennent le mois en cours, sinon le mois de la charge (S94).
@@ -4472,7 +4525,7 @@ Les charges sont des pièces de la société, établissement facultatif (S154). 
   - (charge_id)
 - Clés étrangères : 
   - societe_id → societes (id)
-  - ajoutee_par → users (id)
+  - (societe_id, ajoutee_par) → users (societe_id, id)
   - (societe_id, charge_id) → charges (societe_id, id)
 - Contraintes : 
   - `pieces_de_charge_taille_au_moins_0` : `taille >= 0`
@@ -4515,8 +4568,8 @@ Les charges sont des pièces de la société, établissement facultatif (S154). 
   - (societe_id, id)
 - Clés étrangères : 
   - societe_id → societes (id)
-  - saisi_par → users (id)
-  - verifie_par → users (id)
+  - (societe_id, saisi_par) → users (societe_id, id)
+  - (societe_id, verifie_par) → users (societe_id, id)
 - Contraintes : 
   - `credits_de_tva_cadence_connue` : `cadence IN ('mensuelle', 'trimestrielle')`
   - `credits_de_tva_periode_lisible` : `periode ~ '^[0-9]{4}-(0[1-9]|1[0-2])$' AND (cadence = 'mensuelle' OR substr(periode, 6, 2) IN ('01', '04', '07', '10'))`
@@ -4564,7 +4617,7 @@ Les charges sont des pièces de la société, établissement facultatif (S154). 
   - (uuid)
 - Clés étrangères : 
   - societe_id → societes (id)
-  - (societe_id, saisi_par) → users (societe_id, id) ; ou un compte du cabinet lié, vérifié par « Comptes cités »
+  - saisi_par → users (id) ; clé simple : le compte du cabinet lié saisit la demande ; gardée par `remboursements_credit_tva_compte_de_la_societe_ou_de_son_cabinet`
 - Contraintes : 
   - `remboursements_credit_tva_cadence_connue` : `cadence IN ('mensuelle', 'trimestrielle')`
   - `remboursements_credit_tva_periode_lisible` : `periode ~ '^[0-9]{4}-(0[1-9]|1[0-2])$'`
@@ -4575,7 +4628,9 @@ Les charges sont des pièces de la société, établissement facultatif (S154). 
   - `remboursements_credit_tva_d_une_societe_au_reel`
   - `remboursements_credit_tva_sans_suppression_delete`
   - `remboursements_credit_tva_sans_suppression_truncate`
-- La clé vers users est simple (saisi_par → users (id)) pour admettre le compte du cabinet lié ; « Comptes cités » vérifie qu'il est de la société ou de son cabinet lié.
+  - `remboursements_credit_tva_compte_de_la_societe_ou_de_son_cabinet`
+- remboursements_credit_tva_compte_de_la_societe_ou_de_son_cabinet : refuse un compte (saisi_par) qui n'est ni un compte de la société de la ligne ni un compte d'un cabinet que liens_cabinet lie à cette société.
+- La clé vers users est simple (saisi_par → users (id)) pour admettre le compte du cabinet lié ; le déclencheur remboursements_credit_tva_compte_de_la_societe_ou_de_son_cabinet refuse à l'écriture tout autre compte, et « Comptes cités » vérifie chaque nuit qu'il est de la société ou de son cabinet lié.
 
 ## Partie 11 · Banque de la société
 
@@ -4744,10 +4799,10 @@ Ni le cabinet ni l'expert-comptable déclaré ne voient les graphiques du client
   - (societe_id, jeton)
 - Clés étrangères : 
   - societe_id → societes (id)
-  - user_id → users (id)
+  - (societe_id, user_id) → users (societe_id, id)
 - Contraintes : aucune
 - Déclencheurs : aucun
-- user_id reste une clé simple vers users pour admettre, au module 14, les jetons des gestes sur les charges au nom d'un compte du cabinet lié (partie 3, « Revue des tables ») ; au module 1, le serveur n'y écrit que le compte de la session, de la société. Le contrôle « Compte cité » de cette table (u.societe_id <> t.societe_id) signalerait ce compte du cabinet : le module 14 tranche entre l'exception du lien, comme pour journal_audit, et une clé composée.
+- user_id est une clé composée vers un compte de la société : le serveur n'y écrit que le compte de la session, de la société, et la base refuse le compte d'une autre société. Si le module 14 fait écrire ici les jetons des gestes sur les charges au nom d'un compte du cabinet lié (partie 3, « Revue des tables »), il déclare la clé simple avec sa raison et son déclencheur, comme journal_audit, et le contrôle « Compte cité » de cette table admet alors le cabinet lié.
 - Un jeton déjà traité ne rend son résultat qu'après les mêmes contrôles de portée et d'autorisation qu'une demande neuve (`paiements-et-avoirs.md`).
 
 ### `telechargements_documents`
@@ -4791,13 +4846,15 @@ Ni le cabinet ni l'expert-comptable déclaré ne voient les graphiques du client
   - (uuid)
 - Clés étrangères : 
   - societe_id → societes (id)
-  - demande_par → users (id)
+  - demande_par → users (id) ; clé simple : un compte du cabinet lié demande les pièces des huit cases ; gardée par `telechargements_documents_demandeur_de_la_societe_ou_de_son_cabinet`
   - (societe_id, lien_id) → liens_cabinet (societe_id, id)
 - Contraintes : 
   - `telechargements_documents_nombre_documents_au_moins_0` : `nombre_documents >= 0`
   - `telechargements_documents_taille_au_moins_0` : `taille >= 0`
 - Déclencheurs : 
   - `telechargements_documents_par_la_case_du_lien`
+  - `telechargements_documents_demandeur_de_la_societe_ou_de_son_cabinet`
+- telechargements_documents_demandeur_de_la_societe_ou_de_son_cabinet : refuse un compte (demande_par) qui n'est ni un compte de la société de la ligne ni un compte d'un cabinet que liens_cabinet lie à cette société.
 - telechargements_documents_par_la_case_du_lien : un compte du cabinet ou un expert-comptable déclaré ne demande qu'avec un lien actif, la case cochée et des établissements ouverts au lien ; il ne reçoit que les pièces des huit cases.
 - La liste etablissements (json) est contrôlée par « Références polymorphes » : chaque établissement est de la société de la ligne.
 
@@ -4986,11 +5043,13 @@ La production du cabinet (dossiers, exercices, écritures, rapprochements, révi
   - societe_id → societes (id)
   - (societe_id, dossier_id) → dossiers_cabinet (societe_id, id)
   - (societe_id, signee_cabinet_par) → users (societe_id, id)
-  - signee_client_par → users (id)
+  - signee_client_par → users (id) ; clé simple : le compte du client lié signe la lettre de mission du cabinet ; gardée par `lettres_mission_signataire_du_client_lie`
   - (societe_id, remplacee_par_id) → lettres_mission (societe_id, id)
 - Contraintes : aucune
 - Déclencheurs : 
   - `lettres_mission_signee_figee`
+  - `lettres_mission_signataire_du_client_lie`
+- lettres_mission_signataire_du_client_lie : refuse un signataire du client (signee_client_par) qui n'est pas un compte de la société cliente du dossier, que désigne son lien (liens_cabinet).
 
 ### `missions_dossier`
 
@@ -5791,7 +5850,7 @@ La production du cabinet (dossiers, exercices, écritures, rapprochements, révi
 - Clés étrangères : 
   - societe_id → societes (id)
   - (societe_id, dossier_id) → dossiers_cabinet (societe_id, id)
-  - accord_par → users (id)
+  - accord_par → users (id) ; clé simple : le propriétaire de la société cliente donne l'accord ; gardée par `declarations_fiscales_accord_du_proprietaire`
   - (societe_id, preparee_par) → users (societe_id, id)
   - (societe_id, exercice_id) → exercices_dossier (societe_id, id)
 - Contraintes : 
@@ -6537,9 +6596,11 @@ La production du cabinet (dossiers, exercices, écritures, rapprochements, révi
 - Clés étrangères : 
   - societe_id → societes (id)
   - (societe_id, dossier_id) → dossiers_cabinet (societe_id, id)
-  - signataire_id → users (id)
+  - signataire_id → users (id) ; clé simple : le signataire est un compte du cabinet ou du client lié ; gardée par `signatures_electroniques_signataire_du_cabinet_ou_du_client_lie`
 - Contraintes : aucune
-- Déclencheurs : aucun
+- Déclencheurs : 
+  - `signatures_electroniques_signataire_du_cabinet_ou_du_client_lie`
+- signatures_electroniques_signataire_du_cabinet_ou_du_client_lie : refuse un signataire (signataire_id) qui n'est ni un compte du cabinet (societe_id) ni un compte de la société cliente du dossier, que désigne son lien (liens_cabinet).
 - Le signataire du client a la double authentification (S79).
 
 ## Partie 14 · Échanges entre le cabinet et le client lié (M18)
@@ -6679,14 +6740,16 @@ Ce que le client dépose est de sa société et lui reste à la fin du lien (RG-
   - societe_id → societes (id)
   - (societe_id, dossier_id) → dossiers_cabinet (societe_id, id)
   - (societe_id, posee_par) → users (societe_id, id)
-  - repondue_par → users (id)
+  - repondue_par → users (id) ; clé simple : le compte du client lié répond à la question du cabinet ; gardée par `questions_dossier_reponse_du_client_lie`
   - (client_societe_id, lien_id) → liens_cabinet (societe_id, id)
   - (societe_id, lien_id) → liens_cabinet (cabinet_id, id)
   - (client_societe_id, piece_deposee_id) → pieces_deposees (societe_id, id)
 - Contraintes : 
   - `questions_dossier_reponse_entiere` : `(reponse IS NULL) = (repondue_le IS NULL) AND (reponse IS NULL) = (repondue_par IS NULL)`
   - `questions_dossier_pont_entier` : `piece_deposee_id IS NULL OR (client_societe_id IS NOT NULL AND lien_id IS NOT NULL)`
-- Déclencheurs : aucun
+- Déclencheurs : 
+  - `questions_dossier_reponse_du_client_lie`
+- questions_dossier_reponse_du_client_lie : refuse une réponse (repondue_par) d'un compte qui n'est pas de la société cliente du dossier, que désigne son lien (liens_cabinet).
 
 ### `demandes_documents`
 
@@ -6755,9 +6818,11 @@ Ce que le client dépose est de sa société et lui reste à la fin du lien (RG-
 - Clés étrangères : 
   - societe_id → societes (id)
   - (societe_id, dossier_id) → dossiers_cabinet (societe_id, id)
-  - ouvert_par → users (id)
+  - ouvert_par → users (id) ; clé simple : un compte du cabinet ou du client lié ouvre le fil ; gardée par `fils_messages_ouvert_par_le_cabinet_ou_le_client_lie`
 - Contraintes : aucune
-- Déclencheurs : aucun
+- Déclencheurs : 
+  - `fils_messages_ouvert_par_le_cabinet_ou_le_client_lie`
+- fils_messages_ouvert_par_le_cabinet_ou_le_client_lie : refuse un compte (ouvert_par) qui n'est ni du cabinet (societe_id) ni de la société cliente du dossier, que désigne son lien (liens_cabinet).
 
 ### `messages`
 
@@ -6787,7 +6852,7 @@ Ce que le client dépose est de sa société et lui reste à la fin du lien (RG-
 - Clés étrangères : 
   - societe_id → societes (id)
   - (societe_id, dossier_id) → dossiers_cabinet (societe_id, id)
-  - auteur_id → users (id)
+  - auteur_id → users (id) ; clé simple : un compte du cabinet ou du client lié écrit le message ; gardée par `messages_auteur_du_cabinet_ou_du_client_lie`
   - (societe_id, fil_id) → fils_messages (societe_id, id)
   - (client_societe_id, lien_id) → liens_cabinet (societe_id, id)
   - (societe_id, lien_id) → liens_cabinet (cabinet_id, id)
@@ -6797,6 +6862,8 @@ Ce que le client dépose est de sa société et lui reste à la fin du lien (RG-
   - `messages_ajout_seul_delete`
   - `messages_ajout_seul_truncate`
   - `messages_ajout_seul_update`
+  - `messages_auteur_du_cabinet_ou_du_client_lie`
+- messages_auteur_du_cabinet_ou_du_client_lie : refuse un auteur (auteur_id) qui n'est ni un compte du cabinet (societe_id) ni un compte de la société cliente du dossier, que désigne son lien (liens_cabinet).
 
 ## Partie 15 · Autres missions du cabinet (M19 à M25)
 
@@ -8040,22 +8107,22 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | --- | --- | --- |
 | `societes` | RACINE | 4 |
 | `regimes_tva_societe` | SOCIETE | 3 |
-| `etablissements` | SOCIETE | 6 |
-| `users` | SOCIETE | 3 |
+| `etablissements` | SOCIETE | 11 |
+| `users` | SOCIETE | 4 |
 | `doubles_authentifications` | SOCIETE | 0 |
 | `codes_de_secours` | SOCIETE | 1 |
 | `identifiants` | SOCIETE | 2 |
 | `sirets_etablissements` | SOCIETE | 2 |
 | `periodes_activite` | ETABLISSEMENT | 2 |
-| `affectations` | SOCIETE | 1 |
+| `affectations` | SOCIETE | 4 |
 | `autorisations_affectations` | DERIVEE | 2 |
-| `autorisations_societe` | SOCIETE | 1 |
+| `autorisations_societe` | SOCIETE | 2 |
 | `referentiel_autorisations_etablissement` | GLOBALE | 0 |
 | `referentiel_autorisations_societe` | GLOBALE | 0 |
 | `demandes_inscription` | GLOBALE | 0 |
 | `transmissions_propriete` | SOCIETE | 0 |
 | `sequences_documents` | ETABLISSEMENT | 0 |
-| `journal_audit` | SOCIETE | 3 |
+| `journal_audit` | SOCIETE | 4 |
 | `tetes_journal_audit` | SOCIETE | 2 |
 | `traces_audit` | SOCIETE | 3 |
 | `verifications_societe` | SOCIETE | 3 |
@@ -8068,7 +8135,7 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `dossiers_cabinet` | SOCIETE | 3 |
 | `equipes_dossier` | SOCIETE | 1 |
 | `invitations_cabinet` | SOCIETE | 1 |
-| `liens_cabinet` | SOCIETE | 5 |
+| `liens_cabinet` | SOCIETE | 6 |
 | `autorisations_cabinet` | SOCIETE | 0 |
 | `referentiel_autorisations_cabinet` | GLOBALE | 0 |
 | `partages_dossier` | SOCIETE | 1 |
@@ -8135,17 +8202,17 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `transmissions_pdp` | ETABLISSEMENT | 0 |
 | `evenements_transmission_pdp` | DERIVEE | 0 |
 | `types_de_charge_de_la_societe` | SOCIETE | 0 |
-| `charges` | SOCIETE | 5 |
+| `charges` | SOCIETE | 6 |
 | `lignes_de_charge` | SOCIETE | 2 |
 | `pieces_de_charge` | SOCIETE | 3 |
 | `credits_de_tva` | SOCIETE | 4 |
-| `remboursements_credit_tva` | SOCIETE | 3 |
+| `remboursements_credit_tva` | SOCIETE | 4 |
 | `connexions_bancaires` | SOCIETE | 1 |
 | `comptes_bancaires_societe` | SOCIETE | 0 |
 | `operations_bancaires` | SOCIETE | 3 |
 | `preferences_tableau_de_bord` | SOCIETE | 0 |
 | `actions_traitees_de_la_societe` | SOCIETE | 0 |
-| `telechargements_documents` | SOCIETE | 1 |
+| `telechargements_documents` | SOCIETE | 2 |
 | `notifications` | DERIVEE | 0 |
 | `password_reset_tokens` | TECHNIQUE | 0 |
 | `sessions` | TECHNIQUE | 0 |
@@ -8156,7 +8223,7 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `failed_jobs` | TECHNIQUE | 0 |
 | `exercices_dossier` | SOCIETE | 1 |
 | `parametres_fiscaux_dossier` | SOCIETE | 3 |
-| `lettres_mission` | SOCIETE | 1 |
+| `lettres_mission` | SOCIETE | 2 |
 | `missions_dossier` | SOCIETE | 0 |
 | `vigilances_lcbft` | SOCIETE | 3 |
 | `beneficiaires_effectifs` | SOCIETE | 0 |
@@ -8198,13 +8265,13 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `temps_passes` | SOCIETE | 0 |
 | `honoraires_dossier` | SOCIETE | 0 |
 | `taches_dossier` | SOCIETE | 0 |
-| `signatures_electroniques` | SOCIETE | 0 |
+| `signatures_electroniques` | SOCIETE | 1 |
 | `pieces_deposees` | SOCIETE | 2 |
 | `documents_remis` | SOCIETE | 3 |
-| `questions_dossier` | SOCIETE | 0 |
+| `questions_dossier` | SOCIETE | 1 |
 | `demandes_documents` | SOCIETE | 0 |
-| `fils_messages` | SOCIETE | 0 |
-| `messages` | SOCIETE | 3 |
+| `fils_messages` | SOCIETE | 1 |
+| `messages` | SOCIETE | 4 |
 | `salaries` | SOCIETE | 0 |
 | `contrats_travail` | SOCIETE | 0 |
 | `variables_paie` | SOCIETE | 4 |
@@ -8312,13 +8379,15 @@ select t.id from sirets_etablissements t join etablissements r on r.id = t.etabl
 -- Clé de sa portée
 select 'periodes_activite' where not exists (select 1 from pg_constraint c where c.conrelid = 'periodes_activite'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
 -- Compte cité
-select t.id from periodes_activite t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.ouverte_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
+select t.id from periodes_activite t join users u on u.id = t.ouverte_par where u.societe_id <> t.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from periodes_activite t join affectations a on a.user_id = t.ouverte_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 -- Compte cité
-select t.id from periodes_activite t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.fermee_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
+select t.id from periodes_activite t join users u on u.id = t.fermee_par where u.societe_id <> t.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from periodes_activite t join affectations a on a.user_id = t.fermee_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
+-- Établissement dans la société de la ligne
+select t.id from periodes_activite t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
 ```
 
 #### `affectations`
@@ -8650,6 +8719,8 @@ select t.id from consultations_vies t join etablissements e on e.id = t.etabliss
 select t.id from consultations_vies t join affectations a on a.user_id = t.consultee_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 -- Référence entre lignes
 select t.id from consultations_vies t join clients r on r.id = t.client_id where r.etablissement_id <> t.etablissement_id;
+-- Établissement dans la société de la ligne
+select t.id from consultations_vies t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
 ```
 
 #### `postes_reconnus`
@@ -8665,6 +8736,8 @@ select t.id from postes_reconnus t join affectations a on a.user_id = t.reconnu_
 select t.id from postes_reconnus t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.retire_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from postes_reconnus t join affectations a on a.user_id = t.retire_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
+-- Établissement dans la société de la ligne
+select t.id from postes_reconnus t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
 ```
 
 #### `clotures_caisse`
@@ -8676,6 +8749,8 @@ select 'clotures_caisse' where not exists (select 1 from pg_constraint c where c
 select t.id from clotures_caisse t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.cree_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from clotures_caisse t join affectations a on a.user_id = t.cree_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
+-- Établissement dans la société de la ligne
+select t.id from clotures_caisse t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
 ```
 
 #### `clotures_caisse_personnelles`
@@ -8691,6 +8766,8 @@ select t.id from clotures_caisse_personnelles t join affectations a on a.user_id
 select t.id from clotures_caisse_personnelles t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.fermee_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from clotures_caisse_personnelles t join affectations a on a.user_id = t.fermee_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
+-- Établissement dans la société de la ligne
+select t.id from clotures_caisse_personnelles t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
 ```
 
 #### `clotures_caisse_personnelles_factures`
@@ -8787,6 +8864,8 @@ select t.id from factures t join devis r on r.id = t.devis_id where r.etablissem
 select t.id from factures t join consultations_vies r on r.id = t.consultation_vies_id where r.etablissement_id <> t.etablissement_id;
 -- Référence entre lignes
 select t.id from factures t join clotures_caisse r on r.id = t.cloture_caisse_id where r.etablissement_id <> t.etablissement_id;
+-- Établissement dans la société de la ligne
+select t.id from factures t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
 ```
 
 #### `lignes_facture`
@@ -8813,6 +8892,8 @@ select t.id from preuves_operation t join etablissements e on e.id = t.etablisse
 select t.id from preuves_operation t join affectations a on a.user_id = t.note_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 -- Référence entre lignes
 select t.id from preuves_operation t join factures r on r.id = t.facture_id where r.etablissement_id <> t.etablissement_id;
+-- Établissement dans la société de la ligne
+select t.id from preuves_operation t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
 ```
 
 #### `bordereaux_detaxe`
@@ -8826,6 +8907,8 @@ select t.id from bordereaux_detaxe t join etablissements e on e.id = t.etablisse
 select t.id from bordereaux_detaxe t join affectations a on a.user_id = t.note_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 -- Référence entre lignes
 select t.id from bordereaux_detaxe t join factures r on r.id = t.facture_id where r.etablissement_id <> t.etablissement_id;
+-- Établissement dans la société de la ligne
+select t.id from bordereaux_detaxe t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
 ```
 
 #### `visas_detaxe`
@@ -8839,6 +8922,8 @@ select t.id from visas_detaxe t join etablissements e on e.id = t.etablissement_
 select t.id from visas_detaxe t join affectations a on a.user_id = t.note_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 -- Référence entre lignes
 select t.id from visas_detaxe t join bordereaux_detaxe r on r.id = t.bordereau_detaxe_id where r.etablissement_id <> t.etablissement_id;
+-- Établissement dans la société de la ligne
+select t.id from visas_detaxe t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
 ```
 
 #### `recus_paiement`
@@ -8852,6 +8937,8 @@ select t.id from recus_paiement t join etablissements e on e.id = t.etablissemen
 select t.id from recus_paiement t join affectations a on a.user_id = t.cree_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 -- Référence entre lignes
 select t.id from recus_paiement t join clients r on r.id = t.client_id where r.etablissement_id <> t.etablissement_id;
+-- Établissement dans la société de la ligne
+select t.id from recus_paiement t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
 ```
 
 #### `paiements`
@@ -8869,6 +8956,8 @@ select t.id from paiements t join clients r on r.id = t.client_id where r.etabli
 select t.id from paiements t join paiements r on r.id = t.contre_passe_paiement_id where r.etablissement_id <> t.etablissement_id;
 -- Référence entre lignes
 select t.id from paiements t join recus_paiement r on r.id = t.recu_paiement_id where r.etablissement_id <> t.etablissement_id;
+-- Établissement dans la société de la ligne
+select t.id from paiements t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
 ```
 
 #### `paiement_allocations`
@@ -8906,6 +8995,8 @@ select t.id from avoirs t join affectations a on a.user_id = t.cree_par and a.ro
 select t.id from avoirs t join clients r on r.id = t.client_id where r.etablissement_id <> t.etablissement_id;
 -- Référence entre lignes
 select t.id from avoirs t join clotures_caisse r on r.id = t.cloture_caisse_id where r.etablissement_id <> t.etablissement_id;
+-- Établissement dans la société de la ligne
+select t.id from avoirs t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
 ```
 
 #### `lignes_avoir`
@@ -8945,6 +9036,8 @@ select t.id from paniers_caisse t join etablissements e on e.id = t.etablissemen
 select t.id from paniers_caisse t join affectations a on a.user_id = t.user_id and a.role is not null where a.etablissement_id <> t.etablissement_id;
 -- Référence entre lignes
 select t.id from paniers_caisse t join clients r on r.id = t.client_id where r.etablissement_id <> t.etablissement_id;
+-- Établissement dans la société de la ligne
+select t.id from paniers_caisse t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
 ```
 
 #### `envois_documents`
@@ -8956,6 +9049,8 @@ select 'envois_documents' where not exists (select 1 from pg_constraint c where 
 select t.id from envois_documents t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.envoye_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from envois_documents t join affectations a on a.user_id = t.envoye_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
+-- Établissement dans la société de la ligne
+select t.id from envois_documents t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
 ```
 
 #### `tetes_registre_fiscal`
@@ -8974,6 +9069,8 @@ select 'enregistrements_fiscaux' where not exists (select 1 from pg_constraint c
 select t.id from enregistrements_fiscaux t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.operateur_id where u.societe_id <> e.societe_id and not exists (select 1 from liens_cabinet l where l.societe_id = e.societe_id and l.cabinet_id = u.societe_id);
 -- Compte cité : un membre l'est de cet établissement
 select t.id from enregistrements_fiscaux t join affectations a on a.user_id = t.operateur_id and a.role is not null where a.etablissement_id <> t.etablissement_id;
+-- Établissement dans la société de la ligne
+select t.id from enregistrements_fiscaux t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
 ```
 
 #### `traces_evenements`
@@ -8991,9 +9088,11 @@ select t.enregistrement_fiscal_id from traces_evenements t join enregistrements_
 -- Clé de sa portée
 select 'actions_traitees' where not exists (select 1 from pg_constraint c where c.conrelid = 'actions_traitees'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
 -- Compte cité
-select t.id from actions_traitees t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.user_id where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
+select t.id from actions_traitees t join users u on u.id = t.user_id where u.societe_id <> t.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from actions_traitees t join affectations a on a.user_id = t.user_id and a.role is not null where a.etablissement_id <> t.etablissement_id;
+-- Établissement dans la société de la ligne
+select t.id from actions_traitees t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
 ```
 
 #### `liens_des_devis`
@@ -9009,6 +9108,8 @@ select t.id from liens_des_devis t join affectations a on a.user_id = t.retire_p
 select t.id from liens_des_devis t join devis r on r.id = t.devis_id where r.etablissement_id <> t.etablissement_id;
 -- Référence entre lignes
 select t.id from liens_des_devis t join envois_documents r on r.id = t.envoi_document_id where r.etablissement_id <> t.etablissement_id;
+-- Établissement dans la société de la ligne
+select t.id from liens_des_devis t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
 ```
 
 #### `reponses_des_devis`
@@ -9063,6 +9164,8 @@ select t.id from avoirs_fournisseur t join etablissements e on e.id = t.etabliss
 select t.id from avoirs_fournisseur t join affectations a on a.user_id = t.cree_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 -- Référence entre lignes
 select t.id from avoirs_fournisseur t join factures_achat r on r.id = t.facture_achat_id where r.etablissement_id <> t.etablissement_id;
+-- Établissement dans la société de la ligne
+select t.id from avoirs_fournisseur t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
 ```
 
 #### `lignes_avoir_fournisseur`
@@ -9089,6 +9192,8 @@ select t.id from taux_factures_achat t join etablissements e on e.id = t.etablis
 select t.id from taux_factures_achat t join affectations a on a.user_id = t.ecart_confirme_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 -- Référence entre lignes
 select t.id from taux_factures_achat t join factures_achat r on r.id = t.facture_achat_id where r.etablissement_id <> t.etablissement_id;
+-- Établissement dans la société de la ligne
+select t.id from taux_factures_achat t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
 ```
 
 #### `taux_avoirs_fournisseur`
@@ -9102,6 +9207,8 @@ select t.id from taux_avoirs_fournisseur t join etablissements e on e.id = t.eta
 select t.id from taux_avoirs_fournisseur t join affectations a on a.user_id = t.ecart_confirme_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 -- Référence entre lignes
 select t.id from taux_avoirs_fournisseur t join avoirs_fournisseur r on r.id = t.avoir_fournisseur_id where r.etablissement_id <> t.etablissement_id;
+-- Établissement dans la société de la ligne
+select t.id from taux_avoirs_fournisseur t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
 ```
 
 #### `pieces_fournisseur`
@@ -9117,6 +9224,8 @@ select t.id from pieces_fournisseur t join affectations a on a.user_id = t.ajout
 select t.id from pieces_fournisseur t join factures_achat r on r.id = t.facture_achat_id where r.etablissement_id <> t.etablissement_id;
 -- Référence entre lignes
 select t.id from pieces_fournisseur t join avoirs_fournisseur r on r.id = t.avoir_fournisseur_id where r.etablissement_id <> t.etablissement_id;
+-- Établissement dans la société de la ligne
+select t.id from pieces_fournisseur t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
 ```
 
 #### `inventaires_ouverture`
@@ -9132,6 +9241,8 @@ select t.id from inventaires_ouverture t join affectations a on a.user_id = t.cr
 select t.id from inventaires_ouverture t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.valide_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from inventaires_ouverture t join affectations a on a.user_id = t.valide_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
+-- Établissement dans la société de la ligne
+select t.id from inventaires_ouverture t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
 ```
 
 #### `lignes_inventaire_ouverture`
@@ -9158,6 +9269,8 @@ select t.id from mouvements_stock t join affectations a on a.user_id = t.cree_pa
 select t.id from mouvements_stock t join produits r on r.id = t.produit_id where r.etablissement_id <> t.etablissement_id;
 -- Référence entre lignes
 select t.id from mouvements_stock t join objets_rachetes r on r.id = t.objet_rachete_id where r.etablissement_id <> t.etablissement_id;
+-- Établissement dans la société de la ligne
+select t.id from mouvements_stock t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
 ```
 
 #### `declarations_prealables`
@@ -9242,6 +9355,8 @@ select t.id from mentions_rachat t join objets_rachetes r on r.id = t.objet_rach
 select t.id from mentions_rachat t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.ecrite_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from mentions_rachat t join affectations a on a.user_id = t.ecrite_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
+-- Établissement dans la société de la ligne
+select t.id from mentions_rachat t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
 ```
 
 #### `pieces_rachat`
@@ -9257,6 +9372,8 @@ select t.id from pieces_rachat t join mentions_rachat r on r.id = t.mention_id w
 select t.id from pieces_rachat t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.ajoutee_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from pieces_rachat t join affectations a on a.user_id = t.ajoutee_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
+-- Établissement dans la société de la ligne
+select t.id from pieces_rachat t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
 ```
 
 #### `presentations_livre`
@@ -9270,6 +9387,8 @@ select t.id from presentations_livre t join livres_police r on r.id = t.livre_id
 select t.id from presentations_livre t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.presente_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
 -- Compte cité : un membre l'est de cet établissement
 select t.id from presentations_livre t join affectations a on a.user_id = t.presente_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
+-- Établissement dans la société de la ligne
+select t.id from presentations_livre t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
 ```
 
 #### `connexions_pdp`
@@ -10456,6 +10575,12 @@ Toute référence d'une table d'un établissement vers une autre table d'un éta
 ```sql
 select conrelid::regclass, conname from pg_constraint where contype = 'f' and not convalidated;
 select c.conrelid::regclass, c.conname from pg_constraint c join pg_attribute a on a.attrelid = c.conrelid and a.attnum = c.conkey[1] where c.contype = 'f' and array_length(c.conkey, 1) = 1 and a.attname <> 'etablissement_id' and a.attname <> 'societe_id' and c.confrelid in (select attrelid from pg_attribute where attname = 'etablissement_id') and c.conrelid in (select attrelid from pg_attribute where attname = 'etablissement_id');
+```
+
+Toute clé d'une table d'une société ou d'un établissement vers une table d'une société (users comprise) porte la société de la ligne (« Notation », en tête de ce fichier) : le contrôle refuse toute clé simple vers une table qui a societe_id, hors la clé etablissement_id d'une table d'un établissement sans societe_id et les quatorze clés simples déclarées, chacune gardée par son déclencheur :
+
+```sql
+select c.conrelid::regclass, c.conname from pg_constraint c join pg_attribute a on a.attrelid = c.conrelid and a.attnum = c.conkey[1] where c.contype = 'f' and array_length(c.conkey, 1) = 1 and a.attname not in ('societe_id', 'cabinet_id', 'client_societe_id') and c.confrelid in (select attrelid from pg_attribute where attname = 'societe_id' and not attisdropped) and c.conrelid in (select attrelid from pg_attribute where attname in ('societe_id', 'etablissement_id') and not attisdropped) and not (a.attname = 'etablissement_id' and c.conrelid not in (select attrelid from pg_attribute where attname = 'societe_id' and not attisdropped)) and c.conname not in ('charges_renvoyee_par_foreign', 'charges_validee_par_compte_foreign', 'declarations_fiscales_accord_par_foreign', 'fils_messages_ouvert_par_foreign', 'journal_audit_auteur_id_foreign', 'lettres_mission_signee_client_par_foreign', 'liens_cabinet_demande_par_foreign', 'liens_cabinet_repondu_par_foreign', 'liens_cabinet_termine_par_foreign', 'messages_auteur_id_foreign', 'questions_dossier_repondue_par_foreign', 'remboursements_credit_tva_saisi_par_foreign', 'signatures_electroniques_signataire_id_foreign', 'telechargements_documents_demande_par_foreign');
 ```
 
 ### Déclencheurs

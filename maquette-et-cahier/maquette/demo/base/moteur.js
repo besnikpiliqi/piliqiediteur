@@ -6,7 +6,8 @@
    Ordre de chaque écriture, celui de PostgreSQL : colonnes connues ; défauts et identité ; type et longueur ;
    déclencheurs « avant » de la table, par ordre alphabétique ; NOT NULL ; contrôles, par ordre alphabétique ;
    unicités, dans l'ordre de SCHEMA ; clés étrangères sortantes, puis entrantes (suppression, changement d'une valeur
-   visée).
+   visée). Les déclencheurs différés de la table (base/declencheurs.js) s'inscrivent une fois l'écriture faite, et
+   passent à la fin de la transaction, par ordre d'inscription, sur l'état final, avant qu'elle ne soit validée.
 
    Tout refus d'une règle est un RefusBase qui porte le nom de la règle et la clé refus.<table>.<règle> du catalogue.
    Une erreur qu'aucun geste ne doit atteindre (colonne inconnue, nullité, type, longueur, transaction mal formée) est
@@ -252,6 +253,7 @@ const Moteur = (() => {
       });
     });
     const declencheurs = { insertion: [], modification: [], suppression: [], vidage: [] };
+    const differes = { insertion: [], modification: [], suppression: [], vidage: [] };
     definition.declencheurs.forEach((nomDuDeclencheur) => {
       let resolu;
       try {
@@ -259,9 +261,10 @@ const Moteur = (() => {
       } catch (erreur) {
         throw technique(erreur.message);
       }
-      resolu.moments.forEach((moment) => declencheurs[moment].push(resolu));
+      resolu.moments.forEach((moment) => (resolu.differe ? differes : declencheurs)[moment].push(resolu));
     });
-    Object.values(declencheurs).forEach((liste) => liste.sort((a, b) => (a.nom < b.nom ? -1 : 1)));
+    [...Object.values(declencheurs), ...Object.values(differes)].forEach((liste) => liste.sort((a, b) => (a.nom < b.nom ? -1 : 1)));
+    const figer = (parMoment) => Object.freeze(Object.fromEntries(Object.entries(parMoment).map(([moment, liste]) => [moment, Object.freeze(liste)])));
     return Object.freeze({
       nom,
       definition,
@@ -273,7 +276,8 @@ const Moteur = (() => {
       cles: Object.freeze(cles),
       entrantes: [],
       referencee: false,
-      declencheurs: Object.freeze(Object.fromEntries(Object.entries(declencheurs).map(([moment, liste]) => [moment, Object.freeze(liste)]))),
+      declencheurs: figer(declencheurs),
+      differes: figer(differes),
     });
   }
 
@@ -508,6 +512,7 @@ const Moteur = (() => {
         clones: new Map(),
         changements: [],
         differees: [],
+        declencheursDifferes: [],
         maintenant: horloge(),
         enEchec: null,
         fermee: false,
@@ -550,24 +555,31 @@ const Moteur = (() => {
       });
     }
 
-    function declencher(etatTx, compilee, moment, ancienne, nouvelle) {
-      const vue = vueDesDeclencheurs(etatTx);
-      compilee.declencheurs[moment].forEach((declencheur) => {
-        try {
-          declencheur.verifier(ancienne, nouvelle, vue);
-        } catch (erreur) {
-          if (erreur instanceof RefusBase) {
-            if (erreur.regle !== declencheur.nom || erreur.table !== compilee.nom) {
-              throw technique(`le déclencheur ${declencheur.nom} a levé le refus d'une autre règle : ${erreur.table}.${erreur.regle}`);
-            }
-            throw erreur;
+    /** Fait passer un déclencheur : seul le refus de sa propre règle, ou une erreur technique, en sort tel quel. */
+    function verifierUnDeclencheur(etatTx, compilee, declencheur, ancienne, nouvelle) {
+      try {
+        declencheur.verifier(ancienne, nouvelle, vueDesDeclencheurs(etatTx));
+      } catch (erreur) {
+        if (erreur instanceof RefusBase) {
+          if (erreur.regle !== declencheur.nom || erreur.table !== compilee.nom) {
+            throw technique(`le déclencheur ${declencheur.nom} a levé le refus d'une autre règle : ${erreur.table}.${erreur.regle}`);
           }
-          if (erreur instanceof ErreurTechnique) {
-            throw erreur;
-          }
-          throw technique(`déclencheur ${declencheur.nom} : ${erreur && erreur.message ? erreur.message : String(erreur)}`);
+          throw erreur;
         }
-      });
+        if (erreur instanceof ErreurTechnique) {
+          throw erreur;
+        }
+        throw technique(`déclencheur ${declencheur.nom} : ${erreur && erreur.message ? erreur.message : String(erreur)}`);
+      }
+    }
+
+    function declencher(etatTx, compilee, moment, ancienne, nouvelle) {
+      compilee.declencheurs[moment].forEach((declencheur) => verifierUnDeclencheur(etatTx, compilee, declencheur, ancienne, nouvelle));
+    }
+
+    /** Inscrit les déclencheurs différés de l'écriture faite, qui passeront à la fin de la transaction. */
+    function differer(etatTx, compilee, moment, ancienne, nouvelle) {
+      compilee.differes[moment].forEach((declencheur) => etatTx.declencheursDifferes.push(Object.freeze({ compilee, declencheur, ancienne, nouvelle })));
     }
 
     function controler(compilee, ligne) {
@@ -700,6 +712,9 @@ const Moteur = (() => {
           etatTx.differees.push({ cle, table, cleDeLaLigne });
         }
       });
+      if (declencheurs) {
+        differer(etatTx, compilee, 'insertion', null, ligne);
+      }
       etatTx.changements.push(Object.freeze({ type: 'insertion', table, cle: clePublique(compilee, ligne), ligne }));
       return ligne;
     }
@@ -760,6 +775,7 @@ const Moteur = (() => {
         }
       });
       verifierEntrantes(etatTx, compilee, ancienne, nouvelle);
+      differer(etatTx, compilee, 'modification', ancienne, nouvelle);
       etatTx.changements.push(Object.freeze({ type: 'modification', table, cle: clePublique(compilee, nouvelle), ligne: nouvelle }));
       return nouvelle;
     }
@@ -782,6 +798,7 @@ const Moteur = (() => {
       indexerLigne(compilee, etat, ancienne, -1);
       etat.lignes.delete(cleDeLaLigne);
       verifierEntrantes(etatTx, compilee, ancienne, null);
+      differer(etatTx, compilee, 'suppression', ancienne, null);
       etatTx.changements.push(Object.freeze({ type: 'suppression', table, cle: clePublique(compilee, ancienne), ligne: ancienne }));
     }
 
@@ -884,6 +901,9 @@ const Moteur = (() => {
         if (etatTx.enEchec !== null) {
           throw etatTx.enEchec;
         }
+        etatTx.declencheursDifferes.forEach(({ compilee, declencheur, ancienne, nouvelle }) => {
+          verifierUnDeclencheur(etatTx, compilee, declencheur, ancienne, nouvelle);
+        });
         etatTx.differees.forEach(({ cle, table, cleDeLaLigne }) => {
           const ligne = etatDe(etatTx, table).lignes.get(cleDeLaLigne);
           if (ligne !== undefined) {

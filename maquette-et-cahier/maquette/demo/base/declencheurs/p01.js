@@ -1,6 +1,7 @@
-/* Déclencheurs de la partie 1 de cahier/2 (socle) : les douze déclencheurs nommés du module 1 et les options des
-   colonnes figées dont la phrase change la règle. Chacun suit sa phrase de cahier/2, citée au-dessus de son code ;
-   chaque branche de la phrase a son motif (parametres.motif du refus). */
+/* Déclencheurs de la partie 1 de cahier/2 (socle) : les vingt-deux déclencheurs nommés de ses tables au module 1, dont
+   deux différés (users_administrateur_avec_une_portee et affectations_portee_de_l_administrateur, qui passent à la fin
+   de la transaction), et les options des colonnes figées dont la phrase change la règle. Chacun suit sa phrase de
+   cahier/2, citée au-dessus de son code ; chaque branche de la phrase a son motif (parametres.motif du refus). */
 (() => {
   'use strict';
 
@@ -14,6 +15,11 @@
   const FAMILLE_ARTICLES = 'articles';
   const STATUTS_DE_FIN_DE_RELATION = ['revoquee', 'resiliee'];
   const STATUTS_QUI_FERMENT_LES_SESSIONS = ['suspendu', 'retire'];
+  const COLONNES_DE_L_ADRESSE = ['adresse', 'complement_adresse', 'code_postal', 'code_commune', 'ville'];
+  const COLONNES_D_UN_ETABLISSEMENT_FERME = ['motif_fermeture', 'siret_libere_le', 'proprietaire_vend', 'updated_at'];
+  const COLONNES_D_UNE_REOUVERTURE = ['statut', 'motif_fermeture', 'updated_at'];
+  const DELAIS_DE_RELANCE = { nombreMaximal: 5, joursMinimum: 1, joursMaximum: 365 };
+  const CASE_DES_PARAMETRES_DE_LA_SOCIETE = 'societe.parametres.gerer';
 
   /** Le rôle de société du compte `id`, ou '' s'il n'existe pas (la clé étrangère refuse alors l'écriture). */
   function roleDuCompte(tx, id) {
@@ -118,6 +124,108 @@
     },
   });
 
+  /** Les colonnes que l'écriture change, dans l'ordre de la ligne. */
+  function colonnesChangees(ancienne, nouvelle) {
+    return Object.keys(nouvelle).filter((colonne) => !DECLENCHEURS.memeValeur(ancienne[colonne], nouvelle[colonne]));
+  }
+
+  /* etablissements_siret_du_siren : « refuse, à l'insertion comme à la modification, un SIRET qui ne commence pas par
+     le SIREN de la société de l'établissement ; une société absente est refusée par la clé societe_id. » Un SIRET vide
+     est refusé par NOT NULL, après les déclencheurs. */
+  DECLENCHEURS.ajouter('etablissements_siret_du_siren', {
+    table: 'etablissements',
+    moments: ['insertion', 'modification'],
+    verifier(ancienne, nouvelle, tx) {
+      const societe = tx.un('societes', nouvelle.societe_id);
+      if (societe === null || typeof nouvelle.siret !== 'string') {
+        return;
+      }
+      if (!nouvelle.siret.startsWith(societe.siren)) {
+        throw DECLENCHEURS.refus('etablissements', 'etablissements_siret_du_siren', 'hors_du_siren');
+      }
+    },
+  });
+
+  /* etablissements_delais_relance_forme : « refuse des délais de relance (delais_relance) qui ne sont pas une liste de
+     1 à 5 nombres entiers de jours, chacun de 1 à 365 et plus grand que le précédent. » Une liste vide de valeur est
+     refusée par NOT NULL, après les déclencheurs. */
+  DECLENCHEURS.ajouter('etablissements_delais_relance_forme', {
+    table: 'etablissements',
+    moments: ['insertion', 'modification'],
+    verifier(ancienne, nouvelle) {
+      const delais = nouvelle.delais_relance;
+      if (delais === null) {
+        return;
+      }
+      const enForme = Array.isArray(delais) && delais.length >= 1 && delais.length <= DELAIS_DE_RELANCE.nombreMaximal
+        && delais.every((jours, rang) => Number.isSafeInteger(jours) && jours >= DELAIS_DE_RELANCE.joursMinimum
+          && jours <= DELAIS_DE_RELANCE.joursMaximum && (rang === 0 || jours > delais[rang - 1]));
+      if (!enForme) {
+        throw DECLENCHEURS.refus('etablissements', 'etablissements_delais_relance_forme', 'hors_forme');
+      }
+    },
+  });
+
+  /* etablissements_ferme_en_lecture_seule : « refuse toute modification d'un établissement fermé (statut ferme avant
+     l'écriture), hors sa réouverture, qui ne change que statut (vers actif), motif_fermeture et updated_at ; resté
+     fermé, il ne change que pour passer motif_fermeture à cession, poser siret_libere_le, décocher « Je vends moi-même
+     ici » (proprietaire_vend, de vrai à faux) et écrire updated_at. » */
+  DECLENCHEURS.ajouter('etablissements_ferme_en_lecture_seule', {
+    table: 'etablissements',
+    moments: ['modification'],
+    verifier(ancienne, nouvelle) {
+      const regle = 'etablissements_ferme_en_lecture_seule';
+      if (ancienne.statut !== 'ferme') {
+        return;
+      }
+      const changees = colonnesChangees(ancienne, nouvelle);
+      const reouverture = nouvelle.statut === 'actif';
+      const permises = reouverture ? COLONNES_D_UNE_REOUVERTURE : COLONNES_D_UN_ETABLISSEMENT_FERME;
+      const figee = changees.find((colonne) => !permises.includes(colonne));
+      if (figee !== undefined) {
+        throw DECLENCHEURS.refus('etablissements', regle, 'colonne_figee', { colonne: figee });
+      }
+      if (reouverture) {
+        return;
+      }
+      if (changees.includes('motif_fermeture') && nouvelle.motif_fermeture !== 'cession') {
+        throw DECLENCHEURS.refus('etablissements', regle, 'motif_autre_que_cession');
+      }
+      if (changees.includes('proprietaire_vend') && nouvelle.proprietaire_vend !== false) {
+        throw DECLENCHEURS.refus('etablissements', regle, 'vente_du_proprietaire_cochee');
+      }
+    },
+  });
+
+  /* etablissements_cede_ne_se_rouvre_pas : « refuse qu'un établissement fermé pour une cession (motif_fermeture cession
+     avant l'écriture) change de statut ou de motif : il ne se rouvre jamais. » */
+  DECLENCHEURS.ajouter('etablissements_cede_ne_se_rouvre_pas', {
+    table: 'etablissements',
+    moments: ['modification'],
+    verifier(ancienne, nouvelle) {
+      if (ancienne.motif_fermeture === 'cession' && (nouvelle.statut !== ancienne.statut || nouvelle.motif_fermeture !== 'cession')) {
+        throw DECLENCHEURS.refus('etablissements', 'etablissements_cede_ne_se_rouvre_pas', 'cede');
+      }
+    },
+  });
+
+  /* etablissements_adresse_du_repertoire : « refuse tout changement de l'adresse, du complément, du code postal, de la
+     commune (code_commune) et de la ville, sauf pour un établissement en diffusion partielle (diffusion_partielle avant
+     l'écriture) et dans l'écriture qui change son SIRET (déménagement, contrôlé au répertoire Sirene). » */
+  DECLENCHEURS.ajouter('etablissements_adresse_du_repertoire', {
+    table: 'etablissements',
+    moments: ['modification'],
+    verifier(ancienne, nouvelle) {
+      if (ancienne.diffusion_partielle === true || !DECLENCHEURS.memeValeur(ancienne.siret, nouvelle.siret)) {
+        return;
+      }
+      const changee = COLONNES_DE_L_ADRESSE.find((colonne) => !DECLENCHEURS.memeValeur(ancienne[colonne], nouvelle[colonne]));
+      if (changee !== undefined) {
+        throw DECLENCHEURS.refus('etablissements', 'etablissements_adresse_du_repertoire', 'hors_diffusion_partielle', { colonne: changee });
+      }
+    },
+  });
+
   /* users_expert_comptable_de_sa_declaration : « refuse un compte expert_comptable non retiré dont la déclaration
      (comptes_expert_comptable, puis liens_cabinet) n'est plus en attente, ou qui n'a pas d'adresse, et tout compte qui
      prend ou quitte le rôle expert_comptable ; un compte encore sans ligne de comptes_expert_comptable passe, cette
@@ -209,6 +317,24 @@
       }
       if (!augmente && nouvelle.acces_redonne_le !== null && !DECLENCHEURS.memeValeur(nouvelle.acces_redonne_le, ancienne.acces_redonne_le)) {
         throw DECLENCHEURS.refus('users', regle, 'acces_redonne_sans_fermeture');
+      }
+    },
+  });
+
+  /* users_administrateur_avec_une_portee : « différé à la fin de la transaction : refuse un compte inséré ou modifié
+     qui est encore administrateur à la fin de la transaction sans aucune affectation, ni à tous les établissements ni
+     à une sélection. » Le compte se relit à la fin de la transaction : son rôle d'alors fait foi. */
+  DECLENCHEURS.ajouter('users_administrateur_avec_une_portee', {
+    table: 'users',
+    moments: ['insertion', 'modification'],
+    differe: true,
+    verifier(ancienne, nouvelle, tx) {
+      const compte = tx.un('users', nouvelle.id);
+      if (compte === null || compte.role_societe !== 'administrateur') {
+        return;
+      }
+      if (tx.lire('affectations', { user_id: compte.id }).length === 0) {
+        throw DECLENCHEURS.refus('users', 'users_administrateur_avec_une_portee', 'sans_affectation');
       }
     },
   });
@@ -310,6 +436,63 @@
     },
   });
 
+  /* affectations_dans_un_etablissement_ouvert : « dans un établissement qui n'est pas actif (fermé ou suspendu),
+     refuse l'insertion et la suppression d'une affectation avec un rôle (responsable, vendeur ou observateur), et tout
+     changement du rôle ou du compte d'une affectation qui en a un : l'équipe d'un établissement fermé ne change plus.
+     Les affectations sans rôle d'un administrateur ou d'un membre du cabinet n'en sont pas. » L'établissement d'une
+     affectation ne change jamais (affectations_etablissement_jamais_change). */
+  DECLENCHEURS.ajouter('affectations_dans_un_etablissement_ouvert', {
+    table: 'affectations',
+    moments: ['insertion', 'modification', 'suppression'],
+    verifier(ancienne, nouvelle, tx) {
+      let motif;
+      if (ancienne === null) {
+        motif = nouvelle.role === null ? null : 'membre_ajoute';
+      } else if (nouvelle === null) {
+        motif = ancienne.role === null ? null : 'membre_retire';
+      } else {
+        const equipeChangee = !DECLENCHEURS.memeValeur(ancienne.role, nouvelle.role) || !DECLENCHEURS.memeValeur(ancienne.user_id, nouvelle.user_id);
+        motif = equipeChangee && (ancienne.role !== null || nouvelle.role !== null) ? 'role_ou_compte_change' : null;
+      }
+      const etablissementId = (ancienne === null ? nouvelle : ancienne).etablissement_id;
+      if (motif === null || etablissementId === null) {
+        return;
+      }
+      const etablissement = tx.un('etablissements', etablissementId);
+      if (etablissement !== null && etablissement.statut !== 'actif') {
+        throw DECLENCHEURS.refus('affectations', 'affectations_dans_un_etablissement_ouvert', motif);
+      }
+    },
+  });
+
+  /* affectations_portee_de_l_administrateur : « différé à la fin de la transaction : pour le compte de chaque
+     affectation supprimée, ou dont le compte change, refuse qu'un compte encore administrateur à la fin de la
+     transaction reste sans affectation, ou garde societe.parametres.gerer sans son affectation à tous les
+     établissements. » */
+  DECLENCHEURS.ajouter('affectations_portee_de_l_administrateur', {
+    table: 'affectations',
+    moments: ['modification', 'suppression'],
+    differe: true,
+    verifier(ancienne, nouvelle, tx) {
+      const regle = 'affectations_portee_de_l_administrateur';
+      if (nouvelle !== null && DECLENCHEURS.memeValeur(ancienne.user_id, nouvelle.user_id)) {
+        return;
+      }
+      const compte = tx.un('users', ancienne.user_id);
+      if (compte === null || compte.role_societe !== 'administrateur') {
+        return;
+      }
+      const affectations = tx.lire('affectations', { user_id: compte.id });
+      if (affectations.length === 0) {
+        throw DECLENCHEURS.refus('affectations', regle, 'administrateur_sans_affectation');
+      }
+      const gereLesParametres = tx.lire('autorisations_societe', { user_id: compte.id, autorisation: CASE_DES_PARAMETRES_DE_LA_SOCIETE }).length > 0;
+      if (gereLesParametres && !affectations.some((affectation) => affectation.etablissement_id === null)) {
+        throw DECLENCHEURS.refus('affectations', regle, 'parametres_sans_acces_a_tous');
+      }
+    },
+  });
+
   /* autorisations_affectations_sans_responsable : « refuse sur l'affectation d'un responsable toute case autre que
      documents.telecharger, tableau_de_bord.graphiques et charges.ajouter, que le propriétaire coche seul ;
      tableau_de_bord.graphiques et charges.ajouter sur l'affectation d'un vendeur ou d'un observateur ;
@@ -375,6 +558,21 @@
     verifier(ancienne, nouvelle, tx) {
       if (roleDuCompte(tx, nouvelle.user_id) !== 'administrateur') {
         throw DECLENCHEURS.refus('autorisations_societe', 'autorisations_societe_administrateur_seul', 'compte_non_administrateur');
+      }
+    },
+  });
+
+  /* autorisations_societe_parametres_avec_tous : « refuse societe.parametres.gerer pour un compte qui n'a pas
+     d'affectation à tous les établissements (affectation sans établissement). » */
+  DECLENCHEURS.ajouter('autorisations_societe_parametres_avec_tous', {
+    table: 'autorisations_societe',
+    moments: ['insertion', 'modification'],
+    verifier(ancienne, nouvelle, tx) {
+      if (nouvelle.autorisation !== CASE_DES_PARAMETRES_DE_LA_SOCIETE) {
+        return;
+      }
+      if (tx.lire('affectations', (affectation) => affectation.user_id === nouvelle.user_id && affectation.etablissement_id === null).length === 0) {
+        throw DECLENCHEURS.refus('autorisations_societe', 'autorisations_societe_parametres_avec_tous', 'sans_acces_a_tous');
       }
     },
   });

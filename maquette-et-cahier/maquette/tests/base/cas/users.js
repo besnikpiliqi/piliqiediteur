@@ -2,7 +2,21 @@
 'use strict';
 
 const ecrire = (ctx, fn) => ctx.moteur.transaction((tx) => fn(tx, ctx));
-const nouveau = (societe, role, surcharges = {}) => (tx, ctx) => tx.inserer('users', ctx.compte(ctx.ids[societe], role, 'Nouveau Compte', typeof surcharges === 'function' ? surcharges(ctx) : surcharges));
+/**
+ * Un nouveau compte de la société ; un administrateur reçoit dans la même transaction son affectation à tous les
+ * établissements (users_administrateur_avec_une_portee le veut à la fin de la transaction).
+ */
+const nouveau = (societe, role, surcharges = {}) => (tx, ctx) => {
+  const compte = tx.inserer('users', ctx.compte(ctx.ids[societe], role, 'Nouveau Compte', typeof surcharges === 'function' ? surcharges(ctx) : surcharges));
+  if (compte.role_societe === 'administrateur') {
+    affecterATous(tx, compte);
+  }
+  return compte;
+};
+/** L'affectation sans rôle, à tous les établissements, d'un administrateur. */
+const affecterATous = (tx, compte) => tx.inserer('affectations', { societe_id: compte.societe_id, user_id: compte.id, etablissement_id: null, role: null });
+/** Un administrateur inséré seul, sans aucune affectation. */
+const administrateurSeul = (tx, ctx) => tx.inserer('users', ctx.compte(ctx.ids.A, 'administrateur', 'Administrateur Seul'));
 const modifier = (cle, valeurs) => (tx, ctx) => tx.modifier('users', ctx.ids[cle], typeof valeurs === 'function' ? valeurs(ctx) : valeurs);
 
 /** Une nouvelle société, sans propriétaire, dont l'id se retrouve par son SIREN. */
@@ -16,18 +30,19 @@ const proprietaireDeLaNouvelleSociete = (surcharges) => (tx, ctx) => tx.inserer(
   ...ctx.compte(idDeLaNouvelleSociete(tx, ctx), 'proprietaire', 'Nina Neuve'), ...surcharges,
 });
 
-/** adminTousA ne garde que son autorisation de société : son affectation à tous les établissements et ses cases partent. */
-function sansAffectationDAdminTousA(ctx) {
-  ecrire(ctx, (tx) => {
-    tx.supprimer('autorisations_affectations', { affectation_id: ctx.ids.affAdminTousA, autorisation: 'client.view' });
-    tx.supprimer('autorisations_affectations', { affectation_id: ctx.ids.affAdminTousA, autorisation: 'produit.view' });
-    tx.supprimer('affectations', ctx.ids.affAdminTousA);
-  });
+/**
+ * adminTousA ne garde que son autorisation de société : son affectation à tous les établissements et ses cases partent,
+ * dans la transaction du cas (un administrateur ne reste jamais sans affectation à la fin d'une transaction).
+ */
+function sansAffectationDAdminTousA(tx, ctx) {
+  tx.supprimer('autorisations_affectations', { affectation_id: ctx.ids.affAdminTousA, autorisation: 'client.view' });
+  tx.supprimer('autorisations_affectations', { affectation_id: ctx.ids.affAdminTousA, autorisation: 'produit.view' });
+  tx.supprimer('affectations', ctx.ids.affAdminTousA);
 }
 
 module.exports = {
   table: 'users',
-  valide: (ctx) => ctx.compte(ctx.ids.A, 'administrateur', 'Nouvel Administrateur', { cree_par: ctx.ids.pA }),
+  valide: (ctx) => ctx.compte(ctx.ids.A, 'membre', 'Nouveau Membre', { cree_par: ctx.ids.pA }),
   regles: {
     users_statut_connu: {
       refusees: [
@@ -43,7 +58,7 @@ module.exports = {
     },
     users_pkey: {
       refusees: [{ titre: 'un compte chargé avec l\'id d\'un autre', charger: (ctx) => [['users', [{ id: ctx.ids.adminTousA, ...ctx.compte(ctx.ids.A, 'administrateur', 'Double') }]]] }],
-      permises: [{ titre: 'un compte chargé avec un id libre', charger: (ctx) => [['users', [{ id: ctx.ids.mcC + 1, ...ctx.compte(ctx.ids.A, 'administrateur', 'Libre') }]]] }],
+      permises: [{ titre: 'un compte chargé avec un id libre', charger: (ctx) => [['users', [{ id: ctx.ids.mcC + 1, ...ctx.compte(ctx.ids.A, 'membre', 'Libre') }]]] }],
     },
     users_uuid_unique: {
       refusees: [{ titre: 'l\'uuid d\'un compte d\'une autre société', ecrire: (tx, ctx) => nouveau('A', 'administrateur', { uuid: tx.un('users', ctx.ids.pB).uuid })(tx, ctx) }],
@@ -70,7 +85,7 @@ module.exports = {
         { titre: 'le propriétaire d\'une nouvelle société', avant: nouvelleSociete, ecrire: proprietaireDeLaNouvelleSociete({}) },
         {
           titre: 'un nouveau propriétaire après que l\'ancien a quitté ce rôle',
-          avant: (ctx) => ecrire(ctx, modifier('pA', { role_societe: 'administrateur', email: null, email_verified_at: null })),
+          avant: (ctx) => ecrire(ctx, (tx) => affecterATous(tx, tx.modifier('users', ctx.ids.pA, { role_societe: 'administrateur', email: null, email_verified_at: null }))),
           ecrire: nouveau('A', 'proprietaire', { email: 'paule.ardent@exemple.fr', email_verified_at: '2027-12-03T08:00:00.000Z' }),
         },
       ],
@@ -128,8 +143,10 @@ module.exports = {
         {
           titre: 'un administrateur qui n\'a qu\'une autorisation de société et devient propriétaire',
           motif: 'droits_d_un_compte_sans_droits',
-          avant: sansAffectationDAdminTousA,
-          ecrire: modifier('adminTousA', { role_societe: 'proprietaire' }),
+          ecrire: (tx, ctx) => {
+            sansAffectationDAdminTousA(tx, ctx);
+            return tx.modifier('users', ctx.ids.adminTousA, { role_societe: 'proprietaire' });
+          },
         },
         { titre: 'un membre du cabinet dans une entreprise', motif: 'membre_cabinet_hors_d_un_cabinet', ecrire: nouveau('A', 'membre_cabinet') },
         { titre: 'un administrateur dans un cabinet', motif: 'role_d_entreprise_dans_un_cabinet', ecrire: nouveau('C', 'administrateur') },
@@ -152,8 +169,10 @@ module.exports = {
         {
           titre: 'un administrateur qui n\'a qu\'une autorisation de société et devient membre',
           motif: 'membre_avec_des_droits_d_administrateur',
-          avant: sansAffectationDAdminTousA,
-          ecrire: modifier('adminTousA', { role_societe: 'membre' }),
+          ecrire: (tx, ctx) => {
+            sansAffectationDAdminTousA(tx, ctx);
+            return tx.modifier('users', ctx.ids.adminTousA, { role_societe: 'membre' });
+          },
         },
         { titre: 'le propriétaire d\'une nouvelle société, adresse non confirmée', motif: 'adresse_du_proprietaire_non_confirmee', avant: nouvelleSociete, ecrire: proprietaireDeLaNouvelleSociete({ email: 'nina@exemple.fr' }) },
         { titre: 'un propriétaire dont le mot de passe est l\'identifiant', motif: 'mot_de_passe_identifiant_interdit', ecrire: modifier('pA', { mot_de_passe_est_l_identifiant: true }) },
@@ -161,23 +180,74 @@ module.exports = {
         { titre: 'un expert-comptable dont le mot de passe est l\'identifiant', motif: 'mot_de_passe_identifiant_interdit', ecrire: modifier('ecA', { mot_de_passe_est_l_identifiant: true }) },
       ],
       permises: [
-        { titre: 'un administrateur sans droits encore', ecrire: nouveau('A', 'administrateur') },
+        { titre: 'un administrateur affecté à tous les établissements, sans autorisation de société', ecrire: nouveau('A', 'administrateur') },
         { titre: 'un membre du cabinet dans le cabinet', ecrire: nouveau('C', 'membre_cabinet') },
         { titre: 'un propriétaire sans adresse', avant: nouvelleSociete, ecrire: proprietaireDeLaNouvelleSociete({}) },
         { titre: 'un propriétaire à l\'adresse confirmée', avant: nouvelleSociete, ecrire: proprietaireDeLaNouvelleSociete({ email: 'nina@exemple.fr', email_verified_at: '2027-12-03T08:00:00.000Z' }) },
         { titre: 'un membre dont le mot de passe est l\'identifiant', ecrire: modifier('obsA1', { mot_de_passe_est_l_identifiant: true }) },
         {
-          titre: 'un administrateur sans affectation ni autorisation qui devient propriétaire, la place libre',
-          avant: (ctx) => {
-            sansAffectationDAdminTousA(ctx);
-            ecrire(ctx, (tx) => {
-              tx.supprimer('autorisations_societe', { user_id: ctx.ids.adminTousA, autorisation: 'societe.etablissements.gerer' });
-              tx.modifier('users', ctx.ids.pA, { role_societe: 'administrateur' });
-            });
+          titre: 'un administrateur sans affectation ni autorisation qui devient propriétaire, la place libre (l\'ancien propriétaire devient administrateur affecté)',
+          ecrire: (tx, ctx) => {
+            sansAffectationDAdminTousA(tx, ctx);
+            tx.supprimer('autorisations_societe', { user_id: ctx.ids.adminTousA, autorisation: 'societe.etablissements.gerer' });
+            affecterATous(tx, tx.modifier('users', ctx.ids.pA, { role_societe: 'administrateur' }));
+            return tx.modifier('users', ctx.ids.adminTousA, { role_societe: 'proprietaire' });
           },
-          ecrire: modifier('adminTousA', { role_societe: 'proprietaire' }),
         },
-        { titre: 'un membre sans affectation qui devient administrateur', avant: (ctx) => ecrire(ctx, nouveau('A', 'membre')), ecrire: (tx) => tx.modifier('users', tx.lire('users', { name: 'Nouveau Compte' })[0].id, { role_societe: 'administrateur' }) },
+        {
+          titre: 'un membre sans affectation qui devient administrateur avec son affectation',
+          avant: (ctx) => ecrire(ctx, nouveau('A', 'membre')),
+          ecrire: (tx) => affecterATous(tx, tx.modifier('users', tx.lire('users', { name: 'Nouveau Compte' })[0].id, { role_societe: 'administrateur' })),
+        },
+      ],
+    },
+    users_nom_non_vide: {
+      refusees: [
+        { titre: 'un nom vide', ecrire: nouveau('A', 'membre', { name: '' }) },
+        { titre: 'un nom fait d\'espaces', ecrire: nouveau('A', 'membre', { name: '   ' }) },
+        { titre: 'un nom vidé ensuite', ecrire: modifier('vendA1', { name: ' ' }) },
+      ],
+      permises: [
+        { titre: 'un nom d\'une lettre', ecrire: nouveau('A', 'membre', { name: 'V' }) },
+        { titre: 'un nom changé', ecrire: modifier('vendA1', { name: 'Vera Vendeuse-Martin' }) },
+      ],
+    },
+    users_administrateur_avec_une_portee: {
+      refusees: [
+        { titre: 'un administrateur créé sans affectation', motif: 'sans_affectation', ecrire: administrateurSeul },
+        {
+          titre: 'un administrateur créé avec son affectation, retirée dans la même transaction',
+          motif: 'sans_affectation',
+          ecrire: (tx, ctx) => {
+            const compte = administrateurSeul(tx, ctx);
+            tx.supprimer('affectations', affecterATous(tx, compte).id);
+            return compte;
+          },
+        },
+        {
+          titre: 'un membre sans affectation qui devient administrateur sans affectation',
+          motif: 'sans_affectation',
+          avant: (ctx) => ecrire(ctx, nouveau('A', 'membre')),
+          ecrire: (tx) => tx.modifier('users', tx.lire('users', { name: 'Nouveau Compte' })[0].id, { role_societe: 'administrateur' }),
+        },
+        { titre: 'le propriétaire qui devient administrateur sans affectation', motif: 'sans_affectation', ecrire: modifier('pA', { role_societe: 'administrateur', email: null, email_verified_at: null }) },
+      ],
+      permises: [
+        { titre: 'un administrateur créé avec son affectation à tous les établissements', ecrire: nouveau('A', 'administrateur') },
+        {
+          titre: 'un administrateur créé avec une affectation à une sélection, écrite après lui',
+          ecrire: (tx, ctx) => {
+            const compte = administrateurSeul(tx, ctx);
+            tx.inserer('affectations', { societe_id: ctx.ids.A, user_id: compte.id, etablissement_id: ctx.ids.A2, role: null });
+            return compte;
+          },
+        },
+        {
+          titre: 'un administrateur créé sans affectation qui devient membre avant la fin de la transaction',
+          ecrire: (tx, ctx) => tx.modifier('users', administrateurSeul(tx, ctx).id, { role_societe: 'membre' }),
+        },
+        { titre: 'un administrateur affecté renommé', ecrire: modifier('adminSelA', { name: 'Agnès Sélection-Martin' }) },
+        { titre: 'un administrateur affecté suspendu', ecrire: modifier('adminTousA', { statut: 'suspendu', numero_des_sessions: 1 }) },
       ],
     },
     users_sessions_fermees_sans_retour: {

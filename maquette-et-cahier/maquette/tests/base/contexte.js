@@ -166,7 +166,7 @@ function ecrireLeMonde(moteur) {
     }).id;
     ids.siretA1 = tx.inserer('sirets_etablissements', { societe_id: ids.A, etablissement_id: ids.A1, siret: SIRETS.A1, reserve_le: maintenant }).id;
     ids.siretB1 = tx.inserer('sirets_etablissements', { societe_id: ids.B, etablissement_id: ids.B1, siret: SIRETS.B1, reserve_le: maintenant }).id;
-    ids.periodeA1 = tx.inserer('periodes_activite', { etablissement_id: ids.A1, debut: '2027-01-01T00:00:00.000Z', ouverte_par: ids.pA, ouverte_par_nom: 'Paule Ardent' }).id;
+    ids.periodeA1 = tx.inserer('periodes_activite', { societe_id: ids.A, etablissement_id: ids.A1, debut: '2027-01-01T00:00:00.000Z', ouverte_par: ids.pA, ouverte_par_nom: 'Paule Ardent' }).id;
     ids.sequenceA1 = tx.inserer('sequences_documents', { etablissement_id: ids.A1, type_document: 'facture', period_key: '2027', prefixe: 'F2027-' }).id;
     ids.sequenceProduitA2 = tx.inserer('sequences_documents', { etablissement_id: ids.A2, type_document: 'produit' }).id;
 
@@ -184,7 +184,7 @@ function ecrireLeMonde(moteur) {
     ids.teteSocA = tx.inserer('tetes_journal_audit', { societe_id: ids.A, etablissement_id: null, categorie: 'acces', sequence: 2, empreinte: empreinte(1) }).id;
     ids.teteA1 = tx.inserer('tetes_journal_audit', { societe_id: ids.A, etablissement_id: ids.A1, categorie: 'operations', sequence: 1, empreinte: empreinte(2) }).id;
     ids.actionA1 = tx.inserer('actions_traitees', {
-      etablissement_id: ids.A1, jeton: uuidFictif(1), action: 'vente', user_id: ids.vendA1, empreinte_demande: empreinte(10), created_at: maintenant,
+      societe_id: ids.A, etablissement_id: ids.A1, jeton: uuidFictif(1), action: 'vente', user_id: ids.vendA1, empreinte_demande: empreinte(10), created_at: maintenant,
     }).id;
     ids.actionSocA = tx.inserer('actions_traitees_de_la_societe', {
       societe_id: ids.A, jeton: uuidFictif(2), action: 'equipe.inviter', user_id: ids.pA, empreinte_demande: empreinte(11), created_at: maintenant,

@@ -403,7 +403,7 @@ test('vider une table visée par une clé d\'une autre table est refusé, avant 
   const { moteur, ids } = monde();
   assert.throws(() => moteur.transaction((tx) => tx.vider('users')), (erreur) => {
     assert.equal(erreur.name, 'RefusBase');
-    assert.equal(erreur.regle, 'actions_traitees_de_la_societe_user_id_foreign');
+    assert.equal(erreur.regle, 'actions_traitees_de_la_societe_societe_id_user_id_foreign');
     assert.equal(erreur.table, 'actions_traitees_de_la_societe');
     assert.equal(erreur.parametres.motif, 'vidage');
     return true;
@@ -608,6 +608,83 @@ test('numéros de document : suivis, par clé, sans trou après une annulation',
   assert.equal(sequence.created_at, INSTANT_DU_MONDE);
   assert.equal(moteur.transaction((tx) => [tx.numeroSuivant(ids.A2, 'avoir', '2027'), tx.numeroSuivant(ids.A2, 'avoir', '2027')]).resultat.join(','), '1,2');
   assert.throws(() => moteur.transaction((tx) => tx.numeroSuivant(999999, 'facture', '2027')), refusBase('sequences_documents_etablissement_id_foreign', 'cible_absente'));
+});
+
+/* ---------- Déclencheurs différés ---------- */
+
+/**
+ * Un moteur d'essai dont la table parents a un déclencheur différé, parents_code_final : il relit la ligne à la fin de
+ * la transaction et refuse un parent dont le code commence encore par « M » ; chaque appel est noté dans `appels`.
+ */
+function moteurAvecUnDifere() {
+  const base = chargerLaBase({ parties: false });
+  const appels = [];
+  base.DECLENCHEURS.ajouter('parents_code_final', {
+    table: 'parents',
+    moments: ['insertion', 'modification', 'suppression'],
+    differe: true,
+    verifier(ancienne, nouvelle, tx) {
+      appels.push({ ancienne: ancienne === null ? null : ancienne.code, nouvelle: nouvelle === null ? null : nouvelle.code });
+      const ligne = tx.un('parents', (nouvelle === null ? ancienne : nouvelle).id);
+      if (ligne !== null && ligne.code.startsWith('M')) {
+        throw base.DECLENCHEURS.refus('parents', 'parents_code_final', 'code_final');
+      }
+    },
+  });
+  const schema = schemaDEssai();
+  schema.tables.parents.declencheurs = ['parents_code_final'];
+  return { ...moteurDEssai({ base, schema }), appels };
+}
+
+test('déclencheur différé : il passe à la fin de la transaction, une fois par écriture, et lit l\'état final', () => {
+  const { moteur, appels } = moteurAvecUnDifere();
+  const parent = moteur.transaction((tx) => {
+    const ligne = tx.inserer('parents', { groupe: 1, code: 'MAUV' });
+    assert.equal(appels.length, 0, 'rien ne passe pendant la transaction');
+    tx.modifier('parents', ligne.id, { code: 'BON' });
+    return ligne;
+  }).resultat;
+  assert.deepEqual(simple(appels), [{ ancienne: null, nouvelle: 'MAUV' }, { ancienne: 'MAUV', nouvelle: 'BON' }], 'chaque écriture garde ses deux lignes');
+  assert.equal(moteur.un('parents', parent.id).code, 'BON');
+  appels.length = 0;
+  moteur.transaction((tx) => tx.supprimer('parents', parent.id));
+  assert.deepEqual(simple(appels), [{ ancienne: 'BON', nouvelle: null }]);
+  assert.equal(moteur.un('parents', parent.id), null);
+});
+
+test('déclencheur différé : son refus à la fin annule toute la transaction, même les écritures faites après', () => {
+  const { moteur } = moteurAvecUnDifere();
+  const premier = inserer(moteur, 'parents', { groupe: 1, code: 'P1' });
+  const avant = JSON.stringify([moteur.lignes('parents'), moteur.lignes('enfants')]);
+  const compteur = moteur.compteurs().parents;
+  assert.throws(() => moteur.transaction((tx) => {
+    tx.modifier('parents', premier.id, { code: 'MAUV' });
+    tx.inserer('enfants', { parent_simple: premier.id });
+    return 'la fonction est allée au bout';
+  }), refusBase('parents_code_final', 'code_final'));
+  assert.equal(JSON.stringify([moteur.lignes('parents'), moteur.lignes('enfants')]), avant);
+  assert.ok(moteur.compteurs().enfants >= 1, 'le compteur de l\'enfant a avancé et ne recule pas');
+  assert.equal(moteur.compteurs().parents, compteur);
+  assert.throws(() => inserer(moteur, 'parents', { groupe: 1, code: 'MAUV' }), refusBase('parents_code_final', 'code_final'));
+  assert.equal(moteur.lignes('parents').length, 1);
+});
+
+test('déclencheur différé : charger le fait passer avec les déclencheurs, pas sans eux', () => {
+  const { moteur, appels } = moteurAvecUnDifere();
+  moteur.charger([['parents', [{ id: 1, groupe: 1, code: 'M1' }]]]);
+  assert.equal(appels.length, 0, 'sans les déclencheurs, rien ne passe');
+  assert.equal(moteur.un('parents', 1).code, 'M1');
+  assert.throws(() => moteur.charger([['parents', [{ id: 2, groupe: 1, code: 'M2' }]]], { declencheurs: true }), refusBase('parents_code_final', 'code_final'));
+  assert.equal(moteur.un('parents', 2), null);
+  moteur.charger([['parents', [{ id: 3, groupe: 1, code: 'P3' }]]], { declencheurs: true });
+  assert.equal(moteur.un('parents', 3).code, 'P3');
+});
+
+test('déclencheur différé : appliquer (le rejeu du journal) ne le fait pas passer, comme les autres déclencheurs', () => {
+  const { moteur, appels } = moteurAvecUnDifere();
+  moteur.appliquer([{ type: 'insertion', table: 'parents', cle: 1, ligne: { id: 1, groupe: 1, code: 'MAUV' } }]);
+  assert.equal(appels.length, 0);
+  assert.equal(moteur.un('parents', 1).code, 'MAUV');
 });
 
 /* ---------- Lectures ---------- */

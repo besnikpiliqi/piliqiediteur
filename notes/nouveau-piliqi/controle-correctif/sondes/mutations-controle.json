@@ -1,0 +1,145 @@
+[
+ {
+  "nom": "O1 une seconde écriture de la session en attente est acceptée",
+  "fichier": "demo/base/session.js",
+  "avant": "        if (enAttente !== null) {\n          throw new ErreurTechnique('une écriture de la session attend déjà",
+  "apres": "        if (false) {\n          throw new ErreurTechnique('une écriture de la session attend déjà",
+  "commande": [
+   "bash",
+   "-c",
+   "node --test tests/base/*.test.js"
+  ]
+ },
+ {
+  "nom": "O2 effacer pendant l'écriture efface le stockage (la session écrite) au lieu d'oublier la session d'avant",
+  "fichier": "demo/base/session.js",
+  "avant": "    if (enAttente !== null) {\n      enAttente.avant = null;\n      return;\n    }",
+  "apres": "",
+  "commande": [
+   "bash",
+   "-c",
+   "node --test tests/base/*.test.js"
+  ]
+ },
+ {
+  "nom": "O3 la validation du geste ne valide pas l'écriture de la session",
+  "fichier": "demo/base/serveur.js",
+  "avant": "              ecriture.valider();",
+  "apres": "",
+  "commande": [
+   "bash",
+   "-c",
+   "node --test tests/base/*.test.js"
+  ]
+ },
+ {
+  "nom": "O4 la réponse du rejeu (confirmation comprise) hors de la lecture seule",
+  "fichier": "demo/base/serveur.js",
+  "avant": "return tx.enLectureSeule(() => repondre(tx, definition, geste, donnees, rejouer(tx, definition, portee, deja, completes, session, outils), true, outils.lire));",
+  "apres": "return repondre(tx, definition, geste, donnees, tx.enLectureSeule(() => rejouer(tx, definition, portee, deja, completes, session, outils)), true, outils.lire);",
+  "commande": [
+   "bash",
+   "-c",
+   "node --test tests/base/*.test.js"
+  ]
+ },
+ {
+  "nom": "O5 une référence null de la forme est refusée",
+  "fichier": "demo/base/serveur.js",
+  "avant": "      if (valeur === null) {\n        return;\n      }\n      if (typeof valeur !== 'string') {",
+  "apres": "      if (typeof valeur !== 'string') {",
+  "commande": [
+   "bash",
+   "-c",
+   "node --test tests/base/*.test.js"
+  ]
+ },
+ {
+  "nom": "O6 Lire : tout compte de la société lit la vue de l'équipe",
+  "fichier": "demo/base/lire.js",
+  "avant": "if (compte.id === c.portee.user_id || estProprietaire(c)) {",
+  "apres": "if (compte.societe_id === c.portee.societe_id || estProprietaire(c)) {",
+  "commande": [
+   "bash",
+   "-c",
+   "node --test tests/base/*.test.js"
+  ]
+ },
+ {
+  "nom": "O7 Lire : le mémo d'un appel partagé entre les appels",
+  "fichier": "demo/base/lire.js",
+  "avant": "    function ici(table, filtre) {\n      const memo = new Map();",
+  "apres": "    const MEMO_PARTAGE = new Map();\n    function ici(table, filtre) {\n      const memo = MEMO_PARTAGE;",
+  "commande": [
+   "bash",
+   "-c",
+   "node --test tests/base/*.test.js"
+  ]
+ },
+ {
+  "nom": "O8 verrouiller passe en lecture seule",
+  "fichier": "demo/base/moteur.js",
+  "avant": "verrouiller: ecrire('verrouiller', (table, cle) => {",
+  "apres": "verrouiller: garder((table, cle) => {",
+  "commande": [
+   "bash",
+   "-c",
+   "node --test tests/base/*.test.js"
+  ]
+ },
+ {
+  "nom": "O9 vider passe en lecture seule",
+  "fichier": "demo/base/moteur.js",
+  "avant": "vider: ecrire('vider', (table) => vider(etatTx, table)),",
+  "apres": "vider: garder((table) => vider(etatTx, table)),",
+  "commande": [
+   "bash",
+   "-c",
+   "node --test tests/base/*.test.js"
+  ]
+ },
+ {
+  "nom": "O10 donneesSeules sans contrôle de cycle",
+  "fichier": "demo/base/serveur.js",
+  "avant": "if (typeof valeur !== 'object' || parents.includes(valeur) || (",
+  "apres": "if (typeof valeur !== 'object' || (",
+  "commande": [
+   "bash",
+   "-c",
+   "node --test tests/base/*.test.js"
+  ]
+ },
+ {
+  "nom": "O11 donneesSeules accepte les symboles",
+  "fichier": "demo/base/serveur.js",
+  "avant": "    if (Object.getOwnPropertySymbols(valeur).length > 0) {\n      return false;\n    }",
+  "apres": "",
+  "commande": [
+   "bash",
+   "-c",
+   "node --test tests/base/*.test.js"
+  ]
+ },
+ {
+  "nom": "O12 une référence vise une table sans uuid",
+  "fichier": "demo/base/gestes.js",
+  "avant": " || !aUnUuid(sorte.reference)) {",
+  "apres": ") {",
+  "commande": [
+   "bash",
+   "-c",
+   "node --test tests/base/*.test.js"
+  ]
+ },
+ {
+  "nom": "O13 le rejeu publie une ligne que l'auteur ne voit pas",
+  "fichier": "demo/base/serveur.js",
+  "avant": "if (rejoue && lecteur.un(type, id) === null) {",
+  "apres": "if (false) {",
+  "commande": [
+   "bash",
+   "-c",
+   "node --test tests/base/*.test.js"
+  ]
+ }
+]

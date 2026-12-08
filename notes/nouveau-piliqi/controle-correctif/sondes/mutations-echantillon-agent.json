@@ -1,0 +1,186 @@
+[
+ {
+  "nom": "E3-M1 la lecture seule ne refuse rien",
+  "fichier": "demo/base/moteur.js",
+  "avant": "if (etatTx.lectureSeule) {",
+  "apres": "if (false) {",
+  "tests": [
+   "tests/base/moteur.test.js",
+   "tests/base/jetons.test.js"
+  ]
+ },
+ {
+  "nom": "E3-M4 les contrôles et la cible hors de la lecture seule",
+  "fichier": "demo/base/serveur.js",
+  "avant": "tx.enLectureSeule(() => controler(tx, definition, geste, demande))",
+  "apres": "controler(tx, definition, geste, demande)",
+  "tests": [
+   "tests/base/jetons.test.js"
+  ]
+ },
+ {
+  "nom": "E3-M5 le rejeu hors de la lecture seule",
+  "fichier": "demo/base/serveur.js",
+  "avant": "return tx.enLectureSeule(() => repondre(",
+  "apres": "return ((f) => f())(() => repondre(",
+  "tests": [
+   "tests/base/jetons.test.js"
+  ]
+ },
+ {
+  "nom": "E3-M6 la cible rend n'importe quoi",
+  "fichier": "demo/base/serveur.js",
+  "avant": "if (!donneesSeules(cible)) {",
+  "apres": "if (false) {",
+  "tests": [
+   "tests/base/jetons.test.js"
+  ]
+ },
+ {
+  "nom": "E2-M3 un champ hors de la forme sort",
+  "fichier": "demo/base/serveur.js",
+  "avant": "if (!Object.prototype.hasOwnProperty.call(forme, champ)) {",
+  "apres": "if (false) {",
+  "tests": [
+   "tests/base/jetons.test.js"
+  ]
+ },
+ {
+  "nom": "E2-M4 la forme ne tient que le rejeu",
+  "fichier": "demo/base/serveur.js",
+  "avant": "const champs = definition.reponse === null ? autres",
+  "apres": "const champs = definition.reponse === null || !rejoue ? autres",
+  "tests": [
+   "tests/base/jetons.test.js"
+  ]
+ },
+ {
+  "nom": "E2-M5 une référence ne se relit pas dans la portée",
+  "fichier": "demo/base/serveur.js",
+  "avant": "if (lecteur.parUuid(sorte.reference, valeur) === null) {",
+  "apres": "if (false) {",
+  "tests": [
+   "tests/base/jetons.test.js"
+  ]
+ },
+ {
+  "nom": "E1-M1 l'action lit les droits de l'auteur par tx.lire",
+  "fichier": "demo/base/serveur.js",
+  "avant": "lire: (table, filtre) => sansLesDroitsDeLAuteur(tx, auteurId, table, tx.lire(table, filtre)),",
+  "apres": "lire: (table, filtre) => tx.lire(table, filtre),",
+  "tests": [
+   "tests/base/jetons.test.js"
+  ]
+ },
+ {
+  "nom": "E1-M4 l'action reçoit la transaction sans garde",
+  "fichier": "demo/base/serveur.js",
+  "avant": "definition.action(transactionDeLAction(tx, session.user_id)",
+  "apres": "definition.action(((t) => t)(tx)",
+  "tests": [
+   "tests/base/jetons.test.js"
+  ]
+ },
+ {
+  "nom": "E1-M6 C9 ne voit plus RefusAutorisation",
+  "fichier": "outils/verifier.py",
+  "avant": "        (re.compile(r'(?<![\\w$.])RefusAutorisation\\b'), 'RefusAutorisation'),\n",
+  "apres": "",
+  "tests": [
+   "tests/base/verifier.test.js"
+  ]
+ },
+ {
+  "nom": "N2-M1 l'onglet lit la session écrite avant la validation",
+  "fichier": "demo/base/session.js",
+  "avant": "texte = enAttente.avant;",
+  "apres": "texte = stockage.getItem(CLE);",
+  "tests": [
+   "tests/base/session.test.js"
+  ]
+ },
+ {
+  "nom": "N2-M2 l'effacement refusé ne marque rien",
+  "fichier": "demo/base/session.js",
+  "avant": "annulee = true;",
+  "apres": "annulee = false;",
+  "tests": [
+   "tests/base/session.test.js"
+  ]
+ },
+ {
+  "nom": "N2-M5 un geste suivant remet la session annulée",
+  "fichier": "demo/base/session.js",
+  "avant": "const avant = annulee ? null : stockage.getItem(CLE);",
+  "apres": "const avant = stockage.getItem(CLE);",
+  "tests": [
+   "tests/base/session.test.js"
+  ]
+ },
+ {
+  "nom": "CPT-M1 le compteur se lit en direct",
+  "fichier": "demo/base/serveur.js",
+  "avant": "appeler.appels = () => Object.freeze([...appels]);",
+  "apres": "appeler.appels = () => appels;",
+  "tests": [
+   "tests/base/serveur.test.js"
+  ]
+ },
+ {
+  "nom": "CPT-M2 le rattrapage tait son échec",
+  "fichier": "demo/base/serveur.js",
+  "avant": "return porte.rattraper();",
+  "apres": "return porte.rattraper().catch(() => null);",
+  "tests": [
+   "tests/base/serveur.test.js",
+   "tests/base/persistance.test.js"
+  ]
+ },
+ {
+  "nom": "C7-M1 this passe",
+  "fichier": "outils/verifier.py",
+  "avant": "    (re.compile(r'(?<![\\w$.])this\\b'), 'this'),\n",
+  "apres": "",
+  "tests": [
+   "tests/base/verifier.test.js"
+  ]
+ },
+ {
+  "nom": "C7-M4 le mode strict n'est plus exigé",
+  "fichier": "outils/verifier.py",
+  "avant": "if not MODE_STRICT_EN_TETE.match(lire(chemin)):",
+  "apres": "if False:",
+  "tests": [
+   "tests/base/verifier.test.js"
+  ]
+ },
+ {
+  "nom": "LP01-M1 LP-01 rend la valeur à tout lecteur",
+  "fichier": "demo/base/lectures-permises.js",
+  "avant": "const voitLEquipe = moi.role_societe === 'proprietaire';",
+  "apres": "const voitLEquipe = true;",
+  "tests": [
+   "tests/base/lectures-permises.test.js"
+  ]
+ },
+ {
+  "nom": "LP01-M3 Lire : le responsable lit tout compte de son établissement",
+  "fichier": "demo/base/lire.js",
+  "avant": "c.roleIci() === 'responsable' && ROLES_VUS_PAR_LE_RESPONSABLE.includes(roleIciDe(c, compte))",
+  "apres": "c.roleIci() === 'responsable'",
+  "tests": [
+   "tests/base/lectures-permises.test.js",
+   "tests/base/isolation.test.js"
+  ]
+ },
+ {
+  "nom": "LP01-M6 Lire : la vue de l'équipe recopiée comme une valeur",
+  "fichier": "demo/base/lire.js",
+  "avant": "projetee[element.cle] = voitLEquipe(memo, ligne) ? valeur : null;",
+  "apres": "projetee[element.cle] = valeur;",
+  "tests": [
+   "tests/base/lectures-permises.test.js",
+   "tests/base/isolation.test.js"
+  ]
+ }
+]

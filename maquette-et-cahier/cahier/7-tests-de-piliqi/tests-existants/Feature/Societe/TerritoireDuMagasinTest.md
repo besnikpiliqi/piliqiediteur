@@ -33,7 +33,7 @@
 - **Ligne** : 103
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_diffusion_partielle_seules_la_voie_et_le_complement_se_tapent`
+- **Clé** : `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_diffusion_partielle_seuls_la_voie_le_complement_et_le_code_postal_se_tapent`
 - **Données de départ** : aides : `ouvrirUneSocieteSituee()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun ; constantes lues : `FORT_DE_FRANCE`.
 - **Geste** : `$this->modifier($magasin, ['adresse' => '12 rue Victor Hugo', 'code_postal' => '97200', 'ville' => 'Fort-de-France'])` ; `$this->modifier($magasin, ['code_postal' => '75001', 'ville' => 'Paris'])`.
 - **Ce qui change** :

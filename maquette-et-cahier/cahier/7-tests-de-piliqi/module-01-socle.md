@@ -1373,9 +1373,12 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     Rien n’a été modifié. »), sans nom de règle, de table ni de SQLSTATE à l'écran ; base inchangée (lignes de
     `etablissements` et des tables qu'écrit le cas comptées avant et après).
   - Chaque cas permis : la ligne est écrite et se relit telle quelle ; rien d'autre ne change.
-  - Le geste refuse avant la base avec `refus.etablissements.territoire_change` (« Cette adresse est dans un autre
-    territoire : un déménagement qui change de territoire passe par un nouvel établissement. ») :
-    `tests/Feature/Tenancy/ModifierUnEtablissementTest` · `test_demenagement_dans_un_autre_territoire`.
+  - Le geste refuse avant la base avec `refus.etablissements.commune_du_repertoire` (« La commune et la ville de
+    l’établissement sont celles du répertoire Sirene : elles ne changent qu’avec son SIRET. Un déménagement dans une
+    autre commune passe par un changement de SIRET. ») ou, pour un code postal d'un autre territoire,
+    `refus.etablissements.commune_et_code_postal` (« Le code postal n’est pas dans le même territoire que la commune
+    de l’établissement au répertoire Sirene. ») : `tests/Feature/Tenancy/ModifierUnEtablissementTest` ·
+    `test_demenagement_dans_un_autre_territoire`.
 - **Variantes d'isolation** : sans objet : la règle ne lit que la ligne écrite et sa propre société.
 
 ### `tests/Feature/Tenancy/ReglesDeLaBase/EtablissementTest` · `test_etablissements_activite_gardee_par_ses_documents`
@@ -1517,10 +1520,11 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Cas refusés (fournisseur de données, un cas par ligne) : renommer un établissement fermé ; cocher une activité
     d'un établissement fermé ; suspendre un établissement fermé ; renommer un établissement à sa réouverture ; passer
     d'une fermeture temporaire à une cessation ; effacer le motif sans rouvrir ; cocher « Je vends moi-même ici » dans
-    un établissement fermé.
-  - Cas permis : rouvrir un établissement fermé temporairement ; rouvrir un établissement fermé pour cessation ;
-    passer une fermeture à une cession ; libérer le SIRET d'un établissement fermé ; décocher « Je vends moi-même ici
-    » dans un établissement fermé ; renommer un établissement suspendu ; renommer un établissement ouvert.
+    un établissement fermé ; poser l'instant de la vérification au répertoire d'un établissement qui reste fermé.
+  - Cas permis : rouvrir un établissement fermé temporairement ; rouvrir un établissement en posant l'instant de sa
+    vérification au répertoire Sirene ; rouvrir un établissement fermé pour cessation ; passer une fermeture à une
+    cession ; libérer le SIRET d'un établissement fermé ; décocher « Je vends moi-même ici » dans un établissement
+    fermé ; renommer un établissement suspendu ; renommer un établissement ouvert.
 - **Geste** : `INSERT` ou `UPDATE` de `etablissements` qui écrit chaque cas, par une requête SQL directe
   (`DB::statement`), hors des actions et des scopes, sous le compte de l'application.
 - **Résultat attendu** :
@@ -1578,10 +1582,17 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     changer la colonne complement_adresse sans changer de SIRET ; changer la colonne code_postal sans changer de SIRET
     ; changer la colonne code_commune sans changer de SIRET ; changer la colonne ville sans changer de SIRET ; effacer
     la ville d'un établissement qui n'est pas en diffusion partielle ; changer l'adresse en passant en diffusion
-    partielle dans la même écriture.
+    partielle dans la même écriture ; changer la colonne code_commune d'un établissement en diffusion partielle sans
+    changer de SIRET ; changer la colonne ville d'un établissement en diffusion partielle sans changer de SIRET ;
+    changer la ville en sortant de la diffusion partielle (l'ancienne ligne y était) ; effacer la commune d'un
+    établissement en diffusion partielle.
   - Cas permis : changer l'adresse avec le SIRET (déménagement) ; changer l'adresse d'un établissement en diffusion
-    partielle ; changer l'adresse en sortant de la diffusion partielle (l'ancienne ligne y était) ; écrire la même
-    adresse ; créer un établissement avec son adresse.
+    partielle ; changer l'adresse en sortant de la diffusion partielle (l'ancienne ligne y était) ; changer la commune
+    et la ville d'un établissement en diffusion partielle avec le SIRET (déménagement) ; écrire la même commune et la
+    même ville d'un établissement en diffusion partielle ; écrire la même adresse ; créer un établissement avec son
+    adresse.
+  - « changer l'adresse d'un établissement en diffusion partielle » écrit la voie, le complément et le code postal,
+    jamais la ville ; « changer l'adresse en sortant de la diffusion partielle » écrit la voie et le code postal.
 - **Geste** : `INSERT` ou `UPDATE` de `etablissements` qui écrit chaque cas, par une requête SQL directe
   (`DB::statement`), hors des actions et des scopes, sous le compte de l'application.
 - **Résultat attendu** :
@@ -1593,10 +1604,14 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Chaque cas permis : la ligne est écrite et se relit telle quelle ; rien d'autre ne change.
   - Le geste refuse avant la base avec `refus.etablissements.adresse_du_repertoire` (« L’adresse, la commune et le
     code postal de l’établissement sont ceux du répertoire Sirene : ils ne se modifient pas ici. Un déménagement passe
-    par un changement de SIRET. ») : `tests/Feature/Tenancy/ModifierUnEtablissementTest` ·
+    par un changement de SIRET. ») ou, pour la commune ou la ville d'un établissement en diffusion partielle,
+    `refus.etablissements.commune_du_repertoire` (« La commune et la ville de l’établissement sont celles du
+    répertoire Sirene : elles ne changent qu’avec son SIRET. Un déménagement dans une autre commune passe par un
+    changement de SIRET. ») : `tests/Feature/Tenancy/ModifierUnEtablissementTest` ·
     `test_adresse_du_repertoire_hors_diffusion_partielle` ; `tests/Feature/Tenancy/CreerUnEtablissementTest` ·
     `test_adresse_du_repertoire_hors_diffusion_partielle` ; `tests/Feature/Tenancy/CreerUnEtablissementTest` ·
-    `test_champs_du_repertoire_refuses_de_l_ecran`.
+    `test_champs_du_repertoire_refuses_de_l_ecran` ; `tests/Feature/Tenancy/ModifierUnEtablissementTest` ·
+    `test_diffusion_partielle_voie_complement_et_code_postal`.
 - **Variantes d'isolation** : sans objet : la règle ne lit que la ligne écrite et sa propre société.
 
 ### `tests/Feature/Authorization/ReglesDeLaBase/UserTest` · `test_users_pkey`
@@ -7706,8 +7721,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     un compte (« Nommer responsable », « Redonner l'accès », « Suspendre », « Réactiver », « Retirer », « Réintégrer
     », le passage de vendeur à observateur et inversement (« Rôle et autorisations »), « Afficher l'identifiant », les
     cases quand au moins une se change pour l'auteur) ; sur un établissement (créer un vendeur, un observateur, un
-    responsable, fermer, rouvrir, « Je vends moi-même ici », activités, nom, code) ; dans la société (créer un
-    établissement).
+    responsable, fermer, rouvrir, « Je vends moi-même ici », activités, nom, code, voie, complément et code postal
+    d'un établissement en diffusion partielle) ; dans la société (créer un établissement, créer un administrateur).
 - **Geste** : pour chaque session, chaque compte et chaque établissement de sa société, puis un compte et un
   établissement d'une autre société : lire les gestes proposés (les boutons et les entrées des menus ⋯ que la page
   rend), puis appeler la route de chaque geste proposé avec une saisie valable (le mot de passe de la session, le
@@ -7748,11 +7763,35 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - L. Ferrand : sur `FDF`, seulement la création d'un compte de responsable, la fermeture et le nom ; ni le code ni
     les activités (l'accès à tous manque) ; sur `LYO`, hors de sa portée, aucun geste ; dans la société, pas « Créer
     un établissement » ; chacun de ces gestes cachés est refusé par sa route.
+  - « Créer un administrateur » n'est proposé qu'au propriétaire d'une société de type « Entreprise » ; L. Fontaine
+    (administrateur) ne l'a pas, et sa route le refuse : `refus.autorisation` (autorisation `proprietaire`, « Votre
+    compte n’a pas l’autorisation « Propriétaire de la société ». »), HTTP 403.
   - Sans session : aucun geste sur un compte, un établissement ni dans la société ; chaque route renvoie à la
     connexion.
 - **Variantes d'isolation** :
   - Ce test est lui-même la variante : chaque compte de chaque société des données fictives, sur les lignes de sa
     société, de ses établissements et d'une autre société.
+
+### `tests/Feature/Authorization/GestesProposesTest` · `test_afficher_un_ecran_n_ecrit_rien`
+
+- **Lot** : L11 ; chaque lot ajoute ses écrans.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `ecrans.md` · Afficher un écran ou proposer un geste n'écrit
+  - `ecrans.md` · Un écran de l'espace courant que le compte
+  - `CLAUDE.md` · 8. Écrans et gestes : pas de maquette,
+- **Données de départ** :
+  - `JeuDesEcransDuModule1` (« Données du module 1 ») ; chaque compte dans chacun de ses espaces.
+- **Geste** : ouvrir chaque page du module 1 (« Comptes », fiche d'un compte, « Établissements », fiche d'un
+  établissement, création d'un établissement, journal d'audit) pour chaque compte, sur chaque compte et chaque
+  établissement de sa société, et sur un compte et un établissement d'une autre société.
+- **Résultat attendu** :
+  - L'empreinte de toute la base (nombre de lignes et contenu de chaque table) est la même avant et après.
+  - La policy n'écrit jamais : une écriture dans une policy lève une exception, journalisée, et la page rend une
+    erreur technique, jamais une écriture silencieuse.
+- **Variantes d'isolation** :
+  - Chaque compte de chaque société, sur ses lignes et sur celles d'une autre société : aucune page ne change la base,
+    qu'elle s'ouvre, soit refusée ou introuvable.
 
 ### `tests/Feature/Authorization/ReferentielDesAutorisationsTest` · `test_referentiels_ecrits_par_leur_migration`
 
@@ -7792,8 +7831,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Geste** : P choisit la tuile de cette entrée et appelle `POST /societe/{societe}/etablissements` (espace de la
   société ; `POST /cabinet/etablissements` dans un cabinet) ; le client n'envoie que le SIRET (tapé dans « Saisir un
   NIC » ou celui d'une tuile), le nom, le code, les activités, l'e-mail, « Je vends moi-même ici » avec le mot de
-  passe, et, en diffusion partielle seulement, la voie et le complément d'adresse (ici : nom « Cave Ferrand · Terreaux
-  », code `cav`, « Revente d'articles », e-mail « Terreaux@Exemple.fr »).
+  passe, et, en diffusion partielle seulement, la voie, le complément d'adresse et le code postal (ici : nom « Cave
+  Ferrand · Terreaux », code `cav`, « Revente d'articles », e-mail « Terreaux@Exemple.fr »).
 - **Résultat attendu** :
   - Un établissement de A : SIRET = SIREN de A + NIC 00038 ; adresse « 5 place des Terreaux », complément vide, code
     postal 69001, commune 69381, ville « Lyon », territoire `metropole`, code d'activité `47.25Z` et nomenclature
@@ -7809,8 +7848,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** :
   - Autre société : P de B tape le NIC 00038 : le SIRET composé porte le SIREN de B, sans entrée au répertoire
     (réponse « non trouvé ») : `refus.etablissements.siret_inconnu_au_repertoire` (« Ce SIRET est inconnu au
-    répertoire Sirene de l’INSEE : vérifiez le NIC de l’établissement. ») ; l'entrée de A n'est jamais demandée pour
-    B.
+    répertoire Sirene de l’INSEE : l’établissement ne peut être ni créé ni rouvert dans PILIQI. À la création,
+    vérifiez le NIC saisi. ») ; l'entrée de A n'est jamais demandée pour B.
   - Compte d'un cabinet (L46 ajoute la variante) : CP et CS du cabinet C, lié à A, tentent la création d'un
     établissement de A sur une ligne de A depuis l'espace du cabinet : `page.introuvable` (« Page introuvable. »),
     HTTP 404, la même réponse qu'un uuid qui n'existe pas ; aucun compte d'un cabinet n'ouvre l'espace de la société
@@ -7840,12 +7879,12 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     voie, ni complément, ni code postal ; commune 69266, Villeurbanne ; 47.11G en NAF 2025).
 - **Geste** : P appelle `POST /societe/{societe}/etablissements` (espace de la société ; `POST
   /cabinet/etablissements` dans un cabinet) pour chacune des deux entrées en ajoutant à la demande, un champ à la fois
-  puis tous ensemble : `code_postal = 97150`, `code_commune = 97801`, `ville = Marigot`, `territoire = saint_martin`,
-  `pays = MF`, `diffusion_partielle` (vrai pour CAVE FERRAND, faux pour l'entrée en diffusion partielle),
-  `code_activite = 69.20Y`, `nomenclature_activite = naf_2025`, `etablissement_verifie_le` à une date passée, `etat =
-  actif`, `enseigne = ENSEIGNE INVENTÉE`, `est_etablissement_principal = true`, `siren` d'un autre SIREN ; puis la
-  demande de CAVE FERRAND avec un champ `repertoire` forgé (même SIRET, « 1 rue Inventée », 97150, commune 97801,
-  Marigot, 69.20Y en NAF 2025, actif, diffusion partielle).
+  puis tous ensemble : `code_commune = 97801`, `ville = Marigot`, `territoire = saint_martin`, `pays = MF`,
+  `diffusion_partielle` (vrai pour CAVE FERRAND, faux pour l'entrée en diffusion partielle), `code_activite = 69.20Y`,
+  `nomenclature_activite = naf_2025`, `etablissement_verifie_le` à une date passée, `etat = actif`, `enseigne =
+  ENSEIGNE INVENTÉE`, `est_etablissement_principal = true`, `siren` d'un autre SIREN (le code postal n'y est pas : il
+  se tape en diffusion partielle, et hors diffusion partielle `test_adresse_du_repertoire_hors_diffusion_partielle` le
+  refuse ; le champ `repertoire` est éprouvé par `test_entree_du_repertoire_envoyee_par_l_ecran_refusee`).
 - **Résultat attendu** :
   - Chaque champ, avec ou sans diffusion partielle : refusée comme une saisie forgée (`ErreurTechnique` journalisée
     avec le nom du champ, alerte `refus.base.structure` (« Cette opération n’a pas pu être enregistrée. Rien n’a été
@@ -7853,9 +7892,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     établissement de Saint-Martin, hors TVA, ni d'une autre activité, ni « vérifié », ni principal par la demande ;
     base inchangée (`etablissements`, `sirets_etablissements`, `periodes_activite`, `affectations`,
     `autorisations_affectations` et `journal_audit` comptées avant et après).
-  - Le champ `repertoire` n'est jamais lu : le serveur le remplace par l'entrée que rend l'API ; l'établissement est
-    créé avec « 5 place des Terreaux », 69001, 69381, « Lyon », `metropole`, `47.25Z`, `naf_rev2`,
-    `diffusion_partielle` faux.
+  - Aucune requête à l'API Sirene (`Http::assertNothingSent()`) : la saisie forgée se refuse avant toute lecture.
   - La même demande sans ces champs crée l'établissement avec les seules valeurs de l'entrée (test précédent).
 - **Variantes d'isolation** : sans objet : la saisie forgée ne lit que la société de la session.
 
@@ -7873,13 +7910,14 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     Lyon, commune 69381, 47.25Z en NAF rév. 2).
 - **Geste** : P appelle `POST /societe/{societe}/etablissements` (espace de la société ; `POST
   /cabinet/etablissements` dans un cabinet) pour cette entrée avec une voie tapée (« 1 rue Inventée »), puis avec un
-  complément tapé (« Bâtiment B »), puis avec les deux vides (chaînes vides).
+  complément tapé (« Bâtiment B »), puis avec les deux vides (chaînes vides), puis avec un code postal tapé (« 69001
+  », celui du répertoire, puis « 69002 »).
 - **Résultat attendu** :
-  - Voie ou complément tapé, même vide : `refus.etablissements.adresse_du_repertoire` (« L’adresse, la commune et le
-    code postal de l’établissement sont ceux du répertoire Sirene : ils ne se modifient pas ici. Un déménagement passe
-    par un changement de SIRET. ») ; base inchangée (`etablissements`, `sirets_etablissements`, `periodes_activite`,
-    `affectations`, `autorisations_affectations` et `journal_audit` comptées avant et après) ; aucune ligne n'est
-    réservée.
+  - Voie, complément ou code postal tapé, même vide, même le code postal du répertoire :
+    `refus.etablissements.adresse_du_repertoire` (« L’adresse, la commune et le code postal de l’établissement sont
+    ceux du répertoire Sirene : ils ne se modifient pas ici. Un déménagement passe par un changement de SIRET. ») ;
+    base inchangée (`etablissements`, `sirets_etablissements`, `periodes_activite`, `affectations`,
+    `autorisations_affectations` et `journal_audit` comptées avant et après) ; aucune ligne n'est réservée.
   - La même demande sans ces deux champs : créée avec l'adresse de l'entrée (« 5 place des Terreaux », complément
     vide).
 - **Variantes d'isolation** : sans objet : l'adresse ne lit que l'entrée du SIRET demandé.
@@ -7896,14 +7934,15 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - `JeuDIsolation` du module 1 (en tête de ce fichier) ; le répertoire Sirene répondu par `Http::fake` (« Données du
     module 1 ») sans entrée pour un NIC dont le SIRET a une clé juste (l'API répond « non trouvé »).
 - **Geste** : P tape ce NIC dans « Saisir un NIC » et appelle `POST /societe/{societe}/etablissements` (espace de la
-  société ; `POST /cabinet/etablissements` dans un cabinet) ; puis la même demande avec un champ `repertoire` forgé
-  qui dit ce SIRET actif (« 1 rue Inventée », commune 97801, Marigot, 69.20Y en NAF 2025).
+  société ; `POST /cabinet/etablissements` dans un cabinet) (la demande avec un champ `repertoire` forgé est reprise
+  par `test_entree_du_repertoire_envoyee_par_l_ecran_refusee`).
 - **Résultat attendu** :
-  - Les deux fois : `refus.etablissements.siret_inconnu_au_repertoire` (« Ce SIRET est inconnu au répertoire Sirene de
-    l’INSEE : vérifiez le NIC de l’établissement. ») ; base inchangée (`etablissements`, `sirets_etablissements`,
-    `periodes_activite`, `affectations`, `autorisations_affectations` et `journal_audit` comptées avant et après) ;
-    aucune ligne n'est réservée ; une seule requête à l'API Sirene, pour ce SIRET (`Http::assertSentCount(1)`), aucune
-    autre requête (`Http::preventStrayRequests()`) ; l'entrée forgée n'est jamais lue.
+  - Une fois : `refus.etablissements.siret_inconnu_au_repertoire` (« Ce SIRET est inconnu au répertoire Sirene de
+    l’INSEE : l’établissement ne peut être ni créé ni rouvert dans PILIQI. À la création, vérifiez le NIC saisi. ») ;
+    base inchangée (`etablissements`, `sirets_etablissements`, `periodes_activite`, `affectations`,
+    `autorisations_affectations` et `journal_audit` comptées avant et après) ; aucune ligne n'est réservée ; une seule
+    requête à l'API Sirene, pour ce SIRET (`Http::assertSentCount(1)`), aucune autre requête
+    (`Http::preventStrayRequests()`).
   - Le refus ne dit rien d'autre : ni nom, ni adresse, ni autre société.
 - **Variantes d'isolation** :
   - Autre société : P de A tape le NIC d'un établissement de B (autre SIREN) : le SIRET composé avec le SIREN de A n'a
@@ -7924,11 +7963,101 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   de la société ; `POST /cabinet/etablissements` dans un cabinet).
 - **Résultat attendu** :
   - `refus.etablissements.siret_ferme_au_repertoire` (« Cet établissement est fermé au répertoire Sirene de l’INSEE :
-    il ne peut pas être créé dans PILIQI. ») ; base inchangée (`etablissements`, `sirets_etablissements`,
+    il ne peut être ni créé ni rouvert dans PILIQI. ») ; base inchangée (`etablissements`, `sirets_etablissements`,
     `periodes_activite`, `affectations`, `autorisations_affectations` et `journal_audit` comptées avant et après) ;
     aucune ligne n'est réservée ; une seule requête à l'API Sirene, pour ce SIRET (`Http::assertSentCount(1)`), aucune
     autre requête (`Http::preventStrayRequests()`) ; l'écran ne propose jamais une entrée fermée en tuile.
 - **Variantes d'isolation** : sans objet : le répertoire ne se lit que pour le SIREN de la société de la session.
+
+### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_controles_de_piliqi_avant_la_lecture_du_repertoire`
+
+- **Lot** : L11
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · À la création, PILIQI propose la liste des
+  - `societe-et-etablissements.md` · Le SIRET, à clé de contrôle valide, actif
+- **Données de départ** :
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; le répertoire Sirene répondu par `Http::fake` (« Données du
+    module 1 ») ; `Http::preventStrayRequests()`.
+- **Geste** : `POST /societe/{societe}/etablissements` (espace de la société ; `POST /cabinet/etablissements` dans un
+  cabinet), un cas par ligne : AS (sans l'accès à tous) ; AS sans « Établissements : créer…, modifier, fermer et
+  rouvrir » ; SIRET de 13 chiffres ; clé fausse ; SIRET d'un autre SIREN ; SIRET déjà pris ; SIRET réservé ; société
+  suspendue ; nom vide ; code d'une lettre ; « Je vends moi-même ici » sans mot de passe, puis avec un faux ; AT qui
+  coche « Je vends moi-même ici » ; nom vide avec un SIRET inconnu, puis avec un SIRET fermé au répertoire.
+- **Résultat attendu** :
+  - Chaque cas, son refus : `refus.autorisation` (autorisation `acces_a_tous_les_etablissements`, « Votre compte n’a
+    pas l’autorisation « Accès à tous les établissements de la société ». »), HTTP 403 (AS) ; `refus.autorisation`
+    (autorisation `societe.etablissements.gerer`, « Votre compte n’a pas l’autorisation « Établissements : créer (avec
+    tous les établissements), modifier, fermer et rouvrir ». »), HTTP 403 (AS sans la case) ;
+    `refus.etablissements.siret_invalide` (« Ce SIRET n’est pas valide. ») (13 chiffres, clé fausse) ;
+    `refus.etablissements.siret_hors_du_siren` (« Ce SIRET n’est pas un établissement de votre société : il ne
+    commence pas par son SIREN. ») ; `refus.etablissements.etablissements_siret_par_societe` (« Un établissement de la
+    société a déjà ce SIRET. ») ; `refus.etablissements.siret_reserve` (le SIRET réservé) ; `refus.societe.pas_active`
+    (« La société n’est pas active. ») ; `refus.etablissements.nom_obligatoire` (« Le nom de l’établissement est
+    obligatoire. ») (nom vide, avec un SIRET inconnu ou fermé aussi) ; `refus.etablissements.code_invalide` (« Le code
+    de l’établissement compte de 2 à 10 lettres ou chiffres. ») ; `refus.mot_de_passe.incorrect` (« Le mot de passe
+    est incorrect. ») (sans mot de passe, faux mot de passe) ; `refus.autorisation` (autorisation `proprietaire`, «
+    Votre compte n’a pas l’autorisation « Propriétaire de la société ». »), HTTP 403 (AT).
+  - Chaque fois : aucune requête à l'API Sirene (`Http::assertNothingSent()`) ; base inchangée (`etablissements`,
+    `sirets_etablissements`, `periodes_activite`, `affectations`, `autorisations_affectations` et `journal_audit`
+    comptées avant et après).
+  - Une création acceptée, une refusée par le répertoire (SIRET fermé, inconnu) ou par une règle de la base : une
+    seule requête (`Http::assertSentCount(1)`).
+- **Variantes d'isolation** :
+  - Autre société : P de A tape le NIC d'un établissement de B : le SIRET se compose avec le SIREN de A ; une requête
+    part, pour ce SIRET composé, qui est inconnu (`refus.etablissements.siret_inconnu_au_repertoire` (« Ce SIRET est
+    inconnu au répertoire Sirene de l’INSEE : l’établissement ne peut être ni créé ni rouvert dans PILIQI. À la
+    création, vérifiez le NIC saisi. »)) ; aucune requête pour un SIRET de B, rien de B n'est lu ni dit.
+  - Compte d'un cabinet (L46) : `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui
+    n'existe pas, avant toute requête.
+
+### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_entree_du_repertoire_envoyee_par_l_ecran_refusee`
+
+- **Lot** : L11
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · À la création, PILIQI propose la liste des
+  - `societe-et-etablissements.md` · La liste des établissements du répertoire ne se
+  - `cahier/2` · `etablissements.etablissements_adresse_du_repertoire`
+- **Données de départ** :
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; `Http::fake` avec l'entrée active « CAVE FERRAND » (…00038
+    sous le SIREN de A : « 5 place des Terreaux », 69001, Lyon, commune 69381, 47.25Z en NAF rév. 2), l'entrée active
+    en diffusion partielle (…00095 : ni enseigne, ni voie, ni complément, ni code postal ; commune 69266, Villeurbanne
+    ; 47.11G en NAF 2025), l'entrée fermée (…00087 : « FERRAND CROIX-ROUSSE », 3 place de la Croix-Rousse, 69004 Lyon,
+    commune 69384) et un SIRET inconnu.
+- **Geste** : P appelle `POST /societe/{societe}/etablissements` (espace de la société ; `POST
+  /cabinet/etablissements` dans un cabinet) avec un champ `repertoire` forgé (« 1 rue Inventée », 97150, commune
+  97801, Marigot, 69.20Y en NAF 2025, actif), pour chacun des quatre SIRET ; puis avec `repertoire` à `null`.
+- **Résultat attendu** :
+  - Chaque fois, saisie forgée : `ErreurTechnique` journalisée avec « champ inconnu : repertoire », alerte
+    `refus.base.structure` (« Cette opération n’a pas pu être enregistrée. Rien n’a été modifié. »), HTTP 422.
+  - Aucune requête à l'API Sirene (`Http::assertNothingSent()`) ; base inchangée (`etablissements`,
+    `sirets_etablissements`, `periodes_activite`, `affectations`, `autorisations_affectations` et `journal_audit`
+    comptées avant et après).
+- **Variantes d'isolation** : sans objet : la saisie forgée ne lit que la société de la session.
+
+### `tests/Feature/Tenancy/RepertoireSireneTest` · `test_la_liste_du_repertoire_seulement_a_qui_cree_un_etablissement_de_sa_societe`
+
+- **Lot** : L11
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · À la création, PILIQI propose la liste des
+  - `societe-et-etablissements.md` · La liste des établissements du répertoire ne se
+  - `isolation-et-lectures.md` · Chaque société est strictement isolée des autres, et
+- **Données de départ** :
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; `Http::fake` pour le SIREN de A et pour celui de B.
+- **Geste** : la page « Créer un établissement » (`GET /societe/{societe}/etablissements/creer`), qui lit la liste du
+  répertoire, ouverte par P, AT, AS, R, V et O de A, et par P de B ; puis la même page avec un paramètre `siren`
+  (celui de B) ajouté à la demande ; puis sans session.
+- **Résultat attendu** :
+  - P et AT de A : une seule requête à l'API Sirene, pour le SIREN de A ; la liste n'a que ses établissements actifs.
+  - AS, R, V et O : `page.pas_ouverte` (« Cette page n’est pas ouverte à votre compte. »), HTTP 403 ; aucune requête.
+  - Avec le paramètre `siren` : la liste est vide et aucune requête ne part, pour aucun SIREN (comme la maquette : un
+    argument ne rend rien).
+  - Sans session : renvoi à la connexion, aucune requête.
+- **Variantes d'isolation** :
+  - Autre société : P de B ne reçoit que la liste de B ; rien de A n'est lu.
+  - Compte d'un cabinet (L46) et expert-comptable déclaré (L50) : aucune requête pour la société du client.
 
 ### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_verification_datee_seulement_par_une_entree_active`
 
@@ -8242,16 +8371,24 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Données de départ** :
   - `JeuDIsolation` du module 1 (en tête de ce fichier) ; le répertoire Sirene répondu par `Http::fake` (« Données du
     module 1 ») avec une entrée de commune 97801 et de code postal 97200 (incohérente), une de commune 2A004 et de
-    code postal 69001, une de commune 97801 et de code postal 97150.
+    code postal 69001, une de commune 97801 et de code postal 97150, l'entrée active en diffusion partielle (…00095 :
+    ni enseigne, ni voie, ni complément, ni code postal ; commune 69266, Villeurbanne ; 47.11G en NAF 2025), et une
+    entrée en diffusion partielle de Saint-Martin (commune 97801, sans code postal).
 - **Geste** : P crée par `POST /societe/{societe}/etablissements` (espace de la société ; `POST
-  /cabinet/etablissements` dans un cabinet) l'établissement de chaque entrée.
+  /cabinet/etablissements` dans un cabinet) l'établissement de chaque entrée ; l'entrée en diffusion partielle …00095
+  avec le code postal tapé 97200, puis 20000, puis 69100, puis 13001 ; l'entrée en diffusion partielle de Saint-Martin
+  avec le code postal tapé 97150, puis 97100.
 - **Résultat attendu** :
-  - Les deux premières : `refus.etablissements.commune_et_code_postal` (« La commune et le code postal ne sont pas
-    dans le même territoire. ») ; base inchangée (`etablissements`, `sirets_etablissements`, `periodes_activite`,
-    `affectations`, `autorisations_affectations` et `journal_audit` comptées avant et après) ; aucun territoire n'est
-    deviné.
+  - Les deux premières : `refus.etablissements.commune_et_code_postal` (« Le code postal n’est pas dans le même
+    territoire que la commune de l’établissement au répertoire Sirene. ») ; base inchangée (`etablissements`,
+    `sirets_etablissements`, `periodes_activite`, `affectations`, `autorisations_affectations` et `journal_audit`
+    comptées avant et après) ; aucun territoire n'est deviné.
   - 97801 et 97150 : permis, territoire `saint_martin` (97150 commence comme un code de la Guadeloupe, et se compare
     en entier).
+  - Diffusion partielle …00095 (commune 69266) : 97200 et 20000 refusés par le même message, rien n'est écrit ; 69100
+    et 13001 permis, territoire `metropole`, le code postal tapé gardé.
+  - Diffusion partielle de Saint-Martin (commune 97801) : 97150 permis, territoire `saint_martin` ; 97100 refusé par
+    le même message.
 - **Variantes d'isolation** : sans objet : le territoire ne lit que l'entrée du SIRET demandé.
 
 ### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_territoire_hors_de_piliqi`
@@ -8301,7 +8438,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     HTTP 422), rien n'étant écrit.
 - **Variantes d'isolation** : sans objet : la ville ne lit que l'entrée du SIRET demandé.
 
-### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_diffusion_partielle_seules_la_voie_et_le_complement_se_tapent`
+### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_diffusion_partielle_seuls_la_voie_le_complement_et_le_code_postal_se_tapent`
 
 - **Lot** : L11
 - **Groupe** : aucun.
@@ -8314,18 +8451,22 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - `JeuDIsolation` du module 1 (en tête de ce fichier) ; le répertoire Sirene répondu par `Http::fake` (« Données du
     module 1 ») avec l'entrée active en diffusion partielle (…00095 : ni enseigne, ni voie, ni complément, ni code
     postal ; commune 69266, Villeurbanne ; 47.11G en NAF 2025).
-- **Geste** : P tape le NIC 00095, tape la voie « 3 rue Francis de Pressensé » et le complément « Au fond de la cour »
-  et appelle `POST /societe/{societe}/etablissements` (espace de la société ; `POST /cabinet/etablissements` dans un
-  cabinet) ; puis la même demande sans voie ni complément ; puis avec une voie de 255, puis de 256 caractères, et un
-  complément de 256.
+- **Geste** : P tape le NIC 00095, tape la voie « 3 rue Francis de Pressensé », le complément « Au fond de la cour »
+  et le code postal 69100, et appelle `POST /societe/{societe}/etablissements` (espace de la société ; `POST
+  /cabinet/etablissements` dans un cabinet) ; puis la même demande sans voie, ni complément, ni code postal ; puis
+  avec une voie de 255, puis de 256 caractères, et un complément de 256 ; puis la même demande avec une ville, puis
+  une commune, ajoutée.
 - **Résultat attendu** :
-  - Voie et complément tapés : gardés ; code postal vide (non diffusé) ; commune 69266, ville « Villeurbanne »,
-    territoire `metropole`, lus à l'entrée ; code d'activité `47.11G`, nomenclature `naf_2025` ; `diffusion_partielle`
-    vrai, lu à l'entrée et jamais à la demande ; `etablissement_verifie_le` à l'instant du geste.
-  - Sans voie ni complément : créé, l'adresse vide.
+  - Voie, complément et code postal tapés : gardés ; commune 69266, ville « Villeurbanne », territoire `metropole`,
+    lus à l'entrée ; code d'activité `47.11G`, nomenclature `naf_2025` ; `diffusion_partielle` vrai, lu à l'entrée et
+    jamais à la demande ; `etablissement_verifie_le` à l'instant du geste.
+  - Sans voie, ni complément, ni code postal : créé, l'adresse et le code postal vides.
   - 255 caractères : gardée ; 256 : `refus.etablissements.adresse_invalide` (« L’adresse compte au plus 255
     caractères. ») ; base inchangée (`etablissements`, `sirets_etablissements`, `periodes_activite`, `affectations`,
     `autorisations_affectations` et `journal_audit` comptées avant et après).
+  - La ville ou la commune ajoutée à la demande : refusée comme une saisie forgée (`ErreurTechnique` journalisée avec
+    le nom du champ, alerte `refus.base.structure` (« Cette opération n’a pas pu être enregistrée. Rien n’a été
+    modifié. »), HTTP 422), rien n'étant écrit.
 - **Variantes d'isolation** : sans objet : la diffusion partielle ne lit que l'entrée du SIRET demandé.
 
 ### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_premier_etablissement_principal_et_periode_si_la_societe_est_validee`
@@ -8575,9 +8716,46 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Chaque fois : `refus.etablissements.adresse_du_repertoire` (« L’adresse, la commune et le code postal de
     l’établissement sont ceux du répertoire Sirene : ils ne se modifient pas ici. Un déménagement passe par un
     changement de SIRET. ») ; A1 inchangé ; la fiche les montre en lecture seule, avec la bulle de ce message.
+  - En diffusion partielle, la voie, le complément et le code postal se modifient :
+    `tests/Feature/Tenancy/ModifierUnEtablissementTest` · `test_diffusion_partielle_voie_complement_et_code_postal`.
 - **Variantes d'isolation** :
   - Autre établissement : R, sur la fiche de A2 : `page.introuvable` (« Page introuvable. »), HTTP 404, la même
     réponse qu'un uuid qui n'existe pas, avant tout contrôle d'autorisation ; rien ne dit que la ligne existe.
+
+### `tests/Feature/Tenancy/ModifierUnEtablissementTest` · `test_diffusion_partielle_voie_complement_et_code_postal`
+
+- **Lot** : L11 ; L46 ajoute la variante du cabinet ; L50 celle de l'expert-comptable déclaré.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · Un établissement en diffusion partielle (adresse exacte cachée
+  - `societe-et-etablissements.md` · À la création, PILIQI propose la liste des
+  - `cahier/2` · `etablissements.etablissements_adresse_du_repertoire`
+- **Données de départ** :
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; A3 créé en diffusion partielle (…00095, commune 69266,
+    Villeurbanne), code postal 69100.
+- **Geste** : par `PATCH /societe/{societe}/etablissements/{etablissement}` (espace de la société) : P envoie la voie
+  « 10 rue des Capucins », un complément vide et le code postal 69120 ; AT, la voie « 4 rue Neuve » ; puis la ville «
+  Lyon », la commune 69381, la commune 69266 (la même), une ville vide.
+- **Résultat attendu** :
+  - Voie, complément et code postal gardés ; une entrée `etablissement_modifie` au journal d'audit par geste, avec
+    chaque valeur avant et après.
+  - Commune, ville, même inchangées, ou vides : `refus.etablissements.commune_du_repertoire` (« La commune et la ville
+    de l’établissement sont celles du répertoire Sirene : elles ne changent qu’avec son SIRET. Un déménagement dans
+    une autre commune passe par un changement de SIRET. ») ; A3 inchangé.
+  - La fiche montre le formulaire des trois champs (voie, complément, code postal) à P et à AT, la commune en lecture
+    seule.
+- **Variantes d'isolation** :
+  - Autre établissement : AS (sélection sans A3) et R de A1 : `page.introuvable` (« Page introuvable. »), HTTP 404, la
+    même réponse qu'un uuid qui n'existe pas ; rien ne dit que A3 existe.
+  - Autre société : P de B : `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui
+    n'existe pas.
+  - Compte sans la case : un administrateur de tous les établissements sans « Établissements : créer…, modifier,
+    fermer et rouvrir » voit la fiche sans formulaire ; sa demande rend `refus.autorisation` (autorisation
+    `societe.etablissements.gerer`, « Votre compte n’a pas l’autorisation « Établissements : créer (avec tous les
+    établissements), modifier, fermer et rouvrir ». »), HTTP 403.
+  - Établissement fermé : ni formulaire, ni écriture.
+  - Compte d'un cabinet (L46) et expert-comptable déclaré (L50) : `page.introuvable` (« Page introuvable. »), HTTP
+    404, la même réponse qu'un uuid qui n'existe pas.
 
 ### `tests/Feature/Tenancy/ModifierUnEtablissementTest` · `test_adresse_de_255_caracteres_au_plus`
 
@@ -8611,17 +8789,23 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     69381, code postal 69001, ville « Lyon », territoire `metropole`.
 - **Geste** : P envoie par `PATCH /societe/{societe}/etablissements/{etablissement}` (espace de la société) le code
   postal 97150 et la commune 97801 (Saint-Martin) ; puis la commune 97801 seule (le code postal 69001 gardé) ; puis le
-  code postal 69002, la commune 69382 et la ville « Lyon » ; R envoie le code postal 97150 et la commune 97801 par le
-  panneau.
+  code postal 69002, la commune 69382 et la ville « Lyon » ; puis le code postal seul, la commune 69381 gardée :
+  97150, puis 20000, puis 69002 ; R envoie le code postal 97150 et la commune 97801 par le panneau.
 - **Résultat attendu** :
-  - 97150 et 97801, par P comme par R : `refus.etablissements.territoire_change` (« Cette adresse est dans un autre
-    territoire : un déménagement qui change de territoire passe par un nouvel établissement. ») ; A1 inchangé,
-    territoire `metropole` ; un déménagement qui change de territoire passe par un nouvel établissement, et la base
-    refuse aussi l'écriture d'un autre territoire (`etablissements_territoire_figee`).
-  - 97801 seule : `refus.etablissements.commune_et_code_postal` (« La commune et le code postal ne sont pas dans le
-    même territoire. ») ; A1 inchangé.
-  - 69002, 69382 et « Lyon », même territoire : gardés ; une entrée `etablissement_modifie` au journal d'audit avec
-    chaque valeur avant et après ; le territoire reste `metropole`.
+  - 97150 et 97801, par P comme par R : `refus.etablissements.commune_du_repertoire` (« La commune et la ville de
+    l’établissement sont celles du répertoire Sirene : elles ne changent qu’avec son SIRET. Un déménagement dans une
+    autre commune passe par un changement de SIRET. ») ; A1 inchangé, territoire `metropole` ; la base refuse aussi
+    l'écriture d'un autre territoire (`etablissements_territoire_figee`).
+  - 97801 seule : `refus.etablissements.commune_du_repertoire` (« La commune et la ville de l’établissement sont
+    celles du répertoire Sirene : elles ne changent qu’avec son SIRET. Un déménagement dans une autre commune passe
+    par un changement de SIRET. ») ; A1 inchangé.
+  - 69002, 69382 et « Lyon », même territoire : `refus.etablissements.commune_du_repertoire` (« La commune et la ville
+    de l’établissement sont celles du répertoire Sirene : elles ne changent qu’avec son SIRET. Un déménagement dans
+    une autre commune passe par un changement de SIRET. ») ; A1 inchangé (la commune ne change qu'avec le SIRET).
+  - Le code postal 97150 seul (commune 69381 gardée) : `refus.etablissements.commune_et_code_postal` (« Le code postal
+    n’est pas dans le même territoire que la commune de l’établissement au répertoire Sirene. ») ; le code postal
+    20000 seul : le même refus ; le code postal 69002 seul : gardé, une entrée `etablissement_modifie` au journal
+    d'audit avec l'ancien et le nouveau code postal.
   - Hors diffusion partielle, les mêmes envois : `refus.etablissements.adresse_du_repertoire` (« L’adresse, la commune
     et le code postal de l’établissement sont ceux du répertoire Sirene : ils ne se modifient pas ici. Un déménagement
     passe par un changement de SIRET. ») (`test_adresse_du_repertoire_hors_diffusion_partielle`).
@@ -9056,23 +9240,29 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - `societe-et-etablissements.md` · Chaque nouvel établissement, changement de SIRET ou réouverture
   - `cahier/2` · `periodes_activite.periodes_activite_une_ouverte`
 - **Données de départ** :
-  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; A2 fermé temporairement ; le répertoire Sirene répondu par
-    `Http::fake` (« Données du module 1 ») : l'entrée de A2 active, puis fermée ; une société N non validée avec un
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; A2 fermé temporairement, son entrée active au répertoire ;
+    A8 fermé temporairement, au SIRET fermé au répertoire ; A9 fermé temporairement, au SIRET inconnu au répertoire ;
+    le répertoire Sirene répondu par `Http::fake` (« Données du module 1 ») ; une société N non validée avec un
     établissement fermé.
 - **Geste** : P rouvre A2 avec son mot de passe par `POST
-  /societe/{societe}/etablissements/{etablissement}/reouverture` ; puis, l'entrée fermée au répertoire, de nouveau ; P
-  de N rouvre le sien.
+  /societe/{societe}/etablissements/{etablissement}/reouverture` ; puis A8, puis A9 ; AT rouvre A8 ; P de N rouvre le
+  sien.
 - **Résultat attendu** :
   - Entrée active : `statut = actif`, motif effacé, une période ouverte, `etablissement_verifie_le` à l'instant du
     contrôle, une seule requête à l'API Sirene, pour ce SIRET (`Http::assertSentCount(1)`), aucune autre requête
     (`Http::preventStrayRequests()`), une entrée `etablissement_rouvert` au journal ;
     `confirmation.etablissement.rouvrir` (« Établissement Morel Fort-de-France rouvert. »).
-  - Entrée fermée au répertoire : refusé, A2 reste fermé, rien n'est écrit (Entrée : la maquette ne relit pas encore
-    le répertoire à la réouverture ; la clé et le texte de ce refus viendront avec elle, celui de
-    `refus.etablissements.siret_ferme_au_repertoire` ne parlant que de la création).
+  - A8 : `refus.etablissements.siret_ferme_au_repertoire` (« Cet établissement est fermé au répertoire Sirene de
+    l’INSEE : il ne peut être ni créé ni rouvert dans PILIQI. ») ; A9 :
+    `refus.etablissements.siret_inconnu_au_repertoire` (« Ce SIRET est inconnu au répertoire Sirene de l’INSEE :
+    l’établissement ne peut être ni créé ni rouvert dans PILIQI. À la création, vérifiez le NIC saisi. ») ; chacun
+    reste fermé, rien n'est écrit, une seule requête à l'API Sirene.
   - N non validée : rouvert sans période d'activité ; une réouverture ne lève jamais une suspension décidée par
     l'éditeur.
 - **Variantes d'isolation** :
+  - Administrateur de tous les établissements : AT sur A8 : `refus.etablissements.siret_ferme_au_repertoire` (« Cet
+    établissement est fermé au répertoire Sirene de l’INSEE : il ne peut être ni créé ni rouvert dans PILIQI. ») ; A8
+    reste fermé, rien n'est écrit, une seule requête à l'API Sirene.
   - Autre établissement : AS, sur la fiche de A2 : `page.introuvable` (« Page introuvable. »), HTTP 404, la même
     réponse qu'un uuid qui n'existe pas, avant tout contrôle d'autorisation ; rien ne dit que la ligne existe.
   - Autre société : P de B vise la fiche d'un établissement de A par son uuid : `page.introuvable` (« Page
@@ -9084,6 +9274,43 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     l'espace de la société de B : une ligne hors de sa portée rend `page.introuvable` (« Page introuvable. »), HTTP
     404, la même réponse qu'un uuid qui n'existe pas ; dans sa portée, le refus d'autorisation du geste ; rien de B
     n'est écrit.
+
+### `tests/Feature/Tenancy/RouvrirUnEtablissementTest` · `test_controles_de_piliqi_avant_la_lecture_du_repertoire`
+
+- **Lot** : L11
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · La société ferme elle-même un établissement et le
+  - `societe-et-etablissements.md` · Chaque nouvel établissement, changement de SIRET ou réouverture
+- **Données de départ** :
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; A2 fermé temporairement ; A8 fermé, au SIRET fermé au
+    répertoire ; le répertoire Sirene répondu par `Http::fake` (« Données du module 1 ») ;
+    `Http::preventStrayRequests()`.
+- **Geste** : `POST /societe/{societe}/etablissements/{etablissement}/reouverture`, un cas par ligne : AS sur A2 hors
+  de sa portée ; AS sur A1 sans « Établissements : créer…, modifier, fermer et rouvrir » ; P avec un faux mot de passe
+  ; P sans mot de passe ; P sur A1 ouvert ; P sur un établissement cédé ; société suspendue ; uuid inconnu ; P de B
+  sur A2 ; P avec un faux mot de passe sur A8.
+- **Résultat attendu** :
+  - Chaque cas, son refus : `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui
+    n'existe pas (AS sur A2, uuid inconnu, P de B) ; `refus.autorisation` (autorisation
+    `societe.etablissements.gerer`, « Votre compte n’a pas l’autorisation « Établissements : créer (avec tous les
+    établissements), modifier, fermer et rouvrir ». »), HTTP 403 (AS sans la case) ; `refus.mot_de_passe.incorrect` («
+    Le mot de passe est incorrect. ») (faux mot de passe, sans mot de passe, faux mot de passe sur A8) ;
+    `refus.etablissements.pas_ferme` (« Cet établissement n’est pas fermé. ») (A1 ouvert) ;
+    `refus.etablissements.ne_se_rouvre_pas` (« Cet établissement ne se rouvre pas. ») (établissement cédé) ;
+    `refus.societe.pas_active` (« La société n’est pas active. ») (société suspendue).
+  - Chaque fois : aucune requête à l'API Sirene (`Http::assertNothingSent()`) ; base inchangée (`etablissements`,
+    `sirets_etablissements`, `periodes_activite`, `affectations`, `autorisations_affectations` et `journal_audit`
+    comptées avant et après).
+  - Réouverture acceptée, ou refusée par le répertoire (A8 avec le bon mot de passe) : une seule requête
+    (`Http::assertSentCount(1)`).
+- **Variantes d'isolation** :
+  - Autre société : P de B : `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui
+    n'existe pas ; rien de A n'est lu.
+  - Autre établissement : AS : `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui
+    n'existe pas.
+  - Compte d'un cabinet (L46) et expert-comptable déclaré (L50) : `page.introuvable` (« Page introuvable. »), HTTP
+    404, la même réponse qu'un uuid qui n'existe pas, aucune requête.
 
 ### `tests/Feature/Tenancy/RouvrirUnEtablissementTest` · `test_etablissement_ouvert_refuse`
 
@@ -10645,25 +10872,27 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - `JeuDesEcransDuModule1` (en tête de ce fichier) ; le répertoire du SIREN a …00095 en diffusion partielle (commune
     69266, Villeurbanne), …00087 fermé, et aucune entrée pour 00103 (SIRET à clé juste).
 - **Geste** : C. Ferrand choisit « Saisir un NIC » : la carte « Établissement absent de la liste » montre les champs
-  NIC et « Adresse (en diffusion partielle seulement) », à côté du nom et du code ; il tape 00038 (le NIC d'une tuile)
-  et clique « Continuer » ; puis tape 00095 et la voie « 3 rue Francis de Pressensé », un nom et un code, va jusqu'au
-  récapitulatif et clique « Créer l'établissement » ; puis recommence avec 00087, puis 00103, sans voie.
+  NIC et « Voie », « Complément » et « Code postal », chacun « en diffusion partielle seulement », à côté du nom et du
+  code ; il tape 00038 (le NIC d'une tuile) et clique « Continuer » ; puis tape 00095, la voie « 3 rue Francis de
+  Pressensé » et le code postal 69100, un nom et un code, va jusqu'au récapitulatif et clique « Créer l'établissement
+  » ; puis recommence avec 00087, puis 00103, sans voie ni code postal.
 - **Résultat attendu** :
   - Le NIC d'une tuile : l'alerte « Cet établissement est dans la liste du répertoire Sirene : choisissez-le dans la
     liste. » à l'étape 1, zéro requête réseau pendant le geste (compteur du harnais en navigateur) ; un NIC de moins
     de cinq chiffres : « Saisissez le NIC à cinq chiffres de l'établissement. », zéro requête réseau pendant le geste
     (compteur du harnais en navigateur).
   - Avant la création, l'écran ne lit rien au répertoire pour un NIC tapé : l'adresse dit « 3 rue Francis de
-    Pressensé, commune lue au répertoire Sirene à la création » et le territoire « Lu au répertoire Sirene à la
+    Pressensé, 69100, commune lue au répertoire Sirene à la création » et le territoire « Lu au répertoire Sirene à la
     création », à l'étape 2 et au récapitulatif ; aucune carte « Territoire ».
   - 00095 : un seul appel au serveur, qui change des données retenues (le compte rendu du lot nomme ce geste) ;
-    l'établissement est créé avec la voie tapée, la commune 69266, la ville « Villeurbanne », le territoire
-    `metropole` et le code 47.11G (NAF 2025) lus au répertoire ; la demande n'envoie que le SIRET, le nom, le code,
-    les activités, l'e-mail, la case et la voie.
+    l'établissement est créé avec la voie et le code postal tapés, la commune 69266, la ville « Villeurbanne », le
+    territoire `metropole` et le code 47.11G (NAF 2025) lus au répertoire ; la demande n'envoie que le SIRET, le nom,
+    le code, les activités, l'e-mail, la case, la voie, le complément et le code postal.
   - 00087 : `refus.etablissements.siret_ferme_au_repertoire` (« Cet établissement est fermé au répertoire Sirene de
-    l’INSEE : il ne peut pas être créé dans PILIQI. ») ; 00103 : `refus.etablissements.siret_inconnu_au_repertoire` («
-    Ce SIRET est inconnu au répertoire Sirene de l’INSEE : vérifiez le NIC de l’établissement. ») ; chaque refus en
-    alerte au récapitulatif, là où le geste a été fait ; rien n'est créé.
+    l’INSEE : il ne peut être ni créé ni rouvert dans PILIQI. ») ; 00103 :
+    `refus.etablissements.siret_inconnu_au_repertoire` (« Ce SIRET est inconnu au répertoire Sirene de l’INSEE :
+    l’établissement ne peut être ni créé ni rouvert dans PILIQI. À la création, vérifiez le NIC saisi. ») ; chaque
+    refus en alerte au récapitulatif, là où le geste a été fait ; rien n'est créé.
 - **Variantes d'isolation** : sans objet : le NIC se compose avec le SIREN de la société de la session.
 
 ### `tests/Browser/Etablissements/CreationDUnEtablissementTest` · `test_activites_et_refus_de_l_occasion_sans_revente`

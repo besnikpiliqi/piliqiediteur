@@ -28,7 +28,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - chaque service extérieur du cahier (signature électronique eIDAS, agrégateur bancaire, OCR, réception d'e-mails, plateformes agréées autres que SUPER PDP, authentification unique SSO, API publique REST avec webhooks et OAuth 2.0) se soumet à l'éditeur, un par un, avant le début du code (le plan de construction en tient la liste) ; un service non accepté reste hors de PILIQI, simulé seulement dans la maquette ; le site de chaque service accepté s'inscrit dans la règle des formulaires (`ecrans.md`).
   - Aucun outil Node (Vite, Tailwind) tant qu'aucun thème d'écran personnalisé n'existe, sauf Playwright, qui ne sert qu'aux tests en navigateur.
   - Tests : PHPUnit pour les tests Feature et Unit, Pest seulement pour les tests en navigateur, tous sous Chromium, plus un petit groupe sous Firefox et WebKit, dans la CI.
-  - Chaque test de PILIQI est décrit en entier dans `cahier/7-tests-de-piliqi.md` avant d'être écrit (décision du 08/12/2026) ; chaque lot écrit d'abord ses tests tels que ce cahier les décrit, puis le code qu'ils protègent.
+  - Chaque test de PILIQI est décrit en entier dans le cahier des tests (`cahier/7-tests-de-piliqi/`) avant d'être écrit (décision du 08/12/2026) ; chaque lot écrit d'abord ses tests tels que ce cahier les décrit, puis le code qu'ils protègent.
   - Licence propriétaire.
   - Extensions PHP gd, openssl, zip et pdo_pgsql, déclarées dans composer.json.
   - Programmes du système : qpdf, qui lit les PDF reçus (son absence se dit d'entrée, avec QPDF_BINAIRE à écrire, au semis et à `caisse:diagnostiquer`), et ClamAV en production.

@@ -273,7 +273,7 @@ def c0_fichiers_de_la_page(c):
 
 
 def c1_schema(c):
-    message = generer_schema.controle_c1(c['cahier'] / '2-base-de-donnees.md', c['base'] / 'schema.js')
+    message = generer_schema.controle_c1(c['cahier'] / '2-base-de-donnees', c['base'] / 'schema.js')
     return [f'C1 : {message}'] if message else []
 
 
@@ -1145,11 +1145,11 @@ def c13_numeros(c):
 def c14_referentiels(c):
     echecs = []
     lignes_de_la_page = introspection(c)['referentiels']
-    texte = lire(c['cahier'] / '2-base-de-donnees.md')
+    fichiers = generer_schema.lire_dossier(c['cahier'] / '2-base-de-donnees')
     for table, lignes in sorted(lignes_de_la_page.items()):
-        attendues = generer_schema.lignes_du_referentiel(texte, table)
+        attendues = generer_schema.lignes_du_referentiel(fichiers, table)
         if json.dumps(attendues, sort_keys=True, ensure_ascii=False) != json.dumps(lignes, sort_keys=True, ensure_ascii=False):
-            echecs.append(f'C14 : les lignes de {table} dans base/referentiels.js ne sont pas la liste « - Lignes : » de cahier/2 ; relire les deux (la liste de cahier/2 fait foi)')
+            echecs.append(f'C14 : les lignes de {table} dans base/referentiels.js ne sont pas la liste « - Lignes : » du fichier {table}.md de cahier/2-base-de-donnees ; relire les deux (la liste du fichier de la table fait foi)')
     return echecs
 
 

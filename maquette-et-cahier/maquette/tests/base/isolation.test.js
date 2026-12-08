@@ -38,7 +38,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { execFileSync } = require('node:child_process');
 const { ouvrirUnePage, leMonde, SESSIONS, motDePasse, simple } = require('./plateau.js');
-const { TABLES_DU_MODULE_1, chargerLaPage, DOSSIER_DE_LA_MAQUETTE, CAHIER_2 } = require('./charger.js');
+const { TABLES_DU_MODULE_1, chargerLaPage, FICHIER_DU_CONTROLE, PROGRAMME_DU_DOSSIER } = require('./charger.js');
 const { uuidFictif } = require('./contexte.js');
 const ATTENDUS = require('./attendus/isolation.json');
 
@@ -574,15 +574,11 @@ test('cahier/2 : les références json et la vue de la société passent dans le
   assert.equal(SCHEMA.tables.etablissements.colonnes.est_etablissement_principal.vue_de_la_societe, true);
   const declaration = 'références json : `nomme_par` → `users`';
   const programme = [
-    'import json, sys',
-    `sys.path.insert(0, ${JSON.stringify(path.join(DOSSIER_DE_LA_MAQUETTE, 'outils'))})`,
-    'import generer_schema',
-    `texte = open(${JSON.stringify(CAHIER_2)}, encoding='utf-8').read()`,
+    ...PROGRAMME_DU_DOSSIER,
     `declaration = ${JSON.stringify(declaration)}`,
-    'assert texte.count(declaration) == 1',
     'def essai(table):',
     '    try:',
-    '        generer_schema.lire(texte.replace(declaration, declaration.replace("`users`", "`" + table + "`")))',
+    '        generer_schema.lire(modifie(declaration, declaration.replace("`users`", "`" + table + "`")))',
     '        return None',
     '    except generer_schema.ErreurDeLecture as erreur:',
     '        return str(erreur)',
@@ -601,16 +597,12 @@ test('cahier/2 : la vue de l\'équipe passe dans le schéma, seulement dans user
   assert.deepEqual(marquees, ['users.mot_de_passe_est_l_identifiant']);
   const ligne = '| `mot_de_passe_est_l_identifiant` | boolean | non | false | vue de l\'équipe : ';
   const programme = [
-    'import json, sys',
-    `sys.path.insert(0, ${JSON.stringify(path.join(DOSSIER_DE_LA_MAQUETTE, 'outils'))})`,
-    'import generer_schema',
-    `texte = open(${JSON.stringify(CAHIER_2)}, encoding='utf-8').read()`,
+    ...PROGRAMME_DU_DOSSIER,
     `ligne = ${JSON.stringify(ligne)}`,
-    'assert texte.count(ligne) == 1',
+    'modifie(ligne, ligne)',
     'def essai(remplace, par):',
-    '    assert texte.count(remplace) == 1, remplace',
     '    try:',
-    '        generer_schema.lire(texte.replace(remplace, par))',
+    '        generer_schema.lire(modifie(remplace, par))',
     '        return None',
     '    except generer_schema.ErreurDeLecture as erreur:',
     '        return str(erreur)',
@@ -657,7 +649,7 @@ test('cahier/2 : les clés simples vers users déclarées, chacune gardée par s
 
 test('cahier/2 : le contrôle de nuit des clés simples (app:verifier-isolation) excepte exactement les quatorze clés simples déclarées', () => {
   const debut = 'select c.conrelid::regclass, c.conname from pg_constraint c join pg_attribute a on a.attrelid = c.conrelid and a.attnum = c.conkey[1] where c.contype = \'f\' and array_length(c.conkey, 1) = 1 and a.attname not in (\'societe_id\', \'cabinet_id\', \'client_societe_id\')';
-  const controles = fs.readFileSync(CAHIER_2, 'utf8').split('\n').filter((ligne) => ligne.startsWith(debut));
+  const controles = fs.readFileSync(FICHIER_DU_CONTROLE, 'utf8').split('\n').filter((ligne) => ligne.startsWith(debut));
   assert.equal(controles.length, 1, 'un seul contrôle de nuit des clés simples');
   const excepte = /and c\.conname not in \(([^)]*)\);$/u.exec(controles[0]);
   assert.ok(excepte !== null, 'le contrôle finit par la liste des clés simples déclarées');
@@ -668,19 +660,16 @@ test('cahier/2 : le contrôle de nuit des clés simples (app:verifier-isolation)
 test('cahier/2 : une clé vers une table d\'une société sans sa société, vers une table d\'un établissement sans son établissement, ou une clé simple mal déclarée arrête la génération', () => {
   const gardee = ' ; clé simple : un compte du cabinet lié écrit au journal du client ; gardée par `journal_audit_auteur_de_la_societe_ou_de_son_cabinet`';
   const programme = [
-    'import json, sys',
-    `sys.path.insert(0, ${JSON.stringify(path.join(DOSSIER_DE_LA_MAQUETTE, 'outils'))})`,
-    'import generer_schema',
-    `texte = open(${JSON.stringify(CAHIER_2)}, encoding='utf-8').read()`,
-    'def essai(table, remplace, par):',
-    '    titre = "\\n### `" + table + "`\\n"',
-    '    assert texte.count(titre) == 1, table',
-    '    debut = texte.index(titre) + 1',
-    '    fin = texte.index("\\n### ", debut + 1)',
-    '    morceau = texte[debut:fin]',
-    '    assert morceau.count(remplace) == 1, (table, remplace)',
+    ...PROGRAMME_DU_DOSSIER,
+    'def generer_schema_lire_partout(remplace, par):',
     '    try:',
-    '        generer_schema.lire(texte[:debut] + morceau.replace(remplace, par) + texte[fin:])',
+    '        generer_schema.lire(modifie(remplace, par))',
+    '        return None',
+    '    except generer_schema.ErreurDeLecture as erreur:',
+    '        return str(erreur)',
+    'def essai(table, remplace, par):',
+    '    try:',
+    '        generer_schema.lire(modifie(remplace, par, table + ".md"))',
     '        return None',
     '    except generer_schema.ErreurDeLecture as erreur:',
     '        return str(erreur)',
@@ -700,6 +689,10 @@ test('cahier/2 : une clé vers une table d\'une société sans sa société, ver
     '    "sur_une_cle_composee": essai("periodes_activite", "(societe_id, ouverte_par) → users (societe_id, id)", "(societe_id, ouverte_par) → users (societe_id, id) ; clé simple : essai ; gardée par `periodes_activite_sans_suppression_delete`"),',
     '    "vers_une_autre_table": essai("identifiants", "(societe_id, etablissement_id) → etablissements (societe_id, id)", "etablissement_id → etablissements (id) ; clé simple : essai ; gardée par `identifiants_sans_suppression_delete`"),',
     '    "sans_objet": essai("notifications", "- Clés étrangères : aucune", "- Clés étrangères :\\n  - notifiable_id → users (id) ; clé simple : essai ; gardée par `notifications_essai`"),',
+    '    "entete_nom": essai("identifiants", "- Nom dans le code existant : `identifiants`", "- Nom dans le code existant : `autre`"),',
+    '    "entete_migration": essai("identifiants", "- Migration existante : `database/migrations/2026_10_02_100002_create_identifiants_table.php`", "- Migration existante : aucune (nouvelle table)"),',
+    '    "entete_etat": essai("identifiants", "- État : existe\\n- Ce qui change", "- État : nouvelle\\n- Ce qui change"),',
+    '    "index_etat": generer_schema_lire_partout("| [`identifiants`](identifiants.md) | `identifiants` | 1 | Société | existe | — | — |", "| [`identifiants`](identifiants.md) | `identifiants` | 1 | Société | nouvelle | — | — |"),',
     '}, ensure_ascii=False))',
   ].join('\n');
   const env = { ...process.env, PYTHONDONTWRITEBYTECODE: '1', PATH: path.dirname(process.execPath) + path.delimiter + (process.env.PATH || '') };
@@ -719,6 +712,11 @@ test('cahier/2 : une clé vers une table d\'une société sans sa société, ver
   assert.match(erreurs.sur_une_cle_composee, /periodes_activite_societe_id_ouverte_par_foreign : seule une clé simple vers users se déclare « clé simple »/u);
   assert.match(erreurs.vers_une_autre_table, /identifiants_etablissement_id_foreign : seule une clé simple vers users se déclare « clé simple »/u);
   assert.match(erreurs.sans_objet, /notifications_notifiable_id_foreign : « clé simple » déclarée sans objet, la clé n'a pas à porter de société/u);
+  assert.match(erreurs.users_simple, /^periodes_activite\.md, ligne 1 : /u, 'un échec cite le fichier de la table et sa ligne');
+  assert.match(erreurs.entete_nom, /^identifiants\.md, ligne 5 : « Nom dans le code existant » est « `identifiants` » dans l'index$/u);
+  assert.match(erreurs.entete_migration, /^identifiants\.md, ligne 6 : la migration existante est le chemin d'un fichier de `database\/migrations\/`$/u);
+  assert.match(erreurs.entete_etat, /^identifiants\.md, ligne 7 : « État » est « existe » dans l'index$/u);
+  assert.match(erreurs.index_etat, /^partie-01-socle\.md, ligne \d+ : identifiants : la partie, le niveau et l'état de ce tableau sont ceux de l'index/u);
 });
 
 test('aucune valeur json, écrite par un geste ou par les données fictives, ne porte un uuid sous une clé non déclarée', async () => {

@@ -576,7 +576,7 @@ Elles s'écrivent avec la décision, dans le même envoi.
   - « Heure répétée » : ajouter Saint-Pierre-et-Miquelon (de 01:00 à 01:59 le premier dimanche de novembre).
   - Tests sous faketime : ajouter les deux changements d'heure de Saint-Pierre-et-Miquelon.
 - **`emails-audit-fichiers.md`.** Le téléchargement de l'état de la TGCA et des états de la taxe de séjour s'inscrit au journal d'audit, comme l'état des charges.
-- **Base de données** (`cahier/2-base-de-donnees.md`).
+- **Base de données** (`cahier/2-base-de-donnees/`).
   - Territoires : trois de plus, avec leur fuseau et leur taxe.
   - Taux datés de la TGCA.
   - Réglages fiscaux datés de la société : NIF TGCA, exigibilité, rythme ; en ajout seul, `BelongsToSociete`.

@@ -19,7 +19,7 @@ Il sert de référence à la session qui construira ces écrans et ces tables da
 - Chaque changement de la maquette se reconstruit (`python3 maquette/demo/build.py`), passe la suite de la maquette (`maquette/run-all.sh`) et se republie au même lien (voir « Les versions publiées »).
 - Dans le même envoi, Claude écrit ce que le changement implique :
   - les règles, dans `.claude/rules/` de la branche du code ;
-  - les tables et leur isolation, dans `cahier/2-base-de-donnees.md` ;
+  - les tables et leur isolation, dans le dossier `cahier/2-base-de-donnees/` (un fichier par table, `0-index.md` pour les lister) ;
   - la procédure de construction, dans `cahier/3-realisation.md` ;
   - le tableau de correspondance entre chaque règle de la base, la réaction de la maquette et leurs tests, dans `cahier/6-correspondance-base-maquette.md` ;
   - le plan de construction, dans `cahier/5-plan-de-construction.md`, dans l'ordre des lots ;
@@ -58,7 +58,7 @@ maquette-et-cahier/
 │   └── premiere-page-des-maquettes/   la première page des maquettes (début décembre), en 13 parties
 ├── cahier/
 │   ├── 1-cahier-des-charges.md                     onglet principal (36 sections, modules M01 à M25)
-│   ├── 2-base-de-donnees.md                        tables, clés, isolation (RG-BD, RG-OCC)
+│   ├── 2-base-de-donnees/                          un fichier par table (clés, isolation), 0-index.md, parties (RG-BD, RG-OCC)
 │   ├── 3-realisation.md                            de la table à l'écran : migration, modèle…
 │   ├── 4-a-faire-verifier-par-un-professionnel.md  décisions de Claude sur chaque point de loi
 │   ├── 5-plan-de-construction.md                   le plan qui construit PILIQI de A à Z
@@ -88,7 +88,7 @@ Ces pages sont privées. Le propriétaire du compte peut les ouvrir, et une sess
 **Ce que l'export en Markdown a perdu.** Cinq schémas intégrés au doc sont remplacés dans les fichiers par une ligne `[embedded content: …]` :
 
 - dans `1-cahier-des-charges.md` : l'architecture fonctionnelle, la liaison cabinet–société, le cycle de vie d'une écriture et le planning indicatif ;
-- dans `2-base-de-donnees.md` : les niveaux d'isolation.
+- dans `2-base-de-donnees/0-index.md` : les niveaux d'isolation.
 
 Pour les voir, il faut ouvrir le doc publié.
 
@@ -102,7 +102,7 @@ Pour les voir, il faut ouvrir le doc publié.
 
 À faire dans une branche de travail du code, pas dans cette branche de sauvegarde.
 
-1. Lire `ETAT.md`, puis `cahier/2-base-de-donnees.md` et `cahier/3-realisation.md`. Le premier donne les tables, avec leur niveau, leurs clés composées et leur état (« Existe », « À changer », « Nouvelle »). Le second donne la méthode de A à Z.
+1. Lire `ETAT.md`, puis le dossier `cahier/2-base-de-donnees/` (`0-index.md`, puis le fichier de chaque table) et `cahier/3-realisation.md`. Le premier donne les tables, avec leur niveau, leurs clés composées et leur état (« Existe », « À changer », « Nouvelle »). Le second donne la méthode de A à Z.
 2. Respecter les conventions du dépôt (`CLAUDE.md`, `AGENTS.md`) :
    - Laravel 13, Filament 3, PostgreSQL ;
    - Pest 4, Pint, Larastan ;

@@ -8,15 +8,23 @@
 #    ce qui n'est pas commité (fichiers nouveaux compris, .gitignore respecté), fait sans toucher
 #    ni sa copie ni son index. Message « [skip ci] » : la CI ne tourne pas.
 #
+# 3. La maquette et le cahier en cours : la copie de la branche claude/sauvegarde-maquette-cahier
+#    (par défaut le dossier « maquette » voisin de la copie des notes), ses commits et tout ce
+#    qui n'y est pas commité, est poussée sur « claude/sauvegarde-maquette-en-cours », sans
+#    toucher ni sa copie ni son index (décision du 08/12/2026 : au moins toutes les heures
+#    pendant qu'un module de la maquette tourne).
+#
 # Usage : sauvegarder.sh ["message"]
 # Variables : PILIQI_NOTES (copie de la branche des notes, par défaut le dossier qui contient ce
-#             script, remonté de deux niveaux), PILIQI_DEPOT (par défaut /home/user/piliqiediteur).
+#             script, remonté de deux niveaux), PILIQI_DEPOT (par défaut /home/user/piliqiediteur),
+#             PILIQI_MAQUETTE (copie de la maquette, par défaut $PILIQI_NOTES/../maquette).
 # Code de sortie : 0 tout est poussé ; 1 au moins une poussée a échoué (le détail est affiché).
 set -uo pipefail
 
 ICI="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 NOTES="${PILIQI_NOTES:-$(cd "$ICI/../.." && pwd)}"
 DEPOT="${PILIQI_DEPOT:-/home/user/piliqiediteur}"
+MAQUETTE="${PILIQI_MAQUETTE:-$NOTES/../maquette}"
 MESSAGE="${1:-Sauvegarde des notes et du travail en cours}"
 LIMITE=$((5 * 1024 * 1024))
 PIED=$'\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01K3593fBCSfG8EcbWrZryb6'
@@ -72,5 +80,23 @@ while read -r copie lot; do
   fi
   pousser "$copie" "$commit" "claude/sauvegarde-$lot" "--force"
 done < <(git -C "$DEPOT" worktree list --porcelain | awk '/^worktree /{w=$2} /^branch refs\/heads\/lot\//{sub("refs/heads/lot/","",$2); print w" "$2}')
+
+echo ">> Maquette et cahier en cours"
+if [ "$(git -C "$MAQUETTE" rev-parse --abbrev-ref HEAD 2>/dev/null)" != "claude/sauvegarde-maquette-cahier" ]; then
+  echo "  [rien]   pas de copie de la maquette ($MAQUETTE)"
+else
+  index=$(mktemp)
+  (cd "$MAQUETTE" && cp "$(git rev-parse --git-path index)" "$index") 2>/dev/null || true
+  GIT_INDEX_FILE="$index" git -C "$MAQUETTE" add -A
+  arbre=$(GIT_INDEX_FILE="$index" git -C "$MAQUETTE" write-tree)
+  rm -f "$index"
+  tete=$(git -C "$MAQUETTE" rev-parse HEAD)
+  if [ "$arbre" = "$(git -C "$MAQUETTE" rev-parse 'HEAD^{tree}')" ]; then
+    commit="$tete"
+  else
+    commit=$(git -C "$MAQUETTE" commit-tree "$arbre" -p "$tete" -m "Sauvegarde de la maquette en cours ($(date -u '+%d/%m/%Y %H:%M') UTC) [skip ci]$PIED")
+  fi
+  pousser "$MAQUETTE" "$commit" "claude/sauvegarde-maquette-en-cours" "--force"
+fi
 
 exit $((ECHECS > 0 ? 1 : 0))

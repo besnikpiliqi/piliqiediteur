@@ -402,7 +402,7 @@ Texte prêt à recopier :
 
 **Double authentification** : elle reste celle de S79, obligatoire pour tout compte d'un cabinet ; C2 l'exige à chaque signature.
 
-### 5.3 Les tables de `cahier/2-base-de-donnees.md`
+### 5.3 Les tables de `cahier/2-base-de-donnees/`
 
 Toutes les tables ci-dessous sont des **données de la société du cabinet** (RG-BD-02) :
 - `societe_id` est le cabinet, non nul, avec une unicité (societe_id, id) ;
@@ -512,7 +512,7 @@ Non joignable : la page « Règles de signature des travaux des cabinets d'exper
 
 Sources du projet lues :
 - `cahier/1-cahier-des-charges.md` (sections 1, 2, 4, 5, 15, 16, 19, 21, 22, 27, 31) ;
-- `cahier/2-base-de-donnees.md` ;
+- `cahier/2-base-de-donnees/` ;
 - `COMPTES.md` ;
 - `CONTRADICTIONS.md` (Q2, réponses de l'éditeur, S11, S12, S40 à S43, S70 à S79, S127 à S129, S133, S137, S163) ;
 - `ECRANS.md` et `ETAT.md` ;

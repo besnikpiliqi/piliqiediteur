@@ -65,7 +65,7 @@ Droits par personne : `RIGHTS` dans `app-core.js`, avec leurs libellés dans `RK
 | Publier un conseil | consulter | consulter | — | — | — |
 | Gérer l'équipe | consulter | — | — | — | — |
 
-Chacun ne voit que les dossiers de son équipe (« Gérer l'équipe » d'un dossier), et seulement les onglets de ses droits. La matrice complète des rôles du cabinet est au chapitre 2 du cahier ([cahier/1-cahier-des-charges.md](cahier/1-cahier-des-charges.md), « Utilisateurs, rôles et droits »). Les tables qui portent ces droits sont dans les Parties 1 et 2 de [cahier/2-base-de-donnees.md](cahier/2-base-de-donnees.md) :
+Chacun ne voit que les dossiers de son équipe (« Gérer l'équipe » d'un dossier), et seulement les onglets de ses droits. La matrice complète des rôles du cabinet est au chapitre 2 du cahier ([cahier/1-cahier-des-charges.md](cahier/1-cahier-des-charges.md), « Utilisateurs, rôles et droits »). Les tables qui portent ces droits sont dans les Parties 1 et 2 de [cahier/2-base-de-donnees/](cahier/2-base-de-donnees/0-index.md) ([partie 1](cahier/2-base-de-donnees/partie-01-socle.md), [partie 2](cahier/2-base-de-donnees/partie-02-verification-et-audit.md)) :
 
 - `affectations` et `autorisations_affectations` ;
 - `autorisations_societe` ;

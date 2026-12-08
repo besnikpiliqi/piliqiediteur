@@ -1,0 +1,38 @@
+# `comptes_bancaires_societe`
+
+- Partie : [11 · Banque de la société](partie-11-banque-de-la-societe.md)
+- Niveau : Société
+- Nom dans le code existant : aucun (nouvelle table)
+- Migration existante : aucune (nouvelle table)
+- État : nouvelle
+- Ce qui change : Section 4.2 du cahier ; EF-M05-11
+
+## Description
+
+- Ancien nom : aucun (nouvelle table)
+- Niveau : Société · portée `SOCIETE`
+- Modèle et scope : CompteBancaireSociete · BelongsToSociete
+- État : nouvelle
+- Source : Section 4.2 du cahier ; EF-M05-11
+- Rôle : Un compte bancaire de la société.
+
+| Colonne | Type | Nul | Défaut | Rôle |
+| --- | --- | --- | --- | --- |
+| `id` | bigint identité | non | — | clé primaire |
+| `societe_id` | bigint | non | — | société de la ligne |
+| `connexion_id` | bigint | oui | — | connexion qui le relève |
+| `iban_chiffre` | text | non | — | IBAN chiffré par la clé de l'application |
+| `iban_fin` | char(4) | non | — | quatre derniers caractères, affichés |
+| `bic` | varchar(11) | oui | — |  |
+| `libelle` | varchar(150) | non | — |  |
+| `ferme_le` | date | oui | — |  |
+| `created_at` | timestamptz | oui | — | création |
+| `updated_at` | timestamptz | oui | — | dernière modification |
+
+- Unicités : 
+  - (societe_id, id)
+- Clés étrangères : 
+  - societe_id → societes (id)
+  - (societe_id, connexion_id) → connexions_bancaires (societe_id, id)
+- Contraintes : aucune
+- Déclencheurs : aucun

@@ -76,7 +76,7 @@ Les fonctions ci-dessous sont dans `maquette/demo/`. L'équivalent dans Filament
    - les états vides, les messages et les bulles « i » ;
    - qui y a accès (colonne « Accès » d'[ECRANS.md](ECRANS.md)) ;
    - ce que chaque rôle y voit autrement. La page de chaque compte ([COMPTES.md](COMPTES.md)) le montre : ses boutons, ses seuls documents, ses écrans refusés. Le même écran doit donner, dans PILIQI, la même vue pour le même rôle.
-4. **Vérifier les tables.** Les tables doivent être dans l'onglet « Base de données » ([cahier/2-base-de-donnees.md](cahier/2-base-de-donnees.md)). Si elles n'y sont pas, il faut les y écrire et les faire valider avant de coder.
+4. **Vérifier les tables.** Les tables doivent être dans l'onglet « Base de données » ([cahier/2-base-de-donnees/](cahier/2-base-de-donnees/0-index.md), un fichier par table). Si elles n'y sont pas, il faut les y écrire et les faire valider avant de coder.
 5. **Construire** dans l'ordre « De A à Z » de [cahier/3-realisation.md](cahier/3-realisation.md).
 6. **Comparer côte à côte.** Capturer l'écran construit dans PILIQI à 1440 px et à 390 px, en clair et en sombre, avec un test Pest en navigateur ou Playwright. Le mettre à côté de l'image modèle et corriger jusqu'à ce qu'il soit identique.
 7. **Garder la preuve.** Un test Pest vérifie les textes clés, l'accès refusé aux autres rôles et chaque action.

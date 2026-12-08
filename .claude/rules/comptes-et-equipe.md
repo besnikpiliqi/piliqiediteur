@@ -75,7 +75,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Changement de rôle : il garde le compte, son identifiant et son historique ; seuls son rôle et ses autorisations changent.
     - Un vendeur devient responsable de son établissement ou administrateur ; un administrateur qui devient membre l'est dans l'établissement de son identifiant, choisi par le propriétaire la première fois parmi les établissements ouverts et définitif ensuite ; un compte d'expert-comptable de la société ne change jamais de rôle de société, et aucun compte ne devient expert-comptable de la société.
     - Il s'inscrit au journal d'audit avec l'ancien et le nouveau rôle, la date et son auteur.
-  - Suspension et retrait : un compte suspendu ou retiré par le propriétaire n'est réactivé ou réintégré que par le propriétaire, sa décision tenant même après une transmission de la propriété ; un compte qu'il a suspendu ne se retire de la société que par le propriétaire.
+  - Suspension et retrait : la suspension ou le retrait d'un compte ferme aussitôt toutes ses sessions, qui ne reviennent pas à sa réactivation ou à sa réintégration (la personne se reconnecte) ; un compte suspendu ou retiré par le propriétaire n'est réactivé ou réintégré que par le propriétaire, sa décision tenant même après une transmission de la propriété ; un compte qu'il a suspendu ne se retire de la société que par le propriétaire.
     - Un compte retiré garde son rôle et son établissement ; le réintégrer suit les règles de la création de ce rôle.
     - Personne ne modifie ses propres droits ni ceux du propriétaire.
   - Premier mot de passe : un compte créé par la société a pour premier mot de passe son identifiant, remis en main propre par qui l'a créé, jamais envoyé par e-mail.

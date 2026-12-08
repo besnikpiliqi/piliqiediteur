@@ -298,6 +298,18 @@
     },
   });
 
+  /* affectations_etablissement_jamais_change : « refuse toute modification de etablissement_id, de vide à un
+     établissement, d'un établissement à un autre ou d'un établissement à vide. » */
+  DECLENCHEURS.ajouter('affectations_etablissement_jamais_change', {
+    table: 'affectations',
+    moments: ['modification'],
+    verifier(ancienne, nouvelle) {
+      if (!DECLENCHEURS.memeValeur(ancienne.etablissement_id, nouvelle.etablissement_id)) {
+        throw DECLENCHEURS.refus('affectations', 'affectations_etablissement_jamais_change', 'etablissement_change');
+      }
+    },
+  });
+
   /* autorisations_affectations_sans_responsable : « refuse sur l'affectation d'un responsable toute case autre que
      documents.telecharger, tableau_de_bord.graphiques et charges.ajouter, que le propriétaire coche seul ;
      tableau_de_bord.graphiques et charges.ajouter sur l'affectation d'un vendeur ou d'un observateur ;

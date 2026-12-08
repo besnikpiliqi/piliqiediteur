@@ -7,6 +7,16 @@ module.exports = {
   table: 'societes',
   valide: (ctx) => ctx.societe(ctx.SIRENS.libre1, 'entreprise'),
   regles: {
+    societes_statut_connu: {
+      refusees: [
+        { titre: 'un statut hors de la liste', ecrire: (tx, ctx) => tx.inserer('societes', { ...ctx.societe(ctx.SIRENS.libre1, 'entreprise'), statut: 'fermee' }) },
+        { titre: 'un statut connu écrit en majuscules', ecrire: (tx, ctx) => tx.modifier('societes', ctx.ids.B, { statut: 'ACTIVE' }) },
+        { titre: 'un statut vide', ecrire: (tx, ctx) => tx.modifier('societes', ctx.ids.B, { statut: '' }) },
+      ],
+      permises: ['active', 'suspendue', 'resiliee', 'revoquee'].map((statut) => ({
+        titre: `le statut ${statut}`, ecrire: (tx, ctx) => tx.modifier('societes', ctx.ids.B, { statut }),
+      })),
+    },
     societes_pkey: {
       refusees: [
         { titre: 'une société chargée avec l\'id d\'une autre', charger: (ctx) => [['societes', [{ id: ctx.ids.A, ...ctx.societe(ctx.SIRENS.libre1, 'entreprise') }]]] },

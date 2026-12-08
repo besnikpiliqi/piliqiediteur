@@ -2,14 +2,18 @@
 
    Base IndexedDB piliqi-demonstration, version 1, trois compartiments :
    - meta, une seule entrée de clé « etat » : version_schema, empreinte_donnees, jour_ancre, ancre_horloge, n (nombre de
-     transactions validées), compteurs (dernier id de chaque table) et generation (numéro de la remise à zéro, qui dit
-     à un autre onglet qu'il doit tout relire) ;
+     transactions validées), compteurs (dernier id de chaque table, et le compteur des tirages), generation (numéro
+     de la remise à zéro, qui dit à un autre onglet qu'il doit tout relire) et secret (64 chiffres hexadécimaux, tiré
+     une fois par le navigateur et gardé, même par « Réinitialiser » : la graine des uuid et des identifiants de
+     connexion ; les tests le fixent) ;
    - lignes, clé [table, clé primaire de la ligne en JSON canonique] (une clé primaire peut être composée) : la
      surcouche, c'est-à-dire les seules lignes écrites depuis la remise à zéro, { table, cleTexte, n, rang, ligne }, ou
      { …, supprimee: true }, ou, pour une table vidée, { …, videe: true } sous la clé [table, marque du vidage] ;
    - journal, clé n : les changements de la transaction n ; seules les mille dernières se gardent.
 
-   À l'ouverture, le moteur reçoit les lignes fictives, puis la surcouche par-dessus, dans l'ordre de ses transactions,
+   Les lignes fictives se génèrent pour le secret (fictives(secret)) : leurs uuid en sont tirés (espace de tirages
+   « fictif », FICTIF.generer), jamais de leur id ; les lignes écrites ensuite reçoivent les leurs du moteur (espace
+   « moteur », compteur des tirages). À l'ouverture, le moteur reçoit les lignes fictives, puis la surcouche par-dessus, dans l'ordre de ses transactions,
    en un seul chargement sans déclencheurs, puis les compteurs (jamais en arrière). Une version du schéma ou une
    empreinte des données qui diffère remet tout à zéro, et le dit (remise_a_zero : 'version') ; une surcouche qui ne se
    charge plus aussi ('illisible').
@@ -39,6 +43,36 @@ const Persistance = (() => {
 
   let etat = null;
   let annonce = null;
+  const SECRET = /^[0-9a-f]{64}$/u;
+
+  function secretValide(secret) {
+    return typeof secret === 'string' && SECRET.test(secret);
+  }
+
+  /** Le secret du jeu de données : celui de l'état, sinon un secret neuf, tiré par la page (ou fixé par un test). */
+  function secretDeLEtat() {
+    if (etat.secret === null) {
+      const neuf = etat.secretNeuf();
+      if (!secretValide(neuf)) {
+        throw technique('secretNeuf() rend 64 chiffres hexadécimaux');
+      }
+      etat.secret = neuf;
+    }
+    return etat.secret;
+  }
+
+  /** Les lignes fictives du secret : générées une fois par secret (fictives(secret)), puis gardées. */
+  function lignesFictivesDu(secret) {
+    if (etat.fictivesDuSecret !== null && etat.fictivesDuSecret.secret === secret) {
+      return etat.fictivesDuSecret.lignes;
+    }
+    const lignes = etat.fictives(secret);
+    if (!Array.isArray(lignes)) {
+      throw technique('fictives(secret) rend la liste des [table, lignes]');
+    }
+    etat.fictivesDuSecret = { secret, lignes };
+    return lignes;
+  }
 
   function technique(texte, detail = {}) {
     return new ErreurTechnique(`Persistance : ${texte}`, { motif: 'persistance', ...detail });
@@ -117,10 +151,11 @@ const Persistance = (() => {
     });
   }
 
-  /** Un moteur neuf : les lignes fictives, la surcouche par-dessus, les compteurs. */
+  /** Un moteur neuf, au secret de l'état : les lignes fictives, la surcouche par-dessus, les compteurs. */
   function construire(surcouche, compteurs) {
-    const moteur = etat.fabrique();
-    moteur.charger(fusionner(etat.lignesFictives, surcouche));
+    const secret = secretDeLEtat();
+    const moteur = etat.fabrique(secret);
+    moteur.charger(fusionner(lignesFictivesDu(secret), surcouche));
     moteur.fixerCompteurs(fusionnerLesCompteurs(compteurs, moteur.compteurs()));
     return moteur;
   }
@@ -149,7 +184,11 @@ const Persistance = (() => {
   }
 
   function metaNeuve(precedente) {
+    if (precedente !== null && precedente !== undefined && secretValide(precedente.secret)) {
+      etat.secret = precedente.secret;
+    }
     return {
+      secret: secretDeLEtat(),
       version_schema: etat.versionSchema,
       empreinte_donnees: etat.empreinteDonnees,
       jour_ancre: etat.jourAncre,
@@ -193,6 +232,10 @@ const Persistance = (() => {
     const toutRelire = () => {
       transaction.objectStore('lignes').getAll().onsuccess = (evenement) => {
         try {
+          if (!secretValide(meta.secret)) {
+            throw technique('meta sans secret');
+          }
+          etat.secret = meta.secret;
           __base.installer(construire(evenement.target.result, meta.compteurs));
           etat.n = meta.n;
           etat.generation = meta.generation;
@@ -389,7 +432,7 @@ const Persistance = (() => {
     let surcouche = [];
     transaction.objectStore('meta').get('etat').onsuccess = (evenement) => {
       const lue = evenement.target.result;
-      if (lue === undefined || lue === null || lue.version_schema !== etat.versionSchema || lue.empreinte_donnees !== etat.empreinteDonnees) {
+      if (lue === undefined || lue === null || lue.version_schema !== etat.versionSchema || lue.empreinte_donnees !== etat.empreinteDonnees || !secretValide(lue.secret)) {
         remise = lue === undefined || lue === null ? null : 'version';
         meta = metaNeuve(lue);
         transaction.objectStore('lignes').clear();
@@ -398,6 +441,7 @@ const Persistance = (() => {
         return;
       }
       meta = lue;
+      etat.secret = lue.secret;
       transaction.objectStore('lignes').getAll().onsuccess = (lecture) => {
         surcouche = lecture.target.result;
       };
@@ -429,16 +473,20 @@ const Persistance = (() => {
   }
 
   /**
-   * Ouvre la base de la page : { indexedDB, IDBKeyRange, fabrique, lignesFictives, versionSchema, empreinteDonnees,
-   * jourAncre, ancreHorloge }. `fabrique()` rend un moteur neuf, vide ; `lignesFictives` est la liste des
-   * [table, lignes] des données fictives. Sans indexedDB, ou s'il échoue, la base s'ouvre en mémoire seule.
+   * Ouvre la base de la page : { indexedDB, IDBKeyRange, fabrique, secretNeuf, fictives, versionSchema,
+   * empreinteDonnees, jourAncre, ancreHorloge }. `fabrique(secret)` rend un moteur neuf, vide, qui tire de ce secret ;
+   * `secretNeuf()` tire un secret de 64 chiffres hexadécimaux quand IndexedDB n'en garde pas (demonstration.js le tire
+   * du hasard du navigateur, un test le fixe) ; `fictives(secret)` rend la liste des [table, lignes] des données
+   * fictives, leurs uuid tirés de ce secret. Sans indexedDB, ou s'il échoue, la base s'ouvre en mémoire seule.
    * Rend la promesse de { mode, remise_a_zero, motif_du_repli, bandeau, jour_ancre, ancre_horloge } ; bandeau est
    * la clé du message que le bandeau affiche (mémoire seule, remise à zéro), ou null.
    */
   function ouvrir(options) {
-    const { indexedDB = null, IDBKeyRange = null, fabrique, lignesFictives, versionSchema, empreinteDonnees, jourAncre = null, ancreHorloge = null } = options || {};
-    if (typeof fabrique !== 'function' || !Array.isArray(lignesFictives)) {
-      throw technique('ouvrir reçoit une fabrique de moteur et les lignes fictives');
+    const {
+      indexedDB = null, IDBKeyRange = null, fabrique, secretNeuf, fictives, versionSchema, empreinteDonnees, jourAncre = null, ancreHorloge = null,
+    } = options || {};
+    if (typeof fabrique !== 'function' || typeof secretNeuf !== 'function' || typeof fictives !== 'function') {
+      throw technique('ouvrir reçoit une fabrique de moteur, le tirage d\'un secret neuf et la génération des lignes fictives');
     }
     if (typeof versionSchema !== 'string' || typeof empreinteDonnees !== 'string') {
       throw technique('ouvrir reçoit la version du schéma et l\'empreinte des données');
@@ -451,7 +499,10 @@ const Persistance = (() => {
       db: null,
       IDBKeyRange,
       fabrique,
-      lignesFictives,
+      secretNeuf,
+      secret: null,
+      fictivesDuSecret: null,
+      fictives,
       versionSchema,
       empreinteDonnees,
       jourAncre,

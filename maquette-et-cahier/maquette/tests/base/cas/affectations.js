@@ -27,6 +27,29 @@ module.exports = {
   table: 'affectations',
   valide: (ctx) => ligne(ctx),
   regles: {
+    affectations_uuid_unique: {
+      refusees: [
+        { titre: 'l\'uuid d\'une affectation d\'une autre société', ecrire: (tx, ctx) => tx.inserer('affectations', ligne(ctx, { uuid: tx.un('affectations', ctx.ids.affVendB1).uuid })) },
+        { titre: 'le même uuid écrit en majuscules', ecrire: (tx, ctx) => tx.inserer('affectations', ligne(ctx, { uuid: tx.un('affectations', ctx.ids.affVendB1).uuid.toUpperCase() })) },
+      ],
+      permises: [
+        { titre: 'un uuid neuf', ecrire: nouveau({ uuid: '00000000-0000-4000-8000-0000000ddddd' }) },
+        { titre: 'l\'uuid tiré par le moteur', ecrire: nouveau() },
+      ],
+    },
+    affectations_etablissement_jamais_change: {
+      refusees: [
+        { titre: 'une affectation déplacée dans un autre établissement de la société', motif: 'etablissement_change', ecrire: modifier('affAdminSelA', (c) => ({ etablissement_id: c.ids.A2 })) },
+        { titre: 'une affectation déplacée dans un établissement d\'une autre société', motif: 'etablissement_change', ecrire: modifier('affAdminSelA', (c) => ({ etablissement_id: c.ids.C1 })) },
+        { titre: 'une affectation à une sélection passée à tous les établissements', motif: 'etablissement_change', ecrire: modifier('affAdminSelA', { etablissement_id: null }) },
+        { titre: 'une affectation à tous les établissements passée à un seul', motif: 'etablissement_change', ecrire: modifier('affAdminTousA', (c) => ({ etablissement_id: c.ids.A1 })) },
+      ],
+      permises: [
+        { titre: 'le même établissement écrit de nouveau', ecrire: modifier('affAdminSelA', (c) => ({ etablissement_id: c.ids.A1 })) },
+        { titre: 'tous les établissements écrits de nouveau', ecrire: modifier('affAdminTousA', { etablissement_id: null }) },
+        { titre: 'le rôle change, l\'établissement reste', ecrire: modifier('affRespA1', { role: 'vendeur' }) },
+      ],
+    },
     affectations_pkey: {
       refusees: [{ titre: 'une affectation chargée avec l\'id d\'une autre', charger: (ctx) => [['affectations', [{ id: ctx.ids.affAdminTousA, ...ligne(ctx) }]]] }],
       permises: [{ titre: 'une affectation chargée avec un id libre', charger: (ctx) => [['affectations', [{ id: ctx.ids.affMcC1 + 1, ...ligne(ctx) }]]] }],
@@ -87,7 +110,12 @@ module.exports = {
     affectations_societe_id_etablissement_id_foreign: {
       refusees: [
         { titre: 'l\'établissement d\'une autre société', motif: 'cible_absente', ecrire: nouveau((c) => ({ etablissement_id: c.ids.B1 })) },
-        { titre: 'l\'établissement d\'une affectation déplacé dans une autre société', motif: 'cible_absente', ecrire: modifier('affAdminSelA', (c) => ({ etablissement_id: c.ids.C1 })) },
+        {
+          titre: 'une affectation chargée sans déclencheurs vers l\'établissement d\'une autre société (déplacer une affectation est refusé avant, par affectations_etablissement_jamais_change)',
+          motif: 'cible_absente',
+          sans_declencheurs: true,
+          charger: (ctx) => [['affectations', [{ id: ctx.ids.affMcC1 + 1, ...ligne(ctx, { etablissement_id: ctx.ids.C1 }) }]]],
+        },
       ],
       permises: [
         { titre: 'un établissement de la société', ecrire: nouveau() },

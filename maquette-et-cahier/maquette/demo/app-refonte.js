@@ -80,7 +80,7 @@ function preparerLignes(root) {
   root.querySelectorAll('.fi-ta tbody tr').forEach(tr => { if (actionDOuverture(tr)) tr.classList.add('rf-clic'); });
   root.querySelectorAll('.pg-afaire li').forEach(li => { if (li.querySelector('[data-a="go"]')) li.classList.add('rf-clic'); });
 }
-document.addEventListener('click', e => {
+ecouter(document, 'click', aiguillage(e => {
   if (e.defaultPrevented || e.button !== 0) return;
   const th = e.target.closest('.fi-ta thead th.rf-tri');
   if (th) { trierTableau(th); return; }
@@ -89,11 +89,11 @@ document.addEventListener('click', e => {
   if (getSelection && String(getSelection()).length) return;
   const b = ligne.tagName === 'LI' ? ligne.querySelector('[data-a="go"]') : actionDOuverture(ligne);
   if (b) b.click();
-});
-document.addEventListener('keydown', e => {
+}));
+ecouter(document, 'keydown', affichage(e => {
   const th = e.target.closest && e.target.closest('.fi-ta thead th.rf-tri');
   if (th && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); trierTableau(th); }
-});
+}));
 
 /* ------------------------------------------------------------------ la recherche d'un tableau : nombre de résultats, message quand rien ne correspond */
 const rechercheAvantRefonte = I.fisearch;
@@ -113,7 +113,7 @@ A.rfeff = affichage((ds, el) => { const ta = el.closest('.fi-ta'), inp = ta && t
 
 /* ------------------------------------------------------------------ le clavier : « / » cherche, « N » crée, Échap ferme */
 const enSaisie = t => t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName));
-document.addEventListener('keydown', e => {
+ecouter(document, 'keydown', aiguillage(e => {
   if (e.ctrlKey || e.metaKey || e.altKey || enSaisie(e.target)) return;
   const modal = document.querySelector('#modal .ov');
   if (modal) return;
@@ -124,7 +124,7 @@ document.addEventListener('keydown', e => {
     const b = actionPrincipale();
     if (b) { e.preventDefault(); b.click(); }
   }
-});
+}));
 function actionPrincipale() {
   return [...document.querySelectorAll('#main .fi-hd .acts .fi-btn')].find(b => !b.disabled && !b.classList.contains('gray') && /^(Nouvel|Nouvelle|Nouveau|Créer|Ajouter)\b/.test(b.textContent.trim()));
 }

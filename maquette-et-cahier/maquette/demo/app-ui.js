@@ -300,7 +300,13 @@ function renderPal(q) {
    - ecrit('nom.du.geste', corps) : change des données retenues, par un geste du catalogue GESTES (base/gestes.js).
      Tant qu'un écran n'est pas rebranché sur la base, le geste est « transition.<clé> » : le corps garde son écriture
      dans S, et le module qui remplace cette clé de S le remplace par le vrai geste et sa préparation des données ;
-   - reprendreLaMarque(source, corps) : un gestionnaire qui en enveloppe un autre garde sa marque.
+   - reprendreLaMarque(source, corps) : un gestionnaire qui en enveloppe un autre garde sa marque ;
+   - aiguillage(corps) : un écouteur d'événement qui ne fait que choisir, d'après l'élément visé, le gestionnaire marqué
+     d'un registre et le lui passer (en l'appelant, ou en cliquant le bouton qui le porte), et ne change par lui-même
+     que l'affichage.
+   Un écouteur d'événement de la page se branche par ecouter(cible, evenement, gestionnaire, options), jamais par
+   addEventListener : le gestionnaire est marqué (affichage, ecrit, reprendreLaMarque ou aiguillage), sinon la page ne
+   démarre pas ; C9 le vérifie aussi dans les sources.
    La marque d'une fonction se lit par marqueDe(corps) : { mode, geste }. Une fonction marquée autrement une seconde
    fois, une marque sur autre chose qu'une fonction et un geste absent du catalogue sont des ErreurTechnique : la page
    ne démarre pas sur un registre mal marqué. outils/verifier.py (C9) vérifie que chaque fonction des registres l'est. */
@@ -335,6 +341,15 @@ function reprendreLaMarque(source, corps) {
   }
   return marquer(corps, { mode: marque.mode, geste: marque.geste });
 }
+function aiguillage(corps) {
+  return marquer(corps, { mode: 'aiguillage', geste: null });
+}
+function ecouter(cible, evenement, gestionnaire, options) {
+  if (marqueDe(gestionnaire) === null) {
+    throw new ErreurTechnique(`ecouter : le gestionnaire de « ${String(evenement)} » n'est pas marqué`, { motif: 'marque' });
+  }
+  cible.addEventListener(evenement, gestionnaire, options);
+}
 
 /* ------------------------------------------------------------------ actions génériques */
 const A = {}, F = {}, I = {}, CH = {};
@@ -346,8 +361,8 @@ A.bulle = affichage((ds, el) => {
   p.style.width = w + 'px'; p.style.left = Math.max(12, Math.min(W - w - 12, r.left + r.width / 2 - w / 2)) + 'px';
   if (r.bottom + 6 + p.offsetHeight > window.innerHeight - 8) p.style.top = Math.max(8, r.top - 6 - p.offsetHeight) + 'px';
   /* elle se ferme quand la page défile vraiment (le « i » bouge), pas sur le défilement qui l'amène à l'écran */
-  const haut = r.top, surDefil = () => { if (p.dataset.de !== cle || !el.isConnected || Math.abs(el.getBoundingClientRect().top - haut) > 4) { removeEventListener('scroll', surDefil, true); if (p.dataset.de === cle) closePop(); } };
-  addEventListener('scroll', surDefil, true);
+  const haut = r.top, surDefil = affichage(() => { if (p.dataset.de !== cle || !el.isConnected || Math.abs(el.getBoundingClientRect().top - haut) > 4) { removeEventListener('scroll', surDefil, true); if (p.dataset.de === cle) closePop(); } });
+  ecouter(window, 'scroll', surDefil, true);
 });
 A.go = affichage(ds => go(JSON.parse(ds.r)));
 A.as = ecrit('transition.per', ds => {
@@ -398,7 +413,7 @@ I.pal = affichage(el => renderPal(el.value));
 A.palrun = affichage(ds => { const x = PAL[+ds.i]; closeModal(); if (x) x.run(); });
 
 /* ------------------------------------------------------------------ événements */
-document.addEventListener('click', e => {
+ecouter(document, 'click', aiguillage(e => {
   const t = e.target.closest('[data-a]');
   if (!t) { if (!e.target.closest('#pop')) closePop(); return; }
   if (t.tagName === 'A') e.preventDefault();
@@ -406,16 +421,16 @@ document.addEventListener('click', e => {
   if (!fn) return;
   if (!t.closest('#pop') && !['who', 'notifs', 'bulle'].includes(t.dataset.a)) closePop();
   try { fn(t.dataset, t, e); } catch (err) { console.error(err); toast(esc(err.message), 'warn'); }
-});
-document.addEventListener('submit', e => {
+}));
+ecouter(document, 'submit', aiguillage(e => {
   const f = e.target.closest('form[data-f]'); if (!f) return;
   e.preventDefault();
   const fn = F[f.dataset.f];
   if (fn) { try { fn(new FormData(f), f); } catch (err) { console.error(err); toast(esc(err.message), 'warn'); } }
-});
-document.addEventListener('input', e => { const t = e.target.closest('[data-i]'); if (t && I[t.dataset.i]) I[t.dataset.i](t, e); });
-document.addEventListener('change', e => { const t = e.target.closest('[data-c]'); if (t && CH[t.dataset.c]) CH[t.dataset.c](t, e); });
-document.addEventListener('keydown', e => {
+}));
+ecouter(document, 'input', aiguillage(e => { const t = e.target.closest('[data-i]'); if (t && I[t.dataset.i]) I[t.dataset.i](t, e); }));
+ecouter(document, 'change', aiguillage(e => { const t = e.target.closest('[data-c]'); if (t && CH[t.dataset.c]) CH[t.dataset.c](t, e); }));
+ecouter(document, 'keydown', aiguillage(e => {
   if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); A.palette(); }
   if (e.key === 'Escape') { closePop(); closeModal(); closeNav(); }
   if (e.target.id === 'palq' && (e.key === 'ArrowDown' || e.key === 'ArrowUp') && PAL.length) {
@@ -424,11 +439,11 @@ document.addEventListener('keydown', e => {
     const on = document.querySelector('#palres .pr.on'); if (on) on.scrollIntoView({ block: 'nearest' });
   }
   if (e.key === 'Enter' && e.target.id === 'palq' && PAL[PALI]) { e.preventDefault(); const x = PAL[PALI]; closeModal(); x.run(); }
-});
+}));
 /* info-bulles du graphique */
-document.addEventListener('pointerover', e => showTip(e.target.closest('.bc')));
-document.addEventListener('focusin', e => showTip(e.target.closest('.bc')));
-document.addEventListener('pointerout', e => { if (e.target.closest('.bc')) hideTip(e.target.closest('.chart')); });
+ecouter(document, 'pointerover', affichage(e => showTip(e.target.closest('.bc'))));
+ecouter(document, 'focusin', affichage(e => showTip(e.target.closest('.bc'))));
+ecouter(document, 'pointerout', affichage(e => { if (e.target.closest('.bc')) hideTip(e.target.closest('.chart')); }));
 function showTip(bc) {
   if (!bc) return;
   const ch = bc.closest('.chart'), tip = ch.querySelector('.tip');

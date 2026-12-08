@@ -10,6 +10,8 @@
      en gardant la saisie en cours) ;
    - sans BroadcastChannel, il rattrape au retour sur l'onglet (visibilitychange) et au début de chaque geste, dans la
      transaction du geste.
+   Un rattrapage qui échoue ne laisse aucune promesse rejetée : l'erreur est gardée (Onglets.erreur(), jusqu'au
+   prochain rattrapage réussi) et écrite à la console ; le rattrapage suivant (annonce, retour, geste) repart du journal.
 
    BroadcastChannel et document lui sont donnés par le démarrage de la page (ou par un test). */
 const Onglets = (() => {
@@ -19,6 +21,7 @@ const Onglets = (() => {
 
   let branche = false;
   let canal = null;
+  let derniereErreur = null;
   const ecouteurs = [];
 
   function prevenir(n) {
@@ -33,16 +36,31 @@ const Onglets = (() => {
     });
   }
 
-  /** Rattrape les autres onglets dans la file du serveur, puis prévient les écouteurs si quelque chose a changé. */
+  /**
+   * Rattrape les autres onglets dans la file du serveur, puis prévient les écouteurs si quelque chose a changé ; rend
+   * le numéro atteint, ou null quand le rattrapage a échoué (l'erreur reste dans Onglets.erreur()).
+   */
   function rattraper() {
     const avant = Persistance.numero();
     const generationAvant = Persistance.generation();
     return __base.serveur.rattraper().then((atteint) => {
+      derniereErreur = null;
       if (atteint !== null && (atteint !== avant || Persistance.generation() !== generationAvant)) {
         prevenir(atteint);
       }
       return atteint;
+    }).catch((erreur) => {
+      derniereErreur = Object.freeze({ message: erreur !== null && typeof erreur === 'object' && typeof erreur.message === 'string' ? erreur.message : String(erreur) });
+      if (typeof console !== 'undefined' && typeof console.error === 'function') {
+        console.error('PILIQI (démonstration) : le rattrapage des onglets a échoué', derniereErreur);
+      }
+      return null;
     });
+  }
+
+  /** L'erreur du dernier rattrapage, { message }, ou null quand il a réussi (ou qu'aucun n'a encore échoué). */
+  function erreur() {
+    return derniereErreur;
   }
 
   /** Publie n aux autres onglets (après chaque transaction écrite, et 0 après « Réinitialiser »). */
@@ -109,5 +127,5 @@ const Onglets = (() => {
     return canal === null ? 'retour' : 'canal';
   }
 
-  return Object.freeze({ brancher, annoncer, ecouter, rattraper });
+  return Object.freeze({ brancher, annoncer, ecouter, rattraper, erreur });
 })();

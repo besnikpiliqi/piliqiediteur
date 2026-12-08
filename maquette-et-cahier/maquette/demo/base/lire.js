@@ -27,7 +27,71 @@
    - notifications : les siennes ;
    - référentiels : à tout compte connecté ;
    - tetes_journal_audit, sequences_documents, actions_traitees, actions_traitees_de_la_societe : jamais par une
-     lecture (le moteur seul les lit, dans les gestes). */
+     lecture (le moteur seul les lit, dans les gestes).
+
+   Deux lecteurs (isolation-et-lectures.md : aucun id ne sort de la base) : __base.lectures.creer, celui de la base
+   (gestes, lectures permises), rend les lignes entières, avec leurs id ; __base.lectures.publique, celui des écrans
+   (Lire), rend chaque ligne projetée : sans id ni colonne *_id ni colonne secrète, chaque référence vers une autre
+   ligne sous le nom de sa colonne sans « _id », avec l'uuid de la ligne visée quand la session la voit (sinon null),
+   omise quand la table visée n'a pas d'uuid. Une ligne s'y désigne par son uuid (parUuid), jamais par son id. */
+
+/* Les noms polymorphes (NomsPolymorphes, cahier/2, « Références polymorphes ») : la seule liste, lue dans SCHEMA. */
+__base.definir('polymorphes', (() => {
+  'use strict';
+
+  const TABLES = SCHEMA.nomsPolymorphes;
+  const NOMS = new Map(Object.entries(TABLES).map(([nom, table]) => [table, nom]));
+
+  /** Le nom polymorphe d'une table ; une table sans nom est une erreur du code. */
+  function nomDe(table) {
+    if (!NOMS.has(table)) {
+      throw new ErreurTechnique(`${table} n'a pas de nom polymorphe (cahier/2, « Références polymorphes »)`, { motif: 'polymorphe' });
+    }
+    return NOMS.get(table);
+  }
+
+  /** La table d'un nom polymorphe, ou null pour un nom hors de la liste. */
+  function tableDe(nom) {
+    return typeof nom === 'string' && Object.prototype.hasOwnProperty.call(TABLES, nom) ? TABLES[nom] : null;
+  }
+
+  return Object.freeze({ nomDe, tableDe, NOMS: Object.freeze(Object.keys(TABLES)) });
+})());
+
+/* Ce qui ne sort jamais vers un écran : une clé « id » ou qui finit par « _id », une colonne secrète (cahier/2). */
+__base.definir('sortie', (() => {
+  'use strict';
+
+  const SECRETES = new Set(Object.values(SCHEMA.tables).flatMap((definition) => Object.entries(definition.colonnes)
+    .filter(([, colonne]) => colonne.secret === true).map(([nom]) => nom)));
+
+  function interdite(cle) {
+    return cle === 'id' || cle.endsWith('_id') || SECRETES.has(cle);
+  }
+
+  /** Lève une ErreurTechnique si une clé interdite apparaît, à toute profondeur ; rend la valeur. */
+  function verifier(valeur, ou) {
+    const parcourir = (element, chemin) => {
+      if (Array.isArray(element)) {
+        element.forEach((sous, rang) => parcourir(sous, `${chemin}[${rang}]`));
+        return;
+      }
+      if (element !== null && typeof element === 'object') {
+        Object.keys(element).forEach((cle) => {
+          if (interdite(cle)) {
+            throw new ErreurTechnique(`${ou} : la clé ${chemin}.${cle} ne sort jamais de la base (id, *_id ou colonne secrète)`, { motif: 'sortie' });
+          }
+          parcourir(element[cle], `${chemin}.${cle}`);
+        });
+      }
+    };
+    parcourir(valeur, '');
+    return valeur;
+  }
+
+  return Object.freeze({ SECRETES: Object.freeze([...SECRETES].sort()), interdite, verifier });
+})());
+
 __base.definir('lectures', (() => {
   'use strict';
 
@@ -144,7 +208,7 @@ __base.definir('lectures', (() => {
       && (ligne.user_id === c.portee.user_id || (estProprietaire(c) && dansLEspace(c, 'societe', 'cabinet'))),
     journal_audit: (c) => (ligne) => estProprietaire(c) && dansLEspace(c, 'societe', 'cabinet') && ligne.societe_id === c.portee.societe_id,
     traces_audit: (c) => (ligne) => estProprietaire(c) && dansLEspace(c, 'societe', 'cabinet') && ligne.societe_id === c.portee.societe_id,
-    notifications: (c) => (ligne) => ligne.notifiable_type === 'users' && ligne.notifiable_id === c.portee.user_id,
+    notifications: (c) => (ligne) => ligne.notifiable_type === __base.polymorphes.nomDe('users') && ligne.notifiable_id === c.portee.user_id,
     referentiel_autorisations_etablissement: () => () => true,
     referentiel_autorisations_societe: () => () => true,
   });
@@ -277,8 +341,151 @@ __base.definir('lectures', (() => {
     return tables.filter((table) => !Object.prototype.hasOwnProperty.call(POLITIQUES, table));
   }
 
-  return Object.freeze({ creer, tablesSansPolitique, TABLES_AVEC_POLITIQUE: Object.freeze(Object.keys(POLITIQUES).sort()) });
+  /* ---------- Projection des lignes pour les écrans ---------- */
+
+  /** La colonne qui désigne une ligne de la table : uuid, ou la clé primaire id quand elle est un uuid ; sinon null. */
+  function designation(table) {
+    const colonnes = definitionDe(table).colonnes;
+    if (colonnes.uuid !== undefined && colonnes.uuid.type === 'uuid') {
+      return 'uuid';
+    }
+    return colonnes.id !== undefined && colonnes.id.type === 'uuid' ? 'id' : null;
+  }
+
+  const projections = new Map();
+  /**
+   * Comment une ligne de la table se projette : la liste de ses colonnes, chacune { colonne, cle, sorte, table?, type? } ;
+   * sorte : valeur (recopiée), designation (l'uuid de la ligne), reference (vers `table`) ou polymorphe (vers la table du
+   * nom de la colonne `type`). Les colonnes omises n'y sont pas.
+   */
+  function projectionDe(table) {
+    if (!projections.has(table)) {
+      const definition = definitionDe(table);
+      const references = new Map();
+      definition.cles.forEach((cle) => cle.colonnes.forEach((colonne, rang) => {
+        if (cle.vers[rang] === 'id' && !references.has(colonne)) {
+          references.set(colonne, cle.table);
+        }
+      }));
+      const sortie = [];
+      Object.entries(definition.colonnes).forEach(([colonne, def]) => {
+        if (def.secret === true) {
+          return;
+        }
+        if (colonne === 'id') {
+          if (def.type === 'uuid') {
+            sortie.push({ colonne, cle: 'uuid', sorte: 'designation' });
+          }
+          return;
+        }
+        const nom = colonne.endsWith('_id') ? colonne.slice(0, -3) : colonne;
+        if (references.has(colonne)) {
+          if (designation(references.get(colonne)) !== null) {
+            sortie.push({ colonne, cle: nom, sorte: 'reference', table: references.get(colonne) });
+          }
+          return;
+        }
+        if (colonne.endsWith('_id')) {
+          if (definition.colonnes[`${nom}_type`] !== undefined) {
+            sortie.push({ colonne, cle: nom, sorte: 'polymorphe', type: `${nom}_type` });
+          }
+          return;
+        }
+        sortie.push({ colonne, cle: colonne, sorte: 'valeur' });
+      });
+      const cles = sortie.map((element) => element.cle);
+      if (new Set(cles).size !== cles.length) {
+        throw new ErreurTechnique(`Lire : la projection de ${table} donne deux fois la même clé`, { motif: 'projection' });
+      }
+      projections.set(table, Object.freeze(sortie.map((element) => Object.freeze(element))));
+    }
+    return projections.get(table);
+  }
+
+  /**
+   * Le lecteur des écrans (Lire) pour un fournisseur de { lecteur, portee } : les lignes visibles, projetées ; une
+   * référence vers une ligne que la session ne voit pas vaut null, comme une référence vide.
+   */
+  function publique(fournisseur) {
+    const interne = creer(fournisseur);
+
+    /** Les uuid des lignes visibles d'une table, par id, calculés une fois par appel. */
+    function visiblesPar(memo, table) {
+      if (!memo.has(table)) {
+        const colonne = designation(table);
+        memo.set(table, new Map(interne.ici(table).map((ligne) => [ligne[colonnesDeLaCle(table)[0]], ligne[colonne]])));
+      }
+      return memo.get(table);
+    }
+
+    function projeter(memo, table, ligne) {
+      const projetee = {};
+      projectionDe(table).forEach((element) => {
+        const valeur = ligne[element.colonne];
+        if (element.sorte === 'valeur' || element.sorte === 'designation') {
+          projetee[element.cle] = valeur;
+          return;
+        }
+        const visee = element.sorte === 'reference' ? element.table : __base.polymorphes.tableDe(ligne[element.type]);
+        if (valeur === null || visee === null || designation(visee) === null) {
+          projetee[element.cle] = null;
+          return;
+        }
+        const visibles = visiblesPar(memo, visee);
+        projetee[element.cle] = visibles.has(valeur) ? visibles.get(valeur) : null;
+      });
+      return Object.freeze(__base.sortie.verifier(projetee, `Lire ${table}`));
+    }
+
+    function ici(table, filtre) {
+      const memo = new Map();
+      const projetees = interne.ici(table).map((ligne) => projeter(memo, table, ligne));
+      if (filtre === undefined) {
+        return Object.freeze(projetees);
+      }
+      if (filtre === null || typeof filtre !== 'object' || Array.isArray(filtre)) {
+        throw new ErreurTechnique(`Lire : le filtre de ${table} est un objet clé → valeur`, { motif: 'filtre' });
+      }
+      const cles = new Set(projectionDe(table).map((element) => element.cle));
+      Object.keys(filtre).forEach((cle) => {
+        if (!cles.has(cle)) {
+          throw new ErreurTechnique(`Lire : clé inconnue dans le filtre de ${table} : ${cle}`, { motif: 'filtre' });
+        }
+      });
+      return Object.freeze(projetees.filter((ligne) => Object.entries(filtre).every(([cle, valeur]) => ligne[cle] === valeur)));
+    }
+
+    /** La ligne d'uuid donné, visible et projetée, sinon null. */
+    function parUuid(table, uuid) {
+      const colonne = designation(table);
+      if (colonne === null) {
+        throw new ErreurTechnique(`Lire.parUuid : ${table} n'a pas d'uuid`, { motif: 'uuid' });
+      }
+      if (typeof uuid !== 'string' || !UUID.test(uuid)) {
+        return null;
+      }
+      const ligne = colonne === 'uuid' ? interne.parUuid(table, uuid) : interne.un(table, uuid);
+      return ligne === null ? null : projeter(new Map(), table, ligne);
+    }
+
+    function ou(table, predicat) {
+      if (typeof predicat !== 'function') {
+        throw new ErreurTechnique('Lire.ou(table, predicat) : predicat est une fonction', { motif: 'filtre' });
+      }
+      return Object.freeze(ici(table).filter((ligne) => predicat(ligne) === true));
+    }
+
+    function compter(table, filtre) {
+      return ici(table, filtre).length;
+    }
+
+    return Object.freeze({ ici, parUuid, ou, compter });
+  }
+
+  return Object.freeze({
+    creer, publique, projectionDe, designation, tablesSansPolitique, TABLES_AVEC_POLITIQUE: Object.freeze(Object.keys(POLITIQUES).sort()),
+  });
 })());
 
-/** Les lectures des écrans : le moteur de la page et la session de l'onglet, relus à chaque appel. */
-const Lire = __base.lectures.creer(() => ({ lecteur: __base.moteur(), portee: Session.portee() }));
+/** Les lectures des écrans : le moteur de la page et la session de l'onglet, relus à chaque appel, lignes projetées. */
+const Lire = __base.lectures.publique(() => ({ lecteur: __base.moteur(), portee: __base.session.portee() }));

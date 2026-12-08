@@ -123,13 +123,13 @@ CH.lxs = affichage(el => go(lxRoute({ [el.dataset.k]: el.value, p: '' })));
 CH.lxper = affichage(el => go(lxRoute({ n: el.value, p: '' })));
 I.lxq = affichage(el => { lxRech[el.dataset.id] = el.value; lxMaj(); });
 /* une ligne s'ouvre d'un clic n'importe où, sauf sur un bouton, un lien ou un champ */
-document.addEventListener('click', e => {
+ecouter(document, 'click', aiguillage(e => {
   if (e.defaultPrevented || e.button !== 0) return;
   const tr = e.target.closest('.lx-t tbody tr[data-r]');
   if (!tr || e.target.closest('button, a, input, select, textarea, label, [data-a], [data-c]')) return;
   if (window.getSelection && String(getSelection()).length) return;
   A.go({ r: tr.dataset.r });
-});
+}));
 const LX_PROP = quoi => `<b>Proposé</b> : ${quoi} n’existent pas encore dans PILIQI. Les colonnes, les statuts, les filtres et les droits sont ceux de PILIQI.`;
 const lxTag = (t, cls = '') => `<span class="cx-tag ${cls}">${t}</span>`;
 

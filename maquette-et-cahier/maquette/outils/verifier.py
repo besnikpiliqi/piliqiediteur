@@ -12,7 +12,9 @@ Les constantes en tête sont ce que « chaque module complète » (plan, 1.16) :
 - CLES_DE_S_MIGREES (C8) : les clés de S dont les écrans sont rebranchés sur les tables ;
 - MODULES_AUX_ECRANS_REBRANCHES (C9) : les modules dont les écrans n'écrivent plus par un geste de transition ;
 - GESTES_A_JETON (C9) : les gestes qui portent un jeton (paiements-et-avoirs.md) ;
-- LECTURES_PERMISES_DE_LA_REGLE (C10) : le nombre d'entrées feuilles de la section « Seules lectures permises »."""
+- LECTURES_PERMISES_DE_LA_REGLE (C10) : le nombre d'entrées feuilles de la section « Seules lectures permises » ;
+- REGLES_AU_MESSAGE_GENERIQUE (C6) : chaque règle d'une table en service qui n'a pas son message refus.<table>.<règle>,
+  avec la raison pour laquelle aucun geste ne montre la phrase générique (refus.base.structure) à sa place."""
 import hashlib
 import json
 import pathlib
@@ -34,7 +36,162 @@ LECTURES_PERMISES_DE_LA_REGLE = 53
 PLAFOND_DE_LA_PAGE = 8 * 1024 * 1024
 REGISTRES = ('A', 'F', 'I', 'CH')
 MARQUES = ('affichage(', 'ecrit(', 'reprendreLaMarque(')
-LISTE_BLANCHE_DE_C7_DANS_DEMONSTRATION = ('comptes', 'lire')
+
+# Les raisons pour lesquelles une règle de la base n'a pas de message à elle (C6, I3 de la revue du module 1) : aucun
+# geste ne l'atteint, ou le geste refuse avant elle avec son propre message (« Une erreur métier s'affiche partout en
+# alerte claire, en français, qui dit pourquoi le geste est refusé », ecrans.md).
+RAISONS_DU_MESSAGE_GENERIQUE = {
+    'designation': 'clé primaire, uuid ou unicité (…, id) qui porte les clés composées : la base les remplit, aucune saisie ne les atteint',
+    'reference_lue': 'clé étrangère : le geste n\'écrit que des lignes lues dans la portée de sa session (une autre est introuvable avant l\'écriture) ou le compte de la session',
+    'valeur_du_code': 'valeur que le code calcule, tire ou prend dans une liste fermée, jamais saisie telle quelle (une valeur forgée hors de la liste est refusée avant l\'écriture, en erreur de structure détaillée à la console)',
+    'prepare_par_le_geste': 'le geste fait d\'abord ce que la règle exige (il retire les cases ou les affectations qui la heurteraient, n\'ajoute que ce qui manque) ; ses propres refus viennent avant',
+    'figee': 'colonne que le code écrit une seule fois : aucun geste ne la change',
+    'jamais_supprime': 'suppression, vidage ou modification d\'une ligne en ajout seul : aucun geste ne le fait, la base le refuse en défense',
+    'hors_module': 'colonne ou table qu\'aucun geste du module atteint n\'écrit : le module qui l\'écrira donnera son message ou son contrôle',
+    'referentiel': 'référentiel écrit par sa migration, qu\'aucun geste n\'écrit',
+}
+
+# Chaque règle sans message, et sa raison ; ('precontrole', clé) : le geste contrôle avant l'écriture et refuse avec ce
+# message, que C6 exige au catalogue et dans le code.
+REGLES_AU_MESSAGE_GENERIQUE = {
+    'societes.societes_pkey': 'designation',
+    'societes.societes_uuid_unique': 'designation',
+    'societes.societes_siren_unique': 'hors_module',
+    'societes.societes_types_de_charge_habituels_liste': 'hors_module',
+    'societes.societes_code_activite_et_nomenclature': 'hors_module',
+    'societes.societes_statut_connu': 'hors_module',
+    'societes.societes_sans_suppression_delete': 'jamais_supprime',
+    'societes.societes_sans_suppression_truncate': 'jamais_supprime',
+    'societes.societes_type_d_activite_connu_et_fixe': 'figee',
+    'societes.societes_verification_conservee_jusqu_au_figee': 'hors_module',
+    'regimes_tva_societe.regimes_tva_societe_pkey': 'designation',
+    'regimes_tva_societe.regimes_tva_societe_societe_id_id_unique': 'designation',
+    'regimes_tva_societe.regimes_tva_societe_societe_id_date_effet_unique': 'hors_module',
+    'regimes_tva_societe.regimes_tva_societe_societe_id_foreign': 'hors_module',
+    'regimes_tva_societe.regimes_tva_societe_societe_id_saisi_par_foreign': 'hors_module',
+    'regimes_tva_societe.regimes_tva_societe_regime_connu': 'hors_module',
+    'regimes_tva_societe.regimes_tva_societe_rythme_du_reel': 'hors_module',
+    'regimes_tva_societe.regimes_tva_societe_debits_au_reel': 'hors_module',
+    'regimes_tva_societe.regimes_tva_societe_ajout_seul_delete': 'jamais_supprime',
+    'regimes_tva_societe.regimes_tva_societe_ajout_seul_truncate': 'jamais_supprime',
+    'regimes_tva_societe.regimes_tva_societe_ajout_seul_update': 'jamais_supprime',
+    'etablissements.etablissements_pkey': 'designation',
+    'etablissements.etablissements_uuid_unique': 'designation',
+    'etablissements.etablissements_societe_id_id_unique': 'designation',
+    'etablissements.etablissements_un_principal_par_societe': 'valeur_du_code',
+    'etablissements.etablissements_societe_id_foreign': 'reference_lue',
+    'etablissements.etablissements_prix_du_devis_de_depannage': 'hors_module',
+    'etablissements.etablissements_delai_paiement_jours_au_moins_0': ('precontrole', 'refus.etablissements.delai_de_paiement'),
+    'etablissements.etablissements_territoire_connu': ('precontrole', 'refus.etablissements.territoire_hors_de_piliqi'),
+    'etablissements.etablissements_code_activite_et_nomenclature': 'hors_module',
+    'etablissements.etablissements_numero_enregistrement_a_13_chiffres': 'hors_module',
+    'etablissements.etablissements_statut_connu': 'valeur_du_code',
+    'etablissements.etablissements_motif_fermeture_connu': 'valeur_du_code',
+    'etablissements.etablissements_sans_suppression_delete': 'jamais_supprime',
+    'etablissements.etablissements_sans_suppression_truncate': 'jamais_supprime',
+    'etablissements.etablissements_siret_libere_le_figee': 'hors_module',
+    'etablissements.etablissements_territoire_figee': ('precontrole', 'refus.etablissements.territoire_change'),
+    'etablissements.etablissements_activite_gardee_par_ses_documents': 'hors_module',
+    'etablissements.etablissements_activites_gardees_par_les_autorisations': 'prepare_par_le_geste',
+    'users.users_pkey': 'designation',
+    'users.users_uuid_unique': 'designation',
+    'users.users_nouvelle_adresse_jeton_hache_unique': 'hors_module',
+    'users.users_societe_id_id_unique': 'designation',
+    'users.users_un_proprietaire_par_societe': 'hors_module',
+    'users.users_adresse_de_connexion': 'hors_module',
+    'users.users_societe_id_foreign': 'reference_lue',
+    'users.users_societe_id_cree_par_foreign': 'reference_lue',
+    'users.users_societe_id_acces_redonne_par_foreign': 'reference_lue',
+    'users.users_societe_id_statut_change_par_foreign': 'reference_lue',
+    'users.users_statut_connu': 'valeur_du_code',
+    'users.users_expert_comptable_de_sa_declaration': 'hors_module',
+    'users.users_role_coherent_avec_les_droits': 'prepare_par_le_geste',
+    'users.users_sessions_fermees_sans_retour': 'valeur_du_code',
+    'identifiants.identifiants_pkey': 'designation',
+    'identifiants.identifiants_identifiant_unique': 'valeur_du_code',
+    'identifiants.identifiants_user_id_unique': 'valeur_du_code',
+    'identifiants.identifiants_societe_id_jeton_de_creation_unique': ('precontrole', 'refus.jeton.autre_demande'),
+    'identifiants.identifiants_societe_id_foreign': 'reference_lue',
+    'identifiants.identifiants_societe_id_user_id_foreign': 'reference_lue',
+    'identifiants.identifiants_societe_id_etablissement_id_foreign': 'reference_lue',
+    'identifiants.identifiants_forme': 'valeur_du_code',
+    'identifiants.garde_identifiants': 'figee',
+    'identifiants.garde_identifiants_vidage': 'jamais_supprime',
+    'sirets_etablissements.sirets_etablissements_pkey': 'designation',
+    'sirets_etablissements.sirets_etablissements_siret_reserve': ('precontrole', 'refus.etablissements.siret_reserve'),
+    'sirets_etablissements.sirets_etablissements_un_actuel': 'valeur_du_code',
+    'sirets_etablissements.sirets_etablissements_societe_id_foreign': 'reference_lue',
+    'sirets_etablissements.sirets_etablissements_societe_id_etablissement_id_foreign': 'reference_lue',
+    'sirets_etablissements.sirets_etablissements_sans_suppression_delete': 'jamais_supprime',
+    'sirets_etablissements.sirets_etablissements_sans_suppression_truncate': 'jamais_supprime',
+    'periodes_activite.periodes_activite_pkey': 'designation',
+    'periodes_activite.periodes_activite_une_ouverte': ('precontrole', 'refus.etablissements.pas_ferme'),
+    'periodes_activite.periodes_activite_etablissement_id_foreign': 'reference_lue',
+    'periodes_activite.periodes_activite_ouverte_par_foreign': 'reference_lue',
+    'periodes_activite.periodes_activite_fermee_par_foreign': 'reference_lue',
+    'periodes_activite.periodes_activite_sans_suppression_delete': 'jamais_supprime',
+    'periodes_activite.periodes_activite_sans_suppression_truncate': 'jamais_supprime',
+    'affectations.affectations_pkey': 'designation',
+    'affectations.affectations_uuid_unique': 'designation',
+    'affectations.affectations_user_id_etablissement_id_unique': 'prepare_par_le_geste',
+    'affectations.affectations_une_globale': 'prepare_par_le_geste',
+    'affectations.affectations_un_etablissement_par_membre': ('precontrole', 'refus.comptes.etablissement_de_l_identifiant'),
+    'affectations.affectations_societe_id_foreign': 'reference_lue',
+    'affectations.affectations_societe_id_nomme_par_foreign': 'reference_lue',
+    'affectations.affectations_societe_id_user_id_foreign': 'reference_lue',
+    'affectations.affectations_societe_id_etablissement_id_foreign': 'reference_lue',
+    'affectations.affectations_coherentes_avec_le_role': 'prepare_par_le_geste',
+    'affectations.affectations_etablissement_jamais_change': 'figee',
+    'autorisations_affectations.autorisations_affectations_pkey': 'prepare_par_le_geste',
+    'autorisations_affectations.autorisations_affectations_affectation_id_foreign': 'reference_lue',
+    'autorisations_affectations.autorisations_affectations_autorisation_foreign': 'valeur_du_code',
+    'autorisations_affectations.autorisations_affectations_sans_responsable': ('precontrole', 'refus.autorisations.responsable_sans_case'),
+    'autorisations_affectations.autorisations_d_articles_seulement_avec_des_articles': ('precontrole', 'refus.autorisations.sans_objet_ici'),
+    'autorisations_societe.autorisations_societe_pkey': 'prepare_par_le_geste',
+    'autorisations_societe.autorisations_societe_societe_id_foreign': 'reference_lue',
+    'autorisations_societe.autorisations_societe_societe_id_user_id_foreign': 'reference_lue',
+    'autorisations_societe.autorisations_societe_autorisation_foreign': 'valeur_du_code',
+    'autorisations_societe.autorisations_societe_administrateur_seul': ('precontrole', 'refus.administrateurs.pas_un_administrateur'),
+    'referentiel_autorisations_etablissement.referentiel_autorisations_etablissement_pkey': 'referentiel',
+    'referentiel_autorisations_etablissement.referentiel_autorisations_etablissement_famille_connue': 'referentiel',
+    'referentiel_autorisations_societe.referentiel_autorisations_societe_pkey': 'referentiel',
+    'sequences_documents.sequences_documents_pkey': 'hors_module',
+    'sequences_documents.sequences_documents_unique': 'hors_module',
+    'sequences_documents.sequences_documents_etablissement_id_foreign': 'hors_module',
+    'journal_audit.journal_audit_pkey': 'designation',
+    'journal_audit.journal_audit_uuid_unique': 'designation',
+    'journal_audit.journal_audit_societe_id_id_unique': 'designation',
+    'journal_audit.journal_audit_sequence_etablissement': 'valeur_du_code',
+    'journal_audit.journal_audit_sequence_societe': 'valeur_du_code',
+    'journal_audit.journal_audit_societe_id_foreign': 'reference_lue',
+    'journal_audit.journal_audit_auteur_id_foreign': 'reference_lue',
+    'journal_audit.journal_audit_societe_id_etablissement_id_foreign': 'reference_lue',
+    'journal_audit.journal_audit_effacement_apres_expiration_delete': 'jamais_supprime',
+    'journal_audit.journal_audit_effacement_apres_expiration_truncate': 'jamais_supprime',
+    'journal_audit.journal_audit_effacement_apres_expiration_update': 'jamais_supprime',
+    'tetes_journal_audit.tetes_journal_audit_pkey': 'designation',
+    'tetes_journal_audit.tetes_journal_audit_etablissement': 'valeur_du_code',
+    'tetes_journal_audit.tetes_journal_audit_societe': 'valeur_du_code',
+    'tetes_journal_audit.tetes_journal_audit_societe_id_foreign': 'reference_lue',
+    'tetes_journal_audit.tetes_journal_audit_societe_id_etablissement_id_foreign': 'reference_lue',
+    'tetes_journal_audit.tetes_journal_audit_sans_suppression_delete': 'jamais_supprime',
+    'tetes_journal_audit.tetes_journal_audit_sans_suppression_truncate': 'jamais_supprime',
+    'traces_audit.traces_audit_pkey': 'designation',
+    'traces_audit.traces_audit_societe_id_foreign': 'reference_lue',
+    'traces_audit.traces_audit_societe_id_entree_audit_id_foreign': 'reference_lue',
+    'traces_audit.traces_audit_effacement_apres_expiration_delete': 'jamais_supprime',
+    'traces_audit.traces_audit_effacement_apres_expiration_truncate': 'jamais_supprime',
+    'traces_audit.traces_audit_effacement_apres_expiration_update': 'jamais_supprime',
+    'actions_traitees.actions_traitees_pkey': 'designation',
+    'actions_traitees.actions_traitees_etablissement_id_jeton_unique': ('precontrole', 'refus.jeton.autre_demande'),
+    'actions_traitees.actions_traitees_etablissement_id_foreign': 'reference_lue',
+    'actions_traitees.actions_traitees_user_id_foreign': 'reference_lue',
+    'actions_traitees_de_la_societe.actions_traitees_de_la_societe_pkey': 'designation',
+    'actions_traitees_de_la_societe.actions_traitees_de_la_societe_societe_id_jeton_unique': ('precontrole', 'refus.jeton.autre_demande'),
+    'actions_traitees_de_la_societe.actions_traitees_de_la_societe_societe_id_foreign': 'reference_lue',
+    'actions_traitees_de_la_societe.actions_traitees_de_la_societe_user_id_foreign': 'reference_lue',
+    'notifications.notifications_pkey': 'designation',
+}
 
 NOTES = []
 
@@ -266,43 +423,81 @@ def c5_cascades(c):
 
 
 def c6_messages(c):
+    """Chaque clé de message utilisée est au catalogue, et l'inverse ; chaque règle d'une table en service a son message
+    refus.<table>.<règle> ou une raison dans REGLES_AU_MESSAGE_GENERIQUE, jamais les deux ; chaque règle de la liste
+    existe ; le message d'un précontrôle est au catalogue et dans le code."""
     echecs = []
-    donnees = introspection(c)['messages']
-    catalogue = set(donnees['catalogue'])
-    usage = set(donnees['ecrites']) | set(donnees['familles'])
-    regles = set(donnees['regles_de_la_base'])
+    donnees = introspection(c)
+    messages = donnees['messages']
+    catalogue = set(messages['catalogue'])
+    usage = set(messages['ecrites']) | set(messages['familles'])
+    regles = set(messages['regles_de_la_base'])
     for cle in sorted(usage - catalogue):
         echecs.append(f'C6 : la clé de message {cle} est utilisée et absente de demo/messages-fr.json ; l\'y ajouter')
     for cle in sorted(catalogue - usage - regles):
         echecs.append(f'C6 : la clé de message {cle} est dans demo/messages-fr.json et aucun code ne l\'utilise ; la retirer ou écrire le code qui s\'en sert')
-    cahier_6 = c['cahier'] / '6-correspondance-base-maquette.md'
-    if cahier_6.is_file():
-        structure = {ligne['regle'] for ligne in lignes_de_correspondance(cahier_6) if ligne['nature'].endswith('structure')}
-        donnees_globales = introspection(c)
-        for table in donnees_globales['tables_en_service']:
-            definition = donnees_globales['regles'][table]
-            for sorte in ('unicites', 'cles', 'controles', 'declencheurs'):
-                for regle in definition[sorte]:
-                    if f'refus.{table}.{regle}' not in catalogue and regle not in structure:
-                        echecs.append(f'C6 : la règle {regle} de {table} n\'a ni message refus.{table}.{regle} ni mention « structure » dans cahier/6')
-    else:
-        NOTES.append('C6 : les règles d\'une table en service sans message attendent cahier/6 (mention « structure »), pas encore écrit.')
+    existantes = set()
+    for table in donnees['tables_en_service']:
+        definition = donnees['regles'][table]
+        for sorte in ('unicites', 'cles', 'controles', 'declencheurs'):
+            for regle in definition[sorte]:
+                nom = f'{table}.{regle}'
+                existantes.add(nom)
+                a_son_message = f'refus.{table}.{regle}' in catalogue
+                listee = nom in REGLES_AU_MESSAGE_GENERIQUE
+                if a_son_message and listee:
+                    echecs.append(f'C6 : la règle {regle} de {table} a son message refus.{table}.{regle} et figure dans REGLES_AU_MESSAGE_GENERIQUE ; la retirer de la liste')
+                elif not a_son_message and not listee:
+                    echecs.append(f'C6 : la règle {regle} de {table} n\'a ni message refus.{table}.{regle} ni raison dans REGLES_AU_MESSAGE_GENERIQUE (outils/verifier.py) ; écrire son message, ou contrôler avant l\'écriture avec un message et l\'y inscrire en précontrôle, ou y écrire pourquoi aucun geste ne l\'atteint')
+    for nom, raison in sorted(REGLES_AU_MESSAGE_GENERIQUE.items()):
+        if nom not in existantes:
+            echecs.append(f'C6 : la règle {nom} de REGLES_AU_MESSAGE_GENERIQUE n\'est la règle d\'aucune table en service ; la retirer de la liste')
+        if isinstance(raison, tuple):
+            if len(raison) != 2 or raison[0] != 'precontrole':
+                echecs.append(f'C6 : la raison de {nom} est (\'precontrole\', clé du message) ou une clé de RAISONS_DU_MESSAGE_GENERIQUE')
+            elif raison[1] not in catalogue or raison[1] not in messages['ecrites']:
+                echecs.append(f'C6 : le précontrôle de {nom} refuse par {raison[1]}, absente du catalogue ou du code ; l\'écrire, ou corriger la liste')
+        elif raison not in RAISONS_DU_MESSAGE_GENERIQUE:
+            echecs.append(f'C6 : la raison « {raison} » de {nom} n\'est pas dans RAISONS_DU_MESSAGE_GENERIQUE')
     return echecs
 
 
+# Ce qu'un écran (app-*.js) ne nomme jamais (C7) : le moteur et la base sans portée, et tout ce qui les ouvre autrement
+# (F4 et m5 de la revue du module 1) : la liste des comptes de toutes les sociétés, l'accès des tests, les données
+# fictives, la persistance, la fabrique des moteurs, les déclencheurs, la déclaration d'un geste, les stockages de la
+# base et de la session, et l'accès calculé à un nom global (globalThis[…], window[…]) qui contournerait cette liste.
+INTERDITS_DE_C7 = (
+    (re.compile(r'(?<![\w$.])moteur\b'), 'moteur'),
+    (re.compile(r'SCHEMA\s*\.\s*tables'), 'SCHEMA.tables'),
+    (re.compile(r'(?<![\w$.])tx\.'), 'tx.'),
+    (re.compile(r'(?<![\w$.])__base\b'), '__base'),
+)
+INTERDITS_DE_C7_AUX_ECRANS = (
+    (re.compile(r'(?<![\w$.])Demonstration\s*(\.\s*comptes\b|\[)'), 'Demonstration.comptes'),
+    (re.compile(r'(?<![\w$])__piliqi\b'), '__piliqi'),
+    (re.compile(r'(?<![\w$.])FICTIF\b'), 'FICTIF'),
+    (re.compile(r'(?<![\w$.])Persistance\b'), 'Persistance'),
+    (re.compile(r'(?<![\w$.])Moteur\b'), 'Moteur'),
+    (re.compile(r'(?<![\w$.])DECLENCHEURS\b'), 'DECLENCHEURS'),
+    (re.compile(r'(?<![\w$.])GESTES\s*\.\s*declarer\b'), 'GESTES.declarer'),
+    (re.compile(r'(?<![\w$])sessionStorage\b'), 'sessionStorage'),
+    (re.compile(r'(?<![\w$])indexedDB\b'), 'indexedDB'),
+    (re.compile(r'(?<![\w$.])Session\s*\.\s*brancherStockage\b'), 'Session.brancherStockage'),
+    (re.compile(r'(?<![\w$.])globalThis\s*\['), 'globalThis['),
+    (re.compile(r'(?<![\w$.])window\s*\['), 'window['),
+)
+
+
 def c7_lectures_directes(c):
+    """Aucun écran ne lit la base sans portée : les app-*.js ne nomment rien de INTERDITS_DE_C7 ni de
+    INTERDITS_DE_C7_AUX_ECRANS ; demonstration.js ne nomme rien de INTERDITS_DE_C7 hors de Demonstration.comptes et de
+    __piliqi.lire, ses deux seules lectures directes permises."""
     echecs = []
-    interdits = (
-        (re.compile(r'(?<![\w$.])moteur\b'), 'moteur'),
-        (re.compile(r'SCHEMA\.tables'), 'SCHEMA.tables'),
-        (re.compile(r'(?<![\w$.])tx\.'), 'tx.'),
-        (re.compile(r'(?<![\w$.])__base\b'), '__base'),
-    )
     for chemin in sorted(c['demo'].glob('app-*.js')):
         propre = sans_commentaires_ni_chaines(lire(chemin))
-        for motif, nom in interdits:
+        for motif, nom in INTERDITS_DE_C7 + INTERDITS_DE_C7_AUX_ECRANS:
             for trouve in motif.finditer(propre):
-                echecs.append(f'C7 : {chemin.name}:{numero_de_ligne(propre, trouve.start())} nomme « {nom} » : un écran lit les tables par Lire et LP et écrit par serveur (base/lire.js, base/lectures-permises.js) ; il ne touche jamais le moteur')
+                echecs.append(f'C7 : {chemin.name}:{numero_de_ligne(propre, trouve.start())} nomme « {nom} » : un écran lit les tables par Lire et LP et écrit par serveur (base/lire.js, base/lectures-permises.js) ; il ne touche jamais le moteur, la base ni ce qui les ouvre sans portée')
     demonstration = c['demo'] / 'demonstration.js'
     propre = sans_commentaires_ni_chaines(lire(demonstration))
     autorises = []
@@ -312,7 +507,7 @@ def c7_lectures_directes(c):
         autorises.append((trouve.end() - 1, trouve.end() - 1 + len(corps)))
     for trouve in re.finditer(r'(?m)^\s*lire:\s*\(table, filtre = \{\}\)\s*=>[^\n]*$', propre):
         autorises.append((trouve.start(), trouve.end()))
-    for motif, nom in interdits[1:]:
+    for motif, nom in INTERDITS_DE_C7:
         for trouve in motif.finditer(propre):
             if not any(debut <= trouve.start() < fin for debut, fin in autorises):
                 echecs.append(f'C7 : demonstration.js:{numero_de_ligne(propre, trouve.start())} nomme « {nom} » hors de Demonstration.comptes et de __piliqi.lire, les deux seules lectures directes permises')
@@ -334,7 +529,7 @@ def c8_cles_de_s(c):
     return echecs
 
 
-DEFINITION_DE_REGISTRE = re.compile(r'(?m)^(\s*)(A|F|I|CH)(\.[A-Za-z_]\w*|\[\'[^\']+\'\])\s*=\s*(?!=)(.*)$')
+DEFINITION_DE_REGISTRE = re.compile(r'(?m)^([ \t]*)(A|F|I|CH)(\.[A-Za-z_]\w*|\[\'[^\']+\'\])\s*=\s*(?!=)(.*)$')
 ALIAS_DE_REGISTRE = re.compile(r'^(A|F|I|CH)(\.[A-Za-z_]\w*|\[\'[^\']+\'\])\s*;')
 ECRIT_AVEC_SON_GESTE = re.compile(r"ecrit\(\s*'([^']+)'")
 
@@ -375,6 +570,95 @@ def registres_marques(c):
     return definitions, echecs
 
 
+MARQUES_D_UN_ECOUTEUR = MARQUES + ('aiguillage(',)
+ECRITURE_DANS_S = re.compile(r'(?<![\w$.])(?:delete\s+)?S(?:\s*\.\s*[A-Za-z_$][\w$]*|\s*\[[^\]]*\])*\s*(?:=(?!=)|\+=|-=|\*=|/=|\+\+|--|\.\s*(?:push|splice|pop|shift|unshift|sort|reverse|fill)\s*\()')
+ECOUTEUR_EN_PROPRIETE = re.compile(r'\.\s*on(?:click|dblclick|change|input|submit|reset|key(?:down|up|press)|pointer[a-z]+|mouse[a-z]+|touch[a-z]+|drag[a-z]*|drop|focus(?:in|out)?|blur|scroll|resize|load|unload|pagehide|pageshow|beforeunload|visibilitychange|message|hashchange|popstate)\s*=(?!=)')
+
+
+def corps_entre_parentheses(texte, ouverture):
+    """Le texte de la parenthèse ouverte à l'index `ouverture` (de `(` à son `)` appariée), sur un texte déjà mis à blanc."""
+    profondeur = 0
+    for i in range(ouverture, len(texte)):
+        if texte[i] in '([{':
+            profondeur += 1
+        elif texte[i] in ')]}':
+            profondeur -= 1
+            if profondeur == 0:
+                return texte[ouverture:i + 1]
+    return texte[ouverture:]
+
+
+def arguments_d_un_appel(texte, ouverture):
+    """Les arguments de l'appel dont la parenthèse s'ouvre à `ouverture`, découpés aux virgules de premier niveau."""
+    corps = corps_entre_parentheses(texte, ouverture)[1:-1]
+    arguments = []
+    profondeur = 0
+    debut = 0
+    for i, caractere in enumerate(corps):
+        if caractere in '([{':
+            profondeur += 1
+        elif caractere in ')]}':
+            profondeur -= 1
+        elif caractere == ',' and profondeur == 0:
+            arguments.append(corps[debut:i].strip())
+            debut = i + 1
+    arguments.append(corps[debut:].strip())
+    return arguments
+
+
+def c9_ecouteurs(c):
+    """(décompte, échecs) : chaque écouteur d'événement des app-*.js se branche par ecouter(cible, événement,
+    gestionnaire), avec un gestionnaire marqué (affichage, ecrit, reprendreLaMarque, aiguillage), ou un nom ou un
+    gestionnaire de registre ainsi marqué ; addEventListener n'apparaît que dans la définition d'ecouter, aucun
+    gestionnaire ne se pose en propriété on… ; un aiguillage n'écrit rien dans S."""
+    echecs = []
+    fichiers = [(chemin, sans_commentaires_ni_chaines(lire(chemin))) for chemin in sorted(c['demo'].glob('app-*.js'))]
+    marques_nommees = set()
+    for _, propre in fichiers:
+        for trouve in re.finditer(r'(?<![\w$.])([A-Za-z_$][\w$]*)\s*=\s*(?:affichage|ecrit|reprendreLaMarque|aiguillage)\(', propre):
+            marques_nommees.add(trouve.group(1))
+    decompte = {'ecouter': 0}
+    definition = None
+    for chemin, propre in fichiers:
+        trouve = re.search(r'(?<![\w$.])function\s+ecouter\s*\(', propre)
+        if trouve:
+            accolade = propre.index('{', trouve.end())
+            definition = (chemin.name, accolade, accolade + len(corps_entre_accolades(propre, accolade)))
+    if definition is None:
+        echecs.append('C9 : aucun app-*.js ne définit function ecouter(cible, evenement, gestionnaire, options), par où passe tout écouteur d\'événement')
+    for chemin, propre in fichiers:
+        for trouve in re.finditer(r'addEventListener\s*\(', propre):
+            dedans = definition is not None and definition[0] == chemin.name and definition[1] <= trouve.start() < definition[2]
+            if not dedans:
+                echecs.append(f'C9 : {chemin.name}:{numero_de_ligne(propre, trouve.start())} branche un écouteur par addEventListener ; le brancher par ecouter(cible, evenement, gestionnaire marqué)')
+        for trouve in ECOUTEUR_EN_PROPRIETE.finditer(propre):
+            echecs.append(f'C9 : {chemin.name}:{numero_de_ligne(propre, trouve.start())} pose un gestionnaire en propriété on… ; le brancher par ecouter(cible, evenement, gestionnaire marqué)')
+        for trouve in re.finditer(r'(?<![\w$.])ecouter\s*\(', propre):
+            if re.search(r'function\s+$', propre[max(0, trouve.start() - 12):trouve.start()]):
+                continue
+            decompte['ecouter'] += 1
+            arguments = arguments_d_un_appel(propre, trouve.end() - 1)
+            endroit = f'{chemin.name}:{numero_de_ligne(propre, trouve.start())}'
+            if len(arguments) < 3:
+                echecs.append(f'C9 : {endroit} ecouter( reçoit la cible, l\'événement et le gestionnaire marqué')
+                continue
+            gestionnaire = arguments[2]
+            marque = next((m[:-1] for m in MARQUES_D_UN_ECOUTEUR if gestionnaire.startswith(m)), None)
+            if marque is None and re.fullmatch(r'[A-Za-z_$][\w$]*', gestionnaire) and gestionnaire in marques_nommees:
+                marque = 'nom'
+            if marque is None and re.fullmatch(r'(?:A|F|I|CH)(?:\.[A-Za-z_$][\w$]*|\[\s*\])', gestionnaire):
+                marque = 'registre'
+            if marque is None:
+                echecs.append(f'C9 : {endroit} ecouter( reçoit un gestionnaire non marqué ; l\'envelopper dans affichage(…), ecrit(\'geste\', …) ou aiguillage(…) (il ne fait qu\'appeler le gestionnaire marqué d\'un registre)')
+                continue
+            decompte[marque] = decompte.get(marque, 0) + 1
+            if marque == 'aiguillage':
+                corps = corps_entre_parentheses(propre, trouve.end() - 1 + propre[trouve.end() - 1:].index('aiguillage(') + len('aiguillage'))
+                for ecriture in ECRITURE_DANS_S.finditer(corps):
+                    echecs.append(f'C9 : {endroit} un aiguillage écrit dans S (« {ecriture.group(0).strip()} ») ; mettre l\'écriture dans un gestionnaire marqué ecrit(\'geste\', …) d\'un registre, que l\'aiguillage appelle')
+    return decompte, echecs
+
+
 def transitions_declarees(c):
     texte = lire(c['base'] / 'gestes' / 'transitions.js')
     bloc = re.search(r'const CLES = Object\.freeze\(\{(.*?)\}\);', texte, re.S)
@@ -383,6 +667,7 @@ def transitions_declarees(c):
 
 def c9_gestes(c):
     definitions, echecs = registres_marques(c)
+    echecs += c9_ecouteurs(c)[1]
     gestes = {geste['nom']: geste for geste in introspection(c)['gestes']}
     transitions = transitions_declarees(c)
     for definition in definitions:

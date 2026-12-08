@@ -1,17 +1,24 @@
 /* Les données fictives de la maquette (plan, 1.15) : chaque module écrit demo/fictif/<module>.js, qui déclare un
-   générateur par FICTIF.ajouter('m01', (jourAncre, graine, deja) => ({ table: [lignes, …], … })). Les générateurs se
-   jouent dans l'ordre des modules ; chacun rend les lignes de ses tables en ordre de dépendance (parent avant enfant) ;
-   `deja` donne les lignes déjà produites, par table, pour que les identifiants d'un module continuent ceux du
-   précédent. Tout est déterministe : aucun hasard, aucune heure réelle ; les dates se calculent depuis le jour
-   d'ancrage ; les identifiants viennent des compteurs du générateur, les uuid de Empreinte.uuid.
+   générateur par FICTIF.ajouter('m01', (jourAncre, graine, deja, outils) => ({ table: [lignes, …], … })). Les
+   générateurs se jouent dans l'ordre des modules ; chacun rend les lignes de ses tables en ordre de dépendance (parent
+   avant enfant) ; `deja` donne les lignes déjà produites, par table, pour que les identifiants d'un module continuent
+   ceux du précédent. Tout est déterministe pour un secret donné : aucun hasard, aucune heure réelle ; les dates se
+   calculent depuis le jour d'ancrage ; les identifiants viennent des compteurs du générateur ; chaque uuid vient de
+   outils.uuid(), le tirage suivant du secret du jeu de données (espace « fictif »), jamais de l'id ni d'un texte
+   public : chaque ligne d'une table qui a une colonne `uuid` (ou une clé primaire `id` de type uuid) donne la sienne,
+   sinon FICTIF.generer refuse, et l'entrée du journal d'audit signe son uuid dans sa chaîne.
 
-   FICTIF.generer(jourAncre, graine) rend la liste [table, lignes] que le moteur charge en bloc à l'ouverture
-   (Persistance.ouvrir : lignesFictives) ; chaque SIREN, SIRET et IBAN qu'un générateur écrit passe sa clé par
-   Numeros.*, à l'entrée de la ligne. */
+   FICTIF.generer(jourAncre, secret, graine) rend la liste [table, lignes] que le moteur charge en bloc à l'ouverture
+   (Persistance.ouvrir : fictives(secret)) ; chaque SIREN, SIRET et IBAN qu'un générateur écrit passe sa clé par
+   Numeros.*, à l'entrée de la ligne. Le secret de référence (SECRET_DE_REFERENCE) ne sert qu'à l'empreinte des
+   données (qui dit qu'un générateur a changé) et aux outils, jamais à la page d'un visiteur. */
 const FICTIF = (() => {
   'use strict';
 
   const JOUR = /^[0-9]{4}-[0-9]{2}-[0-9]{2}$/u;
+  const SECRET = /^[0-9a-f]{64}$/u;
+  const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/u;
+  const SECRET_DE_REFERENCE = '0'.repeat(64);
   const MOT_DE_PASSE_DE_DEMONSTRATION = 'PILIQI-demo-2027';
   const generateurs = [];
 
@@ -60,18 +67,34 @@ const FICTIF = (() => {
     return instantAvant(jourAncre, jours).slice(0, 10);
   }
 
+  /** Les colonnes d'une table que chaque ligne fictive donne elle-même : `uuid`, et la clé primaire `id` de type uuid. */
+  function colonnesUuid(table) {
+    const colonnes = SCHEMA.tables[table].colonnes;
+    return ['uuid', 'id'].filter((colonne) => colonnes[colonne] !== undefined && colonnes[colonne].type === 'uuid');
+  }
+
   /**
-   * Joue tous les générateurs, dans l'ordre des modules, pour un jour d'ancrage : la liste [table, lignes], chaque
-   * table une seule fois, à la place où elle est apparue la première fois, ses lignes dans l'ordre produit.
+   * Joue tous les générateurs, dans l'ordre des modules, pour un jour d'ancrage et un secret : la liste [table, lignes],
+   * chaque table une seule fois, à la place où elle est apparue la première fois, ses lignes dans l'ordre produit.
    */
-  function generer(jourAncre, graine = 'piliqi-demonstration') {
+  function generer(jourAncre, secret, graine = 'piliqi-demonstration') {
     if (typeof jourAncre !== 'string' || !JOUR.test(jourAncre)) {
       throw erreur(`jour d'ancrage illisible : ${jourAncre}`);
     }
+    if (typeof secret !== 'string' || !SECRET.test(secret)) {
+      throw erreur('le secret du jeu de données a 64 chiffres hexadécimaux');
+    }
+    let tirages = 0;
+    const outils = Object.freeze({
+      uuid: () => {
+        tirages += 1;
+        return Empreinte.uuidDuTirage(Empreinte.tirage(secret, 'fictif', tirages));
+      },
+    });
     const deja = {};
     const ordre = [];
     generateurs.forEach(({ module, generateur }) => {
-      const produit = generateur(jourAncre, graine, deja);
+      const produit = generateur(jourAncre, graine, deja, outils);
       if (produit === null || typeof produit !== 'object' || Array.isArray(produit)) {
         throw erreur(`${module} : le générateur rend un objet { table: lignes }`);
       }
@@ -82,6 +105,12 @@ const FICTIF = (() => {
         if (!Array.isArray(lignes)) {
           throw erreur(`${module} : ${table} rend une liste de lignes`);
         }
+        const colonnes = colonnesUuid(table);
+        lignes.forEach((ligne) => colonnes.forEach((colonne) => {
+          if (typeof ligne[colonne] !== 'string' || !UUID.test(ligne[colonne])) {
+            throw erreur(`${module} : chaque ligne de ${table} donne son ${colonne}, tiré par outils.uuid()`);
+          }
+        }));
         if (deja[table] === undefined) {
           deja[table] = [];
           ordre.push(table);
@@ -92,5 +121,5 @@ const FICTIF = (() => {
     return ordre.map((table) => [table, deja[table]]);
   }
 
-  return Object.freeze({ MOT_DE_PASSE_DE_DEMONSTRATION, ajouter, modules, dernierId, instantAvant, jourAvant, generer });
+  return Object.freeze({ MOT_DE_PASSE_DE_DEMONSTRATION, SECRET_DE_REFERENCE, ajouter, modules, dernierId, instantAvant, jourAvant, generer });
 })();

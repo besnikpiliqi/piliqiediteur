@@ -6,7 +6,7 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const { chargerLaBase, TABLES_DU_MODULE_1 } = require('./charger.js');
-const { monde, photo, horlogeDeTest, creerMoteur, ecrireLeMonde, uuidDesLignes, INSTANT_DU_MONDE } = require('./contexte.js');
+const { monde, photo, horlogeDeTest, creerMoteur, ecrireLeMonde, INSTANT_DU_MONDE } = require('./contexte.js');
 
 function refus(regle, motif, table) {
   return (erreur) => {
@@ -126,7 +126,7 @@ test('effacementApresExpiration, option du journal d\'audit : une entrée de la 
 test('suppressionApresConservation : codes_confirmation, suppression à conserver_jusqu_au atteinte seulement ; ni vidage', () => {
   const base = chargerLaBase();
   const horloge = horlogeDeTest();
-  const moteur = base.Moteur.creer(base.SCHEMA, ['societes', 'users', 'codes_confirmation'], { maintenant: horloge.maintenant, uuid: uuidDesLignes(base.SCHEMA) });
+  const moteur = creerMoteur(base, horloge, ['societes', 'users', 'codes_confirmation']);
   const code = (conserverJusquAu) => moteur.transaction((tx) => {
     const societe = tx.lire('societes', {})[0] || tx.inserer('societes', { siren: '100000001', type_activite: 'entreprise' });
     return tx.inserer('codes_confirmation', {
@@ -228,7 +228,7 @@ test('users_expert_comptable_de_sa_declaration : la déclaration qui n\'est plus
   schema.tables.comptes_expert_comptable.declencheurs = [];
   schema.tables.liens_cabinet.declencheurs = [];
   const horloge = horlogeDeTest();
-  const moteur = base.Moteur.creer(schema, [...TABLES_DU_MODULE_1, 'liens_cabinet', 'comptes_expert_comptable'], { maintenant: horloge.maintenant, uuid: uuidDesLignes(schema) });
+  const moteur = creerMoteur(base, horloge, [...TABLES_DU_MODULE_1, 'liens_cabinet', 'comptes_expert_comptable'], schema);
   const ids = moteur.transaction((tx) => {
     const societe = tx.inserer('societes', { siren: '100000001', type_activite: 'entreprise' });
     const cabinet = tx.inserer('societes', { siren: '100000003', type_activite: 'cabinet' });

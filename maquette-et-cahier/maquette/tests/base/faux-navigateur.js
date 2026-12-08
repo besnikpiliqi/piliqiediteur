@@ -391,6 +391,13 @@ function fauxIndexedDB() {
     bases.get(nomDeLaBase).compartiments.get(compartiment).entrees.set(texteDeCle(cle), [structuredClone(cle), structuredClone(valeur)]);
   }
 
+  /** Efface une entrée directement du disque, hors de toute transaction (pour fabriquer un trou dans le journal). */
+  function effacerDirectement(nomDeLaBase, compartiment, cle) {
+    if (!bases.get(nomDeLaBase).compartiments.get(compartiment).entrees.delete(texteDeCle(cle))) {
+      throw new Error(`aucune entrée ${JSON.stringify(cle)} dans ${compartiment}`);
+    }
+  }
+
   return {
     indexedDB,
     IDBKeyRange: FauxIDBKeyRange,
@@ -400,6 +407,7 @@ function fauxIndexedDB() {
     },
     contenu,
     ecrireDirectement,
+    effacerDirectement,
   };
 }
 

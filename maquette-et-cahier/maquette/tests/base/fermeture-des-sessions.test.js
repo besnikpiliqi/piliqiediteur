@@ -53,7 +53,7 @@ function tient(plateau, brute) {
 /** Remet une session brute dans le stockage de l'onglet, et rend la session courante qui en résulte. */
 function remettre(plateau, brute) {
   plateau.stockage.setItem(CLE, brute);
-  return simple(plateau.page.Session.courante());
+  return simple(plateau.page.__base.session.courante());
 }
 
 function numero(plateau, nom) {
@@ -70,19 +70,19 @@ async function reussir(plateau, type, geste, donnees) {
 
 /** La session de l'onglet se refuse comme toute session qui ne tient plus : public, effacée, page introuvable. */
 async function verifierFermee(plateau) {
-  assert.equal(plateau.page.Session.courante().user_id, null);
+  assert.equal(plateau.page.__base.session.courante().user_id, null);
   assert.equal(plateau.stockage.getItem(CLE), null);
   assert.equal(plateau.page.Lire.ici('etablissements').length, 0);
-  const reponse = await plateau.appeler('notification.lue', { notification_id: uuidFictif(3) });
+  const reponse = await plateau.appeler('notification.lue', { notification: uuidFictif(3) });
   assert.equal(reponse.refus.cle_message, 'page.introuvable');
 }
 
 /** La personne se reconnecte par « Qui regarde » et arrive dans son espace, avec le numéro des sessions du compte. */
 async function verifierLaReconnexion(plateau, nom, espace) {
   plateau.connecter('public');
-  const reponse = await plateau.appeler('connexion.demonstration', { user_id: plateau.ids[nom] });
+  const reponse = await plateau.appeler('connexion.demonstration', { compte: plateau.uuids[nom] });
   assert.equal(reponse.ok, true, `${nom} : ${JSON.stringify(reponse)}`);
-  const session = simple(plateau.page.Session.courante());
+  const session = simple(plateau.page.__base.session.courante());
   assert.deepEqual([session.user_id, session.espace], [plateau.ids[nom], espace], nom);
   assert.equal(JSON.parse(plateau.stockage.getItem(CLE)).numero_des_sessions, numero(plateau, nom), nom);
 }
@@ -100,11 +100,11 @@ async function verifierLaReconnexion(plateau, nom, espace) {
     const premier = await onglet(disque, canal, 'O@A1');
     const second = await onglet(disque, canal, 'O@A1');
     const responsable = await onglet(disque, canal, 'R@A1');
-    assert.equal(premier.page.Session.courante().user_id, premier.ids.obsA1);
+    assert.equal(premier.page.__base.session.courante().user_id, premier.ids.obsA1);
     const dAvant = second.stockage.getItem(CLE);
     assert.equal(JSON.parse(dAvant).numero_des_sessions, 0);
 
-    await reussir(proprietaire, 'P@societe', fermer, { user_id: proprietaire.ids.obsA1 });
+    await reussir(proprietaire, 'P@societe', fermer, { compte: proprietaire.uuids.obsA1 });
     await laisserPasser();
     assert.equal(numero(premier, 'obsA1'), 1, 'l\'autre onglet a rattrapé la fermeture');
     const journal = disque.contenu(BASE, 'journal');
@@ -113,24 +113,24 @@ async function verifierLaReconnexion(plateau, nom, espace) {
     assert.deepEqual([ecritures[0].ligne.statut, ecritures[0].ligne.numero_des_sessions, ecritures[0].ligne.remember_token], [statut, 1, null]);
     await verifierFermee(premier);
 
-    await reussir(proprietaire, 'P@societe', rouvrir, { user_id: proprietaire.ids.obsA1 });
+    await reussir(proprietaire, 'P@societe', rouvrir, { compte: proprietaire.uuids.obsA1 });
     await laisserPasser();
     assert.equal(numero(second, 'obsA1'), 1, 'la réouverture ne change pas le numéro');
     assert.equal(second.stockage.getItem(CLE), dAvant, 'le second onglet n\'a rien lu pendant la fermeture');
     await verifierFermee(second);
     assert.equal(remettre(premier, dAvant).user_id, null, 'la session d\'avant, remise, reste fermée');
 
-    const connexion = await second.appeler('connexion.demonstration', { user_id: second.ids.obsA1 });
+    const connexion = await second.appeler('connexion.demonstration', { compte: second.uuids.obsA1 });
     assert.equal(connexion.ok, true, JSON.stringify(connexion));
     assert.equal(connexion.confirmation.cle_message, 'confirmation.connexion.premiere');
-    assert.deepEqual([second.page.Session.courante().user_id, second.page.Session.courante().etablissement_id], [second.ids.obsA1, second.ids.A1]);
+    assert.deepEqual([second.page.__base.session.courante().user_id, second.page.__base.session.courante().etablissement_id], [second.ids.obsA1, second.ids.A1]);
     assert.equal(JSON.parse(second.stockage.getItem(CLE)).numero_des_sessions, 1);
     assert.equal(second.page.Lire.ici('etablissements').length, 1);
-    assert.equal(premier.page.Session.courante().user_id, null, 'la connexion d\'un onglet n\'ouvre pas l\'autre');
+    assert.equal(premier.page.__base.session.courante().user_id, null, 'la connexion d\'un onglet n\'ouvre pas l\'autre');
 
-    assert.equal(responsable.page.Session.courante().user_id, responsable.ids.respA1, 'la session du responsable de l\'établissement reste ouverte');
-    assert.equal((await responsable.appeler('espace.ouvrir', { espace: 'etablissement', etablissement_id: responsable.ids.A1 })).ok, true);
-    assert.equal(proprietaire.page.Session.courante().user_id, proprietaire.ids.pA, 'la session de l\'auteur reste ouverte');
+    assert.equal(responsable.page.__base.session.courante().user_id, responsable.ids.respA1, 'la session du responsable de l\'établissement reste ouverte');
+    assert.equal((await responsable.appeler('espace.ouvrir', { espace: 'etablissement', etablissement: responsable.uuids.A1 })).ok, true);
+    assert.equal(proprietaire.page.__base.session.courante().user_id, proprietaire.ids.pA, 'la session de l\'auteur reste ouverte');
     assert.deepEqual([...proprietaire.consignes, ...premier.consignes, ...second.consignes, ...responsable.consignes], []);
   });
 });
@@ -141,7 +141,7 @@ test('deux onglets : l\'accès redonné ferme les sessions du compte dans l\'aut
   const responsable = await onglet(disque, canal, 'R@A1');
   const vendeuse = await onglet(disque, canal, 'V@A1');
   const dAvant = vendeuse.stockage.getItem(CLE);
-  await reussir(responsable, 'R@A1', 'compte.redonner_acces', { user_id: responsable.ids.vendA1, present: false });
+  await reussir(responsable, 'R@A1', 'compte.redonner_acces', { compte: responsable.uuids.vendA1, present: false });
   await laisserPasser();
   assert.equal(numero(vendeuse, 'vendA1'), 1);
   assert.equal(vendeuse.stockage.getItem(CLE), dAvant);
@@ -160,11 +160,11 @@ test('les sessions des autres comptes (même établissement, autre établissemen
   const autres = sessionsBrutes(plateau, AUTRES);
   const observateur = sessionBrute(plateau, 'O@A1');
   const etapes = [
-    ['R@A1', 'compte.suspendre', { user_id: plateau.ids.obsA1 }],
-    ['R@A1', 'compte.reactiver', { user_id: plateau.ids.obsA1 }],
-    ['P@societe', 'compte.retirer', { user_id: plateau.ids.obsA1 }],
-    ['P@societe', 'compte.reintegrer', { user_id: plateau.ids.obsA1 }],
-    ['P@A1', 'compte.redonner_acces', { user_id: plateau.ids.obsA1, present: false }],
+    ['R@A1', 'compte.suspendre', { compte: plateau.uuids.obsA1 }],
+    ['R@A1', 'compte.reactiver', { compte: plateau.uuids.obsA1 }],
+    ['P@societe', 'compte.retirer', { compte: plateau.uuids.obsA1 }],
+    ['P@societe', 'compte.reintegrer', { compte: plateau.uuids.obsA1 }],
+    ['P@A1', 'compte.redonner_acces', { compte: plateau.uuids.obsA1, present: false }],
   ];
   for (const [type, geste, donnees] of etapes) {
     await reussir(plateau, type, geste, donnees);
@@ -179,11 +179,11 @@ test('les sessions des autres comptes (même établissement, autre établissemen
 /* ---------- Les auteurs, dans les limites de leurs droits ---------- */
 
 /** Le propriétaire autorise adminTousA, ou adminSelA dans sa sélection (A1), à nommer et retirer les responsables. */
-const NOMMER_PAR_AT = ['P@societe', 'autorisations.cocher', (ids) => ({
-  user_id: ids.adminTousA, autorisations: ['client.view', 'produit.view'], autorisations_societe: ['societe.responsables.nommer'],
+const NOMMER_PAR_AT = ['P@societe', 'autorisations.cocher', (uuids) => ({
+  compte: uuids.adminTousA, autorisations: ['client.view', 'produit.view'], autorisations_societe: ['societe.responsables.nommer'],
 })];
-const NOMMER_PAR_AS = ['P@societe', 'autorisations.cocher', (ids) => ({
-  user_id: ids.adminSelA, etablissement_id: ids.A1, autorisations: ['livre_police.inscrire'], autorisations_societe: ['societe.responsables.nommer'],
+const NOMMER_PAR_AS = ['P@societe', 'autorisations.cocher', (uuids) => ({
+  compte: uuids.adminSelA, etablissement: uuids.A1, autorisations: ['livre_police.inscrire'], autorisations_societe: ['societe.responsables.nommer'],
 })];
 
 /**
@@ -211,18 +211,18 @@ FERMETURES.forEach(([auteur, nom, fermer, rouvreur, rouvrir, type, espace, prepa
   test(`${auteur} : ${fermer} de ${nom} ferme ses sessions ; ${rouvreur} : ${rouvrir} ne les rouvre pas ; ${nom} se reconnecte`, async () => {
     const plateau = await ouvrirUnePage();
     for (const [qui, geste, donnees] of preparation) {
-      await reussir(plateau, qui, geste, donnees(plateau.ids));
+      await reussir(plateau, qui, geste, donnees(plateau.uuids));
     }
     const dAvant = sessionBrute(plateau, type);
     const autres = sessionsBrutes(plateau, AUTRES.filter((autre) => SESSIONS[autre][0] !== nom));
     assert.equal(tient(plateau, dAvant), true);
     const avant = numero(plateau, nom);
 
-    await reussir(plateau, auteur, fermer, { user_id: plateau.ids[nom] });
+    await reussir(plateau, auteur, fermer, { compte: plateau.uuids[nom] });
     assert.equal(numero(plateau, nom), avant + 1);
     assert.equal(plateau.moteur().un('users', plateau.ids[nom]).remember_token, null);
     assert.equal(tient(plateau, dAvant), false);
-    await reussir(plateau, rouvreur, rouvrir, { user_id: plateau.ids[nom] });
+    await reussir(plateau, rouvreur, rouvrir, { compte: plateau.uuids[nom] });
     assert.equal(numero(plateau, nom), avant + 1, 'la réouverture ne change pas le numéro');
     assert.equal(plateau.moteur().un('users', plateau.ids[nom]).statut, 'actif');
     assert.equal(tient(plateau, dAvant), false, 'la session d\'avant ne revient pas');
@@ -270,12 +270,12 @@ REFUS.forEach(([auteur, geste, nom, attendu, preparation]) => {
   test(`refusé, rien ne se ferme : ${auteur} ${geste} de ${nom} (${attendu})`, async () => {
     const plateau = await ouvrirUnePage();
     for (const [qui, gestePrepare, donnees] of preparation) {
-      await reussir(plateau, qui, gestePrepare, donnees(plateau.ids));
+      await reussir(plateau, qui, gestePrepare, donnees(plateau.uuids));
     }
     const visee = sessionBrute(plateau, TYPE_DU_COMPTE[nom]);
     const sienne = auteur === 'public' ? null : sessionBrute(plateau, auteur);
     plateau.connecter(auteur);
-    const donnees = geste === 'compte.redonner_acces' ? { user_id: plateau.ids[nom], present: false } : { user_id: plateau.ids[nom] };
+    const donnees = geste === 'compte.redonner_acces' ? { compte: plateau.uuids[nom], present: false } : { compte: plateau.uuids[nom] };
     const reponse = await plateau.appeler(geste, donnees);
     assert.equal(reponse.ok, false, JSON.stringify(reponse));
     assert.equal(reponse.refus.cle_message, attendu);
@@ -291,9 +291,9 @@ REFUS.forEach(([auteur, geste, nom, attendu, preparation]) => {
 test('une réactivation refusée (décision du propriétaire) ne change rien : la session reste fermée, le numéro aussi', async () => {
   const plateau = await ouvrirUnePage();
   const dAvant = sessionBrute(plateau, 'V@A1');
-  await reussir(plateau, 'P@societe', 'compte.suspendre', { user_id: plateau.ids.vendA1 });
+  await reussir(plateau, 'P@societe', 'compte.suspendre', { compte: plateau.uuids.vendA1 });
   plateau.connecter('R@A1');
-  const reponse = await plateau.appeler('compte.reactiver', { user_id: plateau.ids.vendA1 });
+  const reponse = await plateau.appeler('compte.reactiver', { compte: plateau.uuids.vendA1 });
   assert.equal(reponse.refus.cle_message, 'refus.comptes.decision_du_proprietaire');
   assert.equal(numero(plateau, 'vendA1'), 1);
   assert.equal(tient(plateau, dAvant), false);
@@ -304,16 +304,16 @@ test('une réactivation refusée (décision du propriétaire) ne change rien : l
 test('fermer, rouvrir, se reconnecter, fermer de nouveau, à la même heure : chaque fermeture ferme la session ouverte entre-temps', async () => {
   const plateau = await ouvrirUnePage();
   const premiere = sessionBrute(plateau, 'O@A1');
-  await reussir(plateau, 'R@A1', 'compte.suspendre', { user_id: plateau.ids.obsA1 });
-  await reussir(plateau, 'R@A1', 'compte.reactiver', { user_id: plateau.ids.obsA1 });
+  await reussir(plateau, 'R@A1', 'compte.suspendre', { compte: plateau.uuids.obsA1 });
+  await reussir(plateau, 'R@A1', 'compte.reactiver', { compte: plateau.uuids.obsA1 });
   await verifierLaReconnexion(plateau, 'obsA1', 'etablissement');
   const deuxieme = plateau.stockage.getItem(CLE);
   assert.equal(JSON.parse(deuxieme).numero_des_sessions, 1);
   assert.equal(JSON.parse(deuxieme).connecte_le, plateau.horloge.instant, 'la nouvelle session s\'ouvre à l\'heure fixe des tests');
 
-  await reussir(plateau, 'R@A1', 'compte.suspendre', { user_id: plateau.ids.obsA1 });
+  await reussir(plateau, 'R@A1', 'compte.suspendre', { compte: plateau.uuids.obsA1 });
   assert.equal(plateau.moteur().un('users', plateau.ids.obsA1).updated_at, JSON.parse(deuxieme).connecte_le, 'la seconde fermeture tombe à l\'heure de la connexion');
-  await reussir(plateau, 'R@A1', 'compte.reactiver', { user_id: plateau.ids.obsA1 });
+  await reussir(plateau, 'R@A1', 'compte.reactiver', { compte: plateau.uuids.obsA1 });
   assert.equal(numero(plateau, 'obsA1'), 2);
   assert.equal(tient(plateau, premiere), false);
   assert.equal(tient(plateau, deuxieme), false, 'la session ouverte entre les deux fermetures, à la même heure, est fermée');
@@ -324,10 +324,10 @@ test('fermer, rouvrir, se reconnecter, fermer de nouveau, à la même heure : ch
 test('retirer un compte suspendu ferme de nouveau ; le réintégrer ne rouvre rien', async () => {
   const plateau = await ouvrirUnePage();
   const dAvant = sessionBrute(plateau, 'V@A1');
-  await reussir(plateau, 'P@societe', 'compte.suspendre', { user_id: plateau.ids.vendA1 });
-  await reussir(plateau, 'P@societe', 'compte.retirer', { user_id: plateau.ids.vendA1 });
+  await reussir(plateau, 'P@societe', 'compte.suspendre', { compte: plateau.uuids.vendA1 });
+  await reussir(plateau, 'P@societe', 'compte.retirer', { compte: plateau.uuids.vendA1 });
   assert.equal(numero(plateau, 'vendA1'), 2);
-  await reussir(plateau, 'P@societe', 'compte.reintegrer', { user_id: plateau.ids.vendA1 });
+  await reussir(plateau, 'P@societe', 'compte.reintegrer', { compte: plateau.uuids.vendA1 });
   assert.equal(numero(plateau, 'vendA1'), 2);
   assert.equal(tient(plateau, dAvant), false);
   await verifierLaReconnexion(plateau, 'vendA1', 'etablissement');
@@ -335,22 +335,22 @@ test('retirer un compte suspendu ferme de nouveau ; le réintégrer ne rouvre ri
 
 test('un compte suspendu ne se connecte pas, même avec une session au bon numéro ; réactivé, il se connecte', async () => {
   const plateau = await ouvrirUnePage();
-  await reussir(plateau, 'P@societe', 'compte.suspendre', { user_id: plateau.ids.obsA1 });
+  await reussir(plateau, 'P@societe', 'compte.suspendre', { compte: plateau.uuids.obsA1 });
   plateau.connecter('public');
-  const refus = await plateau.appeler('connexion.demonstration', { user_id: plateau.ids.obsA1 });
+  const refus = await plateau.appeler('connexion.demonstration', { compte: plateau.uuids.obsA1 });
   assert.equal(refus.refus.cle_message, 'refus.connexion.impossible');
   const forgee = sessionBrute(plateau, 'O@A1');
   assert.equal(JSON.parse(forgee).numero_des_sessions, 1, 'le numéro du compte, après la suspension');
   assert.equal(tient(plateau, forgee), false, 'le statut refuse la session, même au bon numéro');
-  await reussir(plateau, 'P@societe', 'compte.reactiver', { user_id: plateau.ids.obsA1 });
+  await reussir(plateau, 'P@societe', 'compte.reactiver', { compte: plateau.uuids.obsA1 });
   await verifierLaReconnexion(plateau, 'obsA1', 'etablissement');
 });
 
 test('un rejeu du même geste ne ferme pas deux fois, et la déconnexion ne change pas le numéro', async () => {
   const plateau = await ouvrirUnePage();
-  await reussir(plateau, 'R@A1', 'compte.suspendre', { user_id: plateau.ids.obsA1 });
+  await reussir(plateau, 'R@A1', 'compte.suspendre', { compte: plateau.uuids.obsA1 });
   plateau.connecter('R@A1');
-  const deuxieme = await plateau.appeler('compte.suspendre', { user_id: plateau.ids.obsA1 });
+  const deuxieme = await plateau.appeler('compte.suspendre', { compte: plateau.uuids.obsA1 });
   assert.equal(deuxieme.refus.cle_message, 'refus.comptes.pas_actif');
   assert.equal(numero(plateau, 'obsA1'), 1);
   await reussir(plateau, 'R@A1', 'deconnexion', {});

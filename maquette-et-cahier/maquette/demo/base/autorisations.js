@@ -158,9 +158,12 @@ __base.definir('droits', (() => {
 const Autorisations = (() => {
   'use strict';
 
-  /** Le compte de la session et l'établissement visé (celui de la cible, sinon celui de la session). */
+  /**
+   * Le compte de la session et l'établissement visé : celui de la cible { etablissement: uuid }, cherché dans la portée
+   * de la session (un établissement hors de la portée, ou absent, ne donne rien : -1), sinon celui de la session.
+   */
   function situation(cible) {
-    const session = Session.courante();
+    const session = __base.session.courante();
     if (session.user_id === null) {
       return null;
     }
@@ -169,10 +172,13 @@ const Autorisations = (() => {
     let etablissementId = session.etablissement_id;
     if (cible !== undefined && cible !== null) {
       if (typeof cible !== 'object' || Array.isArray(cible)) {
-        throw new ErreurTechnique('Autorisations : la cible est un objet { etablissement_id }', { motif: 'autorisation' });
+        throw new ErreurTechnique('Autorisations : la cible est un objet { etablissement }', { motif: 'autorisation' });
       }
-      if (Object.prototype.hasOwnProperty.call(cible, 'etablissement_id')) {
-        etablissementId = Number.isSafeInteger(cible.etablissement_id) && cible.etablissement_id > 0 ? cible.etablissement_id : -1;
+      if (Object.prototype.hasOwnProperty.call(cible, 'etablissement')) {
+        const visible = typeof cible.etablissement === 'string'
+          ? __base.lectures.creer(() => ({ lecteur, portee: __base.session.portee() })).parUuid('etablissements', cible.etablissement)
+          : null;
+        etablissementId = visible === null ? -1 : visible.id;
       }
     }
     return { lecteur, compte, etablissementId };
@@ -198,9 +204,9 @@ const Autorisations = (() => {
     return Object.freeze({ cle_message: 'refus.autorisation', parametres: Object.freeze({ autorisation: __base.droits.libelle(__base.moteur(), cle) }) });
   }
 
-  /** Les autorisations du compte de la session dans un établissement qu'il ouvre (celui de la session par défaut). */
-  function dans(etablissementId) {
-    const ici = situation(etablissementId === undefined ? undefined : { etablissement_id: etablissementId });
+  /** Les autorisations du compte de la session dans un établissement qu'il ouvre, par son uuid (celui de la session par défaut). */
+  function dans(etablissement) {
+    const ici = situation(etablissement === undefined ? undefined : { etablissement });
     if (ici === null || ici.etablissementId === -1 || ici.etablissementId === null) {
       return Object.freeze([]);
     }

@@ -93,7 +93,7 @@ sortie.gestes = GESTES.noms().map((nom) => ({ nom, jeton: GESTES.definition(nom)
 sortie.referentiels = JSON.parse(JSON.stringify(REFERENTIELS));
 
 /* C13 */
-const lignesFictives = FICTIF.generer(JOUR_D_ANCRAGE);
+const lignesFictives = FICTIF.generer(JOUR_D_ANCRAGE, FICTIF.SECRET_DE_REFERENCE);
 sortie.numeros_des_lignes = lignesFictives.flatMap(([table, lignes]) => {
   const colonnes = Object.keys(SCHEMA.tables[table].colonnes).filter((colonne) => COLONNES_DE_NUMEROS.test(colonne));
   return lignes.flatMap((ligne, rang) => colonnes

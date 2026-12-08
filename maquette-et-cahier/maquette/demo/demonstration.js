@@ -3,10 +3,15 @@
 
    Démarrage (Demonstration.demarrer, appelé à la fin de ce fichier) :
    1. l'instant d'ancrage de la démonstration (Horloge) : « 2027-12-03T08:12:00.000Z », ou, en mode test
-      (adresse avec ?test=1), celui de ?horloge= ;
+      (adresse avec ?test=1, jamais dans la page publique, que build.py --publique construit avec PUBLIQUE vrai),
+      celui de ?horloge= ;
    2. le stockage de la session de l'onglet (sessionStorage), quand le navigateur le permet ;
-   3. les lignes fictives de tous les modules (FICTIF.generer), sur le jour d'ancrage ;
-   4. l'ouverture de la base (Persistance.ouvrir) : IndexedDB, ou la mémoire seule quand il manque ou échoue ;
+   3. l'empreinte des données fictives : celle des lignes de tous les modules (FICTIF.generer) sur le jour d'ancrage,
+      générées pour le secret de référence (FICTIF.SECRET_DE_REFERENCE), qui change quand un générateur change ;
+   4. l'ouverture de la base (Persistance.ouvrir) : IndexedDB, ou la mémoire seule quand il manque ou échoue ; le
+      secret du jeu de données, graine des uuid et des identifiants de connexion, est celui qu'IndexedDB garde, sinon
+      un secret neuf tiré par crypto.getRandomValues (en mode test, le secret fixe des tests) ; les lignes fictives
+      se génèrent pour ce secret ;
    5. le branchement des onglets (Onglets.brancher).
    Le démarrage ne montre rien et n'écrit rien à la console : ce qu'il y a à dire (mémoire seule, remise à zéro après
    un changement de schéma ou de données) s'affiche dans un bandeau d'état, créé seulement quand il y a quelque chose
@@ -21,6 +26,8 @@ const Demonstration = (() => {
   const JOUR_D_ANCRAGE = '2027-12-03';
   const ANCRE_DE_L_HORLOGE = '2027-12-03T08:12:00.000Z';
   const INSTANT = /^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\.[0-9]{3})?Z$/u;
+  /* Le secret fixe du mode test : les tests en navigateur retrouvent les mêmes uuid d'une ouverture à l'autre. */
+  const SECRET_DES_TESTS = Empreinte.sha256('piliqi-demonstration:tests');
 
   let etat = Object.freeze({ demarre: false, mode_test: false, ouverture: null, erreur: null });
   let prete = null;
@@ -53,7 +60,22 @@ const Demonstration = (() => {
     }
   }
 
-  /** Les comptes que « Qui regarde » propose : tous les comptes fictifs, avec leur société et leurs établissements. */
+  /** Vrai dans la page publique (build.py --publique), qui n'a ni mode test ni accès des tests. */
+  function pagePublique() {
+    return typeof PUBLIQUE !== 'undefined' && PUBLIQUE === true;
+  }
+
+  /** Un secret neuf de 64 chiffres hexadécimaux, tiré par le navigateur. */
+  function secretDuNavigateur(fenetre) {
+    const octets = new Uint8Array(32);
+    fenetre.crypto.getRandomValues(octets);
+    return Array.from(octets, (octet) => octet.toString(16).padStart(2, '0')).join('');
+  }
+
+  /**
+   * Les comptes que « Qui regarde » propose : tous les comptes fictifs, avec leur société et leurs établissements,
+   * chacun désigné par son uuid, jamais par son id (isolation-et-lectures.md).
+   */
   function comptes() {
     if (!__base.estOuverte()) {
       return Object.freeze([]);
@@ -69,12 +91,12 @@ const Demonstration = (() => {
         .filter((affectation) => affectation.user_id === compte.id && affectation.etablissement_id !== null)
         .map((affectation) => etablissements.get(affectation.etablissement_id).code);
       return Object.freeze({
-        user_id: compte.id,
+        uuid: compte.uuid,
         nom: compte.name,
         role_societe: compte.role_societe,
         statut: compte.statut,
-        societe_id: compte.societe_id,
-        societe: societe.raison_sociale,
+        societe: societe.uuid,
+        raison_sociale: societe.raison_sociale,
         type_societe: societe.type_activite,
         identifiant: identifiants.has(compte.id) ? identifiants.get(compte.id).identifiant : null,
         etablissements: Object.freeze(codes),
@@ -104,8 +126,8 @@ const Demonstration = (() => {
   /** L'accès des tests (mode test seulement) : connecter, aller, compteur, horloge, lire sans portée. */
   function brancherLAccesDesTests(fenetre) {
     fenetre.__piliqi = Object.freeze({
-      /** Connecte un compte par le geste de « Qui regarde ». */
-      connecter: (userId) => serveur('connexion.demonstration', { user_id: userId }),
+      /** Connecte un compte, désigné par son uuid, par le geste de « Qui regarde ». */
+      connecter: (uuid) => serveur('connexion.demonstration', { compte: uuid }),
       /** Affiche un écran : un geste d'affichage, aucun appel au serveur. */
       aller: (route) => fenetre.go(route),
       compteur: Object.freeze({
@@ -125,7 +147,7 @@ const Demonstration = (() => {
   /** Démarre la base de la page ; rend la promesse de l'état une fois la base ouverte. */
   function demarrer(fenetre) {
     const parametres = parametresDeLAdresse(fenetre);
-    const modeTest = parametres.get('test') === '1';
+    const modeTest = !pagePublique() && parametres.get('test') === '1';
     const ancre = ancreDemandee(parametres, modeTest);
     const jourAncre = ancre.slice(0, 10);
     etat = Object.freeze({ demarre: true, mode_test: modeTest, ouverture: null, erreur: null });
@@ -138,11 +160,10 @@ const Demonstration = (() => {
       if (stockage !== null) {
         Session.brancherStockage(stockage);
       }
-      const lignesFictives = FICTIF.generer(jourAncre);
-      const empreinteDonnees = Empreinte.sha256(Empreinte.json(lignesFictives));
-      const fabrique = () => Moteur.creer(SCHEMA, [...TABLES_EN_SERVICE], {
+      const empreinteDonnees = Empreinte.sha256(Empreinte.json(FICTIF.generer(jourAncre, FICTIF.SECRET_DE_REFERENCE)));
+      const fabrique = (secret) => Moteur.creer(SCHEMA, [...TABLES_EN_SERVICE], {
         maintenant: Horloge.maintenant,
-        uuid: (table, id) => Empreinte.uuid(`${table}:${id}`),
+        tirage: (n) => Empreinte.tirage(secret, 'moteur', n),
       });
       if (modeTest) {
         brancherLAccesDesTests(fenetre);
@@ -151,7 +172,8 @@ const Demonstration = (() => {
         indexedDB: fenetre.indexedDB === undefined ? null : fenetre.indexedDB,
         IDBKeyRange: fenetre.IDBKeyRange === undefined ? null : fenetre.IDBKeyRange,
         fabrique,
-        lignesFictives,
+        secretNeuf: () => (modeTest ? SECRET_DES_TESTS : secretDuNavigateur(fenetre)),
+        fictives: (secret) => FICTIF.generer(jourAncre, secret),
         versionSchema: SCHEMA.version,
         empreinteDonnees,
         jourAncre,

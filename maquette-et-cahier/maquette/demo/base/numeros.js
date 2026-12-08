@@ -1,10 +1,13 @@
-/* Clés des numéros (plan, 1.15) : SIREN et SIRET par la clé de Luhn (le SIRET de La Poste par la somme de ses chiffres),
+/* Clés des numéros (plan, 1.15) : SIREN et SIRET par la clé de Luhn (un SIRET de La Poste, hors celui de son siège, par
+   la somme de ses chiffres),
    IBAN par le modulo 97, numéro de TVA intracommunautaire français tiré du SIREN. Chaque saisie d'un numéro passe par
    ces fonctions, dans les gestes comme dans les générateurs des données fictives. */
 const Numeros = (() => {
   'use strict';
 
   const SIREN_DE_LA_POSTE = '356000000';
+  /* Le SIRET du siège de La Poste, qui suit la clé de Luhn comme tout autre SIRET (règle de l'INSEE). */
+  const SIRET_DU_SIEGE_DE_LA_POSTE = '35600000000048';
 
   /** Vrai quand la suite de chiffres passe la clé de Luhn. */
   function luhn(chiffres) {
@@ -32,14 +35,14 @@ const Numeros = (() => {
   }
 
   /**
-   * Un SIRET : 14 chiffres qui passent la clé de Luhn ; ceux de La Poste (SIREN 356000000), dont la somme des chiffres
-   * est un multiple de 5.
+   * Un SIRET : 14 chiffres qui passent la clé de Luhn ; ceux des établissements de La Poste (SIREN 356000000), hors son
+   * siège (35600000000048, qui passe la clé de Luhn), dont la somme des chiffres est un multiple de 5.
    */
   function siretValide(siret) {
     if (typeof siret !== 'string' || !/^[0-9]{14}$/u.test(siret)) {
       return false;
     }
-    if (siret.startsWith(SIREN_DE_LA_POSTE)) {
+    if (siret.startsWith(SIREN_DE_LA_POSTE) && siret !== SIRET_DU_SIEGE_DE_LA_POSTE) {
       return sommeDesChiffres(siret) % 5 === 0;
     }
     return luhn(siret);

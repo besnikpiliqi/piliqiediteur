@@ -1,7 +1,9 @@
 /* Les données fictives du module 1 (plan, 1.15 ; étape 1d) : elles passent tout le moteur déclencheurs compris, chaque
    SIREN et chaque SIRET est valide et connu de numeros-fictifs.json, la chaîne du journal d'audit se recalcule par
-   HMAC avec la clé « piliqi-demonstration » et ses têtes la terminent, tout est déterministe, et rien ne lit le hasard
-   ni l'heure réelle. */
+   HMAC avec la clé « piliqi-demonstration » et ses têtes la terminent (chaque entrée signe son uuid), chaque ligne d'une
+   table à uuid donne le sien, tiré du secret du jeu de données (deux secrets, deux jeux d'uuid ; le même secret, les
+   mêmes), les cibles du journal et des notifications portent leur nom polymorphe, tout est déterministe pour un
+   secret, et rien ne lit le hasard ni l'heure réelle. */
 'use strict';
 
 const test = require('node:test');
@@ -12,6 +14,9 @@ const { chargerLaPage, DOSSIER_DE_LA_BASE } = require('./charger.js');
 
 const ANCRE = '2027-12-03';
 const AUTRE_ANCRE = '2028-03-15';
+/** Le secret des données fictives de ces tests (64 chiffres hexadécimaux), et un autre, pour les comparer. */
+const SECRET = '66696374697665732d64752d6d6f64756c652d312d2d2d2d2d2d2d2d2d2d2d01';
+const AUTRE_SECRET = '66696374697665732d64752d6d6f64756c652d312d2d2d2d2d2d2d2d2d2d2d02';
 /** Les deux tables d'actions traitées naissent des gestes (jetons), jamais des données fictives. */
 const TABLES_SANS_DONNEES_FICTIVES = ['actions_traitees', 'actions_traitees_de_la_societe'];
 const INSTANT = '2027-12-03T08:12:00.000Z';
@@ -19,14 +24,14 @@ const CLE_DU_JOURNAL = 'piliqi-demonstration';
 const DOSSIER_FICTIF = path.join(DOSSIER_DE_LA_BASE, '..', 'fictif');
 
 /** Les lignes fictives par table, recopiées hors du contexte de la page (pour les comparer et les modifier librement). */
-function lignesDe(page, jour = ANCRE) {
-  return Object.fromEntries(JSON.parse(JSON.stringify(page.FICTIF.generer(jour))));
+function lignesDe(page, jour = ANCRE, secret = SECRET) {
+  return Object.fromEntries(JSON.parse(JSON.stringify(page.FICTIF.generer(jour, secret))));
 }
 
 function moteurChargeDe(page, lignes) {
   const moteur = page.Moteur.creer(page.SCHEMA, [...page.TABLES_EN_SERVICE], {
     maintenant: () => INSTANT,
-    uuid: (table, id) => page.Empreinte.uuid(`${table}:${id}`),
+    tirage: (n) => page.Empreinte.tirage(SECRET, 'moteur', n),
   });
   moteur.charger(Object.entries(lignes), { declencheurs: true });
   return moteur;
@@ -185,6 +190,50 @@ test('aucun fichier fictif ne lit le hasard ni l\'heure réelle, et la générat
   });
   const lectures = [];
   const page = chargerLaPage({ console: { error: (...texte) => lectures.push(texte.join(' ')) } });
-  assert.doesNotThrow(() => page.FICTIF.generer(ANCRE));
+  assert.doesNotThrow(() => page.FICTIF.generer(ANCRE, SECRET));
   assert.deepEqual(lectures, []);
+});
+
+/** Les uuid des lignes fictives, par table : la colonne uuid, ou la clé primaire id de type uuid. */
+function uuidsDe(page, lignes) {
+  return Object.fromEntries(Object.entries(lignes).map(([table, rangees]) => {
+    const colonnes = page.SCHEMA.tables[table].colonnes;
+    const colonne = colonnes.uuid !== undefined && colonnes.uuid.type === 'uuid' ? 'uuid' : (colonnes.id !== undefined && colonnes.id.type === 'uuid' ? 'id' : null);
+    return [table, colonne === null ? [] : rangees.map((ligne) => ligne[colonne])];
+  }));
+}
+
+test('chaque ligne d\'une table à uuid donne le sien, tiré du secret : le même secret, les mêmes ; un autre secret, aucun en commun', () => {
+  const page = chargerLaPage();
+  const premiers = uuidsDe(page, lignesDe(page));
+  const encore = uuidsDe(page, lignesDe(chargerLaPage()));
+  const autres = uuidsDe(page, lignesDe(page, ANCRE, AUTRE_SECRET));
+  assert.deepEqual(encore, premiers, 'le même secret donne les mêmes uuid');
+  const tous = Object.values(premiers).flat();
+  assert.ok(tous.length >= 9 + 15 + 26, 'sociétés, établissements et comptes ont leur uuid');
+  tous.forEach((uuid) => assert.match(uuid, /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/u));
+  assert.equal(new Set(tous).size, tous.length, 'aucun uuid en double');
+  const autresTous = new Set(Object.values(autres).flat());
+  assert.equal(tous.filter((uuid) => autresTous.has(uuid)).length, 0, 'un autre secret ne donne aucun des mêmes uuid');
+  ['societes', 'etablissements', 'users', 'affectations', 'journal_audit', 'notifications'].forEach((table) => assert.ok(premiers[table].length > 0, `${table} a des uuid`));
+});
+
+test('un générateur qui oublie un uuid, ou un secret mal formé, est refusé', () => {
+  const page = chargerLaPage();
+  ['', 'abc', 'G'.repeat(64), null].forEach((secret) => assert.throws(() => page.FICTIF.generer(ANCRE, secret), (erreur) => erreur.detail.motif === 'fictif'));
+  page.FICTIF.ajouter('m99', () => ({ societes: [{ id: 999, siren: '000000000' }] }));
+  assert.throws(() => page.FICTIF.generer(ANCRE, SECRET), (erreur) => erreur.detail.motif === 'fictif' && /societes donne son uuid/u.test(erreur.message));
+});
+
+test('le journal et les notifications nomment leurs cibles par leur nom polymorphe ; avant_la_nomination cite le compte par son uuid', () => {
+  const page = chargerLaPage();
+  const lignes = lignesDe(page);
+  const noms = new Set(Object.keys(page.SCHEMA.nomsPolymorphes));
+  lignes.journal_audit.filter((entree) => entree.cible_type !== null).forEach((entree) => assert.ok(noms.has(entree.cible_type), entree.cible_type));
+  assert.deepEqual([...new Set(lignes.journal_audit.map((entree) => entree.cible_type))].sort(), ['etablissement', 'utilisateur']);
+  lignes.notifications.forEach((notification) => assert.equal(notification.notifiable_type, 'utilisateur'));
+  const uuidsDesComptes = new Set(lignes.users.map((compte) => compte.uuid));
+  const avant = lignes.affectations.filter((affectation) => affectation.avant_la_nomination !== null);
+  assert.ok(avant.length > 0, 'la démonstration montre une nomination à annuler');
+  avant.forEach((affectation) => assert.ok(uuidsDesComptes.has(affectation.avant_la_nomination.nomme_par), 'nomme_par est l\'uuid d\'un compte'));
 });

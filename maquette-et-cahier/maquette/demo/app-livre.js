@@ -523,7 +523,7 @@ A.lpbonvoir = affichage((ds, el) => {
   if (!box.hidden) { box.hidden = true; el.setAttribute('aria-expanded', 'false'); return; }
   const dessine = () => { box.innerHTML = bonHtml(bonDuFormulaire(form)) + `<div class="lp-bonv-a"><span class="muted small">Le bon se remplit avec le formulaire.</span><button type="button" class="b q s" data-a="lpbonprint">${hi('printer', 16)}Imprimer</button></div>`; };
   dessine(); box.hidden = false; el.setAttribute('aria-expanded', 'true');
-  if (!form.dataset.bonSuit) { form.dataset.bonSuit = '1'; form.addEventListener('input', () => { if (!box.hidden) dessine(); }); form.addEventListener('change', e => { if (!box.hidden && e.target.name !== 'bon') dessine(); }); }
+  if (!form.dataset.bonSuit) { form.dataset.bonSuit = '1'; ecouter(form, 'input', affichage(() => { if (!box.hidden) dessine(); })); ecouter(form, 'change', affichage(e => { if (!box.hidden && e.target.name !== 'bon') dessine(); })); }
   box.scrollIntoView({ block: 'nearest' });
 });
 A.lpbonprint = affichage((ds, el) => imprimerBon(el));

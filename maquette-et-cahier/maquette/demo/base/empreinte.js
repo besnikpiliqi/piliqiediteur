@@ -188,14 +188,27 @@ const Empreinte = (() => {
     return canonique(valeur, '$');
   }
 
-  /** Un uuid déterministe tiré d'une graine (version 5, variante RFC 4122) : la même graine donne le même uuid. */
-  function uuid(graine) {
-    if (typeof graine !== 'string' || graine === '') {
-      throw erreur('Empreinte.uuid : la graine est un texte non vide');
+  /**
+   * Le tirage numéro n d'un espace de tirages (64 chiffres hexadécimaux), tiré du secret du jeu de données par
+   * HMAC-SHA256 : sans le secret, rien ne le prédit, et il ne dit rien de l'id ni de la demande.
+   */
+  function tirage(secret, espace, n) {
+    if (typeof secret !== 'string' || !/^[0-9a-f]{64}$/u.test(secret)) {
+      throw erreur('Empreinte.tirage : le secret est 64 chiffres hexadécimaux');
     }
-    const hex = sha256(`uuid:${graine}`);
+    if (typeof espace !== 'string' || espace === '' || !Number.isSafeInteger(n) || n < 1) {
+      throw erreur('Empreinte.tirage : un espace nommé et un numéro entier positif');
+    }
+    return hmac(secret, `${espace}:${n}`);
+  }
+
+  /** L'uuid (version 4, variante RFC 4122) d'un tirage de 64 chiffres hexadécimaux. */
+  function uuidDuTirage(hex) {
+    if (typeof hex !== 'string' || !/^[0-9a-f]{64}$/u.test(hex)) {
+      throw erreur('Empreinte.uuidDuTirage : 64 chiffres hexadécimaux');
+    }
     const variante = ((parseInt(hex[16], 16) & 0x3) | 0x8).toString(16);
-    return `${hex.slice(0, 8)}-${hex.slice(8, 12)}-5${hex.slice(13, 16)}-${variante}${hex.slice(17, 20)}-${hex.slice(20, 32)}`;
+    return `${hex.slice(0, 8)}-${hex.slice(8, 12)}-4${hex.slice(13, 16)}-${variante}${hex.slice(17, 20)}-${hex.slice(20, 32)}`;
   }
 
   /** Le hachage d'un mot de passe de la démonstration. */
@@ -214,5 +227,5 @@ const Empreinte = (() => {
     return motDePasse(texte) === hachage;
   }
 
-  return Object.freeze({ sha256, hmac, json, uuid, motDePasse, verifierMotDePasse });
+  return Object.freeze({ sha256, hmac, json, tirage, uuidDuTirage, motDePasse, verifierMotDePasse });
 })();

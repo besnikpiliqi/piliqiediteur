@@ -29,6 +29,18 @@ module.exports = {
   table: 'users',
   valide: (ctx) => ctx.compte(ctx.ids.A, 'administrateur', 'Nouvel Administrateur', { cree_par: ctx.ids.pA }),
   regles: {
+    users_statut_connu: {
+      refusees: [
+        { titre: 'un statut hors de la liste', ecrire: modifier('vendA1', { statut: 'bloque', numero_des_sessions: 1 }) },
+        { titre: 'un statut connu écrit en majuscules', ecrire: modifier('vendA1', { statut: 'SUSPENDU', numero_des_sessions: 1 }) },
+        { titre: 'un statut vide', ecrire: modifier('vendA1', { statut: '', numero_des_sessions: 1 }) },
+      ],
+      permises: [
+        { titre: 'le statut actif', ecrire: nouveau('A', 'administrateur', { statut: 'actif' }) },
+        { titre: 'le statut suspendu', ecrire: modifier('vendA1', { statut: 'suspendu', numero_des_sessions: 1 }) },
+        { titre: 'le statut retiré', ecrire: modifier('vendA1', { statut: 'retire', numero_des_sessions: 1 }) },
+      ],
+    },
     users_pkey: {
       refusees: [{ titre: 'un compte chargé avec l\'id d\'un autre', charger: (ctx) => [['users', [{ id: ctx.ids.adminTousA, ...ctx.compte(ctx.ids.A, 'administrateur', 'Double') }]]] }],
       permises: [{ titre: 'un compte chargé avec un id libre', charger: (ctx) => [['users', [{ id: ctx.ids.mcC + 1, ...ctx.compte(ctx.ids.A, 'administrateur', 'Libre') }]]] }],

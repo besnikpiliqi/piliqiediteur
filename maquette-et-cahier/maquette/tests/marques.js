@@ -1,7 +1,8 @@
 /* Le marquage des gestes de l'écran (plan, 1.18 ; étape 1d) : chaque fonction des registres A, F, I et CH est marquée
    « affichage » (elle ne change aucune donnée retenue) ou « ecrit » (elle écrit, par un geste du catalogue, ou par une
    transition.<clé> tant que son écran n'est pas rebranché) ; aucune n'échappe au marquage, y compris celles que les
-   enveloppes de app-real2.js et app-cabr2.js ont remplacées. Usage : node tests/marques.js piliqi-demo.html */
+   enveloppes de app-real2.js et app-cabr2.js ont remplacées ; ecouter ne branche qu'un gestionnaire marqué (affichage,
+   ecrit, reprendreLaMarque ou aiguillage). Usage : node tests/marques.js piliqi-demo.html */
 const { chromium } = require('playwright');
 (async () => {
   const browser = await chromium.launch();
@@ -45,7 +46,13 @@ const { chromium } = require('playwright');
     let deuxFois = null; try { const h = affichage(() => 1); ecrit('transition.md', h); } catch (e) { deuxFois = e.constructor.name; }
     let pasUneFonction = null; try { affichage('texte'); } catch (e) { pasUneFonction = e.constructor.name; }
     const f = () => 1, g = reprendreLaMarque(affichage(f), () => 2);
-    return { sansMarque, refus, deuxFois, pasUneFonction, copie: marquee(g, 'affichage'), original: marquee(f, 'affichage'), mclose: marquee(A.mclose, 'affichage'), as: marqueDe(A.as) && marqueDe(A.as).geste };
+    const cible = document.createElement('div');
+    let ecouteurSansMarque = null; try { ecouter(cible, 'essai-des-marques', () => 1); } catch (e) { ecouteurSansMarque = e.constructor.name; }
+    let appels = 0;
+    ecouter(cible, 'essai-des-marques', affichage(() => { appels++; }));
+    ecouter(cible, 'essai-des-marques', aiguillage(() => { appels++; }));
+    cible.dispatchEvent(new Event('essai-des-marques'));
+    return { sansMarque, refus, deuxFois, pasUneFonction, copie: marquee(g, 'affichage'), original: marquee(f, 'affichage'), mclose: marquee(A.mclose, 'affichage'), as: marqueDe(A.as) && marqueDe(A.as).geste, ecouteurSansMarque, appels, aiguillage: marquee(aiguillage(() => 1), 'aiguillage') };
   });
   verif('une fonction jamais marquée n\'a pas de marque', sondes.sansMarque);
   verif('ecrit refuse un geste absent du catalogue', sondes.refus === 'ErreurTechnique', String(sondes.refus));
@@ -54,6 +61,9 @@ const { chromium } = require('playwright');
   verif('reprendreLaMarque copie la marque sur l\'enveloppe', sondes.copie && sondes.original);
   verif('fermer une fenêtre n\'écrit rien', sondes.mclose);
   verif('changer de compte écrit, par transition.per', sondes.as === 'transition.per', String(sondes.as));
+  verif('ecouter refuse un gestionnaire non marqué', sondes.ecouteurSansMarque === 'ErreurTechnique', String(sondes.ecouteurSansMarque));
+  verif('ecouter branche un gestionnaire marqué affichage ou aiguillage', sondes.appels === 2, String(sondes.appels));
+  verif('aiguillage marque son gestionnaire', sondes.aiguillage);
   verif('aucune erreur dans la page', erreurs.length === 0, erreurs.join(' | '));
   console.log(`marques : ${ok} OK, ${ko} échecs · ${r.total} fonctions : ${r.affichage} affichage, ${r.ecrit} écrit (${r.transitions} par transition, ${r.geste} par geste)`);
   console.log(erreurs.length ? erreurs.join('\n') : 'aucune erreur');

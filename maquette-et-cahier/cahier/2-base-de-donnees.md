@@ -53,6 +53,8 @@ Chaque table suit ces huit règles ; une table qui en manque une n'entre pas dan
 - Sous ses quatre listes, une table écrit une phrase par déclencheur nommé (« - Ce que font ses déclencheurs : », puis « `nom` : ce qu'il refuse ») et, pour un référentiel, ses lignes (« - Lignes : », puis un tableau dont l'en-tête nomme toutes ses colonnes, dans leur ordre). Un déclencheur d'une famille (ajout seul, sans suppression, colonne figée, effacement après expiration ou après conservation, gardes des documents émis, de la vente et du régime de TVA) n'a de phrase que quand une option change sa règle.
 - Colonne « Défaut » : « — » quand il n'y en a pas ; `true` ou `false` pour un booléen, un nombre pour un entier, un texte JSON pour une colonne json ; une chaîne entre apostrophes est cette chaîne, '' la chaîne vide, et tout autre texte est la chaîne telle qu'écrite.
 - Colonne « Nul » : non (NOT NULL) ou oui. Une colonne `xxx_nom` à côté d'un compte `xxx` garde le nom du compte, figé au moment de l'acte.
+- Colonne secrète : son rôle commence par « secret » (mot de passe, jeton, empreinte d'une demande). Elle ne sort jamais de la base, ni vers un écran, ni vers une adresse, un geste, un fichier ou un message : PILIQI la met dans `$hidden` ; `generer_schema.py` la marque `secret: true` dans `schema.js`, et les lectures des écrans de la maquette la retirent. Chaque module marque celles des tables qu'il met en service.
+- Désignation d'une ligne (`isolation-et-lectures.md`) : aucun identifiant interne ne sort de la base, car un `id` qui se suit laisserait compter ce que créent les autres établissements et sociétés. Une ligne qu'un écran, une adresse, un geste, un fichier ou un message désigne a une colonne `uuid`, unique, tirée au hasard (`Str::uuid()` dans PILIQI ; dans la maquette, tirée d'une graine secrète du jeu de données, jamais calculée depuis l'`id`) ; une table dont la clé primaire `id` est un uuid (notifications) se désigne par lui. PILIQI route par l'uuid (`getRouteKeyName`), chaque geste reçoit et rend des uuid, et `id` comme chaque colonne `*_id` sont dans `$hidden`. Une lecture d'écran rend chaque référence vers une autre ligne (clé étrangère, référence polymorphe, ou colonne d'un compte comme `cree_par`) sous le nom de la colonne sans `_id`, avec l'uuid de la ligne visée quand le lecteur la voit et vide sinon, l'omet quand la table visée n'a pas d'uuid, et omet toute autre colonne `*_id` (`cle_id` du journal d'audit). Une valeur json (`anciennes_valeurs`, `avant_la_nomination`, `data`) ne cite une ligne que par son uuid.
 
 ## Index des tables
 
@@ -346,6 +348,7 @@ La société est la racine, de type entreprise ou cabinet ; ses établissements 
 - Contraintes :
   - `societes_types_de_charge_habituels_liste` : `jsonb_typeof(types_de_charge_habituels) = 'array'`
   - `societes_code_activite_et_nomenclature` : `num_nonnulls(code_activite, nomenclature_activite) <> 1 AND (nomenclature_activite IS NULL OR nomenclature_activite IN ('naf_rev2', 'naf_2025'))`
+  - `societes_statut_connu` : `statut IN ('active', 'suspendue', 'resiliee', 'revoquee')`
 - Déclencheurs :
   - `societes_sans_suppression_delete`
   - `societes_sans_suppression_truncate`
@@ -419,6 +422,8 @@ La société est la racine, de type entreprise ou cabinet ; ses établissements 
 | `complement_adresse` | varchar(255) | oui | — |  |
 | `code_postal` | varchar(10) | oui | — |  |
 | `ville` | varchar(100) | oui | — |  |
+| `code_commune` | varchar(5) | oui | — | code officiel géographique de la commune, tel que le répertoire Sirene le donne (2A et 2B pour la Corse) ; il fixe le territoire |
+| `diffusion_partielle` | boolean | non | false | établissement en diffusion partielle au répertoire Sirene, dont l'adresse ne s'y lit pas : son adresse, son complément, son code postal, sa commune et sa ville se tapent à la création et se modifient ensuite |
 | `pays` | varchar(2) | non | FR |  |
 | `territoire` | varchar(30) | oui | — | fixé par le premier contrôle concluant au répertoire Sirene, lu à la commune ; territoires de la TVA : metropole, corse, guadeloupe, martinique, reunion ; hors des territoires de la TVA : guyane, mayotte, saint_martin, saint_barthelemy, saint_pierre_et_miquelon |
 | `code_activite` | varchar(6) | oui | — | code d'activité de l'établissement, tel que le répertoire Sirene le donne ; il propose les activités à la création |
@@ -468,6 +473,8 @@ La société est la racine, de type entreprise ou cabinet ; ses établissements 
   - `etablissements_code_activite_et_nomenclature` : `num_nonnulls(code_activite, nomenclature_activite) <> 1 AND (nomenclature_activite IS NULL OR nomenclature_activite IN ('naf_rev2', 'naf_2025'))`
   - `etablissements_occasion_avec_articles` : `NOT objets_occasion OR revente_articles`
   - `etablissements_numero_enregistrement_a_13_chiffres` : `numero_enregistrement_hebergeur IS NULL OR numero_enregistrement_hebergeur ~ '^[0-9]{13}$'`
+  - `etablissements_statut_connu` : `statut IN ('actif', 'suspendu', 'ferme')`
+  - `etablissements_motif_fermeture_connu` : `motif_fermeture IS NULL OR motif_fermeture IN ('temporaire', 'cessation', 'cession')`
 - Déclencheurs :
   - `etablissements_sans_suppression_delete`
   - `etablissements_sans_suppression_truncate`
@@ -480,6 +487,8 @@ La société est la racine, de type entreprise ou cabinet ; ses établissements 
   - `etablissements_activite_gardee_par_ses_documents` : refuse de décocher une activité dont dépend un document de l'établissement ; il ne lit encore aucune table, chaque module lui ajoutant celles qu'il met en service (« Revente d'articles » au module 5, « Restauration » au module 6, « Hébergement », « Chantiers » et « Location » au module 8, « Objets d'occasion » au module 12).
   - `etablissements_activites_gardees_par_les_autorisations` : refuse de décocher « Revente d'articles » tant qu'une affectation à cet établissement porte une autorisation de la famille articles, ou qu'une affectation à tous les établissements en porte une sans qu'un autre établissement de la société coche « Revente d'articles », et refuse de même de décocher « Objets d'occasion » tant que livre_police.inscrire est ainsi cochée.
 - Le territoire fixe le calendrier, la taxe et les taux de l'établissement, la Corse à part de la métropole pour ses taux ; un déménagement qui change de territoire passe par un nouvel établissement.
+- L'adresse, le complément, le code postal, la commune et la ville sont ceux du répertoire Sirene, montrés en lecture seule à la création comme sur la fiche (décision du 8 décembre 2026) : aucun geste ne les change, hors un établissement en diffusion partielle (diffusion_partielle), dont l'adresse se tape et se modifie, sa commune restant dans son territoire. À la création, la commune et le code postal sont du même territoire, et la commune se garde (code_commune). Un déménagement passe par un changement de SIRET, contrôlé au répertoire.
+- Le code se choisit et se change seulement par le propriétaire ou un administrateur autorisé ayant accès à tous les établissements : l'unicité (societe_id, code) ne se révèle jamais à qui ne les voit pas tous.
 - Les activités se cochent à la création de l'établissement, puis par le propriétaire ou un administrateur autorisé à créer les établissements ; l'action qui décoche une activité retire d'abord, dans la même transaction, les autorisations qui n'y ont plus de sens.
 - proprietaire_vend : la base refuse toute vente et tout encaissement du propriétaire dans un établissement où elle n'est pas cochée au moment de la vente (garde_vente_*, module 6) ; elle se décoche quand la caisse du propriétaire y est fermée, et la transmission de la propriété la décoche partout.
 - Un cabinet d'expertise comptable a ses établissements, comme toute société, et y facture ses honoraires (`honoraires_a_facturer`, module 17) : la garde etablissements_jamais_dans_un_cabinet disparaît (écart 1).
@@ -503,7 +512,7 @@ La société est la racine, de type entreprise ou cabinet ; ses établissements 
 | `name` | varchar(255) | non | — |  |
 | `email` | varchar(255) | oui | — |  |
 | `email_verified_at` | timestamptz | oui | — |  |
-| `password` | varchar(255) | non | — |  |
+| `password` | varchar(255) | non | — | secret : mot de passe haché |
 | `mot_de_passe_est_l_identifiant` | boolean | non | false |  |
 | `code_du_courrier_saisi_le` | timestamptz | oui | — |  |
 | `cree_par` | bigint | oui | — |  |
@@ -514,11 +523,11 @@ La société est la racine, de type entreprise ou cabinet ; ses établissements 
 | `acces_redonne_par` | bigint | oui | — |  |
 | `acces_redonne_mode` | varchar(10) | oui | — |  |
 | `signaler_le_prochain_mot_de_passe` | boolean | non | false |  |
-| `jeton_acces_redonne` | uuid | oui | — |  |
+| `jeton_acces_redonne` | uuid | oui | — | secret : jeton du lien de l'accès redonné |
 | `nouvelle_adresse` | varchar(255) | oui | — |  |
-| `nouvelle_adresse_jeton_hache` | char(64) | oui | — | unique |
+| `nouvelle_adresse_jeton_hache` | char(64) | oui | — | secret : jeton haché du lien de confirmation de la nouvelle adresse ; unique |
 | `nouvelle_adresse_expire_le` | timestamptz | oui | — |  |
-| `remember_token` | varchar(100) | oui | — |  |
+| `remember_token` | varchar(100) | oui | — | secret : jeton de la connexion gardée |
 | `numero_des_sessions` | integer | non | 0 | numéro des sessions du compte : chaque session reçoit celui du compte à sa connexion et ne vaut que tant qu'il est le même ; la suspension, le retrait et chaque accès redonné l'augmentent de un, dans la même écriture que le statut ou l'accès, et ferment ainsi aussitôt toutes les sessions du compte, qui ne reviennent pas à sa réactivation ni à sa réintégration (la personne se reconnecte) |
 | `created_at` | timestamptz | oui | — |  |
 | `updated_at` | timestamptz | oui | — |  |
@@ -534,7 +543,8 @@ La société est la racine, de type entreprise ou cabinet ; ses établissements 
   - (societe_id, cree_par) → users (societe_id, id)
   - (societe_id, acces_redonne_par) → users (societe_id, id)
   - (societe_id, statut_change_par) → users (societe_id, id)
-- Contraintes : aucune
+- Contraintes :
+  - `users_statut_connu` : `statut IN ('actif', 'suspendu', 'retire')`
 - Déclencheurs :
   - `users_expert_comptable_de_sa_declaration`
   - `users_role_coherent_avec_les_droits`
@@ -623,8 +633,8 @@ La société est la racine, de type entreprise ou cabinet ; ses établissements 
 | `societe_id` | bigint | non | — |  |
 | `user_id` | bigint | non | — | unique |
 | `etablissement_id` | bigint | oui | — | établissement d'un compte de membre, qu'il ne quitte jamais : posé la première fois que le compte devient membre, définitif ensuite |
-| `jeton_de_creation` | uuid | oui | — |  |
-| `empreinte_de_creation` | char(64) | oui | — |  |
+| `jeton_de_creation` | uuid | oui | — | secret : jeton de la demande de création |
+| `empreinte_de_creation` | char(64) | oui | — | secret : empreinte de la demande de création |
 | `created_at` | timestamptz | oui | — |  |
 
 - Unicités :
@@ -708,6 +718,7 @@ La société est la racine, de type entreprise ou cabinet ; ses établissements 
 - Déclencheurs : 
   - `periodes_activite_sans_suppression_delete`
   - `periodes_activite_sans_suppression_truncate`
+- ouverte_par et fermee_par restent des clés simples vers users : la table, d'un établissement, ne porte pas societe_id, que RG-BD-03 n'exige que d'une ligne qui vise une fiche de la société ; chaque geste n'y écrit que le compte de la session, et « Comptes cités » vérifie chaque nuit qu'il est de la société de l'établissement, jamais un expert-comptable, et qu'un compte de membre l'est de cet établissement.
 
 ### `affectations`
 
@@ -719,16 +730,18 @@ La société est la racine, de type entreprise ou cabinet ; ses établissements 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
+| `uuid` | uuid | non | — | unique |
 | `societe_id` | bigint | non | — |  |
 | `user_id` | bigint | non | — |  |
-| `etablissement_id` | bigint | oui | — | vide : tous les établissements, présents et futurs (administrateur seulement) |
+| `etablissement_id` | bigint | oui | — | vide : tous les établissements, présents et futurs (administrateur seulement) ; ne change jamais |
 | `role` | varchar(20) | oui | — | responsable, vendeur ou observateur pour un compte de membre ; vide pour un administrateur ou un membre du cabinet |
 | `nomme_par` | bigint | oui | — | compte qui a nommé le responsable (le propriétaire, ou un administrateur autorisé) |
-| `avant_la_nomination` | json | oui | — |  |
+| `avant_la_nomination` | json | oui | — | rôle, cases et auteur de la nomination (l'uuid de son compte) d'un membre qu'un administrateur nomme responsable, tant que le propriétaire peut l'annuler |
 | `created_at` | timestamptz | oui | — |  |
 | `updated_at` | timestamptz | oui | — |  |
 
 - Unicités :
+  - (uuid)
   - (user_id, etablissement_id)
   - affectations_une_globale : (user_id) où etablissement_id IS NULL
   - affectations_un_etablissement_par_membre : (user_id) où role IS NOT NULL
@@ -740,7 +753,9 @@ La société est la racine, de type entreprise ou cabinet ; ses établissements 
 - Contraintes : aucune
 - Déclencheurs :
   - `affectations_coherentes_avec_le_role`
+  - `affectations_etablissement_jamais_change`
 - Ce que font ses déclencheurs :
+  - `affectations_etablissement_jamais_change` : refuse toute modification de etablissement_id, de vide à un établissement, d'un établissement à un autre ou d'un établissement à vide : un compte de membre ne quitte jamais son établissement, et un changement de portée d'un administrateur supprime puis insère ses affectations (les gardes des cases d'articles ne lisent ainsi que des affectations posées une fois).
   - `affectations_coherentes_avec_le_role` : refuse un rôle autre que vide, responsable, vendeur ou observateur ; une affectation du propriétaire ou d'un expert_comptable ; une affectation sans rôle hors d'un administrateur ou d'un membre_cabinet, ou avec un rôle pour l'un d'eux ; une affectation à tous les établissements hors d'un administrateur ; un administrateur affecté à la fois à tous les établissements et à une sélection ; une affectation de membre hors de l'établissement de son identifiant ; une affectation qui devient celle d'un responsable avec d'autres cases que documents.telecharger, tableau_de_bord.graphiques et charges.ajouter, celle d'un vendeur ou d'un observateur avec tableau_de_bord.graphiques ou charges.ajouter, ou celle d'un observateur avec charges.notes_de_frais.
 - Un membre du cabinet n'est affecté qu'à un établissement de son cabinet, ce que garantit la clé composée (societe_id, etablissement_id).
 - Toute action qui supprime une affectation (un établissement retiré de la sélection d'un administrateur, un changement de rôle) supprime d'abord ses autorisations, puis l'affectation, dans la même transaction (écart 4, RG-BD-07) ; un compte retiré de la société garde son rôle et son établissement.
@@ -1024,6 +1039,7 @@ La vérification par courrier, les écarts avec le répertoire Sirene et le jour
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
+| `uuid` | uuid | non | — | unique |
 | `societe_id` | bigint | non | — |  |
 | `etablissement_id` | bigint | oui | — |  |
 | `categorie` | varchar(30) | non | — |  |
@@ -1032,10 +1048,10 @@ La vérification par courrier, les écarts avec le répertoire Sirene et le jour
 | `auteur_id` | bigint | oui | — |  |
 | `auteur_libelle` | varchar(255) | oui | — |  |
 | `action` | varchar(60) | non | — |  |
-| `cible_type` | varchar(60) | oui | — |  |
+| `cible_type` | varchar(60) | oui | — | nom de NomsPolymorphes |
 | `cible_id` | bigint | oui | — |  |
-| `anciennes_valeurs` | json | oui | — |  |
-| `nouvelles_valeurs` | json | oui | — |  |
+| `anciennes_valeurs` | json | oui | — | ne cite une ligne que par son uuid |
+| `nouvelles_valeurs` | json | oui | — | ne cite une ligne que par son uuid |
 | `justification` | text | oui | — |  |
 | `operateur` | json | oui | — |  |
 | `cle_id` | varchar(40) | non | — |  |
@@ -1044,6 +1060,7 @@ La vérification par courrier, les écarts avec le répertoire Sirene et le jour
 | `created_at` | timestamptz | non | — |  |
 
 - Unicités : 
+  - (uuid)
   - (societe_id, id)
   - journal_audit_sequence_etablissement : (etablissement_id, categorie, sequence) où etablissement_id IS NOT NULL
   - journal_audit_sequence_societe : (societe_id, categorie, sequence) où etablissement_id IS NULL
@@ -1058,7 +1075,7 @@ La vérification par courrier, les écarts avec le répertoire Sirene et le jour
   - `journal_audit_effacement_apres_expiration_update`
 - Ce que font ses déclencheurs :
   - `journal_audit_effacement_apres_expiration_delete` : laisse effacer une entrée dont expire_le est passée et, sans expire_le, une entrée de la catégorie verification dont la société, révoquée ou résiliée (statut revoquee ou resiliee), a passé sa date verification_conservee_jusqu_au ; refuse toute autre suppression.
-- auteur_id peut être un compte du cabinet lié ou de l'expert-comptable déclaré : un export CSV de « Ventes et achats » s'écrit au journal du client (cahier, partie 4).
+- auteur_id peut être un compte du cabinet lié ou de l'expert-comptable déclaré : un export CSV de « Ventes et achats » s'écrit au journal du client (cahier, partie 4). C'est pourquoi sa clé vers users reste simple ; « Comptes cités » vérifie chaque nuit qu'il est de la société ou de son cabinet lié.
 - S111 ajoute des catégories, pas de colonne : écritures comptables, livre de police, consultations des données des salariés et des foyers fiscaux, valeur avant et après d'un paramètre.
 
 ### `tetes_journal_audit`
@@ -3181,11 +3198,11 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
 | `etablissement_id` | bigint | non | — |  |
-| `jeton` | uuid | non | — |  |
+| `jeton` | uuid | non | — | secret : jeton de la demande |
 | `action` | varchar(40) | non | — |  |
 | `user_id` | bigint | non | — |  |
-| `empreinte_demande` | char(64) | non | — |  |
-| `resultat_type` | varchar(40) | oui | — |  |
+| `empreinte_demande` | char(64) | non | — | secret : empreinte de la demande |
+| `resultat_type` | varchar(40) | oui | — | nom de NomsPolymorphes |
 | `resultat_id` | bigint | oui | — |  |
 | `created_at` | timestamptz | non | — |  |
 
@@ -3196,6 +3213,8 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
   - user_id → users (id)
 - Contraintes : aucune
 - Déclencheurs : aucun
+- user_id reste une clé simple vers users : la table, d'un établissement, ne porte pas societe_id (RG-BD-03) ; le serveur n'y écrit que le compte de la session, et « Comptes cités » vérifie chaque nuit qu'il est de la société de l'établissement, jamais un expert-comptable, et qu'un compte de membre l'est de cet établissement.
+- Un jeton déjà traité ne rend son résultat qu'après les mêmes contrôles de portée et d'autorisation qu'une demande neuve (`paiements-et-avoirs.md`) : un compte qui ne voit plus la cible ou n'a plus le droit reçoit exactement la réponse d'une demande neuve.
 
 ### `liens_des_devis`
 
@@ -4710,11 +4729,11 @@ Ni le cabinet ni l'expert-comptable déclaré ne voient les graphiques du client
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
 | `societe_id` | bigint | non | — |  |
-| `jeton` | uuid | non | — |  |
+| `jeton` | uuid | non | — | secret : jeton de la demande |
 | `action` | varchar(40) | non | — |  |
 | `user_id` | bigint | non | — |  |
-| `empreinte_demande` | char(64) | non | — |  |
-| `resultat_type` | varchar(40) | oui | — |  |
+| `empreinte_demande` | char(64) | non | — | secret : empreinte de la demande |
+| `resultat_type` | varchar(40) | oui | — | nom de NomsPolymorphes |
 | `resultat_id` | bigint | oui | — |  |
 | `created_at` | timestamptz | non | — |  |
 
@@ -4725,6 +4744,8 @@ Ni le cabinet ni l'expert-comptable déclaré ne voient les graphiques du client
   - user_id → users (id)
 - Contraintes : aucune
 - Déclencheurs : aucun
+- user_id reste une clé simple vers users pour admettre, au module 14, les jetons des gestes sur les charges au nom d'un compte du cabinet lié (partie 3, « Revue des tables ») ; au module 1, le serveur n'y écrit que le compte de la session, de la société. Le contrôle « Compte cité » de cette table (u.societe_id <> t.societe_id) signalerait ce compte du cabinet : le module 14 tranche entre l'exception du lien, comme pour journal_audit, et une clé composée.
+- Un jeton déjà traité ne rend son résultat qu'après les mêmes contrôles de portée et d'autorisation qu'une demande neuve (`paiements-et-avoirs.md`).
 
 ### `telechargements_documents`
 
@@ -4788,9 +4809,9 @@ Ni le cabinet ni l'expert-comptable déclaré ne voient les graphiques du client
 | --- | --- | --- | --- | --- |
 | `id` | uuid | non | — | clé primaire |
 | `type` | varchar(255) | non | — |  |
-| `notifiable_type` | varchar(255) | non | — | référence polymorphe |
+| `notifiable_type` | varchar(255) | non | — | référence polymorphe : nom de NomsPolymorphes (utilisateur) |
 | `notifiable_id` | bigint | non | — | référence polymorphe |
-| `data` | json | non | — |  |
+| `data` | json | non | — | clé du message et ses paramètres ; ne cite une ligne que par son uuid (societe, etablissement) |
 | `read_at` | timestamptz | oui | — |  |
 | `created_at` | timestamptz | oui | — |  |
 | `updated_at` | timestamptz | oui | — |  |
@@ -10338,7 +10359,37 @@ select n.id from notifications n left join users u on u.id = n.notifiable_id whe
 
 ### Références polymorphes
 
-Une colonne polymorphe enregistre le nom de `NomsPolymorphes` (l'ancien « magasin » y devient « etablissement », l'utilisateur reste « utilisateur ») ; pour chaque nom trouvé dans la colonne, la table de son modèle se lit dans cette liste, et la ligne visée doit être de la même société et, quand la table a un établissement, du même établissement. Un nom sans modèle se signale. Le gabarit vaut pour actions\_traitees.resultat, actions\_traitees\_de\_la\_societe.resultat, enregistrements\_fiscaux.document, envois\_documents.document, mouvements\_stock.source, transmissions\_pdp.transmissible et journal\_audit.cible (cette dernière peut viser une ligne d'un cabinet lié).
+Une colonne polymorphe enregistre le nom de `NomsPolymorphes` (l'ancien « magasin » y devient « etablissement », l'utilisateur reste « utilisateur ») ; la liste fermée ci-dessous est la seule source de PILIQI (`NomsPolymorphes`), de la maquette (`generer_schema.py` l'écrit dans `schema.js`, `nomsPolymorphes`) et de ce contrôle. La démonstration de l'ancien site disparaît avec sa table, et « affectation » s'y ajoute (le résultat du geste qui coche les autorisations d'une affectation).
+
+| Nom polymorphe | Table |
+| --- | --- |
+| affectation | affectations |
+| avoir | avoirs |
+| avoir_fournisseur | avoirs_fournisseur |
+| cabinet | cabinets |
+| charge | charges |
+| cloture_caisse | clotures_caisse |
+| cloture_caisse_personnelle | clotures_caisse_personnelles |
+| compte_expert_comptable | comptes_expert_comptable |
+| credit_de_tva | credits_de_tva |
+| devis | devis |
+| envoi_document | envois_documents |
+| etablissement | etablissements |
+| facture | factures |
+| facture_achat | factures_achat |
+| fournisseur | fournisseurs |
+| inventaire_ouverture | inventaires_ouverture |
+| invitation_cabinet | invitations_cabinet |
+| lien_cabinet | liens_cabinet |
+| ligne_avoir | lignes_avoir |
+| paiement | paiements |
+| produit | produits |
+| recu_paiement | recus_paiement |
+| societe | societes |
+| type_de_charge | types_de_charge_de_la_societe |
+| utilisateur | users |
+
+Pour chaque nom trouvé dans la colonne, la table de son modèle se lit dans cette liste, et la ligne visée doit être de la même société et, quand la table a un établissement, du même établissement. Un nom sans modèle se signale. Le gabarit vaut pour actions\_traitees.resultat, actions\_traitees\_de\_la\_societe.resultat, enregistrements\_fiscaux.document, envois\_documents.document, mouvements\_stock.source, transmissions\_pdp.transmissible et journal\_audit.cible (cette dernière peut viser une ligne d'un cabinet lié).
 
 ```sql
 -- gabarit, table d'un établissement : {table}, {type}, {id}, et {table_du_nom} pour chaque {nom} trouvé
@@ -10349,8 +10400,8 @@ select t.id from {table} t join {table_du_nom} r on r.id = t.{id} where t.{type}
 select t.id from {table} t where t.{type} is not null and t.{type} not in ({noms de NomsPolymorphes});
 -- produits.dernier_mouvement_stock_id
 select t.id from produits t left join mouvements_stock m on m.id = t.dernier_mouvement_stock_id where t.dernier_mouvement_stock_id is not null and m.etablissement_id is distinct from t.etablissement_id;
--- notifications : société de son compte, ou client de son cabinet, et établissement de cette société
-select n.id from notifications n left join users u on u.id = n.notifiable_id and n.notifiable_type = 'utilisateur' where u.id is null or ((n.data::jsonb ->> 'societe_id') is not null and (n.data::jsonb ->> 'societe_id')::bigint <> u.societe_id and not exists (select 1 from liens_cabinet l where l.cabinet_id = u.societe_id and l.societe_id = (n.data::jsonb ->> 'societe_id')::bigint)) or ((n.data::jsonb ->> 'etablissement_id') is not null and not exists (select 1 from etablissements m where m.id = (n.data::jsonb ->> 'etablissement_id')::bigint and m.societe_id = coalesce((n.data::jsonb ->> 'societe_id')::bigint, u.societe_id)));
+-- notifications : société de son compte, ou client de son cabinet, et établissement de cette société, cités par leur uuid, jamais par leur id
+select n.id from notifications n left join users u on u.id = n.notifiable_id and n.notifiable_type = 'utilisateur' left join societes s on s.uuid::text = n.data::jsonb ->> 'societe' left join etablissements m on m.uuid::text = n.data::jsonb ->> 'etablissement' where u.id is null or n.data::jsonb ?| array['societe_id', 'etablissement_id'] or ((n.data::jsonb ->> 'societe') is not null and (s.id is null or (s.id <> u.societe_id and not exists (select 1 from liens_cabinet l where l.cabinet_id = u.societe_id and l.societe_id = s.id)))) or ((n.data::jsonb ->> 'etablissement') is not null and (m.id is null or m.societe_id <> coalesce(s.id, u.societe_id)));
 -- telechargements_documents.etablissements
 select t.id from telechargements_documents t cross join lateral jsonb_array_elements_text(t.etablissements::jsonb) as e(valeur) left join etablissements m on m.id = e.valeur::bigint where m.societe_id is distinct from t.societe_id;
 -- questions_dossier.cible : une ligne du même dossier du cabinet

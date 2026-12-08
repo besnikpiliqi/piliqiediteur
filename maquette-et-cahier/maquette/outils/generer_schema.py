@@ -54,6 +54,10 @@ TITRES_RESERVES = METADONNEES + LISTES + (TITRE_PHRASES, TITRE_LIGNES, 'Colonnes
 ENTETE_COLONNES = '| Colonne | Type | Nul | Défaut | Rôle |'
 SEPARATEUR_COLONNES = '| --- | --- | --- | --- | --- |'
 LIGNE_SANS_COLONNES = 'Colonnes : aucune ; la table disparaît avec sa migration de création, sans reprise.'
+PREFIXE_SECRET = 'secret'
+TITRE_DES_NOMS_POLYMORPHES = '### Références polymorphes'
+ENTETE_DES_NOMS_POLYMORPHES = '| Nom polymorphe | Table |'
+SEPARATEUR_DES_NOMS_POLYMORPHES = '| --- | --- |'
 
 TYPES_SIMPLES = ('bigint', 'integer', 'smallint', 'boolean', 'date', 'timestamptz', 'text', 'json', 'jsonb', 'uuid')
 BORNES_ENTIERS = {
@@ -286,6 +290,10 @@ def _lire_colonne(table, numero, ligne):
         colonne['defaut'] = _lire_valeur(numero, colonne, cellules[3], 'défaut')
     if cellules[4].startswith('clé primaire'):
         table.cle_primaire_des_roles.append(nom)
+    if cellules[4].startswith(PREFIXE_SECRET):
+        if nom == 'id' or nom == 'uuid':
+            raise ErreurDeLecture(numero, f'la colonne « {nom} » désigne la ligne : elle n\'est jamais secrète')
+        colonne['secret'] = True
     table.colonnes[nom] = colonne
 
 
@@ -558,6 +566,35 @@ def _fixer_cle_primaire(table):
         lignes_vues.add(valeur_de_la_cle)
 
 
+def _lire_les_noms_polymorphes(lignes, noms_des_tables):
+    """La liste fermée de NomsPolymorphes (section « Références polymorphes ») : nom → table, dans l'ordre du fichier."""
+    debuts = [rang for rang, ligne in enumerate(lignes) if ligne == TITRE_DES_NOMS_POLYMORPHES]
+    if len(debuts) != 1:
+        raise ErreurDeLecture(1, f'« {TITRE_DES_NOMS_POLYMORPHES} » est écrit une fois, avec la liste des noms polymorphes')
+    rang = debuts[0] + 1
+    while rang < len(lignes) and lignes[rang] != ENTETE_DES_NOMS_POLYMORPHES:
+        if lignes[rang].startswith('#'):
+            raise ErreurDeLecture(rang + 1, f'la section « Références polymorphes » commence par la liste « {ENTETE_DES_NOMS_POLYMORPHES} »')
+        rang += 1
+    if rang + 1 >= len(lignes) or lignes[rang + 1] != SEPARATEUR_DES_NOMS_POLYMORPHES:
+        raise ErreurDeLecture(rang + 1, f'la liste des noms polymorphes a l\'en-tête « {ENTETE_DES_NOMS_POLYMORPHES} » et sa ligne de séparation')
+    noms = {}
+    rang += 2
+    while rang < len(lignes) and lignes[rang] != '':
+        cellules = _cellules(lignes[rang])
+        if cellules is None or len(cellules) != 2 or not re.fullmatch(NOM, cellules[0]) or not re.fullmatch(NOM, cellules[1]):
+            raise ErreurDeLecture(rang + 1, 'une ligne des noms polymorphes a deux cases : le nom, puis sa table')
+        if cellules[0] in noms or cellules[1] in noms.values():
+            raise ErreurDeLecture(rang + 1, f'nom polymorphe ou table écrits deux fois : {cellules[0]}, {cellules[1]}')
+        if cellules[1] not in noms_des_tables:
+            raise ErreurDeLecture(rang + 1, f'la table {cellules[1]} du nom polymorphe {cellules[0]} n\'est pas une table de ce fichier')
+        noms[cellules[0]] = cellules[1]
+        rang += 1
+    if not noms:
+        raise ErreurDeLecture(rang + 1, 'la liste des noms polymorphes est vide')
+    return noms, '\n'.join(lignes[debuts[0]:rang])
+
+
 def lire(texte):
     """Lit `cahier/2` et rend un dictionnaire : tables générées (dans l'ordre du fichier), comptes et empreinte."""
     lignes = texte.split('\n')
@@ -608,10 +645,12 @@ def lire(texte):
             tables.append(table)
     compiler_les_predicats([(numero, texte, table.colonnes) for table in blocs for numero, texte in table.predicats])
     _verifier_structure(tables)
+    noms_polymorphes, texte_des_noms = _lire_les_noms_polymorphes(lignes, {table.nom for table in blocs if not table.supprimee})
     texte_des_tables = '\n'.join(
         '\n'.join(l for _, l in table.lignes_du_texte).rstrip('\n') for table in tables
-    )
+    ) + '\n' + texte_des_noms
     return {
+        'noms_polymorphes': noms_polymorphes,
         'tables': tables,
         'lues': lues,
         'hors_partie_18': hors_partie_18,
@@ -731,6 +770,10 @@ def generer(texte):
         if table.notes:
             sortie.append(_liste_js('notes', table.notes, '      '))
         sortie.append('    },')
+    sortie.append('  },')
+    sortie.append('  nomsPolymorphes: {')
+    for nom, table in cahier['noms_polymorphes'].items():
+        sortie.append(f"    {nom}: '{table}',")
     sortie += [
         '  },',
         '});',

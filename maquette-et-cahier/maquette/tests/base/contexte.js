@@ -1,14 +1,17 @@
 /* Le monde des tests de la base (plan, 1.17) : trois sociétés et un cabinet, leurs établissements, leurs comptes et
    une ligne de chaque table du module 1, écrits une fois par le moteur, déclencheurs compris, puis rejoués par
    appliquer() sur un moteur neuf pour chaque cas. Données fictives aux formats réels : SIREN et SIRET de 9 et
-   14 chiffres qui ne passent pas la clé de Luhn, identifiants de 8 chiffres. Heure fixe, uuid déterministes : aucun test
-   ne dépend du hasard ni de l'heure réelle. Ce fichier n'est pas un test. */
+   14 chiffres qui ne passent pas la clé de Luhn, identifiants de 8 chiffres. Heure fixe ; uuid et tirages déterministes,
+   tirés d'un secret fixe (SECRET_DU_MONDE) dans l'espace « monde », que les moteurs des pages (espace « moteur ») ne
+   recroisent jamais : aucun test ne dépend du hasard ni de l'heure réelle. Ce fichier n'est pas un test. */
 'use strict';
 
 const { chargerLaBase, lignesDuReferentiel, TABLES_DU_MODULE_1 } = require('./charger.js');
 
 const INSTANT_DU_MONDE = '2027-12-03T08:12:00.000Z';
 const HACHAGE_FICTIF = `$2y$12$${'a'.repeat(53)}`;
+/** Le secret fixe des tirages du monde (64 chiffres hexadécimaux), jamais celui d'une page. */
+const SECRET_DU_MONDE = '6d6f6e64652d6465732d74657374732d64652d6c612d626173652d2d2d2d2d01';
 
 /** Une empreinte fictive de 64 caractères hexadécimaux, différente pour chaque n. */
 function empreinte(n) {
@@ -48,14 +51,14 @@ function horlogeDeTest(instant = INSTANT_DU_MONDE) {
   return horloge;
 }
 
-/** Les uuid des lignes, déterministes : le rang de la table dans SCHEMA et l'identité de la ligne. */
-function uuidDesLignes(schema) {
-  const tables = Object.keys(schema.tables);
-  return (table, id) => `00000000-0000-4000-8000-${tables.indexOf(table).toString(16).padStart(3, '0')}${(id === null ? 0 : id).toString(16).padStart(9, '0')}`;
+/** Les tirages du monde (options.tirage du moteur) : le secret fixe du monde, espace « monde ». */
+function tirageDuMonde(base) {
+  return (n) => base.Empreinte.tirage(SECRET_DU_MONDE, 'monde', n);
 }
 
-function creerMoteur(base, horloge) {
-  return base.Moteur.creer(base.SCHEMA, [...TABLES_DU_MODULE_1], { maintenant: horloge.maintenant, uuid: uuidDesLignes(base.SCHEMA) });
+/** Un moteur du monde, sur les tables données (celles du module 1 par défaut) et le schéma donné (SCHEMA par défaut). */
+function creerMoteur(base, horloge, tables = TABLES_DU_MODULE_1, schema = base.SCHEMA) {
+  return base.Moteur.creer(schema, [...tables], { maintenant: horloge.maintenant, tirage: tirageDuMonde(base) });
 }
 
 /* ---------- Lignes valides ---------- */
@@ -187,7 +190,7 @@ function ecrireLeMonde(moteur) {
       societe_id: ids.A, jeton: uuidFictif(2), action: 'equipe.inviter', user_id: ids.pA, empreinte_demande: empreinte(11), created_at: maintenant,
     }).id;
     ids.notificationPA = tx.inserer('notifications', {
-      id: uuidFictif(3), type: 'App\\Notifications\\Bienvenue', notifiable_type: 'users', notifiable_id: ids.pA, data: { titre: 'Bienvenue' },
+      id: uuidFictif(3), type: 'App\\Notifications\\Bienvenue', notifiable_type: 'utilisateur', notifiable_id: ids.pA, data: { titre: 'Bienvenue' },
     }).id;
   });
   return Object.freeze(ids);
@@ -245,7 +248,7 @@ function photo(moteur) {
 }
 
 module.exports = {
-  INSTANT_DU_MONDE, SIRENS, SIRETS, HACHAGE_FICTIF, TABLES_DU_MODULE_1,
-  monde, photo, horlogeDeTest, uuidDesLignes, creerMoteur, ecrireLeMonde, leModele, passeLuhn, empreinte, uuidFictif,
+  INSTANT_DU_MONDE, SIRENS, SIRETS, HACHAGE_FICTIF, TABLES_DU_MODULE_1, SECRET_DU_MONDE,
+  monde, photo, horlogeDeTest, tirageDuMonde, creerMoteur, ecrireLeMonde, leModele, passeLuhn, empreinte, uuidFictif,
   societe, etablissement, compte, proprietaire,
 };

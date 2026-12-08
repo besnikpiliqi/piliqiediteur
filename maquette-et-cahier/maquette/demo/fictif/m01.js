@@ -13,11 +13,14 @@
      traces ; quelques notifications.
 
    Rien n'est tiré au hasard et rien ne lit l'heure réelle : les dates se calculent depuis le jour d'ancrage, les uuid
-   viennent de Empreinte.uuid, les identifiants de connexion neufs de Empreinte.sha256 de la graine du compte. Chaque
+   viennent de outils.uuid() (tirés du secret du jeu de données, jamais de l'id), les identifiants de connexion neufs
+   de Empreinte.sha256 de la graine du compte. Une ligne en cite une autre, hors de ses clés, par son uuid
+   (avant_la_nomination, valeurs du journal) ; le journal et les notifications nomment leurs cibles par leur nom
+   polymorphe (cahier/2, « Références polymorphes »). Chaque
    SIREN et chaque SIRET passe sa clé par Numeros.* à l'entrée de sa ligne ; tous sont dans numeros-fictifs.json.
    Les lignes se chargent en bloc, sans déclencheurs, à l'ouverture de la page ; tests/base/donnees-fictives.test.js
    les charge par le moteur complet, déclencheurs compris. */
-FICTIF.ajouter('m01', (jourAncre, graine, deja) => {
+FICTIF.ajouter('m01', (jourAncre, graine, deja, outils) => {
   'use strict';
 
   const CLE_DU_JOURNAL = 'piliqi-demonstration';
@@ -33,6 +36,9 @@ FICTIF.ajouter('m01', (jourAncre, graine, deja) => {
   const CASES_DE_SOCIETE_DE_L_ADMINISTRATEUR_TOUS = Object.freeze([
     'societe.etablissements.gerer', 'societe.responsables.nommer', 'societe.parametres.gerer', 'societe.acces.redonner',
   ]);
+
+  /** Le nom polymorphe de chaque table que le journal et les notifications citent (SCHEMA.nomsPolymorphes). */
+  const NOMS_POLYMORPHES = Object.freeze(Object.fromEntries(Object.entries(SCHEMA.nomsPolymorphes).map(([nom, table]) => [table, nom])));
 
   const instant = (jours, heure) => FICTIF.instantAvant(jourAncre, jours, heure);
   const jour = (jours) => FICTIF.jourAvant(jourAncre, jours);
@@ -187,6 +193,7 @@ FICTIF.ajouter('m01', (jourAncre, graine, deja) => {
     societeId[societe.cle] = id;
     lignes.societes.push({
       id,
+      uuid: outils.uuid(),
       siren: societe.siren,
       type_activite: societe.type === 'cabinet' ? 'cabinet' : 'entreprise',
       code_activite: societe.code,
@@ -220,6 +227,7 @@ FICTIF.ajouter('m01', (jourAncre, graine, deja) => {
     const ferme = etablissement.ferme !== undefined;
     lignes.etablissements.push({
       id,
+      uuid: outils.uuid(),
       societe_id: societeId[etablissement.soc],
       nom: etablissement.nom,
       code: etablissement.code,
@@ -268,12 +276,14 @@ FICTIF.ajouter('m01', (jourAncre, graine, deja) => {
   }
 
   const compteId = {};
+  const compteUuid = {};
   const compteDe = {};
   const affectationId = {};
   COMPTES.forEach((compte) => {
     const societe = SOCIETES.find((candidate) => candidate.cle === compte.soc);
     const id = prochain('users');
     compteId[compte.cle] = id;
+    compteUuid[compte.cle] = outils.uuid();
     compteDe[compte.cle] = compte;
     const identifiant = compte.ident === null ? tirerIdentifiant(compte) : compte.ident;
     const creation = instant(societe.age - 1);
@@ -282,6 +292,7 @@ FICTIF.ajouter('m01', (jourAncre, graine, deja) => {
     const proprietaire = COMPTES.find((candidate) => candidate.soc === compte.soc && candidate.role === 'proprietaire');
     lignes.users.push({
       id,
+      uuid: compteUuid[compte.cle],
       societe_id: societeId[compte.soc],
       role_societe: compte.role,
       statut,
@@ -336,6 +347,7 @@ FICTIF.ajouter('m01', (jourAncre, graine, deja) => {
     const creation = instant(societe.age - 1);
     lignes.affectations.push({
       id,
+      uuid: outils.uuid(),
       societe_id: societeId[compte.soc],
       user_id: compteId[compte.cle],
       etablissement_id: valeurs.etablissement_id,
@@ -374,7 +386,7 @@ FICTIF.ajouter('m01', (jourAncre, graine, deja) => {
       const nommePar = compte.nommePar === undefined ? (compte.roleEtab === 'responsable' ? compteId[compte.par] : compteId[compte.par]) : compteId[compte.nommePar];
       const avant = compte.avantRole === undefined ? undefined : {
         role: compte.avantRole,
-        nomme_par: compteId[compte.par],
+        nomme_par: compteUuid[compte.par],
         autorisations: permises.filter((ligne) => ligne.modele_vendeur).map((ligne) => ligne.cle).sort(),
       };
       ajouterLAffectation(compte, { etablissement_id: etablissement.id, role: compte.roleEtab, nomme_par: nommePar, avant_la_nomination: avant }, cases);
@@ -464,6 +476,7 @@ FICTIF.ajouter('m01', (jourAncre, graine, deja) => {
     const tete = chaines.get(cle) || { sequence: 0, empreinte: null, premier: instant(jours, heure), dernier: null };
     const creation = instant(jours, heure);
     const contenu = {
+      uuid: outils.uuid(),
       societe_id: idDeLaSociete,
       etablissement_id: idDeLEtablissement,
       categorie,
@@ -472,7 +485,7 @@ FICTIF.ajouter('m01', (jourAncre, graine, deja) => {
       auteur_id: compteId[auteur.cle],
       auteur_libelle: auteur.nom,
       action,
-      cible_type: cibleType,
+      cible_type: cibleType === null ? null : NOMS_POLYMORPHES[cibleType],
       cible_id: cibleId,
       anciennes_valeurs: anciennes === null ? null : JSON.parse(Empreinte.json(anciennes)),
       nouvelles_valeurs: nouvelles === null ? null : JSON.parse(Empreinte.json(nouvelles)),
@@ -551,12 +564,12 @@ FICTIF.ajouter('m01', (jourAncre, graine, deja) => {
     { destinataire: 'shaddad', evenement: 'premiere_connexion', nom: 'T. Girard', jours: 0, heure: '08:05:00', lue: false },
     { destinataire: 'shaddad', evenement: 'premiere_connexion', nom: 'H. Perrin', jours: 5, heure: '08:30:00', lue: true },
     { destinataire: 'cferrand', evenement: 'premiere_connexion', nom: 'M. Joseph', jours: 0, heure: '07:31:00', lue: false },
-  ].forEach((notification, rang) => {
+  ].forEach((notification) => {
     const creation = instant(notification.jours, notification.heure);
     lignes.notifications.push({
-      id: Empreinte.uuid(`notifications:${notification.evenement}:${notification.destinataire}:${notification.nom}:${rang}`),
+      id: outils.uuid(),
       type: `notification.${notification.evenement}`,
-      notifiable_type: 'users',
+      notifiable_type: NOMS_POLYMORPHES.users,
       notifiable_id: compteId[notification.destinataire],
       data: { cle_message: `notification.${notification.evenement}`, parametres: { nom: notification.nom } },
       read_at: notification.lue ? instant(notification.jours, '09:00:00') : null,

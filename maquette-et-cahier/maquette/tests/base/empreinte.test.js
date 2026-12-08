@@ -1,6 +1,6 @@
 /* Les empreintes et les clés des numéros de la page (plan, 1.2 et 1.15 ; étape 1c) : SHA-256 et HMAC-SHA256 de
    empreinte.js comparés à node:crypto (vecteurs publiés, et textes aux limites des blocs de 64 octets), JSON canonique,
-   uuid déterministes, mots de passe de la démonstration ; SIREN, SIRET (La Poste comprise), IBAN et numéro de TVA de
+   tirages et uuid tirés d'un secret, mots de passe de la démonstration ; SIREN, SIRET (La Poste comprise), IBAN et numéro de TVA de
    numeros.js, comparés à une clé de Luhn écrite à part et à des numéros publiés. */
 'use strict';
 
@@ -55,17 +55,26 @@ test('JSON canonique : clés triées à toute profondeur, valeurs indéfinies om
   });
 });
 
-test('uuid : déterministe, version 5, variante RFC 4122, distinct par graine', () => {
+test('tirage et uuidDuTirage : HMAC du secret, déterministes pour un secret, distincts par numéro, par espace et par secret, uuid version 4', () => {
+  const secret = 'ab'.repeat(32);
+  const autre = 'cd'.repeat(32);
   const vus = new Set();
-  for (let rang = 0; rang < 200; rang += 1) {
-    const valeur = Empreinte.uuid(`graine:${rang}`);
-    assert.match(valeur, /^[0-9a-f]{8}-[0-9a-f]{4}-5[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/u);
-    assert.equal(Empreinte.uuid(`graine:${rang}`), valeur);
+  for (let n = 1; n <= 200; n += 1) {
+    const tire = Empreinte.tirage(secret, 'moteur', n);
+    assert.equal(tire, crypto.createHmac('sha256', Buffer.from(secret, 'utf8')).update(`moteur:${n}`, 'utf8').digest('hex'));
+    assert.equal(Empreinte.tirage(secret, 'moteur', n), tire);
+    const valeur = Empreinte.uuidDuTirage(tire);
+    assert.match(valeur, /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/u);
     vus.add(valeur);
+    assert.notEqual(Empreinte.tirage(secret, 'fictif', n), tire, 'un autre espace');
+    assert.notEqual(Empreinte.tirage(autre, 'moteur', n), tire, 'un autre secret');
   }
   assert.equal(vus.size, 200);
-  assert.equal(Empreinte.uuid('a'), chargerLaPage().Empreinte.uuid('a'), 'la même graine dans une autre page');
-  ['', null, 3].forEach((graine) => assert.throws(() => Empreinte.uuid(graine), (erreur) => erreur.detail.motif === 'empreinte'));
+  assert.equal(Empreinte.tirage(secret, 'moteur', 1), chargerLaPage().Empreinte.tirage(secret, 'moteur', 1), 'le même secret dans une autre page');
+  [['abc', 'moteur', 1], [secret.toUpperCase(), 'moteur', 1], [null, 'moteur', 1], [secret, '', 1], [secret, 'moteur', 0], [secret, 'moteur', 1.5], [secret, 'moteur', '1']]
+    .forEach(([s, espace, n]) => assert.throws(() => Empreinte.tirage(s, espace, n), (erreur) => erreur.detail.motif === 'empreinte'));
+  ['abc', null, 'g'.repeat(64)].forEach((hex) => assert.throws(() => Empreinte.uuidDuTirage(hex), (erreur) => erreur.detail.motif === 'empreinte'));
+  assert.equal(Empreinte.uuid, undefined, 'aucun uuid ne se tire d\'un texte public');
 });
 
 test('mots de passe de la démonstration : demo$sha256$, vérifiés au caractère près', () => {
@@ -91,13 +100,21 @@ test('SIREN et SIRET : la clé de Luhn, comparée à une clé écrite à part su
   ['1000000010003', '100000001000300', '1000000010003a', 10000000100030, null].forEach((valeur) => assert.equal(Numeros.siretValide(valeur), false, String(valeur)));
 });
 
-test('SIRET de La Poste : la somme des chiffres, multiple de 5, à la place de la clé de Luhn', () => {
+test('SIRET de La Poste : la somme des chiffres, multiple de 5, à la place de la clé de Luhn, hors celui du siège', () => {
   assert.equal(passeLuhn('35600000000001'), false);
   assert.equal(Numeros.siretValide('35600000000001'), true, 'somme 15');
-  assert.equal(passeLuhn('35600000000048'), true);
-  assert.equal(Numeros.siretValide('35600000000048'), false, 'somme 26');
   assert.equal(Numeros.siretValide('35600000000005'), false, 'somme 19');
   assert.equal(Numeros.siretValide('35600000000006'), true, 'somme 20');
+  assert.equal(Numeros.siretValide('35600000000010'), true, 'somme 15, sans la clé de Luhn');
+  assert.equal(passeLuhn('35600000000010'), false);
+  assert.equal(Numeros.siretValide('35600000000047'), true, 'somme 25, voisin du siège : la règle de La Poste');
+});
+
+test('SIRET du siège de La Poste : la clé de Luhn, comme tout autre SIRET', () => {
+  assert.equal(passeLuhn('35600000000048'), true);
+  assert.equal(Numeros.siretValide('35600000000048'), true, 'le siège passe la clé de Luhn (sa somme, 26, n\'y fait rien)');
+  assert.equal(passeLuhn('35600000000049'), false);
+  assert.equal(Numeros.siretValide('35600000000049'), false, 'une erreur d\'un chiffre sur le siège (somme 27, ni la clé de Luhn)');
 });
 
 test('IBAN : les exemples publiés, et une erreur d\'un chiffre', () => {

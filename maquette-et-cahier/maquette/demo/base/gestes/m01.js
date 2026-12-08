@@ -9,7 +9,13 @@
 
    Deux gestes portent un jeton de la société (actions_traitees_de_la_societe) : compte.creer et administrateur.creer,
    parce qu'« une demande de création répétée après une réponse perdue ne crée jamais un second compte » ; leur jeton
-   et l'empreinte de la demande s'écrivent aussi dans identifiants (jeton_de_creation, empreinte_de_creation). */
+   et l'empreinte de la demande s'écrivent aussi dans identifiants (jeton_de_creation, empreinte_de_creation). Leur
+   cible (portée et autorisation) se contrôle par `cible`, que le serveur appelle avant l'action comme avant le rejeu :
+   un jeton rejoué par un compte qui ne voit plus la cible ou n'a plus le droit reçoit la réponse d'une demande neuve.
+
+   Aucun id ne sort ni n'entre (isolation-et-lectures.md) : chaque geste reçoit les uuid des lignes qu'il vise (compte,
+   etablissement, etablissements, notification) et rend { type, id } que le serveur rend sous l'uuid de la ligne ; le
+   journal d'audit ne cite une ligne que par son uuid. */
 (() => {
   'use strict';
 
@@ -49,18 +55,18 @@
 
   /* ---------- Comptes ---------- */
 
-  /** Le compte visé par user_id, dans la portée de la session ; sinon introuvable. */
+  /** Le compte visé par son uuid (donnees.compte), dans la portée de la session ; sinon introuvable. */
   function compteVise(outils, donnees) {
-    const compte = outils.lire.un('users', O.entier(donnees.user_id));
+    const compte = outils.lire.parUuid('users', O.uuid(donnees.compte));
     if (compte === null) {
       throw new Introuvable();
     }
     return compte;
   }
 
-  /** L'établissement visé, dans la portée de la session ; sinon introuvable. */
+  /** L'établissement visé par son uuid, dans la portée de la session ; sinon introuvable. */
   function etablissementVise(outils, valeur) {
-    const etablissement = outils.lire.un('etablissements', O.entier(valeur));
+    const etablissement = outils.lire.parUuid('etablissements', O.uuid(valeur));
     if (etablissement === null) {
       throw new Introuvable();
     }
@@ -86,6 +92,43 @@
    */
   function sessionsFermees(compte) {
     return { numero_des_sessions: compte.numero_des_sessions + 1, remember_token: null };
+  }
+
+  /**
+   * Le compte créé par une demande déjà traitée, lu dans la portée de la session : hors de sa vue, il est introuvable,
+   * exactement comme une donnée absente, et le rejeu ne rend rien de lui.
+   */
+  function compteDuRejeu(outils, trace) {
+    const compte = outils.lire.un('users', trace.resultat_id);
+    if (compte === null) {
+      throw new Introuvable();
+    }
+    return compte;
+  }
+
+  /**
+   * L'identifiant et le rôle d'aujourd'hui du compte créé par une demande déjà traitée, lus eux aussi dans la portée de
+   * la session : quand la session ne lit plus l'identifiant (un vendeur que le propriétaire a nommé responsable depuis,
+   * pour le responsable qui l'avait créé) ou son affectation, le compte est introuvable au rejeu, comme une donnée
+   * absente ; l'identifiant, qui est aussi le premier mot de passe, ne sort jamais par le rejeu hors de la vue.
+   */
+  function identifiantDuRejeu(outils, compte) {
+    const ligne = outils.lire.ici('identifiants', { user_id: compte.id })[0];
+    if (ligne === undefined) {
+      throw new Introuvable();
+    }
+    return ligne;
+  }
+
+  function roleDuRejeu(outils, compte) {
+    if (compte.role_societe !== 'membre') {
+      return compte.role_societe;
+    }
+    const affectation = outils.lire.ici('affectations', { user_id: compte.id }).find((ligne) => C.ROLES_D_ETABLISSEMENT.includes(ligne.role));
+    if (affectation === undefined) {
+      throw new Introuvable();
+    }
+    return affectation.role;
   }
 
   function identifiantDu(tx, compte) {
@@ -198,8 +241,7 @@
        ou qui n'est pas actif reçoit la même réponse. Dernière connexion, journal d'audit, première connexion
        signalée au propriétaire, double authentification marquée faite pour la démonstration. */
     action(tx, donnees) {
-      const id = donnees.user_id;
-      const compte = Number.isSafeInteger(id) && id > 0 ? tx.un('users', id) : null;
+      const compte = O.ligneParUuid(tx, 'users', donnees.compte);
       if (compte === null || compte.statut !== 'actif') {
         throw O.refus('refus.connexion.impossible');
       }
@@ -227,7 +269,7 @@
       O.auditer(tx, { societeId: compte.societe_id, categorie: 'acces', action: 'connexion_depuis_le_bandeau', auteur: compte, cibleType: 'users', cibleId: compte.id });
       if (premiere) {
         O.auditer(tx, { societeId: compte.societe_id, categorie: 'acces', action: 'premiere_connexion', auteur: compte, cibleType: 'users', cibleId: compte.id });
-        O.prevenir(tx, acteur(compte), 'premiere_connexion', { cibleId: compte.id, parametres: { nom: compte.name } });
+        O.prevenir(tx, acteur(compte), 'premiere_connexion', { parametres: { nom: compte.name } });
       }
       return {
         type: 'users',
@@ -255,11 +297,11 @@
         espace, etablissementId, deuxFacteursLe: session.deux_facteurs_le, connecteLe: session.connecte_le,
       });
       if (donnees.espace === 'etablissement') {
-        const etablissementId = O.entier(donnees.etablissement_id);
-        if (!C.etablissementsOuvrables(tx, compte).includes(etablissementId)) {
+        const etablissement = O.ligneParUuid(tx, 'etablissements', donnees.etablissement);
+        if (etablissement === null || !C.etablissementsOuvrables(tx, compte).includes(etablissement.id)) {
           throw new Introuvable();
         }
-        return { type: 'etablissements', id: etablissementId, session: nouvelle('etablissement', etablissementId) };
+        return { type: 'etablissements', id: etablissement.id, session: nouvelle('etablissement', etablissement.id) };
       }
       if (donnees.espace !== 'societe' && donnees.espace !== 'cabinet') {
         throw new ErreurTechnique('espace.ouvrir : espace inconnu', { motif: 'saisie' });
@@ -291,13 +333,13 @@
     /* Un vendeur ou un observateur : par le propriétaire ou un responsable de l'établissement ; un responsable : par le
        propriétaire ou un administrateur autorisé à nommer les responsables, dans un établissement de sa portée.
        Premier mot de passe : l'identifiant, remis en main propre. Cases : celles saisies, sinon le modèle du rôle. */
-    action(tx, donnees, session, outils) {
+    cible(tx, donnees, session, outils) {
       const auteur = outils.moi;
       const role = donnees.role;
       if (!C.ROLES_D_ETABLISSEMENT.includes(role)) {
         throw new ErreurTechnique('compte.creer : rôle inconnu', { motif: 'saisie' });
       }
-      const etablissement = etablissementVise(outils, donnees.etablissement_id);
+      const etablissement = etablissementVise(outils, donnees.etablissement);
       if (role === 'responsable') {
         if (auteur.role_societe !== 'proprietaire' && !D.peut(tx, auteur, 'societe.responsables.nommer', etablissement.id)) {
           throw new RefusAutorisation({ autorisation: 'societe.responsables.nommer' });
@@ -305,6 +347,11 @@
       } else {
         exigerProprietaireOuResponsable(tx, auteur, etablissement.id);
       }
+      return { role, etablissement };
+    },
+    action(tx, donnees, session, outils) {
+      const auteur = outils.moi;
+      const { role, etablissement } = outils.cible;
       verifierLaSocieteEntreprise(tx.un('societes', auteur.societe_id), 'refus.comptes.pas_de_membre_dans_un_cabinet');
       verifierEtablissementOuvert(etablissement, 'refus.comptes.etablissement_ferme');
       const nom = O.texteObligatoire(donnees.nom, 255, 'refus.comptes.nom_obligatoire');
@@ -317,7 +364,7 @@
         }
       }
       const maintenant = tx.maintenant();
-      const valeur = O.tirerIdentifiant(tx, `${outils.empreinte}:${outils.jeton}`);
+      const valeur = O.tirerIdentifiant(tx);
       const compte = tx.inserer('users', {
         societe_id: auteur.societe_id,
         role_societe: 'membre',
@@ -342,16 +389,22 @@
       });
       if (auteur.role_societe === 'administrateur') {
         O.prevenir(tx, acteur(auteur), 'compte_cree_par_un_administrateur', {
-          etablissementId: etablissement.id, cibleId: compte.id, parametres: { nom, auteur: auteur.name, etablissement: etablissement.nom },
+          etablissementId: etablissement.id, parametres: { nom, auteur: auteur.name, etablissement: etablissement.nom },
         });
       }
-      return { type: 'users', id: compte.id, identifiant: valeur, role, nom, etablissement_id: etablissement.id };
+      return { type: 'users', id: compte.id, identifiant: valeur, role, nom, etablissement: etablissement.uuid };
     },
-    rejouer(tx, trace) {
-      const compte = tx.un('users', trace.resultat_id);
-      const identifiant = identifiantDu(tx, compte);
-      const etat = etatDu(tx, compte);
-      return { type: 'users', id: compte.id, identifiant: identifiant.identifiant, role: etat.role, nom: compte.name, etablissement_id: identifiant.etablissement_id };
+    /* Une fois la cible contrôlée comme pour une demande neuve : l'état enregistré du compte créé, tout entier lu dans
+       la portée de la session (hors de sa vue, il est introuvable, comme une donnée absente) : son identifiant (qui ne
+       change jamais), son rôle et son nom d'aujourd'hui, l'établissement de son identifiant. */
+    rejouer(tx, trace, donnees, session, outils) {
+      const compte = compteDuRejeu(outils, trace);
+      const identifiant = identifiantDuRejeu(outils, compte);
+      const etablissement = outils.lire.un('etablissements', identifiant.etablissement_id);
+      if (etablissement === null) {
+        throw new Introuvable();
+      }
+      return { type: 'users', id: compte.id, identifiant: identifiant.identifiant, role: roleDuRejeu(outils, compte), nom: compte.name, etablissement: etablissement.uuid };
     },
     confirmation: (resultat) => ({ cle_message: `confirmation.compte.creer.${resultat.role}`, parametres: { nom: resultat.nom, identifiant: resultat.identifiant } }),
   });
@@ -421,17 +474,17 @@
         tx.modifier('users', cible.id, { role_societe: 'administrateur', updated_at: maintenant });
         poserLaPortee(tx, auteur, cible, portee, undefined);
         poserLesCasesDeSociete(tx, cible, portee, undefined);
-        O.auditer(tx, { ...chaine(null), action: 'role_de_societe_change', anciennes: { role: avant.role, etablissement_id: etablissementId }, nouvelles: { role: 'administrateur', portee: decrireLaPortee(portee) } });
+        O.auditer(tx, { ...chaine(null), action: 'role_de_societe_change', anciennes: { role: avant.role, etablissement: tx.un('etablissements', etablissementId).uuid }, nouvelles: { role: 'administrateur', portee: decrireLaPortee(tx, portee) } });
         return { type: 'users', id: cible.id, role: 'administrateur' };
       }
 
       const identifiant = identifiantDu(tx, cible);
       let etablissementId = identifiant.etablissement_id;
       if (etablissementId === null) {
-        const choisi = etablissementVise(outils, donnees.etablissement_id);
+        const choisi = etablissementVise(outils, donnees.etablissement);
         verifierEtablissementOuvert(choisi, 'refus.comptes.etablissement_ferme');
         etablissementId = choisi.id;
-      } else if (donnees.etablissement_id !== undefined && donnees.etablissement_id !== etablissementId) {
+      } else if (donnees.etablissement !== undefined && donnees.etablissement !== tx.un('etablissements', etablissementId).uuid) {
         throw O.refus('refus.comptes.etablissement_de_l_identifiant');
       }
       const etablissement = tx.un('etablissements', etablissementId);
@@ -451,7 +504,7 @@
         societe_id: cible.societe_id, user_id: cible.id, etablissement_id: etablissementId, role: nouveau, nomme_par: auteur.id, created_at: maintenant, updated_at: maintenant,
       });
       cocherLesCases(tx, affectation.id, D.modele(tx, nouveau, etablissement));
-      O.auditer(tx, { ...chaine(null), action: 'role_de_societe_change', anciennes: { role: 'administrateur' }, nouvelles: { role: nouveau, etablissement_id: etablissementId } });
+      O.auditer(tx, { ...chaine(null), action: 'role_de_societe_change', anciennes: { role: 'administrateur' }, nouvelles: { role: nouveau, etablissement: etablissement.uuid } });
       return { type: 'users', id: cible.id, role: nouveau };
     },
     confirmation: () => ({ cle_message: 'confirmation.compte.modifier', parametres: {} }),
@@ -608,7 +661,7 @@
       });
       if (auteur.role_societe !== 'proprietaire') {
         O.prevenir(tx, acteur(auteur), 'acces_redonne', {
-          etablissementId: etat.etablissementId, cibleId: cible.id, parametres: { nom: cible.name, auteur: auteur.name },
+          etablissementId: etat.etablissementId, parametres: { nom: cible.name, auteur: auteur.name },
         });
       }
       return { type: 'users', id: cible.id, mode, identifiant: identifiant.identifiant, nom: cible.name };
@@ -652,7 +705,7 @@
       tx.modifier('affectations', etat.affectation.id, {
         role: 'responsable',
         nomme_par: auteur.id,
-        avant_la_nomination: parUnAdministrateur ? { role: etat.role, nomme_par: etat.affectation.nomme_par, autorisations: avant } : null,
+        avant_la_nomination: parUnAdministrateur ? { role: etat.role, nomme_par: O.uuidDe(tx, 'users', etat.affectation.nomme_par), autorisations: avant } : null,
         updated_at: tx.maintenant(),
       });
       O.auditer(tx, {
@@ -661,7 +714,7 @@
       });
       if (parUnAdministrateur) {
         O.prevenir(tx, acteur(auteur), 'nomination_par_un_administrateur', {
-          etablissementId: etat.etablissementId, cibleId: cible.id, parametres: { nom: cible.name, auteur: auteur.name, etablissement: etablissement.nom },
+          etablissementId: etat.etablissementId, parametres: { nom: cible.name, auteur: auteur.name, etablissement: etablissement.nom },
         });
       }
       return { type: 'users', id: cible.id, role: 'responsable' };
@@ -694,7 +747,8 @@
       }
       const avant = etat.affectation.avant_la_nomination;
       supprimerLesCases(tx, etat.affectation.id);
-      tx.modifier('affectations', etat.affectation.id, { role: avant.role, nomme_par: avant.nomme_par, avant_la_nomination: null, updated_at: tx.maintenant() });
+      const nommeAvant = avant.nomme_par === null ? null : O.ligneParUuid(tx, 'users', avant.nomme_par);
+      tx.modifier('affectations', etat.affectation.id, { role: avant.role, nomme_par: nommeAvant === null ? null : nommeAvant.id, avant_la_nomination: null, updated_at: tx.maintenant() });
       const etablissement = tx.un('etablissements', etat.etablissementId);
       cocherLesCases(tx, etat.affectation.id, avant.autorisations.filter((cle) => D.casesValables(tx, etablissement).includes(cle)));
       O.auditer(tx, {
@@ -749,11 +803,11 @@
       let affectation;
       if (cible.role_societe === 'membre') {
         affectation = etat.affectation;
-        if (donnees.etablissement_id !== undefined && donnees.etablissement_id !== etat.etablissementId) {
+        if (donnees.etablissement !== undefined && donnees.etablissement !== tx.un('etablissements', etat.etablissementId).uuid) {
           throw new Introuvable();
         }
       } else {
-        const etablissementId = donnees.etablissement_id === undefined || donnees.etablissement_id === null ? null : O.entier(donnees.etablissement_id);
+        const etablissementId = donnees.etablissement === undefined || donnees.etablissement === null ? null : etablissementVise(outils, donnees.etablissement).id;
         affectation = C.affectationsDe(tx, cible).find((ligne) => ligne.etablissement_id === etablissementId) || null;
         if (affectation === null) {
           throw new Introuvable();
@@ -831,15 +885,16 @@
     if (!Array.isArray(donnees.etablissements)) {
       throw new ErreurTechnique('portée : etablissements est une liste', { motif: 'saisie' });
     }
-    const ids = [...new Set(donnees.etablissements.map((id) => etablissementVise(outils, id).id))].sort((a, b) => a - b);
+    const ids = [...new Set(donnees.etablissements.map((uuid) => etablissementVise(outils, uuid).id))].sort((a, b) => a - b);
     if (ids.length === 0) {
       throw O.refus('refus.administrateurs.portee_vide');
     }
     return { tous: false, etablissements: ids };
   }
 
-  function decrireLaPortee(portee) {
-    return portee.tous ? 'tous' : portee.etablissements;
+  /** La portée telle que le journal d'audit l'écrit : « tous », ou les uuid des établissements, jamais leurs id. */
+  function decrireLaPortee(tx, portee) {
+    return portee.tous ? 'tous' : portee.etablissements.map((etablissementId) => tx.un('etablissements', etablissementId).uuid).sort();
   }
 
   /** Les établissements de la société qui cochent une activité, comme un établissement qui les réunit toutes. */
@@ -909,16 +964,19 @@
     /* Seul le propriétaire crée un administrateur, avec l'accès à tous les établissements, présents et futurs, ou à
        une sélection, et ses cases ; premier mot de passe : l'identifiant, que l'administrateur change à sa première
        connexion. */
+    cible(tx, donnees, session, outils) {
+      exigerLeProprietaire(outils.moi);
+      return { portee: porteeSaisie(tx, outils, donnees) };
+    },
     action(tx, donnees, session, outils) {
       const auteur = outils.moi;
-      exigerLeProprietaire(auteur);
       verifierLaSocieteEntreprise(tx.un('societes', auteur.societe_id), 'refus.administrateurs.pas_dans_un_cabinet');
       const nom = O.texteObligatoire(donnees.nom, 255, 'refus.comptes.nom_obligatoire');
-      const portee = porteeSaisie(tx, outils, donnees);
+      const { portee } = outils.cible;
       const cases = donnees.autorisations === undefined ? undefined : O.listeDeTextes(donnees.autorisations, 'autorisations');
       const casesDeSociete = donnees.autorisations_societe === undefined ? undefined : O.listeDeTextes(donnees.autorisations_societe, 'autorisations_societe');
       const maintenant = tx.maintenant();
-      const valeur = O.tirerIdentifiant(tx, `${outils.empreinte}:${outils.jeton}`);
+      const valeur = O.tirerIdentifiant(tx);
       const compte = tx.inserer('users', {
         societe_id: auteur.societe_id,
         role_societe: 'administrateur',
@@ -937,13 +995,15 @@
       const casesPosees = poserLesCasesDeSociete(tx, compte, portee, casesDeSociete);
       O.auditer(tx, {
         societeId: auteur.societe_id, categorie: 'acces', action: 'administrateur_cree', auteur, cibleType: 'users', cibleId: compte.id,
-        nouvelles: { nom, portee: decrireLaPortee(portee), autorisations_societe: casesPosees.apres },
+        nouvelles: { nom, portee: decrireLaPortee(tx, portee), autorisations_societe: casesPosees.apres },
       });
       return { type: 'users', id: compte.id, identifiant: valeur, nom };
     },
-    rejouer(tx, trace) {
-      const compte = tx.un('users', trace.resultat_id);
-      return { type: 'users', id: compte.id, identifiant: identifiantDu(tx, compte).identifiant, nom: compte.name };
+    /* Une fois la cible contrôlée comme pour une demande neuve : l'état enregistré de l'administrateur créé, lu dans la
+       portée de la session, son identifiant et son nom d'aujourd'hui. */
+    rejouer(tx, trace, donnees, session, outils) {
+      const compte = compteDuRejeu(outils, trace);
+      return { type: 'users', id: compte.id, identifiant: identifiantDuRejeu(outils, compte).identifiant, nom: compte.name };
     },
     confirmation: (resultat) => ({ cle_message: 'confirmation.administrateur.creer', parametres: { nom: resultat.nom, identifiant: resultat.identifiant } }),
   });
@@ -979,7 +1039,7 @@
       poserLesCasesDeSociete(tx, cible, portee, undefined);
       O.auditer(tx, {
         societeId: cible.societe_id, categorie: 'acces', action: 'administrateur_modifie', auteur, cibleType: 'users', cibleId: cible.id,
-        anciennes: { portee: decrireLaPortee(avant) }, nouvelles: { portee: decrireLaPortee(portee) },
+        anciennes: { portee: decrireLaPortee(tx, avant) }, nouvelles: { portee: decrireLaPortee(tx, portee) },
       });
       return { type: 'users', id: cible.id };
     },
@@ -997,22 +1057,36 @@
   function territoireDe(codeCommune, codePostal) {
     const commune = typeof codeCommune === 'string' ? codeCommune.trim().toUpperCase() : '';
     const postal = typeof codePostal === 'string' ? codePostal.trim() : '';
-    if (commune !== '') {
-      if (!/^(?:[0-9]{5}|2[AB][0-9]{3})$/u.test(commune)) {
-        throw O.refus('refus.etablissements.commune_invalide');
-      }
-      if (/^2[AB]/u.test(commune)) {
-        return 'corse';
-      }
-      if (/^9[78]/u.test(commune)) {
-        const trouve = TERRITOIRES_PAR_COMMUNE.find(([prefixe]) => commune.startsWith(prefixe));
-        if (trouve === undefined) {
-          throw O.refus('refus.etablissements.territoire_hors_de_piliqi');
-        }
-        return trouve[1];
-      }
-      return 'metropole';
+    if (commune === '') {
+      return territoireDuCodePostal(postal);
     }
+    const parLaCommune = territoireDeLaCommune(commune);
+    if (postal !== '' && territoireDuCodePostal(postal) !== parLaCommune) {
+      throw O.refus('refus.etablissements.commune_et_code_postal');
+    }
+    return parLaCommune;
+  }
+
+  /** Le territoire d'un code officiel de commune, comparé en entier ; refusé hors de PILIQI. */
+  function territoireDeLaCommune(commune) {
+    if (!/^(?:[0-9]{5}|2[AB][0-9]{3})$/u.test(commune)) {
+      throw O.refus('refus.etablissements.commune_invalide');
+    }
+    if (/^2[AB]/u.test(commune)) {
+      return 'corse';
+    }
+    if (/^9[78]/u.test(commune)) {
+      const trouve = TERRITOIRES_PAR_COMMUNE.find(([prefixe]) => commune.startsWith(prefixe));
+      if (trouve === undefined) {
+        throw O.refus('refus.etablissements.territoire_hors_de_piliqi');
+      }
+      return trouve[1];
+    }
+    return 'metropole';
+  }
+
+  /** Le territoire d'un code postal, comparé en entier ; refusé hors de PILIQI. */
+  function territoireDuCodePostal(postal) {
     if (!/^[0-9]{5}$/u.test(postal)) {
       throw O.refus('refus.etablissements.code_postal_invalide');
     }
@@ -1068,6 +1142,24 @@
     }
   }
 
+  /**
+   * Le SIRET d'un nouvel établissement n'est réservé par aucun établissement de la société : celui qui le porte refuse
+   * comme l'unicité etablissements_siret_par_societe ; celui qui l'a porté le garde réservé à son historique, et le
+   * refus le nomme (la création demande l'accès à tous les établissements : l'auteur les voit tous). Un SIRET réservé
+   * par une autre société n'arrive qu'avec la clôture d'une inscription (module 2, LP-61) : le refus ne la révèle jamais.
+   */
+  function verifierLeSiretLibreDansLaSociete(tx, societe, siret) {
+    const reserve = tx.lire('sirets_etablissements', (ligne) => ligne.societe_id === societe.id && ligne.siret === siret && ligne.libere_le === null)[0];
+    if (reserve === undefined) {
+      return;
+    }
+    const etablissement = tx.un('etablissements', reserve.etablissement_id);
+    if (etablissement.siret === siret && etablissement.siret_libere_le === null) {
+      throw O.refus('refus.etablissements.etablissements_siret_par_societe');
+    }
+    throw O.refus('refus.etablissements.siret_reserve', { etablissement: etablissement.nom });
+  }
+
   function verifierLaSocieteActive(societe) {
     if (societe.statut !== 'active' || societe.close_le !== null) {
       throw O.refus('refus.societe.pas_active');
@@ -1090,8 +1182,10 @@
     autorisation: null,
     jeton: null,
     /* Le propriétaire, ou un administrateur autorisé à créer les établissements avec l'accès à tous, crée un
-       établissement : SIRET à clé valide, du SIREN de la société, réservé ; territoire lu à sa commune ; activités
-       cochées ; « Je vends moi-même ici » par le propriétaire seul, son mot de passe redonné ; mentions, délais et
+       établissement : SIRET à clé valide, du SIREN de la société, ni celui d'un de ses établissements ni réservé à
+       l'historique de l'un d'eux, réservé ; adresse, commune et code postal du répertoire Sirene (tapés pour un
+       établissement en diffusion partielle), la commune et le code postal du même territoire, la commune gardée ;
+       territoire lu à sa commune ; activités cochées ; « Je vends moi-même ici » par le propriétaire seul, son mot de passe redonné ; mentions, délais et
        barème par défaut de PILIQI ; période d'activité ouverte si la société est validée ; le premier établissement
        est le principal. En Guyane et à Mayotte, la création dit que l'octroi de mer n'est pas calculé. */
     action(tx, donnees, session, outils) {
@@ -1108,7 +1202,9 @@
       if (!siret.startsWith(societe.siren)) {
         throw O.refus('refus.etablissements.siret_hors_du_siren');
       }
+      verifierLeSiretLibreDansLaSociete(tx, societe, siret);
       const territoire = territoireDe(donnees.code_commune, donnees.code_postal);
+      const diffusionPartielle = donnees.diffusion_partielle === undefined ? false : O.booleen(donnees.diffusion_partielle, 'diffusion_partielle');
       const activites = activitesSaisies(donnees.activites);
       const proprietaireVend = donnees.proprietaire_vend === undefined ? false : O.booleen(donnees.proprietaire_vend, 'proprietaire_vend');
       if (proprietaireVend) {
@@ -1125,7 +1221,9 @@
         adresse: O.texteFacultatif(donnees.adresse, 255, 'refus.etablissements.adresse_invalide'),
         complement_adresse: O.texteFacultatif(donnees.complement_adresse, 255, 'refus.etablissements.adresse_invalide'),
         code_postal: valeurDuChamp('code_postal', donnees.code_postal),
+        code_commune: valeurDuChamp('code_commune', donnees.code_commune),
         ville: O.texteObligatoire(donnees.ville, 100, 'refus.etablissements.ville_obligatoire'),
+        diffusion_partielle: diffusionPartielle,
         territoire,
         ...activites,
         proprietaire_vend: proprietaireVend,
@@ -1143,17 +1241,19 @@
       ouvrirUnePeriode(tx, etablissement, auteur);
       O.auditer(tx, {
         societeId: societe.id, categorie: 'operations', action: 'etablissement_cree', auteur, cibleType: 'etablissements', cibleId: etablissement.id,
-        nouvelles: { nom, code, siret, territoire, ...activites, proprietaire_vend: proprietaireVend },
+        nouvelles: { nom, code, siret, territoire, diffusion_partielle: diffusionPartielle, ...activites, proprietaire_vend: proprietaireVend },
       });
       const avertissements = TERRITOIRES_SANS_OCTROI_DE_MER_CALCULE.includes(territoire)
         ? [{ cle_message: 'avertissement.etablissements.octroi_de_mer_non_calcule', parametres: {} }] : [];
-      return { type: 'etablissements', id: etablissement.id, uuid: etablissement.uuid, nom, avertissements };
+      return { type: 'etablissements', id: etablissement.id, nom, avertissements };
     },
     confirmation: (resultat) => ({ cle_message: 'confirmation.etablissement.creer', parametres: { nom: resultat.nom } }),
   });
 
+  /** L'adresse de l'établissement : celle du répertoire Sirene, qui ne se modifie que pour un établissement en diffusion partielle. */
+  const CHAMPS_DE_L_ADRESSE = Object.freeze(['adresse', 'complement_adresse', 'code_postal', 'code_commune', 'ville']);
   const CHAMPS_DU_PANNEAU = Object.freeze([
-    'adresse', 'complement_adresse', 'code_postal', 'code_commune', 'ville', 'email', 'telephone', 'delai_paiement_jours',
+    ...CHAMPS_DE_L_ADRESSE, 'email', 'telephone', 'delai_paiement_jours',
     'mention_penalites_retard', 'mention_indemnite_recouvrement', 'mention_escompte', 'relances_automatiques', 'delais_relance',
     'relancer_aussi_les_particuliers',
   ]);
@@ -1174,6 +1274,16 @@
           throw O.refus('refus.etablissements.code_postal_invalide');
         }
         return valeur.trim();
+      case 'code_commune': {
+        const commune = O.texteFacultatif(valeur, 5, 'refus.etablissements.commune_invalide');
+        if (commune === null) {
+          return null;
+        }
+        if (!/^(?:[0-9]{5}|2[AB][0-9]{3})$/u.test(commune.toUpperCase())) {
+          throw O.refus('refus.etablissements.commune_invalide');
+        }
+        return commune.toUpperCase();
+      }
       case 'ville':
         return O.texteObligatoire(valeur, 100, 'refus.etablissements.ville_obligatoire');
       case 'email': {
@@ -1218,13 +1328,16 @@
     autorisation: null,
     jeton: null,
     /* Dans le panneau, les paramètres de l'établissement (coordonnées, échéance et mentions des factures, relances), par
-       qui a « Paramètres de l'établissement » ; dans l'espace de la société, aussi son nom et son code, par le
-       propriétaire ou un administrateur autorisé dans sa portée. Un changement de territoire passe par un nouvel
-       établissement. */
+       qui a « Paramètres de l'établissement » ; dans l'espace de la société, aussi son nom, par le propriétaire ou un
+       administrateur autorisé dans sa portée, et son code, par le propriétaire ou un administrateur autorisé qui a
+       l'accès à tous les établissements (le même refus que le code soit pris ou libre). L'adresse, la commune et le code
+       postal sont ceux du répertoire Sirene : ils ne se modifient que pour un établissement en diffusion partielle, et
+       jamais hors de son territoire (un changement de territoire passe par un nouvel établissement). Rien ne se modifie
+       dans une société qui n'est plus active. */
     action(tx, donnees, session, outils) {
       const auteur = outils.moi;
-      const etablissement = etablissementVise(outils, donnees.etablissement_id);
-      const champs = Object.keys(donnees).filter((cle) => cle !== 'etablissement_id').sort();
+      const etablissement = etablissementVise(outils, donnees.etablissement);
+      const champs = Object.keys(donnees).filter((cle) => cle !== 'etablissement').sort();
       champs.forEach((champ) => {
         if (!CHAMPS_DE_LA_SOCIETE.includes(champ)) {
           throw new ErreurTechnique(`champ inconnu : ${champ}`, { motif: 'saisie' });
@@ -1238,15 +1351,22 @@
           throw new RefusAutorisation({ autorisation: 'societe.etablissements.gerer' });
         }
       } else {
-        exigerLaGestionDesEtablissements(tx, auteur, etablissement.id, false);
+        exigerLaGestionDesEtablissements(tx, auteur, etablissement.id, champs.includes('code'));
       }
+      verifierLaSocieteActive(tx.un('societes', etablissement.societe_id));
       verifierEtablissementOuvert(etablissement, 'refus.etablissements.ferme');
+      if (!etablissement.diffusion_partielle && champs.some((champ) => CHAMPS_DE_L_ADRESSE.includes(champ))) {
+        throw O.refus('refus.etablissements.adresse_du_repertoire');
+      }
       const valeurs = {};
-      champs.filter((champ) => champ !== 'code_commune').forEach((champ) => {
+      champs.forEach((champ) => {
         valeurs[champ] = valeurDuChamp(champ, donnees[champ]);
       });
       if (champs.includes('code_postal') || champs.includes('code_commune')) {
-        const territoire = territoireDe(donnees.code_commune, valeurs.code_postal === undefined ? etablissement.code_postal : valeurs.code_postal);
+        const territoire = territoireDe(
+          valeurs.code_commune === undefined ? etablissement.code_commune : valeurs.code_commune,
+          valeurs.code_postal === undefined ? etablissement.code_postal : valeurs.code_postal,
+        );
         if (territoire !== etablissement.territoire) {
           throw O.refus('refus.etablissements.territoire_change');
         }
@@ -1272,14 +1392,15 @@
     autorisation: null,
     jeton: null,
     /* Le propriétaire, ou un administrateur autorisé à créer les établissements avec l'accès à tous, coche les
-       activités ; un responsable jamais. Une activité décochée emporte les cases qui n'ont plus de sens (famille
+       activités, dans une société active ; un responsable jamais. Une activité décochée emporte les cases qui n'ont plus de sens (famille
        articles sans « Revente d'articles », livre de police sans « Objets d'occasion »), sur les affectations de cet
        établissement et, quand plus aucun établissement de la société ne la coche, sur celles de tous les
        établissements. */
     action(tx, donnees, session, outils) {
       const auteur = outils.moi;
-      const etablissement = etablissementVise(outils, donnees.etablissement_id);
+      const etablissement = etablissementVise(outils, donnees.etablissement);
       exigerLaGestionDesEtablissements(tx, auteur, etablissement.id, true);
+      verifierLaSocieteActive(tx.un('societes', etablissement.societe_id));
       verifierEtablissementOuvert(etablissement, 'refus.etablissements.ferme');
       const voulues = activitesSaisies(donnees.activites);
       const articles = new Set(tx.lire('referentiel_autorisations_etablissement', { famille: D.FAMILLE_ARTICLES }).map((ligne) => ligne.cle));
@@ -1318,15 +1439,16 @@
     espace: ESPACES_CONNECTES,
     autorisation: null,
     jeton: null,
-    /* « Je vends moi-même ici » : le propriétaire seul la coche ou la décoche, en redonnant son mot de passe ; elle ne se
-       coche pas dans un établissement fermé. (La décocher quand sa caisse y est fermée arrive avec la caisse, au
+    /* « Je vends moi-même ici » : le propriétaire seul la coche ou la décoche, en redonnant son mot de passe, dans une
+       société active ; elle ne se coche pas dans un établissement fermé. (La décocher quand sa caisse y est fermée arrive avec la caisse, au
        module 6.) */
     action(tx, donnees, session, outils) {
       const auteur = outils.moi;
-      const etablissement = etablissementVise(outils, donnees.etablissement_id);
+      const etablissement = etablissementVise(outils, donnees.etablissement);
       exigerLeProprietaire(auteur);
       const coche = O.booleen(donnees.coche, 'coche');
       O.exigerLeMotDePasse(auteur, donnees.mot_de_passe);
+      verifierLaSocieteActive(tx.un('societes', etablissement.societe_id));
       if (coche) {
         verifierEtablissementOuvert(etablissement, 'refus.etablissements.ferme');
       }
@@ -1351,7 +1473,7 @@
        autorisé, mot de passe redemandé) : sa période d'activité ouverte se ferme. */
     action(tx, donnees, session, outils) {
       const auteur = outils.moi;
-      const etablissement = etablissementVise(outils, donnees.etablissement_id);
+      const etablissement = etablissementVise(outils, donnees.etablissement);
       exigerLaGestionDesEtablissements(tx, auteur, etablissement.id, false);
       if (!['temporaire', 'cessation'].includes(donnees.motif)) {
         throw new ErreurTechnique('etablissement.fermer : motif inconnu', { motif: 'saisie' });
@@ -1383,7 +1505,7 @@
        réouverture ne lève jamais une suspension décidée par l'éditeur. */
     action(tx, donnees, session, outils) {
       const auteur = outils.moi;
-      const etablissement = etablissementVise(outils, donnees.etablissement_id);
+      const etablissement = etablissementVise(outils, donnees.etablissement);
       exigerLaGestionDesEtablissements(tx, auteur, etablissement.id, false);
       O.exigerLeMotDePasse(auteur, donnees.mot_de_passe);
       verifierLaSocieteActive(tx.un('societes', etablissement.societe_id));
@@ -1412,7 +1534,7 @@
     jeton: null,
     /* Une notification se marque lue par son seul destinataire. */
     action(tx, donnees, session, outils) {
-      const notification = outils.lire.un('notifications', donnees.notification_id);
+      const notification = outils.lire.un('notifications', O.uuid(donnees.notification));
       if (notification === null) {
         throw new Introuvable();
       }

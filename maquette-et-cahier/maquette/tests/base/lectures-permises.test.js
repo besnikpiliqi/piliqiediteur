@@ -6,7 +6,8 @@
    comptes de membre, jamais lui-même ni l'expert-comptable ; administrateur : ses établissements et leurs comptes de
    membre).
    LP-16 : les destinataires des notifications de la société (le propriétaire actif, sauf quand il est l'auteur), son
-   seul user_id. */
+   seul uuid ; l'établissement nommé se cherche dans la portée de la session, sans oracle d'existence.
+   Une ligne y est désignée par son uuid, jamais par son id interne (plan, 1.6). */
 'use strict';
 
 const test = require('node:test');
@@ -17,12 +18,12 @@ const { ouvrirUnePage, simple } = require('./plateau.js');
 const { DOSSIER_DE_LA_BASE } = require('./charger.js');
 
 const CHAMPS_D_UN_ETABLISSEMENT = Object.freeze([
-  'id', 'uuid', 'code', 'nom', 'ville', 'territoire', 'statut', 'motif_fermeture', 'est_etablissement_principal', 'proprietaire_vend',
+  'uuid', 'code', 'nom', 'ville', 'territoire', 'statut', 'motif_fermeture', 'est_etablissement_principal', 'proprietaire_vend',
   'periode_ouverte', 'nombre_responsables', 'nombre_vendeurs', 'nombre_observateurs',
   'revente_articles', 'objets_occasion', 'restauration', 'hebergement', 'chantiers', 'location',
 ].sort());
 const CHAMPS_D_UN_MEMBRE = Object.freeze([
-  'id', 'uuid', 'name', 'role_societe', 'role', 'etablissement_id', 'etablissements', 'statut', 'derniere_connexion_le', 'mot_de_passe_est_l_identifiant',
+  'uuid', 'name', 'role_societe', 'role', 'etablissement', 'etablissements', 'statut', 'derniere_connexion_le', 'mot_de_passe_est_l_identifiant',
 ].sort());
 
 /** LP-01 lue par la page, en objets simples, ou l'erreur levée. */
@@ -35,8 +36,7 @@ function lp01(plateau) {
 }
 
 function nomsDesMembres(plateau, lue) {
-  const noms = new Map(Object.entries(plateau.ids).map(([nom, valeur]) => [valeur, nom]));
-  return lue.membres.map((membre) => noms.get(membre.id)).sort();
+  return lue.membres.map((membre) => plateau.noms[membre.uuid]).sort();
 }
 
 test('chaque lecture permise est marquée une seule fois dans lectures-permises.js', () => {
@@ -52,17 +52,18 @@ test('LP-01, propriétaire : ses établissements, les administrateurs et les mem
   lue.etablissements.forEach((fiche) => assert.deepEqual(Object.keys(fiche).sort(), CHAMPS_D_UN_ETABLISSEMENT));
   lue.membres.forEach((fiche) => assert.deepEqual(Object.keys(fiche).sort(), CHAMPS_D_UN_MEMBRE));
   const [a1, a2] = lue.etablissements;
-  assert.deepEqual(lue.etablissements.map((fiche) => fiche.id), [plateau.ids.A1, plateau.ids.A2]);
+  assert.deepEqual(lue.etablissements.map((fiche) => fiche.uuid), [plateau.uuids.A1, plateau.uuids.A2]);
   assert.deepEqual(
     [a1.nombre_responsables, a1.nombre_vendeurs, a1.nombre_observateurs, a1.periode_ouverte, a1.revente_articles, a1.objets_occasion],
     [1, 1, 1, true, true, true],
   );
   assert.deepEqual([a2.nombre_responsables, a2.nombre_vendeurs, a2.nombre_observateurs, a2.periode_ouverte, a2.revente_articles], [0, 1, 0, false, false]);
-  assert.deepEqual(nomsDesMembres(plateau, lue), ['adminSelA', 'adminTousA', 'obsA1', 'respA1', 'vendA1', 'vendA2']);
-  const parNom = (nom) => lue.membres.find((membre) => membre.id === plateau.ids[nom]);
+  assert.deepEqual(nomsDesMembres(plateau, lue), ['adminDeuxA', 'adminSelA', 'adminTousA', 'obsA1', 'respA1', 'vendA1', 'vendA2']);
+  const parNom = (nom) => lue.membres.find((membre) => membre.uuid === plateau.uuids[nom]);
   assert.equal(parNom('adminTousA').etablissements, null, 'l\'accès à tous les établissements');
-  assert.deepEqual(parNom('adminSelA').etablissements, [plateau.ids.A1]);
-  assert.deepEqual([parNom('vendA1').role, parNom('vendA1').etablissement_id, parNom('vendA1').etablissements], ['vendeur', plateau.ids.A1, null]);
+  assert.deepEqual(parNom('adminSelA').etablissements, [plateau.uuids.A1]);
+  assert.deepEqual(parNom('adminDeuxA').etablissements, [plateau.uuids.A1, plateau.uuids.A2], 'une sélection de deux établissements');
+  assert.deepEqual([parNom('vendA1').role, parNom('vendA1').etablissement, parNom('vendA1').etablissements], ['vendeur', plateau.uuids.A1, null]);
   assert.equal(parNom('vendA1').mot_de_passe_est_l_identifiant, true);
   assert.deepEqual(plateau.consignes, []);
 });
@@ -70,39 +71,39 @@ test('LP-01, propriétaire : ses établissements, les administrateurs et les mem
 test('LP-01, administrateur de tous les établissements : les comptes de membre, aucun administrateur', async () => {
   const plateau = await ouvrirUnePage({ session: 'AT@societe' });
   const { lue } = lp01(plateau);
-  assert.deepEqual(lue.etablissements.map((fiche) => fiche.id), [plateau.ids.A1, plateau.ids.A2]);
+  assert.deepEqual(lue.etablissements.map((fiche) => fiche.uuid), [plateau.uuids.A1, plateau.uuids.A2]);
   assert.deepEqual(nomsDesMembres(plateau, lue), ['obsA1', 'respA1', 'vendA1', 'vendA2']);
 });
 
 test('LP-01, administrateur d\'une sélection : ses établissements et leurs membres seulement', async () => {
   const plateau = await ouvrirUnePage({ session: 'AS@societe' });
   const { lue } = lp01(plateau);
-  assert.deepEqual(lue.etablissements.map((fiche) => fiche.id), [plateau.ids.A1]);
+  assert.deepEqual(lue.etablissements.map((fiche) => fiche.uuid), [plateau.uuids.A1]);
   assert.deepEqual(nomsDesMembres(plateau, lue), ['obsA1', 'respA1', 'vendA1']);
 });
 
 test('LP-01, propriétaire d\'une autre société : la sienne seulement', async () => {
   const plateau = await ouvrirUnePage({ session: 'PV@societe' });
   const { lue } = lp01(plateau);
-  assert.deepEqual(lue.etablissements.map((fiche) => fiche.id), [plateau.ids.B1]);
+  assert.deepEqual(lue.etablissements.map((fiche) => fiche.uuid), [plateau.uuids.B1]);
   assert.equal(lue.etablissements[0].proprietaire_vend, true);
   assert.deepEqual(nomsDesMembres(plateau, lue), ['vendB1']);
 });
 
 test('LP-01 : un compte suspendu reste dans la liste et ne compte plus', async () => {
   const plateau = await ouvrirUnePage({ session: 'P@societe' });
-  assert.equal((await plateau.appeler('compte.suspendre', { user_id: plateau.ids.vendA1 })).ok, true);
+  assert.equal((await plateau.appeler('compte.suspendre', { compte: plateau.uuids.vendA1 })).ok, true);
   const { lue } = lp01(plateau);
   assert.equal(lue.etablissements[0].nombre_vendeurs, 0);
-  assert.equal(lue.membres.find((membre) => membre.id === plateau.ids.vendA1).statut, 'suspendu');
+  assert.equal(lue.membres.find((membre) => membre.uuid === plateau.uuids.vendA1).statut, 'suspendu');
 });
 
 test('LP-01 : la portée se relit à chaque appel', async () => {
   const plateau = await ouvrirUnePage({ session: 'P@societe' });
-  assert.equal((await plateau.appeler('administrateur.portee', { user_id: plateau.ids.adminSelA, tous: false, etablissements: [plateau.ids.A2] })).ok, true);
+  assert.equal((await plateau.appeler('administrateur.portee', { compte: plateau.uuids.adminSelA, tous: false, etablissements: [plateau.uuids.A2] })).ok, true);
   plateau.connecter('AS@societe');
   const { lue } = lp01(plateau);
-  assert.deepEqual(lue.etablissements.map((fiche) => fiche.id), [plateau.ids.A2]);
+  assert.deepEqual(lue.etablissements.map((fiche) => fiche.uuid), [plateau.uuids.A2]);
   assert.deepEqual(nomsDesMembres(plateau, lue), ['vendA2']);
 });
 
@@ -135,13 +136,58 @@ function lp16(plateau, demande) {
   }
 }
 
-test('LP-16 : le propriétaire actif, son seul user_id, pour chaque événement de la liste', async () => {
+test('LP-16 : le propriétaire actif, son seul uuid, pour chaque événement de la liste', async () => {
   const plateau = await ouvrirUnePage({ session: 'V@A1' });
   plateau.page.__base.lp.EVENEMENTS_DES_NOTIFICATIONS.forEach((evenement) => {
-    assert.deepEqual(lp16(plateau, { evenement }).lue, [{ user_id: plateau.ids.pA }], evenement);
-    assert.deepEqual(lp16(plateau, { evenement, etablissement_id: plateau.ids.A1 }).lue, [{ user_id: plateau.ids.pA }], evenement);
+    assert.deepEqual(lp16(plateau, { evenement }).lue, [{ compte: plateau.uuids.pA }], evenement);
+    assert.deepEqual(lp16(plateau, { evenement, etablissement: plateau.uuids.A1 }).lue, [{ compte: plateau.uuids.pA }], evenement);
   });
-  assert.deepEqual(lp16(plateau, { evenement: 'premiere_connexion', etablissement_id: plateau.ids.A2 }).lue, [{ user_id: plateau.ids.pA }]);
+  assert.deepEqual(plateau.consignes, []);
+});
+
+test('LP-16 : un établissement de la société hors de la portée répond comme un établissement absent ; prevenir prévient toujours le propriétaire', async () => {
+  const plateau = await ouvrirUnePage({ session: 'V@A1' });
+  const horsDeLaPortee = lp16(plateau, { evenement: 'premiere_connexion', etablissement: plateau.uuids.A2 });
+  const absent = lp16(plateau, { evenement: 'premiere_connexion', etablissement: '00000000-0000-4000-8000-000000000999' });
+  assert.equal(horsDeLaPortee.lue, undefined);
+  assert.ok(horsDeLaPortee.erreur instanceof plateau.page.Introuvable);
+  assert.equal(horsDeLaPortee.erreur.message, absent.erreur.message);
+  const interne = plateau.page.__base.lp.destinatairesNotifications(plateau.moteur(), { user_id: plateau.ids.vendA1, societe_id: plateau.ids.A }, {
+    evenement: 'premiere_connexion', etablissement_id: plateau.ids.A2,
+  });
+  assert.deepEqual(simple(interne), [{ user_id: plateau.ids.pA }]);
+  plateau.connecter('P@societe');
+  assert.equal((await plateau.appeler('autorisations.cocher', {
+    compte: plateau.uuids.adminTousA, autorisations: ['client.view', 'produit.view'],
+    autorisations_societe: ['societe.etablissements.gerer', 'societe.responsables.nommer'],
+  })).ok, true);
+  plateau.connecter('AT@societe');
+  assert.equal((await plateau.appeler('compte.creer', { role: 'responsable', etablissement: plateau.uuids.A2, nom: 'Rita Resp' }, { jeton: '00000000-0000-4000-8000-000000000998' })).ok, true);
+  const prevenu = simple(plateau.moteur().lire('notifications')).filter((ligne) => ligne.notifiable_id === plateau.ids.pA && ligne.type === 'notification.compte_cree_par_un_administrateur');
+  assert.equal(prevenu.length, 1);
+});
+
+test('une notification écrite par un geste nomme son destinataire par le nom polymorphe « utilisateur », et il la lit et la marque lue', async () => {
+  const plateau = await ouvrirUnePage({ session: 'P@societe' });
+  assert.equal((await plateau.appeler('autorisations.cocher', {
+    compte: plateau.uuids.adminTousA, autorisations: ['client.view', 'produit.view'],
+    autorisations_societe: ['societe.etablissements.gerer', 'societe.responsables.nommer'],
+  })).ok, true);
+  plateau.connecter('AT@societe');
+  assert.equal((await plateau.appeler('compte.creer', { role: 'responsable', etablissement: plateau.uuids.A2, nom: 'Rita Resp' }, { jeton: '00000000-0000-4000-8000-000000000997' })).ok, true);
+  const ecrites = simple(plateau.moteur().lire('notifications')).filter((ligne) => ligne.type === 'notification.compte_cree_par_un_administrateur');
+  assert.equal(ecrites.length, 1);
+  assert.equal(ecrites[0].notifiable_type, plateau.page.__base.polymorphes.nomDe('users'));
+  assert.equal(ecrites[0].notifiable_type, 'utilisateur');
+  assert.equal(ecrites[0].notifiable_id, plateau.ids.pA);
+  plateau.connecter('P@societe');
+  const lue = simple(plateau.page.Lire.parUuid('notifications', ecrites[0].id));
+  assert.notEqual(lue, null);
+  assert.equal(lue.notifiable, plateau.uuids.pA);
+  const marquee = await plateau.appeler('notification.lue', { notification: ecrites[0].id });
+  assert.equal(marquee.ok, true);
+  assert.equal(plateau.moteur().un('notifications', ecrites[0].id).read_at, plateau.horloge.instant);
+  assert.deepEqual(plateau.consignes, []);
 });
 
 test('LP-16 : le propriétaire n\'est pas prévenu de ses propres gestes', async () => {
@@ -151,17 +197,19 @@ test('LP-16 : le propriétaire n\'est pas prévenu de ses propres gestes', async
 
 test('LP-16 : un cabinet prévient son propriétaire', async () => {
   const plateau = await ouvrirUnePage({ session: 'MC@cabinet' });
-  assert.deepEqual(lp16(plateau, { evenement: 'premiere_connexion' }).lue, [{ user_id: plateau.ids.pC }]);
+  assert.deepEqual(lp16(plateau, { evenement: 'premiere_connexion' }).lue, [{ compte: plateau.uuids.pC }]);
 });
 
-test('LP-16 : un événement hors de la liste, un établissement d\'une autre société ou absent, une session publique : la même erreur', async () => {
+test('LP-16 : un événement hors de la liste, un établissement hors de la portée, d\'une autre société ou absent, une session publique : la même erreur', async () => {
   const plateau = await ouvrirUnePage({ session: 'V@A1' });
   const erreurs = [
     lp16(plateau, { evenement: 'autre_evenement' }),
-    lp16(plateau, { evenement: 'premiere_connexion', etablissement_id: plateau.ids.B1 }),
-    lp16(plateau, { evenement: 'premiere_connexion', etablissement_id: plateau.ids.C1 }),
-    lp16(plateau, { evenement: 'premiere_connexion', etablissement_id: 999999 }),
-    lp16(plateau, { evenement: 'premiere_connexion', etablissement_id: String(plateau.ids.A1) }),
+    lp16(plateau, { evenement: 'premiere_connexion', etablissement: plateau.uuids.A2 }),
+    lp16(plateau, { evenement: 'premiere_connexion', etablissement: plateau.uuids.B1 }),
+    lp16(plateau, { evenement: 'premiere_connexion', etablissement: plateau.uuids.C1 }),
+    lp16(plateau, { evenement: 'premiere_connexion', etablissement: '00000000-0000-4000-8000-000000000999' }),
+    lp16(plateau, { evenement: 'premiere_connexion', etablissement: plateau.uuids.A1.toUpperCase() }),
+    lp16(plateau, { evenement: 'premiere_connexion', etablissement: plateau.ids.A1 }),
     lp16(plateau, undefined),
   ];
   const publique = await ouvrirUnePage();

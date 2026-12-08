@@ -2,7 +2,9 @@
    permises » de isolation-et-lectures.md, numérotée dans son ordre (/* LP-NN *\/). Chacune vérifie d'abord la session
    (espace, compte, rôle), sinon lève Introuvable, ou RefusAutorisation quand l'écran est de l'espace courant ; puis lit
    les tables par le moteur, filtrées par société et par établissement ; et ne rend que les champs que la règle nomme,
-   dans des objets construits champ par champ, jamais une ligne entière.
+   dans des objets construits champ par champ, jamais une ligne entière. Une ligne y est désignée par son uuid, jamais
+   par son id, et aucune clé « id », « *_id » ni colonne secrète ne sort de l'enveloppe LP des écrans
+   (cahier/2, « Désignation d'une ligne »).
 
    Les modules suivants ajoutent leurs lectures ici, chacune avec son test d'isolation (lectures-permises.test.js). */
 __base.definir('lp', (() => {
@@ -43,13 +45,13 @@ __base.definir('lp', (() => {
     const affectationDuMembre = (compte) => lecteur.lire('affectations', (ligne) => ligne.user_id === compte.id
       && ligne.societe_id === moi.societe_id && ROLES_DE_MEMBRE.includes(ligne.role))[0] || null;
 
+    const uuidDe = (etablissementId) => lecteur.un('etablissements', etablissementId).uuid;
     const etablissements = portee.map((id) => lecteur.un('etablissements', id)).map((etablissement) => {
       const compterLeRole = (role) => membres.filter((compte) => {
         const affectation = affectationDuMembre(compte);
         return compte.statut === 'actif' && affectation !== null && affectation.etablissement_id === etablissement.id && affectation.role === role;
       }).length;
       const fiche = {
-        id: etablissement.id,
         uuid: etablissement.uuid,
         code: etablissement.code,
         nom: etablissement.nom,
@@ -76,13 +78,12 @@ __base.definir('lp', (() => {
         const affectations = lecteur.lire('affectations', (ligne) => ligne.user_id === compte.id && ligne.societe_id === moi.societe_id);
         const tous = affectations.some((affectation) => affectation.etablissement_id === null);
         lesMembres.push(Object.freeze({
-          id: compte.id,
           uuid: compte.uuid,
           name: compte.name,
           role_societe: compte.role_societe,
           role: null,
-          etablissement_id: null,
-          etablissements: tous ? null : Object.freeze(affectations.map((affectation) => affectation.etablissement_id).sort((a, b) => a - b)),
+          etablissement: null,
+          etablissements: tous ? null : Object.freeze(affectations.map((affectation) => affectation.etablissement_id).sort((a, b) => a - b).map(uuidDe)),
           statut: compte.statut,
           derniere_connexion_le: compte.derniere_connexion_le,
           mot_de_passe_est_l_identifiant: compte.mot_de_passe_est_l_identifiant,
@@ -95,12 +96,11 @@ __base.definir('lp', (() => {
         return;
       }
       lesMembres.push(Object.freeze({
-        id: compte.id,
         uuid: compte.uuid,
         name: compte.name,
         role_societe: compte.role_societe,
         role: affectation.role,
-        etablissement_id: affectation.etablissement_id,
+        etablissement: uuidDe(affectation.etablissement_id),
         etablissements: null,
         statut: compte.statut,
         derniere_connexion_le: compte.derniere_connexion_le,
@@ -112,8 +112,10 @@ __base.definir('lp', (() => {
 
   /**
    * Corps de LP-16. Société : les destinataires des notifications. Pour un événement de la liste, le propriétaire actif de la société
-   * de l'acteur, sauf quand il est l'acteur lui-même ; seul son user_id. L'acteur est un compte connecté de la société,
-   * et l'établissement nommé, s'il y en a un, est de sa société ; sinon Introuvable.
+   * de l'acteur, sauf quand il est l'acteur lui-même ; seul son user_id (lecture interne, pour `prevenir`, qui ne sort
+   * pas de la base). L'acteur est un compte connecté de la société, et l'établissement nommé, s'il y en a un, est de sa
+   * société ; sinon Introuvable. L'enveloppe des écrans (LP.destinatairesNotifications) cherche cet établissement dans
+   * la portée de la session avant de l'appeler.
    */
   function destinatairesNotifications(lecteur, acteur, { evenement, etablissement_id: etablissementId = null } = {}) {
     if (acteur === null || typeof acteur !== 'object' || !Number.isSafeInteger(acteur.user_id) || !Number.isSafeInteger(acteur.societe_id)) {
@@ -141,16 +143,35 @@ const LP = (() => {
 
   /* LP-01 */
   function adminEtablissementsEtMembres() {
-    return __base.lp.adminEtablissementsEtMembres(__base.moteur(), Session.courante());
+    return __base.sortie.verifier(__base.lp.adminEtablissementsEtMembres(__base.moteur(), __base.session.courante()), 'LP-01');
   }
 
+  /**
+   * LP-16 pour les écrans : demande { evenement, etablissement? (uuid) } ; rend [{ compte: uuid }]. L'établissement
+   * nommé est cherché dans la portée de la session : un établissement de la société hors de la portée répond comme un
+   * établissement absent ou d'une autre société (Introuvable), sans oracle d'existence.
+   */
   /* LP-16 */
   function destinatairesNotifications(demande) {
-    const session = Session.courante();
-    if (session.user_id === null) {
+    const session = __base.session.courante();
+    if (session.user_id === null || demande === null || typeof demande !== 'object' || Array.isArray(demande)) {
       throw new Introuvable();
     }
-    return __base.lp.destinatairesNotifications(__base.moteur(), { user_id: session.user_id, societe_id: session.societe_id }, demande);
+    const lecteur = __base.moteur();
+    let etablissementId = null;
+    if (Object.prototype.hasOwnProperty.call(demande, 'etablissement') && demande.etablissement !== null) {
+      const visible = typeof demande.etablissement === 'string'
+        ? __base.lectures.creer(() => ({ lecteur, portee: __base.session.portee() })).parUuid('etablissements', demande.etablissement)
+        : null;
+      if (visible === null) {
+        throw new Introuvable();
+      }
+      etablissementId = visible.id;
+    }
+    const destinataires = __base.lp.destinatairesNotifications(lecteur, { user_id: session.user_id, societe_id: session.societe_id }, {
+      evenement: demande.evenement, etablissement_id: etablissementId,
+    });
+    return __base.sortie.verifier(Object.freeze(destinataires.map((destinataire) => Object.freeze({ compte: lecteur.un('users', destinataire.user_id).uuid }))), 'LP-16');
   }
 
   return Object.freeze({ adminEtablissementsEtMembres, destinatairesNotifications });

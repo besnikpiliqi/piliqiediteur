@@ -20,6 +20,16 @@ module.exports = {
   table: 'journal_audit',
   valide: (ctx) => ligne(ctx),
   regles: {
+    journal_audit_uuid_unique: {
+      refusees: [
+        { titre: 'l\'uuid d\'une entrée d\'une autre société', ecrire: (tx, ctx) => tx.inserer('journal_audit', ligne(ctx, { uuid: tx.un('journal_audit', ctx.ids.jSocB).uuid })) },
+        { titre: 'le même uuid écrit en majuscules', ecrire: (tx, ctx) => tx.inserer('journal_audit', ligne(ctx, { uuid: tx.un('journal_audit', ctx.ids.jSocB).uuid.toUpperCase() })) },
+      ],
+      permises: [
+        { titre: 'un uuid neuf', ecrire: nouveau({ uuid: '00000000-0000-4000-8000-0000000ccccc' }) },
+        { titre: 'l\'uuid tiré par le moteur', ecrire: nouveau() },
+      ],
+    },
     journal_audit_pkey: {
       refusees: [{ titre: 'une entrée chargée avec l\'id d\'une autre', charger: (ctx) => [['journal_audit', [{ id: ctx.ids.jSocA, ...ligne(ctx) }]]] }],
       permises: [{ titre: 'une entrée chargée avec un id libre', charger: (ctx) => [['journal_audit', [{ id: ctx.ids.jSocB + 1, ...ligne(ctx) }]]] }],

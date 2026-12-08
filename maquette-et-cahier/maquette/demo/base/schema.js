@@ -1,7 +1,7 @@
 /* Schéma de la base de la maquette, généré par maquette/outils/generer_schema.py depuis cahier/2-base-de-donnees.md.
    Ne pas modifier à la main : changer cahier/2, relancer le script et relire le diff (plan, 1.3 ; contrôle C1). */
 const SCHEMA = Object.freeze({
-  version: '394b2f4c3b66f97cf0c07876d8a92ba4a6372275c2be9a487746cb63f6ad7978',
+  version: '30a8ba649ee216f00a515c232c6b2b1f0fd93fcb1f93a1eb6903345fb57966fc',
   tables: {
     actions_traitees: {
       partie: 6,
@@ -9,10 +9,10 @@ const SCHEMA = Object.freeze({
       colonnes: {
         id: { type: 'identite', nul: false, defaut: null },
         etablissement_id: { type: 'bigint', nul: false, defaut: null },
-        jeton: { type: 'uuid', nul: false, defaut: null },
+        jeton: { type: 'uuid', nul: false, defaut: null, secret: true },
         action: { type: 'varchar', longueur: 40, nul: false, defaut: null },
         user_id: { type: 'bigint', nul: false, defaut: null },
-        empreinte_demande: { type: 'char', longueur: 64, nul: false, defaut: null },
+        empreinte_demande: { type: 'char', longueur: 64, nul: false, defaut: null, secret: true },
         resultat_type: { type: 'varchar', longueur: 40, nul: true, defaut: null },
         resultat_id: { type: 'bigint', nul: true, defaut: null },
         created_at: { type: 'timestamptz', nul: false, defaut: null },
@@ -34,10 +34,10 @@ const SCHEMA = Object.freeze({
       colonnes: {
         id: { type: 'identite', nul: false, defaut: null },
         societe_id: { type: 'bigint', nul: false, defaut: null },
-        jeton: { type: 'uuid', nul: false, defaut: null },
+        jeton: { type: 'uuid', nul: false, defaut: null, secret: true },
         action: { type: 'varchar', longueur: 40, nul: false, defaut: null },
         user_id: { type: 'bigint', nul: false, defaut: null },
-        empreinte_demande: { type: 'char', longueur: 64, nul: false, defaut: null },
+        empreinte_demande: { type: 'char', longueur: 64, nul: false, defaut: null, secret: true },
         resultat_type: { type: 'varchar', longueur: 40, nul: true, defaut: null },
         resultat_id: { type: 'bigint', nul: true, defaut: null },
         created_at: { type: 'timestamptz', nul: false, defaut: null },
@@ -90,6 +90,7 @@ const SCHEMA = Object.freeze({
       niveau: 'societe',
       colonnes: {
         id: { type: 'identite', nul: false, defaut: null },
+        uuid: { type: 'uuid', nul: false, defaut: null },
         societe_id: { type: 'bigint', nul: false, defaut: null },
         user_id: { type: 'bigint', nul: false, defaut: null },
         etablissement_id: { type: 'bigint', nul: true, defaut: null },
@@ -101,6 +102,7 @@ const SCHEMA = Object.freeze({
       },
       unicites: [
         { nom: 'affectations_pkey', colonnes: ['id'], ou: null },
+        { nom: 'affectations_uuid_unique', colonnes: ['uuid'], ou: null },
         { nom: 'affectations_user_id_etablissement_id_unique', colonnes: ['user_id', 'etablissement_id'], ou: null },
         { nom: 'affectations_une_globale', colonnes: ['user_id'], ou: 'etablissement_id IS NULL' },
         { nom: 'affectations_un_etablissement_par_membre', colonnes: ['user_id'], ou: 'role IS NOT NULL' },
@@ -114,6 +116,7 @@ const SCHEMA = Object.freeze({
       controles: [],
       declencheurs: [
         'affectations_coherentes_avec_le_role',
+        'affectations_etablissement_jamais_change',
       ],
     },
     annuites_amortissement: {
@@ -1839,7 +1842,7 @@ const SCHEMA = Object.freeze({
         id: { type: 'identite', nul: false, defaut: null },
         societe_id: { type: 'bigint', nul: false, defaut: null },
         user_id: { type: 'bigint', nul: false, defaut: null },
-        secret_chiffre: { type: 'text', nul: false, defaut: null },
+        secret_chiffre: { type: 'text', nul: false, defaut: null, secret: true },
         activee_le: { type: 'timestamptz', nul: true, defaut: null },
         dernier_pas: { type: 'bigint', nul: true, defaut: null },
         created_at: { type: 'timestamptz', nul: true, defaut: null },
@@ -2128,6 +2131,8 @@ const SCHEMA = Object.freeze({
         complement_adresse: { type: 'varchar', longueur: 255, nul: true, defaut: null },
         code_postal: { type: 'varchar', longueur: 10, nul: true, defaut: null },
         ville: { type: 'varchar', longueur: 100, nul: true, defaut: null },
+        code_commune: { type: 'varchar', longueur: 5, nul: true, defaut: null },
+        diffusion_partielle: { type: 'boolean', nul: false, defaut: false },
         pays: { type: 'varchar', longueur: 2, nul: false, defaut: 'FR' },
         territoire: { type: 'varchar', longueur: 30, nul: true, defaut: null },
         code_activite: { type: 'varchar', longueur: 6, nul: true, defaut: null },
@@ -2180,6 +2185,8 @@ const SCHEMA = Object.freeze({
         { nom: 'etablissements_code_activite_et_nomenclature', sql: "num_nonnulls(code_activite, nomenclature_activite) <> 1 AND (nomenclature_activite IS NULL OR nomenclature_activite IN ('naf_rev2', 'naf_2025'))" },
         { nom: 'etablissements_occasion_avec_articles', sql: 'NOT objets_occasion OR revente_articles' },
         { nom: 'etablissements_numero_enregistrement_a_13_chiffres', sql: "numero_enregistrement_hebergeur IS NULL OR numero_enregistrement_hebergeur ~ '^[0-9]{13}$'" },
+        { nom: 'etablissements_statut_connu', sql: "statut IN ('actif', 'suspendu', 'ferme')" },
+        { nom: 'etablissements_motif_fermeture_connu', sql: "motif_fermeture IS NULL OR motif_fermeture IN ('temporaire', 'cessation', 'cession')" },
       ],
       declencheurs: [
         'etablissements_sans_suppression_delete',
@@ -2691,8 +2698,8 @@ const SCHEMA = Object.freeze({
         societe_id: { type: 'bigint', nul: false, defaut: null },
         user_id: { type: 'bigint', nul: false, defaut: null },
         etablissement_id: { type: 'bigint', nul: true, defaut: null },
-        jeton_de_creation: { type: 'uuid', nul: true, defaut: null },
-        empreinte_de_creation: { type: 'char', longueur: 64, nul: true, defaut: null },
+        jeton_de_creation: { type: 'uuid', nul: true, defaut: null, secret: true },
+        empreinte_de_creation: { type: 'char', longueur: 64, nul: true, defaut: null, secret: true },
         created_at: { type: 'timestamptz', nul: true, defaut: null },
       },
       unicites: [
@@ -2874,6 +2881,7 @@ const SCHEMA = Object.freeze({
       niveau: 'societe',
       colonnes: {
         id: { type: 'identite', nul: false, defaut: null },
+        uuid: { type: 'uuid', nul: false, defaut: null },
         societe_id: { type: 'bigint', nul: false, defaut: null },
         etablissement_id: { type: 'bigint', nul: true, defaut: null },
         categorie: { type: 'varchar', longueur: 30, nul: false, defaut: null },
@@ -2895,6 +2903,7 @@ const SCHEMA = Object.freeze({
       },
       unicites: [
         { nom: 'journal_audit_pkey', colonnes: ['id'], ou: null },
+        { nom: 'journal_audit_uuid_unique', colonnes: ['uuid'], ou: null },
         { nom: 'journal_audit_societe_id_id_unique', colonnes: ['societe_id', 'id'], ou: null },
         { nom: 'journal_audit_sequence_etablissement', colonnes: ['etablissement_id', 'categorie', 'sequence'], ou: 'etablissement_id IS NOT NULL' },
         { nom: 'journal_audit_sequence_societe', colonnes: ['societe_id', 'categorie', 'sequence'], ou: 'etablissement_id IS NULL' },
@@ -5552,6 +5561,7 @@ const SCHEMA = Object.freeze({
       controles: [
         { nom: 'societes_types_de_charge_habituels_liste', sql: "jsonb_typeof(types_de_charge_habituels) = 'array'" },
         { nom: 'societes_code_activite_et_nomenclature', sql: "num_nonnulls(code_activite, nomenclature_activite) <> 1 AND (nomenclature_activite IS NULL OR nomenclature_activite IN ('naf_rev2', 'naf_2025'))" },
+        { nom: 'societes_statut_connu', sql: "statut IN ('active', 'suspendue', 'resiliee', 'revoquee')" },
       ],
       declencheurs: [
         'societes_sans_suppression_delete',
@@ -6136,7 +6146,7 @@ const SCHEMA = Object.freeze({
         name: { type: 'varchar', longueur: 255, nul: false, defaut: null },
         email: { type: 'varchar', longueur: 255, nul: true, defaut: null },
         email_verified_at: { type: 'timestamptz', nul: true, defaut: null },
-        password: { type: 'varchar', longueur: 255, nul: false, defaut: null },
+        password: { type: 'varchar', longueur: 255, nul: false, defaut: null, secret: true },
         mot_de_passe_est_l_identifiant: { type: 'boolean', nul: false, defaut: false },
         code_du_courrier_saisi_le: { type: 'timestamptz', nul: true, defaut: null },
         cree_par: { type: 'bigint', nul: true, defaut: null },
@@ -6147,11 +6157,11 @@ const SCHEMA = Object.freeze({
         acces_redonne_par: { type: 'bigint', nul: true, defaut: null },
         acces_redonne_mode: { type: 'varchar', longueur: 10, nul: true, defaut: null },
         signaler_le_prochain_mot_de_passe: { type: 'boolean', nul: false, defaut: false },
-        jeton_acces_redonne: { type: 'uuid', nul: true, defaut: null },
+        jeton_acces_redonne: { type: 'uuid', nul: true, defaut: null, secret: true },
         nouvelle_adresse: { type: 'varchar', longueur: 255, nul: true, defaut: null },
-        nouvelle_adresse_jeton_hache: { type: 'char', longueur: 64, nul: true, defaut: null },
+        nouvelle_adresse_jeton_hache: { type: 'char', longueur: 64, nul: true, defaut: null, secret: true },
         nouvelle_adresse_expire_le: { type: 'timestamptz', nul: true, defaut: null },
-        remember_token: { type: 'varchar', longueur: 100, nul: true, defaut: null },
+        remember_token: { type: 'varchar', longueur: 100, nul: true, defaut: null, secret: true },
         numero_des_sessions: { type: 'integer', nul: false, defaut: 0 },
         created_at: { type: 'timestamptz', nul: true, defaut: null },
         updated_at: { type: 'timestamptz', nul: true, defaut: null },
@@ -6170,7 +6180,9 @@ const SCHEMA = Object.freeze({
         { nom: 'users_societe_id_acces_redonne_par_foreign', colonnes: ['societe_id', 'acces_redonne_par'], table: 'users', vers: ['societe_id', 'id'] },
         { nom: 'users_societe_id_statut_change_par_foreign', colonnes: ['societe_id', 'statut_change_par'], table: 'users', vers: ['societe_id', 'id'] },
       ],
-      controles: [],
+      controles: [
+        { nom: 'users_statut_connu', sql: "statut IN ('actif', 'suspendu', 'retire')" },
+      ],
       declencheurs: [
         'users_expert_comptable_de_sa_declaration',
         'users_role_coherent_avec_les_droits',
@@ -6390,6 +6402,33 @@ const SCHEMA = Object.freeze({
         'visas_revision_ajout_seul_update',
       ],
     },
+  },
+  nomsPolymorphes: {
+    affectation: 'affectations',
+    avoir: 'avoirs',
+    avoir_fournisseur: 'avoirs_fournisseur',
+    cabinet: 'cabinets',
+    charge: 'charges',
+    cloture_caisse: 'clotures_caisse',
+    cloture_caisse_personnelle: 'clotures_caisse_personnelles',
+    compte_expert_comptable: 'comptes_expert_comptable',
+    credit_de_tva: 'credits_de_tva',
+    devis: 'devis',
+    envoi_document: 'envois_documents',
+    etablissement: 'etablissements',
+    facture: 'factures',
+    facture_achat: 'factures_achat',
+    fournisseur: 'fournisseurs',
+    inventaire_ouverture: 'inventaires_ouverture',
+    invitation_cabinet: 'invitations_cabinet',
+    lien_cabinet: 'liens_cabinet',
+    ligne_avoir: 'lignes_avoir',
+    paiement: 'paiements',
+    produit: 'produits',
+    recu_paiement: 'recus_paiement',
+    societe: 'societes',
+    type_de_charge: 'types_de_charge_de_la_societe',
+    utilisateur: 'users',
   },
 });
 (function gelerEnProfondeur(objet) {

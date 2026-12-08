@@ -11,13 +11,17 @@
    6. passe par la porte de l'enregistrement (persistance.js : une transaction IndexedDB qui rattrape les autres
       onglets, prépare la transaction du moteur, écrit ses changements et ne la valide qu'une fois écrits ; en mémoire
       seule, tout de suite) ; dans la transaction du moteur : la session de nouveau, sur les tables à jour, puis
-      l'autorisation (par sa clé ou par la fonction du geste), le jeton (même jeton, même compte, même geste, même
-      empreinte : le résultat déjà enregistré, sans rien écrire ; sinon refus.jeton.autre_demande), l'action,
-      l'inscription du jeton ;
+      l'autorisation (par sa clé ou par la fonction du geste), la cible d'un geste à jeton (portée et autorisation,
+      les mêmes contrôles pour une demande neuve et pour un rejeu), le jeton (même jeton, même compte, même geste,
+      même empreinte : le résultat déjà enregistré, sans rien écrire ; sinon refus.jeton.autre_demande), l'action,
+      l'inscription du jeton (le résultat sous son nom polymorphe) ;
    7. écrit ou efface la session, pour les seuls gestes qui la changent ;
    8. annonce le numéro de la transaction aux autres onglets ;
-   9. rend { ok: true, resultat, rejoue, confirmation } (le résultat sans la session) ou
-      { ok: false, refus: { cle_message, parametres, regle } }.
+   9. rend { ok: true, resultat, rejoue, confirmation } ou { ok: false, refus: { cle_message, parametres, regle } } ;
+      le résultat, sans la session, désigne sa ligne par { type (son nom polymorphe, ou le nom de sa table quand elle
+      n'en a pas), uuid }, jamais par son id, et aucune réponse ne porte une clé « id », une clé qui finit par « _id » ni
+      une colonne secrète (cahier/2, « Désignation d'une ligne ») : le résultat se vérifie dans la transaction, qu'une
+      telle clé annule, puis la réponse entière ; une erreur du code, rendue en refus.base.structure.
 
    Chaque refus passe par le catalogue des messages, en français : refus d'une règle de la base (refus.<table>.<règle>),
    refus d'une action (refus.<domaine>.<motif>), autorisation manquante (refus.autorisation, avec le libellé de
@@ -153,12 +157,14 @@ const serveur = (() => {
         throw new RefusAutorisation({ autorisation: manquante });
       }
     }
-    const outils = Object.freeze({
+    const base = {
       lire: __base.outils.lirePour(tx, session),
       moi: session.user_id === null ? null : tx.un('users', session.user_id),
       empreinte,
       jeton,
-    });
+    };
+    const cible = definition.cible === null ? null : definition.cible(tx, donnees, session, Object.freeze({ ...base, cible: null }));
+    const outils = Object.freeze({ ...base, cible });
     let trace = null;
     if (definition.jeton !== null) {
       const portee = porteeDuJeton(definition, session);
@@ -168,14 +174,10 @@ const serveur = (() => {
         if (deja.empreinte_demande !== empreinte || deja.user_id !== session.user_id || deja.action !== geste) {
           throw new RefusMetier({ cle_message: 'refus.jeton.autre_demande' });
         }
-        const resultat = definition.rejouer === null ? { type: deja.resultat_type, id: deja.resultat_id } : definition.rejouer(tx, deja, session, outils);
-        return { resultat, rejoue: true };
+        return { resultat: publier(tx, geste, definition.rejouer(tx, deja, donnees, session, outils)), rejoue: true };
       }
     }
     const resultat = definition.action(tx, donnees, session, outils);
-    if (resultat === null || typeof resultat !== 'object' || Array.isArray(resultat)) {
-      throw new ErreurTechnique(`${geste} : l'action rend un objet`, { motif: 'gestes' });
-    }
     if (trace !== null) {
       tx.inserer(trace.table, {
         [trace.colonne]: trace.valeur,
@@ -183,18 +185,45 @@ const serveur = (() => {
         action: geste,
         user_id: session.user_id,
         empreinte_demande: empreinte,
-        resultat_type: typeof resultat.type === 'string' ? resultat.type : null,
-        resultat_id: Number.isSafeInteger(resultat.id) ? resultat.id : null,
+        resultat_type: __base.polymorphes.nomDe(resultat.type),
+        resultat_id: resultat.id,
         created_at: tx.maintenant(),
       });
     }
-    return { resultat, rejoue: false };
+    return { resultat: publier(tx, geste, resultat), rejoue: false };
   }
 
-  function sansSession(resultat) {
-    const copie = { ...resultat };
-    delete copie.session;
-    return Object.freeze(copie);
+  /** Le type d'une table dans une réponse : son nom polymorphe (cahier/2), ou son nom quand elle n'en a pas. */
+  function typePublic(table) {
+    return Object.values(SCHEMA.nomsPolymorphes).includes(table) ? __base.polymorphes.nomDe(table) : table;
+  }
+
+  /**
+   * Le résultat d'une action tel que la réponse le porte, vérifié dans la transaction (une clé interdite annule tout) :
+   * { type (table), id, ... } devient { type (typePublic), uuid, ... } ; la session, que seule la plume lit, reste à part.
+   */
+  function publier(tx, geste, resultat) {
+    if (resultat === null || typeof resultat !== 'object' || Array.isArray(resultat) || typeof resultat.type !== 'string' || resultat.id === undefined) {
+      throw new ErreurTechnique(`${geste} : l'action rend un objet { type, id, ... }`, { motif: 'gestes' });
+    }
+    const { type, id, session, ...autres } = resultat;
+    const colonne = __base.lectures.designation(type);
+    const ligne = colonne === null ? null : tx.un(type, id);
+    if (ligne === null) {
+      throw new ErreurTechnique(`${geste} : le résultat ${type} n'a pas d'uuid`, { motif: 'gestes' });
+    }
+    const publie = Object.freeze({ type: typePublic(type), uuid: ligne[colonne], ...autres });
+    __base.sortie.verifier(publie, `résultat de ${geste}`);
+    return { publie, session: session === undefined ? null : session };
+  }
+
+  /** La réponse, vérifiée : aucune clé interdite (id, *_id, colonne secrète) n'en sort ; sinon refus.base.structure. */
+  function reponse(valeur) {
+    try {
+      return Object.freeze(__base.sortie.verifier(valeur, 'réponse du serveur'));
+    } catch (erreur) {
+      return Object.freeze({ ok: false, refus: structure({ message: erreur && erreur.message }) });
+    }
   }
 
   async function traiter(geste, donnees, options) {
@@ -215,7 +244,7 @@ const serveur = (() => {
       if (definition.jeton !== null && (typeof jeton !== 'string' || !UUID.test(jeton))) {
         throw new ErreurTechnique(`${geste} : jeton absent ou mal formé`, { motif: 'jeton' });
       }
-      const session = Session.courante();
+      const session = __base.session.courante();
       verifierLEspace(definition, session);
       if (typeof definition.autorisation === 'string') {
         verifierLAutorisation(__base.moteur(), session, definition.autorisation);
@@ -231,22 +260,21 @@ const serveur = (() => {
         sortie = executer(tx, definition, geste, completes, empreinte, jeton);
         return sortie.resultat;
       }));
-      const resultat = sortie.resultat;
+      const { publie, session: nouvelleSession } = sortie.resultat;
       if (definition.session) {
-        if (resultat.session === null) {
+        if (nouvelleSession === null) {
           plume.effacer();
         } else {
-          plume.ecrire(resultat.session);
+          plume.ecrire(nouvelleSession);
         }
       }
       if (ecrit.n !== null && annonce !== null) {
         annonce(ecrit.n);
       }
-      const publie = sansSession(resultat);
       const confirmation = definition.confirmation === null ? null : definition.confirmation(publie, donnees);
-      return Object.freeze({ ok: true, resultat: publie, rejoue: sortie.rejoue, confirmation: confirmation === null ? null : Object.freeze(confirmation) });
+      return reponse({ ok: true, resultat: publie, rejoue: sortie.rejoue, confirmation: confirmation === null ? null : Object.freeze(confirmation) });
     } catch (erreur) {
-      return Object.freeze({ ok: false, refus: refusDe(erreur) });
+      return reponse({ ok: false, refus: refusDe(erreur) });
     }
   }
 

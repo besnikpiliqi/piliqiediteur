@@ -19,7 +19,7 @@
     "deconnexion": {
       "regle": "Tout compte connecté se déconnecte ; sans session, il n'y a rien à fermer.",
       "defaut": "permis",
-      "comptes": { "public": "page.introuvable" }
+      "comptes": { "public": "page.introuvable", "MC@C2": "page.introuvable" }
     },
     "compte.creer": {
       "regle": "comptes-et-equipe.md, « Vendeurs et observateurs » : seuls le propriétaire et un responsable de l'établissement les créent ; un administrateur ne crée ni ne gère jamais les vendeurs et les observateurs. Geste de l'espace de la société ou du panneau.",
@@ -151,7 +151,7 @@
       "comptes": {
         "P@societe": "permis", "PV@societe": "permis",
         "AT@societe": "refus.autorisation:proprietaire", "AS@societe": "refus.autorisation:proprietaire", "EC@societe": "refus.autorisation:proprietaire",
-        "public": "page.introuvable"
+        "public": "page.introuvable", "MC@C2": "page.introuvable"
       }
     },
     "administrateur.portee": {
@@ -160,7 +160,7 @@
       "comptes": {
         "P@societe": "permis", "PV@societe": "page.introuvable",
         "AT@societe": "refus.autorisation:proprietaire", "AS@societe": "refus.autorisation:proprietaire", "EC@societe": "refus.autorisation:proprietaire",
-        "public": "page.introuvable"
+        "public": "page.introuvable", "MC@C2": "page.introuvable"
       }
     },
     "etablissement.creer": {
@@ -171,7 +171,7 @@
         "AT@societe": "permis",
         "AS@societe": "refus.autorisation:societe.etablissements.gerer", "EC@societe": "refus.autorisation:societe.etablissements.gerer",
         "CP@cabinet": "refus.etablissements.siret_hors_du_siren", "MC@cabinet": "refus.autorisation:societe.etablissements.gerer",
-        "public": "page.introuvable"
+        "public": "page.introuvable", "MC@C2": "page.introuvable"
       }
     },
     "etablissement.modifier": {

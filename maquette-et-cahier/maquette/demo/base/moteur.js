@@ -74,6 +74,8 @@ const Moteur = (() => {
   };
   const UUID = /^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$/;
   const SORTES_DE_CHANGEMENT = ['insertion', 'modification', 'suppression', 'vidage'];
+  /* La clé du compteur des tirages parmi les compteurs : jamais un nom de table (un nom de table commence par une lettre). */
+  const TIRAGES = '@tirages';
 
   function technique(texte, detail) {
     return new ErreurTechnique(texte, detail);
@@ -361,8 +363,11 @@ const Moteur = (() => {
 
   /**
    * Crée un moteur vide pour `schema` (SCHEMA), dont seules les tables `enService` s'écrivent.
-   * options.maintenant() rend l'instant courant (ISO, UTC) ; options.uuid(table, id), facultatif, remplit la colonne
-   * `uuid` d'une ligne qui n'en donne pas. Refuse de démarrer (ErreurTechnique) sur une cascade, un déclencheur sans
+   * options.maintenant() rend l'instant courant (ISO, UTC) ; options.tirage(n), facultatif, rend le tirage numéro n
+   * (64 chiffres hexadécimaux), tiré d'une graine secrète du jeu de données, jamais de l'id ni de la demande : le
+   * moteur en remplit la colonne `uuid` d'une ligne qui n'en donne pas, et les gestes en tirent par tx.tirer() et
+   * tx.uuid(). Le compteur des tirages (TIRAGES) avance comme les compteurs d'identité, même après une annulation, et
+   * se garde avec eux (IndexedDB). Refuse de démarrer (ErreurTechnique) sur une cascade, un déclencheur sans
    * code, une famille pas encore codée ou un registre qui ne colle pas au schéma.
    */
   function creer(schema, enService, options = {}) {
@@ -380,8 +385,8 @@ const Moteur = (() => {
     if (typeof options.maintenant !== 'function') {
       throw technique('le moteur reçoit son horloge : options.maintenant()');
     }
-    if (options.uuid !== undefined && typeof options.uuid !== 'function') {
-      throw technique('options.uuid est une fonction');
+    if (options.tirage !== undefined && typeof options.tirage !== 'function') {
+      throw technique('options.tirage est une fonction');
     }
     const ecarts = DECLENCHEURS.ecartsAuSchema(schema);
     if (ecarts.length > 0) {
@@ -411,6 +416,9 @@ const Moteur = (() => {
 
     const etats = new Map([...compilees].map(([table, compilee]) => [table, etatVide(compilee)]));
     const compteurs = new Map([...compilees].filter(([, compilee]) => compilee.identite !== null).map(([table]) => [table, 0]));
+    if (options.tirage !== undefined) {
+      compteurs.set(TIRAGES, 0);
+    }
     const caches = new Map();
     let transactionOuverte = false;
     let enAttente = null;
@@ -424,6 +432,25 @@ const Moteur = (() => {
         throw technique(`table pas encore en service : ${table}`, { table, motif: 'hors_service' });
       }
       return compilee === undefined ? null : compilee;
+    }
+
+    /** Le tirage suivant (64 chiffres hexadécimaux) ; sans options.tirage, le moteur ne tire rien. */
+    function tirer() {
+      if (options.tirage === undefined) {
+        throw technique('ce moteur ne tire rien : options.tirage manque', { motif: 'tirage' });
+      }
+      const numero = compteurs.get(TIRAGES) + 1;
+      compteurs.set(TIRAGES, numero);
+      const hex = options.tirage(numero);
+      if (typeof hex !== 'string' || !/^[0-9a-f]{64}$/u.test(hex)) {
+        throw technique('options.tirage(n) rend 64 chiffres hexadécimaux', { motif: 'tirage' });
+      }
+      return hex;
+    }
+
+    /** Un uuid (version 4) tiré par tirer(). */
+    function tirerUnUuid() {
+      return Empreinte.uuidDuTirage(tirer());
     }
 
     function horloge() {
@@ -622,8 +649,8 @@ const Moteur = (() => {
           valeur = brute[colonne];
         } else if (Object.prototype.hasOwnProperty.call(valeurs, colonne)) {
           valeur = valeurs[colonne];
-        } else if (colonne === 'uuid' && definition.type === 'uuid' && options.uuid !== undefined) {
-          valeur = options.uuid(compilee.nom, compilee.identite === null ? null : brute[compilee.identite]);
+        } else if (colonne === 'uuid' && definition.type === 'uuid' && options.tirage !== undefined) {
+          valeur = tirerUnUuid();
         } else {
           valeur = definition.defaut;
         }
@@ -817,6 +844,8 @@ const Moteur = (() => {
         un: garder((table, cle) => unDans(etatTx, table, cle)),
         numeroSuivant: garder((etablissementId, typeDocument, cleDePeriode) => numeroSuivant(etatTx, etablissementId, typeDocument, cleDePeriode)),
         maintenant: () => etatTx.maintenant,
+        tirer: garder(() => tirer()),
+        uuid: garder(() => tirerUnUuid()),
       });
     }
 
@@ -1012,7 +1041,7 @@ const Moteur = (() => {
       return compilee === null ? null : etats.get(table).lignes.get(cleCanonique(compilee, cle)) || null;
     }
 
-    /** Les compteurs d'identité de chaque table en service qui en a un (pour IndexedDB). */
+    /** Les compteurs d'identité de chaque table en service qui en a un, et celui des tirages (pour IndexedDB). */
     function lesCompteurs() {
       return Object.freeze(Object.fromEntries(compteurs));
     }
@@ -1024,7 +1053,7 @@ const Moteur = (() => {
       }
       Object.entries(valeurs).forEach(([table, valeur]) => {
         if (!compteurs.has(table)) {
-          throw technique(`fixerCompteurs : ${table} n'a pas de compteur d'identité en service`);
+          throw technique(`fixerCompteurs : ${table} n'a pas de compteur d'identité en service, ni de tirages`);
         }
         if (!Number.isSafeInteger(valeur) || valeur < compteurs.get(table)) {
           throw technique(`fixerCompteurs : le compteur de ${table} ne recule jamais`);
@@ -1047,5 +1076,5 @@ const Moteur = (() => {
     });
   }
 
-  return Object.freeze({ creer });
+  return Object.freeze({ creer, TIRAGES });
 })();

@@ -1,6 +1,9 @@
 /* La construction publique (build.py --publique, plan 1.2) : la page se charge sans erreur, PUBLIQUE vaut vrai, aucun
    encadré « Écran proposé », aucun menu « Proposé · cahier des charges » ; la construction de travail (piliqi-demo.html)
-   garde les deux ; window.__piliqi n'existe qu'avec ?test=1, dans les deux constructions. Usage : node tests/publique.js piliqi-demo-publique.html piliqi-demo.html */
+   garde les deux. La page publique n'a jamais de mode test : ni window.__piliqi, ni ?horloge=, ni Horloge.avancer,
+   même avec ?test=1 ; la page de travail ouvre les trois avec ?test=1 seulement. Dans les deux, « Qui regarde »
+   (Demonstration.comptes) désigne chaque compte et sa société par leur uuid, jamais par un id (isolation-et-lectures.md).
+   Usage : node tests/publique.js piliqi-demo-publique.html piliqi-demo.html */
 const { chromium } = require('playwright');
 (async () => {
   const [, , publique, travail] = process.argv;
@@ -23,20 +26,49 @@ const { chromium } = require('playwright');
     await page.close();
     return r;
   }
+  const HORLOGE_DEMANDEE = '2030-06-01T10:00:00.000Z';
+  const ANCRE = '2027-12-03T08:12:00.000Z';
   async function accesDesTests(fichier, adresse) {
     const page = await browser.newPage();
     page.on('pageerror', e => erreurs.push(fichier + ' pageerror: ' + e.message));
     await page.goto('file://' + fichier + adresse);
     await page.waitForTimeout(300);
-    const r = await page.evaluate(() => ({ piliqi: typeof window.__piliqi, horloge: typeof window.__piliqi === 'object' && typeof window.__piliqi.horloge === 'object' }));
+    const r = await page.evaluate(async () => {
+      const etat = await Demonstration.prete();
+      let avance = null;
+      try { Horloge.avancer(0); avance = true; } catch (e) { avance = false; }
+      const interdites = (objet) => Object.keys(objet).filter(cle => cle === 'id' || cle.endsWith('_id'));
+      const comptes = Demonstration.comptes();
+      return {
+        piliqi: typeof window.__piliqi,
+        horloge: typeof window.__piliqi === 'object' && typeof window.__piliqi.horloge === 'object',
+        modeTest: etat.mode_test,
+        maintenant: Horloge.maintenant(),
+        avance,
+        comptes: comptes.length,
+        clesInterdites: [...new Set(comptes.flatMap(interdites))],
+        sansUuid: comptes.filter(c => !/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/.test(c.uuid) || !/^[0-9a-f-]{36}$/.test(c.societe)).length,
+      };
+    });
     await page.close();
     return r;
   }
   for (const [nom, fichier] of [['publique', publique], ['de travail', travail]]) {
-    verif(`la page ${nom} n'ouvre pas window.__piliqi hors du mode test`, (await accesDesTests(fichier, '')).piliqi === 'undefined');
+    const sans = await accesDesTests(fichier, '');
+    verif(`la page ${nom} n'ouvre pas window.__piliqi hors du mode test`, sans.piliqi === 'undefined');
+    verif(`la page ${nom} n'avance pas l'horloge hors du mode test`, sans.avance === false && sans.modeTest === false);
     verif(`la page ${nom} n'ouvre pas window.__piliqi avec un autre paramètre que test=1`, (await accesDesTests(fichier, '?test=0')).piliqi === 'undefined');
-    verif(`la page ${nom} ouvre window.__piliqi (et son horloge) en mode test`, (await accesDesTests(fichier, '?test=1')).horloge === true);
+    verif(`« Qui regarde » de la page ${nom} désigne chaque compte et sa société par leur uuid, sans id`, sans.comptes > 0 && sans.clesInterdites.length === 0 && sans.sansUuid === 0, JSON.stringify(sans));
   }
+  const publiqueEnTest = await accesDesTests(publique, `?test=1&horloge=${HORLOGE_DEMANDEE}`);
+  verif('la page publique n\'ouvre pas window.__piliqi, même avec ?test=1', publiqueEnTest.piliqi === 'undefined', JSON.stringify(publiqueEnTest));
+  verif('la page publique n\'a pas de mode test, même avec ?test=1', publiqueEnTest.modeTest === false);
+  verif('la page publique ignore ?horloge=, même avec ?test=1', publiqueEnTest.maintenant === ANCRE, publiqueEnTest.maintenant);
+  verif('la page publique n\'avance pas l\'horloge, même avec ?test=1', publiqueEnTest.avance === false);
+  const travailEnTest = await accesDesTests(travail, `?test=1&horloge=${HORLOGE_DEMANDEE}`);
+  verif('la page de travail ouvre window.__piliqi (et son horloge) en mode test', travailEnTest.horloge === true && travailEnTest.modeTest === true, JSON.stringify(travailEnTest));
+  verif('la page de travail suit ?horloge= en mode test', travailEnTest.maintenant === HORLOGE_DEMANDEE, travailEnTest.maintenant);
+  verif('la page de travail avance l\'horloge en mode test', travailEnTest.avance === true);
   const p = await observer(publique);
   verif('la page publique a PUBLIQUE = vrai', p.publique === true);
   verif('le menu du cabinet n\'a pas « Proposé · cahier des charges »', !p.cabMenu.menu);

@@ -619,7 +619,9 @@ test('appliquer : le journal du monde, rejoué sur un moteur neuf, redonne les m
   assert.equal(photo(neuf), photo(premier.moteur));
   Object.entries(neuf.compteurs()).forEach(([nomDeTable, valeur]) => {
     assert.ok(valeur <= premier.moteur.compteurs()[nomDeTable], nomDeTable);
-    assert.ok(valeur >= Math.max(0, ...neuf.lignes(nomDeTable).map((ligne) => ligne.id)), nomDeTable);
+    if (nomDeTable !== premier.base.Moteur.TIRAGES) {
+      assert.ok(valeur >= Math.max(0, ...neuf.lignes(nomDeTable).map((ligne) => ligne.id)), nomDeTable);
+    }
   });
 });
 

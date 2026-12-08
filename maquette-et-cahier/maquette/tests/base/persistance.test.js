@@ -41,7 +41,7 @@ function compteur(plateau, table) {
 }
 
 async function suspendreObsA1(plateau) {
-  const reponse = await plateau.appeler('compte.suspendre', { user_id: plateau.ids.obsA1 });
+  const reponse = await plateau.appeler('compte.suspendre', { compte: plateau.uuids.obsA1 });
   assert.equal(reponse.ok, true, JSON.stringify(reponse));
   return reponse;
 }
@@ -82,8 +82,8 @@ test('rechargement : la surcouche rejouée sur les lignes fictives redonne les m
   const premier = await onglet(disque, { session: 'P@societe' });
   assert.deepEqual(premier.ouverture, { mode: 'indexeddb', remise_a_zero: null, motif_du_repli: null, bandeau: null, jour_ancre: '2027-12-03', ancre_horloge: '2027-12-03T08:12:00.000Z' });
   await suspendreObsA1(premier);
-  const creation = await premier.appeler('compte.creer', { role: 'vendeur', etablissement_id: premier.ids.A1, nom: 'Nina Nouvelle' }, { jeton: uuidFictif(300) });
-  assert.equal((await premier.appeler('autorisations.cocher', { user_id: creation.resultat.id, autorisations: ['client.view'] })).ok, true);
+  const creation = await premier.appeler('compte.creer', { role: 'vendeur', etablissement: premier.uuids.A1, nom: 'Nina Nouvelle' }, { jeton: uuidFictif(300) });
+  assert.equal((await premier.appeler('autorisations.cocher', { compte: creation.resultat.uuid, autorisations: ['client.view'] })).ok, true);
   assert.equal(premier.page.Persistance.numero(), 3);
   assert.equal(meta(disque).n, 3);
   assert.deepEqual(disque.contenu(BASE, 'journal').map(([cle]) => cle), [1, 2, 3]);
@@ -92,11 +92,11 @@ test('rechargement : la surcouche rejouée sur les lignes fictives redonne les m
   assert.equal(recharge.ouverture.remise_a_zero, null);
   assert.equal(recharge.photo(), premier.photo());
   assert.deepEqual(simple(recharge.moteur().compteurs()), simple(premier.moteur().compteurs()));
-  assert.equal(recharge.page.Session.courante().user_id, recharge.ids.pA);
+  assert.equal(recharge.page.__base.session.courante().user_id, recharge.ids.pA);
   assert.equal(recharge.page.Persistance.numero(), 3);
-  const rejeu = await recharge.appeler('compte.creer', { role: 'vendeur', etablissement_id: recharge.ids.A1, nom: 'Nina Nouvelle' }, { jeton: uuidFictif(300) });
+  const rejeu = await recharge.appeler('compte.creer', { role: 'vendeur', etablissement: recharge.uuids.A1, nom: 'Nina Nouvelle' }, { jeton: uuidFictif(300) });
   assert.equal(rejeu.rejoue, true);
-  assert.equal(rejeu.resultat.id, creation.resultat.id);
+  assert.equal(rejeu.resultat.uuid, creation.resultat.uuid);
   assert.deepEqual([...premier.consignes, ...recharge.consignes], []);
 });
 
@@ -104,7 +104,7 @@ test('le journal du disque, rejoué sur un moteur neuf du monde, redonne les mê
   const disque = fauxIndexedDB();
   const plateau = await onglet(disque, { session: 'P@societe' });
   await suspendreObsA1(plateau);
-  assert.equal((await plateau.appeler('etablissement.fermer', { etablissement_id: plateau.ids.A2, motif: 'temporaire', mot_de_passe: 'Demonstration-pA' })).ok, true);
+  assert.equal((await plateau.appeler('etablissement.fermer', { etablissement: plateau.uuids.A2, motif: 'temporaire', mot_de_passe: 'Demonstration-pA' })).ok, true);
   const neuf = await ouvrirUnePage();
   disque.contenu(BASE, 'journal').forEach(([, entree]) => neuf.moteur().appliquer(entree.changements));
   assert.equal(neuf.photo(), plateau.photo());
@@ -114,7 +114,8 @@ test('une autre version du schéma, ou d\'autres données, remet tout à zéro e
   for (const changement of [{ versionSchema: 'une-autre-version' }, { empreinteDonnees: 'd-autres-donnees' }]) {
     const disque = fauxIndexedDB();
     const premier = await onglet(disque, { session: 'P@societe' });
-    const creation = await premier.appeler('compte.creer', { role: 'vendeur', etablissement_id: premier.ids.A1, nom: 'Nina Nouvelle' }, { jeton: uuidFictif(300) });
+    const creation = await premier.appeler('compte.creer', { role: 'vendeur', etablissement: premier.uuids.A1, nom: 'Nina Nouvelle' }, { jeton: uuidFictif(300) });
+    const idCree = premier.idDe('users', creation.resultat.uuid);
     const generation = meta(disque).generation;
     const nouveau = await onglet(disque, { ...changement, stockage: premier.stockage });
     assert.equal(nouveau.ouverture.remise_a_zero, 'version');
@@ -124,8 +125,8 @@ test('une autre version du schéma, ou d\'autres données, remet tout à zéro e
     assert.equal(meta(disque).n, 0);
     assert.deepEqual(disque.contenu(BASE, 'lignes'), []);
     assert.deepEqual(disque.contenu(BASE, 'journal'), []);
-    assert.ok(compteur(nouveau, 'users') >= creation.resultat.id, 'un identifiant donné ne revient jamais');
-    assert.equal(nouveau.page.Session.courante().user_id, nouveau.ids.pA, 'la session d\'un compte du monde tient encore');
+    assert.ok(compteur(nouveau, 'users') >= idCree, 'un identifiant donné ne revient jamais');
+    assert.equal(nouveau.page.__base.session.courante().user_id, nouveau.ids.pA, 'la session d\'un compte du monde tient encore');
   }
 });
 
@@ -150,7 +151,7 @@ test('quota dépassé : refus.base.quota, rien n\'a changé, ni en mémoire ni s
     const photo = plateau.photo();
     const disqueAvant = JSON.stringify(['meta', 'lignes', 'journal'].map((compartiment) => disque.contenu(BASE, compartiment)));
     disque.regler({ quota: ecrituresPermises });
-    const reponse = await plateau.appeler('compte.suspendre', { user_id: plateau.ids.obsA1 });
+    const reponse = await plateau.appeler('compte.suspendre', { compte: plateau.uuids.obsA1 });
     assert.deepEqual(reponse, { ok: false, refus: { cle_message: 'refus.base.quota', parametres: {}, regle: null } });
     assert.match(plateau.texte(reponse.refus), /stockage de votre navigateur est plein/u);
     assert.equal(plateau.photo(), photo);
@@ -166,9 +167,9 @@ test('quota dépassé : refus.base.quota, rien n\'a changé, ni en mémoire ni s
 test('un geste refusé n\'écrit rien sur le disque ; un rejeu non plus', async () => {
   const disque = fauxIndexedDB();
   const plateau = await onglet(disque, { session: 'P@societe' });
-  assert.equal((await plateau.appeler('compte.reactiver', { user_id: plateau.ids.obsA1 })).refus.cle_message, 'refus.comptes.pas_suspendu');
+  assert.equal((await plateau.appeler('compte.reactiver', { compte: plateau.uuids.obsA1 })).refus.cle_message, 'refus.comptes.pas_suspendu');
   assert.equal(meta(disque).n, 0);
-  const donnees = { role: 'vendeur', etablissement_id: plateau.ids.A1, nom: 'Nina Nouvelle' };
+  const donnees = { role: 'vendeur', etablissement: plateau.uuids.A1, nom: 'Nina Nouvelle' };
   await plateau.appeler('compte.creer', donnees, { jeton: uuidFictif(300) });
   assert.equal((await plateau.appeler('compte.creer', donnees, { jeton: uuidFictif(300) })).rejoue, true);
   assert.equal(meta(disque).n, 1);
@@ -179,19 +180,39 @@ test('le journal garde les mille dernières transactions ; un onglet en retard d
   const premier = await onglet(disque, { session: 'P@societe' });
   const enRetard = await onglet(disque, { session: 'P@A1' });
   for (let rang = 0; rang < 1001; rang += 1) {
-    const reponse = await premier.appeler(rang % 2 === 0 ? 'compte.suspendre' : 'compte.reactiver', { user_id: premier.ids.obsA1 });
+    const reponse = await premier.appeler(rang % 2 === 0 ? 'compte.suspendre' : 'compte.reactiver', { compte: premier.uuids.obsA1 });
     assert.equal(reponse.ok, true);
   }
   const cles = disque.contenu(BASE, 'journal').map(([cle]) => cle);
   assert.equal(cles.length, 1000);
   assert.deepEqual([cles[0], cles[cles.length - 1]], [2, 1001]);
   assert.equal(enRetard.page.Persistance.numero(), 0);
-  const reponse = await enRetard.appeler('compte.reactiver', { user_id: enRetard.ids.obsA1 });
+  const reponse = await enRetard.appeler('compte.reactiver', { compte: enRetard.uuids.obsA1 });
   assert.equal(reponse.ok, true, JSON.stringify(reponse));
   assert.equal(enRetard.page.Persistance.numero(), 1002);
   const recharge = await onglet(disque);
   assert.equal(enRetard.photo(), recharge.photo());
   assert.equal(enRetard.moteur().un('users', enRetard.ids.obsA1).statut, 'actif');
+});
+
+test('un trou dans le journal du disque : l\'onglet en retard ne rejoue pas la suite, il relit toute la surcouche', async () => {
+  const disque = fauxIndexedDB();
+  const premier = await onglet(disque, { session: 'P@societe' });
+  const enRetard = await onglet(disque, { session: 'P@A1' });
+  await suspendreObsA1(premier);
+  assert.equal((await premier.appeler('etablissement.fermer', { etablissement: premier.uuids.A2, motif: 'temporaire', mot_de_passe: 'Demonstration-pA' })).ok, true);
+  assert.equal((await premier.appeler('compte.suspendre', { compte: premier.uuids.vendA1 })).ok, true);
+  assert.deepEqual(disque.contenu(BASE, 'journal').map(([cle]) => cle), [1, 2, 3]);
+  disque.effacerDirectement(BASE, 'journal', 2);
+  assert.equal(enRetard.page.Persistance.numero(), 0);
+  const reponse = await enRetard.appeler('compte.reactiver', { compte: enRetard.uuids.obsA1 });
+  assert.equal(reponse.ok, true, JSON.stringify(reponse));
+  assert.equal(enRetard.moteur().un('etablissements', enRetard.ids.A2).statut, 'ferme', 'la fermeture de A2, dans l\'entrée effacée, est relue');
+  assert.equal(enRetard.moteur().un('users', enRetard.ids.vendA1).statut, 'suspendu');
+  assert.equal(enRetard.page.Persistance.numero(), 4);
+  const recharge = await onglet(disque);
+  assert.equal(enRetard.photo(), recharge.photo());
+  assert.deepEqual([...premier.consignes, ...enRetard.consignes], []);
 });
 
 test('deux onglets : l\'annonce fait rattraper l\'autre, avec l\'origine « onglet »', async () => {
@@ -208,7 +229,7 @@ test('deux onglets : l\'annonce fait rattraper l\'autre, avec l\'origine « ongl
   assert.deepEqual(vus, [1]);
   assert.equal(second.photo(), premier.photo());
   assert.deepEqual(second.appels(), [{ geste: 'onglet.rattraper', origine: 'onglet' }]);
-  const reponse = await second.appeler('compte.suspendre', { user_id: second.ids.obsA1 });
+  const reponse = await second.appeler('compte.suspendre', { compte: second.uuids.obsA1 });
   assert.equal(reponse.refus.cle_message, 'refus.comptes.pas_actif');
 });
 
@@ -217,7 +238,7 @@ test('deux onglets : le même jeton en même temps crée un seul compte', async 
   const canal = fauxBroadcastChannel();
   const premier = await onglet(disque, { session: 'P@societe', canal });
   const second = await onglet(disque, { session: 'P@societe', canal });
-  const donnees = { role: 'vendeur', etablissement_id: premier.ids.A1, nom: 'Nina Nouvelle' };
+  const donnees = { role: 'vendeur', etablissement: premier.uuids.A1, nom: 'Nina Nouvelle' };
   const [a, b] = await Promise.all([
     premier.appeler('compte.creer', donnees, { jeton: uuidFictif(300) }),
     second.appeler('compte.creer', donnees, { jeton: uuidFictif(300) }),
@@ -235,20 +256,49 @@ test('deux onglets : deux créations en même temps prennent des identifiants di
   const premier = await onglet(disque, { session: 'P@societe' });
   const second = await onglet(disque, { session: 'R@A1' });
   const reponses = await Promise.all([
-    premier.appeler('compte.creer', { role: 'vendeur', etablissement_id: premier.ids.A1, nom: 'Nina Nouvelle' }, { jeton: uuidFictif(301) }),
-    second.appeler('compte.creer', { role: 'vendeur', etablissement_id: second.ids.A1, nom: 'Noé Nouveau' }, { jeton: uuidFictif(302) }),
-    premier.appeler('compte.creer', { role: 'observateur', etablissement_id: premier.ids.A1, nom: 'Nadia Nouvelle' }, { jeton: uuidFictif(303) }),
+    premier.appeler('compte.creer', { role: 'vendeur', etablissement: premier.uuids.A1, nom: 'Nina Nouvelle' }, { jeton: uuidFictif(301) }),
+    second.appeler('compte.creer', { role: 'vendeur', etablissement: second.uuids.A1, nom: 'Noé Nouveau' }, { jeton: uuidFictif(302) }),
+    premier.appeler('compte.creer', { role: 'observateur', etablissement: premier.uuids.A1, nom: 'Nadia Nouvelle' }, { jeton: uuidFictif(303) }),
   ]);
   reponses.forEach((reponse) => assert.equal(reponse.ok, true, JSON.stringify(reponse)));
-  const ids = reponses.map((reponse) => reponse.resultat.id);
+  const ids = reponses.map((reponse, rang) => [premier, second, premier][rang].idDe('users', reponse.resultat.uuid));
   assert.equal(new Set(ids).size, 3);
   assert.equal(new Set(reponses.map((reponse) => reponse.resultat.identifiant)).size, 3);
   assert.deepEqual([...ids].sort((x, y) => x - y), ids);
   assert.equal(meta(disque).n, 3);
-  assert.equal((await second.appeler('compte.suspendre', { user_id: reponses[2].resultat.id })).ok, true, 'le geste a d\'abord rattrapé la création de l\'autre onglet');
-  assert.equal(second.moteur().un('users', reponses[2].resultat.id).statut, 'suspendu');
+  assert.equal((await second.appeler('compte.suspendre', { compte: reponses[2].resultat.uuid })).ok, true, 'le geste a d\'abord rattrapé la création de l\'autre onglet');
+  assert.equal(second.moteur().un('users', ids[2]).statut, 'suspendu');
   const recharge = await onglet(disque);
   assert.equal(recharge.photo(), second.photo());
+});
+
+test('deux onglets : un rattrapage qui échoue garde son erreur, sans promesse rejetée ; le suivant rattrape tout', async () => {
+  const disque = fauxIndexedDB();
+  const canal = fauxBroadcastChannel();
+  const premier = await onglet(disque, { session: 'P@societe', canal });
+  const second = await onglet(disque, { session: 'P@A1', canal });
+  const rejets = [];
+  const surveiller = (raison) => rejets.push(raison);
+  process.on('unhandledRejection', surveiller);
+  try {
+    const compteur = second.page.globalThis.__appelsServeur;
+    second.page.globalThis.__appelsServeur = Object.freeze({ push: () => { throw new Error('compteur indisponible'); } });
+    assert.equal((await premier.appeler('compte.suspendre', { compte: premier.uuids.vendA1 })).ok, true);
+    await laisserPasser();
+    assert.deepEqual(simple(second.page.Onglets.erreur()), { message: 'compteur indisponible' });
+    assert.equal(second.consignes.length, 1);
+    assert.equal(second.consignes[0][0], 'PILIQI (démonstration) : le rattrapage des onglets a échoué');
+    assert.equal(second.moteur().un('users', second.ids.vendA1).statut, 'actif', 'rien n\'est rattrapé');
+    second.page.globalThis.__appelsServeur = compteur;
+    assert.equal(await second.page.Onglets.rattraper(), 1);
+    assert.equal(second.page.Onglets.erreur(), null);
+    assert.equal(second.moteur().un('users', second.ids.vendA1).statut, 'suspendu');
+    assert.equal(second.photo(), premier.photo());
+    await laisserPasser();
+    assert.deepEqual(rejets, []);
+  } finally {
+    process.off('unhandledRejection', surveiller);
+  }
 });
 
 test('deux onglets sans BroadcastChannel : rattrapage au retour sur l\'onglet, et au début de chaque geste', async () => {
@@ -267,8 +317,8 @@ test('deux onglets sans BroadcastChannel : rattrapage au retour sur l\'onglet, e
   await laisserPasser();
   assert.equal(second.photo(), premier.photo());
   assert.equal(premier.page.Persistance.numero(), 1);
-  assert.equal((await premier.appeler('compte.reactiver', { user_id: premier.ids.obsA1 })).ok, true);
-  const reponse = await second.appeler('compte.reactiver', { user_id: second.ids.obsA1 });
+  assert.equal((await premier.appeler('compte.reactiver', { compte: premier.uuids.obsA1 })).ok, true);
+  const reponse = await second.appeler('compte.reactiver', { compte: second.uuids.obsA1 });
   assert.equal(reponse.refus.cle_message, 'refus.comptes.pas_suspendu', 'le geste a d\'abord rattrapé l\'autre onglet');
 });
 
@@ -277,10 +327,10 @@ test('deux onglets : un compte suspendu dans l\'un perd sa session dans l\'autre
   const canal = fauxBroadcastChannel();
   const proprietaire = await onglet(disque, { session: 'P@societe', canal });
   const observateur = await onglet(disque, { session: 'O@A1', canal });
-  assert.equal(observateur.page.Session.courante().user_id, observateur.ids.obsA1);
+  assert.equal(observateur.page.__base.session.courante().user_id, observateur.ids.obsA1);
   await suspendreObsA1(proprietaire);
   await laisserPasser();
-  assert.equal(observateur.page.Session.courante().user_id, null);
+  assert.equal(observateur.page.__base.session.courante().user_id, null);
   assert.equal(observateur.page.Lire.ici('etablissements').length, 0);
 });
 
@@ -289,9 +339,10 @@ test('« Réinitialiser » : tout repart du monde, l\'autre onglet relit tout, a
   const canal = fauxBroadcastChannel();
   const premier = await onglet(disque, { session: 'P@societe', canal });
   const second = await onglet(disque, { canal });
-  const nina = await premier.appeler('compte.creer', { role: 'vendeur', etablissement_id: premier.ids.A1, nom: 'Nina Nouvelle' }, { jeton: uuidFictif(300) });
+  const nina = await premier.appeler('compte.creer', { role: 'vendeur', etablissement: premier.uuids.A1, nom: 'Nina Nouvelle' }, { jeton: uuidFictif(300) });
+  const idDeNina = premier.idDe('users', nina.resultat.uuid);
   await laisserPasser();
-  assert.equal((await second.appeler('connexion.demonstration', { user_id: nina.resultat.id })).ok, true);
+  assert.equal((await second.appeler('connexion.demonstration', { compte: nina.resultat.uuid })).ok, true);
   await laisserPasser();
   const generation = meta(disque).generation;
   const compteurs = premier.moteur().compteurs();
@@ -308,17 +359,17 @@ test('« Réinitialiser » : tout repart du monde, l\'autre onglet relit tout, a
   await laisserPasser();
   assert.equal(second.photo(), monde);
   assert.equal(second.page.Persistance.generation(), generation + 1);
-  assert.equal(second.page.Session.courante().user_id, null, 'la session d\'un compte qui n\'existe plus ne tient plus');
+  assert.equal(second.page.__base.session.courante().user_id, null, 'la session d\'un compte qui n\'existe plus ne tient plus');
 
   TABLES_DU_MODULE_1.forEach((table) => {
     if (compteurs[table] !== undefined) {
       assert.ok(premier.moteur().compteurs()[table] >= compteurs[table], table);
     }
   });
-  const noe = await premier.appeler('compte.creer', { role: 'vendeur', etablissement_id: premier.ids.A1, nom: 'Noé Nouveau' }, { jeton: uuidFictif(301) });
-  assert.ok(noe.resultat.id > nina.resultat.id, 'l\'identifiant de Nina n\'est pas redonné');
+  const noe = await premier.appeler('compte.creer', { role: 'vendeur', etablissement: premier.uuids.A1, nom: 'Noé Nouveau' }, { jeton: uuidFictif(301) });
+  assert.ok(premier.idDe('users', noe.resultat.uuid) > idDeNina, 'l\'identifiant de Nina n\'est pas redonné');
   await laisserPasser();
-  assert.equal(second.page.Session.courante().user_id, null);
+  assert.equal(second.page.__base.session.courante().user_id, null);
   assert.equal(second.photo(), premier.photo());
 });
 
@@ -342,11 +393,12 @@ test('mémoire seule : sans IndexedDB, ou quand il échoue, la démonstration ma
 
 test('« Réinitialiser » en mémoire seule', async () => {
   const plateau = await ouvrirUnePage({ session: 'P@societe' });
-  const creation = await plateau.appeler('compte.creer', { role: 'vendeur', etablissement_id: plateau.ids.A1, nom: 'Nina Nouvelle' }, { jeton: uuidFictif(300) });
+  const creation = await plateau.appeler('compte.creer', { role: 'vendeur', etablissement: plateau.uuids.A1, nom: 'Nina Nouvelle' }, { jeton: uuidFictif(300) });
+  const idCree = plateau.idDe('users', creation.resultat.uuid);
   const resultat = simple(await plateau.page.Persistance.reinitialiser());
   assert.deepEqual(resultat, { mode: 'memoire', bandeau: 'demonstration.reinitialisee', jour_ancre: '2027-12-03', ancre_horloge: '2027-12-03T08:12:00.000Z' });
   assert.equal(plateau.photo(), await photoDuMonde());
-  assert.ok(compteur(plateau, 'users') >= creation.resultat.id);
+  assert.ok(compteur(plateau, 'users') >= idCree);
   const { lignes } = leMonde();
   assert.equal(plateau.moteur().lignes('users').length, lignes.find(([table]) => table === 'users')[1].length);
 });
@@ -354,7 +406,7 @@ test('« Réinitialiser » en mémoire seule', async () => {
 test('« Réinitialiser » attend la fin du geste en cours', async () => {
   const disque = fauxIndexedDB();
   const plateau = await onglet(disque, { session: 'P@societe' });
-  const geste = plateau.appeler('compte.suspendre', { user_id: plateau.ids.obsA1 });
+  const geste = plateau.appeler('compte.suspendre', { compte: plateau.uuids.obsA1 });
   const remise = plateau.page.Persistance.reinitialiser();
   const reponse = await geste;
   await remise;

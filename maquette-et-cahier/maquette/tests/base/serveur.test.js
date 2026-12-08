@@ -3,7 +3,9 @@
    nouveau, action), la traduction de chaque refus par le catalogue (refus.base.structure pour une erreur technique ou
    une clé absente, son détail à la console seulement), l'annulation de tout ce qu'un geste refusé avait écrit, les
    branchements de la persistance, et le déterminisme : deux pages qui jouent la même suite écrivent les mêmes lignes,
-   sans hasard ni heure réelle. Les gestes « essai.* » sont déclarés par le test, dans le catalogue de sa seule page. */
+   sans hasard ni heure réelle. Le résultat désigne sa ligne par { type (nom polymorphe), uuid }, vérifié dans la
+   transaction : aucune clé « id », « *_id » ni colonne secrète ne sort. Les gestes « essai.* » sont déclarés par le
+   test, dans le catalogue de sa seule page ; un geste d'essai à jeton déclare sa cible et son rejeu (AVEC_JETON). */
 'use strict';
 
 const fs = require('node:fs');
@@ -13,8 +15,19 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const { ouvrirUnePage, simple, INSTANT_DU_MONDE } = require('./plateau.js');
 const { fauxIndexedDB } = require('./faux-navigateur.js');
-const { DOSSIER_DE_LA_BASE, FICHIERS_DE_LA_PAGE } = require('./charger.js');
+const { DOSSIER_DE_LA_BASE, FICHIERS_DE_LA_PAGE, chargerLaPage } = require('./charger.js');
 const { uuidFictif } = require('./contexte.js');
+
+/** Les tables des noms polymorphes (cahier/2), pour rejouer un résultat enregistré sous son nom polymorphe. */
+const TABLE_DU_NOM = chargerLaPage().SCHEMA.nomsPolymorphes;
+/**
+ * Ce qu'un geste d'essai à jeton déclare en plus : une cible sans recherche et le rejeu du résultat enregistré (un
+ * geste à jeton contrôle sa cible avant l'action comme avant le rejeu, isolation F1).
+ */
+const AVEC_JETON = Object.freeze({
+  cible: () => null,
+  rejouer: (tx, trace) => ({ type: TABLE_DU_NOM[trace.resultat_type], id: trace.resultat_id }),
+});
 
 const STRUCTURE = Object.freeze({ cle_message: 'refus.base.structure', parametres: {}, regle: null });
 const TEXTE_DE_LA_CONSOLE = 'PILIQI (démonstration) : refus.base.structure';
@@ -91,7 +104,7 @@ test('un geste absent du catalogue, des données qui ne sont pas un objet : refu
 
 test('des données sans prototype, ou d\'une autre page, sont un objet', async () => {
   const plateau = await pageDEssai('P@societe', {
-    'essai.lire_les_donnees': { espace: 'societe', action: (tx, donnees) => ({ type: 'societes', id: 1, vu: donnees.ville }) },
+    'essai.lire_les_donnees': { espace: 'societe', action: (tx, donnees, session) => ({ type: 'societes', id: session.societe_id, vu: donnees.ville }) },
   });
   const sansPrototype = Object.create(null);
   sansPrototype.ville = 'Lyon';
@@ -274,6 +287,7 @@ test('une erreur après des écritures annule toute la transaction ; le compteur
     'essai.ecrire_puis_tomber': {
       espace: 'societe',
       jeton: 'societe',
+      ...AVEC_JETON,
       action: (tx, donnees, session) => {
         tx.modifier('etablissements', donnees.etablissement_id, { ville: 'Lyon' });
         tx.modifier('users', donnees.user_id, { statut: 'suspendu', numero_des_sessions: tx.un('users', donnees.user_id).numero_des_sessions + 1 });
@@ -319,6 +333,7 @@ test('avant : son résultat s\'ajoute aux données ; l\'empreinte du jeton reste
     'essai.avec_un_service': {
       espace: 'societe',
       jeton: 'societe',
+      ...AVEC_JETON,
       avant: async (donnees, session) => {
         vus.push(['avant', donnees.ville, session.user_id]);
         return { ville: donnees.ville.toUpperCase(), reference: `R-${donnees.ville}` };
@@ -326,7 +341,7 @@ test('avant : son résultat s\'ajoute aux données ; l\'empreinte du jeton reste
       action: (tx, donnees, session) => {
         vus.push(['action', donnees.ville, donnees.reference]);
         tx.modifier('etablissements', donnees.etablissement_id, { ville: donnees.ville });
-        return { type: 'etablissements', id: donnees.etablissement_id, societe: session.societe_id };
+        return { type: 'etablissements', id: donnees.etablissement_id, societe: tx.un('societes', session.societe_id).uuid };
       },
     },
     'essai.service_sans_reponse': {
@@ -344,10 +359,11 @@ test('avant : son résultat s\'ajoute aux données ; l\'empreinte du jeton reste
   const [trace] = simple(plateau.moteur().lire('actions_traitees_de_la_societe', (ligne) => ligne.jeton === uuidFictif(21)));
   const attendue = crypto.createHash('sha256').update(plateau.page.Empreinte.json({ geste: 'essai.avec_un_service', donnees })).digest('hex');
   assert.equal(trace.empreinte_demande, attendue);
-  assert.deepEqual([trace.action, trace.user_id, trace.resultat_type, trace.resultat_id], ['essai.avec_un_service', plateau.ids.pA, 'etablissements', plateau.ids.A1]);
+  assert.deepEqual([trace.action, trace.user_id, trace.resultat_type, trace.resultat_id], ['essai.avec_un_service', plateau.ids.pA, 'etablissement', plateau.ids.A1]);
+  assert.deepEqual(reponse.resultat, { type: 'etablissement', uuid: plateau.uuids.A1, societe: plateau.uuids.A });
   const rejeu = await plateau.appeler('essai.avec_un_service', donnees, { jeton: uuidFictif(21) });
   assert.equal(rejeu.rejoue, true);
-  assert.deepEqual(rejeu.resultat, { type: 'etablissements', id: plateau.ids.A1 });
+  assert.deepEqual(rejeu.resultat, { type: 'etablissement', uuid: plateau.uuids.A1 });
   assert.equal(vus.length, 3, 'avant tourne au rejeu (le service est appelé avant la transaction), l\'action non');
   assert.deepEqual((await plateau.appeler('essai.service_sans_reponse', { etablissement_id: plateau.ids.A1 })).resultat.cles, ['etablissement_id']);
 });
@@ -359,6 +375,7 @@ test('avant refuse : rien d\'écrit, le jeton reste libre ; une panne du service
   plateau.page.GESTES.declarer('essai.service_qui_refuse', {
     espace: 'societe',
     jeton: 'societe',
+    ...AVEC_JETON,
     avant: async () => {
       if (reponseDuService === 'refus') {
         throw new RefusMetier({ cle_message: 'refus.comptes.ni_soi_ni_le_proprietaire' });
@@ -400,9 +417,9 @@ test('la file : un appel ne commence qu\'après la fin du précédent, même qua
         ordre.push('lent:libere');
         return null;
       },
-      action: () => {
+      action: (tx, donnees, session) => {
         ordre.push('lent:action');
-        return { type: 'societes', id: 1 };
+        return { type: 'societes', id: session.societe_id };
       },
     },
     'essai.rapide': {
@@ -411,9 +428,9 @@ test('la file : un appel ne commence qu\'après la fin du précédent, même qua
         ordre.push('rapide:avant');
         return null;
       },
-      action: () => {
+      action: (tx, donnees, session) => {
         ordre.push('rapide:action');
-        return { type: 'societes', id: 2 };
+        return { type: 'societes', id: session.societe_id };
       },
     },
     'essai.tombe': {
@@ -447,6 +464,7 @@ test('la session se relit dans la transaction : un compte suspendu entre le cont
     'essai.suspendu_entre_temps': {
       espace: 'etablissement',
       jeton: 'etablissement',
+      ...AVEC_JETON,
       avant: async (donnees, session) => {
         plateau.moteur().transaction((tx) => tx.modifier('users', session.user_id, { statut: 'suspendu', numero_des_sessions: tx.un('users', session.user_id).numero_des_sessions + 1 }));
         return null;
@@ -499,15 +517,50 @@ test('la réponse : ok, résultat sans session, rejoue, confirmation calculée s
         return { cle_message: 'confirmation.deconnexion', parametres: {} };
       },
     },
-    'essai.sans_confirmation': { espace: 'societe', action: () => ({ type: 'societes', id: 3 }) },
+    'essai.sans_confirmation': { espace: 'societe', action: (tx, donnees, session) => ({ type: 'etablissements', id: tx.lire('etablissements', (ligne) => ligne.societe_id === session.societe_id)[0].id }) },
   });
   const reponse = await plateau.appeler('essai.avec_confirmation', { nom: 'Ada' });
   assert.deepEqual(reponse, {
-    ok: true, resultat: { type: 'societes', id: plateau.ids.A, nom: 'Ada' }, rejoue: false, confirmation: { cle_message: 'confirmation.deconnexion', parametres: {} },
+    ok: true, resultat: { type: 'societe', uuid: plateau.uuids.A, nom: 'Ada' }, rejoue: false, confirmation: { cle_message: 'confirmation.deconnexion', parametres: {} },
   });
-  assert.deepEqual(recus, [[['id', 'nom', 'type'], 'Ada']]);
-  assert.deepEqual(await plateau.appeler('essai.sans_confirmation'), { ok: true, resultat: { type: 'societes', id: 3 }, rejoue: false, confirmation: null });
+  assert.deepEqual(recus, [[['nom', 'type', 'uuid'], 'Ada']]);
+  assert.deepEqual(await plateau.appeler('essai.sans_confirmation'), { ok: true, resultat: { type: 'etablissement', uuid: plateau.uuids.A1 }, rejoue: false, confirmation: null });
   assert.equal(plateau.stockage.getItem('piliqi-session') !== null, true, 'un geste qui ne change pas la session ne la touche pas');
+});
+
+test('un résultat qui porterait un id, une clé « *_id » ou une colonne secrète : refus.base.structure, rien d\'écrit, détail à la console', async () => {
+  const fuites = [
+    { cle: 'id', valeur: (session) => ({ autre: { id: session.user_id } }) },
+    { cle: 'user_id', valeur: (session) => ({ user_id: session.user_id }) },
+    { cle: 'etablissement_id', valeur: () => ({ etablissements: [{ etablissement_id: 1 }] }) },
+    { cle: 'password', valeur: () => ({ password: 'secret' }) },
+    { cle: 'remember_token', valeur: () => ({ remember_token: null }) },
+  ];
+  const gestes = Object.fromEntries(fuites.map((fuite, rang) => [`essai.fuite_${'abcde'[rang]}`, {
+    espace: 'societe',
+    action: (tx, donnees, session) => {
+      tx.modifier('societes', session.societe_id, { raison_sociale: `Écrite ${rang}` });
+      return { type: 'societes', id: session.societe_id, ...fuite.valeur(session) };
+    },
+  }]));
+  const plateau = await pageDEssai('P@societe', gestes);
+  const photo = plateau.photo();
+  for (let rang = 0; rang < fuites.length; rang += 1) {
+    assert.deepEqual(refusDe(await plateau.appeler(`essai.fuite_${'abcde'[rang]}`)), STRUCTURE, fuites[rang].cle);
+  }
+  assert.equal(plateau.photo(), photo, 'le résultat se vérifie dans la transaction : rien ne s\'écrit');
+  const messages = consignesDe(plateau).map(([, detail]) => detail.message);
+  fuites.forEach((fuite, rang) => assert.match(messages[rang], new RegExp(`\\.${fuite.cle} ne sort jamais de la base`, 'u')));
+});
+
+test('un résultat qui désigne une ligne absente, ou d\'une table sans uuid : refus.base.structure, rien d\'écrit', async () => {
+  const plateau = await pageDEssai('P@societe', {
+    'essai.ligne_absente': { espace: 'societe', action: () => ({ type: 'societes', id: 999999 }) },
+    'essai.table_sans_uuid': { espace: 'societe', action: (tx, donnees, session) => ({ type: 'identifiants', id: tx.lire('identifiants', (ligne) => ligne.user_id === session.user_id)[0].id }) },
+  });
+  assert.deepEqual(refusDe(await plateau.appeler('essai.ligne_absente')), STRUCTURE);
+  assert.deepEqual(refusDe(await plateau.appeler('essai.table_sans_uuid')), STRUCTURE);
+  consignesDe(plateau).forEach(([, detail]) => assert.match(detail.message, /n'a pas d'uuid/u));
 });
 
 test('les outils de l\'action : lectures dans la portée, le compte connecté, l\'empreinte et le jeton', async () => {
@@ -515,20 +568,24 @@ test('les outils de l\'action : lectures dans la portée, le compte connecté, l
     'essai.outils': {
       espace: 'etablissement',
       jeton: 'etablissement',
+      ...AVEC_JETON,
       action: (tx, donnees, session, outils) => ({
         type: 'users',
         id: outils.moi.id,
         etablissements: outils.lire.ici('etablissements').map((ligne) => ligne.code),
         empreinte: outils.empreinte,
-        jeton: outils.jeton,
+        jeton_recu: outils.jeton,
+        cible: outils.cible,
       }),
     },
   });
   const reponse = await plateau.appeler('essai.outils', { a: 1 }, { jeton: uuidFictif(24) });
-  assert.equal(reponse.resultat.id, plateau.ids.vendA1);
+  assert.equal(reponse.resultat.uuid, plateau.uuids.vendA1);
+  assert.equal(reponse.resultat.type, 'utilisateur');
   assert.deepEqual(reponse.resultat.etablissements, ['A1']);
   assert.equal(reponse.resultat.empreinte, plateau.page.Empreinte.sha256(plateau.page.Empreinte.json({ geste: 'essai.outils', donnees: { a: 1 } })));
-  assert.equal(reponse.resultat.jeton, uuidFictif(24));
+  assert.equal(reponse.resultat.jeton_recu, uuidFictif(24));
+  assert.equal(reponse.resultat.cible, null, 'outils.cible : ce que la cible du geste a rendu');
 });
 
 /* ---------- Les branchements ---------- */
@@ -611,9 +668,9 @@ test('sur IndexedDB, la porte est celle de la persistance et chaque écriture s\
   assert.equal(serveurInterne.mode(), 'indexeddb');
   const annonces = [];
   serveurInterne.brancherAnnonce((n) => annonces.push(n));
-  assert.equal((await plateau.appeler('compte.suspendre', { user_id: plateau.ids.obsA1 })).ok, true);
-  assert.equal((await plateau.appeler('compte.suspendre', { user_id: plateau.ids.obsA1 })).ok, false);
-  assert.equal((await plateau.appeler('compte.reactiver', { user_id: plateau.ids.obsA1 })).ok, true);
+  assert.equal((await plateau.appeler('compte.suspendre', { compte: plateau.uuids.obsA1 })).ok, true);
+  assert.equal((await plateau.appeler('compte.suspendre', { compte: plateau.uuids.obsA1 })).ok, false);
+  assert.equal((await plateau.appeler('compte.reactiver', { compte: plateau.uuids.obsA1 })).ok, true);
   assert.deepEqual(annonces, [1, 2], 'un geste refusé n\'écrit rien et ne s\'annonce pas');
   assert.equal(plateau.page.Persistance.numero(), 2);
 });
@@ -627,15 +684,15 @@ async function jouerLaSuite(plateau) {
     plateau.connecter(session);
     reponses.push(await plateau.appeler(geste, donnees, options));
   };
-  const { ids } = plateau;
-  await jouer('public', 'connexion.demonstration', { user_id: ids.vendA2 });
-  await jouer('P@societe', 'compte.creer', { role: 'vendeur', etablissement_id: ids.A1, nom: 'Nina Nouvelle' }, { jeton: uuidFictif(30) });
+  const { uuids } = plateau;
+  await jouer('public', 'connexion.demonstration', { compte: uuids.vendA2 });
+  await jouer('P@societe', 'compte.creer', { role: 'vendeur', etablissement: uuids.A1, nom: 'Nina Nouvelle' }, { jeton: uuidFictif(30) });
   await jouer('P@societe', 'administrateur.creer', { nom: 'Ada Admin', tous: true }, { jeton: uuidFictif(31) });
-  await jouer('R@A1', 'compte.suspendre', { user_id: ids.obsA1 });
-  await jouer('P@societe', 'compte.redonner_acces', { user_id: ids.vendA1, present: false });
-  await jouer('AT@societe', 'compte.nommer_responsable', { user_id: ids.vendA1 });
-  await jouer('P@societe', 'etablissement.modifier', { etablissement_id: ids.A1, ville: 'Lyon' });
-  await jouer('V@A1', 'compte.suspendre', { user_id: ids.obsA1 });
+  await jouer('R@A1', 'compte.suspendre', { compte: uuids.obsA1 });
+  await jouer('P@societe', 'compte.redonner_acces', { compte: uuids.vendA1, present: false });
+  await jouer('AT@societe', 'compte.nommer_responsable', { compte: uuids.vendA1 });
+  await jouer('P@societe', 'etablissement.modifier', { etablissement: uuids.A1, email: 'contact@exemple.fr' });
+  await jouer('V@A1', 'compte.suspendre', { compte: uuids.obsA1 });
   return reponses;
 }
 
@@ -654,9 +711,9 @@ test('deux pages qui jouent la même suite écrivent les mêmes lignes et renden
 test('l\'heure de la page est celle de son horloge, jamais l\'heure réelle', async () => {
   const plateau = await ouvrirUnePage();
   plateau.horloge.instant = '2028-02-29T23:59:59.000Z';
-  assert.equal((await plateau.appeler('connexion.demonstration', { user_id: plateau.ids.vendA1 })).ok, true);
+  assert.equal((await plateau.appeler('connexion.demonstration', { compte: plateau.uuids.vendA1 })).ok, true);
   assert.equal(plateau.moteur().un('users', plateau.ids.vendA1).derniere_connexion_le, '2028-02-29T23:59:59.000Z');
-  assert.equal(plateau.page.Session.courante().connecte_le, '2028-02-29T23:59:59.000Z');
+  assert.equal(plateau.page.__base.session.courante().connecte_le, '2028-02-29T23:59:59.000Z');
   assert.notEqual(INSTANT_DU_MONDE, plateau.horloge.instant);
 });
 

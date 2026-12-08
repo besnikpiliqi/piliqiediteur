@@ -11,9 +11,9 @@ function marquerDebordements() {
   });
 }
 let debPrevu = false;
-const prevoirDebordements = () => { if (debPrevu) return; debPrevu = true; requestAnimationFrame(() => { debPrevu = false; marquerDebordements(); }); };
+const prevoirDebordements = affichage(() => { if (debPrevu) return; debPrevu = true; requestAnimationFrame(() => { debPrevu = false; marquerDebordements(); }); });
 new MutationObserver(prevoirDebordements).observe(document.body, { childList: true, subtree: true });
-window.addEventListener('resize', prevoirDebordements);
+ecouter(window, 'resize', prevoirDebordements);
 (function init() {
   try { const t = localStorage.getItem(TKEY); if (t === 'dark' || t === 'light') document.documentElement.dataset.theme = t; } catch (e) { /* ignoré */ }
   S = load() || initState();

@@ -253,20 +253,21 @@ function reunirLesLignesIdentiques(B, l) {
 }
 A.pvdel = ecrit('transition.md', ds => avecLaVente(ds.cle, B => { B.L.splice(+ds.j, 1); }));
 A.pvmove = ecrit('transition.md', ds => avecLaVente(ds.cle, B => { const j = +ds.j, k = j + +ds.s; if (k < 0 || k >= B.L.length) return false; [B.L[j], B.L[k]] = [B.L[k], B.L[j]]; }));
-/* glisser une ligne par sa poignée, comme le Repeater */
-document.addEventListener('pointerdown', e => {
+/* glisser une ligne par sa poignée, comme le Repeater : le dépôt déplace la ligne par A.pvglisse, marqué comme A.pvmove */
+A.pvglisse = ecrit('transition.md', ds => avecLaVente(ds.cle, B => { const de = +ds.de, vers = +ds.vers; const [x] = B.L.splice(de, 1); B.L.splice(vers, 0, x); }));
+ecouter(document, 'pointerdown', affichage(e => {
   const h = e.target.closest && e.target.closest('[data-glisse]'); if (!h) return;
   const li = h.closest('.pv-item'); if (li) li.draggable = true;
-});
-document.addEventListener('dragstart', e => { const li = e.target.closest && e.target.closest('.pv-item'); if (!li) return; e.dataTransfer.effectAllowed = 'move'; e.dataTransfer.setData('text/plain', li.dataset.ligne); li.classList.add('pv-glisse'); });
-document.addEventListener('dragover', e => { if (e.target.closest && e.target.closest('.pv-item')) e.preventDefault(); });
-document.addEventListener('drop', e => {
+}));
+ecouter(document, 'dragstart', affichage(e => { const li = e.target.closest && e.target.closest('.pv-item'); if (!li) return; e.dataTransfer.effectAllowed = 'move'; e.dataTransfer.setData('text/plain', li.dataset.ligne); li.classList.add('pv-glisse'); }));
+ecouter(document, 'dragover', affichage(e => { if (e.target.closest && e.target.closest('.pv-item')) e.preventDefault(); }));
+ecouter(document, 'drop', aiguillage(e => {
   const li = e.target.closest && e.target.closest('.pv-item'); if (!li) return; e.preventDefault();
   const de = +e.dataTransfer.getData('text/plain'), vers = +li.dataset.ligne, cle = li.closest('[data-repeteur]').dataset.repeteur;
   if (de === vers || isNaN(de)) return;
-  avecLaVente(cle, B => { const [x] = B.L.splice(de, 1); B.L.splice(vers, 0, x); });
-});
-document.addEventListener('dragend', e => { const li = e.target.closest && e.target.closest('.pv-item'); if (li) { li.draggable = false; li.classList.remove('pv-glisse'); } });
+  A.pvglisse({ cle, de: String(de), vers: String(vers) });
+}));
+ecouter(document, 'dragend', affichage(e => { const li = e.target.closest && e.target.closest('.pv-item'); if (li) { li.draggable = false; li.classList.remove('pv-glisse'); } }));
 
 /* ajouter des produits à la vente : un produit n'a qu'une ligne, choisi de nouveau, sa quantité augmente */
 function ajouterLesProduits(B, M, D, choisis) {
@@ -283,16 +284,19 @@ function ajouterLesProduits(B, M, D, choisis) {
   if (completees.length) fiNotify(completees.length === 1 ? 'Déjà sur une ligne : ' + completees[0] + ', sa quantité a augmenté.' : 'Déjà sur une ligne, leur quantité a augmenté : ' + completees.join(', ') + '.');
   return true;
 }
-/* la douchette : Entrée ajoute le produit du code-barres ou de la référence exacte, sans valider la page */
-document.addEventListener('keydown', e => {
-  const el = e.target; if (e.key !== 'Enter' || !el || !el.dataset || el.dataset.scan == null) return;
-  e.preventDefault(); e.stopPropagation();
+/* la douchette : Entrée ajoute le produit du code-barres ou de la référence exacte (A.pvscan), sans valider la page */
+A.pvscan = ecrit('transition.md', (ds, el) => {
   const code = el.value.trim(); if (!code) return;
   const { M } = ctxEtab(), L = M.produits.filter(p => !p.arch && ((p.cb && p.cb === code) || p.ref.toUpperCase() === code.toUpperCase()));
   if (L.length !== 1) { fiNotify(L.length ? 'Plusieurs produits ont le code « ' + esc(code) + ' » : choisissez le bon dans le tableau des produits.' : 'Aucun produit de l’établissement n’a le code-barres ni la référence « ' + esc(code) + ' ».', 'warning'); return; }
-  avecLaVente(el.dataset.scan, (B, M_, D, d, kind) => { B.kind = kind; return ajouterLesProduits(B, M_, D, [[L[0].id, 1]]) ? undefined : false; });
+  avecLaVente(ds.scan, (B, M_, D, d, kind) => { B.kind = kind; return ajouterLesProduits(B, M_, D, [[L[0].id, 1]]) ? undefined : false; });
   setTimeout(() => { const i = document.querySelector('main input[data-scan]'); if (i) { i.value = ''; i.focus(); } }, 0);
-}, true);
+});
+ecouter(document, 'keydown', aiguillage(e => {
+  const el = e.target; if (e.key !== 'Enter' || !el || !el.dataset || el.dataset.scan == null) return;
+  e.preventDefault(); e.stopPropagation();
+  A.pvscan(el.dataset, el);
+}), true);
 
 /* ------------------------------------------------------------------ « Ajouter un produit » : la fenêtre « Ajouter des produits » (SelecteurDeProduits)
    Au modèle proposé sur la toile : le tableau des produits à gauche (recherche, tri, filtres en pastilles,

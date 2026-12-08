@@ -12,8 +12,12 @@
    - session : vrai pour les seuls gestes qui changent la session (connexion.*, espace.ouvrir, deconnexion) : leur
      résultat porte la nouvelle session (null pour l'effacer) ;
    - action(tx, donnees, session, outils) : l'écriture, synchrone, dans la transaction du moteur ; rend le résultat ;
-   - rejouer(tx, trace, session, outils) : le résultat d'une demande déjà traitée, rendu sans rien écrire
-     (facultatif ; sinon { type, id } de la trace) ;
+   - cible(tx, donnees, session, outils) : pour un geste à jeton (obligatoire), et pour lui seul, la recherche de la
+     cible dans la portée de la session et le contrôle de l'autorisation, qui lèvent Introuvable ou RefusAutorisation ;
+     le serveur l'appelle avant l'action comme avant le rejeu, et l'action comme le rejeu reçoivent son résultat dans
+     outils.cible : un jeton rejoué ne rend son résultat qu'après les mêmes contrôles qu'une demande neuve ;
+   - rejouer(tx, trace, donnees, session, outils) : pour un geste à jeton (obligatoire), et pour lui seul, le résultat
+     d'une demande déjà traitée, rendu sans rien écrire ;
    - confirmation(resultat, donnees) : la clé et les paramètres du message de confirmation (facultatif).
 
    Les outils d'une action (__base.outils) : lectures dans la portée de la session sur la transaction, contrôles des
@@ -22,7 +26,7 @@ const GESTES = (() => {
   'use strict';
 
   const ESPACES = Object.freeze(['public', 'lien', 'etablissement', 'societe', 'cabinet']);
-  const CHAMPS = Object.freeze(['espace', 'autorisation', 'jeton', 'avant', 'session', 'action', 'rejouer', 'confirmation']);
+  const CHAMPS = Object.freeze(['espace', 'autorisation', 'jeton', 'avant', 'session', 'cible', 'action', 'rejouer', 'confirmation']);
   const catalogue = new Map();
 
   function erreur(texte) {
@@ -63,9 +67,18 @@ const GESTES = (() => {
     if (typeof definition.action !== 'function') {
       throw erreur(`${nom} : action est une fonction`);
     }
-    ['avant', 'rejouer', 'confirmation'].forEach((champ) => {
+    ['avant', 'cible', 'rejouer', 'confirmation'].forEach((champ) => {
       if (definition[champ] !== undefined && definition[champ] !== null && typeof definition[champ] !== 'function') {
         throw erreur(`${nom} : ${champ} est une fonction ou null`);
+      }
+    });
+    ['cible', 'rejouer'].forEach((champ) => {
+      const present = typeof definition[champ] === 'function';
+      if (jeton !== null && !present) {
+        throw erreur(`${nom} : un geste à jeton déclare ${champ}, pour que le rejeu se contrôle comme une demande neuve`);
+      }
+      if (jeton === null && present) {
+        throw erreur(`${nom} : ${champ} n'existe que pour un geste à jeton`);
       }
     });
     if (definition.session !== undefined && typeof definition.session !== 'boolean') {
@@ -78,6 +91,7 @@ const GESTES = (() => {
       jeton,
       avant: definition.avant || null,
       session: definition.session === true,
+      cible: definition.cible || null,
       action: definition.action,
       rejouer: definition.rejouer || null,
       confirmation: definition.confirmation || null,
@@ -110,12 +124,27 @@ __base.definir('outils', (() => {
     return new RefusMetier({ cle_message: cle, parametres });
   }
 
-  /** Un identifiant de ligne d'une saisie : un entier positif, sinon la cible est introuvable (comme un id absent). */
-  function entier(valeur) {
-    if (!Number.isSafeInteger(valeur) || valeur <= 0) {
+  const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/u;
+
+  /** L'uuid d'une ligne d'une saisie ; une autre valeur ne vise rien : la cible est introuvable (comme un uuid absent). */
+  function uuid(valeur) {
+    if (typeof valeur !== 'string' || !UUID.test(valeur)) {
       throw new Introuvable();
     }
     return valeur;
+  }
+
+  /** La ligne d'uuid donné, lue sans portée (connexion, espace du compte) ; null quand la valeur ne vise rien. */
+  function ligneParUuid(tx, table, valeur) {
+    if (typeof valeur !== 'string' || !UUID.test(valeur)) {
+      return null;
+    }
+    return tx.lire(table, { uuid: valeur })[0] || null;
+  }
+
+  /** L'uuid de la ligne d'id donné (null pour null), pour l'écrire là où une ligne se cite (journal d'audit, json). */
+  function uuidDe(tx, table, id) {
+    return id === null ? null : tx.un(table, id).uuid;
   }
 
   /** Un booléen d'une saisie ; un autre type est un défaut de l'écran. */
@@ -185,14 +214,15 @@ __base.definir('outils', (() => {
   }
 
   /**
-   * Tire l'identifiant de connexion d'un nouveau compte, de 10 000 000 à 99 999 999, depuis une graine (la maquette ne
-   * tire rien au hasard) : jamais une valeur triviale, jamais une valeur déjà prise. Le contrôle de l'unicité, qui dans
-   * PILIQI se fait par l'index unique dans un point de sauvegarde, se fait ici par le moteur avant l'insertion : il ne
-   * rend qu'un oui ou un non et ne se montre jamais.
+   * Tire l'identifiant de connexion d'un nouveau compte, de 10 000 000 à 99 999 999, par les tirages du moteur (la
+   * graine secrète du jeu de données, jamais rien de la demande : comptes-et-equipe.md ; PILIQI tire par random_int) :
+   * jamais une valeur triviale, jamais une valeur déjà prise. Le contrôle de l'unicité, qui dans PILIQI se fait par
+   * l'index unique dans un point de sauvegarde, se fait ici par le moteur avant l'insertion : il ne rend qu'un oui ou
+   * un non et ne se montre jamais, et le tirage suivant ne se prédit pas.
    */
-  function tirerIdentifiant(tx, graine) {
+  function tirerIdentifiant(tx) {
     for (let essai = 0; essai < ESSAIS_D_IDENTIFIANT; essai += 1) {
-      const valeur = String(10000000 + (parseInt(Empreinte.sha256(`identifiant:${graine}:${essai}`).slice(0, 12), 16) % 90000000));
+      const valeur = String(10000000 + (parseInt(tx.tirer().slice(0, 12), 16) % 90000000));
       const trivial = /^(\d)\1{7}$/u.test(valeur) || IDENTIFIANTS_TRIVIAUX.includes(valeur);
       if (!trivial && tx.lire('identifiants', { identifiant: valeur }).length === 0) {
         return valeur;
@@ -216,8 +246,9 @@ __base.definir('outils', (() => {
    * Inscrit une entrée au journal d'audit, chaînée dans sa chaîne (l'établissement, ou la société quand
    * etablissement_id est null) et sa catégorie : séquence suivante de la tête, empreinte HMAC-SHA256 de l'empreinte
    * précédente, d'un saut de ligne et du contenu canonique (comme JournalAudit de PILIQI, avec la clé publique de la
-   * démonstration ; la vraie signature est vérifiée à l'étape 15). Jamais un identifiant ni un mot de passe dans les
-   * valeurs. Rend l'entrée.
+   * démonstration ; la vraie signature est vérifiée à l'étape 15). L'uuid de l'entrée, tiré, est dans son contenu ;
+   * la cible s'écrit sous son nom polymorphe (cibleType est sa table). Jamais un identifiant, un id ni un mot de passe
+   * dans les valeurs : une ligne s'y cite par son uuid. Rend l'entrée.
    */
   function auditer(tx, { societeId, etablissementId = null, categorie, action, auteur = null, origine = 'membre', cibleType = null, cibleId = null, anciennes = null, nouvelles = null }) {
     if (!Object.prototype.hasOwnProperty.call(DUREES_DE_CONSERVATION_EN_ANNEES, categorie)) {
@@ -234,6 +265,7 @@ __base.definir('outils', (() => {
     }
     const duree = DUREES_DE_CONSERVATION_EN_ANNEES[categorie];
     const contenu = {
+      uuid: tx.uuid(),
       societe_id: societeId,
       etablissement_id: etablissementId,
       categorie,
@@ -242,7 +274,7 @@ __base.definir('outils', (() => {
       auteur_id: auteur === null ? null : auteur.id,
       auteur_libelle: auteur === null ? null : auteur.name,
       action,
-      cible_type: cibleType,
+      cible_type: cibleType === null ? null : __base.polymorphes.nomDe(cibleType),
       cible_id: cibleId,
       anciennes_valeurs: sansValeurIndefinie(anciennes),
       nouvelles_valeurs: sansValeurIndefinie(nouvelles),
@@ -260,24 +292,17 @@ __base.definir('outils', (() => {
 
   /**
    * Prévient les destinataires d'un événement (LP-16) : une notification par destinataire, de type
-   * notification.<événement>, dont les données sont la clé du message et ses paramètres (jamais un identifiant).
-   * L'identifiant de la notification se tire de l'événement, de sa cible, de l'instant et de son rang, et passe une
-   * valeur déjà prise.
+   * notification.<événement>, dont les données sont la clé du message et ses paramètres (jamais un identifiant ni un
+   * id). L'identifiant de la notification, un uuid, se tire par le moteur.
    */
-  function prevenir(tx, acteur, evenement, { etablissementId = null, cibleId = null, parametres = {} } = {}) {
+  function prevenir(tx, acteur, evenement, { etablissementId = null, parametres = {} } = {}) {
     const destinataires = __base.lp.destinatairesNotifications(tx, acteur, { evenement, etablissement_id: etablissementId });
     const maintenant = tx.maintenant();
-    return destinataires.map(({ user_id: destinataire }, rang) => {
-      let essai = 0;
-      let id = null;
-      do {
-        id = Empreinte.uuid(`notifications:${evenement}:${destinataire}:${cibleId}:${maintenant}:${rang}:${essai}`);
-        essai += 1;
-      } while (tx.un('notifications', id) !== null);
+    return destinataires.map(({ user_id: destinataire }) => {
       return tx.inserer('notifications', {
-        id,
+        id: tx.uuid(),
         type: `notification.${evenement}`,
-        notifiable_type: 'users',
+        notifiable_type: __base.polymorphes.nomDe('users'),
         notifiable_id: destinataire,
         data: { cle_message: `notification.${evenement}`, parametres },
         read_at: null,
@@ -293,7 +318,7 @@ __base.definir('outils', (() => {
   }
 
   return Object.freeze({
-    refus, entier, booleen, listeDeTextes, texteObligatoire, texteFacultatif, exigerLeMotDePasse, exigerLaRegleDuMotDePasse,
+    refus, uuid, ligneParUuid, uuidDe, booleen, listeDeTextes, texteObligatoire, texteFacultatif, exigerLeMotDePasse, exigerLaRegleDuMotDePasse,
     tirerIdentifiant, ajouterDesAnnees, auditer, prevenir, lirePour,
   });
 })());

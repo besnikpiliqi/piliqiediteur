@@ -32,14 +32,15 @@ function source(fichier) {
 }
 
 /**
- * Un contexte neuf avec la base de la maquette : SCHEMA, SqlPredicat, DECLENCHEURS (avec les déclencheurs des parties,
- * sauf { parties: false }, pour un schéma fait par le test), Moteur et les classes d'erreur.
+ * Un contexte neuf avec la base de la maquette : Empreinte (les tirages du moteur), SCHEMA, SqlPredicat, DECLENCHEURS
+ * (avec les déclencheurs des parties, sauf { parties: false }, pour un schéma fait par le test), Moteur et les classes
+ * d'erreur.
  */
 function chargerLaBase({ parties = true } = {}) {
   const contexte = vm.createContext({});
-  const fichiers = ['schema.js', 'sql.js', 'declencheurs.js', ...(parties ? PARTIES : []), 'moteur.js'];
+  const fichiers = ['empreinte.js', 'schema.js', 'sql.js', 'declencheurs.js', ...(parties ? PARTIES : []), 'moteur.js'];
   fichiers.forEach((fichier) => vm.runInContext(source(fichier), contexte, { filename: fichier }));
-  return vm.runInContext(`({ SCHEMA, SqlPredicat, DECLENCHEURS, Moteur, RefusBase, RefusMetier, RefusAutorisation,
+  return vm.runInContext(`({ Empreinte, SCHEMA, SqlPredicat, DECLENCHEURS, Moteur, RefusBase, RefusMetier, RefusAutorisation,
     Introuvable, ErreurTechnique })`, contexte);
 }
 
@@ -135,5 +136,5 @@ function lignesDuReferentiel(table) {
 }
 
 module.exports = {
-  chargerLaBase, chargerLaPage, leCatalogue, lignesDuReferentiel, TABLES_DU_MODULE_1, FICHIERS_DE_LA_PAGE, DOSSIER_DE_LA_BASE, CAHIER_2, CATALOGUE,
+  chargerLaBase, chargerLaPage, leCatalogue, lignesDuReferentiel, TABLES_DU_MODULE_1, FICHIERS_DE_LA_PAGE, DOSSIER_DE_LA_MAQUETTE, DOSSIER_DE_LA_BASE, CAHIER_2, CATALOGUE,
 };

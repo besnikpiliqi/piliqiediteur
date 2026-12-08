@@ -17,6 +17,31 @@ module.exports = {
   table: 'etablissements',
   valide: (ctx) => ctx.etablissement(ctx.ids.A, 'A3', ctx.SIRETS.libreA1),
   regles: {
+    etablissements_statut_connu: {
+      refusees: [
+        { titre: 'un statut hors de la liste', ecrire: nouveau({ statut: 'ouvert' }) },
+        { titre: 'un statut connu écrit en majuscules', ecrire: modifier('A2', { statut: 'ACTIF' }) },
+        { titre: 'un statut vide', ecrire: modifier('A2', { statut: '' }) },
+      ],
+      permises: [
+        { titre: 'le statut actif', ecrire: nouveau({ statut: 'actif' }) },
+        { titre: 'le statut suspendu', ecrire: modifier('A2', { statut: 'suspendu' }) },
+        { titre: 'le statut fermé, avec son motif', ecrire: modifier('A2', { statut: 'ferme', motif_fermeture: 'cessation' }) },
+      ],
+    },
+    etablissements_motif_fermeture_connu: {
+      refusees: [
+        { titre: 'un motif hors de la liste', ecrire: modifier('A2', { statut: 'ferme', motif_fermeture: 'faillite' }) },
+        { titre: 'un motif connu écrit en majuscules', ecrire: modifier('A2', { statut: 'ferme', motif_fermeture: 'CESSION' }) },
+        { titre: 'un motif vide', ecrire: modifier('A2', { statut: 'ferme', motif_fermeture: '' }) },
+      ],
+      permises: [
+        { titre: 'sans motif', ecrire: nouveau({ motif_fermeture: null }) },
+        ...['temporaire', 'cessation', 'cession'].map((motif) => ({
+          titre: `le motif ${motif}`, ecrire: modifier('A2', { statut: 'ferme', motif_fermeture: motif }),
+        })),
+      ],
+    },
     etablissements_pkey: {
       refusees: [{ titre: 'un établissement chargé avec l\'id d\'un autre', charger: (ctx) => [['etablissements', [{ id: ctx.ids.A1, ...ctx.etablissement(ctx.ids.A, 'A3', ctx.SIRETS.libreA1) }]]] }],
       permises: [{ titre: 'un établissement chargé avec un id libre', charger: (ctx) => [['etablissements', [{ id: ctx.ids.C1 + 1, ...ctx.etablissement(ctx.ids.A, 'A3', ctx.SIRETS.libreA1) }]]] }],

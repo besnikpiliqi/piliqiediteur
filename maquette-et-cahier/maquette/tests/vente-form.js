@@ -47,6 +47,21 @@ const { chromium } = require('playwright');
   t('douchette ajoute une ligne', await ev(() => document.querySelectorAll('main .pv-item').length === 3)); t('Entrée ne crée pas le devis', await ev(() => !!document.querySelector('main form[data-f="pvcree"]')));
   await page.fill('main input[data-scan]', 'ZZZ-INCONNU'); await page.press('main input[data-scan]', 'Enter'); await W(250);
   t('code inconnu : avertissement', await ev(() => /Aucun produit de l’établissement n’a le code-barres ni la référence « ZZZ-INCONNU »/.test(document.querySelector('#toasts').innerText)));
+  // glisser la dernière ligne par sa poignée et la déposer sur la première : elle passe en tête (A.pvglisse)
+  const avantGlisse = await ev(() => { const { M } = ctxEtab(); return etatVente(M, 'devis').L.map(l => l.k); });
+  await ev(() => {
+    const items = [...document.querySelectorAll('main .pv-item')], derniere = items[items.length - 1], premiere = items[0];
+    const transfert = new DataTransfer();
+    derniere.querySelector('[data-glisse]').dispatchEvent(new PointerEvent('pointerdown', { bubbles: true }));
+    derniere.dispatchEvent(new DragEvent('dragstart', { bubbles: true, dataTransfer: transfert }));
+    premiere.dispatchEvent(new DragEvent('dragover', { bubbles: true, cancelable: true, dataTransfer: transfert }));
+    premiere.dispatchEvent(new DragEvent('drop', { bubbles: true, cancelable: true, dataTransfer: transfert }));
+  }); await W();
+  const apresGlisse = await ev(() => { const { M } = ctxEtab(); return etatVente(M, 'devis').L.map(l => l.k); });
+  t('glisser-déposer : la dernière ligne passe en tête', JSON.stringify(apresGlisse) === JSON.stringify([avantGlisse[avantGlisse.length - 1], ...avantGlisse.slice(0, -1)]));
+  t('glisser-déposer : la page affiche le nouvel ordre', await ev(k => document.querySelectorAll('main .pv-item').length === k, avantGlisse.length));
+  await ev(() => { const premiere = document.querySelector('main .pv-item'); const transfert = new DataTransfer(); transfert.setData('text/plain', '0'); premiere.dispatchEvent(new DragEvent('drop', { bubbles: true, cancelable: true, dataTransfer: transfert })); }); await W();
+  t('glisser-déposer sur elle-même : rien ne change', JSON.stringify(await ev(() => { const { M } = ctxEtab(); return etatVente(M, 'devis').L.map(l => l.k); })) === JSON.stringify(apresGlisse));
   // Ajouter un service
   await click('main [data-a="pvserv"]');
   t('fenêtre Ajouter un service', await ev(() => document.querySelector('#modal h2').textContent === 'Ajouter un service'));

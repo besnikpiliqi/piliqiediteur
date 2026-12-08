@@ -377,6 +377,46 @@ const Session = (() => {
     return __base.sessions.porteeDe(__base.estOuverte() ? __base.moteur() : null, session);
   }
 
+  /** L'uuid d'une ligne, lu dans le moteur (la session ne cite que son compte, sa société et son établissement). */
+  function uuidDe(table, id) {
+    if (id === null || !__base.estOuverte()) {
+      return null;
+    }
+    const ligne = __base.moteur().un(table, id);
+    return ligne === null ? null : ligne.uuid;
+  }
+
+  /**
+   * La session pour un écran : ses comptes, société et établissement désignés par leur uuid, jamais par leur id
+   * (isolation-et-lectures.md) ; __base.session.courante() rend la session de la base.
+   */
+  function courantePourLesEcrans() {
+    const session = courante();
+    return Object.freeze({
+      espace: session.espace,
+      compte: uuidDe('users', session.user_id),
+      societe: uuidDe('societes', session.societe_id),
+      etablissement: uuidDe('etablissements', session.etablissement_id),
+      dossier: null,
+      deux_facteurs_le: session.deux_facteurs_le,
+      connecte_le: session.connecte_le,
+    });
+  }
+
+  /** La portée de la session pour un écran, désignée par des uuid ; __base.session.portee() rend celle de la base. */
+  function porteePourLesEcrans() {
+    const laPortee = portee();
+    return Object.freeze({
+      espace: laPortee.espace,
+      compte: uuidDe('users', laPortee.user_id),
+      role_societe: laPortee.role_societe,
+      societe: uuidDe('societes', laPortee.societe_id),
+      type_societe: laPortee.type_societe,
+      etablissement: uuidDe('etablissements', laPortee.etablissement_id),
+      dossier: null,
+    });
+  }
+
   /** La plume de la session : base/serveur.js la prend une seule fois, à son chargement. */
   function prendreLaPlume() {
     if (plumePrise) {
@@ -395,5 +435,7 @@ const Session = (() => {
     });
   }
 
-  return Object.freeze({ courante, portee, brancherStockage, prendreLaPlume });
+  __base.definir('session', Object.freeze({ courante, portee }));
+
+  return Object.freeze({ courante: courantePourLesEcrans, portee: porteePourLesEcrans, brancherStockage, prendreLaPlume });
 })();

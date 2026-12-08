@@ -12,18 +12,33 @@
      vérification), alignée sur les autres (le monde leur donne une empreinte fictive qui n'est pas celle de l'entrée).
 
    Les sessions des types de compte s'écrivent dans le stockage de l'onglet, comme après une connexion. Heure fixe,
-   uuid déterministes, jetons fictifs : aucun test ne dépend du hasard ni de l'heure réelle. Ce fichier n'est pas un
-   test. */
+   jetons fictifs ; uuid déterministes : ceux du monde tirés du secret du monde (espace « monde »), ceux que la page
+   écrit tirés du secret de la page (SECRET_DES_PAGES, ou celui de l'option `secret`, espace « moteur ») : aucun test ne
+   dépend du hasard ni de l'heure réelle. Les gestes reçoivent des uuid, jamais des id : plateau.uuids[nom] donne
+   l'uuid de chaque ligne nommée du monde. Ce fichier n'est pas un test. */
 'use strict';
 
 const { chargerLaPage, TABLES_DU_MODULE_1 } = require('./charger.js');
-const { leModele, horlogeDeTest, uuidDesLignes, passeLuhn, INSTANT_DU_MONDE } = require('./contexte.js');
+const { leModele, horlogeDeTest, creerMoteur, passeLuhn, etablissement, INSTANT_DU_MONDE } = require('./contexte.js');
 
 const JOUR_DU_MONDE = '2027-12-03';
 const EMPREINTE_DES_DONNEES = 'monde-des-tests-de-la-base';
+/** Le secret des pages des tests (64 chiffres hexadécimaux), qu'IndexedDB garde comme celui d'une vraie page. */
+const SECRET_DES_PAGES = '706167652d6465732d74657374732d64652d6c612d626173652d2d2d2d2d2d01';
+
+/** Les tables des lignes nommées du monde, pour leur uuid (plateau.uuids). */
+const TABLES_DES_NOMS = Object.freeze({
+  A: 'societes', B: 'societes', C: 'societes',
+  A1: 'etablissements', A2: 'etablissements', B1: 'etablissements', C1: 'etablissements', C2: 'etablissements',
+  pA: 'users', adminTousA: 'users', adminSelA: 'users', adminDeuxA: 'users', respA1: 'users', vendA1: 'users', obsA1: 'users', ecA: 'users',
+  pB: 'users', vendB1: 'users', pC: 'users', mcC: 'users', vendA2: 'users',
+  affAdminTousA: 'affectations', affAdminSelA: 'affectations', affAdminDeuxA1: 'affectations', affAdminDeuxA2: 'affectations',
+  affRespA1: 'affectations', affVendA1: 'affectations', affObsA1: 'affectations', affVendB1: 'affectations', affMcC1: 'affectations', affVendA2: 'affectations',
+  notificationPA: 'notifications',
+});
 
 /** Les comptes du monde complété. */
-const COMPTES = Object.freeze(['pA', 'adminTousA', 'adminSelA', 'respA1', 'vendA1', 'obsA1', 'ecA', 'pB', 'vendB1', 'pC', 'mcC', 'vendA2']);
+const COMPTES = Object.freeze(['pA', 'adminTousA', 'adminSelA', 'adminDeuxA', 'respA1', 'vendA1', 'obsA1', 'ecA', 'pB', 'vendB1', 'pC', 'mcC', 'vendA2']);
 
 /** Le mot de passe de démonstration d'un compte ; vendA1 a encore son identifiant pour mot de passe. */
 function motDePasse(nom) {
@@ -35,7 +50,9 @@ function motDePasse(nom) {
  * P : propriétaire ; PV : propriétaire d'une autre société qui vend lui-même dans son établissement ; AT :
  * administrateur de tous les établissements ; AS : administrateur d'une sélection (A1) ; R, V, O : responsable,
  * vendeur, observateur de A1 ; V2 : vendeur de A2 ; VB : vendeur d'une autre société ; EC : expert-comptable de la
- * société ; CP : propriétaire du cabinet ; MC : membre du cabinet ; public : aucune session.
+ * société ; CP : propriétaire du cabinet ; MC : membre du cabinet (affecté à C1 seul ; MC@C2, la session qu'il
+ * forgerait dans le second établissement du cabinet, ne tient pas) ; public : aucune session. adminDeuxA, administrateur
+ * d'une sélection de deux établissements (A1 et A2), n'a pas de type de session : il sert aux lectures des autres.
  */
 const SESSIONS = Object.freeze({
   'P@societe': ['pA', 'societe', null],
@@ -58,6 +75,7 @@ const SESSIONS = Object.freeze({
   'CP@C1': ['pC', 'etablissement', 'C1'],
   'MC@cabinet': ['mcC', 'cabinet', null],
   'MC@C1': ['mcC', 'etablissement', 'C1'],
+  'MC@C2': ['mcC', 'etablissement', 'C2'],
   public: null,
 });
 
@@ -78,24 +96,29 @@ function simple(valeur) {
   return valeur === undefined ? undefined : JSON.parse(JSON.stringify(valeur));
 }
 
-/** La fabrique des moteurs d'une page : un moteur neuf, vide, à l'horloge donnée. */
+/**
+ * La fabrique des moteurs d'une page, comme demonstration.js : fabrique(secret) rend un moteur neuf, vide, à l'horloge
+ * donnée, dont les tirages viennent du secret de la page (espace « moteur »).
+ */
 function fabrique(page, horloge) {
-  return () => page.Moteur.creer(page.SCHEMA, [...TABLES_DU_MODULE_1], { maintenant: horloge.maintenant, uuid: uuidDesLignes(page.SCHEMA) });
+  return (secret) => page.Moteur.creer(page.SCHEMA, [...TABLES_DU_MODULE_1], {
+    maintenant: horloge.maintenant, tirage: (n) => page.Empreinte.tirage(secret, 'moteur', n),
+  });
 }
 
 let leMondeComplete = null;
-/** Le monde complété, écrit une fois par processus : ses lignes par table, ses identifiants. */
+/** Le monde complété, écrit une fois par processus : ses lignes par table, ses identifiants et leurs uuid. */
 function leMonde() {
   if (leMondeComplete === null) {
     const { journal, compteurs, ids } = leModele();
     const page = chargerLaPage();
-    const moteur = fabrique(page, horlogeDeTest())();
+    const moteur = creerMoteur(page, horlogeDeTest());
     moteur.appliquer(journal);
     moteur.fixerCompteurs(compteurs);
     const tous = { ...ids };
     moteur.transaction((tx) => {
       const maintenant = tx.maintenant();
-      COMPTES.filter((nom) => nom !== 'vendA2').forEach((nom) => {
+      COMPTES.filter((nom) => nom !== 'vendA2' && nom !== 'adminDeuxA').forEach((nom) => {
         tx.modifier('users', ids[nom], { password: page.Empreinte.motDePasse(motDePasse(nom)) });
       });
       [['idAdminTousA', '10000005', 'adminTousA'], ['idAdminSelA', '10000006', 'adminSelA'], ['idEcA', '10000007', 'ecA']].forEach(([nom, numero, compte]) => {
@@ -109,6 +132,17 @@ function leMonde() {
         societe_id: ids.A, user_id: tous.vendA2, etablissement_id: ids.A2, role: 'vendeur', nomme_par: ids.pA, created_at: maintenant,
       }).id;
       tx.inserer('autorisations_affectations', { affectation_id: tous.affVendA2, autorisation: 'client.view' });
+      tous.C2 = tx.inserer('etablissements', etablissement(ids.C, 'C2', '10000000300021')).id;
+      tous.adminDeuxA = tx.inserer('users', {
+        societe_id: ids.A, role_societe: 'administrateur', name: 'Denis Deux', password: page.Empreinte.motDePasse(motDePasse('adminDeuxA')), cree_par: ids.pA,
+      }).id;
+      tous.idAdminDeuxA = tx.inserer('identifiants', { identifiant: '10000009', societe_id: ids.A, user_id: tous.adminDeuxA, etablissement_id: null, created_at: maintenant }).id;
+      ['A1', 'A2'].forEach((code) => {
+        tous[`affAdminDeuxA${code.slice(1)}`] = tx.inserer('affectations', {
+          societe_id: ids.A, user_id: tous.adminDeuxA, etablissement_id: ids[code], role: null, created_at: maintenant,
+        }).id;
+        tx.inserer('autorisations_affectations', { affectation_id: tous[`affAdminDeuxA${code.slice(1)}`], autorisation: 'client.view' });
+      });
       tx.modifier('etablissements', ids.B1, { proprietaire_vend: true });
       const tetes = tx.lire('tetes_journal_audit');
       const chaines = new Map();
@@ -130,9 +164,16 @@ function leMonde() {
         }
       });
     });
+    const uuids = {};
+    Object.entries(TABLES_DES_NOMS).forEach(([nom, table]) => {
+      const ligne = moteur.un(table, tous[nom]);
+      uuids[nom] = table === 'notifications' ? ligne.id : ligne.uuid;
+    });
     leMondeComplete = Object.freeze({
       lignes: Object.freeze(TABLES_DU_MODULE_1.map((table) => Object.freeze([table, moteur.lignes(table)]))),
       ids: Object.freeze(tous),
+      uuids: Object.freeze(uuids),
+      noms: Object.freeze(Object.fromEntries(Object.entries(uuids).map(([nom, uuid]) => [uuid, nom]))),
     });
   }
   return leMondeComplete;
@@ -154,16 +195,17 @@ function stockageEnMemoire() {
 }
 
 /**
- * Une page ouverte sur le monde complété, comme un onglet : { page, ids, horloge, stockage, consignes, ouverture, … }.
- * Options : session (un type de compte de SESSIONS), indexedDB et IDBKeyRange (sinon mémoire seule), horloge,
- * versionSchema et empreinteDonnees (pour une remise à zéro), stockage (celui d'un onglet rechargé).
+ * Une page ouverte sur le monde complété, comme un onglet : { page, ids, uuids, noms (le nom de chaque uuid du
+ * monde), horloge, stockage, consignes, ouverture, … }. Options : session (un type de compte de SESSIONS), indexedDB et IDBKeyRange (sinon mémoire seule),
+ * horloge, versionSchema et empreinteDonnees (pour une remise à zéro), stockage (celui d'un onglet rechargé), secret
+ * (celui que la page tire quand IndexedDB n'en garde pas ; SECRET_DES_PAGES par défaut).
  */
 async function ouvrirUnePage(options = {}) {
   const {
     session = null, indexedDB = null, IDBKeyRange = null, horloge = horlogeDeTest(), versionSchema = null,
-    empreinteDonnees = EMPREINTE_DES_DONNEES, stockage = stockageEnMemoire(),
+    empreinteDonnees = EMPREINTE_DES_DONNEES, stockage = stockageEnMemoire(), secret = SECRET_DES_PAGES,
   } = options;
-  const { lignes, ids } = leMonde();
+  const { lignes, ids, uuids, noms } = leMonde();
   const consignes = [];
   const page = chargerLaPage({ console: { error: (...elements) => consignes.push(elements) } });
   page.Session.brancherStockage(stockage);
@@ -171,7 +213,8 @@ async function ouvrirUnePage(options = {}) {
     indexedDB,
     IDBKeyRange,
     fabrique: fabrique(page, horloge),
-    lignesFictives: lignes,
+    secretNeuf: () => secret,
+    fictives: () => lignes,
     versionSchema: versionSchema === null ? page.SCHEMA.version : versionSchema,
     empreinteDonnees,
     jourAncre: JOUR_DU_MONDE,
@@ -180,11 +223,22 @@ async function ouvrirUnePage(options = {}) {
   const plateau = {
     page,
     ids,
+    uuids,
+    noms,
     horloge,
     stockage,
     consignes,
     ouverture: simple(ouverture),
     moteur: () => page.__base.moteur(),
+    /** L'id interne de la ligne que désigne un uuid : seule la base le connaît ; un test le lit pour contrôler ses tables. */
+    idDe(table, uuid) {
+      const colonne = page.SCHEMA.tables[table].colonnes.uuid === undefined ? 'id' : 'uuid';
+      const lignes = page.__base.moteur().lire(table, { [colonne]: uuid });
+      if (lignes.length !== 1) {
+        throw new Error(`aucune ligne de ${table} n'a l'uuid ${uuid}`);
+      }
+      return lignes[0].id;
+    },
     /** Écrit la session d'un type de compte, comme après sa connexion (null : aucune session). */
     connecter(type) {
       if (!Object.prototype.hasOwnProperty.call(SESSIONS, type)) {
@@ -226,6 +280,6 @@ async function ouvrirUnePage(options = {}) {
 }
 
 module.exports = {
-  COMPTES, SESSIONS, JOUR_DU_MONDE, EMPREINTE_DES_DONNEES, INSTANT_DU_MONDE,
+  COMPTES, SESSIONS, JOUR_DU_MONDE, EMPREINTE_DES_DONNEES, INSTANT_DU_MONDE, SECRET_DES_PAGES, TABLES_DES_NOMS,
   motDePasse, siretAvecCle, simple, fabrique, leMonde, stockageEnMemoire, ouvrirUnePage,
 };

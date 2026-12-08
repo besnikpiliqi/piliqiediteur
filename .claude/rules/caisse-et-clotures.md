@@ -14,6 +14,9 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
 ## Décisions de l'éditeur
 
 - Caisse et clôtures : une seule caisse par établissement.
+  - Tout établissement, cabinet d'expertise comptable compris, a la caisse sécurisée, ses clôtures et son ticket Z, même quand la loi l'en dispense (franchise en base, opérations toutes exonérées, remboursement forfaitaire agricole, clients qui paient tous par un établissement de crédit) ; les factures payées par des particuliers y passent comme les tickets (décision du 08/12/2026).
+  - Le propriétaire qui a coché « Je vends moi-même ici » dans un établissement y a une caisse personnelle à son nom, ouverte dans un seul établissement à la fois, comme un administrateur autorisé à vendre ; ses ventes et ses encaissements sont à son nom (voir « Comptes et équipe »).
+  - Les titres-restaurant et les chèques-vacances sont des modes de paiement de tout établissement, sans règle de TVA propre.
   - Calendrier :
     - Le calendrier d'un établissement est celui de son territoire : sa journée de caisse et ses clôtures, la date de ses documents, l'année de ses numéros, ses échéances, ses relances et ses délais en jours suivent son heure locale, et minuit est son minuit (une vente faite à 20 h en Martinique est du jour même et se clôt au minuit de la Martinique).
   - Clôture du jour :
@@ -21,16 +24,18 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - Le propriétaire, un responsable ou une personne autorisée à clôturer la journée peut aussi la fermer pour le vendeur.
     - Le bouton « Fermer ma caisse » reste toujours visible ; sans vente ni encaissement à fermer, il est grisé, avec la bulle « Aucune vente ni encaissement à fermer. » (décision du 07/12/2026).
     - Le relevé d'une caisse personnelle compte à part de ses encaissements les sorties d'espèces des rachats qu'elle a payés, chacune justifiée par son rachat (décision du 07/12/2026, voir « Achats et stock »).
+    - Il compte de même à part les dépôts de garantie qu'elle a reçus ou rendus dans un établissement « Location », chacun justifié par son dépôt : ni vente ni paiement d'une facture (voir « Prix et TVA des ventes »).
     - La fenêtre de confirmation prévient qu'ensuite plus aucune vente n'est possible ce jour-là, et la caisse refuse toute vente jusqu'à son minuit.
     - Sans clôture manuelle, la clôture automatique le fait, passé son minuit, et les journées manquées sont rattrapées dans l'ordre.
     - Un ticket Z est produit chaque jour du calendrier, dimanches et jours de fermeture habituelle compris, à partir de la première vente de l'établissement, même à zéro, tant que l'établissement n'est pas fermé, et numéroté selon l'année de la journée clôturée. Rien n'est déclaré à l'administration pour un jour sans opération.
   - Contenu d'une clôture :
     - Toutes les ventes et leurs règlements entrent dans les clôtures et les grands totaux.
     - Chaque clôture du jour garde, calculés une seule fois depuis les montants enregistrés et jamais recalculés :
-      - ses ventes aux particuliers et leurs avoirs, chacun avec son nombre et ses montants par taux, puis leur net, qui est la base de l'e-reporting ;
+      - ses ventes aux particuliers et leurs avoirs, chacun avec son nombre et ses montants par taux, puis leur net, qui est la base de l'e-reporting, moins les lignes qu'il ne reçoit pas (lignes exonérées par un motif hors de la facture électronique et de l'e-reporting, ventes d'un établissement de Guyane ou de Mayotte), qui restent dans la clôture ;
       - les lignes sur la marge de ses ventes et de leurs avoirs, qui n'entrent dans aucun montant par taux des lignes au régime général ni dans leur net : à part, par taux, avec le HT et la TVA de leur marge et leur part hors marge ;
       - les acomptes reçus, avec leur TVA par taux ; un même montant ne compte qu'une fois dans les ventes et les grands totaux, pour tout client : l'acompte au jour de son encaissement, sa vente finale pour ce qui reste après ses acomptes, la part de biens de l'acompte d'un particulier entrant ainsi dans le net de son jour ;
       - les factures aux professionnels et leurs avoirs, à titre d'information ;
+      - à part, hors des montants par taux et de leur net, les débours, la taxe de séjour collectée et les dépôts de garantie reçus, rendus et gardés ;
       - les encaissements par mode de paiement, contre-passations déduites, chaque paiement comptant dans une seule clôture : celle du jour où il est enregistré, ou la suivante s'il l'est après la clôture de ce jour ;
       - le crédit d'avoir utilisé, à part des encaissements ;
       - les grands totaux perpétuels de l'établissement après le dernier document qu'elle compte.
@@ -41,7 +46,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - Un ticket Z qui n'a pas été produit par la clôture de sa journée arrête la clôture de l'établissement et prévient l'éditeur ; il est retiré sur pièces par la procédure de l'éditeur, inscrite au journal d'audit et au journal des événements de l'établissement, puis le vrai ticket Z de la journée est produit.
   - Fiche d'une clôture :
     - Elle ouvre chaque ticket et chaque avoir qu'elle compte pour qui peut voir ce document ; une personne qui ne voit que ses ventes y voit les totaux de l'établissement et le détail de ses seuls documents.
-    - Elle montre aussi, en français, l'aperçu de ce que l'e-reporting déclarera pour la journée (totaux par catégorie et par taux, opérations non soumises à la TVA en France comprises) : une vente en franchise en base, comme une vente en France à 0 % hors franchise, s'y range en livraison de biens ou en prestation de services selon la nature de la ligne, au taux 0 % ; un export ou une livraison vers un DOM à un particulier s'y range parmi les opérations non soumises à la TVA en France, au taux 0 % ; une ligne sur la marge, dans la catégorie « TVA sur la marge », par taux, avec le HT et la TVA de sa marge.
+    - Elle montre aussi, en français, l'aperçu de ce que l'e-reporting déclarera pour la journée (totaux par catégorie et par taux, opérations non soumises à la TVA en France comprises) : une vente en franchise en base, comme une vente en France à 0 % hors franchise, s'y range en livraison de biens ou en prestation de services selon la nature de la ligne, au taux 0 % ; un export ou une livraison vers un DOM à un particulier s'y range parmi les opérations non soumises à la TVA en France, au taux 0 % ; une ligne sur la marge, dans la catégorie « TVA sur la marge », par taux, avec le HT et la TVA de sa marge ; une ligne d'article fabriqué ou préparé par l'entreprise, en livraison de biens ; ni les lignes exonérées par un motif hors de la facture électronique et de l'e-reporting, ni les ventes d'un établissement de Guyane ou de Mayotte, ni les débours, la taxe de séjour et les dépôts de garantie n'y entrent.
   - Menus :
     - Le menu des relevés de caisse s'appelle « Ma caisse » pour qui tient une caisse sans voir les relevés de toute l'équipe, « Les caisses » pour les autres, qui y voient aussi les caisses encore ouvertes.
     - Dans l'espace d'administration, la page « Les caisses » réunit, pour le propriétaire et chaque administrateur, les relevés et les caisses encore ouvertes de chaque établissement de sa portée où il voit les relevés de toute l'équipe.

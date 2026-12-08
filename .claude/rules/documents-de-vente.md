@@ -26,7 +26,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - Elle exige l'identité légale complète de la société : raison sociale, forme juridique, SIREN, immatriculation (RCS, RM ou mention de dispense), adresse du siège ou, pour un entrepreneur individuel, de l'entreprise, n° de TVA hors franchise, et capital social pour toute société commerciale (SARL, EURL, SAS, SASU, SA, SCA, SE, SNC, SCS et leurs variantes), ainsi que le SIRET et l'adresse de l'établissement. Les tickets restent possibles.
     - Elle porte les mentions réglables : pénalités de 3 fois le taux d'intérêt légal, indemnité forfaitaire de 40 €, pas d'escompte.
   - Identité imprimée :
-    - L'assurance professionnelle de la société (assureur ou garant avec son adresse, n° de contrat, couverture géographique) est facultative dans tous les types qui ont un établissement ; renseignée, elle s'imprime dans le pied des devis et des factures, tickets et avoirs compris, et se fige à l'émission.
+    - L'assurance professionnelle de la société (assureur ou garant avec son adresse, n° de contrat, couverture géographique) est facultative, sauf dans un établissement « Chantiers », où aucun devis ne s'envoie ni aucune facture ne s'émet sans elle ; renseignée, elle s'imprime dans le pied des devis et des factures, tickets et avoirs compris, et se fige à l'émission.
     - Le capital social est imprimé quand il est renseigné, avec la mention « à capital variable » le cas échéant.
     - La dénomination d'un entrepreneur individuel, sans capital, porte la mention « EI », ajoutée automatiquement quand elle manque.
     - L'adresse du siège n'est pas répétée quand elle est celle de l'établissement. Identité et adresses sont figées à l'émission.
@@ -39,6 +39,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - Un ticket, un avoir sur ticket, une facture, un avoir ou un devis d'un particulier ou du client comptoir montrent par ligne la référence, l'article, la quantité, le PU TTC, la remise, le taux de TVA et le total TTC, sans PU HT (modèle P1) ; le reste de leur page est celui de M6-b.
     - Tous montrent en bas, à gauche, le récapitulatif de la base, de la TVA et du TTC de chaque taux, avec le motif de chaque taux à 0 % à côté de lui, puis les règlements ; à droite, le total HT, le total TVA et le net à payer.
       - Les lignes sur la marge y ont leur propre rangée, « Biens d'occasion (régime de la marge) », avec leur seul total, sans base ni TVA ; le total HT et le total TVA ne comptent que les lignes au régime général, le net à payer toutes les lignes.
+      - Les débours et la taxe de séjour y ont chacun leur rangée, avec leur seul montant, hors base et hors TVA : le total HT et le total TVA ne les comptent pas, le net à payer les compte ; une retenue de garantie se déduit du net à payer, sur sa propre rangée.
     - Le PU HT s'imprime comme partout, celui d'un article : son PU TTC moins sa TVA arrondie au centime (8,32 € pour 9,99 € TTC à 20 %). Le PU TTC s'imprime au centime.
     - La note de calcul imprimée sous les lignes de toute vente hors franchise en base dit comment chaque ligne se calcule depuis son prix TTC et, sur un document qui montre le PU HT, l'écart qui peut résulter du PU HT d'un article et ce qu'est le PU HT exact (voir « Prix et TVA des ventes ») ; elle ne parle que des lignes au régime général.
   - Ligne vendue sur la marge (voir « Prix et TVA des ventes ») :
@@ -52,9 +53,13 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
       - livraison intracommunautaire : « Exonération de TVA, art. L. 213-12 et L. 213-13 du CIBS » ;
       - livraison vers un DOM, territoire de taxation distinct : « Exonération de TVA, art. L. 211-7 et L. 213-12 du CIBS » ;
       - prestation à un professionnel hors UE : « TVA non applicable, art. L. 211-92 du CIBS » ;
-      - prestation à un professionnel de l'UE : « Autoliquidation ».
+      - prestation à un professionnel de l'UE : « Autoliquidation » ;
+      - ligne exonérée par un motif déclaré par la société : « Exonération de TVA, article … du CIBS », l'article de son motif (« Exonération de TVA, article L. 213-98 du CIBS ») ;
+      - établissement de Guyane ou de Mayotte : « TVA non applicable, article L. 211-7 du CIBS » ;
+      - sous-traitance de travaux de construction en autoliquidation, dans un établissement « Chantiers » : « Autoliquidation » (art. 242 nonies A de l'annexe II au CGI), sans TVA.
     - Les règles de forme et de mentions des factures restent au CGI et à son annexe II tant que la partie réglementaire du CIBS n'est pas publiée : les aides qui en parlent citent encore l'annexe II.
     - Les aides et les messages citent l'article du CIBS suivi de l'ancien article du CGI entre parenthèses jusqu'au 30/06/2028, puis le CIBS seul.
+    - La catégorie de l'opération (livraisons de biens, prestations de services, ou les deux) compte une ligne d'article fabriqué ou préparé par l'entreprise comme un bien.
     - Une facture, un ticket ou un avoir qui contient un service, émis sous l'option pour les débits de la société en vigueur à sa date d'émission, que son émetteur figé garde, porte la mention « Option pour le paiement de la taxe d'après les débits ».
   - Émission et règlements :
     - Une facture ou un ticket fait hors de la caisse s'émet et s'encaisse d'un seul geste (« Émettre et encaisser »), en un ou plusieurs modes, en tout ou en partie.
@@ -91,7 +96,18 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - Rien de tout cela ne vaut pour un professionnel.
   - Transformation d'un devis accepté :
     - Un devis accepté se transforme en facture, une seule fois, par un compte autorisé à vendre. La facture reprend ses lignes et ses prix et porte « Établie d'après le devis n° … accepté le … » ; le devis reste, transformé et figé.
+    - Le devis accepté d'un chantier se facture, lui, par situations (voir « Chantiers »).
     - Un devis ne réserve aucun stock : ses lignes et l'avis de son acceptation signalent un stock insuffisant, que l'émission de la facture contrôle.
+  - Chantiers (établissement « Chantiers », décision du 08/12/2026) :
+    - Un chantier réunit un client, une adresse et un devis accepté ; ses factures s'y rattachent.
+    - Une facture de situation est numérotée comme toute facture, calculée comme le dit « Prix et TVA des ventes », et porte son numéro de situation et l'avancement de chacune de ses lignes ; la dernière est la facture de solde.
+    - Sa retenue de garantie s'imprime avec son taux, son montant et « payable un an après la réception des travaux », ou la caution bancaire ou la consignation qui la remplace ; son échéance se fixe quand la date de réception se note sur le chantier, et elle ne se relance jamais avant.
+    - La mention par laquelle le client certifie les conditions des taux de 10 % et 5,5 % (logement achevé depuis plus de deux ans, ni immeuble neuf ni travaux qui le reconstruisent) s'imprime d'après le modèle de l'administration ; elle s'accepte avec le devis (« Bon pour accord » du lien de réponse) ou se porte sur la facture, et la copie que l'établissement en garde s'archive avec le document.
+    - Les mentions d'assurance professionnelle y sont obligatoires (voir « Identité imprimée »).
+  - Autres lignes et notes :
+    - Une ligne « Débours » porte la référence de sa pièce (voir « Prix et TVA des ventes »).
+    - La ligne « Taxe de séjour » d'un établissement « Hébergement » montre le tarif, les nuits, les personnes et les personnes exonérées avec leur motif.
+    - Le ticket ou la facture de PILIQI vaut la note due au client d'un restaurant ou d'un hôtel (à partir de 25 € TTC ou sur demande).
   - Une ligne par produit :
     - Un produit n'a qu'une ligne d'un ticket, d'une facture ou d'un devis : le choisir de nouveau, par le tableau des produits (chaque clic sur sa rangée en ajoute un), la douchette ou une recherche, augmente la quantité de sa ligne, qui garde sa place.
     - Une ligne qui porte une remise ou un autre prix que sa fiche voit sa quantité augmenter, sa remise ou son prix s'appliquant aux articles ajoutés, pour qui est autorisé à accorder des remises et fixer le prix d'un service ; pour les autres, l'ajout est refusé avec un message (de même pour une ligne reprise d'un devis accepté), jamais une seconde ligne.

@@ -19,7 +19,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Les e-mails du cabinet suivent les mêmes plafonds : au plus 60 e-mails par heure et par compte du cabinet, 200 par heure et par cabinet, une relance par jour et par question.
   - L'adresse de collecte d'un dossier et la réception des e-mails viennent dans un lot à part, leur service soumis à l'éditeur (`outillage.md`).
 
-- Journal d'audit : les opérations importantes (factures, paiements, autorisations, liens avec un cabinet, procédures, réglages de la société et paramètres des établissements) s'inscrivent au journal d'audit de la société.
+- Journal d'audit : les opérations importantes (factures, paiements, autorisations, liens avec un cabinet, procédures, réglages de la société et paramètres des établissements, leurs activités et la case « Je vends moi-même ici » du propriétaire compris) s'inscrivent au journal d'audit de la société.
   - Il est en ajout seul, chaîné par établissement et par société et protégé contre toute modification, consultable par le propriétaire seul.
   - Le journal d'audit inscrit aussi les écritures comptables, le livre de police, les consultations des données des salariés et des foyers fiscaux, et la valeur avant et après d'un paramètre.
   - Le journal d'audit du cabinet entier se consulte par le propriétaire du cabinet. Chaque événement de liaison (invitation, acceptation, changement de partage, fin) s'inscrit au journal de la société et à celui du cabinet.
@@ -29,7 +29,8 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - L'adresse IP des actions sensibles du cabinet (validation, clôture, télétransmission, export du FEC, changement de droits, liaison) se note de même à part, sans autre donnée, et s'efface au bout d'un an.
 
 - Téléchargement des documents par période : dans chaque établissement, dans l'espace de la société (établissements de sa portée) et dans l'espace du cabinet (clients liés), un calendrier et des cases par type listent les documents, qu'on coche un à un ou tous d'un bouton, puis qu'on télécharge en PDF dans un ZIP ou en récapitulatif CSV.
-  - Les types sont : ventes, avoirs des clients, factures d'achat et avoirs fournisseurs (avec le choix de leur origine), clôtures du jour, relevé des encaissements, charges et leurs pièces.
+  - Les types sont : ventes, avoirs des clients, factures d'achat et avoirs fournisseurs (avec le choix de leur origine), clôtures du jour, relevé des encaissements, charges et leurs pièces, et, dans un établissement « Hébergement », états de la taxe de séjour.
+  - Pour un micro-entrepreneur, PILIQI produit de lui-même, depuis ses ventes et ses achats, son livre des recettes (chronologique, les ventes de moins de 76 € regroupées par jour) et, s'il vend des marchandises ou de l'hébergement, son registre des achats, par période, en PDF et en tableur (décision du 08/12/2026).
   - Les charges se choisissent par leur mois de TVA, validées seulement par défaut ou toutes :
     - celles d'un établissement pour qui y voit les charges ;
     - celles de « Toute la société » pour qui les voit dans l'espace de la société, du cabinet ou, dans le panneau d'un établissement, pour l'expert-comptable déclaré.
@@ -44,7 +45,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Tout CSV et tout tableur fait précéder d'une apostrophe un texte qui commence comme une formule (la cellule `=SOMME(A1:A9)` s'écrit `'=SOMME(A1:A9)`).
   - Chaque export s'inscrit au journal d'audit de la société dont il sort les données, au nom du compte qui l'a fait (pour un cabinet, au journal d'audit du client, au nom du compte du cabinet).
 
-- Fichiers reçus : toute pièce reçue, d'où qu'elle vienne, est contrôlée avant d'être enregistrée : pièce du fournisseur, à l'écran ou par l'API, pièce de la vérification de la société, pièces du livre de police (photos, bon signé, récépissé), pièces du cabinet et de la société, pièces jointes des messages, e-mails reçus.
+- Fichiers reçus : toute pièce reçue, d'où qu'elle vienne, est contrôlée avant d'être enregistrée : pièce du fournisseur, à l'écran ou par l'API, pièce de la vérification de la société, pièces du livre de police (photos, bon signé, récépissé), copie de la mention de certification d'un client d'un établissement « Chantiers », pièces du cabinet et de la société, pièces jointes des messages, e-mails reçus.
   - Type lu dans son contenu (PDF, JPEG ou PNG), nom réécrit avec l'extension de ce type, sans caractère invisible.
   - Un HEIC (photo d'iPhone) s'accepte et se convertit en JPEG à la réception, par une bibliothèque libre ajoutée selon la règle des paquets (`outillage.md`), qui marche sur le serveur comme sur le poste Windows.
   - Un PDF qui contient du JavaScript, un lancement de programme, une action automatique autre qu'un affichage, un formulaire qui s'envoie, un contenu multimédia ou un fichier joint autre que le XML d'une Factur-X, ou qui ne se lit pas en entier, est refusé, avec un message qui dit comment obtenir une copie propre.

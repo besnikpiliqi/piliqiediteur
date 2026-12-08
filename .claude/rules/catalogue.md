@@ -20,6 +20,12 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Une fiche ne se supprime pas : elle s'archive, n'est plus proposée, reste lisible sur les anciens documents et se restaure.
     - Un service ne s'archive pas : « Proposé à la caisse », décoché, le retire de la caisse et des ventes ; il reste sur ses documents et s'y remet en le recochant ; il n'a ni stock ni achat.
     - Un produit d'occasion vendu ne s'archive pas : son stock à 0 le sort des produits à vendre (voir « Achats et stock »).
+  - Article fabriqué ou préparé par l'entreprise (pain, plat, meuble, panier de légumes ; décision du 08/12/2026) :
+    - tout établissement en crée au catalogue, à côté des produits et des services, par qui gère le catalogue de l'établissement (l'autorisation se règle dans « Comptes et équipe ») ;
+    - il se vend comme un bien (voir « Prix et TVA des ventes »), à son prix TTC et au taux de sa fiche, saisis à sa création et modifiables ensuite, sans barème, sans fournisseur, sans achat ni coût moyen ;
+    - il n'a jamais de stock : la base refuse tout mouvement de stock pour lui (voir « Achats et stock ») ;
+    - sa référence suit la règle des références des produits, et sa fiche s'archive et se restaure comme celle d'un produit.
+  - Dans un établissement qui a coché « Restauration », chaque produit et chaque article fabriqué a deux taux, sur place et à emporter, que PILIQI propose et que la fiche garde une fois confirmés (voir « Prix et TVA des ventes »).
   - Le client comptoir :
     - ne s'archive jamais ;
     - n'apparaît ni dans la liste des clients ni dans leurs sélecteurs, ne se consulte ni ne se modifie ;
@@ -46,4 +52,4 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - La colonne « Créée dans » de la page de la société écrit « La société » pour une fiche créée dans l'espace de la société et, pour un administrateur, « — » pour une fiche créée dans un établissement hors de sa portée, qu'aucun écran ne nomme ; la phrase grise de la fiche ne dit, pour lui, rien d'une écriture faite dans un établissement hors de sa portée (ni cet établissement, ni son auteur, ni sa date).
     - Dans un établissement, la fiche d'un fournisseur montre son identité et les seuls achats et avoirs fournisseur de cet établissement, sans l'auteur ni l'établissement de sa création ou de sa dernière modification : rien ne dit qu'un autre établissement achète chez lui.
     - Les produits, leur stock, leur coût moyen et leur prix de vente restent ceux de chaque établissement.
-    - Une société sans établissement n'achète rien et n'a aucune fiche de fournisseur ; ses fiches naissent avec les achats de son premier établissement.
+    - Une société dont aucun établissement n'a coché « Revente d'articles » n'achète aucune marchandise et n'a aucune fiche de fournisseur ; ses fiches naissent avec les achats de son premier établissement qui la coche.

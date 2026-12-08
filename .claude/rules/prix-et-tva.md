@@ -20,6 +20,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
 ## Décisions de l'éditeur
 
 - Prix et TVA des ventes : seul le prix de vente TTC est un prix arrondi, une seule fois, quand la facture d'achat ou l'inventaire d'ouverture enregistre le produit.
+  - Le prix TTC d'un article fabriqué ou préparé par l'entreprise se saisit sur sa fiche, sans barème (voir « Clients, produits, fournisseurs »).
   - Arrondi du prix de vente
     - Le barème de l'établissement (Paramètres, « Prix de vente ») peut ramener ce prix à un prix rond, selon la formule que l'établissement choisit quand il coche « Arrondir le prix de vente », décochée au départ : un prix en 9 (la dizaine d'euros la plus proche, moins 1 €), l'euro le plus proche ou le multiple de 5 € le plus proche.
     - La formule se calcule sur le prix exact (le prix d'achat au dix-millième plus le bénéfice, fois 1 + TVA), jamais sur le prix déjà arrondi au centime ; le milieu monte.
@@ -35,10 +36,15 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - 0 % se choisit seulement avec son fondement : le taux nul de la liste, ou une exonération avec son article.
     - Un bien qui relève de plusieurs taux dérogatoires prend le plus bas, que PILIQI propose et que l'établissement confirme.
     - Guyane et Mayotte (décision du 08/12/2026) : la TVA n'y existe pas ; un établissement de ces territoires vend sans aucune ligne de TVA, avec la mention « TVA non applicable, article L. 211-7 du CIBS », n'a pas de déclaration de TVA et ne transmet ses ventes ni en facture électronique ni en e-reporting ; l'octroi de mer n'est pas calculé, ce que dit la création de l'établissement. Saint-Martin, Saint-Barthélemy et Saint-Pierre-et-Miquelon restent hors de PILIQI : la création d'un établissement de leurs communes est refusée, avec cette raison.
-    - Une ligne de produit prend le taux de sa fiche.
+    - Une ligne de produit ou d'article fabriqué prend le taux de sa fiche ; dans un établissement « Restauration », celui du mode, « Sur place » ou « À emporter », de sa vente.
+    - Restauration (décision du 08/12/2026) : chaque ticket ou facture d'un établissement « Restauration » choisit « Sur place » ou « À emporter », et chacune de ses lignes garde ce mode et le taux qu'il lui donne.
+      - Chaque article y a deux taux, que PILIQI propose dans la liste du territoire et que la fiche garde une fois confirmés ; en métropole, sur place, 10 % pour tout plat et toute boisson sans alcool, 20 % pour toute boisson alcoolisée ; à emporter, 10 % pour un plat ou une boisson à consommer tout de suite, 5,5 % pour un produit alimentaire qui se conserve, 20 % pour l'alcool.
+      - La frontière entre « à consommer tout de suite » et « se conserve » est le choix de la société, que l'aide explique.
+    - Hébergement : la nuitée d'un établissement « Hébergement » est au taux de l'hébergement dans la liste du territoire (10 % en métropole) ; le petit-déjeuner suit la restauration.
+    - Travaux dans un logement : dans un établissement « Chantiers », une ligne de travaux dans un logement achevé depuis plus de deux ans ne prend 10 % ou 5,5 % que si son devis ou sa facture porte la mention par laquelle le client certifie les conditions (voir « Documents de vente ») ; sans elle, PILIQI ne propose ni n'accepte ces taux sur une ligne de travaux.
   - Remises et prix dérogatoires
     - Accorder une remise, fixer le prix d'un service (son prix de référence au catalogue comme celui d'une ligne) et fixer le prix d'une ligne de produit différent de sa fiche exigent l'autorisation « accorder des remises et fixer le prix d'un service ».
-    - Les responsables de l'établissement et le propriétaire l'ont toujours (le propriétaire, qui ne vend pas, pour le prix de référence d'un service et les lignes d'un devis).
+    - Les responsables de l'établissement et le propriétaire l'ont toujours (le propriétaire, sur une ligne de ticket ou de facture, seulement dans un établissement où il a coché « Je vends moi-même ici »).
     - Elle est précochée pour les administrateurs, pour qui elle ne vaut sur une ligne de ticket ou de facture que si le propriétaire leur a aussi coché la vente.
     - Elle n'est jamais précochée pour les vendeurs et les observateurs, à qui le propriétaire ou un responsable de l'établissement peut la cocher ; un cabinet lié ne l'a jamais.
     - Changer le produit, la quantité ou le prix d'une ligne qui porte une remise ou un prix dérogatoire exige la même autorisation.
@@ -46,6 +52,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Calcul d'une vente
     - Toute vente, à un particulier comme à un professionnel, ticket, facture, avoir ou devis, se calcule une seule fois, à son enregistrement, depuis les prix TTC, ligne par ligne.
     - Le TTC de chaque ligne est quantité × PU TTC, remise déduite, la remise arrondie une fois au centime ; le TTC payé est la somme des lignes.
+    - Les lignes de débours et de taxe de séjour ne sont pas des ventes : sans TVA ni remise, elles s'ajoutent au total à payer sans entrer dans le TTC des ventes ni dans aucun calcul de TVA (voir « Sommes hors vente »).
     - Seule exception légale : la TVA et le HT d'une ligne vendue sur la marge se calculent sur sa marge, à part des lignes au régime général (voir « TVA sur la marge ») ; tout ce qui suit sur la TVA et le HT ne vaut que pour ces dernières.
     - La TVA de chaque ligne est son TTC × taux ÷ (1 + taux), arrondie une fois au centime le plus proche (un demi-centime exact s'arrondit au centime supérieur) ; son HT est son TTC moins cette TVA : chaque ligne retombe pile sur son TTC.
     - Pour chaque taux, la TVA du taux est celle du TTC de ses lignes, arrondie de même, et non son TTC moins son HT arrondi : un article seul à 9,99 € fait 8,32 € HT, comme son PU HT affiché.
@@ -81,9 +88,34 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - Son TTC se répartit entre les taux au prorata du TTC de chaque taux du devis qu'il paie, en parts calculées en cumul dans l'ordre des taux, arrondies chacune au centime le plus proche (un demi-centime exact au centime supérieur), leur somme égalant l'acompte ; la TVA de chaque part est sa part × taux ÷ (1 + taux), arrondie une fois de même.
     - La facture finale se calcule comme toute vente, sur toutes ses lignes, puis déduit le TTC et la TVA de ses acomptes ; la TVA exigible à la livraison est, par taux, celle de la facture moins celle de ses acomptes.
     - Exemple : un devis de 1 000,00 € TTC à 20 % et un acompte de 300,00 € : TVA de l'acompte 50,00 € ; TVA de la facture 166,67 € ; exigible à la livraison 116,67 € pour 583,33 € HT ; reste à payer 700,00 €.
+  - Chantiers (établissement « Chantiers », décision du 08/12/2026)
+    - Une facture de situation facture l'avancement depuis la précédente, ligne par ligne : le TTC d'une ligne de situation est le TTC de sa ligne du devis × son avancement cumulé, arrondi une fois au centime le plus proche (un demi-centime exact au centime supérieur), moins le TTC déjà facturé de cette ligne par les situations précédentes, avoirs déduits ; la facture de solde prend le reste, et les situations d'une ligne égalent au centime son TTC au devis.
+    - La TVA et le HT de chaque ligne de situation se calculent ensuite depuis ce TTC, comme pour toute vente, avec l'ajustement d'un centime par taux de la facture.
+    - L'avancement cumulé d'une ligne ne descend jamais : une situation facturée en trop se corrige par un avoir.
+    - La retenue de garantie est au plus 5 % du TTC de chaque situation : ce TTC × son taux, arrondi une fois au centime le plus proche (un demi-centime exact au centime supérieur), ou le montant d'un contrat qui la calcule autrement, saisi à la main, sans dépasser 5 % du TTC.
+    - Elle ne change ni le TTC, ni la TVA, ni le HT de la facture, seulement son net à payer : c'est la dernière part de son dû, à encaisser un an après la réception des travaux, échéance fixée quand la date de réception se note sur le chantier, sauf caution bancaire ou consignation (voir « Documents de vente ») ; sa TVA devient exigible avec cet encaissement, comme celle de tout encaissement de services, ou dès la facture sous l'option pour les débits (voir « Charges et TVA »).
+    - Exemple : un devis de 20 000,00 € TTC à 10 % ; situation n° 1 à 60 % : 12 000,00 € TTC, TVA 1 090,91 €, HT 10 909,09 € ; retenue de 5 % : 600,00 € ; net à payer 11 400,00 €.
+  - Biens et services
+    - Une ligne de produit ou d'article fabriqué ou préparé par l'entreprise est une livraison de biens : sa TVA est exigible à la livraison, jamais sous l'option pour les débits, et elle compte en biens dans la catégorie de l'opération et dans l'e-reporting ; une ligne de service, travaux immobiliers et location compris, est une prestation de services (voir « Charges et TVA »).
   - Ventes exonérées et franchise
-    - Une vente exonérée (export, livraison vers un DOM, livraison intracommunautaire) se paie au prix hors taxe, calculé de la même façon, sans TVA.
+    - Une vente exonérée (export, livraison vers un DOM, livraison intracommunautaire) se paie au prix hors taxe, calculé de la même façon, sans TVA ; une facture de sous-traitance de travaux en autoliquidation aussi, avec la mention « Autoliquidation ».
+    - Motifs d'exonération (décision du 08/12/2026) : une ligne peut être exonérée, avec son motif choisi dans une liste datée qui cite l'article du CIBS, imprimé sur le document (« Exonération de TVA, article L. 213-98 du CIBS »).
+      - La liste ne s'ouvre qu'aux motifs que la société a déclarés dans ses paramètres fiscaux : une société qui n'en déclare aucun ne voit jamais la case.
+      - Premiers motifs : soins à finalité thérapeutique des professions de santé, des ostéopathes, chiropracteurs, psychologues, psychothérapeutes et psychanalystes (L. 213-98) ; prothèses dentaires (L. 213-100) ; enseignement scolaire, supérieur et des organismes listés (L. 213-87 à L. 213-89) ; location d'un logement, hors hébergement (L. 231-21). Les autres (formation professionnelle continue, organismes sans but lucratif, assurance, opérations bancaires) s'ajoutent, chacun relu dans le CIBS.
+      - Une ligne exonérée n'a pas de TVA : son HT est son TTC.
+      - Une ligne exonérée par un motif des anciens articles 261 à 261 E du CGI, ce que le motif dit, n'entre ni dans la facture électronique ni dans l'e-reporting, et reste dans la caisse, les clôtures et les relevés.
+    - Sous le régime « activité exonérée de TVA », aucune ligne ne porte de TVA et chacune a son motif d'exonération.
     - Un établissement en franchise en base vend à 0 % au même prix TTC, avec la mention « TVA non applicable, article L. 233-3 du CIBS » (voir « Documents de vente » pour les mentions).
+  - Sommes hors vente
+    - Débours : toute facture, dans tout établissement, peut porter une ligne « Débours », somme payée au nom et pour le compte du client et refacturée au centime près sur justificatif, avec la référence de sa pièce ; hors base de la TVA et hors chiffre d'affaires, elle s'ajoute au total à payer (carte grise de 29,76 € et main-d'œuvre de 120,00 € TTC à 20 % : TVA 20,00 €, total 149,76 €).
+    - Taxe de séjour au réel (établissement « Hébergement ») :
+      - l'établissement saisit, pour chaque catégorie et chaque période, sans chevauchement, le tarif par personne et par nuit voté par sa commune ou son intercommunalité, additionnels compris (10 % départemental, taxe additionnelle régionale en Île-de-France), en centimes entiers ;
+      - chaque ticket ou facture d'hébergement porte une ligne « Taxe de séjour », à part, hors TVA et hors chiffre d'affaires : le tarif × les personnes non exonérées × les nuits, en centimes entiers, sans arrondi ;
+      - sont exonérés les mineurs, les saisonniers employés dans la commune, les personnes en hébergement d'urgence ou en relogement temporaire et celles dont le loyer est sous le montant fixé par la commune ;
+      - PILIQI établit l'état de chaque période et suit son reversement au comptable public ;
+      - exemple : deux adultes et un enfant, trois nuits à 80,00 € TTC : chambre 240,00 € TTC, TVA 21,82 €, HT 218,18 € ; tarif de 0,99 € ; taxe de séjour 2 × 3 × 0,99 € = 5,94 € ; total à payer 245,94 €.
+    - Taxe de séjour au forfait : rien sur la facture ; c'est une charge de l'établissement.
+    - Dépôts de garantie (établissement « Location ») : reçus et rendus, ni vente ni paiement d'une facture, hors chiffre d'affaires et hors TVA ; seule la part gardée pour un dommage se traite comme une indemnité (voir « Caisse et clôtures »).
   - TVA sur la marge (biens d'occasion)
     - Hors franchise en base, se taxent de plein droit sur la marge la revente d'un objet d'occasion acheté à un particulier, à un assujetti qui n'est pas redevable de la TVA ou à un assujetti-revendeur qui a lui-même appliqué la marge, et la vente d'un objet reçu en dépôt-vente.
     - Taux : celui que le bien aurait neuf dans le territoire de l'établissement, pris dans la liste des taux (le taux normal par défaut, 5,5 % pour un livre en métropole), jamais le taux réduit des objets d'art, qui ne vaut pas sur la marge.
@@ -117,10 +149,16 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - Une clôture, un relevé, un tableau de bord ou une déclaration additionne les montants enregistrés de ses documents, sans jamais recalculer la TVA d'un total (seule exception : le relevé de la marge globale, voir « TVA sur la marge ») ; cette somme peut donc s'écarter de « TTC ÷ (1 + taux) » d'au plus un demi-centime par document et par taux (deux tickets de 25,00 € font 41,66 € HT et 8,34 € de TVA).
     - Les montants se calculent en centimes entiers, et aucun total ne s'obtient par une somme que la base de données ferait sur une colonne décimale.
 
-- Ventes hors de France : dans une société de services, qui n'a pas d'articles, seules les natures qui ne portent pas sur des biens sont proposées et acceptées, et ni preuve d'export ou de livraison ni bordereau de détaxe n'y existe.
+- Ventes hors de France : les natures qui portent sur des biens ne se proposent et ne s'acceptent que dans un établissement qui vend des articles (« Revente d'articles » cochée ou article fabriqué à son catalogue) ; ailleurs, seules les natures qui ne portent pas sur des biens sont proposées et acceptées, et ni preuve d'export ou de livraison ni bordereau de détaxe n'existe.
   - Natures d'opération
-    - La nature d'opération de la facture (vente en France, export hors UE expédié par l'établissement, livraison vers un DOM, livraison intracommunautaire à un professionnel, prestation à un professionnel de l'UE en autoliquidation, prestation à un professionnel hors UE) n'exonère que si toutes ses conditions sont réunies, dont un n° de TVA de l'UE valide sur VIES le jour même, consultation conservée.
+    - La nature d'opération de la facture (vente en France, export hors UE expédié par l'établissement, livraison vers un DOM, livraison intracommunautaire à un professionnel, vente à distance d'un bien expédié par l'établissement à un particulier d'un autre pays de l'Union, prestation à un professionnel de l'UE en autoliquidation, prestation à un professionnel hors UE, et, dans un établissement « Chantiers », sous-traitance de travaux de construction en autoliquidation, pour un client assujetti entrepreneur principal) n'exonère que si toutes ses conditions sont réunies, dont un n° de TVA de l'UE valide sur VIES le jour même, consultation conservée.
     - Sinon la vente reste à la TVA française.
+  - Vente à distance dans l'Union (décision du 08/12/2026)
+    - Les ventes à distance de biens à des particuliers d'autres pays de l'Union restent à la TVA française tant qu'elles ne dépassent pas 10 000 € HT par année civile, comptés en centimes sur tous les établissements de la société.
+    - PILIQI prévient à 8 000 € et refuse, avec un message clair, la vente qui ferait dépasser 10 000 € : au-delà, la TVA est celle du pays de destination, déclarée par le guichet unique (OSS), qu'un lot ajouté après l'étape 14 codera.
+      - Dans un établissement, l'avertissement et le refus ne donnent aucun montant ni aucun autre établissement (« Les ventes à distance de la société approchent du seuil de 10 000 € HT de l'année. ») ; le cumul ne se lit que dans l'espace de la société, par qui voit la TVA de la société (lecture permise de `isolation-et-lectures.md`).
+    - Exemple : 9 500 € vendus en Belgique et en Allemagne depuis janvier ; une commande de 800 € vers Liège est refusée (10 300 €), une commande de 400 € passe (9 900 €).
+    - Une boutique en ligne en France vend comme tout établissement : ticket ou facture de l'établissement qui expédie, e-reporting des ventes aux particuliers.
   - Preuves d'export et de livraison
     - Les références des preuves d'export et de livraison sont enregistrées sur la facture, et celles qui manquent sont rappelées.
     - Une vente hors de l'Union européenne sans sa preuve de douane (MRN ou CN23) est en orange dans l'« À faire » jusqu'au 30e jour après la date de la facture, puis en rouge à partir du 31e, en jours du calendrier de l'établissement ; c'est un rappel interne, qu'aucun délai légal n'impose.

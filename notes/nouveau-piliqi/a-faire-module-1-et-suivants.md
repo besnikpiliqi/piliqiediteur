@@ -50,3 +50,5 @@
   - R1 refuse une ligne de l'auteur lue parmi d'autres (liste des vendeurs, notifications de l'équipe) : ces lectures passent par la cible ;
   - C7 ne voit pas le texte exécuté par le DOM (élément `script` créé, attribut de gestionnaire, `innerHTML` avec `onerror`, adresse `javascript:`) : au rebranchement des écrans du module 1, avec F4 ;
   - la session d'un geste annulé relue après un rechargement quand le stockage refuse tout : au module de la connexion, ou si la session quitte `sessionStorage`.
+- Sauvegarde horaire : pousser aussi le worktree de `cahier/6` (`scratchpad/cahier6/copie`, travail non commité compris) sur `claude/sauvegarde-cahier6-module-1` (« [skip ci] ») tant qu'il existe ; supprimer cette branche après la fusion.
+- `cahier/5`, fin du module 1 : la réponse d'un rejeu lit les colonnes de la ligne du résultat sur le modèle relu dans la portée (`{ colonne }`), et la confirmation se construit sur la réponse mise en forme.

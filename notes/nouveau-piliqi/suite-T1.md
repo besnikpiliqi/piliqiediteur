@@ -42,3 +42,15 @@
 - Transmission de la propriété d'un cabinet complétée par analogie ; « Je vends moi-même ici » décochée à la transmission (décision de Claude).
 - Attendent leur lot : page « Stock et occasions » de la société, échéancier du cabinet, lecteur externe, Z de caisse envoyé au cabinet chaque soir.
 - `cahier/2` : RG-BD-05 « d'un client » (le cabinet relie son dossier à la fiche client de son propre établissement) ; `invitations_cabinet.type_activite` devient les établissements et activités choisis ; `controles_livre_cabinet` disparaît (S130).
+
+# Points ouverts des règles des charges, des paiements et de la facture électronique (08/12, pour le relecteur TVA et caisse)
+- Prorata de déduction : CIBS L. 223-11 et suivants non lus sur Légifrance ; prorata gardé exact (sans l'arrondi par excès de la doctrine) ; 0 % la première année sans vente ; option L. 223-15, secteurs distincts L. 223-16, exclusions L. 223-13 et L. 223-14 à relire au lot.
+- Restauration sur place : prestation de services en droit, alors que `prix-et-tva.md` traite l'article fabriqué comme un bien (exigibilité, e-reporting).
+- CA3 propre d'un cabinet (sans cabinet lié) : circuit non décrit.
+- Remboursement forfaitaire agricole : valeur du menu des régimes ? mention ?
+- Régime simplifié agricole : formulaire et calendrier à relire au lot L35.
+- Autoliquidation du bâtiment : ligne de la CA3 et code AE à relire.
+- Titres-restaurant : aucun plafond journalier codé.
+- Dépôt de garantie : ne paie jamais un loyer impayé (choix strict).
+- Société sans établissement dans un territoire de la TVA : réception par SUPER PDP sans inscription à l'annuaire à revérifier ; établissement d'une collectivité dont le siège est en métropole : ventes non transmises, à revérifier (DGFiP, SUPER PDP).
+- Rappels de CLAUDE.md : régime de TVA des seuls établissements d'un territoire de la TVA ; jetons des dépôts de garantie ; TGCA dans le rappel des montants ; exception d'arrondi de l'état de la TGCA.

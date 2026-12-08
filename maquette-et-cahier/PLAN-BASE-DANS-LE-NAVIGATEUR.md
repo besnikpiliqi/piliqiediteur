@@ -788,13 +788,15 @@ La TA (`ETUDE-TYPES-D-ACTIVITE.md`, 7.1) ajoute aussi un établissement à `jmor
 | C13 | Numéros | un SIREN, un SIRET ou un IBAN de `fictif/` ou de `seed.json` absent de `numeros-fictifs.json`, ou dont la clé est fausse |
 | C14 | Référentiels | lignes de `base/referentiels.js` différentes de la liste « - Lignes : » de la table dans `cahier/2` |
 | C15 | Taille | page de plus de 8 Mo (le plafond d'un artifact est de 16 Mo ; la moitié laisse la place aux modules suivants) |
+| C16 | Cahier des tests | une puce de règle de `.claude/rules/` ou de `CLAUDE.md` sans sa ligne au registre de `cahier/7` (`registre.md`), une ligne du registre mal formée ou qui renvoie à un fichier ou à un lot absent, ou un nom de test de PILIQI de `cahier/6` sans entrée dans `cahier/7` (`outils/registre_cahier7.py`) |
 | C17 | Reprise du code existant | un fichier de la liste de référence (`git ls-files` à la racine du dépôt, hors `maquette-et-cahier/`, `.claude/`, `notes/` et `CLAUDE.md`) n'a pas sa ligne dans `cahier/8-reprise-du-code-existant/`, ou l'a deux fois ; un fichier cité en première colonne n'est pas de cette liste, ou n'existe plus ; `cahier/8` absent ; `git ls-files` qui échoue (décision de l'éditeur du 08/12/2026 : PILIQI part du code existant) |
+| C18 | Tests existants | un test de `tests/` (PHPUnit ou Pest) sans entrée, ou avec deux, dans `cahier/7-tests-de-piliqi/tests-existants/` au chemin miroir de son fichier ; une entrée d'un test qui n'existe pas, sans sort ou sans module ; un fichier de `tests/` sans fichier miroir ou sans « Sort du fichier » ; une entrée gardée, adaptée ou remplacée d'un module écrit dont la clé n'est pas une entrée de son fichier de `cahier/7` |
 
 ### 1.17 Les tests
 
 Les tests de la maquette se lancent sur la machine (`CLAUDE.md`, « Le nouveau PILIQI »). `maquette/run-all.sh` est réécrit au module 1 :
 - `set -euo pipefail` ;
-- d'abord la reconstruction de la page de travail et de la page publique (C0 à C17), puis `node --test 'tests/base/*.test.js'` ; chaque étape se lance même après l'échec d'une autre, pour que tout s'affiche ;
+- d'abord la reconstruction de la page de travail et de la page publique (C0 à C18), puis `node --test 'tests/base/*.test.js'` ; chaque étape se lance même après l'échec d'une autre, pour que tout s'affiche ;
 - puis les tests en navigateur, lancés quatre à la fois (`xargs -P 4`), chacun avec sa sortie dans `out/<test>.log` et son code de sortie dans `out/<test>.code` ; leur liste est écrite en entier dans le script (`TESTS_EN_NAVIGATEUR`), et un nouveau test en navigateur s'y ajoute dans le même envoi ;
 - chaque test en navigateur sort avec le code 1 au moindre échec ; un test que la reconstruction n'a pas pu servir compte comme un échec ;
 - le script finit en échec si un seul test échoue, et imprime la liste des échecs ; il ne dit « TOUT EST VERT » qu'avec le code 0.
@@ -988,7 +990,7 @@ Dix-neuf modules, chacun un lot autonome. Un module ne commence qu'une fois le p
 - Tableau des numéros de `CONTRADICTIONS.md` : chaque S fait est marqué « fait dans la maquette, module N ».
 
 **Fin du module.**
-- `python3 maquette/demo/build.py` passe C0 à C17.
+- `python3 maquette/demo/build.py` passe C0 à C18.
 - `bash maquette/run-all.sh` est vert.
 - La revue indépendante (partie 3) est faite, et chaque point qu'elle relève est corrigé.
 - L'agent principal republie la page au même lien.
@@ -1018,7 +1020,7 @@ Dix-neuf modules, chacun un lot autonome. Un module ne commence qu'une fois le p
 
 Contenu :
 - `generer_schema.py` ;
-- `verifier.py`, avec C0 à C17 ;
+- `verifier.py`, avec C0 à C18 ;
 - `run-all.sh`, réécrit (1.17) ;
 - `build.py`, avec l'ordre de 1.2 et l'option `--publique` (elle retire les menus « Proposé · cahier des charges », l'encadré « Écran proposé » et l'administration de l'éditeur, `demonstration.md`) ;
 - `__piliqi` en mode test ;

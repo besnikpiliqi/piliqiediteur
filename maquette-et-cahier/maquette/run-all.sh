@@ -1,6 +1,6 @@
 #!/bin/bash
 # Tous les tests de la maquette (plan, 1.17), sur la machine :
-# 1. la reconstruction de la page de travail et de la page publique (build.py appelle outils/verifier.py : C0 à C17) ;
+# 1. la reconstruction de la page de travail et de la page publique (build.py appelle outils/verifier.py : C0 à C18) ;
 # 2. les tests de la base (node --test tests/base/), qui doivent passer ;
 # 3. les tests en navigateur, quatre à la fois (xargs -P 4), chacun avec toute sa sortie dans out/<test>.log et son code
 #    de sortie dans out/<test>.code ; chaque test sort avec 1 au moindre échec.
@@ -61,7 +61,7 @@ lancer_le_test() {
 }
 export -f commande_du_test lancer_le_test
 
-etape "reconstruction (C0 à C17)" reconstruction python3 -B demo/build.py
+etape "reconstruction (C0 à C18)" reconstruction python3 -B demo/build.py
 CONSTRUITE=$([ "$CODE_DE_L_ETAPE" -eq 0 ] && echo oui || echo non)
 etape "reconstruction publique" reconstruction-publique python3 -B demo/build.py --publique
 PUBLIQUE_CONSTRUITE=$([ "$CODE_DE_L_ETAPE" -eq 0 ] && echo oui || echo non)

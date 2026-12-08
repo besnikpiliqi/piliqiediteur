@@ -1,0 +1,88 @@
+brut moteur : avant_la_nomination de obsA1 : {"role":"observateur","nomme_par":"f4bd45b1-179f-4624-b014-d839bad496bd","autorisations":["avoir_fournisseur.view","client.view","devis.view","facture.view","facture_achat.view","fournisseur.view","produit.view","service.view"]}
+OK    P@societe : chaque uuid lu désigne une ligne qu'il voit — []
+OK    P@A1 : chaque uuid lu désigne une ligne qu'il voit — []
+OK    P@A2 : chaque uuid lu désigne une ligne qu'il voit — []
+OK    PV@societe : chaque uuid lu désigne une ligne qu'il voit — []
+OK    PV@B1 : chaque uuid lu désigne une ligne qu'il voit — []
+OK    AT@societe : chaque uuid lu désigne une ligne qu'il voit — []
+OK    AT@A1 : chaque uuid lu désigne une ligne qu'il voit — []
+OK    AT@A2 : chaque uuid lu désigne une ligne qu'il voit — []
+OK    AS@societe : chaque uuid lu désigne une ligne qu'il voit — []
+OK    AS@A1 : chaque uuid lu désigne une ligne qu'il voit — []
+OK    R@A1 : chaque uuid lu désigne une ligne qu'il voit — []
+OK    V@A1 : chaque uuid lu désigne une ligne qu'il voit — []
+OK    O@A1 : chaque uuid lu désigne une ligne qu'il voit — []
+OK    V2@A2 : chaque uuid lu désigne une ligne qu'il voit — []
+OK    VB@B1 : chaque uuid lu désigne une ligne qu'il voit — []
+OK    EC@societe : chaque uuid lu désigne une ligne qu'il voit — []
+OK    CP@cabinet : chaque uuid lu désigne une ligne qu'il voit — []
+OK    CP@C1 : chaque uuid lu désigne une ligne qu'il voit — []
+OK    MC@cabinet : chaque uuid lu désigne une ligne qu'il voit — []
+OK    MC@C1 : chaque uuid lu désigne une ligne qu'il voit — []
+OK    MC@C2 : chaque uuid lu désigne une ligne qu'il voit — []
+uuid examinés : 896
+avant_la_nomination.nomme_par lu par P@societe : ["uuid de AS"]
+avant_la_nomination.nomme_par lu par P@A1 : ["uuid de AS"]
+avant_la_nomination.nomme_par lu par P@A2 : []
+avant_la_nomination.nomme_par lu par PV@societe : []
+avant_la_nomination.nomme_par lu par PV@B1 : []
+avant_la_nomination.nomme_par lu par AT@societe : ["null"]
+avant_la_nomination.nomme_par lu par AT@A1 : ["null"]
+avant_la_nomination.nomme_par lu par AT@A2 : []
+avant_la_nomination.nomme_par lu par AS@societe : ["uuid de AS"]
+avant_la_nomination.nomme_par lu par AS@A1 : ["uuid de AS"]
+avant_la_nomination.nomme_par lu par R@A1 : ["null"]
+avant_la_nomination.nomme_par lu par V@A1 : []
+avant_la_nomination.nomme_par lu par O@A1 : ["null"]
+avant_la_nomination.nomme_par lu par V2@A2 : []
+avant_la_nomination.nomme_par lu par VB@B1 : []
+avant_la_nomination.nomme_par lu par EC@societe : []
+avant_la_nomination.nomme_par lu par CP@cabinet : []
+avant_la_nomination.nomme_par lu par CP@C1 : []
+avant_la_nomination.nomme_par lu par MC@cabinet : []
+avant_la_nomination.nomme_par lu par MC@C1 : []
+avant_la_nomination.nomme_par lu par MC@C2 : []
+OK    N3 : nomme_par (AS) sort en uuid à qui voit AS (P@societe, AS@societe, AS@A1), null aux autres qui lisent l'affectation — {"P@societe":["uuid de AS"],"P@A1":["uuid de AS"],"P@A2":[],"PV@societe":[],"PV@B1":[],"AT@societe":["null"],"AT@A1":["null"],"AT@A2":[],"AS@societe":["uuid de AS"],"AS@A1":["uuid de AS"],"R@A1":["null"],"V@A1":[],"O@A1":["null"],"V2@A2":[],"VB@B1":[],"EC@societe":[],"CP@cabinet":[],"CP@C1":[],"MC@cabinet":[],"MC@C1":[],"MC@C2":[]}
+principal · P@societe : {"lire":["A1:true","A2:false"],"lp01":["A1:true","A2:false"]}
+principal · P@A1 : {"lire":["A1:true"],"lp01":"Introuvable"}
+principal · P@A2 : {"lire":["A2:false"],"lp01":"Introuvable"}
+principal · PV@societe : {"lire":["B1:true"],"lp01":["B1:true"]}
+principal · PV@B1 : {"lire":["B1:true"],"lp01":"Introuvable"}
+principal · AT@societe : {"lire":["A1:true","A2:false"],"lp01":["A1:true","A2:false"]}
+principal · AT@A1 : {"lire":["A1:true"],"lp01":"Introuvable"}
+principal · AT@A2 : {"lire":["A2:false"],"lp01":"Introuvable"}
+principal · AS@societe : {"lire":["A1:null"],"lp01":["A1:null"]}
+principal · AS@A1 : {"lire":["A1:null"],"lp01":"Introuvable"}
+principal · R@A1 : {"lire":["A1:null"],"lp01":"Introuvable"}
+principal · V@A1 : {"lire":["A1:null"],"lp01":"Introuvable"}
+principal · O@A1 : {"lire":["A1:null"],"lp01":"Introuvable"}
+principal · V2@A2 : {"lire":[],"lp01":"Introuvable"}
+principal · VB@B1 : {"lire":["B1:null"],"lp01":"Introuvable"}
+principal · EC@societe : {"lire":[],"lp01":"RefusAutorisation"}
+principal · CP@cabinet : {"lire":["C1:true","C2:false"],"lp01":"Introuvable"}
+principal · CP@C1 : {"lire":["C1:true"],"lp01":"Introuvable"}
+principal · MC@cabinet : {"lire":["C1:null"],"lp01":"Introuvable"}
+principal · MC@C1 : {"lire":["C1:null"],"lp01":"Introuvable"}
+principal · MC@C2 : {"lire":[],"lp01":"Introuvable"}
+OK    N1 P@societe : voit toute la société, lit un booléen — {"lire":["A1:true","A2:false"],"lp01":["A1:true","A2:false"]}
+OK    N1 P@A1 : voit toute la société, lit un booléen — {"lire":["A1:true"],"lp01":"Introuvable"}
+OK    N1 P@A2 : voit toute la société, lit un booléen — {"lire":["A2:false"],"lp01":"Introuvable"}
+OK    N1 PV@societe : voit toute la société, lit un booléen — {"lire":["B1:true"],"lp01":["B1:true"]}
+OK    N1 PV@B1 : voit toute la société, lit un booléen — {"lire":["B1:true"],"lp01":"Introuvable"}
+OK    N1 AT@societe : voit toute la société, lit un booléen — {"lire":["A1:true","A2:false"],"lp01":["A1:true","A2:false"]}
+OK    N1 AT@A1 : voit toute la société, lit un booléen — {"lire":["A1:true"],"lp01":"Introuvable"}
+OK    N1 AT@A2 : voit toute la société, lit un booléen — {"lire":["A2:false"],"lp01":"Introuvable"}
+OK    N1 AS@societe : ne voit pas toute la société, lit null partout — {"lire":["A1:null"],"lp01":["A1:null"]}
+OK    N1 AS@A1 : ne voit pas toute la société, lit null partout — {"lire":["A1:null"],"lp01":"Introuvable"}
+OK    N1 R@A1 : ne voit pas toute la société, lit null partout — {"lire":["A1:null"],"lp01":"Introuvable"}
+OK    N1 V@A1 : ne voit pas toute la société, lit null partout — {"lire":["A1:null"],"lp01":"Introuvable"}
+OK    N1 O@A1 : ne voit pas toute la société, lit null partout — {"lire":["A1:null"],"lp01":"Introuvable"}
+OK    N1 V2@A2 : ne voit pas toute la société, lit null partout — {"lire":[],"lp01":"Introuvable"}
+OK    N1 VB@B1 : ne voit pas toute la société, lit null partout — {"lire":["B1:null"],"lp01":"Introuvable"}
+OK    N1 EC@societe : ne voit pas toute la société, lit null partout — {"lire":[],"lp01":"RefusAutorisation"}
+OK    N1 CP@cabinet : voit toute la société, lit un booléen — {"lire":["C1:true","C2:false"],"lp01":"Introuvable"}
+OK    N1 CP@C1 : voit toute la société, lit un booléen — {"lire":["C1:true"],"lp01":"Introuvable"}
+OK    N1 MC@cabinet : ne voit pas toute la société, lit null partout — {"lire":["C1:null"],"lp01":"Introuvable"}
+OK    N1 MC@C1 : ne voit pas toute la société, lit null partout — {"lire":["C1:null"],"lp01":"Introuvable"}
+OK    N1 MC@C2 : ne voit pas toute la société, lit null partout — {"lire":[],"lp01":"Introuvable"}
+--- 0 écart(s)

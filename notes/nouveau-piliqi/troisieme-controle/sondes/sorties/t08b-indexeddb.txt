@@ -1,0 +1,1 @@
+{"bases":["piliqi-demonstration"],"lu":{"magasins":["journal","lignes","meta"],"meta":["secret","version_schema","empreinte_donnees","jour_ancre","ancre_horloge","n","compteurs","generation"],"secret":"string"}}

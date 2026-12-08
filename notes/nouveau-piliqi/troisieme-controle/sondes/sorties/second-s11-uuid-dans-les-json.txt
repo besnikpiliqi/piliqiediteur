@@ -1,0 +1,4 @@
+AT nomme vendA1 responsable : true
+R@A1 lit l'affectation nommée : avant_la_nomination : {"role":"vendeur","nomme_par":null,"autorisations":["client.view","produit.view"]}
+OK    R@A1 ne lit aucun uuid d'un compte qu'il ne voit pas — {"nomme_par":null,"visible":null}
+--- 0 écart(s)

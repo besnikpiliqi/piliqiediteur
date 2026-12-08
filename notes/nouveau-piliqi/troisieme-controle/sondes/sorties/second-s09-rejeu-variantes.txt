@@ -1,0 +1,29 @@
+1 auteur retiré · neuve : {"cle_message":"page.introuvable","parametres":{},"regle":null}
+1 auteur retiré · rejeu : {"cle_message":"page.introuvable","parametres":{},"regle":null}
+OK    1 auteur retiré : le rejeu rend exactement la réponse de la demande neuve, rien d'écrit
+OK    1 auteur retiré : l'identifiant ne sort pas
+2 · respA1 devient administrateur de A1 : true
+2 responsable devenu administrateur · neuve : {"cle_message":"refus.autorisation","parametres":{"autorisation":"Gérer les vendeurs et les observateurs de l’établissement"},"regle":null}
+2 responsable devenu administrateur · rejeu : {"cle_message":"refus.autorisation","parametres":{"autorisation":"Gérer les vendeurs et les observateurs de l’établissement"},"regle":null}
+OK    2 responsable devenu administrateur : le rejeu rend exactement la réponse de la demande neuve, rien d'écrit
+OK    2 responsable devenu administrateur : l'identifiant ne sort pas
+3 administrateur privé de sa case · neuve : {"cle_message":"refus.autorisation","parametres":{"autorisation":"Responsables : nommer et retirer les responsables de ses établissements, créer leur compte et leur redonner l’accès (un responsable a tous les droits de son établissement)"},"regle":null}
+3 administrateur privé de sa case · rejeu : {"cle_message":"refus.autorisation","parametres":{"autorisation":"Responsables : nommer et retirer les responsables de ses établissements, créer leur compte et leur redonner l’accès (un responsable a tous les droits de son établissement)"},"regle":null}
+OK    3 administrateur privé de sa case : le rejeu rend exactement la réponse de la demande neuve, rien d'écrit
+OK    3 administrateur privé de sa case : l'identifiant ne sort pas
+4a le vendeur rejoue le jeton du propriétaire · neuve : {"cle_message":"refus.autorisation","parametres":{"autorisation":"Gérer les vendeurs et les observateurs de l’établissement"},"regle":null}
+4a le vendeur rejoue le jeton du propriétaire · rejeu : {"cle_message":"refus.autorisation","parametres":{"autorisation":"Gérer les vendeurs et les observateurs de l’établissement"},"regle":null}
+OK    4a le vendeur rejoue le jeton du propriétaire : le rejeu rend exactement la réponse de la demande neuve, rien d'écrit
+OK    4a le vendeur rejoue le jeton du propriétaire : l'identifiant ne sort pas
+4b le responsable rejoue le jeton du propriétaire : {"cle_message":"refus.jeton.autre_demande","parametres":{},"regle":null}
+OK    4b : refus.jeton.autre_demande, sans l'identifiant
+5a propriétaire, panneau de A2 · neuve : {"cle_message":"page.introuvable","parametres":{},"regle":null}
+5a propriétaire, panneau de A2 · rejeu : {"cle_message":"page.introuvable","parametres":{},"regle":null}
+OK    5a propriétaire, panneau de A2 : le rejeu rend exactement la réponse de la demande neuve, rien d'écrit
+OK    5a propriétaire, panneau de A2 : l'identifiant ne sort pas
+5b propriétaire, panneau de A1 · neuve : {"ok":true}
+5b propriétaire, panneau de A1 · rejeu : {"ok":true,"rejoue":true}
+OK    5b propriétaire, panneau de A1 : demande neuve permise, le rejeu rend le résultat enregistré
+6 · l'administrateur créé devient vendeur de A2 : true
+6 · rejeu par le propriétaire : {"ok":true,"rejoue":true,"resultat":{"type":"utilisateur","uuid":"355e0882-520e-4934-a12c-4a4a0f728e7a","identifiant":"74924624","nom":"Ad six"}}
+--- 0 écart(s)

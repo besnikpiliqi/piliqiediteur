@@ -1,0 +1,9 @@
+a · réponse : {"ok":false,"refus":{"cle_message":"refus.base.quota","parametres":{},"regle":null}}
+a · comptes lus par Session.courante() pendant l'écriture (par uuid) : ["pA","vendA2"]
+OK    a · refus, session d'avant remise, base inchangée
+ÉCART a · pendant l'écriture, la session de l'onglet reste celle d'avant (aucune lecture sous une session non validée) — ["e64b56a5-ca52-4d61-acaa-ea6d31aaa7d3","8002d5d0-139b-4a4f-aee4-14c44c1aa768"]
+b · déconnexion, IndexedDB plein : {"ok":true}
+OK    b · la session d'avant revient si la déconnexion écrit et échoue (ou la déconnexion n'écrit rien et réussit)
+c · réponse, session laissée dans l'onglet : ["refus.base.quota","vendA2","Session.courante = vendA2"]
+ÉCART c · refus : aucune session d'un geste annulé ne reste ouverte — {"qui":"vendA2","photoInchangee":true}
+--- 2 écart(s)

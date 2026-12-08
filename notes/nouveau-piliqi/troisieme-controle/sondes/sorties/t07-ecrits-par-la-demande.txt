@@ -1,0 +1,10 @@
+P coche « nommer » à adminDeuxA : "ok"
+créations : ["91010972","79375529"]
+OK    AT retrouve son compte et son identifiant
+OK    adminDeuxA retrouve son compte et son identifiant
+OK    adminDeuxA rejoue le jeton d'AT : refus.jeton.autre_demande, sans rien de la demande d'AT — {"ok":false,"refus":{"cle_message":"refus.jeton.autre_demande","parametres":{},"regle":null}}
+OK    rien d'écrit par les rejeux
+OK    PV (société B) avec le jeton d'AT : A1 introuvable, rien de la demande d'AT — {"ok":false,"refus":{"cle_message":"page.introuvable","parametres":{},"regle":null}}
+journal_audit brut (portee, etablissement) : [{"action":"administrateur_modifie","anciennes":{"portee":["943f3f66-ac46-452f-88eb-91ca4a5e0915"]},"nouvelles":{"portee":["234a4f6b-4fd2-4595-a94b-edb8aa2a10c6","943f3f66-ac46-452f-88eb-91ca4a5e0915"]}}]
+journal_audit lu par P (Lire) : [{"anciennes":{"portee":["943f3f66-ac46-452f-88eb-91ca4a5e0915"]},"nouvelles":{"portee":["234a4f6b-4fd2-4595-a94b-edb8aa2a10c6","943f3f66-ac46-452f-88eb-91ca4a5e0915"]}}]
+--- 0 écart(s)

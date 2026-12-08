@@ -1,0 +1,21 @@
+LP-16 vu de V@A1, établissement A1 : {"ok":true,"valeur":[{"destinataire":"proprietaire"}]}
+LP-16 vu de V@A1, établissement A2 : {"ok":false,"erreur":"Introuvable","message":"introuvable","cle":null}
+LP-16 vu de V@A1, établissement B1 : {"ok":false,"erreur":"Introuvable","message":"introuvable","cle":null}
+LP-16 vu de V@A1, établissement absent : {"ok":false,"erreur":"Introuvable","message":"introuvable","cle":null}
+LP-16 vu de V@A1, établissement nombre : {"ok":false,"erreur":"Introuvable","message":"introuvable","cle":null}
+LP-16 vu de V@A1, établissement vide : {"ok":false,"erreur":"Introuvable","message":"introuvable","cle":null}
+OK    LP-16 : A2 (hors portée), B1 (autre société), absent, nombre et vide répondent pareil — ["{\"ok\":false,\"erreur\":\"Introuvable\",\"message\":\"introuvable\",\"cle\":null}","{\"ok\":false,\"erreur\":\"Introuvable\",\"message\":\"introuvable\",\"cle\":null}","{\"ok\":false,\"erreur\":\"Introuvable\",\"message\":\"introuvable\",\"cle\":null}","{\"ok\":false,\"erreur\":\"Introuvable\",\"message\":\"introuvable\",\"cle\":null}","{\"ok\":false,\"erreur\":\"Introuvable\",\"message\":\"introuvable\",\"cle\":null}"]
+LP-16 : sans établissement, vu de V@A1 : {"ok":false,"erreur":"Introuvable","message":"introuvable","cle":null}
+OK    LP-16 : le vendeur reçoit l'uuid du propriétaire, qu'il ne lit pas par Lire — {"ok":true,"valeur":[{"destinataire":"proprietaire"}]}
+OK    P coche « gérer les établissements » à AS — {"ok":true,"resultat":{"type":"affectation","uuid":"c3242a77-0378-476f-924c-bfa06e42b63d"},"rejoue":false,"confirmation":{"cle_message":"confirmation.autorisations.cocher","parametres":{}}}
+AS : code pris « A2 » : {"ok":false,"refus":{"cle_message":"refus.autorisation","parametres":{"autorisation":"Accès à tous les établissements de la société"},"regle":null}}
+AS : code libre « ZZ9 » : {"ok":false,"refus":{"cle_message":"refus.autorisation","parametres":{"autorisation":"Accès à tous les établissements de la société"},"regle":null}}
+AS : code invalide « ! » : {"ok":false,"refus":{"cle_message":"refus.autorisation","parametres":{"autorisation":"Accès à tous les établissements de la société"},"regle":null}}
+OK    AS : même refus, que le code soit pris, libre ou invalide
+OK    AS : rien n'est écrit
+AS : texte du refus : "Votre compte n’a pas l’autorisation « Accès à tous les établissements de la société »."
+AS : renommer A1 du nom de A2 (« Boutique A2 » ?) : {"ok":true,"resultat":{"type":"etablissement","uuid":"943f3f66-ac46-452f-88eb-91ca4a5e0915","champs_changes":["nom"]},"rejoue":false,"confirmation":{"cle_message":"confirmation.etablissement.modifier","parametres":{}}}
+noms des établissements de A (moteur) : ["Boutique A2","Établissement A2"]
+unicités de etablissements qui portent sur nom : []
+AT : code pris « A2 » : {"ok":false,"refus":{"cle_message":"refus.etablissements.etablissements_societe_id_code_unique","parametres":{},"regle":"etablissements_societe_id_code_unique"}}
+--- 0 écart(s)

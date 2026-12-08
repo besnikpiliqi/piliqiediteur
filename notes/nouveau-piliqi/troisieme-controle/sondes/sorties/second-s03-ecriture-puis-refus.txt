@@ -1,0 +1,11 @@
+gestes.js:51
+      throw new ErreurTechnique(`GESTES : le catalogue est scellé, ${String(nom)} ne s'y déclare plus après le chargement de la page`, { motif: 'gestes_scelles' });
+            ^
+
+ErreurTechnique: GESTES : le catalogue est scellé, essai.confirmation_avec_id ne s'y déclare plus après le chargement de la page
+    at Object.declarer (gestes.js:51:13)
+    at /tmp/claude-0/s/776445562285/scratchpad/troisieme-controle/sondes/second/s03-ecriture-puis-refus.js:12:19 {
+  detail: { motif: 'gestes_scelles' }
+}
+
+Node.js v22.23.5

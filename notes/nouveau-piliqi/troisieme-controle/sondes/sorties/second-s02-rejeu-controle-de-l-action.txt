@@ -1,0 +1,8 @@
+cases du responsable respA1 qui sont « du propriétaire » : ["documents.telecharger"]
+R crée un vendeur avec « documents.telecharger » : {"ok":true}
+P décoche « documents.telecharger » à respA1 : {"ok":true}
+demande neuve : {"ok":false,"refus":{"cle_message":"refus.autorisations.au_dela_des_siennes","parametres":{},"regle":null}}
+rejeu : {"ok":false,"refus":{"cle_message":"refus.autorisations.au_dela_des_siennes","parametres":{},"regle":null}}
+OK    rien n'est écrit
+OK    le rejeu rend exactement la réponse de la demande neuve (« n'a plus le droit »)
+--- 0 écart(s)

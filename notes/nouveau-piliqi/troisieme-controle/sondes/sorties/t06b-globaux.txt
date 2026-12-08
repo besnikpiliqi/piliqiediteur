@@ -1,0 +1,8 @@
+--- piliqi-demo.html
+noms de premier niveau de la base (25) atteignables comme nom global : ["Autorisations","Demonstration","ErreurTechnique","GESTES","Horloge","Introuvable","LP","Lire","Messages","RefusAutorisation","RefusBase","RefusMetier","Session","serveur"]
+... comme propriété de la fenêtre : []
+propriétés non natives ajoutées à la fenêtre : 705, dont hors des noms de premier niveau des app-*.js : ["__appelsServeur"]
+--- piliqi-demo-publique.html
+noms de premier niveau de la base (25) atteignables comme nom global : ["Autorisations","Demonstration","ErreurTechnique","GESTES","Horloge","Introuvable","LP","Lire","Messages","RefusAutorisation","RefusBase","RefusMetier","Session","serveur"]
+... comme propriété de la fenêtre : []
+propriétés non natives ajoutées à la fenêtre : 705, dont hors des noms de premier niveau des app-*.js : ["__appelsServeur"]

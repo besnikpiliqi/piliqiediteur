@@ -1,0 +1,8 @@
+essai.confirmation_avec_id : réponse : {"ok":false,"refus":{"cle_message":"refus.base.structure","parametres":{},"regle":null}}
+OK    essai.confirmation_avec_id : refus et base inchangée
+essai.confirmation_qui_leve : réponse : {"ok":false,"refus":{"cle_message":"refus.base.structure","parametres":{},"regle":null}}
+OK    essai.confirmation_qui_leve : refus et base inchangée
+connexion, stockage qui refuse d'écrire : réponse : {"ok":false,"refus":{"cle_message":"refus.base.structure","parametres":{},"regle":null}}
+OK    connexion : refus, base inchangée, aucune session
+OK    après un refus de la plume, le geste suivant passe — [false,true]
+--- 0 écart(s)

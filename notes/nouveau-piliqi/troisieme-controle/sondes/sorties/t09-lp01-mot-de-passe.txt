@@ -1,0 +1,3 @@
+AT@societe · LP-01 · membres : [{"nom":"Rémi Responsable","role":"responsable","mdp":false},{"nom":"Vera Vendeuse","role":"vendeur","mdp":true},{"nom":"Omar Observateur","role":"observateur","mdp":false},{"nom":"Valentin Vend","role":"vendeur","mdp":false}]
+ÉCART un administrateur ne lit pas l'état du mot de passe des membres — 4
+--- 1 écart(s)

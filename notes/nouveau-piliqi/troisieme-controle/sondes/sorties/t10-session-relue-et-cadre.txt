@@ -1,0 +1,10 @@
+respA1 avant → après être devenu vendeur (identifiants, users, autorisations lus) : [{"identifiants":3,"users":3,"aut":50},{"identifiants":1,"users":1,"aut":18}]
+OK    Lire et Autorisations suivent le nouveau rôle sans reconnexion
+respA1 suspendu : Lire users, Autorisations.dans, espace, LP-16 : [{"users":0,"aut":0,"session":"public"},"Introuvable"]
+OK    suspendu : plus rien ne se lit
+AS@A1 après le retrait de A1 de sa sélection : {"etablissements":[],"espace":"public"}
+OK    AS@A1 : la session ne tient plus, rien de A1 ne se lit
+cadre : première réponse, ligne encore visible ?, rejeu : [true,false,{"ok":false,"refus":{"cle_message":"page.introuvable","parametres":{},"regle":null}}]
+OK    cadre : le serveur refuse de rendre par un rejeu une ligne que l'auteur ne voit plus — {"ok":false,"refus":{"cle_message":"page.introuvable","parametres":{},"regle":null}}
+OK    cadre : un rejeu qui rend une autre ligne, invisible (vendA2), est introuvable — {"ok":false,"refus":{"cle_message":"page.introuvable","parametres":{},"regle":null}}
+--- 0 écart(s)

@@ -1,0 +1,37 @@
+T1 rejeu : la ligne de la trace lue sans portée : TUÉE (1 échec(s))
+    - le rejeu ne reçoit jamais la ligne d'une trace que l'auteur ne lit plus, même quand il rend une autre ligne, lisible
+T2 publier : la ligne rendue au rejeu n'est plus relue : TUÉE (1 échec(s))
+    - le serveur relit la ligne que le rejeu rend : une autre ligne que l'auteur ne lit pas est introuvable
+T3 la session d'avant n'est jamais remise : TUÉE (2 échec(s))
+    - une validation qui échoue après l'écriture de la session remet la session d'avant
+    - sur IndexedDB plein, la connexion est refusée (refus.base.quota), rien n'est écrit et la session d'avant revient
+T4 Lire : la colonne vue de la société sort à tous : TUÉE (28 échec(s))
+    - lectures : AS@societe
+    - lectures : AS@A1
+    - lectures : R@A1
+    - lectures : V@A1
+    - lectures : O@A1
+    - lectures : V2@A2
+    - lectures : VB@B1
+    - lectures : MC@cabinet
+    - lectures : MC@C1
+    - LP-01 et Lire : est_etablissement_principal ne sort qu'au propriétaire et à l'administrateur de tous les établissements
+T5 LP-01 : principal à tous : TUÉE (1 échec(s))
+    - LP-01 et Lire : est_etablissement_principal ne sort qu'au propriétaire et à l'administrateur de tous les établissements
+T6 json : référence simple non projetée : TUÉE (2 échec(s))
+    - une référence d'une valeur json se lit comme une colonne : avant_la_nomination.nomme_par, l'uuid pour qui voit le compte, vide sinon
+    - une liste d'uuid d'une valeur json ne garde que les lignes visibles, sans dire combien manquent ; « tous » reste
+T7 json : liste non filtrée : TUÉE (1 échec(s))
+    - une liste d'uuid d'une valeur json ne garde que les lignes visibles, sans dire combien manquent ; « tous » reste
+T8 ecritsParLaDemande sans la portée du jeton : TUÉE (1 échec(s))
+    - ecritsParLaDemande ne rend que les lignes que cette demande a écrites, dans la portée de son jeton : ni celles d'une autre demande au même jeton, ni celles de la même demande faite dans une autre société
+T9 LP-16 rend l'uuid du propriétaire : TUÉE (2 échec(s))
+    - LP-16 : le propriétaire actif, nommé par le mot proprietaire, jamais par son uuid, pour chaque événement de la liste
+    - LP-16 : un cabinet prévient son propriétaire
+T10 la plume ne jette pas la transaction quand elle échoue : TUÉE (1 échec(s))
+    - la session s'écrit avant la validation : un stockage qui refuse d'écrire annule toute la connexion, et le refus dit vrai
+T11 identifiant du rejeu : l'administrateur prend la première ligne de la demande : SURVIT (0 échec(s))
+T12 identifiant du rejeu : l'administrateur lit sans la demande (toute la société) : SURVIT (0 échec(s))
+T13 cible de compte.creer : le contrôle au_dela_des_siennes retiré : TUÉE (2 échec(s))
+    - scénario : création : une case au-delà de celles du responsable
+    - rejeu de compte.creer, responsable privé d'une case qu'il a donnée : la réponse exacte d'une demande neuve, sans rien écrire ni rien rendre de la demande

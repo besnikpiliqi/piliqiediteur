@@ -1,0 +1,80 @@
+[
+ {
+  "nom": "T1 rejeu : la ligne de la trace lue sans portée",
+  "fichier": "demo/base/serveur.js",
+  "avant": "outils.lire.un(table, trace.resultat_id)",
+  "apres": "tx.un(table, trace.resultat_id)"
+ },
+ {
+  "nom": "T2 publier : la ligne rendue au rejeu n'est plus relue",
+  "fichier": "demo/base/serveur.js",
+  "avant": "if (lecteurDuRejeu !== null && lecteurDuRejeu.un(type, id) === null) {",
+  "apres": "if (false) {"
+ },
+ {
+  "nom": "T3 la session d'avant n'est jamais remise",
+  "fichier": "demo/base/serveur.js",
+  "avant": "restaurer();",
+  "apres": "void 0;"
+ },
+ {
+  "nom": "T4 Lire : la colonne vue de la société sort à tous",
+  "fichier": "demo/base/lire.js",
+  "avant": "projetee[element.cle] = voitTouteLaSociete(memo) ? valeur : null;",
+  "apres": "projetee[element.cle] = valeur;"
+ },
+ {
+  "nom": "T5 LP-01 : principal à tous",
+  "fichier": "demo/base/lectures-permises.js",
+  "avant": "est_etablissement_principal: voitTouteLaSociete ? etablissement.est_etablissement_principal : null,",
+  "apres": "est_etablissement_principal: etablissement.est_etablissement_principal,"
+ },
+ {
+  "nom": "T6 json : référence simple non projetée",
+  "fichier": "demo/base/lire.js",
+  "avant": "return typeof valeur === 'string' && visibles.has(valeur) ? valeur : null;",
+  "apres": "return valeur;"
+ },
+ {
+  "nom": "T7 json : liste non filtrée",
+  "fichier": "demo/base/lire.js",
+  "avant": "return Object.freeze(valeur.filter((element) => typeof element === 'string' && visibles.has(element)));",
+  "apres": "return valeur;"
+ },
+ {
+  "nom": "T8 ecritsParLaDemande sans la portée du jeton",
+  "fichier": "demo/base/serveur.js",
+  "avant": "return Object.freeze(tx.lire(table, (ligne) => ligne[portee.colonne] === portee.valeur",
+  "apres": "return Object.freeze(tx.lire(table, (ligne) => true"
+ },
+ {
+  "nom": "T9 LP-16 rend l'uuid du propriétaire",
+  "fichier": "demo/base/lectures-permises.js",
+  "avant": "return Object.freeze({ destinataire: 'proprietaire' });",
+  "apres": "return Object.freeze({ destinataire: lecteur.un('users', destinataire.user_id).uuid });"
+ },
+ {
+  "nom": "T10 la plume ne jette pas la transaction quand elle échoue",
+  "fichier": "demo/base/serveur.js",
+  "avant": "preparee.jeter();",
+  "apres": "void 0;"
+ },
+ {
+  "nom": "T11 identifiant du rejeu : l'administrateur prend la première ligne de la demande",
+  "fichier": "demo/base/gestes/m01.js",
+  "avant": "outils.ecritsParLaDemande('identifiants').find((identifiant) => identifiant.user_id === compte.id)",
+  "apres": "outils.ecritsParLaDemande('identifiants')[0]"
+ },
+ {
+  "nom": "T12 identifiant du rejeu : l'administrateur lit sans la demande (toute la société)",
+  "fichier": "demo/base/gestes/m01.js",
+  "avant": "outils.ecritsParLaDemande('identifiants').find((identifiant) => identifiant.user_id === compte.id)",
+  "apres": "outils.ecritsParLaDemande('identifiants').concat([]).find((identifiant) => identifiant.user_id === compte.id) || { identifiant: 'x' }"
+ },
+ {
+  "nom": "T13 cible de compte.creer : le contrôle au_dela_des_siennes retiré",
+  "fichier": "demo/base/gestes/m01.js",
+  "avant": "if (C.roleDans(tx, auteur, etablissement.id) === 'responsable') {",
+  "apres": "if (false) {"
+ }
+]

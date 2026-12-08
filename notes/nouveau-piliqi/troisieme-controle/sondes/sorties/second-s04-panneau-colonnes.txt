@@ -1,0 +1,16 @@
+V2@A2 · etablissements : {"code":"A2","est_etablissement_principal":null,"nb":1}
+VB@B1 · etablissements : {"code":"B1","est_etablissement_principal":null,"nb":1}
+V@A1 · etablissements : {"code":"A1","est_etablissement_principal":null,"nb":1}
+R@A1 · etablissements : {"code":"A1","est_etablissement_principal":null,"nb":1}
+P@A2 · etablissements : {"code":"A2","est_etablissement_principal":false,"nb":1}
+OK    V2@A2 et VB@B1 lisent la même valeur de est_etablissement_principal (rien ne dit qu'un autre établissement existe) — {"A2":null,"B1":null}
+V2@A2 · societes (colonnes non nulles) : {"uuid":"acb70214-3f7e-4abc-b9e8-204f8b15e5cb","siren":"100000001","type_activite":"entreprise","raison_sociale":"Société 100000001","capital_variable":false,"mois_fin_exercice":12,"types_de_charge_habituels":["loyer","electricite"],"membre_assujetti_unique":false,"statut":"active"}
+V2@A2 · users : [{"uuid":"8002d5d0-139b-4a4f-aee4-14c44c1aa768","societe":"acb70214-3f7e-4abc-b9e8-204f8b15e5cb","role_societe":"membre","statut":"actif","statut_change_par":null,"statut_decide_par_le_proprietaire":false,"name":"Valentin Vend","email":null,"email_verified_at":null,"mot_de_passe_est_l_identifiant":false,"code_du_courrier_saisi_le":null,"cree_par":null,"premiere_connexion_le":null,"derniere_connexion_le":null,"cartes_montrees_jusqu_au":null,"acces_redonne_le":null,"acces_redonne_par":null,"acces_redonne_mode":null,"signaler_le_prochain_mot_de_passe":false,"nouvelle_adresse":null,"nouvelle_adresse_expire_le":null,"numero_des_sessions":0,"created_at":null,"updated_at":null}]
+V2@A2 · identifiants : [{"identifiant":"10000008","societe":"acb70214-3f7e-4abc-b9e8-204f8b15e5cb","user":"8002d5d0-139b-4a4f-aee4-14c44c1aa768","etablissement":"234a4f6b-4fd2-4595-a94b-edb8aa2a10c6","created_at":"2027-12-03T08:12:00.000Z"}]
+V2@A2 · affectations : [{"uuid":"72a5ff10-43d5-491a-8ccf-e0b6d11d524e","societe":"acb70214-3f7e-4abc-b9e8-204f8b15e5cb","user":"8002d5d0-139b-4a4f-aee4-14c44c1aa768","etablissement":"234a4f6b-4fd2-4595-a94b-edb8aa2a10c6","role":"vendeur","nomme_par":null,"avant_la_nomination":null,"created_at":"2027-12-03T08:12:00.000Z","updated_at":null}]
+V2@A2 · autorisations_affectations : [{"affectation":"72a5ff10-43d5-491a-8ccf-e0b6d11d524e","autorisation":"client.view"}]
+V2@A2 · periodes_activite : []
+V2@A2 · sirets_etablissements : []
+V2@A2 · regimes_tva_societe : [{"societe":"acb70214-3f7e-4abc-b9e8-204f8b15e5cb","regime":"reel_normal","rythme_ca3":"mensuel","option_debits":false,"date_effet":"2027-01-01","motif":null,"saisi_par":null,"saisi_par_nom":"Paule Ardent","created_at":"2027-12-03T08:12:00.000Z"}]
+V2@A2 · notifications : []
+--- 0 écart(s)

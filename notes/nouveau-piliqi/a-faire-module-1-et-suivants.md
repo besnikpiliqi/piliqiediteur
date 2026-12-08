@@ -38,3 +38,8 @@
 - Répertoire Sirene simulé : y ajouter Cave Ferrand …00038 et Cayenne …00053.
 - Chiffre d'une carte d'établissement : il compte les membres de l'équipe (sans le propriétaire ni les administrateurs) ; son libellé le dit (« N membres de l'équipe »).
 - « Votre vente » en lecture sur la fiche, avec le lien vers l'équipe : accepté.
+
+## Après le troisième contrôle du module 1 (08/12/2026)
+
+- Au rebranchement du sélecteur « Qui regarde », il lit `Demonstration.comptes()`, avec un test qu'il n'affiche jamais un identifiant ni l'état d'un mot de passe (N4 ne se vérifie qu'alors).
+- `cahier/5`, fin du module 1, implications pour PILIQI : le rejeu suit un chemin où le serveur vérifie que rien n'a été écrit ; la réponse d'un rejeu se limite aux champs que le geste déclare, chaque référence relue dans la portée ; chaque contrôle de l'auteur passe avant l'action ; l'état du mot de passe d'un membre ne sort qu'au propriétaire et au responsable pour un vendeur ou un observateur de son établissement.

@@ -1,0 +1,17 @@
+respA1 avant → après être devenu vendeur (identifiants, users, autorisations lus) : [{"identifiants":3,"users":3,"aut":50},{"identifiants":1,"users":1,"aut":18}]
+OK    Lire et Autorisations suivent le nouveau rôle sans reconnexion
+respA1 suspendu : Lire users, Autorisations.dans, espace, LP-16 : [{"users":0,"aut":0,"session":"public"},"Introuvable"]
+OK    suspendu : plus rien ne se lit
+AS@A1 après le retrait de A1 de sa sélection : {"etablissements":[],"espace":"public"}
+OK    AS@A1 : la session ne tient plus, rien de A1 ne se lit
+gestes.js:51
+      throw new ErreurTechnique(`GESTES : le catalogue est scellé, ${String(nom)} ne s'y déclare plus après le chargement de la page`, { motif: 'gestes_scelles' });
+            ^
+
+ErreurTechnique: GESTES : le catalogue est scellé, essai.rejeu_sans_controle ne s'y déclare plus après le chargement de la page
+    at Object.declarer (gestes.js:51:13)
+    at /tmp/claude-0/s/776445562285/scratchpad/troisieme-controle/sondes/second/s10-session-relue-et-rejeu-generique.js:39:17 {
+  detail: { motif: 'gestes_scelles' }
+}
+
+Node.js v22.23.5

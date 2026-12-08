@@ -1,0 +1,9 @@
+E1 première, rejeu après la perte du droit, demande neuve : [true,"ok","refus.autorisation"]
+ÉCART E1 (préventif) : un contrôle de l'auteur laissé dans l'action est refait au rejeu — {"e1rejeu":{"ok":true,"resultat":{"type":"utilisateur","uuid":"352402bc-76ff-4163-8e2c-6e86398176a1"},"rejoue":true,"confirmation":null},"e1neuve":{"ok":false,"refus":{"cle_message":"refus.autorisation","parametres":{"autorisation":"Responsables : nommer et retirer les responsables de ses établissements, créer leur compte et leur redonner l’accès (un responsable a tous les droits de son établissement)"},"regle":null}}}
+E2 rejeu, vendA2 visible de R ? : [{"ok":true,"resultat":{"type":"utilisateur","uuid":"40587848-d7e8-4bd9-8cec-6439abbd441e","autre":"8002d5d0-139b-4a4f-aee4-14c44c1aa768","nom_autre":"Valentin Vend"},"rejoue":true,"confirmation":null},false]
+ÉCART E2 (préventif) : le serveur ne laisse sortir au rejeu aucun uuid d'une ligne invisible de l'auteur
+E3 rejeu, téléphone de A1 après : [{"ok":true,"rejoue":true},"09 09 09 09 09"]
+ÉCART E3 (préventif) : un rejeu n'écrit jamais rien, même par une transaction que la cible lui passe
+E4 rejeu aux paramètres du reste : {"ok":true,"resultat":{"type":"utilisateur","uuid":"40587848-d7e8-4bd9-8cec-6439abbd441e","nombre":4,"a_tx":false},"rejoue":true,"confirmation":null}
+OK    E4 : le rejeu ne reçoit jamais la transaction
+--- 3 écart(s)

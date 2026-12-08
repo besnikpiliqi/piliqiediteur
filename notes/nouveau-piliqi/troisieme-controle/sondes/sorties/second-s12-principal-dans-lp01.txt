@@ -1,0 +1,5 @@
+P : la sélection de AS devient {A2} : true
+AS (sélection {A2}) · LP-01 : [{"code":"A2","principal":null}]
+AS (sélection {A2}) · Lire.ici(etablissements) : [{"code":"A2","principal":null}]
+ÉCART AS ne lit rien qui dise qu'un établissement existe hors de sa portée
+--- 1 écart(s)

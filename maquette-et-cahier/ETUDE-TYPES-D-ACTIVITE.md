@@ -511,7 +511,7 @@ Lignes à réécrire avec B :
 - `isolation-et-lectures.md` : rien de nouveau (le cabinet lit déjà l'identité de ses clients liés).
 - `CLAUDE.md` : le paragraphe « Produit » (cabinet avec établissement) ; le rappel du propriétaire (partie 6) et, dans le même rappel, « un compte d'un cabinet » limité aux ventes chez un client (partie 5) ; le rappel « Un produit naît seulement… », limité aux produits suivis en stock (article fabriqué) ; le rappel « Aucune opération commerciale réelle… dans une société membre d'un assujetti unique » reste.
 
-### 7.3 Tables et isolation (pour `cahier/2-base-de-donnees.md`)
+### 7.3 Tables et isolation (pour `cahier/2-base-de-donnees/`)
 
 Toutes les nouvelles tables d'un établissement suivent RG-BD-03 : `etablissement_id` non nul, unicité (etablissement_id, id), toute référence vers une autre table de l'établissement par une clé composée (etablissement_id, x_id), `restrictOnDelete`, entrée dans `app:verifier-isolation` (Laravel et SQL).
 
@@ -608,4 +608,4 @@ Autres sources publiques
 Fichiers du dépôt relus
 
 - `.claude/rules/` (tous les thèmes cités), `CLAUDE.md`, `.claude/feuille-de-route.md`.
-- `maquette-et-cahier/` : `CONTRADICTIONS.md` (Q1, réponses du 07/12/2026), `LOIS-S10-S26.md` (S10, S13, S14, S17, S19, S20), `COMPTES.md`, `ECRANS.md`, `ETAT.md`, `cahier/1-cahier-des-charges.md` (§ 21, M17), `cahier/2-base-de-donnees.md`, `modeles/comptes/` (jmorel, srenaud, drak).
+- `maquette-et-cahier/` : `CONTRADICTIONS.md` (Q1, réponses du 07/12/2026), `LOIS-S10-S26.md` (S10, S13, S14, S17, S19, S20), `COMPTES.md`, `ECRANS.md`, `ETAT.md`, `cahier/1-cahier-des-charges.md` (§ 21, M17), `cahier/2-base-de-donnees/`, `modeles/comptes/` (jmorel, srenaud, drak).

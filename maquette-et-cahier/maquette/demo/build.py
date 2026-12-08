@@ -17,7 +17,7 @@ serveur par son appel et serveur.appels() (une copie gelée du compteur) : le co
 window.__piliqi.compteur.remettre. window.__piliqi, l'accès des tests, n'existe qu'en mode test de la page de travail
 (demonstration.js). Les tests de la
 base (Node) chargent les mêmes fichiers un par un (tests/base/charger.js) et scellent le catalogue de même.
-Les contrôles C1 à C16 de outils/verifier.py tournent avant l'écriture : au premier échec, la construction s'arrête avec
+Les contrôles C0 à C18 de outils/verifier.py tournent avant l'écriture : au premier échec, la construction s'arrête avec
 un message qui dit quoi corriger, et rien n'est écrit."""
 import json
 import pathlib
@@ -39,10 +39,12 @@ if inconnus:
 APP_CSS = ['app.css', 'app2.css', 'app3.css', 'app4.css', 'app5.css', 'app6.css', 'app-m1.css']
 APP_JS = ['app-core.js', 'app-session.js', 'app-ui.js', 'app-cab.js', 'app-cab2.js', 'app-soc.js', 'app-fin.js', 'app-fin2.js', 'app-fin3.js', 'app-fin4.js', 'app-real.js', 'app-real2.js', 'app-real3.js', 'app-auts.js', 'app-real4.js', 'app-etab.js', 'app-etab2.js', 'app-vente.js', 'app-clients.js', 'app-listes.js', 'app-cabr.js', 'app-cabr2.js', 'app-cabcli.js', 'app-livre.js', 'app-dash.js', 'app-refonte.js', 'app-compta.js', 'app-zip.js', 'app-occasion.js', 'app-m1.js', 'app-init.js']
 DECLARATION_DE_PREMIER_NIVEAU = re.compile(r'^(?:const|let|var|class|function\*?|async function)\s+([A-Za-z_$][\w$]*)', re.MULTILINE)
-# Les seuls noms de la base fermée qui restent globaux : les erreurs, le catalogue des gestes (definition, noms), la
-# façade du serveur (son appel et la lecture du compteur), les lectures (Lire, LP), les autorisations, la session des
-# écrans, les messages, la démonstration et la façade de l'Horloge.
-FACADES = {'Horloge': 'HORLOGE_DES_ECRANS', 'serveur': 'SERVEUR_DES_ECRANS', 'Services': 'SERVICES_DES_ECRANS'}
+# Les seuls noms de la base fermée qui restent globaux : les erreurs, la façade du catalogue des gestes (d'un geste, son
+# nom et ses espaces, jamais ses fonctions : avant, qui lit le répertoire Sirene, cible, action, rejouer, confirmation),
+# la façade du serveur (son appel et la lecture du compteur), les lectures (Lire, LP), les autorisations, la session des
+# écrans, les messages, la démonstration, la façade de l'Horloge et celle des services simulés (la liste des
+# établissements de la société de la session, sans argument).
+FACADES = {'GESTES': 'GESTES_DES_ECRANS', 'Horloge': 'HORLOGE_DES_ECRANS', 'serveur': 'SERVEUR_DES_ECRANS', 'Services': 'SERVICES_DES_ECRANS'}
 NOMS_PUBLICS = ('ErreurTechnique', 'RefusBase', 'RefusMetier', 'RefusAutorisation', 'Introuvable', 'GESTES', 'serveur',
                 'Lire', 'LP', 'Autorisations', 'Session', 'Messages', 'Demonstration', 'Horloge', 'Services')
 

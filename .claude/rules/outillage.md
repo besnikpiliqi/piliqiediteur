@@ -31,7 +31,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Chaque test de PILIQI est décrit en entier dans le cahier des tests (`cahier/7-tests-de-piliqi/`) avant d'être écrit (décision du 08/12/2026) ; chaque lot écrit d'abord ses tests tels que ce cahier les décrit, puis le code qu'ils protègent.
   - Licence propriétaire.
   - Extensions PHP gd, openssl, zip et pdo_pgsql, déclarées dans composer.json.
-  - Programmes du système : qpdf, qui lit les PDF reçus (son absence se dit d'entrée, avec QPDF_BINAIRE à écrire, au semis et à `caisse:diagnostiquer`), et ClamAV en production.
+  - Programmes du système : qpdf, qui lit les PDF reçus (son absence se dit d'entrée, avec QPDF_BINAIRE à écrire, à `caisse:diagnostiquer`), et ClamAV en production.
   - Poste de l'éditeur sous Windows (XAMPP) : aucun code ni aucune commande n'y exige un programme Unix (`cp`, `sh`).
     - Cette règle et l'interdiction des outils Node visent PILIQI, pas la maquette, qui se construit et se teste sur la machine de Claude.
   - Domaines réservés : en production, le site réel refuse les adresses sur un domaine réservé (`example.com`, `example.net`, `example.org`, `.example`, `.test`, `.invalid`, `.localhost`).

@@ -1,0 +1,40 @@
+# `avoir_allocations`
+
+- Partie : [6 · Caisse et ventes](partie-06-caisse-et-ventes.md)
+- Niveau : Établissement
+- Nom dans le code existant : `avoir_allocations`
+- Migration existante : `database/migrations/2026_10_12_100001_create_avoir_allocations_table.php`
+- État : à changer
+- Ce qui change : montant en centimes
+
+## Description
+
+- Ancien nom : `avoir_allocations`
+- Niveau : Établissement · portée `ETABLISSEMENT`
+- Modèle et scope : AvoirAllocation · BelongsToEtablissement
+- État : à changer : montant en centimes
+
+| Colonne | Type | Nul | Défaut | Rôle |
+| --- | --- | --- | --- | --- |
+| `id` | bigint identité | non | — | clé primaire |
+| `etablissement_id` | bigint | non | — |  |
+| `avoir_id` | bigint | non | — |  |
+| `facture_id` | bigint | non | — |  |
+| `paiement_id` | bigint | oui | — |  |
+| `montant_alloue` | bigint | non | — | centimes ; était decimal(12,2) |
+| `created_at` | timestamptz | oui | — |  |
+| `updated_at` | timestamptz | oui | — |  |
+
+- Unicités : 
+  - (avoir_id, facture_id, paiement_id)
+  - avoir_allocations_emission_unique : (avoir_id, facture_id) où paiement_id IS NULL
+- Clés étrangères : 
+  - etablissement_id → etablissements (id)
+  - (etablissement_id, avoir_id) → avoirs (etablissement_id, id)
+  - (etablissement_id, facture_id) → factures (etablissement_id, id)
+  - (etablissement_id, paiement_id) → paiements (etablissement_id, id)
+- Contraintes : aucune
+- Déclencheurs : 
+  - `avoir_allocations_ajout_seul_delete`
+  - `avoir_allocations_ajout_seul_truncate`
+  - `avoir_allocations_ajout_seul_update`

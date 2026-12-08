@@ -7,8 +7,13 @@
      société), une fonction (session, donnees, tx) => clé manquante ou null, ou null quand l'action contrôle elle-même
      l'autorisation, après avoir trouvé sa cible dans la portée ;
    - jeton : 'etablissement' (actions_traitees), 'societe' (actions_traitees_de_la_societe) ou null ;
-   - avant : appel asynchrone à un service simulé, fait avant la transaction, dont le résultat s'ajoute aux données
-     (facultatif) ;
+   - avant(donnees, session, enLectureSeule) : appel asynchrone à un service simulé, fait avant la transaction
+     (facultatif). Il fait d'abord les contrôles du geste qui ne dépendent pas du service, par enLectureSeule(controle)
+     : le serveur appelle controle(tx, outils) dans une transaction en lecture seule sur la base de l'onglet (outils :
+     lire, la portée de la session ; moi, son compte), jetée ensuite, et rend ce qu'il rend, des données seulement ; un
+     refus y arrête le geste sans appeler le service. Son résultat va à l'action dans outils.service, jamais dans les
+     données : une clé que l'écran enverrait sous ce nom reste une saisie, que l'action refuse comme toute saisie
+     inconnue. L'action refait les mêmes contrôles dans sa transaction ;
    - session : vrai pour les seuls gestes qui changent la session (connexion.*, espace.ouvrir, deconnexion), jamais
      pour un geste à jeton (son rejeu n'écrit rien, la session non plus) : leur résultat porte la nouvelle session (null
      pour l'effacer) ;
@@ -246,6 +251,32 @@ const GESTES = (() => {
   }
 
   return Object.freeze({ ESPACES, declarer, definition, noms, sceller, estScelle });
+})();
+
+/**
+ * Le catalogue des gestes que reçoivent les écrans (build.py, façade de GESTES ; correction du second contrôle, D2) :
+ * d'un geste, seulement son nom et ses espaces, jamais ses fonctions (avant, qui lit le répertoire Sirene, cible,
+ * action, rejouer, confirmation) ni le reste de sa définition ; la même vue gelée à chaque appel, null pour un geste
+ * absent du catalogue. declarer y reste pour que la page publique montre le catalogue scellé : il lève une fois la page
+ * chargée (C7 refuse de plus aux écrans de le nommer).
+ */
+const GESTES_DES_ECRANS = (() => {
+  'use strict';
+
+  const vues = new Map();
+
+  function definition(nom) {
+    const complete = GESTES.definition(nom);
+    if (complete === null) {
+      return null;
+    }
+    if (!vues.has(nom)) {
+      vues.set(nom, Object.freeze({ nom: complete.nom, espaces: complete.espaces }));
+    }
+    return vues.get(nom);
+  }
+
+  return Object.freeze({ ESPACES: GESTES.ESPACES, declarer: GESTES.declarer, definition, noms: GESTES.noms, estScelle: GESTES.estScelle });
 })();
 
 __base.definir('outils', (() => {

@@ -1,4 +1,4 @@
-/* Interprète des prédicats SQL de cahier/2-base-de-donnees.md : contrôles et unicités partielles (plan, 1.4).
+/* Interprète des prédicats SQL du dossier cahier/2-base-de-donnees/ : contrôles et unicités partielles (plan, 1.4).
 
    La grammaire est fermée : exactement ce qu'écrivent les prédicats de cahier/2, avec la précédence de PostgreSQL
    (du plus lâche au plus serré : OR, AND, NOT, IS, comparaisons, IN et BETWEEN, ~, + et -).

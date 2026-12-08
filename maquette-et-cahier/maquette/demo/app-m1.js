@@ -157,7 +157,7 @@ function pgEtabFiche(uuid) {
   const modifiable = gestes.includes('etablissement.modifier'), codeModifiable = gestes.includes('etablissement.modifier.code'), activitesModifiables = gestes.includes('etablissement.activites');
   const marques = pastille(ouvert ? 'ok' : 'attention', ouvert ? 'Ouvert' : e.motif_fermeture === 'cessation' ? 'Fermé définitivement' : 'Fermé temporairement') + pastille('info', territoireDe(e), { icone: 'pin' }) + (e.est_etablissement_principal === true ? pastille('accent', 'Établissement principal', { icone: 'check' }) : '');
   const menu = menuDeGestesM1(e.nom, entreesDeFermeture(e, gestes));
-  const sirene = `<section class="carte" aria-labelledby="titre-sirene"><div class="carte__tete"><div><div class="carte__titre">${hi('office', 20)}<h2 class="titre-nu" id="titre-sirene">Répertoire Sirene</h2>${bulleI('L’adresse, la commune et le code postal de l’établissement sont ceux du répertoire Sirene : ils ne se modifient pas ici. Un déménagement passe par un changement de SIRET.', { libelle: 'répertoire Sirene' })}</div><p class="carte__sous-titre">${hi('check', 14)}Vérifié le ${fd((e.etablissement_verifie_le || '').slice(0, 10))}</p></div><span class="marque-verrou">${hi('padlock', 14)}Lecture seule</span></div>
+  const sirene = e.diffusion_partielle === true ? carteDuRepertoireEnDiffusionPartielleM1(e, gestes.includes('etablissement.modifier.adresse')) : `<section class="carte" aria-labelledby="titre-sirene"><div class="carte__tete"><div><div class="carte__titre">${hi('office', 20)}<h2 class="titre-nu" id="titre-sirene">Répertoire Sirene</h2>${bulleI('L’adresse, la commune et le code postal de l’établissement sont ceux du répertoire Sirene : ils ne se modifient pas ici. Un déménagement passe par un changement de SIRET.', { libelle: 'répertoire Sirene' })}</div><p class="carte__sous-titre">${hi('check', 14)}Vérifié le ${fd((e.etablissement_verifie_le || '').slice(0, 10))}</p></div><span class="marque-verrou">${hi('padlock', 14)}Lecture seule</span></div>
     <ul class="liste-donnees"><li><span>SIRET</span><b class="nombre-fixe">${siretEnClair(e.siret)}</b></li><li><span>Adresse</span><b>${esc(e.adresse || '—')}</b></li><li><span>Code postal et ville</span><b><span class="nombre-fixe">${esc(e.code_postal || '')}</span> ${esc(e.ville)}</b></li><li><span>Code de commune</span><b class="nombre-fixe">${esc(e.code_commune || '—')}</b></li><li><span>Territoire</span><b>${pastille('info', territoireDe(e), { icone: 'pin' })}</b></li><li><span>Code d’activité</span><b>${codeDActiviteM1(e.code_activite, e.nomenclature_activite)}</b></li></ul></section>`;
   const coordonnees = `<section class="carte" aria-labelledby="titre-etab"><div class="carte__titre">${hi('store', 20)}<h2 class="titre-nu" id="titre-etab">Établissement</h2></div>${zoneDAlerte('alerte-modifier')}
     <form data-f="m1modifier" id="f-m1modifier" novalidate><input type="hidden" name="uuid" value="${e.uuid}"><div class="champs">
@@ -172,6 +172,21 @@ function pgEtabFiche(uuid) {
   const vente = proprio ? `<section class="carte" aria-labelledby="titre-vente"><div class="carte__titre">${hi('cash', 20)}<h2 class="titre-nu" id="titre-vente">Votre vente</h2></div><div class="tuile-interrupteur"><span class="tuile-interrupteur__icone">${hi('cash', 20)}</span><div class="tuile-interrupteur__textes"><div class="tuile-interrupteur__titre"><h3 class="titre-nu">Je vends moi-même ici</h3>${bulleI('Elle se coche et se décoche dans « Équipe de l’établissement », en redonnant votre mot de passe.', { gauche: true, libelle: 'Je vends moi-même ici' })}</div><p class="tuile-interrupteur__etat">${e.proprietaire_vend ? pastille('ok', 'Vous vendez ici') : pastille('neutre', 'Vous ne vendez pas ici')}</p></div>${boutonM1('Équipe', { petit: 1, icone: 'users', a: 'm1equipe', data: { uuid: e.uuid } })}</div></section>` : '';
   return pageM1(enteteM1(e.nom, { ariane: [['Établissements', { v: 'soc', t: 'etabs' }], [e.nom]], titreHtml: `<div class="entete-page__titre"><span class="code-etab" aria-label="Code ${esc(e.code)}">${esc(e.code)}</span><h1 class="titre-nu">${esc(e.nom)}</h1></div>`, marques, actions: menu })
     + `<div class="deux-colonnes">${sirene}${coordonnees}</div>${activites}${vente}`);
+}
+/**
+ * La carte « Répertoire Sirene » d'un établissement en diffusion partielle : le répertoire n'en diffuse que la commune et
+ * le code d'activité. Sa voie, son complément et son code postal se tapent, le code postal dans le territoire de sa
+ * commune, par qui la garde « etablissement.modifier.adresse » laisse les modifier (Autorisations.gestesSurLEtablissement) ;
+ * les autres les lisent. Sa commune et sa ville ne changent qu'avec son SIRET.
+ */
+function carteDuRepertoireEnDiffusionPartielleM1(e, modifiable) {
+  const champ = (id, nom, libelle, valeur, o) => `<div class="champ${o.large ? ' champ--large' : ''}"><label class="champ__libelle" for="${id}">${libelle}${o.facultatif ? ' <span class="champ__facultatif">facultatif</span>' : ''}</label><input class="champ__saisie${o.fixe ? ' nombre-fixe' : ''}" id="${id}" name="${nom}" value="${esc(valeur || '')}" maxlength="${o.max}"${o.fixe ? ' inputmode="numeric"' : ''}></div>`;
+  const adresse = modifiable
+    ? `${zoneDAlerte('alerte-adresse')}<form data-f="m1adresse" id="f-m1adresse" novalidate><input type="hidden" name="uuid" value="${e.uuid}"><div class="champs">${champ('champ-voie', 'adresse', 'Voie', e.adresse, { large: true, facultatif: true, max: 255 })}${champ('champ-complement', 'complement_adresse', 'Complément', e.complement_adresse, { facultatif: true, max: 255 })}${champ('champ-code-postal', 'code_postal', 'Code postal', e.code_postal, { fixe: true, max: 5 })}</div><div class="carte__pied">${boutonM1('Enregistrer l’adresse', { ton: 'principal', icone: 'check', submit: 1 })}</div></form>`
+    : `<ul class="liste-donnees"><li><span>Voie</span><b>${esc(e.adresse || '—')}</b></li><li><span>Complément</span><b>${esc(e.complement_adresse || '—')}</b></li><li><span>Code postal</span><b class="nombre-fixe">${esc(e.code_postal || '—')}</b></li></ul>`;
+  const bulle = bulleI(['En diffusion partielle, le répertoire Sirene ne diffuse que la commune et le code d’activité de l’établissement : sa voie, son complément et son code postal se tapent, le code postal dans le territoire de sa commune.', 'Sa commune ne change qu’avec son SIRET : un déménagement dans une autre commune passe par un changement de SIRET.'], { libelle: 'diffusion partielle' });
+  return `<section class="carte" aria-labelledby="titre-sirene"><div class="carte__tete"><div><div class="carte__titre">${hi('office', 20)}<h2 class="titre-nu" id="titre-sirene">Répertoire Sirene</h2>${bulle}</div><p class="carte__sous-titre">${hi('check', 14)}Vérifié le ${fd((e.etablissement_verifie_le || '').slice(0, 10))}</p></div>${modifiable ? pastille('info', 'Diffusion partielle') : `<span class="marque-verrou">${hi('padlock', 14)}Lecture seule</span>`}</div>
+    <ul class="liste-donnees"><li><span>SIRET</span><b class="nombre-fixe">${siretEnClair(e.siret)}</b></li><li><span>Commune</span><b>${esc(e.ville)}</b></li><li><span>Code de commune</span><b class="nombre-fixe">${esc(e.code_commune || '—')}</b></li><li><span>Territoire</span><b>${pastille('info', territoireDe(e), { icone: 'pin' })}</b></li><li><span>Code d’activité</span><b>${codeDActiviteM1(e.code_activite, e.nomenclature_activite)}</b></li></ul>${adresse}</section>`;
 }
 /** Le compteur « N cochées » suit les cases : un geste d'affichage, jamais le serveur. */
 CH.m1compteactivites = affichage(el => {
@@ -189,6 +204,14 @@ F.m1modifier = ecrit('etablissement.modifier', f => {
   const donnees = { etablissement: e.uuid };
   [['nom', 'nom'], ['code', 'code'], ['email', 'email'], ['telephone', 'telephone']].forEach(([champ, nom]) => { if (fval(f, nom) !== (e[champ] || '')) donnees[champ] = fval(f, nom); });
   return { donnees, alerte: 'alerte-modifier' };
+});
+/** L'adresse tapée d'un établissement en diffusion partielle : seuls les champs changés partent au serveur. */
+F.m1adresse = ecrit('etablissement.modifier', f => {
+  const e = Lire.parUuid('etablissements', fval(f, 'uuid'));
+  if (e === null) throw new ErreurTechnique('fiche : établissement absent de la portée', { motif: 'ecran' });
+  const donnees = { etablissement: e.uuid };
+  ['adresse', 'complement_adresse', 'code_postal'].forEach(champ => { if (fval(f, champ) !== (e[champ] || '')) donnees[champ] = fval(f, champ); });
+  return { donnees, alerte: 'alerte-adresse' };
 });
 let activitesEnAttente = null;
 F.m1activites = ecrit('etablissement.activites', f => {
@@ -236,7 +259,8 @@ F.m1rouvrir = ecrit('etablissement.rouvrir', f => ({ donnees: { etablissement: f
 
 /* ------------------------------------------------------------------ la création en quatre étapes */
 const ETAPES_M1 = Object.freeze([['Répertoire Sirene', 'Choisir l’établissement'], ['Activités', 'Ce qu’il fait'], ['Votre vente', 'Je vends moi-même ici'], ['Récapitulatif', 'Vérifier et créer']]);
-const assistantNeuf = () => ({ etape: 1, choix: '', nic: '', manuel: false, saisie: { nic: '', adr: '' }, nom: '', code: '', email: '', activites: null, vend: false, refus: '' });
+const SAISIE_VIDE_M1 = Object.freeze({ nic: '', adr: '', cpl: '', cp: '' });
+const assistantNeuf = () => ({ etape: 1, choix: '', nic: '', manuel: false, saisie: { ...SAISIE_VIDE_M1 }, nom: '', code: '', email: '', activites: null, vend: false, refus: '' });
 let ASSISTANT = assistantNeuf();
 const PREFIXES_DE_CODE_POSTAL = Object.freeze([['97150', 'saint_martin'], ['97133', 'saint_barthelemy'], ['975', 'saint_pierre_et_miquelon'], ['971', 'guadeloupe'], ['972', 'martinique'], ['973', 'guyane'], ['974', 'reunion'], ['976', 'mayotte']]);
 const PREFIXES_DE_COMMUNE = Object.freeze([['97801', 'saint_martin'], ['97701', 'saint_barthelemy'], ['975', 'saint_pierre_et_miquelon'], ['971', 'guadeloupe'], ['972', 'martinique'], ['973', 'guyane'], ['974', 'reunion'], ['976', 'mayotte']]);
@@ -264,10 +288,10 @@ const libelleDuTerritoireM1 = e => (e.saisie ? 'Lu au répertoire Sirene à la c
 const proposerLeNom = e => (e.ens ? e.ens.toLowerCase().replace(/(^|[\s-])\S/g, c => c.toUpperCase()) : '');
 const sansAccentsM1 = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '');
 /**
- * L'adresse d'une entrée sur une ligne. Celle d'un NIC saisi est la voie tapée, facultative : sa commune se lit au
- * répertoire à la création.
+ * L'adresse d'une entrée sur une ligne. Celle d'un NIC saisi est la voie, le complément et le code postal tapés,
+ * facultatifs : sa commune se lit au répertoire à la création.
  */
-const adresseDeLEntree = e => (e.saisie ? [e.adr, 'commune lue au répertoire Sirene à la création'] : [e.adr, [e.cp, e.ville].filter(Boolean).join(' ')]).filter(Boolean).join(', ');
+const adresseDeLEntree = e => (e.saisie ? [e.adr, e.cp, 'commune lue au répertoire Sirene à la création'] : [e.adr, [e.cp, e.ville].filter(Boolean).join(' ')]).filter(Boolean).join(', ');
 function activitesProposees(ape) {
   const a = String(ape || '');
   if (a.startsWith('55')) return ['hebergement'];
@@ -279,12 +303,13 @@ function activitesProposees(ape) {
 }
 /**
  * Les établissements du répertoire Sirene que l'assistant propose : les établissements actifs du SIREN de la société
- * (Services.insee), diffusés (un établissement en diffusion partielle se crée par son NIC saisi à la main), qui ne sont
- * pas encore dans la société.
+ * de la session (Services.insee.etablissements(), sans argument : la façade lit elle-même la société de la session, et
+ * ne rend rien à qui ne crée pas d'établissement), diffusés (un établissement en diffusion partielle se crée par son NIC
+ * saisi à la main), qui ne sont pas encore dans la société.
  */
 function repertoireDeLaSociete() {
-  const soc = Lire.parUuid('societes', qui().societe), pris = new Set(etablissementsDeLaPorteeM1().map(x => x.siret));
-  return Services.insee.etablissements(String(soc.siren)).filter(x => !x.diffusion_partielle && !pris.has(x.siret)).map(x => ({
+  const pris = new Set(etablissementsDeLaPorteeM1().map(x => x.siret));
+  return Services.insee.etablissements().filter(x => !x.diffusion_partielle && !pris.has(x.siret)).map(x => ({
     nic: x.siret.slice(9), ens: x.enseigne || '', adr: [x.adresse, x.complement_adresse].filter(Boolean).join(', '), cp: x.code_postal || '', ville: x.ville || '',
     commune: x.code_commune || '', ape: x.code_activite || '', nomenclature: x.nomenclature_activite, saisie: false,
   }));
@@ -293,14 +318,15 @@ function repertoireDeLaSociete() {
 const carteNomEtCodeM1 = A_ => `<section class="carte" aria-labelledby="titre-nom"><div class="carte__titre">${hi('store', 20)}<h2 class="titre-nu" id="titre-nom">Nom et code</h2></div><div class="champs"><div class="champ"><label class="champ__libelle" for="champ-nom">Nom</label><input class="champ__saisie" id="champ-nom" name="nom" value="${esc(A_.nom)}" data-i="m1nomcode"></div><div class="champ"><div class="champ__libelle"><label for="champ-code">Code</label>${bulleI('Court et unique dans la société. Il entre dans tous les numéros de l’établissement et ne change plus dès son premier document.', { gauche: true, libelle: 'code' })}</div><input class="champ__saisie champ__saisie--code nombre-fixe" id="champ-code" name="code" value="${esc(A_.code)}" maxlength="10" data-i="m1nomcode"></div><div class="champ champ--large"><span class="apercu-numero">Ses numéros <span class="apercu-numero__valeur nombre-fixe">FAC-<b id="apercu-code-fac">${esc(A_.code || '…')}</b>-2027-000001</span><span class="apercu-numero__valeur nombre-fixe">TK-<b id="apercu-code-tk">${esc(A_.code || '…')}</b>-2027-000001</span></span></div><div class="champ champ--large"><label class="champ__libelle" for="champ-email">E-mail <span class="champ__facultatif">facultatif</span></label><input class="champ__saisie" id="champ-email" name="email" type="email" value="${esc(A_.email)}" data-i="m1nomcode"></div></div></section>`;
 /** L'établissement choisi : une entrée du répertoire, ou celui dont on saisit le NIC (« Saisir un NIC »), que le serveur lit au répertoire à la création. */
 function entreeChoisie() {
-  if (ASSISTANT.manuel) { const s = ASSISTANT.saisie; return { nic: s.nic, ens: '', adr: s.adr, cp: '', ville: '', commune: '', ape: '', nomenclature: null, saisie: true }; }
+  if (ASSISTANT.manuel) { const s = ASSISTANT.saisie; return { nic: s.nic, ens: '', adr: [s.adr, s.cpl].filter(Boolean).join(', '), cp: s.cp, ville: '', commune: '', ape: '', nomenclature: null, saisie: true }; }
   return repertoireDeLaSociete().find(x => x.nic === ASSISTANT.nic) || null;
 }
 /**
- * Les champs d'un établissement absent de la liste : son NIC, lu au répertoire Sirene à la création, et la voie de son
- * adresse, que le répertoire ne diffuse pas pour un établissement en diffusion partielle (sa commune, il la donne).
+ * Les champs d'un établissement absent de la liste : son NIC, lu au répertoire Sirene à la création, et la voie, le
+ * complément et le code postal de son adresse, que le répertoire ne diffuse pas pour un établissement en diffusion
+ * partielle (sa commune, il la donne ; le code postal se tape dans son territoire).
  */
-const carteDeLaSaisieM1 = s => `<section class="carte" aria-labelledby="titre-saisie"><div class="carte__titre">${hi('pave', 20)}<h2 class="titre-nu" id="titre-saisie">Établissement absent de la liste</h2>${bulleI(['Son SIRET est votre SIREN suivi de son NIC à cinq chiffres. Il est lu au répertoire Sirene de l’INSEE à la création : un SIRET inconnu ou fermé au répertoire est refusé.', 'En diffusion partielle, le répertoire ne donne que sa commune : tapez son adresse. Sinon, laissez-la vide : PILIQI prend celle du répertoire.'], { libelle: 'établissement absent de la liste' })}</div><div class="champs"><div class="champ"><label class="champ__libelle" for="champ-nic">NIC</label><input class="champ__saisie nombre-fixe" id="champ-nic" name="nic_saisi" value="${esc(s.nic)}" inputmode="numeric" maxlength="5" data-i="m1saisie"></div><div class="champ champ--large"><label class="champ__libelle" for="champ-adr">Adresse <span class="champ__facultatif">en diffusion partielle seulement</span></label><input class="champ__saisie" id="champ-adr" name="adr_saisie" value="${esc(s.adr)}" data-i="m1saisie"></div></div></section>`;
+const carteDeLaSaisieM1 = s => `<section class="carte" aria-labelledby="titre-saisie"><div class="carte__titre">${hi('pave', 20)}<h2 class="titre-nu" id="titre-saisie">Établissement absent de la liste</h2>${bulleI(['Son SIRET est votre SIREN suivi de son NIC à cinq chiffres. Il est lu au répertoire Sirene de l’INSEE à la création : un SIRET inconnu ou fermé au répertoire est refusé.', 'En diffusion partielle, le répertoire ne donne que sa commune : tapez sa voie, son complément et son code postal, le code postal dans le territoire de sa commune. Sinon, laissez-les vides : PILIQI prend l’adresse du répertoire.'], { libelle: 'établissement absent de la liste' })}</div><div class="champs"><div class="champ"><label class="champ__libelle" for="champ-nic">NIC</label><input class="champ__saisie nombre-fixe" id="champ-nic" name="nic_saisi" value="${esc(s.nic)}" inputmode="numeric" maxlength="5" data-i="m1saisie"></div><div class="champ champ--large"><label class="champ__libelle" for="champ-adr">Voie <span class="champ__facultatif">en diffusion partielle seulement</span></label><input class="champ__saisie" id="champ-adr" name="adr_saisie" value="${esc(s.adr)}" maxlength="255" data-i="m1saisie"></div><div class="champ"><label class="champ__libelle" for="champ-cpl">Complément <span class="champ__facultatif">en diffusion partielle seulement</span></label><input class="champ__saisie" id="champ-cpl" name="cpl_saisi" value="${esc(s.cpl)}" maxlength="255" data-i="m1saisie"></div><div class="champ"><label class="champ__libelle" for="champ-cp">Code postal <span class="champ__facultatif">en diffusion partielle seulement</span></label><input class="champ__saisie nombre-fixe" id="champ-cp" name="cp_saisi" value="${esc(s.cp)}" inputmode="numeric" maxlength="5" data-i="m1saisie"></div></div></section>`;
 const siretDeLEntree = nic => String(Lire.parUuid('societes', qui().societe).siren) + nic;
 
 function pgEtabNew() {
@@ -343,7 +369,7 @@ function lireLAssistant() {
   const f = document.getElementById('f-m1assistant'); if (!f) return;
   const d = new FormData(f);
   if (ASSISTANT.etape === 1 && d.has('nom')) { ASSISTANT.nom = fval(d, 'nom'); ASSISTANT.code = fval(d, 'code'); ASSISTANT.email = fval(d, 'email'); }
-  if (ASSISTANT.etape === 1 && ASSISTANT.manuel && d.has('nic_saisi')) ASSISTANT.saisie = { nic: fval(d, 'nic_saisi'), adr: fval(d, 'adr_saisie') };
+  if (ASSISTANT.etape === 1 && ASSISTANT.manuel && d.has('nic_saisi')) ASSISTANT.saisie = { nic: fval(d, 'nic_saisi'), adr: fval(d, 'adr_saisie'), cpl: fval(d, 'cpl_saisi'), cp: fval(d, 'cp_saisi') };
   if (ASSISTANT.etape === 2) ASSISTANT.activites = fall(d, 'activites');
   if (ASSISTANT.etape === 3) { ASSISTANT.vend = d.has('vend'); ASSISTANT.mdp = fval(d, 'mdp'); }
 }
@@ -351,7 +377,7 @@ A.m1nouveau = affichage(() => { ASSISTANT = assistantNeuf(); go({ v: 'soc', t: '
 CH.m1sirene = affichage(el => {
   lireLAssistant();
   if (el.value === 'saisie') {
-    Object.assign(ASSISTANT, { manuel: true, nic: '', saisie: { nic: '', adr: '' }, nom: '', code: '', email: '', activites: null });
+    Object.assign(ASSISTANT, { manuel: true, nic: '', saisie: { ...SAISIE_VIDE_M1 }, nom: '', code: '', email: '', activites: null });
     render();
     return;
   }
@@ -385,9 +411,9 @@ A.m1creer = ecrit('etablissement.creer', () => {
   const e = entreeChoisie();
   if (e === null) throw new ErreurTechnique('création : aucun établissement choisi', { motif: 'ecran' });
   const activites = Object.fromEntries(ACTIVITES_M1.map(a => [a.cle, (ASSISTANT.activites || []).includes(a.cle)]));
-  /* Le serveur lit le SIRET au répertoire Sirene : l'écran n'envoie ni l'adresse, ni la commune, ni le code postal, ni le territoire, ni le code d'activité, seulement la voie tapée d'un NIC saisi. */
+  /* Le serveur lit le SIRET au répertoire Sirene : l'écran n'envoie ni la commune, ni la ville, ni le territoire, ni le code d'activité, ni rien du répertoire ; seulement, pour un NIC saisi, la voie, le complément et le code postal tapés, que le serveur refuse hors de la diffusion partielle. */
   const donnees = { nom: ASSISTANT.nom, code: ASSISTANT.code, siret: siretDeLEntree(e.nic), activites, proprietaire_vend: ASSISTANT.vend };
-  if (e.saisie && e.adr) donnees.adresse = e.adr;
+  if (e.saisie) [['adresse', 'adr'], ['complement_adresse', 'cpl'], ['code_postal', 'cp']].forEach(([champ, cle]) => { if (ASSISTANT.saisie[cle]) donnees[champ] = ASSISTANT.saisie[cle]; });
   if (ASSISTANT.email) donnees.email = ASSISTANT.email;
   if (ASSISTANT.vend) donnees.mot_de_passe = ASSISTANT.mdp;
   return { donnees, alerte: 'alerte-assistant', apres: reponse => { const nouveau = Lire.ici('etablissements').find(x => x.code === ASSISTANT.code.toUpperCase()); (reponse.resultat.avertissements || []).forEach(a => fiNotify(esc(Messages.texte(a.cle_message, a.parametres)), 'warning')); ASSISTANT = assistantNeuf(); go({ v: 'soc', t: 'etabs', x: nouveau ? nouveau.uuid : null }); } };
@@ -650,7 +676,7 @@ function pgComptes() {
       <div class="carte-membre__pied">${boutonM1('Fiche', { petit: 1, a: 'go', data: { r: JSON.stringify({ v: 'soc', t: 'roles', x: c.uuid }) }, apres: 'arrowr' })}</div></article>`;
   }).join('');
   const bouton = (k, lib, n) => `<button type="button" class="filtre${k === 'tout' ? ' filtre--actif' : ''}" aria-pressed="${k === 'tout'}" data-a="m1filtreequipe" data-filtre="${k}">${k === 'surveille' ? '<span class="filtre__point filtre__point--attention"></span>' : ''}${lib} <span class="filtre__nombre">${n}</span></button>`;
-  return pageM1(enteteM1('Comptes', { titreBulle: 'Les comptes de la société que votre portée vous montre. Un compte garde son identifiant de 8 chiffres et son historique quand son rôle change.', sousTitre: `${esc(nomDeLaSociete(soc))} · ${lignes.length} comptes`, actions: `<label class="champ-recherche">${hi('search', 18)}<input type="search" placeholder="Nom, rôle ou identifiant" aria-label="Rechercher un compte" data-i="m1cherche"></label>${prop ? boutonM1('Créer un administrateur', { ton: 'principal', icone: 'plus', a: 'm1adminnew' }) : ''}` })
+  return pageM1(enteteM1('Comptes', { titreBulle: 'Les comptes de la société que votre portée vous montre. Un compte garde son identifiant de 8 chiffres et son historique quand son rôle change.', sousTitre: `${esc(nomDeLaSociete(soc))} · ${lignes.length} comptes`, actions: `<label class="champ-recherche">${hi('search', 18)}<input type="search" placeholder="Nom, rôle ou identifiant" aria-label="Rechercher un compte" data-i="m1cherche"></label>${Autorisations.gestesDeLaSociete().includes('administrateur.creer') ? boutonM1('Créer un administrateur', { ton: 'principal', icone: 'plus', a: 'm1adminnew' }) : ''}` })
     + `<div class="barre-outils"><div class="filtres" role="group" aria-label="Filtrer les comptes">${filtres.map(([k, l, n]) => bouton(k, l, n)).join('')}</div></div><section class="grille-membres" aria-label="Comptes de la société">${cartes}</section>`);
 }
 function pgMembre(d, r) {
@@ -666,7 +692,8 @@ function pgMembre(d, r) {
     + `<section class="carte" aria-labelledby="titre-compte"><div class="carte__titre">${hi('user', 20)}<h2 class="titre-nu" id="titre-compte">Le compte</h2></div>${zoneDAlerte('alerte-compte')}<ul class="liste-donnees">${ligne('Nom', esc(c.name))}${ligne('Identifiant de connexion', ligneDeLIdentifiant)}${ligne('Rôle', esc(role.libelle))}${ligne('Établissements', esc(etablissementsDuCompte(c, affectations, etabs)))}${ligne('Statut', esc(lib))}${ligne('Connexion', esc(connexionEnClair(c.derniere_connexion_le)))}${prop ? ligne('Mot de passe', c.mot_de_passe_est_l_identifiant === true ? 'Encore son identifiant' : 'Choisi par la personne') : ''}${c.email ? ligne('E-mail', esc(c.email)) : ''}</ul></section>`
     + (e && (role.cle === 'vendeur' || role.cle === 'observateur' || role.cle === 'responsable') ? `<p class="carte__pied">${boutonM1('Équipe de l’établissement', { a: 'm1equipe', data: { uuid: e.uuid }, apres: 'arrowr' })}</p>` : ''));
 }
-/* « Créer un administrateur » : le propriétaire seul ; l'accès à tous les établissements ou à une sélection. */
+/* « Créer un administrateur » : montré par la garde de la société (Autorisations.gestesDeLaSociete(), le propriétaire
+   seul, dans une société de type entreprise) ; l'accès à tous les établissements ou à une sélection. */
 A.m1adminnew = affichage(() => {
   const etabs = [...Lire.ici('etablissements')].sort((x, y) => x.code.localeCompare(y.code));
   fenetreSimple({ compte: '', etab: '', jeton: nouveauJeton(), titre: 'Créer un administrateur', sousTitre: 'Accès à la société', ton: 'ok', icone: 'users', formulaire: 'm1adminnew', bouton: 'Créer l’administrateur',

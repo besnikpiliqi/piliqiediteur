@@ -1,0 +1,42 @@
+# `periodes_activite`
+
+- Partie : [1 · Socle : sociétés, établissements, comptes](partie-01-socle.md)
+- Niveau : Établissement
+- Nom dans le code existant : `periodes_activite`
+- Migration existante : `database/migrations/2026_10_02_100004_create_periodes_activite_table.php`
+- État : à changer
+- Ce qui change : societe_id s'ajoute ; ouverte_par et fermee_par deviennent des clés composées vers un compte de la même société
+
+## Description
+
+- Ancien nom : `periodes_activite`
+- Niveau : Établissement · portée `ETABLISSEMENT`
+- Modèle et scope : PeriodeActivite, sans scope (lue par les clôtures, établissement explicite)
+- État : à changer : societe_id s'ajoute ; ouverte_par et fermee_par deviennent des clés composées vers un compte de la même société
+
+| Colonne | Type | Nul | Défaut | Rôle |
+| --- | --- | --- | --- | --- |
+| `id` | bigint identité | non | — | clé primaire |
+| `societe_id` | bigint | non | — | société de l'établissement |
+| `etablissement_id` | bigint | non | — |  |
+| `debut` | timestamptz | non | — |  |
+| `fin` | timestamptz | oui | — |  |
+| `motif_fin` | varchar(30) | oui | — |  |
+| `ouverte_par` | bigint | oui | — |  |
+| `ouverte_par_nom` | varchar(255) | oui | — |  |
+| `fermee_par` | bigint | oui | — |  |
+| `fermee_par_nom` | varchar(255) | oui | — |  |
+| `created_at` | timestamptz | oui | — |  |
+| `updated_at` | timestamptz | oui | — |  |
+
+- Unicités : 
+  - periodes_activite_une_ouverte : (etablissement_id) où fin IS NULL
+- Clés étrangères : 
+  - (societe_id, etablissement_id) → etablissements (societe_id, id)
+  - (societe_id, ouverte_par) → users (societe_id, id)
+  - (societe_id, fermee_par) → users (societe_id, id)
+- Contraintes : aucune
+- Déclencheurs : 
+  - `periodes_activite_sans_suppression_delete`
+  - `periodes_activite_sans_suppression_truncate`
+- ouverte_par et fermee_par sont des clés composées vers un compte de la société de l'établissement : la ligne porte societe_id, celle de son établissement, que tient la clé (societe_id, etablissement_id) ; la base refuse ainsi le compte d'une autre société. Seuls le propriétaire et les administrateurs de la société ouvrent et ferment une période ; « Comptes cités » vérifie chaque nuit que le compte n'est pas un expert-comptable et qu'un compte de membre l'est de cet établissement.

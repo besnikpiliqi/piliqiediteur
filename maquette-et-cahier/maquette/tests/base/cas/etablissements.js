@@ -338,9 +338,17 @@ module.exports = {
         { titre: 'passer d\'une fermeture temporaire à une cessation', motif: 'motif_autre_que_cession', avant: fermerA2('temporaire'), ecrire: modifier('A2', { motif_fermeture: 'cessation' }) },
         { titre: 'effacer le motif sans rouvrir', motif: 'motif_autre_que_cession', avant: fermerA2('cessation'), ecrire: modifier('A2', { motif_fermeture: null }) },
         { titre: 'cocher « Je vends moi-même ici » dans un établissement fermé', motif: 'vente_du_proprietaire_cochee', avant: fermerA2('temporaire'), ecrire: modifier('A2', { proprietaire_vend: true }) },
+        {
+          titre: 'poser l\'instant de la vérification au répertoire d\'un établissement qui reste fermé', motif: 'colonne_figee', parametres: { colonne: 'etablissement_verifie_le' },
+          avant: fermerA2('temporaire'), ecrire: modifier('A2', { etablissement_verifie_le: '2027-12-03T09:00:00.000Z' }),
+        },
       ],
       permises: [
         { titre: 'rouvrir un établissement fermé temporairement', avant: fermerA2('temporaire'), ecrire: modifier('A2', { statut: 'actif', motif_fermeture: null }) },
+        {
+          titre: 'rouvrir un établissement en posant l\'instant de sa vérification au répertoire Sirene', avant: fermerA2('cessation'),
+          ecrire: modifier('A2', { statut: 'actif', motif_fermeture: null, etablissement_verifie_le: '2027-12-03T09:00:00.000Z', updated_at: '2027-12-03T09:00:00.000Z' }),
+        },
         { titre: 'rouvrir un établissement fermé pour cessation', avant: fermerA2('cessation'), ecrire: modifier('A2', { statut: 'actif', motif_fermeture: null }) },
         { titre: 'passer une fermeture à une cession', avant: fermerA2('temporaire'), ecrire: modifier('A2', { motif_fermeture: 'cession' }) },
         { titre: 'libérer le SIRET d\'un établissement fermé', avant: fermerA2('cessation'), ecrire: modifier('A2', { siret_libere_le: '2027-12-03T09:00:00.000Z' }) },
@@ -388,18 +396,53 @@ module.exports = {
           parametres: { colonne: 'ville' },
           ecrire: modifier('A2', { diffusion_partielle: true, ville: 'Lyon' }),
         },
+        ...[['code_commune', '69382'], ['ville', 'Lyon 2e']].map(([colonne, valeur]) => ({
+          titre: `changer la colonne ${colonne} d'un établissement en diffusion partielle sans changer de SIRET`,
+          motif: 'commune_du_repertoire',
+          parametres: { colonne },
+          avant: (ctx) => ecrire(ctx, modifier('A2', { diffusion_partielle: true })),
+          ecrire: modifier('A2', { [colonne]: valeur }),
+        })),
+        {
+          titre: 'changer la ville en sortant de la diffusion partielle (l\'ancienne ligne y était)',
+          motif: 'commune_du_repertoire',
+          parametres: { colonne: 'ville' },
+          avant: (ctx) => ecrire(ctx, modifier('A2', { diffusion_partielle: true })),
+          ecrire: modifier('A2', { diffusion_partielle: false, adresse: '3 rue de la Paix', ville: 'Lyon' }),
+        },
+        {
+          titre: 'effacer la commune d\'un établissement en diffusion partielle',
+          motif: 'commune_du_repertoire',
+          parametres: { colonne: 'code_commune' },
+          ecrire: (tx, ctx) => {
+            const ligne = tx.inserer('etablissements', ctx.etablissement(ctx.ids.A, 'A3', ctx.SIRETS.libreA1, { diffusion_partielle: true, code_commune: '69381', ville: 'Lyon' }));
+            return tx.modifier('etablissements', ligne.id, { code_commune: null });
+          },
+        },
       ],
       permises: [
         { titre: 'changer l\'adresse avec le SIRET (déménagement)', ecrire: modifier('A2', (ctx) => ({ siret: ctx.SIRETS.libreA2, adresse: '3 rue de la Paix', code_postal: '69001', code_commune: '69381', ville: 'Lyon' })) },
         {
           titre: 'changer l\'adresse d\'un établissement en diffusion partielle',
           avant: (ctx) => ecrire(ctx, modifier('A2', { diffusion_partielle: true })),
-          ecrire: modifier('A2', { adresse: '3 rue de la Paix', code_postal: '69001', ville: 'Lyon' }),
+          ecrire: modifier('A2', { adresse: '3 rue de la Paix', complement_adresse: 'Bâtiment B', code_postal: '69001' }),
         },
         {
           titre: 'changer l\'adresse en sortant de la diffusion partielle (l\'ancienne ligne y était)',
           avant: (ctx) => ecrire(ctx, modifier('A2', { diffusion_partielle: true })),
-          ecrire: modifier('A2', { diffusion_partielle: false, adresse: '3 rue de la Paix', code_postal: '69001', ville: 'Lyon' }),
+          ecrire: modifier('A2', { diffusion_partielle: false, adresse: '3 rue de la Paix', code_postal: '69001' }),
+        },
+        {
+          titre: 'changer la commune et la ville d\'un établissement en diffusion partielle avec le SIRET (déménagement)',
+          avant: (ctx) => ecrire(ctx, modifier('A2', { diffusion_partielle: true })),
+          ecrire: modifier('A2', (ctx) => ({ siret: ctx.SIRETS.libreA2, adresse: '2 quai du Port', code_postal: '13001', code_commune: '13201', ville: 'Marseille' })),
+        },
+        {
+          titre: 'écrire la même commune et la même ville d\'un établissement en diffusion partielle',
+          ecrire: (tx, ctx) => {
+            const ligne = tx.inserer('etablissements', ctx.etablissement(ctx.ids.A, 'A3', ctx.SIRETS.libreA1, { diffusion_partielle: true, code_commune: '69381', ville: 'Lyon' }));
+            return tx.modifier('etablissements', ligne.id, { code_commune: '69381', ville: 'Lyon', adresse: '3 rue de la Paix' });
+          },
         },
         { titre: 'écrire la même adresse', ecrire: modifier('A2', { adresse: null, ville: null }) },
         { titre: 'créer un établissement avec son adresse', ecrire: nouveau({ adresse: '1 rue du Port', code_postal: '75001', code_commune: '75101', ville: 'Paris' }) },

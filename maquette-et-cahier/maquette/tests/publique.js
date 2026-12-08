@@ -10,6 +10,9 @@
    remplacent depuis la console, et compte.creer refuse encore à un membre), l'Horloge n'a que maintenant, jourUtc
    et avancer, et le serveur des écrans ne donne du compteur qu'une copie gelée, sans remise à zéro ni compteur global ;
    seul window.__piliqi.compteur.remettre, en mode test de la page de travail, le remet à zéro (troisième contrôle).
+   Les écrans ne lisent de GESTES qu'une façade (D2) : la définition d'un geste n'y a que son nom et ses espaces, gelée,
+   jamais avant, cible ni action ; Services.insee.etablissements() ne prend aucun argument (D3) : elle rend la liste du
+   SIREN de la société de la session à qui crée un établissement, rien à un membre, et rien quand on lui passe un SIREN.
    Usage : node tests/publique.js piliqi-demo-publique.html piliqi-demo.html */
 const { chromium } = require('playwright');
 (async () => {
@@ -59,9 +62,21 @@ const { chromium } = require('playwright');
       try { definitionAvant.cible = () => null; } catch (e) { /* objet gelé */ }
       try { GESTES.definition = () => null; } catch (e) { /* objet gelé */ }
       const inviolable = Object.isFrozen(GESTES) && Object.isFrozen(definitionAvant) && GESTES.definition('compte.creer') === definitionAvant && definitionAvant.cible === cibleAvant;
+      /* D2 : la façade des écrans ne donne d'aucun geste que son nom et ses espaces, ni avant (la lecture du répertoire), ni cible, ni action. */
+      const creer = GESTES.definition('etablissement.creer');
+      const facade = {
+        creer: Object.keys(creer).sort().join(','),
+        sansAvant: !('avant' in creer) && typeof creer.avant === 'undefined',
+        gelee: Object.isFrozen(creer) && GESTES.definition('etablissement.creer') === creer,
+        toutes: GESTES.noms().filter(nom => Object.keys(GESTES.definition(nom)).sort().join(',') !== 'espaces,nom'),
+      };
+      /* D3 : la liste du répertoire se lit sans argument, pour la société de la session, par qui crée un établissement ; un SIREN passé ne rend rien. */
+      const societeDeLArrivee = Demonstration.comptes().find(c => c.uuid === Session.courante().compte).raison_sociale;
+      const insee = { proprietaire: Services.insee.etablissements().length, avecUnSiren: Services.insee.etablissements('007788995').length + Services.insee.etablissements('001122332').length, gelee: Object.isFrozen(Services.insee.etablissements()), societeDeLArrivee };
       const membre = comptes.find(c => c.role_societe === 'membre' && c.statut === 'actif' && c.type_societe === 'entreprise' && c.etablissements.length > 0);
       const connexion = await serveur('connexion.demonstration', { compte: membre.uuid });
       const ici = Session.courante();
+      insee.membre = Services.insee.etablissements().length;
       const creation = await serveur('compte.creer', { role: 'responsable', etablissement: ici.etablissement, nom: 'Nina Essai' }, { jeton: '6f1c2a3b-4d5e-4f60-8a7b-9c0d1e2f3a4b' });
       /* le compteur du serveur : les écrans le lisent en copie gelée et ne le remettent pas ; seul l'accès des tests le remet */
       const vue = serveur.appels();
@@ -80,6 +95,8 @@ const { chromium } = require('playwright');
       return {
         compteur,
         inviolable,
+        facade,
+        insee,
         refusApres: connexion.ok === true && ici.espace === 'etablissement' && creation.ok === false ? creation.refus.cle_message : JSON.stringify([connexion, ici, creation]),
         globaux,
         proprietes,
@@ -114,6 +131,8 @@ const { chromium } = require('playwright');
       verif(`la page ${nom}${adresse} a scellé le catalogue des gestes`, r.scelle === true && r.nonDeclare === true);
       verif(`la page ${nom}${adresse} : la console ne remplace ni la cible d'un geste ni le catalogue, et compte.creer refuse encore à un membre`, r.inviolable === true && r.refusApres === 'refus.autorisation', JSON.stringify([r.inviolable, r.refusApres]));
       verif(`la page ${nom}${adresse} n'ouvre des services simulés que la liste des établissements d'un SIREN au répertoire Sirene, gelée`, JSON.stringify(r.services) === JSON.stringify({ cles: ['insee'], insee: ['etablissements'], gele: true }), JSON.stringify(r.services));
+      verif(`la page ${nom}${adresse} : la façade de GESTES ne donne d'aucun geste que son nom et ses espaces, gelée, sans avant (D2)`, r.facade.creer === 'espaces,nom' && r.facade.sansAvant === true && r.facade.gelee === true && r.facade.toutes.length === 0, JSON.stringify(r.facade));
+      verif(`la page ${nom}${adresse} : Services.insee.etablissements() rend au propriétaire de MAISON FERRAND la liste de son SIREN, rien avec un SIREN passé, rien à un membre (D3)`, r.insee.societeDeLArrivee === 'MAISON FERRAND' && r.insee.proprietaire >= 2 && r.insee.avecUnSiren === 0 && r.insee.membre === 0 && r.insee.gelee === true, JSON.stringify(r.insee));
       verif(`la page ${nom}${adresse} n'ouvre de l'Horloge que maintenant, jourUtc et avancer`, JSON.stringify(r.horloge) === JSON.stringify(['avancer', 'jourUtc', 'maintenant']), JSON.stringify(r.horloge));
       verif(`la page ${nom}${adresse} : le serveur des écrans lit le compteur en copie gelée, sans le remettre ni l'ouvrir en global`, r.compteur.lecture === true && r.compteur.sansRemise === true && r.compteur.sansGlobal === true, JSON.stringify(r.compteur));
       verif(`la page ${nom}${adresse} : seul l'accès des tests remet le compteur, en mode test de la page de travail`, r.compteur.remiseDesTests === (nom === 'de travail' && adresse === '?test=1' ? true : null), JSON.stringify(r.compteur));

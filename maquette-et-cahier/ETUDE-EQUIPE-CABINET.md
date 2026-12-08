@@ -395,14 +395,14 @@ Texte prêt à recopier :
 - « à la fin d'un lien, les clients confiés de ce lien, effacés depuis le contexte du client » disparaît. Le dossier et son équipe restent au cabinet (RG-LI-10, RG-BD-07) ; l'accès aux pièces s'arrête avec le lien.
 - Journal des événements des établissements (S12) : « ces comptes, les établissements des clients de chacun » devient « les membres de l'équipe du dossier qui lisent les pièces ».
 
-**Noms pour la construction** (le plan repart d'un projet vide ; l'ancien code ne reste que dans l'historique de git) :
+**Noms pour la construction** (le plan part du code existant, décision de l'éditeur du 08/12/2026 : quand l'étude est acceptée, ces noms remplacent ceux du code existant, fichier par fichier, dans `cahier/8-reprise-du-code-existant/`) :
 - la catégorie du compte s'appelle « membre du cabinet », valeur `membre_cabinet` de `role_societe` ; aucune classe, ressource ni table ne porte plus « collaborateur » pour un compte ;
 - il n'y a plus de « clients confiés » : l'accès d'un membre à un client vient de son rôle dans l'équipe du dossier (`roles_dossier`) ;
 - les gardes en base des cabinets et des droits, et les tests des cabinets, portent sur les qualités, les dossiers et leurs rôles.
 
 **Double authentification** : elle reste celle de S79, obligatoire pour tout compte d'un cabinet ; C2 l'exige à chaque signature.
 
-### 5.3 Les tables de `cahier/2-base-de-donnees.md`
+### 5.3 Les tables de `cahier/2-base-de-donnees/`
 
 Toutes les tables ci-dessous sont des **données de la société du cabinet** (RG-BD-02) :
 - `societe_id` est le cabinet, non nul, avec une unicité (societe_id, id) ;
@@ -512,7 +512,7 @@ Non joignable : la page « Règles de signature des travaux des cabinets d'exper
 
 Sources du projet lues :
 - `cahier/1-cahier-des-charges.md` (sections 1, 2, 4, 5, 15, 16, 19, 21, 22, 27, 31) ;
-- `cahier/2-base-de-donnees.md` ;
+- `cahier/2-base-de-donnees/` ;
 - `COMPTES.md` ;
 - `CONTRADICTIONS.md` (Q2, réponses de l'éditeur, S11, S12, S40 à S43, S70 à S79, S127 à S129, S133, S137, S163) ;
 - `ECRANS.md` et `ETAT.md` ;

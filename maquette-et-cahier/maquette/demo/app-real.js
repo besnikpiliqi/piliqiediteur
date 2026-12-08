@@ -115,6 +115,7 @@ function fiModal(o) {
 function fiConfirm(o) { fiModal(Object.assign({ w: 'sm', icon: o.icon || 'h-ok', submit: o.submit || 'Confirmer' }, o)); }
 /* notification de Filament */
 function fiNotify(title, c = 'success', body = '') {
+  messagesDuCompteQuiRegarde();
   const icn = { success: 'h-ok', danger: 'h-x', warning: 'h-warn', info: 'h-info' }[c] || 'h-info';
   const el = document.createElement('div'); el.className = 'toast fi-nt ' + c; el.innerHTML = hi(icn.slice(2), 24) + `<div>${title}${body ? `<small>${body}</small>` : ''}</div>`;
   $('#toasts').appendChild(el); setTimeout(() => el.classList.add('out'), 4200); setTimeout(() => el.remove(), 4700);
@@ -175,6 +176,7 @@ function home(per) {
   return { v: 'home' };
 }
 function render() {
+  messagesDuCompteQuiRegarde();
   regNew();
   const p = qui();
   let r = route();

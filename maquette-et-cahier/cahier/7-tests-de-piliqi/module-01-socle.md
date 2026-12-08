@@ -5,8 +5,10 @@
 Ce fichier décrit chaque test de PILIQI que conçoit le module 1 de la maquette : chaque règle de la base et chaque clé
 de `cahier/6` qui n'est pas dans `tests-generaux.md`, chaque ligne du registre qui nomme ce fichier, chaque geste de
 `maquette/demo/base/gestes/m01.js` (permis, refusé, et ses variantes), chaque écran du module 1 et chacun de ses gestes
-en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et les décisions du coordinateur du
-08/12/2026 sur le rebranchement et les écarts du module 1. La forme d'une entrée est dans `0-lire-ce-cahier.md`.
+en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, la maquette corrigée après la revue du
+rebranchement (panneau hors de la portée, `etablissement.creer` qui lit le répertoire Sirene, gestes montrés égaux aux
+gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisions du coordinateur et de l'éditeur du
+08/12/2026. La forme d'une entrée est dans `0-lire-ce-cahier.md`.
 
 ## Données du module 1
 
@@ -23,9 +25,20 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
     'cessation' | 'cession')`, `->avecActivites([...])`, `->diffusionPartielle()`, `Societe::factory()->cabinet()`,
     `->suspendue()`, `->resiliee()`, `->revoquee()`, `->nonValidee()`, `User::factory()->suspendu()`, `->retire()`,
     `->parLeProprietaire()` (statut décidé par le propriétaire) ;
-  - le répertoire Sirene simulé (`App\Domain\Sirene\RepertoireSimule`, L09) et ses fiches tirées de
-    `fictif/numeros-fictifs.json` : un SIRET actif de A en métropole, un en Guyane (commune 97302), un à Mayotte (97611),
-    un à Saint-Martin (97801), un fermé, un en diffusion partielle, un NIC inconnu.
+  - le répertoire Sirene de l'INSEE, derrière l'interface `RepertoireSirene` (L09) : les tests de ce fichier passent
+    par son implémentation HTTP, et `Http::fake` répond à la place de l'INSEE, sur l'adresse exacte de chaque SIRET
+    demandé, avec `Http::preventStrayRequests()` (aucune autre requête ne part) ; l'adresse de l'API et la forme de sa
+    réponse sont celles de la documentation de l'API Sirene, que L09 fixe et recopie dans `tests/Fixtures/sirene/`
+    (état administratif, statut de diffusion, adresse, code postal, commune et son libellé, code d'activité et sa
+    nomenclature) ; un SIRET sans entrée répond « non trouvé » (inconnu au répertoire) ; `Http::assertSentCount` et
+    `Http::assertNothingSent` comptent les lectures. Les entrées reprennent le champ `repertoire` de
+    `fictif/numeros-fictifs.json`, rendues sous le SIREN de la société du test (A sauf mention), chacune avec un NIC
+    qui donne un SIRET à clé juste : une entrée active en métropole (celle de …00038 : « CAVE FERRAND », « 5 place des
+    Terreaux », 69001 Lyon, commune 69381, 47.25Z en NAF rév. 2), une en Guyane (celle de …00053 : Cayenne, commune
+    97302, 47.29Z), et sur le même modèle une à Mayotte (commune 97611) et une à Saint-Martin (commune 97801), une
+    fermée (celle de …00087 : « FERRAND CROIX-ROUSSE », 69004 Lyon, commune 69384), une active en diffusion partielle
+    (celle de …00095 : ni enseigne, ni voie, ni complément, ni code postal ; commune 69266, Villeurbanne ; 47.11G en
+    NAF 2025), et un NIC à clé juste sans entrée (inconnu au répertoire).
 - **`Tests\Browser\Support\JeuDesEcransDuModule1`** (L11, complété par L12 et L05) : les données des images acceptées
   (`en-cours/images-module-1/LISEZMOI.md`, tirées de `fictif/m01.js`), créées par les fabriques, jamais par le semis :
   - « SAS Maison Ferrand », SIREN fictif 007 788 995, propriétaire C. Ferrand ; ses établissements `LYO` « Lyon · Les
@@ -38,8 +51,10 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
     08/12/2026 lui donne cette case pour que l'image C5 mène au refus de l'accès à tous), M. Joseph (responsable de
     `LYO`, avec « Télécharger les documents »), P. Lucien (responsable de `FDF`), J. Marie-Rose (vendeur de `FDF`),
     D. Roux (vendeur de `LYO`, mot de passe encore son identifiant, 17 cases sur 51), A. Vidal (observateur de `LYO`,
-    8 sur 51) ; le répertoire simulé de son SIREN a en plus « Cave Ferrand · Terreaux » (…00038, 47.25Z, Lyon 1er,
-    69381) et « Cayenne » (…00053, 47.29Z, 97302), libres ;
+    8 sur 51) ; le répertoire Sirene de son SIREN, répondu par `Http::fake` comme dans le jeu d'isolation, a en plus
+    « Cave Ferrand · Terreaux » (…00038, 47.25Z, Lyon 1er, 69381) et « Cayenne » (…00053, 47.29Z, 97302), libres,
+    « Croix-Rousse » (…00087, fermé au répertoire) et « Villeurbanne » (…00095, en diffusion partielle, commune 69266,
+    47.11G en NAF 2025) ;
   - « SAS Mobile Express », propriétaire S. Haddad ; `PAR` (principal), `MTR`, `VIN` « Vincennes · Château » (« Revente
     d'articles » et « Objets d'occasion », commune 94080) ; L. Fontaine (administrateur de tous les établissements, avec
     les autorisations de la société de ce rôle), H. Perrin (responsable de `MTR`), T. Girard (vendeur de `VIN`, avec
@@ -75,16 +90,16 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   (`paiements-et-avoirs.md`, « Les autres gestes sont protégés par leur état »).
 - **Marques** (`cahier/5`, 1.5) : « Attend le choix de l'éditeur : … », « Attend l'écran de la maquette : … »,
   « Entrée : … » ; une entrée marquée s'écrit telle quelle et se reprend quand le choix, l'écran ou l'entrée arrive.
-  Les pages suivent `ecrans.md` : un écran de l'espace courant que le compte n'a pas ouvre « Cette page n'est pas
-  ouverte à votre compte. » ; une fiche, un panneau ou un écran d'un établissement hors de la portée, d'une autre
-  société ou d'une ligne absente ouvre « Page introuvable », sans rien montrer de lui (ni nom, ni code, ni territoire,
-  ni menu). Le seul libellé de la première page est une question posée à l'éditeur (`cahier/5`, 2.5, L05, L06, L10,
-  S105, écrit « Accès refusé ») : les entrées qui l'attendent portent la marque « Attend le choix de l'éditeur » ;
-  aucune autre n'en dépend.
-- **Ce que PILIQI doit faire** : chaque entrée décrit ce que les règles demandent à PILIQI, même où la maquette
-  d'aujourd'hui fait autrement ; les écarts relevés par la revue indépendante du rebranchement (panneau d'un autre
-  établissement, `etablissement.creer` qui prend tout au répertoire Sirene, gestes montrés égaux aux gestes acceptés,
-  identifiant, erreurs inattendues) sont décrits tels que la maquette les corrigera.
+- **Pages refusées** (décision de l'éditeur du 08/12/2026, `ecrans.md`) : un écran de l'espace courant que le compte
+  n'a pas ouvre la page « Cette page n'est pas ouverte à votre compte. » (`page.pas_ouverte`, réponse 403) ; une fiche,
+  un panneau ou un écran d'un autre établissement, d'une autre société ou d'une ligne qui n'existe pas ouvre la même
+  page « Page introuvable » (`page.introuvable`, réponse 404), sans rien montrer de lui (ni nom, ni code, ni
+  territoire, ni menu), la barre latérale restant celle de l'espace de la session ; aucune page ne s'intitule « Accès
+  refusé ».
+- **Ce que PILIQI doit faire** : chaque entrée décrit ce que les règles demandent à PILIQI. La maquette corrigée fait
+  de même pour les écarts relevés par la revue indépendante du rebranchement (panneau d'un autre établissement,
+  `etablissement.creer` qui lit le répertoire Sirene, gestes montrés égaux aux gestes acceptés, identifiant, erreurs
+  inattendues) ; une entrée qui demande à PILIQI plus que la maquette le dit dans son « Résultat attendu ».
 - **Démonstration seule** : la connexion de la démonstration (`connexion.demonstration`) et le sélecteur « Qui
   regarde » n'existent que dans la maquette publique : aucun test de PILIQI.
 
@@ -1131,7 +1146,7 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
 
 ### `tests/Feature/Tenancy/ReglesDeLaBase/EtablissementTest` · `test_etablissements_code_activite_et_nomenclature`
 
-- **Lot** : L03 (création de la table) ; le lot du geste qui écrira la colonne ajoute son test de geste.
+- **Lot** : L03.
 - **Groupe** : aucun.
 - **Règles protégées** :
   - `cahier/2` · `etablissements.etablissements_code_activite_et_nomenclature`
@@ -1579,7 +1594,9 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - Le geste refuse avant la base avec `refus.etablissements.adresse_du_repertoire` (« L’adresse, la commune et le
     code postal de l’établissement sont ceux du répertoire Sirene : ils ne se modifient pas ici. Un déménagement passe
     par un changement de SIRET. ») : `tests/Feature/Tenancy/ModifierUnEtablissementTest` ·
-    `test_adresse_du_repertoire_hors_diffusion_partielle`.
+    `test_adresse_du_repertoire_hors_diffusion_partielle` ; `tests/Feature/Tenancy/CreerUnEtablissementTest` ·
+    `test_adresse_du_repertoire_hors_diffusion_partielle` ; `tests/Feature/Tenancy/CreerUnEtablissementTest` ·
+    `test_champs_du_repertoire_refuses_de_l_ecran`.
 - **Variantes d'isolation** : sans objet : la règle ne lit que la ligne écrite et sa propre société.
 
 ### `tests/Feature/Authorization/ReglesDeLaBase/UserTest` · `test_users_pkey`
@@ -5482,10 +5499,7 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
 - **Résultat attendu** :
   - AT et AS : `refus.autorisation` (autorisation `proprietaire`, « Votre compte n’a pas l’autorisation « Propriétaire
     de la société ». »), HTTP 403 ; R, V, O, qui n'ont pas l'espace de la société : `page.pas_ouverte` (« Cette page
-    n’est pas ouverte à votre compte. »), HTTP 403 (Attend le choix de l'éditeur, pour le seul libellé de cette page
-    (écran non ouvert de l'espace courant) : `cahier/5` (2.5, L05, L06, L10, S105) écrit « Accès refusé » ; le test
-    suit `ecrans.md` (« Cette page n'est pas ouverte à votre compte. ») jusqu'au choix. Une fiche ou un établissement
-    hors de la portée reste « Page introuvable », sans marque.) ; base inchangée.
+    n’est pas ouverte à votre compte. »), HTTP 403 ; base inchangée.
 - **Variantes d'isolation** :
   - Compte d'un cabinet (L46 ajoute la variante) : CP et CS du cabinet C, lié à A, tentent la création d'un
     administrateur sur une ligne de A depuis l'espace du cabinet : `page.introuvable` (« Page introuvable. »), HTTP
@@ -6658,12 +6672,14 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - `comptes-et-equipe.md` · Un responsable gère (crée, coche, modifie, suspend, réactive,
 - **Données de départ** :
   - `JeuDIsolation` du module 1 (en tête de ce fichier).
-- **Geste** : chaque compte ouvre « Équipe de l'établissement » de A1 et la fiche de V, R, AS dans « Comptes » ; lire
-  la réponse HTML et JSON.
+- **Geste** : chaque compte ouvre « Équipe de l'établissement » de A1, son profil et la fiche de V, R, AS dans «
+  Comptes » ; lire la réponse HTML et JSON.
 - **Résultat attendu** :
-  - V voit son identifiant ; P voit tous ceux de A ; R voit ceux de V et de O, pas celui d'AS ni d'un autre
-    responsable ; AT et AS ne voient aucun identifiant à l'écran, ni dans la réponse (pas même masqué dans le HTML) ;
-    un expert-comptable de la société ne voit le sien que sur la page du lien de son mot de passe.
+  - Chacun voit le sien (profil, sa carte, sa fiche) ; P voit tous ceux de A ; R voit ceux de V et de O, pas celui
+    d'AS ni d'un autre responsable ; AT et AS ne voient que le leur : aucun autre identifiant à l'écran ni dans la
+    réponse (pas même masqué dans le HTML), hors la confirmation de « Afficher l'identifiant »
+    (`AfficherLIdentifiantTest`) ; un expert-comptable de la société ne découvre le sien que sur la page du lien de
+    son mot de passe, une fois ce mot de passe choisi.
   - Aucun identifiant dans un document, un e-mail, le journal d'audit ni un journal technique (lus après le geste).
 - **Variantes d'isolation** :
   - Autre établissement : R, sur la fiche de V2 de A2 : `page.introuvable` (« Page introuvable. »), HTTP 404, la même
@@ -6678,37 +6694,39 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
 - **Groupe** : aucun.
 - **Règles protégées** :
   - `comptes-et-equipe.md` · Il ne se montre qu'à la personne, au
+  - `comptes-et-equipe.md` · La recherche d'un compte par son identifiant ne
 - **Données de départ** :
   - `JeuDIsolation` du module 1 (en tête de ce fichier).
-- **Geste** : R, puis AT, tapent l'identifiant exact de V, puis celui d'AS, dans « Nom ou identifiant » de l'équipe et
-  de « Comptes ».
+- **Geste** : R, puis AT, puis P tapent l'identifiant exact de V, puis celui d'AS, puis le leur, dans « Nom ou
+  identifiant » de l'équipe et de « Comptes » ; AT recommence après avoir demandé à voir l'identifiant de V.
 - **Résultat attendu** :
   - R trouve V par son identifiant ; R ne trouve pas AS par le sien (aucune ligne, comme un identifiant absent) ; AT
-    ne trouve personne par un identifiant (il cherche par le nom) ; la recherche ne laisse deviner aucun identifiant
-    qu'elle ne montre pas (décision du coordinateur du 08/12/2026).
+    ne trouve par un identifiant que lui-même, ni V ni AS, même après sa demande de voir celui de V (la demande montre
+    l'identifiant une fois, sans le lui faire lire ensuite) ; P trouve V et AS ; la recherche ne laisse deviner aucun
+    identifiant qu'elle ne montre pas (décision du coordinateur du 08/12/2026).
 - **Variantes d'isolation** :
   - Autre société : P de A tape l'identifiant de P de B : aucune ligne, comme un identifiant absent ; rien ne laisse
     deviner que ce compte existe.
 
 ### `tests/Feature/Authorization/IdentifiantDeConnexionTest` · `test_administrateur_voit_l_identifiant_par_un_geste_inscrit`
 
-- **Lot** : L12
+- **Lot** : L12 ; L46 ajoute la variante du cabinet ; L50 celle de l'expert-comptable déclaré.
 - **Groupe** : aucun.
 - **Règles protégées** :
   - `comptes-et-equipe.md` · Il ne se montre qu'à la personne, au
+  - `comptes-et-equipe.md` · Un administrateur ne demande à voir que l'identifiant
 - **Données de départ** :
   - `JeuDIsolation` du module 1 (en tête de ce fichier) ; AT avec `societe.acces.redonner`.
-- **Geste** : AT crée le compte V3, redonne l'accès à O absent, puis clique « Afficher l'identifiant » sur la fiche de
-  V (écran « Comptes », dans le style de la maquette unique, geste audité comme l'ancien `memident`).
+- **Geste** : AT crée le compte V3, redonne l'accès à O absent, puis demande à voir l'identifiant de V par `POST
+  /societe/{societe}/comptes/{compte}/identifiant` (espace de la société ; route proposée par ce cahier, que
+  `cahier/5` ne place pas encore) ; puis cherche l'identifiant de V par tout autre chemin.
 - **Résultat attendu** :
-  - L'identifiant est montré à AT par chacun de ces trois gestes, et chacun s'inscrit au journal d'audit de A1 (le
-    troisième sous l'événement que la correction de la maquette donne au geste, comme l'ancien `memident`, sans
-    l'identifiant lui-même) ; il n'est montré à un administrateur par aucun autre chemin : ni la liste « Comptes », ni
-    la fiche avant le geste, ni l'équipe, ni une réponse JSON, ni le HTML masqué.
-  - « Afficher l'identifiant » n'est montré qu'à un administrateur, pour un compte de sa portée ; P, la personne
-    elle-même et R (pour V et O de A1) le lisent sans geste ; R qui appelle la route du geste sur AS :
-    `refus.autorisation` (autorisation `proprietaire`, « Votre compte n’a pas l’autorisation « Propriétaire de la
-    société ». »), HTTP 403.
+  - L'identifiant est montré à AT par chacun de ces trois gestes, dans leur seule confirmation, et chacun s'inscrit au
+    journal d'audit de A1 (`membre_cree`, `acces_redonne`, `identifiant_affiche`), sans l'identifiant lui-même.
+  - Il n'est montré à un administrateur par aucun autre chemin : ni la liste « Comptes », ni la fiche avant ou après
+    le geste, ni l'équipe, ni une réponse JSON, ni le HTML masqué.
+  - R, depuis le panneau de A1, qui appelle la route du geste : `page.pas_ouverte` (« Cette page n’est pas ouverte à
+    votre compte. »), HTTP 403 (R lit déjà ceux de V et de O, et n'a pas l'espace de la société).
 - **Variantes d'isolation** :
   - Autre établissement : AS, sur la fiche de V2 de A2 : `page.introuvable` (« Page introuvable. »), HTTP 404, la même
     réponse qu'un uuid qui n'existe pas, avant tout contrôle d'autorisation ; rien ne dit que la ligne existe.
@@ -6718,9 +6736,118 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
     sur une ligne de A depuis l'espace du cabinet : `page.introuvable` (« Page introuvable. »), HTTP 404, la même
     réponse qu'un uuid qui n'existe pas ; aucun compte d'un cabinet n'ouvre l'espace de la société ni un établissement
     de A.
-  - Expert-comptable déclaré (L50 ajoute la variante) : EC de B tente « Afficher l'identifiant » dans l'espace de la
-    société de B : une ligne hors de sa portée rend `page.introuvable` (« Page introuvable. »), HTTP 404, la même
-    réponse qu'un uuid qui n'existe pas ; dans sa portée, le refus d'autorisation du geste ; rien de B n'est écrit.
+  - Expert-comptable déclaré (L50 ajoute la variante) : EC de B demande l'identifiant d'un vendeur de B par la même
+    route : `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; le
+    sien : `refus.comptes.identifiant_deja_lu` (« Cet identifiant se lit déjà sur la fiche du compte. ») ; rien n'est
+    inscrit au journal de B.
+
+### `tests/Feature/Authorization/AfficherLIdentifiantTest` · `test_un_administrateur_le_demande_inscrit_au_journal_sans_la_valeur`
+
+- **Lot** : L12 ; L46 ajoute la variante du cabinet ; L50 celle de l'expert-comptable déclaré.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · Il ne se montre qu'à la personne, au
+  - `comptes-et-equipe.md` · Un administrateur ne demande à voir que l'identifiant
+- **Données de départ** :
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; le mot de passe de O choisi
+    (`mot_de_passe_est_l_identifiant` faux), comme celui de R.
+- **Geste** : AS demande à voir l'identifiant de O par `POST /societe/{societe}/comptes/{compte}/identifiant` (espace
+  de la société ; route proposée par ce cahier, que `cahier/5` ne place pas encore) ; AT celui de R ; AT celui de O
+  deux fois ; P retire O, puis AT redemande le sien.
+- **Résultat attendu** :
+  - Chaque fois : la réponse et la confirmation `confirmation.compte.afficher_identifiant` (« Identifiant de <nom> :
+    <identifiant>. Votre demande est inscrite au journal d’audit. ») portent le nom et l'identifiant, rien d'autre ;
+    une entrée `identifiant_affiche` au journal d'audit de A1 (catégorie `acces`, auteur, compte visé, établissement
+    du compte, sans valeur avant ni après) ; deux demandes, deux entrées ; un compte retiré se demande comme un autre.
+  - Le mot de passe de O choisi : aucune notification ; l'identifiant n'apparaît ni dans `journal_audit`, ni dans
+    `traces_audit`, ni dans `notifications`, ni dans le journal technique (`Log::spy`), ni dans aucun e-mail
+    (`Mail::fake`, rien d'envoyé).
+  - Le geste ne porte pas de jeton : chaque demande s'inscrit (il n'écrit qu'au journal d'audit et, le cas échéant,
+    une notification).
+- **Variantes d'isolation** :
+  - Compte d'un cabinet (L46 ajoute la variante) : CP et CS du cabinet C, lié à A, tentent « Afficher l'identifiant »
+    sur une ligne de A depuis l'espace du cabinet : `page.introuvable` (« Page introuvable. »), HTTP 404, la même
+    réponse qu'un uuid qui n'existe pas ; aucun compte d'un cabinet n'ouvre l'espace de la société ni un établissement
+    de A.
+  - Expert-comptable déclaré (L50 ajoute la variante) : EC de B demande l'identifiant d'un vendeur de B par la même
+    route : `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; le
+    sien : `refus.comptes.identifiant_deja_lu` (« Cet identifiant se lit déjà sur la fiche du compte. ») ; rien n'est
+    inscrit au journal de B.
+
+### `tests/Feature/Authorization/AfficherLIdentifiantTest` · `test_le_proprietaire_est_prevenu_quand_le_mot_de_passe_est_encore_l_identifiant`
+
+- **Lot** : L12
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · Il ne se montre qu'à la personne, au
+  - `comptes-et-equipe.md` · Un administrateur ne demande à voir que l'identifiant
+- **Données de départ** :
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; V jamais connecté, son mot de passe encore son identifiant ;
+    O avec un mot de passe choisi.
+- **Geste** : AT demande à voir l'identifiant de V par `POST /societe/{societe}/comptes/{compte}/identifiant` (espace
+  de la société ; route proposée par ce cahier, que `cahier/5` ne place pas encore), puis celui de O.
+- **Résultat attendu** :
+  - V : une notification `notification.identifiant_affiche` à P seul, de paramètres `{nom, auteur}` seulement
+    (`notification.identifiant_affiche` (« <auteur> a affiché l’identifiant de <nom>, dont le mot de passe est encore
+    l’identifiant. »)) ; la notification ne porte pas l'identifiant ; `mot_de_passe_est_l_identifiant` de V reste
+    vrai.
+  - O : aucune notification.
+  - Dans les deux cas, l'identifiant n'apparaît ni dans `journal_audit`, ni dans `traces_audit`, ni dans
+    `notifications`, ni dans le journal technique (`Log::spy`), ni dans aucun e-mail (`Mail::fake`, rien d'envoyé).
+- **Variantes d'isolation** :
+  - Autre compte : ni AT, ni AS, ni V, ni R ne reçoivent la notification ; P de B n'en reçoit aucune.
+
+### `tests/Feature/Authorization/AfficherLIdentifiantTest` · `test_identifiant_deja_lu`
+
+- **Lot** : L12 ; L50 ajoute le cas de l'expert-comptable déclaré.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · Il ne se montre qu'à la personne, au
+  - `comptes-et-equipe.md` · Un administrateur ne demande à voir que l'identifiant
+- **Données de départ** :
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; dès L50, EC de B.
+- **Geste** : Par `POST /societe/{societe}/comptes/{compte}/identifiant` (espace de la société ; route proposée par ce
+  cahier, que `cahier/5` ne place pas encore) : AT demande le sien ; AS le sien ; P demande celui de V, puis celui de
+  AT ; EC de B demande le sien.
+- **Résultat attendu** :
+  - Chaque fois : `refus.comptes.identifiant_deja_lu` (« Cet identifiant se lit déjà sur la fiche du compte. »), HTTP
+    422 ; rien n'est inscrit au journal, aucune notification ; qui lit déjà l'identifiant n'a rien à demander.
+- **Variantes d'isolation** : sans objet : le refus ne vise que des comptes que le demandeur lit déjà.
+
+### `tests/Feature/Authorization/AfficherLIdentifiantTest` · `test_hors_de_la_portee_introuvable`
+
+- **Lot** : L12 ; L46 ajoute la variante du cabinet ; L50 celle de l'expert-comptable déclaré.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · Il ne se montre qu'à la personne, au
+  - `comptes-et-equipe.md` · Un administrateur ne demande à voir que l'identifiant
+  - `comptes-et-equipe.md` · Un responsable gère (crée, coche, modifie, suspend, réactive,
+- **Données de départ** :
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; dès L50, EC de B.
+- **Geste** : Par `POST /societe/{societe}/comptes/{compte}/identifiant` (espace de la société ; route proposée par ce
+  cahier, que `cahier/5` ne place pas encore) : AT demande l'identifiant de AS (un autre administrateur), puis de P ;
+  AS celui de V2 (A2, hors de sa portée) ; AT celui de V de B ; AT l'`id` interne de V à la place de son uuid ; EC de
+  B celui d'un vendeur de B ; puis R, depuis le panneau de A1, celui de V ; puis un visiteur sans session.
+- **Résultat attendu** :
+  - AS, P, V2, V de B, l'`id` interne, EC : `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse
+    qu'un uuid qui n'existe pas ; rien n'est inscrit au journal, aucune notification ; la réponse ne dit pas si le
+    compte existe.
+  - R depuis le panneau : `page.pas_ouverte` (« Cette page n’est pas ouverte à votre compte. »), HTTP 403 ; le geste
+    ne vit que dans l'espace de la société.
+  - Le visiteur sans session : renvoyé à la connexion, rien n'est inscrit.
+- **Variantes d'isolation** :
+  - Autre établissement : AS, sur l'identifiant de V2 de A2 : `page.introuvable` (« Page introuvable. »), HTTP 404, la
+    même réponse qu'un uuid qui n'existe pas, avant tout contrôle d'autorisation ; rien ne dit que la ligne existe.
+  - Autre société : P de B vise l'identifiant de V de A par son uuid : `page.introuvable` (« Page introuvable. »),
+    HTTP 404, la même réponse qu'un uuid qui n'existe pas ; rien de A n'est écrit ni lu.
+  - Compte d'un cabinet (L46 ajoute la variante) : CP et CS du cabinet C, lié à A, tentent « Afficher l'identifiant »
+    sur une ligne de A depuis l'espace du cabinet : `page.introuvable` (« Page introuvable. »), HTTP 404, la même
+    réponse qu'un uuid qui n'existe pas ; aucun compte d'un cabinet n'ouvre l'espace de la société ni un établissement
+    de A.
+  - Expert-comptable déclaré (L50 ajoute la variante) : EC de B demande l'identifiant d'un vendeur de B par la même
+    route : `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; le
+    sien : `refus.comptes.identifiant_deja_lu` (« Cet identifiant se lit déjà sur la fiche du compte. ») ; rien n'est
+    inscrit au journal de B.
 
 ### `tests/Feature/Authorization/MotDePasseTest` · `test_au_moins_8_caracteres`
 
@@ -7354,10 +7481,7 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
 - **Résultat attendu** :
   - Dans A1 : toutes les cases sans case cochée (sauf les trois du propriétaire) ; dans A2 : aucune ; aucune
     autorisation de la société ; l'espace de la société : `page.pas_ouverte` (« Cette page n’est pas ouverte à votre
-    compte. »), HTTP 403 (Attend le choix de l'éditeur, pour le seul libellé de cette page (écran non ouvert de
-    l'espace courant) : `cahier/5` (2.5, L05, L06, L10, S105) écrit « Accès refusé » ; le test suit `ecrans.md` («
-    Cette page n'est pas ouverte à votre compte. ») jusqu'au choix. Une fiche ou un établissement hors de la portée
-    reste « Page introuvable », sans marque.).
+    compte. »), HTTP 403.
 - **Variantes d'isolation** :
   - Autre établissement : R, sur A2 de A2 : `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse
     qu'un uuid qui n'existe pas, avant tout contrôle d'autorisation ; rien ne dit que la ligne existe.
@@ -7429,7 +7553,9 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
 - **Données de départ** :
   - `JeuDIsolation` du module 1 (en tête de ce fichier).
   - Fournisseur de données : chaque geste du module 1 et l'autorisation qu'il demande (la matrice de `gestes.test.js`
-    de la maquette, « matrice : … ») ; pour chacun, un compte dans la portée qui n'a que cette autorisation en moins.
+    de la maquette, « matrice : … »), `compte.afficher_identifiant` compris (permis à AT et AS pour un membre de leur
+    portée, `refus.comptes.identifiant_deja_lu` à P, la page introuvable à tout autre compte de la société) ; pour
+    chacun, un compte dans la portée qui n'a que cette autorisation en moins.
 - **Geste** : le compte appelle la route du geste.
 - **Résultat attendu** :
   - Chaque fois : `refus.autorisation` (« Votre compte n’a pas l’autorisation « <libellé de l'autorisation du geste>
@@ -7449,14 +7575,11 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
 - **Données de départ** :
   - `JeuDIsolation` du module 1 (en tête de ce fichier).
   - Fournisseur de données : chaque geste du module 1 et ses espaces (`compte.creer` : société et établissement ;
-    `administrateur.creer` : société ; `etablissement.creer` : société et cabinet ; …).
+    `administrateur.creer` : société ; `etablissement.creer` : société et cabinet ; `compte.afficher_identifiant` :
+    société seule ; …).
 - **Geste** : appeler chaque geste depuis un espace qui n'est pas le sien (une route d'un autre panneau).
 - **Résultat attendu** :
   - Chaque fois : `page.pas_ouverte` (« Cette page n’est pas ouverte à votre compte. »), HTTP 403 ; rien n'est écrit.
-  - Attend le choix de l'éditeur, pour le seul libellé de cette page (écran non ouvert de l'espace courant) :
-    `cahier/5` (2.5, L05, L06, L10, S105) écrit « Accès refusé » ; le test suit `ecrans.md` (« Cette page n'est pas
-    ouverte à votre compte. ») jusqu'au choix. Une fiche ou un établissement hors de la portée reste « Page
-    introuvable », sans marque.
 - **Variantes d'isolation** :
   - Compte d'un cabinet (L46 ajoute la variante) : CP et CS du cabinet C, lié à A, tentent un geste de la société sur
     une ligne de A depuis l'espace du cabinet : `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse
@@ -7519,10 +7642,6 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
 - **Résultat attendu** :
   - Chaque fois : `page.pas_ouverte` (« Cette page n’est pas ouverte à votre compte. »), HTTP 403 ; la session ne
     change pas.
-  - Attend le choix de l'éditeur, pour le seul libellé de cette page (écran non ouvert de l'espace courant) :
-    `cahier/5` (2.5, L05, L06, L10, S105) écrit « Accès refusé » ; le test suit `ecrans.md` (« Cette page n'est pas
-    ouverte à votre compte. ») jusqu'au choix. Une fiche ou un établissement hors de la portée reste « Page
-    introuvable », sans marque.
 - **Variantes d'isolation** : sans objet : l'espace ne lit que le compte connecté.
 
 ### `tests/Feature/Tenancy/PorteeDesGestesTest` · `test_ligne_hors_de_la_portee_introuvable`
@@ -7535,8 +7654,9 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - `isolation-et-lectures.md` · Chaque société est strictement isolée des autres, et
 - **Données de départ** :
   - `JeuDIsolation` du module 1 (en tête de ce fichier).
-  - Fournisseur de données : chaque geste du module 1 qui vise une ligne (compte, établissement, notification), avec
-    quatre désignations : une ligne de B, une ligne de A2 pour AS, un uuid absent, l'`id` de la ligne.
+  - Fournisseur de données : chaque geste du module 1 qui vise une ligne (compte, établissement, notification ;
+    `compte.afficher_identifiant` compris), avec quatre désignations : une ligne de B, une ligne de A2 pour AS, un
+    uuid absent, l'`id` de la ligne.
 - **Geste** : appeler la route du geste avec chaque désignation.
 - **Résultat attendu** :
   - Chaque fois : `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas,
@@ -7562,7 +7682,77 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
 - **Résultat attendu** :
   - La seconde demande rend le refus de son état, ou ne change rien ; jamais deux écritures, deux entrées au journal
     ni deux notifications.
+  - Seule exception : `compte.afficher_identifiant`, qui n'écrit qu'au journal d'audit : chaque demande est une
+    nouvelle demande de voir l'identifiant, deux demandes donnent deux entrées `identifiant_affiche` (et deux
+    notifications au propriétaire tant que le mot de passe est encore l'identifiant).
 - **Variantes d'isolation** : sans objet : chaque demande ne lit que sa propre ligne.
+
+### `tests/Feature/Authorization/GestesProposesTest` · `test_chaque_geste_propose_est_accepte`
+
+- **Lot** : L11 (gestes sur un établissement et dans la société) ; L12 (gestes sur un compte) ; chaque lot ajoute ses
+  gestes.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `ecrans.md` · Le menu de l'espace de la société ne
+  - `demonstration.md` · Ses règles sont celles de PILIQI : chaque
+  - `ecrans.md` · Un écran de l'espace courant que le compte
+  - `comptes-et-equipe.md` · Il ne se montre qu'à la personne, au
+  - `isolation-et-lectures.md` · Une donnée d'un établissement qui dit quelque chose
+- **Données de départ** :
+  - `JeuDesEcransDuModule1` (« Données du module 1 ») : chaque compte des données fictives du module 1 dans chacun de
+    ses espaces (une session par compte et par espace ; celles du compte suspendu et du compte retiré ne tiennent pas)
+    ; pour chaque société, une entrée active du répertoire libre dans PILIQI (`Http::fake`).
+  - Les gestes proposés sont ceux que la policy commune aux écrans et aux routes (L04, L06) rend pour la session : sur
+    un compte (« Nommer responsable », « Redonner l'accès », « Suspendre », « Réactiver », « Retirer », « Réintégrer
+    », le passage de vendeur à observateur et inversement (« Rôle et autorisations »), « Afficher l'identifiant », les
+    cases quand au moins une se change pour l'auteur) ; sur un établissement (créer un vendeur, un observateur, un
+    responsable, fermer, rouvrir, « Je vends moi-même ici », activités, nom, code) ; dans la société (créer un
+    établissement).
+- **Geste** : pour chaque session, chaque compte et chaque établissement de sa société, puis un compte et un
+  établissement d'une autre société : lire les gestes proposés (les boutons et les entrées des menus ⋯ que la page
+  rend), puis appeler la route de chaque geste proposé avec une saisie valable (le mot de passe de la session, le
+  motif `temporaire`, le même nom, les mêmes activités, la même case recochée).
+- **Résultat attendu** :
+  - Chaque geste proposé est accepté par le serveur ; chaque geste accepté était proposé ; chaque geste a, sur ces
+    données, au moins une tentative acceptée et une refusée.
+  - « Afficher l'identifiant » n'est proposé qu'à un administrateur, sur un compte de membre de sa portée, dans
+    l'espace de la société ; à P, à la personne elle-même et à R (pour ses vendeurs et ses observateurs), qui lisent
+    l'identifiant, jamais.
+  - Aucun écran ne déduit un droit du nom d'un rôle : la recherche dans `resources/` et `app/` ne trouve aucune
+    condition d'affichage sur un rôle, seulement l'appel de la policy.
+- **Variantes d'isolation** :
+  - Autre société : un compte et un établissement d'une autre société ne donnent aucun geste, et leur route rend
+    `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas.
+  - Autre établissement : AS ne se voit proposer aucun geste sur un compte ni un établissement de A2.
+
+### `tests/Feature/Authorization/GestesProposesTest` · `test_chaque_geste_refuse_est_cache`
+
+- **Lot** : L11 (gestes sur un établissement et dans la société) ; L12 (gestes sur un compte) ; chaque lot ajoute ses
+  gestes.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `ecrans.md` · Le menu de l'espace de la société ne
+  - `demonstration.md` · Ses règles sont celles de PILIQI : chaque
+  - `ecrans.md` · Un écran de l'espace courant que le compte
+  - `comptes-et-equipe.md` · Autorisé à créer les établissements (avec l'accès à
+  - `societe-et-etablissements.md` · Il a un code court, unique dans la
+- **Données de départ** :
+  - Le même jeu ; L. Ferrand (administrateur de `FDF` seul, avec `societe.acces.redonner` et
+    `societe.etablissements.gerer`, sans l'accès à tous) reçoit en plus `societe.responsables.nommer`.
+- **Geste** : pour chaque session, chaque compte et chaque établissement : appeler la route de chaque geste que la
+  page ne propose pas, avec la même saisie valable ; puis lire les pages de L. Ferrand ; puis lire les gestes d'un
+  compte, d'un établissement et de la société sans session.
+- **Résultat attendu** :
+  - Chaque geste que la page ne propose pas est refusé par le serveur (refus d'autorisation, refus de l'état, page
+    introuvable ou page pas ouverte), rien n'étant écrit ; la page ne le rend ni caché ni grisé dans le HTML.
+  - L. Ferrand : sur `FDF`, seulement la création d'un compte de responsable, la fermeture et le nom ; ni le code ni
+    les activités (l'accès à tous manque) ; sur `LYO`, hors de sa portée, aucun geste ; dans la société, pas « Créer
+    un établissement » ; chacun de ces gestes cachés est refusé par sa route.
+  - Sans session : aucun geste sur un compte, un établissement ni dans la société ; chaque route renvoie à la
+    connexion.
+- **Variantes d'isolation** :
+  - Ce test est lui-même la variante : chaque compte de chaque société des données fictives, sur les lignes de sa
+    société, de ses établissements et d'une autre société.
 
 ### `tests/Feature/Authorization/ReferentielDesAutorisationsTest` · `test_referentiels_ecrits_par_leur_migration`
 
@@ -7594,27 +7784,33 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - `societe-et-etablissements.md` · Chacun garde sa caisse, ses stocks, ses ventes,
   - `societe-et-etablissements.md` · Il a un code court, unique dans la
   - `cahier/2` · `etablissements.etablissements_code_activite_et_nomenclature`
+  - `cahier/2` · `etablissements.etablissements_adresse_du_repertoire`
 - **Données de départ** :
-  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; A validée ; `App\Domain\Sirene\RepertoireSimule` avec la
-    fiche du répertoire simulé « Cave Ferrand · Terreaux » (…00038, « 5 place des Terreaux », 69001, Lyon, commune
-    69381, 47.25Z en NAF rév. 2, active), inscrite sous le SIREN de A.
-- **Geste** : P choisit la tuile de la fiche et appelle `POST /societe/{societe}/etablissements` (espace de la société
-  ; `POST /cabinet/etablissements` dans un cabinet) ; le client n'envoie que le NIC (ou le SIRET d'une tuile du
-  répertoire), le nom, le code, les activités, l'e-mail, « Je vends moi-même ici » avec le mot de passe, et la ligne
-  de rue en diffusion partielle.
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; A validée ; le répertoire Sirene répondu par `Http::fake` («
+    Données du module 1 ») avec l'entrée active « CAVE FERRAND » (…00038 sous le SIREN de A : « 5 place des Terreaux
+    », 69001, Lyon, commune 69381, 47.25Z en NAF rév. 2).
+- **Geste** : P choisit la tuile de cette entrée et appelle `POST /societe/{societe}/etablissements` (espace de la
+  société ; `POST /cabinet/etablissements` dans un cabinet) ; le client n'envoie que le SIRET (tapé dans « Saisir un
+  NIC » ou celui d'une tuile), le nom, le code, les activités, l'e-mail, « Je vends moi-même ici » avec le mot de
+  passe, et, en diffusion partielle seulement, la voie et le complément d'adresse (ici : nom « Cave Ferrand · Terreaux
+  », code `cav`, « Revente d'articles », e-mail « Terreaux@Exemple.fr »).
 - **Résultat attendu** :
-  - Un établissement de A : SIRET = SIREN de A + NIC ; adresse, code postal, ville, commune, territoire (`metropole`),
-    code d'activité et nomenclature (`47.25Z`, `naf_rev2`) recopiés de la fiche du répertoire, jamais de la demande ;
-    `etablissement_verifie_le` à l'instant du geste (UTC) ; `est_etablissement_principal` faux (A en a déjà un) ; nom
-    et code saisis, le code en majuscules ; activités cochées ; barème, délais de relance, délai de paiement et
-    mentions par défaut de PILIQI.
+  - Un établissement de A : SIRET = SIREN de A + NIC 00038 ; adresse « 5 place des Terreaux », complément vide, code
+    postal 69001, commune 69381, ville « Lyon », territoire `metropole`, code d'activité `47.25Z` et nomenclature
+    `naf_rev2`, `diffusion_partielle` faux, tous recopiés de l'entrée que le serveur lit à l'API, jamais de la demande
+    ; `etablissement_verifie_le` à l'instant du geste (UTC) ; `est_etablissement_principal` faux (A en a déjà un) ;
+    nom et code saisis, le code écrit `CAV` ; l'e-mail écrit en minuscules ; activités cochées ; barème, délais de
+    relance, délai de paiement et mentions par défaut de PILIQI.
   - Une ligne `sirets_etablissements` (le SIRET réservé) ; une période d'activité ouverte (A validée) ; une entrée
-    `etablissement_cree` au journal d'audit de A ; `confirmation.etablissement.creer` (« Établissement « Cave Ferrand
-    · Terreaux » créé. »).
-  - Le répertoire simulé a reçu une seule lecture, pour ce SIRET ; aucun appel au réseau.
+    `etablissement_cree` au journal d'audit de A (nom, code, SIRET, territoire, diffusion partielle, activités, « Je
+    vends moi-même ici ») ; `confirmation.etablissement.creer` (« Établissement Cave Ferrand · Terreaux créé. »).
+  - Le répertoire : une seule requête à l'API Sirene, pour ce SIRET (`Http::assertSentCount(1)`), aucune autre requête
+    (`Http::preventStrayRequests()`).
 - **Variantes d'isolation** :
-  - Autre société : P de B tape le NIC de la fiche de A : le SIRET composé porte le SIREN de B, inconnu au répertoire
-    ; la fiche de A n'est jamais lue pour B.
+  - Autre société : P de B tape le NIC 00038 : le SIRET composé porte le SIREN de B, sans entrée au répertoire
+    (réponse « non trouvé ») : `refus.etablissements.siret_inconnu_au_repertoire` (« Ce SIRET est inconnu au
+    répertoire Sirene de l’INSEE : vérifiez le NIC de l’établissement. ») ; l'entrée de A n'est jamais demandée pour
+    B.
   - Compte d'un cabinet (L46 ajoute la variante) : CP et CS du cabinet C, lié à A, tentent la création d'un
     établissement de A sur une ligne de A depuis l'espace du cabinet : `page.introuvable` (« Page introuvable. »),
     HTTP 404, la même réponse qu'un uuid qui n'existe pas ; aucun compte d'un cabinet n'ouvre l'espace de la société
@@ -7624,7 +7820,7 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
     404, la même réponse qu'un uuid qui n'existe pas ; dans sa portée, le refus d'autorisation du geste ; rien de B
     n'est écrit.
 
-### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_saisie_forgee_ignoree_ou_refusee_jamais_gardee`
+### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_champs_du_repertoire_refuses_de_l_ecran`
 
 - **Lot** : L11
 - **Groupe** : aucun.
@@ -7633,54 +7829,87 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - `societe-et-etablissements.md` · Il se lit au code de la commune
   - `societe-et-etablissements.md` · PILIQI lit et garde le code d'activité de
   - `societe-et-etablissements.md` · Le SIRET, à clé de contrôle valide, actif
+  - `cahier/2` · `etablissements.etablissements_adresse_du_repertoire`
+  - `cahier/2` · `etablissements.etablissements_territoire_connu`
+  - `cahier/2` · `etablissements.etablissements_code_activite_et_nomenclature`
   - `cahier/2` · `etablissements.etablissements_territoire_figee`
 - **Données de départ** :
-  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; `App\Domain\Sirene\RepertoireSimule` avec la fiche du
-    répertoire simulé « Cave Ferrand · Terreaux » (…00038, « 5 place des Terreaux », 69001, Lyon, commune 69381,
-    47.25Z en NAF rév. 2, active).
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; le répertoire Sirene répondu par `Http::fake` (« Données du
+    module 1 ») avec l'entrée active « CAVE FERRAND » (…00038 sous le SIREN de A : « 5 place des Terreaux », 69001,
+    Lyon, commune 69381, 47.25Z en NAF rév. 2) et l'entrée active en diffusion partielle (…00095 : ni enseigne, ni
+    voie, ni complément, ni code postal ; commune 69266, Villeurbanne ; 47.11G en NAF 2025).
 - **Geste** : P appelle `POST /societe/{societe}/etablissements` (espace de la société ; `POST
-  /cabinet/etablissements` dans un cabinet) pour cette fiche en ajoutant à la demande, un champ à la fois puis tous
-  ensemble : `code_postal = 97150`, `code_commune = 97801`, `ville = Marigot`, `adresse = 1 rue Inventée`, `territoire
-  = saint_martin`, `code_activite = 69.20Y`, `nomenclature_activite = naf_2025`, `etablissement_verifie_le` à une date
-  passée, `est_etablissement_principal = true`.
+  /cabinet/etablissements` dans un cabinet) pour chacune des deux entrées en ajoutant à la demande, un champ à la fois
+  puis tous ensemble : `code_postal = 97150`, `code_commune = 97801`, `ville = Marigot`, `territoire = saint_martin`,
+  `pays = MF`, `diffusion_partielle` (vrai pour CAVE FERRAND, faux pour l'entrée en diffusion partielle),
+  `code_activite = 69.20Y`, `nomenclature_activite = naf_2025`, `etablissement_verifie_le` à une date passée, `etat =
+  actif`, `enseigne = ENSEIGNE INVENTÉE`, `est_etablissement_principal = true`, `siren` d'un autre SIREN ; puis la
+  demande de CAVE FERRAND avec un champ `repertoire` forgé (même SIRET, « 1 rue Inventée », 97150, commune 97801,
+  Marigot, 69.20Y en NAF 2025, actif, diffusion partielle).
 - **Résultat attendu** :
-  - Chaque fois : refusée comme une saisie forgée (`ErreurTechnique` journalisée, alerte `refus.base.structure` («
-    Cette opération n’a pas pu être enregistrée. Rien n’a été modifié. »), HTTP 422), rien n'étant écrit ; aucun
-    établissement de Lyon ne devient un établissement de Saint-Martin, hors TVA, ni d'une autre activité, ni « vérifié
-    » par la demande.
-  - La même demande sans ces champs crée l'établissement avec les seules valeurs de la fiche (comme le test
-    précédent).
-  - Entrée : la correction de la maquette (revue indépendante du rebranchement, F2) écrit dans `cahier/6` si une
-    commune, un code postal, une ville, un territoire, un code d'activité, une nomenclature ou une date de
-    vérification envoyés par l'écran sont refusés ou ignorés ; ce test les attend refusés jusqu'à cette ligne, et dans
-    les deux cas jamais gardés.
+  - Chaque champ, avec ou sans diffusion partielle : refusée comme une saisie forgée (`ErreurTechnique` journalisée
+    avec le nom du champ, alerte `refus.base.structure` (« Cette opération n’a pas pu être enregistrée. Rien n’a été
+    modifié. »), HTTP 422), rien n'étant écrit ; aucun établissement de Lyon ou de Villeurbanne ne devient un
+    établissement de Saint-Martin, hors TVA, ni d'une autre activité, ni « vérifié », ni principal par la demande ;
+    base inchangée (`etablissements`, `sirets_etablissements`, `periodes_activite`, `affectations`,
+    `autorisations_affectations` et `journal_audit` comptées avant et après).
+  - Le champ `repertoire` n'est jamais lu : le serveur le remplace par l'entrée que rend l'API ; l'établissement est
+    créé avec « 5 place des Terreaux », 69001, 69381, « Lyon », `metropole`, `47.25Z`, `naf_rev2`,
+    `diffusion_partielle` faux.
+  - La même demande sans ces champs crée l'établissement avec les seules valeurs de l'entrée (test précédent).
 - **Variantes d'isolation** : sans objet : la saisie forgée ne lit que la société de la session.
 
-### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_nic_inconnu_au_repertoire_refuse`
+### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_adresse_du_repertoire_hors_diffusion_partielle`
 
 - **Lot** : L11
 - **Groupe** : aucun.
 - **Règles protégées** :
-  - `societe-et-etablissements.md` · Le SIRET, à clé de contrôle valide, actif
-  - `societe-et-etablissements.md` · Chaque nouvel établissement, changement de SIRET ou réouverture
-  - `societe-et-etablissements.md` · Contrôle de chaque établissement :
+  - `cahier/2` · `etablissements.etablissements_adresse_du_repertoire`
+  - `societe-et-etablissements.md` · À la création, PILIQI propose la liste des
   - `societe-et-etablissements.md` · Un établissement en diffusion partielle (nom et adresse
 - **Données de départ** :
-  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; `App\Domain\Sirene\RepertoireSimule` sans aucune fiche pour
-    le NIC 00095 (SIRET à clé valide).
-- **Geste** : P tape le NIC 00095 dans « Saisir un NIC » et appelle `POST /societe/{societe}/etablissements` (espace
-  de la société ; `POST /cabinet/etablissements` dans un cabinet).
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; le répertoire Sirene répondu par `Http::fake` (« Données du
+    module 1 ») avec l'entrée active « CAVE FERRAND » (…00038 sous le SIREN de A : « 5 place des Terreaux », 69001,
+    Lyon, commune 69381, 47.25Z en NAF rév. 2).
+- **Geste** : P appelle `POST /societe/{societe}/etablissements` (espace de la société ; `POST
+  /cabinet/etablissements` dans un cabinet) pour cette entrée avec une voie tapée (« 1 rue Inventée »), puis avec un
+  complément tapé (« Bâtiment B »), puis avec les deux vides (chaînes vides).
 - **Résultat attendu** :
-  - Refus `refus.etablissements.siret_inconnu_au_repertoire` (clé proposée par la revue indépendante du rebranchement
-    ; Entrée : son texte entre au catalogue avec la correction de la maquette) ; base inchangée (`etablissements`,
-    `sirets_etablissements`, `periodes_activite`, `affectations`, `autorisations_affectations` et `journal_audit`
-    comptées avant et après) ; aucune ligne n'est réservée.
+  - Voie ou complément tapé, même vide : `refus.etablissements.adresse_du_repertoire` (« L’adresse, la commune et le
+    code postal de l’établissement sont ceux du répertoire Sirene : ils ne se modifient pas ici. Un déménagement passe
+    par un changement de SIRET. ») ; base inchangée (`etablissements`, `sirets_etablissements`, `periodes_activite`,
+    `affectations`, `autorisations_affectations` et `journal_audit` comptées avant et après) ; aucune ligne n'est
+    réservée.
+  - La même demande sans ces deux champs : créée avec l'adresse de l'entrée (« 5 place des Terreaux », complément
+    vide).
+- **Variantes d'isolation** : sans objet : l'adresse ne lit que l'entrée du SIRET demandé.
+
+### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_siret_inconnu_au_repertoire`
+
+- **Lot** : L11
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · Le SIRET, à clé de contrôle valide, actif
+  - `societe-et-etablissements.md` · Chaque nouvel établissement, changement de SIRET ou réouverture
+  - `societe-et-etablissements.md` · Un établissement en diffusion partielle (nom et adresse
+- **Données de départ** :
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; le répertoire Sirene répondu par `Http::fake` (« Données du
+    module 1 ») sans entrée pour un NIC dont le SIRET a une clé juste (l'API répond « non trouvé »).
+- **Geste** : P tape ce NIC dans « Saisir un NIC » et appelle `POST /societe/{societe}/etablissements` (espace de la
+  société ; `POST /cabinet/etablissements` dans un cabinet) ; puis la même demande avec un champ `repertoire` forgé
+  qui dit ce SIRET actif (« 1 rue Inventée », commune 97801, Marigot, 69.20Y en NAF 2025).
+- **Résultat attendu** :
+  - Les deux fois : `refus.etablissements.siret_inconnu_au_repertoire` (« Ce SIRET est inconnu au répertoire Sirene de
+    l’INSEE : vérifiez le NIC de l’établissement. ») ; base inchangée (`etablissements`, `sirets_etablissements`,
+    `periodes_activite`, `affectations`, `autorisations_affectations` et `journal_audit` comptées avant et après) ;
+    aucune ligne n'est réservée ; une seule requête à l'API Sirene, pour ce SIRET (`Http::assertSentCount(1)`), aucune
+    autre requête (`Http::preventStrayRequests()`) ; l'entrée forgée n'est jamais lue.
   - Le refus ne dit rien d'autre : ni nom, ni adresse, ni autre société.
 - **Variantes d'isolation** :
-  - Autre société : P de A tape le NIC d'un établissement de B (autre SIREN) : le SIRET composé avec le SIREN de A est
-    inconnu au répertoire, même refus ; rien de B n'est lu ni dit.
+  - Autre société : P de A tape le NIC d'un établissement de B (autre SIREN) : le SIRET composé avec le SIREN de A n'a
+    pas d'entrée, même refus ; rien de B n'est lu ni dit.
 
-### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_nic_ferme_au_repertoire_refuse`
+### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_siret_ferme_au_repertoire`
 
 - **Lot** : L11
 - **Groupe** : aucun.
@@ -7688,15 +7917,17 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - `societe-et-etablissements.md` · Le SIRET, à clé de contrôle valide, actif
   - `societe-et-etablissements.md` · Chaque nouvel établissement, changement de SIRET ou réouverture
 - **Données de départ** :
-  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; `App\Domain\Sirene\RepertoireSimule` avec une fiche fermée
-    (état « fermé ») sous le SIREN de A.
-- **Geste** : P tape son NIC et appelle `POST /societe/{societe}/etablissements` (espace de la société ; `POST
-  /cabinet/etablissements` dans un cabinet) ; puis choisit la fiche si l'écran la montrait.
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; le répertoire Sirene répondu par `Http::fake` (« Données du
+    module 1 ») avec l'entrée fermée (…00087 : « FERRAND CROIX-ROUSSE », 3 place de la Croix-Rousse, 69004 Lyon,
+    commune 69384).
+- **Geste** : P tape le NIC 00087 dans « Saisir un NIC » et appelle `POST /societe/{societe}/etablissements` (espace
+  de la société ; `POST /cabinet/etablissements` dans un cabinet).
 - **Résultat attendu** :
-  - Refus `refus.etablissements.siret_ferme_au_repertoire` (clé proposée par la revue indépendante du rebranchement ;
-    Entrée : son texte entre au catalogue avec la correction de la maquette) ; base inchangée (`etablissements`,
-    `sirets_etablissements`, `periodes_activite`, `affectations`, `autorisations_affectations` et `journal_audit`
-    comptées avant et après) ; l'écran ne propose jamais une fiche fermée en tuile.
+  - `refus.etablissements.siret_ferme_au_repertoire` (« Cet établissement est fermé au répertoire Sirene de l’INSEE :
+    il ne peut pas être créé dans PILIQI. ») ; base inchangée (`etablissements`, `sirets_etablissements`,
+    `periodes_activite`, `affectations`, `autorisations_affectations` et `journal_audit` comptées avant et après) ;
+    aucune ligne n'est réservée ; une seule requête à l'API Sirene, pour ce SIRET (`Http::assertSentCount(1)`), aucune
+    autre requête (`Http::preventStrayRequests()`) ; l'écran ne propose jamais une entrée fermée en tuile.
 - **Variantes d'isolation** : sans objet : le répertoire ne se lit que pour le SIREN de la société de la session.
 
 ### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_verification_datee_seulement_par_une_entree_active`
@@ -7709,16 +7940,19 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - `societe-et-etablissements.md` · Le premier contrôle concluant fixe le territoire de
   - `societe-et-etablissements.md` · Un établissement en diffusion partielle (nom et adresse
 - **Données de départ** :
-  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; `App\Domain\Sirene\RepertoireSimule` avec une fiche active,
-    une fiche active en diffusion partielle, une fiche fermée, et un NIC inconnu.
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; le répertoire Sirene répondu par `Http::fake` (« Données du
+    module 1 ») avec l'entrée active « CAVE FERRAND » (…00038 sous le SIREN de A : « 5 place des Terreaux », 69001,
+    Lyon, commune 69381, 47.25Z en NAF rév. 2), l'entrée active en diffusion partielle (…00095 : ni enseigne, ni voie,
+    ni complément, ni code postal ; commune 69266, Villeurbanne ; 47.11G en NAF 2025), l'entrée fermée (…00087 : «
+    FERRAND CROIX-ROUSSE », 3 place de la Croix-Rousse, 69004 Lyon, commune 69384), et un NIC sans entrée.
 - **Geste** : P crée par `POST /societe/{societe}/etablissements` (espace de la société ; `POST
-  /cabinet/etablissements` dans un cabinet) un établissement pour chaque fiche.
+  /cabinet/etablissements` dans un cabinet) un établissement pour chaque entrée et pour le NIC sans entrée.
 - **Résultat attendu** :
-  - Fiche active, et fiche active en diffusion partielle : `etablissement_verifie_le` à l'instant du geste, le
+  - Entrée active, et entrée active en diffusion partielle : `etablissement_verifie_le` à l'instant du geste, le
     territoire fixé par ce premier contrôle concluant.
-  - Fiche fermée et NIC inconnu : refusés (tests précédents) ; aucun chemin ne pose `etablissement_verifie_le` sans
-    une lecture du répertoire qui rend une fiche active (recherche dans `app/` : la colonne ne s'écrit que dans le
-    service du contrôle au répertoire).
+  - Entrée fermée et NIC sans entrée : refusés (tests précédents) ; aucun chemin ne pose `etablissement_verifie_le`
+    sans une lecture du répertoire qui rend une entrée active (recherche dans `app/` : la colonne ne s'écrit que dans
+    le service du contrôle au répertoire).
 - **Variantes d'isolation** : sans objet : la date ne lit que l'établissement créé.
 
 ### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_seuls_le_proprietaire_et_un_administrateur_avec_l_acces_a_tous_creent`
@@ -7732,8 +7966,9 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - `comptes-et-equipe.md` · Il n'a jamais les droits de la société
 - **Données de départ** :
   - `JeuDIsolation` du module 1 (en tête de ce fichier) ; AS avec « Établissements : créer…, modifier, fermer et
-    rouvrir » dans sa portée {A1} ; `App\Domain\Sirene\RepertoireSimule` avec la fiche du répertoire simulé « Cave
-    Ferrand · Terreaux » (…00038, « 5 place des Terreaux », 69001, Lyon, commune 69381, 47.25Z en NAF rév. 2, active).
+    rouvrir » dans sa portée {A1} ; le répertoire Sirene répondu par `Http::fake` (« Données du module 1 ») avec
+    l'entrée active « CAVE FERRAND » (…00038 sous le SIREN de A : « 5 place des Terreaux », 69001, Lyon, commune
+    69381, 47.25Z en NAF rév. 2).
 - **Geste** : P, AT, AS, R, V et O appellent `POST /societe/{societe}/etablissements` (espace de la société ; `POST
   /cabinet/etablissements` dans un cabinet).
 - **Résultat attendu** :
@@ -7741,12 +7976,10 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
     tous) : créé.
   - AS : `refus.autorisation` (autorisation `acces_a_tous_les_etablissements`, « Votre compte n’a pas l’autorisation «
     Accès à tous les établissements de la société ». »), HTTP 403 ; R, V et O, qui n'ont pas l'espace de la société :
-    `page.pas_ouverte` (« Cette page n’est pas ouverte à votre compte. »), HTTP 403 (Attend le choix de l'éditeur,
-    pour le seul libellé de cette page (écran non ouvert de l'espace courant) : `cahier/5` (2.5, L05, L06, L10, S105)
-    écrit « Accès refusé » ; le test suit `ecrans.md` (« Cette page n'est pas ouverte à votre compte. ») jusqu'au
-    choix. Une fiche ou un établissement hors de la portée reste « Page introuvable », sans marque.) ; base inchangée
+    `page.pas_ouverte` (« Cette page n’est pas ouverte à votre compte. »), HTTP 403 ; base inchangée
     (`etablissements`, `sirets_etablissements`, `periodes_activite`, `affectations`, `autorisations_affectations` et
-    `journal_audit` comptées avant et après).
+    `journal_audit` comptées avant et après) ; pour chaque refus, aucune requête à l'API Sirene
+    (`Http::assertNothingSent()`) : l'autorisation se contrôle avant la lecture du répertoire.
 - **Variantes d'isolation** :
   - Autorisation retirée : AT sans « Établissements : créer (avec tous les établissements), modifier, fermer et
     rouvrir » : `refus.autorisation` (autorisation `societe.etablissements.gerer`, « Votre compte n’a pas
@@ -7779,10 +8012,11 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   /cabinet/etablissements` dans un cabinet).
 - **Résultat attendu** :
   - Les trois premiers : `refus.etablissements.siret_invalide` (« Ce SIRET n’est pas valide. »), avant toute lecture
-    du répertoire (le répertoire simulé compte zéro appel) ; base inchangée (`etablissements`,
+    du répertoire (aucune requête à l'API Sirene (`Http::assertNothingSent()`)) ; base inchangée (`etablissements`,
     `sirets_etablissements`, `periodes_activite`, `affectations`, `autorisations_affectations` et `journal_audit`
     comptées avant et après).
-  - Le dernier : les espaces sont retirés.
+  - Le dernier : les espaces sont retirés, le SIRET est lu au répertoire et l'établissement créé si son entrée est
+    active.
 - **Variantes d'isolation** : sans objet : la forme ne lit rien d'une autre société.
 
 ### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_siret_hors_du_siren`
@@ -7796,16 +8030,16 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
 - **Données de départ** :
   - `JeuDIsolation` du module 1 (en tête de ce fichier).
 - **Geste** : P colle dans « Saisir un NIC » un SIRET entier de 14 chiffres d'un autre SIREN (celui de B), puis le
-  SIRET entier de la fiche de A ; puis ajoute à la demande un champ `siren` ou `siret` d'un autre SIREN, par `POST
-  /societe/{societe}/etablissements` (espace de la société ; `POST /cabinet/etablissements` dans un cabinet).
+  SIRET entier de CAVE FERRAND (…00038, SIREN de A) ; puis ajoute à la demande un champ `siren` d'un autre SIREN, par
+  `POST /societe/{societe}/etablissements` (espace de la société ; `POST /cabinet/etablissements` dans un cabinet).
 - **Résultat attendu** :
   - SIRET d'un autre SIREN : `refus.etablissements.siret_hors_du_siren` (« Ce SIRET n’est pas un établissement de
-    votre société : il ne commence pas par son SIREN. »), avant toute lecture du répertoire ; SIRET entier de A : lu
-    comme son NIC.
-  - Un `siren` ou un `siret` ajouté à la demande : refusée comme une saisie forgée (`ErreurTechnique` journalisée,
-    alerte `refus.base.structure` (« Cette opération n’a pas pu être enregistrée. Rien n’a été modifié. »), HTTP 422),
-    rien n'étant écrit ; le SIREN de la société n'est jamais remplacé, et aucun établissement ne rejoint A par la
-    saisie d'un SIREN.
+    votre société : il ne commence pas par son SIREN. »), avant toute lecture du répertoire (aucune requête à l'API
+    Sirene (`Http::assertNothingSent()`)) ; SIRET entier de A : lu comme son NIC, l'établissement créé.
+  - Un `siren` ajouté à la demande : refusée comme une saisie forgée (`ErreurTechnique` journalisée avec le nom du
+    champ, alerte `refus.base.structure` (« Cette opération n’a pas pu être enregistrée. Rien n’a été modifié. »),
+    HTTP 422), rien n'étant écrit ; le SIREN de la société n'est jamais remplacé, et aucun établissement ne rejoint A
+    par la saisie d'un SIREN.
 - **Variantes d'isolation** :
   - Le refus ne dit pas que ce SIRET est celui de B, ni que B existe.
 
@@ -7931,9 +8165,9 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - `cahier/2` · `etablissements.etablissements_occasion_avec_articles`
   - `societe-et-etablissements.md` · « Objets d'occasion », qui exige « Revente
 - **Données de départ** :
-  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; `App\Domain\Sirene\RepertoireSimule` avec la fiche du
-    répertoire simulé « Cave Ferrand · Terreaux » (…00038, « 5 place des Terreaux », 69001, Lyon, commune 69381,
-    47.25Z en NAF rév. 2, active).
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; le répertoire Sirene répondu par `Http::fake` (« Données du
+    module 1 ») avec l'entrée active « CAVE FERRAND » (…00038 sous le SIREN de A : « 5 place des Terreaux », 69001,
+    Lyon, commune 69381, 47.25Z en NAF rév. 2).
 - **Geste** : P coche « Objets d'occasion » sans « Revente d'articles » à l'étape 2 et appelle `POST
   /societe/{societe}/etablissements` (espace de la société ; `POST /cabinet/etablissements` dans un cabinet) (écran
   C4).
@@ -7951,24 +8185,26 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
 - **Règles protégées** :
   - `cahier/2` · `etablissements.etablissements_code_postal_forme`
   - `societe-et-etablissements.md` · À la création, PILIQI propose la liste des
+  - `societe-et-etablissements.md` · Un établissement en diffusion partielle (nom et adresse
 - **Données de départ** :
-  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; `App\Domain\Sirene\RepertoireSimule` avec une fiche dont le
-    code postal a 4 chiffres (« 6900 ») et la fiche du répertoire simulé « Cave Ferrand · Terreaux » (…00038, « 5
-    place des Terreaux », 69001, Lyon, commune 69381, 47.25Z en NAF rév. 2, active).
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; le répertoire Sirene répondu par `Http::fake` (« Données du
+    module 1 ») avec une entrée active de code postal « 6900 » (4 chiffres, commune 69381), une de code postal « 00100
+    », une de code postal « 01000 » (commune 01053), l'entrée active « CAVE FERRAND » (…00038 sous le SIREN de A : « 5
+    place des Terreaux », 69001, Lyon, commune 69381, 47.25Z en NAF rév. 2) et l'entrée active en diffusion partielle
+    (…00095 : ni enseigne, ni voie, ni complément, ni code postal ; commune 69266, Villeurbanne ; 47.11G en NAF 2025).
 - **Geste** : P crée par `POST /societe/{societe}/etablissements` (espace de la société ; `POST
-  /cabinet/etablissements` dans un cabinet) l'établissement de chaque fiche ; puis ajoute `code_postal = 6900` à la
-  demande de la fiche de Cave Ferrand.
+  /cabinet/etablissements` dans un cabinet) l'établissement de chaque entrée ; puis ajoute `code_postal = 69001` à la
+  demande de CAVE FERRAND.
 - **Résultat attendu** :
-  - Fiche à 4 chiffres : `refus.etablissements.code_postal_invalide` (« Le code postal compte 5 chiffres. ») (PILIQI
-    contrôle ce que le répertoire lui rend) ; fiche de Cave Ferrand : le code postal 69001 de la fiche, rogné.
-  - Le code postal ajouté à la demande : refusée comme une saisie forgée (`ErreurTechnique` journalisée, alerte
-    `refus.base.structure` (« Cette opération n’a pas pu être enregistrée. Rien n’a été modifié. »), HTTP 422), rien
-    n'étant écrit.
-  - Entrée : la correction de la maquette (revue indépendante du rebranchement, F2) écrit dans `cahier/6` si une
-    commune, un code postal, une ville, un territoire, un code d'activité, une nomenclature ou une date de
-    vérification envoyés par l'écran sont refusés ou ignorés ; ce test les attend refusés jusqu'à cette ligne, et dans
-    les deux cas jamais gardés.
-- **Variantes d'isolation** : sans objet : le code postal ne lit que la fiche du SIRET demandé.
+  - « 6900 » et « 00100 » : `refus.etablissements.code_postal_invalide` (« Le code postal compte 5 chiffres. »)
+    (PILIQI contrôle ce que le répertoire lui rend) ; base inchangée (`etablissements`, `sirets_etablissements`,
+    `periodes_activite`, `affectations`, `autorisations_affectations` et `journal_audit` comptées avant et après).
+  - « 01000 » : permis ; CAVE FERRAND : le code postal 69001 de l'entrée ; diffusion partielle : aucun code postal (le
+    répertoire ne le diffuse pas), la colonne reste vide.
+  - Le code postal ajouté à la demande, même égal à celui de l'entrée : refusée comme une saisie forgée
+    (`ErreurTechnique` journalisée avec le nom du champ, alerte `refus.base.structure` (« Cette opération n’a pas pu
+    être enregistrée. Rien n’a été modifié. »), HTTP 422), rien n'étant écrit.
+- **Variantes d'isolation** : sans objet : le code postal ne lit que l'entrée du SIRET demandé.
 
 ### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_code_de_commune_invalide`
 
@@ -7978,23 +8214,22 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - `cahier/2` · `etablissements.etablissements_code_commune_forme`
   - `societe-et-etablissements.md` · Il se lit au code de la commune
 - **Données de départ** :
-  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; `App\Domain\Sirene\RepertoireSimule` avec une fiche de
-    commune « 6938 », une de commune « 2a004 » (Ajaccio, code postal 20000) et la fiche du répertoire simulé « Cave
-    Ferrand · Terreaux » (…00038, « 5 place des Terreaux », 69001, Lyon, commune 69381, 47.25Z en NAF rév. 2, active).
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; le répertoire Sirene répondu par `Http::fake` (« Données du
+    module 1 ») avec une entrée de commune « 6938 », une de commune « 2a004 » (Ajaccio, code postal 20000), une sans
+    commune (code postal 69001), l'entrée active « CAVE FERRAND » (…00038 sous le SIREN de A : « 5 place des Terreaux
+    », 69001, Lyon, commune 69381, 47.25Z en NAF rév. 2) et l'entrée active en diffusion partielle (…00095 : ni
+    enseigne, ni voie, ni complément, ni code postal ; commune 69266, Villeurbanne ; 47.11G en NAF 2025).
 - **Geste** : P crée par `POST /societe/{societe}/etablissements` (espace de la société ; `POST
-  /cabinet/etablissements` dans un cabinet) l'établissement de chaque fiche ; puis ajoute `code_commune = 97801` à la
-  demande de la fiche de Cave Ferrand.
+  /cabinet/etablissements` dans un cabinet) l'établissement de chaque entrée ; puis ajoute `code_commune = 97801` à la
+  demande de CAVE FERRAND.
 - **Résultat attendu** :
   - « 6938 » : `refus.etablissements.commune_invalide` (« Le code de la commune n’est pas valide. ») ; « 2a004 » :
-    écrite « 2A004 », territoire `corse` ; Cave Ferrand : 69381.
-  - La commune ajoutée à la demande : refusée comme une saisie forgée (`ErreurTechnique` journalisée, alerte
-    `refus.base.structure` (« Cette opération n’a pas pu être enregistrée. Rien n’a été modifié. »), HTTP 422), rien
-    n'étant écrit.
-  - Entrée : la correction de la maquette (revue indépendante du rebranchement, F2) écrit dans `cahier/6` si une
-    commune, un code postal, une ville, un territoire, un code d'activité, une nomenclature ou une date de
-    vérification envoyés par l'écran sont refusés ou ignorés ; ce test les attend refusés jusqu'à cette ligne, et dans
-    les deux cas jamais gardés.
-- **Variantes d'isolation** : sans objet : la commune ne lit que la fiche du SIRET demandé.
+    écrite « 2A004 », territoire `corse` ; sans commune : la commune reste vide, le territoire lu au code postal
+    (`metropole`) ; CAVE FERRAND : 69381 ; diffusion partielle : 69266, la commune du répertoire.
+  - La commune ajoutée à la demande : refusée comme une saisie forgée (`ErreurTechnique` journalisée avec le nom du
+    champ, alerte `refus.base.structure` (« Cette opération n’a pas pu être enregistrée. Rien n’a été modifié. »),
+    HTTP 422), rien n'étant écrit.
+- **Variantes d'isolation** : sans objet : la commune ne lit que l'entrée du SIRET demandé.
 
 ### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_commune_et_code_postal_du_meme_territoire`
 
@@ -8005,16 +8240,19 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - `cahier/2` · `etablissements.etablissements_territoire_connu`
   - `cahier/2` · `etablissements.etablissements_territoire_figee`
 - **Données de départ** :
-  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; `App\Domain\Sirene\RepertoireSimule` avec une fiche de
-    commune 97801 et de code postal 97200 (incohérente), une de commune 2A004 et de code postal 69001.
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; le répertoire Sirene répondu par `Http::fake` (« Données du
+    module 1 ») avec une entrée de commune 97801 et de code postal 97200 (incohérente), une de commune 2A004 et de
+    code postal 69001, une de commune 97801 et de code postal 97150.
 - **Geste** : P crée par `POST /societe/{societe}/etablissements` (espace de la société ; `POST
-  /cabinet/etablissements` dans un cabinet) l'établissement de chaque fiche.
+  /cabinet/etablissements` dans un cabinet) l'établissement de chaque entrée.
 - **Résultat attendu** :
-  - Chaque fois : `refus.etablissements.commune_et_code_postal` (« La commune et le code postal ne sont pas dans le
-    même territoire. ») ; base inchangée (`etablissements`, `sirets_etablissements`, `periodes_activite`,
+  - Les deux premières : `refus.etablissements.commune_et_code_postal` (« La commune et le code postal ne sont pas
+    dans le même territoire. ») ; base inchangée (`etablissements`, `sirets_etablissements`, `periodes_activite`,
     `affectations`, `autorisations_affectations` et `journal_audit` comptées avant et après) ; aucun territoire n'est
     deviné.
-- **Variantes d'isolation** : sans objet : le territoire ne lit que la fiche du SIRET demandé.
+  - 97801 et 97150 : permis, territoire `saint_martin` (97150 commence comme un code de la Guadeloupe, et se compare
+    en entier).
+- **Variantes d'isolation** : sans objet : le territoire ne lit que l'entrée du SIRET demandé.
 
 ### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_territoire_hors_de_piliqi`
 
@@ -8025,18 +8263,19 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - `societe-et-etablissements.md` · Les entreprises de Nouvelle-Calédonie, de Polynésie française et
   - `societe-et-etablissements.md` · Territoires :
 - **Données de départ** :
-  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; `App\Domain\Sirene\RepertoireSimule` avec une fiche de
-    commune 98xxx (code postal 98000, Monaco), et une de code postal 98800 sans commune.
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; le répertoire Sirene répondu par `Http::fake` (« Données du
+    module 1 ») avec une entrée de commune 98xxx (code postal 98000, Monaco), une de code postal 98800 sans commune
+    (Nouvelle-Calédonie), et une de commune 98735 (Polynésie).
 - **Geste** : P crée par `POST /societe/{societe}/etablissements` (espace de la société ; `POST
-  /cabinet/etablissements` dans un cabinet) l'établissement de chaque fiche ; puis ouvre le récapitulatif de l'étape
+  /cabinet/etablissements` dans un cabinet) l'établissement de chaque entrée ; puis ouvre le récapitulatif de l'étape
   4.
 - **Résultat attendu** :
   - Chaque fois : `refus.etablissements.territoire_hors_de_piliqi` (« PILIQI ne couvre pas ce territoire. ») ; base
     inchangée (`etablissements`, `sirets_etablissements`, `periodes_activite`, `affectations`,
     `autorisations_affectations` et `journal_audit` comptées avant et après).
   - Le récapitulatif ne dit jamais « Métropole » pour un code postal ou une commune 98 (décision du coordinateur du
-    08/12/2026) : il dit le refus.
-- **Variantes d'isolation** : sans objet : le territoire ne lit que la fiche du SIRET demandé.
+    08/12/2026) : il dit « Hors des territoires de PILIQI ».
+- **Variantes d'isolation** : sans objet : le territoire ne lit que l'entrée du SIRET demandé.
 
 ### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_ville_obligatoire`
 
@@ -8046,51 +8285,48 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - `cahier/2` · `etablissements.etablissements_ville_non_vide`
   - `societe-et-etablissements.md` · Un établissement en diffusion partielle (nom et adresse
 - **Données de départ** :
-  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; `App\Domain\Sirene\RepertoireSimule` avec une fiche sans
-    libellé de commune, une au libellé de 101 caractères, la fiche du répertoire simulé « Cave Ferrand · Terreaux »
-    (…00038, « 5 place des Terreaux », 69001, Lyon, commune 69381, 47.25Z en NAF rév. 2, active), et une fiche en
-    diffusion partielle.
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; le répertoire Sirene répondu par `Http::fake` (« Données du
+    module 1 ») avec une entrée sans libellé de commune, une au libellé de 100 caractères, une de 101, l'entrée active
+    « CAVE FERRAND » (…00038 sous le SIREN de A : « 5 place des Terreaux », 69001, Lyon, commune 69381, 47.25Z en NAF
+    rév. 2) et l'entrée active en diffusion partielle (…00095 : ni enseigne, ni voie, ni complément, ni code postal ;
+    commune 69266, Villeurbanne ; 47.11G en NAF 2025).
 - **Geste** : P crée par `POST /societe/{societe}/etablissements` (espace de la société ; `POST
-  /cabinet/etablissements` dans un cabinet) l'établissement de chaque fiche ; puis ajoute `ville = Marigot` à la
-  demande.
+  /cabinet/etablissements` dans un cabinet) l'établissement de chaque entrée ; puis ajoute `ville = Marigot` à la
+  demande de chacune des deux dernières.
 - **Résultat attendu** :
   - Sans libellé ou de 101 caractères : `refus.etablissements.ville_obligatoire` (« La ville est obligatoire. ») ; 100
-    caractères : permis ; la ville est celle de la fiche, en diffusion partielle aussi.
-  - La ville ajoutée à la demande : refusée comme une saisie forgée (`ErreurTechnique` journalisée, alerte
-    `refus.base.structure` (« Cette opération n’a pas pu être enregistrée. Rien n’a été modifié. »), HTTP 422), rien
-    n'étant écrit.
-  - Entrée : la correction de la maquette (revue indépendante du rebranchement, F2) écrit dans `cahier/6` si une
-    commune, un code postal, une ville, un territoire, un code d'activité, une nomenclature ou une date de
-    vérification envoyés par l'écran sont refusés ou ignorés ; ce test les attend refusés jusqu'à cette ligne, et dans
-    les deux cas jamais gardés.
-- **Variantes d'isolation** : sans objet : la ville ne lit que la fiche du SIRET demandé.
+    caractères : permis ; la ville est celle de l'entrée, en diffusion partielle aussi (« Villeurbanne »).
+  - La ville ajoutée à la demande : refusée comme une saisie forgée (`ErreurTechnique` journalisée avec le nom du
+    champ, alerte `refus.base.structure` (« Cette opération n’a pas pu être enregistrée. Rien n’a été modifié. »),
+    HTTP 422), rien n'étant écrit.
+- **Variantes d'isolation** : sans objet : la ville ne lit que l'entrée du SIRET demandé.
 
-### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_diffusion_partielle_seule_la_ligne_de_rue_se_tape`
+### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_diffusion_partielle_seules_la_voie_et_le_complement_se_tapent`
 
 - **Lot** : L11
 - **Groupe** : aucun.
 - **Règles protégées** :
   - `societe-et-etablissements.md` · Un établissement en diffusion partielle (nom et adresse
   - `societe-et-etablissements.md` · À la création, PILIQI propose la liste des
+  - `societe-et-etablissements.md` · Il se lit au code de la commune
+  - `cahier/2` · `etablissements.etablissements_adresse_du_repertoire`
 - **Données de départ** :
-  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; `App\Domain\Sirene\RepertoireSimule` avec une fiche active
-    en diffusion partielle (nom et adresse cachés ; commune 69123, code postal 69002, Lyon).
-- **Geste** : P tape son NIC, tape « 3 rue Mercière » et appelle `POST /societe/{societe}/etablissements` (espace de
-  la société ; `POST /cabinet/etablissements` dans un cabinet) ; puis la même avec une ligne de rue de 256 caractères
-  ; puis une fiche qui n'est pas en diffusion partielle avec une ligne de rue tapée.
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; le répertoire Sirene répondu par `Http::fake` (« Données du
+    module 1 ») avec l'entrée active en diffusion partielle (…00095 : ni enseigne, ni voie, ni complément, ni code
+    postal ; commune 69266, Villeurbanne ; 47.11G en NAF 2025).
+- **Geste** : P tape le NIC 00095, tape la voie « 3 rue Francis de Pressensé » et le complément « Au fond de la cour »
+  et appelle `POST /societe/{societe}/etablissements` (espace de la société ; `POST /cabinet/etablissements` dans un
+  cabinet) ; puis la même demande sans voie ni complément ; puis avec une voie de 255, puis de 256 caractères, et un
+  complément de 256.
 - **Résultat attendu** :
-  - Diffusion partielle : la ligne de rue tapée est gardée ; la commune, le code postal, la ville et le territoire
-    sont ceux de la fiche ; `diffusion_partielle` vrai, lu à la fiche et jamais à la demande ;
-    `etablissement_verifie_le` posé.
-  - 256 caractères : `refus.etablissements.adresse_invalide` (« L’adresse compte au plus 255 caractères. »).
-  - Hors diffusion partielle, une ligne de rue tapée : refusée comme une saisie forgée (`ErreurTechnique` journalisée,
-    alerte `refus.base.structure` (« Cette opération n’a pas pu être enregistrée. Rien n’a été modifié. »), HTTP 422),
-    rien n'étant écrit.
-  - Entrée : la correction de la maquette (revue indépendante du rebranchement, F2) écrit dans `cahier/6` si une
-    commune, un code postal, une ville, un territoire, un code d'activité, une nomenclature ou une date de
-    vérification envoyés par l'écran sont refusés ou ignorés ; ce test les attend refusés jusqu'à cette ligne, et dans
-    les deux cas jamais gardés.
-- **Variantes d'isolation** : sans objet : la diffusion partielle ne lit que la fiche du SIRET demandé.
+  - Voie et complément tapés : gardés ; code postal vide (non diffusé) ; commune 69266, ville « Villeurbanne »,
+    territoire `metropole`, lus à l'entrée ; code d'activité `47.11G`, nomenclature `naf_2025` ; `diffusion_partielle`
+    vrai, lu à l'entrée et jamais à la demande ; `etablissement_verifie_le` à l'instant du geste.
+  - Sans voie ni complément : créé, l'adresse vide.
+  - 255 caractères : gardée ; 256 : `refus.etablissements.adresse_invalide` (« L’adresse compte au plus 255
+    caractères. ») ; base inchangée (`etablissements`, `sirets_etablissements`, `periodes_activite`, `affectations`,
+    `autorisations_affectations` et `journal_audit` comptées avant et après).
+- **Variantes d'isolation** : sans objet : la diffusion partielle ne lit que l'entrée du SIRET demandé.
 
 ### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_premier_etablissement_principal_et_periode_si_la_societe_est_validee`
 
@@ -8104,7 +8340,7 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - `cahier/2` · `periodes_activite.periodes_activite_une_ouverte`
 - **Données de départ** :
   - `JeuDIsolation` du module 1 (en tête de ce fichier) ; une société N non validée (`nonValidee()`) sans
-    établissement ; `App\Domain\Sirene\RepertoireSimule` avec deux fiches de N.
+    établissement ; le répertoire Sirene répondu par `Http::fake` (« Données du module 1 ») avec deux entrées de N.
 - **Geste** : P de N crée deux établissements par `POST /societe/{societe}/etablissements` (espace de la société ;
   `POST /cabinet/etablissements` dans un cabinet) ; P de A en crée un.
 - **Résultat attendu** :
@@ -8125,8 +8361,8 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - `societe-et-etablissements.md` · octroi de mer en Guyane et à Mayotte
   - `societe-et-etablissements.md` · Les territoires de la TVA sont la métropole,
 - **Données de départ** :
-  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; `App\Domain\Sirene\RepertoireSimule` avec une fiche de
-    Cayenne (commune 97302) et une de Mamoudzou (97611) sous le SIREN de A.
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; le répertoire Sirene répondu par `Http::fake` (« Données du
+    module 1 ») avec une entrée de Cayenne (commune 97302) et une de Mamoudzou (97611) sous le SIREN de A.
 - **Geste** : P crée chaque établissement par `POST /societe/{societe}/etablissements` (espace de la société ; `POST
   /cabinet/etablissements` dans un cabinet) (écran `A-creation-guyane`).
 - **Résultat attendu** :
@@ -8145,9 +8381,9 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - `caisse-et-clotures.md` · Le propriétaire qui a coché « Je vends
   - `CLAUDE.md` · Le propriétaire ne vend que dans les établissements
 - **Données de départ** :
-  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; `App\Domain\Sirene\RepertoireSimule` avec la fiche du
-    répertoire simulé « Cave Ferrand · Terreaux » (…00038, « 5 place des Terreaux », 69001, Lyon, commune 69381,
-    47.25Z en NAF rév. 2, active).
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; le répertoire Sirene répondu par `Http::fake` (« Données du
+    module 1 ») avec l'entrée active « CAVE FERRAND » (…00038 sous le SIREN de A : « 5 place des Terreaux », 69001,
+    Lyon, commune 69381, 47.25Z en NAF rév. 2).
 - **Geste** : P coche « Je vends moi-même ici » à l'étape 3 (« Votre vente ») avec son mot de passe, par `POST
   /societe/{societe}/etablissements` (espace de la société ; `POST /cabinet/etablissements` dans un cabinet) ; puis
   avec un mauvais mot de passe ; AT envoie `proprietaire_vend = true`.
@@ -8171,8 +8407,8 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
 - **Règles protégées** :
   - `cahier/2` · `etablissements.etablissements_societe_id_code_unique`
 - **Données de départ** :
-  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; `DatabaseMigrations` ; `App\Domain\Sirene\RepertoireSimule`
-    avec deux fiches libres de A.
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; `DatabaseMigrations` ; le répertoire Sirene répondu par
+    `Http::fake` (« Données du module 1 ») avec deux entrées libres de A.
 - **Geste** : deux processus créent en même temps deux établissements de A avec le même code `CAV`.
 - **Résultat attendu** :
   - L'un est créé ; l'autre reçoit `refus.etablissements.etablissements_societe_id_code_unique` (« Un établissement de
@@ -8189,10 +8425,10 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - `cahier/2` · `etablissements.etablissements_siret_par_societe`
   - `cahier/2` · `sirets_etablissements.sirets_etablissements_siret_reserve`
 - **Données de départ** :
-  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; `DatabaseMigrations` ; `App\Domain\Sirene\RepertoireSimule`
-    avec la fiche du répertoire simulé « Cave Ferrand · Terreaux » (…00038, « 5 place des Terreaux », 69001, Lyon,
-    commune 69381, 47.25Z en NAF rév. 2, active).
-- **Geste** : deux processus créent en même temps l'établissement de la même fiche de A.
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; `DatabaseMigrations` ; le répertoire Sirene répondu par
+    `Http::fake` (« Données du module 1 ») avec l'entrée active « CAVE FERRAND » (…00038 sous le SIREN de A : « 5
+    place des Terreaux », 69001, Lyon, commune 69381, 47.25Z en NAF rév. 2).
+- **Geste** : deux processus créent en même temps l'établissement de la même entrée de A.
 - **Résultat attendu** :
   - Un seul établissement et une seule réservation ; l'autre processus reçoit
     `refus.etablissements.etablissements_siret_par_societe` (« Un établissement de la société a déjà ce SIRET. ») ;
@@ -8207,8 +8443,8 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
 - **Règles protégées** :
   - `cahier/2` · `etablissements.etablissements_un_principal_par_societe`
 - **Données de départ** :
-  - Une société N sans établissement ; `DatabaseMigrations` ; `App\Domain\Sirene\RepertoireSimule` avec deux fiches de
-    N.
+  - Une société N sans établissement ; `DatabaseMigrations` ; le répertoire Sirene répondu par `Http::fake` (« Données
+    du module 1 ») avec deux entrées de N.
 - **Geste** : deux processus créent en même temps chacun le premier établissement de N.
 - **Résultat attendu** :
   - Un seul principal : l'unicité partielle `etablissements_un_principal_par_societe` force l'ordre ; le second
@@ -8364,22 +8600,31 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
 - **Groupe** : aucun.
 - **Règles protégées** :
   - `cahier/2` · `etablissements.etablissements_territoire_figee`
+  - `cahier/2` · `etablissements.etablissements_adresse_du_repertoire`
+  - `societe-et-etablissements.md` · Un établissement en diffusion partielle (nom et adresse
   - `societe-et-etablissements.md` · Un changement de SIRET (déménagement) se fait par
   - `societe-et-etablissements.md` · Le premier contrôle concluant fixe le territoire de
+  - `societe-et-etablissements.md` · Il se lit au code de la commune
   - `societe-et-etablissements.md` · Tant qu'aucun document de l'établissement n'est numéroté, l'éditeur
 - **Données de départ** :
-  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; A1 en diffusion partielle, commune 69381.
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; A1 en diffusion partielle (`diffusionPartielle()`), commune
+    69381, code postal 69001, ville « Lyon », territoire `metropole`.
 - **Geste** : P envoie par `PATCH /societe/{societe}/etablissements/{etablissement}` (espace de la société) le code
-  postal 97150 et la commune 97801 (Saint-Martin), puis le code postal 69002 (même territoire).
+  postal 97150 et la commune 97801 (Saint-Martin) ; puis la commune 97801 seule (le code postal 69001 gardé) ; puis le
+  code postal 69002, la commune 69382 et la ville « Lyon » ; R envoie le code postal 97150 et la commune 97801 par le
+  panneau.
 - **Résultat attendu** :
-  - Chaque fois : le code postal et la commune sont ceux du répertoire, même en diffusion partielle (seule la ligne de
-    rue se tape) : refusé, A1 inchangé, territoire `metropole` ; le message est
-    `refus.etablissements.adresse_du_repertoire` (« L’adresse, la commune et le code postal de l’établissement sont
-    ceux du répertoire Sirene : ils ne se modifient pas ici. Un déménagement passe par un changement de SIRET. »)
-    (Entrée : la correction de la maquette le confirme dans `cahier/6`) ; un déménagement qui change de territoire
-    passe par un nouvel établissement, et la base le refuse aussi (`etablissements_territoire_figee`,
-    `refus.etablissements.territoire_change` (« Cette adresse est dans un autre territoire : un déménagement qui
-    change de territoire passe par un nouvel établissement. »)).
+  - 97150 et 97801, par P comme par R : `refus.etablissements.territoire_change` (« Cette adresse est dans un autre
+    territoire : un déménagement qui change de territoire passe par un nouvel établissement. ») ; A1 inchangé,
+    territoire `metropole` ; un déménagement qui change de territoire passe par un nouvel établissement, et la base
+    refuse aussi l'écriture d'un autre territoire (`etablissements_territoire_figee`).
+  - 97801 seule : `refus.etablissements.commune_et_code_postal` (« La commune et le code postal ne sont pas dans le
+    même territoire. ») ; A1 inchangé.
+  - 69002, 69382 et « Lyon », même territoire : gardés ; une entrée `etablissement_modifie` au journal d'audit avec
+    chaque valeur avant et après ; le territoire reste `metropole`.
+  - Hors diffusion partielle, les mêmes envois : `refus.etablissements.adresse_du_repertoire` (« L’adresse, la commune
+    et le code postal de l’établissement sont ceux du répertoire Sirene : ils ne se modifient pas ici. Un déménagement
+    passe par un changement de SIRET. ») (`test_adresse_du_repertoire_hors_diffusion_partielle`).
 - **Variantes d'isolation** : sans objet : le territoire ne lit que l'établissement visé.
 
 ### `tests/Feature/Tenancy/ModifierUnEtablissementTest` · `test_email_invalide`
@@ -8487,11 +8732,12 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
 - **Données de départ** :
   - `JeuDIsolation` du module 1 (en tête de ce fichier).
 - **Geste** : P envoie par `PATCH /societe/{societe}/etablissements/{etablissement}` (espace de la société) un champ
-  `territoire`, `siret`, `statut`, `est_etablissement_principal` ou `etablissement_verifie_le`.
+  `territoire`, `siret`, `statut`, `est_etablissement_principal`, `etablissement_verifie_le`, `diffusion_partielle`,
+  `code_activite` ou `nomenclature_activite`.
 - **Résultat attendu** :
-  - Chaque fois : refusée comme une saisie forgée (`ErreurTechnique` journalisée, alerte `refus.base.structure` («
-    Cette opération n’a pas pu être enregistrée. Rien n’a été modifié. »), HTTP 422), rien n'étant écrit ; aucun de
-    ces champs ne se modifie par ce geste.
+  - Chaque fois : refusée comme une saisie forgée (`ErreurTechnique` journalisée avec le nom du champ, alerte
+    `refus.base.structure` (« Cette opération n’a pas pu être enregistrée. Rien n’a été modifié. »), HTTP 422), rien
+    n'étant écrit ; aucun de ces champs ne se modifie par ce geste.
 - **Variantes d'isolation** : sans objet : la saisie forgée ne lit que l'établissement visé.
 
 ### `tests/Feature/Tenancy/CocherLesActivitesTest` · `test_proprietaire_et_administrateur_avec_l_acces_a_tous_cochent`
@@ -8514,10 +8760,7 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - AS : `refus.autorisation` (autorisation `acces_a_tous_les_etablissements`, « Votre compte n’a pas l’autorisation «
     Accès à tous les établissements de la société ». »), HTTP 403 (ses tuiles sont en lecture, sans « Enregistrer les
     activités ») ; R, qui n'a pas l'espace de la société : `page.pas_ouverte` (« Cette page n’est pas ouverte à votre
-    compte. »), HTTP 403 (Attend le choix de l'éditeur, pour le seul libellé de cette page (écran non ouvert de
-    l'espace courant) : `cahier/5` (2.5, L05, L06, L10, S105) écrit « Accès refusé » ; le test suit `ecrans.md` («
-    Cette page n'est pas ouverte à votre compte. ») jusqu'au choix. Une fiche ou un établissement hors de la portée
-    reste « Page introuvable », sans marque.) ; un responsable ne coche jamais les activités.
+    compte. »), HTTP 403 ; un responsable ne coche jamais les activités.
 - **Variantes d'isolation** :
   - Autorisation retirée : AT sans « Établissements : créer…, modifier, fermer et rouvrir » : `refus.autorisation`
     (autorisation `societe.etablissements.gerer`, « Votre compte n’a pas l’autorisation « Établissements : créer (avec
@@ -8769,9 +9012,9 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
     entrée `etablissement_ferme` au journal d'audit ; `confirmation.etablissement.fermer` (« Établissement Morel
     Fort-de-France fermé. ») ; les comptes de A2 sont gardés.
   - Mauvais mot de passe : `refus.mot_de_passe.incorrect` (« Le mot de passe est incorrect. ») ; motif `cession` ou
-    inconnu : refusée comme une saisie forgée (`ErreurTechnique` journalisée, alerte `refus.base.structure` (« Cette
-    opération n’a pas pu être enregistrée. Rien n’a été modifié. »), HTTP 422), rien n'étant écrit (la cession a son
-    propre geste).
+    inconnu : refusée comme une saisie forgée (`ErreurTechnique` journalisée avec le nom du champ, alerte
+    `refus.base.structure` (« Cette opération n’a pas pu être enregistrée. Rien n’a été modifié. »), HTTP 422), rien
+    n'étant écrit (la cession a son propre geste).
 - **Variantes d'isolation** :
   - Autorisation retirée : AT sans « Établissements : créer…, modifier, fermer et rouvrir » : `refus.autorisation`
     (autorisation `societe.etablissements.gerer`, « Votre compte n’a pas l’autorisation « Établissements : créer (avec
@@ -8813,19 +9056,20 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - `societe-et-etablissements.md` · Chaque nouvel établissement, changement de SIRET ou réouverture
   - `cahier/2` · `periodes_activite.periodes_activite_une_ouverte`
 - **Données de départ** :
-  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; A2 fermé temporairement ;
-    `App\Domain\Sirene\RepertoireSimule` : la fiche de A2 active, puis fermée ; une société N non validée avec un
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; A2 fermé temporairement ; le répertoire Sirene répondu par
+    `Http::fake` (« Données du module 1 ») : l'entrée de A2 active, puis fermée ; une société N non validée avec un
     établissement fermé.
 - **Geste** : P rouvre A2 avec son mot de passe par `POST
-  /societe/{societe}/etablissements/{etablissement}/reouverture` ; puis, la fiche fermée au répertoire, de nouveau ; P
+  /societe/{societe}/etablissements/{etablissement}/reouverture` ; puis, l'entrée fermée au répertoire, de nouveau ; P
   de N rouvre le sien.
 - **Résultat attendu** :
-  - Fiche active : `statut = actif`, motif effacé, une période ouverte, `etablissement_verifie_le` à l'instant du
-    contrôle, une entrée `etablissement_rouvert` au journal ; `confirmation.etablissement.rouvrir` (« Établissement
-    Morel Fort-de-France rouvert. »).
-  - Fiche fermée au répertoire : refusé par `refus.etablissements.siret_ferme_au_repertoire` (clé proposée par la
-    revue indépendante du rebranchement ; Entrée : son texte entre au catalogue avec la correction de la maquette)
-    (Entrée : la maquette ne relit pas encore le répertoire à la réouverture), A2 reste fermé.
+  - Entrée active : `statut = actif`, motif effacé, une période ouverte, `etablissement_verifie_le` à l'instant du
+    contrôle, une seule requête à l'API Sirene, pour ce SIRET (`Http::assertSentCount(1)`), aucune autre requête
+    (`Http::preventStrayRequests()`), une entrée `etablissement_rouvert` au journal ;
+    `confirmation.etablissement.rouvrir` (« Établissement Morel Fort-de-France rouvert. »).
+  - Entrée fermée au répertoire : refusé, A2 reste fermé, rien n'est écrit (Entrée : la maquette ne relit pas encore
+    le répertoire à la réouverture ; la clé et le texte de ce refus viendront avec elle, celui de
+    `refus.etablissements.siret_ferme_au_repertoire` ne parlant que de la création).
   - N non validée : rouvert sans période d'activité ; une réouverture ne lève jamais une suspension décidée par
     l'éditeur.
 - **Variantes d'isolation** :
@@ -8906,9 +9150,9 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - `cahier/2` · `etablissements.etablissements_siret_libere_le_figee`
   - `cahier/2` · `sirets_etablissements.sirets_etablissements_un_actuel`
 - **Données de départ** :
-  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; `App\Domain\Sirene\RepertoireSimule` avec une nouvelle fiche
-    active de A, même commune que A1, et une d'un autre territoire.
-- **Geste** : P change le SIRET de A1 pour la nouvelle fiche ; puis pour la fiche d'un autre territoire.
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; le répertoire Sirene répondu par `Http::fake` (« Données du
+    module 1 ») avec une nouvelle entrée active de A, même commune que A1, et une d'un autre territoire.
+- **Geste** : P change le SIRET de A1 pour la nouvelle entrée ; puis pour l'entrée d'un autre territoire.
 - **Résultat attendu** :
   - Même territoire : même établissement et son historique, nouveau SIRET effectif le jour même, l'ancien reste
     réservé (`sirets_etablissements`), contrôle au répertoire daté.
@@ -8977,11 +9221,11 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - `societe-et-etablissements.md` · Saint-Martin, Saint-Barthélemy et Saint-Pierre-et-Miquelon entrent dans PILIQI (décision
   - `societe-et-etablissements.md` · Le premier contrôle concluant fixe le territoire de
 - **Données de départ** :
-  - `App\Domain\Sirene\RepertoireSimule` avec des fiches de commune et code postal : 97801/97150, 97701/97133,
-    97502/97500, 97105/97100 (Guadeloupe), 97209/97200, 97411/97400, 97302/97300, 97611/97600, 2A004/20000,
-    69381/69001 ; une fiche sans commune, de code postal 97150.
-- **Geste** : `Territoire::lire(commune, codePostal)` pour chaque fiche ; puis P crée un établissement de chaque
-  fiche.
+  - le répertoire Sirene répondu par `Http::fake` (« Données du module 1 ») avec des entrées de commune et code postal
+    : 97801/97150, 97701/97133, 97502/97500, 97105/97100 (Guadeloupe), 97209/97200, 97411/97400, 97302/97300,
+    97611/97600, 2A004/20000, 69381/69001 ; une entrée sans commune, de code postal 97150.
+- **Geste** : `Territoire::lire(commune, codePostal)` pour chaque entrée ; puis P crée un établissement de chaque
+  entrée.
 - **Résultat attendu** :
   - Saint-Martin, Saint-Barthélemy, Saint-Pierre-et-Miquelon, Guadeloupe, Martinique, La Réunion, Guyane, Mayotte,
     Corse, métropole, dans cet ordre ; la commune se compare en entier, à défaut le code postal entier (sans commune,
@@ -8989,7 +9233,7 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
     ; il ne change plus ensuite.
   - Les territoires de la TVA (métropole, Corse, Guadeloupe, Martinique, La Réunion) demandent le régime de TVA de la
     société ; les cinq autres non.
-- **Variantes d'isolation** : sans objet : le territoire ne lit que la fiche lue.
+- **Variantes d'isolation** : sans objet : le territoire ne lit que l'entrée lue.
 
 ### `tests/Feature/Tenancy/TerritoireDUnEtablissementTest` · `test_collectivites_entrent_dans_piliqi_avec_leurs_limites`
 
@@ -9000,8 +9244,8 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - `societe-et-etablissements.md` · à Saint-Martin, à Saint-Barthélemy et à Saint-Pierre-et-Miquelon :
   - `societe-et-etablissements.md` · Limites connues, dites à l'inscription ou à la
 - **Données de départ** :
-  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; `App\Domain\Sirene\RepertoireSimule` avec une fiche de
-    Marigot (97801), de Gustavia (97701), de Saint-Pierre (97502) sous le SIREN de A.
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; le répertoire Sirene répondu par `Http::fake` (« Données du
+    module 1 ») avec une entrée de Marigot (97801), de Gustavia (97701), de Saint-Pierre (97502) sous le SIREN de A.
 - **Geste** : P crée chaque établissement par `POST /societe/{societe}/etablissements` (espace de la société ; `POST
   /cabinet/etablissements` dans un cabinet).
 - **Résultat attendu** :
@@ -9022,12 +9266,12 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - `societe-et-etablissements.md` · Tant qu'aucun document de l'établissement n'est numéroté, l'éditeur
   - `societe-et-etablissements.md` · Une revérification négative après la validation alerte le
 - **Données de départ** :
-  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; `App\Domain\Sirene\RepertoireSimule` : la fiche de A1 rend
-    un autre territoire, puis est fermée.
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; le répertoire Sirene répondu par `Http::fake` (« Données du
+    module 1 ») : l'entrée de A1 rend un autre territoire, puis est fermée.
 - **Geste** : la revérification planifiée relit A1 ; puis P, puis AT, disent « C'est vérifié » ; avant le premier
   document, l'éditeur corrige le territoire par sa procédure.
 - **Résultat attendu** :
-  - Autre territoire ou fiche fermée après la validation : le propriétaire et l'éditeur sont alertés, rien n'est
+  - Autre territoire ou entrée fermée après la validation : le propriétaire et l'éditeur sont alertés, rien n'est
     bloqué ; l'écart reste une seule fois dans l'« À faire » de l'espace de la société jusqu'au « C'est vérifié » de P
     ou d'un administrateur qui peut rouvrir A1, inscrit au journal d'audit.
   - Correction de l'éditeur avant tout document numéroté : inscrite au journal des événements de A1 et au journal
@@ -9050,18 +9294,19 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - `outillage.md` · Les activités qu'un code propose à un établissement
   - `cahier/2` · `etablissements.etablissements_code_activite_et_nomenclature`
 - **Données de départ** :
-  - `App\Domain\Sirene\RepertoireSimule` avec une fiche en NAF rév. 2 (47.25Z), une en NAF 2025, une au code absent de
-    la table des codes, et la table des codes d'activité écrite par sa migration (fichiers de l'INSEE du dépôt, Entrée
-    : sa table entre à `cahier/2`).
-- **Geste** : P crée un établissement de chaque fiche ; lire les activités proposées et les avertissements ; une
+  - le répertoire Sirene répondu par `Http::fake` (« Données du module 1 ») avec une entrée en NAF rév. 2 (47.25Z),
+    une en NAF 2025, une au code absent de la table des codes, et la table des codes d'activité écrite par sa
+    migration (fichiers de l'INSEE du dépôt, Entrée : sa table entre à `cahier/2`).
+- **Geste** : P crée un établissement de chaque entrée ; lire les activités proposées et les avertissements ; une
   société de type cabinet inscrite avec 47.25Z.
 - **Résultat attendu** :
   - Le code et sa nomenclature sont gardés tels que le répertoire les donne ; les activités proposées et les
     avertissements se lisent dans la table, un code de la NAF rév. 2 par ses codes de la NAF 2025 ; un code absent est
-    gardé sans activité proposée ni avertissement ; aucun appel au réseau (le test coupe le réseau).
+    gardé sans activité proposée ni avertissement ; aucune autre requête que la lecture de l'entrée
+    (`Http::preventStrayRequests()`).
   - Le code ne bloque que le cabinet (69.20Y ou 69.20Z exigé) ; une activité exonérée de TVA affiche « Déclarez son
     motif dans les paramètres fiscaux. ».
-- **Variantes d'isolation** : sans objet : le code ne lit que la fiche lue.
+- **Variantes d'isolation** : sans objet : le code ne lit que l'entrée lue.
 
 ### `tests/Feature/Tenancy/LimitesConnuesTest` · `test_limites_connues_dites_a_la_creation`
 
@@ -9078,10 +9323,10 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - `societe-et-etablissements.md` · TVA des services achetés à l'étranger par une
   - `societe-et-etablissements.md` · Il ne bloque que le cabinet d'expertise comptable
 - **Données de départ** :
-  - `App\Domain\Sirene\RepertoireSimule` avec des fiches de codes 86.21Z (médecin), 47.73Z (pharmacie), 49.32Z (taxi),
-    47.26Z (tabac), 55.10Z (« Hébergement »), une de Cayenne, une de Marigot ; une société qui ne fait que des
-    opérations exonérées.
-- **Geste** : P crée un établissement de chaque fiche par `POST /societe/{societe}/etablissements` (espace de la
+  - le répertoire Sirene répondu par `Http::fake` (« Données du module 1 ») avec des entrées de codes 86.21Z
+    (médecin), 47.73Z (pharmacie), 49.32Z (taxi), 47.26Z (tabac), 55.10Z (« Hébergement »), une de Cayenne, une de
+    Marigot ; une société qui ne fait que des opérations exonérées.
+- **Geste** : P crée un établissement de chaque entrée par `POST /societe/{societe}/etablissements` (espace de la
   société ; `POST /cabinet/etablissements` dans un cabinet) ; lire les avertissements de la réponse et de l'étape 1.
 - **Résultat attendu** :
   - Chaque création dit ses limites connues d'après son code, ses activités ou son territoire : SESAM-Vitale et tiers
@@ -9101,8 +9346,8 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - `societe-et-etablissements.md` · Un commerçant ambulant, un artisan qui travaille chez
   - `societe-et-etablissements.md` · Un établissement en diffusion partielle (nom et adresse
 - **Données de départ** :
-  - `App\Domain\Sirene\RepertoireSimule` avec un SIREN à un seul établissement actif (le siège), un à trois, dont un
-    en diffusion partielle.
+  - le répertoire Sirene répondu par `Http::fake` (« Données du module 1 ») avec un SIREN à un seul établissement
+    actif (le siège), un à trois, dont un en diffusion partielle.
 - **Geste** : sur la page du lien d'inscription, le propriétaire coche les établissements qu'il gère ; une société
   invitée par un cabinet voit le choix du cabinet.
 - **Résultat attendu** :
@@ -9259,13 +9504,15 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - `JeuDIsolation` du module 1 (en tête de ce fichier).
   - Fournisseur de données : chaque geste du module 1 qui écrit (création d'un compte ou d'un administrateur, cases
     cochées, portée, rôle, statut, accès redonné, nomination, création, modification, activités, « Je vends moi-même
-    ici », fermeture et réouverture d'un établissement) et son action au journal.
+    ici », fermeture et réouverture d'un établissement, demande de voir un identifiant) et son action au journal.
 - **Geste** : faire chaque geste ; lire la dernière entrée de la chaîne de la société ou de l'établissement.
 - **Résultat attendu** :
   - Une entrée par geste, dans la transaction du geste (un geste refusé n'en écrit aucune), avec l'action, l'auteur et
     son nom figé, la cible désignée par son uuid, la valeur avant et après de chaque paramètre ; l'entrée d'un geste
     d'établissement est dans la chaîne de cet établissement, celle d'un geste de la société dans la chaîne de la
     société ; aucune entrée ne porte un identifiant de connexion ni un mot de passe.
+  - Seule exception à « avant et après » : `identifiant_affiche` (catégorie `acces`) n'a ni valeur avant ni valeur
+    après, l'identifiant ne s'écrivant jamais au journal ; l'entrée nomme l'auteur et le compte visé.
 - **Variantes d'isolation** :
   - Autre société : P de B ouvre une entrée de A par son uuid : `page.introuvable` (« Page introuvable. »), HTTP 404,
     la même réponse qu'un uuid qui n'existe pas ; le journal de B ne montre jamais une entrée de A.
@@ -9695,12 +9942,13 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
 - **Données de départ** :
   - `JeuDIsolation` du module 1 (en tête de ce fichier).
 - **Geste** : AS crée R3 responsable de A1 ; AS nomme V responsable ; V se connecte pour la première fois ; AS redonne
-  l'accès à O.
+  l'accès à O ; AT demande à voir l'identifiant de V2, dont le mot de passe est encore l'identifiant.
 - **Résultat attendu** :
   - Chaque notification va au propriétaire seul (« Le propriétaire est prévenu »), avec le nom de l'auteur, le nom
     visé et l'établissement ; la liste des destinataires ne sort jamais un compte que le lecteur ne voit pas ; les
     messages sont ceux du catalogue (`notification.compte_cree_par_un_administrateur` (« AS a créé le compte de R3
-    dans l’établissement Morel Lyon. »)).
+    dans l’établissement Morel Lyon. ») ; `notification.identifiant_affiche` (« AT a affiché l’identifiant de V2, dont
+    le mot de passe est encore l’identifiant. »), qui ne porte jamais l'identifiant).
 - **Variantes d'isolation** :
   - Autre société : la cloche de P de B ne montre aucune notification de A ; P de B vise une notification de A par son
     uuid : `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; rien de
@@ -9911,14 +10159,16 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - `comptes-et-equipe.md` · Gestes réservés au propriétaire : connecter la plateforme
 - **Données de départ** :
   - `JeuDesEcransDuModule1` (en tête de ce fichier).
-- **Geste** : L. Ferrand ouvre l'adresse du « Journal d'audit » de Maison Ferrand ; puis celle de « Administrateurs ».
+- **Geste** : L. Ferrand ouvre l'adresse du « Journal d'audit » de Maison Ferrand ; puis celle de « Administrateurs »
+  ; L. Fontaine, `societe.etablissements.gerer` retirée, ouvre l'adresse de « Créer un établissement » ; M. Joseph,
+  dans le panneau de `LYO`, ouvre l'adresse de « Comptes ».
 - **Résultat attendu** :
-  - `page.pas_ouverte` (« Cette page n’est pas ouverte à votre compte. »), HTTP 403 ; la page ne montre aucune donnée
-    du journal ; ni le menu ni la palette ne proposent ces écrans à un administrateur.
-  - Attend le choix de l'éditeur, pour le seul libellé de cette page (écran non ouvert de l'espace courant) :
-    `cahier/5` (2.5, L05, L06, L10, S105) écrit « Accès refusé » ; le test suit `ecrans.md` (« Cette page n'est pas
-    ouverte à votre compte. ») jusqu'au choix. Une fiche ou un établissement hors de la portée reste « Page
-    introuvable », sans marque.
+  - Chaque fois : `page.pas_ouverte` (« Cette page n’est pas ouverte à votre compte. »), HTTP 403 ; la page ne montre
+    aucune donnée de l'écran demandé ; ni le menu ni la palette ne proposent ces écrans à ce compte.
+  - Aucune page ne s'intitule « Accès refusé » (décision de l'éditeur du 08/12/2026) : ni le titre de la page, ni
+    celui de l'onglet, ni un texte de la page.
+  - La page d'un écran non ouvert n'est jamais « Page introuvable » : celle-ci est réservée à une fiche ou un panneau
+    d'un autre établissement, d'une autre société, ou d'une ligne qui n'existe pas.
 - **Variantes d'isolation** :
   - Autre société : S. Haddad (Mobile Express) ouvre l'adresse de cette page de Maison Ferrand, avec son uuid :
     `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; ni nom, ni
@@ -9944,10 +10194,6 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - L. Ferrand : l'écran ne lui propose que le panneau de `FDF` et l'espace de la société.
   - M. Joseph (un seul établissement) : `page.pas_ouverte` (« Cette page n’est pas ouverte à votre compte. »), HTTP
     403.
-  - Attend le choix de l'éditeur, pour le seul libellé de cette page (écran non ouvert de l'espace courant) :
-    `cahier/5` (2.5, L05, L06, L10, S105) écrit « Accès refusé » ; le test suit `ecrans.md` (« Cette page n'est pas
-    ouverte à votre compte. ») jusqu'au choix. Une fiche ou un établissement hors de la portée reste « Page
-    introuvable », sans marque.
 - **Variantes d'isolation** :
   - Autre établissement : L. Ferrand ouvre l'adresse du panneau de `LYO` : `page.introuvable` (« Page introuvable. »),
     HTTP 404, la même réponse qu'un uuid qui n'existe pas.
@@ -10227,8 +10473,9 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
 - **Résultat attendu** :
   - Les cinq établissements, le principal en tête puis par code (décision du coordinateur) ; chaque carte : code, nom,
     territoire, « N membres de l'équipe » (le nombre de membres, décision du coordinateur), activités ; les chiffres :
-    Ouverts 4 sur 5, Fermés 1, Territoires 5 dont 3 sans TVA, Répertoire Sirene 4 sur 4 ; « Gustavia · Hôtel » fermé
-    le 24/10/2027 ; aucun nombre dans le menu.
+    Ouverts 4 sur 5, Fermés 1, Territoires 5 dont 3 sans TVA, Répertoire Sirene 4 sur 4 ; « Gustavia · Hôtel » marqué
+    « Fermé temporairement », « Fermé le 24/10/2027 » au pied de sa carte (image `A-etablissements`) ; aucun nombre
+    dans le menu.
 - **Variantes d'isolation** :
   - Autre société : S. Haddad (Mobile Express) ouvre l'adresse de cette page de Maison Ferrand, avec son uuid :
     `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; ni nom, ni
@@ -10247,10 +10494,31 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
     établissement fermé d'une société non validée, sans période d'activité.
 - **Geste** : C. Ferrand ouvre « Établissements ».
 - **Résultat attendu** :
-  - « Fermé le 24/10/2027 » pour `FDF` : la fin de sa dernière période d'activité, au calendrier de la Martinique
-    (22:30 le 24), pas au jour de Paris (le 25) ; aucune colonne nouvelle n'est lue.
-  - Sans période : « Fermé », sans date (Entrée : la correction de la maquette tranche ce cas).
+  - « Fermé le 24/10/2027 » au pied de la carte de `FDF` (image `A-etablissements`) : la fin de sa dernière période
+    d'activité, au calendrier de la Martinique (22:30 le 24), pas au jour de Paris (le 25) ; aucune colonne nouvelle
+    n'est lue.
+  - Attend l'écran de la maquette : la carte d'un établissement fermé sans période d'activité (société non validée) ;
+    l'image acceptée ne montre que le cas daté, et l'écran de la maquette ne rend pas encore la date.
 - **Variantes d'isolation** : sans objet : la date ne lit que l'établissement de la carte.
+
+### `tests/Browser/Etablissements/ListeDesEtablissementsTest` · `test_marque_de_fermeture_selon_le_motif`
+
+- **Lot** : L11
+- **Groupe** : navigateurs.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · La société ferme elle-même un établissement et le
+  - `ecrans.md` · Un geste d'écran qui ne change que l'affichage
+- **Données de départ** :
+  - `JeuDesEcransDuModule1` (en tête de ce fichier) ; `GUS` fermé temporairement (jeu) ; `SPM` fermé pour cessation
+    par la fabrique du test.
+- **Geste** : C. Ferrand ouvre « Établissements », choisit le filtre « Fermés », puis ouvre la fiche de `GUS` et de
+  `SPM`.
+- **Résultat attendu** :
+  - Cartes : « Fermé temporairement » pour `GUS`, « Fermé définitivement » pour `SPM`, « Ouvert » pour les trois
+    autres ; la même marque sur la fiche de chacun.
+  - Chiffre « Fermés » : 2, « temporairement ou définitivement » ; filtre « Fermés » : les deux cartes seules, zéro
+    requête réseau pendant le geste (compteur du harnais en navigateur).
+- **Variantes d'isolation** : sans objet : la marque ne lit que l'établissement de la carte.
 
 ### `tests/Browser/Etablissements/ListeDesEtablissementsTest` · `test_menu_d_une_carte_selon_les_gestes_acceptes`
 
@@ -10265,10 +10533,10 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
 - **Geste** : C. Ferrand ouvre le menu « ⋯ » de `FDF`, puis de `GUS` ; L. Ferrand ouvre le menu de `FDF`.
 - **Résultat attendu** :
   - Ouvrir le menu : zéro requête réseau pendant le geste (compteur du harnais en navigateur).
-  - C. Ferrand : « Modifier », « Fermer l'établissement » pour `FDF`, « Rouvrir » pour `GUS` ; L. Ferrand
-    (`societe.etablissements.gerer` sans l'accès à tous) : « Modifier » et « Fermer l'établissement » pour `FDF`,
-    acceptés par le serveur, et rien qui demande l'accès à tous (le menu lit `Autorisations::gestesSur`, comme le
-    serveur).
+  - C. Ferrand : « Fermer l'établissement » pour `FDF`, « Rouvrir l'établissement » pour `GUS` ; L. Ferrand
+    (`societe.etablissements.gerer` sans l'accès à tous) : « Fermer l'établissement » pour `FDF`, accepté par le
+    serveur, et rien qui demande l'accès à tous (le menu lit `Autorisations::gestesSur`, comme le serveur) ; une carte
+    sans geste permis n'a pas de menu « ⋯ » ; chaque carte garde son bouton « Gérer », qui ouvre la fiche.
   - Attend l'écran de la maquette : « Céder », « Indiquer comme principal » et « Changer de SIRET » restent sur leur
     transition et se testent avec leur module.
 - **Variantes d'isolation** :
@@ -10283,15 +10551,15 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - `comptes-et-equipe.md` · « Je vends moi-même ici » : il
 - **Données de départ** :
   - `JeuDesEcransDuModule1` (en tête de ce fichier).
-- **Geste** : C. Ferrand choisit « Fermer l'établissement » pour `SPM` : la fenêtre s'ouvre ; il choisit « temporaire
-  », tape un mauvais mot de passe, puis le bon ; puis « Rouvrir » `SPM`.
+- **Geste** : C. Ferrand choisit « Fermer l'établissement » pour `SPM` : la fenêtre s'ouvre ; il garde le motif «
+  Fermeture temporaire », tape un mauvais mot de passe, puis le bon ; puis « Rouvrir l'établissement » `SPM`.
 - **Résultat attendu** :
   - Ouvrir et annuler la fenêtre : zéro requête réseau pendant le geste (compteur du harnais en navigateur) ; mauvais
     mot de passe : `refus.mot_de_passe.incorrect` (« Le mot de passe est incorrect. ») sous le champ, bordé de rouge
     (écran C2) ; le bon : un seul appel au serveur, qui change des données retenues (le compte rendu du lot nomme ce
     geste), `confirmation.etablissement.fermer` (« Établissement Saint-Pierre · Gîte fermé. »), la carte dit « Fermé
-    le 03/12/2027 » ; « Rouvrir » : `confirmation.etablissement.rouvrir` (« Établissement Saint-Pierre · Gîte rouvert.
-    »).
+    temporairement » et « Fermé le 03/12/2027 » ; « Rouvrir l'établissement » : `confirmation.etablissement.rouvrir`
+    (« Établissement Saint-Pierre · Gîte rouvert. »), la carte redit « Ouvert ».
 - **Variantes d'isolation** : sans objet : la fermeture ne lit que l'établissement de la carte.
 
 ### `tests/Browser/Etablissements/ListeDesEtablissementsTest` · `test_administrateur_d_une_selection_ne_voit_que_sa_portee`
@@ -10329,8 +10597,13 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   pour le texte, 3:1 pour les grands textes et les bordures utiles), mesuré sur chaque texte visible, menus, bulles et
   fenêtres ouverts compris.
 - **Résultat attendu** :
-  - Chaque étape est celle de son image ; le SIREN 007 788 995 est montré, jamais modifiable ; « Déjà dans PILIQI »
-    liste `LYO`, `FDF`, `MAR`, `GUS` et `SPM` ; adresse, commune et territoire en lecture seule.
+  - Chaque étape est celle de son image ; le SIREN 007 788 995 est montré, jamais modifiable ; la carte « Répertoire
+    Sirene » dit « 2 disponibles » et montre exactement trois tuiles : CAVE FERRAND (…00038, « 5 place des Terreaux,
+    69001 Lyon », 47.25Z), l'entrée sans enseigne de Cayenne (…00053, « 12 avenue du Général de Gaulle, 97300 Cayenne
+    », 47.29Z), et « Saisir un NIC » ; ni l'entrée fermée (…00087), ni celle en diffusion partielle (…00095), ni un
+    établissement déjà créé ; « Déjà dans PILIQI » liste `LYO`, `FDF`, `MAR`, `GUS` et `SPM` ; adresse, commune et
+    territoire en lecture seule.
+  - Le chargement de la page lit la liste du SIREN à l'API Sirene, une seule requête (`Http::fake`).
 - **Variantes d'isolation** :
   - Autre société : S. Haddad (Mobile Express) ouvre l'adresse de cette page de Maison Ferrand, avec son uuid :
     `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; ni nom, ni
@@ -10344,16 +10617,20 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - `societe-et-etablissements.md` · À la création, PILIQI propose la liste des
   - `ecrans.md` · Un geste d'écran qui ne change que l'affichage
   - `societe-et-etablissements.md` · Activités de l'établissement (décision du 08/12/2026) : six
+  - `societe-et-etablissements.md` · Il se lit au code de la commune
+  - `societe-et-etablissements.md` · PILIQI lit et garde le code d'activité de
 - **Données de départ** :
   - `JeuDesEcransDuModule1` (en tête de ce fichier).
-- **Geste** : C. Ferrand choisit la tuile « Cave Ferrand · Terreaux », puis « Cayenne », puis revient à la première.
+- **Geste** : C. Ferrand choisit la tuile CAVE FERRAND, puis celle de Cayenne, puis revient à la première.
 - **Résultat attendu** :
-  - Le NIC et le nom se préremplissent, un code est proposé (« CAV »), les activités de son code d'activité sont
-    proposées avec l'étiquette « proposé » (case ronde des tuiles) ; adresse « 5 place des Terreaux, 69001 Lyon »,
-    commune 69381 et territoire « Métropole » en lecture seule ; choisir une tuile : zéro requête réseau pendant le
-    geste (compteur du harnais en navigateur) (la liste du répertoire est chargée avec la page).
+  - Le NIC et le nom se préremplissent (« Cave Ferrand »), un code est proposé (« CAV »), les activités de son code
+    d'activité sont proposées avec l'étiquette « proposé » (case ronde des tuiles) ; la carte « Territoire » dit «
+    Métropole », la commune « Lyon », le code de commune 69381 et le code d'activité « 47.25Z · NAF rév. 2 », en
+    lecture seule ; Cayenne : « Guyane », « Établissement Cayenne », code « CAY », l'avertissement de l'octroi de mer
+    ; choisir une tuile : zéro requête réseau pendant le geste (compteur du harnais en navigateur) (la liste du
+    répertoire est chargée avec la page).
 - **Variantes d'isolation** :
-  - Autre société : la liste ne montre que les établissements du SIREN de Maison Ferrand.
+  - Autre société : la liste ne montre que les entrées du SIREN de Maison Ferrand.
 
 ### `tests/Browser/Etablissements/CreationDUnEtablissementTest` · `test_saisir_un_nic`
 
@@ -10363,19 +10640,30 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - `societe-et-etablissements.md` · À la création, PILIQI propose la liste des
   - `societe-et-etablissements.md` · Un établissement en diffusion partielle (nom et adresse
   - `societe-et-etablissements.md` · Le SIRET, à clé de contrôle valide, actif
+  - `societe-et-etablissements.md` · Chaque nouvel établissement, changement de SIRET ou réouverture
 - **Données de départ** :
-  - `JeuDesEcransDuModule1` (en tête de ce fichier) ; le répertoire simulé a un NIC en diffusion partielle (00087), un
-    NIC fermé, et ne connaît pas 00095.
-- **Geste** : C. Ferrand choisit « Saisir un NIC » et tape chaque NIC, va jusqu'au récapitulatif et clique « Créer
-  l'établissement ».
+  - `JeuDesEcransDuModule1` (en tête de ce fichier) ; le répertoire du SIREN a …00095 en diffusion partielle (commune
+    69266, Villeurbanne), …00087 fermé, et aucune entrée pour 00103 (SIRET à clé juste).
+- **Geste** : C. Ferrand choisit « Saisir un NIC » : la carte « Établissement absent de la liste » montre les champs
+  NIC et « Adresse (en diffusion partielle seulement) », à côté du nom et du code ; il tape 00038 (le NIC d'une tuile)
+  et clique « Continuer » ; puis tape 00095 et la voie « 3 rue Francis de Pressensé », un nom et un code, va jusqu'au
+  récapitulatif et clique « Créer l'établissement » ; puis recommence avec 00087, puis 00103, sans voie.
 - **Résultat attendu** :
-  - Diffusion partielle : seule la ligne de rue se tape ; l'établissement est créé avec la commune, le code postal et
-    le territoire du répertoire.
-  - NIC fermé, NIC inconnu : la création est refusée (`refus.etablissements.siret_ferme_au_repertoire`,
-    `refus.etablissements.siret_inconnu_au_repertoire`, Entrée : leurs textes au catalogue), en alerte à l'étape 1 ;
-    rien n'est créé.
-  - Attend l'écran de la maquette : ce que montrent l'étape 1 et le récapitulatif pour un NIC tapé avant la création
-    (le répertoire ne se lit qu'au geste qui crée, sans appel au serveur qui n'écrirait rien, protocole, point 8).
+  - Le NIC d'une tuile : l'alerte « Cet établissement est dans la liste du répertoire Sirene : choisissez-le dans la
+    liste. » à l'étape 1, zéro requête réseau pendant le geste (compteur du harnais en navigateur) ; un NIC de moins
+    de cinq chiffres : « Saisissez le NIC à cinq chiffres de l'établissement. », zéro requête réseau pendant le geste
+    (compteur du harnais en navigateur).
+  - Avant la création, l'écran ne lit rien au répertoire pour un NIC tapé : l'adresse dit « 3 rue Francis de
+    Pressensé, commune lue au répertoire Sirene à la création » et le territoire « Lu au répertoire Sirene à la
+    création », à l'étape 2 et au récapitulatif ; aucune carte « Territoire ».
+  - 00095 : un seul appel au serveur, qui change des données retenues (le compte rendu du lot nomme ce geste) ;
+    l'établissement est créé avec la voie tapée, la commune 69266, la ville « Villeurbanne », le territoire
+    `metropole` et le code 47.11G (NAF 2025) lus au répertoire ; la demande n'envoie que le SIRET, le nom, le code,
+    les activités, l'e-mail, la case et la voie.
+  - 00087 : `refus.etablissements.siret_ferme_au_repertoire` (« Cet établissement est fermé au répertoire Sirene de
+    l’INSEE : il ne peut pas être créé dans PILIQI. ») ; 00103 : `refus.etablissements.siret_inconnu_au_repertoire` («
+    Ce SIRET est inconnu au répertoire Sirene de l’INSEE : vérifiez le NIC de l’établissement. ») ; chaque refus en
+    alerte au récapitulatif, là où le geste a été fait ; rien n'est créé.
 - **Variantes d'isolation** : sans objet : le NIC se compose avec le SIREN de la société de la session.
 
 ### `tests/Browser/Etablissements/CreationDUnEtablissementTest` · `test_activites_et_refus_de_l_occasion_sans_revente`
@@ -10427,16 +10715,18 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - `societe-et-etablissements.md` · Les entreprises de Nouvelle-Calédonie, de Polynésie française et
 - **Données de départ** :
   - `JeuDesEcransDuModule1` (en tête de ce fichier).
-- **Geste** : au récapitulatif, C. Ferrand clique « Modifier » de chaque carte, revient, puis « Créer l'établissement
-  » ; une autre création avec une fiche de code postal 98000.
+- **Geste** : au récapitulatif de CAVE FERRAND renommée « Cave Ferrand · Terreaux », C. Ferrand clique « Modifier » de
+  chaque carte, revient, puis « Créer l'établissement » ; une autre création avec une entrée de code postal 98000
+  (Monaco) ajoutée au répertoire du SIREN pour ce test.
 - **Résultat attendu** :
   - Quatre cartes (Établissement, Activités, Votre vente, Numéros), chacune avec « Modifier » qui rouvre son étape
     (zéro requête réseau pendant le geste (compteur du harnais en navigateur)) ; une ligne dit que le code `CAV` ne
     change plus dès le premier document et que le territoire est fixé ; « Créer l'établissement » : un seul appel au
     serveur, qui change des données retenues (le compte rendu du lot nomme ce geste), retour à « Établissements » avec
     la nouvelle carte et `confirmation.etablissement.creer` (« Établissement Cave Ferrand · Terreaux créé. »).
-  - Code postal 98000 : le récapitulatif ne dit jamais « Métropole » ; la création rend
-    `refus.etablissements.territoire_hors_de_piliqi` (« PILIQI ne couvre pas ce territoire. »).
+  - Code postal 98000 : la carte « Territoire » et le récapitulatif disent « Hors des territoires de PILIQI », jamais
+    « Métropole », avec l'alerte `refus.etablissements.territoire_hors_de_piliqi` (« PILIQI ne couvre pas ce
+    territoire. ») ; la création rend le même refus.
 - **Variantes d'isolation** : sans objet : le récapitulatif ne lit que la page.
 
 ### `tests/Browser/Etablissements/CreationDUnEtablissementTest` · `test_guyane_dit_que_l_octroi_de_mer_n_est_pas_calcule`
@@ -10448,7 +10738,7 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - `territoires-et-ventes-hors-de-france.md` · Guyane et Mayotte (décision du 08/12/2026) : la
 - **Données de départ** :
   - `JeuDesEcransDuModule1` (en tête de ce fichier).
-- **Geste** : C. Ferrand choisit la tuile « Cayenne » (écran `A-creation-guyane`) et va au récapitulatif.
+- **Geste** : C. Ferrand choisit la tuile de Cayenne (écran `A-creation-guyane`) et va au récapitulatif.
 - **Résultat attendu** :
   - Territoire « Guyane », sans TVA, avec l'avertissement `avertissement.etablissements.octroi_de_mer_non_calcule` («
     La TVA n’existe pas dans ce territoire, et PILIQI ne calcule pas l’octroi de mer de cet établissement. ») à
@@ -10562,8 +10852,12 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
     `acces_a_tous_les_etablissements`, « Votre compte n’a pas l’autorisation « Accès à tous les établissements de la
     société ». »), HTTP 403, rien n'est écrit (L. Ferrand a `societe.etablissements.gerer`, que le serveur contrôle
     d'abord, décision C5 du coordinateur).
+  - L. Fontaine, `societe.etablissements.gerer` retirée, ouvre la fiche de `VIN` : le nom, le code, l'e-mail et le
+    téléphone en lecture seule (`readonly`), sans « Enregistrer » ni « Enregistrer les activités », les tuiles
+    désactivées, aucun geste dans le menu « ⋯ » ; ce qu'elle ne peut pas changer ne se montre jamais modifiable.
 - **Variantes d'isolation** :
-  - Ce test est lui-même la variante : un administrateur d'une sélection.
+  - Ce test est lui-même la variante : un administrateur d'une sélection, puis un administrateur sans l'autorisation
+    de gérer les établissements.
 
 ### `tests/Browser/Etablissements/FicheDUnEtablissementTest` · `test_activite_gardee_par_ses_documents`
 
@@ -10600,7 +10894,9 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
 - **Résultat attendu** :
   - M. Joseph, responsable, « + Télécharger les documents » ; D. Roux, vendeur, « 17 sur 51 », « Mot de passe : encore
     son identifiant » ; A. Vidal, observateur, « 8 sur 51 » ; l'interrupteur « Je vends moi-même ici » éteint ; chaque
-    identifiant montré à C. Ferrand ; le panneau en indigo.
+    identifiant montré à C. Ferrand sur chaque carte ; aucune carte ne propose « Afficher l'identifiant » (geste de la
+    seule fiche d'un compte) ; le panneau en indigo.
+  - M. Joseph ouvre la même page : il voit son identifiant et ceux de D. Roux et d'A. Vidal, aucun autre.
 - **Variantes d'isolation** :
   - Autre société : S. Haddad (Mobile Express) ouvre l'adresse de cette page de Maison Ferrand, avec son uuid :
     `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; ni nom, ni
@@ -10629,6 +10925,8 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - Dès L24, décocher avec sa caisse ouverte : le refus C1 dans la carte du propriétaire (Entrée : son message au
     catalogue).
   - M. Joseph, D. Roux et A. Vidal ne voient pas l'interrupteur.
+  - C. Ferrand dans le panneau de `GUS`, fermé : l'interrupteur est montré désactivé, sans geste ; le toucher
+    n'appelle pas le serveur (zéro requête réseau pendant le geste (compteur du harnais en navigateur)).
 - **Variantes d'isolation** : sans objet : la case ne lit que l'établissement du panneau.
 
 ### `tests/Browser/Equipe/EquipeDeLEtablissementTest` · `test_creer_un_compte_et_remettre_l_identifiant`
@@ -10786,6 +11084,7 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
 - **Règles protégées** :
   - `comptes-et-equipe.md` · Il ne se montre qu'à la personne, au
   - `ecrans.md` · Une liste charge les lignes de sa période,
+  - `comptes-et-equipe.md` · La recherche d'un compte par son identifiant ne
 - **Données de départ** :
   - `JeuDesEcransDuModule1` (en tête de ce fichier).
 - **Geste** : M. Joseph tape « Roux », puis l'identifiant de D. Roux, puis celui de L. Ferrand, dans « Nom ou
@@ -10871,6 +11170,8 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - `ecrans.md` · Chaque écran, chaque fenêtre, chaque menu déroulant ouvert,
   - `CLAUDE.md` · 8. Écrans et gestes : pas de maquette,
   - `isolation-et-lectures.md` · la liste et le tableau de bord des
+  - `comptes-et-equipe.md` · Il ne se montre qu'à la personne, au
+  - `comptes-et-equipe.md` · La recherche d'un compte par son identifiant ne
 - **Données de départ** :
   - `JeuDesEcransDuModule1` (en tête de ce fichier).
 - **Geste** : C. Ferrand, puis L. Ferrand, ouvrent « Comptes » en mode clair puis sombre (par `prefers-color-scheme`
@@ -10881,7 +11182,9 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - La page est dans le style de la maquette unique (tableaux `fi-ta`, `fiPage`, `fiSec`), que `ecrans.md` garde pour
     cet écran : aucune image nouvelle n'est attendue (décision du coordinateur du 08/12/2026) ; C. Ferrand voit tous
     les comptes et « Créer un administrateur » ; L. Ferrand ne voit que les comptes de sa portée (`FDF`) et les
-    administrateurs, sans identifiant ni bouton « Créer un administrateur ».
+    administrateurs, sans autre identifiant que le sien, et sans bouton « Créer un administrateur » ; dans « Nom, rôle
+    ou identifiant », l'identifiant de P. Lucien ne trouve personne, le sien la trouve (zéro requête réseau pendant le
+    geste (compteur du harnais en navigateur)).
 - **Variantes d'isolation** :
   - Autre société : S. Haddad (Mobile Express) ouvre l'adresse de cette page de Maison Ferrand, avec son uuid :
     `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; ni nom, ni
@@ -10932,10 +11235,19 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   utiles), mesuré sur chaque texte visible, menus, bulles et fenêtres ouverts compris.
 - **Résultat attendu** :
   - La fiche est dans le style de la maquette unique (tableaux `fi-ta`, `fiPage`, `fiSec`), que `ecrans.md` garde pour
-    cet écran : aucune image nouvelle n'est attendue (décision du coordinateur du 08/12/2026) ; elle montre et fait
-    marcher, pour un administrateur, « Modifier la portée et les autorisations de société » (`administrateur.portee`
-    et `compte.modifier`), et pour chaque compte « Changer de rôle » (`compte.modifier`), les gestes du statut et «
-    Redonner l'accès » ; « Transmettre la propriété » reste sur sa transition (module suivant).
+    cet écran : aucune image nouvelle n'est attendue (décision du coordinateur du 08/12/2026) ; son menu « ⋯ » («
+    Gestes du compte ») montre, chacun seulement quand la garde de son geste le permet (`Autorisations::gestesSur`), «
+    Nommer responsable », « Redonner l'accès », « Afficher l'identifiant », « Suspendre », « Réactiver », « Réintégrer
+    » et, à part, « Retirer de la société » ; une fiche sans geste permis n'a pas de menu ; la fiche d'un vendeur,
+    d'un observateur ou d'un responsable a le bouton « Équipe de l'établissement ».
+  - La carte « Le compte » : Nom, Identifiant de connexion, Rôle, Établissements, Statut, Connexion, « Mot de passe »
+    (« Encore son identifiant » ou « Choisi par la personne ») pour le propriétaire seul, E-mail quand il existe.
+  - Attend l'écran de la maquette (I2 de `en-cours/MODULE-1.md`) : « Modifier la portée et les autorisations de
+    société » d'un administrateur (`administrateur.portee` et `compte.modifier`) et le passage d'un membre à
+    administrateur ; « Transmettre la propriété » reste sur sa transition (module suivant).
+  - La ligne « Identifiant de connexion » montre l'identifiant à qui le lit (C. Ferrand, pour chaque compte), « — » à
+    tout autre ; « Afficher l'identifiant » n'est que dans le menu « ⋯ » de la fiche, jamais sur une carte de
+    l'équipe.
 - **Variantes d'isolation** :
   - Autre société : S. Haddad (Mobile Express) ouvre l'adresse de cette page de Maison Ferrand, avec son uuid :
     `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; ni nom, ni
@@ -10953,6 +11265,8 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
 - **Geste** : C. Ferrand ouvre « Modifier la portée et les autorisations de société » de L. Ferrand, coche `MAR` et
   `GUS` (fermé), coche « Responsables : nommer et retirer… », puis enregistre.
 - **Résultat attendu** :
+  - Attend l'écran de la maquette (I2 de `en-cours/MODULE-1.md`) : le geste `administrateur.portee` est dans la base
+    de la maquette, son écran est à remettre ; ce test se code sur l'écran accepté.
   - Cocher dans la fenêtre : zéro requête réseau pendant le geste (compteur du harnais en navigateur) ; enregistrer :
     un seul appel au serveur, qui change des données retenues (le compte rendu du lot nomme ce geste) ; la portée
     garde `GUS` fermé (modifiable, décision du coordinateur) ; les autorisations de la société qui demandent l'accès à
@@ -10969,14 +11283,18 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - `comptes-et-equipe.md` · Les comptes d'un établissement cédé ou fermé définitivement
 - **Données de départ** :
   - `JeuDesEcransDuModule1` (en tête de ce fichier) ; `GUS` fermé avec un vendeur.
-- **Geste** : C. Ferrand passe D. Roux de vendeur à observateur ; puis tente « Responsable » ; puis passe A. Vidal
-  administrateur d'une sélection ; puis tente de passer le vendeur de `GUS` administrateur.
+- **Geste** : C. Ferrand ouvre « Rôle et autorisations » de D. Roux, choisit la tuile « Observateur », puis « Changer
+  le rôle » ; puis envoie le rôle « responsable » par la route du geste ; puis fait de même pour le vendeur de `GUS`.
 - **Résultat attendu** :
+  - Le panneau n'offre que les tuiles « Vendeur » et « Observateur » ; sa bulle dit qu'un vendeur ou un observateur
+    devient responsable par « Nommer responsable ».
   - Vendeur → observateur : un seul appel au serveur, qui change des données retenues (le compte rendu du lot nomme ce
-    geste), `confirmation.compte.modifier` (« Le rôle du compte est modifié. ») ; « Responsable » renvoie à « Nommer
-    responsable » (`refus.comptes.nommer_par_son_geste` (« Un vendeur ou un observateur devient responsable par «
-    Nommer responsable ». »)) ; administrateur : la portée se choisit dans la même fenêtre ; vendeur de `GUS` fermé :
-    `refus.comptes.etablissement_ferme` (« Cet établissement est fermé : son équipe ne change plus. »).
+    geste), `confirmation.compte.modifier` (« Le rôle du compte est modifié. »).
+  - « responsable » envoyé à la route : `refus.comptes.nommer_par_son_geste` (« Un vendeur ou un observateur devient
+    responsable par « Nommer responsable ». ») ; vendeur de `GUS` fermé : `refus.comptes.etablissement_ferme` (« Cet
+    établissement est fermé : son équipe ne change plus. ») ; rien n'est changé.
+  - Attend l'écran de la maquette (I2 de `en-cours/MODULE-1.md`) : le passage d'un membre à administrateur d'une
+    sélection, sa portée choisie dans la même fenêtre.
 - **Variantes d'isolation** : sans objet : le rôle ne lit que le compte visé.
 
 ### `tests/Browser/Comptes/FicheDUnCompteTest` · `test_afficher_l_identifiant_par_un_administrateur`
@@ -10985,16 +11303,32 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
 - **Groupe** : navigateurs.
 - **Règles protégées** :
   - `comptes-et-equipe.md` · Il ne se montre qu'à la personne, au
+  - `comptes-et-equipe.md` · Un administrateur ne demande à voir que l'identifiant
+  - `ecrans.md` · Un geste d'écran qui ne change que l'affichage
 - **Données de départ** :
-  - `JeuDesEcransDuModule1` (en tête de ce fichier).
-- **Geste** : L. Fontaine ouvre la fiche de T. Girard, puis clique « Afficher l'identifiant ».
+  - `JeuDesEcransDuModule1` (en tête de ce fichier) ; A. Morin (vendeur de `PAR`, jamais connecté) a encore son
+    identifiant pour mot de passe ; T. Girard (vendeur de `VIN`) a choisi le sien.
+- **Geste** : L. Fontaine ouvre la fiche de T. Girard, ouvre le menu « ⋯ », choisit « Afficher l'identifiant » : la
+  fenêtre s'ouvre ; elle l'annule, recommence et clique « Afficher l'identifiant » ; puis recharge la fiche ; puis
+  fait de même sur la fiche d'A. Morin ; S. Haddad ouvre ensuite les fiches et sa cloche.
 - **Résultat attendu** :
-  - Avant le geste, l'identifiant n'est ni affiché ni dans le HTML ; « Afficher l'identifiant » : un seul appel au
-    serveur, qui change des données retenues (le compte rendu du lot nomme ce geste) (une entrée au journal d'audit),
-    puis l'identifiant s'affiche ; S. Haddad le lit sans geste ; H. Perrin le lit pour R. Diallo, vendeur de `MTR`,
-    sans geste.
+  - Avant le geste, la ligne « Identifiant de connexion » dit « — », et l'identifiant n'est pas dans le HTML.
+  - Ouvrir le menu, ouvrir et annuler la fenêtre : zéro requête réseau pendant le geste (compteur du harnais en
+    navigateur) ; la fenêtre, titrée « Afficher l'identifiant » avec le nom du compte, dit « Votre demande s’inscrit
+    au journal d’audit. Si le mot de passe de ce compte est encore son identifiant, le propriétaire en est prévenu. ».
+  - « Afficher l'identifiant » : un seul appel au serveur, qui change des données retenues (le compte rendu du lot
+    nomme ce geste) ; la confirmation brève dit `confirmation.compte.afficher_identifiant` (« Identifiant de T. Girard
+    : 90437215. Votre demande est inscrite au journal d’audit. ») ; la fenêtre se ferme ; la fiche rechargée dit de
+    nouveau « — » : la page ne garde pas l'identifiant.
+  - T. Girard : aucune notification ; A. Morin : la cloche de S. Haddad montre `notification.identifiant_affiche` («
+    L. Fontaine a affiché l’identifiant de A. Morin, dont le mot de passe est encore l’identifiant. »), sans
+    l'identifiant.
+  - S. Haddad lit les deux identifiants sans geste, et ne voit pas « Afficher l'identifiant » ; H. Perrin lit celui de
+    R. Diallo, vendeur de `MTR`, sans geste, depuis l'équipe de son panneau.
 - **Variantes d'isolation** :
   - Autre établissement : H. Perrin ne lit ni l'identifiant de T. Girard (`VIN`) ni sa fiche.
+  - Autre compte : L. Fontaine ne voit « Afficher l'identifiant » ni sur sa propre fiche, ni sur celle de S. Haddad ;
+    sa demande ne change aucun compte.
 
 ### `tests/Browser/Comptes/GestesMontresEtAcceptesTest` · `test_chaque_geste_montre_est_accepte_et_chaque_geste_accepte_est_montre`
 
@@ -11010,14 +11344,23 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - `ecrans.md` · Écrans : une erreur métier s'affiche partout en
 - **Données de départ** :
   - `JeuDesEcransDuModule1` (en tête de ce fichier).
-  - Fournisseur de données : chaque paire (lecteur, compte visé) de Maison Ferrand et de Mobile Express, et chaque
-    geste de compte (nommer responsable, redonner l'accès, suspendre, réactiver, retirer, réintégrer, rôle et
-    autorisations, changer de rôle, afficher l'identifiant) et d'établissement (modifier, activités, fermer, rouvrir).
+  - Fournisseur de données : chaque paire (lecteur, compte visé) et (lecteur, établissement) de Maison Ferrand et de
+    Mobile Express, et chaque geste de compte (nommer responsable, redonner l'accès, suspendre, réactiver, retirer,
+    réintégrer, rôle et autorisations, changer de rôle, afficher l'identifiant), d'établissement (créer un compte de
+    chaque rôle, modifier le nom, le code, activités, fermer, rouvrir, « Je vends moi-même ici ») et de la société
+    (créer un établissement).
 - **Geste** : pour chaque cas, lire si l'écran (« Équipe de l'établissement », fiche d'un compte, carte et fiche d'un
-  établissement) montre le geste, puis appeler le serveur dans une transaction annulée.
+  établissement, « Établissements ») montre le geste, puis appeler le serveur dans une transaction annulée.
 - **Résultat attendu** :
-  - Montré si et seulement si accepté ; l'écran et le serveur lisent les mêmes gardes (`Autorisations::gestesSur`),
-    jamais le nom du rôle.
+  - Montré si et seulement si accepté ; l'écran et le serveur lisent les mêmes gardes (les gestes sur un compte, les
+    cases modifiables, les gestes sur un établissement et ceux de la société, comme `Autorisations.gestesSur`,
+    `casesModifiables`, `gestesSurLEtablissement` et `gestesDeLaSociete` de la maquette), jamais le nom du rôle ;
+    `GestesProposesTest` le prouve sur les routes, ce test sur les pages.
+  - « Afficher l'identifiant » n'est montré que sur la fiche d'un compte, jamais sur une carte de l'équipe ; « Créer
+    un compte » de L. Fontaine ne propose que « Responsable » (un vendeur ou un observateur se crée par le
+    propriétaire ou un responsable) ; L. Fontaine, `societe.etablissements.gerer` retirée, ne voit ni le bouton «
+    Créer un établissement » ni sa page (`page.pas_ouverte` (« Cette page n’est pas ouverte à votre compte. »), HTTP
+    403).
   - Cas de la revue indépendante, chacun nommé : M. Joseph sur sa carte (rien de son statut) ; M. Joseph sur A. Vidal
     nommée responsable (rien) ; L. Ferrand sur P. Lucien (pas « Redonner l'accès » s'il est refusé) et sur J.
     Marie-Rose (ni « Nommer responsable », ni « Suspendre », ni « Retirer ») ; L. Fontaine sur T. Girard, H. Perrin,
@@ -11029,12 +11372,14 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
 
 ### `tests/Browser/Audit/JournalDAuditTest` · `test_dans_le_style_de_la_maquette_unique`
 
-- **Lot** : L05
+- **Lot** : L05 ; L12 ajoute la demande de voir un identifiant.
 - **Groupe** : navigateurs.
 - **Règles protégées** :
   - `ecrans.md` · Chaque écran, chaque fenêtre, chaque menu déroulant ouvert,
   - `CLAUDE.md` · 8. Écrans et gestes : pas de maquette,
   - `emails-audit-fichiers.md` · Journal d'audit : les opérations importantes (factures, paiements,
+  - `comptes-et-equipe.md` · Il ne se montre qu'à la personne, au
+  - `comptes-et-equipe.md` · Un administrateur ne demande à voir que l'identifiant
 - **Données de départ** :
   - `JeuDesEcransDuModule1` (en tête de ce fichier) ; des entrées de chaque geste du module 1.
 - **Geste** : C. Ferrand ouvre le « Journal d'audit » en mode clair puis sombre (par `prefers-color-scheme` et par
@@ -11045,6 +11390,8 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - La page est dans le style de la maquette unique (tableaux `fi-ta`, `fiPage`, `fiSec`), que `ecrans.md` garde pour
     cet écran : aucune image nouvelle n'est attendue (décision du coordinateur du 08/12/2026) ; chaque entrée : heure
     de Paris, auteur et son nom figé, action, cible, valeur avant et après ; jamais un identifiant ni un mot de passe.
+  - Une demande de voir un identifiant se lit « Identifiant affiché », catégorie « Accès », avec l'auteur et le compte
+    visé ; ses valeurs avant et après disent « Aucune » : l'identifiant n'y est pas.
 - **Variantes d'isolation** :
   - Autre société : S. Haddad (Mobile Express) ouvre l'adresse de cette page de Maison Ferrand, avec son uuid :
     `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; ni nom, ni
@@ -11080,10 +11427,6 @@ en navigateur, d'après les images acceptées de `en-cours/images-module-1/`, et
   - L. Fontaine : `page.pas_ouverte` (« Cette page n’est pas ouverte à votre compte. »), HTTP 403 ; M. Joseph, dont
     l'espace n'est pas celui de la société : `page.pas_ouverte` (« Cette page n’est pas ouverte à votre compte. »),
     HTTP 403 ; aucun menu ne propose l'écran.
-  - Attend le choix de l'éditeur, pour le seul libellé de cette page (écran non ouvert de l'espace courant) :
-    `cahier/5` (2.5, L05, L06, L10, S105) écrit « Accès refusé » ; le test suit `ecrans.md` (« Cette page n'est pas
-    ouverte à votre compte. ») jusqu'au choix. Une fiche ou un établissement hors de la portée reste « Page
-    introuvable », sans marque.
 - **Variantes d'isolation** :
   - Autre société : S. Haddad (Mobile Express) ouvre l'adresse de cette page de Maison Ferrand, avec son uuid :
     `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; ni nom, ni

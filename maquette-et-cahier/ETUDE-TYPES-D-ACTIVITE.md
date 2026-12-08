@@ -536,6 +536,15 @@ Toutes les nouvelles tables d'un établissement suivent RG-BD-03 : `etablissemen
 
 ---
 
+## Réponses de l'éditeur (8 décembre 2026)
+
+Les trois recommandations sont acceptées :
+- **Types** : deux types, « Entreprise » et « Cabinet d'expertise comptable », et les six activités cochées par établissement (partie 3.2).
+- **Propriétaire qui vend** : B. Il coche « Je vends moi-même ici » dans les établissements où il vend et y vend avec son propre compte (partie 6.4).
+- **Articles fabriqués ou préparés par l'entreprise** : créés au catalogue et vendus comme des biens, sans stock suivi ; les produits suivis en stock naissent toujours d'une facture d'achat, d'un inventaire d'ouverture ou du livre de police.
+
+Le reste de l'étude est une décision de Claude, appliquée telle quelle.
+
 ## 8. Questions pour l'éditeur
 
 Deux questions. Tout le reste est tranché ci-dessus ; une décision qui ne vous convient pas se dit de même.

@@ -1,7 +1,7 @@
 {
   "verifie_le": "2026-12-08",
   "regle": "Chaque numéro passe la clé de Luhn (SIREN, SIRET) ou la clé 97 (IBAN) et n'est attribué à aucune entreprise : les SIREN commencent par 00, aucun n'existe au répertoire des entreprises (recherche-entreprises.api.gouv.fr, interrogé le 2026-12-08). Un numéro se vérifie encore avant d'entrer ici ; aucun numéro réel n'est jamais utilisé.",
-  "repertoire": "Chaque SIRET porte son entrée au répertoire Sirene simulé (Services.insee, plan 1.11) : enseigne, ligne d'adresse (adresse, complément), code postal, code officiel de commune et ville, code d'activité et sa nomenclature (naf_rev2 ou naf_2025), état (actif ou ferme) et diffusion partielle. En diffusion partielle, le répertoire ne diffuse ni l'enseigne, ni la voie, ni le complément, ni le code postal ; la commune et le code d'activité restent diffusés (insee.fr, « Diffusion partielle des données »). Tout autre numéro est inconnu au répertoire.",
+  "repertoire": "Chaque SIRET porte son entrée au répertoire Sirene simulé (Services.insee, plan 1.11) : catégorie juridique de son unité légale (la même pour tous les SIRET d'un SIREN, celle de la société dans les données fictives), enseigne, ligne d'adresse (adresse, complément), code postal, code officiel de commune et ville, code d'activité et sa nomenclature (naf_rev2 ou naf_2025), état (actif ou ferme) et diffusion partielle. En diffusion partielle, le répertoire ne diffuse ni la voie, ni le complément, ni le code postal, et, pour un entrepreneur individuel (catégorie juridique 1000), ni l'enseigne ; la commune et le code d'activité restent diffusés, et l'enseigne d'une personne morale aussi (insee.fr, « Diffusion partielle des données », https://www.insee.fr/fr/information/7456564 ; API Entreprise, « Adresse établissement en open data »). Tout autre numéro est inconnu au répertoire.",
   "siren": [
     {
       "valeur": "001122332",
@@ -46,6 +46,7 @@
       "societe": "ATELIER MOREL",
       "etablissement": "Atelier Morel · Grands Champs",
       "repertoire": {
+        "categorie_juridique": "5710",
         "enseigne": "ATELIER MOREL",
         "adresse": "ZA des Grands Champs, lot 12",
         "complement_adresse": null,
@@ -63,6 +64,7 @@
       "societe": "HOTEL DES TILLEULS",
       "etablissement": "Hôtel des Tilleuls",
       "repertoire": {
+        "categorie_juridique": "5499",
         "enseigne": "HOTEL DES TILLEULS",
         "adresse": "3 place des Tilleuls",
         "complement_adresse": null,
@@ -80,6 +82,7 @@
       "societe": "DR A. K.",
       "etablissement": "Cabinet médical du Dr A. K.",
       "repertoire": {
+        "categorie_juridique": "1000",
         "enseigne": null,
         "adresse": "Cabinet médical, 14 rue Pasteur",
         "complement_adresse": null,
@@ -97,6 +100,7 @@
       "societe": "LEBRUN MOBILE",
       "etablissement": "Lyon 3e · Guillotière",
       "repertoire": {
+        "categorie_juridique": "5710",
         "enseigne": "LEBRUN MOBILE",
         "adresse": "48 cours Gambetta",
         "complement_adresse": null,
@@ -114,6 +118,7 @@
       "societe": "MOBILE EXPRESS",
       "etablissement": "Paris 11e · Oberkampf",
       "repertoire": {
+        "categorie_juridique": "5710",
         "enseigne": "MOBILE EXPRESS",
         "adresse": "112 rue Oberkampf",
         "complement_adresse": null,
@@ -131,6 +136,7 @@
       "societe": "MOBILE EXPRESS",
       "etablissement": "Montreuil · Croix-de-Chavaux",
       "repertoire": {
+        "categorie_juridique": "5710",
         "enseigne": "MOBILE EXPRESS",
         "adresse": "4 place de la Croix-de-Chavaux",
         "complement_adresse": null,
@@ -148,6 +154,7 @@
       "societe": "MOBILE EXPRESS",
       "etablissement": "Vincennes · Château",
       "repertoire": {
+        "categorie_juridique": "5710",
         "enseigne": "MOBILE EXPRESS",
         "adresse": "18 avenue du Château",
         "complement_adresse": null,
@@ -165,6 +172,7 @@
       "societe": "TROC MULTIMEDIA",
       "etablissement": "Nantes · Talensac",
       "repertoire": {
+        "categorie_juridique": "5499",
         "enseigne": "TROC MULTIMEDIA",
         "adresse": "7 rue Talensac",
         "complement_adresse": null,
@@ -182,6 +190,7 @@
       "societe": "MAISON FERRAND",
       "etablissement": "Lyon · Les Halles",
       "repertoire": {
+        "categorie_juridique": "5710",
         "enseigne": "MAISON FERRAND",
         "adresse": "102 cours Lafayette",
         "complement_adresse": null,
@@ -199,6 +208,7 @@
       "societe": "MAISON FERRAND",
       "etablissement": "Fort-de-France · Martinique",
       "repertoire": {
+        "categorie_juridique": "5710",
         "enseigne": "MAISON FERRAND",
         "adresse": "12 rue Victor Hugo",
         "complement_adresse": null,
@@ -216,6 +226,7 @@
       "societe": "MAISON FERRAND",
       "etablissement": "Marigot · Boutique et location de voitures",
       "repertoire": {
+        "categorie_juridique": "5710",
         "enseigne": "MAISON FERRAND",
         "adresse": "8 rue de la République",
         "complement_adresse": null,
@@ -233,6 +244,7 @@
       "societe": "MAISON FERRAND",
       "etablissement": "Gustavia · Hôtel",
       "repertoire": {
+        "categorie_juridique": "5710",
         "enseigne": "MAISON FERRAND",
         "adresse": "12 rue du Roi Oscar II",
         "complement_adresse": null,
@@ -250,6 +262,7 @@
       "societe": "MAISON FERRAND",
       "etablissement": "Saint-Pierre · Gîte",
       "repertoire": {
+        "categorie_juridique": "5710",
         "enseigne": "MAISON FERRAND",
         "adresse": "4 rue du Docteur Dunan",
         "complement_adresse": null,
@@ -267,6 +280,7 @@
       "societe": "L. MARCHAND, BOULANGERE",
       "etablissement": "Boulangerie Marchand",
       "repertoire": {
+        "categorie_juridique": "1000",
         "enseigne": "BOULANGERIE MARCHAND",
         "adresse": "5 rue des Fours",
         "complement_adresse": null,
@@ -284,6 +298,7 @@
       "societe": "CABINET EXEMPLE",
       "etablissement": "Cabinet Exemple · Lyon 2e",
       "repertoire": {
+        "categorie_juridique": "5710",
         "enseigne": "CABINET EXEMPLE",
         "adresse": "18 rue de la République",
         "complement_adresse": null,
@@ -301,6 +316,7 @@
       "societe": "MAISON FERRAND",
       "etablissement": "Cave Ferrand · Terreaux (répertoire Sirene simulé)",
       "repertoire": {
+        "categorie_juridique": "5710",
         "enseigne": "CAVE FERRAND",
         "adresse": "5 place des Terreaux",
         "complement_adresse": null,
@@ -318,6 +334,7 @@
       "societe": "MAISON FERRAND",
       "etablissement": "Cayenne (répertoire Sirene simulé)",
       "repertoire": {
+        "categorie_juridique": "5710",
         "enseigne": null,
         "adresse": "12 avenue du Général de Gaulle",
         "complement_adresse": null,
@@ -335,6 +352,7 @@
       "societe": "LEBRUN MOBILE",
       "etablissement": "Part-Dieu (répertoire Sirene simulé)",
       "repertoire": {
+        "categorie_juridique": "5710",
         "enseigne": "LEBRUN MOBILE PART DIEU",
         "adresse": "17 rue du Docteur Bouchut",
         "complement_adresse": null,
@@ -352,6 +370,7 @@
       "societe": "MOBILE EXPRESS",
       "etablissement": "Boutique Nation (répertoire Sirene simulé)",
       "repertoire": {
+        "categorie_juridique": "5710",
         "enseigne": "BOUTIQUE NATION",
         "adresse": "21 place de la Nation",
         "complement_adresse": null,
@@ -369,6 +388,7 @@
       "societe": "MOBILE EXPRESS",
       "etablissement": "Paris 11e · Roquette (répertoire Sirene simulé)",
       "repertoire": {
+        "categorie_juridique": "5710",
         "enseigne": null,
         "adresse": "9 rue de la Roquette",
         "complement_adresse": null,
@@ -386,6 +406,7 @@
       "societe": "TROC MULTIMEDIA",
       "etablissement": "Rezé (répertoire Sirene simulé)",
       "repertoire": {
+        "categorie_juridique": "5499",
         "enseigne": "TROC MULTIMEDIA REZE",
         "adresse": "2 avenue de la Libération",
         "complement_adresse": null,
@@ -403,6 +424,7 @@
       "societe": "MAISON FERRAND",
       "etablissement": "Croix-Rousse, fermé (répertoire Sirene simulé)",
       "repertoire": {
+        "categorie_juridique": "5710",
         "enseigne": "FERRAND CROIX-ROUSSE",
         "adresse": "3 place de la Croix-Rousse",
         "complement_adresse": null,
@@ -420,7 +442,8 @@
       "societe": "MAISON FERRAND",
       "etablissement": "Villeurbanne, en diffusion partielle (répertoire Sirene simulé)",
       "repertoire": {
-        "enseigne": null,
+        "categorie_juridique": "5710",
+        "enseigne": "FERRAND VILLEURBANNE",
         "adresse": null,
         "complement_adresse": null,
         "code_postal": null,

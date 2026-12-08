@@ -702,7 +702,7 @@ test('le rejeu reçoit la trace, les données, la session et ses outils, jamais 
   assert.equal((await plateau.appeler('essai.rejeu_observe', donnees, { jeton: JETON })).rejoue, true);
   assert.deepEqual(simple(recus), [{
     nombre: 4, trace: 'essai.rejeu_observe', donnees, session: plateau.ids.respA1,
-    outils: ['cible', 'ecritsParLaDemande', 'empreinte', 'jeton', 'lire', 'moi', 'resultat'], resultat: plateau.uuids.vendA1, gele: true,
+    outils: ['cible', 'ecritsParLaDemande', 'empreinte', 'jeton', 'lire', 'moi', 'resultat', 'service'], resultat: plateau.uuids.vendA1, gele: true,
   }]);
   await plateau.appeler('essai.rejeu_sur_une_table_sans_jeton', donnees, { jeton: uuidFictif(213) });
   const photo = plateau.photo();

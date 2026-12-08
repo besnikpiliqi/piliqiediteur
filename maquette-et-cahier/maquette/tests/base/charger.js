@@ -122,7 +122,7 @@ function chargerLaPage({ console: consoleDeLaPage = { error: () => {} }, transit
   vm.runInContext(`const NUMEROS_FICTIFS = Object.freeze(${JSON.stringify({ ...numeros, siret: [...numeros.siret, ...repertoire] })});`, contexte, { filename: 'numeros-fictifs.json' });
   FICHIERS_DE_LA_PAGE.filter((fichier) => transitions || fichier !== FICHIER_DES_TRANSITIONS).forEach((fichier) => script(fichier).runInContext(contexte));
   const page = vm.runInContext(`({ SCHEMA, SqlPredicat, DECLENCHEURS, Moteur, RefusBase, RefusMetier, RefusAutorisation, Introuvable,
-    ErreurTechnique, Empreinte, Numeros, REFERENTIELS, __base, Session, Lire, LP, Autorisations, Messages, GESTES, serveur,
+    ErreurTechnique, Empreinte, Numeros, REFERENTIELS, __base, Session, Lire, LP, Autorisations, Messages, GESTES, GESTES_DES_ECRANS, serveur,
     Persistance, Onglets, MESSAGES_FR, TABLES_EN_SERVICE, NUMEROS_FICTIFS, Services, SERVICES_DES_ECRANS, Horloge, FICTIF, globalThis })`, contexte);
   if (avantLeScellement !== null) {
     avantLeScellement(page);

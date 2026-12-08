@@ -16,8 +16,9 @@
   const STATUTS_DE_FIN_DE_RELATION = ['revoquee', 'resiliee'];
   const STATUTS_QUI_FERMENT_LES_SESSIONS = ['suspendu', 'retire'];
   const COLONNES_DE_L_ADRESSE = ['adresse', 'complement_adresse', 'code_postal', 'code_commune', 'ville'];
+  const COLONNES_TAPEES_EN_DIFFUSION_PARTIELLE = ['adresse', 'complement_adresse', 'code_postal'];
   const COLONNES_D_UN_ETABLISSEMENT_FERME = ['motif_fermeture', 'siret_libere_le', 'proprietaire_vend', 'updated_at'];
-  const COLONNES_D_UNE_REOUVERTURE = ['statut', 'motif_fermeture', 'updated_at'];
+  const COLONNES_D_UNE_REOUVERTURE = ['statut', 'motif_fermeture', 'etablissement_verifie_le', 'updated_at'];
   const DELAIS_DE_RELANCE = { nombreMaximal: 5, joursMinimum: 1, joursMaximum: 365 };
   const CASE_DES_PARAMETRES_DE_LA_SOCIETE = 'societe.parametres.gerer';
 
@@ -167,9 +168,11 @@
   });
 
   /* etablissements_ferme_en_lecture_seule : « refuse toute modification d'un établissement fermé (statut ferme avant
-     l'écriture), hors sa réouverture, qui ne change que statut (vers actif), motif_fermeture et updated_at ; resté
-     fermé, il ne change que pour passer motif_fermeture à cession, poser siret_libere_le, décocher « Je vends moi-même
-     ici » (proprietaire_vend, de vrai à faux) et écrire updated_at. » */
+     l'écriture), hors sa réouverture, qui ne change que statut (vers actif), motif_fermeture, etablissement_verifie_le
+     (la réouverture relit l'établissement au répertoire Sirene) et updated_at ; resté fermé, il ne change que pour
+     passer motif_fermeture à cession, poser siret_libere_le, décocher « Je vends moi-même ici » (proprietaire_vend, de
+     vrai à faux) et écrire updated_at. » (etablissement_verifie_le : phrase proposée pour cahier/2, correction 3 du
+     module 1). */
   DECLENCHEURS.ajouter('etablissements_ferme_en_lecture_seule', {
     table: 'etablissements',
     moments: ['modification'],
@@ -210,18 +213,22 @@
   });
 
   /* etablissements_adresse_du_repertoire : « refuse tout changement de l'adresse, du complément, du code postal, de la
-     commune (code_commune) et de la ville, sauf pour un établissement en diffusion partielle (diffusion_partielle avant
-     l'écriture) et dans l'écriture qui change son SIRET (déménagement, contrôlé au répertoire Sirene). » */
+     commune (code_commune) et de la ville, sauf dans l'écriture qui change son SIRET (déménagement, contrôlé au
+     répertoire Sirene) ; pour un établissement en diffusion partielle (diffusion_partielle avant l'écriture), dont le
+     répertoire ne diffuse que la commune, l'adresse, le complément et le code postal se changent aussi sans changer de
+     SIRET, jamais la commune ni la ville. » (phrase proposée pour cahier/2, correction 3 du module 1). */
   DECLENCHEURS.ajouter('etablissements_adresse_du_repertoire', {
     table: 'etablissements',
     moments: ['modification'],
     verifier(ancienne, nouvelle) {
-      if (ancienne.diffusion_partielle === true || !DECLENCHEURS.memeValeur(ancienne.siret, nouvelle.siret)) {
+      if (!DECLENCHEURS.memeValeur(ancienne.siret, nouvelle.siret)) {
         return;
       }
-      const changee = COLONNES_DE_L_ADRESSE.find((colonne) => !DECLENCHEURS.memeValeur(ancienne[colonne], nouvelle[colonne]));
+      const enDiffusionPartielle = ancienne.diffusion_partielle === true;
+      const changee = COLONNES_DE_L_ADRESSE.find((colonne) => !(enDiffusionPartielle && COLONNES_TAPEES_EN_DIFFUSION_PARTIELLE.includes(colonne))
+        && !DECLENCHEURS.memeValeur(ancienne[colonne], nouvelle[colonne]));
       if (changee !== undefined) {
-        throw DECLENCHEURS.refus('etablissements', 'etablissements_adresse_du_repertoire', 'hors_diffusion_partielle', { colonne: changee });
+        throw DECLENCHEURS.refus('etablissements', 'etablissements_adresse_du_repertoire', enDiffusionPartielle ? 'commune_du_repertoire' : 'hors_diffusion_partielle', { colonne: changee });
       }
     },
   });

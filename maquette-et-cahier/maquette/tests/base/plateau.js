@@ -19,7 +19,7 @@
 'use strict';
 
 const { chargerLaPage, TABLES_DU_MODULE_1 } = require('./charger.js');
-const { leModele, horlogeDeTest, creerMoteur, passeLuhn, etablissement, INSTANT_DU_MONDE, SIRENS } = require('./contexte.js');
+const { leModele, horlogeDeTest, creerMoteur, passeLuhn, etablissement, INSTANT_DU_MONDE, SIRENS, SIRETS } = require('./contexte.js');
 
 const JOUR_DU_MONDE = '2027-12-03';
 const EMPREINTE_DES_DONNEES = 'monde-des-tests-de-la-base';
@@ -91,9 +91,13 @@ function siretAvecCle(debut) {
   return `${debut}${chiffre}`;
 }
 
-/** L'entrée d'un établissement au répertoire Sirene simulé du monde, sauf ce que chaque scénario y change. */
+/**
+ * L'entrée d'un établissement au répertoire Sirene simulé du monde, sauf ce que chaque scénario y change. Les sociétés
+ * du monde sont des personnes morales (catégorie juridique 5710, SAS) : en diffusion partielle, le répertoire en cache
+ * la voie, le complément et le code postal, jamais l'enseigne (services-simules.js).
+ */
 const ENTREE_DU_MONDE = Object.freeze({
-  enseigne: 'CAVE DU MONDE', adresse: '5 place des Terreaux', complement_adresse: null, code_postal: '69001', code_commune: '69381', ville: 'Lyon',
+  categorie_juridique: '5710', enseigne: 'CAVE DU MONDE', adresse: '5 place des Terreaux', complement_adresse: null, code_postal: '69001', code_commune: '69381', ville: 'Lyon',
   code_activite: '47.25Z', nomenclature_activite: 'naf_rev2', etat: 'actif', diffusion_partielle: false,
 });
 /**
@@ -105,7 +109,7 @@ const ENTREES_DU_MONDE = Object.freeze({
   A3: ['0003', {}],
   A4: ['0004', { adresse: '2 rue de la République', code_postal: '69002', code_commune: '69382' }],
   ferme: ['0005', { etat: 'ferme' }],
-  partielle: ['0006', { enseigne: null, adresse: null, code_postal: null, code_activite: '47.29Z', diffusion_partielle: true }],
+  partielle: ['0006', { adresse: null, code_postal: null, code_activite: '47.29Z', diffusion_partielle: true }],
   naf2025: ['0007', { code_activite: '47.71Y', nomenclature_activite: 'naf_2025' }],
   villeVide: ['0008', { ville: ' ' }],
   ville100: ['0009', { ville: 'v'.repeat(100) }],
@@ -132,14 +136,24 @@ const ENTREES_DU_MONDE = Object.freeze({
   reunion: ['0030', { code_postal: '97400', code_commune: null, ville: 'Saint-Denis' }],
   guyane: ['0031', { code_postal: '97300', code_commune: null, ville: 'Cayenne' }],
   mayotte: ['0032', { code_postal: '97600', code_commune: null, ville: 'Mamoudzou' }],
-  partielleDeSaintMartin: ['0033', { enseigne: null, adresse: null, code_postal: null, code_commune: '97801', ville: 'Marigot', diffusion_partielle: true }],
+  partielleDeSaintMartin: ['0033', { adresse: null, code_postal: null, code_commune: '97801', ville: 'Marigot', diffusion_partielle: true }],
   inconnu: ['0099', null],
 });
 /** Le SIRET (clé juste) de chaque entrée du monde, par son nom ; « inconnu » n'est pas au répertoire. */
 const REPERTOIRE = Object.freeze(Object.fromEntries(Object.entries(ENTREES_DU_MONDE).map(([nom, [nic]]) => [nom, siretAvecCle(`${SIRENS.A}${nic}`)])));
+/**
+ * Les établissements du monde eux-mêmes (A1, A2, B1, C1 et C2, que le plateau ajoute), actifs au répertoire Sirene,
+ * chacun sous le SIREN de sa société : leur réouverture les y relit.
+ */
+const ETABLISSEMENTS_DU_MONDE_AU_REPERTOIRE = Object.freeze([
+  ['A1', SIRETS.A1, SIRENS.A], ['A2', SIRETS.A2, SIRENS.A], ['B1', SIRETS.B1, SIRENS.B], ['C1', SIRETS.C1, SIRENS.C], ['C2', '10000000300021', SIRENS.C],
+]);
 /** Les entrées du monde au format de numeros-fictifs.json, que chargerLaPage ajoute au répertoire de la page. */
-const REPERTOIRE_DU_MONDE = Object.freeze(Object.entries(ENTREES_DU_MONDE).filter(([, [, entree]]) => entree !== null)
-  .map(([nom, [, entree]]) => ({ valeur: REPERTOIRE[nom], societe: `Société ${SIRENS.A}`, etablissement: nom, repertoire: { ...ENTREE_DU_MONDE, ...entree } })));
+const REPERTOIRE_DU_MONDE = Object.freeze([
+  ...ETABLISSEMENTS_DU_MONDE_AU_REPERTOIRE.map(([nom, siret, siren]) => ({ valeur: siret, societe: `Société ${siren}`, etablissement: nom, repertoire: { ...ENTREE_DU_MONDE } })),
+  ...Object.entries(ENTREES_DU_MONDE).filter(([, [, entree]]) => entree !== null)
+    .map(([nom, [, entree]]) => ({ valeur: REPERTOIRE[nom], societe: `Société ${SIRENS.A}`, etablissement: nom, repertoire: { ...ENTREE_DU_MONDE, ...entree } })),
+]);
 
 /** Une valeur de la page en objets simples de ce processus (les objets d'un contexte vm ont un autre prototype). */
 function simple(valeur) {

@@ -5,7 +5,9 @@
 // établissement ; un administrateur, aucun autre), calculés d'après les tables de la base, jamais d'après ce que lisent
 // les écrans ; l'état du mot de passe d'un autre compte ne se lit que par le propriétaire et, sur les seules cartes de
 // ses vendeurs et observateurs, par un responsable (un second responsable est créé à Lyon pour le vérifier) ; le compte
-// d'arrivée est celui de C. Ferrand. Usage : node tests/qui-regarde.js piliqi-demo.html
+// d'arrivée est celui de C. Ferrand ; après chaque changement de compte, #toasts ne contient que sa confirmation, aucun
+// message du compte d'avant (D8), par « Qui regarde » comme par une étape du parcours guidé, « Réinitialiser » ou une
+// connexion suivie d'un rendu. Usage : node tests/qui-regarde.js piliqi-demo.html
 const { ouvrir } = require('./m1-outils');
 (async () => {
   const t = await ouvrir(process.argv[2]);
@@ -37,10 +39,15 @@ const { ouvrir } = require('./m1-outils');
   const comptes = await page.evaluate(() => Demonstration.comptes().filter(c => c.statut === 'actif').map(c => ({ uuid: c.uuid, nom: c.nom, role: c.role_societe, societe: c.raison_sociale, etab: c.role_etablissement, cabinet: c.type_societe === 'cabinet' })));
   for (const c of comptes) {
     await t.step('compte ' + c.nom + ' (' + c.societe + ')', async () => {
+      /* Des messages du compte d'avant sont à l'écran (un toast et un avertissement) quand on change de compte. */
+      await page.evaluate(() => { toast('Message du compte d’avant : FDF', 'ok'); fiNotify('Avertissement du compte d’avant : FDF', 'warning'); });
       await t.clic('[data-a="who"]');
+      const role = await page.$eval(`[data-qui-compte="${c.uuid}"]`, b => b.dataset.quiRole);
       await t.clic(`[data-qui-compte="${c.uuid}"]`);
       await page.waitForFunction(uuid => Session.courante().compte === uuid, c.uuid, { timeout: 5000 });
       await t.attendre(); await page.waitForTimeout(80);
+      const toasts = await page.evaluate(([nom, role]) => ({ lus: [...document.querySelectorAll('#toasts > *')].map(x => x.innerText.replace(/\s+/g, ' ').trim()), attendu: Messages.texte('demonstration.qui_regarde.maintenant', { nom }) + ' · ' + role }), [c.nom, role]);
+      t.expect(toasts.lus.length === 1 && toasts.lus[0] === toasts.attendu, c.nom + ' : après le changement de compte, #toasts ne contient que sa confirmation (' + JSON.stringify(toasts.lus) + ')');
       const etat = await page.evaluate(() => ({ espace: Session.courante().espace, menu: document.querySelectorAll('#side [data-a], #side .ni').length, nom: (document.querySelector('.who b') || {}).textContent || '', corps: document.querySelector('main').innerText.length }));
       t.expect(etat.espace === (c.cabinet ? 'cabinet' : ESPACE_DU_ROLE[c.role]), c.nom + ' : espace ' + etat.espace);
       t.expect(etat.menu >= 3 && etat.corps > 20, c.nom + ' : son menu (' + etat.menu + ' entrées) et sa page s’affichent');
@@ -135,6 +142,48 @@ const { ouvrir } = require('./m1-outils');
     await t.aller('mjoseph', EQUIPE_DE_LYON);
     const carte = await page.evaluate(() => { const c = document.querySelector('.carte-membre[aria-label="R. Second"]'); return c === null ? null : { role: c.dataset.role, texte: c.innerText }; });
     t.expect(carte !== null && carte.role === 'responsable' && !/Mot de passe : /.test(carte.texte), 'M. Joseph, responsable à Lyon, voit la carte de R. Second sans l’état de son mot de passe (' + JSON.stringify(carte) + ')');
+  });
+
+  /* D8, par les autres chemins qui changent de compte : une étape du parcours guidé, « Réinitialiser », et la connexion
+     suivie d'un rendu (le chemin de la sonde f1-fenetres.js du second contrôle). Les messages du compte d'avant
+     s'effacent ; seule la confirmation du chemin reste. Ce pas se fait en dernier : « Réinitialiser » remet la base. */
+  await t.step('le parcours guidé, « Réinitialiser » et une connexion suivie d’un rendu : #toasts ne garde aucun message du compte d’avant (D8)', async () => {
+    const lus = () => page.evaluate(() => [...document.querySelectorAll('#toasts > *')].map(x => x.innerText.replace(/\s+/g, ' ').trim()));
+    const messagesDAvant = () => page.evaluate(() => { toast('Message du compte d’avant : FDF', 'ok'); fiNotify('Avertissement du compte d’avant : FDF', 'warning'); });
+
+    await t.aller('cferrand', { v: 'acc' });
+    await messagesDAvant();
+    await t.aller('mjoseph', { v: 'm', g: 'LYO', t: 'dash' });
+    const apresLeRendu = await lus();
+    t.expect(apresLeRendu.length === 0, 'connexion de M. Joseph puis rendu : #toasts est vide (' + JSON.stringify(apresLeRendu) + ')');
+
+    await t.aller('cferrand', { v: 'acc' });
+    await t.clic('[data-a="tour"]');
+    const etape = await page.evaluate(() => {
+      const ici = Session.courante().compte;
+      const bouton = [...document.querySelectorAll('#tour [data-a="tourgo"]')].find(b => { const compte = Pont.compteDe(TOUR[+b.dataset.s].steps[+b.dataset.i].p); return compte !== null && compte !== undefined && compte !== ici; });
+      if (bouton === undefined) return null;
+      bouton.setAttribute('data-essai-tour', '1');
+      return { compte: Pont.compteDe(TOUR[+bouton.dataset.s].steps[+bouton.dataset.i].p) };
+    });
+    t.expect(etape !== null, 'le parcours guidé a une étape « Y aller » qui connecte un autre compte que C. Ferrand');
+    if (etape !== null) {
+      await messagesDAvant();
+      await t.clic('[data-essai-tour="1"]');
+      await page.waitForFunction(compte => Session.courante().compte === compte, etape.compte, { timeout: 5000 });
+      await t.attendre(); await page.waitForTimeout(80);
+      const nom = await page.evaluate(() => qui().n), parLeParcours = await lus();
+      t.expect(parLeParcours.length === 1 && parLeParcours[0].startsWith('Vous êtes maintenant ' + nom + '.'), 'étape du parcours guidé vers ' + nom + ' : #toasts ne contient que sa confirmation (' + JSON.stringify(parLeParcours) + ')');
+    }
+
+    await page.evaluate(() => { S.tourOpen = false; render(); });
+    await t.clic('[data-a="reset"]');
+    await messagesDAvant();
+    await t.clic('[data-a="resetok"]');
+    await page.waitForFunction(() => { const p = qui(); return p !== null && p.n === 'C. Ferrand'; }, null, { timeout: 10000 });
+    await t.attendre(); await page.waitForTimeout(80);
+    const apresLaReinitialisation = await lus(), attendu = await page.evaluate(() => Messages.texte('demonstration.reinitialisee', {}));
+    t.expect(apresLaReinitialisation.length === 1 && apresLaReinitialisation[0] === attendu, '« Réinitialiser » : #toasts ne contient que sa confirmation (' + JSON.stringify(apresLaReinitialisation) + ')');
   });
 
   t.bilan(); await t.fermer();

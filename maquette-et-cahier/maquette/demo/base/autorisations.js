@@ -155,6 +155,37 @@ __base.definir('droits', (() => {
   });
 })());
 
+/*
+ * Le lecteur que reçoivent les gardes appelées pour les écrans (Autorisations) : les lectures du moteur (lire, un,
+ * lignes), sur les lignes validées ; chaque écriture, du moteur (transaction, preparer, charger, appliquer,
+ * fixerCompteurs) comme d'une transaction (inserer, modifier, supprimer, vider, verrouiller, numeroSuivant, tirer, uuid),
+ * lève une ErreurTechnique (motif lecture_seule) avant d'agir : une garde ne fait que lire, et afficher un écran ne
+ * change jamais la base.
+ */
+__base.definir('lecteurSansEcriture', (() => {
+  'use strict';
+
+  const ECRITURES = Object.freeze([
+    'transaction', 'preparer', 'charger', 'appliquer', 'fixerCompteurs',
+    'inserer', 'modifier', 'supprimer', 'vider', 'verrouiller', 'numeroSuivant', 'tirer', 'uuid',
+  ]);
+
+  function refuser(nom) {
+    return () => {
+      throw new ErreurTechnique(`${nom} : une garde appelée pour un écran ne fait que lire la base`, { motif: 'lecture_seule' });
+    };
+  }
+
+  return function lecteurSansEcriture(moteur) {
+    return Object.freeze({
+      lire: (table, filtre) => moteur.lire(table, filtre),
+      un: (table, cle) => moteur.un(table, cle),
+      lignes: (table) => moteur.lignes(table),
+      ...Object.fromEntries(ECRITURES.map((nom) => [nom, refuser(nom)])),
+    });
+  };
+})());
+
 const Autorisations = (() => {
   'use strict';
 
@@ -167,7 +198,7 @@ const Autorisations = (() => {
     if (session.user_id === null) {
       return null;
     }
-    const lecteur = __base.moteur();
+    const lecteur = __base.lecteurSansEcriture(__base.moteur());
     const compte = lecteur.un('users', session.user_id);
     let etablissementId = session.etablissement_id;
     if (cible !== undefined && cible !== null) {
@@ -201,7 +232,7 @@ const Autorisations = (() => {
     if (peut(cle, cible)) {
       return null;
     }
-    return Object.freeze({ cle_message: 'refus.autorisation', parametres: Object.freeze({ autorisation: __base.droits.libelle(__base.moteur(), cle) }) });
+    return Object.freeze({ cle_message: 'refus.autorisation', parametres: Object.freeze({ autorisation: __base.droits.libelle(__base.lecteurSansEcriture(__base.moteur()), cle) }) });
   }
 
   /** Les autorisations du compte de la session dans un établissement qu'il ouvre, par son uuid (celui de la session par défaut). */
@@ -223,16 +254,17 @@ const Autorisations = (() => {
    * Les gestes que les écrans proposent, décidés par les gardes des gestes eux-mêmes (__base.gardes, déclarées par
    * base/gestes/m01.js, qui se charge après ce fichier : elles se lisent à chaque appel). Chaque garde reçoit le moteur,
    * les lectures dans la portée de la session et son compte, comme l'action du geste ; un geste dont l'espace n'est pas
-   * celui de la session n'est jamais proposé ; une cible hors de la portée ne donne rien. Une garde n'écrit jamais.
+   * celui de la session n'est jamais proposé ; une cible hors de la portée ne donne rien. Une garde n'écrit jamais :
+   * elle reçoit le lecteur sans écriture (__base.lecteurSansEcriture), où toute écriture lève une ErreurTechnique.
    */
 
-  /** Le compte de la session, le moteur et les outils d'une garde (lectures dans la portée, compte) ; null sans compte. */
+  /** Le compte de la session, le lecteur sans écriture et les outils d'une garde (lectures dans la portée, compte) ; null sans compte. */
   function auteurDeLaSession() {
     const session = __base.session.courante();
     if (session.user_id === null) {
       return null;
     }
-    const lecteur = __base.moteur();
+    const lecteur = __base.lecteurSansEcriture(__base.moteur());
     return { session, lecteur, outils: Object.freeze({ lire: __base.outils.lirePour(lecteur, session), moi: lecteur.un('users', session.user_id) }) };
   }
 
@@ -273,8 +305,8 @@ const Autorisations = (() => {
    * Les gestes que le compte de la session peut faire sur un établissement, par son uuid : compte.creer.vendeur,
    * compte.creer.observateur, compte.creer.responsable (un compte de ce rôle dans son équipe), etablissement.fermer,
    * etablissement.rouvrir, etablissement.proprietaire_vend (la cocher quand elle ne l'est pas, sinon la décocher),
-   * etablissement.activites, etablissement.modifier (nom, e-mail, téléphone) et
-   * etablissement.modifier.code.
+   * etablissement.activites, etablissement.modifier (nom, e-mail, téléphone), etablissement.modifier.code et
+   * etablissement.modifier.adresse (la voie, le complément et le code postal d'un établissement en diffusion partielle).
    */
   function gestesSurLEtablissement(etablissement) {
     const ici = auteurDeLaSession();
@@ -285,7 +317,7 @@ const Autorisations = (() => {
     return gestesPermis(ici, __base.gardes.etablissement, (garde) => garde(ici.lecteur, ici.outils, cible, ici.session));
   }
 
-  /** Les gestes que le compte de la session peut faire dans sa société : etablissement.creer. */
+  /** Les gestes que le compte de la session peut faire dans sa société : etablissement.creer et administrateur.creer. */
   function gestesDeLaSociete() {
     const ici = auteurDeLaSession();
     if (ici === null) {

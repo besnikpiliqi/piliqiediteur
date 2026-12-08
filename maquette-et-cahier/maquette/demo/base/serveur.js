@@ -9,7 +9,10 @@
    3. contrôle la session (espace exigé ; sans session, introuvable ; un autre espace, page pas ouverte), puis
       l'autorisation quand le geste en nomme une par sa clé ;
    4. calcule l'empreinte de la demande ;
-   5. appelle `avant` s'il existe (service simulé), dont le résultat s'ajoute aux données ;
+   5. appelle `avant` s'il existe (service simulé) : il fait d'abord les contrôles du geste qui ne dépendent pas du
+      service, par enLectureSeule(controle), dans une transaction en lecture seule sur la base de l'onglet, jetée
+      ensuite (un refus y arrête tout : le service n'est jamais appelé), puis appelle le service ; son résultat va à
+      l'action dans outils.service, jamais dans les données, que l'écran ne complète donc pas ;
    6. passe par la porte de l'enregistrement (persistance.js : une transaction IndexedDB qui rattrape les autres
       onglets, prépare la transaction du moteur, écrit ses changements et ne la valide qu'une fois écrits ; en mémoire
       seule, tout de suite). Dans la transaction du moteur, toute la réponse se calcule et se vérifie avant la
@@ -286,19 +289,43 @@ const serveur = (() => {
   }
 
   /**
+   * Les contrôles d'un geste avant son service (avant) : enLectureSeule(controle) appelle controle(tx, outils) dans une
+   * transaction en lecture seule sur la base de l'onglet, préparée puis jetée, et rend son résultat, des données
+   * seulement. Les outils : lire, les lectures dans la portée de la session ; moi, son compte. Un refus, ou une écriture
+   * (qui lève), arrête le geste avant le service. L'action refait ces contrôles dans sa transaction, sur les tables à
+   * jour.
+   */
+  function controlerEnLectureSeule(geste, session) {
+    return (controle) => {
+      if (typeof controle !== 'function') {
+        throw new ErreurTechnique(`${geste} : enLectureSeule(controle) reçoit une fonction`, { motif: 'gestes' });
+      }
+      const preparee = __base.moteur().preparer((tx) => tx.enLectureSeule(() => controle(tx, Object.freeze({
+        lire: __base.outils.lirePour(tx, session),
+        moi: session.user_id === null ? null : tx.un('users', session.user_id),
+      }))));
+      preparee.jeter();
+      if (!donneesSeules(preparee.resultat)) {
+        throw new ErreurTechnique(`${geste} : les contrôles d'avant le service ne rendent que des données`, { motif: 'gestes' });
+      }
+      return preparee.resultat;
+    };
+  }
+
+  /**
    * Ce qui se contrôle dans la transaction en lecture seule, avant toute écriture : la session de nouveau, sur les
    * tables à jour, l'autorisation, la cible (des données seulement) et la trace du jeton. Rend { session, base, cible,
    * portee, deja }.
    */
   function controler(tx, definition, geste, demande) {
-    const { completes, empreinte, jeton } = demande;
+    const { donnees, empreinte, jeton } = demande;
     const brute = plume.brute();
     const session = brute === null ? __base.sessions.PUBLIQUE : (__base.sessions.valider(tx, brute) || __base.sessions.PUBLIQUE);
     verifierLEspace(definition, session);
     if (typeof definition.autorisation === 'string') {
       verifierLAutorisation(tx, session, definition.autorisation);
     } else if (typeof definition.autorisation === 'function') {
-      const manquante = definition.autorisation(session, completes, tx);
+      const manquante = definition.autorisation(session, donnees, tx);
       if (manquante !== null) {
         throw new RefusAutorisation({ autorisation: manquante });
       }
@@ -309,7 +336,7 @@ const serveur = (() => {
       empreinte,
       jeton,
     };
-    const cible = definition.cible === null ? null : definition.cible(tx, completes, session, Object.freeze({ ...base, cible: null }));
+    const cible = definition.cible === null ? null : definition.cible(tx, donnees, session, Object.freeze({ ...base, cible: null }));
     if (!donneesSeules(cible)) {
       throw new ErreurTechnique(`${geste} : la cible ne rend que des données (ni fonction, ni transaction, ni lecteur)`, { motif: 'gestes' });
     }
@@ -324,19 +351,19 @@ const serveur = (() => {
    * validation. Rend { reponse, session } : la session, que seule la plume écrit, ne sort pas dans la réponse.
    */
   function executer(tx, definition, geste, demande) {
-    const { donnees, completes, empreinte, jeton } = demande;
+    const { donnees, service, empreinte, jeton } = demande;
     const { session, base, cible, portee, deja } = tx.enLectureSeule(() => controler(tx, definition, geste, demande));
-    const outils = Object.freeze({ ...base, cible });
+    const outils = Object.freeze({ ...base, cible, service });
     const lectures = lecturesDeLaReponse(tx, session, outils.lire);
     if (deja !== null) {
       if (deja.empreinte_demande !== empreinte || deja.user_id !== session.user_id || deja.action !== geste) {
         throw new RefusMetier({ cle_message: 'refus.jeton.autre_demande' });
       }
-      return tx.enLectureSeule(() => repondre(tx, definition, geste, donnees, rejouer(tx, definition, portee, deja, completes, session, outils), true, lectures));
+      return tx.enLectureSeule(() => repondre(tx, definition, geste, donnees, rejouer(tx, definition, portee, deja, donnees, session, outils), true, lectures));
     }
     const resultat = portee === null
-      ? definition.action(tx, completes, session, outils)
-      : definition.action(transactionDeLAction(tx, session.user_id), completes, session, Object.freeze({ ...outils, lire: lecturesDeLAction(outils.lire, tx, session.user_id) }));
+      ? definition.action(tx, donnees, session, outils)
+      : definition.action(transactionDeLAction(tx, session.user_id), donnees, session, Object.freeze({ ...outils, lire: lecturesDeLAction(outils.lire, tx, session.user_id) }));
     if (portee !== null) {
       tx.inserer(portee.table, {
         societe_id: session.societe_id,
@@ -558,12 +585,11 @@ const serveur = (() => {
         verifierLAutorisation(__base.moteur(), session, definition.autorisation);
       }
       const empreinte = Empreinte.sha256(Empreinte.json({ geste, donnees }));
-      let completes = donnees;
-      if (definition.avant !== null) {
-        const ajout = await definition.avant(donnees, session);
-        completes = Object.freeze({ ...donnees, ...(ajout || {}) });
+      const service = definition.avant === null ? null : await definition.avant(donnees, session, controlerEnLectureSeule(geste, session));
+      if (!donneesSeules(service)) {
+        throw new ErreurTechnique(`${geste} : avant ne rend que des données`, { motif: 'gestes' });
       }
-      const demande = Object.freeze({ donnees, completes, empreinte, jeton });
+      const demande = Object.freeze({ donnees, service, empreinte, jeton });
       let ecriture = null;
       let ecrit;
       try {

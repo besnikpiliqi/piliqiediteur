@@ -1124,20 +1124,28 @@
     return { avant: actuelles, apres: voulues };
   }
 
+  /**
+   * La garde de la création d'un administrateur : le propriétaire seul, dans une société de type « Entreprise » (un
+   * cabinet d'expertise comptable n'a pas d'administrateur).
+   */
+  function gardeDeLaCreationDUnAdministrateur(tx, auteur) {
+    exigerLeProprietaire(auteur);
+    verifierLaSocieteEntreprise(tx.un('societes', auteur.societe_id), 'refus.administrateurs.pas_dans_un_cabinet');
+  }
+
   GESTES.declarer('administrateur.creer', {
     espace: ['societe'],
     autorisation: null,
     jeton: 'societe',
-    /* Seul le propriétaire crée un administrateur, avec l'accès à tous les établissements, présents et futurs, ou à
-       une sélection, et ses cases ; premier mot de passe : l'identifiant, que l'administrateur change à sa première
-       connexion. */
+    /* Seul le propriétaire crée un administrateur, dans une société de type « Entreprise », avec l'accès à tous les
+       établissements, présents et futurs, ou à une sélection, et ses cases ; premier mot de passe : l'identifiant, que
+       l'administrateur change à sa première connexion. */
     cible(tx, donnees, session, outils) {
-      exigerLeProprietaire(outils.moi);
+      gardeDeLaCreationDUnAdministrateur(tx, outils.moi);
       return { portee: porteeSaisie(tx, outils, donnees) };
     },
     action(tx, donnees, session, outils) {
       const auteur = outils.moi;
-      verifierLaSocieteEntreprise(tx.un('societes', auteur.societe_id), 'refus.administrateurs.pas_dans_un_cabinet');
       const nom = O.texteObligatoire(donnees.nom, 255, 'refus.comptes.nom_obligatoire');
       const { portee } = outils.cible;
       const cases = donnees.autorisations === undefined ? undefined : O.listeDeTextes(donnees.autorisations, 'autorisations');
@@ -1349,75 +1357,99 @@
   }
 
   /**
-   * Les champs que l'écran envoie à la création. Le répertoire Sirene donne tout le reste (repertoire, posé par avant) :
-   * l'adresse, le code postal, la commune et sa ville, le territoire, le code d'activité et sa nomenclature, la
-   * diffusion partielle ; une saisie de l'un d'eux est refusée en erreur de structure, jamais gardée. La ligne
-   * d'adresse (adresse, complement_adresse) ne se tape que pour un établissement en diffusion partielle.
+   * Les champs que l'écran envoie à la création. Le répertoire Sirene donne tout le reste (outils.service, lu par avant)
+   * : l'adresse, le code postal, la commune et sa ville, le territoire, le code d'activité et sa nomenclature, la
+   * diffusion partielle ; une saisie de l'un d'eux, ou d'une entrée du répertoire, est refusée en erreur de structure,
+   * jamais gardée. La ligne d'adresse (adresse, complement_adresse) et le code postal ne se tapent que pour un
+   * établissement en diffusion partielle, dont le répertoire ne diffuse que la commune et le code d'activité.
    */
-  const CHAMPS_DE_LA_CREATION = Object.freeze(['nom', 'code', 'siret', 'adresse', 'complement_adresse', 'email', 'activites', 'proprietaire_vend', 'mot_de_passe', 'repertoire']);
-  const LIGNE_D_ADRESSE = Object.freeze(['adresse', 'complement_adresse']);
+  const CHAMPS_DE_LA_CREATION = Object.freeze(['nom', 'code', 'siret', 'adresse', 'complement_adresse', 'code_postal', 'email', 'activites', 'proprietaire_vend', 'mot_de_passe']);
+  const ADRESSE_TAPEE = Object.freeze(['adresse', 'complement_adresse', 'code_postal']);
   /** Le SIRET saisi, sans ses espaces ; une autre valeur qu'un texte est vide. */
   const siretSaisi = (valeur) => (typeof valeur === 'string' ? valeur.replace(/ /gu, '') : '');
+
+  /**
+   * Les contrôles de la création qui ne dépendent pas du répertoire Sirene, faits avant sa lecture (par avant, en
+   * lecture seule) puis de nouveau dans l'action (societe-et-etablissements.md : « Les contrôles de PILIQI
+   * (autorisation, forme du SIRET, SIREN de la société, SIRET déjà pris) passent avant toute lecture du répertoire ») :
+   * l'autorisation, les champs saisis, la société active, le nom, le code, la forme du SIRET, son SIREN, le SIRET libre
+   * dans la société, les activités et « Je vends moi-même ici » avec le mot de passe. Rend les valeurs contrôlées.
+   */
+  function controlerLaCreation(tx, auteur, donnees) {
+    exigerLaGestionDesEtablissements(tx, auteur, null, true);
+    Object.keys(donnees).forEach((champ) => {
+      if (!CHAMPS_DE_LA_CREATION.includes(champ)) {
+        throw new ErreurTechnique(`champ inconnu : ${champ}`, { motif: 'saisie' });
+      }
+    });
+    const societe = tx.un('societes', auteur.societe_id);
+    verifierLaSocieteActive(societe);
+    const nom = O.texteObligatoire(donnees.nom, 150, 'refus.etablissements.nom_obligatoire');
+    const code = codeDEtablissement(donnees.code);
+    const siret = siretSaisi(donnees.siret);
+    if (!Numeros.siretValide(siret)) {
+      throw O.refus('refus.etablissements.siret_invalide');
+    }
+    if (!siret.startsWith(societe.siren)) {
+      throw O.refus('refus.etablissements.siret_hors_du_siren');
+    }
+    verifierLeSiretLibreDansLaSociete(tx, societe, siret);
+    const activites = activitesSaisies(donnees.activites);
+    const proprietaireVend = donnees.proprietaire_vend === undefined ? false : O.booleen(donnees.proprietaire_vend, 'proprietaire_vend');
+    if (proprietaireVend) {
+      exigerLeProprietaire(auteur);
+      O.exigerLeMotDePasse(auteur, donnees.mot_de_passe);
+    }
+    return { societe, nom, code, siret, activites, proprietaireVend };
+  }
+
+  /**
+   * L'entrée du répertoire Sirene lue pour un SIRET (outils.service) : null, il y est inconnu ; une autre entrée que
+   * celle du SIRET est une erreur du code ; fermée, refusée. Rend l'entrée, active.
+   */
+  function entreeActiveAuRepertoire(repertoire, siret, geste) {
+    if (repertoire === null) {
+      throw O.refus('refus.etablissements.siret_inconnu_au_repertoire');
+    }
+    if (repertoire.siret !== siret) {
+      throw new ErreurTechnique(`${geste} : l'entrée du répertoire n'est pas celle du SIRET`, { motif: 'services' });
+    }
+    if (repertoire.etat !== 'actif') {
+      throw O.refus('refus.etablissements.siret_ferme_au_repertoire');
+    }
+    return repertoire;
+  }
 
   GESTES.declarer('etablissement.creer', {
     espace: ['societe', 'cabinet'],
     autorisation: null,
     jeton: null,
     /* Le répertoire Sirene de l'INSEE (Services.insee, plan 1.11), lu avant la transaction comme PILIQI l'interroge
-       avant la sienne : l'entrée du SIRET saisi, ou null s'il y est inconnu. La clé repertoire est toujours posée, si
-       bien que celle qu'enverrait l'écran est toujours remplacée. */
-    avant: async (donnees) => ({ repertoire: Services.insee.etablissement(siretSaisi(donnees.siret)) }),
+       avant la sienne, et seulement une fois les contrôles de PILIQI passés (controlerLaCreation, en lecture seule) :
+       l'entrée du SIRET saisi, ou null s'il y est inconnu. Elle va à l'action dans outils.service, jamais dans les
+       données. */
+    avant: async (donnees, session, enLectureSeule) => Services.insee.etablissement(enLectureSeule((tx, outils) => controlerLaCreation(tx, outils.moi, donnees).siret)),
     /* Le propriétaire, ou un administrateur autorisé à créer les établissements avec l'accès à tous, crée un
        établissement : SIRET à clé valide, du SIREN de la société, ni celui d'un de ses établissements ni réservé à
-       l'historique de l'un d'eux, actif au répertoire Sirene (inconnu ou fermé, il est refusé), réservé ; adresse,
-       code postal, commune et ville, code d'activité et sa nomenclature, diffusion partielle pris au répertoire, la
-       ligne d'adresse seule tapée pour un établissement en diffusion partielle ; la commune et le code postal du même
-       territoire, le territoire lu à la commune du répertoire (à défaut à son code postal) ; vérifié au répertoire à
-       l'instant de la création ; activités cochées ; « Je vends moi-même ici » par le propriétaire seul, son mot de
-       passe redonné ; mentions, délais et barème par défaut de PILIQI ; période d'activité ouverte si la société est
-       validée ; le premier établissement est le principal. En Guyane et à Mayotte, la création dit que l'octroi de
-       mer n'est pas calculé. */
+       l'historique de l'un d'eux, ces contrôles passés avant la lecture du répertoire ; actif au répertoire Sirene
+       (inconnu ou fermé, il est refusé), réservé ; adresse, code postal, commune et ville, code d'activité et sa
+       nomenclature, diffusion partielle pris au répertoire ; pour un établissement en diffusion partielle, la voie, le
+       complément et le code postal tapés, le code postal dans le territoire de la commune du répertoire ; la commune et
+       le code postal du même territoire, le territoire lu à la commune du répertoire (à défaut à son code postal) ;
+       vérifié au répertoire à l'instant de la création ; activités cochées ; « Je vends moi-même ici » par le
+       propriétaire seul, son mot de passe redonné ; mentions, délais et barème par défaut de PILIQI ; période
+       d'activité ouverte si la société est validée ; le premier établissement est le principal. En Guyane et à
+       Mayotte, la création dit que l'octroi de mer n'est pas calculé. */
     action(tx, donnees, session, outils) {
       const auteur = outils.moi;
-      exigerLaGestionDesEtablissements(tx, auteur, null, true);
-      Object.keys(donnees).forEach((champ) => {
-        if (!CHAMPS_DE_LA_CREATION.includes(champ)) {
-          throw new ErreurTechnique(`champ inconnu : ${champ}`, { motif: 'saisie' });
-        }
-      });
-      const societe = tx.un('societes', auteur.societe_id);
-      verifierLaSocieteActive(societe);
-      const nom = O.texteObligatoire(donnees.nom, 150, 'refus.etablissements.nom_obligatoire');
-      const code = codeDEtablissement(donnees.code);
-      const siret = siretSaisi(donnees.siret);
-      if (!Numeros.siretValide(siret)) {
-        throw O.refus('refus.etablissements.siret_invalide');
-      }
-      if (!siret.startsWith(societe.siren)) {
-        throw O.refus('refus.etablissements.siret_hors_du_siren');
-      }
-      verifierLeSiretLibreDansLaSociete(tx, societe, siret);
-      const repertoire = donnees.repertoire;
-      if (repertoire === null) {
-        throw O.refus('refus.etablissements.siret_inconnu_au_repertoire');
-      }
-      if (repertoire.siret !== siret) {
-        throw new ErreurTechnique('etablissement.creer : l\'entrée du répertoire n\'est pas celle du SIRET saisi', { motif: 'services' });
-      }
-      if (repertoire.etat !== 'actif') {
-        throw O.refus('refus.etablissements.siret_ferme_au_repertoire');
-      }
-      if (!repertoire.diffusion_partielle && LIGNE_D_ADRESSE.some((champ) => donnees[champ] !== undefined)) {
+      const { societe, nom, code, siret, activites, proprietaireVend } = controlerLaCreation(tx, auteur, donnees);
+      const repertoire = entreeActiveAuRepertoire(outils.service, siret, 'etablissement.creer');
+      if (!repertoire.diffusion_partielle && ADRESSE_TAPEE.some((champ) => donnees[champ] !== undefined)) {
         throw O.refus('refus.etablissements.adresse_du_repertoire');
       }
       const ligne = repertoire.diffusion_partielle ? donnees : repertoire;
-      const territoire = territoireDe(repertoire.code_commune, repertoire.code_postal);
-      const activites = activitesSaisies(donnees.activites);
-      const proprietaireVend = donnees.proprietaire_vend === undefined ? false : O.booleen(donnees.proprietaire_vend, 'proprietaire_vend');
-      if (proprietaireVend) {
-        exigerLeProprietaire(auteur);
-        O.exigerLeMotDePasse(auteur, donnees.mot_de_passe);
-      }
+      const codePostal = ligne.code_postal === undefined || ligne.code_postal === null ? null : valeurDuChamp('code_postal', ligne.code_postal);
+      const territoire = territoireDe(repertoire.code_commune, codePostal);
       const maintenant = tx.maintenant();
       const premier = tx.lire('etablissements', (ligneDeLaSociete) => ligneDeLaSociete.societe_id === societe.id).length === 0;
       const etablissement = tx.inserer('etablissements', {
@@ -1427,7 +1459,7 @@
         siret,
         adresse: valeurDuChamp('adresse', ligne.adresse),
         complement_adresse: valeurDuChamp('complement_adresse', ligne.complement_adresse),
-        code_postal: repertoire.code_postal === null ? null : valeurDuChamp('code_postal', repertoire.code_postal),
+        code_postal: codePostal,
         code_commune: valeurDuChamp('code_commune', repertoire.code_commune),
         ville: valeurDuChamp('ville', repertoire.ville),
         email: donnees.email === undefined ? null : valeurDuChamp('email', donnees.email),
@@ -1461,8 +1493,12 @@
     confirmation: (resultat) => ({ cle_message: 'confirmation.etablissement.creer', parametres: { nom: resultat.nom } }),
   });
 
-  /** L'adresse de l'établissement : celle du répertoire Sirene, qui ne se modifie que pour un établissement en diffusion partielle. */
-  const CHAMPS_DE_L_ADRESSE = Object.freeze(['adresse', 'complement_adresse', 'code_postal', 'code_commune', 'ville']);
+  /**
+   * L'adresse de l'établissement, celle du répertoire Sirene : seules sa voie, son complément et son code postal
+   * (ADRESSE_TAPEE) se modifient, et seulement pour un établissement en diffusion partielle ; sa commune et sa ville ne
+   * changent qu'avec son SIRET, contrôlé au répertoire.
+   */
+  const CHAMPS_DE_L_ADRESSE = Object.freeze([...ADRESSE_TAPEE, 'code_commune', 'ville']);
   const CHAMPS_DU_PANNEAU = Object.freeze([
     ...CHAMPS_DE_L_ADRESSE, 'email', 'telephone', 'delai_paiement_jours',
     'mention_penalites_retard', 'mention_indemnite_recouvrement', 'mention_escompte', 'relances_automatiques', 'delais_relance',
@@ -1562,10 +1598,11 @@
     /* Dans le panneau, les paramètres de l'établissement (coordonnées, échéance et mentions des factures, relances), par
        qui a « Paramètres de l'établissement » ; dans l'espace de la société, aussi son nom, par le propriétaire ou un
        administrateur autorisé dans sa portée, et son code, par le propriétaire ou un administrateur autorisé qui a
-       l'accès à tous les établissements (le même refus que le code soit pris ou libre). L'adresse, la commune et le code
-       postal sont ceux du répertoire Sirene : ils ne se modifient que pour un établissement en diffusion partielle, et
-       jamais hors de son territoire (un changement de territoire passe par un nouvel établissement). Rien ne se modifie
-       dans une société qui n'est plus active. */
+       l'accès à tous les établissements (le même refus que le code soit pris ou libre). L'adresse, le code postal, la
+       commune et la ville sont ceux du répertoire Sirene : seuls la voie, le complément et le code postal d'un
+       établissement en diffusion partielle se modifient, le code postal dans le territoire de la commune du répertoire ;
+       la commune et la ville ne changent qu'avec le SIRET, contrôlé au répertoire. Rien ne se modifie dans une société
+       qui n'est plus active. */
     action(tx, donnees, session, outils) {
       const auteur = outils.moi;
       const etablissement = etablissementVise(outils, donnees.etablissement);
@@ -1576,21 +1613,20 @@
         }
       });
       gardeDeLaModification(tx, auteur, etablissement, session.espace, champs);
-      if (!etablissement.diffusion_partielle && champs.some((champ) => CHAMPS_DE_L_ADRESSE.includes(champ))) {
-        throw O.refus('refus.etablissements.adresse_du_repertoire');
+      if (champs.some((champ) => CHAMPS_DE_L_ADRESSE.includes(champ))) {
+        if (!etablissement.diffusion_partielle) {
+          throw O.refus('refus.etablissements.adresse_du_repertoire');
+        }
+        if (champs.some((champ) => !ADRESSE_TAPEE.includes(champ) && CHAMPS_DE_L_ADRESSE.includes(champ))) {
+          throw O.refus('refus.etablissements.commune_du_repertoire');
+        }
       }
       const valeurs = {};
       champs.forEach((champ) => {
         valeurs[champ] = valeurDuChamp(champ, donnees[champ]);
       });
-      if (champs.includes('code_postal') || champs.includes('code_commune')) {
-        const territoire = territoireDe(
-          valeurs.code_commune === undefined ? etablissement.code_commune : valeurs.code_commune,
-          valeurs.code_postal === undefined ? etablissement.code_postal : valeurs.code_postal,
-        );
-        if (territoire !== etablissement.territoire) {
-          throw O.refus('refus.etablissements.territoire_change');
-        }
+      if (valeurs.code_postal !== undefined && territoireDe(etablissement.code_commune, valeurs.code_postal) !== etablissement.territoire) {
+        throw O.refus('refus.etablissements.commune_et_code_postal');
       }
       const changes = Object.keys(valeurs).filter((champ) => !DECLENCHEURS.memeValeur(valeurs[champ], etablissement[champ]));
       if (changes.length > 0) {
@@ -1749,20 +1785,37 @@
     }
   }
 
+  /**
+   * Les contrôles de la réouverture qui ne dépendent pas du répertoire Sirene, faits avant sa lecture (par avant, en
+   * lecture seule) puis de nouveau dans l'action : l'établissement visé, l'autorisation, le mot de passe redonné, la
+   * société active, l'établissement fermé temporairement ou pour cessation. Rend l'établissement.
+   */
+  function controlerLaReouverture(tx, outils, donnees) {
+    const etablissement = etablissementVise(outils, donnees.etablissement);
+    exigerLaGestionDesEtablissements(tx, outils.moi, etablissement.id, false);
+    O.exigerLeMotDePasse(outils.moi, donnees.mot_de_passe);
+    verifierQuIlSeRouvre(tx, etablissement);
+    return etablissement;
+  }
+
   GESTES.declarer('etablissement.rouvrir', {
     espace: ['societe', 'cabinet'],
     autorisation: null,
     jeton: null,
+    /* Le répertoire Sirene, relu au SIRET de l'établissement avant la transaction, une fois les contrôles de PILIQI
+       passés (controlerLaReouverture, en lecture seule) : son entrée, ou null s'il y est inconnu, dans outils.service. */
+    avant: async (donnees, session, enLectureSeule) => Services.insee.etablissement(enLectureSeule((tx, outils) => controlerLaReouverture(tx, outils, donnees).siret)),
     /* La société rouvre elle-même un établissement fermé temporairement ou pour cessation, jamais un établissement
-       cédé ni fermé par la fin de la société ; il n'a de période d'activité que si la société est validée ; une
-       réouverture ne lève jamais une suspension décidée par l'éditeur. */
+       cédé ni fermé par la fin de la société, après le contrôle de son établissement au répertoire Sirene (fermé ou
+       inconnu au répertoire, la réouverture est refusée ; etablissement_verifie_le garde l'instant de la lecture) ; il
+       n'a de période d'activité que si la société est validée ; une réouverture ne lève jamais une suspension décidée
+       par l'éditeur. */
     action(tx, donnees, session, outils) {
       const auteur = outils.moi;
-      const etablissement = etablissementVise(outils, donnees.etablissement);
-      exigerLaGestionDesEtablissements(tx, auteur, etablissement.id, false);
-      O.exigerLeMotDePasse(auteur, donnees.mot_de_passe);
-      verifierQuIlSeRouvre(tx, etablissement);
-      tx.modifier('etablissements', etablissement.id, { statut: 'actif', motif_fermeture: null, updated_at: tx.maintenant() });
+      const etablissement = controlerLaReouverture(tx, outils, donnees);
+      entreeActiveAuRepertoire(outils.service, etablissement.siret, 'etablissement.rouvrir');
+      const maintenant = tx.maintenant();
+      tx.modifier('etablissements', etablissement.id, { statut: 'actif', motif_fermeture: null, etablissement_verifie_le: maintenant, updated_at: maintenant });
       ouvrirUnePeriode(tx, etablissement, auteur);
       O.auditer(tx, {
         societeId: etablissement.societe_id, etablissementId: etablissement.id, categorie: 'operations', action: 'etablissement_rouvert', auteur,
@@ -1812,8 +1865,10 @@
    * Sur un établissement (outils, etablissement, session) : la création d'un compte de chaque rôle dans son équipe, sa
    * fermeture, sa réouverture, « Je vends moi-même ici » (la cocher quand elle ne l'est pas, sinon la décocher), ses
    * activités, sa modification (etablissement.modifier : nom, e-mail, téléphone ;
-   * etablissement.modifier.code : son code, qui demande l'accès à tous les établissements).
-   * Dans la société (outils, session) : la création d'un établissement.
+   * etablissement.modifier.code : son code, qui demande l'accès à tous les établissements ;
+   * etablissement.modifier.adresse : la voie, le complément et le code postal d'un établissement en diffusion
+   * partielle, false pour un autre).
+   * Dans la société (outils, session) : la création d'un établissement et celle d'un administrateur.
    */
   __base.definir('gardes', Object.freeze({
     passe,
@@ -1864,6 +1919,13 @@
       'etablissement.activites': Object.freeze({ geste: 'etablissement.activites', garde: (tx, outils, etablissement) => gardeDesActivites(tx, outils.moi, etablissement) }),
       'etablissement.modifier': Object.freeze({ geste: 'etablissement.modifier', garde: (tx, outils, etablissement, session) => gardeDeLaModification(tx, outils.moi, etablissement, session.espace, ['nom']) }),
       'etablissement.modifier.code': Object.freeze({ geste: 'etablissement.modifier', garde: (tx, outils, etablissement, session) => gardeDeLaModification(tx, outils.moi, etablissement, session.espace, ['code']) }),
+      'etablissement.modifier.adresse': Object.freeze({
+        geste: 'etablissement.modifier',
+        garde: (tx, outils, etablissement, session) => {
+          gardeDeLaModification(tx, outils.moi, etablissement, session.espace, ADRESSE_TAPEE);
+          return etablissement.diffusion_partielle === true;
+        },
+      }),
     }),
     societe: Object.freeze({
       'etablissement.creer': Object.freeze({
@@ -1873,6 +1935,7 @@
           verifierLaSocieteActive(tx.un('societes', outils.moi.societe_id));
         },
       }),
+      'administrateur.creer': Object.freeze({ geste: 'administrateur.creer', garde: (tx, outils) => gardeDeLaCreationDUnAdministrateur(tx, outils.moi) }),
     }),
   }));
 

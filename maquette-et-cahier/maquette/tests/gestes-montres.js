@@ -1,8 +1,9 @@
 // Les gestes que les écrans du module 1 montrent sont ceux qu'Autorisations propose (gestesSur,
 // gestesSurLEtablissement, gestesDeLaSociete), décidés par les gardes des gestes eux-mêmes ; aucun écran ne déduit un
 // droit du nom d'un rôle (plan, 1.8 ; revue du rebranchement, I1). Pour chaque personne : chaque carte de l'équipe de
-// chaque établissement qu'elle voit, chaque fiche de compte, chaque carte et chaque fiche d'établissement montrent
-// exactement les gestes proposés ; puis une étape par ligne du tableau de la revue (le geste caché, et le serveur qui le
+// chaque établissement qu'elle voit, chaque fiche de compte, chaque carte et chaque fiche d'établissement (dont
+// l'adresse tapée d'un établissement en diffusion partielle), « Créer un établissement » et « Créer un administrateur »
+// montrent exactement les gestes proposés ; puis une étape par ligne du tableau de la revue (le geste caché, et le serveur qui le
 // refuse) et le geste permis qui manquait (L. Fontaine retire H. Perrin). L'égalité « proposé ⇔ accepté par le serveur »
 // se prouve sur toutes les paires des données fictives dans tests/base/gestes-des-ecrans.test.js.
 // Usage : node tests/gestes-montres.js piliqi-demo.html
@@ -65,8 +66,11 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
       t.expect(ecart === null, cle + ', fiche de ' + c.nom + ' : le menu montre les gestes proposés (' + ecart + ')');
     }
     await t.aller(cle, { v: 'soc', t: 'etabs' });
-    const liste = await page.evaluate(source => [...document.querySelectorAll('.carte-etab')].map(carte => ({ code: carte.querySelector('.code-etab').textContent, montres: eval(source)(carte), attendus: [...Autorisations.gestesSurLEtablissement(carte.dataset.uuid)].filter(g => g === 'etablissement.fermer' || g === 'etablissement.rouvrir').sort() })).concat([{ code: 'Créer un établissement', montres: document.querySelector('[data-a="m1nouveau"]') ? ['etablissement.creer'] : [], attendus: [...Autorisations.gestesDeLaSociete()] }]), gestesDuMenu);
+    const liste = await page.evaluate(source => [...document.querySelectorAll('.carte-etab')].map(carte => ({ code: carte.querySelector('.code-etab').textContent, montres: eval(source)(carte), attendus: [...Autorisations.gestesSurLEtablissement(carte.dataset.uuid)].filter(g => g === 'etablissement.fermer' || g === 'etablissement.rouvrir').sort() })).concat([{ code: 'Créer un établissement', montres: document.querySelector('[data-a="m1nouveau"]') ? ['etablissement.creer'] : [], attendus: Autorisations.gestesDeLaSociete().filter(g => g === 'etablissement.creer') }]), gestesDuMenu);
     liste.forEach(x => t.expect(JSON.stringify(x.montres) === JSON.stringify(x.attendus), cle + ', Établissements, ' + x.code + ' : montrés ' + x.montres + ' ; proposés ' + x.attendus));
+    await t.aller(cle, { v: 'soc', t: 'roles' });
+    const administrateur = await page.evaluate(() => ({ montre: !!document.querySelector('[data-a="m1adminnew"]'), propose: Autorisations.gestesDeLaSociete().includes('administrateur.creer') }));
+    t.expect(administrateur.montre === administrateur.propose, cle + ', Comptes, « Créer un administrateur » : montré ' + administrateur.montre + ' ; proposé ' + administrateur.propose);
     for (const e of lu.etablissements) {
       await t.aller(cle, { v: 'soc', t: 'etabs', x: e.uuid });
       const fiche = await page.evaluate(([uuid, source]) => {
@@ -80,6 +84,7 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
           [!!document.querySelector('#f-m1modifier button[type=submit]'), g.includes('etablissement.modifier'), '« Enregistrer »'],
           [cases.every(c => c.disabled), !g.includes('etablissement.activites'), 'activités verrouillées'],
           [!!document.querySelector('#f-m1activites button[type=submit]'), g.includes('etablissement.activites'), '« Enregistrer les activités »'],
+          [!!document.querySelector('#f-m1adresse button[type=submit]'), g.includes('etablissement.modifier.adresse'), '« Enregistrer l’adresse » d’un établissement en diffusion partielle'],
         ].filter(([montre, propose]) => montre !== propose).map(([montre, propose, quoi]) => quoi + ' : ' + montre + ' au lieu de ' + propose);
       }, [e.uuid, gestesDuMenu]);
       t.expect(fiche.length === 0, cle + ', fiche de ' + e.code + ' : les champs, les activités et le menu suivent les gestes proposés (' + fiche.join(' | ') + ')');

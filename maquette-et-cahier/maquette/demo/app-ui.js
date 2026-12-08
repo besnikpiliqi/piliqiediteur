@@ -204,7 +204,17 @@ function openModal(title, body, foot = '', cls = '') {
   if (f) setTimeout(() => f.focus(), 30);
 }
 function closeModal() { $('#modal').innerHTML = ''; }
+/* Les messages de #toasts sont ceux du compte qui regarde (D8 du second contrôle) : quand le compte de la session
+   change, par n'importe quel chemin (« Qui regarde », une étape du parcours guidé, « Réinitialiser »), ceux du compte
+   d'avant s'effacent avant le premier rendu ou le premier message du compte d'après. render(), toast() et fiNotify()
+   l'appellent d'abord ; il ne change que l'affichage. */
+let compteDesMessages;
+function messagesDuCompteQuiRegarde() {
+  const p = qui(), compte = p === null ? null : p.cle;
+  if (compte !== compteDesMessages) { $('#toasts').replaceChildren(); compteDesMessages = compte; }
+}
 function toast(t, k = '') {
+  messagesDuCompteQuiRegarde();
   const el = document.createElement('div'); el.className = 'toast ' + k; el.innerHTML = t;
   $('#toasts').appendChild(el);
   setTimeout(() => el.classList.add('out'), 3600); setTimeout(() => el.remove(), 4100);

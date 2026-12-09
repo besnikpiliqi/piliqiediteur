@@ -2,9 +2,9 @@
 paths:
   - "app/Domain/Tenancy/**"
   - "app/Domain/Authorization/**"
-  - "resources/js/Pages/Societe/**"
-  - "resources/js/Pages/Cabinet/**"
-  - "resources/js/Pages/EspaceDeLaSociete/**"
+  - "app/Filament/Societe/**"
+  - "app/Filament/Cabinet/**"
+  - "app/Filament/EspaceDeLaSociete.php"
   - "app/Console/**"
   - "app/Jobs/**"
   - "tests/Feature/Tenancy/**"

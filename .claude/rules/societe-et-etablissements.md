@@ -1,8 +1,8 @@
 ---
 paths:
   - "app/Domain/Tenancy/**"
-  - "resources/js/Pages/Societe/**"
-  - "resources/js/Pages/EspaceDeLaSociete/**"
+  - "app/Filament/Societe/**"
+  - "app/Filament/EspaceDeLaSociete.php"
   - "tests/Feature/Societe/**"
   - "tests/Feature/Tenancy/**"
   - "tests/Feature/Editeur/**"

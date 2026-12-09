@@ -1,6 +1,6 @@
 ---
 paths:
-  - "resources/js/**/Graphiques/**"
+  - "app/Filament/**/Widgets/**"
   - "**/*{TableauDeBord,Dashboard,Graphique,Widget,AFaire,ASurveiller,ChiffresCles,Vendeur}*"
   - "**/*{TableauDeBord,Dashboard,Graphique,Widget,AFaire,ASurveiller,ChiffresCles,Vendeur}*/**"
 ---

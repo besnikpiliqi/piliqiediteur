@@ -38,6 +38,7 @@ Les sorts se décident en lisant chaque fichier (son commentaire de classe, ses 
 - **A10** : un texte vérifié devient le message du catalogue de la maquette (`maquette/demo/messages-fr.json`, sa clé `refus.…`, `confirmation.…` ou `page.…`) ; le message nouveau est celui de l'entrée du cahier. Règle : `CLAUDE.md`, « Le nouveau PILIQI » (les mêmes messages que la maquette) ; `ecrans.md`.
 - **A11** : ce que le test permet au cabinet ou à l'expert-comptable déclaré dans un établissement de son client, hors des huit cases (voir une fiche de client, de fournisseur ou de produit, écrire une fiche, un achat, une pièce, un inventaire, lire le journal des événements de la caisse, les chiffres clés ou les graphiques), devient refusé : la base refuse l'écriture, le panneau rend `page.introuvable` ; les refus du test restent, sans condition de case. Règle : `cabinets.md`, « Le cabinet hors des établissements de son client » (« Ils ne voient ni les fiches… », « Ils ne saisissent rien dans un établissement… et la base le refuse », « Ni le cabinet lié ni l'expert-comptable déclaré ne voient les chiffres clés ni les graphiques… »).
 - **A12** : la part du test qui part d'une société sans aucun établissement sort de l'assertion : une société naît avec au moins un établissement ; le reste de l'assertion se garde. Règle : `societe-et-etablissements.md`, « Société et établissements » (décision du 08/12/2026).
+- **A13** : la Guyane et Mayotte entrent dans PILIQI, sans TVA, et la création de leur établissement dit que PILIQI ne calcule pas l'octroi de mer ; Saint-Martin, Saint-Barthélemy et Saint-Pierre-et-Miquelon y entrent aussi, hors de la TVA : un test qui comptait la Guyane et Mayotte parmi les territoires que PILIQI ne prend pas en charge relève les cinq territoires hors de la TVA, et `estPrisEnCharge()` n'existe plus après L11. Règle : `societe-et-etablissements.md`, « Territoires » ; `territoires-et-ventes-hors-de-france.md`, « Territoires ».
 
 ## Raisons des retraits
 
@@ -64,7 +65,7 @@ Pour le module 1 et les tests généraux, déjà écrits, chaque test « garder 
 
 ## Totaux
 
-- Fichiers de `tests/` : 635 (600 en PHP), dont 557 avec des tests ; sorts des fichiers : garder 123, adapter 451, remplacer 2, retirer 59.
+- Fichiers de `tests/` : 635 (600 en PHP), dont 557 avec des tests ; sorts des fichiers : garder 122, adapter 452, remplacer 2, retirer 59.
 - Tests : 5626 (5269 méthodes PHPUnit, 357 tests Pest).
 - Appels d'assertion écrits dans le code de `tests/` : 22057 ; développés test par test (chaque test reçoit aussi ceux des aides qu'il appelle, de son `setUp` et de son `tearDown`) : 52436 assertions dans les entrées.
 
@@ -72,8 +73,8 @@ Pour le module 1 et les tests généraux, déjà écrits, chaque test « garder 
 
 | Sort | Tests | Assertions |
 |---|---:|---:|
-| garder | 884 | 4970 |
-| adapter | 4445 | 43956 |
+| garder | 883 | 4969 |
+| adapter | 4446 | 43957 |
 | remplacer | 8 | 34 |
 | retirer | 289 | 3476 |
 | **Total** | **5626** | **52436** |
@@ -82,7 +83,7 @@ Pour le module 1 et les tests généraux, déjà écrits, chaque test « garder 
 
 | Module | garder | adapter | remplacer | retirer | Tests | Assertions |
 |---|---:|---:|---:|---:|---:|---:|
-| 1 | 141 | 772 | 0 | 3 | 916 | 7763 |
+| 1 | 140 | 773 | 0 | 3 | 916 | 7763 |
 | 2 | 62 | 112 | 0 | 0 | 174 | 1649 |
 | 3 | 11 | 52 | 0 | 0 | 63 | 584 |
 | 4 | 11 | 297 | 0 | 2 | 310 | 2910 |
@@ -97,7 +98,7 @@ Pour le module 1 et les tests généraux, déjà écrits, chaque test « garder 
 | 15 | 0 | 11 | 0 | 0 | 11 | 91 |
 | 19 | 19 | 166 | 0 | 233 | 418 | 5189 |
 | tests généraux | 209 | 114 | 8 | 11 | 342 | 2569 |
-| **Total** | 884 | 4445 | 8 | 289 | **5626** | **52436** |
+| **Total** | 883 | 4446 | 8 | 289 | **5626** | **52436** |
 
 ### Par dossier de tests
 
@@ -143,7 +144,7 @@ Pour le module 1 et les tests généraux, déjà écrits, chaque test « garder 
 | `Fixtures/empreinte-de-la-caisse` | 16 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `Qualite` | 5 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `Qualite/Psalm` | 3 | 0 | 0 | 0 | 0 | 0 | 0 |
-| `Unit` | 50 | 356 | 15 | 8 | 2 | 381 | 1436 |
+| `Unit` | 50 | 355 | 16 | 8 | 2 | 381 | 1436 |
 
 ### Codes et retraits
 
@@ -161,6 +162,7 @@ Pour le module 1 et les tests généraux, déjà écrits, chaque test « garder 
 | A10 | 77 |
 | A11 | 39 |
 | A12 | 3 |
+| A13 | 1 |
 | R1 (retirer) | 233 |
 | R2 (retirer) | 18 |
 | R3 (retirer) | 4 |

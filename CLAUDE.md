@@ -45,6 +45,7 @@ Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (
 | Paiements et avoirs, demandes répétées | `paiements-et-avoirs.md` |
 | Vendeurs, « À faire », graphiques du tableau de bord | `tableau-de-bord.md` |
 | Achats et stock | `achats-et-stock.md` |
+| Comptabilité de la société : comptabilité générale, écritures, journaux, clôture, comptes annuels, FEC | `comptabilite.md` |
 | Charges, prorata, report et crédit de TVA, CA3 | `charges-et-tva.md` |
 | TVA d'une période, exigibilité et répartition des encaissements, régimes de TVA, rythme de la CA3, fin du régime simplifié | `tva-exigible-et-regimes.md` |
 | Caisse sécurisée et clôtures, conservation et effacements | `caisse-et-clotures.md` |

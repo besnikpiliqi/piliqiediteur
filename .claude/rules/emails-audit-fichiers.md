@@ -28,7 +28,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Le journal d'audit du cabinet entier se consulte par le propriétaire du cabinet. Chaque événement de liaison (invitation, acceptation, changement de partage, fin) s'inscrit au journal de la société et à celui du cabinet.
   - Les échanges de chaque interface extérieure (date, contenu envoyé, réponse) vont dans un journal à part, et une interface se rejoue sans doublon en cas d'échec.
   - Chaque catégorie se conserve selon l'obligation légale qui la concerne, sans donnée personnelle inutile.
-  - L'adresse IP et le navigateur, du journal d'audit comme du journal des événements de la caisse, sont rangés à part, jamais dans un contenu signé, et effacés après 1 an.
+  - L'adresse IP et le navigateur, du journal d'audit comme du journal des événements de la caisse, sont rangés à part, jamais dans un contenu signé, et effacés après 1 an ; le journal des accès garde ses lignes, sans adresse IP ni navigateur, aussi longtemps que le journal d'audit (décision de Claude du 09/12/2026).
   - L'adresse IP des actions sensibles du cabinet (validation, clôture, télétransmission, export du FEC, changement de droits, liaison) se note de même à part, sans autre donnée, et s'efface au bout d'un an.
 
 - Téléchargement des documents par période : dans chaque établissement, dans l'espace de la société (établissements de sa portée) et dans l'espace du cabinet (clients liés), un calendrier et des cases par type listent les documents, qu'on coche un à un ou tous d'un bouton, puis qu'on télécharge en PDF dans un ZIP ou en récapitulatif CSV.
@@ -53,7 +53,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Type lu dans son contenu (PDF, JPEG ou PNG), nom réécrit avec l'extension de ce type, sans caractère invisible.
   - Un HEIC (photo d'iPhone) s'accepte et se convertit en JPEG à la réception, par une bibliothèque libre ajoutée selon la règle des paquets (`outillage.md`), qui marche sur le serveur comme sur le poste Windows.
   - Un PDF qui contient du JavaScript, un lancement de programme, une action automatique autre qu'un affichage, un formulaire qui s'envoie, un contenu multimédia ou un fichier joint autre que le XML d'une Factur-X, ou qui ne se lit pas en entier, est refusé, avec un message qui dit comment obtenir une copie propre.
-  - Le fichier reçu se garde tel quel, octet pour octet, avec son empreinte SHA-256 et l'instant de sa réception (UTC), pendant 10 ans ; il ne change jamais, et ses métadonnées se gardent avec lui sans s'afficher.
+  - Le fichier reçu se garde tel quel, octet pour octet, avec son empreinte SHA-256 et l'instant de sa réception (UTC), pendant 10 ans, hors les pièces de la vérification de la société, chiffrées et effacées dès la décision de l'éditeur, au plus tard 30 jours après leur dépôt (`inscription-et-verification.md`) ; il ne change jamais, et ses métadonnées se gardent avec lui sans s'afficher.
     - Le propriétaire peut le télécharger.
     - Une photo est décodée et réenregistrée sans ses métadonnées (position GPS comprise) dans une copie nettoyée, qui sert à l'affichage et au téléchargement de tous les jours.
     - Une photo de facture papier est aussi rangée dans un PDF, sans aucun traitement de l'image, avec une compression sans perte seulement si elle est nécessaire, son empreinte et son horodatage ; l'aide rappelle à la société les conditions qui dépendent d'elle (copie complète, lisible, aux couleurs fidèles) avant de jeter le papier.
@@ -61,3 +61,15 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Une pièce reçue se télécharge toujours en pièce jointe, jamais affichée dans une page de PILIQI, sauf la copie nettoyée d'une photo, qui peut s'afficher dans l'écran de lecture des pièces, servie par PILIQI avec un type fixe et l'en-tête `nosniff`.
   - La lecture des pièces par reconnaissance de texte (OCR) n'existe qu'une fois son service accepté par l'éditeur (`outillage.md`).
   - Chaque refus s'inscrit au journal d'audit.
+
+- Durées de conservation de l'inscription, de la vérification et de la connexion (décision de Claude du 09/12/2026 ; RGPD, art. 5, § 1, e) : au bout de sa durée, chaque donnée s'efface, ou s'anonymise quand un document gardé par la loi la cite.
+  - Demande d'inscription non suivie (adresse, données saisies, empreinte du mot de passe, adresse IP) : 30 jours après la fin de validité de son lien ; suivie : 30 jours après la création de la société.
+  - Inscription close sans validation (compte, adresse, empreinte du mot de passe, acceptation des conditions, courriers, avis de réception, réponses retenues des registres) : 5 ans après la clôture, l'identifiant restant réservé.
+  - Société validée : preuves de la vérification (courrier, avis de réception, code saisi, par qui et quand) et acceptations des conditions, toute la relation puis 5 ans après sa fin.
+  - Empreinte d'un code du courrier, lien envoyé par e-mail : jusqu'à son usage, son remplacement ou son expiration, puis 30 jours ; le journal d'audit garde l'événement.
+  - Pièces déposées pour l'éditeur : jusqu'à sa décision, 30 jours au plus après le dépôt.
+  - Réponses brutes de l'INSEE, de l'INPI et de La Poste : 1 an ; les données retenues restent avec la vérification.
+  - Adresse IP et navigateur : 1 an.
+  - Secret de la double authentification : tant qu'elle est en service ; codes de secours : jusqu'au lot suivant ou à la désactivation ; appareil de confiance : jusqu'à son expiration (30 jours) ou son retrait ; session : jusqu'à sa fin ou son expiration.
+  - Compte retiré : adresse de contact et empreinte du mot de passe, 5 ans après le retrait ; le nom reste dans l'historique tant que les documents qui le portent sont gardés.
+  - Une tâche planifiée quotidienne efface ou anonymise ce qui a atteint sa durée ; elle filtre chaque requête par société, sauf pour les demandes d'avant toute société, et chaque passage s'inscrit au journal des tâches. La politique de confidentialité reprend ces durées.

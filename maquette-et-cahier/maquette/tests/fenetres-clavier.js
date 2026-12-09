@@ -21,8 +21,32 @@ const { ouvrir } = require('./m1-outils');
     }
     return vus;
   };
-  /** Le nombre d'arrêts de Tab de la fenêtre (un groupe de boutons radio n'en compte qu'un). */
-  const arrets = () => page.evaluate(() => arretsDeLaFenetre().length);
+  /**
+   * Les arrêts de Tab attendus, calculés ici dans le DOM de la fenêtre, sans la fonction de la page (arretsDeLaFenetre) :
+   * chaque lien, bouton, champ, liste ou zone de texte, le résumé de chaque « details » (le premier de ses enfants
+   * « summary », que le navigateur rend focalisable : la bulle « i »), et chaque élément à tabindex positif ou nul, qui
+   * est rendu (une boîte, ni display: none, ni visibility: hidden, ni sous [hidden]) et actif (ni disabled, ni tabindex « -1 ») ;
+   * un groupe de ronds (même nom, même formulaire) n'en compte qu'un : le coché, sinon le premier. Chacun reçoit son rang
+   * dans data-essai-arret (un attribut du test, qui ne change que l'affichage) ; rend leur nombre.
+   */
+  const arrets = () => page.evaluate(() => {
+    const fenetre = document.getElementById('modal');
+    fenetre.querySelectorAll('[data-essai-arret]').forEach(e => e.removeAttribute('data-essai-arret'));
+    const resume = e => e.parentElement !== null && e.parentElement.tagName === 'DETAILS' && [...e.parentElement.children].find(x => x.tagName === 'SUMMARY') === e;
+    const candidats = [...fenetre.querySelectorAll('a[href], button, input, select, textarea, summary, [tabindex]')].filter(e => e.tagName !== 'SUMMARY' || resume(e));
+    const rendu = e => e.getClientRects().length > 0 && getComputedStyle(e).visibility !== 'hidden' && !e.closest('[hidden]');
+    const actif = e => !e.disabled && e.getAttribute('tabindex') !== '-1' && !(e.tagName === 'INPUT' && e.type === 'hidden');
+    const retenus = candidats.filter(e => rendu(e) && actif(e)).filter(e => {
+      if (e.tagName !== 'INPUT' || e.type !== 'radio') return true;
+      const groupe = candidats.filter(r => r.tagName === 'INPUT' && r.type === 'radio' && r.name === e.name && r.form === e.form && rendu(r) && actif(r));
+      const coche = groupe.find(r => r.checked);
+      return coche ? coche === e : groupe[0] === e;
+    });
+    retenus.forEach((e, i) => e.setAttribute('data-essai-arret', String(i)));
+    return retenus.length;
+  });
+  /** Le rang (data-essai-arret) de l'élément qui a le focus, ou « HORS » s'il n'est pas un arrêt attendu de la fenêtre. */
+  const rangDuFocus = () => page.evaluate(() => { const a = document.activeElement; return a && a.closest('#modal') && a.hasAttribute('data-essai-arret') ? Number(a.getAttribute('data-essai-arret')) : 'HORS:' + (a ? a.tagName + ':' + (a.getAttribute('name') || a.dataset.a || a.id || '') : ''); });
   /** Les règles communes d'une fenêtre ouverte : focus dedans, Tab et Maj+Tab sans en sortir, Échap la ferme. */
   const verifierLaFenetre = async (nom, ouvreurAttendu) => {
     t.expect(await fenetreOuverte(), nom + ' : la fenêtre est ouverte');
@@ -33,13 +57,16 @@ const { ouvrir } = require('./m1-outils');
     t.expect(!avant.includes('HORS'), nom + ' : Tab tourne dans la fenêtre sans en sortir (' + avant.join(' > ') + ')');
     const arriere = await tourner(n + 3, true);
     t.expect(!arriere.includes('HORS'), nom + ' : Maj+Tab tourne dans la fenêtre sans en sortir (' + arriere.join(' > ') + ')');
-    t.expect(new Set(avant.slice(0, n)).size === Math.min(n, new Set(avant).size) && new Set(avant).size >= Math.min(n, 2), nom + ' : Tab visite chaque arrêt (' + new Set(avant).size + ' éléments pour ' + n + ' arrêts)');
-    // Tab depuis le dernier arrêt revient au premier, Maj+Tab depuis le premier va au dernier.
-    await page.evaluate(() => { const a = arretsDeLaFenetre(); a[a.length - 1].focus(); });
-    await page.keyboard.press('Tab');
-    t.expect(await page.evaluate(() => document.activeElement === arretsDeLaFenetre()[0]), nom + ' : Tab depuis le dernier arrêt revient au premier');
-    await page.keyboard.press('Shift+Tab');
-    t.expect(await page.evaluate(() => { const a = arretsDeLaFenetre(); return document.activeElement === a[a.length - 1]; }), nom + ' : Maj+Tab depuis le premier arrêt va au dernier');
+    // Depuis le premier arrêt attendu, Tab passe par chaque arrêt attendu dans l'ordre, puis revient au premier ; Maj+Tab fait le chemin inverse.
+    await page.evaluate(() => document.querySelector('#modal [data-essai-arret="0"]').focus());
+    const suite = [];
+    for (let i = 0; i < n; i++) { await page.keyboard.press('Tab'); suite.push(await rangDuFocus()); }
+    const attendue = [...Array(n).keys()].map(i => (i + 1) % n);
+    t.expect(JSON.stringify(suite) === JSON.stringify(attendue), nom + ' : Tab passe par chacun des ' + n + ' arrêts attendus, dans l’ordre, puis revient au premier (' + suite.join(' > ') + ')');
+    const inverse = [];
+    for (let i = 0; i < n; i++) { await page.keyboard.press('Shift+Tab'); inverse.push(await rangDuFocus()); }
+    const attendueInverse = [...Array(n).keys()].map(i => (n - 1 - i + n) % n);
+    t.expect(JSON.stringify(inverse) === JSON.stringify(attendueInverse), nom + ' : Maj+Tab passe par chacun des arrêts dans l’ordre inverse, du premier au dernier (' + inverse.join(' > ') + ')');
     // Échap pendant l'envoi d'un geste : la fenêtre reste ; l'envoi fini, elle se ferme.
     await page.evaluate(() => occuper(1));
     await page.keyboard.press('Escape');
@@ -59,6 +86,37 @@ const { ouvrir } = require('./m1-outils');
     await t.clic(ouvreur);
     await verifierLaFenetre('« Rôle et autorisations »', ouvreur);
     t.expect((await appelsDepuis()) === 0, '« Rôle et autorisations » : ouvrir et fermer au clavier n’appellent pas le serveur');
+  });
+
+  await t.step('« Rôle et autorisations » : la bulle « i » du rôle est un arrêt de Tab ; Entrée l’ouvre puis la ferme, sans fermer la fenêtre ni appeler le serveur', async () => {
+    await t.aller('cferrand', { v: 'm', g: 'LYO', t: 'equipe' });
+    await t.clic('.carte-membre[aria-label="D. Roux"] [data-a="m1droits"]');
+    await t.remettre();
+    const n = await arrets();
+    const rang = await page.evaluate(() => { const s = document.querySelector('#modal details.bulle-i > summary'); return s && s.hasAttribute('data-essai-arret') ? Number(s.getAttribute('data-essai-arret')) : null; });
+    t.expect(rang !== null, 'la bulle « i » du rôle est un des ' + n + ' arrêts attendus de la fenêtre (rang ' + rang + ')');
+    t.expect(await page.evaluate(() => { const s = document.querySelector('#modal details.bulle-i > summary'); return arretsDeLaFenetre().includes(s); }), 'la bulle « i » est aussi un arrêt de la fenêtre pour la page (arretsDeLaFenetre)');
+    await page.evaluate(() => document.querySelector('#modal [data-essai-arret="0"]').focus());
+    const suite = [];
+    for (let i = 0; i < n && (await rangDuFocus()) !== rang; i++) { await page.keyboard.press('Tab'); suite.push(await rangDuFocus()); }
+    const surLaBulle = await page.evaluate(() => document.activeElement === document.querySelector('#modal details.bulle-i > summary'));
+    t.expect(surLaBulle, 'Tab, depuis le premier arrêt, atteint la bulle « i » (' + suite.join(' > ') + ')');
+    const ouverte = () => page.evaluate(() => { const d = document.querySelector('#modal details.bulle-i'); const texte = d.querySelector('.bulle-i__texte'); return { ouverte: d.open, texte: texte.getClientRects().length > 0 && texte.innerText.trim().length > 0 }; });
+    await page.keyboard.press('Enter');
+    await page.waitForTimeout(60);
+    const apresEntree = await ouverte();
+    t.expect(apresEntree.ouverte && apresEntree.texte && await fenetreOuverte(), 'Entrée ouvre la bulle « i » : son texte se lit, la fenêtre reste ouverte (' + JSON.stringify(apresEntree) + ')');
+    t.expect((await focus()).dansLaFenetre && await page.evaluate(() => document.activeElement === document.querySelector('#modal details.bulle-i > summary')), 'le focus reste sur la bulle « i »');
+    await page.keyboard.press('Enter');
+    await page.waitForTimeout(60);
+    const apresSeconde = await ouverte();
+    t.expect(!apresSeconde.ouverte && !apresSeconde.texte && await fenetreOuverte(), 'Entrée de nouveau la ferme, la fenêtre reste ouverte (' + JSON.stringify(apresSeconde) + ')');
+    await page.keyboard.press('Tab');
+    t.expect((await rangDuFocus()) === (rang + 1) % n, 'Tab, après la bulle, passe à l’arrêt suivant (' + (await rangDuFocus()) + ')');
+    t.expect((await appelsDepuis()) === 0, 'la bulle « i » s’ouvre et se ferme au clavier sans appel au serveur');
+    await page.keyboard.press('Escape');
+    await page.waitForTimeout(60);
+    t.expect(!(await fenetreOuverte()), 'Échap ferme la fenêtre');
   });
 
   await t.step('« Créer un administrateur » : le focus va au premier champ, Tab, Échap, retour au bouton', async () => {

@@ -20,13 +20,13 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
-const { ouvrirUnePage, simple } = require('./plateau.js');
+const { ouvrirUnePage, simple, motDePasse } = require('./plateau.js');
 const { DOSSIER_DE_LA_BASE } = require('./charger.js');
 const { uuidFictif } = require('./contexte.js');
 
 const CHAMPS_D_UN_ETABLISSEMENT = Object.freeze([
   'uuid', 'code', 'nom', 'ville', 'territoire', 'statut', 'motif_fermeture', 'est_etablissement_principal', 'proprietaire_vend',
-  'periode_ouverte', 'nombre_responsables', 'nombre_vendeurs', 'nombre_observateurs',
+  'periode_ouverte', 'ferme_le', 'nombre_responsables', 'nombre_vendeurs', 'nombre_observateurs',
   'revente_articles', 'objets_occasion', 'restauration', 'hebergement', 'chantiers', 'location',
 ].sort());
 const CHAMPS_D_UN_MEMBRE = Object.freeze([
@@ -233,6 +233,77 @@ test('LP-01 : un compte suspendu reste dans la liste et ne compte plus', async (
   const { lue } = lp01(plateau);
   assert.equal(lue.etablissements[0].nombre_vendeurs, 0);
   assert.equal(lue.membres.find((membre) => membre.uuid === plateau.uuids.vendA1).statut, 'suspendu');
+});
+
+/**
+ * Une page de P@societe où A2, qui n'a aucun document numéroté (son territoire se pose encore), reçoit le territoire
+ * donné et une période d'activité ouverte depuis le 01/06/2027, puis se ferme à 23 h 30 UTC un 31 décembre, par le
+ * geste etablissement.fermer.
+ */
+async function pageDeLaFermeture(territoire) {
+  const plateau = await ouvrirUnePage({ session: 'P@societe' });
+  plateau.moteur().transaction((tx) => {
+    tx.modifier('etablissements', plateau.ids.A2, { territoire });
+    tx.inserer('periodes_activite', { societe_id: plateau.ids.A, etablissement_id: plateau.ids.A2, debut: '2027-06-01T08:00:00.000Z', ouverte_par: plateau.ids.pA, ouverte_par_nom: 'Paule Ardent' });
+  });
+  plateau.horloge.instant = '2027-12-31T23:30:00.000Z';
+  const ferme = await plateau.appeler('etablissement.fermer', { etablissement: plateau.uuids.A2, motif: 'temporaire', mot_de_passe: motDePasse('pA') });
+  assert.equal(ferme.ok, true, JSON.stringify(ferme));
+  const fins = plateau.moteur().lignes('periodes_activite').filter((ligne) => ligne.etablissement_id === plateau.ids.A2).map((ligne) => ligne.fin);
+  assert.deepEqual(Array.from(fins), ['2027-12-31T23:30:00.000Z'], 'la période de A2, fermée à cet instant');
+  return plateau;
+}
+const ficheDe = (plateau, lue, code) => lue.etablissements.find((fiche) => fiche.uuid === plateau.uuids[code]);
+
+test('LP-01, ferme_le : une fin à 23 h 30 UTC un 31 décembre est le 31/12 en Martinique et le 01/01 à Paris, au jour, jamais à l\'instant', async () => {
+  for (const [territoire, jour] of [['martinique', '2027-12-31'], ['metropole', '2028-01-01'], ['corse', '2028-01-01'], ['reunion', '2028-01-01'], ['saint_barthelemy', '2027-12-31'], ['saint_pierre_et_miquelon', '2027-12-31']]) {
+    const plateau = await pageDeLaFermeture(territoire);
+    const a2 = ficheDe(plateau, lp01(plateau).lue, 'A2');
+    assert.deepEqual([a2.statut, a2.territoire, a2.ferme_le], ['ferme', territoire, jour], territoire);
+    assert.match(a2.ferme_le, /^[0-9]{4}-[0-9]{2}-[0-9]{2}$/u, 'un jour, sans heure ni fuseau');
+  }
+});
+
+test('LP-01, ferme_le : null pour un établissement ouvert et pour un établissement fermé sans période d\'activité', async () => {
+  const plateau = await ouvrirUnePage({ session: 'P@societe' });
+  assert.deepEqual(lp01(plateau).lue.etablissements.map((fiche) => [fiche.statut, fiche.ferme_le]), [['actif', null], ['actif', null]], 'A1 et A2 ouverts');
+  assert.equal(plateau.moteur().lignes('periodes_activite').filter((ligne) => ligne.etablissement_id === plateau.ids.A2).length, 0, 'A2 n\'a aucune période d\'activité');
+  const ferme = await plateau.appeler('etablissement.fermer', { etablissement: plateau.uuids.A2, motif: 'temporaire', mot_de_passe: motDePasse('pA') });
+  assert.equal(ferme.ok, true, JSON.stringify(ferme));
+  const { lue } = lp01(plateau);
+  assert.deepEqual([ficheDe(plateau, lue, 'A2').statut, ficheDe(plateau, lue, 'A2').ferme_le], ['ferme', null], 'A2 fermé sans période');
+  assert.deepEqual([ficheDe(plateau, lue, 'A1').statut, ficheDe(plateau, lue, 'A1').ferme_le], ['actif', null], 'A1 ouvert');
+  /* A1 fermé à son tour : sa période se ferme ; A2 reste sans jour, la fin d'un autre établissement n'est jamais la sienne. */
+  const fermeA1 = await plateau.appeler('etablissement.fermer', { etablissement: plateau.uuids.A1, motif: 'temporaire', mot_de_passe: motDePasse('pA') });
+  assert.equal(fermeA1.ok, true, JSON.stringify(fermeA1));
+  const { lue: apres } = lp01(plateau);
+  assert.deepEqual([ficheDe(plateau, apres, 'A1').ferme_le, ficheDe(plateau, apres, 'A2').ferme_le], ['2027-12-03', null], 'A1 fermé le jour du monde à Paris, A2 toujours sans jour');
+});
+
+test('LP-01, ferme_le : la dernière fin, quand l\'établissement a été rouvert puis fermé de nouveau', async () => {
+  const plateau = await pageDeLaFermeture('martinique');
+  plateau.moteur().transaction((tx) => {
+    tx.modifier('etablissements', plateau.ids.A2, { statut: 'actif', motif_fermeture: null });
+    tx.inserer('periodes_activite', { societe_id: plateau.ids.A, etablissement_id: plateau.ids.A2, debut: '2028-01-05T12:00:00.000Z', ouverte_par: plateau.ids.pA, ouverte_par_nom: 'Paule Ardent' });
+  });
+  plateau.horloge.instant = '2028-03-10T03:30:00.000Z';
+  const ferme = await plateau.appeler('etablissement.fermer', { etablissement: plateau.uuids.A2, motif: 'cessation', mot_de_passe: motDePasse('pA') });
+  assert.equal(ferme.ok, true, JSON.stringify(ferme));
+  assert.equal(ficheDe(plateau, lp01(plateau).lue, 'A2').ferme_le, '2028-03-09', 'la seconde fin (le 9 mars à 23 h 30 en Martinique), pas la première');
+});
+
+test('LP-01, ferme_le : un administrateur d\'une sélection ne lit que ceux de sa portée', async () => {
+  const plateau = await pageDeLaFermeture('martinique');
+  const ferme = await plateau.appeler('etablissement.fermer', { etablissement: plateau.uuids.A1, motif: 'temporaire', mot_de_passe: motDePasse('pA') });
+  assert.equal(ferme.ok, true, JSON.stringify(ferme));
+  const attendus = [[plateau.uuids.A1, '2028-01-01'], [plateau.uuids.A2, '2027-12-31']];
+  assert.deepEqual(lp01(plateau).lue.etablissements.map((fiche) => [fiche.uuid, fiche.ferme_le]), attendus, 'le propriétaire lit les deux (A1 en métropole, A2 en Martinique)');
+  plateau.connecter('AS@societe');
+  const { lue } = lp01(plateau);
+  assert.deepEqual(lue.etablissements.map((fiche) => [fiche.uuid, fiche.ferme_le]), [attendus[0]], 'A1 seul, sa portée');
+  assert.equal(JSON.stringify(lue).includes('2027-12-31'), false, 'la fermeture de A2 ne sort nulle part');
+  plateau.connecter('AT@societe');
+  assert.deepEqual(lp01(plateau).lue.etablissements.map((fiche) => [fiche.uuid, fiche.ferme_le]), attendus, 'l\'administrateur de tous les établissements lit les deux');
 });
 
 test('LP-01 : la portée se relit à chaque appel', async () => {

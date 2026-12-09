@@ -94,10 +94,10 @@ function siretAvecCle(debut) {
 /**
  * L'entrée d'un établissement au répertoire Sirene simulé du monde, sauf ce que chaque scénario y change. Les sociétés
  * du monde sont des personnes morales (catégorie juridique 5710, SAS) : en diffusion partielle, le répertoire en cache
- * la voie, le complément et le code postal, jamais l'enseigne (services-simules.js).
+ * la voie, le complément et le code postal, jamais l'enseigne ni le nom commercial (services-simules.js).
  */
 const ENTREE_DU_MONDE = Object.freeze({
-  categorie_juridique: '5710', enseigne: 'CAVE DU MONDE', adresse: '5 place des Terreaux', complement_adresse: null, code_postal: '69001', code_commune: '69381', ville: 'Lyon',
+  categorie_juridique: '5710', enseigne: 'CAVE DU MONDE', nom_commercial: null, adresse: '5 place des Terreaux', complement_adresse: null, code_postal: '69001', code_commune: '69381', ville: 'Lyon',
   code_activite: '47.25Z', nomenclature_activite: 'naf_rev2', etat: 'actif', diffusion_partielle: false,
 });
 /**

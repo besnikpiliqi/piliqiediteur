@@ -208,6 +208,84 @@ const { ouvrir } = require('./m1-outils');
     t.expect(!(await t.existe('body[data-occupe]')), 'la page n’est plus occupée après l’échec');
   });
 
+  /** Les messages de #toasts, en texte. */
+  const messagesAffiches = () => page.evaluate(() => [...document.querySelectorAll('#toasts > *')].map(x => x.innerText.replace(/\s+/g, ' ').trim()));
+  /** Choisit un compte dans « Qui regarde », par des clics, et attend sa connexion. */
+  const choisirDansQuiRegarde = async nom => {
+    const uuid = await page.evaluate(n => Demonstration.comptes().find(c => c.nom === n).uuid, nom);
+    await t.clic('[data-a="who"]');
+    await t.clic(`[data-qui-compte="${uuid}"]`);
+    await page.waitForFunction(u => Session.courante().compte === u, uuid, { timeout: 5000 });
+    await t.attendre(); await page.waitForTimeout(80);
+  };
+  /** Paul R. sur la TVA de novembre d'un dossier prête à télétransmettre (accord du client reçu) : le dossier, ou null. */
+  const tvaPreteChezPaul = async () => {
+    await t.aller('paul', { v: 'acc' });
+    for (const dossier of await page.evaluate(() => Object.keys(S.tva || {}))) {
+      await t.aller('paul', { v: 'dos', d: dossier, t: 'tva' });
+      const pret = await page.evaluate(x => { const p = curPer(x); S.tva[x][p] = { st: 'okc', snap: ca3(x, p), at: stamp(), by: S.per }; render(); return document.querySelector('[data-a="tvaedi"]') !== null; }, dossier);
+      if (pret) return dossier;
+    }
+    return null;
+  };
+
+  await t.step('« Réinitialiser » alors que C. Ferrand, le compte de départ, regarde déjà : son message d’avant la remise s’efface, seule la confirmation reste (défaut 2)', async () => {
+    await t.aller('cferrand', { v: 'acc' });
+    await choisirDansQuiRegarde('C. Ferrand');
+    const avant = await messagesAffiches(), confirmation = await page.evaluate(() => Messages.texte('demonstration.qui_regarde.maintenant', { nom: 'C. Ferrand' }));
+    t.expect(avant.length === 1 && avant[0].startsWith(confirmation), 'C. Ferrand se reconnecte par « Qui regarde » : un message de C. Ferrand avant la remise (' + JSON.stringify(avant) + ')');
+    await t.clic('[data-a="reset"]');
+    await t.clic('[data-a="resetok"]');
+    await page.waitForFunction(() => { const p = qui(); return p !== null && p.n === 'C. Ferrand'; }, null, { timeout: 10000 });
+    await t.attendre(); await page.waitForTimeout(80);
+    const apres = await messagesAffiches(), attendu = await page.evaluate(() => Messages.texte('demonstration.reinitialisee', {}));
+    t.expect(apres.length === 1 && apres[0] === attendu, '« Réinitialiser » depuis C. Ferrand : #toasts ne contient que la confirmation (' + JSON.stringify(apres) + ')');
+  });
+
+  await t.step('l’accusé de réception différé de « Télétransmettre » : il s’affiche à Paul R. qui regarde encore, jamais au compte choisi entre-temps dans « Qui regarde » ; la déclaration est déposée dans les deux cas (défaut 2)', async () => {
+    for (const changer of [false, true]) {
+      const d = await tvaPreteChezPaul();
+      t.expect(d !== null, 'Paul R. : une TVA prête à télétransmettre, bouton « Télétransmettre » montré');
+      if (d === null) return;
+      await page.evaluate(() => document.querySelector('#toasts').replaceChildren());
+      await t.clic('[data-a="tvaedi"]');
+      if (changer) await choisirDansQuiRegarde('C. Ferrand');
+      const juste = await messagesAffiches();
+      await page.waitForTimeout(1800);
+      const ensuite = await messagesAffiches(), etat = await page.evaluate(x => ({ qui: qui().n, st: S.tva[x][curPer(x)].st }), d);
+      const accuse = ensuite.filter(m => /Accusé de réception de la DGFiP reçu/.test(m));
+      if (changer) {
+        t.expect(etat.qui === 'C. Ferrand' && accuse.length === 0 && !juste.some(m => /Télétransmi|DGFiP/.test(m)), 'Paul R. télétransmet, puis C. Ferrand regarde : 1,8 s après, aucun message de Paul R. chez C. Ferrand (' + JSON.stringify(ensuite) + ')');
+      } else {
+        t.expect(etat.qui === 'Paul R.' && accuse.length === 1, 'Paul R. télétransmet et regarde encore : l’accusé de réception s’affiche (' + JSON.stringify(ensuite) + ')');
+      }
+      t.expect(etat.st === 'acc', (changer ? 'C. Ferrand regarde' : 'Paul R. regarde') + ' : la déclaration du dossier ' + d + ' est déposée (' + etat.st + ')');
+    }
+  });
+
+  await t.step('une télétransmission interrompue par un rechargement : son accusé s’affiche à Paul R. qui regarde encore, jamais au compte choisi avant la fin du minuteur (défaut 2, app-init.js)', async () => {
+    for (const changer of [false, true]) {
+      const d = await tvaPreteChezPaul();
+      t.expect(d !== null, 'Paul R. : une TVA prête à télétransmettre');
+      if (d === null) return;
+      await page.evaluate(x => { const T = S.tva[x][curPer(x)]; T.st = 'edi'; T.ediAt = stamp(); T.ediBy = S.per; save(); }, d);
+      await page.reload(); await page.evaluate(() => Demonstration.prete()); await t.attendre();
+      const recharge = await page.evaluate(x => ({ qui: qui() === null ? null : qui().n, st: S.tva[x][curPer(x)].st }), d);
+      t.expect(recharge.qui === 'Paul R.' && recharge.st === 'edi', 'après le rechargement : Paul R. regarde, la télétransmission attend son accusé (' + JSON.stringify(recharge) + ')');
+      if (changer) {
+        await t.aller('cferrand', { v: 'acc' });
+        const auChangement = await page.evaluate(x => S.tva[x][curPer(x)].st, d);
+        t.expect(auChangement === 'edi', 'C. Ferrand regarde avant la fin du minuteur du rechargement (' + auChangement + ')');
+      }
+      await page.waitForTimeout(1300);
+      const ensuite = await messagesAffiches(), etat = await page.evaluate(x => ({ qui: qui().n, st: S.tva[x][curPer(x)].st }), d);
+      const accuse = ensuite.filter(m => /Accusé de réception de la DGFiP reçu/.test(m));
+      if (changer) t.expect(etat.qui === 'C. Ferrand' && accuse.length === 0, 'rechargement chez Paul R., puis C. Ferrand regarde : aucun accusé de Paul R. chez C. Ferrand (' + JSON.stringify(ensuite) + ')');
+      else t.expect(etat.qui === 'Paul R.' && accuse.length === 1, 'rechargement chez Paul R., qui regarde encore : l’accusé s’affiche (' + JSON.stringify(ensuite) + ')');
+      t.expect(etat.st === 'acc', 'la déclaration du dossier ' + d + ' est déposée après le rechargement (' + etat.st + ')');
+    }
+  });
+
   t.bilan(); await t.fermer();
   process.exit(t.erreurs.length ? 1 : 0);
 })();

@@ -43,10 +43,13 @@ DECLARATION_DE_PREMIER_NIVEAU = re.compile(r'^(?:const|let|var|class|function\*?
 # nom et ses espaces, jamais ses fonctions : avant, qui lit le répertoire Sirene, cible, action, rejouer, confirmation),
 # la façade du serveur (son appel et la lecture du compteur), les lectures (Lire, LP), les autorisations, la session des
 # écrans, les messages, la démonstration, la façade de l'Horloge et celle des services simulés (la liste des
-# établissements de la société de la session, sans argument).
+# établissements de la société de la session, sans argument), la recherche, et le calendrier des territoires (gelé, sans
+# donnée : le jour qu'un instant donne au territoire d'un établissement, comme la classe Calendrier de PILIQI que lit une
+# vue ; la carte de la nomination de l'« À faire » en date le jour).
 FACADES = {'GESTES': 'GESTES_DES_ECRANS', 'Horloge': 'HORLOGE_DES_ECRANS', 'serveur': 'SERVEUR_DES_ECRANS', 'Services': 'SERVICES_DES_ECRANS'}
 NOMS_PUBLICS = ('ErreurTechnique', 'RefusBase', 'RefusMetier', 'RefusAutorisation', 'Introuvable', 'GESTES', 'serveur',
-                'Lire', 'LP', 'Autorisations', 'Session', 'Messages', 'Demonstration', 'Horloge', 'Services', 'Recherche')
+                'Lire', 'LP', 'Autorisations', 'Session', 'Messages', 'Demonstration', 'Horloge', 'Services', 'Recherche',
+                'Calendrier')
 
 
 def lire(chemin):

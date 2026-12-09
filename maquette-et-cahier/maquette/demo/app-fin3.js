@@ -544,16 +544,18 @@ const tvaAmtTxt = c => c.L32 ? eur(c.L32) + ' à payer' : c.L27 ? 'crédit de ' 
 A.tvaedi = ecrit('transition.e', ds => {
   if (!can('edi', 1)) return toast('Télétransmission réservée à Paul R. et Claire D.', 'warn');
   const d = ds.d, T = S.tva[d][curPer(d)]; T.st = 'edi'; T.ediAt = stamp(); T.ediBy = S.per; save(); render();
-  setTimeout(() => finishEdi(d), 1500);
+  const numero = numeroDeSessionDeLEcran();
+  setTimeout(() => finishEdi(d, numero), 1500);
 });
-function finishEdi(d) {
+/** L'accusé de réception de la DGFiP : la déclaration est déposée ; son message ne s'affiche que si la session de l'écran qui l'a envoyée regarde encore (numero). */
+function finishEdi(d, numero) {
   const p = curPer(d), T = S.tva[d][p]; if (!T || T.st !== 'edi') return;
   T.st = 'acc'; T.acc = 'TVA-' + d + '-' + p.slice(2).replace('-', '') + '-' + String(4100 + S.nid);
   liquidate(d, p);
   S.docs.unshift({ id: uid('d'), d, dt: TODAY, ti: 'TVA ' + perNom(d) + ' 2027 (CA3) · accusé de réception de la DGFiP', k: 'Déclaration' });
   notify('soc:' + d, 'Votre TVA ' + perNom(d) + ' est déposée : ' + (T.snap.L32 ? eur(T.snap.L32) + ' seront prélevés le ' + fd(perDue(d)) : 'crédit de ' + eur(T.snap.L27 || 0) + ' reporté sur la déclaration suivante'), { v: 'fin', t: 'tva' });
   logA(d, 'a télétransmis la TVA ' + perNom(d) + ' (' + tvaAmtTxt(T.snap) + ') : acceptée par la DGFiP', T.ediBy);
-  tick(1); save(); render(); toast('Accusé de réception de la DGFiP reçu', 'ok');
+  tick(1); save(); render(); if (memeSessionDeLEcran(numero)) toast('Accusé de réception de la DGFiP reçu', 'ok');
 }
 A.tvaping = ecrit('transition.tva', ds => {
   const d = ds.d, T = S.tva[d][curPer(d)]; T.ping = stamp();

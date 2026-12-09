@@ -18,6 +18,52 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
     t.expect(await page.evaluate(() => document.querySelector('.carte-etab').dataset.statut === 'ouvert' && document.querySelector('.carte-etab .code-etab').textContent === 'LYO'), 'liste : l’établissement principal d’abord');
   });
 
+  await t.step('liste : la carte de Gustavia, fermée, dit « Fermé le JJ/MM/AAAA », la fin de sa dernière période au calendrier de Saint-Barthélemy ; en clair et en sombre, à 1 280 et à 390 px', async () => {
+    for (const [largeur, schema] of [[1280, 'light'], [1280, 'dark'], [390, 'light'], [390, 'dark']]) {
+      const u = largeur === 1280 && schema === 'light' ? t : await ouvrir(process.argv[2], largeur, schema);
+      await u.aller('cferrand', LISTE);
+      const vu = await u.page.evaluate(() => {
+        /* L'attente se calcule ici, à part de la page : la dernière fin des périodes de GUS dans les tables de la base, son jour à Gustavia. */
+        const gus = __piliqi.lire('etablissements').find(e => e.code === 'GUS');
+        const fin = __piliqi.lire('periodes_activite').filter(p => p.etablissement_id === gus.id && p.fin !== null).map(p => p.fin).sort().pop();
+        const parties = Object.fromEntries(new Intl.DateTimeFormat('fr-FR', { timeZone: 'America/St_Barthelemy', day: '2-digit', month: '2-digit', year: 'numeric' }).formatToParts(new Date(fin)).map(p => [p.type, p.value]));
+        const carte = document.querySelector(`.carte-etab[data-uuid="${gus.uuid}"]`), ligne = carte ? carte.querySelector('[data-ferme-le]') : null;
+        const boite = ligne ? ligne.getBoundingClientRect() : null, boiteCarte = carte ? carte.getBoundingClientRect() : null;
+        let fond = carte ? getComputedStyle(carte).backgroundColor : '';
+        for (let el = carte; el && /rgba\(0, 0, 0, 0\)|transparent/.test(fond); el = el.parentElement) fond = getComputedStyle(el).backgroundColor;
+        return {
+          attendu: `Fermé le ${parties.day}/${parties.month}/${parties.year}`, fin, statut: gus.statut,
+          texte: ligne ? ligne.textContent.trim() : null, icone: !!(ligne && ligne.querySelector('svg')),
+          marque: carte ? [...carte.querySelectorAll('.pastille')].map(p => p.textContent.trim()) : [],
+          visible: !!boite && boite.width > 0 && boite.height > 0 && getComputedStyle(ligne).visibility !== 'hidden',
+          dansLaCarte: !!boite && boite.left >= boiteCarte.left - 0.5 && boite.right <= boiteCarte.right + 0.5,
+          couleur: ligne ? getComputedStyle(ligne).color : '', fond,
+          deborde: document.documentElement.scrollWidth > document.documentElement.clientWidth,
+          ouvertesSansLigne: [...document.querySelectorAll('.carte-etab[data-statut="ouvert"]')].every(c => !c.querySelector('[data-ferme-le]')),
+        };
+      });
+      const lieu = largeur + ' px, ' + (schema === 'light' ? 'clair' : 'sombre');
+      t.expect(vu.statut === 'ferme' && vu.fin !== undefined && vu.attendu === 'Fermé le 24/10/2027', lieu + ' : GUS est fermé, sa dernière période finit le 24/10/2027 à Gustavia (' + vu.fin + ')');
+      t.expect(vu.texte === vu.attendu && vu.icone, lieu + ' : la carte de Gustavia dit « ' + vu.attendu + ' », avec son icône (' + vu.texte + ')');
+      t.expect(vu.marque.includes('Fermé temporairement'), lieu + ' : la marque suit le motif, « Fermé temporairement » (' + vu.marque.join(', ') + ')');
+      t.expect(vu.visible && vu.dansLaCarte && !vu.deborde && vu.couleur !== vu.fond, lieu + ' : la ligne se lit, dans sa carte, sans débordement (' + JSON.stringify({ couleur: vu.couleur, fond: vu.fond, deborde: vu.deborde }) + ')');
+      t.expect(vu.ouvertesSansLigne, lieu + ' : aucune carte d’un établissement ouvert ne dit « Fermé »');
+      if (u !== t) {
+        t.erreurs.push(...u.erreurs.map(e => lieu + ' : ' + e));
+        await u.fermer();
+      }
+    }
+    /* Un établissement fermé dont LP-01 ne donne pas le jour (fermé sans période d'activité) : la carte dit « Fermé » seul. */
+    const sansJour = await page.evaluate(() => {
+      const e = etablissementsDeLaPorteeM1().find(x => x.code === 'GUS');
+      const lu = document.createElement('template');
+      lu.innerHTML = carteEtablissement(Object.assign({}, e, { ferme_le: null }));
+      const ligne = lu.content.querySelector('[data-ferme-le]');
+      return { lp: e.ferme_le, texte: ligne ? ligne.textContent.trim() : null };
+    });
+    t.expect(sansJour.lp === '2027-10-24' && sansJour.texte === 'Fermé', 'sans jour de fermeture : « Fermé » seul (' + sansJour.texte + ' ; LP-01 donne ' + sansJour.lp + ')');
+  });
+
   await t.step('liste : filtres, recherche, menu « ⋯ » et bulle « i » sans appel au serveur', async () => {
     await t.aller('cferrand', LISTE);
     t.expect(await t.sansAppel(async () => { await t.clic('.filtre[data-f="statut"][data-v="ferme"]'); }), 'filtre « Fermés » : zéro appel au serveur');
@@ -126,6 +172,19 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
     t.expect(await t.lire('etablissements', { code: 'CAP' }) === 0, 'code postal hors du territoire de la commune : rien n’est écrit');
     t.expect(await creerParLeNic(NIC_PARTIEL, 'Bâtiment B', '20000') === 'etablissement.creer' && /pas dans le même territoire que la commune/.test(await t.texte('#alerte-assistant')), 'NIC en diffusion partielle, code postal de la Corse pour une commune de la métropole : l’alerte du catalogue');
     t.expect(await t.lire('etablissements', { code: 'CAP' }) === 0, 'code postal de la Corse : rien n’est écrit');
+    const OBLIGATOIRES = /La voie et le code postal de cet établissement sont obligatoires : en diffusion partielle, le répertoire Sirene ne les donne pas\./;
+    const sansLaVoie = async () => {
+      await t.aller('cferrand', LISTE);
+      await t.clic('[data-a="m1nouveau"]'); await t.clic('label.tuile-sirene--saisie');
+      await remplir(NIC_PARTIEL, 'CAP', 'Bâtiment B', '69100'); await page.fill('#champ-adr', ''); await jusqueAuRecapitulatif();
+      await t.remettre();
+      await t.clic('[data-a="m1creer"]');
+      return (await page.evaluate(() => __piliqi.compteur.lire().map(a => a.geste))).join();
+    };
+    t.expect(await sansLaVoie() === 'etablissement.creer' && OBLIGATOIRES.test(await t.texte('#alerte-assistant')), 'NIC en diffusion partielle sans voie : un appel, l’alerte du catalogue dit la voie et le code postal obligatoires');
+    t.expect(await t.lire('etablissements', { code: 'CAP' }) === 0, 'NIC en diffusion partielle sans voie : rien n’est écrit');
+    t.expect(await creerParLeNic(NIC_PARTIEL, 'Bâtiment B', '') === 'etablissement.creer' && OBLIGATOIRES.test(await t.texte('#alerte-assistant')), 'NIC en diffusion partielle sans code postal : un appel, l’alerte du catalogue dit la voie et le code postal obligatoires');
+    t.expect(await t.lire('etablissements', { code: 'CAP' }) === 0, 'NIC en diffusion partielle sans code postal : rien n’est écrit');
     t.expect(await creerParLeNic(NIC_PARTIEL, 'Bâtiment B', '69100') === 'etablissement.creer', 'NIC en diffusion partielle : un seul appel, etablissement.creer');
     t.expect(await t.lire('etablissements', {
       code: 'CAP', adresse: '8 rue des Capucins', complement_adresse: 'Bâtiment B', code_postal: '69100', code_commune: '69266', ville: 'Villeurbanne',
@@ -190,9 +249,17 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
     t.expect(await t.lire('etablissements', { code: 'CAP', code_postal: '69120' }) === 1, 'code postal refusé : rien n’est écrit');
     const cle = await page.evaluate(async u => { const r = await serveur('etablissement.modifier', { etablissement: u, code_postal: '97200' }); return r.ok ? 'ok' : r.refus.cle_message; }, cap);
     t.expect(cle === 'refus.etablissements.commune_et_code_postal' && await page.evaluate(k => document.getElementById('alerte-adresse').innerText.replace(/\s+/g, ' ').trim().includes(Messages.texte(k, {})), cle), 'code postal de la Martinique : la clé exacte du refus du serveur est refus.etablissements.commune_et_code_postal, et l’alerte de la carte dit son texte (' + cle + ')');
+    const OBLIGATOIRES = /La voie et le code postal de cet établissement sont obligatoires : en diffusion partielle, le répertoire Sirene ne les donne pas\./;
     await page.fill('#champ-code-postal', '');
+    await t.remettre();
     await t.clic('#f-m1adresse button[type=submit]');
-    t.expect(/Le code postal compte 5 chiffres/.test(await t.texte('#alerte-adresse')) && await t.lire('etablissements', { code: 'CAP', code_postal: '69120' }) === 1, 'code postal effacé : l’alerte du catalogue, rien n’est écrit');
+    t.expect((await page.evaluate(() => __piliqi.compteur.lire().map(a => a.geste))).join() === 'etablissement.modifier' && OBLIGATOIRES.test(await t.texte('#alerte-adresse')) && await t.lire('etablissements', { code: 'CAP', code_postal: '69120' }) === 1, 'code postal effacé : un appel, l’alerte du catalogue dit la voie et le code postal obligatoires, rien n’est écrit');
+    await t.aller('cferrand', FICHE);
+    await page.fill('#champ-voie', '');
+    await t.remettre();
+    await t.clic('#f-m1adresse button[type=submit]');
+    t.expect((await page.evaluate(() => __piliqi.compteur.lire().map(a => a.geste))).join() === 'etablissement.modifier' && OBLIGATOIRES.test(await t.texte('#alerte-adresse')) && await t.lire('etablissements', { code: 'CAP', adresse: '10 rue des Capucins' }) === 1, 'voie effacée : un appel, l’alerte du catalogue dit la voie et le code postal obligatoires, rien n’est écrit');
+    t.expect(!/facultatif/.test(await t.texte('label[for="champ-voie"]')) && /facultatif/.test(await t.texte('label[for="champ-complement"]')), 'la voie n’est plus dite facultative ; le complément l’est');
     const commune = await page.evaluate(async u => { const r = await serveur('etablissement.modifier', { etablissement: u, ville: 'Lyon', code_commune: '69381' }); return r.ok ? 'ok' : r.refus.cle_message; }, cap);
     t.expect(commune === 'refus.etablissements.commune_du_repertoire' && await t.lire('etablissements', { code: 'CAP', ville: 'Villeurbanne', code_commune: '69266' }) === 1, 'la commune et la ville envoyées sans l’écran : refusées, la commune ne change qu’avec le SIRET (' + commune + ')');
     await t.aller('cferrand', { v: 'soc', t: 'etabs', x: lyo });
@@ -307,6 +374,39 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
     t.expect(await page.evaluate(() => __piliqi.lire('etablissements', { code: 'FDF' })[0].etablissement_verifie_le === Horloge.maintenant()), 'rouvrir : l’établissement relu au répertoire Sirene, vérifié à l’instant de la réouverture');
     await t.aller('cferrand', { v: 'soc', t: 'etabs', x: gus });
     t.expect(/Fermé temporairement/.test(await t.texte()), 'un établissement fermé au départ le dit');
+  });
+
+  await t.step('répertoire Sirene muet : la création et la réouverture refusées, le message du catalogue dans l’alerte, rien d’écrit ; la panne finie, la réouverture passe', async () => {
+    const MUET = /Le répertoire Sirene ne répond pas pour le moment\. Rien n’a été modifié ; réessayez dans quelques minutes\./;
+    const gus = await t.uuidDe('GUS');
+    const etablissements = await page.evaluate(() => __piliqi.lire('etablissements').length);
+    await page.evaluate(() => __piliqi.repertoire.panne(true));
+    try {
+      await t.aller('cferrand', LISTE);
+      await t.clic('[data-a="m1nouveau"]');
+      t.expect(await t.compter('.tuile-sirene:not(.tuile-sirene--saisie)') === 0 && await t.compter('.tuile-sirene--saisie') === 1, 'répertoire muet : aucune tuile du répertoire, seulement « Saisir un NIC »');
+      await t.clic('label.tuile-sirene--saisie');
+      await page.fill('#champ-nic', '00038'); await page.fill('#champ-nom', 'Cave de la Saône'); await page.fill('#champ-code', 'SAO');
+      for (const v of [2, 3, 4]) await t.clic(`[data-a="m1etape"][data-vers="${v}"]`);
+      await t.remettre();
+      await t.clic('[data-a="m1creer"]');
+      t.expect((await page.evaluate(() => __piliqi.compteur.lire().map(a => a.geste))).join() === 'etablissement.creer', 'répertoire muet : la création fait un seul appel, etablissement.creer');
+      t.expect(MUET.test(await t.texte('#alerte-assistant')), 'répertoire muet : la création dit la panne, par le message du catalogue, dans l’alerte de l’assistant');
+      t.expect(await t.lire('etablissements', { code: 'SAO' }) === 0 && await page.evaluate(() => __piliqi.lire('etablissements').length) === etablissements, 'répertoire muet : rien n’est créé');
+      await t.aller('cferrand', { v: 'soc', t: 'etabs', x: gus });
+      await t.clic('.menu-gestes__bouton'); await t.clic('[data-a="m1rouvrir"]');
+      await t.remplir('#modal [name=mdp]', MOT_DE_PASSE);
+      await t.remettre();
+      await t.clic('#modal button[type=submit]');
+      t.expect((await page.evaluate(() => __piliqi.compteur.lire().map(a => a.geste))).join() === 'etablissement.rouvrir', 'répertoire muet : la réouverture fait un seul appel, etablissement.rouvrir');
+      t.expect(MUET.test(await t.texte('#alerte-fenetre')), 'répertoire muet : la réouverture dit la panne, par le message du catalogue, dans l’alerte de la fenêtre');
+      t.expect(await t.lire('etablissements', { code: 'GUS', statut: 'ferme' }) === 1, 'répertoire muet : Gustavia reste fermé');
+    } finally {
+      await page.evaluate(() => __piliqi.repertoire.panne(false));
+    }
+    await t.remplir('#modal [name=mdp]', MOT_DE_PASSE);
+    await t.clic('#modal button[type=submit]');
+    t.expect(await t.lire('etablissements', { code: 'GUS', statut: 'actif' }) === 1, 'la panne finie, la même fenêtre rouvre Gustavia');
   });
 
   await t.step('C5 : un administrateur n’a ni création ni cases d’activités', async () => {

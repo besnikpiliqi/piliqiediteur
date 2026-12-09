@@ -176,8 +176,8 @@ const Demonstration = (() => {
 
   /**
    * Branche « Qui regarde » : le bouton de la barre du haut et le choix d'un compte (capture, avant les écouteurs de la
-   * page). Les messages du compte d'avant s'effacent au rendu qui suit le changement de compte
-   * (messagesDuCompteQuiRegarde, app-ui.js) : seule la confirmation du changement reste.
+   * page). La connexion réussie ouvre une nouvelle session de l'écran (nouvelleSessionDeLEcran, app-ui.js) : les
+   * messages d'avant s'effacent, seule la confirmation du changement reste.
    */
   function brancherLeSelecteur(fenetre) {
     fenetre.document.addEventListener('click', (evenement) => {
@@ -195,6 +195,7 @@ const Demonstration = (() => {
         fenetre.occuper(1);
         serveur('connexion.demonstration', { compte: choix.dataset.quiCompte }).then((reponse) => {
           if (reponse.ok) {
+            fenetre.nouvelleSessionDeLEcran();
             fenetre.closeModal();
             fenetre.render();
             fenetre.toast(echapper(Messages.texte('demonstration.qui_regarde.maintenant', { nom: choix.dataset.quiNom }) + ' · ' + choix.dataset.quiRole), 'ok');
@@ -234,7 +235,7 @@ const Demonstration = (() => {
     return bandeau;
   }
 
-  /** L'accès des tests (mode test seulement) : connecter, aller, compteur, horloge, lire sans portée. */
+  /** L'accès des tests (mode test seulement) : connecter, aller, compteur, horloge, panne du répertoire, lire sans portée. */
   function brancherLAccesDesTests(fenetre) {
     fenetre.__piliqi = Object.freeze({
       /** Connecte un compte, désigné par son uuid, par le geste de « Qui regarde ». */
@@ -248,6 +249,10 @@ const Demonstration = (() => {
       horloge: Object.freeze({
         maintenant: () => Horloge.maintenant(),
         avancer: (minutes) => Horloge.avancer(minutes),
+      }),
+      /** Le répertoire Sirene simulé : muet (true, une panne) ou qui répond de nouveau (false). */
+      repertoire: Object.freeze({
+        panne: (muet) => Services.insee.panne(muet),
       }),
       /** Une lecture sans portée, pour les assertions des tests : les lignes de la table dont chaque colonne du filtre vaut la valeur donnée. */
       lire: (table, filtre = {}) => __base.moteur().lignes(table).filter((ligne) => Object.entries(filtre).every(([colonne, valeur]) => ligne[colonne] === valeur)),
@@ -266,6 +271,7 @@ const Demonstration = (() => {
       Horloge.ancrer(ancre);
       if (modeTest) {
         Horloge.autoriserLeModeTest();
+        Services.autoriserLeModeTest();
       }
       const stockage = stockageDeLOnglet(fenetre);
       if (stockage !== null) {

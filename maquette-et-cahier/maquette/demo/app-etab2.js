@@ -98,7 +98,7 @@ F.zclot = ecrit('transition.md', () => {
   closeModal(); render(); fiNotify('La journée du ' + fd(TODAY) + ' est clôturée.');
 });
 function pgCloture(d, g, D, M, r) {
-  const z = cloturesDe(d, g, M).find(x => x.id === r.x); if (!z) return fiPage('Clôture', fiSec('', '<p>Cette clôture n’existe pas.</p>'));
+  const z = cloturesDe(d, g, M).find(x => x.id === r.x); if (!z) return pageIntrouvable();
   const ligne = (lab, s, neg) => `<tr><td>${lab}</td><td class="r">${s.n}</td><td class="r">${enEuros(neg ? -s.ht : s.ht)}</td><td class="r">${enEuros(neg ? -s.tva : s.tva)}</td><td class="r">${enEuros(neg ? -s.ttc : s.ttc)}</td></tr>`;
   const net = { n: z.tk.n + z.fa.n + z.av.n, ht: z.tk.ht + z.fa.ht - z.av.ht, tva: z.tk.tva + z.fa.tva - z.av.tva, ttc: z.ttc };
   let h = fiSec('Clôture', fiIl([['Numéro', esc(z.num)], ['Journée clôturée', fd(z.jour)], ['Clôturée le', dhm(z.le)], ['Déclenchée par', z.par ? esc(z.par) : null, 'Automatique (planifiée à minuit)']], 2));
@@ -128,7 +128,7 @@ function ereportsDe(d, g, M) {
   return out;
 }
 function pgEreport(d, g, D, M, r) {
-  const x = ereportsDe(d, g, M).find(y => y.id === r.x); if (!x) return fiPage('E-reporting', fiSec('', '<p>Cette journée n’existe pas.</p>'));
+  const x = ereportsDe(d, g, M).find(y => y.id === r.x); if (!x) return pageIntrouvable();
   const z = cloturesDe(d, g, M).find(y => y.jour === x.jour);
   let h = fiSec('Journée', fiIl([['Journée', fd(x.jour)], ['Numéro', esc(x.num)], ['Statut', fiBadge('Aperçu, non transmis', 'gray')]], 3));
   h += fiSec('Aperçu de l’e-reporting (non transmis)', `<h4 class="pg-h4">Totaux journaliers</h4><div class="pg-tw"><table class="pg-t"><thead><tr><th>Date</th><th>Catégorie</th><th class="r">Taux</th><th class="r">Base HT</th><th class="r">TVA</th><th>Motif</th></tr></thead><tbody>${x.lignes.map(l => `<tr><td>${fd(x.jour)}</td><td><abbr title="${l.cat === 'TLB1' ? 'Livraisons de biens soumises à la TVA' : 'Prestations de services soumises à la TVA'}">${l.cat}</abbr></td><td class="r">${tauxTxt(l.t)}</td><td class="r">${enEuros(l.ht)}</td><td class="r">${enEuros(l.tva)}</td><td><span class="ph">—</span></td></tr>`).join('')}</tbody></table></div>`
@@ -173,7 +173,7 @@ F.regexp = ecrit('transition.md', f => {
   closeModal(); fiNotify('Journal exporté : ' + plur(E.length, 'ligne', 'lignes') + '.', 'success', 'Dans la maquette, aucun fichier n’est produit : dans PILIQI, le CSV porte chaque ligne avec sa signature et la précédente.');
 });
 function pgEnreg(d, g, D, M, r) {
-  const e = registreDe(d, g, M).find(y => y.id === r.x); if (!e) return fiPage('Enregistrement', fiSec('', '<p>Cet enregistrement n’existe pas.</p>'));
+  const e = registreDe(d, g, M).find(y => y.id === r.x); if (!e) return pageIntrouvable();
   const contenu = JSON.stringify({ établissement: g, chaine: e.ch, sequence: e.seq, code: e.code, horodatage: e.at, operateur: e.op, document: e.doc || null, detail: e.info, signature_precedente: e.prec }, null, 2);
   const h = fiSec('Enregistrement', fiIl([['Chaîne', esc(e.ch)], ['Séquence', e.seq], ['Type ou code', `<code class="pg-code">${esc(e.code)}</code>`], ['Horodatage', dhm(e.at) + e.at.slice(16, 19)], ['Opérateur', esc(e.op)], ['Document', e.doc ? esc(e.doc) : null], ['Détail', esc(e.info)]], 2))
     + fiSec('Trace technique', fiIl([['Poste', 'Caisse 1'], ['Adresse IP', '192.0.2.' + tirage(e.id, 10, 200)], ['Navigateur', 'Chrome sur Windows']], 3))
@@ -244,7 +244,7 @@ F.prsave = ecrit('transition.md', f => {
 });
 function pgProduit(d, g, D, M, r) {
   if (r.x === 'new') return pgProduitForm(d, g, D, M, {});
-  const p = M.produits.find(x => x.id === r.x); if (!p) return fiPage('Produit', fiSec('', '<p>Ce produit n’existe pas.</p>'));
+  const p = M.produits.find(x => x.id === r.x); if (!p) return pageIntrouvable();
   if (r.e && !p.occ) return pgProduitForm(d, g, D, M, p);
   const mv = [];
   M.achats.filter(a => a.st === 'validee').forEach(a => a.L.filter(l => l.k === p.id).forEach(l => mv.push({ at: a.val, lab: 'Facture d’achat ' + a.num, q: l.q })));
@@ -259,7 +259,7 @@ function pgProduit(d, g, D, M, r) {
 }
 
 /* ------------------------------------------------------------------ services (ServiceResource) */
-function pgService(d, g, D, M, r) { if (!D.achats) return fi403(); const s = r.x === 'new' ? {} : M.services.find(x => x.id === r.x); return s ? pgServiceForm(d, g, D, M, s) : fi403(); }
+function pgService(d, g, D, M, r) { if (!D.achats) return fi403(); const s = r.x === 'new' ? {} : M.services.find(x => x.id === r.x); return s ? pgServiceForm(d, g, D, M, s) : pageIntrouvable(); }
 function pgServiceForm(d, g, D, M, s) {
   if (!D.achats) return fi403();
   const body = fiSec('', fx.text('nom', 'Nom', { req: 1, max: 255, val: s.nom, full: 1 }) + fx.tg('actif', 'Proposé à la caisse', { on: s.actif !== false, help: 'Éteint, le service n’est plus proposé aux ventes ; il reste sur ses anciens documents.' }) + fx.tg('fa', 'Frais de livraison ou accessoires : port, emballage, assurance', { on: !!s.fa, help: 'Facturés avec des biens, ils suivent leur taux de TVA ; seuls, le taux choisi ici.' }) + fx.tg('lieu', 'Lieu fixé par la loi : le lieu d’exécution, et non le siège du client', { on: !!s.lieu, help: 'Pour les prestations liées à un immeuble, la restauration, les manifestations ou le transport de personnes.' })
@@ -289,7 +289,7 @@ F.fosave = ecrit('transition.md', f => {
 });
 function pgFournisseur(d, g, D, M, r) {
   if (r.x === 'new') return pgFournisseurForm(d, g, D, M, {});
-  const x = M.fours.find(y => y.id === r.x); if (!x) return fiPage('Fournisseur', fiSec('', '<p>Ce fournisseur n’existe pas.</p>'));
+  const x = M.fours.find(y => y.id === r.x); if (!x) return pageIntrouvable();
   if (r.e) return pgFournisseurForm(d, g, D, M, x);
   const A2 = M.achats.filter(a => a.four === x.id);
   const h = (x.arch ? `<div class="fi-banner gray">${hi('archive', 20)}<div>Ce fournisseur est archivé : il n’est plus proposé, reste lisible sur ses anciens documents et se restaure.</div></div>` : '') + fiSec('', fiIl([['Nom', esc(x.nom)], ['SIRET', x.siret ? esc(x.siret) : null], ['N° TVA', x.tva ? esc(x.tva) : null], ['Adresse', esc([x.adr, x.comp, ((x.cp || '') + ' ' + (x.ville || '')).trim()].filter(Boolean).join(', ')) || null], ['Pays', esc(x.pays || 'FR')], ['Téléphone', x.tel ? esc(x.tel) : null], ['E-mail', x.email ? esc(x.email) : null]], 2))
@@ -333,7 +333,7 @@ F.achnew = ecrit('transition.md', f => {
 });
 function pgAchat(d, g, D, M, r) {
   if (r.x === 'new') return pgAchatForm(d, g, D, M, r);
-  const a = M.achats.find(y => y.id === r.x); if (!a) return fiPage('Facture d’achat', fiSec('', '<p>Cette facture d’achat n’existe pas.</p>'));
+  const a = M.achats.find(y => y.id === r.x); if (!a) return pageIntrouvable();
   const AV = M.avf.filter(x => x.achat === a.id), apres = a.ttc - a.esc - AV.reduce((s, x) => s + x.ttc, 0);
   const retourPossible = a.st === 'validee' && a.src !== 'livre' && D.achats && a.L.some(l => resteARetourner(M, a, l) > 0);
   const acts = [];
@@ -392,7 +392,7 @@ F.avfnew = ecrit('transition.md', f => {
 
 /* ------------------------------------------------------------------ avoirs fournisseur (AvoirFournisseurResource) */
 function pgAvf(d, g, D, M, r) {
-  const x = M.avf.find(y => y.id === r.x); if (!x) return fiPage('Avoir fournisseur', fiSec('', '<p>Cet avoir n’existe pas.</p>'));
+  const x = M.avf.find(y => y.id === r.x); if (!x) return pageIntrouvable();
   const a = M.achats.find(y => y.id === x.achat) || {};
   const h = fiSec('Avoir fournisseur', fiIl([['Numéro', esc(x.num)], ['Facture d’achat', a.id ? lienM(esc(a.num), 'achats', { x: a.id }) : null], ['Fournisseur', esc(nomFour(M, a.four))], ['N° avoir fournisseur', esc(x.numF)], ['Motif', esc(x.motif)], ['Source', SRC_ACHAT[x.src]], ['Émis le', fd(x.at)], ['Émis par', esc(x.par)]], 2))
     + fiSec('Produits rendus', `<div class="pg-tw"><table class="pg-t"><thead><tr><th>Produit</th><th class="r">Quantité</th><th class="r">PU HT</th><th class="r">TVA</th><th class="r">Total HT</th></tr></thead><tbody>${x.L.map(l => `<tr><td>${esc(l.nom)}</td><td class="r">${l.q}</td><td class="r">${enEuros(l.puHt)}</td><td class="r">${tauxTxt(l.t)}</td><td class="r">${enEuros(l.q * l.puHt)}</td></tr>`).join('')}</tbody></table></div>`)
@@ -408,7 +408,7 @@ function pgInventaires(d, g, D, M, r) {
 }
 A.invnew = affichage(() => fiRefuse('Un établissement n’a qu’un inventaire d’ouverture.', 'warning'));
 function pgInventaire(d, g, D, M, r) {
-  const i = M.inv.find(y => y.id === r.x); if (!i) return fiPage('Inventaire', fiSec('', '<p>Cet inventaire n’existe pas.</p>'));
+  const i = M.inv.find(y => y.id === r.x); if (!i) return pageIntrouvable();
   const h = fiSec('Inventaire d’ouverture', fiIl([['Numéro', esc(i.num)], ['Statut', i.st === 'valide' ? fiBadge('Validé', 'success') : fiBadge('Brouillon', 'gray')], ['Valeur du stock HT', enEuros(i.val)], ['Saisi par', esc(i.par)], ['Validé le', i.le ? fd(i.le) : null], ['Validé par', i.vpar ? esc(i.vpar) : null], ['Notes', i.notes ? esc(i.notes) : null]], 2))
     + fiSec('Lignes', `<div class="pg-tw"><table class="pg-t"><thead><tr><th>Référence</th><th>Produit</th><th class="r">Quantité</th><th class="r">Coût unitaire HT</th><th class="r">Valeur HT</th></tr></thead><tbody>${i.L.map(l => `<tr><td>${l.ref ? esc(l.ref) : '<span class="ph">Générée à la validation</span>'}</td><td>${esc(l.nom)}</td><td class="r">${l.q}</td><td class="r">${enEuros(l.cu)}</td><td class="r">${enEuros(l.q * l.cu)}</td></tr>`).join('')}</tbody></table></div>`);
   return fiPage('Inventaire ' + esc(i.num), h, { bc: [['Inventaire d’ouverture', JSON.parse(RM('inventaire'))], [i.num, null]] });
@@ -493,9 +493,12 @@ function pgLaSociete(d) {
 
 /* ------------------------------------------------------------------ sauvegarde : si le navigateur manque de place, l'état se garde sans les établissements touchés */
 function save() {
-  clearTimeout(saveTimer);
-  saveTimer = setTimeout(() => {
+  /* À la fin de la tâche qui a changé S, jamais pendant la fermeture de la page (voir app-core.js). */
+  if (ecritureDeSPrevue) return;
+  ecritureDeSPrevue = true;
+  queueMicrotask(() => {
+    ecritureDeSPrevue = false;
     try { localStorage.setItem(KEY, JSON.stringify(S)); }
     catch (e) { try { localStorage.setItem(KEY, JSON.stringify(Object.assign({}, S, { md: {} }))); } catch (e2) { /* stockage indisponible */ } }
-  }, 120);
+  });
 }

@@ -5,6 +5,17 @@ const ecrire = (ctx, fn) => ctx.moteur.transaction((tx) => fn(tx, ctx));
 const nouveau = (surcharges = {}) => (tx, ctx) => tx.inserer('etablissements', ctx.etablissement(ctx.ids.A, 'A3', ctx.SIRETS.libreA1, typeof surcharges === 'function' ? surcharges(ctx) : surcharges));
 const modifier = (cle, valeurs) => (tx, ctx) => tx.modifier('etablissements', ctx.ids[cle], typeof valeurs === 'function' ? valeurs(ctx) : valeurs);
 
+/**
+ * Passe A2 en diffusion partielle (avant le cas), avec la voie et le code postal qu'un établissement en diffusion
+ * partielle a toujours (etablissements_adresse_en_diffusion_partielle) : écrits avec un autre SIRET, comme un
+ * déménagement (etablissements_adresse_du_repertoire), sa commune à Lyon 1er et sa ville « Lyon 1er ».
+ */
+const A2EnDiffusionPartielle = (ctx) => ecrire(ctx, modifier('A2', (c) => ({
+  siret: c.SIRETS.libreA3, adresse: '5 place des Terreaux', code_postal: '69001', code_commune: '69381', ville: 'Lyon 1er', diffusion_partielle: true,
+})));
+/** La voie et le code postal d'un nouvel établissement en diffusion partielle. */
+const ADRESSE_TAPEE = Object.freeze({ adresse: '5 place des Terreaux', code_postal: '69001' });
+
 /** Ferme A2 avec le motif donné (avant le cas). */
 const fermerA2 = (motif) => (ctx) => ecrire(ctx, modifier('A2', { statut: 'ferme', motif_fermeture: motif }));
 
@@ -43,6 +54,24 @@ module.exports = {
         ...['temporaire', 'cessation', 'cession'].map((motif) => ({
           titre: `le motif ${motif}`, ecrire: modifier('A2', { statut: 'ferme', motif_fermeture: motif }),
         })),
+      ],
+    },
+    etablissements_adresse_en_diffusion_partielle: {
+      refusees: [
+        { titre: 'un établissement en diffusion partielle sans voie', ecrire: nouveau({ diffusion_partielle: true, code_commune: '69381', ville: 'Lyon', code_postal: '69001' }) },
+        { titre: 'un établissement en diffusion partielle à la voie faite d\'espaces', ecrire: nouveau({ diffusion_partielle: true, code_commune: '69381', ville: 'Lyon', adresse: '   ', code_postal: '69001' }) },
+        { titre: 'un établissement en diffusion partielle à la voie vide', ecrire: nouveau({ diffusion_partielle: true, code_commune: '69381', ville: 'Lyon', adresse: '', code_postal: '69001' }) },
+        { titre: 'un établissement en diffusion partielle sans code postal', ecrire: nouveau({ diffusion_partielle: true, code_commune: '69381', ville: 'Lyon', adresse: '5 place des Terreaux' }) },
+        { titre: 'un établissement en diffusion partielle sans voie ni code postal', ecrire: nouveau({ diffusion_partielle: true, code_commune: '69381', ville: 'Lyon' }) },
+        { titre: 'effacer la voie d\'un établissement en diffusion partielle', avant: A2EnDiffusionPartielle, ecrire: modifier('A2', { adresse: null }) },
+        { titre: 'effacer le code postal d\'un établissement en diffusion partielle', avant: A2EnDiffusionPartielle, ecrire: modifier('A2', { code_postal: null }) },
+        { titre: 'passer en diffusion partielle sans voie ni code postal', ecrire: modifier('A2', { diffusion_partielle: true }) },
+      ],
+      permises: [
+        { titre: 'un établissement en diffusion partielle avec sa voie et son code postal, sans complément', ecrire: nouveau({ diffusion_partielle: true, code_commune: '69381', ville: 'Lyon', ...ADRESSE_TAPEE }) },
+        { titre: 'un établissement en diffusion partielle avec sa voie, son complément et son code postal', ecrire: nouveau({ diffusion_partielle: true, code_commune: '69381', ville: 'Lyon', complement_adresse: 'Bâtiment B', ...ADRESSE_TAPEE }) },
+        { titre: 'effacer le complément d\'un établissement en diffusion partielle', avant: A2EnDiffusionPartielle, ecrire: modifier('A2', { complement_adresse: null }) },
+        { titre: 'un établissement hors de la diffusion partielle sans voie ni code postal', ecrire: nouveau() },
       ],
     },
     etablissements_pkey: {
@@ -169,7 +198,7 @@ module.exports = {
       permises: [
         { titre: 'cinq chiffres', ecrire: nouveau({ code_postal: '75001' }) },
         { titre: 'un code postal d\'outre-mer', ecrire: nouveau({ code_postal: '97200', territoire: 'martinique' }) },
-        { titre: 'sans code postal (diffusion partielle)', ecrire: nouveau({ code_postal: null, diffusion_partielle: true }) },
+        { titre: 'sans code postal (hors de la diffusion partielle, une entrée du répertoire sans code postal)', ecrire: nouveau({ code_postal: null }) },
       ],
     },
     etablissements_code_commune_forme: {
@@ -193,7 +222,7 @@ module.exports = {
       ],
       permises: [
         { titre: 'une ville', ecrire: nouveau({ ville: 'Paris' }) },
-        { titre: 'sans ville (diffusion partielle)', ecrire: nouveau({ ville: null, diffusion_partielle: true }) },
+        { titre: 'sans ville (diffusion partielle)', ecrire: nouveau({ ville: null, diffusion_partielle: true, ...ADRESSE_TAPEE }) },
       ],
     },
     etablissements_mentions_non_vides: {
@@ -400,14 +429,14 @@ module.exports = {
           titre: `changer la colonne ${colonne} d'un établissement en diffusion partielle sans changer de SIRET`,
           motif: 'commune_du_repertoire',
           parametres: { colonne },
-          avant: (ctx) => ecrire(ctx, modifier('A2', { diffusion_partielle: true })),
+          avant: A2EnDiffusionPartielle,
           ecrire: modifier('A2', { [colonne]: valeur }),
         })),
         {
           titre: 'changer la ville en sortant de la diffusion partielle (l\'ancienne ligne y était)',
           motif: 'commune_du_repertoire',
           parametres: { colonne: 'ville' },
-          avant: (ctx) => ecrire(ctx, modifier('A2', { diffusion_partielle: true })),
+          avant: A2EnDiffusionPartielle,
           ecrire: modifier('A2', { diffusion_partielle: false, adresse: '3 rue de la Paix', ville: 'Lyon' }),
         },
         {
@@ -415,7 +444,7 @@ module.exports = {
           motif: 'commune_du_repertoire',
           parametres: { colonne: 'code_commune' },
           ecrire: (tx, ctx) => {
-            const ligne = tx.inserer('etablissements', ctx.etablissement(ctx.ids.A, 'A3', ctx.SIRETS.libreA1, { diffusion_partielle: true, code_commune: '69381', ville: 'Lyon' }));
+            const ligne = tx.inserer('etablissements', ctx.etablissement(ctx.ids.A, 'A3', ctx.SIRETS.libreA1, { diffusion_partielle: true, code_commune: '69381', ville: 'Lyon', ...ADRESSE_TAPEE }));
             return tx.modifier('etablissements', ligne.id, { code_commune: null });
           },
         },
@@ -424,23 +453,23 @@ module.exports = {
         { titre: 'changer l\'adresse avec le SIRET (déménagement)', ecrire: modifier('A2', (ctx) => ({ siret: ctx.SIRETS.libreA2, adresse: '3 rue de la Paix', code_postal: '69001', code_commune: '69381', ville: 'Lyon' })) },
         {
           titre: 'changer l\'adresse d\'un établissement en diffusion partielle',
-          avant: (ctx) => ecrire(ctx, modifier('A2', { diffusion_partielle: true })),
+          avant: A2EnDiffusionPartielle,
           ecrire: modifier('A2', { adresse: '3 rue de la Paix', complement_adresse: 'Bâtiment B', code_postal: '69001' }),
         },
         {
           titre: 'changer l\'adresse en sortant de la diffusion partielle (l\'ancienne ligne y était)',
-          avant: (ctx) => ecrire(ctx, modifier('A2', { diffusion_partielle: true })),
+          avant: A2EnDiffusionPartielle,
           ecrire: modifier('A2', { diffusion_partielle: false, adresse: '3 rue de la Paix', code_postal: '69001' }),
         },
         {
           titre: 'changer la commune et la ville d\'un établissement en diffusion partielle avec le SIRET (déménagement)',
-          avant: (ctx) => ecrire(ctx, modifier('A2', { diffusion_partielle: true })),
+          avant: A2EnDiffusionPartielle,
           ecrire: modifier('A2', (ctx) => ({ siret: ctx.SIRETS.libreA2, adresse: '2 quai du Port', code_postal: '13001', code_commune: '13201', ville: 'Marseille' })),
         },
         {
           titre: 'écrire la même commune et la même ville d\'un établissement en diffusion partielle',
           ecrire: (tx, ctx) => {
-            const ligne = tx.inserer('etablissements', ctx.etablissement(ctx.ids.A, 'A3', ctx.SIRETS.libreA1, { diffusion_partielle: true, code_commune: '69381', ville: 'Lyon' }));
+            const ligne = tx.inserer('etablissements', ctx.etablissement(ctx.ids.A, 'A3', ctx.SIRETS.libreA1, { diffusion_partielle: true, code_commune: '69381', ville: 'Lyon', ...ADRESSE_TAPEE }));
             return tx.modifier('etablissements', ligne.id, { code_commune: '69381', ville: 'Lyon', adresse: '3 rue de la Paix' });
           },
         },

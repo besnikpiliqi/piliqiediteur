@@ -115,5 +115,6 @@ const { chromium } = require('playwright');
   console.log('formulaire de vente : ' + ok + ' OK, ' + ko.length + ' échecs' + (ko.length ? '\n - ' + ko.join('\n - ') : ''));
   console.log(errs.length ? errs.join('\n') : 'aucune erreur');
   await b.close();
-  process.exit(errs.length ? 1 : 0);
+  /* Un contrôle en échec ou une erreur de la page : le test échoue, et run-all.sh le compte. */
+  process.exit(ko.length || errs.length ? 1 : 0);
 })();

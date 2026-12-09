@@ -17,7 +17,7 @@
    - C7 refuse chaque nom interdit d'un faux app-essai.js, un échec par appel, et le moteur hors de la liste blanche
      de demonstration.js ;
    - C9 refuse un écouteur branché par addEventListener, en propriété on…, en attribut on…= d'une balise d'un gabarit
-     HTML, ou par ecouter avec un gestionnaire non marqué, et un aiguillage qui écrit dans S ; il accepte les gestionnaires marqués, nommés marqués et de registre ;
+     HTML (entre guillemets ou sans, en minuscules ou en majuscules, après une expression ${…} qui contient un « > »), ou par ecouter avec un gestionnaire non marqué, et un aiguillage qui écrit dans S ; il accepte les gestionnaires marqués, nommés marqués et de registre ;
    - troisième contrôle : C7 refuse chaque contournement de la sonde t08 (this, (0, eval), import(…)) et le compteur du
      serveur, et exige 'use strict' en tête de chaque app-*.js, dont la concaténation se lit en mode strict (sonde
      t08b) ; C9 refuse dans l'action d'un geste à jeton tout contrôle de son auteur (E1) ;
@@ -424,7 +424,7 @@ test('C7 : demonstration.js ne nomme le moteur que dans Demonstration.comptes et
   }
 });
 
-test('C7 : un fichier des gestes ne nomme jamais le moteur, même par __base : il lit par la transaction et par ses outils', () => {
+test('C7 : un fichier des gestes ne nomme jamais le moteur, même par __base, ni __base par un nom calculé ou comme une valeur : il lit par la transaction et par ses outils', () => {
   const MESSAGE = 'un geste lit par la transaction dans sa cible et son action, et par ses outils dans son rejeu ; il ne lit jamais le moteur hors de la transaction ni de la portée';
   const essai = maquetteAPart({
     'app-vide.js': '\n',
@@ -437,6 +437,12 @@ test('C7 : un fichier des gestes ne nomme jamais le moteur, même par __base : i
       '}',
       'const permis = (tx) => tx.lire(\'users\', () => true); const texte = \'moteur\'; const D = __base.droits;',
       'const { moteur } = __base;',
+      /* M2' de la correction 3 : une garde qui écrit plus tard, par le moteur pris sous un nom calculé. */
+      'Promise.resolve().then(() => __base[\'mo\' + \'teur\']().transaction(() => null));',
+      'const calcule = __base?.[\'mo\' + \'teur\'];',
+      'const depot = __base;',
+      'const parties = Object.values(__base);',
+      'const O2 = __base.outils; const C2 = __base?.comptes; const S2 = __base .sessions;',
       '',
     ].join('\n'),
   });
@@ -446,6 +452,41 @@ test('C7 : un fichier des gestes ne nomme jamais le moteur, même par __base : i
       `C7 : gestes.js:3 nomme « moteur » : ${MESSAGE}`,
       `C7 : gestes/m99.js:3 nomme « moteur » : ${MESSAGE}`,
       `C7 : gestes/m99.js:6 nomme « moteur » : ${MESSAGE}`,
+      `C7 : gestes/m99.js:6 nomme « __base comme une valeur » : ${MESSAGE}`,
+      `C7 : gestes/m99.js:7 nomme « __base[ » : ${MESSAGE}`,
+      `C7 : gestes/m99.js:8 nomme « __base[ » : ${MESSAGE}`,
+      `C7 : gestes/m99.js:9 nomme « __base comme une valeur » : ${MESSAGE}`,
+      `C7 : gestes/m99.js:10 nomme « __base comme une valeur » : ${MESSAGE}`,
+    ].sort());
+  } finally {
+    essai.retirer();
+  }
+});
+
+test('C7 : aucun autre fichier de demo/ (base/, fictif/, demonstration.js) ne prend une partie de __base par un nom calculé ; un nom en clair passe', () => {
+  const MESSAGE = 'une partie de __base se nomme en clair (__base.nom), jamais par un nom calculé, qu\'aucun contrôle ne verrait';
+  const ajout = '\nfunction comptesEnTrop() {\n  return __base[\'mo\' + \'teur\']();\n}\n';
+  const essai = maquetteAPart({
+    'app-vide.js': '\n',
+    'demonstration.js': DEMONSTRATION + ajout,
+    'base/autre.js': [
+      '/* __base[\'moteur\'] dans un commentaire ne compte pas, ni dans une chaîne. */',
+      'const lu = __base.moteur().lignes(\'users\'); const texte = \'__base[0]\';',
+      'const m = __base[\'mo\' + \'teur\']();',
+      'const m2 = __base ?. [cle];',
+      '',
+    ].join('\n'),
+    'fictif/essai.js': 'const f = __base[nom];\n',
+  });
+  try {
+    const echecs = python(`print(json.dumps(verifier.c7_lectures_directes(verifier.chemins(${JSON.stringify(essai.maquette)})), ensure_ascii=False))`);
+    const ligne = DEMONSTRATION.split('\n').length;
+    assert.deepEqual([...echecs].sort(), [
+      `C7 : base/autre.js:3 nomme « __base[ » : ${MESSAGE}`,
+      `C7 : base/autre.js:4 nomme « __base[ » : ${MESSAGE}`,
+      `C7 : fictif/essai.js:1 nomme « __base[ » : ${MESSAGE}`,
+      `C7 : demonstration.js:${ligne + 2} nomme « __base » hors de Demonstration.comptes et de __piliqi.lire, les deux seules lectures directes permises`,
+      `C7 : demonstration.js:${ligne + 2} nomme « __base[ » : ${MESSAGE}`,
     ].sort());
   } finally {
     essai.retirer();
@@ -503,7 +544,7 @@ test('C9 : un écouteur se branche par ecouter, avec un gestionnaire marqué ; t
   }
 });
 
-test('C9 : un gestionnaire en attribut d\'une balise d\'un gabarit HTML (onsubmit, onclick, onchange…) échoue, à sa ligne ; un commentaire, une valeur d\'attribut et une balise sans gestionnaire passent', () => {
+test('C9 : un gestionnaire en attribut d\'une balise d\'un gabarit HTML (onsubmit, onclick, onchange…) échoue, à sa ligne, aussi sans guillemets, en majuscules, après une expression ${…} qui contient un « > » (m3), collé à la valeur d\'avant ou après « / » (défaut 6) ; un commentaire, une valeur d\'attribut (même « on…= »), une balise sans gestionnaire et une comparaison passent', () => {
   const lignes = [
     '/* le formulaire n\'a plus onsubmit="return false" : <form onsubmit="x"> */',
     '// <button onclick="x">',
@@ -512,11 +553,20 @@ test('C9 : un gestionnaire en attribut d\'une balise d\'un gabarit HTML (onsubmi
     'const autre = \'<button type="button" class="b" onclick="alert(1)">Ok</button>\';',
     'const encore = `<select\n  onchange=\'x()\'><option></option></select>`;',
     'const texte = `Un onsubmit="x" dans une phrase, sans balise`;',
+    'const nu = `<form data-f="m1assistant" novalidate onsubmit=return false>${corps}</form>`;',
+    'const majuscules = `<button data-x="1" ONCLICK="f()">Ok</button>`;',
+    'const expression = `<input ${a>b?1:0} onclick="f()">`;',
+    'const sans = `<input ${a>b?1:0} value=onclick data-onclick="x" name=on>`;',
+    'if (i<n) { const onglet = 3; }',
+    'const colle = `<input aria-label="Filtrer les comptes"onclick="closePop()">`;',
+    'const barre = `<svg/onload="closePop()"></svg>`;',
+    'const apostrophes = `<b title=\'x\'onmouseover=\'f()\'>Ok</b>`;',
+    'const valeurs = `<a class="x" data-y="onglet=1" title=\'onclick=x\' data-z="a"> onchange=y</a>`;',
   ];
   const essai = maquetteAPart({ 'app-ui.js': ECOUTER, 'app-essai.js': `${lignes.join('\n')}\n` });
   try {
     const [, echecs] = python(`print(json.dumps(verifier.c9_ecouteurs(verifier.chemins(${JSON.stringify(essai.maquette)})), ensure_ascii=False))`);
-    const attendus = [[4, 'onsubmit'], [5, 'onclick'], [7, 'onchange']];
+    const attendus = [[4, 'onsubmit'], [5, 'onclick'], [7, 'onchange'], [9, 'onsubmit'], [10, 'ONCLICK'], [11, 'onclick'], [14, 'onclick'], [15, 'onload'], [16, 'onmouseover']];
     assert.equal(echecs.length, attendus.length, echecs.join('\n'));
     attendus.forEach(([ligne, attribut]) => {
       assert.ok(echecs.some((echec) => echec.startsWith(`C9 : app-essai.js:${ligne} pose un gestionnaire en attribut ${attribut}= dans un gabarit HTML`)), `ligne ${ligne} : ${attribut}\n${echecs.join('\n')}`);
@@ -542,7 +592,8 @@ test('C9 : sans définition d\'ecouter, tout addEventListener échoue', () => {
 test('C9 : la maquette elle-même passe, et chacun de ses écouteurs est marqué', () => {
   const [decompte, echecs] = python(`print(json.dumps(verifier.c9_ecouteurs(verifier.chemins(${JSON.stringify(DOSSIER_DE_LA_MAQUETTE)})), ensure_ascii=False))`);
   assert.deepEqual(echecs, []);
-  assert.deepEqual(decompte, { ecouter: 28, affichage: 11, aiguillage: 14, ecrit: 1, nom: 2 });
+  /* Le seul écouteur marqué ecrit (l'écriture de S au pagehide, app-fin4.js) est retiré par la correction 4 (point 12). */
+  assert.deepEqual(decompte, { ecouter: 27, affichage: 11, aiguillage: 14, nom: 2 });
 });
 
 test('C9 : une fonction de registre écrite juste après un commentaire est vue au premier niveau, marquée ou non', () => {

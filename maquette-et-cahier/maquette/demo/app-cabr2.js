@@ -114,7 +114,7 @@ function pgCollaborateurs() {
 }
 function pgCollaborateur(r) {
   const c = etatCab().col.find(x => x.id === r.x);
-  if (!c) return fiPage('Afficher collaborateur', fiSec('', '<p>Ce collaborateur n’existe pas.</p>'));
+  if (!c) return pageIntrouvable();
   const T = etatCab().transm, enAttente = !!(T && T.col === c.id), id = c.id, acts = [];
   if (c.st !== 'retire') acts.push(fiBtn('Redonner l’accès', 'colacces', { id }, { c: 'warning', icon: 'lock' }));
   if (c.st === 'actif') acts.push(fiBtn('Suspendre', 'colsusp', { id }, { c: 'warning' }));
@@ -321,7 +321,7 @@ CH.cabaudc = affichage(el => { S.audf = S.audf || {}; S.audf.cab = Object.assign
 CH.cabaudo = affichage(el => { S.audf = S.audf || {}; S.audf.cab = Object.assign(S.audf.cab || {}, { orig: el.value }); render(); });
 function pgAuditCabView(r) {
   const x = entreesAuditCab().find(y => y.id === r.x);
-  if (!x) return fiPage('Entrée du journal d’audit', fiSec('', '<p>Cette entrée n’existe pas.</p>'));
+  if (!x) return pageIntrouvable();
   const emp = Array.from({ length: 64 }, (_, i) => '0123456789abcdef'[tirage(x.id + x.at + i, 0, 15)]).join('');
   const h = fiSec('Entrée', fiIl([['Date (heure de Paris)', fd(x.at) + ' ' + x.at.slice(11, 16)], ['Catégorie', fiBadge(x.cat, CAT_AUDIT[x.cat])], ['Action', esc(x.action)], ['Auteur', esc(x.by)], ['Origine', esc(ORIGINES_AUDIT[x.orig] || x.orig)], ['Objet', x.objet ? esc(x.objet) : null, 'Aucun']], 2))
     + (x.avant || x.apres ? fiSec('Valeurs', fiIl([['Avant', valeursLisibles(x.avant)], ['Après', valeursLisibles(x.apres)]], 2)) : '')
@@ -364,7 +364,7 @@ const viewEtabAvantCab = viewEtab;
 viewEtab = function (r) {
   if (!estCab()) return viewEtabAvantCab(r);
   const d = clientOuvert(), g = r.g;
-  if (!d || !DOS[d] || !lienOuvert(d) || !etablissementsOuverts(d).some(m => m[0] === g)) return fiPage('Accès refusé', fiSec('', '<p>Cet établissement n’est pas ouvert à votre compte.</p>'));
+  if (!d || !DOS[d] || !lienOuvert(d) || !etablissementsOuverts(d).some(m => m[0] === g)) return pageIntrouvable();
   const D = droitsEtab(d, g), V = D.voir, M = etabData(d, g), f = etabFiche(d, g), non = () => fi403();
   const ecritAchat = D.achats && ['achats', 'fournisseurs', 'avf', 'inventaire', 'produits'].includes(r.t);
   if ((r.x === 'new' || r.e) && !ecritAchat) return non();

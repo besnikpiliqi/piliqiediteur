@@ -240,9 +240,16 @@ function etablissementLuIci(d, g) {
   const ici = typeof g === 'string' ? Lire.ici('etablissements').find(e => e.code === g) : undefined;
   return ici !== undefined && (ETABS[d] || []).some(m => m[0] === g) ? ici : null;
 }
-/** La barre d'un panneau d'établissement hors de la portée : celle de l'espace du compte, sans rien de l'établissement demandé. */
+/**
+ * La barre d'un panneau d'établissement hors de la portée : celle de l'espace du compte, sans rien de l'établissement
+ * demandé. Dans le panneau d'un établissement (dansLePanneauDUnEtablissement), avant tout test du rôle : le menu de
+ * l'établissement de la session, jamais celui de la société, sur la route d'un autre établissement comme sur celle d'un
+ * établissement absent ; aucun menu quand celui de la session n'est pas lu ici (le menu de son établissement
+ * rappellerait alors cette fonction).
+ */
 function barreHorsDeLaPortee(r) {
   const p = qui();
+  if (dansLePanneauDUnEtablissement()) return etablissementLuIci(p.d, p.etabCode) === null ? '' : menuDuPanneauDeLaSession();
   if (['prop', 'admin', 'adminp'].includes(p.role)) return sideSoc(r);
   const sien = Lire.ici('etablissements').find(e => (ETABS[p.d] || []).some(m => m[0] === e.code));
   return sien === undefined ? '' : sideEtab({ v: 'm', g: sien.code });
@@ -251,7 +258,7 @@ function sideEtab(r) {
   const p = qui(), d = p.d, g = r.g, ici = etablissementLuIci(d, g);
   if (ici === null) return barreHorsDeLaPortee(r);
   const D = droitsEtab(d, g), nav = (lab, icon, t) => fiNav(lab, icon, { v: 'm', g, t }, r);
-  const ten = `<button class="fi-ten" data-a="${etabsVus(d).length > 1 ? 'umenu' : 'go'}" data-r="${esc(JSON.stringify({ v: 'm', g: ici.code, t: 'dash' }))}"><span class="tav">${esc(ici.code.slice(0, 2))}</span><span style="min-width:0"><b>${esc(ici.nom)}</b><small>${esc(rsoc(d))} · ${esc(ici.code)}</small></span></button>`;
+  const ten = `<button class="fi-ten" data-a="${!dansLePanneauDUnEtablissement() && etabsVus(d).length > 1 ? 'umenu' : 'go'}" data-r="${esc(JSON.stringify({ v: 'm', g: ici.code, t: 'dash' }))}"><span class="tav">${esc(ici.code.slice(0, 2))}</span><span style="min-width:0"><b>${esc(ici.nom)}</b><small>${esc(rsoc(d))} · ${esc(ici.code)}</small></span></button>`;
   let h = ten + nav('Tableau de bord', 'home', 'dash');
   if (D.charges) h += nav('Charges de l’établissement', 'receipt', 'charges');
   h += nav('La société', 'office', 'societe');
@@ -443,7 +450,7 @@ F.dvnew = ecrit('transition.md', f => {
 });
 function pgDevisFiche(d, g, D, M, r) {
   if (r.x === 'new') return pgDevisForm(d, g, D, M, r);
-  const x = M.devis.find(y => y.id === r.x); if (!x) return fiPage('Devis', fiSec('', '<p>Ce devis n’existe pas.</p>'));
+  const x = M.devis.find(y => y.id === r.x); if (!x) return pageIntrouvable();
   const st = etatDevis(x), acts = [fiBtn('Télécharger le PDF', 'pdf', {}, { c: 'gray', icon: 'download' })];
   if (st === 'brouillon' || st === 'envoye') acts.push(fiBtn(st === 'brouillon' ? 'Envoyer' : 'Renvoyer par e-mail', 'dvenv', { id: x.id }, { icon: 'send' }));
   if (st === 'envoye') acts.push(fiBtn('Accepter', 'dvacc', { id: x.id }, { c: 'success' }), fiBtn('Refuser', 'dvref', { id: x.id }, { c: 'danger' }));
@@ -495,7 +502,7 @@ F.fnew = ecrit('transition.md', f => {
 });
 function pgFacture(d, g, D, M, r) {
   if (r.x === 'new') return pgFactureForm(d, g, D, M, r);
-  const x = M.docs.find(y => y.id === r.x); if (!x || !voitLeDoc(D, x)) return fiPage('Facture', fiSec('', '<p>Ce document n’est pas ouvert à votre compte.</p>'));
+  const x = M.docs.find(y => y.id === r.x); if (!x || !voitLeDoc(D, x)) return pageIntrouvable();
   const e = etatFact(M, x), cl = M.clients.find(c => c.id === x.cl), acts = [];
   if (x.st === 'brouillon' && D.vente) acts.push(fiBtn('Émettre', 'femet', { id: x.id }), fiBtn('Émettre et encaisser', 'femet', { id: x.id, enc: 1 }, { c: 'success' }), fiBtn('Supprimer', 'fsupp', { id: x.id }, { c: 'danger' }));
   if (x.st === 'emise') {
@@ -580,7 +587,7 @@ F.avnew = ecrit('transition.md', f => {
 });
 function pgAvoir(d, g, D, M, r) {
   if (r.x === 'new') return pgAvoirForm(d, g, D, M, r);
-  const a = M.avoirs.find(y => y.id === r.x); if (!a) return fiPage('Avoir', fiSec('', '<p>Cet avoir n’existe pas.</p>'));
+  const a = M.avoirs.find(y => y.id === r.x); if (!a) return pageIntrouvable();
   const dispo = a.ttc - a.al.reduce((s, x) => s + x.m, 0);
   let h = fiSec('Avoir', fiIl([['Numéro', esc(a.num)], ['Documents crédités', a.docs.map(id => lienM(esc(numDoc(M, id)), 'factures', { x: id })).join(', ')], ['Émis le', fd(a.at)], ['Émis par', esc(a.par)], ['Motif', esc(a.motif)], ['Client', esc(nomClient(M, a.cl))]], 2))
     + fiSec('Lignes', lignesLecture(a.L)) + fiSec('Totaux', fiIl([['Total HT', enEuros(a.ht)], ['Total TVA', enEuros(a.tva)], ['Total TTC', '<b>' + enEuros(a.ttc) + '</b>'], [a.bon ? 'Reste sur le bon d’avoir' : 'Crédit non imputé', enEuros(dispo)]], 2));
@@ -615,7 +622,7 @@ F.pnew = ecrit('transition.md', f => {
 });
 function pgPaiement(d, g, D, M, r) {
   if (r.x === 'new') return pgPaiementForm(d, g, D, M, r);
-  const p = M.pays.find(y => y.id === r.x); if (!p) return fiPage('Paiement', fiSec('', '<p>Ce paiement n’existe pas.</p>'));
+  const p = M.pays.find(y => y.id === r.x); if (!p) return pageIntrouvable();
   const cp = M.pays.find(q => q.cp === p.id), orig = p.cp ? M.pays.find(q => q.id === p.cp) : null;
   const h = fiSec('Paiement', fiIl([['Reçu le', fd(p.at)], ['Client', esc(nomClient(M, p.cl))], ['Mode', MODES_PAIEMENT[p.mode][0]], ['Montant', enEuros(p.m)], ['Référence', p.ref ? esc(p.ref) : null], ['Enregistré par', esc(p.par)], ['Correction', cp ? 'Contre-passé le ' + fd(cp.at) + ' : ' + esc(cp.motif || '') : orig ? 'Contre-passe le paiement du ' + fd(orig.at) : null]], 2))
     + fiSec('Documents réglés', fiTable({ rows: p.al, foot: false, cols: [{ h: 'Document', k: a => lienM(esc(numDoc(M, a.f)), 'factures', { x: a.f }) }, { h: 'Montant imputé', c: 'r', k: a => enEuros(a.m) }] }));

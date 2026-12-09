@@ -83,7 +83,7 @@ function leCatalogue() {
 /**
  * Aucun test ne dépend du hasard ni de l'heure réelle : dans la page, Math.random, Date.now et new Date() sans
  * argument lèvent une erreur ; new Date(instant) reste permis (calculs sur un instant donné). La page n'a ni crypto ni
- * minuterie.
+ * minuterie, hors celles qu'un test lui donne (chargerLaPage, `minuteries`).
  */
 const SANS_HASARD_NI_HEURE_REELLE = new vm.Script(`(() => {
   const interdit = (nom) => () => { throw new Error('la base de la maquette ne lit ni le hasard ni l\\'heure réelle : ' + nom); };
@@ -101,6 +101,9 @@ const SANS_HASARD_NI_HEURE_REELLE = new vm.Script(`(() => {
   globalThis.Date = DateSansHeureReelle;
 })();`, { filename: 'sans-hasard-ni-heure-reelle.js' });
 
+/** Les minuteries d'un navigateur qu'un test peut donner à la page (chargerLaPage, `minuteries`). */
+const NOMS_DES_MINUTERIES = Object.freeze(['setTimeout', 'clearTimeout', 'setInterval', 'clearInterval', 'queueMicrotask', 'requestAnimationFrame', 'cancelAnimationFrame']);
+
 /** La liste des numéros fictifs (fictif/numeros-fictifs.json), celle que build.py intègre à la page. */
 function lesNumerosFictifs() {
   return JSON.parse(fs.readFileSync(path.join(DOSSIER_DE_LA_MAQUETTE, 'demo', 'fictif', 'numeros-fictifs.json'), 'utf8'));
@@ -113,10 +116,21 @@ function lesNumerosFictifs() {
  * gestes se scelle une fois les fichiers chargés : un test qui déclare ses propres gestes le fait dans
  * avantLeScellement(noms globaux de la page), appelé juste avant. `repertoire` ajoute, au chargement, les SIRET d'un
  * monde de test et leurs entrées au répertoire Sirene simulé (Services.insee), après ceux de numeros-fictifs.json :
- * la page n'a aucun moyen d'en ajouter une fois chargée. Rend les noms globaux de la page.
+ * la page n'a aucun moyen d'en ajouter une fois chargée. `minuteries` donne à la page les minuteries d'un navigateur
+ * (setTimeout, clearTimeout, setInterval, clearInterval, queueMicrotask, requestAnimationFrame, cancelAnimationFrame),
+ * toutes tenues par le test, qui les lance quand il veut : sans elles, la page n'en a aucune. Rend les noms globaux de
+ * la page.
  */
-function chargerLaPage({ console: consoleDeLaPage = { error: () => {} }, transitions = false, avantLeScellement = null, repertoire = [] } = {}) {
+function chargerLaPage({ console: consoleDeLaPage = { error: () => {} }, transitions = false, avantLeScellement = null, repertoire = [], minuteries = null } = {}) {
   const contexte = vm.createContext({ console: consoleDeLaPage });
+  if (minuteries !== null) {
+    NOMS_DES_MINUTERIES.forEach((nom) => {
+      if (typeof minuteries[nom] !== 'function') {
+        throw new Error(`chargerLaPage : la minuterie ${nom} manque`);
+      }
+      contexte[nom] = minuteries[nom];
+    });
+  }
   SANS_HASARD_NI_HEURE_REELLE.runInContext(contexte);
   vm.runInContext(`const MESSAGES_FR = Object.freeze(${JSON.stringify(leCatalogue())});`, contexte, { filename: 'messages-fr.json' });
   vm.runInContext(`const TABLES_EN_SERVICE = Object.freeze(${JSON.stringify(JSON.parse(fs.readFileSync(path.join(DOSSIER_DE_LA_BASE, 'tables-en-service.json'), 'utf8')))});`, contexte, { filename: 'tables-en-service.json' });
@@ -167,5 +181,5 @@ function lignesDuReferentiel(table) {
 }
 
 module.exports = {
-  chargerLaBase, chargerLaPage, leCatalogue, lignesDuReferentiel, TABLES_DU_MODULE_1, FICHIERS_DE_LA_PAGE, DOSSIER_DE_LA_MAQUETTE, DOSSIER_DE_LA_BASE, CAHIER_2, FICHIER_DU_CONTROLE, PROGRAMME_DU_DOSSIER, CATALOGUE,
+  chargerLaBase, chargerLaPage, leCatalogue, lignesDuReferentiel, TABLES_DU_MODULE_1, NOMS_DES_MINUTERIES, FICHIERS_DE_LA_PAGE, DOSSIER_DE_LA_MAQUETTE, DOSSIER_DE_LA_BASE, CAHIER_2, FICHIER_DU_CONTROLE, PROGRAMME_DU_DOSSIER, CATALOGUE,
 };

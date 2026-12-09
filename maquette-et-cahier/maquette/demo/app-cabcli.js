@@ -79,7 +79,7 @@ dosVisible = function (d) {
 const tasksAvantEquipe = tasks;
 tasks = function (per) { const T = tasksAvantEquipe(per); return estCab() ? T.filter(t => !t.d || !DOS[t.d] || dosVisible(t.d)) : T; };
 const cabDosAvantEquipe = cabDos;
-cabDos = function (r) { return r && DOS[r.d] && estCab() && !dosVisible(r.d) ? fiPage('Accès refusé', fiSec('', '<p>Ce client n’est pas dans votre équipe : le propriétaire du cabinet compose l’équipe de chaque client.</p>')) : cabDosAvantEquipe(r); };
+cabDos = function (r) { return r && DOS[r.d] && estCab() && !dosVisible(r.d) ? pageIntrouvable() : cabDosAvantEquipe(r); };
 
 function avMembre(m, sz = '') {
   if (m.per && personne(m.per)) return av(m.per, sz);

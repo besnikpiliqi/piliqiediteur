@@ -132,6 +132,8 @@ function qui() {
   const etab = s.etablissement ? etabs.find(e => e.uuid === s.etablissement) || null : null;
   const base = decrire(moi, societe, etabs, Lire.ici('affectations'), etab ? etab.nom : '');
   const valeur = Object.assign({}, base, { espace: s.espace, etab: etab ? etab.uuid : null, etabCode: etab ? etab.code : null });
+  /* Dans le panneau d'un établissement, le rôle d'un administrateur ne nomme que cet établissement, jamais sa portée dans la société. */
+  if (s.espace === 'etablissement' && etab && (base.role === 'admin' || base.role === 'adminp')) valeur.r = 'Administrateur · ' + etab.nom;
   if (base.sp === 'cab') {
     /* Les écrans d'établissement lisent la société par qui().d : pour un compte du cabinet, c'est le client ouvert (module 13). */
     Object.defineProperty(valeur, 'd', {
@@ -188,6 +190,7 @@ const Pont = Object.freeze({
     if (compte === null) throw new ErreurTechnique('Pont.regarder : personne inconnue ' + cle, { motif: 'pont' });
     const r = await serveur('connexion.demonstration', { compte });
     if (!r.ok) throw new ErreurTechnique('Pont.regarder : ' + cle + ' ne se connecte pas', { motif: 'pont' });
+    nouvelleSessionDeLEcran();
     return r;
   },
 });

@@ -1,7 +1,7 @@
 /* Schéma de la base de la maquette, généré par maquette/outils/generer_schema.py depuis cahier/2-base-de-donnees/.
    Ne pas modifier à la main : changer cahier/2, relancer le script et relire le diff (plan, 1.3 ; contrôle C1). */
 const SCHEMA = Object.freeze({
-  version: '03f1c61036fd7acd9937cd041d323b74564b49407d49f1e7f9234f3b7267f920',
+  version: '772a3d54d9c6e6718d92bdc3fcb1901594402fb71599d00e118d6c509ce04dfc',
   tables: {
     actions_traitees: {
       partie: 6,
@@ -2205,6 +2205,7 @@ const SCHEMA = Object.freeze({
         { nom: 'etablissements_numero_enregistrement_a_13_chiffres', sql: "numero_enregistrement_hebergeur IS NULL OR numero_enregistrement_hebergeur ~ '^[0-9]{13}$'" },
         { nom: 'etablissements_statut_connu', sql: "statut IN ('actif', 'suspendu', 'ferme')" },
         { nom: 'etablissements_motif_fermeture_connu', sql: "motif_fermeture IS NULL OR motif_fermeture IN ('temporaire', 'cessation', 'cession')" },
+        { nom: 'etablissements_adresse_en_diffusion_partielle', sql: "NOT diffusion_partielle OR (adresse IS NOT NULL AND adresse ~ '\\S' AND code_postal IS NOT NULL)" },
       ],
       declencheurs: [
         'etablissements_sans_suppression_delete',

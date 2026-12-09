@@ -1,7 +1,7 @@
 {
   "verifie_le": "2026-12-08",
-  "regle": "Chaque numéro passe la clé de Luhn (SIREN, SIRET) ou la clé 97 (IBAN) et n'est attribué à aucune entreprise : les SIREN commencent par 00, aucun n'existe au répertoire des entreprises (recherche-entreprises.api.gouv.fr, interrogé le 2026-12-08). Un numéro se vérifie encore avant d'entrer ici ; aucun numéro réel n'est jamais utilisé.",
-  "repertoire": "Chaque SIRET porte son entrée au répertoire Sirene simulé (Services.insee, plan 1.11) : catégorie juridique de son unité légale (la même pour tous les SIRET d'un SIREN, celle de la société dans les données fictives), enseigne, ligne d'adresse (adresse, complément), code postal, code officiel de commune et ville, code d'activité et sa nomenclature (naf_rev2 ou naf_2025), état (actif ou ferme) et diffusion partielle. En diffusion partielle, le répertoire ne diffuse ni la voie, ni le complément, ni le code postal, et, pour un entrepreneur individuel (catégorie juridique 1000), ni l'enseigne ; la commune et le code d'activité restent diffusés, et l'enseigne d'une personne morale aussi (insee.fr, « Diffusion partielle des données », https://www.insee.fr/fr/information/7456564 ; API Entreprise, « Adresse établissement en open data »). Tout autre numéro est inconnu au répertoire.",
+  "regle": "Chaque numéro passe la clé de Luhn (SIREN, SIRET) ou la clé 97 (IBAN) et n'est attribué à aucune entreprise : les SIREN commencent par 00, aucun n'existe au répertoire des entreprises (recherche-entreprises.api.gouv.fr, interrogé le 2026-12-08, et le 2026-12-09 pour 001029388 et 00102938800012). Un numéro se vérifie encore avant d'entrer ici ; aucun numéro réel n'est jamais utilisé.",
+  "repertoire": "Chaque SIRET porte son entrée au répertoire Sirene simulé (Services.insee, plan 1.11) : catégorie juridique de son unité légale (la même pour tous les SIRET d'un SIREN, celle de la société dans les données fictives), enseigne, nom commercial (dénomination usuelle de l'établissement), ligne d'adresse (adresse, complément), code postal, code officiel de commune et ville, code d'activité et sa nomenclature (naf_rev2 ou naf_2025), état (actif ou ferme) et diffusion partielle. En diffusion partielle, le répertoire ne diffuse ni la voie, ni le complément, ni le code postal, et, pour un entrepreneur individuel (catégorie juridique 1000) comme pour une unité de la catégorie 2 (groupement de droit privé non doté de la personnalité morale), ni l'enseigne ni le nom commercial ; la commune et le code d'activité restent diffusés, et l'enseigne et le nom commercial d'une personne morale aussi (insee.fr, « Diffusion partielle des données », https://www.insee.fr/fr/information/7456564 ; API Entreprise, « Adresse établissement en open data »). Tout autre numéro est inconnu au répertoire.",
   "siren": [
     {
       "valeur": "001122332",
@@ -38,6 +38,10 @@
     {
       "valeur": "009900119",
       "societe": "CABINET EXEMPLE"
+    },
+    {
+      "valeur": "001029388",
+      "societe": "INDIVISION ROCHE"
     }
   ],
   "siret": [
@@ -48,6 +52,7 @@
       "repertoire": {
         "categorie_juridique": "5710",
         "enseigne": "ATELIER MOREL",
+        "nom_commercial": null,
         "adresse": "ZA des Grands Champs, lot 12",
         "complement_adresse": null,
         "code_postal": "69800",
@@ -66,6 +71,7 @@
       "repertoire": {
         "categorie_juridique": "5499",
         "enseigne": "HOTEL DES TILLEULS",
+        "nom_commercial": null,
         "adresse": "3 place des Tilleuls",
         "complement_adresse": null,
         "code_postal": "21200",
@@ -84,6 +90,7 @@
       "repertoire": {
         "categorie_juridique": "1000",
         "enseigne": null,
+        "nom_commercial": null,
         "adresse": "Cabinet médical, 14 rue Pasteur",
         "complement_adresse": null,
         "code_postal": "81000",
@@ -102,6 +109,7 @@
       "repertoire": {
         "categorie_juridique": "5710",
         "enseigne": "LEBRUN MOBILE",
+        "nom_commercial": null,
         "adresse": "48 cours Gambetta",
         "complement_adresse": null,
         "code_postal": "69003",
@@ -120,6 +128,7 @@
       "repertoire": {
         "categorie_juridique": "5710",
         "enseigne": "MOBILE EXPRESS",
+        "nom_commercial": null,
         "adresse": "112 rue Oberkampf",
         "complement_adresse": null,
         "code_postal": "75011",
@@ -138,6 +147,7 @@
       "repertoire": {
         "categorie_juridique": "5710",
         "enseigne": "MOBILE EXPRESS",
+        "nom_commercial": null,
         "adresse": "4 place de la Croix-de-Chavaux",
         "complement_adresse": null,
         "code_postal": "93100",
@@ -156,6 +166,7 @@
       "repertoire": {
         "categorie_juridique": "5710",
         "enseigne": "MOBILE EXPRESS",
+        "nom_commercial": null,
         "adresse": "18 avenue du Château",
         "complement_adresse": null,
         "code_postal": "94300",
@@ -174,6 +185,7 @@
       "repertoire": {
         "categorie_juridique": "5499",
         "enseigne": "TROC MULTIMEDIA",
+        "nom_commercial": null,
         "adresse": "7 rue Talensac",
         "complement_adresse": null,
         "code_postal": "44000",
@@ -192,6 +204,7 @@
       "repertoire": {
         "categorie_juridique": "5710",
         "enseigne": "MAISON FERRAND",
+        "nom_commercial": null,
         "adresse": "102 cours Lafayette",
         "complement_adresse": null,
         "code_postal": "69003",
@@ -210,6 +223,7 @@
       "repertoire": {
         "categorie_juridique": "5710",
         "enseigne": "MAISON FERRAND",
+        "nom_commercial": null,
         "adresse": "12 rue Victor Hugo",
         "complement_adresse": null,
         "code_postal": "97200",
@@ -228,6 +242,7 @@
       "repertoire": {
         "categorie_juridique": "5710",
         "enseigne": "MAISON FERRAND",
+        "nom_commercial": null,
         "adresse": "8 rue de la République",
         "complement_adresse": null,
         "code_postal": "97150",
@@ -246,6 +261,7 @@
       "repertoire": {
         "categorie_juridique": "5710",
         "enseigne": "MAISON FERRAND",
+        "nom_commercial": null,
         "adresse": "12 rue du Roi Oscar II",
         "complement_adresse": null,
         "code_postal": "97133",
@@ -264,6 +280,7 @@
       "repertoire": {
         "categorie_juridique": "5710",
         "enseigne": "MAISON FERRAND",
+        "nom_commercial": null,
         "adresse": "4 rue du Docteur Dunan",
         "complement_adresse": null,
         "code_postal": "97500",
@@ -282,6 +299,7 @@
       "repertoire": {
         "categorie_juridique": "1000",
         "enseigne": "BOULANGERIE MARCHAND",
+        "nom_commercial": null,
         "adresse": "5 rue des Fours",
         "complement_adresse": null,
         "code_postal": "37000",
@@ -300,6 +318,7 @@
       "repertoire": {
         "categorie_juridique": "5710",
         "enseigne": "CABINET EXEMPLE",
+        "nom_commercial": null,
         "adresse": "18 rue de la République",
         "complement_adresse": null,
         "code_postal": "69002",
@@ -318,6 +337,7 @@
       "repertoire": {
         "categorie_juridique": "5710",
         "enseigne": "CAVE FERRAND",
+        "nom_commercial": null,
         "adresse": "5 place des Terreaux",
         "complement_adresse": null,
         "code_postal": "69001",
@@ -336,6 +356,7 @@
       "repertoire": {
         "categorie_juridique": "5710",
         "enseigne": null,
+        "nom_commercial": null,
         "adresse": "12 avenue du Général de Gaulle",
         "complement_adresse": null,
         "code_postal": "97300",
@@ -354,6 +375,7 @@
       "repertoire": {
         "categorie_juridique": "5710",
         "enseigne": "LEBRUN MOBILE PART DIEU",
+        "nom_commercial": null,
         "adresse": "17 rue du Docteur Bouchut",
         "complement_adresse": null,
         "code_postal": "69003",
@@ -372,6 +394,7 @@
       "repertoire": {
         "categorie_juridique": "5710",
         "enseigne": "BOUTIQUE NATION",
+        "nom_commercial": null,
         "adresse": "21 place de la Nation",
         "complement_adresse": null,
         "code_postal": "75012",
@@ -390,6 +413,7 @@
       "repertoire": {
         "categorie_juridique": "5710",
         "enseigne": null,
+        "nom_commercial": null,
         "adresse": "9 rue de la Roquette",
         "complement_adresse": null,
         "code_postal": "75011",
@@ -408,6 +432,7 @@
       "repertoire": {
         "categorie_juridique": "5499",
         "enseigne": "TROC MULTIMEDIA REZE",
+        "nom_commercial": null,
         "adresse": "2 avenue de la Libération",
         "complement_adresse": null,
         "code_postal": "44400",
@@ -426,6 +451,7 @@
       "repertoire": {
         "categorie_juridique": "5710",
         "enseigne": "FERRAND CROIX-ROUSSE",
+        "nom_commercial": null,
         "adresse": "3 place de la Croix-Rousse",
         "complement_adresse": null,
         "code_postal": "69004",
@@ -444,6 +470,7 @@
       "repertoire": {
         "categorie_juridique": "5710",
         "enseigne": "FERRAND VILLEURBANNE",
+        "nom_commercial": null,
         "adresse": null,
         "complement_adresse": null,
         "code_postal": null,
@@ -451,6 +478,25 @@
         "ville": "Villeurbanne",
         "code_activite": "47.11G",
         "nomenclature_activite": "naf_2025",
+        "etat": "actif",
+        "diffusion_partielle": true
+      }
+    },
+    {
+      "valeur": "00102938800012",
+      "societe": "INDIVISION ROCHE",
+      "etablissement": "Indivision (catégorie juridique 2110), en diffusion partielle (répertoire Sirene simulé)",
+      "repertoire": {
+        "categorie_juridique": "2110",
+        "enseigne": null,
+        "nom_commercial": null,
+        "adresse": null,
+        "complement_adresse": null,
+        "code_postal": null,
+        "code_commune": "69383",
+        "ville": "Lyon",
+        "code_activite": "68.20B",
+        "nomenclature_activite": "naf_rev2",
         "etat": "actif",
         "diffusion_partielle": true
       }

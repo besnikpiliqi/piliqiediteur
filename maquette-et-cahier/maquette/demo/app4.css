@@ -182,10 +182,12 @@
 @media (max-width:640px){.cx-tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.cx-tile{padding:12px 14px}.cx-tile .k .ic{display:none}.cx-tile .s{font-size:12px;line-height:16px}.cx-tb{padding:12px}.cx-srch{max-width:none;margin-left:0;flex-basis:100%}.cx-hero h1{font-size:24px;line-height:30px}.cx-tile .v{font-size:20px;line-height:26px}}
 
 /* ==================================================================
-   Charges : la fenêtre d'une case, presque pleine page ; une charge par ligne, toutes ses données et ses gestes sur la ligne
+   Charges : la fenêtre d'une case, centrée comme toute fenêtre de gestes (ecrans.md) : sur un ordinateur, 960 px au plus
+   (l'écran moins 2 × 32 px), haute de son contenu sans dépasser l'écran moins 2 × 32 px ; à 640 px et moins, tout l'écran,
+   sans marges ni coins. En-tête et pied fixes, seul le corps défile ; une charge par ligne quand la place le permet.
    ================================================================== */
-.ov:has(.fi-mod.wx){padding:24px}
-.fi-mod.wx{width:100%;max-width:1760px;max-height:calc(100vh - 48px);display:flex;flex-direction:column}
+.ov:has(.fi-mod.wx){padding:32px;align-items:center}
+.fi-mod.wx{width:min(960px,100%);max-height:calc(100vh - 64px);display:flex;flex-direction:column}
 .fi-mod.wx .mb{flex:1;min-height:0;overflow:auto;padding:16px 0 0}
 .fi-mod.wx .mf{padding-top:16px;border-top:1px solid var(--ln)}
 .chx-pus{display:flex;flex-wrap:wrap;gap:8px;padding:0 24px 16px}
@@ -227,7 +229,7 @@
 .chx-ib:focus-visible,.chx-pc:focus-visible{outline:2px solid var(--p600);outline-offset:1px}
 .chx-t tfoot td{border-bottom:0;border-top:1px solid var(--ln2,var(--ln));font-weight:600;background:var(--sf2);vertical-align:middle}
 .chx-t tfoot small{display:inline;margin-left:6px}
-@media (max-width:640px){.ov:has(.fi-mod.wx){padding:8px}.fi-mod.wx{max-height:calc(100vh - 16px)}.chx-pus{padding:0 16px 12px}}
+@media (max-width:640px){.ov:has(.fi-mod.wx){padding:0;align-items:stretch}.fi-mod.wx{width:100%;height:100vh;max-height:100vh;border-radius:0;border:0}.chx-pus{padding:0 16px 12px}}
 /* fenêtre étroite (panneau, tablette, téléphone) : chaque charge devient un bloc, ses gestes toujours visibles en bas, rien caché à droite */
 .chx{container:chx/inline-size}
 @container chx (max-width:1079px){

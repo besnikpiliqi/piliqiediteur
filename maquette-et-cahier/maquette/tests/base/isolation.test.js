@@ -356,6 +356,7 @@ const SONDES = Object.freeze([
   ['compte.annuler_nomination', 'users', (cible) => ({ compte: cible })],
   ['compte.garder_nomination', 'users', (cible) => ({ compte: cible })],
   ['administrateur.portee', 'users', (cible) => ({ compte: cible, tous: true })],
+  ['transmission.verifier', 'users', (cible, type) => ({ compte: cible, mot_de_passe: motDePasseDe(type) })],
   ['etablissement.modifier', 'etablissements', (cible) => ({ etablissement: cible, email: 'contact@exemple.fr' })],
   ['etablissement.activites', 'etablissements', (cible) => ({ etablissement: cible, activites: { revente_articles: true } })],
   ['etablissement.fermer', 'etablissements', (cible, type) => ({ etablissement: cible, motif: 'temporaire', mot_de_passe: motDePasseDe(type) })],

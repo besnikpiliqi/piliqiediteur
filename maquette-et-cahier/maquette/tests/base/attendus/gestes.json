@@ -172,6 +172,15 @@
         "public": "page.introuvable", "MC@C2": "page.introuvable"
       }
     },
+    "transmission.verifier": {
+      "regle": "comptes-et-equipe.md, « Transmission de la propriété » : le propriétaire la transmet depuis l'espace de sa société, en redonnant son mot de passe, à un administrateur de sa société ; ce geste du module 1 vérifie le mot de passe et le compte visé, sans rien écrire (la transmission d'un cabinet à un membre du cabinet attend le geste du module 2).",
+      "defaut": "page.pas_ouverte",
+      "comptes": {
+        "P@societe": "permis", "PV@societe": "page.introuvable",
+        "AT@societe": "refus.autorisation:proprietaire", "AS@societe": "refus.autorisation:proprietaire", "EC@societe": "refus.autorisation:proprietaire",
+        "public": "page.introuvable", "MC@C2": "page.introuvable"
+      }
+    },
     "etablissement.creer": {
       "regle": "societe-et-etablissements.md et comptes-et-equipe.md : le propriétaire, ou un administrateur autorisé à créer les établissements avec l'accès à tous, crée un établissement de sa société, d'un SIRET de son SIREN ; le propriétaire d'un cabinet crée ceux de son cabinet. Geste de l'espace de la société ou du cabinet.",
       "defaut": "page.pas_ouverte",

@@ -47,7 +47,7 @@ function render() {
   lastRK = rk; markSeen(r);
   let body;
   try { body = p.sp === 'cab' ? viewCab(r) : viewSoc(r); }
-  catch (err) { console.error(err); body = `<div class="lockbox">${ic('warn', 22)}<div><b>Écran indisponible</b><p>${esc(err.message)}</p></div></div>`; }
+  catch (err) { body = repliDuRendu(err); }
   $('#app').innerHTML = band() + topbar() + `<div class="shell"><nav class="side" id="side" aria-label="Menu principal">${sidebar(r)}</nav><div class="scrim" data-a="navclose"></div><main class="main" id="main">${body}</main></div>`;
   renderTour();
   document.querySelectorAll('.gcw').forEach(w => { const on = w.querySelector('th.on'); if (on && on.offsetLeft + on.offsetWidth > w.clientWidth) w.scrollLeft = on.offsetLeft - 170; });
@@ -178,7 +178,8 @@ function viewCab(r) {
     case 'params': return cabVeille();
     case 'audit': return cabAudit();
     case 'jur': return cabJur();
-    case 'dos': if (!dosVisible(r.d)) return `<div class="lockbox" data-hors-equipe>${ic('lock', 22)}<div><b>Accès réservé</b><p>Ce client n’est pas dans votre équipe : le propriétaire du cabinet compose l’équipe de chaque client, depuis son dossier.</p></div></div>`; return DOS[r.d] && DOS[r.d].onb ? onbDos(r.d, r) : cabDos(r);
+    /* Un dossier hors de l'équipe du compte, comme un dossier absent : « Page introuvable. » (ecrans.md), qui ne dit pas lequel. */
+    case 'dos': if (!dosVisible(r.d)) return pageIntrouvable(); return DOS[r.d] && DOS[r.d].onb ? onbDos(r.d, r) : cabDos(r);
     default: return cabHome2();
   }
 }
@@ -201,7 +202,7 @@ function dosTabs(d) {
 const DOSV = () => ({ syn: tSyn, fiche: d => pgFiche(d), pieces: tPieces, charges: (d, r) => pgCharges(d, r, 'cab'), banque: tBanque, ecr: tEcr, comptes: tComptes, tva: (d, r) => pgTva(d, r, 'cab'),
   stock: (d, r) => pgStock(d, r, 'cab'), ctrl: tCtrl, paie: tPaie, juridique: tJurD, conseil: tConseil, bnc: tBnc, mission: tMission, echanges: tEch });
 function cabDos(r) {
-  const d = r.d; if (!DOS[d]) return cabHome();
+  const d = r.d; if (!DOS[d]) return pageIntrouvable();
   const tabs = dosTabs(d); let t = r.t || 'syn';
   if (!tabs.some(x => x.k === t)) t = 'syn';
   return dosHead(d, tabs, t) + `<div class="tabp">${DOSV()[t](d, r)}</div>`;

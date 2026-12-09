@@ -858,23 +858,73 @@
     return etat;
   }
 
+  /**
+   * La garde de « Annuler la nomination » (le geste et la carte de l'« À faire » de la société) : ni soi ni le
+   * propriétaire ; une nomination en attente ; le propriétaire, ou l'administrateur qui l'a faite ; un établissement
+   * ouvert. Rend l'état du compte et son établissement.
+   */
+  function gardeDeLAnnulation(tx, outils, cible) {
+    const auteur = outils.moi;
+    exigerNiSoiNiLeProprietaire(auteur, cible);
+    const etat = nominationEnAttente(tx, cible);
+    if (auteur.role_societe !== 'proprietaire' && etat.affectation.nomme_par !== auteur.id) {
+      throw new RefusAutorisation({ autorisation: 'proprietaire' });
+    }
+    const etablissement = tx.un('etablissements', etat.etablissementId);
+    verifierEtablissementOuvert(etablissement, 'refus.comptes.etablissement_ferme');
+    return { etat, etablissement };
+  }
+
+  /** La garde de « Garder » (le geste et la carte de l'« À faire ») : ni soi ni le propriétaire ; le propriétaire seul ; une nomination en attente. */
+  function gardeDuMaintien(tx, outils, cible) {
+    const auteur = outils.moi;
+    exigerNiSoiNiLeProprietaire(auteur, cible);
+    exigerLeProprietaire(auteur);
+    return nominationEnAttente(tx, cible);
+  }
+
+  /** Les champs de la nomination lue par la carte de l'« À faire » (nomination_lue). */
+  const CHAMPS_DE_LA_NOMINATION_LUE = Object.freeze(['nomme_par', 'role_avant', 'autorisations_avant']);
+
+  /**
+   * La nomination que la carte de l'« À faire » a lue à son affichage, quand l'écran l'envoie (nomination_lue) : l'uuid
+   * de l'administrateur qui l'a faite, le rôle et les cases d'avant (ceux que la carte annonce rendre). Une autre
+   * nomination depuis (annulée puis refaite par un autre administrateur, ou sur d'autres cases d'avant) :
+   * refus.comptes.nomination_changee, avant toute écriture ; une saisie d'une autre forme est une erreur de structure.
+   */
+  function exigerLaNominationLue(tx, etat, lue) {
+    if (lue === undefined) {
+      return;
+    }
+    if (lue === null || typeof lue !== 'object' || Array.isArray(lue)) {
+      throw new ErreurTechnique('saisie : nomination_lue est un objet', { motif: 'saisie' });
+    }
+    refuserLesChampsNonDeclares(lue, CHAMPS_DE_LA_NOMINATION_LUE);
+    if (typeof lue.nomme_par !== 'string' || typeof lue.role_avant !== 'string') {
+      throw new ErreurTechnique('saisie : nomination_lue.nomme_par et nomination_lue.role_avant sont des textes', { motif: 'saisie' });
+    }
+    const casesLues = O.listeDeTextes(lue.autorisations_avant, 'nomination_lue.autorisations_avant');
+    const avant = etat.affectation.avant_la_nomination;
+    const casesAvant = [...new Set(avant.autorisations)].sort();
+    if (lue.nomme_par !== O.uuidDe(tx, 'users', etat.affectation.nomme_par) || lue.role_avant !== avant.role
+      || casesLues.length !== casesAvant.length || casesLues.some((cle, rang) => cle !== casesAvant[rang])) {
+      throw O.refus('refus.comptes.nomination_changee');
+    }
+  }
+
   GESTES.declarer('compte.annuler_nomination', {
     espace: ['societe', 'etablissement'],
     autorisation: null,
     jeton: null,
     /* Le propriétaire annule en un clic la nomination faite par un administrateur ; l'administrateur annule la sienne
        faite par erreur. Le compte retrouve son rôle et ses cases d'avant, seulement dans un établissement ouvert : l'équipe
-       d'un établissement fermé ne change plus (affectations_dans_un_etablissement_ouvert). */
+       d'un établissement fermé ne change plus (affectations_dans_un_etablissement_ouvert). La carte de l'« À faire »
+       envoie la nomination qu'elle a lue (exigerLaNominationLue). */
     action(tx, donnees, session, outils) {
       const auteur = outils.moi;
       const cible = compteVise(outils, donnees);
-      exigerNiSoiNiLeProprietaire(auteur, cible);
-      const etat = nominationEnAttente(tx, cible);
-      if (auteur.role_societe !== 'proprietaire' && etat.affectation.nomme_par !== auteur.id) {
-        throw new RefusAutorisation({ autorisation: 'proprietaire' });
-      }
-      const etablissement = tx.un('etablissements', etat.etablissementId);
-      verifierEtablissementOuvert(etablissement, 'refus.comptes.etablissement_ferme');
+      const { etat, etablissement } = gardeDeLAnnulation(tx, outils, cible);
+      exigerLaNominationLue(tx, etat, donnees.nomination_lue);
       const avant = etat.affectation.avant_la_nomination;
       supprimerLesCases(tx, etat.affectation.id);
       const nommeAvant = avant.nomme_par === null ? null : O.ligneParUuid(tx, 'users', avant.nomme_par);
@@ -893,13 +943,13 @@
     espace: ['societe', 'etablissement'],
     autorisation: null,
     jeton: null,
-    /* Le propriétaire garde la nomination faite par un administrateur : elle quitte l'« À faire ». */
+    /* Le propriétaire garde la nomination faite par un administrateur : elle quitte l'« À faire ». La carte de
+       l'« À faire » envoie la nomination qu'elle a lue (exigerLaNominationLue). */
     action(tx, donnees, session, outils) {
       const auteur = outils.moi;
       const cible = compteVise(outils, donnees);
-      exigerNiSoiNiLeProprietaire(auteur, cible);
-      exigerLeProprietaire(auteur);
-      const etat = nominationEnAttente(tx, cible);
+      const etat = gardeDuMaintien(tx, outils, cible);
+      exigerLaNominationLue(tx, etat, donnees.nomination_lue);
       tx.modifier('affectations', etat.affectation.id, { avant_la_nomination: null, updated_at: tx.maintenant() });
       O.auditer(tx, {
         societeId: cible.societe_id, etablissementId: etat.etablissementId, categorie: 'acces', action: 'nomination_gardee', auteur, cibleType: 'users', cibleId: cible.id,
@@ -981,6 +1031,22 @@
     return D.casesValables(tx, lieu).filter((cle) => (limite === null || limite.cases.includes(cle)) && passe(() => verifierLesCasesDUnMembre(tx, etat.role, lieu, [cle])));
   }
 
+  /**
+   * L'état qu'une fenêtre a lu à son ouverture, quand l'écran l'envoie (`lu`, une liste de cases) : le même, comme
+   * ensemble, que l'état d'aujourd'hui, sinon le refus refus.autorisations.changees_depuis_l_ouverture, avant toute
+   * écriture. Un changement fait depuis dans un autre onglet n'est jamais défait sans le dire (m9 de la revue).
+   */
+  function exigerLEtatLu(lu, nom, aujourdHui) {
+    if (lu === undefined) {
+      return;
+    }
+    const lues = O.listeDeTextes(lu, nom);
+    const actuelles = [...new Set(aujourdHui)].sort();
+    if (lues.length !== actuelles.length || lues.some((cle, rang) => cle !== actuelles[rang])) {
+      throw O.refus('refus.autorisations.changees_depuis_l_ouverture');
+    }
+  }
+
   GESTES.declarer('autorisations.cocher', {
     espace: ESPACES_CONNECTES,
     autorisation: null,
@@ -989,13 +1055,18 @@
        ses établissements), et, pour un administrateur, ses cases de société. Personne ne modifie ses propres droits
        ni ceux du propriétaire. Vendeur ou observateur : le propriétaire ; un responsable de l'établissement, dans les
        siennes et jamais le livre de police ; un administrateur de tous les établissements, le livre de police seul.
-       Responsable, administrateur, membre du cabinet : le propriétaire seul. */
+       Responsable, administrateur, membre du cabinet : le propriétaire seul. Les fenêtres « Rôle et autorisations » et
+       « Modifier la portée et les autorisations de société » envoient aussi l'état lu à leur ouverture
+       (autorisations_lues, et autorisations_societe_lues pour les cases de société) : changé depuis, rien ne s'écrit. */
     action(tx, donnees, session, outils) {
       const auteur = outils.moi;
       const cible = compteVise(outils, donnees);
       const { etat, affectation, limite } = gardeDesCases(tx, outils, cible, donnees.etablissement);
       const voulues = O.listeDeTextes(donnees.autorisations, 'autorisations');
       const actuelles = D.casesDe(tx, affectation.id);
+      exigerLEtatLu(donnees.autorisations_lues, 'autorisations_lues', actuelles);
+      exigerLEtatLu(donnees.autorisations_societe_lues, 'autorisations_societe_lues',
+        tx.lire('autorisations_societe', (ligne) => ligne.user_id === cible.id && ligne.societe_id === cible.societe_id).map((ligne) => ligne.autorisation));
       const ajoutees = voulues.filter((cle) => !actuelles.includes(cle));
       const retirees = actuelles.filter((cle) => !voulues.includes(cle));
       const changees = [...ajoutees, ...retirees];
@@ -1057,6 +1128,23 @@
       throw O.refus('refus.administrateurs.portee_vide');
     }
     return { tous: false, etablissements: ids };
+  }
+
+  /**
+   * La portée qu'une fenêtre a lue à son ouverture, quand l'écran l'envoie (tous_lu et etablissements_lus, ensemble) :
+   * la même que la portée d'aujourd'hui (l'accès à tous, et les établissements comme ensemble d'uuid), sinon le refus
+   * refus.autorisations.changees_depuis_l_ouverture, avant toute écriture, comme les cases lues (exigerLEtatLu).
+   */
+  function exigerLaPorteeLue(tx, donnees, avant) {
+    if (donnees.tous_lu === undefined && donnees.etablissements_lus === undefined) {
+      return;
+    }
+    const tousLu = O.booleen(donnees.tous_lu, 'tous_lu');
+    const lus = O.listeDeTextes(donnees.etablissements_lus, 'etablissements_lus');
+    const actuels = avant.etablissements.map((etablissementId) => tx.un('etablissements', etablissementId).uuid).sort();
+    if (tousLu !== avant.tous || lus.length !== actuels.length || lus.some((uuid, rang) => uuid !== actuels[rang])) {
+      throw O.refus('refus.autorisations.changees_depuis_l_ouverture');
+    }
   }
 
   /** La portée telle que le journal d'audit l'écrit : « tous », ou les uuid des établissements, jamais leurs id. */
@@ -1192,7 +1280,9 @@
     autorisation: null,
     jeton: null,
     /* Le propriétaire change l'accès d'un administrateur : les affectations retirées partent avec leurs cases, les
-       nouvelles reçoivent le modèle de l'administrateur ; sans l'accès à tous, les paramètres de la société partent. */
+       nouvelles reçoivent le modèle de l'administrateur ; sans l'accès à tous, les paramètres de la société partent.
+       La fenêtre « Modifier la portée et les autorisations de société » envoie aussi la portée lue à son ouverture
+       (tous_lu, etablissements_lus : les uuid des établissements lus) : changée depuis, rien ne s'écrit (défaut 7). */
     action(tx, donnees, session, outils) {
       const auteur = outils.moi;
       exigerLeProprietaire(auteur);
@@ -1201,9 +1291,10 @@
       if (cible.role_societe !== 'administrateur') {
         throw O.refus('refus.administrateurs.pas_un_administrateur');
       }
-      const portee = porteeSaisie(tx, outils, donnees);
       const actuelles = C.affectationsDe(tx, cible);
       const avant = { tous: actuelles.some((ligne) => ligne.etablissement_id === null), etablissements: actuelles.map((ligne) => ligne.etablissement_id).filter((id) => id !== null).sort((a, b) => a - b) };
+      exigerLaPorteeLue(tx, donnees, avant);
+      const portee = porteeSaisie(tx, outils, donnees);
       const gardees = portee.tous === avant.tous ? actuelles.filter((ligne) => portee.tous || portee.etablissements.includes(ligne.etablissement_id)) : [];
       actuelles.filter((ligne) => !gardees.includes(ligne)).forEach((ligne) => {
         supprimerLesCases(tx, ligne.id);
@@ -1223,6 +1314,36 @@
       return { type: 'users', id: cible.id };
     },
     confirmation: () => ({ cle_message: 'confirmation.administrateur.portee', parametres: {} }),
+  });
+
+  /**
+   * Les champs que « Transmettre la propriété » envoie : le compte de l'administrateur et le mot de passe redonné. Toute
+   * autre saisie est refusée en erreur de structure.
+   */
+  const CHAMPS_DE_LA_TRANSMISSION = Object.freeze(['compte', 'mot_de_passe']);
+
+  GESTES.declarer('transmission.verifier', {
+    espace: ['societe'],
+    autorisation: null,
+    jeton: null,
+    /* « Transmettre la propriété », en attendant le geste du module 2 (transmission.proposer, qui le remplace) : le
+       serveur vérifie le mot de passe redonné du propriétaire (exigerLeMotDePasse, comme les autres gestes du module 1
+       qui le redemandent), et que le compte visé est un autre administrateur de sa société ; il n'écrit rien. Les autres
+       conditions de la transmission restent celles de l'écran (refusDeLaTransmissionM1) ; la maquette ne vérifie ni
+       l'adresse des propriétaires des autres sociétés, ni que les caisses personnelles du propriétaire sont fermées :
+       transmission.proposer les vérifie au module 2 (cahier/6, « Démonstration seule »). */
+    action(tx, donnees, session, outils) {
+      const auteur = outils.moi;
+      exigerLeProprietaire(auteur);
+      refuserLesChampsNonDeclares(donnees, CHAMPS_DE_LA_TRANSMISSION);
+      const cible = compteVise(outils, donnees);
+      exigerNiSoiNiLeProprietaire(auteur, cible);
+      if (cible.role_societe !== 'administrateur') {
+        throw O.refus('refus.administrateurs.pas_un_administrateur');
+      }
+      O.exigerLeMotDePasse(auteur, donnees.mot_de_passe);
+      return { type: 'users', id: cible.id };
+    },
   });
 
   /* ---------- Établissements ---------- */
@@ -1364,24 +1485,61 @@
    * établissement en diffusion partielle, dont le répertoire ne diffuse que la commune et le code d'activité.
    */
   const CHAMPS_DE_LA_CREATION = Object.freeze(['nom', 'code', 'siret', 'adresse', 'complement_adresse', 'code_postal', 'email', 'activites', 'proprietaire_vend', 'mot_de_passe']);
+  /**
+   * Les champs que l'écran envoie à la fermeture et à la réouverture : l'établissement, le motif (à la fermeture) et le
+   * mot de passe redonné. Le statut, le territoire, une entrée du répertoire ou toute autre saisie sont refusés.
+   */
+  const CHAMPS_DE_LA_FERMETURE = Object.freeze(['etablissement', 'motif', 'mot_de_passe']);
+  const CHAMPS_DE_LA_REOUVERTURE = Object.freeze(['etablissement', 'mot_de_passe']);
+
+  /**
+   * Refuse en erreur de structure (refus.base.structure, le détail à la console) tout champ de la saisie que le geste ne
+   * déclare pas : la création, la réouverture et la fermeture d'un établissement refusent un tel champ, jamais ne le
+   * gardent ni ne l'ignorent.
+   */
+  function refuserLesChampsNonDeclares(donnees, champs) {
+    Object.keys(donnees).forEach((champ) => {
+      if (!champs.includes(champ)) {
+        throw new ErreurTechnique(`champ inconnu : ${champ}`, { motif: 'saisie' });
+      }
+    });
+  }
   const ADRESSE_TAPEE = Object.freeze(['adresse', 'complement_adresse', 'code_postal']);
   /** Le SIRET saisi, sans ses espaces ; une autre valeur qu'un texte est vide. */
   const siretSaisi = (valeur) => (typeof valeur === 'string' ? valeur.replace(/ /gu, '') : '');
+
+  /** Refuse un code déjà pris par un établissement de la société, quel que soit son statut (unicité (societe_id, code)). */
+  function verifierLeCodeLibreDansLaSociete(tx, societe, code) {
+    if (tx.lire('etablissements', (ligne) => ligne.societe_id === societe.id && ligne.code === code).length > 0) {
+      throw O.refus('refus.etablissements.etablissements_societe_id_code_unique');
+    }
+  }
+
+  /**
+   * La forme de la ligne d'adresse et du code postal tapés (ADRESSE_TAPEE), contrôlée avant la lecture du répertoire :
+   * un champ absent ou vide n'est pas tapé. Rend les valeurs tapées, contrôlées ; l'obligation de la voie et du code
+   * postal d'un établissement en diffusion partielle ne se sait qu'au répertoire : la base la tient à l'écriture
+   * (etablissements_adresse_en_diffusion_partielle).
+   */
+  function adresseTapee(donnees) {
+    return {
+      adresse: valeurDuChamp('adresse', donnees.adresse),
+      complement_adresse: valeurDuChamp('complement_adresse', donnees.complement_adresse),
+      code_postal: donnees.code_postal === undefined ? null : valeurDuChamp('code_postal', donnees.code_postal),
+    };
+  }
 
   /**
    * Les contrôles de la création qui ne dépendent pas du répertoire Sirene, faits avant sa lecture (par avant, en
    * lecture seule) puis de nouveau dans l'action (societe-et-etablissements.md : « Les contrôles de PILIQI
    * (autorisation, forme du SIRET, SIREN de la société, SIRET déjà pris) passent avant toute lecture du répertoire ») :
-   * l'autorisation, les champs saisis, la société active, le nom, le code, la forme du SIRET, son SIREN, le SIRET libre
-   * dans la société, les activités et « Je vends moi-même ici » avec le mot de passe. Rend les valeurs contrôlées.
+   * l'autorisation, les champs saisis, la société active, le nom, le code et le code déjà pris dans la société, la forme
+   * du SIRET, son SIREN, le SIRET libre dans la société, la forme de l'adresse tapée et de l'e-mail, les activités et
+   * « Je vends moi-même ici » avec le mot de passe. Rend les valeurs contrôlées.
    */
   function controlerLaCreation(tx, auteur, donnees) {
     exigerLaGestionDesEtablissements(tx, auteur, null, true);
-    Object.keys(donnees).forEach((champ) => {
-      if (!CHAMPS_DE_LA_CREATION.includes(champ)) {
-        throw new ErreurTechnique(`champ inconnu : ${champ}`, { motif: 'saisie' });
-      }
-    });
+    refuserLesChampsNonDeclares(donnees, CHAMPS_DE_LA_CREATION);
     const societe = tx.un('societes', auteur.societe_id);
     verifierLaSocieteActive(societe);
     const nom = O.texteObligatoire(donnees.nom, 150, 'refus.etablissements.nom_obligatoire');
@@ -1394,13 +1552,16 @@
       throw O.refus('refus.etablissements.siret_hors_du_siren');
     }
     verifierLeSiretLibreDansLaSociete(tx, societe, siret);
+    verifierLeCodeLibreDansLaSociete(tx, societe, code);
+    const tapee = adresseTapee(donnees);
+    const email = donnees.email === undefined ? null : valeurDuChamp('email', donnees.email);
     const activites = activitesSaisies(donnees.activites);
     const proprietaireVend = donnees.proprietaire_vend === undefined ? false : O.booleen(donnees.proprietaire_vend, 'proprietaire_vend');
     if (proprietaireVend) {
       exigerLeProprietaire(auteur);
       O.exigerLeMotDePasse(auteur, donnees.mot_de_passe);
     }
-    return { societe, nom, code, siret, activites, proprietaireVend };
+    return { societe, nom, code, siret, tapee, email, activites, proprietaireVend };
   }
 
   /**
@@ -1420,6 +1581,22 @@
     return repertoire;
   }
 
+  /**
+   * L'entrée du répertoire Sirene d'un SIRET (Services.insee), lue par avant une fois les contrôles de PILIQI passés.
+   * Le répertoire muet (ErreurTechnique de motif service_muet), le geste est refusé avec un message du catalogue, sans
+   * rien écrire ; toute autre erreur reste une erreur du code.
+   */
+  function lireLeRepertoire(siret) {
+    try {
+      return Services.insee.etablissement(siret);
+    } catch (erreur) {
+      if (erreur instanceof ErreurTechnique && erreur.detail.motif === 'service_muet') {
+        throw O.refus('refus.etablissements.repertoire_muet');
+      }
+      throw erreur;
+    }
+  }
+
   GESTES.declarer('etablissement.creer', {
     espace: ['societe', 'cabinet'],
     autorisation: null,
@@ -1427,8 +1604,8 @@
     /* Le répertoire Sirene de l'INSEE (Services.insee, plan 1.11), lu avant la transaction comme PILIQI l'interroge
        avant la sienne, et seulement une fois les contrôles de PILIQI passés (controlerLaCreation, en lecture seule) :
        l'entrée du SIRET saisi, ou null s'il y est inconnu. Elle va à l'action dans outils.service, jamais dans les
-       données. */
-    avant: async (donnees, session, enLectureSeule) => Services.insee.etablissement(enLectureSeule((tx, outils) => controlerLaCreation(tx, outils.moi, donnees).siret)),
+       données. Le répertoire muet, la création est refusée (lireLeRepertoire). */
+    avant: async (donnees, session, enLectureSeule) => lireLeRepertoire(enLectureSeule((tx, outils) => controlerLaCreation(tx, outils.moi, donnees).siret)),
     /* Le propriétaire, ou un administrateur autorisé à créer les établissements avec l'accès à tous, crée un
        établissement : SIRET à clé valide, du SIREN de la société, ni celui d'un de ses établissements ni réservé à
        l'historique de l'un d'eux, ces contrôles passés avant la lecture du répertoire ; actif au répertoire Sirene
@@ -1442,12 +1619,12 @@
        Mayotte, la création dit que l'octroi de mer n'est pas calculé. */
     action(tx, donnees, session, outils) {
       const auteur = outils.moi;
-      const { societe, nom, code, siret, activites, proprietaireVend } = controlerLaCreation(tx, auteur, donnees);
+      const { societe, nom, code, siret, tapee, email, activites, proprietaireVend } = controlerLaCreation(tx, auteur, donnees);
       const repertoire = entreeActiveAuRepertoire(outils.service, siret, 'etablissement.creer');
       if (!repertoire.diffusion_partielle && ADRESSE_TAPEE.some((champ) => donnees[champ] !== undefined)) {
         throw O.refus('refus.etablissements.adresse_du_repertoire');
       }
-      const ligne = repertoire.diffusion_partielle ? donnees : repertoire;
+      const ligne = repertoire.diffusion_partielle ? tapee : repertoire;
       const codePostal = ligne.code_postal === undefined || ligne.code_postal === null ? null : valeurDuChamp('code_postal', ligne.code_postal);
       const territoire = territoireDe(repertoire.code_commune, codePostal);
       const maintenant = tx.maintenant();
@@ -1462,7 +1639,7 @@
         code_postal: codePostal,
         code_commune: valeurDuChamp('code_commune', repertoire.code_commune),
         ville: valeurDuChamp('ville', repertoire.ville),
-        email: donnees.email === undefined ? null : valeurDuChamp('email', donnees.email),
+        email,
         etablissement_verifie_le: maintenant,
         code_activite: repertoire.code_activite,
         nomenclature_activite: repertoire.nomenclature_activite,
@@ -1517,6 +1694,11 @@
       case 'complement_adresse':
         return O.texteFacultatif(valeur, 255, 'refus.etablissements.adresse_invalide');
       case 'code_postal':
+        /* Vide (null, ou un texte fait d'espaces), il n'y a pas de code postal : pour un établissement en diffusion
+           partielle, la base le refuse (etablissements_adresse_en_diffusion_partielle), avec son message. */
+        if (valeur === null || (typeof valeur === 'string' && valeur.trim() === '')) {
+          return null;
+        }
         if (typeof valeur !== 'string' || !/^[0-9]{5}$/u.test(valeur.trim())) {
           throw O.refus('refus.etablissements.code_postal_invalide');
         }
@@ -1752,6 +1934,7 @@
       const auteur = outils.moi;
       const etablissement = etablissementVise(outils, donnees.etablissement);
       exigerLaGestionDesEtablissements(tx, auteur, etablissement.id, false);
+      refuserLesChampsNonDeclares(donnees, CHAMPS_DE_LA_FERMETURE);
       if (!['temporaire', 'cessation'].includes(donnees.motif)) {
         throw new ErreurTechnique('etablissement.fermer : motif inconnu', { motif: 'saisie' });
       }
@@ -1787,12 +1970,13 @@
 
   /**
    * Les contrôles de la réouverture qui ne dépendent pas du répertoire Sirene, faits avant sa lecture (par avant, en
-   * lecture seule) puis de nouveau dans l'action : l'établissement visé, l'autorisation, le mot de passe redonné, la
-   * société active, l'établissement fermé temporairement ou pour cessation. Rend l'établissement.
+   * lecture seule) puis de nouveau dans l'action : l'établissement visé, l'autorisation, les champs saisis, le mot de
+   * passe redonné, la société active, l'établissement fermé temporairement ou pour cessation. Rend l'établissement.
    */
   function controlerLaReouverture(tx, outils, donnees) {
     const etablissement = etablissementVise(outils, donnees.etablissement);
     exigerLaGestionDesEtablissements(tx, outils.moi, etablissement.id, false);
+    refuserLesChampsNonDeclares(donnees, CHAMPS_DE_LA_REOUVERTURE);
     O.exigerLeMotDePasse(outils.moi, donnees.mot_de_passe);
     verifierQuIlSeRouvre(tx, etablissement);
     return etablissement;
@@ -1803,8 +1987,9 @@
     autorisation: null,
     jeton: null,
     /* Le répertoire Sirene, relu au SIRET de l'établissement avant la transaction, une fois les contrôles de PILIQI
-       passés (controlerLaReouverture, en lecture seule) : son entrée, ou null s'il y est inconnu, dans outils.service. */
-    avant: async (donnees, session, enLectureSeule) => Services.insee.etablissement(enLectureSeule((tx, outils) => controlerLaReouverture(tx, outils, donnees).siret)),
+       passés (controlerLaReouverture, en lecture seule) : son entrée, ou null s'il y est inconnu, dans outils.service.
+       Le répertoire muet, la réouverture est refusée (lireLeRepertoire). */
+    avant: async (donnees, session, enLectureSeule) => lireLeRepertoire(enLectureSeule((tx, outils) => controlerLaReouverture(tx, outils, donnees).siret)),
     /* La société rouvre elle-même un établissement fermé temporairement ou pour cessation, jamais un établissement
        cédé ni fermé par la fin de la société, après le contrôle de son établissement au répertoire Sirene (fermé ou
        inconnu au répertoire, la réouverture est refusée ; etablissement_verifie_le garde l'instant de la lecture) ; il
@@ -1890,6 +2075,10 @@
         },
       }),
       'autorisations.cocher': Object.freeze({ geste: 'autorisations.cocher', garde: (tx, outils, cible, etablissement) => casesModifiables(tx, outils, cible, etablissement).length > 0 }),
+    }),
+    nomination: Object.freeze({
+      'compte.annuler_nomination': Object.freeze({ geste: 'compte.annuler_nomination', garde: (tx, outils, cible) => { gardeDeLAnnulation(tx, outils, cible); } }),
+      'compte.garder_nomination': Object.freeze({ geste: 'compte.garder_nomination', garde: (tx, outils, cible) => { gardeDuMaintien(tx, outils, cible); } }),
     }),
     etablissement: Object.freeze({
       'compte.creer.vendeur': Object.freeze({ geste: 'compte.creer', garde: creationDUnCompte('vendeur') }),

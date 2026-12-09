@@ -2,8 +2,9 @@
    etablissement.creer au SIRET saisi et par etablissement.rouvrir au SIRET de l'établissement. Ses entrées se
    contrôlent au chargement de la page (une entrée mal formée arrête la page, ErreurTechnique, motif services) ; il rend
    l'entrée d'un SIRET, ou null, et la liste des établissements actifs d'un SIREN, et compte ses lectures ; en
-   diffusion partielle, il cache la voie, le complément et le code postal, et l'enseigne d'un entrepreneur individuel
-   seulement (catégorie juridique 1000 ; insee.fr/fr/information/7456564). Les écrans n'en lisent que la liste des
+   diffusion partielle, il cache la voie, le complément et le code postal, et l'enseigne et le nom commercial d'un
+   entrepreneur individuel (catégorie juridique 1000) et d'une unité de catégorie 2, seulement
+   (insee.fr/fr/information/7456564). Les écrans n'en lisent que la liste des
    établissements de la société de leur session, sans argument, et seulement pour le compte qui peut créer un
    établissement. */
 'use strict';
@@ -17,7 +18,7 @@ const { SIRENS } = require('./contexte.js');
 /** Une entrée valide d'un SIRET de A hors du monde (NIC 0098), en diffusion, que chaque cas abîme d'un seul point. */
 const SIRET_D_ESSAI = siretAvecCle(`${SIRENS.A}0098`);
 const ENTREE_VALIDE = Object.freeze({
-  categorie_juridique: '5710', enseigne: 'ESSAI', adresse: '1 rue de l\'Essai', complement_adresse: null, code_postal: '69001', code_commune: '69381', ville: 'Lyon',
+  categorie_juridique: '5710', enseigne: 'ESSAI', nom_commercial: 'ESSAI COMMERCIAL', adresse: '1 rue de l\'Essai', complement_adresse: null, code_postal: '69001', code_commune: '69381', ville: 'Lyon',
   code_activite: '47.25Z', nomenclature_activite: 'naf_rev2', etat: 'actif', diffusion_partielle: false,
 });
 const essai = (repertoire, valeur = SIRET_D_ESSAI) => ({ valeur, usage: 'essai du répertoire Sirene simulé', repertoire });
@@ -99,28 +100,48 @@ test('répertoire Sirene simulé : un état hors de la liste arrête le chargeme
   }
 });
 
-test('répertoire Sirene simulé : en diffusion partielle, une entrée qui donne la voie, le complément ou le code postal, ou l\'enseigne d\'un entrepreneur individuel, ou qui ne donne pas la commune, arrête le chargement ; l\'enseigne d\'une personne morale reste diffusée', () => {
+/**
+ * Les catégories juridiques que la diffusion partielle traite comme un entrepreneur individuel (l'enseigne et le nom
+ * commercial cachés aussi) : 1000, et toute la catégorie 2 (indivision, société créée de fait, société en participation,
+ * fiducie, paroisse hors zone concordataire, autre groupement de droit privé non doté de la personnalité morale) ;
+ * insee.fr/fr/information/7456564 : « le droit d'opposition s'applique de la même façon que pour les entreprises
+ * individuelles ». Les autres, de part et d'autre (une personne morale), gardent l'enseigne et le nom commercial.
+ */
+const CATEGORIES_SANS_LE_NOM = Object.freeze(['1000', '2110', '2120', '2210', '2220', '2310', '2320', '2385', '2400', '2700', '2900']);
+const CATEGORIES_AVEC_LE_NOM = Object.freeze(['3110', '3120', '4110', '5499', '5710', '6540', '7210', '8110', '9220', '9900']);
+
+test('répertoire Sirene simulé : en diffusion partielle, une entrée qui donne la voie, le complément ou le code postal, ou l\'enseigne ou le nom commercial d\'un entrepreneur individuel ou d\'une unité de catégorie 2, ou qui ne donne pas la commune, arrête le chargement ; l\'enseigne et le nom commercial d\'une personne morale restent diffusés', () => {
   const partielle = { ...ENTREE_VALIDE, adresse: null, complement_adresse: null, code_postal: null, diffusion_partielle: true };
-  const entrepreneur = { ...partielle, categorie_juridique: '1000', enseigne: null };
-  for (const [champ, valeur] of [['adresse', '1 rue de l\'Essai'], ['complement_adresse', 'Bâtiment B'], ['code_postal', '69001']]) {
-    verifierLeRefusAuChargement(essai({ ...partielle, [champ]: valeur }), /en diffusion partielle, le répertoire ne diffuse pas adresse, complement_adresse, code_postal$/u);
-    verifierLeRefusAuChargement(essai({ ...entrepreneur, [champ]: valeur }), /en diffusion partielle, le répertoire ne diffuse pas enseigne, adresse, complement_adresse, code_postal$/u);
+  for (const categorie of CATEGORIES_SANS_LE_NOM) {
+    const personne = { ...partielle, categorie_juridique: categorie, enseigne: null, nom_commercial: null };
+    for (const [champ, valeur] of [['adresse', '1 rue de l\'Essai'], ['complement_adresse', 'Bâtiment B'], ['code_postal', '69001']]) {
+      verifierLeRefusAuChargement(essai({ ...personne, [champ]: valeur }), /en diffusion partielle, le répertoire ne diffuse pas enseigne, nom_commercial, adresse, complement_adresse, code_postal$/u);
+    }
+    verifierLeRefusAuChargement(essai({ ...personne, enseigne: 'ESSAI' }), /en diffusion partielle, le répertoire ne diffuse pas enseigne, nom_commercial/u);
+    verifierLeRefusAuChargement(essai({ ...personne, nom_commercial: 'ESSAI COMMERCIAL' }), /en diffusion partielle, le répertoire ne diffuse pas enseigne, nom_commercial/u);
+    verifierLeRefusAuChargement(essai({ ...personne, code_commune: null }), /en diffusion partielle, le répertoire diffuse la commune/u);
+    const cachee = chargerLaPage({ repertoire: [essai(personne)] }).Services.insee.etablissement(SIRET_D_ESSAI);
+    assert.deepEqual([cachee.categorie_juridique, cachee.enseigne, cachee.nom_commercial, cachee.adresse, cachee.code_postal, cachee.code_commune, cachee.code_activite, cachee.diffusion_partielle],
+      [categorie, null, null, null, null, '69381', '47.25Z', true], categorie);
+    const enDiffusion = chargerLaPage({ repertoire: [essai({ ...ENTREE_VALIDE, categorie_juridique: categorie })] }).Services.insee.etablissement(SIRET_D_ESSAI);
+    assert.deepEqual([enDiffusion.enseigne, enDiffusion.nom_commercial, enDiffusion.adresse, enDiffusion.code_postal], ['ESSAI', 'ESSAI COMMERCIAL', '1 rue de l\'Essai', '69001'],
+      `${categorie} : hors diffusion partielle, tout est diffusé`);
   }
-  verifierLeRefusAuChargement(essai({ ...entrepreneur, enseigne: 'ESSAI' }), /en diffusion partielle, le répertoire ne diffuse pas enseigne/u);
-  verifierLeRefusAuChargement(essai({ ...partielle, code_commune: null }), /en diffusion partielle, le répertoire diffuse la commune/u);
-  verifierLeRefusAuChargement(essai({ ...entrepreneur, code_commune: null }), /en diffusion partielle, le répertoire diffuse la commune/u);
-  const morale = chargerLaPage({ repertoire: [essai(partielle)] }).Services.insee.etablissement(SIRET_D_ESSAI);
-  assert.deepEqual([morale.categorie_juridique, morale.enseigne, morale.adresse, morale.code_postal, morale.code_commune, morale.ville, morale.code_activite, morale.diffusion_partielle],
-    ['5710', 'ESSAI', null, null, '69381', 'Lyon', '47.25Z', true]);
-  const sansEnseigne = chargerLaPage({ repertoire: [essai({ ...partielle, enseigne: null })] }).Services.insee.etablissement(SIRET_D_ESSAI);
-  assert.equal(sansEnseigne.enseigne, null, 'une personne morale sans enseigne n\'en a pas au répertoire');
-  const individuel = chargerLaPage({ repertoire: [essai(entrepreneur)] }).Services.insee.etablissement(SIRET_D_ESSAI);
-  assert.deepEqual([individuel.categorie_juridique, individuel.enseigne, individuel.code_commune, individuel.diffusion_partielle], ['1000', null, '69381', true]);
-  const enDiffusion = chargerLaPage({ repertoire: [essai({ ...ENTREE_VALIDE, categorie_juridique: '1000' })] }).Services.insee.etablissement(SIRET_D_ESSAI);
-  assert.deepEqual([enDiffusion.enseigne, enDiffusion.adresse, enDiffusion.code_postal], ['ESSAI', '1 rue de l\'Essai', '69001'], 'hors diffusion partielle, un entrepreneur individuel a tout diffusé');
+  for (const categorie of CATEGORIES_AVEC_LE_NOM) {
+    const morale = { ...partielle, categorie_juridique: categorie };
+    for (const [champ, valeur] of [['adresse', '1 rue de l\'Essai'], ['complement_adresse', 'Bâtiment B'], ['code_postal', '69001']]) {
+      verifierLeRefusAuChargement(essai({ ...morale, [champ]: valeur }), /en diffusion partielle, le répertoire ne diffuse pas adresse, complement_adresse, code_postal$/u);
+    }
+    verifierLeRefusAuChargement(essai({ ...morale, code_commune: null }), /en diffusion partielle, le répertoire diffuse la commune/u);
+    const lue = chargerLaPage({ repertoire: [essai(morale)] }).Services.insee.etablissement(SIRET_D_ESSAI);
+    assert.deepEqual([lue.categorie_juridique, lue.enseigne, lue.nom_commercial, lue.adresse, lue.code_postal, lue.code_commune, lue.ville, lue.code_activite, lue.diffusion_partielle],
+      [categorie, 'ESSAI', 'ESSAI COMMERCIAL', null, null, '69381', 'Lyon', '47.25Z', true], categorie);
+  }
+  const sansEnseigne = chargerLaPage({ repertoire: [essai({ ...partielle, enseigne: null, nom_commercial: null })] }).Services.insee.etablissement(SIRET_D_ESSAI);
+  assert.deepEqual([sansEnseigne.enseigne, sansEnseigne.nom_commercial], [null, null], 'une personne morale sans enseigne ni nom commercial n\'en a pas au répertoire');
 });
 
-test('répertoire Sirene simulé : dans les données fictives, l\'établissement en diffusion partielle d\'une personne morale garde son enseigne', () => {
+test('répertoire Sirene simulé : dans les données fictives, l\'établissement en diffusion partielle d\'une personne morale garde son enseigne ; celui d\'une unité de catégorie 2 ne diffuse ni son enseigne ni son nom commercial', () => {
   const page = chargerLaPage();
   const partielles = page.NUMEROS_FICTIFS.siret.filter((numero) => numero.repertoire.diffusion_partielle);
   assert.ok(partielles.length > 0);
@@ -128,8 +149,16 @@ test('répertoire Sirene simulé : dans les données fictives, l\'établissement
     const entree = page.Services.insee.etablissement(numero.valeur);
     assert.deepEqual([entree.adresse, entree.complement_adresse, entree.code_postal], [null, null, null], numero.valeur);
     assert.notEqual(entree.code_commune, null, numero.valeur);
-    assert.equal(entree.enseigne === null, entree.categorie_juridique === '1000', `${numero.valeur} : l'enseigne n'est cachée que pour un entrepreneur individuel`);
+    const sansLeNom = CATEGORIES_SANS_LE_NOM.includes(entree.categorie_juridique);
+    assert.ok(sansLeNom || CATEGORIES_AVEC_LE_NOM.includes(entree.categorie_juridique), `${numero.valeur} : catégorie ${entree.categorie_juridique} rangée dans ce test`);
+    assert.equal(entree.enseigne === null, sansLeNom, `${numero.valeur} : l'enseigne n'est cachée que pour un entrepreneur individuel ou une unité de catégorie 2`);
+    if (sansLeNom) {
+      assert.equal(entree.nom_commercial, null, `${numero.valeur} : le nom commercial est caché`);
+    }
   });
+  const categorie2 = partielles.map((numero) => page.Services.insee.etablissement(numero.valeur)).filter((entree) => entree.categorie_juridique.startsWith('2'));
+  assert.deepEqual(simple(categorie2.map((entree) => [entree.siret, entree.categorie_juridique, entree.enseigne, entree.nom_commercial, entree.etat])),
+    [['00102938800012', '2110', null, null, 'actif']], 'une unité fictive de catégorie 2 en diffusion partielle');
 });
 
 test('répertoire Sirene simulé : un SIRET en deux entrées arrête le chargement', () => {
@@ -147,7 +176,7 @@ test('répertoire Sirene simulé : etablissement(siret) rend l\'entrée gelée d
   const entree = insee.etablissement(REPERTOIRE.A3);
   assert.equal(Object.isFrozen(entree), true);
   assert.deepEqual({ ...entree }, {
-    siret: REPERTOIRE.A3, categorie_juridique: '5710', enseigne: 'CAVE DU MONDE', adresse: '5 place des Terreaux', complement_adresse: null, code_postal: '69001', code_commune: '69381', ville: 'Lyon',
+    siret: REPERTOIRE.A3, categorie_juridique: '5710', enseigne: 'CAVE DU MONDE', nom_commercial: null, adresse: '5 place des Terreaux', complement_adresse: null, code_postal: '69001', code_commune: '69381', ville: 'Lyon',
     code_activite: '47.25Z', nomenclature_activite: 'naf_rev2', etat: 'actif', diffusion_partielle: false,
   });
   assert.equal(insee.etablissement(REPERTOIRE.ferme).etat, 'ferme');
@@ -184,6 +213,50 @@ test('répertoire Sirene simulé : lectures() compte chaque lecture du répertoi
   insee.etablissements(SIRENS.A);
   insee.etablissements('pas un SIREN');
   assert.equal(insee.lectures(), 5);
+});
+
+test('répertoire Sirene simulé : la panne (le répertoire muet) n\'est permise qu\'en mode test ; muet, chaque lecture compte et lève une ErreurTechnique de motif service_muet ; il répond de nouveau ensuite', () => {
+  const page = chargerLaPage({ repertoire: REPERTOIRE_DU_MONDE });
+  const { insee } = page.Services;
+  for (const etat of [true, false]) {
+    assert.throws(() => insee.panne(etat), (erreur) => {
+      assert.deepEqual([erreur.name, erreur.detail.motif], ['ErreurTechnique', 'services']);
+      assert.match(erreur.message, /la panne n'est permise qu'en mode test/u);
+      return true;
+    }, 'hors du mode test, la panne est refusée');
+  }
+  assert.equal(insee.etablissement(REPERTOIRE.A3).siret, REPERTOIRE.A3, 'hors du mode test, le répertoire répond');
+  page.Services.autoriserLeModeTest();
+  for (const etat of ['oui', 1, null, undefined]) {
+    assert.throws(() => insee.panne(etat), /la panne reçoit true ou false/u);
+  }
+  insee.panne(true);
+  const avant = insee.lectures();
+  for (const lecture of [() => insee.etablissement(REPERTOIRE.A3), () => insee.etablissement(REPERTOIRE.inconnu), () => insee.etablissements(SIRENS.A)]) {
+    assert.throws(lecture, (erreur) => {
+      assert.deepEqual([erreur.name, erreur.detail.motif], ['ErreurTechnique', 'service_muet']);
+      return true;
+    });
+  }
+  assert.equal(insee.lectures() - avant, 3, 'muet, chaque lecture compte');
+  insee.panne(false);
+  assert.equal(insee.etablissement(REPERTOIRE.A3).siret, REPERTOIRE.A3, 'la panne finie, il répond');
+  assert.ok(insee.etablissements(SIRENS.A).length > 0);
+});
+
+test('répertoire Sirene simulé : muet, la façade des écrans rend une liste vide, sans erreur, au compte qui peut créer un établissement', async () => {
+  const plateau = await ouvrirUnePage({ session: 'P@societe' });
+  const { page } = plateau;
+  const sirets = (liste) => simple(liste).map((entree) => entree.siret);
+  const enService = sirets(page.SERVICES_DES_ECRANS.insee.etablissements());
+  assert.ok(enService.length > 0);
+  page.Services.autoriserLeModeTest();
+  page.Services.insee.panne(true);
+  const muette = page.SERVICES_DES_ECRANS.insee.etablissements();
+  assert.deepEqual(sirets(muette), []);
+  assert.equal(Object.isFrozen(muette), true);
+  page.Services.insee.panne(false);
+  assert.deepEqual(sirets(page.SERVICES_DES_ECRANS.insee.etablissements()), enService, 'la panne finie, la liste revient');
 });
 
 test('répertoire Sirene simulé : les écrans n\'en lisent que la liste des établissements actifs du SIREN de la société de leur session, sans argument, au seul compte qui peut créer un établissement', async () => {

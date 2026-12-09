@@ -154,7 +154,6 @@ A.cabtva = affichage(ds => { S.scrollTo = 'credit-de-tva'; go({ v: 'dos', d: ds.
 /* ------------------------------------------------------------------ « Clients » : la liste, qui ouvre le dossier */
 const filtreClientsCab = () => (S.cclf = S.cclf || { q: '', f: 'tous' });
 const FILTRES_CCL = [['tous', 'Tous'], ['lies', 'Reliés'], ['attente', 'En attente de liaison'], ['sans', 'Non reliés']];
-const sansAccents = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 function etatDuLien(d) {
   const L = S.L[d] || {};
   if (L.st === 'liee') return 'lies';
@@ -197,7 +196,7 @@ function equipeDuClientHtml(d) {
 }
 function ligneClientCab(d, q) {
   const D = DOS[d], r = esc(JSON.stringify(D.onb ? { v: 'dos', d, t: 'onb' } : { v: 'dos', d, t: 'syn' }));
-  const cle = sansAccents([d, D.nom, D.court, D.siren, String(D.siren || '').replace(/\s/g, ''), villeClient(d), D.act, D.dir ? pname(D.dir) : '', D.dirn].filter(Boolean).join(' '));
+  const cle = pnorm([d, D.nom, D.court, D.siren, String(D.siren || '').replace(/\s/g, ''), villeClient(d), D.act, D.dir ? pname(D.dir) : '', D.dirn].filter(Boolean).join(' '));
   const vu = !q || q.split(/\s+/).every(w => cle.includes(w));
   return `<li class="ccl-r" data-a="go" data-r="${r}" data-client="${d}" data-lien="${etatDuLien(d)}" data-q="${esc(cle)}"${vu ? '' : ' hidden'}>
     <div class="ccl-id"><span class="dcode c-${D.color} ccl-code" aria-hidden="true">${d}</span><div class="ccl-nm"><button type="button" class="ccl-nom" data-a="go" data-r="${r}">${esc(D.nom)}</button><small title="${esc(D.act || '')}">${esc(D.act || '')}</small></div></div>
@@ -221,13 +220,13 @@ function invitationsEtDemandesHtml() {
   return fiSec(`${hi('mail', 24)} Invitations et demandes`, corps || '<p class="pg-gris">Aucune invitation ni demande en cours.</p>', { id: 'invitations-et-demandes', cls: 'ccl-inv' });
 }
 function pgClientsCab(r = {}) {
-  const F_ = filtreClientsCab(), prop = estProprietaireCab(), tous = clientsDuCabinet(), q = sansAccents(F_.q.trim());
+  const F_ = filtreClientsCab(), prop = estProprietaireCab(), tous = clientsDuCabinet(), q = pnorm(F_.q.trim());
   const L = tous.filter(d => F_.f === 'tous' || etatDuLien(d) === F_.f);
   const filtres = `<div class="ccl-f" role="group" aria-label="Afficher">${FILTRES_CCL.map(([k, l]) => `<button type="button" class="pc-mois-b${F_.f === k ? ' on' : ''}" data-a="cclf" data-f="${k}" aria-pressed="${F_.f === k}">${l}</button>`).join('')}</div>`;
   const rech = `<label class="ccl-q">${hi('search', 18)}<input type="search" data-i="cclq" value="${esc(F_.q)}" placeholder="Nom, code, SIREN, ville, dirigeant" aria-label="Rechercher un client"></label>`;
   const tete = `<div class="ccl-h" aria-hidden="true"><span>Client</span><span>Espace client</span><span>Novembre</span><span>TVA</span><span>Prochaine échéance</span><span>Équipe</span><span></span></div>`;
   const rien = !tous.length ? (prop ? 'Aucun client pour le moment : créez-en un, ou invitez-le par son SIREN.' : 'Le propriétaire du cabinet compose l’équipe de chaque client : les vôtres apparaîtront ici.') : 'Aucun client dans ce filtre.';
-  const lignes = L.map(d => ligneClientCab(d, q)), visibles = L.filter(d => !q || q.split(/\s+/).every(w => sansAccents([d, DOS[d].nom, DOS[d].court, DOS[d].siren, String(DOS[d].siren || '').replace(/\s/g, ''), villeClient(d), DOS[d].act, DOS[d].dir ? pname(DOS[d].dir) : '', DOS[d].dirn].filter(Boolean).join(' ')).includes(w))).length;
+  const lignes = L.map(d => ligneClientCab(d, q)), visibles = L.filter(d => !q || q.split(/\s+/).every(w => pnorm([d, DOS[d].nom, DOS[d].court, DOS[d].siren, String(DOS[d].siren || '').replace(/\s/g, ''), villeClient(d), DOS[d].act, DOS[d].dir ? pname(DOS[d].dir) : '', DOS[d].dirn].filter(Boolean).join(' ')).includes(w))).length;
   const liste = L.length ? `<ul class="ccl-l" data-liste-des-clients>${lignes.join('')}</ul><p class="ccl-vide" data-ccl-vide${visibles ? ' hidden' : ''}>Aucun client ne correspond à « ${esc(F_.q)} ».</p>` : `<p class="ccl-vide">${rien}</p>`;
   let h = fiSec('', `<div class="ccl-bar">${rech}${filtres}</div><div class="ccl">${L.length ? tete : ''}${liste}</div>`, { cls: 'ccl-sec' });
   if (prop) h += invitationsEtDemandesHtml();
@@ -242,7 +241,7 @@ function pgClientsCab(r = {}) {
 A.cclf = affichage(ds => { filtreClientsCab().f = ds.f; render(); });
 I.cclq = affichage(el => {
   const F_ = filtreClientsCab(); F_.q = el.value;
-  const q = sansAccents(el.value.trim()); let n = 0;
+  const q = pnorm(el.value.trim()); let n = 0;
   document.querySelectorAll('[data-liste-des-clients] [data-client]').forEach(li => { const ok = !q || q.split(/\s+/).every(w => li.dataset.q.includes(w)); li.hidden = !ok; if (ok) n++; });
   const v = document.querySelector('[data-ccl-vide]'); if (v) { v.hidden = n > 0; v.textContent = 'Aucun client ne correspond à « ' + el.value + ' ».'; }
 });

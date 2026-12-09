@@ -75,9 +75,11 @@ const { ouvrir } = require('./m1-outils');
           (html.match(/(?<![0-9])[0-9]{8}(?![0-9])/gu) || []).filter(n => !valeurs.has(n)).forEach(n => ecarts.push('nombre de huit chiffres qui n’est pas un identifiant lisible : ' + n));
           /* Chaque identifiant montré l'est sur la carte ou la fiche de son compte ; chaque carte et chaque fiche d'un compte lisible le montre. */
           app.querySelectorAll('[aria-label="Identifiant"]').forEach(el => {
-            const carte = el.closest('.carte-membre'), proprietaire = el.closest('.carte-proprietaire'), compte = carte ? carte.dataset.uuid : proprietaire ? s.compte : fiche;
+            const carte = el.closest('.carte-membre, #liste-des-comptes tbody tr'), proprietaire = el.closest('.carte-proprietaire'), compte = carte ? carte.dataset.uuid : proprietaire ? s.compte : fiche;
             if (compte === null || attendus.get(compte) !== el.textContent) ecarts.push('identifiant ' + el.textContent + ' montré pour ' + compte); else montres.add(compte);
           });
+          const dansLesLignes = [...app.querySelectorAll('#liste-des-comptes tbody tr')];
+          dansLesLignes.filter(l => attendus.has(l.dataset.uuid)).forEach(l => { const el = l.querySelector('[aria-label="Identifiant"]'); if (!el || el.textContent !== attendus.get(l.dataset.uuid)) ecarts.push('la ligne de ' + l.cells[0].textContent + ' ne montre pas son identifiant'); });
           dansLesCartes.filter(c => attendus.has(c.dataset.uuid)).forEach(c => { const el = c.querySelector('[aria-label="Identifiant"]'); if (!el || el.textContent !== attendus.get(c.dataset.uuid)) ecarts.push('la carte de ' + c.getAttribute('aria-label') + ' ne montre pas son identifiant'); });
           if (fiche !== null && attendus.has(fiche) && !app.querySelector('[aria-label="Identifiant"]')) ecarts.push('la fiche ' + fiche + ' ne montre pas son identifiant');
         };
@@ -113,9 +115,9 @@ const { ouvrir } = require('./m1-outils');
     t.expect(/Répertoire Sirene/.test(await t.texte()), 'la fiche d’un établissement s’ouvre');
     await page.evaluate(() => { S.route[S.per] = { v: 'soc', t: 'roles' }; render(); });
     const lien = await page.$('main [data-a="go"][data-r*=\'"x"\']');
-    t.expect(lien !== null, 'Comptes : chaque carte mène à la fiche de son compte');
+    t.expect(lien !== null, 'Comptes : chaque ligne mène à la fiche de son compte');
     if (lien !== null) {
-      const nom = await page.evaluate(l => l.closest('.carte-membre').getAttribute('aria-label'), lien);
+      const nom = await page.evaluate(l => l.closest('tr').cells[0].textContent, lien);
       await lien.click(); await t.attendre();
       t.expect(await page.evaluate(n => document.querySelector('main h1') !== null && document.querySelector('main h1').textContent === n, nom), 'la fiche du compte « ' + nom + ' » s’ouvre sur son nom');
     }
@@ -184,6 +186,26 @@ const { ouvrir } = require('./m1-outils');
     await t.attendre(); await page.waitForTimeout(80);
     const apresLaReinitialisation = await lus(), attendu = await page.evaluate(() => Messages.texte('demonstration.reinitialisee', {}));
     t.expect(apresLaReinitialisation.length === 1 && apresLaReinitialisation[0] === attendu, '« Réinitialiser » : #toasts ne contient que sa confirmation (' + JSON.stringify(apresLaReinitialisation) + ')');
+  });
+
+  await t.step('« Qui regarde » passe par le même gardien que les gestes : la page est occupée pendant la demande, et une erreur du code dit la phrase générique du catalogue, le détail va à la console, la page est libérée', async () => {
+    await t.aller('cferrand', { v: 'acc' });
+    const uuid = await page.evaluate(() => Demonstration.comptes().find(c => c.nom === 'L. Marchand').uuid);
+    await t.clic('[data-a="who"]');
+    const occupee = await page.evaluate(u => new Promise(resolve => { document.querySelector(`[data-qui-compte="${u}"]`).click(); resolve(document.body.hasAttribute('data-occupe')); }), uuid);
+    await t.attendre();
+    t.expect(occupee && await page.evaluate(u => Session.courante().compte === u, uuid) && !(await t.existe('body[data-occupe]')), '« Qui regarde » : la page est occupée pendant la demande, puis libérée, et le compte est connecté');
+    await t.aller('cferrand', { v: 'acc' });
+    const avant = t.erreurs.length;
+    await page.evaluate(() => { window.__renduDAvant = render; document.querySelectorAll('#toasts .toast').forEach(x => x.remove()); render = () => { throw new Error('panne du rendu'); }; });
+    await t.clic('[data-a="who"]');
+    await page.evaluate(u => document.querySelector(`[data-qui-compte="${u}"]`).click(), uuid);
+    await page.waitForFunction(() => !document.body.hasAttribute('data-occupe') && document.querySelectorAll('#toasts .toast').length > 0, null, { timeout: 5000 });
+    const phrase = await page.evaluate(() => Messages.texte('refus.base.structure', {})), toast = await t.toast(), consignes = t.erreurs.splice(avant);
+    await page.evaluate(() => { render = window.__renduDAvant; });
+    t.expect(toast.includes(phrase) && !/panne/.test(toast), 'une erreur du rendu : l’écran dit « ' + toast.slice(0, 80) + ' »');
+    t.expect(consignes.length >= 1 && consignes.some(c => /erreur d’un geste/.test(c)), 'le détail va à la console (' + consignes.join(' | ').slice(0, 140) + ')');
+    t.expect(!(await t.existe('body[data-occupe]')), 'la page n’est plus occupée après l’échec');
   });
 
   t.bilan(); await t.fermer();

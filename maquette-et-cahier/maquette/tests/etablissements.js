@@ -94,15 +94,15 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
     await remplir(nics.invalide, 'CAP');
     await page.fill('#champ-adr', '');
     await t.clic('[data-a="m1etape"][data-vers="2"]');
-    t.expect(/^commune lue au répertoire Sirene à la création/.test(await t.texte('.rappel-choix__ligne')), 'étape Activités : sans voie tapée, la ligne dit que la commune se lit au répertoire, sans virgule seule');
+    t.expect(/^NIC inconnu du répertoire Sirene/.test(await t.texte('.rappel-choix__ligne')), 'étape Activités : sans voie tapée, la ligne dit que le NIC est inconnu du répertoire, sans virgule seule');
     t.expect(await t.compter('.rappel-choix__marques .pastille--contour') === 0 && !/Proposées d’après le code d’activité/.test(await t.texte()), 'étape Activités : sans code d’activité du répertoire, ni pastille vide ni phrase sans suite');
-    t.expect(/Lu au répertoire Sirene à la création/.test(await t.texte('.rappel-choix')) && !/Métropole/.test(await t.texte('.rappel-choix')), 'étape Activités : le territoire d’un NIC saisi se lit au répertoire, jamais la métropole par défaut');
+    t.expect(/Inconnu du répertoire Sirene/.test(await t.texte('.rappel-choix')) && !/Métropole/.test(await t.texte('.rappel-choix')), 'étape Activités : le territoire d’un NIC inconnu du répertoire est dit inconnu, jamais la métropole par défaut');
     await t.clic('[data-a="m1etape"][data-vers="1"]');
     t.expect(await page.inputValue('#champ-nic') === nics.invalide && await page.inputValue('#champ-adr') === '', 'retour à l’étape 1 : les saisies sont gardées');
     await page.fill('#champ-adr', '8 rue des Capucins');
     t.expect(await t.sansAppel(jusqueAuRecapitulatif), 'Saisir un NIC : les trois étapes suivantes sans appel');
     const recapitulatif = await t.texte();
-    t.expect(/Cave des Capucins/.test(recapitulatif) && /8 rue des Capucins, commune lue au répertoire Sirene à la création/.test(recapitulatif) && /Lu au répertoire Sirene à la création/.test(recapitulatif) && !/Métropole|France métropolitaine/i.test(recapitulatif), 'récapitulatif : le nom, la voie tapée, et le territoire lu au répertoire à la création, sans métropole par défaut');
+    t.expect(/Cave des Capucins/.test(recapitulatif) && /8 rue des Capucins, NIC inconnu du répertoire Sirene/.test(recapitulatif) && /Inconnu du répertoire Sirene/.test(recapitulatif) && !/Métropole|France métropolitaine/i.test(recapitulatif), 'récapitulatif : le nom, la voie tapée, et le territoire dit inconnu du répertoire, sans métropole par défaut');
     await t.remettre();
     await t.clic('[data-a="m1creer"]');
     t.expect((await page.evaluate(() => __piliqi.compteur.lire().map(a => a.geste))).join() === 'etablissement.creer', 'NIC invalide : un appel etablissement.creer');
@@ -135,6 +135,39 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
     t.expect(/Cave des Capucins/.test(await t.texte()) && /47\.11G/.test(await t.texte()) && /NAF 2025/.test(await t.texte()), 'NIC en diffusion partielle : la fiche de l’établissement créé, son code d’activité et sa nomenclature');
   });
 
+  await t.step('« Saisir un NIC » : l’adresse d’un NIC tapé vient de la liste du répertoire lue à l’ouverture, sans aucune requête ; un NIC inconnu est dit à l’écran, et le serveur le refuse', async () => {
+    const NIC_PARTIEL = '00095';
+    const inconnu = await page.evaluate(() => {
+      const siren = String(Lire.parUuid('societes', qui().societe).siren), luhn = siret => [...siret].reverse().reduce((somme, c, i) => { let n = +c; if (i % 2 === 1) { n *= 2; if (n > 9) n -= 9; } return somme + n; }, 0) % 10 === 0;
+      const connus = new Set(Services.insee.etablissements().map(x => x.siret.slice(9))), pris = new Set(Lire.ici('etablissements').map(e => e.siret.slice(9)));
+      for (let n = 1; n < 99999; n++) { const nic = String(n).padStart(5, '0'); if (!connus.has(nic) && !pris.has(nic) && luhn(siren + nic) && nic !== '00087') return nic; }
+      return null;
+    });
+    await t.aller('cferrand', LISTE);
+    await t.clic('[data-a="m1nouveau"]'); await t.clic('label.tuile-sirene--saisie');
+    const requetes = [];
+    const compter = r => requetes.push(r.url());
+    page.on('request', compter);
+    await t.remettre();
+    await page.fill('#champ-nic', NIC_PARTIEL);
+    t.expect(/Trouvé au répertoire Sirene : Villeurbanne \(69266\), en diffusion partielle\./.test(await t.texte('#etat-nic')), 'NIC en diffusion partielle tapé : l’écran dit sa commune, lue dans la liste (' + await t.texte('#etat-nic') + ')');
+    await page.fill('#champ-adr', '8 rue des Capucins'); await page.fill('#champ-cp', '69100'); await page.fill('#champ-nom', 'Cave des Capucins'); await page.fill('#champ-code', 'CAP');
+    await t.clic('[data-a="m1etape"][data-vers="2"]');
+    t.expect(/^8 rue des Capucins, 69100 Villeurbanne/.test(await t.texte('.rappel-choix__ligne')) && /Métropole/.test(await t.texte('.rappel-choix')), 'étape Activités : l’adresse tapée et la commune de la liste, le territoire de sa commune (' + await t.texte('.rappel-choix__ligne') + ')');
+    await t.clic('[data-a="m1etape"][data-vers="1"]');
+    await page.fill('#champ-nic', inconnu);
+    t.expect(/n’est pas parmi les établissements actifs du répertoire Sirene de votre SIREN : la création sera refusée/.test(await t.texte('#etat-nic')), 'NIC inconnu tapé : l’écran le dit (' + await t.texte('#etat-nic') + ')');
+    await page.fill('#champ-nic', '12');
+    t.expect(await t.texte('#etat-nic') === '', 'moins de cinq chiffres : rien à dire');
+    page.off('request', compter);
+    t.expect(requetes.filter(u => !u.startsWith('data:') && !u.startsWith('blob:')).length === 0 && (await page.evaluate(() => __piliqi.compteur.lire().length)) === 0, 'saisie, adresse et étapes : aucune requête réseau, aucun appel au serveur (' + requetes.join(' | ').slice(0, 120) + ')');
+    await page.fill('#champ-nic', inconnu); await page.fill('#champ-code', 'ZQ1');
+    await page.fill('#champ-adr', ''); await page.fill('#champ-cp', '');
+    for (const v of [2, 3, 4]) await t.clic(`[data-a="m1etape"][data-vers="${v}"]`);
+    await t.remettre(); await t.clic('[data-a="m1creer"]');
+    t.expect((await page.evaluate(() => __piliqi.compteur.lire().map(a => a.geste))).join() === 'etablissement.creer' && /inconnu au répertoire Sirene/.test(await t.texte('#alerte-assistant')) && await t.lire('etablissements', { code: 'ZQ1' }) === 0, 'le NIC inconnu : le serveur le refuse, rien n’est écrit');
+  });
+
   await t.step('fiche en diffusion partielle : la voie, le complément et le code postal se modifient, la commune jamais', async () => {
     const cap = await t.uuidDe('CAP'), lyo = await t.uuidDe('LYO');
     const FICHE = { v: 'soc', t: 'etabs', x: cap };
@@ -155,6 +188,8 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
     await t.clic('#f-m1adresse button[type=submit]');
     t.expect((await page.evaluate(() => __piliqi.compteur.lire().map(a => a.geste))).join() === 'etablissement.modifier' && /pas dans le même territoire que la commune/.test(await t.texte('#alerte-adresse')), 'code postal de la Martinique pour une commune de la métropole : un appel, l’alerte du catalogue dans la carte');
     t.expect(await t.lire('etablissements', { code: 'CAP', code_postal: '69120' }) === 1, 'code postal refusé : rien n’est écrit');
+    const cle = await page.evaluate(async u => { const r = await serveur('etablissement.modifier', { etablissement: u, code_postal: '97200' }); return r.ok ? 'ok' : r.refus.cle_message; }, cap);
+    t.expect(cle === 'refus.etablissements.commune_et_code_postal' && await page.evaluate(k => document.getElementById('alerte-adresse').innerText.replace(/\s+/g, ' ').trim().includes(Messages.texte(k, {})), cle), 'code postal de la Martinique : la clé exacte du refus du serveur est refus.etablissements.commune_et_code_postal, et l’alerte de la carte dit son texte (' + cle + ')');
     await page.fill('#champ-code-postal', '');
     await t.clic('#f-m1adresse button[type=submit]');
     t.expect(/Le code postal compte 5 chiffres/.test(await t.texte('#alerte-adresse')) && await t.lire('etablissements', { code: 'CAP', code_postal: '69120' }) === 1, 'code postal effacé : l’alerte du catalogue, rien n’est écrit');
@@ -196,14 +231,14 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
     const lus = await page.evaluate(() => [
       { commune: '98735', cp: '98714' }, { commune: '', cp: '98000' }, { commune: '', cp: '98800' }, { commune: '98611', cp: '98600' }, { commune: '', cp: '00100' }, { commune: '', cp: '' },
       { commune: '2C001', cp: '' }, { commune: '97801', cp: '97150' }, { commune: '', cp: '97150' }, { commune: '2a004', cp: '20000' }, { commune: '', cp: '20200' },
-      { commune: '69381', cp: '69001' }, { commune: '97302', cp: '97300' }, { commune: '97502', cp: '97500' }, { saisie: true },
+      { commune: '69381', cp: '69001' }, { commune: '97302', cp: '97300' }, { commune: '97502', cp: '97500' }, { saisie: true }, { saisie: true, connu: true, commune: '69266' },
     ].map(e => [e.saisie ? null : territoireDeLEntreeM1(e), libelleDuTerritoireM1(e)]));
     const HORS = 'Hors des territoires de PILIQI';
     t.expect(JSON.stringify(lus) === JSON.stringify([
       [null, HORS], [null, HORS], [null, HORS], [null, HORS], [null, HORS], [null, HORS],
       [null, HORS], ['saint_martin', 'Saint-Martin'], ['saint_martin', 'Saint-Martin'], ['corse', 'Corse'], ['corse', 'Corse'],
-      ['metropole', 'Métropole'], ['guyane', 'Guyane'], ['saint_pierre_et_miquelon', 'Saint-Pierre-et-Miquelon'], [null, 'Lu au répertoire Sirene à la création'],
-    ]), 'territoire montré : Polynésie, Monaco, Nouvelle-Calédonie, Wallis-et-Futuna, codes illisibles hors de PILIQI ; Saint-Martin, Corse, métropole, Guyane et Saint-Pierre-et-Miquelon lus en entier ; un NIC saisi lu au répertoire (' + JSON.stringify(lus) + ')');
+      ['metropole', 'Métropole'], ['guyane', 'Guyane'], ['saint_pierre_et_miquelon', 'Saint-Pierre-et-Miquelon'], [null, 'Inconnu du répertoire Sirene'], [null, 'Métropole'],
+    ]), 'territoire montré : Polynésie, Monaco, Nouvelle-Calédonie, Wallis-et-Futuna, codes illisibles hors de PILIQI ; Saint-Martin, Corse, métropole, Guyane et Saint-Pierre-et-Miquelon lus en entier ; un NIC tapé absent de la liste du répertoire dit inconnu, un NIC tapé de la liste a le territoire de sa commune (' + JSON.stringify(lus) + ')');
   });
 
   await t.step('création : « Continuer » sans choix dit pourquoi, sans appel', async () => {
@@ -232,6 +267,7 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
     await t.remettre();
     await t.clic('#f-m1activites button[type=submit]');
     t.expect(await t.existe('#modal .fenetre--retrait') && /Autorisations qui seront retirées/.test(await t.texte('#modal')), 'retrait : la fenêtre liste les comptes et leurs autorisations');
+    t.expect(await t.texte('#modal [data-a="m1activitesok"]') === 'Décocher et retirer ces autorisations', 'retrait : le bouton de confirmation dit exactement « Décocher et retirer ces autorisations »');
     t.expect((await page.evaluate(() => __piliqi.compteur.lire())).length === 0, 'retrait : la fenêtre s’ouvre sans appel au serveur');
     t.expect(await t.sansAppel(async () => { await t.clic('#modal [data-a="m1fermerfenetre"]'); }), 'retrait : Annuler, zéro appel');
     t.expect(await t.lire('etablissements', { code: 'LYO', revente_articles: true }) === 1, 'retrait annulé : la base est inchangée');

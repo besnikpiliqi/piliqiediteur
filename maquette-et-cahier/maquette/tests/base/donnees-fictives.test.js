@@ -237,3 +237,15 @@ test('le journal et les notifications nomment leurs cibles par leur nom polymorp
   assert.ok(avant.length > 0, 'la démonstration montre une nomination à annuler');
   avant.forEach((affectation) => assert.ok(uuidsDesComptes.has(affectation.avant_la_nomination.nomme_par), 'nomme_par est l\'uuid d\'un compte'));
 });
+
+test('L. Ferrand, administratrice de Fort-de-France seul, a « Établissements : gérer » et « Accès : redonner », sans l\'accès à tous (décision C5)', () => {
+  const page = chargerLaPage();
+  const lignes = lignesDe(page);
+  const ferrand = lignes.users.find((compte) => compte.name === 'L. Ferrand');
+  assert.equal(ferrand.role_societe, 'administrateur');
+  assert.deepEqual(lignes.autorisations_societe.filter((ligne) => ligne.user_id === ferrand.id).map((ligne) => ligne.autorisation).sort(), ['societe.acces.redonner', 'societe.etablissements.gerer']);
+  const affectations = lignes.affectations.filter((ligne) => ligne.user_id === ferrand.id);
+  assert.equal(affectations.length, 1, 'une seule affectation : sa sélection, jamais l\'accès à tous');
+  assert.notEqual(affectations[0].etablissement_id, null);
+  assert.equal(lignes.etablissements.find((etablissement) => etablissement.id === affectations[0].etablissement_id).code, 'FDF');
+});

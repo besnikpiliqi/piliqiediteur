@@ -1,7 +1,12 @@
 // Gestes du panneau d'un établissement, cliqués comme une personne : caisse, devis, facture, avoir, paiement, caisses, clôture, achats, équipe, réglages.
 const { chromium } = require('playwright');
+const path = require('node:path');
+const fs = require('node:fs');
 (async () => {
-  const [file, outdir] = process.argv.slice(2);
+  const [file, sortie] = process.argv.slice(2);
+  /* Sans dossier de sortie donné, les captures vont dans maquette/out, jamais dans un dossier « undefined ». */
+  const outdir = sortie || path.join(__dirname, '..', 'out');
+  fs.mkdirSync(outdir, { recursive: true });
   const b = await chromium.launch(); const page = await b.newPage({ viewport: { width: 1440, height: 900 }, acceptDownloads: true });
   const errs = [], ok = [];
   page.on('pageerror', e => errs.push('pageerror: ' + e.message)); page.on('console', m => { if (m.type() === 'error') errs.push('console: ' + m.text()); });

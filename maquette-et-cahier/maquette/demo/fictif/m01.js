@@ -133,7 +133,7 @@ FICTIF.ajouter('m01', (jourAncre, graine, deja, outils) => {
     { cle: 'cguerin', soc: '0655', nom: 'C. Guérin', role: 'membre', ident: '38926401', etab: 'NTE', roleEtab: 'vendeur', par: 'jmasson', derniere: [1, '18:20:00'] },
     { cle: 'lrobin', soc: '0655', nom: 'L. Robin', role: 'membre', ident: '72150843', etab: 'NTE', roleEtab: 'observateur', par: 'jmasson', mdpId: true, derniere: null },
     { cle: 'cferrand', soc: '0702', nom: 'C. Ferrand', role: 'proprietaire', email: 'c.ferrand@maison-ferrand.example', ident: '35719046', derniere: [0, '06:44:00'] },
-    { cle: 'lferrand', soc: '0702', nom: 'L. Ferrand', role: 'administrateur', ident: '80264137', selection: ['FDF'], par: 'cferrand', derniere: [1, '13:05:00'], casesDeSociete: ['societe.acces.redonner'] },
+    { cle: 'lferrand', soc: '0702', nom: 'L. Ferrand', role: 'administrateur', ident: '80264137', selection: ['FDF'], par: 'cferrand', derniere: [1, '13:05:00'], casesDeSociete: ['societe.etablissements.gerer', 'societe.acces.redonner'] },
     { cle: 'mjoseph', soc: '0702', nom: 'M. Joseph', role: 'membre', ident: '46091825', etab: 'LYO', roleEtab: 'responsable', par: 'cferrand', derniere: [0, '07:31:00'], extra: ['documents.telecharger'] },
     { cle: 'plucien', soc: '0702', nom: 'P. Lucien', role: 'membre', ident: '23758019', etab: 'FDF', roleEtab: 'responsable', par: 'cferrand', derniere: [1, '16:55:00'] },
     { cle: 'jmarierose', soc: '0702', nom: 'J. Marie-Rose', role: 'membre', ident: '67402981', etab: 'FDF', roleEtab: 'vendeur', par: 'cferrand', derniere: [1, '17:12:00'] },

@@ -531,7 +531,9 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - les jetons de couleur de `REPRODUIRE.md`, en clair et en sombre ;
   - la carte d'erreur métier : une alerte claire, en français, qui dit pourquoi le geste est refusé, jamais une erreur technique ;
   - aucun nombre dans un menu (S158) ;
-  - Ctrl K : la palette liste les écrans permis au compte, sans appel au serveur, sans chercher de fiches.
+  - Ctrl K : la palette liste les écrans permis au compte, sans appel au serveur, sans chercher de fiches ;
+  - une seule fonction de fenêtre pour toute fenêtre de PILIQI (le composant commun, jamais une fenêtre qui gère son clavier à elle) : à l'ouverture, le focus va au premier champ, sinon au premier bouton ; Tab et Maj+Tab tournent dans la fenêtre sans en sortir (un groupe de boutons radio n'est qu'un arrêt) ; Échap la ferme comme son bouton « Annuler » ou « Fermer », sauf pendant l'envoi d'un geste ; à la fermeture, le focus revient au bouton qui l'a ouverte, ou au titre de la page quand ce bouton n'existe plus ; ouvrir et fermer ne demandent rien au serveur (maquette : `app-ui.js`, « les fenêtres au clavier ») ;
+  - une fiche affichée se relit par son uuid avant d'ouvrir une fenêtre ou d'envoyer un geste : absente de la portée, la page du catalogue « Page introuvable » ou le refus du catalogue du geste, jamais l'erreur technique (`cahier/6`, « Fiche relue avant d'agir »).
 - **Règles appliquées** : `ecrans.md` en entier, dont « Écrans : une erreur métier », « Aucune page ne charge rien d'un autre site », « Aucun formulaire ne part vers un autre site », « Aucun écran n'utilise une classe de style absente », « Chaque écran, chaque fenêtre, chaque menu déroulant ouvert », « Le menu de l'espace de la société ne montre à un administrateur » ; `isolation-et-lectures.md`, « Espace d'administration ».
 - **Tests** :
   - chaque panneau refuse un locataire d'une autre société et un locataire inexistant, avec la même page « Page introuvable » ;
@@ -540,6 +542,9 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - aucune page ne demande une ressource d'un autre site (le test en navigateur liste les requêtes) ;
   - contraste AA de chaque couleur, en clair et en sombre ;
   - navigateur : ouvrir et fermer le menu, basculer clair et sombre, ouvrir Ctrl K, filtrer ses écrans, ouvrir une bulle : zéro requête pour chacun ; choisir un écran dans Ctrl K ouvre sa page ;
+  - navigateur, les fenêtres (le test de la maquette est `tests/fenetres-clavier.js`) : pour « Rôle et autorisations », « Créer un administrateur », une fenêtre de mot de passe et la fenêtre d'un composant commun, le focus à l'ouverture, Tab et Maj+Tab qui tournent sans sortir (du dernier arrêt au premier et inversement), Échap qui ferme, Échap sans effet pendant l'envoi d'un geste puis qui ferme, le focus rendu au bouton ou au titre, zéro requête pour ouvrir et fermer ;
+  - navigateur, chaque geste d'affichage de chaque écran du module 1, pour chaque compte : zéro requête (`tests/affichage-zero-appel.js` : 752 gestes d'affichage essayés, un par gestionnaire distinct et par écran, les contrôles rangés dans un menu « ⋯ » d'abord ouverts) ;
+  - navigateur, deux onglets (`tests/deux-onglets.js`) : deux comptes dans deux onglets ne se mélangent pas, un geste de l'un est lu par l'autre sans rien faire, une carte périmée donne un refus du catalogue, un jeton rejoué depuis l'autre onglet rend le résultat enregistré (même contenu, même compte) ou est refusé ;
   - mise en page à la largeur d'un téléphone : les listes deviennent des cartes (S102) ; l'application PILIQI est le site ouvert sur un téléphone, et une photo se prend par le champ de fichier du navigateur (S160).
 - **Marques** :
   - « À revoir après une étude : S102, S104, S105, S106, S107, S108 » (règles des écrans à réécrire).

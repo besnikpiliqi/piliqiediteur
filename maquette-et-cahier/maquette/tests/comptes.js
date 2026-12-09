@@ -8,36 +8,47 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
   const { page } = t, EQUIPE = code => ({ v: 'm', g: code, t: 'equipe' }), appels = () => page.evaluate(() => __piliqi.compteur.lire().map(a => a.geste));
   /** Pour chaque carte de compte affichée : l'identifiant qu'elle montre, et celui que la base donne à son compte (tables de la base, jamais Lire). */
   const identifiantsDesCartes = () => page.evaluate(() => { const ids = new Map(__piliqi.lire('identifiants').map(i => [i.user_id, i.identifiant])); return [...document.querySelectorAll('.carte-membre')].map(c => { const u = __piliqi.lire('users').find(x => x.uuid === c.dataset.uuid), el = c.querySelector('[aria-label="Identifiant"]'); return { nom: u.name, montre: el ? el.textContent : null, base: ids.get(u.id) }; }); });
+  /** Pour chaque ligne de « Comptes » : le nom, l'identifiant qu'elle montre (null quand elle n'en montre pas), et celui que la base donne à son compte. */
+  const identifiantsDesLignes = () => page.evaluate(() => { const ids = new Map(__piliqi.lire('identifiants').map(i => [i.user_id, i.identifiant])); return [...document.querySelectorAll('#liste-des-comptes tbody tr')].map(l => { const u = __piliqi.lire('users').find(x => x.name === l.cells[0].textContent); const el = l.querySelector('[aria-label="Identifiant"]'); return { nom: u.name, montre: el ? el.textContent : null, base: ids.get(u.id) }; }); });
+  const LIGNES = '#liste-des-comptes tbody tr';
   /** L'identifiant d'un compte, lu dans les tables de la base. */
   const identifiantDe = nom => page.evaluate(n => { const u = __piliqi.lire('users').find(x => x.name === n); return __piliqi.lire('identifiants', { user_id: u.id })[0].identifiant; }, nom);
   /** Les huit chiffres de la page entière (texte, attributs, recherche), uuid ôtés. */
   const codeDeLaPage = () => page.evaluate(() => document.getElementById('app').outerHTML.replace(/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/giu, ''));
 
-  await t.step('Comptes : sept comptes lus à la base, filtres et recherche sans appel au serveur', async () => {
+  await t.step('Comptes : sept comptes lus à la base, tableau de la maquette unique, filtres et recherche sans appel au serveur', async () => {
     await t.aller('cferrand', { v: 'soc', t: 'roles' });
-    t.expect(await t.compter('.carte-membre') === 7, 'comptes : sept comptes de la société');
-    t.expect(await page.evaluate(() => [...document.querySelectorAll('.carte-membre')].every(c => /^[0-9a-f-]{36}$/.test(c.dataset.uuid))), 'comptes : chaque carte se désigne par son uuid');
-    const cartes = await identifiantsDesCartes();
-    t.expect(cartes.length === 7 && cartes.every(x => /^\d{8}$/.test(x.base) && x.montre === x.base), 'comptes : le propriétaire lit l’identifiant de chaque compte, sur sa carte (' + cartes.filter(x => x.montre !== x.base).map(x => x.nom).join(', ') + ')');
+    t.expect(await t.compter(LIGNES) === 7 && await t.existe('main .fi-ta') && !(await t.existe('.carte-membre')), 'comptes : sept comptes de la société, dans le tableau « fi-ta »');
+    t.expect(await page.evaluate(() => [...document.querySelectorAll('#liste-des-comptes tbody tr')].every(l => /^[0-9a-f-]{36}$/.test(l.dataset.uuid))), 'comptes : chaque ligne se désigne par son uuid');
+    const lignes = await identifiantsDesLignes();
+    t.expect(lignes.length === 7 && lignes.every(x => /^\d{8}$/.test(x.base) && x.montre === x.base), 'comptes : le propriétaire lit l’identifiant de chaque compte, dans son tableau (' + lignes.filter(x => x.montre !== x.base).map(x => x.nom).join(', ') + ')');
     const roux = await identifiantDe('D. Roux');
-    t.expect(await t.sansAppel(async () => { await page.fill('.champ-recherche input', roux); await page.waitForTimeout(100); }), 'recherche par identifiant : zéro appel');
-    t.expect(await t.visibles('.carte-membre') === 1 && await t.visibles('.carte-membre[aria-label="D. Roux"]') === 1, 'recherche par l’identifiant de D. Roux : sa carte seule');
-    await page.fill('.champ-recherche input', ''); await page.waitForTimeout(100);
-    t.expect(await t.sansAppel(async () => { await t.clic('.filtre[data-filtre="vendeur"]'); }), 'filtre « Vendeurs » : zéro appel');
-    t.expect(await t.visibles('.carte-membre') === 2, 'filtre « Vendeurs » : deux comptes');
-    t.expect(await t.sansAppel(async () => { await t.clic('.filtre[data-filtre="surveille"]'); }), 'filtre « À surveiller » : zéro appel');
-    t.expect(await t.sansAppel(async () => { await t.clic('.filtre[data-filtre="tout"]'); await page.fill('.champ-recherche input', 'Roux'); await page.waitForTimeout(100); }), 'recherche : zéro appel');
-    t.expect(await t.visibles('.carte-membre') === 1, 'recherche « Roux » : un compte');
+    t.expect(await t.sansAppel(async () => { await page.fill('.fi-ta .srch input', roux); await page.waitForTimeout(100); }), 'recherche par identifiant : zéro appel');
+    t.expect(await t.visibles(LIGNES) === 1 && /D\. Roux/.test(await page.evaluate(() => [...document.querySelectorAll('#liste-des-comptes tbody tr')].find(l => !l.hidden).cells[0].textContent)), 'recherche par l’identifiant de D. Roux : sa ligne seule');
+    await page.fill('.fi-ta .srch input', ''); await page.waitForTimeout(100);
+    t.expect(await t.sansAppel(async () => { await page.selectOption('[data-champ="role"]', 'vendeur'); }), 'filtre « Vendeur » : zéro appel');
+    t.expect(await t.visibles(LIGNES) === 2, 'filtre « Vendeur » : deux comptes');
+    await page.selectOption('[data-champ="role"]', 'administrateur');
+    t.expect(await t.visibles(LIGNES) === 1, 'filtre « Administrateur » : L. Ferrand seul');
+    await page.selectOption('[data-champ="role"]', '');
+    t.expect(await t.sansAppel(async () => { await page.selectOption('[data-champ="statut"]', 'retire'); }) && await t.visibles(LIGNES) === 0, 'filtre « Retiré » : zéro appel, aucun compte retiré');
+    await page.selectOption('[data-champ="statut"]', '');
+    t.expect(await t.sansAppel(async () => { await page.check('[data-champ="mdp"]'); }) && await t.visibles(LIGNES) >= 1, 'filtre « Mot de passe encore l’identifiant » : zéro appel');
+    t.expect(await page.evaluate(() => [...document.querySelectorAll('#liste-des-comptes tbody tr')].filter(l => !l.hasAttribute('data-ecarte')).every(l => l.dataset.mdp === '1')), 'filtre « Mot de passe encore l’identifiant » : seulement ces comptes');
+    await page.uncheck('[data-champ="mdp"]');
+    t.expect(await t.sansAppel(async () => { await page.fill('.fi-ta .srch input', 'Roux'); await page.waitForTimeout(100); }) && await t.visibles(LIGNES) === 1, 'recherche « Roux » : un compte, zéro appel');
   });
 
-  await t.step('fiche d’un compte : lue à la base, gestes dans le menu « ⋯ »', async () => {
+  await t.step('fiche d’un compte : style de la maquette unique, lue à la base, gestes en boutons de l’en-tête', async () => {
     const roux = await t.uuidDuCompte('D. Roux');
     await t.aller('cferrand', { v: 'soc', t: 'roles', x: roux });
-    t.expect(/D\. Roux/.test(await t.texte()) && /Vendeur/.test(await t.texte()) && /Encore son identifiant/.test(await t.texte()), 'fiche : nom, rôle, mot de passe encore son identifiant');
-    t.expect(await t.sansAppel(async () => { await t.clic('.menu-gestes__bouton'); }), 'menu « ⋯ » : zéro appel');
-    t.expect(/Nommer responsable/.test(await t.texte('.menu-gestes__liste')) && /Redonner l’accès/.test(await t.texte('.menu-gestes__liste')), 'fiche : « Nommer responsable » et « Redonner l’accès »');
+    t.expect(/D\. Roux/.test(await t.texte()) && /Vendeur/.test(await t.texte()) && /Encore l’identifiant/.test(await t.texte()) && await t.existe('main .fi-hd') && await t.existe('main .fi-sec'), 'fiche : nom, rôle, mot de passe encore l’identifiant, dans fiPage et fiSec');
+    const boutons = await page.evaluate(() => [...document.querySelectorAll('.fi-hd .acts [data-a]')].map(b => b.dataset.a));
+    t.expect(['m1droits', 'm1nommer', 'm1acces', 'm1statut'].every(a => boutons.includes(a)) && boutons.includes('m1adminrole') && !boutons.includes('m1adminmod') && !boutons.includes('m1transmettre'), 'fiche d’un vendeur : « Rôle et autorisations », « Nommer responsable », « Redonner l’accès », « Changer de rôle », suspendre et retirer, ni portée ni transmission de la propriété (' + boutons + ')');
+    t.expect(await t.sansAppel(async () => { await t.clic('[data-a="m1nommer"]'); }) && await t.existe('#modal .fenetre'), 'fiche : « Nommer responsable » ouvre sa fenêtre sans appel');
+    await t.clic('#modal [data-a="m1fermerfenetre"]');
     await t.aller('cferrand', { v: 'soc', t: 'roles', x: await t.uuidDuCompte('C. Ferrand') });
-    t.expect(!(await t.existe('.menu-gestes')), 'fiche du propriétaire : aucun geste sur son propre compte');
+    t.expect(!(await t.existe('.fi-hd .acts [data-a]')), 'fiche du propriétaire : aucun geste sur son propre compte');
   });
 
   await t.step('Équipe : cartes lues à la base, autorisations sur 51, filtres et recherche sans appel', async () => {
@@ -54,6 +65,8 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
     await page.fill('.champ-recherche input', ''); await page.waitForTimeout(100);
     t.expect(await t.sansAppel(async () => { await t.clic('.filtre[data-filtre="observateur"]'); }) && await t.visibles('.carte-membre') === 1, 'filtre « Observateurs » : une carte, zéro appel');
     t.expect(await t.sansAppel(async () => { await t.clic('.filtre[data-filtre="tout"]'); await t.clic('.carte-membre .menu-gestes__bouton'); }), 'menu « ⋯ » d’un compte : zéro appel');
+    const menu = await page.evaluate(() => { const d = document.querySelector('.carte-membre .menu-gestes'); return { ouvert: d.open, entrees: [...d.querySelectorAll('.menu-gestes__geste')].filter(e => e.getClientRects().length > 0).map(e => e.dataset.a || e.dataset.geste) }; });
+    t.expect(await t.visibles('.carte-membre') === 3 && menu.ouvert && menu.entrees.length >= 2, 'filtre « Tout » : les trois cartes reviennent ; le menu « ⋯ » est ouvert et montre ses gestes (' + menu.entrees.join(',') + ')');
   });
 
   await t.step('« Rôle et autorisations » : panneau lu à la base, cases et recherche sans appel, enregistrement par le serveur', async () => {
@@ -140,7 +153,7 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
 
   await t.step('créer un administrateur : accès à une sélection, jeton, refus sans établissement', async () => {
     await t.aller('cferrand', { v: 'soc', t: 'roles' });
-    const avantAdmin = await t.compter('.carte-membre');
+    const avantAdmin = await t.compter(LIGNES);
     t.expect(await t.sansAppel(async () => { await t.clic('[data-a="m1adminnew"]'); }), 'administrateur : la fenêtre s’ouvre sans appel');
     t.expect(/^[0-9a-f-]{36}$/.test(await page.inputValue('#modal [name=jeton]')), 'administrateur : un jeton dans la fenêtre');
     await t.remplir('#modal [name=nom]', 'A. Dupin');
@@ -148,17 +161,17 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
     await t.clic('#modal button[type=submit]');
     t.expect(/au moins un établissement|portée|établissement/i.test(await t.texte('#alerte-fenetre')), 'administrateur : sans établissement, refus clair');
     await t.clic('#modal input[name=etabs]:first-of-type'); await t.remettre(); await t.clic('#modal button[type=submit]');
-    t.expect((await appels()).join() === 'administrateur.creer' && await t.compter('.carte-membre') === avantAdmin + 1, 'administrateur : créé, un compte de plus');
+    t.expect((await appels()).join() === 'administrateur.creer' && await t.compter(LIGNES) === avantAdmin + 1, 'administrateur : créé, un compte de plus');
   });
 
   await t.step('identifiant : L. Fontaine (administratrice) ne lit que le sien ; « Comptes », la recherche et l’équipe de chaque établissement ne laissent voir aucun autre', async () => {
     await t.aller('lfontaine', { v: 'soc', t: 'roles' });
-    const cartes = await identifiantsDesCartes(), mien = await identifiantDe('L. Fontaine'), morin = await identifiantDe('A. Morin');
-    t.expect(cartes.length > 1 && cartes.every(x => x.montre === (x.nom === 'L. Fontaine' ? mien : null)), 'Comptes : seule la carte de L. Fontaine montre un identifiant, le sien (' + cartes.filter(x => x.montre !== null).map(x => x.nom).join(', ') + ')');
+    const cartes = await identifiantsDesLignes(), mien = await identifiantDe('L. Fontaine'), morin = await identifiantDe('A. Morin');
+    t.expect(cartes.length > 1 && cartes.every(x => x.montre === (x.nom === 'L. Fontaine' ? mien : null)), 'Comptes : seule la ligne de L. Fontaine montre un identifiant, le sien (' + cartes.filter(x => x.montre !== null).map(x => x.nom).join(', ') + ')');
     t.expect(((await codeDeLaPage()).match(/(?<![0-9])[0-9]{8}(?![0-9])/gu) || []).every(n => n === mien), 'Comptes : aucun autre nombre de huit chiffres dans la page, attributs et recherche compris');
-    t.expect(await t.sansAppel(async () => { await page.fill('.champ-recherche input', morin); await page.waitForTimeout(100); }) && await t.visibles('.carte-membre') === 0, 'Comptes : l’identifiant d’A. Morin, tapé dans la recherche, ne trouve rien');
-    await page.fill('.champ-recherche input', 'Morin'); await page.waitForTimeout(100);
-    t.expect(await t.visibles('.carte-membre') === 1, 'Comptes : son nom la trouve');
+    t.expect(await t.sansAppel(async () => { await page.fill('.fi-ta .srch input', morin); await page.waitForTimeout(100); }) && await t.visibles(LIGNES) === 0, 'Comptes : l’identifiant d’A. Morin, tapé dans la recherche, ne trouve rien');
+    await page.fill('.fi-ta .srch input', 'Morin'); await page.waitForTimeout(100);
+    t.expect(await t.visibles(LIGNES) === 1, 'Comptes : son nom la trouve');
     /* L'équipe de chaque établissement de sa portée : aucune carte ne montre un identifiant, et aucun nombre de huit chiffres n'est dans la page (revue du rebranchement, I3.5). */
     let cartesDesEquipes = 0;
     for (const code of await page.evaluate(() => Lire.ici('etablissements').map(e => e.code))) {
@@ -169,12 +182,52 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
     t.expect(cartesDesEquipes > 0, 'les équipes de sa portée ont des cartes (' + cartesDesEquipes + ')');
   });
 
+  await t.step('identifiant : sur chaque écran de chaque personne, les huit chiffres qui s’affichent sont ceux que la règle donne à lire (soi ; le propriétaire, tous ; le responsable, ceux de ses vendeurs et observateurs), et le propriétaire et le responsable les voient tous', async () => {
+    const regle = () => page.evaluate(() => {
+      const moi = __piliqi.lire('users').find(u => u.uuid === Session.courante().compte), identifiants = new Map(__piliqi.lire('identifiants').map(i => [i.user_id, i.identifiant]));
+      const affectations = __piliqi.lire('affectations'), roleIci = u => { const a = affectations.find(x => x.user_id === u.id && ['responsable', 'vendeur', 'observateur'].includes(x.role)); return a ? a : null; };
+      const miens = roleIci(moi), lus = new Set();
+      __piliqi.lire('users').filter(u => u.societe_id === moi.societe_id).forEach(u => {
+        const a = roleIci(u);
+        const permis = u.id === moi.id || moi.role_societe === 'proprietaire' || (miens !== null && miens.role === 'responsable' && a !== null && a.etablissement_id === miens.etablissement_id && ['vendeur', 'observateur'].includes(a.role));
+        if (permis && identifiants.has(u.id)) lus.add(identifiants.get(u.id));
+      });
+      return { lus: [...lus].sort(), role: moi.role_societe, nom: moi.name };
+    });
+    const trouves = () => page.evaluate(() => [...new Set(([...document.querySelectorAll('#app, #side, #pop, #modal, #toasts')].map(e => e.outerHTML).join(' ').replace(/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/giu, '').match(/(?<![0-9])[0-9]{8}(?![0-9])/gu)) || [])].sort());
+    const personnes = ['cferrand', 'lferrand', 'mjoseph', 'shaddad', 'lfontaine', 'hperrin', 'tgirard', 'rdiallo', 'lmarchand'];
+    let ecrans = 0;
+    for (const cle of personnes) {
+      await t.aller(cle, { v: 'acc' });
+      const attendu = await regle(), routes = await page.evaluate(() => {
+        const r = [{ v: 'acc' }], role = qui().role, etabs = Lire.ici('etablissements');
+        if (['prop', 'admin', 'adminp'].includes(role)) { r.push({ v: 'soc', t: 'roles' }, { v: 'soc', t: 'etabs' }); Lire.ici('users').forEach(u => r.push({ v: 'soc', t: 'roles', x: u.uuid })); etabs.forEach(e => r.push({ v: 'soc', t: 'etabs', x: e.uuid })); }
+        if (role === 'prop') r.push({ v: 'soc', t: 'audit' });
+        etabs.forEach(e => r.push({ v: 'm', g: e.code, t: 'equipe' }));
+        return r;
+      });
+      const vus = new Set();
+      for (const route of routes) {
+        await t.aller(cle, route);
+        (await trouves()).forEach(n => vus.add(n));
+        ecrans += 1;
+      }
+      await t.clic('[data-a="who"]');
+      (await trouves()).forEach(n => vus.add(n));
+      await t.aller(cle, { v: 'acc' });
+      const horsRegle = [...vus].filter(n => !attendu.lus.includes(n));
+      t.expect(horsRegle.length === 0, attendu.nom + ' : aucun identifiant que la règle ne lui donne (' + horsRegle.join(', ') + ')');
+      if (['proprietaire'].includes(attendu.role) || cle === 'hperrin') t.expect(attendu.lus.every(n => vus.has(n)) || cle === 'lmarchand', attendu.nom + ' : chaque identifiant que la règle lui donne est affiché quelque part (' + attendu.lus.filter(n => !vus.has(n)).join(', ') + ')');
+    }
+    t.expect(ecrans > 80, 'les écrans de toutes les personnes ont été lus (' + ecrans + ')');
+  });
+
   await t.step('identifiant : « Afficher l’identifiant » d’A. Morin (mot de passe encore l’identifiant) par L. Fontaine : un appel, la confirmation seule le donne, le journal le tait, S. Haddad prévenu', async () => {
     await t.aller('lfontaine', { v: 'soc', t: 'roles' });
     const uuid = await t.uuidDuCompte('A. Morin'), morin = await identifiantDe('A. Morin');
     await t.aller('lfontaine', { v: 'soc', t: 'roles', x: uuid });
     t.expect(((await codeDeLaPage()).match(/(?<![0-9])[0-9]{8}(?![0-9])/gu) || []).length === 0 && /Identifiant de connexion —/.test(await t.texte()), 'fiche : la ligne « Identifiant de connexion », un tiret, aucun nombre de huit chiffres dans la page');
-    t.expect(await t.sansAppel(async () => { await t.clic('.menu-gestes__bouton'); await t.clic('[data-a="m1identifiant"]'); }), 'fiche : « Afficher l’identifiant », dans le menu « ⋯ », ouvre sa fenêtre sans appel');
+    t.expect(await t.sansAppel(async () => { await t.clic('[data-a="m1identifiant"]'); }), 'fiche : « Afficher l’identifiant », bouton de la fiche, ouvre sa fenêtre sans appel');
     t.expect(/journal d’audit/.test(await t.texte('#modal')) && !(await page.evaluate(id => document.getElementById('modal').outerHTML.includes(id), morin)), 'fenêtre : elle dit l’inscription au journal, sans l’identifiant');
     const avant = await page.evaluate(() => ({ audit: __piliqi.lire('journal_audit').length, notifications: __piliqi.lire('notifications').length }));
     await t.remettre(); await t.clic('#modal button[type=submit]');
@@ -193,7 +246,7 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
     const uuid = await t.uuidDuCompte('T. Girard'), girard = await identifiantDe('T. Girard');
     await t.aller('lfontaine', { v: 'soc', t: 'roles', x: uuid });
     const avant = await page.evaluate(() => ({ audit: __piliqi.lire('journal_audit').length, notifications: __piliqi.lire('notifications').length }));
-    await t.clic('.menu-gestes__bouton'); await t.clic('[data-a="m1identifiant"]'); await t.remettre(); await t.clic('#modal button[type=submit]');
+    await t.clic('[data-a="m1identifiant"]'); await t.remettre(); await t.clic('#modal button[type=submit]');
     t.expect((await appels()).join() === 'compte.afficher_identifiant' && (await t.toast()).includes('Identifiant de T. Girard : ' + girard), 'un appel, la confirmation donne l’identifiant');
     const apres = await page.evaluate(() => ({ audit: __piliqi.lire('journal_audit').length, notifications: __piliqi.lire('notifications').length }));
     t.expect(apres.audit === avant.audit + 1 && apres.notifications === avant.notifications, 'une entrée au journal, aucune notification');
@@ -201,13 +254,22 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
     t.expect(await t.texte('main [aria-label="Identifiant"]') === girard && !(await t.existe('[data-a="m1identifiant"]')), 'S. Haddad lit l’identifiant sur la fiche, sans geste à faire');
   });
 
-  await t.step('erreur d’un geste (carte périmée, bouton forgé) : la phrase du catalogue à l’écran, le détail à la console seulement', async () => {
+  await t.step('bouton forgé : un compte ou un établissement qui n’est pas dans la portée dit « Page introuvable. » (catalogue), sans erreur technique ni appel ; une vraie erreur du code dit la phrase générique, le détail va à la console', async () => {
     await t.aller('cferrand', EQUIPE('LYO'));
+    const introuvable = await page.evaluate(() => Messages.texte('page.introuvable', {})), structure = await page.evaluate(() => Messages.texte('refus.base.structure', {}));
+    const inconnu = '00000000-0000-4000-8000-000000000999';
+    for (const [action, donnees] of [['m1acces', { uuid: inconnu }], ['m1nommer', { uuid: inconnu }], ['m1identifiant', { uuid: inconnu }], ['m1statut', { uuid: inconnu, geste: 'suspendre' }], ['m1droits', { uuid: inconnu, etab: inconnu }], ['m1fermer', { uuid: inconnu }], ['m1rouvrir', { uuid: inconnu }], ['m1equipe', { uuid: inconnu }], ['m1comptenew', { etab: inconnu }]]) {
+      const avant = t.erreurs.length;
+      await t.remettre();
+      await page.evaluate(([a, d]) => { document.getElementById('bouton-perime')?.remove(); const b = document.createElement('button'); b.type = 'button'; b.dataset.a = a; Object.entries(d).forEach(([k, v]) => { b.dataset[k] = v; }); b.id = 'bouton-perime'; document.querySelector('main').append(b); }, [action, donnees]);
+      await t.clic('#bouton-perime');
+      const toast = await t.toast(), consignes = t.erreurs.splice(avant);
+      t.expect(toast.includes(introuvable) && !toast.includes(structure) && consignes.length === 0 && !(await t.existe('#modal .fenetre')) && (await page.evaluate(() => __piliqi.compteur.lire().length)) === 0, action + ' sur une ligne qui n’existe pas : « ' + toast.slice(0, 60) + ' », aucune fenêtre, aucun appel, rien à la console (' + consignes.join(' | ').slice(0, 100) + ')');
+    }
     const avant = t.erreurs.length;
-    await page.evaluate(() => { const b = document.createElement('button'); b.type = 'button'; b.dataset.a = 'm1acces'; b.dataset.uuid = '00000000-0000-4000-8000-000000000999'; b.id = 'bouton-perime'; document.querySelector('main').append(b); });
-    await t.clic('#bouton-perime');
+    await page.evaluate(() => { document.querySelectorAll('#toasts .toast').forEach(x => x.remove()); lancer(() => { throw new Error('défaut du code'); }); });
     const toast = await t.toast(), consignes = t.erreurs.splice(avant);
-    t.expect(toast.includes(await page.evaluate(() => Messages.texte('refus.base.structure', {}))) && !/Cannot|null|undefined|uuid/i.test(toast), 'l’écran dit « ' + toast.slice(0, 80) + ' »');
+    t.expect(toast.includes(structure) && !/défaut|Cannot|null|undefined/i.test(toast), 'une erreur du code : l’écran dit « ' + toast.slice(0, 80) + ' »');
     t.expect(consignes.length === 1 && /^console : PILIQI \(démonstration\) : erreur d’un geste/.test(consignes[0]), 'le détail va à la console (' + consignes.join(' | ').slice(0, 160) + ')');
   });
 

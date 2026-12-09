@@ -1,7 +1,10 @@
 // La colonne du mois en cours (Déc.) se voit sans faire défiler le tableau, pour la société et pour le cabinet.
 const { chromium } = require('playwright');
 (async () => {
-  const [file, out] = process.argv.slice(2);
+  const [file, sortie] = process.argv.slice(2);
+  /* Sans dossier de sortie donné, la capture va dans maquette/out, jamais dans un dossier « undefined ». */
+  const out = sortie || require('node:path').join(__dirname, '..', 'out');
+  require('node:fs').mkdirSync(out, { recursive: true });
   const b = await chromium.launch(); const errs = []; let ok = 0; const ko = [];
   for (const [w, per, r] of [[1280, 'paul', { v: 'dos', d: '0641', t: 'charges' }], [1280, 'shaddad', { v: 'fin', t: 'charges' }], [1024, 'paul', { v: 'dos', d: '0641', t: 'charges' }], [1024, 'shaddad', { v: 'fin', t: 'charges' }]]) {
     const page = await b.newPage({ viewport: { width: w, height: 900 } });

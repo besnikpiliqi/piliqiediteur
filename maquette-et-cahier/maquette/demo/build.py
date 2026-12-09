@@ -46,7 +46,7 @@ DECLARATION_DE_PREMIER_NIVEAU = re.compile(r'^(?:const|let|var|class|function\*?
 # établissements de la société de la session, sans argument).
 FACADES = {'GESTES': 'GESTES_DES_ECRANS', 'Horloge': 'HORLOGE_DES_ECRANS', 'serveur': 'SERVEUR_DES_ECRANS', 'Services': 'SERVICES_DES_ECRANS'}
 NOMS_PUBLICS = ('ErreurTechnique', 'RefusBase', 'RefusMetier', 'RefusAutorisation', 'Introuvable', 'GESTES', 'serveur',
-                'Lire', 'LP', 'Autorisations', 'Session', 'Messages', 'Demonstration', 'Horloge', 'Services')
+                'Lire', 'LP', 'Autorisations', 'Session', 'Messages', 'Demonstration', 'Horloge', 'Services', 'Recherche')
 
 
 def lire(chemin):

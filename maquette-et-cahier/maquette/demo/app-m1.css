@@ -740,3 +740,10 @@ html[data-theme="dark"]:has(#modal .voile){--teinte-du-voile:rgba(0,0,0,.66)}
 .aucun-resultat{margin:0;padding:24px 16px;text-align:center;font-size:14px;line-height:20px;color:var(--tx2)}
 .activite__aucune{font-size:13px;line-height:18px;color:var(--tx2)}
 .alerte-zone:empty{display:none}
+
+/* ------------------------------------------------------------------ « Comptes » et « Journal d'audit » : lignes écartées par un filtre
+   (le filtre ne change que l'affichage ; la recherche du tableau cache ses lignes par l'attribut hidden). */
+.fi-ta tbody tr[data-ecarte]{display:none}
+/* Une empreinte ou un identifiant long d'une fiche se coupe où il faut, sans jamais élargir la page (revue du module 1, M3). */
+.fi-il dd code{white-space:normal;overflow-wrap:anywhere;word-break:break-all}
+.fi-il dd,.fi-il dt{min-width:0;overflow-wrap:anywhere}

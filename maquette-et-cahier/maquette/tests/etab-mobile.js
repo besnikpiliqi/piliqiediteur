@@ -1,5 +1,9 @@
 // Le panneau d'un établissement à 390 px : aucune page ne déborde en largeur.
 const { chromium } = require('playwright');
+const path = require('node:path');
+const fs = require('node:fs');
+const SORTIE = process.argv[3] || path.join(__dirname, '..', 'out');
+fs.mkdirSync(SORTIE, { recursive: true });
 (async () => {
   const b = await chromium.launch(); const page = await b.newPage({ viewport: { width: 390, height: 844 } });
   const errs = []; page.on('pageerror', e => errs.push(e.message));
@@ -14,7 +18,7 @@ const { chromium } = require('playwright');
   }
   console.log(deb ? deb + ' pages débordent' : 'aucune page ne déborde');
   await page.evaluate(() => { S.route.hperrin = { v: 'm', g: 'MTR', t: 'caisse' }; render(); });
-  await page.screenshot({ path: process.argv[3] + '/mob-caisse.png', fullPage: true });
+  await page.screenshot({ path: SORTIE + '/mob-caisse.png', fullPage: true });
   console.log(errs.length ? errs.join('\n') : 'aucune erreur'); await b.close();
   process.exit(errs.length ? 1 : 0);
 })();

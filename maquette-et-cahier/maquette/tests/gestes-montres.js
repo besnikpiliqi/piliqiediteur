@@ -13,13 +13,20 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
   const { page } = t, EQUIPE = code => ({ v: 'm', g: code, t: 'equipe' }), FICHE = uuid => ({ v: 'soc', t: 'roles', x: uuid });
   /** Le texte d'un menu « ⋯ », ouvert sans appel au serveur (un menu fermé n'a pas de texte visible). */
   const texteDuMenu = async (portee = '') => { if (await t.existe(portee + ' .menu-gestes')) { await t.clic(portee + ' .menu-gestes__bouton'); return t.texte(portee + ' .menu-gestes__liste'); } return ''; };
+  /** Le texte des boutons de l'en-tête d'une fiche de compte (les gestes sont des boutons, sans menu « ⋯ »). */
+  const boutonsDeLaFiche = () => t.texte('.fi-hd .acts');
   /** L'uuid d'un compte, lu dans la portée de la personne connectée `cle`. */
   const uuidPour = async (cle, nom) => { await t.aller(cle, { v: 'acc' }); return t.uuidDuCompte(nom); };
   /** Le code de l'établissement de H. Perrin, lu dans la portée de L. Fontaine. */
   const codeDePerrin = async () => { await t.aller('lfontaine', { v: 'acc' }); return page.evaluate(() => { const perrin = Lire.ici('users').find(u => u.name === 'H. Perrin'); const a = Lire.ici('affectations').find(x => x.user === perrin.uuid && x.role === 'responsable'); return Lire.ici('etablissements').find(e => e.uuid === a.etablissement).code; }); };
   const serveurDirect = (geste, donnees) => page.evaluate(async ([g, d]) => { const r = await serveur(g, d); return r.ok ? 'ok' : Messages.texte(r.refus.cle_message, r.refus.parametres); }, [geste, donnees]);
-  /** Les gestes d'un menu « ⋯ » de compte, sous le nom de leur geste. */
-  const gestesDuMenu = `el => [...el.querySelectorAll('.menu-gestes__geste')].map(b => b.dataset.a === 'm1statut' ? 'compte.' + b.dataset.geste : ({ m1nommer: 'compte.nommer_responsable', m1acces: 'compte.redonner_acces', m1identifiant: 'compte.afficher_identifiant', m1fermer: 'etablissement.fermer', m1rouvrir: 'etablissement.rouvrir' })[b.dataset.a] || b.dataset.a).sort()`;
+  /**
+   * Les gestes d'un menu « ⋯ » (carte d'équipe, d'établissement) ou des boutons de l'en-tête d'une fiche, sous le nom de
+   * leur geste du catalogue ; « regler » est « Rôle et autorisations ». Les entrées qui n'ont pas de garde au registre
+   * (« Équipe de l'établissement », les gestes d'un administrateur et les transitions d'un établissement) ne s'y comptent
+   * pas : leurs tests sont ceux de « les gestes d'un administrateur » et « les gestes d'un établissement qui attendent leur module ».
+   */
+  const gestesDuMenu = `el => [...el.querySelectorAll('.menu-gestes__geste, .fi-hd .acts [data-a]')].map(b => b.dataset.a === 'm1statut' ? 'compte.' + b.dataset.geste : ({ m1nommer: 'compte.nommer_responsable', m1acces: 'compte.redonner_acces', m1identifiant: 'compte.afficher_identifiant', m1fermer: 'etablissement.fermer', m1rouvrir: 'etablissement.rouvrir', m1droits: 'regler' })[b.dataset.a] || b.dataset.a).filter(g => !['m1equipe', 'm1adminmod', 'm1adminrole', 'm1transmettre', 'm1siret', 'm1principal', 'm1ceder'].includes(g)).sort()`;
   /**
    * Les écarts entre les cartes de l'équipe affichée et Autorisations.gestesSur (« regler » : « Rôle et autorisations »).
    * « Afficher l'identifiant » est un geste de la fiche du compte seule, comme l'ancien « Afficher l'identifiant »
@@ -39,7 +46,8 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
   }, [etab, gestesDuMenu]);
   /** Les écarts entre le menu de la fiche d'un compte et Autorisations.gestesSur. */
   const ecartsDeLaFiche = (compte, etab) => page.evaluate(([compte, etab, source]) => {
-    const montres = eval(source)(document), attendus = [...Autorisations.gestesSur(compte, etab || undefined)].filter(g => g !== 'autorisations.cocher' && g !== 'compte.modifier').sort();
+    const montres = eval(source)(document), permis = Autorisations.gestesSur(compte, etab || undefined), membre = Lire.parUuid('users', compte).role_societe === 'membre';
+    const attendus = permis.filter(g => g !== 'autorisations.cocher' && g !== 'compte.modifier').concat(etab && membre && (permis.includes('autorisations.cocher') || permis.includes('compte.modifier')) ? ['regler'] : []).sort();
     return JSON.stringify(montres) === JSON.stringify(attendus) ? null : 'montrés ' + montres + ' ; proposés ' + attendus;
   }, [compte, etab, gestesDuMenu]);
   /** Les comptes et les établissements que la personne lit, et l'établissement de chaque compte de membre. */
@@ -126,7 +134,7 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
   await t.step('L. Ferrand, fiche de J. Marie-Rose : ni « Nommer responsable », ni « Suspendre », ni « Retirer de la société »', async () => {
     const uuid = await uuidPour('lferrand', 'J. Marie-Rose');
     await t.aller('lferrand', FICHE(uuid));
-    const menu = await texteDuMenu();
+    const menu = await boutonsDeLaFiche();
     t.expect(!/Nommer responsable|Suspendre|Retirer de la société/.test(menu) && /Redonner l’accès/.test(menu), 'L. Ferrand : seulement « Redonner l’accès » (' + menu + ')');
     t.expect(/Responsables : nommer/.test(await serveurDirect('compte.nommer_responsable', { compte: uuid })), 'L. Ferrand : le serveur refuse de nommer (« Responsables : nommer et retirer… »)');
   });
@@ -134,7 +142,7 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
   await t.step('L. Fontaine (administratrice), fiche de T. Girard (vendeur) : pas de « Suspendre »', async () => {
     const uuid = await uuidPour('lfontaine', 'T. Girard');
     await t.aller('lfontaine', FICHE(uuid));
-    const menu = await texteDuMenu();
+    const menu = await boutonsDeLaFiche();
     t.expect(!/Suspendre|Retirer de la société/.test(menu) && /Nommer responsable/.test(menu) && /Redonner l’accès/.test(menu), 'L. Fontaine : « Nommer responsable » et « Redonner l’accès », sans « Suspendre » (' + menu + ')');
     t.expect(/Gérer les vendeurs et les observateurs/.test(await serveurDirect('compte.suspendre', { compte: uuid })), 'L. Fontaine : le serveur refuse de suspendre T. Girard');
   });
@@ -148,13 +156,18 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
     }
   });
 
-  await t.step('L. Ferrand, Établissements : ni « Fermer l’établissement » sur la carte de Fort-de-France, ni sur sa fiche', async () => {
+  await t.step('L. Ferrand (« Établissements : créer… » sans l’accès à tous), Établissements : « Fermer » sur la carte et la fiche de Fort-de-France, le nom modifiable, ni le code, ni « Créer un établissement », ni « Indiquer comme principal », ni « Changer de SIRET »', async () => {
     await t.aller('lferrand', { v: 'soc', t: 'etabs' });
-    const fdf = await t.uuidDe('FDF');
-    t.expect(await t.existe(`.carte-etab[data-uuid="${fdf}"]`) && !(await t.existe(`.carte-etab[data-uuid="${fdf}"] .menu-gestes`)) && !(await t.existe('[data-a="m1nouveau"]')), 'L. Ferrand : pas de menu sur la carte de Fort-de-France, pas de « Créer un établissement »');
+    const fdf = await t.uuidDe('FDF'), carte = `.carte-etab[data-uuid="${fdf}"]`;
+    t.expect(await t.existe(carte) && !(await t.existe('[data-a="m1nouveau"]')), 'L. Ferrand : la carte de Fort-de-France, pas de « Créer un établissement »');
+    const menu = await texteDuMenu(carte);
+    t.expect(/Fermer l’établissement/.test(menu) && !/Indiquer comme principal|Changer de SIRET|Céder/.test(menu), 'L. Ferrand : seulement « Fermer l’établissement » sur la carte (' + menu + ')');
     await t.aller('lferrand', { v: 'soc', t: 'etabs', x: fdf });
-    t.expect(!(await t.existe('.menu-gestes')) && await page.evaluate(() => document.getElementById('champ-nom').readOnly && document.getElementById('champ-email').readOnly && !document.querySelector('#f-m1modifier button[type=submit]')), 'L. Ferrand, fiche de Fort-de-France : pas de menu, champs en lecture seule, pas d’« Enregistrer »');
-    t.expect(/Établissements : créer/.test(await serveurDirect('etablissement.fermer', { etablissement: fdf, motif: 'temporaire', mot_de_passe: MOT_DE_PASSE })), 'L. Ferrand : le serveur refuse la fermeture (« Établissements : créer… »)');
+    const etat = await page.evaluate(() => ({ nom: document.getElementById('champ-nom').readOnly, code: document.getElementById('champ-code').readOnly, enregistrer: !!document.querySelector('#f-m1modifier button[type=submit]') }));
+    t.expect(!etat.nom && etat.code && etat.enregistrer && await t.existe('[data-a="m1fermer"]') && !(await t.existe('[data-a="m1siret"], [data-a="m1principal"], [data-a="m1ceder"]')), 'L. Ferrand, fiche de Fort-de-France : nom modifiable, code en lecture seule, « Fermer », ni SIRET, ni principal, ni cession (' + JSON.stringify(etat) + ')');
+    t.expect(/Accès à tous les établissements/.test(await serveurDirect('etablissement.modifier', { etablissement: fdf, code: 'FDX' })), 'L. Ferrand : le serveur refuse le code (« Accès à tous les établissements »)');
+    const creation = await serveurDirect('etablissement.creer', { nom: 'Essai', code: 'ESS', siret: '12345678900091', activites: ['revente_articles'] });
+    t.expect(creation !== 'ok' && /Accès à tous les établissements/.test(creation), 'L. Ferrand : le serveur refuse la création d’un établissement (' + creation + ')');
     await t.aller('cferrand', { v: 'soc', t: 'etabs' });
     t.expect(await t.existe(`.carte-etab[data-uuid="${fdf}"] [data-a="m1fermer"]`) && await t.existe(`.carte-etab[data-uuid="${await t.uuidDe('GUS')}"] [data-a="m1rouvrir"]`), 'C. Ferrand : « Fermer » sur Fort-de-France, « Rouvrir » sur Gustavia (fermé temporairement)');
   });
@@ -198,7 +211,7 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
     t.expect(/Retirer de la société/.test(menu) && !/Suspendre/.test(menu), 'L. Fontaine, équipe : « Retirer de la société » sans « Suspendre » sur H. Perrin (' + menu + ')');
     const uuid = await t.uuidDuCompte('H. Perrin');
     await t.aller('lfontaine', FICHE(uuid));
-    t.expect(/Retirer de la société/.test(await texteDuMenu()), 'L. Fontaine, fiche : « Retirer de la société » sur H. Perrin');
+    t.expect(/Retirer de la société/.test(await boutonsDeLaFiche()), 'L. Fontaine, fiche : « Retirer de la société » sur H. Perrin');
     await t.clic('[data-geste="retirer"]'); await t.remettre(); await t.clic('#modal button[type=submit]');
     t.expect((await page.evaluate(() => __piliqi.compteur.lire().map(a => a.geste))).join() === 'compte.retirer' && /Le compte est retiré/.test(await t.toast()), 'L. Fontaine : un appel compte.retirer, accepté (' + (await t.toast()).slice(0, 80) + ')');
     t.expect(/Retiré/.test(await t.texte()) && await t.existe('[data-geste="reintegrer"]'), 'L. Fontaine : H. Perrin retiré, « Réintégrer » montré (elle nomme et retire les responsables)');
@@ -221,6 +234,10 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
     const etat = await page.evaluate(() => ({ nom: document.getElementById('champ-nom').readOnly, code: document.getElementById('champ-code').readOnly, activites: [...document.querySelectorAll('#f-m1activites input[name="activites"]')].every(c => c.disabled), fermer: !!document.querySelector('[data-a="m1fermer"]') }));
     t.expect(!etat.nom && etat.code && etat.activites && etat.fermer, 'L. Ferrand, fiche de Fort-de-France : nom modifiable, code en lecture seule, activités verrouillées, « Fermer » (' + JSON.stringify(etat) + ')');
     t.expect(/Accès à tous les établissements/.test(await serveurDirect('etablissement.modifier', { etablissement: fdf, code: 'FDX' })), 'L. Ferrand : le serveur refuse le code (« Accès à tous les établissements »)');
+    await t.aller('lferrand', EQUIPE('FDF'));
+    const lucien = '.carte-membre[aria-label="P. Lucien"]';
+    t.expect(await t.existe(lucien + ' [data-a="m1acces"]'), 'L. Ferrand autorisée à nommer : « Redonner l’accès » sur P. Lucien, responsable');
+    t.expect(await serveurDirect('compte.redonner_acces', { compte: await t.uuidDuCompte('P. Lucien'), present: true, mot_de_passe: 'Essai-de-l-ecran-7' }) === 'ok', 'L. Ferrand autorisée à nommer : le serveur accepte de redonner l’accès à P. Lucien');
   });
 
   await t.step('L. Fontaine (accès à tous) sans « Établissements : créer… » : ni « Créer un établissement », ni la page de création, et le serveur refuse', async () => {
@@ -240,7 +257,7 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
     t.expect(await page.evaluate(() => qui().role === 'admin' && Autorisations.gestesDeLaSociete().length === 0), 'L. Fontaine : administratrice de tous les établissements, aucun geste de la société proposé');
     t.expect(await t.existe('.carte-etab') && !(await t.existe('[data-a="m1nouveau"]')), 'L. Fontaine : la liste des établissements, sans « Créer un établissement »');
     await t.aller('lfontaine', { v: 'soc', t: 'etabs', x: 'new' });
-    t.expect(!(await t.existe('#f-m1assistant')) && /introuvable/i.test(await t.texte()), 'L. Fontaine : la page de création ne s’ouvre pas (' + (await t.texte()).slice(0, 60) + ')');
+    t.expect(!(await t.existe('#f-m1assistant')) && await t.existe('[data-page="pas-ouverte"]'), 'L. Fontaine : la page de création ne s’ouvre pas (' + (await t.texte()).slice(0, 60) + ')');
     t.expect(/Établissements : créer/.test(await serveurDirect('etablissement.creer', { nom: 'Essai', code: 'ESS', siret: '12345678900091', activites: ['revente_articles'] })), 'L. Fontaine : le serveur refuse la création (« Établissements : créer… »)');
   });
 

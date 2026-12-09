@@ -277,7 +277,7 @@ function sideEtab(r) {
 /* ------------------------------------------------------------------ routeur du panneau d'un établissement */
 function viewEtab(r) {
   const d = qui().d, g = r.g;
-  if (etablissementLuIci(d, g) === null) return pasOuverte();
+  if (etablissementLuIci(d, g) === null) return pageIntrouvable();
   const D = droitsEtab(d, g), M = etabData(d, g), f = etabFiche(d, g);
   const ro = f.ferme || f.cede ? `<div class="fi-banner warning">${hi('lock', 20)}<div><b>Cet établissement est ${f.cede ? 'cédé' : 'fermé'} : il est en lecture seule.</b> La consultation et les téléchargements restent possibles ; plus aucune vente ni aucun e-mail aux clients.</div></div>` : '';
   const P = {

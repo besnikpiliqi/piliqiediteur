@@ -35,7 +35,7 @@ const { chromium } = require('playwright');
   // 4. l'administrateur ne lit que son propre identifiant, sur sa carte : aucun autre dans la page, texte et attributs compris
   await go('lfontaine', { v: 'soc', t: 'roles' });
   await check('identifiants cachés (Comptes)', () => {
-    const sien = document.querySelector('.carte-membre[aria-label="L. Fontaine"] [aria-label="Identifiant"]');
+    const sien = [...document.querySelectorAll('#liste-des-comptes tbody tr')].find(l => l.cells[0].textContent === 'L. Fontaine').querySelector('[aria-label="Identifiant"]');
     const nombres = document.querySelector('main').outerHTML.replace(/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/giu, '').match(/(?<![0-9])[0-9]{8}(?![0-9])/gu) || [];
     return sien !== null && document.querySelectorAll('main [aria-label="Identifiant"]').length === 1 && nombres.every(n => n === sien.textContent);
   });
@@ -44,7 +44,7 @@ const { chromium } = require('playwright');
   // 5. l'administrateur affiche un identifiant : le geste est inscrit au journal d'audit, sans l'identifiant, et le propriétaire est prévenu (mot de passe encore l'identifiant)
   await go('lfontaine', { v: 'soc', t: 'roles', x: await page.evaluate(() => Lire.ici('users').find(u => u.name === 'A. Morin').uuid) });
   await check('identifiant caché (fiche)', () => !document.querySelector('main [aria-label="Identifiant"]') && !!document.querySelector('[data-a=m1identifiant]'));
-  await click('.menu-gestes__bouton'); await click('[data-a=m1identifiant]'); await click('#modal button[type=submit]'); await page.waitForFunction(() => !document.body.hasAttribute('data-occupe'));
+  await click('[data-a=m1identifiant]'); await click('#modal button[type=submit]'); await page.waitForFunction(() => !document.body.hasAttribute('data-occupe'));
   ok.push('toast : ' + await toast());
   await check('identifiant donné par la confirmation', () => /Identifiant de A\. Morin : \d{8}/.test([...document.querySelectorAll('#toasts .toast')].map(x => x.innerText).join(' ')));
   const identifiantMontre = ((await toast()).match(/Identifiant de A\. Morin : ([0-9]{8})/u) || [])[1] || null;
@@ -78,11 +78,11 @@ const { chromium } = require('playwright');
   await check('fiche de l’entrée', () => /Chaîne et conservation/.test(document.querySelector('main').innerText));
   // 9. droits : l'administrateur d'un seul établissement
   await go('lferrand', { v: 'soc', t: 'id' });
-  await check('lferrand sans identité', () => /Accès refusé/.test(document.querySelector('main').innerText));
+  await check('lferrand sans identité : la page d’un écran non ouvert', () => document.querySelector('main [data-page="pas-ouverte"] h1').textContent === Messages.texte('page.pas_ouverte', {}));
   await go('lferrand', { v: 'soc', t: 'etabs' });
   await check('lferrand ne crée pas d’établissement', () => !document.querySelector('[data-a=m1nouveau]') && /Établissements/.test(document.querySelector('main').innerText));
   await go('lfontaine', { v: 'soc', t: 'audit' });
-  await check('journal réservé au propriétaire', () => /Accès refusé/.test(document.querySelector('main').innerText));
+  await check('journal réservé au propriétaire : la page d’un écran non ouvert', () => document.querySelector('main [data-page="pas-ouverte"] h1').textContent === Messages.texte('page.pas_ouverte', {}));
   console.log(ok.join('\n')); console.log(errs.length ? 'ERREURS\n' + errs.join('\n') : 'aucune erreur');
   await b.close();
   process.exit(errs.length ? 1 : 0);

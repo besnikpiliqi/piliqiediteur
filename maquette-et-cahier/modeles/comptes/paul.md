@@ -1,12 +1,12 @@
-# Paul R. · Chef de mission
+# Paul R. · membre_cabinet
 
-Compte `paul` de la maquette · espace cabinet. Dans la maquette : « Qui regarde » → Paul R..
+Compte `paul` de la maquette · espace cabinet · société CABINET EXEMPLE. Dans la maquette : « Qui regarde » → Paul R..
 
-## Ses droits
+## Ses gestes
 
-Tels que la maquette les calcule (`PER`, `RIGHTS` et `RK` dans `app-core.js` et `app-cab.js` pour le cabinet ; `CROLE` et `scope()` dans `app-fin.js`, `droitsEtab()` dans `app-etab.js` pour la société et les établissements).
-
-- **Droits au cabinet (2 = modifier, 1 = consulter)** : Production comptable : modifier · Télétransmission (EDI) : consulter · Signature des missions : non · Paie et DSN : consulter · Juridique : consulter · Inviter un client : consulter · Publier un conseil : consulter · Gérer l’équipe : non
+- **Rôle dans la société** : membre_cabinet
+- **Gestes de la société que le serveur lui accepte** : aucun
+- **Gestes dans l’établissement CAB (Cabinet Exemple · Lyon 2e)** : aucun
 
 ## Son menu, dans l’ordre
 
@@ -36,116 +36,78 @@ Tels que la maquette les calcule (`PER`, `RIGHTS` et `RK` dans `app-core.js` et 
 
 ## Ses écrans, tels qu’il les voit
 
-Quand l’écran est identique pour toutes les personnes qui y ont accès, l’image est celle de la galerie (son numéro est indiqué). Quand ce compte voit autre chose (son nom, ses seuls documents, des boutons en moins…), l’image est la sienne.
-
 ### Tableau de bord — Cabinet Exemple
 
-Menu du cabinet · route `{"v":"c","t":"dash"}` · **vue propre à ce compte** (comparer avec l’écran 209)
-
-<img src="paul/01-cabinet-exemple.webp" width="760" alt="Cabinet Exemple">
+Menu du cabinet · route `{"v":"c","t":"dash"}`
 
 ### Vérification — Vérification du cabinet
 
-Menu du cabinet · route `{"v":"c","t":"verif"}` · identique à l’écran 211 de la galerie
-
-<img src="../ecrans/cabinet/211-verification-du-cabinet.webp" width="760" alt="Vérification du cabinet">
+Menu du cabinet · route `{"v":"c","t":"verif"}`
 
 ### Clients
 
-Menu du cabinet · route `{"v":"c","t":"clients"}` · **vue propre à ce compte** (comparer avec l’écran 213)
-
-<img src="paul/03-clients.webp" width="760" alt="Clients">
+Menu du cabinet · route `{"v":"c","t":"clients"}`
 
 ### Télécharger les documents
 
-Menu du cabinet · route `{"v":"c","t":"dl"}` · identique à l’écran 214 de la galerie
-
-<img src="../ecrans/cabinet/214-telecharger-les-documents.webp" width="760" alt="Télécharger les documents">
+Menu du cabinet · route `{"v":"c","t":"dl"}`
 
 ### Portefeuille — Bonjour Paul
 
-Menu du cabinet › Proposé · cahier des charges · route `{"v":"home"}` · identique à l’écran 110 de la galerie
-
-<img src="../ecrans/cabinet/110-bonjour-claire.webp" width="760" alt="Bonjour Paul">
+Menu du cabinet › Proposé · cahier des charges · route `{"v":"home"}`
 
 ### À traiter
 
-Menu du cabinet › Proposé · cahier des charges · route `{"v":"queue"}` · **vue propre à ce compte** (comparer avec l’écran 216)
-
-<img src="paul/06-a-traiter.webp" width="760" alt="À traiter">
+Menu du cabinet › Proposé · cahier des charges · route `{"v":"queue"}`
 
 ### Échéancier
 
-Menu du cabinet › Proposé · cahier des charges · route `{"v":"ech"}` · identique à l’écran 217 de la galerie
-
-<img src="../ecrans/cabinet/217-echeancier.webp" width="760" alt="Échéancier">
+Menu du cabinet › Proposé · cahier des charges · route `{"v":"ech"}`
 
 ### Messagerie
 
-Menu du cabinet › Proposé · cahier des charges · route `{"v":"msgs"}` · identique à l’écran 218 de la galerie
-
-<img src="../ecrans/cabinet/218-messagerie.webp" width="760" alt="Messagerie">
+Menu du cabinet › Proposé · cahier des charges · route `{"v":"msgs"}`
 
 ### 0427 Atelier Morel — SAS Atelier Morel
 
-Menu du cabinet › Clients · route `{"v":"dos","d":"0427","t":"syn"}` · identique à l’écran 111 de la galerie
-
-<img src="../ecrans/cabinet/111-atelier-morel-synthese.webp" width="760" alt="SAS Atelier Morel">
+Menu du cabinet › Clients · route `{"v":"dos","d":"0427","t":"syn"}`
 
 ### 0512 Hôtel des Tilleuls — SARL Hôtel des Tilleuls
 
-Menu du cabinet › Clients · route `{"v":"dos","d":"0512","t":"syn"}` · identique à l’écran 123 de la galerie
-
-<img src="../ecrans/cabinet/123-hotel-des-tilleuls-synthese.webp" width="760" alt="SARL Hôtel des Tilleuls">
+Menu du cabinet › Clients · route `{"v":"dos","d":"0512","t":"syn"}`
 
 ### 0388 Dr A. K. — Dr A. K., médecin
 
-Menu du cabinet › Clients · route `{"v":"dos","d":"0388","t":"syn"}` · identique à l’écran 135 de la galerie
-
-<img src="../ecrans/cabinet/135-dr-a-k-synthese.webp" width="760" alt="Dr A. K., médecin">
+Menu du cabinet › Clients · route `{"v":"dos","d":"0388","t":"syn"}`
 
 ### 0633 Lebrun Mobile — SAS Lebrun Mobile
 
-Menu du cabinet › Clients · route `{"v":"dos","d":"0633","t":"syn"}` · identique à l’écran 142 de la galerie
-
-<img src="../ecrans/cabinet/142-lebrun-mobile-synthese.webp" width="760" alt="SAS Lebrun Mobile">
+Menu du cabinet › Clients · route `{"v":"dos","d":"0633","t":"syn"}`
 
 ### 0641 Mobile Express — SAS Mobile Express
 
-Menu du cabinet › Clients · route `{"v":"dos","d":"0641","t":"syn"}` · identique à l’écran 156 de la galerie
-
-<img src="../ecrans/cabinet/156-mobile-express-synthese.webp" width="760" alt="SAS Mobile Express">
+Menu du cabinet › Clients · route `{"v":"dos","d":"0641","t":"syn"}`
 
 ### 0655 Troc Multimédia — SARL Troc Multimédia
 
-Menu du cabinet › Clients · route `{"v":"dos","d":"0655","t":"syn"}` · identique à l’écran 170 de la galerie
-
-<img src="../ecrans/cabinet/170-troc-multimedia-synthese.webp" width="760" alt="SARL Troc Multimédia">
+Menu du cabinet › Clients · route `{"v":"dos","d":"0655","t":"syn"}`
 
 ### 0702 Maison Ferrand — SAS Maison Ferrand
 
-Menu du cabinet › Clients · route `{"v":"dos","d":"0702","t":"syn"}` · identique à l’écran 184 de la galerie
-
-<img src="../ecrans/cabinet/184-maison-ferrand-synthese.webp" width="760" alt="SAS Maison Ferrand">
+Menu du cabinet › Clients · route `{"v":"dos","d":"0702","t":"syn"}`
 
 ### Collaborateurs et droits — Équipe et droits
 
-Menu du cabinet › Cabinet · route `{"v":"team"}` · **vue propre à ce compte** (comparer avec l’écran 219)
-
-<img src="paul/16-equipe-et-droits.webp" width="760" alt="Équipe et droits">
+Menu du cabinet › Cabinet · route `{"v":"team"}`
 
 ### Veille et mises à jour
 
-Menu du cabinet › Cabinet · route `{"v":"params"}` · identique à l’écran 220 de la galerie
-
-<img src="../ecrans/cabinet/220-veille-et-mises-a-jour.webp" width="760" alt="Veille et mises à jour">
+Menu du cabinet › Cabinet · route `{"v":"params"}`
 
 ### Journal des dossiers — Journal d’audit
 
-Menu du cabinet › Cabinet · route `{"v":"audit"}` · identique à l’écran 221 de la galerie
-
-<img src="../ecrans/cabinet/221-journal-d-audit.webp" width="760" alt="Journal d’audit">
+Menu du cabinet › Cabinet · route `{"v":"audit"}`
 
 ## Ce qui lui est refusé
 
-Ces écrans affichent « Accès refusé » pour ce compte, et n’apparaissent pas dans son menu : Collaborateurs · Identité du cabinet · Journal d’audit.
+Rien, dans son espace.

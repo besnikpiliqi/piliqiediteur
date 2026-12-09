@@ -548,11 +548,11 @@ body{--m1-accent-texte:var(--p700); --m1-accent-fond:var(--p50); --m1-accent-tra
 .avantage__icone .i{width:15px;height:15px;stroke-width:1.9}
 .recapitulatif{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
 
-/* ------------------------------------------------------------------ 26. voile, fenêtre et panneau latéral */
+/* ------------------------------------------------------------------ 26. voile et fenêtre (dont la grande fenêtre « Rôle et autorisations ») */
 #app:has(>.voile){position:relative}
 .voile{position:absolute;z-index:70;top:0;left:0;right:0;min-height:100%;display:flex;background:rgba(15,23,42,.5)}
 .voile--centre{justify-content:center;align-items:flex-start;padding:120px 16px 48px}
-.voile--droite{justify-content:flex-end;align-items:stretch}
+.voile--grande{position:fixed;inset:0;min-height:0;align-items:center;padding:32px;overflow:hidden}
 .bouton-fermer{display:inline-grid;place-items:center;width:36px;height:36px;flex:none;border:0;border-radius:10px;background:transparent;color:var(--tx2);cursor:pointer}
 .bouton-fermer:hover{background:var(--m1-fond-gris);color:var(--tx)}
 .bouton-fermer:focus-visible{outline:2px solid var(--p500);outline-offset:2px}
@@ -565,16 +565,16 @@ body{--m1-accent-texte:var(--p700); --m1-accent-fond:var(--p50); --m1-accent-tra
 .fenetre__titre{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0;font-size:18px;line-height:25px;font-weight:700;letter-spacing:-.015em;color:var(--tx)}
 .fenetre__sous-titre{margin:0;font-size:13.5px;line-height:20px;color:var(--tx2)}
 .fenetre__pied{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:10px;padding-top:16px;border-top:1px solid var(--m1-trait)}
-.panneau-lateral{width:min(780px,100%);display:flex;flex-direction:column;background:var(--bg);box-shadow:-24px 0 48px -24px rgba(15,23,42,.45),0 0 0 1px var(--ring2);container:panneau / inline-size}
-.panneau-lateral__tete{display:flex;align-items:flex-start;gap:14px;padding:20px 24px;background:var(--sf);border-bottom:1px solid var(--m1-trait)}
-.panneau-lateral__titres{flex:1;min-width:0;display:grid;gap:4px}
-.panneau-lateral__surtitre{margin:0;font-size:12.5px;line-height:18px;font-weight:600;color:var(--tx2)}
-.panneau-lateral__nom{margin:0;font-size:20px;line-height:26px;font-weight:700;letter-spacing:-.015em;color:var(--tx)}
-.panneau-lateral__corps{flex:1;display:grid;align-content:start;gap:16px;padding:20px 24px 28px}
-.panneau-lateral__pied{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:16px 24px;background:var(--sf);border-top:1px solid var(--m1-trait)}
-.panneau-lateral__pied .bouton--discret{margin-right:auto}
-
-.panneau-lateral .barre-outils .champ-recherche{flex:1 1 100%;margin-left:0}
+/* La grande fenêtre : même composant `fenetre`, tête et pied fixes, corps défilant (sa hauteur ne dépasse jamais l'écran moins 2 × 32 px). */
+.fenetre--grande{width:min(960px,100%);max-height:calc(100vh - 64px);max-height:calc(100dvh - 64px);display:flex;flex-direction:column;gap:0;padding:0;overflow:hidden;background:var(--bg);container:fenetre-grande / inline-size}
+.fenetre--grande .fenetre__tete{padding:20px 24px;background:var(--sf);border-bottom:1px solid var(--m1-trait);flex:none}
+.fenetre--grande .fenetre__titres{gap:4px}
+.fenetre--grande .fenetre__titre{font-size:20px;line-height:26px}
+.fenetre__surtitre{margin:0;font-size:12.5px;line-height:18px;font-weight:600;color:var(--tx2)}
+.fenetre__corps{flex:1;margin:0;display:grid;grid-auto-rows:max-content;align-content:start;gap:16px;padding:20px 24px 28px;min-height:0;overflow-y:auto;overscroll-behavior:contain}
+.fenetre--grande .fenetre__pied{align-items:center;padding:16px 24px;background:var(--sf);border-top:1px solid var(--m1-trait);flex:none}
+.fenetre--grande .fenetre__pied .bouton--discret{margin-right:auto}
+.fenetre--grande .barre-outils .champ-recherche{flex:1 1 100%;margin-left:0}
 /* ------------------------------------------------------------------ 27. tuiles à choisir : rôle du compte */
 .tuiles-choix{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .tuile-choix{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:2px 12px;padding:14px 16px;border-radius:14px;background:var(--sf);box-shadow:0 1px 2px rgba(16,24,40,.05),0 0 0 1px var(--ring2);cursor:pointer;min-width:0}
@@ -629,10 +629,8 @@ body{--m1-accent-texte:var(--p700); --m1-accent-fond:var(--p50); --m1-accent-tra
 /* ------------------------------------------------------------------ 29. mode sombre du voile */
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]) .voile{background:rgba(0,0,0,.66)}
-  :root:not([data-theme="light"]) .panneau-lateral{box-shadow:-24px 0 48px -24px rgba(0,0,0,.9),0 0 0 1px var(--ring2)}
 }
 :root[data-theme="dark"] .voile{background:rgba(0,0,0,.66)}
-:root[data-theme="dark"] .panneau-lateral{box-shadow:-24px 0 48px -24px rgba(0,0,0,.9),0 0 0 1px var(--ring2)}
 
 /* ------------------------------------------------------------------ 30. largeurs des écrans du temps 2 */
 @container main (max-width:860px){
@@ -643,12 +641,12 @@ body{--m1-accent-texte:var(--p700); --m1-accent-fond:var(--p50); --m1-accent-tra
   .entete-page__marques{margin-top:8px}
   .champ--seul-sur-telephone{grid-column:1/-1}
 }
-@container panneau (max-width:620px){
-  .panneau-lateral__tete{padding:16px}
-  .panneau-lateral__corps{padding:16px 16px 24px;gap:14px}
-  .panneau-lateral__pied{padding:14px 16px}
-  .panneau-lateral__pied .bouton{flex:1 1 auto}
-  .panneau-lateral__pied .bouton--discret{flex:1 1 100%;margin-right:0}
+@container fenetre-grande (max-width:620px){
+  .fenetre--grande .fenetre__tete{padding:16px}
+  .fenetre--grande .fenetre__corps{padding:16px 16px 24px;gap:14px}
+  .fenetre--grande .fenetre__pied{padding:14px 16px}
+  .fenetre--grande .fenetre__pied .bouton{flex:1 1 auto}
+  .fenetre--grande .fenetre__pied .bouton--discret{flex:1 1 100%;margin-right:0}
   .tuiles-choix{grid-template-columns:minmax(0,1fr)}
   .resume-autorisations{padding:14px 16px;gap:6px 14px}
   .resume-autorisations__nombre{font-size:28px;line-height:34px}
@@ -667,6 +665,8 @@ body{--m1-accent-texte:var(--p700); --m1-accent-fond:var(--p50); --m1-accent-tra
 @media (max-width:640px){
   .voile--centre{padding:72px 12px 32px}
   .fenetre{padding:18px 16px;border-radius:16px}
+  .voile--grande{padding:0}
+  .fenetre--grande{width:100%;height:100vh;height:100dvh;max-height:none;padding:0;border-radius:0}
 }
 
 /* ------------------------------------------------------------------ 31. confirmation du retrait d'une activité : les autorisations perdues, compte par compte */

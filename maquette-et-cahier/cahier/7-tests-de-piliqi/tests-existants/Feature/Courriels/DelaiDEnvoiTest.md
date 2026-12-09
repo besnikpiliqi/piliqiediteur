@@ -10,8 +10,7 @@
 - **Ligne** : 23
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Feature/Emails/EnvoiDesEmailsTest` · `test_plafonds_par_membre_et_par_etablissement`
-- **Entrée à créer** : `tests/Feature/Courriels/DelaiDEnvoiTest` · `test_le_transport_smtp_attend_dix_secondes_par_defaut` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Courriels/DelaiDEnvoiTest` · `test_le_transport_smtp_attend_dix_secondes_par_defaut`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -48,8 +47,7 @@
 - **Ligne** : 75
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Feature/Emails/EnvoiDesEmailsTest` · `test_nouvel_essai_aux_trois_delais_puis_cause_en_clair`
-- **Entrée à créer** : `tests/Feature/Courriels/DelaiDEnvoiTest` · `test_un_serveur_muet_fait_echouer_l_envoi_dans_le_delai` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Courriels/DelaiDEnvoiTest` · `test_un_serveur_muet_fait_echouer_l_envoi_dans_le_delai`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -69,8 +67,7 @@
 - **Ligne** : 99
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Feature/Emails/EnvoiDesEmailsTest` · `test_domaines_reserves_refuses_en_production`
-- **Entrée à créer** : `tests/Feature/Courriels/DelaiDEnvoiTest` · `test_chaque_variable_de_la_configuration_des_e_mails_figure_dans_env_example` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Courriels/DelaiDEnvoiTest` · `test_chaque_variable_de_la_configuration_des_e_mails_figure_dans_env_example`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.

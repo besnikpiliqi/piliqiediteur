@@ -75,8 +75,7 @@
 - **Ligne** : 285
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Unit/Calendrier/FuseauxTest` · `test_seul_le_calendrier_connait_un_fuseau`
-- **Entrée à créer** : `tests/Feature/Calendrier/ReglesDuCalendrierTest` · `test_aucune_requete_n_extrait_une_date_en_sql_ni_ne_compare_par_where_date` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Calendrier/ReglesDuCalendrierTest` · `test_aucune_requete_n_extrait_une_date_en_sql_ni_ne_compare_par_where_date`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun ; constantes lues : `MOTIFS_DES_REQUETES`.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.

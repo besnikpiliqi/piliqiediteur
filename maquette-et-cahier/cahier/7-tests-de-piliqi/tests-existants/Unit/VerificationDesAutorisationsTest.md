@@ -64,8 +64,7 @@
 - **Ligne** : 51
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Authorization/CocherLesAutorisationsTest` · `test_proprietaire_coche_et_decoche_les_cases_d_un_vendeur`
-- **Entrée à créer** : `tests/Unit/VerificationDesAutorisationsTest` · `test_un_client_ne_propose_a_son_cabinet_que_les_libelles_de_ce_qu_il_peut_lui_accorder` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Unit/VerificationDesAutorisationsTest` · `test_un_client_ne_propose_a_son_cabinet_que_les_libelles_de_ce_qu_il_peut_lui_accorder`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** :

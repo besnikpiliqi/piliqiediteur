@@ -1,6 +1,6 @@
-# Code existant : `database` (migrations, fabriques, semis)
+# Code existant : `database` (migrations, fabriques)
 
-138 fichiers : 41 à garder, 83 à adapter, 1 à remplacer, 13 à retirer. Méthode, sorts et totaux : `0-index.md`.
+138 fichiers : 18 à garder, 83 à adapter, 1 à remplacer, 36 à retirer. Méthode, sorts et totaux : `0-index.md`.
 
 | Fichier | Sort | Lot | Ce qui change |
 | --- | --- | --- | --- |
@@ -119,26 +119,26 @@
 | `database/migrations/2026_10_15_100005_create_credits_de_tva_table.php` | garder | L35 | rien : la table existe telle que `cahier/2` la décrit ; table : `cahier/2-base-de-donnees/credits_de_tva.md` |
 | `database/migrations/2026_11_16_100001_create_demonstrations_table.php` | retirer | L01 | retiré : `demonstrations`, ancien site de démonstration, remplacé par la maquette (décision de l'éditeur du 07/12/2026, `demonstration.md`) (`cahier/2`, partie 18) |
 | `database/migrations/2026_11_16_100002_create_messages_vers_la_demonstration_table.php` | retirer | L01 | retiré : `messages_vers_la_demonstration`, ancien site de démonstration, remplacé par la maquette (décision de l'éditeur du 07/12/2026, `demonstration.md`) (`cahier/2`, partie 18) |
-| `database/seeders/DatabaseSeeder.php` | garder | — | semis arrêté : son code reste tel quel (protocole, point 6) ; aucun lot n'y touche (contradiction avec les renommages, rapport de la reprise) ; renvoie à des fichiers retirés ou remplacés (`ConstructionDUnModele`, `SiteDePiliqi`) : contradiction entre le semis arrêté et le retrait, rapport de la reprise |
-| `database/seeders/Semis/AchatsDeLEcartDesPrix.php` | garder | — | semis arrêté : son code reste tel quel (protocole, point 6) ; aucun lot n'y touche (contradiction avec les renommages, rapport de la reprise) |
-| `database/seeders/Semis/ActiviteDesMagasins.php` | garder | — | semis arrêté : son code reste tel quel (protocole, point 6) ; aucun lot n'y touche (contradiction avec les renommages, rapport de la reprise) |
-| `database/seeders/Semis/ChargesDesSocietes.php` | garder | — | semis arrêté : son code reste tel quel (protocole, point 6) ; aucun lot n'y touche (contradiction avec les renommages, rapport de la reprise) |
-| `database/seeders/Semis/CodesLusDansLesCourriers.php` | garder | — | semis arrêté : son code reste tel quel (protocole, point 6) ; aucun lot n'y touche (contradiction avec les renommages, rapport de la reprise) |
-| `database/seeders/Semis/CommandesDesProfessionnels.php` | garder | — | semis arrêté : son code reste tel quel (protocole, point 6) ; aucun lot n'y touche (contradiction avec les renommages, rapport de la reprise) |
-| `database/seeders/Semis/ComptesDesCas.php` | garder | — | semis arrêté : son code reste tel quel (protocole, point 6) ; aucun lot n'y touche (contradiction avec les renommages, rapport de la reprise) |
-| `database/seeders/Semis/ComptesDuBandeauDuModele.php` | garder | — | semis arrêté : son code reste tel quel (protocole, point 6) ; aucun lot n'y touche (contradiction avec les renommages, rapport de la reprise) ; sert l'ancien site de démonstration, remplacé par la maquette (décision de l'éditeur du 07/12/2026, `demonstration.md`) : à trancher (rapport) ; renvoie à des fichiers retirés ou remplacés (`CompteDuBandeau`, `RoleAuBandeau`) : contradiction entre le semis arrêté et le retrait, rapport de la reprise |
-| `database/seeders/Semis/ComptesSemes.php` | garder | — | semis arrêté : son code reste tel quel (protocole, point 6) ; aucun lot n'y touche (contradiction avec les renommages, rapport de la reprise) |
-| `database/seeders/Semis/CourriersDuSemis.php` | garder | — | semis arrêté : son code reste tel quel (protocole, point 6) ; aucun lot n'y touche (contradiction avec les renommages, rapport de la reprise) |
-| `database/seeders/Semis/DemonstrationsDesSocietes.php` | garder | — | semis arrêté : son code reste tel quel (protocole, point 6) ; aucun lot n'y touche (contradiction avec les renommages, rapport de la reprise) ; sert l'ancien site de démonstration, remplacé par la maquette (décision de l'éditeur du 07/12/2026, `demonstration.md`) : à trancher (rapport) ; renvoie à des fichiers retirés ou remplacés (`BoiteDEnvoi`, `CarteDeLaDemonstration`, `DemanderUneDemonstrationAction`, `Demonstration`, `EnvoyerLeLienDeLaDemonstration`, `EnvoyerLesMessagesALaDemonstration` et 7 autres) : contradiction entre le semis arrêté et le retrait, rapport de la reprise |
-| `database/seeders/Semis/DerniersGestes.php` | garder | — | semis arrêté : son code reste tel quel (protocole, point 6) ; aucun lot n'y touche (contradiction avec les renommages, rapport de la reprise) ; renvoie à des fichiers retirés ou remplacés (`ChargesDeLaSociete`) : contradiction entre le semis arrêté et le retrait, rapport de la reprise |
-| `database/seeders/Semis/DocumentsDesCas.php` | garder | — | semis arrêté : son code reste tel quel (protocole, point 6) ; aucun lot n'y touche (contradiction avec les renommages, rapport de la reprise) |
-| `database/seeders/Semis/FileDAttenteDuSemis.php` | garder | — | semis arrêté : son code reste tel quel (protocole, point 6) ; aucun lot n'y touche (contradiction avec les renommages, rapport de la reprise) |
-| `database/seeders/Semis/GestesDuMagasin.php` | garder | — | semis arrêté : son code reste tel quel (protocole, point 6) ; aucun lot n'y touche (contradiction avec les renommages, rapport de la reprise) |
-| `database/seeders/Semis/HorlogeDuSemis.php` | garder | — | semis arrêté : son code reste tel quel (protocole, point 6) ; aucun lot n'y touche (contradiction avec les renommages, rapport de la reprise) ; renvoie à des fichiers retirés ou remplacés (`SiteDePiliqi`) : contradiction entre le semis arrêté et le retrait, rapport de la reprise |
-| `database/seeders/Semis/MotsDePasseDuSemis.php` | garder | — | semis arrêté : son code reste tel quel (protocole, point 6) ; aucun lot n'y touche (contradiction avec les renommages, rapport de la reprise) ; renvoie à des fichiers retirés ou remplacés (`ConstruireUnModele`) : contradiction entre le semis arrêté et le retrait, rapport de la reprise |
-| `database/seeders/Semis/PieceDuSemis.php` | garder | — | semis arrêté : son code reste tel quel (protocole, point 6) ; aucun lot n'y touche (contradiction avec les renommages, rapport de la reprise) |
-| `database/seeders/Semis/RequeteDuPoste.php` | garder | — | semis arrêté : son code reste tel quel (protocole, point 6) ; aucun lot n'y touche (contradiction avec les renommages, rapport de la reprise) |
-| `database/seeders/Semis/SemisComplet.php` | garder | — | semis arrêté : son code reste tel quel (protocole, point 6) ; aucun lot n'y touche (contradiction avec les renommages, rapport de la reprise) ; renvoie à des fichiers retirés ou remplacés (`ConstructionDUnModele`) : contradiction entre le semis arrêté et le retrait, rapport de la reprise |
-| `database/seeders/Semis/ServeurDEnvoiEnPanne.php` | garder | — | semis arrêté : son code reste tel quel (protocole, point 6) ; aucun lot n'y touche (contradiction avec les renommages, rapport de la reprise) |
-| `database/seeders/Semis/SocietesDesCas.php` | garder | — | semis arrêté : son code reste tel quel (protocole, point 6) ; aucun lot n'y touche (contradiction avec les renommages, rapport de la reprise) |
-| `database/seeders/Semis/TvaDesSocietes.php` | garder | — | semis arrêté : son code reste tel quel (protocole, point 6) ; aucun lot n'y touche (contradiction avec les renommages, rapport de la reprise) |
+| `database/seeders/DatabaseSeeder.php` | retirer | L01 | retiré : semis supprimé (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6) |
+| `database/seeders/Semis/AchatsDeLEcartDesPrix.php` | retirer | L01 | retiré : semis supprimé (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6) |
+| `database/seeders/Semis/ActiviteDesMagasins.php` | retirer | L01 | retiré : semis supprimé (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6) |
+| `database/seeders/Semis/ChargesDesSocietes.php` | retirer | L01 | retiré : semis supprimé (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6) |
+| `database/seeders/Semis/CodesLusDansLesCourriers.php` | retirer | L01 | retiré : semis supprimé (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6) |
+| `database/seeders/Semis/CommandesDesProfessionnels.php` | retirer | L01 | retiré : semis supprimé (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6) |
+| `database/seeders/Semis/ComptesDesCas.php` | retirer | L01 | retiré : semis supprimé (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6) |
+| `database/seeders/Semis/ComptesDuBandeauDuModele.php` | retirer | L01 | retiré : semis supprimé (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6) |
+| `database/seeders/Semis/ComptesSemes.php` | retirer | L01 | retiré : semis supprimé (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6) |
+| `database/seeders/Semis/CourriersDuSemis.php` | retirer | L01 | retiré : semis supprimé (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6) |
+| `database/seeders/Semis/DemonstrationsDesSocietes.php` | retirer | L01 | retiré : semis supprimé (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6) |
+| `database/seeders/Semis/DerniersGestes.php` | retirer | L01 | retiré : semis supprimé (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6) |
+| `database/seeders/Semis/DocumentsDesCas.php` | retirer | L01 | retiré : semis supprimé (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6) |
+| `database/seeders/Semis/FileDAttenteDuSemis.php` | retirer | L01 | retiré : semis supprimé (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6) |
+| `database/seeders/Semis/GestesDuMagasin.php` | retirer | L01 | retiré : semis supprimé (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6) |
+| `database/seeders/Semis/HorlogeDuSemis.php` | retirer | L01 | retiré : semis supprimé (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6) |
+| `database/seeders/Semis/MotsDePasseDuSemis.php` | retirer | L01 | retiré : semis supprimé (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6) |
+| `database/seeders/Semis/PieceDuSemis.php` | retirer | L01 | retiré : semis supprimé (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6) |
+| `database/seeders/Semis/RequeteDuPoste.php` | retirer | L01 | retiré : semis supprimé (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6) |
+| `database/seeders/Semis/SemisComplet.php` | retirer | L01 | retiré : semis supprimé (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6) |
+| `database/seeders/Semis/ServeurDEnvoiEnPanne.php` | retirer | L01 | retiré : semis supprimé (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6) |
+| `database/seeders/Semis/SocietesDesCas.php` | retirer | L01 | retiré : semis supprimé (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6) |
+| `database/seeders/Semis/TvaDesSocietes.php` | retirer | L01 | retiré : semis supprimé (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6) |

@@ -21,15 +21,24 @@
    - troisième contrôle : C7 refuse chaque contournement de la sonde t08 (this, (0, eval), import(…)) et le compteur du
      serveur, et exige 'use strict' en tête de chaque app-*.js, dont la concaténation se lit en mode strict (sonde
      t08b) ; C9 refuse dans l'action d'un geste à jeton tout contrôle de son auteur (E1) ;
-   - C17 (décision de l'éditeur du 08/12/2026) refuse, sur un petit dépôt fictif, un fichier de la liste de référence
-     oublié dans cahier/8 (une ligne de 0-index.md ne compte pas), cité deux fois, un fichier cité hors de la liste ou
-     disparu, cahier/8 absent, et la lecture de la liste hors d'un dépôt git ; le dépôt lui-même passe. ;
+   - C17 (décision de l'éditeur du 08/12/2026) lit la liste de référence figée de cahier/8 et refuse, sur un petit
+     dépôt fictif, un chemin de la liste oublié dans cahier/8 (une ligne de 0-index.md ne compte pas), cité deux fois,
+     un chemin cité hors de la liste, cahier/8 ou sa liste absents, une liste vide, sans commit dans son en-tête, mal
+     triée, en double ou à chemin à espaces ; tant que le code n'a pas commencé, il compare la liste à « git ls-files »
+     dans les deux sens (fichier ajouté, fichier manquant) sur un vrai petit dépôt git, ne compte pas
+     maquette-et-cahier/, .claude/, notes/ ni CLAUDE.md, s'arrête de comparer quand le code a commencé et échoue hors
+     d'un dépôt git ; le dépôt lui-même passe, avec ses 2109 chemins ;
    - C18 rapproche les tests de tests/ (PHPUnit et Pest) de leur état des lieux, cahier/7-tests-de-piliqi/tests-existants/ :
      la copie elle-même passe ; sur un faux tests/ et son faux état des lieux, dans un dossier temporaire, l'état des lieux
      juste passe, et un test oublié, une entrée en double, une entrée d'un test inexistant, une entrée sans sort, sans
      module, avec la clé d'une entrée absente du fichier du module 1 ou une clé au lieu de « à reprendre par le module N »,
      un titre PHPUnit donné à un test Pest, un fichier sans état des lieux, un état des lieux sans fichier, un titre ou un
-     sort du fichier manquant échouent chacun une fois. */
+     sort du fichier manquant échouent chacun une fois ; dans l'autre sens, par le champ « Tests existants repris » des
+     entrées du faux cahier/7, un test repris qu'aucune entrée ne cite, un test cité par deux entrées, une citation d'un
+     test ou d'un fichier inexistants, une citation qui n'a pas la forme d'une citation, une méthode citée « description »
+     ou un test Pest cité `méthode`, un test cité deux fois par la même entrée, la citation d'un test « retirer », et une
+     citation par une entrée que la clé du test ne nomme pas (une autre entrée du même fichier, l'entrée de l'autre
+     fichier, un test d'un module pas encore écrit) échouent chacune une fois. */
 'use strict';
 
 const test = require('node:test');
@@ -730,66 +739,143 @@ test('C9 (E1) : l\'action d\'un geste à jeton ne contrôle jamais son auteur, n
   assert.deepEqual(python(`print(json.dumps(verifier.c9_controles_dans_l_action(verifier.chemins(${JSON.stringify(DOSSIER_DE_LA_MAQUETTE)})), ensure_ascii=False))`), [], 'la maquette elle-même passe');
 });
 
-/* C17 (décision de l'éditeur du 08/12/2026) : chaque fichier de la liste de référence a exactement une ligne dans
-   cahier/8-reprise-du-code-existant/, et chaque fichier cité existe. Le contrôle pur s'éprouve sur un petit dépôt
-   fictif, dans un dossier temporaire du système ; le dépôt lui-même passe. */
+/* C17 (décision de l'éditeur du 08/12/2026) : la liste de référence est figée dans
+   cahier/8-reprise-du-code-existant/0-liste-de-reference.txt ; chaque chemin de la liste a exactement une ligne dans
+   cahier/8, chaque chemin cité par cahier/8 est dans la liste, et tant que le code n'a pas commencé (constante
+   LE_CODE_A_COMMENCE) la liste est celle de « git ls-files ». Le contrôle pur s'éprouve sur un petit dépôt fictif, dans
+   un dossier temporaire du système ; le dépôt lui-même passe. */
 const ESSAIS_DE_CAHIER_8 = [
-  'import pathlib, shutil, tempfile',
+  'import pathlib, shutil, subprocess, tempfile',
   'LISTE = ["app/A.php", "app/B.php", "tests/CTest.php"]',
-  'ENTETE = "| Fichier | Sort | Lot | Ce qui change |\\n| --- | --- | --- | --- |\\n"',
+  'ENTETE_DES_PARTIES = "| Fichier | Sort | Lot | Ce qui change |\\n| --- | --- | --- | --- |\\n"',
+  'COMMIT = "# Commit du code : 0123abcd de la branche essai\\n"',
   'def ligne(fichier):',
   '    return f"| `{fichier}` | garder | L01 | rien |\\n"',
-  'def essai(parties, absents=(), sans_dossier=False):',
+  'def figee(chemins, entete=COMMIT):',
+  '    return "# Liste de référence figée\\n" + entete + "".join(f"{c}\\n" for c in chemins)',
+  'def essai(parties, liste=LISTE, texte_de_la_liste=None, sans_dossier=False, sans_liste=False):',
+  '    """Une copie fictive : le dossier de cahier/8 (ses parties et sa liste figée) dans maquette-et-cahier/cahier."""',
   '    racine = pathlib.Path(tempfile.mkdtemp(prefix="piliqi-cahier8-"))',
   '    try:',
-  '        for fichier in LISTE:',
-  '            if fichier not in absents:',
-  '                (racine / fichier).parent.mkdir(parents=True, exist_ok=True)',
-  '                (racine / fichier).write_text("<?php\\n", encoding="utf-8")',
-  '        dossier = racine / "cahier" / verifier.REPRISE',
+  '        dossier = racine / "maquette-et-cahier" / "cahier" / verifier.REPRISE',
   '        if not sans_dossier:',
   '            dossier.mkdir(parents=True)',
   '            for nom, fichiers in parties.items():',
-  '                (dossier / nom).write_text("# Partie\\n\\n" + ENTETE + "".join(ligne(f) for f in fichiers), encoding="utf-8")',
-  '        return verifier.controler_la_reprise(LISTE, dossier, racine)',
+  '                (dossier / nom).write_text("# Partie\\n\\n" + ENTETE_DES_PARTIES + "".join(ligne(f) for f in fichiers), encoding="utf-8")',
+  '            if not sans_liste:',
+  '                (dossier / verifier.LISTE_FIGEE).write_text(texte_de_la_liste if texte_de_la_liste is not None else figee(liste), encoding="utf-8")',
+  '        return verifier.c17_reprise_du_code_existant({"cahier": racine / "maquette-et-cahier" / "cahier", "depot": racine})',
+  '    finally:',
+  '        shutil.rmtree(racine)',
+  'def depot_git(fichiers_du_depot, parties, ecart=(), commande_git=True):',
+  '    """Un vrai petit dépôt git : les fichiers du dépôt, cahier/8 et sa liste figée ; `ecart` ajoute ou retire des fichiers."""',
+  '    racine = pathlib.Path(tempfile.mkdtemp(prefix="piliqi-depot-"))',
+  '    try:',
+  '        for fichier in fichiers_du_depot:',
+  '            (racine / fichier).parent.mkdir(parents=True, exist_ok=True)',
+  '            (racine / fichier).write_text("<?php\\n", encoding="utf-8")',
+  '        dossier = racine / "maquette-et-cahier" / "cahier" / verifier.REPRISE',
+  '        dossier.mkdir(parents=True)',
+  '        for nom, fichiers in parties.items():',
+  '            (dossier / nom).write_text("# Partie\\n\\n" + ENTETE_DES_PARTIES + "".join(ligne(f) for f in fichiers), encoding="utf-8")',
+  '        (dossier / verifier.LISTE_FIGEE).write_text(figee(LISTE), encoding="utf-8")',
+  '        (racine / "CLAUDE.md").write_text("x", encoding="utf-8")',
+  '        (racine / ".claude").mkdir()',
+  '        (racine / ".claude" / "r.md").write_text("x", encoding="utf-8")',
+  '        if commande_git:',
+  '            subprocess.run(["git", "init", "-q", str(racine)], check=True)',
+  '            subprocess.run(["git", "-C", str(racine), "add", "-A"], check=True)',
+  '        return verifier.c17_reprise_du_code_existant({"cahier": racine / "maquette-et-cahier" / "cahier", "depot": racine})',
   '    finally:',
   '        shutil.rmtree(racine)',
   'def hors_d_un_depot():',
   '    racine = pathlib.Path(tempfile.mkdtemp(prefix="piliqi-sans-git-"))',
   '    try:',
-  '        verifier.liste_de_reference(racine)',
+  '        verifier.fichiers_du_depot(racine)',
   '        return "aucune erreur"',
   '    except RuntimeError as erreur:',
   '        return str(erreur).split(" (")[0]',
   '    finally:',
   '        shutil.rmtree(racine)',
+  'def sans_la_comparaison(rappel):',
+  '    """Le code a commencé : la comparaison à git ls-files s\'arrête."""',
+  '    avant = verifier.LE_CODE_A_COMMENCE',
+  '    verifier.LE_CODE_A_COMMENCE = True',
+  '    try:',
+  '        return rappel()',
+  '    finally:',
+  '        verifier.LE_CODE_A_COMMENCE = avant',
 ].join('\n');
 
-test('C17 : chaque fichier de la liste de référence a une seule ligne dans cahier/8, et chaque fichier cité existe ; un oubli, un doublon, un fichier inconnu ou disparu échouent en le nommant', () => {
+test('C17 : chaque chemin de la liste figée a une seule ligne dans cahier/8, et chaque chemin cité est dans la liste ; un oubli, un doublon, un chemin hors de la liste, une liste absente ou mal faite échouent en le nommant', () => {
   const resultats = python(`${ESSAIS_DE_CAHIER_8}
+BONNES_PARTIES = {'a.md': ['app/A.php', 'app/B.php'], 'b.md': ['tests/CTest.php']}
+def sans_git(parties, **options):
+    """La partie « liste figée contre cahier/8 » seule : la comparaison à git ls-files est arrêtée."""
+    return sans_la_comparaison(lambda: essai(parties, **options))
 print(json.dumps({
-  'complet': essai({'a.md': ['app/A.php', 'app/B.php'], 'b.md': ['tests/CTest.php']}),
-  'oubli': essai({'a.md': ['app/A.php'], 'b.md': ['tests/CTest.php']}),
-  'oubli_cite_par_l_index': essai({'0-index.md': ['app/B.php'], 'a.md': ['app/A.php'], 'b.md': ['tests/CTest.php']}),
-  'doublon': essai({'a.md': ['app/A.php', 'app/B.php'], 'b.md': ['tests/CTest.php', 'app/B.php']}),
-  'inconnu': essai({'a.md': ['app/A.php', 'app/B.php'], 'b.md': ['tests/CTest.php', 'app/Inexistant.php']}),
-  'disparu': essai({'a.md': ['app/A.php', 'app/B.php'], 'b.md': ['tests/CTest.php']}, absents=('app/B.php',)),
-  'sans_dossier': essai({}, sans_dossier=True),
-  'hors_d_un_depot': hors_d_un_depot(),
+  'complet': sans_git(BONNES_PARTIES),
+  'oubli': sans_git({'a.md': ['app/A.php'], 'b.md': ['tests/CTest.php']}),
+  'oubli_cite_par_l_index': sans_git({'0-index.md': ['app/B.php'], 'a.md': ['app/A.php'], 'b.md': ['tests/CTest.php']}),
+  'doublon': sans_git({'a.md': ['app/A.php', 'app/B.php'], 'b.md': ['tests/CTest.php', 'app/B.php']}),
+  'hors_de_la_liste': sans_git({'a.md': ['app/A.php', 'app/B.php'], 'b.md': ['tests/CTest.php', 'app/Inexistant.php']}),
+  'sans_dossier': sans_git({}, sans_dossier=True),
+  'sans_liste': sans_git(BONNES_PARTIES, sans_liste=True),
+  'liste_vide': sans_git(BONNES_PARTIES, texte_de_la_liste=figee([])),
+  'liste_sans_commit': sans_git(BONNES_PARTIES, texte_de_la_liste=figee(LISTE, entete='# autre en-tête\\n')),
+  'liste_mal_triee': sans_git(BONNES_PARTIES, texte_de_la_liste=figee(['app/B.php', 'app/A.php', 'tests/CTest.php'])),
+  'liste_en_double': sans_git(BONNES_PARTIES, texte_de_la_liste=figee(['app/A.php', 'app/A.php', 'app/B.php', 'tests/CTest.php'])),
+  'chemin_a_espaces': sans_git(BONNES_PARTIES, texte_de_la_liste=figee(['app/A.php', 'app/B.php ', 'tests/CTest.php'])),
 }, ensure_ascii=False))`);
   const dossier = 'cahier/8-reprise-du-code-existant/';
-  assert.deepEqual(resultats.complet, [], 'chaque fichier une fois : C17 passe');
+  const liste = 'sa liste figée';
+  assert.deepEqual(resultats.complet, [], 'chaque chemin une fois : C17 passe');
   assert.deepEqual(resultats.oubli, [`C17 : \`app/B.php\` absent de ${dossier} ; lui écrire sa ligne (sort, lot, ce qui change) dans la partie de son dossier`]);
   assert.deepEqual(resultats.oubli_cite_par_l_index, [`C17 : \`app/B.php\` absent de ${dossier} ; lui écrire sa ligne (sort, lot, ce qui change) dans la partie de son dossier`], 'une ligne de 0-index.md ne compte pas');
   assert.deepEqual(resultats.doublon, [`C17 : \`app/B.php\` cité 2 fois dans ${dossier} (a.md, ligne 6 ; b.md, ligne 6) ; une seule ligne par fichier`]);
-  assert.deepEqual(resultats.inconnu, [`C17 : \`app/Inexistant.php\`, cité dans ${dossier} (b.md, ligne 6), n'est pas un fichier du dépôt hors maquette-et-cahier/, .claude/, notes/ et CLAUDE.md ; corriger son chemin ou retirer sa ligne`]);
-  assert.deepEqual(resultats.disparu, [`C17 : \`app/B.php\`, cité dans ${dossier} (a.md, ligne 6), n'existe plus dans la copie de travail`]);
+  assert.deepEqual(resultats.hors_de_la_liste, [`C17 : \`app/Inexistant.php\`, cité dans ${dossier} (b.md, ligne 6), n'est pas dans la liste figée 0-liste-de-reference.txt ; corriger son chemin ou retirer sa ligne`]);
   assert.deepEqual(resultats.sans_dossier, [`C17 : ${dossier} absent ; chaque fichier du code existant y a sa ligne (décision de l'éditeur du 08/12/2026)`]);
-  assert.equal(resultats.hors_d_un_depot, `C17 : la liste de référence de ${dossier} se lit par « git ls-files » à la racine du dépôt`, 'hors d\'un dépôt git, C17 échoue au lieu de passer en silence');
+  assert.equal(resultats.sans_liste.length, 1, liste + ' absente : un seul échec');
+  assert.match(resultats.sans_liste[0], /^C17 : la liste de référence figée cahier\/8-reprise-du-code-existant\/0-liste-de-reference\.txt est absente/u);
+  assert.deepEqual(resultats.liste_vide, ['C17 : 0-liste-de-reference.txt ne contient aucun chemin']);
+  assert.deepEqual(resultats.liste_sans_commit, ["C17 : 0-liste-de-reference.txt : l'en-tête ne dit pas le commit du code d'où la liste vient (une ligne « # Commit du code : … »)"]);
+  assert.deepEqual(resultats.liste_mal_triee, ["C17 : 0-liste-de-reference.txt n'est pas triée, ou nomme deux fois un même chemin"]);
+  assert.deepEqual(resultats.liste_en_double, ["C17 : 0-liste-de-reference.txt n'est pas triée, ou nomme deux fois un même chemin (app/A.php)"]);
+  assert.equal(resultats.chemin_a_espaces.length, 1, 'un chemin à espaces en queue : un échec');
+  assert.match(resultats.chemin_a_espaces[0], /^C17 : 0-liste-de-reference\.txt, ligne \d+ : le chemin « app\/B\.php  » a des espaces en tête ou en queue$/u);
+});
+
+test('C17 : tant que le code n\'a pas commencé, la liste figée est celle de git ls-files, dans les deux sens ; le code commencé, la comparaison s\'arrête ; hors d\'un dépôt git, C17 échoue', () => {
+  const resultats = python(`${ESSAIS_DE_CAHIER_8}
+BONNES_PARTIES = {'a.md': ['app/A.php', 'app/B.php'], 'b.md': ['tests/CTest.php']}
+print(json.dumps({
+  'identique': depot_git(LISTE, BONNES_PARTIES),
+  'fichier_ajoute': depot_git(LISTE + ['app/Nouveau.php'], BONNES_PARTIES),
+  'fichier_manquant': depot_git(['app/A.php', 'tests/CTest.php'], BONNES_PARTIES),
+  'hors_de_la_reprise': depot_git(LISTE + ['maquette-et-cahier/x.md', 'notes/n.md'], BONNES_PARTIES),
+  'code_commence': sans_la_comparaison(lambda: depot_git(LISTE + ['app/Nouveau.php', 'app/Renomme.php'], BONNES_PARTIES)),
+  'hors_d_un_depot': hors_d_un_depot(),
+}, ensure_ascii=False))`);
+  const conseil = 'un fichier du code a changé sans que cahier/8-reprise-du-code-existant/ le suive ; si le code a commencé (L01), passer LE_CODE_A_COMMENCE à True dans outils/verifier.py';
+  assert.deepEqual(resultats.identique, [], 'la liste figée et git ls-files sont les mêmes : C17 passe');
+  assert.deepEqual(resultats.hors_de_la_reprise, [], 'maquette-et-cahier/, .claude/, notes/ et CLAUDE.md ne comptent pas');
+  assert.deepEqual(resultats.fichier_ajoute, [`C17 : \`app/Nouveau.php\`, fichier du dépôt, n'est pas dans la liste figée ; ${conseil}`]);
+  assert.deepEqual(resultats.fichier_manquant, [`C17 : \`app/B.php\`, dans la liste figée, n'est plus un fichier du dépôt ; ${conseil}`]);
+  assert.deepEqual(resultats.code_commence, [], 'le code a commencé : un fichier ajouté ou renommé ne fait plus échouer C17');
+  assert.equal(resultats.hors_d_un_depot, 'C17 : la comparaison de la liste figée de cahier/8-reprise-du-code-existant/ au dépôt se lit par « git ls-files » à la racine du dépôt', 'hors d\'un dépôt git, C17 échoue au lieu de passer en silence');
+});
+
+test('C17 : le dépôt lui-même passe ; sa liste figée tient les 2109 chemins du code existant, triés, sous un en-tête qui dit le commit', () => {
   const depot = python(`c = verifier.chemins(${JSON.stringify(DOSSIER_DE_LA_MAQUETTE)})
-print(json.dumps({'liste': len(verifier.liste_de_reference(c['depot'])), 'echecs': verifier.c17_reprise_du_code_existant(c)}, ensure_ascii=False))`);
-  assert.ok(depot.liste > 0, 'la liste de référence du dépôt n\'est pas vide');
+liste, echecs = verifier.lire_la_liste_figee(c['cahier'] / verifier.REPRISE)
+print(json.dumps({'liste': len(liste), 'lecture': echecs, 'echecs': verifier.c17_reprise_du_code_existant(c), 'code_commence': verifier.LE_CODE_A_COMMENCE, 'depot': len(verifier.fichiers_du_depot(c['depot']))}, ensure_ascii=False))`);
+  assert.equal(depot.liste, 2109, 'la liste figée tient les 2109 chemins');
+  assert.deepEqual(depot.lecture, [], 'la liste figée est bien faite');
   assert.deepEqual(depot.echecs, [], 'le dépôt lui-même passe');
+  assert.equal(depot.code_commence, false, 'le code n\'a pas commencé');
+  assert.equal(depot.depot, 2109, 'git ls-files donne les mêmes 2109 fichiers');
+  const texte = fs.readFileSync(path.join(DOSSIER_DE_LA_MAQUETTE, '..', 'cahier', '8-reprise-du-code-existant', '0-liste-de-reference.txt'), 'utf8');
+  assert.match(texte, /^# Commit du code : 860014ae de la branche claude\/saas-invoice-editor-architecture-q6eizh/mu, 'l\'en-tête dit le commit du code');
 });
 
 /* Un faux tests/ et son faux état des lieux, pour C18 : une classe de base abstraite, une classe PHPUnit (deux méthodes
@@ -813,10 +899,15 @@ const FAUX_TESTS = {
   'tests/Fixtures/donnees.json': '{}\n',
 };
 const CLE_DU_MODULE_1 = '`tests/Feature/Socle/ExempleTest` · `test_exemple`';
+const CLE_AUTRE_DU_MODULE_1 = '`tests/Feature/Socle/ExempleTest` · `test_autre`';
 const CLE_GENERALE = '`tests/Unit/Qualite/QualiteTest` · `test_seuils`';
+const REPRIS = (...citations) => ['- **Tests existants repris** :', ...citations.map((citation) => `  - ${citation}`)].join('\n');
+const CITE_UN = '`tests/Feature/Socle/ExempleTest.php` · `test_un`';
+const CITE_DEUX = '`tests/Feature/Socle/ExempleTest.php` · `test_deux`';
+const CITE_PEST = '`tests/Browser/ParcoursTest.php` · « marche avec des données »';
 const FAUX_CAHIER_7 = {
-  'module-01-socle.md': `# Module 1\n\n### ${CLE_DU_MODULE_1}\n\n- **Lot** : L01\n`,
-  'tests-generaux.md': `# Tests généraux\n\n### ${CLE_GENERALE}\n\n- **Lot** : L01\n`,
+  'module-01-socle.md': `# Module 1\n\n### ${CLE_DU_MODULE_1}\n\n- **Lot** : L01\n${REPRIS(CITE_UN, CITE_PEST)}\n\n### ${CLE_AUTRE_DU_MODULE_1}\n\n- **Lot** : L01\n`,
+  'tests-generaux.md': `# Tests généraux\n\n### ${CLE_GENERALE}\n\n- **Lot** : L01\n${REPRIS(CITE_DEUX)}\n`,
 };
 const ENTREE = (titre, sort, module, cle) => [titre, '', '- **Ligne** : 1', `- **Sort** : ${sort}`, `- **Module** : ${module}`, `- **Clé** : ${cle}`,
   '- **Assertions** (1) :', '', '~~~~~', '## `test_dans_un_bloc` (ne compte pas : dans un bloc)', '1. $this->assertTrue(true)', '~~~~~', ''].join('\n');
@@ -832,7 +923,7 @@ const FAUX_ETAT_DES_LIEUX = {
     ENTREE('## « marche avec des données »', 'remplacer', '1', CLE_DU_MODULE_1)].join('\n'),
 };
 
-test('C18 : la copie passe ; sur un faux tests/, un test oublié, en double, inexistant, sans sort, sans module, ou dont la clé n\'existe pas, échoue une fois', () => {
+test('C18 : la copie passe ; sur un faux tests/, un test oublié, en double, inexistant, sans sort, sans module, dont la clé n\'existe pas, ou que les entrées ne citent pas en retour, échoue une fois', () => {
   const racine = fs.mkdtempSync(path.join(os.tmpdir(), 'piliqi-c18-'));
   try {
     Object.entries(FAUX_TESTS).forEach(([nom, texte]) => {
@@ -848,15 +939,24 @@ test('C18 : la copie passe ; sur un faux tests/, un test oublié, en double, ine
       'import pathlib, shutil',
       `racine = pathlib.Path(${JSON.stringify(racine)})`,
       `etat = ${JSON.stringify(FAUX_ETAT_DES_LIEUX)}`,
+      `cahier = ${JSON.stringify(FAUX_CAHIER_7)}`,
       'c = {"tests": racine / "tests", "cahier": racine / "cahier"}',
       'dossier = racine / "cahier" / "7-tests-de-piliqi" / "tests-existants"',
-      'def essai(changer=lambda e: e):',
+      'def essai(changer=lambda e: e, changer_le_cahier=lambda e: e):',
       '    if dossier.exists():',
       '        shutil.rmtree(dossier)',
       '    for nom, texte in changer(dict(etat)).items():',
       '        (dossier / nom).parent.mkdir(parents=True, exist_ok=True)',
       '        (dossier / nom).write_text(texte, encoding="utf-8")',
+      '    for nom, texte in changer_le_cahier(dict(cahier)).items():',
+      '        (dossier.parent / nom).write_text(texte, encoding="utf-8")',
       '    return verifier.c18_tests_existants(c)',
+      'def ensemble(*changements):',
+      '    def changement(e):',
+      '        for un_changement in changements:',
+      '            e = un_changement(e)',
+      '        return e',
+      '    return changement',
       'def remplacer(nom, avant, apres, fois=1):',
       '    def changement(e):',
       '        assert avant in e[nom], (nom, avant)',
@@ -875,6 +975,13 @@ test('C18 : la copie passe ; sur un faux tests/, un test oublié, en double, ine
       '    return changement',
       'E = "Feature/Socle/ExempleTest.md"',
       'P = "Browser/ParcoursTest.md"',
+      'M = "module-01-socle.md"',
+      'G = "tests-generaux.md"',
+      `CITE_UN = ${JSON.stringify('  - ' + CITE_UN)}`,
+      `CITE_DEUX = ${JSON.stringify('  - ' + CITE_DEUX)}`,
+      `CITE_PEST = ${JSON.stringify('  - ' + CITE_PEST)}`,
+      `AUTRE = ${JSON.stringify('### ' + CLE_AUTRE_DU_MODULE_1 + '\n\n- **Lot** : L01\n')}`,
+      `REPRIS = ${JSON.stringify('- **Tests existants repris** :')}`,
       'un = etat[E][etat[E].index("## `test_un`"):etat[E].index("## `test_deux`")]',
       'tests, problemes = verifier.tests_existants(racine / "tests")',
       'print(json.dumps({',
@@ -895,6 +1002,18 @@ test('C18 : la copie passe ; sur un faux tests/, un test oublié, en double, ine
       '  "etat_sans_fichier": essai(avec("Feature/Socle/AutreTest.md", "# `tests/Feature/Socle/AutreTest.php`\\n\\n- **Sort du fichier** : garder\\n")),',
       '  "mauvais_titre": essai(remplacer("TestCase.md", "# `tests/TestCase.php`", "# `tests/Base.php`")),',
       '  "sans_sort_du_fichier": essai(remplacer("TestCase.md", "- **Sort du fichier** : adapter\\n", "")),',
+      '  "non_cite": essai(changer_le_cahier=remplacer(M, CITE_UN + "\\n", "")),',
+      '  "cite_par_deux_entrees": essai(changer_le_cahier=remplacer(M, AUTRE, AUTRE + REPRIS + "\\n" + CITE_UN + "\\n")),',
+      '  "citation_d_un_test_inexistant": essai(changer_le_cahier=remplacer(M, CITE_UN + "\\n", CITE_UN + "\\n" + CITE_UN.replace("test_un", "test_inconnu") + "\\n")),',
+      '  "citation_d_un_fichier_inexistant": essai(changer_le_cahier=remplacer(M, CITE_UN + "\\n", CITE_UN + "\\n" + CITE_UN.replace("ExempleTest.php", "AutreTest.php") + "\\n")),',
+      '  "citation_mal_formee": essai(changer_le_cahier=remplacer(M, CITE_UN + "\\n", CITE_UN + "\\n  - ExempleTest · test_un\\n")),',
+      '  "methode_citee_en_description": essai(changer_le_cahier=remplacer(M, CITE_UN, CITE_UN.replace("`test_un`", "« test_un »"))),',
+      '  "pest_cite_en_methode": essai(changer_le_cahier=remplacer(M, CITE_PEST, CITE_PEST.replace("« marche avec des données »", "`marche avec des données`"))),',
+      '  "cite_deux_fois_par_l_entree": essai(changer_le_cahier=remplacer(M, CITE_UN + "\\n", CITE_UN + "\\n" + CITE_UN + "\\n")),',
+      '  "citation_d_un_test_retire": essai(changer_le_cahier=remplacer(M, CITE_UN + "\\n", CITE_UN + "\\n" + CITE_UN.replace("test_un", "troisieme") + "\\n")),',
+      '  "cle_d_une_autre_entree": essai(remplacer(E, "- **Clé** : " + ' + JSON.stringify(CLE_DU_MODULE_1) + ', "- **Clé** : " + ' + JSON.stringify(CLE_AUTRE_DU_MODULE_1) + ')),',
+      '  "citation_dans_l_autre_fichier": essai(changer_le_cahier=ensemble(remplacer(G, REPRIS + "\\n" + CITE_DEUX + "\\n", ""), remplacer(M, CITE_UN + "\\n", CITE_UN + "\\n" + CITE_DEUX + "\\n"))),',
+      '  "citation_d_un_module_non_ecrit": essai(changer_le_cahier=remplacer(M, CITE_PEST, CITE_PEST + "\\n" + CITE_PEST.replace("marche avec des données", "un geste dans la page"))),',
       '}, ensure_ascii=False))',
     ].join('\n'));
     assert.deepEqual(resultats.problemes, []);
@@ -925,6 +1044,18 @@ test('C18 : la copie passe ; sur un faux tests/, un test oublié, en double, ine
     uneFois('etat_sans_fichier', /^C18 : tests-existants\/Feature\/Socle\/AutreTest\.md ne désigne aucun fichier de tests\/ ; le retirer, ou corriger son chemin$/u);
     uneFois('mauvais_titre', /^C18 : tests-existants\/TestCase\.md ne s'ouvre pas sur le titre « # `tests\/TestCase\.php` »$/u);
     uneFois('sans_sort_du_fichier', /^C18 : tests-existants\/TestCase\.md n'a pas de « Sort du fichier » parmi garder, adapter, remplacer, retirer$/u);
+    uneFois('non_cite', /^C18 : tests-existants\/Feature\/Socle\/ExempleTest\.md, ligne \d+ : test_un \(garder\) n'est cité par aucune entrée ; l'entrée `tests\/Feature\/Socle\/ExempleTest` · `test_exemple` de module-01-socle\.md le cite dans « Tests existants repris »$/u);
+    uneFois('cite_par_deux_entrees', /^C18 : tests-existants\/Feature\/Socle\/ExempleTest\.md, ligne \d+ : test_un est cité par 2 entrées \(module-01-socle\.md · `tests\/Feature\/Socle\/ExempleTest` · `test_exemple` ; module-01-socle\.md · `tests\/Feature\/Socle\/ExempleTest` · `test_autre`\) ; seule l'entrée de sa clé, `tests\/Feature\/Socle\/ExempleTest` · `test_exemple`, le cite$/u);
+    uneFois('citation_d_un_test_inexistant', /^C18 : module-01-socle\.md, ligne \d+ : l'entrée `tests\/Feature\/Socle\/ExempleTest` · `test_exemple` cite tests\/Feature\/Socle\/ExempleTest\.php · test_inconnu, qui n'est pas un test de tests\/ ; corriger la citation, ou la retirer$/u);
+    uneFois('citation_d_un_fichier_inexistant', /^C18 : module-01-socle\.md, ligne \d+ : l'entrée `tests\/Feature\/Socle\/ExempleTest` · `test_exemple` cite tests\/Feature\/Socle\/AutreTest\.php · test_un, qui n'est pas un test de tests\/ ; corriger la citation, ou la retirer$/u);
+    uneFois('citation_mal_formee', /^C18 : module-01-socle\.md, ligne \d+ : « - ExempleTest · test_un » n'est pas une citation de « Tests existants repris » ; une par ligne/u);
+    uneFois('methode_citee_en_description', /^C18 : module-01-socle\.md, ligne \d+ : tests\/Feature\/Socle\/ExempleTest\.php · test_un se cite « `méthode` » pour une méthode PHPUnit, « « description » » pour un test Pest$/u);
+    uneFois('pest_cite_en_methode', /^C18 : module-01-socle\.md, ligne \d+ : tests\/Browser\/ParcoursTest\.php · marche avec des données se cite « `méthode` » pour une méthode PHPUnit, « « description » » pour un test Pest$/u);
+    uneFois('cite_deux_fois_par_l_entree', /^C18 : module-01-socle\.md, ligne \d+ : l'entrée `tests\/Feature\/Socle\/ExempleTest` · `test_exemple` cite deux fois tests\/Feature\/Socle\/ExempleTest\.php · test_un \(lignes \d+ et \d+\) ; n'en garder qu'une$/u);
+    uneFois('citation_d_un_test_retire', /^C18 : module-01-socle\.md, ligne \d+ : l'entrée `tests\/Feature\/Socle\/ExempleTest` · `test_exemple` cite tests\/Feature\/Socle\/ExempleTest\.php · troisieme, que son état des lieux \(tests-existants\/Feature\/Socle\/ExempleTest\.md, ligne \d+\) retire ; un test retiré n'est repris par aucune entrée$/u);
+    uneFois('cle_d_une_autre_entree', /^C18 : module-01-socle\.md, ligne \d+ : l'entrée `tests\/Feature\/Socle\/ExempleTest` · `test_exemple` cite tests\/Feature\/Socle\/ExempleTest\.php · test_un, dont l'état des lieux \(tests-existants\/Feature\/Socle\/ExempleTest\.md, ligne \d+\) nomme la clé « `tests\/Feature\/Socle\/ExempleTest` · `test_autre` » \(module-01-socle\.md\) ; la citation va dans l'entrée que nomme sa clé$/u);
+    uneFois('citation_dans_l_autre_fichier', /^C18 : module-01-socle\.md, ligne \d+ : l'entrée `tests\/Feature\/Socle\/ExempleTest` · `test_exemple` cite tests\/Feature\/Socle\/ExempleTest\.php · test_deux, dont l'état des lieux \(tests-existants\/Feature\/Socle\/ExempleTest\.md, ligne \d+\) nomme la clé « `tests\/Unit\/Qualite\/QualiteTest` · `test_seuils` » \(tests-generaux\.md\) ; la citation va dans l'entrée que nomme sa clé$/u);
+    uneFois('citation_d_un_module_non_ecrit', /^C18 : module-01-socle\.md, ligne \d+ : l'entrée `tests\/Feature\/Socle\/ExempleTest` · `test_exemple` cite tests\/Browser\/ParcoursTest\.php · un geste dans la page, dont l'état des lieux \(tests-existants\/Browser\/ParcoursTest\.md, ligne \d+\) nomme la clé « à reprendre par le module 5 » \(module-05-[a-z-]+\.md\) ; la citation va dans l'entrée que nomme sa clé$/u);
   } finally {
     fs.rmSync(racine, { recursive: true, force: true });
   }

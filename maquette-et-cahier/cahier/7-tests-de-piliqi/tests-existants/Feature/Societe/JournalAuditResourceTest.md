@@ -70,8 +70,7 @@
 - **Ligne** : 108
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Browser/Audit/JournalDAuditTest` · `test_ouvert_au_seul_proprietaire`
-- **Entrée à créer** : `tests/Feature/Societe/JournalAuditResourceTest` · `test_les_filtres_ne_proposent_que_la_societe` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Societe/JournalAuditResourceTest` · `test_les_filtres_ne_proposent_que_la_societe`
 - **Données de départ** : aides : `ouvrirUneSociete()`, `ouvrirUnAutreMagasin()`, `inscrire()`, `proprietaireDe()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `Livewire::test(ListEntreesAudit::class)`.
 - **Ce qui change** :
@@ -190,8 +189,7 @@
 - **Ligne** : 221
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Audit/JournalDAuditTest` · `test_chaque_geste_du_module_1_inscrit_avant_et_apres`
-- **Entrée à créer** : `tests/Feature/Societe/JournalAuditResourceTest` · `test_la_fiche_d_une_procedure_de_l_editeur_ne_montre_ni_sa_justification_ni_ses_operateurs` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Societe/JournalAuditResourceTest` · `test_la_fiche_d_une_procedure_de_l_editeur_ne_montre_ni_sa_justification_ni_ses_operateurs`
 - **Données de départ** : aides : `ouvrirUneSociete()`, `proprietaireDe()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->actingAs($this->proprietaireDe($magasin))`.
 - **Geste** : `app(TenantContext::class)` ; `DB::transaction(fn (): EntreeAudit => app(JournalAudit::class)->inscrire(ActionAuditee::IdentiteModifiee, null, null, null, ['raison_sociale' => 'Mar…` ; `app(JournalAudit::class)`.
 - **Ce qui change** :
@@ -318,8 +316,7 @@
 - **Ligne** : 370
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Browser/Audit/JournalDAuditTest` · `test_dans_le_style_de_la_maquette_unique`
-- **Entrée à créer** : `tests/Feature/Societe/JournalAuditResourceTest` · `test_les_entrees_du_credit_de_tva_et_des_charges_nomment_leur_objet` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Societe/JournalAuditResourceTest` · `test_les_entrees_du_credit_de_tva_et_des_charges_nomment_leur_objet`
 - **Données de départ** : aides : `ouvrirUneSociete()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-11-12 10:00:00'))` ; `$this->travelTo(self::aParis('2026-12-15 10:00:00'))` ; comptes : `$this->actingAs($proprietaire)`.
 - **Geste** : `app(TenantContext::class)` ; `app(DeclarerUnCreditDeTvaAction::class)` ; `->handle($proprietaire, $societe, '2026-11', -125000)` ; `$this->deposer($proprietaire, $societe, $this->saisie(champs: ['numero_piece' => 'Q-12', 'date_piece' => '2026-12-02']))` ; `app(GererLesTypesDeChargeAction::class)`.
 - **Ce qui change** :

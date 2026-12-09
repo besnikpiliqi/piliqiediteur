@@ -403,10 +403,10 @@ body{--m1-accent-texte:var(--p700); --m1-accent-fond:var(--p50); --m1-accent-tra
 .tuile-interrupteur__textes{display:grid;gap:3px;min-width:0}
 .tuile-interrupteur__titre{display:flex;align-items:center;gap:6px;margin:0;font-size:15px;line-height:21px;font-weight:650;color:var(--tx)}
 .tuile-interrupteur__etat{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0}
-.interrupteur{position:relative;display:inline-block;width:48px;height:28px;flex:none;border:0;border-radius:999px;padding:0;background:var(--m1-bord-etat);cursor:pointer;transition:background-color .15s ease}
+.interrupteur{appearance:none;-webkit-appearance:none;margin:0;position:relative;display:inline-block;width:48px;height:28px;flex:none;border:0;border-radius:999px;padding:0;background:var(--m1-bord-etat);cursor:pointer;transition:background-color .15s ease}
 .interrupteur::after{content:'';position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#FFFFFF;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:transform .15s ease}
-.interrupteur[aria-checked="true"]{background:var(--m1-interrupteur)}
-.interrupteur[aria-checked="true"]::after{transform:translateX(20px)}
+.interrupteur[aria-checked="true"],.interrupteur:checked{background:var(--m1-interrupteur)}
+.interrupteur[aria-checked="true"]::after,.interrupteur:checked::after{transform:translateX(20px)}
 .interrupteur:focus-visible{outline:2px solid var(--p500);outline-offset:3px}
 
 /* ------------------------------------------------------------------ 20. équipe : cartes des personnes */
@@ -545,7 +545,7 @@ body{--m1-accent-texte:var(--p700); --m1-accent-fond:var(--p50); --m1-accent-tra
 .avantage__icone .i{width:15px;height:15px;stroke-width:1.9}
 .recapitulatif{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
 
-/* ------------------------------------------------------------------ 26. voile, fenêtre et panneau latéral */
+/* ------------------------------------------------------------------ 26. voile et fenêtre (dont la grande fenêtre « Rôle et autorisations ») */
 /* Une fenêtre ouverte reste fixe à l'écran : le voile est fixé, seul son contenu défile, et la page derrière ne bouge pas
    tant que #modal contient un voile ou une fenêtre (.ov) ; la place de sa barre de défilement est gardée pendant ce
    temps, la page ne se décale pas, et la bande qu'elle laisse prend la teinte du voile. */
@@ -554,8 +554,9 @@ html:has(#modal .ov){--teinte-du-voile:rgba(8,14,12,.5)}
 html:has(#modal .voile,#modal .ov){overflow:hidden;scrollbar-gutter:stable;background:linear-gradient(var(--teinte-du-voile),var(--teinte-du-voile)),var(--bg)}
 .voile{position:fixed;inset:0;z-index:70;display:flex;background:rgba(15,23,42,.5);overscroll-behavior:contain}
 .voile--centre{justify-content:center;align-items:flex-start;padding:120px 16px 48px;overflow-y:auto}
-.voile--droite{justify-content:flex-end;align-items:stretch}
-.voile--droite .panneau-lateral{height:100%;height:100dvh;min-height:0}
+/* Grande fenêtre (« Rôle et autorisations ») : au milieu de l'écran, 32 px de marge, tête et pied fixes, seul le corps défile ;
+   sur un téléphone elle prend tout l'écran. */
+.voile--grande{align-items:center;padding:32px;overflow:hidden}
 .bouton-fermer{display:inline-grid;place-items:center;width:36px;height:36px;flex:none;border:0;border-radius:10px;background:transparent;color:var(--tx2);cursor:pointer}
 .bouton-fermer:hover{background:var(--m1-fond-gris);color:var(--tx)}
 .bouton-fermer:focus-visible{outline:2px solid var(--p500);outline-offset:2px}
@@ -568,16 +569,16 @@ html:has(#modal .voile,#modal .ov){overflow:hidden;scrollbar-gutter:stable;backg
 .fenetre__titre{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0;font-size:18px;line-height:25px;font-weight:700;letter-spacing:-.015em;color:var(--tx)}
 .fenetre__sous-titre{margin:0;font-size:13.5px;line-height:20px;color:var(--tx2)}
 .fenetre__pied{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:10px;padding-top:16px;border-top:1px solid var(--m1-trait)}
-.panneau-lateral{width:min(780px,100%);display:flex;flex-direction:column;background:var(--bg);box-shadow:-24px 0 48px -24px rgba(15,23,42,.45),0 0 0 1px var(--ring2);container:panneau / inline-size}
-.panneau-lateral__tete{display:flex;align-items:flex-start;gap:14px;padding:20px 24px;background:var(--sf);border-bottom:1px solid var(--m1-trait)}
-.panneau-lateral__titres{flex:1;min-width:0;display:grid;gap:4px}
-.panneau-lateral__surtitre{margin:0;font-size:12.5px;line-height:18px;font-weight:600;color:var(--tx2)}
-.panneau-lateral__nom{margin:0;font-size:20px;line-height:26px;font-weight:700;letter-spacing:-.015em;color:var(--tx)}
-.panneau-lateral__corps{flex:1;margin:0;display:grid;grid-auto-rows:max-content;align-content:start;gap:16px;padding:20px 24px 28px;min-height:0;overflow-y:auto;overscroll-behavior:contain}
-.panneau-lateral__pied{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:16px 24px;background:var(--sf);border-top:1px solid var(--m1-trait)}
-.panneau-lateral__pied .bouton--discret{margin-right:auto}
-
-.panneau-lateral .barre-outils .champ-recherche{flex:1 1 100%;margin-left:0}
+/* La grande fenêtre : même composant `fenetre`, tête et pied fixes, corps défilant (sa propre hauteur ne dépasse jamais l'écran moins 2 × 32 px). */
+.fenetre--grande{width:min(960px,100%);max-height:calc(100vh - 64px);max-height:calc(100dvh - 64px);display:flex;flex-direction:column;gap:0;padding:0;overflow:hidden;background:var(--bg);container:fenetre-grande / inline-size}
+.fenetre--grande .fenetre__tete{padding:20px 24px;background:var(--sf);border-bottom:1px solid var(--m1-trait);flex:none}
+.fenetre--grande .fenetre__titres{gap:4px}
+.fenetre--grande .fenetre__titre{font-size:20px;line-height:26px}
+.fenetre__surtitre{margin:0;font-size:12.5px;line-height:18px;font-weight:600;color:var(--tx2)}
+.fenetre__corps{flex:1;margin:0;display:grid;grid-auto-rows:max-content;align-content:start;gap:16px;padding:20px 24px 28px;min-height:0;overflow-y:auto;overscroll-behavior:contain}
+.fenetre--grande .fenetre__pied{align-items:center;padding:16px 24px;background:var(--sf);border-top:1px solid var(--m1-trait);flex:none}
+.fenetre--grande .fenetre__pied .bouton--discret{margin-right:auto}
+.fenetre--grande .barre-outils .champ-recherche{flex:1 1 100%;margin-left:0}
 /* ------------------------------------------------------------------ 27. tuiles à choisir : rôle du compte */
 .tuiles-choix{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .tuile-choix{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:2px 12px;padding:14px 16px;border-radius:14px;background:var(--sf);box-shadow:0 1px 2px rgba(16,24,40,.05),0 0 0 1px var(--ring2);cursor:pointer;min-width:0}
@@ -633,11 +634,9 @@ html:has(#modal .voile,#modal .ov){overflow:hidden;scrollbar-gutter:stable;backg
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]) .voile{background:rgba(0,0,0,.66)}
   html:not([data-theme="light"]):has(#modal .voile){--teinte-du-voile:rgba(0,0,0,.66)}
-  :root:not([data-theme="light"]) .panneau-lateral{box-shadow:-24px 0 48px -24px rgba(0,0,0,.9),0 0 0 1px var(--ring2)}
 }
 :root[data-theme="dark"] .voile{background:rgba(0,0,0,.66)}
 html[data-theme="dark"]:has(#modal .voile){--teinte-du-voile:rgba(0,0,0,.66)}
-:root[data-theme="dark"] .panneau-lateral{box-shadow:-24px 0 48px -24px rgba(0,0,0,.9),0 0 0 1px var(--ring2)}
 
 /* ------------------------------------------------------------------ 30. largeurs des écrans du temps 2 */
 @container main (max-width:860px){
@@ -648,12 +647,12 @@ html[data-theme="dark"]:has(#modal .voile){--teinte-du-voile:rgba(0,0,0,.66)}
   .entete-page__marques{margin-top:8px}
   .champ--seul-sur-telephone{grid-column:1/-1}
 }
-@container panneau (max-width:620px){
-  .panneau-lateral__tete{padding:16px}
-  .panneau-lateral__corps{padding:16px 16px 24px;gap:14px}
-  .panneau-lateral__pied{padding:14px 16px}
-  .panneau-lateral__pied .bouton{flex:1 1 auto}
-  .panneau-lateral__pied .bouton--discret{flex:1 1 100%;margin-right:0}
+@container fenetre-grande (max-width:620px){
+  .fenetre--grande .fenetre__tete{padding:16px}
+  .fenetre--grande .fenetre__corps{padding:16px 16px 24px;gap:14px}
+  .fenetre--grande .fenetre__pied{padding:14px 16px}
+  .fenetre--grande .fenetre__pied .bouton{flex:1 1 auto}
+  .fenetre--grande .fenetre__pied .bouton--discret{flex:1 1 100%;margin-right:0}
   .tuiles-choix{grid-template-columns:minmax(0,1fr)}
   .resume-autorisations{padding:14px 16px;gap:6px 14px}
   .resume-autorisations__nombre{font-size:28px;line-height:34px}
@@ -672,6 +671,8 @@ html[data-theme="dark"]:has(#modal .voile){--teinte-du-voile:rgba(0,0,0,.66)}
 @media (max-width:640px){
   .voile--centre{padding:72px 12px 32px}
   .fenetre{padding:18px 16px;border-radius:16px}
+  .voile--grande{padding:0}
+  .fenetre--grande{width:100%;height:100vh;height:100dvh;max-height:none;padding:0;border-radius:0}
 }
 
 /* ------------------------------------------------------------------ 31. confirmation du retrait d'une activité : les autorisations perdues, compte par compte */
@@ -701,3 +702,41 @@ html[data-theme="dark"]:has(#modal .voile){--teinte-du-voile:rgba(0,0,0,.66)}
 }
 #retour-modele{margin-right:auto}
 .carte + .deux-colonnes{margin-top:16px}
+
+/* ------------------------------------------------------------------ 32. choix en lignes : motif de fermeture, accès, établissements d'une sélection */
+/* Un rond (un seul choix) ou une case (plusieurs) puis son libellé, sur la même ligne, dans une ligne à bordure fine ; la ligne choisie
+   prend le fond et le trait d'accent, comme les tuiles du rôle. Le rond et la case sont dessinés ici : ils gardent leur taille (20 px). */
+.choix-motif{display:grid;gap:8px;min-width:0;margin:0;padding:0;border:0}
+.choix-motif>legend{padding:0;margin-bottom:8px}
+.choix-motif__option{display:flex;align-items:center;gap:12px;min-height:46px;padding:10px 14px;border-radius:12px;background:var(--sf);box-shadow:0 1px 2px rgba(16,24,40,.05),0 0 0 1px var(--ring2);cursor:pointer;font:500 14.5px/21px var(--f-b);color:var(--tx);min-width:0}
+.choix-motif__option:hover{box-shadow:var(--m1-ombre-survol)}
+.choix-motif__option:has(input:checked){background:var(--m1-accent-fond);box-shadow:inset 0 0 0 2px var(--m1-accent-trait)}
+.choix-motif__option:has(input:focus-visible){outline:2px solid var(--p500);outline-offset:2px}
+.choix-motif__option>span{display:grid;gap:2px;min-width:0}
+.choix-motif__option small{font-size:13px;line-height:18px;font-weight:400;color:var(--tx2)}
+.choix-motif__option input{appearance:none;-webkit-appearance:none;flex:none;display:grid;place-items:center;width:20px;height:20px;min-height:0;margin:0;padding:0;border:0;border-radius:50%;background:var(--sf);box-shadow:inset 0 0 0 2px var(--m1-bord-etat);cursor:pointer}
+.choix-motif__option input[type=checkbox]{border-radius:6px}
+.choix-motif__option input:checked{box-shadow:inset 0 0 0 2px var(--m1-accent-trait)}
+.choix-motif__option input[type=radio]:checked::after{content:'';width:10px;height:10px;border-radius:50%;background:var(--m1-accent-trait)}
+.choix-motif__option input[type=checkbox]:checked{background:var(--m1-accent-trait)}
+.choix-motif__option input[type=checkbox]:checked::after{content:'';width:14px;height:14px;background:var(--sf);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 8.5l3 3 6-6.5' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 8.5l3 3 6-6.5' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
+.choix-motif__option input:focus-visible{outline:0}
+.champ + .choix-motif,.choix-motif + .champ{margin-top:14px}
+.champ:has(>.choix-motif__option){gap:8px}
+
+/* ------------------------------------------------------------------ 33. journal d'audit : filtres, tableau, valeurs d'une entrée */
+.champ-filtre{display:grid;gap:6px;min-width:0;flex:1 1 200px}
+.tableau-defilant{overflow-x:auto;border-radius:14px;background:var(--sf);box-shadow:var(--m1-ombre)}
+.tableau{width:100%;border-collapse:collapse;font-size:13.5px;line-height:20px}
+.tableau th{padding:10px 14px;text-align:left;font-size:12.5px;font-weight:600;color:var(--tx2);background:var(--m1-fond-doux);border-bottom:1px solid var(--m1-trait);white-space:nowrap}
+.tableau td{padding:10px 14px;border-top:1px solid var(--m1-trait);vertical-align:top;color:var(--tx)}
+.tableau tbody tr:first-child td{border-top:0}
+.liste-valeurs{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px;margin:0;font-size:13.5px;line-height:20px}
+.liste-valeurs dt{color:var(--tx2)}
+.liste-valeurs dd{margin:0;color:var(--tx);overflow-wrap:anywhere}
+/* Les phrases seules d'un écran : l'aide d'une page, « aucun résultat », « aucune activité cochée ». */
+.aide-page{display:flex;align-items:center;gap:8px;margin:0;font-size:13.5px;line-height:20px;color:var(--tx2)}
+.aide-page .i{width:16px;height:16px;flex:none}
+.aucun-resultat{margin:0;padding:24px 16px;text-align:center;font-size:14px;line-height:20px;color:var(--tx2)}
+.activite__aucune{font-size:13px;line-height:18px;color:var(--tx2)}
+.alerte-zone:empty{display:none}

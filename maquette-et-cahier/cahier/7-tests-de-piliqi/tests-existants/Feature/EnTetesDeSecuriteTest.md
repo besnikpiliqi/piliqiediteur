@@ -84,8 +84,7 @@
 - **Ligne** : 89
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Feature/Socle/PolitiqueDeContenuTest` · `test_en_tetes_de_chaque_page`
-- **Entrée à créer** : `tests/Feature/EnTetesDeSecuriteTest` · `test_un_en_tete_deja_pose_par_la_reponse_est_garde` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/EnTetesDeSecuriteTest` · `test_un_en_tete_deja_pose_par_la_reponse_est_garde`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->get('/inscription/'.str_repeat('a', 64))`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.

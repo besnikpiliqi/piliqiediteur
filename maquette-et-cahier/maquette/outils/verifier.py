@@ -1,5 +1,5 @@
 """Les contrôles de chaque construction de la maquette (plan, 1.16 : C0 à C18 ; C17, la reprise du code existant,
-cahier/8-reprise-du-code-existant/ ; C18, l'état des lieux des tests existants de PILIQI,
+cahier/8-reprise-du-code-existant/ et sa liste de référence figée ; C18, l'état des lieux des tests existants de PILIQI,
 cahier/7-tests-de-piliqi/tests-existants/0-index.md).
 
 build.py appelle verifier.verifier() avant d'écrire la page ; chaque contrôle rend la liste de ses échecs, chacun un
@@ -1178,18 +1178,54 @@ def c16_cahier_des_tests(c):
 
 REPRISE = '8-reprise-du-code-existant'
 INDEX_DE_LA_REPRISE = '0-index.md'
+LISTE_FIGEE = '0-liste-de-reference.txt'
+ENTETE_DE_LA_LISTE_FIGEE = '# Commit du code : '
 HORS_DE_LA_REPRISE = ('maquette-et-cahier/', '.claude/', 'notes/')
 FICHIERS_HORS_DE_LA_REPRISE = ('CLAUDE.md',)
 LIGNE_DE_LA_REPRISE = re.compile(r'^\| `([^`]+)` \| ')
+# Tant que le code n'a pas commencé, C17 compare aussi la liste figée à « git ls-files » : une différence dit qu'un
+# fichier du code a changé sans que cahier/8 le suive. Le premier lot du code (L01, cahier/5) passe cette constante à
+# True : la comparaison s'arrête, et chaque lot coche dans cahier/8 les fichiers qu'il a traités.
+LE_CODE_A_COMMENCE = False
 
 
-def liste_de_reference(depot):
-    """La liste de référence de cahier/8 : les fichiers que git suit à la racine du dépôt, hors maquette-et-cahier/,
-    .claude/, notes/ et CLAUDE.md. Git absent ou dossier hors d'un dépôt : RuntimeError, que verifier() rend en échec."""
+def lire_la_liste_figee(dossier):
+    """La liste de référence de cahier/8, figée dans cahier/8-reprise-du-code-existant/0-liste-de-reference.txt : un
+    chemin par ligne, trié, sans doublon, sous un en-tête de lignes en « # » dont l'une dit le commit du code d'où la
+    liste vient. Rend (liste ou None si le fichier est absent ou vide, échecs)."""
+    chemin = pathlib.Path(dossier) / LISTE_FIGEE
+    if not chemin.is_file():
+        return None, [f'C17 : la liste de référence figée cahier/{REPRISE}/{LISTE_FIGEE} est absente ; elle tient les chemins du code existant, triés, un par ligne, sous un en-tête qui dit le commit du code']
+    entete = []
+    liste = []
+    echecs = []
+    for numero, ligne in enumerate(lire(chemin).splitlines(), 1):
+        if not ligne.strip():
+            continue
+        if ligne.startswith('#'):
+            entete.append(ligne)
+            continue
+        if ligne != ligne.strip():
+            echecs.append(f'C17 : {LISTE_FIGEE}, ligne {numero} : le chemin « {ligne} » a des espaces en tête ou en queue')
+        liste.append(ligne.strip())
+    if not any(ligne.startswith(ENTETE_DE_LA_LISTE_FIGEE) and len(ligne) > len(ENTETE_DE_LA_LISTE_FIGEE) for ligne in entete):
+        echecs.append(f'C17 : {LISTE_FIGEE} : l\'en-tête ne dit pas le commit du code d\'où la liste vient (une ligne « {ENTETE_DE_LA_LISTE_FIGEE}… »)')
+    if not liste:
+        echecs.append(f'C17 : {LISTE_FIGEE} ne contient aucun chemin')
+        return None, echecs
+    if liste != sorted(set(liste)):
+        doublons = sorted({f for f in liste if liste.count(f) > 1})
+        echecs.append(f'C17 : {LISTE_FIGEE} n\'est pas triée, ou nomme deux fois un même chemin' + (f' ({", ".join(doublons)})' if doublons else ''))
+    return liste, echecs
+
+
+def fichiers_du_depot(depot):
+    """Les fichiers que git suit à la racine du dépôt, hors maquette-et-cahier/, .claude/, notes/ et CLAUDE.md, triés.
+    Git absent ou dossier hors d'un dépôt : RuntimeError, que verifier() rend en échec."""
     try:
         sortie = subprocess.run(['git', '-C', str(depot), 'ls-files', '-z'], capture_output=True, check=True).stdout
     except (OSError, subprocess.CalledProcessError) as erreur:
-        raise RuntimeError(f'C17 : la liste de référence de cahier/{REPRISE}/ se lit par « git ls-files » à la racine du dépôt ({depot}), qui a échoué : {erreur}') from erreur
+        raise RuntimeError(f'C17 : la comparaison de la liste figée de cahier/{REPRISE}/ au dépôt se lit par « git ls-files » à la racine du dépôt ({depot}), qui a échoué : {erreur}') from erreur
     return sorted(f for f in sortie.decode('utf-8').split('\0')
                   if f and not f.startswith(HORS_DE_LA_REPRISE) and f not in FICHIERS_HORS_DE_LA_REPRISE)
 
@@ -1207,9 +1243,9 @@ def lignes_de_la_reprise(dossier):
     return cites
 
 
-def controler_la_reprise(liste, dossier, depot):
-    """C17 sur une liste de référence et un dossier de cahier/8 : chaque fichier de la liste y a exactement une ligne,
-    et chaque fichier cité est un fichier de la liste, présent dans le dépôt."""
+def controler_la_reprise(liste, dossier):
+    """C17, première partie, sur la liste figée et un dossier de cahier/8 : chaque chemin de la liste y a exactement
+    une ligne, et chaque chemin cité est dans la liste."""
     dossier = pathlib.Path(dossier)
     if not dossier.is_dir():
         return [f'C17 : cahier/{REPRISE}/ absent ; chaque fichier du code existant y a sa ligne (décision de l\'éditeur du 08/12/2026)']
@@ -1224,16 +1260,39 @@ def controler_la_reprise(liste, dossier, depot):
             echecs.append(f'C17 : `{fichier}` cité {len(lieux)} fois dans cahier/{REPRISE}/ ({" ; ".join(lieux)}) ; une seule ligne par fichier')
     for fichier, lieux in sorted(cites.items()):
         if fichier not in reference:
-            echecs.append(f'C17 : `{fichier}`, cité dans cahier/{REPRISE}/ ({" ; ".join(lieux)}), n\'est pas un fichier du dépôt hors maquette-et-cahier/, .claude/, notes/ et CLAUDE.md ; corriger son chemin ou retirer sa ligne')
-        elif not (pathlib.Path(depot) / fichier).is_file():
-            echecs.append(f'C17 : `{fichier}`, cité dans cahier/{REPRISE}/ ({" ; ".join(lieux)}), n\'existe plus dans la copie de travail')
+            echecs.append(f'C17 : `{fichier}`, cité dans cahier/{REPRISE}/ ({" ; ".join(lieux)}), n\'est pas dans la liste figée {LISTE_FIGEE} ; corriger son chemin ou retirer sa ligne')
+    return echecs
+
+
+def comparer_au_depot(liste, du_depot):
+    """C17, seconde partie, tant que le code n'a pas commencé : la liste figée et les fichiers du dépôt sont les mêmes."""
+    echecs = []
+    dans_le_depot = set(du_depot)
+    figee = set(liste)
+    conseil = f'un fichier du code a changé sans que cahier/{REPRISE}/ le suive ; si le code a commencé (L01), passer LE_CODE_A_COMMENCE à True dans outils/verifier.py'
+    for fichier in sorted(figee - dans_le_depot):
+        echecs.append(f'C17 : `{fichier}`, dans la liste figée, n\'est plus un fichier du dépôt ; {conseil}')
+    for fichier in sorted(dans_le_depot - figee):
+        echecs.append(f'C17 : `{fichier}`, fichier du dépôt, n\'est pas dans la liste figée ; {conseil}')
     return echecs
 
 
 def c17_reprise_du_code_existant(c):
-    """C17 : chaque fichier de la liste de référence figure exactement une fois dans cahier/8, et chaque fichier cité
-    existe (cahier/8-reprise-du-code-existant/0-index.md, « Méthode »)."""
-    return controler_la_reprise(liste_de_reference(c['depot']), c['cahier'] / REPRISE, c['depot'])
+    """C17 : chaque chemin de la liste de référence figée (cahier/8-reprise-du-code-existant/0-liste-de-reference.txt)
+    a exactement une ligne dans cahier/8, et chaque chemin cité par cahier/8 est dans la liste ; tant que le code n'a
+    pas commencé (LE_CODE_A_COMMENCE), la liste est aussi celle de « git ls-files » (0-index.md, « Méthode »)."""
+    dossier = c['cahier'] / REPRISE
+    if not dossier.is_dir():
+        return controler_la_reprise([], dossier)
+    liste, echecs = lire_la_liste_figee(dossier)
+    if liste is None:
+        return echecs
+    echecs += controler_la_reprise(liste, dossier)
+    if LE_CODE_A_COMMENCE:
+        NOTES.append(f'C17 : le code a commencé : la liste figée n\'est plus comparée à « git ls-files » ; chaque lot coche dans cahier/{REPRISE}/ les fichiers qu\'il a traités')
+    else:
+        echecs += comparer_au_depot(liste, fichiers_du_depot(c['depot']))
+    return echecs
 
 
 # ---------------------------------------------------------------------------------------------------------------------
@@ -1263,6 +1322,8 @@ NAMESPACE_PHP = re.compile(r'^\s*namespace\s+([\w\\]+)\s*;', re.M)
 IMPORT_PHP = re.compile(r'^\s*use\s+([\w\\]+)(?:\s+as\s+(\w+))?\s*;', re.M)
 CHAMP_D_UNE_ENTREE_EXISTANTE = re.compile(r'^- \*\*([^*]+)\*\*\s*:?\s*(.*)$')
 TITRE_D_UN_TEST_EXISTANT = re.compile(r'^## (?:`(?P<methode>[^`]+)`|« (?P<pest>.+) »)\s*$')
+CHAMP_DES_TESTS_REPRIS = 'Tests existants repris'
+CITATION_D_UN_TEST_EXISTANT = re.compile(r'^  - `(?P<fichier>tests/[^`]+)` · (?:`(?P<methode>[^`]+)`|« (?P<pest>.+) »)\s*$')
 
 
 def masquer_php(source):
@@ -1491,13 +1552,57 @@ def cles_d_un_fichier_du_cahier(chemin):
     return {m.group(1) for m in (registre_cahier7.ENTREE.match(l) for l in chemin.read_text(encoding='utf-8').split('\n')) if m}
 
 
+def citations_des_tests_repris(chemin):
+    """Les citations du champ « Tests existants repris » des entrées d'un fichier de cahier/7 écrit : une sous-puce
+    par test existant que l'entrée reprend, sur une seule ligne, « - `tests/X.php` · `méthode` » pour une méthode
+    PHPUnit, « - `tests/X.php` · « description » » pour un test Pest. Rend [(clé de l'entrée, numéro de ligne, fichier
+    de tests/, nom, pest)] ; une sous-puce qui n'a pas cette forme rend (clé, numéro, None, texte de la ligne, False)."""
+    citations = []
+    entree = None
+    dans_le_champ = False
+    for numero, ligne in enumerate(chemin.read_text(encoding='utf-8').split('\n'), start=1):
+        m = registre_cahier7.ENTREE.match(ligne)
+        if m:
+            entree, dans_le_champ = m.group(1), False
+            continue
+        if ligne.startswith('#'):
+            entree, dans_le_champ = None, False
+            continue
+        if entree is None:
+            continue
+        champ = CHAMP_D_UNE_ENTREE_EXISTANTE.match(ligne)
+        if champ:
+            dans_le_champ = champ.group(1).strip() == CHAMP_DES_TESTS_REPRIS
+            continue
+        if not dans_le_champ or not ligne.strip():
+            continue
+        if not ligne.startswith('  '):
+            dans_le_champ = False
+            continue
+        c = CITATION_D_UN_TEST_EXISTANT.match(ligne)
+        if c is None:
+            citations.append((entree, numero, None, ligne.strip(), False))
+        elif c.group('pest') is not None:
+            citations.append((entree, numero, c.group('fichier'), c.group('pest'), True))
+        else:
+            citations.append((entree, numero, c.group('fichier'), c.group('methode'), False))
+    return citations
+
+
 def c18_tests_existants(c):
     """C18 : chaque test de tests/ (PHPUnit et Pest, comme phpunit.xml les lance) a exactement une entrée dans
     cahier/7-tests-de-piliqi/tests-existants/, au chemin miroir de son fichier, et chaque entrée désigne un test qui
     existe ; chaque fichier de tests/ a son fichier miroir, avec son « Sort du fichier » ; chaque entrée a un sort et un
     module ; pour un module dont le fichier de cahier/7 est écrit (et pour les tests généraux), chaque entrée « garder »,
     « adapter » ou « remplacer » cite une clé de ce fichier ; pour un module dont le fichier attend, sa clé est « à
-    reprendre par le module N »."""
+    reprendre par le module N ».
+
+    Le lien se vérifie aussi dans l'autre sens, par le champ « Tests existants repris » des entrées des fichiers de
+    cahier/7 écrits : chaque test « garder », « adapter » ou « remplacer » d'un module écrit est cité par exactement une
+    entrée, celle que nomme sa clé ; chaque citation a la forme d'une citation, désigne un test de tests/ (« description »
+    pour un test Pest, `méthode` pour PHPUnit), une seule fois dans son entrée, jamais un test « retirer », et l'état
+    des lieux de ce test nomme en retour l'entrée qui le cite. Un test dont l'état des lieux a déjà échoué n'est pas
+    rapproché une seconde fois."""
     echecs = []
     dossier_tests = c['tests']
     dossier_cahier7 = c['cahier'] / registre_cahier7.DOSSIER_DU_CAHIER_DES_TESTS
@@ -1508,6 +1613,8 @@ def c18_tests_existants(c):
         return [f'C18 : {dossier} n\'existe pas ; l\'état des lieux des tests existants s\'y écrit, un fichier par fichier de tests/']
     tests, problemes = tests_existants(dossier_tests)
     echecs += problemes
+    existants = {(relatif, nom): sorte for relatif, nom, _, sorte in tests}
+    fiches = {}
     attendus = {}
     for relatif, nom, ligne, sorte in tests:
         attendus.setdefault(chemin_miroir(relatif), {})[nom] = (relatif, ligne, sorte)
@@ -1538,37 +1645,95 @@ def c18_tests_existants(c):
             endroit = f'{TESTS_EXISTANTS}/{md}, ligne {entree["ligne"]}'
             if entree['nom'] in vues:
                 echecs.append(f'C18 : {endroit} : {entree["nom"]} a deux entrées (lignes {vues[entree["nom"]]} et {entree["ligne"]}) ; n\'en garder qu\'une')
+                fiches.pop((relatif, entree['nom']), None)
                 continue
             vues[entree['nom']] = entree['ligne']
             if entree['nom'] not in methodes:
                 echecs.append(f'C18 : {endroit} : l\'entrée {entree["nom"]} ne désigne aucun test de {relatif} ; corriger son nom, ou la retirer')
                 continue
+            juste = True
             if entree['pest'] != (methodes[entree['nom']][2] == 'pest'):
                 echecs.append(f'C18 : {endroit} : {entree["nom"]} s\'écrit « ## `nom` » pour une méthode PHPUnit, « ## « description » » pour un test Pest')
+                juste = False
             champs = entree['champs']
             sort = champs.get('Sort', '').split(' ')[0].rstrip('.,;:')
             module = champs.get('Module', '').rstrip('.').strip()
             cle = champs.get('Clé', '').rstrip('.').strip()
             if sort not in SORTS_DES_TESTS_EXISTANTS:
                 echecs.append(f'C18 : {endroit} : {entree["nom"]} n\'a pas de sort parmi {", ".join(SORTS_DES_TESTS_EXISTANTS)}')
+                juste = False
             if module not in cles:
                 echecs.append(f'C18 : {endroit} : {entree["nom"]} n\'a pas de module (1 à 19, ou « {MODULE_DES_TESTS_GENERAUX} »)')
                 continue
             if 'Clé' not in champs:
                 echecs.append(f'C18 : {endroit} : {entree["nom"]} n\'a pas de champ « Clé »')
                 continue
-            if sort not in ('garder', 'adapter', 'remplacer'):
-                continue
-            if cles[module] is None:
-                attendue = f'à reprendre par le module {module}'
-                if cle != attendue:
-                    echecs.append(f'C18 : {endroit} : {entree["nom"]} est du module {module}, dont le fichier de cahier/7 n\'est pas écrit ; sa clé s\'écrit « {attendue} »')
-            elif cle not in cles[module]:
-                fichier_du_module = registre_cahier7.TESTS_GENERAUX if module == MODULE_DES_TESTS_GENERAUX else registre_cahier7.FICHIERS_DES_MODULES[int(module)]
-                echecs.append(f'C18 : {endroit} : {entree["nom"]} ({sort}) cite la clé « {cle} », qui n\'est pas une entrée de {fichier_du_module} ; y citer l\'entrée qui le reprend')
+            fichier_du_module = registre_cahier7.TESTS_GENERAUX if module == MODULE_DES_TESTS_GENERAUX else registre_cahier7.FICHIERS_DES_MODULES[int(module)]
+            if sort in ('garder', 'adapter', 'remplacer'):
+                if cles[module] is None:
+                    attendue = f'à reprendre par le module {module}'
+                    if cle != attendue:
+                        echecs.append(f'C18 : {endroit} : {entree["nom"]} est du module {module}, dont le fichier de cahier/7 n\'est pas écrit ; sa clé s\'écrit « {attendue} »')
+                        juste = False
+                elif cle not in cles[module]:
+                    echecs.append(f'C18 : {endroit} : {entree["nom"]} ({sort}) cite la clé « {cle} », qui n\'est pas une entrée de {fichier_du_module} ; y citer l\'entrée qui le reprend')
+                    juste = False
+            if juste:
+                fiches[(relatif, entree['nom'])] = {'endroit': endroit, 'sort': sort, 'cle': cle, 'fichier': fichier_du_module, 'ecrit': cles[module] is not None}
         for nom, (rel, ligne, sorte) in sorted(methodes.items()):
             if nom not in vues:
                 echecs.append(f'C18 : le test {nom} ({rel}, ligne {ligne}) n\'a pas d\'entrée dans {TESTS_EXISTANTS}/{md}')
+    echecs += c18_tests_repris(dossier_cahier7, existants, fiches)
+    return echecs
+
+
+def c18_tests_repris(dossier_cahier7, existants, fiches):
+    """C18, l'autre sens : le champ « Tests existants repris » des entrées de chaque fichier de cahier/7 écrit,
+    rapproché de l'état des lieux (`fiches` : les tests dont l'état des lieux n'a pas échoué, avec leur sort, leur clé
+    et le fichier de leur module)."""
+    echecs = []
+    citations = []
+    for nom in registre_cahier7.FICHIERS_DU_CAHIER:
+        chemin = dossier_cahier7 / nom
+        if chemin.exists():
+            citations += [(nom,) + citation for citation in citations_des_tests_repris(chemin)]
+    citants = {}
+    for fichier, cle, numero, relatif, nom, pest in citations:
+        if relatif is not None and (relatif, nom) in existants and (fichier, cle) not in citants.setdefault((relatif, nom), []):
+            citants[(relatif, nom)].append((fichier, cle))
+    deja = {}
+    for fichier, cle, numero, relatif, nom, pest in citations:
+        endroit = f'{fichier}, ligne {numero}'
+        if relatif is None:
+            echecs.append(f'C18 : {endroit} : « {nom} » n\'est pas une citation de « {CHAMP_DES_TESTS_REPRIS} » ; une par ligne, « - `tests/….php` · `méthode` » pour PHPUnit, « - `tests/….php` · « description » » pour Pest')
+            continue
+        designe = f'{relatif} · {nom}'
+        if (relatif, nom) not in existants:
+            echecs.append(f'C18 : {endroit} : l\'entrée {cle} cite {designe}, qui n\'est pas un test de tests/ ; corriger la citation, ou la retirer')
+            continue
+        if pest != (existants[(relatif, nom)] == 'pest'):
+            echecs.append(f'C18 : {endroit} : {designe} se cite « `méthode` » pour une méthode PHPUnit, « « description » » pour un test Pest')
+            continue
+        if (fichier, cle, relatif, nom) in deja:
+            echecs.append(f'C18 : {endroit} : l\'entrée {cle} cite deux fois {designe} (lignes {deja[(fichier, cle, relatif, nom)]} et {numero}) ; n\'en garder qu\'une')
+            continue
+        deja[(fichier, cle, relatif, nom)] = numero
+        fiche = fiches.get((relatif, nom))
+        if fiche is None:
+            continue
+        if fiche['sort'] == 'retirer':
+            echecs.append(f'C18 : {endroit} : l\'entrée {cle} cite {designe}, que son état des lieux ({fiche["endroit"]}) retire ; un test retiré n\'est repris par aucune entrée')
+            continue
+        if (fiche['fichier'], fiche['cle']) != (fichier, cle) and not (fiche['ecrit'] and len(citants[(relatif, nom)]) > 1):
+            echecs.append(f'C18 : {endroit} : l\'entrée {cle} cite {designe}, dont l\'état des lieux ({fiche["endroit"]}) nomme la clé « {fiche["cle"]} » ({fiche["fichier"]}) ; la citation va dans l\'entrée que nomme sa clé')
+    for (relatif, nom), fiche in sorted(fiches.items()):
+        if fiche['sort'] not in ('garder', 'adapter', 'remplacer') or not fiche['ecrit']:
+            continue
+        par = citants.get((relatif, nom), [])
+        if not par:
+            echecs.append(f'C18 : {fiche["endroit"]} : {nom} ({fiche["sort"]}) n\'est cité par aucune entrée ; l\'entrée {fiche["cle"]} de {fiche["fichier"]} le cite dans « {CHAMP_DES_TESTS_REPRIS} »')
+        elif len(par) > 1:
+            echecs.append(f'C18 : {fiche["endroit"]} : {nom} est cité par {len(par)} entrées ({" ; ".join(f"{f} · {k}" for f, k in par)}) ; seule l\'entrée de sa clé, {fiche["cle"]}, le cite')
     return echecs
 
 

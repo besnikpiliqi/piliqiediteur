@@ -27,8 +27,7 @@
 - **Ligne** : 44
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Emails/EnvoiDesEmailsTest` · `test_plafonds_par_membre_et_par_etablissement`
-- **Entrée à créer** : `tests/Unit/CauseDEchecDEnvoiTest` · `test_une_connexion_qui_ne_s_etablit_pas_donne_les_remedes_du_port_ferme_et_du_port_filtre` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Unit/CauseDEchecDEnvoiTest` · `test_une_connexion_qui_ne_s_etablit_pas_donne_les_remedes_du_port_ferme_et_du_port_filtre`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** :
@@ -46,8 +45,7 @@
 - **Ligne** : 57
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Emails/EnvoiDesEmailsTest` · `test_nouvel_essai_aux_trois_delais_puis_cause_en_clair`
-- **Entrée à créer** : `tests/Unit/CauseDEchecDEnvoiTest` · `test_un_envoi_d_une_seule_tentative_ne_parle_pas_de_chaque_tentative` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Unit/CauseDEchecDEnvoiTest` · `test_un_envoi_d_une_seule_tentative_ne_parle_pas_de_chaque_tentative`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** :
@@ -64,8 +62,7 @@
 - **Ligne** : 101
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Emails/EnvoiDesEmailsTest` · `test_domaines_reserves_refuses_en_production`
-- **Entrée à créer** : `tests/Unit/CauseDEchecDEnvoiTest` · `test_seule_une_adresse_refusee_fait_verifier_l_adresse` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Unit/CauseDEchecDEnvoiTest` · `test_seule_une_adresse_refusee_fait_verifier_l_adresse`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** :

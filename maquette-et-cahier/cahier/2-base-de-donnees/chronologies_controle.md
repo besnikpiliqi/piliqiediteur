@@ -39,3 +39,18 @@
   - (societe_id, piece_dossier_id) → pieces_dossier (societe_id, id)
 - Contraintes : aucune
 - Déclencheurs : aucun
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'chronologies_controle' where not exists (select 1 from pg_constraint c where c.conrelid = 'chronologies_controle'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from chronologies_controle t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from chronologies_controle t join missions_dossier r on r.id = t.mission_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from chronologies_controle t join pieces_dossier r on r.id = t.piece_dossier_id where r.societe_id <> t.societe_id;
+```

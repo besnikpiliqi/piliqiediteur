@@ -31,8 +31,7 @@
 - **Ligne** : 31
 - **Sort** : adapter
 - **Module** : tests généraux
-- **Clé** : `tests/Feature/Tenancy/DesignationParUuidTest` · `test_aucune_reponse_ne_porte_d_id`
-- **Entrée à créer** : `tests/Feature/Tenancy/CleDuModeleTest` · `test_les_cles_de_plusieurs_enregistrements_sont_rendues_dans_leur_ordre` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Tenancy/CleDuModeleTest` · `test_les_cles_de_plusieurs_enregistrements_sont_rendues_dans_leur_ordre`
 - **Données de départ** : aides : `ouvrirUneSociete()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `(new Magasin)`.
 - **Ce qui change** :

@@ -213,9 +213,10 @@ td .okline,td .badline{display:inline-flex;margin:0}
 .card .co:last-child{margin-bottom:0}
 
 /* formulaires */
-input,select,textarea{font:inherit;font-size:14px;color:var(--tx);background:var(--sf);border:1px solid var(--ln2);border-radius:9px;padding:7px 10px;min-height:38px;width:100%;max-width:100%}
+/* Les ronds et les cases à cocher gardent leur taille et leur apparence : ce gabarit ne vise que les champs de saisie. */
+input:where(:not([type=radio],[type=checkbox])),select,textarea{font:inherit;font-size:14px;color:var(--tx);background:var(--sf);border:1px solid var(--ln2);border-radius:9px;padding:7px 10px;min-height:38px;width:100%;max-width:100%}
 textarea{resize:vertical;line-height:1.45}
-input:focus,select:focus,textarea:focus{outline:2px solid var(--ac);outline-offset:0;border-color:transparent}
+input:where(:not([type=radio],[type=checkbox])):focus,select:focus,textarea:focus{outline:2px solid var(--ac);outline-offset:0;border-color:transparent}
 .fl{display:flex;flex-direction:column;gap:4px;min-width:0}
 .fl > span:first-child{font-size:12.5px;font-weight:500;color:var(--tx2)}
 .fl small{font-size:11.5px}
@@ -736,7 +737,7 @@ h1,h2,h3,h4{font-family:var(--f-d);font-stretch:normal;font-weight:700;letter-sp
 .tabs{gap:4px;padding:4px;border:0;border-radius:12px;background:var(--sf);box-shadow:var(--ring),var(--sh);margin:14px 0 0}
 .tab{border-radius:8px;border-bottom:0;margin:0;padding:8px 12px;white-space:nowrap}
 .tab.on{background:var(--sf3);color:var(--ac-t);border-bottom:0}
-input,select,textarea{border-radius:8px;border-color:var(--ln2)}
+input:where(:not([type=radio],[type=checkbox])),select,textarea{border-radius:8px;border-color:var(--ln2)}
 .mod{border-radius:14px;border:0;box-shadow:var(--ring),0 24px 60px rgba(0,0,0,.25)}
 .mod.wide{width:min(940px,100%)}
 #pop.pop{border:0;box-shadow:var(--ring),0 16px 40px rgba(0,0,0,.18);border-radius:12px}
@@ -1325,7 +1326,6 @@ button.piliqi-charges__case:focus-visible{outline:2px solid var(--p600);outline-
 .pg-ch .pa{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
 .pg-ch .fi-badge,.pg-afaire .fi-badge{white-space:normal;max-width:100%}
 .pg-t .fi-lk{white-space:normal;text-align:left}
-input[type=checkbox],input[type=radio]{min-height:0;padding:0}
 .pg-t input[type=checkbox]{width:16px;height:16px;margin:2px 0 0;accent-color:var(--ac)}
 .pg-row .fi-chk{align-items:center}.pg-row .fi-chk input{margin:0}
 .fi-rad input{width:16px;height:16px;flex:none}
@@ -3138,10 +3138,10 @@ body{--m1-accent-texte:var(--p700); --m1-accent-fond:var(--p50); --m1-accent-tra
 .tuile-interrupteur__textes{display:grid;gap:3px;min-width:0}
 .tuile-interrupteur__titre{display:flex;align-items:center;gap:6px;margin:0;font-size:15px;line-height:21px;font-weight:650;color:var(--tx)}
 .tuile-interrupteur__etat{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0}
-.interrupteur{position:relative;display:inline-block;width:48px;height:28px;flex:none;border:0;border-radius:999px;padding:0;background:var(--m1-bord-etat);cursor:pointer;transition:background-color .15s ease}
+.interrupteur{appearance:none;-webkit-appearance:none;margin:0;position:relative;display:inline-block;width:48px;height:28px;flex:none;border:0;border-radius:999px;padding:0;background:var(--m1-bord-etat);cursor:pointer;transition:background-color .15s ease}
 .interrupteur::after{content:'';position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#FFFFFF;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:transform .15s ease}
-.interrupteur[aria-checked="true"]{background:var(--m1-interrupteur)}
-.interrupteur[aria-checked="true"]::after{transform:translateX(20px)}
+.interrupteur[aria-checked="true"],.interrupteur:checked{background:var(--m1-interrupteur)}
+.interrupteur[aria-checked="true"]::after,.interrupteur:checked::after{transform:translateX(20px)}
 .interrupteur:focus-visible{outline:2px solid var(--p500);outline-offset:3px}
 
 /* ------------------------------------------------------------------ 20. équipe : cartes des personnes */
@@ -3280,7 +3280,7 @@ body{--m1-accent-texte:var(--p700); --m1-accent-fond:var(--p50); --m1-accent-tra
 .avantage__icone .i{width:15px;height:15px;stroke-width:1.9}
 .recapitulatif{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
 
-/* ------------------------------------------------------------------ 26. voile, fenêtre et panneau latéral */
+/* ------------------------------------------------------------------ 26. voile et fenêtre (dont la grande fenêtre « Rôle et autorisations ») */
 /* Une fenêtre ouverte reste fixe à l'écran : le voile est fixé, seul son contenu défile, et la page derrière ne bouge pas
    tant que #modal contient un voile ou une fenêtre (.ov) ; la place de sa barre de défilement est gardée pendant ce
    temps, la page ne se décale pas, et la bande qu'elle laisse prend la teinte du voile. */
@@ -3289,8 +3289,9 @@ html:has(#modal .ov){--teinte-du-voile:rgba(8,14,12,.5)}
 html:has(#modal .voile,#modal .ov){overflow:hidden;scrollbar-gutter:stable;background:linear-gradient(var(--teinte-du-voile),var(--teinte-du-voile)),var(--bg)}
 .voile{position:fixed;inset:0;z-index:70;display:flex;background:rgba(15,23,42,.5);overscroll-behavior:contain}
 .voile--centre{justify-content:center;align-items:flex-start;padding:120px 16px 48px;overflow-y:auto}
-.voile--droite{justify-content:flex-end;align-items:stretch}
-.voile--droite .panneau-lateral{height:100%;height:100dvh;min-height:0}
+/* Grande fenêtre (« Rôle et autorisations ») : au milieu de l'écran, 32 px de marge, tête et pied fixes, seul le corps défile ;
+   sur un téléphone elle prend tout l'écran. */
+.voile--grande{align-items:center;padding:32px;overflow:hidden}
 .bouton-fermer{display:inline-grid;place-items:center;width:36px;height:36px;flex:none;border:0;border-radius:10px;background:transparent;color:var(--tx2);cursor:pointer}
 .bouton-fermer:hover{background:var(--m1-fond-gris);color:var(--tx)}
 .bouton-fermer:focus-visible{outline:2px solid var(--p500);outline-offset:2px}
@@ -3303,16 +3304,16 @@ html:has(#modal .voile,#modal .ov){overflow:hidden;scrollbar-gutter:stable;backg
 .fenetre__titre{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0;font-size:18px;line-height:25px;font-weight:700;letter-spacing:-.015em;color:var(--tx)}
 .fenetre__sous-titre{margin:0;font-size:13.5px;line-height:20px;color:var(--tx2)}
 .fenetre__pied{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:10px;padding-top:16px;border-top:1px solid var(--m1-trait)}
-.panneau-lateral{width:min(780px,100%);display:flex;flex-direction:column;background:var(--bg);box-shadow:-24px 0 48px -24px rgba(15,23,42,.45),0 0 0 1px var(--ring2);container:panneau / inline-size}
-.panneau-lateral__tete{display:flex;align-items:flex-start;gap:14px;padding:20px 24px;background:var(--sf);border-bottom:1px solid var(--m1-trait)}
-.panneau-lateral__titres{flex:1;min-width:0;display:grid;gap:4px}
-.panneau-lateral__surtitre{margin:0;font-size:12.5px;line-height:18px;font-weight:600;color:var(--tx2)}
-.panneau-lateral__nom{margin:0;font-size:20px;line-height:26px;font-weight:700;letter-spacing:-.015em;color:var(--tx)}
-.panneau-lateral__corps{flex:1;margin:0;display:grid;grid-auto-rows:max-content;align-content:start;gap:16px;padding:20px 24px 28px;min-height:0;overflow-y:auto;overscroll-behavior:contain}
-.panneau-lateral__pied{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:16px 24px;background:var(--sf);border-top:1px solid var(--m1-trait)}
-.panneau-lateral__pied .bouton--discret{margin-right:auto}
-
-.panneau-lateral .barre-outils .champ-recherche{flex:1 1 100%;margin-left:0}
+/* La grande fenêtre : même composant `fenetre`, tête et pied fixes, corps défilant (sa propre hauteur ne dépasse jamais l'écran moins 2 × 32 px). */
+.fenetre--grande{width:min(960px,100%);max-height:calc(100vh - 64px);max-height:calc(100dvh - 64px);display:flex;flex-direction:column;gap:0;padding:0;overflow:hidden;background:var(--bg);container:fenetre-grande / inline-size}
+.fenetre--grande .fenetre__tete{padding:20px 24px;background:var(--sf);border-bottom:1px solid var(--m1-trait);flex:none}
+.fenetre--grande .fenetre__titres{gap:4px}
+.fenetre--grande .fenetre__titre{font-size:20px;line-height:26px}
+.fenetre__surtitre{margin:0;font-size:12.5px;line-height:18px;font-weight:600;color:var(--tx2)}
+.fenetre__corps{flex:1;margin:0;display:grid;grid-auto-rows:max-content;align-content:start;gap:16px;padding:20px 24px 28px;min-height:0;overflow-y:auto;overscroll-behavior:contain}
+.fenetre--grande .fenetre__pied{align-items:center;padding:16px 24px;background:var(--sf);border-top:1px solid var(--m1-trait);flex:none}
+.fenetre--grande .fenetre__pied .bouton--discret{margin-right:auto}
+.fenetre--grande .barre-outils .champ-recherche{flex:1 1 100%;margin-left:0}
 /* ------------------------------------------------------------------ 27. tuiles à choisir : rôle du compte */
 .tuiles-choix{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .tuile-choix{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:2px 12px;padding:14px 16px;border-radius:14px;background:var(--sf);box-shadow:0 1px 2px rgba(16,24,40,.05),0 0 0 1px var(--ring2);cursor:pointer;min-width:0}
@@ -3368,11 +3369,9 @@ html:has(#modal .voile,#modal .ov){overflow:hidden;scrollbar-gutter:stable;backg
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]) .voile{background:rgba(0,0,0,.66)}
   html:not([data-theme="light"]):has(#modal .voile){--teinte-du-voile:rgba(0,0,0,.66)}
-  :root:not([data-theme="light"]) .panneau-lateral{box-shadow:-24px 0 48px -24px rgba(0,0,0,.9),0 0 0 1px var(--ring2)}
 }
 :root[data-theme="dark"] .voile{background:rgba(0,0,0,.66)}
 html[data-theme="dark"]:has(#modal .voile){--teinte-du-voile:rgba(0,0,0,.66)}
-:root[data-theme="dark"] .panneau-lateral{box-shadow:-24px 0 48px -24px rgba(0,0,0,.9),0 0 0 1px var(--ring2)}
 
 /* ------------------------------------------------------------------ 30. largeurs des écrans du temps 2 */
 @container main (max-width:860px){
@@ -3383,12 +3382,12 @@ html[data-theme="dark"]:has(#modal .voile){--teinte-du-voile:rgba(0,0,0,.66)}
   .entete-page__marques{margin-top:8px}
   .champ--seul-sur-telephone{grid-column:1/-1}
 }
-@container panneau (max-width:620px){
-  .panneau-lateral__tete{padding:16px}
-  .panneau-lateral__corps{padding:16px 16px 24px;gap:14px}
-  .panneau-lateral__pied{padding:14px 16px}
-  .panneau-lateral__pied .bouton{flex:1 1 auto}
-  .panneau-lateral__pied .bouton--discret{flex:1 1 100%;margin-right:0}
+@container fenetre-grande (max-width:620px){
+  .fenetre--grande .fenetre__tete{padding:16px}
+  .fenetre--grande .fenetre__corps{padding:16px 16px 24px;gap:14px}
+  .fenetre--grande .fenetre__pied{padding:14px 16px}
+  .fenetre--grande .fenetre__pied .bouton{flex:1 1 auto}
+  .fenetre--grande .fenetre__pied .bouton--discret{flex:1 1 100%;margin-right:0}
   .tuiles-choix{grid-template-columns:minmax(0,1fr)}
   .resume-autorisations{padding:14px 16px;gap:6px 14px}
   .resume-autorisations__nombre{font-size:28px;line-height:34px}
@@ -3407,6 +3406,8 @@ html[data-theme="dark"]:has(#modal .voile){--teinte-du-voile:rgba(0,0,0,.66)}
 @media (max-width:640px){
   .voile--centre{padding:72px 12px 32px}
   .fenetre{padding:18px 16px;border-radius:16px}
+  .voile--grande{padding:0}
+  .fenetre--grande{width:100%;height:100vh;height:100dvh;max-height:none;padding:0;border-radius:0}
 }
 
 /* ------------------------------------------------------------------ 31. confirmation du retrait d'une activité : les autorisations perdues, compte par compte */
@@ -3436,6 +3437,44 @@ html[data-theme="dark"]:has(#modal .voile){--teinte-du-voile:rgba(0,0,0,.66)}
 }
 #retour-modele{margin-right:auto}
 .carte + .deux-colonnes{margin-top:16px}
+
+/* ------------------------------------------------------------------ 32. choix en lignes : motif de fermeture, accès, établissements d'une sélection */
+/* Un rond (un seul choix) ou une case (plusieurs) puis son libellé, sur la même ligne, dans une ligne à bordure fine ; la ligne choisie
+   prend le fond et le trait d'accent, comme les tuiles du rôle. Le rond et la case sont dessinés ici : ils gardent leur taille (20 px). */
+.choix-motif{display:grid;gap:8px;min-width:0;margin:0;padding:0;border:0}
+.choix-motif>legend{padding:0;margin-bottom:8px}
+.choix-motif__option{display:flex;align-items:center;gap:12px;min-height:46px;padding:10px 14px;border-radius:12px;background:var(--sf);box-shadow:0 1px 2px rgba(16,24,40,.05),0 0 0 1px var(--ring2);cursor:pointer;font:500 14.5px/21px var(--f-b);color:var(--tx);min-width:0}
+.choix-motif__option:hover{box-shadow:var(--m1-ombre-survol)}
+.choix-motif__option:has(input:checked){background:var(--m1-accent-fond);box-shadow:inset 0 0 0 2px var(--m1-accent-trait)}
+.choix-motif__option:has(input:focus-visible){outline:2px solid var(--p500);outline-offset:2px}
+.choix-motif__option>span{display:grid;gap:2px;min-width:0}
+.choix-motif__option small{font-size:13px;line-height:18px;font-weight:400;color:var(--tx2)}
+.choix-motif__option input{appearance:none;-webkit-appearance:none;flex:none;display:grid;place-items:center;width:20px;height:20px;min-height:0;margin:0;padding:0;border:0;border-radius:50%;background:var(--sf);box-shadow:inset 0 0 0 2px var(--m1-bord-etat);cursor:pointer}
+.choix-motif__option input[type=checkbox]{border-radius:6px}
+.choix-motif__option input:checked{box-shadow:inset 0 0 0 2px var(--m1-accent-trait)}
+.choix-motif__option input[type=radio]:checked::after{content:'';width:10px;height:10px;border-radius:50%;background:var(--m1-accent-trait)}
+.choix-motif__option input[type=checkbox]:checked{background:var(--m1-accent-trait)}
+.choix-motif__option input[type=checkbox]:checked::after{content:'';width:14px;height:14px;background:var(--sf);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 8.5l3 3 6-6.5' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 8.5l3 3 6-6.5' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
+.choix-motif__option input:focus-visible{outline:0}
+.champ + .choix-motif,.choix-motif + .champ{margin-top:14px}
+.champ:has(>.choix-motif__option){gap:8px}
+
+/* ------------------------------------------------------------------ 33. journal d'audit : filtres, tableau, valeurs d'une entrée */
+.champ-filtre{display:grid;gap:6px;min-width:0;flex:1 1 200px}
+.tableau-defilant{overflow-x:auto;border-radius:14px;background:var(--sf);box-shadow:var(--m1-ombre)}
+.tableau{width:100%;border-collapse:collapse;font-size:13.5px;line-height:20px}
+.tableau th{padding:10px 14px;text-align:left;font-size:12.5px;font-weight:600;color:var(--tx2);background:var(--m1-fond-doux);border-bottom:1px solid var(--m1-trait);white-space:nowrap}
+.tableau td{padding:10px 14px;border-top:1px solid var(--m1-trait);vertical-align:top;color:var(--tx)}
+.tableau tbody tr:first-child td{border-top:0}
+.liste-valeurs{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px;margin:0;font-size:13.5px;line-height:20px}
+.liste-valeurs dt{color:var(--tx2)}
+.liste-valeurs dd{margin:0;color:var(--tx);overflow-wrap:anywhere}
+/* Les phrases seules d'un écran : l'aide d'une page, « aucun résultat », « aucune activité cochée ». */
+.aide-page{display:flex;align-items:center;gap:8px;margin:0;font-size:13.5px;line-height:20px;color:var(--tx2)}
+.aide-page .i{width:16px;height:16px;flex:none}
+.aucun-resultat{margin:0;padding:24px 16px;text-align:center;font-size:14px;line-height:20px;color:var(--tx2)}
+.activite__aucune{font-size:13px;line-height:18px;color:var(--tx2)}
+.alerte-zone:empty{display:none}
 
 </style>
 <div id="app"><noscript><p style="padding:24px">Cette démonstration a besoin de JavaScript.</p></noscript></div>
@@ -33542,7 +33581,7 @@ F.m1comptenew = ecrit('compte.creer', f => ({
 const dernierMot = s => s.charAt(0).toUpperCase() + s.slice(1);
 /** « Clients : voir » donne le domaine « Clients » et l'action « Voir ». */
 const decouperLibelle = libelle => { const i = libelle.indexOf(' : '); return i < 0 ? [libelle, libelle] : [libelle.slice(0, i), dernierMot(libelle.slice(i + 3))]; };
-function panneauDesDroits(c, e) {
+function fenetreDesDroits(c, e) {
   const equipe = equipeDe(e), m = equipe.find(x => x.compte.uuid === c.uuid);
   if (!m) return null;
   const valables = casesValablesM1(e), resp = m.role === 'responsable', permis = Autorisations.gestesSur(c.uuid, e.uuid);
@@ -33571,20 +33610,18 @@ function panneauDesDroits(c, e) {
   const total = valables.length, n = resp ? total - CASES_DU_PROPRIETAIRE_M1.filter(k => !m.cases.includes(k)).length : m.cases.filter(k => valables.some(l => l.cle === k)).length;
   const [tonStatut, libStatut] = statutDeCompte[c.statut] || ['neutre', c.statut];
   const roles = resp ? '' : `<section class="carte" aria-labelledby="titre-role"><div class="carte__tete"><div class="carte__titre"><h3 class="titre-nu" id="titre-role">Rôle</h3>${bulleI(['Le rôle n’est qu’un modèle : il précoche des autorisations, que vous cochez ou décochez ensuite une à une.', 'Un vendeur ou un observateur devient responsable par « Nommer responsable ».'], { libelle: 'rôle' })}</div></div>${zoneDAlerte('alerte-role')}<div class="tuiles-choix" role="radiogroup" aria-label="Rôle">${Object.entries(MODELES_DE_ROLE).map(([k, [nom, detail]]) => `<label class="tuile-choix tuile-choix--${k}"><input class="sr" type="radio" name="role" value="${k}" data-c="m1rolechoisi"${m.role === k ? ' checked' : ''}${roleModifiable ? '' : ' disabled'}><span class="tuile-choix__nom">${nom}</span><span class="tuile-choix__detail">${detail} · ${modele(k).length} précochées</span><span class="tuile-choix__radio" aria-hidden="true"></span></label>`).join('')}</div></section>`;
-  const pied = `<div class="panneau-lateral__pied">${resp ? '' : boutonM1('Revenir au modèle', { icone: 'uturn', a: 'm1retourmodele' }).replace('<button ', '<button hidden id="retour-modele" ')}${boutonM1('Annuler', { a: 'm1fermerpanneau' })}${boutonM1('Changer le rôle', { ton: 'principal', a: 'm1changerole', data: { uuid: c.uuid, etab: e.uuid }, form: 'f-m1droits' }).replace('<button ', '<button hidden id="bouton-role" ')}${boutonM1('Enregistrer', { ton: 'principal', icone: 'check', submit: 1, form: 'f-m1droits' }).replace('<button ', `<button id="bouton-cases"${casesPermises ? '' : ' hidden'} `)}</div>`;
-  return `<div class="voile voile--droite" data-a="m1fermerpanneau-fond"><aside class="panneau-lateral" role="dialog" aria-modal="true" aria-labelledby="titre-panneau"><div class="panneau-lateral__tete"><span class="avatar avatar--${m.role}" aria-hidden="true">${esc(initialesDeCompte(c.name))}</span><div class="panneau-lateral__titres"><p class="panneau-lateral__surtitre">Rôle et autorisations · ${esc(e.nom)}</p><h2 class="panneau-lateral__nom" id="titre-panneau">${esc(c.name)}</h2><p class="carte-membre__ligne">${etiquetteDeRole(m.role)}${pastille(tonStatut, libStatut)}</p></div><button type="button" class="bouton-fermer" aria-label="Fermer" data-a="m1fermerpanneau">${hi('x', 18)}</button></div>
-    <form class="panneau-lateral__corps" data-f="m1droits" id="f-m1droits" data-cases="${casesPermises ? '1' : '0'}" novalidate><input type="hidden" name="compte" value="${c.uuid}"><input type="hidden" name="etab" value="${e.uuid}"><input type="hidden" name="role_actuel" value="${m.role}">${m.cases.filter(k => !modifiables.includes(k)).map(k => `<input type="hidden" name="autorisations_gardees" value="${esc(k)}">`).join('')}${roles}
+  const pied = `<div class="fenetre__pied">${resp ? '' : boutonM1('Revenir au modèle', { icone: 'uturn', a: 'm1retourmodele' }).replace('<button ', '<button hidden id="retour-modele" ')}${boutonM1('Annuler', { a: 'm1fermerfenetre' })}${boutonM1('Changer le rôle', { ton: 'principal', a: 'm1changerole', data: { uuid: c.uuid, etab: e.uuid }, form: 'f-m1droits' }).replace('<button ', '<button hidden id="bouton-role" ')}${boutonM1('Enregistrer', { ton: 'principal', icone: 'check', submit: 1, form: 'f-m1droits' }).replace('<button ', `<button id="bouton-cases"${casesPermises ? '' : ' hidden'} `)}</div>`;
+  return `<div class="voile voile--centre voile--grande" data-a="m1fermerfenetre-fond"><section class="fenetre fenetre--grande" role="dialog" aria-modal="true" aria-labelledby="titre-fenetre"><div class="fenetre__tete"><span class="avatar avatar--${m.role}" aria-hidden="true">${esc(initialesDeCompte(c.name))}</span><div class="fenetre__titres"><p class="fenetre__surtitre">Rôle et autorisations · ${esc(e.nom)}</p><h2 class="fenetre__titre" id="titre-fenetre">${esc(c.name)}</h2><p class="carte-membre__ligne">${etiquetteDeRole(m.role)}${pastille(tonStatut, libStatut)}</p></div><button type="button" class="bouton-fermer" aria-label="Fermer" data-a="m1fermerfenetre">${hi('x', 18)}</button></div>
+    <form class="fenetre__corps" data-f="m1droits" id="f-m1droits" data-cases="${casesPermises ? '1' : '0'}" novalidate><input type="hidden" name="compte" value="${c.uuid}"><input type="hidden" name="etab" value="${e.uuid}"><input type="hidden" name="role_actuel" value="${m.role}">${m.cases.filter(k => !modifiables.includes(k)).map(k => `<input type="hidden" name="autorisations_gardees" value="${esc(k)}">`).join('')}${roles}
     <section class="resume-autorisations" aria-label="Autorisations cochées"><p class="resume-autorisations__nombre"><span id="nombre-cochees">${n}</span> <small>sur ${total}</small></p><p class="resume-autorisations__ligne">${resp ? '' : '<span id="ecart-modele" class="pastille pastille--ok pastille--petite"></span>'}<span class="legende"><span class="point-modele"></span>précochée par le modèle</span></p>${jaugeM1(n, total)}</section>
-    <div class="barre-outils"><label class="champ-recherche">${hi('search', 18)}<input type="search" placeholder="Chercher une autorisation" aria-label="Chercher une autorisation" data-i="m1chercheautorisation"></label></div>${zoneDAlerte('alerte-droits')}${groupes}</form>${pied}</aside></div>`;
+    <div class="barre-outils"><label class="champ-recherche">${hi('search', 18)}<input type="search" placeholder="Chercher une autorisation" aria-label="Chercher une autorisation" data-i="m1chercheautorisation"></label></div>${zoneDAlerte('alerte-droits')}${groupes}</form>${pied}</section></div>`;
 }
 A.m1droits = affichage(ds => {
-  const c = Lire.parUuid('users', ds.uuid), e = Lire.parUuid('etablissements', ds.etab), html = panneauDesDroits(c, e);
+  const c = Lire.parUuid('users', ds.uuid), e = Lire.parUuid('etablissements', ds.etab), html = fenetreDesDroits(c, e);
   if (html === null) throw new ErreurTechnique('droits : compte hors de l’équipe', { motif: 'ecran' });
   closePop(); $('#modal').innerHTML = html;
   recompterLesDroits($('#f-m1droits'));
 });
-A.m1fermerpanneau = affichage(() => closeModal());
-A['m1fermerpanneau-fond'] = affichage((ds, el, ev) => { if (ev.target === el) closeModal(); });
 /* Cocher une case, choisir un modèle, chercher : l'affichage seul, tout est déjà dans la page. */
 /** Recompte dans la page seule les cases cochées : le total, la jauge, chaque domaine, chaque groupe et l'écart avec le modèle du rôle choisi. */
 function recompterLesDroits(f) {
@@ -33604,7 +33641,7 @@ function recompterLesDroits(f) {
 }
 CH.m1casecochee = affichage(el => recompterLesDroits(el.closest('form')));
 A.m1retourmodele = affichage((ds, el) => {
-  const f = el.closest('aside').querySelector('form'), role = [...f.querySelectorAll('input[name="role"]')].find(r => r.checked);
+  const f = el.closest('#modal .fenetre--grande').querySelector('form'), role = [...f.querySelectorAll('input[name="role"]')].find(r => r.checked);
   f.querySelectorAll('input[name="autorisations"]:not([disabled])').forEach(c => { c.checked = c.dataset[role.value] === 'true'; });
   recompterLesDroits(f);
 });

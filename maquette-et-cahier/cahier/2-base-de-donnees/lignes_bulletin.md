@@ -40,3 +40,16 @@
   - (societe_id, bulletin_id) → bulletins_paie (societe_id, id)
 - Contraintes : aucune
 - Déclencheurs : aucun
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'lignes_bulletin' where not exists (select 1 from pg_constraint c where c.conrelid = 'lignes_bulletin'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from lignes_bulletin t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from lignes_bulletin t join bulletins_paie r on r.id = t.bulletin_id where r.societe_id <> t.societe_id;
+```

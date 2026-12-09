@@ -227,8 +227,7 @@
 - **Ligne** : 307
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Fichiers/FichiersRecusTest` · `test_type_lu_dans_le_contenu_et_nom_reecrit`
-- **Entrée à créer** : `tests/Feature/Fichiers/PiecesRecuesTest` · `test_la_base_ne_laisse_changer_que_l_analyse_et_le_blocage_une_fois` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Fichiers/PiecesRecuesTest` · `test_la_base_ne_laisse_changer_que_l_analyse_et_le_blocage_une_fois`
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()`, `membre()` ; horloge : `$this->travelTo(self::aParis('2026-03-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->saisir([new PieceDeposee('facture.pdf', FichiersDeTest::pdf())])`.
 - **Ce qui change** :

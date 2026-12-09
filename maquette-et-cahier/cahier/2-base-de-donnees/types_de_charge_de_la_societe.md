@@ -38,3 +38,14 @@
 - Contraintes : aucune
 - Déclencheurs : aucun
 - Les types de charge restent à la société : le comptable ne les gère pas (S154).
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'types_de_charge_de_la_societe' where not exists (select 1 from pg_constraint c where c.conrelid = 'types_de_charge_de_la_societe'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Compte cité
+select t.id from types_de_charge_de_la_societe t join users u on u.id = t.cree_par where u.societe_id <> t.societe_id;
+```

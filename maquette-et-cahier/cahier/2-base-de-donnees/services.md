@@ -36,3 +36,12 @@
 - Contraintes : aucune
 - Déclencheurs : aucun
 - Un service ne s'archive pas : actif le retire de la caisse et des ventes (S89).
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'services' where not exists (select 1 from pg_constraint c where c.conrelid = 'services'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
+```

@@ -48,3 +48,14 @@
 - Déclencheurs : 
   - `codes_confirmation_suppression_apres_conservation_delete`
   - `codes_confirmation_suppression_apres_conservation_truncate`
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'codes_confirmation' where not exists (select 1 from pg_constraint c where c.conrelid = 'codes_confirmation'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Compte cité
+select t.id from codes_confirmation t join users u on u.id = t.demande_par where u.societe_id <> t.societe_id;
+```

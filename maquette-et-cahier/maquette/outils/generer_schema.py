@@ -3,9 +3,14 @@
     python3 maquette/outils/generer_schema.py cahier/2-base-de-donnees maquette/demo/base/schema.js
 
 Le dossier a un fichier par table (`etablissements.md`), un fichier par partie (`partie-NN-….md`), `0-index.md`,
-`0-tables-supprimees.md` et `0-controle-verifier-isolation.md`. Le script lit l'index, le tableau de chaque partie et le
-fichier de chaque table des parties 1 à 17, hors les tables techniques de la partie 17 (sauf `password_reset_tokens`)
-et les tables supprimées, et écrit `base/schema.js`. L'en-tête d'un fichier de table (partie, niveau, nom dans le code
+`0-tables-supprimees.md` et `0-controle-verifier-isolation.md` (les contrôles de la nuit qui ne sont propres à aucune
+table, la liste des noms polymorphes que le script lit, « Clés composées » et « Déclencheurs »). Le script lit l'index, le
+tableau de chaque partie et le fichier de chaque table des parties 1 à 17, hors les tables techniques de la partie 17
+(sauf `password_reset_tokens`) et les tables supprimées, et écrit `base/schema.js`. Le fichier d'une table finit par sa
+section « ## Contrôle de la nuit » (les requêtes de `app:verifier-isolation` pour cette table) : le script la lit pour
+la contrôler (un bloc SQL, jamais vide ; une table d'une société, d'un établissement, d'un lien ou du cabinet en a une ;
+le fichier commun n'a plus de section « ### `table` » sous « Contrôles par table »), mais elle n'entre pas dans le schéma
+ni dans sa version. L'en-tête d'un fichier de table (partie, niveau, nom dans le code
 existant, migration existante, état, ce qui change, et « Voir aussi » quand un texte d'une autre partie la concerne)
 doit dire ce que dit l'index, et sa description (sous « ## Description ») le même niveau et le même ancien nom.
 Toute ligne d'une table qu'il ne sait pas classer l'arrête, avec son fichier et son numéro de ligne : il ne saute
@@ -36,6 +41,10 @@ ENTETE_DU_RECAPITULATIF = '| Table | Niveau | État | Rôle |'
 ETIQUETTES_DE_L_ENTETE = ('Partie', 'Niveau', 'Nom dans le code existant', 'Migration existante', 'État', 'Ce qui change')
 DEBUT_DE_VOIR_AUSSI = '- Voir aussi : '
 TITRE_DE_LA_DESCRIPTION = '## Description'
+TITRE_DU_CONTROLE_DE_LA_NUIT = '## Contrôle de la nuit'
+PHRASE_DU_CONTROLE_DE_LA_NUIT = 'Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.'
+TITRE_DES_CONTROLES_PAR_TABLE = '## Contrôles par table'
+NIVEAUX_AVEC_CONTROLE_DE_LA_NUIT = ('societe', 'etablissement', 'lien', 'lien_etablissement', 'cabinet')
 
 MESSAGE_C1 = "le schéma de la maquette n'est plus celui de `cahier/2` : relancer `generer_schema.py` et relire le diff"
 
@@ -279,6 +288,7 @@ class _Table:
         self.titre_phrases_vu = False
         self.entete_lignes = None
         self.lignes = []
+        self.controle_de_la_nuit = None
 
 
 def _lire_metadonnee(table, numero, titre, valeur):
@@ -842,7 +852,14 @@ def lire(fichiers):
                 lignes = lignes_du_fichier(fichiers[fichier])
                 table = _Table(nom, numero_de_partie, Ligne(1, fichier))
                 table.lignes_du_texte.append((Ligne(1, fichier), f'### `{nom}`'))
-                table.lignes_du_texte.extend((Ligne(k + 1, fichier), ligne) for k, ligne in enumerate(lignes) if k > rang_de_la_description)
+                fin_du_texte = len(lignes)
+                for k in range(rang_de_la_description + 1, len(lignes)):
+                    if lignes[k] == TITRE_DU_CONTROLE_DE_LA_NUIT:
+                        fin_du_texte = k
+                        table.controle_de_la_nuit = Ligne(k + 1, fichier)
+                        _lire_le_controle_de_la_nuit(nom, fichier, lignes, k)
+                        break
+                table.lignes_du_texte.extend((Ligne(k + 1, fichier), lignes[k]) for k in range(rang_de_la_description + 1, fin_du_texte))
                 blocs.append(table)
             else:
                 if nom not in sections:
@@ -889,7 +906,9 @@ def lire(fichiers):
             raise ErreurDeLecture(table.numero, f'« Niveau » de la description est « {niveau} » ; l\'index dit « {cellules[3]} »')
     compiler_les_predicats([(numero, texte, table.colonnes) for table in blocs for numero, texte in table.predicats])
     _verifier_structure(tables)
+    _verifier_les_controles_de_la_nuit(tables)
     lignes_du_controle = lignes_du_fichier(fichiers[FICHIER_DU_CONTROLE])
+    _verifier_le_fichier_commun_du_controle(lignes_du_controle)
     noms_polymorphes, texte_des_noms = _lire_les_noms_polymorphes(lignes_du_controle, {table.nom for table in blocs if not table.supprimee})
     texte_des_tables = '\n'.join(
         '\n'.join(ligne for _, ligne in table.lignes_du_texte).rstrip('\n') for table in tables
@@ -903,6 +922,41 @@ def lire(fichiers):
         'supprimees_ecartees': supprimees_ecartees,
         'version': hashlib.sha256(texte_des_tables.encode('utf-8')).hexdigest(),
     }
+
+
+def _lire_le_controle_de_la_nuit(nom, fichier, lignes, debut):
+    """La section « ## Contrôle de la nuit » d'un fichier de table, qui en est la dernière : un titre, une ligne vide, la
+    phrase d'introduction, une ligne vide, puis un bloc SQL qui a au moins une requête (une ligne `select …`), et rien après."""
+    if lignes.count(TITRE_DU_CONTROLE_DE_LA_NUIT) != 1:
+        raise ErreurDeLecture(Ligne(debut + 1, fichier), f'« {TITRE_DU_CONTROLE_DE_LA_NUIT} » est écrit une fois dans {fichier}')
+    corps = lignes[debut + 1:]
+    if len(corps) < 4 or corps[0] != '' or corps[1] != PHRASE_DU_CONTROLE_DE_LA_NUIT or corps[2] != '':
+        raise ErreurDeLecture(Ligne(debut + 1, fichier), f'{nom} : « {TITRE_DU_CONTROLE_DE_LA_NUIT} » est suivi d\'une ligne vide, de la phrase « {PHRASE_DU_CONTROLE_DE_LA_NUIT} », d\'une ligne vide, puis du bloc SQL')
+    if corps[3] != '```sql' or corps[-1] != '```' or any(ligne.startswith('```') for ligne in corps[4:-1]):
+        raise ErreurDeLecture(Ligne(debut + 5, fichier), f'{nom} : « {TITRE_DU_CONTROLE_DE_LA_NUIT} » est un bloc SQL (```sql … ```), le dernier texte du fichier, sans autre bloc')
+    if not any(ligne.startswith('select ') for ligne in corps[4:-1]):
+        raise ErreurDeLecture(Ligne(debut + 5, fichier), f'{nom} : le bloc SQL de « {TITRE_DU_CONTROLE_DE_LA_NUIT} » n\'a aucune requête (« select … »)')
+
+
+def _verifier_les_controles_de_la_nuit(tables):
+    """Toute table d'une société, d'un établissement, d'un lien ou du cabinet a son « ## Contrôle de la nuit » : le contrôle
+    de nuit de ses clés, de sa portée et de ses références vit dans le fichier de la table."""
+    for table in tables:
+        if table.niveau in NIVEAUX_AVEC_CONTROLE_DE_LA_NUIT and table.controle_de_la_nuit is None:
+            raise ErreurDeLecture(table.numero, f'{table.nom}, table d\'un niveau contrôlé chaque nuit, n\'a pas de section « {TITRE_DU_CONTROLE_DE_LA_NUIT} » ; l\'écrire à la fin de {table.nom}.md')
+
+
+def _verifier_le_fichier_commun_du_controle(lignes):
+    """Sous « Contrôles par table » de `0-controle-verifier-isolation.md`, plus aucune section « ### `table` » : les
+    contrôles d'une table sont dans le fichier de sa table."""
+    titres = [k for k, ligne in enumerate(lignes) if ligne == TITRE_DES_CONTROLES_PAR_TABLE]
+    if len(titres) != 1:
+        raise ErreurDeLecture(Ligne(1, FICHIER_DU_CONTROLE), f'« {TITRE_DES_CONTROLES_PAR_TABLE} » est écrit une fois')
+    for k in range(titres[0] + 1, len(lignes)):
+        if lignes[k].startswith('## '):
+            break
+        if lignes[k].startswith('### '):
+            raise ErreurDeLecture(Ligne(k + 1, FICHIER_DU_CONTROLE), f'« {lignes[k]} » sous « {TITRE_DES_CONTROLES_PAR_TABLE} » : les contrôles d\'une table sont dans « {TITRE_DU_CONTROLE_DE_LA_NUIT} » du fichier de sa table')
 
 
 def _designee(table):

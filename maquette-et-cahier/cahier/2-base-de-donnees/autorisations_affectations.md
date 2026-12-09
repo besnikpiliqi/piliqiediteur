@@ -34,3 +34,13 @@
   - `autorisations_d_articles_seulement_avec_des_articles` : une autorisation de la famille articles n'existe que dans un établissement qui coche « Revente d'articles » : refusée sur l'affectation d'un établissement qui ne la coche pas, et sur une affectation à tous les établissements quand aucun établissement de la société ne la coche ; livre_police.inscrire de même avec « Objets d'occasion ».
 - Toute action qui supprime une affectation supprime d'abord ses autorisations, puis l'affectation, dans la même transaction (écart 4).
 - Concurrence : chaque garde prend en partage (FOR SHARE) la ligne de l'affectation qu'elle lit, et celle des articles l'établissement dont l'activité permet la case ; un changement de rôle ou une activité décochée attend donc la fin de l'écriture de la case, puis la voit.
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Tables dérivées et racine
+-- autorisations_affectations : son affectation porte la société
+select a.affectation_id from autorisations_affectations a left join affectations f on f.id = a.affectation_id where f.id is null;
+```

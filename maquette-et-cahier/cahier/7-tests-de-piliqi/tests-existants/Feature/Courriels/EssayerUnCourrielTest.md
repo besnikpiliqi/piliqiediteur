@@ -30,8 +30,7 @@
 - **Ligne** : 60
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Feature/Emails/EnvoiDesEmailsTest` · `test_domaines_reserves_refuses_en_production`
-- **Entrée à créer** : `tests/Feature/Courriels/EssayerUnCourrielTest` · `test_un_serveur_muet_echoue_dans_le_delai_avec_son_remede` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Courriels/EssayerUnCourrielTest` · `test_un_serveur_muet_echoue_dans_le_delai_avec_son_remede`
 - **Données de départ** : préparation : setUp ; aides : `avecDesIdentifiants()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun ; constantes lues : `IDENTIFIANT`, `MOT_DE_PASSE`.
 - **Geste** : `$this->artisan('courriel:essayer', ['adresse' => 'essai@exemple.test'])`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -52,8 +51,7 @@
 - **Ligne** : 83
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Feature/Emails/EnvoiDesEmailsTest` · `test_domaines_reserves_refuses_en_production`
-- **Entrée à créer** : `tests/Feature/Courriels/EssayerUnCourrielTest` · `test_un_port_ferme_dit_que_rien_n_ecoute` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Courriels/EssayerUnCourrielTest` · `test_un_port_ferme_dit_que_rien_n_ecoute`
 - **Données de départ** : préparation : setUp ; aides : `avecDesIdentifiants()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun ; constantes lues : `IDENTIFIANT`.
 - **Geste** : `$this->artisan('courriel:essayer', ['adresse' => 'essai@exemple.test'])`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -130,8 +128,7 @@
 - **Ligne** : 150
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Feature/Emails/EnvoiDesEmailsTest` · `test_plafonds_par_membre_et_par_etablissement`
-- **Entrée à créer** : `tests/Feature/Courriels/EssayerUnCourrielTest` · `test_la_commande_dit_l_etat_de_la_file_d_attente` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Courriels/EssayerUnCourrielTest` · `test_la_commande_dit_l_etat_de_la_file_d_attente`
 - **Données de départ** : préparation : setUp ; horloge : `$this->travelTo(self::aParis('2026-11-12 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `DB::table('jobs')` ; `$this->artisan('courriel:essayer', ['adresse' => 'essai@exemple.test'])`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -168,8 +165,7 @@
 - **Ligne** : 178
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Feature/Emails/EnvoiDesEmailsTest` · `test_domaines_reserves_refuses_en_production`
-- **Entrée à créer** : `tests/Feature/Courriels/EssayerUnCourrielTest` · `test_une_adresse_invalide_est_refusee` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Courriels/EssayerUnCourrielTest` · `test_une_adresse_invalide_est_refusee`
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->artisan('courriel:essayer', ['adresse' => 'pas-une-adresse'])`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.

@@ -60,3 +60,19 @@
 - telechargements_documents_demandeur_de_la_societe_ou_de_son_cabinet : refuse un compte (demande_par) qui n'est ni un compte de la société de la ligne ni un compte d'un cabinet que liens_cabinet lie à cette société.
 - telechargements_documents_par_la_case_du_lien : un compte du cabinet ou un expert-comptable déclaré ne demande qu'avec un lien actif, la case cochée et des établissements ouverts au lien ; il ne reçoit que les pièces des huit cases.
 - La liste etablissements (json) est contrôlée par « Références polymorphes » : chaque établissement est de la société de la ligne.
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'telechargements_documents' where not exists (select 1 from pg_constraint c where c.conrelid = 'telechargements_documents'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Compte cité
+select t.id from telechargements_documents t join users u on u.id = t.demande_par where u.societe_id <> t.societe_id and not exists (select 1 from liens_cabinet l where l.societe_id = t.societe_id and l.cabinet_id = u.societe_id);
+-- Référence entre lignes
+select t.id from telechargements_documents t join liens_cabinet r on r.id = t.lien_id where r.societe_id <> t.societe_id;
+-- Références polymorphes
+-- telechargements_documents.etablissements
+select t.id from telechargements_documents t cross join lateral jsonb_array_elements_text(t.etablissements::jsonb) as e(valeur) left join etablissements m on m.id = e.valeur::bigint where m.societe_id is distinct from t.societe_id;
+```

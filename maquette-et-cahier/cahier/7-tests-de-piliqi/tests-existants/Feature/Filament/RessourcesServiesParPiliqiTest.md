@@ -32,8 +32,7 @@
 - **Ligne** : 51
 - **Sort** : adapter
 - **Module** : tests généraux
-- **Clé** : `tests/Browser/Socle/AutresSitesTest` · `test_aucune_page_ne_demande_un_autre_site`
-- **Entrée à créer** : `tests/Feature/Filament/RessourcesServiesParPiliqiTest` · `test_chaque_panneau_sert_la_feuille_des_rangees_choisies_publiee_telle_quelle` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Filament/RessourcesServiesParPiliqiTest` · `test_chaque_panneau_sert_la_feuille_des_rangees_choisies_publiee_telle_quelle`
 - **Données de départ** : préparation : DataProvider ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->get($page)`.
 - **Ce qui change** :
@@ -54,8 +53,7 @@
 - **Ligne** : 63
 - **Sort** : adapter
 - **Module** : tests généraux
-- **Clé** : `tests/Browser/Socle/AutresSitesTest` · `test_aucune_page_ne_demande_un_autre_site`
-- **Entrée à créer** : `tests/Feature/Filament/RessourcesServiesParPiliqiTest` · `test_chaque_panneau_sert_la_feuille_des_tableaux_publiee_telle_quelle` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Filament/RessourcesServiesParPiliqiTest` · `test_chaque_panneau_sert_la_feuille_des_tableaux_publiee_telle_quelle`
 - **Données de départ** : préparation : DataProvider ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->get($page)`.
 - **Ce qui change** :
@@ -76,8 +74,7 @@
 - **Ligne** : 75
 - **Sort** : adapter
 - **Module** : tests généraux
-- **Clé** : `tests/Browser/Socle/AutresSitesTest` · `test_aucune_page_ne_demande_un_autre_site`
-- **Entrée à créer** : `tests/Feature/Filament/RessourcesServiesParPiliqiTest` · `test_chaque_panneau_sert_la_feuille_des_fenetres_de_selection_publiee_telle_quelle` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Filament/RessourcesServiesParPiliqiTest` · `test_chaque_panneau_sert_la_feuille_des_fenetres_de_selection_publiee_telle_quelle`
 - **Données de départ** : préparation : DataProvider ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->get($page)`.
 - **Ce qui change** :
@@ -98,8 +95,7 @@
 - **Ligne** : 88
 - **Sort** : adapter
 - **Module** : tests généraux
-- **Clé** : `tests/Browser/Socle/AutresSitesTest` · `test_aucune_page_ne_demande_un_autre_site`
-- **Entrée à créer** : `tests/Feature/Filament/RessourcesServiesParPiliqiTest` · `test_chaque_panneau_sert_la_feuille_des_graphiques_publiee_telle_quelle` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Filament/RessourcesServiesParPiliqiTest` · `test_chaque_panneau_sert_la_feuille_des_graphiques_publiee_telle_quelle`
 - **Données de départ** : préparation : DataProvider ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->get($page)`.
 - **Ce qui change** :
@@ -121,8 +117,7 @@
 - **Ligne** : 102
 - **Sort** : adapter
 - **Module** : tests généraux
-- **Clé** : `tests/Browser/Socle/AutresSitesTest` · `test_aucune_page_ne_demande_un_autre_site`
-- **Entrée à créer** : `tests/Feature/Filament/RessourcesServiesParPiliqiTest` · `test_chaque_panneau_sert_la_feuille_des_charges_publiee_telle_quelle` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Filament/RessourcesServiesParPiliqiTest` · `test_chaque_panneau_sert_la_feuille_des_charges_publiee_telle_quelle`
 - **Données de départ** : préparation : DataProvider ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->get($page)`.
 - **Ce qui change** :
@@ -143,8 +138,7 @@
 - **Ligne** : 114
 - **Sort** : adapter
 - **Module** : tests généraux
-- **Clé** : `tests/Browser/Socle/AutresSitesTest` · `test_aucune_page_ne_demande_un_autre_site`
-- **Entrée à créer** : `tests/Feature/Filament/RessourcesServiesParPiliqiTest` · `test_chaque_panneau_sert_la_feuille_de_l_arrondi_du_prix_de_vente_publiee_telle_quelle` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Filament/RessourcesServiesParPiliqiTest` · `test_chaque_panneau_sert_la_feuille_de_l_arrondi_du_prix_de_vente_publiee_telle_quelle`
 - **Données de départ** : préparation : DataProvider ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->get($page)`.
 - **Ce qui change** :
@@ -165,8 +159,7 @@
 - **Ligne** : 127
 - **Sort** : adapter
 - **Module** : tests généraux
-- **Clé** : `tests/Browser/Socle/AutresSitesTest` · `test_aucune_page_ne_demande_un_autre_site`
-- **Entrée à créer** : `tests/Feature/Filament/RessourcesServiesParPiliqiTest` · `test_chaque_panneau_sert_la_feuille_des_deux_modes_publiee_telle_quelle` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Filament/RessourcesServiesParPiliqiTest` · `test_chaque_panneau_sert_la_feuille_des_deux_modes_publiee_telle_quelle`
 - **Données de départ** : préparation : DataProvider ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->get($page)`.
 - **Ce qui change** :
@@ -187,8 +180,7 @@
 - **Ligne** : 140
 - **Sort** : adapter
 - **Module** : tests généraux
-- **Clé** : `tests/Browser/Socle/AutresSitesTest` · `test_aucune_page_ne_demande_un_autre_site`
-- **Entrée à créer** : `tests/Feature/Filament/RessourcesServiesParPiliqiTest` · `test_chaque_panneau_sert_la_feuille_des_releves_de_caisse_publiee_telle_quelle` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Filament/RessourcesServiesParPiliqiTest` · `test_chaque_panneau_sert_la_feuille_des_releves_de_caisse_publiee_telle_quelle`
 - **Données de départ** : préparation : DataProvider ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->get($page)`.
 - **Ce qui change** :
@@ -209,8 +201,7 @@
 - **Ligne** : 161
 - **Sort** : adapter
 - **Module** : tests généraux
-- **Clé** : `tests/Feature/Socle/PolitiqueDeContenuTest` · `test_en_tetes_de_chaque_page`
-- **Entrée à créer** : `tests/Feature/Filament/RessourcesServiesParPiliqiTest` · `test_les_initiales_sont_la_premiere_lettre_des_deux_premiers_mots` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Filament/RessourcesServiesParPiliqiTest` · `test_les_initiales_sont_la_premiere_lettre_des_deux_premiers_mots`
 - **Données de départ** : préparation : DataProvider ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** :

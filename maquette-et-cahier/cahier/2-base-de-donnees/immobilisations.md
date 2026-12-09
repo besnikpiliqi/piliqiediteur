@@ -52,3 +52,20 @@
   - `immobilisations_mode_connu` : `mode IN ('lineaire', 'degressif')`
   - `immobilisations_quantite` : `quantite >= 1`
 - Déclencheurs : aucun
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'immobilisations' where not exists (select 1 from pg_constraint c where c.conrelid = 'immobilisations'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from immobilisations t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from immobilisations t join comptes_dossier r on r.id = t.compte_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from immobilisations t join pieces_dossier r on r.id = t.piece_dossier_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from immobilisations t join immobilisations r on r.id = t.composant_de_id where r.societe_id <> t.societe_id;
+```

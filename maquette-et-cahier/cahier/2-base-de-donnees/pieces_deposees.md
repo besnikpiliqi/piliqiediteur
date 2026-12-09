@@ -47,3 +47,16 @@
   - `pieces_deposees_jamais_modifiees`
   - `pieces_deposees_gardee_une_fois_comptabilisee`
 - pieces_deposees_gardee_une_fois_comptabilisee : la société ne supprime pas un document déjà comptabilisé ; sa demande devient une question au cabinet (RG-LI-05).
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'pieces_deposees' where not exists (select 1 from pg_constraint c where c.conrelid = 'pieces_deposees'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from pieces_deposees t join liens_cabinet r on r.id = t.lien_id where r.societe_id <> t.societe_id;
+-- Compte cité
+select t.id from pieces_deposees t join users r on r.id = t.deposee_par where r.societe_id <> t.societe_id;
+```

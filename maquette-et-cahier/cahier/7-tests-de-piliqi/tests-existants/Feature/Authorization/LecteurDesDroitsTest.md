@@ -10,8 +10,7 @@
 - **Ligne** : 79
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Authorization/CocherLesAutorisationsTest` · `test_qui_coche_quoi`
-- **Entrée à créer** : `tests/Feature/Authorization/LecteurDesDroitsTest` · `test_une_action_sans_auteur_est_refusee` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Authorization/LecteurDesDroitsTest` · `test_une_action_sans_auteur_est_refusee`
 - **Données de départ** : aides : `ouvrirUneSociete()`, `responsableDeTest()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(EmettreFactureAction::class)` ; `->handle(null, $brouillon)` ; `->handle(new User, $brouillon)` ; `(new User, $brouillon)`.
 - **Ce qui change** :
@@ -194,8 +193,7 @@
 - **Ligne** : 337
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Authorization/CocherLesAutorisationsTest` · `test_qui_coche_quoi`
-- **Entrée à créer** : `tests/Feature/Authorization/LecteurDesDroitsTest` · `test_la_cloture_manuelle_enregistre_et_signe_son_auteur` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Authorization/LecteurDesDroitsTest` · `test_la_cloture_manuelle_enregistre_et_signe_son_auteur`
 - **Données de départ** : fabriques : `PanierCaisse` ; aides : `ouvrirUneSociete()`, `responsable()`, `membre()` ; horloge : `$this->travelTo(self::aParis('2026-10-08 10:00:00'))` ; `$this->travelTo(self::aParis('2026-10-09 10:00:00'))` ; `$this->travelTo(self::aParis('2026-10-09 19:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->vendreUnTicket($vendeur)` ; `app(CloturerLesJourneesAction::class)`.
 - **Ce qui change** :
@@ -217,8 +215,7 @@
 - **Ligne** : 368
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Authorization/CocherLesAutorisationsTest` · `test_proprietaire_coche_et_decoche_les_cases_d_un_vendeur`
-- **Entrée à créer** : `tests/Feature/Authorization/LecteurDesDroitsTest` · `test_une_entree_du_systeme_appelee_pendant_une_requete_authentifiee_signe_un_operateur_nul` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Authorization/LecteurDesDroitsTest` · `test_une_entree_du_systeme_appelee_pendant_une_requete_authentifiee_signe_un_operateur_nul`
 - **Données de départ** : fabriques : `PanierCaisse` ; aides : `ouvrirUneSociete()`, `proprietaireDe()`, `responsableDeTest()` ; horloge : `$this->travelTo(self::aParis('2026-10-09 10:00:00'))` ; `$this->travelTo(self::aParis('2026-10-10 00:05:00'))` ; comptes : `$this->actingAs($proprietaire)`.
 - **Geste** : `$this->vendreUnTicket($responsable)` ; `app(CloturerLesJourneesAction::class)`.
 - **Ce qui change** :
@@ -239,8 +236,7 @@
 - **Ligne** : 392
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Authorization/DroitsDesRolesTest` · `test_proprietaire_a_tous_les_droits_sous_les_regles_communes`
-- **Entrée à créer** : `tests/Feature/Authorization/LecteurDesDroitsTest` · `test_une_operation_inscrite_au_registre_sans_operateur_pose_est_refusee` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Authorization/LecteurDesDroitsTest` · `test_une_operation_inscrite_au_registre_sans_operateur_pose_est_refusee`
 - **Données de départ** : aides : `ouvrirUneSociete()`, `proprietaireDe()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->actingAs($this->proprietaireDe($magasin))`.
 - **Geste** : `app(OperateurCourant::class)` ; `DB::transaction(fn () => app(RegistreFiscal::class)->enregistrerVente('ticket', 1200, ['total_ttc_centimes' => 1200]))` ; `app(RegistreFiscal::class)` ; `DB::transaction(fn () => app(RegistreFiscal::class)->enregistrer(ChaineFiscale::Encaissement, 'paiement', ['montant' => 1200]))`.
 - **Ce qui change** :

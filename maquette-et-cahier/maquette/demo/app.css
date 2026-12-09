@@ -206,9 +206,10 @@ td .okline,td .badline{display:inline-flex;margin:0}
 .card .co:last-child{margin-bottom:0}
 
 /* formulaires */
-input,select,textarea{font:inherit;font-size:14px;color:var(--tx);background:var(--sf);border:1px solid var(--ln2);border-radius:9px;padding:7px 10px;min-height:38px;width:100%;max-width:100%}
+/* Les ronds et les cases à cocher gardent leur taille et leur apparence : ce gabarit ne vise que les champs de saisie. */
+input:where(:not([type=radio],[type=checkbox])),select,textarea{font:inherit;font-size:14px;color:var(--tx);background:var(--sf);border:1px solid var(--ln2);border-radius:9px;padding:7px 10px;min-height:38px;width:100%;max-width:100%}
 textarea{resize:vertical;line-height:1.45}
-input:focus,select:focus,textarea:focus{outline:2px solid var(--ac);outline-offset:0;border-color:transparent}
+input:where(:not([type=radio],[type=checkbox])):focus,select:focus,textarea:focus{outline:2px solid var(--ac);outline-offset:0;border-color:transparent}
 .fl{display:flex;flex-direction:column;gap:4px;min-width:0}
 .fl > span:first-child{font-size:12.5px;font-weight:500;color:var(--tx2)}
 .fl small{font-size:11.5px}

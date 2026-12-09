@@ -10,8 +10,7 @@
 - **Ligne** : 33
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Feature/Audit/ChaineDuJournalTest` · `test_empreinte_avec_la_cle_de_production_et_son_identifiant`
-- **Entrée à créer** : `tests/Unit/ErreursOpenSslTest` · `test_le_detail_ne_rend_que_les_erreurs_de_l_operation_chacune_une_fois` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Unit/ErreursOpenSslTest` · `test_le_detail_ne_rend_que_les_erreurs_de_l_operation_chacune_une_fois`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -38,8 +37,7 @@
 - **Ligne** : 56
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Feature/Audit/ChaineDuJournalTest` · `test_empreinte_avec_la_cle_de_production_et_son_identifiant`
-- **Entrée à créer** : `tests/Unit/ErreursOpenSslTest` · `test_sous_windows_le_detail_dit_de_regler_openssl_conf_sur_le_fichier_openssl_cnf_de_php` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Unit/ErreursOpenSslTest` · `test_sous_windows_le_detail_dit_de_regler_openssl_conf_sur_le_fichier_openssl_cnf_de_php`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -57,8 +55,7 @@
 - **Ligne** : 71
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Feature/CaisseSecurisee/RegistreSigneTest` · `test_signature_du_registre_avec_la_cle_de_production`
-- **Entrée à créer** : `tests/Unit/ErreursOpenSslTest` · `test_sans_erreur_d_openssl_le_detail_le_dit` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Unit/ErreursOpenSslTest` · `test_sans_erreur_d_openssl_le_detail_le_dit`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.

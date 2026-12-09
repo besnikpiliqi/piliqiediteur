@@ -317,8 +317,7 @@
 - **Ligne** : 519
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Authorization/OuvrirUnEspaceTest` · `test_ouvre_les_espaces_du_compte`
-- **Entrée à créer** : `tests/Feature/Societe/PanneauSocieteTest` · `test_une_declaration_seule_ne_coche_pas_l_etape_de_l_equipe` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Societe/PanneauSocieteTest` · `test_une_declaration_seule_ne_coche_pas_l_etape_de_l_equipe`
 - **Données de départ** : aides : `ouvrirUneSociete()`, `proprietaireDe()`, `membre()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->declarerSonExpertComptable($magasin)` ; `Livewire::test(TableauDeBord::class)`.
 - **Ce qui change** :

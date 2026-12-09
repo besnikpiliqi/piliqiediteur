@@ -106,8 +106,7 @@
 - **Ligne** : 170
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Feature/Tenancy/VerifierIsolationTest` · `test_compte_d_une_autre_societe_dans_une_cle_simple_declaree_trouve`
-- **Entrée à créer** : `tests/Feature/Tenancy/VerificationDeLIsolationTest` · `test_une_fonction_de_garde_sans_chemin_de_recherche_fixe_est_signalee` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Tenancy/VerificationDeLIsolationTest` · `test_une_fonction_de_garde_sans_chemin_de_recherche_fixe_est_signalee`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `DB::statement('alter function garde_vente_factures() reset search_path')` ; `(new ControlesDeLaBase(DB::connection(), new SchemaDeLaBase(DB::connection())))`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -692,8 +691,7 @@
 - **Ligne** : 746
 - **Sort** : adapter
 - **Module** : tests généraux
-- **Clé** : `tests/Feature/Tenancy/VerifierIsolationTest` · `test_chaque_defaut_plante_est_trouve_et_nomme`
-- **Entrée à créer** : `tests/Feature/Tenancy/VerificationDeLIsolationTest` · `test_un_archivage_ou_une_restauration_sans_les_evenements_de_la_fiche_est_signale` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Tenancy/VerificationDeLIsolationTest` · `test_un_archivage_ou_une_restauration_sans_les_evenements_de_la_fiche_est_signale`
 - **Données de départ** : aides : `ouvrirUneSociete()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-10-09 10:00:00'))` ; `$this->travelTo(self::aParis('2026-10-09 10:05:00'))` ; `$this->travelTo(self::aParis('2026-10-09 10:10:00'))` ; `$this->travelTo(self::aParis('2026-10-09 10:15:00'))` ; comptes : ceux des aides, ou aucun ; constantes lues : `SANS_ENTREE`.
 - **Geste** : `app(TenantContext::class)` ; `app(GererLesFournisseursDeLaSocieteAction::class)` ; `$this->archiverLeFournisseurDeLaSociete($fiche)`.
 - **Ce qui change** :

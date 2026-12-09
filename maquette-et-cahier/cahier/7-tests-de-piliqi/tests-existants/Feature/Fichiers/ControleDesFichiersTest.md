@@ -145,8 +145,7 @@
 - **Ligne** : 197
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Feature/Fichiers/FichiersRecusTest` · `test_pdf_actif_refuse_avec_un_message`
-- **Entrée à créer** : `tests/Feature/Fichiers/ControleDesFichiersTest` · `test_le_code_d_un_flux_d_objets_ou_d_une_mise_a_jour_incrementale_se_voit` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Fichiers/ControleDesFichiersTest` · `test_le_code_d_un_flux_d_objets_ou_d_une_mise_a_jour_incrementale_se_voit`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -173,8 +172,7 @@
 - **Ligne** : 217
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Feature/Fichiers/FichiersRecusTest` · `test_pdf_actif_refuse_avec_un_message`
-- **Entrée à créer** : `tests/Feature/Fichiers/ControleDesFichiersTest` · `test_une_simple_destination_un_lien_et_une_facturx_sont_admis` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Fichiers/ControleDesFichiersTest` · `test_une_simple_destination_un_lien_et_une_facturx_sont_admis`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -198,8 +196,7 @@
 - **Ligne** : 238
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Feature/Fichiers/FichiersRecusTest` · `test_pdf_actif_refuse_avec_un_message`
-- **Entrée à créer** : `tests/Feature/Fichiers/ControleDesFichiersTest` · `test_une_facturx_dont_le_xml_a_un_doctype_ou_une_entite_est_refusee` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Fichiers/ControleDesFichiersTest` · `test_une_facturx_dont_le_xml_a_un_doctype_ou_une_entite_est_refusee`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -286,8 +283,7 @@
 - **Ligne** : 312
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Feature/Fichiers/FichiersRecusTest` · `test_type_lu_dans_le_contenu_et_nom_reecrit`
-- **Entrée à créer** : `tests/Feature/Fichiers/ControleDesFichiersTest` · `test_une_vraie_mise_a_jour_incrementale_reste_admise` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Fichiers/ControleDesFichiersTest` · `test_une_vraie_mise_a_jour_incrementale_reste_admise`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -352,8 +348,7 @@
 - **Ligne** : 393
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Feature/Fichiers/FichiersRecusTest` · `test_photo_nettoyee_de_ses_metadonnees`
-- **Entrée à créer** : `tests/Feature/Fichiers/ControleDesFichiersTest` · `test_l_orientation_de_l_appareil_est_appliquee` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Fichiers/ControleDesFichiersTest` · `test_l_orientation_de_l_appareil_est_appliquee`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -371,8 +366,7 @@
 - **Ligne** : 419
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Feature/Fichiers/FichiersRecusTest` · `test_type_lu_dans_le_contenu_et_nom_reecrit`
-- **Entrée à créer** : `tests/Feature/Fichiers/ControleDesFichiersTest` · `test_une_image_demesuree_ou_illisible_est_refusee` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Fichiers/ControleDesFichiersTest` · `test_une_image_demesuree_ou_illisible_est_refusee`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.

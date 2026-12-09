@@ -184,6 +184,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** : Les cas du fournisseur de données qui mettent en jeu une autre société, un autre
   établissement ou un compte d'ailleurs sont ses variantes : le SIREN d'un cabinet actif. Aucun refus ne nomme la
   ligne de l'autre société.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/InscriptionSocieteTest.php` · `test_la_base_refuse_une_seconde_societe_du_meme_siren_tant_que_la_premiere_le_garde`
 
 ### `tests/Feature/Tenancy/ReglesDeLaBase/SocieteTest` · `test_societes_types_de_charge_habituels_liste`
 
@@ -530,6 +532,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     Cette opération n’a pas pu être enregistrée. Rien n’a été modifié. ») ; base inchangée.
   - La ligne de sa propre société : écrite.
 - **Variantes d'isolation** : Ce test est lui-même la variante d'isolation de la clé : société B contre société A.
+- **Tests existants repris** :
+  - `tests/Feature/Tenancy/IsolationDesSocietesTest.php` · `test_la_garde_du_siren_ne_lit_d_une_autre_societe_qu_un_booleen`
 
 ## Règles de la base
 
@@ -780,6 +784,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   établissement ou un compte d'ailleurs sont ses variantes : le code d'un autre établissement de la société ; le code
   qu'un autre établissement de la société vient de quitter ; le même code dans une autre société. Aucun refus ne nomme
   la ligne de l'autre société.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_le_code_propose_est_unique_dans_la_societe_et_ignore_les_autres_societes`
 
 ### `tests/Feature/Tenancy/ReglesDeLaBase/EtablissementTest` · `test_etablissements_societe_id_id_unique`
 
@@ -828,6 +834,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     `test_deux_premiers_etablissements_en_meme_temps` ; `tests/Feature/Tenancy/CreerUnEtablissementConcurrenceTest` ·
     `test_deux_premiers_etablissements_en_meme_temps`.
 - **Variantes d'isolation** : sans objet : la règle ne lit que la ligne écrite et sa propre société.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_l_etablissement_principal_n_a_aucun_effet_sur_les_reglages`
 
 ### `tests/Feature/Tenancy/ReglesDeLaBase/EtablissementTest` · `test_etablissements_siret_par_societe`
 
@@ -986,6 +994,10 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     `test_code_de_2_a_10_lettres_ou_chiffres`.
 - **Variantes d'isolation** : sans objet : la contrainte ne lit que la ligne écrite ; elle vaut de même dans A et dans
   B.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_le_nom_et_le_code_proposes_suivent_l_etablissement_sans_ecraser_une_saisie`
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_un_code_mal_forme_est_refuse_sans_rien_creer`
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_le_code_saisi_en_minuscules_s_enregistre_en_majuscules`
 
 ### `tests/Feature/Tenancy/ReglesDeLaBase/EtablissementTest` · `test_etablissements_siret_forme`
 
@@ -1169,6 +1181,10 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Chaque cas permis : la ligne est écrite et se relit telle quelle ; rien d'autre ne change.
 - **Variantes d'isolation** : sans objet : la contrainte ne lit que la ligne écrite ; elle vaut de même dans A et dans
   B.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/GardesDesTypesDActiviteTest.php` · `test_la_base_refuse_un_type_inconnu_et_toute_modification_du_type`
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_un_code_refuse_n_est_pas_enregistre`
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_un_magasin_sans_vente_garde_son_code_modifiable_apres_les_commandes_de_la_nuit`
 
 ### `tests/Feature/Tenancy/ReglesDeLaBase/EtablissementTest` · `test_etablissements_occasion_avec_articles`
 
@@ -1414,6 +1430,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Établissement sans document : la case se décoche.
 - **Variantes d'isolation** : Un document d'un autre établissement de A ou de B ne garde pas la case de A1 : la case
   de A1 se décoche quand seul A2 ou B1 a un document de cette activité.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_seul_qui_gere_les_magasins_ouvre_la_fiche_d_un_magasin`
 
 ### `tests/Feature/Tenancy/ReglesDeLaBase/EtablissementTest` · `test_etablissements_activites_gardees_par_les_autorisations`
 
@@ -1476,6 +1494,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     établissement de votre société : il ne commence pas par son SIREN. ») :
     `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_siret_hors_du_siren`.
 - **Variantes d'isolation** : sans objet : la règle ne lit que la ligne écrite et sa propre société.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_le_magasin_reenregistre_son_propre_siret`
 
 ### `tests/Feature/Tenancy/ReglesDeLaBase/EtablissementTest` · `test_etablissements_delais_relance_forme`
 
@@ -1538,6 +1558,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     `tests/Feature/Tenancy/ModifierUnEtablissementTest` · `test_etablissement_ferme_en_lecture_seule` ;
     `tests/Feature/Tenancy/CocherLesActivitesTest` · `test_etablissement_ferme`.
 - **Variantes d'isolation** : sans objet : la règle ne lit que la ligne écrite et sa propre société.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_la_saisie_du_nic_suit_les_memes_controles_et_refuse_un_etablissement_ferme_ou_d_une_autre_entreprise`
 
 ### `tests/Feature/Tenancy/ReglesDeLaBase/EtablissementTest` · `test_etablissements_cede_ne_se_rouvre_pas`
 
@@ -1566,6 +1588,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Le geste refuse avant la base avec `refus.etablissements.ne_se_rouvre_pas` (« Cet établissement ne se rouvre pas.
     ») : `tests/Feature/Tenancy/RouvrirUnEtablissementTest` · `test_etablissement_cede_ne_se_rouvre_pas`.
 - **Variantes d'isolation** : sans objet : la règle ne lit que la ligne écrite et sa propre société.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_un_magasin_ferme_se_cede_depuis_sa_fiche`
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_avant_la_validation_la_fiche_rouvre_un_magasin_ferme_sans_jamais_proposer_de_le_ceder`
 
 ### `tests/Feature/Tenancy/ReglesDeLaBase/EtablissementTest` · `test_etablissements_adresse_du_repertoire`
 
@@ -1613,6 +1638,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     `test_champs_du_repertoire_refuses_de_l_ecran` ; `tests/Feature/Tenancy/ModifierUnEtablissementTest` ·
     `test_diffusion_partielle_voie_complement_et_code_postal`.
 - **Variantes d'isolation** : sans objet : la règle ne lit que la ligne écrite et sa propre société.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_choisir_un_etablissement_preremplit_le_nic_le_nom_l_adresse_et_le_code`
 
 ### `tests/Feature/Authorization/ReglesDeLaBase/UserTest` · `test_users_pkey`
 
@@ -1941,6 +1968,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     opération n’a pas pu être enregistrée. Rien n’a été modifié. ») ; base inchangée.
   - La ligne de sa propre société : écrite.
 - **Variantes d'isolation** : Ce test est lui-même la variante d'isolation de la clé : société B contre société A.
+- **Tests existants repris** :
+  - `tests/Feature/Tenancy/IsolationDesSocietesTest.php` · `test_le_type_d_une_societe_ne_change_rien_dans_une_autre`
 
 ## Règles de la base
 
@@ -2067,6 +2096,11 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   cabinet qui a une autorisation de société ; un membre du cabinet affecté à tous les établissements ; un membre du
   cabinet dont le mot de passe est l'identifiant ; un membre du cabinet dans le cabinet. Aucun refus ne nomme la ligne
   de l'autre société.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/GardesDesDroitsEnBaseTest.php` · `test_la_base_refuse_un_role_de_magasin_inconnu`
+  - `tests/Feature/Authorization/GardesDesDroitsEnBaseTest.php` · `test_la_base_refuse_de_rendre_proprietaire_ou_collaborateur_hors_d_un_cabinet_un_compte_qui_garde_des_droits`
+  - `tests/Feature/Authorization/GardesDesDroitsEnBaseTest.php` · `test_la_base_refuse_un_role_de_societe_que_la_societe_ou_le_compte_contredit`
+  - `tests/Feature/Authorization/GardesDesDroitsEnBaseTest.php` · `test_les_transitions_permises_passent`
 
 ### `tests/Feature/Authorization/ReglesDeLaBase/UserTest` · `test_users_sessions_fermees_sans_retour`
 
@@ -2138,6 +2172,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Le geste refuse avant la base avec `refus.administrateurs.portee_vide` (« Choisissez au moins un établissement. »)
     : `tests/Feature/Authorization/CreerUnAdministrateurTest` · `test_portee_sans_etablissement`.
 - **Variantes d'isolation** : sans objet : la règle ne lit que la ligne écrite et sa propre société.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/GardesDesDroitsEnBaseTest.php` · `test_la_base_refuse_qu_un_administrateur_ait_a_la_fois_tous_les_magasins_et_une_selection`
 
 ### `tests/Feature/Authorization/ReglesDeLaBase/IdentifiantTest` · `test_identifiants_pkey`
 
@@ -2192,6 +2228,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** : Les cas du fournisseur de données qui mettent en jeu une autre société, un autre
   établissement ou un compte d'ailleurs sont ses variantes : le numéro d'un compte d'une autre société (unique dans
   tout le logiciel). Aucun refus ne nomme la ligne de l'autre société.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/IdentifiantsTest.php` · `test_un_identifiant_ne_se_modifie_ni_ne_s_efface_en_base`
+  - `tests/Feature/Societe/IdentifiantsTest.php` · `test_la_base_refuse_un_proprietaire_a_l_adresse_non_confirmee_et_deux_proprietaires_de_la_meme_adresse`
 
 ### `tests/Feature/Authorization/ReglesDeLaBase/IdentifiantTest` · `test_identifiants_user_id_unique`
 
@@ -2246,6 +2285,15 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** : Les cas du fournisseur de données qui mettent en jeu une autre société, un autre
   établissement ou un compte d'ailleurs sont ses variantes : le même jeton dans une autre société. Aucun refus ne
   nomme la ligne de l'autre société.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/IdentifiantsTest.php` · `test_deux_comptes_n_ont_jamais_le_meme_identifiant_meme_dans_deux_societes`
+  - `tests/Feature/Societe/IdentifiantsTest.php` · `test_un_doublon_d_identifiant_est_retire_sans_interrompre_la_creation`
+  - `tests/Feature/Societe/IdentifiantsTest.php` · `test_aucun_compte_cree_par_la_societe_ne_recoit_d_adresse_de_son_createur`
+  - `tests/Feature/Societe/IdentifiantsTest.php` · `test_une_creation_de_compte_repetee_ne_cree_qu_un_compte`
+  - `tests/Feature/Societe/IdentifiantsTest.php` · `test_le_meme_jeton_de_creation_avec_une_autre_demande_est_refuse`
+  - `tests/Feature/Societe/IdentifiantsTest.php` · `test_un_jeton_de_creation_rejoue_par_un_autre_auteur_ne_revele_rien`
+  - `tests/Feature/Societe/IdentifiantsTest.php` · `test_un_compte_retire_du_meme_nom_dans_le_meme_magasin_est_propose_avant_la_creation`
+  - `tests/Feature/Societe/IdentifiantsTest.php` · `test_le_modele_identifiant_reste_dans_sa_societe`
 
 ### `tests/Feature/Authorization/ReglesDeLaBase/IdentifiantTest` · `test_identifiants_societe_id_foreign`
 
@@ -2322,6 +2370,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     opération n’a pas pu être enregistrée. Rien n’a été modifié. ») ; base inchangée.
   - La ligne de sa propre société : écrite.
 - **Variantes d'isolation** : Ce test est lui-même la variante d'isolation de la clé : société B contre société A.
+- **Tests existants repris** :
+  - `tests/Feature/Tenancy/IsolationDesSocietesTest.php` · `test_la_connexion_ne_lit_d_un_identifiant_que_le_compte_qu_il_designe`
 
 ## Règles de la base
 
@@ -2350,6 +2400,10 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** : Les cas du fournisseur de données qui mettent en jeu une autre société, un autre
   établissement ou un compte d'ailleurs sont ses variantes : l'établissement d'une autre société, à la création ;
   l'établissement d'une autre société, posé ensuite. Aucun refus ne nomme la ligne de l'autre société.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/IdentifiantsTest.php` · `test_le_magasin_d_un_identifiant_s_ecrit_une_seule_fois`
+  - `tests/Feature/Societe/IdentifiantsTest.php` · `test_la_base_refuse_un_membre_affecte_a_deux_magasins_ou_hors_du_magasin_de_son_identifiant`
+  - `tests/Feature/Societe/IdentifiantsTest.php` · `test_la_limite_du_jour_compte_par_auteur_et_suit_le_nombre_de_magasins`
 
 ## Clés vers une table de la société
 
@@ -2378,6 +2432,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - La ligne de sa propre société : écrite.
 - **Variantes d'isolation** : Ce test est lui-même la variante d'isolation de la clé : société B contre société A, A2
   contre A1.
+- **Tests existants repris** :
+  - `tests/Feature/Tenancy/IsolationDesSocietesTest.php` · `test_un_identifiant_de_magasin_d_une_autre_societe_force_dans_un_formulaire_est_refuse`
 
 ## Règles de la base
 
@@ -2434,6 +2490,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Chaque cas permis : la ligne est écrite et se relit telle quelle ; rien d'autre ne change.
 - **Variantes d'isolation** : le même essai sur une ligne de B est refusé de même ; le refus ne dit rien de la ligne
   visée.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/GardesDesDroitsEnBaseTest.php` · `test_la_migration_pose_chaque_garde_telle_que_poser_l_ecrit`
+  - `tests/Feature/Authorization/GardesDesTypesDActiviteTest.php` · `test_les_migrations_posent_chaque_garde_telle_que_poser_l_ecrit`
 
 ### `tests/Feature/Authorization/ReglesDeLaBase/IdentifiantTest` · `test_garde_identifiants_vidage`
 
@@ -2791,6 +2850,15 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - La ligne de sa propre société : écrite.
 - **Variantes d'isolation** : Ce test est lui-même la variante d'isolation de la clé : société B contre société A, A2
   contre A1.
+- **Tests existants repris** :
+  - `tests/Feature/Tenancy/IsolationDesSocietesTest.php` · `test_le_proprietaire_d_une_societe_n_ouvre_aucun_magasin_d_une_autre`
+  - `tests/Feature/Tenancy/IsolationDesSocietesTest.php` · `test_la_base_refuse_d_affecter_un_compte_au_magasin_d_une_autre_societe`
+  - `tests/Feature/Tenancy/IsolationDesSocietesTest.php` · `test_run_as_restaure_le_magasin_et_la_societe_poses_avant`
+  - `tests/Feature/Tenancy/IsolationDesSocietesTest.php` · `test_la_lecture_de_la_premiere_vente_ne_compte_que_les_magasins_de_la_societe`
+  - `tests/Feature/Tenancy/IsolationDesSocietesTest.php` · `test_le_tableau_de_bord_de_la_societe_ne_rend_l_adresse_d_aucun_magasin_designe_par_le_navigateur`
+  - `tests/Feature/Tenancy/IsolationDesSocietesTest.php` · `test_les_clients_produits_documents_et_stock_d_un_magasin_restent_invisibles_dans_l_autre`
+  - `tests/Feature/Tenancy/IsolationDesSocietesTest.php` · `test_l_url_d_un_enregistrement_d_un_autre_magasin_de_la_societe_repond_404_meme_pour_un_compte_autorise_dans_les_deux`
+  - `tests/Feature/Tenancy/IsolationDesSocietesTest.php` · `test_une_personne_de_deux_magasins_a_deux_comptes_et_ne_voit_dans_chacun_que_ce_qu_il_y_a_fait`
 
 ## Règles de la base
 
@@ -2846,6 +2914,10 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     Cette opération n’a pas pu être enregistrée. Rien n’a été modifié. ») ; base inchangée.
   - La ligne de sa propre société : écrite.
 - **Variantes d'isolation** : Ce test est lui-même la variante d'isolation de la clé : société B contre société A.
+- **Tests existants repris** :
+  - `tests/Feature/Tenancy/IsolationDesSocietesTest.php` · `test_l_espace_d_une_autre_societe_repond_404`
+  - `tests/Feature/Tenancy/IsolationDesSocietesTest.php` · `test_aucune_somme_d_une_autre_societe_n_entre_dans_les_factures_a_encaisser`
+  - `tests/Feature/Tenancy/IsolationDesSocietesTest.php` · `test_aucune_caisse_d_une_autre_societe_n_entre_dans_les_caisses_de_la_societe`
 
 ## Règles de la base
 
@@ -3090,6 +3162,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Les tests du geste qui la touchent : `tests/Feature/Authorization/ModifierUnCompteTest` ·
     `test_membre_reste_dans_l_etablissement_de_son_identifiant`.
 - **Variantes d'isolation** : sans objet : la règle ne lit que la ligne écrite et sa propre société.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/GardesDesDroitsEnBaseTest.php` · `test_la_base_refuse_une_affectation_globale_ou_sans_role_a_un_membre`
+  - `tests/Feature/Authorization/GardesDesDroitsEnBaseTest.php` · `test_la_base_refuse_une_affectation_de_membre_hors_du_magasin_de_son_identifiant`
 
 ### `tests/Feature/Authorization/ReglesDeLaBase/AffectationTest` · `test_affectations_societe_id_foreign`
 
@@ -3253,6 +3328,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   établissement ou un compte d'ailleurs sont ses variantes : l'établissement d'une autre société ; une affectation
   chargée sans déclencheurs vers l'établissement d'une autre société (déplacer une affectation est refusé avant, par
   affectations_etablissement_jamais_change). Aucun refus ne nomme la ligne de l'autre société.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/GardesDesDroitsEnBaseTest.php` · `test_la_base_refuse_une_affectation_au_proprietaire`
 
 ## Clés vers une table de la société
 
@@ -3282,6 +3359,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - La ligne de sa propre société : écrite.
 - **Variantes d'isolation** : Ce test est lui-même la variante d'isolation de la clé : société B contre société A, A2
   contre A1.
+- **Tests existants repris** :
+  - `tests/Feature/Tenancy/IsolationDesSocietesTest.php` · `test_la_base_refuse_de_rattacher_une_ligne_de_societe_au_magasin_d_une_autre_societe`
+  - `tests/Feature/Tenancy/IsolationDesSocietesTest.php` · `test_run_as_d_un_magasin_d_une_autre_societe_est_refuse_dans_un_contexte_de_societe`
 
 ## Règles de la base
 
@@ -3329,6 +3409,10 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   établissement ou un compte d'ailleurs sont ses variantes : un rôle pour un membre du cabinet ; un membre du cabinet
   affecté à tous les établissements ; un membre du cabinet affecté sans rôle à un établissement du cabinet. Aucun
   refus ne nomme la ligne de l'autre société.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/GardesDesDroitsEnBaseTest.php` · `test_la_base_refuse_une_affectation_avec_role_a_un_administrateur`
+  - `tests/Feature/Authorization/GardesDesDroitsEnBaseTest.php` · `test_la_base_refuse_les_cases_des_charges_hors_des_comptes_permis`
+  - `tests/Feature/Authorization/GardesDesDroitsEnBaseTest.php` · `test_le_modele_refuse_une_affectation_incoherente_avant_la_base`
 
 ### `tests/Feature/Authorization/ReglesDeLaBase/AffectationTest` · `test_affectations_etablissement_jamais_change`
 
@@ -3430,6 +3514,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     `tests/Feature/Authorization/PorteeDUnAdministrateurTest` ·
     `test_sans_l_acces_a_tous_les_parametres_de_la_societe_partent`.
 - **Variantes d'isolation** : sans objet : la règle ne lit que la ligne écrite et sa propre société.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/GardesDesDroitsEnBaseTest.php` · `test_la_garde_compare_une_affectation_d_administrateur_a_ses_autres_affectations_jamais_a_elle_meme`
 
 ### `tests/Feature/Authorization/ReglesDeLaBase/AutorisationAffectationTest` · `test_autorisations_affectations_pkey`
 
@@ -3542,6 +3628,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** : Les cas du fournisseur de données qui mettent en jeu une autre société, un autre
   établissement ou un compte d'ailleurs sont ses variantes : une case pour un membre du cabinet. Aucun refus ne nomme
   la ligne de l'autre société.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/GardesDesDroitsEnBaseTest.php` · `test_la_base_refuse_une_case_sur_une_affectation_de_responsable`
 
 ### `tests/Feature/Authorization/ReglesDeLaBase/AutorisationAffectationTest` · `test_autorisations_d_articles_seulement_avec_des_articles`
 
@@ -3575,6 +3663,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     cet établissement, qui n’a pas coché l’activité qu’elle suppose. ») :
     `tests/Feature/Authorization/CocherLesAutorisationsTest` · `test_case_d_articles_sans_revente_d_articles`.
 - **Variantes d'isolation** : sans objet : la règle ne lit que la ligne écrite et sa propre société.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/GardesDesTypesDActiviteTest.php` · `test_la_base_refuse_une_case_d_articles_dans_une_societe_sans_articles`
+  - `tests/Feature/Authorization/GardesDesTypesDActiviteTest.php` · `test_la_base_refuse_produit_facture_d_achat_avoir_fournisseur_et_inventaire_sans_articles`
 
 ### `tests/Feature/Authorization/ReglesDeLaBase/AutorisationSocieteTest` · `test_autorisations_societe_pkey`
 
@@ -3678,6 +3769,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     Cette opération n’a pas pu être enregistrée. Rien n’a été modifié. ») ; base inchangée.
   - La ligne de sa propre société : écrite.
 - **Variantes d'isolation** : Ce test est lui-même la variante d'isolation de la clé : société B contre société A.
+- **Tests existants repris** :
+  - `tests/Feature/Tenancy/IsolationDesSocietesTest.php` · `test_les_autorisations_de_societe_ne_valent_jamais_hors_de_sa_societe`
 
 ## Règles de la base
 
@@ -3736,6 +3829,10 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** : Les cas du fournisseur de données qui mettent en jeu une autre société, un autre
   établissement ou un compte d'ailleurs sont ses variantes : pour un membre du cabinet. Aucun refus ne nomme la ligne
   de l'autre société.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/GardesDesDroitsEnBaseTest.php` · `test_la_base_refuse_une_autorisation_de_societe_a_qui_n_est_pas_administrateur`
+  - `tests/Feature/Authorization/GardesDesDroitsEnBaseTest.php` · `test_la_base_refuse_de_retrograder_un_administrateur_qui_garde_une_affectation_globale_ou_une_autorisation_de_societe`
+  - `tests/Feature/Authorization/GardesDesDroitsEnBaseTest.php` · `test_la_base_refuse_un_expert_comptable_dans_un_cabinet_avec_une_affectation_une_autorisation_de_societe_ou_son_identifiant_pour_mot_de_passe`
 
 ### `tests/Feature/Authorization/ReglesDeLaBase/AutorisationSocieteTest` · `test_autorisations_societe_parametres_avec_tous`
 
@@ -4180,6 +4277,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** : Les cas du fournisseur de données qui mettent en jeu une autre société, un autre
   établissement ou un compte d'ailleurs sont ses variantes : l'établissement d'une autre société. Aucun refus ne nomme
   la ligne de l'autre société.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/JournalAuditTest.php` · `test_les_entrees_sont_chainees_par_magasin_par_societe_et_par_categorie`
 
 ## Clés vers une table de la société
 
@@ -4208,6 +4307,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - La ligne de sa propre société : écrite.
 - **Variantes d'isolation** : Ce test est lui-même la variante d'isolation de la clé : société B contre société A, A2
   contre A1.
+- **Tests existants repris** :
+  - `tests/Feature/Tenancy/IsolationDesSocietesTest.php` · `test_une_societe_ne_lit_ni_le_journal_d_audit_ni_les_verifications_ni_les_demandes_d_une_autre`
 
 ## Règles de la base
 
@@ -4244,6 +4345,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** : Les cas du fournisseur de données qui mettent en jeu une autre société, un autre
   établissement ou un compte d'ailleurs sont ses variantes : une entrée d'une autre catégorie d'une société résiliée
   dont la vérification n'est plus gardée. Aucun refus ne nomme la ligne de l'autre société.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/JournalAuditTest.php` · `test_l_effacement_des_entrees_expirees_garde_la_chaine_verifiable`
 
 ### `tests/Feature/Audit/ReglesDeLaBase/EntreeAuditTest` · `test_journal_audit_effacement_apres_expiration_truncate`
 
@@ -4506,6 +4609,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Chaque cas permis : la ligne est écrite et se relit telle quelle ; rien d'autre ne change.
 - **Variantes d'isolation** : le même essai sur une ligne de B est refusé de même ; le refus ne dit rien de la ligne
   visée.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/JournalAuditTest.php` · `test_la_suppression_des_dernieres_entrees_est_detectee`
 
 ### `tests/Feature/Audit/ReglesDeLaBase/TeteJournalAuditTest` · `test_tetes_journal_audit_sans_suppression_truncate`
 
@@ -4604,6 +4709,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** : Les cas du fournisseur de données qui mettent en jeu une autre société, un autre
   établissement ou un compte d'ailleurs sont ses variantes : l'entrée d'une autre société. Aucun refus ne nomme la
   ligne de l'autre société.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/JournalAuditTest.php` · `test_la_base_refuse_de_modifier_ou_d_effacer_une_entree_non_expiree`
 
 ## Clés vers une table de la société
 
@@ -4662,6 +4769,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     `test_trace_effacee_au_bout_d_un_an_jour_pour_jour`.
 - **Variantes d'isolation** : le même essai sur une ligne de B est refusé de même ; le refus ne dit rien de la ligne
   visée.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/JournalAuditTest.php` · `test_les_traces_de_plus_d_un_an_sont_effacees_sans_toucher_aux_entrees`
 
 ### `tests/Feature/Audit/ReglesDeLaBase/TraceAuditTest` · `test_traces_audit_effacement_apres_expiration_truncate`
 
@@ -5105,6 +5214,13 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Expert-comptable déclaré (L50 ajoute la variante) : EC de B tente la création dans l'espace de la société de B :
     une ligne hors de sa portée rend `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid
     qui n'existe pas ; dans sa portée, le refus d'autorisation du geste ; rien de B n'est écrit.
+- **Tests existants repris** :
+  - `tests/Feature/Filament/EquipeDuMagasinTest.php` · `test_un_administrateur_ne_cree_jamais_un_vendeur_ou_un_observateur`
+  - `tests/Feature/Societe/MembresTest.php` · `test_le_proprietaire_cree_un_vendeur_pour_un_magasin_avec_son_identifiant_pour_premier_mot_de_passe`
+  - `tests/Feature/Societe/MembresTest.php` · `test_le_premier_mot_de_passe_n_est_jamais_journalise_ni_envoye_par_e_mail`
+  - `tests/Feature/Societe/MembresTest.php` · `test_aucune_creation_ni_modification_ne_donne_la_propriete`
+  - `tests/Feature/Societe/MembresTest.php` · `test_un_compte_tout_juste_cree_repond_sans_erreur_et_comme_relu`
+  - `tests/Feature/Societe/MembresTest.php` · `test_le_membre_cree_par_l_aide_de_test_agit_et_n_a_pas_d_adresse_confirmee`
 
 ### `tests/Feature/Authorization/CreerUnCompteTest` · `test_responsable_cree_un_vendeur_de_son_etablissement`
 
@@ -5135,6 +5251,16 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Compte d'un cabinet (L46 ajoute la variante) : CP et CS du cabinet C, lié à A, tentent la création sur une ligne
     de A depuis l'espace du cabinet : `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid
     qui n'existe pas ; aucun compte d'un cabinet n'ouvre l'espace de la société ni un établissement de A.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/AffectationPolicyTest.php` · `test_seuls_le_proprietaire_et_un_responsable_du_magasin_actif_gerent_ses_affectations`
+  - `tests/Feature/Authorization/AffectationPolicyTest.php` · `test_un_vendeur_ou_un_administrateur_ne_voit_aucune_affectation_du_magasin`
+  - `tests/Feature/Filament/EquipeDuMagasinTest.php` · `test_un_responsable_cree_un_vendeur_et_un_observateur_de_son_magasin_avec_leurs_autorisations`
+  - `tests/Feature/Filament/EquipeDuMagasinTest.php` · `test_l_equipe_du_magasin_ne_montre_ni_ne_touche_jamais_les_comptes_du_cabinet_lie`
+  - `tests/Feature/Filament/EquipeDuMagasinTest.php` · `test_un_responsable_du_magasin_a_ne_gere_rien_dans_le_magasin_b`
+  - `tests/Feature/Filament/EquipeDuMagasinTest.php` · `test_deux_responsables_du_meme_magasin_ne_se_touchent_pas`
+  - `tests/Feature/Filament/EquipeDuMagasinTest.php` · `test_un_vendeur_qui_a_toutes_les_cases_ne_gere_aucun_compte`
+  - `tests/Feature/Societe/MembresTest.php` · `test_la_creation_inscrit_les_droits_dans_son_magasin_en_un_evenement`
+  - `tests/Feature/Societe/MembresTest.php` · `test_creer_un_compte_du_nom_d_un_compte_suspendu_ou_retire_du_magasin_propose_de_le_reactiver_ou_de_le_reintegrer`
 
 ### `tests/Feature/Authorization/CreerUnCompteTest` · `test_qui_cree_quel_role`
 
@@ -5187,6 +5313,10 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Expert-comptable déclaré (L50 ajoute la variante) : EC de B tente la création dans l'espace de la société de B :
     une ligne hors de sa portée rend `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid
     qui n'existe pas ; dans sa portée, le refus d'autorisation du geste ; rien de B n'est écrit.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/MembresTest.php` · `test_modifier_son_role_s_ouvre_sur_la_fiche_d_un_membre_et_jamais_sur_celle_d_un_administrateur`
+  - `tests/Feature/Societe/MembresTest.php` · `test_le_proprietaire_change_le_role_d_un_membre_et_le_reintegre_depuis_sa_fiche`
+  - `tests/Feature/Societe/MembresTest.php` · `test_la_fiche_d_un_expert_comptable_redonne_l_acces_en_sa_presence_ou_par_un_lien_seulement`
 
 ### `tests/Feature/Authorization/CreerUnCompteTest` · `test_responsable_cree_par_un_administrateur_previent_le_proprietaire`
 
@@ -5211,6 +5341,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Compte d'un cabinet (L46 ajoute la variante) : CP et CS du cabinet C, lié à A, tentent la création sur une ligne
     de A depuis l'espace du cabinet : `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid
     qui n'existe pas ; aucun compte d'un cabinet n'ouvre l'espace de la société ni un établissement de A.
+- **Tests existants repris** :
+  - `tests/Feature/Filament/EquipeDuMagasinTest.php` · `test_un_responsable_ne_cree_ni_ne_touche_un_autre_responsable_ni_un_administrateur_ni_le_proprietaire`
 
 ### `tests/Feature/Authorization/CreerUnCompteTest` · `test_cases_saisies_controlees_pour_le_role_et_l_etablissement`
 
@@ -5269,6 +5401,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** :
   - Autre établissement : AS, sur l'établissement de A2 : `page.introuvable` (« Page introuvable. »), HTTP 404, la
     même réponse qu'un uuid qui n'existe pas, avant tout contrôle d'autorisation ; rien ne dit que la ligne existe.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/MembrePolicyTest.php` · `test_le_proprietaire_voit_et_gere_tous_les_comptes_sauf_le_sien`
 
 ### `tests/Feature/Authorization/CreerUnCompteTest` · `test_responsable_ne_donne_que_ses_propres_cases`
 
@@ -5329,6 +5463,12 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     son historique ; rien ne relie les deux comptes ; aucun écran de B ne montre V.
 - **Variantes d'isolation** :
   - Ce test est lui-même la variante : rien de A ne se lit ni ne change depuis B.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/MembrePolicyTest.php` · `test_le_proprietaire_ne_voit_ni_ne_gere_un_compte_d_une_autre_societe`
+  - `tests/Feature/Societe/MembresTest.php` · `test_un_magasin_d_une_autre_societe_ne_s_affecte_jamais`
+  - `tests/Feature/Societe/MembresTest.php` · `test_l_ecran_de_creation_montre_le_refus_du_compte_de_trop_du_jour`
+  - `tests/Feature/Societe/MembresTest.php` · `test_le_compte_de_trop_du_jour_est_refuse_a_son_auteur`
+  - `tests/Feature/Societe/MembresTest.php` · `test_un_compte_cree_par_la_societe_n_a_pas_d_adresse_confirmee`
 
 ### `tests/Feature/Authorization/CreerUnCompteTest` · `test_nom_obligatoire_de_255_caracteres_au_plus`
 
@@ -5449,6 +5589,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     technique ni un second compte.
 - **Variantes d'isolation** :
   - La même course dans A et dans B au même jeton : deux comptes, un par société.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/DroitsConcurrenceTest.php` · `test_deux_creations_simultanees_du_meme_jeton_pour_deux_demandes_n_en_retiennent_qu_une`
+  - `tests/Feature/Societe/DroitsConcurrenceTest.php` · `test_deux_ventes_sans_stock_dans_deux_magasins_ne_se_bloquent_pas_sur_la_societe`
 
 ### `tests/Feature/Authorization/CreerUnAdministrateurTest` · `test_proprietaire_cree_un_administrateur_de_tous_les_etablissements`
 
@@ -5480,6 +5623,23 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Expert-comptable déclaré (L50 ajoute la variante) : EC de B tente la création d'un administrateur dans l'espace de
     la société de B : une ligne hors de sa portée rend `page.introuvable` (« Page introuvable. »), HTTP 404, la même
     réponse qu'un uuid qui n'existe pas ; dans sa portée, le refus d'autorisation du geste ; rien de B n'est écrit.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/AdministrateursTest.php` · `test_le_proprietaire_cree_un_administrateur_avec_sa_portee_et_ses_autorisations_en_une_fois`
+  - `tests/Feature/Societe/AdministrateursTest.php` · `test_la_fenetre_du_compte_cree_propose_a_un_administrateur_de_choisir_son_mot_de_passe_tout_de_suite`
+  - `tests/Feature/Societe/AdministrateursTest.php` · `test_le_modele_d_un_nouvel_administrateur_precoche_gerer_les_magasins_et_pas_nommer_les_responsables`
+  - `tests/Feature/Societe/AdministrateursTest.php` · `test_un_administrateur_de_tous_les_magasins_a_ses_autorisations_dans_un_magasin_cree_apres_lui`
+  - `tests/Feature/Societe/AdministrateursTest.php` · `test_un_administrateur_d_une_selection_n_obtient_rien_dans_un_magasin_cree_apres_lui`
+  - `tests/Feature/Societe/AdministrateursTest.php` · `test_un_administrateur_d_une_selection_ne_cree_pas_de_magasin_et_ne_coche_pas_les_autorisations_de_toute_la_societe`
+  - `tests/Feature/Societe/AdministrateursTest.php` · `test_nommer_administrateur_supprime_l_affectation_de_membre_avec_un_jet_130_par_magasin_et_garde_l_identifiant`
+  - `tests/Feature/Societe/AdministrateursTest.php` · `test_le_proprietaire_etend_la_selection_d_un_administrateur_depuis_sa_fiche`
+  - `tests/Feature/Societe/AdministrateursTest.php` · `test_le_proprietaire_reintegre_un_administrateur_retire_depuis_sa_fiche`
+  - `tests/Feature/Societe/AdministrateursTest.php` · `test_modifier_un_administrateur_global_inscrit_le_jet_130_dans_tous_les_magasins`
+  - `tests/Feature/Societe/AdministrateursTest.php` · `test_retrograder_un_administrateur_le_ramene_dans_le_magasin_de_son_identifiant`
+  - `tests/Feature/Societe/AdministrateursTest.php` · `test_un_administrateur_suspendu_n_ouvre_plus_rien`
+  - `tests/Feature/Societe/AdministrateursTest.php` · `test_un_administrateur_ne_nomme_ni_ne_cree_ni_ne_modifie_un_administrateur`
+  - `tests/Feature/Societe/AdministrateursTest.php` · `test_le_proprietaire_n_a_jamais_d_affectation`
+  - `tests/Feature/Societe/AdministrateursTest.php` · `test_seul_un_administrateur_est_affecte_a_tous_les_magasins`
+  - `tests/Feature/Societe/AdministrateursTest.php` · `test_retrograder_un_administrateur_ne_lui_laisse_aucun_droit_dans_un_magasin_cree_ensuite`
 
 ### `tests/Feature/Authorization/CreerUnAdministrateurTest` · `test_administrateur_d_une_selection`
 
@@ -5498,6 +5658,11 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** :
   - Autre société : P de A met l'uuid de B1 dans la sélection : `page.introuvable` (« Page introuvable. »), HTTP 404,
     la même réponse qu'un uuid qui n'existe pas ; rien n'est créé, rien de B n'est lu.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/AdministrateursTest.php` · `test_un_administrateur_d_une_selection_n_a_rien_hors_de_sa_selection`
+  - `tests/Feature/Societe/AdministrateursTest.php` · `test_retirer_un_administrateur_garde_son_role_sans_aucun_droit`
+  - `tests/Feature/Societe/AdministrateursTest.php` · `test_un_administrateur_a_tous_les_magasins_ou_une_selection_jamais_les_deux`
+  - `tests/Feature/Societe/AdministrateursTest.php` · `test_une_ligne_globale_restee_a_un_administrateur_d_une_selection_ne_donne_rien`
 
 ### `tests/Feature/Authorization/CreerUnAdministrateurTest` · `test_seul_le_proprietaire_cree_un_administrateur`
 
@@ -5542,6 +5707,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Défense en base : la même écriture sans le précontrôle est refusée par le déclencheur différé
     `users_administrateur_avec_une_portee` à la validation (voir son test de `ReglesDeLaBase`).
 - **Variantes d'isolation** : sans objet : la saisie ne dit rien d'une autre société.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/AdministrateursTest.php` · `test_aucune_portee_n_est_preselectionnee`
 
 ### `tests/Feature/Authorization/CreerUnAdministrateurTest` · `test_parametres_de_la_societe_seulement_avec_l_acces_a_tous`
 
@@ -5559,6 +5726,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     gérer les paramètres de la société. ») ; rien n'est créé.
   - Tous : créé, avec l'autorisation.
 - **Variantes d'isolation** : sans objet : la saisie ne dit rien d'une autre société.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/AdministrateursTest.php` · `test_l_autorisation_redonner_l_acces_n_est_jamais_precochee_et_reste_permise_en_lecture_seule`
 
 ### `tests/Feature/Authorization/CreerUnAdministrateurTest` · `test_aucun_administrateur_dans_un_cabinet`
 
@@ -5642,6 +5811,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Expert-comptable déclaré (L50 ajoute la variante) : EC de B tente le changement de portée dans l'espace de la
     société de B : une ligne hors de sa portée rend `page.introuvable` (« Page introuvable. »), HTTP 404, la même
     réponse qu'un uuid qui n'existe pas ; dans sa portée, le refus d'autorisation du geste ; rien de B n'est écrit.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/PorteeDesDroitsTest.php` · `test_un_compte_suspendu_par_le_proprietaire_ne_se_retire_pas_par_un_autre`
+  - `tests/Feature/Authorization/PorteeDesDroitsTest.php` · `test_les_decisions_du_proprietaire_tiennent_apres_la_transmission_de_la_propriete`
 
 ### `tests/Feature/Authorization/PorteeDUnAdministrateurTest` · `test_compte_qui_n_est_pas_administrateur`
 
@@ -5658,6 +5830,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** :
   - Autre société : P de B vise le compte de A par son uuid : `page.introuvable` (« Page introuvable. »), HTTP 404, la
     même réponse qu'un uuid qui n'existe pas ; rien de A n'est écrit ni lu.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/PorteeDesDroitsTest.php` · `test_un_auteur_suspendu_pendant_sa_requete_ne_modifie_aucun_compte`
 
 ### `tests/Feature/Authorization/PorteeDUnAdministrateurTest` · `test_portee_sans_etablissement`
 
@@ -5708,6 +5882,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Une seule affectation sans établissement ; la seconde demande ne crée rien de plus (état déjà atteint, sans
     seconde affectation globale).
 - **Variantes d'isolation** : sans objet : la portée ne lit que la société de A.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/AffectationPolicyTest.php` · `test_une_affectation_d_un_autre_magasin_n_est_jamais_accessible`
+  - `tests/Feature/Societe/AdministrateursTest.php` · `test_une_affectation_globale_ou_une_autorisation_de_societe_restee_a_un_membre_ne_donne_rien`
 
 ### `tests/Feature/Authorization/PorteeDUnAdministrateurTest` · `test_sans_l_acces_a_tous_les_parametres_de_la_societe_partent`
 
@@ -5804,6 +5981,14 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Expert-comptable déclaré (L50 ajoute la variante) : EC de B tente le changement de rôle dans l'espace de la
     société de B : une ligne hors de sa portée rend `page.introuvable` (« Page introuvable. »), HTTP 404, la même
     réponse qu'un uuid qui n'existe pas ; dans sa portée, le refus d'autorisation du geste ; rien de B n'est écrit.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/MembrePolicyTest.php` · `test_un_administrateur_autorise_ne_voit_que_les_responsables_de_sa_portee`
+  - `tests/Feature/Authorization/MembrePolicyTest.php` · `test_seul_le_proprietaire_cree_et_gere_les_administrateurs`
+  - `tests/Feature/Authorization/MembrePolicyTest.php` · `test_seul_le_proprietaire_du_cabinet_voit_et_gere_ses_collaborateurs`
+  - `tests/Feature/Societe/ChangementDeRoleTest.php` · `test_seul_le_proprietaire_change_le_role_de_societe_d_un_compte`
+  - `tests/Feature/Societe/ResponsablesTest.php` · `test_la_personne_presente_nommee_responsable_choisit_son_mot_de_passe_dans_la_meme_fenetre`
+  - `tests/Feature/Societe/ResponsablesTest.php` · `test_un_administrateur_ne_suspend_ni_ne_reactive_ni_ne_retrograde_un_responsable`
+  - `tests/Feature/Societe/ResponsablesTest.php` · `test_seul_le_proprietaire_retrograde_un_responsable_en_vendeur`
 
 ### `tests/Feature/Authorization/ModifierUnCompteTest` · `test_changement_de_role_garde_le_compte_et_s_inscrit_au_journal`
 
@@ -5825,6 +6010,11 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** :
   - Autre société : P de B vise le compte V de A par son uuid : `page.introuvable` (« Page introuvable. »), HTTP 404,
     la même réponse qu'un uuid qui n'existe pas ; rien de A n'est écrit ni lu.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/ChangementDeRoleTest.php` · `test_un_changement_de_role_s_inscrit_au_journal_d_audit_avec_l_ancien_et_le_nouveau_role_la_date_et_l_auteur`
+  - `tests/Feature/Societe/ChangementDeRoleTest.php` · `test_les_ventes_passees_restent_au_nom_du_compte_apres_un_changement_de_role`
+  - `tests/Feature/Societe/ChangementDeRoleTest.php` · `test_un_compte_retire_garde_son_role_et_se_reintegre_dans_ce_role`
+  - `tests/Feature/Societe/ResponsablesTest.php` · `test_nommer_un_responsable_s_inscrit_au_jet_130_et_au_journal_d_audit`
 
 ### `tests/Feature/Authorization/ModifierUnCompteTest` · `test_changement_de_role_retire_ce_qui_ne_va_plus`
 
@@ -5869,6 +6059,11 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** :
   - Autre société : P de A passe AS à `vendeur` en visant B1 par son uuid : `page.introuvable` (« Page introuvable.
     »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; rien ne change.
+- **Tests existants repris** :
+  - `tests/Feature/Filament/EquipeDuMagasinTest.php` · `test_l_ecran_de_l_equipe_ne_liste_que_les_affectations_de_membre_du_magasin_actif`
+  - `tests/Feature/Societe/ChangementDeRoleTest.php` · `test_un_administrateur_ne_redevient_membre_que_dans_le_magasin_de_son_identifiant`
+  - `tests/Feature/Societe/ChangementDeRoleTest.php` · `test_un_compte_ne_sans_magasin_recoit_son_magasin_une_seule_fois_a_sa_premiere_retrogradation`
+  - `tests/Feature/Societe/ChangementDeRoleTest.php` · `test_promouvoir_un_compte_dont_le_mot_de_passe_est_l_identifiant_avertit_sans_bloquer`
 
 ### `tests/Feature/Authorization/ModifierUnCompteTest` · `test_meme_role`
 
@@ -5953,6 +6148,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** :
   - Autre société : P de B vise le compte V2 de A par son uuid : `page.introuvable` (« Page introuvable. »), HTTP 404,
     la même réponse qu'un uuid qui n'existe pas ; rien de A n'est écrit ni lu.
+- **Tests existants repris** :
+  - `tests/Feature/Filament/EquipeDuMagasinTest.php` · `test_l_equipe_reste_geree_dans_un_magasin_ferme_ou_une_societe_suspendue_mais_pas_dans_une_societe_revoquee`
 
 ### `tests/Feature/Authorization/ModifierUnCompteTest` · `test_vendeur_ne_devient_pas_administrateur_dans_un_etablissement_ferme`
 
@@ -5971,6 +6168,11 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** :
   - Autre société : P de B vise le compte V2 de A par son uuid : `page.introuvable` (« Page introuvable. »), HTTP 404,
     la même réponse qu'un uuid qui n'existe pas ; rien de A n'est écrit ni lu.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/MembrePolicyTest.php` · `test_un_administrateur_qui_redonne_l_acces_d_un_vendeur_ne_gere_pas_son_compte`
+  - `tests/Feature/Societe/ChangementDeRoleTest.php` · `test_un_vendeur_devient_responsable_de_son_magasin_avec_le_meme_compte_et_le_meme_identifiant`
+  - `tests/Feature/Societe/ChangementDeRoleTest.php` · `test_un_vendeur_devient_administrateur_avec_le_meme_compte_sans_aucune_autorisation_de_vente`
+  - `tests/Feature/Societe/ChangementDeRoleTest.php` · `test_un_administrateur_n_est_jamais_retrograde_dans_un_magasin_ferme_ou_cede`
 
 ### `tests/Feature/Authorization/ChangerLeStatutDUnCompteTest` · `test_suspendre_reactiver_retirer_reintegrer`
 
@@ -6044,6 +6246,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Compte d'un cabinet (L46 ajoute la variante) : CP et CS du cabinet C, lié à A, tentent le changement de statut sur
     une ligne de A depuis l'espace du cabinet : `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse
     qu'un uuid qui n'existe pas ; aucun compte d'un cabinet n'ouvre l'espace de la société ni un établissement de A.
+- **Tests existants repris** :
+  - `tests/Feature/Filament/EquipeDuMagasinTest.php` · `test_un_responsable_ne_modifie_ni_son_affectation_ni_son_statut`
 
 ### `tests/Feature/Authorization/ChangerLeStatutDUnCompteTest` · `test_decision_du_proprietaire_changee_par_lui_seul`
 
@@ -6150,6 +6354,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** :
   - Autre société : P de B vise le compte V de A par son uuid : `page.introuvable` (« Page introuvable. »), HTTP 404,
     la même réponse qu'un uuid qui n'existe pas ; rien de A n'est écrit ni lu.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/LimitesDesDroitsTest.php` · `test_seul_un_compte_retire_se_reintegre`
 
 ### `tests/Feature/Authorization/ChangerLeStatutDUnCompteTest` · `test_reintegrer_suit_les_regles_de_la_creation`
 
@@ -6202,6 +6408,11 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Expert-comptable déclaré (L50 ajoute la variante) : EC de B tente le renouvellement de l'accès dans l'espace de la
     société de B : une ligne hors de sa portée rend `page.introuvable` (« Page introuvable. »), HTTP 404, la même
     réponse qu'un uuid qui n'existe pas ; dans sa portée, le refus d'autorisation du geste ; rien de B n'est écrit.
+- **Tests existants repris** :
+  - `tests/Feature/Filament/EquipeDuMagasinTest.php` · `test_la_liste_de_l_equipe_signale_au_responsable_un_mot_de_passe_encore_egal_a_l_identifiant_et_un_compte_jamais_connecte`
+  - `tests/Feature/Societe/RenouvellementDAccesTest.php` · `test_un_administrateur_ne_voit_l_identifiant_que_par_une_action_tracee_et_le_proprietaire_en_est_prevenu`
+  - `tests/Feature/Societe/RenouvellementDAccesTest.php` · `test_en_absence_le_mot_de_passe_redevient_l_identifiant`
+  - `tests/Feature/Societe/RenouvellementDAccesTest.php` · `test_en_absence_un_mot_de_passe_deja_egal_a_l_identifiant_est_refuse`
 
 ### `tests/Feature/Authorization/RedonnerLAccesTest` · `test_present_choisit_son_mot_de_passe`
 
@@ -6223,6 +6434,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** :
   - Autre société : P de B vise le compte O de A par son uuid : `page.introuvable` (« Page introuvable. »), HTTP 404,
     la même réponse qu'un uuid qui n'existe pas ; rien de A n'est écrit ni lu.
+- **Tests existants repris** :
+  - `tests/Feature/Filament/EquipeDuMagasinTest.php` · `test_le_proprietaire_nomme_responsable_un_vendeur_present_qui_choisit_son_mot_de_passe`
 
 ### `tests/Feature/Authorization/RedonnerLAccesTest` · `test_qui_redonne_l_acces_a_qui`
 
@@ -6267,6 +6480,19 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     l'accès sur une ligne de A depuis l'espace du cabinet : `page.introuvable` (« Page introuvable. »), HTTP 404, la
     même réponse qu'un uuid qui n'existe pas ; aucun compte d'un cabinet n'ouvre l'espace de la société ni un
     établissement de A.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/RenouvellementDAccesTest.php` · `test_le_responsable_redonne_l_acces_d_un_vendeur_de_son_magasin`
+  - `tests/Feature/Societe/RenouvellementDAccesTest.php` · `test_un_responsable_ne_redonne_l_acces_ni_d_un_autre_responsable_ni_d_un_compte_d_un_autre_magasin`
+  - `tests/Feature/Societe/RenouvellementDAccesTest.php` · `test_un_administrateur_autorise_a_nommer_les_responsables_redonne_l_acces_d_un_responsable_de_sa_portee`
+  - `tests/Feature/Societe/RenouvellementDAccesTest.php` · `test_un_administrateur_autorise_par_le_proprietaire_redonne_l_acces_d_un_vendeur_de_sa_portee_et_ne_fait_rien_d_autre_sur_ce_compte`
+  - `tests/Feature/Societe/RenouvellementDAccesTest.php` · `test_un_administrateur_qui_n_a_que_redonner_l_acces_voit_les_vendeurs_de_sa_portee_et_rien_d_autre`
+  - `tests/Feature/Societe/RenouvellementDAccesTest.php` · `test_il_ne_cree_aucun_compte_meme_par_une_action_livewire_forgee`
+  - `tests/Feature/Societe/RenouvellementDAccesTest.php` · `test_la_fenetre_du_compte_cree_ne_montre_que_le_compte_que_la_page_vient_de_creer`
+  - `tests/Feature/Societe/RenouvellementDAccesTest.php` · `test_un_administrateur_sans_autorisation_ne_redonne_aucun_acces`
+  - `tests/Feature/Societe/RenouvellementDAccesTest.php` · `test_un_acces_redonne_en_presence_repete_ne_s_inscrit_qu_une_fois`
+  - `tests/Feature/Societe/RenouvellementDAccesTest.php` · `test_l_acces_d_un_compte_suspendu_ne_se_redonne_pas`
+  - `tests/Feature/Societe/RenouvellementDAccesTest.php` · `test_redonner_l_acces_ferme_les_sessions_coupe_le_rappel_et_s_inscrit_au_journal_d_audit`
+  - `tests/Feature/Societe/RenouvellementDAccesTest.php` · `test_la_personne_voit_l_acces_redonne_et_sa_derniere_connexion_a_sa_connexion_suivante`
 
 ### `tests/Feature/Authorization/RedonnerLAccesTest` · `test_acces_du_proprietaire_ne_se_redonne_pas_ici`
 
@@ -6282,6 +6508,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - `refus.comptes.acces_du_proprietaire` (« L’accès du propriétaire ne se redonne pas ici. ») ; le propriétaire
     retrouve son accès par « Mot de passe oublié » (L07) ; rien ne change.
 - **Variantes d'isolation** : sans objet : le refus ne lit que le compte visé.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/RenouvellementDAccesTest.php` · `test_seul_le_proprietaire_redonne_l_acces_d_un_administrateur`
+  - `tests/Feature/Societe/RenouvellementDAccesTest.php` · `test_personne_ne_redonne_l_acces_du_proprietaire`
 
 ### `tests/Feature/Authorization/RedonnerLAccesTest` · `test_mot_de_passe_choisi_en_presence_seulement`
 
@@ -6300,6 +6529,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** :
   - Autre société : P de A vise le compte CC de A par son uuid : `page.introuvable` (« Page introuvable. »), HTTP 404,
     la même réponse qu'un uuid qui n'existe pas ; rien de A n'est écrit ni lu.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/RenouvellementDAccesTest.php` · `test_en_presence_la_personne_choisit_son_mot_de_passe_et_il_suit_la_regle`
+  - `tests/Feature/Societe/RenouvellementDAccesTest.php` · `test_le_proprietaire_est_prevenu_d_un_acces_redonne_par_un_autre_puis_du_premier_mot_de_passe_choisi_ensuite`
 
 ### `tests/Feature/Authorization/RedonnerLAccesTest` · `test_acces_de_l_expert_comptable_par_un_lien_de_7_jours`
 
@@ -6348,6 +6580,11 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Expert-comptable déclaré (L50 ajoute la variante) : EC de B tente la nomination dans l'espace de la société de B :
     une ligne hors de sa portée rend `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid
     qui n'existe pas ; dans sa portée, le refus d'autorisation du geste ; rien de B n'est écrit.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/ResponsablesTest.php` · `test_le_proprietaire_nomme_plusieurs_responsables_dans_un_magasin_et_une_personne_responsable_de_deux_magasins_a_deux_comptes`
+  - `tests/Feature/Societe/ResponsablesTest.php` · `test_un_magasin_hors_de_la_portee_force_dans_la_nomination_d_un_responsable_est_refuse`
+  - `tests/Feature/Societe/ResponsablesTest.php` · `test_la_nomination_d_un_responsable_coche_aux_graphiques_s_annule_sans_la_case_des_graphiques`
+  - `tests/Feature/Societe/ResponsablesTest.php` · `test_promouvoir_un_vendeur_responsable_efface_ses_cases_dans_ce_magasin`
 
 ### `tests/Feature/Authorization/NommerUnResponsableTest` · `test_administrateur_autorise_nomme_et_previent_le_proprietaire`
 
@@ -6374,6 +6611,19 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Autre établissement : AS (portée {A1}), sur le compte V2 de A2 : `page.introuvable` (« Page introuvable. »), HTTP
     404, la même réponse qu'un uuid qui n'existe pas, avant tout contrôle d'autorisation ; rien ne dit que la ligne
     existe.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/ResponsablesTest.php` · `test_un_administrateur_sans_l_autorisation_ne_nomme_aucun_responsable`
+  - `tests/Feature/Societe/ResponsablesTest.php` · `test_un_administrateur_sans_l_autorisation_ne_voit_aucun_compte`
+  - `tests/Feature/Societe/ResponsablesTest.php` · `test_un_administrateur_autorise_nomme_et_retire_les_responsables_de_ses_seuls_magasins`
+  - `tests/Feature/Societe/ResponsablesTest.php` · `test_un_administrateur_autorise_d_une_selection_ne_nomme_aucun_responsable_hors_de_sa_selection`
+  - `tests/Feature/Societe/ResponsablesTest.php` · `test_un_administrateur_autorise_ne_voit_et_ne_nomme_que_les_responsables_de_ses_magasins`
+  - `tests/Feature/Societe/ResponsablesTest.php` · `test_un_administrateur_autorise_ne_nomme_jamais_le_proprietaire_ni_un_administrateur`
+  - `tests/Feature/Societe/ResponsablesTest.php` · `test_un_administrateur_autorise_nomme_un_compte_dont_le_mot_de_passe_est_l_identifiant_avec_un_avertissement`
+  - `tests/Feature/Societe/ResponsablesTest.php` · `test_le_proprietaire_est_prevenu_de_chaque_responsable_nomme_par_un_administrateur`
+  - `tests/Feature/Societe/ResponsablesTest.php` · `test_la_nomination_par_un_administrateur_prend_effet_immediatement`
+  - `tests/Feature/Societe/ResponsablesTest.php` · `test_un_autre_administrateur_n_annule_pas_la_nomination`
+  - `tests/Feature/Societe/ResponsablesTest.php` · `test_un_administrateur_autorise_ne_retire_que_les_responsables_des_magasins_de_sa_portee`
+  - `tests/Feature/Societe/ResponsablesTest.php` · `test_l_autorisation_de_nommer_reste_permise_dans_une_societe_suspendue_mais_pas_revoquee`
 
 ### `tests/Feature/Authorization/NommerUnResponsableTest` · `test_qui_nomme_un_responsable`
 
@@ -6393,6 +6643,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** :
   - Autre société : P de B vise le compte V de A par son uuid : `page.introuvable` (« Page introuvable. »), HTTP 404,
     la même réponse qu'un uuid qui n'existe pas ; rien de A n'est écrit ni lu.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/ResponsablesTest.php` · `test_retirer_un_responsable_de_son_magasin_le_retire_de_la_societe`
 
 ### `tests/Feature/Authorization/NommerUnResponsableTest` · `test_seul_un_membre_est_nomme`
 
@@ -6501,6 +6753,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Compte d'un cabinet (L46 ajoute la variante) : CP et CS du cabinet C, lié à A, tentent l'annulation sur une ligne
     de A depuis l'espace du cabinet : `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid
     qui n'existe pas ; aucun compte d'un cabinet n'ouvre l'espace de la société ni un établissement de A.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/ResponsablesTest.php` · `test_le_proprietaire_annule_une_nomination_en_un_clic`
 
 ### `tests/Feature/Authorization/AnnulerUneNominationTest` · `test_garder_la_nomination`
 
@@ -6544,6 +6798,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** :
   - Autre établissement : AS, sur le compte V2 de A2 : `page.introuvable` (« Page introuvable. »), HTTP 404, la même
     réponse qu'un uuid qui n'existe pas, avant tout contrôle d'autorisation ; rien ne dit que la ligne existe.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/ResponsablesTest.php` · `test_l_administrateur_auteur_annule_sa_propre_nomination`
 
 ### `tests/Feature/Authorization/TransmettreLaProprieteTest` · `test_transmission_par_un_lien_de_24_heures`
 
@@ -6569,6 +6825,17 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Compte d'un cabinet (L46 ajoute la variante) : CP et CS du cabinet C, lié à A, tentent la transmission sur une
     ligne de A depuis l'espace du cabinet : `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse
     qu'un uuid qui n'existe pas ; aucun compte d'un cabinet n'ouvre l'espace de la société ni un établissement de A.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/TransfererProprieteTest.php` · `test_la_transmission_ne_prend_effet_qu_au_lien_suivi_par_l_administrateur_connecte_a_son_compte`
+  - `tests/Feature/Societe/TransfererProprieteTest.php` · `test_un_lien_de_transmission_expire_annule_deja_suivi_ou_ouvert_par_un_autre_compte_ne_change_rien`
+  - `tests/Feature/Societe/TransfererProprieteTest.php` · `test_une_transmission_demandee_ne_s_accepte_plus_dans_une_societe_revoquee`
+  - `tests/Feature/Societe/TransfererProprieteTest.php` · `test_une_transmission_demandee_avant_la_cloture_de_l_inscription_ne_s_accepte_plus_apres`
+  - `tests/Feature/Societe/TransfererProprieteTest.php` · `test_une_demande_de_transmission_repetee_ne_renvoie_pas_de_second_lien`
+  - `tests/Feature/Societe/TransfererProprieteTest.php` · `test_renvoyer_le_lien_rend_le_premier_inutilisable`
+  - `tests/Feature/Societe/TransmissionConcurrenceTest.php` · `test_accepter_et_annuler_une_transmission_en_meme_temps_ne_donne_qu_un_resultat`
+  - `tests/Feature/Societe/TransmissionConcurrenceTest.php` · `test_deux_acceptations_simultanees_du_meme_lien_ne_transmettent_qu_une_fois`
+  - `tests/Feature/Societe/TransmissionConcurrenceTest.php` · `test_un_acces_redonne_pendant_l_acceptation_d_une_transmission_la_fait_refuser`
+  - `tests/Feature/Societe/TransmissionConcurrenceTest.php` · `test_une_transmission_acceptee_pendant_la_cloture_de_l_inscription_ne_garde_aucune_adresse_de_connexion`
 
 ### `tests/Feature/Authorization/TransmettreLaProprieteTest` · `test_un_seul_proprietaire_apres_la_transmission`
 
@@ -6590,6 +6857,13 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Attend l'écran de la maquette : acceptation de la transmission de la propriété (S139).
 - **Variantes d'isolation** :
   - La société B garde son propriétaire ; rien de B ne change.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/TransfererProprieteTest.php` · `test_la_transmission_refuse_l_adresse_du_proprietaire_actuel`
+  - `tests/Feature/Societe/TransfererProprieteTest.php` · `test_l_ancien_proprietaire_garde_son_identifiant_perd_le_rappel_et_ne_se_connecte_plus_par_son_adresse`
+  - `tests/Feature/Societe/TransfererProprieteTest.php` · `test_le_nouveau_proprietaire_perd_ses_affectations_et_l_ancien_devient_administrateur_de_tous_les_magasins`
+  - `tests/Feature/Societe/TransfererProprieteTest.php` · `test_l_ancien_proprietaire_devenu_administrateur_n_a_aucune_autorisation_de_vente`
+  - `tests/Feature/Societe/TransfererProprieteTest.php` · `test_un_brouillon_de_l_administrateur_devenu_proprietaire_devient_a_son_emission_la_vente_de_qui_l_emet`
+  - `tests/Feature/Societe/TransfererProprieteTest.php` · `test_un_transfert_force_par_une_requete_livewire_d_un_administrateur_ne_change_rien`
 
 ### `tests/Feature/Authorization/TransmettreLaProprieteTest` · `test_transmission_attend_les_caisses_fermees`
 
@@ -6605,6 +6879,10 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     elle passe et chaque « Je vends moi-même ici » de P se décoche ; le nouveau propriétaire la coche lui-même.
   - Attend l'écran de la maquette : acceptation de la transmission de la propriété (S139).
 - **Variantes d'isolation** : sans objet : la caisse lue est celle de P dans A.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/ProprietaireSansVenteConcurrenceTest.php` · `test_une_vente_ecrite_en_base_pendant_la_transmission_a_son_auteur_l_attend_puis_est_refusee`
+  - `tests/Feature/Societe/TransfererProprieteTest.php` · `test_le_nouveau_proprietaire_qui_avait_vendu_voit_sa_caisse_fermee_par_la_cloture_du_jour`
+  - `tests/Feature/Societe/TransfererProprieteTest.php` · `test_le_nouveau_proprietaire_ferme_lui_meme_sa_caisse_puis_contre_passe_dans_un_autre_magasin`
 
 ### `tests/Feature/Authorization/TransmettreLaProprieteTest` · `test_jamais_avec_un_mot_de_passe_egal_a_l_identifiant`
 
@@ -6621,6 +6899,10 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     ne change.
   - Attend l'écran de la maquette : acceptation de la transmission de la propriété (S139).
 - **Variantes d'isolation** : sans objet : la règle ne lit que le compte d'AT.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/TransfererProprieteTest.php` · `test_la_transmission_exige_un_administrateur_qui_a_choisi_son_mot_de_passe`
+  - `tests/Feature/Societe/TransfererProprieteTest.php` · `test_le_nouveau_proprietaire_se_connecte_par_son_adresse_ou_son_identifiant`
+  - `tests/Feature/Societe/TransfererProprieteTest.php` · `test_le_mot_de_passe_est_redemande`
 
 ### `tests/Feature/Authorization/TransmettreLaProprieteTest` · `test_propriete_d_un_cabinet_transmise_a_un_membre_du_cabinet`
 
@@ -6639,6 +6921,15 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** :
   - Autre société : P de A vise le lien de transmission de A par son uuid : `page.introuvable` (« Page introuvable.
     »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; rien de A n'est écrit ni lu.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/TransfererProprieteTest.php` · `test_le_proprietaire_transmet_la_propriete_a_un_administrateur_par_un_lien_sans_preuve_de_qualite`
+  - `tests/Feature/Societe/TransfererProprieteTest.php` · `test_la_propriete_d_une_inscription_close_ne_se_transmet_plus`
+  - `tests/Feature/Societe/TransfererProprieteTest.php` · `test_la_transmission_exige_un_administrateur_actif_qui_a_renseigne_lui_meme_son_adresse`
+  - `tests/Feature/Societe/TransfererProprieteTest.php` · `test_une_adresse_deja_utilisee_par_un_autre_proprietaire_ne_devient_pas_une_adresse_de_connexion_et_l_ecran_du_proprietaire_ne_le_revele_pas`
+  - `tests/Feature/Societe/TransfererProprieteTest.php` · `test_une_demande_pour_un_autre_administrateur_annule_la_precedente`
+  - `tests/Feature/Societe/TransfererProprieteTest.php` · `test_chaque_societe_a_exactement_un_proprietaire_actif_apres_chaque_action_et_procedure`
+  - `tests/Feature/Societe/TransfererProprieteTest.php` · `test_un_administrateur_ne_transmet_pas_la_propriete`
+  - `tests/Feature/Societe/TransfererProprieteTest.php` · `test_la_propriete_ne_va_ni_a_un_compte_d_une_autre_societe_ni_a_un_compte_suspendu_ni_a_un_simple_membre`
 
 ### `tests/Feature/Authorization/IdentifiantDeConnexionTest` · `test_huit_chiffres_tires_au_hasard_jamais_redonnes`
 
@@ -6660,6 +6951,13 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** :
   - Un identifiant d'un compte de B n'est jamais redonné à A (unicité dans tout PILIQI), et le refus de tirage ne dit
     rien de B.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/ConnexionParIdentifiantTest.php` · `test_une_saisie_qui_n_a_pas_huit_chiffres_est_signalee_sans_rien_reveler`
+  - `tests/Feature/Societe/IdentifiantsTest.php` · `test_chaque_compte_recoit_un_identifiant_de_huit_chiffres_dont_le_premier_n_est_pas_zero`
+  - `tests/Feature/Societe/IdentifiantsTest.php` · `test_le_conteneur_lie_la_source_de_hasard_a_random_int`
+  - `tests/Feature/Societe/IdentifiantsTest.php` · `test_le_generateur_ne_tire_que_de_la_source_un_tirage_par_essai`
+  - `tests/Feature/Societe/IdentifiantsTest.php` · `test_les_identifiants_tires_a_la_suite_ne_se_suivent_jamais`
+  - `tests/Feature/Societe/IdentifiantsTest.php` · `test_un_identifiant_n_est_jamais_redonne_meme_apres_le_retrait_du_compte`
 
 ### `tests/Feature/Authorization/IdentifiantDeConnexionConcurrenceTest` · `test_deux_tirages_du_meme_identifiant`
 
@@ -6677,6 +6975,10 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     nouveau dans sa transaction ; aucune erreur technique.
 - **Variantes d'isolation** :
   - Un processus dans A, l'autre dans B : même résultat ; aucun ne voit l'autre.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/ConnexionsConcurrenceTest.php` · `test_des_echecs_simultanes_sur_un_meme_identifiant_sont_tous_comptes`
+  - `tests/Feature/Societe/IdentifiantsConcurrenceTest.php` · `test_deux_creations_simultanees_dans_deux_societes_qui_tirent_le_meme_identifiant_aboutissent_toutes_deux`
+  - `tests/Feature/Societe/IdentifiantsConcurrenceTest.php` · `test_deux_creations_simultanees_du_meme_jeton_ne_creent_qu_un_compte`
 
 ### `tests/Feature/Authorization/IdentifiantDeConnexionTest` · `test_identifiant_montre_seulement_a_qui_le_lit`
 
@@ -6702,6 +7004,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Autre société : P de B vise la fiche de V de A par son uuid : `page.introuvable` (« Page introuvable. »), HTTP
     404, la même réponse qu'un uuid qui n'existe pas ; rien de A n'est écrit ni lu.
   - Autre compte : V ne lit pas l'identifiant de O, ni à l'écran ni dans la réponse HTML ou JSON.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/IdentifiantsTest.php` · `test_l_identifiant_n_entre_ni_au_journal_d_audit_ni_dans_un_e_mail_ni_dans_les_journaux_techniques`
 
 ### `tests/Feature/Authorization/IdentifiantDeConnexionTest` · `test_recherche_nom_ou_identifiant_ne_trouve_que_ce_que_le_lecteur_lit`
 
@@ -6722,6 +7026,10 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** :
   - Autre société : P de A tape l'identifiant de P de B : aucune ligne, comme un identifiant absent ; rien ne laisse
     deviner que ce compte existe.
+- **Tests existants repris** :
+  - `tests/Feature/Recherche/RechercheSansAccentsTest.php` · `test_la_recherche_ignore_la_casse_et_les_accents`
+  - `tests/Feature/Societe/ConnexionParIdentifiantTest.php` · `test_une_garde_sans_le_fournisseur_des_comptes_est_refusee_avant_toute_recherche`
+  - `tests/Feature/Societe/IdentifiantsTest.php` · `test_aucun_identifiant_trivial_n_est_jamais_tire`
 
 ### `tests/Feature/Authorization/IdentifiantDeConnexionTest` · `test_administrateur_voit_l_identifiant_par_un_geste_inscrit`
 
@@ -6755,6 +7063,10 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     route : `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; le
     sien : `refus.comptes.identifiant_deja_lu` (« Cet identifiant se lit déjà sur la fiche du compte. ») ; rien n'est
     inscrit au journal de B.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/LimitesDesDroitsTest.php` · `test_un_compte_suspendu_ne_voit_plus_ni_les_comptes_de_l_equipe_ni_son_propre_identifiant`
+  - `tests/Feature/Societe/ConnexionParIdentifiantTest.php` · `test_un_membre_se_connecte_avec_son_identifiant_avec_ou_sans_espaces_ni_tirets`
+  - `tests/Feature/Societe/ConnexionParIdentifiantTest.php` · `test_un_compte_de_membre_n_ouvre_que_son_magasin`
 
 ### `tests/Feature/Authorization/AfficherLIdentifiantTest` · `test_un_administrateur_le_demande_inscrit_au_journal_sans_la_valeur`
 
@@ -6811,6 +7123,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     `notifications`, ni dans le journal technique (`Log::spy`), ni dans aucun e-mail (`Mail::fake`, rien d'envoyé).
 - **Variantes d'isolation** :
   - Autre compte : ni AT, ni AS, ni V, ni R ne reçoivent la notification ; P de B n'en reçoit aucune.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/IdentifiantsTest.php` · `test_le_proprietaire_recoit_un_identifiant_a_son_inscription_different_de_son_mot_de_passe`
+  - `tests/Feature/Societe/IdentifiantsTest.php` · `test_la_base_refuse_un_proprietaire_dont_le_mot_de_passe_est_l_identifiant`
 
 ### `tests/Feature/Authorization/AfficherLIdentifiantTest` · `test_identifiant_deja_lu`
 
@@ -6924,6 +7239,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Les deux suites : `refus.mot_de_passe.suite` (« Le mot de passe ne doit pas être une suite de chiffres. ») ; «
     12345679 » : accepté.
 - **Variantes d'isolation** : sans objet : le mot de passe ne dit rien d'une autre société.
+- **Tests existants repris** :
+  - `tests/Unit/RegleDuMotDePasseTest.php` · `test_seule_une_suite_de_chiffres_de_bout_en_bout_est_refusee`
 
 ### `tests/Feature/Authorization/MotDePasseRedemandeTest` · `test_mot_de_passe_incorrect`
 
@@ -6965,6 +7282,14 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Autre compte : O et V ne lisent jamais l'état du mot de passe de V2 ; seuls P et R2 lisent « Mot de passe : encore
     son identifiant », et le profil de V2 n'est lu que par V2.
   - Autre société : P de B ne reçoit aucune notification de la première connexion de V2.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/ConnexionParIdentifiantTest.php` · `test_le_proprietaire_se_connecte_avec_son_adresse_ou_son_identifiant`
+  - `tests/Feature/Societe/ConnexionParIdentifiantTest.php` · `test_un_compte_dont_le_mot_de_passe_est_l_identifiant_se_connecte_et_recoit_l_alerte_a_sa_premiere_connexion`
+  - `tests/Feature/Societe/ConnexionParIdentifiantTest.php` · `test_le_proprietaire_est_prevenu_de_la_premiere_connexion_de_chaque_compte`
+  - `tests/Feature/Societe/ConnexionParIdentifiantTest.php` · `test_une_connexion_refusee_ne_compte_ni_comme_premiere_ni_comme_derniere_connexion`
+  - `tests/Feature/Societe/ConnexionParIdentifiantTest.php` · `test_dans_l_espace_de_la_societe_toute_page_mene_au_choix_du_mot_de_passe_qui_s_y_ouvre`
+  - `tests/Feature/Societe/ConnexionParIdentifiantTest.php` · `test_le_premier_mot_de_passe_choisi_a_la_connexion_porte_l_asterisque_des_champs_obligatoires`
+  - `tests/Feature/Societe/ConnexionParIdentifiantTest.php` · `test_un_compte_promu_choisit_son_mot_de_passe_a_sa_connexion_suivante`
 
 ### `tests/Feature/Authorization/PremierMotDePasseTest` · `test_identifiant_pour_mot_de_passe_seulement_sur_un_poste_reconnu`
 
@@ -6982,6 +7307,10 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Attend l'écran de la maquette : connexion, profil, mot de passe oublié, premier mot de passe (S139).
 - **Variantes d'isolation** :
   - Un poste reconnu de A2 ou de B1 ne vaut pas pour V : refusé de même.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/ConnexionParIdentifiantTest.php` · `test_un_identifiant_inconnu_fait_la_meme_verification_de_hachage`
+  - `tests/Feature/Societe/ConnexionParIdentifiantTest.php` · `test_le_mot_de_passe_egal_a_l_identifiant_n_ouvre_le_compte_que_depuis_un_poste_reconnu_du_magasin`
+  - `tests/Feature/Societe/ConnexionParIdentifiantTest.php` · `test_un_poste_se_retire_depuis_la_liste_des_postes_du_magasin`
 
 ### `tests/Feature/Authorization/PremierMotDePasseTest` · `test_mot_de_passe_du_vendeur_n_expire_pas`
 
@@ -6996,6 +7325,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - V : connecté, sans demande de changement. AT : le changement lui est demandé selon la règle des mots de passe des
     responsables et des administrateurs (`comptes-et-equipe.md`).
 - **Variantes d'isolation** : sans objet : la règle ne lit que le compte qui se connecte.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/ConnexionParIdentifiantTest.php` · `test_un_responsable_un_administrateur_ou_un_collaborateur_choisit_son_mot_de_passe_avant_d_agir`
+  - `tests/Feature/Societe/ConnexionParIdentifiantTest.php` · `test_la_page_du_choix_s_ouvre_et_un_mot_de_passe_choisi_ailleurs_leve_l_exigence_de_la_session`
 
 ### `tests/Feature/Authorization/ConnexionTest` · `test_compte_absent_ou_suspendu_meme_reponse`
 
@@ -7012,6 +7344,12 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     corps, même durée de réponse à la tolérance du hachage près ; rien ne dit si le compte existe.
 - **Variantes d'isolation** :
   - L'identifiant de P de B avec le mot de passe de P de A : la même réponse.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/ConnexionParIdentifiantTest.php` · `test_l_adresse_de_contact_d_un_autre_compte_n_ouvre_jamais_ce_compte`
+  - `tests/Feature/Societe/ConnexionParIdentifiantTest.php` · `test_un_identifiant_inconnu_un_mot_de_passe_faux_un_compte_suspendu_ou_retire_recoivent_la_meme_reponse`
+  - `tests/Feature/Societe/ConnexionParIdentifiantTest.php` · `test_un_temoin_de_poste_envoye_en_tableau_compte_comme_un_temoin_absent`
+  - `tests/Feature/Societe/ConnexionParIdentifiantTest.php` · `test_le_cookie_de_rappel_d_un_compte_qui_n_est_plus_proprietaire_n_ouvre_rien`
+  - `tests/Feature/Societe/LimitationDesConnexionsTest.php` · `test_aucun_compte_n_est_jamais_bloque_definitivement`
 
 ### `tests/Feature/Authorization/ConnexionTest` · `test_limite_de_debit_des_essais_de_connexion`
 
@@ -7028,6 +7366,19 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     le bon mot de passe est aussi refusé tant que le délai court ; le compteur repart après le délai.
 - **Variantes d'isolation** :
   - Les essais faux sur V n'empêchent pas P de B de se connecter depuis une autre adresse.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/ConnexionParIdentifiantTest.php` · `test_la_personne_voit_sa_connexion_precedente_a_chaque_connexion`
+  - `tests/Feature/Societe/ConnexionsConcurrenceTest.php` · `test_des_connexions_reussies_simultanees_depuis_une_meme_adresse_ne_font_jamais_attendre`
+  - `tests/Feature/Societe/ConnexionsConcurrenceTest.php` · `test_une_connexion_concurrente_d_un_acces_redonne_ne_laisse_aucune_session_valable_avec_l_ancien_mot_de_passe`
+  - `tests/Feature/Societe/LimitationDesConnexionsTest.php` · `test_trop_d_echecs_pour_un_identifiant_et_une_adresse_ip_font_attendre_de_plus_en_plus`
+  - `tests/Feature/Societe/LimitationDesConnexionsTest.php` · `test_l_attente_croissante_se_garde_tant_que_les_echecs_se_suivent_jusqu_a_quinze_minutes`
+  - `tests/Feature/Societe/LimitationDesConnexionsTest.php` · `test_trop_d_echecs_pour_un_identifiant_le_font_attendre_depuis_toute_adresse_ip`
+  - `tests/Feature/Societe/LimitationDesConnexionsTest.php` · `test_trop_d_echecs_depuis_une_adresse_ip_la_font_attendre_quel_que_soit_l_identifiant`
+  - `tests/Feature/Societe/LimitationDesConnexionsTest.php` · `test_les_compteurs_s_appliquent_aussi_a_un_identifiant_inexistant`
+  - `tests/Feature/Societe/LimitationDesConnexionsTest.php` · `test_varier_l_ecriture_d_un_identifiant_ou_la_casse_d_une_adresse_ne_contourne_pas_les_compteurs`
+  - `tests/Feature/Societe/LimitationDesConnexionsTest.php` · `test_les_connexions_reussies_d_un_meme_poste_ne_bloquent_pas_les_vendeurs_suivants`
+  - `tests/Feature/Societe/LimitationDesConnexionsTest.php` · `test_trente_echecs_depuis_l_adresse_du_magasin_ne_bloquent_pas_les_postes_connus`
+  - `tests/Feature/Societe/LimitationDesConnexionsTest.php` · `test_les_essais_ou_le_mot_de_passe_egale_l_identifiant_alertent_l_editeur_sans_identifiant_dans_le_journal`
 
 ### `tests/Feature/Authorization/ConnexionTest` · `test_deconnexion_ferme_la_session`
 
@@ -7127,6 +7478,13 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     n'est écrit.
 - **Variantes d'isolation** :
   - La même course dans B ne touche pas A.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/GardesDesDroitsEnBaseConcurrenceTest.php` · `test_une_promotion_en_responsable_et_une_case_simultanees_ne_laissent_jamais_une_case_a_un_responsable`
+  - `tests/Feature/Societe/DroitsConcurrenceTest.php` · `test_deux_responsables_modifiant_le_meme_vendeur_se_suivent_et_le_jet_130_reste_coherent`
+  - `tests/Feature/Societe/DroitsConcurrenceTest.php` · `test_un_retrait_des_droits_d_un_responsable_et_sa_modification_d_un_vendeur_simultanes_ne_donnent_jamais_un_droit_retire`
+  - `tests/Feature/Societe/DroitsConcurrenceTest.php` · `test_un_retrait_de_l_autorisation_de_nommer_et_une_nomination_simultanees_ne_nomment_jamais_apres_le_retrait`
+  - `tests/Feature/Societe/DroitsConcurrenceTest.php` · `test_un_retrait_d_autorisation_et_une_emission_simultanes_dans_le_meme_magasin_ne_laissent_jamais_passer_une_vente_non_autorisee`
+  - `tests/Feature/Tenancy/GesteCommenceAvantLaFermetureTest.php` · `test_un_geste_commence_avant_la_fermeture_du_magasin_est_refuse_sans_rien_ecrire`
 
 ### `tests/Feature/Authorization/DroitsDansLaTransactionConcurrenceTest` · `test_compte_suspendu_entre_le_controle_et_l_ecriture_refuse`
 
@@ -7141,6 +7499,13 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Le geste relit le compte et le numéro des sessions dans sa transaction : refusé, V déconnecté ; rien n'est écrit.
 - **Variantes d'isolation** :
   - La même course dans B ne touche pas A.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/ControleDesDroitsTest.php` · `test_un_compte_suspendu_n_a_aucun_droit`
+  - `tests/Feature/Authorization/ControleDesDroitsTest.php` · `test_un_compte_suspendu_ne_ferme_pas_sa_caisse_restee_ouverte`
+  - `tests/Feature/Filament/EcranOuvertAvantLaFermetureTest.php` · `test_un_bouton_confirme_apres_la_suspension_de_son_auteur_est_refuse_et_le_dit`
+  - `tests/Feature/Filament/EcranOuvertAvantLaFermetureTest.php` · `test_un_formulaire_enregistre_apres_la_suspension_de_son_auteur_est_refuse_et_le_dit`
+  - `tests/Feature/Societe/GestesPendantLaFermetureConcurrenceTest.php` · `test_un_geste_qui_attendait_la_suspension_de_son_auteur_est_refuse_sans_rien_ecrire`
+  - `tests/Feature/Tenancy/GesteCommenceAvantLaFermetureTest.php` · `test_un_compte_suspendu_depuis_l_ouverture_de_son_ecran_ne_fait_plus_rien`
 
 ### `tests/Feature/Authorization/CocherLesAutorisationsTest` · `test_proprietaire_coche_et_decoche_les_cases_d_un_vendeur`
 
@@ -7171,6 +7536,18 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Expert-comptable déclaré (L50 ajoute la variante) : EC de B tente la modification des cases dans l'espace de la
     société de B : une ligne hors de sa portée rend `page.introuvable` (« Page introuvable. »), HTTP 404, la même
     réponse qu'un uuid qui n'existe pas ; dans sa portée, le refus d'autorisation du geste ; rien de B n'est écrit.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/AutorisationsDesRolesTest.php` · `test_aucun_role_n_existe_et_le_proprietaire_est_implicite`
+  - `tests/Feature/Authorization/AutorisationsDesRolesTest.php` · `test_un_vendeur_na_pas_la_permission_de_cloturer_la_journee_par_defaut`
+  - `tests/Feature/Authorization/AutorisationsSelonLeTypeTest.php` · `test_les_cases_proposees_cochables_et_precochees_sont_celles_du_type`
+  - `tests/Feature/Authorization/ReferentielDesAutorisationsTest.php` · `test_une_cle_portee_par_des_cases_ne_se_supprime_pas`
+  - `tests/Feature/Societe/AutorisationsDesMembresTest.php` · `test_le_proprietaire_coche_les_autorisations_de_chacun_des_deux_comptes_d_une_personne`
+  - `tests/Feature/Societe/AutorisationsDesMembresTest.php` · `test_un_responsable_coche_les_autorisations_d_un_vendeur_dans_son_seul_magasin`
+  - `tests/Feature/Societe/AutorisationsDesMembresTest.php` · `test_un_administrateur_ne_coche_jamais_les_autorisations_d_un_vendeur_ou_d_un_observateur`
+  - `tests/Feature/Societe/AutorisationsDesMembresTest.php` · `test_un_administrateur_ne_touche_ni_au_proprietaire_ni_a_un_administrateur_ni_a_lui_meme`
+  - `tests/Feature/Societe/AutorisationsDesMembresTest.php` · `test_le_proprietaire_coche_et_decoche_les_autorisations_d_un_nouveau_vendeur`
+  - `tests/Feature/Societe/AutorisationsDesMembresTest.php` · `test_le_proprietaire_peut_cocher_chaque_autorisation_sous_son_libelle`
+  - `tests/Feature/Societe/AutorisationsDesMembresTest.php` · `test_impossible_de_retirer_le_proprietaire`
 
 ### `tests/Feature/Authorization/CocherLesAutorisationsTest` · `test_qui_coche_quoi`
 
@@ -7216,6 +7593,12 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Expert-comptable déclaré (L50 ajoute la variante) : EC de B tente la modification des cases dans l'espace de la
     société de B : une ligne hors de sa portée rend `page.introuvable` (« Page introuvable. »), HTTP 404, la même
     réponse qu'un uuid qui n'existe pas ; dans sa portée, le refus d'autorisation du geste ; rien de B n'est écrit.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/AutorisationsDesMembresTest.php` · `test_un_simple_membre_ne_coche_rien`
+  - `tests/Feature/Societe/AutorisationsDesMembresTest.php` · `test_aucun_membre_actif_ou_suspendu_n_est_jamais_sans_magasin`
+  - `tests/Feature/Societe/AutorisationsDesMembresTest.php` · `test_le_nom_et_l_adresse_d_un_autre_compte_ne_se_modifient_jamais`
+  - `tests/Feature/Societe/AutorisationsDesMembresTest.php` · `test_un_compte_retire_ne_libere_jamais_son_identifiant`
+  - `tests/Feature/Societe/AutorisationsDesMembresTest.php` · `test_suspendre_ou_retirer_renouvelle_le_se_souvenir_de_moi`
 
 ### `tests/Feature/Authorization/CocherLesAutorisationsTest` · `test_responsable_ne_coche_que_ses_propres_cases`
 
@@ -7236,6 +7619,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** :
   - Autre établissement : R, sur le compte V2 de A2 : `page.introuvable` (« Page introuvable. »), HTTP 404, la même
     réponse qu'un uuid qui n'existe pas, avant tout contrôle d'autorisation ; rien ne dit que la ligne existe.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/PorteeDesDroitsTest.php` · `test_un_responsable_retire_du_magasin_pendant_que_son_formulaire_est_ouvert_ne_cree_ni_ne_coche_plus_rien`
 
 ### `tests/Feature/Authorization/CocherLesAutorisationsTest` · `test_responsable_seulement_les_cases_du_proprietaire`
 
@@ -7254,6 +7639,10 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     établissement : seules celles du propriétaire se cochent pour lui. ») ; la seconde (une des trois cases du
     propriétaire) : cochée.
 - **Variantes d'isolation** : sans objet : les cases ne lisent que le compte visé.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/AutorisationsDesMembresTest.php` · `test_un_responsable_ne_reactive_pas_un_compte_suspendu_par_le_proprietaire`
+  - `tests/Feature/Societe/AutorisationsDesMembresTest.php` · `test_un_responsable_qui_renvoie_la_case_que_le_proprietaire_a_cochee_la_garde_sans_pouvoir_la_cocher`
+  - `tests/Feature/Societe/AutorisationsDesMembresTest.php` · `test_un_responsable_cree_avec_une_case_est_refuse_parce_qu_un_responsable_n_en_a_pas`
 
 ### `tests/Feature/Authorization/CocherLesAutorisationsTest` · `test_cases_jamais_au_vendeur_ni_a_l_observateur`
 
@@ -7277,6 +7666,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     `refus.autorisations.notes_de_frais_de_l_observateur` (« Un observateur ne dépose pas de notes de frais. ») ; base
     inchangée (`autorisations_affectations`, `autorisations_societe` et `journal_audit` comptées avant et après).
 - **Variantes d'isolation** : sans objet : les cases ne lisent que le compte visé.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/GardesDesDroitsEnBaseTest.php` · `test_la_base_refuse_la_case_des_graphiques_a_un_vendeur_ou_a_un_observateur`
+  - `tests/Feature/Societe/AutorisationsDesMembresTest.php` · `test_un_administrateur_ne_modifie_ne_suspend_ni_ne_retire_aucun_vendeur_ou_observateur`
 
 ### `tests/Feature/Authorization/CocherLesAutorisationsTest` · `test_case_d_articles_sans_revente_d_articles`
 
@@ -7295,6 +7687,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     n’a pas coché l’activité qu’elle suppose. ») ; V2 (A2) : cochée.
 - **Variantes d'isolation** :
   - La case cochée à V2 ne vaut que dans A2 : V ne l'a pas dans A1.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/AutorisationsSelonLeTypeTest.php` · `test_la_base_refuse_une_case_d_articles_dans_une_societe_sans_articles`
 
 ### `tests/Feature/Authorization/CocherLesAutorisationsTest` · `test_recocher_n_ajoute_que_ce_qui_manque`
 
@@ -7330,6 +7724,22 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** :
   - Autre société : P de B vise le compte AT de A par son uuid : `page.introuvable` (« Page introuvable. »), HTTP 404,
     la même réponse qu'un uuid qui n'existe pas ; rien de A n'est écrit ni lu.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/AutorisationsSelonLeTypeTest.php` · `test_dans_une_societe_de_services_le_changement_de_role_la_reintegration_et_la_transmission_n_ecrivent_que_les_autorisations_du_type`
+  - `tests/Feature/Authorization/AutorisationsSelonLeTypeTest.php` · `test_dans_une_societe_de_services_les_cases_d_un_administrateur_ne_prennent_que_les_autorisations_du_type`
+  - `tests/Feature/Authorization/AutorisationsSelonLeTypeTest.php` · `test_le_jet_130_ne_liste_que_les_autorisations_du_type`
+  - `tests/Feature/Authorization/AutorisationsSelonLeTypeTest.php` · `test_le_commerce_garde_toutes_les_autorisations_d_aujourd_hui`
+  - `tests/Feature/Authorization/ControleDesDroitsTest.php` · `test_une_autorisation_permise_en_lecture_seule_reste_a_accorder`
+  - `tests/Feature/Authorization/ControleDesDroitsTest.php` · `test_une_societe_qui_n_est_plus_active_ne_garde_que_les_autorisations_permises`
+  - `tests/Feature/Authorization/LimitesDesDroitsTest.php` · `test_une_autorisation_de_societe_est_refusee_dans_le_contexte_d_une_autre_societe`
+  - `tests/Feature/Authorization/LimitesDesDroitsTest.php` · `test_le_proprietaire_d_un_cabinet_n_a_ses_autorisations_de_societe_que_dans_l_espace_de_son_cabinet`
+  - `tests/Feature/Authorization/ReferentielDesAutorisationsTest.php` · `test_une_autorisation_inconnue_ne_s_enregistre_jamais`
+  - `tests/Feature/Authorization/ReferentielDesAutorisationsTest.php` · `test_une_autorisation_de_societe_ne_se_coche_jamais_dans_un_magasin_et_inversement`
+  - `tests/Feature/Societe/AutorisationsDesMembresTest.php` · `test_une_autorisation_inconnue_est_refusee_sans_rien_changer`
+  - `tests/Feature/Societe/AutorisationsDesMembresTest.php` · `test_role_societe_statut_et_autorisations_ne_se_remplissent_jamais_par_masse`
+  - `tests/Feature/Societe/AutorisationsDesMembresTest.php` · `test_retirer_de_la_societe_garde_le_compte_coupe_tout_acces_et_efface_ses_notifications`
+  - `tests/Feature/Societe/AutorisationsDesMembresTest.php` · `test_les_actions_des_membres_refusent_un_auteur_ou_un_compte_d_une_autre_societe`
+  - `tests/Unit/VerificationDesAutorisationsTest.php` · `test_une_autorisation_de_societe_inconnue_est_refusee_et_nommee`
 
 ### `tests/Feature/Authorization/CocherLesAutorisationsTest` · `test_ni_ses_propres_droits_ni_ceux_du_proprietaire`
 
@@ -7347,6 +7757,10 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     propriétaire. ») ; P visé : même refus ; base inchangée (`autorisations_affectations`, `autorisations_societe` et
     `journal_audit` comptées avant et après).
 - **Variantes d'isolation** : sans objet : le refus ne lit que le compte visé et l'auteur.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/AutorisationsSelonLeTypeTest.php` · `test_les_services_se_voient_se_creent_et_se_modifient_par_leurs_propres_autorisations`
+  - `tests/Feature/Societe/AutorisationsDesMembresTest.php` · `test_retirer_d_un_magasin_inscrit_les_droits_perdus_dans_ce_seul_magasin`
+  - `tests/Feature/Societe/AutorisationsDesMembresTest.php` · `test_une_modification_s_inscrit_en_un_seul_evenement_avec_les_droits_avant_et_apres_relus_en_base`
 
 ### `tests/Feature/Authorization/CocherLesAutorisationsTest` · `test_expert_comptable_sans_autorisations`
 
@@ -7364,6 +7778,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** :
   - Autre société : P de A coche une case au compte EC de B par son uuid : `page.introuvable` (« Page introuvable. »),
     HTTP 404, la même réponse qu'un uuid qui n'existe pas ; rien de B n'est écrit ni lu.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/ControleDesDroitsTest.php` · `test_chaque_autorisation_a_sa_regle_en_lecture_seule`
+  - `tests/Unit/VerificationDesAutorisationsTest.php` · `test_une_autorisation_qui_ne_s_accorde_pas_a_un_cabinet_est_refusee_et_nommee`
 
 ### `tests/Feature/Authorization/CocherLesAutorisationsTest` · `test_modele_du_role_precoche`
 
@@ -7386,6 +7803,14 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     l'observateur ; « Tableau de bord : voir les graphiques » et « Charges : ajouter » jamais précochées ; chaque case
     précochée reste décochable par qui coche.
 - **Variantes d'isolation** : sans objet : le modèle ne lit que l'établissement visé.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/AutorisationsDesRolesTest.php` · `test_le_modele_de_l_administrateur_n_a_pas_les_parametres_du_magasin`
+  - `tests/Feature/Authorization/AutorisationsDesRolesTest.php` · `test_il_n_existe_plus_de_role_comptable_de_magasin`
+  - `tests/Feature/Authorization/AutorisationsDesRolesTest.php` · `test_la_caisse_securisee_se_consulte_selon_le_role`
+  - `tests/Feature/Authorization/AutorisationsDesRolesTest.php` · `test_un_membre_recoit_d_office_le_modele_de_son_role`
+  - `tests/Feature/Authorization/AutorisationsSelonLeTypeTest.php` · `test_sans_articles_aucun_role_n_a_d_autorisation_d_articles`
+  - `tests/Feature/Societe/AutorisationsDesMembresTest.php` · `test_le_role_ne_fait_que_precocher`
+  - `tests/Feature/Societe/AutorisationsDesMembresTest.php` · `test_changer_de_role_coche_le_modele_du_nouveau_role`
 
 ### `tests/Feature/Authorization/CocherLesAutorisationsTest` · `test_cases_du_proprietaire_cochees_par_lui_seul`
 
@@ -7410,6 +7835,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** :
   - Autre société : P de B vise le compte AS de A par son uuid : `page.introuvable` (« Page introuvable. »), HTTP 404,
     la même réponse qu'un uuid qui n'existe pas ; rien de A n'est écrit ni lu.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/LimitesDesDroitsTest.php` · `test_du_cote_du_client_seul_son_proprietaire_voit_le_lien_avec_son_cabinet`
+  - `tests/Feature/Societe/AutorisationsDesMembresTest.php` · `test_changer_le_statut_sans_changer_le_role_garde_les_autorisations_cochees`
 
 ### `tests/Feature/Authorization/CocherLesAutorisationsTest` · `test_articles_fabriques_et_livre_de_police`
 
@@ -7457,6 +7885,20 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** :
   - Autre société : P de A ouvre B1 par son uuid : `page.introuvable` (« Page introuvable. »), HTTP 404, la même
     réponse qu'un uuid qui n'existe pas ; aucun droit de P ne vaut hors de A.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/AutorisationsDesRolesTest.php` · `test_le_proprietaire_a_implicitement_toutes_les_autorisations_sauf_celles_de_la_vente`
+  - `tests/Feature/Authorization/AutorisationsDesRolesTest.php` · `test_le_proprietaire_a_toujours_la_permission_de_cloturer_la_journee`
+  - `tests/Feature/Authorization/ControleDesDroitsTest.php` · `test_le_proprietaire_d_un_magasin_actif_garde_chaque_autorisation_sauf_celles_de_la_vente`
+  - `tests/Feature/Authorization/ControleDesDroitsTest.php` · `test_le_proprietaire_d_un_magasin_suspendu_ne_garde_que_les_autorisations_permises`
+  - `tests/Feature/Authorization/ControleDesDroitsTest.php` · `test_en_lecture_seule_consulter_cloturer_et_gerer_l_equipe_restent_permis`
+  - `tests/Feature/Authorization/ControleDesDroitsTest.php` · `test_le_proprietaire_a_tous_les_droits_sauf_la_vente_dans_chaque_magasin_sans_affectation`
+  - `tests/Feature/Authorization/ControleDesDroitsTest.php` · `test_le_proprietaire_n_a_aucun_droit_dans_l_espace_d_une_autre_societe`
+  - `tests/Feature/Authorization/ControleDesDroitsTest.php` · `test_les_operations_commerciales_sont_refusees_tant_que_le_magasin_ne_peut_pas_vendre`
+  - `tests/Feature/Authorization/ControleDesDroitsTest.php` · `test_le_proprietaire_n_a_besoin_d_aucune_case_mais_reste_soumis_aux_regles_de_tous`
+  - `tests/Feature/Authorization/LecteurDesDroitsTest.php` · `test_le_paiement_l_avoir_la_contre_passation_la_cloture_la_caisse_la_fermeture_de_la_caisse_d_un_autre_et_l_avoir_fournisseur_relisent_l_auteur_sous_le_verrou`
+  - `tests/Feature/Authorization/LecteurDesDroitsTest.php` · `test_l_operateur_signe_et_l_auteur_enregistre_sont_l_auteur_passe_a_l_action`
+  - `tests/Feature/Authorization/LimitesDesDroitsTest.php` · `test_le_proprietaire_ne_voit_jamais_l_identifiant_d_un_compte_d_une_autre_societe`
+  - `tests/Feature/Authorization/PorteeDesDroitsTest.php` · `test_les_regles_de_la_matrice_sont_respectees_geste_par_geste`
 
 ### `tests/Feature/Authorization/DroitsDesRolesTest` · `test_administrateur_ne_vend_que_si_on_lui_coche_la_vente`
 
@@ -7478,6 +7920,14 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** :
   - Autre établissement : AS, sur A2 de A2 : `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse
     qu'un uuid qui n'existe pas, avant tout contrôle d'autorisation ; rien ne dit que la ligne existe.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/AutorisationsDesRolesTest.php` · `test_le_modele_de_l_administrateur_coche_tout_sauf_les_parametres_et_les_autorisations_de_vente`
+  - `tests/Feature/Authorization/LimitesDesDroitsTest.php` · `test_une_nomination_ne_s_annule_que_si_un_administrateur_l_a_faite`
+  - `tests/Feature/Authorization/ProprietaireSansVenteTest.php` · `test_le_proprietaire_coche_les_autorisations_de_vente_d_un_vendeur_et_d_un_administrateur`
+  - `tests/Feature/Societe/AdministrateursTest.php` · `test_le_modele_de_l_administrateur_ne_precoche_aucune_autorisation_de_vente`
+  - `tests/Feature/Societe/AdministrateursTest.php` · `test_un_administrateur_sans_autorisation_de_vente_ne_vend_ni_par_l_ecran_ni_par_livewire_ni_par_l_action_ni_par_une_demande_fabriquee`
+  - `tests/Feature/Societe/AdministrateursTest.php` · `test_un_administrateur_a_qui_le_proprietaire_coche_la_vente_vend_avec_une_caisse_a_la_fois`
+  - `tests/Feature/Societe/AdministrateursTest.php` · `test_un_vendeur_nomme_administrateur_ne_garde_aucune_autorisation_de_vente`
 
 ### `tests/Feature/Authorization/DroitsDesRolesTest` · `test_responsable_a_tous_les_droits_de_son_etablissement_jamais_de_la_societe`
 
@@ -7500,6 +7950,28 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** :
   - Autre établissement : R, sur A2 de A2 : `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse
     qu'un uuid qui n'existe pas, avant tout contrôle d'autorisation ; rien ne dit que la ligne existe.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/ControleDesDroitsTest.php` · `test_le_proprietaire_n_a_aucun_droit_dans_le_magasin_d_une_autre_societe`
+  - `tests/Feature/Authorization/ControleDesDroitsTest.php` · `test_dans_l_espace_d_une_societe_suspendue_restent_l_equipe_et_le_cabinet_jusqu_a_la_revocation`
+  - `tests/Feature/Authorization/ControleDesDroitsTest.php` · `test_dans_l_espace_d_une_societe_en_lecture_seule_le_controle_refuse_lui_meme_ce_qui_n_y_reste_pas_permis`
+  - `tests/Feature/Authorization/ControleDesDroitsTest.php` · `test_sans_contexte_aucune_policy_de_magasin_n_accorde_rien`
+  - `tests/Feature/Authorization/ControleDesDroitsTest.php` · `test_un_responsable_a_toutes_les_autorisations_de_son_magasin_et_aucune_ailleurs`
+  - `tests/Feature/Authorization/ControleDesDroitsTest.php` · `test_une_autorisation_de_societe_ne_vaut_jamais_seule_pour_un_magasin_hors_de_la_portee`
+  - `tests/Feature/Authorization/DroitsDuResponsableTest.php` · `test_un_responsable_a_tous_les_droits_de_son_magasin_sans_case`
+  - `tests/Feature/Authorization/DroitsDuResponsableTest.php` · `test_un_responsable_n_a_aucun_droit_de_societe`
+  - `tests/Feature/Authorization/DroitsDuResponsableTest.php` · `test_un_responsable_n_a_aucun_droit_dans_un_autre_magasin`
+  - `tests/Feature/Authorization/DroitsDuResponsableTest.php` · `test_deux_responsables_du_meme_magasin_ont_les_memes_droits`
+  - `tests/Feature/Authorization/DroitsDuResponsableTest.php` · `test_une_personne_responsable_de_deux_magasins_a_tous_les_droits_dans_les_deux`
+  - `tests/Feature/Authorization/LecteurDesDroitsTest.php` · `test_un_contexte_absent_ou_d_un_autre_magasin_est_refuse`
+  - `tests/Feature/Authorization/LecteurDesDroitsTest.php` · `test_les_actions_de_la_societe_inscrivent_leurs_evenements_au_nom_de_l_auteur_passe_a_l_action`
+  - `tests/Feature/Authorization/LimitesDesDroitsTest.php` · `test_un_membre_retire_n_a_plus_de_role_dans_son_magasin`
+  - `tests/Feature/Authorization/LimitesDesDroitsTest.php` · `test_on_ne_nomme_et_ne_gere_que_les_membres_de_sa_societe`
+  - `tests/Feature/Authorization/LimitesDesDroitsTest.php` · `test_une_societe_ne_se_pose_pas_tant_que_le_magasin_d_une_autre_societe_est_actif`
+  - `tests/Feature/Authorization/LimitesDesDroitsTest.php` · `test_sans_magasin_actif_le_contexte_ne_rend_aucun_magasin`
+  - `tests/Feature/Authorization/LimitesDesDroitsTest.php` · `test_un_magasin_qui_ne_peut_pas_vendre_refuse_les_autorisations_commerciales_meme_a_son_responsable`
+  - `tests/Feature/Authorization/PorteeDesDroitsTest.php` · `test_un_administrateur_prive_de_nommer_les_responsables_pendant_que_son_formulaire_est_ouvert_n_en_nomme_plus`
+  - `tests/Feature/Proprietes/DroitsEtIsolationAuHasardTest.php` · `test_un_compte_tire_au_hasard_ne_sort_jamais_de_son_magasin_ni_de_ses_droits`
+  - `tests/Feature/Societe/AdministrateursTest.php` · `test_les_notifications_d_un_magasin_qui_sort_de_ses_droits_s_effacent`
 
 ### `tests/Feature/Authorization/GestesDuProprietaireTest` · `test_gestes_reserves_au_proprietaire`
 
@@ -7556,6 +8028,11 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - L'entrée garde le nom de R d'avant le renommage ; chaque table qui cite un compte (`FigeLeNomDeSesAuteurs`) garde
     le nom du moment du geste.
 - **Variantes d'isolation** : sans objet : le nom figé est celui d'un compte de la société de la ligne.
+- **Tests existants repris** :
+  - `tests/Feature/Tenancy/HistoriqueAuNomFigeTest.php` · `test_les_ecrans_de_l_historique_affichent_le_nom_tel_qu_il_etait_au_moment_de_l_operation`
+  - `tests/Feature/Tenancy/HistoriqueAuNomFigeTest.php` · `test_un_compte_retire_puis_reintegre_ne_change_pas_le_nom_affiche_dans_l_historique_de_la_societe`
+  - `tests/Feature/Tenancy/HistoriqueAuNomFigeTest.php` · `test_chaque_colonne_qui_designe_une_personne_dans_l_historique_a_son_nom_fige`
+  - `tests/Feature/Tenancy/HistoriqueAuNomFigeTest.php` · `test_le_nom_fige_ne_se_modifie_jamais_apres_coup`
 
 ### `tests/Feature/Authorization/AutorisationsDesGestesTest` · `test_geste_sans_son_autorisation_refuse`
 
@@ -7579,6 +8056,15 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** :
   - Un compte hors de la portée : `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui
     n'existe pas avant le contrôle d'autorisation (ordre des refus).
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/ActionsHorsEcranTest.php` · `test_chaque_action_refuse_un_auteur_sans_le_droit_sans_rien_ecrire`
+  - `tests/Feature/Authorization/ActionsHorsEcranTest.php` · `test_chaque_action_refuse_un_auteur_d_une_autre_societe_sans_rien_ecrire`
+  - `tests/Feature/Authorization/ActionsHorsEcranTest.php` · `test_chaque_action_refuse_un_auteur_suspendu_ou_retire_sans_rien_ecrire`
+  - `tests/Feature/Authorization/ActionsHorsEcranTest.php` · `test_un_compte_de_cabinet_n_ecrit_que_ce_que_le_client_autorise_meme_par_l_action`
+  - `tests/Feature/Authorization/ControleDesDroitsTest.php` · `test_en_lecture_seule_tout_autre_geste_est_refuse`
+  - `tests/Feature/Authorization/LecteurDesDroitsTest.php` · `test_une_autorisation_retiree_entre_l_ecran_et_le_verrou_du_registre_refuse_l_emission`
+  - `tests/Feature/Authorization/LecteurDesDroitsTest.php` · `test_une_autorisation_retiree_entre_l_ecran_et_le_verrou_refuse_la_cloture_manuelle`
+  - `tests/Feature/Authorization/LecteurDesDroitsTest.php` · `test_une_autorisation_retiree_avant_le_verrou_refuse_la_validation_d_un_achat`
 
 ### `tests/Feature/Authorization/EspacesDesGestesTest` · `test_geste_hors_de_son_espace_refuse`
 
@@ -7627,6 +8113,14 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     l'espace de la société de B : une ligne hors de sa portée rend `page.introuvable` (« Page introuvable. »), HTTP
     404, la même réponse qu'un uuid qui n'existe pas ; dans sa portée, le refus d'autorisation du geste ; rien de B
     n'est écrit.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/PanneauSocieteTest.php` · `test_un_administrateur_avec_parametres_ouvre_l_identite`
+  - `tests/Feature/Societe/PanneauSocieteTest.php` · `test_un_administrateur_sans_parametres_n_ouvre_ni_l_identite_ni_la_fiscalite`
+  - `tests/Feature/Societe/PanneauSocieteTest.php` · `test_une_societe_validee_par_l_invitation_de_son_cabinet_ne_voit_pas_l_etape_du_courrier`
+  - `tests/Feature/Tenancy/AccesAuxPanneauxTest.php` · `test_le_proprietaire_d_un_magasin_suspendu_l_ouvre_toujours`
+  - `tests/Feature/Tenancy/AccesAuxPanneauxTest.php` · `test_un_membre_suspendu_n_ouvre_pas_ce_magasin`
+  - `tests/Feature/Tenancy/AccesAuxPanneauxTest.php` · `test_un_compte_suspendu_n_ouvre_aucun_magasin`
+  - `tests/Feature/Tenancy/SelecteurDeMagasinTest.php` · `test_un_compte_de_membre_n_a_qu_un_magasin`
 
 ### `tests/Feature/Authorization/OuvrirUnEspaceTest` · `test_etablissement_non_ouvrable_introuvable`
 
@@ -7644,6 +8138,10 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     la session ne change pas ; la réponse ne dit rien de l'établissement.
 - **Variantes d'isolation** :
   - Ce test est lui-même la variante : autre établissement, autre société, ligne absente, mauvais désignateur.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/PanneauSocieteTest.php` · `test_les_ressources_du_panneau_magasin_gardent_le_controle_d_existence_des_policies`
+  - `tests/Feature/Tenancy/AccesAuxPanneauxTest.php` · `test_une_adresse_qui_ne_porte_pas_un_uuid_de_magasin_est_introuvable`
+  - `tests/Feature/Tenancy/BindTenantContextFromFilamentTenantTest.php` · `test_la_requete_lit_les_donnees_du_magasin_de_son_url`
 
 ### `tests/Feature/Authorization/OuvrirUnEspaceTest` · `test_espace_qui_n_est_pas_celui_du_compte`
 
@@ -7658,6 +8156,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Chaque fois : `page.pas_ouverte` (« Cette page n’est pas ouverte à votre compte. »), HTTP 403 ; la session ne
     change pas.
 - **Variantes d'isolation** : sans objet : l'espace ne lit que le compte connecté.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/PanneauSocieteTest.php` · `test_ni_un_membre_ni_un_compte_de_cabinet_n_ouvrent_l_espace_societe`
 
 ### `tests/Feature/Tenancy/PorteeDesGestesTest` · `test_ligne_hors_de_la_portee_introuvable`
 
@@ -7739,6 +8239,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Autre société : un compte et un établissement d'une autre société ne donnent aucun geste, et leur route rend
     `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas.
   - Autre établissement : AS ne se voit proposer aucun geste sur un compte ni un établissement de A2.
+- **Tests existants repris** :
+  - `tests/Feature/Filament/ActionsForgeesTest.php` · `test_une_action_d_en_tete_masquee_appelee_directement_ne_fait_rien`
 
 ### `tests/Feature/Authorization/GestesProposesTest` · `test_chaque_geste_refuse_est_cache`
 
@@ -7771,6 +8273,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** :
   - Ce test est lui-même la variante : chaque compte de chaque société des données fictives, sur les lignes de sa
     société, de ses établissements et d'une autre société.
+- **Tests existants repris** :
+  - `tests/Feature/Filament/ActionsForgeesTest.php` · `test_une_cle_d_un_autre_magasin_ou_d_un_collegue_dans_une_action_de_table_ou_de_masse_ne_monte_rien`
 
 ### `tests/Feature/Authorization/GestesProposesTest` · `test_afficher_un_ecran_n_ecrit_rien`
 
@@ -7808,6 +8312,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     chaîne d'autorisation écrite hors de `PermissionRegistry` (recherche dans `app/`) ; les libellés sont ceux de la
     maquette (`referentiels.js`), recopiés dans `tests/Fixtures/maquette/`.
 - **Variantes d'isolation** : sans objet : un référentiel n'a pas de société.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/AutorisationsSelonLeTypeTest.php` · `test_chaque_autorisation_est_dans_une_seule_famille_et_le_referentiel_en_base_porte_la_sienne`
+  - `tests/Feature/Authorization/ReferentielDesAutorisationsTest.php` · `test_le_referentiel_des_autorisations_est_exactement_celui_du_registre`
 
 ### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_proprietaire_cree_un_etablissement_lu_au_repertoire`
 
@@ -7858,6 +8365,34 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     l'espace de la société de B : une ligne hors de sa portée rend `page.introuvable` (« Page introuvable. »), HTTP
     404, la même réponse qu'un uuid qui n'existe pas ; dans sa portée, le refus d'autorisation du geste ; rien de B
     n'est écrit.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/MagasinDeLaSocietePolicyTest.php` · `test_chaque_compte_n_a_que_les_gestes_de_sa_portee_sur_un_magasin`
+  - `tests/Feature/Integrations/InseeSireneTest.php` · `test_l_unite_et_l_etablissement_se_lisent_avec_la_cle_de_l_editeur`
+  - `tests/Feature/Integrations/InseeSireneTest.php` · `test_les_etablissements_actifs_d_une_entreprise_se_lisent_par_une_recherche`
+  - `tests/Feature/Integrations/InseeSireneTest.php` · `test_une_erreur_une_reponse_illisible_ou_une_cle_absente_rendent_le_repertoire_indisponible`
+  - `tests/Feature/Societe/CreerEtablissementActionTest.php` · `test_le_proprietaire_cree_un_magasin_avec_le_siren_de_la_societe`
+  - `tests/Feature/Societe/CreerEtablissementActionTest.php` · `test_sans_autorisation_aucun_magasin_ne_se_cree`
+  - `tests/Feature/Societe/CreerEtablissementActionTest.php` · `test_un_etablissement_ferme_ou_inconnu_a_l_insee_est_refuse_sans_rien_creer`
+  - `tests/Feature/Societe/CreerEtablissementActionTest.php` · `test_l_insee_injoignable_cree_un_etablissement_a_verifier`
+  - `tests/Feature/Societe/CreerEtablissementActionTest.php` · `test_un_magasin_sans_code_choisi_recoit_le_code_propose_par_son_nom`
+  - `tests/Feature/Societe/CreerEtablissementActionTest.php` · `test_le_client_comptoir_est_cree_avec_le_magasin`
+  - `tests/Feature/Societe/CreerEtablissementActionTest.php` · `test_un_nouveau_magasin_journalise_les_droits_implicites`
+  - `tests/Feature/Societe/CreerEtablissementActionTest.php` · `test_une_societe_suspendue_ne_cree_plus_de_magasin`
+  - `tests/Feature/Societe/CreerEtablissementActionTest.php` · `test_un_magasin_cree_avec_la_societe_chargee_avant_sa_validation_se_met_en_activite`
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_l_adresse_d_une_fiche_de_magasin_qui_ne_porte_pas_un_identifiant_repond_404`
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_la_liste_ne_montre_que_les_magasins_de_la_portee`
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_la_liste_des_etablissements_actifs_vient_du_repertoire_sirene`
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_sans_la_liste_du_repertoire_le_nic_se_saisit`
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_au_dela_de_la_limite_la_page_ne_consulte_plus_le_repertoire`
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_la_liste_des_etablissements_ne_se_modifie_pas_par_une_requete`
+  - `tests/Feature/Societe/TerritoireDuMagasinTest.php` · `test_un_etablissement_d_une_collectivite_d_outre_mer_est_refuse_par_sa_commune`
+  - `tests/Feature/Societe/TerritoireDuMagasinTest.php` · `test_un_etablissement_qu_aucune_commune_francaise_ne_situe_est_refuse`
+  - `tests/Feature/Societe/TerritoireDuMagasinTest.php` · `test_un_magasin_cree_quand_l_insee_ne_repond_pas_ne_numerote_rien`
+  - `tests/Feature/Societe/TerritoireDuMagasinTest.php` · `test_une_reouverture_fixe_le_territoire_d_un_magasin_jamais_confirme`
+  - `tests/Feature/Societe/TerritoireDuMagasinTest.php` · `test_un_nouvel_etablissement_d_un_autre_territoire_est_refuse_meme_au_meme_taux`
+  - `tests/Feature/Societe/TerritoireDuMagasinTest.php` · `test_un_nic_corrige_pendant_une_panne_vers_un_autre_territoire_ne_se_confirme_pas_a_la_reprise`
+  - `tests/Feature/Societe/TerritoireDuMagasinTest.php` · `test_apres_un_document_numerote_le_siret_libere_par_l_editeur_sert_a_un_nouveau_magasin`
+  - `tests/Feature/Societe/TerritoireDuMagasinTest.php` · `test_avant_la_validation_le_siret_libere_sert_aussi_a_un_nouveau_magasin`
 
 ### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_champs_du_repertoire_refuses_de_l_ecran`
 
@@ -7895,6 +8430,12 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Aucune requête à l'API Sirene (`Http::assertNothingSent()`) : la saisie forgée se refuse avant toute lecture.
   - La même demande sans ces champs crée l'établissement avec les seules valeurs de l'entrée (test précédent).
 - **Variantes d'isolation** : sans objet : la saisie forgée ne lit que la société de la session.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/CreerEtablissementActionTest.php` · `test_une_valeur_prise_pendant_le_controle_sirene_est_refusee_comme_par_la_validation`
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_le_pays_saisi_en_minuscules_s_enregistre_en_majuscules`
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_une_valeur_prise_pendant_l_enregistrement_est_refusee_comme_par_la_validation`
+  - `tests/Feature/Societe/TerritoireDuMagasinTest.php` · `test_une_adresse_d_un_autre_territoire_est_refusee_meme_au_meme_taux`
+  - `tests/Feature/Societe/TerritoireDuMagasinTest.php` · `test_une_reverification_qui_lit_un_autre_territoire_alerte_sans_rien_changer`
 
 ### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_adresse_du_repertoire_hors_diffusion_partielle`
 
@@ -7921,6 +8462,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - La même demande sans ces deux champs : créée avec l'adresse de l'entrée (« 5 place des Terreaux », complément
     vide).
 - **Variantes d'isolation** : sans objet : l'adresse ne lit que l'entrée du SIRET demandé.
+- **Tests existants repris** :
+  - `tests/Feature/Integrations/InseeSireneTest.php` · `test_l_entrepreneur_individuel_et_la_diffusion_partielle_se_lisent`
+  - `tests/Feature/Integrations/InseeSireneTest.php` · `test_une_recherche_vide_partielle_ou_illisible_se_lit_sans_rien_inventer`
 
 ### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_siret_inconnu_au_repertoire`
 
@@ -7947,6 +8491,11 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** :
   - Autre société : P de A tape le NIC d'un établissement de B (autre SIREN) : le SIRET composé avec le SIREN de A n'a
     pas d'entrée, même refus ; rien de B n'est lu ni dit.
+- **Tests existants repris** :
+  - `tests/Feature/Integrations/InseeSireneTest.php` · `test_un_numero_inconnu_du_repertoire_ne_rend_rien`
+  - `tests/Feature/Integrations/InseeSireneTest.php` · `test_au_dela_de_trente_requetes_par_minute_le_repertoire_n_est_plus_appele`
+  - `tests/Feature/Societe/CreerEtablissementActionTest.php` · `test_une_ligne_du_registre_des_siret_ne_se_modifie_ni_ne_s_efface`
+  - `tests/Feature/Societe/TerritoireDuMagasinTest.php` · `test_la_base_et_le_modele_gardent_un_seul_magasin_par_siret_non_libere`
 
 ### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_siret_ferme_au_repertoire`
 
@@ -8083,6 +8632,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     sans une lecture du répertoire qui rend une entrée active (recherche dans `app/` : la colonne ne s'écrit que dans
     le service du contrôle au répertoire).
 - **Variantes d'isolation** : sans objet : la date ne lit que l'établissement créé.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_le_nic_se_corrige_avant_la_validation_seulement`
 
 ### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_seuls_le_proprietaire_et_un_administrateur_avec_l_acces_a_tous_creent`
 
@@ -8125,6 +8676,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     l'espace de la société de B : une ligne hors de sa portée rend `page.introuvable` (« Page introuvable. »), HTTP
     404, la même réponse qu'un uuid qui n'existe pas ; dans sa portée, le refus d'autorisation du geste ; rien de B
     n'est écrit.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/MagasinDeLaSocietePolicyTest.php` · `test_seuls_le_proprietaire_et_les_administrateurs_actifs_lisent_les_magasins_de_leur_portee`
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_seuls_le_proprietaire_et_un_administrateur_de_tous_les_magasins_autorise_creent_un_magasin`
 
 ### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_siret_invalide`
 
@@ -8147,6 +8701,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Le dernier : les espaces sont retirés, le SIRET est lu au répertoire et l'établissement créé si son entrée est
     active.
 - **Variantes d'isolation** : sans objet : la forme ne lit rien d'une autre société.
+- **Tests existants repris** :
+  - `tests/Feature/Integrations/InseeSireneTest.php` · `test_un_numero_mal_forme_est_refuse_avant_toute_requete`
+  - `tests/Feature/Societe/CreerEtablissementActionTest.php` · `test_un_siret_de_la_poste_se_controle_par_la_somme_de_ses_chiffres`
 
 ### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_siret_hors_du_siren`
 
@@ -8171,6 +8728,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     par la saisie d'un SIREN.
 - **Variantes d'isolation** :
   - Le refus ne dit pas que ce SIRET est celui de B, ni que B existe.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_la_creation_se_fait_par_le_nic_apres_le_siren_fixe`
+  - `tests/Feature/Societe/TerritoireDuMagasinTest.php` · `test_la_liberation_du_siret_est_refusee_hors_de_son_cas_sans_rien_ecrire`
 
 ### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_siret_deja_dans_la_societe`
 
@@ -8192,6 +8752,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** :
   - Autre établissement : AS, qui ne voit pas A2, ne crée aucun établissement (l'accès à tous est exigé) : le refus
     qui vise un SIRET porté par A2 n'est montré qu'à un compte qui voit tous les établissements.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_un_etablissement_deja_magasin_de_la_societe_est_marque_et_refuse`
 
 ### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_siret_reserve_a_l_historique`
 
@@ -8212,6 +8774,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     `autorisations_affectations` et `journal_audit` comptées avant et après) ; la création demandant l'accès à tous
     les établissements, le nom cité est lu par un compte qui les voit tous.
 - **Variantes d'isolation** : sans objet : la réservation lue est celle de la société de la session.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_changer_le_siret_exige_sirene_garde_le_magasin_et_reserve_l_ancien`
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_un_changement_de_siret_s_inscrit_au_jet_270_et_les_documents_emis_gardent_l_ancien`
 
 ### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_siret_reserve_par_une_autre_societe_refuse_sans_rien_dire`
 
@@ -8233,6 +8798,16 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     `autorisations_affectations` et `journal_audit` comptées avant et après).
 - **Variantes d'isolation** :
   - Ce test est lui-même la variante : la réservation d'une autre société ne se révèle jamais.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/CreerEtablissementActionTest.php` · `test_un_societe_id_force_dans_la_requete_est_ignore`
+  - `tests/Feature/Societe/CreerEtablissementActionTest.php` · `test_un_siret_reserve_ne_sert_jamais_a_un_autre_magasin`
+  - `tests/Feature/Societe/CreerEtablissementActionTest.php` · `test_le_code_demo_se_choisit_comme_un_autre_et_la_base_refuse_un_magasin_sans_siret`
+  - `tests/Feature/Societe/CreerEtablissementActionTest.php` · `test_dans_une_societe_a_verifier_rien_ne_se_reserve_ni_ne_s_ouvre`
+  - `tests/Feature/Societe/CreerEtablissementActionTest.php` · `test_un_magasin_ne_se_supprime_jamais_et_la_base_refuse_de_l_effacer`
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_aucune_information_sur_une_autre_societe_n_apparait_dans_la_liste_ni_dans_les_messages`
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_un_siret_reserve_par_une_autre_societe_est_refuse_sans_rien_en_dire`
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_le_magasin_d_une_autre_societe_repond_404`
+  - `tests/Feature/Societe/TerritoireDuMagasinTest.php` · `test_la_liberation_ne_designe_jamais_le_magasin_d_une_autre_societe`
 
 ### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_nom_obligatoire_de_150_caracteres_au_plus`
 
@@ -8285,6 +8860,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     (la base refuse l'écriture ; rien n'est écrit) ; le même code dans B reste permis.
 - **Variantes d'isolation** :
   - Autre société : P de B crée un établissement de code `LYO` : permis, et rien ne dit que A l'a pris.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/CreerEtablissementActionTest.php` · `test_le_code_est_unique_dans_la_societe_mais_libre_dans_une_autre`
+  - `tests/Feature/Societe/CreerEtablissementActionTest.php` · `test_un_code_propose_deja_pris_recoit_le_premier_suffixe_libre`
 
 ### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_objets_d_occasion_sans_revente_d_articles`
 
@@ -8334,6 +8912,10 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     (`ErreurTechnique` journalisée avec le nom du champ, alerte `refus.base.structure` (« Cette opération n’a pas pu
     être enregistrée. Rien n’a été modifié. »), HTTP 422), rien n'étant écrit.
 - **Variantes d'isolation** : sans objet : le code postal ne lit que l'entrée du SIRET demandé.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_passer_a_la_saisie_du_nic_vide_le_nom_et_le_code_proposes_sans_toucher_une_saisie`
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_un_code_devenu_definitif_pendant_la_saisie_n_est_pas_enregistre`
+  - `tests/Feature/Societe/TerritoireDuMagasinTest.php` · `test_une_livraison_dans_le_departement_d_un_magasin_sans_code_postal_reste_taxee`
 
 ### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_code_de_commune_invalide`
 
@@ -8413,6 +8995,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Le récapitulatif ne dit jamais « Métropole » pour un code postal ou une commune 98 (décision du coordinateur du
     08/12/2026) : il dit « Hors des territoires de PILIQI ».
 - **Variantes d'isolation** : sans objet : le territoire ne lit que l'entrée du SIRET demandé.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/CreerEtablissementActionTest.php` · `test_hors_des_territoires_geres_le_magasin_est_refuse`
 
 ### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_ville_obligatoire`
 
@@ -8480,17 +9064,22 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - `isolation-et-lectures.md` · Une donnée d'un établissement qui dit quelque chose
   - `cahier/2` · `periodes_activite.periodes_activite_une_ouverte`
 - **Données de départ** :
-  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; une société N non validée (`nonValidee()`) sans
-    établissement ; le répertoire Sirene répondu par `Http::fake` (« Données du module 1 ») avec deux entrées de N.
-- **Geste** : P de N crée deux établissements par `POST /societe/{societe}/etablissements` (espace de la société ;
-  `POST /cabinet/etablissements` dans un cabinet) ; P de A en crée un.
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; une société N inscrite et non validée (`nonValidee()`), avec
+    son premier établissement, né dans la transaction de son inscription ; le répertoire Sirene répondu par
+    `Http::fake` (« Données du module 1 ») avec une entrée libre de N.
+- **Geste** : P de N crée un établissement par `POST /societe/{societe}/etablissements` (espace de la société ; `POST
+  /cabinet/etablissements` dans un cabinet) ; P de A en crée un.
 - **Résultat attendu** :
-  - Le premier établissement de N est le principal, le second non ; le nouvel établissement de A ne l'est pas ; aucun
-    geste du module 1 ne change le principal.
+  - Le premier établissement de N, né de l'inscription, est le principal ; celui que P de N crée ne l'est pas ; le
+    nouvel établissement de A ne l'est pas ; aucun geste du module 1 ne change le principal.
   - N non validée : aucune période d'activité ; A validée : une période ouverte.
   - La réponse et la liste ne montrent « Établissement principal » qu'à P et à un administrateur qui a accès à tous ;
     pour AS, R, V, O la donnée sort vide.
 - **Variantes d'isolation** : sans objet : la création ne lit que la société de la session.
+- **Tests existants repris** :
+  - `tests/Feature/Integrations/InseeSireneTest.php` · `test_l_activite_principale_et_sa_nomenclature_se_lisent_dans_la_periode_en_cours`
+  - `tests/Feature/Societe/CreerEtablissementActionTest.php` · `test_chaque_magasin_actif_d_une_societe_validee_a_son_siret_actuel_au_registre_et_un_seul`
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_rouvrir_la_creation_ne_relit_pas_la_liste_qui_se_garde_pour_la_societe`
 
 ### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_guyane_et_mayotte_disent_que_l_octroi_de_mer_n_est_pas_calcule`
 
@@ -8540,6 +9129,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     ici » d'un établissement de A sur une ligne de A depuis l'espace du cabinet : `page.introuvable` (« Page
     introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; aucun compte d'un cabinet n'ouvre
     l'espace de la société ni un établissement de A.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/CreerEtablissementActionTest.php` · `test_la_creation_s_inscrit_au_journal_d_audit`
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_la_modification_s_inscrit_au_journal_d_audit`
 
 ### `tests/Feature/Tenancy/CreerUnEtablissementConcurrenceTest` · `test_deux_creations_du_meme_code`
 
@@ -8557,6 +9149,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     technique.
 - **Variantes d'isolation** :
   - Un processus dans A, l'autre dans B, même code : les deux sont créés.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/CreerEtablissementConcurrenceTest.php` · `test_deux_creations_simultanees_du_meme_code_ou_du_meme_siret_n_en_retiennent_qu_une`
 
 ### `tests/Feature/Tenancy/CreerUnEtablissementConcurrenceTest` · `test_deux_creations_du_meme_siret`
 
@@ -8584,15 +9178,17 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Règles protégées** :
   - `cahier/2` · `etablissements.etablissements_un_principal_par_societe`
 - **Données de départ** :
-  - Une société N sans établissement ; `DatabaseMigrations` ; le répertoire Sirene répondu par `Http::fake` (« Données
-    du module 1 ») avec deux entrées de N.
-- **Geste** : deux processus créent en même temps chacun le premier établissement de N.
+  - Une société N inscrite avec son premier établissement, le principal, né dans la transaction de son inscription ;
+    `DatabaseMigrations` ; le répertoire Sirene répondu par `Http::fake` (« Données du module 1 ») avec deux entrées
+    libres de N.
+- **Geste** : deux processus créent en même temps chacun un établissement de N.
 - **Résultat attendu** :
-  - Un seul principal : l'unicité partielle `etablissements_un_principal_par_societe` force l'ordre ; le second
-    processus relit et crée un établissement non principal, ou reçoit `refus.base.structure` (« Cette opération n’a
-    pas pu être enregistrée. Rien n’a été modifié. ») sans rien écrire ; jamais deux principaux ni aucun.
+  - Les deux établissements sont créés, aucun n'est principal ; N garde exactement un principal, celui de
+    l'inscription : l'unicité partielle `etablissements_un_principal_par_societe` refuse tout second principal (un
+    processus qui l'écrirait reçoit `refus.base.structure` (« Cette opération n’a pas pu être enregistrée. Rien n’a
+    été modifié. ») sans rien écrire) ; jamais deux principaux ni aucun.
 - **Variantes d'isolation** :
-  - Deux sociétés qui créent leur premier établissement en même temps : chacune a le sien.
+  - Deux sociétés qui créent chacune un établissement en même temps : chacune garde son principal, et lui seul.
 
 ### `tests/Feature/Tenancy/ModifierUnEtablissementTest` · `test_parametres_dans_le_panneau_et_dans_l_espace_de_la_societe`
 
@@ -8625,6 +9221,10 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     l'espace de la société de B : une ligne hors de sa portée rend `page.introuvable` (« Page introuvable. »), HTTP
     404, la même réponse qu'un uuid qui n'existe pas ; dans sa portée, le refus d'autorisation du geste ; rien de B
     n'est écrit.
+- **Tests existants repris** :
+  - `tests/Feature/Filament/CoordonneesMagasinTest.php` · `test_un_vendeur_a_qui_le_responsable_coche_les_parametres_y_accede`
+  - `tests/Feature/Tenancy/MagasinEnLectureSeuleTest.php` · `test_un_envoi_en_file_ne_part_pas_si_la_societe_a_ete_suspendue_entre_temps`
+  - `tests/Feature/Tenancy/MagasinEnLectureSeuleTest.php` · `test_aucune_relance_automatique_pour_une_societe_suspendue_ou_non_validee`
 
 ### `tests/Feature/Tenancy/ModifierUnEtablissementTest` · `test_qui_modifie_quoi`
 
@@ -8665,6 +9265,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     l'espace de la société de B : une ligne hors de sa portée rend `page.introuvable` (« Page introuvable. »), HTTP
     404, la même réponse qu'un uuid qui n'existe pas ; dans sa portée, le refus d'autorisation du geste ; rien de B
     n'est écrit.
+- **Tests existants repris** :
+  - `tests/Feature/Filament/CoordonneesMagasinTest.php` · `test_une_reference_d_acheteur_trop_longue_est_refusee`
 
 ### `tests/Feature/Tenancy/ModifierUnEtablissementTest` · `test_code_d_un_autre_etablissement`
 
@@ -8684,6 +9286,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - AS envoie pour A1 le code `FDF` (pris) puis `ZZZ` (libre) : le même refus `refus.autorisation` (autorisation
     `acces_a_tous_les_etablissements`, « Votre compte n’a pas l’autorisation « Accès à tous les établissements de la
     société ». »), HTTP 403 les deux fois ; rien ne dit que `FDF` existe.
+- **Tests existants repris** :
+  - `tests/Feature/Filament/CoordonneesMagasinTest.php` · `test_les_coordonnees_restent_celles_du_magasin_actif`
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_un_autre_doublon_n_est_pas_attribue_au_code`
 
 ### `tests/Feature/Tenancy/ModifierUnEtablissementTest` · `test_code_definitif_des_le_premier_document`
 
@@ -8699,6 +9304,11 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Avant : permis, et l'aperçu des numéros (`FAC-LYO-2027-…`) suit le nouveau code ; après : refusé, le code
     verrouillé sur la fiche (écran C3), par le message que L21 ajoute au catalogue (Entrée : sa clé et son texte).
 - **Variantes d'isolation** : sans objet : le code ne lit que l'établissement visé.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_le_code_se_verrouille_au_premier_document_numerote`
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_un_premier_produit_ne_verrouille_pas_le_code`
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_le_premier_document_d_un_autre_magasin_ne_rend_pas_le_code_definitif`
+  - `tests/Feature/Tenancy/MagasinEnLectureSeuleTest.php` · `test_aucun_document_ne_s_envoie_plus`
 
 ### `tests/Feature/Tenancy/ModifierUnEtablissementTest` · `test_adresse_du_repertoire_hors_diffusion_partielle`
 
@@ -8787,10 +9397,13 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Données de départ** :
   - `JeuDIsolation` du module 1 (en tête de ce fichier) ; A1 en diffusion partielle (`diffusionPartielle()`), commune
     69381, code postal 69001, ville « Lyon », territoire `metropole`.
+  - A2 en diffusion partielle (`diffusionPartielle()`), commune 97209 (Fort-de-France), code postal 97234 tapé à sa
+    création, territoire `martinique`, au taux normal de TVA de son territoire, 8,5 %.
 - **Geste** : P envoie par `PATCH /societe/{societe}/etablissements/{etablissement}` (espace de la société) le code
   postal 97150 et la commune 97801 (Saint-Martin) ; puis la commune 97801 seule (le code postal 69001 gardé) ; puis le
   code postal 69002, la commune 69382 et la ville « Lyon » ; puis le code postal seul, la commune 69381 gardée :
-  97150, puis 20000, puis 69002 ; R envoie le code postal 97150 et la commune 97801 par le panneau.
+  97150, puis 20000, puis 69002 ; R envoie le code postal 97150 et la commune 97801 par le panneau. Pour A2, P envoie
+  la voie « 12 rue Victor Hugo » et le code postal 97200, puis le code postal 75001 seul.
 - **Résultat attendu** :
   - 97150 et 97801, par P comme par R : `refus.etablissements.commune_du_repertoire` (« La commune et la ville de
     l’établissement sont celles du répertoire Sirene : elles ne changent qu’avec son SIRET. Un déménagement dans une
@@ -8806,10 +9419,18 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     n’est pas dans le même territoire que la commune de l’établissement au répertoire Sirene. ») ; le code postal
     20000 seul : le même refus ; le code postal 69002 seul : gardé, une entrée `etablissement_modifie` au journal
     d'audit avec l'ancien et le nouveau code postal.
+  - A2 : la voie et le code postal 97200, du territoire de sa commune, sont gardés ; le code postal 75001 :
+    `refus.etablissements.commune_et_code_postal` (« Le code postal n’est pas dans le même territoire que la commune
+    de l’établissement au répertoire Sirene. ») ; A2 garde la voie, le code postal 97200, le territoire `martinique`
+    et le taux de 8,5 %.
   - Hors diffusion partielle, les mêmes envois : `refus.etablissements.adresse_du_repertoire` (« L’adresse, la commune
     et le code postal de l’établissement sont ceux du répertoire Sirene : ils ne se modifient pas ici. Un déménagement
     passe par un changement de SIRET. ») (`test_adresse_du_repertoire_hors_diffusion_partielle`).
 - **Variantes d'isolation** : sans objet : le territoire ne lit que l'établissement visé.
+- **Tests existants repris** :
+  - `tests/Feature/Filament/CoordonneesMagasinTest.php` · `test_une_page_ouverte_avant_la_correction_d_une_autre_personne_ne_l_efface_pas`
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_un_changement_d_adresse_qui_change_le_territoire_de_tva_est_refuse`
+  - `tests/Feature/Societe/TerritoireDuMagasinTest.php` · `test_un_etablissement_en_diffusion_partielle_prend_le_territoire_de_sa_commune`
 
 ### `tests/Feature/Tenancy/ModifierUnEtablissementTest` · `test_email_invalide`
 
@@ -8855,6 +9476,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - -1, 61, 30,5 et le texte : `refus.etablissements.delai_de_paiement` (« Le délai de paiement est de 0 à 60 jours.
     ») ; 0 et 60 : gardés.
 - **Variantes d'isolation** : sans objet : le délai ne lit que l'établissement visé.
+- **Tests existants repris** :
+  - `tests/Feature/Tenancy/MagasinEnLectureSeuleTest.php` · `test_un_paiement_ne_s_encaisse_plus`
 
 ### `tests/Feature/Tenancy/ModifierUnEtablissementTest` · `test_delais_de_relance_aux_bornes`
 
@@ -8871,6 +9494,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     délais de relance, de 1 à 365 jours, chacun plus long que le précédent. ») ; [7], cinq délais croissants, [365] :
     gardés.
 - **Variantes d'isolation** : sans objet : les relances ne lisent que l'établissement visé.
+- **Tests existants repris** :
+  - `tests/Feature/Tenancy/MagasinEnLectureSeuleTest.php` · `test_aucune_facture_ne_se_relance_plus_a_la_main`
+  - `tests/Feature/Tenancy/MagasinEnLectureSeuleTest.php` · `test_aucune_relance_automatique_n_est_envoyee`
 
 ### `tests/Feature/Tenancy/ModifierUnEtablissementTest` · `test_mention_obligatoire_de_500_caracteres_au_plus`
 
@@ -8905,6 +9531,13 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** :
   - Autre établissement : R, sur la fiche de A2 : `page.introuvable` (« Page introuvable. »), HTTP 404, la même
     réponse qu'un uuid qui n'existe pas, avant tout contrôle d'autorisation ; rien ne dit que la ligne existe.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/MagasinDeLaSocietePolicyTest.php` · `test_une_societe_en_lecture_seule_n_agit_plus_sur_ses_magasins`
+  - `tests/Feature/Filament/CoordonneesMagasinTest.php` · `test_ni_un_compte_de_cabinet_ni_un_magasin_ferme_ne_reglent_les_coordonnees`
+  - `tests/Feature/Tenancy/MagasinEnLectureSeuleTest.php` · `test_le_magasin_reste_consultable_et_l_annonce`
+  - `tests/Feature/Tenancy/MagasinEnLectureSeuleTest.php` · `test_un_magasin_actif_n_annonce_aucune_lecture_seule`
+  - `tests/Feature/Tenancy/MagasinEnLectureSeuleTest.php` · `test_le_vendeur_ferme_toujours_sa_caisse`
+  - `tests/Feature/Tenancy/MagasinEnLectureSeuleTest.php` · `test_la_cloture_automatique_traite_le_magasin`
 
 ### `tests/Feature/Tenancy/ModifierUnEtablissementTest` · `test_champ_inconnu_saisie_forgee`
 
@@ -8923,6 +9556,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     `refus.base.structure` (« Cette opération n’a pas pu être enregistrée. Rien n’a été modifié. »), HTTP 422), rien
     n'étant écrit ; aucun de ces champs ne se modifie par ce geste.
 - **Variantes d'isolation** : sans objet : la saisie forgée ne lit que l'établissement visé.
+- **Tests existants repris** :
+  - `tests/Feature/Tenancy/MagasinEnLectureSeuleTest.php` · `test_aucune_saisie_n_est_possible`
 
 ### `tests/Feature/Tenancy/CocherLesActivitesTest` · `test_proprietaire_et_administrateur_avec_l_acces_a_tous_cochent`
 
@@ -8977,6 +9612,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - A1 n'a plus aucune activité : permis (décision du coordinateur du 08/12/2026) ; A1 garde tout ce qu'a un
     établissement sans case (services, articles fabriqués sans stock, devis, factures, caisse, équipe…).
 - **Variantes d'isolation** : sans objet : les activités ne lisent que l'établissement visé.
+- **Tests existants repris** :
+  - `tests/Feature/Filament/EcransSelonLeTypeTest.php` · `test_sans_articles_la_caisse_les_devis_et_les_factures_n_ajoutent_que_des_services`
 
 ### `tests/Feature/Tenancy/CocherLesActivitesTest` · `test_objets_d_occasion_sans_revente_d_articles`
 
@@ -8993,6 +9630,13 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - `refus.etablissements.etablissements_occasion_avec_articles` (« « Objets d’occasion » demande aussi « Revente
     d’articles ». ») (la base refuse l'écriture) ; A1 et ses autorisations inchangés.
 - **Variantes d'isolation** : sans objet : les activités ne lisent que l'établissement visé.
+- **Tests existants repris** :
+  - `tests/Feature/Filament/EcransSelonLeTypeTest.php` · `test_sans_articles_la_navigation_n_a_ni_produits_ni_achats_ni_fournisseurs_ni_inventaire_ni_prix_de_vente`
+  - `tests/Feature/Filament/EcransSelonLeTypeTest.php` · `test_sans_articles_les_adresses_des_ecrans_d_articles_repondent_403`
+  - `tests/Feature/Filament/EcransSelonLeTypeTest.php` · `test_sans_articles_les_apercus_de_stock_n_apparaissent_pas`
+  - `tests/Feature/Filament/EcransSelonLeTypeTest.php` · `test_sans_articles_seules_les_natures_sans_biens_sont_proposees_et_acceptees_au_brouillon`
+  - `tests/Feature/Filament/EcransSelonLeTypeTest.php` · `test_sans_articles_le_service_n_a_pas_la_case_frais_accessoires`
+  - `tests/Feature/Filament/EcransSelonLeTypeTest.php` · `test_sans_articles_l_etat_de_la_verification_ne_parle_pas_d_achats`
 
 ### `tests/Feature/Tenancy/CocherLesActivitesTest` · `test_decocher_retire_les_cases_sans_objet`
 
@@ -9114,6 +9758,11 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Expert-comptable déclaré (L50 ajoute la variante) : EC de B tente la case d'un établissement de B dans l'espace de
     la société de B : une ligne hors de sa portée rend `page.introuvable` (« Page introuvable. »), HTTP 404, la même
     réponse qu'un uuid qui n'existe pas ; dans sa portée, le refus d'autorisation du geste ; rien de B n'est écrit.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/ProprietaireSansVenteTest.php` · `test_le_proprietaire_ne_vend_pas_par_livewire`
+  - `tests/Feature/Authorization/ProprietaireSansVenteTest.php` · `test_le_proprietaire_garde_la_consultation_la_cloture_du_jour_la_fermeture_d_une_caisse_la_contre_passation_et_l_envoi`
+  - `tests/Feature/Authorization/ProprietaireSansVenteTest.php` · `test_le_proprietaire_contre_passe_un_paiement_mais_n_enregistre_pas_le_bon_paiement`
+  - `tests/Feature/Authorization/ProprietaireSansVenteTest.php` · `test_le_proprietaire_note_une_preuve_d_exoneration_et_un_bordereau_de_detaxe`
 
 ### `tests/Feature/Tenancy/JeVendsMoiMemeIciTest` · `test_seul_le_proprietaire_pour_lui_meme`
 
@@ -9177,6 +9826,18 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     l'espace de la société de B : une ligne hors de sa portée rend `page.introuvable` (« Page introuvable. »), HTTP
     404, la même réponse qu'un uuid qui n'existe pas ; dans sa portée, le refus d'autorisation du geste ; rien de B
     n'est écrit.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/ProprietaireSansVenteConcurrenceTest.php` · `test_une_vente_et_la_transmission_de_la_propriete_au_vendeur_simultanees_ne_signent_jamais_une_vente_du_proprietaire`
+  - `tests/Feature/Authorization/ProprietaireSansVenteTest.php` · `test_le_proprietaire_n_a_aucune_autorisation_de_vente_dans_aucun_de_ses_magasins`
+  - `tests/Feature/Authorization/ProprietaireSansVenteTest.php` · `test_le_proprietaire_n_ouvre_pas_la_caisse_et_n_a_pas_de_caisse_personnelle`
+  - `tests/Feature/Authorization/ProprietaireSansVenteTest.php` · `test_le_proprietaire_ne_voit_aucun_bouton_de_vente_a_l_ecran`
+  - `tests/Feature/Authorization/ProprietaireSansVenteTest.php` · `test_le_proprietaire_ne_vend_pas_par_l_action_appelee_directement`
+  - `tests/Feature/Authorization/ProprietaireSansVenteTest.php` · `test_une_demande_fabriquee_au_nom_du_proprietaire_est_refusee`
+  - `tests/Feature/Authorization/ProprietaireSansVenteTest.php` · `test_le_proprietaire_n_utilise_pas_un_bon_d_avoir_sur_un_ticket_impaye`
+  - `tests/Feature/Authorization/ProprietaireSansVenteTest.php` · `test_le_proprietaire_fait_les_avoirs_et_les_devis`
+  - `tests/Feature/Authorization/ProprietaireSansVenteTest.php` · `test_la_base_refuse_une_vente_ou_un_encaissement_signe_au_nom_du_proprietaire`
+  - `tests/Feature/Authorization/ProprietaireSansVenteTest.php` · `test_la_base_refuse_une_facture_ou_un_paiement_au_nom_du_proprietaire_mais_pas_sa_contre_passation_ni_son_avoir`
+  - `tests/Feature/Authorization/ProprietaireSansVenteTest.php` · `test_chaque_autorisation_du_registre_est_classee_vente_ou_hors_vente`
 
 ### `tests/Feature/Tenancy/FermerUnEtablissementTest` · `test_proprietaire_ferme_temporairement_ou_pour_cessation`
 
@@ -9215,6 +9876,26 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     l'espace de la société de B : une ligne hors de sa portée rend `page.introuvable` (« Page introuvable. »), HTTP
     404, la même réponse qu'un uuid qui n'existe pas ; dans sa portée, le refus d'autorisation du geste ; rien de B
     n'est écrit.
+- **Tests existants repris** :
+  - `tests/Feature/Filament/EcranOuvertAvantLaFermetureTest.php` · `test_un_formulaire_envoye_par_le_navigateur_apres_la_fermeture_revient_au_tableau_de_bord_qui_dit_pourquoi`
+  - `tests/Feature/Societe/FermerEtRouvrirMagasinConcurrenceTest.php` · `test_une_vente_simultanee_a_la_fermeture_est_faite_avant_ou_refusee_apres`
+  - `tests/Feature/Societe/FermerEtRouvrirMagasinConcurrenceTest.php` · `test_une_creation_d_achat_qui_attendait_la_fermeture_est_refusee`
+  - `tests/Feature/Societe/FermerEtRouvrirMagasinConcurrenceTest.php` · `test_une_reouverture_qui_attendait_la_cession_d_un_magasin_ferme_est_refusee`
+  - `tests/Feature/Societe/FermerEtRouvrirMagasinConcurrenceTest.php` · `test_une_reouverture_avant_la_validation_simultanee_a_la_saisie_du_code_met_le_magasin_en_activite`
+  - `tests/Feature/Societe/FermerEtRouvrirMagasinConcurrenceTest.php` · `test_une_validation_d_achat_qui_attendait_la_cession_est_refusee`
+  - `tests/Feature/Societe/FermerEtRouvrirMagasinConcurrenceTest.php` · `test_une_correction_d_achat_valide_qui_attendait_la_cession_est_refusee`
+  - `tests/Feature/Societe/FermerEtRouvrirMagasinTest.php` · `test_la_fermeture_exige_l_autorisation_dans_la_portee_et_le_mot_de_passe`
+  - `tests/Feature/Societe/FermerEtRouvrirMagasinTest.php` · `test_la_fermeture_cloture_les_journees_en_attente_et_s_inscrit_au_jet_270`
+  - `tests/Feature/Societe/FermerEtRouvrirMagasinTest.php` · `test_aucun_ticket_z_n_est_produit_pour_les_jours_de_fermeture`
+  - `tests/Feature/Societe/FermerEtRouvrirMagasinTest.php` · `test_fermer_et_rouvrir_le_meme_jour_ne_produit_qu_un_z_et_reprend_les_ventes_le_lendemain`
+  - `tests/Feature/Societe/FermerEtRouvrirMagasinTest.php` · `test_la_reouverture_d_un_siret_ferme_a_l_insee_est_refusee`
+  - `tests/Feature/Societe/FermerEtRouvrirMagasinTest.php` · `test_les_evenements_de_fermeture_et_de_reouverture_sont_emis_pour_les_abonnements`
+  - `tests/Feature/Societe/FermerEtRouvrirMagasinTest.php` · `test_ni_un_responsable_ni_un_compte_de_cabinet_ne_ferment_ne_rouvrent_ni_ne_cedent_un_magasin`
+  - `tests/Feature/Societe/FermerEtRouvrirMagasinTest.php` · `test_la_fermeture_ferme_d_office_les_caisses_personnelles_et_garde_l_equipe`
+  - `tests/Feature/Societe/FermerEtRouvrirMagasinTest.php` · `test_les_comptes_d_un_magasin_cede_ou_ferme_pour_cessation_sont_gardes`
+  - `tests/Feature/Societe/FermerEtRouvrirMagasinTest.php` · `test_une_vente_faite_avant_le_verrou_du_registre_entre_dans_le_releve_ferme_d_office`
+  - `tests/Feature/Societe/FermerEtRouvrirMagasinTest.php` · `test_avant_la_validation_la_reouverture_d_un_siret_ferme_a_l_insee_est_refusee`
+  - `tests/Feature/Societe/FermerEtRouvrirMagasinTest.php` · `test_un_magasin_ferme_temporairement_se_cede_sans_etre_rouvert_ni_recontrole_au_repertoire_sirene`
 
 ### `tests/Feature/Tenancy/FermerUnEtablissementTest` · `test_etablissement_deja_ferme`
 
@@ -9230,6 +9911,13 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - `refus.etablissements.deja_ferme` (« Cet établissement est déjà fermé. ») ; le motif reste `temporaire` (la base
     refuse aussi de changer le motif d'un établissement fermé).
 - **Variantes d'isolation** : sans objet : la fermeture ne lit que l'établissement visé.
+- **Tests existants repris** :
+  - `tests/Feature/Filament/EcranOuvertAvantLaFermetureTest.php` · `test_un_bouton_confirme_apres_la_fermeture_du_magasin_est_refuse_et_le_dit`
+  - `tests/Feature/Filament/EcranOuvertAvantLaFermetureTest.php` · `test_un_formulaire_enregistre_apres_la_fermeture_du_magasin_est_refuse_et_le_dit`
+  - `tests/Feature/Societe/FermerEtRouvrirMagasinTest.php` · `test_un_magasin_ferme_passe_en_lecture_seule_et_ne_produit_plus_de_ticket_z`
+  - `tests/Feature/Societe/FermerEtRouvrirMagasinTest.php` · `test_un_magasin_suspendu_peut_etre_ferme_et_reste_suspendu`
+  - `tests/Feature/Societe/GestesPendantLaFermetureConcurrenceTest.php` · `test_un_geste_simultane_a_la_fermeture_du_magasin_passe_avant_elle_ou_est_refuse_apres`
+  - `tests/Feature/Societe/GestesPendantLaFermetureConcurrenceTest.php` · `test_un_geste_commence_dans_le_magasin_ferme_est_refuse_avant_sa_reouverture_comme_apres`
 
 ### `tests/Feature/Tenancy/RouvrirUnEtablissementTest` · `test_proprietaire_rouvre_apres_le_controle_au_repertoire`
 
@@ -9274,6 +9962,12 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     l'espace de la société de B : une ligne hors de sa portée rend `page.introuvable` (« Page introuvable. »), HTTP
     404, la même réponse qu'un uuid qui n'existe pas ; dans sa portée, le refus d'autorisation du geste ; rien de B
     n'est écrit.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/FermerEtRouvrirMagasinTest.php` · `test_la_reouverture_reprend_le_meme_registre_les_memes_series_et_les_memes_grands_totaux`
+  - `tests/Feature/Societe/FermerEtRouvrirMagasinTest.php` · `test_le_premier_ticket_z_apres_la_reouverture_est_celui_du_premier_jour_non_cloture`
+  - `tests/Feature/Societe/FermerEtRouvrirMagasinTest.php` · `test_la_reouverture_attend_la_confirmation_sirene_si_l_insee_ne_repond_pas`
+  - `tests/Feature/Societe/FermerEtRouvrirMagasinTest.php` · `test_une_reouverture_ne_leve_jamais_la_suspension_de_l_editeur`
+  - `tests/Feature/Societe/FermerEtRouvrirMagasinTest.php` · `test_une_reouverture_dont_le_siret_change_pendant_le_controle_sirene_est_refusee`
 
 ### `tests/Feature/Tenancy/RouvrirUnEtablissementTest` · `test_controles_de_piliqi_avant_la_lecture_du_repertoire`
 
@@ -9324,6 +10018,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Résultat attendu** :
   - `refus.etablissements.pas_ferme` (« Cet établissement n’est pas fermé. ») ; aucune seconde période ouverte.
 - **Variantes d'isolation** : sans objet : la réouverture ne lit que l'établissement visé.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/FermerEtRouvrirMagasinConcurrenceTest.php` · `test_un_choix_d_etablissement_principal_qui_attendait_la_cession_est_refuse`
+  - `tests/Feature/Societe/FermerEtRouvrirMagasinTest.php` · `test_un_magasin_rouvert_avant_la_validation_entre_en_activite_a_la_validation`
 
 ### `tests/Feature/Tenancy/RouvrirUnEtablissementTest` · `test_etablissement_cede_ne_se_rouvre_pas`
 
@@ -9339,6 +10036,12 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Résultat attendu** :
   - `refus.etablissements.ne_se_rouvre_pas` (« Cet établissement ne se rouvre pas. ») ; A2 reste cédé.
 - **Variantes d'isolation** : sans objet : la réouverture ne lit que l'établissement visé.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/FermerEtRouvrirMagasinTest.php` · `test_un_magasin_cede_ne_se_rouvre_pas`
+  - `tests/Feature/Societe/FermerEtRouvrirMagasinTest.php` · `test_un_magasin_cede_perd_l_indication_d_etablissement_principal`
+  - `tests/Feature/Societe/FermerEtRouvrirMagasinTest.php` · `test_avant_la_validation_un_magasin_ferme_se_rouvre_sans_periode_d_activite_et_ne_se_cede_pas`
+  - `tests/Feature/Societe/FermerEtRouvrirMagasinTest.php` · `test_un_magasin_cede_ne_se_ferme_ni_ne_se_cede_plus`
+  - `tests/Feature/Societe/FermerEtRouvrirMagasinTest.php` · `test_un_magasin_cede_le_reste_meme_par_une_ecriture_directe`
 
 ### `tests/Feature/Tenancy/CederUnEtablissementTest` · `test_seul_le_proprietaire_cede_une_societe_validee`
 
@@ -9364,6 +10067,13 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Compte d'un cabinet (L46 ajoute la variante) : CP et CS du cabinet C, lié à A, tentent la cession de A2 sur une
     ligne de A depuis l'espace du cabinet : `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse
     qu'un uuid qui n'existe pas ; aucun compte d'un cabinet n'ouvre l'espace de la société ni un établissement de A.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/FermerEtRouvrirMagasinTest.php` · `test_une_fermeture_pour_cession_sort_le_stock_au_cout_moyen_et_remet_la_valeur_hors_taxe`
+  - `tests/Feature/Societe/FermerEtRouvrirMagasinTest.php` · `test_seul_le_proprietaire_cede_un_magasin_en_retapant_son_nom`
+  - `tests/Feature/Societe/FermerEtRouvrirMagasinTest.php` · `test_une_reouverture_sans_reponse_de_l_insee_garde_l_adresse_enregistree_par_la_societe`
+  - `tests/Feature/Societe/FermerEtRouvrirMagasinTest.php` · `test_une_reouverture_pendant_laquelle_la_societe_passe_en_lecture_seule_est_refusee`
+  - `tests/Feature/Societe/FermerEtRouvrirMagasinTest.php` · `test_seul_le_proprietaire_cede_un_magasin_ferme_en_retapant_son_nom`
+  - `tests/Feature/Societe/FermerEtRouvrirMagasinTest.php` · `test_un_magasin_ferme_avant_la_validation_se_cede_une_fois_la_societe_validee`
 
 ### `tests/Feature/Tenancy/ChangerLeSiretTest` · `test_changement_de_siret_controle_au_repertoire`
 
@@ -9461,6 +10171,18 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Les territoires de la TVA (métropole, Corse, Guadeloupe, Martinique, La Réunion) demandent le régime de TVA de la
     société ; les cinq autres non.
 - **Variantes d'isolation** : sans objet : le territoire ne lit que l'entrée lue.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/TerritoireDuMagasinTest.php` · `test_la_creation_fixe_le_territoire_lu_a_la_commune_de_l_etablissement`
+  - `tests/Feature/Societe/TerritoireDuMagasinTest.php` · `test_la_reprise_du_controle_fixe_le_territoire_et_l_inscrit_au_journal_des_evenements`
+  - `tests/Feature/Societe/TerritoireDuMagasinTest.php` · `test_la_base_et_le_modele_refusent_de_changer_un_territoire_fixe`
+  - `tests/Feature/Societe/TerritoireDuMagasinTest.php` · `test_l_editeur_corrige_un_territoire_mal_lu_avant_le_premier_document_numerote_et_jamais_apres`
+  - `tests/Feature/Societe/TerritoireDuMagasinTest.php` · `test_l_alerte_d_un_territoire_lu_ailleurs_ne_propose_que_la_suite_possible`
+  - `tests/Feature/Societe/TerritoireDuMagasinTest.php` · `test_un_magasin_verifie_a_toujours_un_territoire`
+  - `tests/Unit/TerritoireTest.php` · `test_le_territoire_se_lit_au_code_commune`
+  - `tests/Unit/TerritoireTest.php` · `test_le_territoire_se_deduit_du_pays_et_du_code_postal`
+  - `tests/Unit/TerritoireTest.php` · `test_sans_code_commune_ni_code_postal_le_territoire_est_inconnu`
+  - `tests/Unit/TerritoireTest.php` · `test_chaque_territoire_donne_son_territoire_de_tva_et_son_taux`
+  - `tests/Unit/TerritoireTest.php` · `test_le_departement_d_outre_mer_se_deduit_du_territoire`
 
 ### `tests/Feature/Tenancy/TerritoireDUnEtablissementTest` · `test_collectivites_entrent_dans_piliqi_avec_leurs_limites`
 
@@ -9508,6 +10230,12 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     » sur A1 rend `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas.
   - Autre société : P de B vise l'écart d'un établissement de A par son uuid : `page.introuvable` (« Page introuvable.
     »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; rien de A n'est écrit ni lu.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/ReverifierSireneTest.php` · `test_la_reverification_mensuelle_ne_rend_pas_a_une_societe_validee_ce_qu_elle_a_vide`
+  - `tests/Feature/Societe/ReverifierSireneTest.php` · `test_la_reprise_demandee_par_le_proprietaire_connecte_s_inscrit_au_nom_du_systeme`
+  - `tests/Feature/Societe/ReverifierSireneTest.php` · `test_une_adresse_ou_une_categorie_differente_se_signale_au_proprietaire_et_a_l_editeur`
+  - `tests/Feature/Societe/ReverifierSireneTest.php` · `test_un_controle_repris_ne_vaut_pas_pour_un_siret_corrige_pendant_la_consultation`
+  - `tests/Feature/Societe/ReverifierSireneTest.php` · `test_un_demenagement_pendant_la_reverification_mensuelle_ne_signale_aucun_ecart`
 
 ### `tests/Feature/Tenancy/ControleAuRepertoireTest` · `test_code_d_activite_garde_tel_que_le_repertoire_le_donne`
 
@@ -9534,6 +10262,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Le code ne bloque que le cabinet (69.20Y ou 69.20Z exigé) ; une activité exonérée de TVA affiche « Déclarez son
     motif dans les paramètres fiscaux. ».
 - **Variantes d'isolation** : sans objet : le code ne lit que l'entrée lue.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/ReverifierSireneTest.php` · `test_la_categorie_juridique_suit_le_repertoire_sans_changer_la_forme_d_une_societe_validee`
 
 ### `tests/Feature/Tenancy/LimitesConnuesTest` · `test_limites_connues_dites_a_la_creation`
 
@@ -9603,6 +10333,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     jamais.
 - **Variantes d'isolation** :
   - Ce test est lui-même la variante : le refus ne révèle rien de A à un tiers.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/InscriptionSocieteTest.php` · `test_un_siren_deja_pris_est_refuse_par_le_seul_message_qui_ne_revele_rien`
+  - `tests/Feature/Societe/InscriptionSocieteTest.php` · `test_la_confirmation_d_un_siren_pris_depuis_la_demande_est_refusee_sans_rien_reveler`
 
 ### `tests/Feature/Inscription/InscrireUneSocieteConcurrenceTest` · `test_deux_inscriptions_du_meme_siren`
 
@@ -9618,6 +10351,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     aucune erreur technique.
 - **Variantes d'isolation** :
   - Deux SIREN différents en même temps : deux sociétés.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/InscriptionConcurrenceTest.php` · `test_deux_inscriptions_simultanees_du_meme_siren_n_en_creent_qu_une`
 
 ### `tests/Feature/Tenancy/SirenFigeTest` · `test_siren_ne_change_jamais`
 
@@ -9656,6 +10391,26 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     `Indian/Reunion`, `America/Cayenne`, `Indian/Mayotte`, `America/Marigot`, `America/St_Barthelemy`,
     `America/Miquelon` (dix territoires, quand `cahier/5` L02 n'en écrit encore que cinq).
 - **Variantes d'isolation** : sans objet : le calendrier ne lit aucune donnée d'une société.
+- **Tests existants repris** :
+  - `tests/Feature/Calendrier/HeureLocaleTest.php` · `test_un_magasin_de_la_martinique_vend_a_20_heures_au_jour_local_et_cloture_a_minuit_local`
+  - `tests/Feature/Calendrier/HeureLocaleTest.php` · `test_la_caisse_de_la_martinique_refuse_toute_vente_apres_sa_cloture_jusqu_a_minuit_local`
+  - `tests/Feature/Calendrier/HeureLocaleTest.php` · `test_un_magasin_de_la_reunion_numerote_sur_la_nouvelle_annee_des_minuit_local`
+  - `tests/Feature/Calendrier/HeureLocaleTest.php` · `test_une_vente_du_31_decembre_a_21_heures_en_guadeloupe_reste_dans_l_annee_qui_finit`
+  - `tests/Feature/Calendrier/HeureLocaleTest.php` · `test_un_reglement_recu_le_jour_local_est_accepte_et_le_lendemain_local_refuse`
+  - `tests/Feature/Calendrier/HeureLocaleTest.php` · `test_la_consultation_vies_et_le_delai_des_preuves_comptent_le_jour_local`
+  - `tests/Feature/Calendrier/HeureLocaleTest.php` · `test_les_apercus_le_dernier_achat_et_les_releves_comptent_le_jour_local`
+  - `tests/Feature/Calendrier/HeureLocaleTest.php` · `test_les_listes_d_un_magasin_ne_relisent_pas_son_territoire_a_chaque_ligne`
+  - `tests/Feature/Calendrier/IsolationDesCalendriersTest.php` · `test_un_passage_horaire_ne_clot_que_les_magasins_dont_le_minuit_est_passe`
+  - `tests/Feature/Calendrier/IsolationDesCalendriersTest.php` · `test_le_calendrier_d_un_document_est_celui_de_son_magasin_et_jamais_celui_du_contexte`
+  - `tests/Feature/Calendrier/NuitDeParisTest.php` · `test_une_vente_apres_minuit_a_paris_appartient_a_la_journee_de_paris`
+  - `tests/Feature/Calendrier/NuitDeParisTest.php` · `test_la_caisse_refuse_une_vente_apres_la_cloture_du_jour_de_paris`
+  - `tests/Feature/Calendrier/NuitDeParisTest.php` · `test_les_apercus_de_la_semaine_du_mois_et_de_l_annee_commencent_a_minuit_de_paris`
+  - `tests/Unit/CalendrierTest.php` · `test_l_annee_de_paris_change_a_minuit_de_paris_le_31_decembre`
+  - `tests/Unit/CalendrierTest.php` · `test_chaque_territoire_a_son_fuseau`
+  - `tests/Unit/CalendrierTest.php` · `test_le_jour_et_l_annee_des_antilles_changent_a_minuit_des_antilles`
+  - `tests/Unit/CalendrierTest.php` · `test_le_jour_et_l_annee_de_la_reunion_changent_a_minuit_de_la_reunion`
+  - `tests/Unit/CalendrierTest.php` · `test_l_iso8601_porte_le_decalage_du_territoire`
+  - `tests/Unit/CalendrierTest.php` · `test_le_libelle_de_l_heure_nomme_le_territoire`
 
 ### `tests/Unit/Calendrier/CalendrierDesTerritoiresTest` · `test_saint_pierre_et_miquelon_change_d_heure_aux_dates_de_l_amerique_du_nord`
 
@@ -9673,6 +10428,18 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     de 23 et de 25 heures justes ; « (heure d'été) » et « (heure d'hiver) » pour 01:00 à 01:59 le premier dimanche de
     novembre à Saint-Pierre, pour 02:00 à 02:59 le dernier dimanche d'octobre à Paris.
 - **Variantes d'isolation** : sans objet : le calendrier ne lit aucune donnée d'une société.
+- **Tests existants repris** :
+  - `tests/Feature/Calendrier/HeureRepeteeTest.php` · `test_les_essais_de_connexion_du_premier_passage_comptent_dans_la_fenetre_d_une_heure`
+  - `tests/Feature/Calendrier/HeureRepeteeTest.php` · `test_le_journal_des_evenements_dit_l_heure_d_ete_ou_d_hiver_pendant_l_heure_repetee`
+  - `tests/Feature/Calendrier/HeuresDeLaSocieteTest.php` · `test_le_verificateur_nomme_l_heure_d_un_magasin_d_outre_mer_dans_son_rapport`
+  - `tests/Unit/CalendrierTest.php` · `test_le_jour_de_paris_change_a_minuit_de_paris_en_ete_et_en_hiver`
+  - `tests/Unit/CalendrierTest.php` · `test_les_bornes_d_un_jour_font_25_heures_le_25_octobre_et_23_heures_le_28_mars`
+  - `tests/Unit/CalendrierTest.php` · `test_les_deux_passages_de_l_heure_repetee_ont_le_meme_jour_et_des_instants_distincts`
+  - `tests/Unit/CalendrierTest.php` · `test_un_decalage_en_jours_garde_l_heure_de_paris_a_travers_un_changement_d_heure`
+  - `tests/Unit/CalendrierTest.php` · `test_un_jour_outre_mer_dure_toujours_24_heures`
+  - `tests/Unit/CalendrierTest.php` · `test_aucune_heure_n_est_repetee_ni_sautee_outre_mer`
+  - `tests/Unit/CalendrierTest.php` · `test_un_decalage_en_jours_outre_mer_garde_l_heure_locale`
+  - `tests/Unit/CalendrierTest.php` · `test_l_heure_murale_d_un_instant_est_celle_du_calendrier`
 
 ### `tests/Unit/Calendrier/CalendrierDesTerritoiresTest` · `test_societe_et_journal_a_l_heure_de_paris`
 
@@ -9689,6 +10456,36 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Le journal d'audit, l'e-mail et la société suivent l'heure de Paris (03:30) ; une page qui montre des heures de
     plusieurs calendriers prend Paris pour référence et nomme l'autre heure : « 21:30 (heure de la Martinique) ».
 - **Variantes d'isolation** : sans objet : l'heure ne lit que l'établissement de la ligne.
+- **Tests existants repris** :
+  - `tests/Feature/Calendrier/HeureLocaleTest.php` · `test_une_societe_avec_un_magasin_a_paris_et_un_en_guadeloupe_suit_deux_calendriers`
+  - `tests/Feature/Calendrier/HeureLocaleTest.php` · `test_le_journal_des_evenements_et_son_export_nomment_l_heure_du_territoire`
+  - `tests/Feature/Calendrier/HeureLocaleTest.php` · `test_la_connexion_precedente_s_affiche_a_l_heure_du_compte`
+  - `tests/Feature/Calendrier/HeureRepeteeTest.php` · `test_un_code_de_courrier_expire_trente_jours_apres_son_envoi_a_la_meme_heure_de_paris`
+  - `tests/Feature/Calendrier/HeuresDeLaSocieteTest.php` · `test_les_caisses_de_la_societe_montrent_chaque_magasin_a_son_jour_et_a_son_heure`
+  - `tests/Feature/Calendrier/HeuresDeLaSocieteTest.php` · `test_les_factures_a_encaisser_de_la_societe_comptent_le_retard_au_jour_de_chaque_magasin`
+  - `tests/Feature/Calendrier/HeuresDeLaSocieteTest.php` · `test_les_heures_de_la_societe_restent_a_l_heure_de_paris_et_celles_d_un_magasin_d_outre_mer_sont_nommees`
+  - `tests/Feature/Calendrier/IsolationDesCalendriersTest.php` · `test_les_caisses_de_la_societe_ne_lisent_que_les_magasins_de_la_portee_quel_que_soit_leur_fuseau`
+  - `tests/Feature/Calendrier/NuitDeParisTest.php` · `test_la_cloture_automatique_clot_la_journee_de_paris_qui_vient_de_finir`
+  - `tests/Feature/Calendrier/NuitDeParisTest.php` · `test_un_magasin_ferme_la_nuit_cloture_la_journee_de_paris`
+  - `tests/Feature/Calendrier/NuitDeParisTest.php` · `test_une_caisse_personnelle_fermee_d_office_couvre_la_journee_de_paris`
+  - `tests/Feature/Calendrier/NuitDeParisTest.php` · `test_un_paiement_recu_le_jour_de_paris_est_accepte_la_nuit`
+  - `tests/Feature/Calendrier/NuitDeParisTest.php` · `test_l_echeance_et_le_retard_se_comptent_en_jours_de_paris`
+  - `tests/Feature/Calendrier/NuitDeParisTest.php` · `test_les_relances_comptent_les_jours_depuis_la_derniere_relance_en_jours_de_paris`
+  - `tests/Feature/Calendrier/NuitDeParisTest.php` · `test_un_devis_expire_le_lendemain_de_sa_validite_a_paris`
+  - `tests/Feature/Calendrier/NuitDeParisTest.php` · `test_les_huit_series_de_numeros_prennent_l_annee_de_paris`
+  - `tests/Feature/Calendrier/NuitDeParisTest.php` · `test_le_pied_des_e_mails_porte_l_annee_de_paris`
+  - `tests/Feature/Calendrier/NuitDeParisTest.php` · `test_la_consultation_vies_compte_pour_son_jour_de_paris`
+  - `tests/Feature/Calendrier/NuitDeParisTest.php` · `test_le_delai_des_preuves_d_exoneration_se_compte_en_jours_de_paris`
+  - `tests/Feature/Calendrier/NuitDeParisTest.php` · `test_le_filtre_du_journal_des_evenements_compte_les_jours_de_paris`
+  - `tests/Feature/Calendrier/NuitDeParisTest.php` · `test_la_limite_de_comptes_crees_par_jour_compte_les_jours_de_paris`
+  - `tests/Feature/Calendrier/NuitDeParisTest.php` · `test_l_e_reporting_et_les_periodes_d_activite_comptent_les_jours_de_paris`
+  - `tests/Feature/Calendrier/NuitDeParisTest.php` · `test_le_pdf_d_une_vente_a_0_h_30_a_paris_porte_la_date_de_paris`
+  - `tests/Feature/Calendrier/NuitDeParisTest.php` · `test_les_choix_de_date_proposent_le_jour_de_paris`
+  - `tests/Feature/Calendrier/NuitDeParisTest.php` · `test_le_dernier_achat_d_un_client_s_affiche_au_jour_de_paris`
+  - `tests/Unit/CalendrierTest.php` · `test_une_heure_de_paris_inexistante_ou_repetee_est_refusee`
+  - `tests/Unit/CalendrierTest.php` · `test_l_affichage_et_l_iso8601_portent_l_heure_et_le_decalage_de_paris`
+  - `tests/Unit/CalendrierTest.php` · `test_une_heure_repetee_porte_dans_un_journal_la_mention_de_l_heure_d_ete_ou_d_hiver`
+  - `tests/Unit/CalendrierTest.php` · `test_l_affichage_hors_du_magasin_nomme_l_heure_sauf_a_paris`
 
 ### `tests/Feature/Audit/HeureRepeteeTest` · `test_mention_dans_les_journaux_et_nulle_part_ailleurs`
 
@@ -9704,6 +10501,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Le journal montre « 02:30 (heure d'été) » puis « 02:30 (heure d'hiver) » ; aucun autre affichage n'ajoute la
     mention.
 - **Variantes d'isolation** : sans objet : la mention ne lit que l'entrée affichée.
+- **Tests existants repris** :
+  - `tests/Feature/Calendrier/HeureRepeteeTest.php` · `test_un_devis_emis_au_premier_passage_part_quand_l_envoi_est_demande_au_second`
+  - `tests/Feature/Calendrier/HeureRepeteeTest.php` · `test_les_releves_et_les_journaux_se_trient_dans_l_ordre_reel_des_deux_passages`
 
 ### `tests/Unit/Calendrier/ContenuSigneTest` · `test_dates_avec_leur_decalage_et_horodatage_utc`
 
@@ -9718,6 +10518,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Les dates gardent le décalage de leur calendrier (« 2027-06-15T20:00:00-04:00 ») et l'horodatage est en UTC ; la
     vérification d'une signature ne dépend pas du fuseau du serveur.
 - **Variantes d'isolation** : sans objet : le contenu ne lit que sa ligne.
+- **Tests existants repris** :
+  - `tests/Feature/Calendrier/ContenuSigneDeReferenceTest.php` · `test_le_contenu_signe_d_un_magasin_d_outre_mer_porte_le_decalage_et_le_jour_de_son_territoire`
 
 ### `tests/Feature/Audit/JournalDAuditTest` · `test_chaque_geste_du_module_1_inscrit_avant_et_apres`
 
@@ -9745,6 +10547,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     la même réponse qu'un uuid qui n'existe pas ; le journal de B ne montre jamais une entrée de A.
   - Autre établissement : le journal n'est lu que par le propriétaire, qui voit toutes les chaînes ; un
     administrateur, un responsable, un vendeur et un observateur ne l'ouvrent pas (`GestesDuProprietaireTest`).
+- **Tests existants repris** :
+  - `tests/Feature/Societe/JournalAuditResourceTest.php` · `test_les_entrees_de_l_expert_comptable_de_la_societe_nomment_leur_objet`
 
 ### `tests/Feature/Audit/JournalDAuditTest` · `test_journal_du_cabinet_et_evenements_de_liaison`
 
@@ -9762,6 +10566,11 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** :
   - Compte d'un cabinet : CS, membre de C, n'ouvre pas le journal du cabinet entier : `refus.autorisation`
     (autorisation `proprietaire`, « Votre compte n’a pas l’autorisation « Propriétaire de la société ». »), HTTP 403.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/JournalAuditResourceTest.php` · `test_le_proprietaire_d_un_cabinet_consulte_le_journal_de_son_cabinet_et_pas_un_collaborateur`
+  - `tests/Feature/Societe/JournalAuditResourceTest.php` · `test_le_journal_du_cabinet_ne_nomme_pas_la_personne_d_une_societe_qui_refuse_sa_demande`
+  - `tests/Feature/Societe/JournalAuditResourceTest.php` · `test_l_expert_comptable_de_la_societe_n_ouvre_jamais_le_journal_d_audit`
+  - `tests/Feature/Societe/JournalAuditTest.php` · `test_aucun_secret_ni_code_n_entre_jamais_au_journal`
 
 ### `tests/Feature/Audit/JournalDAuditTest` · `test_echanges_des_interfaces_exterieures_dans_un_journal_a_part`
 
@@ -9776,6 +10585,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Chaque échange (date, contenu envoyé, réponse) est dans le journal des échanges, pas au journal d'audit ; le rejeu
     n'écrit aucun doublon (même clé d'échange).
 - **Variantes d'isolation** : sans objet : l'échange ne lit que la société contrôlée.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/JournalAuditResourceTest.php` · `test_le_journal_d_une_autre_societe_ne_se_lit_jamais`
+  - `tests/Feature/Societe/JournalAuditTest.php` · `test_un_echec_d_ecriture_du_journal_annule_l_action`
 
 ### `tests/Feature/Audit/JournalDAuditTest` · `test_conservation_par_categorie`
 
@@ -9793,6 +10605,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     de la société : 5 ans après la fin de la relation ; opérations : 10 ans) ; aucune donnée personnelle inutile n'y
     est écrite (ni adresse IP ni navigateur, gardés à part dans `traces_audit`).
 - **Variantes d'isolation** : sans objet : l'échéance ne lit que l'entrée.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/JournalAuditResourceTest.php` · `test_la_fin_de_conservation_d_une_entree_de_la_verification_suit_le_reglage_puis_la_date_de_la_societe`
+  - `tests/Feature/Societe/JournalAuditTest.php` · `test_les_entrees_de_la_gestion_des_acces_s_effacent_apres_cinq_ans`
 
 ### `tests/Feature/Audit/ChaineDuJournalTest` · `test_empreinte_avec_la_cle_de_production_et_son_identifiant`
 
@@ -9816,6 +10631,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Autre établissement : une entrée de A1 insérée dans la chaîne de A2 est trouvée et nommée par la vérification.
   - Autre société : les chaînes de A et de B sont indépendantes ; une entrée de B ne s'insère jamais dans une chaîne
     de A.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/JournalAuditTest.php` · `test_une_societe_inconnue_ou_un_texte_qui_n_est_ni_un_identifiant_ni_un_uuid_est_refuse`
+  - `tests/Feature/Societe/JournalAuditTest.php` · `test_la_rotation_de_la_cle_garde_les_anciennes_entrees_verifiables`
 
 ### `tests/Feature/Audit/InscrireAuJournalConcurrenceTest` · `test_deux_inscriptions_dans_la_meme_chaine`
 
@@ -9975,6 +10793,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Essai aussitôt, puis 30 secondes et 2 minutes plus tard ; après le dernier, l'abandon est inscrit, sa cause dite
     en clair (en français) et P prévenu.
 - **Variantes d'isolation** : sans objet : l'envoi ne lit que sa demande.
+- **Tests existants repris** :
+  - `tests/Unit/CauseDEchecDEnvoiTest.php` · `test_chaque_erreur_du_transport_se_classe_par_sa_cause`
 
 ### `tests/Feature/Emails/EnvoiDesEmailsTest` · `test_plafonds_du_cabinet`
 
@@ -9990,6 +10810,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Le 61e de CS attend ; le 201e de C attend ; une seule relance par jour et par question.
 - **Variantes d'isolation** :
   - Les e-mails d'un cabinet ne comptent jamais dans les plafonds de ses clients.
+- **Tests existants repris** :
+  - `tests/Feature/Courriels/EnvoisImmediatsTest.php` · `test_l_invitation_d_un_cabinet_dit_que_son_e_mail_n_est_pas_parti`
 
 ### `tests/Feature/Emails/EnvoiDesEmailsTest` · `test_e_mail_demande_ne_part_que_si_le_droit_reste`
 
@@ -10005,6 +10827,22 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** :
   - Autre établissement : la personne de V reçoit un nouveau compte dans A2 et son compte de A1 est retiré : l'e-mail
     demandé par le compte de A1 ne part pas.
+- **Tests existants repris** :
+  - `tests/Feature/Courriels/CourrielsReelsTest.php` · `test_chaque_e_mail_de_piliqi_arrive_dans_la_boite_de_test`
+  - `tests/Feature/Courriels/DelaiDEnvoiTest.php` · `test_mail_timeout_donne_un_delai_toujours_positif`
+  - `tests/Feature/Courriels/EnvoisImmediatsTest.php` · `test_mot_de_passe_oublie_repond_comme_toujours_quand_le_lien_ne_part_pas`
+  - `tests/Feature/Courriels/EnvoisImmediatsTest.php` · `test_la_demande_de_rattachement_reste_enregistree_quand_son_e_mail_ne_part_pas`
+  - `tests/Feature/Courriels/EnvoisImmediatsTest.php` · `test_l_invitation_a_creer_un_espace_de_cabinet_n_est_pas_inscrite_quand_elle_ne_part_pas`
+  - `tests/Feature/Courriels/EnvoisImmediatsTest.php` · `test_un_avis_par_e_mail_qui_ne_part_pas_reste_dans_la_cloche`
+  - `tests/Feature/Courriels/EssayerUnCourrielTest.php` · `test_un_serveur_qui_accepte_l_e_mail_le_dit`
+  - `tests/Feature/Courriels/EssayerUnCourrielTest.php` · `test_mail_scheme_tls_est_refuse_avec_son_remede`
+  - `tests/Feature/Courriels/EssayerUnCourrielTest.php` · `test_avec_mail_mailer_log_l_e_mail_s_ecrit_dans_le_journal`
+  - `tests/Feature/Courriels/EssayerUnCourrielTest.php` · `test_la_commande_dit_qu_avec_la_file_sync_un_envoi_n_a_qu_une_tentative`
+  - `tests/Feature/Courriels/ListeDesCourrielsTest.php` · `test_chaque_e_mail_du_code_figure_dans_le_groupe_courriels_reels`
+  - `tests/Feature/Courriels/SurveillerLaFileDAttenteTest.php` · `test_une_alerte_qui_ne_part_pas_par_e_mail_s_ecrit_au_journal`
+  - `tests/Feature/Integrations/TransportMailtrapTest.php` · `test_le_message_part_a_la_boite_de_test_avec_ses_adresses_son_contenu_et_sa_piece_jointe`
+  - `tests/Feature/Integrations/TransportMailtrapTest.php` · `test_sans_jeton_ni_boite_rien_ne_part_et_l_exception_dit_ce_qui_manque`
+  - `tests/Feature/Tenancy/LigneDeCourrielTest.php` · `test_le_texte_d_un_avis_se_lit_tel_quel_dans_l_e_mail`
 
 ### `tests/Feature/Emails/EnvoiDesEmailsTest` · `test_domaines_reserves_refuses_en_production`
 
@@ -10020,6 +10858,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - En production : refusé avant l'envoi, la cause dite en clair ; en développement et en test : permis (vers le faux
     serveur).
 - **Variantes d'isolation** : sans objet : le domaine ne lit que l'adresse.
+- **Tests existants repris** :
+  - `tests/Feature/Courriels/EssayerUnCourrielTest.php` · `test_des_identifiants_refuses_ne_montrent_jamais_l_identifiant`
+  - `tests/Feature/Courriels/SurveillerLaFileDAttenteTest.php` · `test_une_tache_reservee_au_dela_du_delai_de_reprise_previent_l_editeur`
 
 ### `tests/Feature/Fichiers/FichiersRecusTest` · `test_type_lu_dans_le_contenu_et_nom_reecrit`
 
@@ -10039,6 +10880,16 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Autre société : P de B vise un fichier de A par son uuid : `page.introuvable` (« Page introuvable. »), HTTP 404,
     la même réponse qu'un uuid qui n'existe pas ; rien de A n'est écrit ni lu. Un fichier de A ne se lit ni ne se
     télécharge depuis B.
+- **Tests existants repris** :
+  - `tests/Feature/Fichiers/ClamAvTest.php` · `test_le_contenu_part_en_morceaux_par_instream_et_une_reponse_ok_le_dit_sain`
+  - `tests/Feature/Fichiers/ClamAvTest.php` · `test_une_menace_trouvee_porte_son_nom`
+  - `tests/Feature/Fichiers/ControleDesFichiersTest.php` · `test_le_nom_enregistre_est_nettoye_et_prend_l_extension_du_type_reel`
+  - `tests/Feature/Fichiers/ControleDesFichiersTest.php` · `test_un_nom_tres_long_est_borne_en_octets_sans_perdre_son_extension`
+  - `tests/Feature/Fichiers/ControleDesFichiersTest.php` · `test_une_piece_au_nom_d_ideogrammes_s_extrait_d_un_zip`
+  - `tests/Feature/Fichiers/ControleDesFichiersTest.php` · `test_l_en_tete_de_telechargement_porte_un_nom_ascii_et_le_nom_utf8`
+  - `tests/Feature/Fichiers/ControleDesFichiersTest.php` · `test_le_nom_d_un_fichier_produit_garde_ses_points_et_perd_ses_caracteres_interdits`
+  - `tests/Feature/Fichiers/ControleDesFichiersTest.php` · `test_un_contenu_glisse_apres_la_fin_ou_dans_une_mise_a_jour_est_refuse`
+  - `tests/Feature/Fichiers/ControleDesFichiersTest.php` · `test_un_autre_type_un_fichier_vide_ou_trop_gros_est_refuse`
 
 ### `tests/Feature/Fichiers/FichiersRecusTest` · `test_heic_converti_en_jpeg`
 
@@ -10070,6 +10921,15 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Chaque PDF actif ou illisible : refusé, avec un message qui dit comment obtenir une copie propre ; la Factur-X :
     acceptée.
 - **Variantes d'isolation** : sans objet : le contrôle ne lit que le fichier.
+- **Tests existants repris** :
+  - `tests/Feature/Fichiers/ControleDesFichiersTest.php` · `test_un_pdf_qui_contient_du_code_actif_est_refuse_en_disant_pourquoi`
+  - `tests/Feature/Fichiers/ControleDesFichiersTest.php` · `test_un_pdf_chiffre_se_lit_sans_mot_de_passe_et_se_refuse_avec`
+  - `tests/Feature/Fichiers/ControleDesFichiersTest.php` · `test_un_pdf_tronque_ou_suivi_d_un_autre_contenu_est_refuse`
+  - `tests/Feature/Fichiers/ControleDesFichiersTest.php` · `test_un_pdf_de_dizaines_de_milliers_d_objets_se_lit_ou_se_refuse_sans_epuiser_la_memoire`
+  - `tests/Feature/Fichiers/ControleDesFichiersTest.php` · `test_l_api_recoit_une_erreur_422_qui_dit_la_raison`
+  - `tests/Feature/Fichiers/EnvoisTemporairesTest.php` · `test_le_serveur_refuse_un_envoi_qui_n_est_ni_un_pdf_ni_une_photo`
+  - `tests/Feature/Fichiers/EnvoisTemporairesTest.php` · `test_le_serveur_refuse_un_envoi_de_plus_de_10_mo`
+  - `tests/Feature/Fichiers/PiecesRecuesTest.php` · `test_l_ecran_dit_le_refus_et_comment_obtenir_une_copie_propre`
 
 ### `tests/Feature/Fichiers/FichiersRecusTest` · `test_original_garde_octet_pour_octet_avec_son_empreinte`
 
@@ -10101,6 +10961,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - La copie nettoyée est décodée et réenregistrée sans aucune métadonnée (GPS compris) et sert à l'affichage et au
     téléchargement de tous les jours ; l'original reste gardé.
 - **Variantes d'isolation** : sans objet : le nettoyage ne lit que le fichier.
+- **Tests existants repris** :
+  - `tests/Feature/Fichiers/ControleDesFichiersTest.php` · `test_une_photo_est_reenregistree_sans_ses_metadonnees_ni_ses_donnees_ajoutees`
 
 ### `tests/Feature/Fichiers/FichiersRecusTest` · `test_photo_de_facture_rangee_dans_un_pdf`
 
@@ -10116,6 +10978,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     son horodatage ; l'aide rappelle les conditions (copie complète, lisible, aux couleurs fidèles) avant de jeter le
     papier.
 - **Variantes d'isolation** : sans objet : le PDF ne lit que la photo.
+- **Tests existants repris** :
+  - `tests/Feature/Fichiers/ControleDesFichiersTest.php` · `test_un_pdf_nomme_facture_bat_s_enregistre_sous_le_nom_facture_pdf`
+  - `tests/Feature/Fichiers/EnvoisTemporairesTest.php` · `test_l_apercu_n_est_servi_que_pour_une_photo`
 
 ### `tests/Feature/Fichiers/FichiersRecusTest` · `test_antivirus_au_depot_et_au_telechargement`
 
@@ -10130,6 +10995,10 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - EICAR refusé au dépôt ; un fichier marqué infecté après coup refusé au téléchargement ; antivirus injoignable en
     production : dépôt refusé.
 - **Variantes d'isolation** : sans objet : l'antivirus ne lit que le fichier.
+- **Tests existants repris** :
+  - `tests/Feature/Fichiers/ControleDesFichiersTest.php` · `test_l_antivirus_refuse_une_menace_et_un_antivirus_injoignable_refuse_le_depot`
+  - `tests/Feature/Fichiers/PiecesRecuesTest.php` · `test_une_menace_au_depot_est_refusee_et_previent_le_proprietaire`
+  - `tests/Feature/Fichiers/PiecesRecuesTest.php` · `test_un_antivirus_injoignable_fait_reessayer_le_telechargement`
 
 ### `tests/Feature/Fichiers/FichiersRecusTest` · `test_piece_toujours_en_piece_jointe_sauf_la_copie_nettoyee`
 
@@ -10144,6 +11013,11 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Le PDF et l'original de la photo : `Content-Disposition: attachment` ; la copie nettoyée : affichable, servie avec
     un type fixe et `X-Content-Type-Options: nosniff`.
 - **Variantes d'isolation** : sans objet : l'en-tête ne lit que la pièce.
+- **Tests existants repris** :
+  - `tests/Feature/Fichiers/PiecesRecuesTest.php` · `test_une_piece_se_relit_au_telechargement_quand_sa_derniere_analyse_a_plus_de_24_heures`
+  - `tests/Feature/Fichiers/PiecesRecuesTest.php` · `test_une_piece_reconnue_plus_tard_comme_une_menace_est_bloquee_et_gardee`
+  - `tests/Feature/Fichiers/PiecesRecuesTest.php` · `test_un_clic_sur_la_piece_dans_la_fiche_la_telecharge_ou_dit_pourquoi_elle_ne_se_sert_pas`
+  - `tests/Feature/Fichiers/PiecesRecuesTest.php` · `test_un_autre_magasin_ne_touche_ni_la_piece_ni_son_analyse`
 
 ### `tests/Feature/Fichiers/FichiersRecusTest` · `test_chaque_refus_au_journal_d_audit`
 
@@ -10157,6 +11031,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Résultat attendu** :
   - Chaque refus s'inscrit au journal d'audit de A1 (motif, nom réécrit, empreinte), sans le contenu du fichier.
 - **Variantes d'isolation** : sans objet : l'entrée ne lit que le dépôt.
+- **Tests existants repris** :
+  - `tests/Feature/Fichiers/PiecesRecuesTest.php` · `test_un_refus_de_securite_s_inscrit_au_journal_d_audit_sans_rien_enregistrer`
 
 ### `tests/Feature/Notifications/NotificationsTest` · `test_destinataires_des_notifications_de_la_societe`
 
@@ -10180,6 +11056,10 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Autre société : la cloche de P de B ne montre aucune notification de A ; P de B vise une notification de A par son
     uuid : `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; rien de
     A n'est écrit ni lu.
+- **Tests existants repris** :
+  - `tests/Feature/Filament/CartesDesNotificationsTest.php` · `test_une_notification_d_un_autre_compte_ne_se_montre_pas`
+  - `tests/Feature/Filament/CartesDesNotificationsTest.php` · `test_les_cartes_se_montrent_dans_l_espace_de_la_societe_et_dans_celui_du_cabinet`
+  - `tests/Feature/Tenancy/NotificationsDeLaSocieteTest.php` · `test_toute_notification_porte_sa_societe`
 
 ### `tests/Feature/Notifications/NotificationsTest` · `test_notification_lue_par_son_seul_destinataire`
 
@@ -10200,6 +11080,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; elle reste non lue pour P.
   - Autre société : P de B, même geste : `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un
     uuid qui n'existe pas ; rien de A n'est écrit.
+- **Tests existants repris** :
+  - `tests/Feature/Filament/CartesDesNotificationsTest.php` · `test_une_notification_deja_lue_ne_se_montre_pas`
 
 ### `tests/Feature/Tenancy/GestesAJetonAuJournalTest` · `test_depot_visa_remboursement_prorata_et_ca3_au_journal`
 
@@ -10275,6 +11157,33 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     échoue et l'e-mail à l'éditeur ne contient aucune donnée d'une société ; sans défaut, elle passe.
 - **Variantes d'isolation** :
   - Ce test est lui-même la variante : un compte d'une autre société dans chaque clé simple.
+- **Tests existants repris** :
+  - `tests/Feature/Tenancy/VerificationDeLIsolationTest.php` · `test_une_cle_simple_entre_deux_tables_d_un_magasin_est_signalee`
+  - `tests/Feature/Tenancy/VerificationDeLIsolationTest.php` · `test_une_table_sans_regle_d_isolation_est_signalee`
+  - `tests/Feature/Tenancy/VerificationDeLIsolationTest.php` · `test_une_reference_vers_une_ligne_d_une_autre_societe_est_signalee_par_la_base`
+  - `tests/Feature/Tenancy/VerificationDeLIsolationTest.php` · `test_un_compte_cite_d_une_autre_societe_est_signale_par_la_base`
+  - `tests/Feature/Tenancy/VerificationDeLIsolationTest.php` · `test_un_compte_qui_verrait_les_clients_d_un_autre_magasin_est_une_fuite_signalee`
+  - `tests/Feature/Tenancy/VerificationDeLIsolationTest.php` · `test_un_client_ou_un_produit_archive_n_est_pas_du_a_un_compte_et_n_est_pas_un_probleme`
+  - `tests/Feature/Tenancy/VerificationDeLIsolationTest.php` · `test_un_magasin_d_une_autre_societe_dans_une_ligne_d_une_societe_est_signale_par_la_base`
+  - `tests/Feature/Tenancy/VerificationDeLIsolationTest.php` · `test_un_enregistrement_fiscal_qui_designe_un_document_d_une_autre_societe_est_signale_par_la_base`
+  - `tests/Feature/Tenancy/VerificationDeLIsolationTest.php` · `test_une_notification_qui_parle_d_une_autre_societe_est_signalee_par_la_base`
+  - `tests/Feature/Tenancy/VerificationDeLIsolationTest.php` · `test_une_cle_simple_d_une_table_d_un_magasin_vers_une_fiche_de_sa_societe_est_signalee`
+  - `tests/Feature/Tenancy/VerificationDeLIsolationTest.php` · `test_un_fournisseur_d_une_autre_societe_dans_un_achat_est_signale_par_la_base`
+  - `tests/Feature/Tenancy/VerificationDeLIsolationTest.php` · `test_un_magasin_d_ecriture_d_une_autre_societe_dans_une_fiche_de_fournisseur_est_signale_par_la_base`
+  - `tests/Feature/Tenancy/VerificationDeLIsolationTest.php` · `test_un_produit_dont_la_societe_n_est_pas_celle_de_son_magasin_n_est_signale_qu_une_fois`
+  - `tests/Feature/Tenancy/VerificationDeLIsolationTest.php` · `test_un_membre_cite_comme_auteur_d_une_ligne_d_un_autre_magasin_est_signale_par_la_base`
+  - `tests/Feature/Tenancy/VerificationDeLIsolationTest.php` · `test_un_auteur_permis_au_moment_de_l_ecriture_le_reste_et_un_compte_hors_de_la_societe_un_cabinet_ou_un_expert_comptable_est_signale`
+  - `tests/Feature/Tenancy/VerificationDeLIsolationTest.php` · `test_un_compte_qui_verrait_les_fournisseurs_d_une_autre_societe_est_une_fuite_signalee`
+  - `tests/Feature/Tenancy/VerificationDeLIsolationTest.php` · `test_une_cle_simple_d_une_fiche_de_societe_vers_le_magasin_de_son_ecriture_est_signalee`
+  - `tests/Feature/Tenancy/VerificationDeLIsolationTest.php` · `test_une_reference_composee_declaree_privee_de_sa_cle_est_signalee_par_la_base`
+  - `tests/Feature/Tenancy/VerificationDeLIsolationTest.php` · `test_une_cle_en_trop_a_cote_de_la_cle_composee_d_une_reference_declaree_est_signalee_par_la_base`
+  - `tests/Feature/Tenancy/VerificationDeLIsolationTest.php` · `test_une_reference_composee_declaree_dont_la_colonne_manque_au_schema_est_signalee_sans_arreter_la_verification`
+  - `tests/Feature/Tenancy/VerificationDeLIsolationTest.php` · `test_la_liste_des_references_composees_est_exactement_celle_des_cles_composees_du_schema`
+  - `tests/Feature/Tenancy/VerificationDeLIsolationTest.php` · `test_une_ligne_d_un_magasin_privee_de_sa_cle_composee_qui_vise_le_ticket_d_une_autre_societe_est_signalee_par_la_base`
+  - `tests/Feature/Tenancy/VerificationDeLIsolationTest.php` · `test_une_ligne_d_un_magasin_privee_de_sa_cle_composee_qui_vise_le_ticket_d_un_autre_magasin_de_sa_societe_est_signalee_par_la_base`
+  - `tests/Feature/Tenancy/VerificationDeLIsolationTest.php` · `test_un_client_confie_prive_de_sa_cle_composee_qui_vise_le_lien_d_un_autre_cabinet_est_signale_par_la_base`
+  - `tests/Feature/Tenancy/VerificationDeLIsolationTest.php` · `test_un_magasin_d_une_autre_societe_dans_une_ligne_d_une_societe_privee_de_sa_cle_n_est_signale_qu_une_fois`
+  - `tests/Feature/Tenancy/VerificationDeLIsolationTest.php` · `test_sans_leurs_cles_composees_les_clients_confies_justes_ne_sont_pas_signales_et_un_compte_hors_de_la_societe_l_est`
 
 ### `tests/Feature/Tenancy/IsolationDeLaSocieteTest` · `test_donnees_de_la_societe_sous_societe_scope`
 
@@ -10295,6 +11204,12 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     ; une écriture qui désigne une ligne de B ne la trouve pas.
 - **Variantes d'isolation** :
   - Ce test est lui-même la variante : les lignes de B ne sortent jamais pour A.
+- **Tests existants repris** :
+  - `tests/Feature/Tenancy/IsolationDesSocietesTest.php` · `test_chaque_modele_de_societe_est_liste_ici`
+  - `tests/Feature/Tenancy/IsolationDesSocietesTest.php` · `test_societe_scope_echoue_ferme_sans_contexte`
+  - `tests/Feature/Tenancy/IsolationDesSocietesTest.php` · `test_un_code_ne_valide_que_la_societe_de_son_courrier`
+  - `tests/Feature/Tenancy/IsolationDesSocietesTest.php` · `test_un_code_de_procedure_ne_vaut_que_pour_la_societe_de_son_courrier`
+  - `tests/Feature/Tenancy/IsolationDesSocietesTest.php` · `test_la_cloture_d_une_inscription_n_annule_que_les_transmissions_de_sa_societe`
 
 ### `tests/Feature/Socle/TablesDuModule1Test` · `test_tables_du_module_1_egales_au_cahier`
 
@@ -10327,6 +11242,2170 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     près par leurs tests (`tests-generaux.md`, « Cas de référence »).
 - **Variantes d'isolation** : sans objet : le fichier n'a pas de société.
 
+### `tests/Feature/Authorization/GardesDesDroitsEnBaseConcurrenceTest` · `test_une_retrogradation_et_une_affectation_globale_simultanees_ne_laissent_jamais_une_affectation_globale_a_un_membre`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L04 l'adapte (comptes et autorisations de la maquette).
+- **Groupe** : `concurrence`.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · Administrateurs : seul le propriétaire les crée et
+  - `comptes-et-equipe.md` · Changement de rôle : il garde le compte,
+  - `cahier/2` · `affectations.affectations_coherentes_avec_le_role`
+  - `cahier/2` · `affectations.affectations_une_globale`
+- **Données de départ** :
+  - Une société validée, son établissement (métropole, calendrier de Paris) et ses comptes, par `ouvrirUneSociete()`
+    (la société naît de son inscription, avec son premier établissement) ; un administrateur de tous les
+    établissements (`administrateur()`) ; `DatabaseMigrations` et deux connexions réelles.
+- **Geste** : le premier processus rétrograde l'administrateur en membre (ses affectations retirées, puis son rôle
+  écrit, dans une transaction qui attend) ; le second insère en même temps, par une requête SQL directe, une
+  affectation globale (sans établissement) au même compte.
+- **Résultat attendu** :
+  - Le second processus échoue : la base refuse son écriture par la garde `affectations_coherentes_avec_le_role`
+    (l'erreur nomme la garde : seul un administrateur a une affectation sans rôle) ; à l'écran, ce refus rendrait
+    `refus.base.structure` (« Cette opération n’a pas pu être enregistrée. Rien n’a été modifié. »).
+  - Le compte est un membre, sans aucune affectation globale (0 ligne de `affectations` pour lui) : jamais un membre
+    avec la portée « tous les établissements ».
+- **Variantes d'isolation** :
+  - Autre société : la même course sur un administrateur de B ne touche aucune ligne de A ; les gardes lisent la
+    société de la ligne écrite.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/GardesDesDroitsEnBaseConcurrenceTest.php` · `test_une_retrogradation_et_une_affectation_globale_simultanees_ne_laissent_jamais_une_affectation_globale_a_un_membre`
+
+### `tests/Feature/Authorization/GardesDesDroitsEnBaseConcurrenceTest` · `test_deux_affectations_simultanees_globale_et_par_etablissement_d_un_administrateur_n_en_retiennent_qu_une`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L04 l'adapte (comptes et autorisations de la maquette).
+- **Groupe** : `concurrence`.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · Administrateurs : seul le propriétaire les crée et
+  - `cahier/2` · `affectations.affectations_une_globale`
+  - `cahier/2` · `users.users_administrateur_avec_une_portee`
+- **Données de départ** :
+  - Une société validée, son établissement (métropole, calendrier de Paris) et ses comptes, par `ouvrirUneSociete()`
+    (la société naît de son inscription, avec son premier établissement) ; un administrateur ; `DatabaseMigrations` et
+    deux connexions réelles.
+- **Geste** : deux processus écrivent en même temps, par une requête SQL directe, l'un une affectation globale de
+  l'administrateur, l'autre son affectation à l'établissement.
+- **Résultat attendu** :
+  - Un seul processus réussit ; l'autre est refusé par la base, dont l'erreur dit que la portée est soit « tous les
+    établissements », soit une sélection, jamais aux deux ; à l'écran, ce refus rendrait `refus.base.structure` («
+    Cette opération n’a pas pu être enregistrée. Rien n’a été modifié. »).
+  - L'administrateur garde une seule portée : son affectation à l'établissement, et rien d'autre.
+- **Variantes d'isolation** :
+  - Autre établissement : une affectation à un établissement de la même société en plus de la portée globale est
+    refusée de même ; une affectation à un établissement d'une autre société est refusée par la clé composée
+    `affectations_societe_id_etablissement_id_foreign`.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/GardesDesDroitsEnBaseConcurrenceTest.php` · `test_deux_affectations_simultanees_globale_et_par_magasin_d_un_administrateur_n_en_retiennent_qu_une`
+
+### `tests/Feature/Authorization/GardesDesDroitsEnBaseConcurrenceTest` · `test_une_retrogradation_et_une_autorisation_de_societe_simultanees_ne_laissent_jamais_une_autorisation_a_un_membre`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L04 l'adapte (comptes et autorisations de la maquette).
+- **Groupe** : `concurrence`.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · Administrateurs : seul le propriétaire les crée et
+  - `comptes-et-equipe.md` · Changement de rôle : il garde le compte,
+  - `cahier/2` · `autorisations_societe.autorisations_societe_administrateur_seul`
+- **Données de départ** :
+  - Une société validée, son établissement (métropole, calendrier de Paris) et ses comptes, par `ouvrirUneSociete()`
+    (la société naît de son inscription, avec son premier établissement) ; un administrateur ; `DatabaseMigrations` et
+    deux connexions réelles.
+- **Geste** : le premier processus rétrograde l'administrateur en membre (affectations retirées, rôle écrit) ; le
+  second insère en même temps une autorisation de société à ce compte, par une requête SQL directe.
+- **Résultat attendu** :
+  - Le second processus échoue : la garde `autorisations_societe_administrateur_seul` refuse l'écriture (seul un
+    administrateur a des autorisations de société) ; à l'écran, ce refus rendrait `refus.base.structure` (« Cette
+    opération n’a pas pu être enregistrée. Rien n’a été modifié. »).
+  - Le compte est un membre sans aucune autorisation de société (0 ligne de `autorisations_societe`).
+- **Variantes d'isolation** :
+  - Autre société : une autorisation de société écrite pour un compte de B au nom de A est refusée par la clé composée
+    `autorisations_societe_societe_id_user_id_foreign` ; rien de A ne change.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/GardesDesDroitsEnBaseConcurrenceTest.php` · `test_une_retrogradation_et_une_autorisation_de_societe_simultanees_ne_laissent_jamais_une_autorisation_a_un_membre`
+
+### `tests/Feature/Authorization/LecteurDesDroitsTest` · `test_une_action_sans_auteur_est_refusee`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L04 l'adapte (refus qui nomme l'autorisation) ; L21 y ajoute
+  l'émission d'une facture.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · Il ne vend pas, sauf si le propriétaire
+  - `comptes-et-equipe.md` · Dans un établissement où elle n'est pas cochée,
+  - `CLAUDE.md` · Une erreur métier s'affiche partout en alerte claire,
+- **Données de départ** :
+  - Une société validée, son établissement (métropole, calendrier de Paris) et ses comptes, par `ouvrirUneSociete()`
+    (la société naît de son inscription, avec son premier établissement) ; un responsable (`responsableDeTest()`) ;
+    une facture en brouillon de l'établissement.
+- **Geste** : appeler l'émission de la facture (`EmettreUneFacture`) sans auteur, puis avec un compte qui n'est pas en
+  base (un `User` neuf).
+- **Résultat attendu** :
+  - Sans auteur : la signature de l'action le refuse (`TypeError`) avant tout geste.
+  - Avec un compte absent de la base : refusé, `refus.autorisation` (autorisation `facture.emettre`, « Votre compte
+    n’a pas l’autorisation « Factures : émettre ». »), HTTP 403, comme tout compte sans droit dans l'établissement
+    actif.
+  - La facture reste en brouillon, sans numéro ; aucun enregistrement n'est écrit dans la chaîne des ventes du
+    registre.
+- **Variantes d'isolation** :
+  - Autre établissement : le responsable de A1 émet un brouillon de A2 par son uuid : `page.introuvable` (« Page
+    introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; rien n'est écrit.
+  - Autre société : P de B, sur un brouillon de A : `page.introuvable` (« Page introuvable. »), HTTP 404, la même
+    réponse qu'un uuid qui n'existe pas.
+  - Compte d'un cabinet ou expert-comptable déclaré (L46, L50) : la base refuse toute émission en leur nom dans un
+    établissement d'un client ; le panneau de l'établissement leur rend `page.introuvable` (« Page introuvable. »),
+    HTTP 404, la même réponse qu'un uuid qui n'existe pas.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/LecteurDesDroitsTest.php` · `test_une_action_sans_auteur_est_refusee`
+
+### `tests/Feature/Authorization/LecteurDesDroitsTest` · `test_la_cloture_manuelle_enregistre_et_signe_son_auteur`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L21 l'adapte (clôture du jour) ; L24 (caisse au comptoir).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · Un responsable a tous les droits dans son
+  - `comptes-et-equipe.md` · L'historique garde le nom de chaque personne tel
+  - `CLAUDE.md` · Le calendrier d'un établissement est celui de son
+  - `caisse-et-clotures.md` · Le calendrier d'un établissement est celui de son
+- **Données de départ** :
+  - Une société validée, son établissement (métropole, calendrier de Paris) et ses comptes, par `ouvrirUneSociete()`
+    (la société naît de son inscription, avec son premier établissement) ; un responsable « Claire Martin »
+    (`responsable()`) et un vendeur (`membre()`) ; le 2026-10-08 à 10:00 (heure de Paris), le vendeur vend un ticket
+    et laisse sa caisse ouverte et un panier en cours (`PanierCaisse`) ; l'horloge passe ensuite au 2026-10-10.
+- **Geste** : le responsable clôture à la main les journées dues de l'établissement (`CloturerLesJournees`).
+- **Résultat attendu** :
+  - Deux clôtures, du 2026-10-08 et du 2026-10-09, chacune avec son auteur (le responsable) et son nom figé « Claire
+    Martin ».
+  - Le panier abandonné s'inscrit au registre avec, dans son contenu signé, l'opérateur `{id, nom}` du responsable.
+  - La caisse du vendeur se ferme d'elle-même : mode `automatique`, sans auteur, libellé « Fermée automatiquement » ;
+    c'est la seule caisse fermée.
+- **Variantes d'isolation** :
+  - Autre établissement : chaque établissement de la société garde son calendrier : une vente de A2 le même jour n'est
+    ni clôturée ni fermée par la clôture de A1 ; rien d'un établissement n'est clôturé, verrouillé ni signé au minuit
+    d'un autre.
+  - Autre société : la clôture de A1 ne touche ni les journées ni les caisses de B.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/LecteurDesDroitsTest.php` · `test_la_cloture_manuelle_enregistre_et_signe_son_auteur`
+
+### `tests/Feature/Authorization/LecteurDesDroitsTest` · `test_une_entree_du_systeme_appelee_pendant_une_requete_authentifiee_signe_un_operateur_nul`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L21 l'adapte (clôture du jour) ; L24 (caisse au comptoir).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · L'historique garde le nom de chaque personne tel
+  - `CLAUDE.md` · Le calendrier d'un établissement est celui de son
+  - `outillage.md` · Le contenu signé garde ses dates avec le
+- **Données de départ** :
+  - Une société validée, son établissement (métropole, calendrier de Paris) et ses comptes, par `ouvrirUneSociete()`
+    (la société naît de son inscription, avec son premier établissement) ; son propriétaire et un responsable
+    (`responsableDeTest()`) ; le 2026-10-09 à 10:00 (heure de Paris), le responsable vend un ticket et laisse un
+    panier en cours ; l'horloge passe au lendemain ; le propriétaire est connecté (requête authentifiée).
+- **Geste** : la clôture des journées est appelée par le système (`CloturerLesJournees`, entrée du planificateur)
+  pendant cette requête.
+- **Résultat attendu** :
+  - L'opérateur du contenu signé du panier abandonné est nul ; la ligne n'a pas d'opérateur (`operateur_id` nul) ; la
+    clôture n'a pas d'auteur (`cree_par` nul) : une entrée du système ne signe jamais au nom du compte connecté.
+- **Variantes d'isolation** :
+  - Autre établissement : chaque établissement de la société garde son calendrier : seules les journées dues de
+    l'établissement visé sont clôturées ; rien d'un établissement n'est clôturé, verrouillé ni signé au minuit d'un
+    autre.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/LecteurDesDroitsTest.php` · `test_une_entree_du_systeme_appelee_pendant_une_requete_authentifiee_signe_un_operateur_nul`
+
+### `tests/Feature/Authorization/LecteurDesDroitsTest` · `test_une_operation_inscrite_au_registre_sans_operateur_pose_est_refusee`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L20 l'adapte (registre signé).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · L'historique garde le nom de chaque personne tel
+  - `CLAUDE.md` · Le calendrier d'un établissement est celui de son
+- **Données de départ** :
+  - Une société validée, son établissement (métropole, calendrier de Paris) et ses comptes, par `ouvrirUneSociete()`
+    (la société naît de son inscription, avec son premier établissement) ; son propriétaire connecté ; aucun opérateur
+    posé (`OperateurCourant` vide).
+- **Geste** : inscrire une vente au registre (`RegistreFiscal::enregistrerVente('ticket', 1200, …)`) dans une
+  transaction.
+- **Résultat attendu** :
+  - Refusé (`LogicException`) : aucune opération ne s'inscrit au registre sans son opérateur ; aucun enregistrement
+    n'est écrit hors de la chaîne des événements.
+- **Variantes d'isolation** : sans objet : le refus ne dépend que de l'opérateur courant, avant toute lecture d'une
+  autre ligne.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/LecteurDesDroitsTest.php` · `test_une_operation_inscrite_au_registre_sans_operateur_pose_est_refusee`
+
+### `tests/Feature/Authorization/ReferentielDesAutorisationsTest` · `test_aucune_table_ni_aucune_classe_de_spatie_ne_subsiste`
+
+- **Lot** : L01 (repris du code existant tel quel, L04 le garde).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · Les autorisations d'établissement se rangent en deux familles,
+- **Données de départ** :
+  - La base migrée ; `composer.json`, `composer.lock` et `config/` du dépôt.
+- **Geste** : lire le schéma, les classes chargeables et les fichiers du dépôt.
+- **Résultat attendu** :
+  - Aucune table du paquet `spatie/laravel-permission` (liste écrite dans le test) ; aucune de ses classes
+    (`PermissionRegistrar`, `Permission`, le trait `HasRoles`) ; pas de `config/permission.php` ; le paquet n'est ni
+    dans `composer.json` ni dans `composer.lock` : les autorisations sont celles du référentiel en base.
+- **Variantes d'isolation** : sans objet : un contrôle du dépôt et du schéma, sans donnée d'une société.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/ReferentielDesAutorisationsTest.php` · `test_aucune_table_ni_aucune_classe_de_spatie_ne_subsiste`
+
+### `tests/Feature/Calendrier/ContenuSigneDeReferenceTest` · `test_le_contenu_signe_d_un_ticket_d_une_facture_d_un_avoir_et_d_une_consultation_vies_reste_identique`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L02 l'adapte (calendrier des territoires). L20 l'étend (registre
+  signé) ; L21, L23 et L45 y ajoutent leurs documents.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `outillage.md` · Le contenu signé garde ses dates avec le
+  - `caisse-et-clotures.md` · Le calendrier d'un établissement est celui de son
+- **Données de départ** :
+  - Un établissement de référence (`etablissementDeReference()`), ses produits et un client d'un autre État de l'Union
+    (consultation VIES) ; un fournisseur de données d'instants (heure d'été, heure d'hiver, heure répétée, fin
+    d'année), l'horloge figée à chacun ; les contenus de référence dans `tests/Fixtures/contenu-signe/`.
+- **Geste** : à chaque instant, vendre un ticket, émettre une facture au client de l'Union (consultation VIES) et un
+  avoir, puis lire le contenu signé de chaque enregistrement.
+- **Résultat attendu** :
+  - Chaque contenu signé est identique, octet pour octet, à son contenu de référence : mêmes clés dans le même ordre,
+    dates avec le décalage du calendrier de l'établissement, horodatage en UTC ; un changement de structure fait
+    échouer le test.
+- **Variantes d'isolation** : sans objet : le test compare la forme des contenus signés d'un seul établissement ;
+  l'isolation du registre est éprouvée par les tests du module 6.
+- **Tests existants repris** :
+  - `tests/Feature/Calendrier/ContenuSigneDeReferenceTest.php` · `test_le_contenu_signe_d_un_ticket_d_une_facture_d_un_avoir_et_d_une_consultation_vies_reste_identique`
+
+### `tests/Feature/Calendrier/ContenuSigneDeReferenceTest` · `test_une_structure_nouvelle_du_contenu_signe_prend_une_nouvelle_version_du_module_fiscal`
+
+- **Lot** : L01 (repris du code existant tel quel, L20 le garde).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `outillage.md` · Le contenu signé garde ses dates avec le
+- **Données de départ** :
+  - Les constantes du test : la structure signée de chaque version du module fiscal (`STRUCTURES_SIGNEES`) et les
+    versions qui signent la même structure qu'une précédente (`MEME_STRUCTURE_QUE`) ; `ModuleFiscal::VERSION`.
+- **Geste** : comparer les structures des versions entre elles et celle que signe le code aujourd'hui.
+- **Résultat attendu** :
+  - Deux versions du module fiscal ne signent jamais la même structure, sauf celles déclarées comme telles ; la
+    structure du contenu signé d'aujourd'hui est celle de la version courante : une structure nouvelle prend une
+    version nouvelle.
+- **Variantes d'isolation** : sans objet : un contrôle du code, sans donnée d'une société.
+- **Tests existants repris** :
+  - `tests/Feature/Calendrier/ContenuSigneDeReferenceTest.php` · `test_une_structure_nouvelle_du_contenu_signe_prend_une_nouvelle_version_du_module_fiscal`
+
+### `tests/Feature/Calendrier/HeureLocaleTest` · `test_l_echeance_le_retard_et_les_relances_suivent_le_jour_local`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L02 l'adapte (calendrier des territoires). L21 (échéance et
+  retard) et L27 (relances) l'étendent.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `caisse-et-clotures.md` · Le calendrier d'un établissement est celui de son
+  - `outillage.md` · chaque établissement suit l'heure locale de son territoire
+  - `emails-audit-fichiers.md` · Les relances partent dans l'ordre, chacune pas avant
+- **Données de départ** :
+  - Une société validée, son établissement (métropole, calendrier de Paris) et ses comptes, par `ouvrirUneSociete()`
+    (la société naît de son inscription, avec son premier établissement) ; un établissement en Martinique et deux
+    autres établissements de la société dans d'autres territoires (`ouvrirUnAutreEtablissementSitue()`) ; un client
+    professionnel à 30 jours de délai de paiement ; l'horloge figée au 2026-11-16, heure de la Martinique.
+- **Geste** : émettre une facture en Martinique ; puis lancer la tâche des retards et celle des relances juste avant
+  et juste après le minuit de la Martinique de l'échéance, et à chaque relance due.
+- **Résultat attendu** :
+  - L'échéance est le 2026-12-16, jour local de la Martinique.
+  - Avant le minuit local qui suit l'échéance, la facture reste émise ; après, elle passe en retard ; la première
+    relance part à son délai compté en jours de la Martinique, et seulement pour cette facture.
+- **Variantes d'isolation** :
+  - Autre établissement : chaque établissement de la société garde son calendrier : les factures des deux autres
+    établissements ne passent ni en retard ni en relance au minuit de la Martinique ; rien d'un établissement n'est
+    clôturé, verrouillé ni signé au minuit d'un autre.
+  - Autre société : un établissement de B, à Paris, au même instant : ses factures suivent son propre minuit ; la
+    tâche filtre par établissement et ne lit rien de A pour B, ni de B pour A.
+- **Tests existants repris** :
+  - `tests/Feature/Calendrier/HeureLocaleTest.php` · `test_l_echeance_le_retard_et_les_relances_suivent_le_jour_local`
+
+### `tests/Feature/Calendrier/HeureLocaleTest` · `test_un_devis_expire_le_lendemain_de_sa_validite_au_jour_local`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L02 l'adapte (calendrier des territoires). L25 l'étend (devis).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `caisse-et-clotures.md` · Le calendrier d'un établissement est celui de son
+  - `outillage.md` · chaque établissement suit l'heure locale de son territoire
+- **Données de départ** :
+  - Une société validée, son établissement (métropole, calendrier de Paris) et ses comptes, par `ouvrirUneSociete()`
+    (la société naît de son inscription, avec son premier établissement) ; un établissement à La Réunion et un en
+    Guadeloupe ; dans chacun, un devis envoyé, valable jusqu'au même jour local ; l'horloge figée au 2026-12-15 à
+    10:00 (heure de Paris).
+- **Geste** : lancer la tâche d'expiration des devis entre le minuit de La Réunion et celui de la Guadeloupe qui
+  suivent la validité, puis après le second.
+- **Résultat attendu** :
+  - Au premier passage, le devis de La Réunion est expiré, celui de la Guadeloupe encore envoyé ; au second, les deux
+    sont expirés : un devis expire le lendemain de sa validité, au jour de son établissement.
+- **Variantes d'isolation** :
+  - Autre établissement : chaque établissement de la société garde son calendrier : le devis de la Guadeloupe n'expire
+    pas au minuit de La Réunion ; rien d'un établissement n'est clôturé, verrouillé ni signé au minuit d'un autre.
+  - Autre société : un établissement de B, à Paris, au même instant : ses devis expirent à son propre minuit ; la
+    tâche filtre par établissement et ne lit rien de A pour B, ni de B pour A.
+- **Tests existants repris** :
+  - `tests/Feature/Calendrier/HeureLocaleTest.php` · `test_un_devis_expire_le_lendemain_de_sa_validite_au_jour_local`
+
+### `tests/Feature/Calendrier/HeureRepeteeTest` · `test_un_lien_mot_de_passe_oublie_cree_au_premier_passage_expire_apres_exactement_60_minutes`
+
+- **Lot** : L01 (repris du code existant tel quel, L07 le garde).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · Personne ne redonne l'accès du propriétaire : il
+  - `outillage.md` · la société, ses courriers et ses e-mails, le
+- **Données de départ** :
+  - Le propriétaire d'une société (`proprietaire()`) ; l'horloge au 2026-10-25 à 00:30 UTC (02:30, heure d'été de
+    Paris, premier passage de l'heure répétée).
+- **Geste** : demander le lien « Mot de passe oublié », le redemander aussitôt, puis éprouver le lien à 59 min 59 s et
+  à 60 min, et en demander un nouveau.
+- **Résultat attendu** :
+  - Une seconde demande à 00:30:59 est freinée (`RESET_THROTTLED`) ; le lien vaut exactement 60 minutes comptées en
+    UTC : encore valable à 01:29:59, refusé à 01:30:00 (pendant le second passage) ; une demande à 01:31:00 part
+    (`RESET_LINK_SENT`) et remplace le jeton créé avant elle, qui n'est plus valable.
+- **Variantes d'isolation** : sans objet : le lien ne vise que le compte qui le demande ; sa portée est éprouvée par
+  les tests de connexion (L07).
+- **Tests existants repris** :
+  - `tests/Feature/Calendrier/HeureRepeteeTest.php` · `test_un_lien_mot_de_passe_oublie_cree_au_premier_passage_expire_apres_exactement_60_minutes`
+
+### `tests/Feature/Calendrier/HeureRepeteeTest` · `test_un_lien_d_inscription_demande_au_premier_passage_expire_24_heures_plus_tard`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L09 l'adapte (écran d'inscription de la maquette, type de la
+  société).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `outillage.md` · la société, ses courriers et ses e-mails, le
+  - `societe-et-etablissements.md` · Sur la page du lien d'inscription, une fois
+- **Données de départ** :
+  - Aucune société ; l'horloge au 2026-10-25 à 00:30 UTC (premier passage de l'heure répétée à Paris).
+- **Geste** : remplir l'inscription (SIREN fictif, type « Entreprise », adresse e-mail) et l'envoyer ; puis suivre le
+  lien à 2026-10-26 00:29:59 UTC et à 00:30:00 UTC.
+- **Résultat attendu** :
+  - La demande d'inscription et l'e-mail disent la même expiration : le 2026-10-26 à 00:30:00 UTC, 24 heures exactes
+    après la demande.
+  - À 00:29:59, la page du lien s'ouvre (HTTP 200) ; à 00:30:00, le lien est expiré (HTTP 410).
+- **Variantes d'isolation** : sans objet : aucune société n'existe encore ; la demande ne lit rien d'une autre
+  inscription.
+- **Tests existants repris** :
+  - `tests/Feature/Calendrier/HeureRepeteeTest.php` · `test_un_lien_d_inscription_demande_au_premier_passage_expire_24_heures_plus_tard`
+
+### `tests/Feature/Calendrier/HeureRepeteeTest` · `test_un_lien_expire_au_premier_passage_est_refuse_pendant_le_second`
+
+- **Lot** : L01 (repris du code existant tel quel, L09 le garde).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `outillage.md` · la société, ses courriers et ses e-mails, le
+  - `societe-et-etablissements.md` · Sur la page du lien d'inscription, une fois
+- **Données de départ** :
+  - Une demande d'inscription qui expire le 2026-10-25 à 00:40:00 UTC (02:40, heure d'été).
+- **Geste** : suivre le lien à 00:39:59 UTC, puis à 01:20:00 UTC (02:20, heure d'hiver, second passage).
+- **Résultat attendu** :
+  - Avant l'expiration : HTTP 200 ; pendant le second passage, bien que l'heure murale (02:20) soit avant 02:40 : HTTP
+    410 : l'expiration se compare en UTC, jamais en heure murale.
+- **Variantes d'isolation** : sans objet : aucune société n'existe encore.
+- **Tests existants repris** :
+  - `tests/Feature/Calendrier/HeureRepeteeTest.php` · `test_un_lien_expire_au_premier_passage_est_refuse_pendant_le_second`
+
+### `tests/Feature/Calendrier/HeureRepeteeTest` · `test_une_transmission_de_la_propriete_et_une_nouvelle_adresse_expirent_a_leur_instant`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L12 l'adapte (transmission de la maquette).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · Transmission de la propriété : le propriétaire la
+  - `comptes-et-equipe.md` · Un lien part à cette adresse, valable 24
+  - `outillage.md` · la société, ses courriers et ses e-mails, le
+- **Données de départ** :
+  - Une société validée, son établissement (métropole, calendrier de Paris) et ses comptes, par `ouvrirUneSociete()`
+    (la société naît de son inscription, avec son premier établissement) ; son propriétaire et un administrateur prêt
+    à reprendre la propriété (`administrateurPretAReprendre()`) ; l'horloge au 2026-10-25 à 00:30 UTC.
+- **Geste** : le propriétaire demande la transmission et une nouvelle adresse de connexion ; l'horloge passe juste
+  avant, puis juste après l'instant d'expiration de chacune, pendant l'heure répétée ; la confirmation de la nouvelle
+  adresse est tentée après son expiration, puis une nouvelle demande est confirmée à temps.
+- **Résultat attendu** :
+  - La transmission est valable jusqu'à son instant UTC, puis ne l'est plus.
+  - La nouvelle adresse confirmée après son expiration est refusée, rien ne change (l'adresse de connexion reste
+    l'ancienne) ; confirmée à temps, elle devient « nouvelle@boutique.test ».
+- **Variantes d'isolation** :
+  - Autre société : P de B, connecté, suit le lien de transmission de A : `page.introuvable` (« Page introuvable. »),
+    HTTP 404, la même réponse qu'un uuid qui n'existe pas ; rien ne change.
+  - Compte d'un cabinet (L46) : il n'ouvre pas l'espace de la société de A : `page.introuvable` (« Page introuvable.
+    »), HTTP 404, la même réponse qu'un uuid qui n'existe pas.
+- **Tests existants repris** :
+  - `tests/Feature/Calendrier/HeureRepeteeTest.php` · `test_une_transmission_de_la_propriete_et_une_nouvelle_adresse_expirent_a_leur_instant`
+
+### `tests/Feature/Calendrier/HeureRepeteeTest` · `test_un_acces_redonne_apres_une_connexion_du_premier_passage_est_signale`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L07 l'adapte (connexion et profil) ; L12 (accès redonné).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · Chaque renouvellement ferme toutes les sessions du compte,
+  - `outillage.md` · la société, ses courriers et ses e-mails, le
+- **Données de départ** :
+  - Une société validée, son établissement (métropole, calendrier de Paris) et ses comptes, par `ouvrirUneSociete()`
+    (la société naît de son inscription, avec son premier établissement) ; un responsable et un vendeur (`membre()`) ;
+    le vendeur se connecte le 2026-10-25 à 00:50 UTC (02:50, heure d'été).
+- **Geste** : à 01:10 UTC (02:10, heure d'hiver), le responsable redonne l'accès du vendeur, présent, avec un mot de
+  passe choisi devant lui (`RedonnerLAcces`) ; le vendeur se reconnecte.
+- **Résultat attendu** :
+  - Les deux gestes passent sans refus.
+  - À sa connexion, le vendeur lit « Votre connexion précédente : le 25/10/2026 à 02:50 » et « Votre accès a été
+    redonné le 25/10/2026 à 02:10 par » suivi du nom du responsable : l'accès redonné est signalé parce qu'il est
+    postérieur en UTC, même si son heure murale est antérieure.
+- **Variantes d'isolation** :
+  - Autre établissement : un responsable d'un autre établissement ne redonne pas l'accès de ce vendeur :
+    `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas.
+  - Autre société : P de B : `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui
+    n'existe pas ; rien ne change.
+- **Tests existants repris** :
+  - `tests/Feature/Calendrier/HeureRepeteeTest.php` · `test_un_acces_redonne_apres_une_connexion_du_premier_passage_est_signale`
+
+### `tests/Feature/Calendrier/HeureRepeteeTest` · `test_une_demande_d_envoi_anterieure_a_une_nouvelle_emission_n_envoie_pas_la_nouvelle_version`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L27 l'adapte (envois) ; L25 (devis).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · Un e-mail demandé par une personne ne part
+  - `outillage.md` · chaque établissement suit l'heure locale de son territoire
+- **Données de départ** :
+  - Une société validée, son établissement (métropole, calendrier de Paris) et ses comptes, par `ouvrirUneSociete()`
+    (la société naît de son inscription, avec son premier établissement) ; un client et un produit ; un devis émis ;
+    un premier envoi demandé le 2026-10-25 à 00:50 UTC (02:50, heure d'été) ; une nouvelle émission du devis à 01:10
+    UTC (02:10, heure d'hiver) et un second envoi.
+- **Geste** : faire partir les envois en attente.
+- **Résultat attendu** :
+  - Le premier envoi, demandé avant la nouvelle émission, échoue sans rien envoyer ; le second part : un seul e-mail,
+    celui du second envoi, avec la version en cours : l'ordre se lit en UTC, jamais à l'heure murale.
+- **Variantes d'isolation** :
+  - Autre établissement : chaque établissement de la société garde son calendrier : un envoi d'un autre établissement
+    n'est ni retenu ni envoyé par cette décision ; rien d'un établissement n'est clôturé, verrouillé ni signé au
+    minuit d'un autre.
+  - Autre société : les envois de B partent ou échouent selon leurs propres émissions ; rien de A ne part au nom de B.
+- **Tests existants repris** :
+  - `tests/Feature/Calendrier/HeureRepeteeTest.php` · `test_une_demande_d_envoi_anterieure_a_une_nouvelle_emission_n_envoie_pas_la_nouvelle_version`
+
+### `tests/Feature/Calendrier/HeureRepeteeTest` · `test_une_inscription_creee_au_premier_passage_se_clot_sans_code_et_libere_son_siren`
+
+- **Lot** : L01 (repris du code existant tel quel, L09 le garde).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `outillage.md` · la société, ses courriers et ses e-mails, le
+  - `CLAUDE.md` · Règles `unique`/`exists` : limitées à l'établissement ou à
+- **Données de départ** :
+  - Une société inscrite le 2026-10-25 à 00:30 UTC (premier passage) par `inscrireUneSociete()`, avec son premier
+    établissement, jamais validée.
+- **Geste** : clore l'inscription sans code à l'instant de son échéance (`CloreLInscription::cloreSansCode`), puis
+  inscrire le même SIREN avec une autre adresse.
+- **Résultat attendu** :
+  - La clôture réussit et date la société close (`close_le`) ; le SIREN est libéré : la nouvelle inscription le prend.
+- **Variantes d'isolation** : sans objet : l'unicité du SIREN vaut dans tout le logiciel ; le refus d'un SIREN pris ne
+  dit rien d'autre (`InscrireUneSocieteTest`).
+- **Tests existants repris** :
+  - `tests/Feature/Calendrier/HeureRepeteeTest.php` · `test_une_inscription_creee_au_premier_passage_se_clot_sans_code_et_libere_son_siren`
+
+### `tests/Feature/Calendrier/HeureRepeteeTest` · `test_une_vente_au_premier_passage_et_une_au_second_signent_leur_decalage_et_le_verificateur_ne_signale_rien`
+
+- **Lot** : L01 (repris du code existant tel quel, L20 le garde).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `outillage.md` · Le contenu signé garde ses dates avec le
+  - `caisse-et-clotures.md` · Le calendrier d'un établissement est celui de son
+- **Données de départ** :
+  - Une société validée, son établissement (métropole, calendrier de Paris) et ses comptes, par `ouvrirUneSociete()`
+    (la société naît de son inscription, avec son premier établissement) ; un produit et un client ; une vente le
+    2026-10-25 à 00:30 UTC (02:30 +02:00) et une à 01:30 UTC (02:30 +01:00).
+- **Geste** : lancer `php artisan caisse:verifier`.
+- **Résultat attendu** :
+  - Chaque vente signe sa date avec son décalage ; la commande réussit et écrit « Intégrité de la caisse sécurisée
+    vérifiée : aucune anomalie. » : deux heures murales égales ne font pas une anomalie.
+- **Variantes d'isolation** :
+  - Autre établissement : chaque établissement de la société garde son calendrier : la vérification lit la chaîne de
+    chaque établissement à part ; rien d'un établissement n'est clôturé, verrouillé ni signé au minuit d'un autre.
+- **Tests existants repris** :
+  - `tests/Feature/Calendrier/HeureRepeteeTest.php` · `test_une_vente_au_premier_passage_et_une_au_second_signent_leur_decalage_et_le_verificateur_ne_signale_rien`
+
+### `tests/Feature/Calendrier/IsolationDesCalendriersTest` · `test_un_passage_horaire_sans_journee_due_ne_verrouille_aucun_registre`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L02 l'adapte (calendrier des territoires). L21 l'étend (clôture
+  du jour).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `caisse-et-clotures.md` · Le calendrier d'un établissement est celui de son
+  - `CLAUDE.md` · Le calendrier d'un établissement est celui de son
+  - `outillage.md` · chaque établissement suit l'heure locale de son territoire
+- **Données de départ** :
+  - Une société validée, son établissement (métropole, calendrier de Paris) et ses comptes, par `ouvrirUneSociete()`
+    (la société naît de son inscription, avec son premier établissement) ; un établissement en Martinique et un à
+    Paris, chacun avec un vendeur et un produit ; une vente dans chacun le 2026-11-16 à 18:00, heure de la Martinique.
+- **Geste** : lancer `app:cloturer-caisses-automatiquement` à une heure où aucune journée n'est due, puis après le
+  minuit de chaque établissement.
+- **Résultat attendu** :
+  - Au premier passage : la commande réussit et écrit « 0 clôture(s) automatique(s) effectuée(s). » ; aucun verrou
+    n'est pris sur un registre.
+  - Ensuite : chaque établissement a sa clôture du 2026-11-16, à son minuit.
+- **Variantes d'isolation** :
+  - Autre établissement : chaque établissement de la société garde son calendrier : la Martinique n'est pas clôturée
+    au minuit de Paris, ni Paris à celui de la Martinique ; rien d'un établissement n'est clôturé, verrouillé ni signé
+    au minuit d'un autre.
+  - Autre société : un établissement de B, à Paris, au même instant : sa journée se clôt à son minuit ; la tâche
+    filtre par établissement et ne lit rien de A pour B, ni de B pour A.
+- **Tests existants repris** :
+  - `tests/Feature/Calendrier/IsolationDesCalendriersTest.php` · `test_un_passage_horaire_sans_journee_due_ne_verrouille_aucun_registre`
+
+### `tests/Feature/Calendrier/IsolationDesCalendriersTest` · `test_le_verificateur_ne_signale_rien_pour_trois_etablissements_de_trois_fuseaux`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L02 l'adapte (calendrier des territoires). L20 et L21 l'étendent.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `caisse-et-clotures.md` · Le calendrier d'un établissement est celui de son
+  - `CLAUDE.md` · Le calendrier d'un établissement est celui de son
+  - `outillage.md` · Le contenu signé garde ses dates avec le
+- **Données de départ** :
+  - Une société validée, son établissement (métropole, calendrier de Paris) et ses comptes, par `ouvrirUneSociete()`
+    (la société naît de son inscription, avec son premier établissement) ; trois établissements, à Paris (PAR1), en
+    Martinique (FDF1) et à La Réunion (RUN1) ; l'horloge au 2026-12-31 à 19:30 UTC, puis à des instants de part et
+    d'autre de chaque minuit du Nouvel An.
+- **Geste** : vendre dans chaque établissement et lancer la clôture automatique à chaque instant ; puis `php artisan
+  caisse:verifier --complet`.
+- **Résultat attendu** :
+  - Chaque établissement a sa clôture du 2026-12-31 à son minuit ; chaque chaîne a ses propres enregistrements (nombre
+    et suite par établissement, comptés dans le test) ; la vérification complète réussit (code 0) et écrit « Intégrité
+    de la caisse sécurisée vérifiée : aucune anomalie. ».
+- **Variantes d'isolation** :
+  - Autre établissement : chaque établissement de la société garde son calendrier : aucune chaîne ne prend un
+    enregistrement d'un autre établissement ; rien d'un établissement n'est clôturé, verrouillé ni signé au minuit
+    d'un autre.
+  - Autre société : un établissement de B, à Paris, au même instant : sa chaîne reste à part ; la tâche filtre par
+    établissement et ne lit rien de A pour B, ni de B pour A.
+- **Tests existants repris** :
+  - `tests/Feature/Calendrier/IsolationDesCalendriersTest.php` · `test_le_verificateur_ne_signale_rien_pour_trois_magasins_de_trois_fuseaux`
+
+### `tests/Feature/Courriels/DelaiDEnvoiTest` · `test_le_transport_smtp_attend_dix_secondes_par_defaut`
+
+- **Lot** : L08 (repris du code existant tel quel).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `emails-audit-fichiers.md` · Un envoi d'e-mail raté repart aussitôt, puis 30
+- **Données de départ** :
+  - La configuration des e-mails sans `MAIL_TIMEOUT`, transport SMTP.
+- **Geste** : construire le transport SMTP du cadre et lire son flux.
+- **Résultat attendu** :
+  - Le transport est SMTP (`EsmtpTransport`) sur un flux de socket qui attend au plus 10 secondes : un serveur lent ne
+    bloque jamais un geste au-delà.
+- **Variantes d'isolation** : sans objet : la configuration et le transport des e-mails, sans donnée d'une société.
+- **Tests existants repris** :
+  - `tests/Feature/Courriels/DelaiDEnvoiTest.php` · `test_le_transport_smtp_attend_dix_secondes_par_defaut`
+
+### `tests/Feature/Courriels/DelaiDEnvoiTest` · `test_un_serveur_muet_fait_echouer_l_envoi_dans_le_delai`
+
+- **Lot** : L08 (repris du code existant tel quel).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `emails-audit-fichiers.md` · Un envoi d'e-mail raté repart aussitôt, puis 30
+- **Données de départ** :
+  - Un serveur d'essai local qui accepte la connexion sans jamais rien dire (comme le port d'un antivirus qui
+    intercepte les e-mails) ; `MAIL_TIMEOUT` court.
+- **Geste** : envoyer un e-mail par ce serveur.
+- **Résultat attendu** :
+  - L'envoi échoue dans le délai, en moins de 3 secondes, avec l'erreur du transport (« timed out ») ; un envoi qui
+    réussirait ferait échouer le test.
+- **Variantes d'isolation** : sans objet : la configuration et le transport des e-mails, sans donnée d'une société.
+- **Tests existants repris** :
+  - `tests/Feature/Courriels/DelaiDEnvoiTest.php` · `test_un_serveur_muet_fait_echouer_l_envoi_dans_le_delai`
+
+### `tests/Feature/Courriels/DelaiDEnvoiTest` · `test_chaque_variable_de_la_configuration_des_e_mails_figure_dans_env_example`
+
+- **Lot** : L08 (repris du code existant tel quel).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `emails-audit-fichiers.md` · Un envoi d'e-mail raté repart aussitôt, puis 30
+- **Données de départ** :
+  - `config/mail.php` et `.env.example` du dépôt.
+- **Geste** : relever chaque variable que lit `config/mail.php`.
+- **Résultat attendu** :
+  - Chacune figure dans `.env.example`, avec sa valeur ou en exemple commenté ; le message nomme la variable qui
+    manque.
+- **Variantes d'isolation** : sans objet : la configuration et le transport des e-mails, sans donnée d'une société.
+- **Tests existants repris** :
+  - `tests/Feature/Courriels/DelaiDEnvoiTest.php` · `test_chaque_variable_de_la_configuration_des_e_mails_figure_dans_env_example`
+
+### `tests/Feature/Courriels/EnvoisImmediatsTest` · `test_l_inscription_dit_que_son_lien_n_est_pas_parti`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L09 l'adapte (écran d'inscription de la maquette, type de la
+  société).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `emails-audit-fichiers.md` · Un envoi d'e-mail raté repart aussitôt, puis 30
+  - `ecrans.md` · Écrans : une erreur métier s'affiche partout en
+- **Données de départ** :
+  - Un serveur d'envoi muet (`setUp`) ; aucune société.
+- **Geste** : remplir l'inscription (SIREN fictif, type « Entreprise », adresse e-mail, mot de passe) et l'envoyer.
+- **Résultat attendu** :
+  - L'écran garde son formulaire et dit en clair que le lien de confirmation n'est pas parti (notification du serveur
+    muet) ; la demande n'est pas tenue pour envoyée.
+  - Aucune demande d'inscription ne reste en base ; le journal reçoit une alerte critique « L'e-mail de confirmation
+    n'est pas parti … » avec sa cause.
+- **Variantes d'isolation** : sans objet : aucune société n'existe encore ; rien n'est écrit.
+- **Tests existants repris** :
+  - `tests/Feature/Courriels/EnvoisImmediatsTest.php` · `test_l_inscription_dit_que_son_lien_n_est_pas_parti`
+
+### `tests/Feature/Courriels/EssayerUnCourrielTest` · `test_un_serveur_muet_echoue_dans_le_delai_avec_son_remede`
+
+- **Lot** : L08 (repris du code existant tel quel).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `emails-audit-fichiers.md` · Un envoi d'e-mail raté repart aussitôt, puis 30
+- **Données de départ** :
+  - Un serveur d'essai muet ; des identifiants SMTP réglés (`avecDesIdentifiants()`).
+- **Geste** : `php artisan courriel:essayer essai@exemple.test`.
+- **Résultat attendu** :
+  - La commande échoue en moins de 5 secondes et écrit la cause (« le serveur d'envoi ne répond pas. ») et son remède
+    (« un antivirus ou un pare-feu qui intercepte les e-mails en est souvent la cause »).
+- **Variantes d'isolation** : sans objet : la configuration et le transport des e-mails, sans donnée d'une société.
+- **Tests existants repris** :
+  - `tests/Feature/Courriels/EssayerUnCourrielTest.php` · `test_un_serveur_muet_echoue_dans_le_delai_avec_son_remede`
+
+### `tests/Feature/Courriels/EssayerUnCourrielTest` · `test_un_port_ferme_dit_que_rien_n_ecoute`
+
+- **Lot** : L08 (repris du code existant tel quel).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `emails-audit-fichiers.md` · Un envoi d'e-mail raté repart aussitôt, puis 30
+- **Données de départ** :
+  - Un port local libre, où rien n'écoute ; des identifiants SMTP réglés.
+- **Geste** : `php artisan courriel:essayer essai@exemple.test`.
+- **Résultat attendu** :
+  - La commande échoue et écrit « le serveur d'envoi refuse la connexion. » et « Rien n'écoute à cette adresse :
+    vérifiez MAIL_HOST et MAIL_PORT ».
+- **Variantes d'isolation** : sans objet : la configuration et le transport des e-mails, sans donnée d'une société.
+- **Tests existants repris** :
+  - `tests/Feature/Courriels/EssayerUnCourrielTest.php` · `test_un_port_ferme_dit_que_rien_n_ecoute`
+
+### `tests/Feature/Courriels/EssayerUnCourrielTest` · `test_la_commande_dit_l_etat_de_la_file_d_attente`
+
+- **Lot** : L08 (repris du code existant tel quel).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `emails-audit-fichiers.md` · Un envoi d'e-mail raté repart aussitôt, puis 30
+- **Données de départ** :
+  - Trois tâches dans la table `jobs` le 2026-11-12 à 10:00 (heure de Paris) : une en attente, une en attente d'une
+    nouvelle tentative, une réservée par un travailleur arrêté.
+- **Geste** : `php artisan courriel:essayer essai@exemple.test`.
+- **Résultat attendu** :
+  - La commande réussit et écrit « File d'attente : 1 tâche(s) en attente, 1 en attente d'une nouvelle tentative, 1
+    réservée(s) par un travailleur … » et le rappel « php artisan queue:listen doit tourner ».
+- **Variantes d'isolation** : sans objet : la file d'attente technique, sans donnée d'une société ; ce que chaque
+  tâche envoie est éprouvé par les tests des envois (L27).
+- **Tests existants repris** :
+  - `tests/Feature/Courriels/EssayerUnCourrielTest.php` · `test_la_commande_dit_l_etat_de_la_file_d_attente`
+
+### `tests/Feature/Courriels/EssayerUnCourrielTest` · `test_une_adresse_invalide_est_refusee`
+
+- **Lot** : L08 (repris du code existant tel quel).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `emails-audit-fichiers.md` · Un envoi d'e-mail raté repart aussitôt, puis 30
+  - `ecrans.md` · Écrans : une erreur métier s'affiche partout en
+- **Données de départ** :
+  - Aucune donnée.
+- **Geste** : `php artisan courriel:essayer pas-une-adresse`.
+- **Résultat attendu** :
+  - La commande échoue et écrit « « pas-une-adresse » n'est pas une adresse e-mail valide. » ; rien n'est envoyé.
+- **Variantes d'isolation** : sans objet : la configuration et le transport des e-mails, sans donnée d'une société.
+- **Tests existants repris** :
+  - `tests/Feature/Courriels/EssayerUnCourrielTest.php` · `test_une_adresse_invalide_est_refusee`
+
+### `tests/Feature/Courriels/SurveillerLaFileDAttenteTest` · `test_une_tache_recente_ne_declenche_rien`
+
+- **Lot** : L08 (repris du code existant tel quel).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `emails-audit-fichiers.md` · Un envoi d'e-mail raté repart aussitôt, puis 30
+- **Données de départ** :
+  - Le 2026-11-12 à 10:00 (heure de Paris), une tâche disponible depuis 30 secondes, ou réservée depuis moins que le
+    délai de reprise de sa file.
+- **Geste** : `php artisan app:surveiller-la-file-d-attente`.
+- **Résultat attendu** :
+  - La commande réussit et écrit « La file d'attente part normalement. » ; aucune alerte critique au journal ; aucun
+    e-mail.
+- **Variantes d'isolation** : sans objet : la file d'attente technique, sans donnée d'une société ; ce que chaque
+  tâche envoie est éprouvé par les tests des envois (L27).
+- **Tests existants repris** :
+  - `tests/Feature/Courriels/SurveillerLaFileDAttenteTest.php` · `test_une_tache_recente_ne_declenche_rien`
+
+### `tests/Feature/Courriels/SurveillerLaFileDAttenteTest` · `test_une_tache_qui_attend_derriere_une_tache_en_cours_ne_declenche_rien`
+
+- **Lot** : L08 (repris du code existant tel quel).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `emails-audit-fichiers.md` · Un envoi d'e-mail raté repart aussitôt, puis 30
+- **Données de départ** :
+  - Dans la file « telechargements », un téléchargement qui attend son tour derrière un autre en préparation depuis 10
+    minutes, sous le délai de reprise de sa file (1 900 secondes) ; puis le même dans une file où rien n'est en cours.
+- **Geste** : `php artisan app:surveiller-la-file-d-attente` dans chaque cas.
+- **Résultat attendu** :
+  - Derrière une tâche en cours : « La file d'attente part normalement. », sans alerte ni e-mail (son travailleur
+    tourne).
+  - Seul dans sa file : un incident, « File « telechargements » : 1 tâche(s) disponible(s) depuis plus de 2 minutes,
+    que personne ne prend ».
+- **Variantes d'isolation** : sans objet : la file d'attente technique, sans donnée d'une société ; ce que chaque
+  tâche envoie est éprouvé par les tests des envois (L27).
+- **Tests existants repris** :
+  - `tests/Feature/Courriels/SurveillerLaFileDAttenteTest.php` · `test_une_tache_qui_attend_derriere_une_tache_en_cours_ne_declenche_rien`
+
+### `tests/Feature/Courriels/SurveillerLaFileDAttenteTest` · `test_l_editeur_n_est_prevenu_qu_une_fois_par_incident`
+
+- **Lot** : L08 (repris du code existant tel quel).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `emails-audit-fichiers.md` · Un envoi d'e-mail raté repart aussitôt, puis 30
+- **Données de départ** :
+  - Une tâche qu'aucun travailleur ne prend depuis plus de 2 minutes ; l'horloge avance de 5 minutes entre deux
+    passages.
+- **Geste** : lancer la surveillance deux fois pendant l'incident, une fois après que la file est repartie, puis une
+  fois pendant un nouvel incident.
+- **Résultat attendu** :
+  - Chaque passage pendant un incident échoue et l'écrit au journal ; l'éditeur ne reçoit qu'un e-mail par incident ;
+    la file repartie, le passage réussit ; un nouvel incident le prévient de nouveau.
+- **Variantes d'isolation** : sans objet : la file d'attente technique, sans donnée d'une société ; ce que chaque
+  tâche envoie est éprouvé par les tests des envois (L27).
+- **Tests existants repris** :
+  - `tests/Feature/Courriels/SurveillerLaFileDAttenteTest.php` · `test_l_editeur_n_est_prevenu_qu_une_fois_par_incident`
+
+### `tests/Feature/Fichiers/ClamAvTest` · `test_une_erreur_de_clamd_ou_aucune_reponse_le_tient_pour_injoignable`
+
+- **Lot** : L08 (repris du code existant tel quel).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `emails-audit-fichiers.md` · Chaque fichier passe un antivirus (ClamAV sur le
+- **Données de départ** :
+  - Un faux démon clamd local qui répond par une erreur, puis qui ne répond rien.
+- **Geste** : faire analyser un fichier par ce démon.
+- **Résultat attendu** :
+  - Une réponse qui n'est pas un verdict ne juge pas le fichier : l'analyse lève l'erreur « L'antivirus ne répond pas
+    … », jamais « sain » ni « infecté ».
+- **Variantes d'isolation** : sans objet : l'analyse ne lit que les octets du fichier.
+- **Tests existants repris** :
+  - `tests/Feature/Fichiers/ClamAvTest.php` · `test_une_erreur_de_clamd_ou_aucune_reponse_le_tient_pour_injoignable`
+
+### `tests/Feature/Fichiers/ClamAvTest` · `test_un_clamd_injoignable_le_dit`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L08 l'adapte (message en clair).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `emails-audit-fichiers.md` · Chaque fichier passe un antivirus (ClamAV sur le
+  - `ecrans.md` · Écrans : une erreur métier s'affiche partout en
+- **Données de départ** :
+  - Un antivirus réglé sur une prise qui n'existe pas (`unix:///chemin/qui/n/existe/pas.ctl`), délai d'une seconde.
+- **Geste** : faire analyser un fichier.
+- **Résultat attendu** :
+  - L'analyse lève `AntivirusInjoignableException`, dont le message dit l'adresse : « clamd est injoignable à
+    unix:///chemin/qui/n/existe/pas.ctl » ; à l'écran, la personne lit que la pièce n'a pas pu être contrôlée, jamais
+    une erreur technique, et rien n'est enregistré.
+- **Variantes d'isolation** : sans objet : l'analyse ne lit que les octets du fichier.
+- **Tests existants repris** :
+  - `tests/Feature/Fichiers/ClamAvTest.php` · `test_un_clamd_injoignable_le_dit`
+
+### `tests/Feature/Fichiers/ClamAvTest` · `test_la_description_est_la_version_de_clamd`
+
+- **Lot** : L08 (repris du code existant tel quel).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `emails-audit-fichiers.md` · Chaque fichier passe un antivirus (ClamAV sur le
+- **Données de départ** :
+  - Un faux démon clamd qui répond « ClamAV 1.4.3/27800/Tue Nov 10 09:00:00 2026 ».
+- **Geste** : lire la description de l'antivirus.
+- **Résultat attendu** :
+  - La description est exactement la version rendue par clamd ; la commande envoyée est `zVERSION` terminée par un
+    octet nul.
+- **Variantes d'isolation** : sans objet : aucune donnée d'une société.
+- **Tests existants repris** :
+  - `tests/Feature/Fichiers/ClamAvTest.php` · `test_la_description_est_la_version_de_clamd`
+
+### `tests/Feature/Fichiers/ControleDesFichiersTest` · `test_le_code_d_un_flux_d_objets_ou_d_une_mise_a_jour_incrementale_se_voit`
+
+- **Lot** : L08 (repris du code existant tel quel).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `emails-audit-fichiers.md` · Un PDF qui contient du JavaScript, un lancement
+  - `emails-audit-fichiers.md` · Type lu dans son contenu (PDF, JPEG ou
+- **Données de départ** :
+  - Trois PDF qui cachent du JavaScript et une action automatique : dans un flux d'objets compressé, dans une mise à
+    jour incrémentale, et dans une version précédente du fichier ; un PDF propre.
+- **Geste** : contrôler chaque fichier.
+- **Résultat attendu** :
+  - Chacun des trois est refusé pour JavaScript et action automatique, comme ailleurs ; le PDF propre est admis sous
+    son nom « propre.pdf ».
+- **Variantes d'isolation** : sans objet : le contrôle lit les octets du fichier reçu, avant toute écriture et sans
+  rien lire d'une société ; le rangement de la pièce dans son établissement est éprouvé par `PiecesRecuesTest`.
+- **Tests existants repris** :
+  - `tests/Feature/Fichiers/ControleDesFichiersTest.php` · `test_le_code_d_un_flux_d_objets_ou_d_une_mise_a_jour_incrementale_se_voit`
+
+### `tests/Feature/Fichiers/ControleDesFichiersTest` · `test_une_simple_destination_un_lien_et_une_facturx_sont_admis`
+
+- **Lot** : L08 (repris du code existant tel quel).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `emails-audit-fichiers.md` · Un PDF qui contient du JavaScript, un lancement
+  - `emails-audit-fichiers.md` · Le fichier reçu se garde tel quel, octet
+- **Données de départ** :
+  - Des PDF dont l'action d'ouverture n'est qu'une destination d'affichage, un PDF avec un lien cliqué vers un site,
+    une Factur-X (`FA-812.pdf`) ; deux PDF qui joignent un fichier qui n'est pas le XML d'une Factur-X.
+- **Geste** : contrôler chaque fichier.
+- **Résultat attendu** :
+  - Les trois premiers sont admis, de type `application/pdf` ; la Factur-X admise se garde octet pour octet ; un
+    fichier joint autre que le XML d'une Factur-X est refusé (« fichier joint »).
+- **Variantes d'isolation** : sans objet : le contrôle lit les octets du fichier reçu, avant toute écriture et sans
+  rien lire d'une société ; le rangement de la pièce dans son établissement est éprouvé par `PiecesRecuesTest`.
+- **Tests existants repris** :
+  - `tests/Feature/Fichiers/ControleDesFichiersTest.php` · `test_une_simple_destination_un_lien_et_une_facturx_sont_admis`
+
+### `tests/Feature/Fichiers/ControleDesFichiersTest` · `test_une_facturx_dont_le_xml_a_un_doctype_ou_une_entite_est_refusee`
+
+- **Lot** : L08 (repris du code existant tel quel).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `emails-audit-fichiers.md` · Un PDF qui contient du JavaScript, un lancement
+- **Données de départ** :
+  - Des Factur-X dont le XML porte un `DOCTYPE` ou une entité.
+- **Geste** : contrôler chaque fichier.
+- **Résultat attendu** :
+  - Chacune est refusée (« fichier joint ») : le XML d'une Factur-X est bien formé, sans DOCTYPE ni entité, lu sans
+    accès au réseau ni substitution d'entités.
+- **Variantes d'isolation** : sans objet : le contrôle lit les octets du fichier reçu, avant toute écriture et sans
+  rien lire d'une société ; le rangement de la pièce dans son établissement est éprouvé par `PiecesRecuesTest`.
+- **Tests existants repris** :
+  - `tests/Feature/Fichiers/ControleDesFichiersTest.php` · `test_une_facturx_dont_le_xml_a_un_doctype_ou_une_entite_est_refusee`
+
+### `tests/Feature/Fichiers/ControleDesFichiersTest` · `test_une_vraie_mise_a_jour_incrementale_reste_admise`
+
+- **Lot** : L08 (repris du code existant tel quel).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `emails-audit-fichiers.md` · Un PDF qui contient du JavaScript, un lancement
+- **Données de départ** :
+  - Des PDF à mise à jour incrémentale réelle : table classique, lignes de commentaire, flux de table des objets, deux
+    mises à jour de suite, mise à jour d'un PDF linéarisé ou rangé en flux d'objets.
+- **Geste** : contrôler chaque fichier.
+- **Résultat attendu** :
+  - Chacun est admis, de type `application/pdf` : le contrôle ne refuse pas une mise à jour incrémentale qui ne
+    contient rien d'actif.
+- **Variantes d'isolation** : sans objet : le contrôle lit les octets du fichier reçu, avant toute écriture et sans
+  rien lire d'une société ; le rangement de la pièce dans son établissement est éprouvé par `PiecesRecuesTest`.
+- **Tests existants repris** :
+  - `tests/Feature/Fichiers/ControleDesFichiersTest.php` · `test_une_vraie_mise_a_jour_incrementale_reste_admise`
+
+### `tests/Feature/Fichiers/ControleDesFichiersTest` · `test_l_orientation_de_l_appareil_est_appliquee`
+
+- **Lot** : L08 (repris du code existant tel quel).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `emails-audit-fichiers.md` · Une photo est décodée et réenregistrée sans ses
+- **Données de départ** :
+  - Une photo JPEG avec un coin rouge en haut à gauche, pour chacune des huit orientations EXIF de l'appareil.
+- **Geste** : contrôler chaque photo et lire la copie nettoyée.
+- **Résultat attendu** :
+  - La copie nettoyée a les dimensions de l'image vue par l'appareil, et le coin rouge finit où l'appareil l'a vu :
+    l'orientation s'applique aux pixels, puisque l'EXIF ne reste pas.
+- **Variantes d'isolation** : sans objet : le contrôle lit les octets du fichier reçu, avant toute écriture et sans
+  rien lire d'une société ; le rangement de la pièce dans son établissement est éprouvé par `PiecesRecuesTest`.
+- **Tests existants repris** :
+  - `tests/Feature/Fichiers/ControleDesFichiersTest.php` · `test_l_orientation_de_l_appareil_est_appliquee`
+
+### `tests/Feature/Fichiers/ControleDesFichiersTest` · `test_une_image_demesuree_ou_illisible_est_refusee`
+
+- **Lot** : L08 (repris du code existant tel quel).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `emails-audit-fichiers.md` · Type lu dans son contenu (PDF, JPEG ou
+  - `emails-audit-fichiers.md` · Une photo est décodée et réenregistrée sans ses
+- **Données de départ** :
+  - Une « bombe » PNG et une bande PNG dont l'en-tête annonce des dimensions démesurées ; un PNG vide et un JPEG
+    tronqué.
+- **Geste** : contrôler chaque fichier.
+- **Résultat attendu** :
+  - Les deux premiers sont refusés comme « image trop grande », lue dans l'en-tête avant tout décodage ; les deux
+    autres comme « image illisible ».
+- **Variantes d'isolation** : sans objet : le contrôle lit les octets du fichier reçu, avant toute écriture et sans
+  rien lire d'une société ; le rangement de la pièce dans son établissement est éprouvé par `PiecesRecuesTest`.
+- **Tests existants repris** :
+  - `tests/Feature/Fichiers/ControleDesFichiersTest.php` · `test_une_image_demesuree_ou_illisible_est_refusee`
+
+### `tests/Feature/Fichiers/EnvoisTemporairesTest` · `test_les_envois_temporaires_restent_sur_le_disque_prive_jamais_servi`
+
+- **Lot** : L01 (repris du code existant tel quel, L08 le garde).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `emails-audit-fichiers.md` · Une pièce reçue se télécharge toujours en pièce
+  - `emails-audit-fichiers.md` · Le fichier reçu se garde tel quel, octet
+- **Données de départ** :
+  - La configuration de l'application et ses routes.
+- **Geste** : lire le disque des envois temporaires de Livewire, la racine du disque `local` et les routes.
+- **Résultat attendu** :
+  - Les envois temporaires vont au disque `local`, dont la racine est `storage/app/private`, jamais servi ; aucune
+    route ne sert ce disque (`storage.local`) ni n'y écrit (`storage.local.upload`).
+- **Variantes d'isolation** : sans objet : un réglage du serveur ; aucune adresse ne sert un fichier d'une société
+  hors de ses gestes.
+- **Tests existants repris** :
+  - `tests/Feature/Fichiers/EnvoisTemporairesTest.php` · `test_les_envois_temporaires_restent_sur_le_disque_prive_jamais_servi`
+
+### `tests/Feature/Fichiers/PiecesRecuesTest` · `test_la_base_ne_laisse_changer_que_l_analyse_et_le_blocage_une_fois`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L08 l'adapte.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `emails-audit-fichiers.md` · Le fichier reçu se garde tel quel, octet
+  - `emails-audit-fichiers.md` · Chaque fichier passe un antivirus (ClamAV sur le
+- **Données de départ** :
+  - Une société validée, son établissement (métropole, calendrier de Paris) et ses comptes, par `ouvrirUneSociete()`
+    (la société naît de son inscription, avec son premier établissement) ; un membre (`membre()`) ; une pièce reçue «
+    facture.pdf » saisie le 2026-03-02 à 10:00 (heure de Paris).
+- **Geste** : écrire directement la ligne de la pièce : reculer sa dernière analyse ; poser un blocage, puis le
+  changer ; lever le blocage et sa menace ; changer son chemin, son empreinte ou son instant de réception.
+- **Résultat attendu** :
+  - Seule sa dernière analyse avance ; son blocage se pose une fois, avec sa menace, pour toujours ; chaque autre
+    changement est refusé par la base ; à l'écran, un tel refus rendrait `refus.base.structure` (« Cette opération n’a
+    pas pu être enregistrée. Rien n’a été modifié. ») ; la pièce reste telle qu'elle a été reçue.
+- **Variantes d'isolation** :
+  - Autre établissement : une pièce de A2 ne se lit ni ne se télécharge depuis A1 : `page.introuvable` (« Page
+    introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas.
+  - Autre société : P de B, sur une pièce de A par son uuid : `page.introuvable` (« Page introuvable. »), HTTP 404, la
+    même réponse qu'un uuid qui n'existe pas.
+- **Tests existants repris** :
+  - `tests/Feature/Fichiers/PiecesRecuesTest.php` · `test_la_base_ne_laisse_changer_que_l_analyse_et_le_blocage_une_fois`
+
+### `tests/Feature/Filament/CoordonneesEtablissementTest` · `test_un_vendeur_n_y_accede_pas`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L11 l'adapte (paramètres de l'établissement de la maquette, pages
+  refusées).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `ecrans.md` · Un écran de l'espace courant que le compte
+  - `comptes-et-equipe.md` · Un responsable a tous les droits dans son
+  - `comptes-et-equipe.md` · Il n'a jamais les droits de la société
+- **Données de départ** :
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; V (vendeur de A1), sans « Paramètres de l'établissement ».
+- **Geste** : V ouvre l'écran des coordonnées de A1, par le composant de l'écran puis par son adresse (`GET`).
+- **Résultat attendu** :
+  - Les deux fois : `page.pas_ouverte` (« Cette page n’est pas ouverte à votre compte. »), HTTP 403 ; l'écran ne
+    montre aucune coordonnée ; rien n'est écrit.
+- **Variantes d'isolation** :
+  - Autre établissement : R (responsable de A1) tape l'adresse des coordonnées de A2 : `page.introuvable` (« Page
+    introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas.
+  - Autre société : P de B tape l'adresse des coordonnées de A1 : `page.introuvable` (« Page introuvable. »), HTTP
+    404, la même réponse qu'un uuid qui n'existe pas.
+  - Compte d'un cabinet ou expert-comptable déclaré (L46, L50) : le panneau d'un établissement d'un client leur rend
+    `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas.
+- **Tests existants repris** :
+  - `tests/Feature/Filament/CoordonneesMagasinTest.php` · `test_un_vendeur_n_y_accede_pas`
+
+### `tests/Feature/Filament/PanneauxTest` · `test_aucune_ressource_n_est_ouverte_a_la_recherche_globale`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L06 l'adapte (écrans de la maquette).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `ecrans.md` · Ctrl K ouvre une palette des écrans permis
+  - `CLAUDE.md` · Chaque société est strictement isolée des autres, et
+- **Données de départ** :
+  - Les ressources de chaque panneau (établissement, société), dont l'équipe de l'établissement et ses membres.
+- **Geste** : lire, pour chaque ressource, si elle s'ouvre à la recherche globale.
+- **Résultat attendu** :
+  - Aucune ne s'y ouvre : la palette (Ctrl K) ne cherche que des écrans permis, jamais des fiches ; la liste contrôlée
+    contient bien l'équipe de l'établissement et ses membres.
+- **Variantes d'isolation** :
+  - Autre société, autre établissement : sans objet ici : aucune recherche globale n'existe, donc aucune fiche
+    d'ailleurs ne peut y sortir ; les recherches de chaque liste sont éprouvées dans leur établissement par
+    `RechercheSansAccentsTest`.
+- **Tests existants repris** :
+  - `tests/Feature/Filament/PanneauxTest.php` · `test_aucune_ressource_n_est_ouverte_a_la_recherche_globale`
+
+### `tests/Feature/Integrations/TransportMailtrapTest` · `test_un_refus_de_l_api_leve_une_exception_claire_sans_le_jeton_ni_la_boite`
+
+- **Lot** : L01 (repris du code existant tel quel, L08 le garde).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `emails-audit-fichiers.md` · Un envoi d'e-mail raté repart aussitôt, puis 30
+- **Données de départ** :
+  - Le transport des e-mails de développement par l'API de Mailtrap (`setUp`) ; un fournisseur de données des refus de
+    l'API (statut HTTP, réponse, texte attendu, cause), dont des réponses qui répètent le jeton et le numéro de la
+    boîte.
+- **Geste** : envoyer un e-mail quand l'API répond chaque refus.
+- **Résultat attendu** :
+  - Chaque refus lève une exception en français qui dit la cause et son remède, avec le statut HTTP pour code et la
+    cause que lit le classement des échecs d'envoi ; le message ne montre jamais le jeton ni le numéro de la boîte,
+    même quand l'API les répète.
+- **Variantes d'isolation** : sans objet : la configuration et le transport des e-mails, sans donnée d'une société.
+- **Tests existants repris** :
+  - `tests/Feature/Integrations/TransportMailtrapTest.php` · `test_un_refus_de_l_api_leve_une_exception_claire_sans_le_jeton_ni_la_boite`
+
+### `tests/Feature/Integrations/TransportMailtrapTest` · `test_une_api_injoignable_fait_echouer_l_envoi_sans_l_adresse_de_la_boite`
+
+- **Lot** : L01 (repris du code existant tel quel, L08 le garde).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `emails-audit-fichiers.md` · Un envoi d'e-mail raté repart aussitôt, puis 30
+- **Données de départ** :
+  - Le transport Mailtrap vers une adresse d'API qui ne répond pas ; `MAIL_TIMEOUT` à 10 secondes.
+- **Geste** : envoyer un e-mail.
+- **Résultat attendu** :
+  - L'envoi échoue dans le délai, classé « indisponible », avec le message « La boîte de test de Mailtrap n'a pas
+    répondu dans le délai de 10 secondes (MAIL_TIMEOUT) … » ; ni le jeton ni l'adresse de la boîte n'y figurent.
+- **Variantes d'isolation** : sans objet : la configuration et le transport des e-mails, sans donnée d'une société.
+- **Tests existants repris** :
+  - `tests/Feature/Integrations/TransportMailtrapTest.php` · `test_une_api_injoignable_fait_echouer_l_envoi_sans_l_adresse_de_la_boite`
+
+### `tests/Feature/Recherche/RechercheSansAccentsTest` · `test_la_base_plie_chaque_caractere_selon_unicode`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L06 l'adapte (recherche des listes).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `ecrans.md` · Une liste charge les lignes de sa période,
+- **Données de départ** :
+  - La base PostgreSQL 18 de la CI, collation `C.UTF-8` ; toutes les lettres latines, grecques et cyrilliques, la
+    ponctuation, les symboles et les formes pleine chasse, chacun sur sa ligne.
+- **Geste** : plier le texte par la fonction SQL de la recherche (`RechercheSansAccents::FONCTION_SQL`) et par PHP
+  selon Unicode (`pliageSelonUnicode()`).
+- **Résultat attendu** :
+  - Autant de caractères pliés des deux côtés, et le même pliage, caractère par caractère : la décomposition canonique
+    et les minuscules de la base sont celles d'Unicode ; le saut de ligne ne se plie pas et ne se combine à aucun
+    accent.
+- **Variantes d'isolation** : sans objet : le pliage ne lit aucune ligne d'une société ; la recherche d'une liste
+  filtre ensuite dans l'établissement actif.
+- **Tests existants repris** :
+  - `tests/Feature/Recherche/RechercheSansAccentsTest.php` · `test_la_base_plie_chaque_caractere_selon_unicode`
+
+### `tests/Feature/Recherche/RechercheSansAccentsTest` · `test_aucun_accent_ne_reste_une_fois_plie_hors_des_marques_qui_n_en_sont_pas`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L06 l'adapte (recherche des listes).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `ecrans.md` · Une liste charge les lignes de sa période,
+- **Données de départ** :
+  - Les blocs du test précédent et les blocs de marques combinantes d'Unicode (diacritiques, diacritiques étendus et
+    supplémentaires, marques des symboles, demi-marques), sans les plages de `RechercheSansAccents`.
+- **Geste** : plier chaque caractère par la base et chercher les marques combinantes (`\p{Mn}`) qui restent.
+- **Résultat attendu** :
+  - « É », « ῼ » et « Ӂ » se plient en « e », « ω » et « ж », un accent tapé seul en rien ; aucune marque ne reste,
+    hors celles voulues, qui ne sont pas des accents : les signes cyrilliques U+0483 à U+0487 et les points des formes
+    de présentation de l'hébreu (« שׁ » se plie en « ש » suivi du point U+05C1).
+- **Variantes d'isolation** : sans objet : le pliage ne lit aucune ligne d'une société.
+- **Tests existants repris** :
+  - `tests/Feature/Recherche/RechercheSansAccentsTest.php` · `test_aucun_accent_ne_reste_une_fois_plie_hors_des_marques_qui_n_en_sont_pas`
+
+### `tests/Feature/Societe/ConnexionParIdentifiantTest` · `test_une_adresse_en_attente_ou_d_une_inscription_close_coute_comme_une_adresse_inconnue`
+
+- **Lot** : L01 (repris du code existant tel quel, L07 le garde).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `CLAUDE.md` · Règles `unique`/`exists` : limitées à l'établissement ou à
+  - `CLAUDE.md` · Aucun écran ni aucun message du panneau d'un
+- **Données de départ** :
+  - Une société inscrite par `inscrireUneSociete()` (avec son premier établissement), dont le code du courrier a été
+    saisi le 2026-10-09 à 10:00 (heure de Paris) par une autre personne que celle qui l'a inscrite, qui a choisi «
+    representante@example.test », lien pas encore suivi ; le propriétaire d'une inscription close ; le compteur des
+    hachages (`compterLesVerifications()`).
+- **Geste** : essayer de se connecter avec chacune de ces deux adresses, puis avec une adresse inconnue.
+- **Résultat attendu** :
+  - Chaque fois : le message d'échec de la connexion, le même que pour un identifiant ou une adresse inconnus ;
+    personne n'est connecté.
+  - Le même coût : une vérification contre l'empreinte factice, aucun hachage créé, avec le coût bcrypt de la
+    configuration, et autant de requêtes à la base qu'une adresse inconnue.
+- **Variantes d'isolation** : sans objet : la page de connexion est hors de toute société ; sa réponse ne dit jamais
+  si un identifiant ou une adresse existe, ni dans quelle société.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/ConnexionParIdentifiantTest.php` · `test_une_adresse_en_attente_ou_d_une_inscription_close_coute_comme_une_adresse_inconnue`
+
+### `tests/Feature/Societe/ConnexionParIdentifiantTest` · `test_les_compteurs_ignorent_un_x_forwarded_for_venu_d_un_proxy_non_declare`
+
+- **Lot** : L01 (repris du code existant tel quel, L07 le garde).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `CLAUDE.md` · Règles `unique`/`exists` : limitées à l'établissement ou à
+- **Données de départ** :
+  - Une société et un compte ; `PROXIES_DE_CONFIANCE` vide, puis un mandataire déclaré.
+- **Geste** : multiplier les essais de connexion en changeant à chaque fois l'en-tête `X-Forwarded-For` forgé ; puis
+  depuis le mandataire déclaré.
+- **Résultat attendu** :
+  - Sans mandataire déclaré, l'en-tête est ignoré : les compteurs suivent l'adresse de la connexion, et changer
+    d'adresse forgée ne contourne pas l'attente (le message d'échec de la connexion, le même que pour un identifiant
+    ou une adresse inconnus, puis le message qui fait attendre 60 secondes (`LimitationDesConnexions::message(60)`)).
+  - Depuis le mandataire déclaré, l'adresse qu'il transmet est suivie.
+- **Variantes d'isolation** : sans objet : la page de connexion est hors de toute société ; sa réponse ne dit jamais
+  si un identifiant ou une adresse existe, ni dans quelle société.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/ConnexionParIdentifiantTest.php` · `test_les_compteurs_ignorent_un_x_forwarded_for_venu_d_un_proxy_non_declare`
+
+### `tests/Feature/Societe/ConnexionParIdentifiantTest` · `test_une_liste_de_mandataires_trop_large_ne_fait_croire_aucun_x_forwarded_for`
+
+- **Lot** : L01 (repris du code existant tel quel, L07 le garde).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `CLAUDE.md` · Règles `unique`/`exists` : limitées à l'établissement ou à
+- **Données de départ** :
+  - Un fournisseur de données de listes déclarées trop larges : mots-clés (`PRIVATE_SUBNETS`, `private_ranges`), plage
+    `/0`, plage IPv6 qui porte des adresses IPv4 (constat C39 des audits du 07/11/2026).
+- **Geste** : pour chaque liste, multiplier les essais en changeant d'adresse forgée.
+- **Résultat attendu** :
+  - Aucune de ces listes ne fait croire un mandataire : le message d'échec de la connexion, le même que pour un
+    identifiant ou une adresse inconnus, puis le message qui fait attendre 60 secondes
+    (`LimitationDesConnexions::message(60)`) ; seules une adresse IP valide et une plage CIDR étroite déclarées
+    comptent.
+- **Variantes d'isolation** : sans objet : la page de connexion est hors de toute société ; sa réponse ne dit jamais
+  si un identifiant ou une adresse existe, ni dans quelle société.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/ConnexionParIdentifiantTest.php` · `test_une_liste_de_mandataires_trop_large_ne_fait_croire_aucun_x_forwarded_for`
+
+### `tests/Feature/Societe/ConnexionParIdentifiantTest` · `test_le_mandataire_ne_croit_que_les_adresses_et_plages_etroites_declarees`
+
+- **Lot** : L01 (repris du code existant tel quel, L07 le garde).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `CLAUDE.md` · Règles `unique`/`exists` : limitées à l'établissement ou à
+- **Données de départ** :
+  - Une requête venue de 10.0.0.4 qui transmet 203.0.113.7 ; des listes déclarées : l'adresse exacte, des plages
+    étroites (dont une IPv6 qui porte l'IPv4), d'autres adresses, une plage trop large.
+- **Geste** : faire passer la requête par l'intergiciel `FaireConfianceAuxMandataires` et lire l'adresse vue.
+- **Résultat attendu** :
+  - L'adresse transmise n'est crue que depuis une adresse ou une plage étroite déclarée ; une liste qui ne contient
+    pas le mandataire, ou trop large (`10.0.0.0/8` comprise), laisse l'adresse de la connexion.
+- **Variantes d'isolation** : sans objet : un intergiciel du serveur, sans donnée d'une société.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/ConnexionParIdentifiantTest.php` · `test_le_mandataire_ne_croit_que_les_adresses_et_plages_etroites_declarees`
+
+### `tests/Feature/Societe/ConnexionParIdentifiantTest` · `test_sans_mandataire_declare_aucun_x_forwarded_for_n_est_cru_meme_sur_laravel_cloud_forge_ou_vapor`
+
+- **Lot** : L01 (repris du code existant tel quel, L07 le garde).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `CLAUDE.md` · Règles `unique`/`exists` : limitées à l'établissement ou à
+- **Données de départ** :
+  - Aucun mandataire déclaré, sur Laravel Cloud (`LARAVEL_CLOUD=1`) et sur un hôte de Forge ou de Vapor ; puis « * »,
+    « ** » et « REMOTE_ADDR » déclarés.
+- **Geste** : multiplier les essais de connexion en changeant d'adresse forgée.
+- **Résultat attendu** :
+  - Aucun en-tête `X-Forwarded-For` n'est cru, là où le cadre croirait sinon tout mandataire : le message d'échec de
+    la connexion, le même que pour un identifiant ou une adresse inconnus, puis le message qui fait attendre 60
+    secondes (`LimitationDesConnexions::message(60)`).
+- **Variantes d'isolation** : sans objet : la page de connexion est hors de toute société ; sa réponse ne dit jamais
+  si un identifiant ou une adresse existe, ni dans quelle société.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/ConnexionParIdentifiantTest.php` · `test_sans_mandataire_declare_aucun_x_forwarded_for_n_est_cru_meme_sur_laravel_cloud_forge_ou_vapor`
+
+### `tests/Feature/Societe/ConnexionParIdentifiantTest` · `test_se_souvenir_de_moi_ne_vaut_que_pour_le_proprietaire`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L07 l'adapte (connexion de la maquette).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · Propriétaire : une société a un seul propriétaire,
+  - `comptes-et-equipe.md` · Tant que le mot de passe d'un compte
+- **Données de départ** :
+  - Une société validée, son établissement (métropole, calendrier de Paris) et ses comptes, par `ouvrirUneSociete()`
+    (la société naît de son inscription, avec son premier établissement) ; son propriétaire et un vendeur
+    (`membre()`).
+- **Geste** : chacun se connecte avec « Se souvenir de moi » coché.
+- **Résultat attendu** :
+  - Le vendeur est connecté sans refus, mais aucun témoin de rappel n'est posé et son compte n'a pas de jeton de
+    rappel : la case est sans effet.
+  - Le propriétaire est connecté sans refus, avec son témoin de rappel.
+- **Variantes d'isolation** :
+  - Autre établissement : un responsable ou un administrateur n'a pas non plus le rappel ; seul le propriétaire de la
+    société l'a.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/ConnexionParIdentifiantTest.php` · `test_se_souvenir_de_moi_ne_vaut_que_pour_le_proprietaire`
+
+### `tests/Feature/Societe/LimitationDesConnexionsTest` · `test_des_echecs_depuis_ailleurs_ne_bloquent_pas_le_titulaire_sur_son_poste`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L07 l'adapte.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · Tant que le mot de passe d'un compte
+  - `comptes-et-equipe.md` · Identifiant de connexion : chaque compte, propriétaire compris,
+- **Données de départ** :
+  - Une société validée, son établissement (métropole, calendrier de Paris) et ses comptes, par `ouvrirUneSociete()`
+    (la société naît de son inscription, avec son premier établissement) ; un vendeur (`membre()`) connu sur son poste
+    (témoin du poste).
+- **Geste** : un tiers qui connaît l'identifiant du vendeur multiplie les échecs depuis 198.51.100.x ; puis le vendeur
+  se connecte depuis son poste connu.
+- **Résultat attendu** :
+  - Le tiers reçoit le message qui fait attendre le délai de la limitation (`LimitationDesConnexions::message(60)`) ;
+    le vendeur, sur son poste, se connecte sans refus.
+- **Variantes d'isolation** : sans objet : la page de connexion est hors de toute société ; sa réponse ne dit jamais
+  si un identifiant ou une adresse existe, ni dans quelle société.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/LimitationDesConnexionsTest.php` · `test_des_echecs_depuis_ailleurs_ne_bloquent_pas_le_titulaire_sur_son_poste`
+
+### `tests/Feature/Societe/LimitationDesConnexionsTest` · `test_dix_echecs_de_suite_avec_un_temoin_de_poste_le_font_ignorer_une_heure`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L07 l'adapte.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · Tant que le mot de passe d'un compte
+- **Données de départ** :
+  - Une société validée, son établissement (métropole, calendrier de Paris) et ses comptes, par `ouvrirUneSociete()`
+    (la société naît de son inscription, avec son premier établissement) ; un vendeur et le témoin de son poste connu
+    ; le 2026-10-09 à 10:00 (heure de Paris).
+- **Geste** : dix échecs de suite avec le témoin du poste ; puis d'autres échecs, puis le bon mot de passe ; l'heure
+  passée, le bon mot de passe.
+- **Résultat attendu** :
+  - Après dix échecs, le poste est ignoré une heure : les échecs suivants comptent comme ailleurs (le message d'échec
+    de la connexion, le même que pour un identifiant ou une adresse inconnus, puis le message qui fait attendre 60
+    secondes (`LimitationDesConnexions::message(60)`)), même pour le bon mot de passe ; l'heure passée, le poste vaut
+    de nouveau et le vendeur se connecte.
+- **Variantes d'isolation** : sans objet : la page de connexion est hors de toute société ; sa réponse ne dit jamais
+  si un identifiant ou une adresse existe, ni dans quelle société.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/LimitationDesConnexionsTest.php` · `test_dix_echecs_de_suite_avec_un_temoin_de_poste_le_font_ignorer_une_heure`
+
+### `tests/Feature/Societe/LimitationDesConnexionsTest` · `test_un_poste_connu_reste_ignore_l_heure_qui_suit_son_dixieme_echec_meme_etale`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L07 l'adapte.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · Tant que le mot de passe d'un compte
+- **Données de départ** :
+  - Une société validée, son établissement (métropole, calendrier de Paris) et ses comptes, par `ouvrirUneSociete()`
+    (la société naît de son inscription, avec son premier établissement) ; un vendeur et le témoin de son poste ; 9
+    échecs à 10 h, le 10e à 10 h 50 (heure de Paris).
+- **Geste** : essayer de se connecter à 11 h 05, puis à 11 h 51.
+- **Résultat attendu** :
+  - À 11 h 05, le poste est encore ignoré : ses échecs comptent comme ailleurs et font attendre (le message qui fait
+    attendre 60 secondes (`LimitationDesConnexions::message(60)`)) ; à 11 h 51, il vaut de nouveau.
+- **Variantes d'isolation** : sans objet : la page de connexion est hors de toute société ; sa réponse ne dit jamais
+  si un identifiant ou une adresse existe, ni dans quelle société.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/LimitationDesConnexionsTest.php` · `test_un_poste_connu_reste_ignore_l_heure_qui_suit_son_dixieme_echec_meme_etale`
+
+### `tests/Feature/Societe/LimitationDesConnexionsTest` · `test_le_proprietaire_est_prevenu_quand_un_identifiant_de_sa_societe_depasse_le_seuil_d_echecs`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L07 l'adapte ; L08 (avis de l'équipe).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · Il ne se montre qu'à la personne, au
+  - `comptes-et-equipe.md` · Identifiant de connexion : chaque compte, propriétaire compris,
+- **Données de départ** :
+  - Une société validée, son établissement (métropole, calendrier de Paris) et ses comptes, par `ouvrirUneSociete()`
+    (la société naît de son inscription, avec son premier établissement) ; son propriétaire et un vendeur « Paul ».
+- **Geste** : plus de vingt échecs en une heure sur l'identifiant de Paul, depuis plusieurs adresses.
+- **Résultat attendu** :
+  - Le propriétaire reçoit un seul avis dans l'heure : « Le compte de Paul a reçu plus de 20 essais … », qui nomme le
+    compte et jamais son identifiant ; le vendeur ne reçoit aucun avis.
+- **Variantes d'isolation** :
+  - Autre société : le propriétaire de B ne reçoit rien pour un compte de A ; l'avis ne part qu'au propriétaire de la
+    société du compte.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/LimitationDesConnexionsTest.php` · `test_le_proprietaire_est_prevenu_quand_un_identifiant_de_sa_societe_depasse_le_seuil_d_echecs`
+
+### `tests/Feature/Societe/LimitationDesConnexionsTest` · `test_l_alerte_du_seuil_part_en_file`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L07 l'adapte ; L08 (file d'attente).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · Il ne se montre qu'à la personne, au
+- **Données de départ** :
+  - Une société validée, son établissement (métropole, calendrier de Paris) et ses comptes, par `ouvrirUneSociete()`
+    (la société naît de son inscription, avec son premier établissement) ; un vendeur ; notifications et file
+    simulées.
+- **Geste** : dépasser le seuil d'échecs sur l'identifiant du vendeur.
+- **Résultat attendu** :
+  - Une seule tâche d'alerte est mise en file, pour ce compte ; rien n'est envoyé pendant la requête de connexion,
+    dont le délai trahirait sinon que l'identifiant existe.
+- **Variantes d'isolation** : sans objet : la page de connexion est hors de toute société ; sa réponse ne dit jamais
+  si un identifiant ou une adresse existe, ni dans quelle société.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/LimitationDesConnexionsTest.php` · `test_l_alerte_du_seuil_part_en_file`
+
+### `tests/Feature/Societe/LimitationDesConnexionsTest` · `test_la_cle_d_une_saisie_n_est_pas_son_empreinte_sans_cle`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L07 l'adapte.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · Identifiant de connexion : chaque compte, propriétaire compris,
+  - `comptes-et-equipe.md` · Il ne se montre qu'à la personne, au
+- **Données de départ** :
+  - Un identifiant saisi ; le cache en mémoire (`ArrayStore`).
+- **Geste** : échouer une connexion, puis lire les clés du cache.
+- **Résultat attendu** :
+  - La clé du compteur est `connexion-paire:` suivi d'un HMAC SHA-256 de la saisie, de clé dérivée d'`APP_KEY` (HKDF)
+    ; aucune clé du cache ne contient la saisie ni son SHA-256 ; une autre adresse donne une autre clé.
+- **Variantes d'isolation** : sans objet : la page de connexion est hors de toute société ; sa réponse ne dit jamais
+  si un identifiant ou une adresse existe, ni dans quelle société.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/LimitationDesConnexionsTest.php` · `test_la_cle_d_une_saisie_n_est_pas_son_empreinte_sans_cle`
+
+### `tests/Feature/Societe/DroitsConcurrenceTest` · `test_un_retrait_de_valider_et_une_validation_d_achat_simultanes_ne_valident_jamais_apres_le_retrait`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L12 l'adapte (autorisations de la maquette) ; L17 (validation
+  d'un achat).
+- **Groupe** : `concurrence`.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · Le propriétaire coche toutes les autorisations, y compris
+  - `comptes-et-equipe.md` · Personne ne modifie ses propres droits ni ceux
+- **Données de départ** :
+  - Une société validée, son établissement (métropole, calendrier de Paris) et ses comptes, par `ouvrirUneSociete()`
+    (la société naît de son inscription, avec son premier établissement), qui a coché « Revente d'articles » ; son
+    propriétaire ; un membre qui a « Factures d'achat : valider » ; une facture d'achat en brouillon d'un fournisseur
+    de la société, sur un produit ; `DatabaseMigrations` et deux connexions réelles.
+- **Geste** : le propriétaire retire « Factures d'achat : valider » au membre pendant que le membre valide la facture.
+- **Résultat attendu** :
+  - La validation attend la ligne du membre que tient le retrait, la relit, et est refusée : `refus.autorisation`
+    (autorisation `facture_achat.valider`, « Votre compte n’a pas l’autorisation « Factures d’achat : valider ». »),
+    HTTP 403 ; la facture reste en brouillon, sans numéro, et aucune entrée en stock n'est écrite.
+- **Variantes d'isolation** :
+  - Autre établissement : le retrait d'une case dans A1 ne retient pas une validation dans A2 par un membre de A2.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/DroitsConcurrenceTest.php` · `test_un_retrait_de_valider_et_une_validation_d_achat_simultanes_ne_valident_jamais_apres_le_retrait`
+
+### `tests/Feature/Societe/IdentifiantsConcurrenceTest` · `test_deux_retrogradations_simultanees_d_un_administrateur_n_ecrivent_qu_un_etablissement_de_rattachement`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L12 l'adapte (changement de rôle de la maquette).
+- **Groupe** : `concurrence`.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · Changement de rôle : il garde le compte,
+  - `comptes-et-equipe.md` · Un vendeur devient responsable de son établissement ou
+  - `cahier/2` · `affectations.affectations_un_etablissement_par_membre`
+- **Données de départ** :
+  - Une société validée, son établissement (métropole, calendrier de Paris) et ses comptes, par `ouvrirUneSociete()`
+    (la société naît de son inscription, avec son premier établissement) et un autre établissement ; son propriétaire
+    ; un administrateur de tous les établissements, dont l'identifiant est rattaché au premier ; `DatabaseMigrations`
+    et deux connexions réelles.
+- **Geste** : le propriétaire rétrograde l'administrateur en membre au même instant, depuis deux écrans, chacun vers
+  l'établissement de son identifiant.
+- **Résultat attendu** :
+  - La seconde rétrogradation attend la première sur le verrou du compte, relit un compte déjà membre, et est refusée
+    : `refus.comptes.meme_role` (« Ce compte a déjà ce rôle. ») ; un seul établissement de rattachement et une seule
+    affectation sont écrits.
+  - Vers un autre établissement que celui de son identifiant : refusée avant l'écriture,
+    `refus.comptes.etablissement_de_l_identifiant` (« Un compte reste dans l’établissement de son identifiant. »).
+- **Variantes d'isolation** :
+  - Autre société : P de B, sur l'administrateur de A : `page.introuvable` (« Page introuvable. »), HTTP 404, la même
+    réponse qu'un uuid qui n'existe pas ; rien ne change.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/IdentifiantsConcurrenceTest.php` · `test_deux_retrogradations_simultanees_d_un_administrateur_n_ecrivent_qu_un_magasin_de_rattachement`
+
+### `tests/Feature/Societe/IdentifiantsConcurrenceTest` · `test_des_creations_simultanees_d_un_meme_auteur_ne_depassent_pas_la_limite_du_jour`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L12 l'adapte.
+- **Groupe** : `concurrence`.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · Vendeurs et observateurs : seuls le propriétaire et
+  - `comptes-et-equipe.md` · Une demande de création répétée après une réponse
+- **Données de départ** :
+  - Une société validée, son établissement (métropole, calendrier de Paris) et ses comptes, par `ouvrirUneSociete()`
+    (la société naît de son inscription, avec son premier établissement) ; son propriétaire, à qui il ne reste qu'une
+    création de compte pour le jour (comptes déjà créés par la fabrique) ; le 2026-10-12 à 10:00 (heure de Paris) ;
+    `DatabaseMigrations` et deux connexions réelles.
+- **Geste** : le propriétaire crée deux comptes au même instant (« Premier » et « Second »).
+- **Résultat attendu** :
+  - Les deux créations se suivent sur le verrou de l'auteur ; la seconde recompte et est refusée par le message de la
+    limite du jour ; l'auteur a créé exactement la limite, et « Second » n'existe pas.
+- **Variantes d'isolation** :
+  - Autre société : la limite d'un auteur de A ne compte jamais les comptes créés dans B.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/IdentifiantsConcurrenceTest.php` · `test_des_creations_simultanees_d_un_meme_auteur_ne_depassent_pas_la_limite_du_jour`
+
+### `tests/Feature/Societe/JournalAuditResourceTest` · `test_les_filtres_ne_proposent_que_la_societe`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L05 l'adapte (journal d'audit de la maquette).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `emails-audit-fichiers.md` · Il est en ajout seul, chaîné par établissement
+  - `CLAUDE.md` · Chaque société est strictement isolée des autres, et
+  - `CLAUDE.md` · Aucun écran ni aucun message du panneau d'un
+- **Données de départ** :
+  - Une société validée, son établissement (métropole, calendrier de Paris) et ses comptes, par `ouvrirUneSociete()`
+    (la société naît de son inscription, avec son premier établissement) et un second établissement (« Lyon ») ; une
+    autre société ; une entrée d'audit de Lyon, une de la société, une de l'autre société ; le propriétaire connecté.
+- **Geste** : ouvrir le journal d'audit ; filtrer par établissement ; forcer dans le filtre l'établissement de l'autre
+  société.
+- **Résultat attendu** :
+  - Le filtre ne propose que la société et ses établissements ; la liste montre l'entrée de Lyon et celle de la
+    société, jamais celle de l'autre société ; filtré sur Lyon, seule l'entrée de Lyon ; l'établissement forcé d'une
+    autre société ne rend aucune ligne, sans rien dire de lui.
+- **Variantes d'isolation** :
+  - Autre société : l'établissement forcé dans le filtre est la variante : aucune ligne, la même réponse qu'un
+    établissement qui n'existe pas.
+  - Un administrateur, un compte d'un cabinet ou l'expert-comptable déclaré : le journal d'audit est réservé au
+    propriétaire : `page.pas_ouverte` (« Cette page n’est pas ouverte à votre compte. »), HTTP 403 (compte de la
+    société) ou `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas
+    (compte d'un cabinet).
+- **Tests existants repris** :
+  - `tests/Feature/Societe/JournalAuditResourceTest.php` · `test_les_filtres_ne_proposent_que_la_societe`
+
+### `tests/Feature/Societe/JournalAuditResourceTest` · `test_la_fiche_d_une_procedure_de_l_editeur_ne_montre_ni_sa_justification_ni_ses_operateurs`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L05 l'adapte (journal d'audit de la maquette) ; L84 (procédures
+  de l'éditeur).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `emails-audit-fichiers.md` · Journal d'audit : les opérations importantes (factures, paiements,
+  - `emails-audit-fichiers.md` · Il est en ajout seul, chaîné par établissement
+- **Données de départ** :
+  - Une société validée, son établissement (métropole, calendrier de Paris) et ses comptes, par `ouvrirUneSociete()`
+    (la société naît de son inscription, avec son premier établissement) ; son propriétaire connecté ; une entrée
+    d'une procédure exceptionnelle de l'éditeur, avec sa justification (« Jean Valjean »), sa pièce («
+    DOSSIER-2026-0077 »), ses opérateurs, l'utilisateur et la machine d'où elle a été lancée.
+- **Geste** : ouvrir la fiche de l'entrée.
+- **Résultat attendu** :
+  - HTTP 200 ; la fiche dit « Une procédure exceptionnelle de l'éditeur, qui en garde la justification et les pièces »
+    et la nature de la procédure ; ni la justification, ni la pièce, ni les opérateurs, ni l'utilisateur et la
+    machine, que l'entrée garde pour l'éditeur.
+- **Variantes d'isolation** :
+  - Autre société : P de B, sur l'entrée de A par son uuid : `page.introuvable` (« Page introuvable. »), HTTP 404, la
+    même réponse qu'un uuid qui n'existe pas.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/JournalAuditResourceTest.php` · `test_la_fiche_d_une_procedure_de_l_editeur_ne_montre_ni_sa_justification_ni_ses_operateurs`
+
+### `tests/Feature/Societe/JournalAuditResourceTest` · `test_les_entrees_du_credit_de_tva_et_des_charges_nomment_leur_objet`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L05 l'adapte ; L34 (charges) ; L35 (crédit de TVA).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `emails-audit-fichiers.md` · Journal d'audit : les opérations importantes (factures, paiements,
+- **Données de départ** :
+  - Une société validée, son établissement (métropole, calendrier de Paris) et ses comptes, par `ouvrirUneSociete()`
+    (la société naît de son inscription, avec son premier établissement) ; son propriétaire ; le 2026-11-12 à 10:00
+    (heure de Paris), un crédit de TVA déclaré pour 2026-11, une charge et un type de charge.
+- **Geste** : ouvrir le journal d'audit.
+- **Résultat attendu** :
+  - HTTP 200 ; chaque entrée nomme son objet (« <nature> (identifiant <cible>) »), jamais « Fiche (identifiant » sans
+    nature.
+- **Variantes d'isolation** :
+  - Autre société : les entrées de B ne paraissent pas dans le journal de A ; leur uuid rend `page.introuvable` («
+    Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/JournalAuditResourceTest.php` · `test_les_entrees_du_credit_de_tva_et_des_charges_nomment_leur_objet`
+
+### `tests/Feature/Societe/JournalAuditTest` · `test_l_ip_et_le_navigateur_vont_dans_la_trace_separee`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L05 l'adapte.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `emails-audit-fichiers.md` · L'adresse IP et le navigateur, du journal d'audit
+  - `emails-audit-fichiers.md` · Il est en ajout seul, chaîné par établissement
+  - `cahier/2` · `traces_audit.traces_audit_societe_id_entree_audit_id_foreign`
+- **Données de départ** :
+  - Une société validée, son établissement (métropole, calendrier de Paris) et ses comptes, par `ouvrirUneSociete()`
+    (la société naît de son inscription, avec son premier établissement) ; une entrée inscrite par une requête venue
+    de 203.0.113.7, « Navigateur de test » ; une entrée inscrite par une commande.
+- **Geste** : lire la trace de chaque entrée et le contenu chaîné de l'entrée.
+- **Résultat attendu** :
+  - La trace de l'entrée de la requête porte 203.0.113.7 et « Navigateur de test » ; le contenu chaîné de l'entrée ne
+    les contient pas ; l'entrée de la commande n'a aucune trace.
+- **Variantes d'isolation** :
+  - Autre société : la trace d'une entrée de A porte la société de A (clé composée vers son entrée) ; une trace de B
+    ne peut viser une entrée de A.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/JournalAuditTest.php` · `test_l_ip_et_le_navigateur_vont_dans_la_trace_separee`
+
+### `tests/Feature/Societe/JournalAuditTest` · `test_aucun_contenu_signe_ne_contient_d_adresse_ip_ni_de_navigateur`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L05 l'adapte.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `emails-audit-fichiers.md` · L'adresse IP et le navigateur, du journal d'audit
+- **Données de départ** :
+  - Une société validée, son établissement (métropole, calendrier de Paris) et ses comptes, par `ouvrirUneSociete()`
+    (la société naît de son inscription, avec son premier établissement) ; des entrées inscrites par une requête venue
+    de 203.0.113.7, « Navigateur de test ».
+- **Geste** : relire chaque ligne du journal d'audit et de ses têtes.
+- **Résultat attendu** :
+  - Aucune colonne ne porte l'adresse IP ni le navigateur.
+- **Variantes d'isolation** : sans objet : le test relit toutes les lignes des deux tables, de toutes les sociétés,
+  sans filtre : aucune ne doit les porter.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/JournalAuditTest.php` · `test_aucun_contenu_signe_ne_contient_d_adresse_ip_ni_de_navigateur`
+
+### `tests/Feature/Societe/PanneauSocieteTest` · `test_une_declaration_seule_ne_coche_pas_l_etape_de_l_equipe`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L06 l'adapte (accueil de l'espace de la société) ; L50
+  (expert-comptable déclaré).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · Compte de membre : un compte de responsable,
+- **Données de départ** :
+  - Une société validée, son établissement (métropole, calendrier de Paris) et ses comptes, par `ouvrirUneSociete()`
+    (la société naît de son inscription, avec son premier établissement) ; son propriétaire ; l'expert-comptable de la
+    société déclaré ; puis un vendeur créé (`membre()`).
+- **Geste** : ouvrir l'accueil de l'espace de la société et lire l'étape « Ajouter votre équipe ».
+- **Résultat attendu** :
+  - Avec la seule déclaration de l'expert-comptable, l'étape reste à faire : ses comptes ne sont pas l'équipe des
+    établissements ; avec le vendeur, elle est faite et dit « 1 compte en plus du vôtre ».
+- **Variantes d'isolation** :
+  - Autre société : les comptes de B ne comptent jamais dans l'étape de A.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/PanneauSocieteTest.php` · `test_une_declaration_seule_ne_coche_pas_l_etape_de_l_equipe`
+
+### `tests/Feature/Societe/ResponsablesTest` · `test_une_annulation_par_un_appel_direct_sans_droit_est_refusee`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L12 l'adapte (nominations de la maquette).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · Sa nomination prend effet aussitôt ; le propriétaire
+  - `comptes-et-equipe.md` · Il ne nomme et ne retire les responsables
+  - `comptes-et-equipe.md` · Il ne crée, ne nomme ni ne retire
+- **Données de départ** :
+  - Une société validée, son établissement (métropole, calendrier de Paris) et ses comptes, par `ouvrirUneSociete()`
+    (la société naît de son inscription, avec son premier établissement) ; son propriétaire, un administrateur
+    autorisé à nommer, un responsable, un vendeur ; l'administrateur nomme le vendeur responsable ; le propriétaire
+    nomme un autre responsable ; le propriétaire d'une autre société.
+- **Geste** : appeler directement l'annulation de la nomination faite par l'administrateur, par un responsable, un
+  vendeur, la personne nommée elle-même et le propriétaire de l'autre société ; puis l'annulation, par le
+  propriétaire, de la nomination qu'il a faite lui-même.
+- **Résultat attendu** :
+  - Chaque appel sans droit est refusé, `refus.autorisation` (autorisation `proprietaire`, « Votre compte n’a pas
+    l’autorisation « Propriétaire de la société ». »), HTTP 403 (le propriétaire de l'autre société :
+    `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas), sans rien
+    changer : la personne nommée reste responsable.
+  - La nomination faite par le propriétaire ne s'annule pas : `refus.comptes.aucune_nomination_en_attente` (« Aucune
+    nomination de ce compte n’attend votre décision. ») ; le responsable le reste.
+- **Variantes d'isolation** :
+  - Autre société : le propriétaire de B est l'une des variantes du test : `page.introuvable` (« Page introuvable. »),
+    HTTP 404, la même réponse qu'un uuid qui n'existe pas.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/ResponsablesTest.php` · `test_une_annulation_par_un_appel_direct_sans_droit_est_refusee`
+
+### `tests/Feature/Tenancy/EtablissementEnLectureSeuleTest` · `test_le_pdf_d_une_vente_emise_se_telecharge_mais_ne_s_envoie_plus`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L11 l'adapte (lecture seule de la maquette) ; L21 (ticket et son
+  PDF) et L27 (envois) l'étendent.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · Société ou établissement suspendu, fermé, résilié ou révoqué
+  - `cahier/2` · `etablissements.etablissements_ferme_en_lecture_seule`
+- **Données de départ** :
+  - Une société validée et son établissement, ouverts par `ouvrirLEtablissement()` (la société naît de son
+    inscription, avec son premier établissement) ; un ticket vendu avant le changement de statut ; un fournisseur de
+    données des six situations de lecture seule, posées après les ventes (`passerEn()`) : établissement suspendu,
+    établissement fermé, société suspendue, résiliée, révoquée, inscription close.
+- **Geste** : ouvrir la fiche du ticket et télécharger son PDF.
+- **Résultat attendu** :
+  - L'action « Envoyer par e-mail » n'est pas proposée ; le PDF se télécharge, nommé « ticket-<numéro>.pdf », et
+    commence par `%PDF` : la consultation et les téléchargements restent possibles.
+- **Variantes d'isolation** :
+  - Autre établissement : A2, ouvert, dans la même société (situations de l'établissement) : le même geste y passe ;
+    la lecture seule de A1 ne touche jamais A2.
+  - Autre société : B, active, au même instant : le même geste y passe ; la lecture seule de A ne touche jamais B.
+- **Tests existants repris** :
+  - `tests/Feature/Tenancy/MagasinEnLectureSeuleTest.php` · `test_le_pdf_d_une_vente_emise_se_telecharge_mais_ne_s_envoie_plus`
+
+### `tests/Feature/Tenancy/EtablissementEnLectureSeuleTest` · `test_la_journee_se_cloture_toujours_a_la_main`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L11 l'adapte (lecture seule de la maquette) ; L21 (clôture du
+  jour) et L24 (caisse) l'étendent.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · Société ou établissement suspendu, fermé, résilié ou révoqué
+  - `societe-et-etablissements.md` · Clôtures, statuts, déclarations et preuves d'exonération (preuves d'export
+  - `CLAUDE.md` · Le calendrier d'un établissement est celui de son
+  - `cahier/2` · `etablissements.etablissements_ferme_en_lecture_seule`
+- **Données de départ** :
+  - Une société validée et son établissement, ouverts par `ouvrirLEtablissement()` (la société naît de son
+    inscription, avec son premier établissement) ; le 2026-10-05 à 10:00 (heure de Paris), un ticket de 12,00 € vendu,
+    puis la caisse fermée par son vendeur ; un fournisseur de données des six situations de lecture seule, posées
+    après les ventes (`passerEn()`) : établissement suspendu, établissement fermé, société suspendue, résiliée,
+    révoquée, inscription close.
+- **Geste** : clôturer la journée à la main depuis la liste des clôtures.
+- **Résultat attendu** :
+  - La clôture du 2026-10-05 s'écrit : 1 vente, 12,00 € TTC ; les clôtures continuent jusqu'au bout.
+- **Variantes d'isolation** :
+  - Autre établissement : A2, ouvert, dans la même société (situations de l'établissement) : le même geste y passe ;
+    la lecture seule de A1 ne touche jamais A2.
+  - Autre société : B, active, au même instant : le même geste y passe ; la lecture seule de A ne touche jamais B.
+- **Tests existants repris** :
+  - `tests/Feature/Tenancy/MagasinEnLectureSeuleTest.php` · `test_la_journee_se_cloture_toujours_a_la_main`
+
+### `tests/Feature/Tenancy/EtablissementEnLectureSeuleTest` · `test_une_vente_ne_s_emet_plus`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L11 l'adapte (lecture seule de la maquette) ; L21 (factures)
+  l'étend.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · Société ou établissement suspendu, fermé, résilié ou révoqué
+  - `CLAUDE.md` · Une facture émise ne change plus jamais et
+  - `cahier/2` · `etablissements.etablissements_ferme_en_lecture_seule`
+- **Données de départ** :
+  - Une société validée et son établissement, ouverts par `ouvrirLEtablissement()` (la société naît de son
+    inscription, avec son premier établissement) ; une facture en brouillon d'un client, sur un produit, créée avant
+    le changement de statut ; un fournisseur de données des six situations de lecture seule, posées après les ventes
+    (`passerEn()`) : établissement suspendu, établissement fermé, société suspendue, résiliée, révoquée, inscription
+    close.
+- **Geste** : émettre la facture (`EmettreUneFacture`).
+- **Résultat attendu** :
+  - Refusé par le message de la lecture seule, qui nomme la situation (« <situation> : seules la consultation et les
+    téléchargements restent possibles. ») ; la facture reste en brouillon, sans numéro ; aucun enregistrement dans la
+    chaîne des ventes du registre.
+- **Variantes d'isolation** :
+  - Autre établissement : A2, ouvert, dans la même société (situations de l'établissement) : le même geste y passe ;
+    la lecture seule de A1 ne touche jamais A2.
+  - Autre société : B, active, au même instant : le même geste y passe ; la lecture seule de A ne touche jamais B.
+- **Tests existants repris** :
+  - `tests/Feature/Tenancy/MagasinEnLectureSeuleTest.php` · `test_une_vente_ne_s_emet_plus`
+
+### `tests/Feature/Tenancy/EtablissementEnLectureSeuleTest` · `test_un_brouillon_ne_s_emet_ni_ne_s_encaisse_plus`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L11 l'adapte (lecture seule de la maquette) ; L21 et L22
+  (encaissements) l'étendent.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · Société ou établissement suspendu, fermé, résilié ou révoqué
+  - `paiements-et-avoirs.md` · Un compte autorisé à vendre dans l'établissement, le
+  - `cahier/2` · `etablissements.etablissements_ferme_en_lecture_seule`
+- **Données de départ** :
+  - Une société validée et son établissement, ouverts par `ouvrirLEtablissement()` (la société naît de son
+    inscription, avec son premier établissement) ; une facture en brouillon d'un client ; un fournisseur de données
+    des six situations de lecture seule, posées après les ventes (`passerEn()`) : établissement suspendu,
+    établissement fermé, société suspendue, résiliée, révoquée, inscription close.
+- **Geste** : « Émettre et encaisser » le brouillon, carte bancaire 12,00 € hors de la caisse ; puis ouvrir sa fiche.
+- **Résultat attendu** :
+  - Refusé par le message de la lecture seule, qui nomme la situation (« <situation> : seules la consultation et les
+    téléchargements restent possibles. ») ; le brouillon reste sans numéro et aucun paiement n'est écrit.
+  - La fiche du brouillon ne propose plus « Émettre » ni « Émettre et encaisser ».
+- **Variantes d'isolation** :
+  - Autre établissement : A2, ouvert, dans la même société (situations de l'établissement) : le même geste y passe ;
+    la lecture seule de A1 ne touche jamais A2.
+  - Autre société : B, active, au même instant : le même geste y passe ; la lecture seule de A ne touche jamais B.
+- **Tests existants repris** :
+  - `tests/Feature/Tenancy/MagasinEnLectureSeuleTest.php` · `test_un_brouillon_ne_s_emet_ni_ne_s_encaisse_plus`
+
+### `tests/Feature/Tenancy/EtablissementEnLectureSeuleTest` · `test_un_avoir_ne_s_emet_plus`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L11 l'adapte (lecture seule de la maquette) ; L23 (avoirs)
+  l'étend.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · Société ou établissement suspendu, fermé, résilié ou révoqué
+  - `CLAUDE.md` · Une facture émise ne change plus jamais et
+  - `cahier/2` · `etablissements.etablissements_ferme_en_lecture_seule`
+- **Données de départ** :
+  - Une société validée et son établissement, ouverts par `ouvrirLEtablissement()` (la société naît de son
+    inscription, avec son premier établissement) ; un ticket vendu, puis un avoir en brouillon sur sa ligne, avant le
+    changement de statut ; un fournisseur de données des six situations de lecture seule, posées après les ventes
+    (`passerEn()`) : établissement suspendu, établissement fermé, société suspendue, résiliée, révoquée, inscription
+    close.
+- **Geste** : émettre l'avoir.
+- **Résultat attendu** :
+  - Refusé par le message de la lecture seule, qui nomme la situation (« <situation> : seules la consultation et les
+    téléchargements restent possibles. ») ; l'avoir reste en brouillon, sans numéro ; la chaîne des ventes garde le
+    seul enregistrement du ticket.
+- **Variantes d'isolation** :
+  - Autre établissement : A2, ouvert, dans la même société (situations de l'établissement) : le même geste y passe ;
+    la lecture seule de A1 ne touche jamais A2.
+  - Autre société : B, active, au même instant : le même geste y passe ; la lecture seule de A ne touche jamais B.
+- **Tests existants repris** :
+  - `tests/Feature/Tenancy/MagasinEnLectureSeuleTest.php` · `test_un_avoir_ne_s_emet_plus`
+
+### `tests/Feature/Tenancy/EtablissementEnLectureSeuleTest` · `test_une_facture_d_achat_ne_se_valide_plus`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L11 l'adapte (lecture seule de la maquette) ; L17 (factures
+  d'achat) l'étend.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · Société ou établissement suspendu, fermé, résilié ou révoqué
+  - `societe-et-etablissements.md` · « Revente d'articles » : produits suivis en
+  - `cahier/2` · `etablissements.etablissements_ferme_en_lecture_seule`
+- **Données de départ** :
+  - Une société validée et son établissement, ouverts par `ouvrirLEtablissement()` (la société naît de son
+    inscription, avec son premier établissement) ; l'établissement a coché « Revente d'articles » ; une facture
+    d'achat en brouillon d'un fournisseur de la société : 3 unités d'un produit à 20 € HT ; un fournisseur de données
+    des six situations de lecture seule, posées après les ventes (`passerEn()`) : établissement suspendu,
+    établissement fermé, société suspendue, résiliée, révoquée, inscription close.
+- **Geste** : valider la facture d'achat.
+- **Résultat attendu** :
+  - Refusé par le message de la lecture seule, qui nomme la situation (« <situation> : seules la consultation et les
+    téléchargements restent possibles. ») ; la facture reste en brouillon, sans numéro ; le stock du produit reste à
+    0.
+- **Variantes d'isolation** :
+  - Autre établissement : A2, ouvert, dans la même société (situations de l'établissement) : le même geste y passe ;
+    la lecture seule de A1 ne touche jamais A2.
+  - Autre société : B, active, au même instant : le même geste y passe ; la lecture seule de A ne touche jamais B.
+- **Tests existants repris** :
+  - `tests/Feature/Tenancy/MagasinEnLectureSeuleTest.php` · `test_une_facture_d_achat_ne_se_valide_plus`
+
+### `tests/Feature/Tenancy/EtablissementEnLectureSeuleTest` · `test_un_avoir_fournisseur_ne_s_emet_plus`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L11 l'adapte (lecture seule de la maquette) ; L18 (avoirs
+  fournisseur) l'étend.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · Société ou établissement suspendu, fermé, résilié ou révoqué
+  - `societe-et-etablissements.md` · « Revente d'articles » : produits suivis en
+  - `cahier/2` · `etablissements.etablissements_ferme_en_lecture_seule`
+- **Données de départ** :
+  - Une société validée et son établissement, ouverts par `ouvrirLEtablissement()` (la société naît de son
+    inscription, avec son premier établissement) ; l'établissement a coché « Revente d'articles » ; une facture
+    d'achat validée (3 unités en stock), puis un avoir fournisseur en brouillon, avant le changement de statut ; un
+    fournisseur de données des six situations de lecture seule, posées après les ventes (`passerEn()`) : établissement
+    suspendu, établissement fermé, société suspendue, résiliée, révoquée, inscription close.
+- **Geste** : émettre l'avoir fournisseur.
+- **Résultat attendu** :
+  - Refusé par le message de la lecture seule, qui nomme la situation (« <situation> : seules la consultation et les
+    téléchargements restent possibles. ») ; l'avoir reste en brouillon, sans numéro ; le stock reste à 3.
+- **Variantes d'isolation** :
+  - Autre établissement : A2, ouvert, dans la même société (situations de l'établissement) : le même geste y passe ;
+    la lecture seule de A1 ne touche jamais A2.
+  - Autre société : B, active, au même instant : le même geste y passe ; la lecture seule de A ne touche jamais B.
+- **Tests existants repris** :
+  - `tests/Feature/Tenancy/MagasinEnLectureSeuleTest.php` · `test_un_avoir_fournisseur_ne_s_emet_plus`
+
+### `tests/Feature/Tenancy/EtablissementEnLectureSeuleTest` · `test_un_devis_ne_se_numerote_plus`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L11 l'adapte (lecture seule de la maquette) ; L25 (devis)
+  l'étend.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · Société ou établissement suspendu, fermé, résilié ou révoqué
+  - `cahier/2` · `etablissements.etablissements_ferme_en_lecture_seule`
+- **Données de départ** :
+  - Une société validée et son établissement, ouverts par `ouvrirLEtablissement()` (la société naît de son
+    inscription, avec son premier établissement) ; un devis en brouillon d'un client ; un fournisseur de données des
+    six situations de lecture seule, posées après les ventes (`passerEn()`) : établissement suspendu, établissement
+    fermé, société suspendue, résiliée, révoquée, inscription close.
+- **Geste** : émettre le devis.
+- **Résultat attendu** :
+  - Refusé par le message de la lecture seule, qui nomme la situation (« <situation> : seules la consultation et les
+    téléchargements restent possibles. ») ; le devis reste en brouillon, sans numéro.
+- **Variantes d'isolation** :
+  - Autre établissement : A2, ouvert, dans la même société (situations de l'établissement) : le même geste y passe ;
+    la lecture seule de A1 ne touche jamais A2.
+  - Autre société : B, active, au même instant : le même geste y passe ; la lecture seule de A ne touche jamais B.
+- **Tests existants repris** :
+  - `tests/Feature/Tenancy/MagasinEnLectureSeuleTest.php` · `test_un_devis_ne_se_numerote_plus`
+
+### `tests/Feature/Tenancy/EtablissementEnLectureSeuleTest` · `test_les_dernieres_ventes_sont_declarees`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L11 l'adapte (lecture seule de la maquette) ; L21 (clôture du
+  jour) et L41 (e-reporting) l'étendent.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · Société ou établissement suspendu, fermé, résilié ou révoqué
+  - `societe-et-etablissements.md` · Clôtures, statuts, déclarations et preuves d'exonération (preuves d'export
+  - `CLAUDE.md` · Le calendrier d'un établissement est celui de son
+  - `cahier/2` · `etablissements.etablissements_ferme_en_lecture_seule`
+- **Données de départ** :
+  - Une société validée et son établissement, ouverts par `ouvrirLEtablissement()` (la société naît de son
+    inscription, avec son premier établissement) ; le 2026-10-05 à 10:00 (heure de Paris), un ticket de 12,00 € à 20 %
+    vendu avant le changement de statut, le même jour ; un fournisseur de données des six situations de lecture seule,
+    posées après les ventes (`passerEn()`) : établissement suspendu, établissement fermé, société suspendue, résiliée,
+    révoquée, inscription close.
+- **Geste** : à minuit du 2026-10-06, lancer `app:cloturer-caisses-automatiquement`, puis lire l'aperçu de
+  l'e-reporting des particuliers.
+- **Résultat attendu** :
+  - La commande réussit : la journée du 2026-10-05 est clôturée à minuit et reste à déclarer.
+  - L'aperçu déclare une seule transaction : livraisons de biens, taux 20 %, 10,00 € HT et 2,00 € de TVA, les montants
+    enregistrés du ticket, sans rien recalculer.
+- **Variantes d'isolation** :
+  - Autre établissement : A2, ouvert, dans la même société (situations de l'établissement) : le même geste y passe ;
+    la lecture seule de A1 ne touche jamais A2.
+  - Autre société : B, active, au même instant : le même geste y passe ; la lecture seule de A ne touche jamais B.
+- **Tests existants repris** :
+  - `tests/Feature/Tenancy/MagasinEnLectureSeuleTest.php` · `test_les_dernieres_ventes_sont_declarees`
+
+### `tests/Feature/Tenancy/EtablissementEnLectureSeuleTest` · `test_les_factures_en_retard_sont_marquees`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L11 l'adapte (lecture seule de la maquette) ; L21 (retards)
+  l'étend.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · Société ou établissement suspendu, fermé, résilié ou révoqué
+  - `societe-et-etablissements.md` · Clôtures, statuts, déclarations et preuves d'exonération (preuves d'export
+  - `cahier/2` · `etablissements.etablissements_ferme_en_lecture_seule`
+- **Données de départ** :
+  - Une société validée et son établissement, ouverts par `ouvrirLEtablissement()` (la société naît de son
+    inscription, avec son premier établissement) ; le 2026-10-01 à 09:00 (heure de Paris), une facture émise dont
+    l'échéance tombe le 2026-10-02 (`factureEchueAujourdhui()`) ; un fournisseur de données des six situations de
+    lecture seule, posées après les ventes (`passerEn()`) : établissement suspendu, établissement fermé, société
+    suspendue, résiliée, révoquée, inscription close.
+- **Geste** : le 2026-10-03 à 00:15, lancer `app:marquer-factures-en-retard`.
+- **Résultat attendu** :
+  - La commande réussit et la facture passe en retard : les statuts des factures continuent.
+- **Variantes d'isolation** :
+  - Autre établissement : A2, ouvert, dans la même société (situations de l'établissement) : le même geste y passe ;
+    la lecture seule de A1 ne touche jamais A2.
+  - Autre société : B, active, au même instant : le même geste y passe ; la lecture seule de A ne touche jamais B.
+- **Tests existants repris** :
+  - `tests/Feature/Tenancy/MagasinEnLectureSeuleTest.php` · `test_les_factures_en_retard_sont_marquees`
+
+### `tests/Feature/Tenancy/EtablissementEnLectureSeuleTest` · `test_la_verification_d_integrite_continue_sans_anomalie`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L11 l'adapte (lecture seule de la maquette) ; L20 (registre
+  signé) l'étend.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · Société ou établissement suspendu, fermé, résilié ou révoqué
+  - `societe-et-etablissements.md` · Clôtures, statuts, déclarations et preuves d'exonération (preuves d'export
+  - `cahier/2` · `etablissements.etablissements_ferme_en_lecture_seule`
+- **Données de départ** :
+  - Une société validée et son établissement, ouverts par `ouvrirLEtablissement()` (la société naît de son
+    inscription, avec son premier établissement) ; un ticket vendu avant le changement de statut ; un fournisseur de
+    données des six situations de lecture seule, posées après les ventes (`passerEn()`) : établissement suspendu,
+    établissement fermé, société suspendue, résiliée, révoquée, inscription close.
+- **Geste** : vérifier l'intégrité de la caisse sécurisée (`VerifierIntegrite`).
+- **Résultat attendu** :
+  - Le rapport est conforme ; la vérification s'inscrit une fois au journal des événements (« opération de contrôle »)
+    : les événements techniques continuent.
+- **Variantes d'isolation** :
+  - Autre établissement : A2, ouvert, dans la même société (situations de l'établissement) : le même geste y passe ;
+    la lecture seule de A1 ne touche jamais A2.
+  - Autre société : B, active, au même instant : le même geste y passe ; la lecture seule de A ne touche jamais B.
+- **Tests existants repris** :
+  - `tests/Feature/Tenancy/MagasinEnLectureSeuleTest.php` · `test_la_verification_d_integrite_continue_sans_anomalie`
+
+### `tests/Feature/Tenancy/GesteCommenceAvantLaFermetureTest` · `test_une_preuve_commencee_avant_la_fermeture_s_enregistre_encore`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L11 l'adapte (lecture seule de la maquette) ; L21 (preuves
+  d'exonération) et L24 (bordereaux de détaxe) l'étendent.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · Clôtures, statuts, déclarations et preuves d'exonération (preuves d'export
+  - `territoires-et-ventes-hors-de-france.md` · Noter ces preuves, comme le n° du bordereau
+- **Données de départ** :
+  - Une société validée, son établissement (métropole, calendrier de Paris) et ses comptes, par `ouvrirUneSociete()`
+    (la société naît de son inscription, avec son premier établissement) ; une vente qui attend sa preuve
+    d'exonération, ou son bordereau de détaxe ; un fournisseur de données des deux gestes ; l'établissement fermé
+    pendant que l'écran du geste est ouvert, sans que l'établissement actif le sache
+    (`fermerSansQueLEtablissementActifLeSache()`).
+- **Geste** : enregistrer la preuve, ou noter le bordereau, depuis l'écran ouvert avant la fermeture.
+- **Résultat attendu** :
+  - Le geste s'enregistre : une preuve, ou un bordereau ; les preuves continuent jusqu'au bout, comme les clôtures
+    (décision de l'éditeur du 01/11/2026, Q-AF12).
+- **Variantes d'isolation** :
+  - Autre établissement : A2, ouvert, dans la même société (situations de l'établissement) : le même geste y passe ;
+    la lecture seule de A1 ne touche jamais A2.
+  - Autre société : B, active, au même instant : le même geste y passe ; la lecture seule de A ne touche jamais B.
+- **Tests existants repris** :
+  - `tests/Feature/Tenancy/GesteCommenceAvantLaFermetureTest.php` · `test_une_preuve_commencee_avant_la_fermeture_s_enregistre_encore`
+
+### `tests/Feature/Tenancy/IsolationDesSocietesTest` · `test_aucun_reglage_d_une_inscription_close_du_meme_siren_n_est_lu_ni_revele`
+
+- **Lot** : L03 (repris du code existant tel quel, L09 le garde).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `isolation-et-lectures.md` · Chaque société est strictement isolée des autres, et
+  - `isolation-et-lectures.md` · Pour un même SIREN :
+- **Données de départ** :
+  - Une société inscrite puis close sans code, qui avait choisi la raison sociale « Raison choisie par l'autre » et
+    ses réglages ; une nouvelle inscription du même SIREN, libéré par la clôture.
+- **Geste** : lire l'identité et les réglages de la nouvelle société.
+- **Résultat attendu** :
+  - Son identité vient du répertoire Sirene (« SOCIETE FICTIVE <SIREN> »), ses réglages sont vides, les siens ;
+    l'inscription close garde « Raison choisie par l'autre » ; ce sont deux sociétés distinctes.
+- **Variantes d'isolation** :
+  - Autre société : la nouvelle inscription est la variante : elle ne lit rien de la close, ni la close d'elle.
+- **Tests existants repris** :
+  - `tests/Feature/Tenancy/IsolationDesSocietesTest.php` · `test_aucun_reglage_d_une_inscription_close_du_meme_siren_n_est_lu_ni_revele`
+
+### `tests/Feature/Tenancy/IsolationDesSocietesTest` · `test_une_inscription_close_et_la_nouvelle_du_meme_siren_ne_voient_rien_l_une_de_l_autre`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L03 l'adapte (isolation de la maquette) ; L06 (pages refusées).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `isolation-et-lectures.md` · Chaque société est strictement isolée des autres, et
+  - `isolation-et-lectures.md` · Pour un même SIREN :
+  - `CLAUDE.md` · Chaque société est strictement isolée des autres, et
+- **Données de départ** :
+  - Une société « Première » inscrite par `inscrireUneSociete()` (avec son premier établissement), puis close ; une
+    société « Seconde » du même SIREN, inscrite avec son premier établissement ; chacune avec son propriétaire, son
+    journal et ses vérifications.
+- **Geste** : lire, dans chacune, ses établissements, son journal d'audit et ses vérifications ; le propriétaire de la
+  seconde ouvre l'espace de la société de la première par son adresse, et le sien.
+- **Résultat attendu** :
+  - Chacune ne voit que ses établissements, son journal et ses vérifications.
+  - L'espace de la première rend au propriétaire de la seconde `page.introuvable` (« Page introuvable. »), HTTP 404,
+    la même réponse qu'un uuid qui n'existe pas ; le sien montre « Seconde », jamais « Première ».
+- **Variantes d'isolation** :
+  - Autre société : les deux inscriptions du même SIREN sont deux sociétés : chacune est la variante de l'autre.
+- **Tests existants repris** :
+  - `tests/Feature/Tenancy/IsolationDesSocietesTest.php` · `test_une_inscription_close_et_la_nouvelle_du_meme_siren_ne_voient_rien_l_une_de_l_autre`
+
+### `tests/Feature/Tenancy/IsolationDesSocietesTest` · `test_la_cloture_d_une_inscription_ne_retire_que_l_adresse_de_son_proprietaire`
+
+- **Lot** : L03 (repris du code existant tel quel, L09 le garde).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `isolation-et-lectures.md` · Chaque société est strictement isolée des autres, et
+  - `caisse-et-clotures.md` · les entrées d'audit de gestion des accès (après
+- **Données de départ** :
+  - Trois sociétés inscrites, chacune avec son premier établissement : une échue (inscrite le 2026-10-01 à 10:00,
+    heure de Paris, jamais validée), une validée (code du courrier saisi), une récente.
+- **Geste** : lancer `php artisan app:clore-inscriptions-sans-code` après l'échéance de la première.
+- **Résultat attendu** :
+  - La commande écrit « 1 inscription(s) close(s). » et réussit.
+  - Seul le propriétaire de l'inscription échue perd son adresse de connexion ; ceux de la validée et de la récente
+    gardent « validee@exemple.fr » et « recente@exemple.fr » ; le retrait s'inscrit une fois, au seul journal d'audit
+    de la société close.
+- **Variantes d'isolation** :
+  - Autre société : les deux autres sociétés sont les variantes : leur journal ne reçoit rien.
+- **Tests existants repris** :
+  - `tests/Feature/Tenancy/IsolationDesSocietesTest.php` · `test_la_cloture_d_une_inscription_ne_retire_que_l_adresse_de_son_proprietaire`
+
+### `tests/Feature/Tenancy/LigneDeCourrielTest` · `test_un_texte_sur_plusieurs_lignes_se_lit_sur_une_seule_ligne_sans_bloc_de_code`
+
+- **Lot** : L08 (repris du code existant tel quel).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `emails-audit-fichiers.md` · Un envoi d'e-mail raté repart aussitôt, puis 30
+- **Données de départ** :
+  - Chaque avis de l'équipe et chaque e-mail qui reprend un texte saisi ; un texte de plusieurs lignes dont une ligne
+    vide est suivie d'un retrait de quatre espaces ou d'une tabulation, et des caractères qui se liraient en
+    références (« &#46; »).
+- **Geste** : rendre chaque avis en HTML et en texte.
+- **Résultat attendu** :
+  - Aucun bloc de code (`<pre>` ni `<code>`) ; les lignes se réunissent en une seule, dans la phrase de l'avis, la
+    ponctuation lue telle quelle ; aucune référence « &# » ne reste lisible ; la version en texte dit la même ligne.
+- **Variantes d'isolation** : sans objet : la mise en forme d'un texte ; à qui part chaque avis est éprouvé par les
+  tests des avis (L08).
+- **Tests existants repris** :
+  - `tests/Feature/Tenancy/LigneDeCourrielTest.php` · `test_un_texte_sur_plusieurs_lignes_se_lit_sur_une_seule_ligne_sans_bloc_de_code`
+
+### `tests/Feature/Tenancy/LigneDeCourrielTest` · `test_une_ligne_sans_rien_de_particulier_reste_lisible`
+
+- **Lot** : L08 (repris du code existant tel quel).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `emails-audit-fichiers.md` · Un envoi d'e-mail raté repart aussitôt, puis 30
+- **Données de départ** :
+  - Une ligne simple : « Votre facture n'est pas partie. Réessayez dans 2 minutes. ».
+- **Geste** : la passer par la mise en forme des lignes de courriel.
+- **Résultat attendu** :
+  - Le texte rendu est exactement celui attendu, apostrophe et points échappés (`&#039;`, `&#46;`), et se lit tel
+    quel.
+- **Variantes d'isolation** : sans objet : la mise en forme d'un texte.
+- **Tests existants repris** :
+  - `tests/Feature/Tenancy/LigneDeCourrielTest.php` · `test_une_ligne_sans_rien_de_particulier_reste_lisible`
+
+### `tests/Feature/Tenancy/VerificationDeLIsolationTest` · `test_une_fonction_de_garde_sans_chemin_de_recherche_fixe_est_signalee`
+
+- **Lot** : L03 (repris du code existant tel quel, chaque lot qui ajoute une garde l'étend).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `CLAUDE.md` · Clés : en base, toute référence d'une table
+  - `isolation-et-lectures.md` · Chaque société est strictement isolée des autres, et
+- **Données de départ** :
+  - La base migrée ; la fonction de garde `garde_vente_factures()` dont le chemin de recherche est retiré (`ALTER
+    FUNCTION … RESET search_path`).
+- **Geste** : lancer les contrôles de la base de la vérification de l'isolation (`ControlesDeLaBase`).
+- **Résultat attendu** :
+  - Le défaut est signalé : SQL, table `factures`, fonction `garde_vente_factures`, « aucun search_path fixé ».
+- **Variantes d'isolation** : sans objet : un contrôle du schéma ; la vérification de chaque nuit lit toutes les
+  sociétés.
+- **Tests existants repris** :
+  - `tests/Feature/Tenancy/VerificationDeLIsolationTest.php` · `test_une_fonction_de_garde_sans_chemin_de_recherche_fixe_est_signalee`
+
+### `tests/Unit/CalendrierTest` · `test_un_decalage_en_mois_ne_deborde_pas_en_fin_de_mois`
+
+- **Lot** : L01 (repris du code existant tel quel, L02 le garde).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `caisse-et-clotures.md` · Le calendrier d'un établissement est celui de son
+  - `outillage.md` · chaque établissement suit l'heure locale de son territoire
+- **Données de départ** :
+  - Le calendrier de Paris ; des jours de fin de mois (31 janvier, 31 mars…).
+- **Geste** : décaler chaque instant d'un mois à la même heure murale.
+- **Résultat attendu** :
+  - Le 31 janvier à 12:00 plus un mois donne le 28 février à 12:00, jamais un jour de mars ; chaque décalage reste
+    dans son mois.
+- **Variantes d'isolation** : sans objet : un calcul de dates, sans donnée d'une société.
+- **Tests existants repris** :
+  - `tests/Unit/CalendrierTest.php` · `test_un_decalage_en_mois_ne_deborde_pas_en_fin_de_mois`
+
+### `tests/Unit/CalendrierTest` · `test_l_horodatage_signe_est_en_utc`
+
+- **Lot** : L01 (repris du code existant tel quel, L02 le garde).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `outillage.md` · Le contenu signé garde ses dates avec le
+- **Données de départ** :
+  - Trois instants : le 2026-10-09 à 10:00 (heure de Paris) et 02:30 du 2026-10-25, à +02:00 puis à +01:00.
+- **Geste** : former l'horodatage signé de chacun.
+- **Résultat attendu** :
+  - « 20261009080000Z », « 20261025003000Z » et « 20261025013000Z » : l'horodatage signé est en UTC et distingue les
+    deux 02:30.
+- **Variantes d'isolation** : sans objet : un calcul de dates.
+- **Tests existants repris** :
+  - `tests/Unit/CalendrierTest.php` · `test_l_horodatage_signe_est_en_utc`
+
+### `tests/Unit/CalendrierTest` · `test_les_jours_s_ajoutent_et_se_comptent_en_jours_entiers`
+
+- **Lot** : L01 (repris du code existant tel quel, L02 le garde).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `caisse-et-clotures.md` · Le calendrier d'un établissement est celui de son
+  - `outillage.md` · chaque établissement suit l'heure locale de son territoire
+- **Données de départ** :
+  - L'horloge au 2026-07-14T22:30:00Z (le 15 juillet à Paris).
+- **Geste** : ajouter des jours, compter les jours entre deux dates, calculer des échéances, et lire le jour de Paris.
+- **Résultat attendu** :
+  - Les jours se calculent en jours entiers, sans fuseau, à travers les changements d'heure et les années bissextiles
+    (le 2028-02-29 compris) ; 30, -30, 0 et 365 jours entre les dates du test ; le jour où l'on est se lit à Paris :
+    2026-07-15.
+- **Variantes d'isolation** : sans objet : un calcul de dates.
+- **Tests existants repris** :
+  - `tests/Unit/CalendrierTest.php` · `test_les_jours_s_ajoutent_et_se_comptent_en_jours_entiers`
+
+### `tests/Unit/CalendrierTest` · `test_un_jour_mal_forme_n_est_pas_un_jour_valide`
+
+- **Lot** : L01 (repris du code existant tel quel, L02 le garde).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `caisse-et-clotures.md` · Le calendrier d'un établissement est celui de son
+- **Données de départ** :
+  - Un fournisseur de données de jours mal formés (mois 13, 30 février, heure ajoutée, chiffres manquants…).
+- **Geste** : valider chaque jour, puis s'en servir dans un calcul de jours.
+- **Résultat attendu** :
+  - `Calendrier::jourValide()` rend nul ; le calcul le refuse (`InvalidArgumentException`) et ne le lit jamais.
+- **Variantes d'isolation** : sans objet : un calcul de dates.
+- **Tests existants repris** :
+  - `tests/Unit/CalendrierTest.php` · `test_un_jour_mal_forme_n_est_pas_un_jour_valide`
+
+### `tests/Unit/CalendrierTest` · `test_un_jour_bien_forme_est_un_jour_valide`
+
+- **Lot** : L01 (repris du code existant tel quel, L02 le garde).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `caisse-et-clotures.md` · Le calendrier d'un établissement est celui de son
+- **Données de départ** :
+  - Le 2028-02-29 et le 2026-10-25.
+- **Geste** : valider chaque jour.
+- **Résultat attendu** :
+  - Chacun est rendu tel quel : un jour bien formé est un jour valide, le 29 février d'une année bissextile compris.
+- **Variantes d'isolation** : sans objet : un calcul de dates.
+- **Tests existants repris** :
+  - `tests/Unit/CalendrierTest.php` · `test_un_jour_bien_forme_est_un_jour_valide`
+
+### `tests/Unit/CauseDEchecDEnvoiTest` · `test_une_connexion_qui_ne_s_etablit_pas_donne_les_remedes_du_port_ferme_et_du_port_filtre`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L08 l'adapte (cause d'échec en clair).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `emails-audit-fichiers.md` · Un envoi d'e-mail raté repart aussitôt, puis 30
+- **Données de départ** :
+  - Une erreur de connexion au serveur d'envoi, dans une langue du système que PILIQI ne lit pas.
+- **Geste** : classer l'erreur et lire son remède.
+- **Résultat attendu** :
+  - Le remède donne les deux pistes : l'adresse et le port du serveur (« vérifiez MAIL_HOST et MAIL_PORT »), puis le
+    port filtré et l'essai du port 587 (« MAIL_PORT=587 », « Test-NetConnection sandbox.smtp.mailtrap.io -Port 2525
+    »).
+- **Variantes d'isolation** : sans objet : le classement d'une erreur, sans donnée d'une société.
+- **Tests existants repris** :
+  - `tests/Unit/CauseDEchecDEnvoiTest.php` · `test_une_connexion_qui_ne_s_etablit_pas_donne_les_remedes_du_port_ferme_et_du_port_filtre`
+
+### `tests/Unit/CauseDEchecDEnvoiTest` · `test_un_envoi_d_une_seule_tentative_ne_parle_pas_de_chaque_tentative`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L08 l'adapte.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `emails-audit-fichiers.md` · Un envoi d'e-mail raté repart aussitôt, puis 30
+- **Données de départ** :
+  - Un envoi échoué parce que le serveur ne répond pas, après plusieurs tentatives, puis après une seule
+    (`QUEUE_CONNECTION=sync`).
+- **Geste** : former le message de l'échec dans chaque cas.
+- **Résultat attendu** :
+  - Plusieurs tentatives : « L'e-mail n'est pas parti : le serveur d'envoi ne répond pas, à chaque tentative… » ; une
+    seule : « L'e-mail n'est pas parti : le serveur d'envoi ne répond pas. Plus… », sans « à chaque tentative ».
+- **Variantes d'isolation** : sans objet : le classement d'une erreur.
+- **Tests existants repris** :
+  - `tests/Unit/CauseDEchecDEnvoiTest.php` · `test_un_envoi_d_une_seule_tentative_ne_parle_pas_de_chaque_tentative`
+
+### `tests/Unit/CauseDEchecDEnvoiTest` · `test_seule_une_adresse_refusee_fait_verifier_l_adresse`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L08 l'adapte.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `emails-audit-fichiers.md` · Un envoi d'e-mail raté repart aussitôt, puis 30
+- **Données de départ** :
+  - Chaque cause d'échec d'un envoi (énumération `CauseDEchecDEnvoi`), dont l'adresse refusée et les causes de la
+    plateforme.
+- **Geste** : lire, pour chaque cause, son message, si elle tient à la plateforme et si elle vaut une nouvelle
+  tentative.
+- **Résultat attendu** :
+  - Seule une adresse refusée dit « vérifiez l'adresse du destinataire », ne tient pas à la plateforme et ne vaut pas
+    de nouvelle tentative ; toute cause de la plateforme dit de renvoyer plus tard ou de prévenir l'éditeur, jamais de
+    vérifier l'adresse.
+- **Variantes d'isolation** : sans objet : le classement d'une erreur.
+- **Tests existants repris** :
+  - `tests/Unit/CauseDEchecDEnvoiTest.php` · `test_seule_une_adresse_refusee_fait_verifier_l_adresse`
+
+### `tests/Unit/ErreursOpenSslTest` · `test_le_detail_ne_rend_que_les_erreurs_de_l_operation_chacune_une_fois`
+
+- **Lot** : L20 (repris du code existant tel quel).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `outillage.md` · Le contenu signé garde ses dates avec le
+- **Données de départ** :
+  - Une erreur d'OpenSSL restée d'une opération précédente ; une opération qui échoue en répétant la même erreur.
+- **Geste** : lire le détail des erreurs de l'opération (hors de Windows).
+- **Résultat attendu** :
+  - Le détail commence par « Erreurs d'OpenSSL : error: » et finit par un point ; il ne contient pas l'erreur
+    précédente, contient chaque erreur une fois, et la file d'OpenSSL en sort vide ; aucune marche à suivre ne s'y
+    ajoute.
+- **Variantes d'isolation** : sans objet : une erreur de la bibliothèque de signature.
+- **Tests existants repris** :
+  - `tests/Unit/ErreursOpenSslTest.php` · `test_le_detail_ne_rend_que_les_erreurs_de_l_operation_chacune_une_fois`
+
+### `tests/Unit/ErreursOpenSslTest` · `test_sous_windows_le_detail_dit_de_regler_openssl_conf_sur_le_fichier_openssl_cnf_de_php`
+
+- **Lot** : L20 (repris du code existant tel quel).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `outillage.md` · Le contenu signé garde ses dates avec le
+- **Données de départ** :
+  - Une opération d'OpenSSL qui échoue, le système vu comme Windows.
+- **Geste** : lire le détail des erreurs.
+- **Résultat attendu** :
+  - Le détail commence par « Erreurs d'OpenSSL : error: » et finit par la marche à suivre : « … Sous Windows, PHP ne
+    trouve pas le fichier openssl.cnf tant que la variable d'environnement OPENSSL_CONF … » (le poste de l'éditeur est
+    sous Windows).
+- **Variantes d'isolation** : sans objet : une erreur de la bibliothèque de signature.
+- **Tests existants repris** :
+  - `tests/Unit/ErreursOpenSslTest.php` · `test_sous_windows_le_detail_dit_de_regler_openssl_conf_sur_le_fichier_openssl_cnf_de_php`
+
+### `tests/Unit/ErreursOpenSslTest` · `test_sans_erreur_d_openssl_le_detail_le_dit`
+
+- **Lot** : L20 (repris du code existant tel quel).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `outillage.md` · Le contenu signé garde ses dates avec le
+- **Données de départ** :
+  - Aucune erreur dans la file d'OpenSSL.
+- **Geste** : lire le détail des erreurs.
+- **Résultat attendu** :
+  - « OpenSSL n'a laissé aucun message d'erreur. »
+- **Variantes d'isolation** : sans objet : une erreur de la bibliothèque de signature.
+- **Tests existants repris** :
+  - `tests/Unit/ErreursOpenSslTest.php` · `test_sans_erreur_d_openssl_le_detail_le_dit`
+
+### `tests/Unit/TerritoireTest` · `test_seuls_la_guyane_et_mayotte_ne_sont_pas_encore_pris_en_charge`
+
+- **Lot** : L02 (repris du code existant tel quel, L11 l'éprouve à la création).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · Guyane et Mayotte entrent dans PILIQI : la
+  - `territoires-et-ventes-hors-de-france.md` · Guyane et Mayotte (décision du 08/12/2026) : la
+- **Données de départ** :
+  - Les territoires de l'énumération `Territoire`.
+- **Geste** : relever les territoires dont PILIQI ne calcule pas encore tout (`estPrisEnCharge()` faux).
+- **Résultat attendu** :
+  - Exactement la Guyane et Mayotte : ils entrent dans PILIQI, sans TVA, et la création de leur établissement dit
+    `avertissement.etablissements.octroi_de_mer_non_calcule` (« La TVA n’existe pas dans ce territoire, et PILIQI ne
+    calcule pas l’octroi de mer de cet établissement. ») ; tout autre territoire de PILIQI est pris en charge.
+- **Variantes d'isolation** : sans objet : une énumération, sans donnée d'une société.
+- **Tests existants repris** :
+  - `tests/Unit/TerritoireTest.php` · `test_seuls_la_guyane_et_mayotte_ne_sont_pas_encore_pris_en_charge`
+
+### `tests/Unit/VerificationDesAutorisationsTest` · `test_un_client_ne_propose_a_son_cabinet_que_les_libelles_de_ce_qu_il_peut_lui_accorder`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L04 l'adapte (référentiel des autorisations) ; L49 (autorisations
+  du lien) l'étend.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · Les autorisations d'établissement se rangent en deux familles,
+- **Données de départ** :
+  - Le référentiel des autorisations ; une société « Entreprise » et chacune des activités qu'un établissement peut
+    cocher.
+- **Geste** : lire les libellés qu'un client propose à son cabinet.
+- **Résultat attendu** :
+  - Exactement les autorisations qu'il peut lui accorder, sans celles qui ne s'accordent qu'en paire ; chacune a son
+    libellé du référentiel, sauf trois plus précis (« Factures : voir toutes celles de l'établissement », « Clôtures
+    de caisse : voir toutes celles de l'établissement », « Produits : créer ceux d'une facture d'achat ou d'un
+    inventaire d'ouverture »).
+- **Variantes d'isolation** : sans objet : le référentiel, sans donnée d'une société ; ce qu'un cabinet lit chez son
+  client est éprouvé au module 14.
+- **Tests existants repris** :
+  - `tests/Unit/VerificationDesAutorisationsTest.php` · `test_un_client_ne_propose_a_son_cabinet_que_les_libelles_de_ce_qu_il_peut_lui_accorder`
+
 ## Écrans et gestes en navigateur
 
 ### `tests/Browser/Coquille/PanneauDUnAutreEtablissementTest` · `test_panneau_hors_de_la_portee_page_introuvable_sans_rien_de_lui`
@@ -10354,6 +13433,11 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; ni nom, ni
     code, ni territoire, ni menu de Maison Ferrand dans la barre latérale ni dans la page.
   - Autre établissement : ce test est lui-même la variante.
+- **Tests existants repris** :
+  - `tests/Browser/IsolationTest.php` · « le vendeur d’un magasin qui tape l’adresse d’un autre magasin de sa société reçoit la page introuvable »
+  - `tests/Browser/IsolationTest.php` · « le propriétaire d’une société qui tape l’adresse d’une facture ou de l’espace d’une autre société reçoit la page introuvable »
+  - `tests/Browser/IsolationTest.php` · « le collaborateur d’un cabinet qui tape l’adresse du magasin d’une société qui n’est pas son client reçoit la page introuvable »
+  - `tests/Feature/Tenancy/AccesAuxPanneauxTest.php` · `test_apres_la_connexion_chacun_va_a_l_accueil_de_son_panneau`
 
 ### `tests/Browser/Coquille/PanneauDUnAutreEtablissementTest` · `test_homonyme_n_herite_ni_de_la_route_ni_de_la_portee`
 
@@ -10400,6 +13484,10 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Autre société : S. Haddad (Mobile Express) ouvre l'adresse de cette page de Maison Ferrand, avec son uuid :
     `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; ni nom, ni
     code, ni territoire, ni menu de Maison Ferrand dans la barre latérale ni dans la page.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/PanneauSocieteTest.php` · `test_chaque_ressource_et_page_du_panneau_societe_a_une_policy_complete`
+  - `tests/Feature/Societe/PanneauSocieteTest.php` · `test_une_societe_suspendue_garde_son_espace_consultable_mais_ne_cree_rien`
+  - `tests/Feature/Societe/PanneauSocieteTest.php` · `test_une_societe_revoquee_ne_gere_plus_son_equipe`
 
 ### `tests/Browser/Coquille/OuvrirUnEspaceTest` · `test_passer_de_l_espace_de_la_societe_au_panneau_d_un_etablissement`
 
@@ -10426,6 +13514,16 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     HTTP 404, la même réponse qu'un uuid qui n'existe pas.
   - Autre société : S. Haddad ouvre l'adresse du panneau de `LYO` : `page.introuvable` (« Page introuvable. »), HTTP
     404, la même réponse qu'un uuid qui n'existe pas ; ni nom, ni code, ni territoire de Maison Ferrand.
+- **Tests existants repris** :
+  - `tests/Feature/AccueilTest.php` · `test_la_racine_du_site_redirige_vers_le_panneau_des_magasins`
+  - `tests/Feature/Tenancy/AccesAuxPanneauxTest.php` · `test_il_n_existe_que_les_panneaux_app_societe_et_cabinet`
+  - `tests/Feature/Tenancy/AccesAuxPanneauxTest.php` · `test_sans_aucun_magasin_actif_le_panneau_est_refuse`
+  - `tests/Feature/Tenancy/AccesAuxPanneauxTest.php` · `test_une_adresse_qui_ne_porte_pas_un_uuid_de_societe_est_introuvable`
+  - `tests/Feature/Tenancy/AccesAuxPanneauxTest.php` · `test_un_responsable_ouvre_ses_magasins_et_pas_l_espace_societe`
+  - `tests/Feature/Tenancy/AccesAuxPanneauxTest.php` · `test_un_collaborateur_ouvre_les_magasins_des_clients_confies_et_jamais_l_espace_societe`
+  - `tests/Feature/Tenancy/AccesAuxPanneauxTest.php` · `test_un_expert_comptable_de_la_societe_ouvre_ses_magasins_et_jamais_l_espace_societe_ni_le_cabinet`
+  - `tests/Feature/Tenancy/SelecteurDeMagasinTest.php` · `test_un_vendeur_d_un_seul_magasin_ne_voit_que_lui`
+  - `tests/Feature/Tenancy/SelecteurDeMagasinTest.php` · `test_le_proprietaire_voit_tous_les_magasins_de_sa_societe`
 
 ### `tests/Browser/Coquille/MenuEtPaletteTest` · `test_menu_selon_les_autorisations_et_les_activites`
 
@@ -10455,6 +13553,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Autre société : S. Haddad (Mobile Express) ouvre l'adresse de cette page de Maison Ferrand, avec son uuid :
     `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; ni nom, ni
     code, ni territoire, ni menu de Maison Ferrand dans la barre latérale ni dans la page.
+- **Tests existants repris** :
+  - `tests/Browser/Parcours/NomDeMagasinPiegeTest.php` · « le propriétaire voit un nom de magasin piégé en texte dans le menu des magasins, sans qu’il s’exécute »
 
 ### `tests/Browser/Coquille/MenuEtPaletteTest` · `test_palette_ctrl_k_sans_appel_au_serveur`
 
@@ -10511,6 +13611,12 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     SQLSTATE, une trace, « undefined », « null » ni « Exception » (liste de mots interdits lue dans le DOM) ; l'erreur
     est journalisée côté serveur ; la page reste utilisable.
 - **Variantes d'isolation** : sans objet : le message ne lit rien d'une société.
+- **Tests existants repris** :
+  - `tests/Browser/AidesCommunesTest.php` · « une erreur du serveur fait échouer la vérification »
+  - `tests/Browser/AidesCommunesTest.php` · « une erreur JavaScript fait échouer la vérification »
+  - `tests/Browser/AidesCommunesTest.php` · « un message d’erreur de la console fait échouer la vérification »
+  - `tests/Browser/AidesCommunesTest.php` · « un témoin posé pour longtemps reste dans le navigateur même daté depuis une horloge du serveur bien antérieure à l’heure réelle, et un témoin effacé s’efface »
+  - `tests/Browser/AidesCommunesTest.php` · « les témoins du navigateur arrivent à l’application comme PHP les lit, un nom en tableau compris »
 
 ### `tests/Browser/Coquille/ErreursDesGestesTest` · `test_refus_metier_en_alerte_a_l_endroit_du_geste`
 
@@ -10524,7 +13630,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - `JeuDesEcransDuModule1` (en tête de ce fichier).
 - **Geste** : provoquer chaque refus des images : mauvais mot de passe dans une fenêtre (C2), « Objets d'occasion »
   sans « Revente d'articles » (C4), activité touchée par un administrateur d'une sélection (C5), une case verrouillée
-  du tiroir des autorisations, un e-mail invalide sur la fiche.
+  de la fenêtre « Rôle et autorisations », un e-mail invalide sur la fiche.
 - **Résultat attendu** :
   - Chaque refus s'affiche en alerte française qui dit pourquoi, à l'endroit du geste (sous le champ, en tête des
     activités, dans la carte du propriétaire) ; un refus d'autorisation nomme l'autorisation qui manque par son
@@ -10533,6 +13639,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Autre société : S. Haddad (Mobile Express) ouvre l'adresse de cette page de Maison Ferrand, avec son uuid :
     `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; ni nom, ni
     code, ni territoire, ni menu de Maison Ferrand dans la barre latérale ni dans la page.
+- **Tests existants repris** :
+  - `tests/Browser/AidesCommunesTest.php` · « un refus attendu par le test ne fait pas échouer la vérification »
+  - `tests/Browser/AidesCommunesTest.php` · « un geste sur un élément absent enregistre une capture au nom du test, que l’échec cite »
 
 ### `tests/Browser/Coquille/ModesEtLargeursTest` · `test_bascule_clair_et_sombre_sans_appel`
 
@@ -10593,6 +13702,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     (`FAC-CAV-2027-…`, `TK-CAV-2027-…`) suit en direct, en majuscules ; zéro requête réseau pendant le geste (compteur
     du harnais en navigateur).
 - **Variantes d'isolation** : sans objet : l'aperçu ne lit que la page.
+- **Tests existants repris** :
+  - `tests/Browser/AidesCommunesTest.php` · « le propriétaire dont les courriers ne sont pas parvenus dépose une pièce par le champ de fichier de Filament »
 
 ### `tests/Browser/Coquille/RetourALaListeTest` · `test_apres_chaque_enregistrement_retour_a_la_liste`
 
@@ -10607,6 +13718,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Après chaque enregistrement, l'écran revient à la liste de la ressource (« Établissements », « Équipe de
     l'établissement ») avec la confirmation brève du geste.
 - **Variantes d'isolation** : sans objet : le retour ne lit que la page.
+- **Tests existants repris** :
+  - `tests/Unit/RetourALaListeTest.php` · `test_chaque_page_de_creation_ou_de_modification_revient_a_la_liste_de_sa_ressource`
+  - `tests/Unit/RetourALaListeTest.php` · `test_revenir_a_la_liste_mene_a_l_index_de_la_ressource`
 
 ### `tests/Browser/Coquille/ListesTest` · `test_filtrer_trier_chercher_sans_appel`
 
@@ -10627,6 +13741,11 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     au contraire que le serveur retient le choix : écart signalé).
 - **Variantes d'isolation** :
   - Autre établissement : les filtres de L. Ferrand ne proposent que `FDF`.
+- **Tests existants repris** :
+  - `tests/Feature/Recherche/RechercheSansAccentsTest.php` · `test_les_ligatures_et_lettres_barrees_se_cherchent_sans_accents`
+  - `tests/Feature/Recherche/RechercheSansAccentsTest.php` · `test_un_symbole_se_cherche_tel_qu_il_s_ecrit`
+  - `tests/Feature/Recherche/RechercheSansAccentsTest.php` · `test_une_colonne_d_une_fiche_liee_se_cherche_de_meme`
+  - `tests/Feature/Recherche/RechercheSansAccentsTest.php` · `test_les_caracteres_joker_tapes_se_cherchent_tels_quels`
 
 ### `tests/Browser/Notifications/CarteDeNotificationTest` · `test_carte_arrivee_pendant_que_la_page_est_ouverte`
 
@@ -10654,6 +13773,17 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** :
   - Autre établissement : L. Fontaine, qui n'a pas cette notification dans sa cloche, ne reçoit pas la carte.
   - Autre société : C. Ferrand ne reçoit jamais une carte de Mobile Express.
+- **Tests existants repris** :
+  - `tests/Browser/Parcours/CartesDesNotificationsTest.php` · « une carte arrivée sous la souris immobile s’en va seule au bout de son temps »
+  - `tests/Browser/Parcours/CartesDesNotificationsTest.php` · « le focus d’un appui de la souris ne retient pas la carte, celui du clavier la retient »
+  - `tests/Browser/Parcours/CartesDesNotificationsTest.php` · « la croix d’une carte, la cloche et les croix de sa liste restent actives pendant que la page regarde les notifications »
+  - `tests/Feature/Filament/CartesDesNotificationsTest.php` · `test_une_notification_non_lue_arrivee_pendant_que_la_page_est_ouverte_se_montre_une_seule_fois`
+  - `tests/Feature/Filament/CartesDesNotificationsTest.php` · `test_une_notification_arrivee_dans_la_seconde_du_passage_se_montre_au_passage_suivant`
+  - `tests/Feature/Filament/CartesDesNotificationsTest.php` · `test_a_l_ouverture_d_une_session_une_seule_carte_se_montre_la_plus_recente`
+  - `tests/Feature/Filament/CartesDesNotificationsTest.php` · `test_au_chargement_d_une_page_les_cartes_s_empilent_la_plus_recente_en_haut`
+  - `tests/Feature/Filament/CartesDesNotificationsTest.php` · `test_au_plus_trois_cartes_se_montrent_a_la_fois_les_plus_recentes`
+  - `tests/Feature/Filament/CartesDesNotificationsTest.php` · `test_la_carte_porte_l_icone_le_titre_le_texte_nettoye_et_le_bouton_de_la_notification`
+  - `tests/Feature/Filament/CartesDesNotificationsTest.php` · `test_chaque_page_d_un_panneau_monte_les_cartes_au_rythme_de_la_cloche`
 
 ### `tests/Browser/Notifications/CarteDeNotificationTest` · `test_carte_n_ecrit_rien_seul_son_bouton_marque_lue`
 
@@ -10680,6 +13810,15 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     lue pour S. Haddad.
   - Autre société : une notification d'une autre société ne se marque jamais par son uuid (`page.introuvable` (« Page
     introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas).
+- **Tests existants repris** :
+  - `tests/Browser/Parcours/CartesDesNotificationsTest.php` · « le vendeur voit glisser la carte de chaque notification arrivée, la ferme, et ouvre la fiche par son bouton »
+  - `tests/Browser/Parcours/CartesDesNotificationsTest.php` · « la responsable voit glisser la carte de chaque notification arrivée, la ferme, et ouvre la fiche par son bouton »
+  - `tests/Browser/Parcours/CartesDesNotificationsTest.php` · « la propriétaire voit glisser dans l’espace de la société la carte de chaque notification arrivée, la ferme, et ouvre la fiche par son bouton »
+  - `tests/Browser/Parcours/CartesDesNotificationsTest.php` · « le collaborateur voit glisser dans l’espace du cabinet la carte de chaque notification arrivée, la ferme, et ouvre la fiche par son bouton »
+  - `tests/Feature/Filament/CartesDesNotificationsTest.php` · `test_une_carte_montree_ne_revient_pas_apres_une_nouvelle_session`
+  - `tests/Feature/Filament/CartesDesNotificationsTest.php` · `test_la_carte_montree_ne_change_rien_aux_notifications_de_la_cloche`
+  - `tests/Feature/Filament/CartesDesNotificationsTest.php` · `test_le_bouton_de_la_carte_marque_sa_notification_comme_lue_par_la_cloche_et_rien_d_autre`
+  - `tests/Feature/Filament/CartesDesNotificationsTest.php` · `test_de_deux_onglets_qui_regardent_en_meme_temps_un_seul_montre_la_carte`
 
 ### `tests/Browser/Etablissements/ListeDesEtablissementsTest` · `test_comme_son_image_en_clair_et_en_sombre`
 
@@ -10768,6 +13907,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     transition et se testent avec leur module.
 - **Variantes d'isolation** :
   - Autre établissement : L. Ferrand ne voit que la carte de `FDF`.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_les_gestes_du_cycle_de_vie_s_offrent_selon_le_compte_et_l_etat_du_magasin`
 
 ### `tests/Browser/Etablissements/ListeDesEtablissementsTest` · `test_fermer_et_rouvrir_depuis_la_carte`
 
@@ -10788,6 +13929,35 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     temporairement » et « Fermé le 03/12/2027 » ; « Rouvrir l'établissement » : `confirmation.etablissement.rouvrir`
     (« Établissement Saint-Pierre · Gîte rouvert. »), la carte redit « Ouvert ».
 - **Variantes d'isolation** : sans objet : la fermeture ne lit que l'établissement de la carte.
+
+### `tests/Browser/Etablissements/ListeDesEtablissementsTest` · `test_motif_de_fermeture_en_lignes`
+
+- **Lot** : L11
+- **Groupe** : navigateurs.
+- **Règles protégées** :
+  - `ecrans.md` · Un choix entre options (ronds ou cases) s'écrit
+  - `ecrans.md` · Un geste d'écran qui ne change que l'affichage
+  - `ecrans.md` · Chaque écran, chaque fenêtre, chaque menu déroulant ouvert,
+  - `CLAUDE.md` · 8. Écrans et gestes : pas de maquette,
+- **Données de départ** :
+  - `JeuDesEcransDuModule1` (en tête de ce fichier) ; des écrans de 1280 et de 390 pixels de large.
+- **Geste** : C. Ferrand choisit « Fermer l'établissement » pour `SPM`, en mode clair puis sombre (par
+  `prefers-color-scheme` et par `data-theme`) ; le test mesure les deux ronds de « Motif », clique le libellé de «
+  Cessation d'activité », puis celui de « Fermeture temporaire » ; place le focus au clavier sur le rond choisi et
+  presse la flèche du bas, puis celle du haut ; puis « Annuler ».
+- **Résultat attendu** :
+  - « Motif » : deux ronds, « Fermeture temporaire » (« Il se rouvre quand vous le décidez. », choisi à l'ouverture)
+    et « Cessation d'activité » (« L'établissement cesse son activité. ») ; la légende « Motif » n'a ni le cadre ni la
+    marge d'un groupe de champs.
+  - Chaque rond mesure 20 × 20 px (à 0,5 px près), à gauche de son libellé et sur la même ligne, dans une ligne à
+    bordure fine et coins arrondis ; un clic sur le libellé choisit le rond ; l'option choisie prend la couleur
+    d'accent ; le focus clavier se voit (contour plein d'au moins 2 px) ; les flèches passent d'un rond à l'autre ;
+    rien ne déborde de la fenêtre.
+  - Ces gestes et « Annuler » : zéro requête réseau pendant le geste (compteur du harnais en navigateur) ;
+    l'établissement reste ouvert.
+  - En clair et en sombre, aux deux largeurs, les mêmes mesures ; contraste AA des libellés (4,5:1), des bords des
+    ronds, de l'accent et du contour du focus (3:1).
+- **Variantes d'isolation** : sans objet : la fenêtre ne lit que l'établissement de la carte.
 
 ### `tests/Browser/Etablissements/ListeDesEtablissementsTest` · `test_administrateur_d_une_selection_ne_voit_que_sa_portee`
 
@@ -11021,6 +14191,10 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     numéros suit le code en direct (zéro requête réseau pendant le geste (compteur du harnais en navigateur)) ; sur
     téléphone, l'e-mail et le téléphone l'un sous l'autre.
 - **Variantes d'isolation** : sans objet : la fiche ne lit que son établissement.
+- **Tests existants repris** :
+  - `tests/Browser/Parcours/NomDeMagasinPiegeTest.php` · « le collaborateur du cabinet lié voit un nom de magasin piégé de son client en texte, sans qu’il s’exécute »
+  - `tests/Feature/Filament/CoordonneesMagasinTest.php` · `test_le_responsable_regle_l_e_mail_et_le_telephone_du_magasin`
+  - `tests/Feature/Societe/MagasinResourceTest.php` · `test_enregistrer_la_page_d_un_magasin_revient_a_la_liste_des_magasins`
 
 ### `tests/Browser/Etablissements/FicheDUnEtablissementTest` · `test_decocher_une_activite_confirme_les_autorisations_retirees`
 
@@ -11213,6 +14387,40 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Autre compte : la suspension de D. Roux laisse ouverte la session d'A. Vidal, connectée en même temps.
   - Autre société : S. Haddad vise D. Roux par son uuid : `page.introuvable` (« Page introuvable. »), HTTP 404, la
     même réponse qu'un uuid qui n'existe pas.
+- **Tests existants repris** :
+  - `tests/Feature/Filament/EquipeDuMagasinTest.php` · `test_le_responsable_de_son_magasin_suspend_reactive_redonne_l_acces_et_retire_un_vendeur`
+  - `tests/Feature/Filament/EquipeDuMagasinTest.php` · `test_retirer_un_vendeur_de_son_magasin_le_retire_de_la_societe_apres_confirmation`
+
+### `tests/Browser/Equipe/EquipeDeLEtablissementTest` · `test_presente_ou_absente_en_lignes`
+
+- **Lot** : L12
+- **Groupe** : navigateurs.
+- **Règles protégées** :
+  - `ecrans.md` · Un choix entre options (ronds ou cases) s'écrit
+  - `ecrans.md` · Un geste d'écran qui ne change que l'affichage
+  - `ecrans.md` · Chaque écran, chaque fenêtre, chaque menu déroulant ouvert,
+  - `CLAUDE.md` · 8. Écrans et gestes : pas de maquette,
+- **Données de départ** :
+  - `JeuDesEcransDuModule1` (en tête de ce fichier) ; des écrans de 1280 et de 390 pixels de large.
+- **Geste** : M. Joseph choisit « Redonner l'accès » pour A. Vidal, en mode clair puis sombre (par
+  `prefers-color-scheme` et par `data-theme`) ; le test mesure les deux ronds de « La personne est », clique le
+  libellé de « Absente : son mot de passe redevient son identifiant », puis celui de « Présente : elle tape son
+  nouveau mot de passe » ; place le focus au clavier sur le rond choisi et presse la flèche du bas, puis celle du haut
+  ; puis « Annuler ».
+- **Résultat attendu** :
+  - « La personne est » : deux ronds, « Présente : elle tape son nouveau mot de passe » (choisi à l'ouverture) et «
+    Absente : son mot de passe redevient son identifiant » ; « Absente » cache le nouveau mot de passe, « Présente »
+    le remontre.
+  - Chaque rond mesure 20 × 20 px (à 0,5 px près), à gauche de son libellé et sur la même ligne, dans une ligne à
+    bordure fine et coins arrondis ; un clic sur le libellé choisit le rond ; l'option choisie prend la couleur
+    d'accent ; le focus clavier se voit (contour plein d'au moins 2 px) ; les flèches passent d'un rond à l'autre ;
+    rien ne déborde de la fenêtre.
+  - Ces gestes et « Annuler » : zéro requête réseau pendant le geste (compteur du harnais en navigateur) ; le compte
+    d'A. Vidal est inchangé.
+  - En clair et en sombre, aux deux largeurs, les mêmes mesures ; contraste AA des libellés (4,5:1), des bords des
+    ronds, de l'accent et du contour du focus (3:1).
+- **Variantes d'isolation** : sans objet : la fenêtre ne lit que le compte de sa carte ; l'isolation du geste est
+  vérifiée par `test_redonner_l_acces_present_puis_absent`.
 
 ### `tests/Browser/Equipe/EquipeDeLEtablissementTest` · `test_redonner_l_acces_present_puis_absent`
 
@@ -11251,6 +14459,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Autre compte : le mot de passe tapé pour D. Roux ne change que son compte ; celui de M. Joseph reste le sien.
   - Autre société : S. Haddad vise D. Roux par son uuid : `page.introuvable` (« Page introuvable. »), HTTP 404, la
     même réponse qu'un uuid qui n'existe pas.
+- **Tests existants repris** :
+  - `tests/Browser/AidesCommunesTest.php` · « un geste sur un élément absent échoue au bout de son délai : le serveur de Playwright en reçoit le délai là où il le lit »
+  - `tests/Feature/Filament/EquipeDuMagasinTest.php` · `test_un_responsable_ne_voit_jamais_l_identifiant_d_un_compte_auquel_il_ne_peut_pas_redonner_l_acces`
 
 ### `tests/Browser/Equipe/EquipeDeLEtablissementTest` · `test_nommer_responsable`
 
@@ -11285,6 +14496,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     sur J. Marie-Rose (`GestesMontresEtAcceptesTest`) ; M. Joseph ne voit aucune carte de `FDF`.
   - Autre société : S. Haddad vise A. Vidal par son uuid : `page.introuvable` (« Page introuvable. »), HTTP 404, la
     même réponse qu'un uuid qui n'existe pas.
+- **Tests existants repris** :
+  - `tests/Browser/AidesCommunesTest.php` · « le responsable se connecte par son identifiant et arrive au tableau de bord de son magasin »
 
 ### `tests/Browser/Equipe/EquipeDeLEtablissementTest` · `test_menu_d_un_membre_selon_les_gestes_acceptes`
 
@@ -11334,12 +14547,13 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - `ecrans.md` · Les quantités de produits s'affichent et se saisissent
 - **Données de départ** :
   - `JeuDesEcransDuModule1` (en tête de ce fichier).
-- **Geste** : C. Ferrand ouvre le tiroir de D. Roux (écran `B-autorisations-vendeur`), puis d'A. Vidal
-  (`B-autorisations-observateur`) ; S. Haddad celui de T. Girard (`B-autorisations-vendeur-occasion`) en mode clair
-  puis sombre (par `prefers-color-scheme` et par `data-theme`), à 1280 puis à 390 pixels : la page est celle de
-  l'image acceptée (mêmes blocs, mêmes textes, mêmes données), aucun défilement de côté à 390 pixels, aucun texte de
-  la couleur de son fond, contraste AA (4,5:1 pour le texte, 3:1 pour les grands textes et les bordures utiles),
-  mesuré sur chaque texte visible, menus, bulles et fenêtres ouverts compris.
+- **Geste** : C. Ferrand ouvre la fenêtre « Rôle et autorisations » de D. Roux, au milieu de l'écran (écran
+  `B-autorisations-vendeur`), puis celle d'A. Vidal (`B-autorisations-observateur`) ; S. Haddad celle de T. Girard
+  (`B-autorisations-vendeur-occasion`) en mode clair puis sombre (par `prefers-color-scheme` et par `data-theme`), à
+  1280 puis à 390 pixels : la page est celle de l'image acceptée (mêmes blocs, mêmes textes, mêmes données), aucun
+  défilement de côté à 390 pixels, aucun texte de la couleur de son fond, contraste AA (4,5:1 pour le texte, 3:1 pour
+  les grands textes et les bordures utiles), mesuré sur chaque texte visible, menus, bulles et fenêtres ouverts
+  compris.
 - **Résultat attendu** :
   - Le rôle en deux tuiles ; « 17 sur 51 » et « Comme le modèle Vendeur » ; « 8 sur 51 » ; « 18 sur 52 » et « + 1 de
     plus que le modèle Vendeur » ; les groupes et leurs comptes ; un point sur chaque case précochée par le modèle ;
@@ -11360,9 +14574,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - `ecrans.md` · Un geste d'écran qui ne change que l'affichage
 - **Données de départ** :
   - `JeuDesEcransDuModule1` (en tête de ce fichier).
-- **Geste** : C. Ferrand, dans le tiroir de D. Roux, coche et décoche des puces, tape « fact » dans « Chercher une
-  autorisation », passe à la tuile « Observateur » puis revient, touche une case verrouillée, clique « Revenir au
-  modèle », « Annuler » ; recommence et clique « Enregistrer ».
+- **Geste** : C. Ferrand, dans la fenêtre « Rôle et autorisations » de D. Roux, coche et décoche des puces, tape «
+  fact » dans « Chercher une autorisation », passe à la tuile « Observateur » puis revient, touche une case
+  verrouillée, clique « Revenir au modèle », « Annuler » ; recommence et clique « Enregistrer ».
 - **Résultat attendu** :
   - Chaque geste avant « Enregistrer » : zéro requête réseau pendant le geste (compteur du harnais en navigateur) ; le
     compteur suit en direct (« 18 sur 51 ») ; une case verrouillée dit `refus.autorisations.jamais_au_vendeur` (« Les
@@ -11372,7 +14586,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - « Enregistrer » : un seul appel au serveur, qui change des données retenues (le compte rendu du lot nomme ce
     geste) (une seule écriture pour toute la grille), `confirmation.autorisations.cocher` (« Les autorisations sont
     enregistrées. »).
-- **Variantes d'isolation** : sans objet : le tiroir ne lit que l'affectation du compte.
+- **Variantes d'isolation** : sans objet : la fenêtre ne lit que l'affectation du compte.
 
 ### `tests/Browser/Equipe/RoleEtAutorisationsTest` · `test_denominateur_compte_les_autorisations_de_l_etablissement`
 
@@ -11383,13 +14597,149 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - `societe-et-etablissements.md` · Les autorisations d'établissement se rangent en deux familles,
 - **Données de départ** :
   - `JeuDesEcransDuModule1` (en tête de ce fichier).
-- **Geste** : lire le dénominateur du tiroir à `LYO` et à `VIN`.
+- **Geste** : lire le dénominateur de la fenêtre « Rôle et autorisations » à `LYO` et à `VIN`.
 - **Résultat attendu** :
   - 51 à `LYO`, où « Livre de police : inscrire un rachat » n'a pas d'objet ; 52 à `VIN` ; la bulle du rôle dit que le
     rôle n'est qu'un modèle et qu'un vendeur devient responsable par « Nommer responsable »
     (`refus.comptes.nommer_par_son_geste` (« Un vendeur ou un observateur devient responsable par « Nommer responsable
     ». »)).
-- **Variantes d'isolation** : sans objet : le dénominateur ne lit que l'établissement du tiroir.
+- **Variantes d'isolation** : sans objet : le dénominateur ne lit que l'établissement de la fenêtre.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/AutorisationsDesMembresTest.php` · `test_retirer_un_compte_de_son_magasin_le_retire_de_la_societe`
+  - `tests/Feature/Societe/AutorisationsDesMembresTest.php` · `test_suspendre_un_compte_inscrit_le_jet_130_dans_son_seul_magasin`
+
+### `tests/Browser/Equipe/RoleEtAutorisationsTest` · `test_fenetre_au_milieu_de_l_ecran_sur_un_ordinateur`
+
+- **Lot** : L12
+- **Groupe** : navigateurs.
+- **Règles protégées** :
+  - `ecrans.md` · Une fenêtre qui porte un formulaire de gestes
+  - `ecrans.md` · Chaque écran, chaque fenêtre, chaque menu déroulant ouvert,
+  - `CLAUDE.md` · 8. Écrans et gestes : pas de maquette,
+- **Données de départ** :
+  - `JeuDesEcransDuModule1` (en tête de ce fichier) ; des écrans de 1280 × 800, de 800 × 900 et de 641 × 800 pixels
+    (la plus petite largeur qui n'est pas celle d'un téléphone).
+- **Geste** : C. Ferrand, dans « Équipe de l'établissement » de `LYO`, clique « Rôle et autorisations » sur la carte
+  de D. Roux, en mode clair puis sombre (par `prefers-color-scheme` et par `data-theme`), à chacune des trois tailles
+  ; le test mesure la fenêtre et ses marges.
+- **Résultat attendu** :
+  - La fenêtre (`role="dialog"`, `aria-modal="true"`) s'ouvre au milieu de l'écran, jamais en tiroir sur un bord :
+    large de 960 px au plus, l'écran moins 2 × 32 px sinon (960 px à 1280, avec 160 px de marge de chaque côté ; 736
+    px à 800 ; 577 px à 641), à 1 px près ; marges gauche et droite égales, marges haute et basse égales, chacune d'au
+    moins 32 px ; haute de son contenu sans dépasser l'écran moins 2 × 32 px ; coins arrondis ; ombre.
+  - Le voile couvre tout l'écran, du haut au bas ; la page derrière est `inert` ; la fenêtre reste entière dans
+    l'écran.
+  - En clair et en sombre, la même place ; aucun texte de la couleur de son fond ; contraste AA de chaque texte de la
+    fenêtre (4,5:1) et des bords utiles (3:1).
+- **Variantes d'isolation** : sans objet : le test mesure la place et le comportement de la fenêtre, ouverte sur un
+  compte de l'équipe de l'établissement ; ce qu'elle montre et son isolation sont vérifiés par
+  `test_comme_ses_images_en_clair_et_en_sombre`.
+
+### `tests/Browser/Equipe/RoleEtAutorisationsTest` · `test_fenetre_plein_ecran_sur_un_telephone`
+
+- **Lot** : L12
+- **Groupe** : navigateurs.
+- **Règles protégées** :
+  - `ecrans.md` · Une fenêtre qui porte un formulaire de gestes
+  - `ecrans.md` · Chaque écran, chaque fenêtre, chaque menu déroulant ouvert,
+  - `CLAUDE.md` · 8. Écrans et gestes : pas de maquette,
+- **Données de départ** :
+  - `JeuDesEcransDuModule1` (en tête de ce fichier) ; des écrans de 390 × 844 pixels (au toucher) et de 640 × 900
+    pixels (la plus grande largeur d'un téléphone).
+- **Geste** : C. Ferrand, dans « Équipe de l'établissement » de `LYO`, touche « Rôle et autorisations » sur la carte
+  de D. Roux, en mode clair puis sombre (par `prefers-color-scheme` et par `data-theme`), aux deux tailles.
+- **Résultat attendu** :
+  - La fenêtre prend tout l'écran : aucune marge des quatre côtés (à 1 px près), aucun coin arrondi ; l'en-tête
+    (l'avatar, « Rôle et autorisations · Lyon · Les Halles », « D. Roux », son rôle, son état et la croix) en haut de
+    l'écran, le pied (« Annuler », « Enregistrer », et « Revenir au modèle » dès que les cases s'écartent du modèle)
+    en bas ; seul le corps défile.
+  - Aucun défilement de côté, ni dans la fenêtre ni dans la page.
+  - En clair et en sombre, la même place ; aucun texte de la couleur de son fond ; contraste AA de chaque texte de la
+    fenêtre.
+- **Variantes d'isolation** : sans objet : le test mesure la place et le comportement de la fenêtre, ouverte sur un
+  compte de l'équipe de l'établissement ; ce qu'elle montre et son isolation sont vérifiés par
+  `test_comme_ses_images_en_clair_et_en_sombre`.
+
+### `tests/Browser/Equipe/RoleEtAutorisationsTest` · `test_en_tete_et_pied_fixes_seul_le_corps_defile`
+
+- **Lot** : L12
+- **Groupe** : navigateurs.
+- **Règles protégées** :
+  - `ecrans.md` · Une fenêtre qui porte un formulaire de gestes
+  - `ecrans.md` · Un geste d'écran qui ne change que l'affichage
+  - `ecrans.md` · Chaque écran, chaque fenêtre, chaque menu déroulant ouvert,
+  - `CLAUDE.md` · 8. Écrans et gestes : pas de maquette,
+- **Données de départ** :
+  - `JeuDesEcransDuModule1` (en tête de ce fichier) ; des écrans de 1280 × 800 et de 390 × 844 pixels.
+- **Geste** : C. Ferrand, dans « Équipe de l'établissement » de `LYO`, clique « Rôle et autorisations » sur la carte
+  de D. Roux, en mode clair puis sombre (par `prefers-color-scheme` et par `data-theme`) ; molette sur le corps
+  jusqu'en bas et au-delà ; à 390 pixels, le corps glissé du doigt.
+- **Résultat attendu** :
+  - Le corps dépasse la hauteur de la fenêtre et défile jusqu'en bas (sa position de défilement plus sa hauteur
+    visible égale sa hauteur totale, à 2 px près).
+  - Après le défilement, l'en-tête, le pied et la fenêtre sont à la même place, au demi-pixel près ; l'en-tête colle
+    au haut de la fenêtre et le pied à son bas ; « Annuler » et « Enregistrer » restent visibles et cliquables.
+  - Aucune barre de défilement horizontale dans la fenêtre ni dans la page ; zéro requête réseau pendant le geste
+    (compteur du harnais en navigateur).
+  - En clair et en sombre, le même comportement.
+- **Variantes d'isolation** : sans objet : le test mesure la place et le comportement de la fenêtre, ouverte sur un
+  compte de l'équipe de l'établissement ; ce qu'elle montre et son isolation sont vérifiés par
+  `test_comme_ses_images_en_clair_et_en_sombre`.
+
+### `tests/Browser/Equipe/RoleEtAutorisationsTest` · `test_la_page_derriere_ne_defile_jamais`
+
+- **Lot** : L12
+- **Groupe** : navigateurs.
+- **Règles protégées** :
+  - `ecrans.md` · Une fenêtre qui porte un formulaire de gestes
+  - `ecrans.md` · Un geste d'écran qui ne change que l'affichage
+  - `ecrans.md` · Chaque écran, chaque fenêtre, chaque menu déroulant ouvert,
+  - `CLAUDE.md` · 8. Écrans et gestes : pas de maquette,
+- **Données de départ** :
+  - `JeuDesEcransDuModule1` (en tête de ce fichier) ; des écrans de 1280 × 800 et de 390 × 844 pixels, avec de vraies
+    barres de défilement ; la page « Équipe de l'établissement » de `LYO` descendue avant l'ouverture, sa position
+    notée.
+- **Geste** : C. Ferrand, dans « Équipe de l'établissement » de `LYO`, clique « Rôle et autorisations » sur la carte
+  de D. Roux, en mode clair puis sombre (par `prefers-color-scheme` et par `data-theme`) ; molette sur le corps
+  jusqu'en bas et au-delà ; à 1280 pixels, molette sur le voile hors de la fenêtre ; touches « Fin » et « Page
+  suivante » ; à 390 pixels, la page glissée du doigt ; puis « Annuler ».
+- **Résultat attendu** :
+  - La position de défilement de la page (`window.scrollY`) ne bouge jamais : ni à l'ouverture, ni pendant aucun de
+    ces gestes ; la page derrière est bloquée (`overflow` de `html` à `hidden`) et `inert`.
+  - La page ne se décale pas de côté quand sa barre de défilement disparaît (`scrollbar-gutter: stable`).
+  - La fermeture rend le défilement de la page, à la position exacte d'avant l'ouverture ; zéro requête réseau pendant
+    le geste (compteur du harnais en navigateur).
+  - En clair et en sombre, le même comportement.
+- **Variantes d'isolation** : sans objet : le test mesure la place et le comportement de la fenêtre, ouverte sur un
+  compte de l'équipe de l'établissement ; ce qu'elle montre et son isolation sont vérifiés par
+  `test_comme_ses_images_en_clair_et_en_sombre`.
+
+### `tests/Browser/Equipe/RoleEtAutorisationsTest` · `test_fermer_par_la_croix_annuler_ou_echap_sans_rien_garder`
+
+- **Lot** : L12
+- **Groupe** : navigateurs.
+- **Règles protégées** :
+  - `ecrans.md` · Une fenêtre qui porte un formulaire de gestes
+  - `ecrans.md` · Un geste d'écran qui ne change que l'affichage
+  - `ecrans.md` · Chaque écran, chaque fenêtre, chaque menu déroulant ouvert,
+  - `CLAUDE.md` · 8. Écrans et gestes : pas de maquette,
+- **Données de départ** :
+  - `JeuDesEcransDuModule1` (en tête de ce fichier) ; des écrans de 1280 × 800 et de 390 × 844 pixels ; les
+    autorisations de D. Roux à `LYO` comptées en base avant le test (17 sur 51).
+- **Geste** : C. Ferrand, dans « Équipe de l'établissement » de `LYO`, clique « Rôle et autorisations » sur la carte
+  de D. Roux, en mode clair puis sombre (par `prefers-color-scheme` et par `data-theme`), coche une case qui ne
+  l'était pas et ferme par la croix ; rouvre, coche et ferme par « Annuler » ; rouvre, coche et presse Échap ; à 1280
+  pixels, rouvre et clique sur le voile hors de la fenêtre, puis rouvre et clique dans la fenêtre, sur son en-tête.
+- **Résultat attendu** :
+  - La croix, « Annuler », Échap et, sur un ordinateur, le clic sur le voile hors de la fenêtre la ferment chacun : le
+    voile disparaît et la page redevient utilisable ; un clic dans la fenêtre ne la ferme pas.
+  - Rien n'est gardé : rouverte, la fenêtre redit « 17 sur 51 » et « Comme le modèle Vendeur » ; les autorisations de
+    D. Roux en base sont celles d'avant le test ; aucune entrée au journal d'audit ; zéro requête réseau pendant le
+    geste (compteur du harnais en navigateur).
+  - En clair et en sombre, le même comportement.
+- **Variantes d'isolation** : sans objet : le test mesure la place et le comportement de la fenêtre, ouverte sur un
+  compte de l'équipe de l'établissement ; ce qu'elle montre et son isolation sont vérifiés par
+  `test_comme_ses_images_en_clair_et_en_sombre`.
 
 ### `tests/Browser/Comptes/PageComptesTest` · `test_dans_le_style_de_la_maquette_unique`
 
@@ -11447,6 +14797,67 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     `refus.autorisation` (autorisation `proprietaire`, « Votre compte n’a pas l’autorisation « Propriétaire de la
     société ». »), HTTP 403, rien n'est créé.
   - Autre société : S. Haddad ne voit jamais Inès Bernard ; son identifiant ne trouve personne dans Mobile Express.
+
+### `tests/Browser/Comptes/PageComptesTest` · `test_choix_en_lignes_de_creer_un_administrateur`
+
+- **Lot** : L12
+- **Groupe** : navigateurs.
+- **Règles protégées** :
+  - `ecrans.md` · Un choix entre options (ronds ou cases) s'écrit
+  - `ecrans.md` · Un geste d'écran qui ne change que l'affichage
+  - `ecrans.md` · Chaque écran, chaque fenêtre, chaque menu déroulant ouvert,
+  - `CLAUDE.md` · 8. Écrans et gestes : pas de maquette,
+- **Données de départ** :
+  - `JeuDesEcransDuModule1` (en tête de ce fichier) ; des écrans de 1280 et de 390 pixels de large.
+- **Geste** : C. Ferrand ouvre « Comptes » de Maison Ferrand et clique « Créer un administrateur », en mode clair puis
+  sombre (par `prefers-color-scheme` et par `data-theme`) ; le test mesure les deux ronds de « Accès », choisit « Une
+  sélection d'établissements » par un clic sur son libellé, mesure les cases des établissements et coche les deux
+  premières par un clic sur leur libellé ; puis il ajoute à la page, hors de la fenêtre, un rond et une case nus et
+  les mesure.
+- **Résultat attendu** :
+  - « Accès » : deux ronds, « Tous les établissements, présents et futurs » (choisi à l'ouverture) et « Une sélection
+    d'établissements » ; la sélection montre cinq cases, une par établissement de Maison Ferrand (`LYO`, `FDF`, `MAR`,
+    `GUS`, `SPM`), cachées tant que « Tous » est choisi.
+  - Chaque option s'écrit en ligne : le rond ou la case mesure 20 × 20 px (à 0,5 px près), à gauche de son libellé et
+    sur la même ligne (leurs boîtes se chevauchent en hauteur) ; l'option est une étiquette (`label`), dans une ligne
+    à bordure fine et coins arrondis, de moins de 64 px de haut ; rien ne déborde de la fenêtre ni de la page.
+  - Un clic sur le libellé choisit le rond ou coche la case ; ces gestes : zéro requête réseau pendant le geste
+    (compteur du harnais en navigateur).
+  - Le style général des champs ne s'applique pas aux ronds ni aux cases : le rond et la case nus de la page gardent
+    leur taille native (entre 10 et 24 px), sans la hauteur ni le fond d'un champ.
+  - En clair et en sombre, aux deux largeurs, les mêmes mesures ; contraste AA des libellés (4,5:1) et des bords des
+    ronds et des cases contre leur fond (3:1).
+- **Variantes d'isolation** :
+  - Autre société : les cases ne nomment que les cinq établissements de Maison Ferrand ; aucun établissement de Mobile
+    Express (`PAR`, `MTR`, `VIN`) n'est dans la page, ni par son nom, ni par son uuid.
+
+### `tests/Browser/Comptes/PageComptesTest` · `test_option_choisie_en_couleur_d_accent_et_focus_visible`
+
+- **Lot** : L12
+- **Groupe** : navigateurs.
+- **Règles protégées** :
+  - `ecrans.md` · Un choix entre options (ronds ou cases) s'écrit
+  - `ecrans.md` · Un geste d'écran qui ne change que l'affichage
+  - `ecrans.md` · Chaque écran, chaque fenêtre, chaque menu déroulant ouvert,
+  - `CLAUDE.md` · 8. Écrans et gestes : pas de maquette,
+- **Données de départ** :
+  - `JeuDesEcransDuModule1` (en tête de ce fichier) ; des écrans de 1280 et de 390 pixels de large.
+- **Geste** : C. Ferrand clique « Créer un administrateur », en mode clair puis sombre (par `prefers-color-scheme` et
+  par `data-theme`) ; place le focus au clavier sur le rond choisi ; presse la flèche du bas, puis la flèche du haut,
+  puis de nouveau la flèche du bas ; coche `LYO` au clavier (Tab, Espace).
+- **Résultat attendu** :
+  - L'option choisie prend la couleur d'accent : son fond et son trait intérieur de 2 px diffèrent de ceux d'une
+    option qui ne l'est pas ; le rond choisi porte son point, la case cochée sa coche, en couleur d'accent.
+  - Le focus clavier se voit : un contour plein d'au moins 2 px autour de l'option qui a le focus.
+  - La flèche du bas passe à « Une sélection d'établissements » et montre les cinq cases ; la flèche du haut revient à
+    « Tous les établissements, présents et futurs » et les cache ; un seul rond est choisi à la fois ; Espace coche la
+    case de `LYO`, qui prend la couleur d'accent ; zéro requête réseau pendant le geste (compteur du harnais en
+    navigateur).
+  - En clair et en sombre : la couleur d'accent, le contour du focus et les bords des ronds et des cases contrastent
+    d'au moins 3:1 avec leur fond ; les libellés, d'au moins 4,5:1.
+- **Variantes d'isolation** : sans objet : le test ne lit que la fenêtre de création ouverte dans la société de C.
+  Ferrand ; la liste de ses établissements et son isolation sont vérifiées par
+  `test_choix_en_lignes_de_creer_un_administrateur`.
 
 ### `tests/Browser/Comptes/FicheDUnCompteTest` · `test_dans_le_style_de_la_maquette_unique_avec_ses_gestes`
 
@@ -11625,6 +15036,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Autre société : S. Haddad (Mobile Express) ouvre l'adresse de cette page de Maison Ferrand, avec son uuid :
     `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; ni nom, ni
     code, ni territoire, ni menu de Maison Ferrand dans la barre latérale ni dans la page.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/JournalAuditResourceTest.php` · `test_l_auteur_s_affiche_par_son_nom_au_moment_de_l_operation`
 
 ### `tests/Browser/Audit/JournalDAuditTest` · `test_deplier_une_entree_sans_appel_et_heure_repetee`
 
@@ -11640,6 +15053,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Déplier et replier : zéro requête réseau pendant le geste (compteur du harnais en navigateur) ; « 02:30 (heure
     d'été) » et « 02:30 (heure d'hiver) ».
 - **Variantes d'isolation** : sans objet : l'affichage ne lit que l'entrée.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/JournalAuditResourceTest.php` · `test_l_heure_repetee_dit_l_heure_d_ete_ou_l_heure_d_hiver`
 
 ### `tests/Browser/Audit/JournalDAuditTest` · `test_ouvert_au_seul_proprietaire`
 
@@ -11660,6 +15075,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Autre société : S. Haddad (Mobile Express) ouvre l'adresse de cette page de Maison Ferrand, avec son uuid :
     `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; ni nom, ni
     code, ni territoire, ni menu de Maison Ferrand dans la barre latérale ni dans la page.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/JournalAuditResourceTest.php` · `test_seul_le_proprietaire_consulte_le_journal_et_les_traces`
+  - `tests/Feature/Societe/JournalAuditResourceTest.php` · `test_le_filtre_des_actions_retient_les_achats_et_la_transmission_de_la_propriete`
 
 ### `tests/Browser/Etablissements/LaSocieteTest` · `test_ne_nomme_aucun_autre_etablissement`
 
@@ -11701,6 +15119,14 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Autre société : S. Haddad (Mobile Express) ouvre l'adresse de cette page de Maison Ferrand, avec son uuid :
     `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; ni nom, ni
     code, ni territoire, ni menu de Maison Ferrand dans la barre latérale ni dans la page.
+- **Tests existants repris** :
+  - `tests/Feature/Societe/PanneauSocieteTest.php` · `test_les_options_des_formulaires_et_filtres_se_limitent_a_la_societe_et_a_la_portee`
+  - `tests/Feature/Societe/PanneauSocieteTest.php` · `test_le_tableau_de_bord_d_un_administrateur_d_une_selection_ne_montre_que_ses_magasins`
+  - `tests/Feature/Societe/PanneauSocieteTest.php` · `test_le_tableau_de_bord_de_la_societe_dit_bonjour_avec_le_role`
+  - `tests/Feature/Societe/PanneauSocieteTest.php` · `test_le_tableau_de_bord_coche_chaque_premiere_etape_faite`
+  - `tests/Feature/Societe/PanneauSocieteTest.php` · `test_l_etape_des_magasins_dit_creer_votre_premier_magasin_puis_ajouter_un_magasin`
+  - `tests/Feature/Societe/PanneauSocieteTest.php` · `test_les_premieres_etapes_ne_montrent_a_un_administrateur_aucun_nombre_hors_de_sa_portee`
+  - `tests/Feature/Societe/PanneauSocieteTest.php` · `test_les_options_du_panneau_magasin_ne_sont_pas_touchees_par_les_gardes_du_panneau_societe`
 
 ### `tests/Browser/Equipe/PostesReconnusTest` · `test_postes_en_lecture_seule`
 
@@ -11720,6 +15146,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Autre société : S. Haddad (Mobile Express) ouvre l'adresse de cette page de Maison Ferrand, avec son uuid :
     `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; ni nom, ni
     code, ni territoire, ni menu de Maison Ferrand dans la barre latérale ni dans la page.
+- **Tests existants repris** :
+  - `tests/Feature/Authorization/PosteReconnuPolicyTest.php` · `test_seuls_le_proprietaire_et_un_responsable_voient_reconnaissent_et_retirent_les_postes_du_magasin`
 
 ### `tests/Browser/Connexion/ConnexionTest` · `test_connexion_deconnexion_et_profil`
 
@@ -11743,3 +15171,105 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Autre compte : le profil de D. Roux ne montre que son compte ; son nouveau mot de passe ne change pas celui d'A.
     Vidal, qui se connecte toujours avec le sien.
   - Autre société : la connexion ne dit jamais à quelle société appartient un identifiant.
+- **Tests existants repris** :
+  - `tests/Browser/AidesCommunesTest.php` · « le propriétaire se connecte par son adresse de connexion »
+  - `tests/Browser/AidesCommunesTest.php` · « un second navigateur ouvert dans le même test ne trouve pas connecté le compte du premier »
+  - `tests/Browser/AidesCommunesTest.php` · « un vendeur dont le mot de passe est encore son identifiant se connecte depuis un poste reconnu »
+  - `tests/Browser/AidesCommunesTest.php` · « une requête vers un autre site est refusée par le navigateur et fait échouer la vérification »
+
+### `tests/Browser/AidesCommunesTest` · `test_un_fichier_envoye_par_un_formulaire_arrive_au_serveur_avec_les_autres_champs`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L06 le garde tel quel (aides du navigateur).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `CLAUDE.md` · 8. Écrans et gestes : pas de maquette,
+- **Données de départ** :
+  - Une route d'essai `/essai-envoi`, déclarée par le test : un formulaire `multipart/form-data` avec un champ de
+    fichier `pieces[]` et un champ `nom` prérempli « Jeanne Dupont » ; un fichier `facture.txt` écrit sur le poste par
+    l'aide `fichierDuPoste()` (« Facture n° 12 : 18,00 € ») ; aucun compte connecté.
+- **Geste** : le navigateur ouvre `/essai-envoi`, donne le fichier par l'aide `envoyerLeFichier()` et clique « Envoyer
+  ».
+- **Résultat attendu** :
+  - La page répond « Reçu facture.txt (Facture n° 12 : 18,00 €) de Jeanne Dupont » : le fichier arrive au serveur avec
+    son nom et son contenu, et le champ voisin avec sa valeur.
+  - La vérification de fin de test du navigateur passe : aucune erreur JavaScript, aucun message d'erreur de la
+    console, aucune erreur du serveur, aucune requête vers un autre site.
+- **Variantes d'isolation** : sans objet : une route d'essai déclarée par le test, sans société ni établissement, qui
+  éprouve l'aide du navigateur et non une donnée de PILIQI.
+- **Tests existants repris** :
+  - `tests/Browser/AidesCommunesTest.php` · « un fichier envoyé par un formulaire arrive au serveur avec les autres champs »
+
+### `tests/Browser/AidesCommunesTest` · `test_un_fichier_donne_par_un_chemin_qui_n_est_pas_entierement_resolu_arrive_au_serveur`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L06 le garde tel quel (aides du navigateur).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `CLAUDE.md` · 8. Écrans et gestes : pas de maquette,
+- **Données de départ** :
+  - La route d'essai `/essai-envoi` (un champ de fichier `pieces[]`) ; un fichier `facture.txt` écrit sur le poste par
+    `fichierDuPoste()`, donné par un chemin qui passe par « .. » (sous Windows, `storage_path()` mêle « \ » et « / »,
+    constat C6 de l'éditeur).
+- **Geste** : le navigateur ouvre `/essai-envoi`, donne ce chemin non résolu à `envoyerLeFichier()` et clique «
+  Envoyer ».
+- **Résultat attendu** :
+  - La page répond « Reçu facture.txt » : l'aide résout le chemin avant de le donner à Playwright, qui n'accepte qu'un
+    chemin absolu entièrement résolu ; le même test passe sur le poste de l'éditeur (Windows) et dans la CI.
+  - La vérification de fin de test du navigateur passe.
+- **Variantes d'isolation** : sans objet : une route d'essai déclarée par le test, sans société ni établissement, qui
+  éprouve l'aide du navigateur et non une donnée de PILIQI.
+- **Tests existants repris** :
+  - `tests/Browser/AidesCommunesTest.php` · « un fichier donné par un chemin qui n’est pas entièrement résolu arrive au serveur »
+
+### `tests/Browser/AidesCommunesTest` · `test_le_delai_des_gestes_se_regle_par_la_variable_piliqi_navigateur_delai`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L06 le garde tel quel (aides du navigateur).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `CLAUDE.md` · 8. Écrans et gestes : pas de maquette,
+- **Données de départ** :
+  - La variable d'environnement `PILIQI_NAVIGATEUR_DELAI` absente, puis « 60 », « une minute » et « 0 » ; sa valeur
+    d'avant est remise à la fin du test, même s'il échoue.
+- **Geste** : lire `Navigation::delai()` après chaque valeur.
+- **Résultat attendu** :
+  - Sans la variable : 15 secondes ; « 60 » : 60 secondes.
+  - « une minute » : refusée par `InvalidArgumentException` « PILIQI_NAVIGATEUR_DELAI doit être un nombre entier de
+    secondes, au moins 1 » ; « 0 » : refusée de même. Un poste plus lent que la CI règle ainsi le délai des gestes
+    sans toucher au code (constat C6 de l'éditeur).
+- **Variantes d'isolation** : sans objet : un réglage de l'aide du navigateur, sans donnée d'une société.
+- **Tests existants repris** :
+  - `tests/Browser/AidesCommunesTest.php` · « le délai des gestes se règle par la variable PILIQI_NAVIGATEUR_DELAI »
+
+### `tests/Browser/AidesCommunesTest` · `test_le_proprietaire_dont_les_courriers_ne_sont_pas_parvenus_voit_refuser_un_pdf_qui_contient_du_code`
+
+- **Lot** : L01 (repris du code existant, renommé) ; L06 le garde tel quel (aides du navigateur). L09 en écrit l'écran
+  (pièces de vérification) ; L08 le contrôle des fichiers reçus.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `emails-audit-fichiers.md` · Un PDF qui contient du JavaScript, un lancement
+  - `emails-audit-fichiers.md` · Chaque refus s'inscrit au journal d'audit.
+  - `emails-audit-fichiers.md` · Fichiers reçus : toute pièce reçue, d'où qu'elle
+  - `ecrans.md` · Écrans : une erreur métier s'affiche partout en
+  - `CLAUDE.md` · 8. Écrans et gestes : pas de maquette,
+- **Données de départ** :
+  - Une société inscrite le 2026-10-05 à 10:00 (heure de Paris) par `inscrireUneSociete()` : l'inscription crée la
+    société, non validée, et son premier établissement ; le 2026-10-20 à 10:00, un nouvel envoi du code de
+    confirmation (les courriers ne sont pas parvenus) ; le disque des pièces de vérification et celui des envois
+    temporaires simulés (`Storage::fake`).
+- **Geste** : le propriétaire, connecté à l'espace de la société, ouvre « Vérification », clique « Déposer des pièces
+  pour l'éditeur », choisit la pièce « Kbis », donne `kbis.pdf`, un PDF qui lance du JavaScript à son ouverture
+  (`/OpenAction` … `/JavaScript`), et clique « Soumettre ».
+- **Résultat attendu** :
+  - L'alerte dit en clair « Le fichier « kbis.pdf » est refusé : ce PDF contient du JavaScript » et la façon d'en
+    obtenir une copie propre (« imprimez le document en PDF ») ; « Pièce déposée : l'éditeur est prévenu. » ne
+    s'affiche pas.
+  - Aucune pièce de vérification n'est écrite (`pieces_verification` de la société : 0 ligne) ; une seule entrée «
+    pièce de vérification refusée » au journal d'audit de la société.
+  - La vérification de fin de test du navigateur passe : le refus est une alerte, jamais une erreur technique.
+- **Variantes d'isolation** :
+  - Autre société : le même dépôt refusé dans la société B n'écrit rien dans A ; les pièces et le journal d'audit de A
+    ne changent pas.
+  - Compte d'un cabinet (L46 ajoute la variante) : un compte du cabinet C tape l'adresse de « Vérification » de A :
+    `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; rien n'est
+    déposé.
+- **Tests existants repris** :
+  - `tests/Browser/AidesCommunesTest.php` · « le propriétaire dont les courriers ne sont pas parvenus voit refuser un PDF qui contient du code, avec la façon d’en obtenir une copie propre »

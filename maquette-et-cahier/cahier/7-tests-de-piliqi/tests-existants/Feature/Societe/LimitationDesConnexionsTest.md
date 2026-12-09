@@ -188,8 +188,7 @@
 - **Ligne** : 202
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Authorization/ConnexionTest` · `test_limite_de_debit_des_essais_de_connexion`
-- **Entrée à créer** : `tests/Feature/Societe/LimitationDesConnexionsTest` · `test_des_echecs_depuis_ailleurs_ne_bloquent_pas_le_titulaire_sur_son_poste` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Societe/LimitationDesConnexionsTest` · `test_des_echecs_depuis_ailleurs_ne_bloquent_pas_le_titulaire_sur_son_poste`
 - **Données de départ** : aides : `membre()`, `ouvrirUneSociete()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->seConnecter($identifiant, self::MOT_DE_PASSE_CHOISI)` ; `$this->seConnecter($identifiant, self::MOT_DE_PASSE_CHOISI, $poste)`.
 - **Geste** : `$this->essayerDepuis("198.51.100.{$rang}", $identifiant, 'pas-le-bon')`.
 - **Ce qui change** :
@@ -238,8 +237,7 @@
 - **Ligne** : 244
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Authorization/ConnexionTest` · `test_limite_de_debit_des_essais_de_connexion`
-- **Entrée à créer** : `tests/Feature/Societe/LimitationDesConnexionsTest` · `test_dix_echecs_de_suite_avec_un_temoin_de_poste_le_font_ignorer_une_heure` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Societe/LimitationDesConnexionsTest` · `test_dix_echecs_de_suite_avec_un_temoin_de_poste_le_font_ignorer_une_heure`
 - **Données de départ** : aides : `membre()`, `ouvrirUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-10-09 10:00:00'))` ; `$this->travel(LimitationDesConnexions::UNE_HEURE + 1)` ; comptes : `$this->seConnecter($identifiant, 'pas-le-bon', $poste)` ; `$this->seConnecter($identifiant, self::MOT_DE_PASSE_CHOISI, $poste)`.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** :
@@ -263,8 +261,7 @@
 - **Ligne** : 268
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Authorization/ConnexionTest` · `test_compte_absent_ou_suspendu_meme_reponse`
-- **Entrée à créer** : `tests/Feature/Societe/LimitationDesConnexionsTest` · `test_un_poste_connu_reste_ignore_l_heure_qui_suit_son_dixieme_echec_meme_etale` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Societe/LimitationDesConnexionsTest` · `test_un_poste_connu_reste_ignore_l_heure_qui_suit_son_dixieme_echec_meme_etale`
 - **Données de départ** : aides : `membre()`, `ouvrirUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-10-09 09:55:00'))` ; `$this->travelTo(self::aParis('2026-10-09 10:00:00'))` ; `$this->travelTo(self::aParis('2026-10-09 10:50:00'))` ; `$this->travelTo(self::aParis('2026-10-09 11:05:00'))` ; comptes : `$this->seConnecter($identifiant, 'pas-le-bon', $poste)` ; `$this->seConnecter($identifiant, self::MOT_DE_PASSE_CHOISI, $poste)`.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** :
@@ -290,8 +287,7 @@
 - **Ligne** : 298
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Authorization/ConnexionTest` · `test_compte_absent_ou_suspendu_meme_reponse`
-- **Entrée à créer** : `tests/Feature/Societe/LimitationDesConnexionsTest` · `test_le_proprietaire_est_prevenu_quand_un_identifiant_de_sa_societe_depasse_le_seuil_d_echecs` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Societe/LimitationDesConnexionsTest` · `test_le_proprietaire_est_prevenu_quand_un_identifiant_de_sa_societe_depasse_le_seuil_d_echecs`
 - **Données de départ** : aides : `ouvrirUneSociete()`, `membre()`, `proprietaireDe()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->essayerDepuis("198.51.100.{$rang}", $identifiant, 'pas-le-bon')`.
 - **Ce qui change** :
@@ -316,8 +312,7 @@
 - **Ligne** : 321
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Authorization/ConnexionTest` · `test_compte_absent_ou_suspendu_meme_reponse`
-- **Entrée à créer** : `tests/Feature/Societe/LimitationDesConnexionsTest` · `test_l_alerte_du_seuil_part_en_file` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Societe/LimitationDesConnexionsTest` · `test_l_alerte_du_seuil_part_en_file`
 - **Données de départ** : aides : `membre()`, `ouvrirUneSociete()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->essayerDepuis("198.51.100.{$rang}", (string) $vendeur->identifiantDeConnexion(), 'pas-le-bon')`.
 - **Ce qui change** :
@@ -340,8 +335,7 @@
 - **Ligne** : 341
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Authorization/ConnexionTest` · `test_compte_absent_ou_suspendu_meme_reponse`
-- **Entrée à créer** : `tests/Feature/Societe/LimitationDesConnexionsTest` · `test_la_cle_d_une_saisie_n_est_pas_son_empreinte_sans_cle` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Societe/LimitationDesConnexionsTest` · `test_la_cle_d_une_saisie_n_est_pas_son_empreinte_sans_cle`
 - **Données de départ** : aides : `membre()`, `ouvrirUneSociete()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `(new ReflectionProperty(ArrayStore::class, 'storage'))`.
 - **Ce qui change** :

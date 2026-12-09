@@ -38,3 +38,14 @@
 - Déclencheurs : aucun
 - Obligatoire pour tout compte d'un cabinet, proposée à tout compte d'une société, exigée pour donner l'accord sur une déclaration de TVA et pour gérer le lien avec un cabinet (S79).
 - Un accès perdu suit les règles de l'accès redonné (users.acces_redonne_*).
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'doubles_authentifications' where not exists (select 1 from pg_constraint c where c.conrelid = 'doubles_authentifications'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Compte cité
+select t.id from doubles_authentifications t join users r on r.id = t.user_id where r.societe_id <> t.societe_id;
+```

@@ -382,8 +382,7 @@
 - **Ligne** : 399
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Authorization/NommerUnResponsableTest` · `test_administrateur_autorise_nomme_et_previent_le_proprietaire`
-- **Entrée à créer** : `tests/Feature/Societe/ResponsablesTest` · `test_une_annulation_par_un_appel_direct_sans_droit_est_refusee` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Societe/ResponsablesTest` · `test_une_annulation_par_un_appel_direct_sans_droit_est_refusee`
 - **Données de départ** : aides : `ouvrirUneSociete()`, `proprietaireDe()`, `administrateur()`, `membre()`, `responsable()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(ModifierMembreAction::class)` ; `->handle($administrateur, $vendeur, RoleMagasin::Responsable)` ; `app(AnnulerUneNominationAction::class)` ; `->handle($auteur, $nomination)` ; `->handle($proprietaire, Affectation::query()->where('user_id', $responsable->id)->sole())`.
 - **Ce qui change** :

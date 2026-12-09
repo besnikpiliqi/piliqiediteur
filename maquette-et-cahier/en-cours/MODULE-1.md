@@ -13,7 +13,7 @@ Plan : `PLAN-BASE-DANS-LE-NAVIGATEUR.md`, sections 1.3 et 2.0, et « Module 1 ·
 ### 1a · Nettoyage de `cahier/2`, générateur, schéma
 
 - [x] `maquette/outils/generer_schema.py` écrit, lancé sur `cahier/2` tel quel pour relever tout ce qui l'arrête.
-- [x] Nettoyage de `cahier/2` pour les 19 tables du module (liste « Nettoyage » du module 1, étape 2 de 2.0) et en-tête du fichier (`0-index.md`), RG-BD-06, RG-BD-07, écarts, index, « Tables connues » et « Contrôles par table » (`0-controle-verifier-isolation.md`).
+- [x] Nettoyage de `cahier/2` pour les 19 tables du module (liste « Nettoyage » du module 1, étape 2 de 2.0) et en-tête du fichier (`0-index.md`), RG-BD-06, RG-BD-07, écarts, index, « Tables connues » (`0-controle-verifier-isolation.md`) et « Contrôle de la nuit » de chaque fichier de table.
 - [x] Lignes de `cahier/2` hors des 19 tables qui arrêtaient le générateur, corrigées.
 - [x] `maquette/demo/base/schema.js` généré.
 - [x] Contrôle C1 branché dans `maquette/demo/build.py`, sans rien changer d'autre à la page (page reconstruite identique, octet pour octet, à la page d'avant).

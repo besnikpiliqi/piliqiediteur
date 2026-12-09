@@ -54,3 +54,18 @@
 - Déclencheurs : 
   - `lignes_achat_stock_coherent`
 - Seule une ligne produit fait entrer du stock à la validation ; l'objet d'occasion entre une fois, par son inscription au livre (RG-OCC-01).
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'lignes_achat' where not exists (select 1 from pg_constraint c where c.conrelid = 'lignes_achat'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from lignes_achat t join factures_achat r on r.id = t.facture_achat_id where r.etablissement_id <> t.etablissement_id;
+-- Référence entre lignes
+select t.id from lignes_achat t join produits r on r.id = t.produit_id where r.etablissement_id <> t.etablissement_id;
+-- Référence entre lignes
+select t.id from lignes_achat t join objets_rachetes r on r.id = t.objet_rachete_id where r.etablissement_id <> t.etablissement_id;
+```

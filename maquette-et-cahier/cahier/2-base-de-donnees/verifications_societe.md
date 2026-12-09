@@ -40,3 +40,16 @@
   - `verifications_societe_effacement_apres_expiration_delete`
   - `verifications_societe_effacement_apres_expiration_truncate`
   - `verifications_societe_effacement_apres_expiration_update`
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'verifications_societe' where not exists (select 1 from pg_constraint c where c.conrelid = 'verifications_societe'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Compte cité
+select t.id from verifications_societe t join users u on u.id = t.auteur_id where u.societe_id <> t.societe_id;
+-- Établissement dans la société de la ligne
+select t.id from verifications_societe t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
+```

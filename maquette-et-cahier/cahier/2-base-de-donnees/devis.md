@@ -63,3 +63,14 @@
   - `devis_periode_de_l_operation` : `date_operation_debut IS NULL OR (date_operation_fin IS NOT NULL AND date_operation_debut < date_operation_fin)`
 - Déclencheurs : 
   - `garde_regime_tva_devis`
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'devis' where not exists (select 1 from pg_constraint c where c.conrelid = 'devis'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from devis t join clients r on r.id = t.client_id where r.etablissement_id <> t.etablissement_id;
+```

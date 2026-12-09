@@ -2,7 +2,7 @@
 
 Dec 6, 2026
 
-Comment créer, dans le vrai PILIQI, chaque table proposée dans l'onglet « Base de données » : la migration SQL, le modèle Laravel, l'action qui écrit, l'écran Filament, le semis et les tests. Tout suit les conventions déjà en place dans le code de PILIQI.
+Comment créer, dans le vrai PILIQI, chaque table proposée dans l'onglet « Base de données » : la migration SQL, le modèle Laravel, l'action qui écrit, l'écran Filament, la fabrique et les tests. Tout suit les conventions déjà en place dans le code de PILIQI.
 
 ## Le socle
 
@@ -11,7 +11,7 @@ Comment créer, dans le vrai PILIQI, chaque table proposée dans l'onglet « Bas
 | Cadre | Laravel 13, Filament 3, base PostgreSQL ; tests Pest 4, dont des tests en navigateur ; mise en forme par Pint, analyse par Larastan dans la CI |
 | Code métier | `app/Domain/<Domaine>/` : `Models`, `Actions`, `Services`, `Support`, `Enums`, `Exceptions` ; les policies dans `app/Policies` |
 | Base | `database/migrations` ; chaque migration pose aussi ses gardes en base (`DeclencheursDeProtection`) |
-| Semis | `database/seeders/Semis` ; `php artisan migrate:fresh --seed` remplit toutes les tables |
+| Fabriques | `database/factories` ; elles servent aux tests ; il n'y a plus de semis (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6) et `php artisan migrate:fresh` laisse les tables vides |
 | Autorisations | une constante par autorisation dans `PermissionRegistry` (`client.create`…), jamais une chaîne écrite ailleurs |
 
 Trois panneaux Filament, chacun avec son locataire, lu dans l'adresse par son `uuid` :
@@ -49,8 +49,8 @@ Pour chaque nouvelle table, dans cet ordre. Une étape n'est faite que quand la 
 8. **La policy** : dans `app/Policies` ; elle compare d'abord l'établissement ou la société, strictement, puis l'autorisation.
 9. **L'écran Filament** : dans le bon panneau ; il appelle l'action et n'écrit jamais lui-même.
 10. **La lecture du cabinet**, s'il en a une : par `AccesDesCabinets`, filtrée par le lien, jamais par le scope du client.
-11. **Le semis** : chaque état, chaque rôle, chaque type d'activité, sur au moins treize mois.
-12. **La vérification et les tests** : `migrate:fresh --seed`, puis `app:verifier-isolation`, puis les tests ciblés, puis Pint.
+11. **La fabrique** : `database/factories`, avec un état par état de la table, pour les tests ; aucun semis.
+12. **La vérification et les tests** : sur la machine, `migrate:fresh`, Pint et Larastan seulement ; les tests ciblés et `app:verifier-isolation` passent dans la CI (`CLAUDE.md` points 3 et 6).
 
 Une correction ne modifie jamais une ligne inscrite : elle en ajoute une, comme un avoir, une contre-passation ou une mention datée.
 
@@ -166,7 +166,7 @@ Une table de lien qui vise aussi la société du cabinet, comme `controles_livre
 
 Toute table d'un établissement porte son propre `etablissement_id`, même une table de lignes : c'est lui qui rend possibles les clés composées. La portée « dérivée » (`PARENTS`) reste pour les tables existantes.
 
-Ce que vérifie la commande, chaque nuit et après chaque semis :
+Ce que vérifie la commande, chaque nuit, en production comme en développement :
 
 | Contrôle | Ce qu'il refuse |
 | --- | --- |

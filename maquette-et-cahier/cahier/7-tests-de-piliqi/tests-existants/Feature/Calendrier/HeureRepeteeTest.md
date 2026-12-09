@@ -10,8 +10,7 @@
 - **Ligne** : 75
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Unit/Calendrier/CalendrierDesTerritoiresTest` · `test_saint_pierre_et_miquelon_change_d_heure_aux_dates_de_l_amerique_du_nord`
-- **Entrée à créer** : `tests/Feature/Calendrier/HeureRepeteeTest` · `test_un_lien_mot_de_passe_oublie_cree_au_premier_passage_expire_apres_exactement_60_minutes` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Calendrier/HeureRepeteeTest` · `test_un_lien_mot_de_passe_oublie_cree_au_premier_passage_expire_apres_exactement_60_minutes`
 - **Données de départ** : aides : `proprietaire()` ; horloge : `$this->travelTo(self::enUtc('2026-10-25 00:30:00'))` ; `$this->travelTo(self::enUtc('2026-10-25 00:30:59'))` ; `$this->travelTo(self::enUtc('2026-10-25 01:29:59'))` ; `$this->travelTo(self::enUtc('2026-10-25 01:30:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(JetonsDuLien::class)`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -33,8 +32,7 @@
 - **Ligne** : 100
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Unit/Calendrier/CalendrierDesTerritoiresTest` · `test_saint_pierre_et_miquelon_change_d_heure_aux_dates_de_l_amerique_du_nord`
-- **Entrée à créer** : `tests/Feature/Calendrier/HeureRepeteeTest` · `test_un_lien_d_inscription_demande_au_premier_passage_expire_24_heures_plus_tard` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Calendrier/HeureRepeteeTest` · `test_un_lien_d_inscription_demande_au_premier_passage_expire_24_heures_plus_tard`
 - **Données de départ** : horloge : `$this->travelTo(self::enUtc('2026-10-25 00:30:00'))` ; `$this->travelTo(self::enUtc('2026-10-26 00:29:59'))` ; `$this->travelTo(self::enUtc('2026-10-26 00:30:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `Livewire::test(InscriptionSociete::class)` ; `->fillForm(['siren' => SocieteFactory::sirenFictif(), 'type_activite' => TypeDActivite::Commerce->value, 'email' => 'nouvelle@exemple.fr', 'password'…` ; `->call('register')` ; `$this->get($mail->lien)`.
 - **Ce qui change** :
@@ -58,8 +56,7 @@
 - **Ligne** : 122
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Unit/Calendrier/CalendrierDesTerritoiresTest` · `test_saint_pierre_et_miquelon_change_d_heure_aux_dates_de_l_amerique_du_nord`
-- **Entrée à créer** : `tests/Feature/Calendrier/HeureRepeteeTest` · `test_un_lien_expire_au_premier_passage_est_refuse_pendant_le_second` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Calendrier/HeureRepeteeTest` · `test_un_lien_expire_au_premier_passage_est_refuse_pendant_le_second`
 - **Données de départ** : horloge : `$this->travelTo(self::enUtc('2026-10-25 00:39:59'))` ; `$this->travelTo(self::enUtc('2026-10-25 01:20:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `(new DemandeInscription)` ; `$this->get(InscriptionSociete::lienDeConfirmation($jeton))`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -77,8 +74,7 @@
 - **Ligne** : 145
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Audit/HeureRepeteeTest` · `test_mention_dans_les_journaux_et_nulle_part_ailleurs`
-- **Entrée à créer** : `tests/Feature/Calendrier/HeureRepeteeTest` · `test_une_transmission_de_la_propriete_et_une_nouvelle_adresse_expirent_a_leur_instant` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Calendrier/HeureRepeteeTest` · `test_une_transmission_de_la_propriete_et_une_nouvelle_adresse_expirent_a_leur_instant`
 - **Données de départ** : aides : `ouvrirUneSociete()`, `proprietaireDe()`, `administrateurPretAReprendre()` ; horloge : `$this->travelTo(self::enUtc('2026-10-25 00:30:00'))` ; `$this->travelTo(self::enUtc('2026-10-26 00:29:59'))` ; `$this->travelTo(self::enUtc('2026-10-26 00:30:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->demanderLaTransmission($proprietaire, $this->administrateurPretAReprendre($magasin))` ; `app(DemanderUneNouvelleAdresseAction::class)` ; `->handle($proprietaire, 'nouvelle@boutique.test')` ; `app(TenantContext::class)` ; `app(ConfirmerNouvelleAdresseAction::class)` ; `->handle($jeton, $proprietaire->fresh())`.
 - **Ce qui change** :
@@ -122,8 +118,7 @@
 - **Ligne** : 188
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Unit/Calendrier/CalendrierDesTerritoiresTest` · `test_saint_pierre_et_miquelon_change_d_heure_aux_dates_de_l_amerique_du_nord`
-- **Entrée à créer** : `tests/Feature/Calendrier/HeureRepeteeTest` · `test_un_acces_redonne_apres_une_connexion_du_premier_passage_est_signale` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Calendrier/HeureRepeteeTest` · `test_un_acces_redonne_apres_une_connexion_du_premier_passage_est_signale`
 - **Données de départ** : aides : `ouvrirUneSociete()`, `membre()` ; horloge : `$this->travelTo(self::enUtc('2026-10-25 00:50:00'))` ; `$this->travelTo(self::enUtc('2026-10-25 01:10:00'))` ; `$this->travelTo(self::enUtc('2026-10-25 01:20:00'))` ; comptes : `$this->seConnecter($identifiant, self::MOT_DE_PASSE_CHOISI)` ; `$this->seConnecter($identifiant, 'nouveau-mot-de-passe-1')`.
 - **Geste** : `app(RedonnerLAccesAction::class)` ; `->handle($responsable, $vendeur->refresh(), true, 'nouveau-mot-de-passe-1', (string) Str::uuid())`.
 - **Ce qui change** :
@@ -164,8 +159,7 @@
 - **Ligne** : 237
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Audit/HeureRepeteeTest` · `test_mention_dans_les_journaux_et_nulle_part_ailleurs`
-- **Entrée à créer** : `tests/Feature/Calendrier/HeureRepeteeTest` · `test_une_demande_d_envoi_anterieure_a_une_nouvelle_emission_n_envoie_pas_la_nouvelle_version` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Calendrier/HeureRepeteeTest` · `test_une_demande_d_envoi_anterieure_a_une_nouvelle_emission_n_envoie_pas_la_nouvelle_version`
 - **Données de départ** : fabriques : `Client` ; aides : `ouvrirUneSociete()`, `proprietaireDe()`, `produit()` ; horloge : `$this->travelTo(self::enUtc('2026-10-25 00:50:00'))` ; `$this->travelTo(self::enUtc('2026-10-25 01:10:00'))` ; comptes : `$this->actingAs($this->proprietaireDe($magasin))`.
 - **Geste** : `app(CreerDevisAction::class)` ; `->handle(self::auteur(), Client::factory()->create(), [['produit_id' => $produit->id, 'quantite' => 1]], ['date_validite' => '2026-10-31'])` ; `app(EnvoyerDocumentAction::class)` ; `->handle(self::auteur(), $devis, 'client@exemple.fr', null)` ; `app(ModifierDevisAction::class)` ; `->handle(self::auteur(), $devis->fresh(), $devis->client, [['produit_id' => $produit->id, 'quantite' => 5]])` ; `->handle(self::auteur(), $modifie, 'client@exemple.fr', null)` ; `(new EnvoyerDocumentJob($magasin->id, $premier->id))` ….
 - **Ce qui change** :
@@ -185,8 +179,7 @@
 - **Ligne** : 262
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Unit/Calendrier/CalendrierDesTerritoiresTest` · `test_saint_pierre_et_miquelon_change_d_heure_aux_dates_de_l_amerique_du_nord`
-- **Entrée à créer** : `tests/Feature/Calendrier/HeureRepeteeTest` · `test_une_inscription_creee_au_premier_passage_se_clot_sans_code_et_libere_son_siren` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Calendrier/HeureRepeteeTest` · `test_une_inscription_creee_au_premier_passage_se_clot_sans_code_et_libere_son_siren`
 - **Données de départ** : aides : `inscrireUneSociete()` ; horloge : `$this->travelTo(self::enUtc('2026-10-25 00:30:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(CloreLInscriptionAction::class)`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -227,8 +220,7 @@
 - **Ligne** : 310
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Unit/Calendrier/CalendrierDesTerritoiresTest` · `test_saint_pierre_et_miquelon_change_d_heure_aux_dates_de_l_amerique_du_nord`
-- **Entrée à créer** : `tests/Feature/Calendrier/HeureRepeteeTest` · `test_une_vente_au_premier_passage_et_une_au_second_signent_leur_decalage_et_le_verificateur_ne_signale_rien` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Calendrier/HeureRepeteeTest` · `test_une_vente_au_premier_passage_et_une_au_second_signent_leur_decalage_et_le_verificateur_ne_signale_rien`
 - **Données de départ** : fabriques : `Produit`, `Client` ; aides : `ouvrirUneSociete()` ; horloge : `$this->travelTo(self::enUtc('2026-10-25 00:30:00'))` ; `$this->travelTo(self::enUtc('2026-10-25 01:30:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->artisan('caisse:verifier')`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.

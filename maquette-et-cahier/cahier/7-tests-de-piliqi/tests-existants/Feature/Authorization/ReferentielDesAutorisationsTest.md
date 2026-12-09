@@ -105,8 +105,7 @@
 - **Ligne** : 125
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Feature/Authorization/ReferentielDesAutorisationsTest` · `test_referentiels_ecrits_par_leur_migration`
-- **Entrée à créer** : `tests/Feature/Authorization/ReferentielDesAutorisationsTest` · `test_aucune_table_ni_aucune_classe_de_spatie_ne_subsiste` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Authorization/ReferentielDesAutorisationsTest` · `test_aucune_table_ni_aucune_classe_de_spatie_ne_subsiste`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.

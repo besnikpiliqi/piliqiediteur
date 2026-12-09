@@ -10,8 +10,7 @@
 - **Ligne** : 33
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Feature/Fichiers/FichiersRecusTest` · `test_type_lu_dans_le_contenu_et_nom_reecrit`
-- **Entrée à créer** : `tests/Feature/Fichiers/EnvoisTemporairesTest` · `test_les_envois_temporaires_restent_sur_le_disque_prive_jamais_servi` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Fichiers/EnvoisTemporairesTest` · `test_les_envois_temporaires_restent_sur_le_disque_prive_jamais_servi`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.

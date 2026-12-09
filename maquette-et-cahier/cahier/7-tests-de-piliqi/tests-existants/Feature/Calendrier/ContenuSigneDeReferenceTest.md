@@ -10,8 +10,7 @@
 - **Ligne** : 102
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Unit/Calendrier/ContenuSigneTest` · `test_dates_avec_leur_decalage_et_horodatage_utc`
-- **Entrée à créer** : `tests/Feature/Calendrier/ContenuSigneDeReferenceTest` · `test_le_contenu_signe_d_un_ticket_d_une_facture_d_un_avoir_et_d_une_consultation_vies_reste_identique` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Calendrier/ContenuSigneDeReferenceTest` · `test_le_contenu_signe_d_un_ticket_d_une_facture_d_un_avoir_et_d_une_consultation_vies_reste_identique`
 - **Données de départ** : préparation : DataProvider ; fabriques : `Produit`, `Client`, `Client (etranger)` ; aides : `magasinDeReference()` ; horloge : `$this->travelTo($instant)` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(EmettreFactureAction::class)` ; `->handle(self::auteur(), app(CreerFactureAction::class)->handle(self::auteur(), $allemand, [['produit_id' => $vis->id, 'quantite' => 12]], [ 'nature_…` ; `app(CreerFactureAction::class)` ; `->handle(self::auteur(), $allemand, [['produit_id' => $vis->id, 'quantite' => 12]], [ 'nature_operation' => NatureOperation::LivraisonIntracommunauta…` ; `app(EnregistrerAvoirAction::class)` ; `->handle(self::auteur(), $particulier, [['ligne_facture_id' => $ticket->lignes->sole()->id, 'quantite' => 1]], 'Retour')`.
 - **Ce qui change** :
@@ -47,8 +46,7 @@
 - **Ligne** : 183
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Unit/Calendrier/ContenuSigneTest` · `test_dates_avec_leur_decalage_et_horodatage_utc`
-- **Entrée à créer** : `tests/Feature/Calendrier/ContenuSigneDeReferenceTest` · `test_une_structure_nouvelle_du_contenu_signe_prend_une_nouvelle_version_du_module_fiscal` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Calendrier/ContenuSigneDeReferenceTest` · `test_une_structure_nouvelle_du_contenu_signe_prend_une_nouvelle_version_du_module_fiscal`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun ; constantes lues : `STRUCTURES_SIGNEES`, `MEME_STRUCTURE_QUE`.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.

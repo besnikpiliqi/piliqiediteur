@@ -10,8 +10,7 @@
 - **Ligne** : 103
 - **Sort** : adapter
 - **Module** : tests généraux
-- **Clé** : `tests/Browser/Socle/HarnaisDuNavigateurTest` · `test_le_compteur_de_requetes_compte_juste`
-- **Entrée à créer** : `tests/Feature/Qualite/PlafondsDeRequetesTest` · `test_une_page_principale_lit_la_base_autant_de_fois_avec_deux_lignes_ou_huit` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Qualite/PlafondsDeRequetesTest` · `test_une_page_principale_lit_la_base_autant_de_fois_avec_deux_lignes_ou_huit`
 - **Données de départ** : préparation : setUp, DataProvider ; aides : `ouvrirUneSociete()`, `responsableDeTest()`, `remplir()` ; horloge : `$this->travelTo(self::aParis('2026-10-01 10:00:00'))` ; comptes : `$this->actingAs($this->responsable)`.
 - **Geste** : `$this->get($adresse)`.
 - **Ce qui change** :
@@ -33,8 +32,7 @@
 - **Ligne** : 125
 - **Sort** : adapter
 - **Module** : tests généraux
-- **Clé** : `tests/Browser/Socle/GestesDAffichageTest` · `test_chaque_geste_d_affichage_fait_zero_requete`
-- **Entrée à créer** : `tests/Feature/Qualite/PlafondsDeRequetesTest` · `test_la_liste_des_ventes_a_l_export_lit_la_base_autant_de_fois_avec_deux_lignes_ou_huit` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Qualite/PlafondsDeRequetesTest` · `test_la_liste_des_ventes_a_l_export_lit_la_base_autant_de_fois_avec_deux_lignes_ou_huit`
 - **Données de départ** : préparation : setUp ; fabriques : `Client`, `Produit` ; aides : `ouvrirUneSociete()`, `responsableDeTest()` ; horloge : `$this->travelTo(self::aParis('2026-10-01 10:00:00'))` ; comptes : `$this->actingAs($this->responsable)`.
 - **Geste** : `app(CreerFactureAction::class)` ; `->handle($this->responsable, $client, [['produit_id' => $produit->getKey(), 'quantite' => 1]], [ 'nature_operation' => NatureOperation::ExportHorsUe,…` ; `app(CalculateurLigne::class)` ; `app(EmettreFactureAction::class)` ; `->handle($this->responsable, $brouillon, ReglementComptant::horsDeLaCaisse([$virement]))` ; `$this->get($adresse)`.
 - **Ce qui change** :
@@ -57,8 +55,7 @@
 - **Ligne** : 149
 - **Sort** : adapter
 - **Module** : tests généraux
-- **Clé** : `tests/Browser/Socle/HarnaisDuNavigateurTest` · `test_le_compteur_de_requetes_compte_juste`
-- **Entrée à créer** : `tests/Feature/Qualite/PlafondsDeRequetesTest` · `test_le_pdf_d_une_facture_lit_la_base_autant_de_fois_avec_deux_lignes_ou_vingt` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Qualite/PlafondsDeRequetesTest` · `test_le_pdf_d_une_facture_lit_la_base_autant_de_fois_avec_deux_lignes_ou_vingt`
 - **Données de départ** : préparation : setUp ; fabriques : `Produit`, `Client` ; aides : `ouvrirUneSociete()`, `responsableDeTest()` ; horloge : `$this->travelTo(self::aParis('2026-10-01 10:00:00'))` ; comptes : `$this->actingAs($this->responsable)`.
 - **Geste** : `app(FacturePdfGenerator::class)`.
 - **Ce qui change** :
@@ -78,8 +75,7 @@
 - **Ligne** : 185
 - **Sort** : adapter
 - **Module** : tests généraux
-- **Clé** : `tests/Browser/Socle/HarnaisDuNavigateurTest` · `test_le_compteur_de_requetes_compte_juste`
-- **Entrée à créer** : `tests/Feature/Qualite/PlafondsDeRequetesTest` · `test_une_page_de_la_societe_lit_la_base_autant_de_fois_avec_un_etablissement_ou_trois` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Qualite/PlafondsDeRequetesTest` · `test_une_page_de_la_societe_lit_la_base_autant_de_fois_avec_un_etablissement_ou_trois`
 - **Données de départ** : préparation : setUp, DataProvider ; aides : `ouvrirUneSociete()`, `responsableDeTest()`, `proprietaireDe()`, `administrateur()`, `ouvrirUnAutreMagasin()`, `remplirLaCaisseEtLesFactures()` ; horloge : `$this->travelTo(self::aParis('2026-10-01 10:00:00'))` ; comptes : `$this->actingAs($this->responsable)` ; `$this->actingAs($compte)`.
 - **Geste** : `app(TenantContext::class)` ; `$this->get($adresse)`.
 - **Ce qui change** :
@@ -103,8 +99,7 @@
 - **Ligne** : 224
 - **Sort** : adapter
 - **Module** : tests généraux
-- **Clé** : `tests/Browser/Socle/HarnaisDuNavigateurTest` · `test_le_compteur_de_requetes_compte_juste`
-- **Entrée à créer** : `tests/Feature/Qualite/PlafondsDeRequetesTest` · `test_la_page_des_charges_lit_la_base_autant_de_fois_avec_un_etablissement_et_deux_charges_ou_trois_et_vingt` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Qualite/PlafondsDeRequetesTest` · `test_la_page_des_charges_lit_la_base_autant_de_fois_avec_un_etablissement_et_deux_charges_ou_trois_et_vingt`
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()`, `responsableDeTest()`, `proprietaireDe()`, `ouvrirUnAutreMagasin()` ; horloge : `$this->travelTo(self::aParis('2026-10-01 10:00:00'))` ; comptes : `$this->actingAs($this->responsable)` ; `$this->actingAs($proprietaire)`.
 - **Geste** : `app(TenantContext::class)` ; `app(DeposerUneChargeAction::class)` ; `->handle($proprietaire, $societe, SaisieDeCharge::duFormulaire([ 'type' => 'piliqi:'.$types[$deposees % count($types)], 'fournisseur' => 'Fournisseur…` ; `$this->get($adresse)`.
 - **Ce qui change** :
@@ -129,8 +124,7 @@
 - **Ligne** : 268
 - **Sort** : adapter
 - **Module** : tests généraux
-- **Clé** : `tests/Browser/Socle/GestesDAffichageTest` · `test_chaque_geste_d_affichage_fait_zero_requete`
-- **Entrée à créer** : `tests/Feature/Qualite/PlafondsDeRequetesTest` · `test_le_tableau_de_bord_du_cabinet_lit_la_base_autant_de_fois_avec_un_client_ou_trois` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Qualite/PlafondsDeRequetesTest` · `test_le_tableau_de_bord_du_cabinet_lit_la_base_autant_de_fois_avec_un_client_ou_trois`
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()`, `responsableDeTest()`, `ouvrirUnCabinet()`, `proprietaireDuCabinet()`, `lierLeCabinet()`, `remplirLaCaisseEtLesFactures()` ; horloge : `$this->travelTo(self::aParis('2026-10-01 10:00:00'))` ; comptes : `$this->actingAs($this->responsable)` ; `$this->actingAs($proprietaire)`.
 - **Geste** : `$this->lierLeCabinet($cabinet, $this->magasin)` ; `$this->lierLeCabinet($cabinet, $client)` ; `app(TenantContext::class)` ; `$this->get($adresse)`.
 - **Ce qui change** :
@@ -157,8 +151,7 @@
 - **Ligne** : 321
 - **Sort** : adapter
 - **Module** : tests généraux
-- **Clé** : `tests/Browser/Socle/HarnaisDuNavigateurTest` · `test_le_compteur_de_requetes_compte_juste`
-- **Entrée à créer** : `tests/Feature/Qualite/PlafondsDeRequetesTest` · `test_la_grille_des_graphiques_lit_la_base_autant_de_fois_avec_un_etablissement_ou_trois` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Qualite/PlafondsDeRequetesTest` · `test_la_grille_des_graphiques_lit_la_base_autant_de_fois_avec_un_etablissement_ou_trois`
 - **Données de départ** : préparation : setUp, DataProvider ; aides : `ouvrirUneSociete()`, `responsableDeTest()`, `proprietaireDe()`, `proprietaireDuCabinet()`, `ouvrirUnCabinet()`, `lierLeCabinet()`, `remplirLaCaisseEtLesFactures()`, `ouvrirUnAutreMagasin()` ; horloge : `$this->travelTo(self::aParis('2026-10-01 10:00:00'))` ; comptes : `$this->actingAs($this->responsable)`.
 - **Geste** : `$this->lierLeCabinet($cabinet, $this->magasin)` ; `app(TenantContext::class)` ; `app(PreferencesDesGraphiques::class)` ; `Livewire::test(GrilleDesGraphiques::class, $parametres)`.
 - **Ce qui change** :

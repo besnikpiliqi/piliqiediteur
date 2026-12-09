@@ -45,3 +45,22 @@
   - `comptes_bancaires_dossier_mode_connu` : `mode_releve IN ('connexion_societe', 'ebics', 'import')`
   - `comptes_bancaires_dossier_pont` : `(mode_releve = 'connexion_societe') = (compte_bancaire_id IS NOT NULL AND lien_id IS NOT NULL AND client_societe_id IS NOT NULL) AND (mode_releve = 'connexion_societe' OR iban_chiffre IS NOT NULL)`
 - Déclencheurs : aucun
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'comptes_bancaires_dossier' where not exists (select 1 from pg_constraint c where c.conrelid = 'comptes_bancaires_dossier'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from comptes_bancaires_dossier t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from comptes_bancaires_dossier t join journaux_dossier r on r.id = t.journal_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from comptes_bancaires_dossier t join liens_cabinet r on r.id = t.lien_id where r.societe_id <> t.client_societe_id;
+-- Référence entre lignes
+select t.id from comptes_bancaires_dossier t join liens_cabinet r on r.id = t.lien_id where r.cabinet_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from comptes_bancaires_dossier t join comptes_bancaires_societe r on r.id = t.compte_bancaire_id where r.societe_id <> t.client_societe_id;
+```

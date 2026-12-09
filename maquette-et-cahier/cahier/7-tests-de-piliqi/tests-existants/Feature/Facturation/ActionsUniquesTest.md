@@ -51,8 +51,7 @@
 - **Ligne** : 87
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Feature/Tenancy/DemandesRepeteesTest` · `test_meme_jeton_meme_contenu_rend_le_resultat_enregistre`
-- **Entrée à créer** : `tests/Feature/Facturation/ActionsUniquesTest` · `test_un_avoir_repete_n_est_emis_qu_une_fois` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Facturation/ActionsUniquesTest` · `test_un_avoir_repete_n_est_emis_qu_une_fois`
 - **Données de départ** : fabriques : `Produit`, `Client` ; aides : `ouvrirUneSociete()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(EmettreFactureAction::class)` ; `->handle(self::auteur(), app(CreerFactureAction::class)->handle(self::auteur(), $client = Client::factory()->create(), [['produit_id' => $cable->id, …` ; `app(CreerFactureAction::class)` ; `->handle(self::auteur(), $client = Client::factory()->create(), [['produit_id' => $cable->id, 'quantite' => 2]])` ; `app(EnregistrerAvoirAction::class)` ; `->handle(self::auteur(), $client, $retour, 'Retour', $jeton)`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -72,8 +71,7 @@
 - **Ligne** : 103
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Feature/Tenancy/GestesAJetonTest` · `test_chaque_geste_de_la_liste_porte_son_jeton`
-- **Entrée à créer** : `tests/Feature/Facturation/ActionsUniquesTest` · `test_un_envoi_repete_ne_part_qu_une_fois` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Facturation/ActionsUniquesTest` · `test_un_envoi_repete_ne_part_qu_une_fois`
 - **Données de départ** : aides : `ouvrirUneSociete()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(EmettreFactureAction::class)` ; `->handle(self::auteur(), $this->brouillon())` ; `app(EnvoyerDocumentAction::class)` ; `->handle(self::auteur(), $facture, 'client@exemple.fr', null, $jeton)`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -237,8 +235,7 @@
 - **Ligne** : 228
 - **Sort** : adapter
 - **Module** : tests généraux
-- **Clé** : `tests/Feature/Tenancy/GestesAJetonTest` · `test_chaque_geste_de_la_liste_porte_son_jeton`
-- **Entrée à créer** : `tests/Feature/Facturation/ActionsUniquesTest` · `test_les_jetons_de_plus_de_30_jours_sont_effaces` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Facturation/ActionsUniquesTest` · `test_les_jetons_de_plus_de_30_jours_sont_effaces`
 - **Données de départ** : aides : `ouvrirUneSociete()`, `ouvrirUnAutreMagasin()` ; horloge : `$this->travelTo(self::aParis('2026-10-01 10:00:00'))` ; `$this->travelTo(self::aParis('2026-10-20 10:00:00'))` ; `$this->travelTo(self::aParis('2026-11-01 10:00:01'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->vendreAuComptoir(self::auteur(), (string) Str::uuid())` ; `app(FermerSaCaisseAction::class)` ; `->handle(self::auteur(), self::auteur())` ; `app(TenantContext::class)` ; `$this->artisan('app:purger-actions-traitees')` ; `->set($autre->fresh())` ; `->set($magasin->fresh())`.
 - **Ce qui change** :
@@ -281,8 +278,7 @@
 - **Ligne** : 265
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Feature/Tenancy/GestesAJetonTest` · `test_chaque_geste_de_la_liste_porte_son_jeton`
-- **Entrée à créer** : `tests/Feature/Facturation/ActionsUniquesTest` · `test_valider_deux_fois_une_facture_d_achat_n_entre_le_stock_qu_une_fois` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Facturation/ActionsUniquesTest` · `test_valider_deux_fois_une_facture_d_achat_n_entre_le_stock_qu_une_fois`
 - **Données de départ** : fabriques : `Produit`, `Fournisseur` ; aides : `ouvrirUneSociete()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(CreerFactureAchatAction::class)` ; `->handle(self::auteur(), Fournisseur::factory()->create(), [['produit_id' => $cable->id, 'quantite' => 5, 'prix_unitaire_ht' => '4.00', 'taux_tva' =>…` ; `app(ValiderFactureAchatAction::class)` ; `->handle(self::auteur(), $achat, $jeton)`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.

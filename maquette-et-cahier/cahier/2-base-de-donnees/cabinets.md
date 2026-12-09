@@ -43,3 +43,12 @@
   - `cabinets_sans_suppression_delete`
   - `cabinets_sans_suppression_truncate`
 - numero_ordre et conseil_regional_ordre sont ceux du cabinet ; plusieurs signataires inscrits à l'Ordre, chacun avec son numéro, sont à revoir après l'étude de l'équipe du cabinet (Q2).
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'cabinets' where not exists (select 1 from pg_constraint c where c.conrelid = 'cabinets'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+```

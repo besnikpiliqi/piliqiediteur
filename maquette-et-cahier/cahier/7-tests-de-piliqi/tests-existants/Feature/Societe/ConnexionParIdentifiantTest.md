@@ -115,8 +115,7 @@
 - **Ligne** : 166
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Feature/Authorization/ConnexionTest` · `test_limite_de_debit_des_essais_de_connexion`
-- **Entrée à créer** : `tests/Feature/Societe/ConnexionParIdentifiantTest` · `test_une_adresse_en_attente_ou_d_une_inscription_close_coute_comme_une_adresse_inconnue` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Societe/ConnexionParIdentifiantTest` · `test_une_adresse_en_attente_ou_d_une_inscription_close_coute_comme_une_adresse_inconnue`
 - **Données de départ** : aides : `inscrireUneSociete()`, `compterLesVerifications()` ; horloge : `$this->travelTo(self::aParis('2026-10-09 10:00:00'))` ; comptes : `$this->seConnecter($saisie, self::MOT_DE_PASSE_CHOISI)`.
 - **Geste** : `$this->saisirLeCodeCommeUneAutrePersonne($this->inscrireUneSociete(null, 'inscrit@example.test'), 'representante@example.test')` ; `app(TenantContext::class)` ; `app(CloreLInscriptionAction::class)`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -278,8 +277,7 @@
 - **Ligne** : 323
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Feature/Authorization/IdentifiantDeConnexionTest` · `test_huit_chiffres_tires_au_hasard_jamais_redonnes`
-- **Entrée à créer** : `tests/Feature/Societe/ConnexionParIdentifiantTest` · `test_les_compteurs_ignorent_un_x_forwarded_for_venu_d_un_proxy_non_declare` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Societe/ConnexionParIdentifiantTest` · `test_les_compteurs_ignorent_un_x_forwarded_for_venu_d_un_proxy_non_declare`
 - **Données de départ** : aides : `ouvrirUneSociete()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->get('/app/login')`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -301,8 +299,7 @@
 - **Ligne** : 370
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Feature/Authorization/IdentifiantDeConnexionTest` · `test_administrateur_voit_l_identifiant_par_un_geste_inscrit`
-- **Entrée à créer** : `tests/Feature/Societe/ConnexionParIdentifiantTest` · `test_une_liste_de_mandataires_trop_large_ne_fait_croire_aucun_x_forwarded_for` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Societe/ConnexionParIdentifiantTest` · `test_une_liste_de_mandataires_trop_large_ne_fait_croire_aucun_x_forwarded_for`
 - **Données de départ** : préparation : DataProvider ; aides : `ouvrirUneSociete()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->get('/app/login')`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -323,8 +320,7 @@
 - **Ligne** : 391
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Feature/Authorization/ConnexionTest` · `test_limite_de_debit_des_essais_de_connexion`
-- **Entrée à créer** : `tests/Feature/Societe/ConnexionParIdentifiantTest` · `test_le_mandataire_ne_croit_que_les_adresses_et_plages_etroites_declarees` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Societe/ConnexionParIdentifiantTest` · `test_le_mandataire_ne_croit_que_les_adresses_et_plages_etroites_declarees`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `(new FaireConfianceAuxMandataires)` ; `->handle($requete, fn (Request $lue) => response((string) $lue->ip()))`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -371,8 +367,7 @@
 - **Ligne** : 448
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Feature/Authorization/ConnexionTest` · `test_limite_de_debit_des_essais_de_connexion`
-- **Entrée à créer** : `tests/Feature/Societe/ConnexionParIdentifiantTest` · `test_sans_mandataire_declare_aucun_x_forwarded_for_n_est_cru_meme_sur_laravel_cloud_forge_ou_vapor` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Societe/ConnexionParIdentifiantTest` · `test_sans_mandataire_declare_aucun_x_forwarded_for_n_est_cru_meme_sur_laravel_cloud_forge_ou_vapor`
 - **Données de départ** : aides : `ouvrirUneSociete()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->get('/app/login')`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -417,8 +412,7 @@
 - **Ligne** : 500
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Authorization/IdentifiantDeConnexionTest` · `test_huit_chiffres_tires_au_hasard_jamais_redonnes`
-- **Entrée à créer** : `tests/Feature/Societe/ConnexionParIdentifiantTest` · `test_se_souvenir_de_moi_ne_vaut_que_pour_le_proprietaire` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Societe/ConnexionParIdentifiantTest` · `test_se_souvenir_de_moi_ne_vaut_que_pour_le_proprietaire`
 - **Données de départ** : aides : `ouvrirUneSociete()`, `proprietaireDe()`, `membre()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->seConnecter((string) $vendeur->identifiantDeConnexion(), self::MOT_DE_PASSE_CHOISI, seSouven…` ; `$this->seConnecter($proprietaire->email, 'password', seSouvenir: true)`.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** :

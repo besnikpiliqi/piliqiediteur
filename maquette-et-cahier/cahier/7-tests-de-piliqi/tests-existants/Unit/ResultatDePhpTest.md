@@ -10,8 +10,7 @@
 - **Ligne** : 16
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Unit/Qualite/QualiteTest` · `test_seuils_refuse_un_type_en_ligne_ou_un_silence`
-- **Entrée à créer** : `tests/Unit/ResultatDePhpTest` · `test_un_texte_est_rendu_tel_quel_meme_vide` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Unit/ResultatDePhpTest` · `test_un_texte_est_rendu_tel_quel_meme_vide`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -28,8 +27,7 @@
 - **Ligne** : 23
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Unit/Qualite/QualiteTest` · `test_seuils_refuse_un_seuil_qui_baisse`
-- **Entrée à créer** : `tests/Unit/ResultatDePhpTest` · `test_un_texte_qui_echoue_leve_une_exception_qui_nomme_l_operation` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Unit/ResultatDePhpTest` · `test_un_texte_qui_echoue_leve_une_exception_qui_nomme_l_operation`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -45,8 +43,7 @@
 - **Ligne** : 31
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Unit/Qualite/QualiteTest` · `test_seuils_refuse_un_type_en_ligne_ou_un_silence`
-- **Entrée à créer** : `tests/Unit/ResultatDePhpTest` · `test_un_flux_ouvert_est_rendu_tel_quel` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Unit/ResultatDePhpTest` · `test_un_flux_ouvert_est_rendu_tel_quel`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -61,8 +58,7 @@
 - **Ligne** : 42
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Unit/Qualite/QualiteTest` · `test_seuils_refuse_un_seuil_qui_baisse`
-- **Entrée à créer** : `tests/Unit/ResultatDePhpTest` · `test_un_flux_qui_n_a_pas_pu_s_ouvrir_leve_une_exception_qui_nomme_l_operation` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Unit/ResultatDePhpTest` · `test_un_flux_qui_n_a_pas_pu_s_ouvrir_leve_une_exception_qui_nomme_l_operation`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.

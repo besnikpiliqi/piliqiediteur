@@ -45,8 +45,7 @@
 - **Ligne** : 114
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Unit/Ecrans/ClassesDeStyleTest` · `test_aucune_classe_absente_des_feuilles`
-- **Entrée à créer** : `tests/Feature/Ecrans/ClassesDeStyleConnuesTest` · `test_la_lecture_d_une_vue_trouve_ses_classes` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Ecrans/ClassesDeStyleConnuesTest` · `test_la_lecture_d_une_vue_trouve_ses_classes`
 - **Données de départ** : préparation : DataProvider ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -63,8 +62,7 @@
 - **Ligne** : 119
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Unit/Ecrans/ClassesDeStyleTest` · `test_aucune_classe_absente_des_feuilles`
-- **Entrée à créer** : `tests/Feature/Ecrans/ClassesDeStyleConnuesTest` · `test_la_lecture_du_code_trouve_les_classes_des_chaines` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Ecrans/ClassesDeStyleConnuesTest` · `test_la_lecture_du_code_trouve_les_classes_des_chaines`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -81,8 +79,7 @@
 - **Ligne** : 136
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Unit/Ecrans/ClassesDeStyleTest` · `test_aucune_classe_absente_des_feuilles`
-- **Entrée à créer** : `tests/Feature/Ecrans/ClassesDeStyleConnuesTest` · `test_les_classes_connues_se_lisent_dans_les_selecteurs_echappes` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Ecrans/ClassesDeStyleConnuesTest` · `test_les_classes_connues_se_lisent_dans_les_selecteurs_echappes`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.

@@ -10,8 +10,7 @@
 - **Ligne** : 34
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Feature/Protections/DiagnosticDeProductionTest` · `test_configuration_dangereuse_refusee`
-- **Entrée à créer** : `tests/Feature/Providers/FournisseursExternesServiceProviderTest` · `test_aucun_pilote_factice_n_est_accepte_en_production` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Providers/FournisseursExternesServiceProviderTest` · `test_aucun_pilote_factice_n_est_accepte_en_production`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `(new SiteDePiliqiServiceProvider($this->app))`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -28,8 +27,7 @@
 - **Ligne** : 58
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Feature/Protections/DiagnosticDeProductionTest` · `test_configuration_dangereuse_refusee`
-- **Entrée à créer** : `tests/Feature/Providers/FournisseursExternesServiceProviderTest` · `test_chaque_fournisseur_suit_son_pilote_et_un_pilote_inconnu_est_refuse` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Providers/FournisseursExternesServiceProviderTest` · `test_chaque_fournisseur_suit_son_pilote_et_un_pilote_inconnu_est_refuse`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -48,8 +46,7 @@
 - **Ligne** : 77
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Feature/Protections/DiagnosticDeProductionTest` · `test_configuration_dangereuse_refusee`
-- **Entrée à créer** : `tests/Feature/Providers/FournisseursExternesServiceProviderTest` · `test_la_plateforme_agreee_suit_son_pilote` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Providers/FournisseursExternesServiceProviderTest` · `test_la_plateforme_agreee_suit_son_pilote`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -68,8 +65,7 @@
 - **Ligne** : 94
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Feature/Protections/DiagnosticDeProductionTest` · `test_configuration_dangereuse_refusee`
-- **Entrée à créer** : `tests/Feature/Providers/FournisseursExternesServiceProviderTest` · `test_vies_suit_son_pilote_et_le_faux_ne_joint_jamais_l_exterieur` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Providers/FournisseursExternesServiceProviderTest` · `test_vies_suit_son_pilote_et_le_faux_ne_joint_jamais_l_exterieur`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.

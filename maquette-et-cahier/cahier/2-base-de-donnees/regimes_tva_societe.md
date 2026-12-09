@@ -47,3 +47,14 @@
 - Le remboursement forfaitaire agricole se traite comme la franchise en base, sauf sa page TVA (module 10) ; le régime simplifié d'imposition, supprimé au 01/01/2027, n'a aucune valeur.
 - La TVA à payer, la chaîne du report et le crédit de départ lisent le régime en vigueur pour chaque période (S101).
 - Aucune opération commerciale réelle d'un établissement d'un territoire de la TVA tant qu'aucune ligne n'existe pour la société : les gardes garde_regime_tva_* le vérifient. Une société dont aucun établissement n'est dans un territoire de la TVA n'en choisit pas.
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'regimes_tva_societe' where not exists (select 1 from pg_constraint c where c.conrelid = 'regimes_tva_societe'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Compte cité
+select t.id from regimes_tva_societe t join users r on r.id = t.saisi_par where r.societe_id <> t.societe_id;
+```

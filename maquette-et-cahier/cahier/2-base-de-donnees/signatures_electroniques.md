@@ -43,3 +43,19 @@
   - `signatures_electroniques_signataire_du_cabinet_ou_du_client_lie`
 - signatures_electroniques_signataire_du_cabinet_ou_du_client_lie : refuse un signataire (signataire_id) qui n'est ni un compte du cabinet (societe_id) ni un compte de la société cliente du dossier, que désigne son lien (liens_cabinet).
 - Le signataire du client a la double authentification (S79).
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'signatures_electroniques' where not exists (select 1 from pg_constraint c where c.conrelid = 'signatures_electroniques'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from signatures_electroniques t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
+-- Compte cité
+select t.id from signatures_electroniques t join users u on u.id = t.signataire_id where u.societe_id <> t.societe_id and not exists (select 1 from liens_cabinet l where l.cabinet_id = t.societe_id and l.societe_id = u.societe_id);
+-- Références polymorphes
+-- signatures_electroniques.document : une ligne du même dossier du cabinet (la lettre d'affirmation est un document de la clôture de l'exercice)
+select t.id from signatures_electroniques t where not exists (select 1 from lettres_mission r where t.document_type = 'lettre_mission' and r.id = t.document_id and r.societe_id = t.societe_id and r.dossier_id = t.dossier_id union all select 1 from operations_juridiques r where t.document_type in ('proces_verbal', 'acte') and r.id = t.document_id and r.societe_id = t.societe_id and r.dossier_id = t.dossier_id union all select 1 from clotures_exercice_dossier r where t.document_type = 'lettre_affirmation' and r.id = t.document_id and r.societe_id = t.societe_id and r.dossier_id = t.dossier_id union all select 1 from attestations r where t.document_type = 'attestation' and r.id = t.document_id and r.societe_id = t.societe_id and r.dossier_id = t.dossier_id);
+```

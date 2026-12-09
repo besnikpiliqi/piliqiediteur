@@ -54,3 +54,22 @@
   - `documents_remis_sans_suppression_delete`
   - `documents_remis_sans_suppression_truncate`
 - documents_remis_seule_la_lecture : seuls lu_le et lu_par se posent, une fois.
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'documents_remis' where not exists (select 1 from pg_constraint c where c.conrelid = 'documents_remis'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from documents_remis t join liens_cabinet r on r.id = t.lien_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from documents_remis t join liens_cabinet r on r.id = t.lien_id where r.cabinet_id <> t.cabinet_id;
+-- Compte cité
+select t.id from documents_remis t join users r on r.id = t.remis_par where r.societe_id <> t.cabinet_id;
+-- Compte cité
+select t.id from documents_remis t join users r on r.id = t.lu_par where r.societe_id <> t.societe_id;
+-- Société visée
+select t.id from documents_remis t join societes r on r.id = t.cabinet_id where r.type_activite <> 'cabinet';
+```

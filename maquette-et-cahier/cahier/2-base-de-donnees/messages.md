@@ -47,3 +47,24 @@
   - `messages_ajout_seul_update`
   - `messages_auteur_du_cabinet_ou_du_client_lie`
 - messages_auteur_du_cabinet_ou_du_client_lie : refuse un auteur (auteur_id) qui n'est ni un compte du cabinet (societe_id) ni un compte de la société cliente du dossier, que désigne son lien (liens_cabinet).
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'messages' where not exists (select 1 from pg_constraint c where c.conrelid = 'messages'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from messages t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
+-- Compte cité
+select t.id from messages t join users u on u.id = t.auteur_id where u.societe_id <> t.societe_id and not exists (select 1 from liens_cabinet l where l.cabinet_id = t.societe_id and l.societe_id = u.societe_id);
+-- Référence entre lignes
+select t.id from messages t join fils_messages r on r.id = t.fil_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from messages t join liens_cabinet r on r.id = t.lien_id where r.societe_id <> t.client_societe_id;
+-- Référence entre lignes
+select t.id from messages t join liens_cabinet r on r.id = t.lien_id where r.cabinet_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from messages t join pieces_deposees r on r.id = t.piece_deposee_id where r.societe_id <> t.client_societe_id;
+```

@@ -36,3 +36,18 @@
   - (societe_id, ligne_ecriture_id) → lignes_ecriture (societe_id, id)
 - Contraintes : aucune
 - Déclencheurs : aucun
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'lignes_lettrage' where not exists (select 1 from pg_constraint c where c.conrelid = 'lignes_lettrage'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from lignes_lettrage t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from lignes_lettrage t join lettrages r on r.id = t.lettrage_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from lignes_lettrage t join lignes_ecriture r on r.id = t.ligne_ecriture_id where r.societe_id <> t.societe_id;
+```

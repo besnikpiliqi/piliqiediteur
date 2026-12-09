@@ -42,8 +42,7 @@
 - **Ligne** : 95
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Feature/Emails/EnvoiDesEmailsTest` · `test_nouvel_essai_aux_trois_delais_puis_cause_en_clair`
-- **Entrée à créer** : `tests/Feature/Integrations/TransportMailtrapTest` · `test_un_refus_de_l_api_leve_une_exception_claire_sans_le_jeton_ni_la_boite` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Integrations/TransportMailtrapTest` · `test_un_refus_de_l_api_leve_une_exception_claire_sans_le_jeton_ni_la_boite`
 - **Données de départ** : préparation : setUp, DataProvider ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun ; constantes lues : `ADRESSE`, `JETON`, `BOITE`.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -66,8 +65,7 @@
 - **Ligne** : 130
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Feature/Emails/EnvoiDesEmailsTest` · `test_domaines_reserves_refuses_en_production`
-- **Entrée à créer** : `tests/Feature/Integrations/TransportMailtrapTest` · `test_une_api_injoignable_fait_echouer_l_envoi_sans_l_adresse_de_la_boite` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Integrations/TransportMailtrapTest` · `test_une_api_injoignable_fait_echouer_l_envoi_sans_l_adresse_de_la_boite`
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun ; constantes lues : `ADRESSE`, `JETON`, `BOITE`.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.

@@ -43,3 +43,20 @@
   - `mouvements_titres_ajout_seul_delete`
   - `mouvements_titres_ajout_seul_truncate`
   - `mouvements_titres_ajout_seul_update`
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'mouvements_titres' where not exists (select 1 from pg_constraint c where c.conrelid = 'mouvements_titres'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from mouvements_titres t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from mouvements_titres t join operations_juridiques r on r.id = t.operation_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from mouvements_titres t join associes r on r.id = t.cedant_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from mouvements_titres t join associes r on r.id = t.cessionnaire_id where r.societe_id <> t.societe_id;
+```

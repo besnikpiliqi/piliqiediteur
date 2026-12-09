@@ -52,3 +52,27 @@
 - Déclencheurs : 
   - `questions_dossier_reponse_du_client_lie`
 - questions_dossier_reponse_du_client_lie : refuse une réponse (repondue_par) d'un compte qui n'est pas de la société cliente du dossier, que désigne son lien (liens_cabinet).
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'questions_dossier' where not exists (select 1 from pg_constraint c where c.conrelid = 'questions_dossier'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from questions_dossier t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
+-- Compte cité
+select t.id from questions_dossier t join users r on r.id = t.posee_par where r.societe_id <> t.societe_id;
+-- Compte cité
+select t.id from questions_dossier t join users u on u.id = t.repondue_par where u.societe_id <> t.societe_id and not exists (select 1 from liens_cabinet l where l.cabinet_id = t.societe_id and l.societe_id = u.societe_id);
+-- Référence entre lignes
+select t.id from questions_dossier t join liens_cabinet r on r.id = t.lien_id where r.societe_id <> t.client_societe_id;
+-- Référence entre lignes
+select t.id from questions_dossier t join liens_cabinet r on r.id = t.lien_id where r.cabinet_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from questions_dossier t join pieces_deposees r on r.id = t.piece_deposee_id where r.societe_id <> t.client_societe_id;
+-- Références polymorphes
+-- questions_dossier.cible : une ligne du même dossier du cabinet
+select t.id from questions_dossier t where not exists (select 1 from pieces_dossier r where t.cible_type = 'piece' and r.id = t.cible_id and r.societe_id = t.societe_id and r.dossier_id = t.dossier_id union all select 1 from operations_bancaires_dossier r where t.cible_type = 'operation_bancaire' and r.id = t.cible_id and r.societe_id = t.societe_id and r.dossier_id = t.dossier_id union all select 1 from ecritures r where t.cible_type = 'ecriture' and r.id = t.cible_id and r.societe_id = t.societe_id and r.dossier_id = t.dossier_id union all select 1 from revisions_cycle r where t.cible_type = 'revision' and r.id = t.cible_id and r.societe_id = t.societe_id and r.dossier_id = t.dossier_id);
+```

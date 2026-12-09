@@ -53,3 +53,18 @@
   - `lignes_avoir_marge_d_un_objet` : `(regime_tva = 'marge') = (prix_achat_objet IS NOT NULL AND montant_marge IS NOT NULL)`
 - Déclencheurs : 
   - `garde_documents_emis_lignes_avoir`
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'lignes_avoir' where not exists (select 1 from pg_constraint c where c.conrelid = 'lignes_avoir'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from lignes_avoir t join avoirs r on r.id = t.avoir_id where r.etablissement_id <> t.etablissement_id;
+-- Référence entre lignes
+select t.id from lignes_avoir t join lignes_facture r on r.id = t.ligne_facture_id where r.etablissement_id <> t.etablissement_id;
+-- Référence entre lignes
+select t.id from lignes_avoir t join produits r on r.id = t.produit_id where r.etablissement_id <> t.etablissement_id;
+```

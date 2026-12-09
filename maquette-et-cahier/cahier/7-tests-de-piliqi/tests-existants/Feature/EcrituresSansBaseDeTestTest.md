@@ -10,8 +10,7 @@
 - **Ligne** : 26
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Unit/Qualite/OrganisationDesTestsTest` · `test_phpunit_hors_du_navigateur_et_pest_dedans`
-- **Entrée à créer** : `tests/Feature/EcrituresSansBaseDeTestTest` · `test_seules_les_ecritures_hors_transaction_ou_validees_sont_durables` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/EcrituresSansBaseDeTestTest` · `test_seules_les_ecritures_hors_transaction_ou_validees_sont_durables`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `DB::transactionLevel()` ; `DB::statement('create temporary table temoin_des_ecritures (valeur integer)')` ; `DB::insert('insert into temoin_des_ecritures values (1)')` ; `DB::transaction(function (): void { DB::insert('insert into temoin_des_ecritures values (2)'); DB::transaction(fn () => DB::update('update temoin_des…` ; `DB::insert('insert into temoin_des_ecritures values (2)')` ; `DB::transaction(fn () => DB::update('update temoin_des_ecritures set valeur = 3 where valeur = 2'))` ; `DB::update('update temoin_des_ecritures set valeur = 3 where valeur = 2')` ; `DB::insert('insert into temoin_des_ecritures values (4)')` ….
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -29,8 +28,7 @@
 - **Ligne** : 57
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Unit/Qualite/TestsDeterministesTest` · `test_aucun_appel_a_l_heure_reelle_ni_au_hasard_dans_les_tests`
-- **Entrée à créer** : `tests/Feature/EcrituresSansBaseDeTestTest` · `test_une_ecriture_annulee_par_un_point_de_sauvegarde_ne_devient_pas_durable_a_la_validation_de_la_transaction_qui_l_ento` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/EcrituresSansBaseDeTestTest` · `test_une_ecriture_annulee_par_un_point_de_sauvegarde_ne_devient_pas_durable`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `DB::transactionLevel()` ; `DB::statement('create temporary table temoin_des_ecritures (valeur integer)')` ; `DB::transaction(function (): void { DB::insert('insert into temoin_des_ecritures values (1)'); try { DB::transaction(function (): void { DB::insert('…` ; `DB::insert('insert into temoin_des_ecritures values (1)')` ; `DB::transaction(function (): void { DB::insert('insert into temoin_des_ecritures values (9)'); throw new RuntimeException('Transaction imbriquée annu…` ; `DB::insert('insert into temoin_des_ecritures values (9)')` ; `DB::transaction(fn () => DB::transaction(fn () => DB::insert('insert into temoin_des_ecritures values (2)')))` ; `DB::transaction(fn () => DB::insert('insert into temoin_des_ecritures values (2)'))` ….
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -48,8 +46,7 @@
 - **Ligne** : 88
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Unit/Qualite/TestsDeterministesTest` · `test_horloge_figee_et_faker_seme_dans_chaque_test`
-- **Entrée à créer** : `tests/Feature/EcrituresSansBaseDeTestTest` · `test_un_test_sans_base_de_test_qui_a_ecrit_est_refuse_en_nommant_ses_ecritures` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/EcrituresSansBaseDeTestTest` · `test_un_test_sans_base_de_test_qui_a_ecrit_est_refuse_en_nommant_ses_ecritures`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `DB::transactionLevel()` ; `DB::select('select 1')` ; `DB::statement('create temporary table temoin_des_ecritures (valeur integer)')`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.

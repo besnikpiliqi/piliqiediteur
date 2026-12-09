@@ -402,8 +402,7 @@
 - **Ligne** : 535
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Feature/Tenancy/IsolationDeLaSocieteTest` · `test_donnees_de_la_societe_sous_societe_scope`
-- **Entrée à créer** : `tests/Feature/Tenancy/IsolationDesSocietesTest` · `test_aucun_reglage_d_une_inscription_close_du_meme_siren_n_est_lu_ni_revele` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Tenancy/IsolationDesSocietesTest` · `test_aucun_reglage_d_une_inscription_close_du_meme_siren_n_est_lu_ni_revele`
 - **Données de départ** : aides : `inscrireUneSociete()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(TenantContext::class)` ; `app(CloreLInscriptionAction::class)`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -422,8 +421,7 @@
 - **Ligne** : 554
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Tenancy/ClesDeLaSocieteTest` · `test_journal_audit_auteur_id_foreign`
-- **Entrée à créer** : `tests/Feature/Tenancy/IsolationDesSocietesTest` · `test_une_inscription_close_et_la_nouvelle_du_meme_siren_ne_voient_rien_l_une_de_l_autre` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Tenancy/IsolationDesSocietesTest` · `test_une_inscription_close_et_la_nouvelle_du_meme_siren_ne_voient_rien_l_une_de_l_autre`
 - **Données de départ** : aides : `inscrireUneSociete()`, `ouvrirUneSociete()`, `proprietaireDe()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->actingAs($this->proprietaireDe($seconde))`.
 - **Geste** : `app(CloreLInscriptionAction::class)` ; `app(TenantContext::class)` ; `$this->get(TableauDeBord::getUrl(panel: 'societe', tenant: $premiere->societe))`.
 - **Ce qui change** :
@@ -448,8 +446,7 @@
 - **Ligne** : 585
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Feature/Tenancy/IsolationDeLaSocieteTest` · `test_donnees_de_la_societe_sous_societe_scope`
-- **Entrée à créer** : `tests/Feature/Tenancy/IsolationDesSocietesTest` · `test_la_cloture_d_une_inscription_ne_retire_que_l_adresse_de_son_proprietaire` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Tenancy/IsolationDesSocietesTest` · `test_la_cloture_d_une_inscription_ne_retire_que_l_adresse_de_son_proprietaire`
 - **Données de départ** : aides : `inscrireUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-10-01 10:00:00'))` ; `$this->travelTo(self::aParis('2026-10-25 10:00:00'))` ; `$this->travelTo(self::aParis('2026-11-01 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->saisirLeCodeDuCourrier($validee)` ; `app(TenantContext::class)` ; `$this->artisan('app:clore-inscriptions-sans-code')`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.

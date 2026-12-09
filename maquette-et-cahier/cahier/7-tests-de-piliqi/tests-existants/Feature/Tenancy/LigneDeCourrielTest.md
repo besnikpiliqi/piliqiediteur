@@ -33,8 +33,7 @@
 - **Ligne** : 63
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Feature/Emails/EnvoiDesEmailsTest` · `test_alertes_de_stock_aux_comptes_autorises`
-- **Entrée à créer** : `tests/Feature/Tenancy/LigneDeCourrielTest` · `test_un_texte_sur_plusieurs_lignes_se_lit_sur_une_seule_ligne_sans_bloc_de_code` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Tenancy/LigneDeCourrielTest` · `test_un_texte_sur_plusieurs_lignes_se_lit_sur_une_seule_ligne_sans_bloc_de_code`
 - **Données de départ** : aides : `ouvrirUneSociete()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -55,8 +54,7 @@
 - **Ligne** : 89
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Feature/Emails/EnvoiDesEmailsTest` · `test_relances_dans_l_ordre_et_aux_professionnels`
-- **Entrée à créer** : `tests/Feature/Tenancy/LigneDeCourrielTest` · `test_une_ligne_sans_rien_de_particulier_reste_lisible` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Tenancy/LigneDeCourrielTest` · `test_une_ligne_sans_rien_de_particulier_reste_lisible`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.

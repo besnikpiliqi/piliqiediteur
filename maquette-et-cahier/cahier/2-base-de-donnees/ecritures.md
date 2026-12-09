@@ -63,3 +63,31 @@
   - `ecritures_periode_ouverte`
   - `ecritures_equilibree_a_la_validation`
 - Une écriture validée ne se modifie plus : elle se contre-passe (EF-M02-07). Le journal d'audit inscrit chaque écriture (S111).
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'ecritures' where not exists (select 1 from pg_constraint c where c.conrelid = 'ecritures'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from ecritures t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
+-- Compte cité
+select t.id from ecritures t join users r on r.id = t.validee_par where r.societe_id <> t.societe_id;
+-- Compte cité
+select t.id from ecritures t join users r on r.id = t.saisie_par where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from ecritures t join exercices_dossier r on r.id = t.exercice_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from ecritures t join journaux_dossier r on r.id = t.journal_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from ecritures t join pieces_dossier r on r.id = t.piece_dossier_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from ecritures t join ecritures r on r.id = t.contre_passe_ecriture_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from ecritures t join ecritures r on r.id = t.extourne_de_id where r.societe_id <> t.societe_id;
+-- Chaînes
+-- ecritures : numéros sans trou par dossier, journal et exercice (EF-M02-08)
+select t.id from ecritures t where t.statut = 'validee' and t.numero > 1 and not exists (select 1 from ecritures p where p.societe_id = t.societe_id and p.dossier_id = t.dossier_id and p.journal_id = t.journal_id and p.exercice_id = t.exercice_id and p.numero = t.numero - 1);
+```

@@ -39,3 +39,18 @@
   - (societe_id, dossier_source_id) → dossiers_cabinet (societe_id, id)
 - Contraintes : aucune
 - Déclencheurs : aucun
+
+## Contrôle de la nuit
+
+Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
+
+```sql
+-- Clé de sa portée
+select 'revenus_foyer' where not exists (select 1 from pg_constraint c where c.conrelid = 'revenus_foyer'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
+-- Référence entre lignes
+select t.id from revenus_foyer t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from revenus_foyer t join foyers_fiscaux r on r.id = t.foyer_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from revenus_foyer t join dossiers_cabinet r on r.id = t.dossier_source_id where r.societe_id <> t.societe_id;
+```

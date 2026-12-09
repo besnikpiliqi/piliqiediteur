@@ -4,11 +4,11 @@ Un achat garde les montants qu'écrit la facture du fournisseur (S149). Une fact
 
 | Table | Niveau | État | Rôle |
 | --- | --- | --- | --- |
-| [`factures_achat`](factures_achat.md) | Établissement | à changer | totaux en centimes, escompte en centièmes de point ; la facture du livre naît validée, sans fournisseur, avec son rachat (S48, S85) ; nouvelle garde d'auteur |
+| [`factures_achat`](factures_achat.md) | Établissement | à changer | totaux en centimes, escompte en centièmes de point ; la facture du livre naît validée, sans fournisseur, avec son rachat (S48, S85) ; nouvelle garde d'auteur ; achats hors de France : nature de l'achat, devise et taux de change, déclaration en douane, TVA étrangère (`achats-et-stock.md`) |
 | [`lignes_achat`](lignes_achat.md) | Établissement | à changer | montants en centimes, taux et remise en centièmes de point ; une ligne est un produit, un lot d'occasion ou un objet du livre (cahier, partie 4 du 6 décembre 2026) |
 | [`avoirs_fournisseur`](avoirs_fournisseur.md) | Établissement | à changer | totaux en centimes ; nouvelle garde d'auteur |
 | [`lignes_avoir_fournisseur`](lignes_avoir_fournisseur.md) | Établissement | à changer | montants en centimes, taux et remise en centièmes de point |
-| [`taux_factures_achat`](taux_factures_achat.md) | Établissement | à changer | montants en centimes, taux en centièmes de point |
+| [`taux_factures_achat`](taux_factures_achat.md) | Établissement | à changer | montants en centimes, taux en centièmes de point ; TVA autoliquidée de chaque taux (`achats-et-stock.md`, achats hors de France) |
 | [`taux_avoirs_fournisseur`](taux_avoirs_fournisseur.md) | Établissement | à changer | montants en centimes, taux en centièmes de point |
 | [`pieces_fournisseur`](pieces_fournisseur.md) | Établissement | à changer | nouvelle garde d'auteur |
 | [`inventaires_ouverture`](inventaires_ouverture.md) | Établissement | à changer | valeur en centimes ; nouvelle garde d'auteur |

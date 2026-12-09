@@ -31,7 +31,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import generer_schema  # noqa: E402
 import registre_cahier7  # noqa: E402
 
-TABLES_ATTENDUES = 230
+TABLES_ATTENDUES = 231
 MODULE_ATTEINT = 1
 CLES_DE_S_MIGREES = ()
 MODULES_AUX_ECRANS_REBRANCHES = ()

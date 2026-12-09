@@ -754,14 +754,16 @@ L'assistant d'inventaire propose les écritures de fin d'exercice, les fait vali
 
 | Situation au 31/12 | Écriture | Comptes | Extourne au 01/01 |
 | --- | --- | --- | --- |
-| Charge de l'année, facture reçue après la clôture | Facture non parvenue (FNP), TTC | 6x + 44586 / 408 | Oui |
+| Charge de l'année, facture reçue après la clôture | Facture non parvenue (FNP), TTC : la charge au hors-taxe plus la TVA non déductible, la seule TVA déductible en 44586 | 6x + 44586 / 408 | Oui |
 | Travail livré, facturé l'année suivante | Facture à établir (FAE), TTC | 418 / 70x + 44587 | Oui |
-| Charge payée d'avance | Charge constatée d'avance (CCA), HT | 486 / 6x | Oui |
+| Avoir attendu d'un fournisseur | Avoir à recevoir, TTC | 4098 / 609x (ou 6x) + 44586 | Oui |
+| Avoir dû à un client | Avoir à établir, TTC | 709x + 44587 / 4198 | Oui |
+| Charge payée d'avance | Charge constatée d'avance (CCA), hors taxe plus TVA non déductible | 486 / 6x | Oui |
 | Produit facturé d'avance | Produit constaté d'avance (PCA), HT | 70x / 487 | Oui |
-| Congés payés acquis non pris | Dette et charges sociales | 6412 / 4282 ; 645 / 4382 | Oui, ou ajustement |
-| Charges à payer et produits à recevoir divers | Personnel, organismes sociaux, État, divers | 4286, 4386, 4486, 4687 | Oui |
-| Stocks | Annulation du stock initial, constatation du stock final | 603 / 31 ; 31 / 603 | Non |
-| Créance douteuse | Reclassement puis dépréciation sur le HT | 416 / 411 ; 6817 / 491 | Non, reprise plus tard |
+| Congés payés acquis non pris | Dette, charges sociales et fiscales | 6412 / 4282 ; 645 / 4382 ; 63x / 44811 | Oui (ajustement : question P2 de `cahier/4`, CS1) |
+| Charges à payer et produits à recevoir divers | Personnel, organismes sociaux, État, divers | charges à payer : 4282, 4284 (avec 691), 4286, 4382, 4386, 44811, 44812, 4681, 1688 ; produits à recevoir : 2768, 439, 4482, 4672 (4672 et 4681 : subdivisions de PILIQI de 467 et 468) | Oui |
+| Stocks | Annulation du stock initial, constatation du stock final, par compte de stock | 6031 / 31 ; 31 / 6031 (de même 32 et 6032, 33 et 7133, 34 et 7134, 35 et 7135, 37 et 6037) | Non |
+| Créance douteuse | Reclassement puis dépréciation sur le HT | 416 / 411 ; 6817 / 491 | Oui pour le reclassement (question P1 de `cahier/4`, CS1) ; la dépréciation, non : elle varie par sa suite |
 | Litige ou risque probable | Provision pour risque | 6815 / 151 | Non |
 | Amortissements | Dotation de l'exercice (M09) | 6811 / 28 | Non |
 | Impôt sur les sociétés | IS de l'exercice, calculé en dernier | 695 / 444 | Non |

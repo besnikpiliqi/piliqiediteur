@@ -10,3 +10,4 @@ Les charges sont des pièces de la société, établissement facultatif (S154). 
 | [`pieces_de_charge`](pieces_de_charge.md) | Société | existe | PieceDeCharge · BelongsToSociete |
 | [`credits_de_tva`](credits_de_tva.md) | Société | existe | CreditDeTva · BelongsToSociete |
 | [`remboursements_credit_tva`](remboursements_credit_tva.md) | Société | nouvelle | Une demande de remboursement d'un crédit de TVA (ligne 26), qui sort son montant de la chaîne du report. |
+| [`ca3_societe`](ca3_societe.md) | Société | nouvelle | Une déclaration de TVA (CA3, CA12A, dernière CA12 ou dernière CA12E) déposée hors de PILIQI et notée par la société, en ajout seul, la dernière note de la période valant ; elle ancre la chaîne du crédit (ligne 27) et génère l'écriture de liquidation. |

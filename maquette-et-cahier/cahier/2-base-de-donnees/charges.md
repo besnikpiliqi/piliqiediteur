@@ -55,7 +55,7 @@
 | `corrections` | integer | non | 0 |  |
 | `corrigee_le` | timestamptz | oui | — |  |
 | `charge_corrigee_id` | bigint | oui | — | charge validée que celle-ci corrige |
-| `nature_correction` | varchar(20) | oui | — | extourne ou remplacement |
+| `nature_correction` | varchar(20) | oui | — | extourne, remplacement ou avoir_fournisseur (avoir d'un fournisseur sur la charge corrigée, déposé et validé comme une charge) |
 | `motif_correction` | text | oui | — | motif de la correction |
 | `created_at` | timestamptz | oui | — |  |
 | `updated_at` | timestamptz | oui | — |  |
@@ -86,7 +86,7 @@
   - `charges_montants_positifs` : `total_ht >= 0 AND total_tva >= 0 AND total_ttc >= 0 AND total_tva_deductible >= 0 AND total_tva_deductible <= total_tva`
   - `charges_fournisseur_et_sa_cle` : `(fournisseur IS NULL) = (fournisseur_cle IS NULL) AND (numero_piece IS NULL) = (numero_piece_cle IS NULL)`
   - `charges_correction_entiere` : `(charge_corrigee_id IS NULL) = (nature_correction IS NULL) AND (charge_corrigee_id IS NULL) = (motif_correction IS NULL)`
-  - `charges_nature_de_correction_connue` : `nature_correction IS NULL OR nature_correction IN ('extourne', 'remplacement')`
+  - `charges_nature_de_correction_connue` : `nature_correction IS NULL OR nature_correction IN ('extourne', 'remplacement', 'avoir_fournisseur')`
 - Déclencheurs : 
   - `charges_coherente`
   - `charges_d_une_societe_a_etablissements`
@@ -94,10 +94,13 @@
   - `charges_validee_jamais_effacee`
   - `charges_correction_d_une_charge_validee`
   - `charges_comptes_de_la_societe_ou_de_son_cabinet`
+  - `charges_societe_active`
+- charges_societe_active : refuse l'ajout d'une charge et tout changement d'une charge (dépôt, saisie, validation, renvoi, correction, avoir d'un fournisseur) d'une société suspendue, résiliée, révoquée ou close (`societes.statut` autre que active, ou `close_le` posé), quel que soit le compte, cabinet lié et expert-comptable déclaré compris : une telle société ne fait plus que consulter ses charges (`charges-et-tva.md`, règles G du 09/12/2026) ; une charge d'un établissement fermé ou cédé d'une société active reste permise.
 - charges_comptes_de_la_societe_ou_de_son_cabinet : refuse un compte (validee_par_compte, renvoyee_par) qui n'est ni un compte de la société de la ligne ni un compte d'un cabinet que liens_cabinet lie à cette société.
 - validee_par : cabinet, expert_comptable ou proprietaire ; le propriétaire ne valide que quand aucun comptable ne valide les charges de sa société.
 - deposee_par peut être un vendeur, pour ses seules notes de frais (« Charges : déposer mes notes de frais », S82).
 - Si le mois de TVA de la charge est déjà déclaré (S98), l'extourne et la charge nouvelle prennent le mois en cours, sinon le mois de la charge (S94).
+- Avoir d'un fournisseur sur une charge validée (`charges-et-tva.md`) : une charge de nature avoir_fournisseur, rattachée à la charge par `charge_corrigee_id`, qu'elle ne modifie jamais ; ses totaux, positifs, sont ceux de la note d'avoir et viennent en moins ; sa TVA déductible se réduit dans la proportion de celle de la charge (nature, prorata) ; elle compte au mois de la date de sa note, ou au mois en cours quand celui-ci est déjà déclaré ; `charges_correction_d_une_charge_validee` refuse un avoir sur une charge qui n'est pas validée, ou qui rend plus que ce qui reste de la charge, ses avoirs précédents déduits, au HT et à la TVA de chaque taux ; son écriture : `401` (ou le compte du fournisseur de la charge) débit TTC, comptes de la charge crédit (HT et TVA non déductible), `44566` ou `44562` crédit de la TVA déductible réduite (plan, module 11, seconde partie).
 
 ## Contrôle de la nuit
 

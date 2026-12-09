@@ -37,7 +37,7 @@
 | `regime_tva` | varchar(10) | non | normal | normal ou marge |
 | `prix_achat_objet` | bigint | oui | — | centimes : prix d'achat de l'objet d'occasion vendu sur la marge |
 | `montant_marge` | bigint | oui | — | centimes : prix de vente TTC moins le prix d'achat, enregistré une fois |
-| `cession_immobilisation` | boolean | non | false | ligne « Cession d'une immobilisation de la société » : son HT va en `757` (PCG, art. 1214-46), et la sortie de l'immobilisation la désigne (`immobilisations_societe.cession_ligne_facture_id`) |
+| `cession_immobilisation` | boolean | non | false | case de la ligne de vente « Cession d'un bien d'investissement de la société » (`societe-et-etablissements.md`) : cette seule colonne sert aux trois usages : son HT va en `757` (PCG, art. 1214-46) et la sortie de l'immobilisation la désigne (`immobilisations_societe.cession_ligne_facture_id`) ; elle n'entre pas dans les cumuls de la franchise en base (L. 233-15 et L. 233-16) ; elle n'entre pas dans le prorata de déduction (cahier/4) |
 | `ordre` | smallint | non | 0 |  |
 | `created_at` | timestamptz | oui | — |  |
 | `updated_at` | timestamptz | oui | — |  |

@@ -54,7 +54,9 @@
   - `documents_remis_seule_la_lecture`
   - `documents_remis_sans_suppression_delete`
   - `documents_remis_sans_suppression_truncate`
+  - `documents_remis_fec_d_un_exercice_tenu_par_le_cabinet`
 - documents_remis_seule_la_lecture : seuls lu_le et lu_par se posent, une fois.
+- documents_remis_fec_d_un_exercice_tenu_par_le_cabinet : refuse un document de nature fec dont la période n'est pas celle d'un exercice de la société en tenue cabinet_lie par ce lien et non repris (`exercices_comptables.reprise_le` vide) ; il prend le verrou de cette ligne de `exercices_comptables`, celui que prend la reprise (`exercice_comptable.reprendre`, ou le geste qui retire un accès exigé ou met fin au lien), si bien qu'un FEC remis et la reprise du même exercice ne passent jamais tous les deux : le second attend le premier, puis est refusé.
 - Le FEC remis d'un exercice en tenue cabinet_lie est le FEC de la société pour cet exercice : le propriétaire ou l'expert-comptable déclaré le télécharge ; la société n'en produit aucun (`comptabilite.md`).
 
 ## Contrôle de la nuit

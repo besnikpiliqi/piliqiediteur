@@ -56,6 +56,7 @@
   - `credits_de_tva_figee`
   - `credits_de_tva_sans_suppression_delete`
   - `credits_de_tva_sans_suppression_truncate`
+- Elle ne garde que les crédits de départ déclarés (`charges-et-tva.md`, « Report du crédit de TVA ») : une CA3 notée est une ligne de `ca3_societe`, jamais de cette table ; la chaîne du report part du dernier crédit de départ ou de la ligne 27 de la dernière CA3 déposée ou notée.
 
 ## Contrôle de la nuit
 

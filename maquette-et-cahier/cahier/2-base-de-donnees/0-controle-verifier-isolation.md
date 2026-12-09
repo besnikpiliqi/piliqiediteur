@@ -82,7 +82,7 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `actions_traitees` | ETABLISSEMENT | 0 |
 | `liens_des_devis` | ETABLISSEMENT | 0 |
 | `reponses_des_devis` | ETABLISSEMENT | 3 |
-| `factures_achat` | ETABLISSEMENT | 4 |
+| `factures_achat` | ETABLISSEMENT | 5 |
 | `lignes_achat` | ETABLISSEMENT | 1 |
 | `avoirs_fournisseur` | ETABLISSEMENT | 2 |
 | `lignes_avoir_fournisseur` | ETABLISSEMENT | 0 |
@@ -110,10 +110,11 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `pieces_de_charge` | SOCIETE | 3 |
 | `credits_de_tva` | SOCIETE | 4 |
 | `remboursements_credit_tva` | SOCIETE | 4 |
+| `ca3_societe` | SOCIETE | 7 |
 | `connexions_bancaires` | SOCIETE | 1 |
 | `comptes_bancaires_societe` | SOCIETE | 0 |
 | `operations_bancaires` | SOCIETE | 3 |
-| `exercices_comptables` | SOCIETE | 8 |
+| `exercices_comptables` | SOCIETE | 9 |
 | `ecritures_societe` | SOCIETE | 6 |
 | `lignes_ecriture_societe` | SOCIETE | 2 |
 | `affectations_operations_bancaires` | SOCIETE | 7 |
@@ -180,7 +181,7 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `taches_dossier` | SOCIETE | 0 |
 | `signatures_electroniques` | SOCIETE | 1 |
 | `pieces_deposees` | SOCIETE | 2 |
-| `documents_remis` | SOCIETE | 3 |
+| `documents_remis` | SOCIETE | 4 |
 | `questions_dossier` | SOCIETE | 1 |
 | `demandes_documents` | SOCIETE | 0 |
 | `fils_messages` | SOCIETE | 1 |
@@ -309,7 +310,7 @@ Les contrôles de cette section sont dans « ## Contrôle de la nuit » du fichi
 
 ## Chaînes
 
-Les contrôles de cette section sont dans « ## Contrôle de la nuit » du fichier de chaque table, sous le commentaire `-- Chaînes` : `enregistrements_fiscaux`, `tetes_registre_fiscal`, `tetes_journal_audit`, `ecritures`, `ecritures_societe`.
+Les contrôles de cette section sont dans « ## Contrôle de la nuit » du fichier de chaque table, sous le commentaire `-- Chaînes` : `enregistrements_fiscaux`, `tetes_registre_fiscal`, `tetes_journal_audit`, `ecritures`, `ecritures_societe`, `ca3_societe`.
 
 ## Lien et pont
 

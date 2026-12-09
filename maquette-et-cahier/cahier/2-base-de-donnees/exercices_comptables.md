@@ -30,6 +30,10 @@
 | `lien_id` | bigint | oui | — | lien du cabinet qui tient l'exercice (tenue cabinet_lie) ; gardé après la reprise |
 | `reprise_le` | timestamptz | oui | — | reprise de tout l'exercice dans PILIQI, quand le lien a pris fin avant la remise du FEC ou qu'un accès exigé a été retiré |
 | `reprise_motif` | varchar(20) | oui | — | lien_termine ou acces_retire |
+| `sans_comptabilite_anterieure` | boolean | non | false | vrai quand le propriétaire déclare que la société n'a tenu aucune comptabilité avant cet exercice, son premier : il se clôt sans à-nouveaux |
+| `sans_comptabilite_declaree_par` | bigint | oui | — | propriétaire qui l'a déclaré |
+| `sans_comptabilite_declaree_par_nom` | varchar(255) | oui | — | nom du compte, figé |
+| `sans_comptabilite_declaree_le` | timestamptz | oui | — |  |
 | `etape_cloture` | smallint | non | 0 | dernière des six étapes de la clôture faite (AM-7), 0 avant la première |
 | `statut` | varchar(20) | non | ouvert | ouvert ou clos ; un exercice clos ne se rouvre jamais |
 | `clos_le` | timestamptz | oui | — |  |
@@ -47,6 +51,7 @@
   - (societe_id, tenue_choisie_par) → users (societe_id, id)
   - (societe_id, lien_id) → liens_cabinet (societe_id, id)
   - (societe_id, clos_par) → users (societe_id, id)
+  - (societe_id, sans_comptabilite_declaree_par) → users (societe_id, id)
 - Contraintes : 
   - `exercices_comptables_tenue_connue` : `tenue IN ('piliqi', 'cabinet_lie', 'hors_piliqi')`
   - `exercices_comptables_statut_connu` : `statut IN ('ouvert', 'clos')`
@@ -57,6 +62,7 @@
   - `exercices_comptables_reprise_entiere` : `(reprise_le IS NULL) = (reprise_motif IS NULL) AND (reprise_motif IS NULL OR reprise_motif IN ('lien_termine', 'acces_retire')) AND (reprise_le IS NULL OR (tenue = 'piliqi' AND lien_id IS NOT NULL AND tenue_choisie_par IS NOT NULL))`
   - `exercices_comptables_clos_avec_sa_cloture` : `(statut = 'clos') = (clos_le IS NOT NULL) AND (clos_le IS NULL) = (clos_par IS NULL) AND (clos_par IS NULL) = (clos_par_nom IS NULL) AND (statut <> 'clos' OR etape_cloture = 6)`
   - `exercices_comptables_cloture_de_la_tenue_piliqi` : `etape_cloture = 0 OR tenue = 'piliqi'`
+  - `exercices_comptables_sans_comptabilite_avec_son_auteur` : `(sans_comptabilite_anterieure = TRUE) = (sans_comptabilite_declaree_par IS NOT NULL) AND (sans_comptabilite_declaree_par IS NULL) = (sans_comptabilite_declaree_le IS NULL) AND (sans_comptabilite_declaree_par IS NULL) = (sans_comptabilite_declaree_par_nom IS NULL)`
 - Déclencheurs : 
   - `exercices_comptables_sans_suppression_delete`
   - `exercices_comptables_sans_suppression_truncate`
@@ -66,12 +72,14 @@
   - `exercices_comptables_cabinet_lie_avec_les_acces_exiges`
   - `exercices_comptables_cloture_dans_l_ordre`
   - `exercices_comptables_compte_qui_tient_la_comptabilite`
+  - `exercices_comptables_premier_exercice_sans_comptabilite_anterieure`
 - Ce que font ses déclencheurs : 
   - `exercices_comptables_sans_chevauchement` : refuse un exercice qui chevauche un autre exercice de la société, ou qui ne commence pas le lendemain de la fin du précédent ; refuse un changement de `date_debut` ou de `date_fin` après la première écriture validée de l'exercice.
   - `exercices_comptables_tenue_avant_la_premiere_saisie` : refuse tout changement de tenue d'un exercice clos, dont une étape de clôture est faite, ou en tenue cabinet_lie dont le FEC est remis (`documents_remis` de nature fec du lien, pour les dates de l'exercice) ; refuse le passage de piliqi à une autre tenue quand l'exercice a une écriture enregistrée validée (`ecritures_societe`) autre que ses à-nouveaux et leurs extournes (extournes de la clôture précédente, extourne d'ouverture), sauf le passage à cabinet_lie d'un exercice copié au rattachement de ce lien (lien né d'une déclaration rattachée, `liens_cabinet.origine` = declaration) dont aucune écriture enregistrée n'a été validée après `liens_cabinet.actif_depuis` ; refuse le passage de cabinet_lie à une autre tenue, sauf la reprise : tenue piliqi, `lien_id` gardé, `reprise_le` et `reprise_motif` posés, dans la transaction du geste de la société qui la fait ; codé par L55, qui crée `ecritures_societe`, et complété par L67, qui crée `documents_remis`, de sa branche du FEC remis.
-  - `exercices_comptables_cabinet_lie_avec_les_acces_exiges` : au passage à cabinet_lie, refuse un `lien_id` qui n'est pas un lien actif de la société avec un cabinet vérifié et actif (jamais une déclaration), qui n'ouvre pas tous les établissements (`liens_cabinet.tous_les_etablissements`), auquel manque l'une des sept cases de `referentiel_autorisations_cabinet` autres que le téléchargement par période (factures, paiements, avoirs, clôtures de caisse, factures d'achat, avoirs fournisseur, charges) dans `autorisations_cabinet`, ou le partage « banque en lecture seule » dans `partages_dossier` ; ces lignes sont toutes de la société (tables de son lien).
-  - `exercices_comptables_cloture_dans_l_ordre` : refuse une étape qui n'est pas la suivante de la précédente, toute étape d'un exercice clos, et le statut clos tant que l'exercice précédent de la société n'est ni clos, ni en tenue hors_piliqi, ni en tenue cabinet_lie avec son FEC remis ; codé par L64, et complété par L67 de sa branche du FEC remis.
-  - `exercices_comptables_compte_qui_tient_la_comptabilite` : refuse `tenue_choisie_par` qui n'est pas le propriétaire de la société, et `clos_par` qui n'est pas le propriétaire de la société ou son expert-comptable déclaré non retiré ; jamais un compte d'un cabinet, un administrateur, un comptable, un vendeur ni un observateur.
+  - `exercices_comptables_cabinet_lie_avec_les_acces_exiges` : au passage à cabinet_lie, refuse un `lien_id` qui n'est pas un lien actif de la société avec un cabinet vérifié et actif (jamais une déclaration), qui n'ouvre pas tous les établissements (`liens_cabinet.tous_les_etablissements`), auquel manque l'une des sept cases de `referentiel_autorisations_cabinet` autres que le téléchargement par période (factures, paiements, avoirs, clôtures de caisse, factures d'achat, avoirs fournisseur, charges) dans `autorisations_cabinet`, ou le partage « banque en lecture seule » dans `partages_dossier` ; ces lignes sont des tables du lien, données de la société ; le contrôle lit en plus le seul état de vérification et d'activité du cabinet lié, celui que la société voit dans « Mon cabinet » (LP-48), et aucune autre donnée d'une autre société.
+  - `exercices_comptables_cloture_dans_l_ordre` : refuse une étape qui n'est pas la suivante de la précédente, toute étape d'un exercice clos, et le statut clos tant que l'exercice précédent de la société n'est ni clos, ni en tenue hors_piliqi, ni en tenue cabinet_lie avec son FEC remis ; refuse le statut clos d'un exercice dont l'exercice précédent n'est pas clos dans PILIQI et qui n'a ni à-nouveaux validés (`ecritures_societe`, origine a_nouveaux, venus d'un FEC remis ou d'une balance) ni `sans_comptabilite_anterieure` ; refuse le statut clos tant qu'un compte de stock (`31` à `35`, `37`) a un solde à l'ouverture ou dans l'exercice sans ligne de stock validée de l'exercice pour ce compte, ou qu'un établissement qui a suivi un stock pendant l'exercice, fermé ou cédé compris, n'a pas de ligne de stock `37` validée (`travaux_inventaire_societe`) ; codé par L64, et complété par L67 de sa branche du FEC remis.
+  - `exercices_comptables_premier_exercice_sans_comptabilite_anterieure` : refuse `sans_comptabilite_anterieure` vrai sur un exercice qui n'est pas le premier de la société (un autre exercice de la société commence avant lui), ou qui a des à-nouveaux validés ; refuse de le poser ou de le retirer après la première étape de la clôture, et de le retirer une fois posé dans un exercice qui a une écriture validée.
+  - `exercices_comptables_compte_qui_tient_la_comptabilite` : refuse `tenue_choisie_par` et `sans_comptabilite_declaree_par` qui ne sont pas le propriétaire de la société, et `clos_par` qui n'est pas le propriétaire de la société ou son expert-comptable déclaré non retiré ; jamais un compte d'un cabinet, un administrateur, un comptable, un vendeur ni un observateur.
 - L'exercice suit la date de clôture de la société ; un changement de date de clôture (`changements_fin_exercice`) change la fin de l'exercice en cours tant qu'il n'a aucune écriture validée, et sinon celle du suivant.
 - Tenue « cabinet_lie » ou « hors_piliqi » : ni écriture saisie, ni clôture, ni FEC produit par la société ; l'export ne rend que les écritures de gestion, sans le nom légal du FEC (CS1). En cabinet_lie, le FEC de l'exercice est celui que le cabinet remet à la sixième étape de la clôture de son dossier (`documents_remis`, nature fec), que le propriétaire ou l'expert-comptable déclaré télécharge.
 - Un exercice en cabinet_lie dont le lien n'est plus actif et dont le FEC n'est pas remis est « à reprendre » : cet état se calcule depuis `liens_cabinet` (ligne de la société), aucun geste du cabinet n'écrit cette table ; la saisie reste fermée jusqu'à la reprise, que fait le propriétaire (`exercice_comptable.reprendre`), ou le geste de la société qui retire un accès exigé ou met fin au lien, dans sa transaction.
@@ -89,4 +97,6 @@ select t.id from exercices_comptables t join users u on u.id = t.tenue_choisie_p
 select t.id from exercices_comptables t join liens_cabinet r on r.id = t.lien_id where r.societe_id <> t.societe_id;
 -- Compte cité
 select t.id from exercices_comptables t join users u on u.id = t.clos_par where u.societe_id <> t.societe_id;
+-- Compte cité
+select t.id from exercices_comptables t join users u on u.id = t.sans_comptabilite_declaree_par where u.societe_id <> t.societe_id;
 ```

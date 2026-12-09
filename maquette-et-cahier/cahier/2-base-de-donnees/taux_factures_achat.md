@@ -5,14 +5,14 @@
 - Nom dans le code existant : `taux_factures_achat`
 - Migration existante : `database/migrations/2026_10_07_100007_create_taux_factures_achat_table.php`
 - État : à changer
-- Ce qui change : montants en centimes, taux en centièmes de point
+- Ce qui change : montants en centimes, taux en centièmes de point ; TVA autoliquidée de chaque taux (`achats-et-stock.md`, achats hors de France)
 
 ## Description
 
 - Ancien nom : `taux_factures_achat`
 - Niveau : Établissement · portée `ETABLISSEMENT`
 - Modèle et scope : TauxFactureAchat · BelongsToEtablissement (par EstUnTauxDuFournisseur)
-- État : à changer : montants en centimes, taux en centièmes de point
+- État : à changer : montants en centimes, taux en centièmes de point ; TVA autoliquidée de chaque taux (`achats-et-stock.md`, achats hors de France)
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
@@ -25,6 +25,7 @@
 | `montant_tva` | bigint | non | — | centimes ; était decimal(12,2) |
 | `montant_tva_calcule` | bigint | non | — | centimes ; était decimal(12,2) |
 | `montant_tva_saisi` | bigint | oui | — | centimes ; était decimal(12,2) |
+| `tva_autoliquidee` | bigint | non | 0 | centimes : TVA française autoliquidée de ce taux, due et déductible sur la même déclaration : pour une acquisition intracommunautaire, `base_ht` × taux, arrondi une fois, que PILIQI calcule ; pour une importation, la part de ce taux de la TVA de la déclaration en douane, recopiée ; 0 pour tout autre achat |
 | `ecart_confirme_par` | bigint | oui | — |  |
 | `ecart_confirme_par_nom` | varchar(255) | oui | — |  |
 | `ecart_confirme_le` | timestamptz | oui | — |  |
@@ -39,7 +40,8 @@
   - (societe_id, etablissement_id) → etablissements (societe_id, id)
   - (societe_id, ecart_confirme_par) → users (societe_id, id)
   - (etablissement_id, facture_achat_id) → factures_achat (etablissement_id, id) ; en cascade
-- Contraintes : aucune
+- Contraintes : 
+  - `taux_factures_achat_autoliquidee` : `tva_autoliquidee >= 0 AND (tva_autoliquidee = 0 OR montant_tva = 0)`
 - Déclencheurs : aucun
 
 ## Contrôle de la nuit

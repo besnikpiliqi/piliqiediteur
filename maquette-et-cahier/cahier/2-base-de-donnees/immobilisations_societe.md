@@ -36,7 +36,7 @@
 | `sortie_le` | date | oui | — |  |
 | `sortie_nature` | varchar(20) | oui | — | cession ou mise_au_rebut |
 | `prix_cession` | bigint | oui | — | centimes HT : le hors-taxe de la ligne de cession |
-| `cession_ligne_facture_id` | bigint | oui | — | ligne de facture marquée « Cession d'une immobilisation de la société » qui facture le prix de cession |
+| `cession_ligne_facture_id` | bigint | oui | — | ligne de facture marquée « Cession d'un bien d'investissement de la société » qui facture le prix de cession |
 | `ajoutee_par` | bigint | non | — | compte auteur |
 | `ajoutee_par_nom` | varchar(255) | non | — | nom du compte, figé |
 | `sortie_par` | bigint | oui | — |  |

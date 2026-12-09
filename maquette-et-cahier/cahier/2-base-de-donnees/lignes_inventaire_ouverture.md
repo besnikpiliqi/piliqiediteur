@@ -44,7 +44,7 @@
   - `lignes_inventaire_ouverture_quantite_au_moins_1` : `quantite >= 1`
   - `lignes_inventaire_ouverture_regime_connu` : `regime_tva IN ('normal', 'marge')`
   - `lignes_inventaire_ouverture_objet_d_occasion` : `regime_tva = 'normal' OR (quantite = 1 AND numero_ancien_livre IS NOT NULL)`
-  - `lignes_inventaire_ouverture_taux_deduit` : `(regime_tva = 'marge' AND taux_tva_deduite IS NULL) OR (regime_tva = 'normal' AND (NOT suivi_stock OR taux_tva_deduite IN (2000, 1300, 1000, 850, 550, 210, 175, 105, 90, 0)))`
+  - `lignes_inventaire_ouverture_taux_deduit` : `(regime_tva = 'marge' AND taux_tva_deduite IS NULL) OR (regime_tva = 'normal' AND ((NOT suivi_stock AND taux_tva_deduite IS NULL) OR (suivi_stock AND taux_tva_deduite IN (2000, 1300, 1000, 850, 550, 210, 175, 105, 90, 0))))`
 - Déclencheurs : aucun
 
 ## Contrôle de la nuit

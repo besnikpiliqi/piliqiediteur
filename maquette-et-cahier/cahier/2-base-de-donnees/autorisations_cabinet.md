@@ -27,7 +27,9 @@
   - (societe_id, lien_id) → liens_cabinet (societe_id, id)
   - autorisation → referentiel_autorisations_cabinet (cle)
 - Contraintes : aucune
-- Déclencheurs : aucun
+- Déclencheurs : 
+  - `autorisations_cabinet_case_d_un_exercice_tenu_par_le_cabinet`
+- autorisations_cabinet_case_d_un_exercice_tenu_par_le_cabinet : refuse de retirer l'une des sept cases exigées par la tenue par le cabinet (toutes sauf le téléchargement par période) d'un lien dont un exercice de la société (`exercices_comptables`) est en tenue cabinet_lie sans FEC remis ; le geste du propriétaire fait d'abord la reprise de l'exercice, après sa confirmation, dans la même transaction (`comptabilite.md`).
 - Toutes cochées par défaut sauf le téléchargement par période (S70) ; le propriétaire seul les règle (S129).
 
 ## Contrôle de la nuit

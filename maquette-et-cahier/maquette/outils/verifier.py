@@ -31,13 +31,13 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import generer_schema  # noqa: E402
 import registre_cahier7  # noqa: E402
 
-TABLES_ATTENDUES = 229
+TABLES_ATTENDUES = 230
 MODULE_ATTEINT = 1
 CLES_DE_S_MIGREES = ()
 MODULES_AUX_ECRANS_REBRANCHES = ()
 MODULE_DE_LA_FIN_DES_TRANSITIONS = 18
 GESTES_A_JETON = ('compte.creer', 'administrateur.creer')
-LECTURES_PERMISES_DE_LA_REGLE = 65
+LECTURES_PERMISES_DE_LA_REGLE = 66
 PLAFOND_DE_LA_PAGE = 8 * 1024 * 1024
 REGISTRES = ('A', 'F', 'I', 'CH')
 MARQUES = ('affichage(', 'ecrit(', 'reprendreLaMarque(')

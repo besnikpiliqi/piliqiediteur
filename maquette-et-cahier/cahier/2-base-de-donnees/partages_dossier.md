@@ -32,6 +32,8 @@
 - Contraintes : aucune
 - Déclencheurs : 
   - `partages_dossier_d_un_lien_actif`
+  - `partages_dossier_banque_d_un_exercice_tenu_par_le_cabinet`
+- partages_dossier_banque_d_un_exercice_tenu_par_le_cabinet : refuse de retirer le partage « banque en lecture seule » d'un lien dont un exercice de la société (`exercices_comptables`) est en tenue cabinet_lie sans FEC remis ; le geste du propriétaire fait d'abord la reprise de l'exercice, après sa confirmation, dans la même transaction (`comptabilite.md`).
 
 ## Contrôle de la nuit
 

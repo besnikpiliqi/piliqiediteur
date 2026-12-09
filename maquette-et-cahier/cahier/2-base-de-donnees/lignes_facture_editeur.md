@@ -49,6 +49,9 @@
   - `lignes_facture_editeur_ajout_seul_delete`
   - `lignes_facture_editeur_ajout_seul_truncate`
   - `lignes_facture_editeur_ajout_seul_update`
+  - `lignes_facture_editeur_taux_du_territoire_du_siege`
+- Ce que font ses déclencheurs : 
+  - `lignes_facture_editeur_taux_du_territoire_du_siege` : refuse, à l'inscription, un taux autre que 2000 pour une société dont le siège est en métropole ou en Corse, autre que 850 pour un siège en Guadeloupe, en Martinique ou à La Réunion, et tout taux pour un siège d'un autre territoire (Guyane, Mayotte, collectivités d'outre-mer), le territoire étant celui de l'établissement siège à la date de la facture.
 
 ## Contrôle de la nuit
 

@@ -62,6 +62,8 @@
   - `liens_cabinet_tous_les_etablissements_ou_une_selection_liens`
   - `liens_entre_un_cabinet_et_un_client`
   - `liens_cabinet_comptes_des_deux_societes`
+  - `liens_cabinet_tous_les_etablissements_d_un_exercice_tenu_par_le_cabinet`
+- liens_cabinet_tous_les_etablissements_d_un_exercice_tenu_par_le_cabinet : refuse de passer `tous_les_etablissements` de vrai à faux pour un lien dont un exercice de la société (`exercices_comptables`) est en tenue cabinet_lie sans FEC remis, sauf après la reprise de cet exercice dans la même transaction ; la fin du lien, de l'un ou l'autre côté, n'est jamais refusée : l'exercice devient « à reprendre » (`comptabilite.md`).
 - liens_cabinet_comptes_des_deux_societes : refuse un compte (demande_par, repondu_par, termine_par) qui n'est ni de la société cliente (societe_id) ni du cabinet (cabinet_id) du lien.
 - cabinet_id vise la société du cabinet (SOCIETES_VISEES) ; unique (cabinet_id, id) rend possibles les clés (cabinet_id, lien_id) des tables du cabinet.
 - Un lien actif ou une déclaration n'ouvre aucun écran d'établissement : il ouvre la lecture des pièces que cochent les huit cases, dans les établissements ouverts (tous_les_etablissements ou etablissements_cabinet).

@@ -22,9 +22,9 @@
 | `societe_id` | bigint | non | — | société cliente |
 | `cabinet_id` | bigint | non | — | société du cabinet du lien |
 | `lien_id` | bigint | non | — | lien entre le cabinet et le client |
-| `nature` | varchar(30) | non | — | declaration, accuse, liasse, plaquette, lettre_mission, proces_verbal, attestation, rapport, bulletin_paie, dsn, acte |
+| `nature` | varchar(30) | non | — | declaration, accuse, liasse, plaquette, lettre_mission, proces_verbal, attestation, rapport, bulletin_paie, dsn, acte, fec (le FEC d'un exercice en tenue « Tenue par mon cabinet », remis à la sixième étape de la clôture du dossier) |
 | `titre` | varchar(255) | non | — |  |
-| `periode` | varchar(20) | oui | — | période ou exercice |
+| `periode` | varchar(20) | oui | — | période ou exercice ; pour un FEC, `AAAAMMJJ-AAAAMMJJ`, les dates de l'exercice |
 | `source_nature` | varchar(40) | non | — | table du livrable dans la société du cabinet, pour mémoire |
 | `source_id` | bigint | non | — | sa ligne, pour mémoire : aucune clé vers la société du cabinet |
 | `chemin` | varchar(255) | non | — | copie du fichier dans la société du client |
@@ -41,6 +41,7 @@
 - Unicités : 
   - (societe_id, id)
   - (lien_id, source_nature, source_id)
+  - documents_remis_un_fec_par_exercice : (societe_id, periode) où nature = 'fec'
 - Clés étrangères : 
   - societe_id → societes (id)
   - (societe_id, lien_id) → liens_cabinet (societe_id, id)
@@ -54,6 +55,7 @@
   - `documents_remis_sans_suppression_delete`
   - `documents_remis_sans_suppression_truncate`
 - documents_remis_seule_la_lecture : seuls lu_le et lu_par se posent, une fois.
+- Le FEC remis d'un exercice en tenue cabinet_lie est le FEC de la société pour cet exercice : le propriétaire ou l'expert-comptable déclaré le télécharge ; la société n'en produit aucun (`comptabilite.md`).
 
 ## Contrôle de la nuit
 

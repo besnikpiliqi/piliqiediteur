@@ -21,7 +21,7 @@
 | `id` | bigint identité | non | — | clé primaire |
 | `uuid` | uuid | non | — | désigne la ligne hors de la base (jamais son id) |
 | `societe_id` | bigint | non | — | société de la ligne |
-| `etablissement_id` | bigint | oui | — | établissement où le bien sert ; vide pour un bien de la société |
+| `etablissement_id` | bigint | oui | — | établissement où le bien sert, et qui facture sa cession ; vide pour un bien de la société, rempli alors à sa cession par l'établissement qui la facture |
 | `charge_id` | bigint | oui | — | charge validée de nature immobilisation d'où elle naît ; vide pour une immobilisation saisie avec sa pièce |
 | `libelle` | varchar(255) | non | — |  |
 | `compte_num` | varchar(20) | non | — | compte de la classe 2 (`2183` pour un ordinateur) |
@@ -35,7 +35,8 @@
 | `coefficient_degressif` | smallint | oui | — | centièmes (125, 175 ou 225) |
 | `sortie_le` | date | oui | — |  |
 | `sortie_nature` | varchar(20) | oui | — | cession ou mise_au_rebut |
-| `prix_cession` | bigint | oui | — | centimes HT |
+| `prix_cession` | bigint | oui | — | centimes HT : le hors-taxe de la ligne de cession |
+| `cession_ligne_facture_id` | bigint | oui | — | ligne de facture marquée « Cession d'une immobilisation de la société » qui facture le prix de cession |
 | `ajoutee_par` | bigint | non | — | compte auteur |
 | `ajoutee_par_nom` | varchar(255) | non | — | nom du compte, figé |
 | `sortie_par` | bigint | oui | — |  |
@@ -46,9 +47,11 @@
 - Unicités : 
   - (uuid)
   - (societe_id, id)
+  - immobilisations_societe_une_sortie_par_ligne_de_cession : (etablissement_id, cession_ligne_facture_id) où cession_ligne_facture_id IS NOT NULL
 - Clés étrangères : 
   - societe_id → societes (id)
   - (societe_id, etablissement_id) → etablissements (societe_id, id)
+  - (etablissement_id, cession_ligne_facture_id) → lignes_facture (etablissement_id, id)
   - (societe_id, charge_id) → charges (societe_id, id)
   - (societe_id, ajoutee_par) → users (societe_id, id)
   - (societe_id, sortie_par) → users (societe_id, id)
@@ -60,16 +63,19 @@
   - `immobilisations_societe_valeur_positive` : `valeur_ht > 0`
   - `immobilisations_societe_dates_dans_l_ordre` : `date_acquisition <= date_mise_en_service`
   - `immobilisations_societe_sortie_entiere` : `(sortie_le IS NULL) = (sortie_nature IS NULL) AND (sortie_le IS NULL) = (sortie_par IS NULL) AND (sortie_par IS NULL) = (sortie_par_nom IS NULL) AND (sortie_nature IS NULL OR sortie_nature IN ('cession', 'mise_au_rebut')) AND (prix_cession IS NULL OR (sortie_nature = 'cession' AND prix_cession >= 0)) AND (sortie_le IS NULL OR sortie_le >= date_mise_en_service)`
+  - `immobilisations_societe_cession_par_sa_ligne` : `(cession_ligne_facture_id IS NULL OR etablissement_id IS NOT NULL) AND (cession_ligne_facture_id IS NULL) = (prix_cession IS NULL) AND (cession_ligne_facture_id IS NULL OR sortie_nature = 'cession') AND (sortie_nature IS NULL OR sortie_nature <> 'cession' OR cession_ligne_facture_id IS NOT NULL)`
 - Déclencheurs : 
   - `immobilisations_societe_sans_suppression_delete`
   - `immobilisations_societe_sans_suppression_truncate`
   - `immobilisations_societe_sortie_le_figee`
   - `immobilisations_societe_figee_apres_sa_premiere_dotation`
   - `immobilisations_societe_de_sa_charge`
+  - `immobilisations_societe_cession_de_sa_ligne`
   - `immobilisations_societe_compte_qui_tient_la_comptabilite`
 - Ce que font ses déclencheurs : 
   - `immobilisations_societe_figee_apres_sa_premiere_dotation` : refuse tout changement du compte, des dates, de la valeur, du mode, de la durée ou du coefficient quand un exercice clos porte une dotation de l'immobilisation.
   - `immobilisations_societe_de_sa_charge` : refuse une charge non validée ou dont aucune ligne n'est de nature immobilisation, et des immobilisations d'une même charge dont la somme des valeurs dépasse le hors-taxe de ses lignes d'immobilisation.
+  - `immobilisations_societe_cession_de_sa_ligne` : refuse une ligne qui n'est pas marquée `cession_immobilisation`, dont la facture n'est pas émise, ou datée d'un autre jour que `sortie_le`, et un `prix_cession` différent du `montant_ht` de la ligne ; refuse tout changement de `etablissement_id`, sauf son remplissage, à la sortie par cession, pour un bien de la société.
   - `immobilisations_societe_compte_qui_tient_la_comptabilite` : refuse `ajoutee_par` et `sortie_par` qui ne sont pas le propriétaire de la société ou son expert-comptable déclaré non retiré ; jamais un compte d'un cabinet, un administrateur, un comptable, un vendeur ni un observateur.
 - Le plan d'amortissement ne s'enregistre pas : `amortissement.calculer` (module 17) le calcule depuis cette ligne ; la dotation de l'exercice s'enregistre à la clôture, en écriture d'inventaire (`ecritures_societe`, journal IN).
 
@@ -84,6 +90,8 @@ select 'immobilisations_societe' where not exists (select 1 from pg_constraint c
 select t.id from immobilisations_societe t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
 -- Référence entre lignes
 select t.id from immobilisations_societe t join charges r on r.id = t.charge_id where r.societe_id <> t.societe_id;
+-- Référence entre lignes
+select t.id from immobilisations_societe t join lignes_facture r on r.id = t.cession_ligne_facture_id where r.etablissement_id is distinct from t.etablissement_id;
 -- Compte cité
 select t.id from immobilisations_societe t join users u on u.id = t.ajoutee_par where u.societe_id <> t.societe_id;
 -- Compte cité

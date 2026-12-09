@@ -37,6 +37,7 @@
 | `regime_tva` | varchar(10) | non | normal | normal ou marge |
 | `prix_achat_objet` | bigint | oui | — | centimes : prix d'achat de l'objet d'occasion vendu sur la marge |
 | `montant_marge` | bigint | oui | — | centimes : prix de vente TTC moins le prix d'achat, enregistré une fois |
+| `cession_immobilisation` | boolean | non | false | ligne « Cession d'une immobilisation de la société » : son HT va en `757` (PCG, art. 1214-46), et la sortie de l'immobilisation la désigne (`immobilisations_societe.cession_ligne_facture_id`) |
 | `ordre` | smallint | non | 0 |  |
 | `created_at` | timestamptz | oui | — |  |
 | `updated_at` | timestamptz | oui | — |  |
@@ -52,9 +53,11 @@
   - `lignes_facture_quantite_au_moins_1` : `quantite >= 1`
   - `lignes_facture_regime_connu` : `regime_tva IN ('normal', 'marge')`
   - `lignes_facture_marge_d_un_objet` : `(regime_tva = 'marge') = (prix_achat_objet IS NOT NULL AND montant_marge IS NOT NULL)`
+  - `lignes_facture_cession_d_une_immobilisation` : `NOT cession_immobilisation OR (regime_tva = 'normal' AND produit_id IS NULL AND service_id IS NULL AND quantite = 1)`
 - Déclencheurs : 
   - `garde_documents_emis_lignes_facture`
 - Le calcul de la marge (S10 : taux du territoire, base sans les frais de remise en état, marge négative non compensée) est à revoir après l'étude des points de loi.
+- Une ligne de cession d'immobilisation (plan, module 11, seconde partie ; qui la marque : QE14, plan, partie 5) se marque sur le brouillon, comme toute ligne, et se fige à l'émission ; l'avoir d'une telle ligne la désigne par `lignes_avoir.ligne_facture_id` et son écriture générée débite `757` ; la clôture de l'exercice est refusée tant qu'une ligne de cession émise dans l'exercice n'est désignée par aucune sortie d'immobilisation.
 
 ## Contrôle de la nuit
 

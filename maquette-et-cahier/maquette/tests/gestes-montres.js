@@ -177,7 +177,7 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
     const libre = await page.evaluate(() => { const c = document.querySelector('#modal input[name="autorisations"]:not([disabled])'); return c.value; });
     await t.clic(`#modal label.puce-autorisation:has(input[value="${libre}"])`);
     await t.remettre(); await t.clic('#bouton-cases');
-    t.expect((await page.evaluate(() => __piliqi.compteur.lire().map(a => a.geste))).join() === 'autorisations.cocher' && !(await t.existe('#modal .panneau-lateral')), 'H. Perrin : la case ' + libre + ' change, l’enregistrement passe (' + await t.texte('#alerte-droits') + ')');
+    t.expect((await page.evaluate(() => __piliqi.compteur.lire().map(a => a.geste))).join() === 'autorisations.cocher' && !(await t.existe('#modal .fenetre--grande')), 'H. Perrin : la case ' + libre + ' change, l’enregistrement passe (' + await t.texte('#alerte-droits') + ')');
     t.expect(await page.evaluate(nom => { const u = __piliqi.lire('users', { name: nom })[0], a = __piliqi.lire('affectations', { user_id: u.id })[0]; return __piliqi.lire('autorisations_affectations', { affectation_id: a.id, autorisation: 'documents.telecharger' }).length; }, vendeur) === 1, 'H. Perrin : « Documents : télécharger » reste cochée à ' + vendeur);
   });
 

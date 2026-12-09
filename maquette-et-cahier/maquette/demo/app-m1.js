@@ -572,7 +572,7 @@ F.m1comptenew = ecrit('compte.creer', f => ({
 const dernierMot = s => s.charAt(0).toUpperCase() + s.slice(1);
 /** « Clients : voir » donne le domaine « Clients » et l'action « Voir ». */
 const decouperLibelle = libelle => { const i = libelle.indexOf(' : '); return i < 0 ? [libelle, libelle] : [libelle.slice(0, i), dernierMot(libelle.slice(i + 3))]; };
-function panneauDesDroits(c, e) {
+function fenetreDesDroits(c, e) {
   const equipe = equipeDe(e), m = equipe.find(x => x.compte.uuid === c.uuid);
   if (!m) return null;
   const valables = casesValablesM1(e), resp = m.role === 'responsable', permis = Autorisations.gestesSur(c.uuid, e.uuid);
@@ -601,20 +601,18 @@ function panneauDesDroits(c, e) {
   const total = valables.length, n = resp ? total - CASES_DU_PROPRIETAIRE_M1.filter(k => !m.cases.includes(k)).length : m.cases.filter(k => valables.some(l => l.cle === k)).length;
   const [tonStatut, libStatut] = statutDeCompte[c.statut] || ['neutre', c.statut];
   const roles = resp ? '' : `<section class="carte" aria-labelledby="titre-role"><div class="carte__tete"><div class="carte__titre"><h3 class="titre-nu" id="titre-role">Rôle</h3>${bulleI(['Le rôle n’est qu’un modèle : il précoche des autorisations, que vous cochez ou décochez ensuite une à une.', 'Un vendeur ou un observateur devient responsable par « Nommer responsable ».'], { libelle: 'rôle' })}</div></div>${zoneDAlerte('alerte-role')}<div class="tuiles-choix" role="radiogroup" aria-label="Rôle">${Object.entries(MODELES_DE_ROLE).map(([k, [nom, detail]]) => `<label class="tuile-choix tuile-choix--${k}"><input class="sr" type="radio" name="role" value="${k}" data-c="m1rolechoisi"${m.role === k ? ' checked' : ''}${roleModifiable ? '' : ' disabled'}><span class="tuile-choix__nom">${nom}</span><span class="tuile-choix__detail">${detail} · ${modele(k).length} précochées</span><span class="tuile-choix__radio" aria-hidden="true"></span></label>`).join('')}</div></section>`;
-  const pied = `<div class="panneau-lateral__pied">${resp ? '' : boutonM1('Revenir au modèle', { icone: 'uturn', a: 'm1retourmodele' }).replace('<button ', '<button hidden id="retour-modele" ')}${boutonM1('Annuler', { a: 'm1fermerpanneau' })}${boutonM1('Changer le rôle', { ton: 'principal', a: 'm1changerole', data: { uuid: c.uuid, etab: e.uuid }, form: 'f-m1droits' }).replace('<button ', '<button hidden id="bouton-role" ')}${boutonM1('Enregistrer', { ton: 'principal', icone: 'check', submit: 1, form: 'f-m1droits' }).replace('<button ', `<button id="bouton-cases"${casesPermises ? '' : ' hidden'} `)}</div>`;
-  return `<div class="voile voile--droite" data-a="m1fermerpanneau-fond"><aside class="panneau-lateral" role="dialog" aria-modal="true" aria-labelledby="titre-panneau"><div class="panneau-lateral__tete"><span class="avatar avatar--${m.role}" aria-hidden="true">${esc(initialesDeCompte(c.name))}</span><div class="panneau-lateral__titres"><p class="panneau-lateral__surtitre">Rôle et autorisations · ${esc(e.nom)}</p><h2 class="panneau-lateral__nom" id="titre-panneau">${esc(c.name)}</h2><p class="carte-membre__ligne">${etiquetteDeRole(m.role)}${pastille(tonStatut, libStatut)}</p></div><button type="button" class="bouton-fermer" aria-label="Fermer" data-a="m1fermerpanneau">${hi('x', 18)}</button></div>
-    <form class="panneau-lateral__corps" data-f="m1droits" id="f-m1droits" data-cases="${casesPermises ? '1' : '0'}" novalidate><input type="hidden" name="compte" value="${c.uuid}"><input type="hidden" name="etab" value="${e.uuid}"><input type="hidden" name="role_actuel" value="${m.role}">${m.cases.filter(k => !modifiables.includes(k)).map(k => `<input type="hidden" name="autorisations_gardees" value="${esc(k)}">`).join('')}${roles}
+  const pied = `<div class="fenetre__pied">${resp ? '' : boutonM1('Revenir au modèle', { icone: 'uturn', a: 'm1retourmodele' }).replace('<button ', '<button hidden id="retour-modele" ')}${boutonM1('Annuler', { a: 'm1fermerfenetre' })}${boutonM1('Changer le rôle', { ton: 'principal', a: 'm1changerole', data: { uuid: c.uuid, etab: e.uuid }, form: 'f-m1droits' }).replace('<button ', '<button hidden id="bouton-role" ')}${boutonM1('Enregistrer', { ton: 'principal', icone: 'check', submit: 1, form: 'f-m1droits' }).replace('<button ', `<button id="bouton-cases"${casesPermises ? '' : ' hidden'} `)}</div>`;
+  return `<div class="voile voile--centre voile--grande" data-a="m1fermerfenetre-fond"><section class="fenetre fenetre--grande" role="dialog" aria-modal="true" aria-labelledby="titre-fenetre"><div class="fenetre__tete"><span class="avatar avatar--${m.role}" aria-hidden="true">${esc(initialesDeCompte(c.name))}</span><div class="fenetre__titres"><p class="fenetre__surtitre">Rôle et autorisations · ${esc(e.nom)}</p><h2 class="fenetre__titre" id="titre-fenetre">${esc(c.name)}</h2><p class="carte-membre__ligne">${etiquetteDeRole(m.role)}${pastille(tonStatut, libStatut)}</p></div><button type="button" class="bouton-fermer" aria-label="Fermer" data-a="m1fermerfenetre">${hi('x', 18)}</button></div>
+    <form class="fenetre__corps" data-f="m1droits" id="f-m1droits" data-cases="${casesPermises ? '1' : '0'}" novalidate><input type="hidden" name="compte" value="${c.uuid}"><input type="hidden" name="etab" value="${e.uuid}"><input type="hidden" name="role_actuel" value="${m.role}">${m.cases.filter(k => !modifiables.includes(k)).map(k => `<input type="hidden" name="autorisations_gardees" value="${esc(k)}">`).join('')}${roles}
     <section class="resume-autorisations" aria-label="Autorisations cochées"><p class="resume-autorisations__nombre"><span id="nombre-cochees">${n}</span> <small>sur ${total}</small></p><p class="resume-autorisations__ligne">${resp ? '' : '<span id="ecart-modele" class="pastille pastille--ok pastille--petite"></span>'}<span class="legende"><span class="point-modele"></span>précochée par le modèle</span></p>${jaugeM1(n, total)}</section>
-    <div class="barre-outils"><label class="champ-recherche">${hi('search', 18)}<input type="search" placeholder="Chercher une autorisation" aria-label="Chercher une autorisation" data-i="m1chercheautorisation"></label></div>${zoneDAlerte('alerte-droits')}${groupes}</form>${pied}</aside></div>`;
+    <div class="barre-outils"><label class="champ-recherche">${hi('search', 18)}<input type="search" placeholder="Chercher une autorisation" aria-label="Chercher une autorisation" data-i="m1chercheautorisation"></label></div>${zoneDAlerte('alerte-droits')}${groupes}</form>${pied}</section></div>`;
 }
 A.m1droits = affichage(ds => {
-  const c = Lire.parUuid('users', ds.uuid), e = Lire.parUuid('etablissements', ds.etab), html = panneauDesDroits(c, e);
+  const c = Lire.parUuid('users', ds.uuid), e = Lire.parUuid('etablissements', ds.etab), html = fenetreDesDroits(c, e);
   if (html === null) throw new ErreurTechnique('droits : compte hors de l’équipe', { motif: 'ecran' });
   closePop(); $('#modal').innerHTML = html;
   recompterLesDroits($('#f-m1droits'));
 });
-A.m1fermerpanneau = affichage(() => closeModal());
-A['m1fermerpanneau-fond'] = affichage((ds, el, ev) => { if (ev.target === el) closeModal(); });
 /* Cocher une case, choisir un modèle, chercher : l'affichage seul, tout est déjà dans la page. */
 /** Recompte dans la page seule les cases cochées : le total, la jauge, chaque domaine, chaque groupe et l'écart avec le modèle du rôle choisi. */
 function recompterLesDroits(f) {
@@ -634,7 +632,7 @@ function recompterLesDroits(f) {
 }
 CH.m1casecochee = affichage(el => recompterLesDroits(el.closest('form')));
 A.m1retourmodele = affichage((ds, el) => {
-  const f = el.closest('aside').querySelector('form'), role = [...f.querySelectorAll('input[name="role"]')].find(r => r.checked);
+  const f = el.closest('#modal .fenetre--grande').querySelector('form'), role = [...f.querySelectorAll('input[name="role"]')].find(r => r.checked);
   f.querySelectorAll('input[name="autorisations"]:not([disabled])').forEach(c => { c.checked = c.dataset[role.value] === 'true'; });
   recompterLesDroits(f);
 });

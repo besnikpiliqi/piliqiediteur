@@ -1,13 +1,14 @@
-// Une fenêtre ou un panneau ouvert reste fixe à l'écran, et la page derrière ne défile pas (ecrans.md ; section 26 de
+// Une fenêtre ouverte reste fixe à l'écran, et la page derrière ne défile pas (ecrans.md ; section 26 de
 // app-m1.css : `.voile` fixé, `html:has(#modal .voile, #modal .ov)` sans défilement, `scrollbar-gutter:stable`).
 // À 1 280 px et à 390 px, en clair et en sombre, avec de vraies barres de défilement (la page de test les cache d'habitude) :
-//  1. « Rôle et autorisations » de D. Roux, ouvert par C. Ferrand dans l'équipe de Lyon (le panneau latéral) ;
+//  1. « Rôle et autorisations » de D. Roux, ouvert par C. Ferrand dans l'équipe de Lyon (la grande fenêtre centrée,
+//     `.fenetre--grande` dans `.voile--grande`) ;
 //  2. la fenêtre centrée « Nommer responsable » de la même équipe (`.voile--centre`, écrite par app-m1.js) ;
 //  3. la fenêtre « Décocher … » du retrait d'une activité (`.voile--centre`, plus haute que l'écran) ;
 //  4. une fenêtre `.ov` ouverte par `openModal` (haute de plusieurs écrans).
 // Pour chacune : la page est descendue avant l'ouverture (`window.scrollY` non nul, noté) ; molette sur la fenêtre
 // jusqu'en bas et au-delà, molette sur le voile hors de la fenêtre, touches « Fin » et « Page suivante », geste du doigt :
-// `window.scrollY` ne bouge jamais et le contenu de la fenêtre défile quand il dépasse ; la tête et le pied du panneau
+// `window.scrollY` ne bouge jamais et le contenu de la fenêtre défile quand il dépasse ; la tête et le pied de la grande fenêtre
 // restent dans l'écran ; la page ne se décale pas quand la barre de défilement disparaît ; la fermeture rend le défilement
 // de la page, à la position exacte. Le guide `#tour` n'est pas une fenêtre : il ne bloque pas la page.
 // Usage : node tests/fenetres-fixes.js piliqi-demo.html
@@ -40,8 +41,8 @@ const CAPTURES = process.env.CAPTURES_FENETRES_FIXES || '';
         return {
           y: window.scrollY, largeurUtile: document.documentElement.clientWidth, hauteurUtile: window.innerHeight,
           debordementHtml: getComputedStyle(document.documentElement).overflowY,
-          tete: r('.panneau-lateral__tete'), pied: r('.panneau-lateral__pied'), panneau: r('.panneau-lateral'), voile: r('.voile'),
-          corps: (() => { const c = document.querySelector('.panneau-lateral__corps'); return c ? { haut: c.scrollTop, hauteur: c.scrollHeight, visible: c.clientHeight } : null; })(),
+          tete: r('.fenetre--grande .fenetre__tete'), pied: r('.fenetre--grande .fenetre__pied'), panneau: r('.fenetre--grande'), voile: r('.voile'),
+          corps: (() => { const c = document.querySelector('.fenetre--grande .fenetre__corps'); return c ? { haut: c.scrollTop, hauteur: c.scrollHeight, visible: c.clientHeight } : null; })(),
           centre: centre ? { haut: centre.scrollTop, hauteur: centre.scrollHeight, visible: centre.clientHeight } : null,
           page: r('#app .shell') || r('#app'),
         };
@@ -95,42 +96,43 @@ const CAPTURES = process.env.CAPTURES_FENETRES_FIXES || '';
       };
 
       await (async () => { try {
-        /* 1. le panneau latéral */
+        /* 1. la grande fenêtre « Rôle et autorisations » */
         await afficher();
         const y0 = await descendre('.carte-membre[aria-label="D. Roux"] [data-a="m1droits"]');
         const avant = await etat();
         await clic('.carte-membre[aria-label="D. Roux"] [data-a="m1droits"]');
-        expect(await page.evaluate(() => !!document.querySelector('#modal .voile--droite .panneau-lateral')), etiquette + 'le panneau « Rôle et autorisations » est ouvert');
+        expect(await page.evaluate(() => !!document.querySelector('#modal .voile--grande .fenetre--grande')), etiquette + 'la fenêtre « Rôle et autorisations » est ouverte');
         let e = await etat();
-        expect(e.y === y0, etiquette + 'panneau : l’ouverture ne déplace pas la page (' + e.y + ' / ' + y0 + ')');
-        expect(e.debordementHtml === 'hidden', etiquette + 'panneau : la page derrière est bloquée (overflow ' + e.debordementHtml + ')');
-        expect(e.voile.haut === 0 && e.voile.bas === e.hauteurUtile, etiquette + 'panneau : le voile couvre l’écran, du haut au bas (' + Math.round(e.voile.haut) + ' à ' + Math.round(e.voile.bas) + ')');
-        expect(e.panneau.haut === 0 && Math.round(e.panneau.bas) === e.hauteurUtile, etiquette + 'panneau : il occupe toute la hauteur de l’écran (' + Math.round(e.panneau.haut) + ' à ' + Math.round(e.panneau.bas) + ')');
-        if (largeur < 600) expect(Math.abs(e.panneau.gauche) < 0.5 && Math.abs(e.panneau.droite - e.largeurUtile) < 0.5, etiquette + 'panneau : il prend toute la largeur');
-        await sansDecalage(avant, 'panneau');
-        expect(e.corps.hauteur > e.corps.visible + 200, etiquette + 'panneau : le corps déborde et défile (' + e.corps.hauteur + ' pour ' + e.corps.visible + ')');
-        const centreCorps = await page.evaluate(() => { const b = document.querySelector('.panneau-lateral__corps').getBoundingClientRect(); return [b.left + b.width / 2, b.top + b.height / 2]; });
+        expect(e.y === y0, etiquette + 'fenêtre : l’ouverture ne déplace pas la page (' + e.y + ' / ' + y0 + ')');
+        expect(e.debordementHtml === 'hidden', etiquette + 'fenêtre : la page derrière est bloquée (overflow ' + e.debordementHtml + ')');
+        expect(e.voile.haut === 0 && e.voile.bas === e.hauteurUtile, etiquette + 'fenêtre : le voile couvre l’écran, du haut au bas (' + Math.round(e.voile.haut) + ' à ' + Math.round(e.voile.bas) + ')');
+        expect(e.panneau.haut >= 0 && e.panneau.bas <= e.hauteurUtile + 0.5, etiquette + 'fenêtre : elle reste entière dans l’écran (' + Math.round(e.panneau.haut) + ' à ' + Math.round(e.panneau.bas) + ')');
+        await sansDecalage(avant, 'fenêtre');
+        expect(e.corps.hauteur > e.corps.visible + 200, etiquette + 'fenêtre : le corps déborde et défile (' + e.corps.hauteur + ' pour ' + e.corps.visible + ')');
+        const teteAvant = e.tete, piedAvant = e.pied;
+        const centreCorps = await page.evaluate(() => { const b = document.querySelector('.fenetre--grande .fenetre__corps').getBoundingClientRect(); return [b.left + b.width / 2, b.top + b.height / 2]; });
         await molette(centreCorps[0], centreCorps[1], 3);
         e = await etat();
-        expect(e.y === y0, etiquette + 'panneau : la molette sur le corps ne fait pas défiler la page (' + e.y + ' / ' + y0 + ')');
-        expect(e.corps.haut > 0, etiquette + 'panneau : le corps défile (' + Math.round(e.corps.haut) + ')');
+        expect(e.y === y0, etiquette + 'fenêtre : la molette sur le corps ne fait pas défiler la page (' + e.y + ' / ' + y0 + ')');
+        expect(e.corps.haut > 0, etiquette + 'fenêtre : le corps défile (' + Math.round(e.corps.haut) + ')');
         await molette(centreCorps[0], centreCorps[1], 14);
         e = await etat();
-        expect(e.y === y0, etiquette + 'panneau : jusqu’en bas et au-delà, la page ne bouge toujours pas (' + e.y + ' / ' + y0 + ')');
-        expect(Math.abs(e.corps.haut + e.corps.visible - e.corps.hauteur) < 2, etiquette + 'panneau : le corps est défilé jusqu’en bas (' + Math.round(e.corps.haut) + ' + ' + e.corps.visible + ' / ' + e.corps.hauteur + ')');
-        expect(e.tete.haut >= 0 && e.tete.bas <= e.hauteurUtile, etiquette + 'panneau : la tête reste dans l’écran (' + Math.round(e.tete.haut) + ' à ' + Math.round(e.tete.bas) + ')');
-        expect(e.pied.haut >= 0 && e.pied.bas <= e.hauteurUtile + 0.5, etiquette + 'panneau : le pied reste dans l’écran (' + Math.round(e.pied.haut) + ' à ' + Math.round(e.pied.bas) + ')');
-        expect(await page.evaluate(() => { const b = document.querySelector('#modal [data-a="m1fermerpanneau"].bouton, #modal .panneau-lateral__pied [data-a="m1fermerpanneau"]').getBoundingClientRect(); return b.top >= 0 && b.bottom <= innerHeight; }), etiquette + 'panneau : « Annuler » est visible tout en bas du défilement');
-        if (CAPTURES && schema === 'light') await page.screenshot({ path: CAPTURES + '/panneau-defile-' + largeur + '.png' });
+        expect(e.y === y0, etiquette + 'fenêtre : jusqu’en bas et au-delà, la page ne bouge toujours pas (' + e.y + ' / ' + y0 + ')');
+        expect(Math.abs(e.corps.haut + e.corps.visible - e.corps.hauteur) < 2, etiquette + 'fenêtre : le corps est défilé jusqu’en bas (' + Math.round(e.corps.haut) + ' + ' + e.corps.visible + ' / ' + e.corps.hauteur + ')');
+        expect(e.tete.haut >= 0 && e.tete.bas <= e.hauteurUtile, etiquette + 'fenêtre : la tête reste dans l’écran (' + Math.round(e.tete.haut) + ' à ' + Math.round(e.tete.bas) + ')');
+        expect(e.pied.haut >= 0 && e.pied.bas <= e.hauteurUtile + 0.5, etiquette + 'fenêtre : le pied reste dans l’écran (' + Math.round(e.pied.haut) + ' à ' + Math.round(e.pied.bas) + ')');
+        expect(Math.abs(e.tete.haut - teteAvant.haut) < 0.5 && Math.abs(e.pied.haut - piedAvant.haut) < 0.5 && Math.abs(e.pied.bas - piedAvant.bas) < 0.5, etiquette + 'fenêtre : après le défilement du corps, la tête et le pied sont à la même place');
+        expect(await page.evaluate(() => { const b = document.querySelector('#modal .fenetre--grande .fenetre__pied [data-a="m1fermerfenetre"]').getBoundingClientRect(); return b.top >= 0 && b.bottom <= innerHeight; }), etiquette + 'fenêtre : « Annuler » est visible et atteignable après le défilement');
+        if (CAPTURES && schema === 'light') await page.screenshot({ path: CAPTURES + '/fenetre-defilee-' + largeur + '.png' });
         if (largeur >= 600) {
-          await molette(100, 400, 6);
-          expect((await etat()).y === y0, etiquette + 'panneau : la molette sur le voile, hors du panneau, ne fait pas défiler la page');
+          await molette(60, 400, 6);
+          expect((await etat()).y === y0, etiquette + 'fenêtre : la molette sur le voile, hors de la fenêtre, ne fait pas défiler la page');
         }
-        await gestesSurLaPage('panneau', y0);
-        await doigt('.panneau-lateral__corps', y0, 'panneau');
-        await clic('#modal .panneau-lateral__pied [data-a="m1fermerpanneau"]');
-        expect(!(await page.evaluate(() => !!document.querySelector('#modal .voile'))), etiquette + 'panneau : « Annuler » le ferme');
-        await fermeture('panneau', y0, avant);
+        await gestesSurLaPage('fenêtre', y0);
+        await doigt('.fenetre--grande .fenetre__corps', y0, 'fenêtre');
+        await clic('#modal .fenetre--grande .fenetre__pied [data-a="m1fermerfenetre"]');
+        expect(!(await page.evaluate(() => !!document.querySelector('#modal .voile'))), etiquette + 'fenêtre : « Annuler » la ferme');
+        await fermeture('fenêtre', y0, avant);
 
         /* 2. la fenêtre centrée « Nommer responsable » */
         await afficher();
@@ -205,6 +207,91 @@ const CAPTURES = process.env.CAPTURES_FENETRES_FIXES || '';
         expect(e.debordementHtml !== 'hidden', etiquette + 'le guide #tour ouvert ne bloque pas la page (overflow ' + e.debordementHtml + ')');
         await page.evaluate(() => { S.tourOpen = false; render(); });
       } catch (err) { erreurs.push(etiquette + err.message); } })();
+      await contexte.close();
+    }
+  }
+
+  /* 6. la place de la grande fenêtre « Rôle et autorisations » : au milieu de l'écran sur un ordinateur ou une tablette, tout l'écran
+        sur un téléphone ; tête et pied fixes ; aucune barre de défilement horizontale. */
+  for (const [largeur, hauteur] of [[1280, 800], [800, 900], [390, 844]]) {
+    for (const schema of ['light', 'dark']) {
+      const etiquette = largeur + ' × ' + hauteur + ' px, ' + (schema === 'light' ? 'clair' : 'sombre') + ' : place de la fenêtre : ';
+      const contexte = await navigateur.newContext({ viewport: { width: largeur, height: hauteur }, colorScheme: schema, hasTouch: largeur < 600 });
+      const page = await contexte.newPage();
+      page.on('pageerror', e => erreurs.push(etiquette + 'pageerror : ' + e.message));
+      try {
+        await page.goto('file://' + process.argv[2] + '?test=1');
+        await page.evaluate(() => Demonstration.prete());
+        const attendre = () => page.waitForFunction(() => !document.body.hasAttribute('data-occupe'), null, { timeout: 8000 });
+        const ouvrir = async () => {
+          await page.evaluate(async route => { await Pont.regarder('cferrand'); S.route.cferrand = route; S.tourOpen = false; closeModal(); render(); }, EQUIPE);
+          await attendre();
+          const bouton = await page.$('.carte-membre[aria-label="D. Roux"] [data-a="m1droits"]');
+          await bouton.scrollIntoViewIfNeeded();
+          await bouton.focus();
+          await bouton.click(); await attendre(); await page.waitForTimeout(80);
+        };
+        const mesure = () => page.evaluate(() => {
+          const r = s => { const e = document.querySelector(s); if (!e) return null; const b = e.getBoundingClientRect(); return { haut: b.top, bas: b.bottom, gauche: b.left, droite: b.right, l: b.width, h: b.height }; };
+          const f = document.querySelector('#modal .fenetre--grande'), corps = document.querySelector('#modal .fenetre__corps');
+          return {
+            L: document.documentElement.clientWidth, H: window.innerHeight, y: window.scrollY,
+            f: r('#modal .fenetre--grande'), tete: r('#modal .fenetre--grande .fenetre__tete'), pied: r('#modal .fenetre--grande .fenetre__pied'), corps: r('#modal .fenetre__corps'),
+            rayon: f ? getComputedStyle(f).borderTopLeftRadius : null, ombre: f ? getComputedStyle(f).boxShadow : null,
+            defile: corps ? { haut: corps.scrollTop, hauteur: corps.scrollHeight, visible: corps.clientHeight } : null,
+            largeurFenetre: f ? [f.scrollWidth, f.clientWidth] : null, largeurCorps: corps ? [corps.scrollWidth, corps.clientWidth] : null,
+            largeurPage: [document.documentElement.scrollWidth, document.documentElement.clientWidth],
+          };
+        });
+        await ouvrir();
+        let m = await mesure();
+        expect(m.f !== null, etiquette + 'la fenêtre est ouverte');
+        const gauche = m.f.gauche, droite = m.L - m.f.droite, haut = m.f.haut, bas = m.H - m.f.bas;
+        expect(m.f.haut >= -0.5 && m.f.bas <= m.H + 0.5 && m.f.gauche >= -0.5 && m.f.droite <= m.L + 0.5, etiquette + 'elle reste entière dans l’écran');
+        if (largeur >= 641) {
+          const voulue = Math.min(960, m.L - 64);
+          expect(Math.abs(m.f.l - voulue) <= 1, etiquette + 'sa largeur est ' + voulue + ' px (' + Math.round(m.f.l) + ')');
+          expect(Math.abs(gauche - droite) <= 1, etiquette + 'marges gauche et droite égales (' + Math.round(gauche) + ' / ' + Math.round(droite) + ')');
+          expect(Math.abs(haut - bas) <= 1, etiquette + 'marges haute et basse égales (' + Math.round(haut) + ' / ' + Math.round(bas) + ')');
+          expect(haut >= 31 && bas >= 31, etiquette + 'au moins 32 px de marge en haut et en bas (' + Math.round(haut) + ' / ' + Math.round(bas) + ')');
+          expect(gauche >= 31 && droite >= 31, etiquette + 'au moins 32 px de marge à gauche et à droite (' + Math.round(gauche) + ' / ' + Math.round(droite) + ')');
+          expect(parseFloat(m.rayon) > 0, etiquette + 'les coins sont arrondis (' + m.rayon + ')');
+          expect(m.ombre !== 'none', etiquette + 'elle porte une ombre');
+        } else {
+          expect(gauche <= 1 && droite <= 1 && haut <= 1 && bas <= 1, etiquette + 'elle prend tout l’écran (marges ' + [gauche, droite, haut, bas].map(Math.round).join(', ') + ')');
+          expect(parseFloat(m.rayon) === 0, etiquette + 'sans coins arrondis (' + m.rayon + ')');
+        }
+        expect(m.tete.haut >= -0.5 && m.pied.bas <= m.H + 0.5 && m.tete.bas <= m.pied.haut + 0.5, etiquette + 'la tête et le pied sont visibles');
+        expect(Math.abs(m.tete.haut - m.f.haut) <= 1 && Math.abs(m.pied.bas - m.f.bas) <= 1, etiquette + 'la tête colle au haut et le pied au bas de la fenêtre');
+        expect(m.defile.hauteur > m.defile.visible, etiquette + 'le corps dépasse et défile (' + m.defile.hauteur + ' pour ' + m.defile.visible + ')');
+        const x = Math.round((m.corps.gauche + m.corps.droite) / 2), y = Math.round((m.corps.haut + m.corps.bas) / 2);
+        await page.mouse.move(x, y);
+        for (let i = 0; i < 25; i++) { await page.mouse.wheel(0, 800); await page.waitForTimeout(30); }
+        await page.waitForTimeout(150);
+        const apres = await mesure();
+        expect(apres.defile.haut > 0 && Math.abs(apres.defile.haut + apres.defile.visible - apres.defile.hauteur) < 2, etiquette + 'le corps défile jusqu’en bas');
+        expect(Math.abs(apres.tete.haut - m.tete.haut) < 0.5 && Math.abs(apres.tete.bas - m.tete.bas) < 0.5, etiquette + 'après le défilement, l’en-tête est à la même place');
+        expect(Math.abs(apres.pied.haut - m.pied.haut) < 0.5 && Math.abs(apres.pied.bas - m.pied.bas) < 0.5, etiquette + 'après le défilement, le pied est à la même place');
+        expect(Math.abs(apres.f.haut - m.f.haut) < 0.5 && Math.abs(apres.f.bas - m.f.bas) < 0.5 && Math.abs(apres.f.gauche - m.f.gauche) < 0.5, etiquette + 'après le défilement, la fenêtre est à la même place');
+        expect(apres.y === m.y, etiquette + 'la page derrière ne défile pas (' + apres.y + ' / ' + m.y + ')');
+        expect(apres.largeurFenetre[0] <= apres.largeurFenetre[1] && apres.largeurCorps[0] <= apres.largeurCorps[1], etiquette + 'aucune barre de défilement horizontale dans la fenêtre (' + apres.largeurFenetre + ' ; ' + apres.largeurCorps + ')');
+        expect(apres.largeurPage[0] <= apres.largeurPage[1], etiquette + 'aucune barre de défilement horizontale dans la page (' + apres.largeurPage + ')');
+        // les trois façons de fermer, au clavier ou au clic
+        await page.keyboard.press('Escape'); await attendre();
+        expect(!(await page.evaluate(() => !!document.querySelector('#modal .voile'))), etiquette + 'la touche Échap ferme la fenêtre');
+        await ouvrir();
+        await page.click('#modal .fenetre--grande .bouton-fermer'); await attendre();
+        expect(!(await page.evaluate(() => !!document.querySelector('#modal .voile'))), etiquette + 'la croix ferme la fenêtre');
+        if (largeur >= 641) {
+          await ouvrir();
+          await page.mouse.click(10, 10); await attendre();
+          expect(!(await page.evaluate(() => !!document.querySelector('#modal .voile'))), etiquette + 'un clic sur le voile, hors de la fenêtre, la ferme');
+          await ouvrir();
+          const c = await mesure();
+          await page.mouse.click(Math.round((c.f.gauche + c.f.droite) / 2), Math.round(c.f.haut + 30)); await page.waitForTimeout(150);
+          expect(await page.evaluate(() => !!document.querySelector('#modal .fenetre--grande')), etiquette + 'un clic dans la fenêtre ne la ferme pas');
+        }
+      } catch (err) { erreurs.push(etiquette + err.message); }
       await contexte.close();
     }
   }

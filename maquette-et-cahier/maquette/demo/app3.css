@@ -453,7 +453,6 @@ button.piliqi-charges__case:focus-visible{outline:2px solid var(--p600);outline-
 .pg-ch .pa{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
 .pg-ch .fi-badge,.pg-afaire .fi-badge{white-space:normal;max-width:100%}
 .pg-t .fi-lk{white-space:normal;text-align:left}
-input[type=checkbox],input[type=radio]{min-height:0;padding:0}
 .pg-t input[type=checkbox]{width:16px;height:16px;margin:2px 0 0;accent-color:var(--ac)}
 .pg-row .fi-chk{align-items:center}.pg-row .fi-chk input{margin:0}
 .fi-rad input{width:16px;height:16px;flex:none}

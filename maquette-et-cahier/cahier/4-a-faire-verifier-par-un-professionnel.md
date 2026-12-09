@@ -319,6 +319,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. Le rythme se choisit dans les réglages fiscaux de la société, sans valeur par défaut. PILIQI compte les seuils en HT, sur les ventes de tous les établissements.
 2. Quand les ventes que PILIQI voit franchissent un seuil, l'« À faire » le dit aussitôt au propriétaire et à l'administrateur qui peut modifier les réglages fiscaux, avec le mois du dépassement et ce que la déclaration doit reprendre : toutes les opérations depuis le premier jour du trimestre civil en cours. Le changement se valide d'un geste, avec effet au mois du dépassement.
 3. L'option pour le mensuel prend effet le premier jour du trimestre civil qui suit la demande, ou d'un trimestre plus tardif choisi. PILIQI enregistre la date d'effet.
+3 bis. Une société au réel normal mensuel dont le chiffre d'affaires de l'année précédente n'excède pas 1 000 000 € peut revenir au trimestriel sur simple demande à son service des impôts : PILIQI l'enregistre au premier jour d'un trimestre civil, ou à la date fixée par le service. Au 1er janvier, quand les ventes que PILIQI voit de l'année précédente restent sous 1 000 000 €, l'« À faire » le dit, « Pour information », à la société au mensuel.
 4. Le rythme règle aussi l'e-reporting : données de transaction une fois par mois au trimestriel, par décade au mensuel ; données de paiement une fois par mois dans les deux cas.
 5. Tout se calcule en centimes. Seule la CA3 s'arrondit à l'euro le plus proche (moins de 0,50 € négligé, 0,50 € et plus compté pour 1 €), une fois, ligne par ligne, au moment où elle se prépare. La TVA déduite s'arrondit catégorie par catégorie. Les totaux sont les sommes des lignes arrondies. La ligne 22 de la déclaration suivante reprend la ligne 27 déposée, en euros. La taxe de chaque ligne de taux est la plus haute de la somme des TVA enregistrées, arrondie à l'euro, et de la base arrondie × le taux, arrondie de même, comme l'état de la TGCA ; quand le formulaire calcule lui-même la base × le taux et que la TVA enregistrée est plus haute, l'excédent va sur la ligne « Sommes à ajouter ». Exemple : 10 000 tickets de 10,04 € TTC à 20 % : TVA enregistrée 16 700,00 €, base 83 700,00 € ; taxe déclarée 16 740 €.
 6. L'écart entre la TVA nette en centimes et celle déclarée en euros va, en comptabilité, sur un compte d'écart d'arrondi paramétrable. Exemple : 462,48 € calculés, 462 € déclarés, 0,48 € à l'écart. Les débours n'entrent dans aucune ligne ; une vente à distance d'un petit vendeur à distance se déclare comme une vente en France, sur la ligne de son taux.
@@ -332,6 +333,8 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - CIBS L. 212-9, 2° et L. 215-11 : la taxe mentionnée sur une facture est due, et la taxe d'une opération est sa base × son taux ; L. 213-73 et L. 213-74 : débours hors base ; L. 232-16 : petit vendeur à distance. Non vérifiés : le formulaire en ligne calcule-t-il seul la taxe de chaque ligne ; la ligne « Sommes à ajouter » de la notice de 2027 (relecture de la TVA du 08/12/2026).
 - Lecture de PILIQI : le chiffre d'affaires des seuils s'entend hors taxe, comme le formulaire, ce que le texte de l'actualité ne dit pas.
 
+- Actualité d'impots.gouv.fr du 22/09/2026, lue le 09/12/2026 : « pourront changer de périodicité déclarative sur simple demande adressée à leur service des impôts gestionnaire » ; « En l'absence de déclaration annuelle, le régime réel normal trimestriel sera appliqué d'office », que la bulle du rythme reprend sans que PILIQI choisisse à la place de la société ; fréquences de l'e-reporting confirmées (trimestriel : transactions et paiements une fois par mois ; mensuel : transactions par décade, paiements une fois par mois).
+
 **Questions au professionnel**
 
 - Le chiffre d'affaires des seuils s'entend-il bien hors taxe ?
@@ -339,7 +342,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - La notice de la CA3 de 2027 change-t-elle des numéros de lignes ?
 - La taxe de chaque ligne prise au plus haut de la TVA enregistrée et de la base × le taux convient-elle, et où va l'excédent ?
 
-**État.** Décision prise, complétée le 08/12/2026 (relecture de la TVA : taxe de chaque ligne au plus haut, débours, ventes à distance). Réponse d'un professionnel : en attente.
+**État.** Décision prise, complétée le 08/12/2026 (relecture de la TVA : taxe de chaque ligne au plus haut, débours, ventes à distance). Réponse d'un professionnel : en attente. Complétée le 09/12/2026 (étude de complétude du module 3).
 
 ## S17 · Caisse sécurisée et attestation de l'éditeur
 
@@ -792,7 +795,8 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 3. Société mixte : PILIQI calcule lui-même le prorata de l'année civile sur les bases hors TVA des opérations de tous les établissements dont la TVA est devenue exigible dans l'année (ventes non exonérées ÷ toutes les ventes, en centimes), arrondi par excès au centième ; il l'applique en cours d'année, avec celui de l'année précédente ou, sans lui, un prorata prévisionnel saisi par qui valide les charges, à la TVA déductible proposée de chaque ligne marquée « mixte », et montre à la fin de l'année le prorata définitif, que le cabinet lié ou l'expert-comptable déclaré confirme ou corrige avant la régularisation. L'option de L. 223-15 et les secteurs distincts ne sont pas gérés : la société qui y est tenue corrige le prorata définitif avec un motif. Exemples : 60 000 € de ventes taxées, 40 000 € exonérées : 60 % ; 6 012 000 € et 3 988 000 € : 61 %. Une facture mixte de 240,00 € TTC à 20 % porte 40,00 € de TVA, dont 24,00 € déductibles à 60 %, 24,40 € à 61 %. Un service facturé le 15/12/2027 et payé le 10/01/2028 compte dans le prorata de 2028. Un prévisionnel de 60 % fait déduire 120,00 € d'une TVA mixte de 200,00 €.
 4. Une société qui ne fait que des opérations exonérées mais achète des services à l'étranger doit déclarer la TVA de ces achats (autoliquidation) : ses paramètres fiscaux le lui disent, PILIQI ne fait pas cette déclaration.
 5. Plafonds de la franchise en base : PILIQI cumule, par année civile, en centimes HT, les ventes des établissements des territoires de la TVA (toutes les opérations ; les services autres que la restauration sur place et l'hébergement), sur les seules opérations situées en métropole, en Guadeloupe, en Martinique ou à La Réunion, exports et livraisons intracommunautaires compris, jamais une prestation à un professionnel de l'UE ou établi dans un territoire tiers, située chez lui ; hors débours, taxe de séjour, dépôts, indemnités, exonérations sans droit à déduction et cessions de biens d'investissement (case de la ligne), sauf la location d'immeuble, l'assurance, les opérations financières, la vente de terrains et la cession de biens d'investissement quand elles sont l'activité habituelle. Exemple : un consultant en franchise facture 30 000 € de conseil à des clients de métropole et 20 000 € à des entreprises belges et suisses : son cumul des services est de 30 000 €, sous le plafond de 41 250 €. Plafonds de 85 000 € et 93 500 €, 37 500 € et 41 250 € ; pour un avocat, un auteur ou un artiste-interprète, ceux de L. 233-10, chaque fiche de service et d'article fabriqué portant la case « Opération métier », cochée d'office, que la société décoche pour une opération hors de sa profession ou de ses droits, recopiée sur chaque ligne, un produit acheté pour la revente n'en étant jamais une ; proratisés en jours l'année du début (début le 01/07/2027 : 47 134,25 € et 42 849,32 €). Avertissement sans montant au plafond de l'année précédente ; refus de toute vente en franchise au 1er janvier qui suit une année au-delà ; refus en franchise de la vente qui ferait dépasser un plafond de l'année en cours, qui se refait avec sa TVA après le choix du régime avec effet ce jour-là (société de services à 41 200,00 € : la vente de 100,00 € qui la porterait à 41 300,00 € porte la TVA). Au choix de la franchise, le propriétaire certifie ses ventes faites ailleurs, et une case datée note un dépassement que PILIQI ne voit pas.
-6. Règles : `societe-et-etablissements.md` (« Identité et réglages communs », « Plafonds de la franchise en base »), `charges-et-tva.md` (« Société mixte »), `tva-exigible-et-regimes.md` (« Régime de TVA daté », « Rythme de la CA3 »), `isolation-et-lectures.md` (lecture du prorata), `caisse-et-clotures.md`.
+6. Les cases datées de la franchise deviennent quatre déclarations datées (certification, dépassement de l'année en cours, année finie au-delà du plafond de l'année précédente, profession) ; voir R31 et R32.
+7. Règles : `societe-et-etablissements.md` (« Identité et réglages communs », « Plafonds de la franchise en base »), `charges-et-tva.md` (« Société mixte »), `tva-exigible-et-regimes.md` (« Régime de TVA daté », « Rythme de la CA3 »), `isolation-et-lectures.md` (lecture du prorata), `caisse-et-clotures.md`.
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -803,6 +807,9 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - BOI-TVA-DECLA-30-10-30, § 25.
 - Le formulaire et le calendrier exacts du régime simplifié agricole se relisent sur impots.gouv.fr.
 
+- Loi n° 2025-1044 du 03/11/2025, art. 1 : supprime la réforme du seuil unique de 25 000 € et garde les seuils actuels (actualité du BOFiP du 01/07/2026 et résumés officiels, lus le 09/12/2026 ; texte non lu).
+- BOI-TVA-DECLA-40-10-10, publié le 01/07/2026 : 85 000 € et 93 500 €, 37 500 € et 41 250 € (§ 140, 220, 230) ; cessation à la date du dépassement (§ 130) ; proratisation l'année de création, non exigée des entreprises saisonnières ou intermittentes (§ 285) ; exemple d'un début le 12 juin, 203 jours, plafonds de 52 001 € et 22 942 € arrondis à l'euro (§ 290), PILIQI arrondissant au centime.
+
 **Questions au professionnel**
 
 - Le calcul du prorata sur les ventes de toute la société, avec confirmation par le comptable, convient-il ?
@@ -811,7 +818,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Le prorata prévisionnel saisi par qui valide les charges convient-il ?
 - La perte de la franchise à la date du dépassement, la vente qui dépasse portant la TVA, est-elle bien lue ?
 
-**État.** Décision prise, complétée le 08/12/2026 (relecture de la TVA : plafonds de la franchise, prorata sur la TVA exigible, prévisionnel, arrondi par excès, liste du remboursement forfaitaire ; second contrôle : plafonds sur les seules opérations situées sur les trois territoires de taxation, case « Opération métier », cession de biens d'investissement). Maquette à mettre à jour (écrans « Paramètres fiscaux » 100 et 106 : régimes, motifs d'exonération, prorata de déduction ; plafonds et cases datées de la franchise ; prorata prévisionnel ; case « Opération métier » des fiches et des lignes ; case « Cession d'un bien d'investissement de la société » de la ligne). Règles écrites : `charges-et-tva.md` (« Société mixte »), `societe-et-etablissements.md` (« Plafonds de la franchise en base »). Réponse d'un professionnel : en attente.
+**État.** Décision prise, complétée le 08/12/2026 (relecture de la TVA : plafonds de la franchise, prorata sur la TVA exigible, prévisionnel, arrondi par excès, liste du remboursement forfaitaire ; second contrôle : plafonds sur les seules opérations situées sur les trois territoires de taxation, case « Opération métier », cession de biens d'investissement). Maquette à mettre à jour (écrans « Paramètres fiscaux » 100 et 106 : régimes, motifs d'exonération, prorata de déduction ; plafonds et cases datées de la franchise ; prorata prévisionnel ; case « Opération métier » des fiches et des lignes ; case « Cession d'un bien d'investissement de la société » de la ligne). Règles écrites : `charges-et-tva.md` (« Société mixte »), `societe-et-etablissements.md` (« Plafonds de la franchise en base »). Réponse d'un professionnel : en attente. Complétée le 09/12/2026 (étude de complétude du module 3).
 
 ## D4 · Restauration : sur place, à emporter, boissons alcoolisées
 
@@ -953,7 +960,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Ce que PILIQI fait**
 
 1. Le motif s'imprime sur le ticket ou la facture, par exemple « Exonération de TVA, article L. 213-98 du CIBS ». Une ligne exonérée n'a pas de TVA : son HT est son TTC.
-2. Premiers motifs : soins à finalité thérapeutique des professions de santé, ostéopathes, chiropracteurs, psychologues, psychothérapeutes et psychanalystes (L. 213-98) ; prothèses dentaires (L. 213-100) ; enseignement scolaire, supérieur et organismes listés (L. 213-87 à L. 213-89) ; location d'un logement, hors hébergement (L. 231-21). Les autres (formation professionnelle continue, organismes sans but lucratif, assurance, opérations bancaires) s'ajoutent, chacun relu dans le CIBS.
+2. Premiers motifs : soins à finalité thérapeutique des professions de santé, ostéopathes, chiropracteurs, psychologues, psychothérapeutes et psychanalystes (L. 213-98) ; prothèses dentaires (L. 213-100) ; enseignement scolaire, supérieur et organismes listés (L. 213-87 à L. 213-89) ; location d'un logement, hors hébergement (L. 231-21). Les autres (formation professionnelle continue, organismes sans but lucratif, assurance, opérations bancaires) s'ajoutent, chacun relu dans le CIBS. Chaque motif porte sa mention, sa date de début et, le cas échéant, de fin. La société déclare un motif à une date d'effet et le retire à une date qui n'est jamais avant le dernier document qui le porte ; elle peut le redéclarer ensuite. Le régime « activité exonérée » ne se choisit qu'avec au moins un motif déclaré.
 3. Les professionnels de santé gardent leur logiciel agréé SESAM-Vitale pour les feuilles de soins électroniques et le tiers payant. PILIQI rapproche à la banque les recettes de l'Assurance maladie et leur sert pour le reste : réception des factures électroniques, charges, ventes au patient hors tiers payant, ventes taxées, cabinet.
 4. Règles : `prix-et-tva.md` (« Ventes exonérées et franchise »), `societe-et-etablissements.md` (« Limites connues »), `facture-electronique.md`.
 
@@ -963,12 +970,14 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - FAQ de la facturation électronique, question 1.2 (voir D2).
 - À relire : la note ou la facture qu'un professionnel de santé doit remettre au patient (seuil, contenu) relève du code de la santé publique ; PILIQI la produit comme une facture exonérée.
 
+- Les quatre motifs à ajouter ont leurs anciens articles sûrs : formation professionnelle continue (CGI 261, 4, 4°, a), organismes sans but lucratif (261, 7, 1°), assurance (261 C, 2°), opérations bancaires et financières (261 C, 1°). Leurs articles du CIBS ne sont pas confirmés : les tables de concordance sont sur Légifrance, qui refuse la lecture (09/12/2026). Ils s'ajoutent au référentiel quand ils sont relus.
+
 **Questions au professionnel**
 
 - Quels motifs d'exonération faut-il ajouter, et avec quel article du CIBS ?
 - La note remise au patient par un professionnel de santé a-t-elle un contenu imposé ?
 
-**État.** Décision prise. Maquette à mettre à jour (« Créer Facture » 067 et « Créer Devis » 066 : lignes exonérées avec motif ; « Paramètres fiscaux » 100 et 106 : motifs d'exonération). Réponse d'un professionnel : en attente.
+**État.** Décision prise. Maquette à mettre à jour (« Créer Facture » 067 et « Créer Devis » 066 : lignes exonérées avec motif ; « Paramètres fiscaux » 100 et 106 : motifs d'exonération). Réponse d'un professionnel : en attente. Complétée le 09/12/2026 (étude de complétude du module 3).
 
 ## D8 · Débours
 
@@ -2639,6 +2648,290 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 09/12/2026 (étude de complétude du module 2). Durée à fixer par l'éditeur (question Q9 de l'étude de la partie 2, `etudes/partie-02.md`). Maquette à mettre à jour (M1 de l'étude de la partie 2, `etudes/partie-02.md`). Réponse en attente.
 
+## R29 · Dates d'effet des réglages fiscaux datés : ce que la loi fixe, ce que PILIQI accepte
+
+**Question.** À quelle date un changement de régime de TVA, de rythme de la CA3, d'option pour les débits ou de réglage de la TGCA peut-il prendre effet dans PILIQI, et que fait PILIQI d'une date qui toucherait ce qui est déjà enregistré ?
+
+**Décision de Claude : chaque réglage prend la date que la loi lui donne, contrôlée selon son origine ; aucune date d'effet choisie par la société ne touche un document déjà émis ni une période déjà déclarée.**
+
+**Pourquoi**
+
+- La loi donne sa date à chaque changement :
+  - option pour les débits : le premier jour du mois qui suit ;
+  - option pour la déclaration mensuelle : le premier jour du trimestre civil qui suit ;
+  - option pour la TVA d'une entreprise en franchise : le premier jour du mois où elle est déclarée (R32) ;
+  - fin de la franchise : la date du dépassement, ou le 1er janvier pour le plafond de l'année précédente (R31) ;
+  - entrée dans un assujetti unique : le 1er janvier (R36).
+- Rien d'enregistré ne se recalcule : une facture émise garde sa TVA, une CA3 déposée ses montants.
+- Une société qui arrive dans PILIQI a déjà un régime, parfois depuis des années : sa première ligne peut être datée dans le passé, puisque le régime est exigé avant la première vente d'un établissement d'un territoire de la TVA.
+
+**Ce que PILIQI fait**
+
+1. Chaque ligne porte une origine, qui fixe la forme de sa date :
+   - `choix` (première ligne, ou nouveau choix sans contrainte légale) : tout jour ;
+   - `option_debits` : le premier jour d'un mois, au plus tôt le mois qui suit la saisie ;
+   - `option_mensuel` et `retour_au_trimestriel` : le premier jour d'un trimestre civil, au plus tôt celui qui suit la saisie ;
+   - `passage_d_office_au_mensuel` : le premier jour du mois du dépassement (règle du rythme) ;
+   - `fin_franchise_annee_en_cours` : le jour du dépassement ; `fin_franchise_annee_precedente` : le 1er janvier ;
+   - `option_tva_en_franchise` : le premier jour du mois où l'option a été déclarée au service des impôts, ou le jour du début d'activité ;
+   - `date_fixee_par_l_administration` : la date que la lettre du service des impôts donne.
+2. Borne commune, pour `choix`, les options et `passage_d_office_au_mensuel` : la date d'effet est au plus tôt le lendemain de la dernière émission d'un document d'un établissement concerné (établissements des territoires de la TVA ; de Saint-Martin pour la TGCA), et au plus tôt le premier jour de la première période qui n'a ni CA3 déposée, ni CA3 notée, ni copie d'une CA3 du cabinet lié.
+3. Les origines qui constatent un fait légal (`fin_franchise_annee_en_cours`, `fin_franchise_annee_precedente`, `option_tva_en_franchise`, `date_fixee_par_l_administration`) peuvent être datées avant la dernière émission : rien n'est recalculé, et les documents émis depuis la date d'effet sont listés pour vérification (R31). Elles ne passent jamais avant une période déjà déclarée.
+4. Une date à venir est permise : la ligne se montre « À venir » et s'annule librement avant sa date (R30).
+5. La date d'effet est un jour civil, le même pour toute la société ; chaque établissement l'applique à son minuit local, comme la date de fin d'exercice.
+6. Messages de refus, au catalogue :
+   - « Cette date toucherait des documents déjà émis : choisissez le JJ/MM/AAAA ou une date plus tardive. »
+   - « Cette date toucherait une déclaration déjà déposée : PILIQI ne refait jamais une déclaration déposée. Choisissez le JJ/MM/AAAA ou une date plus tardive. »
+   - « L'option pour les débits prend effet le premier jour d'un mois, au plus tôt le JJ/MM/AAAA. »
+   - « L'option pour la déclaration mensuelle prend effet le premier jour d'un trimestre civil, au plus tôt le JJ/MM/AAAA. »
+7. Règles : à écrire dans `tva-exigible-et-regimes.md` (« Régime de TVA daté ») et `territoires-et-ventes-hors-de-france.md` (TGCA).
+
+**Sources**
+
+- Option pour les débits : BOI-TVA-BASE-20-50-10 (résumé lu le 09/12/2026 : option globale, effet le premier jour du mois suivant, renonciation expresse) ; CGI 269, 2, c, texte non lu ; son article au CIBS non confirmé.
+- Option pour le mensuel : actualité d'impots.gouv.fr du 22/09/2026, modifiée le 23/09/2026 : « L'option prend effet le premier jour du trimestre civil suivant celui au cours duquel elle est formulée » (lue le 09/12/2026).
+- Option pour la TVA en franchise : BOI-TVA-DECLA-40-10-20 du 01/07/2026, § 230 et § 240 (lu le 09/12/2026, résumé et courts extraits).
+- Fin de la franchise : BOI-TVA-DECLA-40-10-10 du 01/07/2026, § 130 ; cahier/4 · R31 (L. 233-3).
+- Assujetti unique : BOI-TVA-AU-10-30 (résumé lu le 09/12/2026).
+- Les bornes de PILIQI (points 2 et 3) sont des décisions de Claude, tirées de la règle « rien d'enregistré ne se recalcule ».
+
+**État.** Décision prise le 09/12/2026 (étude de complétude du module 3). Règles à compléter. Maquette à mettre à jour (N3.1 à N3.3, N3.6). À faire confirmer : l'article du CIBS de chaque option ; la conduite à tenir quand la lettre du service des impôts fixe une date qui tombe dans une période déjà déclarée. Réponse d'un professionnel : en attente. Repères N3.…, E3.…, F3.…, M…, C… et Q3.… : `etudes/partie-03.md`.
+
+## R30 · Corriger une saisie erronée d'un réglage fiscal daté
+
+**Question.** Comment se corrige un réglage daté saisi par erreur (mauvais régime, mauvaise date), dans des tables en ajout seul ?
+
+**Décision de Claude : par une ligne d'annulation, avec son motif, permise tant qu'aucun document ni aucune déclaration n'a lu la ligne ; ensuite, seul un nouveau réglage daté corrige, pour l'avenir.**
+
+**Pourquoi**
+
+- L'ajout seul garde la preuve de ce qui a été réglé, et quand : il ne doit pas empêcher de réparer une faute de frappe.
+- Une ligne qui a déjà servi au calcul d'un document émis fait partie de son histoire : l'effacer changerait ce que dit ce document.
+
+**Ce que PILIQI fait**
+
+1. Dans l'historique des réglages (N3.7), « Corriger » se montre sur une ligne qui peut encore l'être, à qui peut changer ce réglage, avec la confirmation de Q3.2 et un motif obligatoire.
+2. La correction ajoute une ligne d'annulation qui désigne la ligne fautive. Elle est refusée quand un document émis a été calculé avec la ligne, ou qu'une période déclarée la couvre : « Ce réglage a déjà servi à des documents émis : il ne s'annule plus. Ajoutez un nouveau réglage, avec sa date d'effet. »
+3. Une ligne « À venir » s'annule toujours avant sa date.
+4. La ligne annulée reste visible, barrée, avec « Annulée le JJ/MM/AAAA par <nom> : <motif> », et n'est plus jamais lue.
+5. La bonne ligne peut alors prendre la même date d'effet (origine `remplace_une_saisie_annulee`).
+6. L'annulation s'inscrit au journal d'audit, avec la valeur avant et après, et au journal des événements des établissements que le réglage concerne.
+7. Règles : à écrire dans `tva-exigible-et-regimes.md` (« Régime de TVA daté »).
+
+**Sources**
+
+- Aucune loi : décision technique de Claude, tirée de « Une facture émise ne change plus jamais » et « rien d'enregistré ne se recalcule » (CLAUDE.md, rappels) et de `emails-audit-fichiers.md` (valeur avant et après d'un paramètre).
+
+**État.** Décision prise le 09/12/2026 (étude de complétude du module 3). Maquette à mettre à jour (N3.7). Réponse d'un professionnel : en attente (sans question de droit). Repères N3.…, E3.…, F3.…, M…, C… et Q3.… : `etudes/partie-03.md`.
+
+## R31 · Franchise perdue à une date passée : les deux plafonds et les documents déjà émis
+
+**Question.** Quand la franchise en base cesse pour un dépassement que PILIQI n'a pas vu (ventes faites ailleurs), à quelle date prend effet le nouveau régime, et que deviennent les tickets et factures émis depuis en franchise ?
+
+**Décision de Claude : deux déclarations distinctes, chacune avec la date que la loi lui donne ; aucun document émis ne change, et ceux émis depuis la fin de la franchise sont listés pour vérification.**
+
+**Pourquoi**
+
+- Le plafond de l'année en cours fait cesser la franchise « à compter de la date à laquelle intervient ce dépassement » ; le plafond de l'année précédente, seulement au 1er janvier qui suit l'année finie au-delà.
+- Une facture émise ne change jamais et se corrige par un avoir.
+- La façon de régulariser (avoir et nouvelle facture avec la TVA, ou TVA reversée sur le prix déjà encaissé) dépend du client et du prix convenu : c'est à la société, avec son comptable, d'en décider.
+
+**Ce que PILIQI fait**
+
+1. N3.5 propose deux déclarations datées, en ajout seul :
+   - « Un plafond de l'année en cours a été dépassé le JJ/MM/AAAA » : une date de l'année en cours, au plus tard aujourd'hui ;
+   - « L'année AAAA a fini au-delà du plafond de l'année précédente » : l'année qui vient de finir ; effet le 1er janvier de l'année en cours.
+2. Dès la déclaration, toute vente en franchise est refusée, avec le message de la règle, et N3.1 s'ouvre avec la date d'effet remplie (origine `fin_franchise_annee_en_cours` ou `fin_franchise_annee_precedente`).
+3. Les documents émis en franchise par les établissements des territoires de la TVA entre la date d'effet et la déclaration sont listés dans l'« À faire » de l'espace de la société (numéro, date, établissement, client, montant TTC), pour le propriétaire, l'administrateur qui peut modifier les réglages fiscaux et qui voit la TVA de la société. Rien n'est recalculé. Chaque document se corrige, au choix de la société, par un avoir et une nouvelle facture (module 6) ; « C'est vérifié » ferme l'entrée, inscrit au journal d'audit.
+4. Dans un établissement, seul le refus de la vente se montre, sans montant ni liste.
+5. Les cumuls de PILIQI restent tels quels ; la déclaration ne les remplace pas.
+6. Exemple : un consultant en franchise déclare le 20/06/2027 un dépassement du plafond de 41 250 € au 02/06/2027, dû à des ventes faites ailleurs ; ses quatre factures émises dans PILIQI du 02/06 au 19/06 sont listées ; sa vente du 20/06 se fait avec la TVA, au régime qu'il choisit avec effet le 02/06/2027.
+7. Règles : `societe-et-etablissements.md` (« Plafonds de la franchise en base ») à corriger, voir C9.
+
+**Sources**
+
+- BOI-TVA-DECLA-40-10-10 du 01/07/2026, § 130 : la franchise cesse « à compter de la date à laquelle intervient ce dépassement » ; § 290 : l'année de création, la TVA est due dès la date du dépassement (lus le 09/12/2026, résumé et court extrait).
+- cahier/4 · R31 : CIBS L. 233-3, dernier alinéa (fin au 1er janvier pour un plafond de l'année précédente, à la date du dépassement pour un plafond de l'année en cours).
+
+**État.** Décision prise le 09/12/2026 (étude de complétude du module 3). Règle à corriger (C9). Maquette à mettre à jour (N3.5, carte de l'« À faire »). À faire confirmer : la régularisation des documents émis en franchise après la fin de la franchise ; l'effet d'une année finie au-delà du plafond de l'année précédente quand la déclaration est faite tard dans l'année suivante. Réponse d'un professionnel : en attente. Repères N3.…, E3.…, F3.…, M…, C… et Q3.… : `etudes/partie-03.md`.
+
+## R32 · Option pour la TVA d'une entreprise en franchise, et retour à la franchise
+
+**Question.** Comment PILIQI enregistre-t-il l'option d'une entreprise en franchise pour payer la TVA, et quand la société peut-elle revenir à la franchise ?
+
+**Décision de Claude : l'option est une ligne d'origine `option_tva_en_franchise`, datée du premier jour du mois où elle a été déclarée, qui engage la société jusqu'au 31 décembre de l'année qui suit ; le retour à la franchise est refusé avant, et demande ensuite la certification que l'option a été dénoncée.**
+
+**Pourquoi**
+
+- L'option « prend effet au premier jour du mois au cours duquel elle est déclarée » ; pour une entreprise nouvelle, à la date du début d'activité.
+- « L'option couvre obligatoirement une période de deux années incluant celle au cours de laquelle elle est exercée », puis se renouvelle d'elle-même pour deux ans, sauf dénonciation au plus tard à l'échéance.
+- Une société qui a perdu la franchise par un dépassement, sans option, n'est pas engagée : elle y revient quand ses ventes repassent sous les plafonds.
+
+**Ce que PILIQI fait**
+
+1. Le choix du réel normal (ou d'un autre régime taxé) depuis la franchise demande pourquoi : « J'ai opté pour payer la TVA » ou « J'ai dépassé un plafond » (R31).
+2. L'option porte `option_jusqu_au`, le 31 décembre de l'année qui suit celle de l'option. Exemple : option déclarée le 18/03/2027, effet le 01/03/2027, engagement jusqu'au 31/12/2028.
+3. Avant cette date, le retour à la franchise est refusé : « Votre option pour payer la TVA vous engage jusqu'au 31/12/2028. »
+4. Après, il est permis au 1er janvier, avec la case « J'ai dénoncé mon option au service des impôts avant son échéance » et la certification des plafonds de la règle. Sans dénonciation, l'option s'est renouvelée pour deux ans : PILIQI le dit dans la bulle et refuse le retour jusqu'à la nouvelle échéance, que la société confirme d'un geste.
+5. Après une perte par dépassement, le retour à la franchise est permis au 1er janvier d'une année dont l'année précédente, selon les cumuls de PILIQI, reste sous les plafonds de l'année précédente ; il est refusé quand les cumuls de PILIQI les dépassent : « Les ventes de l'année dernière dépassent le plafond de la franchise : elle ne peut pas reprendre cette année. »
+6. La bulle dit aussi que l'option se reconduit pour deux ans quand la société a obtenu un remboursement de crédit de TVA, ce que PILIQI ne calcule pas.
+7. Règles : à écrire dans `societe-et-etablissements.md` (« Plafonds de la franchise en base »).
+
+**Sources**
+
+- BOI-TVA-DECLA-40-10-20 du 01/07/2026, § 230 (effet, durée de deux ans, reconduction tacite, reconduction après un remboursement) et § 240 (entreprise nouvelle, dénonciation) : lus le 09/12/2026, résumé et courts extraits.
+- impots.gouv.fr, « Les régimes d'imposition à la TVA », modifiée le 21/05/2026 : « prend effet au 1er jour du mois au cours duquel elle est déclarée », « deux années, y compris celle de la déclaration » (lue le 09/12/2026).
+- CGI 293 F (texte non lu) ; son article au CIBS non confirmé (Légifrance refuse la lecture).
+
+**État.** Décision prise le 09/12/2026 (étude de complétude du module 3). Règles à compléter. Maquette à mettre à jour (N3.1). À faire confirmer : l'article du CIBS de l'option ; la reconduction après un remboursement. Réponse d'un professionnel : en attente. Repères N3.…, E3.…, F3.…, M…, C… et Q3.… : `etudes/partie-03.md`.
+
+## R33 · Date de fin de l'exercice en cours : premier exercice et exercice ouvert en 2026
+
+**Question.** Que garde PILIQI de l'exercice en cours, au-delà du mois de fin d'exercice, et comment s'enregistre la société restée au régime simplifié jusqu'à la clôture de son exercice 2026-2027 ?
+
+**Décision de Claude : PILIQI garde la date de fin de l'exercice en cours dans deux cas, le premier exercice et l'exercice ouvert en 2026 ; la société au régime simplifié jusqu'à sa clôture choisit son régime et son rythme dès janvier 2027, et sa première CA3 suit la date de fin.**
+
+**Pourquoi**
+
+- Le premier exercice d'une société peut être plus court ou plus long que douze mois (jusqu'à 24 mois selon les sources lues) : le mois seul ne dit pas l'année de la première clôture.
+- La règle demande la date de clôture à toute société dont l'exercice ouvert en 2026 n'est pas clos, pour savoir quand commence sa première CA3.
+- Sans ligne de régime, la garde « régime pas encore choisi » bloquerait ses ventes de janvier à la clôture, alors qu'elle doit vendre.
+
+**Ce que PILIQI fait**
+
+1. Une table datée garde la date de fin de l'exercice en cours, en ajout seul : le dernier jour d'un mois, dont le mois est le mois de fin d'exercice de la société.
+2. Premier exercice : la date se saisit avant la première vente, comme le mois ; PILIQI avertit, sans refuser, au-delà du 31 décembre de l'année qui suit la création : « Un premier exercice dépasse rarement cette date : vérifiez vos statuts. »
+3. Exercice ouvert en 2026 : PILIQI propose la date tirée du mois de fin d'exercice (mois de janvier à novembre : la fin de ce mois en 2027), que le propriétaire ou l'administrateur autorisé confirme d'un geste ; l'« À faire » le demande jusqu'au 30/11/2027.
+4. Cette société choisit dès janvier 2027 le réel normal (ou le régime simplifié agricole) et son rythme, avec effet au 01/01/2027 : ses ventes sont permises. Jusqu'à la date de fin, `TvaDeLaPeriode` montre la TVA de chaque mois à titre d'information, sans déclaration ; la première CA3 couvre le premier mois ou le premier trimestre qui suit la date de fin (règle « Fin du régime simplifié »).
+5. Les clôtures de l'exercice de la caisse et de la comptabilité lisent cette date, jamais le seul mois.
+6. Seule la procédure de l'éditeur (`changements_fin_exercice`) change ensuite la date, pour un exercice raccourci (règle).
+7. Règles : à compléter dans `caisse-et-clotures.md` (« Exercice ») et `tva-exigible-et-regimes.md` (« Fin du régime simplifié »).
+
+**Sources**
+
+- Règles : `tva-exigible-et-regimes.md` (« Fin du régime simplifié »), `caisse-et-clotures.md` (« Exercice »).
+- Actualité d'impots.gouv.fr du 22/09/2026 (lue le 09/12/2026).
+- Durée du premier exercice : fiche de la CCI Paris Île-de-France et sites privés (résumés lus le 09/12/2026) ; le texte du code de commerce n'a pas été lu : non confirmé.
+
+**État.** Décision prise le 09/12/2026 (étude de complétude du module 3). Règles à compléter. Maquette à mettre à jour (N3.8). À faire confirmer : la durée la plus longue d'un premier exercice ; le cas d'un premier exercice ouvert en 2026 et clos le 31/12/2027, que le message des quatre dates ne couvre pas. Réponse d'un professionnel : en attente. Repères N3.…, E3.…, F3.…, M…, C… et Q3.… : `etudes/partie-03.md`.
+
+## R34 · Versions des règles fiscales : publication, effet, loi qui rétroagit, version annulée
+
+**Question.** Qu'est-ce qu'une version des règles fiscales de PILIQI, quand s'applique-t-elle, et que fait PILIQI d'une loi publiée après sa date d'effet, ou annulée avant ?
+
+**Décision de Claude : une version réunit des changements datés (taux, taux de la TGCA, seuils, motifs, mentions), chacun avec son texte ; elle entre dans PILIQI à la publication du texte, après validation par l'éditeur, et chaque changement s'applique de lui-même à sa date ; une version programmée s'annule ou se remplace avant sa date ; rien n'est recalculé, et les documents émis entre la date d'effet d'une loi et sa publication sont listés pour vérification.**
+
+**Pourquoi**
+
+- PILIQI applique d'elles-mêmes, à leur date, les lois à venir déjà publiées (CLAUDE.md, point 9).
+- Des lois rétroagissent : la loi de finances pour 2026, du 19/02/2026, a changé des taux au 01/01/2026.
+- Des lois sont annulées avant d'avoir servi : le seuil unique de franchise de 25 000 €, prévu au 01/03/2025, a été suspendu puis supprimé par la loi du 03/11/2025.
+- Une facture émise ne change jamais.
+
+**Ce que PILIQI fait**
+
+1. Une version porte un numéro (« 2027.1 »), sa date de mise en ligne, sa date d'effet, ses textes (loi, décret ou arrêté, avec leur date au Journal officiel), un résumé, et ses changements, chacun avec sa date de début, son ancienne et sa nouvelle valeur, son article.
+2. Le taux, le seuil ou le motif d'une opération se lit au jour de l'opération (fait générateur), dans la liste telle qu'elle est connue au moment de l'émission.
+3. Version programmée : elle se montre « À venir » dans la veille ; une version publiée plus tard peut l'annuler ou la changer avant sa date ; une fois en vigueur, elle ne s'annule plus, et seule une nouvelle version la change.
+4. Changement qui rétroagit (date de début avant la mise en ligne) : les documents émis avant la mise en ligne gardent l'ancienne valeur ; ceux émis ensuite pour une opération datée d'après la date d'effet prennent la nouvelle. Pour chaque société concernée, les documents émis entre la date d'effet et la mise en ligne, qui portent la valeur changée, sont listés dans l'« À faire » de l'espace de la société (pour qui voit la TVA de la société), avec « C'est vérifié » ; la régularisation se fait au choix de la société.
+5. La version en vigueur s'affiche en bas du menu de l'espace de la société et de celui du cabinet (règle), avec un lien vers la veille.
+6. Exemples : loi n° 2026-103 du 19/02/2026, taux de 5,5 % de certains services de gestion des déchets dès le 01/01/2026 (mesure connue par un résumé, à relire) : version rétroactive ; seuil de 25 000 € de la loi n° 2025-127, art. 31, supprimé par la loi n° 2025-1044 : version programmée annulée.
+7. Règles : à écrire dans `developpement.md` ou `outillage.md` (« Versions des règles »), et dans `ecrans.md` pour la veille.
+
+**Sources**
+
+- CLAUDE.md, protocole, point 9.
+- Loi n° 2026-103 du 19/02/2026 de finances pour 2026 : numéro, date et mesures de TVA connus par des résumés de recherche (lus le 09/12/2026), texte non lu : non confirmé.
+- Loi n° 2025-1044 du 03/11/2025, art. 1 : actualité du BOFiP du 01/07/2026 (ACTU-2025-00144, lue le 09/12/2026) et résumés d'entreprendre.service-public.gouv.fr et d'economie.gouv.fr ; texte non lu.
+
+**État.** Décision prise le 09/12/2026 (étude de complétude du module 3). Règles à écrire. Maquette à mettre à jour (N3.9, E3.4, E3.5). À faire confirmer : la régularisation des documents émis entre la date d'effet d'une loi et sa publication. Réponse d'un professionnel : en attente. Repères N3.…, E3.…, F3.…, M…, C… et Q3.… : `etudes/partie-03.md`.
+
+## R35 · Seuils et montants fixés par les textes : une liste datée
+
+**Question.** Où PILIQI garde-t-il les seuils et montants que la loi fixe, et comment suivent-ils ses changements ?
+
+**Décision de Claude : dans une liste datée du site, comme les taux, chacun avec son texte ; jamais en dur dans le code.**
+
+**Pourquoi**
+
+- Ces montants changent : les plafonds de la franchise s'actualisent tous les trois ans, le montant des cadeaux par arrêté, les seuils de la CA3 par la loi.
+- Une version des règles (R34) doit pouvoir les changer à leur date, comme un taux.
+
+**Ce que PILIQI fait**
+
+1. Liste au 01/01/2027, chaque montant avec sa date de début :
+   - franchise en base : 85 000 € et 93 500 € (toutes les opérations), 37 500 € et 41 250 € (services) ; 50 000 € et 55 000 €, 35 000 € et 38 500 € (avocat, auteur, artiste-interprète) ;
+   - rythme de la CA3 : 1 000 000 € et 1 100 000 € ;
+   - cadeaux dont la TVA se déduit : 73 € TTC par bénéficiaire et par an, depuis le 01/01/2021 ;
+   - livre des recettes : ventes de moins de 76 € regroupées par jour ;
+   - ventes à distance dans l'Union : 10 000 €, avertissement à 8 000 € (décision de PILIQI, cahier/4 · D10) ;
+   - agriculture : 46 000 € de recettes ; acomptes du régime simplifié agricole au-delà de 1 000 € ;
+   - TGCA : état trimestriel possible sous 2 000 €.
+2. Un seuil annuel se lit pour l'année qu'il juge ; la proratisation de l'année du début se fait sur le montant de cette année.
+3. Une version qui change un montant ajoute une ligne, avec sa date de début ; l'ancienne reçoit sa date de fin.
+4. Règles : à écrire dans `developpement.md` (« Seuils datés »), et la liste dans `cahier/2` (`seuils_fiscaux`).
+
+**Sources**
+
+- Franchise : BOI-TVA-DECLA-40-10-10 du 01/07/2026, § 140, 220, 230 (lu le 09/12/2026) ; loi n° 2025-1044 du 03/11/2025 (voir R34) ; L. 233-9 à L. 233-11 (règles, cahier/4 · R31).
+- CA3 : actualité d'impots.gouv.fr du 22/09/2026 (lue).
+- Cadeaux : CGI, annexe IV, art. 28-00 A, connu par des résumés (73 € depuis le 01/01/2021, lus le 09/12/2026) ; une revalorisation pour 2026 ou 2027 n'a pas été trouvée : non confirmé.
+- 76 € du livre des recettes : règle `emails-audit-fichiers.md` ; texte non relu : non confirmé.
+- Les autres montants : règles citées (`territoires-et-ventes-hors-de-france.md`, `societe-et-etablissements.md`, `tva-exigible-et-regimes.md`).
+
+**État.** Décision prise le 09/12/2026 (étude de complétude du module 3). Règles et `cahier/2` à compléter. À faire confirmer : le montant des cadeaux en 2027 ; le texte des 76 € ; la date de la prochaine actualisation des plafonds de la franchise. Réponse d'un professionnel : en attente. Repères N3.…, E3.…, F3.…, M…, C… et Q3.… : `etudes/partie-03.md`.
+
+## R36 · Assujetti unique : entrée et sortie datées
+
+**Question.** Depuis quand une société membre d'un assujetti unique ne peut-elle plus vendre dans PILIQI, et que se passe-t-il quand elle en sort ?
+
+**Décision de Claude : l'appartenance s'enregistre par une entrée et une sortie datées, en ajout seul, à la place d'une case sans date.**
+
+**Pourquoi**
+
+- L'option pour l'assujetti unique se formule au plus tard le 31 octobre et prend effet le 1er janvier qui suit.
+- Une case sans date ne dit pas depuis quand les ventes sont refusées, ni qu'une sortie les rouvre.
+
+**Ce que PILIQI fait**
+
+1. Entrée : datée du 1er janvier ; d'autres dates seulement avec l'origine `date_fixee_par_l_administration`. À partir de cette date, PILIQI refuse toute opération commerciale réelle (règle).
+2. Les documents émis depuis la date d'entrée, quand elle est saisie en retard, sont listés pour vérification, comme en R31.
+3. Sortie : datée ; à partir de cette date, les ventes reprennent, avec les autres gardes (régime de TVA exigé dans un territoire de la TVA).
+4. La page d'inscription garde son texte ; l'interrupteur de 106 garde son aspect et ouvre N3.10, qui demande la date.
+5. Règles : à compléter dans `societe-et-etablissements.md` (« Société et établissements », assujetti unique).
+
+**Sources**
+
+- BOI-TVA-AU-10-30 (résumé lu le 09/12/2026 : option au plus tard le 31 octobre, effet au 1er janvier, accord de chaque membre).
+- CIBS L. 234-2 (cahier/4 · S14) ; ancien CGI 256 C, texte non lu.
+- La durée minimale de l'option (trois ans selon des sources privées) n'est pas confirmée.
+
+**État.** Décision prise le 09/12/2026 (étude de complétude du module 3). Règle à compléter. Maquette à mettre à jour (N3.10). À faire confirmer : la durée de l'option ; les dates possibles d'une sortie. Réponse d'un professionnel : en attente. Repères N3.…, E3.…, F3.…, M…, C… et Q3.… : `etudes/partie-03.md`.
+
+## R37 · Échéance de la CA3 : la date de la société, jamais un jour fixe
+
+**Question.** Quelle date limite de dépôt de la CA3 PILIQI montre-t-il et rappelle-t-il ?
+
+**Décision de Claude : jamais un jour fixe pour tous ; la société saisit le jour que lui donne son espace professionnel, et PILIQI dit toujours de le vérifier.**
+
+**Pourquoi**
+
+- Le calendrier fiscal donne une fenêtre, qui change chaque mois, et renvoie à « la date figurant dans votre espace professionnel ».
+- « Échéance le 21 du mois » (maquette, écran 100) n'a pas de source.
+
+**Ce que PILIQI fait**
+
+1. Avec le rythme, la société saisit, si elle le veut, son jour habituel de dépôt, lu dans son espace professionnel sur impots.gouv.fr.
+2. Les rappels et la page TVA disent « vers le JJ » avec la bulle « La date exacte change selon les mois : vérifiez-la dans votre espace professionnel sur impots.gouv.fr. »
+3. Sans jour saisi, ils disent « à la date de votre espace professionnel sur impots.gouv.fr », sans jour.
+4. Règles : à compléter dans `charges-et-tva.md` (« Déclaration de TVA (CA3) »).
+
+**Sources**
+
+- impots.gouv.fr, calendrier fiscal : « Entre les 15 et 24 avril 2026, dépôt et paiement de la déclaration mensuelle ou trimestrielle de TVA à la date figurant dans votre espace professionnel » ; mai 2026, entre le 15 et le 26 ; novembre 2026, entre le 16 et le 24 (pages lues en résumé le 09/12/2026).
+
+**État.** Décision prise le 09/12/2026 (étude de complétude du module 3). Règle à compléter. Maquette à mettre à jour (F3.15, E3.10, E3.13, N3.2). Réponse d'un professionnel : en attente (sans question de droit). Repères N3.…, E3.…, F3.…, M…, C… et Q3.… : `etudes/partie-03.md`.
+
 ## Q2 · Catégorie E ou O d'une prestation à un professionnel établi hors de l'Union (en attente de l'éditeur)
 
 - Règle actuelle : O (`facture-electronique.md`, écrite le 13/11/2026), contre le choix E de l'éditeur du 12/11/2026 (Q427).
@@ -2737,3 +3030,12 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R26 | Pages publiques : mentions, témoins, langue, accessibilité | Mentions de la loi de 2004 (art. 1-1 et 19) ; page « Cookies et traceurs », aucun bandeau ; tout en français ; WCAG 2.1 AA sans déclaration obligatoire | `ecrans.md`, `comptes-et-equipe.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R27 | Violation de données et mots de passe compromis | Registre ; CNIL en 72 heures ; société prévenue ; personnes informées en cas de risque élevé ; nouveau mot de passe imposé | `comptes-et-equipe.md`, `developpement.md`, `emails-audit-fichiers.md` | Décision prise le 09/12/2026 ; procédure à écrire ; réponse en attente |
 | R28 | Changement de l'adresse de connexion | Ancienne adresse prévenue avec un recours ; délai avant tout lien de renouvellement vers la nouvelle adresse (durée en Q9) | `comptes-et-equipe.md` | Décision prise le 09/12/2026 ; durée à fixer ; réponse en attente |
+| R29 | Dates d'effet des réglages fiscaux datés | Chaque réglage prend la date que la loi lui donne, contrôlée selon son origine ; aucune date choisie ne touche un document émis ni une période déclarée ; les faits légaux datés en arrière font lister les documents émis depuis | `tva-exigible-et-regimes.md`, `territoires-et-ventes-hors-de-france.md` | Décision prise le 09/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
+| R30 | Corriger une saisie erronée d'un réglage daté | Ligne d'annulation avec motif, tant qu'aucun document ni aucune déclaration n'a lu la ligne ; sinon un nouveau réglage daté | `tva-exigible-et-regimes.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; sans question de droit |
+| R31 | Franchise perdue à une date passée | Deux déclarations (année en cours : date du dépassement ; année précédente : 1er janvier) ; documents émis depuis listés, jamais recalculés | `societe-et-etablissements.md` | Décision prise le 09/12/2026 ; règle à corriger ; réponse en attente |
+| R32 | Option pour la TVA en franchise, retour à la franchise | Effet le premier jour du mois de la déclaration, engagement jusqu'au 31 décembre de l'année qui suit, retour après dénonciation ; retour après une perte quand l'année précédente est sous les plafonds | `societe-et-etablissements.md` | Décision prise le 09/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
+| R33 | Date de fin de l'exercice en cours | Gardée pour le premier exercice et l'exercice ouvert en 2026 ; régime et rythme choisis dès janvier 2027, première CA3 après la clôture | `caisse-et-clotures.md`, `tva-exigible-et-regimes.md` | Décision prise le 09/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
+| R34 | Versions des règles fiscales | Changements datés avec leurs textes ; application d'elle-même à la date ; version programmée annulable avant sa date ; loi rétroactive sans recalcul, documents listés | `developpement.md` ou `outillage.md`, `ecrans.md` | Décision prise le 09/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
+| R35 | Seuils et montants légaux | Liste datée du site, lue au jour ou à l'année, jamais en dur | `developpement.md`, `cahier/2` | Décision prise le 09/12/2026 ; à compléter ; réponse en attente |
+| R36 | Assujetti unique daté | Entrée au 1er janvier et sortie datées, en ajout seul, au lieu d'une case | `societe-et-etablissements.md` | Décision prise le 09/12/2026 ; règle et maquette à mettre à jour ; réponse en attente |
+| R37 | Échéance de la CA3 | Jour habituel saisi par la société, toujours « à vérifier dans l'espace professionnel » ; jamais un jour fixe | `charges-et-tva.md` | Décision prise le 09/12/2026 ; règle et maquette à mettre à jour ; sans question de droit |

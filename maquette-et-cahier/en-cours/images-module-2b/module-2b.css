@@ -1,0 +1,227 @@
+/* ==================================================================
+   PILIQI · module 2b · composants qui manquaient aux écrans du module 2
+   Chargée après les feuilles de la maquette (app.css à app6.css), module-1.css et
+   module-2.css, qui ne changent pas d'un octet. Feuille écrite à la main, sans outil Node.
+   Elle n'emploie que les jetons existants (--m1-*, --tx, --tx2, --sf, --bg, --p*) :
+   en mode sombre, ils changent seuls de valeur ; aucune couleur n'est écrite ici en dur,
+   sauf le papier du courrier recommandé, qui reste blanc dans les deux modes (un document imprimé).
+   Sections : 1 annotation · 2 règles du mot de passe · 3 anti-robot · 4 attente
+   · 5 liste de sessions et de connexions · 6 courrier recommandé (papier) · 7 e-mails
+   · 8 pages légales · 9 divers.
+   ================================================================== */
+
+/* ------------------------------------------------------------------ 1. annotation de maquette : hors de l'interface, ne se code pas */
+.annotation{margin:0;padding:12px 24px 14px;box-sizing:border-box;background:var(--m1-inf-fond);color:var(--m1-inf-texte);box-shadow:inset 0 -2px 0 0 var(--m1-inf-point);font-size:13.5px;line-height:20px}
+.annotation__titre{display:flex;align-items:center;gap:8px;margin:0 0 4px;font-size:12px;line-height:16px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.annotation__liste{display:grid;gap:3px;margin:0;padding:0 0 0 18px}
+.annotation__liste li{margin:0}
+.annotation b{font-weight:700}
+@media (max-width:640px){.annotation{padding:12px 16px 14px}}
+
+/* ------------------------------------------------------------------ 2. règles du mot de passe : deux voies (Q6, choix a) */
+.regles-voies{display:grid;gap:12px;padding:14px 16px;border-radius:14px;background:var(--m1-fond-doux);box-shadow:inset 0 0 0 1px var(--ring);min-width:0}
+.regles-voies__titre{display:flex;align-items:center;gap:8px;margin:0;font-size:13.5px;line-height:20px;font-weight:650;color:var(--tx)}
+.regles-voies__corps{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:stretch;gap:10px}
+.regles-voie{display:grid;align-content:start;gap:6px;padding:12px 14px;border-radius:12px;background:var(--sf);box-shadow:inset 0 0 0 1.5px var(--m1-bord-etat);min-width:0}
+.regles-voie--ok{box-shadow:inset 0 0 0 2px var(--m1-ok-point);background:var(--m1-ok-fond)}
+.regles-voie__nom{margin:0;font:700 12px/16px var(--f-b);letter-spacing:.06em;text-transform:uppercase;color:var(--tx2)}
+.regles-voie--ok .regles-voie__nom{color:var(--m1-ok-texte)}
+.regles-voies__ou{align-self:center;font-size:13px;line-height:18px;font-weight:700;color:var(--tx2)}
+.regles-voies .regles-mdp{padding:0;background:transparent;box-shadow:none;border-radius:0}
+.regles-mdp__vide{display:inline-block;width:16px;height:16px;flex:none;border-radius:50%;box-shadow:inset 0 0 0 2px var(--m1-bord-etat)}
+.regles-voies__note{margin:0;font-size:12.5px;line-height:18px;color:var(--tx2)}
+@media (max-width:640px){
+  .regles-voies__corps{grid-template-columns:minmax(0,1fr)}
+  .regles-voies__ou{justify-self:center}
+}
+
+/* ------------------------------------------------------------------ 3. anti-robot calculé par le navigateur (Q7, choix a) */
+.antirobot{display:grid;grid-template-columns:44px minmax(0,1fr) auto;align-items:center;gap:0 14px;padding:14px 16px;border-radius:14px;background:var(--m1-fond-doux);box-shadow:inset 0 0 0 1px var(--ring)}
+.antirobot__icone{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:var(--m1-fond-gris);color:var(--tx2)}
+.antirobot__icone .i{width:22px;height:22px}
+.antirobot__textes{display:grid;gap:2px;min-width:0}
+.antirobot__nom{font-size:14.5px;line-height:21px;font-weight:650;color:var(--tx)}
+.antirobot__detail{font-size:13px;line-height:19px;color:var(--tx2)}
+.antirobot--fait{background:var(--m1-ok-fond);box-shadow:inset 0 0 0 1.5px var(--m1-ok-point)}
+.antirobot--fait .antirobot__icone{background:var(--sf);color:var(--m1-ok-texte)}
+.antirobot--echec{background:var(--m1-dan-fond);box-shadow:inset 0 0 0 1.5px var(--m1-dan-point)}
+.antirobot--echec .antirobot__icone{background:var(--sf);color:var(--m1-dan-texte)}
+.antirobot__barre{grid-column:1/-1;height:6px;margin-top:12px;border-radius:999px;background:var(--m1-fond-gris);box-shadow:inset 0 0 0 1px var(--m1-bord-etat);overflow:hidden}
+.antirobot__barre>span{display:block;height:100%;width:62%;border-radius:999px;background:var(--m1-accent-trait)}
+@media (max-width:640px){.antirobot{grid-template-columns:44px minmax(0,1fr)}.antirobot>.pastille{grid-column:2;justify-self:start;margin-top:8px}}
+
+/* ------------------------------------------------------------------ 4. attente après des essais manqués (décompte) */
+.attente{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:6px 18px;padding:16px 18px;border-radius:16px;background:var(--m1-att-fond);color:var(--m1-att-texte);box-shadow:inset 0 0 0 1.5px var(--m1-att-point)}
+.attente__temps{display:grid;place-items:center;min-width:92px;padding:10px 14px;border-radius:14px;background:var(--sf);font:700 30px/1 var(--f-b);font-variant-numeric:tabular-nums;letter-spacing:.02em;color:var(--tx);box-shadow:0 0 0 1px var(--m1-att-point)}
+.attente__textes{display:grid;gap:2px;min-width:0}
+.attente__titre{margin:0;font-size:15px;line-height:22px;font-weight:700}
+.attente__texte{margin:0;font-size:13.5px;line-height:20px}
+.attente__barre{grid-column:1/-1;height:6px;margin-top:6px;border-radius:999px;background:var(--sf);overflow:hidden;box-shadow:inset 0 0 0 1px var(--m1-att-point)}
+.attente__barre>span{display:block;height:100%;width:38%;border-radius:999px;background:var(--m1-att-point)}
+.otp--inactif .otp__case{opacity:.55}
+@media (max-width:420px){.attente{grid-template-columns:minmax(0,1fr)}.attente__temps{justify-self:start}}
+
+/* ------------------------------------------------------------------ 5. sessions, connexions, journal court */
+.liste-connexions{display:grid;gap:0;margin:0;padding:0;list-style:none}
+.connexion{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:2px 14px;padding:12px 0;border-top:1px solid var(--m1-trait)}
+.connexion:first-child{border-top:0;padding-top:0}
+.connexion__quand{font-size:14.5px;line-height:21px;font-weight:650;color:var(--tx);font-variant-numeric:tabular-nums}
+.connexion__detail{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;font-size:13px;line-height:19px;color:var(--tx2);grid-column:1}
+.connexion>.pastille{grid-column:2;grid-row:1/3;justify-self:end}
+.etat-vide{display:grid;place-items:center;gap:6px;padding:20px 16px;border-radius:14px;text-align:center;background:var(--m1-fond-doux);box-shadow:inset 0 0 0 1px var(--ring);color:var(--tx2);font-size:14px;line-height:21px}
+.etat-vide .i{width:26px;height:26px;color:var(--m1-ok-texte)}
+.avertissement-codes{display:flex;align-items:flex-start;gap:12px;padding:12px 14px;border-radius:14px;background:var(--m1-att-fond);color:var(--m1-att-texte);box-shadow:inset 0 0 0 1.5px var(--m1-att-point);font-size:13.5px;line-height:20px}
+.avertissement-codes .i{width:20px;height:20px;margin-top:1px}
+.avertissement-codes p{margin:0}
+.avertissement-codes b{font-weight:700}
+
+/* ------------------------------------------------------------------ 6. courrier recommandé : une feuille A4 posée sur la page */
+body.document{background:var(--m1-fond-gris);background-color:var(--bg)}
+.table-de-lecture{display:grid;justify-items:center;gap:16px;padding:28px 16px 48px}
+.feuille{--papier:#FFFFFF;--encre:#1B2430;--encre2:#4A5563;--filet:#CBD2DA;width:min(794px,100%);box-sizing:border-box;padding:56px 64px;border-radius:4px;background:var(--papier);color:var(--encre);box-shadow:0 0 0 1px rgba(16,24,40,.14),0 24px 48px -24px rgba(16,24,40,.45);font:14px/22px var(--f-b);min-width:0}
+.feuille *{box-sizing:border-box}
+.feuille__haut{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:12px 24px;padding-bottom:18px;border-bottom:2px solid var(--encre)}
+.feuille__marque{display:flex;align-items:center;gap:10px;font:700 20px/1 var(--f-d);color:var(--encre)}
+.feuille__marque .logo{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:#0A6B4F;color:#FFFFFF;font-size:19px}
+.feuille__editeur{margin:0;font-size:12px;line-height:18px;color:var(--encre2);text-align:right}
+.feuille__recommande{display:inline-block;margin:0 0 6px;padding:3px 10px;border:1.5px solid var(--encre);border-radius:4px;font:700 11.5px/16px var(--f-b);letter-spacing:.08em;text-transform:uppercase;color:var(--encre)}
+.feuille__adresse{display:grid;gap:0;margin:26px 0 0 auto;width:min(340px,100%);font-style:normal;font-size:14px;line-height:21px;color:var(--encre)}
+.feuille__adresse b{font-weight:700}
+.feuille__lieu{margin:20px 0 0;font-size:13px;color:var(--encre2)}
+.feuille__objet{margin:18px 0 14px;font:700 16px/24px var(--f-b);color:var(--encre)}
+.feuille p{margin:0 0 12px;color:var(--encre)}
+.feuille__code{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:16px 24px;margin:18px 0;padding:18px 22px;border:2px solid var(--encre);border-radius:10px}
+.feuille__code-texte{display:grid;gap:4px}
+.feuille__code-nom{font:700 11.5px/16px var(--f-b);letter-spacing:.08em;text-transform:uppercase;color:var(--encre2)}
+.feuille__code-valeur{font:700 28px/34px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.12em;color:var(--encre);overflow-wrap:anywhere}
+.feuille__code-note{font-size:12.5px;line-height:18px;color:var(--encre2)}
+.feuille__qr{display:grid;place-items:center;padding:6px;background:#FFFFFF;border:1px solid var(--filet)}
+.feuille__qr svg{display:block;width:112px;height:112px}
+.feuille__bas{margin-top:22px;padding-top:14px;border-top:1px solid var(--filet);font-size:11.5px;line-height:17px;color:var(--encre2)}
+.feuille__bas b{color:var(--encre)}
+.feuille__bas p{margin:0 0 6px;color:var(--encre2)}
+.feuille a{color:var(--encre);text-underline-offset:3px}
+@media (max-width:640px){
+  .table-de-lecture{padding:16px 10px 32px}
+  .feuille{padding:26px 20px}
+  .feuille__editeur{text-align:left}
+  .feuille__adresse{margin-left:0}
+  .feuille__code{grid-template-columns:minmax(0,1fr)}
+  .feuille__code-valeur{font-size:22px;line-height:28px}
+  .feuille__qr{justify-self:start}
+}
+
+/* ------------------------------------------------------------------ 7. e-mails : une boîte de réception, un message */
+.courriel-page{display:grid;justify-items:center;padding:28px 16px 48px;gap:16px}
+.courriel{width:min(680px,100%);display:grid;gap:0;border-radius:18px;background:var(--sf);box-shadow:var(--m1-ombre),0 24px 48px -28px rgba(16,24,40,.28);overflow:hidden;min-width:0}
+.courriel__tete{display:grid;gap:8px;padding:20px 28px;background:var(--m1-fond-doux);box-shadow:inset 0 -1px 0 0 var(--m1-trait)}
+.courriel__objet{margin:0;font:700 19px/26px var(--f-b);letter-spacing:-.01em;color:var(--tx)}
+.courriel__meta{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 12px;margin:0;font-size:13px;line-height:19px;color:var(--tx2)}
+.courriel__meta dt{font-weight:600;color:var(--tx)}
+.courriel__meta dd{margin:0;overflow-wrap:anywhere}
+.courriel__corps{display:grid;gap:14px;padding:28px;font-size:15px;line-height:24px;color:var(--tx);min-width:0}
+.courriel__corps p{margin:0}
+.courriel__marque{display:flex;align-items:center;gap:10px;font:700 18px/1 var(--f-d);color:var(--tx)}
+.courriel__marque .logo{display:grid;place-items:center;width:32px;height:32px;border-radius:9px;background:var(--p700);color:#FFFFFF;font-size:18px}
+.courriel__lien{margin:4px 0}
+.courriel__lien .bouton{width:fit-content}
+.courriel__encart{display:grid;gap:4px;padding:14px 16px;border-radius:14px;background:var(--m1-fond-doux);box-shadow:inset 0 0 0 1px var(--ring);font-size:14px;line-height:21px}
+.courriel__encart b{font-weight:650}
+.courriel__encart--alerte{background:var(--m1-att-fond);color:var(--m1-att-texte);box-shadow:inset 0 0 0 1.5px var(--m1-att-point)}
+.courriel__liste{display:grid;gap:6px;margin:0;padding:0 0 0 20px;font-size:15px;line-height:23px}
+.courriel__pj{display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:12px;background:var(--m1-fond-gris);font-size:14px;line-height:20px;font-weight:600;color:var(--tx);width:fit-content;max-width:100%}
+.courriel__pj .i{color:var(--tx2)}
+.courriel__pied{padding:16px 28px 20px;background:var(--m1-fond-doux);box-shadow:inset 0 1px 0 0 var(--m1-trait);font-size:12.5px;line-height:19px;color:var(--tx2)}
+.courriel__pied p{margin:0}
+.courriel__pied a{color:var(--tx2);text-underline-offset:3px}
+.courriel__lien-brut{font:600 13px/20px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--tx2);overflow-wrap:anywhere}
+@media (max-width:640px){
+  .courriel-page{padding:16px 10px 32px}
+  .courriel__tete,.courriel__corps{padding:20px 18px}
+  .courriel__pied{padding:14px 18px 18px}
+  .courriel__objet{font-size:17px;line-height:24px}
+}
+
+/* ------------------------------------------------------------------ 8. pages légales et d'aide, dans l'espace public */
+.pub-centre--legal{max-width:980px;gap:16px}
+.legal{display:grid;gap:22px;padding:34px 40px;border-radius:22px;background:var(--sf);box-shadow:var(--m1-ombre),0 24px 48px -28px rgba(16,24,40,.28);min-width:0}
+.legal__tete{display:grid;gap:10px}
+.legal__titre{margin:0;font-size:30px;line-height:36px;font-weight:700;letter-spacing:-.03em;color:var(--tx)}
+.legal__version{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0;font-size:13.5px;line-height:20px;color:var(--tx2)}
+.legal__actions{display:flex;flex-wrap:wrap;gap:10px}
+.legal__sommaire{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.legal__sommaire a{display:inline-block;padding:6px 12px;border-radius:999px;background:var(--m1-fond-gris);font-size:13px;line-height:18px;font-weight:600;color:var(--tx);text-decoration:none}
+.legal__bloc{display:grid;gap:10px;padding-top:20px;border-top:1px solid var(--m1-trait);min-width:0}
+.legal__bloc:first-of-type{border-top:0;padding-top:0}
+.legal__bloc-titre{display:flex;align-items:center;gap:10px;margin:0;font-size:19px;line-height:26px;font-weight:700;letter-spacing:-.015em;color:var(--tx)}
+.legal__bloc-titre .i{width:22px;height:22px;color:var(--m1-accent-texte)}
+.legal p{margin:0;font-size:14.5px;line-height:23px;color:var(--tx)}
+.legal p.legal__gris{color:var(--tx2);font-size:13.5px;line-height:21px}
+.legal ul,.legal ol{display:grid;gap:6px;margin:0;padding:0 0 0 20px;font-size:14.5px;line-height:23px;color:var(--tx)}
+.legal ul.legal__nu{list-style:none;padding:0}
+.legal a{color:var(--m1-accent-texte);font-weight:600;text-underline-offset:3px}
+.legal details{border-radius:14px;background:var(--m1-fond-doux);box-shadow:inset 0 0 0 1px var(--ring);min-width:0}
+.legal summary{display:flex;align-items:center;gap:10px;padding:14px 16px;cursor:pointer;font-size:14.5px;line-height:21px;font-weight:650;color:var(--tx);list-style:none}
+.legal summary::-webkit-details-marker{display:none}
+.legal summary:focus-visible{outline:2px solid var(--p500);outline-offset:2px;border-radius:14px}
+.legal summary::after{content:'';margin-left:auto;width:8px;height:8px;border-right:2px solid var(--tx2);border-bottom:2px solid var(--tx2);transform:rotate(45deg);flex:none}
+.legal details[open]>summary::after{transform:rotate(-135deg)}
+.legal details>.legal__corps{display:grid;gap:10px;padding:0 16px 16px}
+.legal__donnees{display:grid;gap:0;margin:0;padding:0;list-style:none}
+.legal__donnees li{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.2fr) minmax(0,.7fr) minmax(0,1.3fr);gap:4px 16px;padding:12px 0;border-top:1px solid var(--m1-trait);font-size:13.5px;line-height:20px;color:var(--tx)}
+.legal__donnees li:first-child{border-top:0}
+.legal__donnees .legal__donnees-nom{font-weight:650}
+.legal__donnees .legal__etiq{display:none;font-size:11.5px;line-height:16px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--tx2)}
+.a-remplir{display:inline;padding:1px 6px;border-radius:6px;background:var(--m1-att-fond);color:var(--m1-att-texte);box-shadow:inset 0 0 0 1px var(--m1-att-point);font-weight:600;white-space:normal}
+.versions{display:grid;gap:0;margin:0;padding:0;list-style:none}
+.versions__ligne{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:4px 16px;padding:12px 0;border-top:1px solid var(--m1-trait)}
+.versions__ligne:first-child{border-top:0}
+.versions__nom{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:14.5px;line-height:21px;font-weight:650;color:var(--tx)}
+.versions__detail{font-size:13px;line-height:19px;color:var(--tx2)}
+.tuiles-aide{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.tuile-aide{display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 14px;align-items:start;padding:16px 18px;border-radius:16px;background:var(--m1-fond-doux);box-shadow:inset 0 0 0 1px var(--ring)}
+.tuile-aide__icone{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:var(--m1-accent-fond);color:var(--m1-accent-texte)}
+.tuile-aide__icone .i{width:22px;height:22px}
+.tuile-aide__nom{margin:0;font-size:15px;line-height:22px;font-weight:650;color:var(--tx)}
+.tuile-aide__texte{margin:2px 0 0;font-size:13.5px;line-height:20px;color:var(--tx2)}
+.contact{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.contact__carte{display:grid;gap:4px;padding:16px 18px;border-radius:16px;background:var(--m1-accent-fond);box-shadow:inset 0 0 0 1.5px var(--m1-accent-trait)}
+.contact__nom{margin:0;display:flex;align-items:center;gap:8px;font-size:13px;line-height:18px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--m1-accent-texte)}
+.contact__valeur{margin:0;font-size:15px;line-height:23px;font-weight:600;color:var(--tx)}
+@media (max-width:760px){
+  .legal{padding:24px 18px;border-radius:20px}
+  .legal__titre{font-size:25px;line-height:31px}
+  .legal__donnees li{grid-template-columns:minmax(0,1fr)}
+  .legal__donnees .legal__etiq{display:block}
+  .tuiles-aide,.contact{grid-template-columns:minmax(0,1fr)}
+  .versions__ligne{grid-template-columns:minmax(0,1fr)}
+}
+
+/* ------------------------------------------------------------------ 9. divers */
+.changements{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.changements li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:0 12px;align-items:start;padding:10px 12px;border-radius:12px;background:var(--m1-fond-doux);box-shadow:inset 0 0 0 1px var(--ring);font-size:14px;line-height:21px;color:var(--tx)}
+.changements .i{width:20px;height:20px;margin-top:1px;color:var(--m1-accent-texte)}
+.liens-ligne{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;font-size:13.5px;line-height:20px}
+.liens-ligne a{color:var(--m1-accent-texte);font-weight:600;text-underline-offset:3px}
+.info-courte{display:grid;gap:6px;padding:12px 14px;border-radius:12px;background:var(--m1-fond-doux);box-shadow:inset 0 0 0 1px var(--ring);font-size:12.5px;line-height:19px;color:var(--tx2)}
+.info-courte p{margin:0}
+.info-courte b{color:var(--tx);font-weight:650}
+.info-courte a{color:var(--tx2);text-underline-offset:3px}
+.pub-carte--large{width:100%}
+.fenetre__corps{display:grid;gap:14px;min-width:0}
+
+/* correctif : l'icône de la règle reste alignée sur la première ligne */
+.regles-voie li{align-items:flex-start}
+
+/* corps de texte d'une carte publique */
+.pub-corps{margin:0;font-size:15px;line-height:24px;color:var(--tx)}
+.pub-corps+.pub-corps{margin-top:2px}
+.pub-corps b{font-weight:650}
+
+/* correctif : les listes de pages légales gardent leur mise en forme propre */
+.legal ul.legal__sommaire{display:flex;flex-wrap:wrap;gap:8px;padding:0}
+.legal ul.legal__donnees,.legal ul.versions{display:grid;gap:0;padding:0}
+.legal ul.legal__donnees li,.legal ul.versions li{list-style:none}
+
+/* les champs à remplir sur une feuille blanche gardent leurs couleurs claires, même en mode sombre */
+.feuille .a-remplir{background:#FFF4D6;color:#7A4B00;box-shadow:inset 0 0 0 1px #D9A21B}

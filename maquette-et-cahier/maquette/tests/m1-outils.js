@@ -3,17 +3,19 @@
    personne, et le compteur des appels au serveur (window.__piliqi.compteur), que chaque geste d'affichage doit laisser à zéro. */
 const { chromium } = require('playwright');
 const MOT_DE_PASSE = 'PILIQI-demo-2027';
-async function ouvrir(fichier, largeur = 1280, schema = 'light') {
+async function ouvrir(fichier, largeur = 1280, schema = 'light', avant = null) {
   const navigateur = await chromium.launch();
-  const page = await navigateur.newPage({ viewport: { width: largeur, height: 900 }, colorScheme: schema });
+  const contexte = await navigateur.newContext({ viewport: { width: largeur, height: 900 }, colorScheme: schema });
+  const page = await contexte.newPage();
   const erreurs = [], reussis = [];
   page.on('pageerror', e => erreurs.push('pageerror : ' + e.message));
   page.on('console', m => { if (m.type() === 'error') erreurs.push('console : ' + m.text()); });
+  if (avant !== null) await avant(page);
   await page.goto('file://' + fichier + '?test=1');
   await page.evaluate(() => Demonstration.prete());
   const attendre = () => page.waitForFunction(() => !document.body.hasAttribute('data-occupe'), null, { timeout: 8000 });
   const outils = {
-    page, erreurs, reussis, MOT_DE_PASSE,
+    page, erreurs, reussis, MOT_DE_PASSE, contexte,
     expect: (cond, msg) => { if (cond) reussis.push(msg); else erreurs.push('ÉCHEC : ' + msg); },
     step: async (nom, fn) => { try { await fn(); } catch (e) { erreurs.push(nom + ' : ' + e.message); } },
     /** Connecte la personne d'aujourd'hui `cle` et affiche `route` (un geste d'affichage). */

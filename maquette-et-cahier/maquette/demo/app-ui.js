@@ -200,10 +200,62 @@ function openPop(html, anchor, cls = '') {
 const bulleInfo = (texte, lab, cls = '') => texte ? `<button type="button" class="fi-bulle${cls ? ' ' + cls : ''}" data-a="bulle" data-t="${esc(texte)}" aria-expanded="false" aria-label="${esc('En savoir plus : ' + lab)}">${hi('info', 16)}</button>` : '';
 function openModal(title, body, foot = '', cls = '') {
   $('#modal').innerHTML = `<div class="ov" data-a="mclose-bg"><div class="mod ${cls}" role="dialog" aria-modal="true" aria-label="${esc(title)}"><div class="mh"><h2>${title}</h2><button class="ib" data-a="mclose" aria-label="Fermer">${ic('x')}</button></div><div class="mb">${body}</div>${foot ? `<div class="mf">${foot}</div>` : ''}</div></div>`;
-  const f = $('#modal [autofocus]') || $('#modal input:not([type=hidden]),#modal textarea,#modal select');
-  if (f) setTimeout(() => f.focus(), 30);
 }
 function closeModal() { $('#modal').innerHTML = ''; }
+/* ------------------------------------------------------------------ les fenêtres au clavier
+   Une seule règle pour toute fenêtre de #modal, quel que soit l'écran qui l'écrit (openModal, fiModal, fenetreSimple,
+   fenetreDeMotDePasse, la fenêtre des droits…) : à son ouverture, le focus va au premier champ, sinon au premier bouton ;
+   Tab et Maj+Tab tournent dans la fenêtre sans en sortir ; Échap la ferme par son bouton « Annuler » ou « Fermer », sauf
+   pendant l'envoi d'un geste (la demande en cours se termine d'abord) ; à sa fermeture, le focus revient au bouton qui l'a
+   ouverte, ou, quand celui-ci n'existe plus (la page s'est affichée de nouveau), au titre de la page. */
+const FOCALISABLES_D_UNE_FENETRE = 'a[href], button:not([disabled]), input:not([type="hidden"]):not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
+const CHAMPS_D_UNE_FENETRE = 'input:not([type="hidden"]):not([type="checkbox"]):not([type="radio"]):not([type="file"]):not([disabled]), select:not([disabled]), textarea:not([disabled])';
+let dernierFocusHorsDeLaFenetre = null;
+let fenetreActive = false;
+let ouvreurDeLaFenetre = null;
+const fenetreEstOuverte = () => $('#modal').childElementCount > 0;
+const estVisible = e => e.getClientRects().length > 0 && !e.closest('[hidden]');
+/** Les éléments où Tab s'arrête dans la fenêtre, dans l'ordre : un groupe de boutons radio n'en compte qu'un (le coché, sinon le premier). */
+function arretsDeLaFenetre() {
+  return [...$('#modal').querySelectorAll(FOCALISABLES_D_UNE_FENETRE)].filter(e => {
+    if (!estVisible(e)) return false;
+    if (e.type !== 'radio') return true;
+    const groupe = [...$('#modal').querySelectorAll('input[type="radio"]')].filter(r => r.name === e.name && r.form === e.form && !r.disabled);
+    const coche = groupe.find(r => r.checked);
+    return coche ? coche === e : groupe[0] === e;
+  });
+}
+function focaliserLaFenetre() {
+  const fenetre = $('#modal [role="dialog"], #modal [role="alertdialog"]') || $('#modal');
+  const depart = fenetre.querySelector('[autofocus]') || [...fenetre.querySelectorAll(CHAMPS_D_UNE_FENETRE)].find(estVisible) || arretsDeLaFenetre().find(e => e.tagName === 'BUTTON');
+  if (depart) depart.focus({ preventScroll: true });
+}
+function rendreLeFocusALaPage() {
+  const ouvreur = ouvreurDeLaFenetre;
+  ouvreurDeLaFenetre = null;
+  if (ouvreur && ouvreur.isConnected && estVisible(ouvreur)) { ouvreur.focus({ preventScroll: true }); return; }
+  const titre = document.querySelector('main h1');
+  if (titre) { titre.setAttribute('tabindex', '-1'); titre.focus({ preventScroll: true }); }
+}
+/** Échap : la fenêtre se ferme comme par son bouton de fermeture, sauf pendant l'envoi d'un geste. */
+function fermerLaFenetreAuClavier() {
+  if (gestesEnCours > 0) return;
+  const bouton = $('#modal [data-a="m1fermerfenetre"], #modal [data-a="mclose"]');
+  if (bouton) bouton.click(); else closeModal();
+}
+function tournerDansLaFenetre(e) {
+  const arrets = arretsDeLaFenetre();
+  e.preventDefault();
+  if (arrets.length === 0) return;
+  const actif = document.activeElement, rang = arrets.indexOf(actif);
+  if (rang === -1) arrets[e.shiftKey ? arrets.length - 1 : 0].focus();
+  else arrets[(rang + (e.shiftKey ? arrets.length - 1 : 1)) % arrets.length].focus();
+}
+new MutationObserver(() => {
+  const ouverte = fenetreEstOuverte();
+  if (ouverte && !fenetreActive) { fenetreActive = true; ouvreurDeLaFenetre = dernierFocusHorsDeLaFenetre; }
+  if (ouverte) { if (!$('#modal').contains(document.activeElement)) focaliserLaFenetre(); } else if (fenetreActive) { fenetreActive = false; rendreLeFocusALaPage(); }
+}).observe($('#modal'), { childList: true });
 /* Les messages de #toasts sont ceux du compte qui regarde (D8 du second contrôle) : quand le compte de la session
    change, par n'importe quel chemin (« Qui regarde », une étape du parcours guidé, « Réinitialiser »), ceux du compte
    d'avant s'effacent avant le premier rendu ou le premier message du compte d'après. render(), toast() et fiNotify()
@@ -297,7 +349,8 @@ function paletteItems() {
   return it;
 }
 let PAL = [], PALI = 0;
-const pnorm = x => x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+/** L'unique pliage des recherches de la maquette : celui de la fonction SQL sans_casse_ni_accents de PILIQI (base/recherche.js). */
+const pnorm = Recherche.sansCasseNiAccents;
 function renderPal(q) {
   const toks = pnorm(q || '').split(/\s+/).filter(Boolean);
   PAL = paletteItems().filter(x => { const h = pnorm(x.l + ' ' + x.s); return toks.every(t => h.includes(t)); }).slice(0, 12); PALI = 0;
@@ -494,7 +547,8 @@ ecouter(document, 'input', aiguillage(e => { const t = e.target.closest('[data-i
 ecouter(document, 'change', aiguillage(e => { const t = e.target.closest('[data-c]'); if (t && CH[t.dataset.c]) lancer(CH[t.dataset.c], t, e); }));
 ecouter(document, 'keydown', aiguillage(e => {
   if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); A.palette(); }
-  if (e.key === 'Escape') { closePop(); closeModal(); closeNav(); }
+  if (e.key === 'Escape') { closePop(); closeNav(); if (fenetreEstOuverte()) { e.preventDefault(); fermerLaFenetreAuClavier(); } }
+  if (e.key === 'Tab' && fenetreEstOuverte()) tournerDansLaFenetre(e);
   if (e.target.id === 'palq' && (e.key === 'ArrowDown' || e.key === 'ArrowUp') && PAL.length) {
     e.preventDefault(); PALI = (PALI + (e.key === 'ArrowDown' ? 1 : PAL.length - 1)) % PAL.length;
     document.querySelectorAll('#palres .pr').forEach((b, i) => b.classList.toggle('on', i === PALI));
@@ -505,6 +559,7 @@ ecouter(document, 'keydown', aiguillage(e => {
 /* info-bulles du graphique */
 ecouter(document, 'pointerover', affichage(e => showTip(e.target.closest('.bc'))));
 ecouter(document, 'focusin', affichage(e => showTip(e.target.closest('.bc'))));
+ecouter(document, 'focusin', affichage(e => { if (!e.target.closest('#modal')) dernierFocusHorsDeLaFenetre = e.target; }));
 ecouter(document, 'pointerout', affichage(e => { if (e.target.closest('.bc')) hideTip(e.target.closest('.chart')); }));
 function showTip(bc) {
   if (!bc) return;

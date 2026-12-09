@@ -108,8 +108,6 @@ function fiModal(o) {
   const body = o.f ? `<form data-f="${o.f}" id="${id}" class="fi-form" novalidate>${Object.entries(o.hid || {}).map(([k, v]) => fx.hid(k, v)).join('')}${o.body || ''}</form>` : (o.body || '');
   $('#modal').innerHTML = `<div class="ov" data-a="mclose-bg"><div class="mod fi-mod ${o.w || 'w2'} ${o.icon ? 'conf' : ''}" role="dialog" aria-modal="true" aria-label="${esc(o.h.replace(/<[^>]+>/g, ''))}"><div class="mh">${o.icon ? `<div style="width:100%">${head}</div>` : head}<button class="ib" data-a="mclose" aria-label="Fermer" style="${o.icon ? 'position:absolute;right:16px;top:16px' : ''}">${hi('x', 20)}</button></div>${o.d ? `<p class="mdesc">${o.d}</p>` : ''}${body ? `<div class="mb">${body}</div>` : '<div style="height:24px"></div>'}<div class="mf">${foot}</div></div></div>`;
   const m = $('#modal .mod'); if (o.icon) m.style.position = 'relative';
-  const fo = $('#modal [autofocus]') || $('#modal form input:not([type=hidden]):not([type=checkbox]):not([type=radio]):not([type=file]),#modal form select,#modal form textarea');
-  if (fo) setTimeout(() => fo.focus(), 30);
 }
 /* confirmation (requiresConfirmation de Filament) */
 function fiConfirm(o) { fiModal(Object.assign({ w: 'sm', icon: o.icon || 'h-ok', submit: o.submit || 'Confirmer' }, o)); }
@@ -126,7 +124,7 @@ function fiTable(o) {
   const tb = (o.h || o.acts || o.search) ? `<div class="tb"><div class="hd">${o.h ? `<h3>${o.h}</h3>` : ''}${o.d ? `<p class="xs" style="margin:2px 0 0;color:var(--tx3);font-size:14px">${o.d}</p>` : ''}</div>${o.acts ? `<div class="ha">${o.acts}</div>` : ''}${o.search ? `<label class="srch">${hi('search', 20)}<input type="search" placeholder="Rechercher" aria-label="Rechercher" data-i="fisearch"></label>` : ''}${o.filters ? `<button type="button" class="ib" title="Filtres" aria-label="Filtres" data-a="fifilt">${hi('funnel', 20)}</button>` : ''}</div>` : '';
   if (!rows.length) return `<div class="fi-ta"${o.id ? ` id="${o.id}"` : ''}>${tb}<div class="em"><span class="ico">${hi(o.eicon || 'x', 24)}</span><h4>${o.empty || 'Aucun résultat'}</h4>${o.emptyD ? `<p>${o.emptyD}</p>` : ''}</div></div>`;
   const th = cols.map(c => `<th class="${c.c || ''}">${c.h}</th>`).join('') + (o.ra ? '<th><span class="sr">Actions</span></th>' : '');
-  const tr = rows.map((r, i) => `<tr${o.rowCls ? ` class="${o.rowCls(r) || ''}"` : ''} data-s="${esc((o.key ? o.key(r) : cols.map(c => (typeof c.s === 'function' ? c.s(r) : '')).join(' ')).toLowerCase())}">${cols.map(c => `<td class="${c.c || ''}">${c.k(r, i)}</td>`).join('')}${o.ra ? `<td><div class="ra">${o.ra(r, i)}</div></td>` : ''}</tr>`).join('');
+  const tr = rows.map((r, i) => `<tr${o.rowCls ? ` class="${o.rowCls(r) || ''}"` : ''}${o.rowAttr ? ' ' + o.rowAttr(r) : ''} data-s="${esc((o.key ? o.key(r) : cols.map(c => (typeof c.s === 'function' ? c.s(r) : '')).join(' ')).toLowerCase())}">${cols.map(c => `<td class="${c.c || ''}">${c.k(r, i)}</td>`).join('')}${o.ra ? `<td><div class="ra">${o.ra(r, i)}</div></td>` : ''}</tr>`).join('');
   const n = rows.length;
   const ft = o.foot === false ? '' : `<div class="ft"><span>Affichage de 1 à ${n} sur ${n} résultat${n > 1 ? 's' : ''}</span>${o.per ? `<label style="display:flex;align-items:center;gap:8px">par page <span class="fi-in" style="display:inline-flex"><select aria-label="Par page"><option>${o.per}</option></select></span></label>` : ''}</div>`;
   return `<div class="fi-ta"${o.id ? ` id="${o.id}"` : ''}>${tb}<div class="tw"><table><thead><tr>${th}</tr></thead><tbody>${tr}</tbody></table></div>${ft}</div>`;
@@ -275,7 +273,7 @@ function viewSoc(r) {
   const p = qui(), d = p.d;
   if (societeSansDossierM1()) return viewSansDossierM1(r);
   if (!realSoc(d)) return ecranDuModule1(r) || viewSocProp(r);
-  if (!peutAdministrer()) return fiPage('Accès refusé', fiSec('', '<p>Votre compte n’ouvre que votre établissement.</p>'));
+  if (!peutAdministrer()) return pageNonOuverte();
   if (r.v === 'acc') return pgSocDash(d, r);
   if (r.v === 's') {
     switch (r.t) {
@@ -299,4 +297,5 @@ function viewSoc(r) {
   const out = viewSocProp(r);
   return fiProp('<b>Écran proposé</b> par le cahier des charges de l’espace cabinet : il n’existe pas encore dans PILIQI.') + out;
 }
-const fi403 = () => fiPage('Accès refusé', fiSec('', '<p>Cette page n’est pas ouverte à votre compte.</p>'));
+/** Un écran de l'espace courant que le compte n'ouvre pas : la page d'un écran non ouvert (page.pas_ouverte), jamais « Accès refusé ». */
+const fi403 = () => pageNonOuverte();

@@ -15,7 +15,7 @@ const { chromium } = require('playwright');
       const res = await page.evaluate(async ([per, g, t]) => { await Pont.regarder(per); S.route[per] = { v: 'm', g, t }; S.tourOpen = false; closeModal(); render(); const m = document.querySelector('main'); return { txt: m.innerText, h1: (m.querySelector('h1') || {}).textContent, side: document.querySelector('aside, .side, nav') ? 1 : 0, rows: [...m.querySelectorAll('[data-a="go"][data-r]')].map(x => x.dataset.r).filter(r => /"x":/.test(r)).slice(0, 2) }; }, [per, g, t]);
       n++;
       if (/undefined|NaN|\[object Object\]|Écran indisponible|Infinity/.test(res.txt)) errs.push(cur + ' texte suspect : ' + (res.txt.match(/.{0,60}(undefined|NaN|\[object Object\]|Écran indisponible|Infinity).{0,60}/) || [''])[0]);
-      if (res.h1 === 'Accès refusé') (refus[per] = refus[per] || []).push(t);
+      if (res.h1 === 'Cette page n’est pas ouverte à votre compte.') (refus[per] = refus[per] || []).push(t);
       for (const r of res.rows) {
         cur = per + '/' + g + '/' + t + ' fiche ' + r;
         const tx = await page.evaluate(r => { S.route[S.per] = JSON.parse(r); render(); return document.querySelector('main').innerText; }, r);
@@ -31,7 +31,7 @@ const { chromium } = require('playwright');
     if (/undefined|NaN|\[object Object\]|Infinity/.test(tx)) errs.push(cur + ' texte suspect : ' + (tx.match(/.{0,60}(undefined|NaN|\[object Object\]|Infinity).{0,60}/) || [''])[0]);
   }
   console.log(n + ' écrans ouverts');
-  console.log('Accès refusé :', JSON.stringify(refus));
+  console.log('Écrans non ouverts :', JSON.stringify(refus));
   const size = await page.evaluate(() => JSON.stringify(S).length);
   console.log('taille de l’état : ' + Math.round(size / 1024) + ' Ko');
   console.log(errs.length ? errs.join('\n') : 'aucune erreur');

@@ -76,15 +76,20 @@ const tuilesDActivites = (e, o = {}) => ACTIVITES_M1.map(a => {
 
 /* ------------------------------------------------------------------ la liste des établissements */
 /** « Fermer l'établissement » et « Rouvrir l'établissement », chacun seulement quand la garde de son geste le permet. */
-function entreesDeFermeture(e, gestes) {
-  return (gestes.includes('etablissement.fermer') ? `<button type="button" class="menu-gestes__geste menu-gestes__geste--attention" role="menuitem" data-a="m1fermer" data-uuid="${e.uuid}">${hi('lock', 16)}Fermer l’établissement</button>` : '')
-    + (gestes.includes('etablissement.rouvrir') ? `<button type="button" class="menu-gestes__geste" role="menuitem" data-a="m1rouvrir" data-uuid="${e.uuid}">${hi('uturn', 16)}Rouvrir l’établissement</button>` : '');
+function entreesDuMenuM1(e, gestes) {
+  const entree = (action, libelle, icone, ton = '') => `<button type="button" class="menu-gestes__geste${ton}" role="menuitem" data-a="${action}" data-uuid="${e.uuid}">${hi(icone, 16)}${libelle}</button>`;
+  const ouvert = e.statut === 'actif', accesATous = gestes.includes('etablissement.modifier.code'), cede = estCedeM1(e);
+  return (ouvert && accesATous && !cede ? entree('m1siret', 'Changer de SIRET', 'pin') : '')
+    + (ouvert && accesATous && !cede && !estPrincipalM1(e) ? entree('m1principal', 'Indiquer comme principal', 'store') : '')
+    + (gestes.includes('etablissement.fermer') ? entree('m1fermer', 'Fermer l’établissement', 'lock', ' menu-gestes__geste--attention') : '')
+    + (gestes.includes('etablissement.rouvrir') ? entree('m1rouvrir', 'Rouvrir l’établissement', 'uturn') : '')
+    + (qui().role === 'prop' && !cede ? entree('m1ceder', 'Céder l’établissement', 'lock', ' menu-gestes__geste--attention') : '');
 }
 const menuDeGestesM1 = (nom, entrees) => (entrees ? `<details class="menu-gestes"><summary class="menu-gestes__bouton" aria-label="Autres gestes : ${esc(nom)}" aria-haspopup="menu">${hi('ellipsis', 18)}</summary><div class="menu-gestes__liste" role="menu">${entrees}</div></details>` : '');
 function carteEtablissement(e) {
   const ouvert = e.statut === 'actif';
-  const marques = pastille(ouvert ? 'ok' : 'attention', ouvert ? 'Ouvert' : e.motif_fermeture === 'cessation' ? 'Fermé définitivement' : 'Fermé temporairement') + pastille('info', territoireDe(e), { icone: 'pin' }) + (e.est_etablissement_principal === true ? pastille('accent', 'Établissement principal', { icone: 'check' }) : '');
-  const entrees = entreesDeFermeture(e, Autorisations.gestesSurLEtablissement(e.uuid));
+  const marques = pastille(ouvert ? 'ok' : 'attention', ouvert ? 'Ouvert' : e.motif_fermeture === 'cessation' ? 'Fermé définitivement' : 'Fermé temporairement') + pastille('info', territoireDe(e), { icone: 'pin' }) + (estPrincipalM1(e) ? pastille('accent', 'Établissement principal', { icone: 'check' }) : '') + (estCedeM1(e) ? pastille('attention', 'Cession enregistrée') : '');
+  const entrees = entreesDuMenuM1(e, Autorisations.gestesSurLEtablissement(e.uuid));
   const activites = activitesCochees(e).map(a => `<span class="activite activite--${a.classe}"><span class="activite__icone">${hi(a.icone, 14)}</span>${a.nom}</span>`).join('');
   return `<article class="carte-etab" aria-label="${esc(e.nom)}" data-uuid="${e.uuid}" data-statut="${ouvert ? 'ouvert' : 'ferme'}" data-territoire="${e.territoire}" data-s="${esc(pnorm([e.nom, e.code, e.siret, e.ville, e.code_commune].join(' ')))}">
     <div class="carte-etab__tete"><span class="code-etab" aria-label="Code ${esc(e.code)}">${esc(e.code)}</span><div class="carte-etab__titres"><h2 class="carte-etab__nom">${esc(e.nom)}</h2><p class="carte-etab__lieu">${hi('pin', 14)}${lieuDe(e)}</p><div class="carte-etab__marques">${marques}</div></div></div>
@@ -123,7 +128,16 @@ A.m1filtre = affichage((ds, el) => {
 I.m1recherche = affichage(el => { filtreCourant.q = pnorm(el.value.trim()); appliquerLesFiltres(); });
 
 /* ------------------------------------------------------------------ la fiche d'un établissement */
-const pasOuverte = () => pageM1(`<div class="alerte alerte--danger" role="alert">${hi('warn', 20)}<div class="alerte__texte"><p>${esc(Messages.texte('page.introuvable', {}))}</p></div></div>`);
+/**
+ * Les deux pages d'un écran qu'un compte n'ouvre pas (décision de l'éditeur du 08/12/2026 ; ecrans.md). Aucune ne
+ * s'intitule « Accès refusé », et elles ne se confondent jamais :
+ * - pageIntrouvable() : un établissement, un compte ou une entrée hors de la portée du compte, d'une autre société ou
+ *   qui n'existe pas, la même page dans tous ces cas, qui ne dit pas lequel (page.introuvable) ;
+ * - pageNonOuverte() : un écran de l'espace courant que le compte n'a pas le droit d'ouvrir (page.pas_ouverte).
+ */
+const pageDeRefus = (genre, cle) => `<div class="page-m1" data-page="${genre}"><div class="alerte alerte--danger" role="alert">${hi('warn', 20)}<div class="alerte__texte"><h1 class="titre-nu">${esc(Messages.texte(cle, {}))}</h1></div></div></div>`;
+const pageIntrouvable = () => pageDeRefus('introuvable', 'page.introuvable');
+const pageNonOuverte = () => pageDeRefus('pas-ouverte', 'page.pas_ouverte');
 /** Les comptes de membre actifs d'un établissement et les cases que l'activité décochée leur retire (la même règle que le geste). */
 function autorisationsQueRetireraLeDecochage(etab, decochees) {
   const reponse = new Map();
@@ -152,11 +166,11 @@ const initialesDeCompte = nom => nom.split(/[\s.]+/).filter(Boolean).map(m => m[
 
 function pgEtabFiche(uuid) {
   const liste = etablissementsDeLaPorteeM1(), e = liste.find(x => x.uuid === uuid);
-  if (!e) return pasOuverte();
+  if (!e) return pageIntrouvable();
   const ouvert = e.statut === 'actif', p = qui(), proprio = p.role === 'prop', gestes = Autorisations.gestesSurLEtablissement(e.uuid);
   const modifiable = gestes.includes('etablissement.modifier'), codeModifiable = gestes.includes('etablissement.modifier.code'), activitesModifiables = gestes.includes('etablissement.activites');
-  const marques = pastille(ouvert ? 'ok' : 'attention', ouvert ? 'Ouvert' : e.motif_fermeture === 'cessation' ? 'Fermé définitivement' : 'Fermé temporairement') + pastille('info', territoireDe(e), { icone: 'pin' }) + (e.est_etablissement_principal === true ? pastille('accent', 'Établissement principal', { icone: 'check' }) : '');
-  const menu = menuDeGestesM1(e.nom, entreesDeFermeture(e, gestes));
+  const marques = pastille(ouvert ? 'ok' : 'attention', ouvert ? 'Ouvert' : e.motif_fermeture === 'cessation' ? 'Fermé définitivement' : 'Fermé temporairement') + pastille('info', territoireDe(e), { icone: 'pin' }) + (estPrincipalM1(e) ? pastille('accent', 'Établissement principal', { icone: 'check' }) : '') + (estCedeM1(e) ? pastille('attention', 'Cession enregistrée') : '');
+  const menu = menuDeGestesM1(e.nom, entreesDuMenuM1(e, gestes));
   const sirene = e.diffusion_partielle === true ? carteDuRepertoireEnDiffusionPartielleM1(e, gestes.includes('etablissement.modifier.adresse')) : `<section class="carte" aria-labelledby="titre-sirene"><div class="carte__tete"><div><div class="carte__titre">${hi('office', 20)}<h2 class="titre-nu" id="titre-sirene">Répertoire Sirene</h2>${bulleI('L’adresse, la commune et le code postal de l’établissement sont ceux du répertoire Sirene : ils ne se modifient pas ici. Un déménagement passe par un changement de SIRET.', { libelle: 'répertoire Sirene' })}</div><p class="carte__sous-titre">${hi('check', 14)}Vérifié le ${fd((e.etablissement_verifie_le || '').slice(0, 10))}</p></div><span class="marque-verrou">${hi('padlock', 14)}Lecture seule</span></div>
     <ul class="liste-donnees"><li><span>SIRET</span><b class="nombre-fixe">${siretEnClair(e.siret)}</b></li><li><span>Adresse</span><b>${esc(e.adresse || '—')}</b></li><li><span>Code postal et ville</span><b><span class="nombre-fixe">${esc(e.code_postal || '')}</span> ${esc(e.ville)}</b></li><li><span>Code de commune</span><b class="nombre-fixe">${esc(e.code_commune || '—')}</b></li><li><span>Territoire</span><b>${pastille('info', territoireDe(e), { icone: 'pin' })}</b></li><li><span>Code d’activité</span><b>${codeDActiviteM1(e.code_activite, e.nomenclature_activite)}</b></li></ul></section>`;
   const coordonnees = `<section class="carte" aria-labelledby="titre-etab"><div class="carte__titre">${hi('store', 20)}<h2 class="titre-nu" id="titre-etab">Établissement</h2></div>${zoneDAlerte('alerte-modifier')}
@@ -194,13 +208,17 @@ CH.m1compteactivites = affichage(el => {
   if (c) c.textContent = n + (n > 1 ? ' cochées' : ' cochée');
 });
 ecouter(document, 'change', aiguillage(e => { const t = e.target.closest('.tuiles-activites[data-c="m1compteactivites"]'); if (t && t.dataset.c === 'm1compteactivites' && e.target.name === 'activites') CH.m1compteactivites(t, e); }));
-A.m1equipe = affichage(ds => go({ v: 'm', g: Lire.parUuid('etablissements', ds.uuid).code, t: 'equipe', x: ds.uuid }));
+A.m1equipe = affichage(ds => {
+  const e = Lire.parUuid('etablissements', ds.uuid);
+  if (e === null) return ligneDisparueM1();
+  go({ v: 'm', g: e.code, t: 'equipe', x: e.uuid });
+});
 
 /* ------------------------------------------------------------------ les gestes de la fiche */
 const saisieActivites = f => Object.fromEntries(ACTIVITES_M1.map(a => [a.cle, fall(f, 'activites').includes(a.cle)]));
 F.m1modifier = ecrit('etablissement.modifier', f => {
   const e = Lire.parUuid('etablissements', fval(f, 'uuid'));
-  if (e === null) throw new ErreurTechnique('fiche : établissement absent de la portée', { motif: 'ecran' });
+  if (e === null) return ligneDisparueM1();
   const donnees = { etablissement: e.uuid };
   [['nom', 'nom'], ['code', 'code'], ['email', 'email'], ['telephone', 'telephone']].forEach(([champ, nom]) => { if (fval(f, nom) !== (e[champ] || '')) donnees[champ] = fval(f, nom); });
   return { donnees, alerte: 'alerte-modifier' };
@@ -208,7 +226,7 @@ F.m1modifier = ecrit('etablissement.modifier', f => {
 /** L'adresse tapée d'un établissement en diffusion partielle : seuls les champs changés partent au serveur. */
 F.m1adresse = ecrit('etablissement.modifier', f => {
   const e = Lire.parUuid('etablissements', fval(f, 'uuid'));
-  if (e === null) throw new ErreurTechnique('fiche : établissement absent de la portée', { motif: 'ecran' });
+  if (e === null) return ligneDisparueM1();
   const donnees = { etablissement: e.uuid };
   ['adresse', 'complement_adresse', 'code_postal'].forEach(champ => { if (fval(f, champ) !== (e[champ] || '')) donnees[champ] = fval(f, champ); });
   return { donnees, alerte: 'alerte-adresse' };
@@ -216,7 +234,7 @@ F.m1adresse = ecrit('etablissement.modifier', f => {
 let activitesEnAttente = null;
 F.m1activites = ecrit('etablissement.activites', f => {
   const e = Lire.parUuid('etablissements', fval(f, 'uuid'));
-  if (e === null) throw new ErreurTechnique('fiche : établissement absent de la portée', { motif: 'ecran' });
+  if (e === null) return ligneDisparueM1();
   const voulues = saisieActivites(f), decochees = ACTIVITES_M1.filter(a => e[a.cle] === true && !voulues[a.cle]).map(a => a.cle);
   const retraits = autorisationsQueRetireraLeDecochage(e, decochees);
   if (retraits.length > 0) {
@@ -234,7 +252,7 @@ function ouvrirLaFenetreDeRetrait(e, decochees, retraits) {
     <p class="fenetre__texte" id="texte-fenetre">Décocher cette activité retire les autorisations qui en dépendent. Elles sont retirées en même temps que l’enregistrement ; les autres autorisations de ces comptes ne changent pas.</p>
     <section class="retrait" aria-labelledby="titre-retrait"><h3 class="retrait__titre" id="titre-retrait">Autorisations qui seront retirées</h3><ul class="retrait__comptes">${comptes}</ul></section>
     <div class="alerte alerte--info" role="note">${hi('info', 20)}<div class="alerte__texte"><p>Cocher de nouveau l’activité ne les redonne pas : elles se cochent une à une, dans « Rôle et autorisations ».</p></div></div>
-    ${zoneDAlerte('alerte-fenetre')}<div class="fenetre__pied">${boutonM1('Annuler', { a: 'm1fermerfenetre' })}${boutonM1('Décocher et retirer les autorisations', { ton: 'valider', icone: 'check', a: 'm1activitesok' })}</div></section></div>`;
+    ${zoneDAlerte('alerte-fenetre')}<div class="fenetre__pied">${boutonM1('Annuler', { a: 'm1fermerfenetre' })}${boutonM1('Décocher et retirer ces autorisations', { ton: 'valider', icone: 'check', a: 'm1activitesok' })}</div></section></div>`;
 }
 A.m1fermerfenetre = affichage(() => { closeModal(); activitesEnAttente = null; });
 A['m1fermerfenetre-fond'] = affichage((ds, el, e) => { if (e.target === el) A.m1fermerfenetre(); });
@@ -250,17 +268,16 @@ const fenetreDeMotDePasse = (o) => {
     <form data-f="${o.formulaire}" id="f-${o.formulaire}" novalidate><input type="hidden" name="uuid" value="${o.uuid}">${o.champs || ''}
     <div class="champ"><label class="champ__libelle" for="champ-mdp">Votre mot de passe</label><input class="champ__saisie" id="champ-mdp" name="mdp" type="password" autocomplete="current-password" required></div>${zoneDAlerte('alerte-fenetre')}</form>
     <div class="fenetre__pied">${boutonM1('Annuler', { a: 'm1fermerfenetre' })}${boutonM1(o.bouton, { ton: o.ton === 'attention' ? 'principal' : 'principal', submit: 1, form: 'f-' + o.formulaire })}</div></section></div>`;
-  const champ = document.getElementById('champ-mdp'); if (champ) champ.focus();
 };
-A.m1fermer = affichage(ds => { const e = Lire.parUuid('etablissements', ds.uuid); closePop(); fenetreDeMotDePasse({ uuid: e.uuid, titre: 'Fermer l’établissement', sousTitre: e.nom, ton: 'attention', icone: 'lock', formulaire: 'm1fermer', bouton: 'Fermer l’établissement', champs: `<fieldset class="choix-motif"><legend class="champ__libelle">Motif</legend><label class="choix-motif__option"><input type="radio" name="motif" value="temporaire" checked> <span><b>Fermeture temporaire</b><small>Il se rouvre quand vous le décidez.</small></span></label><label class="choix-motif__option"><input type="radio" name="motif" value="cessation"> <span><b>Cessation d’activité</b><small>L’établissement cesse son activité.</small></span></label></fieldset>` }); });
-A.m1rouvrir = affichage(ds => { const e = Lire.parUuid('etablissements', ds.uuid); closePop(); fenetreDeMotDePasse({ uuid: e.uuid, titre: 'Rouvrir l’établissement', sousTitre: e.nom, ton: 'ok', icone: 'uturn', formulaire: 'm1rouvrir', bouton: 'Rouvrir l’établissement' }); });
+A.m1fermer = affichage(ds => { const e = Lire.parUuid('etablissements', ds.uuid); if (e === null) return ligneDisparueM1(); closePop(); fenetreDeMotDePasse({ uuid: e.uuid, titre: 'Fermer l’établissement', sousTitre: e.nom, ton: 'attention', icone: 'lock', formulaire: 'm1fermer', bouton: 'Fermer l’établissement', champs: `<fieldset class="choix-motif"><legend class="champ__libelle">Motif</legend><label class="choix-motif__option"><input type="radio" name="motif" value="temporaire" checked> <span><b>Fermeture temporaire</b><small>Il se rouvre quand vous le décidez.</small></span></label><label class="choix-motif__option"><input type="radio" name="motif" value="cessation"> <span><b>Cessation d’activité</b><small>L’établissement cesse son activité.</small></span></label></fieldset>` }); });
+A.m1rouvrir = affichage(ds => { const e = Lire.parUuid('etablissements', ds.uuid); if (e === null) return ligneDisparueM1(); closePop(); fenetreDeMotDePasse({ uuid: e.uuid, titre: 'Rouvrir l’établissement', sousTitre: e.nom, ton: 'ok', icone: 'uturn', formulaire: 'm1rouvrir', bouton: 'Rouvrir l’établissement' }); });
 F.m1fermer = ecrit('etablissement.fermer', f => ({ donnees: { etablissement: fval(f, 'uuid'), motif: fval(f, 'motif'), mot_de_passe: fval(f, 'mdp') }, alerte: 'alerte-fenetre', apres: () => closeModal() }));
 F.m1rouvrir = ecrit('etablissement.rouvrir', f => ({ donnees: { etablissement: fval(f, 'uuid'), mot_de_passe: fval(f, 'mdp') }, alerte: 'alerte-fenetre', apres: () => closeModal() }));
 
 /* ------------------------------------------------------------------ la création en quatre étapes */
 const ETAPES_M1 = Object.freeze([['Répertoire Sirene', 'Choisir l’établissement'], ['Activités', 'Ce qu’il fait'], ['Votre vente', 'Je vends moi-même ici'], ['Récapitulatif', 'Vérifier et créer']]);
 const SAISIE_VIDE_M1 = Object.freeze({ nic: '', adr: '', cpl: '', cp: '' });
-const assistantNeuf = () => ({ etape: 1, choix: '', nic: '', manuel: false, saisie: { ...SAISIE_VIDE_M1 }, nom: '', code: '', email: '', activites: null, vend: false, refus: '' });
+const assistantNeuf = () => ({ etape: 1, choix: '', nic: '', repertoire: null, manuel: false, saisie: { ...SAISIE_VIDE_M1 }, nom: '', code: '', email: '', activites: null, vend: false, refus: '' });
 let ASSISTANT = assistantNeuf();
 const PREFIXES_DE_CODE_POSTAL = Object.freeze([['97150', 'saint_martin'], ['97133', 'saint_barthelemy'], ['975', 'saint_pierre_et_miquelon'], ['971', 'guadeloupe'], ['972', 'martinique'], ['973', 'guyane'], ['974', 'reunion'], ['976', 'mayotte']]);
 const PREFIXES_DE_COMMUNE = Object.freeze([['97801', 'saint_martin'], ['97701', 'saint_barthelemy'], ['975', 'saint_pierre_et_miquelon'], ['971', 'guadeloupe'], ['972', 'martinique'], ['973', 'guyane'], ['974', 'reunion'], ['976', 'mayotte']]);
@@ -284,14 +301,14 @@ function territoireDeLEntreeM1(e) {
   return cp.startsWith('20') ? 'corse' : 'metropole';
 }
 /** Le nom du territoire d'une entrée ; celui d'un NIC saisi se lit au répertoire à la création. */
-const libelleDuTerritoireM1 = e => (e.saisie ? 'Lu au répertoire Sirene à la création' : TERRITOIRES_M1[territoireDeLEntreeM1(e)] || 'Hors des territoires de PILIQI');
+const libelleDuTerritoireM1 = e => (e.saisie && !e.connu ? 'Inconnu du répertoire Sirene' : TERRITOIRES_M1[territoireDeLEntreeM1(e)] || 'Hors des territoires de PILIQI');
 const proposerLeNom = e => (e.ens ? e.ens.toLowerCase().replace(/(^|[\s-])\S/g, c => c.toUpperCase()) : '');
-const sansAccentsM1 = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '');
 /**
- * L'adresse d'une entrée sur une ligne. Celle d'un NIC saisi est la voie, le complément et le code postal tapés,
- * facultatifs : sa commune se lit au répertoire à la création.
+ * L'adresse d'une entrée sur une ligne. Celle d'un NIC tapé est la voie, le complément et le code postal tapés,
+ * facultatifs, et la commune que la liste du répertoire lue à l'ouverture donne pour ce NIC ; un NIC absent de la liste
+ * le dit.
  */
-const adresseDeLEntree = e => (e.saisie ? [e.adr, e.cp, 'commune lue au répertoire Sirene à la création'] : [e.adr, [e.cp, e.ville].filter(Boolean).join(' ')]).filter(Boolean).join(', ');
+const adresseDeLEntree = e => (e.saisie && !e.connu ? [e.adr, e.cp, 'NIC inconnu du répertoire Sirene'] : [e.adr, [e.cp, e.ville].filter(Boolean).join(' ')]).filter(Boolean).join(', ');
 function activitesProposees(ape) {
   const a = String(ape || '');
   if (a.startsWith('55')) return ['hebergement'];
@@ -302,6 +319,24 @@ function activitesProposees(ape) {
   return [];
 }
 /**
+ * La liste entière du répertoire Sirene pour le SIREN de la société (les établissements actifs, ceux en diffusion
+ * partielle compris), lue une seule fois à l'ouverture de l'assistant et gardée avec lui : ni le choix d'une tuile, ni le
+ * NIC tapé, ni l'adresse affichée n'appellent le serveur.
+ */
+function repertoireComplet() {
+  if (ASSISTANT.repertoire === null) ASSISTANT.repertoire = Services.insee.etablissements();
+  return ASSISTANT.repertoire;
+}
+/** L'entrée de la liste du répertoire pour un NIC tapé, ou null quand il n'y est pas (inconnu, ou fermé au répertoire). */
+const entreeDuNicM1 = nic => repertoireComplet().find(x => x.siret === siretDeLEntree(nic)) || null;
+/** Ce que l'écran dit d'un NIC tapé : l'établissement trouvé et sa commune, ou que le serveur refusera la création. */
+function etatDuNicM1(nic) {
+  if (!/^[0-9]{5}$/.test(nic)) return '';
+  const x = entreeDuNicM1(nic);
+  if (x === null) return 'Ce NIC n’est pas parmi les établissements actifs du répertoire Sirene de votre SIREN : la création sera refusée.';
+  return 'Trouvé au répertoire Sirene : ' + [x.ville, x.code_commune ? '(' + x.code_commune + ')' : ''].filter(Boolean).join(' ') + (x.diffusion_partielle ? ', en diffusion partielle.' : '.');
+}
+/**
  * Les établissements du répertoire Sirene que l'assistant propose : les établissements actifs du SIREN de la société
  * de la session (Services.insee.etablissements(), sans argument : la façade lit elle-même la société de la session, et
  * ne rend rien à qui ne crée pas d'établissement), diffusés (un établissement en diffusion partielle se crée par son NIC
@@ -309,7 +344,7 @@ function activitesProposees(ape) {
  */
 function repertoireDeLaSociete() {
   const pris = new Set(etablissementsDeLaPorteeM1().map(x => x.siret));
-  return Services.insee.etablissements().filter(x => !x.diffusion_partielle && !pris.has(x.siret)).map(x => ({
+  return repertoireComplet().filter(x => !x.diffusion_partielle && !pris.has(x.siret)).map(x => ({
     nic: x.siret.slice(9), ens: x.enseigne || '', adr: [x.adresse, x.complement_adresse].filter(Boolean).join(', '), cp: x.code_postal || '', ville: x.ville || '',
     commune: x.code_commune || '', ape: x.code_activite || '', nomenclature: x.nomenclature_activite, saisie: false,
   }));
@@ -318,7 +353,10 @@ function repertoireDeLaSociete() {
 const carteNomEtCodeM1 = A_ => `<section class="carte" aria-labelledby="titre-nom"><div class="carte__titre">${hi('store', 20)}<h2 class="titre-nu" id="titre-nom">Nom et code</h2></div><div class="champs"><div class="champ"><label class="champ__libelle" for="champ-nom">Nom</label><input class="champ__saisie" id="champ-nom" name="nom" value="${esc(A_.nom)}" data-i="m1nomcode"></div><div class="champ"><div class="champ__libelle"><label for="champ-code">Code</label>${bulleI('Court et unique dans la société. Il entre dans tous les numéros de l’établissement et ne change plus dès son premier document.', { gauche: true, libelle: 'code' })}</div><input class="champ__saisie champ__saisie--code nombre-fixe" id="champ-code" name="code" value="${esc(A_.code)}" maxlength="10" data-i="m1nomcode"></div><div class="champ champ--large"><span class="apercu-numero">Ses numéros <span class="apercu-numero__valeur nombre-fixe">FAC-<b id="apercu-code-fac">${esc(A_.code || '…')}</b>-2027-000001</span><span class="apercu-numero__valeur nombre-fixe">TK-<b id="apercu-code-tk">${esc(A_.code || '…')}</b>-2027-000001</span></span></div><div class="champ champ--large"><label class="champ__libelle" for="champ-email">E-mail <span class="champ__facultatif">facultatif</span></label><input class="champ__saisie" id="champ-email" name="email" type="email" value="${esc(A_.email)}" data-i="m1nomcode"></div></div></section>`;
 /** L'établissement choisi : une entrée du répertoire, ou celui dont on saisit le NIC (« Saisir un NIC »), que le serveur lit au répertoire à la création. */
 function entreeChoisie() {
-  if (ASSISTANT.manuel) { const s = ASSISTANT.saisie; return { nic: s.nic, ens: '', adr: [s.adr, s.cpl].filter(Boolean).join(', '), cp: s.cp, ville: '', commune: '', ape: '', nomenclature: null, saisie: true }; }
+  if (ASSISTANT.manuel) {
+    const s = ASSISTANT.saisie, x = /^[0-9]{5}$/.test(s.nic) ? entreeDuNicM1(s.nic) : null;
+    return { nic: s.nic, ens: x ? x.enseigne || '' : '', adr: [s.adr, s.cpl].filter(Boolean).join(', '), cp: s.cp, ville: x ? x.ville || '' : '', commune: x ? x.code_commune || '' : '', ape: x ? x.code_activite || '' : '', nomenclature: x ? x.nomenclature_activite : null, saisie: true, connu: x !== null };
+  }
   return repertoireDeLaSociete().find(x => x.nic === ASSISTANT.nic) || null;
 }
 /**
@@ -326,11 +364,11 @@ function entreeChoisie() {
  * complément et le code postal de son adresse, que le répertoire ne diffuse pas pour un établissement en diffusion
  * partielle (sa commune, il la donne ; le code postal se tape dans son territoire).
  */
-const carteDeLaSaisieM1 = s => `<section class="carte" aria-labelledby="titre-saisie"><div class="carte__titre">${hi('pave', 20)}<h2 class="titre-nu" id="titre-saisie">Établissement absent de la liste</h2>${bulleI(['Son SIRET est votre SIREN suivi de son NIC à cinq chiffres. Il est lu au répertoire Sirene de l’INSEE à la création : un SIRET inconnu ou fermé au répertoire est refusé.', 'En diffusion partielle, le répertoire ne donne que sa commune : tapez sa voie, son complément et son code postal, le code postal dans le territoire de sa commune. Sinon, laissez-les vides : PILIQI prend l’adresse du répertoire.'], { libelle: 'établissement absent de la liste' })}</div><div class="champs"><div class="champ"><label class="champ__libelle" for="champ-nic">NIC</label><input class="champ__saisie nombre-fixe" id="champ-nic" name="nic_saisi" value="${esc(s.nic)}" inputmode="numeric" maxlength="5" data-i="m1saisie"></div><div class="champ champ--large"><label class="champ__libelle" for="champ-adr">Voie <span class="champ__facultatif">en diffusion partielle seulement</span></label><input class="champ__saisie" id="champ-adr" name="adr_saisie" value="${esc(s.adr)}" maxlength="255" data-i="m1saisie"></div><div class="champ"><label class="champ__libelle" for="champ-cpl">Complément <span class="champ__facultatif">en diffusion partielle seulement</span></label><input class="champ__saisie" id="champ-cpl" name="cpl_saisi" value="${esc(s.cpl)}" maxlength="255" data-i="m1saisie"></div><div class="champ"><label class="champ__libelle" for="champ-cp">Code postal <span class="champ__facultatif">en diffusion partielle seulement</span></label><input class="champ__saisie nombre-fixe" id="champ-cp" name="cp_saisi" value="${esc(s.cp)}" inputmode="numeric" maxlength="5" data-i="m1saisie"></div></div></section>`;
+const carteDeLaSaisieM1 = s => `<section class="carte" aria-labelledby="titre-saisie"><div class="carte__titre">${hi('pave', 20)}<h2 class="titre-nu" id="titre-saisie">Établissement absent de la liste</h2>${bulleI(['Son SIRET est votre SIREN suivi de son NIC à cinq chiffres. Son adresse se lit dans la liste du répertoire Sirene de l’INSEE ouverte avec cet écran : un SIRET inconnu ou fermé au répertoire est dit ici, et le serveur le refuse à la création.', 'En diffusion partielle, le répertoire ne donne que sa commune : tapez sa voie, son complément et son code postal, le code postal dans le territoire de sa commune. Sinon, laissez-les vides : PILIQI prend l’adresse du répertoire.'], { libelle: 'établissement absent de la liste' })}</div><div class="champs"><div class="champ"><label class="champ__libelle" for="champ-nic">NIC</label><input class="champ__saisie nombre-fixe" id="champ-nic" name="nic_saisi" value="${esc(s.nic)}" inputmode="numeric" maxlength="5" data-i="m1saisie" aria-describedby="etat-nic"><p class="champ__aide" id="etat-nic" role="status" aria-live="polite">${esc(etatDuNicM1(s.nic))}</p></div><div class="champ champ--large"><label class="champ__libelle" for="champ-adr">Voie <span class="champ__facultatif">en diffusion partielle seulement</span></label><input class="champ__saisie" id="champ-adr" name="adr_saisie" value="${esc(s.adr)}" maxlength="255" data-i="m1saisie"></div><div class="champ"><label class="champ__libelle" for="champ-cpl">Complément <span class="champ__facultatif">en diffusion partielle seulement</span></label><input class="champ__saisie" id="champ-cpl" name="cpl_saisi" value="${esc(s.cpl)}" maxlength="255" data-i="m1saisie"></div><div class="champ"><label class="champ__libelle" for="champ-cp">Code postal <span class="champ__facultatif">en diffusion partielle seulement</span></label><input class="champ__saisie nombre-fixe" id="champ-cp" name="cp_saisi" value="${esc(s.cp)}" inputmode="numeric" maxlength="5" data-i="m1saisie"></div></div></section>`;
 const siretDeLEntree = nic => String(Lire.parUuid('societes', qui().societe).siren) + nic;
 
 function pgEtabNew() {
-  if (!Autorisations.gestesDeLaSociete().includes('etablissement.creer')) return pasOuverte();
+  if (!Autorisations.gestesDeLaSociete().includes('etablissement.creer')) return pageNonOuverte();
   const A_ = ASSISTANT, e = entreeChoisie(), existants = etablissementsDeLaPorteeM1();
   const pris = new Set(existants.map(x => x.siret));
   const rond = (i) => i + 1 < A_.etape ? hi('check', 14) : String(i + 1);
@@ -362,7 +400,7 @@ function pgEtabNew() {
   }
   const retour = A_.etape > 1 ? boutonM1('Retour', { icone: 'arrowr', a: 'm1etape', data: { vers: A_.etape - 1 } }) : boutonM1('Annuler', { a: 'go', data: { r: JSON.stringify({ v: 'soc', t: 'etabs' }) } });
   const suite = A_.etape < 4 ? boutonM1('Continuer', { ton: 'principal', apres: 'arrowr', a: 'm1etape', data: { vers: A_.etape + 1 } }) : boutonM1('Créer l’établissement', { ton: 'principal', icone: 'check', a: 'm1creer' });
-  return pageM1(enteteM1('Créer un établissement', { ariane: [['Établissements', { v: 'soc', t: 'etabs' }], ['Créer']] }) + etapes + court + `<form data-f="m1assistant" id="f-m1assistant" novalidate onsubmit="return false">${corps}</form><footer class="pied-assistant"><span class="pied-assistant__etape">Étape ${A_.etape} sur 4</span><div class="pied-assistant__boutons">${retour}${suite}</div></footer>`);
+  return pageM1(enteteM1('Créer un établissement', { ariane: [['Établissements', { v: 'soc', t: 'etabs' }], ['Créer']] }) + etapes + court + `<form data-f="m1assistant" id="f-m1assistant" novalidate>${corps}</form><footer class="pied-assistant"><span class="pied-assistant__etape">Étape ${A_.etape} sur 4</span><div class="pied-assistant__boutons">${retour}${suite}</div></footer>`);
 }
 /* Chaque geste de l'assistant ne change que l'affichage : les saisies restent dans la page jusqu'à « Créer ». */
 function lireLAssistant() {
@@ -385,12 +423,12 @@ CH.m1sirene = affichage(el => {
   const x = repertoireDeLaSociete().find(y => y.nic === el.value);
   ASSISTANT.nic = x.nic;
   ASSISTANT.nom = proposerLeNom(x) || 'Établissement ' + x.ville;
-  ASSISTANT.code = sansAccentsM1(ASSISTANT.nom).replace(/^Etablissement\s+/i, '').replace(/[^A-Za-z0-9]/g, '').toUpperCase().slice(0, 3) || 'ETB';
+  ASSISTANT.code = pnorm(ASSISTANT.nom).replace(/^etablissement\s+/, '').replace(/[^A-Za-z0-9]/g, '').toUpperCase().slice(0, 3) || 'ETB';
   ASSISTANT.email = '';
   ASSISTANT.activites = null;
   render();
 });
-I.m1saisie = affichage(() => { lireLAssistant(); });
+I.m1saisie = affichage(() => { lireLAssistant(); const etat = document.getElementById('etat-nic'); if (etat) etat.textContent = etatDuNicM1(ASSISTANT.saisie.nic); });
 I.m1nomcode = affichage(el => { lireLAssistant(); const c = document.getElementById('apercu-code-fac'), t = document.getElementById('apercu-code-tk'); if (c) c.textContent = ASSISTANT.code || '…'; if (t) t.textContent = ASSISTANT.code || '…'; });
 CH.m1vend = affichage(el => { const b = document.getElementById('bloc-mdp'); if (b) b.hidden = !el.checked; });
 A.m1etape = affichage(ds => {
@@ -480,7 +518,7 @@ const identifiantsLusM1 = () => new Map(Lire.ici('identifiants').map(i => [i.use
 /** L'identifiant d'un compte comme l'image de l'équipe le montre (dièse, chiffres fixes), ou rien quand la session ne le lit pas. */
 const identifiantM1 = (identifiant, taille) => identifiant ? `<span>${hi('hashtag', taille)}<span class="nombre-fixe" aria-label="Identifiant">${esc(identifiant)}</span></span>` : '';
 const jaugeM1 = (n, sur) => `<span class="jauge" role="img" aria-label="${n} autorisations sur ${sur}"><span class="jauge__barre jauge__barre--accent" style="width:${sur ? Math.round(100 * n / sur) : 0}%"></span></span>`;
-const surveille = m => m.compte.statut !== 'retire' && (m.compte.mot_de_passe_est_l_identifiant === true || !m.compte.derniere_connexion_le);
+const surveille = m => m.compte.statut !== 'retire' && signauxDuCompte(m.compte).length > 0;
 
 function carteDeMembre(m, e, valables, identifiants) {
   const c = m.compte, identifiant = identifiants.get(c.uuid), [tonStatut, libStatut] = statutDeCompte[c.statut] || ['neutre', c.statut], resp = m.role === 'responsable';
@@ -499,7 +537,7 @@ function carteDeMembre(m, e, valables, identifiants) {
 }
 function pgEquipe(r) {
   const e = etablissementDeLaRoute(r);
-  if (e === null) return pasOuverte();
+  if (e === null) return pageIntrouvable();
   const equipe = equipeDe(e), valables = casesValablesM1(e), p = qui(), proprio = p.role === 'prop', gestesDeLEtablissement = Autorisations.gestesSurLEtablissement(e.uuid), identifiants = identifiantsLusM1();
   const nombres = { tout: equipe.length, responsable: 0, vendeur: 0, observateur: 0, surveille: equipe.filter(surveille).length };
   equipe.forEach(m => { nombres[m.role] += 1; });
@@ -522,6 +560,7 @@ I.m1cherche = affichage(el => { const q = pnorm(el.value); document.querySelecto
 /* « Je vends moi-même ici » : le propriétaire redonne son mot de passe. */
 A.m1vendre = affichage((ds, el) => {
   const e = Lire.parUuid('etablissements', ds.etab), coche = el.getAttribute('aria-checked') !== 'true';
+  if (e === null) return ligneDisparueM1();
   fenetreDeMotDePasse({ uuid: e.uuid, titre: coche ? 'Je vends moi-même ici' : 'Ne plus vendre moi-même ici', sousTitre: e.nom, ton: 'ok', icone: 'cash', formulaire: 'm1vendre', bouton: coche ? 'Cocher' : 'Décocher', champs: `<input type="hidden" name="coche" value="${coche ? '1' : '0'}">` });
 });
 F.m1vendre = ecrit('etablissement.proprietaire_vend', f => ({ donnees: { etablissement: fval(f, 'uuid'), coche: fval(f, 'coche') === '1', mot_de_passe: fval(f, 'mdp') }, alerte: 'alerte-fenetre', apres: () => closeModal() }));
@@ -532,9 +571,9 @@ const fenetreSimple = o => {
     <form data-f="${o.formulaire}" id="f-${o.formulaire}" novalidate><input type="hidden" name="compte" value="${o.compte}"><input type="hidden" name="etab" value="${o.etab}">${o.jeton ? `<input type="hidden" name="jeton" value="${o.jeton}">` : ''}${o.champs || ''}${zoneDAlerte('alerte-fenetre')}</form>
     <div class="fenetre__pied">${boutonM1('Annuler', { a: 'm1fermerfenetre' })}${boutonM1(o.bouton, { ton: 'principal', submit: 1, form: 'f-' + o.formulaire })}</div></section></div>`;
 };
-A.m1nommer = affichage(ds => { const c = Lire.parUuid('users', ds.uuid); closePop(); fenetreSimple({ compte: c.uuid, etab: ds.etab, titre: 'Nommer responsable', sousTitre: c.name, ton: 'ok', icone: 'check', formulaire: 'm1nommer', bouton: 'Nommer responsable', champs: '<p class="fenetre__texte">Un responsable a toutes les autorisations de son établissement, sans case. Le propriétaire est prévenu de chaque nomination qu’un administrateur fait.</p>' }); });
+A.m1nommer = affichage(ds => { const c = Lire.parUuid('users', ds.uuid); if (c === null) return ligneDisparueM1(); closePop(); fenetreSimple({ compte: c.uuid, etab: ds.etab, titre: 'Nommer responsable', sousTitre: c.name, ton: 'ok', icone: 'check', formulaire: 'm1nommer', bouton: 'Nommer responsable', champs: '<p class="fenetre__texte">Un responsable a toutes les autorisations de son établissement, sans case. Le propriétaire est prévenu de chaque nomination qu’un administrateur fait.</p>' }); });
 F.m1nommer = ecrit('compte.nommer_responsable', f => ({ donnees: { compte: fval(f, 'compte') }, alerte: 'alerte-fenetre', apres: () => closeModal() }));
-A.m1acces = affichage(ds => { const c = Lire.parUuid('users', ds.uuid); closePop(); fenetreSimple({ compte: c.uuid, etab: ds.etab, titre: 'Redonner l’accès', sousTitre: c.name, ton: 'ok', icone: 'uturn', formulaire: 'm1acces', bouton: 'Redonner l’accès', champs: `<fieldset class="choix-motif"><legend class="champ__libelle">La personne est</legend><label class="choix-motif__option"><input type="radio" name="present" value="1" checked><span>Présente : elle tape son nouveau mot de passe</span></label><label class="choix-motif__option"><input type="radio" name="present" value="0"><span>Absente : son mot de passe redevient son identifiant</span></label></fieldset><div class="champ" id="bloc-nouveau-mdp"><label class="champ__libelle" for="champ-nouveau-mdp">Nouveau mot de passe</label><input class="champ__saisie" id="champ-nouveau-mdp" name="nouveau_mdp" type="password" autocomplete="new-password"></div>` }); });
+A.m1acces = affichage(ds => { const c = Lire.parUuid('users', ds.uuid); if (c === null) return ligneDisparueM1(); closePop(); fenetreSimple({ compte: c.uuid, etab: ds.etab, titre: 'Redonner l’accès', sousTitre: c.name, ton: 'ok', icone: 'uturn', formulaire: 'm1acces', bouton: 'Redonner l’accès', champs: `<fieldset class="choix-motif"><legend class="champ__libelle">La personne est</legend><label class="choix-motif__option"><input type="radio" name="present" value="1" checked><span>Présente : elle tape son nouveau mot de passe</span></label><label class="choix-motif__option"><input type="radio" name="present" value="0"><span>Absente : son mot de passe redevient son identifiant</span></label></fieldset><div class="champ" id="bloc-nouveau-mdp"><label class="champ__libelle" for="champ-nouveau-mdp">Nouveau mot de passe</label><input class="champ__saisie" id="champ-nouveau-mdp" name="nouveau_mdp" type="password" autocomplete="new-password"></div>` }); });
 CH.m1present = affichage(el => { const b = document.getElementById('bloc-nouveau-mdp'); if (b) b.hidden = el.value !== '1'; });
 ecouter(document, 'change', aiguillage(e => { if (e.target.name === 'present' && e.target.closest('#f-m1acces')) CH.m1present(e.target, e); }));
 F.m1acces = ecrit('compte.redonner_acces', f => {
@@ -543,10 +582,11 @@ F.m1acces = ecrit('compte.redonner_acces', f => {
   return { donnees, alerte: 'alerte-fenetre', confirmer: r => esc(Messages.texte(r.confirmation.cle_message, r.confirmation.parametres)), apres: () => closeModal() };
 });
 /* « Afficher l'identifiant » : la fenêtre s'ouvre sans appel ; la demande, inscrite au journal d'audit, rend l'identifiant dans sa seule confirmation. */
-A.m1identifiant = affichage(ds => { const c = Lire.parUuid('users', ds.uuid); closePop(); fenetreSimple({ compte: c.uuid, etab: '', titre: 'Afficher l’identifiant', sousTitre: c.name, ton: 'attention', icone: 'eye', formulaire: 'm1identifiant', bouton: 'Afficher l’identifiant', champs: '<p class="fenetre__texte">Votre demande s’inscrit au journal d’audit. Si le mot de passe de ce compte est encore son identifiant, le propriétaire en est prévenu.</p>' }); });
+A.m1identifiant = affichage(ds => { const c = Lire.parUuid('users', ds.uuid); if (c === null) return ligneDisparueM1(); closePop(); fenetreSimple({ compte: c.uuid, etab: '', titre: 'Afficher l’identifiant', sousTitre: c.name, ton: 'attention', icone: 'eye', formulaire: 'm1identifiant', bouton: 'Afficher l’identifiant', champs: '<p class="fenetre__texte">Votre demande s’inscrit au journal d’audit. Si le mot de passe de ce compte est encore son identifiant, le propriétaire en est prévenu.</p>' }); });
 F.m1identifiant = ecrit('compte.afficher_identifiant', f => ({ donnees: { compte: fval(f, 'compte') }, alerte: 'alerte-fenetre', confirmer: r => esc(Messages.texte(r.confirmation.cle_message, r.confirmation.parametres)), apres: () => closeModal() }));
 A.m1statut = affichage(ds => {
   const c = Lire.parUuid('users', ds.uuid), geste = ds.geste, libelles = { suspendre: 'Suspendre', reactiver: 'Réactiver', reintegrer: 'Réintégrer', retirer: 'Retirer de la société' };
+  if (c === null || libelles[geste] === undefined) return ligneDisparueM1();
   closePop(); fenetreSimple({ compte: c.uuid, etab: ds.etab, titre: libelles[geste], sousTitre: c.name, ton: geste === 'retirer' ? 'danger' : 'attention', icone: geste === 'reactiver' || geste === 'reintegrer' ? 'uturn' : 'lock', formulaire: 'm1' + geste, bouton: libelles[geste] });
 });
 const statutDemande = f => ({ donnees: { compte: fval(f, 'compte') }, alerte: 'alerte-fenetre', apres: () => closeModal() });
@@ -557,7 +597,9 @@ F.m1retirer = ecrit('compte.retirer', f => statutDemande(f));
 
 /* ------------------------------------------------------------------ créer un compte */
 A.m1comptenew = affichage(ds => {
-  const e = Lire.parUuid('etablissements', ds.etab), roles = rolesQueJeCreeM1(e);
+  const e = Lire.parUuid('etablissements', ds.etab);
+  if (e === null) return ligneDisparueM1();
+  const roles = rolesQueJeCreeM1(e);
   const choix = [['vendeur', 'Vendeur', 'Vend et encaisse'], ['observateur', 'Observateur', 'Consulte'], ['responsable', 'Responsable', 'Tous les droits ici']].filter(([role]) => roles.includes(role));
   fenetreSimple({ compte: '', etab: e.uuid, jeton: nouveauJeton(), titre: 'Créer un compte', sousTitre: e.nom, ton: 'ok', icone: 'users', formulaire: 'm1comptenew', bouton: 'Créer le compte',
     champs: `<p class="fenetre__texte">Le compte ne vaut que pour cet établissement. PILIQI lui donne un identifiant de 8 chiffres, qui est aussi son premier mot de passe : remettez-le en main propre.</p><div class="champ"><label class="champ__libelle" for="champ-nom-compte">Nom complet</label><input class="champ__saisie" id="champ-nom-compte" name="nom" maxlength="255" autocomplete="off"></div>
@@ -608,8 +650,8 @@ function fenetreDesDroits(c, e) {
     <div class="barre-outils"><label class="champ-recherche">${hi('search', 18)}<input type="search" placeholder="Chercher une autorisation" aria-label="Chercher une autorisation" data-i="m1chercheautorisation"></label></div>${zoneDAlerte('alerte-droits')}${groupes}</form>${pied}</section></div>`;
 }
 A.m1droits = affichage(ds => {
-  const c = Lire.parUuid('users', ds.uuid), e = Lire.parUuid('etablissements', ds.etab), html = fenetreDesDroits(c, e);
-  if (html === null) throw new ErreurTechnique('droits : compte hors de l’équipe', { motif: 'ecran' });
+  const c = Lire.parUuid('users', ds.uuid), e = Lire.parUuid('etablissements', ds.etab), html = c === null || e === null ? null : fenetreDesDroits(c, e);
+  if (html === null) return ligneDisparueM1();
   closePop(); $('#modal').innerHTML = html;
   recompterLesDroits($('#f-m1droits'));
 });
@@ -648,7 +690,11 @@ ecouter(document, 'change', aiguillage(e => { const t = e.target; if (t.name ===
 F.m1droits = ecrit('autorisations.cocher', f => ({ donnees: { compte: fval(f, 'compte'), etablissement: fval(f, 'etab'), autorisations: fall(f, 'autorisations').concat(fall(f, 'autorisations_gardees')) }, alerte: 'alerte-droits', apres: () => closeModal() }));
 A.m1changerole = ecrit('compte.modifier', (ds, el) => ({ donnees: { compte: ds.uuid, role: new FormData(el.form).get('role') }, alerte: 'alerte-role', apres: () => closeModal() }));
 
-/* ------------------------------------------------------------------ les comptes de la société */
+/* ------------------------------------------------------------------ les comptes de la société
+   « Comptes », la fiche d'un compte et le « Journal d'audit » gardent le style de la maquette unique (fiPage, fiSec,
+   fiTable « fi-ta », fiIl, fiBtn) : aucune image acceptée ne les redessine (ecrans.md : « les écrans de la maquette
+   unique gardent leur style »). Leurs données se lisent à la base par Lire ; chaque bouton de geste ne se montre que
+   quand le geste lui-même l'accepte (Autorisations : la garde du geste, jamais un nom de rôle). */
 const ROLES_DE_SOCIETE_M1 = Object.freeze({ proprietaire: ['Propriétaire', 'proprietaire'], administrateur: ['Administrateur', 'responsable'], membre: ['Membre', 'vendeur'], expert_comptable: ['Expert-comptable de la société', 'observateur'], membre_cabinet: ['Membre du cabinet', 'observateur'] });
 /** Le rôle affiché d'un compte : son rôle d'établissement pour un membre, son rôle de société sinon. */
 function roleAffiche(c, affectations) {
@@ -663,33 +709,255 @@ function etablissementsDuCompte(c, affectations, etabs) {
   if (siennes.some(a => a.etablissement === null)) return 'Tous les établissements';
   return siennes.map(a => (etabs.find(e => e.uuid === a.etablissement) || { nom: '' }).nom).filter(Boolean).join(', ') || '—';
 }
+const STATUT_DE_COMPTE_FI = Object.freeze({ actif: ['Actif', 'success'], suspendu: ['Suspendu', 'warning'], retire: ['Retiré', 'danger'] });
+const TON_DE_ROLE_FI = Object.freeze({ proprietaire: 'primary', administrateur: 'info', responsable: 'info', vendeur: 'gray', observateur: 'gray', expert_comptable: 'warning', membre_cabinet: 'gray' });
+const badgeDeRole = r => fiBadge(esc(r.libelle), TON_DE_ROLE_FI[r.cle] || 'gray');
+const badgeDeStatut = c => { const [libelle, ton] = STATUT_DE_COMPTE_FI[c.statut] || [c.statut, 'gray']; return fiBadge(esc(libelle), ton); };
+const signauxDuCompte = c => [c.mot_de_passe_est_l_identifiant === true ? 'Mot de passe : l’identifiant' : null, !c.derniere_connexion_le ? 'Jamais connecté' : null].filter(Boolean);
+/** La page d'une carte ou d'un bouton que la base ne montre plus (un compte retiré de la portée dans un autre onglet) : l'alerte du catalogue, puis l'écran relu. */
+function ligneDisparueM1() {
+  fiRefuse(Messages.texte('page.introuvable', {}));
+  render();
+}
+/**
+ * Le compte connecté administre les administrateurs : la garde de « administrateur.creer », celle du propriétaire d'une
+ * société « Entreprise ». « administrateur.portee » et le passage d'un compte de membre à administrateur (et
+ * inversement) par « compte.modifier » exigent du serveur le propriétaire ; leurs boutons se montrent sous cette garde,
+ * pour un autre compte qui n'est ni retiré ni le propriétaire.
+ */
+const administreLesAdministrateursM1 = () => Autorisations.gestesDeLaSociete().includes('administrateur.creer');
+const peutChangerLaPorteeM1 = c => administreLesAdministrateursM1() && c.role_societe === 'administrateur' && c.uuid !== qui().uuid;
+const identifiantDuCompteM1 = c => Lire.ici('identifiants').find(i => i.user === c.uuid) || null;
+/** Les établissements ouverts où un administrateur devient membre : celui de son identifiant quand il en a un (définitif), sinon tous les ouverts. */
+function etablissementsPourDevenirMembreM1(c) {
+  const identifiant = identifiantDuCompteM1(c), ouverts = Lire.ici('etablissements').filter(e => e.statut === 'actif');
+  return identifiant !== null && identifiant.etablissement ? ouverts.filter(e => e.uuid === identifiant.etablissement) : ouverts;
+}
+function peutChangerDeRoleM1(c) {
+  if (!administreLesAdministrateursM1() || c.uuid === qui().uuid || c.statut === 'retire') return false;
+  if (c.role_societe === 'administrateur') return etablissementsPourDevenirMembreM1(c).length > 0;
+  if (c.role_societe !== 'membre') return false;
+  const a = Lire.ici('affectations').find(x => x.user === c.uuid), e = a && a.etablissement ? Lire.ici('etablissements').find(x => x.uuid === a.etablissement) : null;
+  return e !== null && e !== undefined && e.statut === 'actif';
+}
+/** L'état des gestes qui attendent leur module (transition.mem, transition.etabst) : ce qu'ils ont enregistré dans la page. */
+const transitionsM1 = () => (S.transitionsM1 = S.transitionsM1 || { principal: null, cedes: [], transmissions: {} });
+
+const filtreDesComptes = { role: '', statut: '', mdp: false };
+const compteEstEcarte = (r, c) => (filtreDesComptes.role !== '' && r.cle !== filtreDesComptes.role) || (filtreDesComptes.statut !== '' && c.statut !== filtreDesComptes.statut) || (filtreDesComptes.mdp && c.mot_de_passe_est_l_identifiant !== true);
 function pgComptes() {
-  const p = qui(), soc = Lire.parUuid('societes', p.societe), comptes = Lire.ici('users'), affectations = Lire.ici('affectations'), etabs = Lire.ici('etablissements');
-  const prop = p.role === 'prop', identifiants = identifiantsLusM1(), lignes = comptes.map(c => ({ c, r: roleAffiche(c, affectations) })).sort((a, b) => (a.c.role_societe === 'proprietaire' ? -1 : 0) - (b.c.role_societe === 'proprietaire' ? -1 : 0) || a.c.name.localeCompare(b.c.name, 'fr'));
-  const filtres = [['tout', 'Tout', lignes.length]].concat(['administrateur', 'responsable', 'vendeur', 'observateur'].map(k => [k, (ETIQUETTES_DE_ROLE[k] || k) + 's', lignes.filter(x => x.r.cle === k).length]).filter(x => x[2] > 0)).concat(prop ? [['surveille', 'À surveiller', lignes.filter(x => x.c.statut !== 'retire' && (x.c.mot_de_passe_est_l_identifiant === true || !x.c.derniere_connexion_le)).length]] : []);
-  const cartes = lignes.map(({ c, r }) => {
-    const [ton, lib] = statutDeCompte[c.statut] || ['neutre', c.statut], surv = c.statut !== 'retire' && (c.mot_de_passe_est_l_identifiant === true || !c.derniere_connexion_le), identifiant = identifiants.get(c.uuid);
-    return `<article class="carte-membre" aria-label="${esc(c.name)}" data-uuid="${c.uuid}" data-role="${r.cle}" data-surveille="${surv ? '1' : '0'}" data-s="${esc(pnorm([c.name, r.libelle].concat(identifiant ? [identifiant] : []).join(' ')))}"><div class="carte-membre__tete"><span class="avatar avatar--${r.classe}" aria-hidden="true">${esc(initialesDeCompte(c.name))}</span><div class="carte-membre__titres"><h2 class="carte-membre__nom">${esc(c.name)}</h2><p class="carte-membre__ligne"><span class="etiquette-role etiquette-role--${r.classe}">${esc(r.libelle)}</span>${identifiantM1(identifiant, 15)}</p><p class="carte-membre__connexion">${hi('clock', 15)}${connexionEnClair(c.derniere_connexion_le)}</p></div>${pastille(ton, lib)}</div>
-      <div class="carte-membre__autorisations"><p class="carte-membre__compte"><span>Établissements</span><b>${esc(etablissementsDuCompte(c, affectations, etabs))}</b></p></div>${c.mot_de_passe_est_l_identifiant === true ? `<p class="carte-membre__alerte">${hi('warn', 16)}Mot de passe : encore son identifiant</p>` : ''}
-      <div class="carte-membre__pied">${boutonM1('Fiche', { petit: 1, a: 'go', data: { r: JSON.stringify({ v: 'soc', t: 'roles', x: c.uuid }) }, apres: 'arrowr' })}</div></article>`;
-  }).join('');
-  const bouton = (k, lib, n) => `<button type="button" class="filtre${k === 'tout' ? ' filtre--actif' : ''}" aria-pressed="${k === 'tout'}" data-a="m1filtreequipe" data-filtre="${k}">${k === 'surveille' ? '<span class="filtre__point filtre__point--attention"></span>' : ''}${lib} <span class="filtre__nombre">${n}</span></button>`;
-  return pageM1(enteteM1('Comptes', { titreBulle: 'Les comptes de la société que votre portée vous montre. Un compte garde son identifiant de 8 chiffres et son historique quand son rôle change.', sousTitre: `${esc(nomDeLaSociete(soc))} · ${lignes.length} comptes`, actions: `<label class="champ-recherche">${hi('search', 18)}<input type="search" placeholder="Nom, rôle ou identifiant" aria-label="Rechercher un compte" data-i="m1cherche"></label>${Autorisations.gestesDeLaSociete().includes('administrateur.creer') ? boutonM1('Créer un administrateur', { ton: 'principal', icone: 'plus', a: 'm1adminnew' }) : ''}` })
-    + `<div class="barre-outils"><div class="filtres" role="group" aria-label="Filtrer les comptes">${filtres.map(([k, l, n]) => bouton(k, l, n)).join('')}</div></div><section class="grille-membres" aria-label="Comptes de la société">${cartes}</section>`);
+  const p = qui(), soc = Lire.parUuid('societes', p.societe), affectations = Lire.ici('affectations'), etabs = Lire.ici('etablissements'), identifiants = identifiantsLusM1(), prop = p.role === 'prop';
+  const lignes = Lire.ici('users').map(c => ({ c, r: roleAffiche(c, affectations) })).sort((a, b) => (a.c.role_societe === 'proprietaire' ? -1 : 0) - (b.c.role_societe === 'proprietaire' ? -1 : 0) || a.c.name.localeCompare(b.c.name, 'fr'));
+  const roles = [...new Map(lignes.map(({ r }) => [r.cle, r.libelle]))];
+  const selection = (champ, titre, options, courant) => `<label><span>${titre}</span><span class="fi-in"><select data-c="m1comptefiltre" data-champ="${champ}" aria-label="${titre}"><option value="">Tous</option>${options.map(([k, l]) => `<option value="${esc(k)}"${courant === k ? ' selected' : ''}>${esc(l)}</option>`).join('')}</select></span></label>`;
+  const filtres = `<div class="pg-filtres pg-mb" role="group" aria-label="Filtrer les comptes">${selection('role', 'Rôle', roles, filtreDesComptes.role)}${selection('statut', 'Statut', Object.entries(STATUT_DE_COMPTE_FI).map(([k, [l]]) => [k, l]), filtreDesComptes.statut)}<label class="fi-chk"><input type="checkbox" data-c="m1comptefiltre" data-champ="mdp"${filtreDesComptes.mdp ? ' checked' : ''}><span>Mot de passe encore l’identifiant</span></label></div>`;
+  const cols = [
+    { h: 'Nom', k: x => esc(x.c.name), s: x => x.c.name },
+    { h: 'Identifiant', k: x => (identifiants.has(x.c.uuid) ? `<span class="nombre-fixe" aria-label="Identifiant">${esc(identifiants.get(x.c.uuid))}</span>` : '<span class="ph">—</span>') },
+    { h: 'Rôle', k: x => badgeDeRole(x.r) },
+    { h: 'Établissements', k: x => esc(etablissementsDuCompte(x.c, affectations, etabs)), s: x => etablissementsDuCompte(x.c, affectations, etabs) },
+    { h: 'Statut', k: x => badgeDeStatut(x.c) },
+  ];
+  if (prop) cols.push({ h: 'À surveiller', k: x => { const s = signauxDuCompte(x.c); return s.length && x.c.statut !== 'retire' ? s.map(t => fiBadge(esc(t), 'warning')).join(' ') : '<span class="ph">—</span>'; } });
+  const acts = administreLesAdministrateursM1() ? fiBtn('Créer un administrateur', 'm1adminnew', {}, { icon: 'plus' }) : '';
+  return fiPage('Comptes', filtres + fiTable({
+    cols, rows: lignes, search: 1, id: 'liste-des-comptes', empty: 'Aucun compte', per: 25,
+    rowAttr: x => `data-uuid="${x.c.uuid}" data-role="${esc(x.r.cle)}" data-statut="${esc(x.c.statut)}" data-mdp="${x.c.mot_de_passe_est_l_identifiant === true ? '1' : '0'}"${compteEstEcarte(x.r, x.c) ? ' data-ecarte="1"' : ''}`,
+    ra: x => fiLink('Fiche', 'go', { r: JSON.stringify({ v: 'soc', t: 'roles', x: x.c.uuid }) }, { icon: 'eye' }),
+  }), { sub: `${esc(nomDeLaSociete(soc))} · ${lignes.length} comptes`, acts });
+}
+/* Les filtres de « Comptes » ne changent que l'affichage : les lignes sont déjà dans la page. */
+CH.m1comptefiltre = affichage(el => {
+  filtreDesComptes[el.dataset.champ] = el.type === 'checkbox' ? el.checked : el.value;
+  document.querySelectorAll('#liste-des-comptes tbody tr').forEach(l => {
+    const ecarte = (filtreDesComptes.role !== '' && l.dataset.role !== filtreDesComptes.role) || (filtreDesComptes.statut !== '' && l.dataset.statut !== filtreDesComptes.statut) || (filtreDesComptes.mdp && l.dataset.mdp !== '1');
+    if (ecarte) l.dataset.ecarte = '1'; else delete l.dataset.ecarte;
+  });
+});
+
+/** Les boutons des gestes d'un compte sur sa fiche, chacun seulement quand la garde du geste l'accepte (Autorisations). */
+function boutonsDuCompteFi(c, e, gestes) {
+  const donnees = { uuid: c.uuid, etab: e ? e.uuid : '' };
+  const b = (libelle, a, o = {}, extra = {}) => fiBtn(libelle, a, Object.assign({}, donnees, extra), o);
+  const boutons = [];
+  if (e && c.role_societe === 'membre' && (gestes.includes('autorisations.cocher') || gestes.includes('compte.modifier'))) boutons.push(b('Rôle et autorisations', 'm1droits', { c: 'gray', icon: 'sliders' }));
+  if (gestes.includes('compte.nommer_responsable')) boutons.push(b('Nommer responsable', 'm1nommer', { c: 'gray' }));
+  if (gestes.includes('compte.redonner_acces')) boutons.push(b('Redonner l’accès', 'm1acces', { c: 'gray' }));
+  if (gestes.includes('compte.afficher_identifiant')) boutons.push(b('Afficher l’identifiant', 'm1identifiant', { c: 'gray' }, { geste: 'afficher_identifiant' }));
+  if (peutChangerLaPorteeM1(c)) boutons.push(b('Modifier sa portée et ses autorisations de société', 'm1adminmod', { c: 'gray' }));
+  if (peutChangerDeRoleM1(c)) boutons.push(b('Changer de rôle', 'm1adminrole', { c: 'gray' }));
+  if (peutChangerLaPorteeM1(c) && c.statut !== 'retire') boutons.push(b('Transmettre la propriété', 'm1transmettre', { c: 'gray' }));
+  if (gestes.includes('compte.suspendre')) boutons.push(b('Suspendre', 'm1statut', { c: 'warning' }, { geste: 'suspendre' }));
+  if (gestes.includes('compte.reactiver')) boutons.push(b('Réactiver', 'm1statut', { c: 'success' }, { geste: 'reactiver' }));
+  if (gestes.includes('compte.reintegrer')) boutons.push(b('Réintégrer', 'm1statut', { c: 'success' }, { geste: 'reintegrer' }));
+  if (gestes.includes('compte.retirer')) boutons.push(b('Retirer de la société', 'm1statut', { c: 'danger' }, { geste: 'retirer' }));
+  return boutons.join('');
 }
 function pgMembre(d, r) {
   const c = Lire.parUuid('users', r.x);
-  if (c === null) return pasOuverte();
-  const p = qui(), prop = p.role === 'prop', affectations = Lire.ici('affectations'), etabs = Lire.ici('etablissements'), role = roleAffiche(c, affectations), [ton, lib] = statutDeCompte[c.statut] || ['neutre', c.statut];
-  const a = affectations.find(x => x.user === c.uuid), e = a && a.etablissement ? etabs.find(x => x.uuid === a.etablissement) : null;
-  const gestes = gestesDuCompteM1(c, Autorisations.gestesSur(c.uuid, e ? e.uuid : undefined), e ? e.uuid : ''), identifiant = identifiantsLusM1().get(c.uuid);
-  const ligneDeLIdentifiant = identifiant ? `<span class="nombre-fixe" aria-label="Identifiant">${esc(identifiant)}</span>` : '—';
-  const menu = gestes ? `<details class="menu-gestes"><summary class="menu-gestes__bouton" aria-label="Gestes du compte" aria-haspopup="menu">${hi('ellipsis', 18)}</summary><div class="menu-gestes__liste" role="menu">${gestes}</div></details>` : '';
-  const ligne = (l, v) => `<li><span>${l}</span><b>${v}</b></li>`;
-  return pageM1(enteteM1(c.name, { ariane: [['Comptes', { v: 'soc', t: 'roles' }], [c.name]], titreHtml: `<div class="entete-page__titre"><span class="avatar avatar--${role.classe}" aria-hidden="true">${esc(initialesDeCompte(c.name))}</span><h1 class="titre-nu">${esc(c.name)}</h1></div>`, marques: `<span class="etiquette-role etiquette-role--${role.classe}">${esc(role.libelle)}</span>${pastille(ton, lib)}`, actions: menu })
-    + `<section class="carte" aria-labelledby="titre-compte"><div class="carte__titre">${hi('user', 20)}<h2 class="titre-nu" id="titre-compte">Le compte</h2></div>${zoneDAlerte('alerte-compte')}<ul class="liste-donnees">${ligne('Nom', esc(c.name))}${ligne('Identifiant de connexion', ligneDeLIdentifiant)}${ligne('Rôle', esc(role.libelle))}${ligne('Établissements', esc(etablissementsDuCompte(c, affectations, etabs)))}${ligne('Statut', esc(lib))}${ligne('Connexion', esc(connexionEnClair(c.derniere_connexion_le)))}${prop ? ligne('Mot de passe', c.mot_de_passe_est_l_identifiant === true ? 'Encore son identifiant' : 'Choisi par la personne') : ''}${c.email ? ligne('E-mail', esc(c.email)) : ''}</ul></section>`
-    + (e && (role.cle === 'vendeur' || role.cle === 'observateur' || role.cle === 'responsable') ? `<p class="carte__pied">${boutonM1('Équipe de l’établissement', { a: 'm1equipe', data: { uuid: e.uuid }, apres: 'arrowr' })}</p>` : ''));
+  if (c === null) return pageIntrouvable();
+  const affectations = Lire.ici('affectations'), etabs = Lire.ici('etablissements'), role = roleAffiche(c, affectations), siennes = affectations.filter(a => a.user === c.uuid);
+  const a = siennes[0] || null, e = a && a.etablissement ? etabs.find(x => x.uuid === a.etablissement) || null : null;
+  const gestes = Autorisations.gestesSur(c.uuid, e ? e.uuid : undefined), identifiant = identifiantsLusM1().get(c.uuid);
+  const transmission = transitionsM1().transmissions[c.uuid];
+  const acts = boutonsDuCompteFi(c, e, gestes) + (e && c.role_societe === 'membre' ? fiBtn('Équipe de l’établissement', 'm1equipe', { uuid: e.uuid }, { c: 'gray', icon: 'arrowr' }) : '');
+  const courriel = c.role_societe === 'proprietaire' ? 'Adresse e-mail de connexion' : c.role_societe === 'expert_comptable' ? 'Adresse e-mail professionnelle (reçoit les liens de son mot de passe)' : 'Adresse e-mail de contact';
+  let corps = fiSec('', fiIl([
+    ['Nom', esc(c.name)],
+    ['Identifiant de connexion', identifiant ? `<span class="nombre-fixe" aria-label="Identifiant">${esc(identifiant)}</span>` : null, '—'],
+    [courriel, c.email ? esc(c.email) : null, 'Non renseignée'],
+    ['Rôle dans la société', badgeDeRole(role)],
+    ['Statut', badgeDeStatut(c)],
+    c.mot_de_passe_est_l_identifiant === true || c.mot_de_passe_est_l_identifiant === false ? ['Mot de passe', c.mot_de_passe_est_l_identifiant === true ? 'Encore l’identifiant' : 'Choisi par la personne'] : null,
+    ['Dernière connexion', c.derniere_connexion_le ? esc(connexionEnClair(c.derniere_connexion_le).replace(/^Dernière connexion /, '')) : null, 'Jamais connecté'],
+    transmission ? ['Transmission de la propriété', 'Lien envoyé, valable jusqu’au ' + fd(addDays(transmission, 1))] : null,
+  ], 2));
+  if (c.role_societe === 'membre' && a !== null) {
+    const casesDe = Lire.ici('autorisations_affectations').filter(x => x.affectation === a.uuid).map(x => x.autorisation);
+    const libelles = new Map(Lire.ici('referentiel_autorisations_etablissement').map(l => [l.cle, l.libelle]));
+    const responsable = a.role === 'responsable', parQui = a.nomme_par ? Lire.parUuid('users', a.nomme_par) : null;
+    corps += fiSec('Établissement', fiTable({ foot: false, rows: [a], cols: [
+      { h: 'Établissement', k: () => esc(e ? e.nom : '—') },
+      { h: 'Rôle', k: () => esc(ETIQUETTES_DE_ROLE[a.role] || a.role) },
+      { h: 'Autorisations', k: () => (responsable ? 'Tous les droits de l’établissement, sans case' : casesDe.length ? casesDe.map(k => esc(libelles.get(k) || k)).join('<br>') : '<span class="ph">—</span>') },
+      { h: 'Nomination', k: () => (responsable && parQui ? 'Nommé par ' + esc(parQui.name) : '<span class="ph">—</span>') },
+    ] }));
+  }
+  if (c.role_societe === 'administrateur') {
+    const tous = siennes.some(x => x.etablissement === null), choisis = siennes.map(x => etabs.find(y => y.uuid === x.etablissement)).filter(Boolean);
+    const referentiel = new Map(Lire.ici('referentiel_autorisations_societe').map(l => [l.cle, l.libelle]));
+    const casesDeSociete = Lire.ici('autorisations_societe').filter(x => x.user === c.uuid).map(x => x.autorisation);
+    corps += fiSec('Établissements', fiTable({ foot: false, rows: tous ? [{ nom: 'Tous les établissements, présents et futurs' }] : choisis, cols: [
+      { h: 'Établissement', k: x => esc(x.nom) }, { h: 'Rôle', k: () => 'Administrateur' }, { h: 'Autorisations', k: () => 'Tous les droits de gestion de l’établissement, sans la vente' },
+    ] }))
+      + fiSec('Autorisations de société', casesDeSociete.length ? `<ul class="pg-ul">${casesDeSociete.map(k => `<li>${esc(referentiel.get(k) || k)}</li>`).join('')}</ul>` : '<p class="ph">Aucune</p>');
+  }
+  return fiPage(esc(c.name), corps, { bc: [['Comptes', { v: 'soc', t: 'roles' }], [c.name, null]], acts });
 }
+
+/* ------------------------------------------------------------------ les gestes d'un administrateur */
+const casesDeSocieteM1 = () => Lire.ici('referentiel_autorisations_societe');
+const accesDeLAdministrateur = (nom, tous, etabs, choisis) => `<fieldset class="choix-motif"><legend class="champ__libelle">Accès</legend><label class="choix-motif__option"><input type="radio" name="acces" value="tous"${tous ? ' checked' : ''}><span>Tous les établissements, présents et futurs</span></label><label class="choix-motif__option"><input type="radio" name="acces" value="selection"${tous ? '' : ' checked'}><span>Une sélection d’établissements</span></label></fieldset>
+  <div class="champ" id="bloc-selection"${tous ? ' hidden' : ''}>${etabs.map(e => `<label class="choix-motif__option"><input type="checkbox" name="etabs" value="${e.uuid}"${choisis.includes(e.uuid) ? ' checked' : ''}><span>${esc(e.nom)}</span></label>`).join('')}</div>`;
+/* « Modifier la portée et les autorisations de société » : la portée (administrateur.portee) et les cases de société
+   (autorisations.cocher, avec autorisations_societe) sont deux gestes du serveur, chacun son formulaire, son alerte et son bouton. */
+A.m1adminmod = affichage(ds => {
+  const c = Lire.parUuid('users', ds.uuid);
+  if (c === null) return ligneDisparueM1();
+  closePop();
+  const etabs = [...Lire.ici('etablissements')].sort((x, y) => x.code.localeCompare(y.code)), siennes = Lire.ici('affectations').filter(x => x.user === c.uuid);
+  const tous = siennes.some(x => x.etablissement === null), choisis = siennes.map(x => x.etablissement).filter(Boolean);
+  const grille = siennes.slice().sort((x, y) => (x.etablissement === null ? -1 : 0) - (y.etablissement === null ? -1 : 0))[0] || null;
+  const gardees = grille === null ? [] : Lire.ici('autorisations_affectations').filter(x => x.affectation === grille.uuid).map(x => x.autorisation);
+  const cochees = new Set(Lire.ici('autorisations_societe').filter(x => x.user === c.uuid).map(x => x.autorisation));
+  $('#modal').innerHTML = `<div class="voile voile--centre" data-a="m1fermerfenetre-fond"><section class="fenetre" role="dialog" aria-modal="true" aria-labelledby="titre-fenetre"><div class="fenetre__tete"><span class="fenetre__icone fenetre__icone--ok">${hi('users', 22)}</span><div class="fenetre__titres"><h2 class="fenetre__titre" id="titre-fenetre">Modifier la portée et les autorisations de société</h2><p class="fenetre__sous-titre">${esc(c.name)}</p></div></div>
+    <form data-f="m1adminportee" id="f-m1adminportee" novalidate><input type="hidden" name="compte" value="${c.uuid}">${accesDeLAdministrateur(c.name, tous, etabs, choisis)}${zoneDAlerte('alerte-portee')}<div class="fenetre__pied">${boutonM1('Enregistrer la portée', { ton: 'principal', submit: 1, form: 'f-m1adminportee' })}</div></form>
+    <form data-f="m1adminsociete" id="f-m1adminsociete" novalidate><input type="hidden" name="compte" value="${c.uuid}"><input type="hidden" name="etab" value="${grille === null || grille.etablissement === null ? '' : grille.etablissement}">${gardees.map(k => `<input type="hidden" name="autorisations_gardees" value="${esc(k)}">`).join('')}
+      <fieldset class="choix-motif"><legend class="champ__libelle">Autorisations de société</legend>${casesDeSocieteM1().map(l => `<label class="choix-motif__option"><input type="checkbox" name="societe" value="${esc(l.cle)}"${cochees.has(l.cle) ? ' checked' : ''}><span>${esc(l.libelle)}</span></label>`).join('')}</fieldset>${zoneDAlerte('alerte-societe')}<div class="fenetre__pied">${boutonM1('Annuler', { a: 'm1fermerfenetre' })}${boutonM1('Enregistrer les autorisations de société', { ton: 'principal', submit: 1, form: 'f-m1adminsociete' })}</div></form></section></div>`;
+});
+F.m1adminportee = ecrit('administrateur.portee', f => ({ donnees: { compte: fval(f, 'compte'), tous: fval(f, 'acces') === 'tous', etablissements: fall(f, 'etabs') }, alerte: 'alerte-portee', apres: () => closeModal() }));
+F.m1adminsociete = ecrit('autorisations.cocher', f => {
+  const donnees = { compte: fval(f, 'compte'), autorisations: fall(f, 'autorisations_gardees'), autorisations_societe: fall(f, 'societe') };
+  if (fval(f, 'etab') !== '') donnees.etablissement = fval(f, 'etab');
+  return { donnees, alerte: 'alerte-societe', apres: () => closeModal() };
+});
+/* « Changer de rôle » : un administrateur devient vendeur, observateur ou responsable d'un établissement ouvert, un compte
+   de membre devient administrateur (tous les établissements ou une sélection) ; le compte garde son identifiant et son
+   historique (compte.modifier). */
+A.m1adminrole = affichage(ds => {
+  const c = Lire.parUuid('users', ds.uuid);
+  if (c === null) return ligneDisparueM1();
+  closePop();
+  const etabs = [...Lire.ici('etablissements')].sort((x, y) => x.code.localeCompare(y.code));
+  const deVersMembre = c.role_societe === 'administrateur';
+  const champs = deVersMembre
+    ? `<p class="fenetre__texte">Le compte garde son identifiant et son historique ; ses ventes passées restent à son nom. Il n’a plus aucune portée d’administrateur.</p><div class="tuiles-choix" role="radiogroup" aria-label="Nouveau rôle">${[['vendeur', 'Vendeur', 'Vend et encaisse'], ['observateur', 'Observateur', 'Consulte'], ['responsable', 'Responsable', 'Tous les droits ici']].map(([k, nom, detail], i) => `<label class="tuile-choix tuile-choix--${k}"><input class="sr" type="radio" name="role" value="${k}"${i === 0 ? ' checked' : ''}><span class="tuile-choix__nom">${nom}</span><span class="tuile-choix__detail">${detail}</span><span class="tuile-choix__radio" aria-hidden="true"></span></label>`).join('')}</div>
+      <div class="champ"><label class="champ__libelle" for="champ-etab-role">Son établissement, définitif</label><select class="champ__saisie" id="champ-etab-role" name="etab_choisi">${etablissementsPourDevenirMembreM1(c).map(e => `<option value="${e.uuid}">${esc(e.nom)}</option>`).join('')}</select></div>`
+    : `<p class="fenetre__texte">Le compte garde son identifiant et son historique. Il n’a plus d’affectation de membre ; ses ventes passées restent à son nom.</p>${accesDeLAdministrateur(c.name, true, etabs, [])}`;
+  fenetreSimple({ compte: c.uuid, etab: '', titre: 'Changer de rôle', sousTitre: c.name, ton: 'ok', icone: 'users', formulaire: 'm1adminrole', bouton: deVersMembre ? 'Changer le rôle' : 'Devenir administrateur', champs });
+});
+F.m1adminrole = ecrit('compte.modifier', f => {
+  const c = Lire.parUuid('users', fval(f, 'compte'));
+  if (c === null) return ligneDisparueM1();
+  const donnees = { compte: c.uuid };
+  if (c.role_societe === 'administrateur') { donnees.role = fval(f, 'role'); donnees.etablissement = fval(f, 'etab_choisi'); } else { donnees.role = 'administrateur'; donnees.tous = fval(f, 'acces') === 'tous'; donnees.etablissements = fall(f, 'etabs'); }
+  return { donnees, alerte: 'alerte-fenetre', apres: () => closeModal() };
+});
+
+/* ------------------------------------------------------------------ les gestes qui attendent leur module (transition.<clé>)
+   Transmettre la propriété, céder un établissement, indiquer l'établissement principal et changer de SIRET gardent leur
+   geste de transition d'aujourd'hui : le corps contrôle la saisie comme avant et garde son effet dans la page (S). */
+A.m1transmettre = affichage(ds => {
+  const c = Lire.parUuid('users', ds.uuid);
+  if (c === null) return ligneDisparueM1();
+  closePop();
+  fenetreSimple({ compte: c.uuid, etab: '', titre: 'Transmettre la propriété', sousTitre: c.name, ton: 'attention', icone: 'users', formulaire: 'm1transmettre', bouton: 'Transmettre',
+    champs: `<p class="fenetre__texte">Un lien, valable 24 heures, part à l’adresse que ${esc(c.name)} a renseignée dans son profil : la propriété ne passera que quand cette personne l’aura suivi, connectée à son compte, et vous pourrez annuler d’ici là. Elle deviendra alors le propriétaire de la société, avec son adresse pour adresse de connexion ; vous deviendrez administrateur, avec toutes les autorisations d’établissement sauf celles de vente et toutes celles de la société.</p><div class="champ"><label class="champ__libelle" for="champ-mdp-transmettre">Votre mot de passe</label><input class="champ__saisie" id="champ-mdp-transmettre" name="mdp" type="password" autocomplete="current-password"></div>` });
+});
+F.m1transmettre = ecrit('transition.mem', f => {
+  const c = Lire.parUuid('users', fval(f, 'compte'));
+  if (c === null) return ligneDisparueM1();
+  if (fval(f, 'mdp') === '') return montrerLAlerte('alerte-fenetre', 'Saisissez votre mot de passe.');
+  if (!c.email) return montrerLAlerte('alerte-fenetre', 'Cet administrateur n’a pas encore renseigné son adresse e-mail dans son profil.');
+  transitionsM1().transmissions[c.uuid] = TODAY;
+  closeModal();
+  render();
+  fiNotify('Un lien a été envoyé à l’adresse de cet administrateur : la propriété ne passera que quand il l’aura suivi.');
+  return undefined;
+});
+const estPrincipalM1 = e => { const t = transitionsM1(); return t.principal === null ? e.est_etablissement_principal === true : t.principal === e.uuid; };
+const estCedeM1 = e => transitionsM1().cedes.includes(e.uuid);
+A.m1siret = affichage(ds => {
+  const e = Lire.parUuid('etablissements', ds.uuid);
+  if (e === null) return ligneDisparueM1();
+  closePop();
+  fenetreSimple({ compte: '', etab: e.uuid, titre: 'Changer de SIRET', sousTitre: e.nom, ton: 'attention', icone: 'pin', formulaire: 'm1siret', bouton: 'Confirmer',
+    champs: `<p class="fenetre__texte">L’établissement déménage : son nouveau SIRET, du même SIREN, est contrôlé au répertoire Sirene et prend effet aujourd’hui. L’établissement garde ses documents, son stock, son équipe et son historique ; l’ancien SIRET reste réservé et figure toujours sur les documents déjà émis. Un déménagement dans un autre territoire de TVA passe par un nouvel établissement.</p><div class="champ"><label class="champ__libelle" for="champ-nic-siret">NIC du nouveau SIRET</label><input class="champ__saisie nombre-fixe" id="champ-nic-siret" name="nic" maxlength="5" inputmode="numeric" autocomplete="off"></div><div class="champ"><label class="champ__libelle" for="champ-mdp-siret">Votre mot de passe</label><input class="champ__saisie" id="champ-mdp-siret" name="mdp" type="password" autocomplete="current-password"></div>` });
+});
+F.m1siret = ecrit('transition.etabst', f => {
+  const e = Lire.parUuid('etablissements', fval(f, 'etab')), nic = fval(f, 'nic');
+  if (e === null) return ligneDisparueM1();
+  if (!/^\d{5}$/.test(nic)) return montrerLAlerte('alerte-fenetre', 'Le NIC compte 5 chiffres.');
+  if (fval(f, 'mdp') === '') return montrerLAlerte('alerte-fenetre', 'Saisissez votre mot de passe.');
+  if (!Services.insee.etablissements().some(x => x.siret === siretDeLEntree(nic))) return montrerLAlerte('alerte-fenetre', Messages.texte('refus.etablissements.siret_inconnu_au_repertoire', {}));
+  closeModal();
+  fiNotify('Cet établissement est libre : dans la maquette, créez plutôt un nouvel établissement avec lui.', 'warning');
+  return undefined;
+});
+A.m1principal = affichage(ds => {
+  const e = Lire.parUuid('etablissements', ds.uuid);
+  if (e === null) return ligneDisparueM1();
+  closePop();
+  fenetreSimple({ compte: '', etab: e.uuid, titre: 'Indiquer comme établissement principal', sousTitre: e.nom, ton: 'ok', icone: 'store', formulaire: 'm1principal', bouton: 'Indiquer comme principal',
+    champs: '<p class="fenetre__texte">Une simple information : l’établissement principal n’a aucun privilège sur vos autres établissements, ni effet sur vos réglages ou vos documents. L’établissement qui l’était ne l’est plus.</p>' });
+});
+F.m1principal = ecrit('transition.etabst', f => {
+  const e = Lire.parUuid('etablissements', fval(f, 'etab'));
+  if (e === null) return ligneDisparueM1();
+  transitionsM1().principal = e.uuid;
+  closeModal();
+  render();
+  fiNotify('L’établissement est indiqué comme établissement principal.');
+  return undefined;
+});
+A.m1ceder = affichage(ds => {
+  const e = Lire.parUuid('etablissements', ds.uuid);
+  if (e === null) return ligneDisparueM1();
+  closePop();
+  fenetreSimple({ compte: '', etab: e.uuid, titre: 'Céder l’établissement', sousTitre: e.nom, ton: 'attention', icone: 'lock', formulaire: 'm1ceder', bouton: 'Céder l’établissement',
+    champs: `<p class="fenetre__texte">${e.statut === 'actif' ? 'La cession est définitive : l’établissement est fermé et ne se rouvrira pas. Ses journées en attente sont clôturées.' : 'La cession est définitive : l’établissement, déjà fermé, ne se rouvrira plus, et il n’est ni rouvert ni recontrôlé au répertoire Sirene pour être cédé.'}</p><div class="champ"><label class="champ__libelle" for="champ-nom-cession">Retapez le nom de l’établissement : ${esc(e.nom)}</label><input class="champ__saisie" id="champ-nom-cession" name="nom" autocomplete="off"></div><div class="champ"><label class="champ__libelle" for="champ-mdp-cession">Votre mot de passe</label><input class="champ__saisie" id="champ-mdp-cession" name="mdp" type="password" autocomplete="current-password"></div>` });
+});
+F.m1ceder = ecrit('transition.etabst', f => {
+  const e = Lire.parUuid('etablissements', fval(f, 'etab'));
+  if (e === null) return ligneDisparueM1();
+  if (fval(f, 'nom') !== e.nom) return montrerLAlerte('alerte-fenetre', 'Le nom retapé n’est pas celui de l’établissement.');
+  if (fval(f, 'mdp') === '') return montrerLAlerte('alerte-fenetre', 'Saisissez votre mot de passe.');
+  transitionsM1().cedes.push(e.uuid);
+  closeModal();
+  render();
+  fiNotify('L’établissement ' + esc(e.nom) + ' est cédé.');
+  return undefined;
+});
 /* « Créer un administrateur » : montré par la garde de la société (Autorisations.gestesDeLaSociete(), le propriétaire
    seul, dans une société de type entreprise) ; l'accès à tous les établissements ou à une sélection. */
 A.m1adminnew = affichage(() => {
@@ -700,7 +968,7 @@ A.m1adminnew = affichage(() => {
     <div class="champ" id="bloc-selection" hidden>${etabs.map(e => `<label class="choix-motif__option"><input type="checkbox" name="etabs" value="${e.uuid}"><span>${esc(e.nom)}</span></label>`).join('')}</div>` });
 });
 CH.m1acces = affichage(el => { const b = document.getElementById('bloc-selection'); if (b) b.hidden = el.value !== 'selection'; });
-ecouter(document, 'change', aiguillage(e => { if (e.target.name === 'acces' && e.target.closest('#f-m1adminnew')) CH.m1acces(e.target, e); }));
+ecouter(document, 'change', aiguillage(e => { if (e.target.name === 'acces' && e.target.closest('#f-m1adminnew, #f-m1adminportee, #f-m1adminrole')) CH.m1acces(e.target, e); }));
 F.m1adminnew = ecrit('administrateur.creer', f => ({
   donnees: { nom: fval(f, 'nom'), tous: fval(f, 'acces') === 'tous', etablissements: fall(f, 'etabs') }, jeton: fval(f, 'jeton'), alerte: 'alerte-fenetre',
   confirmer: r => esc(Messages.texte(r.confirmation.cle_message, r.confirmation.parametres)), apres: () => closeModal(),
@@ -720,29 +988,46 @@ const ACTIONS_D_AUDIT = Object.freeze({
 const libelleDeLAction = a => ACTIONS_D_AUDIT[a] || a.replace(/_/g, ' ');
 const instantEnClair = iso => { const p = Object.fromEntries(new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(new Date(iso)).map(x => [x.type, x.value])); return p.day + '/' + p.month + '/' + p.year + ' ' + p.hour + ':' + p.minute; };
 const filtreAudit = { categorie: '', etablissement: '', origine: '' };
+const TON_D_AUDIT_FI = Object.freeze({ acces: 'warning', operations: 'info', verification: 'success' });
+const badgeDeCategorie = categorie => fiBadge(esc((CATEGORIES_D_AUDIT[categorie] || [categorie])[0]), TON_D_AUDIT_FI[categorie] || 'gray');
 function pgAudit() {
   const journal = Lire.ici('journal_audit').slice().sort((a, b) => b.sequence - a.sequence || b.created_at.localeCompare(a.created_at)), etabs = Lire.ici('etablissements');
   const nomEtab = u => u === null ? 'La société (hors établissement)' : (etabs.find(e => e.uuid === u) || { nom: 'Établissement' }).nom;
-  const options = (cles, courant, libelle) => cles.map(k => `<option value="${esc(k)}"${courant === k ? ' selected' : ''}>${esc(libelle(k))}</option>`).join('');
-  const select = (champ, titre, vide, cles, libelle) => `<label class="champ-filtre"><span class="champ__libelle">${titre}</span><select class="champ__saisie" data-c="m1filtreaudit" data-champ="${champ}"><option value="">${vide}</option>${options(cles, filtreAudit[champ], libelle)}</select></label>`;
-  const lignes = journal.map(j => `<tr data-uuid="${j.uuid}" data-categorie="${j.categorie}" data-etablissement="${j.etablissement === null ? 'societe' : j.etablissement}" data-origine="${j.origine}"><td>${instantEnClair(j.created_at)}</td><td>${pastille((CATEGORIES_D_AUDIT[j.categorie] || ['', 'neutre'])[1], (CATEGORIES_D_AUDIT[j.categorie] || [j.categorie])[0])}</td><td>${esc(libelleDeLAction(j.action))}</td><td>${esc(nomEtab(j.etablissement))}</td><td>${esc(j.auteur_libelle || '—')}</td><td>${boutonM1('Afficher', { petit: 1, a: 'go', data: { r: JSON.stringify({ v: 'soc', t: 'audit', x: j.uuid }) } })}</td></tr>`).join('');
-  return pageM1(enteteM1('Journal d’audit', { titreBulle: 'Toutes les actions sur la société et ses établissements que votre portée vous montre. Une entrée ne change jamais.', sousTitre: `${journal.length} entrées` })
-    + `<div class="barre-outils">${select('categorie', 'Catégorie', 'Toutes', Object.keys(CATEGORIES_D_AUDIT), k => CATEGORIES_D_AUDIT[k][0])}${select('etablissement', 'Établissement', 'Tous', ['societe'].concat(etabs.map(e => e.uuid)), k => k === 'societe' ? 'La société (hors établissement)' : nomEtab(k))}${select('origine', 'Origine', 'Toutes', Object.keys(ORIGINES_D_AUDIT), k => ORIGINES_D_AUDIT[k])}</div>`
-    + `<div class="tableau-defilant"><table class="tableau" id="journal-audit"><thead><tr><th>Date (heure de Paris)</th><th>Catégorie</th><th>Action</th><th>Établissement</th><th>Auteur</th><th></th></tr></thead><tbody>${lignes}</tbody></table></div>`);
+  const selection = (champ, titre, cles, libelle) => `<label><span>${titre}</span><span class="fi-in"><select data-c="m1filtreaudit" data-champ="${champ}" aria-label="${titre}"><option value="">Tous</option>${cles.map(k => `<option value="${esc(k)}"${filtreAudit[champ] === k ? ' selected' : ''}>${esc(libelle(k))}</option>`).join('')}</select></span></label>`;
+  const filtres = `<div class="pg-filtres pg-mb" role="group" aria-label="Filtrer le journal">${selection('categorie', 'Catégorie', Object.keys(CATEGORIES_D_AUDIT), k => CATEGORIES_D_AUDIT[k][0])}${selection('etablissement', 'Établissement', ['societe'].concat(etabs.map(e => e.uuid)), k => (k === 'societe' ? 'La société (hors établissement)' : nomEtab(k)))}${selection('origine', 'Origine', Object.keys(ORIGINES_D_AUDIT), k => ORIGINES_D_AUDIT[k])}</div>`;
+  const ecarte = j => (filtreAudit.categorie !== '' && j.categorie !== filtreAudit.categorie) || (filtreAudit.etablissement !== '' && (j.etablissement === null ? 'societe' : j.etablissement) !== filtreAudit.etablissement) || (filtreAudit.origine !== '' && j.origine !== filtreAudit.origine);
+  return fiPage('Journal d’audit', filtres + fiTable({
+    id: 'journal-audit', rows: journal, search: 1, empty: 'Aucune entrée', per: 25,
+    rowAttr: j => `data-uuid="${j.uuid}" data-categorie="${esc(j.categorie)}" data-etablissement="${j.etablissement === null ? 'societe' : j.etablissement}" data-origine="${esc(j.origine)}"${ecarte(j) ? ' data-ecarte="1"' : ''}`,
+    cols: [
+      { h: 'Date (heure de Paris)', k: j => instantEnClair(j.created_at) },
+      { h: 'Catégorie', k: j => badgeDeCategorie(j.categorie) },
+      { h: 'Action', k: j => esc(libelleDeLAction(j.action)) },
+      { h: 'Établissement', k: j => esc(nomEtab(j.etablissement)) },
+      { h: 'Auteur', k: j => esc(j.auteur_libelle || '—') },
+    ],
+    ra: j => fiLink('Afficher', 'go', { r: JSON.stringify({ v: 'soc', t: 'audit', x: j.uuid }) }, { icon: 'eye' }),
+  }), { sub: `${journal.length} entrées. Une entrée ne change jamais ; vous ne voyez que ce que votre portée montre.` });
 }
 CH.m1filtreaudit = affichage(el => {
   filtreAudit[el.dataset.champ] = el.value;
-  document.querySelectorAll('#journal-audit tbody tr').forEach(l => { l.hidden = !((!filtreAudit.categorie || l.dataset.categorie === filtreAudit.categorie) && (!filtreAudit.etablissement || l.dataset.etablissement === filtreAudit.etablissement) && (!filtreAudit.origine || l.dataset.origine === filtreAudit.origine)); });
+  document.querySelectorAll('#journal-audit tbody tr').forEach(l => {
+    const ecarte = (filtreAudit.categorie !== '' && l.dataset.categorie !== filtreAudit.categorie) || (filtreAudit.etablissement !== '' && l.dataset.etablissement !== filtreAudit.etablissement) || (filtreAudit.origine !== '' && l.dataset.origine !== filtreAudit.origine);
+    if (ecarte) l.dataset.ecarte = '1'; else delete l.dataset.ecarte;
+  });
 });
 function pgAuditView(d, r) {
   const j = Lire.parUuid('journal_audit', r.x);
-  if (j === null) return pasOuverte();
-  const etabs = Lire.ici('etablissements'), valeurs = o => o && Object.keys(o).length ? `<dl class="liste-valeurs">${Object.entries(o).map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(typeof v === 'object' ? JSON.stringify(v) : String(v))}</dd>`).join('')}</dl>` : '<span>Aucune</span>';
-  const ligne = (l, v) => `<li><span>${l}</span><b>${v}</b></li>`, [, ton] = CATEGORIES_D_AUDIT[j.categorie] || ['', 'neutre'];
-  return pageM1(enteteM1('Entrée du journal d’audit', { ariane: [['Journal d’audit', { v: 'soc', t: 'audit' }], ['Afficher']] })
-    + `<div class="deux-colonnes"><section class="carte"><div class="carte__titre"><h2 class="titre-nu">Entrée</h2></div><ul class="liste-donnees">${ligne('Date (heure de Paris)', instantEnClair(j.created_at))}${ligne('Catégorie', pastille(ton, (CATEGORIES_D_AUDIT[j.categorie] || [j.categorie])[0]))}${ligne('Action', esc(libelleDeLAction(j.action)))}${ligne('Établissement', j.etablissement === null ? 'La société (hors établissement)' : esc((etabs.find(e => e.uuid === j.etablissement) || { nom: 'Établissement' }).nom))}${ligne('Auteur', esc(j.auteur_libelle || '—'))}${ligne('Origine', esc(ORIGINES_D_AUDIT[j.origine] || j.origine))}</ul></section>
-    <section class="carte"><div class="carte__titre"><h2 class="titre-nu">Valeurs</h2></div><ul class="liste-donnees">${ligne('Avant', valeurs(j.anciennes_valeurs))}${ligne('Après', valeurs(j.nouvelles_valeurs))}</ul></section></div>
-    <section class="carte"><div class="carte__titre"><h2 class="titre-nu">Chaîne et conservation</h2></div><ul class="liste-donnees">${ligne('Place dans sa chaîne', String(j.sequence))}${ligne('Conservée jusqu’au', instantEnClair(j.expire_le).slice(0, 10))}${ligne('Empreinte', `<code class="nombre-fixe">${esc(j.empreinte)}</code>`)}</ul></section>`);
+  if (j === null) return pageIntrouvable();
+  const etabs = Lire.ici('etablissements'), valeurs = o => o && Object.keys(o).length ? `<dl class="pg-vals">${Object.entries(o).map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(typeof v === 'object' ? JSON.stringify(v) : String(v))}</dd>`).join('')}</dl>` : '<span class="ph">Aucune</span>';
+  const etab = j.etablissement === null ? 'La société (hors établissement)' : esc((etabs.find(e => e.uuid === j.etablissement) || { nom: 'Établissement' }).nom);
+  return fiPage('Entrée du journal d’audit', fiSec('', fiIl([
+    ['Date (heure de Paris)', instantEnClair(j.created_at)], ['Catégorie', badgeDeCategorie(j.categorie)], ['Action', esc(libelleDeLAction(j.action))],
+    ['Établissement', etab], ['Auteur', esc(j.auteur_libelle || '—')], ['Origine', esc(ORIGINES_D_AUDIT[j.origine] || j.origine)],
+  ], 2))
+    + fiSec('Valeurs', fiIl([['Avant', valeurs(j.anciennes_valeurs)], ['Après', valeurs(j.nouvelles_valeurs)]], 2))
+    + fiSec('Chaîne et conservation', fiIl([['Place dans sa chaîne', String(j.sequence)], ['Conservée jusqu’au', instantEnClair(j.expire_le).slice(0, 10)], ['Empreinte', `<code class="nombre-fixe">${esc(j.empreinte)}</code>`]], 1)),
+  { bc: [['Journal d’audit', { v: 'soc', t: 'audit' }], ['Afficher', null]] });
 }
 
 /* ------------------------------------------------------------------ société sans dossier d'aujourd'hui
@@ -774,8 +1059,9 @@ function ecranDuModule1(r) {
   return null;
 }
 function viewSansDossierM1(r) {
-  if (!['prop', 'admin', 'adminp'].includes(qui().role)) return pasOuverte();
+  if (r.v === 'm' && etablissementDeLaRoute(r) === null) return pageIntrouvable();
+  if (!['prop', 'admin', 'adminp'].includes(qui().role)) return pageNonOuverte();
   if (r.v === 'acc') return pgAccueilSansDossierM1();
   if (r.v === 'm' && r.t === 'equipe') return pgEquipe(r);
-  return ecranDuModule1(r) || pasOuverte();
+  return ecranDuModule1(r) || pageIntrouvable();
 }

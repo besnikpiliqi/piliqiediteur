@@ -973,9 +973,9 @@ let lpTableauCourant = null;
 function filtreLp(d, g) { S.lpFil = S.lpFil || {}; const k = d + '|' + g; return (S.lpFil[k] = S.lpFil[k] || { q: '', e: '', s: '' }); }
 const lpOkType = (y, q) => !q || (q === 'pro' ? !!(y.v && y.v.pro) : !(y.v && y.v.pro));
 const lpOkEtat = (y, e) => { const t = e && LP_ETATS.find(x => x[0] === e); return !t || t[2](y); };
-const lpTexte = y => sansAccents([y.n, y.obj, y.imei, y.sn, y.numAj && y.numAj.ser, y.etat, y.prov, y.v && y.v.nom, y.v && y.v.pre, y.v && y.v.dom, y.v && y.v.siret, y.v && y.v.pid && y.v.pid.num, y.v && y.v.rep && y.v.rep.nom, y.fac && y.fac.numF].filter(Boolean).join(' '));
+const lpTexte = y => pnorm([y.n, y.obj, y.imei, y.sn, y.numAj && y.numAj.ser, y.etat, y.prov, y.v && y.v.nom, y.v && y.v.pre, y.v && y.v.dom, y.v && y.v.siret, y.v && y.v.pid && y.v.pid.num, y.v && y.v.rep && y.v.rep.nom, y.fac && y.fac.numF].filter(Boolean).join(' '));
 function rachatsFiltres(d, g, lignes) {
-  const F = filtreLp(d, g), mots = sansAccents((F.s || '').trim()).split(/\s+/).filter(Boolean);
+  const F = filtreLp(d, g), mots = pnorm((F.s || '').trim()).split(/\s+/).filter(Boolean);
   return lignes.filter(y => lpOkType(y, F.q) && lpOkEtat(y, F.e) && (!mots.length || mots.every(w => lpTexte(y).includes(w))));
 }
 function filtresDuLivre(d, g, lignes) {

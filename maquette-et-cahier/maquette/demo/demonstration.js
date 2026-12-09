@@ -190,6 +190,9 @@ const Demonstration = (() => {
         evenement.stopPropagation();
         evenement.preventDefault();
         fenetre.closePop();
+        /* Comme tout geste qui écrit : la page est occupée pendant la demande (les tests et le curseur le savent), et une
+           erreur du code dit la phrase générique du catalogue, le détail allant à la console. */
+        fenetre.occuper(1);
         serveur('connexion.demonstration', { compte: choix.dataset.quiCompte }).then((reponse) => {
           if (reponse.ok) {
             fenetre.closeModal();
@@ -198,7 +201,10 @@ const Demonstration = (() => {
           } else {
             fenetre.toast(Messages.texte(reponse.refus.cle_message, reponse.refus.parametres), 'warn');
           }
-        });
+        }).catch((erreur) => {
+          fenetre.console.error('PILIQI (démonstration) : erreur d’un geste', erreur);
+          fenetre.toast(echapper(Messages.texte('refus.base.structure', {})), 'warn');
+        }).finally(() => fenetre.occuper(-1));
         return;
       }
       const ouvrir = cible.closest('[data-a="who"]');

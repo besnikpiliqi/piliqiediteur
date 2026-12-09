@@ -16,8 +16,8 @@
      sens, la maquette telle quelle passe ;
    - C7 refuse chaque nom interdit d'un faux app-essai.js, un échec par appel, et le moteur hors de la liste blanche
      de demonstration.js ;
-   - C9 refuse un écouteur branché par addEventListener, en propriété on…, ou par ecouter avec un gestionnaire non
-     marqué, et un aiguillage qui écrit dans S ; il accepte les gestionnaires marqués, nommés marqués et de registre ;
+   - C9 refuse un écouteur branché par addEventListener, en propriété on…, en attribut on…= d'une balise d'un gabarit
+     HTML, ou par ecouter avec un gestionnaire non marqué, et un aiguillage qui écrit dans S ; il accepte les gestionnaires marqués, nommés marqués et de registre ;
    - troisième contrôle : C7 refuse chaque contournement de la sonde t08 (this, (0, eval), import(…)) et le compteur du
      serveur, et exige 'use strict' en tête de chaque app-*.js, dont la concaténation se lit en mode strict (sonde
      t08b) ; C9 refuse dans l'action d'un geste à jeton tout contrôle de son auteur (E1) ;
@@ -498,6 +498,29 @@ test('C9 : un écouteur se branche par ecouter, avec un gestionnaire marqué ; t
   }
 });
 
+test('C9 : un gestionnaire en attribut d\'une balise d\'un gabarit HTML (onsubmit, onclick, onchange…) échoue, à sa ligne ; un commentaire, une valeur d\'attribut et une balise sans gestionnaire passent', () => {
+  const lignes = [
+    '/* le formulaire n\'a plus onsubmit="return false" : <form onsubmit="x"> */',
+    '// <button onclick="x">',
+    'const bon = `<form data-f="m1assistant" id="f" novalidate><input name="a" value="onsubmit=1"></form>`;',
+    'const mauvais = `<form data-f="m1assistant" id="f" novalidate onsubmit="return false">${corps}</form>`;',
+    'const autre = \'<button type="button" class="b" onclick="alert(1)">Ok</button>\';',
+    'const encore = `<select\n  onchange=\'x()\'><option></option></select>`;',
+    'const texte = `Un onsubmit="x" dans une phrase, sans balise`;',
+  ];
+  const essai = maquetteAPart({ 'app-ui.js': ECOUTER, 'app-essai.js': `${lignes.join('\n')}\n` });
+  try {
+    const [, echecs] = python(`print(json.dumps(verifier.c9_ecouteurs(verifier.chemins(${JSON.stringify(essai.maquette)})), ensure_ascii=False))`);
+    const attendus = [[4, 'onsubmit'], [5, 'onclick'], [7, 'onchange']];
+    assert.equal(echecs.length, attendus.length, echecs.join('\n'));
+    attendus.forEach(([ligne, attribut]) => {
+      assert.ok(echecs.some((echec) => echec.startsWith(`C9 : app-essai.js:${ligne} pose un gestionnaire en attribut ${attribut}= dans un gabarit HTML`)), `ligne ${ligne} : ${attribut}\n${echecs.join('\n')}`);
+    });
+  } finally {
+    essai.retirer();
+  }
+});
+
 test('C9 : sans définition d\'ecouter, tout addEventListener échoue', () => {
   const essai = maquetteAPart({ 'app-essai.js': 'window.addEventListener(\'resize\', () => null);\n' });
   try {
@@ -514,7 +537,7 @@ test('C9 : sans définition d\'ecouter, tout addEventListener échoue', () => {
 test('C9 : la maquette elle-même passe, et chacun de ses écouteurs est marqué', () => {
   const [decompte, echecs] = python(`print(json.dumps(verifier.c9_ecouteurs(verifier.chemins(${JSON.stringify(DOSSIER_DE_LA_MAQUETTE)})), ensure_ascii=False))`);
   assert.deepEqual(echecs, []);
-  assert.deepEqual(decompte, { ecouter: 27, affichage: 10, aiguillage: 14, ecrit: 1, nom: 2 });
+  assert.deepEqual(decompte, { ecouter: 28, affichage: 11, aiguillage: 14, ecrit: 1, nom: 2 });
 });
 
 test('C9 : une fonction de registre écrite juste après un commentaire est vue au premier niveau, marquée ou non', () => {

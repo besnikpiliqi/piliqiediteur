@@ -351,10 +351,7 @@ test('gestes des écrans : sur les données fictives, chaque geste proposé sur 
 test('gestes des écrans : L. Ferrand autorisée à gérer les établissements et à nommer les responsables, sans l’accès à tous : son nom, sa fermeture et ses responsables, ni son code ni ses activités, seulement à Fort-de-France', async () => {
   const essais = ouvrirLesEssais((lignes) => {
     const ferrand = lignes.find(([table]) => table === 'users')[1].find((ligne) => ligne.name === 'L. Ferrand');
-    lignes.find(([table]) => table === 'autorisations_societe')[1].push(
-      { societe_id: ferrand.societe_id, user_id: ferrand.id, autorisation: 'societe.etablissements.gerer' },
-      { societe_id: ferrand.societe_id, user_id: ferrand.id, autorisation: 'societe.responsables.nommer' },
-    );
+    lignes.find(([table]) => table === 'autorisations_societe')[1].push({ societe_id: ferrand.societe_id, user_id: ferrand.id, autorisation: 'societe.responsables.nommer' });
   });
   const ferrand = essais.moteur.lire('users').find((ligne) => ligne.name === 'L. Ferrand');
   const sessions = sessionsDesComptes(essais).filter((session) => essais.moteur.un('users', session.compte).societe_id === ferrand.societe_id);
@@ -363,6 +360,68 @@ test('gestes des écrans : L. Ferrand autorisée à gérer les établissements e
   assert.equal(comptes.sessionsValables, 13);
   assert.deepEqual(etablissements.proposes['L. Ferrand (societe) → FDF'], ['compte.creer.responsable', 'etablissement.fermer', 'etablissement.modifier']);
   assert.deepEqual(etablissements.proposes['L. Ferrand (societe) → LYO'], []);
+  assert.deepEqual(essais.consignes, []);
+});
+
+/**
+ * Les gestes d'un administrateur, que les fiches de compte montrent seulement au propriétaire d'une entreprise (la garde
+ * d'administrateur.creer, lue par Autorisations.gestesDeLaSociete) : « Modifier la portée et les autorisations de
+ * société » (administrateur.portee) sur un administrateur autre que soi, « Changer de rôle » (compte.modifier) d'un
+ * administrateur vers un établissement ouvert ou d'un membre d'un établissement ouvert vers l'administration, jamais
+ * sur un compte retiré. Pour chaque session de l'espace de la société et chaque compte de sa société, le geste est
+ * accepté par le serveur exactement quand la garde de l'écran le montre.
+ */
+async function essayerLesGestesDAdministrateur(essais, sessions) {
+  const bilan = { 'administrateur.portee': { acceptes: 0, refuses: 0 }, 'compte.modifier (rôle)': { acceptes: 0, refuses: 0 } };
+  let paires = 0;
+  for (const session of sessions.filter((ligne) => ligne.espace === 'societe')) {
+    essais.neuve();
+    if (!essais.connecter(session)) {
+      continue;
+    }
+    const lecteur = essais.moteur.un('users', session.compte);
+    const montre = simple(essais.page.Autorisations.gestesDeLaSociete()).includes('administrateur.creer');
+    for (const cibleId of essais.moteur.lire('users', { societe_id: lecteur.societe_id }).map((ligne) => ligne.id)) {
+      paires += 1;
+      essais.neuve();
+      essais.connecter(session);
+      const cible = essais.moteur.un('users', cibleId);
+      const nom = `${session.nom} → ${cible.name}`;
+      const autre = cible.id !== lecteur.id;
+      const portee = await tenter(essais, bilan, 'administrateur.portee', 'administrateur.portee', { compte: cible.uuid, tous: true, etablissements: [] });
+      assert.equal(portee, montre && autre && cible.role_societe === 'administrateur', `${nom} : administrateur.portee ${portee ? 'accepté mais pas montré' : 'montré mais refusé'}`);
+      if (portee) {
+        essais.neuve();
+        essais.connecter(session);
+      }
+      const ouverts = essais.moteur.lire('etablissements', { societe_id: lecteur.societe_id }).filter((ligne) => ligne.statut === 'actif');
+      let donnees = { compte: cible.uuid, role: 'administrateur', tous: true, etablissements: [] };
+      let montreLeRole = false;
+      if (cible.role_societe === 'administrateur') {
+        const identifiant = essais.moteur.lire('identifiants', { user_id: cible.id })[0];
+        const permis = identifiant !== undefined && identifiant.etablissement_id !== null ? ouverts.filter((ligne) => ligne.id === identifiant.etablissement_id) : ouverts;
+        donnees = { compte: cible.uuid, role: 'vendeur', etablissement: permis.length === 0 ? ouverts[0].uuid : permis[0].uuid };
+        montreLeRole = montre && autre && cible.statut !== 'retire' && permis.length > 0;
+      } else if (cible.role_societe === 'membre') {
+        const etablissement = etablissementDuMembre(essais.moteur, cible);
+        montreLeRole = montre && autre && cible.statut !== 'retire' && etablissement !== null && etablissement.statut === 'actif';
+      }
+      const role = await tenter(essais, bilan, 'compte.modifier (rôle)', 'compte.modifier', donnees);
+      assert.equal(role, montreLeRole, `${nom} : compte.modifier (changer de rôle) ${role ? 'accepté mais pas montré' : 'montré mais refusé'}`);
+    }
+  }
+  essais.deconnecter();
+  return { paires, bilan };
+}
+
+test('gestes des écrans : « Modifier la portée » et « Changer de rôle » sont montrés au propriétaire d’une entreprise sur les comptes que le serveur accepte, et à personne d’autre', async (contexte) => {
+  const essais = ouvrirLesEssais();
+  const { paires, bilan } = await essayerLesGestesDAdministrateur(essais, sessionsDesComptes(essais));
+  contexte.diagnostic(`tentatives : ${JSON.stringify(bilan)}`);
+  assert.equal(paires, 42, 'les paires lecteur → compte essayées (sessions de l’espace de la société)');
+  ['administrateur.portee', 'compte.modifier (rôle)'].forEach((cle) => {
+    assert.ok(bilan[cle].acceptes > 0 && bilan[cle].refuses > 0, `${cle} : des tentatives acceptées et refusées (${JSON.stringify(bilan[cle])})`);
+  });
   assert.deepEqual(essais.consignes, []);
 });
 

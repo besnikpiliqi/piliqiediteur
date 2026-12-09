@@ -21,7 +21,8 @@ TESTS_EN_NAVIGATEUR=(
   routes charges-v7 charges-validee clients etab-flows largeurs soc-mobile soc-flows cab-routes cab-flows cab-graph totaux
   livre dash etab-routes etab-mobile cab-liens cab-compta retour bulle listes vente-form flows hidden-actions-800
   hidden-actions-1280 debord occasion marques etablissements comptes gestes-montres qui-regarde auts isolation-des-panneaux
-  publique contraste fenetres-fixes choix-en-lignes
+  publique contraste fenetres-fixes choix-en-lignes pages-de-refus administrateur m1-mobile dec-visible
+  fenetres-clavier affichage-zero-appel deux-onglets persistance
 )
 ECHECS=()
 
@@ -44,7 +45,7 @@ etape() {
 # La commande d'un test en navigateur, d'après son nom (les chemins restent dans F, P et O).
 commande_du_test() {
   case "$1" in
-    routes | charges-v7 | charges-validee | clients | etab-flows | largeurs | soc-mobile | etab-routes | etab-mobile | cab-liens | vente-form)
+    routes | charges-v7 | charges-validee | clients | etab-flows | largeurs | soc-mobile | etab-routes | etab-mobile | cab-liens | vente-form | m1-mobile | dec-visible)
       node "tests/$1.js" "$F" "$O" ;;
     hidden-actions-800) node tests/hidden-actions.js "$F" 800 ;;
     hidden-actions-1280) node tests/hidden-actions.js "$F" 1280 ;;

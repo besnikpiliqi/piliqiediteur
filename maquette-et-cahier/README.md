@@ -20,7 +20,7 @@ Il sert de référence à la session qui construira ces écrans et ces tables da
 - Tout ce que la maquette montre suit les lois en vigueur, avec des données fictives aux formats réels.
 - La maquette est aussi la démonstration publique de PILIQI, ouverte à tout visiteur sans inscription, et remplace l'ancien site de démonstration : des écrans où l'on clique, avec des données fictives fixes, sans vrais calculs. Elle se construit depuis la version de la maquette que réalise le code mis en production, sans les annotations de travail ni l'administration de l'éditeur ; la maquette de travail reste privée. Ses règles sont dans `.claude/rules/demonstration.md` de la branche du code.
 - On travaille directement dans cette branche, `claude/sauvegarde-maquette-cahier`. Chaque changement est commité et poussé ; il se reconstruit (`python3 maquette/demo/build.py`), passe les contrôles des écrans (`maquette/run-all.sh`) et se republie au même lien (voir « Les versions publiées »).
-- `cahier/2-base-de-donnees/` (un fichier par table), `cahier/5-plan-de-construction.md` et `cahier/8-reprise-du-code-existant/` restent des documents de travail pour les plans des lots du code, tels qu'ils sont, sans plus être tenus à jour ; ce qui fait foi est le code, les règles de la branche du code et les images acceptées. Ce que le site public devra dire se note dans `cahier/9-site-public/` et se rédige à l'étape 15.
+- `cahier/2-base-de-donnees/` (un fichier par table), `cahier/5-plan-de-construction.md` et `cahier/8-reprise-du-code-existant/` restent des documents de travail pour les plans des lots du code, tels qu'ils sont, sans plus être tenus à jour ; ce qui fait foi est le code, les règles de la branche du code et les images acceptées. Restent tenus à jour : `cahier/4-a-faire-verifier-par-un-professionnel.md`, où s'écrit chaque décision de Claude sur un point de droit, et `cahier/9-site-public/`, où se note ce que le site public devra dire, rédigé à l'étape 15.
 - Aucun code de PILIQI ne s'écrit avant que l'éditeur dise « commence à créer le code ». Le code suit alors le plan, lot par lot, dans une branche de travail du code.
 - PILIQI part de son code existant (décision de l'éditeur du 8 décembre 2026) : ce qui suit la maquette se garde, avec ses tests ; ce qui diffère s'adapte ; ce qui manque s'ajoute ; seul l'ancien site de démonstration se retire. `cahier/8-reprise-du-code-existant/` dit ce que devient chaque fichier du code existant.
 
@@ -94,8 +94,8 @@ Pour les voir, il faut ouvrir le doc publié.
 
 ## Ce qui fait foi
 
-1. Une réponse d'un professionnel écrite dans l'onglet « À faire vérifier par un professionnel » du document de pilotage passe avant tout le reste.
-2. Ensuite viennent le protocole de rigueur et les règles de PILIQI, dans `CLAUDE.md` et `.claude/rules/` de la branche du code (décisions du 9 décembre 2026) ; le cahier, qui n'est plus tenu à jour, ne prime sur aucune règle.
+1. Une réponse d'un professionnel écrite dans `cahier/4-a-faire-verifier-par-un-professionnel.md` passe avant tout le reste.
+2. Ensuite viennent le protocole de rigueur et les règles de PILIQI, dans `CLAUDE.md` et `.claude/rules/` de la branche du code (décisions du 9 décembre 2026) ; `cahier/2`, `cahier/5` et `cahier/8`, qui ne sont plus tenus à jour, ne priment sur aucune règle.
 3. Pour l'aspect d'un écran, son image acceptée et la maquette font foi. Une contradiction, ou un point qu'aucune règle ne tranche, se signale à l'éditeur, sans trancher seul.
 
 ## Construire dans le vrai PILIQI

@@ -217,7 +217,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Règles protégées** :
   - `cahier/2` · `societes.societes_code_activite_et_nomenclature`
   - `outillage.md` · Codes d'activité (décision du 08/12/2026) : une table
-  - `societe-et-etablissements.md` · PILIQI lit et garde le code d'activité de
+  - `inscription-et-verification.md` · PILIQI lit et garde le code d'activité de
 - **Données de départ** :
   - `JeuDIsolation` : A « Atelier Morel » (A1 « Morel Lyon », principal, et A2 « Morel Fort-de-France »), B «
     Boulangerie Lebrun » (B1 « Lebrun Nantes »), les comptes P, AT, AS, R, V, O de A et P de B ; horloge à
@@ -1163,7 +1163,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Règles protégées** :
   - `cahier/2` · `etablissements.etablissements_code_activite_et_nomenclature`
   - `outillage.md` · Codes d'activité (décision du 08/12/2026) : une table
-  - `societe-et-etablissements.md` · PILIQI lit et garde le code d'activité de
+  - `inscription-et-verification.md` · PILIQI lit et garde le code d'activité de
 - **Données de départ** :
   - `JeuDIsolation` : A « Atelier Morel » (A1 « Morel Lyon », principal, et A2 « Morel Fort-de-France »), B «
     Boulangerie Lebrun » (B1 « Lebrun Nantes »), les comptes P, AT, AS, R, V, O de A et P de B ; horloge à
@@ -1371,7 +1371,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Groupe** : aucun.
 - **Règles protégées** :
   - `cahier/2` · `etablissements.etablissements_territoire_figee`
-  - `societe-et-etablissements.md` · Le premier contrôle concluant fixe le territoire de
+  - `inscription-et-verification.md` · Le premier contrôle concluant fixe le territoire de
 - **Données de départ** :
   - `JeuDIsolation` : A « Atelier Morel » (A1 « Morel Lyon », principal, et A2 « Morel Fort-de-France »), B «
     Boulangerie Lebrun » (B1 « Lebrun Nantes »), les comptes P, AT, AS, R, V, O de A et P de B ; horloge à
@@ -8326,8 +8326,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - `societe-et-etablissements.md` · Ils se créent dans l'espace d'administration de la
   - `societe-et-etablissements.md` · À la création, PILIQI propose la liste des
   - `societe-et-etablissements.md` · Le SIRET, à clé de contrôle valide, actif
-  - `societe-et-etablissements.md` · Chaque nouvel établissement, changement de SIRET ou réouverture
-  - `societe-et-etablissements.md` · PILIQI lit et garde le code d'activité de
+  - `inscription-et-verification.md` · Chaque nouvel établissement, changement de SIRET ou réouverture
+  - `inscription-et-verification.md` · PILIQI lit et garde le code d'activité de
   - `societe-et-etablissements.md` · Chacun garde sa caisse, ses stocks, ses ventes,
   - `societe-et-etablissements.md` · Il a un code court, unique dans la
   - `cahier/2` · `etablissements.etablissements_code_activite_et_nomenclature`
@@ -8401,8 +8401,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Groupe** : aucun.
 - **Règles protégées** :
   - `societe-et-etablissements.md` · À la création, PILIQI propose la liste des
-  - `societe-et-etablissements.md` · Il se lit au code de la commune
-  - `societe-et-etablissements.md` · PILIQI lit et garde le code d'activité de
+  - `inscription-et-verification.md` · Il se lit au code de la commune
+  - `inscription-et-verification.md` · PILIQI lit et garde le code d'activité de
   - `societe-et-etablissements.md` · Le SIRET, à clé de contrôle valide, actif
   - `cahier/2` · `etablissements.etablissements_adresse_du_repertoire`
   - `cahier/2` · `etablissements.etablissements_territoire_connu`
@@ -8473,7 +8473,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Groupe** : aucun.
 - **Règles protégées** :
   - `societe-et-etablissements.md` · Le SIRET, à clé de contrôle valide, actif
-  - `societe-et-etablissements.md` · Chaque nouvel établissement, changement de SIRET ou réouverture
+  - `inscription-et-verification.md` · Chaque nouvel établissement, changement de SIRET ou réouverture
   - `societe-et-etablissements.md` · Un établissement en diffusion partielle (adresse exacte cachée
 - **Données de départ** :
   - `JeuDIsolation` du module 1 (en tête de ce fichier) ; le répertoire Sirene répondu par `Http::fake` (« Données du
@@ -8504,7 +8504,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Groupe** : aucun.
 - **Règles protégées** :
   - `societe-et-etablissements.md` · Le SIRET, à clé de contrôle valide, actif
-  - `societe-et-etablissements.md` · Chaque nouvel établissement, changement de SIRET ou réouverture
+  - `inscription-et-verification.md` · Chaque nouvel établissement, changement de SIRET ou réouverture
 - **Données de départ** :
   - `JeuDIsolation` du module 1 (en tête de ce fichier) ; le répertoire Sirene répondu par `Http::fake` (« Données du
     module 1 ») avec l'entrée fermée (…00087 : « FERRAND CROIX-ROUSSE », 3 place de la Croix-Rousse, 69004 Lyon,
@@ -8615,8 +8615,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Groupe** : aucun.
 - **Règles protégées** :
   - `societe-et-etablissements.md` · Le SIRET, à clé de contrôle valide, actif
-  - `societe-et-etablissements.md` · Chaque nouvel établissement, changement de SIRET ou réouverture
-  - `societe-et-etablissements.md` · Le premier contrôle concluant fixe le territoire de
+  - `inscription-et-verification.md` · Chaque nouvel établissement, changement de SIRET ou réouverture
+  - `inscription-et-verification.md` · Le premier contrôle concluant fixe le territoire de
   - `societe-et-etablissements.md` · Un établissement en diffusion partielle (adresse exacte cachée
 - **Données de départ** :
   - `JeuDIsolation` du module 1 (en tête de ce fichier) ; le répertoire Sirene répondu par `Http::fake` (« Données du
@@ -8924,7 +8924,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Groupe** : aucun.
 - **Règles protégées** :
   - `cahier/2` · `etablissements.etablissements_code_commune_forme`
-  - `societe-et-etablissements.md` · Il se lit au code de la commune
+  - `inscription-et-verification.md` · Il se lit au code de la commune
 - **Données de départ** :
   - `JeuDIsolation` du module 1 (en tête de ce fichier) ; le répertoire Sirene répondu par `Http::fake` (« Données du
     module 1 ») avec une entrée de commune « 6938 », une de commune « 2a004 » (Ajaccio, code postal 20000), une sans
@@ -8948,7 +8948,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Lot** : L11
 - **Groupe** : aucun.
 - **Règles protégées** :
-  - `societe-et-etablissements.md` · Il se lit au code de la commune
+  - `inscription-et-verification.md` · Il se lit au code de la commune
   - `cahier/2` · `etablissements.etablissements_territoire_connu`
   - `cahier/2` · `etablissements.etablissements_territoire_figee`
 - **Données de départ** :
@@ -9030,7 +9030,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Règles protégées** :
   - `societe-et-etablissements.md` · Un établissement en diffusion partielle (adresse exacte cachée
   - `societe-et-etablissements.md` · À la création, PILIQI propose la liste des
-  - `societe-et-etablissements.md` · Il se lit au code de la commune
+  - `inscription-et-verification.md` · Il se lit au code de la commune
   - `cahier/2` · `etablissements.etablissements_adresse_du_repertoire`
 - **Données de départ** :
   - `JeuDIsolation` du module 1 (en tête de ce fichier) ; le répertoire Sirene répondu par `Http::fake` (« Données du
@@ -9392,9 +9392,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - `cahier/2` · `etablissements.etablissements_adresse_du_repertoire`
   - `societe-et-etablissements.md` · Un établissement en diffusion partielle (adresse exacte cachée
   - `societe-et-etablissements.md` · Un changement de SIRET (déménagement) se fait par
-  - `societe-et-etablissements.md` · Le premier contrôle concluant fixe le territoire de
-  - `societe-et-etablissements.md` · Il se lit au code de la commune
-  - `societe-et-etablissements.md` · Tant qu'aucun document de l'établissement n'est numéroté, l'éditeur
+  - `inscription-et-verification.md` · Le premier contrôle concluant fixe le territoire de
+  - `inscription-et-verification.md` · Il se lit au code de la commune
+  - `inscription-et-verification.md` · Tant qu'aucun document de l'établissement n'est numéroté, l'éditeur
 - **Données de départ** :
   - `JeuDIsolation` du module 1 (en tête de ce fichier) ; A1 en diffusion partielle (`diffusionPartielle()`), commune
     69381, code postal 69001, ville « Lyon », territoire `metropole`.
@@ -9926,7 +9926,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Groupe** : aucun.
 - **Règles protégées** :
   - `societe-et-etablissements.md` · La société ferme elle-même un établissement et le
-  - `societe-et-etablissements.md` · Chaque nouvel établissement, changement de SIRET ou réouverture
+  - `inscription-et-verification.md` · Chaque nouvel établissement, changement de SIRET ou réouverture
   - `cahier/2` · `periodes_activite.periodes_activite_une_ouverte`
 - **Données de départ** :
   - `JeuDIsolation` du module 1 (en tête de ce fichier) ; A2 fermé temporairement, son entrée active au répertoire ;
@@ -9976,7 +9976,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Groupe** : aucun.
 - **Règles protégées** :
   - `societe-et-etablissements.md` · La société ferme elle-même un établissement et le
-  - `societe-et-etablissements.md` · Chaque nouvel établissement, changement de SIRET ou réouverture
+  - `inscription-et-verification.md` · Chaque nouvel établissement, changement de SIRET ou réouverture
 - **Données de départ** :
   - `JeuDIsolation` du module 1 (en tête de ce fichier) ; A2 fermé temporairement ; A8 fermé, au SIRET fermé au
     répertoire ; le répertoire Sirene répondu par `Http::fake` (« Données du module 1 ») ;
@@ -10084,7 +10084,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Règles protégées** :
   - `societe-et-etablissements.md` · Un changement de SIRET (déménagement) se fait par
   - `societe-et-etablissements.md` · Une société et un établissement ne se suppriment
-  - `societe-et-etablissements.md` · Chaque nouvel établissement, changement de SIRET ou réouverture
+  - `inscription-et-verification.md` · Chaque nouvel établissement, changement de SIRET ou réouverture
   - `cahier/2` · `etablissements.etablissements_siret_libere_le_figee`
   - `cahier/2` · `sirets_etablissements.sirets_etablissements_un_actuel`
 - **Données de départ** :
@@ -10151,13 +10151,13 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Lot** : L02 ; L11 l'écrit à la création.
 - **Groupe** : aucun.
 - **Règles protégées** :
-  - `societe-et-etablissements.md` · Il se lit au code de la commune
+  - `inscription-et-verification.md` · Il se lit au code de la commune
   - `societe-et-etablissements.md` · Territoires :
   - `societe-et-etablissements.md` · Les territoires de la TVA sont la métropole,
   - `territoires-et-ventes-hors-de-france.md` · Territoires
   - `territoires-et-ventes-hors-de-france.md` · Territoires de la TVA (décision du 08/12/2026) :
   - `societe-et-etablissements.md` · Saint-Martin, Saint-Barthélemy et Saint-Pierre-et-Miquelon entrent dans PILIQI (décision
-  - `societe-et-etablissements.md` · Le premier contrôle concluant fixe le territoire de
+  - `inscription-et-verification.md` · Le premier contrôle concluant fixe le territoire de
 - **Données de départ** :
   - le répertoire Sirene répondu par `Http::fake` (« Données du module 1 ») avec des entrées de commune et code postal
     : 97801/97150, 97701/97133, 97502/97500, 97105/97100 (Guadeloupe), 97209/97200, 97411/97400, 97302/97300,
@@ -10211,10 +10211,10 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   (module du tableau de bord et de l'éditeur).
 - **Groupe** : aucun.
 - **Règles protégées** :
-  - `societe-et-etablissements.md` · Contrôle de chaque établissement :
-  - `societe-et-etablissements.md` · Une revérification qui lit un autre territoire pour
-  - `societe-et-etablissements.md` · Tant qu'aucun document de l'établissement n'est numéroté, l'éditeur
-  - `societe-et-etablissements.md` · Une revérification négative après la validation alerte le
+  - `inscription-et-verification.md` · Contrôle de chaque établissement :
+  - `inscription-et-verification.md` · Une revérification qui lit un autre territoire pour
+  - `inscription-et-verification.md` · Tant qu'aucun document de l'établissement n'est numéroté, l'éditeur
+  - `inscription-et-verification.md` · Une revérification négative après la validation alerte le
 - **Données de départ** :
   - `JeuDIsolation` du module 1 (en tête de ce fichier) ; le répertoire Sirene répondu par `Http::fake` (« Données du
     module 1 ») : l'entrée de A1 rend un autre territoire, puis est fermée.
@@ -10243,9 +10243,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Lot** : L09 ; L11 ; L46 pour le cabinet.
 - **Groupe** : aucun.
 - **Règles protégées** :
-  - `societe-et-etablissements.md` · Code d'activité :
-  - `societe-et-etablissements.md` · PILIQI lit et garde le code d'activité de
-  - `societe-et-etablissements.md` · Il ne bloque que le cabinet d'expertise comptable
+  - `inscription-et-verification.md` · Code d'activité :
+  - `inscription-et-verification.md` · PILIQI lit et garde le code d'activité de
+  - `inscription-et-verification.md` · Il ne bloque que le cabinet d'expertise comptable
   - `outillage.md` · Ses lignes viennent des fichiers publiés par l'INSEE
   - `outillage.md` · Les activités qu'un code propose à un établissement
   - `cahier/2` · `etablissements.etablissements_code_activite_et_nomenclature`
@@ -10279,7 +10279,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - `societe-et-etablissements.md` · octroi de mer en Guyane et à Mayotte
   - `societe-et-etablissements.md` · à Saint-Martin, à Saint-Barthélemy et à Saint-Pierre-et-Miquelon :
   - `societe-et-etablissements.md` · TVA des services achetés à l'étranger par une
-  - `societe-et-etablissements.md` · Il ne bloque que le cabinet d'expertise comptable
+  - `inscription-et-verification.md` · Il ne bloque que le cabinet d'expertise comptable
 - **Données de départ** :
   - le répertoire Sirene répondu par `Http::fake` (« Données du module 1 ») avec des entrées de codes 86.21Z
     (médecin), 47.73Z (pharmacie), 49.32Z (taxi), 47.26Z (tabac), 55.10Z (« Hébergement »), une de Cayenne, une de
@@ -14015,8 +14015,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - `societe-et-etablissements.md` · À la création, PILIQI propose la liste des
   - `ecrans.md` · Un geste d'écran qui ne change que l'affichage
   - `societe-et-etablissements.md` · Activités de l'établissement (décision du 08/12/2026) : six
-  - `societe-et-etablissements.md` · Il se lit au code de la commune
-  - `societe-et-etablissements.md` · PILIQI lit et garde le code d'activité de
+  - `inscription-et-verification.md` · Il se lit au code de la commune
+  - `inscription-et-verification.md` · PILIQI lit et garde le code d'activité de
 - **Données de départ** :
   - `JeuDesEcransDuModule1` (en tête de ce fichier).
 - **Geste** : C. Ferrand choisit la tuile CAVE FERRAND, puis celle de Cayenne, puis revient à la première.
@@ -14038,7 +14038,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - `societe-et-etablissements.md` · À la création, PILIQI propose la liste des
   - `societe-et-etablissements.md` · Un établissement en diffusion partielle (adresse exacte cachée
   - `societe-et-etablissements.md` · Le SIRET, à clé de contrôle valide, actif
-  - `societe-et-etablissements.md` · Chaque nouvel établissement, changement de SIRET ou réouverture
+  - `inscription-et-verification.md` · Chaque nouvel établissement, changement de SIRET ou réouverture
 - **Données de départ** :
   - `JeuDesEcransDuModule1` (en tête de ce fichier) ; le répertoire du SIREN a …00095 en diffusion partielle (commune
     69266, Villeurbanne), …00087 fermé, et aucune entrée pour 00103 (SIRET à clé juste).
@@ -14110,7 +14110,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Groupe** : navigateurs.
 - **Règles protégées** :
   - `societe-et-etablissements.md` · Il a un code court, unique dans la
-  - `societe-et-etablissements.md` · Le premier contrôle concluant fixe le territoire de
+  - `inscription-et-verification.md` · Le premier contrôle concluant fixe le territoire de
   - `ecrans.md` · Après chaque enregistrement, l'écran revient à la liste
   - `societe-et-etablissements.md` · Les entreprises de Nouvelle-Calédonie, de Polynésie française et
 - **Données de départ** :
@@ -14279,6 +14279,26 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     (Entrée : son message au catalogue avec le module qui le met en service) ; zéro requête réseau pendant le geste
     (compteur du harnais en navigateur).
 - **Variantes d'isolation** : sans objet : la fiche ne lit que ses documents.
+
+### `tests/Browser/Etablissements/ListeDesEtablissementsTest` · `test_carte_ferme_le_jour_de_la_fin_de_sa_derniere_periode`
+
+- **Lot** : L11
+- **Groupe** : navigateurs.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · La carte d'un établissement fermé dit « Fermé
+- **Données de départ** :
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; A2 (Martinique) fermé temporairement, sa dernière période
+    d'activité finie le 31/12/2026 à 23 h 30, heure de la Martinique (le 01/01/2027 à 03 h 30 UTC) ; un établissement
+    A3 de A fermé sans aucune période d'activité ni territoire (chargé par la procédure de l'éditeur, sans contrôle
+    concluant).
+- **Geste** : P ouvre « Établissements » de l'espace de la société, à 1 280 et à 390 px.
+- **Résultat attendu** :
+  - La carte de A2 dit « Fermé le 31/12/2026 » : le jour au calendrier de la Martinique, jamais celui de l'UTC, sans
+    heure.
+  - La carte de A3 dit « Fermé » seul.
+  - Ouvrir la page n'appelle aucun geste d'écriture.
+- **Variantes d'isolation** : sans objet : la page ne lit que les établissements de la société de P ; « Fermé le »
+  ne vient que de la dernière période de l'établissement de sa carte.
 
 ### `tests/Browser/Equipe/EquipeDeLEtablissementTest` · `test_comme_son_image_en_clair_et_en_sombre`
 

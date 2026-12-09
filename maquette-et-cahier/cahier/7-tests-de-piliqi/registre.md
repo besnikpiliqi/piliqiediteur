@@ -942,6 +942,59 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 2 | Décisions de l'éditeur › Facture électronique (SUPER PDP) | Une facture rejetée est redéposée sous le même | `module-09-facture-electronique.md` | L39 | action |
 | 2 | Décisions de l'éditeur › Facture électronique (SUPER PDP) | Une transmission interrompue par une panne se reprend | `module-09-facture-electronique.md` | L39 | action, écran ou geste |
 
+## `inscription-et-verification.md`
+
+| Niv. | Section | Extrait | Cahier des tests | Lots | Sorte |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Décisions de l'éditeur | Vérification de la société : un SIREN n'appartient | `module-02-inscription-et-connexion.md` | L09 | action |
+| 2 | Décisions de l'éditeur › Vérification de la société | Une société s'inscrit avec son SIREN, son type | `module-02-inscription-et-connexion.md` | L09 | action |
+| 2 | Décisions de l'éditeur › Vérification de la société | Refus à l'inscription, d'après la catégorie juridique lue | `module-02-inscription-et-connexion.md` | L09 | action |
+| 3 | Décisions de l'éditeur › Vérification de la société | une personne morale de droit public soumise au droit administratif | `module-02-inscription-et-connexion.md` | L09 | action |
+| 3 | Décisions de l'éditeur › Vérification de la société | un assujetti unique à la TVA (catégorie « | `module-02-inscription-et-connexion.md` | L09 | action |
+| 2 | Décisions de l'éditeur › Vérification de la société | Courrier recommandé : | `module-02-inscription-et-connexion.md` | L09 | action |
+| 3 | Décisions de l'éditeur › Vérification de la société | Une fois l'adresse confirmée par le lien d'inscription, | `module-02-inscription-et-connexion.md` | L09 | action |
+| 3 | Décisions de l'éditeur › Vérification de la société | Une association que le registre national des entreprises | `module-02-inscription-et-connexion.md` | L09 | action |
+| 3 | Décisions de l'éditeur › Vérification de la société | Elle porte un code unique, à usage unique, | `module-02-inscription-et-connexion.md` | L09 | action, écran ou geste |
+| 3 | Décisions de l'éditeur › Vérification de la société | Un courrier ne part qu'après la confirmation de | `module-02-inscription-et-connexion.md` | L09 | action |
+| 3 | Décisions de l'éditeur › Vérification de la société | Un seul nouveau courrier peut être demandé, au | `module-02-inscription-et-connexion.md` | L09 | action |
+| 3 | Décisions de l'éditeur › Vérification de la société | Vers une adresse de Saint-Pierre-et-Miquelon, que la lettre | `module-02-inscription-et-connexion.md` | L09 | action |
+| 2 | Décisions de l'éditeur › Vérification de la société | Validation : | `module-02-inscription-et-connexion.md` | L09 | action |
+| 3 | Décisions de l'éditeur › Vérification de la société | Saisir le code valide la société qui s'inscrit | `module-02-inscription-et-connexion.md` | L09 | action |
+| 3 | Décisions de l'éditeur › Vérification de la société | La seule autre voie est l'invitation acceptée d'un | `module-02-inscription-et-connexion.md` | L09 | action |
+| 3 | Décisions de l'éditeur › Vérification de la société | Une inscription qui attend son code garde le | `module-02-inscription-et-connexion.md` | L09 | action, écran ou geste |
+| 2 | Décisions de l'éditeur › Vérification de la société | Propriétaire : | `module-02-inscription-et-connexion.md` | L09 | action |
+| 3 | Décisions de l'éditeur › Vérification de la société | La personne qui saisit le code devient propriétaire | `module-02-inscription-et-connexion.md` | L09 | action |
+| 3 | Décisions de l'éditeur › Vérification de la société | Si ce n'est pas la personne inscrite, tous | `module-02-inscription-et-connexion.md` | L09 | action |
+| 3 | Décisions de l'éditeur › Vérification de la société | L'adresse qu'elle choisit est refusée si elle est | `module-02-inscription-et-connexion.md` | L09 | action |
+| 3 | Décisions de l'éditeur › Vérification de la société | Cette adresse ne sert à se connecter et | `module-02-inscription-et-connexion.md` | L09 | action |
+| 2 | Décisions de l'éditeur › Vérification de la société | Clôture de l'inscription : | `module-02-inscription-et-connexion.md` | L09 | action |
+| 3 | Décisions de l'éditeur › Vérification de la société | Sans code au bout de 30 jours, ou | `module-02-inscription-et-connexion.md` | L09 | action |
+| 3 | Décisions de l'éditeur › Vérification de la société | L'adresse de son propriétaire cesse alors d'être une | `module-02-inscription-et-connexion.md` | L09 | action |
+| 2 | Décisions de l'éditeur › Vérification de la société | Avant la validation, aucune opération commerciale réelle (ticket, | `module-02-inscription-et-connexion.md` ; `module-06-ventes-et-caisse.md` | L09 ; L21 | base |
+| 2 | Décisions de l'éditeur › Vérification de la société | Contrôle de chaque établissement : | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` | L09 ; L11 | action |
+| 3 | Décisions de l'éditeur › Vérification de la société | Chaque nouvel établissement, changement de SIRET ou réouverture | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` | L09 ; L11 | action |
+| 3 | Décisions de l'éditeur › Vérification de la société | Le premier contrôle concluant fixe le territoire de | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` | L09 ; L11 | action |
+| 4 | Décisions de l'éditeur › Vérification de la société | Il se lit au code de la commune | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` | L09 ; L11 | action |
+| 3 | Décisions de l'éditeur › Vérification de la société | Une revérification qui lit un autre territoire pour | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` | L09 ; L11 | action |
+| 3 | Décisions de l'éditeur › Vérification de la société | Tant qu'aucun document de l'établissement n'est numéroté, l'éditeur | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` | L09 ; L11 | action |
+| 3 | Décisions de l'éditeur › Vérification de la société | Une revérification négative après la validation alerte le | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` | L09 ; L11 | action |
+| 2 | Décisions de l'éditeur › Vérification de la société | La même procédure postale sert à récupérer le | `module-02-inscription-et-connexion.md` | L09 | action |
+| 2 | Décisions de l'éditeur › Vérification de la société | Chaque fournisseur externe (INSEE, INPI, envoi recommandé, annuaire | `module-02-inscription-et-connexion.md` | L09 | action |
+| 1 | Décisions de l'éditeur | Type d'activité de la société (décision du 08/12/2026) | `module-02-inscription-et-connexion.md` | L09 | action, écran ou geste |
+| 2 | Décisions de l'éditeur › Type d'activité de la société (décision … | Les types, dans cet ordre : | `module-02-inscription-et-connexion.md` | L09 | action |
+| 3 | Décisions de l'éditeur › Type d'activité de la société (décision … | « Entreprise » : toute entreprise de France | `module-02-inscription-et-connexion.md` | L09 | action |
+| 3 | Décisions de l'éditeur › Type d'activité de la société (décision … | « Cabinet d'expertise comptable » : la même | `module-02-inscription-et-connexion.md` | L09 | action |
+| 2 | Décisions de l'éditeur › Type d'activité de la société (décision … | Le choix se confirme sur la page du | `module-02-inscription-et-connexion.md` | L09 | base, écran ou geste |
+| 2 | Décisions de l'éditeur › Type d'activité de la société (décision … | Une inscription faite avec un mauvais type se | `module-02-inscription-et-connexion.md` | L09 | action |
+| 2 | Décisions de l'éditeur › Type d'activité de la société (décision … | Une société invitée par un cabinet est du | `module-02-inscription-et-connexion.md` | L09 | action |
+| 2 | Décisions de l'éditeur › Type d'activité de la société (décision … | Un cabinet d'expertise comptable a ses établissements, créés | `module-02-inscription-et-connexion.md` | L09 | calcul |
+| 2 | Décisions de l'éditeur › Type d'activité de la société (décision … | Factures et mentions, caisse sécurisée, clôtures, e-reporting et | `module-02-inscription-et-connexion.md` | L09 | action |
+| 2 | Décisions de l'éditeur › Type d'activité de la société (décision … | Le type ne se lit que pour la | `module-02-inscription-et-connexion.md` | L09 | action, écran ou geste |
+| 2 | Décisions de l'éditeur › Type d'activité de la société (décision … | La page « La société » d'un établissement | `module-02-inscription-et-connexion.md` | L09 | action, écran ou geste |
+| 1 | Décisions de l'éditeur | Code d'activité : | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` ; `module-13-cabinets.md` | L09 ; L11 ; L46 | action |
+| 2 | Décisions de l'éditeur › Code d'activité : | PILIQI lit et garde le code d'activité de | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` ; `module-13-cabinets.md` | L09 ; L11 ; L46 | action |
+| 2 | Décisions de l'éditeur › Code d'activité : | Il ne bloque que le cabinet d'expertise comptable | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` ; `module-13-cabinets.md` | L09 ; L11 ; L46 | action |
+
 ## `isolation-et-lectures.md`
 
 | Niv. | Section | Extrait | Cahier des tests | Lots | Sorte |
@@ -1099,6 +1152,7 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 1 | Notes de pilotage, reprise et sauvegardes | Les notes de pilotage (reprise, décisions datées de | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (notes de pilotage) |
 | 1 | Notes de pilotage, reprise et sauvegardes | Rien ne reste seulement sur la machine : | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (sauvegardes) |
 | 1 | Notes de pilotage, reprise et sauvegardes | La note de reprise dit, pour chaque lot | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (note de reprise) |
+| 1 | Questions et comptes rendus | Une question à l'éditeur ne bloque jamais le | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte |
 | 1 | Questions et comptes rendus | Une question à l'éditeur n'emploie aucune formulation ambiguë | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (questions à l'éditeur) |
 | 1 | Questions et comptes rendus | Chaque compte rendu d'un lot poussé, et chaque | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (« À faire sur votre PC ») |
 | 2 | Questions et comptes rendus › Chaque compte rendu d'un lot poussé, … | Tant que le code n'a pas commencé, un | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (« À faire sur votre PC ») |
@@ -1373,6 +1427,7 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 2 | Décisions de l'éditeur › Société ou établissement suspendu, fermé, résilié … | Une société suspendue ou résiliée met tous ses | `module-01-socle.md` | L11 | action |
 | 2 | Décisions de l'éditeur › Société ou établissement suspendu, fermé, résilié … | Dans une société suspendue, résiliée ou révoquée, fermer | `module-01-socle.md` | L11 | action |
 | 2 | Décisions de l'éditeur › Société ou établissement suspendu, fermé, résilié … | La société ferme elle-même un établissement et le | `module-01-socle.md` | L11 | action |
+| 2 | Décisions de l'éditeur › Société ou établissement suspendu, fermé, résilié … | La carte d'un établissement fermé dit « Fermé | `module-01-socle.md` | L11 | écran ou geste |
 | 2 | Décisions de l'éditeur › Société ou établissement suspendu, fermé, résilié … | Seul le propriétaire cède un établissement (nom de | `module-01-socle.md` | L11 | action |
 | 2 | Décisions de l'éditeur › Société ou établissement suspendu, fermé, résilié … | Une société et un établissement ne se suppriment | `module-01-socle.md` | L03 ; L11 | base |
 | 1 | Décisions de l'éditeur | Établissements, toutes les entreprises de France (décision du | `module-01-socle.md` | L11 | action |
@@ -1440,54 +1495,6 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 3 | Décisions de l'éditeur › Société et établissements | La contre-passation d'un paiement de la facture régularisée | `module-06-ventes-et-caisse.md` ; `module-19-ecrans-communs.md` | L22 ; L84 | action |
 | 2 | Décisions de l'éditeur › Société et établissements | Un changement de SIRET (déménagement) se fait par | `module-01-socle.md` | L11 | calcul |
 | 2 | Décisions de l'éditeur › Société et établissements | Une activité reprise par une autre société s'ouvre | `module-01-socle.md` | L11 | action |
-| 1 | Décisions de l'éditeur | Vérification de la société : un SIREN n'appartient | `module-02-inscription-et-connexion.md` | L09 | action |
-| 2 | Décisions de l'éditeur › Vérification de la société | Une société s'inscrit avec son SIREN, son type | `module-02-inscription-et-connexion.md` | L09 | action |
-| 2 | Décisions de l'éditeur › Vérification de la société | Refus à l'inscription, d'après la catégorie juridique lue | `module-02-inscription-et-connexion.md` | L09 | action |
-| 3 | Décisions de l'éditeur › Vérification de la société | une personne morale de droit public soumise au droit administratif | `module-02-inscription-et-connexion.md` | L09 | action |
-| 3 | Décisions de l'éditeur › Vérification de la société | un assujetti unique à la TVA (catégorie « | `module-02-inscription-et-connexion.md` | L09 | action |
-| 2 | Décisions de l'éditeur › Vérification de la société | Courrier recommandé : | `module-02-inscription-et-connexion.md` | L09 | action |
-| 3 | Décisions de l'éditeur › Vérification de la société | Une fois l'adresse confirmée par le lien d'inscription, | `module-02-inscription-et-connexion.md` | L09 | action |
-| 3 | Décisions de l'éditeur › Vérification de la société | Une association que le registre national des entreprises | `module-02-inscription-et-connexion.md` | L09 | action |
-| 3 | Décisions de l'éditeur › Vérification de la société | Elle porte un code unique, à usage unique, | `module-02-inscription-et-connexion.md` | L09 | action, écran ou geste |
-| 3 | Décisions de l'éditeur › Vérification de la société | Un courrier ne part qu'après la confirmation de | `module-02-inscription-et-connexion.md` | L09 | action |
-| 3 | Décisions de l'éditeur › Vérification de la société | Un seul nouveau courrier peut être demandé, au | `module-02-inscription-et-connexion.md` | L09 | action |
-| 3 | Décisions de l'éditeur › Vérification de la société | Vers une adresse de Saint-Pierre-et-Miquelon, que la lettre | `module-02-inscription-et-connexion.md` | L09 | action |
-| 2 | Décisions de l'éditeur › Vérification de la société | Validation : | `module-02-inscription-et-connexion.md` | L09 | action |
-| 3 | Décisions de l'éditeur › Vérification de la société | Saisir le code valide la société qui s'inscrit | `module-02-inscription-et-connexion.md` | L09 | action |
-| 3 | Décisions de l'éditeur › Vérification de la société | La seule autre voie est l'invitation acceptée d'un | `module-02-inscription-et-connexion.md` | L09 | action |
-| 3 | Décisions de l'éditeur › Vérification de la société | Une inscription qui attend son code garde le | `module-02-inscription-et-connexion.md` | L09 | action, écran ou geste |
-| 2 | Décisions de l'éditeur › Vérification de la société | Propriétaire : | `module-02-inscription-et-connexion.md` | L09 | action |
-| 3 | Décisions de l'éditeur › Vérification de la société | La personne qui saisit le code devient propriétaire | `module-02-inscription-et-connexion.md` | L09 | action |
-| 3 | Décisions de l'éditeur › Vérification de la société | Si ce n'est pas la personne inscrite, tous | `module-02-inscription-et-connexion.md` | L09 | action |
-| 3 | Décisions de l'éditeur › Vérification de la société | L'adresse qu'elle choisit est refusée si elle est | `module-02-inscription-et-connexion.md` | L09 | action |
-| 3 | Décisions de l'éditeur › Vérification de la société | Cette adresse ne sert à se connecter et | `module-02-inscription-et-connexion.md` | L09 | action |
-| 2 | Décisions de l'éditeur › Vérification de la société | Clôture de l'inscription : | `module-02-inscription-et-connexion.md` | L09 | action |
-| 3 | Décisions de l'éditeur › Vérification de la société | Sans code au bout de 30 jours, ou | `module-02-inscription-et-connexion.md` | L09 | action |
-| 3 | Décisions de l'éditeur › Vérification de la société | L'adresse de son propriétaire cesse alors d'être une | `module-02-inscription-et-connexion.md` | L09 | action |
-| 2 | Décisions de l'éditeur › Vérification de la société | Avant la validation, aucune opération commerciale réelle (ticket, | `module-02-inscription-et-connexion.md` ; `module-06-ventes-et-caisse.md` | L09 ; L21 | base |
-| 2 | Décisions de l'éditeur › Vérification de la société | Contrôle de chaque établissement : | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` | L09 ; L11 | action |
-| 3 | Décisions de l'éditeur › Vérification de la société | Chaque nouvel établissement, changement de SIRET ou réouverture | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` | L09 ; L11 | action |
-| 3 | Décisions de l'éditeur › Vérification de la société | Le premier contrôle concluant fixe le territoire de | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` | L09 ; L11 | action |
-| 4 | Décisions de l'éditeur › Vérification de la société | Il se lit au code de la commune | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` | L09 ; L11 | action |
-| 3 | Décisions de l'éditeur › Vérification de la société | Une revérification qui lit un autre territoire pour | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` | L09 ; L11 | action |
-| 3 | Décisions de l'éditeur › Vérification de la société | Tant qu'aucun document de l'établissement n'est numéroté, l'éditeur | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` | L09 ; L11 | action |
-| 3 | Décisions de l'éditeur › Vérification de la société | Une revérification négative après la validation alerte le | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` | L09 ; L11 | action |
-| 2 | Décisions de l'éditeur › Vérification de la société | La même procédure postale sert à récupérer le | `module-02-inscription-et-connexion.md` | L09 | action |
-| 2 | Décisions de l'éditeur › Vérification de la société | Chaque fournisseur externe (INSEE, INPI, envoi recommandé, annuaire | `module-02-inscription-et-connexion.md` | L09 | action |
-| 1 | Décisions de l'éditeur | Type d'activité de la société (décision du 08/12/2026) | `module-02-inscription-et-connexion.md` | L09 | action, écran ou geste |
-| 2 | Décisions de l'éditeur › Type d'activité de la société (décision … | Les types, dans cet ordre : | `module-02-inscription-et-connexion.md` | L09 | action |
-| 3 | Décisions de l'éditeur › Type d'activité de la société (décision … | « Entreprise » : toute entreprise de France | `module-02-inscription-et-connexion.md` | L09 | action |
-| 3 | Décisions de l'éditeur › Type d'activité de la société (décision … | « Cabinet d'expertise comptable » : la même | `module-02-inscription-et-connexion.md` | L09 | action |
-| 2 | Décisions de l'éditeur › Type d'activité de la société (décision … | Le choix se confirme sur la page du | `module-02-inscription-et-connexion.md` | L09 | base, écran ou geste |
-| 2 | Décisions de l'éditeur › Type d'activité de la société (décision … | Une inscription faite avec un mauvais type se | `module-02-inscription-et-connexion.md` | L09 | action |
-| 2 | Décisions de l'éditeur › Type d'activité de la société (décision … | Une société invitée par un cabinet est du | `module-02-inscription-et-connexion.md` | L09 | action |
-| 2 | Décisions de l'éditeur › Type d'activité de la société (décision … | Un cabinet d'expertise comptable a ses établissements, créés | `module-02-inscription-et-connexion.md` | L09 | calcul |
-| 2 | Décisions de l'éditeur › Type d'activité de la société (décision … | Factures et mentions, caisse sécurisée, clôtures, e-reporting et | `module-02-inscription-et-connexion.md` | L09 | action |
-| 2 | Décisions de l'éditeur › Type d'activité de la société (décision … | Le type ne se lit que pour la | `module-02-inscription-et-connexion.md` | L09 | action, écran ou geste |
-| 2 | Décisions de l'éditeur › Type d'activité de la société (décision … | La page « La société » d'un établissement | `module-02-inscription-et-connexion.md` | L09 | action, écran ou geste |
-| 1 | Décisions de l'éditeur | Code d'activité : | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` ; `module-13-cabinets.md` | L09 ; L11 ; L46 | action |
-| 2 | Décisions de l'éditeur › Code d'activité : | PILIQI lit et garde le code d'activité de | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` ; `module-13-cabinets.md` | L09 ; L11 ; L46 | action |
-| 2 | Décisions de l'éditeur › Code d'activité : | Il ne bloque que le cabinet d'expertise comptable | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` ; `module-13-cabinets.md` | L09 ; L11 ; L46 | action |
 | 1 | Décisions de l'éditeur | Activités de l'établissement (décision du 08/12/2026) : six | `module-01-socle.md` | L11 | action |
 | 2 | Décisions de l'éditeur › Activités de l'établissement (décision du 08/12/2026) | Elles se cochent à la création de l'établissement, | `module-01-socle.md` | L11 | action |
 | 2 | Décisions de l'éditeur › Activités de l'établissement (décision du 08/12/2026) | Les six cases : | `module-01-socle.md` | L11 | action |

@@ -49,6 +49,7 @@ Ces règles ont la priorité du protocole de rigueur.
 
 ## Questions et comptes rendus
 
+- Une question à l'éditeur ne bloque jamais le travail : Claude la pose dans son message, sans fenêtre qui attend la réponse, lance d'abord tout ce qui n'en dépend pas et continue ce travail jusqu'à la réponse (décision du 09/12/2026).
 - Une question à l'éditeur n'emploie aucune formulation ambiguë : elle nomme la situation exacte qu'elle vise (un compte créé mais jamais activé n'est pas un compte qui ne s'est jamais connecté).
 - Chaque compte rendu d'un lot poussé, et chaque message qui annonce un changement que l'éditeur peut essayer, se termine par « À faire sur votre PC » : les commandes dans l'ordre et chaque réglage du fichier `.env` à ajouter, changer ou retirer (son nom, sa valeur quand elle n'est pas secrète, sinon où l'obtenir ; jamais une valeur secrète dans la conversation, le dépôt ou les notes), ou « rien ».
   - Tant que le code n'a pas commencé, un changement de la maquette, republié au même lien, n'y demande « rien ».

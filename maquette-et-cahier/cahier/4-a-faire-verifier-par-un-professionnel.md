@@ -1917,7 +1917,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - Un contrat conclu par voie électronique demande l'information avant la commande, la vérification et la correction avant la confirmation, et un accusé de réception sans délai injustifié (Code civil, art. 1127-1 à 1127-3). Entre professionnels, l'art. 1127-3 permet d'y déroger ; PILIQI le respecte quand même, à coût nul.
 - Les données collectées auprès de la personne demandent l'information de l'art. 13 du RGPD ; celles lues au répertoire Sirene, celle de l'art. 14.
-- L'éditeur d'un service en ligne s'identifie sur le site (loi n° 2004-575 du 21 juin 2004, art. 6, modifiée par la loi n° 2024-449 du 21 mai 2024).
+- L'éditeur d'un service en ligne s'identifie sur le site (loi n° 2004-575 du 21 juin 2004, art. 1-1, issu de la loi n° 2024-449 du 21 mai 2024 ; sanctions : art. 1-2). Le site d'un professionnel porte aussi les mentions de l'art. 19 (fiche F37351 d'entreprendre.service-public.gouv.fr, vérifiée le 13/10/2026). L'ancien renvoi à l'art. 6 est périmé : cet article ne vise plus que les fournisseurs de services intermédiaires.
 - « Je déclare agir pour cette entreprise » n'est qu'une déclaration : la preuve de la qualité reste le courrier recommandé adressé au siège.
 
 **Ce que PILIQI fait**
@@ -1931,32 +1931,36 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Ce sur quoi repose la décision (à confirmer)**
 
 - Le texte des art. 1127-1 et 1127-3 du Code civil est à relire sur Légifrance (refus de lecture le 09/12/2026) ; l'art. 1127-2 est confirmé.
-- La liste exacte des mentions de l'art. 6 de la loi de 2004, dans sa version modifiée par la loi SREN, est à relire sur Légifrance.
+- La liste exacte des mentions des art. 1-1 et 19 de la loi de 2004 est à relire sur Légifrance.
+- L'art. 1127-1, al. 1 (conditions générales conservables et reproductibles), s'applique même entre professionnels, l'art. 1127-3 ne permettant d'y déroger que pour les 1° à 5° (extrait de Légifrance lu dans un résultat de recherche le 09/12/2026). Voir R24.
+- L'information courte d'A3 doit encore nommer le responsable du traitement et la base légale, citer tous les droits et la réclamation à la CNIL : voir R23.
 
 **Questions au professionnel**
 
 - L'accusé de réception par e-mail après la création de la société suffit-il ?
 - Les mentions légales prévues (identité de l'éditeur, hébergeur, contact) sont-elles complètes ?
 
-**État.** Décision prise le 09/12/2026 (écrans du module 2 acceptés) ; maquette à mettre à jour (module 2) ; réponse en attente.
+**État.** Décision prise le 09/12/2026 (écrans du module 2 acceptés) ; maquette à mettre à jour (module 2) ; réponse en attente. Complétée le 09/12/2026 (étude de complétude du module 2).
 
 ## R7 · Mot de passe et essais manqués
 
 **Question.** Les règles du mot de passe de PILIQI (8 caractères, ni l'identifiant, ni un caractère répété, ni une suite de chiffres) et l'attente après des essais manqués suffisent-elles à la recommandation de la CNIL ?
 
-**Décision de Claude.** Non : PILIQI applique le cas n° 2 de la recommandation (restriction d'accès), en ajoutant « trois des quatre sortes de caractères » et une attente exponentielle chiffrée.
+**Décision de Claude.** Non : PILIQI applique le cas n° 2 de la recommandation (restriction d'accès), en ajoutant « trois des quatre sortes de caractères » et une attente exponentielle chiffrée. Les mots de passe courants sont refusés, d'après une liste gardée dans PILIQI, sans appel à aucun service extérieur.
 
 **Pourquoi**
 
 - Avec une restriction d'accès, la CNIL demande l'équivalent de 50 bits d'entropie, dont le premier exemple est 8 caractères au moins de trois des quatre sortes (majuscules, minuscules, chiffres, caractères spéciaux) ; sans restriction, 80 bits (délibération n° 2022-100 du 21 juillet 2022, § 41 à 44).
 - La restriction peut être une temporisation exponentielle de plus d'une minute après cinq échecs, avec 25 essais au plus par 24 heures (§ 43 et 44) ; un blocage définitif permettrait à un tiers d'empêcher le propriétaire de se connecter.
+- Les mots de passe connus comme couramment utilisés ne devraient pas être acceptés, et la personne doit être informée que les plus courants sont refusés (délibération n° 2022-100, § 37). Un refus explique sa raison et rappelle la règle (§ 36).
 
 **Ce que PILIQI fait**
 
 1. Un mot de passe choisi compte 8 caractères au moins, dont trois au moins des quatre sortes, en plus des règles existantes ; un message du catalogue refuse les autres.
 2. Le premier mot de passe d'un membre (son identifiant) ne sert que depuis un poste reconnu de l'établissement (règle existante) : la restriction d'accès y est plus forte.
 3. Après cinq essais manqués, deux minutes d'attente, qui doublent à chaque nouvelle série de cinq ; au plus 25 essais par 24 heures ; jamais de blocage définitif, jamais sur un poste où le compte s'est déjà connecté. Le code de l'application d'authentification suit le même régime ; le code du courrier garde son plafond.
-4. Règle : `comptes-et-equipe.md` (« Mot de passe choisi… », « Les essais de connexion manqués… »).
+4. Une liste versionnée dans le dépôt réunit les mots de passe les plus courants : au moins les 10 000 premiers des listes publiques, plus les mots propres au service (piliqi, le nom de la société, son SIREN, l'identifiant). Un mot de passe qui y figure, sans tenir compte des majuscules, est refusé par le message « Ce mot de passe est trop courant : choisissez-en un autre. » Chaque écran de mot de passe porte la ligne « Pas un mot de passe courant ».
+5. Règle : `comptes-et-equipe.md` (« Mot de passe choisi… », « Un mot de passe courant… », « Les essais de connexion manqués… »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -1966,7 +1970,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - Le cas n° 2, avec cette attente, convient-il à un logiciel de facturation et de caisse ?
 
-**État.** Décision prise le 09/12/2026 ; maquette à mettre à jour (module 2) ; réponse en attente.
+**État.** Décision prise le 09/12/2026 ; maquette à mettre à jour (module 2) ; réponse en attente. Complétée le 09/12/2026 ; le refus des mots de passe connus des fuites dépend de la question Q6 de l'étude de la partie 2 (`etudes/partie-02.md`).
 
 ## R8 · Double authentification et appareil retenu
 
@@ -1978,22 +1982,29 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - La norme TOTP (RFC 6238) donne des codes à six chiffres valables 30 secondes ; la CNIL recommande l'authentification multifacteur (délibération n° 2025-019 du 20 mars 2025) ; ANSSI, recommandations relatives à l'authentification multifacteur et aux mots de passe (2021).
 - Un traceur strictement nécessaire au service demandé, dont l'authentification et la sécurité, est exempté de consentement (loi n° 78-17 du 6 janvier 1978, art. 82 ; CNIL, lignes directrices « cookies et autres traceurs », délibération n° 2020-091 modifiée).
+- La délibération n° 2025-019 du 20 mars 2025 est confirmée (PDF de la CNIL, « Version adoptée le 20 mars 2025 », lu le 09/12/2026).
+- Les lignes directrices sur les traceurs restent celles de la délibération n° 2020-091 du 17 septembre 2020. La recommandation n° 2020-092 a été modifiée par la délibération n° 2025-131 du 18 décembre 2025 (consentement sur plusieurs terminaux), sans toucher aux traceurs d'authentification.
+- Les codes de secours de moins de 112 bits se hachent avec un algorithme de hachage de mots de passe salé (OWASP ASVS 5.0.0, 6.5.2 ; référentiel technique, non une loi).
+- Quand un facteur est perdu, l'identité se vérifie au même niveau qu'à l'inscription (ASVS 6.4.4).
 
 **Ce que PILIQI fait**
 
 1. Codes à six chiffres valables 30 secondes ; dix codes de secours à usage unique, montrés une seule fois et enregistrés hachés ; mise en service confirmée par un premier code ; désactivation avec le mot de passe, là où elle n'est pas obligatoire.
 2. « Ne plus demander le code sur cet appareil pendant 30 jours » : case non cochée, appareil personnel seulement, retrait depuis le profil ; la page dit que le témoin ne sert qu'à cela ; aucun bandeau de consentement.
-3. Règle : `comptes-et-equipe.md` (« Double authentification », « Ne plus demander le code… »).
+3. Plus d'application ni de code : un membre de la société obtient de qui lui redonne l'accès la remise à zéro de sa double authentification, inscrite au journal d'audit ; un membre du cabinet l'obtient de la même façon, en présence de qui la redonne ; le propriétaire passe par la procédure de récupération de l'éditeur, par courrier recommandé au siège ; après une remise à zéro, les appareils retenus du compte sont retirés et ses sessions fermées.
+4. Mise en service : si la réponse qui montre les dix codes se perd, la page rejouée tire un nouveau lot et invalide le précédent, tant que « Terminer » n'est pas fait ; un lot n'est en service qu'après « Terminer ».
+5. Les codes de secours et le code du courrier sont hachés un à un avec un sel (argon2id).
+6. Règle : `comptes-et-equipe.md` (« Double authentification », « Mise en service », « Plus d'application ni de code », « Ne plus demander le code… »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
-- Les numéros des délibérations de la CNIL de 2025 sont à confirmer sur Légifrance.
+- Les numéros des délibérations sont confirmés. La désactivation avec le seul mot de passe s'écarte de la délibération n° 2025-019, § 3.10 : voir la contradiction C3 et la question Q2 de l'étude de la partie 2 (`etudes/partie-02.md`).
 
 **Questions au professionnel**
 
 - Aucune.
 
-**État.** Décision prise le 09/12/2026 ; maquette à mettre à jour (module 2) ; réponse en attente.
+**État.** Décision prise le 09/12/2026 ; maquette à mettre à jour (module 2) ; réponse en attente. Complétée le 09/12/2026 (étude de complétude du module 2).
 
 ## R9 · Réponse unique, durée des liens et pièces déposées
 
@@ -2006,11 +2017,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Des messages distincts laisseraient deviner qu'un compte, une adresse ou un SIREN existe (OWASP, Authentication Cheat Sheet et Forgot Password Cheat Sheet ; `isolation-et-lectures.md`).
 - Un jeton envoyé par e-mail doit être aléatoire, à usage unique et de courte durée (OWASP, Forgot Password Cheat Sheet).
 - Les données collectées sont limitées au nécessaire et gardées le temps de leur finalité (RGPD, art. 5-1-c et 5-1-e ; CNIL, fiche « Les durées de conservation » et recommandations sur la copie de pièce d'identité).
+- La session de l'interface de renouvellement ne dépasse pas 24 heures. Les liens sont à usage unique, et tout nouveau lien généré devrait révoquer les précédents (délibération n° 2022-100, § 35 et 58).
 
 **Ce que PILIQI fait**
 
 1. Une seule réponse pour toute erreur de connexion, pour tout code du courrier refusé et pour tout lien refusé ; « Mot de passe oublié » et la demande d'inscription répondent de même que l'adresse ou le SIREN existe ou non, hors le refus du SIREN déjà pris.
-2. Liens à usage unique : inscription, nouvelle adresse et transmission, 24 heures ; premier mot de passe d'un expert-comptable de la société, 7 jours ; « Mot de passe oublié », 60 minutes, une demande par minute au plus.
+2. Liens à usage unique : inscription, nouvelle adresse et transmission, 24 heures ; premier mot de passe d'un expert-comptable de la société, 7 jours ; « Mot de passe oublié », 60 minutes, une demande par minute au plus. Un lien renvoyé (nouvelle adresse, transmission de la propriété, mot de passe oublié) remplace le précédent, qui ne vaut plus.
 3. Pièces déposées quand le courrier n'a pas abouti : un extrait Kbis ou du registre national des entreprises de moins de trois mois et une pièce d'identité du représentant légal, chiffrés, effacés dès la décision de l'éditeur et au plus tard 30 jours après leur dépôt ; la page dit à quoi ils servent et quand ils s'effacent.
 4. Règles : `comptes-et-equipe.md` (« Une seule réponse… », « Liens envoyés par e-mail »), `societe-et-etablissements.md` (« Un seul nouveau courrier peut être demandé… »).
 
@@ -2022,7 +2034,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - Une durée plus courte que 30 jours pour les pièces déposées est-elle attendue ?
 
-**État.** Décision prise le 09/12/2026 ; maquette à mettre à jour (module 2) ; réponse en attente.
+**État.** Décision prise le 09/12/2026 ; maquette à mettre à jour (module 2) ; réponse en attente. Complétée le 09/12/2026.
 
 ## R10 · Ticket transformé en facture
 
@@ -2343,6 +2355,290 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **À faire confirmer.** Que la date de création de l'unité légale au répertoire Sirene est la bonne borne de début de la première CA12 d'une entreprise créée en 2026, et que la dernière CA12 d'une entreprise passée en cours d'année à un autre régime s'arrête à la veille de ce régime.
 
+## R23 · Données personnelles de l'inscription et de la connexion : qui en répond, ce que chacun apprend
+
+**Question.** Pour les comptes, la connexion, la double authentification, la vérification de la société et la preuve des conditions acceptées, PILIQI est-il responsable du traitement ou sous-traitant de la société ? Que doit apprendre chaque personne, y compris celle dont PILIQI reçoit les données d'un autre ?
+
+**Décision de Claude.**
+- Le partage des rôles :
+  - l'éditeur de PILIQI est responsable du traitement de ces données, qu'il traite pour ses propres fins ;
+  - il reste sous-traitant de la société pour les données de son activité, comme le dit le cahier des charges.
+- L'information des personnes :
+  - chaque personne reçoit une information courte là où PILIQI obtient ses données, avec un renvoi à la politique de confidentialité ;
+  - la personne dont les données viennent d'un autre la reçoit au premier contact : le représentant légal par le courrier recommandé, un membre à sa première connexion, un expert-comptable dans l'e-mail de son lien.
+
+**Pourquoi**
+
+- Les deux rôles et leur application ici :
+  - le responsable du traitement détermine « les finalités et les moyens du traitement », et le sous-traitant traite « pour le compte du responsable du traitement » (RGPD, art. 4, 7 et 8) ;
+  - protéger les comptes, vérifier qu'une société s'inscrit elle-même et prouver le contrat sont des fins de l'éditeur, pas de la société.
+- Le moment de l'information :
+  - données collectées auprès de la personne : au moment où elles sont obtenues (RGPD, art. 13, § 1 et 2) ;
+  - données reçues d'un autre (le nom du représentant légal lu au registre national des entreprises, le nom d'un membre saisi par la société, l'adresse d'un expert-comptable saisie par le propriétaire) : « au plus tard au moment de la première communication à ladite personne » (art. 14, § 3, b) ;
+  - dans ce second cas, l'information dit aussi les catégories de données et leur source (art. 14, § 1, d, et § 2, f).
+- Les bases légales :
+  - le contrat avec la société (art. 6, § 1, b), pour le compte du propriétaire ;
+  - l'intérêt légitime de l'éditeur (art. 6, § 1, f), pour la sécurité des comptes, la vérification de la société et la preuve. Pour la CNIL, c'est la base légale « la plus commune » des opérations de sécurité informatique (délibération n° 2025-019 du 20 mars 2025, § 3.2).
+- Le délai de réponse : une demande d'exercice des droits reçoit sa réponse « dans un délai d'un mois à compter de la réception de la demande » (art. 12, § 3).
+- La forme de l'information : la CNIL admet de la donner à plusieurs étapes, dont l'inscription et la mise en service d'un facteur d'authentification, par un lien vers une notice complète (délibération n° 2025-019, § 3.9).
+
+**Ce que PILIQI fait**
+
+1. La politique de confidentialité partage les rôles :
+   - l'éditeur est responsable du traitement pour les comptes, la connexion, la double authentification, la vérification de la société, la preuve des conditions acceptées et le journal d'audit de ces gestes ;
+   - pour les données de l'activité de la société, il agit pour elle, en sous-traitant.
+2. Une information courte, qui renvoie à la politique, figure :
+   - sur la page du propriétaire à l'inscription (responsable, finalités, bases légales, durées, droits, réclamation à la CNIL) ;
+   - sur la page du code du courrier, pour la personne qui y choisit son adresse ;
+   - sur la page et dans l'e-mail du lien de l'expert-comptable ;
+   - à la première connexion d'un membre ;
+   - à la mise en service de la double authentification.
+3. Le courrier recommandé porte l'information au représentant légal :
+   - qui écrit et pourquoi ;
+   - quelles données (nom, qualité, adresse du siège) et d'où elles viennent (registre national des entreprises, ou répertoire Sirene pour une association) ;
+   - combien de temps elles sont gardées et quels sont ses droits ;
+   - comment signaler une inscription qu'il n'a pas demandée.
+4. Les droits s'exercent :
+   - par la page « Aide et contact » ou par courrier à l'éditeur ;
+   - avec une réponse dans le mois.
+
+   L'effacement ne touche ni ce que la loi oblige à garder ni la preuve d'un contrat en cours.
+5. Règles : `comptes-et-equipe.md` (« Inscription d'une société », « Premier mot de passe »), `inscription-et-verification.md` (« Courrier recommandé »), `ecrans.md` (« Chaque page publique… »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Le partage des rôles (responsable pour les comptes, la sécurité et la vérification ; sous-traitant pour l'activité de la société) est une analyse de Claude. Le contrat de sous-traitance (RGPD, art. 28, § 3, a à h) reste à écrire dans les conditions générales (cahier des charges, ENF-16).
+- Pour un membre, la société qui l'emploie reste tenue de l'informer en tant qu'employeur.
+
+**Questions au professionnel**
+
+- Ce partage des rôles convient-il ?
+- L'information de l'art. 14 imprimée sur le courrier recommandé suffit-elle, sans envoi séparé ?
+
+**État.** Décision prise le 09/12/2026 (étude de complétude du module 2). Maquette à mettre à jour : inscription, code du courrier, lien de l'expert-comptable, première connexion, mise en service de la double authentification, courrier recommandé, politique de confidentialité. Réponse en attente.
+
+## R24 · Conditions générales : lecture, conservation, version acceptée, nouvelle version
+
+**Question.** Comment PILIQI met-il ses conditions générales à disposition, garde-t-il la version acceptée et fait-il accepter une nouvelle version ?
+
+**Décision de Claude.**
+- Les conditions se lisent et se téléchargent en PDF depuis la case qui les fait accepter.
+- PILIQI garde chaque version avec son empreinte, et chaque acceptation.
+- La société retrouve à tout moment la version qu'elle a acceptée.
+- Une nouvelle version s'accepte par le propriétaire à sa connexion suivante.
+- La personne qui devient propriétaire par le code du courrier les accepte à son tour.
+
+**Pourquoi**
+
+- Qui propose à titre professionnel un service par voie électronique « met à disposition les stipulations contractuelles applicables d'une manière qui permette leur conservation et leur reproduction » (Code civil, art. 1127-1, al. 1).
+- Entre professionnels, l'art. 1127-3 permet seulement de déroger aux 1° à 5° de l'art. 1127-1 et à l'art. 1127-2. Le premier alinéa de l'art. 1127-1 s'applique donc.
+- Entre professionnels, les conditions générales doivent pouvoir être communiquées sur demande (entreprendre.service-public.gouv.fr, fiche F37351, qui cite le Code de commerce, art. L441-1).
+- Une modification des conditions n'engage la société que si elle l'a acceptée : PILIQI doit pouvoir prouver quelle version elle a acceptée, quand, et par qui.
+
+**Ce que PILIQI fait**
+
+1. Sur la page du propriétaire à l'inscription et sur celle du code du courrier :
+   - « conditions générales d'utilisation » est un lien qui ouvre le texte, avec « Télécharger (PDF) » ;
+   - la version et sa date sont écrites sous la case.
+2. Chaque version est enregistrée en ajout seul, avec son PDF et son empreinte SHA-256 ; une version publiée ne change plus.
+3. Chaque acceptation garde la version, l'instant (UTC), la société et la personne. L'espace de la société montre la version acceptée et son PDF.
+4. Une nouvelle version :
+   - le propriétaire la voit à sa première connexion après son entrée en vigueur, puis à chaque connexion jusqu'à ce qu'il l'accepte ;
+   - d'ici là, la version précédente continue de s'appliquer ;
+   - les conditions elles-mêmes disent ce que devient un refus.
+5. La personne qui saisit le code du courrier sans avoir inscrit la société coche les deux cases de l'inscription avant « Valider ».
+6. Règles : `comptes-et-equipe.md` (« Inscription d'une société »), `inscription-et-verification.md` (« Propriétaire »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Le texte des art. 1127-1 et 1127-3 est cité d'après un extrait de Légifrance lu dans un résultat de recherche : la page elle-même a refusé la lecture le 09/12/2026.
+
+**Questions au professionnel**
+
+- Entre professionnels, une nouvelle version doit-elle être acceptée par un clic, ou suffit-il de la notifier avec un délai ?
+
+**État.** Décision prise le 09/12/2026 (étude de complétude du module 2). Maquette à mettre à jour : inscription, code du courrier, nouvelle version, espace de la société. Réponse en attente.
+
+## R25 · Durées de conservation de l'inscription, de la vérification et de la connexion
+
+**Question.** Combien de temps PILIQI garde-t-il chaque donnée de l'inscription, de la vérification et de la connexion ?
+
+**Décision de Claude.** Chaque donnée a sa durée, fixée par sa finalité ; au bout de cette durée, elle s'efface, ou s'anonymise quand un document gardé par la loi la cite.
+
+| Donnée | Gardée | Ensuite |
+|---|---|---|
+| Demande d'inscription non suivie : adresse, données saisies, empreinte du mot de passe, adresse IP | 30 jours après la fin de validité de son lien | effacée |
+| Demande d'inscription suivie | 30 jours après la création de la société | effacée ; ce qu'elle portait vit dans la société |
+| Inscription close sans validation : compte, adresse, empreinte du mot de passe, acceptation des conditions, courriers, avis de réception, réponses retenues des registres | 5 ans après la clôture | effacée, l'identifiant restant réservé |
+| Société validée : preuves de la vérification (courrier, avis de réception, code saisi, par qui et quand), acceptations des conditions | toute la relation, puis 5 ans après sa fin | effacées |
+| Empreinte d'un code du courrier | jusqu'à ce que le code serve, soit remplacé ou expire, puis 30 jours | effacée ; le journal d'audit garde l'événement |
+| Pièces déposées pour l'éditeur | jusqu'à sa décision, 30 jours au plus après le dépôt | effacées |
+| Réponses brutes de l'INSEE, de l'INPI et de La Poste | 1 an | effacées ; les données retenues restent avec la vérification |
+| Adresse IP et navigateur (journal d'audit, connexions) | 1 an | effacés |
+| Liens envoyés par e-mail | jusqu'à leur usage ou leur fin, puis 30 jours | effacés |
+| Secret de la double authentification | tant qu'elle est en service | effacé à la désactivation ou au remplacement |
+| Codes de secours | jusqu'au lot suivant ou à la désactivation | effacés |
+| Appareil retenu | jusqu'à son expiration (30 jours) ou son retrait | effacé ; le journal d'audit garde les gestes |
+| Session | jusqu'à sa fin ou son expiration | effacée |
+| Compte retiré : adresse de contact et empreinte du mot de passe | 5 ans après le retrait | effacées ; le nom reste dans l'historique tant que les documents qui le portent sont gardés |
+
+**Pourquoi**
+
+- Les données sont gardées « pendant une durée n'excédant pas » celle nécessaire à leur finalité (RGPD, art. 5, § 1, e).
+- Les traces de journalisation se gardent de 6 à 12 mois dans le cas général, et ni un secret ni un code ne s'y écrit : seul le résultat « succès » ou « échec » (CNIL, délibération n° 2025-019, § 3.7, qui renvoie à la recommandation « journalisation », délibération n° 2021-122 du 14 octobre 2021). PILIQI garde un an, la borne haute, comme `emails-audit-fichiers.md` le fixe déjà.
+- Les données d'authentification ne se gardent pas au-delà de la vie du compte (délibération n° 2025-019, § 3.7).
+- Les 5 ans répondent au délai pendant lequel une société évincée ou l'éditeur peut agir en justice sur une inscription faite à tort.
+- La réintégration d'un compte retiré suit les règles de sa création, avec l'identifiant pour premier mot de passe (`comptes-et-equipe.md`). Elle n'a donc pas besoin de l'ancienne empreinte du mot de passe.
+- Le Conseil d'État a jugé légal le décret n° 2021-1362 du 20 octobre 2021, qui oblige les hébergeurs à garder un an les données techniques de connexion (CE, 30 juin 2023, n° 459724). Si PILIQI entrait dans son champ, l'année de conservation de l'adresse IP y répondrait déjà.
+
+**Ce que PILIQI fait**
+
+1. Une tâche planifiée quotidienne efface ou anonymise ce qui a atteint sa durée. Elle filtre chaque requête par société, sauf pour les demandes d'avant toute société, et chaque passage s'inscrit au journal des tâches.
+2. La politique de confidentialité reprend ce tableau.
+3. Les pièces de la vérification sortent de la conservation de 10 ans des fichiers reçus.
+4. Règles : `emails-audit-fichiers.md` (« Fichiers reçus », adresse IP), `inscription-et-verification.md` (« Clôture de l'inscription »), `comptes-et-equipe.md` (« Suspension et retrait »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Les 5 ans reposent sur la prescription des actions personnelles et des actions entre commerçants (Code civil, art. 2224 ; Code de commerce, art. L110-4), à relire sur Légifrance, qui a refusé la lecture le 09/12/2026.
+- Le champ du décret n° 2021-1362 depuis la loi n° 2024-449 (« fournisseurs de services d'hébergement ») n'a pas pu être lu sur Légifrance.
+
+**Questions au professionnel**
+
+- PILIQI, qui garde les documents de ses clients sans les mettre à disposition du public, entre-t-il dans le champ du décret n° 2021-1362 ?
+- Cinq ans après la clôture d'une inscription sans validation, est-ce trop long ?
+
+**État.** Décision prise le 09/12/2026 (étude de complétude du module 2). Règles à mettre à jour (`emails-audit-fichiers.md`, correction S161 du plan). Réponse en attente.
+
+## R26 · Pages publiques : mentions légales, témoins, langue, accessibilité
+
+**Question.** Que doivent dire les pages publiques de PILIQI, faut-il un bandeau de consentement aux témoins, en quelle langue, et avec quelle accessibilité ?
+
+**Décision de Claude.**
+- Quatre pages, reliées depuis le pied ou depuis la politique : mentions légales complètes, politique de confidentialité, conditions générales, page « Cookies et traceurs » qui liste chaque témoin.
+- Aucun bandeau : tous les témoins de PILIQI servent la connexion ou sa sécurité.
+- Tout est en français.
+- Les pages publiques visent le niveau AA des WCAG 2.1, sans déclaration d'accessibilité obligatoire.
+
+**Pourquoi**
+
+- L'éditeur d'un service en ligne s'identifie sur son site (loi n° 2004-575 du 21 juin 2004, art. 1-1, issu de la loi n° 2024-449 du 21 mai 2024 ; sanctions : art. 1-2). Le site d'un professionnel porte aussi les mentions de l'art. 19 de la même loi. D'après la fiche F37351 d'entreprendre.service-public.gouv.fr (vérifiée le 13/10/2026), ces mentions sont :
+  - la dénomination, la forme juridique et le capital ;
+  - l'adresse du siège, l'e-mail et le téléphone ;
+  - le numéro au RCS ou au RNE ;
+  - le numéro de TVA ;
+  - le directeur de la publication ;
+  - le nom, l'adresse et le téléphone de l'hébergeur.
+- Les témoins :
+  - un traceur strictement nécessaire au service demandé est exempté de consentement, dont les traceurs d'authentification et « ceux visant à assurer la sécurité du mécanisme d'authentification » (loi n° 78-17, art. 82 ; CNIL, lignes directrices, délibération n° 2020-091 du 17 septembre 2020) ;
+  - la CNIL recommande d'informer de leur existence, par exemple dans la politique relative aux cookies (questions-réponses de la CNIL, n° 18).
+- La langue : le français est obligatoire dans l'offre, la présentation et le mode d'emploi d'un service (loi n° 94-665 du 4 août 1994, art. 2).
+- L'accessibilité : la directive (UE) 2019/882, appliquée depuis le 28 juin 2025, vise les services fournis aux consommateurs. PILIQI ne vend qu'à des professionnels.
+
+**Ce que PILIQI fait**
+
+1. Les pages publiques :
+   - le pied garde ses quatre liens (Mentions légales, Politique de confidentialité, Conditions générales d'utilisation, Aide) ;
+   - la politique de confidentialité mène à « Cookies et traceurs » ;
+   - la case « Ne plus demander le code sur cet appareil » dit, en une phrase, le témoin qu'elle pose.
+2. Les témoins : la page « Cookies et traceurs » liste chaque témoin, avec son nom, sa finalité et sa durée. Tout nouveau traceur qui ne sert ni la connexion ni sa sécurité (mesure d'audience, par exemple) se soumet d'abord à l'éditeur, avec son consentement et son bandeau.
+3. Les textes et le contrat sont en français.
+4. Les pages publiques suivent les WCAG 2.1 niveau AA (`ecrans.md`).
+5. Règles : `ecrans.md` (« Chaque page publique… »), `comptes-et-equipe.md` (« Ne plus demander le code… »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- L'art. 1-1 de la loi de 2004 est cité d'après la fiche F37351 : Légifrance a refusé la lecture le 09/12/2026.
+- Que la directive (UE) 2019/882 ne touche pas un service vendu seulement à des professionnels est une lecture de son champ, « services fournis aux consommateurs » ; sa transposition française n'a pas pu être lue.
+
+**Questions au professionnel**
+
+- Un logiciel vendu seulement à des professionnels doit-il publier une déclaration d'accessibilité ?
+
+**État.** Décision prise le 09/12/2026 (étude de complétude du module 2). Maquette à mettre à jour : pages publiques, « Ne plus demander le code ». Réponse en attente.
+
+## R27 · Violation de données et mots de passe compromis
+
+**Question.** Que fait PILIQI quand des données sont perdues, volées ou consultées sans droit, ou quand des mots de passe sont peut-être compromis ?
+
+**Décision de Claude.** Une procédure de l'éditeur, écrite et testée avant la mise en production :
+- un registre de chaque violation ;
+- la notification à la CNIL en 72 heures pour les données dont l'éditeur est responsable ;
+- l'alerte de chaque société touchée pour les données qu'il traite pour elle ;
+- l'information des personnes en cas de risque élevé ;
+- un nouveau mot de passe imposé à la connexion suivante.
+
+**Pourquoi**
+
+- Une violation de données est une violation de la sécurité qui entraîne, de manière accidentelle ou illicite, la destruction, la perte, l'altération, la divulgation ou l'accès non autorisé (RGPD, art. 4, 12).
+- Les obligations de l'éditeur :
+  - le responsable notifie la violation à l'autorité de contrôle dans les meilleurs délais et, si possible, 72 heures au plus tard après en avoir pris connaissance, sauf si elle n'engendre pas de risque (art. 33, § 1) ;
+  - il documente toute violation (art. 33, § 5) ;
+  - il la communique aux personnes concernées en cas de risque élevé (art. 34, § 1), sauf dans les cas de l'art. 34, § 3 ;
+  - pour les données qu'il traite pour la société, le sous-traitant la notifie à celle-ci dans les meilleurs délais (art. 33, § 2).
+- Pour les mots de passe, la CNIL demande (délibération n° 2022-100, § 59 à 61) :
+  - d'informer sans délai la personne et de lui permettre de renouveler son mot de passe ;
+  - de lui imposer de le modifier à sa prochaine connexion ;
+  - de lui conseiller de changer ce mot de passe sur les autres services où elle l'utilise.
+
+**Ce que PILIQI fait**
+
+1. La procédure de l'éditeur « Violation de données » tient le registre. Elle prévient :
+   - la CNIL en 72 heures ;
+   - chaque société touchée, par un e-mail à son propriétaire et dans son « À faire » ;
+   - les personnes, en cas de risque élevé.
+2. Sur les comptes désignés par l'éditeur, en cas de soupçon de compromission :
+   - les sessions se ferment ;
+   - la personne choisit un nouveau mot de passe à sa connexion suivante, avant toute autre page (`doit_changer_mot_de_passe_le`) ;
+   - un message lui dit pourquoi et lui conseille de changer ce mot de passe ailleurs.
+3. Si les secrets de la double authentification sont touchés, elle est remise à zéro et la personne la met de nouveau en service.
+4. Chaque geste de la procédure s'inscrit au journal d'audit.
+5. Règles : `comptes-et-equipe.md` (« Connexion »), `developpement.md` (sécurité), `emails-audit-fichiers.md` (journal d'audit).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Le délai de 72 heures et les exceptions de l'art. 34, § 3, sont lus sur cnil.fr (texte du RGPD).
+
+**Questions au professionnel**
+
+- La société doit-elle être prévenue de toute violation qui touche ses données, ou seulement de celles qui l'obligent elle-même à notifier ?
+
+**État.** Décision prise le 09/12/2026 (étude de complétude du module 2). Procédure de l'éditeur, écran du nouveau mot de passe imposé et colonne `doit_changer_mot_de_passe_le` à ajouter. Réponse en attente.
+
+## R28 · Changement de l'adresse de connexion : prévenir l'ancienne, attendre avant un renouvellement
+
+**Question.** Après un changement de l'adresse de connexion du propriétaire, PILIQI peut-il aussitôt envoyer un lien de « Mot de passe oublié » à la nouvelle adresse ?
+
+**Décision de Claude.**
+- Non, pas aussitôt : pendant un délai après la confirmation de la nouvelle adresse, « Mot de passe oublié » n'envoie rien à cette adresse, avec la même réponse que d'habitude.
+- L'ancienne adresse est prévenue, avec un moyen de signaler un changement que la personne n'a pas fait.
+- La durée du délai se décide à la question Q9 de l'étude de la partie 2 (`etudes/partie-02.md`).
+
+**Pourquoi**
+
+- La CNIL demande trois choses (délibération n° 2022-100, § 55) :
+  - « il ne doit pas être possible d'envoyer le nouveau mot de passe sur un canal de communication récemment modifié », avec un délai d'attente proportionné aux risques d'usurpation ;
+  - toute modification du canal est notifiée sur tous les canaux validés, y compris celui qui a été modifié ;
+  - un lien de renouvellement vaut ici le nouveau mot de passe : il permet d'en choisir un.
+
+**Ce que PILIQI fait**
+
+1. L'e-mail à l'ancienne adresse annonce le changement (déjà prévu). Il ajoute : « Ce n'est pas vous ? Écrivez à l'éditeur depuis la page Aide et contact : votre compte sera protégé. »
+2. Pendant le délai :
+   - « Mot de passe oublié » ne part pas vers la nouvelle adresse, et la page affiche la même réponse que d'habitude ;
+   - le propriétaire qui a perdu son mot de passe passe par la procédure de récupération de l'éditeur.
+3. Règles : `comptes-et-equipe.md` (« Profil », « Liens envoyés par e-mail »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- PILIQI demande déjà le mot de passe actuel pour changer l'adresse, et le lien se suit connecté. Le délai n'est donc qu'une défense de plus, que la CNIL recommande.
+
+**Questions au professionnel**
+
+- Aucune.
+
+**État.** Décision prise le 09/12/2026 (étude de complétude du module 2). Durée à fixer par l'éditeur (question Q9 de l'étude de la partie 2, `etudes/partie-02.md`). Maquette à mettre à jour (M1 de l'étude de la partie 2, `etudes/partie-02.md`). Réponse en attente.
+
 ## Q2 · Catégorie E ou O d'une prestation à un professionnel établi hors de l'Union (en attente de l'éditeur)
 
 - Règle actuelle : O (`facture-electronique.md`, écrite le 13/11/2026), contre le choix E de l'éditeur du 12/11/2026 (Q427).
@@ -2435,3 +2731,9 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R20 | CA3 du cabinet lié copiée dans la société | Copiée à l'accusé par PILIQI ; écriture de liquidation dans la société ; la copie lui reste à la fin du lien | `charges-et-tva.md`, `cabinets.md`, `isolation-et-lectures.md` | Décision de Claude du 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R21 | Remboursement refusé, accordé en partie ou imputé | Demande née de la ligne 26 ; décision en parts ; refus en la forme revenu sur la ligne 22 de la période désignée ; refus au fond en 6352 ; demande annulée quand la ligne 26 change | `charges-et-tva.md`, `isolation-et-lectures.md` | Décision de Claude du 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R22 | Date de création et bornes de la dernière CA12 | Date lue au répertoire Sirene ; CA12 de 2026 du 01/01 ou de la création à la fin de l'année ou à la veille du régime suivant ; CA12E sur l'exercice ouvert en 2026 | `inscription-et-verification.md`, `tva-exigible-et-regimes.md` | Décision de Claude du 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| R23 | Données personnelles de l'inscription et de la connexion | L'éditeur est responsable du traitement des comptes, de la connexion, de la vérification et de la preuve des conditions, et sous-traitant pour l'activité de la société ; information courte là où les données sont obtenues ; art. 14 sur le courrier recommandé ; droits traités dans le mois | `comptes-et-equipe.md`, `inscription-et-verification.md`, `ecrans.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| R24 | Conditions générales : lecture, conservation, nouvelle version | Lien et PDF depuis la case ; versions et acceptations gardées ; nouvelle version acceptée par le propriétaire à sa connexion ; acceptation au code du courrier | `comptes-et-equipe.md`, `inscription-et-verification.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| R25 | Durées de conservation du module 2 | Tableau des durées ; adresse IP 1 an ; preuves de la vérification 5 ans après la fin de la relation ; pièces 30 jours au plus, hors des 10 ans des fichiers reçus | `emails-audit-fichiers.md`, `inscription-et-verification.md`, `comptes-et-equipe.md` | Décision prise le 09/12/2026 ; règles à mettre à jour ; réponse en attente |
+| R26 | Pages publiques : mentions, témoins, langue, accessibilité | Mentions de la loi de 2004 (art. 1-1 et 19) ; page « Cookies et traceurs », aucun bandeau ; tout en français ; WCAG 2.1 AA sans déclaration obligatoire | `ecrans.md`, `comptes-et-equipe.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| R27 | Violation de données et mots de passe compromis | Registre ; CNIL en 72 heures ; société prévenue ; personnes informées en cas de risque élevé ; nouveau mot de passe imposé | `comptes-et-equipe.md`, `developpement.md`, `emails-audit-fichiers.md` | Décision prise le 09/12/2026 ; procédure à écrire ; réponse en attente |
+| R28 | Changement de l'adresse de connexion | Ancienne adresse prévenue avec un recours ; délai avant tout lien de renouvellement vers la nouvelle adresse (durée en Q9) | `comptes-et-equipe.md` | Décision prise le 09/12/2026 ; durée à fixer ; réponse en attente |

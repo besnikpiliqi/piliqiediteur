@@ -289,6 +289,8 @@ Pour chaque table : sa portée, son isolation, ses unicités et la protection de
 
 ## 4. Décisions de droit, avec le texte de chaque entrée de `cahier/4`
 
+> Écrites le 09/12/2026 dans `cahier/4` sous les numéros R23 à R28 (R10 devient R23, R11 R24, R12 R25, R13 R26, R14 R27, R15 R28), les compléments de R6 à R9 ajoutés à leurs entrées, et dans les règles (`comptes-et-equipe.md`, `inscription-et-verification.md`, `emails-audit-fichiers.md`, `developpement.md`, `ecrans.md`). Les questions Q1 à Q11 restent à l'éditeur.
+
 Les entrées suivent le format de R6 à R9. Les textes sont prêts à copier dans `cahier/4-a-faire-verifier-par-un-professionnel.md`, à la suite de R9, avec leurs lignes du tableau récapitulatif à la fin de cette partie. Les compléments de R6 à R9 s'ajoutent à ces entrées sous leur numéro.
 
 ### Texte de R10

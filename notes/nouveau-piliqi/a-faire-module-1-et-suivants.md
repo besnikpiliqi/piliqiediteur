@@ -162,3 +162,44 @@
   - la société sans établissement.
   Puis lancer la correction 2 (consigne prête) et le déplacement des contrôles par table (consigne prête).
 - Audit des décisions : 15 décisions d'organisation du travail non reprises depuis la réécriture de `CLAUDE.md` du 06/12 (V13, V16, V25, V74, V83, V118, V131, V184, V189, V192, V205, V206, V224, V229, V238) : à soumettre à l'éditeur (remettre ou non).
+- État au 08/12/2026, 23 h 20 (UTC) :
+  - Fenêtres fixes : fusionnées, poussées (20fe72b2), maquette republiée (version 5).
+  - Correction 3 : fusionnée en local sur `scratchpad/maquette` (b2c965b4, puis le plan de reprise 5efae264 et le schéma ded70d49), sauvegardée sur `claude/sauvegarde-correction-3` ; règles écrites sur la branche du code (96056a5e) et recopiées. La construction attend deux citations du cahier des tests (phase 1 de l'agent de `cahier/7`, report du § 6 de la correction 3). Ensuite : run-all, envoi, republication, second contrôle de la correction 3 (Opus xhigh, copie prête `scratchpad/controle-correction-3/copie`, à remettre sur la tête finale).
+  - Suites du plan de reprise : faites et fusionnées en local (f2e9aeac). Restent pour plus tard : `cahier/5` L16, L21, L31 et L34 ne portent pas encore la TGCA de Saint-Martin, la taxe de séjour ni l'état de la TGCA.
+- État au 09/12/2026, vers 0 h 30 (UTC) :
+  - Correction 3, plan de reprise et report de la correction 3 dans le cahier des tests : poussés (8a9dfbb7), maquette republiée (version 6). Les branches de sauvegarde claude/sauvegarde-correction-3 et claude/sauvegarde-suites-reprise sont fusionnées ; leur suppression a été refusée (403) : à supprimer plus tard.
+  - Agents en cours :
+    - réorganisation de CLAUDE.md en sommaire, règles par thème, 15 règles perdues rangées (Opus xhigh, `scratchpad/claude-md/copie`, demande de l'éditeur) ;
+    - cahier des tests, phase 2 (Opus xhigh, `scratchpad/cahier7/copie`) : 264 entrées, « Tests existants repris » et C18 dans les deux sens, société qui naît de l'inscription ; à la fin, fusionner la réorganisation de CLAUDE.md et refaire `reg01.json` ;
+    - « Rôle et autorisations » au milieu de l'écran, plein écran sur un téléphone (Sonnet high, `scratchpad/fenetre-centree/copie`, demande de l'éditeur) ; règle à écrire dans `ecrans.md` ;
+    - contrôles de la nuit dans le fichier de chaque table (Sonnet high, `scratchpad/controles-par-table/copie`) ;
+    - second contrôle de la correction 3 (Opus xhigh, `scratchpad/controle-correction-3/copie`).
+  - Après la fenêtre au milieu : lancer la correction 2 (consigne prête, à partir de la tête poussée).
+  - Réponses de l'éditeur du 09/12, dans `notes/decisions/reponses-09-12-paiement-en-ligne-et-suspension.md`. À écrire dans les règles après la réorganisation de CLAUDE.md, puis dans la maquette et le cahier :
+    - paiement en ligne enregistré par PILIQI seul ;
+    - devis : l'établissement fait d'abord la facture, puis le client reçoit le lien ;
+    - frais du prestataire payés par l'établissement ;
+    - société suspendue ou résiliée : CA3 et charges arrêtées ensemble, `charges-et-tva.md:40` réécrit.
+  - Suite de l'audit des décisions (`notes/nouveau-piliqi/audit-decisions-suite-rapport.md`) : écrire les règles G1 à G10, puis une correction de la maquette et du cahier :
+    - retirer `CRT-PSN` ;
+    - contrôle des dates du devis ;
+    - `b2bint_invoices` au module 9 et en L41 ;
+    - `preuve.annuler` et `detaxe.annulation` au module 7 ;
+    - `tva-exigible-et-regimes.md:28` et `:69` ;
+    - catégorie O (et non E) pour une prestation à un professionnel hors de l'Union : décision de Claude, à écrire dans « À faire vérifier » et à dire à l'éditeur ;
+    - six entrées pour « À faire vérifier ».
+
+- État au 09/12/2026, vers 0 h 15 (UTC), après un redémarrage du conteneur :
+  - Contrôles de la nuit par table : fusionnés et poussés (fcabaa3f).
+  - Fenêtre au milieu de l'écran et choix en lignes (demande de l'éditeur) : fusionnés (793d4f81), 38 tests en navigateur verts, poussés, maquette republiée (version 7), éditeur prévenu. Règles `ecrans.md` l. 36 et 37 écrites (code 9f538a2a) et recopiées (maquette 6b61771e), avec deux lignes du registre rattachées au module 19 en attendant les entrées du module 1 (demandées à l'agent de `cahier/7`, avec « tiroir » → « fenêtre » dans `module-01-socle.md`).
+  - Correction 2 lancée (Sonnet high, `scratchpad/correction-2/copie`, branche `travail-correction-2` depuis 6b61771e), avec deux points ajoutés : fenêtres au clavier (focus gardé, rendu à la fermeture, Échap, test `fenetres-clavier.js`) et les classes de la fenêtre centrée.
+  - Agents relancés après le redémarrage : réorganisation de CLAUDE.md, cahier des tests phase 2, second contrôle de la correction 3, images du module 2, modules des étapes 7 à 13 (arrêté une fois sur une erreur de facturation de l'abonnement, oauth_org_not_allowed).
+  - Branche `travail-fenetre-centree` et son worktree : fusionnés, à retirer au prochain nettoyage (sans `rm`, par `git worktree remove` si permis).
+  - Question de l'éditeur (09/12) : l'estimation compte-t-elle la comptabilité déjà faite et les menus ? Réponse donnée : oui ; les 229 écrans de la maquette ne se redessinent pas, les modules les branchent sur la base ; dans le code, l'étape 5 (journaux, écritures, FEC) n'existe pas encore et reste comptée dans les 2 à 3 mois.
+  - Second contrôle de la correction 3 : aucune faille, six défauts mineurs (rapport `scratchpad/controle-correction-3/rapport.md`). Règles écrites (code 38b21cc8, maquette 5f1dea1f) ; R5 ajouté à `cahier/4` (voie et code postal obligatoires en diffusion partielle). Correction 4 (consigne `scratchpad/correction-4/consigne.md`, Sonnet high) à lancer après la fusion de la correction 2, puis une revue. Le rapport du second contrôle est à copier dans `notes/nouveau-piliqi/`.
+  - Cahier des tests, phase 2 : fusionné et poussé (cf3194e5, plan C18 complété ensuite). 598 entrées du module 1, 256 tests généraux, 1 244 citations « Tests existants repris », C18 dans les deux sens. Restes pour une phase 3 du cahier des tests (après la réorganisation de CLAUDE.md, avec `reg01.json` refait en gardant ses lignes 232 et 233) :
+    - `tests/Unit/TerritoireTest` · `test_seuls_la_guyane_et_mayotte_ne_sont_pas_encore_pris_en_charge` : sort « garder » à passer à « adapter » (la règle fait entrer la Guyane et Mayotte sans TVA), miroir, `cahier/8` et entrée ;
+    - clé `test_deux_premiers_etablissements_en_meme_temps` (`cahier/6` l. 348) : nom devenu inexact, à renommer partout ;
+    - la ligne du registre « Aucun code, écran, mention ni règle n'attend l'avis » change de fichier avec la réorganisation de CLAUDE.md ;
+    - les générateurs de `scratchpad/tests-existants/` sont périmés : ne plus les relancer ;
+    - corrections 2 et 4 : reporter leurs entrées (listes de leurs rapports).

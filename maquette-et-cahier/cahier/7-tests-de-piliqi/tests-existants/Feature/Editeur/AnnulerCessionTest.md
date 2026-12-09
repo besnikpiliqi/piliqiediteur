@@ -1,7 +1,7 @@
 # `tests/Feature/Editeur/AnnulerCessionTest.php`
 
 - **Sort du fichier** : adapter
-- **Module** : 19 (5)
+- **Module** : 25 (5)
 - **Objet** : Procédures de l'éditeur.
 - **Tests** : 5 ; **assertions** (développées dans les aides) : 71 ; sorts : adapter 5
 
@@ -9,8 +9,8 @@
 
 - **Ligne** : 60
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()`, `produitEnStock()`, `proprietaireDe()`, `ouvrirUnAutreMagasin()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; `$this->travelTo(self::aParis('2026-11-02 11:00:00'))` ; `$this->travelTo(self::aParis('2026-11-02 12:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(AnnulerCessionAction::class)` ; `->handle($magasin->fresh(), $this->editeur())` ; `app(TenantContext::class)` ; `app(RouvrirMagasinAction::class)` ; `->handle($this->proprietaireDe($magasin), $magasin->fresh(), 'password')` ; `->handle($autre->fresh(), $this->editeur())`.
 - **Ce qui change** :
@@ -40,8 +40,8 @@
 
 - **Ligne** : 101
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; fabriques : `Client` ; aides : `ouvrirUneSociete()`, `produitEnStock()`, `proprietaireDe()`, `responsableDeTest()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; `$this->travelTo(self::aParis('2026-11-02 11:00:00'))` ; `$this->travelTo(self::aParis('2026-11-02 12:00:00'))` ; `$this->travelTo(self::aParis('2026-11-02 13:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(AnnulerCessionAction::class)` ; `->handle($magasin->fresh(), $this->editeur())` ; `app(RouvrirMagasinAction::class)` ; `->handle($this->proprietaireDe($magasin), $magasin->fresh(), 'password')` ; `app(TenantContext::class)`.
 - **Ce qui change** :
@@ -61,8 +61,8 @@
 
 - **Ligne** : 130
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun ; constantes lues : `JUSTIFICATION`, `PIECE`.
 - **Geste** : `$this->lancerUneProcedureDeLEditeur('editeur:magasin:annuler-cession', $societe, [...$parametres, '--confirmer' => '000000018'], [])` ; `$this->lancerUneProcedureDeLEditeur('editeur:magasin:annuler-cession', $societe, [...$parametres, '--confirmer' => null, '--no-interaction' => true],…` ; `$this->lancerUneProcedureDeLEditeur('editeur:magasin:annuler-cession', $societe, [...$parametres, '--no-interaction' => true], [])` ; `$this->lancerUneProcedureDeLEditeur('editeur:magasin:annuler-cession', $societe, $parametres, [['mallory', 'secret-de-mallory']], 2)` ; `$this->lancerUneProcedureDeLEditeur('editeur:magasin:annuler-cession', $societe, $parametres, [['alice', 'secret-d-alice'], ['alice', 'secret-d-alice…` ; `$this->lancerUneProcedureDeLEditeur('editeur:magasin:annuler-cession', $societe, [...$parametres, 'magasin' => 'AILLEURS'], [['alice', 'secret-d-alic…`.
 - **Ce qui change** :
@@ -113,8 +113,8 @@
 
 - **Ligne** : 172
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(FermerMagasinAction::class)` ; `->handle($this->proprietaireDe($magasin), $magasin->fresh(), MotifFermeture::Cessation, 'password')` ; `app(AnnulerCessionAction::class)` ; `->handle($magasin->fresh(), $this->editeur())`.
 - **Ce qui change** :
@@ -133,8 +133,8 @@
 
 - **Ligne** : 187
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()`, `ouvrirUnAutreMagasin()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun ; constantes lues : `JUSTIFICATION`, `PIECE`.
 - **Geste** : `app(AnnulerCessionAction::class)` ; `->handle($magasin->fresh(), new InterventionDeLEditeur(self::JUSTIFICATION, self::PIECE, ['alice']))` ; `->handle($ouvert->fresh(), $this->editeur())`.
 - **Ce qui change** :

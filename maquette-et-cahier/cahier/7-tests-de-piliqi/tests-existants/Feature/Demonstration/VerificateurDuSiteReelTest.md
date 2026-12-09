@@ -1,7 +1,7 @@
 # `tests/Feature/Demonstration/VerificateurDuSiteReelTest.php`
 
 - **Sort du fichier** : retirer
-- **Module** : 19 (2)
+- **Module** : 26 (2)
 - **Objet** : Site de démonstration (copies, bases modèles, lien, messages signés) : supprimé par le premier lot.
 - **Tests** : 2 ; **assertions** (développées dans les aides) : 10 ; sorts : retirer 2
 
@@ -9,7 +9,7 @@
 
 - **Ligne** : 24
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : aides : `ouvrirUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-16 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `DB::transaction(fn (): EnregistrementFiscal => app(RegistreFiscal::class)->journaliser(CodeEvenement::ExportDeDonnees, ['export' => 'essai']))` ; `app(RegistreFiscal::class)` ; `app(VerificateurIntegrite::class)`.
@@ -30,7 +30,7 @@
 
 - **Ligne** : 37
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : aides : `ouvrirUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-16 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `DB::transaction(fn (): EnregistrementFiscal => app(RegistreFiscal::class)->journaliser(CodeEvenement::ExportDeDonnees, ['export' => 'essai']))` ; `app(RegistreFiscal::class)` ; `app(VerificateurIntegrite::class)`.

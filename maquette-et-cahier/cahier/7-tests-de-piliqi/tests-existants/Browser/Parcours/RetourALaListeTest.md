@@ -1,7 +1,7 @@
 # `tests/Browser/Parcours/RetourALaListeTest.php`
 
 - **Sort du fichier** : adapter
-- **Module** : 19 (2)
+- **Module** : 26 (2)
 - **Objet** : Écrans communs en navigateur (fenêtres, liens, retour à la liste, tableaux).
 - **Tests** : 2 ; **assertions** (développées dans les aides) : 60 ; sorts : adapter 2
 
@@ -9,8 +9,8 @@
 
 - **Ligne** : 29
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 26
+- **Clé** : à reprendre par le module 26
 - **Données de départ** : aides : `societeComplete()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->seConnecter($compte)`.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** :
@@ -57,8 +57,8 @@
 
 - **Ligne** : 46
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 26
+- **Clé** : à reprendre par le module 26
 - **Données de départ** : aides : `societeComplete()`, `membre()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->seConnecter($compte)`.
 - **Geste** : `app(TenantContext::class)`.
 - **Ce qui change** :

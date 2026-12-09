@@ -1,7 +1,7 @@
 # `tests/Feature/Demonstration/QuiDemandeTest.php`
 
 - **Sort du fichier** : retirer
-- **Module** : 19 (5)
+- **Module** : 26 (5)
 - **Objet** : Site de démonstration (copies, bases modèles, lien, messages signés) : supprimé par le premier lot.
 - **Tests** : 5 ; **assertions** (développées dans les aides) : 39 ; sorts : retirer 5
 
@@ -9,7 +9,7 @@
 
 - **Ligne** : 58
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp, DataProvider ; aides : `ouvrirUneSociete()`, `proprietaireDe()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(DemanderUneDemonstrationAction::class)` ; `->handle($proprietaire, null, null)` ; `app(CarteDeLaDemonstration::class)`.
@@ -31,7 +31,7 @@
 
 - **Ligne** : 76
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()`, `proprietaireDe()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(CarteDeLaDemonstration::class)`.
@@ -54,7 +54,7 @@
 
 - **Ligne** : 88
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUnCabinet()`, `proprietaireDuCabinet()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(DemanderUneDemonstrationAction::class)` ; `->handle($proprietaire, null, null)` ; `app(CarteDeLaDemonstration::class)`.
@@ -76,7 +76,7 @@
 
 - **Ligne** : 117
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp, DataProvider ; aides : `ouvrirUneSociete()`, `proprietaireDe()`, `compte()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(DemanderUneDemonstrationAction::class)` ; `->handle($this->proprietaireDe($magasin), null, null)` ; `->handle($compte, null, null)` ; `app(RenouvelerLeLienDeLaDemonstrationAction::class)` ; `->handle($compte, 'password', null)` ; `app(RecommencerLaDemonstrationAction::class)` ; `->handle($compte, null)` ; `app(OuvrirLaDemonstrationAction::class)` ….
@@ -101,7 +101,7 @@
 
 - **Ligne** : 138
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()`, `proprietaireDe()`, `administrateur()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->actingAs($proprietaire)` ; `$this->actingAs($administrateur)`.
 - **Geste** : `Livewire::test(MaDemonstration::class, ['societe' => $magasin->societe])`.

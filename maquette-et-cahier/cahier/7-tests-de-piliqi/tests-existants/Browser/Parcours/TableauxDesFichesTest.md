@@ -1,7 +1,7 @@
 # `tests/Browser/Parcours/TableauxDesFichesTest.php`
 
 - **Sort du fichier** : adapter
-- **Module** : 19 (1)
+- **Module** : 26 (1)
 - **Objet** : Écrans communs en navigateur (fenêtres, liens, retour à la liste, tableaux).
 - **Tests** : 1 ; **assertions** (développées dans les aides) : 23 ; sorts : adapter 1
 
@@ -9,8 +9,8 @@
 
 - **Ligne** : 43
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 26
+- **Clé** : à reprendre par le module 26
 - **Données de départ** : aides : `societeComplete()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->seConnecter($societe->responsable)`.
 - **Geste** : `app(TenantContext::class)`.
 - **Ce qui change** :

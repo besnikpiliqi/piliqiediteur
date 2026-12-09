@@ -51,7 +51,7 @@ TESTS_GENERAUX = 'tests-generaux.md'
 LIRE_CE_CAHIER = '0-lire-ce-cahier.md'
 CORRESPONDANCE = '6-correspondance-base-maquette.md'
 
-# Les dix-neuf modules de la maquette (PLAN-BASE-DANS-LE-NAVIGATEUR.md, partie 2) : le fichier de cahier/7 de chacun,
+# Les vingt-six modules de la maquette (PLAN-BASE-DANS-LE-NAVIGATEUR.md, partie 2) : le fichier de cahier/7 de chacun,
 # et les lots de cahier/5 que sa « Phase de cahier/5 » lui donne. L35 (TVA de la société) va au module 10, qui la
 # conçoit (le module 3 n'en prend que les taux) ; L57 (banque de la société) va au module 10, qui la nomme ; L45 (OSS)
 # va au module 7, qui tient son compteur. L85, L87 et CT1 à CT5 n'ont pas de module : leurs tests sont généraux.
@@ -74,7 +74,14 @@ FICHIERS_DES_MODULES = {
     16: 'module-16-production-comptable-1.md',
     17: 'module-17-production-comptable-2.md',
     18: 'module-18-autres-missions.md',
-    19: 'module-19-ecrans-communs.md',
+    19: 'module-19-stock-avance.md',
+    20: 'module-20-pieces-jointes-et-contacts.md',
+    21: 'module-21-donnees-personnelles.md',
+    22: 'module-22-api-et-webhooks.md',
+    23: 'module-23-integrations-et-paiement-en-ligne.md',
+    24: 'module-24-abonnements.md',
+    25: 'module-25-administration-de-l-editeur.md',
+    26: 'module-26-ecrans-communs.md',
 }
 LOTS_DES_MODULES = {
     1: ('L01', 'L02', 'L03', 'L04', 'L05', 'L06', 'L08', 'L11', 'L12'),
@@ -95,7 +102,14 @@ LOTS_DES_MODULES = {
     16: ('L53', 'L54', 'L55', 'L56', 'L58', 'L59'),
     17: ('L60', 'L61', 'L62', 'L63', 'L64', 'L65', 'L66', 'L67', 'L68', 'L69'),
     18: ('L71', 'L72', 'L73', 'L74', 'L75', 'L76', 'L77'),
-    19: ('L78', 'L79', 'L80', 'L81', 'L82', 'L83', 'L84', 'L86', 'L88'),
+    19: ('L78',),
+    20: ('L79',),
+    21: ('L80',),
+    22: ('L81',),
+    23: ('L82',),
+    24: ('L83',),
+    25: ('L84',),
+    26: ('L86', 'L88'),
 }
 LOTS_SANS_MODULE = ('L85', 'L87', 'CT1', 'CT2', 'CT3', 'CT4', 'CT5')
 LOTS = tuple(f'L{n:02d}' for n in range(1, 89)) + ('CT1', 'CT2', 'CT3', 'CT4', 'CT5')

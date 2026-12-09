@@ -31,7 +31,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import generer_schema  # noqa: E402
 import registre_cahier7  # noqa: E402
 
-TABLES_ATTENDUES = 189
+TABLES_ATTENDUES = 220
 MODULE_ATTEINT = 1
 CLES_DE_S_MIGREES = ()
 MODULES_AUX_ECRANS_REBRANCHES = ()
@@ -1663,7 +1663,7 @@ def c18_tests_existants(c):
                 echecs.append(f'C18 : {endroit} : {entree["nom"]} n\'a pas de sort parmi {", ".join(SORTS_DES_TESTS_EXISTANTS)}')
                 juste = False
             if module not in cles:
-                echecs.append(f'C18 : {endroit} : {entree["nom"]} n\'a pas de module (1 à 19, ou « {MODULE_DES_TESTS_GENERAUX} »)')
+                echecs.append(f'C18 : {endroit} : {entree["nom"]} n\'a pas de module (1 à {max(registre_cahier7.FICHIERS_DES_MODULES)}, ou « {MODULE_DES_TESTS_GENERAUX} »)')
                 continue
             if 'Clé' not in champs:
                 echecs.append(f'C18 : {endroit} : {entree["nom"]} n\'a pas de champ « Clé »')

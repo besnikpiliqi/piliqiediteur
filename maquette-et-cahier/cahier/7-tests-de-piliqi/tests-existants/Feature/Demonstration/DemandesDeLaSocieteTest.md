@@ -1,7 +1,7 @@
 # `tests/Feature/Demonstration/DemandesDeLaSocieteTest.php`
 
 - **Sort du fichier** : retirer
-- **Module** : 19 (5)
+- **Module** : 26 (5)
 - **Objet** : Site de démonstration (copies, bases modèles, lien, messages signés) : supprimé par le premier lot.
 - **Tests** : 5 ; **assertions** (développées dans les aides) : 30 ; sorts : retirer 5
 
@@ -9,7 +9,7 @@
 
 - **Ligne** : 45
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(TenantContext::class)` ; `app(RenouvelerLeLienDeLaDemonstrationAction::class)` ; `->handle($second, 'password', null)` ; `app(CarteDeLaDemonstration::class)`.
@@ -33,7 +33,7 @@
 
 - **Ligne** : 61
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
@@ -53,7 +53,7 @@
 
 - **Ligne** : 74
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `DB::table('demonstrations')`.
@@ -73,7 +73,7 @@
 
 - **Ligne** : 86
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `DB::table('messages_vers_la_demonstration')`.
@@ -93,7 +93,7 @@
 
 - **Ligne** : 98
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; horloge : `$this->travelTo(self::aParis('2026-11-16 10:00:00'))` ; `$this->travelTo(self::aParis('2026-12-17 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->artisan('demonstration:marquer-les-fins')`.

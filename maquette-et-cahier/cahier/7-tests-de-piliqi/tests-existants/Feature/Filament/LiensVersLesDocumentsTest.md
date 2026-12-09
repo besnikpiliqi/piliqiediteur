@@ -1,7 +1,7 @@
 # `tests/Feature/Filament/LiensVersLesDocumentsTest.php`
 
 - **Sort du fichier** : adapter
-- **Module** : 19 (6)
+- **Module** : 26 (6)
 - **Objet** : Écrans communs (fenêtres de sélection, liens, tableaux des fiches).
 - **Tests** : 6 ; **assertions** (développées dans les aides) : 38 ; sorts : adapter 6
 
@@ -9,8 +9,8 @@
 
 - **Ligne** : 78
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 26
+- **Clé** : à reprendre par le module 26
 - **Données de départ** : préparation : setUp ; fabriques : `Client`, `Produit` ; aides : `ouvrirUneSociete()`, `responsable()`, `membre()` ; horloge : `$this->travelTo(self::aParis('2026-03-10 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `Livewire::test(ViewAvoir::class, ['record' => $this->avoir->getRouteKey()])`.
 - **Ce qui change** :
@@ -32,8 +32,8 @@
 
 - **Ligne** : 94
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 26
+- **Clé** : à reprendre par le module 26
 - **Données de départ** : préparation : setUp ; fabriques : `Client`, `Produit` ; aides : `ouvrirUneSociete()`, `responsable()`, `membre()` ; horloge : `$this->travelTo(self::aParis('2026-03-10 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `Livewire::test(ViewAvoir::class, ['record' => $this->avoir->getRouteKey()])`.
 - **Ce qui change** :
@@ -56,8 +56,8 @@
 
 - **Ligne** : 112
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 26
+- **Clé** : à reprendre par le module 26
 - **Données de départ** : préparation : setUp ; fabriques : `Client`, `Produit` ; aides : `ouvrirUneSociete()`, `responsable()`, `membre()` ; horloge : `$this->travelTo(self::aParis('2026-03-10 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `Livewire::test(ViewFacture::class, ['record' => $this->ticketDuResponsable->getRouteKey()])`.
 - **Ce qui change** :
@@ -78,8 +78,8 @@
 
 - **Ligne** : 131
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 26
+- **Clé** : à reprendre par le module 26
 - **Données de départ** : préparation : setUp ; fabriques : `Client`, `Produit`, `Client (professionnel)` ; aides : `ouvrirUneSociete()`, `responsable()`, `membre()` ; horloge : `$this->travelTo(self::aParis('2026-03-10 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(TenantContext::class)` ; `app(EmettreFactureAction::class)` ; `->handle($this->responsable, app(CreerFactureAction::class)->handle($this->responsable, $hotel, $lignes))` ; `app(CreerFactureAction::class)` ; `->handle($this->responsable, $hotel, $lignes)` ; `Livewire::test(ViewFacture::class, ['record' => $document->getRouteKey()])`.
 - **Ce qui change** :
@@ -99,8 +99,8 @@
 
 - **Ligne** : 158
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 26
+- **Clé** : à reprendre par le module 26
 - **Données de départ** : préparation : setUp ; fabriques : `Client`, `Produit` ; aides : `ouvrirUneSociete()`, `responsable()`, `membre()` ; horloge : `$this->travelTo(self::aParis('2026-03-10 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `Livewire::test(ListAvoirs::class)`.
 - **Ce qui change** :
@@ -122,8 +122,8 @@
 
 - **Ligne** : 173
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 26
+- **Clé** : à reprendre par le module 26
 - **Données de départ** : préparation : setUp ; fabriques : `Client`, `Produit` ; aides : `ouvrirUneSociete()`, `responsable()`, `membre()` ; horloge : `$this->travelTo(self::aParis('2026-03-10 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `Livewire::test(ListPaiements::class)`.
 - **Ce qui change** :

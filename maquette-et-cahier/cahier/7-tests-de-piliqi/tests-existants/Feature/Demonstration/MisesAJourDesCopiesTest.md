@@ -1,7 +1,7 @@
 # `tests/Feature/Demonstration/MisesAJourDesCopiesTest.php`
 
 - **Sort du fichier** : retirer
-- **Module** : 19 (6)
+- **Module** : 26 (6)
 - **Objet** : Site de démonstration (copies, bases modèles, lien, messages signés) : supprimé par le premier lot.
 - **Tests** : 6 ; **assertions** (développées dans les aides) : 76 ; sorts : retirer 6
 
@@ -9,7 +9,7 @@
 
 - **Ligne** : 47
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : `$this->travelTo(self::aParis('2026-11-20 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->artisan('demonstration:refaire-les-copies')` ; `app(BasesDeLaDemonstration::class)`.
@@ -41,7 +41,7 @@
 
 - **Ligne** : 74
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->artisan('demonstration:refaire-les-copies')` ; `$this->artisan('demonstration:tout-effacer')` ; `app(BasesDeLaDemonstration::class)`.
@@ -68,7 +68,7 @@
 
 - **Ligne** : 99
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : `$this->travelTo(self::aParis('2026-11-20 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->artisan('demonstration:migrer-les-copies', ['--dossier' => [$dossier]])` ; `app(OuvertureDUneCopie::class)` ; `app(EtatDuSite::class)`.
@@ -101,7 +101,7 @@
 
 - **Ligne** : 146
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
@@ -123,7 +123,7 @@
 
 - **Ligne** : 162
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : `$this->travelTo(self::aParis('2026-11-20 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(BasesDeLaDemonstration::class)`.
@@ -153,7 +153,7 @@
 
 - **Ligne** : 188
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(BasesDeLaDemonstration::class)`.

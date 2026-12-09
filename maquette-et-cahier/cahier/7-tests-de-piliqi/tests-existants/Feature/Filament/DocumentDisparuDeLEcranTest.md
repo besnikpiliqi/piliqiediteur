@@ -1,7 +1,7 @@
 # `tests/Feature/Filament/DocumentDisparuDeLEcranTest.php`
 
 - **Sort du fichier** : adapter
-- **Module** : 19 (5)
+- **Module** : 26 (5)
 - **Objet** : Écrans communs (fenêtres de sélection, liens, tableaux des fiches).
 - **Tests** : 5 ; **assertions** (développées dans les aides) : 38 ; sorts : adapter 5
 
@@ -9,8 +9,8 @@
 
 - **Ligne** : 117
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 26
+- **Clé** : à reprendre par le module 26
 - **Données de départ** : préparation : setUp, DataProvider ; aides : `ouvrirUneSociete()`, `responsableDeTest()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->actingAs($this->responsable)`.
 - **Geste** : `$this->get($ressource::getUrl($cle, ['record' => $enregistrement], tenant: $this->magasin))` ; `app(ComponentRegistry::class)` ; `$this->get($liste)`.
 - **Ce qui change** :
@@ -35,8 +35,8 @@
 
 - **Ligne** : 138
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 26
+- **Clé** : à reprendre par le module 26
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()`, `responsableDeTest()`, `facture()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->actingAs($this->responsable)`.
 - **Geste** : `$this->get($ressource::getUrl('edit', ['record' => $brouillon], tenant: $this->magasin))`.
 - **Ce qui change** :
@@ -55,8 +55,8 @@
 
 - **Ligne** : 169
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 26
+- **Clé** : à reprendre par le module 26
 - **Données de départ** : préparation : setUp, DataProvider ; aides : `ouvrirUneSociete()`, `responsableDeTest()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->actingAs($this->responsable)`.
 - **Geste** : `Livewire::test($liste)` ; `->mountTableAction($bouton, $enregistrement)`.
 - **Ce qui change** :
@@ -79,8 +79,8 @@
 
 - **Ligne** : 192
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 26
+- **Clé** : à reprendre par le module 26
 - **Données de départ** : préparation : setUp, DataProvider ; aides : `ouvrirUneSociete()`, `responsableDeTest()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->actingAs($this->responsable)`.
 - **Geste** : `Livewire::test($liste)` ; `->call('mountTableAction', $bouton, (string) $enregistrement->getKey())`.
 - **Ce qui change** :
@@ -101,8 +101,8 @@
 
 - **Ligne** : 230
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 26
+- **Clé** : à reprendre par le module 26
 - **Données de départ** : préparation : setUp, DataProvider ; fabriques : `Client`, `Fournisseur`, `Produit` ; aides : `ouvrirUneSociete()`, `responsableDeTest()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->actingAs($this->responsable)`.
 - **Geste** : `$this->get($ressource::getUrl('edit', ['record' => $fiche], tenant: $this->magasin))` ; `app(ComponentRegistry::class)` ; `$this->archiverLeFournisseurDeLaSociete($archivee)` ; `app(ArchiverUneFicheAction::class)`.
 - **Ce qui change** :

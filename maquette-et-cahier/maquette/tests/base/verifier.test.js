@@ -1034,7 +1034,7 @@ test('C18 : la copie passe ; sur un faux tests/, un test oublié, en double, ine
     uneFois('inexistant', /^C18 : tests-existants\/Feature\/Socle\/ExempleTest\.md, ligne \d+ : l'entrée test_inconnu ne désigne aucun test de tests\/Feature\/Socle\/ExempleTest\.php/u);
     uneFois('sans_sort', /: test_un n'a pas de sort parmi garder, adapter, remplacer, retirer$/u);
     uneFois('sort_inconnu', /: test_un n'a pas de sort parmi garder, adapter, remplacer, retirer$/u);
-    uneFois('sans_module', /: test_deux n'a pas de module \(1 à 19, ou « tests généraux »\)$/u);
+    uneFois('sans_module', /: test_deux n'a pas de module \(1 à 26, ou « tests généraux »\)$/u);
     uneFois('cle_absente', /: test_un \(garder\) cite la clé « `tests\/Feature\/Socle\/ExempleTest` · `test_inconnu` », qui n'est pas une entrée de module-01-socle\.md/u);
     uneFois('cle_d_un_autre_fichier', /: test_deux \(adapter\) cite la clé « `tests\/Feature\/Socle\/ExempleTest` · `test_exemple` », qui n'est pas une entrée de tests-generaux\.md/u);
     uneFois('cle_d_un_module_non_ecrit', /: un geste dans la page est du module 5, dont le fichier de cahier\/7 n'est pas écrit ; sa clé s'écrit « à reprendre par le module 5 »$/u);

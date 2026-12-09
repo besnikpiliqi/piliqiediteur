@@ -1,7 +1,7 @@
 # `tests/Feature/Demonstration/UneSeuleCopieTest.php`
 
 - **Sort du fichier** : retirer
-- **Module** : 19 (7)
+- **Module** : 26 (7)
 - **Objet** : Site de démonstration (copies, bases modèles, lien, messages signés) : supprimé par le premier lot.
 - **Tests** : 7 ; **assertions** (développées dans les aides) : 55 ; sorts : retirer 7
 
@@ -9,7 +9,7 @@
 
 - **Ligne** : 41
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; aides : `proprietaireDe()`, `ouvrirUneSociete()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(DemanderUneDemonstrationAction::class)` ; `->handle($proprietaire, null, null)` ; `app(TenantContext::class)`.
@@ -30,7 +30,7 @@
 
 - **Ligne** : 54
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; aides : `proprietaireDe()`, `ouvrirUneSociete()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(DemanderUneDemonstrationAction::class)` ; `->handle($proprietaire, $jeton, null)` ; `app(TenantContext::class)`.
@@ -53,7 +53,7 @@
 
 - **Ligne** : 70
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; aides : `proprietaireDe()`, `ouvrirUneSociete()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(DemanderUneDemonstrationAction::class)` ; `->handle($proprietaire, null, null)` ; `DB::table('demonstrations')`.
@@ -72,7 +72,7 @@
 
 - **Ligne** : 81
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; aides : `proprietaireDe()`, `ouvrirUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-16 10:00:00'))` ; `$this->travelTo(self::aParis('2026-11-16 '.$heure))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(DemanderUneDemonstrationAction::class)` ; `->handle($proprietaire, null, null)` ; `$this->artisan('demonstration:relancer-les-messages')` ; `app(TenantContext::class)` ; `app(CarteDeLaDemonstration::class)`.
@@ -96,7 +96,7 @@
 
 - **Ligne** : 107
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; aides : `proprietaireDe()`, `ouvrirUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-16 10:00:00'))` ; `$this->travelTo(self::aParis('2026-11-16 '.$heure))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(DemanderUneDemonstrationAction::class)` ; `->handle($proprietaire, null, null)` ; `$this->artisan('demonstration:relancer-les-messages')` ; `app(TenantContext::class)`.
@@ -122,7 +122,7 @@
 
 - **Ligne** : 138
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; aides : `proprietaireDe()`, `ouvrirUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-16 10:00:00'))` ; `$this->travelTo(self::aParis('2026-11-16 10:00:59'))` ; `$this->travelTo(self::aParis('2026-11-16 10:01:01'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(DemanderUneDemonstrationAction::class)` ; `->handle($proprietaire, null, null)` ; `app(TenantContext::class)` ; `app(BoiteDEnvoi::class)` ; `$this->artisan('demonstration:relancer-les-messages')`.
@@ -148,7 +148,7 @@
 
 - **Ligne** : 168
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; aides : `proprietaireDe()`, `ouvrirUneSociete()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(DemanderUneDemonstrationAction::class)` ; `->handle($this->proprietaireDe($this->ouvrirUneSociete(['nom' => 'Société '.$i])), null, '203.0.113.7')` ; `app(TenantContext::class)` ; `->handle($quatrieme, null, '203.0.113.7')` ; `->handle($quatrieme, null, '198.51.100.9')`.

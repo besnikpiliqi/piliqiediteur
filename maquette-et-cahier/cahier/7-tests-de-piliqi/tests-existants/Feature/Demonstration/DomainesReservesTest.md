@@ -1,7 +1,7 @@
 # `tests/Feature/Demonstration/DomainesReservesTest.php`
 
 - **Sort du fichier** : retirer
-- **Module** : 19 (3)
+- **Module** : 26 (3)
 - **Objet** : Site de démonstration (copies, bases modèles, lien, messages signés) : supprimé par le premier lot.
 - **Tests** : 3 ; **assertions** (développées dans les aides) : 14 ; sorts : retirer 3
 
@@ -9,7 +9,7 @@
 
 - **Ligne** : 49
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : DataProvider ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
@@ -27,7 +27,7 @@
 
 - **Ligne** : 54
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : aides : `ouvrirUneSociete()`, `proprietaireDe()`, `ouvrirUnCabinet()`, `proprietaireDuCabinet()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(TenantContext::class)` ; `app(CreationDesComptes::class)` ; `app(DemanderUneNouvelleAdresseAction::class)` ; `->handle($proprietaire, 'nouvelle@example.com')` ; `app(CreerSocieteAction::class)` ; `->handle('552100554', TypeDActivite::Commerce, 'proprietaire@example.org', 'un-mot-de-passe-solide')` ; `app(InviterUneEntrepriseAction::class)` ; `->handle($proprietaireDuCabinet, $cabinet, '552100554', 'client@example.net', 'password')` ….
@@ -49,7 +49,7 @@
 
 - **Ligne** : 82
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(CreationDesComptes::class)`.

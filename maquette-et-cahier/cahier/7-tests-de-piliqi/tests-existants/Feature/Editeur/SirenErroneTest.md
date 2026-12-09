@@ -1,7 +1,7 @@
 # `tests/Feature/Editeur/SirenErroneTest.php`
 
 - **Sort du fichier** : adapter
-- **Module** : 19 (16)
+- **Module** : 25 (16)
 - **Objet** : Procédures de l'éditeur.
 - **Tests** : 16 ; **assertions** (développées dans les aides) : 203 ; sorts : adapter 15, garder 1
 
@@ -9,8 +9,8 @@
 
 - **Ligne** : 90
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; `$this->travelTo(self::aParis('2026-11-02 09:55:00'))` ; comptes : ceux des aides, ou aucun ; constantes lues : `JUSTIFICATION`, `PIECE`.
 - **Geste** : `$this->vendre($magasin)` ; `app(ExaminerSirenAction::class)` ; `->handle($societe, $sirenCorrect, DecisionExamenSiren::Erreur, $this->editeur(['alice']))` ; `$this->artisan('editeur:societe:examiner-siren', [ 'societe' => (string) $societe->id, '--siren-correct' => $sirenCorrect, '--decision' => 'erreur', …`.
 - **Ce qui change** :
@@ -38,8 +38,8 @@
 
 - **Ligne** : 137
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun ; constantes lues : `JUSTIFICATION`, `PIECE`.
 - **Geste** : `$this->vendre($magasin)` ; `$this->lancerUneProcedureDeLEditeur('editeur:societe:examiner-siren', $societe, $parametres, [['alice', 'secret-d-alice']])` ; `$this->lancerUneProcedureDeLEditeur('editeur:societe:examiner-siren', $societe, [...$parametres, '--confirmer' => '000000018'], [])` ; `$this->lancerUneProcedureDeLEditeur('editeur:societe:examiner-siren', $societe, [...$parametres, '--confirmer' => null, '--no-interaction' => true], …` ; `$this->lancerUneProcedureDeLEditeur('editeur:societe:examiner-siren', $societe, [...$parametres, '--no-interaction' => true], [])` ; `$this->lancerUneProcedureDeLEditeur('editeur:societe:examiner-siren', $societe, $parametres, [$operateur])`.
 - **Ce qui change** :
@@ -81,8 +81,8 @@
 
 - **Ligne** : 176
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(CorrigerSirenAction::class)` ; `->handle($societe->fresh(), $sirenCorrect, $sirets, null, $this->editeur(['alice']))`.
 - **Ce qui change** :
@@ -114,8 +114,8 @@
 
 - **Ligne** : 209
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()`, `ouvrirUnAutreMagasin()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun ; constantes lues : `JUSTIFICATION`.
 - **Geste** : `app(FermerMagasinAction::class)` ; `->handle($this->proprietaireDe($lyon), $bron->fresh(), MotifFermeture::Cessation, 'password')` ; `app(TenantContext::class)` ; `app(VerificateurIntegrite::class)`.
 - **Ce qui change** :
@@ -153,8 +153,8 @@
 
 - **Ligne** : 256
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->vendre($magasin)` ; `app(TenantContext::class)` ; `->set($magasin->fresh())`.
 - **Ce qui change** :
@@ -174,8 +174,8 @@
 
 - **Ligne** : 280
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->reglerLaSociete($magasin, ['numero_tva' => 'FR32123456789'])` ; `app(TenantContext::class)` ; `app(CorrigerSirenAction::class)` ; `->handle($societe->fresh(), $sirenCorrect, $sirets, null, $this->editeur(), assujettiUnique: true)`.
 - **Ce qui change** :
@@ -196,8 +196,8 @@
 
 - **Ligne** : 305
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(CorrigerSirenAction::class)` ; `->handle($societe->fresh(), $sirenCorrect, $sirets, $numeroTva, $this->editeur(), $assujettiUnique)`.
 - **Ce qui change** :
@@ -219,8 +219,8 @@
 
 - **Ligne** : 330
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun ; constantes lues : `JUSTIFICATION`, `PIECE`.
 - **Geste** : `$this->lancerUneProcedureDeLEditeur('editeur:courrier:envoyer', $societe, [...$parametres, '--confirmer' => $societe->siren], [])` ; `$this->lancerUneProcedureDeLEditeur('editeur:courrier:envoyer', $societe, $parametres, [])` ; `app(TenantContext::class)` ; `$this->lancerUneProcedureDeLEditeur('editeur:courrier:envoyer', $societe, [...$parametres, '--confirmer' => $sirenCorrect], [['alice', 'secret-d-alic…`.
 - **Ce qui change** :
@@ -252,8 +252,8 @@
 
 - **Ligne** : 359
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; `$this->travelTo(self::aParis('2026-12-02 09:59:59'))` ; `$this->travelTo(self::aParis('2026-12-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** :
@@ -273,8 +273,8 @@
 
 - **Ligne** : 374
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** :
@@ -296,8 +296,8 @@
 
 - **Ligne** : 394
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()`, `inscrireUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->vendre($magasin)` ; `$this->saisirLeCodeDuCourrier($titulaire)` ; `app(TenantContext::class)` ; `app(CreerEtablissementAction::class)` ; `->handle($proprietaire, $titulaire->fresh(), ['nom' => 'Lyon', 'code' => 'LYON', 'email' => null, 'nic' => $nic])` ; `->handle($proprietaire, $titulaire->fresh(), ['nom' => 'Lyon', 'code' => null, 'email' => null, 'nic' => $nic])`.
 - **Ce qui change** :
@@ -319,8 +319,8 @@
 
 - **Ligne** : 427
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()`, `inscrireUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->saisirLeCodeDuCourrier($titulaire)` ; `app(TenantContext::class)` ; `app(CreerEtablissementAction::class)` ; `->handle($proprietaire, $titulaire->fresh(), ['nom' => 'Lyon Centre', 'code' => null, 'email' => null, 'nic' => substr($ancienSiret, 9)])` ; `app(EnvoyerCodeDeConfirmationAction::class)` ; `app(SaisirCodeDeConfirmationAction::class)` ; `app(LibererUnSiretSaisiParErreurAction::class)` ; `->handle($societe->fresh(), $ancienSiret, $this->editeur())`.
 - **Ce qui change** :
@@ -344,8 +344,8 @@
 
 - **Ligne** : 459
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->vendre($revoquee)`.
 - **Ce qui change** :
@@ -368,8 +368,8 @@
 
 - **Ligne** : 480
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; fabriques : `Client (professionnel)`, `Produit` ; aides : `ouvrirUneSociete()`, `responsableDeTest()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; `$this->travelTo(self::aParis('2026-11-02 10:05:00'))` ; `$this->travelTo(self::aParis('2026-11-02 10:10:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(TenantContext::class)` ; `->set($magasin->fresh())` ; `app(EmettreFactureAction::class)` ; `->handle($responsable, app(CreerFactureAction::class)->handle($responsable, $client, [['produit_id' => Produit::factory()->create(['prix_vente_ttc' =…` ; `app(CreerFactureAction::class)` ; `->handle($responsable, $client, [['produit_id' => Produit::factory()->create(['prix_vente_ttc' => 12, 'taux_tva' => 20, 'suivi_stock' => false])->id,…`.
 - **Ce qui change** :
@@ -390,8 +390,8 @@
 
 - **Ligne** : 513
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()`, `facturerUnProfessionnel()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; `$this->travelTo(self::aParis('2026-11-02 09:50:00'))` ; `$this->travelTo(self::aParis('2026-11-02 09:59:59'))` ; `$this->travelTo(self::aParis('2026-11-02 10:00:01'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(TenantContext::class)` ; `->set($magasin->fresh())` ; `app(RegularisationDUneFacture::class)`.
 - **Ce qui change** :
@@ -413,8 +413,8 @@
 
 - **Ligne** : 551
 - **Sort** : garder
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUnCabinet()`, `lierLeCabinet()`, `ouvrirUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->lierLeCabinet($cabinet, $this->ouvrirUneSociete(['nom' => 'Cliente']))` ; `app(RepertoireSirene::class)`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.

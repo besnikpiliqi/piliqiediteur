@@ -8,7 +8,7 @@ Décision de l'éditeur du 08/12/2026 : PILIQI ne repart pas de zéro ; une fois
 - Une entrée par test, dans l'ordre du fichier : `## `nom`` pour une méthode PHPUnit (`function test…` ou `#[Test]`), `## « description »` pour un test Pest (`test(` ou `it(`, ses jeux `->with(...)` compris). Ses champs :
   - **Ligne** : la ligne de sa déclaration ;
   - **Sort** : `garder`, `adapter`, `remplacer` ou `retirer` (ci-dessous) ;
-  - **Module** : le module de la maquette (1 à 19, `PLAN-BASE-DANS-LE-NAVIGATEUR.md`), ou « tests généraux » ;
+  - **Module** : le module de la maquette (1 à 26, `PLAN-BASE-DANS-LE-NAVIGATEUR.md`), ou « tests généraux » ;
   - **Clé** : l'entrée de `cahier/7` qui le reprend (`` `tests/…Test` · `test_…` ``), quand le fichier de son module est écrit (aujourd'hui `module-01-socle.md` et `tests-generaux.md`), et qui le cite en retour dans son champ « Tests existants repris » ; sinon « à reprendre par le module N » ; « — » pour un test retiré ;
   - **Données de départ** : résumé relevé par script dans le test, son `setUp`, ses fournisseurs de données, ses jeux `->with(...)` et ses `beforeEach` : fabriques et leurs états, aides de préparation, horloge, comptes connectés, constantes de la classe lues ;
   - **Geste** : les appels d'action du corps du test, dans l'ordre (page Livewire et ses actions, requête HTTP, action appelée, commande, geste dans le navigateur, écriture directe en base) ;
@@ -95,7 +95,8 @@ Pour le module 1 et les tests généraux, déjà écrits, chaque test « garder 
 | 13 | 73 | 146 | 0 | 5 | 224 | 2427 |
 | 14 | 11 | 213 | 0 | 35 | 259 | 3149 |
 | 15 | 0 | 11 | 0 | 0 | 11 | 91 |
-| 19 | 19 | 166 | 0 | 233 | 418 | 5189 |
+| 25 | 19 | 112 | 0 | 0 | 131 | 1476 |
+| 26 | 0 | 54 | 0 | 233 | 287 | 3713 |
 | tests généraux | 209 | 114 | 8 | 11 | 342 | 2569 |
 | **Total** | 884 | 4445 | 8 | 289 | **5626** | **52436** |
 

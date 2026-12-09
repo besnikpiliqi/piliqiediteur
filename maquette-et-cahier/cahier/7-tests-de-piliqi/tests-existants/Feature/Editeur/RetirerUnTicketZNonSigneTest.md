@@ -1,7 +1,7 @@
 # `tests/Feature/Editeur/RetirerUnTicketZNonSigneTest.php`
 
 - **Sort du fichier** : adapter
-- **Module** : 19 (3)
+- **Module** : 25 (3)
 - **Objet** : Procédures de l'éditeur.
 - **Tests** : 3 ; **assertions** (développées dans les aides) : 42 ; sorts : adapter 3
 
@@ -9,8 +9,8 @@
 
 - **Ligne** : 63
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `magasinArreteParUnFauxTicketZ()` ; horloge : `$this->travelTo(self::aParis('2026-10-05 10:00:00'))` ; comptes : ceux des aides, ou aucun ; constantes lues : `JUSTIFICATION`.
 - **Geste** : `$this->retirerParLaCommande($magasin, $fauxNumero)` ; `app(TenantContext::class)` ; `DB::statement('SET CONSTRAINTS ALL IMMEDIATE')`.
 - **Ce qui change** :
@@ -36,8 +36,8 @@
 
 - **Ligne** : 92
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `magasinArreteParUnFauxTicketZ()` ; horloge : `$this->travelTo(self::aParis('2026-10-05 10:00:00'))` ; comptes : ceux des aides, ou aucun ; constantes lues : `JUSTIFICATION`, `PIECE`.
 - **Geste** : `app(TenantContext::class)` ; `app(RetirerUnTicketZNonSigneAction::class)` ; `->handle($magasin->fresh(), 'Z-BOUT-2026-000001', $this->editeur())` ; `->handle($magasin->fresh(), 'Z-BOUT-2026-000099', $this->editeur())` ; `->handle($magasin->fresh(), $fauxNumero, new InterventionDeLEditeur(self::JUSTIFICATION, self::PIECE, ['alice']))` ; `DB::table('clotures_caisse')` ; `DB::table('factures')`.
 - **Ce qui change** :
@@ -63,8 +63,8 @@
 
 - **Ligne** : 115
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `magasinArreteParUnFauxTicketZ()` ; horloge : `$this->travelTo(self::aParis('2026-10-05 10:00:00'))` ; comptes : ceux des aides, ou aucun ; constantes lues : `JUSTIFICATION`, `PIECE`.
 - **Geste** : `$this->lancerUneProcedureDeLEditeur('editeur:magasin:retirer-ticket-z', $magasin->societe, [...$parametres, '--confirmer' => $magasin->societe->siren…` ; `$this->lancerUneProcedureDeLEditeur('editeur:magasin:retirer-ticket-z', $magasin->societe, $parametres, [['alice', 'secret-d-alice'], ['alice', 'secr…` ; `$this->lancerUneProcedureDeLEditeur('editeur:magasin:retirer-ticket-z', $magasin->societe, [...$parametres, 'magasin' => 'AILLEURS'], [['alice', 'sec…`.
 - **Ce qui change** :

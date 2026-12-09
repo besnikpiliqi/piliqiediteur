@@ -1,7 +1,7 @@
 # `tests/Unit/IdentifiantSqlTest.php`
 
 - **Sort du fichier** : retirer
-- **Module** : 19 (2)
+- **Module** : 26 (2)
 - **Objet** : Noms des bases et des rôles PostgreSQL des copies du site de démonstration : supprimés avec le site.
 - **Tests** : 2 ; **assertions** (développées dans les aides) : 4 ; sorts : retirer 2
 
@@ -9,7 +9,7 @@
 
 - **Ligne** : 19
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
@@ -26,7 +26,7 @@
 
 - **Ligne** : 41
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : DataProvider ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.

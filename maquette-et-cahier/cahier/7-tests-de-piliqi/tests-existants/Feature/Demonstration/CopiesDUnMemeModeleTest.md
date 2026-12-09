@@ -1,7 +1,7 @@
 # `tests/Feature/Demonstration/CopiesDUnMemeModeleTest.php`
 
 - **Sort du fichier** : retirer
-- **Module** : 19 (2)
+- **Module** : 26 (2)
 - **Objet** : Site de démonstration (copies, bases modèles, lien, messages signés) : supprimé par le premier lot.
 - **Tests** : 2 ; **assertions** (développées dans les aides) : 12 ; sorts : retirer 2
 
@@ -9,7 +9,7 @@
 
 - **Ligne** : 34
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : `$this->travelTo(self::aParis('2026-11-20 15:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->vendreDansLaCopie($premiere, 'Les Halles')`.
@@ -30,7 +30,7 @@
 
 - **Ligne** : 50
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : `$this->travelTo(self::aParis('2026-11-20 15:00:00'))` ; `$this->travelTo(self::aParis('2026-11-21 01:10:00')->addMinutes(self::jeton()))` ; `$this->travelTo(self::aParis('2026-11-22 01:10:00')->addMinutes(self::jeton()))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->vendreDansLaCopie($copie, 'Les Halles')` ; `app(ConstruireUnModele::class)`.

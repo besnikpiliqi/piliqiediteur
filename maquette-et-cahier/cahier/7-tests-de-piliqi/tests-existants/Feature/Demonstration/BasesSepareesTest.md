@@ -1,7 +1,7 @@
 # `tests/Feature/Demonstration/BasesSepareesTest.php`
 
 - **Sort du fichier** : retirer
-- **Module** : 19 (2)
+- **Module** : 26 (2)
 - **Objet** : Site de démonstration (copies, bases modèles, lien, messages signés) : supprimé par le premier lot.
 - **Tests** : 2 ; **assertions** (développées dans les aides) : 11 ; sorts : retirer 2
 
@@ -9,7 +9,7 @@
 
 - **Ligne** : 22
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->postJson('/interne/messages', $this->messageSigne(['quoi' => 'etat', 'reference' => $copie->reference]))`.
@@ -31,7 +31,7 @@
 
 - **Ligne** : 41
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.

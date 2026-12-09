@@ -65,7 +65,7 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 3 | Décisions de l'éditeur › Achats et stock | les responsables de l'établissement le sont toujours ; | `module-06-ventes-et-caisse.md` | L24 | action |
 | 3 | Décisions de l'éditeur › Achats et stock | cette personne voit un avertissement avant de valider, | `module-06-ventes-et-caisse.md` | L24 | action |
 | 3 | Décisions de l'éditeur › Achats et stock | ces ventes sont journalisées, et des ventes simultanées | `module-06-ventes-et-caisse.md` | L24 | concurrence |
-| 2 | Décisions de l'éditeur › Achats et stock | Un ajustement du stock à la main (casse, | `module-19-ecrans-communs.md` | L78 | base |
+| 2 | Décisions de l'éditeur › Achats et stock | Un ajustement du stock à la main (casse, | `module-19-stock-avance.md` | L78 | base |
 | 2 | Décisions de l'éditeur › Achats et stock | Un achat auprès d'un fournisseur établi à Monaco | `module-05-produits-achats-et-stock.md` | L17 | action |
 | 2 | Décisions de l'éditeur › Achats et stock | Une facture d'achat porte le numéro de la | `module-05-produits-achats-et-stock.md` | L17 | action |
 | 2 | Décisions de l'éditeur › Achats et stock | Une facture d'achat fige à sa validation l'identité | `module-05-produits-achats-et-stock.md` | L17 | action |
@@ -194,7 +194,7 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 2 | Décisions de l'éditeur › Cabinets d'expertise comptable | Jusque-là, le cabinet n'apprend rien des sociétés qui | `module-13-cabinets.md` ; `module-14-lectures-du-cabinet.md` | L46 ; L50 | action |
 | 2 | Décisions de l'éditeur › Cabinets d'expertise comptable | La déclaration prend fin aussi, ses comptes retirés, | `module-13-cabinets.md` ; `module-14-lectures-du-cabinet.md` | L46 ; L50 | action |
 | 2 | Décisions de l'éditeur › Cabinets d'expertise comptable | Au plus 50 invitations et demandes de lien | `module-13-cabinets.md` | L48 | action |
-| 2 | Décisions de l'éditeur › Cabinets d'expertise comptable | L'abonnement d'un cabinet, qui compte ses établissements comme | `module-19-ecrans-communs.md` | L83 | action |
+| 2 | Décisions de l'éditeur › Cabinets d'expertise comptable | L'abonnement d'un cabinet, qui compte ses établissements comme | `module-24-abonnements.md` | L83 | action |
 | 1 | Décisions de l'éditeur | Équipe du cabinet (décision du 07/12/2026) : un | `module-13-cabinets.md` | L47 | action |
 | 2 | Décisions de l'éditeur › Équipe du cabinet (décision du 07/12/2026) | Le propriétaire seul crée, suspend, réactive, retire et | `module-13-cabinets.md` | L47 | action |
 | 2 | Décisions de l'éditeur › Équipe du cabinet (décision du 07/12/2026) | La double authentification est obligatoire pour tout compte | `module-02-inscription-et-connexion.md` ; `module-13-cabinets.md` | L07 ; L47 | action |
@@ -229,7 +229,7 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 2 | Décisions de l'éditeur › Dossiers du cabinet | Créer un dossier ne lit jamais les sociétés | `module-13-cabinets.md` ; `module-16-production-comptable-1.md` | L48 ; L53 | action |
 | 2 | Décisions de l'éditeur › Dossiers du cabinet | Un dossier est non lié, en invitation, lié | `module-13-cabinets.md` ; `module-16-production-comptable-1.md` | L48 ; L53 | action |
 | 2 | Décisions de l'éditeur › Dossiers du cabinet | À la fin d'un lien, le dossier et | `module-13-cabinets.md` ; `module-16-production-comptable-1.md` | L48 ; L53 | action |
-| 2 | Décisions de l'éditeur › Dossiers du cabinet | Le cabinet est responsable du traitement des données | `module-17-production-comptable-2.md` ; `module-19-ecrans-communs.md` | L69 ; L80 | action |
+| 2 | Décisions de l'éditeur › Dossiers du cabinet | Le cabinet est responsable du traitement des données | `module-17-production-comptable-2.md` ; `module-21-donnees-personnelles.md` | L69 ; L80 | action |
 
 ## `caisse-et-clotures.md`
 
@@ -298,19 +298,19 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 3 | Décisions de l'éditeur › Caisse et clôtures | À la fermeture d'un établissement, ses journées en | `module-06-ventes-et-caisse.md` | L26 | calcul |
 | 3 | Décisions de l'éditeur › Caisse et clôtures | À la fermeture définitive d'un établissement (cessation, cession) | `module-06-ventes-et-caisse.md` | L26 | action |
 | 3 | Décisions de l'éditeur › Caisse et clôtures | À la résiliation de la société : clôtures | `module-06-ventes-et-caisse.md` | L26 | action |
-| 2 | Décisions de l'éditeur › Caisse et clôtures | Conservation et effacements : | `tests-generaux.md` ; `module-19-ecrans-communs.md` | L80 | base, général |
-| 3 | Décisions de l'éditeur › Caisse et clôtures | Les documents, registres, journaux des événements et le | `tests-generaux.md` ; `module-19-ecrans-communs.md` | L80 | base, général |
-| 3 | Décisions de l'éditeur › Caisse et clôtures | Seules s'effacent, à leur échéance : | `tests-generaux.md` ; `module-19-ecrans-communs.md` | L80 | base, général |
-| 4 | Décisions de l'éditeur › Caisse et clôtures | les traces techniques (adresse IP et navigateur, après | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L05 ; L80 | action |
-| 4 | Décisions de l'éditeur › Caisse et clôtures | les copies de pièces de la vérification (dès | `module-02-inscription-et-connexion.md` ; `module-19-ecrans-communs.md` | L09 ; L80 | action |
+| 2 | Décisions de l'éditeur › Caisse et clôtures | Conservation et effacements : | `tests-generaux.md` ; `module-21-donnees-personnelles.md` | L80 | base, général |
+| 3 | Décisions de l'éditeur › Caisse et clôtures | Les documents, registres, journaux des événements et le | `tests-generaux.md` ; `module-21-donnees-personnelles.md` | L80 | base, général |
+| 3 | Décisions de l'éditeur › Caisse et clôtures | Seules s'effacent, à leur échéance : | `tests-generaux.md` ; `module-21-donnees-personnelles.md` | L80 | base, général |
+| 4 | Décisions de l'éditeur › Caisse et clôtures | les traces techniques (adresse IP et navigateur, après | `module-01-socle.md` ; `module-21-donnees-personnelles.md` | L05 ; L80 | action |
+| 4 | Décisions de l'éditeur › Caisse et clôtures | les copies de pièces de la vérification (dès | `module-02-inscription-et-connexion.md` ; `module-21-donnees-personnelles.md` | L09 ; L80 | action |
 | 4 | Décisions de l'éditeur › Caisse et clôtures | les jetons des demandes répétées (après 30 jours) | `module-01-socle.md` | L08 | action |
 | 4 | Décisions de l'éditeur › Caisse et clôtures | les téléchargements des documents par période et leur | `module-11-tableaux-de-bord.md` | L28 | action |
 | 4 | Décisions de l'éditeur › Caisse et clôtures | les demandes d'inscription non confirmées ; | `module-02-inscription-et-connexion.md` | L09 | action |
 | 4 | Décisions de l'éditeur › Caisse et clôtures | les invitations d'un cabinet, acceptées ou non, 48 | `module-13-cabinets.md` | L48 | action |
-| 4 | Décisions de l'éditeur › Caisse et clôtures | les entrées d'audit de gestion des accès (après | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` ; `module-19-ecrans-communs.md` | L05 ; L09 ; L80 | action |
-| 4 | Décisions de l'éditeur › Caisse et clôtures | les vérifications d'une société, ses codes de courrier | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` ; `module-19-ecrans-communs.md` | L05 ; L09 ; L80 | action |
-| 4 | Décisions de l'éditeur › Caisse et clôtures | l'identité du vendeur d'une ligne du livre de | `module-12-livre-de-police.md` ; `module-19-ecrans-communs.md` | L42 ; L80 | action |
-| 4 | Décisions de l'éditeur › Caisse et clôtures | après la livraison de l'export complet d'une société | `module-15-echanges-et-mon-cabinet.md` ; `module-19-ecrans-communs.md` | L70 ; L80 | action |
+| 4 | Décisions de l'éditeur › Caisse et clôtures | les entrées d'audit de gestion des accès (après | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` ; `module-21-donnees-personnelles.md` | L05 ; L09 ; L80 | action |
+| 4 | Décisions de l'éditeur › Caisse et clôtures | les vérifications d'une société, ses codes de courrier | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` ; `module-21-donnees-personnelles.md` | L05 ; L09 ; L80 | action |
+| 4 | Décisions de l'éditeur › Caisse et clôtures | l'identité du vendeur d'une ligne du livre de | `module-12-livre-de-police.md` ; `module-21-donnees-personnelles.md` | L42 ; L80 | action |
+| 4 | Décisions de l'éditeur › Caisse et clôtures | après la livraison de l'export complet d'une société | `module-15-echanges-et-mon-cabinet.md` ; `module-21-donnees-personnelles.md` | L70 ; L80 | action |
 | 2 | Décisions de l'éditeur › Caisse et clôtures | Mode d'entraînement de la caisse : aucun. La | `tests-generaux.md` | L01 | général |
 | 2 | Décisions de l'éditeur › Caisse et clôtures | Attestation : | `module-06-ventes-et-caisse.md` | L26 | action |
 | 3 | Décisions de l'éditeur › Caisse et clôtures | Une attestation de l'éditeur par établissement, même pour | `module-06-ventes-et-caisse.md` | L26 | action |
@@ -345,8 +345,8 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 3 | Décisions de l'éditeur › Clients, produits, fournisseurs | « Relancer », à la main, reste possible | `module-07-devis-et-envois.md` | L27 | action |
 | 3 | Décisions de l'éditeur › Clients, produits, fournisseurs | Une relance à un particulier, à la main | `module-07-devis-et-envois.md` | L27 | action |
 | 2 | Décisions de l'éditeur › Clients, produits, fournisseurs | Les recherches ignorent la casse et les accents | `module-04-catalogue.md` | L13 ; L15 | action |
-| 2 | Décisions de l'éditeur › Clients, produits, fournisseurs | Une référence produit est unique dans l'établissement sans | `module-05-produits-achats-et-stock.md` ; `module-19-ecrans-communs.md` | L17 ; L78 | action |
-| 3 | Décisions de l'éditeur › Clients, produits, fournisseurs | Une forme de référence est réservée aux numéros | `module-05-produits-achats-et-stock.md` ; `module-19-ecrans-communs.md` | L17 ; L78 | action |
+| 2 | Décisions de l'éditeur › Clients, produits, fournisseurs | Une référence produit est unique dans l'établissement sans | `module-05-produits-achats-et-stock.md` ; `module-19-stock-avance.md` | L17 ; L78 | action |
+| 3 | Décisions de l'éditeur › Clients, produits, fournisseurs | Une forme de référence est réservée aux numéros | `module-05-produits-achats-et-stock.md` ; `module-19-stock-avance.md` | L17 ; L78 | action |
 | 2 | Décisions de l'éditeur › Clients, produits, fournisseurs | Un produit se cherche aussi par son code-barres | `module-05-produits-achats-et-stock.md` ; `module-06-ventes-et-caisse.md` | L17 ; L24 | action |
 | 2 | Décisions de l'éditeur › Clients, produits, fournisseurs | Quand la liste des produits montre une marge | `module-12-livre-de-police.md` | L43 | calcul |
 | 2 | Décisions de l'éditeur › Clients, produits, fournisseurs | Toute l'équipe qui en a le droit crée | `module-04-catalogue.md` | L13 | action, écran ou geste |
@@ -601,14 +601,14 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | --- | --- | --- | --- | --- | --- |
 | 1 | Façon de travailler | Montrer PILIQI qui tourne : seulement à la | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (qui voit la maquette et quand) |
 | 1 | Façon de travailler | La maquette de travail (branche `claude/sauvegarde-maquette-cahier`, publiée à | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (qui voit la maquette et quand) |
-| 1 | Décisions de l'éditeur | La démonstration de PILIQI est sa maquette, pour | `module-19-ecrans-communs.md` | L88 | général |
+| 1 | Décisions de l'éditeur | La démonstration de PILIQI est sa maquette, pour | `module-26-ecrans-communs.md` | L88 | général |
 | 2 | Décisions de l'éditeur › La démonstration de PILIQI est sa … | elle remplace le site de démonstration (copies, bases | `tests-generaux.md` | L01 | général |
 | 2 | Décisions de l'éditeur › La démonstration de PILIQI est sa … | le premier lot du code supprime ce site | `tests-generaux.md` | L01 | général |
-| 1 | Décisions de l'éditeur | Elle est ouverte à tout visiteur, sans inscription, | `module-19-ecrans-communs.md` | L88 | général |
-| 1 | Décisions de l'éditeur | Elle ne montre que ce que PILIQI fait | `module-19-ecrans-communs.md` | L88 | général |
-| 2 | Décisions de l'éditeur › Elle ne montre que ce que … | elle se construit depuis la version de la | `module-19-ecrans-communs.md` | L88 | général |
-| 2 | Décisions de l'éditeur › Elle ne montre que ce que … | la maquette de travail, plus avancée, reste privée | `module-19-ecrans-communs.md` | L88 | général |
-| 2 | Décisions de l'éditeur › Elle ne montre que ce que … | elle n'a ni les annotations de travail (menus | `module-19-ecrans-communs.md` | L88 | général |
+| 1 | Décisions de l'éditeur | Elle est ouverte à tout visiteur, sans inscription, | `module-26-ecrans-communs.md` | L88 | général |
+| 1 | Décisions de l'éditeur | Elle ne montre que ce que PILIQI fait | `module-26-ecrans-communs.md` | L88 | général |
+| 2 | Décisions de l'éditeur › Elle ne montre que ce que … | elle se construit depuis la version de la | `module-26-ecrans-communs.md` | L88 | général |
+| 2 | Décisions de l'éditeur › Elle ne montre que ce que … | la maquette de travail, plus avancée, reste privée | `module-26-ecrans-communs.md` | L88 | général |
+| 2 | Décisions de l'éditeur › Elle ne montre que ce que … | elle n'a ni les annotations de travail (menus | `module-26-ecrans-communs.md` | L88 | général |
 | 2 | Décisions de l'éditeur › Elle ne montre que ce que … | elle garde ce qui n'existe que pour la | — | — | aucun test : règle de la seule maquette ; ses tests sont ceux de maquette/run-all.sh |
 | 1 | Décisions de l'éditeur | Ses règles sont celles de PILIQI : chaque | `tests-generaux.md` ; `module-01-socle.md` | L01 | calcul |
 | 1 | Décisions de l'éditeur | Sa base est dans le navigateur (décision du | — | — | aucun test : règle de la seule maquette ; ses tests sont ceux de maquette/run-all.sh |
@@ -619,16 +619,16 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 2 | Décisions de l'éditeur › Sa base est dans le navigateur … | Chaque geste qui enregistre passe par une seule | — | — | aucun test : règle de la seule maquette ; ses tests sont ceux de maquette/run-all.sh |
 | 2 | Décisions de l'éditeur › Sa base est dans le navigateur … | Les tables vivent en mémoire et s'enregistrent dans | — | — | aucun test : règle de la seule maquette ; ses tests sont ceux de maquette/run-all.sh |
 | 2 | Décisions de l'éditeur › Sa base est dans le navigateur … | Ce que la maquette ne prouve pas (le | `tests-generaux.md` | L03 ; L20 ; CT1 | général |
-| 1 | Décisions de l'éditeur | Tout se passe dans le navigateur du visiteur | `module-19-ecrans-communs.md` | L88 | général |
-| 2 | Décisions de l'éditeur › Tout se passe dans le navigateur … | après le chargement de la page, rien ne | `module-19-ecrans-communs.md` | L88 | général |
-| 2 | Décisions de l'éditeur › Tout se passe dans le navigateur … | sa base reste dans le stockage du navigateur | `module-19-ecrans-communs.md` | L88 | général |
-| 2 | Décisions de l'éditeur › Tout se passe dans le navigateur … | aucune mesure d'audience, aucun traceur, aucune ressource d'un | `module-19-ecrans-communs.md` | L88 | général |
-| 1 | Décisions de l'éditeur | Elle est servie comme un fichier statique, sur | `module-19-ecrans-communs.md` | L88 | général |
+| 1 | Décisions de l'éditeur | Tout se passe dans le navigateur du visiteur | `module-26-ecrans-communs.md` | L88 | général |
+| 2 | Décisions de l'éditeur › Tout se passe dans le navigateur … | après le chargement de la page, rien ne | `module-26-ecrans-communs.md` | L88 | général |
+| 2 | Décisions de l'éditeur › Tout se passe dans le navigateur … | sa base reste dans le stockage du navigateur | `module-26-ecrans-communs.md` | L88 | général |
+| 2 | Décisions de l'éditeur › Tout se passe dans le navigateur … | aucune mesure d'audience, aucun traceur, aucune ressource d'un | `module-26-ecrans-communs.md` | L88 | général |
+| 1 | Décisions de l'éditeur | Elle est servie comme un fichier statique, sur | `module-26-ecrans-communs.md` | L88 | général |
 | 1 | Décisions de l'éditeur | Données : | — | — | aucun test : règle de la seule maquette ; ses tests sont ceux de maquette/run-all.sh (données fictives de la démonstration) |
 | 2 | Décisions de l'éditeur › Données : | sociétés, personnes, clients et fournisseurs entièrement fictifs, aux | — | — | aucun test : règle de la seule maquette ; ses tests sont ceux de maquette/run-all.sh (données fictives de la démonstration) |
 | 2 | Décisions de l'éditeur › Données : | aucun numéro n'appartient à une vraie entreprise ni | — | — | aucun test : règle de la seule maquette ; ses tests sont ceux de maquette/run-all.sh (données fictives de la démonstration) |
 | 2 | Décisions de l'éditeur › Données : | les données se datent par rapport au jour | — | — | aucun test : règle de la seule maquette ; ses tests sont ceux de maquette/run-all.sh (données fictives de la démonstration) |
-| 1 | Décisions de l'éditeur | Chaque document qu'elle produit (PDF, Factur-X, export, archive) | `module-19-ecrans-communs.md` | L88 | général |
+| 1 | Décisions de l'éditeur | Chaque document qu'elle produit (PDF, Factur-X, export, archive) | `module-26-ecrans-communs.md` | L88 | général |
 | 1 | Décisions de l'éditeur | Ses calculs écrivent les cas de référence que | `tests-generaux.md` ; `module-01-socle.md` | L01 | calcul |
 
 ## `developpement.md`
@@ -784,39 +784,39 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 2 | Façon de travailler › Images des écrans | Ce qui n'est que de la démonstration dans | `tests-generaux.md` | L06 | général |
 | 2 | Façon de travailler › Images des écrans | Le code des écrans ne commence que quand | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (le code des écrans attend la phrase de l'éditeur) |
 | 1 | Décisions de l'éditeur | Écrans : une erreur métier s'affiche partout en | `tests-generaux.md` ; `module-01-socle.md` | L06 | écran ou geste |
-| 2 | Décisions de l'éditeur › Écrans | Le champ en cours de frappe n'est jamais | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L06 ; L86 | écran ou geste |
-| 2 | Décisions de l'éditeur › Écrans | Un geste d'écran qui ne change que l'affichage | `tests-generaux.md` ; `module-01-socle.md` ; `module-19-ecrans-communs.md` | L06 ; L86 | écran ou geste |
-| 2 | Décisions de l'éditeur › Écrans | Un geste qui change une préférence retenue en | `module-11-tableaux-de-bord.md` ; `module-19-ecrans-communs.md` | L29 ; L36 ; L86 | écran ou geste |
-| 2 | Décisions de l'éditeur › Écrans | Seuls les gestes qui changent ce que la | `module-11-tableaux-de-bord.md` ; `module-19-ecrans-communs.md` | L29 ; L36 ; L86 | écran ou geste |
-| 2 | Décisions de l'éditeur › Écrans | Afficher un écran ou proposer un geste n'écrit | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L11 ; L86 | écran ou geste |
-| 2 | Décisions de l'éditeur › Écrans | Après chaque enregistrement, l'écran revient à la liste | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L06 ; L86 | écran ou geste |
-| 2 | Décisions de l'éditeur › Écrans | Une liste charge les lignes de sa période, | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L06 ; L86 | écran ou geste |
-| 2 | Décisions de l'éditeur › Écrans | Les quantités de produits s'affichent et se saisissent | `tests-generaux.md` ; `module-01-socle.md` ; `module-19-ecrans-communs.md` | L06 ; L86 | écran ou geste |
-| 2 | Décisions de l'éditeur › Écrans | Tout numéro de document affiché ouvre sa fiche | `module-19-ecrans-communs.md` | L86 | écran ou geste |
-| 2 | Décisions de l'éditeur › Écrans | Sur un téléphone, les listes de l'établissement s'affichent | `module-19-ecrans-communs.md` | L86 | écran ou geste |
-| 2 | Décisions de l'éditeur › Écrans | Une liste d'une fiche s'affiche en un seul | `module-19-ecrans-communs.md` | L86 | écran ou geste |
-| 2 | Décisions de l'éditeur › Écrans | Une fenêtre de sélection en plein écran (« | `module-19-ecrans-communs.md` | L86 | écran ou geste |
-| 2 | Décisions de l'éditeur › Écrans | Une fenêtre qui porte un formulaire de gestes | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L12 ; L86 | écran ou geste |
-| 2 | Décisions de l'éditeur › Écrans | Un choix entre options (ronds ou cases) s'écrit | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L11 ; L12 ; L86 | écran ou geste |
-| 2 | Décisions de l'éditeur › Écrans | Une notification de la cloche arrivée pendant qu'une | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L08 ; L86 | écran ou geste |
-| 3 | Décisions de l'éditeur › Écrans | la carte glisse depuis le bord droit, en | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L08 ; L86 | écran ou geste |
-| 3 | Décisions de l'éditeur › Écrans | elle reste 8 secondes, ou tant que la | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L08 ; L86 | écran ou geste |
-| 3 | Décisions de l'éditeur › Écrans | une notification lue ou déjà montrée à ce | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L08 ; L86 | écran ou geste |
-| 3 | Décisions de l'éditeur › Écrans | la page regarde au rythme de la cloche | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L08 ; L86 | écran ou geste |
-| 3 | Décisions de l'éditeur › Écrans | la carte n'écrit rien sur la notification, que | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L08 ; L86 | écran ou geste |
-| 3 | Décisions de l'éditeur › Écrans | elle est annoncée aux lecteurs d'écran, et avec | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L08 ; L86 | écran ou geste |
+| 2 | Décisions de l'éditeur › Écrans | Le champ en cours de frappe n'est jamais | `module-01-socle.md` ; `module-26-ecrans-communs.md` | L06 ; L86 | écran ou geste |
+| 2 | Décisions de l'éditeur › Écrans | Un geste d'écran qui ne change que l'affichage | `tests-generaux.md` ; `module-01-socle.md` ; `module-26-ecrans-communs.md` | L06 ; L86 | écran ou geste |
+| 2 | Décisions de l'éditeur › Écrans | Un geste qui change une préférence retenue en | `module-11-tableaux-de-bord.md` ; `module-26-ecrans-communs.md` | L29 ; L36 ; L86 | écran ou geste |
+| 2 | Décisions de l'éditeur › Écrans | Seuls les gestes qui changent ce que la | `module-11-tableaux-de-bord.md` ; `module-26-ecrans-communs.md` | L29 ; L36 ; L86 | écran ou geste |
+| 2 | Décisions de l'éditeur › Écrans | Afficher un écran ou proposer un geste n'écrit | `module-01-socle.md` ; `module-26-ecrans-communs.md` | L11 ; L86 | écran ou geste |
+| 2 | Décisions de l'éditeur › Écrans | Après chaque enregistrement, l'écran revient à la liste | `module-01-socle.md` ; `module-26-ecrans-communs.md` | L06 ; L86 | écran ou geste |
+| 2 | Décisions de l'éditeur › Écrans | Une liste charge les lignes de sa période, | `module-01-socle.md` ; `module-26-ecrans-communs.md` | L06 ; L86 | écran ou geste |
+| 2 | Décisions de l'éditeur › Écrans | Les quantités de produits s'affichent et se saisissent | `tests-generaux.md` ; `module-01-socle.md` ; `module-26-ecrans-communs.md` | L06 ; L86 | écran ou geste |
+| 2 | Décisions de l'éditeur › Écrans | Tout numéro de document affiché ouvre sa fiche | `module-26-ecrans-communs.md` | L86 | écran ou geste |
+| 2 | Décisions de l'éditeur › Écrans | Sur un téléphone, les listes de l'établissement s'affichent | `module-26-ecrans-communs.md` | L86 | écran ou geste |
+| 2 | Décisions de l'éditeur › Écrans | Une liste d'une fiche s'affiche en un seul | `module-26-ecrans-communs.md` | L86 | écran ou geste |
+| 2 | Décisions de l'éditeur › Écrans | Une fenêtre de sélection en plein écran (« | `module-26-ecrans-communs.md` | L86 | écran ou geste |
+| 2 | Décisions de l'éditeur › Écrans | Une fenêtre qui porte un formulaire de gestes | `module-01-socle.md` ; `module-26-ecrans-communs.md` | L12 ; L86 | écran ou geste |
+| 2 | Décisions de l'éditeur › Écrans | Un choix entre options (ronds ou cases) s'écrit | `module-01-socle.md` ; `module-26-ecrans-communs.md` | L11 ; L12 ; L86 | écran ou geste |
+| 2 | Décisions de l'éditeur › Écrans | Une notification de la cloche arrivée pendant qu'une | `module-01-socle.md` ; `module-26-ecrans-communs.md` | L08 ; L86 | écran ou geste |
+| 3 | Décisions de l'éditeur › Écrans | la carte glisse depuis le bord droit, en | `module-01-socle.md` ; `module-26-ecrans-communs.md` | L08 ; L86 | écran ou geste |
+| 3 | Décisions de l'éditeur › Écrans | elle reste 8 secondes, ou tant que la | `module-01-socle.md` ; `module-26-ecrans-communs.md` | L08 ; L86 | écran ou geste |
+| 3 | Décisions de l'éditeur › Écrans | une notification lue ou déjà montrée à ce | `module-01-socle.md` ; `module-26-ecrans-communs.md` | L08 ; L86 | écran ou geste |
+| 3 | Décisions de l'éditeur › Écrans | la page regarde au rythme de la cloche | `module-01-socle.md` ; `module-26-ecrans-communs.md` | L08 ; L86 | écran ou geste |
+| 3 | Décisions de l'éditeur › Écrans | la carte n'écrit rien sur la notification, que | `module-01-socle.md` ; `module-26-ecrans-communs.md` | L08 ; L86 | écran ou geste |
+| 3 | Décisions de l'éditeur › Écrans | elle est annoncée aux lecteurs d'écran, et avec | `module-01-socle.md` ; `module-26-ecrans-communs.md` | L08 ; L86 | écran ou geste |
 | 2 | Décisions de l'éditeur › Écrans | Aucune page ne charge rien d'un autre site | `tests-generaux.md` | L06 ; L87 | général |
 | 2 | Décisions de l'éditeur › Écrans | Aucun formulaire ne part vers un autre site, | `tests-generaux.md` | L06 ; L87 | général |
 | 2 | Décisions de l'éditeur › Écrans | Aucun écran n'utilise une classe de style absente | `tests-generaux.md` | L06 | général |
 | 2 | Décisions de l'éditeur › Écrans | Le gris des écrans est le gris « | `tests-generaux.md` | L06 | général |
-| 2 | Décisions de l'éditeur › Écrans | Chaque écran, chaque fenêtre, chaque menu déroulant ouvert, | `tests-generaux.md` ; `module-01-socle.md` ; `module-19-ecrans-communs.md` | L06 ; L86 | écran ou geste |
-| 2 | Décisions de l'éditeur › Écrans | Tout se fait au clavier ; les montants | `module-19-ecrans-communs.md` | L86 | écran ou geste |
-| 2 | Décisions de l'éditeur › Écrans | Une longue explication sous un champ devient une | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L06 ; L86 | écran ou geste |
-| 2 | Décisions de l'éditeur › Écrans | Ctrl K ouvre une palette des écrans permis | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L06 ; L86 | écran ou geste |
-| 2 | Décisions de l'éditeur › Écrans | Le menu et la palette d'un établissement ne | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L06 ; L11 ; L86 | écran ou geste |
+| 2 | Décisions de l'éditeur › Écrans | Chaque écran, chaque fenêtre, chaque menu déroulant ouvert, | `tests-generaux.md` ; `module-01-socle.md` ; `module-26-ecrans-communs.md` | L06 ; L86 | écran ou geste |
+| 2 | Décisions de l'éditeur › Écrans | Tout se fait au clavier ; les montants | `module-26-ecrans-communs.md` | L86 | écran ou geste |
+| 2 | Décisions de l'éditeur › Écrans | Une longue explication sous un champ devient une | `module-01-socle.md` ; `module-26-ecrans-communs.md` | L06 ; L86 | écran ou geste |
+| 2 | Décisions de l'éditeur › Écrans | Ctrl K ouvre une palette des écrans permis | `module-01-socle.md` ; `module-26-ecrans-communs.md` | L06 ; L86 | écran ou geste |
+| 2 | Décisions de l'éditeur › Écrans | Le menu et la palette d'un établissement ne | `module-01-socle.md` ; `module-26-ecrans-communs.md` | L06 ; L11 ; L86 | écran ou geste |
 | 2 | Décisions de l'éditeur › Écrans | Un écran de l'espace courant que le compte | `tests-generaux.md` ; `module-01-socle.md` | L06 | écran ou geste |
-| 2 | Décisions de l'éditeur › Écrans | La version des règles fiscales s'affiche en bas | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L06 ; L84 | écran ou geste |
-| 2 | Décisions de l'éditeur › Écrans | Le menu de l'espace de la société ne | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L06 ; L12 ; L86 | écran ou geste |
+| 2 | Décisions de l'éditeur › Écrans | La version des règles fiscales s'affiche en bas | `module-01-socle.md` ; `module-25-administration-de-l-editeur.md` | L06 ; L84 | écran ou geste |
+| 2 | Décisions de l'éditeur › Écrans | Le menu de l'espace de la société ne | `module-01-socle.md` ; `module-26-ecrans-communs.md` | L06 ; L12 ; L86 | écran ou geste |
 
 ## `emails-audit-fichiers.md`
 
@@ -836,8 +836,8 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 2 | Décisions de l'éditeur › Journal d'audit | Il est en ajout seul, chaîné par établissement | `module-01-socle.md` ; `module-13-cabinets.md` | L05 ; L51 | base, action |
 | 2 | Décisions de l'éditeur › Journal d'audit | Le journal d'audit inscrit aussi les écritures comptables, | `module-01-socle.md` ; `module-13-cabinets.md` | L05 ; L51 | base, action |
 | 2 | Décisions de l'éditeur › Journal d'audit | Le journal d'audit du cabinet entier se consulte | `module-01-socle.md` ; `module-13-cabinets.md` | L05 ; L51 | base, action |
-| 2 | Décisions de l'éditeur › Journal d'audit | Les échanges de chaque interface extérieure (date, contenu | `module-01-socle.md` ; `module-09-facture-electronique.md` ; `module-19-ecrans-communs.md` | L05 ; L38 ; L81 ; L82 | action |
-| 2 | Décisions de l'éditeur › Journal d'audit | Chaque catégorie se conserve selon l'obligation légale qui | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L05 ; L80 | action |
+| 2 | Décisions de l'éditeur › Journal d'audit | Les échanges de chaque interface extérieure (date, contenu | `module-01-socle.md` ; `module-09-facture-electronique.md` ; `module-22-api-et-webhooks.md` ; `module-23-integrations-et-paiement-en-ligne.md` | L05 ; L38 ; L81 ; L82 | action |
+| 2 | Décisions de l'éditeur › Journal d'audit | Chaque catégorie se conserve selon l'obligation légale qui | `module-01-socle.md` ; `module-21-donnees-personnelles.md` | L05 ; L80 | action |
 | 2 | Décisions de l'éditeur › Journal d'audit | L'adresse IP et le navigateur, du journal d'audit | `module-01-socle.md` ; `module-06-ventes-et-caisse.md` | L05 ; L20 | base |
 | 2 | Décisions de l'éditeur › Journal d'audit | L'adresse IP des actions sensibles du cabinet (validation, | `module-13-cabinets.md` | L51 | action |
 | 1 | Décisions de l'éditeur | Téléchargement des documents par période : dans chaque | `module-11-tableaux-de-bord.md` | L28 | action, écran ou geste |
@@ -856,18 +856,18 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 2 | Décisions de l'éditeur › Exports | Tout CSV et tout tableur fait précéder d'une | `tests-generaux.md` | L28 ; L34 ; L59 | général |
 | 2 | Décisions de l'éditeur › Exports | Chaque export s'inscrit au journal d'audit de la | `module-10-charges-et-tva.md` ; `module-11-tableaux-de-bord.md` ; `module-13-cabinets.md` ; `module-16-production-comptable-1.md` | L28 ; L34 ; L51 ; L59 | action |
 | 2 | Décisions de l'éditeur › Exports | Le téléchargement de l'état de la TGCA (PDF | `module-10-charges-et-tva.md` | L35 | action |
-| 1 | Décisions de l'éditeur | Fichiers reçus : toute pièce reçue, d'où qu'elle | `module-01-socle.md` ; `module-10-charges-et-tva.md` ; `module-15-echanges-et-mon-cabinet.md` ; `module-19-ecrans-communs.md` | L08 ; L34 ; L52 ; L79 ; L81 | action |
-| 2 | Décisions de l'éditeur › Fichiers reçus | Type lu dans son contenu (PDF, JPEG ou | `module-01-socle.md` ; `module-10-charges-et-tva.md` ; `module-15-echanges-et-mon-cabinet.md` ; `module-19-ecrans-communs.md` | L08 ; L34 ; L52 ; L79 ; L81 | action |
-| 2 | Décisions de l'éditeur › Fichiers reçus | Un HEIC (photo d'iPhone) s'accepte et se convertit | `module-01-socle.md` ; `module-10-charges-et-tva.md` ; `module-15-echanges-et-mon-cabinet.md` ; `module-19-ecrans-communs.md` | L08 ; L34 ; L52 ; L79 ; L81 | action |
-| 2 | Décisions de l'éditeur › Fichiers reçus | Un PDF qui contient du JavaScript, un lancement | `module-01-socle.md` ; `module-10-charges-et-tva.md` ; `module-15-echanges-et-mon-cabinet.md` ; `module-19-ecrans-communs.md` | L08 ; L34 ; L52 ; L79 ; L81 | action |
-| 2 | Décisions de l'éditeur › Fichiers reçus | Le fichier reçu se garde tel quel, octet | `module-01-socle.md` ; `module-10-charges-et-tva.md` ; `module-15-echanges-et-mon-cabinet.md` ; `module-19-ecrans-communs.md` | L08 ; L34 ; L52 ; L79 ; L81 | base, action |
-| 3 | Décisions de l'éditeur › Fichiers reçus | Le propriétaire peut le télécharger. | `module-01-socle.md` ; `module-10-charges-et-tva.md` ; `module-15-echanges-et-mon-cabinet.md` ; `module-19-ecrans-communs.md` | L08 ; L34 ; L52 ; L79 ; L81 | action |
-| 3 | Décisions de l'éditeur › Fichiers reçus | Une photo est décodée et réenregistrée sans ses | `module-01-socle.md` ; `module-10-charges-et-tva.md` ; `module-15-echanges-et-mon-cabinet.md` ; `module-19-ecrans-communs.md` | L08 ; L34 ; L52 ; L79 ; L81 | action |
-| 3 | Décisions de l'éditeur › Fichiers reçus | Une photo de facture papier est aussi rangée | `module-01-socle.md` ; `module-10-charges-et-tva.md` ; `module-15-echanges-et-mon-cabinet.md` ; `module-19-ecrans-communs.md` | L08 ; L34 ; L52 ; L79 ; L81 | action |
-| 2 | Décisions de l'éditeur › Fichiers reçus | Chaque fichier passe un antivirus (ClamAV sur le | `module-01-socle.md` ; `module-10-charges-et-tva.md` ; `module-15-echanges-et-mon-cabinet.md` ; `module-19-ecrans-communs.md` | L08 ; L34 ; L52 ; L79 ; L81 | action |
-| 2 | Décisions de l'éditeur › Fichiers reçus | Une pièce reçue se télécharge toujours en pièce | `module-01-socle.md` ; `module-10-charges-et-tva.md` ; `module-15-echanges-et-mon-cabinet.md` ; `module-19-ecrans-communs.md` | L08 ; L34 ; L52 ; L79 ; L81 | action |
+| 1 | Décisions de l'éditeur | Fichiers reçus : toute pièce reçue, d'où qu'elle | `module-01-socle.md` ; `module-10-charges-et-tva.md` ; `module-15-echanges-et-mon-cabinet.md` ; `module-20-pieces-jointes-et-contacts.md` ; `module-22-api-et-webhooks.md` | L08 ; L34 ; L52 ; L79 ; L81 | action |
+| 2 | Décisions de l'éditeur › Fichiers reçus | Type lu dans son contenu (PDF, JPEG ou | `module-01-socle.md` ; `module-10-charges-et-tva.md` ; `module-15-echanges-et-mon-cabinet.md` ; `module-20-pieces-jointes-et-contacts.md` ; `module-22-api-et-webhooks.md` | L08 ; L34 ; L52 ; L79 ; L81 | action |
+| 2 | Décisions de l'éditeur › Fichiers reçus | Un HEIC (photo d'iPhone) s'accepte et se convertit | `module-01-socle.md` ; `module-10-charges-et-tva.md` ; `module-15-echanges-et-mon-cabinet.md` ; `module-20-pieces-jointes-et-contacts.md` ; `module-22-api-et-webhooks.md` | L08 ; L34 ; L52 ; L79 ; L81 | action |
+| 2 | Décisions de l'éditeur › Fichiers reçus | Un PDF qui contient du JavaScript, un lancement | `module-01-socle.md` ; `module-10-charges-et-tva.md` ; `module-15-echanges-et-mon-cabinet.md` ; `module-20-pieces-jointes-et-contacts.md` ; `module-22-api-et-webhooks.md` | L08 ; L34 ; L52 ; L79 ; L81 | action |
+| 2 | Décisions de l'éditeur › Fichiers reçus | Le fichier reçu se garde tel quel, octet | `module-01-socle.md` ; `module-10-charges-et-tva.md` ; `module-15-echanges-et-mon-cabinet.md` ; `module-20-pieces-jointes-et-contacts.md` ; `module-22-api-et-webhooks.md` | L08 ; L34 ; L52 ; L79 ; L81 | base, action |
+| 3 | Décisions de l'éditeur › Fichiers reçus | Le propriétaire peut le télécharger. | `module-01-socle.md` ; `module-10-charges-et-tva.md` ; `module-15-echanges-et-mon-cabinet.md` ; `module-20-pieces-jointes-et-contacts.md` ; `module-22-api-et-webhooks.md` | L08 ; L34 ; L52 ; L79 ; L81 | action |
+| 3 | Décisions de l'éditeur › Fichiers reçus | Une photo est décodée et réenregistrée sans ses | `module-01-socle.md` ; `module-10-charges-et-tva.md` ; `module-15-echanges-et-mon-cabinet.md` ; `module-20-pieces-jointes-et-contacts.md` ; `module-22-api-et-webhooks.md` | L08 ; L34 ; L52 ; L79 ; L81 | action |
+| 3 | Décisions de l'éditeur › Fichiers reçus | Une photo de facture papier est aussi rangée | `module-01-socle.md` ; `module-10-charges-et-tva.md` ; `module-15-echanges-et-mon-cabinet.md` ; `module-20-pieces-jointes-et-contacts.md` ; `module-22-api-et-webhooks.md` | L08 ; L34 ; L52 ; L79 ; L81 | action |
+| 2 | Décisions de l'éditeur › Fichiers reçus | Chaque fichier passe un antivirus (ClamAV sur le | `module-01-socle.md` ; `module-10-charges-et-tva.md` ; `module-15-echanges-et-mon-cabinet.md` ; `module-20-pieces-jointes-et-contacts.md` ; `module-22-api-et-webhooks.md` | L08 ; L34 ; L52 ; L79 ; L81 | action |
+| 2 | Décisions de l'éditeur › Fichiers reçus | Une pièce reçue se télécharge toujours en pièce | `module-01-socle.md` ; `module-10-charges-et-tva.md` ; `module-15-echanges-et-mon-cabinet.md` ; `module-20-pieces-jointes-et-contacts.md` ; `module-22-api-et-webhooks.md` | L08 ; L34 ; L52 ; L79 ; L81 | action |
 | 2 | Décisions de l'éditeur › Fichiers reçus | La lecture des pièces par reconnaissance de texte | — | — | aucun test : le service de reconnaissance de texte attend l'accord de l'éditeur ; aucun code avant lui |
-| 2 | Décisions de l'éditeur › Fichiers reçus | Chaque refus s'inscrit au journal d'audit. | `module-01-socle.md` ; `module-10-charges-et-tva.md` ; `module-15-echanges-et-mon-cabinet.md` ; `module-19-ecrans-communs.md` | L08 ; L34 ; L52 ; L79 ; L81 | action |
+| 2 | Décisions de l'éditeur › Fichiers reçus | Chaque refus s'inscrit au journal d'audit. | `module-01-socle.md` ; `module-10-charges-et-tva.md` ; `module-15-echanges-et-mon-cabinet.md` ; `module-20-pieces-jointes-et-contacts.md` ; `module-22-api-et-webhooks.md` | L08 ; L34 ; L52 ; L79 ; L81 | action |
 
 ## `facture-electronique.md`
 
@@ -1014,7 +1014,7 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 3 | Produit › Seules lectures permises hors de l'établissement … | pour les rendre caduques, les invitations ouvertes d'autres | `module-13-cabinets.md` | L48 | action |
 | 3 | Produit › Seules lectures permises hors de l'établissement … | à la fin d'un lien décidée du côté | `module-13-cabinets.md` ; `module-15-echanges-et-mon-cabinet.md` | L48 ; L70 | action |
 | 3 | Produit › Seules lectures permises hors de l'établissement … | à la révocation d'un cabinet par l'éditeur ou | `module-13-cabinets.md` | L46 ; L48 | action |
-| 2 | Produit › Seules lectures permises hors de l'établissement … | Éditeur : l'examen exceptionnel d'un SIREN. | `module-19-ecrans-communs.md` | L84 | action |
+| 2 | Produit › Seules lectures permises hors de l'établissement … | Éditeur : l'examen exceptionnel d'un SIREN. | `module-25-administration-de-l-editeur.md` | L84 | action |
 | 2 | Produit › Seules lectures permises hors de l'établissement … | Pour un même SIREN : | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` ; `module-13-cabinets.md` | L09 ; L11 ; L48 | action |
 | 3 | Produit › Seules lectures permises hors de l'établissement … | l'existence d'une autre inscription (sans jamais son identité), | `module-02-inscription-et-connexion.md` ; `module-13-cabinets.md` | L09 ; L48 | action |
 | 3 | Produit › Seules lectures permises hors de l'établissement … | quand ce SIREN est celui d'une société inscrite comme cabinet, | `module-13-cabinets.md` | L48 | action |
@@ -1090,7 +1090,7 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 3 | Décisions de l'éditeur › Outillage | tout paquet ou toute extension utile à la | — | — | aucun test : règle de choix et de justification des paquets, vérifiée à la relecture du lot |
 | 3 | Décisions de l'éditeur › Outillage | les outils de développement vont en dépendances de | — | — | aucun test : règle de choix et de justification des paquets, vérifiée à la relecture du lot |
 | 3 | Décisions de l'éditeur › Outillage | restent soumis à l'éditeur un paquet ou un | — | — | aucun test : décision réservée à l'éditeur, sans code |
-| 3 | Décisions de l'éditeur › Outillage | chaque service extérieur du cahier (signature électronique eIDAS, | `module-19-ecrans-communs.md` | L81 ; L82 | action |
+| 3 | Décisions de l'éditeur › Outillage | chaque service extérieur du cahier (signature électronique eIDAS, | `module-22-api-et-webhooks.md` ; `module-23-integrations-et-paiement-en-ligne.md` | L81 ; L82 | action |
 | 2 | Décisions de l'éditeur › Outillage | Aucun outil Node (Vite, Tailwind) tant qu'aucun thème | `tests-generaux.md` | L01 | général |
 | 2 | Décisions de l'éditeur › Outillage | Tests : PHPUnit pour les tests Feature et | `tests-generaux.md` | L01 | général |
 | 2 | Décisions de l'éditeur › Outillage | Chaque test de PILIQI est décrit en entier | `tests-generaux.md` | L01 | général |
@@ -1109,7 +1109,7 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 2 | Décisions de l'éditeur › Outillage | Heure des territoires : | `module-01-socle.md` | L02 | calcul |
 | 3 | Décisions de l'éditeur › Outillage | chaque établissement suit l'heure locale de son territoire | `module-01-socle.md` | L02 | calcul |
 | 3 | Décisions de l'éditeur › Outillage | la société, ses courriers et ses e-mails, le | `module-01-socle.md` | L02 | calcul |
-| 3 | Décisions de l'éditeur › Outillage | une page qui montre des heures de plusieurs | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L02 ; L86 | écran ou geste |
+| 3 | Décisions de l'éditeur › Outillage | une page qui montre des heures de plusieurs | `module-01-socle.md` ; `module-26-ecrans-communs.md` | L02 ; L86 | écran ou geste |
 | 2 | Décisions de l'éditeur › Outillage | Codes d'activité (décision du 08/12/2026) : une table | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` | L03 ; L09 ; L11 | base, action |
 | 3 | Décisions de l'éditeur › Outillage | Ses lignes viennent des fichiers publiés par l'INSEE | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` | L03 ; L09 ; L11 | base, action |
 | 3 | Décisions de l'éditeur › Outillage | Les activités qu'un code propose à un établissement | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` | L03 ; L09 ; L11 | base, action |
@@ -1127,7 +1127,7 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 2 | Décisions de l'éditeur › Outillage | La CI tourne une seule fois par envoi | `tests-generaux.md` | L01 | général |
 | 2 | Décisions de l'éditeur › Outillage | Avant la mise en production : hébergement en | `tests-generaux.md` | L87 | général |
 | 2 | Décisions de l'éditeur › Outillage | Aucune action manuelle à retenir pour la production | — | — | aucun test : règle de déploiement, que suit Claude ; chaque étape automatisée a le test de sa migration ou de sa commande |
-| 2 | Décisions de l'éditeur › Outillage | Réversibilité : à la demande de départ d'une | `module-15-echanges-et-mon-cabinet.md` ; `module-19-ecrans-communs.md` | L70 ; L80 | action |
+| 2 | Décisions de l'éditeur › Outillage | Réversibilité : à la demande de départ d'une | `module-15-echanges-et-mon-cabinet.md` ; `module-21-donnees-personnelles.md` | L70 ; L80 | action |
 | 2 | Décisions de l'éditeur › Outillage | Les mentions des factures citent les articles du | `module-06-ventes-et-caisse.md` ; `module-09-facture-electronique.md` | L21 ; L39 | action |
 
 ## `paiements-et-avoirs.md`
@@ -1375,7 +1375,7 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 3 | Décisions de l'éditeur › Société et établissements | Guyane et Mayotte entrent dans PILIQI : la | `module-01-socle.md` ; `module-06-ventes-et-caisse.md` | L02 ; L11 ; L16 | action |
 | 3 | Décisions de l'éditeur › Société et établissements | Saint-Martin, Saint-Barthélemy et Saint-Pierre-et-Miquelon entrent dans PILIQI (décision | `module-01-socle.md` ; `module-06-ventes-et-caisse.md` | L02 ; L11 ; L16 | action |
 | 3 | Décisions de l'éditeur › Société et établissements | Les entreprises de Nouvelle-Calédonie, de Polynésie française et | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` | L09 ; L11 | action |
-| 2 | Décisions de l'éditeur › Société et établissements | L'abonnement (étape 12) compte les établissements de toute | `module-19-ecrans-communs.md` | L83 | action |
+| 2 | Décisions de l'éditeur › Société et établissements | L'abonnement (étape 12) compte les établissements de toute | `module-24-abonnements.md` | L83 | action |
 | 2 | Décisions de l'éditeur › Société et établissements | Une société membre d'un assujetti unique (groupe TVA, | `module-02-inscription-et-connexion.md` ; `module-03-parametres-fiscaux.md` | L09 ; L10 | action |
 | 2 | Décisions de l'éditeur › Société et établissements | Régime de TVA obligatoire : | `module-03-parametres-fiscaux.md` | L10 | action |
 | 3 | Décisions de l'éditeur › Société et établissements | Il n'est exigé que pour les opérations des | `module-03-parametres-fiscaux.md` | L10 | action |
@@ -1412,10 +1412,10 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 3 | Décisions de l'éditeur › Société et établissements | Un retour ou un paiement se fait dans | `module-06-ventes-et-caisse.md` | L22 ; L23 | action |
 | 2 | Décisions de l'éditeur › Société et établissements | SIREN : il ne change jamais. | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` | L03 ; L09 | base |
 | 3 | Décisions de l'éditeur › Société et établissements | Une inscription faite sous un SIREN erroné se | `module-02-inscription-et-connexion.md` | L09 | action |
-| 3 | Décisions de l'éditeur › Société et établissements | Une erreur ou une usurpation de SIREN d'une | `module-19-ecrans-communs.md` | L84 | action |
-| 3 | Décisions de l'éditeur › Société et établissements | Cet avoir de régularisation se fait comme tout | `module-06-ventes-et-caisse.md` ; `module-19-ecrans-communs.md` | L23 ; L84 | action |
-| 3 | Décisions de l'éditeur › Société et établissements | La facture rectificative, émise par un compte autorisé | `module-06-ventes-et-caisse.md` ; `module-19-ecrans-communs.md` | L21 ; L84 | action |
-| 3 | Décisions de l'éditeur › Société et établissements | La contre-passation d'un paiement de la facture régularisée | `module-06-ventes-et-caisse.md` ; `module-19-ecrans-communs.md` | L22 ; L84 | action |
+| 3 | Décisions de l'éditeur › Société et établissements | Une erreur ou une usurpation de SIREN d'une | `module-25-administration-de-l-editeur.md` | L84 | action |
+| 3 | Décisions de l'éditeur › Société et établissements | Cet avoir de régularisation se fait comme tout | `module-06-ventes-et-caisse.md` ; `module-25-administration-de-l-editeur.md` | L23 ; L84 | action |
+| 3 | Décisions de l'éditeur › Société et établissements | La facture rectificative, émise par un compte autorisé | `module-06-ventes-et-caisse.md` ; `module-25-administration-de-l-editeur.md` | L21 ; L84 | action |
+| 3 | Décisions de l'éditeur › Société et établissements | La contre-passation d'un paiement de la facture régularisée | `module-06-ventes-et-caisse.md` ; `module-25-administration-de-l-editeur.md` | L22 ; L84 | action |
 | 2 | Décisions de l'éditeur › Société et établissements | Un changement de SIRET (déménagement) se fait par | `module-01-socle.md` | L11 | calcul |
 | 2 | Décisions de l'éditeur › Société et établissements | Une activité reprise par une autre société s'ouvre | `module-01-socle.md` | L11 | action |
 | 1 | Décisions de l'éditeur | Vérification de la société : un SIREN n'appartient | `module-02-inscription-et-connexion.md` | L09 | action |
@@ -1684,9 +1684,9 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 1 | Protocole de rigueur (prioritaire sur toutes les autres règles) | 5. Avant chaque commit, lancer `vendor/bin/pint --dirty --format agent`. | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte ; la tâche Pint de la CI refuse un fichier mal formaté |
 | 1 | Protocole de rigueur (prioritaire sur toutes les autres règles) | 6. Semis : supprimé (décision de l'éditeur du | `tests-generaux.md` | L01 ; L03 ; CT1 | général |
 | 1 | Protocole de rigueur (prioritaire sur toutes les autres règles) | 7. Types : jamais de `@var`, `@phpstan-var` ni | `tests-generaux.md` | L01 | général |
-| 1 | Protocole de rigueur (prioritaire sur toutes les autres règles) | 8. Écrans et gestes : pas de maquette, | `tests-generaux.md` ; `module-01-socle.md` ; `module-19-ecrans-communs.md` | L06 ; L86 | écran ou geste |
+| 1 | Protocole de rigueur (prioritaire sur toutes les autres règles) | 8. Écrans et gestes : pas de maquette, | `tests-generaux.md` ; `module-01-socle.md` ; `module-26-ecrans-communs.md` | L06 ; L86 | écran ou geste |
 | 1 | Protocole de rigueur (prioritaire sur toutes les autres règles) | 9. Modèles des agents (paramètres `model` et `effort` | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (modèles des agents) |
-| 1 | Produit | Logiciel indépendant (SaaS) vendu à des entreprises — | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` ; `module-19-ecrans-communs.md` | L03 ; L09 ; L11 ; L84 | action |
+| 1 | Produit | Logiciel indépendant (SaaS) vendu à des entreprises — | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` ; `module-25-administration-de-l-editeur.md` | L03 ; L09 ; L11 ; L84 | action |
 | 1 | Produit | Chaque société est strictement isolée des autres, et | `tests-generaux.md` ; `module-01-socle.md` | L03 | base, général |
 | 1 | Produit | Aucun écran ni aucun message du panneau d'un | `tests-generaux.md` ; `module-01-socle.md` | L06 | écran ou geste |
 | 1 | Décisions de l'éditeur › Rappels qui valent partout (le texte du thème prime) | Vocabulaire (décision du 07/12/2026) : PILIQI parle d'établissements, | `tests-generaux.md` | L01 | général |
@@ -1697,7 +1697,7 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 1 | Décisions de l'éditeur › Rappels qui valent partout (le texte du thème prime) | Une ligne « Sur place » d'un établissement | `module-08-activites-des-etablissements.md` ; `module-10-charges-et-tva.md` | L30 ; L35 | calcul |
 | 1 | Décisions de l'éditeur › Rappels qui valent partout (le texte du thème prime) | Un produit suivi en stock naît seulement de | `module-05-produits-achats-et-stock.md` ; `module-12-livre-de-police.md` | L17 ; L19 ; L42 | base |
 | 1 | Décisions de l'éditeur › Rappels qui valent partout (le texte du thème prime) | Aucune opération commerciale réelle avant la validation de | `module-02-inscription-et-connexion.md` ; `module-03-parametres-fiscaux.md` ; `module-06-ventes-et-caisse.md` | L09 ; L10 ; L21 | base, action |
-| 1 | Décisions de l'éditeur › Rappels qui valent partout (le texte du thème prime) | Le calendrier d'un établissement est celui de son | `tests-generaux.md` ; `module-01-socle.md` ; `module-06-ventes-et-caisse.md` ; `module-19-ecrans-communs.md` | L02 ; L26 ; L80 | calcul, base |
+| 1 | Décisions de l'éditeur › Rappels qui valent partout (le texte du thème prime) | Le calendrier d'un établissement est celui de son | `tests-generaux.md` ; `module-01-socle.md` ; `module-06-ventes-et-caisse.md` ; `module-21-donnees-personnelles.md` | L02 ; L26 ; L80 | calcul, base |
 | 1 | Décisions de l'éditeur › Rappels qui valent partout (le texte du thème prime) | Chaque émission, vente à la caisse, émission de | `tests-generaux.md` ; `module-01-socle.md` ; `module-05-produits-achats-et-stock.md` ; `module-06-ventes-et-caisse.md` ; `module-07-devis-et-envois.md` ; `module-08-activites-des-etablissements.md` ; `module-10-charges-et-tva.md` | L08 ; L17 ; L21 ; L22 ; L23 ; L24 ; L25 ; L26 ; L27 ; L33 ; L35 | action, concurrence |
 | 1 | Décisions de l'éditeur › Rappels qui valent partout (le texte du thème prime) | Une erreur métier s'affiche partout en alerte claire, | `tests-generaux.md` ; `module-01-socle.md` | L06 | écran ou geste |
 | 1 | Décisions de l'éditeur › Rappels qui valent partout (le texte du thème prime) | Les instants s'enregistrent, se comparent et se calculent | `tests-generaux.md` | L01 ; L02 | général |

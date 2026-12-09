@@ -1,7 +1,7 @@
 # `tests/Feature/Demonstration/BandeauVousEtesTest.php`
 
 - **Sort du fichier** : retirer
-- **Module** : 19 (17)
+- **Module** : 26 (17)
 - **Objet** : Site de démonstration (copies, bases modèles, lien, messages signés) : supprimé par le premier lot.
 - **Tests** : 17 ; **assertions** (développées dans les aides) : 170 ; sorts : retirer 17
 
@@ -9,7 +9,7 @@
 
 - **Ligne** : 58
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
@@ -34,7 +34,7 @@
 
 - **Ligne** : 74
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
@@ -61,7 +61,7 @@
 
 - **Ligne** : 91
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : aides : `compte()` ; horloge : `$this->travelTo(self::aParis('2026-11-20 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
@@ -89,7 +89,7 @@
 
 - **Ligne** : 129
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : aides : `compte()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
@@ -113,7 +113,7 @@
 
 - **Ligne** : 157
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : aides : `compte()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
@@ -136,7 +136,7 @@
 
 - **Ligne** : 178
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
@@ -155,7 +155,7 @@
 
 - **Ligne** : 198
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(TenantContext::class)` ; `app(CreerMembreAction::class)` ; `->handle($proprietaire, $halles, ['name' => 'Nora Benoît'], RoleMagasin::Vendeur)`.
@@ -177,7 +177,7 @@
 
 - **Ligne** : 217
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : aides : `compte()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->get($adresse)` ; `$this->post('/demonstration/changer-de-compte', ['compte' => $responsable->getKey()])`.
@@ -204,7 +204,7 @@
 
 - **Ligne** : 237
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : aides : `compte()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
@@ -236,7 +236,7 @@
 
 - **Ligne** : 266
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
@@ -262,7 +262,7 @@
 
 - **Ligne** : 280
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : aides : `compte()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(FermerMagasinAction::class)` ; `->handle($proprietaire, $halles, MotifFermeture::Temporaire, 'pas-le-bon-mot-de-passe')` ; `->handle($proprietaire, $halles, MotifFermeture::Temporaire, $motDePasse)`.
@@ -288,7 +288,7 @@
 
 - **Ligne** : 317
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : aides : `compte()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(CreerMembreAction::class)` ; `->handle($vendeuse, $halles, ['name' => 'Refusé Toujours'], RoleMagasin::Vendeur)` ; `->handle($responsable, $halles, ['name' => 'Léo Martin'], RoleMagasin::Vendeur)` ; `app(CreerAdministrateurAction::class)` ; `->handle($proprietaire, $societe, ['name' => 'Agathe Roux'], null, [], [])`.
@@ -313,7 +313,7 @@
 
 - **Ligne** : 358
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : aides : `compte()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(CreerAdministrateurAction::class)` ; `->handle($proprietaire, $societe, ['name' => 'Agathe Roux'], null, PermissionRegistry::modeleDeLAdministrateur($societe->type_activite), [Autorisatio…` ; `->handle($proprietaire, $societe, ['name' => 'Bastien Roy'], null, PermissionRegistry::modeleDeLAdministrateur($societe->type_activite), [])` ; `app(DeclarerSonExpertComptableAction::class)` ; `->handle($proprietaire, $societe, [ 'siren' => FauxRepertoireSirene::SIREN_CABINET, 'name' => 'Nadia Benali', 'email' => 'nadia.benali@cabinet.exempl…` ; `app(CreerMembreAction::class)` ; `->handle(User::query()->findOrFail($auteur->getKey()), $halles, ['name' => 'Refusé Toujours'], $role)` ; `->handle(User::query()->findOrFail($autorise->getKey()), $halles, ['name' => 'Rose Lemaire'], RoleMagasin::Responsable)`.
@@ -338,7 +338,7 @@
 
 - **Ligne** : 410
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(TenantContext::class)` ; `app(CreerCollaborateurAction::class)` ; `->handle($cabinet->proprietaire()->firstOrFail(), $cabinet, ['name' => 'Hélène Faure'])`.
@@ -361,7 +361,7 @@
 
 - **Ligne** : 436
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : aides : `proprietaireDe()`, `administrateur()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(ModifierMembreAction::class)` ; `->handle($ancien, User::query()->where('name', 'Inès Garcia')->sole(), RoleMagasin::Responsable)` ; `app(AccepterLaTransmissionDeLaProprieteAction::class)` ; `->handle($repreneur, $this->demanderLaTransmission($ancien, $repreneur, $motDePasse), self::MOT_DE_PASSE_CHOISI)` ; `$this->demanderLaTransmission($ancien, $repreneur, $motDePasse)`.
@@ -388,7 +388,7 @@
 
 - **Ligne** : 475
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : aides : `compte()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(TenantContext::class)` ; `app(CreerMembreAction::class)` ; `->handle($responsable, $halles, ['name' => 'Léo Martin'], RoleMagasin::Vendeur)`.
@@ -409,7 +409,7 @@
 
 - **Ligne** : 517
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : aides : `compte()` ; horloge : `$this->travelTo(self::aParis('2026-11-20 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.

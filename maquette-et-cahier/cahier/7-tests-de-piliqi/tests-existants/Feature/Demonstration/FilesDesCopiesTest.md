@@ -1,7 +1,7 @@
 # `tests/Feature/Demonstration/FilesDesCopiesTest.php`
 
 - **Sort du fichier** : retirer
-- **Module** : 19 (8)
+- **Module** : 26 (8)
 - **Objet** : Site de démonstration (copies, bases modèles, lien, messages signés) : supprimé par le premier lot.
 - **Tests** : 8 ; **assertions** (développées dans les aides) : 58 ; sorts : retirer 8
 
@@ -9,7 +9,7 @@
 
 - **Ligne** : 59
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun ; constantes lues : `FILE`.
 - **Geste** : `$this->envoyerDepuis($copie)` ; `Artisan::call('queue:work', ['connection' => self::FILE, '--once' => true])` ; `$this->envoyerDepuis($seconde)`.
@@ -31,7 +31,7 @@
 
 - **Ligne** : 87
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun ; constantes lues : `FILE`.
 - **Geste** : `$this->envoyerDepuis($copie)` ; `app(FinDesCopies::class)` ; `Artisan::call('queue:work', ['connection' => self::FILE, '--once' => true])` ; `$this->envoyerDepuis($refaite)`.
@@ -55,7 +55,7 @@
 
 - **Ligne** : 118
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun ; constantes lues : `FILE`.
 - **Geste** : `DB::transaction(function (): void { NoterLaBaseDuTravail::dispatch()->onConnection(self::FILE); throw new RuntimeException('Geste annulé.'); })` ; `::dispatch()`.
@@ -74,7 +74,7 @@
 
 - **Ligne** : 141
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; fabriques : `Produit`, `Client` ; horloge : `$this->travelTo(self::aParis('2026-11-20 10:00:00'))` ; `$this->travelTo(self::aParis('2026-11-23 15:00:00'))` ; comptes : ceux des aides, ou aucun ; constantes lues : `FILE`.
 - **Geste** : `app(TenantContext::class)` ; `->set($halles)` ; `app(EmettreFactureAction::class)` ; `->handle($vendeuse, app(CreerFactureAction::class)->handle($vendeuse, Client::factory()->create(), [['produit_id' => $produit->id, 'quantite' => 1]]))` ; `app(CreerFactureAction::class)` ; `->handle($vendeuse, Client::factory()->create(), [['produit_id' => $produit->id, 'quantite' => 1]])` ; `app(TachesDesCopies::class)`.
@@ -102,7 +102,7 @@
 
 - **Ligne** : 174
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; horloge : `$this->travelTo(self::aParis(sprintf('2026-11-20 %02d:00:00', $heure)))` ; comptes : ceux des aides, ou aucun ; constantes lues : `FILE`.
 - **Geste** : `$this->artisan('schedule:list')` ; `app(Schedule::class)`.
@@ -121,7 +121,7 @@
 
 - **Ligne** : 186
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; horloge : `$this->travelTo(self::aParis('2026-11-20 10:00:00'))` ; `$this->travelTo(self::aParis('2026-11-20 09:00:00'))` ; comptes : ceux des aides, ou aucun ; constantes lues : `FILE`.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
@@ -146,7 +146,7 @@
 
 - **Ligne** : 208
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; horloge : `$this->travelTo(self::aParis('2026-12-20 10:00:00'))` ; comptes : ceux des aides, ou aucun ; constantes lues : `FILE`.
 - **Geste** : `$this->artisan('demonstration:purger-les-travaux-echoues')`.
@@ -164,7 +164,7 @@
 
 - **Ligne** : 221
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun ; constantes lues : `FILE`.
 - **Geste** : `::dispatch()` ; `Artisan::call('queue:work', ['connection' => self::FILE, '--once' => true])`.

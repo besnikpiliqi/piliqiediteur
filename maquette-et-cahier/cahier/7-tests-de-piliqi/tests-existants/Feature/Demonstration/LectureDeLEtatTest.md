@@ -1,7 +1,7 @@
 # `tests/Feature/Demonstration/LectureDeLEtatTest.php`
 
 - **Sort du fichier** : retirer
-- **Module** : 19 (2)
+- **Module** : 26 (2)
 - **Objet** : Site de démonstration (copies, bases modèles, lien, messages signés) : supprimé par le premier lot.
 - **Tests** : 2 ; **assertions** (développées dans les aides) : 10 ; sorts : retirer 2
 
@@ -9,7 +9,7 @@
 
 - **Ligne** : 37
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; horloge : `$this->travelTo(self::aParis('2026-11-16 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(LectureDeLEtat::class)`.
@@ -28,7 +28,7 @@
 
 - **Ligne** : 47
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; horloge : `$this->travelTo(self::aParis('2026-11-16 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(LectureDeLEtat::class)`.

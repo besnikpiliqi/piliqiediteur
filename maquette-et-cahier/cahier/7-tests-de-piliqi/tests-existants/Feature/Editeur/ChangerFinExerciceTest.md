@@ -1,7 +1,7 @@
 # `tests/Feature/Editeur/ChangerFinExerciceTest.php`
 
 - **Sort du fichier** : adapter
-- **Module** : 19 (12)
+- **Module** : 25 (12)
 - **Objet** : Procédures de l'éditeur.
 - **Tests** : 12 ; **assertions** (développées dans les aides) : 131 ; sorts : adapter 12
 
@@ -9,8 +9,8 @@
 
 - **Ligne** : 75
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()`, `ouvrirUnAutreMagasin()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun ; constantes lues : `DEPOT_AU_REGISTRE`, `EXPERT_COMPTABLE`, `JUSTIFICATION`, `PIECE`.
 - **Geste** : `$this->vendre($lyon)` ; `$this->artisan('editeur:societe:changer-fin-exercice', [ 'societe' => (string) $societe->id, '--mois' => '6', '--fin-exercice-en-cours' => '2026-12-3…` ; `app(TenantContext::class)` ; `DB::table('changements_fin_exercice')`.
 - **Ce qui change** :
@@ -44,8 +44,8 @@
 
 - **Ligne** : 137
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->vendre($magasin)` ; `$this->changer($magasin->societe, 6, '2026-12-31', '2026-10-15')`.
 - **Ce qui change** :
@@ -66,8 +66,8 @@
 
 - **Ligne** : 156
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->vendre($magasin)` ; `$this->changer($magasin->societe, 6, '2026-11-30', '2026-10-15')`.
 - **Ce qui change** :
@@ -87,8 +87,8 @@
 
 - **Ligne** : 173
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->vendre($magasin)` ; `$this->changer($magasin->societe, 6, '2025-12-31', '2026-10-15')`.
 - **Ce qui change** :
@@ -110,8 +110,8 @@
 
 - **Ligne** : 188
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->vendre($magasin)` ; `$this->changer($magasin->societe, 6, '2027-03-31', '2026-10-15')`.
 - **Ce qui change** :
@@ -133,8 +133,8 @@
 
 - **Ligne** : 204
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->vendre($magasin)` ; `$this->changer($magasin->societe, 6, '2026-09-30', '2026-10-15')` ; `$this->changer($magasin->societe, 6, '2026-12-31', '2026-11-20')` ; `$this->changer($magasin->societe, 6, '2026-09-30', '2026-09-15')`.
 - **Ce qui change** :
@@ -158,8 +158,8 @@
 
 - **Ligne** : 226
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; `$this->travelTo(self::aParis('2027-02-01 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->vendre($magasin)` ; `$this->changer($magasin->societe, 6, '2026-12-31', '2026-10-15')` ; `$this->changer($magasin->societe, 9, '2027-06-30', '2027-01-20')`.
 - **Ce qui change** :
@@ -181,8 +181,8 @@
 
 - **Ligne** : 248
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun ; constantes lues : `EXPERT_COMPTABLE`, `JUSTIFICATION`, `PIECE`.
 - **Geste** : `$this->vendre($magasin)` ; `$this->lancerUneProcedureDeLEditeur('editeur:societe:changer-fin-exercice', $societe, [...$parametres, '--confirmer' => '000000018'], [])` ; `$this->lancerUneProcedureDeLEditeur('editeur:societe:changer-fin-exercice', $societe, [...$parametres, '--confirmer' => null, '--no-interaction' => t…` ; `$this->lancerUneProcedureDeLEditeur('editeur:societe:changer-fin-exercice', $societe, [...$parametres, '--no-interaction' => true], [])` ; `$this->lancerUneProcedureDeLEditeur('editeur:societe:changer-fin-exercice', $societe, $parametres, [$operateur])` ; `$this->lancerUneProcedureDeLEditeur('editeur:societe:changer-fin-exercice', $societe, [...$parametres, '--fin-exercice-en-cours' => '2026-09-30'], [[…` ; `$this->lancerUneProcedureDeLEditeur('editeur:societe:changer-fin-exercice', $societe, [...$parametres, '--organe' => null], [['alice', 'secret-d-alic…`.
 - **Ce qui change** :
@@ -231,8 +231,8 @@
 
 - **Ligne** : 296
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->vendre($magasin)` ; `app(TenantContext::class)` ; `app(ChangerFinExerciceAction::class)` ; `->handle($magasin->societe->fresh(), 6, '2026-12-31', '2026-10-15', OrganeDeLaDecision::DecisionDesAssocies, ' ', null, $this->editeur())`.
 - **Ce qui change** :
@@ -251,8 +251,8 @@
 
 - **Ligne** : 320
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun ; constantes lues : `EXPERT_COMPTABLE`.
 - **Geste** : `app(ChangerFinExerciceAction::class)` ; `->handle($magasin->societe, 6, '2026-12-31', '2026-10-15', null, self::EXPERT_COMPTABLE, null, $this->editeur())` ; `->handle($magasin->societe, 6, '2026-12-31', '2026-10-15', OrganeDeLaDecision::AssocieUnique, str_repeat('a', 151), null, $this->editeur())` ; `->handle($magasin->societe, 6, '2026-12-31', '2026-10-15', OrganeDeLaDecision::AssocieUnique, null, str_repeat('a', 101), $this->editeur())`.
 - **Ce qui change** :
@@ -276,8 +276,8 @@
 
 - **Ligne** : 347
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->changer($magasin->societe, 12, '2026-12-31', '2026-10-15')` ; `$this->changer($magasin->societe, 6, '2026-11-15', '2026-10-15')`.
 - **Ce qui change** :
@@ -300,8 +300,8 @@
 
 - **Ligne** : 361
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->vendre($magasin)` ; `$this->changer($magasin->societe, 6, '2026-12-31', '2026-10-15')` ; `app(TenantContext::class)` ; `app(ModifierParametresFiscauxSocieteAction::class)` ; `->handle($this->proprietaireDe($magasin), $magasin->societe->fresh(), ['mois_fin_exercice' => 3])`.
 - **Ce qui change** :

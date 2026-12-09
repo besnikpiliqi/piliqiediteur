@@ -9,7 +9,7 @@
 
    Ponts (plan, 1.18), supprimés avec le module qui remplace la clé de S qu'ils servent :
    - AUTEURS : le nom et les initiales des auteurs que les données encore dans S citent par la clé d'aujourd'hui
-     (S.msg, S.req, S.log, S.rd…) ; supprimé au module 19, avec Pont.cleDuCompte ;
+     (S.msg, S.req, S.log, S.rd…) ; supprimé au module 26, avec Pont.cleDuCompte ;
    - S.per : la clé d'aujourd'hui du compte connecté, calculée depuis la session ; elle ne s'écrit plus ;
    - perimetre() : les droits par rôle que lisent les écrans des modules 3 à 12 ; chaque module le remplace par les
      autorisations (Autorisations) de ses écrans.

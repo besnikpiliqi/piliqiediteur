@@ -1,7 +1,7 @@
 # `tests/Feature/Demonstration/EntreeParLeLienTest.php`
 
 - **Sort du fichier** : retirer
-- **Module** : 19 (12)
+- **Module** : 26 (12)
 - **Objet** : Site de démonstration (copies, bases modèles, lien, messages signés) : supprimé par le premier lot.
 - **Tests** : 12 ; **assertions** (développées dans les aides) : 96 ; sorts : retirer 12
 
@@ -9,7 +9,7 @@
 
 - **Ligne** : 37
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->get('/d')`.
@@ -35,7 +35,7 @@
 
 - **Ligne** : 53
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->withHeaders(['Origin' => rtrim((string) config('app.url'), '/')])`.
@@ -61,7 +61,7 @@
 
 - **Ligne** : 71
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->withHeaders($origine)` ; `$this->postJson('/interne/messages', $this->messageSigne(['quoi' => 'renouveler_le_lien', 'reference' => $copie->reference, 'empreinte_du_lien' => ha…`.
@@ -81,7 +81,7 @@
 
 - **Ligne** : 88
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->withHeaders($origine)`.
@@ -103,7 +103,7 @@
 
 - **Ligne** : 106
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->postJson('/entrer', ['secret' => $secret])` ; `$this->withHeaders(['Origin' => 'https://piliqi.test'])` ; `$this->withHeaders($origine)`.
@@ -125,7 +125,7 @@
 
 - **Ligne** : 124
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; horloge : `$this->travelTo(self::aParis('2026-11-16 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
@@ -146,7 +146,7 @@
 
 - **Ligne** : 139
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->get($adresse)`.
@@ -164,7 +164,7 @@
 
 - **Ligne** : 148
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
@@ -187,7 +187,7 @@
 
 - **Ligne** : 160
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; horloge : `$this->travelTo(self::aParis('2026-11-16 10:00:00'))` ; `$this->travelTo($copie->fin)` ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
@@ -213,7 +213,7 @@
 
 - **Ligne** : 177
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(EtatDuSite::class)`.
@@ -236,7 +236,7 @@
 
 - **Ligne** : 204
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; horloge : `$this->travelTo(self::aParis('2026-11-16 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->withHeaders(['Origin' => 'https://autre-site.test'])` ; `$this->withHeaders($duSiteReel)`.
@@ -261,7 +261,7 @@
 
 - **Ligne** : 225
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->get($adresse)` ; `$this->get('/robots.txt')`.

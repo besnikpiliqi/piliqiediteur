@@ -1,7 +1,7 @@
 # `tests/Feature/Demonstration/RenvoiDesDemandesTest.php`
 
 - **Sort du fichier** : retirer
-- **Module** : 19 (2)
+- **Module** : 26 (2)
 - **Objet** : Site de démonstration (copies, bases modèles, lien, messages signés) : supprimé par le premier lot.
 - **Tests** : 2 ; **assertions** (développées dans les aides) : 23 ; sorts : retirer 2
 
@@ -9,7 +9,7 @@
 
 - **Ligne** : 36
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; aides : `proprietaireDe()`, `ouvrirUneSociete()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(TenantContext::class)` ; `app(DemanderUneDemonstrationAction::class)` ; `->handle($proprietaire, null, null)` ; `app(TerminerLaDemonstrationAction::class)` ; `->handle($terminee->societe()->firstOrFail(), CauseDeLaFin::TrenteJours)` ; `$this->artisan('demonstration:renvoyer-les-demandes')`.
@@ -36,7 +36,7 @@
 
 - **Ligne** : 69
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; aides : `proprietaireDe()`, `ouvrirUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-18 10:30:00'))` ; `$this->travelTo(self::aParis('2026-11-18 10:42:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(DemanderUneDemonstrationAction::class)` ; `->handle($proprietaire, null, null)` ; `app(TenantContext::class)` ; `app(RenouvelerLeLienDeLaDemonstrationAction::class)` ; `->handle($proprietaire, 'password', null)` ; `$this->artisan('demonstration:renvoyer-les-demandes')`.

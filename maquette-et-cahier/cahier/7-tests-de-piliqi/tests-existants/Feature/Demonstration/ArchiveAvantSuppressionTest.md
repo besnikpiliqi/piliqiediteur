@@ -1,7 +1,7 @@
 # `tests/Feature/Demonstration/ArchiveAvantSuppressionTest.php`
 
 - **Sort du fichier** : retirer
-- **Module** : 19 (9)
+- **Module** : 26 (9)
 - **Objet** : Site de démonstration (copies, bases modèles, lien, messages signés) : supprimé par le premier lot.
 - **Tests** : 9 ; **assertions** (développées dans les aides) : 99 ; sorts : retirer 9
 
@@ -9,7 +9,7 @@
 
 - **Ligne** : 51
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : `$this->travelTo(self::aParis('2026-11-20 15:00:00'))` ; `$this->travelTo(self::aParis('2026-11-21 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->vendreDansLaCopie($copie, 'Les Halles')` ; `$this->postJson('/interne/messages', $this->messageSigne(['quoi' => 'supprimer', 'reference' => $copie->reference]))` ; `app(BasesDeLaDemonstration::class)` ; `app(ArchiverUneCopie::class)` ; `app(SignataireFiscal::class)`.
@@ -51,7 +51,7 @@
 
 - **Ligne** : 104
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : `$this->travelTo(self::aParis('2026-11-20 15:00:00'))` ; `$this->travelTo(self::aParis('2026-11-21 15:00:00'))` ; `$this->travelTo($echue->fin->addSecond())` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->artisan('demonstration:supprimer-les-copies-echues')` ; `app(BasesDeLaDemonstration::class)`.
@@ -74,7 +74,7 @@
 
 - **Ligne** : 122
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->postJson('/interne/messages', $this->messageSigne(['quoi' => 'recommencer', 'reference' => $copie->reference]))` ; `app(BasesDeLaDemonstration::class)`.
@@ -107,7 +107,7 @@
 
 - **Ligne** : 150
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->postJson('/interne/messages', $this->messageSigne(['quoi' => 'recommencer', 'reference' => $copie->reference]))` ; `$this->postJson('/interne/messages', $this->messageSigne(['quoi' => 'recommencer', 'reference' => str_repeat('f', 32)]))`.
@@ -129,7 +129,7 @@
 
 - **Ligne** : 166
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(FinDesCopies::class)` ; `app(BasesDeLaDemonstration::class)` ; `app(EtatDuSite::class)`.
@@ -152,7 +152,7 @@
 
 - **Ligne** : 189
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : `$this->travelTo(self::aParis('2026-11-20 15:00:00'))` ; `$this->travelTo(self::aParis('2026-11-20 16:30:00'))` ; `$this->travelTo(self::aParis('2026-11-20 18:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->vendreDansLaCopie($copie, 'Les Halles')` ; `::dispatchSync(new RefaireUneCopie($copie->reference))` ; `(new RefaireUneCopie($copie->reference))` ; `app(EtatDuSite::class)` ; `Artisan::call('demonstration:reprendre-les-copies')` ; `app(BasesDeLaDemonstration::class)`.
@@ -183,7 +183,7 @@
 
 - **Ligne** : 239
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(CopiesDeLaDemonstration::class)` ; `app(BasesDeLaDemonstration::class)`.
@@ -203,7 +203,7 @@
 
 - **Ligne** : 256
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(ArchiverUneCopie::class)`.
@@ -222,7 +222,7 @@
 
 - **Ligne** : 273
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : `$this->travelTo(self::aParis('2026-11-20 10:00:00'))` ; `$this->travelTo(self::aParis('2026-11-20 11:00:00'))` ; `$this->travelTo(self::aParis('2032-11-20 10:30:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(ArchiverUneCopie::class)` ; `Artisan::call('demonstration:purger-les-archives')`.

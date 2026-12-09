@@ -1,7 +1,7 @@
 # `tests/Browser/Balayage/BalayageDuMagasinParLaSocieteTest.php`
 
 - **Sort du fichier** : adapter
-- **Module** : 19 (3)
+- **Module** : 26 (3)
 - **Objet** : Balayage de chaque page et de chaque action par chaque compte.
 - **Tests** : 3 ; **assertions** (développées dans les aides) : 183 ; sorts : adapter 3
 
@@ -9,8 +9,8 @@
 
 - **Ligne** : 12
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 26
+- **Clé** : à reprendre par le module 26
 - **Données de départ** : aides : `societeComplete()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->seConnecter($societe->proprietaire)`.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** :
@@ -87,8 +87,8 @@
 
 - **Ligne** : 22
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 26
+- **Clé** : à reprendre par le module 26
 - **Données de départ** : aides : `societeComplete()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->seConnecter($societe->administrateur)`.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** :
@@ -165,8 +165,8 @@
 
 - **Ligne** : 31
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 26
+- **Clé** : à reprendre par le module 26
 - **Données de départ** : aides : `societeComplete()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->seConnecter($societe->administrateurVendeur)`.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** :

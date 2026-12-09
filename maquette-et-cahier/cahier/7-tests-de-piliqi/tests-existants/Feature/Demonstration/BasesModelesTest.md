@@ -1,7 +1,7 @@
 # `tests/Feature/Demonstration/BasesModelesTest.php`
 
 - **Sort du fichier** : retirer
-- **Module** : 19 (3)
+- **Module** : 26 (3)
 - **Objet** : Site de démonstration (copies, bases modèles, lien, messages signés) : supprimé par le premier lot.
 - **Tests** : 3 ; **assertions** (développées dans les aides) : 131 ; sorts : retirer 3
 
@@ -9,7 +9,7 @@
 
 - **Ligne** : 49
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
@@ -71,7 +71,7 @@
 
 - **Ligne** : 96
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
@@ -127,7 +127,7 @@
 
 - **Ligne** : 115
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.

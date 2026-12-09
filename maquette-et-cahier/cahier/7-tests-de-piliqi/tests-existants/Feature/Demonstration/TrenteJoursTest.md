@@ -1,7 +1,7 @@
 # `tests/Feature/Demonstration/TrenteJoursTest.php`
 
 - **Sort du fichier** : retirer
-- **Module** : 19 (2)
+- **Module** : 26 (2)
 - **Objet** : Site de démonstration (copies, bases modèles, lien, messages signés) : supprimé par le premier lot.
 - **Tests** : 2 ; **assertions** (développées dans les aides) : 22 ; sorts : retirer 2
 
@@ -9,7 +9,7 @@
 
 - **Ligne** : 49
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp, DataProvider ; aides : `proprietaireDe()`, `ouvrirUneSociete()` ; horloge : `$this->travelTo($creation)` ; `$this->travelTo($fin->subSecond())` ; `$this->travelTo($fin)` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(DemanderUneDemonstrationAction::class)` ; `->handle($proprietaire, null, null)` ; `$this->artisan('demonstration:marquer-les-fins')` ; `app(TenantContext::class)` ; `app(CarteDeLaDemonstration::class)`.
@@ -40,7 +40,7 @@
 
 - **Ligne** : 79
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; aides : `inscrireUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-16 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(DemanderUneDemonstrationAction::class)` ; `->handle($societe->proprietaire()->firstOrFail(), null, null)` ; `app(TenantContext::class)` ; `$this->saisirLeCodeDuCourrier($societe)`.

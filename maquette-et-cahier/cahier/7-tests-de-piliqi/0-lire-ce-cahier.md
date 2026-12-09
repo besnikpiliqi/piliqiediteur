@@ -32,7 +32,14 @@ code qu'ils protègent. Un test qu'aucune entrée ne décrit ne s'écrit pas : l
 | `module-16-production-comptable-1.md` | module 16 : dossiers et exercices, plan comptable, saisie, collecte, lettrage, éditions | quand le module 16 est conçu |
 | `module-17-production-comptable-2.md` | module 17 : TVA du dossier, immobilisations, inventaire, révision, clôture, FEC, liasse, plaquette, greffe, gestion du cabinet | quand le module 17 est conçu |
 | `module-18-autres-missions.md` | module 18 : social et paie, juridique, conseil, fiscalité du dirigeant, missions et secteurs particuliers | quand le module 18 est conçu |
-| `module-19-ecrans-communs.md` | module 19 : stock avancé, pièces jointes, données personnelles, API, intégrations, abonnements, administration de l'éditeur, matrice des écrans, démonstration publique | quand le module 19 est conçu |
+| `module-19-stock-avance.md` | module 19 : fiches de comptage et de casse, catégories, unités, import d'un catalogue et d'un inventaire d'ouverture, cession d'un établissement | quand le module 19 est conçu |
+| `module-20-pieces-jointes-et-contacts.md` | module 20 : pièces jointes isolées par établissement, contacts des clients et des fournisseurs, coordonnées bancaires des fournisseurs | quand le module 20 est conçu |
+| `module-21-donnees-personnelles.md` | module 21 : export et anonymisation d'un client, effacements à leur échéance, inscriptions jamais validées, démonstration sans traceur | quand le module 21 est conçu |
+| `module-22-api-et-webhooks.md` | module 22 : jetons et ressources de l'API v1, limitation de débit, pagination, webhooks signés | quand le module 22 est conçu |
+| `module-23-integrations-et-paiement-en-ligne.md` | module 23 : paiement en ligne d'une facture, outils comptables et outils du client | quand le module 23 est conçu |
+| `module-24-abonnements.md` | module 24 : plans, abonnements, factures et paiements de l'éditeur, suspension, résiliation et réactivation | quand le module 24 est conçu |
+| `module-25-administration-de-l-editeur.md` | module 25 : opérateurs, écrans des procédures de l'éditeur, ouvertures d'un établissement, récupération de la propriété, attestations, statistiques, journaux du système | quand le module 25 est conçu |
+| `module-26-ecrans-communs.md` | module 26 : écrans communs, matrice des écrans, démonstration publique, contrôle final | quand le module 26 est conçu |
 | `tests-existants/` | l'état des lieux des tests du PILIQI existant (`tests/`) : un fichier par fichier de `tests/`, au chemin miroir ; pour chaque test, son sort (garder, adapter, remplacer, retirer), son module, sa clé dans ce cahier et toutes ses assertions ; la méthode et les totaux dans `tests-existants/0-index.md` | maintenant (décision de l'éditeur du 08/12/2026), tenu à jour par chaque module |
 
 Chaque module de la maquette (`PLAN-BASE-DANS-LE-NAVIGATEUR.md`, partie 2) écrit son fichier quand il est conçu, dans
@@ -181,7 +188,7 @@ quand :
    « Sort du fichier », ou un fichier de `tests-existants/` ne désigne aucun fichier de `tests/` ;
 2. un test n'a pas d'entrée, en a deux, ou une entrée désigne un test qui n'existe pas (ou s'écrit `## `nom`` pour un
    test Pest, `## « description »` pour une méthode PHPUnit) ;
-3. une entrée n'a pas de sort (garder, adapter, remplacer, retirer), de module (1 à 19, ou « tests généraux ») ou de
+3. une entrée n'a pas de sort (garder, adapter, remplacer, retirer), de module (1 à 26, ou « tests généraux ») ou de
    clé ;
 4. une entrée « garder », « adapter » ou « remplacer » d'un module dont le fichier est écrit (aujourd'hui le module 1,
    et les tests généraux) cite une clé qui n'est pas une entrée de ce fichier ; pour un module dont le fichier attend,

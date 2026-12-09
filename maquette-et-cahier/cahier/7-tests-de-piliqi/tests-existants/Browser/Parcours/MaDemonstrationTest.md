@@ -1,7 +1,7 @@
 # `tests/Browser/Parcours/MaDemonstrationTest.php`
 
 - **Sort du fichier** : retirer
-- **Module** : 19 (6)
+- **Module** : 26 (6)
 - **Objet** : Parcours « Ma démonstration » du site de démonstration : supprimé avec le site.
 - **Tests** : 6 ; **assertions** (développées dans les aides) : 171 ; sorts : retirer 6
 
@@ -9,7 +9,7 @@
 
 - **Ligne** : 34
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : beforeEach ; aides : `ouvrirUneSociete()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->seConnecter($societe->proprietaire()->firstOrFail(), 'password', panneau: 'societe')`.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
@@ -53,7 +53,7 @@
 
 - **Ligne** : 49
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : beforeEach ; aides : `ouvrirUneSociete()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->seConnecter($proprietaire, 'password', panneau: 'societe')`.
 - **Geste** : `app(DemanderUneDemonstrationAction::class)` ; `->handle($proprietaire, null, null)` ; `app(TenantContext::class)`.
@@ -100,7 +100,7 @@
 
 - **Ligne** : 71
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : beforeEach ; aides : `ouvrirUneSociete()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->seConnecter($proprietaire, 'password', panneau: 'societe')`.
 - **Geste** : `app(DemanderUneDemonstrationAction::class)` ; `->handle($proprietaire, null, null)` ; `app(TenantContext::class)`.
@@ -138,7 +138,7 @@
 
 - **Ligne** : 87
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : beforeEach ; aides : `ouvrirUneSociete()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->seConnecter($proprietaire, 'password', panneau: 'societe')`.
 - **Geste** : `app(DemanderUneDemonstrationAction::class)` ; `->handle($proprietaire, null, null)` ; `app(TenantContext::class)`.
@@ -174,7 +174,7 @@
 
 - **Ligne** : 111
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : beforeEach ; aides : `ouvrirUnCabinet()`, `proprietaireDuCabinet()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->seConnecter($this->proprietaireDuCabinet($cabinet), panneau: 'cabinet')`.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
@@ -215,7 +215,7 @@
 
 - **Ligne** : 124
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : beforeEach ; aides : `ouvrirUneSociete()`, `administrateur()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->seConnecter($this->administrateur($magasin), panneau: 'societe')` ; `$this->seConnecter($proprietaire, 'password', onglet: $onglet, panneau: 'societe')`.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.

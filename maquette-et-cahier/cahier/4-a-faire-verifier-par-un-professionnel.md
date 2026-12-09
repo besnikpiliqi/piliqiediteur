@@ -1907,6 +1907,289 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 09/12/2026 (second contrôle de la correction 3 du module 1). Maquette à mettre à jour (création et fiche d'un établissement en diffusion partielle) ; réponse en attente.
 
+## ST1 · Casse, perte, vol et manquants d'inventaire
+
+**Question.** Quand le stock d'un établissement diminue sans vente (casse, perte, vol, manquant constaté à l'inventaire), que devient la TVA déduite à l'achat, et que fait PILIQI pour l'inventaire de l'entreprise ?
+
+**Décision de Claude : la TVA déduite sur un bien disparu se reverse, sauf destruction justifiée et vol prouvé par une plainte.** Chaque écart passe par une fiche de comptage ou de casse, numérotée, avec son motif, et PILIQI rappelle l'inventaire de fin d'exercice.
+
+**Pourquoi**
+
+- Un bien qui disparaît sans être vendu ne sert plus à une opération taxée : la déduction faite à son achat se régularise.
+- L'administration admet qu'une destruction justifiée (accidentelle et prouvée, ou volontaire et traduite en comptabilité) et un vol prouvé (plainte pour vol ou pour abus de confiance) n'entraînent pas de régularisation ; une simple disparition, dont ni la réalité ni le montant ne sont démontrés, en entraîne une.
+- Tout commerçant fait au moins une fois tous les douze mois l'inventaire de ses biens ; le stock du grand livre doit pouvoir se comparer à ce qui est compté.
+
+**Ce que PILIQI fait**
+
+1. Un manquant d'une fiche de comptage, une casse « perte », ou un vol sans référence de plainte donne, ligne par ligne, une TVA à reverser : quantité manquante × coût moyen HT × taux de TVA du produit, arrondie une fois au centime ; la fiche en garde la somme. C'est la TVA entière, même dans une société mixte : PILIQI déduit en entier la TVA d'une facture d'achat, que le prorata ne touche pas (il ne vise que les lignes de charges, `charges-et-tva.md`, « Société mixte »), et reverse ce qu'il a déduit.
+2. Une casse « destruction », avec son motif écrit qui dit la preuve que l'entreprise garde, et un vol avec la référence de sa plainte ne donnent aucune TVA à reverser.
+3. La TVA de la période additionne la TVA à reverser des fiches validées dans la période, à la ligne « TVA antérieurement déduite à reverser » de la CA3 ; rien dans une société en franchise ou en activité exonérée, ni pour un établissement hors des territoires de la TVA.
+4. Toute correction du stock à la main passe par une fiche numérotée de l'établissement, validée par le propriétaire, un responsable ou un compte qui a la case « ajuster le stock » ; le grand livre reste en ajout seul.
+5. L'« À faire » d'un établissement suivi en stock qui n'a validé aucune fiche de comptage depuis douze mois rappelle l'inventaire de fin d'exercice ; rien ne se bloque.
+6. Règles : `achats-et-stock.md` (fiches de comptage et de casse, à écrire avec le module 19 de la maquette), `charges-et-tva.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- BOI-TVA-DED-60-30 (régularisations sur les biens autres que les immobilisations : destruction justifiée, vol prouvé par une plainte pour vol ou pour abus de confiance déposée auprès du procureur de la République, simple disparition), version du 26/08/2020, lue par un résumé ; à relire dans sa version en vigueur.
+- Ancien CGI, annexe II, art. 207, repris au CIBS par la recodification de la TVA : article à confirmer.
+- Notice de la CA3 (3310-CA3-SD) : ligne 15 « TVA antérieurement déduite à reverser », numérotation à relire dans la notice de 2027.
+- C. com. L. 123-12, alinéa 2 : inventaire au moins une fois tous les douze mois.
+
+**Questions au professionnel**
+
+- Le motif écrit d'une destruction suffit-il dans PILIQI, ou faut-il y joindre une pièce (procès-verbal, attestation d'un prestataire de destruction) ?
+- Le coût moyen pondéré HT est-il la bonne base, plutôt que le prix d'achat du dernier lot ?
+- Une société mixte qui revend des marchandises dans des ventes exonérées sans droit à déduction devrait-elle passer ses achats de marchandises, et donc ses manquants, par le prorata ? PILIQI ne le fait pas : il déduit et reverse la TVA entière d'une facture d'achat.
+
+**État.** Décision prise le 09/12/2026 (module 19 de la maquette). Maquette à mettre à jour. Réponse d'un professionnel : en attente.
+
+## DP1 · Export et anonymisation des données d'un client
+
+**Question.** Quand un client d'un établissement demande l'accès à ses données, leur portabilité ou leur effacement, qui répond, dans quel délai, et que peut-on effacer alors que les factures se gardent 10 ans ?
+
+**Décision de Claude : la société répond, comme responsable du traitement ; PILIQI, son sous-traitant, lui donne l'export et l'anonymisation de la fiche, sans jamais toucher aux documents émis.** La demande se fait dans le mois.
+
+**Pourquoi**
+
+- La société choisit pourquoi et comment elle traite les données de ses clients ; PILIQI les traite pour elle, sur ses instructions, et l'aide à répondre aux demandes des personnes.
+- La personne a droit d'accès à ses données, à la portabilité de ce qu'elle a fourni, et à leur effacement, sauf quand la loi oblige à les garder ou qu'elles servent à exercer ou à défendre un droit en justice.
+- Les factures et les autres pièces comptables se gardent 10 ans : leurs mentions ne s'effacent pas.
+- Une facture due ou un devis en cours justifient de garder la fiche jusqu'à leur fin.
+
+**Ce que PILIQI fait**
+
+1. La demande se note dans l'établissement du client, par le propriétaire ou un responsable, avec sa réception et son échéance un mois plus tard, de date à date (le dernier jour du mois quand la date n'existe pas : une demande reçue le 2027-01-31 a son échéance le 2027-02-28) ; l'« À faire » la montre à moins de huit jours de son échéance ; la société la fait, ou la refuse avec un motif.
+2. Export : un ZIP (JSON et CSV) qui contient la fiche, ses contacts, les pièces jointes de la fiche et la liste des documents émis avec leurs PDF, de ce seul établissement ; gardé 7 jours, puis effacé.
+3. Anonymisation, avec le mot de passe redemandé : refusée tant que le client a une facture due, un devis en cours ou un document en brouillon ; la fiche devient « Client anonymisé », ne se modifie plus et ne se choisit plus ; ses contacts et les fichiers des pièces jointes de sa fiche s'effacent ; les documents émis gardent leurs mentions, conservés comme documents légaux.
+4. Un outil que la société branche par l'API ou les webhooks reçoit ses données sur son instruction, dans la portée qu'elle lui ouvre.
+5. Une demande qui vise toute la société se répète dans chaque établissement où la personne est cliente ; une recherche dans toute la société, pour le propriétaire seul, est proposée à `isolation-et-lectures.md`.
+6. Règles : `catalogue.md` (fiche anonymisée, à écrire avec le module 21 de la maquette), `caisse-et-clotures.md` (« Conservation et effacements »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- RGPD, art. 4.7 et 4.8 (responsable du traitement, sous-traitant), 28.3.a (instructions documentées) et 28.3.e (aide au responsable pour répondre aux demandes), 12.3 (un mois, prolongeable de deux mois), 15 (accès), 17 (effacement), 17.3.b (obligation légale) et 17.3.e (droits en justice), 20 (portabilité).
+- C. com. L. 123-22 : documents comptables et pièces justificatives gardés 10 ans ; LPF L. 102 B.
+
+**Questions au professionnel**
+
+- L'anonymisation de la fiche, les documents émis restant intacts, répond-elle à une demande d'effacement ?
+- Refuser l'anonymisation tant qu'une facture est due est-il justifié ?
+- Le délai d'un mois se compte-t-il ainsi, de date à date ?
+
+**État.** Décision prise le 09/12/2026 (module 21 de la maquette). Maquette à mettre à jour. Réponse d'un professionnel : en attente.
+
+## DP2 · Durée de conservation des fiches clients
+
+**Question.** Combien de temps une fiche client sans document se garde-t-elle, et PILIQI doit-il l'effacer lui-même ?
+
+**Décision de Claude : PILIQI n'efface aucune fiche de lui-même ; une fiche sans aucun document depuis trois ans s'annonce dans l'« À faire », avec l'anonymisation proposée.** La société décide.
+
+**Pourquoi**
+
+- Les données ne se gardent pas plus longtemps que nécessaire.
+- La CNIL retient, pour la gestion commerciale, trois ans à compter de la collecte ou du dernier contact pour un prospect, et trois ans après la fin de la relation pour un client, à des fins de prospection ; c'est un repère que la société adapte à son activité.
+- Une fiche liée à un document émis se garde avec lui ; seule la société sait si la relation continue.
+- Une purge automatique effacerait une fiche dont la société a encore besoin.
+
+**Ce que PILIQI fait**
+
+1. Une fiche client qui n'a aucun document (devis, facture, avoir, ticket à son nom) depuis trois ans, ou aucun depuis sa création il y a trois ans, s'affiche dans l'« À faire » du propriétaire et du responsable de son établissement, avec l'anonymisation proposée (DP1).
+2. Rien ne s'efface sans le geste de la société.
+3. La page « Conservation » de l'espace de la société montre les durées : opérations 10 ans, journal des accès 5 ans, données de vérification 5 ans après la fin de la relation (S161).
+4. Règles : `catalogue.md`, `caisse-et-clotures.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- RGPD, art. 5.1.e (limitation de la conservation).
+- CNIL, délibération n° 2021-131 du 23 septembre 2021, référentiel relatif aux traitements de données mis en œuvre aux fins de gestion des activités commerciales : repère non contraignant, lu par des résumés.
+
+**Questions au professionnel**
+
+- Une alerte, sans effacement, suffit-elle, la société restant responsable de ses durées ?
+- Trois ans est-il le bon seuil pour un client sans document ?
+
+**État.** Décision prise le 09/12/2026 (module 21 de la maquette). Maquette à mettre à jour. Réponse d'un professionnel : en attente.
+
+## DP3 · Inscriptions jamais validées
+
+**Question.** Une société qui s'inscrit sans jamais être validée (courrier jamais reçu, refus, abandon, inscription close par l'éditeur) : que garde PILIQI, et combien de temps ?
+
+**Décision de Claude : à la clôture de l'inscription, PILIQI garde la ligne de la société close (SIREN, dates, motif de la clôture), sans aucune donnée de personne ; les données personnelles de ses comptes se gardent 5 ans après la clôture, puis s'effacent.**
+
+**Pourquoi**
+
+- Une inscription refusée ou abandonnée peut cacher une tentative de prendre le SIREN d'un autre : l'éditeur doit pouvoir répondre à une contestation ou à une plainte.
+- Le délai de droit commun pour agir est de cinq ans.
+- Au-delà, rien ne justifie de garder les données de personnes avec qui aucune relation n'a commencé.
+- Le SIREN seul garde la preuve de la clôture ; pour un entrepreneur individuel, il se garde au titre de la défense des droits de l'éditeur, sans nom ni adresse.
+
+**Ce que PILIQI fait**
+
+1. Les pièces de la vérification s'effacent dès la décision et les demandes d'inscription non confirmées à leur terme, comme la liste fermée le dit déjà.
+2. Cinq ans après la clôture de l'inscription, au calendrier du siège, jamais la veille, le planificateur efface les données personnelles de ses comptes (nom, e-mail, téléphone, identifiant) : une inscription close le 2027-03-01 les perd le 2032-03-01.
+3. La ligne de la société close reste, avec son SIREN, ses dates et le motif de la clôture.
+4. Règles : `societe-et-etablissements.md` (à écrire avec le module 21 de la maquette), `caisse-et-clotures.md` (liste fermée des effacements, à compléter).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- C. civ. art. 2224 (prescription de cinq ans).
+- RGPD, art. 5.1.e, 6.1.f (intérêt légitime) et 17.3.e (droits en justice).
+
+**Questions au professionnel**
+
+- Cinq ans sont-ils proportionnés pour une inscription abandonnée sans aucun soupçon ?
+- Garder le SIREN d'un entrepreneur individuel, sans son nom, est-il admis ?
+
+**État.** Décision prise le 09/12/2026 (module 21 de la maquette). Maquette à mettre à jour. Réponse d'un professionnel : en attente.
+
+## PE1 · Paiement en ligne d'une facture
+
+**Question.** Quand un client paie une facture en ligne, qui reçoit l'argent, au nom de qui PILIQI inscrit-il l'encaissement, quand la TVA devient-elle exigible, et que faire d'une contestation par la banque du client ?
+
+**Décision de Claude, d'après les réponses de l'éditeur du 09/12/2026 : PILIQI est un prestataire technique qui n'entre jamais en possession des fonds ; il inscrit l'encaissement au nom de l'établissement, sans vendeur, dès que le prestataire le confirme ; la TVA exigible d'une prestation naît à cette confirmation ; une contestation se contre-passe.**
+
+**Pourquoi**
+
+- Recevoir des fonds pour le compte d'un tiers est un service de paiement réservé aux établissements agréés ; un prestataire technique qui n'entre jamais en possession des fonds en est exclu. L'argent va donc du client au compte de l'entreprise chez un prestataire agréé, jamais à l'éditeur (décision de l'éditeur du 02/11/2026).
+- Un paiement par carte confirmé par le prestataire est un encaissement acquis, comme un paiement par carte au comptoir.
+- Pour une prestation de services, la TVA est exigible à l'encaissement (S19).
+- Une facture émise ne change jamais et rien n'est remboursé : une contestation annule l'encaissement, et la facture redevient due.
+
+**Ce que PILIQI fait**
+
+1. Le propriétaire ouvre le compte de l'établissement chez le prestataire, au nom de l'entreprise ; l'argent y arrive directement ; les frais du prestataire sont facturés par lui à l'entreprise, qui les enregistre comme une charge ; PILIQI ne retient rien sur l'encaissement.
+2. Un lien de paiement se crée sur une facture émise, pour son reste dû, un seul ouvert à la fois ; un devis se transforme d'abord en facture.
+3. À la notification signée du prestataire, PILIQI inscrit l'encaissement du mode « Paiement en ligne », au nom de l'établissement, sans vendeur, dans la caisse sécurisée, avec sa TVA exigible répartie comme tout encaissement (S19, S20), au jour de la confirmation au calendrier de l'établissement ; la clôture du jour le montre à part ; aucune caisse personnelle ne le compte.
+4. Une notification rejouée ne fait rien de plus ; une notification dont la signature est fausse ne fait rien.
+5. Une contestation : la contre-passation de l'encaissement et de sa TVA exigible, au jour de la contestation, sur la déclaration en cours ; la facture redevient due ; rien n'est remboursé.
+6. Un client qui paie en ligne un reste dû déjà payé au comptoir : le surplus devient son crédit.
+7. Règles : `paiements-et-avoirs.md`, `caisse-et-clotures.md`, `documents-de-vente.md`, `comptes-et-equipe.md` (à écrire avec le module 23 de la maquette), `tva-exigible-et-regimes.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Directive (UE) 2015/2366 (DSP2), art. 3, j) : exclusion des prestataires de services techniques qui n'entrent à aucun moment en possession des fonds ; CMF L. 314-1 (services de paiement) et L. 521-1 et suivants (établissements de paiement) : transposition à confirmer.
+- Ancien CGI art. 269, 2, c (exigibilité des prestations de services à l'encaissement), repris au CIBS ; BOI-TVA-BASE-20-20 (encaissement : espèces, virement à l'inscription au compte du fournisseur, chèque à sa remise) ; le paiement par carte n'y est pas traité dans ce qui a été lu.
+
+**Questions au professionnel**
+
+- La date de l'encaissement d'un paiement par carte en ligne est-elle celle de la confirmation du prestataire, ou celle où les fonds arrivent sur le compte de l'entreprise chez lui ?
+- La contre-passation d'une contestation minore-t-elle la TVA de la période de la contestation ?
+- PILIQI reste-t-il hors des services de paiement quand il crée les liens et reçoit les notifications ?
+
+**État.** Décision prise le 09/12/2026 (module 23 de la maquette), sur les réponses de l'éditeur du même jour. Maquette à mettre à jour. Réponse d'un professionnel : en attente.
+
+## AB1 · Les factures de l'éditeur
+
+**Question.** Comment l'éditeur facture-t-il l'abonnement des sociétés : numérotation, mentions, TVA selon le territoire du client, retard de paiement, facture électronique, conservation ?
+
+**Décision de Claude : l'éditeur émet chaque mois une facture par société, dans une série propre à la société, figée à l'émission et corrigée par un avoir, avec les mentions d'une facture entre professionnels ; la TVA suit le territoire du siège du client ; la facture passe par la plateforme agréée de l'éditeur et se garde 10 ans.**
+
+**Pourquoi**
+
+- Une numérotation chronologique et continue peut se tenir en plusieurs séries, chacune continue ; une série par société évite qu'un numéro dise le nombre des autres clients de l'éditeur, que l'isolation des sociétés interdit de révéler.
+- Une facture entre professionnels porte les mentions du droit commercial et du droit fiscal, dont l'échéance, les pénalités de retard et l'indemnité forfaitaire de 40 € pour frais de recouvrement.
+- Une prestation de services entre assujettis s'impose là où le client est établi : TVA française en métropole et en Corse ; en Guadeloupe, en Martinique et à La Réunion, la taxe due par le client établi, qui l'autoliquide ; aucune en Guyane, à Mayotte et dans les collectivités d'outre-mer.
+- L'éditeur, comme toute entreprise, émet ses factures entre assujettis établis en France par une plateforme agréée au plus tard le 1er septembre 2027.
+
+**Ce que PILIQI fait**
+
+1. Chaque société facturée a sa série, au préfixe tiré au hasard, qui ne dit rien de l'ordre ni du nombre des inscriptions ; les numéros s'y suivent sans trou, jamais redonnés.
+2. Le premier jour du mois, au calendrier de Paris, pour le mois écoulé : une ligne par établissement, prix mensuel HT × jours ouverts ÷ jours du mois, arrondi une fois au centime ; TVA de la ligne au taux du territoire du siège du client (20 % en métropole et en Corse), arrondie une fois ; aucune TVA, avec sa mention, ailleurs.
+3. Destinataire figé à l'émission (dénomination, SIREN, numéro de TVA, adresse du siège) ; mentions d'une facture entre professionnels, catégorie de l'opération (prestation de services), échéance au jour du prélèvement, taux des pénalités de retard (taux de la Banque centrale européenne majoré de 10 points), indemnité forfaitaire de 40 €, aucun escompte.
+4. La facture émise ne change plus ; un avoir la corrige.
+5. Dépôt sur la plateforme agréée de l'éditeur ; lisible par le propriétaire et l'administrateur de tous les établissements de la société ; gardée 10 ans, même après le départ de la société (S11).
+6. Règles : `societe-et-etablissements.md` (abonnement, à écrire avec le module 24 de la maquette), `facture-electronique.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CIBS, mentions et numérotation des factures (anciens CGI 289 et ann. II, 242 nonies A) ; BOI-TVA-DECLA-30-20-20 (séries distinctes de numérotation) : articles et paragraphes à confirmer.
+- C. com. L. 441-9 (mentions), L. 441-10 (délais, pénalités de retard), D. 441-5 (indemnité de 40 €).
+- Anciens CGI 259 (lieu des prestations de services entre assujettis), 283, 2 (autoliquidation) et 294 (départements d'outre-mer), repris au CIBS ; BOI-TVA-GEO : à confirmer pour les départements d'outre-mer.
+- Ordonnance n° 2021-1190 et loi de finances pour 2024 (calendrier de la facture électronique : réception par toutes les entreprises au 1er septembre 2026, émission par les petites et moyennes entreprises au 1er septembre 2027).
+- C. com. L. 123-22 (10 ans).
+
+**Questions au professionnel**
+
+- Pour un client établi en Guadeloupe, en Martinique ou à La Réunion, l'éditeur établi en métropole facture-t-il sans TVA, le client l'autoliquidant ?
+- Une série par société est-elle admise ?
+- Quelle mention exacte porte la facture d'un client de Saint-Martin, de Saint-Barthélemy ou de Saint-Pierre-et-Miquelon ?
+
+**État.** Décision prise le 09/12/2026 (module 24 de la maquette). Maquette à mettre à jour. Réponse d'un professionnel : en attente.
+
+## AD1 · Accès de l'éditeur aux données d'un établissement
+
+**Question.** Quand et comment l'éditeur peut-il lire les données d'un établissement, et combien de temps garde-t-il ses journaux techniques ?
+
+**Décision de Claude : l'éditeur, sous-traitant de chaque société, ne lit les données d'un établissement que par une ouverture explicite, motivée, bornée à 24 heures, en lecture seule, inscrite à son journal et visible du propriétaire.** Ses journaux système, sans donnée personnelle, se gardent un an.
+
+**Pourquoi**
+
+- Le sous-traitant ne traite les données que sur instruction documentée du responsable du traitement, sauf obligation légale ; les personnes autorisées sont tenues à la confidentialité.
+- La sécurité du traitement demande de limiter et de tracer les accès.
+- Le propriétaire doit pouvoir vérifier qui a lu les données de son établissement.
+- La CNIL recommande de garder les journaux techniques de six mois à un an.
+
+**Ce que PILIQI fait**
+
+1. Une ouverture naît de la demande du propriétaire (« Assistance de PILIQI »), d'un incident de sécurité ou d'une réquisition de l'autorité ; elle a son motif écrit, son opérateur, et se ferme au plus tard 24 heures après son ouverture.
+2. Pendant l'ouverture, l'opérateur qui l'a ouverte lit l'établissement en lecture seule ; chaque page lue s'inscrit à `journal_editeur` ; hors d'une ouverture en cours, rien ne se lit.
+3. Le propriétaire voit chaque ouverture, en cours ou passée, et la ferme lui-même.
+4. Les lectures de l'éditeur hors d'un établissement (sociétés, établissements, comptes, abonnements, statistiques agrégées sans nom) sont limitées aux champs nécessaires, jamais un secret.
+5. Les journaux système (vérification de la nuit, caisse, planificateur, files) ne contiennent aucune donnée personnelle et s'effacent un an après leur écriture.
+6. Règles : `isolation-et-lectures.md` (lectures de l'éditeur, à écrire avec le module 25 de la maquette), `comptes-et-equipe.md`, `caisse-et-clotures.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- RGPD, art. 28.3.a (instructions documentées, sauf obligation légale), 28.3.b (confidentialité), 29 et 32 (sécurité, traçabilité).
+- CNIL, recommandation relative à la journalisation (délibération n° 2021-122 du 14 octobre 2021) : numéro et date à confirmer.
+- CPP art. 60-1 et 77-1-1 (réquisitions).
+
+**Questions au professionnel**
+
+- Une réquisition qui interdit d'informer la société oblige-t-elle à cacher l'ouverture au propriétaire ? PILIQI la montre toujours aujourd'hui.
+- Un an est-il la bonne durée pour les journaux système ?
+
+**État.** Décision prise le 09/12/2026 (module 25 de la maquette). Maquette à mettre à jour. Réponse d'un professionnel : en attente.
+
+## CS1 · Les écritures et l'export comptable de la société
+
+**Question.** Que contient l'export comptable que le propriétaire ou l'expert-comptable déclaré télécharge à l'étape 5 : est-ce le fichier des écritures comptables (FEC) que la société remet à l'administration, quelles colonnes, quel ordre, quels comptes pour la TVA d'une prestation encore impayée ?
+
+**Décision de Claude : PILIQI est l'application de gestion de la société ; il exporte les écritures de ses documents au format du FEC, pour la comptabilité générale tenue par le cabinet lié dans son dossier ou par l'expert-comptable de la société. Cet export n'est le FEC de la société que si elle n'a aucune autre écriture ; l'écran le dit.**
+
+**Pourquoi**
+
+- Le FEC contient toutes les écritures de l'exercice, y compris les à-nouveaux et les écritures d'inventaire (amortissements, dépréciations, stocks, provisions, régularisations) ; PILIQI ne les passe pas côté société (question à l'éditeur QE12 du plan de la maquette) : son export n'est donc pas, à lui seul, le FEC d'une société qui en a.
+- L'administration admet, dans le FEC, des écritures venues d'une application métier dont le détail reste dans cette application : PILIQI garde le détail de chaque document, et ses écritures sont une par document, jamais centralisées.
+- Quand une entreprise regroupe les comptabilités de plusieurs établissements, le fichier porte une 19e colonne, le code de l'établissement ; PILIQI tient des journaux par établissement.
+- Aucun compte du plan comptable général n'est réservé à la TVA collectée d'une prestation pas encore encaissée ; un sous-compte du compte 4458 (« Taxes sur le chiffre d'affaires à régulariser ou en attente ») la porte jusqu'à l'encaissement, où elle devient exigible.
+- Les documents comptables et les pièces justificatives se conservent dix ans.
+
+**Ce que PILIQI fait**
+
+1. Une écriture par document émis ou validé, calculée depuis ses montants enregistrés, sans aucun recalcul ni aucune centralisation ; journaux des ventes, des achats et charges, de la caisse par mode d'encaissement, par établissement, et de la banque et des charges de la société.
+2. Dans chaque journal, des numéros dans l'ordre d'inscription des documents, sans rupture ni inversion ; un document inscrit plus tard prend le numéro suivant sans changer les autres.
+3. Comptes du plan comptable général en vigueur (règlement ANC n° 2014-03, modifié en dernier par le n° 2022-06) : la TVA collectée par taux en `44571x` ; la TVA d'une prestation dont l'exigibilité suit l'encaissement en `44588`, « TVA collectée en attente d'encaissement » : la facture et l'avoir y portent leur TVA, et chaque événement de la répartition des encaissements (`tva-exigible-et-regimes.md`) en vire vers `44571x`, ou en ramène, exactement la TVA exigible qu'il a gardée, ce qui le solde quand les encaissements soldent la facture ; la TVA déductible en `44566` et `44562`.
+4. L'export : les 18 colonnes de l'article A. 47 A-1, une 19e, le code de l'établissement, pour une société qui en a plusieurs ; nom `<SIREN>FEC<AAAAMMJJ>.txt` ; noms des champs en première ligne ; séparateur tabulation ; dates `AAAAMMJJ` ; montants à la virgule ; un champ sans valeur reste vide ; aucun à-nouveau ni écriture d'inventaire ; contrôlé avant le téléchargement ; chaque export au journal d'audit de la société.
+5. L'écran de l'export dit qu'il contient les écritures des documents de PILIQI, sans à-nouveaux ni écritures d'inventaire, pour la comptabilité générale de la société ; pour un client lié, le FEC du dossier (module 17 de la maquette) est celui que la société remet.
+6. Les écritures se recalculent depuis des documents gardés dix ans, sans purge ; l'export refait d'un exercice clos est identique octet pour octet.
+7. Règles : `cabinets.md` (l'export reste au propriétaire et à l'expert-comptable déclaré), `tva-exigible-et-regimes.md` ; la règle de la comptabilité de la société, à écrire avec le module 11 de la maquette (seconde partie).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- BOI-CF-IOR-60-40-20 (version du 07/06/2017, en vigueur), lu le 09/12/2026 : § 40 (numérotation chronologique sans rupture ni inversion), § 50 (à-nouveaux et écritures d'inventaire dans le fichier), § 60 (pas d'écriture de centralisation), § 65 (écritures agrégées d'une application métier admises), § 70 (champ vide plutôt que zéro), § 100 (numérotation par fichier ou par journal), § 410 (19e colonne, code de l'établissement).
+- LPF, art. L. 47 A, I, et art. A. 47 A-1 (structure, nom du fichier, séparateurs) : le texte en vigueur n'a pas pu être lu sur Légifrance ce jour ; `cahier/1` § 17 en reprend le format, à relire.
+- Plan comptable général (règlement ANC n° 2014-03 modifié) : compte 4458 et ses sous-comptes, aucun sous-compte réservé à la TVA en attente d'encaissement (relu par des fiches de professionnels, à confirmer dans le texte de l'ANC).
+- C. com. L. 123-22 (dix ans), R. 123-173 (livre-journal, grand livre), relus par le BOFiP et des résumés.
+
+**Questions au professionnel**
+
+- Un expert-comptable qui reçoit l'export de PILIQI l'importe-t-il tel quel, avec la 19e colonne et les codes des journaux par établissement ?
+- Le sous-compte `44588` convient-il pour la TVA d'une prestation pas encore encaissée, ou faut-il un autre sous-compte de 4458 ?
+- Une société sans cabinet lié dont toute la comptabilité est dans PILIQI (aucune écriture d'inventaire) peut-elle remettre cet export comme son FEC ?
+
+**État.** Décision prise le 09/12/2026 (module 11 de la maquette, seconde partie). Maquette à mettre à jour. Réponse d'un professionnel : en attente.
+
 ## Tableau récapitulatif
 
 Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire qu'aucun professionnel n'a encore répondu ; la décision s'applique déjà.
@@ -1968,3 +2251,11 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R3 | Clôtures du mois et de l'exercice, grands totaux | Clôture signée de chaque mois et de chaque exercice ; grands totaux perpétuels, chacun à part | `caisse-et-clotures.md` | Décision prise le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R4 | CA3 déposées hors de PILIQI | Une société sans cabinet lié, un cabinet pour sa propre TVA compris, note chaque CA3 déposée, qui ancre la chaîne du crédit | `charges-et-tva.md`, `tva-exigible-et-regimes.md` | Décision prise le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R5 | Adresse d'un établissement en diffusion partielle | Voie et code postal obligatoires à la création et sur la fiche, le complément facultatif ; le recommandé part à l'adresse du registre national des entreprises | `societe-et-etablissements.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| ST1 | Casse, perte, vol et manquants d'inventaire | TVA déduite reversée, sauf destruction justifiée et vol avec plainte ; fiche numérotée avec son motif ; rappel de l'inventaire annuel | `achats-et-stock.md`, `charges-et-tva.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| DP1 | Export et anonymisation d'un client | La société répond dans le mois ; export du seul établissement ; anonymisation de la fiche, refusée tant qu'une facture est due, documents émis intacts | `catalogue.md`, `caisse-et-clotures.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| DP2 | Durée de conservation des fiches clients | Aucune purge automatique ; alerte d'une fiche sans document depuis trois ans | `catalogue.md`, `caisse-et-clotures.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| DP3 | Inscriptions jamais validées | Données des comptes effacées 5 ans après la clôture ; la société close gardée sans donnée de personne | `societe-et-etablissements.md`, `caisse-et-clotures.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| PE1 | Paiement en ligne d'une facture | PILIQI prestataire technique ; encaissement au nom de l'établissement, sans vendeur, à la confirmation ; contestation contre-passée | `paiements-et-avoirs.md`, `caisse-et-clotures.md`, `documents-de-vente.md`, `comptes-et-equipe.md`, `tva-exigible-et-regimes.md` | Décision prise le 09/12/2026, sur les réponses de l'éditeur ; maquette à mettre à jour ; réponse en attente |
+| AB1 | Les factures de l'éditeur | Série par société, facture figée et avoir, mentions entre professionnels, TVA selon le siège du client, plateforme agréée, 10 ans | `societe-et-etablissements.md`, `facture-electronique.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| AD1 | Accès de l'éditeur aux données d'un établissement | Ouverture motivée, 24 heures au plus, en lecture seule, journalisée, visible du propriétaire ; journaux système un an | `isolation-et-lectures.md`, `comptes-et-equipe.md`, `caisse-et-clotures.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| CS1 | Écritures et export comptable de la société | Écritures des documents de PILIQI, une par document ; export au format du FEC (19e colonne pour plusieurs établissements), sans à-nouveaux ni inventaire, pour la comptabilité générale tenue ailleurs ; TVA d'une prestation impayée en 44588 | `cabinets.md`, `tva-exigible-et-regimes.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |

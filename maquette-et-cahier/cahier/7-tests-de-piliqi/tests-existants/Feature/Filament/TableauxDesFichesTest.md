@@ -1,7 +1,7 @@
 # `tests/Feature/Filament/TableauxDesFichesTest.php`
 
 - **Sort du fichier** : adapter
-- **Module** : 19 (5)
+- **Module** : 26 (5)
 - **Objet** : Écrans communs (fenêtres de sélection, liens, tableaux des fiches).
 - **Tests** : 5 ; **assertions** (développées dans les aides) : 37 ; sorts : adapter 5
 
@@ -9,8 +9,8 @@
 
 - **Ligne** : 36
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 26
+- **Clé** : à reprendre par le module 26
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** :
@@ -28,8 +28,8 @@
 
 - **Ligne** : 47
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 26
+- **Clé** : à reprendre par le module 26
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `Livewire::test(ViewClotureCaisse::class, ['record' => $this->journeeDUnPaiementParCarte()->getRouteKey()])`.
 - **Ce qui change** :
@@ -51,8 +51,8 @@
 
 - **Ligne** : 64
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 26
+- **Clé** : à reprendre par le module 26
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `Livewire::test(ViewClotureCaisse::class, ['record' => $this->journeeDUnPaiementParCarte()->getRouteKey()])`.
 - **Ce qui change** :
@@ -73,8 +73,8 @@
 
 - **Ligne** : 79
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 26
+- **Clé** : à reprendre par le module 26
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `Livewire::test(ViewFacture::class, ['record' => $ticket->getRouteKey()])`.
 - **Ce qui change** :
@@ -99,8 +99,8 @@
 
 - **Ligne** : 97
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 26
+- **Clé** : à reprendre par le module 26
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(CloturerCaisseAction::class)` ; `->handle(self::auteur(), $ticket->magasin, Calendrier::deParis()->aujourdhui())` ; `Livewire::test(ViewClotureCaisse::class, ['record' => $cloture->getRouteKey()])`.
 - **Ce qui change** :

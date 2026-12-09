@@ -1,7 +1,7 @@
 # `tests/Feature/Demonstration/BilletEtPolitiqueDeContenuTest.php`
 
 - **Sort du fichier** : retirer
-- **Module** : 19 (2)
+- **Module** : 26 (2)
 - **Objet** : Site de démonstration (copies, bases modèles, lien, messages signés) : supprimé par le premier lot.
 - **Tests** : 2 ; **assertions** (développées dans les aides) : 24 ; sorts : retirer 2
 
@@ -9,7 +9,7 @@
 
 - **Ligne** : 32
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : aides : `proprietaireDe()`, `ouvrirUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-18 10:00:00'))` ; comptes : `$this->actingAs($proprietaire)`.
 - **Geste** : `$this->reglerLeSiteDeDemonstration()` ; `app(DemanderUneDemonstrationAction::class)` ; `->handle($proprietaire, null, null)` ; `app(TenantContext::class)`.
@@ -39,7 +39,7 @@
 
 - **Ligne** : 63
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : aides : `proprietaireDe()`, `ouvrirUneSociete()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->actingAs($proprietaire)`.
 - **Geste** : `$this->reglerLeSiteDeDemonstration()` ; `app(TenantContext::class)` ; `$this->get('/robots.txt')`.

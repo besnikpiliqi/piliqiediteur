@@ -1,7 +1,7 @@
 # `tests/Feature/Demonstration/LienDeLaDemonstrationTest.php`
 
 - **Sort du fichier** : retirer
-- **Module** : 19 (3)
+- **Module** : 26 (3)
 - **Objet** : Site de démonstration (copies, bases modèles, lien, messages signés) : supprimé par le premier lot.
 - **Tests** : 3 ; **assertions** (développées dans les aides) : 25 ; sorts : retirer 3
 
@@ -9,7 +9,7 @@
 
 - **Ligne** : 47
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; aides : `proprietaireDe()`, `ouvrirUneSociete()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(DemanderUneDemonstrationAction::class)` ; `->handle($proprietaire, $jeton, null)` ; `app(TenantContext::class)` ; `app(RenouvelerLeLienDeLaDemonstrationAction::class)` ; `->handle($proprietaire, 'password', (string) Str::uuid())`.
@@ -31,7 +31,7 @@
 
 - **Ligne** : 68
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()`, `proprietaireDe()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->actingAs($proprietaire)`.
 - **Geste** : `Livewire::test(MaDemonstration::class, ['societe' => $magasin->societe])` ; `->callAction('creer')` ; `->call('$refresh')` ; `->set(AjouterLesEnTetesDeSecurite::SANS_CACHE, true)` ; `(new AjouterLesEnTetesDeSecurite)` ; `->handle($requete, fn (): Response => new Response('ok'))`.
@@ -55,7 +55,7 @@
 
 - **Ligne** : 93
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; aides : `proprietaireDe()`, `ouvrirUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-18 10:00:00'))` ; `$this->travelTo(self::aParis('2026-11-18 '.$heure))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(DemanderUneDemonstrationAction::class)` ; `->handle($proprietaire, null, null)` ; `Artisan::call('queue:work', ['connection' => 'database', '--queue' => 'demonstration', '--once' => true, '--sleep' => 0, '--tries' => 3])`.

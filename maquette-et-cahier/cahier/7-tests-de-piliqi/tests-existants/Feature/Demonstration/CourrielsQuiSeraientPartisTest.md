@@ -1,7 +1,7 @@
 # `tests/Feature/Demonstration/CourrielsQuiSeraientPartisTest.php`
 
 - **Sort du fichier** : retirer
-- **Module** : 19 (7)
+- **Module** : 26 (7)
 - **Objet** : Site de démonstration (copies, bases modèles, lien, messages signés) : supprimé par le premier lot.
 - **Tests** : 7 ; **assertions** (développées dans les aides) : 66 ; sorts : retirer 7
 
@@ -9,7 +9,7 @@
 
 - **Ligne** : 36
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
@@ -30,7 +30,7 @@
 
 - **Ligne** : 50
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->envoyerDansLaCopie($copie, '000000109', 'Votre facture FAC-HAL-2026-000001', '<html><head><title>Facture</title></head><body><p>Bonjour</p><a …` ; `$this->changerPour($copie, $temoin, $nom)`.
@@ -68,7 +68,7 @@
 
 - **Ligne** : 84
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->envoyerDansLaCopie($cabinet, '000000125', 'Message du client du cabinet', '<p>Client</p>')` ; `$this->envoyerDansLaCopie($commerce, '000000109', 'Message des Halles', '<p>Halles</p>')` ; `$this->changerPour($cabinet, $temoinDuCabinet, 'Paul Lefèvre')` ; `$this->changerPour($commerce, $temoinDuCommerce, 'Inès Garcia')`.
@@ -100,7 +100,7 @@
 
 - **Ligne** : 109
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->envoyerDansLaCopie($copie, '000000117', 'Gros envoi', '<p>Gros</p>', 'gros.pdf', str_repeat('A', TransportDeLaDemonstration::TAILLE_MAXIMALE_D…`.
@@ -117,7 +117,7 @@
 
 - **Ligne** : 119
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(DeclarerSonExpertComptableAction::class)` ; `->handle($proprietaire, $societe, [ 'siren' => FauxRepertoireSirene::SIREN_CABINET, 'name' => 'Nadia Benali', 'email' => 'nadia.benali@cabinet.exempl…` ; `app(TenantContext::class)` ; `$this->changerPour($copie, $temoin, 'Inès Garcia')`.
@@ -141,7 +141,7 @@
 
 - **Ligne** : 149
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(TenantContext::class)` ; `app(InviterUneEntrepriseAction::class)` ; `->handle($cabinet->proprietaire()->firstOrFail(), $cabinet, '000000141', 'dirigeant@entreprise-invitee.exemple.test', $motDePasse)`.
@@ -162,7 +162,7 @@
 
 - **Ligne** : 170
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.

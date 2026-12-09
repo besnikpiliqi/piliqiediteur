@@ -1,7 +1,7 @@
 # `tests/Feature/Editeur/RevoquerSocieteTest.php`
 
 - **Sort du fichier** : adapter
-- **Module** : 19 (19)
+- **Module** : 25 (19)
 - **Objet** : Procédures de l'éditeur.
 - **Tests** : 19 ; **assertions** (développées dans les aides) : 235 ; sorts : adapter 11, garder 8
 
@@ -9,8 +9,8 @@
 
 - **Ligne** : 109
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()`, `inscrireUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun ; constantes lues : `JUSTIFICATION`, `PIECE`.
 - **Geste** : `app(RevoquerSocieteAction::class)` ; `->handle($societe, $this->editeur())` ; `->handle($enAttente, $this->editeur())` ; `->handle($societe, new InterventionDeLEditeur(self::JUSTIFICATION, self::PIECE, ['alice']))`.
 - **Ce qui change** :
@@ -45,8 +45,8 @@
 
 - **Ligne** : 140
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun ; constantes lues : `JUSTIFICATION`.
 - **Geste** : `$this->vendre($magasin)` ; `app(TenantContext::class)` ; `app(VerificateurIntegrite::class)`.
 - **Ce qui change** :
@@ -83,8 +83,8 @@
 
 - **Ligne** : 179
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(CreerEtablissementAction::class)` ; `->handle($proprietaire, $societe, ['nom' => 'Ouvert pendant la révocation', 'code' => null, 'email' => null, 'nic' => MagasinFactory::nicLibre($socie…` ; `app(RevoquerSocieteAction::class)` ; `->handle($societe->fresh(), $this->editeur())` ; `app(TenantContext::class)`.
 - **Ce qui change** :
@@ -107,8 +107,8 @@
 
 - **Ligne** : 213
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : `$this->actingAs($proprietaire)`.
 - **Geste** : `$this->vendre($magasin->fresh())` ; `app(ModifierIdentiteSocieteAction::class)` ; `->handle($proprietaire, $societe->fresh(), ['raison_sociale' => 'Nouveau nom'])`.
 - **Ce qui change** :
@@ -132,8 +132,8 @@
 
 - **Ligne** : 235
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()`, `inscrireUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->vendre($magasin)` ; `$this->saisirLeCodeDuCourrier($titulaire)` ; `app(TenantContext::class)` ; `app(CreerEtablissementAction::class)` ; `->handle($proprietaire, $titulaire->fresh(), ['nom' => 'Lyon Centre', 'code' => null, 'email' => null, 'nic' => substr((string) $magasin->siret, 9)])`.
 - **Ce qui change** :
@@ -156,8 +156,8 @@
 
 - **Ligne** : 260
 - **Sort** : garder
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `inscrireUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; `$this->travelTo(self::aParis('2019-03-04 10:00:00'))` ; `$this->travelTo(self::aParis('2024-03-05 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->saisirLeCodeDuCourrier($societe)` ; `app(RevoquerSocieteAction::class)` ; `->handle($societe->fresh(), $this->editeur())` ; `app(TenantContext::class)` ; `$this->artisan('app:purger-verifications')` ; `$this->artisan('app:purger-journal-audit')` ; `app(VerificateurJournalAudit::class)` ; `DB::table('societes')`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -188,8 +188,8 @@
 
 - **Ligne** : 297
 - **Sort** : garder
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `inscrireUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; `$this->travelTo(self::aParis('2014-03-04 10:00:00'))` ; `$this->travelTo(self::aParis('2025-03-05 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->saisirLeCodeDuCourrier($societe)` ; `$this->artisan('app:purger-verifications')` ; `$this->artisan('app:purger-journal-audit')` ; `app(TenantContext::class)` ; `DB::table('verifications_societe')`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -210,8 +210,8 @@
 
 - **Ligne** : 319
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()`, `administrateurPretAReprendre()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->demanderLaTransmission($this->proprietaireDe($magasin), $administrateur)` ; `app(TenantContext::class)`.
 - **Ce qui change** :
@@ -232,8 +232,8 @@
 
 - **Ligne** : 340
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUnCabinet()`, `ouvrirUneSociete()`, `lierLeCabinet()`, `proprietaireDe()`, `proprietaireDuCabinet()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->lierLeCabinet($cabinet, $premier)` ; `$this->lierLeCabinet($cabinet, $second)` ; `app(TenantContext::class)`.
 - **Ce qui change** :
@@ -259,8 +259,8 @@
 
 - **Ligne** : 368
 - **Sort** : garder
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUnCabinet()`, `ouvrirUneSociete()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(TenantContext::class)` ; `app(DesignerUnCabinetAction::class)` ; `->handle($this->proprietaireDe($designant), $designant->societe, $cabinet)` ; `$this->demanderLeRattachement($cabinet, $rattachee->societe, 'proprietaire@rattachee.test')` ; `$this->inviterUneEntreprise($cabinet, SocieteFactory::sirenFictif(), 'futur@client.test')`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -285,8 +285,8 @@
 
 - **Ligne** : 394
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUnCabinet()`, `ouvrirUneSociete()`, `lierLeCabinet()`, `proprietaireDuCabinet()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->lierLeCabinet($cabinet, $magasin)`.
 - **Ce qui change** :
@@ -310,8 +310,8 @@
 
 - **Ligne** : 417
 - **Sort** : garder
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUnCabinet()`, `ouvrirUneSociete()`, `lierLeCabinet()`, `mettreLaMessagerieEnPanne()`, `proprietaireDuCabinet()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->lierLeCabinet($cabinet, $premier)` ; `$this->lierLeCabinet($cabinet, $second)` ; `$this->demanderLeRattachement($cabinet, $rattachee->societe, 'proprietaire@rattachee.test')` ; `$this->inviterUneEntreprise($cabinet, SocieteFactory::sirenFictif(), 'futur@client.test')` ; `app(RevoquerSocieteAction::class)` ; `->handle($cabinet->fresh(), $this->editeur())`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -340,8 +340,8 @@
 
 - **Ligne** : 451
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUnCabinet()`, `ouvrirUneSociete()`, `lierLeCabinet()`, `mettreLaMessagerieEnPanne()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->lierLeCabinet($cabinet, $magasin)` ; `$this->vendre($magasin)` ; `app(RevoquerSocieteAction::class)` ; `->handle($magasin->societe->fresh(), $this->editeur())` ; `app(TenantContext::class)`.
 - **Ce qui change** :
@@ -365,8 +365,8 @@
 
 - **Ligne** : 477
 - **Sort** : garder
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUnCabinet()`, `lierLeCabinet()`, `ouvrirUneSociete()`, `proprietaireDuCabinet()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->lierLeCabinet($cabinet, $this->ouvrirUneSociete(['nom' => 'Première cliente']))` ; `$this->lierLeCabinet($cabinet, $this->ouvrirUneSociete(['nom' => 'Seconde cliente']))`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -408,8 +408,8 @@
 
 - **Ligne** : 519
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUnCabinet()`, `ouvrirUneSociete()`, `proprietaireDuCabinet()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->demanderLeRattachement($cabinet, $magasin->societe, 'proprietaire@usurpatrice.test')`.
 - **Ce qui change** :
@@ -430,8 +430,8 @@
 
 - **Ligne** : 537
 - **Sort** : garder
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUnCabinet()`, `ouvrirUneSociete()`, `lierLeCabinet()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun ; constantes lues : `JUSTIFICATION`.
 - **Geste** : `$this->lierLeCabinet($cabinet, $client)` ; `$this->lierLeCabinet($autreCabinet, $autreClient)`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -456,8 +456,8 @@
 
 - **Ligne** : 563
 - **Sort** : garder
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `inscrireUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; `$this->travelTo(self::aParis('2019-03-04 10:00:00'))` ; `$this->travelTo(self::aParis('2019-03-05 10:00:00'))` ; `$this->travelTo(self::aParis('2024-03-05 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->saisirLeCodeDuCourrier($societe)` ; `app(EnvoyerCodeDeConfirmationAction::class)` ; `$this->artisan('app:purger-verifications')`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -478,8 +478,8 @@
 
 - **Ligne** : 583
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; `$this->travelTo(self::aParis('2026-12-02 10:00:01'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(RevoquerSocieteAction::class)` ; `->handle($societe->fresh(), $this->editeur())` ; `app(TenantContext::class)`.
 - **Ce qui change** :
@@ -501,8 +501,8 @@
 
 - **Ligne** : 606
 - **Sort** : garder
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `inscrireUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->saisirLeCodeDuCourrier($societe)` ; `DB::table('societes')` ; `DB::table('journal_audit')` ; `DB::table('verifications_societe')`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.

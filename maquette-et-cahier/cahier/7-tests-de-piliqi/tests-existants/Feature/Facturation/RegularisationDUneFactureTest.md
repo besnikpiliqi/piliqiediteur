@@ -1,7 +1,7 @@
 # `tests/Feature/Facturation/RegularisationDUneFactureTest.php`
 
 - **Sort du fichier** : adapter
-- **Module** : 19 (41)
+- **Module** : 25 (41)
 - **Objet** : Régularisation après la correction du SIREN par l'éditeur.
 - **Tests** : 41 ; **assertions** (développées dans les aides) : 355 ; sorts : adapter 41
 
@@ -9,8 +9,8 @@
 
 - **Ligne** : 122
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `factureDUneSocieteCorrigee()`, `proprietaireDe()`, `responsableDeTest()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(FaireLAvoirDeRegularisationAction::class)` ; `->handle($this->proprietaireDe($magasin), $facture)` ; `app(EmettreLaFactureRectificativeAction::class)` ; `->handle(self::responsableDeTest($magasin), $facture->fresh())` ; `app(VerificateurIntegrite::class)`.
 - **Ce qui change** :
@@ -42,8 +42,8 @@
 
 - **Ligne** : 160
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `factureDUneSocieteCorrigee()`, `proprietaireDe()`, `responsableDeTest()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(FaireLAvoirDeRegularisationAction::class)` ; `->handle($this->proprietaireDe($magasin), $facture)` ; `app(EmettreLaFactureRectificativeAction::class)` ; `->handle(self::responsableDeTest($magasin), $facture->fresh())`.
 - **Ce qui change** :
@@ -62,8 +62,8 @@
 
 - **Ligne** : 179
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; fabriques : `Client (etranger)`, `Produit` ; aides : `magasinDeLyon()`, `facturer()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(MentionsFiscales::class)`.
 - **Ce qui change** :
@@ -85,8 +85,8 @@
 
 - **Ligne** : 216
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; fabriques : `Client (professionnel)` ; aides : `magasinDeLyon()`, `facturer()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(VerificateurIntegrite::class)`.
 - **Ce qui change** :
@@ -109,8 +109,8 @@
 
 - **Ligne** : 239
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `factureDUneSocieteCorrigee()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** :
@@ -130,8 +130,8 @@
 
 - **Ligne** : 257
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `factureDUneSocieteCorrigee()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** :
@@ -153,8 +153,8 @@
 
 - **Ligne** : 277
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `factureDUneSocieteCorrigee()`, `proprietaireDe()`, `responsableDeTest()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; `$this->travelTo(self::aParis('2026-11-02 09:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(FaireLAvoirDeRegularisationAction::class)` ; `->handle($this->proprietaireDe($magasin), $facture->fresh())` ; `app(EmettreLaFactureRectificativeAction::class)` ; `->handle(self::responsableDeTest($magasin), $facture->fresh())` ; `app(CloturerCaisseAction::class)` ; `->handle(self::responsableDeTest($magasin), $magasin->fresh(), '2026-11-02')` ; `app(EReportingDesParticuliers::class)`.
 - **Ce qui change** :
@@ -174,8 +174,8 @@
 
 - **Ligne** : 300
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; fabriques : `Client (professionnel)` ; aides : `magasinDeLyon()`, `facturer()`, `proprietaireDe()`, `responsableDeTest()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; `$this->travelTo(self::aParis('2026-11-02 10:05:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(TenantContext::class)` ; `->set($magasin->fresh())` ; `app(RegularisationDUneFacture::class)` ; `app(FaireLAvoirDeRegularisationAction::class)` ; `->handle($this->proprietaireDe($magasin), $nonDesignee->fresh())` ; `app(EmettreLaFactureRectificativeAction::class)` ; `->handle(self::responsableDeTest($magasin), $nonDesignee->fresh())`.
 - **Ce qui change** :
@@ -200,8 +200,8 @@
 
 - **Ligne** : 335
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `factureDUneSocieteCorrigee()`, `responsableDeTest()`, `membre()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `Livewire::test(ViewFacture::class, ['record' => $facture->getRouteKey()])` ; `Livewire::test(ViewFacture::class, ['record' => $rectificative->getRouteKey()])`.
 - **Ce qui change** :
@@ -224,8 +224,8 @@
 
 - **Ligne** : 359
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `factureDUneSocieteCorrigee()`, `responsableDeTest()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(EmettreLaFactureRectificativeAction::class)` ; `->handle($responsable, $facture->fresh())` ; `app(EnregistrerAvoirAction::class)` ; `->handle($responsable, $client, [['ligne_facture_id' => $facture->lignes()->sole()->id, 'quantite' => 1]], 'Retour')` ; `Livewire::test(ViewFacture::class, ['record' => $facture->getRouteKey()])` ; `Livewire::test(CreateAvoir::class)` ; `->fillForm(['recherche' => $facture->numero])` ; `->callFormComponentAction('recherche', 'chercher')` ….
 - **Ce qui change** :
@@ -250,8 +250,8 @@
 
 - **Ligne** : 384
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `factureDuMagasinDeLyon()`, `responsableDeTest()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(EnregistrerAvoirAction::class)` ; `->handle($responsable, $client, [['ligne_facture_id' => $facture->lignes()->sole()->id, 'quantite' => 1]], 'Retour')` ; `app(FaireLAvoirDeRegularisationAction::class)` ; `->handle($this->proprietaireDe($magasin), $facture->fresh())` ; `app(EmettreLaFactureRectificativeAction::class)` ; `->handle($responsable, $facture->fresh())`.
 - **Ce qui change** :
@@ -271,8 +271,8 @@
 
 - **Ligne** : 407
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; fabriques : `Client (professionnel)`, `Produit` ; aides : `magasinDeLyon()`, `facturer()`, `responsableDeTest()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(EnregistrerAvoirAction::class)` ; `->handle($responsable, $client, [['ligne_facture_id' => $facture->lignes()->orderBy('ordre')->first()->id, 'quantite' => 1]], 'Retour')` ; `app(FaireLAvoirDeRegularisationAction::class)` ; `->handle($this->proprietaireDe($magasin), $facture->fresh())` ; `app(EmettreLaFactureRectificativeAction::class)` ; `->handle($responsable, $facture->fresh())`.
 - **Ce qui change** :
@@ -296,8 +296,8 @@
 
 - **Ligne** : 451
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; fabriques : `Client (professionnel)`, `Produit` ; aides : `magasinDeLyon()`, `facturer()`, `responsableDeTest()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(EnregistrerAvoirAction::class)` ; `->handle($responsable, $client, [['ligne_facture_id' => $ligne->id, 'quantite' => 2]], 'Retour')` ; `app(FaireLAvoirDeRegularisationAction::class)` ; `->handle($this->proprietaireDe($magasin), $facture->fresh())` ; `app(EmettreLaFactureRectificativeAction::class)` ; `->handle($responsable, $facture->fresh())`.
 - **Ce qui change** :
@@ -319,8 +319,8 @@
 
 - **Ligne** : 481
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `factureDUneSocieteCorrigee()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `Livewire::test(ViewFacture::class, ['record' => $facture->getRouteKey()])` ; `app(EmettreLaFactureRectificativeAction::class)` ; `->handle($proprietaire, $facture->fresh())` ; `DB::table('factures')` ; `app(FaireLAvoirDeRegularisationAction::class)`.
 - **Ce qui change** :
@@ -346,8 +346,8 @@
 
 - **Ligne** : 514
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `factureDUneSocieteCorrigee()`, `collaborateurDuCabinetLie()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `Livewire::test(ViewFacture::class, ['record' => $facture->getRouteKey()])` ; `app(FaireLAvoirDeRegularisationAction::class)` ; `->handle($collaborateur, $facture->fresh())` ; `app(EmettreLaFactureRectificativeAction::class)`.
 - **Ce qui change** :
@@ -375,8 +375,8 @@
 
 - **Ligne** : 536
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `factureDUneSocieteCorrigee()`, `membre()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(FaireLAvoirDeRegularisationAction::class)` ; `->handle($sesVentes, $facture->fresh())` ; `app(EmettreLaFactureRectificativeAction::class)` ; `->handle($this->proprietaireDe($magasin), $facture->fresh())` ; `->handle($toutes, $facture->fresh())`.
 - **Ce qui change** :
@@ -400,8 +400,8 @@
 
 - **Ligne** : 558
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `factureDUneSocieteCorrigee()`, `proprietaireDe()`, `responsableDeTest()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; `$this->travelTo(self::aParis('2026-11-02 10:05:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(FaireLAvoirDeRegularisationAction::class)` ; `->handle($proprietaire, $facture->fresh())` ; `app(EmettreLaFactureRectificativeAction::class)` ; `->handle(self::responsableDeTest($magasin), $facture->fresh())`.
 - **Ce qui change** :
@@ -421,8 +421,8 @@
 
 - **Ligne** : 589
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `factureDUneSocieteCorrigee()`, `facturer()`, `proprietaireDe()`, `responsableDeTest()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; `$this->travelTo(self::aParis('2026-11-02 10:05:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(FaireLAvoirDeRegularisationAction::class)` ; `->handle($this->proprietaireDe($magasin), $facture->fresh())` ; `app(ContrePasserPaiementAction::class)` ; `->handle($this->proprietaireDe($magasin), $paiementRejete, 'Virement rejeté par la banque')` ; `Livewire::test(ViewAvoir::class, ['record' => $avoir->getRouteKey()])` ; `app(EmettreLaFactureRectificativeAction::class)` ; `->handle(self::responsableDeTest($magasin), $facture->fresh())`.
 - **Ce qui change** :
@@ -447,8 +447,8 @@
 
 - **Ligne** : 618
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `factureDUneSocieteCorrigee()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(VerificateurIntegrite::class)`.
 - **Ce qui change** :
@@ -470,8 +470,8 @@
 
 - **Ligne** : 641
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `factureDuMagasinDeLyon()`, `facturer()`, `responsableDeTest()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(EnregistrerAvoirAction::class)` ; `->handle(self::responsableDeTest($magasin), $client, [['ligne_facture_id' => $autre->lignes()->sole()->id, 'quantite' => 1]], 'Retour')`.
 - **Ce qui change** :
@@ -492,8 +492,8 @@
 
 - **Ligne** : 665
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `factureDUneSocieteCorrigee()`, `facturer()`, `responsableDeTest()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; `$this->travelTo(self::aParis('2026-11-02 10:05:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(EnregistrerAvoirAction::class)` ; `->handle(self::responsableDeTest($magasin), $client, [['ligne_facture_id' => $autre->lignes()->sole()->id, 'quantite' => 1]], 'Retour')`.
 - **Ce qui change** :
@@ -516,8 +516,8 @@
 
 - **Ligne** : 693
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `factureDUneSocieteCorrigee()`, `responsableDeTest()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(RegularisationDUneFacture::class)` ; `app(EmettreLaFactureRectificativeAction::class)` ; `->handle($responsable, $facture->fresh())` ; `Livewire::test(ViewFacture::class, ['record' => $facture->getRouteKey()])` ; `app(FaireLAvoirDeRegularisationAction::class)` ; `->handle($this->proprietaireDe($magasin), $facture->fresh())`.
 - **Ce qui change** :
@@ -544,8 +544,8 @@
 
 - **Ligne** : 725
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `factureDuMagasinDeLyon()`, `facturer()`, `responsableDeTest()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(EnregistrerAvoirAction::class)` ; `->handle(self::responsableDeTest($magasin), $client, [['ligne_facture_id' => $autre->lignes()->sole()->id, 'quantite' => 1]], 'Retour')` ; `app(FaireLAvoirDeRegularisationAction::class)` ; `->handle($this->proprietaireDe($magasin), $facture->fresh())` ; `app(ContrePasserPaiementAction::class)` ; `->handle($this->proprietaireDe($magasin), $paiement->fresh(), 'Virement rejeté par la banque')` ; `app(EmettreLaFactureRectificativeAction::class)` ; `->handle(self::responsableDeTest($magasin), $facture->fresh())` ….
 - **Ce qui change** :
@@ -567,8 +567,8 @@
 
 - **Ligne** : 754
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `factureDuMagasinDeLyon()`, `responsableDeTest()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(EnregistrerAvoirAction::class)` ; `->handle($responsable, $client, [['ligne_facture_id' => $facture->lignes()->sole()->id, 'quantite' => 1]], 'Retour avant la correction')` ; `->handle($responsable, $client, [['ligne_facture_id' => $ligne->id, 'quantite' => 1]], 'Retour')` ; `(new LigneAvoir)`.
 - **Ce qui change** :
@@ -591,8 +591,8 @@
 
 - **Ligne** : 785
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; fabriques : `Client (professionnel)`, `Produit` ; aides : `magasinDeLyon()`, `facturer()`, `responsableDeTest()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(EnregistrerAvoirAction::class)` ; `->handle(self::responsableDeTest($magasin), $client, [['ligne_facture_id' => $rectificative->lignes()->sole()->id, 'quantite' => 2]], 'Retour')`.
 - **Ce qui change** :
@@ -611,8 +611,8 @@
 
 - **Ligne** : 809
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `factureDUneSocieteCorrigee()`, `responsableDeTest()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(EnregistrerAvoirAction::class)` ; `->handle($responsable, $client, [['ligne_facture_id' => $facture->lignes()->sole()->id, 'quantite' => 1]], 'Retour')` ; `Livewire::test(ListFactures::class)` ; `Livewire::test(ViewFacture::class, ['record' => $facture->getRouteKey()])` ; `Livewire::test(CreateAvoir::class)` ; `->fillForm(['recherche' => $facture->numero])` ; `->callFormComponentAction('recherche', 'chercher')`.
 - **Ce qui change** :
@@ -637,8 +637,8 @@
 
 - **Ligne** : 837
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `factureDuMagasinDeLyon()`, `responsableDeTest()`, `facturer()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(EnregistrerAvoirAction::class)` ; `->handle($responsable, $client, [['ligne_facture_id' => $facture->lignes()->sole()->id, 'quantite' => 2]], 'Retour')` ; `app(FaireLAvoirDeRegularisationAction::class)` ; `->handle($this->proprietaireDe($magasin), $enAttente->fresh())` ; `Livewire::test(ViewFacture::class, ['record' => $facture->getRouteKey()])` ; `Livewire::test(CreateAvoir::class)` ; `->fillForm(['recherche' => $facture->numero])` ; `->callFormComponentAction('recherche', 'chercher')` ….
 - **Ce qui change** :
@@ -663,8 +663,8 @@
 
 - **Ligne** : 869
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; fabriques : `Client (professionnel)` ; aides : `magasinDeLyon()`, `facturer()`, `responsableDeTest()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; `$this->travelTo(self::aParis('2026-11-02 10:05:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `Livewire::test(ListFactures::class)`.
 - **Ce qui change** :
@@ -686,8 +686,8 @@
 
 - **Ligne** : 897
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `factureDUneSocieteCorrigee()`, `responsableDeTest()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `Livewire::test(ViewFacture::class, ['record' => $rectificative->getRouteKey()])` ; `app(EnregistrerAvoirAction::class)` ; `->handle($responsable, $client, [['ligne_facture_id' => $rectificative->lignes()->sole()->id, 'quantite' => 1]], 'Retour')`.
 - **Ce qui change** :
@@ -711,8 +711,8 @@
 
 - **Ligne** : 918
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `factureDUneSocieteCorrigee()`, `responsableDeTest()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(FaireLAvoirDeRegularisationAction::class)` ; `->handle($responsable, $facture, $jetonDeLAvoir)` ; `->handle($responsable, $facture->fresh(), $jetonDeLAvoir)` ; `app(EmettreLaFactureRectificativeAction::class)` ; `->handle($responsable, $facture->fresh(), $jetonDeLaRectificative)`.
 - **Ce qui change** :
@@ -733,8 +733,8 @@
 
 - **Ligne** : 945
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `factureDUneSocieteCorrigee()`, `facturer()`, `responsableDeTest()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; `$this->travelTo(self::aParis('2026-11-02 10:05:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `Livewire::test(ViewFacture::class, ['record' => $nonDesignee->getRouteKey()])` ; `Livewire::test(ViewFacture::class, ['record' => $facture->getRouteKey()])` ; `->callAction('faireLAvoirDeRegularisation')` ; `->callAction('emettreLaFactureRectificative')`.
 - **Ce qui change** :
@@ -766,8 +766,8 @@
 
 - **Ligne** : 981
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; fabriques : `Client (professionnel)` ; aides : `magasinDeLyon()`, `ouvrirUnAutreMagasin()`, `facturer()`, `ouvrirUneSociete()`, `proprietaireDe()`, `responsableDeTest()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(TenantContext::class)` ; `->set($lyon->fresh())` ; `app(FaireLAvoirDeRegularisationAction::class)` ; `->handle($this->proprietaireDe($lyon), $factureDeVilleurbanne)` ; `app(EmettreLaFactureRectificativeAction::class)` ; `->handle(self::responsableDeTest($lyon), $factureDeVilleurbanne)` ; `->set($autre->fresh())` ; `app(RegularisationDUneFacture::class)` ….
 - **Ce qui change** :
@@ -792,8 +792,8 @@
 
 - **Ligne** : 1010
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `factureDuMagasinDeLyon()`, `responsableDeTest()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(EnregistrerAvoirAction::class)` ; `->handle(self::responsableDeTest($magasin), $client, [['ligne_facture_id' => $facture->lignes()->sole()->id, 'quantite' => 1]], 'Retour')`.
 - **Ce qui change** :
@@ -811,8 +811,8 @@
 
 - **Ligne** : 1025
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `factureDUneSocieteCorrigee()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(FacturePdfGenerator::class)` ; `app(VerificateurIntegrite::class)`.
 - **Ce qui change** :
@@ -837,8 +837,8 @@
 
 - **Ligne** : 1048
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `factureDUneSocieteCorrigee()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** :
@@ -858,8 +858,8 @@
 
 - **Ligne** : 1069
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `factureDUneSocieteCorrigee()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(ContrePasserPaiementAction::class)` ; `->handle($this->proprietaireDe($magasin), $cinqCents->fresh(), 'Chèque impayé')` ; `app(VerificateurIntegrite::class)`.
 - **Ce qui change** :
@@ -882,8 +882,8 @@
 
 - **Ligne** : 1095
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `factureDUneSocieteCorrigee()`, `proprietaireDe()`, `responsableDeTest()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `Livewire::test(ListPaiements::class)` ; `->mountTableAction('contre_passer', $cinqCents)` ; `app(ContrePasserPaiementAction::class)` ; `->handle($proprietaire, $cinqCents->fresh(), 'Chèque impayé')` ; `app(CalculateurLigne::class)`.
 - **Ce qui change** :
@@ -906,8 +906,8 @@
 
 - **Ligne** : 1126
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `factureDuMagasinDeLyon()`, `facturer()`, `responsableDeTest()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(EnregistrerPaiementAction::class)` ; `->handle(self::responsableDeTest($magasin), $client, [ 'mode_paiement' => ModePaiement::Virement->value, 'montant' => '240.00', 'recu_le' => $magasin…` ; `Livewire::test(ListPaiements::class)` ; `->mountTableAction('contre_passer', $paiement)`.
 - **Ce qui change** :
@@ -928,8 +928,8 @@
 
 - **Ligne** : 1151
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; fabriques : `Client (professionnel)` ; aides : `magasinDeLyon()`, `responsableDeTest()`, `facturer()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; `$this->travelTo(self::aParis('2026-12-01 10:00:00'))` ; `$this->travelTo(self::aParis('2027-02-01 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `Livewire::test(ListFactures::class)`.
 - **Ce qui change** :
@@ -949,8 +949,8 @@
 
 - **Ligne** : 1183
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `factureDUneSocieteCorrigee()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(ContrePasserPaiementAction::class)` ; `->handle($this->proprietaireDe($magasin), $paiement->fresh(), 'Virement rejeté par la banque')` ; `app(VerificateurIntegrite::class)`.
 - **Ce qui change** :
@@ -971,8 +971,8 @@
 
 - **Ligne** : 1206
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `factureDuMagasinDeLyon()`, `facturer()`, `responsableDeTest()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-10-15 10:00:00'))` ; `$this->travelTo(self::aParis('2026-12-10 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(EnregistrerAvoirAction::class)` ; `->handle($responsable, $client, [['ligne_facture_id' => $facture->lignes()->sole()->id, 'quantite' => 1]], 'Retour')` ; `app(ContrePasserPaiementAction::class)` ; `->handle($this->proprietaireDe($magasin), $paiement->fresh(), 'Virement rejeté par la banque')` ; `$this->artisan('app:marquer-factures-en-retard')` ; `$this->artisan('app:relancer-factures-impayees')` ; `app(EnvoyerDocumentAction::class)` ; `Livewire::test(ViewFacture::class, ['record' => $facture->getRouteKey()])` ….
 - **Ce qui change** :

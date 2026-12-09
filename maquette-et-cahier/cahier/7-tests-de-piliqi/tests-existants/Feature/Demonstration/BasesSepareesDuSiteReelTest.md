@@ -1,7 +1,7 @@
 # `tests/Feature/Demonstration/BasesSepareesDuSiteReelTest.php`
 
 - **Sort du fichier** : retirer
-- **Module** : 19 (2)
+- **Module** : 26 (2)
 - **Objet** : Site de démonstration (copies, bases modèles, lien, messages signés) : supprimé par le premier lot.
 - **Tests** : 2 ; **assertions** (développées dans les aides) : 13 ; sorts : retirer 2
 
@@ -9,7 +9,7 @@
 
 - **Ligne** : 23
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : aides : `ouvrirUneSociete()`, `proprietaireDe()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->actingAs($proprietaire)`.
 - **Geste** : `$this->get('/app/login')`.
@@ -32,7 +32,7 @@
 
 - **Ligne** : 40
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `Artisan::call('caisse:diagnostiquer')`.

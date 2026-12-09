@@ -1,7 +1,7 @@
 # `tests/Feature/Demonstration/UnSeulTypeTest.php`
 
 - **Sort du fichier** : retirer
-- **Module** : 19 (2)
+- **Module** : 26 (2)
 - **Objet** : Site de démonstration (copies, bases modèles, lien, messages signés) : supprimé par le premier lot.
 - **Tests** : 2 ; **assertions** (développées dans les aides) : 24 ; sorts : retirer 2
 
@@ -9,7 +9,7 @@
 
 - **Ligne** : 30
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(OuvertureDUneCopie::class)`.
@@ -34,7 +34,7 @@
 
 - **Ligne** : 73
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(OuvertureDUneCopie::class)` ; `app(InviterUneEntrepriseAction::class)` ; `->handle($cabinet->proprietaire()->firstOrFail(), $cabinet, '000000141', 'dirigeant@entreprise-invitee.exemple.test', $motDePasse)` ; `app(TenantContext::class)`.

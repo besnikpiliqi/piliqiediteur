@@ -1,7 +1,7 @@
 # `tests/Feature/Demonstration/BandeauEtCourrielsHorsDuSiteReelTest.php`
 
 - **Sort du fichier** : retirer
-- **Module** : 19 (3)
+- **Module** : 26 (3)
 - **Objet** : Site de démonstration (copies, bases modèles, lien, messages signés) : supprimé par le premier lot.
 - **Tests** : 3 ; **assertions** (développées dans les aides) : 22 ; sorts : retirer 3
 
@@ -9,7 +9,7 @@
 
 - **Ligne** : 32
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : aides : `ouvrirUneSociete()`, `membre()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->get('/choisir')` ; `$this->get('/demonstration/courriels')` ; `$this->post('/demonstration/changer-de-compte', ['compte' => $vendeur->getKey()])` ; `app(ChangerDeCompteAction::class)` ; `->executer(Request::create('/'), new Temoin, (int) $vendeur->getKey())`.
@@ -35,7 +35,7 @@
 
 - **Ligne** : 53
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : aides : `ouvrirUneSociete()`, `membre()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `(new TelechargementDeDocuments)` ; `app(RecapitulatifDesDocuments::class)`.
@@ -56,7 +56,7 @@
 
 - **Ligne** : 64
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.

@@ -1,7 +1,7 @@
 # `tests/Feature/Demonstration/CachesEtVerrousParCopieTest.php`
 
 - **Sort du fichier** : retirer
-- **Module** : 19 (4)
+- **Module** : 26 (4)
 - **Objet** : Site de démonstration (copies, bases modèles, lien, messages signés) : supprimé par le premier lot.
 - **Tests** : 4 ; **assertions** (développées dans les aides) : 26 ; sorts : retirer 4
 
@@ -9,7 +9,7 @@
 
 - **Ligne** : 28
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
@@ -30,7 +30,7 @@
 
 - **Ligne** : 51
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(OuvertureDUneCopie::class)` ; `$this->postJson('/interne/messages', $this->messageSigne(['quoi' => 'supprimer', 'reference' => $copie->reference]))`.
@@ -52,7 +52,7 @@
 
 - **Ligne** : 74
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
@@ -78,7 +78,7 @@
 
 - **Ligne** : 92
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `(new Finder)`.

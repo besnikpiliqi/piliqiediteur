@@ -1,6 +1,6 @@
 # Code existant : `app/Domain/Tenancy` (sociétés, établissements, comptes, isolation)
 
-212 fichiers : 82 à garder, 126 à adapter, 4 à remplacer, 0 à retirer. Méthode, sorts et totaux : `0-index.md`.
+212 fichiers : 81 à garder, 127 à adapter, 4 à remplacer, 0 à retirer. Méthode, sorts et totaux : `0-index.md`.
 
 | Fichier | Sort | Lot | Ce qui change |
 | --- | --- | --- | --- |
@@ -178,7 +178,7 @@
 | `app/Domain/Tenancy/Services/PorteeDesDroits.php` | adapter | L04 | L01 : « magasin » → « établissement » dans les classes, les colonnes (`magasin_id` → `etablissement_id`), les textes et les commentaires (119 occurrences) · L04 : les droits viennent des cases, jamais du rôle seul (S133) |
 | `app/Domain/Tenancy/Services/PostesConnus.php` | garder | L07 | rien : il suit déjà la maquette et les règles |
 | `app/Domain/Tenancy/Services/PostesReconnus.php` | adapter | L01 | L01 : « magasin » → « établissement » dans les classes, les colonnes (`magasin_id` → `etablissement_id`), les textes et les commentaires (35 occurrences) · L07 : rien d'autre : il suit déjà la maquette et les règles |
-| `app/Domain/Tenancy/Services/RegistreDesOperateurs.php` | garder | L09 | rien : il suit déjà la maquette et les règles |
+| `app/Domain/Tenancy/Services/RegistreDesOperateurs.php` | adapter | L09 | L09 : rien : il suit déjà la maquette et les règles · L84 : il lit les opérateurs dans `operateurs_editeur` (`cahier/2-base-de-donnees/operateurs_editeur.md`, module 25 de la maquette) : identifiant, empreinte Argon2id du secret, double authentification, opérateur désactivé refusé ; son message de refus reste |
 | `app/Domain/Tenancy/Services/RegistreDesVerifications.php` | adapter | L01 | L01 : « magasin » → « établissement » dans les classes, les colonnes (`magasin_id` → `etablissement_id`), les textes et les commentaires (8 occurrences) · L09 : rien d'autre : il suit déjà la maquette et les règles |
 | `app/Domain/Tenancy/Services/ReverificationSirene.php` | adapter | L01 | L01 : « magasin » → « établissement » dans les classes, les colonnes (`magasin_id` → `etablissement_id`), les textes et les commentaires (88 occurrences) · L09 : rien d'autre : il suit déjà la maquette et les règles · L11 : perd son renvoi à `Territoire::estPrisEnCharge()` : un territoire de la règle lu autrement se corrige, aucun n'est « que le logiciel ne gère pas » |
 | `app/Domain/Tenancy/Services/SessionsDesComptes.php` | adapter | L01 | L01 : « magasin » → « établissement » dans les classes, les colonnes (`magasin_id` → `etablissement_id`), les textes et les commentaires (1 occurrence) · L07 : rien d'autre : il suit déjà la maquette et les règles |

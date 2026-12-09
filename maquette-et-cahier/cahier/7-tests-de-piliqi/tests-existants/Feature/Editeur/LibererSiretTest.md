@@ -1,7 +1,7 @@
 # `tests/Feature/Editeur/LibererSiretTest.php`
 
 - **Sort du fichier** : adapter
-- **Module** : 19 (7)
+- **Module** : 25 (7)
 - **Objet** : Procédures de l'éditeur.
 - **Tests** : 7 ; **assertions** (développées dans les aides) : 97 ; sorts : adapter 6, garder 1
 
@@ -9,8 +9,8 @@
 
 - **Ligne** : 64
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()`, `proprietaireDe()`, `creerLeMagasinSur()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(ChangerSiretAction::class)` ; `->handle($this->proprietaireDe($boutique), $boutique->fresh(), substr($bonSiret, 9), 'password')` ; `$this->creerLeMagasinSur($societe, $siretErrone)` ; `app(LibererUnSiretSaisiParErreurAction::class)` ; `->handle($societe->fresh(), $siretErrone, $this->editeur())`.
 - **Ce qui change** :
@@ -37,8 +37,8 @@
 
 - **Ligne** : 97
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; `$this->travelTo(self::aParis('2026-11-03 10:00:00'))` ; `$this->travelTo(self::aParis('2026-12-03 10:00:01'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(ChangerSiretAction::class)` ; `->handle($this->proprietaireDe($boutique), $boutique->fresh(), substr($second, 9), 'password')` ; `->handle($this->proprietaireDe($boutique), $boutique->fresh(), substr(IdentifiantsInsee::avecSaCle($societe->siren.'0008'), 9), 'password')` ; `app(LibererUnSiretSaisiParErreurAction::class)` ; `->handle($societe->fresh(), $second, $this->editeur())` ; `->handle($societe->fresh(), $premier, $this->editeur())`.
 - **Ce qui change** :
@@ -63,8 +63,8 @@
 
 - **Ligne** : 125
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()`, `ouvrirUnAutreMagasin()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(TenantContext::class)` ; `app(FermerMagasinAction::class)` ; `->handle($this->proprietaireDe($magasin), $magasin->fresh(), MotifFermeture::Cession, 'password', $magasin->nom)` ; `app(LibererUnSiretSaisiParErreurAction::class)` ; `->handle($societe->fresh(), $siret, $this->editeur())`.
 - **Ce qui change** :
@@ -85,8 +85,8 @@
 
 - **Ligne** : 148
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()`, `ouvrirUnAutreMagasin()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(TenantContext::class)` ; `app(FermerMagasinAction::class)` ; `->handle($this->proprietaireDe($magasin), $magasin->fresh(), MotifFermeture::Cession, 'password', $magasin->nom)` ; `app(LibererUnSiretSaisiParErreurAction::class)` ; `->handle($societe->fresh(), $siret, $this->editeur())` ; `DB::table('magasins')`.
 - **Ce qui change** :
@@ -107,8 +107,8 @@
 
 - **Ligne** : 177
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun ; constantes lues : `JUSTIFICATION`, `PIECE`.
 - **Geste** : `app(ChangerSiretAction::class)` ; `->handle($this->proprietaireDe($boutique), $boutique->fresh(), substr(IdentifiantsInsee::avecSaCle($societe->siren.'0007'), 9), 'password')` ; `$this->lancerUneProcedureDeLEditeur('editeur:siret:liberer', $societe, [...$parametres, '--confirmer' => '000000018'], [])` ; `$this->lancerUneProcedureDeLEditeur('editeur:siret:liberer', $societe, [...$parametres, '--confirmer' => null, '--no-interaction' => true], [])` ; `$this->lancerUneProcedureDeLEditeur('editeur:siret:liberer', $societe, [...$parametres, '--no-interaction' => true], [])` ; `$this->lancerUneProcedureDeLEditeur('editeur:siret:liberer', $societe, $parametres, [['mallory', 'secret-de-mallory']], 2)` ; `$this->lancerUneProcedureDeLEditeur('editeur:siret:liberer', $societe, $parametres, [['bruno', 'secret-de-bruno'], ['bruno', 'secret-de-bruno']], 2)` ; `$this->lancerUneProcedureDeLEditeur('editeur:siret:liberer', $societe, $parametres, [['alice', 'secret-d-alice'], ['bruno', 'secret-de-bruno']], 2)`.
 - **Ce qui change** :
@@ -156,8 +156,8 @@
 
 - **Ligne** : 218
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun ; constantes lues : `JUSTIFICATION`, `PIECE`.
 - **Geste** : `app(LibererUnSiretSaisiParErreurAction::class)` ; `->handle($societe->fresh(), $siret, $this->editeur())` ; `->handle($societe->fresh(), $siret, new InterventionDeLEditeur(self::JUSTIFICATION, self::PIECE, ['alice']))` ; `->handle($societe->fresh(), IdentifiantsInsee::avecSaCle($societe->siren.'00099'), $this->editeur())`.
 - **Ce qui change** :
@@ -181,8 +181,8 @@
 
 - **Ligne** : 240
 - **Sort** : garder
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun ; constantes lues : `JUSTIFICATION`, `PIECE`.
 - **Geste** : `$this->lancerUneProcedureDeLEditeur('editeur:courrier:envoyer', $societe, $parametres, [])` ; `app(EnvoyerCodeDeConfirmationAction::class)` ; `$this->lancerUneProcedureDeLEditeur('editeur:courrier:envoyer', $societe, [...$parametres, '--confirmer' => $siret], [['alice', 'secret-d-alice']])` ; `app(TenantContext::class)`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.

@@ -1,7 +1,7 @@
 # `tests/Feature/Demonstration/CopieDesFichiersDuModeleTest.php`
 
 - **Sort du fichier** : retirer
-- **Module** : 19 (6)
+- **Module** : 26 (6)
 - **Objet** : Site de démonstration (copies, bases modèles, lien, messages signés) : supprimé par le premier lot.
 - **Tests** : 6 ; **assertions** (développées dans les aides) : 52 ; sorts : retirer 6
 
@@ -9,7 +9,7 @@
 
 - **Ligne** : 42
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; aides : `poserLeModele()`, `poserUneAncienneCopie()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun ; constantes lues : `BASE`, `REFERENCE`.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
@@ -36,7 +36,7 @@
 
 - **Ligne** : 68
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp, DataProvider ; aides : `poserLeModele()`, `poserUneAncienneCopie()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun ; constantes lues : `BASE`, `REFERENCE`.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
@@ -63,7 +63,7 @@
 
 - **Ligne** : 84
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; aides : `poserLeModele()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun ; constantes lues : `BASE`, `REFERENCE`.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
@@ -90,7 +90,7 @@
 
 - **Ligne** : 99
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun ; constantes lues : `BASE`, `REFERENCE`.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
@@ -109,7 +109,7 @@
 
 - **Ligne** : 118
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp, DataProvider ; aides : `poserLeModele()`, `poserUnLienSymbolique()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun ; constantes lues : `BASE`, `REFERENCE`.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
@@ -130,7 +130,7 @@
 
 - **Ligne** : 142
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : setUp ; aides : `poserUnLienSymbolique()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun ; constantes lues : `BASE`, `REFERENCE`.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.

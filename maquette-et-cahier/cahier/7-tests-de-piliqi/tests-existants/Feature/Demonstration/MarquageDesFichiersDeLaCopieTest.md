@@ -1,7 +1,7 @@
 # `tests/Feature/Demonstration/MarquageDesFichiersDeLaCopieTest.php`
 
 - **Sort du fichier** : retirer
-- **Module** : 19 (1)
+- **Module** : 26 (1)
 - **Objet** : Site de démonstration (copies, bases modèles, lien, messages signés) : supprimé par le premier lot.
 - **Tests** : 1 ; **assertions** (développées dans les aides) : 5 ; sorts : retirer 1
 
@@ -9,7 +9,7 @@
 
 - **Ligne** : 25
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `(new TelechargementDeDocuments)` ; `app(OuvertureDUneCopie::class)` ; `app(RecapitulatifDesDocuments::class)`.

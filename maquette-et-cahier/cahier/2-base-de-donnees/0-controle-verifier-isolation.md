@@ -203,6 +203,37 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `conventions_collectives` | GLOBALE | 0 |
 | `versions_des_regles` | GLOBALE | 0 |
 | `taux_tva_territoires` | GLOBALE | 0 |
+| `fiches_stock` | ETABLISSEMENT | 6 |
+| `lignes_fiche_stock` | ETABLISSEMENT | 3 |
+| `categories_produits` | ETABLISSEMENT | 2 |
+| `unites_produits` | ETABLISSEMENT | 2 |
+| `imports_catalogue` | ETABLISSEMENT | 5 |
+| `pieces_jointes` | ETABLISSEMENT | 7 |
+| `pieces_jointes_fournisseurs` | SOCIETE | 5 |
+| `contacts_clients` | ETABLISSEMENT | 4 |
+| `contacts_fournisseurs` | SOCIETE | 3 |
+| `rib_fournisseurs` | SOCIETE | 6 |
+| `demandes_donnees_personnelles` | ETABLISSEMENT | 5 |
+| `jetons_api` | SOCIETE | 6 |
+| `autorisations_jetons_api` | SOCIETE | 4 |
+| `adresses_webhooks` | SOCIETE | 3 |
+| `envois_webhooks` | SOCIETE | 3 |
+| `connexions_integrations` | SOCIETE | 3 |
+| `comptes_paiement_en_ligne` | ETABLISSEMENT | 4 |
+| `liens_paiement` | ETABLISSEMENT | 4 |
+| `paiements_en_ligne` | ETABLISSEMENT | 4 |
+| `attestations_editeur` | ETABLISSEMENT | 3 |
+| `plans_abonnement` | GLOBALE | 4 |
+| `periodes_abonnement` | SOCIETE | 4 |
+| `series_factures_editeur` | GLOBALE | 3 |
+| `factures_editeur` | SOCIETE | 4 |
+| `lignes_facture_editeur` | SOCIETE | 3 |
+| `paiements_factures_editeur` | SOCIETE | 3 |
+| `operateurs_editeur` | GLOBALE | 4 |
+| `journal_editeur` | GLOBALE | 3 |
+| `ouvertures_editeur` | ETABLISSEMENT | 5 |
+| `recuperations_propriete` | SOCIETE | 4 |
+| `journaux_systeme` | GLOBALE | 3 |
 | `migrations` | TECHNIQUE | 0 |
 
 ## Contrôles par table

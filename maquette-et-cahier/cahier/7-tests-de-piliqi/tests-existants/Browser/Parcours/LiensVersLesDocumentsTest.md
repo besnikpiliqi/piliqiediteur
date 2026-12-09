@@ -1,7 +1,7 @@
 # `tests/Browser/Parcours/LiensVersLesDocumentsTest.php`
 
 - **Sort du fichier** : adapter
-- **Module** : 19 (8)
+- **Module** : 26 (8)
 - **Objet** : Écrans communs en navigateur (fenêtres, liens, retour à la liste, tableaux).
 - **Tests** : 8 ; **assertions** (développées dans les aides) : 312 ; sorts : adapter 8
 
@@ -9,8 +9,8 @@
 
 - **Ligne** : 68
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 26
+- **Clé** : à reprendre par le module 26
 - **Données de départ** : aides : `societeComplete()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->seConnecter($societe->responsable)`.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** :
@@ -73,8 +73,8 @@
 
 - **Ligne** : 92
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 26
+- **Clé** : à reprendre par le module 26
 - **Données de départ** : aides : `societeComplete()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->seConnecter($societe->collaborateur, panneau: 'cabinet')`.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** :
@@ -113,8 +113,8 @@
 
 - **Ligne** : 106
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 26
+- **Clé** : à reprendre par le module 26
 - **Données de départ** : aides : `societeComplete()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->seConnecter($societe->vendeur)`.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** :
@@ -153,8 +153,8 @@
 
 - **Ligne** : 123
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 26
+- **Clé** : à reprendre par le module 26
 - **Données de départ** : aides : `societeComplete()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->seConnecter($societe->responsable)`.
 - **Geste** : `app(TenantContext::class)`.
 - **Ce qui change** :
@@ -198,8 +198,8 @@
 
 - **Ligne** : 145
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 26
+- **Clé** : à reprendre par le module 26
 - **Données de départ** : aides : `societeComplete()`, `membre()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->seConnecter($societe->responsable)` ; `$this->seConnecter($clement)` ; `$this->seConnecter($lecteur)`.
 - **Geste** : `app(TenantContext::class)` ; `app(CloturerCaisseAction::class)` ; `->handle($societe->responsable, $societe->magasin, '2026-03-10')`.
 - **Ce qui change** :
@@ -282,8 +282,8 @@
 
 - **Ligne** : 204
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 26
+- **Clé** : à reprendre par le module 26
 - **Données de départ** : aides : `societeComplete()` ; horloge : `$this->travelTo(self::aParis('2026-03-10 10:30:00'))` ; `$this->travelTo(self::aParis('2026-03-10 10:40:00'))` ; `$this->travelTo(self::aParis('2026-03-10 10:50:00'))` ; comptes : `$this->seConnecter($societe->responsable)` ; `$this->seConnecter($societe->vendeur)`.
 - **Geste** : `app(TenantContext::class)` ; `app(EnvoyerCodeDeConfirmationAction::class)` ; `app(SaisirCodeDeConfirmationAction::class)` ; `app(ExaminerSirenAction::class)` ; `->handle($societe->societe->fresh(), $sirenCorrect, DecisionExamenSiren::Erreur, $editeur)` ; `app(CorrigerSirenAction::class)` ; `->handle($societe->societe->fresh(), $sirenCorrect, [ 'PORT' => IdentifiantsInsee::avecSaCle($sirenCorrect.'0001'), 'GARE' => IdentifiantsInsee::avec…` ; `app(FaireLAvoirDeRegularisationAction::class)` ….
 - **Ce qui change** :
@@ -346,8 +346,8 @@
 
 - **Ligne** : 247
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 26
+- **Clé** : à reprendre par le module 26
 - **Données de départ** : aides : `societeComplete()`, `membre()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->seConnecter($societe->responsable)` ; `$this->seConnecter($lecteur)`.
 - **Geste** : `app(TenantContext::class)`.
 - **Ce qui change** :
@@ -401,8 +401,8 @@
 
 - **Ligne** : 271
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 26
+- **Clé** : à reprendre par le module 26
 - **Données de départ** : aides : `societeComplete()`, `membre()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->seConnecter($societe->responsable)` ; `$this->seConnecter($lecteur)`.
 - **Geste** : `app(TenantContext::class)`.
 - **Ce qui change** :

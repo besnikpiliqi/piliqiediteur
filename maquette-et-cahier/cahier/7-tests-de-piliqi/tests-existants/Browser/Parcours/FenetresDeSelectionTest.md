@@ -1,7 +1,7 @@
 # `tests/Browser/Parcours/FenetresDeSelectionTest.php`
 
 - **Sort du fichier** : adapter
-- **Module** : 19 (3)
+- **Module** : 26 (3)
 - **Objet** : Écrans communs en navigateur (fenêtres, liens, retour à la liste, tableaux).
 - **Tests** : 3 ; **assertions** (développées dans les aides) : 81 ; sorts : adapter 3
 
@@ -9,8 +9,8 @@
 
 - **Ligne** : 54
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 26
+- **Clé** : à reprendre par le module 26
 - **Données de départ** : fabriques : `Produit` ; aides : `societeComplete()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->seConnecter($societe->responsable)`.
 - **Geste** : `app(TenantContext::class)`.
 - **Ce qui change** :
@@ -57,8 +57,8 @@
 
 - **Ligne** : 87
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 26
+- **Clé** : à reprendre par le module 26
 - **Données de départ** : fabriques : `Produit` ; aides : `societeComplete()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->seConnecter($societe->responsable)`.
 - **Geste** : `app(TenantContext::class)`.
 - **Ce qui change** :
@@ -100,8 +100,8 @@
 
 - **Ligne** : 109
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 26
+- **Clé** : à reprendre par le module 26
 - **Données de départ** : fabriques : `Client` ; aides : `societeComplete()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->seConnecter($societe->responsable)`.
 - **Geste** : `app(TenantContext::class)`.
 - **Ce qui change** :

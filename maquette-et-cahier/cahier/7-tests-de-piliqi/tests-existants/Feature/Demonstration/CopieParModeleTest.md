@@ -1,7 +1,7 @@
 # `tests/Feature/Demonstration/CopieParModeleTest.php`
 
 - **Sort du fichier** : retirer
-- **Module** : 19 (9)
+- **Module** : 26 (9)
 - **Objet** : Site de démonstration (copies, bases modèles, lien, messages signés) : supprimé par le premier lot.
 - **Tests** : 9 ; **assertions** (développées dans les aides) : 50 ; sorts : retirer 9
 
@@ -9,7 +9,7 @@
 
 - **Ligne** : 35
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `::dispatchSync(new CreerUneCopie($this->demande('0123456789abcdef0123456789abcdef', 'K7M2QD')))` ; `(new CreerUneCopie($this->demande('0123456789abcdef0123456789abcdef', 'K7M2QD')))`.
@@ -37,7 +37,7 @@
 
 - **Ligne** : 64
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `::dispatchSync(new CreerUneCopie($this->demande('aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa', 'ACDEFG', TypeDActivite::Services)))` ; `(new CreerUneCopie($this->demande('aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa', 'ACDEFG', TypeDActivite::Services)))`.
@@ -57,7 +57,7 @@
 
 - **Ligne** : 88
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `::dispatchSync(new CreerUneCopie($demande))` ; `(new CreerUneCopie($demande))`.
@@ -74,7 +74,7 @@
 
 - **Ligne** : 100
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `(new CreerUneCopie($this->demande('cccccccccccccccccccccccccccccccc', 'DEFGHJ', TypeDActivite::Cabinet)))` ; `(new CopieImpossible(CopiesDeLaDemonstration::CAUSE_SANS_MODELE))`.
@@ -97,7 +97,7 @@
 
 - **Ligne** : 122
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : `$this->travelTo(self::aParis('2026-11-16 10:00:00')->addMinutes($minutes))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `::dispatchSync(new CreerUneCopie([...$this->demande($reference, 'EFGHJK', TypeDActivite::Services), 'validee' => $validee]))` ; `(new CreerUneCopie([...$this->demande($reference, 'EFGHJK', TypeDActivite::Services), 'validee' => $validee]))` ; `app(CopiesDeLaDemonstration::class)`.
@@ -115,7 +115,7 @@
 
 - **Ligne** : 145
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : `$this->travelTo(self::aParis('2026-11-16 10:00:00'))` ; `$this->travelTo(self::aParis('2026-11-16 10:01:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `::dispatchSync(new CreerUneCopie($this->demande(str_repeat('d', 32), 'EFGHJK', TypeDActivite::Services)))` ; `(new CreerUneCopie($this->demande(str_repeat('d', 32), 'EFGHJK', TypeDActivite::Services)))` ; `::dispatchSync(new CreerUneCopie($this->demande(str_repeat('e', 32), 'EFGHJK', TypeDActivite::Services)))` ; `(new CreerUneCopie($this->demande(str_repeat('e', 32), 'EFGHJK', TypeDActivite::Services)))` ; `::dispatchSync(new ArchiverPuisSupprimerUneCopie(str_repeat('d', 32), 'supprimer'))` ; `(new ArchiverPuisSupprimerUneCopie(str_repeat('d', 32), 'supprimer'))`.
@@ -134,7 +134,7 @@
 
 - **Ligne** : 161
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : `$this->travelTo(self::aParis('2026-11-16 10:00:00'))` ; `$this->travelTo(self::aParis('2026-11-16 10:59:00'))` ; `$this->travelTo(self::aParis('2026-11-16 11:01:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `::dispatchSync(new CreerUneCopie($this->demande($reference, 'EFGHJK', TypeDActivite::Services)))` ; `(new CreerUneCopie($this->demande($reference, 'EFGHJK', TypeDActivite::Services)))` ; `app(CopiesDeLaDemonstration::class)` ; `Artisan::call('demonstration:reprendre-les-copies')`.
@@ -154,7 +154,7 @@
 
 - **Ligne** : 183
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : `$this->travelTo(self::aParis('2026-11-16 11:00:00'))` ; `$this->travelTo(self::aParis('2026-11-16 12:00:00')->addSeconds($visite))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(TemoinsDesVisites::class)`.
@@ -174,7 +174,7 @@
 
 - **Ligne** : 198
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.

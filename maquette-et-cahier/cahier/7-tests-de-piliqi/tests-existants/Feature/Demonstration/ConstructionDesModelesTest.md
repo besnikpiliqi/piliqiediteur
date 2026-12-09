@@ -1,7 +1,7 @@
 # `tests/Feature/Demonstration/ConstructionDesModelesTest.php`
 
 - **Sort du fichier** : retirer
-- **Module** : 19 (11)
+- **Module** : 26 (11)
 - **Objet** : Site de démonstration (copies, bases modèles, lien, messages signés) : supprimé par le premier lot.
 - **Tests** : 11 ; **assertions** (développées dans les aides) : 78 ; sorts : retirer 11
 
@@ -9,7 +9,7 @@
 
 - **Ligne** : 45
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
@@ -32,7 +32,7 @@
 
 - **Ligne** : 59
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : `$this->travelTo(self::aParis('2026-11-17 01:10:00')->addMinutes(self::jeton()))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(ConstruireUnModele::class)` ; `app(BasesDeLaDemonstration::class)`.
@@ -53,7 +53,7 @@
 
 - **Ligne** : 92
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : `$this->travelTo(self::aParis('2026-11-17 01:10:00')->addMinutes(self::jeton()))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(ConstruireUnModele::class)` ; `app(BasesDeLaDemonstration::class)`.
@@ -77,7 +77,7 @@
 
 - **Ligne** : 125
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : `$this->travelTo(self::aParis('2026-11-18 01:10:00')->addMinutes(self::jeton()))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `DB::statement('create table registre_parallele (id bigint primary key, societe_id bigint)')` ; `app(ConstruireUnModele::class)`.
@@ -95,7 +95,7 @@
 
 - **Ligne** : 152
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : aides : `semerLeModeleDeTest()` ; horloge : `$this->travelTo(self::aParis('2026-11-21 01:10:00')->addMinutes(self::jeton()))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `DB::statement('alter table journal_audit disable trigger user')` ; `DB::table('journal_audit')` ; `DB::statement('alter table journal_audit enable trigger user')` ; `app(ConstruireUnModele::class)` ; `app(BasesDeLaDemonstration::class)`.
@@ -122,7 +122,7 @@
 
 - **Ligne** : 190
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : `$this->travelTo(self::aParis('2026-11-19 01:10:00')->addMinutes(self::jeton()))` ; `$this->travelTo(self::aParis('2026-11-20 01:10:00')->addMinutes(self::jeton()))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(ConstruireUnModele::class)`.
@@ -141,7 +141,7 @@
 
 - **Ligne** : 214
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->artisan('schedule:list')` ; `app(Schedule::class)`.
@@ -163,7 +163,7 @@
 
 - **Ligne** : 229
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(NettoyageDeLaDemonstration::class)`.
@@ -188,7 +188,7 @@
 
 - **Ligne** : 259
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(NettoyageDeLaDemonstration::class)` ; `app(BasesDeLaDemonstration::class)` ; `app(EtatDuSite::class)`.
@@ -207,7 +207,7 @@
 
 - **Ligne** : 274
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(NettoyageDeLaDemonstration::class)`.
@@ -225,7 +225,7 @@
 
 - **Ligne** : 292
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : `$this->travelTo(self::aParis('2026-11-18 12:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(NettoyageDeLaDemonstration::class)`.

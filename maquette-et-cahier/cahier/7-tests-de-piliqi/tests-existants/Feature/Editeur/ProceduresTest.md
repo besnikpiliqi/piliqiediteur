@@ -1,7 +1,7 @@
 # `tests/Feature/Editeur/ProceduresTest.php`
 
 - **Sort du fichier** : adapter
-- **Module** : 19 (13)
+- **Module** : 25 (13)
 - **Objet** : Procédures de l'éditeur.
 - **Tests** : 13 ; **assertions** (développées dans les aides) : 157 ; sorts : adapter 4, garder 9
 
@@ -9,8 +9,8 @@
 
 - **Ligne** : 72
 - **Sort** : garder
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `inscrireUneSociete()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->envoyerUnCourrier($societe, ['--justification' => 'Trop court'])` ; `$this->envoyerUnCourrier($societe, ['--piece' => ''])`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -34,8 +34,8 @@
 
 - **Ligne** : 91
 - **Sort** : garder
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `inscrireUneSociete()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->envoyerUnCourrier($societe, ['--confirmer' => '000000018'])` ; `$this->envoyerUnCourrier($societe, ['--confirmer' => null])` ; `$this->envoyerUnCourrier($societe, ['--confirmer' => null, '--no-interaction' => true])` ; `$this->envoyerUnCourrier($societe, ['--no-interaction' => true])`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -67,8 +67,8 @@
 
 - **Ligne** : 116
 - **Sort** : garder
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `inscrireUneSociete()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->envoyerUnCourrier($societe, operateur: $nom, secret: $secret)`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -88,8 +88,8 @@
 
 - **Ligne** : 139
 - **Sort** : garder
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `societeAvecUnePiece()`, `inscrireUneSociete()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(TenantContext::class)` ; `app(ServiceEnvoiRecommande::class)` ; `$this->saisirLeCodeDuCourrier($validee)`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -128,8 +128,8 @@
 
 - **Ligne** : 185
 - **Sort** : garder
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `societeAvecUnePiece()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun ; constantes lues : `PIECE`, `JUSTIFICATION`.
 - **Geste** : `app(ServiceEnvoiRecommande::class)` ; `app(TenantContext::class)`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -153,8 +153,8 @@
 
 - **Ligne** : 226
 - **Sort** : garder
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `inscrireUneSociete()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun ; constantes lues : `JUSTIFICATION`.
 - **Geste** : `app(TenantContext::class)`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -179,8 +179,8 @@
 
 - **Ligne** : 255
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `inscrireUneSociete()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->saisirLeCodeDuCourrier($validee)`.
 - **Ce qui change** :
@@ -203,8 +203,8 @@
 
 - **Ligne** : 278
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `inscrireUneSociete()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun ; constantes lues : `JUSTIFICATION`, `PIECE`.
 - **Geste** : `$this->saisirLeCodeDuCourrier($cabinet)` ; `app(VerifierLOrdreAction::class)` ; `->handle($proprietaire, $cabinet->fresh(), ['numero_ordre' => '75-00042', 'conseil_regional' => 'Paris Île-de-France'])` ; `app(TenantContext::class)` ; `$this->artisan('editeur:cabinet:verifier-ordre', ['societe' => (string) $cabinet->id, ...$options, '--confirmer' => $cabinet->siren])` ; `$this->artisan('editeur:cabinet:verifier-ordre', ['societe' => (string) $cabinet->id, ...$options, '--justification' => self::JUSTIFICATION, '--piece…`.
 - **Ce qui change** :
@@ -236,8 +236,8 @@
 
 - **Ligne** : 309
 - **Sort** : garder
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `inscrireUneSociete()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -258,8 +258,8 @@
 
 - **Ligne** : 327
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `inscrireUneSociete()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->saisirLeCodeDuCourrier($cabinet)` ; `app(VerifierLOrdreAction::class)` ; `->handle($proprietaire, $cabinet->fresh(), ['numero_ordre' => '75-00042', 'conseil_regional' => 'Paris'])` ; `app(TenantContext::class)`.
 - **Ce qui change** :
@@ -282,8 +282,8 @@
 
 - **Ligne** : 355
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUnCabinet()`, `ouvrirUneSociete()`, `lierLeCabinet()`, `proprietaireDuCabinet()`, `proprietaireDe()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->lierLeCabinet($cabinet, $premier)` ; `$this->lierLeCabinet($cabinet, $second)` ; `app(TenantContext::class)`.
 - **Ce qui change** :
@@ -314,8 +314,8 @@
 
 - **Ligne** : 382
 - **Sort** : garder
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `inscrireUneSociete()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->artisan('editeur:courrier:envoyer', ['societe' => $inconnue])`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -333,8 +333,8 @@
 
 - **Ligne** : 396
 - **Sort** : garder
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `inscrireUneSociete()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->artisan('editeur:courrier:envoyer', ['societe' => $texte])`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.

@@ -1,7 +1,7 @@
 # `tests/Browser/Parcours/RangeesChoisiesTest.php`
 
 - **Sort du fichier** : adapter
-- **Module** : 19 (2)
+- **Module** : 26 (2)
 - **Objet** : Écrans communs en navigateur (fenêtres, liens, retour à la liste, tableaux).
 - **Tests** : 2 ; **assertions** (développées dans les aides) : 105 ; sorts : adapter 2
 
@@ -9,8 +9,8 @@
 
 - **Ligne** : 296
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 26
+- **Clé** : à reprendre par le module 26
 - **Données de départ** : préparation : with ; aides : `societeComplete()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->seConnecter($societe->responsable)`.
 - **Geste** : `->hover()`.
 - **Ce qui change** :
@@ -82,8 +82,8 @@
 
 - **Ligne** : 340
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 26
+- **Clé** : à reprendre par le module 26
 - **Données de départ** : préparation : with ; aides : `societeComplete()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->seConnecter($societe->responsable)`.
 - **Geste** : `app(TenantContext::class)` ; `->hover()`.
 - **Ce qui change** :

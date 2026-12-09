@@ -1,7 +1,7 @@
 # `tests/Browser/Demonstration/DansLaCopieTest.php`
 
 - **Sort du fichier** : retirer
-- **Module** : 19 (5)
+- **Module** : 26 (5)
 - **Objet** : Pages des copies du site de démonstration : supprimées avec le site.
 - **Tests** : 5 ; **assertions** (développées dans les aides) : 185 ; sorts : retirer 5
 
@@ -9,7 +9,7 @@
 
 - **Ligne** : 88
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : aides : `compteDeLaCopie()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(TenantContext::class)`.
@@ -66,7 +66,7 @@
 
 - **Ligne** : 124
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : fabriques : `Client` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(TenantContext::class)` ; `app(EmettreFactureAction::class)` ; `->handle($responsable, app(CreerFactureAction::class)->handle($responsable, $client, $lignes))` ; `app(CreerFactureAction::class)` ; `->handle($responsable, $client, $lignes)` ; `app(CreerDevisAction::class)` ; `->handle($responsable, $client, $lignes, ['date_validite' => '2026-12-18'])` ; `app(EnvoyerDocumentAction::class)` ….
@@ -136,7 +136,7 @@
 
 - **Ligne** : 191
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(TenantContext::class)`.
@@ -175,7 +175,7 @@
 
 - **Ligne** : 226
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(DeclarerSonExpertComptableAction::class)` ; `->handle($proprietaire, $societe, [ 'siren' => FauxRepertoireSirene::SIREN_CABINET, 'name' => 'Marc Petit', 'email' => 'marc.petit@petit-associes.exe…` ; `app(TenantContext::class)` ; `app(ChoisirLeMotDePasseDeLExpertComptableAction::class)` ; `->handle($trouve[1] ?? '', $motDePasse, $motDePasse)` ; `app(DeposerUneChargeAction::class)` ; `->handle($proprietaire, $societe, $saisie, new PieceDeposee('quittance.pdf', FichiersDeTest::pdf('Quittance de loyer')))`.
@@ -236,7 +236,7 @@
 
 - **Ligne** : 287
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(InviterUneEntrepriseAction::class)` ; `->handle($cabinet->proprietaire()->firstOrFail(), $cabinet, '000000141', 'dirigeant@entreprise-invitee.exemple.test', $motDePasse)` ; `app(TenantContext::class)`.

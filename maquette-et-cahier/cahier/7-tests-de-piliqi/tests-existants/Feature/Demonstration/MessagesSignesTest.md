@@ -1,7 +1,7 @@
 # `tests/Feature/Demonstration/MessagesSignesTest.php`
 
 - **Sort du fichier** : retirer
-- **Module** : 19 (9)
+- **Module** : 26 (9)
 - **Objet** : Site de démonstration (copies, bases modèles, lien, messages signés) : supprimé par le premier lot.
 - **Tests** : 9 ; **assertions** (développées dans les aides) : 71 ; sorts : retirer 9
 
@@ -9,7 +9,7 @@
 
 - **Ligne** : 31
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : aides : `creer()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->creer('0123456789abcdef0123456789abcdef')` ; `$this->postJson('/interne/messages', $this->messageSigne($creer))`.
@@ -32,7 +32,7 @@
 
 - **Ligne** : 49
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : aides : `creer()` ; horloge : `$this->travelTo(self::aParis('2026-11-16 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->postJson('/interne/messages', $this->messageSigne([...$this->creer($reference), 'empreinte_du_lien' => hash('sha256', $secret)]))` ; `$this->creer($reference)` ; `$this->withHeaders(['Origin' => 'https://piliqi.test'])`.
@@ -60,7 +60,7 @@
 
 - **Ligne** : 73
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : aides : `creer()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->postJson('/interne/messages', $this->messageSigne($this->creer('0123456789abcdef0123456789abcdef')))` ; `$this->creer('0123456789abcdef0123456789abcdef')`.
@@ -81,7 +81,7 @@
 
 - **Ligne** : 120
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : DataProvider ; aides : `creer()` ; horloge : `$this->travelTo(self::aParis('2026-11-16 11:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->postJson('/interne/messages', $this->messageSigne([...$this->creer('0123456789abcdef0123456789abcdef'), ...$change]))` ; `$this->creer('0123456789abcdef0123456789abcdef')`.
@@ -100,7 +100,7 @@
 
 - **Ligne** : 130
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : aides : `creer()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->creer('0123456789abcdef0123456789abcdef')` ; `$this->postJson('/interne/messages', ['message' => $signe['message'], 'signature' => $this->messageSigne(['quoi' => 'etat', 'reference' => str_repeat…` ; `$this->postJson('/interne/messages', $this->messageSigne($this->creer('0123456789abcdef0123456789abcdef'), $autre))` ; `$this->postJson('/interne/messages', $this->messageSigne([...$this->creer('0123456789abcdef0123456789abcdef'), 'kid' => 'inconnue']))`.
@@ -123,7 +123,7 @@
 
 - **Ligne** : 144
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : `$this->travelTo(self::aParis('2026-11-16 11:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->postJson('/interne/messages', $signe)` ; `$this->postJson('/interne/messages', $this->messageSigne([...$etat, 'emis_le' => '2026-11-16T09:54:59Z']))` ; `$this->postJson('/interne/messages', $this->messageSigne([...$etat, 'emis_le' => '2026-11-16T10:00:31Z']))` ; `$this->postJson('/interne/messages', $this->messageSigne([...$etat, 'emis_le' => '2026-11-16T09:55:01Z']))`.
@@ -147,7 +147,7 @@
 
 - **Ligne** : 159
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : `$this->travelTo(self::aParis('2026-11-16 11:00:00'))` ; `$this->travel(61)` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->postJson('/interne/messages', $this->messageSigne(['quoi' => 'etat', 'reference' => str_repeat('c', 32)]))` ; `$this->postJson('/interne/messages', ['message' => '{}', 'signature' => 'fausse'])` ; `$this->postJson('/interne/messages', $signe)`.
@@ -168,7 +168,7 @@
 
 - **Ligne** : 179
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->postJson('/interne/messages', $this->messageSigne(['quoi' => 'etat', 'reference' => $copie->reference]))`.
@@ -187,7 +187,7 @@
 
 - **Ligne** : 188
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->postJson('/interne/messages', $this->messageSigne(['quoi' => 'renouveler_le_lien', 'reference' => $copie->reference, 'empreinte_du_lien' => $n…` ; `$this->postJson('/interne/messages', $this->messageSigne(['quoi' => 'renouveler_le_lien', 'reference' => $copie->reference, 'empreinte_du_lien' => ha…`.

@@ -1,7 +1,7 @@
 # `tests/Browser/Demonstration/BalayageDesCopiesTest.php`
 
 - **Sort du fichier** : retirer
-- **Module** : 19 (1)
+- **Module** : 26 (1)
 - **Objet** : Pages des copies du site de démonstration : supprimées avec le site.
 - **Tests** : 1 ; **assertions** (développées dans les aides) : 55 ; sorts : retirer 1
 
@@ -9,7 +9,7 @@
 
 - **Ligne** : 30
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : préparation : with ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.

@@ -25,13 +25,13 @@ Ce qui manque au code existant s'ajoute dans le lot qui le décrit (`cahier/5`, 
 
 ## Totaux
 
-2109 fichiers : 557 à garder, 1299 à adapter, 14 à remplacer, 239 à retirer.
+2109 fichiers : 555 à garder, 1301 à adapter, 14 à remplacer, 239 à retirer.
 
 ### Par partie
 
 | Partie | Fichiers | Garder | Adapter | Remplacer | Retirer |
 | --- | --- | --- | --- | --- | --- |
-| [`app-domain-tenancy.md`](app-domain-tenancy.md) | 212 | 82 | 126 | 4 | 0 |
+| [`app-domain-tenancy.md`](app-domain-tenancy.md) | 212 | 81 | 127 | 4 | 0 |
 | [`app-domain-facturation.md`](app-domain-facturation.md) | 161 | 43 | 118 | 0 | 0 |
 | [`app-domain-caisse-charges-tableau.md`](app-domain-caisse-charges-tableau.md) | 118 | 45 | 73 | 0 | 0 |
 | [`app-domain-cabinets.md`](app-domain-cabinets.md) | 57 | 39 | 16 | 2 | 0 |
@@ -45,7 +45,7 @@ Ce qui manque au code existant s'ajoute dans le lot qui le décrit (`cahier/5`, 
 | [`tests-feature-2.md`](tests-feature-2.md) | 254 | 24 | 228 | 0 | 2 |
 | [`tests-browser.md`](tests-browser.md) | 87 | 11 | 70 | 0 | 6 |
 | [`tests-unit-et-appuis.md`](tests-unit-et-appuis.md) | 103 | 71 | 29 | 0 | 3 |
-| [`config-et-outillage.md`](config-et-outillage.md) | 58 | 36 | 19 | 0 | 3 |
+| [`config-et-outillage.md`](config-et-outillage.md) | 58 | 35 | 20 | 0 | 3 |
 
 ### Par lot
 
@@ -61,7 +61,7 @@ Un fichier compte dans son lot principal (colonne « Lot » des lignes) ; la der
 | L06 | 44 | 30 | 14 | 0 | 0 | 86 |
 | L07 | 27 | 18 | 9 | 0 | 0 | 47 |
 | L08 | 56 | 45 | 11 | 0 | 0 | 85 |
-| L09 | 78 | 63 | 15 | 0 | 0 | 131 |
+| L09 | 78 | 61 | 17 | 0 | 0 | 131 |
 | L10 | 4 | 1 | 3 | 0 | 0 | 11 |
 | L11 | 12 | 1 | 11 | 0 | 0 | 62 |
 | L12 | 21 | 10 | 11 | 0 | 0 | 50 |
@@ -97,6 +97,7 @@ Un fichier compte dans son lot principal (colonne « Lot » des lignes) ; la der
 | L53 | 0 | 0 | 0 | 0 | 0 | 2 |
 | L70 | 0 | 0 | 0 | 0 | 0 | 2 |
 | L80 | 1 | 1 | 0 | 0 | 0 | 1 |
+| L84 | 0 | 0 | 0 | 0 | 0 | 4 |
 | L86 | 2 | 2 | 0 | 0 | 0 | 10 |
 
 Les lots absents de ce tableau n'ont aucun code existant : ils écrivent tout ce que `cahier/5` décrit.

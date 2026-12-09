@@ -1,7 +1,7 @@
 # `tests/Feature/Editeur/CorrectionDuSirenDUnCabinetTest.php`
 
 - **Sort du fichier** : adapter
-- **Module** : 19 (10)
+- **Module** : 25 (10)
 - **Objet** : Procédures de l'éditeur.
 - **Tests** : 10 ; **assertions** (développées dans les aides) : 127 ; sorts : adapter 10
 
@@ -9,8 +9,8 @@
 
 - **Ligne** : 76
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUnCabinet()`, `ouvrirUneSociete()`, `lierLeCabinet()`, `collaborateur()`, `proprietaireDuCabinet()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : `$this->actingAs($compte)`.
 - **Geste** : `$this->lierLeCabinet($cabinet, $magasin)` ; `$this->inviterUneEntreprise($cabinet, $sirenInvite, 'invitee@example.test')` ; `$this->demanderLeRattachement($cabinet, $inscrite, 'inscrite@example.test')` ; `app(TenantContext::class)` ; `app(DesignerUnCabinetAction::class)` ; `->handle($designante->proprietaire()->sole(), $designante, $cabinet->fresh())` ; `$this->get(ClientDuCabinetResource::getUrl('view', ['record' => $lien->uuid], panel: 'cabinet', tenant: $cabinet))` ; `app(InviterUneEntrepriseAction::class)` ….
 - **Ce qui change** :
@@ -46,8 +46,8 @@
 
 - **Ligne** : 117
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUnCabinet()`, `ouvrirUneSociete()`, `lierLeCabinet()`, `proprietaireDuCabinet()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->lierLeCabinet($cabinet, $magasin)` ; `Livewire::test(TableauDeBordDuCabinet::class)` ; `->callAction('mettreFinAuLien', arguments: ['uuid' => $lien->uuid])`.
 - **Ce qui change** :
@@ -71,8 +71,8 @@
 
 - **Ligne** : 138
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUnCabinet()`, `ouvrirUneSociete()`, `lierLeCabinet()`, `collaborateur()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : `$this->actingAs($collaborateur)`.
 - **Geste** : `$this->lierLeCabinet($cabinet, $magasin)` ; `app(ComponentRegistry::class)` ; `$this->get(FactureResource::getUrl('index', tenant: $magasin))`.
 - **Ce qui change** :
@@ -100,8 +100,8 @@
 
 - **Ligne** : 160
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUnCabinet()`, `ouvrirUneSociete()`, `lierLeCabinet()`, `proprietaireDuCabinet()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->lierLeCabinet($cabinet, $premier)` ; `$this->lierLeCabinet($cabinet, $second)`.
 - **Ce qui change** :
@@ -128,8 +128,8 @@
 
 - **Ligne** : 189
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUnCabinet()`, `ouvrirUneSociete()`, `lierLeCabinet()`, `collaborateur()`, `proprietaireDuCabinet()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : `$this->actingAs($collaborateur)`.
 - **Geste** : `$this->lierLeCabinet($cabinet, $magasin)` ; `app(AnnuaireDeLOrdre::class)` ; `app(VerifierLOrdreAction::class)` ; `->handle($this->proprietaireDuCabinet($cabinet), $cabinet->fresh(), ['numero_ordre' => '75-00042', 'conseil_regional' => FauxAnnuaireDeLOrdre::CONSEI…`.
 - **Ce qui change** :
@@ -156,8 +156,8 @@
 
 - **Ligne** : 216
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUnCabinet()`, `ouvrirUneSociete()`, `lierLeCabinet()`, `proprietaireDuCabinet()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->lierLeCabinet($cabinet, $magasin)` ; `app(RepertoireSirene::class)` ; `app(ConstaterLInscriptionALOrdreAction::class)` ; `->handle($cabinet->fresh(), $this->editeur(), '75-00042', FauxAnnuaireDeLOrdre::CONSEIL_DU_CABINET_DE_TEST, true)`.
 - **Ce qui change** :
@@ -182,8 +182,8 @@
 
 - **Ligne** : 243
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUnCabinet()`, `ouvrirUneSociete()`, `lierLeCabinet()`, `proprietaireDuCabinet()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->lierLeCabinet($cabinet, $magasin)` ; `app(AnnuaireDeLOrdre::class)` ; `app(VerifierLOrdreAction::class)` ; `->handle($this->proprietaireDuCabinet($cabinet), $cabinet->fresh(), ['numero_ordre' => '75-00042', 'conseil_regional' => FauxAnnuaireDeLOrdre::CONSEI…` ; `app(ConstaterLInscriptionALOrdreAction::class)` ; `->handle($cabinet->fresh(), $this->editeur(), '75-00042', FauxAnnuaireDeLOrdre::CONSEIL_DU_CABINET_DE_TEST, true)` ; `$this->get(TableauDeBordDuCabinet::getUrl(panel: 'cabinet', tenant: $cabinet))` ; `$this->get(VerificationDuCabinet::getUrl(panel: 'cabinet', tenant: $cabinet))`.
 - **Ce qui change** :
@@ -214,8 +214,8 @@
 
 - **Ligne** : 273
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUnCabinet()`, `ouvrirUneSociete()`, `lierLeCabinet()`, `collaborateur()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->lierLeCabinet($cabinet, $magasin)` ; `$this->lierLeCabinet($autreCabinet, $autreClient)`.
 - **Ce qui change** :
@@ -244,8 +244,8 @@
 
 - **Ligne** : 303
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUnCabinet()`, `ouvrirUneSociete()`, `lierLeCabinet()`, `proprietaireDuCabinet()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->lierLeCabinet($cabinet, $magasin)` ; `app(AnnuaireDeLOrdre::class)` ; `app(VerifierLOrdreAction::class)` ; `->handle($this->proprietaireDuCabinet($cabinet), $cabinet->fresh(), ['numero_ordre' => '75-00042', 'conseil_regional' => FauxAnnuaireDeLOrdre::CONSEI…` ; `->handle(app(AccesDesCabinets::class))`.
 - **Ce qui change** :
@@ -268,8 +268,8 @@
 
 - **Ligne** : 328
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `ouvrirUnCabinet()`, `ouvrirUneSociete()`, `lierLeCabinet()`, `proprietaireDuCabinet()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->lierLeCabinet($cabinet, $clients[0])` ; `$this->lierLeCabinet($autreCabinet, $clientDeLAutre)` ; `$this->lierLeCabinet($cabinet, $clients[1])` ; `$this->lierLeCabinet($cabinet, $clients[2])`.
 - **Ce qui change** :

@@ -1,7 +1,7 @@
 # `tests/Feature/Demonstration/CopiesConcurrenceTest.php`
 
 - **Sort du fichier** : retirer
-- **Module** : 19 (6)
+- **Module** : 26 (6)
 - **Objet** : Site de démonstration (copies, bases modèles, lien, messages signés) : supprimé par le premier lot.
 - **Tests** : 6 ; **assertions** (développées dans les aides) : 58 ; sorts : retirer 6
 
@@ -9,7 +9,7 @@
 
 - **Ligne** : 39
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : `$this->travelTo(self::aParis('2026-11-20 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `->select('select pg_advisory_lock(hashtext(?))', ['demonstration-modele-'.TypeDActivite::Services->value])` ; `app(FinDesCopies::class)` ; `->select('select pg_advisory_unlock_all()')`.
@@ -38,7 +38,7 @@
 
 - **Ligne** : 71
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : `$this->travelTo(self::aParis('2026-11-20 10:00:00'))` ; `$this->travelTo($copie->fin->addMinute())` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(FinDesCopies::class)` ; `app(BasesDeLaDemonstration::class)`.
@@ -66,7 +66,7 @@
 
 - **Ligne** : 104
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : `$this->travelTo(self::aParis('2026-11-20 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(BasesDeLaDemonstration::class)` ; `app(MigrationDesCopies::class)`.
@@ -95,7 +95,7 @@
 
 - **Ligne** : 163
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(OuvertureDUneCopie::class)` ; `DB::transaction(function () use ($referenceB): void { User::query()->orderBy('id')->firstOrFail()->forceFill(['name' => 'Seulement dans la copie A'])…`.
@@ -116,7 +116,7 @@
 
 - **Ligne** : 194
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(OuvertureDUneCopie::class)`.
@@ -135,7 +135,7 @@
 
 - **Ligne** : 222
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(PlaceDesCopies::class)`.

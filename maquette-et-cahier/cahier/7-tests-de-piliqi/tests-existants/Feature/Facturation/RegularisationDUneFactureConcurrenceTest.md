@@ -1,7 +1,7 @@
 # `tests/Feature/Facturation/RegularisationDUneFactureConcurrenceTest.php`
 
 - **Sort du fichier** : adapter
-- **Module** : 19 (5)
+- **Module** : 25 (5)
 - **Objet** : Régularisation après la correction du SIREN par l'éditeur.
 - **Tests** : 5 ; **assertions** (développées dans les aides) : 58 ; sorts : adapter 5
 
@@ -9,8 +9,8 @@
 
 - **Ligne** : 61
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `factureDUneSocieteCorrigee()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(TenantContext::class)` ; `->set(Magasin::query()->findOrFail($magasinId))` ; `app(FaireLAvoirDeRegularisationAction::class)` ; `->handle(User::query()->findOrFail($proprietaireId), Facture::query()->findOrFail($factureId))` ; `->handle($proprietaire, $facture)` ; `app(VerificateurIntegrite::class)`.
 - **Ce qui change** :
@@ -36,8 +36,8 @@
 
 - **Ligne** : 86
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `factureDUneSocieteCorrigee()`, `responsableDeTest()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(FaireLAvoirDeRegularisationAction::class)` ; `->handle($this->proprietaireDe($magasin), $facture)` ; `app(TenantContext::class)` ; `->set($magasin)` ; `app(EmettreLaFactureRectificativeAction::class)` ; `->handle(self::responsableDeTest($magasin), Facture::query()->findOrFail($factureId))` ; `->handle($responsable, $facture->fresh())` ; `app(VerificateurIntegrite::class)`.
 - **Ce qui change** :
@@ -62,8 +62,8 @@
 
 - **Ligne** : 117
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `factureDUneSocieteCorrigee()`, `responsableDeTest()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(EnregistrerPaiementAction::class)` ; `->handle(self::responsableDeTest($magasin), $facture->client, [ 'mode_paiement' => ModePaiement::Virement->value, 'montant' => '240.00', 'recu_le' =>…` ; `app(TenantContext::class)` ; `->set($magasin)` ; `app(EmettreLaFactureRectificativeAction::class)` ; `->handle(self::responsableDeTest($magasin), Facture::query()->findOrFail($factureId))` ; `app(FaireLAvoirDeRegularisationAction::class)` ; `->handle($this->proprietaireDe($magasin), $facture->fresh())` ….
 - **Ce qui change** :
@@ -88,8 +88,8 @@
 
 - **Ligne** : 153
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `factureDUneSocieteCorrigee()`, `proprietaireDe()`, `responsableDeTest()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(TenantContext::class)` ; `->set(Magasin::query()->findOrFail($magasinId))` ; `app(FaireLAvoirDeRegularisationAction::class)` ; `->handle(User::query()->findOrFail($proprietaireId), Facture::query()->findOrFail($factureId))` ; `app(EmettreLaFactureRectificativeAction::class)` ; `->handle(self::responsableDeTest($magasin), $facture->fresh())` ; `app(VerificateurIntegrite::class)`.
 - **Ce qui change** :
@@ -116,8 +116,8 @@
 
 - **Ligne** : 189
 - **Sort** : adapter
-- **Module** : 19
-- **Clé** : à reprendre par le module 19
+- **Module** : 25
+- **Clé** : à reprendre par le module 25
 - **Données de départ** : préparation : setUp ; aides : `factureDUneSocieteCorrigee()`, `proprietaireDe()`, `responsableDeTest()` ; horloge : `$this->travelTo(self::aParis('2026-11-02 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(FaireLAvoirDeRegularisationAction::class)` ; `->handle($proprietaire, $facture->fresh())` ; `app(EmettreLaFactureRectificativeAction::class)` ; `->handle(self::responsableDeTest($magasin), $facture->fresh())` ; `app(TenantContext::class)` ; `->set(Magasin::query()->findOrFail($magasinId))` ; `app(ContrePasserPaiementAction::class)` ; `->handle(User::query()->findOrFail($proprietaireId), Paiement::query()->findOrFail($centId), 'Chèque impayé')` ….
 - **Ce qui change** :

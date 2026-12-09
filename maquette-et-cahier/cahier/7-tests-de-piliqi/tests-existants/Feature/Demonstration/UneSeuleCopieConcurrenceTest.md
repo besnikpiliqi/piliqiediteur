@@ -1,7 +1,7 @@
 # `tests/Feature/Demonstration/UneSeuleCopieConcurrenceTest.php`
 
 - **Sort du fichier** : retirer
-- **Module** : 19 (1)
+- **Module** : 26 (1)
 - **Objet** : Site de démonstration (copies, bases modèles, lien, messages signés) : supprimé par le premier lot.
 - **Tests** : 1 ; **assertions** (développées dans les aides) : 9 ; sorts : retirer 1
 
@@ -9,7 +9,7 @@
 
 - **Ligne** : 31
 - **Sort** : retirer
-- **Module** : 19
+- **Module** : 26
 - **Clé** : —
 - **Données de départ** : aides : `proprietaireDe()`, `ouvrirUneSociete()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(DemanderUneDemonstrationAction::class)` ; `->handle(User::query()->findOrFail($identifiant), null, null)` ; `->handle($proprietaire, null, null)`.

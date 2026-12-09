@@ -773,6 +773,8 @@ le contrôle C18 de `maquette/outils/verifier.py` le vérifie (`0-lire-ce-cahier
 | 2 | Décisions de l'éditeur › Écrans | Sur un téléphone, les listes de l'établissement s'affichent | `module-19-ecrans-communs.md` | L86 | écran ou geste |
 | 2 | Décisions de l'éditeur › Écrans | Une liste d'une fiche s'affiche en un seul | `module-19-ecrans-communs.md` | L86 | écran ou geste |
 | 2 | Décisions de l'éditeur › Écrans | Une fenêtre de sélection en plein écran (« | `module-19-ecrans-communs.md` | L86 | écran ou geste |
+| 2 | Décisions de l'éditeur › Écrans | Une fenêtre qui porte un formulaire de gestes | `module-19-ecrans-communs.md` | L86 | écran ou geste |
+| 2 | Décisions de l'éditeur › Écrans | Un choix entre options (ronds ou cases) s'écrit | `module-19-ecrans-communs.md` | L86 | écran ou geste |
 | 2 | Décisions de l'éditeur › Écrans | Une notification de la cloche arrivée pendant qu'une | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L08 ; L86 | écran ou geste |
 | 3 | Décisions de l'éditeur › Écrans | la carte glisse depuis le bord droit, en | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L08 ; L86 | écran ou geste |
 | 3 | Décisions de l'éditeur › Écrans | elle reste 8 secondes, ou tant que la | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L08 ; L86 | écran ou geste |

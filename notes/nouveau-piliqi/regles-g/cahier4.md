@@ -325,13 +325,19 @@ Lignes à ajouter après celle de R9 (ligne 2091), sans l'en-tête, répété ic
 | R17 | Paiement en ligne | Enregistré par PILIQI à la confirmation du prestataire, pour la somme entière, frais en charge ; argent directement à l'établissement | `paiements-et-avoirs.md`, `caisse-et-clotures.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R18 | Visa de détaxe pendant une suspension | Visa noté, régularisation au mois du visa, à reporter sur la déclaration faite hors de PILIQI | `territoires-et-ventes-hors-de-france.md`, `charges-et-tva.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 
-## R19 · Crédit de TVA après la levée d'une suspension (décision de Claude, 09/12/2026)
+## R19 · TVA et clôture après la levée d'une suspension (décision de Claude, 09/12/2026)
 
-**Question.** Après la levée d'une suspension, d'où repart la chaîne du crédit de TVA, alors que les CA3 de la suspension ont été déposées hors de PILIQI ?
+**Question.** Après la levée d'une suspension, d'où repart la chaîne du crédit de TVA, et comment se clôture l'exercice qui couvre la suspension, alors que les CA3 de cette période ont été déposées hors de PILIQI ?
 
-**Réponse écrite dans les règles** (`charges-et-tva.md`, « Société suspendue, résiliée, révoquée ou close ») : PILIQI reprend au mois en cours, et la chaîne repart d'un nouveau crédit de départ, que la société indique pour sa dernière déclaration déposée hors de PILIQI (« Crédit de TVA de départ », avec ses états « à vérifier » et la comparaison du cabinet) ; tant qu'il n'est pas indiqué, la TVA de la reprise est une estimation sans crédit reporté.
+**Réponse écrite dans les règles** (`charges-et-tva.md`, « Société suspendue, résiliée, révoquée ou close ») : PILIQI reprend au mois en cours ; la société note, comme une CA3 notée et même avec un cabinet lié, chaque CA3 déposée hors de PILIQI pendant la suspension, la dernière ancrant la chaîne du crédit ; tant qu'elles ne sont pas notées, la TVA de la reprise est une estimation sans crédit reporté, et l'exercice qui couvre la suspension ne se clôture pas dans PILIQI. Une société résiliée, révoquée ou close ne clôture plus d'exercice dans PILIQI.
 
-**À faire confirmer.** Qu'un crédit à reporter (ligne 27) d'une CA3 déposée hors de PILIQI suffit à ancrer la suite, sans autre pièce.
+**À faire confirmer.** Que les CA3 notées (période, ligne 27, TVA nette due, date de dépôt, accusé) suffisent à passer les écritures de liquidation de la période de suspension et à ancrer la suite, sans autre pièce.
+
+## R20 · CA3 déposée par le cabinet lié, copiée dans la société (décision de Claude, 09/12/2026)
+
+**Réponse écrite dans les règles** (`charges-et-tva.md`, « Déclaration de TVA (CA3) » ; `cabinets.md`, fin d'un lien) : à l'accusé de la DGFiP, PILIQI copie dans la société la CA3 que le cabinet lié a télétransmise pour elle ; la comptabilité de la société en tire l'écriture de liquidation, et la copie lui reste à la fin du lien.
+
+**À faire confirmer.** Que la CA3 déposée au titre du mandat est bien une pièce de la société, qu'elle garde après la fin de la mission.
 
 ## Q2 · Catégorie E ou O d'une prestation à un professionnel établi hors de l'Union (en attente de l'éditeur)
 

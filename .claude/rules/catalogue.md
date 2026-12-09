@@ -29,10 +29,11 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - sa référence suit la règle des références des produits, et sa fiche s'archive et se restaure comme celle d'un produit.
   - Dans un établissement qui a coché « Restauration », chaque produit et chaque article fabriqué a deux taux, sur place et à emporter, que PILIQI propose et que la fiche garde une fois confirmés (voir « Prix et TVA des ventes ») ; un menu à prix unique qui mêle plusieurs taux garde sur sa fiche ses composants et leur prix TTC à la carte, sans lesquels il ne se vend pas.
   - Dans un établissement qui a coché « Chantiers », la fiche d'un service porte la case « Travaux dans un logement », recopiée sur chaque ligne qui le vend (voir « Prix et TVA des ventes », « Taux de TVA »).
+  - PILIQI ne vend ni carte cadeau ni bon d'achat, pas même comme un produit ordinaire : aucun produit, aucun mode de paiement ni aucun écran ne sert à en vendre ou à en encaisser, et la maquette, la démonstration et les données d'exemple n'en montrent aucun ; le seul bon est le bon d'avoir d'un retour (voir « Paiements et avoirs, demandes répétées ») (décision du 12/10/2026).
   - Le client comptoir :
     - ne s'archive jamais ;
     - n'apparaît ni dans la liste des clients ni dans leurs sélecteurs, ne se consulte ni ne se modifie ;
-    - reste « Client comptoir » sur ses tickets et ses avoirs, et ses avoirs sont des bons d'avoir, jamais un crédit du client ;
+    - reste « Client comptoir » sur ses tickets et ses avoirs, et ses avoirs sont des bons d'avoir, jamais un crédit du client, sauf l'avoir d'annulation d'un ticket transformé en facture, dont le crédit règle cette seule facture (voir « Documents de vente », « Transformer un ticket en facture ») ;
     - anonyme, il ne se relance jamais : « Relancer » ne s'offre sur aucun de ses tickets et la relance est refusée, même par une requête forgée, « Envoyer par e-mail » restant possible pour un ticket donné au client présent.
   - Les relances automatiques ne partent qu'aux clients professionnels, sauf si l'établissement coche « Relancer aussi les particuliers » (Paramètres de l'établissement, avec les relances, chaque changement inscrit au journal d'audit).
     - « Relancer », à la main, reste possible pour un client particulier qui a une adresse e-mail.

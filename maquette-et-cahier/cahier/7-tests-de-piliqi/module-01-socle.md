@@ -10899,7 +10899,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Règles protégées** :
   - `societe-et-etablissements.md` · Dans une société suspendue, résiliée ou révoquée, fermer
   - `societe-et-etablissements.md` · Une société suspendue ou résiliée met tous ses
-  - `societe-et-etablissements.md` · Clôtures, statuts, déclarations et preuves d'exonération (preuves d'export
+  - `societe-et-etablissements.md` · Clôtures, statuts, e-reporting des établissements et preuves d'exonération
 - **Données de départ** :
   - `JeuDIsolation` du module 1 (en tête de ce fichier) ; A suspendue, puis résiliée, puis révoquée.
 - **Geste** : P ferme A1 (`POST /societe/{societe}/etablissements/{etablissement}/fermeture`) ; dans A suspendue puis
@@ -13559,7 +13559,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Groupe** : aucun.
 - **Règles protégées** :
   - `societe-et-etablissements.md` · Société ou établissement suspendu, fermé, résilié ou révoqué
-  - `societe-et-etablissements.md` · Clôtures, statuts, déclarations et preuves d'exonération (preuves d'export
+  - `societe-et-etablissements.md` · Clôtures, statuts, e-reporting des établissements et preuves d'exonération
   - `CLAUDE.md` · Le calendrier d'un établissement est celui de son
   - `cahier/2` · `etablissements.etablissements_ferme_en_lecture_seule`
 - **Données de départ** :
@@ -13742,7 +13742,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Groupe** : aucun.
 - **Règles protégées** :
   - `societe-et-etablissements.md` · Société ou établissement suspendu, fermé, résilié ou révoqué
-  - `societe-et-etablissements.md` · Clôtures, statuts, déclarations et preuves d'exonération (preuves d'export
+  - `societe-et-etablissements.md` · Clôtures, statuts, e-reporting des établissements et preuves d'exonération
   - `CLAUDE.md` · Le calendrier d'un établissement est celui de son
   - `cahier/2` · `etablissements.etablissements_ferme_en_lecture_seule`
 - **Données de départ** :
@@ -13771,7 +13771,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Groupe** : aucun.
 - **Règles protégées** :
   - `societe-et-etablissements.md` · Société ou établissement suspendu, fermé, résilié ou révoqué
-  - `societe-et-etablissements.md` · Clôtures, statuts, déclarations et preuves d'exonération (preuves d'export
+  - `societe-et-etablissements.md` · Clôtures, statuts, e-reporting des établissements et preuves d'exonération
   - `cahier/2` · `etablissements.etablissements_ferme_en_lecture_seule`
 - **Données de départ** :
   - Une société validée et son établissement, ouverts par `ouvrirLEtablissement()` (la société naît de son
@@ -13796,7 +13796,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Groupe** : aucun.
 - **Règles protégées** :
   - `societe-et-etablissements.md` · Société ou établissement suspendu, fermé, résilié ou révoqué
-  - `societe-et-etablissements.md` · Clôtures, statuts, déclarations et preuves d'exonération (preuves d'export
+  - `societe-et-etablissements.md` · Clôtures, statuts, e-reporting des établissements et preuves d'exonération
   - `cahier/2` · `etablissements.etablissements_ferme_en_lecture_seule`
 - **Données de départ** :
   - Une société validée et son établissement, ouverts par `ouvrirLEtablissement()` (la société naît de son
@@ -13820,7 +13820,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   d'exonération) et L24 (bordereaux de détaxe) l'étendent.
 - **Groupe** : aucun.
 - **Règles protégées** :
-  - `societe-et-etablissements.md` · Clôtures, statuts, déclarations et preuves d'exonération (preuves d'export
+  - `societe-et-etablissements.md` · Clôtures, statuts, e-reporting des établissements et preuves d'exonération
   - `territoires-et-ventes-hors-de-france.md` · Noter ces preuves, comme le n° du bordereau
 - **Données de départ** :
   - Une société validée, son établissement (métropole, calendrier de Paris) et ses comptes, par `ouvrirUneSociete()`

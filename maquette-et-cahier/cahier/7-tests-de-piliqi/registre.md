@@ -60,6 +60,7 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 2 | Décisions de l'éditeur › Achats et stock | Le grand livre du stock est en ajout | `module-05-produits-achats-et-stock.md` ; `module-06-ventes-et-caisse.md` | L17 ; L23 | base |
 | 3 | Décisions de l'éditeur › Achats et stock | Seul un produit suivi en stock a des | `module-05-produits-achats-et-stock.md` ; `module-06-ventes-et-caisse.md` | L17 ; L23 | base |
 | 3 | Décisions de l'éditeur › Achats et stock | Un objet racheté entre au grand livre une | `module-05-produits-achats-et-stock.md` ; `module-06-ventes-et-caisse.md` | L17 ; L23 | base |
+| 3 | Décisions de l'éditeur › Achats et stock | L'avoir d'annulation et la facture d'un ticket transformé | `module-05-produits-achats-et-stock.md` ; `module-06-ventes-et-caisse.md` | L17 ; L23 | base |
 | 2 | Décisions de l'éditeur › Achats et stock | La vérification d'intégrité de chaque nuit rapproche le | `module-05-produits-achats-et-stock.md` | L17 | action |
 | 2 | Décisions de l'éditeur › Achats et stock | Une vente d'un produit suivi en stock au-delà | `module-06-ventes-et-caisse.md` | L24 | action |
 | 3 | Décisions de l'éditeur › Achats et stock | les responsables de l'établissement le sont toujours ; | `module-06-ventes-et-caisse.md` | L24 | action |
@@ -67,6 +68,12 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 3 | Décisions de l'éditeur › Achats et stock | ces ventes sont journalisées, et des ventes simultanées | `module-06-ventes-et-caisse.md` | L24 | concurrence |
 | 2 | Décisions de l'éditeur › Achats et stock | Un ajustement du stock à la main (casse, | `module-19-ecrans-communs.md` | L78 | base |
 | 2 | Décisions de l'éditeur › Achats et stock | Un achat auprès d'un fournisseur établi à Monaco | `module-05-produits-achats-et-stock.md` | L17 | action |
+| 2 | Décisions de l'éditeur › Achats et stock | Achats hors de France (décision de Claude) : | `module-05-produits-achats-et-stock.md` | L17 | action |
+| 3 | Décisions de l'éditeur › Achats et stock | Acquisition intracommunautaire : la facture d'un fournisseur établi | `module-05-produits-achats-et-stock.md` ; `module-10-charges-et-tva.md` | L17 ; L35 | calcul |
+| 3 | Décisions de l'éditeur › Achats et stock | Importation : l'achat porte la TVA et les | `module-05-produits-achats-et-stock.md` ; `module-10-charges-et-tva.md` | L17 ; L35 | calcul |
+| 3 | Décisions de l'éditeur › Achats et stock | Frais d'approche : les frais de transport et | `module-05-produits-achats-et-stock.md` | L17 | calcul |
+| 3 | Décisions de l'éditeur › Achats et stock | Monnaie : une facture en monnaie étrangère se | `module-05-produits-achats-et-stock.md` | L17 | calcul |
+| 3 | Décisions de l'éditeur › Achats et stock | En franchise en base, un achat de marchandises | `module-05-produits-achats-et-stock.md` | L17 | base, calcul |
 | 2 | Décisions de l'éditeur › Achats et stock | Une facture d'achat porte le numéro de la | `module-05-produits-achats-et-stock.md` | L17 | action |
 | 2 | Décisions de l'éditeur › Achats et stock | Une facture d'achat fige à sa validation l'identité | `module-05-produits-achats-et-stock.md` | L17 | action |
 | 3 | Décisions de l'éditeur › Achats et stock | Celle que crée le livre de police pour | `module-05-produits-achats-et-stock.md` | L17 | action |
@@ -249,6 +256,7 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 3 | Décisions de l'éditeur › Caisse et clôtures | Le bouton « Fermer ma caisse » reste | `module-06-ventes-et-caisse.md` | L21 ; L24 | action, écran ou geste |
 | 3 | Décisions de l'éditeur › Caisse et clôtures | Le relevé d'une caisse personnelle compte à part | `module-06-ventes-et-caisse.md` | L21 ; L24 | action |
 | 3 | Décisions de l'éditeur › Caisse et clôtures | Il compte de même à part les dépôts | `module-06-ventes-et-caisse.md` | L21 ; L24 | action |
+| 3 | Décisions de l'éditeur › Caisse et clôtures | Un paiement en ligne et sa contre-passation, enregistrés | `module-06-ventes-et-caisse.md` | L21 ; L82 | action |
 | 3 | Décisions de l'éditeur › Caisse et clôtures | La fenêtre de confirmation prévient qu'ensuite plus aucune | `module-06-ventes-et-caisse.md` | L21 ; L24 | action, écran ou geste |
 | 3 | Décisions de l'éditeur › Caisse et clôtures | Sans clôture manuelle, la clôture automatique le fait, | `module-06-ventes-et-caisse.md` | L21 ; L24 | action |
 | 3 | Décisions de l'éditeur › Caisse et clôtures | Un ticket Z est produit chaque jour du | `module-06-ventes-et-caisse.md` | L21 ; L24 | action |
@@ -264,6 +272,7 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 4 | Décisions de l'éditeur › Caisse et clôtures | le crédit d'avoir utilisé et les remboursements de | `module-06-ventes-et-caisse.md` ; `module-08-activites-des-etablissements.md` | L21 ; L22 ; L31 ; L33 | action |
 | 4 | Décisions de l'éditeur › Caisse et clôtures | les grands totaux perpétuels de l'établissement (voir ci-dessous) | `module-06-ventes-et-caisse.md` ; `module-08-activites-des-etablissements.md` | L21 ; L22 ; L31 ; L33 | calcul |
 | 3 | Décisions de l'éditeur › Caisse et clôtures | Ventes et encaissements diffèrent quand un client garde | `module-06-ventes-et-caisse.md` ; `module-08-activites-des-etablissements.md` | L21 ; L22 ; L31 ; L33 | action |
+| 3 | Décisions de l'éditeur › Caisse et clôtures | L'avoir d'annulation et la facture d'un ticket transformé | `module-06-ventes-et-caisse.md` | L21 ; L23 | action |
 | 2 | Décisions de l'éditeur › Caisse et clôtures | Clôtures du mois et de l'exercice : | `module-06-ventes-et-caisse.md` | L26 | calcul |
 | 3 | Décisions de l'éditeur › Caisse et clôtures | Chaque mois et chaque exercice de l'établissement ont | `module-06-ventes-et-caisse.md` | L26 | calcul |
 | 3 | Décisions de l'éditeur › Caisse et clôtures | Elle additionne les montants de leurs clôtures du | `tests-generaux.md` ; `module-06-ventes-et-caisse.md` | L26 | calcul |
@@ -312,6 +321,7 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 4 | Décisions de l'éditeur › Caisse et clôtures | les entrées d'audit de gestion des accès (après | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` ; `module-19-ecrans-communs.md` | L05 ; L09 ; L80 | action |
 | 4 | Décisions de l'éditeur › Caisse et clôtures | les vérifications d'une société, ses codes de courrier | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` ; `module-19-ecrans-communs.md` | L05 ; L09 ; L80 | action |
 | 4 | Décisions de l'éditeur › Caisse et clôtures | l'identité du vendeur d'une ligne du livre de | `module-12-livre-de-police.md` ; `module-19-ecrans-communs.md` | L42 ; L80 | action |
+| 4 | Décisions de l'éditeur › Caisse et clôtures | un ticket Z qui n'a pas été produit | `module-06-ventes-et-caisse.md` ; `module-19-ecrans-communs.md` | L21 ; L80 | action |
 | 4 | Décisions de l'éditeur › Caisse et clôtures | après la livraison de l'export complet d'une société | `module-15-echanges-et-mon-cabinet.md` ; `module-19-ecrans-communs.md` | L70 ; L80 | action |
 | 2 | Décisions de l'éditeur › Caisse et clôtures | Mode d'entraînement de la caisse : aucun. La | `tests-generaux.md` | L01 | général |
 | 2 | Décisions de l'éditeur › Caisse et clôtures | Attestation : | `module-06-ventes-et-caisse.md` | L26 | action |
@@ -338,6 +348,7 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 3 | Décisions de l'éditeur › Clients, produits, fournisseurs | sa référence suit la règle des références des | `module-04-catalogue.md` | L15 | action |
 | 2 | Décisions de l'éditeur › Clients, produits, fournisseurs | Dans un établissement qui a coché « Restauration | `module-08-activites-des-etablissements.md` | L30 | action |
 | 2 | Décisions de l'éditeur › Clients, produits, fournisseurs | Dans un établissement qui a coché « Chantiers | `module-08-activites-des-etablissements.md` | L32 | action |
+| 2 | Décisions de l'éditeur › Clients, produits, fournisseurs | PILIQI ne vend ni carte cadeau ni bon | `module-04-catalogue.md` ; `module-06-ventes-et-caisse.md` | L13 ; L22 | action, écran ou geste |
 | 2 | Décisions de l'éditeur › Clients, produits, fournisseurs | Le client comptoir : | `module-04-catalogue.md` ; `module-06-ventes-et-caisse.md` | L13 ; L24 | action |
 | 3 | Décisions de l'éditeur › Clients, produits, fournisseurs | ne s'archive jamais ; | `module-04-catalogue.md` ; `module-06-ventes-et-caisse.md` | L13 ; L24 | action |
 | 3 | Décisions de l'éditeur › Clients, produits, fournisseurs | n'apparaît ni dans la liste des clients ni | `module-04-catalogue.md` ; `module-06-ventes-et-caisse.md` | L13 ; L24 | action |
@@ -373,6 +384,7 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 1 | Décisions de l'éditeur | Charges et TVA : dans toute société, cabinet | `module-10-charges-et-tva.md` | L34 | action |
 | 2 | Décisions de l'éditeur › Charges et TVA | Données et droits | `module-10-charges-et-tva.md` | L34 | action |
 | 3 | Décisions de l'éditeur › Charges et TVA | Les charges sont des données de la société | `module-10-charges-et-tva.md` | L34 | action |
+| 3 | Décisions de l'éditeur › Charges et TVA | Une charge peut désigner un établissement fermé ou | `module-10-charges-et-tva.md` | L34 | action |
 | 3 | Décisions de l'éditeur › Charges et TVA | Le propriétaire voit tout, ajoute, saisit et corrige | `module-10-charges-et-tva.md` | L34 | action |
 | 3 | Décisions de l'éditeur › Charges et TVA | Le propriétaire ne valide que quand aucun comptable | `module-10-charges-et-tva.md` | L34 | action |
 | 3 | Décisions de l'éditeur › Charges et TVA | L'administrateur et le responsable à qui le propriétaire | `module-10-charges-et-tva.md` | L34 | action |
@@ -397,8 +409,9 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 3 | Décisions de l'éditeur › Charges et TVA | Déposée par le client, une charge est « | `module-10-charges-et-tva.md` | L34 | action |
 | 3 | Décisions de l'éditeur › Charges et TVA | Renvoyée au client avec un mot obligatoire, elle | `module-10-charges-et-tva.md` | L34 | action |
 | 3 | Décisions de l'éditeur › Charges et TVA | Validée, elle ne se modifie ni ne s'efface | `module-10-charges-et-tva.md` | L34 | base |
+| 3 | Décisions de l'éditeur › Charges et TVA | Avoir d'un fournisseur sur une charge validée (décision | `module-10-charges-et-tva.md` | L34 ; L35 | calcul |
 | 3 | Décisions de l'éditeur › Charges et TVA | Chaque geste porte son jeton de demande répétée et s'inscrit au journal d'audit de la société (catégorie « opérations ») | `module-10-charges-et-tva.md` | L34 | action |
-| 3 | Décisions de l'éditeur › Charges et TVA | Une société révoquée ou close ne fait plus que les consulter ; | `module-10-charges-et-tva.md` | L34 | action |
+| 3 | Décisions de l'éditeur › Charges et TVA | Une société suspendue, résiliée, révoquée ou close ne fait plus que consulter | `module-10-charges-et-tva.md` | L34 | action |
 | 2 | Décisions de l'éditeur › Charges et TVA | « À faire » | `module-10-charges-et-tva.md` | L34 | action |
 | 3 | Décisions de l'éditeur › Charges et TVA | Le comptable qui valide a « N charges | `module-10-charges-et-tva.md` | L34 | action, écran ou geste |
 | 3 | Décisions de l'éditeur › Charges et TVA | Le propriétaire et l'administrateur coché, dans l'espace de | `module-10-charges-et-tva.md` | L34 | action |
@@ -454,7 +467,7 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 3 | Décisions de l'éditeur › Charges et TVA | Quand la comptabilité du cabinet lié a la | `module-10-charges-et-tva.md` | L35 | action, écran ou geste |
 | 3 | Décisions de l'éditeur › Charges et TVA | Saisi par le propriétaire, il est « à | `module-10-charges-et-tva.md` | L35 | action |
 | 3 | Décisions de l'éditeur › Charges et TVA | Chaque geste porte son jeton de demande répétée et s'inscrit au journal d'audit de la société (catégorie « opérations », | `module-10-charges-et-tva.md` | L35 | base |
-| 3 | Décisions de l'éditeur › Charges et TVA | Une société révoquée ou close ne fait plus que les consulter, | `module-10-charges-et-tva.md` | L35 | action |
+| 3 | Décisions de l'éditeur › Charges et TVA | Une société suspendue, résiliée, révoquée ou close ne fait plus que les | `module-10-charges-et-tva.md` | L35 | action |
 | 3 | Décisions de l'éditeur › Charges et TVA | Une société membre d'un assujetti unique n'en a | `module-10-charges-et-tva.md` | L35 | base |
 | 3 | Décisions de l'éditeur › Charges et TVA | La période de l'arrivée, commencée avant PILIQI : | `module-10-charges-et-tva.md` | L35 | action, écran ou geste |
 | 2 | Décisions de l'éditeur › Charges et TVA | Message de la TVA | `module-10-charges-et-tva.md` | L35 | action |
@@ -478,6 +491,7 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 3 | Décisions de l'éditeur › Charges et TVA | CA3 notée : une société sans cabinet lié, | `module-10-charges-et-tva.md` | L35 | action |
 | 4 | Décisions de l'éditeur › Charges et TVA | Seuls le propriétaire et l'expert-comptable déclaré qui voit | `module-10-charges-et-tva.md` | L35 | action |
 | 4 | Décisions de l'éditeur › Charges et TVA | La période est alors déclarée, et sa ligne | `module-10-charges-et-tva.md` | L35 | action |
+| 3 | Décisions de l'éditeur › Charges et TVA | Société suspendue, résiliée, révoquée ou close (décision du | `module-10-charges-et-tva.md` | L35 | action, écran ou geste |
 | 3 | Décisions de l'éditeur › Charges et TVA | Elle reprend les montants enregistrés que compte `TvaDeLaPeriode` | `module-10-charges-et-tva.md` ; `module-17-production-comptable-2.md` | L35 ; L60 | calcul |
 | 4 | Décisions de l'éditeur › Charges et TVA | chaque base et chaque taxe sur la ligne | `module-10-charges-et-tva.md` ; `module-17-production-comptable-2.md` | L35 ; L60 | calcul |
 | 4 | Décisions de l'éditeur › Charges et TVA | une vente sur la marge, dépôt-vente compris : | `module-10-charges-et-tva.md` ; `module-17-production-comptable-2.md` | L35 ; L60 | calcul |
@@ -752,6 +766,7 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 2 | Décisions de l'éditeur › Documents de vente | Devis, états : | `module-07-devis-et-envois.md` | L25 | action |
 | 3 | Décisions de l'éditeur › Documents de vente | Seul un devis brouillon jamais numéroté se supprime. | `module-07-devis-et-envois.md` | L25 | action |
 | 3 | Décisions de l'éditeur › Documents de vente | Un devis brouillon dont la validité est déjà | `module-07-devis-et-envois.md` | L25 | action |
+| 3 | Décisions de l'éditeur › Documents de vente | Un devis n'accepte ni une date de validité | `module-07-devis-et-envois.md` | L25 | action |
 | 3 | Décisions de l'éditeur › Documents de vente | Un devis envoyé dont la validité est dépassée | `module-07-devis-et-envois.md` | L25 | action |
 | 3 | Décisions de l'éditeur › Documents de vente | Un devis repassé en brouillon perd sa date | `module-07-devis-et-envois.md` | L25 | action |
 | 3 | Décisions de l'éditeur › Documents de vente | Modifier un devis envoyé ou accepté le repasse | `module-07-devis-et-envois.md` | L25 | action |
@@ -766,6 +781,7 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 3 | Décisions de l'éditeur › Documents de vente | L'e-mail d'un envoi dont le lien ne vaut | `module-07-devis-et-envois.md` | L25 ; L27 | action |
 | 3 | Décisions de l'éditeur › Documents de vente | À un particulier, la page du lien et | `module-07-devis-et-envois.md` | L25 ; L27 | action |
 | 3 | Décisions de l'éditeur › Documents de vente | La conversion en facture reste un geste de | `module-07-devis-et-envois.md` | L25 ; L27 | action |
+| 3 | Décisions de l'éditeur › Documents de vente | Le client ne paie jamais un devis en | `module-07-devis-et-envois.md` | L25 ; L82 | action |
 | 2 | Décisions de l'éditeur › Documents de vente | Devis de dépannage, réparation ou entretien à domicile | `module-07-devis-et-envois.md` | L25 | action |
 | 3 | Décisions de l'éditeur › Documents de vente | Un établissement peut cocher dans ses paramètres (« | `module-07-devis-et-envois.md` | L25 | action |
 | 3 | Décisions de l'éditeur › Documents de vente | Chaque devis à un particulier porte alors : | `module-07-devis-et-envois.md` | L25 | action |
@@ -777,6 +793,13 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 3 | Décisions de l'éditeur › Documents de vente | Un devis accepté se transforme en facture, une | `module-07-devis-et-envois.md` | L25 | action, concurrence |
 | 3 | Décisions de l'éditeur › Documents de vente | Le devis accepté d'un chantier se facture, lui, | `module-07-devis-et-envois.md` ; `module-08-activites-des-etablissements.md` | L25 ; L32 | action |
 | 3 | Décisions de l'éditeur › Documents de vente | Un devis ne réserve aucun stock : ses | `module-06-ventes-et-caisse.md` ; `module-07-devis-et-envois.md` | L24 ; L25 | action |
+| 2 | Décisions de l'éditeur › Documents de vente | Transformer un ticket en facture (décision de Claude) | `module-06-ventes-et-caisse.md` | L21 ; L23 | action |
+| 3 | Décisions de l'éditeur › Documents de vente | Un ticket entièrement payé, retrouvé par son numéro, | `module-06-ventes-et-caisse.md` | L21 ; L23 | calcul |
+| 3 | Décisions de l'éditeur › Documents de vente | La facture est émise le jour du geste | `module-06-ventes-et-caisse.md` | L21 | action |
+| 3 | Décisions de l'éditeur › Documents de vente | L'avoir d'annulation et la facture comptent pour la | `module-06-ventes-et-caisse.md` ; `module-10-charges-et-tva.md` | L21 ; L35 | action |
+| 3 | Décisions de l'éditeur › Documents de vente | Dans l'e-reporting, l'avoir d'annulation entre dans les données | `module-06-ventes-et-caisse.md` ; `module-09-facture-electronique.md` | L21 ; L41 | action |
+| 3 | Décisions de l'éditeur › Documents de vente | Le geste est refusé pour un ticket qui | `module-06-ventes-et-caisse.md` | L21 ; L23 | action |
+| 3 | Décisions de l'éditeur › Documents de vente | Pour un client professionnel, à qui la société | `module-06-ventes-et-caisse.md` ; `module-09-facture-electronique.md` | L21 ; L39 | action |
 | 2 | Décisions de l'éditeur › Documents de vente | Chantiers (établissement « Chantiers », décision du 08/12/2026) | `module-08-activites-des-etablissements.md` | L32 | action |
 | 3 | Décisions de l'éditeur › Documents de vente | Un chantier réunit un client, une adresse et | `module-08-activites-des-etablissements.md` | L32 | action |
 | 3 | Décisions de l'éditeur › Documents de vente | Une facture de situation est numérotée comme toute | `module-08-activites-des-etablissements.md` | L32 | action |
@@ -931,6 +954,10 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 3 | Décisions de l'éditeur › Facture électronique (SUPER PDP) | pour les ventes de PILIQI, la répartition entre | `tests-generaux.md` ; `module-09-facture-electronique.md` | L41 | calcul |
 | 2 | Décisions de l'éditeur › Facture électronique (SUPER PDP) | Acomptes : une facture d'acompte se transmet comme | `module-09-facture-electronique.md` | L39 ; L41 | action |
 | 2 | Décisions de l'éditeur › Facture électronique (SUPER PDP) | Les factures aux clients publics et aux professionnels | `module-09-facture-electronique.md` | L39 | action |
+| 2 | Décisions de l'éditeur › Facture électronique (SUPER PDP) | Émission (décision de Claude) : PILIQI envoie la | `module-09-facture-electronique.md` | L39 | action |
+| 2 | Décisions de l'éditeur › Facture électronique (SUPER PDP) | E-reporting des opérations internationales entre professionnels (`b2bint_invoices`, décision | `module-09-facture-electronique.md` | L41 | action |
+| 3 | Décisions de l'éditeur › Facture électronique (SUPER PDP) | un client professionnel non établi en France (export, | `module-09-facture-electronique.md` | L41 | action |
+| 3 | Décisions de l'éditeur › Facture électronique (SUPER PDP) | dans le sens « in » entrent seulement | `module-09-facture-electronique.md` | L41 | action |
 | 2 | Décisions de l'éditeur › Facture électronique (SUPER PDP) | Le crédit d'avoir compte dans le montant déjà | `module-09-facture-electronique.md` | L39 | action |
 | 2 | Décisions de l'éditeur › Facture électronique (SUPER PDP) | Une vente à 0 % se transmet avec | `module-09-facture-electronique.md` | L39 | calcul |
 | 3 | Décisions de l'éditeur › Facture électronique (SUPER PDP) | l'export vers un territoire tiers et la livraison | `module-09-facture-electronique.md` | L39 | action |
@@ -1231,6 +1258,14 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 3 | Décisions de l'éditeur › Paiements et avoirs | Un paiement a une date de réception, au | `module-06-ventes-et-caisse.md` | L22 ; L24 | calcul |
 | 2 | Décisions de l'éditeur › Paiements et avoirs | Qui encaisse : | `module-01-socle.md` ; `module-06-ventes-et-caisse.md` | L04 ; L22 | base, action |
 | 3 | Décisions de l'éditeur › Paiements et avoirs | Un compte autorisé à vendre dans l'établissement, le | `module-01-socle.md` ; `module-06-ventes-et-caisse.md` | L04 ; L22 | base, action |
+| 2 | Décisions de l'éditeur › Paiements et avoirs | Paiement en ligne (étape 11) : | `module-06-ventes-et-caisse.md` | L82 | action |
+| 3 | Décisions de l'éditeur › Paiements et avoirs | PILIQI ne pilote aucun terminal de paiement sur | `module-06-ventes-et-caisse.md` | L22 | action |
+| 3 | Décisions de l'éditeur › Paiements et avoirs | À distance, le client paie une facture émise, | `module-06-ventes-et-caisse.md` | L82 | action |
+| 3 | Décisions de l'éditeur › Paiements et avoirs | La contestation d'un paiement en ligne par la | `module-06-ventes-et-caisse.md` | L22 ; L82 | action |
+| 3 | Décisions de l'éditeur › Paiements et avoirs | PILIQI enregistre seul le paiement en ligne, dès | `module-06-ventes-et-caisse.md` | L22 ; L82 | action |
+| 3 | Décisions de l'éditeur › Paiements et avoirs | Un devis ne se paie pas en ligne | `module-06-ventes-et-caisse.md` ; `module-07-devis-et-envois.md` | L25 ; L82 | action |
+| 3 | Décisions de l'éditeur › Paiements et avoirs | L'établissement paie les frais du prestataire sur son | `module-06-ventes-et-caisse.md` ; `module-10-charges-et-tva.md` | L34 ; L82 | action |
+| 3 | Décisions de l'éditeur › Paiements et avoirs | Sa date de réception est le jour, au | `module-06-ventes-et-caisse.md` | L22 ; L82 | action |
 | 2 | Décisions de l'éditeur › Paiements et avoirs | Acompte : | `module-06-ventes-et-caisse.md` | L21 ; L22 | calcul, action |
 | 3 | Décisions de l'éditeur › Paiements et avoirs | Un acompte reçu avant la facture est un | `module-06-ventes-et-caisse.md` | L21 ; L22 | calcul, action |
 | 3 | Décisions de l'éditeur › Paiements et avoirs | Paiement reçu avant tout document de sa vente | `module-06-ventes-et-caisse.md` | L21 ; L22 | calcul, action |
@@ -1246,10 +1281,11 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 2 | Décisions de l'éditeur › Paiements et avoirs | Retours : | `module-06-ventes-et-caisse.md` | L23 | action |
 | 3 | Décisions de l'éditeur › Paiements et avoirs | Rien n'est jamais remboursé : un retour donne | `module-06-ventes-et-caisse.md` | L23 | action |
 | 3 | Décisions de l'éditeur › Paiements et avoirs | Le remboursement de la TVA au voyageur après | `module-06-ventes-et-caisse.md` | L23 | action |
-| 3 | Décisions de l'éditeur › Paiements et avoirs | Seule exception à cet ordre d'imputation : le | `module-06-ventes-et-caisse.md` | L23 | action |
+| 3 | Décisions de l'éditeur › Paiements et avoirs | Exceptions à cet ordre d'imputation : le crédit | `module-06-ventes-et-caisse.md` | L23 | action |
 | 2 | Décisions de l'éditeur › Paiements et avoirs | Bon d'avoir : | `module-06-ventes-et-caisse.md` | L23 | action |
 | 3 | Décisions de l'éditeur › Paiements et avoirs | Un avoir fait au client comptoir sert de | `module-06-ventes-et-caisse.md` | L23 | action |
 | 3 | Décisions de l'éditeur › Paiements et avoirs | Son crédit ne s'impute jamais sur une autre | `module-06-ventes-et-caisse.md` | L23 | action |
+| 3 | Décisions de l'éditeur › Paiements et avoirs | L'avoir d'annulation d'un ticket transformé en facture n'est | `module-06-ventes-et-caisse.md` | L23 | action |
 | 2 | Décisions de l'éditeur › Paiements et avoirs | Facture en retard : | `module-06-ventes-et-caisse.md` | L22 | action |
 | 3 | Décisions de l'éditeur › Paiements et avoirs | Une facture en retard le reste tant qu'un | `module-06-ventes-et-caisse.md` | L22 | action |
 | 3 | Décisions de l'éditeur › Paiements et avoirs | Réglée ou soldée par un avoir, même après | `module-06-ventes-et-caisse.md` | L22 | calcul |
@@ -1425,6 +1461,8 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 3 | Décisions de l'éditeur › Prix et TVA des ventes | Au-delà, une confirmation, inscrite au journal d'audit, marque | `module-05-produits-achats-et-stock.md` | L17 | action |
 | 3 | Décisions de l'éditeur › Prix et TVA des ventes | La TVA du taux se répartit sur ses | `module-05-produits-achats-et-stock.md` | L17 | calcul |
 | 3 | Décisions de l'éditeur › Prix et TVA des ventes | Un avoir fournisseur garde de même les montants | `module-05-produits-achats-et-stock.md` | L17 ; L18 | calcul |
+| 3 | Décisions de l'éditeur › Prix et TVA des ventes | Une TVA autoliquidée que PILIQI ne sait pas | `module-05-produits-achats-et-stock.md` | L17 | calcul |
+| 3 | Décisions de l'éditeur › Prix et TVA des ventes | Une facture d'un fournisseur d'un autre État membre | `module-05-produits-achats-et-stock.md` ; `module-10-charges-et-tva.md` | L17 ; L35 | action |
 | 2 | Décisions de l'éditeur › Prix et TVA des ventes | Sommes enregistrées | `module-06-ventes-et-caisse.md` | L16 | calcul |
 | 3 | Décisions de l'éditeur › Prix et TVA des ventes | Ensuite plus rien ne s'arrondit ni ne se | `module-06-ventes-et-caisse.md` ; `module-10-charges-et-tva.md` ; `module-11-tableaux-de-bord.md` | L16 ; L26 ; L29 ; L35 | calcul |
 | 3 | Décisions de l'éditeur › Prix et TVA des ventes | Une clôture, un relevé, un tableau de bord | `module-06-ventes-et-caisse.md` ; `module-10-charges-et-tva.md` ; `module-11-tableaux-de-bord.md` | L16 ; L26 ; L29 ; L35 | calcul |
@@ -1435,7 +1473,7 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | Niv. | Section | Extrait | Cahier des tests | Lots | Sorte |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Décisions de l'éditeur | Société ou établissement suspendu, fermé, résilié ou révoqué | `module-01-socle.md` | L11 | action |
-| 2 | Décisions de l'éditeur › Société ou établissement suspendu, fermé, résilié … | Clôtures, statuts, déclarations et preuves d'exonération (preuves d'export | `module-01-socle.md` | L11 | action |
+| 2 | Décisions de l'éditeur › Société ou établissement suspendu, fermé, résilié … | Clôtures, statuts, e-reporting des établissements et preuves d'exonération | `module-01-socle.md` | L11 | action |
 | 2 | Décisions de l'éditeur › Société ou établissement suspendu, fermé, résilié … | Une société suspendue ou résiliée met tous ses | `module-01-socle.md` | L11 | action |
 | 2 | Décisions de l'éditeur › Société ou établissement suspendu, fermé, résilié … | Dans une société suspendue, résiliée ou révoquée, fermer | `module-01-socle.md` | L11 | action |
 | 2 | Décisions de l'éditeur › Société ou établissement suspendu, fermé, résilié … | La société ferme elle-même un établissement et le | `module-01-socle.md` | L11 | action |
@@ -1630,6 +1668,9 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 3 | Décisions de l'éditeur › Ventes hors de France | Une boutique en ligne en France vend comme | `module-06-ventes-et-caisse.md` | L21 | action |
 | 2 | Décisions de l'éditeur › Ventes hors de France | Preuves d'export et de livraison | `module-06-ventes-et-caisse.md` | L21 | action |
 | 3 | Décisions de l'éditeur › Ventes hors de France | Les références des preuves d'export et de livraison | `module-06-ventes-et-caisse.md` | L21 | action |
+| 3 | Décisions de l'éditeur › Ventes hors de France | Chaque preuve porte « Établie par » (qui | `module-06-ventes-et-caisse.md` | L21 | action |
+| 3 | Décisions de l'éditeur › Ventes hors de France | Une preuve notée par erreur s'annule par une | `module-06-ventes-et-caisse.md` | L21 | action |
+| 3 | Décisions de l'éditeur › Ventes hors de France | Une livraison intracommunautaire est présumée prouvée par deux | `module-06-ventes-et-caisse.md` | L21 | action |
 | 3 | Décisions de l'éditeur › Ventes hors de France | Un export vers un territoire tiers sans sa | `module-06-ventes-et-caisse.md` | L21 | action |
 | 3 | Décisions de l'éditeur › Ventes hors de France | Sans preuve de sortie 150 jours après la | `module-06-ventes-et-caisse.md` | L21 | action |
 | 3 | Décisions de l'éditeur › Ventes hors de France | Une expédition hors de Saint-Martin sans TGCA (art. | `module-06-ventes-et-caisse.md` | L21 | action |
@@ -1642,6 +1683,10 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 3 | Décisions de l'éditeur › Ventes hors de France | Au visa noté, la vente devient une exportation | `module-06-ventes-et-caisse.md` | L24 | action |
 | 3 | Décisions de l'éditeur › Ventes hors de France | Le visa et le remboursement au voyageur portent | `module-01-socle.md` ; `module-06-ventes-et-caisse.md` | L08 ; L24 | concurrence |
 | 3 | Décisions de l'éditeur › Ventes hors de France | Exemple : un ticket de 1 200,00 € | `module-06-ventes-et-caisse.md` ; `module-10-charges-et-tva.md` | L24 ; L35 | calcul |
+| 3 | Décisions de l'éditeur › Ventes hors de France | Avoir sur un ticket qui porte un bordereau | `module-06-ventes-et-caisse.md` | L23 ; L24 | action |
+| 3 | Décisions de l'éditeur › Ventes hors de France | Un bordereau annulé par l'établissement ne reçoit plus | `module-06-ventes-et-caisse.md` | L24 | action, écran ou geste |
+| 3 | Décisions de l'éditeur › Ventes hors de France | Après le visa noté, l'avoir rend le prix | `module-06-ventes-et-caisse.md` ; `module-10-charges-et-tva.md` | L23 ; L35 | action |
+| 3 | Décisions de l'éditeur › Ventes hors de France | Dans une société suspendue ou résiliée, le visa | `module-06-ventes-et-caisse.md` ; `module-10-charges-et-tva.md` | L24 ; L35 | action, écran ou geste |
 
 ## `tva-exigible-et-regimes.md`
 

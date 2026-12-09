@@ -8252,6 +8252,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - `demonstration.md` · Ses règles sont celles de PILIQI : chaque
   - `ecrans.md` · Un écran de l'espace courant que le compte
   - `comptes-et-equipe.md` · Autorisé à créer les établissements (avec l'accès à
+  - `comptes-et-equipe.md` · Autorisé à gérer les établissements, il modifie le
   - `societe-et-etablissements.md` · Il a un code court, unique dans la
 - **Données de départ** :
   - Le même jeu ; L. Ferrand (administrateur de `FDF` seul, avec `societe.acces.redonner` et

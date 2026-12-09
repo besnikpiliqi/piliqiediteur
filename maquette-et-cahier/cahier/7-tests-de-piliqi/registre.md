@@ -500,6 +500,13 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 3 | Décisions de l'éditeur › Charges et TVA | Le droit est celui de voir la page, | `module-10-charges-et-tva.md` | L34 | action |
 | 2 | Décisions de l'éditeur › Charges et TVA | L'état de TVA officiel reste à l'étape 5. | — | — | aucun test : renvoi de l'état de TVA officiel à l'étape 5, sans règle propre ; la CA3 a ses lignes |
 
+## `comptabilite.md`
+
+| Niv. | Section | Extrait | Cahier des tests | Lots | Sorte |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Décisions de l'éditeur | PILIQI tient toute la comptabilité générale de chaque | `module-11-tableaux-de-bord.md` ; `module-16-production-comptable-1.md` ; `module-17-production-comptable-2.md` | L36 ; L37 | action |
+| 1 | Décisions de l'éditeur | Le FEC de la société se produit et | `module-11-tableaux-de-bord.md` ; `module-14-lectures-du-cabinet.md` | L37 ; L49 | action |
+
 ## `comptes-et-equipe.md`
 
 | Niv. | Section | Extrait | Cahier des tests | Lots | Sorte |
@@ -542,6 +549,7 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 3 | Décisions de l'éditeur › Comptes et équipe | Il ne nomme et ne retire les responsables | `module-01-socle.md` | L04 ; L12 | action |
 | 4 | Décisions de l'éditeur › Comptes et équipe | Le propriétaire est prévenu de chaque compte qu'il | `module-01-socle.md` | L04 ; L12 | action |
 | 4 | Décisions de l'éditeur › Comptes et équipe | Sa nomination prend effet aussitôt ; le propriétaire | `module-01-socle.md` | L04 ; L12 | action |
+| 3 | Décisions de l'éditeur › Comptes et équipe | Autorisé à gérer les établissements, il modifie le | `module-01-socle.md` | L04 ; L12 | action |
 | 3 | Décisions de l'éditeur › Comptes et équipe | Autorisé à créer les établissements (avec l'accès à | `module-01-socle.md` | L04 ; L12 | action |
 | 3 | Décisions de l'éditeur › Comptes et équipe | Il ne suspend, ne réactive ni ne rétrograde | `module-01-socle.md` | L04 ; L12 | action |
 | 2 | Décisions de l'éditeur › Comptes et équipe | Expert-comptable de la société : seul le propriétaire | `module-14-lectures-du-cabinet.md` | L50 | action |
@@ -798,6 +806,8 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 2 | Décisions de l'éditeur › Écrans | Une liste d'une fiche s'affiche en un seul | `module-19-ecrans-communs.md` | L86 | écran ou geste |
 | 2 | Décisions de l'éditeur › Écrans | Une fenêtre de sélection en plein écran (« | `module-19-ecrans-communs.md` | L86 | écran ou geste |
 | 2 | Décisions de l'éditeur › Écrans | Une fenêtre qui porte un formulaire de gestes | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L12 ; L86 | écran ou geste |
+| 2 | Décisions de l'éditeur › Écrans | Toute fenêtre de tous les écrans se mène | `module-19-ecrans-communs.md` | L12 ; L86 | écran ou geste |
+| 2 | Décisions de l'éditeur › Écrans | Un écran relit la fiche qu'il montre, par | `module-19-ecrans-communs.md` | L12 ; L86 | action, écran ou geste |
 | 2 | Décisions de l'éditeur › Écrans | Un choix entre options (ronds ou cases) s'écrit | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L11 ; L12 ; L86 | écran ou geste |
 | 2 | Décisions de l'éditeur › Écrans | Une notification de la cloche arrivée pendant qu'une | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L08 ; L86 | écran ou geste |
 | 3 | Décisions de l'éditeur › Écrans | la carte glisse depuis le bord droit, en | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L08 ; L86 | écran ou geste |

@@ -92,13 +92,27 @@ function go(r) { S.route[S.per] = Object.assign({}, r); closePop(); closeNav(); 
 function markSeen(r) { const k = [S.per, r.v, r.d || '', r.t || ''].join(':'); S.seen[k] = 1; if (k === 'jmorel:mc::docs' && S.PC.some(p => p.d === '0427' && p.demo && p.st === 'ok')) S.seen['tour1:docs-ok'] = 1; }
 
 /**
+ * Le texte de la page d'une erreur du code d'un écran, lu au catalogue des messages (page.ecran_indisponible ;
+ * ecrans.md). La copie COPIE_DE_L_ECRAN_INDISPONIBLE ne sert que quand le catalogue ne se lit pas : Messages absent,
+ * catalogue manquant ou clé inconnue (Messages.texte lève alors ErreurTechnique).
+ */
+const COPIE_DE_L_ECRAN_INDISPONIBLE = 'Écran indisponible';
+function texteDeLEcranIndisponible() {
+  try {
+    return Messages.texte('page.ecran_indisponible', {});
+  } catch (erreurDuCatalogue) {
+    console.error(erreurDuCatalogue);
+    return COPIE_DE_L_ECRAN_INDISPONIBLE;
+  }
+}
+/**
  * Le repli du rendu, pour une erreur du code d'un écran (jamais un refus, qui a sa page ou son alerte) : l'erreur
- * s'inscrit à la console, et l'écran dit « Écran indisponible », sans jamais le texte de l'erreur (ecrans.md : aucune
- * erreur technique à l'écran).
+ * s'inscrit à la console, et l'écran dit « Écran indisponible » (texteDeLEcranIndisponible), sans jamais le texte de
+ * l'erreur (ecrans.md : aucune erreur technique à l'écran).
  */
 function repliDuRendu(err) {
   console.error(err);
-  return `<div class="lockbox" data-page="indisponible" role="alert">${ic('warn', 22)}<div><b>Écran indisponible</b></div></div>`;
+  return `<div class="lockbox" data-page="indisponible" role="alert">${ic('warn', 22)}<div><b>${esc(texteDeLEcranIndisponible())}</b></div></div>`;
 }
 function render() {
   const p = qui();

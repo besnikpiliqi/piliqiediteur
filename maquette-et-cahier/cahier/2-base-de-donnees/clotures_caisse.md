@@ -5,14 +5,14 @@
 - Nom dans le code existant : `clotures_caisse`
 - Migration existante : `database/migrations/2026_10_03_000002_create_clotures_caisse_table.php`
 - État : à changer
-- Ce qui change : totaux en centimes
+- Ce qui change : totaux en centimes ; seule exception à l'ajout seul : le retrait d'un ticket Z qui n'a pas été produit par la clôture de sa journée, par la procédure de l'éditeur (G5)
 
 ## Description
 
 - Ancien nom : `clotures_caisse`
 - Niveau : Établissement · portée `ETABLISSEMENT`
 - Modèle et scope : ClotureCaisse · BelongsToEtablissement
-- État : à changer : totaux en centimes
+- État : à changer : totaux en centimes ; seule exception à l'ajout seul : le retrait d'un ticket Z qui n'a pas été produit par la clôture de sa journée, par la procédure de l'éditeur (G5)
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
@@ -50,6 +50,7 @@
   - `clotures_caisse_ajout_seul_truncate`
   - `clotures_caisse_ajout_seul_update`
   - `clotures_caisse_signee`
+- clotures_caisse_ajout_seul_delete laisse passer le seul retrait d'un ticket Z qui n'a pas été produit par la clôture de sa journée, par la procédure de l'éditeur, une seule fonction, inscrite au journal d'audit et au journal des événements de l'établissement, qui s'ajoute à la liste fermée des effacements (G5, `caisse-et-clotures.md`, « Ticket Z » et « Conservation et effacements ») ; le vrai ticket Z de la journée est produit ensuite.
 
 ## Contrôle de la nuit
 

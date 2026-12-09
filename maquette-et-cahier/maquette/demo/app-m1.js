@@ -78,10 +78,6 @@ const tuilesDActivites = (e, o = {}) => ACTIVITES_M1.map(a => {
 }).join('');
 
 /* ------------------------------------------------------------------ la liste des établissements */
-/** La société de la session, lue à la base (Lire) ; null quand la session n'en lit aucune. */
-function societeDeLaSessionM1() {
-  return Lire.parUuid('societes', qui().societe);
-}
 /**
  * « Changer de SIRET », « Fermer l'établissement », « Rouvrir l'établissement » et « Céder l'établissement », chacun
  * seulement quand la garde de son geste le permet (changement_de_siret.verifier, etablissement.fermer,
@@ -802,25 +798,6 @@ function peutChangerDeRoleM1(c) {
 }
 /** « Transmettre la propriété » se montre sous la garde des gestes d'administrateur, pour un administrateur actif (m6). */
 const peutTransmettreM1 = c => peutChangerLaPorteeM1(c) && c.statut === 'actif';
-/**
- * Pourquoi la propriété ne se transmet pas à ce compte (comptes-et-equipe.md, « Transmission de la propriété ») : le
- * texte de l'alerte, ou null. Le propriétaire de la session la transmet, tant que l'inscription de sa société n'est pas
- * close (close_le), en redonnant son mot de passe, à un autre compte de la société, administrateur, actif, qui a choisi
- * son propre mot de passe et renseigné lui-même son adresse e-mail, différente de l'adresse de connexion de tout
- * propriétaire que la session lit (celle de sa société) (m6).
- */
-function refusDeLaTransmissionM1({ moi, societe, compte, proprietaires, motDePasse }) {
-  if (moi.role !== 'prop') return 'Seul le propriétaire transmet la propriété de la société.';
-  if (societe === null || societe.close_le !== null) return 'L’inscription de votre société est close : sa propriété ne se transmet plus.';
-  if (compte.role_societe !== 'administrateur' || compte.uuid === moi.uuid) return 'La propriété se transmet à un autre compte, administrateur de la société.';
-  if (compte.statut !== 'actif') return 'La propriété ne se transmet qu’à un administrateur actif.';
-  if (motDePasse === '') return 'Saisissez votre mot de passe.';
-  if (compte.mot_de_passe_est_l_identifiant !== false) return 'Cet administrateur n’a pas encore choisi son propre mot de passe : il le fait à sa prochaine connexion.';
-  if (!compte.email) return 'Cet administrateur n’a pas encore renseigné son adresse e-mail dans son profil.';
-  const adresse = String(compte.email).trim().toLowerCase();
-  if (proprietaires.some(p => typeof p.email === 'string' && p.email.trim().toLowerCase() === adresse)) return 'L’adresse de cet administrateur est votre adresse de connexion : il doit en renseigner une autre dans son profil.';
-  return null;
-}
 /** L'état des gestes qui attendent leur module (transition.mem, transition.etabst) : ce qu'ils ont enregistré dans la page. */
 const transitionsM1 = () => (S.transitionsM1 = S.transitionsM1 || { principal: null, cedes: [], transmissions: {} });
 
@@ -983,10 +960,10 @@ A.m1transmettre = affichage(ds => {
   fenetreSimple({ compte: c.uuid, etab: '', titre: 'Transmettre la propriété', sousTitre: c.name, ton: 'attention', icone: 'users', formulaire: 'm1transmettre', bouton: 'Transmettre',
     champs: `<p class="fenetre__texte">Un lien, valable 24 heures, part à l’adresse que ${esc(c.name)} a renseignée dans son profil : la propriété ne passera que quand cette personne l’aura suivi, connectée à son compte, et vous pourrez annuler d’ici là. Elle deviendra alors le propriétaire de la société, avec son adresse pour adresse de connexion ; vous deviendrez administrateur, avec toutes les autorisations d’établissement sauf celles de vente et toutes celles de la société.</p><div class="champ"><label class="champ__libelle" for="champ-mdp-transmettre">Votre mot de passe</label><input class="champ__saisie" id="champ-mdp-transmettre" name="mdp" type="password" autocomplete="current-password"></div>` });
 });
-/* « Transmettre » : l'écran contrôle d'abord les conditions qu'il lit (refusDeLaTransmissionM1) ; puis le serveur vérifie
-   le mot de passe redonné et le compte visé (transmission.verifier, qui n'écrit rien) ; refusé, l'alerte de la fenêtre
-   le dit et rien n'est gardé. Accepté, la transmission en attente est gardée dans la page (transition.mem) jusqu'au
-   geste du module 2 (transmission.proposer). */
+/* « Transmettre » : le serveur contrôle la demande dans l'ordre de la règle, chaque refus avec sa clé du catalogue
+   (transmission.verifier, qui n'écrit rien ; comptes-et-equipe.md) ; l'écran n'en garde aucune copie : refusé, l'alerte
+   de la fenêtre dit le refus du serveur et rien n'est gardé. Accepté, la transmission en attente est gardée dans la
+   page (transition.mem) jusqu'au geste du module 2 (transmission.proposer). */
 const enregistrerLaTransmissionM1 = ecrit('transition.mem', uuid => {
   transitionsM1().transmissions[uuid] = TODAY;
   closeModal();
@@ -996,8 +973,6 @@ const enregistrerLaTransmissionM1 = ecrit('transition.mem', uuid => {
 F.m1transmettre = ecrit('transmission.verifier', f => {
   const c = Lire.parUuid('users', fval(f, 'compte'));
   if (c === null) return ligneDisparueM1();
-  const refus = refusDeLaTransmissionM1({ moi: qui(), societe: societeDeLaSessionM1(), compte: c, proprietaires: Lire.ici('users').filter(u => u.role_societe === 'proprietaire'), motDePasse: fval(f, 'mdp') });
-  if (refus !== null) return montrerLAlerte('alerte-fenetre', refus);
   return { donnees: { compte: c.uuid, mot_de_passe: fval(f, 'mdp') }, alerte: 'alerte-fenetre', apres: () => enregistrerLaTransmissionM1(c.uuid) };
 });
 const estPrincipalM1 = e => { const t = transitionsM1(); return t.principal === null ? e.est_etablissement_principal === true : t.principal === e.uuid; };

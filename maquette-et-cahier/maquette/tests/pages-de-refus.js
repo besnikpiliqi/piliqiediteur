@@ -14,7 +14,7 @@ const { ouvrir } = require('./m1-outils');
     const el = document.querySelector('main [data-page]');
     return { genre: el ? el.dataset.page : null, titre: el ? (el.querySelector('h1') || { textContent: '' }).textContent : '', alerte: !!(el && el.querySelector('[role="alert"]')), html: el ? el.outerHTML : '', page: document.getElementById('app').innerText };
   });
-  const textes = await page.evaluate(() => ({ introuvable: Messages.texte('page.introuvable', {}), nonOuverte: Messages.texte('page.pas_ouverte', {}) }));
+  const textes = await page.evaluate(() => ({ introuvable: Messages.texte('page.introuvable', {}), nonOuverte: Messages.texte('page.pas_ouverte', {}), indisponible: Messages.texte('page.ecran_indisponible', {}) }));
 
   await t.step('« Page introuvable. » : établissement, compte et entrée du journal absents, d’une autre société ou inexistants, la même page', async () => {
     const autre = await page.evaluate(() => {
@@ -98,6 +98,32 @@ const { ouvrir } = require('./m1-outils');
     t.expect(cabinet.ouvert.length >= 1 && cabinet.html === reference && !/Accès refusé|pas ouvert/.test(cabinet.texte), 'Claire (cabinet), un établissement absent d’un client lié : la page « ' + textes.introuvable + ' », la même, sans « Accès refusé » (' + cabinet.texte.slice(0, 80) + ')');
   });
 
+  await t.step('« Page introuvable. » : la route d’un écran d’une activité que l’établissement n’a pas cochée (fournisseurs, factures d’achat, avoirs fournisseur, inventaire d’ouverture sans « Revente d’articles »), liste ou fiche, sans la page ni le bandeau, sans appel au serveur ; le même écran d’un établissement qui l’a cochée s’affiche (correction 7, A3)', async () => {
+    await t.aller('cferrand', { v: 'soc', t: 'roles', x: AUCUN_UUID });
+    const reference = (await vue()).html;
+    const activites = await page.evaluate(() => Object.fromEntries(Lire.ici('etablissements').filter(e => ['SPM', 'GUS', 'FDF'].includes(e.code)).map(e => [e.code, { revente: e.revente_articles, statut: e.statut }])));
+    t.expect(activites.SPM && activites.SPM.revente === false && activites.GUS && activites.GUS.revente === false && activites.GUS.statut !== 'actif' && activites.FDF && activites.FDF.revente === true, 'SPM (ouvert) et GUS (fermé) n’ont pas coché « Revente d’articles », FDF l’a cochée (' + JSON.stringify(activites) + ')');
+    const ECRANS = ['fournisseurs', 'achats', 'avf', 'inventaire'];
+    for (const g of ['SPM', 'GUS']) {
+      await t.aller('cferrand', { v: 'm', g, t: 'dash' });
+      for (const ecran of ECRANS) {
+        for (const x of [undefined, 'zz-fiche-absente', 'new']) {
+          const route = x === undefined ? { v: 'm', g, t: ecran } : { v: 'm', g, t: ecran, x };
+          t.expect(await t.sansAppel(async () => { await page.evaluate(r => go(r), route); }), g + ', « ' + ecran + (x ? ' » (' + x + ')' : ' »') + ' : la route s’ouvre sans appel au serveur');
+          const v = await vue();
+          t.expect(v.genre === 'introuvable' && v.titre === textes.introuvable && v.html === reference, g + ', « ' + ecran + (x ? ' » (' + x + ')' : ' »') + ' : la page « ' + textes.introuvable + ' », la même que celle d’une fiche absente (' + v.genre + ' ; ' + v.page.replace(/\s+/g, ' ').slice(0, 80) + ')');
+          t.expect(!/Fournisseurs|Factures d’achat|Avoirs fournisseur|Inventaire d’ouverture|lecture seule|pas ouverte|Accès refusé/i.test(await t.texte('main')), g + ', « ' + ecran + ' » : rien de la page, ni bandeau, ni « pas ouverte »');
+        }
+      }
+    }
+    await t.aller('cferrand', { v: 'm', g: 'FDF', t: 'dash' });
+    for (const ecran of ECRANS) {
+      await page.evaluate(r => go(r), { v: 'm', g: 'FDF', t: ecran });
+      const v = await vue();
+      t.expect(v.genre === null && (await t.texte('main h1')).length > 0, 'FDF, « ' + ecran + ' » : la page s’affiche (' + v.genre + ' ; ' + (await t.texte('main h1')) + ')');
+    }
+  });
+
   await t.step('« Cette page n’est pas ouverte à votre compte. » : un écran de son espace que le compte n’ouvre pas', async () => {
     /* Le libellé de ses cas dit ce qu'est L. Ferrand (m4 de la revue) : il se lit dans la base, pas dans le test. */
     const ferrand = await page.evaluate(() => {
@@ -122,7 +148,8 @@ const { ouvrir } = require('./m1-outils');
     t.expect(proprietaire.genre === null, 'le propriétaire ouvre le journal d’audit : aucune des deux pages');
   });
 
-  await t.step('une erreur du code d’un écran : « Écran indisponible », sans le texte de l’erreur ni aucun détail, l’erreur inscrite à la console ; en clair et en sombre, à 1 280 et à 390 px', async () => {
+  await t.step('une erreur du code d’un écran : « Écran indisponible », le texte du catalogue des messages (page.ecran_indisponible), sans le texte de l’erreur ni aucun détail, l’erreur inscrite à la console ; en clair et en sombre, à 1 280 et à 390 px (correction 7, A1)', async () => {
+    t.expect(textes.indisponible === 'Écran indisponible', 'le catalogue des messages a « Écran indisponible » (' + textes.indisponible + ')');
     const MARQUE = 'garde en panne (essai du repli du rendu)';
     for (const [largeur, schema] of [[1280, 'light'], [1280, 'dark'], [390, 'light'], [390, 'dark']]) {
       const u = largeur === 1280 && schema === 'light' ? t : await ouvrir(process.argv[2], largeur, schema);
@@ -138,7 +165,7 @@ const { ouvrir } = require('./m1-outils');
       }, MARQUE);
       const nouvelles = u.erreurs.splice(avant);
       const lieu = largeur + ' px, ' + (schema === 'light' ? 'clair' : 'sombre');
-      t.expect(vu.present && vu.alerte && vu.main === 'Écran indisponible' && vu.visible && !vu.deborde && vu.couleur !== vu.fond, lieu + ' : « Écran indisponible » seul, lisible, sans débordement (' + JSON.stringify({ main: vu.main, deborde: vu.deborde, couleur: vu.couleur, fond: vu.fond }) + ')');
+      t.expect(vu.present && vu.alerte && vu.main === textes.indisponible && vu.visible && !vu.deborde && vu.couleur !== vu.fond, lieu + ' : « Écran indisponible » seul, lisible, sans débordement (' + JSON.stringify({ main: vu.main, deborde: vu.deborde, couleur: vu.couleur, fond: vu.fond }) + ')');
       t.expect(!vu.html.includes(MARQUE) && !vu.html.includes('Error'), lieu + ' : le texte de l’erreur n’est nulle part dans la page');
       t.expect(nouvelles.length === 1 && nouvelles[0].startsWith('console : ') && nouvelles[0].includes(MARQUE), lieu + ' : l’erreur est inscrite une fois à la console (' + JSON.stringify(nouvelles.map(e => e.split('\n')[0])) + ')');
       await u.page.evaluate(() => render());

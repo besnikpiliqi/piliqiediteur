@@ -22,7 +22,7 @@ const CAT_TELEPHONIE = {
 };
 const CAT_MULTIMEDIA = {
   produits: [['JEU-PS5-OC', 'Jeu PS5 (occasion)', 2490], ['MAN-PS5', 'Manette sans fil PS5', 6990], ['CSL-SW-OC', 'Console Switch (occasion)', 18900], ['CAS-AUD', 'Casque audio filaire', 2490], ['DVD-OC', 'DVD (occasion)', 290],
-    ['TAB-10-OC', 'Tablette 10 pouces (occasion)', 12900], ['CAB-HDMI', 'Câble HDMI 2 m', 990], ['CRT-PSN', 'Carte cadeau jeux 25 €', 2500], ['JEU-SW-OC', 'Jeu Switch (occasion)', 2990]],
+    ['TAB-10-OC', 'Tablette 10 pouces (occasion)', 12900], ['CAB-HDMI', 'Câble HDMI 2 m', 990], ['JEU-SW-OC', 'Jeu Switch (occasion)', 2990]],
   services: [['Nettoyage de console', 2990, false], ['Diagnostic', 1500, false], ['Frais de port', 690, true]],
 };
 const CAT_EPICERIE = {
@@ -254,6 +254,21 @@ function barreHorsDeLaPortee(r) {
   const sien = Lire.ici('etablissements').find(e => (ETABS[p.d] || []).some(m => m[0] === e.code));
   return sien === undefined ? '' : sideEtab({ v: 'm', g: sien.code });
 }
+/**
+ * L'activité qu'exige chaque écran du panneau d'un établissement qui dépend d'une activité (ecrans.md : « Le menu et la
+ * palette d'un établissement ne montrent les écrans d'une activité… que s'il l'a cochée » ; societe-et-etablissements.md,
+ * « Les six cases ») : les écrans de « Revente d'articles » (fournisseurs, factures d'achat, avoirs fournisseur, inventaire
+ * d'ouverture). Le livre de police (« Objets d'occasion », app-livre.js) garde sa garde jusqu'à son module (12).
+ */
+const ACTIVITE_DE_L_ECRAN = Object.freeze({ fournisseurs: 'revente_articles', achats: 'revente_articles', avf: 'revente_articles', inventaire: 'revente_articles' });
+/**
+ * Vrai quand l'écran de cette route (r.t) est celui d'une activité que l'établissement lu ici n'a pas cochée : le menu,
+ * donc la palette, ne le montre pas, et sa route affiche « Page introuvable. », sans la page (ecrans.md, correction 7).
+ * La même fonction sert au menu (sideEtab) et à la route (viewEtab), pour qu'ils ne divergent jamais.
+ */
+function ecranDUneActiviteNonCochee(ici, ecran) {
+  return Object.prototype.hasOwnProperty.call(ACTIVITE_DE_L_ECRAN, ecran) && ici[ACTIVITE_DE_L_ECRAN[ecran]] !== true;
+}
 function sideEtab(r) {
   const p = qui(), d = p.d, g = r.g, ici = etablissementLuIci(d, g);
   if (ici === null) return barreHorsDeLaPortee(r);
@@ -271,9 +286,10 @@ function sideEtab(r) {
   if (D.dl) h += nav('Télécharger les documents', 'download', 'dl');
   h += `<div class="ng">Catalogue</div>` + nav('Produits', 'cube', 'produits') + nav('Services', 'wrench', 'services');
   /* Les écrans de « Revente d'articles » (fournisseurs, achats, avoirs fournisseur, inventaire d'ouverture) ne sont au menu, et
-     donc à la palette (ecransDuPanneauDeLaSession), que d'un établissement qui l'a cochée (ecrans.md ; societe-et-etablissements.md,
-     « Les six cases »). */
-  if (D.achats && ici.revente_articles === true) h += `<div class="ng">Achats</div>` + nav('Fournisseurs', 'truck', 'fournisseurs') + nav('Factures d’achat', 'doc', 'achats') + nav('Avoirs fournisseur', 'refund', 'avf') + nav('Inventaire d’ouverture', 'clipboard', 'inventaire');
+     donc à la palette (ecransDuPanneauDeLaSession), que d'un établissement qui l'a cochée (ecranDUneActiviteNonCochee ;
+     ecrans.md ; societe-et-etablissements.md, « Les six cases »). */
+  const achats = [['Fournisseurs', 'truck', 'fournisseurs'], ['Factures d’achat', 'doc', 'achats'], ['Avoirs fournisseur', 'refund', 'avf'], ['Inventaire d’ouverture', 'clipboard', 'inventaire']].filter(([, , ecran]) => !ecranDUneActiviteNonCochee(ici, ecran));
+  if (D.achats && achats.length > 0) h += `<div class="ng">Achats</div>` + achats.map(([lab, icon, ecran]) => nav(lab, icon, ecran)).join('');
   if (D.params || D.equipeVoit) {
     h += `<div class="ng">Paramètres</div>`;
     if (D.params) h += nav('Coordonnées', 'phone', 'coord');
@@ -286,8 +302,11 @@ function sideEtab(r) {
 
 /* ------------------------------------------------------------------ routeur du panneau d'un établissement */
 function viewEtab(r) {
-  const d = qui().d, g = r.g;
-  if (etablissementLuIci(d, g) === null) return pageIntrouvable();
+  const d = qui().d, g = r.g, ici = etablissementLuIci(d, g);
+  if (ici === null) return pageIntrouvable();
+  /* La route d'un écran d'une activité que l'établissement n'a pas cochée : « Page introuvable. », sans la page, avant
+     tout contrôle d'autorisation, comme la route d'un autre établissement (ecrans.md, correction 7). */
+  if (ecranDUneActiviteNonCochee(ici, r.t)) return pageIntrouvable();
   const D = droitsEtab(d, g), M = etabData(d, g), f = etabFiche(d, g);
   const ro = f.ferme || f.cede ? `<div class="fi-banner warning">${hi('lock', 20)}<div><b>Cet établissement est ${f.cede ? 'cédé' : 'fermé'} : il est en lecture seule.</b> La consultation et les téléchargements restent possibles ; plus aucune vente ni aucun e-mail aux clients.</div></div>` : '';
   const P = {

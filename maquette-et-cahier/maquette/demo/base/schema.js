@@ -1,7 +1,7 @@
 /* Schéma de la base de la maquette, généré par maquette/outils/generer_schema.py depuis cahier/2-base-de-donnees/.
    Ne pas modifier à la main : changer cahier/2, relancer le script et relire le diff (plan, 1.3 ; contrôle C1). */
 const SCHEMA = Object.freeze({
-  version: '772a3d54d9c6e6718d92bdc3fcb1901594402fb71599d00e118d6c509ce04dfc',
+  version: 'c3a3ee161e546ecf6751873c18ddeffef63b80e529c09ab6eec0c173ce8f72f8',
   tables: {
     actions_traitees: {
       partie: 6,
@@ -152,6 +152,69 @@ const SCHEMA = Object.freeze({
       ],
       controles: [],
       declencheurs: [],
+    },
+    annulations_bordereau_detaxe: {
+      partie: 6,
+      niveau: 'etablissement',
+      colonnes: {
+        id: { type: 'identite', nul: false, defaut: null },
+        etablissement_id: { type: 'bigint', nul: false, defaut: null },
+        societe_id: { type: 'bigint', nul: false, defaut: null },
+        bordereau_detaxe_id: { type: 'bigint', nul: false, defaut: null },
+        date_annulation: { type: 'date', nul: false, defaut: null },
+        numero_nouveau_bordereau: { type: 'varchar', longueur: 30, nul: true, defaut: null },
+        note_par: { type: 'bigint', nul: true, defaut: null },
+        note_par_nom: { type: 'varchar', longueur: 255, nul: true, defaut: null },
+        created_at: { type: 'timestamptz', nul: false, defaut: null },
+      },
+      unicites: [
+        { nom: 'annulations_bordereau_detaxe_pkey', colonnes: ['id'], ou: null },
+        { nom: 'annulations_bordereau_detaxe_etablissement_id_bordereau_detaxe_id_unique', colonnes: ['etablissement_id', 'bordereau_detaxe_id'], ou: null },
+      ],
+      cles: [
+        { nom: 'annulations_bordereau_detaxe_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
+        { nom: 'annulations_bordereau_detaxe_societe_id_note_par_foreign', colonnes: ['societe_id', 'note_par'], table: 'users', vers: ['societe_id', 'id'] },
+        { nom: 'annulations_bordereau_detaxe_etablissement_id_bordereau_detaxe_id_foreign', colonnes: ['etablissement_id', 'bordereau_detaxe_id'], table: 'bordereaux_detaxe', vers: ['etablissement_id', 'id'] },
+      ],
+      controles: [
+        { nom: 'annulations_bordereau_detaxe_numero_ecrit', sql: "numero_nouveau_bordereau IS NULL OR numero_nouveau_bordereau ~ '\\S'" },
+      ],
+      declencheurs: [
+        'annulations_bordereau_detaxe_ajout_seul_delete',
+        'annulations_bordereau_detaxe_ajout_seul_truncate',
+        'annulations_bordereau_detaxe_ajout_seul_update',
+      ],
+    },
+    annulations_preuve_operation: {
+      partie: 6,
+      niveau: 'etablissement',
+      colonnes: {
+        id: { type: 'identite', nul: false, defaut: null },
+        etablissement_id: { type: 'bigint', nul: false, defaut: null },
+        societe_id: { type: 'bigint', nul: false, defaut: null },
+        preuve_operation_id: { type: 'bigint', nul: false, defaut: null },
+        motif: { type: 'text', nul: false, defaut: null },
+        annulee_par: { type: 'bigint', nul: true, defaut: null },
+        annulee_par_nom: { type: 'varchar', longueur: 255, nul: true, defaut: null },
+        created_at: { type: 'timestamptz', nul: false, defaut: null },
+      },
+      unicites: [
+        { nom: 'annulations_preuve_operation_pkey', colonnes: ['id'], ou: null },
+        { nom: 'annulations_preuve_operation_etablissement_id_preuve_operation_id_unique', colonnes: ['etablissement_id', 'preuve_operation_id'], ou: null },
+      ],
+      cles: [
+        { nom: 'annulations_preuve_operation_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
+        { nom: 'annulations_preuve_operation_societe_id_annulee_par_foreign', colonnes: ['societe_id', 'annulee_par'], table: 'users', vers: ['societe_id', 'id'] },
+        { nom: 'annulations_preuve_operation_etablissement_id_preuve_operation_id_foreign', colonnes: ['etablissement_id', 'preuve_operation_id'], table: 'preuves_operation', vers: ['etablissement_id', 'id'] },
+      ],
+      controles: [
+        { nom: 'annulations_preuve_operation_motif_ecrit', sql: "motif ~ '\\S'" },
+      ],
+      declencheurs: [
+        'annulations_preuve_operation_ajout_seul_delete',
+        'annulations_preuve_operation_ajout_seul_truncate',
+        'annulations_preuve_operation_ajout_seul_update',
+      ],
     },
     archives_fiscales: {
       partie: 6,
@@ -340,6 +403,7 @@ const SCHEMA = Object.freeze({
         'avoir_allocations_ajout_seul_delete',
         'avoir_allocations_ajout_seul_truncate',
         'avoir_allocations_ajout_seul_update',
+        'avoir_allocations_annulation_sur_sa_facture',
       ],
     },
     avoirs: {
@@ -366,6 +430,7 @@ const SCHEMA = Object.freeze({
         client_identifiant_etranger: { type: 'varchar', longueur: 50, nul: true, defaut: null },
         client_etabli_en_france: { type: 'boolean', nul: true, defaut: null },
         cloture_caisse_id: { type: 'bigint', nul: true, defaut: null },
+        ticket_annule_id: { type: 'bigint', nul: true, defaut: null },
         cree_par: { type: 'bigint', nul: true, defaut: null },
         cree_par_nom: { type: 'varchar', longueur: 255, nul: true, defaut: null },
         numero: { type: 'varchar', longueur: 40, nul: true, defaut: null },
@@ -383,12 +448,14 @@ const SCHEMA = Object.freeze({
         { nom: 'avoirs_pkey', colonnes: ['id'], ou: null },
         { nom: 'avoirs_etablissement_id_numero_unique', colonnes: ['etablissement_id', 'numero'], ou: null },
         { nom: 'avoirs_etablissement_id_id_unique', colonnes: ['etablissement_id', 'id'], ou: null },
+        { nom: 'avoirs_une_annulation_par_ticket', colonnes: ['etablissement_id', 'ticket_annule_id'], ou: 'ticket_annule_id IS NOT NULL' },
       ],
       cles: [
         { nom: 'avoirs_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
         { nom: 'avoirs_societe_id_cree_par_foreign', colonnes: ['societe_id', 'cree_par'], table: 'users', vers: ['societe_id', 'id'] },
         { nom: 'avoirs_etablissement_id_client_id_foreign', colonnes: ['etablissement_id', 'client_id'], table: 'clients', vers: ['etablissement_id', 'id'] },
         { nom: 'avoirs_etablissement_id_cloture_caisse_id_foreign', colonnes: ['etablissement_id', 'cloture_caisse_id'], table: 'clotures_caisse', vers: ['etablissement_id', 'id'] },
+        { nom: 'avoirs_etablissement_id_ticket_annule_id_foreign', colonnes: ['etablissement_id', 'ticket_annule_id'], table: 'factures', vers: ['etablissement_id', 'id'] },
       ],
       controles: [],
       declencheurs: [
@@ -2309,6 +2376,7 @@ const SCHEMA = Object.freeze({
         devis_numero: { type: 'varchar', longueur: 40, nul: true, defaut: null },
         devis_accepte_le: { type: 'date', nul: true, defaut: null },
         facture_rectifiee_id: { type: 'bigint', nul: true, defaut: null },
+        ticket_transforme_id: { type: 'bigint', nul: true, defaut: null },
         type_client: { type: 'varchar', longueur: 20, nul: false, defaut: null },
         franchise_en_base: { type: 'boolean', nul: false, defaut: false },
         nature_operation: { type: 'varchar', longueur: 40, nul: false, defaut: 'vente_france' },
@@ -2353,11 +2421,13 @@ const SCHEMA = Object.freeze({
         { nom: 'factures_etablissement_id_numero_unique', colonnes: ['etablissement_id', 'numero'], ou: null },
         { nom: 'factures_etablissement_id_id_unique', colonnes: ['etablissement_id', 'id'], ou: null },
         { nom: 'factures_facture_rectifiee_id_unique', colonnes: ['facture_rectifiee_id'], ou: null },
+        { nom: 'factures_une_par_ticket_transforme', colonnes: ['etablissement_id', 'ticket_transforme_id'], ou: 'ticket_transforme_id IS NOT NULL' },
       ],
       cles: [
         { nom: 'factures_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
         { nom: 'factures_societe_id_cree_par_foreign', colonnes: ['societe_id', 'cree_par'], table: 'users', vers: ['societe_id', 'id'] },
         { nom: 'factures_etablissement_id_facture_rectifiee_id_foreign', colonnes: ['etablissement_id', 'facture_rectifiee_id'], table: 'factures', vers: ['etablissement_id', 'id'] },
+        { nom: 'factures_etablissement_id_ticket_transforme_id_foreign', colonnes: ['etablissement_id', 'ticket_transforme_id'], table: 'factures', vers: ['etablissement_id', 'id'] },
         { nom: 'factures_etablissement_id_client_id_foreign', colonnes: ['etablissement_id', 'client_id'], table: 'clients', vers: ['etablissement_id', 'id'] },
         { nom: 'factures_etablissement_id_devis_id_foreign', colonnes: ['etablissement_id', 'devis_id'], table: 'devis', vers: ['etablissement_id', 'id'] },
         { nom: 'factures_etablissement_id_consultation_vies_id_foreign', colonnes: ['etablissement_id', 'consultation_vies_id'], table: 'consultations_vies', vers: ['etablissement_id', 'id'] },
@@ -2366,6 +2436,7 @@ const SCHEMA = Object.freeze({
       controles: [
         { nom: 'factures_devis_d_origine', sql: '(devis_id IS NULL AND devis_numero IS NULL AND devis_accepte_le IS NULL) OR (devis_id IS NOT NULL AND devis_numero IS NOT NULL AND devis_accepte_le IS NOT NULL)' },
         { nom: 'factures_periode_de_l_operation', sql: 'date_operation_debut IS NULL OR (date_operation_fin IS NOT NULL AND date_operation_debut < date_operation_fin)' },
+        { nom: 'factures_ticket_transforme_autre', sql: 'ticket_transforme_id IS NULL OR ticket_transforme_id <> id' },
       ],
       declencheurs: [
         'factures_cloture_caisse_id_figee',
@@ -2402,6 +2473,18 @@ const SCHEMA = Object.freeze({
         rang_validation: { type: 'bigint', nul: true, defaut: null },
         repere_grand_livre: { type: 'bigint', nul: true, defaut: null },
         devise: { type: 'varchar', longueur: 3, nul: false, defaut: 'EUR' },
+        nature_achat: { type: 'varchar', longueur: 40, nul: false, defaut: 'france' },
+        date_livraison: { type: 'date', nul: true, defaut: null },
+        taux_change: { type: 'bigint', nul: true, defaut: null },
+        source_taux_change: { type: 'varchar', longueur: 20, nul: true, defaut: null },
+        declaration_douane_numero: { type: 'varchar', longueur: 40, nul: true, defaut: null },
+        declaration_douane_date: { type: 'date', nul: true, defaut: null },
+        droits_douane: { type: 'bigint', nul: true, defaut: null },
+        tva_importation: { type: 'bigint', nul: true, defaut: null },
+        cout_provisoire: { type: 'boolean', nul: false, defaut: false },
+        tva_etrangere: { type: 'bigint', nul: true, defaut: null },
+        regularisation_tva_etrangere: { type: 'varchar', longueur: 30, nul: true, defaut: null },
+        regularisation_tva_etrangere_motif: { type: 'text', nul: true, defaut: null },
         notes: { type: 'text', nul: true, defaut: null },
         total_ht: { type: 'bigint', nul: false, defaut: 0 },
         total_tva: { type: 'bigint', nul: false, defaut: 0 },
@@ -2429,12 +2512,20 @@ const SCHEMA = Object.freeze({
         { nom: 'factures_achat_identite_du_fournisseur', sql: "(statut <> 'validee' AND fournisseur_nom IS NULL AND fournisseur_siret IS NULL AND fournisseur_numero_tva IS NULL AND fournisseur_adresse IS NULL AND fournisseur_complement_adresse IS NULL AND fournisseur_code_postal IS NULL AND fournisseur_ville IS NULL AND fournisseur_pays IS NULL) OR (statut = 'validee' AND fournisseur_nom IS NOT NULL AND fournisseur_pays IS NOT NULL)" },
         { nom: 'factures_achat_source_connue', sql: "source IN ('manuelle', 'api', 'livre_de_police')" },
         { nom: 'factures_achat_nee_du_livre', sql: "(source = 'livre_de_police') = (rachat_id IS NOT NULL) AND (source = 'livre_de_police') = (fournisseur_id IS NULL) AND (vendeur_nom IS NULL OR source = 'livre_de_police')" },
+        { nom: 'factures_achat_nature_connue', sql: "nature_achat IN ('france', 'acquisition_intracommunautaire', 'importation', 'fournisseur_non_etabli') AND (source <> 'livre_de_police' OR nature_achat = 'france')" },
+        { nom: 'factures_achat_date_de_livraison', sql: "nature_achat <> 'acquisition_intracommunautaire' OR statut <> 'validee' OR date_livraison IS NOT NULL" },
+        { nom: 'factures_achat_taux_de_change', sql: "(devise = 'EUR' AND taux_change IS NULL AND source_taux_change IS NULL) OR (devise <> 'EUR' AND statut <> 'validee' AND taux_change IS NULL AND source_taux_change IS NULL) OR (devise <> 'EUR' AND taux_change > 0 AND source_taux_change IN ('bce', 'arrete_cibs', 'douane') AND (source_taux_change = 'douane') = (nature_achat = 'importation'))" },
+        { nom: 'factures_achat_declaration_douane', sql: "(declaration_douane_numero IS NULL AND declaration_douane_date IS NULL AND droits_douane IS NULL AND tva_importation IS NULL) OR (nature_achat = 'importation' AND declaration_douane_numero ~ '\\S' AND declaration_douane_date IS NOT NULL AND droits_douane >= 0 AND tva_importation >= 0)" },
+        { nom: 'factures_achat_cout_provisoire', sql: "cout_provisoire = (statut = 'validee' AND nature_achat = 'importation' AND declaration_douane_numero IS NULL)" },
+        { nom: 'factures_achat_tva_etrangere', sql: "tva_etrangere IS NULL OR (nature_achat = 'acquisition_intracommunautaire' AND tva_etrangere > 0)" },
+        { nom: 'factures_achat_regularisation_tva_etrangere', sql: "(regularisation_tva_etrangere IS NULL AND regularisation_tva_etrangere_motif IS NULL) OR (tva_etrangere IS NOT NULL AND statut = 'validee' AND regularisation_tva_etrangere IN ('facture_rectificative', 'remboursement') AND regularisation_tva_etrangere_motif IS NULL) OR (tva_etrangere IS NOT NULL AND statut = 'validee' AND regularisation_tva_etrangere = 'autre' AND regularisation_tva_etrangere_motif ~ '\\S')" },
       ],
       declencheurs: [
         'factures_achat_fournisseur_fige',
         'factures_achat_repere_grand_livre_figee',
         'factures_achat_seulement_avec_des_articles',
         'factures_achat_auteur_de_l_etablissement',
+        'factures_achat_complements_apres_validation',
       ],
     },
     fec_generes: {
@@ -2685,6 +2776,45 @@ const SCHEMA = Object.freeze({
       ],
       declencheurs: [
         'foyers_fiscaux_d_un_dossier_foyer',
+      ],
+    },
+    frais_approche_achat: {
+      partie: 7,
+      niveau: 'etablissement',
+      colonnes: {
+        id: { type: 'identite', nul: false, defaut: null },
+        etablissement_id: { type: 'bigint', nul: false, defaut: null },
+        societe_id: { type: 'bigint', nul: false, defaut: null },
+        facture_achat_id: { type: 'bigint', nul: false, defaut: null },
+        fournisseur_id: { type: 'bigint', nul: false, defaut: null },
+        numero_piece: { type: 'varchar', longueur: 60, nul: false, defaut: null },
+        date_piece: { type: 'date', nul: false, defaut: null },
+        montant_ht: { type: 'bigint', nul: false, defaut: null },
+        montant_tva: { type: 'bigint', nul: false, defaut: 0 },
+        rattache_par: { type: 'bigint', nul: true, defaut: null },
+        rattache_par_nom: { type: 'varchar', longueur: 255, nul: true, defaut: null },
+        created_at: { type: 'timestamptz', nul: false, defaut: null },
+      },
+      unicites: [
+        { nom: 'frais_approche_achat_pkey', colonnes: ['id'], ou: null },
+        { nom: 'frais_approche_achat_etablissement_id_fournisseur_id_numero_piece_unique', colonnes: ['etablissement_id', 'fournisseur_id', 'numero_piece'], ou: null },
+        { nom: 'frais_approche_achat_etablissement_id_id_unique', colonnes: ['etablissement_id', 'id'], ou: null },
+      ],
+      cles: [
+        { nom: 'frais_approche_achat_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
+        { nom: 'frais_approche_achat_societe_id_rattache_par_foreign', colonnes: ['societe_id', 'rattache_par'], table: 'users', vers: ['societe_id', 'id'] },
+        { nom: 'frais_approche_achat_etablissement_id_facture_achat_id_foreign', colonnes: ['etablissement_id', 'facture_achat_id'], table: 'factures_achat', vers: ['etablissement_id', 'id'] },
+        { nom: 'frais_approche_achat_societe_id_fournisseur_id_foreign', colonnes: ['societe_id', 'fournisseur_id'], table: 'fournisseurs', vers: ['societe_id', 'id'] },
+      ],
+      controles: [
+        { nom: 'frais_approche_achat_montants_positifs', sql: 'montant_ht >= 0 AND montant_tva >= 0' },
+        { nom: 'frais_approche_achat_numero_ecrit', sql: "numero_piece ~ '\\S'" },
+      ],
+      declencheurs: [
+        'frais_approche_achat_ajout_seul_delete',
+        'frais_approche_achat_ajout_seul_truncate',
+        'frais_approche_achat_ajout_seul_update',
+        'frais_approche_achat_auteur_de_l_etablissement',
       ],
     },
     honoraires_dossier: {
@@ -4025,6 +4155,7 @@ const SCHEMA = Object.freeze({
         cree_par_nom: { type: 'varchar', longueur: 255, nul: true, defaut: null },
         contre_passe_paiement_id: { type: 'bigint', nul: true, defaut: null },
         recu_paiement_id: { type: 'bigint', nul: true, defaut: null },
+        evenement_prestataire: { type: 'varchar', longueur: 255, nul: true, defaut: null },
         created_at: { type: 'timestamptz', nul: true, defaut: null },
         updated_at: { type: 'timestamptz', nul: true, defaut: null },
       },
@@ -4032,6 +4163,7 @@ const SCHEMA = Object.freeze({
         { nom: 'paiements_pkey', colonnes: ['id'], ou: null },
         { nom: 'paiements_contre_passe_paiement_id_unique', colonnes: ['contre_passe_paiement_id'], ou: null },
         { nom: 'paiements_etablissement_id_id_unique', colonnes: ['etablissement_id', 'id'], ou: null },
+        { nom: 'paiements_etablissement_id_evenement_prestataire_unique', colonnes: ['etablissement_id', 'evenement_prestataire'], ou: null },
       ],
       cles: [
         { nom: 'paiements_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
@@ -4040,7 +4172,9 @@ const SCHEMA = Object.freeze({
         { nom: 'paiements_etablissement_id_contre_passe_paiement_id_foreign', colonnes: ['etablissement_id', 'contre_passe_paiement_id'], table: 'paiements', vers: ['etablissement_id', 'id'] },
         { nom: 'paiements_etablissement_id_recu_paiement_id_foreign', colonnes: ['etablissement_id', 'recu_paiement_id'], table: 'recus_paiement', vers: ['etablissement_id', 'id'] },
       ],
-      controles: [],
+      controles: [
+        { nom: 'paiements_en_ligne_sans_vendeur', sql: "(mode_paiement = 'paiement_en_ligne' AND evenement_prestataire IS NOT NULL AND cree_par IS NULL) OR (mode_paiement <> 'paiement_en_ligne' AND evenement_prestataire IS NULL AND cree_par IS NOT NULL)" },
+      ],
       declencheurs: [
         'garde_vente_paiements',
         'paiements_ajout_seul_delete',
@@ -4722,20 +4856,23 @@ const SCHEMA = Object.freeze({
         type: { type: 'varchar', longueur: 30, nul: false, defaut: null },
         reference: { type: 'varchar', longueur: 100, nul: false, defaut: null },
         date_document: { type: 'date', nul: true, defaut: null },
-        emetteur: { type: 'varchar', longueur: 150, nul: true, defaut: null },
+        emetteur: { type: 'varchar', longueur: 150, nul: false, defaut: null },
         note_par: { type: 'bigint', nul: true, defaut: null },
         note_par_nom: { type: 'varchar', longueur: 255, nul: true, defaut: null },
         created_at: { type: 'timestamptz', nul: false, defaut: null },
       },
       unicites: [
         { nom: 'preuves_operation_pkey', colonnes: ['id'], ou: null },
+        { nom: 'preuves_operation_etablissement_id_id_unique', colonnes: ['etablissement_id', 'id'], ou: null },
       ],
       cles: [
         { nom: 'preuves_operation_societe_id_etablissement_id_foreign', colonnes: ['societe_id', 'etablissement_id'], table: 'etablissements', vers: ['societe_id', 'id'] },
         { nom: 'preuves_operation_societe_id_note_par_foreign', colonnes: ['societe_id', 'note_par'], table: 'users', vers: ['societe_id', 'id'] },
         { nom: 'preuves_operation_etablissement_id_facture_id_foreign', colonnes: ['etablissement_id', 'facture_id'], table: 'factures', vers: ['etablissement_id', 'id'] },
       ],
-      controles: [],
+      controles: [
+        { nom: 'preuves_operation_emetteur_ecrit', sql: "emetteur ~ '\\S'" },
+      ],
       declencheurs: [
         'preuves_operation_ajout_seul_delete',
         'preuves_operation_ajout_seul_truncate',
@@ -6413,6 +6550,7 @@ const SCHEMA = Object.freeze({
         'visas_detaxe_ajout_seul_delete',
         'visas_detaxe_ajout_seul_truncate',
         'visas_detaxe_ajout_seul_update',
+        'visas_detaxe_bordereau_non_annule',
       ],
     },
     visas_revision: {
@@ -6467,6 +6605,7 @@ const SCHEMA = Object.freeze({
     facture: 'factures',
     facture_achat: 'factures_achat',
     fournisseur: 'fournisseurs',
+    frais_approche_achat: 'frais_approche_achat',
     inventaire_ouverture: 'inventaires_ouverture',
     invitation_cabinet: 'invitations_cabinet',
     lien_cabinet: 'liens_cabinet',

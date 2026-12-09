@@ -66,14 +66,16 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `lignes_facture` | ETABLISSEMENT | 1 |
 | `preuves_operation` | ETABLISSEMENT | 3 |
 | `bordereaux_detaxe` | ETABLISSEMENT | 3 |
-| `visas_detaxe` | ETABLISSEMENT | 3 |
+| `visas_detaxe` | ETABLISSEMENT | 4 |
+| `annulations_preuve_operation` | ETABLISSEMENT | 3 |
+| `annulations_bordereau_detaxe` | ETABLISSEMENT | 3 |
 | `recus_paiement` | ETABLISSEMENT | 3 |
 | `paiements` | ETABLISSEMENT | 4 |
 | `paiement_allocations` | ETABLISSEMENT | 3 |
 | `lignes_recu_paiement` | ETABLISSEMENT | 3 |
 | `avoirs` | ETABLISSEMENT | 2 |
 | `lignes_avoir` | ETABLISSEMENT | 1 |
-| `avoir_allocations` | ETABLISSEMENT | 3 |
+| `avoir_allocations` | ETABLISSEMENT | 4 |
 | `paniers_caisse` | ETABLISSEMENT | 0 |
 | `envois_documents` | ETABLISSEMENT | 0 |
 | `tetes_registre_fiscal` | ETABLISSEMENT | 0 |
@@ -82,13 +84,14 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `actions_traitees` | ETABLISSEMENT | 0 |
 | `liens_des_devis` | ETABLISSEMENT | 0 |
 | `reponses_des_devis` | ETABLISSEMENT | 3 |
-| `factures_achat` | ETABLISSEMENT | 4 |
+| `factures_achat` | ETABLISSEMENT | 5 |
 | `lignes_achat` | ETABLISSEMENT | 1 |
 | `avoirs_fournisseur` | ETABLISSEMENT | 2 |
 | `lignes_avoir_fournisseur` | ETABLISSEMENT | 0 |
 | `taux_factures_achat` | ETABLISSEMENT | 0 |
 | `taux_avoirs_fournisseur` | ETABLISSEMENT | 0 |
 | `pieces_fournisseur` | ETABLISSEMENT | 4 |
+| `frais_approche_achat` | ETABLISSEMENT | 4 |
 | `inventaires_ouverture` | ETABLISSEMENT | 2 |
 | `lignes_inventaire_ouverture` | ETABLISSEMENT | 0 |
 | `mouvements_stock` | ETABLISSEMENT | 8 |
@@ -236,6 +239,7 @@ Une colonne polymorphe enregistre le nom de `NomsPolymorphes` (l'ancien « magas
 | facture | factures |
 | facture_achat | factures_achat |
 | fournisseur | fournisseurs |
+| frais_approche_achat | frais_approche_achat |
 | inventaire_ouverture | inventaires_ouverture |
 | invitation_cabinet | invitations_cabinet |
 | lien_cabinet | liens_cabinet |

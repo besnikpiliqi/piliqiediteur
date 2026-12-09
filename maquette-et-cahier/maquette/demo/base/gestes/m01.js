@@ -1322,26 +1322,52 @@
    */
   const CHAMPS_DE_LA_TRANSMISSION = Object.freeze(['compte', 'mot_de_passe']);
 
+  /** Une adresse e-mail comparée sans casse ni blancs de tête et de fin (l'unicité users_adresse_de_connexion). */
+  const adresseComparee = (adresse) => (typeof adresse === 'string' ? adresse.trim().toLowerCase() : '');
+
   GESTES.declarer('transmission.verifier', {
     espace: ['societe'],
     autorisation: null,
     jeton: null,
     /* « Transmettre la propriété », en attendant le geste du module 2 (transmission.proposer, qui le remplace) : le
-       serveur vérifie le mot de passe redonné du propriétaire (exigerLeMotDePasse, comme les autres gestes du module 1
-       qui le redemandent), et que le compte visé est un autre administrateur de sa société ; il n'écrit rien. Les autres
-       conditions de la transmission restent celles de l'écran (refusDeLaTransmissionM1) ; la maquette ne vérifie ni
-       l'adresse des propriétaires des autres sociétés, ni que les caisses personnelles du propriétaire sont fermées :
-       transmission.proposer les vérifie au module 2 (cahier/6, « Démonstration seule »). */
+       serveur contrôle la demande dans l'ordre de la règle (comptes-et-equipe.md, « Transmettre la propriété » ne se
+       montre que pour un administrateur actif), chaque refus avec sa clé du catalogue, et n'écrit rien :
+       1. le propriétaire (RefusAutorisation, autorisation « proprietaire ») ; le compte visé, lu dans la portée de la
+          session (Introuvable pour un compte d'une autre société ou absent, avant tout autre contrôle sur lui) ;
+       2. l'inscription de la société non close (refus.transmission.inscription_close) ;
+       3. un autre compte, administrateur de la société (refus.transmission.autre_administrateur), actif
+          (refus.transmission.administrateur_actif) ;
+       4. aucun autre champ que le compte et le mot de passe (refus.base.structure) ;
+       5. le mot de passe redonné, saisi puis juste (exigerLeMotDePasse : vide ou faux, « Le mot de passe est
+          incorrect. ») ;
+       6. le mot de passe choisi par l'administrateur (refus.transmission.mot_de_passe_a_choisir) ;
+       7. son adresse e-mail renseignée, différente de l'adresse de connexion de tout propriétaire, des autres sociétés
+          comprises (l'unicité voulue dans tout le logiciel, isolation-et-lectures.md), sans rien en dire : un seul
+          message pour tous ces cas (refus.transmission.adresse_e_mail).
+       Le dernier contrôle de la règle, les caisses personnelles du propriétaire fermées, attend le module 6 (les
+       caisses) et transmission.proposer (cahier/6, « Démonstration seule »). */
     action(tx, donnees, session, outils) {
       const auteur = outils.moi;
       exigerLeProprietaire(auteur);
-      refuserLesChampsNonDeclares(donnees, CHAMPS_DE_LA_TRANSMISSION);
       const cible = compteVise(outils, donnees);
-      exigerNiSoiNiLeProprietaire(auteur, cible);
-      if (cible.role_societe !== 'administrateur') {
-        throw O.refus('refus.administrateurs.pas_un_administrateur');
+      if (tx.un('societes', auteur.societe_id).close_le !== null) {
+        throw O.refus('refus.transmission.inscription_close');
       }
+      if (cible.id === auteur.id || cible.role_societe !== 'administrateur') {
+        throw O.refus('refus.transmission.autre_administrateur');
+      }
+      if (cible.statut !== 'actif') {
+        throw O.refus('refus.transmission.administrateur_actif');
+      }
+      refuserLesChampsNonDeclares(donnees, CHAMPS_DE_LA_TRANSMISSION);
       O.exigerLeMotDePasse(auteur, donnees.mot_de_passe);
+      if (cible.mot_de_passe_est_l_identifiant !== false) {
+        throw O.refus('refus.transmission.mot_de_passe_a_choisir');
+      }
+      const adresse = adresseComparee(cible.email);
+      if (adresse === '' || tx.lire('users', (ligne) => ligne.role_societe === 'proprietaire' && adresseComparee(ligne.email) === adresse).length > 0) {
+        throw O.refus('refus.transmission.adresse_e_mail');
+      }
       return { type: 'users', id: cible.id };
     },
   });
@@ -2052,14 +2078,18 @@
     jeton: null,
     /* « Céder l'établissement », en attendant le geste de la cession de son module : le serveur vérifie sa garde
        (gardeDeLaCession), le nom de l'établissement retapé, puis le mot de passe redonné du propriétaire
-       (exigerLeMotDePasse, comme les autres gestes du module 1 qui le redemandent) ; il n'écrit rien. La cession
-       acceptée reste gardée dans la page (transition.etabst) jusqu'à ce geste (cahier/6, « Démonstration seule »). */
+       (exigerLeMotDePasse, comme les autres gestes du module 1 qui le redemandent) ; il n'écrit rien. Le nom retapé
+       se compare au nom de l'établissement tel qu'il est écrit, majuscules et accents compris, seuls les espaces de
+       tête et de fin étant ôtés, comme l'écran les ôte avant l'envoi (fval) : une requête forgée avec des espaces
+       autour du bon nom passe, un nom en minuscules ou à l'espace intérieur doublé est refusé
+       (societe-et-etablissements.md). La cession acceptée reste gardée dans la page (transition.etabst) jusqu'à ce
+       geste (cahier/6, « Démonstration seule »). */
     action(tx, donnees, session, outils) {
       const auteur = outils.moi;
       const etablissement = etablissementVise(outils, donnees.etablissement);
       gardeDeLaCession(tx, auteur, etablissement);
       refuserLesChampsNonDeclares(donnees, CHAMPS_DE_LA_CESSION);
-      if (donnees.nom !== etablissement.nom) {
+      if (typeof donnees.nom !== 'string' || donnees.nom.trim() !== etablissement.nom) {
         throw O.refus('refus.etablissements.nom_retape');
       }
       O.exigerLeMotDePasse(auteur, donnees.mot_de_passe);

@@ -4,15 +4,15 @@
 - Niveau : Établissement
 - Nom dans le code existant : `visas_detaxe`
 - Migration existante : `database/migrations/2026_10_03_100009_create_visas_detaxe_table.php`
-- État : existe
-- Ce qui change : —
+- État : à changer
+- Ce qui change : un bordereau dont l'annulation est notée ne reçoit plus de visa (G10)
 
 ## Description
 
 - Ancien nom : `visas_detaxe`
 - Niveau : Établissement · portée `ETABLISSEMENT`
 - Modèle et scope : VisaDetaxe · BelongsToEtablissement
-- État : existe
+- État : à changer : un bordereau dont l'annulation est notée ne reçoit plus de visa (G10)
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
@@ -36,6 +36,10 @@
   - `visas_detaxe_ajout_seul_delete`
   - `visas_detaxe_ajout_seul_truncate`
   - `visas_detaxe_ajout_seul_update`
+  - `visas_detaxe_bordereau_non_annule`
+- Ce que font ses déclencheurs :
+  - `visas_detaxe_bordereau_non_annule` : verrouille le bordereau, puis refuse le visa d'un bordereau dont l'annulation est notée dans `annulations_bordereau_detaxe` (G10) ; le geste qui note l'annulation verrouille le même bordereau, si bien qu'un visa et une annulation simultanés ne passent pas tous les deux.
+- Un visa manuel de la douane sur le formulaire papier se note même quand PABLO montre le bordereau annulé par la douane : seule l'annulation notée par l'établissement le refuse (G10).
 
 ## Contrôle de la nuit
 

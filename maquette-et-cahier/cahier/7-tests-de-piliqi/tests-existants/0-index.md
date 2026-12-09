@@ -39,6 +39,7 @@ Les sorts se décident en lisant chaque fichier (son commentaire de classe, ses 
 - **A11** : ce que le test permet au cabinet ou à l'expert-comptable déclaré dans un établissement de son client, hors des huit cases (voir une fiche de client, de fournisseur ou de produit, écrire une fiche, un achat, une pièce, un inventaire, lire le journal des événements de la caisse, les chiffres clés ou les graphiques), devient refusé : la base refuse l'écriture, le panneau rend `page.introuvable` ; les refus du test restent, sans condition de case. Règle : `cabinets.md`, « Le cabinet hors des établissements de son client » (« Ils ne voient ni les fiches… », « Ils ne saisissent rien dans un établissement… et la base le refuse », « Ni le cabinet lié ni l'expert-comptable déclaré ne voient les chiffres clés ni les graphiques… »).
 - **A12** : la part du test qui part d'une société sans aucun établissement sort de l'assertion : une société naît avec au moins un établissement ; le reste de l'assertion se garde. Règle : `societe-et-etablissements.md`, « Société et établissements » (décision du 08/12/2026).
 - **A13** : la Guyane et Mayotte entrent dans PILIQI, sans TVA, et la création de leur établissement dit que PILIQI ne calcule pas l'octroi de mer ; Saint-Martin, Saint-Barthélemy et Saint-Pierre-et-Miquelon y entrent aussi, hors de la TVA : un test qui comptait la Guyane et Mayotte parmi les territoires que PILIQI ne prend pas en charge relève les cinq territoires hors de la TVA, et `estPrisEnCharge()` n'existe plus après L11 ; un test qui compare `Territoire::cases()` à une liste de sept territoires (fuseaux, libellés de l'heure) en attend dix. Règle : `societe-et-etablissements.md`, « Territoires » ; `territoires-et-ventes-hors-de-france.md`, « Territoires » ; `outillage.md`, « Heure des territoires ».
+- **A14** : la donnée de départ « Carte cadeau » d'un test prend un autre nom (par exemple « Emballage cadeau »), dans le lot qui reprend ce test, sans toucher à une assertion : PILIQI ne vend ni carte cadeau ni bon d'achat, et les données d'exemple n'en montrent aucun. Règle : `catalogue.md` (décision du 12/10/2026, reportée dans la maquette par la correction 7 du 09/12/2026).
 
 ## Raisons des retraits
 
@@ -163,6 +164,7 @@ Pour le module 1 et les tests généraux, déjà écrits, chaque test « garder 
 | A11 | 39 |
 | A12 | 3 |
 | A13 | 3 |
+| A14 | 2 |
 | R1 (retirer) | 233 |
 | R2 (retirer) | 18 |
 | R3 (retirer) | 4 |

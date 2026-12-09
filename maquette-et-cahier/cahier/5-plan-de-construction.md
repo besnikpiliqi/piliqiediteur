@@ -399,6 +399,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **Tables** : aucune.
 - **Ce que le lot écrit** :
   - `Territoire` (énumération) : les dix territoires que la règle accepte (`territoires-et-ventes-hors-de-france.md`, « Territoires » et ses sous-puces ; `societe-et-etablissements.md`, « Territoires ») : la métropole, la Corse, la Guadeloupe, la Martinique et La Réunion, territoires de la TVA ; la Guyane, Mayotte, Saint-Martin, Saint-Barthélemy et Saint-Pierre-et-Miquelon, hors des territoires de la TVA ; une méthode dit si un territoire est un territoire de la TVA ; `estPrisEnCharge()` reste, faux pour la Guyane, Mayotte et les trois collectivités, jusqu'à L11, qui le retire avec le refus de ces territoires (tant que L11 n'est pas fait, le refus du code existant tient et ses tests restent verts) ; chaque territoire avec son fuseau (`Europe/Paris` pour la métropole et la Corse, `America/Guadeloupe`, `America/Martinique`, `America/Cayenne`, `Indian/Reunion`, `Indian/Mayotte`, `America/Marigot`, `America/St_Barthelemy`, `America/Miquelon`) ; la lecture à la commune du répertoire Sirene donne chacun des dix (971 à 978 et la Corse) et rien pour une autre collectivité d'outre-mer ni pour un pays étranger ;
+  - `Calendrier` : le fuseau et le libellé de l'heure de chacun des dix territoires (`outillage.md`, « Heure des territoires » et « une page qui montre des heures de plusieurs calendriers… ») : la métropole et la Corse, `Europe/Paris`, « heure de Paris » ; la Guadeloupe, `America/Guadeloupe`, « heure de la Guadeloupe » ; la Martinique, `America/Martinique`, « heure de la Martinique » ; La Réunion, `Indian/Reunion`, « heure de La Réunion » ; la Guyane, `America/Cayenne`, « heure de la Guyane » ; Mayotte, `Indian/Mayotte`, « heure de Mayotte » ; Saint-Martin, `America/Marigot`, « heure de Saint-Martin » ; Saint-Barthélemy, `America/St_Barthelemy`, « heure de Saint-Barthélemy » ; Saint-Pierre-et-Miquelon, `America/Miquelon`, « heure de Saint-Pierre-et-Miquelon » ;
   - `Calendrier` : le jour (`AAAA-MM-JJ`) d'un instant, l'année, le minuit local d'un jour en instant UTC, le décalage de n jours à la même heure murale, l'affichage d'un instant avec le nom de l'heure d'un autre territoire (« 20:00 (heure de la Martinique) ») et la mention « (heure d'été) » ou « (heure d'hiver) » d'une heure répétée, à Paris (de 02:00 à 02:59 le dernier dimanche d'octobre) et à Saint-Pierre-et-Miquelon, seul territoire d'outre-mer à changer d'heure (de 01:00 à 01:59 le premier dimanche de novembre) ;
   - le calendrier de Paris pour la société, les courriers, les e-mails, le journal d'audit, l'éditeur et les tâches techniques ;
   - les casts `Instant` (horodatage UTC, jamais d'heure par défaut) et `JourCivil` (date sans fuseau) ;
@@ -406,7 +407,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **Règles appliquées** : `outillage.md`, « Instants et jours », « Heure des territoires », « Heure répétée », « Planificateur », « Le contenu signé garde ses dates », « Tests sans hasard ni heure réelle » ; `territoires-et-ventes-hors-de-france.md`, « Territoires » et ses sous-puces ; `societe-et-etablissements.md`, « Territoires ».
 - **Calculs** : minuit du 2027-03-28 à Paris = 2027-03-27T23:00:00Z ; minuit du 2027-10-31 à Paris = 2027-10-30T22:00:00Z ; minuit du 2027-06-15 en Martinique = 2027-06-15T04:00:00Z ; à La Réunion = 2027-06-14T20:00:00Z ; 2027-10-31T00:30:00Z et 2027-10-31T01:30:00Z s'affichent tous deux « 02:30 » à Paris, l'un « (heure d'été) », l'autre « (heure d'hiver) » ; minuit du 2027-06-15 à Cayenne = 2027-06-15T03:00:00Z, à Mayotte = 2027-06-14T21:00:00Z, à Saint-Martin et à Saint-Barthélemy = 2027-06-15T04:00:00Z, à Saint-Pierre-et-Miquelon = 2027-06-15T02:00:00Z (et 2027-12-15T03:00:00Z en hiver) ; à Saint-Pierre-et-Miquelon, 2027-11-07T03:30:00Z et 2027-11-07T04:30:00Z s'affichent tous deux « 01:30 », l'un « (heure d'été) », l'autre « (heure d'hiver) ».
 - **Tests** :
-  - chacun des dix territoires : jour d'un instant juste avant et juste après son minuit, dans les deux sens ;
+  - chacun des dix territoires : jour d'un instant juste avant et juste après son minuit, dans les deux sens ; son fuseau et son libellé de l'heure, ceux de la liste ci-dessus, dans l'ordre de `Territoire::cases()` (`CalendrierDesTerritoiresTest`) ;
   - les deux changements d'heure à Paris : jour de 23 heures et de 25 heures, décalage de n jours à la même heure murale ;
   - les deux changements d'heure de Saint-Pierre-et-Miquelon (le 2027-03-14, jour de 23 heures, du 2027-03-14T03:00:00Z au 2027-03-15T02:00:00Z ; le 2027-11-07, jour de 25 heures, du 2027-11-07T02:00:00Z au 2027-11-08T03:00:00Z) ; aucun autre territoire d'outre-mer ne change d'heure ;
   - la commune d'un établissement donne son territoire : les huit codes 971 à 978 et la Corse (2A, 2B), chacun son territoire, et rien pour une autre collectivité d'outre-mer ni pour un pays étranger ; chaque territoire dit s'il est un territoire de la TVA ;
@@ -883,7 +884,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 
 - **But** : la saisie et la validation d'une facture d'achat, la naissance des produits, le grand livre du stock en ajout seul et le coût moyen.
 - **Dépend de** : L14, L16, L08.
-- **Entrée** : `cahier/2`, parties 5 (`produits`) et 7 (`factures_achat`, `lignes_achat`, `taux_factures_achat`, `pieces_fournisseur`, `mouvements_stock`), validées ; les écarts 3 et 4 de `cahier/2` tranchés (3.2).
+- **Entrée** : `cahier/2`, parties 5 (`produits`) et 7 (`factures_achat`, `lignes_achat`, `taux_factures_achat`, `pieces_fournisseur`, `mouvements_stock`, et `frais_approche_achat`, ajoutée par la correction 7 du 09/12/2026 pour les frais d'approche, G6), validées ; les écarts 3 et 4 de `cahier/2` tranchés (3.2).
 - **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-autres.md`, `app-domain-facturation.md`, `app-filament.md`, `app-http-console-et-autres.md`, `database.md`, `resources-public-lang.md`, `tests-browser.md`, `tests-feature-1.md`, `tests-feature-2.md`, `tests-unit-et-appuis.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
   - garde tels quels 12 fichiers : `SourceFactureAchat.php`, `StatutFactureAchat.php`, `FactureAchatValidee.php`, `ConfirmationDesEcartsRequiseException.php`, `IncrementerStockApresValidationFactureAchat.php` et 7 autres ;
   - reçoit de L01, déjà renommés, 32 fichiers, qu'il garde ensuite tels quels : `CreerFactureAchatAction.php`, `JoindreDesPiecesAction.php`, `RetirerUnePieceAction.php`, `SupprimerFactureAchatAction.php`, `ValiderFactureAchatAction.php` et 27 autres ;
@@ -902,7 +903,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - le stock d'un produit est la somme de son grand livre, tenue par la base ;
   - un seul produit par ligne, refusé en double par la base, quel que soit l'écran ;
   - seul un établissement « Revente d'articles » a des factures d'achat de marchandises et des produits suivis en stock ; un article fabriqué ou préparé par l'entreprise (`suivi_stock` faux) n'a jamais de mouvement de stock : les mouvements visent l'unicité (`etablissement_id`, `id`, `suivi_stock`) avec `suivi_stock` vrai (TA, partie 7.3).
-- **Règles appliquées** : `achats-et-stock.md`, « Achats et stock » et ses sous-puces 1 à 8, 10 à 12, 15 à 18 ; `prix-et-tva.md`, « Achats » ; `catalogue.md`, « Une référence produit est unique dans l'établissement », « Un produit se cherche aussi par son code-barres scanné » ; S148 ; S149.
+- **Règles appliquées** : `achats-et-stock.md`, « Achats et stock » et ses sous-puces 1 à 8, 10 à 12, 15 à 18, et « Achats hors de France » (acquisition intracommunautaire, importation, frais d'approche, monnaie, franchise en base, G6) ; `prix-et-tva.md`, « Achats » (TVA autoliquidée saisie à la main, TVA étrangère à régulariser) ; `catalogue.md`, « Une référence produit est unique dans l'établissement », « Un produit se cherche aussi par son code-barres scanné » ; S148 ; S149.
 - **Calculs** :
   - le HT proposé d'une ligne est quantité × PU HT, remise déduite, arrondi une fois : 10 × 4,1234 € = 41,234 € → 4 123 centimes ;
   - la TVA proposée d'un taux est son total HT × taux, arrondi une fois : 10 000 HT à 20 % → 2 000 ;
@@ -919,12 +920,22 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - référence unique sans tenir compte de la casse, générée quand elle manque ; code-barres sans unicité, avec un avertissement ;
   - fournisseur archivé : achat en brouillon non validable ;
   - Monaco : TVA française, sans autoliquidation ;
+  - achats hors de France (G6) :
+    - acquisition intracommunautaire : saisie hors taxe avec la date de la livraison, refusée sans elle ; TVA de chaque taux = total HT du taux × taux, arrondi une fois, autoliquidée, due et déductible sur la même déclaration, sans effet sur le coût du stock ; exigible à la date de la facture, au plus tard le 15 du mois qui suit la livraison (livraison du 20/01 : facture du 25/01 exigible le 25/01 ; facture du 10/03 exigible le 15/02) ;
+    - importation : TVA et droits recopiés de la déclaration en douane, jamais recalculés ; les droits dans le coût du stock ; validée avant la déclaration à coût provisoire, dans « Dédouanement à compléter » ; la déclaration se saisit une fois et corrige le coût ;
+    - frais d'approche : la facture d'un transporteur ou d'un transitaire rattachée à l'achat déduit sa TVA et répartit son HT entre les lignes selon leur valeur, par cumul, au centime (10,00 € sur trois lignes de même valeur : 3,33, 3,33 et 3,34) ; la même facture de frais rattachée deux fois est refusée ; une facture de transport rattachée à aucun achat est une charge (L34) ;
+    - monnaie : taux à huit décimales et sa source, jamais libre (Banque centrale européenne jusqu'au 31/12/2026, arrêté de l'art. L. 213-77 du CIBS dès le 01/01/2027, de part et d'autre de la date ; taux de la déclaration pour une importation) ; montants convertis une fois en centimes à la validation ; une monnaie sans taux bloque la validation ;
+    - TVA étrangère : recopiée, ni déductible ni dans le coût ; « TVA étrangère à régulariser » jusqu'à sa régularisation notée, avec un motif pour « autre » ;
+    - TVA autoliquidée saisie à la main : seulement avec l'autorisation « Achats : saisir la TVA à la main » et un motif, inscrite au journal d'audit ; jamais pour un compte d'un cabinet ni pour l'expert-comptable déclaré ;
+    - franchise en base : une acquisition de marchandises et une importation refusées, avec le message qui dit de les traiter hors de PILIQI ; remboursement forfaitaire agricole et activité exonérée : aucune TVA calculée ni déclarée, la phrase grise ;
+    - isolation : une facture de frais ne vise jamais l'achat d'un autre établissement ni le fournisseur d'une autre société (clés composées) ;
+    - concurrence : deux saisies de la même déclaration, ou deux rattachements de la même facture de frais, n'en gardent qu'un ;
   - isolation : un produit, un achat, un mouvement d'un établissement n'existent pas pour un autre ; un fournisseur d'une autre société est refusé par la clé composée ;
   - concurrence : deux validations de la même facture en même temps n'en font qu'une ; deux validations qui créent le même produit en même temps ne le créent qu'une fois ;
   - navigateur : chaque geste de 018, 057, 073, 015, 037, 054 ; ajouter un produit choisi une deuxième fois ajoute sa quantité (zéro requête s'il est déjà chargé).
 - **Vérification de l'isolation** : rapprochement chaque nuit du stock, du coût moyen et du fournisseur de chaque produit avec son grand livre et ses achats ; un écart prévient l'éditeur et le propriétaire, sans rien bloquer.
 - **Types d'activité (TA)** : l'article fabriqué ou préparé par l'entreprise (pain, plat, meuble, légumes) se crée au catalogue par qui gère le catalogue, se vend comme un bien et n'a jamais de stock suivi ; les produits suivis en stock naissent toujours d'une facture d'achat, d'un inventaire d'ouverture ou du livre de police (réponse de l'éditeur du 8 décembre 2026 ; TA, partie 3.2). Entrée : TA reporté dans `achats-et-stock.md`, `catalogue.md` et le rappel de `CLAUDE.md` (« Un produit naît seulement… », limité aux produits suivis en stock), et dans `cahier/2`, partie 5. Tests : un article fabriqué créé sans achat ; tout mouvement de stock d'un article fabriqué refusé par la base ; une facture d'achat refusée dans un établissement sans « Revente d'articles ».
-- **Marques** : « Attend l'écran de la maquette : « Nouvel article fabriqué », à côté de « Nouveau produit » et « Nouveau service » (TA, partie 7.1) ». « À revoir après une étude : corrections S148, S149 ; anciennes maquettes n° 2 (doublon d'une facture d'achat) ».
+- **Marques** : « Attend l'écran de la maquette : « Nouvel article fabriqué », à côté de « Nouveau produit » et « Nouveau service » (TA, partie 7.1) ; achats hors de France (nature de l'achat, monnaie et taux, déclaration en douane, frais d'approche, listes « Dédouanement à compléter » et « TVA étrangère à régulariser », TVA saisie à la main), écrans à faire accepter par l'éditeur (G6, plan de la maquette, module 5) ». « À revoir après une étude : corrections S148, S149 ; anciennes maquettes n° 2 (doublon d'une facture d'achat) ».
 - **Fait** : CI verte.
 
 #### L18 · Avoirs fournisseur et modification d'un achat
@@ -950,6 +961,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - n° de l'avoir du fournisseur manquant : avertissement, sans refus ;
   - TVA proposée : ce qui reste du taux, jamais plus que la TVA restante de la facture d'achat ;
   - une facture visée par un avoir ne se modifie plus ;
+  - gel de la correction du coût (G6) : après un avoir fournisseur sur une importation, la déclaration en douane se saisit encore mais ne corrige plus le coût du stock ; une facture de frais rattachée après l'avoir non plus ;
   - isolation : un avoir ne vise jamais la ligne d'achat d'un autre établissement (clé composée) ;
   - concurrence : deux avoirs en même temps sur la même ligne ne rendent jamais plus que la quantité restante ;
   - navigateur : chaque geste de 019 et 058 et de la fiche d'une facture d'achat.
@@ -1029,7 +1041,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 
 - **But** : la première vente de PILIQI, la facture, avec tout ce que la loi attache à une vente dès la première : numérotation, mentions, PDF, registre signé, ticket Z de chaque jour.
 - **Dépend de** : L13, L15, L16, L17, L20.
-- **Entrée** : `cahier/2`, partie 6 (`factures`, `lignes_facture`, `preuves_operation`, `bordereaux_detaxe`, `visas_detaxe`, `clotures_caisse`) et `sequences_documents` de la partie 1, validées ; les écarts 3 et 4 de `cahier/2` tranchés (3.2).
+- **Entrée** : `cahier/2`, partie 6 (`factures`, `lignes_facture`, `preuves_operation`, `annulations_preuve_operation`, `bordereaux_detaxe`, `visas_detaxe`, `annulations_bordereau_detaxe`, `clotures_caisse`) et `sequences_documents` de la partie 1, validées ; les écarts 3 et 4 de `cahier/2` tranchés (3.2).
 - **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-autres.md`, `app-domain-facturation.md`, `app-filament.md`, `app-http-console-et-autres.md`, `config-et-outillage.md`, `database.md`, `resources-public-lang.md`, `tests-browser.md`, `tests-feature-1.md`, `tests-feature-2.md`, `tests-unit-et-appuis.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
   - garde tels quels 25 fichiers : `FigeLeClient.php`, `VentileLaTvaParTaux.php`, `CategorieOperation.php`, `StatutFacture.php`, `FactureEmise.php` et 20 autres ;
   - reçoit de L01, déjà renommés, 55 fichiers, qu'il garde ensuite tels quels : `ClotureAutomatiqueCaisse.php`, `AjouterPreuveOperationAction.php`, `CloturerCaisseAction.php`, `CloturerLesJourneesAction.php`, `CreerFactureAction.php` et 50 autres ;
@@ -1062,7 +1074,9 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - identité légale complète exigée pour une facture à un professionnel, chaque mention manquante refusée avec un message clair ;
   - PDF : A4 portrait, M6-b pour un professionnel, P1 pour un particulier, « Page x sur y », note de calcul, « PU HT exact », « Duplicata » sur une réimpression ;
   - clôture du jour : par bouton, par la clôture automatique passé minuit, journées manquées rattrapées dans l'ordre ; un Z chaque jour, dimanche compris, à partir de la première vente, même à zéro ; plus aucune vente ce jour-là après la clôture ;
-  - un ticket Z s'écrit une fois et ne se modifie ni ne se supprime ;
+  - un ticket Z s'écrit une fois et ne se modifie ni ne se supprime ; seule la procédure de l'éditeur (L26) retire un ticket Z qui n'a pas été produit par la clôture de sa journée (G5) ;
+  - preuves de l'opération (G4) : « Établie par » obligatoire ; une preuve notée par erreur s'annule avec un motif obligatoire, en ajout seul, par qui note les preuves, et ne compte plus ; pour une livraison intracommunautaire, deux « Établie par » égaux, ou égaux à la société ou au client, laissent la preuve incomplète et rappelée, sans bloquer la vente ; une annulation sans motif refusée ; deux annulations simultanées de la même preuve n'en gardent qu'une (groupe `concurrence`) ;
+  - facture née d'un ticket transformé (G1, geste en L24) : elle porte le ticket dont elle naît, une seule par ticket (unicité en base), ne fait aucun mouvement de stock et entre dans la clôture du jour du geste, le ticket restant dans celle de sa journée ;
   - vente refusée : au propriétaire sans « Je vends moi-même ici » (permise avec), à un compte de cabinet chez un client, avant la validation, sans régime, établissement fermé (chacun avec son message) ;
   - vendeur : ne voit que ses factures, sauf « voir celles de toute l'équipe » ;
   - isolation : une facture d'un établissement n'existe pas pour un autre ; un client d'un autre établissement est refusé par la clé composée ;
@@ -1123,7 +1137,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 
 - **But** : corriger une vente par un avoir, sans jamais rembourser.
 - **Dépend de** : L22.
-- **Entrée** : `cahier/2`, partie 6 (`avoirs`, `lignes_avoir`, `avoir_allocations`), validée ; les écarts 3 et 4 de `cahier/2` tranchés (3.2).
+- **Entrée** : `cahier/2`, partie 6 (`avoirs`, `lignes_avoir`, `avoir_allocations`, avec l'avoir d'annulation d'un ticket transformé, G1, et `avoir_allocations_annulation_sur_sa_facture`), validée ; les écarts 3 et 4 de `cahier/2` tranchés (3.2).
 - **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-facturation.md`, `app-filament.md`, `app-http-console-et-autres.md`, `database.md`, `resources-public-lang.md`, `tests-feature-2.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
   - garde tels quels 9 fichiers : `AppliquerAvoirsDisponiblesAction.php`, `ImputerAvoirSurSesFacturesAction.php`, `MotifDeRegularisation.php`, `StatutAvoir.php`, `AvoirEmis.php` et 4 autres ;
   - reçoit de L01, déjà renommés, 8 fichiers, qu'il garde ensuite tels quels : `CreerAvoirAction.php`, `EmettreAvoirAction.php`, `EnregistrerAvoirAction.php`, `FaireLAvoirDeRegularisationAction.php`, `AvoirPdfGenerator.php` et 3 autres ;
@@ -1145,6 +1159,8 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - bornes : ce qui reste garde une TVA à un centime au plus de celle de son TTC ;
   - le crédit s'impute d'abord sur la facture corrigée, puis sur les autres factures impayées du client, de la plus ancienne à la plus récente ;
   - client comptoir : l'avoir est un bon d'avoir, son numéro s'impute sur une prochaine vente à la caisse, jamais sur une autre facture ;
+  - avoir d'annulation d'un ticket transformé en facture (G1) : jamais remis au client ni bon d'avoir ; son crédit ne s'impute que sur la facture née de la transformation, en entier, quel que soit son client, jamais compté comme un encaissement ; la base refuse de l'imputer ailleurs et refuse un second avoir d'annulation du même ticket ;
+  - avoir sur un ticket qui porte un bordereau de détaxe (G10) : son émission avertit d'annuler le bordereau dans PABLO, puis d'en émettre un nouveau s'il reste des articles ; le ticket l'indique jusqu'à ce que l'annulation soit notée (L24) ; après le visa noté, l'avoir rend le prix sans TVA et retire sa base de la ligne des exportations ;
   - isolation : un avoir ne corrige jamais une facture d'un autre établissement ;
   - concurrence : deux avoirs en même temps sur la même ligne ne rendent jamais plus que ce qui reste ;
   - navigateur : chaque geste de 008, 034, 047, 068.
@@ -1154,7 +1170,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 
 - **But** : la vente rapide au comptoir, les tickets, les caisses personnelles et leurs relevés.
 - **Dépend de** : L23.
-- **Entrée** : `cahier/2`, partie 6 (`clotures_caisse_personnelles`, `clotures_caisse_personnelles_factures`, `clotures_caisse_personnelles_paiements`, `paniers_caisse`), validée ; les écarts 3 et 4 de `cahier/2` tranchés (3.2).
+- **Entrée** : `cahier/2`, partie 6 (`clotures_caisse_personnelles`, `clotures_caisse_personnelles_factures`, `clotures_caisse_personnelles_paiements`, `paniers_caisse`, et les colonnes de G1 dans `factures` et `avoirs`), validée ; les écarts 3 et 4 de `cahier/2` tranchés (3.2).
 - **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-facturation.md`, `app-filament.md`, `app-http-console-et-autres.md`, `database.md`, `resources-public-lang.md`, `tests-browser.md`, `tests-feature-2.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
   - garde tels quels 2 fichiers : `ModeFermetureCaisse.php`, `ClotureCaissePersonnelleFactory.php` ;
   - reçoit de L01, déjà renommés, 12 fichiers, qu'il garde ensuite tels quels : `FermerLesCaissesPersonnellesAction.php`, `FermerSaCaisseAction.php`, `PanierCaisse.php`, `CaissesDeLaSociete.php`, `PanierDeCaisse.php` et 7 autres ;
@@ -1180,12 +1196,14 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - un compte n'encaisse que dans un établissement à la fois ; un administrateur ferme sa caisse d'un établissement avant d'encaisser dans un autre ;
   - « Fermer ma caisse » grisé avec sa bulle quand rien n'est à fermer ; la clôture du jour ferme d'office une caisse personnelle, avec « fermée automatiquement » ;
   - JET : abandon d'une vente, ligne retirée, baisse du prix avant validation ;
-  - détaxe : bordereau, visa, remboursement à part dans la clôture ;
+  - détaxe : bordereau, visa, remboursement à part dans la clôture ; l'annulation d'un bordereau notée sur la fiche du ticket (date, auteur, n° du nouveau bordereau), en ajout seul, par qui note les bordereaux ; un bordereau annulé par l'établissement ne reçoit plus de visa (G10, refus de la base) ; un visa manuel de la douane se note même quand PABLO montre le bordereau annulé par la douane ; un visa et une annulation simultanés du même bordereau n'en gardent qu'un (groupe `concurrence`) ;
+  - ticket transformé en facture (G1, `documents-de-vente.md`, « Transformer un ticket en facture ») : un ticket entièrement payé, retrouvé par son numéro, d'un seul geste avec son jeton, où l'on ne saisit que le client ; dans la même transaction signée, l'avoir d'annulation total puis la facture aux mêmes lignes, prix, taux et totaux, payée par le crédit de l'avoir ; le ticket reste tel qu'il a été signé ; aucun mouvement de stock (refus de la base) ; la TVA d'aucune période ne change ; refusé pour un ticket qui reste dû, déjà transformé, repris en tout ou en partie par un avoir, ou qui porte un bordereau de détaxe, et sans les autorisations de créer un avoir et d'émettre une facture ; concurrence : deux transformations du même ticket en même temps n'en font qu'une, l'autre reçoit le refus « déjà transformé » ; une transformation et un avoir simultanés sur le même ticket n'en gardent qu'un ;
+  - paiement en ligne (G2) : il n'entre dans aucune caisse personnelle ni aucun relevé de caisse, seulement dans la clôture du jour, mode « Paiement en ligne » (L21, L82) ;
   - isolation : 107 ne montre que les établissements de la portée de l'administrateur ; une caisse ne voit jamais le stock d'un autre établissement ;
   - concurrence : deux ventes simultanées du dernier article : l'une passe, l'autre est refusée ou avertie selon le droit, le stock reste cohérent ; même panier au même jeton, un seul ticket ;
   - navigateur : chaque geste de 004, 030, 043, 010, 049, 036, 107 ; ajouter un produit au panier, changer une quantité, calculer le rendu (zéro requête) ; douchette (saisie du code-barres).
 - **Types d'activité (TA)** : le propriétaire qui a coché « Je vends moi-même ici » a sa caisse personnelle, ouverte dans un seul établissement à la fois ; ses ventes sont à son nom et comptent au tableau « Vendeurs » (TA, partie 6.4). Entrée : TA reporté dans `comptes-et-equipe.md`, « Caisse », et dans `achats-et-stock.md` (vendre sans stock et le propriétaire). Tests : le propriétaire encaisse dans un établissement où sa case est cochée, est refusé dans un autre ; sa caisse ouverte dans un établissement l'empêche d'encaisser ailleurs.
-- **Marques** : « À revoir après une étude : correction S147 ; anciennes maquettes n° 17 (« Fermer ma caisse ») ».
+- **Marques** : « À revoir après une étude : correction S147 ; anciennes maquettes n° 17 (« Fermer ma caisse ») ». « Attend l'écran de la maquette : « Transformer en facture » sur la fiche d'un ticket et la recherche d'un ticket par son numéro à la caisse (G1) ; l'annulation du bordereau sur la fiche du ticket (G10) ; à faire accepter par l'éditeur ».
 - **Fait** : CI verte ; relecture par le relecteur TVA et caisse.
 
 #### L25 · Devis
@@ -1207,6 +1225,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **Règles appliquées** : `documents-de-vente.md`, « Devis, états », « Réponse du client à un devis envoyé », « Devis de dépannage, réparation ou entretien à domicile », « Transformation d'un devis accepté » ; `isolation-et-lectures.md`, « Devis, avant qu'aucun établissement ne soit ouvert ».
 - **Tests** :
   - chaque passage d'état permis, chaque passage refusé ; expiration automatique à l'échéance du calendrier de l'établissement ;
+  - dates (G8, `documents-de-vente.md`, « Devis, états ») : une date de validité, ou une date prévue de la livraison ou de la prestation (début comme fin), antérieure au jour de la saisie au calendrier de l'établissement est refusée avec un message clair ; la date d'hier refusée, celle du jour acceptée, à la saisie (attribut `min` du champ, sans appel au serveur) et par une requête forgée au serveur ; à 2 h UTC le 04/12, le 03/12 est refusé à Lyon et accepté à Fort-de-France ; une facture n'a pas ce refus ; en navigateur, comme `maquette/tests/devis-dates.js` ;
   - lien : valable jusqu'à la fin de la validité, caduc dès la réponse, la modification ou un nouvel envoi ; un second envoi du formulaire montre la confirmation, jamais « Ce lien n'est plus valable » ;
   - acceptation : cadre « Bon pour accord » avec « Accepté en ligne », date, heure, nom, référence ACC- et début de l'empreinte, jamais l'adresse IP ;
   - particulier : droit de rétractation de quatorze jours et formulaire ; professionnel : rien de cela ;
@@ -1246,7 +1265,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - exercice raccourci seulement, terminé le dernier jour d'un mois ; jamais un exercice clos touché ;
   - réouverture : même registre, mêmes séries, mêmes grands totaux ;
   - archive : sa signature vérifiée ; une archive altérée est refusée ;
-  - ticket Z non produit par sa clôture : la clôture s'arrête et l'éditeur est prévenu ;
+  - ticket Z non produit par sa clôture : la clôture s'arrête et l'éditeur est prévenu ; la procédure de l'éditeur le retire sur pièces, inscrite au journal d'audit et au journal des événements de l'établissement, puis le vrai ticket Z est produit ; toute autre suppression d'un ticket Z est refusée par la base (`clotures_caisse_ajout_seul_delete`, dont c'est la seule exception, G5) ;
   - isolation : une archive ne contient que son établissement ;
   - concurrence : la clôture automatique et un bouton en même temps ne font qu'une clôture ;
   - navigateur : chaque geste ajouté à 011 et 050.
@@ -1498,6 +1517,8 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - types : la société les complète, jamais le comptable ; un type qui sert s'archive, un type inutilisé se supprime ;
   - export : état des charges en PDF et en Excel, mêmes requêtes que la page, aucune formule, texte désamorcé, journal d'audit sans contenu ;
   - isolation : un responsable ne voit jamais les charges de « Toute la société » ni d'un autre établissement ; une autre société ne voit rien ;
+  - avoir d'un fournisseur sur une charge validée (G9, `charges-et-tva.md`) : il se dépose et se valide comme une charge, rattaché à elle, sans jamais la modifier, avec les montants de sa note d'avoir ; PILIQI propose pour chaque taux la TVA du HT cumulé des avoirs de la charge, moins ce que ses avoirs précédents ont rendu, avec les tolérances des charges ; une note « nette de taxe » n'a pas de TVA ; sa TVA déductible se réduit dans la proportion de la charge ; il compte en moins au mois de sa note, ou au mois en cours quand celui-ci est déclaré ; un avoir qui rendrait plus que ce qui reste de la charge est refusé ; deux avoirs simultanés ne rendent jamais plus que ce qui reste (groupe `concurrence`) ; sa forme en base (nature de correction ou table à part) se choisit au module 10 du plan de la maquette ;
+  - société suspendue, résiliée, révoquée ou close (Q202, décision du 09/12/2026) : plus aucune charge ne se dépose, ne se valide ni ne se corrige, chaque refus avec son message ; une charge peut désigner un établissement fermé ou cédé, depuis l'espace de la société ; à la levée d'une suspension, tout reprend ;
   - concurrence : deux validations de la même charge en même temps n'en font qu'une ;
   - navigateur : chaque geste de 080, 002, 041 et de la fenêtre ; cliquer une case du tableau filtre la liste déjà chargée (zéro requête) ; changer de mois quand la liste est déjà chargée (zéro requête).
 - **Types d'activité (TA)** : une charge se marque « mixte » ; sa TVA déductible proposée applique le prorata de l'année précédente (TA, D3) ; les charges existent dans tout établissement, cabinet compris (TA, partie 7.2). Calcul : prorata 60 % ; électricité 24 000 TTC à 20 %, TVA 4 000, déductible proposée 2 400. Entrée : `charges-et-tva.md` complété. Tests : prorata de 0 %, 60 % et 100 % ; une charge non mixte garde toute sa TVA déductible proposée.
@@ -1531,6 +1552,9 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - crédit de départ : qui l'indique, qui le confirme ; ses états ; aucune déclaration ne s'efface ;
   - assujetti unique : refusé par la base ;
   - régime daté : chaque période lit son régime (L10) ;
+  - avoir d'un fournisseur sur une charge (G9, L34) : il réduit la TVA déductible du mois de la date de sa note, ou du mois en cours quand celui-ci est déjà déclaré, jamais d'une période déclarée ;
+  - achats hors de France (G6) : les lignes de la CA3 de la TVA autoliquidée des acquisitions intracommunautaires et des importations se tirent des achats validés de la société (L17), au mois de leur exigibilité, jamais d'une saisie à part ; un achat en brouillon n'y compte pas ;
+  - société suspendue, résiliée, révoquée ou close (Q202, décision du 09/12/2026) : aucune CA3 ne se prépare, ne s'accepte, ne se télétransmet ni ne se note, même pour une période antérieure ; la page TVA, en lecture seule, dit de déclarer hors de PILIQI ; les clôtures de caisse et l'e-reporting continuent ; à la levée d'une suspension, PILIQI reprend au mois en cours ; le visa d'un bordereau de détaxe se note encore et sa régularisation compte au mois où il est noté, avec le message de report ;
   - isolation : la TVA d'une société ne compte jamais une ligne d'une autre ; un administrateur d'une sélection ne voit pas la page (S81) ;
   - navigateur : chaque geste de 081 ; « Voir les chiffres » et choisir un mois déjà chargé (zéro requête).
 - **Types d'activité (TA)** : les cinq régimes de TA, D3 : au régime simplifié agricole, une déclaration annuelle et des acomptes ; à « Aucune TVA à déclarer », aucune déclaration ; au remboursement forfaitaire agricole, la liste des ventes à des assujettis ; le prorata de déduction de la société mixte (`prorata_deduction`), calculé chaque année depuis les ventes enregistrées de tous ses établissements, filtrées par `societe_id`, appliqué l'année suivante, puis montré définitif en fin d'année et confirmé par le cabinet lié ou l'expert-comptable déclaré. Calcul : 6 000 000 HT taxés et 4 000 000 HT exonérés : prorata 60 %. Entrée : `charges-et-tva.md` et `cahier/2`, partie 10, complétés (TA, partie 7.3). Tests : prorata aux bornes, 0 % et 100 % ; une année sans vente ; une société d'un autre régime n'a pas de prorata.
@@ -1618,7 +1642,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 
 #### L39 · Factures électroniques émises
 
-- **But** : émettre factures et avoirs par la plateforme, en Factur-X, et suivre chaque dépôt.
+- **But** : émettre factures et avoirs par la plateforme et suivre chaque dépôt : PILIQI envoie la facture en données (en_invoice) à SUPER PDP, la fait convertir en Factur-X, envoie ce fichier, puis lit le rapport de validation ; il ne signe rien et ne dépose rien au PPF (G7, `facture-electronique.md`, « Émission »).
 - **Dépend de** : L38, L23.
 - **Entrée** : `cahier/2`, partie 9 (`transmissions_pdp`, `evenements_transmission_pdp`), validée.
 - **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-facturation.md`, `app-http-console-et-autres.md`, `database.md`, `tests-browser.md`, `tests-feature-2.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
@@ -1628,12 +1652,13 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - tests : 2 fichiers de tests existants (2 gardés avec toutes leurs assertions), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
   - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** : l'état de transmission sur la fiche de chaque facture et de chaque avoir (déposé, accusé de réception, rejeté, non transmis : incident technique) ; le bouton qui transmet les factures émises avant la connexion.
-- **Règles appliquées** : `facture-electronique.md`, « Les factures aux clients publics », « Le crédit d'avoir compte dans le montant déjà payé », « Une vente à 0 % se transmet avec la catégorie de son motif », « Le code de date d'exigibilité de la TVA », « Une facture rejetée est redéposée », « Une transmission interrompue par une panne » ; `prix-et-tva.md`, « PU HT enregistré » (celui de la facture électronique).
+- **Règles appliquées** : `facture-electronique.md`, « Les factures aux clients publics », « Le crédit d'avoir compte dans le montant déjà payé », « Une vente à 0 % se transmet avec la catégorie de son motif », « Le code de date d'exigibilité de la TVA », « Une facture rejetée est redéposée », « Une transmission interrompue par une panne », « Émission » ; `prix-et-tva.md`, « PU HT enregistré » (celui de la facture électronique).
 - **Tests** :
   - chaque catégorie de 0 % (G, K, O, E) et sa mention ;
   - client public et professionnel non assujetti : hors plateforme, avec le message ;
   - rejet : redépôt sous le même numéro ; panne : reprise sous la même référence, jamais deux dépôts ; « non transmis : incident technique » après la dernière tentative ;
-  - Factur-X : le PDF porte le XML, PU HT à six décimales ;
+  - Factur-X : le fichier que SUPER PDP a converti porte le XML, PU HT à six décimales ; le rapport de validation est lu, et un rapport en erreur laisse la facture non transmise, avec son message (G7) ;
+  - un client professionnel non établi en France (export, livraison intracommunautaire, prestation à un professionnel établi hors de France) ne reçoit pas de facture électronique : sa facture se remet en PDF, et ses données entrent dans l'e-reporting international (L41) ;
   - isolation : une transmission ne porte jamais un document d'un autre établissement ;
   - concurrence : deux reprises en même temps ne déposent qu'une fois ;
   - navigateur : chaque geste ajouté aux fiches.
@@ -1663,7 +1688,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 
 #### L41 · E-reporting
 
-- **But** : déclarer les ventes aux particuliers et les encaissements des services.
+- **But** : déclarer les ventes aux particuliers et les encaissements des services, et l'e-reporting des opérations internationales entre professionnels (`b2bint_invoices`, sens « out » et « in », G7).
 - **Dépend de** : L39, L26.
 - **Entrée** : `cahier/2`, partie 9, validée.
 - **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-facturation.md`, `app-filament.md`, `tests-browser.md`, `tests-feature-2.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
@@ -1673,7 +1698,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - tests : 2 fichiers de tests existants (2 gardés avec toutes leurs assertions), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
   - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** : 012 et 051 « E-reporting » (`{"v":"m","t":"ereporting"}`), vus par `hperrin` et `mjoseph`, avec l'état réel de chaque envoi (déposé, accusé de réception, rejeté) ; l'aperçu de l'e-reporting sur la fiche d'une clôture (L21).
-- **Règles appliquées** : `facture-electronique.md`, « Encaissement des services » et toutes ses sous-puces, « Les ventes aux particuliers sont déclarées par clôture journalière » ; `caisse-et-clotures.md`, « Fiche d'une clôture » ; feuille de route, étape 2 (cadence selon le régime à partir du 1er septembre 2027) ; S144 ; S19.
+- **Règles appliquées** : `facture-electronique.md`, « Encaissement des services » et toutes ses sous-puces, « Les ventes aux particuliers sont déclarées par clôture journalière », « E-reporting des opérations internationales entre professionnels » ; `caisse-et-clotures.md`, « Fiche d'une clôture » ; feuille de route, étape 2 (cadence selon le régime à partir du 1er septembre 2027) ; S144 ; S19.
 - **Calculs** :
   - réparation de 6 000 à 20 % payée : 6 000 déclarés au taux de 20 % ;
   - facture de 10 000 (6 000 de biens, 4 000 de service à 20 %) payée 5 000 : service encaissé 5 000 × 4 000 ÷ 10 000 = 2 000 (S144) ;
@@ -1685,6 +1710,8 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - option pour les débits : aucun paiement de services déclaré ;
   - exportation à un particulier en TLB1, ligne à 0 % avec son motif ;
   - cadence : mensuelle ou par décade selon le régime, à partir du 1er septembre 2027 ;
+  - opérations internationales (G7) : sens « out », facture par facture, la facture d'un client professionnel non établi en France ; sens « in », une acquisition intracommunautaire et un service acheté à un fournisseur non établi en France dont la TVA est autoliquidée, en facture d'achat comme en charge ; une importation n'y entre jamais ; une vente à un particulier n'y entre pas ;
+  - ticket transformé en facture (G1) : l'avoir d'annulation entre dans les ventes aux particuliers du jour du geste, la facture selon son client ;
   - isolation : un envoi ne compte que son établissement ;
   - navigateur : chaque geste de 012 et 051.
 - **Types d'activité (TA)** : une ligne exonérée par les articles 261 à 261 E du CGI repris au CIBS (soins, enseignement, location de logement) n'entre ni dans la facture électronique ni dans le e-reporting, et reste dans la caisse, les clôtures et les relevés ; les ventes de Guyane et de Mayotte non plus ; l'export et la livraison intracommunautaire y entrent (TA, D2, D7, D11). Calcul : un kinésithérapeute vend 40 séances exonérées de 5 000 (200 000), hors e-reporting, et 3 paires de semelles de 6 000 TTC à 20 % (18 000, TVA 3 000), dans le e-reporting. Entrée : `facture-electronique.md` complété (TA, partie 7.2).
@@ -2421,11 +2448,11 @@ La maquette ne montre aucun écran de ces étapes, hors l'inventaire d'ouverture
 
 - **But** : la couche des intégrations, branchée sur les événements de PILIQI : paiement en ligne, outils comptables, outils du client.
 - **Dépend de** : L81.
-- **Entrée** : l'accord de l'éditeur sur chaque service (`outillage.md`) ; la règle qui dit au nom de qui s'enregistre un paiement reçu en ligne, tranchée dans la maquette avant le lot (aucune règle ne le dit aujourd'hui, et la base refuse tout encaissement au nom du propriétaire hors des établissements où il a coché « Je vends moi-même ici »).
+- **Entrée** : l'accord de l'éditeur sur chaque service (`outillage.md`) ; l'écran du lien de paiement, conçu dans la maquette et accepté par l'éditeur avant le lot (plan de la maquette, module 19) ; la règle qui dit au nom de qui s'enregistre un paiement reçu en ligne existe : au nom de l'établissement, sans vendeur, en mode « Paiement en ligne » (`paiements-et-avoirs.md`, « Paiement en ligne », décision du 09/12/2026), et `cahier/2` le permet (`paiements_en_ligne_sans_vendeur`).
 - **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L82) ; le lot écrit tout ce qu'il décrit.
 - **Ce que le lot écrit** : une interface par service, sa fausse implémentation, son journal des échanges ; chaque paiement reçu passe par l'action de paiement de L22, avec son jeton, dans la caisse sécurisée.
 - **Règles appliquées** : `paiements-et-avoirs.md` ; `caisse-et-clotures.md` ; S116.
-- **Tests** : un événement rejoué sans doublon ; un paiement en ligne d'un établissement jamais imputé dans un autre ; une notification du prestataire dont la signature est fausse, refusée ; concurrence entre un paiement en ligne et un paiement au comptoir sur la même facture.
+- **Tests** : un événement rejoué sans doublon (unicité de l'événement du prestataire dans l'établissement) ; un paiement en ligne d'un établissement jamais imputé dans un autre ; une notification du prestataire dont la signature est fausse, refusée ; un devis ne se paie jamais en ligne ; le lien ne propose que le restant dû et cesse quand la facture est soldée ; le paiement s'enregistre au nom de l'établissement, sans vendeur, et la facture est payée aussitôt ; les frais du prestataire ne se déduisent jamais du paiement ; la contestation s'enregistre en contre-passation faite par PILIQI, la facture redevient due, et un litige gagné est un nouveau paiement ; concurrence entre un paiement en ligne et un paiement au comptoir sur la même facture (ce que devient le trop-perçu attend la réponse de l'éditeur).
 - **Vérification de l'isolation** : chaque nouvelle table, ses clés composées et le journal des échanges des interfaces.
 - **Marques** : « Attend le choix de l'éditeur : prestataire de paiement en ligne, outils comptables, outils du client (`cahier/1` § 30, S116) ». « Attend l'écran de la maquette : intégrations ».
 - **Fait** : CI verte ; étape 11 cochée.

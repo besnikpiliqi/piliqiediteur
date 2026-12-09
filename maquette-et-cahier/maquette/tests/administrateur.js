@@ -147,21 +147,32 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
     t.expect(!/Lien envoyé/.test(await t.texte()) && await empreinte() === avant, 'la fenêtre fermée : la fiche ne montre aucun lien envoyé, la base est celle d’avant');
   });
 
-  await t.step('« Transmettre la propriété » : la fenêtre s’ouvre sans appel au serveur ; sans mot de passe ou sans adresse e-mail, l’alerte le dit, sans appel ; le bon mot de passe est vérifié par le serveur (transmission.verifier), qui n’écrit rien ; accepté, la fiche montre le lien envoyé', async () => {
+  await t.step('« Transmettre la propriété » : la fenêtre s’ouvre sans appel au serveur ; chaque refus vient du serveur (transmission.verifier), dans l’ordre de la règle, avec le texte du catalogue des messages, dit dans l’alerte de la fenêtre, sans rien écrire : sans mot de passe ou faux, « Le mot de passe est incorrect. » avant le refus de l’adresse ; sans adresse e-mail, le seul message de l’adresse ; le bon mot de passe est accepté par le serveur, qui n’écrit rien ; accepté, la fiche montre le lien envoyé (correction 7, A5)', async () => {
+    const texteDe = cle => page.evaluate(k => Messages.texte(k, {}), cle);
+    const MOT_DE_PASSE_INCORRECT = await texteDe('refus.mot_de_passe.incorrect'), ADRESSE = await texteDe('refus.transmission.adresse_e_mail');
+    t.expect(ADRESSE === 'L’adresse e-mail de cet administrateur ne peut pas devenir une adresse de connexion : il doit en renseigner une autre.', 'le catalogue a le seul message de l’adresse que la règle écrit (' + ADRESSE + ')');
     const ferrand = await uuidPour('cferrand', 'L. Ferrand');
     await t.aller('cferrand', FICHE(ferrand));
+    t.expect(await page.evaluate(u => !Lire.parUuid('users', u).email, ferrand), 'L. Ferrand n’a pas d’adresse e-mail');
     t.expect(await t.sansAppel(async () => { await t.clic('[data-a="m1transmettre"]'); }), 'C. Ferrand : la fenêtre s’ouvre sans appel');
-    await t.remplir('#f-m1transmettre input[name="mdp"]', MOT_DE_PASSE); await t.clic('button[form="f-m1transmettre"]');
-    t.expect(/adresse e-mail/.test(await alerte()) && await fenetreOuverte(), 'L. Ferrand n’a pas d’adresse e-mail : l’alerte le dit (' + await alerte() + ')');
+    const avantFerrand = await empreinte();
+    /* L'ordre de la règle : le mot de passe redonné, saisi puis juste, se contrôle avant l'adresse de l'administrateur. */
+    for (const [cas, mdp] of [['sans mot de passe', ''], ['un mot de passe faux', MOT_DE_PASSE + 'x']]) {
+      await t.remettre(); await t.remplir('#f-m1transmettre input[name="mdp"]', mdp); await t.clic('button[form="f-m1transmettre"]');
+      t.expect(await appels() === 'transmission.verifier' && await alerte() === MOT_DE_PASSE_INCORRECT && await fenetreOuverte(), 'L. Ferrand, ' + cas + ' : un appel, le refus du mot de passe avant celui de l’adresse, dans l’alerte (' + await appels() + ' : ' + await alerte() + ')');
+    }
+    await t.remettre(); await t.remplir('#f-m1transmettre input[name="mdp"]', MOT_DE_PASSE); await t.clic('button[form="f-m1transmettre"]');
+    t.expect(await appels() === 'transmission.verifier' && await alerte() === ADRESSE && await fenetreOuverte(), 'L. Ferrand, le bon mot de passe, sans adresse e-mail : un appel, le seul message de l’adresse, dans l’alerte (' + await alerte() + ')');
+    t.expect(await empreinte() === avantFerrand && !(await page.evaluate(u => Object.prototype.hasOwnProperty.call(transitionsM1().transmissions, u), ferrand)), 'L. Ferrand : rien n’est écrit dans la base, rien n’est gardé dans la page');
     await fermerLaFenetre();
     const fontaine = await uuidPour('shaddad', 'L. Fontaine');
     await t.aller('shaddad', FICHE(fontaine));
     await t.clic('[data-a="m1transmettre"]');
     await t.remettre(); await t.clic('button[form="f-m1transmettre"]');
-    t.expect(/mot de passe/.test(await alerte()) && await fenetreOuverte() && await appels() === '', 'sans mot de passe : l’alerte le dit, sans appel (' + await alerte() + ')');
+    t.expect(await alerte() === MOT_DE_PASSE_INCORRECT && await fenetreOuverte() && await appels() === 'transmission.verifier', 'L. Fontaine, sans mot de passe : un appel, « Le mot de passe est incorrect. » dans l’alerte (' + await alerte() + ')');
     const avant = await empreinte();
     await t.remettre(); await t.remplir('#f-m1transmettre input[name="mdp"]', MOT_DE_PASSE); await t.clic('button[form="f-m1transmettre"]');
-    t.expect(await appels() === 'transmission.verifier' && !(await fenetreOuverte()) && /Un lien a été envoyé/.test(await t.toast()), 'accepté : un appel, le mot de passe vérifié par le serveur ; la fenêtre se ferme, l’annonce est faite (' + (await t.toast()).slice(0, 60) + ')');
+    t.expect(await appels() === 'transmission.verifier' && !(await fenetreOuverte()) && /Un lien a été envoyé/.test(await t.toast()), 'accepté : un appel, la demande contrôlée par le serveur ; la fenêtre se ferme, l’annonce est faite (' + (await t.toast()).slice(0, 60) + ')');
     t.expect(await empreinte() === avant, 'accepté : le serveur n’écrit rien dans la base (la transmission en attente est gardée dans la page jusqu’au module 2)');
     t.expect(/Transmission de la propriété Lien envoyé, valable jusqu’au/.test(await t.texte()), 'la fiche montre la transmission en attente');
   });
@@ -240,7 +251,7 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
     t.expect(await t.existe(`.carte-etab[data-uuid="${ancien}"] [data-a="m1principal"]`) && !(await t.existe(`.carte-etab[data-uuid="${lyo}"] [data-a="m1principal"]`)), 'l’ancien retrouve « Indiquer comme principal », Lyon ne l’a plus');
   });
 
-  await t.step('« Céder l’établissement » : le nom retapé et le mot de passe sont vérifiés par le serveur (cession.verifier) ; un nom faux, un mot de passe absent ou faux sont refusés dans l’alerte, sans rien écrire ni rien céder ; accepté, rien n’est écrit dans la base, la cession se lit sur la carte et retire les gestes de l’établissement (correction 6)', async () => {
+  await t.step('« Céder l’établissement » : le nom retapé et le mot de passe sont vérifiés par le serveur (cession.verifier) ; un nom faux, en minuscules ou en majuscules, un mot de passe absent ou faux sont refusés dans l’alerte, sans rien écrire ni rien céder ; le bon nom entouré d’espaces est accepté (correction 7, A2) ; accepté, rien n’est écrit dans la base, la cession se lit sur la carte et retire les gestes de l’établissement (correction 6)', async () => {
     await t.aller('cferrand', ETABS);
     const lyo = (await principalEtAutre()).autre;
     const avant = await empreinte();
@@ -254,9 +265,21 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
       await t.remplir('#f-m1ceder input[name="nom"]', nom); await t.remplir('#f-m1ceder input[name="mdp"]', mdp); await t.remettre(); await t.clic('button[form="f-m1ceder"]');
       t.expect(await alerte() === 'Le mot de passe est incorrect.' && await fenetreOuverte() && await appels() === 'cession.verifier' && !(await cede()), cas + ' : un appel, refusé par le serveur, « Le mot de passe est incorrect. » dans l’alerte, rien n’est cédé (' + await appels() + ' : ' + await alerte() + ')');
     }
+    /* Le nom se compare tel qu'il est écrit, majuscules et accents compris (correction 7, A2) : en minuscules, en majuscules, l'espace intérieur doublé, refusé par le serveur. */
+    for (const [cas, retape] of [['en minuscules', nom.toLowerCase()], ['en majuscules', nom.toUpperCase()], ['l’espace intérieur doublé', nom.replace(' ', '  ')]]) {
+      await t.remplir('#f-m1ceder input[name="nom"]', retape); await t.remplir('#f-m1ceder input[name="mdp"]', MOT_DE_PASSE); await t.remettre(); await t.clic('button[form="f-m1ceder"]');
+      t.expect(await alerte() === 'Le nom retapé n’est pas celui de l’établissement.' && await fenetreOuverte() && await appels() === 'cession.verifier' && !(await cede()), 'le nom ' + cas + ' : un appel, refusé par le serveur dans l’alerte, rien n’est cédé (' + await alerte() + ')');
+    }
+    /* Une requête forgée avec des espaces autour du bon nom passe le serveur, sans rien écrire ; en minuscules, elle reste refusée. */
+    const forgees = await page.evaluate(async ([u, n, m]) => ({
+      entoure: await serveur('cession.verifier', { etablissement: u, nom: '  ' + n + '  ', mot_de_passe: m }),
+      minuscules: await serveur('cession.verifier', { etablissement: u, nom: ' ' + n.toLowerCase() + ' ', mot_de_passe: m }),
+    }), [lyo, nom, MOT_DE_PASSE]);
+    t.expect(forgees.entoure.ok === true && forgees.minuscules.ok === false && forgees.minuscules.refus && forgees.minuscules.refus.cle_message === 'refus.etablissements.nom_retape' && !(await cede()), 'requête forgée : le bon nom entouré d’espaces est accepté par le serveur, le nom en minuscules refusé ; rien n’est cédé (' + JSON.stringify(forgees) + ')');
     t.expect(await empreinte() === avant, 'les refus n’écrivent rien dans la base');
-    await t.remplir('#f-m1ceder input[name="mdp"]', MOT_DE_PASSE); await t.remettre(); await t.clic('button[form="f-m1ceder"]');
-    t.expect(!(await fenetreOuverte()) && await appels() === 'cession.verifier' && /Cession enregistrée/.test(await t.texte(`.carte-etab[data-uuid="${lyo}"]`)), 'la cession : un appel, accepté par le serveur ; la fenêtre se ferme, la carte dit « Cession enregistrée » (' + await appels() + ')');
+    /* La fenêtre : le bon nom tapé entre des espaces, ôtés à l'envoi, et le bon mot de passe. */
+    await t.remplir('#f-m1ceder input[name="nom"]', '  ' + nom + '  '); await t.remplir('#f-m1ceder input[name="mdp"]', MOT_DE_PASSE); await t.remettre(); await t.clic('button[form="f-m1ceder"]');
+    t.expect(!(await fenetreOuverte()) && await appels() === 'cession.verifier' && /Cession enregistrée/.test(await t.texte(`.carte-etab[data-uuid="${lyo}"]`)), 'la cession, le nom tapé entre des espaces : un appel, accepté par le serveur ; la fenêtre se ferme, la carte dit « Cession enregistrée » (' + await appels() + ')');
     t.expect(await empreinte() === avant, 'accepté : le serveur n’écrit rien dans la base (la cession est gardée dans la page jusqu’à son module)');
     t.expect(!(await t.existe(`.carte-etab[data-uuid="${lyo}"] [data-a="m1siret"], .carte-etab[data-uuid="${lyo}"] [data-a="m1principal"], .carte-etab[data-uuid="${lyo}"] [data-a="m1ceder"]`)), 'l’établissement cédé n’a plus ni « Changer de SIRET », ni « Indiquer comme principal », ni « Céder »');
     await t.aller('cferrand', { v: 'soc', t: 'etabs', x: lyo });
@@ -293,31 +316,42 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
     t.expect(refus.every(x => x === 'refusé'), 'L. Fontaine : le serveur refuse les deux gestes sur cet administrateur (' + refus + ')');
   });
 
-  await t.step('« Céder » et « Transmettre la propriété » : chaque condition que contrôle l’écran ou le serveur, refusée et permise (le mot de passe de la transmission et la garde de la cession sont vérifiés par le serveur ; la maquette ne compare l’adresse qu’au propriétaire de la société et ne lit pas les caisses personnelles) ; un établissement cédé n’a plus ni « Fermer » ni « Rouvrir » (m5, m6)', async () => {
-    /* Chaque condition que contrôle l'écran de la transmission, une à une, sur des lignes faites par le test : les
-       données fictives n'ont ni inscription close, ni administrateur dont l'adresse est celle du propriétaire. Les
-       conditions de la cession (le propriétaire seul, une société validée, un établissement pas encore cédé) sont celles
-       de la garde de cession.verifier, que tests/base/gestes.test.js éprouve une à une (correction 6). */
-    const conditions = await page.evaluate(() => {
-      const prop = { role: 'prop', uuid: 'u-prop' }, validee = { validee_le: '2026-01-05T09:00:00.000Z', close_le: null };
-      const admin = { uuid: 'u-adm', role_societe: 'administrateur', statut: 'actif', mot_de_passe_est_l_identifiant: false, email: 'a.dupont@exemple.example' };
-      const T = o => refusDeLaTransmissionM1({ moi: prop, societe: validee, compte: admin, proprietaires: [{ email: 'p.martin@exemple.example' }], motDePasse: 'x', ...o });
-      return {
-        transmission: [T({}), T({ moi: { role: 'admin', uuid: 'u-x' } }), T({ societe: { ...validee, close_le: '2027-01-01T00:00:00.000Z' } }), T({ societe: null }), T({ compte: { ...admin, role_societe: 'membre' } }), T({ compte: { ...admin, uuid: 'u-prop' } }),
-          T({ compte: { ...admin, statut: 'suspendu' } }), T({ compte: { ...admin, statut: 'retire' } }), T({ motDePasse: '' }), T({ compte: { ...admin, mot_de_passe_est_l_identifiant: true } }), T({ compte: { ...admin, mot_de_passe_est_l_identifiant: null } }),
-          T({ compte: { ...admin, email: null } }), T({ compte: { ...admin, email: '' } }), T({ proprietaires: [{ email: ' A.Dupont@Exemple.example ' }] }), T({ proprietaires: [{ email: null }, { email: 'p.martin@exemple.example' }] })],
-      };
+  await t.step('« Céder » et « Transmettre la propriété » : chaque condition que contrôle le serveur, refusée et permise (la transmission contrôlée par transmission.verifier dans l’ordre de la règle, chaque refus avec sa clé du catalogue, la garde de la cession par cession.verifier ; la maquette ne lit pas les caisses personnelles) ; un établissement cédé n’a plus ni « Fermer » ni « Rouvrir » (m5, m6 ; correction 7, A5)', async () => {
+    /* Chaque condition de la transmission que le serveur contrôle (transmission.verifier), une à une, par des requêtes
+       des comptes de Mobile Express : l'écran n'en garde aucune copie (refusDeLaTransmissionM1 n'existe plus). Les
+       données fictives n'ont ni inscription close, ni administrateur dont l'adresse est celle d'un propriétaire :
+       tests/base/gestes.test.js éprouve ces cas et l'ordre de la règle. Les conditions de la cession (le propriétaire
+       seul, une société validée, un établissement pas encore cédé) sont celles de la garde de cession.verifier, que
+       tests/base/gestes.test.js éprouve une à une (correction 6). */
+    t.expect(await page.evaluate(() => typeof refusDeLaTransmissionM1 === 'undefined' && typeof societeDeLaSessionM1 === 'undefined'), 'l’écran ne garde aucune copie des conditions de la transmission ni de la société de la session');
+    await t.aller('shaddad', { v: 'acc' });
+    const ids = await page.evaluate(() => {
+      const users = Lire.ici('users'), un = nom => users.find(u => u.name === nom);
+      const autre = __piliqi.lire('users').find(u => !users.some(v => v.uuid === u.uuid) && u.role_societe === 'administrateur');
+      return { fontaine: un('L. Fontaine').uuid, second: un('A. Second').uuid, haddad: un('S. Haddad').uuid, membre: users.find(u => u.role_societe === 'membre' && u.statut === 'actif').uuid, autre: autre ? autre.uuid : null };
     });
-    const [tOk, tAdmin, tClose, tSansSociete, tMembre, tSoi, tSuspendu, tRetire, tMdp, tIdent, tIdentNul, tSansEmail, tEmailVide, tAdresse, tAutreAdresse] = conditions.transmission;
-    t.expect(tOk === null && tAutreAdresse === null, 'Transmettre : permis pour un administrateur actif, avec son mot de passe et son adresse, différente de celle du propriétaire');
-    t.expect(/Seul le propriétaire/.test(tAdmin), 'Transmettre : refusé à un autre compte que le propriétaire (' + tAdmin + ')');
-    t.expect(/inscription de votre société est close/.test(tClose) && tSansSociete === tClose, 'Transmettre : refusé quand l’inscription de la société est close (' + tClose + ')');
-    t.expect(/administrateur de la société/.test(tMembre) && tSoi === tMembre, 'Transmettre : refusé à un compte de membre et à soi-même (' + tMembre + ')');
-    t.expect(/administrateur actif/.test(tSuspendu) && tRetire === tSuspendu, 'Transmettre : refusé à un administrateur suspendu ou retiré (' + tSuspendu + ')');
-    t.expect(tMdp === 'Saisissez votre mot de passe.', 'Transmettre : refusé sans le mot de passe du propriétaire');
-    t.expect(/pas encore choisi son propre mot de passe/.test(tIdent) && tIdentNul === tIdent, 'Transmettre : refusé tant que son mot de passe est son identifiant, ou que l’état n’est pas lu (' + tIdent + ')');
-    t.expect(/adresse e-mail/.test(tSansEmail) && tEmailVide === tSansEmail, 'Transmettre : refusé sans adresse e-mail (' + tSansEmail + ')');
-    t.expect(/votre adresse de connexion/.test(tAdresse), 'Transmettre : refusé quand son adresse est celle du propriétaire, à la casse et aux blancs près (' + tAdresse + ')');
+    t.expect(ids.autre !== null, 'un administrateur d’une autre société existe dans les données fictives');
+    const demander = (donnees) => page.evaluate(async d => { const r = await serveur('transmission.verifier', d); return r.ok ? 'permis' : r.refus.cle_message + (r.refus.parametres && r.refus.parametres.autorisation ? ' (' + r.refus.parametres.autorisation + ')' : ''); }, donnees);
+    const avantConditions = await empreinte();
+    t.expect(await demander({ compte: ids.fontaine, mot_de_passe: MOT_DE_PASSE }) === 'permis', 'Transmettre : permis pour un administrateur actif, qui a choisi son mot de passe, avec une adresse qui n’est l’adresse de connexion d’aucun propriétaire');
+    t.expect(await demander({ compte: ids.autre, mot_de_passe: MOT_DE_PASSE }) === 'page.introuvable', 'Transmettre : l’administrateur d’une autre société est introuvable, comme un compte absent');
+    t.expect(await demander({ compte: '00000000-0000-4000-8000-000000000000', mot_de_passe: MOT_DE_PASSE }) === 'page.introuvable', 'Transmettre : un compte absent est introuvable');
+    t.expect(await demander({ compte: ids.haddad, mot_de_passe: MOT_DE_PASSE }) === 'refus.transmission.autre_administrateur', 'Transmettre : refusé vers soi-même');
+    t.expect(await demander({ compte: ids.membre, mot_de_passe: MOT_DE_PASSE }) === 'refus.transmission.autre_administrateur', 'Transmettre : refusé vers un compte de membre');
+    t.expect(await demander({ compte: ids.membre, mot_de_passe: 'faux' }) === 'refus.transmission.autre_administrateur', 'Transmettre : un compte de membre avec un mot de passe faux dit le compte (l’ordre de la règle)');
+    t.expect(await demander({ compte: ids.second, mot_de_passe: MOT_DE_PASSE }) === 'refus.transmission.mot_de_passe_a_choisir', 'Transmettre : refusé tant que le mot de passe de l’administrateur est son identifiant');
+    t.expect(await demander({ compte: ids.second, mot_de_passe: 'faux' }) === 'refus.mot_de_passe.incorrect', 'Transmettre : son identifiant pour mot de passe et un mot de passe faux disent le mot de passe (l’ordre de la règle)');
+    t.expect(await demander({ compte: ids.fontaine, mot_de_passe: '' }) === 'refus.mot_de_passe.incorrect', 'Transmettre : un mot de passe vide est incorrect');
+    t.expect(await demander({ compte: ids.fontaine }) === 'refus.mot_de_passe.incorrect', 'Transmettre : un mot de passe absent est incorrect');
+    const consignesAvant = t.erreurs.length;
+    t.expect(await demander({ compte: ids.fontaine, mot_de_passe: MOT_DE_PASSE, email: 'nouvelle@exemple.example' }) === 'refus.base.structure', 'Transmettre : un champ de plus est une saisie forgée');
+    const consignesForgees = t.erreurs.splice(consignesAvant);
+    t.expect(consignesForgees.length === 1 && /refus\.base\.structure/.test(consignesForgees[0]) && /champ inconnu : email/.test(consignesForgees[0]), 'Transmettre : la saisie forgée va à la console, avec le nom du champ (' + consignesForgees.join(' | ').slice(0, 160) + ')');
+    t.expect(await empreinte() === avantConditions, 'Transmettre : aucune de ces requêtes n’écrit dans la base');
+    const textes = await page.evaluate(() => ['refus.transmission.inscription_close', 'refus.transmission.autre_administrateur', 'refus.transmission.administrateur_actif', 'refus.transmission.mot_de_passe_a_choisir', 'refus.transmission.adresse_e_mail'].map(k => Messages.texte(k, {})));
+    t.expect(JSON.stringify(textes) === JSON.stringify(['L’inscription de votre société est close : sa propriété ne se transmet plus.', 'La propriété se transmet à un autre compte, administrateur de la société.', 'La propriété ne se transmet qu’à un administrateur actif.', 'Cet administrateur n’a pas encore choisi son propre mot de passe : il le fait à sa prochaine connexion.', 'L’adresse e-mail de cet administrateur ne peut pas devenir une adresse de connexion : il doit en renseigner une autre.']), 'chaque refus de la transmission a sa clé au catalogue des messages (' + JSON.stringify(textes) + ')');
+    await t.aller('lfontaine', { v: 'acc' });
+    t.expect(await demander({ compte: ids.second, mot_de_passe: MOT_DE_PASSE }) === 'refus.autorisation (Propriétaire de la société)', 'Transmettre : refusé à un autre compte que le propriétaire, avec l’autorisation qui manque');
 
     /* Céder, à l'écran : un établissement cédé n'a plus ni « Fermer » ni « Rouvrir ». */
     await t.aller('cferrand', ETABS);
@@ -349,43 +383,38 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
 
     /* Céder dans une société qui n'est pas validée : les données fictives n'en ont pas, et la page n'en fabrique pas ;
        la garde et le refus de cession.verifier (« Votre société n'est pas encore validée… ») sont éprouvés par
-       tests/base/gestes.test.js, et le bouton suit la garde (étape « montrés selon la garde »). La société de la session
-       remplacée à l'écran par une copie sans validee_le ne change rien : seul le serveur décide. */
+       tests/base/gestes.test.js, et le bouton suit la garde (étape « montrés selon la garde »). L'écran ne garde aucune
+       copie de la société de la session (societeDeLaSessionM1 n'existe plus, correction 7) : seul le serveur décide. */
     await t.aller('cferrand', ETABS);
     const spm = await page.evaluate(() => Lire.ici('etablissements').find(x => !estCedeM1(x) && x.statut === 'actif').uuid);
-    await page.evaluate(() => { window.vraieSocieteDeLaSession = societeDeLaSessionM1; societeDeLaSessionM1 = () => ({ ...window.vraieSocieteDeLaSession(), validee_le: null }); render(); });
-    t.expect(await t.existe(`.carte-etab[data-uuid="${spm}"] [data-a="m1ceder"]`), 'une société « non validée » fabriquée à l’écran : « Céder » suit toujours la garde de la base');
-    await page.evaluate(() => { societeDeLaSessionM1 = window.vraieSocieteDeLaSession; render(); });
+    t.expect(await page.evaluate(() => typeof societeDeLaSessionM1 === 'undefined') && await t.existe(`.carte-etab[data-uuid="${spm}"] [data-a="m1ceder"]`), 'l’écran ne garde aucune copie de la société de la session : « Céder » suit la garde de la base');
 
-    /* Transmettre, à l'écran : un administrateur suspendu, un administrateur dont le mot de passe est encore l'identifiant, une inscription close. */
+    /* Transmettre, à l'écran : un administrateur suspendu (le bouton caché, puis la fenêtre ouverte avant la suspension), un administrateur dont le mot de passe est encore l'identifiant ; chaque refus vient du serveur, dit dans l'alerte. L'inscription close est éprouvée par tests/base/gestes.test.js : la page n'écrit pas dans la base. */
     await t.aller('shaddad', { v: 'acc' });
     const fontaine = await t.uuidDuCompte('L. Fontaine'), second = await t.uuidDuCompte('A. Second');
     const statut = (geste, u) => page.evaluate(async ([g, c]) => (await serveur(g, { compte: c })).ok, [geste, u]);
     t.expect(await statut('compte.suspendre', fontaine), 'S. Haddad suspend L. Fontaine');
     await t.aller('shaddad', FICHE(fontaine));
     t.expect(JSON.stringify(await montres()) === JSON.stringify(['m1adminmod', 'm1adminrole']), 'L. Fontaine suspendue : ni « Transmettre la propriété » (' + (await montres()) + ')');
+    t.expect(await demander({ compte: fontaine, mot_de_passe: MOT_DE_PASSE }) === 'refus.transmission.administrateur_actif', 'L. Fontaine suspendue : le serveur refuse la requête forgée (« administrateur actif »)');
     t.expect(await statut('compte.reactiver', fontaine), 'S. Haddad la réactive');
     await t.aller('shaddad', FICHE(fontaine));
     t.expect(JSON.stringify(await montres()) === JSON.stringify(GESTES_D_ADMINISTRATEUR), 'L. Fontaine réactivée : « Transmettre la propriété » revient (' + (await montres()) + ')');
     await t.clic('[data-a="m1transmettre"]');
     t.expect(await statut('compte.suspendre', fontaine), 'la fenêtre ouverte, L. Fontaine est suspendue');
     await t.remplir('#f-m1transmettre input[name="mdp"]', MOT_DE_PASSE); await t.remettre(); await t.clic('button[form="f-m1transmettre"]');
-    t.expect(/administrateur actif/.test(await alerte()) && await fenetreOuverte() && await appels() === '', 'la fenêtre ouverte avant la suspension refuse dans son alerte, sans appel (' + await alerte() + ')');
+    t.expect(await alerte() === 'La propriété ne se transmet qu’à un administrateur actif.' && await fenetreOuverte() && await appels() === 'transmission.verifier', 'la fenêtre ouverte avant la suspension : un appel, refusé par le serveur, dans l’alerte (' + await appels() + ' : ' + await alerte() + ')');
     await fermerLaFenetre();
     t.expect(await statut('compte.reactiver', fontaine), 'L. Fontaine est réactivée');
     await t.aller('shaddad', FICHE(second));
     t.expect(JSON.stringify(await montres()) === JSON.stringify(GESTES_D_ADMINISTRATEUR) && await page.evaluate(u => Lire.parUuid('users', u).mot_de_passe_est_l_identifiant === true, second), 'A. Second, actif, a encore son identifiant pour mot de passe : le bouton est montré');
-    await t.clic('[data-a="m1transmettre"]'); await t.remplir('#f-m1transmettre input[name="mdp"]', MOT_DE_PASSE); await t.clic('button[form="f-m1transmettre"]');
-    t.expect(/pas encore choisi son propre mot de passe/.test(await alerte()) && await fenetreOuverte(), 'A. Second : refusé tant qu’il n’a pas choisi son mot de passe (' + await alerte() + ')');
+    await t.clic('[data-a="m1transmettre"]'); await t.remplir('#f-m1transmettre input[name="mdp"]', MOT_DE_PASSE); await t.remettre(); await t.clic('button[form="f-m1transmettre"]');
+    t.expect(await alerte() === 'Cet administrateur n’a pas encore choisi son propre mot de passe : il le fait à sa prochaine connexion.' && await fenetreOuverte() && await appels() === 'transmission.verifier', 'A. Second : un appel, refusé par le serveur tant qu’il n’a pas choisi son mot de passe (' + await alerte() + ')');
     await fermerLaFenetre();
     await t.aller('shaddad', FICHE(fontaine));
     await t.clic('[data-a="m1transmettre"]');
-    await page.evaluate(() => { window.vraieSocieteDeLaSession = societeDeLaSessionM1; societeDeLaSessionM1 = () => ({ ...window.vraieSocieteDeLaSession(), close_le: '2027-12-01T09:00:00.000Z' }); });
-    await t.remplir('#f-m1transmettre input[name="mdp"]', MOT_DE_PASSE); await t.clic('button[form="f-m1transmettre"]');
-    t.expect(/inscription de votre société est close/.test(await alerte()) && await fenetreOuverte(), 'inscription close : refusé (' + await alerte() + ')');
-    await page.evaluate(() => { societeDeLaSessionM1 = window.vraieSocieteDeLaSession; });
-    await t.remettre(); await t.clic('button[form="f-m1transmettre"]');
-    t.expect(!(await fenetreOuverte()) && await appels() === 'transmission.verifier' && /Un lien a été envoyé/.test(await t.toast()), 'L. Fontaine, active, avec son mot de passe et son adresse : un appel, le mot de passe vérifié par le serveur, la transmission est acceptée (' + await appels() + ' ; ' + (await t.toast()).slice(0, 60) + ')');
+    await t.remplir('#f-m1transmettre input[name="mdp"]', MOT_DE_PASSE); await t.remettre(); await t.clic('button[form="f-m1transmettre"]');
+    t.expect(!(await fenetreOuverte()) && await appels() === 'transmission.verifier' && /Un lien a été envoyé/.test(await t.toast()), 'L. Fontaine, active, avec son mot de passe et son adresse : un appel, la demande contrôlée par le serveur, la transmission est acceptée (' + await appels() + ' ; ' + (await t.toast()).slice(0, 60) + ')');
   });
 
   t.bilan(); await t.fermer();

@@ -123,6 +123,7 @@
 - **Ce qui change** :
   - A1 : « magasin » devient « établissement » (`CLAUDE.md`, « Vocabulaire »).
   - A2 : l'écran se code comme celui de la maquette, la règle protégée reste (`ecrans.md`).
+  - A14 : la donnée de départ « Carte cadeau » (ligne 146) prend un autre nom, sans toucher à une assertion (`catalogue.md`, « PILIQI ne vend ni carte cadeau ni bon d'achat »).
 - **Assertions** (10) :
 
 ~~~~~

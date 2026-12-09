@@ -102,7 +102,8 @@ const DONNEES = Object.freeze({
   'autorisations.cocher': (uuids) => ({ donnees: { compte: uuids.vendA1, autorisations: ['client.view', 'produit.view', 'client.create'] } }),
   'administrateur.creer': () => ({ donnees: { nom: 'Ada Admin', tous: true }, options: { jeton: JETON } }),
   'administrateur.portee': (uuids) => ({ donnees: { compte: uuids.adminSelA, tous: false, etablissements: [uuids.A1, uuids.A2] } }),
-  'transmission.verifier': (uuids, type) => ({ donnees: { compte: uuids.adminTousA, mot_de_passe: motDePasseDu(type) } }),
+  /* L'administrateur visé a renseigné son adresse e-mail, que la transmission exige (correction 7, A5). */
+  'transmission.verifier': (uuids, type) => ({ donnees: { compte: uuids.adminTousA, mot_de_passe: motDePasseDu(type) }, avant: [ADRESSE_D_ALAIN_TOUS] }),
   'etablissement.creer': () => ({ donnees: { nom: 'Établissement A3', code: 'A3', siret: SIRET_A3 } }),
   'etablissement.modifier': (uuids) => ({ donnees: { etablissement: uuids.A1, email: 'contact@exemple.fr' } }),
   'etablissement.activites': (uuids) => ({ donnees: { etablissement: uuids.A2, activites: { restauration: true } } }),
@@ -298,6 +299,8 @@ const societeA = (statut) => ecrireDirectement('societes', 'A', { statut });
 
 /** La société A validée (module 2) : la création et la réouverture d'un établissement lui ouvrent une période d'activité. */
 const societeAValidee = ecrireDirectement('societes', 'A', { validee_le: '2027-01-01T00:00:00.000Z' });
+/** AT renseigne son adresse e-mail, que la transmission de la propriété exige (correction 7, A5). */
+const ADRESSE_D_ALAIN_TOUS = ecrireDirectement('users', 'adminTousA', { email: 'alain.tous@exemple.fr' });
 
 /**
  * Les scénarios : [nom, session, geste, données ((uuids, plateau) → objet), attendu, { avant, options, verifier }]. « verifier »
@@ -358,10 +361,11 @@ const SCENARIOS = [
   ['transmission : le mot de passe d\'un autre compte', 'P@societe', 'transmission.verifier', (uuids) => ({ compte: uuids.adminTousA, mot_de_passe: motDePasse('adminTousA') }), 'refus.mot_de_passe.incorrect'],
   ['transmission : un mot de passe faux', 'P@societe', 'transmission.verifier', (uuids) => ({ compte: uuids.adminTousA, mot_de_passe: `${motDePasse('pA')}x` }), 'refus.mot_de_passe.incorrect'],
   ['transmission : sans mot de passe', 'P@societe', 'transmission.verifier', (uuids) => ({ compte: uuids.adminTousA }), 'refus.mot_de_passe.incorrect'],
-  ['transmission : vers un vendeur', 'P@societe', 'transmission.verifier', (uuids) => ({ compte: uuids.vendA1, mot_de_passe: motDePasse('pA') }), 'refus.administrateurs.pas_un_administrateur'],
-  ['transmission : vers soi-même', 'P@societe', 'transmission.verifier', (uuids) => ({ compte: uuids.pA, mot_de_passe: motDePasse('pA') }), 'refus.comptes.ni_soi_ni_le_proprietaire'],
+  ['transmission : vers un vendeur', 'P@societe', 'transmission.verifier', (uuids) => ({ compte: uuids.vendA1, mot_de_passe: motDePasse('pA') }), 'refus.transmission.autre_administrateur'],
+  ['transmission : vers soi-même', 'P@societe', 'transmission.verifier', (uuids) => ({ compte: uuids.pA, mot_de_passe: motDePasse('pA') }), 'refus.transmission.autre_administrateur'],
   ['transmission : vers le compte d\'une autre société', 'P@societe', 'transmission.verifier', (uuids) => ({ compte: uuids.pB, mot_de_passe: motDePasse('pA') }), 'page.introuvable'],
-  ['transmission : vers un administrateur d\'une sélection', 'P@societe', 'transmission.verifier', (uuids) => ({ compte: uuids.adminSelA, mot_de_passe: motDePasse('pA') }), 'permis'],
+  ['transmission : vers un administrateur d\'une sélection', 'P@societe', 'transmission.verifier', (uuids) => ({ compte: uuids.adminSelA, mot_de_passe: motDePasse('pA') }), 'permis',
+    { avant: () => [ecrireDirectement('users', 'adminSelA', { email: 'agnes.choix@exemple.fr' })] }],
 
   /* Accès redonné */
   ['accès : absent, le mot de passe redevient l\'identifiant', 'R@A1', 'compte.redonner_acces', (uuids) => ({ compte: uuids.obsA1, present: false }), 'permis', {
@@ -1678,6 +1682,7 @@ test('la carte de la nomination dans l’« À faire » : « Garder » et « Ann
 
 test('transmission.verifier : le serveur vérifie le mot de passe redonné du propriétaire ; accepté, rien ne s’écrit, ni table ni journal d’audit ; une saisie forgée est refusée (défaut 3)', async () => {
   const plateau = await ouvrirUnePage({ session: 'P@societe' });
+  ADRESSE_D_ALAIN_TOUS(plateau);
   const { uuids } = plateau;
   const photo = plateau.photo();
   const acceptee = await plateau.appeler('transmission.verifier', { compte: uuids.adminTousA, mot_de_passe: motDePasse('pA') });
@@ -1694,11 +1699,159 @@ test('transmission.verifier : le serveur vérifie le mot de passe redonné du pr
     verifierLaReponse(plateau, refusee, 'refus.mot_de_passe.incorrect', photo);
     assert.equal(plateau.texte(refusee.refus), 'Le mot de passe est incorrect.');
   }
-  /* Le compte visé se contrôle avant le mot de passe : un vendeur, avec un mot de passe faux, n'est pas un administrateur. */
-  verifierLaReponse(plateau, await plateau.appeler('transmission.verifier', { compte: uuids.vendA1, mot_de_passe: 'faux' }), 'refus.administrateurs.pas_un_administrateur', photo);
+  /* Le compte visé se contrôle avant le mot de passe : un vendeur, avec un mot de passe faux, n'est pas un autre compte administrateur de la société (correction 7, A5). */
+  verifierLaReponse(plateau, await plateau.appeler('transmission.verifier', { compte: uuids.vendA1, mot_de_passe: 'faux' }), 'refus.transmission.autre_administrateur', photo);
   /* Une saisie forgée : un champ que le geste ne déclare pas. */
   await verifierLaSaisieForgee(plateau, 'transmission.verifier', { compte: uuids.adminTousA, mot_de_passe: motDePasse('pA'), email: 'nouvelle@exemple.fr' }, /champ inconnu : email/u);
   await verifierLaSaisieForgee(plateau, 'transmission.verifier', { compte: uuids.adminTousA, mot_de_passe: motDePasse('pA'), etablissement: uuids.A1 }, /champ inconnu : etablissement/u);
+});
+
+/**
+ * La demande de transmission, contrôlée dans l'ordre de la règle (comptes-et-equipe.md, « Transmettre la propriété » ne
+ * se montre que pour un administrateur actif ; correction 7, A5). Les conditions après le propriétaire et le compte
+ * visé, dans l'ordre : l'inscription non close ; un autre compte, administrateur de la société ; actif ; aucun autre
+ * champ ; le mot de passe redonné, saisi puis juste ; le mot de passe choisi par l'administrateur ; son adresse e-mail
+ * renseignée, différente de l'adresse de connexion de tout propriétaire, des autres sociétés comprises.
+ */
+const ORDRE_DE_LA_TRANSMISSION = Object.freeze([
+  ['l’inscription close', 'refus.transmission.inscription_close'],
+  ['un compte qui n’est pas administrateur', 'refus.transmission.autre_administrateur'],
+  ['un administrateur suspendu', 'refus.transmission.administrateur_actif'],
+  ['un champ de plus', 'refus.base.structure'],
+  ['un mot de passe faux', 'refus.mot_de_passe.incorrect'],
+  ['le mot de passe de l’administrateur encore son identifiant', 'refus.transmission.mot_de_passe_a_choisir'],
+  ['l’administrateur sans adresse e-mail', 'refus.transmission.adresse_e_mail'],
+]);
+
+/**
+ * Un plateau où les conditions de la transmission de rang premier et suivants manquent, et celles d'avant sont
+ * remplies ; rend la demande à faire (la cible est AT, sauf quand « un compte qui n'est pas administrateur » manque :
+ * V, vendeur de A1, dont le mot de passe est encore l'identifiant et qui n'a pas d'adresse).
+ */
+async function plateauDeLaTransmission(premier) {
+  const plateau = await ouvrirUnePage();
+  plateau.connecter('P@societe');
+  const manque = (rang) => rang >= premier;
+  if (manque(2)) {
+    const suspendu = await plateau.appeler('compte.suspendre', { compte: plateau.uuids.adminTousA });
+    assert.equal(suspendu.ok, true, JSON.stringify(suspendu));
+  }
+  plateau.moteur().transaction((tx) => {
+    if (manque(0)) {
+      tx.modifier('societes', plateau.ids.A, { close_le: '2027-11-30T09:00:00.000Z' });
+    }
+    tx.modifier('users', plateau.ids.adminTousA, { mot_de_passe_est_l_identifiant: manque(5), email: manque(6) ? null : 'alain.tous@exemple.fr' });
+  });
+  const donnees = { compte: manque(1) ? plateau.uuids.vendA1 : plateau.uuids.adminTousA, mot_de_passe: manque(4) ? `${motDePasse('pA')}x` : motDePasse('pA') };
+  if (manque(3)) {
+    donnees.adresse = 'nouvelle@exemple.fr';
+  }
+  return { plateau, donnees };
+}
+
+test('transmission.verifier : la demande se contrôle dans l’ordre de la règle ; chaque refus est celui de la première condition qui manque, même quand toutes les suivantes manquent aussi, avec sa clé du catalogue, sans rien écrire (correction 7, A5)', async () => {
+  for (let premier = 0; premier < ORDRE_DE_LA_TRANSMISSION.length; premier += 1) {
+    const [condition, attendu] = ORDRE_DE_LA_TRANSMISSION[premier];
+    for (const seule of [true, false]) {
+      /* seule : la condition manque seule ; sinon, elle et toutes les suivantes. */
+      const { plateau, donnees } = seule ? await plateauSeul(premier) : await plateauDeLaTransmission(premier);
+      const photo = plateau.photo();
+      const reponse = await plateau.appeler('transmission.verifier', donnees);
+      assert.equal(reponse.ok, false, `${condition} (${seule ? 'seule' : 'et les suivantes'}) : ${JSON.stringify(reponse)}`);
+      assert.equal(reponse.refus.cle_message, attendu, `${condition} (${seule ? 'seule' : 'et les suivantes'}) : ${JSON.stringify(simple(reponse.refus))}`);
+      assert.equal(plateau.photo(), photo, `${condition} : rien n’est écrit, ni table ni journal d’audit`);
+      assert.ok(!/\bB\b|Bruno|bruno\.bel/u.test(plateau.texte(reponse.refus)), `${condition} : le refus ne dit rien d’une autre société`);
+      if (attendu !== 'refus.base.structure') {
+        verifierLaReponse(plateau, reponse, attendu, photo);
+      }
+    }
+  }
+  /* Toutes les conditions remplies : permis, rien n'écrit. */
+  const { plateau, donnees } = await plateauDeLaTransmission(ORDRE_DE_LA_TRANSMISSION.length);
+  const photo = plateau.photo();
+  verifierLaReponse(plateau, await plateau.appeler('transmission.verifier', donnees), 'permis', null);
+  assert.equal(plateau.photo(), photo, 'permis : rien n’est écrit');
+});
+
+/** Un plateau où seule la condition de ce rang manque (les autres remplies). */
+async function plateauSeul(rang) {
+  const { plateau, donnees } = await plateauDeLaTransmission(ORDRE_DE_LA_TRANSMISSION.length);
+  if (rang === 0) {
+    plateau.moteur().transaction((tx) => tx.modifier('societes', plateau.ids.A, { close_le: '2027-11-30T09:00:00.000Z' }));
+  } else if (rang === 1) {
+    donnees.compte = plateau.uuids.adminTousA === donnees.compte ? plateau.uuids.respA1 : donnees.compte;
+  } else if (rang === 2) {
+    const suspendu = await plateau.appeler('compte.suspendre', { compte: plateau.uuids.adminTousA });
+    assert.equal(suspendu.ok, true, JSON.stringify(suspendu));
+  } else if (rang === 3) {
+    donnees.adresse = 'nouvelle@exemple.fr';
+  } else if (rang === 4) {
+    donnees.mot_de_passe = motDePasse('adminTousA');
+  } else if (rang === 5) {
+    plateau.moteur().transaction((tx) => tx.modifier('users', plateau.ids.adminTousA, { mot_de_passe_est_l_identifiant: true }));
+  } else {
+    plateau.moteur().transaction((tx) => tx.modifier('users', plateau.ids.adminTousA, { email: '' }));
+  }
+  return { plateau, donnees };
+}
+
+test('transmission.verifier : un seul message pour l’adresse e-mail de l’administrateur, absente, vide, celle du propriétaire de sa société (aux majuscules et aux blancs près) ou celle du propriétaire d’une autre société, sans rien en dire ; une adresse qui n’est celle d’aucun propriétaire est permise (correction 7, A5)', async () => {
+  const cas = [
+    ['absente', null, 'refus.transmission.adresse_e_mail'],
+    ['vide', '', 'refus.transmission.adresse_e_mail'],
+    ['faite d’espaces', '   ', 'refus.transmission.adresse_e_mail'],
+    ['celle du propriétaire de sa société', 'paule.ardent@exemple.fr', 'refus.transmission.adresse_e_mail'],
+    ['celle du propriétaire, en majuscules et entre des blancs', ' Paule.Ardent@EXEMPLE.fr ', 'refus.transmission.adresse_e_mail'],
+    ['celle du propriétaire d’une autre société', 'bruno.bel@exemple.fr', 'refus.transmission.adresse_e_mail'],
+    ['celle du propriétaire d’un cabinet', 'Claire.Cabinet@exemple.fr', 'refus.transmission.adresse_e_mail'],
+    ['celle de l’expert-comptable de la société, qui n’est pas propriétaire', 'elise.comptable@exemple.fr', 'permis'],
+    ['une autre adresse', 'alain.tous@exemple.fr', 'permis'],
+  ];
+  const textes = new Set();
+  for (const [nom, adresse, attendu] of cas) {
+    const plateau = await ouvrirUnePage();
+    plateau.connecter('P@societe');
+    plateau.moteur().transaction((tx) => tx.modifier('users', plateau.ids.adminTousA, { email: adresse }));
+    const photo = plateau.photo();
+    const reponse = await plateau.appeler('transmission.verifier', { compte: plateau.uuids.adminTousA, mot_de_passe: motDePasse('pA') });
+    verifierLaReponse(plateau, reponse, attendu, attendu === 'permis' ? null : photo);
+    assert.equal(plateau.photo(), photo, `${nom} : rien n’est écrit`);
+    if (attendu !== 'permis') {
+      textes.add(plateau.texte(reponse.refus));
+      assert.deepEqual(simple(reponse.refus.parametres), {}, `${nom} : le refus n’a aucun paramètre`);
+    }
+  }
+  assert.deepEqual([...textes], ['L’adresse e-mail de cet administrateur ne peut pas devenir une adresse de connexion : il doit en renseigner une autre.'], 'un seul message, le même pour tous les cas, le texte de la règle');
+});
+
+test('transmission.verifier : l’inscription close et l’administrateur retiré sont refusés avec leur message ; l’expert-comptable et un responsable ne sont pas « un autre compte, administrateur de la société » (correction 7, A5)', async () => {
+  {
+    const plateau = await ouvrirUnePage();
+    plateau.connecter('P@societe');
+    plateau.moteur().transaction((tx) => tx.modifier('societes', plateau.ids.A, { close_le: '2027-11-30T09:00:00.000Z' }));
+    const photo = plateau.photo();
+    const reponse = await plateau.appeler('transmission.verifier', { compte: plateau.uuids.adminTousA, mot_de_passe: motDePasse('pA') });
+    verifierLaReponse(plateau, reponse, 'refus.transmission.inscription_close', photo);
+    assert.equal(plateau.texte(reponse.refus), 'L’inscription de votre société est close : sa propriété ne se transmet plus.');
+  }
+  {
+    const plateau = await ouvrirUnePage();
+    plateau.connecter('P@societe');
+    assert.equal((await plateau.appeler('compte.suspendre', { compte: plateau.uuids.adminTousA })).ok, true);
+    assert.equal((await plateau.appeler('compte.retirer', { compte: plateau.uuids.adminTousA })).ok, true);
+    const photo = plateau.photo();
+    const reponse = await plateau.appeler('transmission.verifier', { compte: plateau.uuids.adminTousA, mot_de_passe: motDePasse('pA') });
+    verifierLaReponse(plateau, reponse, 'refus.transmission.administrateur_actif', photo);
+    assert.equal(plateau.texte(reponse.refus), 'La propriété ne se transmet qu’à un administrateur actif.');
+  }
+  for (const cible of ['ecA', 'respA1', 'obsA1']) {
+    const plateau = await ouvrirUnePage();
+    plateau.connecter('P@societe');
+    const photo = plateau.photo();
+    const reponse = await plateau.appeler('transmission.verifier', { compte: plateau.uuids[cible], mot_de_passe: motDePasse('pA') });
+    verifierLaReponse(plateau, reponse, 'refus.transmission.autre_administrateur', photo);
+    assert.equal(plateau.texte(reponse.refus), 'La propriété se transmet à un autre compte, administrateur de la société.');
+  }
 });
 
 /* ---------- « Céder l'établissement » et « Changer de SIRET » : la garde et le mot de passe vérifiés par le serveur (correction 6) ---------- */
@@ -1735,8 +1888,10 @@ test('cession.verifier : le serveur vérifie le nom retapé et le mot de passe r
     verifierLaReponse(plateau, refusee, 'refus.mot_de_passe.incorrect', photo);
     assert.equal(plateau.texte(refusee.refus), 'Le mot de passe est incorrect.');
   }
-  /* Le nom retapé, exactement celui de l'établissement : un autre nom, le nom d'un autre établissement, avec un blanc, en minuscules, vide, absent, d'un autre type. */
-  for (const autre of ['Autre nom', un(plateau, 'etablissements', plateau.ids.A1).nom, `${nom} `, nom.toLowerCase(), '', undefined, null, 2, [nom]]) {
+  /* Le nom retapé, celui de l'établissement tel qu'il est écrit, seuls les espaces de tête et de fin ôtés (correction 7, A2) : un autre nom, le nom d'un autre établissement, l'espace intérieur doublé, en minuscules, sans accent, vide, fait d'espaces, absent, d'un autre type. */
+  const sansAccent = nom.normalize('NFD').replace(/\p{M}/gu, '');
+  assert.notEqual(sansAccent, nom, 'le nom de l’établissement d’essai a un accent');
+  for (const autre of ['Autre nom', un(plateau, 'etablissements', plateau.ids.A1).nom, nom.replace(' ', '  '), nom.toLowerCase(), nom.toUpperCase(), sansAccent, ` ${sansAccent} `, '', '   ', undefined, null, 2, [nom]]) {
     const donnees = { etablissement: uuids.A2, mot_de_passe: motDePasse('pA') };
     if (autre !== undefined) {
       donnees.nom = autre;
@@ -1751,6 +1906,32 @@ test('cession.verifier : le serveur vérifie le nom retapé et le mot de passe r
   await verifierLaSaisieForgee(plateau, 'cession.verifier', { etablissement: uuids.A2, nom, mot_de_passe: motDePasse('pA'), motif: 'cession' }, /^champ inconnu : motif$/u);
   await verifierLaSaisieForgee(plateau, 'cession.verifier', { etablissement: uuids.A2, nom, mot_de_passe: 'faux', statut: 'ferme' }, /^champ inconnu : statut$/u);
   await verifierLaSaisieForgee(plateau, 'cession.verifier', { etablissement: uuids.A2, nom, mot_de_passe: motDePasse('pA'), siret: SIRET_DE_B }, /^champ inconnu : siret$/u);
+});
+
+test('cession.verifier : le nom retapé se compare tel qu’il est écrit, majuscules et accents compris, seuls les espaces de tête et de fin étant ôtés ; une requête forgée avec des espaces autour du bon nom passe, sans rien écrire ; un nom en minuscules reste refusé (correction 7, A2)', async () => {
+  const plateau = await ouvrirUnePage();
+  await preparer(plateau, [societeAValidee]);
+  plateau.connecter('P@societe');
+  const { uuids } = plateau;
+  const nom = un(plateau, 'etablissements', plateau.ids.A2).nom;
+  assert.equal(nom, nom.trim(), 'le nom enregistré n’a ni espace de tête ni espace de fin');
+  const photo = plateau.photo();
+  /* Les espaces de tête et de fin d'une requête forgée sont ôtés, comme l'écran les ôte avant l'envoi : accepté, rien ne s'écrit. */
+  for (const entoure of [` ${nom}`, `${nom} `, `   ${nom}   `, `\t${nom}\n`]) {
+    const acceptee = await plateau.appeler('cession.verifier', { etablissement: uuids.A2, nom: entoure, mot_de_passe: motDePasse('pA') });
+    verifierLaReponse(plateau, acceptee, 'permis', null);
+    assert.equal(plateau.photo(), photo, `${JSON.stringify(entoure)} : accepté, rien ne s’écrit`);
+  }
+  /* Le reste du nom se compare tel qu'il est écrit : en minuscules, en majuscules, sans accent, à l'espace intérieur doublé ou ôté, même entouré d'espaces : refusé, rien n'écrit. */
+  const sansAccent = nom.normalize('NFD').replace(/\p{M}/gu, '');
+  for (const autre of [nom.toLowerCase(), ` ${nom.toLowerCase()} `, nom.toUpperCase(), sansAccent, nom.replace(' ', '  '), ` ${nom.replace(' ', '  ')} `, nom.replace(' ', '')]) {
+    assert.notEqual(autre.trim(), nom, `${JSON.stringify(autre)} : un nom qui n’est pas celui de l’établissement`);
+    const refusee = await plateau.appeler('cession.verifier', { etablissement: uuids.A2, nom: autre, mot_de_passe: motDePasse('pA') });
+    verifierLaReponse(plateau, refusee, 'refus.etablissements.nom_retape', photo);
+  }
+  /* Les espaces ôtés ne valent que pour le nom : le mot de passe entouré d'un espace reste faux, et le nom se contrôle toujours avant lui. */
+  verifierLaReponse(plateau, await plateau.appeler('cession.verifier', { etablissement: uuids.A2, nom: ` ${nom} `, mot_de_passe: ` ${motDePasse('pA')}` }), 'refus.mot_de_passe.incorrect', photo);
+  verifierLaReponse(plateau, await plateau.appeler('cession.verifier', { etablissement: uuids.A2, nom: ` ${nom.toLowerCase()} `, mot_de_passe: 'faux' }), 'refus.etablissements.nom_retape', photo);
 });
 
 test('cession.verifier : seul le propriétaire d’une société validée cède un établissement ouvert ou déjà fermé, jamais deux fois ; un autre compte, une autre société, un autre espace sont refusés avant le mot de passe ; le bouton suit la garde (correction 6)', async () => {

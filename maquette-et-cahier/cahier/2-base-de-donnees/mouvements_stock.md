@@ -5,7 +5,7 @@
 - Nom dans le code existant : `mouvements_stock`
 - Migration existante : `database/migrations/2026_10_02_200004_create_mouvements_stock_table.php`
 - État : à changer
-- Ce qui change : coût en dix-millièmes d'euro ; une seule entrée par objet du livre (RG-OCC-01) ; nouvelle garde d'auteur
+- Ce qui change : coût en dix-millièmes d'euro ; une seule entrée par objet du livre (RG-OCC-01) ; nouvelle garde d'auteur ; aucun mouvement pour l'avoir d'annulation ni la facture d'un ticket transformé (G1) ; déclaration en douane et facture de frais justifient la seule correction du coût d'un achat (G6)
 - Voir aussi : [Du livre au stock : facture d'achat, lot et produit](partie-08-livre-de-police.md) ; [Revue des tables qui ouvraient les établissements au cabinet et à l'expert-comptable](partie-03-cabinet-et-dossiers.md)
 
 ## Description
@@ -13,7 +13,7 @@
 - Ancien nom : `mouvements_stock`
 - Niveau : Établissement · portée `ETABLISSEMENT`
 - Modèle et scope : MouvementStock · BelongsToEtablissement
-- État : à changer : coût en dix-millièmes d'euro ; une seule entrée par objet du livre (RG-OCC-01) ; nouvelle garde d'auteur
+- État : à changer : coût en dix-millièmes d'euro ; une seule entrée par objet du livre (RG-OCC-01) ; nouvelle garde d'auteur ; aucun mouvement pour l'avoir d'annulation ni la facture d'un ticket transformé (G1) ; déclaration en douane et facture de frais justifient la seule correction du coût d'un achat (G6)
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
@@ -51,7 +51,8 @@
   - `mouvements_stock_justifies`
   - `mouvements_stock_auteur_de_l_etablissement`
 - Décision du 7 décembre 2026 : mouvements_stock_auteur_de_l_etablissement refuse un auteur qui n'est pas un compte de la société de l'établissement, ou qui est un collaborateur d'un cabinet ou un expert-comptable déclaré ; elle remplace etablissements_ouverts_a_l_expert_comptable, qui laissait un comptable écrire dans un établissement ouvert.
-- source_type et source_id désignent le document de l'établissement qui justifie le mouvement : facture d'achat validée, inventaire d'ouverture, vente, avoir, avoir fournisseur, mention de correction du livre (S47) ; mouvements_stock_justifies le vérifie.
+- source_type et source_id désignent le document de l'établissement qui justifie le mouvement : facture d'achat validée, inventaire d'ouverture, vente, avoir, avoir fournisseur, mention de correction du livre (S47), déclaration en douane d'une importation (portée par sa facture d'achat) et facture de frais rattachée à un achat (`frais_approche_achat`), ces deux dernières pour la seule correction du coût de cet achat, sans quantité (G6) ; mouvements_stock_justifies le vérifie.
+- mouvements_stock_justifies refuse tout mouvement justifié par l'avoir d'annulation d'un ticket transformé en facture (`avoirs.ticket_annule_id` rempli) ou par la facture née de cette transformation (`factures.ticket_transforme_id` rempli), la marchandise n'étant pas revenue (G1, `achats-et-stock.md`).
 
 ## Contrôle de la nuit
 
@@ -68,6 +69,9 @@ select t.id from mouvements_stock t join affectations a on a.user_id = t.cree_pa
 select t.id from mouvements_stock t join produits r on r.id = t.produit_id where r.etablissement_id <> t.etablissement_id;
 -- Référence entre lignes
 select t.id from mouvements_stock t join objets_rachetes r on r.id = t.objet_rachete_id where r.etablissement_id <> t.etablissement_id;
+-- Mouvement de l'avoir d'annulation ou de la facture d'un ticket transformé en facture (G1)
+select t.id from mouvements_stock t join avoirs a on a.id = t.source_id where t.source_type = 'avoir' and a.ticket_annule_id is not null;
+select t.id from mouvements_stock t join factures f on f.id = t.source_id where t.source_type = 'facture' and f.ticket_transforme_id is not null;
 -- Établissement dans la société de la ligne
 select t.id from mouvements_stock t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
 ```

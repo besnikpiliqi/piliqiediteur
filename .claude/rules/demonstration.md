@@ -42,4 +42,4 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - aucun numéro n'appartient à une vraie entreprise ni à un vrai compte : chaque SIREN, SIRET et IBAN se vérifie quand il entre dans la maquette ;
   - les données se datent par rapport au jour du visiteur, au calendrier de chaque établissement fictif, et les lois s'appliquent à ce jour-là ; les tests de la maquette fixent le jour.
 - Chaque document qu'elle produit (PDF, Factur-X, export, archive) porte « Démonstration — sans valeur » ; aucune clé de PILIQI n'y est présente et les signatures qu'elle montre sont fictives.
-- Ses calculs écrivent les cas de référence que les tests de PILIQI rejouent au centime près (CLAUDE.md, « Le nouveau PILIQI »).
+- Ses calculs écrivent les cas de référence que les tests de PILIQI rejouent au centime près (`nouveau-piliqi.md`).

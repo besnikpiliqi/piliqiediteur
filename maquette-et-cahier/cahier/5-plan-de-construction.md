@@ -2872,7 +2872,7 @@ Le protocole et `ecrans.md` valent pour chaque lot (1.3) ; le tableau donne les 
   - au nom de qui s'enregistre un paiement reçu en ligne, quand la base refuse tout encaissement au nom du propriétaire hors des établissements où il a coché « Je vends moi-même ici » : L82 ;
   - la trésorerie et « Aujourd'hui », nouveautés sans règle : L36 ;
   - les plans, leurs limites, leurs prix et le prix d'une période partielle : L83.
-- **Contradictions**, suivies comme le veut CLAUDE.md (la maquette et le cahier priment sur une règle) et marquées :
+- **Contradictions**, suivies comme le veut `nouveau-piliqi.md` (la maquette et le cahier priment sur une règle) et marquées :
   - `achats-et-stock.md` laisse un compte du cabinet faire un inventaire de comptage ; S70, que la maquette et le cahier confirment, ferme le panneau d'un établissement à tout compte d'un cabinet : L78 suit S70 ;
   - R32 met la nouvelle adresse « sur les factures », alors que `en-cours/CLIENT-PAS-SUR-PILIQI.md` copie les coordonnées à l'activation sans jamais les partager : L72 porte la marque ; le point se soumet à l'éditeur avec la fin de cette étude.
 - **Scénarios de recette joués hors de leur module**, parce que leur calcul attend un lot suivant : R22 et R23 (M02) en L55 ; R26 et R27 (M18) en L56 et L57 ; R21 en L53 et L60 ; R10 en L57 et L59 ; R03 (M14) en L66 avec l'impôt sur les sociétés.

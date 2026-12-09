@@ -631,6 +631,28 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 1 | Décisions de l'éditeur | Chaque document qu'elle produit (PDF, Factur-X, export, archive) | `module-19-ecrans-communs.md` | L88 | général |
 | 1 | Décisions de l'éditeur | Ses calculs écrivent les cas de référence que | `tests-generaux.md` ; `module-01-socle.md` | L01 | calcul |
 
+## `developpement.md`
+
+| Niv. | Section | Extrait | Cahier des tests | Lots | Sorte |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Développement : toujours repartir de zéro | Le logiciel est encore en développement et aucune | — | — | aucun test : règle de méthode de développement, que suit Claude ; aucun code de PILIQI ne la porte (aucune donnée réelle, tout codé comme pour la production) |
+| 1 | Développement : toujours repartir de zéro | Chaque table est définie par UNE seule migration | `tests-generaux.md` | L03 | général |
+| 1 | Développement : toujours repartir de zéro | Il n'y a qu'une version du logiciel ; | `tests-generaux.md` | L01 | général |
+| 1 | Développement : toujours repartir de zéro | Aucun code, cast, règle de validation, commentaire ou | — | — | aucun test : règle de méthode de développement, que suit Claude ; aucun code de PILIQI ne la porte (rien pour des données d'avant un changement) |
+| 1 | Développement : toujours repartir de zéro | À chaque modification ou ajout, si le code | — | — | aucun test : règle de méthode de développement, que suit Claude ; aucun code de PILIQI ne la porte (réécrire plus simple) |
+| 1 | Développement : toujours repartir de zéro | Seulement une fois le logiciel en production, on | — | — | aucun test : règle de méthode de développement, que suit Claude ; aucun code de PILIQI ne la porte (compatibilité seulement après la mise en production) |
+| 1 | Détail des points 6 et 7 du protocole de rigueur | Semis : le premier lot du code retire | `tests-generaux.md` | L01 | général |
+| 1 | Détail des points 6 et 7 du protocole de rigueur | La vérification de l'isolation de toute la base | `tests-generaux.md` | L03 ; CT1 | général |
+| 1 | Détail des points 6 et 7 du protocole de rigueur | Types : un type se donne par le | `tests-generaux.md` | L01 | général |
+| 1 | Sécurité | Principes de sécurité (décision du 02/10/2026), que suivent | — | — | aucun test : principe de sécurité, que suivent chaque lot et chaque relecture ; les règles qui l'appliquent ont leurs tests dans leur thème |
+| 2 | Sécurité › Principes de sécurité (décision du 02/10/2026), … | aucune clé, aucun secret, aucun mot de passe | — | — | aucun test : principe de sécurité, que suivent chaque lot et chaque relecture ; les règles qui l'appliquent ont leurs tests dans leur thème |
+| 2 | Sécurité › Principes de sécurité (décision du 02/10/2026), … | aucun mot de passe, jeton, secret, donnée bancaire | — | — | aucun test : principe de sécurité, que suivent chaque lot et chaque relecture ; les règles qui l'appliquent ont leurs tests dans leur thème |
+| 2 | Sécurité › Principes de sécurité (décision du 02/10/2026), … | le cache respecte toujours la société et l'établissement | — | — | aucun test : principe de sécurité, que suivent chaque lot et chaque relecture ; les règles qui l'appliquent ont leurs tests dans leur thème |
+| 2 | Sécurité › Principes de sécurité (décision du 02/10/2026), … | aucun fichier ne s'ouvre au seul fait de | — | — | aucun test : principe de sécurité, que suivent chaque lot et chaque relecture ; les règles qui l'appliquent ont leurs tests dans leur thème |
+| 2 | Sécurité › Principes de sécurité (décision du 02/10/2026), … | l'absence de doublon ne repose jamais sur le | — | — | aucun test : principe de sécurité, que suivent chaque lot et chaque relecture ; les règles qui l'appliquent ont leurs tests dans leur thème |
+| 2 | Sécurité › Principes de sécurité (décision du 02/10/2026), … | l'éditeur n'accède aux données métier d'une société que | — | — | aucun test : principe de sécurité, que suivent chaque lot et chaque relecture ; les règles qui l'appliquent ont leurs tests dans leur thème |
+| 2 | Sécurité › Principes de sécurité (décision du 02/10/2026), … | les documents soumis à une obligation légale de | — | — | aucun test : principe de sécurité, que suivent chaque lot et chaque relecture ; les règles qui l'appliquent ont leurs tests dans leur thème |
+
 ## `documents-de-vente.md`
 
 | Niv. | Section | Extrait | Cahier des tests | Lots | Sorte |
@@ -808,6 +830,8 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 2 | Décisions de l'éditeur › E-mails | Le PDF d'une facture d'un établissement de Saint-Martin | `module-06-ventes-et-caisse.md` ; `module-07-devis-et-envois.md` | L21 ; L27 | action |
 | 2 | Décisions de l'éditeur › E-mails | Les e-mails du cabinet suivent les mêmes plafonds | `module-01-socle.md` ; `module-13-cabinets.md` | L08 ; L47 | action |
 | 2 | Décisions de l'éditeur › E-mails | L'adresse de collecte d'un dossier et la réception | — | — | aucun test : renvoi à un lot à part dont le service attend l'accord de l'éditeur ; rien à tester avant lui |
+| 2 | Décisions de l'éditeur › E-mails | Les e-mails se vérifient aussi sur une vraie | — | — | aucun test : contrôle réel de l'envoi sur la boîte de test, fait de temps en temps et non à chaque envoi de la CI ; sa forme est une question à l'éditeur |
+| 2 | Décisions de l'éditeur › E-mails | Ces envois réels se font de temps en | — | — | aucun test : contrôle réel de l'envoi sur la boîte de test, fait de temps en temps et non à chaque envoi de la CI ; sa forme est une question à l'éditeur |
 | 1 | Décisions de l'éditeur | Journal d'audit : les opérations importantes (factures, paiements, | `module-01-socle.md` ; `module-13-cabinets.md` | L05 ; L51 | action |
 | 2 | Décisions de l'éditeur › Journal d'audit | Il est en ajout seul, chaîné par établissement | `module-01-socle.md` ; `module-13-cabinets.md` | L05 ; L51 | base, action |
 | 2 | Décisions de l'éditeur › Journal d'audit | Le journal d'audit inscrit aussi les écritures comptables, | `module-01-socle.md` ; `module-13-cabinets.md` | L05 ; L51 | base, action |
@@ -993,8 +1017,67 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 2 | Produit › Seules lectures permises hors de l'établissement … | Éditeur : l'examen exceptionnel d'un SIREN. | `module-19-ecrans-communs.md` | L84 | action |
 | 2 | Produit › Seules lectures permises hors de l'établissement … | Pour un même SIREN : | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` ; `module-13-cabinets.md` | L09 ; L11 ; L48 | action |
 | 3 | Produit › Seules lectures permises hors de l'établissement … | l'existence d'une autre inscription (sans jamais son identité), | `module-02-inscription-et-connexion.md` ; `module-13-cabinets.md` | L09 ; L48 | action |
-| 3 | Produit › Seules lectures permises hors de l'établissement … | quand ce SIREN est celui d'une société inscrite | `module-13-cabinets.md` | L48 | action |
+| 3 | Produit › Seules lectures permises hors de l'établissement … | quand ce SIREN est celui d'une société inscrite comme cabinet, | `module-13-cabinets.md` | L48 | action |
 | 3 | Produit › Seules lectures permises hors de l'établissement … | l'existence d'un code d'établissement d'une autre société qui | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` | L09 ; L11 | action |
+| 1 | Unicités voulues dans tout le logiciel (détail du point 2 du protocole de rigueur) | Les unicités voulues dans tout le logiciel (SIREN, | `module-02-inscription-et-connexion.md` ; `module-13-cabinets.md` ; `module-14-lectures-du-cabinet.md` | L09 ; L48 ; L50 | action |
+| 2 | Unicités voulues dans tout le logiciel (détail du point 2 du protocole de rigueur) › Les unicités voulues dans tout le … | Le refus d'inscrire un SIREN déjà pris, qui | `module-02-inscription-et-connexion.md` | L09 | action |
+| 2 | Unicités voulues dans tout le logiciel (détail du point 2 du protocole de rigueur) › Les unicités voulues dans tout le … | À l'invitation d'un cabinet d'expertise comptable, le fait | `module-13-cabinets.md` | L48 | action |
+| 2 | Unicités voulues dans tout le logiciel (détail du point 2 du protocole de rigueur) › Les unicités voulues dans tout le … | À cette même invitation, quand ce SIREN est | `module-13-cabinets.md` | L48 | action |
+| 2 | Unicités voulues dans tout le logiciel (détail du point 2 du protocole de rigueur) › Les unicités voulues dans tout le … | À la déclaration de l'expert-comptable d'une société, le | `module-14-lectures-du-cabinet.md` | L50 | action |
+| 1 | Unicités voulues dans tout le logiciel (détail du point 2 du protocole de rigueur) | Aucune règle d'unicité ne porte, hors de la | `module-14-lectures-du-cabinet.md` | L50 | base |
+
+## `nouveau-piliqi.md`
+
+| Niv. | Section | Extrait | Cahier des tests | Lots | Sorte |
+| --- | --- | --- | --- | --- | --- |
+| 1 | La maquette, le cahier et le code | Le nouveau PILIQI (décisions de l'éditeur du 07/12/2026) | — | — | aucun test : règle de conception de la maquette et du cahier, que suit Claude ; aucun code de PILIQI ne la porte (le nouveau PILIQI se conçoit dans la maquette) |
+| 2 | La maquette, le cahier et le code › Le nouveau PILIQI (décisions de l'éditeur … | La maquette conçoit tout PILIQI, de A à | — | — | aucun test : règle de conception de la maquette et du cahier, que suit Claude ; aucun code de PILIQI ne la porte (ce que la maquette conçoit et montre) |
+| 2 | La maquette, le cahier et le code › Le nouveau PILIQI (décisions de l'éditeur … | Ses calculs écrivent un fichier de cas de | `tests-generaux.md` | L01 | calcul |
+| 2 | La maquette, le cahier et le code › Le nouveau PILIQI (décisions de l'éditeur … | Elle est aussi la démonstration publique de PILIQI | — | — | aucun test : règle de conception de la maquette et du cahier, que suit Claude ; aucun code de PILIQI ne la porte (la démonstration publique, que `demonstration.md` décrit) |
+| 2 | La maquette, le cahier et le code › Le nouveau PILIQI (décisions de l'éditeur … | La maquette et le cahier des charges se | — | — | aucun test : règle de conception de la maquette et du cahier, que suit Claude ; aucun code de PILIQI ne la porte (où se travaillent la maquette et le cahier) |
+| 2 | La maquette, le cahier et le code › Le nouveau PILIQI (décisions de l'éditeur … | Chaque changement de la maquette se reconstruit, passe | — | — | aucun test : règle de conception de la maquette et du cahier, que suit Claude ; aucun code de PILIQI ne la porte (tests de la maquette, sur la machine de Claude) |
+| 2 | La maquette, le cahier et le code › Le nouveau PILIQI (décisions de l'éditeur … | Dans le même envoi, Claude écrit ce que | — | — | aucun test : règle de conception de la maquette et du cahier, que suit Claude ; aucun code de PILIQI ne la porte (ce que chaque changement de la maquette met à jour) |
+| 2 | La maquette, le cahier et le code › Le nouveau PILIQI (décisions de l'éditeur … | La base de données du cahier (dossier `cahier/2-base-de-donnees/`, | — | — | aucun test : règle de conception de la maquette et du cahier, que suit Claude ; aucun code de PILIQI ne la porte (les tables du cahier, que le schéma réel compare) |
+| 2 | La maquette, le cahier et le code › Le nouveau PILIQI (décisions de l'éditeur … | Le tableau de correspondance (`cahier/6-correspondance-base-maquette.md`, décision du 08/12/2026) | — | — | aucun test : règle de conception de la maquette et du cahier, que suit Claude ; aucun code de PILIQI ne la porte (le tableau de correspondance, que contrôle la maquette) |
+| 2 | La maquette, le cahier et le code › Le nouveau PILIQI (décisions de l'éditeur … | Le cahier des tests (dossier `cahier/7-tests-de-piliqi/`, décision du | `tests-generaux.md` | L01 | général |
+| 2 | La maquette, le cahier et le code › Le nouveau PILIQI (décisions de l'éditeur … | Le plan de construction (`cahier/5-plan-de-construction.md`, décision du 08/12/2026) | — | — | aucun test : règle de conception de la maquette et du cahier, que suit Claude ; aucun code de PILIQI ne la porte (le plan de construction) |
+| 2 | La maquette, le cahier et le code › Le nouveau PILIQI (décisions de l'éditeur … | Le dossier `maquette-et-cahier/` reprend tout le vrai PILIQI | — | — | aucun test : règle de conception de la maquette et du cahier, que suit Claude ; aucun code de PILIQI ne la porte (la reprise du code existant, que contrôlent C17 et C18 de la maquette) |
+| 2 | La maquette, le cahier et le code › Le nouveau PILIQI (décisions de l'éditeur … | Aucun code de PILIQI ne s'écrit avant que | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (le code attend la phrase de l'éditeur) |
+| 2 | La maquette, le cahier et le code › Le nouveau PILIQI (décisions de l'éditeur … | La maquette et le cahier priment sur une | — | — | aucun test : règle de conception de la maquette et du cahier, que suit Claude ; aucun code de PILIQI ne la porte (ordre de priorité des règles) |
+| 2 | La maquette, le cahier et le code › Le nouveau PILIQI (décisions de l'éditeur … | Une contradiction entre la maquette et le cahier, | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (questions à l'éditeur) |
+
+## `organisation-du-travail.md`
+
+| Niv. | Section | Extrait | Cahier des tests | Lots | Sorte |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Détail des points 3, 8 et 9 du protocole de rigueur | Avant le commit, seuls Pint (`vendor/bin/pint --dirty --format agent`) | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte ; les tâches Pint et Larastan de la CI refusent un fichier fautif |
+| 1 | Détail des points 3, 8 et 9 du protocole de rigueur | Chaque lot relit la CI de la tête | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (relecture et réparation de la CI) |
+| 1 | Détail des points 3, 8 et 9 du protocole de rigueur | Avant la mise en production, l'échec de la | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (CI rouge et audit des dépendances) |
+| 1 | Détail des points 3, 8 et 9 du protocole de rigueur | Psalm au niveau 1, la couverture et les | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (moment de Psalm au niveau 1, de la couverture et des tests de mutation) |
+| 1 | Détail des points 3, 8 et 9 du protocole de rigueur | Quand un geste demande une action sur le | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (gestes sur le poste de l'éditeur) |
+| 1 | Détail des points 3, 8 et 9 du protocole de rigueur | Modèles des agents (paramètres `model` et `effort` de | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (modèles des agents) |
+| 1 | Détail des points 3, 8 et 9 du protocole de rigueur | Le plan couvre tout, de la façon la | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (précision du plan) |
+| 1 | Détail des points 3, 8 et 9 du protocole de rigueur | Démonstrations (montrer PILIQI qui tourne) : seulement à | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (qui voit la maquette et quand) |
+| 1 | Détail des points 3, 8 et 9 du protocole de rigueur | Ultracode et l'outil Workflow : désactivés. | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (outils des agents) |
+| 1 | Lots | Claude fait mieux que ce qui lui est | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (exigence et franchise envers l'éditeur) |
+| 1 | Lots | Un ordre d'arrêt de l'éditeur tient jusqu'à son | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (ordre d'arrêt) |
+| 1 | Lots | Le travail d'une autre session s'annule par `git revert`, | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (travail d'une autre session) |
+| 1 | Lots | Avant de dire qu'une fonctionnalité est finie, Claude | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (treize questions avant de dire une fonctionnalité finie) |
+| 1 | Lots | Une explication ne remplace jamais un test : | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (chercher le chemin testable) |
+| 1 | Lots | Un défaut se corrige à sa source, pour | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (corriger à la source et partout) |
+| 1 | Lots | Un lot fait le moins de commits possible | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (nombre de commits d'un lot) |
+| 1 | Lots | Les archives d'audits externes que remet l'éditeur se | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (audits externes) |
+| 1 | Lots | Après chaque lot, un agent neuf relit à | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (relecture à froid de la note de reprise) |
+| 1 | Décisions de l'éditeur | Règles légales et réglementaires : chaque point reçoit | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (décisions de droit écrites dans le document de pilotage) |
+| 2 | Décisions de l'éditeur › Règles légales et réglementaires | La décision s'écrit dans l'onglet « À faire | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (décisions de droit écrites dans le document de pilotage) |
+| 2 | Décisions de l'éditeur › Règles légales et réglementaires | Aucun code, écran, mention ni règle n'attend l'avis | `tests-generaux.md` | L01 | général |
+| 2 | Décisions de l'éditeur › Règles légales et réglementaires | Une réponse d'un professionnel écrite dans cet onglet, | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (décisions de droit écrites dans le document de pilotage) |
+| 1 | Notes de pilotage, reprise et sauvegardes | Les notes de pilotage (reprise, décisions datées de | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (notes de pilotage) |
+| 1 | Notes de pilotage, reprise et sauvegardes | Rien ne reste seulement sur la machine : | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (sauvegardes) |
+| 1 | Notes de pilotage, reprise et sauvegardes | La note de reprise dit, pour chaque lot | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (note de reprise) |
+| 1 | Questions et comptes rendus | Une question à l'éditeur n'emploie aucune formulation ambiguë | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (questions à l'éditeur) |
+| 1 | Questions et comptes rendus | Chaque compte rendu d'un lot poussé, et chaque | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (« À faire sur votre PC ») |
+| 2 | Questions et comptes rendus › Chaque compte rendu d'un lot poussé, … | Tant que le code n'a pas commencé, un | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (« À faire sur votre PC ») |
 
 ## `outillage.md`
 
@@ -1041,6 +1124,7 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 2 | Décisions de l'éditeur › Outillage | Dependabot est arrêté (`open-pull-requests-limit: 0`). À la mise | `tests-generaux.md` | L01 | général |
 | 2 | Décisions de l'éditeur › Outillage | La CI tourne une seule fois par envoi | `tests-generaux.md` | L01 | général |
 | 2 | Décisions de l'éditeur › Outillage | Avant la mise en production : hébergement en | `tests-generaux.md` | L87 | général |
+| 2 | Décisions de l'éditeur › Outillage | Aucune action manuelle à retenir pour la production | — | — | aucun test : règle de déploiement, que suit Claude ; chaque étape automatisée a le test de sa migration ou de sa commande |
 | 2 | Décisions de l'éditeur › Outillage | Réversibilité : à la demande de départ d'une | `module-15-echanges-et-mon-cabinet.md` ; `module-19-ecrans-communs.md` | L70 ; L80 | action |
 | 2 | Décisions de l'éditeur › Outillage | Les mentions des factures citent les articles du | `module-06-ventes-et-caisse.md` ; `module-09-facture-electronique.md` | L21 ; L39 | action |
 
@@ -1591,11 +1675,6 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 2 | Protocole de rigueur (prioritaire sur toutes les autres règles) › 2. À chaque modification, vérifier l'isolation … | Modèles : tout modèle de données d'un établissement | `tests-generaux.md` | L03 | général |
 | 2 | Protocole de rigueur (prioritaire sur toutes les autres règles) › 2. À chaque modification, vérifier l'isolation … | Requêtes : toute requête qui contourne `EtablissementScope` ou | `tests-generaux.md` | L03 | général |
 | 2 | Protocole de rigueur (prioritaire sur toutes les autres règles) › 2. À chaque modification, vérifier l'isolation … | Règles `unique`/`exists` : limitées à l'établissement ou à | `tests-generaux.md` ; `module-01-socle.md` ; `module-02-inscription-et-connexion.md` | L03 ; L07 | base, action |
-| 3 | Protocole de rigueur (prioritaire sur toutes les autres règles) › 2. À chaque modification, vérifier l'isolation … | Le refus d'inscrire un SIREN déjà pris, qui | `module-02-inscription-et-connexion.md` | L09 | action |
-| 3 | Protocole de rigueur (prioritaire sur toutes les autres règles) › 2. À chaque modification, vérifier l'isolation … | À l'invitation d'un cabinet d'expertise comptable, le fait | `module-13-cabinets.md` | L48 | action |
-| 3 | Protocole de rigueur (prioritaire sur toutes les autres règles) › 2. À chaque modification, vérifier l'isolation … | À cette même invitation, quand ce SIREN est | `module-13-cabinets.md` | L48 | action |
-| 3 | Protocole de rigueur (prioritaire sur toutes les autres règles) › 2. À chaque modification, vérifier l'isolation … | À la déclaration de l'expert-comptable d'une société, le | `module-14-lectures-du-cabinet.md` | L50 | action |
-| 2 | Protocole de rigueur (prioritaire sur toutes les autres règles) › 2. À chaque modification, vérifier l'isolation … | Aucune règle d'unicité ne porte, hors de la | `module-14-lectures-du-cabinet.md` | L50 | base |
 | 2 | Protocole de rigueur (prioritaire sur toutes les autres règles) › 2. À chaque modification, vérifier l'isolation … | Clés : en base, toute référence d'une table | `tests-generaux.md` ; `module-01-socle.md` | L03 | base |
 | 2 | Protocole de rigueur (prioritaire sur toutes les autres règles) › 2. À chaque modification, vérifier l'isolation … | Fiches : une action qui reçoit une fiche | `module-04-catalogue.md` ; `module-05-produits-achats-et-stock.md` | L13 ; L14 ; L15 ; L17 | action, concurrence |
 | 1 | Protocole de rigueur (prioritaire sur toutes les autres règles) | 3. Tests : Claude ne lance aucun test | `tests-generaux.md` | L01 ; CT1 | général |
@@ -1608,10 +1687,6 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 1 | Produit | Logiciel indépendant (SaaS) vendu à des entreprises — | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` ; `module-19-ecrans-communs.md` | L03 ; L09 ; L11 ; L84 | action |
 | 1 | Produit | Chaque société est strictement isolée des autres, et | `tests-generaux.md` ; `module-01-socle.md` | L03 | base, général |
 | 1 | Produit | Aucun écran ni aucun message du panneau d'un | `tests-generaux.md` ; `module-01-socle.md` | L06 | écran ou geste |
-| 1 | Décisions de l'éditeur | Règles légales et réglementaires : chaque point reçoit | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (décisions de droit écrites dans le document de pilotage) |
-| 2 | Décisions de l'éditeur › Règles légales et réglementaires | La décision s'écrit dans l'onglet « À faire | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (décisions de droit écrites dans le document de pilotage) |
-| 2 | Décisions de l'éditeur › Règles légales et réglementaires | Aucun code, écran, mention ni règle n'attend l'avis | `tests-generaux.md` | L01 | général |
-| 2 | Décisions de l'éditeur › Règles légales et réglementaires | Une réponse d'un professionnel écrite dans cet onglet, | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (décisions de droit écrites dans le document de pilotage) |
 | 1 | Décisions de l'éditeur › Rappels qui valent partout (le texte du thème prime) | Vocabulaire (décision du 07/12/2026) : PILIQI parle d'établissements, | `tests-generaux.md` | L01 | général |
 | 1 | Décisions de l'éditeur › Rappels qui valent partout (le texte du thème prime) | Le propriétaire ne vend que dans les établissements | `module-01-socle.md` ; `module-06-ventes-et-caisse.md` ; `module-14-lectures-du-cabinet.md` | L03 ; L04 ; L21 ; L22 ; L24 ; L49 ; L50 | base |
 | 1 | Décisions de l'éditeur › Rappels qui valent partout (le texte du thème prime) | Une facture émise ne change plus jamais et | `tests-generaux.md` ; `module-01-socle.md` ; `module-04-catalogue.md` ; `module-06-ventes-et-caisse.md` | L03 ; L11 ; L13 ; L14 ; L15 ; L21 ; L23 | base |

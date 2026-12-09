@@ -799,7 +799,7 @@ La TA (`ETUDE-TYPES-D-ACTIVITE.md`, 7.1) ajoute aussi un établissement à `jmor
 
 ### 1.17 Les tests
 
-Les tests de la maquette se lancent sur la machine (`CLAUDE.md`, « Le nouveau PILIQI »). `maquette/run-all.sh` est réécrit au module 1 :
+Les tests de la maquette se lancent sur la machine (`nouveau-piliqi.md`). `maquette/run-all.sh` est réécrit au module 1 :
 - `set -euo pipefail` ;
 - d'abord la reconstruction de la page de travail et de la page publique (C0 à C18), puis `node --test 'tests/base/*.test.js'` ; chaque étape se lance même après l'échec d'une autre, pour que tout s'affiche ;
 - puis les tests en navigateur, lancés quatre à la fois (`xargs -P 4`), chacun avec sa sortie dans `out/<test>.log` et son code de sortie dans `out/<test>.code` ; leur liste est écrite en entier dans le script (`TESTS_EN_NAVIGATEUR`), et un nouveau test en navigateur s'y ajoute dans le même envoi ;
@@ -943,7 +943,7 @@ Quand le module se termine :
 - `app:verifier-isolation` ;
 - les clés de la société dans le schéma réel : un test de PILIQI lit le schéma de PostgreSQL et refuse toute clé simple entre tables d'une société ou d'un établissement hors des exceptions que `cahier/2` déclare (`tests/Feature/Tenancy/SchemaDesClesTest`), un test par clé l'éprouve comme `cles-de-la-societe.test.js` (`tests/Feature/Tenancy/ClesDeLaSocieteTest`), et la vérification de nuit `app:verifier-isolation` cherche un compte d'une autre société dans chaque clé simple déclarée.
 
-**Section « Ce que les règles disent que la base refuse ».** Une ligne par phrase de `.claude/rules/` et de `CLAUDE.md` qui dit que la base refuse, garantit, tient ou n'accepte que quelque chose (30 à la naissance de `cahier/6` : 9 dans `achats-et-stock.md`, 4 dans `cabinets.md`, 1 dans `caisse-et-clotures.md`, 1 dans `catalogue.md`, 4 dans `charges-et-tva.md`, 3 dans `comptes-et-equipe.md`, 6 dans `societe-et-etablissements.md`, 2 dans `CLAUDE.md`). Chaque ligne donne le fichier, la phrase mot pour mot, les règles de `cahier/2` qui la tiennent (`table.règle`, ou « aucune ») et son état. Une phrase sans règle est une correction à faire dans `cahier/2`, dans le module de son thème.
+**Section « Ce que les règles disent que la base refuse ».** Une ligne par phrase de `.claude/rules/` et de `CLAUDE.md` qui dit que la base refuse, garantit, tient ou n'accepte que quelque chose (30 à la naissance de `cahier/6` : 9 dans `achats-et-stock.md`, 4 dans `cabinets.md`, 1 dans `caisse-et-clotures.md`, 1 dans `catalogue.md`, 4 dans `charges-et-tva.md`, 3 dans `comptes-et-equipe.md`, 6 dans `societe-et-etablissements.md`, 2 dans `CLAUDE.md`, retirées le 08/12/2026 quand ses rappels sont devenus des renvois : les mêmes règles de `cahier/2` tiennent les phrases de `comptes-et-equipe.md` et de `achats-et-stock.md`). Chaque ligne donne le fichier, la phrase mot pour mot, les règles de `cahier/2` qui la tiennent (`table.règle`, ou « aucune ») et son état. Une phrase sans règle est une correction à faire dans `cahier/2`, dans le module de son thème.
 
 **Section « Écarts à corriger ».** Chaque refus de la maquette sans règle de la base ni ligne hors de la base, chaque réaction sans test du geste, chaque phrase des règles sans règle de la base et chaque classement à préciser, avec sa correction proposée ; une correction reportée à un module suivant y garde sa ligne, sous ce module.
 
@@ -972,7 +972,7 @@ Dix-neuf modules, chacun un lot autonome. Un module ne commence qu'une fois le p
    - état de la table à jour ;
    - compte des tables en tête du fichier.
 3. Relancer `generer_schema.py` et relire le diff de `base/schema.js`.
-4. Une règle légale qu'aucun fichier ne tranche reçoit une décision de Claude, écrite dans `cahier/4` avant le code (`CLAUDE.md`, « Décisions de l'éditeur »). Avant d'écrire, l'agent cherche l'entrée de `cahier/4` qui tient déjà le point (LP1 à LP3, S10 à S26, D1 à D15, EQ1 à EQ15, écrites le 08/12) : si elle le tranche, il la cite et ne la récrit pas ; si elle le tranche en partie, il complète cette entrée, sous son numéro, au lieu d'en créer une autre.
+4. Une règle légale qu'aucun fichier ne tranche reçoit une décision de Claude, écrite dans `cahier/4` avant le code (`organisation-du-travail.md`, « Règles légales et réglementaires »). Avant d'écrire, l'agent cherche l'entrée de `cahier/4` qui tient déjà le point (LP1 à LP3, S10 à S26, D1 à D15, EQ1 à EQ15, écrites le 08/12) : si elle le tranche, il la cite et ne la récrit pas ; si elle le tranche en partie, il complète cette entrée, sous son numéro, au lieu d'en créer une autre.
 5. Les règles de `.claude/rules/` ont été mises d'accord le 08/12 avec les études, les deux types, les activités et les territoires (commits `e90ce6f1`, `677ae204`, `8b367527`) : la liste « Règles à réécrire » d'un module dit ce qui manque encore ; pour tout le reste, l'agent vérifie que la règle dit ce qu'il code, mot pour mot, et n'écrit que l'écart, sans rien perdre.
 
 **Le code, dans cet ordre.**
@@ -1247,7 +1247,7 @@ Avant nettoyage : 12 unicités, 23 clés, 3 contrôles, 11 déclencheurs, tous d
 **Lectures permises** : LP-08 (quatre fonctions), LP-09, LP-59 (sans le cas du cabinet, ajouté au module 13), LP-61.
 
 **Gestes.**
-- `inscription.demander` (refus d'un SIREN déjà pris, qui ne dit rien d'autre, `CLAUDE.md`, point 2) ;
+- `inscription.demander` (refus d'un SIREN déjà pris, qui ne dit rien d'autre, `isolation-et-lectures.md`, « Unicités voulues dans tout le logiciel », détail du point 2 du protocole) ;
 - `inscription.confirmer_lien` ;
 - `verification.envoyer_courrier`, `verification.saisir_code`, `verification.deposer_piece` ;
 - `connexion.identifiant`, `connexion.deux_facteurs`, `connexion.code_de_secours` ;
@@ -1623,7 +1623,7 @@ Avant nettoyage : 30 unicités, 61 clés, 17 contrôles, 51 déclencheurs, dont 
 **Calculs** (`base/gestes/calculs.js`, codé par Opus) :
 - TVA de chaque ligne depuis son TTC, au centime le plus proche, demi-centime vers le haut ;
 - HT par différence ;
-- TVA de chaque taux, l'écart corrigé d'un centime par ligne au plus (`prix-et-tva.md`, `CLAUDE.md`) ;
+- TVA de chaque taux, l'écart corrigé d'un centime par ligne au plus (`prix-et-tva.md`) ;
 - prix unitaire HT en millionièmes d'euro ;
 - totaux en centimes entiers, additionnés depuis les montants enregistrés, jamais recalculés (S156) ;
 - clôture = somme des montants enregistrés.
@@ -2035,7 +2035,7 @@ Avant nettoyage : 21 unicités, 25 clés, 29 contrôles, 21 déclencheurs, dont 
   - CA3 propre d'un cabinet sans cabinet lié ;
   - formulaire et calendrier de la déclaration annuelle du régime simplifié agricole, et mention du remboursement forfaitaire agricole (D3, D15) ;
   - autoliquidation du bâtiment : ligne de la CA3 et code (D6) ;
-- les rappels de `CLAUDE.md` (régime des seuls établissements d'un territoire de la TVA, TGCA, arrondi de la CA3 et de l'état de la TGCA) sont à jour depuis le 08/12 : rien à proposer.
+- les rappels de `CLAUDE.md` ne sont plus que des renvois depuis le 08/12/2026 ; le régime des seuls établissements d'un territoire de la TVA, la TGCA et l'arrondi de la CA3 et de l'état de la TGCA sont dans leurs thèmes, à jour : rien à proposer.
 
 **Services simulés** : `Services.banque`.
 
@@ -2804,7 +2804,7 @@ Les fonctions comptables de `app-core.js` deviennent des actions ou des lectures
 
 ## 3. Les modèles des agents
 
-Règle de `CLAUDE.md`, point 9 :
+Règle du point 9 du protocole de rigueur, détaillée dans `organisation-du-travail.md` :
 - le développement se fait en Sonnet 5.5, effort `high` ;
 - tout ce qui touche l'argent, la TVA, la caisse sécurisée ou l'isolation, codé ou corrigé, se fait en Opus 5.5, effort `xhigh` ;
 - la revue indépendante de chaque module se fait en Opus 5.5, effort `xhigh` ;
@@ -2867,7 +2867,7 @@ Dans un module, l'agent Opus code d'abord sa part. L'agent Sonnet rebranche ensu
 
 ## 5. Les questions à l'éditeur
 
-**Aucune.** Chaque point se tranche par une règle, une étude acceptée, une décision technique ou une décision légale de Claude (`CLAUDE.md`, « Décisions de l'éditeur »). Les décisions que ce plan prend, avec leur raison :
+**Aucune.** Chaque point se tranche par une règle, une étude acceptée, une décision technique ou une décision légale de Claude (`organisation-du-travail.md`, « Règles légales et réglementaires »). Les décisions que ce plan prend, avec leur raison :
 
 | N° | Décision | Raison |
 | --- | --- | --- |

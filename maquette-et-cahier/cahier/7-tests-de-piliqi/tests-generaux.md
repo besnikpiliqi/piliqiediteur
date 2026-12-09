@@ -487,7 +487,7 @@ clé :
 - **Lot** : L01 (repris du code existant tel quel).
 - **Groupe** : aucun.
 - **Règles protégées** :
-  - `CLAUDE.md` · Aucun code, écran, mention ni règle n'attend l'avis
+  - `organisation-du-travail.md` · Aucun code, écran, mention ni règle n'attend l'avis
 - **Données de départ** : Les fichiers PHP et Markdown de `app`, `database` et `resources`, et `CLAUDE.md` ; le motif
   des formules d'attente (« confirmation de l'expert-comptable », « faire confirmer », « validée par
   l'expert-comptable », « en attente de … ») ; des témoins : « en attente de la confirmation de l'expert-comptable »,
@@ -546,6 +546,7 @@ clé :
 - **Groupe** : aucun.
 - **Règles protégées** :
   - `CLAUDE.md` · 7. Types : jamais de `@var`, `@phpstan-var` ni
+  - `developpement.md` · Types : un type se donne par le
 - **Données de départ** : fichiers d'essai dans `tests/Qualite/Temoins/` : un `@var` devant une variable locale, un
   `@phpstan-var` en ligne, un `@psalm-var` en ligne, un `@phpstan-ignore-next-line`, un `phpstan.neon` avec
   `ignoreErrors`, et un fichier conforme (`@var` devant une propriété et devant une constante, `@param`, `@return`).
@@ -581,6 +582,7 @@ clé :
 - **Règles protégées** :
   - `CLAUDE.md` · 3. Tests : Claude ne lance aucun test
   - `CLAUDE.md` · 7. Types : jamais de `@var`, `@phpstan-var` ni
+  - `developpement.md` · Types : un type se donne par le
 - **Données de départ** : un `seuils.json` de référence et des copies modifiées : un seuil de couverture d'une partie
   baissé de 0,1, un seuil de mutation baissé, le niveau de Larastan passé de 10 à 9, un chemin retiré de l'analyse,
   un `phpstan.neon` qui ne suit pas `seuils.json`.
@@ -661,6 +663,7 @@ clé :
   - `demonstration.md` · le premier lot du code supprime ce site
   - `caisse-et-clotures.md` · Mode d'entraînement de la caisse : aucun. La
   - `ecrans.md` · Ce qui n'est que de la démonstration dans
+  - `developpement.md` · Il n'y a qu'une version du logiciel ;
 - **Données de départ** : le dépôt, la base migrée, la liste des routes et des commandes.
 - **Geste** : chercher dans `config/`, `.env.example`, `app/`, `routes/`, `resources/`, `lang/`, `database/` ; lire
   `php artisan route:list --json`, `php artisan list --format=json` et `Schedule::events()`.
@@ -679,6 +682,7 @@ clé :
 - **Groupe** : aucun.
 - **Règles protégées** :
   - `CLAUDE.md` · 6. Semis : supprimé (décision de l'éditeur du
+  - `developpement.md` · Semis : le premier lot du code retire
 - **Données de départ** : le dépôt (`database/`, `app/`, `config/`, `routes/`, `tests/`, `phpunit.xml`,
   `composer.json`, `.github/workflows/`, `README.md`, `.env.example`), hors `tests/Qualite/Temoins/` et ce fichier de
   test ; les fabriques de `database/factories/` restent et ne sont pas visées.
@@ -739,6 +743,7 @@ clé :
 - **Règles protégées** :
   - `outillage.md` · Chaque test de PILIQI est décrit en entier
   - `CLAUDE.md` · 3. Tests : Claude ne lance aucun test
+  - `nouveau-piliqi.md` · Le cahier des tests (dossier `cahier/7-tests-de-piliqi/`, décision du
 - **Données de départ** : `tests/Fixtures/cahier-des-tests.json`, produit par
   `maquette/outils/registre_cahier7.py cles` (liste des entrées : fichier, méthode, lot, groupe) ; les fichiers de
   `tests/Unit`, `tests/Feature` et `tests/Browser`.
@@ -762,6 +767,7 @@ clé :
 - **Règles protégées** :
   - `outillage.md` · Chaque test de PILIQI est décrit en entier
   - `CLAUDE.md` · 4. Si un test échoue dans la CI,
+  - `nouveau-piliqi.md` · Le cahier des tests (dossier `cahier/7-tests-de-piliqi/`, décision du
 - **Données de départ** : `tests/Fixtures/cahier-des-tests.json` et `tests/Fixtures/lots-faits.json` (la liste des
   lots faits, à laquelle chaque lot ajoute son nom dans son dernier commit).
 - **Geste** : pour chaque entrée dont le lot est dans `lots-faits.json`, chercher le test dans le dépôt.
@@ -1919,6 +1925,7 @@ Chacun est écrit en L03 et couvre chaque table qu'un lot ajoute sans rien écri
   - `isolation-et-lectures.md` · Chaque société est strictement isolée des autres, et
   - `cahier/2` · RG-BD-01
   - `cahier/2` · RG-BD-08
+  - `developpement.md` · Chaque table est définie par UNE seule migration
 - **Données de départ** : la base migrée.
 - **Geste** : lister les tables (`relkind` `r` et `p`) du schéma `public` ; lire `ReglesDIsolation::PORTEES`.
 - **Résultat attendu** : chaque table de la base a une et une seule portée parmi établissement, société, dérivée,
@@ -2542,6 +2549,7 @@ Chacun est écrit en L03 et couvre chaque table qu'un lot ajoute sans rien écri
 - **Règles protégées** :
   - `CLAUDE.md` · 6. Semis : supprimé (décision de l'éditeur du
   - `cahier/2` · RG-BD-08
+  - `developpement.md` · La vérification de l'isolation de toute la base
 - **Données de départ** : `JeuDIsolation` complet (toutes les tables des lots faits, au moins une ligne chacune, dans
   A1, A2 et B1).
 - **Geste** : `php artisan app:verifier-isolation`.
@@ -2573,6 +2581,7 @@ Chacun est écrit en L03 et couvre chaque table qu'un lot ajoute sans rien écri
   - `CLAUDE.md` · 6. Semis : supprimé (décision de l'éditeur du
   - `demonstration.md` · Ce que la maquette ne prouve pas (le
   - `cahier/2` · RG-BD-08
+  - `developpement.md` · La vérification de l'isolation de toute la base
 - **Données de départ** : le jeu sain, puis un défaut planté par cas, en SQL direct sous le rôle propriétaire, gardes
   désactivées le temps de l'écriture (`SET session_replication_role = replica`) :
   - une table créée hors de `ReglesDIsolation` ;
@@ -2616,6 +2625,7 @@ Chacun est écrit en L03 et couvre chaque table qu'un lot ajoute sans rien écri
 - **Groupe** : aucun.
 - **Règles protégées** :
   - `CLAUDE.md` · 6. Semis : supprimé (décision de l'éditeur du
+  - `developpement.md` · La vérification de l'isolation de toute la base
 - **Données de départ** : le jeu sain et un défaut planté (une ligne de A1 qui vise A2) ; `Mail::fake()` ; l'adresse
   de l'éditeur dans `config('piliqi.editeur.adresse')`.
 - **Geste** : `php artisan app:verifier-isolation`.
@@ -2634,6 +2644,7 @@ Chacun est écrit en L03 et couvre chaque table qu'un lot ajoute sans rien écri
 - **Groupe** : aucun.
 - **Règles protégées** :
   - `CLAUDE.md` · 6. Semis : supprimé (décision de l'éditeur du
+  - `developpement.md` · La vérification de l'isolation de toute la base
 - **Données de départ** : `Schedule` de l'application.
 - **Geste** : chercher l'événement de `app:verifier-isolation`.
 - **Résultat attendu** : il existe, une fois par nuit, hors de 02:00 à 02:59 heure de Paris, sans condition
@@ -3331,6 +3342,7 @@ le test ; un écart fait échouer la CI et suit la règle « Écart » de 2.11.
 - **Groupe** : aucun.
 - **Règles protégées** :
   - `demonstration.md` · Ses calculs écrivent les cas de référence que
+  - `nouveau-piliqi.md` · Ses calculs écrivent un fichier de cas de
 - **Données de départ** : `tests/Fixtures/cas-de-reference-essai/valide.json`, au format de 2.11, avec un cas de chaque
   forme de valeur (centimes, dix-millièmes d'euro, taux en texte, quantité entière).
 - **Geste** : `CasDeReference::lire()` sur ce fichier, puis `CasDeReference::famille('vente')`.
@@ -3346,6 +3358,7 @@ le test ; un écart fait échouer la CI et suit la règle « Écart » de 2.11.
 - **Règles protégées** :
   - `demonstration.md` · Ses calculs écrivent les cas de référence que
   - `CLAUDE.md` · Les montants se calculent en centimes entiers, et
+  - `nouveau-piliqi.md` · Ses calculs écrivent un fichier de cas de
 - **Données de départ** : dans `tests/Fixtures/cas-de-reference-essai/`, un fichier par défaut : montant non entier
   (`9.99`), taux en nombre (`20`), famille inconnue, deux cas au même `id`, champ `attendu` absent, `origine` autre que
   `maquette` ou `regles`.
@@ -3362,6 +3375,7 @@ le test ; un écart fait échouer la CI et suit la règle « Écart » de 2.11.
 - **Règles protégées** :
   - `demonstration.md` · Ses calculs écrivent les cas de référence que
   - `demonstration.md` · Ses règles sont celles de PILIQI : chaque
+  - `nouveau-piliqi.md` · Ses calculs écrivent un fichier de cas de
 - **Données de départ** : la liste des familles de 2.11 avec le lot de chacune ; `tests/Fixtures/lots-faits.json` ; les
   deux fichiers ; `CasDeReference::SERVICES`.
 - **Geste** : pour chaque famille dont un lot est fait.

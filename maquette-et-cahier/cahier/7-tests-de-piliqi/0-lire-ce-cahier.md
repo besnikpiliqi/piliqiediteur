@@ -3,7 +3,7 @@
 8 décembre 2026
 
 Ce cahier décrit en entier, avant tout code, chaque test de PILIQI, pour qu'aucun ne s'oublie (décision de l'éditeur
-du 08/12/2026, `CLAUDE.md`, « Le nouveau PILIQI » ; `outillage.md`, « Chaque test de PILIQI est décrit en entier »).
+du 08/12/2026, `nouveau-piliqi.md`, « Le cahier des tests » ; `outillage.md`, « Chaque test de PILIQI est décrit en entier »).
 Chaque lot de `cahier/5-plan-de-construction.md` commence par écrire ses tests tels que ce cahier les décrit, puis le
 code qu'ils protègent. Un test qu'aucune entrée ne décrit ne s'écrit pas : le cahier se complète d'abord.
 
@@ -122,8 +122,9 @@ Un test qui en vérifie plusieurs cas par un fournisseur de données reste une e
 ## Le registre
 
 `registre.md` a une ligne par puce de chaque fichier de `.claude/rules/`, à tous les niveaux, et par puce de
-`CLAUDE.md` sous « Protocole de rigueur », « Produit » et « Décisions de l'éditeur ». Ses colonnes sont dites en tête
-du fichier. Il ne s'écrit pas à la main :
+`CLAUDE.md` sous « Protocole de rigueur », « Produit » et « Décisions de l'éditeur ». Les sous-dossiers de
+`.claude/rules/` ne se lisent pas : `laravel-boost/` tient les consignes qu'écrit Laravel Boost, qui ne sont pas des
+règles de l'éditeur. Ses colonnes sont dites en tête du fichier. Il ne s'écrit pas à la main :
 
 - `maquette/outils/registre_cahier7.py puces <règles> --claude <CLAUDE.md>` liste les puces et leurs extraits ;
 - `maquette/outils/registre_cahier7.py completer <règles> --claude <CLAUDE.md> --plan cahier/5-plan-de-construction.md --registre cahier/7-tests-de-piliqi/registre.md`

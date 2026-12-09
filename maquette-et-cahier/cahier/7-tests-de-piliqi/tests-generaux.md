@@ -131,7 +131,7 @@ clé :
 - **Groupe** : aucun.
 - **Règles protégées** :
   - `outillage.md` · Licence propriétaire.
-  - `outillage.md` · Extensions PHP gd, openssl, zip et pdo_pgsql, déclarées
+  - `outillage.md` · Extensions PHP gd, openssl, pdo_pgsql, sodium (signatures Ed25519
   - `outillage.md` · PHP 8.5 et PostgreSQL 18 en production, en
 - **Données de départ** : `composer.json` et `composer.lock` du dépôt.
 - **Geste** : lire les deux fichiers.

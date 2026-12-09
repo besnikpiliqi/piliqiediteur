@@ -1171,7 +1171,7 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 2 | Décisions de l'éditeur › Outillage | Tests : PHPUnit pour les tests Feature et | `tests-generaux.md` | L01 | général |
 | 2 | Décisions de l'éditeur › Outillage | Chaque test de PILIQI est décrit en entier | `tests-generaux.md` | L01 | général |
 | 2 | Décisions de l'éditeur › Outillage | Licence propriétaire. | `tests-generaux.md` | L01 | général |
-| 2 | Décisions de l'éditeur › Outillage | Extensions PHP gd, openssl, zip et pdo_pgsql, déclarées | `tests-generaux.md` | L01 | général |
+| 2 | Décisions de l'éditeur › Outillage | Extensions PHP gd, openssl, pdo_pgsql, sodium (signatures Ed25519 | `tests-generaux.md` | L01 | général |
 | 2 | Décisions de l'éditeur › Outillage | Programmes du système : qpdf, qui lit les | `tests-generaux.md` | L08 ; L87 | général |
 | 2 | Décisions de l'éditeur › Outillage | Poste de l'éditeur sous Windows (XAMPP) : aucun | `tests-generaux.md` | L01 | général |
 | 3 | Décisions de l'éditeur › Outillage | Cette règle et l'interdiction des outils Node visent | — | — | aucun test : règle de portée : elle dit seulement que la règle précédente ne vise pas la maquette |

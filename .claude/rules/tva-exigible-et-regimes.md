@@ -71,6 +71,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
 
 - Fin du régime simplifié
   - PILIQI n'offre pas le régime simplifié d'imposition, supprimé au 01/01/2027, et ne calcule jamais de CA12 ; la dernière CA12 se traite dans la comptabilité de la société ou du cabinet ; le régime simplifié agricole demeure (voir « Régime de TVA daté »).
+  - La dernière CA12 couvre 2026, du 01/01/2026, ou du jour de la création de la société s'il tombe en 2026, au 31/12/2026, ou à la veille du régime qui la suit s'il prend effet en 2026 ; la dernière CA12E couvre l'exercice ouvert en 2026 (décision de Claude).
   - Exercice civil : la dernière CA12, celle de 2026, se dépose au plus tard le 04/05/2027 ; les CA3 commencent en janvier 2027 au mensuel, au premier trimestre 2027 au trimestriel.
   - Exercice ouvert en 2026 et clos entre janvier et novembre 2027 : la société reste au régime simplifié jusqu'à cette clôture, son rythme de CA3 prenant effet au premier mois ou au premier trimestre qui la suit ; PILIQI le dit par un message de quatre dates :
     - la dernière CA12E, à déposer dans les 3 mois de la clôture ;

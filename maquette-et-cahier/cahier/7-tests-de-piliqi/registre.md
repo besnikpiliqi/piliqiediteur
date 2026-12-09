@@ -191,6 +191,7 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 2 | Décisions de l'éditeur › Cabinets d'expertise comptable | Le jour où un cabinet de ce SIREN | `module-13-cabinets.md` ; `module-14-lectures-du-cabinet.md` | L46 ; L50 | action |
 | 2 | Décisions de l'éditeur › Cabinets d'expertise comptable | L'expert-comptable entre désormais par l'espace de son cabinet, | `module-13-cabinets.md` ; `module-14-lectures-du-cabinet.md` | L46 ; L50 | action |
 | 2 | Décisions de l'éditeur › Cabinets d'expertise comptable | Le propriétaire de la société qui désigne ce | `module-13-cabinets.md` ; `module-14-lectures-du-cabinet.md` | L48 ; L50 | action |
+| 2 | Décisions de l'éditeur › Cabinets d'expertise comptable | À ce rattachement, le dossier du client dans | `module-13-cabinets.md` ; `module-14-lectures-du-cabinet.md` ; `module-16-production-comptable-1.md` | L50 ; L53 | action |
 | 2 | Décisions de l'éditeur › Cabinets d'expertise comptable | Jusque-là, le cabinet n'apprend rien des sociétés qui | `module-13-cabinets.md` ; `module-14-lectures-du-cabinet.md` | L46 ; L50 | action |
 | 2 | Décisions de l'éditeur › Cabinets d'expertise comptable | La déclaration prend fin aussi, ses comptes retirés, | `module-13-cabinets.md` ; `module-14-lectures-du-cabinet.md` | L46 ; L50 | action |
 | 2 | Décisions de l'éditeur › Cabinets d'expertise comptable | Au plus 50 invitations et demandes de lien | `module-13-cabinets.md` | L48 | action |
@@ -506,6 +507,10 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | --- | --- | --- | --- | --- | --- |
 | 1 | Décisions de l'éditeur | PILIQI tient toute la comptabilité générale de chaque | `module-11-tableaux-de-bord.md` ; `module-16-production-comptable-1.md` ; `module-17-production-comptable-2.md` | L36 ; L37 | action |
 | 1 | Décisions de l'éditeur | Le FEC de la société se produit et | `module-11-tableaux-de-bord.md` ; `module-14-lectures-du-cabinet.md` | L37 ; L49 | action |
+| 1 | Décisions de l'éditeur | Le propriétaire choisit, depuis l'espace de sa société, | `module-11-tableaux-de-bord.md` ; `module-16-production-comptable-1.md` | L53 | action |
+| 2 | Décisions de l'éditeur › Le propriétaire choisit, depuis l'espace de … | « Tenue dans PILIQI », par défaut ; | `module-11-tableaux-de-bord.md` | L53 | action |
+| 2 | Décisions de l'éditeur › Le propriétaire choisit, depuis l'espace de … | « Tenue par mon cabinet », seulement quand | `module-11-tableaux-de-bord.md` ; `module-16-production-comptable-1.md` ; `module-17-production-comptable-2.md` | L53 | action |
+| 2 | Décisions de l'éditeur › Le propriétaire choisit, depuis l'espace de … | « Tenue hors de PILIQI par mon expert-comptable | `module-11-tableaux-de-bord.md` | L53 | action |
 
 ## `comptes-et-equipe.md`
 

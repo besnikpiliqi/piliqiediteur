@@ -522,6 +522,7 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 3 | Décisions de l'éditeur › Comptes et équipe | À chaque connexion, la personne voit la date | `module-02-inscription-et-connexion.md` | L07 | action |
 | 3 | Décisions de l'éditeur › Comptes et équipe | « Se souvenir de moi » ne vaut | `module-02-inscription-et-connexion.md` | L07 | action |
 | 3 | Décisions de l'éditeur › Comptes et équipe | Double authentification : par une application d'authentification (codes | `module-02-inscription-et-connexion.md` | L07 | action, écran ou geste |
+| 3 | Décisions de l'éditeur › Comptes et équipe | « Ne plus demander le code sur cet | `module-02-inscription-et-connexion.md` | L07 | action, écran ou geste |
 | 2 | Décisions de l'éditeur › Comptes et équipe | Profil : chacun change lui-même son nom, son | `module-02-inscription-et-connexion.md` | L07 | action |
 | 3 | Décisions de l'éditeur › Comptes et équipe | La nouvelle adresse de connexion du propriétaire, comme | `module-02-inscription-et-connexion.md` | L07 | action |
 | 3 | Décisions de l'éditeur › Comptes et équipe | Personne ne change le nom ni l'adresse d'un | `module-02-inscription-et-connexion.md` | L07 | action |

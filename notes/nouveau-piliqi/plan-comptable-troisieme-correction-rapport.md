@@ -2,7 +2,11 @@
 
 Travail fait dans la copie `/tmp/claude-0/s/776445562285/scratchpad/modules-etapes/copie/maquette-et-cahier/` (branche `travail-modules-etapes`, à partir du commit `0a441796`). Aucun commit, aucun push. `CLAUDE.md`, `.claude/` et le `stash@{0}` de la copie n'ont pas été touchés : le stash est toujours là. Aucun test PHP n'a été lancé.
 
-Les numéros de ligne ci-dessous sont ceux des fichiers tels qu'ils sont maintenant. « Plan » désigne `PLAN-BASE-DANS-LE-NAVIGATEUR.md`, et `cahier/2` le dossier `cahier/2-base-de-donnees/`.
+**La partie 6, à la fin, remplace tout ce que les parties 1 à 5 disent de QE18 et de QE25** : le coordinateur les a tranchées, et elles ne sont plus des questions.
+
+**La partie 7, la dernière, ajoute LP-67 et met `rp6.md` à jour** ; sa section 7.1 dit ce qu'elle change dans les parties 1 à 6 (numéros de ligne du plan, nombre de lectures permises, choix et phrases proposés au coordinateur).
+
+Les numéros de ligne des parties 1 à 5 sont ceux du commit `bcf58751` ; ceux de la partie 6 sont ceux des fichiers tels qu'ils sont maintenant. « Plan » désigne `PLAN-BASE-DANS-LE-NAVIGATEUR.md`, et `cahier/2` le dossier `cahier/2-base-de-donnees/`.
 
 Fichiers modifiés :
 - le plan ;
@@ -648,3 +652,410 @@ Tous lancés depuis `maquette-et-cahier/`, après la dernière modification.
 | `node --test 'maquette/tests/base/*.test.js'` | 0 | 2 844 tests, 2 844 réussis, 0 échec, 0 annulé, 0 sauté |
 
 Ces sorties sont celles du dernier passage, fait après la dernière modification (le déclencheur `charges_societe_active` et la copie LP-66 dans les lots de `cahier/5`). Le `stash@{0}` de la copie est toujours là.
+
+---
+
+## 6. QE18 et QE25 tranchés
+
+Le coordinateur a tranché les deux questions (commit `99068fcb` du dépôt principal : `charges-et-tva.md` et `cabinets.md`). Je les ai appliquées dans la même copie, sans commit ni push. `CLAUDE.md`, `.claude/` et le `stash@{0}` n'ont pas été touchés : le stash est toujours là. Aucun test PHP n'a été lancé.
+
+Les numéros de ligne sont ceux des fichiers tels qu'ils sont maintenant. Le point de départ est le commit `bcf58751` (parties 1 à 5).
+
+### 6.1 Ce que cette partie remplace dans les parties 1 à 5
+
+- Partie 1, B1 : les marques « en attente » de QE18 sont retirées. La CA3 du cabinet lié a maintenant sa copie dans `ca3_societe`, et ces périodes ne bloquent plus la clôture.
+- Partie 2, ligne « Société suspendue ou résiliée » : « Nouveau crédit de départ à la levée » ne vaut plus. Après la levée, la société note les CA3 qu'elle a déposées pendant la suspension (6.3).
+- Partie 2, paragraphe « Une limite reste » : la limite est levée par QE25.
+- Partie 3 : les phrases proposées pour QE18 et QE25 sont remplacées par le texte du coordinateur. La copie se fait à l'accusé de la DGFiP, pas au dépôt.
+- Partie 4 : QE18 et QE25 ne sont plus des questions. Restent QE17 et QE19 à QE24.
+- Partie 5 : les sorties des contrôles sont remplacées par celles du 6.9.
+
+### 6.2 QE18 : la copie de la CA3 du cabinet lié
+
+La règle : à l'accusé de la DGFiP, PILIQI copie dans la société la CA3 que le cabinet lié a télétransmise pour elle. La comptabilité de la société en tire l'écriture de liquidation. La copie reste à la société à la fin du lien. Ce n'est pas un geste du cabinet.
+
+**La table `ca3_societe`** (`cahier/2-base-de-donnees/ca3_societe.md`) :
+
+| Ligne | Ce qui change |
+|---|---|
+| 8, 16, 17 | « Ce qui change », source et rôle : notes et copies. La ligne 203 de `0-index.md` et la ligne 13 de `partie-10-charges-et-tva.md` sont mises à jour avec elle. |
+| 31, 32 | `depose_le` : pour une copie, la date de dépôt écrite dans l'accusé, jamais l'instant où PILIQI le reçoit. `accuse_chemin` : le fichier de l'accusé, copié dans la société. |
+| 35, 36 | `remplace_id` vise une ligne (note ou copie). Pour une copie qui remplace une ligne, le motif est un texte de PILIQI : « CA3 télétransmise de nouveau par le cabinet lié, accusé du JJ/MM/AAAA ». `ca3_societe_correction_motivee` ne change donc pas. |
+| 37 à 39 | `saisi_par`, `saisi_par_nom` et `saisi_comme` peuvent être vides : vides pour une copie, que fait PILIQI. |
+| 40 à 43 | Nouvelles colonnes : `source` (notee ou deposee_par_le_cabinet), `lien_id`, `transmission_source_id` (pour mémoire, sans clé vers la société du cabinet, comme `documents_remis.source_id`) et `accuse_le`. |
+| 51 | Nouvelle unicité `ca3_societe_une_copie_par_transmission` : une transmission n'est copiée qu'une fois. |
+| 56 | Nouvelle clé composée (societe_id, lien_id) → liens_cabinet (societe_id, id). |
+| 66 | Nouvelle contrainte `ca3_societe_source_et_auteur`. Une note a un auteur et aucune colonne de copie. Une copie a un lien, une transmission et un instant d'accusé, et aucun auteur. `ca3_societe_auteur_connu` reste tel quel : un `saisi_comme` vide passe (logique à trois valeurs). |
+| 76 | `ca3_societe_declaration_de_son_regime` vaut pour une note comme pour une copie. |
+| 77 | `ca3_societe_note_valable` refuse une copie qui remplace une copie dont l'accusé est postérieur. Le dernier accusé gagne, quel que soit l'ordre d'arrivée. |
+| 78 | `ca3_societe_societe_active` refuse toujours toute note. Il laisse passer une copie, quel que soit l'état de la société (6.4, point 2). |
+| 79 | `ca3_societe_compte_qui_note` : pour une copie, il refuse un lien qui n'a jamais été actif. Une société qui a un cabinet lié ne note toujours pas, sauf après la levée d'une suspension (6.3). |
+| 81 à 88 | Les puces de la copie : déclencheur, ce qui est copié, transaction à part, reprise sans doublon, alerte, ordre des accusés, fin du lien, et quand une note peut remplacer une copie. La puce « attend la réponse de l'éditeur (QE18) » est retirée. |
+| 82 | L'écriture de liquidation de chaque ligne est générée dans un exercice que tient la société (tenue piliqi, ou exercice repris). Jamais dans un exercice en tenue cabinet_lie non repris : le FEC remis par le cabinet y porte déjà la liquidation. |
+| 90 | Chaque copie s'inscrit au journal d'audit de la société au nom de PILIQI. LP-64 lit les notes et les copies. |
+| 101, 102 | Contrôle de la nuit : le lien de la copie est de la même société. |
+| 108, 109 | Contrôle de la nuit : aucune copie ne remplace une copie dont l'accusé est postérieur. |
+
+Ce que fait la tâche (`declaration.accuse_recu`, origine `systeme`) :
+- Elle copie seulement à l'accusé d'acceptation. Une transmission envoyee, deposee ou rejetee ne copie rien.
+- Correspondance des données : 3310-CA3 donne ca3, 3517-AGR-SD donne ca12a, 3517-S donne ca12 ou ca12e selon la période. La ligne 27 et la TVA nette due viennent des cases 27 et 28 de `valeurs_declaration`. Les acomptes imputés d'une déclaration annuelle viennent de leurs cases, relues dans la notice au lot L60.
+- Elle travaille dans sa propre transaction, après celle qui enregistre l'accusé dans le cabinet :
+  - elle lit la transmission, sa déclaration et ses cases dans la société du cabinet, filtrées par cette société et par l'identifiant de la transmission ;
+  - elle écrit dans la société cliente du lien du dossier, filtrée par elle.
+- Elle se rejoue sans doublon. Un conflit d'unicité sur la même période se rejoue en relisant la période.
+- Un accusé antérieur à celui de la dernière copie de la période n'est pas copié. La tâche finit alors sans alerte.
+- Tout autre refus de la base lève une alerte dans l'« À faire » du propriétaire de la société et du chef de mission du dossier.
+
+**Le plan** (`PLAN-BASE-DANS-LE-NAVIGATEUR.md`) :
+
+| Ligne | Ce qui change |
+|---|---|
+| 383 | LP-64 lit les notes et les copies. Une copie montre « déposée par le cabinet lié » et l'instant de l'accusé, jamais le nom d'un compte du cabinet. |
+| 418 | LP-66 ne copie que les notes (`source` notee), jamais la copie de la CA3 d'un cabinet lié (6.4, point 5). |
+| 1996, 1999 | Module 10 : nouveaux nombres de `ca3_societe` (5 unicités, 4 clés, 9 contrôles, 7 déclencheurs dont 4 nommés). Le nettoyage cite les colonnes de la copie, mises en service au module 17. |
+| 2247 | Reprise d'un exercice : les CA3 du cabinet ont déjà leur copie, et leur écriture se génère avec l'exercice repris. La marque QE18 et « le propriétaire note chacune après la fin du lien » sont retirées. |
+| 2313 | Écriture `TV` : sa source est la note ou la copie, générée seulement dans un exercice que tient la société. « Pas d'écriture tant que l'éditeur n'a pas répondu à QE18 » est retiré. Une CA3 notée ou copiée au-delà de la borne ne génère pas d'écriture. |
+| 2437 | Test du module 11 retourné : une période déposée par le cabinet a sa copie et son écriture, et ne bloque plus la clôture. |
+| 2443 | QE18 et QE25 retirées des questions du module 11. |
+| 2900 | Module 17, copie au rattachement : seulement les notes, jamais une copie. |
+| 2972, 2973 | Module 17, gestes : `declaration.transmettre` est refusé dès la suspension de la société cliente. Nouvelle tâche `declaration.accuse_recu`, qui fait la copie. |
+| 3007, 3010 | Module 17 : tests de la copie et test en navigateur (6.5). |
+| 3790, 3818 | Partie 5 : en-tête réécrit, ligne QE18 retirée (elle était à l'ancienne ligne 3805), QE18 ajoutée aux « Questions retirées ». |
+
+**`cahier/5-plan-de-construction.md`** :
+
+| Ligne | Ce qui change |
+|---|---|
+| 1526 | L35 : « (QE18) » et « la chaîne repart d'un nouveau crédit de départ » sont retirés. La copie se fait en L60, la note après la levée en L83. |
+| 1587 | L37 : l'écriture se lit de la ligne (note ou copie). La marque « Attend le choix de l'éditeur : la CA3 déposée par le cabinet lié (QE18) », à l'ancienne ligne 1593, est retirée. |
+| 2127 | L60, part de la société : colonnes, branches des déclencheurs, tâche `declaration.accuse_recu` et ses tests. La copie au rattachement exclut la copie d'un cabinet lié précédent. |
+| 2172 | L64 : « (QE18, QE25) » est retiré. Une période sans note ni copie bloque toujours la clôture. |
+
+### 6.3 QE25 : les CA3 notées après la levée d'une suspension
+
+La règle :
+- si la suspension est levée, PILIQI reprend au mois en cours ;
+- la société note, comme une CA3 notée et même avec un cabinet lié, chaque CA3 qu'elle a déposée hors de PILIQI pendant la suspension ;
+- la dernière CA3 notée ancre la chaîne du crédit ;
+- tant que ces CA3 ne sont pas notées, la TVA de la reprise est une estimation sans crédit reporté, et l'exercice qui couvre la suspension ne se clôture pas ;
+- une société résiliée, révoquée ou close ne clôture plus d'exercice dans PILIQI.
+
+**Pourquoi une table nouvelle, `suspensions_societe`.** Pour savoir quelles CA3 sont « déposées pendant la suspension », il faut les dates de la suspension et de sa levée. Aucune table ne les garde :
+- `societes.statut` change en place ;
+- `periodes_abonnement` aussi : son `suspendu_le` n'a pas de date de levée et n'a pas d'historique.
+
+J'ai donc ajouté une table, en ajout seul hors la pose unique de la levée. C'est un ajout de structure de ma part, à valider avec la partie 1 de `cahier/2`.
+
+| Fichier, ligne | Ce qui change |
+|---|---|
+| `cahier/2-base-de-donnees/suspensions_societe.md` (nouveau, 60 lignes) | Partie 1, niveau société (`BelongsToSociete`), lot L83. Colonnes `motif`, `suspendue_le`, `levee_le`. Unicités (uuid), (societe_id, id) et une seule suspension ouverte par société. Clé `societe_id → societes`. Contraintes `suspensions_societe_motif_connu` et `suspensions_societe_levee_apres_la_suspension`. Déclencheurs `sans_suppression` et le déclencheur nommé `suspensions_societe_seule_la_levee`, comme `documents_remis_seule_la_lecture` : il fige le motif et l'instant de suspension et ne permet la levée qu'une fois, la société redevenue active. Une résiliation, une révocation ou une fermeture ne lèvent pas la suspension. Contrôle de la nuit : une société suspendue a sa suspension ouverte, une société active n'en a aucune. |
+| `0-index.md`, lignes 11, 13, 89 | Ligne de la table ; 255 lignes, 148 nouvelles ; le script lit 255 tables, 239 hors de la partie 18, et en génère 232. |
+| `partie-01-socle.md`, ligne 27 | Ligne de la table. |
+| `0-controle-verifier-isolation.md`, lignes 239, 314 | `suspensions_societe` SOCIETE 3 ; ajoutée aux « Chaînes ». |
+| `maquette/outils/verifier.py`, ligne 34 | `TABLES_ATTENDUES` = 232. |
+| `ca3_societe.md`, lignes 79 et 89 | Branche de la levée de `ca3_societe_compte_qui_note` (6.4, point 1). Pendant la suspension, toute note reste refusée par `ca3_societe_societe_active`, ligne 78. |
+| `exercices_comptables.md`, ligne 80 | `exercices_comptables_cloture_dans_l_ordre` refuse toute étape d'une société suspendue, résiliée, révoquée ou close. |
+| Plan, ligne 2071 | `ca3.noter` après la levée, avec les bornes. La chaîne ne se calcule jamais à travers la suspension. « Après la levée … nouveau crédit de départ (`credit_tva.declarer`) » et « QE25 (partie 5) » sont retirés. |
+| Plan, ligne 2116 | Tests de la note après la levée (6.5). |
+| Plan, ligne 2366 | Clôture : chaque période a sa CA3 déposée ou notée, celles de la suspension comprises. Aucune étape pour une société suspendue, résiliée, révoquée ou close. |
+| Plan, ligne 2437 | Tests de la clôture (6.5). |
+| Plan, lignes 3527 à 3588 | Module 24 : 7 tables ; `suspensions_societe` ; « 19 unicités, 15 clés, 27 contrôles, 25 déclencheurs, dont 7 nommés » ; nettoyage ; déclencheurs nommés ; gestes de suspension et de levée ; tests ; `cahier/6` et `cahier/5` à 7 tables. |
+| Plan, lignes 3790, 3818 | Ligne QE25 retirée (elle était à l'ancienne ligne 3812) ; QE25 ajoutée aux « Questions retirées ». Le module 10 n'a plus de question : « Aucune pour les modules 1 à 10 ». |
+| Plan, lignes 3892, 3906, 3909, 3911 | § 6.1 (6.7). |
+| `cahier/5`, lignes 316, 320 | 255 lignes, 148 nouvelles ; la partie 1 passe à 25 tables, `suspensions_societe` en L83. |
+| `cahier/5`, ligne 2172 | L64 : refus en base de la clôture d'une société suspendue, résiliée, révoquée ou close ; tests. |
+| `cahier/5`, lignes 2481, 2490, 2496, 2497 | L83 : entrée, ce que le lot écrit, tests, vérification de l'isolation. |
+| Plan, ligne 3638 ; `cahier/5`, L84, ligne 2515 | Module 25 : `editeur.suspendre_societe` ouvre la ligne de `suspensions_societe` (motif editeur), et `editeur.lever_suspension` la lève, dans la transaction du geste. Test en L84. |
+
+Le crédit de départ n'est plus la voie de la reprise. Il était dit en deux endroits, tous deux retirés : plan, ligne 2071, et `cahier/5`, ligne 1526. Le texte du module 24 (plan, ligne 3562) le dit maintenant.
+
+### 6.4 Choix à confirmer par le coordinateur
+
+1. **Quelles CA3 se notent avec un cabinet lié après la levée.** La règle dit « déposée hors de PILIQI pendant la suspension » ; ta consigne dit « pour les périodes de la suspension seulement ». Chacune, prise seule, laisse une période qu'on ne peut jamais déclarer. Exemple : suspension du 15/03 au 20/05, au mensuel.
+   - La CA3 de février est déposée hors de PILIQI le 19/03. Février finit avant la suspension : un test sur la période la refuse.
+   - La CA3 d'avril, période entière de la suspension, est déposée le 25/05, après la levée. Un test sur la date de dépôt la refuse, et PILIQI, qui reprend au mois en cours, ne la prépare pas.
+   - Dans les deux cas, l'exercice ne se clôturerait jamais.
+   - J'ai donc permis la note quand l'une ou l'autre condition est vraie :
+     - la date de dépôt tombe entre le jour de la suspension et le jour de la levée, bornes comprises ;
+     - ou la période finit entre le jour de la suspension et la veille de la levée, bornes comprises.
+   - La période de la reprise (mai, ici) reste au cabinet, qui la télétransmet.
+   - La règle reste dans `ca3_societe_compte_qui_note`, sans colonne de plus.
+2. **Une copie passe quel que soit l'état de la société.**
+   - La télétransmission est refusée dès la suspension, mais l'accusé d'une CA3 télétransmise juste avant peut arriver après.
+   - Si la copie était refusée, cette période ne serait jamais déclarée : déposée dans PILIQI avant la suspension, elle n'entre pas dans les CA3 à noter après la levée.
+   - La règle ne range pas la copie parmi les gestes interdits (préparer, accepter, télétransmettre, noter).
+3. **Copie et note sur la même période.**
+   - Une copie remplace la dernière ligne de sa période, note ou copie.
+   - Une note ne remplace une copie que dans une société qui n'a plus de cabinet lié.
+   - Avec un cabinet lié, même après la levée, une période qui a une copie ne se note pas.
+4. **Deux accusés de la même période.** La copie du dernier accusé gagne, dans les deux ordres d'arrivée. Un accusé plus ancien qui arrive après n'est pas copié, sans alerte. La base le garantit aussi.
+5. **LP-66 ne copie pas, dans le dossier d'un nouveau cabinet, la copie de la CA3 d'un cabinet lié précédent.**
+   - Ce n'est pas le travail de l'expert-comptable déclaré, et c'est le sens le plus sûr pour l'isolation.
+   - Le nouveau dossier a quand même les notes et les crédits de départ.
+6. **Une société suspendue ne clôture pas non plus.** Elle est en lecture seule jusqu'à la levée, comme le dit le module 24. Le refus en base couvre donc suspendue, résiliée, révoquée et close.
+7. **Un point à surveiller, sans changement de ma part.** Une copie dont l'écart avec `TvaDeLaPeriode` dépasse la borne se traite comme une note : aucune écriture, une alerte, la clôture bloquée. Avec un cabinet lié, la société ne peut pas la corriger par une note. Seule une nouvelle télétransmission du cabinet, ou une note après la fin du lien, lève le blocage. Ce cas peut arriver quand le cabinet déclare des ventes faites hors de PILIQI.
+
+### 6.5 Tests écrits
+
+**QE18**, plan, module 17, ligne 3007, et `cahier/5`, L60, ligne 2127 :
+- **la copie à l'accusé** :
+  - une CA3 acceptée est copiée avec son formulaire, sa période, sa ligne 27, sa TVA nette due, la date de dépôt de l'accusé et le fichier de l'accusé ;
+  - une CA12A est copiée avec ses acomptes imputés ;
+  - la copie déclare la période et ancre la chaîne du crédit ;
+  - son écriture est générée en tenue piliqi, aucune en tenue cabinet_lie non reprise, puis générée à la reprise ;
+  - une copie au-delà de la borne ne génère aucune écriture, lève l'alerte et bloque la clôture ;
+- **rien sans accusé** : envoyee, deposee et rejetee ne copient rien, et la période reste sans CA3 ;
+- **refusés en base** :
+  - une copie sans lien, sans transmission ou sans instant d'accusé ;
+  - une copie avec un auteur, une note sans auteur ;
+  - une copie d'un lien jamais actif ;
+  - une note d'une période copiée tant que le lien est actif ;
+  - une copie qui remplacerait une copie d'accusé postérieur ;
+- **isolation** :
+  - la copie ne s'écrit que dans la société cliente du lien, jamais dans le cabinet ni dans une autre société ;
+  - une copie qui citerait le lien d'une autre société est refusée par la clé composée ;
+  - LP-64 la lit par qui voit la TVA, jamais un administrateur sans la TVA ni un compte du cabinet depuis l'espace de la société ;
+  - LP-66 ne la recopie pas ;
+- **état de la société** : un accusé reçu après la suspension est copié ; une télétransmission après la suspension est refusée ;
+- **fin du lien** : la copie reste et LP-64 la lit ; une note qui la corrige, avec un motif, est permise ;
+- **même accusé reçu deux fois** : une seule copie ;
+- **concurrence** (groupe `concurrence`) : deux accusés de la même période (10/06 et 12/06) traités ensemble, puis dans un ordre, puis dans l'autre. À la fin, la copie du 12/06 est la dernière ligne de la période, sans alerte ;
+- **navigateur** : la CA3 télétransmise, son accusé, puis sa copie sur la page TVA, marquée « déposée par le cabinet lié » ;
+- **module 11** (plan, ligne 2437) : la période déposée par le cabinet ne bloque plus la clôture.
+
+**QE25**, plan, module 10, ligne 2116 ; module 24, ligne 3582 ; `cahier/5`, L83, ligne 2496 :
+- **la note après la levée**, société au mensuel avec un cabinet lié, suspendue le 15/03 et réactivée le 20/05 :
+  - toute note est refusée avant la levée, même pour janvier ;
+  - par la date de dépôt : la CA3 de février déposée le 14/03 est refusée, le 15/03 et le 20/05 permises, le 21/05 refusée ;
+  - par la période : la CA3 d'avril déposée le 25/05 est permise ;
+  - borne basse de la période : suspendue le 31/03, mars déposé après la levée est permis ; suspendue le 01/04, il est refusé ;
+  - borne haute de la période : réactivée le 01/05, avril est permis ; réactivée le 30/04, il est refusé ;
+  - une période qui a une copie du cabinet : note refusée ;
+  - une société sans cabinet lié note toute période ;
+  - une société suspendue puis résiliée : aucune note ;
+- **isolation** : la suspension levée d'une autre société n'ouvre aucune note ;
+- **chaîne du crédit** :
+  - février noté avec 500 € de ligne 27, mars et avril non notés : la TVA de mai est une estimation sans crédit reporté ;
+  - avril noté avec 1 200 € : mai reporte 1 200 € ;
+- **concurrence** : deux notes de la même période lancées ensemble, une seule passe ;
+- **`suspensions_societe`** :
+  - la suspension s'ouvre au geste qui suspend ;
+  - une seconde suspension ouverte est refusée, une suspension d'une société non suspendue aussi ;
+  - la levée est posée par la réactivation ; une levée avant que la société soit active est refusée ;
+  - une levée, un motif ou un instant changé est refusé, une ligne effacée aussi, une levée qui n'est pas après la suspension aussi ;
+  - la suspension d'une société résiliée reste ouverte ;
+  - le contrôle de la nuit relève une société suspendue sans suspension ouverte et une société active avec une suspension ouverte ;
+  - deux suspensions lancées ensemble : une seule s'ouvre ;
+- **la clôture** (plan, ligne 2437 ; `cahier/5`, L64, ligne 2172) :
+  - un exercice qui couvre une suspension levée est refusé tant qu'une période de la suspension n'a pas de CA3, puis permis après sa note ;
+  - une société résiliée, révoquée, close, puis suspendue : chaque étape est refusée en base, tout le reste levé ;
+  - la même société réactivée : la clôture est permise.
+
+### 6.6 Corrigé en chemin
+
+- **`0-controle-verifier-isolation.md`, ligne 108** : `charges` passe de 6 à 7 déclencheurs. C'est une correction de mon propre commit `bcf58751` : j'y avais ajouté `charges_societe_active` sans mettre ce compte à jour. Ce n'est pas lié à QE18 ni à QE25.
+- **Personne ne suspend une société avant L83.** J'ai vérifié que les commandes `editeur:*` gardées par L01, L09, L26 et L46 n'écrivent jamais `societes.statut` à « suspendue » :
+  - `cahier/8-reprise-du-code-existant/0-liste-de-reference.txt`, lignes 11 à 27 ;
+  - le code actuel, `app/Console/Commands/Editeur/` ; `StatutSociete::Suspendue` n'y est que lu.
+  - La suspension n'existe donc qu'à partir de L83 (abonnement) et de L84 (éditeur). `suspensions_societe` naît en L83, et aucune société déjà suspendue n'est à reprendre dans la table.
+- **Plan, module 24, ligne 3535** : le texte disait « 21 déclencheurs, dont 5 nommés », alors que `cahier/2` et le § 6.1 en comptaient déjà 22 (6). Le sixième, `lignes_facture_editeur_taux_du_territoire_du_siege`, manquait à la liste des déclencheurs nommés à écrire (ligne 3542). Avec `suspensions_societe`, le compte est maintenant 25 (7).
+
+### 6.7 Nombres recomptés
+
+`scripts4/compte4.py`, par rapport à `bcf58751` (unicités, clés, contrôles, déclencheurs, nommés) :
+- `ca3_societe` : (4, 3, 8, 7, 4) devient (5, 4, 9, 7, 4) ;
+- `suspensions_societe` : nouvelle, (3, 1, 2, 3, 1).
+
+Le § 6.1 du plan est recalculé par script sur ses 26 lignes :
+
+| Ligne | Avant | Maintenant |
+|---|---|---|
+| Module 10 | 10, 25, 28, 37, 29 (17) | 10, 26, 29, 38, 29 (17) |
+| Module 24 | 6, 16, 14, 25, 22 (6) | 7, 19, 15, 27, 25 (7) |
+| Total | 231, 410, 779, 336, 481 (189) | 232, 414, 781, 339, 484 (190) |
+
+La phrase qui suit le tableau dit 232 tables et 2 018 règles.
+
+Trouvé, hors du travail demandé, non corrigé : le plan dit que ces nombres sont calculés sur `cahier/2`. Or un recomptage direct des 232 tables générées donne 417 unicités, 772 clés, 359 contrôles et 506 déclencheurs (209 nommés). Le § 6.1 donne 414, 781, 339 et 484 (190). L'écart existait déjà avant ce travail (413, 770, 356 et 503 (208) contre 410, 779, 336 et 481 (189)). Mes ajouts font bouger les deux côtés des mêmes nombres. « Recalculé » veut donc dire ici : les sommes des lignes du § 6.1, pas un accord avec `cahier/2`.
+
+### 6.8 Proposé au coordinateur : `isolation-et-lectures.md`
+
+Je ne touche pas à `.claude/`. Deux lignes y manquent pour la copie.
+
+- **Ligne 65**, à remplacer :
+  > les CA3 de la société, notées par elle ou copiées à l'accusé de la CA3 que le cabinet lié a télétransmise pour elle, données de la société, lues dans son espace par qui y voit sa TVA (voir « Charges et TVA ») ;
+- **Sous « Liens entre cabinets et sociétés »**, à ajouter :
+  > à l'accusé de la DGFiP d'une CA3 que le cabinet lié a télétransmise pour un client, la transmission, sa déclaration et ses cases (période, ligne 27, TVA nette due, acomptes imputés, date de dépôt, accusé), lues dans le cabinet, filtrées par lui et par la transmission, et copiées dans la société cliente du lien, depuis son contexte, par une tâche de PILIQI, jamais par un geste du cabinet ;
+
+`suspensions_societe` ne se lit que dans sa société : rien à ajouter pour elle.
+
+### 6.9 Sorties des contrôles
+
+Tous lancés depuis `maquette-et-cahier/`, après la dernière modification. Journaux complets dans `/tmp/claude-0/s/776445562285/scratchpad/modules-etapes/qe-controles/`.
+
+| Contrôle | Code de retour | Sortie |
+|---|---|---|
+| `python3 -B maquette/outils/generer_schema.py cahier/2-base-de-donnees maquette/demo/base/schema.js` | 0 | « 255 tables lues, 239 hors partie 18, 232 générées (6 techniques de la partie 17 écartées … ; 1 supprimée écartée : controles_livre_cabinet) » ; `schema.js` de 541 565 octets |
+| `python3 -B maquette/demo/build.py` | 0 | `piliqi-demo.html`, 3 468 090 octets |
+| `python3 -B maquette/demo/build.py --publique` | 0 | `piliqi-demo-publique.html`, 3 468 089 octets |
+| `python3 -B maquette/outils/verifier.py` | 0 | 28 lignes, toutes des notes (C8 : 1, C11 : 1, C16 : 26), aucune erreur |
+| `node --test 'maquette/tests/base/*.test.js'` | 0 | 2 844 tests, 2 844 réussis, 0 échec, 0 annulé, 0 sauté |
+
+Fichiers changés depuis `bcf58751` :
+- le plan ;
+- `cahier/5-plan-de-construction.md` ;
+- dans `cahier/2` :
+  - `ca3_societe.md` ;
+  - `suspensions_societe.md` (nouveau) ;
+  - `0-index.md` ;
+  - `0-controle-verifier-isolation.md` ;
+  - `partie-01-socle.md` ;
+  - `partie-10-charges-et-tva.md` ;
+  - `exercices_comptables.md` ;
+- `maquette/outils/verifier.py` ;
+- trois fichiers régénérés : `schema.js`, `piliqi-demo.html` et `piliqi-demo-publique.html`.
+
+---
+
+## 7. LP-67 et la mise à jour de `rp6.md`
+
+Le coordinateur a écrit les règles d'isolation (commit `a6594f62` du dépôt principal) et accepté le choix 1 de QE25. J'ai travaillé dans la même copie, sans commit ni push. `CLAUDE.md`, `.claude/` et le `stash@{0}` n'ont pas été touchés : le stash est toujours là (`stash@{0}: On travail-modules-etapes: travail-modules-etapes`). Aucun test PHP n'a été lancé.
+
+Les numéros de ligne de cette partie sont ceux des fichiers tels qu'ils sont maintenant.
+
+### 7.1 Ce qui change dans les parties 1 à 6
+
+- **Numéros de ligne du plan.** Deux lignes sont ajoutées au plan : la ligne LP-67 de la table 1.7 (ligne 419) et la puce LP-67 des lectures permises du module 17 (ligne 2967). Un numéro du plan cité dans la partie 6 :
+  - jusqu'à 418, ne change pas ;
+  - de 419 à 2965, augmente de 1 (par exemple, les gestes `ca3.noter` et `ca3.corriger` passent de 2071 à 2072, leurs tests de 2116 à 2117) ;
+  - à partir de 2966, augmente de 2 (par exemple, `declaration.accuse_recu` passe de 2973 à 2975, les tests de la copie de 3007 à 3009).
+- **Nombre de lectures permises.** La partie 1 (« Ce que j'ai trouvé et corrigé en chemin ») dit « Le nombre de lectures permises ne change pas : 66 ». C'est maintenant 67, avec LP-67.
+- **Choix 1 de 6.4 : accepté.** `charges-et-tva.md` dit maintenant « chaque CA3 qu'elle a déposée hors de PILIQI pendant la suspension, ou pour une période finie pendant elle ». Le plan, `cahier/5` et `cahier/2` disent la même chose (7.4). Il n'est plus à confirmer.
+- **6.8 : écrit.** Le coordinateur a remplacé la ligne 65 de `isolation-et-lectures.md` et ajouté la nouvelle lecture sous « Liens entre cabinets et sociétés » (commit `a6594f62`) ; il a aussi complété LP-37. Plus rien n'attend le coordinateur dans cette règle, hors la phrase de QE17, qui attend l'éditeur (partie 3).
+
+### 7.2 LP-67 dans le plan, `cahier/5` et `cahier/2`
+
+La nouvelle entrée de la règle est la 67e entrée feuille, rangée juste après la copie au rattachement (LP-66). Elle prend le numéro LP-67, puisque le numéro d'une entrée ne change jamais.
+
+Plan :
+- ligne 419, la ligne LP-67 de la table 1.7, entre LP-66 et LP-56 :
+  > | LP-67 | `LP.ca3DuCabinetACopier()` | À l'accusé de la DGFiP d'une CA3 que le cabinet lié a télétransmise pour un client, par la tâche `declaration.accuse_recu` (origine systeme, lot L60), jamais par un geste du cabinet : la transmission (`transmissions_edi`), sa déclaration (`declarations_fiscales`) et ses cases (`valeurs_declaration` : période, ligne 27, TVA nette due, acomptes imputés, date de dépôt, accusé), lues dans le cabinet, filtrées par lui et par la transmission, et copiées dans la société cliente du lien (`ca3_societe`, `source` deposee_par_le_cabinet), depuis son contexte. | 17 |
+- ligne 399, LP-37 : « , dont les dates et la tenue de chaque exercice qu'il lui confie » ajouté après « les autorisations qu'il accorde au cabinet », comme dans la règle ;
+- ligne 2229 (module 11, « Tenue par mon cabinet ») : « phrase de la règle à compléter par le coordinateur » devient « phrase de la règle complétée par le coordinateur le 09/12/2026 », avec la phrase ;
+- ligne 68 (fichiers) : « LP-01 à LP-67 » ;
+- ligne 355 (numérotation) : LP-67 est l'entrée ajoutée le 09/12/2026 juste après LP-66, rangée entre LP-66 et LP-56 ;
+- ligne 2967 (module 17, lectures permises) : une puce LP-67 ;
+- renvois depuis chaque endroit qui décrit la copie à l'accusé :
+  - ligne 2975, geste `declaration.accuse_recu` : « la tâche lit, par LP-67 seule, la société du cabinet… » ;
+  - ligne 3009, tests du module 17 : « (LP-67 ; QE18 tranchée ; L60) », et un test d'isolation de LP-67 : elle ne rend que la période, la ligne 27, la TVA nette due, les acomptes imputés, la date de dépôt et l'accusé de la transmission traitée, filtrés par le cabinet qui l'a envoyée et par elle, jamais une transmission d'un autre cabinet ni d'un autre dossier, et aucun geste du cabinet ne l'appelle : appelée hors de la tâche `declaration.accuse_recu` (origine systeme), elle lève `Introuvable` ;
+  - ligne 383 (LP-64), ligne 2248 (reprise, déclarations de TVA) et ligne 2314 (inventaire des écritures, journal `TV`) : « LP-67 » ajouté là où elles citent la copie ;
+- § 6.5, ligne 4017 : « 67 lectures, LP-01 à LP-67 » ; ligne 4034 : `| 17 | 2 | LP-41, LP-67 |`.
+
+`cahier/5`, L60, ligne 2127 :
+- la tâche « lit, par LP-67 seule (`isolation-et-lectures.md`, « Liens entre cabinets et sociétés »), la transmission… » ;
+- le même test d'isolation de LP-67 dans la liste des tests.
+
+`cahier/2/ca3_societe.md`, ligne 83 : la tâche copie la CA3 « par LP-67 (`isolation-et-lectures.md`, « Liens entre cabinets et sociétés ») ».
+
+La fonction `LP.ca3DuCabinetACopier()` n'est pas écrite : elle est du module 17, pas encore livré (`MODULE_ATTEINT = 1`), et C10 ne la demande pas encore.
+
+### 7.3 `verifier.py` et son test
+
+- `maquette/outils/verifier.py`, ligne 40 : `LECTURES_PERMISES_DE_LA_REGLE = 67`.
+- `maquette/tests/base/verifier.test.js`, test de C10 (ligne 178), messages attendus :
+  - ligne 211, une ligne de la table en moins : « a 66 lignes ; la règle isolation-et-lectures.md en a 67 » ;
+  - ligne 214, compte faux : « a 67 lignes ; la règle isolation-et-lectures.md en a 66 » ;
+  - ligne 215, compte faux : « (verifier.py en attend 66) ».
+
+### 7.4 QE25 : la phrase de la règle partout
+
+La note après la levée dit maintenant, à chaque endroit, « déposée hors de PILIQI pendant la suspension, ou pour une période finie pendant elle » :
+- plan, ligne 2072 (module 10, gestes `ca3.noter` et `ca3.corriger`), avant la définition exacte, qui ne change pas : une date de dépôt entre le jour de la suspension et le jour de la levée, ou une période qui finit entre le jour de la suspension et la veille de la levée, bornes comprises ;
+- plan, ligne 3564 (module 25, suspension et résiliation) ;
+- plan, ligne 3820 (partie 5, questions retirées, QE25) ;
+- `cahier/5`, L83, ligne 2490 ;
+- `cahier/2/ca3_societe.md`, ligne 79 (phrase de `ca3_societe_compte_qui_note`) et ligne 89 ;
+- `cahier/2/suspensions_societe.md`, ligne 46.
+
+Les tests (plan, ligne 2117) couvraient déjà les deux conditions et ne changent pas.
+
+### 7.5 `rp6.md`
+
+Fichier : `/tmp/claude-0/s/776445562285/scratchpad/modules-etapes/rp6.md`. La version de la seconde correction est gardée dans `/tmp/claude-0/s/776445562285/scratchpad/modules-etapes/rp6.seconde-correction.md`.
+
+Il dit maintenant ce que dit le plan (module 11, seconde partie), dans la même forme : des puces courtes de règle, et chaque proposition en attente de l'éditeur dans la partie « À écrire après la réponse de l'éditeur ».
+
+Ce qui est ajouté ou changé dans le texte de règle :
+- **Comptes du PCG 2026** : la version consolidée au 1er janvier 2026 ; jamais un compte absent du PCG 2026 (ni `4287`, `4387`, `4486`, `4487`, `4687`) ; les comptes de chaque type d'inventaire, ceux du PCG 2026 ; les subdivisions `4672`, `4673` et `4681` ; les comptes des achats (`608`, `447`, `656` et `756`).
+- **Stocks** : la ligne `37` proposée pour chaque établissement qui a suivi un stock, fermé ou cédé compris ; la clôture refusée tant qu'un compte de stock a un solde sans ligne validée. Les stocks `31` à `35` sont dans la partie en attente (QE21).
+- **Base des charges constatées d'avance** : le hors-taxe plus la TVA non déductible, pour la facture non parvenue, l'avoir à recevoir et la charge constatée d'avance ; seule la TVA déductible en `44586`.
+- **Avoirs à recevoir et à établir** (`4098`, `4198`) parmi les travaux d'inventaire et les écritures « à extourner ».
+- **Clôture sans à-nouveaux** : refusée, sauf après une clôture dans PILIQI ou pour le premier exercice déclaré sans comptabilité antérieure.
+- **Rapprochement d'une balance saisie** : les soldes que PILIQI propose (`411`, `4117`, `44585…`, `4191`, `401`, `530`), la validation refusée tant que l'un diffère, la différence en `471`.
+- **FEC remis et reprise** : jamais de FEC remis pour un exercice repris, refusé en base ; la reprise jamais une fois le FEC remis ; depuis un FEC remis, PILIQI propose l'inverse des écritures de rattachement du dernier jour.
+- **Annulation** : une écriture déjà extournée ne l'est pas une seconde fois à la clôture. L'annulation de tout le stock ensemble est dans la partie en attente (QE23).
+- **Provision à zéro** : dans la partie en attente (QE22).
+- **CA3 copiée à l'accusé** : la copie par PILIQI, son écriture comme une note, aucune dans un exercice tenu par le cabinet sauf après sa reprise. La reprise ne demande plus au propriétaire de noter les CA3 que le cabinet a déposées : elles sont déjà copiées.
+- **CA3 notées après une suspension** : la phrase de la règle, avec « ou pour une période finie pendant elle » ; l'exercice qui couvre la suspension ne se clôture qu'ensuite.
+- **Refus de clôture** d'une société suspendue, résiliée, révoquée ou close, aussi en base.
+- **Stock lu par le cabinet** : sans case, à la date de clôture, sans jamais compter ni changer le stock ; aucun état du stock déposé par le propriétaire.
+- En chemin, alignés sur le plan :
+  - le libellé « Cession d'un bien d'investissement de la société » (M5), dans le texte et dans QE14 ;
+  - « autre que ses à-nouveaux et leurs extournes » pour le passage depuis la tenue dans PILIQI ;
+  - une ligne de cession ne sert qu'à une sortie, et son avoir débite `757` ;
+  - la liquidation datée de son dépôt, et une déclaration qui en remplace une autre extourne l'écriture remplacée ;
+  - une provision venue d'à-nouveaux extérieurs ne dépasse pas le solde de son compte dans les à-nouveaux.
+- **« Autres phrases de règle » retirée** : LP-37 est écrit, et la phrase « C10 reste à 66 » était devenue fausse.
+
+Partie « À écrire après la réponse de l'éditeur » : QE8 (« aucun autre compte », qui est sa proposition, y passe), QE14, QE15, QE16, QE19, QE20, QE21, QE22, QE23 et QE24, chacune avec sa phrase. Une ligne dit que QE17 va dans `cabinets.md` et `isolation-et-lectures.md`, pas dans ce fichier.
+
+Taille. Sans locale UTF-8, `wc -m` compte des octets : c'est ce que disait la version précédente (« 2 649 »). Mesures du résultat, `comptabilite.md` du dépôt principal suivi d'une ligne vide et du texte entre les deux `---` (fichiers dans `qe-controles/` : `rp6-bloc.md`, `comptabilite-avec-rp6.md`) :
+
+| Fichier | `LC_ALL=C.UTF-8 wc -m` (caractères) | `wc -m` sans locale (octets) |
+|---|---|---|
+| `comptabilite.md` aujourd'hui | 2 562 | 2 649 |
+| texte de `rp6.md` | 17 822 | 18 483 |
+| `comptabilite.md` avec ce texte | 20 385 | 21 133 |
+
+Les deux comptes restent sous 40 000.
+
+Trouvé, non corrigé : l'introduction de la partie 5 du plan (ligne 3792) dit que les propositions de QE17 et QE19 à QE24 sont « appliquées en attendant la réponse ». Ce n'est pas vrai pour QE24, dont la ligne dit « non appliqué », ni pour QE19 et QE20, qu'aucun texte de module ne reprend. Je n'ai pas tranché s'il faut les appliquer ; `rp6.md` dit l'état réel.
+
+### 7.6 Sorties des contrôles
+
+Tous lancés depuis `maquette-et-cahier/`, après la dernière modification. Journaux dans `/tmp/claude-0/s/776445562285/scratchpad/modules-etapes/qe-controles/` (fichiers `p7-*.log` et `lp67-essais-c10.log`).
+
+| Contrôle | Code de retour | Sortie |
+|---|---|---|
+| `python3 -B maquette/outils/generer_schema.py cahier/2-base-de-donnees maquette/demo/base/schema.js` | 0 | « 255 tables lues, 239 hors partie 18, 232 générées … » ; `schema.js` de 541 565 octets (seule son empreinte `version` change, à cause du texte de `ca3_societe.md` et `suspensions_societe.md`) |
+| `python3 -B maquette/demo/build.py` | 1 | s'arrête sur C10 seul (« la règle isolation-et-lectures.md a maintenant 66 entrées feuilles de lectures permises (verifier.py en attend 67) ») et n'écrit rien |
+| `python3 -B maquette/demo/build.py --publique` | 1 | même arrêt, sur C10 seul |
+| `python3 -B maquette/outils/verifier.py` | 1 | C10 seul en échec, même message ; 28 notes, les mêmes qu'avant |
+| `node --test 'maquette/tests/base/*.test.js'` | 1 | 2 844 tests, 2 843 réussis, 1 échec : le test de C10 (`verifier.test.js`, ligne 178), à sa première assertion (`telle_quelle`), pour la même cause |
+
+**C10 est le seul échec**, comme prévu : la copie de `.claude/rules/isolation-et-lectures.md` a encore 66 entrées, celle du dépôt principal en a 67.
+
+Preuve que tout passe avec la règle du dépôt principal, lue sans rien changer dans `.claude/` :
+- `verifier.verifier()`, avec le seul chemin de `isolation-et-lectures.md` pointé sur `/home/user/piliqiediteur/.claude/rules/isolation-et-lectures.md` : code 0, aucun échec, les 28 mêmes notes (`p7-verifier-regle-principale.log`) ; la règle compte 67 entrées feuilles.
+- Les deux pages, construites de la même façon par `/tmp/claude-0/s/776445562285/scratchpad/modules-etapes/outils-lp67/construire_avec_la_regle_principale.py` (il lance `build.py` de la copie, avec ce seul chemin changé) : code 0 ; `piliqi-demo.html` de 3 468 090 octets, `piliqi-demo-publique.html` de 3 468 089 octets. Ce sont les deux pages qui sont dans la copie maintenant, avec le nouveau `schema.js`.
+- Les cinq essais du test Node de C10, rejoués en Python avec cette règle par `/tmp/claude-0/s/776445562285/scratchpad/modules-etapes/outils-lp67/essais_c10.py` : ses six assertions sont vraies (« telle quelle » sans échec ; ligne en moins, « a 66 lignes … en a 67 » ; ligne en double ; marque doublée ; compte faux, « a 67 lignes … en a 66 » et « en attend 66 ») (`lp67-essais-c10.log`).
+
+Trouvé à la fusion, hors du travail demandé, non corrigé : C16 (le registre des règles, `cahier/7-tests-de-piliqi/registre.md`). Avec tout `.claude/rules/` et `CLAUDE.md` du dépôt principal (et non plus la seule règle d'isolation), `verifier.verifier()` ne trouve plus d'échec de C10, mais 213 échecs de C16 (`p7-verifier-regles-principales.log`) :
+- 118 puces des règles du dépôt principal n'ont pas leur ligne dans le registre, dont 48 de `inscription-et-verification.md`, 10 de `paiements-et-avoirs.md`, 9 de `documents-de-vente.md`, 7 de `achats-et-stock.md` et 7 de `territoires-et-ventes-hors-de-france.md` ;
+- 95 extraits du registre ne désignent plus aucune puce, la règle ayant changé.
+
+Ce sont les règles écrites depuis la base de la copie (règles G, QE18, QE25, nouveau fichier d'inscription…). Ce travail en touche trois :
+- `isolation-et-lectures.md`, ligne 65 (LP-64 réécrite) : l'extrait de la ligne 993 du registre (« les CA3 notées par la société, données de ») ne désigne plus rien, et la nouvelle puce n'a pas de ligne ; à faire : la ligne 993 avec l'extrait de la nouvelle puce, `module-10-charges-et-tva.md` ; `module-17-production-comptable-2.md`, L35 ; L60, action ;
+- `isolation-et-lectures.md`, ligne 110 (LP-67) : une ligne de niveau 3 à ajouter après la ligne 1037 (copie au rattachement), `module-17-production-comptable-2.md`, L60, action ;
+- `charges-et-tva.md`, lignes 42, 98, 114 et 123 (QE18 et QE25) et `cabinets.md`, ligne 18 : leurs lignes à ajouter, et les extraits des lignes 400 et 456 du registre à refaire.
+
+Je ne l'ai pas fait : les extraits se recopient par `maquette/outils/registre_cahier7.py`, jamais à la main, depuis les règles de la copie, qui sont encore les anciennes ; changer le registre maintenant ferait échouer C16 dans la copie. C'est à faire à la fusion, une fois les règles recopiées. Les commandes du tableau ne passeront donc telles quelles qu'après la recopie des règles et la mise à jour du registre.
+
+Fichiers changés dans cette partie :
+- le plan ;
+- `cahier/5-plan-de-construction.md` ;
+- `cahier/2/ca3_societe.md` et `cahier/2/suspensions_societe.md` ;
+- `maquette/outils/verifier.py` ;
+- `maquette/tests/base/verifier.test.js` ;
+- trois fichiers régénérés : `schema.js`, `piliqi-demo.html` et `piliqi-demo-publique.html` ;
+- hors de la copie : `rp6.md` et ce rapport.

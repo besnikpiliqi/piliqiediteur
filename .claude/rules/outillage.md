@@ -30,7 +30,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Tests : PHPUnit pour les tests Feature et Unit, Pest seulement pour les tests en navigateur, tous sous Chromium, plus un petit groupe sous Firefox et WebKit, dans la CI.
   - Chaque test de PILIQI est décrit en entier dans le cahier des tests (`cahier/7-tests-de-piliqi/`) avant d'être écrit (décision du 08/12/2026) ; chaque lot écrit d'abord ses tests tels que ce cahier les décrit, puis le code qu'ils protègent.
   - Licence propriétaire.
-  - Extensions PHP gd, openssl, zip et pdo_pgsql, déclarées dans composer.json.
+  - Extensions PHP gd, openssl, pdo_pgsql, sodium (signatures Ed25519 des journaux chaînés) et zip, déclarées dans composer.json.
   - Programmes du système : qpdf, qui lit les PDF reçus (son absence se dit d'entrée, avec QPDF_BINAIRE à écrire, à `caisse:diagnostiquer`), et ClamAV en production.
   - Poste de l'éditeur sous Windows (XAMPP) : aucun code ni aucune commande n'y exige un programme Unix (`cp`, `sh`).
     - Cette règle et l'interdiction des outils Node visent PILIQI, pas la maquette, qui se construit et se teste sur la machine de Claude.

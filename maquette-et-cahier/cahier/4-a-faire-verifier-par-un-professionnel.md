@@ -1879,6 +1879,34 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 08/12/2026 (relecture de la TVA). La CA3 propre d'un cabinet reste notée ; un dossier interne serait un choix de produit, que l'éditeur peut demander plus tard. Maquette à mettre à jour (page TVA sans cabinet lié : CA3 notées de l'année et bouton qui en note une). Réponse d'un professionnel : en attente.
 
+## R5 · Adresse d'un établissement en diffusion partielle
+
+**Question.** Le répertoire Sirene ne diffuse, d'un établissement en diffusion partielle, que sa commune et son code d'activité. Faut-il exiger sa voie et son code postal à sa création dans PILIQI ?
+
+**Décision de Claude : oui.** La voie et le code postal sont obligatoires, le complément facultatif ; le code postal doit être dans le territoire de la commune lue au répertoire.
+
+**Pourquoi**
+
+- Toute facture porte le nom complet et l'adresse du vendeur (CGI, annexe II, art. 242 nonies A, I, 1° ; BOI-TVA-DECLA-30-20-20-10) : sans voie ni code postal, ses documents de vente n'auraient pas d'adresse.
+- La diffusion partielle cache l'adresse au public, pas à l'entreprise elle-même, qui la connaît et la saisit.
+
+**Ce que PILIQI fait**
+
+1. À la création d'un établissement en diffusion partielle, sa voie et son code postal se tapent et sont obligatoires ; la création est refusée sans eux, avec un message qui le dit.
+2. Ils se modifient ensuite sur sa fiche, toujours obligatoires ; sa commune et sa ville ne changent qu'avec son SIRET.
+3. Le courrier recommandé de la vérification part toujours à l'adresse lue au registre national des entreprises, jamais à l'adresse tapée.
+4. Règle : `societe-et-etablissements.md` (« À la création, PILIQI propose la liste des établissements actifs… »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- L'adresse de l'établissement qui vend suffit-elle, ou faut-il aussi celle du siège ? Le BOFiP admet l'adresse ou le lieu du siège ; PILIQI imprime l'adresse de l'établissement, et le siège dans les mentions de la société.
+
+**Questions au professionnel**
+
+- L'adresse tapée d'un établissement en diffusion partielle convient-elle pour ses factures, sans autre justificatif ?
+
+**État.** Décision prise le 09/12/2026 (second contrôle de la correction 3 du module 1). Maquette à mettre à jour (création et fiche d'un établissement en diffusion partielle) ; réponse en attente.
+
 ## Tableau récapitulatif
 
 Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire qu'aucun professionnel n'a encore répondu ; la décision s'applique déjà.
@@ -1939,3 +1967,4 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R2 | Détaxe : régularisation au visa | Au visa noté, la vente devient une exportation exonérée, régularisée sur la déclaration de la période du visa | `territoires-et-ventes-hors-de-france.md`, `tva-exigible-et-regimes.md` | Décision prise le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R3 | Clôtures du mois et de l'exercice, grands totaux | Clôture signée de chaque mois et de chaque exercice ; grands totaux perpétuels, chacun à part | `caisse-et-clotures.md` | Décision prise le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R4 | CA3 déposées hors de PILIQI | Une société sans cabinet lié, un cabinet pour sa propre TVA compris, note chaque CA3 déposée, qui ancre la chaîne du crédit | `charges-et-tva.md`, `tva-exigible-et-regimes.md` | Décision prise le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| R5 | Adresse d'un établissement en diffusion partielle | Voie et code postal obligatoires à la création et sur la fiche, le complément facultatif ; le recommandé part à l'adresse du registre national des entreprises | `societe-et-etablissements.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |

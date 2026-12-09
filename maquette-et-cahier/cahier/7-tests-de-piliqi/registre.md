@@ -560,6 +560,7 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 3 | Décisions de l'éditeur › Comptes et équipe | Il ne nomme et ne retire les responsables | `module-01-socle.md` | L04 ; L12 | action |
 | 4 | Décisions de l'éditeur › Comptes et équipe | Le propriétaire est prévenu de chaque compte qu'il | `module-01-socle.md` | L04 ; L12 | action |
 | 4 | Décisions de l'éditeur › Comptes et équipe | Sa nomination prend effet aussitôt ; le propriétaire | `module-01-socle.md` | L04 ; L12 | action |
+| 5 | Décisions de l'éditeur › Comptes et équipe | Dans l'« À faire » de l'espace de | `module-01-socle.md` | L04 ; L12 | action, écran ou geste |
 | 3 | Décisions de l'éditeur › Comptes et équipe | Autorisé à gérer les établissements, il modifie le | `module-01-socle.md` | L04 ; L12 | action |
 | 3 | Décisions de l'éditeur › Comptes et équipe | Autorisé à créer les établissements (avec l'accès à | `module-01-socle.md` | L04 ; L12 | action |
 | 3 | Décisions de l'éditeur › Comptes et équipe | Il ne suspend, ne réactive ni ne rétrograde | `module-01-socle.md` | L04 ; L12 | action |
@@ -595,6 +596,7 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 3 | Décisions de l'éditeur › Comptes et équipe | Exception voulue, un compte d'expert-comptable de la société | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` | L07 ; L12 | action |
 | 3 | Décisions de l'éditeur › Comptes et équipe | Pour un vendeur ou un observateur, ce mot | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` | L07 ; L12 | action |
 | 3 | Décisions de l'éditeur › Comptes et équipe | À sa première connexion, une alerte conseille à | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` | L07 ; L12 | action |
+| 4 | Décisions de l'éditeur › Comptes et équipe | Dans « Comptes », espace de la société, | `module-01-socle.md` | L12 | action |
 | 3 | Décisions de l'éditeur › Comptes et équipe | Le propriétaire est prévenu de la première connexion | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` | L07 ; L12 | action |
 | 3 | Décisions de l'éditeur › Comptes et équipe | Tant que le mot de passe d'un compte | `module-01-socle.md` ; `module-02-inscription-et-connexion.md` | L07 ; L12 | action, écran ou geste |
 | 2 | Décisions de l'éditeur › Comptes et équipe | Une demande de création répétée après une réponse | `tests-generaux.md` ; `module-01-socle.md` | L12 | concurrence |
@@ -607,11 +609,13 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 2 | Décisions de l'éditeur › Comptes et équipe | Ventes : chaque vente enregistre l'établissement où elle | `module-06-ventes-et-caisse.md` | L21 | base |
 | 2 | Décisions de l'éditeur › Comptes et équipe | Caisse : un compte autorisé à vendre n'encaisse | `module-06-ventes-et-caisse.md` | L22 ; L24 | action, concurrence |
 | 2 | Décisions de l'éditeur › Comptes et équipe | Un e-mail demandé par une personne ne part | `module-01-socle.md` ; `module-07-devis-et-envois.md` | L08 ; L27 | action |
+| 2 | Décisions de l'éditeur › Comptes et équipe | « Rôle et autorisations » et « Modifier | `module-01-socle.md` | L12 | action, écran ou geste |
 | 2 | Décisions de l'éditeur › Comptes et équipe | Gestes réservés au propriétaire : connecter la plateforme | `module-01-socle.md` ; `module-09-facture-electronique.md` | L05 ; L12 ; L38 | action |
 | 2 | Décisions de l'éditeur › Comptes et équipe | Transmission de la propriété : le propriétaire la | `module-01-socle.md` | L12 | action |
 | 3 | Décisions de l'éditeur › Comptes et équipe | Elle attend que toutes les caisses personnelles du | `module-01-socle.md` | L12 | action |
 | 3 | Décisions de l'éditeur › Comptes et équipe | Un lien part à cette adresse, valable 24 | `module-01-socle.md` | L12 | action |
 | 3 | Décisions de l'éditeur › Comptes et équipe | Personne ne devient propriétaire avec un mot de | `module-01-socle.md` | L12 | action |
+| 3 | Décisions de l'éditeur › Comptes et équipe | « Transmettre la propriété » ne se montre | `module-01-socle.md` | L12 | action, écran ou geste |
 | 3 | Décisions de l'éditeur › Comptes et équipe | L'ancien propriétaire devient administrateur, avec toutes les autorisations | `module-01-socle.md` | L12 | action |
 | 2 | Décisions de l'éditeur › Comptes et équipe | Attestations : signer les attestations dans l'application reste | `module-01-socle.md` ; `module-06-ventes-et-caisse.md` | L12 ; L26 | action |
 
@@ -838,6 +842,11 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 2 | Décisions de l'éditeur › Écrans | Ctrl K ouvre une palette des écrans permis | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L06 ; L86 | écran ou geste |
 | 2 | Décisions de l'éditeur › Écrans | Le menu et la palette d'un établissement ne | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L06 ; L11 ; L86 | écran ou geste |
 | 2 | Décisions de l'éditeur › Écrans | Un écran de l'espace courant que le compte | `tests-generaux.md` ; `module-01-socle.md` | L06 | écran ou geste |
+| 3 | Décisions de l'éditeur › Écrans | Une page qui désigne une fiche absente, ou | `tests-generaux.md` ; `module-01-socle.md` | L06 | action, écran ou geste |
+| 3 | Décisions de l'éditeur › Écrans | Dans le panneau d'un établissement, sur toute route, | `module-01-socle.md` | L06 | action, écran ou geste |
+| 2 | Décisions de l'éditeur › Écrans | Un bouton suit la garde de son geste, | `tests-generaux.md` ; `module-01-socle.md` | L06 | action, écran ou geste |
+| 2 | Décisions de l'éditeur › Écrans | Une erreur du code d'un écran affiche « | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L06 ; L86 | action, écran ou geste |
+| 2 | Décisions de l'éditeur › Écrans | Un message bref (toast) ne s'affiche qu'à la | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L06 ; L86 | action, écran ou geste |
 | 2 | Décisions de l'éditeur › Écrans | La version des règles fiscales s'affiche en bas | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L06 ; L84 | écran ou geste |
 | 2 | Décisions de l'éditeur › Écrans | Le menu de l'espace de la société ne | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L06 ; L12 ; L86 | écran ou geste |
 
@@ -1430,8 +1439,10 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 2 | Décisions de l'éditeur › Société ou établissement suspendu, fermé, résilié … | Une société suspendue ou résiliée met tous ses | `module-01-socle.md` | L11 | action |
 | 2 | Décisions de l'éditeur › Société ou établissement suspendu, fermé, résilié … | Dans une société suspendue, résiliée ou révoquée, fermer | `module-01-socle.md` | L11 | action |
 | 2 | Décisions de l'éditeur › Société ou établissement suspendu, fermé, résilié … | La société ferme elle-même un établissement et le | `module-01-socle.md` | L11 | action |
+| 3 | Décisions de l'éditeur › Société ou établissement suspendu, fermé, résilié … | La fermeture et la réouverture refusent tout champ | `module-01-socle.md` | L11 | action |
 | 2 | Décisions de l'éditeur › Société ou établissement suspendu, fermé, résilié … | La carte d'un établissement fermé dit « Fermé | `module-01-socle.md` | L11 | écran ou geste |
 | 2 | Décisions de l'éditeur › Société ou établissement suspendu, fermé, résilié … | Seul le propriétaire cède un établissement (nom de | `module-01-socle.md` | L11 | action |
+| 3 | Décisions de l'éditeur › Société ou établissement suspendu, fermé, résilié … | « Céder » ne se montre qu'au propriétaire | `module-01-socle.md` | L11 | action, écran ou geste |
 | 2 | Décisions de l'éditeur › Société ou établissement suspendu, fermé, résilié … | Une société et un établissement ne se suppriment | `module-01-socle.md` | L03 ; L11 | base |
 | 1 | Décisions de l'éditeur | Établissements, toutes les entreprises de France (décision du | `module-01-socle.md` | L11 | action |
 | 2 | Décisions de l'éditeur › Établissements, toutes les entreprises de France … | PILIQI parle d'établissements, jamais de magasins, partout : | `tests-generaux.md` | L01 | général |
@@ -1447,6 +1458,7 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 2 | Décisions de l'éditeur › Société et établissements | Création des autres établissements : | `module-01-socle.md` | L11 | action |
 | 3 | Décisions de l'éditeur › Société et établissements | Ils se créent dans l'espace d'administration de la | `module-01-socle.md` | L11 | action |
 | 3 | Décisions de l'éditeur › Société et établissements | Le SIRET, à clé de contrôle valide, actif | `module-01-socle.md` | L11 | action |
+| 3 | Décisions de l'éditeur › Société et établissements | La création contrôle tout ce qui est propre | `module-01-socle.md` | L11 | action |
 | 3 | Décisions de l'éditeur › Société et établissements | À la création, PILIQI propose la liste des | `module-01-socle.md` | L11 | action |
 | 3 | Décisions de l'éditeur › Société et établissements | La liste des établissements du répertoire ne se | `module-01-socle.md` | L11 | action |
 | 3 | Décisions de l'éditeur › Société et établissements | Aucun établissement ne rejoint une société par la | `module-01-socle.md` | L11 | action |

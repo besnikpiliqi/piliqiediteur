@@ -45,3 +45,4 @@
   - `journal_editeur_ajout_seul_delete`
   - `journal_editeur_ajout_seul_truncate`
   - `journal_editeur_ajout_seul_update`
+- Hors de `BelongsToSociete` : le journal est celui de tout le site ; une ligne peut ne viser aucune société (connexion d'un opérateur) ; seul l'espace de l'éditeur le lit, et une lecture des actes sur une société filtre explicitement par `societe_id` (`CLAUDE.md`, point 2) ; la société lit les mêmes actes dans son propre journal d'audit, origine « éditeur ». Le contrôle de la nuit, qui vérifie que l'établissement cité est dans la société citée, est dans `0-controle-verifier-isolation.md`, « Tables de l'éditeur hors des scopes ».

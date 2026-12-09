@@ -28,8 +28,8 @@
 | `quantite_au_livre` | integer | oui | — | stock du grand livre à l'instant du comptage, figé à la validation |
 | `ecart` | integer | oui | — | figé à la validation : comptée moins au livre, ou moins la quantité cassée |
 | `cout_unitaire_ht` | bigint | oui | — | dix-millièmes d'euro : coût moyen pondéré à la validation (S149) |
-| `taux_tva_reverse` | smallint | oui | — | centièmes de point : taux de la TVA déduite à l'achat, pour un manquant à régulariser (ST1) |
-| `tva_a_reverser` | bigint | oui | — | centimes : TVA déduite à reverser pour cette ligne, arrondie une fois à la validation (ST1) |
+| `tva_deduite_unitaire` | bigint | oui | — | dix-millièmes d'euro : TVA réellement déduite par unité du produit, moyenne pondérée à la validation, calculée sur les mêmes mouvements, dans le même ordre et avec le même arrondi que le coût moyen pondéré (S149) : une entrée d'achat ajoute la TVA déductible de sa ligne d'achat, une entrée d'inventaire d'ouverture la TVA de son taux déduit, une entrée du livre de police rien ; une sortie la garde ; 0 quand aucun achat n'a porté de TVA déductible (ST1) |
+| `tva_a_reverser` | bigint | oui | — | centimes : arrondi au centime, une fois à la validation, du manquant multiplié par `tva_deduite_unitaire` ; 0 pour une démarque inconnue, une destruction prouvée et un vol prouvé par une plainte (ST1) |
 | `created_at` | timestamptz | non | — | instant de l'inscription |
 | `updated_at` | timestamptz | oui | — | instant de la dernière modification |
 
@@ -46,13 +46,13 @@
   - `lignes_fiche_stock_comptee_positive` : `quantite_comptee IS NULL OR quantite_comptee >= 0`
   - `lignes_fiche_stock_cassee_positive` : `quantite_cassee IS NULL OR quantite_cassee > 0`
   - `lignes_fiche_stock_tva_positive` : `tva_a_reverser IS NULL OR tva_a_reverser >= 0`
-  - `lignes_fiche_stock_tva_avec_son_taux` : `(tva_a_reverser IS NULL) = (taux_tva_reverse IS NULL)`
+  - `lignes_fiche_stock_tva_avec_sa_base` : `(tva_a_reverser IS NULL) = (tva_deduite_unitaire IS NULL) AND (tva_deduite_unitaire IS NULL OR tva_deduite_unitaire >= 0)`
 - Déclencheurs : 
   - `lignes_fiche_stock_de_sa_fiche_ouverte`
   - `lignes_fiche_stock_produit_suivi`
   - `lignes_fiche_stock_quantite_selon_la_nature`
 - Ce que font ses déclencheurs : 
-  - `lignes_fiche_stock_de_sa_fiche_ouverte` : refuse l'ajout, la modification et la suppression d'une ligne d'une fiche validée ; seule la validation pose, une fois et dans sa transaction, quantite_au_livre, ecart, cout_unitaire_ht, taux_tva_reverse et tva_a_reverser.
+  - `lignes_fiche_stock_de_sa_fiche_ouverte` : refuse l'ajout, la modification et la suppression d'une ligne d'une fiche validée ; seule la validation pose, une fois et dans sa transaction, quantite_au_livre, ecart, cout_unitaire_ht, tva_deduite_unitaire et tva_a_reverser.
   - `lignes_fiche_stock_produit_suivi` : refuse un produit qui n'est pas suivi en stock, un article fabriqué ou préparé par l'entreprise, et un objet d'occasion, dont le stock ne bouge que par le livre de police (S47).
   - `lignes_fiche_stock_quantite_selon_la_nature` : refuse quantite_comptee sur une fiche de casse et quantite_cassee sur une fiche de comptage.
 

@@ -12,7 +12,7 @@ Un achat garde les montants qu'écrit la facture du fournisseur (S149). Une fact
 | [`taux_avoirs_fournisseur`](taux_avoirs_fournisseur.md) | Établissement | à changer | montants en centimes, taux en centièmes de point |
 | [`pieces_fournisseur`](pieces_fournisseur.md) | Établissement | à changer | nouvelle garde d'auteur |
 | [`inventaires_ouverture`](inventaires_ouverture.md) | Établissement | à changer | valeur en centimes ; nouvelle garde d'auteur |
-| [`lignes_inventaire_ouverture`](lignes_inventaire_ouverture.md) | Établissement | à changer | coût en dix-millièmes d'euro, valeur en centimes ; une ligne peut être un objet d'occasion au régime de la marge (S50) |
+| [`lignes_inventaire_ouverture`](lignes_inventaire_ouverture.md) | Établissement | à changer | coût en dix-millièmes d'euro, valeur en centimes ; une ligne peut être un objet d'occasion au régime de la marge (S50) ; le taux de la TVA déduite à l'achat d'un article au régime normal (ST1, module 19) |
 | [`mouvements_stock`](mouvements_stock.md) | Établissement | à changer | coût en dix-millièmes d'euro ; une seule entrée par objet du livre (RG-OCC-01) ; nouvelle garde d'auteur |
 | [`fiches_stock`](fiches_stock.md) | Établissement | nouvelle | La fiche de comptage ou de casse d'un établissement : un document numéroté, avec son motif, validé par un compte autorisé, que désigne chaque mouvement d'ajustement du grand livre du stock. |
 | [`lignes_fiche_stock`](lignes_fiche_stock.md) | Établissement | nouvelle | Une ligne d'une fiche de comptage ou de casse : un produit suivi en stock, sa quantité comptée ou cassée et, figés à la validation, la quantité du grand livre, l'écart, le coût moyen et la TVA à reverser. |

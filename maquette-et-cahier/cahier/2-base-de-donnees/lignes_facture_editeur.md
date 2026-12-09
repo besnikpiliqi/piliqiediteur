@@ -14,7 +14,7 @@
 - Modèle et scope : LigneFactureEditeur · BelongsToSociete
 - État : nouvelle
 - Source : Étape 12 (L83) ; module 24 de la maquette : lignes des factures de l'éditeur
-- Rôle : Une ligne d'une facture ou d'un avoir de l'éditeur : un établissement ou un client du cabinet facturé, pour ses jours actifs de la période, calculée une fois depuis son TTC.
+- Rôle : Une ligne d'une facture ou d'un avoir de l'éditeur : un établissement ou un client du cabinet facturé, pour ses jours actifs de la période, calculée une fois depuis son hors-taxe : HT arrondi au centime, puis TVA arrondie au centime, puis TTC (AB1).
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
@@ -27,7 +27,7 @@
 | `etablissement_id` | bigint | oui | — | établissement facturé, s'il y en a un |
 | `jours_factures` | smallint | oui | — | jours actifs de la période (périodes d'activité) |
 | `montant_ttc` | bigint | non | — | centimes |
-| `taux_tva` | smallint | oui | — | centièmes de point ; vide quand la ligne n'a pas de TVA française (AB1 : client dont le siège est hors de la métropole et de la Corse) |
+| `taux_tva` | smallint | oui | — | centièmes de point : 2000 pour un client dont le siège est en métropole ou en Corse, 850 en Guadeloupe, en Martinique ou à La Réunion, où l'éditeur doit la TVA française (CIBS, L. 211-92, L. 215-4, L. 215-5) ; vide sans TVA française : siège en Guyane, à Mayotte, à Saint-Martin, à Saint-Barthélemy, à Saint-Pierre-et-Miquelon ou hors de France (AB1) |
 | `montant_tva` | bigint | non | 0 | centimes, arrondie une fois |
 | `montant_ht` | bigint | non | — | centimes |
 | `created_at` | timestamptz | non | — | instant de l'inscription |
@@ -42,6 +42,7 @@
   - (societe_id, etablissement_id) → etablissements (societe_id, id)
 - Contraintes : 
   - `lignes_facture_editeur_montants_justes` : `montant_ttc >= 0 AND montant_tva >= 0 AND montant_ht = montant_ttc - montant_tva`
+  - `lignes_facture_editeur_taux_connu` : `taux_tva IS NULL OR taux_tva IN (2000, 850)`
   - `lignes_facture_editeur_sans_taux_sans_tva` : `taux_tva IS NOT NULL OR montant_tva = 0`
   - `lignes_facture_editeur_jours_permis` : `jours_factures IS NULL OR jours_factures BETWEEN 0 AND 31`
 - Déclencheurs : 

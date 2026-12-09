@@ -36,3 +36,4 @@
   - `series_factures_editeur_sans_suppression_delete`
   - `series_factures_editeur_sans_suppression_truncate`
   - `series_factures_editeur_code_figee`
+- Hors de `BelongsToSociete` : la série est une donnée de facturation de l'éditeur, que seule écrit la facturation mensuelle (commande planifiée, sans société active) et que seul lit l'espace de l'éditeur ; aucun écran d'une société ne la lit. Chaque lecture et chaque écriture filtrent explicitement par `societe_id` (`CLAUDE.md`, point 2), la facturation sous verrou de la ligne de la société qu'elle facture ; le contrôle de la nuit est dans `0-controle-verifier-isolation.md`, « Tables de l'éditeur hors des scopes ».

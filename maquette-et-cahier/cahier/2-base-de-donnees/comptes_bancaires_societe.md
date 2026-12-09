@@ -1,6 +1,6 @@
 # `comptes_bancaires_societe`
 
-- Partie : [11 · Banque de la société](partie-11-banque-de-la-societe.md)
+- Partie : [11 · Banque et comptabilité de la société](partie-11-banque-de-la-societe.md)
 - Niveau : Société
 - Nom dans le code existant : aucun (nouvelle table)
 - Migration existante : aucune (nouvelle table)

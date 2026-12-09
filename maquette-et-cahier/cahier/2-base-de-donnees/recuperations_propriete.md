@@ -14,7 +14,7 @@
 - Modèle et scope : RecuperationPropriete · BelongsToSociete
 - État : nouvelle
 - Source : Étape 13 (L84) ; module 25 de la maquette : récupération du compte d'un propriétaire et transfert de propriété forcé (justificatif, code par courrier recommandé, opposition de 7 jours)
-- Rôle : La procédure de l'éditeur qui rend le compte du propriétaire à son titulaire ou transfère la propriété de force : justificatif, code reçu par courrier recommandé à l'adresse officielle du siège, délai d'opposition de 7 jours, deux opérateurs.
+- Rôle : La procédure de l'éditeur qui rend le compte du propriétaire à son titulaire ou transfère la propriété de force : justificatif, code reçu par courrier recommandé à l'adresse officielle du siège lue au registre national des entreprises (à défaut, pour une association, au répertoire Sirene), comme à l'inscription, délai d'opposition de 7 jours, deux opérateurs.
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |

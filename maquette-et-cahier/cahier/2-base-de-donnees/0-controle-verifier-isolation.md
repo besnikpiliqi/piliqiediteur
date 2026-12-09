@@ -113,6 +113,15 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `connexions_bancaires` | SOCIETE | 1 |
 | `comptes_bancaires_societe` | SOCIETE | 0 |
 | `operations_bancaires` | SOCIETE | 3 |
+| `exercices_comptables` | SOCIETE | 7 |
+| `ecritures_societe` | SOCIETE | 6 |
+| `lignes_ecriture_societe` | SOCIETE | 2 |
+| `affectations_operations_bancaires` | SOCIETE | 7 |
+| `lettrages_societe` | SOCIETE | 5 |
+| `lignes_lettrage_societe` | SOCIETE | 4 |
+| `immobilisations_societe` | SOCIETE | 6 |
+| `fec_societe` | SOCIETE | 5 |
+| `etats_annuels_societe` | SOCIETE | 6 |
 | `preferences_tableau_de_bord` | SOCIETE | 0 |
 | `actions_traitees_de_la_societe` | SOCIETE | 0 |
 | `telechargements_documents` | SOCIETE | 2 |
@@ -299,11 +308,24 @@ Les contrôles de cette section sont dans « ## Contrôle de la nuit » du fichi
 
 ## Chaînes
 
-Les contrôles de cette section sont dans « ## Contrôle de la nuit » du fichier de chaque table, sous le commentaire `-- Chaînes` : `enregistrements_fiscaux`, `tetes_registre_fiscal`, `tetes_journal_audit`, `ecritures`.
+Les contrôles de cette section sont dans « ## Contrôle de la nuit » du fichier de chaque table, sous le commentaire `-- Chaînes` : `enregistrements_fiscaux`, `tetes_registre_fiscal`, `tetes_journal_audit`, `ecritures`, `ecritures_societe`.
 
 ## Lien et pont
 
 Les contrôles de cette section sont dans « ## Contrôle de la nuit » du fichier de chaque table, sous le commentaire `-- Lien et pont` : `suivis_pieces_cabinet`, `dossiers_cabinet`.
+
+## Tables de l'éditeur hors des scopes
+
+`series_factures_editeur` et `journal_editeur` sont des tables de l'éditeur, de portée globale, hors de `BelongsToSociete` : seuls la facturation mensuelle (commande planifiée) et l'espace de l'éditeur les lisent et les écrivent, aucun écran d'une société. Chaque lecture et chaque écriture filtrent explicitement par `societe_id` : la facturation lit la série de la société qu'elle facture, sous verrou de sa ligne ; l'espace de l'éditeur lit les actes d'une société par sa société. Le contrôle de la nuit le vérifie :
+
+```sql
+-- journal_editeur : l'établissement cité est un établissement de la société citée
+select t.id from journal_editeur t join etablissements e on e.id = t.etablissement_id where t.societe_id is distinct from e.societe_id;
+-- series_factures_editeur : chaque facture de l'éditeur porte le préfixe de la série de sa société
+select f.id from factures_editeur f join series_factures_editeur s on s.societe_id = f.societe_id where left(f.numero, length(s.code)) <> s.code;
+-- series_factures_editeur : une facture de l'éditeur n'existe pas sans la série de sa société
+select f.id from factures_editeur f where not exists (select 1 from series_factures_editeur s where s.societe_id = f.societe_id);
+```
 
 ## Clés composées
 

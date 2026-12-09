@@ -23,7 +23,7 @@
 | `etablissement_id` | bigint | non | — | établissement de la ligne |
 | `nom` | varchar(50) | non | — | nom affiché |
 | `nom_normalise` | varchar(50) | non | — | nom sans casse ni accents, pour l'unicité |
-| `code_unece` | varchar(3) | non | — | code de la recommandation 20 de l'UN/CEFACT (BT-130 de la facture électronique) |
+| `code_unece` | varchar(3) | non | — | code d'une unité qui se compte en nombres entiers, de la liste des codes d'unité de la norme EN 16931 (recommandations 20 et 21 de l'UN/CEFACT ; BT-130 de la facture électronique) : C62 (unité), H87 (pièce), PR (paire), SET (lot), DZN (douzaine), XBX (boîte), XPK (paquet), XBO (bouteille), XRO (rouleau), XSA (sac) ; aucune unité de poids, de volume, de longueur ou de surface, les quantités de PILIQI étant toujours entières (`ecrans.md`) |
 | `archivee_le` | timestamptz | oui | — | instant de l'archivage |
 | `created_at` | timestamptz | non | — | instant de l'inscription |
 | `updated_at` | timestamptz | oui | — | instant de la dernière modification |
@@ -36,7 +36,7 @@
   - etablissement_id → etablissements (id)
 - Contraintes : 
   - `unites_produits_nom_ecrit` : `nom ~ '\S'`
-  - `unites_produits_code_unece_lisible` : `code_unece ~ '^[A-Z0-9]{2,3}$'`
+  - `unites_produits_code_unece_lisible` : `code_unece IN ('C62', 'H87', 'PR', 'SET', 'DZN', 'XBX', 'XPK', 'XBO', 'XRO', 'XSA')`
 - Déclencheurs : 
   - `unites_produits_sans_suppression_delete`
   - `unites_produits_sans_suppression_truncate`

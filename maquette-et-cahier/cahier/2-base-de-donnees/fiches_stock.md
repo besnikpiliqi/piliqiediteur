@@ -27,6 +27,7 @@
 | `motif` | text | non | — | motif écrit par l'auteur |
 | `motif_casse` | varchar(20) | oui | — | pour une casse : destruction, perte ou vol (ST1) ; vide pour un comptage |
 | `reference_plainte` | varchar(100) | oui | — | pour un vol : référence du dépôt de plainte, qui évite le reversement de la TVA déduite (ST1) |
+| `demarque_inconnue` | boolean | non | false | pour un comptage : le manquant est une démarque inconnue (vols de faible importance d'un commerce de détail), sans TVA à reverser (BOI-TVA-DED-60-30, § 50 ; ST1) |
 | `statut` | varchar(20) | non | 'brouillon' | brouillon ou validee |
 | `compte_le` | timestamptz | oui | — | instant du comptage : le grand livre se lit à cet instant |
 | `valide_le` | timestamptz | oui | — | instant de la validation |
@@ -55,6 +56,7 @@
   - `fiches_stock_plainte_d_un_vol` : `reference_plainte IS NULL OR motif_casse = 'vol'`
   - `fiches_stock_comptage_date` : `nature <> 'comptage' OR statut = 'brouillon' OR compte_le IS NOT NULL`
   - `fiches_stock_tva_positive` : `tva_a_reverser IS NULL OR tva_a_reverser >= 0`
+  - `fiches_stock_demarque_d_un_comptage` : `NOT demarque_inconnue OR nature = 'comptage'`
 - Déclencheurs : 
   - `fiches_stock_validee_jamais_supprimee`
   - `fiches_stock_numero_figee`
@@ -68,6 +70,7 @@
   - `fiches_stock_valideur_autorise` : refuse la validation par un compte qui n'est ni le propriétaire, ni un responsable de l'établissement, ni un compte à qui l'autorisation « ajuster le stock » (produit.ajuster_stock) est cochée dans cet établissement ; jamais un compte d'un cabinet ni un expert-comptable déclaré (S70).
   - `fiches_stock_auteur_de_l_etablissement` : refuse un auteur ou un valideur qui n'est pas un compte de la société de l'établissement, ou qui est un compte d'un cabinet ou un expert-comptable déclaré.
   - `fiches_stock_d_un_etablissement_qui_revend` : refuse une fiche dans un établissement qui n'a pas coché « Revente d'articles » (TA 3.2).
+- Démarque inconnue : la case s'offre à la validation d'un comptage qui a un manquant ; l'écran avertit que la dispense ne vaut que tant que les disparitions restent dans les proportions habituellement constatées dans l'établissement (BOI-TVA-DED-60-30, § 50) ; aucune plainte n'est demandée.
 - La validation donne le numéro, lit le grand livre à compte_le, fige chaque ligne et inscrit un mouvement par ligne qui a un écart, dont la source est la fiche (nom polymorphe fiche_stock, ajouté au nettoyage du module 19).
 
 ## Contrôle de la nuit

@@ -29,6 +29,8 @@
 | `emise_le` | timestamptz | non | — |  |
 | `echeance_le` | date | non | — |  |
 | `destinataire_fige` | jsonb | non | — | identité de la société facturée, figée à l'émission : dénomination, SIREN, n° de TVA, adresse |
+| `territoire_tva` | varchar(20) | non | — | territoire du siège du client à l'émission, qui fixe la TVA (AB1) : metropole, corse, guadeloupe, martinique, reunion, guyane, mayotte, saint_martin, saint_barthelemy, spm, union (autre pays de l'Union européenne) ou hors_union |
+| `mention_tva` | varchar(60) | oui | — | mention de la facture sans TVA française : « TVA non applicable, art. L. 211-92 du CIBS » (Guyane, Mayotte, Saint-Martin, Saint-Barthélemy, Saint-Pierre-et-Miquelon, hors de l'Union) ou « Autoliquidation » (client assujetti d'un autre pays de l'Union, avec son n° de TVA) ; vide avec la TVA française |
 | `total_ht` | bigint | non | — | centimes, somme des lignes faite par l'application |
 | `total_tva` | bigint | non | — | centimes |
 | `total_ttc` | bigint | non | — | centimes |
@@ -52,6 +54,8 @@
   - `factures_editeur_totaux_justes` : `total_ht >= 0 AND total_tva >= 0 AND total_ttc = total_ht + total_tva`
   - `factures_editeur_periode` : `periode_au >= periode_du`
   - `factures_editeur_penalites_positives` : `taux_penalites >= 0`
+  - `factures_editeur_territoire_connu` : `territoire_tva IN ('metropole', 'corse', 'guadeloupe', 'martinique', 'reunion', 'guyane', 'mayotte', 'saint_martin', 'saint_barthelemy', 'spm', 'union', 'hors_union')`
+  - `factures_editeur_mention_du_territoire` : `(territoire_tva IN ('metropole', 'corse', 'guadeloupe', 'martinique', 'reunion') AND mention_tva IS NULL) OR (territoire_tva = 'union' AND mention_tva = 'Autoliquidation' AND total_tva = 0) OR (territoire_tva IN ('guyane', 'mayotte', 'saint_martin', 'saint_barthelemy', 'spm', 'hors_union') AND mention_tva = 'TVA non applicable, art. L. 211-92 du CIBS' AND total_tva = 0)`
 - Déclencheurs : 
   - `factures_editeur_sans_suppression_delete`
   - `factures_editeur_sans_suppression_truncate`

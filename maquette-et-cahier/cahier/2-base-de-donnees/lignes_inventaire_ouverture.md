@@ -5,14 +5,14 @@
 - Nom dans le code existant : `lignes_inventaire_ouverture`
 - Migration existante : `database/migrations/2026_10_07_100006_create_lignes_inventaire_ouverture_table.php`
 - État : à changer
-- Ce qui change : coût en dix-millièmes d'euro, valeur en centimes ; une ligne peut être un objet d'occasion au régime de la marge (S50)
+- Ce qui change : coût en dix-millièmes d'euro, valeur en centimes ; une ligne peut être un objet d'occasion au régime de la marge (S50) ; le taux de la TVA déduite à l'achat d'un article au régime normal (ST1, module 19)
 
 ## Description
 
 - Ancien nom : `lignes_inventaire_ouverture`
 - Niveau : Établissement · portée `ETABLISSEMENT`
 - Modèle et scope : LigneInventaireOuverture · BelongsToEtablissement
-- État : à changer : coût en dix-millièmes d'euro, valeur en centimes ; une ligne peut être un objet d'occasion au régime de la marge (S50)
+- État : à changer : coût en dix-millièmes d'euro, valeur en centimes ; une ligne peut être un objet d'occasion au régime de la marge (S50) ; le taux de la TVA déduite à l'achat d'un article au régime normal (ST1, module 19)
 - Étude : à revoir après l'étude des points de loi S10 à S26
 
 | Colonne | Type | Nul | Défaut | Rôle |
@@ -29,6 +29,7 @@
 | `suivi_stock` | boolean | non | — |  |
 | `valeur_ht` | bigint | non | — | centimes ; était decimal(14,2) |
 | `regime_tva` | varchar(10) | non | normal | normal ou marge : un objet d'occasion déjà en stock (S50) |
+| `taux_tva_deduite` | smallint | oui | — | centièmes de point : taux de la TVA déduite à l'achat d'un article au régime normal, choisi à la saisie parmi les taux du territoire de l'établissement, 0 quand l'achat n'a porté aucune TVA déductible ; vide pour un objet sur la marge ; la TVA déduite unitaire de l'entrée en est l'arrondi au dix-millième de `cout_unitaire_ht` × taux (ST1) |
 | `numero_ancien_livre` | varchar(30) | oui | — | son numéro dans l'ancien livre de police |
 | `ordre` | smallint | non | 0 |  |
 | `created_at` | timestamptz | oui | — |  |
@@ -43,6 +44,7 @@
   - `lignes_inventaire_ouverture_quantite_au_moins_1` : `quantite >= 1`
   - `lignes_inventaire_ouverture_regime_connu` : `regime_tva IN ('normal', 'marge')`
   - `lignes_inventaire_ouverture_objet_d_occasion` : `regime_tva = 'normal' OR (quantite = 1 AND numero_ancien_livre IS NOT NULL)`
+  - `lignes_inventaire_ouverture_taux_deduit` : `(regime_tva = 'marge' AND taux_tva_deduite IS NULL) OR (regime_tva = 'normal' AND (NOT suivi_stock OR taux_tva_deduite IN (2000, 1300, 1000, 850, 550, 210, 175, 105, 90, 0)))`
 - Déclencheurs : aucun
 
 ## Contrôle de la nuit

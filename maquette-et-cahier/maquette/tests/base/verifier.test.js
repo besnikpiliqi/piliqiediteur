@@ -208,11 +208,11 @@ test('C10 : la maquette passe ; une ligne de la table 1.7 en moins ou en double,
     '}))',
   ].join('\n'));
   assert.deepEqual(resultats.telle_quelle, []);
-  assert.ok(resultats.ligne_en_moins.some((e) => /a 65 lignes ; la règle isolation-et-lectures\.md en a 66/u.test(e)), resultats.ligne_en_moins.join('\n'));
+  assert.ok(resultats.ligne_en_moins.some((e) => /a 66 lignes ; la règle isolation-et-lectures\.md en a 67/u.test(e)), resultats.ligne_en_moins.join('\n'));
   assert.ok(resultats.ligne_en_double.some((e) => /sans trou ni doublon/u.test(e)), resultats.ligne_en_double.join('\n'));
   assert.ok(resultats.marque_doublee.some((e) => /marque LP-\d{2} plus d'une fois/u.test(e)), resultats.marque_doublee.join('\n'));
-  assert.ok(resultats.compte_faux.some((e) => /a 66 lignes ; la règle isolation-et-lectures\.md en a 65/u.test(e)), resultats.compte_faux.join('\n'));
-  assert.ok(resultats.compte_faux.some((e) => /entrées feuilles de lectures permises \(verifier\.py en attend 65\)/u.test(e)), resultats.compte_faux.join('\n'));
+  assert.ok(resultats.compte_faux.some((e) => /a 67 lignes ; la règle isolation-et-lectures\.md en a 66/u.test(e)), resultats.compte_faux.join('\n'));
+  assert.ok(resultats.compte_faux.some((e) => /entrées feuilles de lectures permises \(verifier\.py en attend 66\)/u.test(e)), resultats.compte_faux.join('\n'));
 });
 
 test('C11 : la maquette passe ; chaque écart entre cahier/6 et SCHEMA, dans un sens comme dans l\'autre, échoue une fois', () => {

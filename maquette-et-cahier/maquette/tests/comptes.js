@@ -60,7 +60,7 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
     await t.aller('cferrand', EQUIPE('LYO'));
     await t.remettre();
     await t.clic('.carte-membre[aria-label="D. Roux"] [data-a="m1droits"]');
-    t.expect((await appels()).length === 0 && await t.existe('#modal .panneau-lateral'), 'panneau : s’ouvre sans appel');
+    t.expect((await appels()).length === 0 && await t.existe('#modal .fenetre--grande'), 'panneau : s’ouvre sans appel');
     t.expect(/17\s*sur 51/.test(await t.texte('#modal .resume-autorisations')), 'panneau : 17 sur 51 cochées');
     t.expect(await t.sansAppel(async () => { await page.fill('#modal [data-i="m1chercheautorisation"]', 'Clients'); await page.waitForTimeout(100); }), 'panneau : la recherche ne passe pas par le serveur');
     await page.fill('#modal [data-i="m1chercheautorisation"]', '');

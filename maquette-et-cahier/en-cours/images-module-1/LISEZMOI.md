@@ -12,12 +12,13 @@ Toutes acceptées par l'éditeur le 08/12/2026 (`ecrans.md`) : la fiche d'un ét
 - `index.html` montre les 80 images. Chaque image est dans un simple `<div class="cadre">`, sans chargement différé ni lien.
 - Chaque écran a sa page HTML autonome, du même nom que ses images. Elle n'a ni script ni appel extérieur ; la police Inter est intégrée et les icônes sont en SVG dans la page.
   - Les bulles « i » et les menus « ⋯ » s'ouvrent au clic (`<details>`).
-  - Les fenêtres et le tiroir sont dessinés ouverts.
+  - Les fenêtres, dont « Rôle et autorisations », sont dessinées ouvertes.
   - Derrière un voile, la page est `inert`.
 - Chaque écran existe en mode clair et sombre, à 1280 px et à 390 px, en PNG au facteur 2 : `<écran>-<clair|sombre>-<1280|390>.png`.
 - Styles : les feuilles de la maquette (`app.css` à `app6.css`), plus `module-1.css`.
   - La partie acceptée de `module-1.css` (sections 1 à 21) n'a pas changé d'un octet.
   - Le temps 2 ajoute les sections 22 à 30 après elle, le temps 3 la section 31 (sections 1 à 30 inchangées d'un octet).
+  - Le 09/12/2026, les sections 26, 29 et 30 changent (la grande fenêtre remplace le tiroir) ; les sections 1 à 25, 27, 28 et 31 sont inchangées d'un octet. Seules les trois images « Rôle et autorisations » sont refaites ; les autres images, qui n'emploient ni le tiroir ni ces règles, restent celles du 08/12/2026.
   - Aucun fichier de la maquette n'est modifié.
 - Barre du haut et menu : ceux de la maquette, sans le bandeau de démonstration. Ils sont verts dans l'administration de la société et indigo dans le panneau de l'établissement.
 - Le menu suit le compte qui regarde :
@@ -47,7 +48,7 @@ Toutes acceptées par l'éditeur le 08/12/2026 (`ecrans.md`) : la fiche d'un ét
 | `A-creation` | Le rappel de Cave Ferrand avec son nouveau SIRET. |
 | `B-equipe` | L'équipe de Lyon dans `m01.js` : M. Joseph, responsable, avec « + Télécharger les documents » ; D. Roux, vendeur, 17 sur 51, dont le mot de passe est encore son identifiant ; A. Vidal, observateur, 8 sur 51. Le propriétaire ne vend pas à Lyon : l'interrupteur est éteint et « Caisse » n'est pas au menu. Le menu « ⋯ » de D. Roux est ouvert. |
 
-Les comptes suspendu et jamais connecté du temps 1 ne sont pas à Lyon dans `m01.js`. Le compte suspendu reparaît à Vincennes (E. Caron, derrière le tiroir). La seule classe acceptée qu'aucune page n'emploie plus est `carte-membre__alerte--info` (« Caisse ouverte depuis 08:30 » d'un vendeur) ; elle reste pour l'écran qui en aura l'usage.
+Les comptes suspendu et jamais connecté du temps 1 ne sont pas à Lyon dans `m01.js`. Le compte suspendu reparaît à Vincennes (E. Caron, derrière la fenêtre). La seule classe acceptée qu'aucune page n'emploie plus est `carte-membre__alerte--info` (« Caisse ouverte depuis 08:30 » d'un vendeur) ; elle reste pour l'écran qui en aura l'usage.
 
 ## Temps 2
 
@@ -79,7 +80,13 @@ Les comptes suspendu et jamais connecté du temps 1 ne sont pas à Lyon dans `m0
 - « Activités de l'établissement » : les six tuiles et « Enregistrer les activités ».
 - « Votre vente » : l'état de « Je vends moi-même ici » en lecture, avec un lien vers « Équipe » (voir les questions).
 
-### Rôle et autorisations : un tiroir à droite
+### Rôle et autorisations : une fenêtre au milieu
+
+Décision de l'éditeur du 09/12/2026, d'après la capture du tiroir d'avant : « reste toujours à droite et pas au milieu, ou peut-être prendre toute la page si c'est mieux ». Le tiroir à droite, accepté le 08/12/2026, est remplacé par une grande fenêtre.
+- Sur un ordinateur : au milieu de l'écran, centrée en largeur et en hauteur, large de `min(960 px, écran − 64 px)`, haute de son contenu sans dépasser l'écran moins 32 px en haut et en bas, coins arrondis, ombre des autres fenêtres. Sur ces images à 1 280 × 800 : 960 px de large, marges de 160 px, 32 px en haut et en bas.
+- Sur un téléphone (640 px et moins) : tout l'écran, sans marges ni coins arrondis (390 × 844).
+- L'en-tête (nom, rôle, état, croix) et le pied (« Revenir au modèle », « Annuler », « Enregistrer ») restent fixes, seul le corps défile ; la page derrière ne défile jamais.
+- Les images sont des écrans à la taille réelle (1 280 × 800 et 390 × 844, facteur 2), qui montrent le haut du corps ; le reste des autorisations s'atteint en le faisant défiler. Le contenu, les gestes et les messages ne changent pas.
 
 - `B-autorisations-vendeur` :
   - D. Roux à Lyon ;
@@ -123,11 +130,11 @@ Chaque refus s'affiche en alerte à l'endroit du geste : dans la carte du propri
 | 23 | `alerte` (`__texte`, `--danger`, `--attention`, `--info`) | refus et avertissements, à l'endroit du geste |
 | 24 | `tuile-activite--verrouillee`, `tuiles-activites--lecture` | activité gardée par ses documents ; activités en lecture seule |
 | 25 | `avantages`, `avantage` (`__icone`), `recapitulatif` | ce qu'ouvre « Je vends moi-même ici » ; récapitulatif de la création |
-| 26 | `voile` (`--centre`, `--droite`), `bouton-fermer`, `fenetre` (`__tete`, `__icone`, `__titres`, `__titre`, `__sous-titre`, `__pied`), `panneau-lateral` (`__tete`, `__titres`, `__surtitre`, `__nom`, `__corps`, `__pied`) | fenêtre au centre et tiroir à droite. Le voile est hors de `<main>`, la page derrière est `inert`. |
+| 26 | `voile` (`--centre`, `--grande`), `bouton-fermer`, `fenetre` (`__tete`, `__icone`, `__titres`, `__titre`, `__sous-titre`, `__surtitre`, `__corps`, `__pied`, `--grande`) | fenêtres au centre, dont la grande fenêtre « Rôle et autorisations » (tête et pied fixes, corps défilant ; tout l'écran sur téléphone). Le voile est hors de `<main>`, la page derrière est `inert`. |
 | 27 | `tuiles-choix`, `tuile-choix` (`__icone`, `--vendeur`, `--observateur`, `__nom`, `__detail`, `__radio`) | rôle choisi en tuiles |
 | 28 | `resume-autorisations` (`__nombre`, `__ligne`), `legende`, `point-modele`, `groupe-autorisations` (`__tete`, `__titre`, `--vente`, `__note`), `ligne-autorisations` (`--seule`, `__domaine`, `__icone`, `__textes`, `__nom`, `__compte`, `__puces`), `puce-autorisation` (`__case`, `--verrouillee`) | compteur, groupes, une ligne par domaine, puces à cocher |
 | 29 | voile du mode sombre | voile plus dense en sombre |
-| 30 | `@container main` (860 et 620 px, dont `champ--seul-sur-telephone`), `@container panneau` (620 px), `@container fenetre` (460 px), `@media (max-width:640px)` | largeurs : le tiroir et la fenêtre suivent leur propre largeur ; l'e-mail et le téléphone d'une fiche, l'un sous l'autre sur téléphone |
+| 30 | `@container main` (860 et 620 px, dont `champ--seul-sur-telephone`), `@container fenetre-grande` (620 px), `@container fenetre` (460 px), `@media (max-width:640px)` | largeurs : les fenêtres suivent leur propre largeur ; l'e-mail et le téléphone d'une fiche, l'un sous l'autre sur téléphone |
 
 Sur 263 classes de `module-1.css`, une seule n'est employée par aucune page : `carte-membre__alerte--info`, partie acceptée. Les pages n'emploient aucune classe sans définition.
 
@@ -190,7 +197,7 @@ Deux écrans sur la fiche d'un établissement (même dessin que `A-modification`
   - 3:1 pour un texte d'au moins 24 px, ou de 18,66 px en gras ;
   - 3:1 pour les bords qui délimitent un contrôle (cases, puces, boutons radio, interrupteur, champs, recherche, ronds des étapes, bouton « i »), mesurés contre leur fond.
 - Le mode sombre se mesure deux fois : par `prefers-color-scheme` et par `data-theme="dark"`.
-- Derrière un voile, la page est `inert`, assombrie et inaccessible : ses textes ne sont pas comptés, jusqu'à 110 par image (tiroirs et fenêtres).
+- Derrière un voile, la page est `inert`, assombrie et inaccessible : ses textes ne sont pas comptés, jusqu'à 110 par image (fenêtres).
 
 ### Résultats sur les 72 images
 
@@ -220,7 +227,7 @@ Deux écrans sur la fiche d'un établissement (même dessin que `A-modification`
   - les établissements libres du répertoire Sirene. Cave Ferrand …00038 vient de `app-real3.js` ; Cayenne …00053 est inventé.
 - L'identifiant d'A. Vidal (82876040) est fixé pour l'image : `m01.js` le tire de la graine du jeu de données, il change donc d'un navigateur à l'autre.
 - La seconde tuile Sirene du temps 1 (Vénissieux) est remplacée par Cayenne, pour que les écrans de la création montrent les mêmes établissements.
-- Le cas des objets d'occasion est celui de Vincennes et de T. Girard dans `m01.js`, au lieu d'un « Troc Ferrand » inventé. Le tiroir s'ouvre sur l'équipe de Vincennes, vue par S. Haddad.
+- Le cas des objets d'occasion est celui de Vincennes et de T. Girard dans `m01.js`, au lieu d'un « Troc Ferrand » inventé. La fenêtre s'ouvre sur l'équipe de Vincennes, vue par S. Haddad.
 - `A-modification` montre Lyon comme dans `m01.js`, sans document : le code se change et les activités sont libres.
   - C3 suppose au contraire des documents : le code et « Revente d'articles » sont verrouillés.
   - C1 suppose que le propriétaire vend à Lyon et que sa caisse est ouverte, ce que `m01.js` n'a pas.
@@ -228,7 +235,7 @@ Deux écrans sur la fiche d'un établissement (même dessin que `A-modification`
 - L'administrateur d'une sélection a un menu filtré et ne voit pas « Établissement principal », réservé au propriétaire et à l'administrateur de tous les établissements.
 - Il voit son code verrouillé : le code ne se choisit et ne se change que par le propriétaire ou un administrateur qui a accès à tous les établissements.
 - « Votre vente » sur la fiche est en lecture, avec un lien vers « Équipe » : les règles ne nomment que la création et l'équipe comme endroits où la cocher.
-- « Rôle et autorisations » devient un tiroir à droite, puisque les cases demandent de la place. Les puces se lisent par domaine, sans tableau.
+- « Rôle et autorisations » devient une grande fenêtre au milieu de l'écran (décision de l'éditeur du 09/12/2026 : elle remplace le tiroir à droite du 08/12/2026), puisque les cases demandent de la place. Les puces se lisent par domaine, sans tableau.
 
 ## Corrections à faire dans la maquette
 

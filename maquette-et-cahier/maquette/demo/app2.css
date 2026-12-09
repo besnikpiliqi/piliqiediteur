@@ -111,7 +111,7 @@ h1,h2,h3,h4{font-family:var(--f-d);font-stretch:normal;font-weight:700;letter-sp
 .tabs{gap:4px;padding:4px;border:0;border-radius:12px;background:var(--sf);box-shadow:var(--ring),var(--sh);margin:14px 0 0}
 .tab{border-radius:8px;border-bottom:0;margin:0;padding:8px 12px;white-space:nowrap}
 .tab.on{background:var(--sf3);color:var(--ac-t);border-bottom:0}
-input,select,textarea{border-radius:8px;border-color:var(--ln2)}
+input:where(:not([type=radio],[type=checkbox])),select,textarea{border-radius:8px;border-color:var(--ln2)}
 .mod{border-radius:14px;border:0;box-shadow:var(--ring),0 24px 60px rgba(0,0,0,.25)}
 .mod.wide{width:min(940px,100%)}
 #pop.pop{border:0;box-shadow:var(--ring),0 16px 40px rgba(0,0,0,.18);border-radius:12px}

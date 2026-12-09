@@ -44,7 +44,7 @@ const { ouvrir } = require('./m1-outils');
     t.expect(await t.sansAppel(async () => { await t.clic('#modal label.tuile-choix:has(input[value="vendeur"])'); }), 'choisir Vendeur : zéro appel');
     const v = await etat();
     t.expect(JSON.stringify(v.cochees.filter(k => !e.gelees.includes(k))) === JSON.stringify(e.modeleVendeur), 'les cases cochées sont celles du modèle Vendeur (' + e.modeleVendeur.length + ')');
-    await t.clic('#modal [data-a="m1fermerpanneau"]');
+    await t.clic('#modal [data-a="m1fermerfenetre"]');
   });
 
   await t.step('le panneau compte ses cases dans la page : domaine, groupe, écart avec le modèle, « Revenir au modèle »', async () => {
@@ -59,7 +59,7 @@ const { ouvrir } = require('./m1-outils');
     t.expect(await page.evaluate(() => document.querySelector('#modal .ligne-autorisations [data-compte-domaine]').textContent) !== avant, 'le compte du domaine suit la case (' + avant + ')');
     t.expect(await t.sansAppel(async () => { await t.clic('#modal [data-a="m1retourmodele"]'); }), '« Revenir au modèle » : zéro appel');
     t.expect(/Comme le modèle Vendeur/.test(await t.texte('#ecart-modele')) && await page.evaluate(() => document.querySelector('#modal .ligne-autorisations [data-compte-domaine]').textContent) === avant, 'le modèle est revenu, les comptes aussi');
-    await t.clic('#modal [data-a="m1fermerpanneau"]');
+    await t.clic('#modal [data-a="m1fermerfenetre"]');
   });
 
   await t.step('la recherche ignore les accents et se vide', async () => {
@@ -71,7 +71,7 @@ const { ouvrir } = require('./m1-outils');
     t.expect(vues >= 1 && vues < 10, '« detaxe » trouve les lignes de détaxe sans les accents (' + vues + ')');
     await page.fill('#modal [data-i="m1chercheautorisation"]', '');
     t.expect(await page.evaluate(() => [...document.querySelectorAll('#modal .ligne-autorisations')].every(x => !x.hidden)), 'recherche vidée : toutes les lignes reviennent');
-    await t.clic('#modal [data-a="m1fermerpanneau"]');
+    await t.clic('#modal [data-a="m1fermerfenetre"]');
   });
 
   await t.step('responsable : crée un observateur, qui reçoit le modèle Observateur', async () => {
@@ -94,7 +94,7 @@ const { ouvrir } = require('./m1-outils');
     await ouvrirPanneau('H. Perrin');
     const r = await etat();
     t.expect(r.n >= 51 && r.gelees.length === r.n - 3 && CASES_DU_PROPRIETAIRE.every(k => !r.gelees.includes(k)), 'pour un responsable, seules les trois cases réservées se modifient (' + r.gelees.length + ' figées sur ' + r.n + ')');
-    await t.clic('#modal [data-a="m1fermerpanneau"]');
+    await t.clic('#modal [data-a="m1fermerfenetre"]');
     const vendeur = await unVendeur();
     await ouvrirPanneau(vendeur);
     const v = await etat();

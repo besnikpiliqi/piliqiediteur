@@ -109,7 +109,7 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `lignes_de_charge` | SOCIETE | 2 |
 | `pieces_de_charge` | SOCIETE | 3 |
 | `credits_de_tva` | SOCIETE | 4 |
-| `remboursements_credit_tva` | SOCIETE | 6 |
+| `remboursements_credit_tva` | SOCIETE | 5 |
 | `ca3_societe` | SOCIETE | 8 |
 | `connexions_bancaires` | SOCIETE | 1 |
 | `comptes_bancaires_societe` | SOCIETE | 0 |
@@ -339,10 +339,10 @@ select conrelid::regclass, conname from pg_constraint where contype = 'f' and no
 select c.conrelid::regclass, c.conname from pg_constraint c join pg_attribute a on a.attrelid = c.conrelid and a.attnum = c.conkey[1] where c.contype = 'f' and array_length(c.conkey, 1) = 1 and a.attname <> 'etablissement_id' and a.attname <> 'societe_id' and c.confrelid in (select attrelid from pg_attribute where attname = 'etablissement_id') and c.conrelid in (select attrelid from pg_attribute where attname = 'etablissement_id');
 ```
 
-Toute clé d'une table d'une société ou d'un établissement vers une table d'une société (users comprise) porte la société de la ligne (« Notation », en tête de `0-index.md`) : le contrôle refuse toute clé simple vers une table qui a societe_id, hors la clé etablissement_id d'une table d'un établissement sans societe_id et les quatorze clés simples déclarées, chacune gardée par son déclencheur :
+Toute clé d'une table d'une société ou d'un établissement vers une table d'une société (users comprise) porte la société de la ligne (« Notation », en tête de `0-index.md`) : le contrôle refuse toute clé simple vers une table qui a societe_id, hors la clé etablissement_id d'une table d'un établissement sans societe_id et les treize clés simples déclarées, chacune gardée par son déclencheur :
 
 ```sql
-select c.conrelid::regclass, c.conname from pg_constraint c join pg_attribute a on a.attrelid = c.conrelid and a.attnum = c.conkey[1] where c.contype = 'f' and array_length(c.conkey, 1) = 1 and a.attname not in ('societe_id', 'cabinet_id', 'client_societe_id') and c.confrelid in (select attrelid from pg_attribute where attname = 'societe_id' and not attisdropped) and c.conrelid in (select attrelid from pg_attribute where attname in ('societe_id', 'etablissement_id') and not attisdropped) and not (a.attname = 'etablissement_id' and c.conrelid not in (select attrelid from pg_attribute where attname = 'societe_id' and not attisdropped)) and c.conname not in ('charges_renvoyee_par_foreign', 'charges_validee_par_compte_foreign', 'declarations_fiscales_accord_par_foreign', 'fils_messages_ouvert_par_foreign', 'journal_audit_auteur_id_foreign', 'lettres_mission_signee_client_par_foreign', 'liens_cabinet_demande_par_foreign', 'liens_cabinet_repondu_par_foreign', 'liens_cabinet_termine_par_foreign', 'messages_auteur_id_foreign', 'questions_dossier_repondue_par_foreign', 'remboursements_credit_tva_saisi_par_foreign', 'signatures_electroniques_signataire_id_foreign', 'telechargements_documents_demande_par_foreign');
+select c.conrelid::regclass, c.conname from pg_constraint c join pg_attribute a on a.attrelid = c.conrelid and a.attnum = c.conkey[1] where c.contype = 'f' and array_length(c.conkey, 1) = 1 and a.attname not in ('societe_id', 'cabinet_id', 'client_societe_id') and c.confrelid in (select attrelid from pg_attribute where attname = 'societe_id' and not attisdropped) and c.conrelid in (select attrelid from pg_attribute where attname in ('societe_id', 'etablissement_id') and not attisdropped) and not (a.attname = 'etablissement_id' and c.conrelid not in (select attrelid from pg_attribute where attname = 'societe_id' and not attisdropped)) and c.conname not in ('charges_renvoyee_par_foreign', 'charges_validee_par_compte_foreign', 'declarations_fiscales_accord_par_foreign', 'fils_messages_ouvert_par_foreign', 'journal_audit_auteur_id_foreign', 'lettres_mission_signee_client_par_foreign', 'liens_cabinet_demande_par_foreign', 'liens_cabinet_repondu_par_foreign', 'liens_cabinet_termine_par_foreign', 'messages_auteur_id_foreign', 'questions_dossier_repondue_par_foreign', 'signatures_electroniques_signataire_id_foreign', 'telechargements_documents_demande_par_foreign');
 ```
 
 ## Déclencheurs

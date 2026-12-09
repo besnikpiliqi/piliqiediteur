@@ -1,7 +1,7 @@
 /* Schéma de la base de la maquette, généré par maquette/outils/generer_schema.py depuis cahier/2-base-de-donnees/.
    Ne pas modifier à la main : changer cahier/2, relancer le script et relire le diff (plan, 1.3 ; contrôle C1). */
 const SCHEMA = Object.freeze({
-  version: '7a100db0f7e79b97ae55daa606e1462d9f8b2bc4e731aac0b7f926f8a53587ac',
+  version: 'b08f8230c8a333ce2c6bce0fd3a987fab7760de5e65584f4a163f5e2a0f3b2ce',
   tables: {
     actions_traitees: {
       partie: 6,
@@ -5638,6 +5638,7 @@ const SCHEMA = Object.freeze({
         dossier_id: { type: 'bigint', nul: false, defaut: null },
         parametre: { type: 'varchar', longueur: 40, nul: false, defaut: null },
         valeur: { type: 'varchar', longueur: 100, nul: false, defaut: null },
+        rythme_ca3: { type: 'varchar', longueur: 12, nul: true, defaut: null },
         date_effet: { type: 'date', nul: false, defaut: null },
         saisi_par: { type: 'bigint', nul: false, defaut: null },
         saisi_par_nom: { type: 'varchar', longueur: 255, nul: false, defaut: null },
@@ -5655,6 +5656,7 @@ const SCHEMA = Object.freeze({
       ],
       controles: [
         { nom: 'parametres_fiscaux_dossier_regime_tva_connu', sql: "parametre <> 'regime_tva' OR valeur IN ('reel_normal', 'franchise_en_base', 'simplifie_agricole', 'remboursement_forfaitaire_agricole', 'activite_exoneree')" },
+        { nom: 'parametres_fiscaux_dossier_rythme_du_reel', sql: "(parametre = 'regime_tva' AND valeur = 'reel_normal') = (rythme_ca3 IS NOT NULL) AND (rythme_ca3 IS NULL OR rythme_ca3 IN ('mensuel', 'trimestriel'))" },
       ],
       declencheurs: [
         'parametres_fiscaux_dossier_ajout_seul_delete',
@@ -7090,6 +7092,7 @@ const SCHEMA = Object.freeze({
         demandee_le: { type: 'date', nul: false, defaut: null },
         decidee_le: { type: 'date', nul: true, defaut: null },
         decision_notee_le: { type: 'timestamptz', nul: true, defaut: null },
+        report_periode: { type: 'char', longueur: 7, nul: true, defaut: null },
         montant_verse: { type: 'bigint', nul: true, defaut: null },
         montant_impute: { type: 'bigint', nul: true, defaut: null },
         compte_dette_imputee: { type: 'varchar', longueur: 10, nul: true, defaut: null },
@@ -7108,14 +7111,14 @@ const SCHEMA = Object.freeze({
       unicites: [
         { nom: 'remboursements_credit_tva_pkey', colonnes: ['id'], ou: null },
         { nom: 'remboursements_credit_tva_societe_id_id_unique', colonnes: ['societe_id', 'id'], ou: null },
-        { nom: 'remboursements_credit_tva_societe_id_cadence_periode_unique', colonnes: ['societe_id', 'cadence', 'periode'], ou: null },
+        { nom: 'remboursements_credit_tva_une_demande_par_periode', colonnes: ['societe_id', 'cadence', 'periode'], ou: "etat <> 'annulee'" },
         { nom: 'remboursements_credit_tva_societe_id_ca3_societe_id_unique', colonnes: ['societe_id', 'ca3_societe_id'], ou: null },
         { nom: 'remboursements_credit_tva_uuid_unique', colonnes: ['uuid'], ou: null },
       ],
       cles: [
         { nom: 'remboursements_credit_tva_societe_id_foreign', colonnes: ['societe_id'], table: 'societes', vers: ['id'] },
         { nom: 'remboursements_credit_tva_societe_id_ca3_societe_id_foreign', colonnes: ['societe_id', 'ca3_societe_id'], table: 'ca3_societe', vers: ['societe_id', 'id'] },
-        { nom: 'remboursements_credit_tva_saisi_par_foreign', colonnes: ['saisi_par'], table: 'users', vers: ['id'], exception: { raison: 'déclarée au module 1 pour le compte du cabinet lié qui saisissait la demande, sans objet depuis la correction 4c du plan comptable', declencheur: 'remboursements_credit_tva_compte_de_la_societe_ou_de_son_cabinet' } },
+        { nom: 'remboursements_credit_tva_societe_id_saisi_par_foreign', colonnes: ['societe_id', 'saisi_par'], table: 'users', vers: ['societe_id', 'id'] },
         { nom: 'remboursements_credit_tva_societe_id_decision_par_foreign', colonnes: ['societe_id', 'decision_par'], table: 'users', vers: ['societe_id', 'id'] },
       ],
       controles: [
@@ -7123,19 +7126,19 @@ const SCHEMA = Object.freeze({
         { nom: 'remboursements_credit_tva_periode_lisible', sql: "periode ~ '^[0-9]{4}-(0[1-9]|1[0-2])$'" },
         { nom: 'remboursements_credit_tva_montant_positif', sql: 'montant > 0' },
         { nom: 'remboursements_credit_tva_etat_connu', sql: "etat IN ('demandee', 'annulee', 'accordee', 'accordee_en_partie', 'refusee')" },
-        { nom: 'remboursements_credit_tva_decision_datee', sql: "(etat IN ('demandee', 'annulee')) = (decidee_le IS NULL)" },
-        { nom: 'remboursements_credit_tva_decision_complete', sql: "(etat IN ('demandee', 'annulee') AND num_nonnulls(montant_verse, montant_impute, montant_refuse_forme, montant_refuse_fond, decision_par, decision_par_nom, decision_comme, decision_notee_le) = 0) OR (etat NOT IN ('demandee', 'annulee') AND num_nonnulls(montant_verse, montant_impute, montant_refuse_forme, montant_refuse_fond, decision_par, decision_par_nom, decision_comme, decision_notee_le) = 8)" },
-        { nom: 'remboursements_credit_tva_decision_egale_a_la_demande', sql: "etat IN ('demandee', 'annulee') OR (montant_verse >= 0 AND montant_impute >= 0 AND montant_refuse_forme >= 0 AND montant_refuse_fond >= 0 AND montant_verse + montant_impute + montant_refuse_forme + montant_refuse_fond = montant)" },
+        { nom: 'remboursements_credit_tva_decision_datee', sql: "etat = 'annulee' OR (etat = 'demandee') = (decidee_le IS NULL)" },
+        { nom: 'remboursements_credit_tva_decision_complete', sql: '(decidee_le IS NULL AND num_nonnulls(montant_verse, montant_impute, montant_refuse_forme, montant_refuse_fond, decision_par, decision_par_nom, decision_comme, decision_notee_le) = 0) OR (decidee_le IS NOT NULL AND num_nonnulls(montant_verse, montant_impute, montant_refuse_forme, montant_refuse_fond, decision_par, decision_par_nom, decision_comme, decision_notee_le) = 8)' },
+        { nom: 'remboursements_credit_tva_decision_egale_a_la_demande', sql: 'decidee_le IS NULL OR (montant_verse >= 0 AND montant_impute >= 0 AND montant_refuse_forme >= 0 AND montant_refuse_fond >= 0 AND montant_verse + montant_impute + montant_refuse_forme + montant_refuse_fond = montant)' },
         { nom: 'remboursements_credit_tva_etat_de_sa_decision', sql: "etat IN ('demandee', 'annulee') OR (etat = 'accordee' AND montant_refuse_forme + montant_refuse_fond = 0) OR (etat = 'refusee' AND montant_verse + montant_impute = 0) OR (etat = 'accordee_en_partie' AND montant_verse + montant_impute > 0 AND montant_refuse_forme + montant_refuse_fond > 0)" },
         { nom: 'remboursements_credit_tva_dette_imputee', sql: "(compte_dette_imputee IS NULL AND (montant_impute IS NULL OR montant_impute = 0)) OR (compte_dette_imputee IN ('444', '44551', '447') AND montant_impute > 0)" },
         { nom: 'remboursements_credit_tva_decision_par_connu', sql: "decision_comme IS NULL OR decision_comme IN ('proprietaire', 'expert_comptable')" },
         { nom: 'remboursements_credit_tva_auteur_de_sa_declaration', sql: "num_nonnulls(saisi_par, saisi_par_nom, saisi_comme) IN (0, 3) AND (saisi_comme IS NULL OR saisi_comme IN ('proprietaire', 'expert_comptable'))" },
+        { nom: 'remboursements_credit_tva_periode_du_report', sql: "(report_periode IS NULL OR report_periode ~ '^[0-9]{4}-(0[1-9]|1[0-2])$') AND (report_periode IS NOT NULL) = (montant_refuse_forme IS NOT NULL AND montant_refuse_forme > 0)" },
       ],
       declencheurs: [
         'remboursements_credit_tva_d_une_societe_au_reel',
         'remboursements_credit_tva_sans_suppression_delete',
         'remboursements_credit_tva_sans_suppression_truncate',
-        'remboursements_credit_tva_compte_de_la_societe_ou_de_son_cabinet',
         'remboursements_credit_tva_decision_une_seule_fois',
         'remboursements_credit_tva_de_sa_declaration',
       ],

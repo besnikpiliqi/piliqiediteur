@@ -4231,7 +4231,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Cas : un auteur qui n'existe pas ; un auteur de la société ; un auteur d'une autre société, chargé sans
     déclencheurs (la clé reste simple : un compte du cabinet lié à la société écrit dans son journal) ; sans auteur
     (l'éditeur ou le système).
-  - Cette clé est l'une des quatorze clés simples vers `users` que `cahier/2` déclare (un compte du cabinet lié écrit
+  - Cette clé est l'une des treize clés simples vers `users` que `cahier/2` déclare (un compte du cabinet lié écrit
     au journal du client) : `ReglesDIsolation::CLES_SIMPLES_VERS_USERS` la nomme avec son déclencheur
     `journal_audit_auteur_de_la_societe_ou_de_son_cabinet` ; dès L46, le cabinet C lié à A, avec son compte CP.
 - **Geste** : écrire chaque cas par une requête SQL directe, hors des actions et des scopes : la colonne éprouvée de
@@ -11129,7 +11129,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - `isolation-et-lectures.md` · Les données propres à une société utilisent `BelongsToSociete`
   - `isolation-et-lectures.md` · Chaque société est strictement isolée des autres, et
 - **Données de départ** :
-  - La base migrée (schéma réel de PostgreSQL) ; la liste des 14 clés simples vers `users` déclarées dans `cahier/2`,
+  - La base migrée (schéma réel de PostgreSQL) ; la liste des 13 clés simples vers `users` déclarées dans `cahier/2`,
     lue d'un seul endroit, `App\Domain\Tenancy\ReglesDIsolation` (décision du coordinateur du 08/12/2026), par
     l'application, par le SQL de nuit et par ce contrôle.
 - **Geste** : lire `pg_constraint` : chaque clé étrangère, ses colonnes et sa table cible.
@@ -11148,7 +11148,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - `CLAUDE.md` · Clés : en base, toute référence d'une table
   - `CLAUDE.md` · Chaque société est strictement isolée des autres, et
 - **Données de départ** :
-  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; pour chaque clé simple de la liste (la liste des 14 clés
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; pour chaque clé simple de la liste (la liste des 13 clés
     simples vers `users` déclarées dans `cahier/2`, lue d'un seul endroit, `App\Domain\Tenancy\ReglesDIsolation`
     (décision du coordinateur du 08/12/2026), par l'application, par le SQL de nuit et par ce contrôle), une ligne de
     A qui cite un compte de B, insérée avec le déclencheur de garde coupé dans la transaction du test.

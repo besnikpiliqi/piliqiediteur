@@ -245,7 +245,7 @@ test('les clés des tables en service vers une table d\'une société ou d\'un �
       assert.ok(cle.exception.raison.length > 0, `${cle.nom} : sa raison`);
     }
   });
-  assert.ok(CLES_EPROUVEES.some(({ cle }) => cle.exception !== undefined), 'une clé simple déclarée au moins est éprouvée (les quatorze de cahier/2 : isolation.test.js)');
+  assert.ok(CLES_EPROUVEES.some(({ cle }) => cle.exception !== undefined), 'une clé simple déclarée au moins est éprouvée (les treize de cahier/2 : isolation.test.js)');
 });
 
 test('chaque clé des tables en service est éprouvée, ou laissée de côté pour une raison nommée', () => {

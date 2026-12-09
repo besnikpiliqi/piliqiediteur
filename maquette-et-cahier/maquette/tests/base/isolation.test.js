@@ -24,7 +24,7 @@
       porte la société de la ligne, et toute clé vers une table d'un établissement son établissement (CLAUDE.md,
       point 2) : sinon la génération du schéma s'arrête. Seule passe la clé simple vers users que cahier/2 déclare
       (« ; clé simple : raison ; gardée par `déclencheur` »), avec sa raison et un déclencheur nommé de sa table ; les
-      clés de SCHEMA ainsi déclarées sont exactement les quatorze attendues, et le contrôle de nuit des clés simples de
+      clés de SCHEMA ainsi déclarées sont exactement les treize attendues, et le contrôle de nuit des clés simples de
       cahier/2 (app:verifier-isolation) excepte exactement celles-là. L'épreuve de chaque clé en service, ligne d'une
       autre société contre la base, est dans cles-de-la-societe.test.js.
 
@@ -633,12 +633,11 @@ const CLES_SIMPLES_DECLAREES = Object.freeze([
   'liens_cabinet.liens_cabinet_termine_par_foreign → liens_cabinet_comptes_des_deux_societes',
   'messages.messages_auteur_id_foreign → messages_auteur_du_cabinet_ou_du_client_lie',
   'questions_dossier.questions_dossier_repondue_par_foreign → questions_dossier_reponse_du_client_lie',
-  'remboursements_credit_tva.remboursements_credit_tva_saisi_par_foreign → remboursements_credit_tva_compte_de_la_societe_ou_de_son_cabinet',
   'signatures_electroniques.signatures_electroniques_signataire_id_foreign → signatures_electroniques_signataire_du_cabinet_ou_du_client_lie',
   'telechargements_documents.telechargements_documents_demande_par_foreign → telechargements_documents_demandeur_de_la_societe_ou_de_son_cabinet',
 ]);
 
-test('cahier/2 : les clés simples vers users déclarées, chacune gardée par son déclencheur, sont exactement les quatorze attendues', () => {
+test('cahier/2 : les clés simples vers users déclarées, chacune gardée par son déclencheur, sont exactement les treize attendues', () => {
   const { SCHEMA } = chargerLaPage();
   const declarees = Object.entries(SCHEMA.tables).flatMap(([table, definition]) => definition.cles
     .filter((cle) => cle.exception !== undefined)
@@ -651,7 +650,7 @@ test('cahier/2 : les clés simples vers users déclarées, chacune gardée par s
   }));
 });
 
-test('cahier/2 : le contrôle de nuit des clés simples (app:verifier-isolation) excepte exactement les quatorze clés simples déclarées', () => {
+test('cahier/2 : le contrôle de nuit des clés simples (app:verifier-isolation) excepte exactement les treize clés simples déclarées', () => {
   const debut = 'select c.conrelid::regclass, c.conname from pg_constraint c join pg_attribute a on a.attrelid = c.conrelid and a.attnum = c.conkey[1] where c.contype = \'f\' and array_length(c.conkey, 1) = 1 and a.attname not in (\'societe_id\', \'cabinet_id\', \'client_societe_id\')';
   const controles = fs.readFileSync(FICHIER_DU_CONTROLE, 'utf8').split('\n').filter((ligne) => ligne.startsWith(debut));
   assert.equal(controles.length, 1, 'un seul contrôle de nuit des clés simples');

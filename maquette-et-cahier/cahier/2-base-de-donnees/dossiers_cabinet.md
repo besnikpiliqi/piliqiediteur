@@ -5,7 +5,7 @@
 - Nom dans le code existant : aucun (nouvelle table)
 - Migration existante : aucune (nouvelle table)
 - État : nouvelle
-- Ce qui change : S71 (dossiers par SIREN, liés ou non) ; S126 (états du dossier) ; S74 (coordonnées) ; EF-M01-01, EF-M01-13, EF-M22-01, EF-M24-01
+- Ce qui change : S71 (dossiers par SIREN, liés ou non) ; S126 (états du dossier) ; S74 (coordonnées) ; EF-M01-01, EF-M01-13, EF-M22-01, EF-M24-01 ; date de création lue au répertoire Sirene par `dossier.creer` (correction 4d du plan comptable)
 
 ## Description
 
@@ -26,7 +26,7 @@
 | `denomination` | varchar(200) | non | — | raison sociale, ou nom du foyer |
 | `forme_juridique` | varchar(30) | oui | — |  |
 | `code_ape` | varchar(6) | oui | — |  |
-| `date_creation` | date | oui | — |  |
+| `date_creation` | date | oui | — | date de création de l'entreprise du dossier, lue au répertoire Sirene (`dateCreationUniteLegale`) par le geste qui crée le dossier (`dossier.creer`), et relue et réécrite à chaque relecture du répertoire pour ce dossier, sans rien changer d'enregistré ; jamais copiée de la société cliente ; nulle quand le répertoire n'en donne pas, et pour un foyer fiscal (correction 4d du plan comptable) |
 | `adresse` | varchar(255) | oui | — |  |
 | `complement_adresse` | varchar(255) | oui | — |  |
 | `code_postal` | varchar(10) | oui | — |  |

@@ -15,7 +15,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
 
 ## Décisions de l'éditeur
 
-- Société ou établissement suspendu, fermé, résilié ou révoqué : lecture seule (consultation et téléchargements), plus aucune vente ni aucun e-mail aux clients.
+- Société ou établissement suspendu, fermé, résilié ou révoqué : lecture seule (consultation et téléchargements), plus aucune vente ni aucun e-mail aux clients. Une société résiliée ou révoquée montre à ses comptes la même lecture seule qu'une société suspendue, avec un bandeau qui dit pourquoi et que ses documents se conservent dix ans (décision du 09/12/2026).
   - Clôtures, statuts, déclarations et preuves d'exonération (preuves d'export ou de livraison, n° du bordereau de détaxe et date de son visa, notés par qui a l'autorisation de les noter) continuent jusqu'au bout : ces obligations survivent à la suspension, à la fermeture et à la résiliation.
   - Une société suspendue ou résiliée met tous ses établissements en lecture seule ; son espace d'administration reste consultable et son équipe gérable.
   - Dans une société suspendue, résiliée ou révoquée, fermer un établissement reste permis (son statut survit, comme ses clôtures) ; en créer, en rouvrir ou en modifier un (paramètres, activités, « Je vends moi-même ici ») est refusé.

@@ -1907,3 +1907,239 @@ Fichiers changés dans cette partie :
   - `rp6.md` (20 458 caractères et 21 233 octets ; le fichier de règles passerait à 23 021 caractères et 23 883 octets, sous 40 000) et ce rapport ;
   - `outils-lp67/essais_c10.py` ;
   - les scripts de `outils-4c/`.
+
+## 11. Correction 4d du plan comptable
+
+Consigne : `/tmp/claude-0/s/776445562285/scratchpad/modules-etapes/consigne-correction-4d.md`. Elle reporte dans la copie les décisions du coordinateur sur les points 10.12 et confirme les quatre écarts de 10.9. Les règles sont dans le dépôt principal (commits `a4377fa4` et `96c40b0a`).
+
+J'ai travaillé dans la même copie, sur `dba405ca`, sans commit ni push. `CLAUDE.md`, `.claude/` et `stash@{0}` n'ont pas été touchés ; le stash est toujours là (`stash@{0}: On travail-modules-etapes: travail-modules-etapes`). Aucun test PHP n'a été lancé. Je n'ai ouvert aucun autre chantier.
+
+Chaque changement est fait par un script gardé, qui vérifie que chaque texte remplacé existe une fois et une seule : `/tmp/claude-0/s/776445562285/scratchpad/modules-etapes/outils-4d/` (`g1` à `g4` pour `cahier/2`, `p1` à `p4` pour le plan, `c1` pour `cahier/5`, `c2` pour `cahier/1`, `r1` pour `rp6.md`). Seul `cahier/2-base-de-donnees/remboursements_credit_tva.md` a été réécrit en entier. Les fichiers d'avant sont gardés dans `/tmp/claude-0/s/776445562285/scratchpad/modules-etapes/avant-4d/`.
+
+Les numéros de ligne de cette partie sont ceux des fichiers tels qu'ils sont maintenant. « Le plan » est `PLAN-BASE-DANS-LE-NAVIGATEUR.md`.
+
+### 11.1 Décision 1 : une copie n'est jamais refusée
+
+Quand la ligne 26 d'une période change (une note corrigée, ou une copie qui remplace une note), la demande de cette période devient `annulee`, avec sa décision si elle en a une. Les deux restent en historique, lisibles dans l'espace de la société. Une nouvelle demande naît du nouveau montant, sans décision, quand ce montant est positif. Avec la même ligne 26, la demande suit la déclaration et garde sa décision.
+
+Où :
+- `cahier/2`, `remboursements_credit_tva.md` :
+  - `montant` ne change plus jamais ; `annulee` est un état final ;
+  - l'unicité de la période ne compte que les demandes non annulées : `remboursements_credit_tva_une_demande_par_periode : (societe_id, cadence, periode) où etat <> 'annulee'` (ligne 50) ;
+  - `remboursements_credit_tva_decision_datee` et `remboursements_credit_tva_decision_egale_a_la_demande` laissent une demande annulée garder sa décision (lignes 63 et 65) ;
+  - phrases des déclencheurs `remboursements_credit_tva_de_sa_declaration` et `remboursements_credit_tva_decision_une_seule_fois` (lignes 78 et 79), et de la demande annulée (ligne 82) ;
+  - la seconde requête « Chaînes » du contrôle de la nuit dit maintenant : la demande non annulée suit la ligne qui reste, et une demande annulée a sa remplaçante quand la nouvelle ligne 26 est positive.
+- `cahier/2`, `ca3_societe.md`, ligne 82 : `ca3_societe_sa_demande_de_remboursement` annule ou fait suivre ; il ne refuse plus rien.
+- Le plan : `ca3.noter` et `ca3.corriger` (ligne 2096) ; tests de la demande (ligne 2142) ; `declaration.accuse_recu` (ligne 3063) ; test de la demande d'une copie (ligne 3097).
+- `cahier/5` : L35, lignes 1511, 1528 et 1529 ; L60, ligne 2131.
+
+Les deux tests demandés sont écrits (plan, ligne 3097 ; `cahier/5`, ligne 2131) :
+- une copie dont la ligne 26 diffère de celle d'une demande décidée (999 € ou 1 001 € pour 1 000 €) passe, sans alerte ; l'ancienne demande et sa décision restent lisibles, annulées ; la nouvelle n'a pas de décision ;
+- une copie de même ligne 26 garde la demande et sa décision.
+
+Les mêmes tests existent pour une note corrigée (plan, ligne 2142).
+
+### 11.2 Décisions 2 et 4 : la décision dit la période de son report
+
+Nouvelle colonne `remboursements_credit_tva.report_periode` (`char(7)`, AAAA-MM, nulle permise ; `remboursements_credit_tva.md`, ligne 32). Nouveau contrôle `remboursements_credit_tva_periode_du_report` (ligne 70) : la période est lisible, et elle est remplie si et seulement si la part refusée en la forme est positive.
+
+`remboursements_credit_tva_decision_une_seule_fois` (ligne 79) refuse comme période du report :
+- une période qui ne commence pas une déclaration que le régime de la société prévoit ;
+- une période qui ne commence pas après la période de la demande ;
+- une période dont la dernière ligne de `ca3_societe`, lue dans la société de la ligne seule, est une copie ;
+- au module 11, une période notée dont l'écriture de liquidation est déjà générée.
+
+Il laisse passer une période sans ligne, ou dont la dernière ligne est une note.
+
+La branche du module 11 se code en L37, qui génère les liquidations des notes, avec son test (`cahier/5`, ligne 1590). L35 (ligne 1529) et L60 (ligne 2131) renvoient à L37.
+
+Le geste `remboursement_credit_tva.noter_decision` (plan, ligne 2097) :
+- l'écran propose d'office la première période qui suit celle de la demande et n'est pas encore déclarée ;
+- la chaîne de la société ajoute la part à la ligne 22 de cette seule période, une seule fois ; l'instant de la note ne choisit plus aucune CA3 ;
+- avec un cabinet lié, la tâche `declaration.reprendre_apres_decision` (origine `systeme`, plan, ligne 3062) remet à reprendre la CA3 de cette période quand elle est préparée et pas encore télétransmise : statut `en_preparation`, accord effacé, et un « À faire » pour l'équipe du dossier et pour le propriétaire de la société. Une CA3 déjà télétransmise ne change pas, et la tâche lève une alerte ;
+- `declaration.transmettre` est refusé quand la ligne 22 de la CA3 n'est plus celle que donnent la chaîne et les décisions (ligne 3059) ;
+- `declaration.preparer` lit cette seule période (ligne 3061).
+
+Les tests demandés sont écrits :
+- l'exemple de 10.12-2 (plan, ligne 2143 ; cas 17 sexies, ligne 2379 ; `cahier/5`, L35, ligne 1529, et L60, ligne 2131) : mars noté le 18/04 avec une ligne 27 de 1 300 €, la décision notée le 20/04 avec la période mars. Jusqu'au 20/04, la liquidation de mars attend. Une fois la décision notée, mars n'a plus d'écart et son écriture se génère une seule fois. Avril ne porte pas la part ;
+- l'exemple de 10.12-4 (plan, ligne 3096 ; `cahier/5`, ligne 2131) : le cabinet a préparé mars le 19/04, et le propriétaire a donné son accord le 19/04. La décision est notée le 20/04 avec la période mars. La préparation revient à reprendre, l'accord tombe, et la télétransmission est refusée d'ici là. Préparée de nouveau, mars porte les 300 € une seule fois, et sa copie se liquide sans écart ;
+- une période copiée choisie : refusée (plan, ligne 2143). La consigne dit « déposée ou copiée » : voir 11.10, point 4, et 11.11, point 3 ;
+- une autre société : la décision d'une demande d'une autre société est introuvable, et une copie ou une note de mars dans une autre société ne change rien au choix de mars (plan, ligne 2143) ;
+- aussi : la période exigée ou refusée selon la part ; la période de la demande refusée, la suivante permise ; au trimestriel, 2026-05 refusée, 2026-04 permise ; la décision notée le 16/03 avec mars, pas encore déclarée ; mars noté sans la part et liquidé, puis la décision avec mars refusée, avril permise ; la période proposée d'office ; mai jamais ; l'écriture de la décision la même quelle que soit la période.
+
+### 11.3 Décision 3 : une liquidation attend ce dont elle dépend
+
+L'écriture de liquidation d'une déclaration se génère une seule fois, quand chaque période d'avant est déclarée ou notée et que sa ligne 22 s'accorde à la chaîne, décisions de remboursement comprises. Une période d'avant ni déclarée ni notée fait attendre chaque période qui la suit, même quand une période déclarée après elle ancre de nouveau la chaîne du crédit (11.10, point 8). D'ici là, il n'y a ni écriture ni alerte d'écart, seulement l'« À faire » du propriétaire qui dit ce qui manque :
+- « La CA3 de mars 2026 est à noter : la liquidation d'avril l'attend. » ;
+- « Une décision sur le remboursement demandé pour janvier 2026 est à noter : la liquidation de mars l'attend. »
+
+Une fois générée, l'écriture ne se recalcule jamais. Générée après le figement du mois de son dépôt, elle s'inscrit au premier jour de la première période non figée, avec « survenu le … ». Une déclaration qui en remplace une dont l'écriture attend encore n'a rien à extourner.
+
+Où :
+- le plan : ligne « CA3 déposée ou notée » de l'inventaire (ligne 2341) ; clôture (ligne 2397) ; tests (ligne 2515) ;
+- `cahier/2`, `ca3_societe.md`, ligne 86 ;
+- `cahier/5` : L37, ligne 1590 ; L60, ligne 2131 ; L64, ligne 2176 ;
+- `rp6.md`, lignes 68 à 70 et 87.
+
+Les tests de 10.12-3 sont écrits (plan, ligne 2515 ; `cahier/5`, lignes 1590 et 2131) :
+- avril noté avant mars : avril sans écriture ni alerte d'écart, avec son « À faire » ; la clôture est refusée ;
+- mars noté ensuite : l'écriture de mars, puis celle d'avril, se génèrent une seule fois ;
+- une correction de mars faite ensuite : l'extourne de mars et sa nouvelle écriture ; celle d'avril ne se régénère pas ;
+- une correction d'avril pendant qu'il attend : rien à extourner ;
+- après la levée d'une suspension, mars ni déclaré ni noté, avril noté, qui ancre de nouveau la chaîne, et mai noté : avril et mai attendent tous deux mars ; mars noté, les trois écritures se génèrent, une seule fois chacune (plan, ligne 2515 ; `cahier/5`, lignes 1590 et 2131).
+
+### 11.4 Décision 5 : LP-68 rend aussi les demandes notées
+
+LP-68 rend chaque demande non annulée de la société, portée par une CA3 que ce cabinet a télétransmise ou par une note de la société, avec sa décision : la période et le montant de la demande, la date de la décision, l'instant de sa note, ses quatre parts et la période de son report. Elle ne rend jamais `demandee_le`, le compte de la dette ni l'auteur.
+
+Où :
+- table 1.7, ligne 400 ;
+- module 17 : texte (ligne 3052) et tests de lecture (ligne 3095) ;
+- `cahier/5`, L60, ligne 2131.
+
+Tests : une demande portée par une note est rendue avec sa décision ; une demande sans décision rend sa période et son montant seuls ; jamais une demande annulée ; les refus (autre cabinet, lien terminé, membre hors de l'équipe, assistant, consultation) restent.
+
+### 11.5 Décision 6 : le rythme de la CA3 d'un dossier
+
+`parametres_fiscaux_dossier` a une nouvelle colonne `rythme_ca3` (`varchar(12)`, nulle permise ; ligne 26). Nouveau contrôle `parametres_fiscaux_dossier_rythme_du_reel` (ligne 41) : le rythme est rempli si et seulement si la ligne est `regime_tva` au réel normal, et vaut `mensuel` ou `trimestriel`. La table reste en ajout seul, avec ses trois déclencheurs : un changement de rythme ajoute une ligne `regime_tva` datée (ligne 46). Le rythme d'un client lié se lit dans la société, par LP-37.
+
+Où :
+- le plan, module 16 : nettoyage (ligne 2950), geste `parametres_fiscaux_dossier.regler` (ligne 2968), tests (ligne 3005) ;
+- le plan, module 17 : `declaration.preparer` prépare au rythme en vigueur (ligne 3056) ; tests de R21 (ligne 3098) ;
+- `cahier/1` : EF-M01-03 (ligne 428) ; R21 (ligne 1429), « paramétré au réel normal trimestriel à compter du 01/01/2027 » ;
+- `cahier/5` : L53, lignes 2049 et 2050 ; L60, lignes 2128 et 2129.
+
+Tests : reel_normal avec un rythme, permis ; sans rythme, refusé ; un rythme sur une autre ligne, refusé ; `MENSUEL`, `annuel` ou vide, refusés ; R21 : reel_normal trimestriel du 01/01/2027, puis reel_normal mensuel du 01/04/2027, permis ; la CA3 du premier trimestre 2027 préparée, une CA3 mensuelle de janvier 2027 refusée ; avril 2027 permise, le deuxième trimestre 2027 refusé ; un client lié lit le rythme de la société ; isolation.
+
+### 11.6 Décision 7 : la date de création du dossier
+
+Le geste qui crée le dossier est `dossier.creer` (plan, module 13, ligne 2721). Il lit la date au répertoire Sirene (`Services.insee.unite(siren)`, `dateCreationUniteLegale`). Elle est nulle quand le répertoire n'en donne pas, et pour un foyer fiscal. Elle n'est jamais copiée de la société cliente. Chaque relecture du répertoire pour ce dossier la relit.
+
+Où :
+- `cahier/2`, `dossiers_cabinet.md`, ligne 29 ;
+- `cahier/1`, EF-M01-01 (ligne 426) ;
+- `cahier/5`, L48, ligne 1897.
+
+Test (plan, ligne 2775 ; `cahier/5`, ligne 1897) : le répertoire donne le 15/03/2026, la date vaut le 15/03/2026 ; sans date, nulle ; un SIREN inscrit dont la société a une autre date : la date du répertoire, et le même résultat que pour un SIREN libre ; un foyer fiscal : nulle.
+
+### 11.7 Décision 8 : la clé simple `saisi_par` est retirée
+
+`saisi_par` devient la clé composée `(societe_id, saisi_par) → users (societe_id, id)` (`remboursements_credit_tva.md`, lignes 56 et 77). Son déclencheur de garde, `remboursements_credit_tva_compte_de_la_societe_ou_de_son_cabinet`, est retiré.
+
+Où :
+- `0-controle-verifier-isolation.md` : la table passe à 5 déclencheurs (ligne 112) ; la clé est retirée de la liste des clés simples exceptées ; il en reste treize ;
+- le plan : l'exemple de 1.3 (ligne 164) est maintenant `journal_audit.auteur_id` ; « 13 clés aujourd'hui » en 1.3 (ligne 183 ; c'était « 14 ») ; module 10 (lignes 2022 et 2055) ;
+- `cahier/7-tests-de-piliqi/module-01-socle.md` : « treize » et « 13 » (lignes 4234, 11132 et 11151).
+
+**L'inventaire de `isolation.test.js` change avec le schéma. Aucun test n'est affaibli.** L'entrée de la clé est retirée de `CLES_SIMPLES_DECLAREES`, et « quatorze » devient « treize » dans le commentaire et dans les titres des deux tests (lignes 27, 640 et 653). Les deux tests comparent toujours la liste exacte (`assert.deepEqual`) : une clé simple de trop ou de moins dans le schéma les fait échouer, comme avant. `cles-de-la-societe.test.js` (ligne 248) ne change que son message. Les tests du déclencheur retiré partent avec lui.
+
+### 11.8 Écarts de 10.9 confirmés
+
+Les quatre écarts sont maintenant la règle :
+- les déclarations annuelles portent une demande (cadence `annuelle`) ;
+- l'état `annulee` ;
+- la période du report, choisie par la décision, remplace ma lecture « sans cabinet lié » ;
+- LP-68 rend la date, l'instant de la note et la période.
+
+### 11.9 Tests remplacés, et pourquoi
+
+Aucun test n'est affaibli : chacun testait une règle qui a changé.
+- Les tests de 4c qui suivaient l'instant de la note de la décision (limites à 9 h 59 min 59 s et à 10 h 00 min 01 s ; « la TVA d'avril lue le 19/04 » ; « mars ne change pas, avril les porte ») : remplacés par les tests de la période du report (11.2). Plan, ligne 2143 ; `cahier/5`, ligne 1529.
+- Le cas 17 sexies (« décision notée le 16/03 à 9 h » ; « notée le 20/04 : avril les porte ») : remplacé par la période mars, choisie le 16/03 puis le 20/04. Plan, ligne 2379 ; `cahier/5`, ligne 2131.
+- Les tests de 4c de la ligne 22 du cabinet (« la première CA3 préparée après la note », limites à 9 h 59 et à 10 h 01) : remplacés par les tests de la préparation qui revient à reprendre (11.2). Plan, ligne 3096 ; `cahier/5`, ligne 2131.
+- Les tests de 4c où la demande suivait chaque nouveau montant (« à 800 €, 800,00 € » ; « redevient demandee ») : remplacés par l'annulation et la nouvelle demande (11.1). Plan, ligne 2142 ; `cahier/5`, ligne 1529.
+- « après une décision, une correction d'une autre ligne 26 refusée », et la copie refusée avec son alerte : remplacés par « permise ; l'ancienne demande et sa décision annulées ; la nouvelle sans décision » (décision 1).
+- « la demande changée (montant hors du suivi de sa déclaration), refusée » devient « le montant d'une demande changé, refusé » : le montant ne change plus jamais. Le test est plus strict.
+- Les tests du déclencheur de garde de `saisi_par`, retiré avec lui (11.7).
+
+### 11.10 Mes lectures, à confirmer
+
+1. **« La ligne 22 s'accorde à la chaîne. »** La ligne 22 ne se note pas. Je la vérifie donc par l'écart de la liquidation. Un écart au-delà de la borne attend tant qu'une demande d'une période d'avant, non annulée, n'a pas de décision notée. Sinon, c'est l'alerte habituelle. Plan, ligne 2341 ; `ca3_societe.md`, ligne 86.
+2. **Une liquidation qui attend bloque la clôture.** Plan, ligne 2397 ; `cahier/5`, ligne 2176 ; `rp6.md`, ligne 87.
+3. **« Une période déjà notée, dont la ligne 27 la comprend. »** Une période notée dont l'écriture de liquidation est déjà générée n'a pas la part dans sa ligne 27 : sinon son écart l'aurait fait attendre. Elle est donc refusée comme période du report. C'est la branche du module 11 de `remboursements_credit_tva_decision_une_seule_fois`.
+4. **« Déposée » se lit, dans la société, comme « copiée ».** La société ne dépose pas de CA3 dans PILIQI : la CA3 que le cabinet lié dépose y arrive en copie à l'accusé. La base refuse donc une période copiée. Voir 11.11, point 3, pour la CA3 télétransmise dont l'accusé n'est pas encore arrivé.
+5. **`rythme_ca3` est une colonne de la ligne `regime_tva`**, comme `regimes_tva_societe.rythme_ca3`, pas un paramètre à part.
+6. **La tâche `declaration.reprendre_apres_decision`** est une tâche système, lancée après la transaction de la décision, avec le lien et la période du report, que LP-68 rend déjà au cabinet. Elle écrit dans le dossier du lien seul. La règle dit que la préparation « revient à reprendre », sans dire qui le fait.
+7. **LP-68 ne rend pas une demande annulée.** La règle (`isolation-et-lectures.md`, commit `a4377fa4`) dit « chaque remboursement demandé par une CA3 de la société, télétransmise par le cabinet ou notée », sans exclure les demandes annulées. Je les exclus : la part refusée en la forme d'une demande annulée ne revient plus sur aucune ligne 22, et le cabinet n'a rien à en faire. Plan, lignes 400, 3052 et 3095.
+8. **« Chaque période d'avant »** : chaque période de la société que PILIQI connaît avant celle de la déclaration. Une période manquante fait attendre toutes celles qui la suivent, même après une période qui ancre de nouveau la chaîne (décision 1 de 4c). Test : mai attend mars comme avril (11.3).
+
+### 11.11 Cas à trancher par le coordinateur
+
+1. **L'écriture d'une décision dont la demande est annulée.** La règle garde la décision en historique, et rien d'enregistré ne se recalcule. Son écriture reste donc. Exemple : une demande de 1 000 €, puis une décision : 400 versés, 200 imputés, 300 refusés en la forme, 100 au fond. Ensuite, la ligne 26 passe à 999 €.
+   - La liquidation corrigée extourne `44583` débit 1 000 et passe `44583` débit 999.
+   - L'écriture de l'ancienne décision reste : `44583` crédit 600, `44567` débit 300.
+   - Le virement de 400 a déjà crédité `44583`.
+   - `44583` est alors créditeur de 1 €. Quand la décision de la nouvelle demande est notée, ses parts s'ajoutent : `44567` est débité deux fois de la part refusée en la forme, et `44583` crédité deux fois.
+   
+   Proposition : l'annulation génère, à sa date, l'extourne de l'écriture de la décision annulée, comme une correction extourne la liquidation qu'elle remplace. Rien ne se recalcule : c'est une écriture nouvelle. Plan, lignes 2343 et 2515 ; `remboursements_credit_tva.md`, ligne 82.
+2. **LP-68 et la copie d'un cabinet précédent.** La consigne dit « télétransmise par lui ou notée », la règle « télétransmise par le cabinet ou notée ». Je l'ai lu comme « par ce cabinet ». Une demande portée par la copie d'un cabinet lié précédent n'est alors ni l'une ni l'autre. Le nouveau cabinet ne la lit donc pas. Sa CA3 de la période du report n'aura pas la part, alors que la chaîne de la société l'a. Sa copie aura un écart de cette part : alerte, clôture bloquée. Faut-il rendre toute demande non annulée de la société ? Plan, lignes 400 et 3095.
+3. **CA3 télétransmise, accusé pas encore reçu.** La société ne voit pas une télétransmission avant sa copie. Une décision notée pendant ce temps avec cette période passe donc. La tâche trouve la CA3 déjà télétransmise : elle ne la change pas et lève l'alerte. Quand la copie arrive, sa ligne 22 n'a pas la part : écart, alerte, clôture bloquée. Faut-il que le geste refuse cette période, en lisant l'état de la télétransmission ? Ce serait une nouvelle lecture permise. Ou faut-il garder l'alerte, la société choisissant alors une autre période ? Mais la décision ne se change plus. Plan, lignes 2097 et 3062.
+4. **Aucun geste ne relit encore le répertoire pour un dossier.** La date se relit « à chaque relecture du répertoire pour ce dossier », mais aucun geste du plan ne fait cette relecture. Je l'ai écrit tel quel, sans créer de geste. Plan, ligne 2721.
+
+### 11.12 À faire vérifier par un professionnel
+
+Rien de nouveau. Le compte `6352` de 10.11 reste à faire vérifier.
+
+### 11.13 `rp6.md`
+
+- Ligne 5 : la correction 4d est citée.
+- Ligne 66 : la part refusée en la forme revient sur la ligne 22 de la période que dit la décision. C'est soit une période déjà notée, dont la ligne 27 la comprend, soit une période pas encore déclarée. Jamais une période copiée, ni une période notée dont la liquidation est déjà générée. Une demande annulée garde l'écriture déjà générée de sa décision (voir 11.11, point 1).
+- Lignes 68 à 70 : la liquidation qui attend, générée une seule fois, jamais recalculée ; l'alerte seulement quand rien ne manque ; rien à extourner pour une ligne qui attend encore.
+- Ligne 87 : une liquidation qui attend bloque la clôture.
+- Le texte à coller fait 21 796 caractères (22 658 octets). Le fichier de règles passerait de 2 562 à 24 359 caractères (de 2 649 à 25 308 octets), sous 40 000. Ligne 3 mise à jour.
+- Les lignes 66 à 70 et 87 portent aussi mes lectures de 11.10 (points 1 à 3 et 8) et le cas 11.11, point 1. Si le coordinateur en refuse une, `rp6.md` change avec elle.
+
+### 11.14 Comptes et listes
+
+- § 6.1 du plan :
+  - module 10 (ligne 3986) : 10 tables, 27 unicités, 31 clés, 45 contrôles, 33 déclencheurs, dont 22 nommés ;
+  - module 16 (ligne 3992) : 24 tables, 34, 97, 23, 17 (8) ;
+  - total (ligne 4003) : 418, 774, 368, 508 (214), soit 2 068 règles ;
+  - phrase de la ligne 4005.
+- Module 10 :
+  - « Avant nettoyage » (ligne 2017) : 22, 27, 36, 25 (17), plus `ca3_societe` : 5, 4, 9, 8 (5) ;
+  - titre de la liste (ligne 2035) : « 22 de `cahier/2`, et 3 que ce module y ajoute ».
+- Module 16, ligne 2944 : 23 contrôles, `parametres_fiscaux_dossier_rythme_du_reel` compris.
+- Les 26 lignes du § 6.1 sont égales à celles que calcule le script.
+- Script des listes (`outils-qc4/listes_declencheurs_nommes.py`) : les 26 modules d'accord ; total 214.
+
+### 11.15 Sorties des contrôles
+
+Tous lancés depuis `maquette-et-cahier/`, après la dernière modification. Les journaux sont dans `/tmp/claude-0/s/776445562285/scratchpad/modules-etapes/qe-controles/` (fichiers `4d-*.log`).
+
+| Contrôle | Code de retour | Sortie |
+|---|---|---|
+| `python3 -B maquette/outils/generer_schema.py cahier/2-base-de-donnees maquette/demo/base/schema.js` | 0 | « 255 tables lues, 239 hors partie 18, 232 générées … » ; `schema.js` de 545 644 octets |
+| `python3 -B maquette/demo/build.py` | 1 | s'arrête sur C10 seul (« la règle isolation-et-lectures.md a maintenant 66 entrées feuilles de lectures permises (verifier.py en attend 68) ») et n'écrit rien |
+| `python3 -B maquette/demo/build.py --publique` | 1 | même arrêt, sur C10 seul |
+| `python3 -B maquette/outils/verifier.py` | 1 | C10 seul en échec, même message ; 28 notes ; le journal est identique à `4c-verifier.log` |
+| `node --test 'maquette/tests/base/*.test.js'` | 1 | 2 844 tests, 2 843 réussis, 1 échec : le test de C10 (`verifier.test.js`), pour la même cause |
+| `python3 -B ../../outils-qc4/verifier_regle_principale.py` | 0 | « échecs : 0 » |
+| `python3 -B ../../outils-lp67/construire_avec_la_regle_principale.py .` | 0 | `piliqi-demo.html` de 3 472 169 octets |
+| `python3 -B ../../outils-lp67/construire_avec_la_regle_principale.py . --publique` | 0 | `piliqi-demo-publique.html` de 3 472 168 octets |
+| `python3 -B outils-lp67/essais_c10.py copie/maquette-et-cahier` (depuis `modules-etapes`) | 0 | ses six assertions sont vraies, avec 67 et 68 |
+| `python3 -B outils-qc4/compter_6_1.py copie/maquette-et-cahier/ --json qe-controles/4d-compte.json` (depuis `modules-etapes`) | 0 | les 26 lignes du § 6.1 ; total 232, 418, 774, 368, 508 (214), 2 068 règles |
+| `python3 -B outils-qc4/listes_declencheurs_nommes.py copie/maquette-et-cahier` (depuis `modules-etapes`) | 0 | les 26 modules d'accord ; total 214 |
+
+**C10 est le seul échec**, comme en 4b et 4c : la copie de `isolation-et-lectures.md` a 66 entrées, celle du dépôt principal 68. Avec la règle principale, C10 passe.
+
+Aucun dossier `__pycache__` dans la copie.
+
+Textes périmés cherchés dans toute la copie (fichiers `.md`, `.js`, `.py` et `.html`) et dans `rp6.md`. Aucun ne reste :
+- « première CA3 que PILIQI prépare après », « première préparée après la note », « préparée avant la note », « sans CA3 à l'instant », « à l'instant de la note », « lue le 19/04 » ;
+- « redevient demandee », « qui changerait le montant », « refusée quand elle changerait » ;
+- « cas soumis au coordinateur », « point soumis », « à confirmer par le coordinateur » ;
+- « quatorze » et « 14 clés » pour les clés simples (la dernière, plan, ligne 183, corrigée en « 13 clés »).
+
+Ce qui reste, exprès :
+- « 9 h 59 » et « 10 h 01 » ne restent que pour dire que ces tests de 4c sont remplacés (plan, lignes 2143 et 3096 ; `cahier/5`, lignes 1529 et 2131) ;
+- `remboursements_credit_tva_compte_de_la_societe_ou_de_son_cabinet` ne reste que pour dire qu'il est retiré (plan, ligne 2022).
+
+Fichiers changés dans cette partie :
+- le plan ;
+- `cahier/1-cahier-des-charges.md` et `cahier/5-plan-de-construction.md` ;
+- `cahier/2` : `0-controle-verifier-isolation.md`, `0-index.md`, `ca3_societe.md`, `dossiers_cabinet.md`, `parametres_fiscaux_dossier.md` et `remboursements_credit_tva.md` ;
+- `cahier/7-tests-de-piliqi/module-01-socle.md` ;
+- `maquette/tests/base/isolation.test.js` et `maquette/tests/base/cles-de-la-societe.test.js` ;
+- trois fichiers régénérés : `schema.js`, `piliqi-demo.html` et `piliqi-demo-publique.html` ;
+- hors de la copie : `rp6.md`, ce rapport, et les scripts de `outils-4d/`.

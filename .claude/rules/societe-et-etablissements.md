@@ -11,7 +11,7 @@ paths:
 ---
 # Société et établissements
 
-Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce thème s'ajoute ici, courte et claire, sans la discussion qui l'a amenée.
+Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce thème s'ajoute ici, courte et claire, sans la discussion qui l'a amenée. L'inscription et la vérification de la société, le contrôle de chaque établissement au répertoire Sirene, le type et le code d'activité sont dans « Inscription et vérification de la société » (`inscription-et-verification.md`).
 
 ## Décisions de l'éditeur
 
@@ -20,6 +20,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Une société suspendue ou résiliée met tous ses établissements en lecture seule ; son espace d'administration reste consultable et son équipe gérable.
   - Dans une société suspendue, résiliée ou révoquée, fermer un établissement reste permis (son statut survit, comme ses clôtures) ; en créer, en rouvrir ou en modifier un (paramètres, activités, « Je vends moi-même ici ») est refusé.
   - La société ferme elle-même un établissement et le rouvre elle-même (propriétaire ou administrateur autorisé, mot de passe redemandé), après le contrôle de son établissement au répertoire Sirene, relu à chaque réouverture après les contrôles de PILIQI (autorisation, mot de passe) : un établissement fermé ou inconnu au répertoire ne se rouvre pas ; elle le fait même avant la validation de la société ; l'établissement rouvert n'a alors aucune période d'activité tant qu'elle n'est pas validée. Une réouverture ne lève jamais une suspension décidée par l'éditeur.
+  - La carte d'un établissement fermé dit « Fermé le JJ/MM/AAAA », le jour de la fin de sa dernière période d'activité au calendrier de son territoire, jamais l'heure ; « Fermé » seul quand il n'a ni période d'activité ni territoire.
   - Seul le propriétaire cède un établissement (nom de l'établissement retapé, mot de passe redemandé), une fois la société validée (avant, il se ferme pour cessation), qu'il soit ouvert ou déjà fermé, temporairement ou pour cessation, sans le rouvrir ni le recontrôler au répertoire Sirene. Un établissement cédé ne se rouvre jamais.
   - Une société et un établissement ne se suppriment jamais. Un SIRET réservé par un établissement d'une société validée ne sert jamais à un autre établissement, sauf libération par la procédure de l'éditeur d'un SIRET saisi par erreur ou usurpé, ou d'un établissement dont le territoire a été mal lu au répertoire ; le refus d'un SIRET réservé par un établissement de la société dit qu'il reste réservé à l'historique de cet établissement, jamais qu'une autre société l'a réservé.
 
@@ -89,57 +90,6 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - La contre-passation d'un paiement de la facture régularisée reporte sur elle ce que la rectificative avait reçu de cet avoir, le dû se rouvrant sur la rectificative ; une facture régularisée ne se relance jamais, ni à la main ni d'elle-même.
   - Un changement de SIRET (déménagement) se fait par la société, contrôlé au répertoire Sirene, prend effet le jour même, garde le même établissement et son historique, et l'ancien SIRET reste réservé. Un déménagement qui change le territoire de l'établissement (métropole, Corse, un département d'outre-mer, Saint-Martin, Saint-Barthélemy ou Saint-Pierre-et-Miquelon), donc sa taxe et ses taux, son heure ou son département, passe par un nouvel établissement.
   - Une activité reprise par une autre société s'ouvre dans le compte de celle-ci, qui saisit ou importe son catalogue et fait un inventaire d'ouverture. L'établissement cédé est fermé pour cession, ou passe à la cession s'il était déjà fermé ; son stock sort au coût moyen, journalisé, et cette valeur hors taxe est remise au propriétaire pour la rapprocher du prix de cession ; rien d'autre ne suit, et ni les factures, ni les paiements, ni les archives de la société d'origine ne bougent.
-
-- Vérification de la société : un SIREN n'appartient qu'à une seule société dans tout PILIQI.
-  - Une société s'inscrit avec son SIREN, son type d'activité et l'adresse e-mail et le mot de passe de son propriétaire, rien de plus.
-  - Refus à l'inscription, d'après la catégorie juridique lue au répertoire Sirene, chacun avec sa raison :
-    - une personne morale de droit public soumise au droit administratif (catégorie de niveau I « 7 » : commune, établissement public administratif), dont les recettes passent par un comptable public et la comptabilité publique, que PILIQI ne tient pas ; une personne morale de droit public soumise au droit commercial (niveau I « 4 » : établissement public industriel et commercial, régie) est acceptée ;
-    - un assujetti unique à la TVA (catégorie « 2800 »).
-  - Courrier recommandé :
-    - Une fois l'adresse confirmée par le lien d'inscription, PILIQI contrôle par API que l'entreprise existe et est active au répertoire Sirene, lit au registre national des entreprises (INPI) le nom de son représentant légal et l'adresse officielle du siège, et envoie aussitôt, par l'API de La Poste, une lettre recommandée avec avis de réception au nom du représentant légal (une personne morale dirigeante, à l'attention de son représentant), à l'adresse officielle du siège, remise contre signature au destinataire en personne.
-    - Une association que le registre national des entreprises ne connaît pas reçoit ce courrier au nom de son représentant, à l'adresse lue au répertoire Sirene.
-    - Elle porte un code unique, à usage unique, valable 30 jours, et un QR code qui ouvre la page où le saisir.
-    - Un courrier ne part qu'après la confirmation de l'adresse, une seule fois par SIREN tant qu'une inscription attend, pour une entreprise active, dans la limite d'inscriptions permise par adresse IP.
-    - Un seul nouveau courrier peut être demandé, au plus tôt 15 jours après le premier, le premier code ne valant plus ; ensuite, l'éditeur traite le cas à la main, sur pièces déposées dans l'application (un extrait Kbis ou du registre national des entreprises de moins de trois mois et une pièce d'identité du représentant légal, chiffrés), effacées dès sa décision et au plus tard 30 jours après leur dépôt.
-    - Vers une adresse de Saint-Pierre-et-Miquelon, que la lettre recommandée en ligne de La Poste ne dessert pas, PILIQI tente l'envoi par l'interface ; si elle le refuse, la procédure de l'éditeur envoie la lettre recommandée au guichet (décision du 08/12/2026).
-  - Validation :
-    - Saisir le code valide la société qui s'inscrit elle-même : c'est la seule preuve pour elle, sans prestataire de vérification d'identité, sans accord d'un dirigeant, sans pièces ni connexion à la plateforme agréée.
-    - La seule autre voie est l'invitation acceptée d'un cabinet d'expertise comptable vérifié pour un SIREN libre (voir « Cabinets d'expertise comptable ») : le courrier recommandé ne sert qu'aux sociétés qui s'inscrivent elles-mêmes, et un rattachement à un cabinet ne valide jamais une société qui attend son code.
-    - Une inscription qui attend son code garde le SIREN 30 jours au plus après son dernier courrier, et aucune autre inscription de ce SIREN n'est acceptée, sans que la page ne révèle rien d'autre.
-  - Propriétaire :
-    - La personne qui saisit le code devient propriétaire et choisit alors son adresse e-mail et son mot de passe.
-    - Si ce n'est pas la personne inscrite, tous les comptes créés avant, le sien compris, sont retirés de la société.
-    - L'adresse qu'elle choisit est refusée si elle est déjà l'adresse de connexion d'un autre propriétaire, sans rien révéler d'autre que le refus.
-    - Cette adresse ne sert à se connecter et à « Mot de passe oublié » qu'une fois confirmée par un lien envoyé à cette adresse, valable 24 heures, suivi connecté à ce compte, qui la revérifie ; d'ici là, la personne se connecte avec son identifiant et son mot de passe ; un lien expiré, ou qui n'a pas pu partir, se redemande depuis le profil.
-  - Clôture de l'inscription :
-    - Sans code au bout de 30 jours, ou par la procédure de l'éditeur, pour un refus ou pour un type d'activité choisi par erreur, à la demande de son propriétaire, l'inscription est close et le SIREN libéré.
-    - L'adresse de son propriétaire cesse alors d'être une adresse de connexion, ce qu'un e-mail sans l'identifiant annonce à cette adresse : ce compte ne se connecte plus qu'avec son identifiant, l'adresse peut servir à une nouvelle inscription, et la propriété de l'inscription close ne se transmet plus (une transmission en attente s'annule).
-  - Avant la validation, aucune opération commerciale réelle (ticket, facture, avoir, paiement, devis numéroté, PDF d'un document, e-mail à un client, transmission). La société se configure (identité, établissements et leurs activités, équipe, catalogue et, dans un établissement qui a coché « Revente d'articles », achats) ; un cabinet d'expertise comptable configure de même son identité, ses établissements et les membres du cabinet.
-  - Contrôle de chaque établissement :
-    - Chaque nouvel établissement, changement de SIRET ou réouverture est contrôlé au répertoire Sirene avant toute vente.
-    - Le premier contrôle concluant fixe le territoire de l'établissement, qui ne change plus ; aucun document de l'établissement n'est numéroté avant.
-      - Il se lit au code de la commune de l'établissement au répertoire Sirene, comparé en entier, à défaut à son code postal entier, jamais à ses trois premiers chiffres : Saint-Martin, commune 97801, code postal 97150 ; Saint-Barthélemy, 97701 et 97133 ; Saint-Pierre-et-Miquelon, 97501 et 97502, 97500 ; 97150 et 97133 commencent comme les codes de la Guadeloupe.
-    - Une revérification qui lit un autre territoire pour le même établissement alerte le propriétaire et l'éditeur.
-    - Tant qu'aucun document de l'établissement n'est numéroté, l'éditeur corrige le territoire par sa procédure, inscrite au journal des événements de l'établissement et au journal d'audit ; ensuite, la société ferme l'ancien établissement pour cessation et en ouvre un nouveau sur le même établissement, dont l'éditeur libère le SIRET par sa procédure.
-    - Une revérification négative après la validation alerte le propriétaire et l'éditeur sans rien bloquer ; chaque écart relevé après la validation reste, une seule fois, dans l'« À faire » de l'espace de la société jusqu'à ce que le propriétaire, ou, pour un établissement, un administrateur qui peut rouvrir cet établissement, dise « C'est vérifié », geste inscrit au journal d'audit.
-  - La même procédure postale sert à récupérer le compte du propriétaire et à libérer un SIREN ou un SIRET pris à tort ; un titulaire évincé obtient, par la procédure de l'éditeur, la révocation de la société qui a pris son SIREN.
-  - Chaque fournisseur externe (INSEE, INPI, envoi recommandé, annuaire de l'Ordre des experts-comptables, SUPER PDP, antivirus) est derrière une interface, avec une implémentation factice pour les tests ; ses clés ne sont jamais dans le dépôt.
-
-- Type d'activité de la société (décision du 08/12/2026) : à l'inscription, un menu sans valeur par défaut fait choisir le type d'activité de la société.
-  - Les types, dans cet ordre :
-    - « Entreprise » : toute entreprise de France (commerce, artisanat, bâtiment, hôtellerie, restauration, professions libérales, services, agriculture, associations assujetties), avec l'espace de la société et ses établissements, chacun avec ses activités ;
-    - « Cabinet d'expertise comptable » : la même chose, plus l'espace du cabinet ; code d'activité 69.20Y (NAF 2025) ou 69.20Z (NAF rév. 2) contrôlé avant tout courrier (voir « Cabinets d'expertise comptable »).
-  - Le choix se confirme sur la page du lien d'inscription, où il peut encore changer et où une case dit qu'il sera définitif ; il le devient à la création de la société : aucun écran ni aucune procédure de l'éditeur ne le change, d'aucun type vers aucun autre, et la base refuse toute modification.
-  - Une inscription faite avec un mauvais type se clôt faute de code ou par la procédure de l'éditeur ; comme toute clôture d'une inscription, cela libère son SIREN et l'adresse de connexion de son propriétaire, dont le compte reste dans l'inscription close : la même personne s'inscrit de nouveau avec le bon type, sous un autre compte.
-  - Une société invitée par un cabinet est du type « Entreprise », jamais « Cabinet d'expertise comptable ».
-  - Un cabinet d'expertise comptable a ses établissements, créés à l'inscription comme ceux de toute société, avec les activités qu'il choisit, et y facture ses honoraires avec le moteur de vente de toutes les sociétés (numérotation de l'établissement, calcul ligne par ligne, avoirs, paiements, relances, caisse sécurisée et clôtures, facture électronique) ; qui y vend suit « Cabinets d'expertise comptable » et « Comptes et équipe ».
-  - Factures et mentions, caisse sécurisée, clôtures, e-reporting et archivage valent pour tout établissement, cabinet compris.
-  - Le type ne se lit que pour la société courante ou celle de l'établissement courant, hors les lectures d'un cabinet d'expertise comptable listées dans « Produit » (type de chacun de ses clients liés, type de la société qui tient un SIREN qu'il invite, jamais montré, hors le refus d'inviter le SIREN d'un cabinet inscrit) ; le mot « établissement » reste celui de tous les écrans.
-  - La page « La société » d'un établissement montre le libellé du type et, à part, le code d'activité de l'établissement lu au répertoire Sirene, avec son libellé, et ses activités cochées.
-
-- Code d'activité :
-  - PILIQI lit et garde le code d'activité de la société et de chaque établissement tel que le répertoire Sirene le donne, avec sa nomenclature (la NAF 2025 y devient la référence le 01/01/2027, la NAF rév. 2 restant lue tant qu'une unité en porte un code), d'après une table versionnée des codes des deux nomenclatures.
-  - Il ne bloque que le cabinet d'expertise comptable (69.20Y ou 69.20Z exigé). Ailleurs, il propose les activités de chaque établissement, à sa création, et affiche des avertissements (activité exonérée de TVA : « Déclarez son motif dans les paramètres fiscaux. » ; limites connues), sans jouer aucun autre rôle.
 
 - Activités de l'établissement (décision du 08/12/2026) : six cases, proposées d'après le code d'activité de l'établissement, qui ouvrent ce que la loi demande en plus.
   - Elles se cochent à la création de l'établissement, puis par le propriétaire ou un administrateur autorisé à créer les établissements ; chaque changement s'inscrit au journal des événements de l'établissement et au journal d'audit ; une case ne se décoche plus dès qu'un document de l'établissement en dépend, ce que la base garantit.

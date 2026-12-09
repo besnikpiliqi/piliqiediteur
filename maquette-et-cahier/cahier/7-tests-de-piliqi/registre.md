@@ -526,15 +526,20 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 3 | Décisions de l'éditeur › Comptes et équipe | Exception voulue, l'expert-comptable de la société : son | `module-02-inscription-et-connexion.md` | L07 | action |
 | 3 | Décisions de l'éditeur › Comptes et équipe | Une adresse e-mail s'enregistre et se compare en | `module-02-inscription-et-connexion.md` | L07 | action |
 | 3 | Décisions de l'éditeur › Comptes et équipe | Les essais de connexion manqués font attendre, jamais | `module-02-inscription-et-connexion.md` | L07 | action |
+| 3 | Décisions de l'éditeur › Comptes et équipe | Une seule réponse, qui ne révèle rien, pour | `module-02-inscription-et-connexion.md` | L07 ; L09 | action |
 | 3 | Décisions de l'éditeur › Comptes et équipe | À chaque connexion, la personne voit la date | `module-02-inscription-et-connexion.md` | L07 | action |
 | 3 | Décisions de l'éditeur › Comptes et équipe | « Se souvenir de moi » ne vaut | `module-02-inscription-et-connexion.md` | L07 | action |
-| 3 | Décisions de l'éditeur › Comptes et équipe | Double authentification : par une application d'authentification (codes | `module-02-inscription-et-connexion.md` | L07 | action, écran ou geste |
+| 3 | Décisions de l'éditeur › Comptes et équipe | Double authentification : par une application d'authentification, codes | `module-02-inscription-et-connexion.md` | L07 | action, écran ou geste |
 | 3 | Décisions de l'éditeur › Comptes et équipe | « Ne plus demander le code sur cet | `module-02-inscription-et-connexion.md` | L07 | action, écran ou geste |
 | 2 | Décisions de l'éditeur › Comptes et équipe | Profil : chacun change lui-même son nom, son | `module-02-inscription-et-connexion.md` | L07 | action |
 | 3 | Décisions de l'éditeur › Comptes et équipe | La nouvelle adresse de connexion du propriétaire, comme | `module-02-inscription-et-connexion.md` | L07 | action |
 | 3 | Décisions de l'éditeur › Comptes et équipe | Personne ne change le nom ni l'adresse d'un | `module-02-inscription-et-connexion.md` | L07 | action |
+| 3 | Décisions de l'éditeur › Comptes et équipe | Le profil montre en lecture les postes reconnus | `module-02-inscription-et-connexion.md` | L07 | action, écran ou geste |
+| 2 | Décisions de l'éditeur › Comptes et équipe | Liens envoyés par e-mail : chacun ne sert | `module-02-inscription-et-connexion.md` | L07 ; L09 | action |
 | 2 | Décisions de l'éditeur › Comptes et équipe | Mot de passe choisi par la personne une | `module-02-inscription-et-connexion.md` | L07 | action |
 | 2 | Décisions de l'éditeur › Comptes et équipe | Inscription d'une société : par un lien envoyé | `module-02-inscription-et-connexion.md` | L09 | action |
+| 3 | Décisions de l'éditeur › Comptes et équipe | La demande du lien porte deux cases non | `module-02-inscription-et-connexion.md` | L09 | action, écran ou geste |
+| 3 | Décisions de l'éditeur › Comptes et équipe | Avant le bouton qui crée la société, un | `module-02-inscription-et-connexion.md` | L09 | action, écran ou geste |
 | 3 | Décisions de l'éditeur › Comptes et équipe | Une société invitée par un cabinet d'expertise comptable | `module-02-inscription-et-connexion.md` | L09 | action |
 | 3 | Décisions de l'éditeur › Comptes et équipe | Après ce lien, le propriétaire arrive dans l'espace | `module-02-inscription-et-connexion.md` | L09 | action, écran ou geste |
 | 2 | Décisions de l'éditeur › Comptes et équipe | Propriétaire : une société a un seul propriétaire, | `module-01-socle.md` | L04 | action |
@@ -806,6 +811,7 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 2 | Décisions de l'éditeur › Écrans | Une liste d'une fiche s'affiche en un seul | `module-19-ecrans-communs.md` | L86 | écran ou geste |
 | 2 | Décisions de l'éditeur › Écrans | Une fenêtre de sélection en plein écran (« | `module-19-ecrans-communs.md` | L86 | écran ou geste |
 | 2 | Décisions de l'éditeur › Écrans | Une fenêtre qui porte un formulaire de gestes | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L12 ; L86 | écran ou geste |
+| 2 | Décisions de l'éditeur › Écrans | Chaque page publique (inscription, connexion, mot de passe | `module-02-inscription-et-connexion.md` | L07 ; L09 | action, écran ou geste |
 | 2 | Décisions de l'éditeur › Écrans | Toute fenêtre de tous les écrans se mène | `module-19-ecrans-communs.md` | L12 ; L86 | écran ou geste |
 | 2 | Décisions de l'éditeur › Écrans | Un écran relit la fiche qu'il montre, par | `module-19-ecrans-communs.md` | L12 ; L86 | action, écran ou geste |
 | 2 | Décisions de l'éditeur › Écrans | Un choix entre options (ronds ou cases) s'écrit | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L11 ; L12 ; L86 | écran ou geste |

@@ -1,4 +1,6 @@
-# Module 2 : images des écrans, à faire accepter par l'éditeur
+# Module 2 : images des écrans, acceptées par l'éditeur
+
+**Acceptées le 09/12/2026** : les 97 écrans et leurs textes (« ils sont parfaits »). Les décisions de droit sont écrites dans les règles (`comptes-et-equipe.md`, `ecrans.md`, `societe-et-etablissements.md`) et dans `cahier/4` (R6 à R9) ; les réponses aux questions sont plus bas, « Réponses aux questions ». En codant ces écrans, les adresses e-mail fictives sont sur le domaine réservé `.example` (`demonstration.md`), à la place de `@exemple.fr` des images.
 
 97 écrans nouveaux (S139 de `CONTRADICTIONS.md`) dans le style accepté le 08/12/2026 (`ecrans.md`) : l’inscription, le lien d’inscription, le code du courrier recommandé, la connexion, la double authentification, le mot de passe, la société suspendue ou close, le profil et la transmission de la propriété. Ce sont des images : aucun code n’est écrit dans la maquette. Un écran ne se code qu’une fois son image acceptée, et comme elle (`CLAUDE.md`, point 8).
 
@@ -727,6 +729,21 @@ Des choix de produit, chacun avec ma proposition.
 10. **Textes de l’existant à changer.** Proposition : Remplacer « magasin » par « établissement » dans les textes repris, supprimer le menu déroulant des types d’activité (deux choix en ligne), garder l’avertissement du code d’activité exonéré de TVA (L1-lien-avertissement) et retirer le motif « territoire non géré » (`MOTIF_TERRITOIRE_NON_GERE`), obsolète depuis les images du module 1 qui gèrent la Guyane. Le vocabulaire est une décision de l’éditeur du 07/12/2026 ; les autres points sont des choix de dessin que l’éditeur confirme.
 11. **Code du courrier : page publique et page connectée.** Proposition : Garder les deux (K1 publique par QR code, V2 connectée), comme le PILIQI existant. La page publique sert à qui n’est pas encore connecté ; la page connectée sert au propriétaire qui l’est.
 12. **Fin de la vie du code.** Proposition : Le code vaut 30 jours ; l’écran « expiré » est « expire dans 2 jours » (V4) puis « inscription close » (X1) ; « épuisé » se lit « nouveau courrier déjà demandé » (V6). Ces états suivent les règles (`societe-et-etablissements.md`) ; les noms de la consigne (« expiré », « épuisé ») n’y ont pas de page à eux.
+
+## Réponses aux questions (09/12/2026)
+
+1. Mot de passe : trois des quatre sortes de caractères s'ajoutent (décision de droit, R7 de `cahier/4`).
+2. Appareil retenu 30 jours : proposé à tout compte qui a la double authentification, sur un appareil personnel, jamais sur un poste reconnu d'un établissement (décision de l'éditeur).
+3. Postes reconnus dans le profil : comme proposé (décision du coordinateur, `comptes-et-equipe.md`).
+4. Société résiliée ou révoquée : même lecture seule que la suspension, avec son bandeau (décision de l'éditeur).
+5. Attente après des essais manqués : comme proposé (décision de droit, R7).
+6. Adresse refusée pour une transmission : le texte neutre de P3, « Cette adresse e-mail ne peut pas être utilisée. », sert aussi à T5 (décision du coordinateur, `isolation-et-lectures.md`).
+7. « Se déconnecter partout » et l'export des données personnelles : pas dans ce module ; l'export se conçoit avec l'étape 9 (module 21).
+8. Code d'activité d'un cabinet : contrôlé à l'étape 2, avant tout courrier (`cabinets.md`).
+9. Refuser une transmission : oui (décision de l'éditeur).
+10. Textes de l'existant : comme proposé (« établissement », deux choix en ligne, avertissement du code d'activité exonéré gardé, motif « territoire non géré » retiré).
+11. Code du courrier : les deux pages sont gardées (K1 publique, V2 connectée).
+12. Fin de la vie du code : comme proposé (V4, X1, V6).
 
 ## Contrôles
 

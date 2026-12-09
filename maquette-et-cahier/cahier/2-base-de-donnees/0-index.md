@@ -200,7 +200,7 @@ Chaque table suit ces huit règles ; une table qui en manque une n'entre pas dan
 | [`pieces_de_charge`](pieces_de_charge.md) | `pieces_de_charge` | 10 | Société | existe | — | à revoir après l'étude des points de loi S10 à S26 |
 | [`credits_de_tva`](credits_de_tva.md) | `credits_de_tva` | 10 | Société | existe | — | — |
 | [`remboursements_credit_tva`](remboursements_credit_tva.md) | — | 10 | Société | nouvelle | S100 ; EF-M08-14 | — |
-| [`ca3_societe`](ca3_societe.md) | — | 10 | Société | nouvelle | `charges-et-tva.md` (CA3 notée ; copie à l'accusé de la CA3 que télétransmet le cabinet lié ; notes après la levée d'une suspension) ; troisième contrôle du plan comptable, B1 | — |
+| [`ca3_societe`](ca3_societe.md) | — | 10 | Société | nouvelle | `charges-et-tva.md` (CA3 notée ; copie à l'accusé de la CA3 que télétransmet le cabinet lié ; notes après la levée d'une suspension, pour une période finie avant la levée) ; troisième contrôle du plan comptable, B1 ; quatrième contrôle, D3 (ligne 26), D6 (bornes de la dernière CA12 et de la dernière CA12E) et Q5 | — |
 | [`connexions_bancaires`](connexions_bancaires.md) | — | 11 | Société | nouvelle | Section 4.2 du cahier (une seule connexion bancaire) ; EF-M05-01 ; S73, S116 | — |
 | [`comptes_bancaires_societe`](comptes_bancaires_societe.md) | — | 11 | Société | nouvelle | Section 4.2 du cahier ; EF-M05-11 | — |
 | [`operations_bancaires`](operations_bancaires.md) | — | 11 | Société | nouvelle | Section 4.2 du cahier ; EF-M05-01, EF-M05-02 | — |
@@ -211,7 +211,7 @@ Chaque table suit ces huit règles ; une table qui en manque une n'entre pas dan
 | [`lettrages_societe`](lettrages_societe.md) | — | 11 | Société | nouvelle | Plan, module 11, seconde partie (étape 5) ; décision de l'éditeur du 09/12/2026 (toute la comptabilité) ; cahier/4, CS1 | — |
 | [`lignes_lettrage_societe`](lignes_lettrage_societe.md) | — | 11 | Société | nouvelle | Plan, module 11, seconde partie (étape 5) ; décision de l'éditeur du 09/12/2026 (toute la comptabilité) ; cahier/4, CS1 | — |
 | [`immobilisations_societe`](immobilisations_societe.md) | — | 11 | Société | nouvelle | Plan, module 11, seconde partie (étape 5) ; décision de l'éditeur du 09/12/2026 (toute la comptabilité) ; cahier/4, CS1 | — |
-| [`travaux_inventaire_societe`](travaux_inventaire_societe.md) | — | 11 | Société | nouvelle | Plan, module 11, seconde partie (étape 5), « Inventaire » ; décision de l'éditeur du 09/12/2026 (toute la comptabilité) ; cahier/1, EF-M10-01 à EF-M10-09, RG-M10-01 à RG-M10-03 ; cahier/4, CS1 | — |
+| [`travaux_inventaire_societe`](travaux_inventaire_societe.md) | — | 11 | Société | nouvelle | Plan, module 11, seconde partie (étape 5), « Inventaire » ; décision de l'éditeur du 09/12/2026 (toute la comptabilité) ; cahier/1, EF-M10-01 à EF-M10-09, RG-M10-01 à RG-M10-03 ; cahier/4, CS1 ; quatrième contrôle du plan comptable, D2 (aucune TVA en franchise en base, au remboursement forfaitaire agricole ni en activité exonérée ; Q3) et D7 (ligne `37` saisie) | — |
 | [`fec_societe`](fec_societe.md) | — | 11 | Société | nouvelle | Plan, module 11, seconde partie (étape 5) ; décision de l'éditeur du 09/12/2026 (toute la comptabilité) ; cahier/4, CS1 | — |
 | [`etats_annuels_societe`](etats_annuels_societe.md) | — | 11 | Société | nouvelle | Plan, module 11, seconde partie (étape 5) ; décision de l'éditeur du 09/12/2026 (toute la comptabilité) ; cahier/4, CS1 | — |
 | [`preferences_tableau_de_bord`](preferences_tableau_de_bord.md) | `preferences_tableau_de_bord` | 12 | Société | à changer | les écrans cabinet et expert_comptable disparaissent de la liste (Q3 B) | — |
@@ -270,7 +270,7 @@ Chaque table suit ces huit règles ; une table qui en manque une n'entre pas dan
 | [`echeances_dossier`](echeances_dossier.md) | — | 13 | Cabinet (société du cabinet) | nouvelle | EF-M01-16 ; EF-M08-09 ; EF-M16-01 ; EF-M17-03 | — |
 | [`immobilisations`](immobilisations.md) | — | 13 | Cabinet (société du cabinet) | nouvelle | EF-M09-01 à EF-M09-12 | — |
 | [`annuites_amortissement`](annuites_amortissement.md) | — | 13 | Cabinet (société du cabinet) | nouvelle | EF-M09-02 ; EF-M09-04 ; EF-M09-09 | — |
-| [`travaux_inventaire`](travaux_inventaire.md) | — | 13 | Cabinet (société du cabinet) | nouvelle | EF-M10-01 à EF-M10-10 ; plan, module 17 : mêmes types, mêmes comptes et même calcul que `travaux_inventaire_societe` (module 11, seconde partie), stock du client lu par LP-39 (décision de l'éditeur du 09/12/2026) | — |
+| [`travaux_inventaire`](travaux_inventaire.md) | — | 13 | Cabinet (société du cabinet) | nouvelle | EF-M10-01 à EF-M10-10 ; plan, module 17 : mêmes types, mêmes comptes et même calcul que `travaux_inventaire_societe` (module 11, seconde partie), stock du client lu par LP-39 (décision de l'éditeur du 09/12/2026) ; quatrième contrôle du plan comptable, D2 (aucune TVA sous les trois régimes sans TVA, refusée par les gestes du module 17) | — |
 | [`cycles_revision`](cycles_revision.md) | — | 13 | Cabinet (société du cabinet) | nouvelle | EF-M11-01 | — |
 | [`revisions_cycle`](revisions_cycle.md) | — | 13 | Cabinet (société du cabinet) | nouvelle | EF-M11-02 ; EF-M11-08 ; EF-M11-09 ; EF-M11-13 | — |
 | [`controles_revision`](controles_revision.md) | — | 13 | Cabinet (société du cabinet) | nouvelle | EF-M11-03 ; EF-M11-04 ; EF-M11-10 | — |

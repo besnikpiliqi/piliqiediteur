@@ -5,7 +5,7 @@
 - Nom dans le code existant : aucun (nouvelle table)
 - Migration existante : aucune (nouvelle table)
 - État : nouvelle
-- Ce qui change : EF-M10-01 à EF-M10-10 ; plan, module 17 : mêmes types, mêmes comptes et même calcul que `travaux_inventaire_societe` (module 11, seconde partie), stock du client lu par LP-39 (décision de l'éditeur du 09/12/2026)
+- Ce qui change : EF-M10-01 à EF-M10-10 ; plan, module 17 : mêmes types, mêmes comptes et même calcul que `travaux_inventaire_societe` (module 11, seconde partie), stock du client lu par LP-39 (décision de l'éditeur du 09/12/2026) ; quatrième contrôle du plan comptable, D2 (aucune TVA sous les trois régimes sans TVA, refusée par les gestes du module 17)
 
 ## Description
 
@@ -30,7 +30,7 @@
 | `compte_aux_num` | varchar(40) | oui | — | compte auxiliaire du dossier (fournisseur d'une facture non parvenue ou d'un avoir à recevoir, client d'une facture ou d'un avoir à établir ou d'une créance) |
 | `compte_aux_lib` | varchar(255) | oui | — | nom du tiers, figé |
 | `montant` | bigint | non | — | centimes, comme `travaux_inventaire_societe.montant` (pour une facture non parvenue, un avoir à recevoir et une charge constatée d'avance, le hors taxe plus la TVA non déductible) ; pour un stock `37`, la valeur à la date de clôture des stocks des établissements que le lien ouvre, lue par LP-39 et figée à la validation ; pour un stock `31` à `35`, la valeur de l'état d'inventaire que le cabinet saisit (proposition de QE21, en attente) |
-| `montant_tva` | bigint | non | 0 | centimes, comme `travaux_inventaire_societe.montant_tva` : TVA déductible d'une facture non parvenue ou d'un avoir à recevoir (`44586`), au prorata de déduction du client, 0 en franchise en base ou pour une activité exonérée ; TVA d'une facture ou d'un avoir à établir (`44587`), 0 en franchise en base (RG-M10-01) |
+| `montant_tva` | bigint | non | 0 | centimes, comme `travaux_inventaire_societe.montant_tva` : TVA déductible d'une facture non parvenue ou d'un avoir à recevoir (`44586`), au prorata de déduction du client ; TVA d'une facture ou d'un avoir à établir (`44587`) (RG-M10-01) ; 0 pour l'un et l'autre quand le client est en franchise en base, au remboursement forfaitaire agricole ou en activité exonérée au dernier jour de l'exercice : `inventaire.saisir` et `inventaire.valider` (module 17) refusent tout autre montant, le régime d'un client lié se lisant dans ses réglages fiscaux communs par LP-37 (aucun déclencheur de cette table ne lit la société du client) |
 | `periode_debut` | date | oui | — |  |
 | `periode_fin` | date | oui | — |  |
 | `prorata` | varchar(5) | oui | — | jours ou mois (EF-M10-02, paramètre du dossier) |

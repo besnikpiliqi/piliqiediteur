@@ -3817,7 +3817,7 @@ const Numeros = (() => {
 /* Schéma de la base de la maquette, généré par maquette/outils/generer_schema.py depuis cahier/2-base-de-donnees/.
    Ne pas modifier à la main : changer cahier/2, relancer le script et relire le diff (plan, 1.3 ; contrôle C1). */
 const SCHEMA = Object.freeze({
-  version: 'c5c886846b651943452a9b773b6c882eefb049e902c5997c7f0ad8b2516dd535',
+  version: 'f6c6b68126b32f028481d84ebedb45c12bff807e3fcd18d420c692f48395c4b5',
   tables: {
     actions_traitees: {
       partie: 6,
@@ -4548,6 +4548,7 @@ const SCHEMA = Object.freeze({
         cadence: { type: 'varchar', longueur: 15, nul: false, defaut: null },
         periode_debut: { type: 'date', nul: false, defaut: null },
         periode_fin: { type: 'date', nul: false, defaut: null },
+        ligne_26: { type: 'bigint', nul: false, defaut: 0 },
         ligne_27: { type: 'bigint', nul: false, defaut: 0 },
         tva_nette_due: { type: 'bigint', nul: false, defaut: 0 },
         acomptes_imputes: { type: 'bigint', nul: false, defaut: 0 },
@@ -4584,8 +4585,8 @@ const SCHEMA = Object.freeze({
         { nom: 'ca3_societe_formulaire_connu', sql: "formulaire IN ('ca3', 'ca12a', 'ca12', 'ca12e')" },
         { nom: 'ca3_societe_cadence_de_son_formulaire', sql: "cadence IN ('mensuelle', 'trimestrielle', 'annuelle') AND (formulaire = 'ca3') = (cadence <> 'annuelle')" },
         { nom: 'ca3_societe_periode_dans_l_ordre', sql: 'periode_debut < periode_fin AND depose_le > periode_fin' },
-        { nom: 'ca3_societe_derniere_ca12', sql: "(formulaire <> 'ca12' OR (periode_debut = '2026-01-01' AND periode_fin = '2026-12-31')) AND (formulaire <> 'ca12e' OR (periode_debut BETWEEN '2026-01-02' AND '2026-12-31' AND periode_fin BETWEEN '2027-01-01' AND '2027-11-30'))" },
-        { nom: 'ca3_societe_montants', sql: "ligne_27 >= 0 AND tva_nette_due >= 0 AND acomptes_imputes >= 0 AND (ligne_27 = 0 OR tva_nette_due = 0) AND (acomptes_imputes = 0 OR formulaire <> 'ca3')" },
+        { nom: 'ca3_societe_derniere_ca12', sql: "(formulaire <> 'ca12' OR (periode_debut BETWEEN '2026-01-01' AND '2026-12-31' AND periode_fin = '2026-12-31')) AND (formulaire <> 'ca12e' OR (periode_debut BETWEEN '2026-01-01' AND '2026-12-31' AND periode_fin BETWEEN '2027-01-01' AND '2027-11-30'))" },
+        { nom: 'ca3_societe_montants', sql: "ligne_26 >= 0 AND ligne_27 >= 0 AND tva_nette_due >= 0 AND acomptes_imputes >= 0 AND (ligne_26 = 0 OR tva_nette_due = 0) AND (ligne_27 = 0 OR tva_nette_due = 0) AND (acomptes_imputes = 0 OR formulaire <> 'ca3')" },
         { nom: 'ca3_societe_accuse_joint', sql: "accuse_taille > 0 AND accuse_empreinte ~ '^[0-9a-f]{64}$' AND accuse_chemin ~ '\\S'" },
         { nom: 'ca3_societe_correction_motivee', sql: "(remplace_id IS NULL) = (motif IS NULL) AND (motif IS NULL OR motif ~ '\\S')" },
         { nom: 'ca3_societe_auteur_connu', sql: "saisi_comme IN ('proprietaire', 'expert_comptable')" },

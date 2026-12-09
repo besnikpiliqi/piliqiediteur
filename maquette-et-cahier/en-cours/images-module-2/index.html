@@ -1,0 +1,1167 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Module 2 · images</title>
+<style>
+:root{
+  --fond:#F6F7F9;--surface:#FFFFFF;--texte:#111827;--texte-2:#4B5563;--trait:#E5E7EB;
+  --accent:#047857;--accent-fond:#ECFDF5;--indigo:#4338CA;--indigo-fond:#EEF2FF;
+  --ombre:0 1px 2px rgba(16,24,40,.06),0 0 0 1px rgba(16,24,40,.06);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --fond:#0B0F17;--surface:#131A26;--texte:#F3F4F6;--texte-2:#AEB6C2;--trait:#263042;
+    --accent:#6EE7B7;--accent-fond:rgba(16,185,129,.14);--indigo:#A5B4FC;--indigo-fond:rgba(99,102,241,.16);
+    --ombre:0 0 0 1px rgba(255,255,255,.08);
+  }
+}
+:root[data-theme="dark"]{
+  --fond:#0B0F17;--surface:#131A26;--texte:#F3F4F6;--texte-2:#AEB6C2;--trait:#263042;
+  --accent:#6EE7B7;--accent-fond:rgba(16,185,129,.14);--indigo:#A5B4FC;--indigo-fond:rgba(99,102,241,.16);
+  --ombre:0 0 0 1px rgba(255,255,255,.08);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--texte);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.page{max-width:1320px;margin:0 auto;padding:32px 16px 64px}
+h1{margin:0 0 4px;font-size:28px;line-height:1.2;letter-spacing:-.02em}
+.chapeau{margin:0 0 20px;color:var(--texte-2);max-width:90ch}
+.sommaire{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 32px;padding:0;list-style:none}
+.sommaire a{display:inline-block;padding:6px 12px;border-radius:999px;background:var(--surface);box-shadow:var(--ombre);color:var(--texte);text-decoration:none;font-weight:600;font-size:14px}
+.sommaire__groupe{flex-basis:100%;margin-top:8px;font-size:13px;font-weight:700;color:var(--texte-2)}
+.groupe{margin:48px 0 6px;font-size:22px;letter-spacing:-.01em}
+.groupe__chapeau{margin:0 0 16px;color:var(--texte-2)}
+.ecran{margin:16px 0 32px;padding:20px;border-radius:18px;background:var(--surface);box-shadow:var(--ombre)}
+.ecran__tete{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin:0 0 6px}
+.ecran h3{margin:0;font-size:19px;letter-spacing:-.01em}
+.espace{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;font-weight:600}
+.espace--public{background:var(--trait);color:var(--texte)}
+.espace--societe{background:var(--accent-fond);color:var(--accent)}
+.espace--etablissement{background:var(--indigo-fond);color:var(--indigo)}
+.fichier{font:600 12.5px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--texte-2)}
+.ecran p{margin:0 0 14px;color:var(--texte-2);max-width:90ch}
+.ecran p a{color:var(--texte)}
+code{font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.grille{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.grille--telephone{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:14px}
+figure{margin:0;min-width:0}
+.cadre{border-radius:12px;overflow:hidden;box-shadow:var(--ombre);background:var(--fond)}
+.cadre img{display:block;width:100%;height:auto}
+figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
+@media (max-width:760px){
+  .grille{grid-template-columns:minmax(0,1fr)}
+  .grille--telephone{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+</style>
+</head>
+<body>
+<main class="page">
+  <h1>Module 2 · inscription, connexion, profil</h1>
+  <p class="chapeau">83 écrans, chacun en mode clair et sombre, à 1280 px et à 390 px (332 images, au facteur 2). Données fictives, SIREN «&nbsp;00…&nbsp;» à clé de Luhn&nbsp;: Brasserie du Quai (SIREN 006 371 298) pour l’inscription, Maison Ferrand et Mobile Express du module 1 pour le profil et la transmission. Chaque écran s’ouvre aussi en page HTML autonome&nbsp;; les choix, les contrastes mesurés et les corrections à faire sont dans <code>LISEZMOI.md</code>.</p>
+  <ul class="sommaire">
+    <li class="sommaire__groupe">Inscription</li>
+    <li><a href="#A1-inscription-type">Inscription · étape 1, le type de la société</a></li>
+    <li><a href="#A1-inscription-type-choisi">Inscription · étape 1, un type choisi</a></li>
+    <li><a href="#A2-inscription-siren">Inscription · étape 2, le SIREN lu au répertoire</a></li>
+    <li><a href="#A2-inscription-cabinet">Inscription · étape 2, un cabinet d’expertise comptable</a></li>
+    <li><a href="#A3-inscription-proprietaire">Inscription · étape 3, le propriétaire</a></li>
+    <li class="sommaire__groupe">États de l’inscription</li>
+    <li><a href="#A2-siren-pris">Inscription · le SIREN est déjà pris</a></li>
+    <li><a href="#A2-siren-inconnu">Inscription · SIREN inconnu au répertoire</a></li>
+    <li><a href="#A2-siren-ferme">Inscription · entreprise cessée au répertoire</a></li>
+    <li><a href="#A2-cabinet-code">Inscription · cabinet dont le code n’est pas 69.20Y ou 69.20Z</a></li>
+    <li><a href="#A2-repertoire-indisponible">Inscription · répertoire Sirene indisponible</a></li>
+    <li><a href="#A2-diffusion-partielle">Inscription · entrepreneur individuel en diffusion partielle</a></li>
+    <li><a href="#A3-inscription-erreurs">Inscription · étape 3, les refus de saisie</a></li>
+    <li><a href="#A3-mot-de-passe-refus">Inscription · mots de passe refusés par la règle</a></li>
+    <li><a href="#L1-lien-diffusion-partielle">Le lien · étape 4, établissement en diffusion partielle</a></li>
+    <li class="sommaire__groupe">Le lien d’inscription</li>
+    <li><a href="#A4-inscription-envoyee">Inscription · vérifiez vos e-mails</a></li>
+    <li><a href="#L1-lien-etablissements">Le lien · étape 4, les établissements</a></li>
+    <li><a href="#L1-lien-aucun-etablissement">Le lien · étape 4, aucun établissement coché</a></li>
+    <li><a href="#L2-lien-vente">Le lien · étape 5, « Je vends moi-même ici »</a></li>
+    <li><a href="#L2-lien-vente-mot-de-passe">Le lien · étape 5, mot de passe incorrect</a></li>
+    <li><a href="#L3-lien-confirmation">Le lien · étape 6, la confirmation</a></li>
+    <li><a href="#L3-lien-case-non-cochee">Le lien · étape 6, la case « définitif » non cochée</a></li>
+    <li><a href="#L3-lien-trop-de-courriers">Le lien · étape 6, trop de courriers depuis cette adresse</a></li>
+    <li><a href="#L4-lien-invalide">Le lien · expiré, déjà servi ou inconnu</a></li>
+    <li class="sommaire__groupe">Le code du courrier recommandé</li>
+    <li><a href="#K1-code-saisie">Le code du courrier · la saisie</a></li>
+    <li><a href="#K2-code-faux">Le code du courrier · code faux, expiré ou inconnu</a></li>
+    <li><a href="#K3-code-trop-de-saisies">Le code du courrier · trop de saisies</a></li>
+    <li><a href="#K4-code-mot-de-passe">Le code du courrier · mot de passe de l’inscription</a></li>
+    <li><a href="#K5-code-validation-impossible">Le code du courrier · validation impossible</a></li>
+    <li><a href="#K6-code-procedure-editeur">Le code du courrier · courrier d’une procédure de l’éditeur</a></li>
+    <li class="sommaire__groupe">Le courrier recommandé, côté société</li>
+    <li><a href="#V1-premieres-etapes">Après l’inscription · les premières étapes du propriétaire</a></li>
+    <li><a href="#V2-verification-attente">Vérification · le courrier est parti</a></li>
+    <li><a href="#V3-verification-valide">Vérification · la société est validée</a></li>
+    <li><a href="#V4-verification-expire-bientot">Vérification · le code expire dans deux jours</a></li>
+    <li><a href="#V5-nouveau-courrier">Vérification · demander un nouveau courrier</a></li>
+    <li><a href="#V6-courrier-epuise">Vérification · plus aucun nouveau courrier possible</a></li>
+    <li><a href="#V7-depot-de-pieces">Vérification · déposer des pièces pour l’éditeur</a></li>
+    <li><a href="#V8-piece-deposee">Vérification · pièce déposée</a></li>
+    <li class="sommaire__groupe">Connexion</li>
+    <li><a href="#C1-connexion">Connexion</a></li>
+    <li><a href="#C1-connexion-proprietaire">Connexion · le propriétaire avec son adresse e-mail</a></li>
+    <li><a href="#C2-connexion-erreur">Connexion · identifiant ou mot de passe faux</a></li>
+    <li><a href="#C3-connexion-attente">Connexion · trop d’essais, une attente</a></li>
+    <li><a href="#C4-connexion-poste-non-reconnu">Connexion · mot de passe encore égal à l’identifiant, poste non reconnu</a></li>
+    <li><a href="#C5-connexion-compte-ferme">Connexion · compte suspendu ou retiré</a></li>
+    <li class="sommaire__groupe">Double authentification</li>
+    <li><a href="#D1-2fa-code">Double authentification · le code de l’application</a></li>
+    <li><a href="#D2-2fa-code-faux">Double authentification · code refusé</a></li>
+    <li><a href="#D3-2fa-secours">Double authentification · un code de secours</a></li>
+    <li><a href="#D4-2fa-appareil">Double authentification · reconnaître cet appareil</a></li>
+    <li><a href="#D5-2fa-obligatoire">Double authentification · exigée pour un compte du cabinet</a></li>
+    <li><a href="#P5-profil-2fa-activer">Profil · mettre en service la double authentification</a></li>
+    <li><a href="#P6-profil-codes-de-secours">Profil · les codes de secours</a></li>
+    <li><a href="#P7-profil-2fa-en-service">Profil · double authentification en service</a></li>
+    <li><a href="#P8-profil-2fa-desactiver">Profil · désactiver la double authentification</a></li>
+    <li class="sommaire__groupe">Mot de passe</li>
+    <li><a href="#M1-mot-de-passe-oublie">Mot de passe oublié · la demande</a></li>
+    <li><a href="#M1-lien-envoye">Mot de passe oublié · lien envoyé</a></li>
+    <li><a href="#M2-nouveau-mot-de-passe">Mot de passe oublié · choisir un nouveau mot de passe</a></li>
+    <li><a href="#M2-nouveau-mot-de-passe-refus">Mot de passe oublié · mot de passe refusé</a></li>
+    <li><a href="#M2-mot-de-passe-enregistre">Mot de passe oublié · mot de passe enregistré</a></li>
+    <li><a href="#M2-lien-invalide">Mot de passe oublié · lien expiré ou déjà servi</a></li>
+    <li><a href="#M3-expert-comptable-lien">Mot de passe · le lien de l’expert-comptable de la société</a></li>
+    <li><a href="#M3-expert-comptable-identifiant">Mot de passe · l’identifiant de l’expert-comptable</a></li>
+    <li><a href="#M4-premier-mot-de-passe">Premier mot de passe · un membre doit choisir le sien</a></li>
+    <li><a href="#M4-mot-de-passe-refus">Premier mot de passe · refus : l’identifiant</a></li>
+    <li class="sommaire__groupe">Société suspendue ou close</li>
+    <li><a href="#X1-inscription-close">Connexion · inscription close</a></li>
+    <li><a href="#S1-societe-suspendue">Société suspendue · ce que voit le propriétaire</a></li>
+    <li><a href="#S2-societe-resiliee">Société résiliée ou révoquée · ce que voit le propriétaire</a></li>
+    <li class="sommaire__groupe">Profil</li>
+    <li><a href="#P1-profil-proprietaire">Profil · le propriétaire</a></li>
+    <li><a href="#P2-profil-adresse-en-attente">Profil · une nouvelle adresse attend sa confirmation</a></li>
+    <li><a href="#P3-profil-changer-adresse">Profil · changer d’adresse de connexion</a></li>
+    <li><a href="#P3-profil-adresse-lien-envoye">Profil · le lien est parti</a></li>
+    <li><a href="#P4-profil-mot-de-passe">Profil · changer le mot de passe</a></li>
+    <li><a href="#P9-profil-membre">Profil · un responsable qui n’a pas encore choisi son mot de passe</a></li>
+    <li><a href="#P10-profil-expert-comptable">Profil · l’expert-comptable déclaré</a></li>
+    <li><a href="#P11-adresse-confirmee">Profil · la nouvelle adresse est confirmée</a></li>
+    <li><a href="#P12-adresse-expert-confirmee">Profil · la nouvelle adresse professionnelle de l’expert-comptable est confirmée</a></li>
+    <li class="sommaire__groupe">Transmission de la propriété</li>
+    <li><a href="#T1-transmission-proposition">Transmission · la proposition vue par le nouveau propriétaire</a></li>
+    <li><a href="#T2-transmission-refus">Transmission · refuser la proposition</a></li>
+    <li><a href="#T3-transmission-acceptee">Transmission · la propriété est acceptée</a></li>
+    <li><a href="#T4-transmission-expiree">Transmission · lien expiré, annulé ou qui ne vous est pas destiné</a></li>
+    <li><a href="#T5-transmission-mot-de-passe">Transmission · mot de passe incorrect</a></li>
+    <li><a href="#T6-transmission-mot-de-passe-identifiant">Transmission · le mot de passe est encore l’identifiant</a></li>
+    <li><a href="#T7-transmission-caisse-ouverte">Transmission · une caisse personnelle du propriétaire est ouverte</a></li>
+    <li><a href="#T8-transmission-proposer">Transmission · le propriétaire propose</a></li>
+    <li><a href="#T9-transmission-en-attente">Transmission · en attente, vue du propriétaire</a></li>
+  </ul>
+<h2 class="groupe">Inscription</h2>
+  <section class="ecran" id="A1-inscription-type">
+    <div class="ecran__tete"><h3>Inscription · étape 1, le type de la société</h3><span class="espace espace--public">Espace public</span><span class="fichier">A1-inscription-type</span></div>
+    <p>Le menu sans valeur par défaut devient deux choix en ligne : « Entreprise » et « Cabinet d’expertise comptable », avec la phrase qui dit que le choix sera définitif à la création. <a href="A1-inscription-type.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="A1-inscription-type-clair-1280.png" alt="Inscription · étape 1, le type de la société, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A1-inscription-type-sombre-1280.png" alt="Inscription · étape 1, le type de la société, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="A1-inscription-type-clair-390.png" alt="Inscription · étape 1, le type de la société, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A1-inscription-type-sombre-390.png" alt="Inscription · étape 1, le type de la société, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="A1-inscription-type-choisi">
+    <div class="ecran__tete"><h3>Inscription · étape 1, un type choisi</h3><span class="espace espace--public">Espace public</span><span class="fichier">A1-inscription-type-choisi</span></div>
+    <p>Le choix retenu passe en couleur : le rond plein, le fond et le trait de la ligne. <a href="A1-inscription-type-choisi.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="A1-inscription-type-choisi-clair-1280.png" alt="Inscription · étape 1, un type choisi, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A1-inscription-type-choisi-sombre-1280.png" alt="Inscription · étape 1, un type choisi, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="A1-inscription-type-choisi-clair-390.png" alt="Inscription · étape 1, un type choisi, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A1-inscription-type-choisi-sombre-390.png" alt="Inscription · étape 1, un type choisi, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="A2-inscription-siren">
+    <div class="ecran__tete"><h3>Inscription · étape 2, le SIREN lu au répertoire</h3><span class="espace espace--public">Espace public</span><span class="fichier">A2-inscription-siren</span></div>
+    <p>Brasserie du Quai (SAS) : le SIREN saisi, sa lecture au répertoire Sirene (nom, forme, siège, code d’activité, état actif) et « Continuer ». <a href="A2-inscription-siren.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="A2-inscription-siren-clair-1280.png" alt="Inscription · étape 2, le SIREN lu au répertoire, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A2-inscription-siren-sombre-1280.png" alt="Inscription · étape 2, le SIREN lu au répertoire, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="A2-inscription-siren-clair-390.png" alt="Inscription · étape 2, le SIREN lu au répertoire, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A2-inscription-siren-sombre-390.png" alt="Inscription · étape 2, le SIREN lu au répertoire, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="A2-inscription-cabinet">
+    <div class="ecran__tete"><h3>Inscription · étape 2, un cabinet d’expertise comptable</h3><span class="espace espace--public">Espace public</span><span class="fichier">A2-inscription-cabinet</span></div>
+    <p>Cabinet Delmas Expertise : le code 69.20Z est contrôlé tout de suite, avant tout courrier ; il est affiché avec sa vérification. <a href="A2-inscription-cabinet.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="A2-inscription-cabinet-clair-1280.png" alt="Inscription · étape 2, un cabinet d’expertise comptable, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A2-inscription-cabinet-sombre-1280.png" alt="Inscription · étape 2, un cabinet d’expertise comptable, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="A2-inscription-cabinet-clair-390.png" alt="Inscription · étape 2, un cabinet d’expertise comptable, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A2-inscription-cabinet-sombre-390.png" alt="Inscription · étape 2, un cabinet d’expertise comptable, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="A3-inscription-proprietaire">
+    <div class="ecran__tete"><h3>Inscription · étape 3, le propriétaire</h3><span class="espace espace--public">Espace public</span><span class="fichier">A3-inscription-proprietaire</span></div>
+    <p>Adresse e-mail, mot de passe (œil, confirmation, règles qui se cochent), les deux acceptations, l’information sur les données et celle sur l’assujetti unique. <a href="A3-inscription-proprietaire.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="A3-inscription-proprietaire-clair-1280.png" alt="Inscription · étape 3, le propriétaire, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A3-inscription-proprietaire-sombre-1280.png" alt="Inscription · étape 3, le propriétaire, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="A3-inscription-proprietaire-clair-390.png" alt="Inscription · étape 3, le propriétaire, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A3-inscription-proprietaire-sombre-390.png" alt="Inscription · étape 3, le propriétaire, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+<h2 class="groupe">États de l’inscription</h2>
+  <section class="ecran" id="A2-siren-pris">
+    <div class="ecran__tete"><h3>Inscription · le SIREN est déjà pris</h3><span class="espace espace--public">Espace public</span><span class="fichier">A2-siren-pris</span></div>
+    <p>Le seul refus permis : le texte de PILIQI mot pour mot, sans nom, date ni état de la société qui tient ce SIREN. Aucune lecture du répertoire n’est montrée. <a href="A2-siren-pris.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="A2-siren-pris-clair-1280.png" alt="Inscription · le SIREN est déjà pris, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A2-siren-pris-sombre-1280.png" alt="Inscription · le SIREN est déjà pris, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="A2-siren-pris-clair-390.png" alt="Inscription · le SIREN est déjà pris, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A2-siren-pris-sombre-390.png" alt="Inscription · le SIREN est déjà pris, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="A2-siren-inconnu">
+    <div class="ecran__tete"><h3>Inscription · SIREN inconnu au répertoire</h3><span class="espace espace--public">Espace public</span><span class="fichier">A2-siren-inconnu</span></div>
+    <p>Un SIREN valide mais absent du répertoire Sirene : le motif de PILIQI, sous le champ, et « Continuer » inactif. <a href="A2-siren-inconnu.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="A2-siren-inconnu-clair-1280.png" alt="Inscription · SIREN inconnu au répertoire, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A2-siren-inconnu-sombre-1280.png" alt="Inscription · SIREN inconnu au répertoire, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="A2-siren-inconnu-clair-390.png" alt="Inscription · SIREN inconnu au répertoire, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A2-siren-inconnu-sombre-390.png" alt="Inscription · SIREN inconnu au répertoire, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="A2-siren-ferme">
+    <div class="ecran__tete"><h3>Inscription · entreprise cessée au répertoire</h3><span class="espace espace--public">Espace public</span><span class="fichier">A2-siren-ferme</span></div>
+    <p>Atelier Roche, cessée le 30/06/2027 : sa lecture au répertoire est montrée (donnée publique), avec le motif de PILIQI ; rien ne s’inscrit. <a href="A2-siren-ferme.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="A2-siren-ferme-clair-1280.png" alt="Inscription · entreprise cessée au répertoire, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A2-siren-ferme-sombre-1280.png" alt="Inscription · entreprise cessée au répertoire, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="A2-siren-ferme-clair-390.png" alt="Inscription · entreprise cessée au répertoire, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A2-siren-ferme-sombre-390.png" alt="Inscription · entreprise cessée au répertoire, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="A2-cabinet-code">
+    <div class="ecran__tete"><h3>Inscription · cabinet dont le code n’est pas 69.20Y ou 69.20Z</h3><span class="espace espace--public">Espace public</span><span class="fichier">A2-cabinet-code</span></div>
+    <p>Le type « Cabinet » choisi pour une entreprise qui exerce une autre activité : refus sur le champ, avec son code lu au répertoire et la sortie « Choisir Entreprise ». <a href="A2-cabinet-code.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="A2-cabinet-code-clair-1280.png" alt="Inscription · cabinet dont le code n’est pas 69.20Y ou 69.20Z, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A2-cabinet-code-sombre-1280.png" alt="Inscription · cabinet dont le code n’est pas 69.20Y ou 69.20Z, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="A2-cabinet-code-clair-390.png" alt="Inscription · cabinet dont le code n’est pas 69.20Y ou 69.20Z, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A2-cabinet-code-sombre-390.png" alt="Inscription · cabinet dont le code n’est pas 69.20Y ou 69.20Z, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="A2-repertoire-indisponible">
+    <div class="ecran__tete"><h3>Inscription · répertoire Sirene indisponible</h3><span class="espace espace--public">Espace public</span><span class="fichier">A2-repertoire-indisponible</span></div>
+    <p>L’INSEE ne répond pas : le texte de PILIQI, sans rien perdre de la saisie ; l’état que les règles imposent d’afficher, que la liste de la consigne oublie. <a href="A2-repertoire-indisponible.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="A2-repertoire-indisponible-clair-1280.png" alt="Inscription · répertoire Sirene indisponible, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A2-repertoire-indisponible-sombre-1280.png" alt="Inscription · répertoire Sirene indisponible, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="A2-repertoire-indisponible-clair-390.png" alt="Inscription · répertoire Sirene indisponible, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A2-repertoire-indisponible-sombre-390.png" alt="Inscription · répertoire Sirene indisponible, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="A2-diffusion-partielle">
+    <div class="ecran__tete"><h3>Inscription · entrepreneur individuel en diffusion partielle</h3><span class="espace espace--public">Espace public</span><span class="fichier">A2-diffusion-partielle</span></div>
+    <p>Un entrepreneur individuel qui a demandé la diffusion partielle : nom, adresse et enseigne ne sont pas diffusés, seuls la commune et le code d’activité le sont ; l’écran le dit et ne montre rien d’inventé. <a href="A2-diffusion-partielle.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="A2-diffusion-partielle-clair-1280.png" alt="Inscription · entrepreneur individuel en diffusion partielle, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A2-diffusion-partielle-sombre-1280.png" alt="Inscription · entrepreneur individuel en diffusion partielle, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="A2-diffusion-partielle-clair-390.png" alt="Inscription · entrepreneur individuel en diffusion partielle, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A2-diffusion-partielle-sombre-390.png" alt="Inscription · entrepreneur individuel en diffusion partielle, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="A3-inscription-erreurs">
+    <div class="ecran__tete"><h3>Inscription · étape 3, les refus de saisie</h3><span class="espace espace--public">Espace public</span><span class="fichier">A3-inscription-erreurs</span></div>
+    <p>Chaque refus sous son champ, en français : adresse invalide, mot de passe refusé (texte du catalogue), confirmation différente, acceptation manquante. <a href="A3-inscription-erreurs.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="A3-inscription-erreurs-clair-1280.png" alt="Inscription · étape 3, les refus de saisie, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A3-inscription-erreurs-sombre-1280.png" alt="Inscription · étape 3, les refus de saisie, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="A3-inscription-erreurs-clair-390.png" alt="Inscription · étape 3, les refus de saisie, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A3-inscription-erreurs-sombre-390.png" alt="Inscription · étape 3, les refus de saisie, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="A3-mot-de-passe-refus">
+    <div class="ecran__tete"><h3>Inscription · mots de passe refusés par la règle</h3><span class="espace espace--public">Espace public</span><span class="fichier">A3-mot-de-passe-refus</span></div>
+    <p>Les trois refus du catalogue en trois états d’un même champ : un caractère répété, une suite de chiffres, trop court ; les règles de la liste passent en rouge une à une. <a href="A3-mot-de-passe-refus.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="A3-mot-de-passe-refus-clair-1280.png" alt="Inscription · mots de passe refusés par la règle, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A3-mot-de-passe-refus-sombre-1280.png" alt="Inscription · mots de passe refusés par la règle, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="A3-mot-de-passe-refus-clair-390.png" alt="Inscription · mots de passe refusés par la règle, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A3-mot-de-passe-refus-sombre-390.png" alt="Inscription · mots de passe refusés par la règle, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="L1-lien-diffusion-partielle">
+    <div class="ecran__tete"><h3>Le lien · étape 4, établissement en diffusion partielle</h3><span class="espace espace--public">Espace public</span><span class="fichier">L1-lien-diffusion-partielle</span></div>
+    <p>L’entrepreneur individuel : la liste ne donne que la commune ; le NIC se saisit à la main, l’adresse se tape, et le courrier part à l’adresse du registre national des entreprises. <a href="L1-lien-diffusion-partielle.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="L1-lien-diffusion-partielle-clair-1280.png" alt="Le lien · étape 4, établissement en diffusion partielle, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="L1-lien-diffusion-partielle-sombre-1280.png" alt="Le lien · étape 4, établissement en diffusion partielle, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="L1-lien-diffusion-partielle-clair-390.png" alt="Le lien · étape 4, établissement en diffusion partielle, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="L1-lien-diffusion-partielle-sombre-390.png" alt="Le lien · étape 4, établissement en diffusion partielle, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+<h2 class="groupe">Le lien d’inscription</h2>
+  <section class="ecran" id="A4-inscription-envoyee">
+    <div class="ecran__tete"><h3>Inscription · vérifiez vos e-mails</h3><span class="espace espace--public">Espace public</span><span class="fichier">A4-inscription-envoyee</span></div>
+    <p>Le message neutre de PILIQI, quoi que contiennent les informations saisies, et ce qui suit : le lien valable 24 heures, les établissements, le courrier recommandé. <a href="A4-inscription-envoyee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="A4-inscription-envoyee-clair-1280.png" alt="Inscription · vérifiez vos e-mails, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A4-inscription-envoyee-sombre-1280.png" alt="Inscription · vérifiez vos e-mails, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="A4-inscription-envoyee-clair-390.png" alt="Inscription · vérifiez vos e-mails, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="A4-inscription-envoyee-sombre-390.png" alt="Inscription · vérifiez vos e-mails, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="L1-lien-etablissements">
+    <div class="ecran__tete"><h3>Le lien · étape 4, les établissements</h3><span class="espace espace--public">Espace public</span><span class="fichier">L1-lien-etablissements</span></div>
+    <p>Les trois établissements actifs de Brasserie du Quai lus au répertoire : le siège et la Cave cochés, chacun avec son code et ses activités proposées d’après son code d’activité ; Traiteur du Quai décoché. <a href="L1-lien-etablissements.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="L1-lien-etablissements-clair-1280.png" alt="Le lien · étape 4, les établissements, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="L1-lien-etablissements-sombre-1280.png" alt="Le lien · étape 4, les établissements, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="L1-lien-etablissements-clair-390.png" alt="Le lien · étape 4, les établissements, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="L1-lien-etablissements-sombre-390.png" alt="Le lien · étape 4, les établissements, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="L1-lien-aucun-etablissement">
+    <div class="ecran__tete"><h3>Le lien · étape 4, aucun établissement coché</h3><span class="espace espace--public">Espace public</span><span class="fichier">L1-lien-aucun-etablissement</span></div>
+    <p>Le refus de continuer sans établissement : la société naît avec au moins un établissement. <a href="L1-lien-aucun-etablissement.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="L1-lien-aucun-etablissement-clair-1280.png" alt="Le lien · étape 4, aucun établissement coché, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="L1-lien-aucun-etablissement-sombre-1280.png" alt="Le lien · étape 4, aucun établissement coché, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="L1-lien-aucun-etablissement-clair-390.png" alt="Le lien · étape 4, aucun établissement coché, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="L1-lien-aucun-etablissement-sombre-390.png" alt="Le lien · étape 4, aucun établissement coché, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="L2-lien-vente">
+    <div class="ecran__tete"><h3>Le lien · étape 5, « Je vends moi-même ici »</h3><span class="espace espace--public">Espace public</span><span class="fichier">L2-lien-vente</span></div>
+    <p>Pour chaque établissement choisi, la case « Je vends moi-même ici » (cochée au siège, décochée à la Cave), ce qu’elle ouvre et le mot de passe redemandé. <a href="L2-lien-vente.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="L2-lien-vente-clair-1280.png" alt="Le lien · étape 5, « Je vends moi-même ici », mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="L2-lien-vente-sombre-1280.png" alt="Le lien · étape 5, « Je vends moi-même ici », mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="L2-lien-vente-clair-390.png" alt="Le lien · étape 5, « Je vends moi-même ici », mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="L2-lien-vente-sombre-390.png" alt="Le lien · étape 5, « Je vends moi-même ici », mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="L2-lien-vente-mot-de-passe">
+    <div class="ecran__tete"><h3>Le lien · étape 5, mot de passe incorrect</h3><span class="espace espace--public">Espace public</span><span class="fichier">L2-lien-vente-mot-de-passe</span></div>
+    <p>Le refus du catalogue sous le champ du mot de passe redemandé. <a href="L2-lien-vente-mot-de-passe.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="L2-lien-vente-mot-de-passe-clair-1280.png" alt="Le lien · étape 5, mot de passe incorrect, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="L2-lien-vente-mot-de-passe-sombre-1280.png" alt="Le lien · étape 5, mot de passe incorrect, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="L2-lien-vente-mot-de-passe-clair-390.png" alt="Le lien · étape 5, mot de passe incorrect, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="L2-lien-vente-mot-de-passe-sombre-390.png" alt="Le lien · étape 5, mot de passe incorrect, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="L3-lien-confirmation">
+    <div class="ecran__tete"><h3>Le lien · étape 6, la confirmation</h3><span class="espace espace--public">Espace public</span><span class="fichier">L3-lien-confirmation</span></div>
+    <p>Le récapitulatif avec « Modifier », le type encore modifiable, la case « définitif », le courrier recommandé annoncé, et le bouton qui crée la société. <a href="L3-lien-confirmation.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="L3-lien-confirmation-clair-1280.png" alt="Le lien · étape 6, la confirmation, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="L3-lien-confirmation-sombre-1280.png" alt="Le lien · étape 6, la confirmation, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="L3-lien-confirmation-clair-390.png" alt="Le lien · étape 6, la confirmation, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="L3-lien-confirmation-sombre-390.png" alt="Le lien · étape 6, la confirmation, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="L3-lien-case-non-cochee">
+    <div class="ecran__tete"><h3>Le lien · étape 6, la case « définitif » non cochée</h3><span class="espace espace--public">Espace public</span><span class="fichier">L3-lien-case-non-cochee</span></div>
+    <p>Sans la case, rien n’est consommé ni créé : le refus de PILIQI dit pourquoi, sous la case. <a href="L3-lien-case-non-cochee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="L3-lien-case-non-cochee-clair-1280.png" alt="Le lien · étape 6, la case « définitif » non cochée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="L3-lien-case-non-cochee-sombre-1280.png" alt="Le lien · étape 6, la case « définitif » non cochée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="L3-lien-case-non-cochee-clair-390.png" alt="Le lien · étape 6, la case « définitif » non cochée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="L3-lien-case-non-cochee-sombre-390.png" alt="Le lien · étape 6, la case « définitif » non cochée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="L3-lien-trop-de-courriers">
+    <div class="ecran__tete"><h3>Le lien · étape 6, trop de courriers depuis cette adresse</h3><span class="espace espace--public">Espace public</span><span class="fichier">L3-lien-trop-de-courriers</span></div>
+    <p>La limite de courriers par adresse IP : le lien reste valable, le texte de PILIQI le dit. <a href="L3-lien-trop-de-courriers.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="L3-lien-trop-de-courriers-clair-1280.png" alt="Le lien · étape 6, trop de courriers depuis cette adresse, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="L3-lien-trop-de-courriers-sombre-1280.png" alt="Le lien · étape 6, trop de courriers depuis cette adresse, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="L3-lien-trop-de-courriers-clair-390.png" alt="Le lien · étape 6, trop de courriers depuis cette adresse, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="L3-lien-trop-de-courriers-sombre-390.png" alt="Le lien · étape 6, trop de courriers depuis cette adresse, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="L4-lien-invalide">
+    <div class="ecran__tete"><h3>Le lien · expiré, déjà servi ou inconnu</h3><span class="espace espace--public">Espace public</span><span class="fichier">L4-lien-invalide</span></div>
+    <p>Une seule page, un seul texte pour un lien expiré (24 heures), déjà servi ou inconnu : l’écran ne dit pas lequel des trois. <a href="L4-lien-invalide.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="L4-lien-invalide-clair-1280.png" alt="Le lien · expiré, déjà servi ou inconnu, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="L4-lien-invalide-sombre-1280.png" alt="Le lien · expiré, déjà servi ou inconnu, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="L4-lien-invalide-clair-390.png" alt="Le lien · expiré, déjà servi ou inconnu, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="L4-lien-invalide-sombre-390.png" alt="Le lien · expiré, déjà servi ou inconnu, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+<h2 class="groupe">Le code du courrier recommandé</h2>
+  <section class="ecran" id="K1-code-saisie">
+    <div class="ecran__tete"><h3>Le code du courrier · la saisie</h3><span class="espace espace--public">Espace public</span><span class="fichier">K1-code-saisie</span></div>
+    <p>Page publique, ouverte par le QR code du courrier : SIREN déjà rempli, code, puis l’adresse e-mail et le mot de passe (ceux de l’inscription, ou un choix nouveau pour qui devient propriétaire). <a href="K1-code-saisie.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="K1-code-saisie-clair-1280.png" alt="Le code du courrier · la saisie, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="K1-code-saisie-sombre-1280.png" alt="Le code du courrier · la saisie, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="K1-code-saisie-clair-390.png" alt="Le code du courrier · la saisie, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="K1-code-saisie-sombre-390.png" alt="Le code du courrier · la saisie, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="K2-code-faux">
+    <div class="ecran__tete"><h3>Le code du courrier · code faux, expiré ou inconnu</h3><span class="espace espace--public">Espace public</span><span class="fichier">K2-code-faux</span></div>
+    <p>Un seul message pour un code faux, expiré, déjà servi ou un SIREN sans courrier : l’écran ne dit pas lequel. Le code et le mot de passe ne reviennent jamais. <a href="K2-code-faux.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="K2-code-faux-clair-1280.png" alt="Le code du courrier · code faux, expiré ou inconnu, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="K2-code-faux-sombre-1280.png" alt="Le code du courrier · code faux, expiré ou inconnu, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="K2-code-faux-clair-390.png" alt="Le code du courrier · code faux, expiré ou inconnu, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="K2-code-faux-sombre-390.png" alt="Le code du courrier · code faux, expiré ou inconnu, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="K3-code-trop-de-saisies">
+    <div class="ecran__tete"><h3>Le code du courrier · trop de saisies</h3><span class="espace espace--public">Espace public</span><span class="fichier">K3-code-trop-de-saisies</span></div>
+    <p>Les saisies manquées font attendre, jamais bloquer pour de bon : le texte de PILIQI, la durée et la reprise. <a href="K3-code-trop-de-saisies.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="K3-code-trop-de-saisies-clair-1280.png" alt="Le code du courrier · trop de saisies, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="K3-code-trop-de-saisies-sombre-1280.png" alt="Le code du courrier · trop de saisies, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="K3-code-trop-de-saisies-clair-390.png" alt="Le code du courrier · trop de saisies, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="K3-code-trop-de-saisies-sombre-390.png" alt="Le code du courrier · trop de saisies, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="K4-code-mot-de-passe">
+    <div class="ecran__tete"><h3>Le code du courrier · mot de passe de l’inscription</h3><span class="espace espace--public">Espace public</span><span class="fichier">K4-code-mot-de-passe</span></div>
+    <p>Le code est bon, mais le mot de passe n’est pas celui de l’inscription faite avec cette adresse : le texte de PILIQI sous le champ. <a href="K4-code-mot-de-passe.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="K4-code-mot-de-passe-clair-1280.png" alt="Le code du courrier · mot de passe de l’inscription, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="K4-code-mot-de-passe-sombre-1280.png" alt="Le code du courrier · mot de passe de l’inscription, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="K4-code-mot-de-passe-clair-390.png" alt="Le code du courrier · mot de passe de l’inscription, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="K4-code-mot-de-passe-sombre-390.png" alt="Le code du courrier · mot de passe de l’inscription, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="K5-code-validation-impossible">
+    <div class="ecran__tete"><h3>Le code du courrier · validation impossible</h3><span class="espace espace--public">Espace public</span><span class="fichier">K5-code-validation-impossible</span></div>
+    <p>Le code est juste mais la société ne peut pas être validée (par exemple un SIRET déjà réservé) : l’éditeur est prévenu, le code reste valable, et l’écran ne dit rien d’autre. <a href="K5-code-validation-impossible.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="K5-code-validation-impossible-clair-1280.png" alt="Le code du courrier · validation impossible, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="K5-code-validation-impossible-sombre-1280.png" alt="Le code du courrier · validation impossible, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="K5-code-validation-impossible-clair-390.png" alt="Le code du courrier · validation impossible, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="K5-code-validation-impossible-sombre-390.png" alt="Le code du courrier · validation impossible, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="K6-code-procedure-editeur">
+    <div class="ecran__tete"><h3>Le code du courrier · courrier d’une procédure de l’éditeur</h3><span class="espace espace--public">Espace public</span><span class="fichier">K6-code-procedure-editeur</span></div>
+    <p>Le courrier de la procédure de l’éditeur (récupérer l’accès du propriétaire, libérer un SIREN) : objet du courrier, SIREN et code seulement ; le bon code ne connecte personne. <a href="K6-code-procedure-editeur.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="K6-code-procedure-editeur-clair-1280.png" alt="Le code du courrier · courrier d’une procédure de l’éditeur, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="K6-code-procedure-editeur-sombre-1280.png" alt="Le code du courrier · courrier d’une procédure de l’éditeur, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="K6-code-procedure-editeur-clair-390.png" alt="Le code du courrier · courrier d’une procédure de l’éditeur, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="K6-code-procedure-editeur-sombre-390.png" alt="Le code du courrier · courrier d’une procédure de l’éditeur, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+<h2 class="groupe">Le courrier recommandé, côté société</h2>
+  <section class="ecran" id="V1-premieres-etapes">
+    <div class="ecran__tete"><h3>Après l’inscription · les premières étapes du propriétaire</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">V1-premieres-etapes</span></div>
+    <p>Là où le lien d’inscription mène : la liste d’étapes d’une société qui attend son code (inscription et courrier faits, saisie du code en cours, puis la configuration). <a href="V1-premieres-etapes.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="V1-premieres-etapes-clair-1280.png" alt="Après l’inscription · les premières étapes du propriétaire, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="V1-premieres-etapes-sombre-1280.png" alt="Après l’inscription · les premières étapes du propriétaire, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="V1-premieres-etapes-clair-390.png" alt="Après l’inscription · les premières étapes du propriétaire, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="V1-premieres-etapes-sombre-390.png" alt="Après l’inscription · les premières étapes du propriétaire, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="V2-verification-attente">
+    <div class="ecran__tete"><h3>Vérification · le courrier est parti</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">V2-verification-attente</span></div>
+    <p>La chronologie de la vérification, le destinataire, la saisie du code dans l’application, le contrôle des établissements et ce qui est possible si le courrier n’arrive pas (avec sa date). <a href="V2-verification-attente.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="V2-verification-attente-clair-1280.png" alt="Vérification · le courrier est parti, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="V2-verification-attente-sombre-1280.png" alt="Vérification · le courrier est parti, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="V2-verification-attente-clair-390.png" alt="Vérification · le courrier est parti, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="V2-verification-attente-sombre-390.png" alt="Vérification · le courrier est parti, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="V3-verification-valide">
+    <div class="ecran__tete"><h3>Vérification · la société est validée</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">V3-verification-valide</span></div>
+    <p>Le bon code : la confirmation de PILIQI, la chronologie terminée et ce que la validation ouvre. Le propriétaire signe désormais les attestations dans l’application. <a href="V3-verification-valide.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="V3-verification-valide-clair-1280.png" alt="Vérification · la société est validée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="V3-verification-valide-sombre-1280.png" alt="Vérification · la société est validée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="V3-verification-valide-clair-390.png" alt="Vérification · la société est validée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="V3-verification-valide-sombre-390.png" alt="Vérification · la société est validée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="V4-verification-expire-bientot">
+    <div class="ecran__tete"><h3>Vérification · le code expire dans deux jours</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">V4-verification-expire-bientot</span></div>
+    <p>Le code du premier courrier vaut encore deux jours : bandeau d’alerte, la date de clôture, et « Demander un nouveau courrier » désormais possible. <a href="V4-verification-expire-bientot.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="V4-verification-expire-bientot-clair-1280.png" alt="Vérification · le code expire dans deux jours, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="V4-verification-expire-bientot-sombre-1280.png" alt="Vérification · le code expire dans deux jours, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="V4-verification-expire-bientot-clair-390.png" alt="Vérification · le code expire dans deux jours, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="V4-verification-expire-bientot-sombre-390.png" alt="Vérification · le code expire dans deux jours, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="V5-nouveau-courrier">
+    <div class="ecran__tete"><h3>Vérification · demander un nouveau courrier</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">V5-nouveau-courrier</span></div>
+    <p>La fenêtre de confirmation : le texte de PILIQI, un seul nouveau courrier, le premier code ne vaudra plus. <a href="V5-nouveau-courrier.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="V5-nouveau-courrier-clair-1280.png" alt="Vérification · demander un nouveau courrier, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="V5-nouveau-courrier-sombre-1280.png" alt="Vérification · demander un nouveau courrier, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="V5-nouveau-courrier-clair-390.png" alt="Vérification · demander un nouveau courrier, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="V5-nouveau-courrier-sombre-390.png" alt="Vérification · demander un nouveau courrier, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="V6-courrier-epuise">
+    <div class="ecran__tete"><h3>Vérification · plus aucun nouveau courrier possible</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">V6-courrier-epuise</span></div>
+    <p>Le nouveau courrier a déjà été demandé : « Demander un nouveau courrier » disparaît, et le dépôt de pièces pour l’éditeur devient la seule voie. <a href="V6-courrier-epuise.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="V6-courrier-epuise-clair-1280.png" alt="Vérification · plus aucun nouveau courrier possible, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="V6-courrier-epuise-sombre-1280.png" alt="Vérification · plus aucun nouveau courrier possible, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="V6-courrier-epuise-clair-390.png" alt="Vérification · plus aucun nouveau courrier possible, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="V6-courrier-epuise-sombre-390.png" alt="Vérification · plus aucun nouveau courrier possible, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="V7-depot-de-pieces">
+    <div class="ecran__tete"><h3>Vérification · déposer des pièces pour l’éditeur</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">V7-depot-de-pieces</span></div>
+    <p>La fenêtre de dépôt : le texte de PILIQI (Kbis, pièce d’identité, effacement à la décision), le type de la pièce et le fichier déposé. <a href="V7-depot-de-pieces.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="V7-depot-de-pieces-clair-1280.png" alt="Vérification · déposer des pièces pour l’éditeur, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="V7-depot-de-pieces-sombre-1280.png" alt="Vérification · déposer des pièces pour l’éditeur, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="V7-depot-de-pieces-clair-390.png" alt="Vérification · déposer des pièces pour l’éditeur, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="V7-depot-de-pieces-sombre-390.png" alt="Vérification · déposer des pièces pour l’éditeur, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="V8-piece-deposee">
+    <div class="ecran__tete"><h3>Vérification · pièce déposée</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">V8-piece-deposee</span></div>
+    <p>Après le dépôt : la confirmation de PILIQI et l’état « pièces déposées, l’éditeur traite le cas ». <a href="V8-piece-deposee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="V8-piece-deposee-clair-1280.png" alt="Vérification · pièce déposée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="V8-piece-deposee-sombre-1280.png" alt="Vérification · pièce déposée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="V8-piece-deposee-clair-390.png" alt="Vérification · pièce déposée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="V8-piece-deposee-sombre-390.png" alt="Vérification · pièce déposée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+<h2 class="groupe">Connexion</h2>
+  <section class="ecran" id="C1-connexion">
+    <div class="ecran__tete"><h3>Connexion</h3><span class="espace espace--public">Espace public</span><span class="fichier">C1-connexion</span></div>
+    <p>L’identifiant de 8 chiffres ou l’adresse e-mail du propriétaire, le mot de passe (avec son œil et « Mot de passe oublié ? »), « Rester connecté » réservé au propriétaire, et le lien d’inscription. <a href="C1-connexion.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="C1-connexion-clair-1280.png" alt="Connexion, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="C1-connexion-sombre-1280.png" alt="Connexion, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="C1-connexion-clair-390.png" alt="Connexion, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="C1-connexion-sombre-390.png" alt="Connexion, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="C1-connexion-proprietaire">
+    <div class="ecran__tete"><h3>Connexion · le propriétaire avec son adresse e-mail</h3><span class="espace espace--public">Espace public</span><span class="fichier">C1-connexion-proprietaire</span></div>
+    <p>Le même écran, rempli par le propriétaire avec son adresse e-mail et « Rester connecté » coché : seul son compte y a droit. <a href="C1-connexion-proprietaire.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="C1-connexion-proprietaire-clair-1280.png" alt="Connexion · le propriétaire avec son adresse e-mail, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="C1-connexion-proprietaire-sombre-1280.png" alt="Connexion · le propriétaire avec son adresse e-mail, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="C1-connexion-proprietaire-clair-390.png" alt="Connexion · le propriétaire avec son adresse e-mail, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="C1-connexion-proprietaire-sombre-390.png" alt="Connexion · le propriétaire avec son adresse e-mail, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="C2-connexion-erreur">
+    <div class="ecran__tete"><h3>Connexion · identifiant ou mot de passe faux</h3><span class="espace espace--public">Espace public</span><span class="fichier">C2-connexion-erreur</span></div>
+    <p>Une seule phrase pour un identifiant inconnu, une adresse inconnue ou un mot de passe faux : l’écran ne dit jamais lequel est faux. <a href="C2-connexion-erreur.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="C2-connexion-erreur-clair-1280.png" alt="Connexion · identifiant ou mot de passe faux, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="C2-connexion-erreur-sombre-1280.png" alt="Connexion · identifiant ou mot de passe faux, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="C2-connexion-erreur-clair-390.png" alt="Connexion · identifiant ou mot de passe faux, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="C2-connexion-erreur-sombre-390.png" alt="Connexion · identifiant ou mot de passe faux, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="C3-connexion-attente">
+    <div class="ecran__tete"><h3>Connexion · trop d’essais, une attente</h3><span class="espace espace--public">Espace public</span><span class="fichier">C3-connexion-attente</span></div>
+    <p>Les essais manqués font attendre, jamais bloquer pour de bon, jamais sur un poste où le compte s’est déjà connecté ; la réponse est la même pour un identifiant qui n’existe pas. <a href="C3-connexion-attente.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="C3-connexion-attente-clair-1280.png" alt="Connexion · trop d’essais, une attente, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="C3-connexion-attente-sombre-1280.png" alt="Connexion · trop d’essais, une attente, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="C3-connexion-attente-clair-390.png" alt="Connexion · trop d’essais, une attente, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="C3-connexion-attente-sombre-390.png" alt="Connexion · trop d’essais, une attente, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="C4-connexion-poste-non-reconnu">
+    <div class="ecran__tete"><h3>Connexion · mot de passe encore égal à l’identifiant, poste non reconnu</h3><span class="espace espace--public">Espace public</span><span class="fichier">C4-connexion-poste-non-reconnu</span></div>
+    <p>Tant que le mot de passe d’un compte est son identifiant, il n’ouvre ce compte que depuis un poste de l’établissement reconnu : le texte de PILIQI dit quoi faire. <a href="C4-connexion-poste-non-reconnu.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="C4-connexion-poste-non-reconnu-clair-1280.png" alt="Connexion · mot de passe encore égal à l’identifiant, poste non reconnu, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="C4-connexion-poste-non-reconnu-sombre-1280.png" alt="Connexion · mot de passe encore égal à l’identifiant, poste non reconnu, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="C4-connexion-poste-non-reconnu-clair-390.png" alt="Connexion · mot de passe encore égal à l’identifiant, poste non reconnu, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="C4-connexion-poste-non-reconnu-sombre-390.png" alt="Connexion · mot de passe encore égal à l’identifiant, poste non reconnu, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="C5-connexion-compte-ferme">
+    <div class="ecran__tete"><h3>Connexion · compte suspendu ou retiré</h3><span class="espace espace--public">Espace public</span><span class="fichier">C5-connexion-compte-ferme</span></div>
+    <p>Un compte suspendu ou retiré ne se connecte plus : une phrase du catalogue, sans dire pourquoi ni qui l’a décidé. <a href="C5-connexion-compte-ferme.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="C5-connexion-compte-ferme-clair-1280.png" alt="Connexion · compte suspendu ou retiré, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="C5-connexion-compte-ferme-sombre-1280.png" alt="Connexion · compte suspendu ou retiré, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="C5-connexion-compte-ferme-clair-390.png" alt="Connexion · compte suspendu ou retiré, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="C5-connexion-compte-ferme-sombre-390.png" alt="Connexion · compte suspendu ou retiré, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+<h2 class="groupe">Double authentification</h2>
+  <section class="ecran" id="D1-2fa-code">
+    <div class="ecran__tete"><h3>Double authentification · le code de l’application</h3><span class="espace espace--public">Espace public</span><span class="fichier">D1-2fa-code</span></div>
+    <p>Après le mot de passe : six cases pour le code de l’application d’authentification, valable 30 secondes ; la voie du code de secours est à côté. <a href="D1-2fa-code.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="D1-2fa-code-clair-1280.png" alt="Double authentification · le code de l’application, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="D1-2fa-code-sombre-1280.png" alt="Double authentification · le code de l’application, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="D1-2fa-code-clair-390.png" alt="Double authentification · le code de l’application, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="D1-2fa-code-sombre-390.png" alt="Double authentification · le code de l’application, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="D2-2fa-code-faux">
+    <div class="ecran__tete"><h3>Double authentification · code refusé</h3><span class="espace espace--public">Espace public</span><span class="fichier">D2-2fa-code-faux</span></div>
+    <p>Un code faux ou périmé : les six cases passent en erreur, le message dit pourquoi et ce qui aide (l’heure du téléphone) ; les essais font attendre. <a href="D2-2fa-code-faux.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="D2-2fa-code-faux-clair-1280.png" alt="Double authentification · code refusé, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="D2-2fa-code-faux-sombre-1280.png" alt="Double authentification · code refusé, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="D2-2fa-code-faux-clair-390.png" alt="Double authentification · code refusé, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="D2-2fa-code-faux-sombre-390.png" alt="Double authentification · code refusé, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="D3-2fa-secours">
+    <div class="ecran__tete"><h3>Double authentification · un code de secours</h3><span class="espace espace--public">Espace public</span><span class="fichier">D3-2fa-secours</span></div>
+    <p>Le téléphone est perdu : un code de secours à usage unique, et ce qu’il reste ; un accès perdu suit ensuite les règles de l’accès redonné. <a href="D3-2fa-secours.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="D3-2fa-secours-clair-1280.png" alt="Double authentification · un code de secours, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="D3-2fa-secours-sombre-1280.png" alt="Double authentification · un code de secours, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="D3-2fa-secours-clair-390.png" alt="Double authentification · un code de secours, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="D3-2fa-secours-sombre-390.png" alt="Double authentification · un code de secours, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="D4-2fa-appareil">
+    <div class="ecran__tete"><h3>Double authentification · reconnaître cet appareil</h3><span class="espace espace--public">Espace public</span><span class="fichier">D4-2fa-appareil</span></div>
+    <p>Pour le seul propriétaire, sur son appareil personnel : ne plus redemander le code pendant 30 jours. Jamais proposé sur un poste reconnu d’un établissement. <a href="D4-2fa-appareil.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="D4-2fa-appareil-clair-1280.png" alt="Double authentification · reconnaître cet appareil, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="D4-2fa-appareil-sombre-1280.png" alt="Double authentification · reconnaître cet appareil, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="D4-2fa-appareil-clair-390.png" alt="Double authentification · reconnaître cet appareil, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="D4-2fa-appareil-sombre-390.png" alt="Double authentification · reconnaître cet appareil, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="D5-2fa-obligatoire">
+    <div class="ecran__tete"><h3>Double authentification · exigée pour un compte du cabinet</h3><span class="espace espace--public">Espace public</span><span class="fichier">D5-2fa-obligatoire</span></div>
+    <p>Un compte d’un cabinet d’expertise comptable ne travaille pas sans double authentification : la page qui l’exige à la première connexion et mène à l’activation. <a href="D5-2fa-obligatoire.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="D5-2fa-obligatoire-clair-1280.png" alt="Double authentification · exigée pour un compte du cabinet, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="D5-2fa-obligatoire-sombre-1280.png" alt="Double authentification · exigée pour un compte du cabinet, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="D5-2fa-obligatoire-clair-390.png" alt="Double authentification · exigée pour un compte du cabinet, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="D5-2fa-obligatoire-sombre-390.png" alt="Double authentification · exigée pour un compte du cabinet, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="P5-profil-2fa-activer">
+    <div class="ecran__tete"><h3>Profil · mettre en service la double authentification</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">P5-profil-2fa-activer</span></div>
+    <p>La fenêtre en trois pas : l’application, le QR code (fictif) avec la clé à saisir à la main, le premier code à six chiffres qui confirme le réglage. <a href="P5-profil-2fa-activer.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="P5-profil-2fa-activer-clair-1280.png" alt="Profil · mettre en service la double authentification, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="P5-profil-2fa-activer-sombre-1280.png" alt="Profil · mettre en service la double authentification, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="P5-profil-2fa-activer-clair-390.png" alt="Profil · mettre en service la double authentification, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="P5-profil-2fa-activer-sombre-390.png" alt="Profil · mettre en service la double authentification, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="P6-profil-codes-de-secours">
+    <div class="ecran__tete"><h3>Profil · les codes de secours</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">P6-profil-codes-de-secours</span></div>
+    <p>Dix codes à usage unique, montrés une seule fois à l’activation : les copier, les imprimer, les garder hors de l’ordinateur ; la case « je les ai gardés » avant de fermer. <a href="P6-profil-codes-de-secours.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="P6-profil-codes-de-secours-clair-1280.png" alt="Profil · les codes de secours, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="P6-profil-codes-de-secours-sombre-1280.png" alt="Profil · les codes de secours, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="P6-profil-codes-de-secours-clair-390.png" alt="Profil · les codes de secours, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="P6-profil-codes-de-secours-sombre-390.png" alt="Profil · les codes de secours, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="P7-profil-2fa-en-service">
+    <div class="ecran__tete"><h3>Profil · double authentification en service</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">P7-profil-2fa-en-service</span></div>
+    <p>Le même profil une fois la double authentification en service : état, codes de secours restants, appareils de confiance que le propriétaire peut retirer. <a href="P7-profil-2fa-en-service.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="P7-profil-2fa-en-service-clair-1280.png" alt="Profil · double authentification en service, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="P7-profil-2fa-en-service-sombre-1280.png" alt="Profil · double authentification en service, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="P7-profil-2fa-en-service-clair-390.png" alt="Profil · double authentification en service, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="P7-profil-2fa-en-service-sombre-390.png" alt="Profil · double authentification en service, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="P8-profil-2fa-desactiver">
+    <div class="ecran__tete"><h3>Profil · désactiver la double authentification</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">P8-profil-2fa-desactiver</span></div>
+    <p>La désactivation redemande le mot de passe ; elle est refusée pour un compte d’un cabinet, où la double authentification est obligatoire. <a href="P8-profil-2fa-desactiver.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="P8-profil-2fa-desactiver-clair-1280.png" alt="Profil · désactiver la double authentification, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="P8-profil-2fa-desactiver-sombre-1280.png" alt="Profil · désactiver la double authentification, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="P8-profil-2fa-desactiver-clair-390.png" alt="Profil · désactiver la double authentification, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="P8-profil-2fa-desactiver-sombre-390.png" alt="Profil · désactiver la double authentification, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+<h2 class="groupe">Mot de passe</h2>
+  <section class="ecran" id="M1-mot-de-passe-oublie">
+    <div class="ecran__tete"><h3>Mot de passe oublié · la demande</h3><span class="espace espace--public">Espace public</span><span class="fichier">M1-mot-de-passe-oublie</span></div>
+    <p>Le propriétaire saisit son adresse de connexion ; les autres comptes, qui n’ont pas d’adresse de connexion, sont renvoyés à qui peut leur redonner l’accès. <a href="M1-mot-de-passe-oublie.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="M1-mot-de-passe-oublie-clair-1280.png" alt="Mot de passe oublié · la demande, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="M1-mot-de-passe-oublie-sombre-1280.png" alt="Mot de passe oublié · la demande, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="M1-mot-de-passe-oublie-clair-390.png" alt="Mot de passe oublié · la demande, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="M1-mot-de-passe-oublie-sombre-390.png" alt="Mot de passe oublié · la demande, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="M1-lien-envoye">
+    <div class="ecran__tete"><h3>Mot de passe oublié · lien envoyé</h3><span class="espace espace--public">Espace public</span><span class="fichier">M1-lien-envoye</span></div>
+    <p>Le message neutre de PILIQI : le même quelle que soit l’adresse saisie, propriétaire ou non. <a href="M1-lien-envoye.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="M1-lien-envoye-clair-1280.png" alt="Mot de passe oublié · lien envoyé, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="M1-lien-envoye-sombre-1280.png" alt="Mot de passe oublié · lien envoyé, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="M1-lien-envoye-clair-390.png" alt="Mot de passe oublié · lien envoyé, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="M1-lien-envoye-sombre-390.png" alt="Mot de passe oublié · lien envoyé, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="M2-nouveau-mot-de-passe">
+    <div class="ecran__tete"><h3>Mot de passe oublié · choisir un nouveau mot de passe</h3><span class="espace espace--public">Espace public</span><span class="fichier">M2-nouveau-mot-de-passe</span></div>
+    <p>La page du lien : deux champs, les règles du mot de passe choisi qui se cochent, et le bouton. <a href="M2-nouveau-mot-de-passe.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="M2-nouveau-mot-de-passe-clair-1280.png" alt="Mot de passe oublié · choisir un nouveau mot de passe, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="M2-nouveau-mot-de-passe-sombre-1280.png" alt="Mot de passe oublié · choisir un nouveau mot de passe, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="M2-nouveau-mot-de-passe-clair-390.png" alt="Mot de passe oublié · choisir un nouveau mot de passe, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="M2-nouveau-mot-de-passe-sombre-390.png" alt="Mot de passe oublié · choisir un nouveau mot de passe, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="M2-nouveau-mot-de-passe-refus">
+    <div class="ecran__tete"><h3>Mot de passe oublié · mot de passe refusé</h3><span class="espace espace--public">Espace public</span><span class="fichier">M2-nouveau-mot-de-passe-refus</span></div>
+    <p>Un mot de passe refusé par la règle : le texte du catalogue, sous le champ, et la règle en cause en rouge. <a href="M2-nouveau-mot-de-passe-refus.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="M2-nouveau-mot-de-passe-refus-clair-1280.png" alt="Mot de passe oublié · mot de passe refusé, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="M2-nouveau-mot-de-passe-refus-sombre-1280.png" alt="Mot de passe oublié · mot de passe refusé, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="M2-nouveau-mot-de-passe-refus-clair-390.png" alt="Mot de passe oublié · mot de passe refusé, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="M2-nouveau-mot-de-passe-refus-sombre-390.png" alt="Mot de passe oublié · mot de passe refusé, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="M2-mot-de-passe-enregistre">
+    <div class="ecran__tete"><h3>Mot de passe oublié · mot de passe enregistré</h3><span class="espace espace--public">Espace public</span><span class="fichier">M2-mot-de-passe-enregistre</span></div>
+    <p>La confirmation de PILIQI et la suite : se connecter ; toutes les sessions ont été fermées. <a href="M2-mot-de-passe-enregistre.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="M2-mot-de-passe-enregistre-clair-1280.png" alt="Mot de passe oublié · mot de passe enregistré, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="M2-mot-de-passe-enregistre-sombre-1280.png" alt="Mot de passe oublié · mot de passe enregistré, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="M2-mot-de-passe-enregistre-clair-390.png" alt="Mot de passe oublié · mot de passe enregistré, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="M2-mot-de-passe-enregistre-sombre-390.png" alt="Mot de passe oublié · mot de passe enregistré, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="M2-lien-invalide">
+    <div class="ecran__tete"><h3>Mot de passe oublié · lien expiré ou déjà servi</h3><span class="espace espace--public">Espace public</span><span class="fichier">M2-lien-invalide</span></div>
+    <p>Le lien du mot de passe ne vaut qu’une fois et un temps : le texte de PILIQI, et la façon d’en demander un nouveau. <a href="M2-lien-invalide.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="M2-lien-invalide-clair-1280.png" alt="Mot de passe oublié · lien expiré ou déjà servi, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="M2-lien-invalide-sombre-1280.png" alt="Mot de passe oublié · lien expiré ou déjà servi, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="M2-lien-invalide-clair-390.png" alt="Mot de passe oublié · lien expiré ou déjà servi, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="M2-lien-invalide-sombre-390.png" alt="Mot de passe oublié · lien expiré ou déjà servi, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="M3-expert-comptable-lien">
+    <div class="ecran__tete"><h3>Mot de passe · le lien de l’expert-comptable de la société</h3><span class="espace espace--public">Espace public</span><span class="fichier">M3-expert-comptable-lien</span></div>
+    <p>L’expert-comptable déclaré n’a jamais son identifiant pour mot de passe : il choisit le sien par un lien de 7 jours envoyé à son adresse professionnelle. <a href="M3-expert-comptable-lien.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="M3-expert-comptable-lien-clair-1280.png" alt="Mot de passe · le lien de l’expert-comptable de la société, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="M3-expert-comptable-lien-sombre-1280.png" alt="Mot de passe · le lien de l’expert-comptable de la société, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="M3-expert-comptable-lien-clair-390.png" alt="Mot de passe · le lien de l’expert-comptable de la société, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="M3-expert-comptable-lien-sombre-390.png" alt="Mot de passe · le lien de l’expert-comptable de la société, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="M3-expert-comptable-identifiant">
+    <div class="ecran__tete"><h3>Mot de passe · l’identifiant de l’expert-comptable</h3><span class="espace espace--public">Espace public</span><span class="fichier">M3-expert-comptable-identifiant</span></div>
+    <p>Une fois le mot de passe choisi, la page du lien montre l’identifiant, à noter ; jamais dans un e-mail ni un document. <a href="M3-expert-comptable-identifiant.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="M3-expert-comptable-identifiant-clair-1280.png" alt="Mot de passe · l’identifiant de l’expert-comptable, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="M3-expert-comptable-identifiant-sombre-1280.png" alt="Mot de passe · l’identifiant de l’expert-comptable, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="M3-expert-comptable-identifiant-clair-390.png" alt="Mot de passe · l’identifiant de l’expert-comptable, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="M3-expert-comptable-identifiant-sombre-390.png" alt="Mot de passe · l’identifiant de l’expert-comptable, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="M4-premier-mot-de-passe">
+    <div class="ecran__tete"><h3>Premier mot de passe · un membre doit choisir le sien</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">M4-premier-mot-de-passe</span></div>
+    <p>Un responsable ou un administrateur se connecte avec son identifiant pour mot de passe : avant toute autre page, il doit en choisir un à lui (« Exiger son propre mot de passe »). <a href="M4-premier-mot-de-passe.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="M4-premier-mot-de-passe-clair-1280.png" alt="Premier mot de passe · un membre doit choisir le sien, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="M4-premier-mot-de-passe-sombre-1280.png" alt="Premier mot de passe · un membre doit choisir le sien, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="M4-premier-mot-de-passe-clair-390.png" alt="Premier mot de passe · un membre doit choisir le sien, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="M4-premier-mot-de-passe-sombre-390.png" alt="Premier mot de passe · un membre doit choisir le sien, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="M4-mot-de-passe-refus">
+    <div class="ecran__tete"><h3>Premier mot de passe · refus : l’identifiant</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">M4-mot-de-passe-refus</span></div>
+    <p>Le mot de passe ne doit ni être l’identifiant ni le contenir : le texte du catalogue. <a href="M4-mot-de-passe-refus.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="M4-mot-de-passe-refus-clair-1280.png" alt="Premier mot de passe · refus : l’identifiant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="M4-mot-de-passe-refus-sombre-1280.png" alt="Premier mot de passe · refus : l’identifiant, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="M4-mot-de-passe-refus-clair-390.png" alt="Premier mot de passe · refus : l’identifiant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="M4-mot-de-passe-refus-sombre-390.png" alt="Premier mot de passe · refus : l’identifiant, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+<h2 class="groupe">Société suspendue ou close</h2>
+  <section class="ecran" id="X1-inscription-close">
+    <div class="ecran__tete"><h3>Connexion · inscription close</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">X1-inscription-close</span></div>
+    <p>Sans code au bout de 30 jours, l’inscription est close et le SIREN libéré : ce que voit le compte qui se connecte encore avec son identifiant, et comment s’inscrire de nouveau. <a href="X1-inscription-close.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="X1-inscription-close-clair-1280.png" alt="Connexion · inscription close, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X1-inscription-close-sombre-1280.png" alt="Connexion · inscription close, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="X1-inscription-close-clair-390.png" alt="Connexion · inscription close, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X1-inscription-close-sombre-390.png" alt="Connexion · inscription close, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="S1-societe-suspendue">
+    <div class="ecran__tete"><h3>Société suspendue · ce que voit le propriétaire</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">S1-societe-suspendue</span></div>
+    <p>Après la connexion (confirmation « Dernière connexion » du catalogue) : le bandeau qui dit ce qui continue (consultation, téléchargements, équipe, clôtures, déclarations) et ce qui s’arrête (ventes, e-mails aux clients). <a href="S1-societe-suspendue.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="S1-societe-suspendue-clair-1280.png" alt="Société suspendue · ce que voit le propriétaire, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="S1-societe-suspendue-sombre-1280.png" alt="Société suspendue · ce que voit le propriétaire, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="S1-societe-suspendue-clair-390.png" alt="Société suspendue · ce que voit le propriétaire, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="S1-societe-suspendue-sombre-390.png" alt="Société suspendue · ce que voit le propriétaire, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="S2-societe-resiliee">
+    <div class="ecran__tete"><h3>Société résiliée ou révoquée · ce que voit le propriétaire</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">S2-societe-resiliee</span></div>
+    <p>Une société résiliée ou révoquée est en lecture seule comme une société suspendue ; un bandeau gris dit pourquoi et ce qui se conserve dix ans. <a href="S2-societe-resiliee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="S2-societe-resiliee-clair-1280.png" alt="Société résiliée ou révoquée · ce que voit le propriétaire, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="S2-societe-resiliee-sombre-1280.png" alt="Société résiliée ou révoquée · ce que voit le propriétaire, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="S2-societe-resiliee-clair-390.png" alt="Société résiliée ou révoquée · ce que voit le propriétaire, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="S2-societe-resiliee-sombre-390.png" alt="Société résiliée ou révoquée · ce que voit le propriétaire, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+<h2 class="groupe">Profil</h2>
+  <section class="ecran" id="P1-profil-proprietaire">
+    <div class="ecran__tete"><h3>Profil · le propriétaire</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">P1-profil-proprietaire</span></div>
+    <p>Compte, identifiant et dernière connexion, nom, adresse e-mail de connexion, mot de passe, double authentification (non activée) et postes reconnus : tout se change ici, mot de passe actuel redemandé. <a href="P1-profil-proprietaire.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="P1-profil-proprietaire-clair-1280.png" alt="Profil · le propriétaire, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="P1-profil-proprietaire-sombre-1280.png" alt="Profil · le propriétaire, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="P1-profil-proprietaire-clair-390.png" alt="Profil · le propriétaire, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="P1-profil-proprietaire-sombre-390.png" alt="Profil · le propriétaire, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="P2-profil-adresse-en-attente">
+    <div class="ecran__tete"><h3>Profil · une nouvelle adresse attend sa confirmation</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">P2-profil-adresse-en-attente</span></div>
+    <p>La nouvelle adresse de connexion ne prend effet qu’après le lien envoyé à cette adresse, valable 24 heures ; l’ancienne reste valable et en est prévenue. <a href="P2-profil-adresse-en-attente.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="P2-profil-adresse-en-attente-clair-1280.png" alt="Profil · une nouvelle adresse attend sa confirmation, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="P2-profil-adresse-en-attente-sombre-1280.png" alt="Profil · une nouvelle adresse attend sa confirmation, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="P2-profil-adresse-en-attente-clair-390.png" alt="Profil · une nouvelle adresse attend sa confirmation, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="P2-profil-adresse-en-attente-sombre-390.png" alt="Profil · une nouvelle adresse attend sa confirmation, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="P3-profil-changer-adresse">
+    <div class="ecran__tete"><h3>Profil · changer d’adresse de connexion</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">P3-profil-changer-adresse</span></div>
+    <p>La fenêtre : la nouvelle adresse, le mot de passe actuel, et la promesse de ce qui se passe ensuite ; refus si l’adresse est déjà celle d’un autre propriétaire, sans rien révéler d’autre. <a href="P3-profil-changer-adresse.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="P3-profil-changer-adresse-clair-1280.png" alt="Profil · changer d’adresse de connexion, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="P3-profil-changer-adresse-sombre-1280.png" alt="Profil · changer d’adresse de connexion, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="P3-profil-changer-adresse-clair-390.png" alt="Profil · changer d’adresse de connexion, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="P3-profil-changer-adresse-sombre-390.png" alt="Profil · changer d’adresse de connexion, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="P3-profil-adresse-lien-envoye">
+    <div class="ecran__tete"><h3>Profil · le lien est parti</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">P3-profil-adresse-lien-envoye</span></div>
+    <p>La notification de PILIQI après l’enregistrement : « Profil enregistré », le lien de 24 heures, et la règle qui change l’adresse seulement une fois le lien suivi. <a href="P3-profil-adresse-lien-envoye.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="P3-profil-adresse-lien-envoye-clair-1280.png" alt="Profil · le lien est parti, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="P3-profil-adresse-lien-envoye-sombre-1280.png" alt="Profil · le lien est parti, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="P3-profil-adresse-lien-envoye-clair-390.png" alt="Profil · le lien est parti, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="P3-profil-adresse-lien-envoye-sombre-390.png" alt="Profil · le lien est parti, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="P4-profil-mot-de-passe">
+    <div class="ecran__tete"><h3>Profil · changer le mot de passe</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">P4-profil-mot-de-passe</span></div>
+    <p>La fenêtre : mot de passe actuel (refus du catalogue s’il est faux), nouveau, confirmation et règles ; toutes les autres sessions se ferment. <a href="P4-profil-mot-de-passe.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="P4-profil-mot-de-passe-clair-1280.png" alt="Profil · changer le mot de passe, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="P4-profil-mot-de-passe-sombre-1280.png" alt="Profil · changer le mot de passe, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="P4-profil-mot-de-passe-clair-390.png" alt="Profil · changer le mot de passe, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="P4-profil-mot-de-passe-sombre-390.png" alt="Profil · changer le mot de passe, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="P9-profil-membre">
+    <div class="ecran__tete"><h3>Profil · un responsable qui n’a pas encore choisi son mot de passe</h3><span class="espace espace--etablissement">Panneau de l’établissement</span><span class="fichier">P9-profil-membre</span></div>
+    <p>Le profil d’un membre : pas d’adresse de connexion (seulement un contact facultatif), le rappel « votre mot de passe est encore votre identifiant », et l’identifiant qu’il peut lire. <a href="P9-profil-membre.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="P9-profil-membre-clair-1280.png" alt="Profil · un responsable qui n’a pas encore choisi son mot de passe, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="P9-profil-membre-sombre-1280.png" alt="Profil · un responsable qui n’a pas encore choisi son mot de passe, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="P9-profil-membre-clair-390.png" alt="Profil · un responsable qui n’a pas encore choisi son mot de passe, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="P9-profil-membre-sombre-390.png" alt="Profil · un responsable qui n’a pas encore choisi son mot de passe, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="P10-profil-expert-comptable">
+    <div class="ecran__tete"><h3>Profil · l’expert-comptable déclaré</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">P10-profil-expert-comptable</span></div>
+    <p>Son adresse professionnelle est obligatoire (elle reçoit les liens de son mot de passe, ne sert jamais à se connecter) ; une nouvelle adresse vaut une fois confirmée. <a href="P10-profil-expert-comptable.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="P10-profil-expert-comptable-clair-1280.png" alt="Profil · l’expert-comptable déclaré, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="P10-profil-expert-comptable-sombre-1280.png" alt="Profil · l’expert-comptable déclaré, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="P10-profil-expert-comptable-clair-390.png" alt="Profil · l’expert-comptable déclaré, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="P10-profil-expert-comptable-sombre-390.png" alt="Profil · l’expert-comptable déclaré, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="P11-adresse-confirmee">
+    <div class="ecran__tete"><h3>Profil · la nouvelle adresse est confirmée</h3><span class="espace espace--public">Espace public</span><span class="fichier">P11-adresse-confirmee</span></div>
+    <p>La page que le lien ouvre : la nouvelle adresse de connexion est en service, connectez-vous avec elle ; l’ancienne en a été prévenue. <a href="P11-adresse-confirmee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="P11-adresse-confirmee-clair-1280.png" alt="Profil · la nouvelle adresse est confirmée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="P11-adresse-confirmee-sombre-1280.png" alt="Profil · la nouvelle adresse est confirmée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="P11-adresse-confirmee-clair-390.png" alt="Profil · la nouvelle adresse est confirmée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="P11-adresse-confirmee-sombre-390.png" alt="Profil · la nouvelle adresse est confirmée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="P12-adresse-expert-confirmee">
+    <div class="ecran__tete"><h3>Profil · la nouvelle adresse professionnelle de l’expert-comptable est confirmée</h3><span class="espace espace--public">Espace public</span><span class="fichier">P12-adresse-expert-confirmee</span></div>
+    <p>Même page pour l’expert-comptable : les liens de son mot de passe partiront à l’adresse confirmée ; il se connecte toujours avec son identifiant. <a href="P12-adresse-expert-confirmee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="P12-adresse-expert-confirmee-clair-1280.png" alt="Profil · la nouvelle adresse professionnelle de l’expert-comptable est confirmée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="P12-adresse-expert-confirmee-sombre-1280.png" alt="Profil · la nouvelle adresse professionnelle de l’expert-comptable est confirmée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="P12-adresse-expert-confirmee-clair-390.png" alt="Profil · la nouvelle adresse professionnelle de l’expert-comptable est confirmée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="P12-adresse-expert-confirmee-sombre-390.png" alt="Profil · la nouvelle adresse professionnelle de l’expert-comptable est confirmée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+<h2 class="groupe">Transmission de la propriété</h2>
+  <section class="ecran" id="T1-transmission-proposition">
+    <div class="ecran__tete"><h3>Transmission · la proposition vue par le nouveau propriétaire</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">T1-transmission-proposition</span></div>
+    <p>L. Fontaine, administrateur, ouvre le lien : qui transmet à qui, jusqu’à quand, ce qui change pour lui et pour l’ancien propriétaire, son mot de passe redemandé, « Accepter la propriété » et « Refuser ». <a href="T1-transmission-proposition.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="T1-transmission-proposition-clair-1280.png" alt="Transmission · la proposition vue par le nouveau propriétaire, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="T1-transmission-proposition-sombre-1280.png" alt="Transmission · la proposition vue par le nouveau propriétaire, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="T1-transmission-proposition-clair-390.png" alt="Transmission · la proposition vue par le nouveau propriétaire, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="T1-transmission-proposition-sombre-390.png" alt="Transmission · la proposition vue par le nouveau propriétaire, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="T2-transmission-refus">
+    <div class="ecran__tete"><h3>Transmission · refuser la proposition</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">T2-transmission-refus</span></div>
+    <p>La fenêtre de refus : rien ne change, le propriétaire en est prévenu, la proposition tombe et il en refait une autre s’il le veut. <a href="T2-transmission-refus.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="T2-transmission-refus-clair-1280.png" alt="Transmission · refuser la proposition, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="T2-transmission-refus-sombre-1280.png" alt="Transmission · refuser la proposition, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="T2-transmission-refus-clair-390.png" alt="Transmission · refuser la proposition, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="T2-transmission-refus-sombre-390.png" alt="Transmission · refuser la proposition, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="T3-transmission-acceptee">
+    <div class="ecran__tete"><h3>Transmission · la propriété est acceptée</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">T3-transmission-acceptee</span></div>
+    <p>Le texte de PILIQI (« Vous êtes désormais le propriétaire de la société. »), l’espace du nouveau propriétaire et ce qu’il lui reste à faire : cocher « Je vends moi-même ici » là où il vend. <a href="T3-transmission-acceptee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="T3-transmission-acceptee-clair-1280.png" alt="Transmission · la propriété est acceptée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="T3-transmission-acceptee-sombre-1280.png" alt="Transmission · la propriété est acceptée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="T3-transmission-acceptee-clair-390.png" alt="Transmission · la propriété est acceptée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="T3-transmission-acceptee-sombre-390.png" alt="Transmission · la propriété est acceptée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="T4-transmission-expiree">
+    <div class="ecran__tete"><h3>Transmission · lien expiré, annulé ou qui ne vous est pas destiné</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">T4-transmission-expiree</span></div>
+    <p>Après 24 heures, ou si le propriétaire a annulé, ou si le lien n’est pas pour ce compte : un seul texte de PILIQI, qui ne dit pas lequel. <a href="T4-transmission-expiree.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="T4-transmission-expiree-clair-1280.png" alt="Transmission · lien expiré, annulé ou qui ne vous est pas destiné, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="T4-transmission-expiree-sombre-1280.png" alt="Transmission · lien expiré, annulé ou qui ne vous est pas destiné, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="T4-transmission-expiree-clair-390.png" alt="Transmission · lien expiré, annulé ou qui ne vous est pas destiné, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="T4-transmission-expiree-sombre-390.png" alt="Transmission · lien expiré, annulé ou qui ne vous est pas destiné, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="T5-transmission-mot-de-passe">
+    <div class="ecran__tete"><h3>Transmission · mot de passe incorrect</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">T5-transmission-mot-de-passe</span></div>
+    <p>Le refus du catalogue sous le champ du mot de passe. <a href="T5-transmission-mot-de-passe.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="T5-transmission-mot-de-passe-clair-1280.png" alt="Transmission · mot de passe incorrect, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="T5-transmission-mot-de-passe-sombre-1280.png" alt="Transmission · mot de passe incorrect, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="T5-transmission-mot-de-passe-clair-390.png" alt="Transmission · mot de passe incorrect, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="T5-transmission-mot-de-passe-sombre-390.png" alt="Transmission · mot de passe incorrect, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="T6-transmission-mot-de-passe-identifiant">
+    <div class="ecran__tete"><h3>Transmission · le mot de passe est encore l’identifiant</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">T6-transmission-mot-de-passe-identifiant</span></div>
+    <p>Personne ne devient propriétaire avec un mot de passe égal à son identifiant : le refus dit quoi faire, et le bouton reste inactif. <a href="T6-transmission-mot-de-passe-identifiant.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="T6-transmission-mot-de-passe-identifiant-clair-1280.png" alt="Transmission · le mot de passe est encore l’identifiant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="T6-transmission-mot-de-passe-identifiant-sombre-1280.png" alt="Transmission · le mot de passe est encore l’identifiant, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="T6-transmission-mot-de-passe-identifiant-clair-390.png" alt="Transmission · le mot de passe est encore l’identifiant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="T6-transmission-mot-de-passe-identifiant-sombre-390.png" alt="Transmission · le mot de passe est encore l’identifiant, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="T7-transmission-caisse-ouverte">
+    <div class="ecran__tete"><h3>Transmission · une caisse personnelle du propriétaire est ouverte</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">T7-transmission-caisse-ouverte</span></div>
+    <p>La transmission attend que toutes les caisses personnelles de l’ancien propriétaire soient fermées : l’écran le dit, sans rien révéler d’un autre établissement que ceux de la personne. <a href="T7-transmission-caisse-ouverte.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="T7-transmission-caisse-ouverte-clair-1280.png" alt="Transmission · une caisse personnelle du propriétaire est ouverte, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="T7-transmission-caisse-ouverte-sombre-1280.png" alt="Transmission · une caisse personnelle du propriétaire est ouverte, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="T7-transmission-caisse-ouverte-clair-390.png" alt="Transmission · une caisse personnelle du propriétaire est ouverte, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="T7-transmission-caisse-ouverte-sombre-390.png" alt="Transmission · une caisse personnelle du propriétaire est ouverte, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="T8-transmission-proposer">
+    <div class="ecran__tete"><h3>Transmission · le propriétaire propose</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">T8-transmission-proposer</span></div>
+    <p>Depuis l’espace de la société : choisir un administrateur actif (qui a choisi son mot de passe et renseigné son adresse), redonner son mot de passe, voir ce qui changera. <a href="T8-transmission-proposer.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="T8-transmission-proposer-clair-1280.png" alt="Transmission · le propriétaire propose, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="T8-transmission-proposer-sombre-1280.png" alt="Transmission · le propriétaire propose, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="T8-transmission-proposer-clair-390.png" alt="Transmission · le propriétaire propose, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="T8-transmission-proposer-sombre-390.png" alt="Transmission · le propriétaire propose, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="T9-transmission-en-attente">
+    <div class="ecran__tete"><h3>Transmission · en attente, vue du propriétaire</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">T9-transmission-en-attente</span></div>
+    <p>Le propriétaire voit sa proposition en cours : à qui, jusqu’à quand, « Annuler la transmission » ; rien n’a changé tant que le lien n’est pas suivi. <a href="T9-transmission-en-attente.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="T9-transmission-en-attente-clair-1280.png" alt="Transmission · en attente, vue du propriétaire, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="T9-transmission-en-attente-sombre-1280.png" alt="Transmission · en attente, vue du propriétaire, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="T9-transmission-en-attente-clair-390.png" alt="Transmission · en attente, vue du propriétaire, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="T9-transmission-en-attente-sombre-390.png" alt="Transmission · en attente, vue du propriétaire, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+</main>
+</body>
+</html>

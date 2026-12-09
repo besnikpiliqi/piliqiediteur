@@ -109,7 +109,7 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `lignes_de_charge` | SOCIETE | 2 |
 | `pieces_de_charge` | SOCIETE | 3 |
 | `credits_de_tva` | SOCIETE | 4 |
-| `remboursements_credit_tva` | SOCIETE | 4 |
+| `remboursements_credit_tva` | SOCIETE | 5 |
 | `ca3_societe` | SOCIETE | 7 |
 | `connexions_bancaires` | SOCIETE | 1 |
 | `comptes_bancaires_societe` | SOCIETE | 0 |

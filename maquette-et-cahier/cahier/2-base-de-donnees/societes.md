@@ -5,14 +5,14 @@
 - Nom dans le code existant : `societes`
 - Migration existante : `database/migrations/0001_01_00_000000_create_societes_table.php`
 - État : à changer
-- Ce qui change : capital_social en centimes ; regime_tva et option_debits_tva passent dans regimes_tva_societe, datés (S101) ; type_activite prend deux valeurs, entreprise et cabinet ; code d'activité et sa nomenclature, lus au répertoire Sirene
+- Ce qui change : capital_social en centimes ; regime_tva et option_debits_tva passent dans regimes_tva_societe, datés (S101) ; type_activite prend deux valeurs, entreprise et cabinet ; code d'activité et sa nomenclature, lus au répertoire Sirene ; date de création lue au répertoire Sirene (correction 4b du plan comptable)
 
 ## Description
 
 - Ancien nom : `societes`
 - Niveau : Racine · portée `RACINE`
 - Modèle et scope : Societe, sans scope (racine)
-- État : à changer : capital_social en centimes ; regime_tva et option_debits_tva passent dans regimes_tva_societe, datés (S101) ; type_activite prend deux valeurs, entreprise et cabinet ; code d'activité et sa nomenclature, lus au répertoire Sirene
+- État : à changer : capital_social en centimes ; regime_tva et option_debits_tva passent dans regimes_tva_societe, datés (S101) ; type_activite prend deux valeurs, entreprise et cabinet ; code d'activité et sa nomenclature, lus au répertoire Sirene ; date de création lue au répertoire Sirene (correction 4b du plan comptable)
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
@@ -27,6 +27,7 @@
 | `forme_juridique_autre` | varchar(100) | oui | — |  |
 | `societe_commerciale` | boolean | oui | — |  |
 | `categorie_juridique_insee` | varchar(4) | oui | — |  |
+| `date_creation` | date | oui | — | date de création de l'entreprise, telle que le répertoire Sirene la donne (`dateCreationUniteLegale`) ; nulle quand le répertoire n'en donne pas ; écrite seulement par l'inscription et par chaque revérification de la société au répertoire (module 2), relue sans rien changer d'enregistré ; elle borne la dernière CA12 (`ca3_societe_declaration_de_son_regime`) |
 | `capital_social` | bigint | oui | — | centimes ; était decimal(14,2) |
 | `capital_variable` | boolean | non | false |  |
 | `immatriculation` | varchar(100) | oui | — |  |

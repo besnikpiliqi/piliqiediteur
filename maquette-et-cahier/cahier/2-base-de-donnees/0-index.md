@@ -66,7 +66,7 @@ Chaque table suit ces huit règles ; une table qui en manque une n'entre pas dan
 
 | Table | Ancien nom | Partie | Niveau | État | Ce qui change, d'où elle vient, ou pourquoi elle disparaît | Étude |
 | --- | --- | --- | --- | --- | --- | --- |
-| [`societes`](societes.md) | `societes` | 1 | Racine | à changer | capital_social en centimes ; regime_tva et option_debits_tva passent dans regimes_tva_societe, datés (S101) ; type_activite prend deux valeurs, entreprise et cabinet ; code d'activité et sa nomenclature, lus au répertoire Sirene | — |
+| [`societes`](societes.md) | `societes` | 1 | Racine | à changer | capital_social en centimes ; regime_tva et option_debits_tva passent dans regimes_tva_societe, datés (S101) ; type_activite prend deux valeurs, entreprise et cabinet ; code d'activité et sa nomenclature, lus au répertoire Sirene ; date de création lue au répertoire Sirene (correction 4b du plan comptable) | — |
 | [`regimes_tva_societe`](regimes_tva_societe.md) | — | 1 | Société | nouvelle | S101 (régime de TVA daté) ; EF-M01-12 (paramètre fiscal historisé) ; cinq régimes, le rythme de la CA3 à part | — |
 | [`etablissements`](etablissements.md) | `magasins` | 1 | Société | à changer | prix_du_devis_de_depannage en centimes ; six activités cochées et « Je vends moi-même ici » ; code d'activité et sa nomenclature ; liste des territoires ; numéro d'enregistrement d'un hébergement ; la garde etablissements_jamais_dans_un_cabinet disparaît (un cabinet a ses établissements) | — |
 | [`users`](users.md) | `users` | 1 | Société | à changer | le rôle membre_cabinet remplace collaborateur ; cree_par, acces_redonne_par et statut_change_par deviennent des clés composées vers un compte de la même société ; numero_des_sessions ferme toutes les sessions du compte à sa suspension, à son retrait et à chaque accès redonné | — |
@@ -199,8 +199,8 @@ Chaque table suit ces huit règles ; une table qui en manque une n'entre pas dan
 | [`lignes_de_charge`](lignes_de_charge.md) | `lignes_de_charge` | 10 | Société | existe | — | — |
 | [`pieces_de_charge`](pieces_de_charge.md) | `pieces_de_charge` | 10 | Société | existe | — | à revoir après l'étude des points de loi S10 à S26 |
 | [`credits_de_tva`](credits_de_tva.md) | `credits_de_tva` | 10 | Société | existe | — | — |
-| [`remboursements_credit_tva`](remboursements_credit_tva.md) | — | 10 | Société | nouvelle | S100 ; EF-M08-14 | — |
-| [`ca3_societe`](ca3_societe.md) | — | 10 | Société | nouvelle | `charges-et-tva.md` (CA3 notée ; copie à l'accusé de la CA3 que télétransmet le cabinet lié ; notes après la levée d'une suspension, pour une période finie avant la levée) ; troisième contrôle du plan comptable, B1 ; quatrième contrôle, D3 (ligne 26), D6 (bornes de la dernière CA12 et de la dernière CA12E) et Q5 | — |
+| [`remboursements_credit_tva`](remboursements_credit_tva.md) | — | 10 | Société | nouvelle | S100 ; EF-M08-14 ; décision du service des impôts, notée (correction 4b du plan comptable) | — |
+| [`ca3_societe`](ca3_societe.md) | — | 10 | Société | nouvelle | `charges-et-tva.md` (CA3 notée ; copie à l'accusé de la CA3 que télétransmet le cabinet lié ; notes après la levée d'une suspension, pour une période finie avant la levée) ; troisième contrôle du plan comptable, B1 ; quatrième contrôle, D3 (ligne 26), D6 (bornes de la dernière CA12 et de la dernière CA12E) et Q5 ; correction 4b (reprise après la levée ; dernière CA12 bornée par la date de création lue au répertoire Sirene et par le régime qui la suit) | — |
 | [`connexions_bancaires`](connexions_bancaires.md) | — | 11 | Société | nouvelle | Section 4.2 du cahier (une seule connexion bancaire) ; EF-M05-01 ; S73, S116 | — |
 | [`comptes_bancaires_societe`](comptes_bancaires_societe.md) | — | 11 | Société | nouvelle | Section 4.2 du cahier ; EF-M05-11 | — |
 | [`operations_bancaires`](operations_bancaires.md) | — | 11 | Société | nouvelle | Section 4.2 du cahier ; EF-M05-01, EF-M05-02 | — |
@@ -242,7 +242,7 @@ Chaque table suit ces huit règles ; une table qui en manque une n'entre pas dan
 | `demonstration.comptes_du_bandeau` | `comptes_du_bandeau` (base démonstration) | 18 | Autre base | supprimée | Base de démonstration (database/migrations-demonstration) : les comptes du bandeau. Ancien site de démonstration, remplacé par la maquette (décision du 7 décembre 2026). | — |
 | `demonstration.courriels_de_la_demonstration` | `courriels_de_la_demonstration` (base démonstration) | 18 | Autre base | supprimée | Base de démonstration (database/migrations-demonstration) : les courriels montrés. Ancien site de démonstration, remplacé par la maquette (décision du 7 décembre 2026). | — |
 | [`exercices_dossier`](exercices_dossier.md) | — | 13 | Cabinet (société du cabinet) | nouvelle | EF-M01-06 ; EF-M12-07 | — |
-| [`parametres_fiscaux_dossier`](parametres_fiscaux_dossier.md) | — | 13 | Cabinet (société du cabinet) | nouvelle | EF-M01-02, EF-M01-03, EF-M01-04, EF-M01-12 | — |
+| [`parametres_fiscaux_dossier`](parametres_fiscaux_dossier.md) | — | 13 | Cabinet (société du cabinet) | nouvelle | EF-M01-02, EF-M01-03, EF-M01-04, EF-M01-12 ; valeurs du régime de TVA, celles d'une société (correction 4b du plan comptable) | — |
 | [`lettres_mission`](lettres_mission.md) | — | 13 | Cabinet (société du cabinet) | nouvelle | EF-M17-01 ; EF-M01-15 ; EF-M01-17 ; EF-M18-09 | — |
 | [`missions_dossier`](missions_dossier.md) | — | 13 | Cabinet (société du cabinet) | nouvelle | EF-M01-09 ; EF-M23-03 | — |
 | [`vigilances_lcbft`](vigilances_lcbft.md) | — | 13 | Cabinet (société du cabinet) | nouvelle | EF-M01-10 ; EF-M17-07 ; RG-M18-05 | — |

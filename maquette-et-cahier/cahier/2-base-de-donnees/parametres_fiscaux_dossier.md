@@ -5,7 +5,7 @@
 - Nom dans le code existant : aucun (nouvelle table)
 - Migration existante : aucune (nouvelle table)
 - État : nouvelle
-- Ce qui change : EF-M01-02, EF-M01-03, EF-M01-04, EF-M01-12
+- Ce qui change : EF-M01-02, EF-M01-03, EF-M01-04, EF-M01-12 ; valeurs du régime de TVA, celles d'une société (correction 4b du plan comptable)
 
 ## Description
 
@@ -13,7 +13,7 @@
 - Niveau : Cabinet (société du cabinet) · portée `SOCIETE`
 - Modèle et scope : ParametreFiscalDossier · BelongsToSociete (société du cabinet)
 - État : nouvelle
-- Source : EF-M01-02, EF-M01-03, EF-M01-04, EF-M01-12
+- Source : EF-M01-02, EF-M01-03, EF-M01-04, EF-M01-12 ; correction 4b du plan comptable (valeurs du régime de TVA)
 - Rôle : Un paramètre fiscal du dossier avec sa date d'effet, historisé.
 
 | Colonne | Type | Nul | Défaut | Rôle |
@@ -22,7 +22,7 @@
 | `societe_id` | bigint | non | — | société du cabinet |
 | `dossier_id` | bigint | non | — | dossier du cabinet |
 | `parametre` | varchar(40) | non | — | regime_benefices, imposition, regime_tva, exigibilite_tva, categorie_comptable, option |
-| `valeur` | varchar(100) | non | — |  |
+| `valeur` | varchar(100) | non | — | pour `regime_tva`, une des cinq valeurs de `regimes_tva_societe.regime` (`parametres_fiscaux_dossier_regime_tva_connu`) |
 | `date_effet` | date | non | — | premier jour où il s'applique |
 | `saisi_par` | bigint | non | — | compte auteur |
 | `saisi_par_nom` | varchar(255) | non | — | nom du compte, figé |
@@ -35,7 +35,8 @@
   - societe_id → societes (id)
   - (societe_id, dossier_id) → dossiers_cabinet (societe_id, id)
   - (societe_id, saisi_par) → users (societe_id, id)
-- Contraintes : aucune
+- Contraintes : 
+  - `parametres_fiscaux_dossier_regime_tva_connu` : `parametre <> 'regime_tva' OR valeur IN ('reel_normal', 'franchise_en_base', 'simplifie_agricole', 'remboursement_forfaitaire_agricole', 'activite_exoneree')`
 - Déclencheurs : 
   - `parametres_fiscaux_dossier_ajout_seul_delete`
   - `parametres_fiscaux_dossier_ajout_seul_truncate`

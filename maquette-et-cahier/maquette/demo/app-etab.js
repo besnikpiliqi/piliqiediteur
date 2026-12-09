@@ -270,7 +270,10 @@ function sideEtab(r) {
   if (D.toutes) h += nav('Caisse sécurisée', 'shield', 'registre');
   if (D.dl) h += nav('Télécharger les documents', 'download', 'dl');
   h += `<div class="ng">Catalogue</div>` + nav('Produits', 'cube', 'produits') + nav('Services', 'wrench', 'services');
-  if (D.achats) h += `<div class="ng">Achats</div>` + nav('Fournisseurs', 'truck', 'fournisseurs') + nav('Factures d’achat', 'doc', 'achats') + nav('Avoirs fournisseur', 'refund', 'avf') + nav('Inventaire d’ouverture', 'clipboard', 'inventaire');
+  /* Les écrans de « Revente d'articles » (fournisseurs, achats, avoirs fournisseur, inventaire d'ouverture) ne sont au menu, et
+     donc à la palette (ecransDuPanneauDeLaSession), que d'un établissement qui l'a cochée (ecrans.md ; societe-et-etablissements.md,
+     « Les six cases »). */
+  if (D.achats && ici.revente_articles === true) h += `<div class="ng">Achats</div>` + nav('Fournisseurs', 'truck', 'fournisseurs') + nav('Factures d’achat', 'doc', 'achats') + nav('Avoirs fournisseur', 'refund', 'avf') + nav('Inventaire d’ouverture', 'clipboard', 'inventaire');
   if (D.params || D.equipeVoit) {
     h += `<div class="ng">Paramètres</div>`;
     if (D.params) h += nav('Coordonnées', 'phone', 'coord');

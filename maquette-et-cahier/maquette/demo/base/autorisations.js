@@ -317,7 +317,8 @@ const Autorisations = (() => {
   /**
    * Les gestes que le compte de la session peut faire sur un établissement, par son uuid : compte.creer.vendeur,
    * compte.creer.observateur, compte.creer.responsable (un compte de ce rôle dans son équipe), etablissement.fermer,
-   * etablissement.rouvrir, etablissement.proprietaire_vend (la cocher quand elle ne l'est pas, sinon la décocher),
+   * etablissement.rouvrir, cession.verifier (« Céder l'établissement »), changement_de_siret.verifier (« Changer de
+   * SIRET »), etablissement.proprietaire_vend (la cocher quand elle ne l'est pas, sinon la décocher),
    * etablissement.activites, etablissement.modifier (nom, e-mail, téléphone), etablissement.modifier.code et
    * etablissement.modifier.adresse (la voie, le complément et le code postal d'un établissement en diffusion partielle).
    */

@@ -246,6 +246,28 @@
         "CP@C1": "page.pas_ouverte", "MC@C1": "page.pas_ouverte"
       }
     },
+    "cession.verifier": {
+      "regle": "societe-et-etablissements.md : seul le propriétaire cède un établissement (nom de l'établissement retapé, mot de passe redemandé), une fois la société validée, qu'il soit ouvert ou déjà fermé ; ce geste du module 1 vérifie sa garde, le nom retapé et le mot de passe, sans rien écrire (la cession attend le geste de son module). Geste de l'espace de la société. Les données font d'abord valider la société A.",
+      "defaut": "page.introuvable",
+      "comptes": {
+        "P@societe": "permis", "AT@societe": "refus.autorisation:proprietaire",
+        "P@A1": "page.pas_ouverte", "P@A2": "page.pas_ouverte", "PV@B1": "page.pas_ouverte",
+        "AT@A1": "page.pas_ouverte", "AT@A2": "page.pas_ouverte", "AS@A1": "page.pas_ouverte",
+        "R@A1": "page.pas_ouverte", "V@A1": "page.pas_ouverte", "O@A1": "page.pas_ouverte", "V2@A2": "page.pas_ouverte", "VB@B1": "page.pas_ouverte",
+        "CP@C1": "page.pas_ouverte", "MC@C1": "page.pas_ouverte"
+      }
+    },
+    "changement_de_siret.verifier": {
+      "regle": "comptes-et-equipe.md et societe-et-etablissements.md : seul un administrateur qui a l'accès à tous les établissements, ainsi autorisé, ou le propriétaire, change le SIRET d'un établissement ouvert de sa société, son mot de passe redemandé ; ce geste du module 1 vérifie sa garde et le mot de passe, sans rien écrire (le changement attend le geste de son module). Geste de l'espace de la société.",
+      "defaut": "page.introuvable",
+      "comptes": {
+        "P@societe": "permis", "AT@societe": "permis",
+        "P@A1": "page.pas_ouverte", "P@A2": "page.pas_ouverte", "PV@B1": "page.pas_ouverte",
+        "AT@A1": "page.pas_ouverte", "AT@A2": "page.pas_ouverte", "AS@A1": "page.pas_ouverte",
+        "R@A1": "page.pas_ouverte", "V@A1": "page.pas_ouverte", "O@A1": "page.pas_ouverte", "V2@A2": "page.pas_ouverte", "VB@B1": "page.pas_ouverte",
+        "CP@C1": "page.pas_ouverte", "MC@C1": "page.pas_ouverte"
+      }
+    },
     "notification.lue": {
       "regle": "Une notification ne se lit et ne se marque lue que par son destinataire, dans tout espace où il est connecté.",
       "defaut": "page.introuvable",

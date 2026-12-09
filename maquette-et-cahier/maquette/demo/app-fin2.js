@@ -557,10 +557,36 @@ A.reset = affichage(() => {
 });
 
 /* ------------------------------------------------------------------ recherche */
+/**
+ * Les écrans de la palette dans le panneau d'un établissement (ecrans.md : Ctrl K ouvre une palette des écrans permis au
+ * compte, sans appel au serveur ; dans le panneau d'un établissement, le menu est celui de l'établissement de la
+ * session, jamais celui de la société) : ceux du menu du panneau (menuDuPanneauDeLaSession), dans son ordre, chacun
+ * avec son groupe et le nom de l'établissement de la session. Ils sont lus dans le menu tel qu'il s'affiche : la palette
+ * ne propose rien que le menu ne montre, et seulement des routes de l'établissement de la session ; aucun écran de la
+ * société, aucun autre établissement. Sans menu (société dont les écrans de l'établissement ne sont pas encore
+ * rebranchés), aucun écran.
+ */
+function ecransDuPanneauDeLaSession() {
+  const p = qui(), ici = p.etabCode === null ? null : etablissementLuIci(p.d, p.etabCode);
+  if (ici === null) return [];
+  const modele = document.createElement('template');
+  modele.innerHTML = menuDuPanneauDeLaSession();
+  const ecrans = [];
+  let groupe = '';
+  modele.content.querySelectorAll('.ng, button.ni[data-r]').forEach(el => {
+    if (el.classList.contains('ng')) { groupe = el.textContent.trim(); return; }
+    const r = JSON.parse(el.dataset.r), libelle = el.querySelector('.nl');
+    if (r.v !== 'm' || r.g !== ici.code || libelle === null) return;
+    ecrans.push({ l: libelle.textContent.trim(), s: (groupe ? groupe + ' · ' : '') + ici.nom, run: () => go(r) });
+  });
+  return ecrans;
+}
 function paletteItems() {
   const it = [];
   it.push({ l: 'Qui regarde : choisir un compte', s: 'Voir PILIQI comme une autre personne', run: () => { const b = document.querySelector('[data-a="who"]'); if (b) b.click(); } });
-  if (qui().sp === 'cab') {
+  if (dansLePanneauDUnEtablissement()) {
+    it.push(...ecransDuPanneauDeLaSession());
+  } else if (qui().sp === 'cab') {
     DLIST.filter(dosVisible).forEach(d => dosTabs(d).forEach(t => it.push({ l: DOS[d].court + ' › ' + t.l, s: 'Dossier ' + d + ' · ' + DOS[d].nom, run: () => go({ v: 'dos', d, t: t.k }) })));
     NLIST().filter(dosVisible).forEach(d => [['onb', 'Mise en place'], ['fiche', 'Fiche du dossier'], ['mission', 'Lettre de mission']].forEach(([t, l]) => it.push({ l: DOS[d].court + ' › ' + l, s: 'Dossier ' + d + ' · ' + DOS[d].nom, run: () => go({ v: 'dos', d, t }) })));
     if (can('invite', 1)) it.push({ l: 'Nouveau client', s: 'Créer un dossier de tout type', run: () => A.newcli() });

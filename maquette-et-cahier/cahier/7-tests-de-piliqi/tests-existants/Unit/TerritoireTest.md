@@ -1,9 +1,9 @@
 # `tests/Unit/TerritoireTest.php`
 
-- **Sort du fichier** : garder
+- **Sort du fichier** : adapter
 - **Module** : 1 (6)
 - **Objet** : Territoire d'un établissement lu au répertoire Sirene.
-- **Tests** : 6 ; **assertions** (développées dans les aides) : 9 ; sorts : garder 6
+- **Tests** : 6 ; **assertions** (développées dans les aides) : 9 ; sorts : adapter 1, garder 5
 
 ## `test_le_territoire_se_lit_au_code_commune`
 
@@ -71,12 +71,13 @@
 ## `test_seuls_la_guyane_et_mayotte_ne_sont_pas_encore_pris_en_charge`
 
 - **Ligne** : 113
-- **Sort** : garder
+- **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Unit/TerritoireTest` · `test_seuls_la_guyane_et_mayotte_ne_sont_pas_encore_pris_en_charge`
+- **Clé** : `tests/Unit/TerritoireTest` · `test_cinq_territoires_hors_de_la_tva_dont_la_guyane_et_mayotte`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
-- **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
+- **Ce qui change** :
+  - A13 : la Guyane et Mayotte entrent dans PILIQI, sans TVA (`societe-et-etablissements.md`, « Territoires » ; `territoires-et-ventes-hors-de-france.md`, « Territoires ») ; L02 ajoute Saint-Martin, Saint-Barthélemy et Saint-Pierre-et-Miquelon, hors de la TVA eux aussi, et `estPrisEnCharge()` devient faux pour ces cinq territoires jusqu'à L11, qui retire la méthode avec le refus ; l'assertion se garde, avec cette liste de cinq au lieu de [Guyane, Mayotte].
 - **Assertions** (1) :
 
 ~~~~~

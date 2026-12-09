@@ -32,7 +32,7 @@ Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (
 |---|---|
 | Organisation, au début de chaque session et de chaque lot : agents, CI, commits, questions, notes, sauvegardes, comptes rendus | `organisation-du-travail.md` |
 | Le nouveau PILIQI : maquette, cahier, plan des lots | `nouveau-piliqi.md` |
-| Développement : repartir de zéro, semis, isolation de la base, types, sécurité | `developpement.md` |
+| Développement : repartir de zéro, semis, isolation de la base, types, vitesse, sécurité | `developpement.md` |
 | Isolation : lectures permises hors portée, unicités voulues dans tout le logiciel | `isolation-et-lectures.md` |
 | Comptes et équipe : rôles, autorisations, connexion, mots de passe, transmission de la propriété | `comptes-et-equipe.md` |
 | Société et établissements : SIREN et SIRET, territoires, régime de TVA, réglages communs, activités, suspension, fermeture, cession | `societe-et-etablissements.md` |
@@ -81,6 +81,7 @@ Règles métier tranchées par l'éditeur : elles s'appliquent à tout le code.
 - Chaque émission, vente à la caisse, émission de devis et autre geste de la liste de `paiements-et-avoirs.md` porte un jeton unique, lié au contenu de la demande.
 - Une erreur métier s'affiche partout en alerte claire, en français, jamais en erreur technique (`ecrans.md`).
 - Les instants s'enregistrent, se comparent et se calculent en UTC ; PHP 8.5 et PostgreSQL 18 seulement (`outillage.md`).
+- Vitesse (décision du 09/12/2026) : aucun écran ne lit plus que ce qu'il montre ; graphiques et chiffres clés lisent des tables de totaux, jamais tous les documents (`developpement.md`).
 
 ## Feuille de route
 

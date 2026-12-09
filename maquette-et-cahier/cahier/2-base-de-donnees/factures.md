@@ -5,14 +5,14 @@
 - Nom dans le code existant : `factures`
 - Migration existante : `database/migrations/2026_10_03_100003_create_factures_table.php`
 - État : à changer
-- Ce qui change : totaux en centimes
+- Ce qui change : totaux en centimes ; la facture née d'un ticket transformé désigne ce ticket (G1)
 
 ## Description
 
 - Ancien nom : `factures`
 - Niveau : Établissement · portée `ETABLISSEMENT`
 - Modèle et scope : Facture · BelongsToEtablissement
-- État : à changer : totaux en centimes
+- État : à changer : totaux en centimes ; la facture née d'un ticket transformé désigne ce ticket (G1)
 - Étude : à revoir après l'étude des types d'activité
 
 | Colonne | Type | Nul | Défaut | Rôle |
@@ -25,6 +25,7 @@
 | `devis_numero` | varchar(40) | oui | — |  |
 | `devis_accepte_le` | date | oui | — |  |
 | `facture_rectifiee_id` | bigint | oui | — |  |
+| `ticket_transforme_id` | bigint | oui | — | pour la facture née de « Transformer en facture » : le ticket de cet établissement dont elle reprend les lignes, prix, taux et totaux (G1) ; elle est payée en entier par le crédit de l'avoir d'annulation de ce ticket et ne fait aucun mouvement de stock |
 | `type_client` | varchar(20) | non | — |  |
 | `franchise_en_base` | boolean | non | false |  |
 | `nature_operation` | varchar(40) | non | vente_france |  |
@@ -68,10 +69,12 @@
   - (etablissement_id, numero)
   - (etablissement_id, id)
   - (facture_rectifiee_id)
+  - factures_une_par_ticket_transforme : (etablissement_id, ticket_transforme_id) où ticket_transforme_id IS NOT NULL
 - Clés étrangères : 
   - (societe_id, etablissement_id) → etablissements (societe_id, id)
   - (societe_id, cree_par) → users (societe_id, id)
   - (etablissement_id, facture_rectifiee_id) → factures (etablissement_id, id)
+  - (etablissement_id, ticket_transforme_id) → factures (etablissement_id, id)
   - (etablissement_id, client_id) → clients (etablissement_id, id)
   - (etablissement_id, devis_id) → devis (etablissement_id, id)
   - (etablissement_id, consultation_vies_id) → consultations_vies (etablissement_id, id)
@@ -79,6 +82,7 @@
 - Contraintes : 
   - `factures_devis_d_origine` : `(devis_id IS NULL AND devis_numero IS NULL AND devis_accepte_le IS NULL) OR (devis_id IS NOT NULL AND devis_numero IS NOT NULL AND devis_accepte_le IS NOT NULL)`
   - `factures_periode_de_l_operation` : `date_operation_debut IS NULL OR (date_operation_fin IS NOT NULL AND date_operation_debut < date_operation_fin)`
+  - `factures_ticket_transforme_autre` : `ticket_transforme_id IS NULL OR ticket_transforme_id <> id`
 - Déclencheurs : 
   - `factures_cloture_caisse_id_figee`
   - `garde_documents_emis_factures`
@@ -98,6 +102,8 @@ select t.id from factures t join etablissements e on e.id = t.etablissement_id j
 select t.id from factures t join affectations a on a.user_id = t.cree_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
 -- Référence entre lignes
 select t.id from factures t join factures r on r.id = t.facture_rectifiee_id where r.etablissement_id <> t.etablissement_id;
+-- Référence entre lignes
+select t.id from factures t join factures r on r.id = t.ticket_transforme_id where r.etablissement_id <> t.etablissement_id;
 -- Référence entre lignes
 select t.id from factures t join clients r on r.id = t.client_id where r.etablissement_id <> t.etablissement_id;
 -- Référence entre lignes

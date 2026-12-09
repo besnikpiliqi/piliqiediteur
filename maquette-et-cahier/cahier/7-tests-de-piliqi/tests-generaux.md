@@ -2944,7 +2944,9 @@ Chacun est écrit en L03 et couvre chaque table qu'un lot ajoute sans rien écri
 - **Geste** : comparer les deux objets.
 - **Résultat attendu** : mêmes clés et mêmes textes, paramètres compris (`:nom`), à l'exception des clés
   `demonstration.*` et `refus.base.quota`, qui n'existent que dans la maquette et jamais dans `lang/fr.json` ; une clé
-  de plus ou de moins de part et d'autre fait échouer le test avec son nom.
+  de plus ou de moins de part et d'autre fait échouer le test avec son nom. `page.ecran_indisponible` (« Écran
+  indisponible ») est des deux côtés, sous la même clé (`ecrans.md`, « Une erreur du code d'un écran affiche… » ;
+  `EcranIndisponibleTest`).
 - **Variantes d'isolation** : sans objet.
 
 ### `tests/Unit/MessagesDuCodeTest` · `test_chaque_cle_du_code_est_au_catalogue`

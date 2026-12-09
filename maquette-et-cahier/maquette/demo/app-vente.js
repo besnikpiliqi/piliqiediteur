@@ -68,8 +68,21 @@ function lignesCalculees(B) {
 function totauxVente(B) { return calcDoc(lignesCalculees(B).filter(l => l.pu != null && l.q >= 1)); }
 
 /* ------------------------------------------------------------------ la page « Créer » */
+/**
+ * Le jour de la saisie d'un devis, au calendrier de l'établissement (documents-de-vente.md, « Devis, états » : un devis
+ * n'accepte ni une date de validité ni une date prévue de la livraison ou de la prestation antérieure au jour de sa
+ * saisie, au calendrier de l'établissement) : le jour que l'instant de la démonstration (Horloge.maintenant) donne au
+ * territoire de l'établissement de la base (Calendrier.jour). Il est le minimum des champs de date du devis (attribut
+ * min, qui ne change que l'affichage, sans appel au serveur) et la borne du refus de validerLaVente, qui reste : le
+ * navigateur ne garantit rien.
+ */
+function jourDeSaisieDuDevis(d, g) {
+  return Calendrier.jour(etablissementLuIci(d, g), Horloge.maintenant());
+}
 function pgVenteForm(kind, d, g, D, M, r) {
   const Lb = LIBELLES_VENTE[kind], B = etatVente(M, kind), clients = M.clients.filter(c => !c.arch), cl = clients.find(c => c.id === B.cl);
+  /* Pour un devis, aucune date passée ne se choisit dans le calendrier du champ (G8) ; une facture garde ses champs. */
+  const jourMinimum = kind === 'devis' ? jourDeSaisieDuDevis(d, g) : null;
   const natures = naturesProposees(d, M, cl);
   if (!natures.includes(B.nat)) B.nat = 'vente_france';
   const N = NATURES_OP[B.nat], err = k => (B.err[k] ? `<span class="er" role="alert">${esc(B.err[k])}</span>` : '');
@@ -83,13 +96,13 @@ function pgVenteForm(kind, d, g, D, M, r) {
     ${credit > 0 ? `<span class="hp"><span class="pv-evid">Crédit disponible pour ce client : ${enEuros(credit)} (sera appliqué automatiquement).</span></span>` : ''}${err('cl')}</div>`;
   const delai = cl && cl.delai != null ? cl.delai : (M.params || {}).delai || 30;
   const second = kind === 'devis'
-    ? fx.text('val', 'Valide jusqu’au', { type: 'date', val: B.val || '', i: 'pvsync' })
+    ? fx.text('val', 'Valide jusqu’au', { type: 'date', val: B.val || '', min: jourMinimum, i: 'pvsync', after: err('val') })
     : fx.ph('Échéance', esc('Fixée à l’émission : date d’émission + ' + delai + ' jour' + (delai > 1 ? 's' : '')));
   const champNature = natures.length > 1 ? `<label class="fi-fld full">${fLab('Nature de l’opération', true)}<span class="fi-in"><select name="nat" data-c="pvnat" data-cle="${cle}" required>${natures.map(k => `<option value="${k}"${k === B.nat ? ' selected' : ''}>${esc(NATURES_OP[k].l)}</option>`).join('')}</select></span>${fHelp(esc(aideDeLaNature(B.nat)))}</label>` : '';
   const intra = B.nat === 'livraison_intracommunautaire';
-  const dates = fx.text('dfin', kind === 'devis' ? 'Date prévue de la livraison ou de la prestation' : 'Date de la livraison ou de la prestation', { type: 'date', val: B.dfin || '', req: intra, i: 'pvsync',
+  const dates = fx.text('dfin', kind === 'devis' ? 'Date prévue de la livraison ou de la prestation' : 'Date de la livraison ou de la prestation', { type: 'date', val: B.dfin || '', req: intra, min: jourMinimum, i: 'pvsync',
       help: kind === 'devis' ? 'Facultative : imprimée sur le devis, la facture tirée du devis la reprend. Pour une prestation de plusieurs jours, son dernier jour.' : 'Imprimée sur la facture quand elle n’est pas le jour de son émission ; obligatoire pour une livraison intracommunautaire. Pour une prestation de plusieurs jours, son dernier jour.', after: err('dfin') })
-    + fx.text('ddeb', 'Premier jour de la prestation', { type: 'date', val: B.ddeb || '', i: 'pvsync', help: 'Seulement pour une prestation de plusieurs jours : la date devient la période « du premier au dernier jour ».', after: err('ddeb') });
+    + fx.text('ddeb', 'Premier jour de la prestation', { type: 'date', val: B.ddeb || '', min: jourMinimum, i: 'pvsync', help: 'Seulement pour une prestation de plusieurs jours : la date devient la période « du premier au dernier jour ».', after: err('ddeb') });
   let h = fiSec(Lb.titre, `<div class="fi-grid" style="--cols:2">${champClient}${second}${champNature}${dates}
     ${fx.ta('cond', 'Conditions de paiement', { val: B.cond || '', max: 1000, i: 'pvsync', help: INFORMATION_ACOMPTE })}${fx.ta('notes', 'Notes', { val: B.notes || '', i: 'pvsync' })}</div>`);
   /* Section « Livraison », pour une nature qui porte sur des biens */
@@ -454,13 +467,25 @@ F.pvserv = ecrit('transition.md', (f, form) => {
 });
 
 /* ------------------------------------------------------------------ « Créer » et « Créer & Ajouter un autre » */
-function validerLaVente(B, M, d, kind) {
+/* Les dates d'un devis (documents-de-vente.md, « Devis, états », G8) : ni la date de validité, ni la date prévue de la
+   livraison ou de la prestation (son dernier jour, dfin, ou son premier jour, ddeb) ne sont antérieures au jour de la
+   saisie, au calendrier de l'établissement (jourDeSaisieDuDevis) ; le jour même est permis. Le refus se lit sous son
+   champ, que la date vienne du calendrier du champ ou d'une valeur écrite autrement (l'attribut min ne garantit rien). */
+const DEVIS_VALIDITE_PASSEE = 'La date de validité ne peut pas être passée.';
+const DEVIS_DATE_PREVUE_PASSEE = 'La date prévue de la livraison ou de la prestation ne peut pas être passée.';
+function validerLaVente(B, M, d, g, kind) {
   const e = {}, N = NATURES_OP[B.nat];
   if (!B.cl || !M.clients.some(c => c.id === B.cl)) e.cl = 'Le champ client est obligatoire.';
   if (!B.L.length) e.lignes = 'Ajoutez au moins un produit ou un service.';
   if (B.nat === 'livraison_intracommunautaire' && !B.dfin) e.dfin = 'Le champ date de la livraison ou de la prestation est obligatoire.';
   if (B.ddeb && !B.dfin) e.ddeb = 'Indiquez aussi le dernier jour de la prestation : son premier jour seul ne date pas l’opération.';
   else if (B.ddeb && B.dfin && B.ddeb > B.dfin) e.ddeb = 'Le premier jour de la prestation doit précéder son dernier jour.';
+  if (kind === 'devis') {
+    const jour = jourDeSaisieDuDevis(d, g);
+    if (B.val && B.val < jour) e.val = DEVIS_VALIDITE_PASSEE;
+    if (B.dfin && B.dfin < jour) e.dfin = DEVIS_DATE_PREVUE_PASSEE;
+    if (B.ddeb && B.ddeb < jour && !e.ddeb) e.ddeb = DEVIS_DATE_PREVUE_PASSEE;
+  }
   if (N.biens) {
     if (!B.liv.pays) e.liv_pays = 'Le champ pays est obligatoire.';
     else if (!/^[A-Za-z]{2}$/.test(B.liv.pays)) e.liv_pays = 'Le code du pays compte deux lettres : DE, US, GP...';
@@ -474,7 +499,7 @@ function creerLaVente(autre) {
   const f = document.querySelector('main form[data-f="pvcree"]'); if (!f) return;
   const kind = f.elements.kind.value, { M, d, g } = ctxEtab(), D = droitsEtab(d, g), B = etatVente(M, kind), Lb = LIBELLES_VENTE[kind];
   lireLeFormulaireVente(B);
-  if (!validerLaVente(B, M, d, kind)) { render(); setTimeout(() => { const x = document.querySelector('main .er'); if (x) x.scrollIntoView({ block: 'center' }); }, 30); return; }
+  if (!validerLaVente(B, M, d, g, kind)) { render(); setTimeout(() => { const x = document.querySelector('main .er'); if (x) x.scrollIntoView({ block: 'center' }); }, 30); return; }
   const L = clone(lignesCalculees(B)).map(l => ({ k: l.k, ref: l.ref, nom: l.nom, q: l.q, pu: l.pu, t: l.t, rem: l.rem || 0 }));
   const commun = { cl: B.cl, L, nat: B.nat, dfin: B.dfin || null, ddeb: B.ddeb || null, liv: N_LIV(B), cond: B.cond || '', notes: B.notes || '', par: qui().n, ...calcDoc(L) };
   if (kind === 'devis') M.devis.push(Object.assign({ id: 'dv' + uid('n'), num: null, cree: TODAY, at: null, val: B.val || '', st: 'brouillon', acc: null, fact: null }, commun));

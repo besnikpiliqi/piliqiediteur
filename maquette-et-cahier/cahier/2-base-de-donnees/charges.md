@@ -98,6 +98,7 @@
 - validee_par : cabinet, expert_comptable ou proprietaire ; le propriétaire ne valide que quand aucun comptable ne valide les charges de sa société.
 - deposee_par peut être un vendeur, pour ses seules notes de frais (« Charges : déposer mes notes de frais », S82).
 - Si le mois de TVA de la charge est déjà déclaré (S98), l'extourne et la charge nouvelle prennent le mois en cours, sinon le mois de la charge (S94).
+- À trancher au module 10 (G9, `charges-et-tva.md`, « Avoir d'un fournisseur sur une charge validée ») : l'avoir d'un fournisseur se dépose et se valide comme une charge, rattaché à elle, sans la modifier, avec des montants positifs, son signe venant de sa nature ; soit une nature `avoir_fournisseur` de plus dans `nature_correction` (`charges_nature_de_correction_connue`, et `charges_correction_entiere` relue pour lui), soit une table à part en ajout seul, clé composée (societe_id, charge_id) vers `charges (societe_id, id)` ; dans les deux cas `charges_montants_positifs` reste, et la base refuse un avoir qui rendrait plus que ce qui reste de la charge. Rien n'est changé ici avant ce choix.
 
 ## Contrôle de la nuit
 

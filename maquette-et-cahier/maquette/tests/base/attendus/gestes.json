@@ -173,7 +173,7 @@
       }
     },
     "transmission.verifier": {
-      "regle": "comptes-et-equipe.md, « Transmission de la propriété » : le propriétaire la transmet depuis l'espace de sa société, en redonnant son mot de passe, à un administrateur de sa société ; ce geste du module 1 vérifie le mot de passe et le compte visé, sans rien écrire (la transmission d'un cabinet à un membre du cabinet attend le geste du module 2).",
+      "regle": "comptes-et-equipe.md, « Transmission de la propriété » : le propriétaire la transmet depuis l'espace de sa société, en redonnant son mot de passe, à un administrateur actif de sa société ; ce geste du module 1 contrôle la demande dans l'ordre de la règle (l'inscription non close, un autre compte administrateur, actif, aucun autre champ, le mot de passe, le mot de passe choisi, l'adresse e-mail), sans rien écrire (les caisses personnelles fermées et la transmission d'un cabinet à un membre du cabinet attendent le geste du module 2).",
       "defaut": "page.pas_ouverte",
       "comptes": {
         "P@societe": "permis", "PV@societe": "page.introuvable",

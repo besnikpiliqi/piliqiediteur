@@ -7009,24 +7009,27 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Résultat attendu** :
   - Chaque refus est celui de la première condition qui manque, dans l'ordre de la règle, avec son message, et rien
     n'est écrit (`transmissions_propriete`, `users` et `journal_audit` comptées avant et après ; aucun e-mail) :
-  - les textes, dans cet ordre (Entrée : la clé de chacun de ces textes au catalogue des messages, que L12 ajoute) :
+  - les clés et les textes, dans cet ordre (les clés de `lang/fr.json`, les mêmes que celles de la maquette, correction
+    7) :
     - AT : `refus.autorisation` (autorisation `proprietaire`, « Votre compte n’a pas l’autorisation « Propriétaire de la
-      société ». »), HTTP 403 (l'écran, qui ne lui montre pas le bouton, dit « Seul le propriétaire transmet la
-      propriété de la société. ») ;
-    - inscription close : « L’inscription de votre société est close : sa propriété ne se transmet plus. » ;
-    - P lui-même, V : « La propriété se transmet à un autre compte, administrateur de la société. » ; AS suspendu ou
-      retiré : « La propriété ne se transmet qu’à un administrateur actif. » ;
+      société ». »), HTTP 403 (l'écran ne lui montre pas le bouton) ;
+    - inscription close : `refus.transmission.inscription_close` (« L’inscription de votre société est close : sa
+      propriété ne se transmet plus. ») ;
+    - P lui-même, V : `refus.transmission.autre_administrateur` (« La propriété se transmet à un autre compte,
+      administrateur de la société. ») ; AS suspendu ou retiré : `refus.transmission.administrateur_actif` (« La
+      propriété ne se transmet qu’à un administrateur actif. ») ;
     - champ de plus : refusée comme une saisie forgée (`ErreurTechnique` journalisée avec le nom du champ, alerte
       `refus.base.structure` (« Cette opération n’a pas pu être enregistrée. Rien n’a été modifié. »), HTTP 422), rien
       n'étant écrit ;
-    - sans mot de passe : « Saisissez votre mot de passe. » ; faux : `refus.mot_de_passe.incorrect` (« Le mot de passe
-      est incorrect. ») ;
-    - mot de passe encore l'identifiant : « Cet administrateur n’a pas encore choisi son propre mot de passe : il le
-      fait à sa prochaine connexion. » ; sans adresse : « Cet administrateur n’a pas encore renseigné son adresse e-mail
-      dans son profil. » ; l'adresse de P : « L’adresse de cet administrateur est votre adresse de connexion : il doit
-      en renseigner une autre dans son profil. » ;
-    - l'adresse du propriétaire de B : refusée, par un message qui ne dit rien de B (ni son nom, ni qu'une autre société
-      a cette adresse). Attend le choix de l'éditeur : le texte de ce message ;
+    - sans mot de passe, vide ou faux : `refus.mot_de_passe.incorrect` (« Le mot de passe est incorrect. »), le seul
+      message que la règle donne au mot de passe « saisi puis juste » ;
+    - mot de passe encore l'identifiant : `refus.transmission.mot_de_passe_a_choisir` (« Cet administrateur n’a pas
+      encore choisi son propre mot de passe : il le fait à sa prochaine connexion. ») ;
+    - sans adresse, l'adresse de P aux majuscules et aux blancs près, l'adresse du propriétaire de B : un seul message
+      pour ces trois cas, `refus.transmission.adresse_e_mail` (« L’adresse e-mail de cet administrateur ne peut pas
+      devenir une adresse de connexion : il doit en renseigner une autre. »), sans aucun paramètre : le refus de
+      l'adresse de B ne dit rien de B (ni son nom, ni qu'une autre société a cette adresse), la réponse est la même que
+      pour l'adresse de P ;
     - caisse ouverte : le message que le module 6 ajoute au catalogue (voir
       `test_transmission_attend_les_caisses_fermees`).
   - Toutes les conditions remplies : la proposition est écrite et le lien part à l'adresse de AT (voir
@@ -7051,9 +7054,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   un mot de passe faux ; le mot de passe de AT ; le sien avec une espace de plus ; sans mot de passe ; un mot de passe
   vide ; un champ non déclaré (`proprietaire`) avec le bon mot de passe ; puis le bon mot de passe.
 - **Résultat attendu** :
-  - Faux, celui d'un autre compte, ou avec une espace de plus : `refus.mot_de_passe.incorrect` (« Le mot de passe est
-    incorrect. ») ; sans mot de passe ou vide : « Saisissez votre mot de passe. » (Entrée : sa clé au catalogue) ; un
-    champ non déclaré : refusée comme une saisie forgée (`ErreurTechnique` journalisée avec le nom du champ, alerte
+  - Faux, celui d'un autre compte, avec une espace de plus, sans mot de passe ou vide : `refus.mot_de_passe.incorrect`
+    (« Le mot de passe est incorrect. »), le seul message que la règle donne au mot de passe redonné, « saisi puis juste
+    » ; un champ non déclaré : refusée comme une saisie forgée (`ErreurTechnique` journalisée avec le nom du champ, alerte
     `refus.base.structure` (« Cette opération n’a pas pu être enregistrée. Rien n’a été modifié. »), HTTP 422), rien
     n'étant écrit.
   - Chaque refus : rien n'est écrit, ni proposition, ni table, ni ligne au journal d'audit (`transmissions_propriete`,
@@ -10678,14 +10681,21 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - `JeuDIsolation` du module 1 (en tête de ce fichier) ; A validée ; A2 « Morel Fort-de-France » ouvert ; A3 de A fermé
     temporairement.
 - **Geste** : P demande la cession de A2 par `POST /societe/{societe}/etablissements/{etablissement}/cession`, un cas
-  par ligne : le nom « Morel Fort de France » (un tiret en moins) ; le nom en minuscules ; le nom de A1 (« Morel Lyon »)
-  ; sans nom ; le bon nom et un faux mot de passe ; le bon nom et le mot de passe de AT ; le bon nom sans mot de passe ;
+  par ligne : le nom « Morel Fort de France » (un tiret en moins) ; le nom en minuscules ; le nom en majuscules ; le nom
+  sans son accent, s'il en a un ; le nom à l'espace intérieur doublé ; le nom en minuscules entouré d'espaces ; le nom de
+  A1 (« Morel Lyon ») ; sans nom ; un nom fait d'espaces ; le bon nom précédé et suivi d'espaces (` Morel
+  Fort-de-France  `), avec le bon mot de passe ; le bon nom et un faux mot de passe ; le bon nom et le mot de passe de AT ; le bon nom sans mot de passe ;
   le bon nom et un mot de passe vide ; un champ de plus (`motif_fermeture`) avec le bon nom et le bon mot de passe ; un
   nom faux et un faux mot de passe ; puis le bon nom et le bon mot de passe, pour A2, puis pour A3.
 - **Résultat attendu** :
-  - Nom faux, en minuscules, d'un autre établissement, ou absent : `refus.etablissements.nom_retape` (« Le nom retapé
+  - Le nom se compare tel qu'il est écrit, majuscules et accents compris, seuls les espaces de tête et de fin étant
+    ôtés : nom faux, en minuscules ou en majuscules, sans son accent, à l'espace intérieur doublé, en minuscules entouré
+    d'espaces, d'un autre établissement, fait d'espaces ou absent : `refus.etablissements.nom_retape` (« Le nom retapé
     n’est pas celui de l’établissement. ») ; un nom faux avec un faux mot de passe : le refus du nom (le nom se contrôle
     avant le mot de passe).
+  - Le bon nom précédé et suivi d'espaces, avec le bon mot de passe : accepté comme le bon nom (la requête forgée passe
+    le contrôle du nom ; l'écran ôte ces espaces avant l'envoi) ; le cas se joue dans une transaction annulée, avant
+    les cas qui suivent, ou sur A3 en fin de liste.
   - Mot de passe faux, d'un autre compte, absent ou vide : `refus.mot_de_passe.incorrect` (« Le mot de passe est
     incorrect. »).
   - Champ de plus : refusée comme une saisie forgée (`ErreurTechnique` journalisée avec le nom du champ, alerte
@@ -10899,7 +10909,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Règles protégées** :
   - `societe-et-etablissements.md` · Dans une société suspendue, résiliée ou révoquée, fermer
   - `societe-et-etablissements.md` · Une société suspendue ou résiliée met tous ses
-  - `societe-et-etablissements.md` · Clôtures, statuts, déclarations et preuves d'exonération (preuves d'export
+  - `societe-et-etablissements.md` · Clôtures, statuts, e-reporting des établissements et preuves d'exonération
 - **Données de départ** :
   - `JeuDIsolation` du module 1 (en tête de ce fichier) ; A suspendue, puis résiliée, puis révoquée.
 - **Geste** : P ferme A1 (`POST /societe/{societe}/etablissements/{etablissement}/fermeture`) ; dans A suspendue puis
@@ -11155,12 +11165,11 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     une vente faite à 20 h en Martinique est du jour même.
   - Chaque territoire a son fuseau : `Europe/Paris` (métropole et Corse), `America/Guadeloupe`, `America/Martinique`,
     `Indian/Reunion`, `America/Cayenne`, `Indian/Mayotte`, `America/Marigot`, `America/St_Barthelemy`,
-    `America/Miquelon` (dix territoires, quand `cahier/5` L02 n'en écrit encore que cinq).
+    `America/Miquelon` (les dix territoires de `cahier/5` L02).
   - Chaque territoire a son libellé de l'heure, dans l'ordre de `Territoire::cases()` (dix cas) : « heure de Paris »
     (métropole et Corse), « heure de la Guadeloupe », « heure de la Martinique », « heure de la Guyane », « heure de La
     Réunion », « heure de Mayotte », « heure de Saint-Martin », « heure de Saint-Barthélemy », « heure de
-    Saint-Pierre-et-Miquelon » (les trois derniers sur le modèle de la règle, « heure de la Martinique », avec les noms
-    des territoires d'`outillage.md`).
+    Saint-Pierre-et-Miquelon » (les trois derniers tels qu'`outillage.md` les écrit).
 - **Variantes d'isolation** : sans objet : le calendrier ne lit aucune donnée d'une société.
 - **Tests existants repris** :
   - `tests/Feature/Calendrier/HeureLocaleTest.php` · `test_un_magasin_de_la_martinique_vend_a_20_heures_au_jour_local_et_cloture_a_minuit_local`
@@ -13559,7 +13568,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Groupe** : aucun.
 - **Règles protégées** :
   - `societe-et-etablissements.md` · Société ou établissement suspendu, fermé, résilié ou révoqué
-  - `societe-et-etablissements.md` · Clôtures, statuts, déclarations et preuves d'exonération (preuves d'export
+  - `societe-et-etablissements.md` · Clôtures, statuts, e-reporting des établissements et preuves d'exonération
   - `CLAUDE.md` · Le calendrier d'un établissement est celui de son
   - `cahier/2` · `etablissements.etablissements_ferme_en_lecture_seule`
 - **Données de départ** :
@@ -13742,7 +13751,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Groupe** : aucun.
 - **Règles protégées** :
   - `societe-et-etablissements.md` · Société ou établissement suspendu, fermé, résilié ou révoqué
-  - `societe-et-etablissements.md` · Clôtures, statuts, déclarations et preuves d'exonération (preuves d'export
+  - `societe-et-etablissements.md` · Clôtures, statuts, e-reporting des établissements et preuves d'exonération
   - `CLAUDE.md` · Le calendrier d'un établissement est celui de son
   - `cahier/2` · `etablissements.etablissements_ferme_en_lecture_seule`
 - **Données de départ** :
@@ -13771,7 +13780,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Groupe** : aucun.
 - **Règles protégées** :
   - `societe-et-etablissements.md` · Société ou établissement suspendu, fermé, résilié ou révoqué
-  - `societe-et-etablissements.md` · Clôtures, statuts, déclarations et preuves d'exonération (preuves d'export
+  - `societe-et-etablissements.md` · Clôtures, statuts, e-reporting des établissements et preuves d'exonération
   - `cahier/2` · `etablissements.etablissements_ferme_en_lecture_seule`
 - **Données de départ** :
   - Une société validée et son établissement, ouverts par `ouvrirLEtablissement()` (la société naît de son
@@ -13796,7 +13805,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Groupe** : aucun.
 - **Règles protégées** :
   - `societe-et-etablissements.md` · Société ou établissement suspendu, fermé, résilié ou révoqué
-  - `societe-et-etablissements.md` · Clôtures, statuts, déclarations et preuves d'exonération (preuves d'export
+  - `societe-et-etablissements.md` · Clôtures, statuts, e-reporting des établissements et preuves d'exonération
   - `cahier/2` · `etablissements.etablissements_ferme_en_lecture_seule`
 - **Données de départ** :
   - Une société validée et son établissement, ouverts par `ouvrirLEtablissement()` (la société naît de son
@@ -13820,7 +13829,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   d'exonération) et L24 (bordereaux de détaxe) l'étendent.
 - **Groupe** : aucun.
 - **Règles protégées** :
-  - `societe-et-etablissements.md` · Clôtures, statuts, déclarations et preuves d'exonération (preuves d'export
+  - `societe-et-etablissements.md` · Clôtures, statuts, e-reporting des établissements et preuves d'exonération
   - `territoires-et-ventes-hors-de-france.md` · Noter ces preuves, comme le n° du bordereau
 - **Données de départ** :
   - Une société validée, son établissement (métropole, calendrier de Paris) et ses comptes, par `ouvrirUneSociete()`
@@ -14650,7 +14659,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - `JeuDesEcransDuModule1` (en tête de ce fichier).
 - **Geste** : Lire le menu de L. Ferrand (espace de la société), de M. Joseph (`LYO`), de T. Girard (`VIN`), de C.
   Ferrand (`LYO`, sans « Je vends moi-même ici », puis avec) et de C. Ferrand dans le panneau de `SPM` ; ouvrir et
-  fermer le menu sur téléphone.
+  fermer le menu sur téléphone ; C. Ferrand tape l'adresse de « Fournisseurs », « Factures d'achat », « Avoirs
+  fournisseur » et « Inventaire d'ouverture », de leur liste, d'une fiche et de leur page « Créer », dans `SPM`
+  (ouvert) et dans `GUS` (fermé), puis dans `FDF` ; T. Girard tape l'adresse du livre de police de `LYO`.
 - **Résultat attendu** :
   - L. Ferrand : Tableau de bord, Comptes, Vérification, Établissements, Les caisses, Télécharger les documents,
     jamais Journal d'audit, Administrateurs ni Expert-comptable de la société.
@@ -14662,9 +14673,13 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     (compteur du harnais en navigateur).
   - `SPM` (« Hébergement » seul, sans « Revente d'articles ») n'a au menu ni « Fournisseurs », ni « Factures d'achat »,
     ni « Avoirs fournisseur », ni « Inventaire d'ouverture », que `LYO` (« Revente d'articles ») a.
-  - Attend le choix de l'éditeur : ce que rend l'adresse tapée d'un de ces écrans dans un établissement qui n'a pas
-    coché « Revente d'articles » (la maquette affiche encore la page ; « Cette page n’est pas ouverte à votre compte. »
-    ou « Page introuvable. »).
+  - L'adresse tapée d'un écran d'une activité que l'établissement n'a pas cochée (les quatre écrans de « Revente
+    d'articles » dans `SPM` et `GUS`, liste, fiche ou « Créer » ; le livre de police dans `LYO`, sans « Objets
+    d'occasion ») affiche `page.introuvable` (« Page introuvable. »), HTTP 404, la même page que la route d'un autre
+    établissement, sans la page, sans le bandeau « lecture seule » de `GUS`, jamais « Cette page n’est pas ouverte à
+    votre compte. » ; zéro requête réseau pendant la navigation ; dans `FDF`, qui a coché « Revente d'articles », les
+    mêmes adresses affichent leur page. La maquette le tient pour les écrans de « Revente d'articles » (correction 7) ;
+    le livre de police de la maquette attend son module (`cahier/6`, « Écarts à corriger »).
 - **Variantes d'isolation** :
   - Autre établissement : le menu de `LYO` ne lit que les activités de `LYO`, jamais celles de `VIN` ni de `FDF`.
   - Autre société : S. Haddad (Mobile Express) ouvre l'adresse de cette page de Maison Ferrand, avec son uuid :
@@ -14796,14 +14811,19 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Geste** : C. Ferrand ouvre chaque page d'essai, à 1 280 puis à 390 px, en mode clair puis sombre (par
   `prefers-color-scheme` et par `data-theme`) ; sur la troisième, il clique « Déplier ».
 - **Résultat attendu** :
-  - Chaque fois la page dit « Écran indisponible » seul (le texte de la règle), dans une alerte (`role="alert"`), à la
-    place du contenu de l'écran : aucun mot du texte de l'exception, ni nom de classe, ni SQLSTATE, ni trace, ni «
+  - Chaque fois la page dit « Écran indisponible » seul (le texte de la règle, lu au catalogue des messages, clé
+    `page.ecran_indisponible` de `lang/fr.json`, la même que celle de la maquette), dans une alerte (`role="alert"`), à
+    la place du contenu de l'écran : aucun mot du texte de l'exception, ni nom de classe, ni SQLSTATE, ni trace, ni «
     Vincennes » (liste cherchée dans le DOM, le titre de la page et celui de l'onglet), jamais `refus.base.structure` («
     Cette opération n’a pas pu être enregistrée. Rien n’a été modifié. ») ; le menu de l'espace reste là et utilisable.
   - Le détail (classe, message, trace) va au journal technique (`storage/logs`, lu par le test), une entrée par erreur,
     avec la page et le compte ; il n'est jamais dans la réponse HTML.
   - Rien n'est écrit en base (empreinte avant et après) ; à 390 px, aucun défilement de côté ; l'alerte se lit en clair
     et en sombre (contraste AA, 4,5:1).
+  - Le texte vient du catalogue : avec un `lang/fr.json` d'essai où `page.ecran_indisponible` vaut un texte témoin, la
+    page dit ce texte ; avec un catalogue qui ne se lit pas (clé retirée du `lang/fr.json` d'essai), la page dit encore
+    « Écran indisponible », la copie que le code garde pour ce seul cas, jamais la clé ni une erreur technique, et
+    l'erreur du catalogue va aussi au journal technique.
 - **Variantes d'isolation** : sans objet : les pages d'essai ne lisent rien d'une société ; le texte de l'exception
   porte le nom d'un établissement d'une autre société pour prouver qu'il ne sort pas.
 
@@ -17138,18 +17158,21 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - `JeuDesEcransDuModule1` (en tête de ce fichier) ; Maison Ferrand validée ; `GUS` fermé temporairement ; une société
     non validée fabriquée par le test.
 - **Geste** : C. Ferrand ouvre « Céder l'établissement » sur la carte de `LYO`, retape un nom faux, puis le bon nom sans
-  mot de passe, avec un faux, et enfin avec le bon ; puis sur `GUS`, fermé ; L. Ferrand appelle le geste avec le bon nom
+  mot de passe, avec un faux, puis le nom en minuscules, en majuscules et à l'espace intérieur doublé avec le bon mot de
+  passe, et enfin le bon nom tapé entre des espaces, avec le bon ; puis sur `GUS`, fermé ; L. Ferrand appelle le geste avec le bon nom
   et son bon mot de passe ; le propriétaire de la société non validée ouvre « Établissements ».
 - **Résultat attendu** :
   - « Céder » n'est montré qu'au propriétaire d'une société validée, pour un établissement pas encore cédé, ouvert ou
     fermé ; jamais à L. Ferrand ni à L. Fontaine ; ouvrir la fenêtre : zéro requête réseau.
-  - Nom faux : une requête, refusée ; `refus.etablissements.nom_retape` (« Le nom retapé n’est pas celui de
-    l’établissement. ») dans l'alerte, rien n'est cédé.
+  - Nom faux, en minuscules, en majuscules ou à l'espace intérieur doublé : une requête, refusée ;
+    `refus.etablissements.nom_retape` (« Le nom retapé n’est pas celui de l’établissement. ») dans l'alerte, rien n'est
+    cédé (le nom se compare tel qu'il est écrit, majuscules et accents compris).
   - Sans mot de passe ou faux : une requête, refusée ; `refus.mot_de_passe.incorrect` (« Le mot de passe est incorrect.
     ») dans l'alerte, la fenêtre reste ouverte, rien n'est cédé ; rien n'est écrit (empreinte de la base égale avant et
     après).
-  - Le bon nom et le bon mot de passe : une requête, acceptée ; la fenêtre se ferme ; la carte dit « Cession enregistrée
-    » et ne montre plus ni « Fermer », ni « Rouvrir », ni « Céder ». `GUS`, fermé : cédé sans être rouvert.
+  - Le bon nom tapé entre des espaces et le bon mot de passe : une requête, acceptée (seuls les espaces de tête et de fin
+    sont ôtés) ; la fenêtre se ferme ; la carte dit « Cession enregistrée » et ne montre plus ni « Fermer », ni «
+    Rouvrir », ni « Céder ». `GUS`, fermé : cédé sans être rouvert.
   - L. Ferrand : `refus.autorisation` (autorisation `proprietaire`, « Votre compte n’a pas l’autorisation « Propriétaire
     de la société ». »), HTTP 403, rien n'est écrit.
   - Société non validée : « Céder » n'est sur aucune carte ; l'appel du geste :
@@ -17204,17 +17227,26 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     choisi son mot de passe et renseigné son adresse), E. Caron (suspendu) et B. Lemaire (retiré).
 - **Geste** : S. Haddad ouvre la fiche de L. Fontaine, puis celles d'H. Perrin, d'E. Caron et de B. Lemaire ; sur celle
   de L. Fontaine, il clique « Transmettre la propriété », envoie sans mot de passe, puis un faux, puis le bon ; puis, la
-  fenêtre ouverte de nouveau, L. Fontaine suspendu dans un autre contexte, il confirme.
+  fenêtre ouverte de nouveau, L. Fontaine suspendu dans un autre contexte, il confirme ; sur la fiche d'A. Second (dont
+  le mot de passe est encore l'identifiant), il confirme avec le bon mot de passe ; C. Ferrand, sur la fiche de L.
+  Ferrand (sans adresse e-mail), envoie sans mot de passe, puis un faux, puis le bon.
 - **Résultat attendu** :
   - « Transmettre la propriété » ne se montre que sur la fiche de L. Fontaine (administrateur actif) ; ni sur un membre,
     ni sur un compte suspendu ou retiré ; jamais à L. Fontaine lui-même.
   - Ouvrir la fenêtre : zéro requête réseau (compteur du harnais en navigateur).
-  - Sans mot de passe : « Saisissez votre mot de passe. » dans l'alerte, sans requête. Faux : une requête, refusée ;
-    `refus.mot_de_passe.incorrect` (« Le mot de passe est incorrect. ») dans l'alerte de la fenêtre, qui reste ouverte ;
-    aucune annonce, rien n'est écrit (empreinte de la base égale avant et après).
+  - Chaque refus vient du serveur, dans l'ordre de la règle, avec le texte du catalogue, dit dans l'alerte de la fenêtre,
+    qui reste ouverte ; l'écran ne contrôle rien lui-même (correction 7).
+  - Sans mot de passe ou faux : une requête, refusée ; `refus.mot_de_passe.incorrect` (« Le mot de passe est incorrect.
+    ») dans l'alerte ; aucune annonce, rien n'est écrit (empreinte de la base égale avant et après).
   - Le bon mot de passe : une requête, acceptée ; la fenêtre se ferme et dit le lien envoyé.
-  - La fenêtre ouverte avant la suspension de L. Fontaine : la confirmation est refusée (« La propriété ne se transmet
-    qu’à un administrateur actif. »), rien n'est écrit.
+  - La fenêtre ouverte avant la suspension de L. Fontaine : une requête, refusée ;
+    `refus.transmission.administrateur_actif` (« La propriété ne se transmet qu’à un administrateur actif. »), rien
+    n'est écrit.
+  - A. Second : une requête, refusée ; `refus.transmission.mot_de_passe_a_choisir` (« Cet administrateur n’a pas encore
+    choisi son propre mot de passe : il le fait à sa prochaine connexion. »).
+  - L. Ferrand, sans mot de passe ou faux : `refus.mot_de_passe.incorrect` d'abord (le mot de passe se contrôle avant
+    l'adresse) ; avec le bon : `refus.transmission.adresse_e_mail` (« L’adresse e-mail de cet administrateur ne peut
+    pas devenir une adresse de connexion : il doit en renseigner une autre. ») ; rien n'est écrit.
 - **Variantes d'isolation** :
   - Autre société : C. Ferrand (Maison Ferrand) appelle le geste avec l'uuid de L. Fontaine : `page.introuvable` (« Page
     introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas.

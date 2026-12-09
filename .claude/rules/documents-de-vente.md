@@ -21,7 +21,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - Une facture ou un ticket fait hors de la caisse la porte : un jour ou, pour une prestation de plusieurs jours, une période (« du … au … »).
     - Elle est saisie à côté de la nature de l'opération, obligatoire pour une livraison intracommunautaire, signée à l'émission et imprimée (« Date de la livraison ou de la prestation : … ») quand elle n'est pas le jour de l'émission (art. 242 nonies A de l'annexe II au CGI).
     - Une facture rectificative imprime toujours celle de la facture qu'elle rectifie, à défaut le jour de son émission.
-    - Un devis peut noter une date prévue, qu'il imprime et que la facture tirée du devis reprend. Une facture qui remplace un ticket prendra la date du ticket.
+    - Un devis peut noter une date prévue, qu'il imprime et que la facture tirée du devis reprend. Une facture née d'un ticket porte la date du ticket (voir « Transformer un ticket en facture »).
   - Facture à un professionnel :
     - Elle exige l'identité légale complète de la société : raison sociale, forme juridique, SIREN, immatriculation (RCS, RM ou mention de dispense), adresse du siège ou, pour un entrepreneur individuel, de l'entreprise, n° de TVA hors franchise et hors de Saint-Martin, de Saint-Barthélemy et de Saint-Pierre-et-Miquelon, et capital social pour toute société commerciale (SARL, EURL, SAS, SASU, SA, SCA, SE, SNC, SCS et leurs variantes), ainsi que le SIRET et l'adresse de l'établissement. Les tickets restent possibles.
     - Elle porte les mentions réglables : pénalités de 3 fois le taux d'intérêt légal, indemnité forfaitaire de 40 €, pas d'escompte.
@@ -84,6 +84,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Devis, états :
     - Seul un devis brouillon jamais numéroté se supprime.
     - Un devis brouillon dont la validité est déjà dépassée ne s'envoie pas.
+    - Un devis n'accepte ni une date de validité ni une date prévue de la livraison ou de la prestation antérieure au jour de sa saisie, au calendrier de l'établissement, avec un message clair (décision du 05/10/2026).
     - Un devis envoyé dont la validité est dépassée est traité comme expiré dès son échéance et expire automatiquement.
     - Un devis repassé en brouillon perd sa date d'émission, et son PDF l'indique.
     - Modifier un devis envoyé ou accepté le repasse en brouillon et efface son acceptation. Un devis refusé, expiré ou converti reste figé.
@@ -98,6 +99,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - L'e-mail d'un envoi dont le lien ne vaut plus à son départ ne part pas ; l'envoi en échec dit sa vraie cause (lien retiré, remplacé par un envoi plus récent, devis accepté ou transformé, refusé ou expiré entre-temps).
     - À un particulier, la page du lien et l'e-mail de confirmation donnent son droit de rétractation de quatorze jours et le formulaire type, et la page recueille sa demande que la prestation commence avant la fin du délai, gardée avec son acceptation et au journal d'audit. Rien de tout cela pour un professionnel.
     - La conversion en facture reste un geste de l'établissement.
+    - Le client ne paie jamais un devis en ligne : une fois le devis accepté, l'établissement le transforme lui-même en facture, puis le client reçoit le lien qui paie cette facture (décision du 09/12/2026 ; voir « Paiements et avoirs, demandes répétées », « Paiement en ligne »).
   - Devis de dépannage, réparation ou entretien à domicile (arrêté du 24 janvier 2017) :
     - Un établissement peut cocher dans ses paramètres (« Factures et devis ») le réglage « Dépannage, réparation ou entretien à domicile », décoché par défaut, avec le prix d'un devis payant, vide pour un devis gratuit.
     - Chaque devis à un particulier porte alors : le lieu de l'intervention, obligatoire et prérempli avec l'adresse du client (que celle d'un autre client choisi remplace tant que la personne n'a pas retapé le lieu) ; « Devis gratuit » ou « Devis payant : X € TTC » ; « Vous pouvez conserver les pièces remplacées. ». Les frais de déplacement vont sur une ligne à part.
@@ -109,6 +111,13 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - Un devis accepté se transforme en facture, une seule fois, par un compte autorisé à vendre. La facture reprend ses lignes et ses prix et porte « Établie d'après le devis n° … accepté le … » ; le devis reste, transformé et figé.
     - Le devis accepté d'un chantier se facture, lui, par situations (voir « Chantiers »).
     - Un devis ne réserve aucun stock : ses lignes et l'avis de son acceptation signalent un stock insuffisant, que l'émission de la facture contrôle.
+  - Transformer un ticket en facture (décision de Claude) :
+    - Un ticket entièrement payé, retrouvé par son numéro, se transforme en facture d'un seul geste, où l'on ne saisit que le client, sans rien changer à ses lignes : dans la même transaction signée, PILIQI émet un avoir d'annulation total du ticket, jamais remis au client, puis une facture aux mêmes lignes, prix, taux et totaux, payée en entier par le crédit de cet avoir (« Payée par l'avoir n° … (annulation du ticket n° …) ») ; le ticket reste tel qu'il a été signé.
+    - La facture est émise le jour du geste et porte la date du ticket comme date de la livraison ou de la prestation.
+    - L'avoir d'annulation et la facture comptent pour la TVA dans la même période, où ils s'annulent : leurs biens à la date du ticket, leur part de services le jour du geste, par la répartition des encaissements ; la transformation ne change la TVA d'aucune période et ne donne aucun message de retard.
+    - Dans l'e-reporting, l'avoir d'annulation entre dans les données du jour du geste, et la facture suit le circuit de son client, comme toute facture : une même vente n'y compte jamais deux fois.
+    - Le geste est refusé pour un ticket qui reste dû, déjà transformé, repris en tout ou en partie par un avoir, ou qui porte un bordereau de détaxe ; il exige les autorisations de créer un avoir et d'émettre une facture, et porte son jeton.
+    - Pour un client professionnel, à qui la société doit une facture, la facture suit le circuit de tout client professionnel (voir « Facture électronique (SUPER PDP) »).
   - Chantiers (établissement « Chantiers », décision du 08/12/2026) :
     - Un chantier réunit un client, une adresse et un devis accepté ; ses factures s'y rattachent.
     - Une facture de situation est numérotée comme toute facture, calculée comme le dit « Prix et TVA des ventes », et porte son numéro de situation et l'avancement de chacune de ses lignes, et les acomptes qu'elle déduit ; la dernière est la facture de solde.

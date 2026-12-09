@@ -134,6 +134,7 @@
 - **Geste** : `$this->vendre($vendeur, $service, 3)`.
 - **Ce qui change** :
   - A1 : « magasin » devient « établissement » (`CLAUDE.md`, « Vocabulaire »).
+  - A14 : la donnée de départ « Carte cadeau » (ligne 168) prend un autre nom, sans toucher à une assertion (`catalogue.md`, « PILIQI ne vend ni carte cadeau ni bon d'achat »).
 - **Assertions** (5) :
 
 ~~~~~

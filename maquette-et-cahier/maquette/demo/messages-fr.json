@@ -42,6 +42,7 @@
   "notification.identifiant_affiche": ":auteur a affiché l’identifiant de :nom, dont le mot de passe est encore l’identifiant.",
   "notification.nomination_par_un_administrateur": ":auteur a nommé :nom responsable de l’établissement :etablissement. Vous pouvez annuler cette nomination ou la garder.",
   "notification.premiere_connexion": ":nom s’est connecté pour la première fois.",
+  "page.ecran_indisponible": "Écran indisponible",
   "page.introuvable": "Page introuvable.",
   "page.pas_ouverte": "Cette page n’est pas ouverte à votre compte.",
   "refus.administrateurs.parametres_avec_tous": "Seul un administrateur de tous les établissements peut gérer les paramètres de la société.",
@@ -117,5 +118,10 @@
   "refus.mot_de_passe.repete": "Le mot de passe ne doit pas être un seul caractère répété.",
   "refus.mot_de_passe.suite": "Le mot de passe ne doit pas être une suite de chiffres.",
   "refus.mot_de_passe.trop_court": "Le mot de passe doit compter au moins 8 caractères.",
-  "refus.societe.pas_active": "La société n’est pas active."
+  "refus.societe.pas_active": "La société n’est pas active.",
+  "refus.transmission.administrateur_actif": "La propriété ne se transmet qu’à un administrateur actif.",
+  "refus.transmission.adresse_e_mail": "L’adresse e-mail de cet administrateur ne peut pas devenir une adresse de connexion : il doit en renseigner une autre.",
+  "refus.transmission.autre_administrateur": "La propriété se transmet à un autre compte, administrateur de la société.",
+  "refus.transmission.inscription_close": "L’inscription de votre société est close : sa propriété ne se transmet plus.",
+  "refus.transmission.mot_de_passe_a_choisir": "Cet administrateur n’a pas encore choisi son propre mot de passe : il le fait à sa prochaine connexion."
 }

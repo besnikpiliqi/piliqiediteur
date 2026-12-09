@@ -4,15 +4,15 @@
 - Niveau : Établissement
 - Nom dans le code existant : `preuves_operation`
 - Migration existante : `database/migrations/2026_10_03_100007_create_preuves_operation_table.php`
-- État : existe
-- Ce qui change : —
+- État : à changer
+- Ce qui change : « Établie par » obligatoire ; une preuve fausse s'annule par une ligne de `annulations_preuve_operation` (G4)
 
 ## Description
 
 - Ancien nom : `preuves_operation`
 - Niveau : Établissement · portée `ETABLISSEMENT`
 - Modèle et scope : PreuveOperation · BelongsToEtablissement
-- État : existe
+- État : à changer : « Établie par » obligatoire ; une preuve fausse s'annule par une ligne de `annulations_preuve_operation` (G4)
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
@@ -23,21 +23,24 @@
 | `type` | varchar(30) | non | — |  |
 | `reference` | varchar(100) | non | — |  |
 | `date_document` | date | oui | — |  |
-| `emetteur` | varchar(150) | oui | — |  |
+| `emetteur` | varchar(150) | non | — | « Établie par » : qui a délivré la preuve, obligatoire (G4) ; deux preuves d'une livraison intracommunautaire ont deux émetteurs différents, ni la société ni le client, sinon la preuve reste incomplète et rappelée, sans bloquer la vente |
 | `note_par` | bigint | oui | — |  |
 | `note_par_nom` | varchar(255) | oui | — |  |
 | `created_at` | timestamptz | non | — |  |
 
-- Unicités : aucune autre que la clé primaire
+- Unicités : 
+  - (etablissement_id, id)
 - Clés étrangères : 
   - (societe_id, etablissement_id) → etablissements (societe_id, id)
   - (societe_id, note_par) → users (societe_id, id)
   - (etablissement_id, facture_id) → factures (etablissement_id, id)
-- Contraintes : aucune
+- Contraintes : 
+  - `preuves_operation_emetteur_ecrit` : `emetteur ~ '\S'`
 - Déclencheurs : 
   - `preuves_operation_ajout_seul_delete`
   - `preuves_operation_ajout_seul_truncate`
   - `preuves_operation_ajout_seul_update`
+- Une preuve notée par erreur ne s'efface ni ne change : son annulation, avec son motif, est une ligne de `annulations_preuve_operation`, et la preuve annulée ne compte plus (G4).
 
 ## Contrôle de la nuit
 

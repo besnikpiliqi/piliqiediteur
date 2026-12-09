@@ -186,7 +186,7 @@ Règles de lecture, toutes strictes : une ligne que le script ne sait pas classe
 
 Un échec cite le fichier du dossier et sa ligne : `periodes_activite.md, ligne 1 : …`.
 
-Compte attendu aujourd'hui : 212 tables lues, 196 hors partie 18 (celles de « Tables connues »), 189 générées (196 moins six tables techniques de la partie 17 et la table supprimée `controles_livre_cabinet`). Le script imprime ce compte. Chaque module qui ajoute ou retire une table dans `cahier/2` donne le nouveau compte attendu, et `verifier.py` le compare.
+Compte attendu aujourd'hui : 215 tables lues, 199 hors partie 18 (celles de « Tables connues »), 192 générées (199 moins six tables techniques de la partie 17 et la table supprimée `controles_livre_cabinet`) ; la correction 7 a ajouté `annulations_preuve_operation`, `annulations_bordereau_detaxe` et `frais_approche_achat`. Le script imprime ce compte. Chaque module qui ajoute ou retire une table dans `cahier/2` donne le nouveau compte attendu, et `verifier.py` le compare.
 
 **Tables en service.** `base/tables-en-service.json` liste les tables que la maquette remplit et écrit, module par module.
 - Toutes les tables générées existent dans le moteur dès le module 1.
@@ -1450,13 +1450,14 @@ Chaque geste relit la fiche avant d'écrire (`CLAUDE.md`, point 2, « Fiches »)
 
 **Objet.** Les produits, nés d'un achat, d'un inventaire d'ouverture ou du livre de police ; les articles fabriqués ; les achats, avoirs fournisseur, pièces du fournisseur et le grand livre du stock.
 
-**Tables mises en service (11).**
+**Tables mises en service (12).**
 - `produits` ;
 - `factures_achat`, `lignes_achat`, `avoirs_fournisseur`, `lignes_avoir_fournisseur`, `taux_factures_achat`, `taux_avoirs_fournisseur`, `pieces_fournisseur` ;
+- `frais_approche_achat`, nouvelle, écrite dans `cahier/2` par la correction 7 (G6 : la facture de transport ou de douane rattachée à un achat de marchandises) ;
 - `inventaires_ouverture`, `lignes_inventaire_ouverture` ;
 - `mouvements_stock`.
 
-Avant nettoyage : 19 unicités, 40 clés, 18 contrôles, 25 déclencheurs, dont 20 nommés.
+Avant nettoyage : 21 unicités, 44 clés, 27 contrôles, 30 déclencheurs, dont 22 nommés (correction 7 comprise : sept contrôles et un déclencheur nommé de G6 dans `factures_achat`, et la table `frais_approche_achat`).
 
 **Nettoyage de `cahier/2`.**
 - `produits` (TA 7.3) :
@@ -1472,8 +1473,13 @@ Avant nettoyage : 19 unicités, 40 clés, 18 contrôles, 25 déclencheurs, dont 
 - `produits_reference_d_objet_reservee` reste pour le livre de police (module 12).
 - Coûts du stock en dix-millièmes d'euro (S149) ; montants d'un achat tels qu'écrits sur la facture du fournisseur.
 - `etablissements_activite_gardee_par_ses_documents` lit désormais `produits` et `factures_achat` (« Revente d'articles »).
+- Achats hors de France (G6, `achats-et-stock.md`, « Achats hors de France » ; `prix-et-tva.md`, « Achats »), écrits dans `cahier/2` par la correction 7, que le module code et relit contre les règles :
+  - `factures_achat` : `nature_achat`, `date_livraison`, `taux_change` (cent-millionièmes, huit décimales) et `source_taux_change`, la déclaration en douane (`declaration_douane_numero`, `declaration_douane_date`, `droits_douane`, `tva_importation`), `cout_provisoire`, `tva_etrangere` et sa régularisation, avec leurs sept contrôles et `factures_achat_complements_apres_validation` ;
+  - `frais_approche_achat` : la facture de frais rattachée, unique par fournisseur et numéro dans l'établissement, clés composées vers `factures_achat` et `fournisseurs (societe_id, id)` ;
+  - `mouvements_stock` : `mouvements_stock_justifies` accepte la déclaration en douane et la facture de frais pour la seule correction du coût de l'achat, sans quantité, et plus après un avoir fournisseur sur cet achat ; il refuse tout mouvement de l'avoir d'annulation et de la facture d'un ticket transformé en facture (G1, module 6) ;
+  - nom polymorphe nouveau `frais_approche_achat` (`0-controle-verifier-isolation.md`, « Références polymorphes »).
 
-**Déclencheurs nommés à écrire (20).**
+**Déclencheurs nommés à écrire (22).**
 - Produits :
   - `produits_nes_sans_stock`
   - `produits_seulement_avec_des_articles`
@@ -1482,7 +1488,10 @@ Avant nettoyage : 19 unicités, 40 clés, 18 contrôles, 25 déclencheurs, dont 
 - Factures d'achat et lignes :
   - `factures_achat_seulement_avec_des_articles`
   - `factures_achat_auteur_de_l_etablissement`
+  - `factures_achat_complements_apres_validation` (G6)
   - `lignes_achat_stock_coherent`
+- Frais d'approche :
+  - `frais_approche_achat_auteur_de_l_etablissement` (G6)
 - Avoirs fournisseur :
   - `avoirs_fournisseur_seulement_avec_des_articles`
   - `avoirs_fournisseur_auteur_de_l_etablissement`
@@ -1521,6 +1530,12 @@ Avant nettoyage : 19 unicités, 40 clés, 18 contrôles, 25 déclencheurs, dont 
   - `achat.valider`, avec jeton (« validation d'achat ») ;
   - `achat.corriger_valide` (S150, comme le dit `achats-et-stock.md`) ;
   - `avoir_fournisseur.creer`, `avoir_fournisseur.valider` (avec jeton, même famille).
+- Achats hors de France (G6) :
+  - `achat.valider` refuse une monnaie sans taux, une acquisition intracommunautaire sans date de livraison et, en franchise en base, une acquisition de marchandises ou une importation (message : les traiter hors de PILIQI) ; il valide une importation sans sa déclaration, à coût provisoire, qui entre dans « Dédouanement à compléter » ; il convertit une fois les montants en centimes d'euro ; au remboursement forfaitaire agricole et en activité exonérée, il ne calcule aucune TVA d'acquisition ni d'importation et montre la phrase grise ;
+  - `achat.saisir_declaration_douane` : une fois, sur une importation validée à coût provisoire ; n°, date, droits et TVA recopiés ; corrige le coût du stock, sauf après un avoir fournisseur sur l'achat ;
+  - `achat.rattacher_frais` : une facture de transport ou de douane d'un transporteur ou d'un transitaire, fournisseur de la société, rattachée à un achat de marchandises validé de l'établissement ; son HT va au coût du stock, réparti entre les lignes selon leur valeur, par cumul, au centime ;
+  - `achat.noter_regularisation_tva_etrangere` : facture rectificative reçue, remboursement obtenu, ou autre avec un motif ; une fois ;
+  - `achat.saisir_tva_a_la_main` (Q187) : une TVA autoliquidée que PILIQI ne sait pas calculer, avec un motif obligatoire, inscrite au journal d'audit ; l'autorisation « Achats : saisir la TVA à la main » entre ici au référentiel des autorisations de l'établissement, d'office au propriétaire et aux responsables, précochée pour personne d'autre, jamais à un compte d'un cabinet ni à l'expert-comptable déclaré (`prix-et-tva.md`).
 - Inventaires : `inventaire.creer`, `inventaire.modifier`, `inventaire.supprimer_brouillon`, `inventaire.valider`.
 - Produits et articles :
   - `produit.modifier`, `produit.archiver`, `produit.restaurer` ;
@@ -1534,6 +1549,11 @@ Avant nettoyage : 19 unicités, 40 clés, 18 contrôles, 25 déclencheurs, dont 
 - Espace de la société :
   - « Fournisseurs » (LP-06 complet) ;
   - « Achats et dépenses » (087) : pour les achats, seulement les nombres et montants de LP-06 par établissement. La liste détaillée reste dans chaque établissement. Aucune autre lecture n'est permise (`isolation-et-lectures.md`, l'étude des types n'en ajoute pas).
+
+**Écrans à faire accepter par l'éditeur** (G6 ; protocole, point 8 : rien ne se code avant l'image acceptée) :
+- `pgAchatForm` (`app-etab2.js`) : nature de l'achat (France, acquisition intracommunautaire, importation, fournisseur non établi), date de la livraison, monnaie, taux de change et sa source, TVA étrangère, TVA saisie à la main avec son motif ;
+- `pgAchat` : la déclaration en douane, les frais d'approche rattachés, la régularisation de la TVA étrangère ;
+- les listes « Dédouanement à compléter » et « TVA étrangère à régulariser ».
 
 **Corrections et intégrations.**
 - **S148** : un produit suivi naît d'un achat, d'un inventaire d'ouverture ou du livre de police ; « Nouveau produit » disparaît pour lui ; fiche, archivage ; formules du barème.
@@ -1561,14 +1581,23 @@ Avant nettoyage : 19 unicités, 40 clés, 18 contrôles, 25 déclencheurs, dont 
   - un brouillon se supprime en entier, une facture validée jamais ;
   - deux validations avec le même jeton ne créent qu'un mouvement ;
   - LP-06 et LP-04 ne rendent que leurs champs, et rien d'un établissement hors de la portée de `AS`.
+  - Achats hors de France (G6) :
+    - acquisition intracommunautaire : la TVA de chaque taux est le total HT du taux × le taux, arrondi une fois, autoliquidée, due et déductible sur la même déclaration, sans effet sur le coût du stock ; exigible à la date de la facture, au plus tard le 15 du mois qui suit la livraison (livraison du 20/01 : une facture du 25/01 est exigible le 25/01, en janvier ; une facture du 10/03, le 15/02, en février) ; refusée sans date de livraison ;
+    - importation : TVA et droits recopiés, jamais recalculés ; les droits dans le coût ; validée sans déclaration, à coût provisoire et dans « Dédouanement à compléter » ; la déclaration corrige le coût une fois, une seconde est refusée ; après un avoir fournisseur, elle se saisit sans corriger le coût ;
+    - frais d'approche : 10,00 € sur trois lignes de même valeur donnent 3,33 €, 3,33 € et 3,34 € ; la même facture de frais rattachée deux fois est refusée ; un fournisseur d'une autre société, ou un achat d'un autre établissement, est refusé en introuvable ;
+    - monnaie : taux à huit décimales, montants convertis une fois en centimes à la validation et gardés ; une monnaie sans taux est refusée ; la source `douane` pour une acquisition et `bce` pour une importation sont refusées ; la Banque centrale européenne jusqu'au 31/12/2026, l'arrêté du CIBS dès le 01/01/2027, de part et d'autre de la date ;
+    - TVA étrangère : ni déductible ni dans le coût ; une régularisation « autre » sans motif, ou une seconde régularisation, est refusée ;
+    - franchise en base : une acquisition de marchandises et une importation refusées avec le message ; au remboursement forfaitaire agricole et en activité exonérée, aucune TVA calculée ;
+    - TVA saisie à la main : refusée sans l'autorisation ou sans motif ; inscrite au journal d'audit ; jamais permise à un compte d'un cabinet ni à l'expert-comptable déclaré ;
+    - concurrence (deux onglets) : deux saisies de la même déclaration, deux rattachements de la même facture de frais, n'en gardent qu'un.
 - Navigateur :
-  - chaque geste des achats, avoirs, inventaires, produits et barème ;
+  - chaque geste des achats, avoirs, inventaires, produits et barème, et chaque geste de G6 une fois ses écrans acceptés ;
   - double clic sur « Valider » ;
   - deux onglets qui valident le même brouillon : un seul passe, l'autre reçoit le refus du statut.
 
-**`cahier/6`** : les règles des 11 tables.
+**`cahier/6`** : les règles des 12 tables.
 
-**`cahier/5`** : L17 à L19 citent les familles `achat` et `bareme` et les cas de refus du module.
+**`cahier/5`** : L17 à L19 citent les familles `achat` et `bareme` et les cas de refus du module ; L17 et L18 reçoivent les achats hors de France (G6) et le gel de la correction du coût après un avoir fournisseur.
 
 ---
 
@@ -1595,7 +1624,7 @@ Avant nettoyage : 19 unicités, 40 clés, 18 contrôles, 25 déclencheurs, dont 
 - Caisse : `paniers_caisse`, `clotures_caisse`, `clotures_caisse_personnelles`, `clotures_caisse_personnelles_factures`, `clotures_caisse_personnelles_paiements`.
 - Clôtures et registre : `clotures_periodes`, `archives_fiscales`, `tetes_registre_fiscal`, `enregistrements_fiscaux`, `traces_evenements`.
 
-Avant nettoyage : 30 unicités, 61 clés, 17 contrôles, 51 déclencheurs, dont 2 nommés.
+Avant nettoyage : 33 unicités, 63 clés, 19 contrôles, 52 déclencheurs, dont 3 nommés (correction 7 comprise : G1 et G2 dans `factures`, `avoirs`, `avoir_allocations` et `paiements`).
 
 **Nettoyage de `cahier/2`.**
 - `lignes_facture` et `lignes_avoir` :
@@ -1604,13 +1633,17 @@ Avant nettoyage : 30 unicités, 61 clés, 17 contrôles, 51 déclencheurs, dont 
   - ajouter `motif_exoneration varchar(40)` nul, vérifié par le déclencheur `lignes_facture_motif_declare`, qui refuse un motif que la société de l'établissement n'a pas déclaré dans `motifs_exoneration_societe`. C'est le choix de TA 7.3 : une ligne ne porte pas `societe_id`, et la société se lit par l'établissement de la ligne ;
   - ajouter `mode_consommation` nul, liste `sur_place`, `a_emporter`, exigé par le déclencheur `lignes_facture_mode_consommation_en_restauration` dans un établissement « Restauration ».
 - `factures` : `chantier_id`, `numero_situation` et la mention de certification arrivent au module 8, pas ici.
-- `paiements` : contrôle nouveau `paiements_mode_connu` : `mode_paiement IN ('especes', 'carte_bancaire', 'cheque', 'virement', 'prelevement', 'titre_restaurant', 'cheque_vacances')` (`paiements-et-avoirs.md`). Les titres-restaurant et les chèques-vacances sont des modes de tout établissement, sans règle de TVA propre ; l'écran de la caisse ne propose pas le prélèvement.
+- `paiements` : contrôle nouveau `paiements_mode_connu` : `mode_paiement IN ('especes', 'carte_bancaire', 'cheque', 'virement', 'prelevement', 'titre_restaurant', 'cheque_vacances', 'paiement_en_ligne')` (`paiements-et-avoirs.md`). Les titres-restaurant et les chèques-vacances sont des modes de tout établissement, sans règle de TVA propre ; l'écran de la caisse ne propose pas le prélèvement ; « Paiement en ligne » ne se saisit jamais : seul PILIQI l'enregistre (G2, décision du 09/12/2026).
+- Écrits dans `cahier/2` par la correction 7, que le module code :
+  - G1 (ticket transformé en facture) : `avoirs.ticket_annule_id` et `avoirs_une_annulation_par_ticket`, `factures.ticket_transforme_id`, `factures_une_par_ticket_transforme` et `factures_ticket_transforme_autre`, `avoir_allocations_annulation_sur_sa_facture`, avec leurs contrôles de la nuit ;
+  - G2 (paiement en ligne) : `paiements.evenement_prestataire`, unique dans l'établissement, `paiements_en_ligne_sans_vendeur`, la ligne du contrôle de la nuit des paiements sans vendeur qui exclut ce mode, et le contrôle de la nuit de `clotures_caisse_personnelles_paiements` ;
+  - G5 (faux ticket Z) : la seule exception de `clotures_caisse_ajout_seul_delete`, le retrait par la procédure de l'éditeur.
 - `garde_vente_*` : la phrase dit qu'il refuse une vente ou un encaissement au nom :
   - du propriétaire qui n'a pas coché « Je vends moi-même ici » dans cet établissement ;
   - d'un compte d'un cabinet dans l'établissement d'un client ;
   - de l'expert-comptable déclaré.
 
-  « À revoir après l'étude » disparaît.
+  « À revoir après l'étude » disparaît. `garde_vente_paiements` laisse passer, sans auteur, le seul paiement en ligne et sa contre-passation, que PILIQI enregistre au nom de l'établissement (G2).
 - `garde_regime_tva_*` : la phrase nomme les cinq régimes et l'assujetti unique.
 - `etablissements_activite_gardee_par_ses_documents` lit aussi `lignes_facture` (« Restauration »).
 - « Écarts sans décision », écart 3 : tranché par `prix-et-tva.md` (prix unitaire HT en `bigint`, millionièmes d'euro) ; le module le réécrit ainsi.
@@ -1621,7 +1654,8 @@ Avant nettoyage : 30 unicités, 61 clés, 17 contrôles, 51 déclencheurs, dont 
   - `lignes_facture_motif_declare` ;
   - `lignes_facture_mode_consommation_en_restauration` ;
   - leurs équivalents sur `lignes_avoir`.
-- Les familles `gardeDocumentsEmis` (factures et avoirs), `gardeVente`, `gardeRegimeTva`, `ajoutSeul` (registre, traces, clôtures) et `figee` sont toutes codées ici, sur leurs tables.
+- Nouveau, écrit dans `cahier/2` par la correction 7 : `avoir_allocations_annulation_sur_sa_facture` (G1).
+- Les familles `gardeDocumentsEmis` (factures et avoirs), `gardeVente`, `gardeRegimeTva`, `ajoutSeul` (registre, traces, clôtures) et `figee` sont toutes codées ici, sur leurs tables ; l'option de `clotures_caisse_ajout_seul_delete` laisse passer la seule fonction de l'éditeur qui retire un faux ticket Z (G5).
 
 **Calculs** (`base/gestes/calculs.js`, codé par Opus) :
 - TVA de chaque ligne depuis son TTC, au centime le plus proche, demi-centime vers le haut ;
@@ -1668,18 +1702,23 @@ Avant nettoyage : 30 unicités, 61 clés, 17 contrôles, 51 déclencheurs, dont 
   - `caisse.vendre` ;
   - `caisse.panier.ajouter`, `caisse.panier.retirer`, qui écrivent `paniers_caisse` : le panier est gardé en base ;
   - `caisse.fermer`.
+- Ticket transformé en facture (G1, `documents-de-vente.md`, « Transformer un ticket en facture ») :
+  - `ticket.transformer_en_facture`, avec jeton : un ticket entièrement payé, retrouvé par son numéro ; on ne saisit que le client ; dans la même transaction signée, l'avoir d'annulation total du ticket, jamais remis au client, puis la facture aux mêmes lignes, prix, taux et totaux, payée en entier par le crédit de cet avoir ; aucun mouvement de stock ; les deux entrent dans la clôture du jour du geste ;
+  - refusé, sous verrou du ticket, pour un ticket qui reste dû, déjà transformé, repris en tout ou en partie par un avoir, ou qui porte un bordereau de détaxe ; il exige les autorisations de créer un avoir et d'émettre une facture.
 - Paiements :
-  - `paiement.enregistrer` ;
+  - `paiement.enregistrer` (refuse le mode « Paiement en ligne », que seul PILIQI enregistre, G2) ;
   - `paiement.contre_passer` ;
   - `recu.emettre`.
+  - Le paiement en ligne et sa contre-passation (module 19, L82) entrent ici dans la clôture du jour, mode « Paiement en ligne », jamais dans une caisse personnelle, et dans les grands totaux.
 - Avoirs :
-  - `avoir.creer` ;
-  - `avoir.utiliser`.
+  - `avoir.creer` : sur un ticket qui porte un bordereau de détaxe, son émission avertit d'annuler ce bordereau dans PABLO, puis d'en émettre un nouveau s'il reste des articles ; le ticket l'indique jusqu'à ce que l'annulation soit notée (`detaxe.annulation`, module 7) (G10) ;
+  - `avoir.utiliser` : le crédit de l'avoir d'annulation d'un ticket transformé ne s'impute que sur la facture née de ce ticket (G1).
 - Clôtures :
   - `cloture.jour`, manuelle, si la règle le permet ;
   - `cloture.mois` ;
   - `cloture.exercice` ;
   - `archive.telecharger`, qui ne fait que lire, mais s'inscrit au journal d'audit.
+- Faux ticket Z (G5, `caisse-et-clotures.md`, « Ticket Z ») : un ticket Z qui n'a pas été produit par la clôture de sa journée arrête la clôture de l'établissement et prévient l'éditeur ; la procédure de l'éditeur (commande `editeur:retirer-ticket-z` du code, `cahier/5`, L26 ; dans la maquette, l'espace de l'éditeur seulement, hors de la démonstration publique) le retire sur pièces, inscrit au journal d'audit et au journal des événements de l'établissement, puis le vrai ticket Z de la journée est produit.
 
 **Écrans à rebrancher.**
 - `app-etab.js` : `pgCaisse`, `pgFactureForm`, `pgFacture`, `pgAvoirForm`, `pgAvoir`, `pgPaiementForm`, `pgPaiement`, `etatFact`, `chosesDuEtablissement`.
@@ -1689,6 +1728,11 @@ Avant nettoyage : 30 unicités, 61 clés, 17 contrôles, 51 déclencheurs, dont 
 - `app-real3.js` : `pgSocCaisses` (LP-05).
 - `app-fin2.js` : `socVentesShop` (LP-24).
 - `app-soc.js` : `socVentes` (LP-24).
+
+**Écrans à faire accepter par l'éditeur** (protocole, point 8 : rien ne se code avant l'image acceptée) :
+- G1 : le bouton « Transformer en facture » sur la fiche d'un ticket (`pgFacture`, `app-etab.js`), avec ses refus, et la recherche d'un ticket par son numéro à la caisse (`pgCaisse`) ;
+- G2 : le mode « Paiement en ligne » dans `MODES_PAIEMENT` (`app-etab.js`), dans le tableau « Encaissé par mode » du ticket Z (`app-compta.js`), dans la clôture du jour et dans les grands totaux ;
+- G10 : l'avertissement à l'émission d'un avoir sur un ticket qui porte un bordereau, et l'indication sur le ticket.
 
 **Corrections et intégrations.**
 - **S140** (calcul de la TVA, avec ses exemples comme cas de référence) ;
@@ -1721,8 +1765,12 @@ Avant nettoyage : 30 unicités, 61 clés, 17 contrôles, 51 déclencheurs, dont 
   - un vendeur sans « voir toutes » ne voit pas la facture d'un collègue : introuvable ;
   - LP-02, LP-03 et LP-05 ne rendent aucun nom de client ni numéro de document ;
   - LP-62 : en franchise en base, la vente qui ferait dépasser un plafond de l'année en cours est refusée avec le message de `societe-et-etablissements.md`, celle qui l'atteint exactement permise ; le refus ne dit aucun montant ni aucun autre établissement, et aucun établissement ne lit un cumul.
+  - Ticket transformé en facture (G1) : la facture a les lignes, prix, taux et totaux du ticket, payée par l'avoir ; le ticket reste tel qu'il a été signé ; aucun mouvement de stock (`mouvements_stock_justifies` refuse un mouvement de l'avoir ou de la facture) ; refusé pour un ticket dû, déjà transformé, repris par un avoir, ou qui porte un bordereau ; refusé sans l'une des deux autorisations ; un second avoir d'annulation du même ticket est refusé par l'unicité ; le crédit de l'avoir imputé sur une autre facture est refusé ; la TVA d'aucune période ne change et aucun message de retard ; un ticket d'un autre établissement est introuvable ;
+  - Paiement en ligne (G2) : le mode est refusé à `paiement.enregistrer` ; un paiement en ligne sans auteur passe `garde_vente_paiements`, un paiement d'un autre mode sans auteur est refusé ; un même événement du prestataire reçu deux fois n'enregistre qu'un paiement ; il n'entre dans aucune caisse personnelle et compte dans la clôture du jour de son enregistrement, ou la suivante ;
+  - Faux ticket Z (G5) : toute suppression d'un ticket Z est refusée, sauf par la fonction de l'éditeur, inscrite au journal d'audit et au journal des événements ;
+  - concurrence (deux onglets) : deux transformations du même ticket n'en gardent qu'une, l'autre reçoit le refus « déjà transformé » ; une transformation et un avoir simultanés sur le même ticket n'en gardent qu'un.
 - Navigateur :
-  - chaque geste de la caisse, des factures, paiements, avoirs, clôtures ;
+  - chaque geste de la caisse, des factures, paiements, avoirs, clôtures, et de G1, G2 et G10 une fois leurs écrans acceptés ;
   - double clic sur « Émettre » et sur « Encaisser » ;
   - deux onglets qui émettent au même instant ;
   - deux onglets qui ferment la caisse du même compte : la seconde fermeture reçoit le résultat de la première, ou le refus du statut ;
@@ -1730,7 +1778,7 @@ Avant nettoyage : 30 unicités, 61 clés, 17 contrôles, 51 déclencheurs, dont 
 
 **`cahier/6`** : les règles des 19 tables. La section « Ce que la maquette ne prouve pas » reçoit la signature réelle de la caisse et la concurrence de deux vrais postes (`tests/Concurrence/*`).
 
-**`cahier/5`** : L16, L20 à L24 et L26 citent les familles de cas de référence et les tests de concurrence ; l'acompte s'ajoute au lot des paiements (L22) ; L22 nomme les sept modes de règlement.
+**`cahier/5`** : L16, L20 à L24 et L26 citent les familles de cas de référence et les tests de concurrence ; l'acompte s'ajoute au lot des paiements (L22) ; L22 nomme les sept modes de règlement saisis, et le mode « Paiement en ligne » que seul PILIQI enregistre ; L21, L23 et L24 reçoivent la transformation d'un ticket en facture (G1), L23 l'avertissement de l'avoir sur un ticket qui porte un bordereau (G10).
 
 ---
 
@@ -1738,19 +1786,21 @@ Avant nettoyage : 30 unicités, 61 clés, 17 contrôles, 51 déclencheurs, dont 
 
 **Phase de `cahier/5`** : 3.5 (L25, devis ; L27, envois et relances) et 3.7 (L45) pour le guichet unique.
 
-**Tables mises en service (8 + 1 nouvelle).**
+**Tables mises en service (10 + 1 nouvelle).**
 - `devis`, `lignes_devis`, `liens_des_devis`, `reponses_des_devis`, `envois_documents`, `preuves_operation`, `bordereaux_detaxe`, `visas_detaxe`.
+- Écrites dans `cahier/2` par la correction 7, en ajout seul : `annulations_preuve_operation` (G4) et `annulations_bordereau_detaxe` (G10), chacune unique par preuve ou par bordereau, avec ses clés composées `(etablissement_id, …)`, ses contrôles et son contrôle de la nuit.
 - Nouvelle : `ventes_distance_annee`, de niveau société, avec :
   - `societe_id`, `annee smallint`, `total_ht bigint` (centimes) ;
   - les unicités `(societe_id, annee)` et `(societe_id, id)`.
 
   La TA la laissait « vue ou compteur » : c'est un compteur. L'action de vente le lit sous verrou et le met à jour dans la même transaction, seul moyen de refuser, entre deux établissements qui vendent en même temps, la vente qui ferait dépasser 10 000 €.
 
-Avant nettoyage : 12 unicités, 24 clés, 8 contrôles, 13 déclencheurs, tous de famille.
+Avant nettoyage : 15 unicités, 30 clés, 11 contrôles, 20 déclencheurs, dont 1 nommé, `visas_detaxe_bordereau_non_annule` (correction 7 comprise : `preuves_operation` reçoit « Établie par » obligatoire et l'unicité `(etablissement_id, id)`, `visas_detaxe` ce déclencheur, et les deux tables d'annulation).
 
 **Nettoyage de `cahier/2`.**
 - `lignes_devis` : retirer « ; en cascade » ; mêmes colonnes `type_ligne`, `motif_exoneration` et `mode_consommation` que `lignes_facture`.
 - `devis` : dépannage à domicile (lieu, devis gratuit ou payant, « signé chez le client »), déjà dans ses contrôles (`devis_sans_depannage_sans_lieu`).
+- Déclencheur nommé à écrire : `visas_detaxe_bordereau_non_annule` (G10), qui verrouille le bordereau et refuse le visa d'un bordereau dont l'annulation est notée.
 
 **Décision légale** : l'année précédente des ventes à distance, que PILIQI ne voit pas (L. 232-16) : ce que l'écran demande et ce qu'il fait d'une réponse ; D10 de `cahier/4` la tient en partie : le module la complète sous ce numéro.
 
@@ -1763,7 +1813,7 @@ Avant nettoyage : 12 unicités, 24 clés, 8 contrôles, 13 déclencheurs, tous d
 
 **Gestes.**
 - Devis :
-  - `devis.creer`, `devis.modifier` ;
+  - `devis.creer`, `devis.modifier` : refusent une date de validité, ou une date prévue de la livraison ou de la prestation, antérieure au jour de la saisie, au calendrier de l'établissement (G8, `documents-de-vente.md`, « Devis ») ; clés proposées au catalogue, ajoutées par le module avec leur code (C6 refuse une clé que rien n'emploie) : `refus.devis.validite_passee` (« La date de validité ne peut pas être passée. ») et `refus.devis.date_prevue_passee` (« La date prévue de la livraison ou de la prestation ne peut pas être passée. »), les deux phrases que la maquette montre déjà ;
   - `devis.supprimer_brouillon` (lignes d'abord) ;
   - `devis.emettre` (jeton) ;
   - `devis.envoyer` (jeton) ;
@@ -1771,8 +1821,10 @@ Avant nettoyage : 12 unicités, 24 clés, 8 contrôles, 13 déclencheurs, tous d
   - `devis.transformer_en_facture`.
 - Envois : `facture.envoyer`, `avoir.envoyer` (jeton) ; `relance.envoyer`.
 - Preuves :
-  - `preuve.noter` (exonération, MRN ou CN23) ;
-  - `detaxe.bordereau`, `detaxe.visa`.
+  - `preuve.noter` (exonération, MRN ou CN23), « Établie par » obligatoire (G4) ; pour une livraison intracommunautaire, PILIQI vérifie que les deux « Établie par » diffèrent et ne sont ni la société ni le client, sinon la preuve reste incomplète et rappelée, sans jamais bloquer la vente ;
+  - `preuve.annuler` (G4) : motif obligatoire, en ajout seul, par qui a l'autorisation de noter les preuves ; la preuve annulée ne compte plus ;
+  - `detaxe.bordereau`, `detaxe.visa` ; le visa est refusé pour un bordereau dont l'annulation est notée (G10) ; il se note encore dans une société suspendue ou résiliée, avec le message qui dit de le reporter sur la déclaration déposée hors de PILIQI (Q202 ; l'entrée R18 de `cahier/4`, que cette correction n'écrit pas, la tiendra) ;
+  - `detaxe.annulation` (G10) : date, auteur, n° du nouveau bordereau s'il y en a un, en ajout seul, par qui note les bordereaux, une fois par bordereau.
 - `retractation.noter`.
 
 **Écrans à rebrancher.**
@@ -1780,6 +1832,9 @@ Avant nettoyage : 12 unicités, 24 clés, 8 contrôles, 13 déclencheurs, tous d
 - `app-etab.js` : `pgDevisForm`, `pgDevisFiche`.
 - `app-listes.js` : `pgDevisListe`.
 - Fiche de la facture : preuve et détaxe.
+- `app-etab.js:446` (`if (val < TODAY) return fiRefuse('La date de validité est déjà passée.');`, dans l'ancien `pgDevisForm` que `app-vente.js` remplace) : code mort, retiré quand le module rebranche `pgDevisForm` ; le refus de `F.dvenv` (devis dont la validité est dépassée, `documents-de-vente.md`) reste.
+
+**Écran à concevoir et à faire accepter par l'éditeur** (protocole, point 8) : la maquette n'a aucun écran pour noter une preuve ; l'écran de la preuve, de son « Établie par » et de son annulation, et l'annulation du bordereau sur la fiche du ticket (G4, G10), se conçoivent ici et ne se codent qu'une fois leur image acceptée.
 - Page publique de réponse à un devis.
 - Page de rétractation.
 - E-mails dans « Courriers et e-mails envoyés ».
@@ -1808,11 +1863,15 @@ Avant nettoyage : 12 unicités, 24 clés, 8 contrôles, 13 déclencheurs, tous d
   - un service électronique, de télécommunication ou de radiodiffusion à un particulier d'un autre pays de l'Union compte dans le cumul ; la case datée du seuil dépassé, ou l'année précédente dépassée, refuse toute vente à distance jusqu'à la fin de l'année qui suit le dépassement (LP-21) ;
   - deux établissements qui vendent en même temps (deux onglets) : la somme ne dépasse jamais le seuil ;
   - aucun établissement ne lit un montant du cumul.
-- Navigateur : chaque geste du devis, de la réponse publique, de la preuve et de la détaxe ; deux onglets pour le seuil.
+  - Dates du devis (G8) : la date d'hier refusée, celle du jour acceptée, pour la validité, le début et la fin de la date prévue, par une requête forgée au serveur comme à la saisie ; au calendrier de l'établissement (à 2 h UTC le 04/12, le 03/12 refusé à Lyon, accepté à Fort-de-France) ; une facture n'a pas ce refus.
+  - Preuves (G4) : une preuve sans « Établie par » refusée ; une preuve annulée ne compte plus ; deux « Établie par » égaux, ou égaux à la société ou au client, laissent la preuve incomplète, sans bloquer la vente ; une annulation sans motif refusée ; une annulation ne s'efface ni ne change ; une preuve d'un autre établissement est introuvable ; concurrence : deux annulations de la même preuve n'en gardent qu'une.
+  - Détaxe (G10) : un bordereau annulé ne reçoit plus de visa ; un visa manuel de la douane se note même quand PABLO montre le bordereau annulé par la douane ; après le visa, l'avoir rend le prix sans TVA et retire sa base de la ligne des exportations ; concurrence : un visa et une annulation simultanés du même bordereau n'en gardent qu'un, deux annulations n'en gardent qu'une.
+  - Société suspendue ou résiliée (Q202) : le visa se note encore, et sa régularisation compte au mois où il est noté, avec le message de report.
+- Navigateur : chaque geste du devis, de la réponse publique, de la preuve et de la détaxe ; deux onglets pour le seuil. `tests/devis-dates.js` (correction 7) tient déjà, dans la maquette, le refus des dates passées à la saisie et par une saisie forgée, sans appel au serveur pour le minimum affiché ; le module y ajoute le refus du serveur.
 
-**`cahier/6`** : les règles des 9 tables.
+**`cahier/6`** : les règles des 11 tables (10 de `cahier/2` et `ventes_distance_annee`).
 
-**`cahier/5`** : L25 et L27 ; le compteur des ventes à distance entre en L45 (3.7) pour la déclaration, et en L21 pour le refus.
+**`cahier/5`** : L25 et L27 ; L25 reçoit les tests des dates du devis (G8) ; le compteur des ventes à distance entre en L45 (3.7) pour la déclaration, et en L21 pour le refus ; les preuves et la détaxe (G4, G10) entrent dans le lot qui les tient (L23 pour l'avoir sur un ticket qui porte un bordereau).
 
 ---
 
@@ -1933,8 +1992,9 @@ Collectivités (`territoires-et-ventes-hors-de-france.md`) :
 
 **Gestes.**
 - `pdp.connecter`, `pdp.adresse.declarer` ;
-- `pdp.deposer`, fait par l'émission ; le statut revient par le planificateur ;
+- `pdp.deposer`, fait par l'émission : PILIQI envoie la facture en données (en_invoice) à SUPER PDP, la fait convertir en Factur-X, envoie ce fichier, puis lit le rapport de validation ; il ne signe rien et ne dépose rien au PPF (G7, `facture-electronique.md`, « Émission ») ; le statut revient par le planificateur ;
 - `ereporting.deposer`, par clôture journalière ayant des opérations ; journées manquées rattrapées ;
+- `ereporting.international.deposer` (`b2bint_invoices`, G7) : sens « out », facture par facture, les factures à un client professionnel non établi en France (export, livraison intracommunautaire, prestation à un professionnel établi hors de France), remises en PDF sans facture électronique ; sens « in », les seules acquisitions intracommunautaires et services achetés à un fournisseur non établi en France dont la TVA est autoliquidée, en facture d'achat ou en charge ; jamais une importation ;
 - `facture_recue.attribuer` ;
 - `facture_recue.importer_en_achat` (établissement « Revente d'articles » seulement, sinon refus du catalogue), `facture_recue.refuser`, `facture_recue.contester`.
 
@@ -1950,7 +2010,7 @@ Collectivités (`territoires-et-ventes-hors-de-france.md`) :
 - exportation à un particulier en TLB1 ;
 - ligne à 0 % avec son motif.
 
-**Règles à réécrire** : aucune ; `facture-electronique.md` dit tout depuis le 08/12 (réception, hors du dispositif, collectivités, sous-traitance, parts d'un paiement) ; vérifier la concordance.
+**Règles à réécrire** : aucune sur le fond ; `facture-electronique.md` dit tout depuis le 08/12 (réception, hors du dispositif, collectivités, sous-traitance, parts d'un paiement), et depuis le 09/12 ses deux puces nouvelles, « Émission » et « E-reporting des opérations internationales entre professionnels » (G7) ; le module code ces deux puces et vérifie la concordance.
 
 **Tests.**
 - Node :
@@ -1962,12 +2022,14 @@ Collectivités (`territoires-et-ventes-hors-de-france.md`) :
   - une facture toute exonérée par un motif hors dispositif ne se transmet pas ; mêlée à une ligne taxée, elle se transmet entière ;
   - un établissement de Guyane ou de Saint-Martin ne transmet rien et reçoit ses factures ;
   - une facture reçue par un établissement sans « Revente d'articles » ne s'importe jamais en achat ;
-  - rattrapage d'une journée manquée.
+  - rattrapage d'une journée manquée ;
+  - émission (G7) : la facture part en données, revient convertie en Factur-X, et le rapport de validation est lu ; un rapport en erreur laisse la facture non transmise, avec son message ;
+  - opérations internationales (G7) : un client professionnel non établi en France ne reçoit pas de facture électronique et entre dans le sens « out » ; une acquisition intracommunautaire et un service autoliquidé entrent dans le sens « in », en facture d'achat comme en charge ; une importation n'y entre jamais ; une vente à un particulier n'y entre pas.
 - Navigateur : chaque geste ; le cycle d'un statut avec l'horloge de test avancée.
 
 **`cahier/6`** : les règles des 4 tables.
 
-**`cahier/5`** : L38 à L41 citent la famille `encaissement_services` ; L40 nomme l'obligation de réception du 01/09/2026 et l'import réservé à « Revente d'articles » ; L39 et L41 nomment ce qui reste hors du dispositif.
+**`cahier/5`** : L38 à L41 citent la famille `encaissement_services` ; L40 nomme l'obligation de réception du 01/09/2026 et l'import réservé à « Revente d'articles » ; L39 et L41 nomment ce qui reste hors du dispositif ; L39 dit que SUPER PDP convertit en Factur-X et que PILIQI lit le rapport de validation, L41 reçoit l'e-reporting des opérations internationales, ses deux sens et ses tests (G7).
 
 ---
 
@@ -2001,6 +2063,7 @@ Avant nettoyage : 21 unicités, 25 clés, 29 contrôles, 21 déclencheurs, dont 
   - `prorata_avec_droit bigint` et `prorata_total bigint`, la fraction appliquée à une ligne mixte à sa validation : celle de l'année précédente, sinon celle des ventes de l'année en cours au jour de la validation, 0 % tant qu'il n'y en a aucune ; contrôle `num_nonnulls(prorata_avec_droit, prorata_total) IN (0, 2)` ;
   - `sans_tva boolean` (défaut faux), contrôle `NOT sans_tva OR (taux = 0 AND tva = 0 AND tva_deductible = 0)`, l'unicité devenant `(charge_id, version, taux, sans_tva)` ; une charge d'un établissement hors des territoires de la TVA n'a que des lignes « sans TVA », la taxe qu'écrit sa pièce entrant dans son montant (déclencheur nommé `lignes_de_charge_sans_tva_hors_des_territoires`).
 - `credits_de_tva` : la phrase cite AM-9 (crédit comme somme à recevoir).
+- Avoir d'un fournisseur sur une charge validée (G9, `charges-et-tva.md`) : le module choisit, avant le code, entre une nature `avoir_fournisseur` de plus dans `charges.nature_correction` et une table à part en ajout seul, clé composée `(societe_id, charge_id) → charges (societe_id, id)` ; dans les deux cas l'avoir garde des montants positifs, son signe venant de sa nature (`charges_montants_positifs` reste), et la base refuse un avoir qui rendrait plus que ce qui reste de la charge. La note de `charges.md` (correction 7) dit les deux options ; ce choix se soumet à l'éditeur s'il change une règle.
 - État de la TGCA (Saint-Martin) : la page « TVA » devient « TVA et TGCA » quand la société a un établissement de Saint-Martin ; l'état reprend les lignes 01 à 11 du formulaire 46460 depuis les montants enregistrés, avec son exception d'arrondi à l'euro ; avertissement à 2 000 € au trimestriel. La TVA de la période, la CA3, le report du crédit et les seuils de la CA3 ne comptent jamais un établissement hors des territoires de la TVA. Une taxe locale payée à un fournisseur entre dans le montant de la charge.
 
 **Déclencheurs nommés à écrire (17).**
@@ -2051,7 +2114,10 @@ Avant nettoyage : 21 unicités, 25 clés, 29 contrôles, 21 déclencheurs, dont 
   - `charge.supprimer` : brouillon seulement ; le propriétaire ne supprime pas la charge d'un autre (S154) ;
   - `charge.corriger_validee` ;
   - `note_de_frais.deposer` (case « Charges : déposer mes notes de frais ») ;
-  - `charge.payer` (AM-3).
+  - `charge.payer` (AM-3) ;
+  - `charge.avoir_fournisseur.deposer`, `charge.avoir_fournisseur.valider` (G9) : rattaché à une charge validée, sans jamais la modifier ; il garde les montants de sa note d'avoir ; PILIQI propose pour chaque taux la TVA du HT cumulé des avoirs de la charge, moins ce que ses avoirs précédents ont déjà rendu, avec les tolérances des charges ; une note « nette de taxe » n'a pas de TVA ; sa TVA déductible se réduit dans la même proportion que celle de la charge ; il compte en moins au mois de la date de sa note, ou au mois en cours quand celui-ci est déjà déclaré ; il ne rend jamais plus que ce qui reste de la charge.
+- Société suspendue, résiliée, révoquée ou close (Q202, décision du 09/12/2026, `charges-et-tva.md`) : aucune charge ne s'y dépose, ne s'y valide ni ne s'y corrige ; aucune CA3 ne s'y prépare, ne s'y accepte, ne s'y télétransmet ni ne s'y note, même pour une période antérieure ; la page TVA, en lecture seule, dit de déclarer la TVA hors de PILIQI ; une charge peut désigner un établissement fermé ou cédé, depuis l'espace de la société ; à la levée d'une suspension, PILIQI reprend au mois en cours.
+- CA3 et achats (G6, L35) : les lignes « TVA autoliquidée (achats dans l'Union, importations) » et « Importations » se tirent des achats validés de l'établissement (acquisitions intracommunautaires et importations, `factures_achat.nature_achat`), et non plus des données fictives de `app-fin3.js` (`V.auto`, `f.aic`, `f.imp`, `c.A4`, `c.imp`) ; la tuile « TVA collectée » de la page des charges (`app-real2.js`) compte l'autoliquidation des achats de marchandises ; le message du seuil (`app-fin3.js`, « chiffre d'affaires, acquisitions taxables comprises ») dit qu'il ne voit que les acquisitions entrées par les achats.
 - Types de charge : `type_charge.creer`, `type_charge.archiver` (propriétaire ; jamais le comptable, S154).
 - Crédit de TVA :
   - `credit_tva.declarer` ;
@@ -2066,6 +2132,7 @@ Avant nettoyage : 21 unicités, 25 clés, 29 contrôles, 21 déclencheurs, dont 
 - `app-fin3.js` : `pgCharges`, `pgTva`.
 - `app-fin2.js` : `mcBank`, `pgTreso`, `pgImpots`, compteur du menu TVA (supprimé, `suite-T1.md`).
 - `app-soc.js` : `socBanque`, `socAchats`.
+- Écrans à faire accepter par l'éditeur (protocole, point 8) : l'avoir d'un fournisseur rattaché à une charge, en moins au mois de sa note (`pgCharges` de `app-fin3.js` et `app-real2.js`), et la page TVA en lecture seule d'une société suspendue ou résiliée (Q202).
 - Pages nouvelles :
   - « À payer » ;
   - « Mes notes de frais » ;
@@ -2100,14 +2167,17 @@ Avant nettoyage : 21 unicités, 25 clés, 29 contrôles, 21 déclencheurs, dont 
   - LP-64 ne rend que les CA3 notées de la société, par qui y voit sa TVA ;
   - LP-32 ne rend que des noms de fournisseurs non archivés ;
   - un vendeur sans la case des notes de frais est refusé ; avec, il ne voit que les siennes ;
-  - un administrateur d'une sélection n'ouvre ni les finances ni la TVA de la société.
+  - un administrateur d'une sélection n'ouvre ni les finances ni la TVA de la société ;
+  - avoir d'un fournisseur sur une charge (G9) : la charge ne change pas ; la TVA proposée est celle du HT cumulé des avoirs moins ce que les précédents ont rendu ; un avoir qui rendrait plus que ce qui reste de la charge est refusé ; il compte au mois de sa note, ou au mois en cours quand celui-ci est déclaré ; sa TVA déductible se réduit dans la proportion de la charge ; une note « nette de taxe » n'a pas de TVA ; concurrence : deux avoirs simultanés ne rendent jamais plus que ce qui reste ;
+  - société suspendue, résiliée, révoquée ou close (Q202) : chaque refus (déposer, valider, corriger une charge ; préparer, accepter, télétransmettre, noter une CA3, même antérieure) ; la page TVA en lecture seule ; une charge d'un établissement fermé ou cédé, depuis l'espace de la société ; la reprise au mois en cours après la levée d'une suspension ;
+  - CA3 (G6) : les lignes de l'autoliquidation et des importations viennent des achats validés, au centime, et ne comptent jamais un achat en brouillon ni un achat d'une autre société.
 - Navigateur :
   - chaque geste des charges, de la TVA, du crédit, de la banque ;
   - « Voir les chiffres » et le choix d'un mois : zéro appel.
 
 **`cahier/6`** : les règles des 11 tables.
 
-**`cahier/5`** : L34 et L35 citent les familles, `prorata_deduction` et `regularisations_prorata` ; L57 reprend la banque de la société.
+**`cahier/5`** : L34 et L35 citent les familles, `prorata_deduction` et `regularisations_prorata` ; L34 reçoit l'avoir d'un fournisseur sur une charge (G9) et les refus d'une société suspendue (Q202), L35 les lignes de la CA3 tirées des achats (G6) et l'arrêt de la CA3 d'une société suspendue (Q202) ; L57 reprend la banque de la société.
 
 ---
 
@@ -2776,6 +2846,7 @@ Les fonctions comptables de `app-core.js` deviennent des actions ou des lectures
 - **AM-10** : noms longs tronqués avec une bulle.
 - **AM-13** : « (heure d'été) » et « (heure d'hiver) » au journal d'audit (écran 102), par `Calendrier.libelleHeure`.
 - Parcours guidé : ses étapes suivent les écrans réécrits ; leur nombre peut changer, écrit avec la raison (1.17).
+- Paiement en ligne (G2, `paiements-et-avoirs.md`, décision du 09/12/2026 ; `cahier/5`, L82) : l'écran du lien de paiement d'une facture émise, à concevoir et à faire accepter par l'éditeur (protocole, point 8) ; le lien ne propose que le restant dû et cesse quand la facture est soldée ; un devis ne se paie jamais en ligne ; le paiement s'enregistre au nom de l'établissement, sans vendeur, en mode « Paiement en ligne », avec l'événement du prestataire pour jeton ; la contestation devient une contre-passation faite par PILIQI. Rien ne se code avant l'image acceptée.
 
 **Contrôle final.**
 - `tables-en-service.json` est la liste de toutes les tables générées.
@@ -2919,9 +2990,9 @@ Les nombres de cette partie sont calculés par script, sur ce fichier et sur `ca
 | 2 | 11 | 12 | 23 | 3 | 11 (0) | `referentiel_naf` |
 | 3 | 3 | 2 | 1 | 0 | 3 (0) | `referentiel_motifs_exoneration`, `motifs_exoneration_societe`, `taux_tgca`, `reglages_tgca_societe` |
 | 4 | 4 | 7 | 10 | 1 | 13 (3) | — |
-| 5 | 11 | 19 | 40 | 18 | 25 (20) | — |
-| 6 | 19 | 30 | 61 | 17 | 51 (2) | — |
-| 7 | 8 | 12 | 24 | 8 | 13 (0) | `ventes_distance_annee` |
+| 5 | 12 | 21 | 44 | 27 | 30 (22) | — |
+| 6 | 19 | 33 | 63 | 19 | 52 (3) | — |
+| 7 | 10 | 15 | 30 | 11 | 20 (1) | `ventes_distance_annee` |
 | 8 | 0 | 0 | 0 | 0 | 0 (0) | `chantiers`, `retenues_garantie`, `tarifs_taxe_sejour`, `taxes_sejour`, `etats_taxe_sejour`, `contrats_location`, `depots_garantie`, `clotures_caisse_personnelles_depots` |
 | 9 | 4 | 7 | 8 | 1 | 1 (1) | — |
 | 10 | 9 | 21 | 25 | 29 | 21 (12) | `prorata_deduction`, `regularisations_prorata` |
@@ -2934,9 +3005,9 @@ Les nombres de cette partie sont calculés par script, sur ce fichier et sur `ca
 | 17 | 25 | 32 | 88 | 7 | 16 (2) | `honoraires_a_facturer` |
 | 18 | 22 | 25 | 71 | 2 | 12 (2) | — |
 | 19 | 0 | 0 | 0 | 0 | 0 (0) | — |
-| **Total** | **189** | **286** | **609** | **148** | **286 (95)** | **18** |
+| **Total** | **192** | **294** | **621** | **162** | **299 (99)** | **18** |
 
-189 tables de `cahier/2` sur 190 générées : `controles_livre_cabinet` passe en partie 18 au module 12. Les 1 329 règles de ces tables (286 unicités, 609 clés, 148 contrôles, 286 déclencheurs) ont chacune leur module, et chacune une ligne de `cahier/6`, plus celles des tables nouvelles et des déclencheurs nouveaux.
+192 tables de `cahier/2` sur 193 générées : `controles_livre_cabinet` passe en partie 18 au module 12. Les 1 376 règles de ces tables (294 unicités, 621 clés, 162 contrôles, 299 déclencheurs) ont chacune leur module, et chacune une ligne de `cahier/6`, plus celles des tables nouvelles et des déclencheurs nouveaux.
 
 ### 6.2 Corrections T1 (`CONTRADICTIONS.md`, partie 4)
 

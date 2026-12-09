@@ -7,6 +7,15 @@
 
 Les numéros (#…) sont ceux du suivi des tâches de la session qui a fait ce travail.
 
+## Changement du 9 décembre 2026 (décisions de l'éditeur)
+
+- La maquette ne sert plus qu'aux écrans, avec des données fictives fixes, pour que l'éditeur accepte leurs images.
+- La base dans le navigateur s'arrête au module 1 (socle), qui reste branché tel qu'il est ; les modules 2 à 26 du plan (`PLAN-BASE-DANS-LE-NAVIGATEUR.md`) ne se font pas.
+- Les tests de la base, les autres tests en navigateur, `cahier/6`, `cahier/7`, les cas de référence et les contrôles C1 à C14 et C16 à C18 sont arrêtés ; `maquette/run-all.sh` ne lance plus que la reconstruction (C0, C15) et trois tests en navigateur (routes, publique, contraste).
+- Les règles ne se recopient plus ici : elles sont dans `.claude/rules/` de la branche du code.
+- Le travail du plan comptable est mis de côté sur `claude/sauvegarde-modules-etapes`, sans fusion.
+- Ce qui suit décrit le chantier tel qu'il était avant ce changement.
+
 ## Ce qui est fait
 
 ### La maquette en général

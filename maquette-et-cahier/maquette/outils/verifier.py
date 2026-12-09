@@ -1,8 +1,11 @@
-"""Les contrôles de chaque construction de la maquette (plan, 1.16 : C0 à C18 ; C17, la reprise du code existant,
-cahier/8-reprise-du-code-existant/ et sa liste de référence figée ; C18, l'état des lieux des tests existants de PILIQI,
-cahier/7-tests-de-piliqi/tests-existants/0-index.md).
+"""Les contrôles de chaque construction de la maquette.
 
-build.py appelle verifier.verifier() avant d'écrire la page ; chaque contrôle rend la liste de ses échecs, chacun un
+Depuis les décisions de l'éditeur du 09/12/2026 (nouveau-piliqi.md de la branche du code), la maquette ne sert qu'aux
+écrans : build.py ne lance plus que C0 (les fichiers de la page) et C15 (sa taille). La base dans le navigateur reste
+telle qu'elle est, sans plus s'étendre ; C1 à C14 et C16 à C18 (base, règles recopiées, registre, cahier/6, cahier/7,
+reprise du code existant) restent ci-dessous tels qu'ils étaient au 09/12/2026, sans être lancés.
+
+Ce qui suit décrit ces contrôles tels qu'ils étaient : build.py appelait verifier.verifier() avant d'écrire la page ; chaque contrôle rend la liste de ses échecs, chacun un
 message qui dit quoi corriger. Les contrôles qui lisent la page chargée (tables, moteur, messages, gestes, référentiels,
 numéros, cas de refus) passent par outils/introspection.js, qui charge la base comme les tests Node ; les autres lisent
 les sources. Un contrôle qui n'a encore rien à contrôler le dit dans NOTES (build.py ne les imprime pas, run-all.sh
@@ -1781,21 +1784,11 @@ def c18_tests_repris(dossier_cahier7, existants, fiches):
 
 
 def verifier(maquette, html, publique=False):
-    """Lance C0 à C18 ; rend la liste des messages d'échec (vide quand tout passe). `NOTES` dit ce qui attend encore."""
+    """Lance C0 et C15, les seuls contrôles des écrans depuis le 09/12/2026 ; rend la liste des messages d'échec (vide
+    quand tout passe)."""
     c = chemins(maquette)
     del NOTES[:]
-    echecs = []
-    for controle in (c0_fichiers_de_la_page, c1_schema):
-        echecs += controle(c)
-    if echecs:
-        return echecs
-    try:
-        for controle in (c2_compte_des_tables, c3_tables_en_service, c4_declencheurs, c5_cascades, c6_messages, c7_lectures_directes, c7_mode_strict, c8_cles_de_s, c9_gestes, c10_lectures_permises, c11_correspondance, c12_refus_testes, c13_numeros, c14_referentiels, c16_cahier_des_tests, c17_reprise_du_code_existant, c18_tests_existants):
-            echecs += controle(c)
-    except RuntimeError as erreur:
-        echecs.append(f'Contrôles : {erreur}')
-    echecs += c15_taille(html)
-    return echecs
+    return c0_fichiers_de_la_page(c) + c15_taille(html)
 
 
 if __name__ == '__main__':

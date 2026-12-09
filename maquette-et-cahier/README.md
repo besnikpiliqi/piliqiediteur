@@ -9,24 +9,20 @@ Ce dossier sauvegarde tout le travail fait **en dehors du code de PILIQI** :
 
 Il sert de référence à la session qui construira ces écrans et ces tables dans le vrai PILIQI.
 
-## La méthode de travail (décisions de l'éditeur du 7 décembre 2026)
+## La méthode de travail (décisions de l'éditeur du 7 et du 9 décembre 2026)
 
-- Le nouveau PILIQI se conçoit d'abord ici, dans la maquette et le cahier, puis se code d'après eux, pour toujours : même après la mise en production, toute nouveauté passe d'abord par la maquette.
-- La maquette conçoit tout PILIQI, de A à Z, avec les étapes 1 à 14 de la feuille de route (`.claude/feuille-de-route.md`). Tout ce qu'elle montre suit les lois en vigueur, avec des données fictives aux formats réels ; SUPER PDP et les autres services extérieurs y sont simulés. Ce qu'elle ne peut pas montrer (isolation, concurrence, sécurité, signature de la caisse, étape 15) s'écrit dans le cahier et le plan.
-- Ses calculs écrivent un fichier de cas de référence (ventes, TVA ligne par ligne, totaux, clôtures, écritures comptables), que les tests de PILIQI rejouent au centime près.
-- La maquette est aussi la démonstration publique de PILIQI, ouverte à tout visiteur sans inscription, et remplace l'ancien site de démonstration. La démonstration publique se construit depuis la version de la maquette que réalise le code mis en production, sans les annotations de travail ni l'administration de l'éditeur ; la maquette de travail reste privée. Ses règles sont dans `.claude/rules/demonstration.md` de la branche du code.
-- On travaille directement dans cette branche, `claude/sauvegarde-maquette-cahier`. Chaque changement est commité et poussé.
-- Chaque changement de la maquette se reconstruit (`python3 maquette/demo/build.py`), passe la suite de la maquette (`maquette/run-all.sh`) et se republie au même lien (voir « Les versions publiées »).
-- Dans le même envoi, Claude écrit ce que le changement implique :
-  - les règles, dans `.claude/rules/` de la branche du code ;
-  - les tables et leur isolation, dans le dossier `cahier/2-base-de-donnees/` (un fichier par table, `0-index.md` pour les lister) ;
-  - la procédure de construction, dans `cahier/3-realisation.md` ;
-  - le tableau de correspondance entre chaque règle de la base, la réaction de la maquette et leurs tests, dans `cahier/6-correspondance-base-maquette.md` ;
-  - le plan de construction, dans `cahier/5-plan-de-construction.md`, dans l'ordre des lots ;
-  - ce que le site public devra dire (pages légales et pages de présentation), noté module par module dans `cahier/9-site-public/` et rédigé à l'étape 15 ;
-  - l'état du chantier, dans `ETAT.md`.
-- Aucun code de PILIQI ne s'écrit avant que l'éditeur dise « commence à créer le code ». Le code suit alors le plan noté, lot par lot, dans une branche de travail du code.
-- PILIQI part de son code existant (décision de l'éditeur du 8 décembre 2026) : ce qui suit la maquette se garde, avec ses tests ; ce qui diffère s'adapte ; ce qui manque s'ajoute ; seul l'ancien site de démonstration se retire. `cahier/8-reprise-du-code-existant/` dit ce que devient chaque fichier du code existant, et le contrôle C17 de chaque construction de la maquette vérifie qu'aucun n'y manque ni n'y figure deux fois.
+- Les écrans du nouveau PILIQI se conçoivent d'abord ici, dans la maquette, puis se codent d'après elle, pour toujours : même après la mise en production, tout écran nouveau passe d'abord par la maquette.
+- Depuis le 9 décembre 2026, la maquette ne sert qu'aux écrans, avec des données fictives fixes, pour que l'éditeur accepte leurs images (`.claude/rules/nouveau-piliqi.md` de la branche du code) :
+  - sa base dans le navigateur (`maquette/demo/base/`) reste telle qu'elle est, sans plus s'étendre ; ses tests (`maquette/tests/base/`), les autres tests en navigateur de `maquette/tests/`, le tableau de correspondance (`cahier/6`), le cahier des tests (`cahier/7`), les cas de référence et les contrôles C1 à C14 et C16 à C18 sont arrêtés et restent tels qu'ils étaient, sans être lancés ;
+  - les règles de PILIQI s'écrivent une seule fois, dans `.claude/rules/` de la branche du code `claude/saas-invoice-editor-architecture-q6eizh`. Les copies de `CLAUDE.md` et de `.claude/` à la racine de cette branche ne sont plus tenues à jour : ne jamais les lire comme des règles ;
+  - le travail du plan comptable sur la base de la maquette est mis de côté sur la branche `claude/sauvegarde-modules-etapes`, sans fusion ;
+  - chaque lot du code commence par l'étude des lois et des besoins de sa partie, et l'image de chaque écran nouveau passe à l'éditeur avant son code.
+- Tout ce que la maquette montre suit les lois en vigueur, avec des données fictives aux formats réels.
+- La maquette est aussi la démonstration publique de PILIQI, ouverte à tout visiteur sans inscription, et remplace l'ancien site de démonstration : des écrans où l'on clique, avec des données fictives fixes, sans vrais calculs. Elle se construit depuis la version de la maquette que réalise le code mis en production, sans les annotations de travail ni l'administration de l'éditeur ; la maquette de travail reste privée. Ses règles sont dans `.claude/rules/demonstration.md` de la branche du code.
+- On travaille directement dans cette branche, `claude/sauvegarde-maquette-cahier`. Chaque changement est commité et poussé ; il se reconstruit (`python3 maquette/demo/build.py`), passe les contrôles des écrans (`maquette/run-all.sh`) et se republie au même lien (voir « Les versions publiées »).
+- `cahier/2-base-de-donnees/` (un fichier par table), `cahier/5-plan-de-construction.md` et `cahier/8-reprise-du-code-existant/` restent des documents de travail pour les plans des lots du code, tels qu'ils sont, sans plus être tenus à jour ; ce qui fait foi est le code, les règles de la branche du code et les images acceptées. Ce que le site public devra dire se note dans `cahier/9-site-public/` et se rédige à l'étape 15.
+- Aucun code de PILIQI ne s'écrit avant que l'éditeur dise « commence à créer le code ». Le code suit alors le plan, lot par lot, dans une branche de travail du code.
+- PILIQI part de son code existant (décision de l'éditeur du 8 décembre 2026) : ce qui suit la maquette se garde, avec ses tests ; ce qui diffère s'adapte ; ce qui manque s'ajoute ; seul l'ancien site de démonstration se retire. `cahier/8-reprise-du-code-existant/` dit ce que devient chaque fichier du code existant.
 
 Ce dossier ne change aucun fichier de PILIQI. La branche `claude/sauvegarde-maquette-cahier` part de `claude/saas-invoice-editor-architecture-q6eizh` (commit `e5db4e81`) et n'ajoute que ce dossier.
 
@@ -98,9 +94,9 @@ Pour les voir, il faut ouvrir le doc publié.
 
 ## Ce qui fait foi
 
-1. Une réponse d'un professionnel écrite dans l'onglet 4 (« À faire vérifier ») passe avant tout le reste.
-2. Ensuite viennent le cahier (les fichiers de `cahier/`, onglets 1 à 3) et les règles de PILIQI ci-dessous.
-3. La maquette montre le comportement attendu, écran par écran. Si elle contredit le cahier, c'est le cahier qui a raison : il faut le signaler au propriétaire, sans trancher seul.
+1. Une réponse d'un professionnel écrite dans l'onglet « À faire vérifier par un professionnel » du document de pilotage passe avant tout le reste.
+2. Ensuite viennent le protocole de rigueur et les règles de PILIQI, dans `CLAUDE.md` et `.claude/rules/` de la branche du code (décisions du 9 décembre 2026) ; le cahier, qui n'est plus tenu à jour, ne prime sur aucune règle.
+3. Pour l'aspect d'un écran, son image acceptée et la maquette font foi. Une contradiction, ou un point qu'aucune règle ne tranche, se signale à l'éditeur, sans trancher seul.
 
 ## Construire dans le vrai PILIQI
 
@@ -164,14 +160,12 @@ Pour la tester, il faut Node, Playwright avec Chromium, Python 3 et `pdftotext` 
 maquette/run-all.sh
 ```
 
-Résultat attendu au 7 décembre 2026 :
+Résultat attendu au 9 décembre 2026 (seuls les contrôles des écrans se lancent) :
 
 - aucune ligne « ÉCHEC » ;
 - routes : 966 écrans ouverts sans erreur ;
-- parcours : 36 sur 36 ;
-- livre de police : 201 vérifications ;
-- occasion : 41 ;
-- comptabilité du cabinet : 65 ;
-- débordements : aucun.
+- publique : 64 vérifications ;
+- contraste : 48 vérifications ;
+- « TOUT EST VERT : reconstruction et 3 tests en navigateur ».
 
 Les captures d'écran faites pendant les tests vont dans `maquette/out/`, que git ignore.

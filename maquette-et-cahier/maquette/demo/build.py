@@ -17,8 +17,9 @@ serveur par son appel et serveur.appels() (une copie gelée du compteur) : le co
 window.__piliqi.compteur.remettre. window.__piliqi, l'accès des tests, n'existe qu'en mode test de la page de travail
 (demonstration.js). Les tests de la
 base (Node) chargent les mêmes fichiers un par un (tests/base/charger.js) et scellent le catalogue de même.
-Les contrôles C0 à C18 de outils/verifier.py tournent avant l'écriture : au premier échec, la construction s'arrête avec
-un message qui dit quoi corriger, et rien n'est écrit."""
+Les contrôles C0 et C15 de outils/verifier.py (les seuls depuis les décisions de l'éditeur du 09/12/2026 : la maquette
+ne sert qu'aux écrans) tournent avant l'écriture : au premier échec, la construction s'arrête avec un message qui dit
+quoi corriger, et rien n'est écrit."""
 import json
 import pathlib
 import re

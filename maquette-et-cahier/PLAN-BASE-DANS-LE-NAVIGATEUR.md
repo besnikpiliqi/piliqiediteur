@@ -963,6 +963,7 @@ Dix-neuf modules, chacun un lot autonome. Un module ne commence qu'une fois le p
 ### 2.0 Ce que fait chaque module, toujours
 
 **Avant le code.**
+0. Étude de complétude (décision de l'éditeur du 09/12/2026, `nouveau-piliqi.md`) : avant de brancher ses écrans, le module cherche ce qui manque à sa partie pour être complète, d'après les lois en vigueur (Légifrance, BOFiP, impots.gouv.fr, textes de la profession) et les besoins des professionnels qui s'en servent. Il écrit l'étude dans `en-cours/etude-module-NN.md` : chaque besoin, sa source, l'écran, le geste ou la table qui le porte aujourd'hui, ou « manque ». Chaque manque s'ajoute au module (tables dans `cahier/2`, gestes, écrans) ; l'image de chaque écran nouveau passe à l'éditeur avant son code. Pour la comptabilité (modules 10, 11, 16 et 17, et l'étape 5 de la société), l'étude suit la liste de `nouveau-piliqi.md`.
 1. Lire en entier les fichiers de `.claude/rules/` de son thème, le module de `cahier/1` et la section de `cahier/5` qu'il cite, puis les tables de `cahier/2` qu'il met en service.
 2. Nettoyer ces tables dans `cahier/2` (liste « Nettoyage » du module) :
    - colonnes, contraintes et déclencheurs à jour des décisions (études, T1) ;

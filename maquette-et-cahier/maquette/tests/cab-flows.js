@@ -101,7 +101,7 @@ const { chromium } = require('playwright');
     const [vus, tous] = await page.evaluate(async () => { await Pont.regarder('marc'); const a = liensOuverts().slice(); await Pont.regarder('claire'); return [a, liensActifs()]; });
     expect(vus.length > 0 && vus.length < tous.length, 'Marc voit ' + vus.length + ' client(s) sur ' + tous.length);
     await go('paul', C('collab'));
-    expect(/Accès refusé|403/.test(await main()), 'Paul : Collaborateurs refusé');
+    expect(/Cette page n’est pas ouverte à votre compte\./.test(await main()) && !/Accès refusé/.test(await main()), 'Paul : Collaborateurs, la page d’un écran non ouvert');
     await go('marc', C('clients'));
     const L = await page.evaluate(() => [...document.querySelectorAll('[data-client]')].map(x => x.dataset.client));
     expect(!L.includes('0655') && L.includes('0641'), 'Marc : liste limitée à son équipe : ' + L.join(','));

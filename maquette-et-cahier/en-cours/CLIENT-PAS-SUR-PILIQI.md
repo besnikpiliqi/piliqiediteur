@@ -45,7 +45,7 @@ Le fichier `client-pas-sur-piliqi.patch` (à appliquer depuis `maquette-et-cahie
 6. « Voir l'e-mail » : reprend `invitation-du-cabinet.blade.php`, avec la phrase sur les coordonnées déjà saisies.
 7. « Ouvrir le lien comme le client (démo) » : page hors connexion qui reprend la mise en page de `invitation.blade.php` : le cabinet qui invite, « Votre entreprise et vos coordonnées, saisies par votre cabinet » (lecture seule, avec le type d'activité choisi par le cabinet), les autorisations du cabinet, l'adresse e-mail de connexion, puis seulement « Votre mot de passe » et « Confirmez votre mot de passe ». Bouton « Activer mon compte » ; « Refuser l'invitation » à part. Activer : dossier `liee` (origine « Invitation du cabinet acceptée »), équipe de base confiée. Refuser : retour à `hors`.
 8. « Relancer » et « Retirer » ; « Inviter par SIREN » (écran Clients) : un SIREN suivi en `hors` devient une invitation liée à son dossier, pas une demande de rattachement.
-9. Tests : `tests/flows.js` et `tests/newcli.js` prennent `NLIST()[0]` pour le dossier créé ; avec le dossier de départ, prendre le dernier (`NLIST().slice(-1)[0]`). Ajouter un parcours : inviter, voir l'e-mail, activer, dossier relié.
+9. Tests : `tests/flows.js` et `outils/captures/newcli.js` prennent `NLIST()[0]` pour le dossier créé ; avec le dossier de départ, prendre le dernier (`NLIST().slice(-1)[0]`). Ajouter un parcours : inviter, voir l'e-mail, activer, dossier relié.
 10. Puis : reconstruire, lancer `run-all.sh`, republier la maquette (version 32), refaire les images (voir `ETAT.md`, point 11).
 
 ## Dans le cahier (doc publié)

@@ -191,6 +191,7 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 2 | Décisions de l'éditeur › Cabinets d'expertise comptable | Le jour où un cabinet de ce SIREN | `module-13-cabinets.md` ; `module-14-lectures-du-cabinet.md` | L46 ; L50 | action |
 | 2 | Décisions de l'éditeur › Cabinets d'expertise comptable | L'expert-comptable entre désormais par l'espace de son cabinet, | `module-13-cabinets.md` ; `module-14-lectures-du-cabinet.md` | L46 ; L50 | action |
 | 2 | Décisions de l'éditeur › Cabinets d'expertise comptable | Le propriétaire de la société qui désigne ce | `module-13-cabinets.md` ; `module-14-lectures-du-cabinet.md` | L48 ; L50 | action |
+| 2 | Décisions de l'éditeur › Cabinets d'expertise comptable | À ce rattachement, le dossier du client dans | `module-13-cabinets.md` ; `module-14-lectures-du-cabinet.md` ; `module-16-production-comptable-1.md` | L50 ; L53 | action |
 | 2 | Décisions de l'éditeur › Cabinets d'expertise comptable | Jusque-là, le cabinet n'apprend rien des sociétés qui | `module-13-cabinets.md` ; `module-14-lectures-du-cabinet.md` | L46 ; L50 | action |
 | 2 | Décisions de l'éditeur › Cabinets d'expertise comptable | La déclaration prend fin aussi, ses comptes retirés, | `module-13-cabinets.md` ; `module-14-lectures-du-cabinet.md` | L46 ; L50 | action |
 | 2 | Décisions de l'éditeur › Cabinets d'expertise comptable | Au plus 50 invitations et demandes de lien | `module-13-cabinets.md` | L48 | action |
@@ -500,6 +501,17 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 3 | Décisions de l'éditeur › Charges et TVA | Le droit est celui de voir la page, | `module-10-charges-et-tva.md` | L34 | action |
 | 2 | Décisions de l'éditeur › Charges et TVA | L'état de TVA officiel reste à l'étape 5. | — | — | aucun test : renvoi de l'état de TVA officiel à l'étape 5, sans règle propre ; la CA3 a ses lignes |
 
+## `comptabilite.md`
+
+| Niv. | Section | Extrait | Cahier des tests | Lots | Sorte |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Décisions de l'éditeur | PILIQI tient toute la comptabilité générale de chaque | `module-11-tableaux-de-bord.md` ; `module-16-production-comptable-1.md` ; `module-17-production-comptable-2.md` | L36 ; L37 | action |
+| 1 | Décisions de l'éditeur | Le FEC de la société se produit et | `module-11-tableaux-de-bord.md` ; `module-14-lectures-du-cabinet.md` | L37 ; L49 | action |
+| 1 | Décisions de l'éditeur | Le propriétaire choisit, depuis l'espace de sa société, | `module-11-tableaux-de-bord.md` ; `module-16-production-comptable-1.md` | L53 | action |
+| 2 | Décisions de l'éditeur › Le propriétaire choisit, depuis l'espace de … | « Tenue dans PILIQI », par défaut ; | `module-11-tableaux-de-bord.md` | L53 | action |
+| 2 | Décisions de l'éditeur › Le propriétaire choisit, depuis l'espace de … | « Tenue par mon cabinet », seulement quand | `module-11-tableaux-de-bord.md` ; `module-16-production-comptable-1.md` ; `module-17-production-comptable-2.md` | L53 | action |
+| 2 | Décisions de l'éditeur › Le propriétaire choisit, depuis l'espace de … | « Tenue hors de PILIQI par mon expert-comptable | `module-11-tableaux-de-bord.md` | L53 | action |
+
 ## `comptes-et-equipe.md`
 
 | Niv. | Section | Extrait | Cahier des tests | Lots | Sorte |
@@ -519,15 +531,20 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 3 | Décisions de l'éditeur › Comptes et équipe | Exception voulue, l'expert-comptable de la société : son | `module-02-inscription-et-connexion.md` | L07 | action |
 | 3 | Décisions de l'éditeur › Comptes et équipe | Une adresse e-mail s'enregistre et se compare en | `module-02-inscription-et-connexion.md` | L07 | action |
 | 3 | Décisions de l'éditeur › Comptes et équipe | Les essais de connexion manqués font attendre, jamais | `module-02-inscription-et-connexion.md` | L07 | action |
+| 3 | Décisions de l'éditeur › Comptes et équipe | Une seule réponse, qui ne révèle rien, pour | `module-02-inscription-et-connexion.md` | L07 ; L09 | action |
 | 3 | Décisions de l'éditeur › Comptes et équipe | À chaque connexion, la personne voit la date | `module-02-inscription-et-connexion.md` | L07 | action |
 | 3 | Décisions de l'éditeur › Comptes et équipe | « Se souvenir de moi » ne vaut | `module-02-inscription-et-connexion.md` | L07 | action |
-| 3 | Décisions de l'éditeur › Comptes et équipe | Double authentification : par une application d'authentification (codes | `module-02-inscription-et-connexion.md` | L07 | action, écran ou geste |
+| 3 | Décisions de l'éditeur › Comptes et équipe | Double authentification : par une application d'authentification, codes | `module-02-inscription-et-connexion.md` | L07 | action, écran ou geste |
 | 3 | Décisions de l'éditeur › Comptes et équipe | « Ne plus demander le code sur cet | `module-02-inscription-et-connexion.md` | L07 | action, écran ou geste |
 | 2 | Décisions de l'éditeur › Comptes et équipe | Profil : chacun change lui-même son nom, son | `module-02-inscription-et-connexion.md` | L07 | action |
 | 3 | Décisions de l'éditeur › Comptes et équipe | La nouvelle adresse de connexion du propriétaire, comme | `module-02-inscription-et-connexion.md` | L07 | action |
 | 3 | Décisions de l'éditeur › Comptes et équipe | Personne ne change le nom ni l'adresse d'un | `module-02-inscription-et-connexion.md` | L07 | action |
+| 3 | Décisions de l'éditeur › Comptes et équipe | Le profil montre en lecture les postes reconnus | `module-02-inscription-et-connexion.md` | L07 | action, écran ou geste |
+| 2 | Décisions de l'éditeur › Comptes et équipe | Liens envoyés par e-mail : chacun ne sert | `module-02-inscription-et-connexion.md` | L07 ; L09 | action |
 | 2 | Décisions de l'éditeur › Comptes et équipe | Mot de passe choisi par la personne une | `module-02-inscription-et-connexion.md` | L07 | action |
 | 2 | Décisions de l'éditeur › Comptes et équipe | Inscription d'une société : par un lien envoyé | `module-02-inscription-et-connexion.md` | L09 | action |
+| 3 | Décisions de l'éditeur › Comptes et équipe | La demande du lien porte deux cases non | `module-02-inscription-et-connexion.md` | L09 | action, écran ou geste |
+| 3 | Décisions de l'éditeur › Comptes et équipe | Avant le bouton qui crée la société, un | `module-02-inscription-et-connexion.md` | L09 | action, écran ou geste |
 | 3 | Décisions de l'éditeur › Comptes et équipe | Une société invitée par un cabinet d'expertise comptable | `module-02-inscription-et-connexion.md` | L09 | action |
 | 3 | Décisions de l'éditeur › Comptes et équipe | Après ce lien, le propriétaire arrive dans l'espace | `module-02-inscription-et-connexion.md` | L09 | action, écran ou geste |
 | 2 | Décisions de l'éditeur › Comptes et équipe | Propriétaire : une société a un seul propriétaire, | `module-01-socle.md` | L04 | action |
@@ -542,6 +559,7 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 3 | Décisions de l'éditeur › Comptes et équipe | Il ne nomme et ne retire les responsables | `module-01-socle.md` | L04 ; L12 | action |
 | 4 | Décisions de l'éditeur › Comptes et équipe | Le propriétaire est prévenu de chaque compte qu'il | `module-01-socle.md` | L04 ; L12 | action |
 | 4 | Décisions de l'éditeur › Comptes et équipe | Sa nomination prend effet aussitôt ; le propriétaire | `module-01-socle.md` | L04 ; L12 | action |
+| 3 | Décisions de l'éditeur › Comptes et équipe | Autorisé à gérer les établissements, il modifie le | `module-01-socle.md` | L04 ; L12 | action |
 | 3 | Décisions de l'éditeur › Comptes et équipe | Autorisé à créer les établissements (avec l'accès à | `module-01-socle.md` | L04 ; L12 | action |
 | 3 | Décisions de l'éditeur › Comptes et équipe | Il ne suspend, ne réactive ni ne rétrograde | `module-01-socle.md` | L04 ; L12 | action |
 | 2 | Décisions de l'éditeur › Comptes et équipe | Expert-comptable de la société : seul le propriétaire | `module-14-lectures-du-cabinet.md` | L50 | action |
@@ -798,6 +816,9 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 2 | Décisions de l'éditeur › Écrans | Une liste d'une fiche s'affiche en un seul | `module-26-ecrans-communs.md` | L86 | écran ou geste |
 | 2 | Décisions de l'éditeur › Écrans | Une fenêtre de sélection en plein écran (« | `module-26-ecrans-communs.md` | L86 | écran ou geste |
 | 2 | Décisions de l'éditeur › Écrans | Une fenêtre qui porte un formulaire de gestes | `module-01-socle.md` ; `module-26-ecrans-communs.md` | L12 ; L86 | écran ou geste |
+| 2 | Décisions de l'éditeur › Écrans | Chaque page publique (inscription, connexion, mot de passe | `module-02-inscription-et-connexion.md` | L07 ; L09 | action, écran ou geste |
+| 2 | Décisions de l'éditeur › Écrans | Toute fenêtre de tous les écrans se mène | `module-26-ecrans-communs.md` | L12 ; L86 | écran ou geste |
+| 2 | Décisions de l'éditeur › Écrans | Un écran relit la fiche qu'il montre, par | `module-26-ecrans-communs.md` | L12 ; L86 | action, écran ou geste |
 | 2 | Décisions de l'éditeur › Écrans | Un choix entre options (ronds ou cases) s'écrit | `module-01-socle.md` ; `module-26-ecrans-communs.md` | L11 ; L12 ; L86 | écran ou geste |
 | 2 | Décisions de l'éditeur › Écrans | Une notification de la cloche arrivée pendant qu'une | `module-01-socle.md` ; `module-26-ecrans-communs.md` | L08 ; L86 | écran ou geste |
 | 3 | Décisions de l'éditeur › Écrans | la carte glisse depuis le bord droit, en | `module-01-socle.md` ; `module-26-ecrans-communs.md` | L08 ; L86 | écran ou geste |
@@ -1013,6 +1034,7 @@ cette entrée cite le test en retour dans son champ « Tests existants repris »
 | 3 | Produit › Seules lectures permises hors de l'établissement … | pour inscrire l'événement 130 au journal des événements | `module-13-cabinets.md` ; `module-14-lectures-du-cabinet.md` | L49 | action |
 | 3 | Produit › Seules lectures permises hors de l'établissement … | pour adresser la demande de rattachement d'un cabinet | `module-13-cabinets.md` | L48 | action |
 | 3 | Produit › Seules lectures permises hors de l'établissement … | pour les rendre caduques, les invitations ouvertes d'autres | `module-13-cabinets.md` | L48 | action |
+| 3 | Produit › Seules lectures permises hors de l'établissement … | au rattachement d'une déclaration à son cabinet, d'elle-même | `module-14-lectures-du-cabinet.md` ; `module-16-production-comptable-1.md` | L50 ; L53 | action |
 | 3 | Produit › Seules lectures permises hors de l'établissement … | à la fin d'un lien décidée du côté | `module-13-cabinets.md` ; `module-15-echanges-et-mon-cabinet.md` | L48 ; L70 | action |
 | 3 | Produit › Seules lectures permises hors de l'établissement … | à la révocation d'un cabinet par l'éditeur ou | `module-13-cabinets.md` | L46 ; L48 | action |
 | 2 | Produit › Seules lectures permises hors de l'établissement … | Éditeur : l'examen exceptionnel d'un SIREN. | `module-25-administration-de-l-editeur.md` | L84 | action |

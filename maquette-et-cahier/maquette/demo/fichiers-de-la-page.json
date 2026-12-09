@@ -24,6 +24,7 @@
     "base/declencheurs/p16.js",
     "base/moteur.js",
     "base/horloge.js",
+    "base/recherche.js",
     "base/referentiels.js",
     "base/session.js",
     "base/lire.js",

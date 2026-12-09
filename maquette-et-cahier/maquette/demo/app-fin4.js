@@ -34,7 +34,6 @@ const DIRX = [
   { siren: '666 777 883', nom: 'D. Lemaire, loueur en meublé', court: 'D. Lemaire · LMNP', forme: 'Entreprise individuelle · loueur en meublé non professionnel', ape: '68.20A · Location de logements', adr: '12 rue des Remparts, Annecy', cre: '2023-01-09', dir: 'D. Lemaire', q: 'loueur en meublé', ty: 'lmnp', ca: 2160000, eff: 0, orig: 'reprise', act: 'Deux studios meublés loués à l’année' },
   { siren: '777 888 991', nom: 'SASU Nova Conseil', court: 'Nova Conseil', forme: 'SASU au capital de 1 000 €', ape: '70.22Z · Conseil pour les affaires et autres conseils de gestion', adr: '30 avenue de la Gare, Lyon 2e', cre: '2027-11-22', dir: 'K. Laurent', q: 'président', ty: 'is', ca: 12000000, eff: 0, orig: 'creation', act: 'Conseil en organisation · société créée en novembre 2027' },
 ];
-const normTx = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 
 /* ------------------------------------------------------------------ dossiers créés dans la démo */
 const NLIST = () => Object.keys(S.newd || {});
@@ -146,9 +145,9 @@ function ncFill(x) {
 }
 A.ncpick = affichage(ds => ncFill(DIRX[+ds.i]));
 A.ncfind = affichage(() => {
-  const f = $('#f-newcli'), q = normTx(f.elements.q.value).replace(/\s/g, '');
+  const f = $('#f-newcli'), q = pnorm(f.elements.q.value).replace(/\s/g, '');
   if (!q) return toast('Saisissez un SIREN ou un nom.', 'warn');
-  const x = DIRX.find(e => e.siren.replace(/\s/g, '').includes(q) || normTx(e.nom).replace(/\s/g, '').includes(q));
+  const x = DIRX.find(e => e.siren.replace(/\s/g, '').includes(q) || pnorm(e.nom).replace(/\s/g, '').includes(q));
   if (!x) return toast('Aucune entreprise trouvée dans l’annuaire de démonstration : complétez les champs à la main.', 'warn');
   ncFill(x);
 });

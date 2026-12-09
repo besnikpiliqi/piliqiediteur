@@ -1907,6 +1907,123 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 09/12/2026 (second contrôle de la correction 3 du module 1). Maquette à mettre à jour (création et fiche d'un établissement en diffusion partielle) ; réponse en attente.
 
+## R6 · Inscription en ligne : conditions générales, récapitulatif, accusé de réception, informations
+
+**Question.** Que doit montrer et garder l'inscription d'une société, contrat conclu en ligne entre professionnels ?
+
+**Décision de Claude.** Deux cases non cochées et obligatoires (conditions générales acceptées ; « Je déclare agir pour cette entreprise »), un récapitulatif corrigeable avant le bouton qui crée la société, un e-mail d'accusé de réception aussitôt après, une information courte sur les données personnelles, et les mentions légales en pied de chaque page publique.
+
+**Pourquoi**
+
+- Un contrat conclu par voie électronique demande l'information avant la commande, la vérification et la correction avant la confirmation, et un accusé de réception sans délai injustifié (Code civil, art. 1127-1 à 1127-3). Entre professionnels, l'art. 1127-3 permet d'y déroger ; PILIQI le respecte quand même, à coût nul.
+- Les données collectées auprès de la personne demandent l'information de l'art. 13 du RGPD ; celles lues au répertoire Sirene, celle de l'art. 14.
+- L'éditeur d'un service en ligne s'identifie sur le site (loi n° 2004-575 du 21 juin 2004, art. 6, modifiée par la loi n° 2024-449 du 21 mai 2024).
+- « Je déclare agir pour cette entreprise » n'est qu'une déclaration : la preuve de la qualité reste le courrier recommandé adressé au siège.
+
+**Ce que PILIQI fait**
+
+1. La demande du lien d'inscription porte les deux cases, non cochées ; sans elles, rien n'est créé. PILIQI garde la version des conditions acceptée, l'instant (UTC), la société et la personne.
+2. Au-dessus du bouton, une information courte (responsable du traitement, finalités, base légale, durées, droits, contact) renvoie à la politique de confidentialité.
+3. Avant le bouton qui crée la société, un récapitulatif permet de revoir et de corriger chaque donnée ; aussitôt après, un e-mail accuse réception (société créée, courrier parti, lien de la page « Vérification »).
+4. Chaque page publique porte en pied : Mentions légales, Politique de confidentialité, Conditions générales d'utilisation, Aide.
+5. Règles : `comptes-et-equipe.md` (« Inscription d'une société »), `ecrans.md` (« Chaque page publique… »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Le texte des art. 1127-1 et 1127-3 du Code civil est à relire sur Légifrance (refus de lecture le 09/12/2026) ; l'art. 1127-2 est confirmé.
+- La liste exacte des mentions de l'art. 6 de la loi de 2004, dans sa version modifiée par la loi SREN, est à relire sur Légifrance.
+
+**Questions au professionnel**
+
+- L'accusé de réception par e-mail après la création de la société suffit-il ?
+- Les mentions légales prévues (identité de l'éditeur, hébergeur, contact) sont-elles complètes ?
+
+**État.** Décision prise le 09/12/2026 (écrans du module 2 acceptés) ; maquette à mettre à jour (module 2) ; réponse en attente.
+
+## R7 · Mot de passe et essais manqués
+
+**Question.** Les règles du mot de passe de PILIQI (8 caractères, ni l'identifiant, ni un caractère répété, ni une suite de chiffres) et l'attente après des essais manqués suffisent-elles à la recommandation de la CNIL ?
+
+**Décision de Claude.** Non : PILIQI applique le cas n° 2 de la recommandation (restriction d'accès), en ajoutant « trois des quatre sortes de caractères » et une attente exponentielle chiffrée.
+
+**Pourquoi**
+
+- Avec une restriction d'accès, la CNIL demande l'équivalent de 50 bits d'entropie, dont le premier exemple est 8 caractères au moins de trois des quatre sortes (majuscules, minuscules, chiffres, caractères spéciaux) ; sans restriction, 80 bits (délibération n° 2022-100 du 21 juillet 2022, § 41 à 44).
+- La restriction peut être une temporisation exponentielle de plus d'une minute après cinq échecs, avec 25 essais au plus par 24 heures (§ 43 et 44) ; un blocage définitif permettrait à un tiers d'empêcher le propriétaire de se connecter.
+
+**Ce que PILIQI fait**
+
+1. Un mot de passe choisi compte 8 caractères au moins, dont trois au moins des quatre sortes, en plus des règles existantes ; un message du catalogue refuse les autres.
+2. Le premier mot de passe d'un membre (son identifiant) ne sert que depuis un poste reconnu de l'établissement (règle existante) : la restriction d'accès y est plus forte.
+3. Après cinq essais manqués, deux minutes d'attente, qui doublent à chaque nouvelle série de cinq ; au plus 25 essais par 24 heures ; jamais de blocage définitif, jamais sur un poste où le compte s'est déjà connecté. Le code de l'application d'authentification suit le même régime ; le code du courrier garde son plafond.
+4. Règle : `comptes-et-equipe.md` (« Mot de passe choisi… », « Les essais de connexion manqués… »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- La recommandation n'est pas une obligation ; PILIQI la suit parce qu'elle sert de référence en cas de contrôle.
+
+**Questions au professionnel**
+
+- Le cas n° 2, avec cette attente, convient-il à un logiciel de facturation et de caisse ?
+
+**État.** Décision prise le 09/12/2026 ; maquette à mettre à jour (module 2) ; réponse en attente.
+
+## R8 · Double authentification et appareil retenu
+
+**Question.** Comment mettre en œuvre la double authentification, et le témoin qui retient un appareil pendant 30 jours demande-t-il un consentement ?
+
+**Décision de Claude.** Codes TOTP, codes de secours hachés ; le témoin de l'appareil retenu est un témoin d'authentification, exempté de consentement, posé seulement à la demande de la personne.
+
+**Pourquoi**
+
+- La norme TOTP (RFC 6238) donne des codes à six chiffres valables 30 secondes ; la CNIL recommande l'authentification multifacteur (délibération n° 2025-019 du 20 mars 2025) ; ANSSI, recommandations relatives à l'authentification multifacteur et aux mots de passe (2021).
+- Un traceur strictement nécessaire au service demandé, dont l'authentification et la sécurité, est exempté de consentement (loi n° 78-17 du 6 janvier 1978, art. 82 ; CNIL, lignes directrices « cookies et autres traceurs », délibération n° 2020-091 modifiée).
+
+**Ce que PILIQI fait**
+
+1. Codes à six chiffres valables 30 secondes ; dix codes de secours à usage unique, montrés une seule fois et enregistrés hachés ; mise en service confirmée par un premier code ; désactivation avec le mot de passe, là où elle n'est pas obligatoire.
+2. « Ne plus demander le code sur cet appareil pendant 30 jours » : case non cochée, appareil personnel seulement, retrait depuis le profil ; la page dit que le témoin ne sert qu'à cela ; aucun bandeau de consentement.
+3. Règle : `comptes-et-equipe.md` (« Double authentification », « Ne plus demander le code… »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Les numéros des délibérations de la CNIL de 2025 sont à confirmer sur Légifrance.
+
+**Questions au professionnel**
+
+- Aucune.
+
+**État.** Décision prise le 09/12/2026 ; maquette à mettre à jour (module 2) ; réponse en attente.
+
+## R9 · Réponse unique, durée des liens et pièces déposées
+
+**Question.** Que doivent répondre les refus de connexion, de code et de lien, combien de temps vivent les liens envoyés par e-mail, et que garder des pièces déposées quand le courrier n'a pas abouti ?
+
+**Décision de Claude.** Une seule réponse, qui ne révèle rien ; des liens à usage unique et de courte durée ; des pièces limitées, chiffrées et effacées vite.
+
+**Pourquoi**
+
+- Des messages distincts laisseraient deviner qu'un compte, une adresse ou un SIREN existe (OWASP, Authentication Cheat Sheet et Forgot Password Cheat Sheet ; `isolation-et-lectures.md`).
+- Un jeton envoyé par e-mail doit être aléatoire, à usage unique et de courte durée (OWASP, Forgot Password Cheat Sheet).
+- Les données collectées sont limitées au nécessaire et gardées le temps de leur finalité (RGPD, art. 5-1-c et 5-1-e ; CNIL, fiche « Les durées de conservation » et recommandations sur la copie de pièce d'identité).
+
+**Ce que PILIQI fait**
+
+1. Une seule réponse pour toute erreur de connexion, pour tout code du courrier refusé et pour tout lien refusé ; « Mot de passe oublié » et la demande d'inscription répondent de même que l'adresse ou le SIREN existe ou non, hors le refus du SIREN déjà pris.
+2. Liens à usage unique : inscription, nouvelle adresse et transmission, 24 heures ; premier mot de passe d'un expert-comptable de la société, 7 jours ; « Mot de passe oublié », 60 minutes, une demande par minute au plus.
+3. Pièces déposées quand le courrier n'a pas abouti : un extrait Kbis ou du registre national des entreprises de moins de trois mois et une pièce d'identité du représentant légal, chiffrés, effacés dès la décision de l'éditeur et au plus tard 30 jours après leur dépôt ; la page dit à quoi ils servent et quand ils s'effacent.
+4. Règles : `comptes-et-equipe.md` (« Une seule réponse… », « Liens envoyés par e-mail »), `societe-et-etablissements.md` (« Un seul nouveau courrier peut être demandé… »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Les trois mois de l'extrait sont l'usage de PILIQI existant, non un texte.
+
+**Questions au professionnel**
+
+- Une durée plus courte que 30 jours pour les pièces déposées est-elle attendue ?
+
+**État.** Décision prise le 09/12/2026 ; maquette à mettre à jour (module 2) ; réponse en attente.
+
 ## ST1 · Casse, perte, vol et manquants d'inventaire
 
 **Question.** Quand le stock d'un établissement diminue sans vente (casse, perte, vol, manquant constaté à l'inventaire), que devient la TVA déduite à l'achat, sur quelle base se reverse-t-elle, et que fait PILIQI pour l'inventaire de l'entreprise ?
@@ -2273,6 +2390,10 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R3 | Clôtures du mois et de l'exercice, grands totaux | Clôture signée de chaque mois et de chaque exercice ; grands totaux perpétuels, chacun à part | `caisse-et-clotures.md` | Décision prise le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R4 | CA3 déposées hors de PILIQI | Une société sans cabinet lié, un cabinet pour sa propre TVA compris, note chaque CA3 déposée, qui ancre la chaîne du crédit | `charges-et-tva.md`, `tva-exigible-et-regimes.md` | Décision prise le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R5 | Adresse d'un établissement en diffusion partielle | Voie et code postal obligatoires à la création et sur la fiche, le complément facultatif ; le recommandé part à l'adresse du registre national des entreprises | `societe-et-etablissements.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| R6 | Inscription en ligne | Conditions générales et « Je déclare agir pour cette entreprise » non cochées et obligatoires, récapitulatif corrigeable, accusé de réception par e-mail, information sur les données, mentions légales en pied des pages publiques | `comptes-et-equipe.md`, `ecrans.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| R7 | Mot de passe et essais manqués | 8 caractères dont trois des quatre sortes ; deux minutes après cinq essais manqués, doublées à chaque série, 25 essais par 24 heures au plus, jamais de blocage définitif | `comptes-et-equipe.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| R8 | Double authentification et appareil retenu | TOTP, dix codes de secours hachés ; témoin de l'appareil retenu exempté de consentement, posé à la demande | `comptes-et-equipe.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| R9 | Réponse unique, liens et pièces déposées | Une seule réponse pour tout refus de connexion, de code ou de lien ; liens à usage unique (24 heures, 7 jours, 60 minutes) ; pièces limitées, chiffrées, effacées au plus tard 30 jours après leur dépôt | `comptes-et-equipe.md`, `societe-et-etablissements.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | ST1 | Casse, perte, vol et manquants d'inventaire | TVA réellement déduite reversée (moyenne pondérée comme le coût moyen), sauf destruction justifiée, vol avec plainte et démarque inconnue d'un commerce de détail ; fiche numérotée avec son motif ; rappel de l'inventaire annuel | `achats-et-stock.md`, `charges-et-tva.md` | Décision prise le 09/12/2026, corrigée le même jour ; maquette à mettre à jour ; réponse en attente |
 | DP1 | Export et anonymisation d'un client | La société répond dans le mois ; export du seul établissement ; anonymisation de la fiche, refusée tant qu'une facture est due, documents émis intacts | `catalogue.md`, `caisse-et-clotures.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | DP2 | Durée de conservation des fiches clients | Aucune purge automatique ; alerte d'une fiche sans document depuis trois ans | `catalogue.md`, `caisse-et-clotures.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |

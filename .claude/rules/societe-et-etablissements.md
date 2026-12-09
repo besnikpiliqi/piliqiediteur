@@ -100,7 +100,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - Une association que le registre national des entreprises ne connaît pas reçoit ce courrier au nom de son représentant, à l'adresse lue au répertoire Sirene.
     - Elle porte un code unique, à usage unique, valable 30 jours, et un QR code qui ouvre la page où le saisir.
     - Un courrier ne part qu'après la confirmation de l'adresse, une seule fois par SIREN tant qu'une inscription attend, pour une entreprise active, dans la limite d'inscriptions permise par adresse IP.
-    - Un seul nouveau courrier peut être demandé, au plus tôt 15 jours après le premier, le premier code ne valant plus ; ensuite, l'éditeur traite le cas à la main, sur pièces déposées dans l'application et effacées dès sa décision.
+    - Un seul nouveau courrier peut être demandé, au plus tôt 15 jours après le premier, le premier code ne valant plus ; ensuite, l'éditeur traite le cas à la main, sur pièces déposées dans l'application (un extrait Kbis ou du registre national des entreprises de moins de trois mois et une pièce d'identité du représentant légal, chiffrés), effacées dès sa décision et au plus tard 30 jours après leur dépôt.
     - Vers une adresse de Saint-Pierre-et-Miquelon, que la lettre recommandée en ligne de La Poste ne dessert pas, PILIQI tente l'envoi par l'interface ; si elle le refuse, la procédure de l'éditeur envoie la lettre recommandée au guichet (décision du 08/12/2026).
   - Validation :
     - Saisir le code valide la société qui s'inscrit elle-même : c'est la seule preuve pour elle, sans prestataire de vérification d'identité, sans accord d'un dirigeant, sans pièces ni connexion à la plateforme agréée.

@@ -672,6 +672,18 @@ MARQUES_D_UN_ECOUTEUR = MARQUES + ('aiguillage(',)
 ECRITURE_DANS_S = re.compile(r'(?<![\w$.])(?:delete\s+)?S(?:\s*\.\s*[A-Za-z_$][\w$]*|\s*\[[^\]]*\])*\s*(?:=(?!=)|\+=|-=|\*=|/=|\+\+|--|\.\s*(?:push|splice|pop|shift|unshift|sort|reverse|fill)\s*\()')
 ECOUTEUR_EN_PROPRIETE = re.compile(r'\.\s*on(?:click|dblclick|change|input|submit|reset|key(?:down|up|press)|pointer[a-z]+|mouse[a-z]+|touch[a-z]+|drag[a-z]*|drop|focus(?:in|out)?|blur|scroll|resize|load|unload|pagehide|pageshow|beforeunload|visibilitychange|message|hashchange|popstate)\s*=(?!=)')
 
+# Un gestionnaire posé en attribut d'une balise d'un gabarit HTML (onsubmit="…", onclick='…') : il échappe à ecouter, donc
+# à toute marque ; seuls les écouteurs de ecouter(cible, événement, gestionnaire marqué) sont permis (M4 de la revue).
+ECOUTEUR_EN_LIGNE = re.compile(r'<[A-Za-z][^<>`]*?\s(on[a-z]{3,})\s*=\s*["\']')
+
+
+def sans_commentaires(texte):
+    """Le même texte, de même longueur et mêmes sauts de ligne, avec chaque commentaire (/* … */ et // …) à blanc ; les
+    chaînes et les gabarits restent, pour y lire les balises HTML."""
+    def blanchir(trouve):
+        return ''.join(c if c == '\n' else ' ' for c in trouve.group(0))
+    return re.sub(r'/\*.*?\*/|(?<![:\w])//[^\n]*', blanchir, texte, flags=re.DOTALL)
+
 
 def corps_entre_parentheses(texte, ouverture):
     """Le texte de la parenthèse ouverte à l'index `ouverture` (de `(` à son `)` appariée), sur un texte déjà mis à blanc."""
@@ -731,6 +743,9 @@ def c9_ecouteurs(c):
                 echecs.append(f'C9 : {chemin.name}:{numero_de_ligne(propre, trouve.start())} branche un écouteur par addEventListener ; le brancher par ecouter(cible, evenement, gestionnaire marqué)')
         for trouve in ECOUTEUR_EN_PROPRIETE.finditer(propre):
             echecs.append(f'C9 : {chemin.name}:{numero_de_ligne(propre, trouve.start())} pose un gestionnaire en propriété on… ; le brancher par ecouter(cible, evenement, gestionnaire marqué)')
+        brut = sans_commentaires(lire(chemin))
+        for trouve in ECOUTEUR_EN_LIGNE.finditer(brut):
+            echecs.append(f'C9 : {chemin.name}:{numero_de_ligne(brut, trouve.start(1))} pose un gestionnaire en attribut {trouve.group(1)}= dans un gabarit HTML ; le brancher par ecouter(cible, evenement, gestionnaire marqué)')
         for trouve in re.finditer(r'(?<![\w$.])ecouter\s*\(', propre):
             if re.search(r'function\s+$', propre[max(0, trouve.start() - 12):trouve.start()]):
                 continue

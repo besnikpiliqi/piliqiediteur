@@ -81,7 +81,7 @@ const { chromium } = require('playwright');
     await go('shaddad', STOCK_LP); await click('[data-a="lpsel"][data-g="VIN"]');
     await page.uncheck('[data-c="lpvend"][data-p="tgirard"]'); await page.waitForTimeout(120);
     await go('tgirard', { v: 'm', g: 'VIN', t: 'police' });
-    t(!(await has('main [data-a="lpnew"]')) && /Accès refusé/.test(await page.evaluate(() => document.querySelector('main h1').textContent)), 'autorisation retirée : plus de livre ni de Nouveau rachat');
+    t(!(await has('main [data-a="lpnew"]')) && await page.evaluate(() => document.querySelector('main [data-page="pas-ouverte"] h1').textContent === Messages.texte('page.pas_ouverte', {})), 'autorisation retirée : plus de livre ni de Nouveau rachat');
     const menu = await page.evaluate(() => [...document.querySelectorAll('.nl')].map(x => x.textContent).join('|'));
     t(!/Livre de police/.test(menu), 'autorisation retirée : plus de Livre de police au menu');
   });

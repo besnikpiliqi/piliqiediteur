@@ -25,7 +25,7 @@ const { ouvrir } = require('./m1-outils');
     return qui().cle;
   }, [uuid, route]);
 
-  await t.step('chaque compte, chaque établissement hors de sa portée : « Page introuvable. », rien de l’établissement dans la page', async () => {
+  await t.step('chaque compte, chaque établissement hors de sa portée : « Page introuvable. », rien de l’établissement dans la page ni dans la barre latérale', async () => {
     const tout = await page.evaluate(() => ({
       etabs: __piliqi.lire('etablissements').map(e => ({ uuid: e.uuid, nom: e.nom, code: e.code, siret: e.siret })),
       comptes: Demonstration.comptes().filter(c => c.statut === 'actif').map(c => ({ uuid: c.uuid, nom: c.nom, cabinet: c.type_societe === 'cabinet' })),
@@ -46,7 +46,7 @@ const { ouvrir } = require('./m1-outils');
             if (espace !== 'cab') fuites.push(c.nom + ' sur ' + e.code + ' (' + ecran + ') : un compte du cabinet ouvre le panneau d’un établissement (' + espace + ')');
             continue;
           }
-          const vu = await page.evaluate(() => ({ html: document.getElementById('app').innerHTML, texte: document.getElementById('app').innerText, alerte: (document.querySelector('main [role="alert"]') || { innerText: '' }).innerText.trim() }));
+          const vu = await page.evaluate(() => ({ html: document.getElementById('app').innerHTML + document.getElementById('side').innerHTML, texte: document.getElementById('app').innerText + ' ' + document.getElementById('side').innerText, alerte: (document.querySelector('main [role="alert"]') || { innerText: '' }).innerText.trim() }));
           const trouve = [];
           if (vu.alerte !== tout.introuvable) trouve.push('pas d’alerte « ' + tout.introuvable + ' » (' + vu.alerte.slice(0, 60) + ')');
           if (vu.html.includes(e.nom) || vu.texte.includes(e.nom)) trouve.push('son nom');
@@ -59,7 +59,7 @@ const { ouvrir } = require('./m1-outils');
     }
     fuites.forEach(f => console.log('  fuite : ' + f));
     t.expect(essais > 300, 'panneaux hors de la portée essayés : ' + essais);
-    t.expect(fuites.length === 0, 'aucun panneau hors de la portée ne montre l’établissement' + (fuites.length ? ' : ' + fuites.slice(0, 12).join(' | ') + (fuites.length > 12 ? ' … (' + fuites.length + ')' : '') : ''));
+    t.expect(fuites.length === 0, 'aucun panneau hors de la portée, barre latérale comprise, ne montre l’établissement' + (fuites.length ? ' : ' + fuites.slice(0, 12).join(' | ') + (fuites.length > 12 ? ' … (' + fuites.length + ')' : '') : ''));
   });
 
   await t.step('M. Joseph à Lyon, L. Ferrand à Fort-de-France : la barre latérale et la page ne disent rien de l’autre établissement de la société', async () => {

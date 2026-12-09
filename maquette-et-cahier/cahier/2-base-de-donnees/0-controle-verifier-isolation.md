@@ -105,7 +105,7 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `transmissions_pdp` | ETABLISSEMENT | 0 |
 | `evenements_transmission_pdp` | DERIVEE | 0 |
 | `types_de_charge_de_la_societe` | SOCIETE | 0 |
-| `charges` | SOCIETE | 6 |
+| `charges` | SOCIETE | 7 |
 | `lignes_de_charge` | SOCIETE | 2 |
 | `pieces_de_charge` | SOCIETE | 3 |
 | `credits_de_tva` | SOCIETE | 4 |
@@ -236,6 +236,7 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `attestations_editeur` | ETABLISSEMENT | 3 |
 | `plans_abonnement` | GLOBALE | 4 |
 | `periodes_abonnement` | SOCIETE | 4 |
+| `suspensions_societe` | SOCIETE | 3 |
 | `series_factures_editeur` | GLOBALE | 3 |
 | `factures_editeur` | SOCIETE | 4 |
 | `lignes_facture_editeur` | SOCIETE | 4 |
@@ -310,7 +311,7 @@ Les contrôles de cette section sont dans « ## Contrôle de la nuit » du fichi
 
 ## Chaînes
 
-Les contrôles de cette section sont dans « ## Contrôle de la nuit » du fichier de chaque table, sous le commentaire `-- Chaînes` : `enregistrements_fiscaux`, `tetes_registre_fiscal`, `tetes_journal_audit`, `ecritures`, `ecritures_societe`, `ca3_societe`.
+Les contrôles de cette section sont dans « ## Contrôle de la nuit » du fichier de chaque table, sous le commentaire `-- Chaînes` : `enregistrements_fiscaux`, `tetes_registre_fiscal`, `tetes_journal_audit`, `ecritures`, `ecritures_societe`, `ca3_societe`, `suspensions_societe`.
 
 ## Lien et pont
 

@@ -1,7 +1,7 @@
 /* Schéma de la base de la maquette, généré par maquette/outils/generer_schema.py depuis cahier/2-base-de-donnees/.
    Ne pas modifier à la main : changer cahier/2, relancer le script et relire le diff (plan, 1.3 ; contrôle C1). */
 const SCHEMA = Object.freeze({
-  version: 'aac3db7966e6aafcce21b838ea7f722ebbc8eb06bab810ef5c9bfbaea2cd3080',
+  version: '851b6ee3588d0a1bce6b0a99584c12139a983936bc2fea1a515fa7c0511ad936',
   tables: {
     actions_traitees: {
       partie: 6,
@@ -741,9 +741,13 @@ const SCHEMA = Object.freeze({
         accuse_empreinte: { type: 'char', longueur: 64, nul: false, defaut: null },
         remplace_id: { type: 'bigint', nul: true, defaut: null },
         motif: { type: 'text', nul: true, defaut: null },
-        saisi_par: { type: 'bigint', nul: false, defaut: null },
-        saisi_par_nom: { type: 'varchar', longueur: 255, nul: false, defaut: null },
-        saisi_comme: { type: 'varchar', longueur: 20, nul: false, defaut: null },
+        saisi_par: { type: 'bigint', nul: true, defaut: null },
+        saisi_par_nom: { type: 'varchar', longueur: 255, nul: true, defaut: null },
+        saisi_comme: { type: 'varchar', longueur: 20, nul: true, defaut: null },
+        source: { type: 'varchar', longueur: 30, nul: false, defaut: 'notee' },
+        lien_id: { type: 'bigint', nul: true, defaut: null },
+        transmission_source_id: { type: 'bigint', nul: true, defaut: null },
+        accuse_le: { type: 'timestamptz', nul: true, defaut: null },
         created_at: { type: 'timestamptz', nul: false, defaut: null },
       },
       unicites: [
@@ -752,11 +756,13 @@ const SCHEMA = Object.freeze({
         { nom: 'ca3_societe_societe_id_id_unique', colonnes: ['societe_id', 'id'], ou: null },
         { nom: 'ca3_societe_une_correction', colonnes: ['societe_id', 'remplace_id'], ou: 'remplace_id IS NOT NULL' },
         { nom: 'ca3_societe_une_premiere_note', colonnes: ['societe_id', 'formulaire', 'periode_debut'], ou: 'remplace_id IS NULL' },
+        { nom: 'ca3_societe_une_copie_par_transmission', colonnes: ['societe_id', 'transmission_source_id'], ou: 'transmission_source_id IS NOT NULL' },
       ],
       cles: [
         { nom: 'ca3_societe_societe_id_foreign', colonnes: ['societe_id'], table: 'societes', vers: ['id'] },
         { nom: 'ca3_societe_societe_id_remplace_id_foreign', colonnes: ['societe_id', 'remplace_id'], table: 'ca3_societe', vers: ['societe_id', 'id'] },
         { nom: 'ca3_societe_societe_id_saisi_par_foreign', colonnes: ['societe_id', 'saisi_par'], table: 'users', vers: ['societe_id', 'id'] },
+        { nom: 'ca3_societe_societe_id_lien_id_foreign', colonnes: ['societe_id', 'lien_id'], table: 'liens_cabinet', vers: ['societe_id', 'id'] },
       ],
       controles: [
         { nom: 'ca3_societe_formulaire_connu', sql: "formulaire IN ('ca3', 'ca12a', 'ca12', 'ca12e')" },
@@ -767,6 +773,7 @@ const SCHEMA = Object.freeze({
         { nom: 'ca3_societe_accuse_joint', sql: "accuse_taille > 0 AND accuse_empreinte ~ '^[0-9a-f]{64}$' AND accuse_chemin ~ '\\S'" },
         { nom: 'ca3_societe_correction_motivee', sql: "(remplace_id IS NULL) = (motif IS NULL) AND (motif IS NULL OR motif ~ '\\S')" },
         { nom: 'ca3_societe_auteur_connu', sql: "saisi_comme IN ('proprietaire', 'expert_comptable')" },
+        { nom: 'ca3_societe_source_et_auteur', sql: "(source = 'notee' AND saisi_par IS NOT NULL AND saisi_par_nom IS NOT NULL AND saisi_comme IS NOT NULL AND lien_id IS NULL AND transmission_source_id IS NULL AND accuse_le IS NULL) OR (source = 'deposee_par_le_cabinet' AND saisi_par IS NULL AND saisi_par_nom IS NULL AND saisi_comme IS NULL AND lien_id IS NOT NULL AND transmission_source_id IS NOT NULL AND accuse_le IS NOT NULL)" },
       ],
       declencheurs: [
         'ca3_societe_ajout_seul_delete',
@@ -7529,6 +7536,38 @@ const SCHEMA = Object.freeze({
       ],
       declencheurs: [
         'suivis_pieces_cabinet_lien_actif_et_case_cochee',
+      ],
+    },
+    suspensions_societe: {
+      partie: 1,
+      niveau: 'societe',
+      colonnes: {
+        id: { type: 'identite', nul: false, defaut: null },
+        uuid: { type: 'uuid', nul: false, defaut: null },
+        societe_id: { type: 'bigint', nul: false, defaut: null },
+        motif: { type: 'varchar', longueur: 30, nul: false, defaut: null },
+        suspendue_le: { type: 'timestamptz', nul: false, defaut: null },
+        levee_le: { type: 'timestamptz', nul: true, defaut: null },
+        created_at: { type: 'timestamptz', nul: false, defaut: null },
+        updated_at: { type: 'timestamptz', nul: true, defaut: null },
+      },
+      unicites: [
+        { nom: 'suspensions_societe_pkey', colonnes: ['id'], ou: null },
+        { nom: 'suspensions_societe_uuid_unique', colonnes: ['uuid'], ou: null },
+        { nom: 'suspensions_societe_societe_id_id_unique', colonnes: ['societe_id', 'id'], ou: null },
+        { nom: 'suspensions_societe_une_en_cours', colonnes: ['societe_id'], ou: 'levee_le IS NULL' },
+      ],
+      cles: [
+        { nom: 'suspensions_societe_societe_id_foreign', colonnes: ['societe_id'], table: 'societes', vers: ['id'] },
+      ],
+      controles: [
+        { nom: 'suspensions_societe_motif_connu', sql: "motif IN ('impaye', 'demande_de_la_societe', 'editeur')" },
+        { nom: 'suspensions_societe_levee_apres_la_suspension', sql: 'levee_le IS NULL OR levee_le > suspendue_le' },
+      ],
+      declencheurs: [
+        'suspensions_societe_sans_suppression_delete',
+        'suspensions_societe_sans_suppression_truncate',
+        'suspensions_societe_seule_la_levee',
       ],
     },
     taches_dossier: {

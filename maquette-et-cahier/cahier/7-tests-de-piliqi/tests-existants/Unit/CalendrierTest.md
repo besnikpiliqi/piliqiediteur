@@ -3,7 +3,7 @@
 - **Sort du fichier** : adapter
 - **Module** : 1 (23)
 - **Objet** : Calendrier de chaque territoire.
-- **Tests** : 23 ; **assertions** (développées dans les aides) : 44 ; sorts : adapter 1, garder 22
+- **Tests** : 23 ; **assertions** (développées dans les aides) : 44 ; sorts : adapter 3, garder 20
 
 ## `test_le_jour_de_paris_change_a_minuit_de_paris_en_ete_et_en_hiver`
 
@@ -217,12 +217,13 @@
 ## `test_chaque_territoire_a_son_fuseau`
 
 - **Ligne** : 316
-- **Sort** : garder
+- **Sort** : adapter
 - **Module** : 1
 - **Clé** : `tests/Unit/Calendrier/CalendrierDesTerritoiresTest` · `test_minuit_de_chaque_territoire`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
-- **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
+- **Ce qui change** :
+  - A13 : `Territoire::cases()` compte les dix territoires de L02 (`outillage.md`, « Heure des territoires ») : la liste attendue de la première assertion prend aussi `'saint_martin' => 'America/Marigot'`, `'saint_barthelemy' => 'America/St_Barthelemy'` et `'saint_pierre_et_miquelon' => 'America/Miquelon'`, dans l'ordre de l'énumération ; la seconde assertion (la Corse à l'heure de Paris) se garde telle quelle.
 - **Assertions** (2) :
 
 ~~~~~
@@ -313,12 +314,13 @@
 ## `test_le_libelle_de_l_heure_nomme_le_territoire`
 
 - **Ligne** : 419
-- **Sort** : garder
+- **Sort** : adapter
 - **Module** : 1
 - **Clé** : `tests/Unit/Calendrier/CalendrierDesTerritoiresTest` · `test_minuit_de_chaque_territoire`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
-- **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
+- **Ce qui change** :
+  - A13 : `Territoire::cases()` compte les dix territoires de L02 (`outillage.md`, « Heure des territoires ») : la liste attendue prend aussi « heure de Saint-Martin », « heure de Saint-Barthélemy » et « heure de Saint-Pierre-et-Miquelon », dans l'ordre de l'énumération, sur le modèle de la règle (`outillage.md` : une autre heure que celle de Paris se nomme « heure de la Martinique ») et avec les noms des territoires de cette règle.
 - **Assertions** (1) :
 
 ~~~~~

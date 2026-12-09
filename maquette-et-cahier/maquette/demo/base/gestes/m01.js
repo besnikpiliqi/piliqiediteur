@@ -2011,6 +2011,79 @@
     confirmation: (resultat) => ({ cle_message: 'confirmation.etablissement.rouvrir', parametres: { nom: resultat.nom } }),
   });
 
+  /**
+   * Les champs que « Céder l'établissement » envoie : l'établissement, son nom retapé et le mot de passe redonné ; ceux
+   * que « Changer de SIRET » envoie : l'établissement et le mot de passe redonné (le NIC se contrôle à l'écran, au
+   * répertoire Sirene de la société, jusqu'au geste du changement de SIRET). Toute autre saisie est refusée en erreur
+   * de structure.
+   */
+  const CHAMPS_DE_LA_CESSION = Object.freeze(['etablissement', 'nom', 'mot_de_passe']);
+  const CHAMPS_DU_CHANGEMENT_DE_SIRET = Object.freeze(['etablissement', 'mot_de_passe']);
+
+  /**
+   * La garde de la cession (societe-et-etablissements.md) : seul le propriétaire cède un établissement, une fois sa
+   * société validée (avant, il le ferme pour cessation), qu'il soit ouvert ou déjà fermé, jamais un établissement déjà
+   * cédé.
+   */
+  function gardeDeLaCession(tx, auteur, etablissement) {
+    exigerLeProprietaire(auteur);
+    if (tx.un('societes', etablissement.societe_id).validee_le === null) {
+      throw O.refus('refus.etablissements.cession_avant_validation');
+    }
+    if (etablissement.motif_fermeture === 'cession') {
+      throw O.refus('refus.etablissements.deja_cede');
+    }
+  }
+
+  /**
+   * La garde du changement de SIRET (comptes-et-equipe.md, societe-et-etablissements.md) : seul un administrateur qui a
+   * l'accès à tous les établissements, ainsi autorisé, ou le propriétaire, change le SIRET d'un établissement ouvert,
+   * dans une société active.
+   */
+  function gardeDuChangementDeSiret(tx, auteur, etablissement) {
+    exigerLaGestionDesEtablissements(tx, auteur, etablissement.id, true);
+    verifierLaSocieteActive(tx.un('societes', etablissement.societe_id));
+    verifierEtablissementOuvert(etablissement, 'refus.etablissements.ferme');
+  }
+
+  GESTES.declarer('cession.verifier', {
+    espace: ['societe', 'cabinet'],
+    autorisation: null,
+    jeton: null,
+    /* « Céder l'établissement », en attendant le geste de la cession de son module : le serveur vérifie sa garde
+       (gardeDeLaCession), le nom de l'établissement retapé, puis le mot de passe redonné du propriétaire
+       (exigerLeMotDePasse, comme les autres gestes du module 1 qui le redemandent) ; il n'écrit rien. La cession
+       acceptée reste gardée dans la page (transition.etabst) jusqu'à ce geste (cahier/6, « Démonstration seule »). */
+    action(tx, donnees, session, outils) {
+      const auteur = outils.moi;
+      const etablissement = etablissementVise(outils, donnees.etablissement);
+      gardeDeLaCession(tx, auteur, etablissement);
+      refuserLesChampsNonDeclares(donnees, CHAMPS_DE_LA_CESSION);
+      if (donnees.nom !== etablissement.nom) {
+        throw O.refus('refus.etablissements.nom_retape');
+      }
+      O.exigerLeMotDePasse(auteur, donnees.mot_de_passe);
+      return { type: 'etablissements', id: etablissement.id };
+    },
+  });
+
+  GESTES.declarer('changement_de_siret.verifier', {
+    espace: ['societe', 'cabinet'],
+    autorisation: null,
+    jeton: null,
+    /* « Changer de SIRET », en attendant le geste du changement de SIRET de son module : le serveur vérifie sa garde
+       (gardeDuChangementDeSiret), puis le mot de passe redonné (exigerLeMotDePasse) ; il n'écrit rien. Le NIC saisi se
+       contrôle à l'écran, au répertoire Sirene de la société (cahier/6, « Démonstration seule »). */
+    action(tx, donnees, session, outils) {
+      const auteur = outils.moi;
+      const etablissement = etablissementVise(outils, donnees.etablissement);
+      gardeDuChangementDeSiret(tx, auteur, etablissement);
+      refuserLesChampsNonDeclares(donnees, CHAMPS_DU_CHANGEMENT_DE_SIRET);
+      O.exigerLeMotDePasse(auteur, donnees.mot_de_passe);
+      return { type: 'etablissements', id: etablissement.id };
+    },
+  });
+
   /* ---------- Les gardes, lues aussi par les écrans ---------- */
 
   /**
@@ -2048,7 +2121,8 @@
    *   proposent (« Rôle et autorisations ») ;
    * - autorisations.cocher : au moins une case que l'auteur peut changer (casesModifiables).
    * Sur un établissement (outils, etablissement, session) : la création d'un compte de chaque rôle dans son équipe, sa
-   * fermeture, sa réouverture, « Je vends moi-même ici » (la cocher quand elle ne l'est pas, sinon la décocher), ses
+   * fermeture, sa réouverture, sa cession (cession.verifier) et le changement de son SIRET
+   * (changement_de_siret.verifier), « Je vends moi-même ici » (la cocher quand elle ne l'est pas, sinon la décocher), ses
    * activités, sa modification (etablissement.modifier : nom, e-mail, téléphone ;
    * etablissement.modifier.code : son code, qui demande l'accès à tous les établissements ;
    * etablissement.modifier.adresse : la voie, le complément et le code postal d'un établissement en diffusion
@@ -2098,6 +2172,8 @@
           verifierQuIlSeRouvre(tx, etablissement);
         },
       }),
+      'cession.verifier': Object.freeze({ geste: 'cession.verifier', garde: (tx, outils, etablissement) => { gardeDeLaCession(tx, outils.moi, etablissement); } }),
+      'changement_de_siret.verifier': Object.freeze({ geste: 'changement_de_siret.verifier', garde: (tx, outils, etablissement) => { gardeDuChangementDeSiret(tx, outils.moi, etablissement); } }),
       'etablissement.proprietaire_vend': Object.freeze({
         geste: 'etablissement.proprietaire_vend',
         garde: (tx, outils, etablissement) => {

@@ -112,6 +112,8 @@ const DONNEES = Object.freeze({
     donnees: { etablissement: uuids.A2, mot_de_passe: motDePasseDu(type) },
     avant: [['P@societe', 'etablissement.fermer', { etablissement: uuids.A2, motif: 'temporaire', mot_de_passe: motDePasse('pA') }]],
   }),
+  'cession.verifier': (uuids, type) => ({ donnees: { etablissement: uuids.A2, nom: 'Établissement A2', mot_de_passe: motDePasseDu(type) }, avant: [(plateau) => societeAValidee(plateau)] }),
+  'changement_de_siret.verifier': (uuids, type) => ({ donnees: { etablissement: uuids.A2, mot_de_passe: motDePasseDu(type) } }),
   'notification.lue': () => ({ donnees: { notification: uuidFictif(3) } }),
 });
 
@@ -1697,6 +1699,203 @@ test('transmission.verifier : le serveur vérifie le mot de passe redonné du pr
   /* Une saisie forgée : un champ que le geste ne déclare pas. */
   await verifierLaSaisieForgee(plateau, 'transmission.verifier', { compte: uuids.adminTousA, mot_de_passe: motDePasse('pA'), email: 'nouvelle@exemple.fr' }, /champ inconnu : email/u);
   await verifierLaSaisieForgee(plateau, 'transmission.verifier', { compte: uuids.adminTousA, mot_de_passe: motDePasse('pA'), etablissement: uuids.A1 }, /champ inconnu : etablissement/u);
+});
+
+/* ---------- « Céder l'établissement » et « Changer de SIRET » : la garde et le mot de passe vérifiés par le serveur (correction 6) ---------- */
+
+/** Les mots de passe que le serveur refuse au compte `nom` : celui d'un autre compte, faux, avec un blanc, vide, absent, d'un autre type. */
+function motsDePasseRefuses(nom) {
+  const autre = nom === 'pA' ? 'adminTousA' : 'pA';
+  return [motDePasse(autre), motDePasse('pB'), `${motDePasse(nom)} `, `${motDePasse(nom)}x`, '', undefined, null, 12345678, [motDePasse(nom)]];
+}
+
+/** Les gestes que la garde propose sur un établissement de la société A, par son nom dans le monde, à la session connectée. */
+function proposesSur(plateau, nom) {
+  return simple(plateau.page.Autorisations.gestesSurLEtablissement(plateau.uuids[nom]));
+}
+
+test('cession.verifier : le serveur vérifie le nom retapé et le mot de passe redonné du propriétaire ; accepté, rien ne s’écrit ; un mot de passe faux ou absent, un nom faux sont refusés sans rien écrire (correction 6)', async () => {
+  const plateau = await ouvrirUnePage();
+  await preparer(plateau, [societeAValidee]);
+  plateau.connecter('P@societe');
+  const { uuids } = plateau;
+  const nom = un(plateau, 'etablissements', plateau.ids.A2).nom;
+  const photo = plateau.photo();
+  const acceptee = await plateau.appeler('cession.verifier', { etablissement: uuids.A2, nom, mot_de_passe: motDePasse('pA') });
+  verifierLaReponse(plateau, acceptee, 'permis', null);
+  assert.equal(acceptee.confirmation, null, 'aucune confirmation : l’écran annonce la cession');
+  assert.equal(plateau.photo(), photo, 'accepté, rien ne s’écrit, ni table ni journal d’audit');
+  /* Un mot de passe faux ou absent : « Le mot de passe est incorrect. », rien n'est écrit. */
+  for (const faux of motsDePasseRefuses('pA')) {
+    const donnees = { etablissement: uuids.A2, nom };
+    if (faux !== undefined) {
+      donnees.mot_de_passe = faux;
+    }
+    const refusee = await plateau.appeler('cession.verifier', donnees);
+    verifierLaReponse(plateau, refusee, 'refus.mot_de_passe.incorrect', photo);
+    assert.equal(plateau.texte(refusee.refus), 'Le mot de passe est incorrect.');
+  }
+  /* Le nom retapé, exactement celui de l'établissement : un autre nom, le nom d'un autre établissement, avec un blanc, en minuscules, vide, absent, d'un autre type. */
+  for (const autre of ['Autre nom', un(plateau, 'etablissements', plateau.ids.A1).nom, `${nom} `, nom.toLowerCase(), '', undefined, null, 2, [nom]]) {
+    const donnees = { etablissement: uuids.A2, mot_de_passe: motDePasse('pA') };
+    if (autre !== undefined) {
+      donnees.nom = autre;
+    }
+    const refusee = await plateau.appeler('cession.verifier', donnees);
+    verifierLaReponse(plateau, refusee, 'refus.etablissements.nom_retape', photo);
+    assert.equal(plateau.texte(refusee.refus), 'Le nom retapé n’est pas celui de l’établissement.');
+  }
+  /* Le nom se contrôle avant le mot de passe : un nom faux et un mot de passe faux disent le nom. */
+  verifierLaReponse(plateau, await plateau.appeler('cession.verifier', { etablissement: uuids.A2, nom: 'Autre nom', mot_de_passe: 'faux' }), 'refus.etablissements.nom_retape', photo);
+  /* Une saisie forgée : un champ que le geste ne déclare pas (le motif, le statut, un SIRET), même avec un mot de passe faux. */
+  await verifierLaSaisieForgee(plateau, 'cession.verifier', { etablissement: uuids.A2, nom, mot_de_passe: motDePasse('pA'), motif: 'cession' }, /^champ inconnu : motif$/u);
+  await verifierLaSaisieForgee(plateau, 'cession.verifier', { etablissement: uuids.A2, nom, mot_de_passe: 'faux', statut: 'ferme' }, /^champ inconnu : statut$/u);
+  await verifierLaSaisieForgee(plateau, 'cession.verifier', { etablissement: uuids.A2, nom, mot_de_passe: motDePasse('pA'), siret: SIRET_DE_B }, /^champ inconnu : siret$/u);
+});
+
+test('cession.verifier : seul le propriétaire d’une société validée cède un établissement ouvert ou déjà fermé, jamais deux fois ; un autre compte, une autre société, un autre espace sont refusés avant le mot de passe ; le bouton suit la garde (correction 6)', async () => {
+  const demande = (plateau, nom, compte = 'pA') => ({ etablissement: plateau.uuids[nom], nom: un(plateau, 'etablissements', plateau.ids[nom]).nom, mot_de_passe: motDePasse(compte) });
+
+  /* La société A n'est pas encore validée : « Céder » n'est pas proposé, et le serveur refuse avec le message de la règle, même avec un mot de passe faux. */
+  {
+    const plateau = await ouvrirUnePage({ session: 'P@societe' });
+    const photo = plateau.photo();
+    assert.ok(!proposesSur(plateau, 'A2').includes('cession.verifier'), 'société non validée : « Céder » n’est pas proposé');
+    assert.ok(proposesSur(plateau, 'A2').includes('etablissement.fermer'), 'société non validée : « Fermer » reste proposé (fermer pour cessation)');
+    const refusee = await plateau.appeler('cession.verifier', demande(plateau, 'A2'));
+    verifierLaReponse(plateau, refusee, 'refus.etablissements.cession_avant_validation', photo);
+    assert.equal(plateau.texte(refusee.refus), 'Votre société n’est pas encore validée : un établissement ne se cède qu’une fois la société validée. D’ici là, fermez-le pour cessation.');
+    verifierLaReponse(plateau, await plateau.appeler('cession.verifier', { ...demande(plateau, 'A2'), mot_de_passe: 'faux' }), 'refus.etablissements.cession_avant_validation', photo);
+  }
+
+  /* La société A validée : ouvert, fermé temporairement, fermé pour cessation, l'établissement se cède ; déjà cédé, jamais. */
+  for (const [cas, avant, attendu] of [
+    ['ouvert', [], 'permis'],
+    ['fermé temporairement', [fermerA2], 'permis'],
+    ['fermé pour cessation', [(uuids) => ['P@societe', 'etablissement.fermer', { etablissement: uuids.A2, motif: 'cessation', mot_de_passe: motDePasse('pA') }]], 'permis'],
+    ['déjà cédé', [() => ecrireDirectement('etablissements', 'A2', { statut: 'ferme', motif_fermeture: 'cession' })], 'refus.etablissements.deja_cede'],
+  ]) {
+    const plateau = await ouvrirUnePage();
+    await preparer(plateau, [societeAValidee, ...avant.map((etape) => etape(plateau.uuids))]);
+    plateau.connecter('P@societe');
+    const photo = plateau.photo();
+    assert.equal(proposesSur(plateau, 'A2').includes('cession.verifier'), attendu === 'permis', `${cas} : « Céder » ${attendu === 'permis' ? 'proposé' : 'pas proposé'}`);
+    const reponse = await plateau.appeler('cession.verifier', demande(plateau, 'A2'));
+    verifierLaReponse(plateau, reponse, attendu, photo);
+    assert.equal(plateau.photo(), photo, `${cas} : rien ne s’écrit`);
+    if (attendu !== 'permis') {
+      assert.equal(plateau.texte(reponse.refus), 'Cet établissement est déjà cédé.');
+    }
+  }
+
+  /* Un autre compte que le propriétaire, une autre société, un autre espace : refusés avant le nom et le mot de passe, sans rien écrire. */
+  const plateau = await ouvrirUnePage();
+  await preparer(plateau, [societeAValidee]);
+  const photo = plateau.photo();
+  const absente = {};
+  for (const type of ['AT@societe', 'AS@societe', 'PV@societe', 'EC@societe', 'CP@cabinet', 'P@A1', 'AT@A1', 'R@A1']) {
+    plateau.connecter(type);
+    absente[type] = await plateau.appeler('cession.verifier', { ...demande(plateau, 'A2'), etablissement: UUID_ABSENT });
+  }
+  const cas = [
+    ['AT@societe', 'A2', 'adminTousA', 'refus.autorisation:proprietaire'],
+    ['AT@societe', 'A2', 'pA', 'refus.autorisation:proprietaire'],
+    ['AS@societe', 'A1', 'adminSelA', 'refus.autorisation:proprietaire'],
+    ['AS@societe', 'A2', 'adminSelA', 'page.introuvable'],
+    ['PV@societe', 'A2', 'pB', 'page.introuvable'],
+    ['EC@societe', 'A2', 'ecA', 'page.introuvable'],
+    ['CP@cabinet', 'A2', 'pC', 'page.introuvable'],
+    ['P@A1', 'A1', 'pA', 'page.pas_ouverte'],
+    ['AT@A1', 'A1', 'adminTousA', 'page.pas_ouverte'],
+    ['R@A1', 'A1', 'respA1', 'page.pas_ouverte'],
+  ];
+  for (const [type, nom, compte, attendu] of cas) {
+    plateau.connecter(type);
+    assert.ok(!proposesSur(plateau, nom).includes('cession.verifier'), `${type} → ${nom} : « Céder » n’est pas proposé`);
+    const reponse = await plateau.appeler('cession.verifier', demande(plateau, nom, compte));
+    verifierLaReponse(plateau, reponse, attendu, photo);
+    if (attendu === 'page.introuvable' || attendu === 'page.pas_ouverte') {
+      assert.deepEqual(reponse, absente[type], `${type} → ${nom} : la même réponse qu’un établissement qui n’existe pas`);
+    }
+  }
+  /* Le propriétaire de la société validée : proposé sur chaque établissement de sa société, accepté sur chacun, rien n'est écrit. */
+  plateau.connecter('P@societe');
+  for (const nom of ['A1', 'A2']) {
+    assert.ok(proposesSur(plateau, nom).includes('cession.verifier'), `P → ${nom} : « Céder » proposé`);
+    verifierLaReponse(plateau, await plateau.appeler('cession.verifier', demande(plateau, nom)), 'permis', null);
+  }
+  assert.equal(plateau.photo(), photo, 'aucune tentative n’a rien écrit');
+});
+
+test('changement_de_siret.verifier : le propriétaire et l’administrateur de tous les établissements, ainsi autorisé, avec leur mot de passe ; un mot de passe faux ou absent, une sélection, un établissement fermé, une société qui n’est plus active, une autre société, un autre espace sont refusés sans rien écrire ; le bouton suit la garde (correction 6)', async () => {
+  const plateau = await ouvrirUnePage();
+  const { uuids } = plateau;
+  const photo = plateau.photo();
+  /* Permis, et rien ne s'écrit. */
+  for (const [type, compte] of [['P@societe', 'pA'], ['AT@societe', 'adminTousA']]) {
+    plateau.connecter(type);
+    assert.ok(proposesSur(plateau, 'A2').includes('changement_de_siret.verifier'), `${type} : « Changer de SIRET » proposé`);
+    const acceptee = await plateau.appeler('changement_de_siret.verifier', { etablissement: uuids.A2, mot_de_passe: motDePasse(compte) });
+    verifierLaReponse(plateau, acceptee, 'permis', null);
+    assert.equal(acceptee.confirmation, null);
+    assert.equal(plateau.photo(), photo, `${type} : accepté, rien ne s’écrit`);
+    /* Un mot de passe faux ou absent : « Le mot de passe est incorrect. », rien n'est écrit. */
+    for (const faux of motsDePasseRefuses(compte)) {
+      const donnees = { etablissement: uuids.A2 };
+      if (faux !== undefined) {
+        donnees.mot_de_passe = faux;
+      }
+      const refusee = await plateau.appeler('changement_de_siret.verifier', donnees);
+      verifierLaReponse(plateau, refusee, 'refus.mot_de_passe.incorrect', photo);
+      assert.equal(plateau.texte(refusee.refus), 'Le mot de passe est incorrect.');
+    }
+  }
+  /* Une autre société, un autre espace, un établissement hors de la portée : la même réponse qu'un établissement absent. */
+  for (const [type, nom, compte, attendu] of [
+    ['AS@societe', 'A2', 'adminSelA', 'page.introuvable'], ['PV@societe', 'A2', 'pB', 'page.introuvable'], ['EC@societe', 'A2', 'ecA', 'page.introuvable'],
+    ['CP@cabinet', 'A2', 'pC', 'page.introuvable'], ['P@A1', 'A1', 'pA', 'page.pas_ouverte'], ['AT@A1', 'A1', 'adminTousA', 'page.pas_ouverte'],
+    ['AS@societe', 'A1', 'adminSelA', 'refus.autorisation:societe.etablissements.gerer'],
+  ]) {
+    plateau.connecter(type);
+    assert.ok(!proposesSur(plateau, nom).includes('changement_de_siret.verifier'), `${type} → ${nom} : « Changer de SIRET » n’est pas proposé`);
+    const reponse = await plateau.appeler('changement_de_siret.verifier', { etablissement: uuids[nom], mot_de_passe: motDePasse(compte) });
+    verifierLaReponse(plateau, reponse, attendu, photo);
+    if (attendu.startsWith('page.')) {
+      assert.deepEqual(reponse, await plateau.appeler('changement_de_siret.verifier', { etablissement: UUID_ABSENT, mot_de_passe: motDePasse(compte) }), `${type} → ${nom} : la même réponse qu’un établissement absent`);
+    }
+  }
+  /* Une saisie forgée : le NIC, un SIRET, le statut. */
+  plateau.connecter('P@societe');
+  await verifierLaSaisieForgee(plateau, 'changement_de_siret.verifier', { etablissement: uuids.A2, mot_de_passe: motDePasse('pA'), nic: '00091' }, /^champ inconnu : nic$/u);
+  await verifierLaSaisieForgee(plateau, 'changement_de_siret.verifier', { etablissement: uuids.A2, mot_de_passe: 'faux', siret: SIRET_A3 }, /^champ inconnu : siret$/u);
+
+  /* L'administrateur d'une sélection, autorisé à gérer les établissements : il lui faut l'accès à tous. */
+  {
+    const selection = await ouvrirUnePage();
+    await preparer(selection, [GERER_PAR_AS(selection.uuids)]);
+    selection.connecter('AS@societe');
+    const avant = selection.photo();
+    assert.ok(!proposesSur(selection, 'A1').includes('changement_de_siret.verifier'), 'AS (gérer, sélection) : « Changer de SIRET » n’est pas proposé');
+    assert.ok(proposesSur(selection, 'A1').includes('etablissement.fermer'), 'AS (gérer, sélection) : « Fermer » reste proposé');
+    verifierLaReponse(selection, await selection.appeler('changement_de_siret.verifier', { etablissement: selection.uuids.A1, mot_de_passe: motDePasse('adminSelA') }), 'refus.autorisation:acces_a_tous_les_etablissements', avant);
+    verifierLaReponse(selection, await selection.appeler('changement_de_siret.verifier', { etablissement: selection.uuids.A1, mot_de_passe: 'faux' }), 'refus.autorisation:acces_a_tous_les_etablissements', avant);
+  }
+  /* Un établissement fermé, une société qui n'est plus active : refusés avant le mot de passe, sans être proposés. */
+  for (const [cas, etapes, attendu] of [
+    ['A2 fermé', (u) => [fermerA2(u)], 'refus.etablissements.ferme'],
+    ['A2 cédé', () => [ecrireDirectement('etablissements', 'A2', { statut: 'ferme', motif_fermeture: 'cession' })], 'refus.etablissements.ferme'],
+    ['société suspendue', () => [societeA('suspendue')], 'refus.societe.pas_active'],
+  ]) {
+    const page = await ouvrirUnePage();
+    await preparer(page, etapes(page.uuids));
+    for (const [type, compte] of [['P@societe', 'pA'], ['AT@societe', 'adminTousA']]) {
+      page.connecter(type);
+      const avant = page.photo();
+      assert.ok(!proposesSur(page, 'A2').includes('changement_de_siret.verifier'), `${cas}, ${type} : « Changer de SIRET » n’est pas proposé`);
+      verifierLaReponse(page, await page.appeler('changement_de_siret.verifier', { etablissement: page.uuids.A2, mot_de_passe: motDePasse(compte) }), attendu, avant);
+      verifierLaReponse(page, await page.appeler('changement_de_siret.verifier', { etablissement: page.uuids.A2, mot_de_passe: 'faux' }), attendu, avant);
+    }
+  }
 });
 
 /** La portée d'un administrateur : l'accès à tous, et les uuid de ses établissements, triés. */

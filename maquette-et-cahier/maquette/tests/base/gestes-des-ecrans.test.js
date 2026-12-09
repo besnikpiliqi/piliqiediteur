@@ -20,8 +20,9 @@
      (Autorisations.casesModifiables dit lesquelles) ; une acceptée se défait aussitôt, acceptée aussi ; le geste est
      proposé quand au moins une case l'est ; la grille d'un compte de membre est celle de son établissement, celle
      d'un autre compte celle de tous les établissements ;
-   - etablissement.fermer : fermeture temporaire, le mot de passe de la personne ; etablissement.rouvrir et
-     etablissement.proprietaire_vend (la cocher quand elle ne l'est pas, sinon la décocher) : son mot de passe ;
+   - etablissement.fermer : fermeture temporaire, le mot de passe de la personne ; etablissement.rouvrir,
+     changement_de_siret.verifier et etablissement.proprietaire_vend (la cocher quand elle ne l'est pas, sinon la
+     décocher) : son mot de passe ; cession.verifier : le nom de l'établissement retapé et son mot de passe ;
      etablissement.activites : ses activités d'aujourd'hui ; etablissement.modifier : son nom d'aujourd'hui ;
      etablissement.modifier.code : son code d'aujourd'hui ; etablissement.modifier.adresse : sa voie, son complément et
      son code postal d'aujourd'hui (le code postal seulement s'il en a un), comme les envoie la fiche d'un établissement
@@ -45,7 +46,7 @@ const SECRET = 'ab'.repeat(32);
 const NOUVEAU_MOT_DE_PASSE = 'Essai-de-l-ecran-7';
 const NIC_DE_L_ESSAI = '0091';
 const GESTES_D_UN_COMPTE = ['compte.nommer_responsable', 'compte.redonner_acces', 'compte.suspendre', 'compte.reactiver', 'compte.retirer', 'compte.reintegrer', 'compte.modifier', 'compte.afficher_identifiant', 'autorisations.cocher'];
-const GESTES_D_UN_ETABLISSEMENT = ['compte.creer.vendeur', 'compte.creer.observateur', 'compte.creer.responsable', 'etablissement.fermer', 'etablissement.rouvrir', 'etablissement.proprietaire_vend', 'etablissement.activites', 'etablissement.modifier', 'etablissement.modifier.code', 'etablissement.modifier.adresse'];
+const GESTES_D_UN_ETABLISSEMENT = ['compte.creer.vendeur', 'compte.creer.observateur', 'compte.creer.responsable', 'etablissement.fermer', 'etablissement.rouvrir', 'cession.verifier', 'changement_de_siret.verifier', 'etablissement.proprietaire_vend', 'etablissement.activites', 'etablissement.modifier', 'etablissement.modifier.code', 'etablissement.modifier.adresse'];
 const GESTES_DE_LA_SOCIETE = ['etablissement.creer', 'administrateur.creer'];
 const GESTES_D_UNE_NOMINATION = ['compte.annuler_nomination', 'compte.garder_nomination'];
 /** L'établissement des données fictives mis en diffusion partielle pour les essais (Maison Ferrand, Lyon · Les Halles). */
@@ -298,6 +299,8 @@ async function essayerLesEtablissements(essais, sessions) {
         'compte.creer.responsable': ['compte.creer', { role: 'responsable', etablissement: etablissement.uuid, nom: 'N. Essai' }, true],
         'etablissement.fermer': ['etablissement.fermer', { etablissement: etablissement.uuid, motif: 'temporaire', mot_de_passe: motDePasse }],
         'etablissement.rouvrir': ['etablissement.rouvrir', { etablissement: etablissement.uuid, mot_de_passe: motDePasse }],
+        'cession.verifier': ['cession.verifier', { etablissement: etablissement.uuid, nom: etablissement.nom, mot_de_passe: motDePasse }],
+        'changement_de_siret.verifier': ['changement_de_siret.verifier', { etablissement: etablissement.uuid, mot_de_passe: motDePasse }],
         'etablissement.proprietaire_vend': ['etablissement.proprietaire_vend', { etablissement: etablissement.uuid, coche: etablissement.proprietaire_vend !== true, mot_de_passe: motDePasse }],
         'etablissement.activites': ['etablissement.activites', { etablissement: etablissement.uuid, activites: Object.fromEntries(ACTIVITES.map((activite) => [activite, etablissement[activite] === true])) }],
         'etablissement.modifier': ['etablissement.modifier', { etablissement: etablissement.uuid, nom: etablissement.nom }],

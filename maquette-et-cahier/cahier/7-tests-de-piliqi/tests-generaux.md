@@ -2795,16 +2795,33 @@ Chacun est écrit en L03 et couvre chaque table qu'un lot ajoute sans rien écri
 ### `tests/Feature/Socle/PagesRefuseesTest` · `test_fiche_d_un_autre_etablissement_page_introuvable`
 
 - **Lot** : L12 (première fiche d'un établissement : un compte de l'équipe) ; chaque ressource nouvelle est trouvée par
-  la liste des routes.
+  la liste des routes ; L21 ajoute le document d'un autre vendeur ; L48 le dossier hors de l'équipe du collaborateur et
+  l'établissement d'un client du cabinet.
 - **Groupe** : aucun.
 - **Règles protégées** :
   - `ecrans.md` · Un écran de l'espace courant que le compte
   - `CLAUDE.md` · Aucun écran ni aucun message du panneau d'un
+  - `ecrans.md` · Une page qui désigne une fiche absente, ou
 - **Données de départ** : `JeuDIsolation`, une fiche de chaque ressource dans A1, A2 et B1.
-- **Geste** : sous `/app/{uuid de A1}`, ouvrir la fiche de A2 et celle de B1 de chaque ressource (`/app/{A1}/<ressource>/{uuid}`),
-  et un uuid qui n'existe pas.
-- **Résultat attendu** : « Page introuvable. », statut 404, identique pour les trois.
-- **Variantes d'isolation** : chaque compte de A qui voit A1 ; P de B sur les fiches de A.
+- **Geste** :
+  - Sous `/app/{uuid de A1}`, ouvrir la fiche de A2 et celle de B1 de chaque ressource (`/app/{A1}/<ressource>/{uuid}`),
+    et un uuid qui n'existe pas.
+  - Dès L21 : V de A1, dont le rôle ne lit que ses propres documents, ouvre la fiche d'une facture, d'un avoir, d'un
+    devis et d'un paiement faits par un autre vendeur de A1.
+  - Dès L48 : dans l'espace du cabinet C, un collaborateur ouvre le dossier d'un client hors de son équipe et un dossier
+    qui n'existe pas ; un compte du cabinet ouvre l'adresse du panneau de A1, l'établissement d'un client du cabinet.
+- **Résultat attendu** :
+  - « Page introuvable. » (clé `page.introuvable`), statut 404, la même page pour chaque cas, fiche absente ou hors de
+    la portée du compte, dans tous les modules : identique hors du jeton CSRF (même corps, mêmes en-têtes) ; rien ne dit
+    lequel des cas est le vrai.
+  - Jamais « Cette page n’est pas ouverte à votre compte. » (clé `page.pas_ouverte`), « Accès refusé », « Accès réservé
+    » ni un texte propre à l'écran demandé (son titre, son fil d'Ariane, le nom de la ressource) : ces textes sont
+    cherchés dans le corps, le titre de la page et celui de l'onglet de chaque réponse.
+  - Rien n'est écrit (empreinte de la base la même avant et après).
+- **Variantes d'isolation** :
+  - Chaque compte de A qui voit A1, sur les fiches de A2 et de B1 ; P de B sur les fiches de A : la même page.
+  - Compte d'un cabinet (L46 ajoute la variante) : CP et CS du cabinet C, lié à A, sur une fiche de A depuis l'espace du
+    cabinet : la même page.
 - **Tests existants repris** :
   - `tests/Feature/Filament/FichesAUneCleIllisibleTest.php` · `test_chaque_fiche_du_magasin_a_une_cle_illisible_repond_404`
   - `tests/Feature/Filament/FichesAUneCleIllisibleTest.php` · `test_chaque_fiche_de_l_espace_du_cabinet_a_une_cle_illisible_repond_404`
@@ -2828,6 +2845,43 @@ Chacun est écrit en L03 et couvre chaque table qu'un lot ajoute sans rien écri
   (décision de l'éditeur du 08/12/2026).
 - **Variantes d'isolation** : le même écran dans A2 pour un compte de A1 seul : « Page introuvable. » (A2 n'est pas
   dans sa portée) ; jamais « pas ouverte », qui dirait que A2 existe.
+
+### `tests/Feature/Socle/BoutonsSelonLaGardeTest` · `test_chaque_bouton_montre_si_et_seulement_si_le_serveur_accepte_le_geste`
+
+- **Lot** : L06 (le test et sa page d'essai) ; L12 et L11 y passent les premiers boutons, ceux des comptes et des
+  établissements ; chaque lot qui écrit un bouton est trouvé par la liste des pages et de leurs actions, sans rien
+  ajouter au test.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `ecrans.md` · Un bouton suit la garde de son geste,
+  - `CLAUDE.md` · 8. Écrans et gestes : pas de maquette,
+- **Données de départ** :
+  - `JeuDIsolation` ; chaque compte de A et de B (et, dès L46, du cabinet C), dans chacun de ses espaces ; chaque page
+    de chaque panneau (liste des routes) et chacune de ses actions Filament (en-tête, ligne de tableau, action groupée,
+    action de formulaire), lues sur la page elle-même ; chaque fiche que la page désigne.
+  - Une page d'essai (`tests/Fixtures/PagesEssai/BoutonSelonLeRole`) dont le bouton suit le nom du rôle (`role ===
+    'administrateur'`) alors que le serveur exige une autorisation de la société.
+- **Geste** : Pour chaque (compte, page, action, fiche visée) : lire si la page montre l'action en appelant la page
+  elle-même (`Livewire::test(<Page>)->assertActionVisible()` ou `assertActionHidden()`, c'est-à-dire la fonction
+  `visible()` ou `hidden()` de l'action), jamais une copie de sa condition écrite dans le test ; puis envoyer le geste
+  au serveur (`callAction()`, ou la route du geste) dans une transaction annulée, avec une saisie valable (le bon mot de
+  passe, le bon nom retapé).
+- **Résultat attendu** :
+  - Montrée si et seulement si acceptée : une action montrée que le serveur refuse, ou cachée alors qu'il l'accepte,
+    fait échouer le test, qui nomme la page, l'action, le compte et la fiche.
+  - La page d'essai fait échouer le test sur le compte qui a le rôle sans l'autorisation (montrée, refusée) et sur celui
+    qui a l'autorisation sans le rôle (cachée, acceptée) : la preuve que le test lit la page, pas une copie de sa
+    condition.
+  - Une action qu'aucun cas n'a essayée fait échouer le test (la liste des actions lues sur les pages est comparée à
+    celle des cas essayés) : un bouton ajouté par un lot est pris sans rien ajouter au test.
+  - Lire si un bouton est montré n'écrit rien : l'empreinte de la base est la même avant et après la lecture.
+- **Variantes d'isolation** :
+  - Autre établissement : AS (portée {A1}) sur les pages de A2 : la page est introuvable (404), aucune action n'est
+    montrée, et chaque geste envoyé est refusé par `page.introuvable` (« Page introuvable. »), HTTP 404.
+  - Autre société : P de B sur les fiches de A : aucune action montrée, chaque geste refusé par `page.introuvable` («
+    Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; rien de A n'est lu ni écrit.
+  - Compte d'un cabinet (L46 ajoute la variante) : CP et CS du cabinet C, lié à A, sur une fiche de A depuis l'espace du
+    cabinet : aucune action montrée, chaque geste refusé par `page.introuvable`, HTTP 404.
 
 ### `tests/Feature/Filament/RequetesRefuseesTest` · `test_dans_une_fenetre_ouverte_l_avis_se_place_sous_son_verrou_de_focus`
 

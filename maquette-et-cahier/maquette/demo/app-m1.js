@@ -83,28 +83,19 @@ function societeDeLaSessionM1() {
   return Lire.parUuid('societes', qui().societe);
 }
 /**
- * Pourquoi cet établissement ne se cède pas (societe-et-etablissements.md) : le texte de l'alerte, ou null. Seul le
- * propriétaire cède un établissement, une fois la société validée (avant, il le ferme pour cessation), ouvert ou déjà
- * fermé, et un établissement cédé ne se cède pas deux fois. « Céder » ne se montre que quand ce texte est null (m5).
- */
-function refusDeLaCessionM1({ moi, societe, cede }) {
-  if (moi.role !== 'prop') return 'Seul le propriétaire cède un établissement.';
-  if (societe === null || societe.validee_le === null) return 'Votre société n’est pas encore validée : un établissement ne se cède qu’une fois la société validée. D’ici là, fermez-le pour cessation.';
-  if (cede) return 'Cet établissement est déjà cédé.';
-  return null;
-}
-/**
- * « Fermer l'établissement » et « Rouvrir l'établissement », chacun seulement quand la garde de son geste le permet et
- * jamais sur un établissement cédé, qui ne se rouvre jamais (m5) ; « Céder » selon refusDeLaCessionM1.
+ * « Changer de SIRET », « Fermer l'établissement », « Rouvrir l'établissement » et « Céder l'établissement », chacun
+ * seulement quand la garde de son geste le permet (changement_de_siret.verifier, etablissement.fermer,
+ * etablissement.rouvrir, cession.verifier) et jamais sur un établissement que la page a cédé (transition.etabst), qui
+ * ne se rouvre jamais (m5).
  */
 function entreesDuMenuM1(e, gestes) {
   const entree = (action, libelle, icone, ton = '') => `<button type="button" class="menu-gestes__geste${ton}" role="menuitem" data-a="${action}" data-uuid="${e.uuid}">${hi(icone, 16)}${libelle}</button>`;
   const ouvert = e.statut === 'actif', accesATous = gestes.includes('etablissement.modifier.code'), cede = estCedeM1(e);
-  return (ouvert && accesATous && !cede ? entree('m1siret', 'Changer de SIRET', 'pin') : '')
+  return (gestes.includes('changement_de_siret.verifier') && !cede ? entree('m1siret', 'Changer de SIRET', 'pin') : '')
     + (ouvert && accesATous && !cede && !estPrincipalM1(e) ? entree('m1principal', 'Indiquer comme principal', 'store') : '')
     + (gestes.includes('etablissement.fermer') && !cede ? entree('m1fermer', 'Fermer l’établissement', 'lock', ' menu-gestes__geste--attention') : '')
     + (gestes.includes('etablissement.rouvrir') && !cede ? entree('m1rouvrir', 'Rouvrir l’établissement', 'uturn') : '')
-    + (refusDeLaCessionM1({ moi: qui(), societe: societeDeLaSessionM1(), cede }) === null ? entree('m1ceder', 'Céder l’établissement', 'lock', ' menu-gestes__geste--attention') : '');
+    + (gestes.includes('cession.verifier') && !cede ? entree('m1ceder', 'Céder l’établissement', 'lock', ' menu-gestes__geste--attention') : '');
 }
 const menuDeGestesM1 = (nom, entrees) => (entrees ? `<details class="menu-gestes"><summary class="menu-gestes__bouton" aria-label="Autres gestes : ${esc(nom)}" aria-haspopup="menu">${hi('ellipsis', 18)}</summary><div class="menu-gestes__liste" role="menu">${entrees}</div></details>` : '');
 function carteEtablissement(e) {
@@ -983,7 +974,8 @@ F.m1adminrole = ecrit('compte.modifier', f => {
 /* ------------------------------------------------------------------ les gestes qui attendent leur module (transition.<clé>)
    Transmettre la propriété, céder un établissement, indiquer l'établissement principal et changer de SIRET gardent leur
    geste de transition d'aujourd'hui : le corps contrôle la saisie comme avant et garde son effet dans la page (S).
-   La transmission fait d'abord vérifier le mot de passe redonné par le serveur (transmission.verifier, défaut 3). */
+   La transmission, la cession et le changement de SIRET font d'abord vérifier par le serveur leur garde et le mot de
+   passe redonné (transmission.verifier, cession.verifier, changement_de_siret.verifier, qui n'écrivent rien). */
 A.m1transmettre = affichage(ds => {
   const c = Lire.parUuid('users', ds.uuid);
   if (c === null) return ligneDisparueM1();
@@ -1017,15 +1009,20 @@ A.m1siret = affichage(ds => {
   fenetreSimple({ compte: '', etab: e.uuid, titre: 'Changer de SIRET', sousTitre: e.nom, ton: 'attention', icone: 'pin', formulaire: 'm1siret', bouton: 'Confirmer',
     champs: `<p class="fenetre__texte">L’établissement déménage : son nouveau SIRET, du même SIREN, est contrôlé au répertoire Sirene et prend effet aujourd’hui. L’établissement garde ses documents, son stock, son équipe et son historique ; l’ancien SIRET reste réservé et figure toujours sur les documents déjà émis. Un déménagement dans un autre territoire de TVA passe par un nouvel établissement.</p><div class="champ"><label class="champ__libelle" for="champ-nic-siret">NIC du nouveau SIRET</label><input class="champ__saisie nombre-fixe" id="champ-nic-siret" name="nic" maxlength="5" inputmode="numeric" autocomplete="off"></div><div class="champ"><label class="champ__libelle" for="champ-mdp-siret">Votre mot de passe</label><input class="champ__saisie" id="champ-mdp-siret" name="mdp" type="password" autocomplete="current-password"></div>` });
 });
-F.m1siret = ecrit('transition.etabst', f => {
+/* « Changer de SIRET » : l'écran contrôle le NIC saisi, sa forme puis sa présence au répertoire Sirene de la société
+   (Services.insee.etablissements()) ; puis le serveur vérifie la garde du geste et le mot de passe redonné
+   (changement_de_siret.verifier, qui n'écrit rien) : un mot de passe faux ou absent est refusé dans l'alerte de la
+   fenêtre (« Le mot de passe est incorrect. »). Accepté, la fenêtre se ferme : la maquette ne change pas encore de SIRET. */
+F.m1siret = ecrit('changement_de_siret.verifier', f => {
   const e = Lire.parUuid('etablissements', fval(f, 'etab')), nic = fval(f, 'nic');
   if (e === null) return ligneDisparueM1();
+  if (estCedeM1(e)) return montrerLAlerte('alerte-fenetre', Messages.texte('refus.etablissements.deja_cede', {}));
   if (!/^\d{5}$/.test(nic)) return montrerLAlerte('alerte-fenetre', 'Le NIC compte 5 chiffres.');
-  if (fval(f, 'mdp') === '') return montrerLAlerte('alerte-fenetre', 'Saisissez votre mot de passe.');
   if (!Services.insee.etablissements().some(x => x.siret === siretDeLEntree(nic))) return montrerLAlerte('alerte-fenetre', Messages.texte('refus.etablissements.siret_inconnu_au_repertoire', {}));
-  closeModal();
-  fiNotify('Cet établissement est libre : dans la maquette, créez plutôt un nouvel établissement avec lui.', 'warning');
-  return undefined;
+  return {
+    donnees: { etablissement: e.uuid, mot_de_passe: fval(f, 'mdp') }, alerte: 'alerte-fenetre',
+    apres: () => { closeModal(); fiNotify('Cet établissement est libre : dans la maquette, créez plutôt un nouvel établissement avec lui.', 'warning'); },
+  };
 });
 A.m1principal = affichage(ds => {
   const e = Lire.parUuid('etablissements', ds.uuid);
@@ -1050,18 +1047,22 @@ A.m1ceder = affichage(ds => {
   fenetreSimple({ compte: '', etab: e.uuid, titre: 'Céder l’établissement', sousTitre: e.nom, ton: 'attention', icone: 'lock', formulaire: 'm1ceder', bouton: 'Céder l’établissement',
     champs: `<p class="fenetre__texte">${e.statut === 'actif' ? 'La cession est définitive : l’établissement est fermé et ne se rouvrira pas. Ses journées en attente sont clôturées.' : 'La cession est définitive : l’établissement, déjà fermé, ne se rouvrira plus, et il n’est ni rouvert ni recontrôlé au répertoire Sirene pour être cédé.'}</p><div class="champ"><label class="champ__libelle" for="champ-nom-cession">Retapez le nom de l’établissement : ${esc(e.nom)}</label><input class="champ__saisie" id="champ-nom-cession" name="nom" autocomplete="off"></div><div class="champ"><label class="champ__libelle" for="champ-mdp-cession">Votre mot de passe</label><input class="champ__saisie" id="champ-mdp-cession" name="mdp" type="password" autocomplete="current-password"></div>` });
 });
-F.m1ceder = ecrit('transition.etabst', f => {
-  const e = Lire.parUuid('etablissements', fval(f, 'etab'));
-  if (e === null) return ligneDisparueM1();
-  const refus = refusDeLaCessionM1({ moi: qui(), societe: societeDeLaSessionM1(), cede: estCedeM1(e) });
-  if (refus !== null) return montrerLAlerte('alerte-fenetre', refus);
-  if (fval(f, 'nom') !== e.nom) return montrerLAlerte('alerte-fenetre', 'Le nom retapé n’est pas celui de l’établissement.');
-  if (fval(f, 'mdp') === '') return montrerLAlerte('alerte-fenetre', 'Saisissez votre mot de passe.');
+/* « Céder l'établissement » : le serveur vérifie la garde du geste (le propriétaire, une société validée, un
+   établissement pas encore cédé), le nom retapé et le mot de passe redonné (cession.verifier, qui n'écrit rien) ;
+   refusé, l'alerte de la fenêtre le dit et rien n'est gardé. Accepté, la cession est gardée dans la page
+   (transition.etabst) jusqu'au geste de la cession de son module. Un établissement que la page a déjà cédé ne se cède
+   pas deux fois : la base ne connaît pas encore cette cession, l'écran la refuse avant tout appel. */
+const enregistrerLaCessionM1 = ecrit('transition.etabst', e => {
   transitionsM1().cedes.push(e.uuid);
   closeModal();
   render();
   fiNotify('L’établissement ' + esc(e.nom) + ' est cédé.');
-  return undefined;
+});
+F.m1ceder = ecrit('cession.verifier', f => {
+  const e = Lire.parUuid('etablissements', fval(f, 'etab'));
+  if (e === null) return ligneDisparueM1();
+  if (estCedeM1(e)) return montrerLAlerte('alerte-fenetre', Messages.texte('refus.etablissements.deja_cede', {}));
+  return { donnees: { etablissement: e.uuid, nom: fval(f, 'nom'), mot_de_passe: fval(f, 'mdp') }, alerte: 'alerte-fenetre', apres: () => enregistrerLaCessionM1(e) };
 });
 /* « Créer un administrateur » : montré par la garde de la société (Autorisations.gestesDeLaSociete(), le propriétaire
    seul, dans une société de type entreprise) ; l'accès à tous les établissements ou à une sélection. */

@@ -22,11 +22,12 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
   const serveurDirect = (geste, donnees) => page.evaluate(async ([g, d]) => { const r = await serveur(g, d); return r.ok ? 'ok' : Messages.texte(r.refus.cle_message, r.refus.parametres); }, [geste, donnees]);
   /**
    * Les gestes d'un menu « ⋯ » (carte d'équipe, d'établissement) ou des boutons de l'en-tête d'une fiche, sous le nom de
-   * leur geste du catalogue ; « regler » est « Rôle et autorisations ». Les entrées qui n'ont pas de garde au registre
-   * (« Équipe de l'établissement », les gestes d'un administrateur et les transitions d'un établissement) ne s'y comptent
+   * leur geste du catalogue ; « regler » est « Rôle et autorisations ». « Changer de SIRET » et « Céder » ont leur garde
+   * au registre (changement_de_siret.verifier, cession.verifier ; correction 6). Les entrées qui n'en ont pas
+   * (« Équipe de l'établissement », les gestes d'un administrateur et « Indiquer comme principal ») ne s'y comptent
    * pas : leurs tests sont ceux de « les gestes d'un administrateur » et « les gestes d'un établissement qui attendent leur module ».
    */
-  const gestesDuMenu = `el => [...el.querySelectorAll('.menu-gestes__geste, .fi-hd .acts [data-a]')].map(b => b.dataset.a === 'm1statut' ? 'compte.' + b.dataset.geste : ({ m1nommer: 'compte.nommer_responsable', m1acces: 'compte.redonner_acces', m1identifiant: 'compte.afficher_identifiant', m1fermer: 'etablissement.fermer', m1rouvrir: 'etablissement.rouvrir', m1droits: 'regler' })[b.dataset.a] || b.dataset.a).filter(g => !['m1equipe', 'm1adminmod', 'm1adminrole', 'm1transmettre', 'm1siret', 'm1principal', 'm1ceder'].includes(g)).sort()`;
+  const gestesDuMenu = `el => [...el.querySelectorAll('.menu-gestes__geste, .fi-hd .acts [data-a]')].map(b => b.dataset.a === 'm1statut' ? 'compte.' + b.dataset.geste : ({ m1nommer: 'compte.nommer_responsable', m1acces: 'compte.redonner_acces', m1identifiant: 'compte.afficher_identifiant', m1fermer: 'etablissement.fermer', m1rouvrir: 'etablissement.rouvrir', m1siret: 'changement_de_siret.verifier', m1ceder: 'cession.verifier', m1droits: 'regler' })[b.dataset.a] || b.dataset.a).filter(g => !['m1equipe', 'm1adminmod', 'm1adminrole', 'm1transmettre', 'm1principal'].includes(g)).sort()`;
   /**
    * Les écarts entre les cartes de l'équipe affichée et Autorisations.gestesSur (« regler » : « Rôle et autorisations »).
    * « Afficher l'identifiant » est un geste de la fiche du compte seule, comme l'ancien « Afficher l'identifiant »
@@ -74,7 +75,7 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
       t.expect(ecart === null, cle + ', fiche de ' + c.nom + ' : le menu montre les gestes proposés (' + ecart + ')');
     }
     await t.aller(cle, { v: 'soc', t: 'etabs' });
-    const liste = await page.evaluate(source => [...document.querySelectorAll('.carte-etab')].map(carte => ({ code: carte.querySelector('.code-etab').textContent, montres: eval(source)(carte), attendus: [...Autorisations.gestesSurLEtablissement(carte.dataset.uuid)].filter(g => g === 'etablissement.fermer' || g === 'etablissement.rouvrir').sort() })).concat([{ code: 'Créer un établissement', montres: document.querySelector('[data-a="m1nouveau"]') ? ['etablissement.creer'] : [], attendus: Autorisations.gestesDeLaSociete().filter(g => g === 'etablissement.creer') }]), gestesDuMenu);
+    const liste = await page.evaluate(source => [...document.querySelectorAll('.carte-etab')].map(carte => ({ code: carte.querySelector('.code-etab').textContent, montres: eval(source)(carte), attendus: [...Autorisations.gestesSurLEtablissement(carte.dataset.uuid)].filter(g => ['etablissement.fermer', 'etablissement.rouvrir', 'cession.verifier', 'changement_de_siret.verifier'].includes(g)).sort() })).concat([{ code: 'Créer un établissement', montres: document.querySelector('[data-a="m1nouveau"]') ? ['etablissement.creer'] : [], attendus: Autorisations.gestesDeLaSociete().filter(g => g === 'etablissement.creer') }]), gestesDuMenu);
     liste.forEach(x => t.expect(JSON.stringify(x.montres) === JSON.stringify(x.attendus), cle + ', Établissements, ' + x.code + ' : montrés ' + x.montres + ' ; proposés ' + x.attendus));
     await t.aller(cle, { v: 'soc', t: 'roles' });
     const administrateur = await page.evaluate(() => ({ montre: !!document.querySelector('[data-a="m1adminnew"]'), propose: Autorisations.gestesDeLaSociete().includes('administrateur.creer') }));
@@ -85,7 +86,7 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
         const g = Autorisations.gestesSurLEtablissement(uuid), nom = document.getElementById('champ-nom'), code = document.getElementById('champ-code'), email = document.getElementById('champ-email');
         const cases = [...document.querySelectorAll('#f-m1activites input[name="activites"]')];
         return [
-          [JSON.stringify(eval(source)(document)), JSON.stringify(g.filter(x => x === 'etablissement.fermer' || x === 'etablissement.rouvrir').sort()), 'menu'],
+          [JSON.stringify(eval(source)(document)), JSON.stringify(g.filter(x => ['etablissement.fermer', 'etablissement.rouvrir', 'cession.verifier', 'changement_de_siret.verifier'].includes(x)).sort()), 'menu'],
           [nom.readOnly, !g.includes('etablissement.modifier'), 'nom en lecture seule'],
           [email.readOnly, !g.includes('etablissement.modifier'), 'e-mail en lecture seule'],
           [code.readOnly, !g.includes('etablissement.modifier.code'), 'code en lecture seule'],

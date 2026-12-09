@@ -1637,6 +1637,28 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Tests existants repris** :
   - `tests/Feature/Societe/MagasinResourceTest.php` · `test_choisir_un_etablissement_preremplit_le_nic_le_nom_l_adresse_et_le_code`
 
+### `tests/Feature/Tenancy/ReglesDeLaBase/EtablissementTest` · `test_etablissements_adresse_en_diffusion_partielle`
+
+- **Lot** : L11
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `cahier/2` · `etablissements.etablissements_adresse_en_diffusion_partielle`
+  - `societe-et-etablissements.md` · Un établissement en diffusion partielle (adresse exacte cachée
+- **Données de départ** :
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; A3 de A en diffusion partielle, sa voie et son code postal
+    écrits.
+- **Geste** : Requête SQL directe, un cas par ligne : insérer un établissement en diffusion partielle sans voie ; à la
+  voie vide ; à la voie faite d'espaces ; sans code postal ; sans voie ni code postal ; effacer la voie de A3 ; effacer
+  son code postal ; passer A1 (qui n'a ni voie tapée ni code postal) en diffusion partielle sans voie ni code postal ;
+  puis insérer un établissement en diffusion partielle avec une voie et un code postal, sans complément.
+- **Résultat attendu** :
+  - Chaque cas refusé : `QueryException`, SQLSTATE 23514, contrainte `etablissements_adresse_en_diffusion_partielle` ;
+    la réponse d'un geste donne `refus.etablissements.etablissements_adresse_en_diffusion_partielle` (« La voie et le
+    code postal de cet établissement sont obligatoires : en diffusion partielle, le répertoire Sirene ne les donne pas.
+    ») ; rien n'est écrit.
+  - Avec une voie et un code postal, sans complément : écrit.
+- **Variantes d'isolation** : sans objet : la règle ne lit que la ligne écrite.
+
 ### `tests/Feature/Authorization/ReglesDeLaBase/UserTest` · `test_users_pkey`
 
 - **Lot** : L04.
@@ -5905,6 +5927,69 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Autre société : P de B vise l'établissement fermé de A par son uuid : `page.introuvable` (« Page introuvable. »),
     HTTP 404, la même réponse qu'un uuid qui n'existe pas ; rien de A n'est écrit ni lu.
 
+### `tests/Feature/Authorization/PorteeDUnAdministrateurTest` · `test_portee_lue_changee_depuis_l_ouverture_refusee`
+
+- **Lot** : L12
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · « Rôle et autorisations » et « Modifier
+  - `comptes-et-equipe.md` · Administrateurs : seul le propriétaire les crée et
+  - `paiements-et-avoirs.md` · Les autres gestes sont protégés par leur état
+- **Données de départ** :
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; AS avec la portée {A1} ; AT avec l'accès à tous les
+    établissements.
+  - P a ouvert « Modifier la portée et les autorisations de société » de AS (`tous_lu` faux, `etablissements_lus` :
+    l'uuid de A1) et de AT (`tous_lu` vrai, aucun établissement).
+- **Geste** : P enregistre par `PUT /societe/{societe}/administrateurs/{compte}/portee` la portée voulue avec la portée
+  lue, un cas par ligne, la base remise à son état de départ avant chacun : A2 ajouté à AS depuis l'ouverture ; l'accès
+  à tous donné à AS depuis ; l'accès à tous retiré à AT depuis (AT passé à {A1}) ; AS à {A1, A2}, lue puis envoyée les
+  établissements dans l'autre ordre ; aucune portée lue ; `tous_lu` sans `etablissements_lus`, ou l'inverse ; une portée
+  lue d'une autre forme (`tous_lu` qui est un texte, `etablissements_lus` qui n'est pas une liste) ; une portée voulue
+  sans établissement avec une portée lue périmée.
+- **Résultat attendu** :
+  - Portée changée depuis (un établissement ajouté, l'accès à tous pris ou rendu) :
+    `refus.autorisations.changees_depuis_l_ouverture` (« Ces autorisations ont changé depuis l’ouverture de la fenêtre.
+    Fermez-la et rouvrez-la pour voir leur état. ») ; rien n'est écrit ni défait (A2 reste dans la portée de AS) ; base
+    inchangée (`affectations`, `autorisations_affectations`, `autorisations_societe` et `journal_audit` comptées avant
+    et après).
+  - Même portée, établissements dans un autre ordre (comparés comme un ensemble d'uuid), ou aucune portée lue : acceptée
+    ; `confirmation.administrateur.portee` (« Les établissements de l’administrateur sont enregistrés. ») ; une entrée
+    au journal d'audit avec l'ancienne et la nouvelle portée.
+  - Une moitié de la portée lue, ou une autre forme : refusée comme une saisie forgée (`ErreurTechnique` journalisée
+    avec le nom du champ, alerte `refus.base.structure` (« Cette opération n’a pas pu être enregistrée. Rien n’a été
+    modifié. »), HTTP 422), rien n'étant écrit.
+  - Ordre : la portée lue se compare après la garde (le propriétaire, un autre compte, administrateur) et avant la
+    portée voulue : la portée voulue sans établissement, avec une portée lue périmée, rend le refus de la portée lue, et
+    rien n'est écrit.
+- **Variantes d'isolation** :
+  - Autre compte : AT envoie la portée lue de AS : `refus.autorisation` (autorisation `proprietaire`, « Votre compte n’a
+    pas l’autorisation « Propriétaire de la société ». »), HTTP 403, avant toute comparaison ; base inchangée.
+  - Autre société : P de B envoie la portée lue de AS par son uuid : `page.introuvable` (« Page introuvable. »), HTTP
+    404, la même réponse qu'un uuid qui n'existe pas ; rien de A n'est écrit ni lu.
+
+### `tests/Feature/Authorization/PorteeDUnAdministrateurConcurrenceTest` · `test_deux_portees_enregistrees_du_meme_etat_lu`
+
+- **Lot** : L12
+- **Groupe** : `concurrence`.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · « Rôle et autorisations » et « Modifier
+  - `comptes-et-equipe.md` · Administrateurs : seul le propriétaire les crée et
+  - `paiements-et-avoirs.md` · Les autres gestes sont protégés par leur état
+- **Données de départ** :
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; AS avec la portée {A1} ; deux processus PHP réels sur
+    PostgreSQL (`DatabaseMigrations`), chacun avec une session de P et la même portée lue ({A1}, sans l'accès à tous).
+- **Geste** : Les deux processus, arrêtés à la même barrière, envoient au même instant par `PUT
+  /societe/{societe}/administrateurs/{compte}/portee` : l'un la portée {A1, A2}}, l'autre l'accès à tous les
+  établissements.
+- **Résultat attendu** :
+  - Une seule portée est écrite : les affectations de AS sont exactement celles de l'une des deux demandes (jamais
+    l'accès à tous avec une affectation de A2, ni l'inverse) ; une seule entrée au journal d'audit ; l'autre demande
+    reçoit `refus.autorisations.changees_depuis_l_ouverture` (« Ces autorisations ont changé depuis l’ouverture de la
+    fenêtre. Fermez-la et rouvrez-la pour voir leur état. »), rien d'autre n'est écrit.
+- **Variantes d'isolation** :
+  - Autre société : pendant ce temps, P de B change la portée d'un administrateur de B : écrite, sans attendre ni
+    changer la portée de AS.
+
 ### `tests/Feature/Authorization/ModifierUnCompteTest` · `test_vendeur_devient_observateur_et_inversement`
 
 - **Lot** : L12 ; L46 ajoute la variante du cabinet ; L50 celle de l'expert-comptable déclaré.
@@ -6716,22 +6801,73 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Autre société : P de B vise le compte V de A par son uuid : `page.introuvable` (« Page introuvable. »), HTTP 404,
     la même réponse qu'un uuid qui n'existe pas ; rien de A n'est écrit ni lu.
 
+### `tests/Feature/Authorization/NommerUnResponsableTest` · `test_nomination_changee_depuis_l_affichage_refusee`
+
+- **Lot** : L12
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · Dans l'« À faire » de l'espace de
+  - `comptes-et-equipe.md` · Sa nomination prend effet aussitôt ; le propriétaire
+  - `paiements-et-avoirs.md` · Les autres gestes sont protégés par leur état
+- **Données de départ** :
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; AS avec `societe.responsables.nommer`.
+  - V nommé responsable de A1 par AT, depuis le rôle de vendeur, avec ses cases d'avant {`client.archiver`,
+    `vente.remises_et_prix`} gardées (`avant_la_nomination`) ; P a lu la nomination comme la carte de l'« À faire » la
+    lit (`nomination_lue` : l'uuid de AT, le rôle `vendeur` et les deux cases).
+- **Geste** : P appelle `POST /societe/{societe}/comptes/{compte}/garder-la-nomination`, puis `POST
+  /societe/{societe}/comptes/{compte}/annuler-la-nomination`, avec la `nomination_lue` de départ, un cas par ligne, la
+  base remise à son état de départ avant chacun : la nomination annulée par AT puis refaite par AS (un autre
+  administrateur) ; annulée, V recoché avec {`client.archiver`} seul puis renommé par AT (d'autres cases d'avant) ;
+  annulée, V passé observateur puis renommé par AT (un autre rôle d'avant) ; la même nomination refaite à l'identique
+  par AT ; la nomination à jour, ses cases d'avant envoyées dans l'autre ordre ; aucune `nomination_lue` ; une
+  `nomination_lue` d'une autre forme (un texte, une liste, `nomme_par` qui n'est pas un texte, `autorisations_avant` qui
+  n'est pas une liste de textes, un champ de plus).
+- **Résultat attendu** :
+  - Autre administrateur, autres cases d'avant, autre rôle d'avant, pour chacun des deux gestes :
+    `refus.comptes.nomination_changee` (« Cette nomination a changé depuis l’affichage de la page. Rechargez la page
+    pour voir son état. ») ; base inchangée (`users`, `affectations`, `autorisations_affectations` et `journal_audit`
+    comptées avant et après) ; la nomination en attente reste celle d'aujourd'hui.
+  - Même nomination refaite à l'identique, cases dans un autre ordre (comparées comme un ensemble), ou aucune
+    `nomination_lue` : acceptée ; garder : `confirmation.compte.garder_nomination` (« La nomination est gardée. ») ;
+    annuler : `confirmation.compte.annuler_nomination` (« La nomination est annulée : le compte retrouve son rôle et ses
+    autorisations d’avant. »), V redevenu vendeur avec exactement ses cases d'avant ; une ligne au journal d'audit.
+  - Autre forme : refusée comme une saisie forgée (`ErreurTechnique` journalisée avec le nom du champ, alerte
+    `refus.base.structure` (« Cette opération n’a pas pu être enregistrée. Rien n’a été modifié. »), HTTP 422), rien
+    n'étant écrit.
+  - Ordre : le contrôle vient après la garde du geste et avant toute écriture ; une nomination déjà décidée rend
+    `refus.comptes.aucune_nomination_en_attente` (« Aucune nomination de ce compte n’attend votre décision. »), jamais
+    le refus de la nomination changée.
+  - Attend le choix de l'éditeur : le texte de `refus.comptes.nomination_changee`, écrit par la correction 5 et à
+    confirmer.
+- **Variantes d'isolation** :
+  - Autre compte : AS (ni le propriétaire ni l'auteur) envoie la `nomination_lue` à jour : `refus.autorisation`
+    (autorisation `proprietaire`, « Votre compte n’a pas l’autorisation « Propriétaire de la société ». »), HTTP 403,
+    avant toute comparaison ; base inchangée.
+  - Autre établissement : V2 nommé responsable de A2 par AT ; AS (portée {A1}) vise V2 : `page.introuvable` (« Page
+    introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas, avant tout contrôle d'autorisation ; rien ne
+    dit que la nomination existe.
+  - Autre société : P de B envoie la `nomination_lue` de V par son uuid : `page.introuvable` (« Page introuvable. »),
+    HTTP 404, la même réponse qu'un uuid qui n'existe pas ; rien de A n'est écrit ni lu.
+
 ### `tests/Feature/Authorization/AnnulerUneNominationTest` · `test_proprietaire_annule_et_le_compte_retrouve_son_etat`
 
 - **Lot** : L12
 - **Groupe** : aucun.
 - **Règles protégées** :
   - `comptes-et-equipe.md` · Sa nomination prend effet aussitôt ; le propriétaire
+  - `comptes-et-equipe.md` · Dans l'« À faire » de l'espace de
 - **Données de départ** :
   - `JeuDIsolation` du module 1 (en tête de ce fichier) ; V nommé responsable de A1 par AT (`avant_la_nomination`
     gardé).
-- **Geste** : P appelle `POST /societe/{societe}/comptes/{compte}/annuler-la-nomination`.
+- **Geste** : P appelle `POST /societe/{societe}/comptes/{compte}/annuler-la-nomination`, sans puis avec la
+  nomination lue à jour (`nomination_lue`).
 - **Résultat attendu** :
   - V redevient vendeur, avec exactement les cases d'avant ; la nomination n'attend plus ; entrée au journal d'audit ;
     `confirmation.compte.annuler_nomination` (« La nomination est annulée : le compte retrouve son rôle et ses
     autorisations d’avant. »).
-  - Attend l'écran de la maquette : l'« À faire » du tableau de bord (décision du coordinateur du 08/12/2026) ; le
-    test en navigateur de ce geste vient avec cet écran.
+  - Le geste en navigateur, depuis la carte de l'« À faire » de l'espace de la société (image p20 acceptée le
+    09/12/2026) : `tests/Browser/Equipe/NominationAFaireTest` ; la nomination lue par la carte :
+    `NommerUnResponsableTest` · `test_nomination_changee_depuis_l_affichage_refusee`.
 - **Variantes d'isolation** :
   - Autre société : P de B vise le compte V de A par son uuid : `page.introuvable` (« Page introuvable. »), HTTP 404,
     la même réponse qu'un uuid qui n'existe pas ; rien de A n'est écrit ni lu.
@@ -6747,14 +6883,17 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Groupe** : aucun.
 - **Règles protégées** :
   - `comptes-et-equipe.md` · Sa nomination prend effet aussitôt ; le propriétaire
+  - `comptes-et-equipe.md` · Dans l'« À faire » de l'espace de
 - **Données de départ** :
   - `JeuDIsolation` du module 1 (en tête de ce fichier) ; V nommé responsable de A1 par AT.
-- **Geste** : P appelle `POST /societe/{societe}/comptes/{compte}/garder-la-nomination`.
+- **Geste** : P appelle `POST /societe/{societe}/comptes/{compte}/garder-la-nomination`, sans puis avec la
+  nomination lue à jour (`nomination_lue`).
 - **Résultat attendu** :
   - V reste responsable ; l'état d'avant s'efface ; la nomination n'attend plus ; entrée au journal d'audit ;
     `confirmation.compte.garder_nomination` (« La nomination est gardée. »).
-  - Attend l'écran de la maquette : l'« À faire » du tableau de bord ; le test « nomination gardée » en navigateur
-    revient avec lui.
+  - Le geste en navigateur, depuis la carte de l'« À faire » de l'espace de la société (image p20 acceptée le
+    09/12/2026) : `tests/Browser/Equipe/NominationAFaireTest` ; la nomination lue par la carte :
+    `NommerUnResponsableTest` · `test_nomination_changee_depuis_l_affichage_refusee`.
 - **Variantes d'isolation** :
   - Autre société : P de B vise le compte V de A par son uuid : `page.introuvable` (« Page introuvable. »), HTTP 404,
     la même réponse qu'un uuid qui n'existe pas ; rien de A n'est écrit ni lu.
@@ -6785,6 +6924,32 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     réponse qu'un uuid qui n'existe pas, avant tout contrôle d'autorisation ; rien ne dit que la ligne existe.
 - **Tests existants repris** :
   - `tests/Feature/Societe/ResponsablesTest.php` · `test_l_administrateur_auteur_annule_sa_propre_nomination`
+
+### `tests/Feature/Authorization/AnnulerUneNominationConcurrenceTest` · `test_garder_et_annuler_en_meme_temps_une_seule_decision`
+
+- **Lot** : L12
+- **Groupe** : `concurrence`.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · Dans l'« À faire » de l'espace de
+  - `comptes-et-equipe.md` · Sa nomination prend effet aussitôt ; le propriétaire
+  - `paiements-et-avoirs.md` · Les autres gestes sont protégés par leur état
+- **Données de départ** :
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; V nommé responsable de A1 par AT, avec ses cases d'avant ;
+    deux processus PHP réels sur PostgreSQL (`DatabaseMigrations`), chacun avec une session de P et la même
+    `nomination_lue`, à jour.
+- **Geste** : Les deux processus, arrêtés à la même barrière, envoient au même instant, l'un `POST
+  /societe/{societe}/comptes/{compte}/garder-la-nomination`, l'autre `POST
+  /societe/{societe}/comptes/{compte}/annuler-la-nomination` ; puis, la nomination refaite par AT, deux annulations au
+  même instant.
+- **Résultat attendu** :
+  - Une seule décision est écrite : V reste responsable et l'état d'avant s'efface, ou V redevient vendeur avec
+    exactement ses cases d'avant, jamais un mélange des deux (rôle de l'un, cases de l'autre) ; une seule ligne au
+    journal d'audit ; l'autre demande reçoit `refus.comptes.aucune_nomination_en_attente` (« Aucune nomination de ce
+    compte n’attend votre décision. »), rien d'autre n'est écrit.
+  - Deux annulations : une seule est faite, une seule ligne au journal d'audit ; la seconde reçoit le même refus.
+- **Variantes d'isolation** :
+  - Autre société : pendant ce temps, P de B garde une nomination de B (faite par un administrateur de B) : chacune
+    n'attend que la ligne de sa société ; les deux sont écrites, sans rien de l'une dans l'autre.
 
 ### `tests/Feature/Authorization/TransmettreLaProprieteTest` · `test_transmission_par_un_lien_de_24_heures`
 
@@ -6821,6 +6986,85 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - `tests/Feature/Societe/TransmissionConcurrenceTest.php` · `test_deux_acceptations_simultanees_du_meme_lien_ne_transmettent_qu_une_fois`
   - `tests/Feature/Societe/TransmissionConcurrenceTest.php` · `test_un_acces_redonne_pendant_l_acceptation_d_une_transmission_la_fait_refuser`
   - `tests/Feature/Societe/TransmissionConcurrenceTest.php` · `test_une_transmission_acceptee_pendant_la_cloture_de_l_inscription_ne_garde_aucune_adresse_de_connexion`
+
+### `tests/Feature/Authorization/TransmettreLaProprieteTest` · `test_demande_controlee_dans_l_ordre_de_la_regle`
+
+- **Lot** : L12
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · « Transmettre la propriété » ne se montre
+  - `comptes-et-equipe.md` · Transmission de la propriété : le propriétaire la
+  - `comptes-et-equipe.md` · Gestes réservés au propriétaire : connecter la plateforme
+- **Données de départ** :
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; AT, administrateur actif, a choisi son mot de passe et
+    renseigné son adresse e-mail ; une société B dont le propriétaire a l'adresse de connexion `p.b@exemple.test` ;
+    `Mail::fake()`.
+- **Geste** : Demande de transmission par `POST /societe/{societe}/proprietaire/transmission` (le compte visé et le mot
+  de passe redonné), un cas par ligne, chacun ne manquant qu'à une condition, et chacun aussi avec toutes les conditions
+  suivantes manquantes : AT qui la demande ; l'inscription de A close ; P vers lui-même ; vers V (un membre) ; vers AS
+  suspendu, puis retiré ; un champ de plus (`adresse`) ; sans mot de passe ; un mot de passe faux ; AT dont le mot de
+  passe est encore son identifiant ; AT sans adresse e-mail ; l'adresse de AT égale à celle de P, aux majuscules et aux
+  blancs près ; égale à `p.b@exemple.test` ; une caisse personnelle de P ouverte (dès L24) ; puis toutes les conditions
+  remplies.
+- **Résultat attendu** :
+  - Chaque refus est celui de la première condition qui manque, dans l'ordre de la règle, avec son message, et rien
+    n'est écrit (`transmissions_propriete`, `users` et `journal_audit` comptées avant et après ; aucun e-mail) :
+  - les textes, dans cet ordre (Entrée : la clé de chacun de ces textes au catalogue des messages, que L12 ajoute) :
+    - AT : `refus.autorisation` (autorisation `proprietaire`, « Votre compte n’a pas l’autorisation « Propriétaire de la
+      société ». »), HTTP 403 (l'écran, qui ne lui montre pas le bouton, dit « Seul le propriétaire transmet la
+      propriété de la société. ») ;
+    - inscription close : « L’inscription de votre société est close : sa propriété ne se transmet plus. » ;
+    - P lui-même, V : « La propriété se transmet à un autre compte, administrateur de la société. » ; AS suspendu ou
+      retiré : « La propriété ne se transmet qu’à un administrateur actif. » ;
+    - champ de plus : refusée comme une saisie forgée (`ErreurTechnique` journalisée avec le nom du champ, alerte
+      `refus.base.structure` (« Cette opération n’a pas pu être enregistrée. Rien n’a été modifié. »), HTTP 422), rien
+      n'étant écrit ;
+    - sans mot de passe : « Saisissez votre mot de passe. » ; faux : `refus.mot_de_passe.incorrect` (« Le mot de passe
+      est incorrect. ») ;
+    - mot de passe encore l'identifiant : « Cet administrateur n’a pas encore choisi son propre mot de passe : il le
+      fait à sa prochaine connexion. » ; sans adresse : « Cet administrateur n’a pas encore renseigné son adresse e-mail
+      dans son profil. » ; l'adresse de P : « L’adresse de cet administrateur est votre adresse de connexion : il doit
+      en renseigner une autre dans son profil. » ;
+    - l'adresse du propriétaire de B : refusée, par un message qui ne dit rien de B (ni son nom, ni qu'une autre société
+      a cette adresse). Attend le choix de l'éditeur : le texte de ce message ;
+    - caisse ouverte : le message que le module 6 ajoute au catalogue (voir
+      `test_transmission_attend_les_caisses_fermees`).
+  - Toutes les conditions remplies : la proposition est écrite et le lien part à l'adresse de AT (voir
+    `test_transmission_par_un_lien_de_24_heures`).
+- **Variantes d'isolation** :
+  - Autre société : P vise par son uuid l'administrateur d'une autre société : `page.introuvable` (« Page introuvable.
+    »), HTTP 404, la même réponse qu'un uuid qui n'existe pas, avant tout autre contrôle ; rien de B n'est lu ni dit.
+  - Compte d'un cabinet (L46 ajoute la variante) : CP du cabinet C, lié à A, tente la transmission sur un compte de A :
+    `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas.
+
+### `tests/Feature/Authorization/TransmettreLaProprieteTest` · `test_mot_de_passe_incorrect_refuse_sans_rien_ecrire`
+
+- **Lot** : L12
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · « Transmettre la propriété » ne se montre
+  - `comptes-et-equipe.md` · Transmission de la propriété : le propriétaire la
+- **Données de départ** :
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; AT, administrateur actif, a choisi son mot de passe et
+    renseigné son adresse e-mail ; `Mail::fake()`.
+- **Geste** : P demande la transmission à AT par `POST /societe/{societe}/proprietaire/transmission`, un cas par ligne :
+  un mot de passe faux ; le mot de passe de AT ; le sien avec une espace de plus ; sans mot de passe ; un mot de passe
+  vide ; un champ non déclaré (`proprietaire`) avec le bon mot de passe ; puis le bon mot de passe.
+- **Résultat attendu** :
+  - Faux, celui d'un autre compte, ou avec une espace de plus : `refus.mot_de_passe.incorrect` (« Le mot de passe est
+    incorrect. ») ; sans mot de passe ou vide : « Saisissez votre mot de passe. » (Entrée : sa clé au catalogue) ; un
+    champ non déclaré : refusée comme une saisie forgée (`ErreurTechnique` journalisée avec le nom du champ, alerte
+    `refus.base.structure` (« Cette opération n’a pas pu être enregistrée. Rien n’a été modifié. »), HTTP 422), rien
+    n'étant écrit.
+  - Chaque refus : rien n'est écrit, ni proposition, ni table, ni ligne au journal d'audit (`transmissions_propriete`,
+    `users` et `journal_audit` comptées avant et après) ; aucun e-mail ; P reste propriétaire.
+  - Le bon mot de passe : la proposition est écrite, le lien part à AT.
+- **Variantes d'isolation** :
+  - Autre compte : AT, connecté, demande la transmission avec le mot de passe de P : `refus.autorisation` (autorisation
+    `proprietaire`, « Votre compte n’a pas l’autorisation « Propriétaire de la société ». »), HTTP 403, avant le mot de
+    passe ; rien n'est écrit.
+  - Autre société : P de B, avec son bon mot de passe, vise AT par son uuid : `page.introuvable` (« Page introuvable.
+    »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; rien de A n'est écrit ni lu.
 
 ### `tests/Feature/Authorization/TransmettreLaProprieteTest` · `test_un_seul_proprietaire_apres_la_transmission`
 
@@ -7275,6 +7519,29 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - `tests/Feature/Societe/ConnexionParIdentifiantTest.php` · `test_dans_l_espace_de_la_societe_toute_page_mene_au_choix_du_mot_de_passe_qui_s_y_ouvre`
   - `tests/Feature/Societe/ConnexionParIdentifiantTest.php` · `test_le_premier_mot_de_passe_choisi_a_la_connexion_porte_l_asterisque_des_champs_obligatoires`
   - `tests/Feature/Societe/ConnexionParIdentifiantTest.php` · `test_un_compte_promu_choisit_son_mot_de_passe_a_sa_connexion_suivante`
+
+### `tests/Feature/Authorization/PremierMotDePasseTest` · `test_filtre_des_comptes_au_proprietaire_seul`
+
+- **Lot** : L12
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · Dans « Comptes », espace de la société,
+  - `comptes-et-equipe.md` · À sa première connexion, une alerte conseille à
+- **Données de départ** :
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; V et V2 dont le mot de passe est encore l'identifiant ; O qui
+    a choisi le sien.
+- **Geste** : P, puis AT, puis AS ouvrent « Comptes » de l'espace de la société (`GET /societe/{societe}/comptes`), sans
+  puis avec le filtre du mot de passe dans l'adresse (`?mot_de_passe=identifiant`).
+- **Résultat attendu** :
+  - P : la page a la case « Mot de passe encore l'identifiant » ; cochée, elle ne garde que V et V2 ; chaque ligne dit
+    l'état du mot de passe de son compte.
+  - AT et AS : la page n'a pas la case, et son HTML ne porte l'état du mot de passe d'aucun compte (ni texte, ni
+    attribut, ni donnée de la page) ; le filtre dans l'adresse n'écarte aucune ligne : les mêmes comptes, dans le même
+    ordre, que sans lui.
+- **Variantes d'isolation** :
+  - Autre compte : AS ne lit que les comptes de sa portée {A1}, avec ou sans le filtre ; jamais V2 ni l'état de son mot
+    de passe.
+  - Autre société : P de B, avec le filtre, ne lit aucun compte de A.
 
 ### `tests/Feature/Authorization/PremierMotDePasseTest` · `test_identifiant_pour_mot_de_passe_seulement_sur_un_poste_reconnu`
 
@@ -7848,6 +8115,66 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     404, la même réponse qu'un uuid qui n'existe pas, avant tout contrôle d'autorisation ; rien ne dit que la ligne
     existe.
 
+### `tests/Feature/Authorization/CocherLesAutorisationsTest` · `test_etat_lu_change_depuis_l_ouverture_refuse`
+
+- **Lot** : L12
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · « Rôle et autorisations » et « Modifier
+  - `paiements-et-avoirs.md` · Les autres gestes sont protégés par leur état
+- **Données de départ** :
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; V avec {`client.archiver`, `vente.remises_et_prix`} ; AT avec
+    ses autorisations de société.
+  - P a ouvert « Rôle et autorisations » de V (`autorisations_lues` : ces deux cases) et « Modifier la portée et les
+    autorisations de société » de AT (`autorisations_societe_lues` : ses cases de société).
+- **Geste** : P enregistre par `PUT /societe/{societe}/comptes/{compte}/autorisations` (espace de la société) ou `PUT
+  /app/{etablissement}/equipe/{compte}/autorisations` (panneau de l'établissement) les cases voulues avec l'état lu, un
+  cas par ligne, la base remise à son état de départ avant chacun : une case cochée à V depuis l'ouverture (par R) ; une
+  case décochée depuis ; le même état lu, ses cases dans un autre ordre ; aucun état lu ; un état lu d'une autre forme
+  (un texte, une liste qui contient un nombre) ; pour AT, une case de société retirée depuis l'ouverture, puis l'état de
+  société lu dans un autre ordre ; O, sans le droit de cocher, envoie un état lu périmé.
+- **Résultat attendu** :
+  - Case cochée ou décochée depuis, case de société retirée depuis : `refus.autorisations.changees_depuis_l_ouverture`
+    (« Ces autorisations ont changé depuis l’ouverture de la fenêtre. Fermez-la et rouvrez-la pour voir leur état. ») ;
+    rien n'est écrit ni défait (la case cochée par R reste cochée) ; base inchangée (`autorisations_affectations`,
+    `autorisations_societe` et `journal_audit` comptées avant et après).
+  - Même état dans un autre ordre (comparé comme un ensemble), ou aucun état lu : accepté ; les cases voulues écrites,
+    une entrée `droits_modifies` au journal d'audit ; `confirmation.autorisations.cocher` (« Les autorisations sont
+    enregistrées. »).
+  - Autre forme : refusée comme une saisie forgée (`ErreurTechnique` journalisée avec le nom du champ, alerte
+    `refus.base.structure` (« Cette opération n’a pas pu être enregistrée. Rien n’a été modifié. »), HTTP 422), rien
+    n'étant écrit.
+  - Ordre : la garde du geste passe avant l'état lu (O reçoit le refus de sa garde, jamais celui de l'état lu), et
+    l'état lu avant toute écriture.
+- **Variantes d'isolation** :
+  - Autre établissement : R2 (responsable de A2) envoie l'état lu de V : `page.introuvable` (« Page introuvable. »),
+    HTTP 404, la même réponse qu'un uuid qui n'existe pas, avant tout contrôle d'autorisation.
+  - Autre société : P de B envoie l'état lu de V par son uuid : `page.introuvable` (« Page introuvable. »), HTTP 404, la
+    même réponse qu'un uuid qui n'existe pas ; rien de A n'est écrit ni lu.
+
+### `tests/Feature/Authorization/CocherLesAutorisationsConcurrenceTest` · `test_deux_enregistrements_du_meme_etat_lu`
+
+- **Lot** : L12
+- **Groupe** : `concurrence`.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · « Rôle et autorisations » et « Modifier
+  - `paiements-et-avoirs.md` · Les autres gestes sont protégés par leur état
+- **Données de départ** :
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; V avec {`client.archiver`} ; deux processus PHP réels sur
+    PostgreSQL (`DatabaseMigrations`), chacun avec une session de P et le même état lu ({`client.archiver`}).
+- **Geste** : Les deux processus, arrêtés à la même barrière, envoient au même instant par `PUT
+  /societe/{societe}/comptes/{compte}/autorisations` (espace de la société) ou `PUT
+  /app/{etablissement}/equipe/{compte}/autorisations` (panneau de l'établissement) : l'un {`client.archiver`,
+  `vente.remises_et_prix`}, l'autre aucune case.
+- **Résultat attendu** :
+  - Un seul enregistrement est écrit : les cases de V sont exactement celles de l'une des deux demandes, jamais un
+    mélange ; une seule entrée `droits_modifies` au journal d'audit ; l'autre demande reçoit
+    `refus.autorisations.changees_depuis_l_ouverture` (« Ces autorisations ont changé depuis l’ouverture de la fenêtre.
+    Fermez-la et rouvrez-la pour voir leur état. »), rien d'autre n'est écrit.
+- **Variantes d'isolation** :
+  - Autre établissement : pendant ce temps, R2 coche une case de V2 dans A2 : écrite, sans attendre ni changer les cases
+    de V.
+
 ### `tests/Feature/Authorization/DroitsDesRolesTest` · `test_proprietaire_a_tous_les_droits_sous_les_regles_communes`
 
 - **Lot** : L04 ; L22 ajoute la contre-passation, L11 la lecture seule.
@@ -8058,14 +8385,22 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Règles protégées** :
   - `ecrans.md` · Un écran de l'espace courant que le compte
   - `ecrans.md` · Le menu de l'espace de la société ne
+  - `ecrans.md` · Dans le panneau d'un établissement, sur toute route,
 - **Données de départ** :
   - `JeuDIsolation` du module 1 (en tête de ce fichier).
   - Fournisseur de données : chaque geste du module 1 et ses espaces (`compte.creer` : société et établissement ;
     `administrateur.creer` : société ; `etablissement.creer` : société et cabinet ; `compte.afficher_identifiant` :
     société seule ; …).
-- **Geste** : appeler chaque geste depuis un espace qui n'est pas le sien (une route d'un autre panneau).
+- **Geste** : Appeler chaque geste depuis un espace qui n'est pas le sien (une route d'un autre panneau) ; puis, la
+  session dans le panneau de A1 (P et AT y passent depuis l'espace de la société), chaque geste de l'espace de la
+  société (`administrateur.creer`, `etablissement.creer`, `compte.afficher_identifiant`) et l'adresse de chaque page de
+  la société.
 - **Résultat attendu** :
   - Chaque fois : `page.pas_ouverte` (« Cette page n’est pas ouverte à votre compte. »), HTTP 403 ; rien n'est écrit.
+  - Dans le panneau de A1, chaque page de la société rend `page.pas_ouverte` (« Cette page n’est pas ouverte à votre
+    compte. »), HTTP 403, sans la page, avec le menu de A1 ; la route d'un autre établissement de la portée du compte
+    (A2, pour P et AT) et celle d'un établissement absent : `page.introuvable` (« Page introuvable. »), HTTP 404, la
+    même réponse qu'un uuid qui n'existe pas ; rien n'est écrit.
 - **Variantes d'isolation** :
   - Compte d'un cabinet (L46 ajoute la variante) : CP et CS du cabinet C, lié à A, tentent un geste de la société sur
     une ligne de A depuis l'espace du cabinet : `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse
@@ -8276,9 +8611,12 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   établissement, création d'un établissement, journal d'audit) pour chaque compte, sur chaque compte et chaque
   établissement de sa société, et sur un compte et un établissement d'une autre société.
 - **Résultat attendu** :
-  - L'empreinte de toute la base (nombre de lignes et contenu de chaque table) est la même avant et après.
-  - La policy n'écrit jamais : une écriture dans une policy lève une exception, journalisée, et la page rend une
-    erreur technique, jamais une écriture silencieuse.
+  - L'empreinte de toute la base (nombre de lignes et contenu de chaque table du schéma, la liste des tables lue dans le
+    catalogue de PostgreSQL) est la même avant et après, et encore après les tâches différées : la file des tâches vidée
+    par le test, les rappels `defer()` et `afterResponse` exécutés ; aucune tâche n'est posée dans la file ni planifiée
+    (`Queue::fake()` et `Bus::fake()` les comptent à zéro).
+  - La policy n'écrit jamais : une écriture dans une policy lève une exception, journalisée, et la page rend une erreur
+    technique, jamais une écriture silencieuse.
 - **Variantes d'isolation** :
   - Chaque compte de chaque société, sur ses lignes et sur celles d'une autre société : aucune page ne change la base,
     qu'elle s'ouvre, soit refusée ou introuvable.
@@ -8511,6 +8849,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Règles protégées** :
   - `societe-et-etablissements.md` · À la création, PILIQI propose la liste des
   - `societe-et-etablissements.md` · Le SIRET, à clé de contrôle valide, actif
+  - `societe-et-etablissements.md` · La création contrôle tout ce qui est propre
 - **Données de départ** :
   - `JeuDIsolation` du module 1 (en tête de ce fichier) ; le répertoire Sirene répondu par `Http::fake` (« Données du
     module 1 ») ; `Http::preventStrayRequests()`.
@@ -8518,7 +8857,12 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   cabinet), un cas par ligne : AS (sans l'accès à tous) ; AS sans « Établissements : créer…, modifier, fermer et
   rouvrir » ; SIRET de 13 chiffres ; clé fausse ; SIRET d'un autre SIREN ; SIRET déjà pris ; SIRET réservé ; société
   suspendue ; nom vide ; code d'une lettre ; « Je vends moi-même ici » sans mot de passe, puis avec un faux ; AT qui
-  coche « Je vends moi-même ici » ; nom vide avec un SIRET inconnu, puis avec un SIRET fermé au répertoire.
+  coche « Je vends moi-même ici » ; nom vide avec un SIRET inconnu, puis avec un SIRET fermé au répertoire ; le code
+  `LYO` (déjà pris, A1 ouvert), puis `FDF` (A2 fermé par la fabrique du test), chacun avec un SIRET inconnu, fermé,
+  puis en diffusion partielle au répertoire ; un e-mail sans arobase ; un e-mail de 151 caractères ; une voie, puis
+  un complément, de 256 caractères ; un code postal de 4 chiffres (ces trois derniers pour le SIRET en diffusion
+  partielle) ; puis, de l'autre côté de chaque limite : un e-mail de 150 caractères, une voie et un complément de
+  255 caractères, un code postal de 5 chiffres.
 - **Résultat attendu** :
   - Chaque cas, son refus : `refus.autorisation` (autorisation `acces_a_tous_les_etablissements`, « Votre compte n’a
     pas l’autorisation « Accès à tous les établissements de la société ». »), HTTP 403 (AS) ; `refus.autorisation`
@@ -8532,7 +8876,14 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     obligatoire. ») (nom vide, avec un SIRET inconnu ou fermé aussi) ; `refus.etablissements.code_invalide` (« Le code
     de l’établissement compte de 2 à 10 lettres ou chiffres. ») ; `refus.mot_de_passe.incorrect` (« Le mot de passe
     est incorrect. ») (sans mot de passe, faux mot de passe) ; `refus.autorisation` (autorisation `proprietaire`, «
-    Votre compte n’a pas l’autorisation « Propriétaire de la société ». »), HTTP 403 (AT).
+    Votre compte n’a pas l’autorisation « Propriétaire de la société ». »), HTTP 403 (AT) ;
+    `refus.etablissements.etablissements_societe_id_code_unique` (« Un établissement de la société a déjà ce code. ») (code `LYO` ou `FDF`, quel que
+    soit le statut de l'établissement qui l'a et l'état du SIRET au répertoire) ;
+    `refus.etablissements.email_invalide` (« L’adresse e-mail n’est pas valide. ») (sans arobase, 151 caractères) ;
+    `refus.etablissements.adresse_invalide` (« L’adresse compte au plus 255 caractères. ») (voie ou complément de 256) ;
+    `refus.etablissements.code_postal_invalide` (« Le code postal compte 5 chiffres. ») (4 chiffres).
+  - De l'autre côté de chaque limite (e-mail de 150 caractères, voie et complément de 255, code postal de 5
+    chiffres) : le contrôle passe, et la création lit le répertoire une fois, puis crée l'établissement.
   - Chaque fois : aucune requête à l'API Sirene (`Http::assertNothingSent()`) ; base inchangée (`etablissements`,
     `sirets_etablissements`, `periodes_activite`, `affectations`, `autorisations_affectations` et `journal_audit`
     comptées avant et après).
@@ -8543,6 +8894,44 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     part, pour ce SIRET composé, qui est inconnu (`refus.etablissements.siret_inconnu_au_repertoire` (« Ce SIRET est
     inconnu au répertoire Sirene de l’INSEE : l’établissement ne peut être ni créé ni rouvert dans PILIQI. À la
     création, vérifiez le NIC saisi. »)) ; aucune requête pour un SIRET de B, rien de B n'est lu ni dit.
+  - Compte d'un cabinet (L46) : `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui
+    n'existe pas, avant toute requête.
+
+### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_repertoire_muet`
+
+- **Lot** : L11
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · La fermeture et la réouverture refusent tout champ
+  - `societe-et-etablissements.md` · À la création, PILIQI propose la liste des
+  - `inscription-et-verification.md` · Chaque nouvel établissement, changement de SIRET ou réouverture
+- **Données de départ** :
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; `Http::fake` qui répond à l'adresse du SIRET …00038 de A par
+    une erreur 503, puis par un délai dépassé (`ConnectionException`) ; `Http::preventStrayRequests()`.
+- **Geste** : P crée l'établissement du NIC 00038 (code `TER`) par `POST /societe/{societe}/etablissements` (espace de
+  la société ; `POST /cabinet/etablissements` dans un cabinet) pendant chaque panne ; puis la panne finie ; puis,
+  pendant la panne, la même demande avec le code `LYO` (déjà pris), avec un SIRET à clé fausse, par AS (sans l'accès à
+  tous), avec « Je vends moi-même ici » et un faux mot de passe, avec un champ forgé.
+- **Résultat attendu** :
+  - Chaque panne : `refus.etablissements.repertoire_muet` (« Le répertoire Sirene ne répond pas pour le moment. Rien n’a
+    été modifié ; réessayez dans quelques minutes. ») ; rien n'est créé : base inchangée (`etablissements`,
+    `sirets_etablissements`, `periodes_activite`, `affectations`, `autorisations_affectations` et `journal_audit`
+    comptées avant et après) ; aucun SIRET réservé ; une seule requête à l'API Sirene (`Http::assertSentCount(1)`) ; le
+    détail de la panne va au journal technique, jamais à l'écran.
+  - La panne finie, la même demande crée l'établissement (`confirmation.etablissement.creer` (« Établissement CAVE
+    FERRAND créé. »)).
+  - Un refus de PILIQI passe avant la panne et garde son message, sans requête (`Http::assertNothingSent()`) :
+    `refus.etablissements.etablissements_societe_id_code_unique` (« Un établissement de la société a déjà ce code. ») ;
+    `refus.etablissements.siret_invalide` (« Ce SIRET n’est pas valide. ») ; `refus.autorisation` (autorisation
+    `acces_a_tous_les_etablissements`, « Votre compte n’a pas l’autorisation « Accès à tous les établissements de la
+    société ». »), HTTP 403 ; `refus.mot_de_passe.incorrect` (« Le mot de passe est incorrect. ») ; le champ forgé
+    refusée comme une saisie forgée (`ErreurTechnique` journalisée avec le nom du champ, alerte `refus.base.structure`
+    (« Cette opération n’a pas pu être enregistrée. Rien n’a été modifié. »), HTTP 422), rien n'étant écrit.
+- **Variantes d'isolation** :
+  - Autre société : P de B, pendant la panne, tape le NIC 00038 : le SIRET se compose avec le SIREN de B ; une seule
+    requête, pour ce SIRET de B, inconnu au répertoire (`refus.etablissements.siret_inconnu_au_repertoire` (« Ce SIRET
+    est inconnu au répertoire Sirene de l’INSEE : l’établissement ne peut être ni créé ni rouvert dans PILIQI. À la
+    création, vérifiez le NIC saisi. »)) ; aucune requête pour un SIRET de A ; rien de A n'est lu ni dit.
   - Compte d'un cabinet (L46) : `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui
     n'existe pas, avant toute requête.
 
@@ -9023,14 +9412,15 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     postal ; commune 69266, Villeurbanne ; 47.11G en NAF 2025).
 - **Geste** : P tape le NIC 00095, tape la voie « 3 rue Francis de Pressensé », le complément « Au fond de la cour »
   et le code postal 69100, et appelle `POST /societe/{societe}/etablissements` (espace de la société ; `POST
-  /cabinet/etablissements` dans un cabinet) ; puis la même demande sans voie, ni complément, ni code postal ; puis
+  /cabinet/etablissements` dans un cabinet) ; puis la même demande sans complément ; puis
   avec une voie de 255, puis de 256 caractères, et un complément de 256 ; puis la même demande avec une ville, puis
   une commune, ajoutée.
 - **Résultat attendu** :
   - Voie, complément et code postal tapés : gardés ; commune 69266, ville « Villeurbanne », territoire `metropole`,
     lus à l'entrée ; code d'activité `47.11G`, nomenclature `naf_2025` ; `diffusion_partielle` vrai, lu à l'entrée et
     jamais à la demande ; `etablissement_verifie_le` à l'instant du geste.
-  - Sans voie, ni complément, ni code postal : créé, l'adresse et le code postal vides.
+  - Sans complément : créé, le complément vide ; la voie et le code postal sont obligatoires (voir
+    `test_voie_et_code_postal_obligatoires_en_diffusion_partielle`).
   - 255 caractères : gardée ; 256 : `refus.etablissements.adresse_invalide` (« L’adresse compte au plus 255
     caractères. ») ; base inchangée (`etablissements`, `sirets_etablissements`, `periodes_activite`, `affectations`,
     `autorisations_affectations` et `journal_audit` comptées avant et après).
@@ -9038,6 +9428,57 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     le nom du champ, alerte `refus.base.structure` (« Cette opération n’a pas pu être enregistrée. Rien n’a été
     modifié. »), HTTP 422), rien n'étant écrit.
 - **Variantes d'isolation** : sans objet : la diffusion partielle ne lit que l'entrée du SIRET demandé.
+
+### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_voie_et_code_postal_obligatoires_en_diffusion_partielle`
+
+- **Lot** : L11
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · Un établissement en diffusion partielle (adresse exacte cachée
+  - `cahier/2` · `etablissements.etablissements_adresse_en_diffusion_partielle`
+- **Données de départ** :
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; le répertoire Sirene répondu par `Http::fake` (« Données du
+    module 1 ») ; `Http::preventStrayRequests()` ; l'entrée active en diffusion partielle (…00095, commune 69266,
+    Villeurbanne) ; une entrée en diffusion partielle à Saint-Martin (commune 97801).
+- **Geste** : P crée l'établissement du NIC 00095 par `POST /societe/{societe}/etablissements` (espace de la société ;
+  `POST /cabinet/etablissements` dans un cabinet), un cas par ligne : sans voie ; une voie vide ; une voie faite
+  d'espaces ; sans code postal ; un code postal vide ; un code postal fait d'espaces ; ni voie ni code postal, avec un
+  complément ; rien de tapé ; à Saint-Martin, sans voie ; puis la voie et le code postal, sans complément.
+- **Résultat attendu** :
+  - Chaque cas sans voie ou sans code postal : `refus.etablissements.etablissements_adresse_en_diffusion_partielle` («
+    La voie et le code postal de cet établissement sont obligatoires : en diffusion partielle, le répertoire Sirene ne
+    les donne pas. ») ; base inchangée (`etablissements`, `sirets_etablissements`, `periodes_activite`, `affectations`,
+    `autorisations_affectations` et `journal_audit` comptées avant et après) ; une seule requête à l'API Sirene (la
+    règle de la base refuse après la lecture).
+  - La voie et le code postal, sans complément : créé, le complément vide.
+- **Variantes d'isolation** :
+  - Autre société : P de B, avec le NIC 00095 : le SIRET se compose avec le SIREN de B, inconnu au répertoire ; rien de
+    A n'est lu.
+
+### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_diffusion_partielle_d_un_entrepreneur_individuel_cache_l_enseigne`
+
+- **Lot** : L11
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · Un établissement en diffusion partielle (adresse exacte cachée
+  - `societe-et-etablissements.md` · À la création, PILIQI propose la liste des
+- **Données de départ** :
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; le répertoire Sirene répondu par `Http::fake` (« Données du
+    module 1 ») ; `Http::preventStrayRequests()` ; pour chaque catégorie juridique du fournisseur de données (1000,
+    2110, 2900, 3110, 5499, 5710, 9220, 9900), une unité de cette catégorie et l'un de ses établissements en diffusion
+    partielle, qui ont une enseigne et un nom commercial à l'INSEE.
+- **Geste** : Le propriétaire de chaque unité ouvre la création d'un établissement (la liste des établissements du
+  SIREN), puis crée celui en diffusion partielle par `POST /societe/{societe}/etablissements` (espace de la société ;
+  `POST /cabinet/etablissements` dans un cabinet), sa voie et son code postal tapés.
+- **Résultat attendu** :
+  - Catégorie 1000 (entrepreneur individuel) et catégories commençant par 2 : ni l'enseigne ni le nom commercial ne sont
+    lus, proposés ni écrits ; le nom de l'établissement est celui qu'a tapé le propriétaire ; seules la commune et
+    l'activité sont lues.
+  - Catégories 3110 à 9900 : l'enseigne et le nom commercial sont gardés et proposés comme nom de l'établissement ;
+    l'adresse reste cachée.
+  - Une catégorie juridique qui n'a pas quatre chiffres, à l'INSEE : erreur technique journalisée, rien n'est créé.
+- **Variantes d'isolation** : sans objet : chaque cas ne lit que l'unité et l'établissement du SIREN de son
+  propriétaire.
 
 ### `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_premier_etablissement_principal_et_periode_si_la_societe_est_validee`
 
@@ -9352,6 +9793,32 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Établissement fermé : ni formulaire, ni écriture.
   - Compte d'un cabinet (L46) et expert-comptable déclaré (L50) : `page.introuvable` (« Page introuvable. »), HTTP
     404, la même réponse qu'un uuid qui n'existe pas.
+
+### `tests/Feature/Tenancy/ModifierUnEtablissementTest` · `test_voie_et_code_postal_obligatoires_en_diffusion_partielle`
+
+- **Lot** : L11
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · Un établissement en diffusion partielle (adresse exacte cachée
+  - `cahier/2` · `etablissements.etablissements_adresse_en_diffusion_partielle`
+- **Données de départ** :
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; A3 créé en diffusion partielle (…00095, commune 69266,
+    Villeurbanne), voie « 3 rue Francis de Pressensé », complément « Au fond de la cour », code postal 69100.
+- **Geste** : Par `PATCH /societe/{societe}/etablissements/{etablissement}`, P puis AT, un cas par ligne : la voie
+  effacée ; la voie à `null` ; la voie faite d'espaces ; le code postal effacé ; le code postal à `null` ; la voie et le
+  code postal effacés, le complément tapé ; le complément effacé.
+- **Résultat attendu** :
+  - Voie ou code postal effacés, à `null` ou faits d'espaces :
+    `refus.etablissements.etablissements_adresse_en_diffusion_partielle` (« La voie et le code postal de cet
+    établissement sont obligatoires : en diffusion partielle, le répertoire Sirene ne les donne pas. ») ; A3 inchangé ;
+    aucune entrée au journal d'audit.
+  - Le complément effacé : accepté ; une entrée `etablissement_modifie` au journal d'audit, le complément avant et
+    après.
+- **Variantes d'isolation** :
+  - Autre établissement : AS (sélection sans A3) : `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse
+    qu'un uuid qui n'existe pas.
+  - Autre société : P de B : `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui
+    n'existe pas.
 
 ### `tests/Feature/Tenancy/ModifierUnEtablissementTest` · `test_adresse_de_255_caracteres_au_plus`
 
@@ -9905,6 +10372,71 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - `tests/Feature/Societe/GestesPendantLaFermetureConcurrenceTest.php` · `test_un_geste_simultane_a_la_fermeture_du_magasin_passe_avant_elle_ou_est_refuse_apres`
   - `tests/Feature/Societe/GestesPendantLaFermetureConcurrenceTest.php` · `test_un_geste_commence_dans_le_magasin_ferme_est_refuse_avant_sa_reouverture_comme_apres`
 
+### `tests/Feature/Tenancy/FermerUnEtablissementTest` · `test_champs_non_declares_refuses_avant_toute_lecture`
+
+- **Lot** : L11
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · La fermeture et la réouverture refusent tout champ
+  - `societe-et-etablissements.md` · La société ferme elle-même un établissement et le
+- **Données de départ** :
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; A2 ouvert ; le répertoire Sirene répondu par `Http::fake` («
+    Données du module 1 ») ; `Http::preventStrayRequests()`.
+- **Geste** : P ferme A2 par `POST /societe/{societe}/etablissements/{etablissement}/fermeture` (motif `temporaire` et
+  mot de passe), chaque fois avec un seul champ de plus, un cas par champ forgé : `repertoire` (une entrée du
+  répertoire), `statut`, `territoire`, `motif_fermeture`, `diffusion_partielle`, `etablissement_verifie_le`,
+  `code_commune`, `siret`, `societe`, `fin`, `etat` ; chacun avec le bon mot de passe, puis avec un faux ; puis la même
+  demande sans champ de plus.
+- **Résultat attendu** :
+  - Chaque champ forgé, avec le bon comme avec le faux mot de passe : refusée comme une saisie forgée (`ErreurTechnique`
+    journalisée avec le nom du champ, alerte `refus.base.structure` (« Cette opération n’a pas pu être enregistrée. Rien
+    n’a été modifié. »), HTTP 422), rien n'étant écrit (jamais le refus du mot de passe : le champ se refuse avant lui)
+    ; base inchangée (`etablissements`, `sirets_etablissements`, `periodes_activite`, `affectations`,
+    `autorisations_affectations` et `journal_audit` comptées avant et après) ; aucune requête à l'API Sirene
+    (`Http::assertNothingSent()`).
+  - Sans champ de plus : A2 fermé, `confirmation.etablissement.fermer` (« Établissement Morel Fort-de-France fermé. »).
+- **Variantes d'isolation** :
+  - Autre établissement : AS (portée {A1}) envoie la demande forgée sur A2 : `page.introuvable` (« Page introuvable. »),
+    HTTP 404, la même réponse qu'un uuid qui n'existe pas, avant le contrôle des champs ; rien ne dit que A2 existe.
+  - Autre société : P de B envoie la demande forgée sur A2 par son uuid : `page.introuvable` (« Page introuvable. »),
+    HTTP 404, la même réponse qu'un uuid qui n'existe pas ; rien de A n'est écrit ni lu.
+
+### `tests/Feature/Tenancy/ListeDesEtablissementsTest` · `test_jour_de_fermeture_au_calendrier_du_territoire`
+
+- **Lot** : L11 ; L02 donne le calendrier des dix territoires.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · La carte d'un établissement fermé dit « Fermé
+  - `caisse-et-clotures.md` · Le calendrier d'un établissement est celui de son
+  - `outillage.md` · chaque établissement suit l'heure locale de son territoire
+  - `isolation-et-lectures.md` · Une référence vers une ligne qu'un compte ne
+- **Données de départ** :
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; des établissements de A créés par la fabrique, fermés pour
+    cessation, la dernière période d'activité de chacun finie le 31/12/2026 à 23 h 30 UTC (`2026-12-31T23:30:00Z`) : un
+    en Martinique, un à Saint-Barthélemy, un à Saint-Pierre-et-Miquelon, un en métropole (Paris), un en Corse, un à La
+    Réunion.
+  - A4 de A fermé, rouvert puis refermé : ses périodes finies le 10/03/2027 puis le 20/06/2027 à 12 h UTC ; A5 de A
+    fermé sans période d'activité ; A6 de A fermé, sa période finie, sans territoire (chargé par la procédure de
+    l'éditeur, sans contrôle concluant) ; A1 ouvert.
+  - Un administrateur de A d'une sélection {A2, A4}, créé par le test.
+- **Geste** : Lire la liste des établissements de la portée qu'affiche « Établissements » de l'espace de la société (la
+  lecture permise de `isolation-et-lectures.md`), son champ `ferme_le`, pour P, AT, AS et l'administrateur de la
+  sélection.
+- **Résultat attendu** :
+  - `ferme_le` est un jour « AAAA-MM-JJ », jamais un instant ni une heure : `2026-12-31` pour la Martinique,
+    Saint-Barthélemy et Saint-Pierre-et-Miquelon ; `2027-01-01` pour Paris, la Corse et La Réunion ; le jour se calcule
+    au fuseau du territoire de l'établissement (`Calendrier`, L02), jamais à celui de l'application (UTC) ni de Paris :
+    les deux côtés de minuit le prouvent.
+  - A4 : `2027-06-20`, la fin de la dernière période, jamais celle de la première.
+  - A5 (sans période), A6 (sans territoire) et A1 (ouvert) : `null`.
+  - Aucune colonne nouvelle : le jour se lit de `periodes_activite.fin` et du territoire de l'établissement ; lire
+    n'écrit rien (empreinte de la base la même avant et après).
+- **Variantes d'isolation** :
+  - Autre établissement : l'administrateur de la sélection {A2, A4} ne lit que A2 et A4, et leurs jours ; AS (portée
+    {A1}) ne lit que A1 ; rien des autres établissements de A, ni leur nombre.
+  - Autre société : P de B ne lit que B1 ; un établissement de B fermé à la même heure n'est jamais dans la liste de A,
+    ni aucun jour de A dans celle de B.
+
 ### `tests/Feature/Tenancy/RouvrirUnEtablissementTest` · `test_proprietaire_rouvre_apres_le_controle_au_repertoire`
 
 - **Lot** : L11 ; L46 ajoute la variante du cabinet ; L50 celle de l'expert-comptable déclaré.
@@ -9992,6 +10524,70 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Compte d'un cabinet (L46) et expert-comptable déclaré (L50) : `page.introuvable` (« Page introuvable. »), HTTP
     404, la même réponse qu'un uuid qui n'existe pas, aucune requête.
 
+### `tests/Feature/Tenancy/RouvrirUnEtablissementTest` · `test_champs_non_declares_refuses_avant_toute_lecture`
+
+- **Lot** : L11
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · La fermeture et la réouverture refusent tout champ
+  - `societe-et-etablissements.md` · La société ferme elle-même un établissement et le
+- **Données de départ** :
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; A2 fermé temporairement, son entrée active au répertoire ; le
+    répertoire Sirene répondu par `Http::fake` (« Données du module 1 ») ; `Http::preventStrayRequests()`.
+- **Geste** : P rouvre A2 par `POST /societe/{societe}/etablissements/{etablissement}/reouverture` (mot de passe),
+  chaque fois avec un seul champ de plus, un cas par champ forgé : `repertoire` (une entrée du répertoire), `statut`,
+  `territoire`, `motif_fermeture`, `diffusion_partielle`, `etablissement_verifie_le`, `code_commune`, `siret`,
+  `societe`, `fin`, `etat`, `motif` ; chacun avec le bon mot de passe, puis avec un faux ; puis la même demande sans
+  champ de plus.
+- **Résultat attendu** :
+  - Chaque champ forgé, avec le bon comme avec le faux mot de passe : refusée comme une saisie forgée (`ErreurTechnique`
+    journalisée avec le nom du champ, alerte `refus.base.structure` (« Cette opération n’a pas pu être enregistrée. Rien
+    n’a été modifié. »), HTTP 422), rien n'étant écrit ; A2 reste fermé ; base inchangée (`etablissements`,
+    `sirets_etablissements`, `periodes_activite`, `affectations`, `autorisations_affectations` et `journal_audit`
+    comptées avant et après) ; aucune requête à l'API Sirene (`Http::assertNothingSent()`) : une entrée du répertoire
+    envoyée par l'écran n'est jamais lue.
+  - Sans champ de plus : une seule requête (`Http::assertSentCount(1)`), A2 rouvert.
+- **Variantes d'isolation** :
+  - Autre établissement : AS (portée {A1}) envoie la demande forgée sur A2 : `page.introuvable` (« Page introuvable. »),
+    HTTP 404, la même réponse qu'un uuid qui n'existe pas, sans requête.
+  - Autre société : P de B envoie la demande forgée sur A2 par son uuid : `page.introuvable` (« Page introuvable. »),
+    HTTP 404, la même réponse qu'un uuid qui n'existe pas ; rien de A n'est écrit ni lu.
+
+### `tests/Feature/Tenancy/RouvrirUnEtablissementTest` · `test_repertoire_muet`
+
+- **Lot** : L11
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · La fermeture et la réouverture refusent tout champ
+  - `societe-et-etablissements.md` · La société ferme elle-même un établissement et le
+  - `inscription-et-verification.md` · Chaque nouvel établissement, changement de SIRET ou réouverture
+- **Données de départ** :
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; A2 fermé temporairement, son entrée active au répertoire ;
+    `Http::fake` qui répond à l'adresse du SIRET de A2 par une erreur 503, puis par un délai dépassé
+    (`ConnectionException`) ; `Http::preventStrayRequests()`.
+- **Geste** : P rouvre A2 par `POST /societe/{societe}/etablissements/{etablissement}/reouverture`, avec son mot de
+  passe, pendant chaque panne ; puis la panne finie ; puis, pendant la panne, la même demande avec un faux mot de passe,
+  puis par AS sans « Établissements : créer…, modifier, fermer et rouvrir », puis avec un champ forgé.
+- **Résultat attendu** :
+  - Chaque panne : `refus.etablissements.repertoire_muet` (« Le répertoire Sirene ne répond pas pour le moment. Rien n’a
+    été modifié ; réessayez dans quelques minutes. ») ; A2 reste fermé ; base inchangée (`etablissements`,
+    `sirets_etablissements`, `periodes_activite`, `affectations`, `autorisations_affectations` et `journal_audit`
+    comptées avant et après) ; une seule requête à l'API Sirene (`Http::assertSentCount(1)`) ; le détail de la panne va
+    au journal technique, jamais à l'écran.
+  - La panne finie, la même demande rouvre A2 (`confirmation.etablissement.rouvrir` (« Établissement Morel
+    Fort-de-France rouvert. »)).
+  - Un refus de PILIQI passe avant la panne et garde son message, sans requête (`Http::assertNothingSent()`) :
+    `refus.mot_de_passe.incorrect` (« Le mot de passe est incorrect. ») ; `refus.autorisation` (autorisation
+    `societe.etablissements.gerer`, « Votre compte n’a pas l’autorisation « Établissements : créer (avec tous les
+    établissements), modifier, fermer et rouvrir ». »), HTTP 403 ; le champ forgé refusée comme une saisie forgée
+    (`ErreurTechnique` journalisée avec le nom du champ, alerte `refus.base.structure` (« Cette opération n’a pas pu
+    être enregistrée. Rien n’a été modifié. »), HTTP 422), rien n'étant écrit.
+- **Variantes d'isolation** :
+  - Autre société : P de B rouvre A2 par son uuid pendant la panne : `page.introuvable` (« Page introuvable. »), HTTP
+    404, la même réponse qu'un uuid qui n'existe pas, sans requête ; rien de A n'est lu.
+  - Autre établissement : AS (portée {A1}) sur A2 : `page.introuvable` (« Page introuvable. »), HTTP 404, la même
+    réponse qu'un uuid qui n'existe pas, sans requête.
+
 ### `tests/Feature/Tenancy/RouvrirUnEtablissementTest` · `test_etablissement_ouvert_refuse`
 
 - **Lot** : L11
@@ -10031,22 +10627,30 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 
 ### `tests/Feature/Tenancy/CederUnEtablissementTest` · `test_seul_le_proprietaire_cede_une_societe_validee`
 
-- **Lot** : L11 ; Attend l'écran de la maquette : le geste de la cession (`etabcede`) reste sur sa transition et se
-  rebranche avec son module.
+- **Lot** : L11 ; Attend l'écran de la maquette : l'écriture de la cession (la fermeture pour `cession`, la sortie du
+  stock au coût moyen) reste une transition de la page (`transition.etabst`) jusqu'à son module ; la garde, le nom
+  retapé et le mot de passe sont vérifiés par la base de la maquette (`cession.verifier`, correction 6).
 - **Groupe** : aucun.
 - **Règles protégées** :
   - `societe-et-etablissements.md` · Seul le propriétaire cède un établissement (nom de
   - `societe-et-etablissements.md` · Une activité reprise par une autre société s'ouvre
+  - `societe-et-etablissements.md` · « Céder » ne se montre qu'au propriétaire
+  - `comptes-et-equipe.md` · Gestes réservés au propriétaire : connecter la plateforme
 - **Données de départ** :
   - `JeuDIsolation` du module 1 (en tête de ce fichier) ; A2 ouvert, puis fermé temporairement ; une société N non
     validée.
-- **Geste** : P cède A2 en retapant son nom et son mot de passe ; AT tente la cession ; P de N tente de céder.
+- **Geste** : par `POST /societe/{societe}/etablissements/{etablissement}/cession` (le nom retapé et le mot de passe), P cède A2
+  ouvert, puis, dans une autre base, A2 fermé temporairement ; AT, AS et R tentent la cession de A1 avec leur propre
+  mot de passe ; P de N tente de céder l'établissement de N.
 - **Résultat attendu** :
   - P : A2 fermé pour `cession` (ou passé à la cession s'il était fermé), sans réouverture ni contrôle au répertoire ;
     le stock sort au coût moyen, journalisé (dès L17) ; rien d'autre ne bouge.
-  - AT : `refus.autorisation` (autorisation `proprietaire`, « Votre compte n’a pas l’autorisation « Propriétaire de la
-    société ». »), HTTP 403 ; N non validée : refusé, un établissement s'y ferme pour cessation (message de la
-    maquette, Entrée).
+  - AT, AS et R : `refus.autorisation` (autorisation `proprietaire`, « Votre compte n’a pas l’autorisation «
+    Propriétaire de la société ». »), HTTP 403, avant le nom et le mot de passe ; N non validée :
+    `refus.etablissements.cession_avant_validation` (« Votre société n’est pas encore validée : un établissement ne se cède qu’une fois la société validée. D’ici là, fermez-le pour cessation. »),
+    avant le nom et le mot de passe ; chaque refus : base inchangée (`etablissements`, `sirets_etablissements`, `periodes_activite`, `affectations`, `autorisations_affectations` et `journal_audit` comptées avant et après).
+  - L'écran ne montre « Céder » qu'au propriétaire d'une société validée, pour un établissement pas encore cédé
+    (`tests/Browser/Comptes/GestesDAdministrateurDesFichesTest`).
 - **Variantes d'isolation** :
   - Autre société : P de B vise la fiche d'un établissement de A par son uuid : `page.introuvable` (« Page
     introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; rien de A n'est écrit ni lu.
@@ -10061,10 +10665,110 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - `tests/Feature/Societe/FermerEtRouvrirMagasinTest.php` · `test_seul_le_proprietaire_cede_un_magasin_ferme_en_retapant_son_nom`
   - `tests/Feature/Societe/FermerEtRouvrirMagasinTest.php` · `test_un_magasin_ferme_avant_la_validation_se_cede_une_fois_la_societe_validee`
 
+### `tests/Feature/Tenancy/CederUnEtablissementTest` · `test_nom_retape_et_mot_de_passe_verifies_sans_rien_ecrire`
+
+- **Lot** : L11 ; Attend l'écran de la maquette : l'écriture de la cession (la fermeture pour `cession`, la sortie du
+  stock au coût moyen) reste une transition de la page (`transition.etabst`) jusqu'à son module ; la garde, le nom
+  retapé et le mot de passe sont vérifiés par la base de la maquette (`cession.verifier`, correction 6).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · « Céder » ne se montre qu'au propriétaire
+  - `societe-et-etablissements.md` · Seul le propriétaire cède un établissement (nom de
+- **Données de départ** :
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; A validée ; A2 « Morel Fort-de-France » ouvert ; A3 de A fermé
+    temporairement.
+- **Geste** : P demande la cession de A2 par `POST /societe/{societe}/etablissements/{etablissement}/cession`, un cas
+  par ligne : le nom « Morel Fort de France » (un tiret en moins) ; le nom en minuscules ; le nom de A1 (« Morel Lyon »)
+  ; sans nom ; le bon nom et un faux mot de passe ; le bon nom et le mot de passe de AT ; le bon nom sans mot de passe ;
+  le bon nom et un mot de passe vide ; un champ de plus (`motif_fermeture`) avec le bon nom et le bon mot de passe ; un
+  nom faux et un faux mot de passe ; puis le bon nom et le bon mot de passe, pour A2, puis pour A3.
+- **Résultat attendu** :
+  - Nom faux, en minuscules, d'un autre établissement, ou absent : `refus.etablissements.nom_retape` (« Le nom retapé
+    n’est pas celui de l’établissement. ») ; un nom faux avec un faux mot de passe : le refus du nom (le nom se contrôle
+    avant le mot de passe).
+  - Mot de passe faux, d'un autre compte, absent ou vide : `refus.mot_de_passe.incorrect` (« Le mot de passe est
+    incorrect. »).
+  - Champ de plus : refusée comme une saisie forgée (`ErreurTechnique` journalisée avec le nom du champ, alerte
+    `refus.base.structure` (« Cette opération n’a pas pu être enregistrée. Rien n’a été modifié. »), HTTP 422), rien
+    n'étant écrit, avant le nom et le mot de passe.
+  - Chaque refus : base inchangée (`etablissements`, `sirets_etablissements`, `periodes_activite`, `affectations`,
+    `autorisations_affectations` et `journal_audit` comptées avant et après) ; A2 garde son statut ; aucune sortie de
+    stock (dès L17) ; aucune requête à l'API Sirene.
+  - Le bon nom et le bon mot de passe : A2 cédé (fermé pour `cession`) ; A3, déjà fermé, passe à la cession sans être
+    rouvert ni recontrôlé au répertoire ; une entrée au journal d'audit par cession.
+- **Variantes d'isolation** :
+  - Autre compte : AT, avec le bon nom de A2 et son propre bon mot de passe : `refus.autorisation` (autorisation
+    `proprietaire`, « Votre compte n’a pas l’autorisation « Propriétaire de la société ». »), HTTP 403 ; rien n'est
+    écrit.
+  - Autre établissement : AS (portée {A1}) sur A2 : `page.introuvable` (« Page introuvable. »), HTTP 404, la même
+    réponse qu'un uuid qui n'existe pas, avant tout contrôle d'autorisation.
+  - Autre société : P de B, avec le nom de A2 et son propre mot de passe, vise A2 par son uuid : `page.introuvable` («
+    Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; rien de A n'est écrit ni lu.
+  - Compte d'un cabinet (L46 ajoute la variante) : CP du cabinet C, lié à A, tente la cession de A2 : `page.introuvable`
+    (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas.
+
+### `tests/Feature/Tenancy/CederUnEtablissementTest` · `test_un_etablissement_cede_ne_se_cede_plus`
+
+- **Lot** : L11 ; Attend l'écran de la maquette : l'écriture de la cession (la fermeture pour `cession`, la sortie du
+  stock au coût moyen) reste une transition de la page (`transition.etabst`) jusqu'à son module ; la garde, le nom
+  retapé et le mot de passe sont vérifiés par la base de la maquette (`cession.verifier`, correction 6).
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · « Céder » ne se montre qu'au propriétaire
+  - `societe-et-etablissements.md` · Seul le propriétaire cède un établissement (nom de
+  - `paiements-et-avoirs.md` · Les autres gestes sont protégés par leur état
+  - `cahier/2` · `etablissements.etablissements_cede_ne_se_rouvre_pas`
+- **Données de départ** :
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; A2 cédé (`ferme('cession')`).
+- **Geste** : P demande de nouveau la cession de A2 par `POST
+  /societe/{societe}/etablissements/{etablissement}/cession`, avec le bon nom et le bon mot de passe ; puis il le ferme
+  par `POST /societe/{societe}/etablissements/{etablissement}/fermeture` et le rouvre par `POST
+  /societe/{societe}/etablissements/{etablissement}/reouverture` ; puis il lit les gestes que la page de A2 lui propose.
+- **Résultat attendu** :
+  - Cession : `refus.etablissements.deja_cede` (« Cet établissement est déjà cédé. »), avant le nom et le mot de passe ;
+    base inchangée (`etablissements`, `sirets_etablissements`, `periodes_activite`, `affectations`,
+    `autorisations_affectations` et `journal_audit` comptées avant et après).
+  - Fermeture : `refus.etablissements.deja_ferme` (« Cet établissement est déjà fermé. ») ; réouverture :
+    `refus.etablissements.ne_se_rouvre_pas` (« Cet établissement ne se rouvre pas. ») ; A2 reste cédé.
+  - Les gestes proposés sur A2 (la même garde que le serveur) : ni « Céder », ni « Fermer », ni « Rouvrir ».
+- **Variantes d'isolation** :
+  - Autre société : P de B demande la cession de A2 par son uuid : `page.introuvable` (« Page introuvable. »), HTTP 404,
+    la même réponse qu'un uuid qui n'existe pas, jamais « déjà cédé » ; rien de A n'est lu.
+
+### `tests/Feature/Tenancy/CederUnEtablissementConcurrenceTest` · `test_deux_cessions_en_meme_temps_une_seule`
+
+- **Lot** : L11 ; Attend l'écran de la maquette : l'écriture de la cession (la fermeture pour `cession`, la sortie du
+  stock au coût moyen) reste une transition de la page (`transition.etabst`) jusqu'à son module ; la garde, le nom
+  retapé et le mot de passe sont vérifiés par la base de la maquette (`cession.verifier`, correction 6).
+- **Groupe** : `concurrence`.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · « Céder » ne se montre qu'au propriétaire
+  - `societe-et-etablissements.md` · Seul le propriétaire cède un établissement (nom de
+  - `paiements-et-avoirs.md` · Les autres gestes sont protégés par leur état
+- **Données de départ** :
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; A2 ouvert ; deux processus PHP réels sur PostgreSQL
+    (`DatabaseMigrations`), chacun avec une session de P.
+- **Geste** : Les deux processus, arrêtés à la même barrière, envoient au même instant la cession de A2 par `POST
+  /societe/{societe}/etablissements/{etablissement}/cession`, avec le bon nom et le bon mot de passe ; puis, dans une
+  autre base, l'un la cession de A2, l'autre sa fermeture pour `cessation` par `POST
+  /societe/{societe}/etablissements/{etablissement}/fermeture`.
+- **Résultat attendu** :
+  - Deux cessions : une seule est faite (A2 fermé pour `cession`, une entrée au journal d'audit, une seule sortie de
+    stock dès L17) ; l'autre reçoit `refus.etablissements.deja_cede` (« Cet établissement est déjà cédé. »), rien
+    d'autre n'est écrit.
+  - Cession et fermeture : l'une passe, puis l'autre suit l'état qu'elle a laissé (la cession d'un établissement fermé
+    pour cessation passe, sans réouverture ; la fermeture d'un établissement cédé reçoit
+    `refus.etablissements.deja_ferme` (« Cet établissement est déjà fermé. »)) ; jamais deux périodes ouvertes ni un
+    motif perdu.
+- **Variantes d'isolation** :
+  - Autre société : pendant ce temps, P de B cède un établissement de B : chacune n'attend que la ligne de sa société ;
+    les deux sont écrites.
+
 ### `tests/Feature/Tenancy/ChangerLeSiretTest` · `test_changement_de_siret_controle_au_repertoire`
 
-- **Lot** : L11 ; Attend l'écran de la maquette : le geste du changement de SIRET (`etabsiret`) reste sur sa
-  transition et se rebranche avec son module.
+- **Lot** : L11 ; Attend l'écran de la maquette : l'écriture du changement de SIRET (le nouveau SIRET, l'ancien réservé)
+  reste une transition de la page (`transition.etabst`) jusqu'à son module ; la garde et le mot de passe sont vérifiés
+  par la base de la maquette (`changement_de_siret.verifier`, correction 6), le NIC saisi par l'écran.
 - **Groupe** : aucun.
 - **Règles protégées** :
   - `societe-et-etablissements.md` · Un changement de SIRET (déménagement) se fait par
@@ -10075,7 +10779,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Données de départ** :
   - `JeuDIsolation` du module 1 (en tête de ce fichier) ; le répertoire Sirene répondu par `Http::fake` (« Données du
     module 1 ») avec une nouvelle entrée active de A, même commune que A1, et une d'un autre territoire.
-- **Geste** : P change le SIRET de A1 pour la nouvelle entrée ; puis pour l'entrée d'un autre territoire.
+- **Geste** : par `POST /societe/{societe}/etablissements/{etablissement}/changement-de-siret` (le NIC et le mot de passe), P change le SIRET de
+  A1 pour la nouvelle entrée ; puis pour l'entrée d'un autre territoire.
 - **Résultat attendu** :
   - Même territoire : même établissement et son historique, nouveau SIRET effectif le jour même, l'ancien reste
     réservé (`sirets_etablissements`), contrôle au répertoire daté.
@@ -10087,6 +10792,80 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     A1 sur une ligne de A depuis l'espace du cabinet : `page.introuvable` (« Page introuvable. »), HTTP 404, la même
     réponse qu'un uuid qui n'existe pas ; aucun compte d'un cabinet n'ouvre l'espace de la société ni un établissement
     de A.
+
+### `tests/Feature/Tenancy/ChangerLeSiretTest` · `test_qui_change_le_siret_et_quand`
+
+- **Lot** : L11 ; Attend l'écran de la maquette : l'écriture du changement de SIRET (le nouveau SIRET, l'ancien réservé)
+  reste une transition de la page (`transition.etabst`) jusqu'à son module ; la garde et le mot de passe sont vérifiés
+  par la base de la maquette (`changement_de_siret.verifier`, correction 6), le NIC saisi par l'écran.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · Un changement de SIRET (déménagement) se fait par
+  - `comptes-et-equipe.md` · Autorisé à gérer les établissements, il modifie le
+  - `societe-et-etablissements.md` · Dans une société suspendue, résiliée ou révoquée, fermer
+  - `ecrans.md` · Un bouton suit la garde de son geste,
+- **Données de départ** :
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; A validée ; A2 fermé temporairement ; une nouvelle entrée
+    active de A au répertoire, même commune que A1 puis que A2 ; le répertoire Sirene répondu par `Http::fake` («
+    Données du module 1 ») ; `Http::preventStrayRequests()`.
+- **Geste** : Demande de changement de SIRET par `POST
+  /societe/{societe}/etablissements/{etablissement}/changement-de-siret`, chacun avec son bon mot de passe, un cas par
+  ligne : P sur A1 ; AT sur A1 ; AT sans « Établissements : créer…, modifier, fermer et rouvrir » ; AS (avec cette case,
+  sans l'accès à tous) sur A1 ; R et V sur A1 ; P sur A2 fermé ; P sur A1, A suspendue, puis résiliée, puis révoquée ;
+  puis les gestes que la page de A1 et celle de A2 proposent à chacun.
+- **Résultat attendu** :
+  - P et AT sur A1 : acceptés (une requête à l'API Sirene chacun).
+  - AT sans la case : `refus.autorisation` (autorisation `societe.etablissements.gerer`, « Votre compte n’a pas
+    l’autorisation « Établissements : créer (avec tous les établissements), modifier, fermer et rouvrir ». »), HTTP 403
+    ; AS : `refus.autorisation` (autorisation `acces_a_tous_les_etablissements`, « Votre compte n’a pas l’autorisation «
+    Accès à tous les établissements de la société ». »), HTTP 403 ; R et V, depuis le panneau de A1 : le geste n'est pas
+    de leur espace, `page.pas_ouverte` (« Cette page n’est pas ouverte à votre compte. »), HTTP 403.
+  - A2 fermé : `refus.etablissements.ferme` (« Cet établissement est fermé. ») ; A suspendue, résiliée ou révoquée :
+    `refus.societe.pas_active` (« La société n’est pas active. »).
+  - Chaque refus : avant le mot de passe et avant toute requête à l'API Sirene (`Http::assertNothingSent()`) ; base
+    inchangée (`etablissements`, `sirets_etablissements`, `periodes_activite`, `affectations`,
+    `autorisations_affectations` et `journal_audit` comptées avant et après).
+  - « Changer de SIRET » est proposé à P et à AT sur A1 seulement, jamais sur A2 fermé ni dans une société qui n'est
+    plus active, jamais à AS, R ni V : proposé si et seulement si accepté.
+- **Variantes d'isolation** :
+  - Autre établissement : AS sur A2 : `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid
+    qui n'existe pas, avant tout contrôle d'autorisation.
+  - Autre société : P de B vise A1 par son uuid : `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse
+    qu'un uuid qui n'existe pas.
+  - Compte d'un cabinet (L46 ajoute la variante) : CP du cabinet C, lié à A, sur A1 : `page.introuvable` (« Page
+    introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas.
+
+### `tests/Feature/Tenancy/ChangerLeSiretTest` · `test_mot_de_passe_incorrect_refuse_sans_rien_ecrire`
+
+- **Lot** : L11 ; Attend l'écran de la maquette : l'écriture du changement de SIRET (le nouveau SIRET, l'ancien réservé)
+  reste une transition de la page (`transition.etabst`) jusqu'à son module ; la garde et le mot de passe sont vérifiés
+  par la base de la maquette (`changement_de_siret.verifier`, correction 6), le NIC saisi par l'écran.
+- **Groupe** : aucun.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · Un changement de SIRET (déménagement) se fait par
+  - `comptes-et-equipe.md` · Autorisé à gérer les établissements, il modifie le
+  - `inscription-et-verification.md` · Chaque nouvel établissement, changement de SIRET ou réouverture
+- **Données de départ** :
+  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; une nouvelle entrée active de A au répertoire, même commune
+    que A1 ; le répertoire Sirene répondu par `Http::fake` (« Données du module 1 ») ; `Http::preventStrayRequests()`.
+- **Geste** : P demande le changement de SIRET de A1 pour cette entrée par `POST
+  /societe/{societe}/etablissements/{etablissement}/changement-de-siret`, un cas par ligne : un faux mot de passe ; le
+  mot de passe de AT ; sans mot de passe ; un mot de passe vide ; un champ de plus (`territoire`) avec le bon mot de
+  passe ; un champ de plus et un faux mot de passe ; puis le bon mot de passe.
+- **Résultat attendu** :
+  - Faux, d'un autre compte, absent ou vide : `refus.mot_de_passe.incorrect` (« Le mot de passe est incorrect. ») ; un
+    champ de plus, avec le bon comme avec le faux mot de passe : refusée comme une saisie forgée (`ErreurTechnique`
+    journalisée avec le nom du champ, alerte `refus.base.structure` (« Cette opération n’a pas pu être enregistrée. Rien
+    n’a été modifié. »), HTTP 422), rien n'étant écrit.
+  - Chaque refus : A1 garde son SIRET ; base inchangée (`etablissements`, `sirets_etablissements`, `periodes_activite`,
+    `affectations`, `autorisations_affectations` et `journal_audit` comptées avant et après) ; aucune requête à l'API
+    Sirene (`Http::assertNothingSent()`) : le mot de passe se contrôle avant la lecture du répertoire.
+  - Le bon mot de passe : une seule requête (`Http::assertSentCount(1)`), le nouveau SIRET effectif le jour même.
+- **Variantes d'isolation** :
+  - Autre compte : AT avec le mot de passe de P : `refus.mot_de_passe.incorrect` (« Le mot de passe est incorrect. ») ;
+    rien n'est écrit.
+  - Autre société : P de B, avec son bon mot de passe, vise A1 par son uuid : `page.introuvable` (« Page introuvable.
+    »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; rien de A n'est écrit ni lu.
 
 ### `tests/Feature/Tenancy/SocieteQuiNEstPlusActiveTest` · `test_rien_ne_se_cree_ni_ne_se_rouvre`
 
@@ -10364,6 +11143,7 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - `outillage.md` · Heure des territoires :
   - `outillage.md` · chaque établissement suit l'heure locale de son territoire
   - `CLAUDE.md` · Le calendrier d'un établissement est celui de son
+  - `outillage.md` · une page qui montre des heures de plusieurs
 - **Données de départ** :
   - Horloge figée ; les dix territoires : métropole, Corse, Guadeloupe, Martinique, La Réunion, Guyane, Mayotte,
     Saint-Martin, Saint-Barthélemy, Saint-Pierre-et-Miquelon.
@@ -10376,6 +11156,11 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Chaque territoire a son fuseau : `Europe/Paris` (métropole et Corse), `America/Guadeloupe`, `America/Martinique`,
     `Indian/Reunion`, `America/Cayenne`, `Indian/Mayotte`, `America/Marigot`, `America/St_Barthelemy`,
     `America/Miquelon` (dix territoires, quand `cahier/5` L02 n'en écrit encore que cinq).
+  - Chaque territoire a son libellé de l'heure, dans l'ordre de `Territoire::cases()` (dix cas) : « heure de Paris »
+    (métropole et Corse), « heure de la Guadeloupe », « heure de la Martinique », « heure de la Guyane », « heure de La
+    Réunion », « heure de Mayotte », « heure de Saint-Martin », « heure de Saint-Barthélemy », « heure de
+    Saint-Pierre-et-Miquelon » (les trois derniers sur le modèle de la règle, « heure de la Martinique », avec les noms
+    des territoires d'`outillage.md`).
 - **Variantes d'isolation** : sans objet : le calendrier ne lit aucune donnée d'une société.
 - **Tests existants repris** :
   - `tests/Feature/Calendrier/HeureLocaleTest.php` · `test_un_magasin_de_la_martinique_vend_a_20_heures_au_jour_local_et_cloture_a_minuit_local`
@@ -13805,6 +14590,52 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - `tests/Feature/Tenancy/SelecteurDeMagasinTest.php` · `test_un_vendeur_d_un_seul_magasin_ne_voit_que_lui`
   - `tests/Feature/Tenancy/SelecteurDeMagasinTest.php` · `test_le_proprietaire_voit_tous_les_magasins_de_sa_societe`
 
+### `tests/Browser/Panneaux/PagesDeLaSocieteDansUnEtablissementTest` · `test_page_de_la_societe_non_ouverte_sans_son_menu`
+
+- **Lot** : L06 ; L11 et L12 ajoutent leurs pages de la société, L05 le journal d'audit.
+- **Groupe** : navigateurs.
+- **Règles protégées** :
+  - `ecrans.md` · Dans le panneau d'un établissement, sur toute route,
+  - `ecrans.md` · Un écran de l'espace courant que le compte
+  - `ecrans.md` · Le menu de l'espace de la société ne
+  - `ecrans.md` · Un bouton suit la garde de son geste,
+  - `CLAUDE.md` · Aucun écran ni aucun message du panneau d'un
+- **Données de départ** :
+  - `JeuDesEcransDuModule1` (en tête de ce fichier) ; C. Ferrand donne à L. Ferrand la portée {`LYO`, `FDF`} (une
+    administratrice d'une sélection de deux établissements) ; chacun des deux, depuis l'espace de la société, ouvre le
+    panneau de `FDF` (la session passe dans le panneau de cet établissement).
+- **Geste** : Dans le panneau de `FDF`, chacun ouvre l'adresse des huit pages de la société : le tableau de bord de la
+  société, « Comptes », la fiche de son propre compte, « Établissements », la fiche de `FDF` dans la société, « Créer un
+  établissement », « Journal d'audit » et « La société » ; puis l'adresse du panneau de `LYO` (de la portée de L.
+  Ferrand), de `MAR` (hors de sa portée) et d'un établissement absent (un uuid tiré) ; il ouvre le menu du compte (par
+  son nom en haut) puis clique le nom de l'établissement en tête du menu latéral ; il envoie « Créer un administrateur »
+  (la route du geste) depuis ce panneau ; enfin il clique « Tableau de bord » dans le menu latéral.
+- **Résultat attendu** :
+  - Chaque page de la société : `page.pas_ouverte` (« Cette page n’est pas ouverte à votre compte. »), HTTP 403, sans
+    rien de la page demandée ; le menu latéral est celui de `FDF` (chaque lien mène à une route de `FDF`), aucun lien de
+    la société ; la barre du haut dit « Établissement ».
+  - `LYO`, `MAR` et l'établissement absent : `page.introuvable` (« Page introuvable. »), HTTP 404, la même page pour les
+    trois, avec le même menu de `FDF` et aucun lien de la société ; ni nom, ni code, ni territoire de `LYO` ou de `MAR`
+    dans la page, le menu ou la barre du haut.
+  - Le menu du compte ne propose ni « Administration de la société » ni « Changer d'établissement », ne nomme aucun
+    autre établissement et ne dit pas « établissements » au pluriel ; le nom de l'établissement mène au tableau de bord
+    de `FDF`, sans ouvrir de menu ; ouvrir et fermer le menu du compte : zéro requête réseau pendant le geste (compteur
+    du harnais en navigateur).
+  - Le rôle de L. Ferrand y est « Administrateur · Fort-de-France · Martinique », sans sa portée dans la société (ni « 2
+    établissements », ni `LYO`).
+  - « Créer un administrateur » n'est montré nulle part dans ce panneau, et la fonction de l'écran « Comptes », appelée
+    dans cette session, ne le montre pas ; le geste envoyé est refusé par `page.pas_ouverte` (« Cette page n’est pas
+    ouverte à votre compte. »), HTTP 403, rien n'étant écrit (`users`, `affectations` et `journal_audit` comptées avant
+    et après).
+  - « Tableau de bord » du menu latéral ouvre le tableau de bord de `FDF`, toujours dans le panneau.
+- **Variantes d'isolation** :
+  - Autre établissement : M. Joseph (responsable de `LYO`, sans espace de la société) ouvre les huit adresses depuis son
+    panneau : la même page « pas ouverte », avec le menu de `LYO` ; l'adresse du panneau de `FDF` : « Page introuvable.
+    », sans rien de `FDF`.
+  - Autre société : S. Haddad, dans le panneau de `PAR`, ouvre l'adresse des pages de la société de Maison Ferrand avec
+    son uuid : `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; ni
+    nom, ni code, ni menu de Maison Ferrand.
+
 ### `tests/Browser/Coquille/MenuEtPaletteTest` · `test_menu_selon_les_autorisations_et_les_activites`
 
 - **Lot** : L06 ; L11 ajoute les activités ; L84 la page « Veille et mises à jour ».
@@ -13817,8 +14648,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - `societe-et-etablissements.md` · Ce qu'a tout établissement, sans case : services
 - **Données de départ** :
   - `JeuDesEcransDuModule1` (en tête de ce fichier).
-- **Geste** : lire le menu de L. Ferrand (espace de la société), de M. Joseph (`LYO`), de T. Girard (`VIN`) et de C.
-  Ferrand (`LYO`, sans « Je vends moi-même ici », puis avec) ; ouvrir et fermer le menu sur téléphone.
+- **Geste** : Lire le menu de L. Ferrand (espace de la société), de M. Joseph (`LYO`), de T. Girard (`VIN`), de C.
+  Ferrand (`LYO`, sans « Je vends moi-même ici », puis avec) et de C. Ferrand dans le panneau de `SPM` ; ouvrir et
+  fermer le menu sur téléphone.
 - **Résultat attendu** :
   - L. Ferrand : Tableau de bord, Comptes, Vérification, Établissements, Les caisses, Télécharger les documents,
     jamais Journal d'audit, Administrateurs ni Expert-comptable de la société.
@@ -13828,6 +14660,11 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - La version des règles fiscales s'affiche en bas du menu, dans l'espace de la société, avec un lien vers « Veille
     et mises à jour » ; aucun nombre dans un menu ; ouvrir et fermer le menu : zéro requête réseau pendant le geste
     (compteur du harnais en navigateur).
+  - `SPM` (« Hébergement » seul, sans « Revente d'articles ») n'a au menu ni « Fournisseurs », ni « Factures d'achat »,
+    ni « Avoirs fournisseur », ni « Inventaire d'ouverture », que `LYO` (« Revente d'articles ») a.
+  - Attend le choix de l'éditeur : ce que rend l'adresse tapée d'un de ces écrans dans un établissement qui n'a pas
+    coché « Revente d'articles » (la maquette affiche encore la page ; « Cette page n’est pas ouverte à votre compte. »
+    ou « Page introuvable. »).
 - **Variantes d'isolation** :
   - Autre établissement : le menu de `LYO` ne lit que les activités de `LYO`, jamais celles de `VIN` ni de `FDF`.
   - Autre société : S. Haddad (Mobile Express) ouvre l'adresse de cette page de Maison Ferrand, avec son uuid :
@@ -13843,16 +14680,35 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Règles protégées** :
   - `ecrans.md` · Ctrl K ouvre une palette des écrans permis
   - `ecrans.md` · Un geste d'écran qui ne change que l'affichage
+  - `ecrans.md` · Dans le panneau d'un établissement, sur toute route,
+  - `ecrans.md` · Le menu et la palette d'un établissement ne
 - **Données de départ** :
-  - `JeuDesEcransDuModule1` (en tête de ce fichier).
-- **Geste** : L. Ferrand presse Ctrl K, tape « comp », descend au clavier, presse Échap ; puis rouvre et choisit «
-  Comptes ».
+  - `JeuDesEcransDuModule1` (en tête de ce fichier) ; C. Ferrand et L. Ferrand passent, depuis l'espace de la société,
+    dans le panneau de `FDF` (C. Ferrand aussi dans celui de `SPM`) ; M. Joseph et D. Roux dans le panneau de `LYO`, à
+    leur connexion.
+- **Geste** : L. Ferrand, dans l'espace de la société, presse Ctrl K, tape « comp », descend au clavier, presse Échap ;
+  puis rouvre et choisit « Comptes ». Puis, dans chaque panneau (C. Ferrand à `FDF` et à `SPM`, L. Ferrand à `FDF`, M.
+  Joseph et D. Roux à `LYO`), sur la route de l'établissement puis sur l'adresse d'une page de la société : lire la
+  palette, taper « comptes », puis « equipe » et Entrée, choisir à la souris chaque écran proposé, presser Échap.
 - **Résultat attendu** :
-  - La palette liste les seuls écrans permis à son compte, filtrés en direct ; elle ne cherche aucune fiche ; ouvrir,
-    filtrer, fermer : zéro requête réseau pendant le geste (compteur du harnais en navigateur) ; choisir « Comptes »
-    ouvre sa page, comme un lien.
+  - Dans l'espace de la société, la palette liste les seuls écrans permis à son compte, filtrés en direct ; elle ne
+    cherche aucune fiche ; choisir « Comptes » ouvre sa page, comme un lien.
+  - Dans le panneau d'un établissement, la palette propose exactement les écrans du menu de cet établissement, dans son
+    ordre, et aucun écran de la société (« Comptes », « Établissements », « Journal d'audit », « La société », « Cabinet
+    comptable »…), sur la route de l'établissement comme sur celle d'une page de la société ; « comptes » n'y trouve
+    rien (« Aucun résultat ») ; « equipe » (sans accent) trouve « Équipe de l'établissement », et Entrée l'ouvre ; aucun
+    texte de la palette ne nomme un autre établissement de la société ni d'une autre société, ni ne dit « établissements
+    » au pluriel.
+  - Chaque écran proposé mène à une route de l'établissement de la session, qui s'affiche (ni « Page introuvable. » ni «
+    Cette page n’est pas ouverte à votre compte. ») ; D. Roux (vendeur) a moins d'écrans que M. Joseph (responsable) ; à
+    `SPM` (« Hébergement » seul), aucun écran de « Revente d'articles » (« Fournisseurs », « Factures d'achat », «
+    Avoirs fournisseur », « Inventaire d'ouverture ») ; à `LYO`, ces quatre écrans.
+  - Ctrl K, la saisie, les flèches, Entrée, le clic sur un résultat et Échap : zéro requête réseau pendant le geste
+    (compteur du harnais en navigateur) ; choisir un écran ne demande que sa page, comme un lien.
 - **Variantes d'isolation** :
-  - Autre établissement : la palette de M. Joseph ne propose aucun écran de `FDF`.
+  - Autre établissement : la palette de M. Joseph ne propose aucun écran de `FDF` ; celle de L. Ferrand dans le panneau
+    de `FDF` aucun écran de `LYO`, pourtant de sa portée.
+  - Autre société : la palette de S. Haddad, dans le panneau de `PAR`, ne nomme rien de Maison Ferrand.
 
 ### `tests/Browser/Coquille/BullesTest` · `test_bulle_i_au_toucher_au_clic_et_au_clavier`
 
@@ -13923,6 +14779,90 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - `tests/Browser/AidesCommunesTest.php` · « un refus attendu par le test ne fait pas échouer la vérification »
   - `tests/Browser/AidesCommunesTest.php` · « un geste sur un élément absent enregistre une capture au nom du test, que l’échec cite »
 
+### `tests/Browser/Coquille/EcranIndisponibleTest` · `test_erreur_du_code_d_un_ecran_dit_ecran_indisponible_seul`
+
+- **Lot** : L06
+- **Groupe** : navigateurs.
+- **Règles protégées** :
+  - `ecrans.md` · Une erreur du code d'un écran affiche «
+  - `ecrans.md` · Écrans : une erreur métier s'affiche partout en
+  - `CLAUDE.md` · Une erreur métier s'affiche partout en alerte claire,
+- **Données de départ** :
+  - `JeuDesEcransDuModule1` (en tête de ce fichier) ; trois pages d'essai (`tests/Fixtures/PagesEssai/PageQuiLeve`) :
+    l'une dans l'espace de la société, l'autre dans le panneau de `LYO`, dont le rendu lève une exception au texte
+    technique (en anglais, avec un nom de classe, un SQLSTATE, une trace et le nom « Vincennes · Château », un
+    établissement d'une autre société) ; la troisième se rend, puis son geste d'affichage « Déplier » relance un rendu
+    qui lève la même exception.
+- **Geste** : C. Ferrand ouvre chaque page d'essai, à 1 280 puis à 390 px, en mode clair puis sombre (par
+  `prefers-color-scheme` et par `data-theme`) ; sur la troisième, il clique « Déplier ».
+- **Résultat attendu** :
+  - Chaque fois la page dit « Écran indisponible » seul (le texte de la règle), dans une alerte (`role="alert"`), à la
+    place du contenu de l'écran : aucun mot du texte de l'exception, ni nom de classe, ni SQLSTATE, ni trace, ni «
+    Vincennes » (liste cherchée dans le DOM, le titre de la page et celui de l'onglet), jamais `refus.base.structure` («
+    Cette opération n’a pas pu être enregistrée. Rien n’a été modifié. ») ; le menu de l'espace reste là et utilisable.
+  - Le détail (classe, message, trace) va au journal technique (`storage/logs`, lu par le test), une entrée par erreur,
+    avec la page et le compte ; il n'est jamais dans la réponse HTML.
+  - Rien n'est écrit en base (empreinte avant et après) ; à 390 px, aucun défilement de côté ; l'alerte se lit en clair
+    et en sombre (contraste AA, 4,5:1).
+- **Variantes d'isolation** : sans objet : les pages d'essai ne lisent rien d'une société ; le texte de l'exception
+  porte le nom d'un établissement d'une autre société pour prouver qu'il ne sort pas.
+
+### `tests/Browser/Coquille/MessagesDeLaSessionTest` · `test_changement_de_compte_d_espace_ou_d_etablissement_efface_les_messages`
+
+- **Lot** : L06 ; L12 ajoute les confirmations des gestes de comptes.
+- **Groupe** : navigateurs.
+- **Règles protégées** :
+  - `ecrans.md` · Un message bref (toast) ne s'affiche qu'à la
+  - `CLAUDE.md` · Aucun écran ni aucun message du panneau d'un
+- **Données de départ** :
+  - `JeuDesEcransDuModule1` (en tête de ce fichier) ; C. Ferrand (propriétaire : l'espace de la société et les panneaux)
+    et L. Ferrand, dans le même navigateur.
+- **Geste** : Avant chaque changement, C. Ferrand fait un geste dont le message bref est encore à l'écran : la création
+  du vendeur « N. Denis » de `LYO` (`confirmation.compte.creer.vendeur` (« Vendeur :nom créé. Son identifiant est
+  :identifiant ; c’est aussi son premier mot de passe, à lui remettre en main propre. »), qui porte son identifiant),
+  puis la suspension de D. Roux (`confirmation.compte.suspendre` (« Le compte est suspendu : il ne se connecte plus
+  jusqu’à sa réactivation. »)) ; puis, avant que le message ne s'efface de lui-même : (1) il se déconnecte et L. Ferrand
+  se connecte ; (2) il se déconnecte et se reconnecte avec son propre compte ; (3) il passe de l'espace de la société au
+  panneau de `LYO` ; (4) du panneau de `LYO` à celui de `FDF` ; (5) il revient à l'espace de la société.
+- **Résultat attendu** :
+  - Après chaque changement, aucun message de la session d'avant n'est à l'écran ni dans le DOM (la zone des messages
+    brefs ne garde que la confirmation du changement lui-même, quand il en a une) : ni « N. Denis », ni son identifiant
+    ; L. Ferrand ne lit jamais l'identifiant créé par C. Ferrand.
+  - Le geste qui a fait naître le message est fini et enregistré (le vendeur existe, D. Roux est suspendu, une ligne au
+    journal d'audit pour chacun) : effacer le message ne défait rien.
+  - Effacer les messages ne demande rien au serveur de plus que le changement lui-même ; aucune erreur à la console du
+    navigateur.
+- **Variantes d'isolation** :
+  - Autre société : S. Haddad se connecte dans le navigateur où C. Ferrand vient de créer « N. Denis » : aucun message,
+    ni nom, ni identifiant de Maison Ferrand.
+  - Autre établissement : un message né dans le panneau de `LYO` ne s'affiche pas dans celui de `FDF`.
+
+### `tests/Browser/Coquille/MessagesDeLaSessionTest` · `test_message_differe_ne_s_affiche_plus_apres_un_changement`
+
+- **Lot** : L06 (une page d'essai) ; L39 y ajoute le cas réel de l'accusé de réception d'une facture transmise.
+- **Groupe** : navigateurs.
+- **Règles protégées** :
+  - `ecrans.md` · Un message bref (toast) ne s'affiche qu'à la
+- **Données de départ** :
+  - `JeuDesEcransDuModule1` (en tête de ce fichier) ; une page d'essai
+    (`tests/Fixtures/PagesEssai/PageDuMessageDiffere`) dont le geste « Envoyer » est enregistré tout de suite et dont le
+    message bref (« Accusé de réception reçu. ») arrive deux secondes plus tard, par un événement du serveur, comme
+    l'accusé de réception d'une télétransmission.
+- **Geste** : C. Ferrand clique « Envoyer », puis, avant l'arrivée du message : (1) L. Ferrand se connecte dans le même
+  navigateur ; (2) C. Ferrand se reconnecte avec son propre compte ; (3) il passe au panneau de `LYO` ; (4) il recharge
+  la page pendant l'attente, puis passe au panneau de `FDF` ; (5) sans aucun changement, il attend le message (le
+  témoin).
+- **Résultat attendu** :
+  - Après chaque changement (1 à 4), le message différé ne s'affiche jamais : la zone des messages est lue toutes les
+    100 ms pendant dix secondes.
+  - Sans changement (5), il s'affiche, une fois.
+  - Chaque fois le geste se termine : l'envoi est enregistré, une ligne au journal d'audit ; aucune erreur à la console
+    du navigateur ; jamais `refus.base.structure` (« Cette opération n’a pas pu être enregistrée. Rien n’a été modifié.
+    »).
+- **Variantes d'isolation** :
+  - Autre société : S. Haddad, connecté dans ce navigateur après l'envoi de C. Ferrand, ne reçoit jamais le message de
+    Maison Ferrand.
+
 ### `tests/Browser/Coquille/ModesEtLargeursTest` · `test_bascule_clair_et_sombre_sans_appel`
 
 - **Lot** : L06
@@ -13962,6 +14902,10 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     utiles) ; la page d'une image acceptée est celle de son image, celle que `ecrans.md` garde dans le style de la
     maquette unique garde ce style.
   - L'échec nomme la page, le compte, la largeur, le mode et l'élément, avec une capture en artefact.
+  - Chaque fiche (compte, établissement, entrée du journal) s'ouvre par un uuid lu dans la base au moment du test,
+    jamais écrit dans le test ; chaque page mesurée montre son titre, jamais « Page introuvable. » ni « Cette page n’est
+    pas ouverte à votre compte. » : une page de refus fait échouer le test au lieu d'être mesurée à la place de la page
+    voulue.
 - **Variantes d'isolation** :
   - Autre société : S. Haddad (Mobile Express) ouvre l'adresse de cette page de Maison Ferrand, avec son uuid :
     `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; ni nom, ni
@@ -14127,26 +15071,6 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; ni nom, ni
     code, ni territoire, ni menu de Maison Ferrand dans la barre latérale ni dans la page.
 
-### `tests/Browser/Etablissements/ListeDesEtablissementsTest` · `test_ferme_le_au_calendrier_de_l_etablissement`
-
-- **Lot** : L11
-- **Groupe** : navigateurs.
-- **Règles protégées** :
-  - `caisse-et-clotures.md` · Le calendrier d'un établissement est celui de son
-  - `outillage.md` · chaque établissement suit l'heure locale de son territoire
-  - `societe-et-etablissements.md` · La société ferme elle-même un établissement et le
-- **Données de départ** :
-  - `JeuDesEcransDuModule1` (en tête de ce fichier) ; `FDF` (Martinique) fermé à 2027-10-25T02:30:00Z ; un
-    établissement fermé d'une société non validée, sans période d'activité.
-- **Geste** : C. Ferrand ouvre « Établissements ».
-- **Résultat attendu** :
-  - « Fermé le 24/10/2027 » au pied de la carte de `FDF` (image `A-etablissements`) : la fin de sa dernière période
-    d'activité, au calendrier de la Martinique (22:30 le 24), pas au jour de Paris (le 25) ; aucune colonne nouvelle
-    n'est lue.
-  - Attend l'écran de la maquette : la carte d'un établissement fermé sans période d'activité (société non validée) ;
-    l'image acceptée ne montre que le cas daté, et l'écran de la maquette ne rend pas encore la date.
-- **Variantes d'isolation** : sans objet : la date ne lit que l'établissement de la carte.
-
 ### `tests/Browser/Etablissements/ListeDesEtablissementsTest` · `test_marque_de_fermeture_selon_le_motif`
 
 - **Lot** : L11
@@ -14174,6 +15098,8 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - `ecrans.md` · Un geste d'écran qui ne change que l'affichage
   - `societe-et-etablissements.md` · La société ferme elle-même un établissement et le
   - `comptes-et-equipe.md` · Autorisé à créer les établissements (avec l'accès à
+  - `societe-et-etablissements.md` · « Céder » ne se montre qu'au propriétaire
+  - `ecrans.md` · Un bouton suit la garde de son geste,
 - **Données de départ** :
   - `JeuDesEcransDuModule1` (en tête de ce fichier).
 - **Geste** : C. Ferrand ouvre le menu « ⋯ » de `FDF`, puis de `GUS` ; L. Ferrand ouvre le menu de `FDF`.
@@ -14183,9 +15109,13 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     (`societe.etablissements.gerer` sans l'accès à tous) : « Fermer l'établissement » pour `FDF`, accepté par le
     serveur, et rien qui demande l'accès à tous (le menu lit `Autorisations::gestesSur`, comme le serveur) ; une carte
     sans geste permis n'a pas de menu « ⋯ » ; chaque carte garde son bouton « Gérer », qui ouvre la fiche.
-  - « Céder », « Indiquer comme principal » et « Changer de SIRET » sont montrés selon leur garde (menu de la carte,
-    voir `GestesDAdministrateurDesFichesTest`) mais restent sur leur transition, sans geste de serveur dans la base de
-    la maquette : leur test de PILIQI vient avec leur module.
+  - « Céder » et « Changer de SIRET » suivent la garde de leur geste (`cession.verifier` et
+    `changement_de_siret.verifier` dans la base de la maquette, correction 6) : « Céder » n'est montré qu'au
+    propriétaire d'une société validée, pour un établissement pas encore cédé, ouvert ou fermé ; « Changer de
+    SIRET », sur un établissement ouvert, au propriétaire et à un administrateur qui a l'accès à tous, ainsi
+    autorisé ; « Indiquer comme principal » suit sa garde (voir `GestesDAdministrateurDesFichesTest`).
+  - Un établissement cédé, ouvert ou fermé, ne montre plus ni « Fermer » ni « Rouvrir », ni « Céder », sur sa carte
+    comme sur sa fiche.
 - **Variantes d'isolation** :
   - Autre établissement : L. Ferrand ne voit que la carte de `FDF`.
 - **Tests existants repris** :
@@ -14425,6 +15355,36 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     l'étape 1 et au récapitulatif.
 - **Variantes d'isolation** : sans objet : l'avertissement ne lit que la page.
 
+### `tests/Browser/Etablissements/RepertoireMuetTest` · `test_creation_et_reouverture_disent_la_panne`
+
+- **Lot** : L11
+- **Groupe** : navigateurs.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · La fermeture et la réouverture refusent tout champ
+  - `CLAUDE.md` · Une erreur métier s'affiche partout en alerte claire,
+  - `ecrans.md` · Écrans : une erreur métier s'affiche partout en
+- **Données de départ** :
+  - `JeuDesEcransDuModule1` (en tête de ce fichier) ; le faux service Sirene du test en panne (erreur 503) pour le SIREN
+    de Maison Ferrand.
+- **Geste** : C. Ferrand ouvre la création d'un établissement, choisit « Saisir un NIC », tape un NIC, va au
+  récapitulatif et clique « Créer » ; puis il ouvre « Rouvrir l'établissement » sur la carte de `GUS`, redonne son mot
+  de passe et confirme ; la panne finie, il confirme de nouveau dans la même fenêtre ; à 1280 et à 390 pixels, en clair
+  et en sombre.
+- **Résultat attendu** :
+  - Pendant la panne, la liste des établissements du répertoire ne s'affiche pas : seule la tuile « Saisir un NIC »
+    reste.
+  - La création : une seule requête au serveur (le geste) ; l'alerte de l'assistant dit
+    `refus.etablissements.repertoire_muet` (« Le répertoire Sirene ne répond pas pour le moment. Rien n’a été modifié ;
+    réessayez dans quelques minutes. ») ; rien n'est créé.
+  - La réouverture : une seule requête ; l'alerte de la fenêtre dit le même message ; `GUS` reste fermé ; la fenêtre
+    reste ouverte.
+  - La panne finie : la même fenêtre rouvre `GUS` (une requête, la carte dit « Ouvert »).
+  - Jamais l'erreur technique ni le texte de la panne à l'écran ; aucune erreur à la console du navigateur.
+- **Variantes d'isolation** :
+  - Autre société : S. Haddad (Mobile Express), pendant la panne, ne voit aucune carte ni aucun établissement de Maison
+    Ferrand ; son appel du geste avec l'uuid de `GUS` : `page.introuvable` (« Page introuvable. »), HTTP 404, la même
+    réponse qu'un uuid qui n'existe pas.
+
 ### `tests/Browser/Etablissements/FicheDUnEtablissementTest` · `test_comme_son_image_en_clair_et_en_sombre`
 
 - **Lot** : L11
@@ -14566,19 +15526,36 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Groupe** : navigateurs.
 - **Règles protégées** :
   - `societe-et-etablissements.md` · La carte d'un établissement fermé dit « Fermé
+  - `caisse-et-clotures.md` · Le calendrier d'un établissement est celui de son
+  - `outillage.md` · chaque établissement suit l'heure locale de son territoire
+  - `societe-et-etablissements.md` · La société ferme elle-même un établissement et le
 - **Données de départ** :
-  - `JeuDIsolation` du module 1 (en tête de ce fichier) ; A2 (Martinique) fermé temporairement, sa dernière période
-    d'activité finie le 31/12/2026 à 23 h 30, heure de la Martinique (le 01/01/2027 à 03 h 30 UTC) ; un établissement
-    A3 de A fermé sans aucune période d'activité ni territoire (chargé par la procédure de l'éditeur, sans contrôle
-    concluant).
-- **Geste** : P ouvre « Établissements » de l'espace de la société, à 1 280 et à 390 px.
+  - `JeuDesEcransDuModule1` (en tête de ce fichier) : `GUS` (Saint-Barthélemy) fermé temporairement, la fin de sa
+    dernière période d'activité posée par le test à 2027-10-25T02:30:00Z (le 24/10/2027 à 22 h 30 à Gustavia ; le 25 à
+    Paris et en UTC).
+  - Le test ajoute à Maison Ferrand, par la fabrique, trois établissements fermés pour cessation : `XPA`, avec un
+    territoire et sans aucune période d'activité ; `XTE`, avec une période d'activité finie et sans territoire (chargé
+    par la procédure de l'éditeur, sans contrôle concluant) ; `XDE`, sans l'une ni l'autre.
+- **Geste** : C. Ferrand ouvre « Établissements » de l'espace de la société, à 1 280 puis à 390 px, en mode clair puis
+  sombre (par `prefers-color-scheme` et par `data-theme`) : quatre affichages.
 - **Résultat attendu** :
-  - La carte de A2 dit « Fermé le 31/12/2026 » : le jour au calendrier de la Martinique, jamais celui de l'UTC, sans
-    heure.
-  - La carte de A3 dit « Fermé » seul.
-  - Ouvrir la page n'appelle aucun geste d'écriture.
-- **Variantes d'isolation** : sans objet : la page ne lit que les établissements de la société de P ; « Fermé le »
-  ne vient que de la dernière période de l'établissement de sa carte.
+  - La carte de `GUS` dit « Fermé le 24/10/2027 », avec son icône : le jour de la fin de sa dernière période au
+    calendrier de Saint-Barthélemy, jamais celui de Paris ni de l'UTC (le 25), jamais l'heure ; l'attente se calcule
+    dans le test, à part de la page (la dernière fin lue en base, son jour au fuseau `America/St_Barthelemy`) ; sa
+    marque reste « Fermé temporairement » (le motif).
+  - Les cartes de `XPA`, `XTE` et `XDE` disent « Fermé » seul, sans jour ; leur marque « Fermé définitivement ».
+  - Aucune carte d'un établissement ouvert ne dit « Fermé » ; la ligne se lit dans sa carte, sans débordement, aucun
+    texte de la couleur de son fond (contraste AA, 4,5:1), aucun défilement de côté à 390 px, dans chacun des quatre
+    affichages.
+  - Ouvrir la page n'appelle aucun geste d'écriture (empreinte de la base la même avant et après) ; aucune colonne
+    nouvelle n'est lue : le jour vient de `periodes_activite.fin` et du territoire de l'établissement.
+- **Variantes d'isolation** :
+  - Autre établissement : L. Ferrand (portée {`FDF`}) ne voit ni la carte de `GUS` ni son jour ; « Fermé le » ne vient
+    que de la dernière période de l'établissement de sa carte (une période plus récente de `LYO`, fermée puis rouverte
+    par le test, n'y change rien).
+  - Autre société : S. Haddad (Mobile Express) ouvre l'adresse de cette page de Maison Ferrand, avec son uuid :
+    `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; ni nom, ni code,
+    ni territoire, ni menu de Maison Ferrand dans la barre latérale ni dans la page.
 
 ### `tests/Browser/Equipe/EquipeDeLEtablissementTest` · `test_comme_son_image_en_clair_et_en_sombre`
 
@@ -14911,25 +15888,25 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 
 ### `tests/Browser/Equipe/RoleEtAutorisationsTest` · `test_fenetre_au_milieu_de_l_ecran_sur_un_ordinateur`
 
-- **Lot** : L12
+- **Lot** : L12 ; L34 ajoute la fenêtre d'une case des charges, mesurée de même.
 - **Groupe** : navigateurs.
 - **Règles protégées** :
   - `ecrans.md` · Une fenêtre qui porte un formulaire de gestes
   - `ecrans.md` · Chaque écran, chaque fenêtre, chaque menu déroulant ouvert,
   - `CLAUDE.md` · 8. Écrans et gestes : pas de maquette,
 - **Données de départ** :
-  - `JeuDesEcransDuModule1` (en tête de ce fichier) ; des écrans de 1280 × 800, de 800 × 900 et de 641 × 800 pixels
-    (la plus petite largeur qui n'est pas celle d'un téléphone).
-- **Geste** : C. Ferrand, dans « Équipe de l'établissement » de `LYO`, clique « Rôle et autorisations » sur la carte
-  de D. Roux, en mode clair puis sombre (par `prefers-color-scheme` et par `data-theme`), à chacune des trois tailles
-  ; le test mesure la fenêtre et ses marges.
+  - `JeuDesEcransDuModule1` (en tête de ce fichier) ; des écrans de 1440 × 800, de 1280 × 800, de 800 × 900 et de 641 ×
+    800 pixels (la plus petite largeur qui n'est pas celle d'un téléphone).
+- **Geste** : C. Ferrand, dans « Équipe de l'établissement » de `LYO`, clique « Rôle et autorisations » sur la carte de
+  D. Roux, en mode clair puis sombre (par `prefers-color-scheme` et par `data-theme`), à chacune des quatre tailles ; le
+  test mesure la fenêtre et ses marges.
 - **Résultat attendu** :
-  - La fenêtre (`role="dialog"`, `aria-modal="true"`) s'ouvre au milieu de l'écran, jamais en tiroir sur un bord :
-    large de 960 px au plus, l'écran moins 2 × 32 px sinon (960 px à 1280, avec 160 px de marge de chaque côté ; 736
-    px à 800 ; 577 px à 641), à 1 px près ; marges gauche et droite égales, marges haute et basse égales, chacune d'au
-    moins 32 px ; haute de son contenu sans dépasser l'écran moins 2 × 32 px ; coins arrondis ; ombre.
-  - Le voile couvre tout l'écran, du haut au bas ; la page derrière est `inert` ; la fenêtre reste entière dans
-    l'écran.
+  - La fenêtre (`role="dialog"`, `aria-modal="true"`) s'ouvre au milieu de l'écran, jamais en tiroir sur un bord : large
+    de 960 px au plus, l'écran moins 2 × 32 px sinon (960 px à 1440, avec 240 px de marge de chaque côté ; 960 px à
+    1280, avec 160 px ; 736 px à 800 ; 577 px à 641), à 1 px près ; marges gauche et droite égales, marges haute et
+    basse égales, chacune d'au moins 32 px ; haute de son contenu sans dépasser l'écran moins 2 × 32 px ; coins arrondis
+    ; ombre.
+  - Le voile couvre tout l'écran, du haut au bas ; la page derrière est `inert` ; la fenêtre reste entière dans l'écran.
   - En clair et en sombre, la même place ; aucun texte de la couleur de son fond ; contraste AA de chaque texte de la
     fenêtre (4,5:1) et des bords utiles (3:1).
 - **Variantes d'isolation** : sans objet : le test mesure la place et le comportement de la fenêtre, ouverte sur un
@@ -15041,6 +16018,79 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** : sans objet : le test mesure la place et le comportement de la fenêtre, ouverte sur un
   compte de l'équipe de l'établissement ; ce qu'elle montre et son isolation sont vérifiés par
   `test_comme_ses_images_en_clair_et_en_sombre`.
+
+### `tests/Browser/Equipe/NominationAFaireTest` · `test_garder_et_annuler_la_nomination_depuis_l_a_faire`
+
+- **Lot** : L12
+- **Groupe** : navigateurs.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · Dans l'« À faire » de l'espace de
+  - `comptes-et-equipe.md` · Sa nomination prend effet aussitôt ; le propriétaire
+  - `ecrans.md` · Un bouton suit la garde de son geste,
+  - `ecrans.md` · Chaque écran, chaque fenêtre, chaque menu déroulant ouvert,
+  - `CLAUDE.md` · 8. Écrans et gestes : pas de maquette,
+- **Données de départ** :
+  - `JeuDesEcransDuModule1` (en tête de ce fichier) ; K. Benali nommé responsable de `PAR` par L. Fontaine le
+    09/01/2027, depuis le rôle de vendeur, avec ses cases d'avant ; la nomination attend la décision de S. Haddad ;
+    l'image p20, acceptée par l'éditeur le 09/12/2026.
+- **Geste** : S. Haddad ouvre l'« À faire » de l'espace de la société, en mode clair puis sombre (par
+  `prefers-color-scheme` et par `data-theme`), à 1280 puis à 390 pixels ; un test par geste et par affichage : il clique
+  « Annuler la nomination », puis, la nomination refaite, « Garder » ; puis `PAR` fermé temporairement par la fabrique
+  du test, il rouvre l'« À faire ».
+- **Résultat attendu** :
+  - La carte est celle de l'image p20 : marque « En attente », groupe « Équipe », « K. Benali a été nommé responsable de
+    Paris 11e · Oberkampf par L. Fontaine le 09/01/2027 : la nomination a pris effet. » (le jour au calendrier du
+    territoire de `PAR`), puis « Gardez-la, ou annulez-la : K. Benali redevient vendeur, avec ses autorisations d’avant.
+    Votre choix est inscrit au journal d’audit. », les boutons « Annuler la nomination » et « Garder » ; aucun
+    défilement de côté à 390 pixels ; contraste AA (4,5:1 pour le texte, 3:1 pour les bordures utiles) ; afficher la
+    carte : zéro requête réseau (compteur du harnais en navigateur).
+  - Chaque clic : une requête (la route du geste, avec la `nomination_lue` de la carte) ; la carte disparaît ; la base
+    est écrite (annuler : K. Benali redevient vendeur, avec exactement ses cases d'avant ; garder : il reste
+    responsable, l'état d'avant s'efface) ; sa ligne au journal d'audit (`nomination_annulee` ou `nomination_gardee`) ;
+    le message bref `confirmation.compte.annuler_nomination` (« La nomination est annulée : le compte retrouve son rôle
+    et ses autorisations d’avant. ») ou `confirmation.compte.garder_nomination` (« La nomination est gardée. »).
+  - `PAR` fermé : la carte le dit ; « Annuler la nomination » n'est pas montré, sa garde le refusant
+    (`refus.comptes.etablissement_ferme` (« Cet établissement est fermé : son équipe ne change plus. »), que le serveur
+    rend à l'appel forgé, rien n'étant écrit) ; « Garder » seul reste, accepté, avec sa ligne au journal d'audit.
+  - Chaque bouton est montré si et seulement si le serveur accepte son geste : le test appelle la fonction de l'écran
+    qui décide des boutons de la carte (comme `Autorisations.gestesSurLaNomination` de la maquette), jamais une copie de
+    sa condition.
+- **Variantes d'isolation** :
+  - Autre compte : L. Fontaine, qui a nommé, et H. Perrin ouvrent l'« À faire » : aucune carte de la nomination ; L.
+    Fontaine qui appelle « Garder » par sa route : `refus.autorisation` (autorisation `proprietaire`, « Votre compte n’a
+    pas l’autorisation « Propriétaire de la société ». »), HTTP 403 ; base inchangée.
+  - Autre société : C. Ferrand (Maison Ferrand) n'a aucune carte de Mobile Express ; son appel du geste avec l'uuid de
+    K. Benali : `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas.
+
+### `tests/Browser/Equipe/NominationAFaireTest` · `test_carte_perimee_refusee_sans_rien_ecrire`
+
+- **Lot** : L12
+- **Groupe** : navigateurs.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · Dans l'« À faire » de l'espace de
+  - `comptes-et-equipe.md` · Sa nomination prend effet aussitôt ; le propriétaire
+  - `CLAUDE.md` · Une erreur métier s'affiche partout en alerte claire,
+- **Données de départ** :
+  - `JeuDesEcransDuModule1` (en tête de ce fichier) ; K. Benali nommé responsable de `PAR` par L. Fontaine le
+    09/01/2027, depuis le rôle de vendeur, avec ses cases d'avant ; la nomination attend la décision de S. Haddad ; deux
+    onglets de S. Haddad (le même contexte de navigateur), chacun a affiché la carte ; un second contexte pour L.
+    Fontaine.
+- **Geste** : Premier cas : dans le premier onglet, S. Haddad annule la nomination ; dans le second, sans recharger, il
+  clique « Annuler la nomination ». Second cas : la nomination refaite par L. Fontaine et lue par la carte du second
+  onglet, S. Haddad l'annule dans le premier, coche à K. Benali une case de plus, puis L. Fontaine le nomme de nouveau ;
+  dans le second onglet, sans recharger, S. Haddad clique « Garder » ; puis il recharge la page et clique « Garder ».
+- **Résultat attendu** :
+  - Premier cas : une requête, refusée : `refus.comptes.aucune_nomination_en_attente` (« Aucune nomination de ce compte
+    n’attend votre décision. ») dans le message de la carte, en français, jamais l'erreur technique ; rien n'est écrit
+    (empreinte de la base égale avant et après) ; la page rechargée n'a plus de carte.
+  - Second cas : une requête, refusée : `refus.comptes.nomination_changee` (« Cette nomination a changé depuis
+    l’affichage de la page. Rechargez la page pour voir son état. ») ; rien n'est écrit ; la page rechargée montre la
+    carte de la nouvelle nomination, et « Garder » la garde (une requête, sa ligne au journal d'audit).
+  - Aucune erreur à la console du navigateur.
+- **Variantes d'isolation** :
+  - Autre société : C. Ferrand (Maison Ferrand) envoie le geste de la carte avec l'uuid de K. Benali :
+    `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; rien de Mobile
+    Express n'est écrit.
 
 ### `tests/Browser/Comptes/PageComptesTest` · `test_dans_le_style_de_la_maquette_unique`
 
@@ -15159,6 +16209,29 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Variantes d'isolation** : sans objet : le test ne lit que la fenêtre de création ouverte dans la société de C.
   Ferrand ; la liste de ses établissements et son isolation sont vérifiées par
   `test_choix_en_lignes_de_creer_un_administrateur`.
+
+### `tests/Browser/Comptes/PageComptesTest` · `test_filtre_du_mot_de_passe_au_proprietaire_seul`
+
+- **Lot** : L12
+- **Groupe** : navigateurs.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · Dans « Comptes », espace de la société,
+  - `ecrans.md` · Un geste d'écran qui ne change que l'affichage
+- **Données de départ** :
+  - `JeuDesEcransDuModule1` (en tête de ce fichier) ; D. Roux, dont le mot de passe est encore l'identifiant.
+- **Geste** : C. Ferrand ouvre « Comptes » de l'espace de la société, coche « Mot de passe encore l'identifiant »,
+  change de compte (L. Ferrand, puis L. Fontaine dans Mobile Express), ouvre « Comptes », choisit le filtre « Actif »,
+  revient à C. Ferrand et décoche la case.
+- **Résultat attendu** :
+  - C. Ferrand : la case se montre ; cochée, elle n'écarte que les comptes dont le mot de passe n'est plus l'identifiant
+    (D. Roux reste) ; zéro requête réseau pendant le geste (compteur du harnais en navigateur) ; sa case reste cochée
+    quand il revient ; décochée, aucune ligne n'est écartée.
+  - L. Ferrand et L. Fontaine : ni la case ni son libellé ; aucune ligne écartée par l'état gardé dans la page ; aucune
+    ligne ne porte l'état du mot de passe (pas d'attribut `data-mdp`) ; le filtre « Actif » n'écarte que les comptes qui
+    ne sont pas actifs, sans requête.
+- **Variantes d'isolation** :
+  - Autre société : L. Fontaine (Mobile Express) ne lit aucun compte de Maison Ferrand, avec ou sans le filtre ; la case
+    cochée par C. Ferrand ne change rien à sa page.
 
 ### `tests/Browser/Comptes/FicheDUnCompteTest` · `test_dans_le_style_de_la_maquette_unique_avec_ses_gestes`
 
@@ -15289,15 +16362,19 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - `comptes-et-equipe.md` · Il ne crée ni ne gère jamais les
   - `comptes-et-equipe.md` · Il ne nomme et ne retire les responsables
   - `ecrans.md` · Écrans : une erreur métier s'affiche partout en
+  - `ecrans.md` · Un bouton suit la garde de son geste,
 - **Données de départ** :
   - `JeuDesEcransDuModule1` (en tête de ce fichier).
   - Fournisseur de données : chaque paire (lecteur, compte visé) et (lecteur, établissement) de Maison Ferrand et de
     Mobile Express, et chaque geste de compte (nommer responsable, redonner l'accès, suspendre, réactiver, retirer,
-    réintégrer, rôle et autorisations, changer de rôle, afficher l'identifiant), d'établissement (créer un compte de
-    chaque rôle, modifier le nom, le code, activités, fermer, rouvrir, « Je vends moi-même ici ») et de la société
-    (créer un établissement).
-- **Geste** : pour chaque cas, lire si l'écran (« Équipe de l'établissement », fiche d'un compte, carte et fiche d'un
-  établissement, « Établissements ») montre le geste, puis appeler le serveur dans une transaction annulée.
+    réintégrer, rôle et autorisations, modifier la portée, changer de rôle, afficher l'identifiant), d'établissement
+    (créer un compte de chaque rôle, modifier le nom, le code, activités, fermer, rouvrir, céder, modifier le SIRET, «
+    Je vends moi-même ici ») et de la société (créer un établissement, créer un administrateur, transmettre la
+    propriété).
+- **Geste** : Pour chaque cas, lire si l'écran (« Équipe de l'établissement », fiche d'un compte, carte et fiche d'un
+  établissement, « Établissements », « Comptes ») montre le geste en appelant la fonction de la page qui décide du
+  bouton, rendue dans la session du cas (jamais une copie de sa condition écrite dans le test), puis appeler le serveur
+  dans une transaction annulée, avec une saisie valable (le bon mot de passe, le bon nom retapé).
 - **Résultat attendu** :
   - Montré si et seulement si accepté ; l'écran et le serveur lisent les mêmes gardes (les gestes sur un compte, les
     cases modifiables, les gestes sur un établissement et ceux de la société, comme `Autorisations.gestesSur`,
@@ -15314,6 +16391,10 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
     E. Caron (suspendu) et B. Lemaire (retiré), selon le serveur ; L. Fontaine voit « Retirer de la société » sur H.
     Perrin ; L. Ferrand voit « Fermer l'établissement » sur `FDF` et rien qui demande l'accès à tous (activités,
     code).
+  - « Céder » et « Modifier le SIRET » (carte et fiche d'un établissement), « Modifier la portée », « Changer de rôle »,
+    « Créer un administrateur » et « Transmettre la propriété » : chacun montré si et seulement si le serveur l'accepte,
+    pour chaque paire ; le serveur, appelé avec le bon nom retapé et le bon mot de passe, accepte exactement là où le
+    bouton est montré ; aucun bouton ne lit le nom du rôle.
 - **Variantes d'isolation** :
   - Ce test est lui-même la variante : chaque compte de chaque société, sur chaque compte visible.
 
@@ -15614,17 +16695,25 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Règles protégées** :
   - `ecrans.md` · Une fenêtre qui porte un formulaire de gestes
   - `ecrans.md` · Chaque écran, chaque fenêtre, chaque menu déroulant ouvert,
+  - `ecrans.md` · Une longue explication sous un champ devient une
 - **Données de départ** :
   - `JeuDesEcransDuModule1` (en tête de ce fichier).
-- **Geste** : dans chacune des fenêtres du test précédent, appuyer sur Tab puis sur Maj+Tab plus de fois que la
-  fenêtre n'a d'arrêts ; puis partir du dernier arrêt avec Tab, du premier avec Maj+Tab ; chaque fenêtre en clair puis
-  en sombre.
+- **Geste** : Dans chacune des fenêtres du test précédent, et dans « Rôle et autorisations » de D. Roux avec sa bulle «
+  i » (un `details`), appuyer sur Tab puis sur Maj+Tab plus de fois que la fenêtre n'a d'arrêts ; puis partir du dernier
+  arrêt avec Tab, du premier avec Maj+Tab ; sur le résumé de la bulle, appuyer deux fois sur Entrée ; chaque fenêtre en
+  clair puis en sombre.
 - **Résultat attendu** :
   - Le focus ne sort jamais de la fenêtre ; Tab depuis le dernier arrêt revient au premier, Maj+Tab depuis le premier
     va au dernier ; un groupe de boutons ronds (les tuiles de rôle) ne compte que pour un arrêt ; la fenêtre a au
     moins deux arrêts.
   - Le focus clavier se voit sur chaque arrêt, en clair et en sombre (contour de 3:1 au moins avec son fond) ; la page
     derrière n'est jamais atteinte (elle est `inert`).
+  - Les arrêts attendus se calculent dans le test, sur le DOM de la fenêtre ouverte (chaque élément qui peut prendre le
+    focus, visible, sans `tabindex="-1"`, hors d'un parent `inert`, un seul par groupe de boutons ronds), jamais par la
+    fonction de la page qui tient le focus ; la suite des arrêts parcourus est comparée à cette liste.
+  - Le résumé de la bulle « i » de « Rôle et autorisations » (le `summary` de son `details`) est un arrêt ; Entrée
+    l'ouvre puis la ferme, sans fermer la fenêtre ni déplacer le focus ; zéro requête réseau pendant le geste (compteur
+    du harnais en navigateur).
 - **Variantes d'isolation** : sans objet : le test mesure le clavier d'une fenêtre ouverte sur des données de C.
   Ferrand ; ce que chaque fenêtre montre et son isolation sont vérifiés par le test de son écran.
 
@@ -15661,11 +16750,12 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - `JeuDesEcransDuModule1` (en tête de ce fichier) ; cinq personnes : C. Ferrand (propriétaire), L. Ferrand
     (administrateur d'une sélection), S. Haddad (propriétaire), L. Fontaine (administrateur de tous les
     établissements) et H. Perrin (responsable).
-- **Geste** : pour chaque personne et chaque écran du module 1 qu'elle ouvre (accueil, « Comptes », fiche de chaque
-  compte, « Établissements », fiche de chacun, création, journal d'audit et ses fiches, équipe de chaque
-  établissement), cliquer chaque contrôle visible qui ne change que l'affichage (menu « ⋯ », filtres, onglets,
-  dépliages, « Voir le détail », bulles « i ») et remplir chaque champ de recherche ou de filtre ; le compteur du
-  harnais en navigateur et les requêtes réseau sont lus à chaque geste.
+- **Geste** : Pour chaque personne et chaque écran du module 1 qu'elle ouvre (accueil, « Comptes », fiche de chaque
+  compte, « Établissements », fiche de chacun, création, journal d'audit et ses fiches, équipe de chaque établissement),
+  cliquer chaque contrôle visible qui ne change que l'affichage (menu « ⋯ », filtres, onglets, dépliages, « Voir le
+  détail », bulles « i »), les contrôles de chaque fenêtre (l'ouvrir, la fermer par la croix, « Annuler » et Échap, ses
+  onglets et ses dépliages), et changer chaque champ qui ne fait que montrer ou filtrer (recherche, filtre, case qui
+  montre) ; le compteur du harnais en navigateur et les requêtes réseau sont lus à chaque geste.
 - **Résultat attendu** :
   - Aucun de ces gestes n'appelle le serveur ni la base : zéro appel compté, aucune requête réseau, jamais l'erreur
     technique (`refus.base.structure` (« Cette opération n’a pas pu être enregistrée. Rien n’a été modifié. »)),
@@ -15673,6 +16763,9 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - Le test exige un grand nombre de gestes (plus de 700 sur 77 écrans, plus de 40 gestionnaires distincts) : un test
     qui ne clique presque rien échoue ; un contrôle qui écrit (« Enregistrer », « Suspendre », « Fermer ») n'est pas
     cliqué ici, son test est celui de son geste.
+  - Chaque gestionnaire d'affichage de chaque écran et de chaque fenêtre ouverte (chaque `x-on:`, `@click`, `@change` ou
+    `@input` d'Alpine qui n'appelle pas `$wire`, relevés dans le DOM) est essayé au moins une fois : le test échoue en
+    nommant l'écran et le gestionnaire jamais essayé.
 - **Variantes d'isolation** :
   - Autre établissement et autre société : le test lit, pour chaque personne, seulement les écrans de sa portée ; les
     écrans d'un autre établissement ou d'une autre société ne sont pas atteints (page introuvable), et aucune des
@@ -15688,12 +16781,15 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Données de départ** :
   - `JeuDesEcransDuModule1` (en tête de ce fichier) ; deux contextes de navigateur (chacun a son cookie de session) :
     C. Ferrand dans le premier, L. Ferrand dans le second.
-- **Geste** : C. Ferrand ouvre « Équipe de l'établissement » de `LYO` pendant que L. Ferrand ouvre le tableau de bord
-  de `FDF` ; chacun se reconnecte, change d'espace, ouvre une fiche.
+- **Geste** : C. Ferrand ouvre « Équipe de l'établissement » de `LYO` pendant que L. Ferrand ouvre le tableau de bord de
+  `FDF` ; chacun recharge sa page, se reconnecte, change d'espace, ouvre une fiche.
 - **Résultat attendu** :
   - Chacun garde son compte, son rôle et sa portée : reconnecter l'un ne change rien à l'autre ; la barre latérale, le
     nom du compte et les cartes de chaque page sont ceux de sa session.
   - Aucune page de l'un ne montre une ligne que l'autre seul lit (L. Ferrand ne voit ni `LYO` ni son équipe).
+  - Un rechargement garde le compte, l'espace et l'établissement ouverts, sans nouvelle connexion : la même session (le
+    même identifiant de session), aucune page de connexion, aucune ligne de plus au journal d'audit (comptée avant et
+    après le rechargement).
 - **Variantes d'isolation** :
   - Autre société : un troisième contexte, S. Haddad, ne change rien à ce que lisent les deux autres.
   - Autre établissement : L. Ferrand ouvre l'adresse d'une page de `LYO` que C. Ferrand a ouverte : `page.introuvable`
@@ -15753,19 +16849,73 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - `paiements-et-avoirs.md` · Le même jeton avec une demande différente est
   - `CLAUDE.md` · Chaque émission, vente à la caisse, émission de
 - **Données de départ** :
-  - `JeuDesEcransDuModule1` (en tête de ce fichier) ; deux contextes (C. Ferrand dans les deux) ; la fenêtre « Créer
-    un compte » du premier porte un jeton.
-- **Geste** : le premier crée le vendeur « N. Denis » avec ce jeton ; le second envoie la même demande avec le même
-  jeton, puis le même jeton avec un autre nom, puis le même jeton depuis un autre compte (L. Ferrand).
+  - `JeuDesEcransDuModule1` (en tête de ce fichier) ; deux contextes (C. Ferrand dans les deux) ; la fenêtre « Créer un
+    compte » de `LYO` du premier porte un jeton ; un troisième contexte, M. Joseph (responsable de `LYO`, qui crée les
+    vendeurs de `LYO`).
+- **Geste** : Le premier crée le vendeur « N. Denis » de `LYO` avec ce jeton ; le second envoie la même demande avec le
+  même jeton, puis le même jeton avec un autre nom ; le troisième, M. Joseph, envoie le même jeton avec le même contenu.
 - **Résultat attendu** :
   - Le même jeton, le même contenu et le même compte rendent le résultat déjà enregistré, sans second compte (un seul
     « N. Denis », un seul identifiant, une seule entrée du journal d'audit).
   - Le même jeton avec un autre contenu : `refus.jeton.autre_demande` (« Cette demande a déjà été envoyée avec un
     autre contenu. Rechargez la page. »), rien n'est créé.
-  - Le même jeton par un autre compte : refusé ; rien n'est créé ni rejoué.
+  - Le même jeton et le même contenu par M. Joseph, un autre compte de la société autorisé au même geste :
+    `refus.jeton.autre_demande` (« Cette demande a déjà été envoyée avec un autre contenu. Rechargez la page. ») ; un
+    seul « N. Denis », un seul compte créé ; rien de la réponse enregistrée (ni nom, ni identifiant) ne lui est rendu.
 - **Variantes d'isolation** :
   - Autre société : le même jeton envoyé par S. Haddad est une demande neuve de Mobile Express, traitée comme telle ;
     rien de Maison Ferrand n'est lu ni rejoué.
+
+### `tests/Browser/Coquille/DeuxOngletsTest` · `test_autorisations_changees_dans_l_autre_onglet_refusees`
+
+- **Lot** : L12
+- **Groupe** : navigateurs.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · « Rôle et autorisations » et « Modifier
+  - `CLAUDE.md` · Une erreur métier s'affiche partout en alerte claire,
+- **Données de départ** :
+  - `JeuDesEcransDuModule1` (en tête de ce fichier) ; deux onglets de C. Ferrand ; D. Roux, vendeur de `LYO` ; L.
+    Ferrand, administratrice.
+- **Geste** : Dans le premier onglet, C. Ferrand ouvre « Rôle et autorisations » de D. Roux et décoche une case ; dans
+  le second, il coche à D. Roux une case libre et enregistre ; dans le premier, sans fermer la fenêtre, il clique «
+  Enregistrer » ; puis il la ferme, la rouvre et enregistre. De même pour une case de société de L. Ferrand, dans «
+  Modifier la portée et les autorisations de société » (« Enregistrer les autorisations de société »).
+- **Résultat attendu** :
+  - Après le geste du second onglet : une requête, refusée ; `refus.autorisations.changees_depuis_l_ouverture` (« Ces
+    autorisations ont changé depuis l’ouverture de la fenêtre. Fermez-la et rouvrez-la pour voir leur état. ») dans
+    l'alerte de la fenêtre, qui reste ouverte ; rien n'est écrit ni défait (la case cochée dans le second onglet reste
+    cochée, la case décochée dans le premier aussi).
+  - Rouverte, la fenêtre montre la case cochée dans le second onglet ; enregistrée, elle est acceptée.
+  - Aucune erreur à la console du navigateur ; jamais l'erreur technique.
+- **Variantes d'isolation** :
+  - Autre établissement : P. Lucien (responsable de `FDF`) envoie l'état lu de D. Roux : `page.introuvable` (« Page
+    introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas.
+  - Autre société : S. Haddad (Mobile Express) envoie l'état lu de D. Roux par son uuid : `page.introuvable` (« Page
+    introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas.
+
+### `tests/Browser/Coquille/DeuxOngletsTest` · `test_portee_changee_dans_l_autre_onglet_refusee`
+
+- **Lot** : L12
+- **Groupe** : navigateurs.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · « Rôle et autorisations » et « Modifier
+  - `CLAUDE.md` · Une erreur métier s'affiche partout en alerte claire,
+- **Données de départ** :
+  - `JeuDesEcransDuModule1` (en tête de ce fichier) ; deux onglets de C. Ferrand ; L. Ferrand, administratrice de `FDF`
+    seul.
+- **Geste** : Dans le premier onglet, C. Ferrand ouvre « Modifier la portée et les autorisations de société » de L.
+  Ferrand ; dans le second, il lui ajoute un établissement et enregistre ; dans le premier, sans fermer la fenêtre, il
+  clique « Enregistrer la portée » ; puis il ferme la fenêtre, la rouvre et enregistre.
+- **Résultat attendu** :
+  - La fenêtre ouverte montre la portée lue (`FDF` seul) et l'envoie avec la portée voulue.
+  - Après le geste du second onglet : une requête, refusée ; `refus.autorisations.changees_depuis_l_ouverture` (« Ces
+    autorisations ont changé depuis l’ouverture de la fenêtre. Fermez-la et rouvrez-la pour voir leur état. ») dans
+    l'alerte de la fenêtre, qui reste ouverte ; rien n'est écrit ni défait (l'établissement ajouté reste ; aucune ligne
+    de plus au journal d'audit).
+  - Rouverte, la fenêtre montre la portée d'aujourd'hui, et « Enregistrer la portée » est accepté.
+- **Variantes d'isolation** :
+  - Autre société : S. Haddad (Mobile Express) envoie la portée lue de L. Ferrand par son uuid : `page.introuvable` («
+    Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas.
 
 ### `tests/Browser/Coquille/PagesDeRefusTest` · `test_cinq_cas_une_seule_page_introuvable_jamais_acces_refuse`
 
@@ -15775,16 +16925,22 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
   - `ecrans.md` · Un écran de l'espace courant que le compte
   - `CLAUDE.md` · Aucun écran ni aucun message du panneau d'un
   - `isolation-et-lectures.md` · Une référence vers une ligne qu'un compte ne
+  - `ecrans.md` · Une page qui désigne une fiche absente, ou
 - **Données de départ** :
   - `JeuDesEcransDuModule1` (en tête de ce fichier) ; une autre société (Mobile Express) et un uuid qui n'existe pas.
 - **Geste** : C. Ferrand ouvre la fiche d'un établissement d'une autre société, d'un établissement inexistant, d'un
   compte d'une autre société, d'un compte inexistant, d'une entrée du journal inexistante ; puis la page d'un code
-  d'établissement qui n'existe pas ; L. Ferrand ouvre un établissement qui n'est pas le sien.
+  d'établissement qui n'existe pas ; L. Ferrand ouvre un établissement qui n'est pas le sien ; M. Joseph, dans le
+  panneau de `LYO`, ouvre la fiche de J. Marie-Rose (vendeur de `FDF`, hors de sa portée) par son uuid.
 - **Résultat attendu** :
-  - Chaque fois la page dit « Page introuvable. » (`page.introuvable` (« Page introuvable. »)), avec son alerte ;
-    aucune page ne s'intitule « Accès refusé » ; les sept pages sont les mêmes, mot pour mot (leur HTML est identique)
-    : rien ne dit lequel des cas est le vrai ; ni nom, ni code, ni compte d'une autre société ou d'un autre
-    établissement n'y figure.
+  - Chaque fois la page dit « Page introuvable. » (`page.introuvable` (« Page introuvable. »)), avec son alerte, HTTP
+    404 ; pour un même compte, ses pages sont les mêmes, mot pour mot (leur HTML est identique hors du jeton de la
+    page), et d'un compte à l'autre seuls le menu de son espace et son nom changent : rien ne dit lequel des huit cas
+    est le vrai, une fiche absente ou une fiche hors de la portée du compte ; ni nom, ni code, ni compte d'une autre
+    société ou d'un autre établissement n'y figure.
+  - Jamais « Cette page n’est pas ouverte à votre compte. », « Accès refusé », « Accès réservé » ni un texte propre à
+    l'écran demandé (son titre, son fil d'Ariane, « Équipe de l'établissement », « Fiche du compte ») : ces textes sont
+    cherchés dans la page, son titre et celui de l'onglet.
 - **Variantes d'isolation** :
   - Autre société : S. Haddad (Mobile Express) ouvre l'adresse de cette page de Maison Ferrand, avec son uuid :
     `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; ni nom, ni
@@ -15937,25 +17093,131 @@ gestes acceptés, identifiant de connexion, erreurs inattendues) et les décisio
 - **Règles protégées** :
   - `comptes-et-equipe.md` · Administrateurs : seul le propriétaire les crée et
   - `comptes-et-equipe.md` · Autorisé à gérer les établissements, il modifie le
+  - `comptes-et-equipe.md` · « Transmettre la propriété » ne se montre
+  - `societe-et-etablissements.md` · « Céder » ne se montre qu'au propriétaire
+  - `ecrans.md` · Un bouton suit la garde de son geste,
 - **Données de départ** :
   - `JeuDesEcransDuModule1` (en tête de ce fichier).
 - **Geste** : S. Haddad puis L. Fontaine ouvrent « Établissements » ; C. Ferrand et L. Ferrand ouvrent le menu « ⋯ »
   d'un établissement ouvert et d'un établissement fermé.
 - **Résultat attendu** :
-  - Le propriétaire a « Céder » sur chaque carte ; un administrateur de tous les établissements a « Changer de SIRET »
-    et « Fermer » partout, « Indiquer comme principal » sauf sur l'établissement principal, jamais « Céder » ; une
-    administratrice d'une sélection n'a que « Fermer » ; un établissement fermé n'a que « Rouvrir » et « Céder ».
+  - Le propriétaire d'une société validée a « Céder » sur chaque carte d'un établissement pas encore cédé ; le
+    propriétaire et un administrateur de tous les établissements, ainsi autorisé, ont « Changer de SIRET » et «
+    Fermer » sur chaque établissement ouvert, « Indiquer comme principal » sauf sur l'établissement principal ; un
+    administrateur n'a jamais « Céder » ; une administratrice d'une sélection n'a que « Fermer » ; un établissement
+    fermé n'a que « Rouvrir » et, pour le propriétaire, « Céder » ; un établissement cédé n'a plus aucun de ces
+    gestes ; chaque bouton est montré si et seulement si le serveur accepte son geste.
   - Les fenêtres de ces quatre gestes s'ouvrent sans appel, disent leurs refus dans l'alerte (NIC de 2 chiffres, NIC
     inconnu du répertoire, mot de passe manquant, nom retapé faux, adresse e-mail manquante pour « Transmettre la
     propriété ») ; accepté, chaque geste a son effet sur la carte (pastille « Établissement principal » qui passe, «
     Cession enregistrée », lien envoyé).
-  - Attend leur module : dans la base de la maquette ces quatre gestes n'ont pas de geste de serveur (transitions en
-    mémoire de la page) ; leur route, leur écriture et leur test de PILIQI viennent avec la transmission de la
-    propriété, le changement de SIRET, l'établissement principal et la cession.
+  - Le serveur vérifie la garde et le mot de passe de « Céder » (avec le nom retapé), de « Changer de SIRET » et de
+    « Transmettre la propriété » : les tests `test_ceder_nom_et_mot_de_passe_verifies_par_le_serveur`,
+    `test_changer_de_siret_mot_de_passe_verifie_par_le_serveur` et
+    `test_transmettre_mot_de_passe_verifie_par_le_serveur`.
+  - Attend l'écran de la maquette : l'écriture de ces quatre gestes (la cession, le nouveau SIRET, l'établissement
+    principal, la proposition de transmission) reste une transition de la page (`transition.mem`,
+    `transition.etabst`) jusqu'à leur module ; « Indiquer comme principal » n'a pas encore de geste de serveur.
 - **Variantes d'isolation** :
   - Autre société : S. Haddad (Mobile Express) ouvre l'adresse de cette page de Maison Ferrand, avec son uuid :
     `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas ; ni nom, ni
     code, ni territoire, ni menu de Maison Ferrand dans la barre latérale ni dans la page.
+
+### `tests/Browser/Comptes/GestesDAdministrateurDesFichesTest` · `test_ceder_nom_et_mot_de_passe_verifies_par_le_serveur`
+
+- **Lot** : L11 ; Attend l'écran de la maquette : l'écriture de la cession (la fermeture pour `cession`, la sortie du
+  stock au coût moyen) reste une transition de la page (`transition.etabst`) jusqu'à son module ; la garde, le nom
+  retapé et le mot de passe sont vérifiés par la base de la maquette (`cession.verifier`, correction 6).
+- **Groupe** : navigateurs.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · « Céder » ne se montre qu'au propriétaire
+  - `societe-et-etablissements.md` · Seul le propriétaire cède un établissement (nom de
+  - `ecrans.md` · Un bouton suit la garde de son geste,
+  - `CLAUDE.md` · Une erreur métier s'affiche partout en alerte claire,
+- **Données de départ** :
+  - `JeuDesEcransDuModule1` (en tête de ce fichier) ; Maison Ferrand validée ; `GUS` fermé temporairement ; une société
+    non validée fabriquée par le test.
+- **Geste** : C. Ferrand ouvre « Céder l'établissement » sur la carte de `LYO`, retape un nom faux, puis le bon nom sans
+  mot de passe, avec un faux, et enfin avec le bon ; puis sur `GUS`, fermé ; L. Ferrand appelle le geste avec le bon nom
+  et son bon mot de passe ; le propriétaire de la société non validée ouvre « Établissements ».
+- **Résultat attendu** :
+  - « Céder » n'est montré qu'au propriétaire d'une société validée, pour un établissement pas encore cédé, ouvert ou
+    fermé ; jamais à L. Ferrand ni à L. Fontaine ; ouvrir la fenêtre : zéro requête réseau.
+  - Nom faux : une requête, refusée ; `refus.etablissements.nom_retape` (« Le nom retapé n’est pas celui de
+    l’établissement. ») dans l'alerte, rien n'est cédé.
+  - Sans mot de passe ou faux : une requête, refusée ; `refus.mot_de_passe.incorrect` (« Le mot de passe est incorrect.
+    ») dans l'alerte, la fenêtre reste ouverte, rien n'est cédé ; rien n'est écrit (empreinte de la base égale avant et
+    après).
+  - Le bon nom et le bon mot de passe : une requête, acceptée ; la fenêtre se ferme ; la carte dit « Cession enregistrée
+    » et ne montre plus ni « Fermer », ni « Rouvrir », ni « Céder ». `GUS`, fermé : cédé sans être rouvert.
+  - L. Ferrand : `refus.autorisation` (autorisation `proprietaire`, « Votre compte n’a pas l’autorisation « Propriétaire
+    de la société ». »), HTTP 403, rien n'est écrit.
+  - Société non validée : « Céder » n'est sur aucune carte ; l'appel du geste :
+    `refus.etablissements.cession_avant_validation` (« Votre société n’est pas encore validée : un établissement ne se
+    cède qu’une fois la société validée. D’ici là, fermez-le pour cessation. »).
+- **Variantes d'isolation** :
+  - Autre société : S. Haddad (Mobile Express) appelle le geste avec l'uuid de `LYO` et son mot de passe :
+    `page.introuvable` (« Page introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas.
+
+### `tests/Browser/Comptes/GestesDAdministrateurDesFichesTest` · `test_changer_de_siret_mot_de_passe_verifie_par_le_serveur`
+
+- **Lot** : L11 ; Attend l'écran de la maquette : l'écriture du changement de SIRET (le nouveau SIRET, l'ancien réservé)
+  reste une transition de la page (`transition.etabst`) jusqu'à son module ; la garde et le mot de passe sont vérifiés
+  par la base de la maquette (`changement_de_siret.verifier`, correction 6), le NIC saisi par l'écran.
+- **Groupe** : navigateurs.
+- **Règles protégées** :
+  - `societe-et-etablissements.md` · Un changement de SIRET (déménagement) se fait par
+  - `comptes-et-equipe.md` · Autorisé à gérer les établissements, il modifie le
+  - `ecrans.md` · Un bouton suit la garde de son geste,
+  - `CLAUDE.md` · Une erreur métier s'affiche partout en alerte claire,
+- **Données de départ** :
+  - `JeuDesEcransDuModule1` (en tête de ce fichier) ; le répertoire Sirene du SIREN de Maison Ferrand (« Cave Ferrand ·
+    Terreaux », …00038, libre).
+- **Geste** : C. Ferrand ouvre « Changer de SIRET » sur la carte de `LYO`, tape le NIC « 12 », puis un NIC inconnu du
+  répertoire, puis le NIC 00038 sans mot de passe, avec un faux, et enfin avec le bon ; L. Ferrand (administratrice de
+  `FDF` seul) appelle le geste sur `FDF` avec son bon mot de passe.
+- **Résultat attendu** :
+  - « Changer de SIRET » n'est montré qu'au propriétaire et à un administrateur qui a l'accès à tous, ainsi autorisé,
+    sur un établissement ouvert (jamais sur `GUS`, fermé) ; ouvrir la fenêtre : zéro requête réseau.
+  - NIC de 2 chiffres, NIC inconnu du répertoire : refusés dans l'alerte, sans requête au serveur.
+  - Sans mot de passe ou faux : une requête, refusée par le serveur ; `refus.mot_de_passe.incorrect` (« Le mot de passe
+    est incorrect. ») dans l'alerte de la fenêtre, qui reste ouverte ; rien n'est écrit (empreinte de la base égale
+    avant et après).
+  - Le bon mot de passe : une requête, acceptée ; la fenêtre se ferme.
+  - L. Ferrand : `refus.autorisation` (autorisation `acces_a_tous_les_etablissements`, « Votre compte n’a pas
+    l’autorisation « Accès à tous les établissements de la société ». »), HTTP 403, rien n'est écrit ; le bouton ne lui
+    est pas montré.
+- **Variantes d'isolation** :
+  - Autre société : S. Haddad (Mobile Express) appelle le geste avec l'uuid de `LYO` : `page.introuvable` (« Page
+    introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas.
+
+### `tests/Browser/Comptes/GestesDAdministrateurDesFichesTest` · `test_transmettre_mot_de_passe_verifie_par_le_serveur`
+
+- **Lot** : L12
+- **Groupe** : navigateurs.
+- **Règles protégées** :
+  - `comptes-et-equipe.md` · « Transmettre la propriété » ne se montre
+  - `ecrans.md` · Un bouton suit la garde de son geste,
+  - `CLAUDE.md` · Une erreur métier s'affiche partout en alerte claire,
+- **Données de départ** :
+  - `JeuDesEcransDuModule1` (en tête de ce fichier) ; dans Mobile Express, L. Fontaine (administrateur actif, qui a
+    choisi son mot de passe et renseigné son adresse), E. Caron (suspendu) et B. Lemaire (retiré).
+- **Geste** : S. Haddad ouvre la fiche de L. Fontaine, puis celles d'H. Perrin, d'E. Caron et de B. Lemaire ; sur celle
+  de L. Fontaine, il clique « Transmettre la propriété », envoie sans mot de passe, puis un faux, puis le bon ; puis, la
+  fenêtre ouverte de nouveau, L. Fontaine suspendu dans un autre contexte, il confirme.
+- **Résultat attendu** :
+  - « Transmettre la propriété » ne se montre que sur la fiche de L. Fontaine (administrateur actif) ; ni sur un membre,
+    ni sur un compte suspendu ou retiré ; jamais à L. Fontaine lui-même.
+  - Ouvrir la fenêtre : zéro requête réseau (compteur du harnais en navigateur).
+  - Sans mot de passe : « Saisissez votre mot de passe. » dans l'alerte, sans requête. Faux : une requête, refusée ;
+    `refus.mot_de_passe.incorrect` (« Le mot de passe est incorrect. ») dans l'alerte de la fenêtre, qui reste ouverte ;
+    aucune annonce, rien n'est écrit (empreinte de la base égale avant et après).
+  - Le bon mot de passe : une requête, acceptée ; la fenêtre se ferme et dit le lien envoyé.
+  - La fenêtre ouverte avant la suspension de L. Fontaine : la confirmation est refusée (« La propriété ne se transmet
+    qu’à un administrateur actif. »), rien n'est écrit.
+- **Variantes d'isolation** :
+  - Autre société : C. Ferrand (Maison Ferrand) appelle le geste avec l'uuid de L. Fontaine : `page.introuvable` (« Page
+    introuvable. »), HTTP 404, la même réponse qu'un uuid qui n'existe pas.
 
 ### `tests/Browser/Comptes/FicheDUnCompteTest` · `test_carte_perimee_et_bouton_forge_page_introuvable_sans_fenetre_ni_appel`
 

@@ -10,8 +10,7 @@
 - **Ligne** : 64
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Unit/Qualite/CodeCompletTest` · `test_aucun_raccourci_ni_fonction_vide`
-- **Entrée à créer** : `tests/Feature/Qualite/OutilDeQualiteTest` · `test_un_depot_monte_sous_app_range_chaque_fichier_dans_sa_partie` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Qualite/OutilDeQualiteTest` · `test_un_depot_monte_sous_app_range_chaque_fichier_dans_sa_partie`
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->lancer('couverture', $clover)`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -62,8 +61,7 @@
 - **Ligne** : 104
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Unit/Qualite/CodeCompletTest` · `test_aucun_raccourci_ni_fonction_vide`
-- **Entrée à créer** : `tests/Feature/Qualite/OutilDeQualiteTest` · `test_le_nouveau_code_d_un_depot_monte_sous_app_retrouve_ses_lignes_changees` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Qualite/OutilDeQualiteTest` · `test_le_nouveau_code_d_un_depot_monte_sous_app_retrouve_ses_lignes_changees`
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->lancer('nouveau-code', $clover, 'HEAD')`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -79,8 +77,7 @@
 - **Ligne** : 126
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Unit/Qualite/QualiteTest` · `test_seuils_refuse_un_type_en_ligne_ou_un_silence`
-- **Entrée à créer** : `tests/Feature/Qualite/OutilDeQualiteTest` · `test_les_fichiers_sensibles_changes_se_nomment_depuis_la_racine_du_depot` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Qualite/OutilDeQualiteTest` · `test_les_fichiers_sensibles_changes_se_nomment_depuis_la_racine_du_depot`
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->lancer('sensibles-changes', 'HEAD~1')`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -114,8 +111,7 @@
 - **Ligne** : 182
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Unit/Qualite/QualiteTest` · `test_seuils_refuse_un_seuil_qui_baisse`
-- **Entrée à créer** : `tests/Feature/Qualite/OutilDeQualiteTest` · `test_l_analyse_statique_et_l_analyse_des_flux_passent_a_chaque_envoi` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Qualite/OutilDeQualiteTest` · `test_l_analyse_statique_et_l_analyse_des_flux_passent_a_chaque_envoi`
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun ; constantes lues : `CI`.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -161,8 +157,7 @@
 - **Ligne** : 233
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Unit/Qualite/QualiteTest` · `test_seuils_refuse_un_seuil_qui_baisse`
-- **Entrée à créer** : `tests/Feature/Qualite/OutilDeQualiteTest` · `test_le_temoin_de_l_analyse_des_flux_exige_exactement_les_chemins_qu_il_annonce` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Qualite/OutilDeQualiteTest` · `test_le_temoin_de_l_analyse_des_flux_exige_exactement_les_chemins_qu_il_annonce`
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `DB::select(\$y)` ; `$this->lancer('flux-temoin', $this->ecrire('psalm-temoin.json', json_encode($tous, JSON_THROW_ON_ERROR)))` ; `$this->lancer('flux-temoin', $this->ecrire('psalm-temoin.json', json_encode(array_slice($tous, 0, 2), JSON_THROW_ON_ERROR)))` ; `$this->lancer('flux-temoin', $this->ecrire('psalm-temoin.json', json_encode([...$tous, $chemin(2, 'TaintedSql')], JSON_THROW_ON_ERROR)))`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -181,8 +176,7 @@
 - **Ligne** : 256
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Unit/Qualite/QualiteTest` · `test_seuils_refuse_un_seuil_qui_baisse`
-- **Entrée à créer** : `tests/Feature/Qualite/OutilDeQualiteTest` · `test_le_controle_des_flux_ne_compte_que_les_chemins_de_securite` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Qualite/OutilDeQualiteTest` · `test_le_controle_des_flux_ne_compte_que_les_chemins_de_securite`
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->lancer('flux', $this->ecrire('psalm.json', json_encode([$autre, $chemin], JSON_THROW_ON_ERROR)))` ; `$this->lancer('flux', $this->ecrire('psalm.json', json_encode([$autre], JSON_THROW_ON_ERROR)))`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -201,8 +195,7 @@
 - **Ligne** : 276
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Unit/Qualite/QualiteTest` · `test_seuils_refuse_un_seuil_qui_baisse`
-- **Entrée à créer** : `tests/Feature/Qualite/OutilDeQualiteTest` · `test_le_controle_de_la_mutation_lit_chaque_mutant_du_journal_d_infection` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Qualite/OutilDeQualiteTest` · `test_le_controle_de_la_mutation_lit_chaque_mutant_du_journal_d_infection`
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->lancer('mutation', $this->ecrire('infection.json', json_encode([ 'killed' => [$mutant('app/Domain/Facturation/Services/CalculateurLigne.php', …` ; `$this->lancer('mutation', $this->ecrire('infection.json', json_encode(['killed' => [['processOutput' => '']]], JSON_THROW_ON_ERROR)))`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -342,8 +335,7 @@
 - **Ligne** : 399
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Unit/Qualite/QualiteTest` · `test_seuils_refuse_un_seuil_qui_baisse`
-- **Entrée à créer** : `tests/Feature/Qualite/OutilDeQualiteTest` · `test_une_option_qui_disparait_ou_change_de_valeur_est_refusee` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Qualite/OutilDeQualiteTest` · `test_une_option_qui_disparait_ou_change_de_valeur_est_refusee`
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->lancerLesSeuils($this->seuilsDeLAnalyse(options: ['parseModelCastsMethod' => true]))` ; `$this->lancerLesSeuils($this->seuilsDeLAnalyse(options: ['parseModelCastsMethod' => false]))` ; `$this->lancerLesSeuils($this->seuilsDeLAnalyse(options: ['reportUnsafeArrayStringKeyCasting' => 'prevent']))`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -471,8 +463,7 @@
 - **Ligne** : 527
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Unit/Qualite/QualiteTest` · `test_seuils_refuse_un_type_en_ligne_ou_un_silence`
-- **Entrée à créer** : `tests/Feature/Qualite/OutilDeQualiteTest` · `test_une_erreur_ignoree_ou_une_classe_aux_proprietes_libres_est_refusee` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Qualite/OutilDeQualiteTest` · `test_une_erreur_ignoree_ou_une_classe_aux_proprietes_libres_est_refusee`
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->lancerLesSeuils($this->seuilsDeLAnalyse())`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -490,8 +481,7 @@
 - **Ligne** : 539
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Unit/Qualite/QualiteTest` · `test_seuils_refuse_un_seuil_qui_baisse`
-- **Entrée à créer** : `tests/Feature/Qualite/OutilDeQualiteTest` · `test_les_types_des_phpdoc_restent_tenus_pour_certains` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Qualite/OutilDeQualiteTest` · `test_les_types_des_phpdoc_restent_tenus_pour_certains`
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->lancerLesSeuils($this->seuilsDeLAnalyse())`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.

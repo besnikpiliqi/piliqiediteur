@@ -128,8 +128,7 @@
 - **Ligne** : 324
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Feature/Socle/BaseDeDonneesTest` · `test_session_en_utc_et_aucune_heure_par_defaut`
-- **Entrée à créer** : `tests/Feature/Calendrier/FuseauParDefautDeLaBaseTest` · `test_un_reglage_du_role_est_nomme_avec_la_commande_qui_le_retire` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Calendrier/FuseauParDefautDeLaBaseTest` · `test_un_reglage_du_role_est_nomme_avec_la_commande_qui_le_retire`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.

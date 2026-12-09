@@ -82,8 +82,7 @@
 - **Ligne** : 146
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Tenancy/SocieteQuiNEstPlusActiveTest` · `test_rien_ne_se_cree_ni_ne_se_rouvre`
-- **Entrée à créer** : `tests/Feature/Tenancy/EtablissementEnLectureSeuleTest` · `test_le_pdf_d_une_vente_emise_se_telecharge_mais_ne_s_envoie_plus` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Tenancy/EtablissementEnLectureSeuleTest` · `test_le_pdf_d_une_vente_emise_se_telecharge_mais_ne_s_envoie_plus`
 - **Données de départ** : préparation : DataProvider ; aides : `ouvrirLeMagasin()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->vendreUnTicket()` ; `$this->passerEn($magasin, $situation)` ; `Livewire::test(ViewFacture::class, ['record' => $ticket->getRouteKey()])` ; `->callAction('telecharger_pdf')`.
 - **Ce qui change** :
@@ -106,8 +105,7 @@
 - **Ligne** : 161
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Tenancy/ModifierUnEtablissementTest` · `test_champ_inconnu_saisie_forgee`
-- **Entrée à créer** : `tests/Feature/Tenancy/EtablissementEnLectureSeuleTest` · `test_la_journee_se_cloture_toujours_a_la_main` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Tenancy/EtablissementEnLectureSeuleTest` · `test_la_journee_se_cloture_toujours_a_la_main`
 - **Données de départ** : préparation : DataProvider ; aides : `ouvrirLeMagasin()` ; horloge : `$this->travelTo(self::aParis('2026-10-05 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->vendreUnTicket()` ; `app(FermerSaCaisseAction::class)` ; `->handle(self::auteur(), self::auteur())` ; `$this->passerEn($magasin, $situation)` ; `Livewire::test(ListClotureCaisses::class)` ; `->callAction('cloturer')`.
 - **Ce qui change** :
@@ -149,8 +147,7 @@
 - **Ligne** : 196
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Tenancy/FermerUnEtablissementTest` · `test_proprietaire_ferme_temporairement_ou_pour_cessation`
-- **Entrée à créer** : `tests/Feature/Tenancy/EtablissementEnLectureSeuleTest` · `test_une_vente_ne_s_emet_plus` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Tenancy/EtablissementEnLectureSeuleTest` · `test_une_vente_ne_s_emet_plus`
 - **Données de départ** : préparation : DataProvider ; fabriques : `Client` ; aides : `ouvrirLeMagasin()`, `produit()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(CreerFactureAction::class)` ; `->handle(self::auteur(), Client::factory()->create(), [['produit_id' => $this->produit()->id, 'quantite' => 1]])` ; `$this->passerEn($magasin, $situation)` ; `app(EmettreFactureAction::class)` ; `->handle(self::auteur(), $brouillon)`.
 - **Ce qui change** :
@@ -172,8 +169,7 @@
 - **Ligne** : 215
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Tenancy/FermerUnEtablissementTest` · `test_proprietaire_ferme_temporairement_ou_pour_cessation`
-- **Entrée à créer** : `tests/Feature/Tenancy/EtablissementEnLectureSeuleTest` · `test_un_brouillon_ne_s_emet_ni_ne_s_encaisse_plus` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Tenancy/EtablissementEnLectureSeuleTest` · `test_un_brouillon_ne_s_emet_ni_ne_s_encaisse_plus`
 - **Données de départ** : préparation : DataProvider ; fabriques : `Client` ; aides : `ouvrirLeMagasin()`, `produit()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(CreerFactureAction::class)` ; `->handle(self::auteur(), Client::factory()->create(), [['produit_id' => $this->produit()->id, 'quantite' => 1]])` ; `$this->passerEn($magasin, $situation)` ; `app(EmettreFactureAction::class)` ; `->handle(self::auteur(), $brouillon, ReglementComptant::horsDeLaCaisse([new PartDeReglement(ModePaiement::CarteBancaire, 1200)]))` ; `Livewire::test(ViewFacture::class, ['record' => $brouillon->getRouteKey()])`.
 - **Ce qui change** :
@@ -220,8 +216,7 @@
 - **Ligne** : 248
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Tenancy/FermerUnEtablissementTest` · `test_proprietaire_ferme_temporairement_ou_pour_cessation`
-- **Entrée à créer** : `tests/Feature/Tenancy/EtablissementEnLectureSeuleTest` · `test_un_avoir_ne_s_emet_plus` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Tenancy/EtablissementEnLectureSeuleTest` · `test_un_avoir_ne_s_emet_plus`
 - **Données de départ** : préparation : DataProvider ; aides : `ouvrirLeMagasin()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->vendreUnTicket()` ; `app(CreerAvoirAction::class)` ; `->handle(self::auteur(), $ticket->client, [['ligne_facture_id' => $ticket->lignes->sole()->id, 'quantite' => 1]])` ; `$this->passerEn($magasin, $situation)` ; `app(EmettreAvoirAction::class)` ; `->handle(self::auteur(), $avoir)`.
 - **Ce qui change** :
@@ -243,8 +238,7 @@
 - **Ligne** : 263
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Tenancy/FermerUnEtablissementTest` · `test_proprietaire_ferme_temporairement_ou_pour_cessation`
-- **Entrée à créer** : `tests/Feature/Tenancy/EtablissementEnLectureSeuleTest` · `test_une_facture_d_achat_ne_se_valide_plus` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Tenancy/EtablissementEnLectureSeuleTest` · `test_une_facture_d_achat_ne_se_valide_plus`
 - **Données de départ** : préparation : DataProvider ; fabriques : `Produit`, `Fournisseur` ; aides : `ouvrirLeMagasin()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(CreerFactureAchatAction::class)` ; `->handle(self::auteur(), Fournisseur::factory()->create(), [ ['produit_id' => $produit->id, 'quantite' => 3, 'prix_unitaire_ht' => 20], ], ['date_fac…` ; `$this->passerEn($magasin, $situation)` ; `app(ValiderFactureAchatAction::class)` ; `->handle(self::auteur(), $factureAchat)`.
 - **Ce qui change** :
@@ -266,8 +260,7 @@
 - **Ligne** : 280
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Tenancy/FermerUnEtablissementTest` · `test_proprietaire_ferme_temporairement_ou_pour_cessation`
-- **Entrée à créer** : `tests/Feature/Tenancy/EtablissementEnLectureSeuleTest` · `test_un_avoir_fournisseur_ne_s_emet_plus` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Tenancy/EtablissementEnLectureSeuleTest` · `test_un_avoir_fournisseur_ne_s_emet_plus`
 - **Données de départ** : préparation : DataProvider ; fabriques : `Produit`, `Fournisseur` ; aides : `ouvrirLeMagasin()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(ValiderFactureAchatAction::class)` ; `->handle(self::auteur(), app(CreerFactureAchatAction::class)->handle(self::auteur(), Fournisseur::factory()->create(), [ ['produit_id' => $produit->i…` ; `app(CreerFactureAchatAction::class)` ; `->handle(self::auteur(), Fournisseur::factory()->create(), [ ['produit_id' => $produit->id, 'quantite' => 3, 'prix_unitaire_ht' => 20], ], ['date_fac…` ; `app(CreerAvoirFournisseurAction::class)` ; `->handle(self::auteur(), $factureAchat, [['ligne_achat_id' => $factureAchat->lignes->sole()->id, 'quantite' => 1]])` ; `$this->passerEn($magasin, $situation)` ; `app(EmettreAvoirFournisseurAction::class)` ….
 - **Ce qui change** :
@@ -289,8 +282,7 @@
 - **Ligne** : 298
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Tenancy/ModifierUnEtablissementTest` · `test_demenagement_dans_un_autre_territoire`
-- **Entrée à créer** : `tests/Feature/Tenancy/EtablissementEnLectureSeuleTest` · `test_un_devis_ne_se_numerote_plus` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Tenancy/EtablissementEnLectureSeuleTest` · `test_un_devis_ne_se_numerote_plus`
 - **Données de départ** : préparation : DataProvider ; fabriques : `Client` ; aides : `ouvrirLeMagasin()`, `produit()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(CreerDevisAction::class)` ; `->handle(self::auteur(), Client::factory()->create(), [['produit_id' => $this->produit()->id, 'quantite' => 1]])` ; `$this->passerEn($magasin, $situation)` ; `app(EmettreDevisAction::class)` ; `->handle(self::auteur(), $devis)`.
 - **Ce qui change** :
@@ -378,8 +370,7 @@
 - **Ligne** : 363
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Tenancy/ModifierUnEtablissementTest` · `test_parametres_dans_le_panneau_et_dans_l_espace_de_la_societe`
-- **Entrée à créer** : `tests/Feature/Tenancy/EtablissementEnLectureSeuleTest` · `test_les_dernieres_ventes_sont_declarees` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Tenancy/EtablissementEnLectureSeuleTest` · `test_les_dernieres_ventes_sont_declarees`
 - **Données de départ** : préparation : DataProvider ; aides : `ouvrirLeMagasin()` ; horloge : `$this->travelTo(self::aParis('2026-10-05 10:00:00'))` ; `$this->travelTo(self::aParis('2026-10-06 00:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->vendreUnTicket()` ; `$this->passerEn($magasin, $situation)` ; `$this->artisan('app:cloturer-caisses-automatiquement')` ; `app(EReportingDesParticuliers::class)`.
 - **Ce qui change** :
@@ -401,8 +392,7 @@
 - **Ligne** : 380
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Tenancy/ModifierUnEtablissementTest` · `test_qui_modifie_quoi`
-- **Entrée à créer** : `tests/Feature/Tenancy/EtablissementEnLectureSeuleTest` · `test_les_factures_en_retard_sont_marquees` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Tenancy/EtablissementEnLectureSeuleTest` · `test_les_factures_en_retard_sont_marquees`
 - **Données de départ** : préparation : DataProvider ; aides : `ouvrirLeMagasin()`, `factureEchueAujourdhui()` ; horloge : `$this->travelTo(self::aParis('2026-10-01 09:00:00'))` ; `$this->travelTo(self::aParis('2026-10-03 00:15:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->passerEn($magasin, $situation)` ; `$this->artisan('app:marquer-factures-en-retard')`.
 - **Ce qui change** :
@@ -445,8 +435,7 @@
 - **Ligne** : 415
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Tenancy/ModifierUnEtablissementTest` · `test_champ_inconnu_saisie_forgee`
-- **Entrée à créer** : `tests/Feature/Tenancy/EtablissementEnLectureSeuleTest` · `test_la_verification_d_integrite_continue_sans_anomalie` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Tenancy/EtablissementEnLectureSeuleTest` · `test_la_verification_d_integrite_continue_sans_anomalie`
 - **Données de départ** : préparation : DataProvider ; aides : `ouvrirLeMagasin()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->vendreUnTicket()` ; `$this->passerEn($magasin, $situation)` ; `app(VerifierIntegriteAction::class)`.
 - **Ce qui change** :

@@ -95,8 +95,7 @@
 - **Ligne** : 148
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Unit/Calendrier/CalendrierDesTerritoiresTest` · `test_minuit_de_chaque_territoire`
-- **Entrée à créer** : `tests/Feature/Calendrier/IsolationDesCalendriersTest` · `test_un_passage_horaire_sans_journee_due_ne_verrouille_aucun_registre` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Calendrier/IsolationDesCalendriersTest` · `test_un_passage_horaire_sans_journee_due_ne_verrouille_aucun_registre`
 - **Données de départ** : fabriques : `Client` ; aides : `magasin()`, `membre()`, `produit()` ; horloge : `$this->travelTo(self::aLHeureDe(Territoire::Martinique, '2026-11-16 18:00'))` ; `$this->travelTo(self::enUtc('2026-11-17 04:00:00'))` ; `$this->travelTo(self::aLHeureDe(Territoire::Martinique, '2026-11-17 00:30'))` ; `$this->travelTo(self::enUtc('2026-11-17 05:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->vendreDans($martinique)` ; `$this->vendreDans($paris)` ; `$this->artisan('app:cloturer-caisses-automatiquement')` ; `app(TenantContext::class)`.
 - **Ce qui change** :
@@ -122,8 +121,7 @@
 - **Ligne** : 183
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Unit/Calendrier/CalendrierDesTerritoiresTest` · `test_minuit_de_chaque_territoire`
-- **Entrée à créer** : `tests/Feature/Calendrier/IsolationDesCalendriersTest` · `test_le_verificateur_ne_signale_rien_pour_trois_etablissements_de_trois_fuseaux` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Calendrier/IsolationDesCalendriersTest` · `test_le_verificateur_ne_signale_rien_pour_trois_etablissements_de_trois_fuseaux`
 - **Données de départ** : aides : `magasin()`, `ouvrirUnAutreMagasinSitue()` ; horloge : `$this->travelTo(self::enUtc('2026-12-31 19:30:00'))` ; `$this->travelTo($instant)` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->artisan('app:cloturer-caisses-automatiquement')` ; `$this->vendreDans($magasin)` ; `app(TenantContext::class)` ; `$this->artisan('caisse:verifier', ['--complet' => true])`.
 - **Ce qui change** :

@@ -27,7 +27,6 @@
 - **Sort** : remplacer
 - **Module** : tests généraux
 - **Clé** : `tests/Unit/Qualite/CahierDesTestsTest` · `test_chaque_entree_d_un_lot_fait_est_ecrite`
-- **Entrée à créer** : `tests/Unit/MatriceDesDecisionsTest` · `test_chaque_regle_nomme_au_moins_un_test_et_chaque_test_nomme_existe` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Reprise** : l'entrée `tests/Unit/Qualite/CahierDesTestsTest` · `test_chaque_entree_d_un_lot_fait_est_ecrite` reprend ce test ; ses assertions y sont portées, ou listées au compte rendu de l'état des lieux pour y être écrites.
@@ -43,7 +42,6 @@
 - **Sort** : remplacer
 - **Module** : tests généraux
 - **Clé** : `tests/Unit/Qualite/CahierDesTestsTest` · `test_chaque_test_a_son_entree_dans_le_cahier`
-- **Entrée à créer** : `tests/Unit/MatriceDesDecisionsTest` · `test_chaque_decision_renvoie_a_ses_regles_ou_dit_pourquoi_aucun_test_ne_la_porte` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun ; constantes lues : `SOURCE_DE_L_ONGLET`.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Reprise** : l'entrée `tests/Unit/Qualite/CahierDesTestsTest` · `test_chaque_test_a_son_entree_dans_le_cahier` reprend ce test ; ses assertions y sont portées, ou listées au compte rendu de l'état des lieux pour y être écrites.
@@ -59,7 +57,6 @@
 - **Sort** : remplacer
 - **Module** : tests généraux
 - **Clé** : `tests/Unit/Qualite/CahierDesTestsTest` · `test_chaque_test_a_son_entree_dans_le_cahier`
-- **Entrée à créer** : `tests/Unit/MatriceDesDecisionsTest` · `test_les_decisions_de_claude_de_l_onglet_y_sont_toutes_et_aucune_n_attend` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun ; constantes lues : `SOURCE_DE_L_ONGLET`, `QUESTION_A_TRANCHER`, `DECISIONS_DE_L_ONGLET`.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Reprise** : l'entrée `tests/Unit/Qualite/CahierDesTestsTest` · `test_chaque_test_a_son_entree_dans_le_cahier` reprend ce test ; ses assertions y sont portées, ou listées au compte rendu de l'état des lieux pour y être écrites.
@@ -78,7 +75,6 @@
 - **Sort** : remplacer
 - **Module** : tests généraux
 - **Clé** : `tests/Unit/Qualite/CahierDesTestsTest` · `test_chaque_test_a_son_entree_dans_le_cahier`
-- **Entrée à créer** : `tests/Unit/MatriceDesDecisionsTest` · `test_une_decision_remplacee_en_partie_garde_ses_regles_et_une_question_a_trancher_se_dit` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Reprise** : l'entrée `tests/Unit/Qualite/CahierDesTestsTest` · `test_chaque_test_a_son_entree_dans_le_cahier` reprend ce test ; ses assertions y sont portées, ou listées au compte rendu de l'état des lieux pour y être écrites.
@@ -107,7 +103,6 @@
 - **Sort** : remplacer
 - **Module** : tests généraux
 - **Clé** : `tests/Unit/Qualite/CahierDesTestsTest` · `test_chaque_test_a_son_entree_dans_le_cahier`
-- **Entrée à créer** : `tests/Unit/MatriceDesDecisionsTest` · `test_la_lecture_des_references_trouve_les_tests_et_refuse_ceux_qui_n_existent_pas` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Reprise** : l'entrée `tests/Unit/Qualite/CahierDesTestsTest` · `test_chaque_test_a_son_entree_dans_le_cahier` reprend ce test ; ses assertions y sont portées, ou listées au compte rendu de l'état des lieux pour y être écrites.
@@ -129,7 +124,6 @@
 - **Sort** : remplacer
 - **Module** : tests généraux
 - **Clé** : `tests/Unit/Qualite/CahierDesTestsTest` · `test_chaque_test_a_son_entree_dans_le_cahier`
-- **Entrée à créer** : `tests/Unit/MatriceDesDecisionsTest` · `test_la_lecture_de_claude_md_trouve_chaque_puce_des_decisions_de_l_editeur` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Reprise** : l'entrée `tests/Unit/Qualite/CahierDesTestsTest` · `test_chaque_test_a_son_entree_dans_le_cahier` reprend ce test ; ses assertions y sont portées, ou listées au compte rendu de l'état des lieux pour y être écrites.
@@ -146,7 +140,6 @@
 - **Sort** : remplacer
 - **Module** : tests généraux
 - **Clé** : `tests/Unit/Qualite/CahierDesTestsTest` · `test_chaque_test_a_son_entree_dans_le_cahier`
-- **Entrée à créer** : `tests/Unit/MatriceDesDecisionsTest` · `test_aucune_regle_ne_distingue_un_etablissement_reel` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Reprise** : l'entrée `tests/Unit/Qualite/CahierDesTestsTest` · `test_chaque_test_a_son_entree_dans_le_cahier` reprend ce test ; ses assertions y sont portées, ou listées au compte rendu de l'état des lieux pour y être écrites.

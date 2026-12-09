@@ -10,8 +10,7 @@
 - **Ligne** : 16
 - **Sort** : adapter
 - **Module** : tests généraux
-- **Clé** : `tests/Feature/Socle/ErreursMetierTest` · `test_refus_metier_en_alerte_francaise_dans_chaque_panneau`
-- **Entrée à créer** : `tests/Browser/Parcours/PhrasesDInformationTest` · `test_le_responsable_lit_dans_la_liste_des_avoirs_fournisseur_et_dans_la_fenetre_creer_un_avoir_fournisseur_qu_une_ristou` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Browser/Parcours/PhrasesDInformationTest` · `test_une_ristourne_sans_retour_de_marchandise_ne_se_saisit_pas_encore`
 - **Données de départ** : aides : `societeComplete()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->seConnecter($societe->responsable)`.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** :

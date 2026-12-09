@@ -48,8 +48,7 @@
 - **Ligne** : 41
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Feature/Fichiers/FichiersRecusTest` · `test_type_lu_dans_le_contenu_et_nom_reecrit`
-- **Entrée à créer** : `tests/Feature/Fichiers/ClamAvTest` · `test_une_erreur_de_clamd_ou_aucune_reponse_le_tient_pour_injoignable` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Fichiers/ClamAvTest` · `test_une_erreur_de_clamd_ou_aucune_reponse_le_tient_pour_injoignable`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -68,8 +67,7 @@
 - **Ligne** : 53
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Fichiers/FichiersRecusTest` · `test_antivirus_au_depot_et_au_telechargement`
-- **Entrée à créer** : `tests/Feature/Fichiers/ClamAvTest` · `test_un_clamd_injoignable_le_dit` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Fichiers/ClamAvTest` · `test_un_clamd_injoignable_le_dit`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `(new ClamAv('unix:///chemin/qui/n/existe/pas.ctl', 1))`.
 - **Ce qui change** :
@@ -88,8 +86,7 @@
 - **Ligne** : 61
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Feature/Fichiers/FichiersRecusTest` · `test_type_lu_dans_le_contenu_et_nom_reecrit`
-- **Entrée à créer** : `tests/Feature/Fichiers/ClamAvTest` · `test_la_description_est_la_version_de_clamd` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Fichiers/ClamAvTest` · `test_la_description_est_la_version_de_clamd`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.

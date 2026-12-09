@@ -45,8 +45,9 @@ Le code part du PILIQI existant (décision de l'éditeur du 08/12/2026) : chaque
 existants qui lui reviennent, ceux que `tests-existants/` range dans son module. Il écrit une entrée qui porte chacune de
 leurs assertions, telle quelle pour un test « garder », réécrite selon ses codes pour un test « adapter » (ou nomme
 l'entrée qui le reprend, pour un test « remplacer »), puis remplace dans `tests-existants/` « à reprendre par le module N »
-par la clé de cette entrée ; un test « retirer » n'a pas d'entrée, sa raison est écrite dans `tests-existants/`. Le
-contrôle C18 le vérifie (ci-dessous).
+par la clé de cette entrée, et l'entrée cite le test en retour dans son champ « Tests existants repris » ; un test
+« retirer » n'a pas d'entrée, sa raison est écrite dans `tests-existants/`. Le contrôle C18 vérifie ce lien dans les deux
+sens (ci-dessous).
 
 ## Une entrée
 
@@ -64,6 +65,8 @@ Une entrée décrit un test, et un seul. Elle s'écrit ainsi, champ par champ, d
 - **Geste** : …
 - **Résultat attendu** : …
 - **Variantes d'isolation** : …
+- **Tests existants repris** :
+  - `tests/Feature/Societe/InscriptionSocieteTest.php` · `test_la_base_refuse_une_seconde_societe_du_meme_siren_tant_que_la_premiere_le_garde`
 ```
 
 - **Titre (la clé)** : le fichier du test, sans `.php`, depuis la racine du dépôt, puis ` · `, puis le nom de la
@@ -106,6 +109,12 @@ Une entrée décrit un test, et un seul. Elle s'écrit ainsi, champ par champ, d
   ou l'expert-comptable déclaré d'un client ; pour chacune, le résultat attendu, qui ne révèle jamais l'autre donnée
   (même réponse qu'une donnée qui n'existe pas). Un test sans donnée d'une société le dit (« sans objet », avec la
   raison).
+- **Tests existants repris** (seulement pour une entrée qui reprend des tests du PILIQI existant) : une sous-puce par
+  test repris, sur une seule ligne, dans la forme de `tests-existants/` : `` `tests/X.php` · `méthode` `` pour une
+  méthode PHPUnit, `` `tests/X.php` · « description » `` pour un test Pest. Ce champ vient après « Variantes
+  d'isolation ». Les assertions du test restent dans son fichier miroir de `tests-existants/` : l'entrée ne les recopie
+  pas, elle les porte dans ses champs (telles quelles pour un test « garder », réécrites selon ses codes pour un test
+  « adapter »). Chaque test cité nomme cette entrée dans sa « Clé », et un test n'est cité que par une entrée.
 
 Un test qui en vérifie plusieurs cas par un fournisseur de données reste une entrée : ses cas s'écrivent dans le champ
 « Données de départ » ou « Résultat attendu », un par puce.
@@ -175,6 +184,12 @@ quand :
    clé ;
 4. une entrée « garder », « adapter » ou « remplacer » d'un module dont le fichier est écrit (aujourd'hui le module 1,
    et les tests généraux) cite une clé qui n'est pas une entrée de ce fichier ; pour un module dont le fichier attend,
-   sa clé n'est pas « à reprendre par le module N ».
+   sa clé n'est pas « à reprendre par le module N » ;
+5. dans l'autre sens, par le champ « Tests existants repris » des entrées des fichiers écrits : un test « garder »,
+   « adapter » ou « remplacer » d'un module écrit n'est cité par aucune entrée, ou l'est par plusieurs ;
+6. une citation n'a pas la forme d'une citation (une par ligne, `méthode` pour PHPUnit, « description » pour Pest),
+   désigne un test que `tests/` n'a pas, est écrite deux fois dans la même entrée, ou désigne un test « retirer » ;
+7. l'état des lieux d'un test cité ne nomme pas, dans sa « Clé », l'entrée qui le cite (une autre entrée, une entrée
+   de l'autre fichier, ou « à reprendre par le module N »).
 
 Ainsi, quand un module écrit son fichier, chaque test existant qui lui revient doit y trouver son entrée.

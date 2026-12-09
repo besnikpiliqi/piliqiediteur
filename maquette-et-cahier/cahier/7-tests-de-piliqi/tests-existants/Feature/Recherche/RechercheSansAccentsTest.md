@@ -64,8 +64,7 @@
 - **Ligne** : 126
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Authorization/IdentifiantDeConnexionTest` · `test_recherche_nom_ou_identifiant_ne_trouve_que_ce_que_le_lecteur_lit`
-- **Entrée à créer** : `tests/Feature/Recherche/RechercheSansAccentsTest` · `test_la_base_plie_chaque_caractere_selon_unicode` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Recherche/RechercheSansAccentsTest` · `test_la_base_plie_chaque_caractere_selon_unicode`
 - **Données de départ** : préparation : setUp ; fabriques : `Magasin` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `DB::selectOne('select '.RechercheSansAccents::FONCTION_SQL.'(?) as pliage', [$texte])`.
 - **Ce qui change** :
@@ -85,8 +84,7 @@
 - **Ligne** : 165
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Authorization/IdentifiantDeConnexionTest` · `test_identifiant_montre_seulement_a_qui_le_lit`
-- **Entrée à créer** : `tests/Feature/Recherche/RechercheSansAccentsTest` · `test_aucun_accent_ne_reste_une_fois_plie_hors_des_marques_qui_n_en_sont_pas` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Recherche/RechercheSansAccentsTest` · `test_aucun_accent_ne_reste_une_fois_plie_hors_des_marques_qui_n_en_sont_pas`
 - **Données de départ** : préparation : setUp ; fabriques : `Magasin` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `DB::selectOne('select '.RechercheSansAccents::FONCTION_SQL.'(?) as pliage', [implode("\n", $caracteres)])`.
 - **Ce qui change** :

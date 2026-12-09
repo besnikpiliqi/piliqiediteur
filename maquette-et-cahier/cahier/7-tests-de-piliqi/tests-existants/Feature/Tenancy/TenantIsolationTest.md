@@ -28,8 +28,7 @@
 - **Ligne** : 266
 - **Sort** : adapter
 - **Module** : tests généraux
-- **Clé** : `tests/Feature/Tenancy/ModelesEtScopesTest` · `test_chaque_modele_porte_le_trait_de_sa_portee`
-- **Entrée à créer** : `tests/Feature/Tenancy/TenantIsolationTest` · `test_un_etablissement_ne_voit_pas_les_enregistrements_dun_autre` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Tenancy/TenantIsolationTest` · `test_un_etablissement_ne_voit_pas_les_enregistrements_dun_autre`
 - **Données de départ** : préparation : setUp, DataProvider ; fabriques : `Magasin` ; aides : `creerEnregistrement()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun ; constantes lues : `MODELES_AVEC_FABRIQUE`.
 - **Geste** : `->set($this->magasinA)` ; `->set($this->magasinB)`.
 - **Ce qui change** :
@@ -103,8 +102,7 @@
 - **Ligne** : 371
 - **Sort** : adapter
 - **Module** : tests généraux
-- **Clé** : `tests/Feature/Tenancy/ModelesEtScopesTest` · `test_chaque_modele_porte_le_trait_de_sa_portee`
-- **Entrée à créer** : `tests/Feature/Tenancy/TenantIsolationTest` · `test_une_fiche_archivee_d_un_autre_etablissement_reste_invisible` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Tenancy/TenantIsolationTest` · `test_une_fiche_archivee_d_un_autre_etablissement_reste_invisible`
 - **Données de départ** : préparation : setUp, DataProvider ; fabriques : `Magasin`, `Class`, `Class (trashed)` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `->set($this->magasinA)` ; `->set($this->magasinB)`.
 - **Ce qui change** :
@@ -187,8 +185,7 @@
 - **Ligne** : 485
 - **Sort** : adapter
 - **Module** : tests généraux
-- **Clé** : `tests/Feature/Tenancy/ModelesEtScopesTest` · `test_chaque_modele_porte_le_trait_de_sa_portee`
-- **Entrée à créer** : `tests/Feature/Tenancy/TenantIsolationTest` · `test_un_etablissement_de_la_meme_societe_ne_corrige_pas_la_fiche_d_un_autre` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Tenancy/TenantIsolationTest` · `test_un_etablissement_de_la_meme_societe_ne_corrige_pas_la_fiche_d_un_autre`
 - **Données de départ** : préparation : setUp, DataProvider ; fabriques : `Magasin`, `Class` ; aides : `ouvrirUnAutreMagasin()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `->set($this->magasinA)` ; `->set($memeSociete)` ; `app(ModifierUneFicheAction::class)` ; `->handle(self::auteur(), $fiche, $lue, ['nom' => 'Nom corrigé'])`.
 - **Ce qui change** :
@@ -207,8 +204,7 @@
 - **Ligne** : 563
 - **Sort** : adapter
 - **Module** : tests généraux
-- **Clé** : `tests/Feature/Tenancy/ModelesEtScopesTest` · `test_sans_contexte_actif_aucune_ligne_ne_se_lit`
-- **Entrée à créer** : `tests/Feature/Tenancy/TenantIsolationTest` · `test_le_client_d_un_autre_etablissement_deja_charge_est_refuse_sans_rien_ecrire` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Tenancy/TenantIsolationTest` · `test_le_client_d_un_autre_etablissement_deja_charge_est_refuse_sans_rien_ecrire`
 - **Données de départ** : préparation : setUp, DataProvider ; fabriques : `Magasin`, `Client`, `Produit` ; aides : `avecUneFicheDUnAutreMagasin()` ; horloge : `$this->travelTo(self::aParis('2026-10-09 10:00:00'))` ; comptes : ceux des aides, ou aucun ; constantes lues : `TABLES_DES_VENTES`.
 - **Geste** : `app(CreerFactureAction::class)` ; `->handle(self::auteur(), $local, $lignes)` ; `app(CreerDevisAction::class)`.
 - **Ce qui change** :
@@ -230,8 +226,7 @@
 - **Ligne** : 610
 - **Sort** : adapter
 - **Module** : tests généraux
-- **Clé** : `tests/Feature/Tenancy/ModelesEtScopesTest` · `test_chaque_modele_porte_le_trait_de_sa_portee`
-- **Entrée à créer** : `tests/Feature/Tenancy/TenantIsolationTest` · `test_la_caisse_l_encaissement_et_l_avoir_refusent_le_client_d_un_autre_etablissement` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Tenancy/TenantIsolationTest` · `test_la_caisse_l_encaissement_et_l_avoir_refusent_le_client_d_un_autre_etablissement`
 - **Données de départ** : préparation : setUp, DataProvider ; fabriques : `Magasin`, `Client`, `Produit` ; aides : `avecUneFicheDUnAutreMagasin()` ; horloge : `$this->travelTo(self::aParis('2026-10-09 10:00:00'))` ; comptes : ceux des aides, ou aucun ; constantes lues : `TABLES_DES_VENTES`.
 - **Geste** : `app(EmettreFactureAction::class)` ; `->handle(self::auteur(), app(CreerFactureAction::class)->handle(self::auteur(), $local, [['produit_id' => $produit->id, 'quantite' => 1]]))` ; `app(CreerFactureAction::class)` ; `->handle(self::auteur(), $local, [['produit_id' => $produit->id, 'quantite' => 1]])`.
 - **Ce qui change** :
@@ -251,8 +246,7 @@
 - **Ligne** : 672
 - **Sort** : adapter
 - **Module** : tests généraux
-- **Clé** : `tests/Feature/Tenancy/ModelesEtScopesTest` · `test_chaque_modele_porte_le_trait_de_sa_portee`
-- **Entrée à créer** : `tests/Feature/Tenancy/TenantIsolationTest` · `test_l_url_d_un_enregistrement_d_un_autre_etablissement_repond_404` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Tenancy/TenantIsolationTest` · `test_l_url_d_un_enregistrement_d_un_autre_etablissement_repond_404`
 - **Données de départ** : préparation : setUp, DataProvider ; fabriques : `Magasin`, `AvoirFournisseur`, `Client`, `ClotureCaisse`, `Devis`, `FactureAchat`, `Facture`, `Fournisseur`, `InventaireOuverture`, `Produit` ; aides : `creerEnregistrement()`, `ouvrirUneSociete()`, `responsableDeTest()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->actingAs($responsableA)` ; `$this->actingAs($responsableB)`.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** :

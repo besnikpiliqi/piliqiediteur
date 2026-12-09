@@ -284,8 +284,7 @@
 - **Ligne** : 341
 - **Sort** : adapter
 - **Module** : tests généraux
-- **Clé** : `tests/Feature/Calendrier/ColonnesDeTempsTest` · `test_instants_en_timestamptz_et_jours_en_date`
-- **Entrée à créer** : `tests/Feature/Calendrier/HorodatageEnUtcTest` · `test_un_jour_s_affiche_tel_quel_dans_le_panneau_d_un_etablissement_de_la_martinique` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Calendrier/HorodatageEnUtcTest` · `test_un_jour_s_affiche_tel_quel_dans_le_panneau_d_un_etablissement_de_la_martinique`
 - **Données de départ** : fabriques : `Produit`, `Client (professionnel)` ; aides : `ouvrirUneSocieteSituee()`, `responsableDeTest()` ; horloge : `$this->travelTo(self::aLHeureDe(Territoire::Martinique, '2026-11-16 20:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(EmettreFactureAction::class)` ; `->handle(self::auteur(), app(CreerFactureAction::class)->handle(self::auteur(), $client, [['produit_id' => $produit->id, 'quantite' => 1]]))` ; `app(CreerFactureAction::class)` ; `->handle(self::auteur(), $client, [['produit_id' => $produit->id, 'quantite' => 1]])` ; `app(EnregistrerPaiementAction::class)` ; `->handle(self::auteur(), $client, ['mode_paiement' => ModePaiement::Virement->value, 'montant' => '10.00', 'recu_le' => '2026-11-16'], [['facture_id'…` ; `app(CloturerCaisseAction::class)` ; `->handle(self::auteur(), $magasin, '2026-11-16')` ….
 - **Ce qui change** :

@@ -32,8 +32,7 @@
 - **Ligne** : 56
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Unit/Ecrans/CouleursLisiblesTest` · `test_chaque_couleur_passe_le_contraste_aa`
-- **Entrée à créer** : `tests/Unit/CouleursLisiblesTest` · `test_une_palette_garde_ses_teintes_et_change_seulement_les_teintes_400_500_et_600_qui_ne_se_lisent_pas` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Unit/CouleursLisiblesTest` · `test_une_palette_garde_ses_teintes_et_change_seulement_les_teintes_400_500_et_600_qui_ne_se_lisent_pas`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.

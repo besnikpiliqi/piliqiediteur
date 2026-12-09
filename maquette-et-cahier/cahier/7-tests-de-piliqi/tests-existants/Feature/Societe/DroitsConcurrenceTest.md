@@ -132,8 +132,7 @@
 - **Ligne** : 217
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Authorization/DroitsDansLaTransactionConcurrenceTest` · `test_case_decochee_entre_le_controle_et_l_ecriture_refuse`
-- **Entrée à créer** : `tests/Feature/Societe/DroitsConcurrenceTest` · `test_un_retrait_de_valider_et_une_validation_d_achat_simultanes_ne_valident_jamais_apres_le_retrait` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Societe/DroitsConcurrenceTest` · `test_un_retrait_de_valider_et_une_validation_d_achat_simultanes_ne_valident_jamais_apres_le_retrait`
 - **Données de départ** : fabriques : `Produit`, `Fournisseur` ; aides : `ouvrirUneSociete()`, `membre()`, `proprietaireDe()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(CreerFactureAchatAction::class)` ; `->handle($acheteur, Fournisseur::factory()->create(), [['produit_id' => $produit->id, 'quantite' => 3, 'prix_unitaire_ht' => 20]], ['date_facture' =>…` ; `app(TenantContext::class)` ; `->set(Magasin::query()->findOrFail($magasinId))` ; `app(ValiderFactureAchatAction::class)` ; `->handle(User::query()->findOrFail($acheteurId), FactureAchat::query()->findOrFail($factureAchatId))` ; `app(ModifierMembreAction::class)` ; `->handle($this->proprietaireDe($magasin), $acheteur, RoleMagasin::Vendeur, [PermissionRegistry::FACTURE_ACHAT_VIEW, PermissionRegistry::FACTURE_ACHAT…`.
 - **Ce qui change** :

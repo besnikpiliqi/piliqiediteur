@@ -33,11 +33,12 @@
 - **Ligne** : 103
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Tenancy/CreerUnEtablissementTest` · `test_diffusion_partielle_seuls_la_voie_le_complement_et_le_code_postal_se_tapent`
+- **Clé** : `tests/Feature/Tenancy/ModifierUnEtablissementTest` · `test_demenagement_dans_un_autre_territoire`
 - **Données de départ** : aides : `ouvrirUneSocieteSituee()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun ; constantes lues : `FORT_DE_FRANCE`.
 - **Geste** : `$this->modifier($magasin, ['adresse' => '12 rue Victor Hugo', 'code_postal' => '97200', 'ville' => 'Fort-de-France'])` ; `$this->modifier($magasin, ['code_postal' => '75001', 'ville' => 'Paris'])`.
 - **Ce qui change** :
   - A1 : « magasin » devient « établissement » (`CLAUDE.md`, « Vocabulaire »).
+  - A10 : le test modifie un établissement en diffusion partielle ; il est repris par l'entrée de la modification, `test_demenagement_dans_un_autre_territoire` (le code postal seul, dans un autre territoire que la commune, est refusé et le territoire reste celui de la commune ; dans le même territoire, il est gardé). La ville n'est plus envoyée : la commune et la ville sont celles du répertoire Sirene (`refus.etablissements.commune_du_repertoire` si elles le sont). Le refus du code postal 75001, `ModifierEtablissementAction::MESSAGE_TERRITOIRE_CHANGE`, devient `refus.etablissements.commune_et_code_postal` (« Le code postal n’est pas dans le même territoire que la commune de l’établissement au répertoire Sirene. ») ; l'établissement garde le code postal 97200 et le territoire `martinique` (`societe-et-etablissements.md`, diffusion partielle et territoire).
 - **Assertions** (7) :
 
 ~~~~~

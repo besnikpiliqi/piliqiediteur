@@ -10,8 +10,7 @@
 - **Ligne** : 20
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Unit/Qualite/QualiteTest` · `test_seuils_refuse_un_seuil_qui_baisse`
-- **Entrée à créer** : `tests/Feature/Qualite/MacrosDeclareesTest` · `test_chaque_macro_declaree_a_l_analyse_statique_est_enregistree_avec_ses_parametres` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Qualite/MacrosDeclareesTest` · `test_chaque_macro_declaree_a_l_analyse_statique_est_enregistree_avec_ses_parametres`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `(new ReflectionProperty($classe, 'macros'))` ; `(new ReflectionFunction($macro))`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.

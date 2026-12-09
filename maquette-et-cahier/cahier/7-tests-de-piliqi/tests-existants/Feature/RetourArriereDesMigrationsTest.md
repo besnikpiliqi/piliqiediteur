@@ -10,8 +10,7 @@
 - **Ligne** : 24
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Feature/Tenancy/SchemaReelTest` · `test_chaque_table_est_dans_regles_d_isolation`
-- **Entrée à créer** : `tests/Feature/RetourArriereDesMigrationsTest` · `test_toutes_les_migrations_se_defont_une_par_une_puis_se_rejouent` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/RetourArriereDesMigrationsTest` · `test_toutes_les_migrations_se_defont_une_par_une_puis_se_rejouent`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->artisan('migrate:rollback', ['--step' => 1])` ; `$this->artisan('migrate')`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.

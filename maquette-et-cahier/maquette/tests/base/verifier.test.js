@@ -33,7 +33,12 @@
      juste passe, et un test oublié, une entrée en double, une entrée d'un test inexistant, une entrée sans sort, sans
      module, avec la clé d'une entrée absente du fichier du module 1 ou une clé au lieu de « à reprendre par le module N »,
      un titre PHPUnit donné à un test Pest, un fichier sans état des lieux, un état des lieux sans fichier, un titre ou un
-     sort du fichier manquant échouent chacun une fois. */
+     sort du fichier manquant échouent chacun une fois ; dans l'autre sens, par le champ « Tests existants repris » des
+     entrées du faux cahier/7, un test repris qu'aucune entrée ne cite, un test cité par deux entrées, une citation d'un
+     test ou d'un fichier inexistants, une citation qui n'a pas la forme d'une citation, une méthode citée « description »
+     ou un test Pest cité `méthode`, un test cité deux fois par la même entrée, la citation d'un test « retirer », et une
+     citation par une entrée que la clé du test ne nomme pas (une autre entrée du même fichier, l'entrée de l'autre
+     fichier, un test d'un module pas encore écrit) échouent chacune une fois. */
 'use strict';
 
 const test = require('node:test');
@@ -894,10 +899,15 @@ const FAUX_TESTS = {
   'tests/Fixtures/donnees.json': '{}\n',
 };
 const CLE_DU_MODULE_1 = '`tests/Feature/Socle/ExempleTest` · `test_exemple`';
+const CLE_AUTRE_DU_MODULE_1 = '`tests/Feature/Socle/ExempleTest` · `test_autre`';
 const CLE_GENERALE = '`tests/Unit/Qualite/QualiteTest` · `test_seuils`';
+const REPRIS = (...citations) => ['- **Tests existants repris** :', ...citations.map((citation) => `  - ${citation}`)].join('\n');
+const CITE_UN = '`tests/Feature/Socle/ExempleTest.php` · `test_un`';
+const CITE_DEUX = '`tests/Feature/Socle/ExempleTest.php` · `test_deux`';
+const CITE_PEST = '`tests/Browser/ParcoursTest.php` · « marche avec des données »';
 const FAUX_CAHIER_7 = {
-  'module-01-socle.md': `# Module 1\n\n### ${CLE_DU_MODULE_1}\n\n- **Lot** : L01\n`,
-  'tests-generaux.md': `# Tests généraux\n\n### ${CLE_GENERALE}\n\n- **Lot** : L01\n`,
+  'module-01-socle.md': `# Module 1\n\n### ${CLE_DU_MODULE_1}\n\n- **Lot** : L01\n${REPRIS(CITE_UN, CITE_PEST)}\n\n### ${CLE_AUTRE_DU_MODULE_1}\n\n- **Lot** : L01\n`,
+  'tests-generaux.md': `# Tests généraux\n\n### ${CLE_GENERALE}\n\n- **Lot** : L01\n${REPRIS(CITE_DEUX)}\n`,
 };
 const ENTREE = (titre, sort, module, cle) => [titre, '', '- **Ligne** : 1', `- **Sort** : ${sort}`, `- **Module** : ${module}`, `- **Clé** : ${cle}`,
   '- **Assertions** (1) :', '', '~~~~~', '## `test_dans_un_bloc` (ne compte pas : dans un bloc)', '1. $this->assertTrue(true)', '~~~~~', ''].join('\n');
@@ -913,7 +923,7 @@ const FAUX_ETAT_DES_LIEUX = {
     ENTREE('## « marche avec des données »', 'remplacer', '1', CLE_DU_MODULE_1)].join('\n'),
 };
 
-test('C18 : la copie passe ; sur un faux tests/, un test oublié, en double, inexistant, sans sort, sans module, ou dont la clé n\'existe pas, échoue une fois', () => {
+test('C18 : la copie passe ; sur un faux tests/, un test oublié, en double, inexistant, sans sort, sans module, dont la clé n\'existe pas, ou que les entrées ne citent pas en retour, échoue une fois', () => {
   const racine = fs.mkdtempSync(path.join(os.tmpdir(), 'piliqi-c18-'));
   try {
     Object.entries(FAUX_TESTS).forEach(([nom, texte]) => {
@@ -929,15 +939,24 @@ test('C18 : la copie passe ; sur un faux tests/, un test oublié, en double, ine
       'import pathlib, shutil',
       `racine = pathlib.Path(${JSON.stringify(racine)})`,
       `etat = ${JSON.stringify(FAUX_ETAT_DES_LIEUX)}`,
+      `cahier = ${JSON.stringify(FAUX_CAHIER_7)}`,
       'c = {"tests": racine / "tests", "cahier": racine / "cahier"}',
       'dossier = racine / "cahier" / "7-tests-de-piliqi" / "tests-existants"',
-      'def essai(changer=lambda e: e):',
+      'def essai(changer=lambda e: e, changer_le_cahier=lambda e: e):',
       '    if dossier.exists():',
       '        shutil.rmtree(dossier)',
       '    for nom, texte in changer(dict(etat)).items():',
       '        (dossier / nom).parent.mkdir(parents=True, exist_ok=True)',
       '        (dossier / nom).write_text(texte, encoding="utf-8")',
+      '    for nom, texte in changer_le_cahier(dict(cahier)).items():',
+      '        (dossier.parent / nom).write_text(texte, encoding="utf-8")',
       '    return verifier.c18_tests_existants(c)',
+      'def ensemble(*changements):',
+      '    def changement(e):',
+      '        for un_changement in changements:',
+      '            e = un_changement(e)',
+      '        return e',
+      '    return changement',
       'def remplacer(nom, avant, apres, fois=1):',
       '    def changement(e):',
       '        assert avant in e[nom], (nom, avant)',
@@ -956,6 +975,13 @@ test('C18 : la copie passe ; sur un faux tests/, un test oublié, en double, ine
       '    return changement',
       'E = "Feature/Socle/ExempleTest.md"',
       'P = "Browser/ParcoursTest.md"',
+      'M = "module-01-socle.md"',
+      'G = "tests-generaux.md"',
+      `CITE_UN = ${JSON.stringify('  - ' + CITE_UN)}`,
+      `CITE_DEUX = ${JSON.stringify('  - ' + CITE_DEUX)}`,
+      `CITE_PEST = ${JSON.stringify('  - ' + CITE_PEST)}`,
+      `AUTRE = ${JSON.stringify('### ' + CLE_AUTRE_DU_MODULE_1 + '\n\n- **Lot** : L01\n')}`,
+      `REPRIS = ${JSON.stringify('- **Tests existants repris** :')}`,
       'un = etat[E][etat[E].index("## `test_un`"):etat[E].index("## `test_deux`")]',
       'tests, problemes = verifier.tests_existants(racine / "tests")',
       'print(json.dumps({',
@@ -976,6 +1002,18 @@ test('C18 : la copie passe ; sur un faux tests/, un test oublié, en double, ine
       '  "etat_sans_fichier": essai(avec("Feature/Socle/AutreTest.md", "# `tests/Feature/Socle/AutreTest.php`\\n\\n- **Sort du fichier** : garder\\n")),',
       '  "mauvais_titre": essai(remplacer("TestCase.md", "# `tests/TestCase.php`", "# `tests/Base.php`")),',
       '  "sans_sort_du_fichier": essai(remplacer("TestCase.md", "- **Sort du fichier** : adapter\\n", "")),',
+      '  "non_cite": essai(changer_le_cahier=remplacer(M, CITE_UN + "\\n", "")),',
+      '  "cite_par_deux_entrees": essai(changer_le_cahier=remplacer(M, AUTRE, AUTRE + REPRIS + "\\n" + CITE_UN + "\\n")),',
+      '  "citation_d_un_test_inexistant": essai(changer_le_cahier=remplacer(M, CITE_UN + "\\n", CITE_UN + "\\n" + CITE_UN.replace("test_un", "test_inconnu") + "\\n")),',
+      '  "citation_d_un_fichier_inexistant": essai(changer_le_cahier=remplacer(M, CITE_UN + "\\n", CITE_UN + "\\n" + CITE_UN.replace("ExempleTest.php", "AutreTest.php") + "\\n")),',
+      '  "citation_mal_formee": essai(changer_le_cahier=remplacer(M, CITE_UN + "\\n", CITE_UN + "\\n  - ExempleTest · test_un\\n")),',
+      '  "methode_citee_en_description": essai(changer_le_cahier=remplacer(M, CITE_UN, CITE_UN.replace("`test_un`", "« test_un »"))),',
+      '  "pest_cite_en_methode": essai(changer_le_cahier=remplacer(M, CITE_PEST, CITE_PEST.replace("« marche avec des données »", "`marche avec des données`"))),',
+      '  "cite_deux_fois_par_l_entree": essai(changer_le_cahier=remplacer(M, CITE_UN + "\\n", CITE_UN + "\\n" + CITE_UN + "\\n")),',
+      '  "citation_d_un_test_retire": essai(changer_le_cahier=remplacer(M, CITE_UN + "\\n", CITE_UN + "\\n" + CITE_UN.replace("test_un", "troisieme") + "\\n")),',
+      '  "cle_d_une_autre_entree": essai(remplacer(E, "- **Clé** : " + ' + JSON.stringify(CLE_DU_MODULE_1) + ', "- **Clé** : " + ' + JSON.stringify(CLE_AUTRE_DU_MODULE_1) + ')),',
+      '  "citation_dans_l_autre_fichier": essai(changer_le_cahier=ensemble(remplacer(G, REPRIS + "\\n" + CITE_DEUX + "\\n", ""), remplacer(M, CITE_UN + "\\n", CITE_UN + "\\n" + CITE_DEUX + "\\n"))),',
+      '  "citation_d_un_module_non_ecrit": essai(changer_le_cahier=remplacer(M, CITE_PEST, CITE_PEST + "\\n" + CITE_PEST.replace("marche avec des données", "un geste dans la page"))),',
       '}, ensure_ascii=False))',
     ].join('\n'));
     assert.deepEqual(resultats.problemes, []);
@@ -1006,6 +1044,18 @@ test('C18 : la copie passe ; sur un faux tests/, un test oublié, en double, ine
     uneFois('etat_sans_fichier', /^C18 : tests-existants\/Feature\/Socle\/AutreTest\.md ne désigne aucun fichier de tests\/ ; le retirer, ou corriger son chemin$/u);
     uneFois('mauvais_titre', /^C18 : tests-existants\/TestCase\.md ne s'ouvre pas sur le titre « # `tests\/TestCase\.php` »$/u);
     uneFois('sans_sort_du_fichier', /^C18 : tests-existants\/TestCase\.md n'a pas de « Sort du fichier » parmi garder, adapter, remplacer, retirer$/u);
+    uneFois('non_cite', /^C18 : tests-existants\/Feature\/Socle\/ExempleTest\.md, ligne \d+ : test_un \(garder\) n'est cité par aucune entrée ; l'entrée `tests\/Feature\/Socle\/ExempleTest` · `test_exemple` de module-01-socle\.md le cite dans « Tests existants repris »$/u);
+    uneFois('cite_par_deux_entrees', /^C18 : tests-existants\/Feature\/Socle\/ExempleTest\.md, ligne \d+ : test_un est cité par 2 entrées \(module-01-socle\.md · `tests\/Feature\/Socle\/ExempleTest` · `test_exemple` ; module-01-socle\.md · `tests\/Feature\/Socle\/ExempleTest` · `test_autre`\) ; seule l'entrée de sa clé, `tests\/Feature\/Socle\/ExempleTest` · `test_exemple`, le cite$/u);
+    uneFois('citation_d_un_test_inexistant', /^C18 : module-01-socle\.md, ligne \d+ : l'entrée `tests\/Feature\/Socle\/ExempleTest` · `test_exemple` cite tests\/Feature\/Socle\/ExempleTest\.php · test_inconnu, qui n'est pas un test de tests\/ ; corriger la citation, ou la retirer$/u);
+    uneFois('citation_d_un_fichier_inexistant', /^C18 : module-01-socle\.md, ligne \d+ : l'entrée `tests\/Feature\/Socle\/ExempleTest` · `test_exemple` cite tests\/Feature\/Socle\/AutreTest\.php · test_un, qui n'est pas un test de tests\/ ; corriger la citation, ou la retirer$/u);
+    uneFois('citation_mal_formee', /^C18 : module-01-socle\.md, ligne \d+ : « - ExempleTest · test_un » n'est pas une citation de « Tests existants repris » ; une par ligne/u);
+    uneFois('methode_citee_en_description', /^C18 : module-01-socle\.md, ligne \d+ : tests\/Feature\/Socle\/ExempleTest\.php · test_un se cite « `méthode` » pour une méthode PHPUnit, « « description » » pour un test Pest$/u);
+    uneFois('pest_cite_en_methode', /^C18 : module-01-socle\.md, ligne \d+ : tests\/Browser\/ParcoursTest\.php · marche avec des données se cite « `méthode` » pour une méthode PHPUnit, « « description » » pour un test Pest$/u);
+    uneFois('cite_deux_fois_par_l_entree', /^C18 : module-01-socle\.md, ligne \d+ : l'entrée `tests\/Feature\/Socle\/ExempleTest` · `test_exemple` cite deux fois tests\/Feature\/Socle\/ExempleTest\.php · test_un \(lignes \d+ et \d+\) ; n'en garder qu'une$/u);
+    uneFois('citation_d_un_test_retire', /^C18 : module-01-socle\.md, ligne \d+ : l'entrée `tests\/Feature\/Socle\/ExempleTest` · `test_exemple` cite tests\/Feature\/Socle\/ExempleTest\.php · troisieme, que son état des lieux \(tests-existants\/Feature\/Socle\/ExempleTest\.md, ligne \d+\) retire ; un test retiré n'est repris par aucune entrée$/u);
+    uneFois('cle_d_une_autre_entree', /^C18 : module-01-socle\.md, ligne \d+ : l'entrée `tests\/Feature\/Socle\/ExempleTest` · `test_exemple` cite tests\/Feature\/Socle\/ExempleTest\.php · test_un, dont l'état des lieux \(tests-existants\/Feature\/Socle\/ExempleTest\.md, ligne \d+\) nomme la clé « `tests\/Feature\/Socle\/ExempleTest` · `test_autre` » \(module-01-socle\.md\) ; la citation va dans l'entrée que nomme sa clé$/u);
+    uneFois('citation_dans_l_autre_fichier', /^C18 : module-01-socle\.md, ligne \d+ : l'entrée `tests\/Feature\/Socle\/ExempleTest` · `test_exemple` cite tests\/Feature\/Socle\/ExempleTest\.php · test_deux, dont l'état des lieux \(tests-existants\/Feature\/Socle\/ExempleTest\.md, ligne \d+\) nomme la clé « `tests\/Unit\/Qualite\/QualiteTest` · `test_seuils` » \(tests-generaux\.md\) ; la citation va dans l'entrée que nomme sa clé$/u);
+    uneFois('citation_d_un_module_non_ecrit', /^C18 : module-01-socle\.md, ligne \d+ : l'entrée `tests\/Feature\/Socle\/ExempleTest` · `test_exemple` cite tests\/Browser\/ParcoursTest\.php · un geste dans la page, dont l'état des lieux \(tests-existants\/Browser\/ParcoursTest\.md, ligne \d+\) nomme la clé « à reprendre par le module 5 » \(module-05-[a-z-]+\.md\) ; la citation va dans l'entrée que nomme sa clé$/u);
   } finally {
     fs.rmSync(racine, { recursive: true, force: true });
   }

@@ -10,8 +10,7 @@
 - **Ligne** : 29
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Browser/Socle/QuantitesEntieresTest` · `test_quantites_entieres_et_durees_en_heures_et_minutes`
-- **Entrée à créer** : `tests/Unit/SaisieDecimaleTest` · `test_une_notation_scientifique_se_lit_par_son_ecriture_decimale` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Unit/SaisieDecimaleTest` · `test_une_notation_scientifique_se_lit_par_son_ecriture_decimale`
 - **Données de départ** : préparation : DataProvider ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -26,8 +25,7 @@
 - **Ligne** : 40
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Browser/Socle/QuantitesEntieresTest` · `test_quantites_entieres_et_durees_en_heures_et_minutes`
-- **Entrée à créer** : `tests/Unit/SaisieDecimaleTest` · `test_une_notation_scientifique_garde_toutes_ses_decimales` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Unit/SaisieDecimaleTest` · `test_une_notation_scientifique_garde_toutes_ses_decimales`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -49,8 +47,7 @@
 - **Ligne** : 72
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Browser/Socle/QuantitesEntieresTest` · `test_quantites_entieres_et_durees_en_heures_et_minutes`
-- **Entrée à créer** : `tests/Unit/SaisieDecimaleTest` · `test_un_flottant_se_lit_par_son_ecriture_la_plus_courte_et_s_arrondit_une_seule_fois` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Unit/SaisieDecimaleTest` · `test_un_flottant_se_lit_par_son_ecriture_la_plus_courte_et_s_arrondit_une_seule_fois`
 - **Données de départ** : préparation : DataProvider ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -65,8 +62,7 @@
 - **Ligne** : 83
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Browser/Socle/QuantitesEntieresTest` · `test_quantites_entieres_et_durees_en_heures_et_minutes`
-- **Entrée à créer** : `tests/Unit/SaisieDecimaleTest` · `test_un_montant_et_un_prix_d_achat_en_flottant_se_lisent_a_leur_derniere_decimale` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Unit/SaisieDecimaleTest` · `test_un_montant_et_un_prix_d_achat_en_flottant_se_lisent_a_leur_derniere_decimale`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -94,8 +90,7 @@
 - **Ligne** : 98
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Unit/Qualite/QualiteTest` · `test_seuils_refuse_un_seuil_qui_baisse`
-- **Entrée à créer** : `tests/Unit/SaisieDecimaleTest` · `test_la_lecture_d_un_flottant_ne_depend_pas_des_reglages_de_php` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Unit/SaisieDecimaleTest` · `test_la_lecture_d_un_flottant_ne_depend_pas_des_reglages_de_php`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -110,8 +105,7 @@
 - **Ligne** : 133
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Unit/Qualite/QualiteTest` · `test_seuils_refuse_un_type_en_ligne_ou_un_silence`
-- **Entrée à créer** : `tests/Unit/SaisieDecimaleTest` · `test_un_nombre_hors_limites_est_refuse_jamais_lu_zero` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Unit/SaisieDecimaleTest` · `test_un_nombre_hors_limites_est_refuse_jamais_lu_zero`
 - **Données de départ** : préparation : DataProvider ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `(new InvalidArgumentException('Montant hors limites.'))`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -126,8 +120,7 @@
 - **Ligne** : 141
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Unit/Qualite/QualiteTest` · `test_seuils_refuse_un_type_en_ligne_ou_un_silence`
-- **Entrée à créer** : `tests/Unit/SaisieDecimaleTest` · `test_un_montant_hors_limites_est_refuse_jamais_lu_zero` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Unit/SaisieDecimaleTest` · `test_un_montant_hors_limites_est_refuse_jamais_lu_zero`
 - **Données de départ** : préparation : DataProvider ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `(new InvalidArgumentException('Montant hors limites.'))`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -142,8 +135,7 @@
 - **Ligne** : 153
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Browser/Socle/QuantitesEntieresTest` · `test_quantites_entieres_et_durees_en_heures_et_minutes`
-- **Entrée à créer** : `tests/Unit/SaisieDecimaleTest` · `test_la_borne_du_calcul_se_compte_apres_l_arrondi` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Unit/SaisieDecimaleTest` · `test_la_borne_du_calcul_se_compte_apres_l_arrondi`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `(new InvalidArgumentException('Montant hors limites.'))`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -161,8 +153,7 @@
 - **Ligne** : 171
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Browser/Socle/QuantitesEntieresTest` · `test_quantites_entieres_et_durees_en_heures_et_minutes`
-- **Entrée à créer** : `tests/Unit/SaisieDecimaleTest` · `test_une_saisie_se_lit_exactement_quelle_que_soit_son_ecriture` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Unit/SaisieDecimaleTest` · `test_une_saisie_se_lit_exactement_quelle_que_soit_son_ecriture`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -193,8 +184,7 @@
 - **Ligne** : 189
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Browser/Socle/QuantitesEntieresTest` · `test_quantites_entieres_et_durees_en_heures_et_minutes`
-- **Entrée à créer** : `tests/Unit/SaisieDecimaleTest` · `test_un_montant_et_un_prix_d_achat_se_lisent_a_leur_derniere_decimale` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Unit/SaisieDecimaleTest` · `test_un_montant_et_un_prix_d_achat_se_lisent_a_leur_derniere_decimale`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.

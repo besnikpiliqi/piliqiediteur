@@ -10,8 +10,7 @@
 - **Ligne** : 41
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Browser/Socle/HarnaisDuNavigateurTest` · `test_le_compteur_de_requetes_compte_juste`
-- **Entrée à créer** : `tests/Unit/RelaisDuProtocoleDePlaywrightTest` · `test_le_delai_des_parametres_est_recopie_dans_les_metadonnees_sans_rien_changer_d_autre` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Unit/RelaisDuProtocoleDePlaywrightTest` · `test_le_delai_des_parametres_est_recopie_dans_les_metadonnees_sans_rien_changer_d_autre`
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -26,8 +25,7 @@
 - **Ligne** : 51
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Browser/Socle/HarnaisDuNavigateurTest` · `test_le_compteur_de_requetes_compte_juste`
-- **Entrée à créer** : `tests/Unit/RelaisDuProtocoleDePlaywrightTest` · `test_un_delai_en_nombre_a_virgule_se_recopie_dans_des_metadonnees_deja_remplies` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Unit/RelaisDuProtocoleDePlaywrightTest` · `test_un_delai_en_nombre_a_virgule_se_recopie_dans_des_metadonnees_deja_remplies`
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -42,8 +40,7 @@
 - **Ligne** : 61
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Browser/Socle/HarnaisDuNavigateurTest` · `test_le_compteur_de_requetes_compte_juste`
-- **Entrée à créer** : `tests/Unit/RelaisDuProtocoleDePlaywrightTest` · `test_un_delai_deja_dans_les_metadonnees_n_est_pas_remplace` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Unit/RelaisDuProtocoleDePlaywrightTest` · `test_un_delai_deja_dans_les_metadonnees_n_est_pas_remplace`
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -58,8 +55,7 @@
 - **Ligne** : 88
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Browser/Socle/HarnaisDuNavigateurTest` · `test_le_compteur_de_requetes_compte_juste`
-- **Entrée à créer** : `tests/Unit/RelaisDuProtocoleDePlaywrightTest` · `test_un_message_qui_n_a_rien_a_adapter_reste_tel_quel` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Unit/RelaisDuProtocoleDePlaywrightTest` · `test_un_message_qui_n_a_rien_a_adapter_reste_tel_quel`
 - **Données de départ** : préparation : setUp, DataProvider ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -74,8 +70,7 @@
 - **Ligne** : 93
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Browser/Socle/HarnaisDuNavigateurTest` · `test_le_compteur_de_requetes_compte_juste`
-- **Entrée à créer** : `tests/Unit/RelaisDuProtocoleDePlaywrightTest` · `test_les_fichiers_d_un_champ_de_fichier_partent_par_leur_nom_et_leur_contenu` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Unit/RelaisDuProtocoleDePlaywrightTest` · `test_les_fichiers_d_un_champ_de_fichier_partent_par_leur_nom_et_leur_contenu`
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -90,8 +85,7 @@
 - **Ligne** : 125
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Browser/Socle/HarnaisDuNavigateurTest` · `test_le_compteur_de_requetes_compte_juste`
-- **Entrée à créer** : `tests/Unit/RelaisDuProtocoleDePlaywrightTest` · `test_un_fichier_qui_n_existe_pas_est_refuse_en_le_nommant` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Unit/RelaisDuProtocoleDePlaywrightTest` · `test_un_fichier_qui_n_existe_pas_est_refuse_en_le_nommant`
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -107,8 +101,7 @@
 - **Ligne** : 133
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Browser/Socle/HarnaisDuNavigateurTest` · `test_le_compteur_de_requetes_compte_juste`
-- **Entrée à créer** : `tests/Unit/RelaisDuProtocoleDePlaywrightTest` · `test_le_relais_envoie_l_appel_adapte_et_laisse_passer_le_reste` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Unit/RelaisDuProtocoleDePlaywrightTest` · `test_le_relais_envoie_l_appel_adapte_et_laisse_passer_le_reste`
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.

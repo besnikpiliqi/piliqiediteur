@@ -53,8 +53,7 @@
 - **Ligne** : 118
 - **Sort** : garder
 - **Module** : tests généraux
-- **Clé** : `tests/Feature/Socle/PlanificateurTest` · `test_taches_des_etablissements_toutes_les_heures`
-- **Entrée à créer** : `tests/Feature/Calendrier/PlanificateurTest` · `test_chaque_minuit_local_tombe_sur_un_passage_horaire` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Calendrier/PlanificateurTest` · `test_chaque_minuit_local_tombe_sur_un_passage_horaire`
 - **Données de départ** : horloge : `$this->travelTo($minuit)` ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.

@@ -344,8 +344,7 @@
 - **Ligne** : 151
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Browser/Coquille/ErreursDesGestesTest` · `test_erreur_inattendue_rend_le_message_generique_sans_texte_technique`
-- **Entrée à créer** : `tests/Browser/AidesCommunesTest` · `test_un_fichier_envoye_par_un_formulaire_arrive_au_serveur_avec_les_autres_champs` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Browser/AidesCommunesTest` · `test_un_fichier_envoye_par_un_formulaire_arrive_au_serveur_avec_les_autres_champs`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->naviguer('/essai-envoi')`.
 - **Ce qui change** :
@@ -372,8 +371,7 @@
 - **Ligne** : 167
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Browser/Coquille/ErreursDesGestesTest` · `test_erreur_inattendue_rend_le_message_generique_sans_texte_technique`
-- **Entrée à créer** : `tests/Browser/AidesCommunesTest` · `test_un_fichier_donne_par_un_chemin_qui_n_est_pas_entierement_resolu_arrive_au_serveur` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Browser/AidesCommunesTest` · `test_un_fichier_donne_par_un_chemin_qui_n_est_pas_entierement_resolu_arrive_au_serveur`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->naviguer('/essai-envoi')`.
 - **Ce qui change** :
@@ -400,8 +398,7 @@
 - **Ligne** : 184
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Browser/Equipe/EquipeDeLEtablissementTest` · `test_menu_d_un_membre_selon_les_gestes_acceptes`
-- **Entrée à créer** : `tests/Browser/AidesCommunesTest` · `test_le_delai_des_gestes_se_regle_par_la_variable_piliqi_navigateur_delai` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Browser/AidesCommunesTest` · `test_le_delai_des_gestes_se_regle_par_la_variable_piliqi_navigateur_delai`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** :
@@ -467,8 +464,7 @@
 - **Ligne** : 228
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Browser/Coquille/ErreursDesGestesTest` · `test_erreur_inattendue_rend_le_message_generique_sans_texte_technique`
-- **Entrée à créer** : `tests/Browser/AidesCommunesTest` · `test_le_proprietaire_dont_les_courriers_ne_sont_pas_parvenus_voit_refuser_un_pdf_qui_contient_du_code_avec_la_facon_d_en` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Browser/AidesCommunesTest` · `test_le_proprietaire_dont_les_courriers_ne_sont_pas_parvenus_voit_refuser_un_pdf_qui_contient_du_code`
 - **Données de départ** : aides : `inscrireUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-10-05 10:00:00'))` ; `$this->travelTo(self::aParis('2026-10-20 10:00:00'))` ; comptes : `$this->seConnecter($societe->proprietaire, panneau: 'societe')`.
 - **Geste** : `app(EnvoyerCodeDeConfirmationAction::class)` ; `app(TenantContext::class)`.
 - **Ce qui change** :

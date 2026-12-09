@@ -10,8 +10,7 @@
 - **Ligne** : 21
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Browser/Coquille/MenuEtPaletteTest` · `test_menu_selon_les_autorisations_et_les_activites`
-- **Entrée à créer** : `tests/Feature/Filament/PanneauxTest` · `test_aucune_ressource_n_est_ouverte_a_la_recherche_globale` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Filament/PanneauxTest` · `test_aucune_ressource_n_est_ouverte_a_la_recherche_globale`
 - **Données de départ** : aides : `ouvrirUneSociete()`, `proprietaireDe()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** :

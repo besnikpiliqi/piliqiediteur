@@ -25,8 +25,9 @@ qui l'écrit cite chacune de ses lignes dans les « Règles protégées » d'au 
 
 Les tests du PILIQI existant ont leur état des lieux dans `tests-existants/` (un fichier par fichier de `tests/` ; méthode
 et totaux dans `tests-existants/0-index.md`) : chaque fichier de module reprend, en plus des lignes de ce registre qui le
-nomment, les tests existants qui lui reviennent, et cite dans `tests-existants/` la clé de l'entrée qui porte chacun ;
-le contrôle C18 de `maquette/outils/verifier.py` le vérifie (`0-lire-ce-cahier.md`, « Le contrôle C18 »).
+nomment, les tests existants qui lui reviennent, cite dans `tests-existants/` la clé de l'entrée qui porte chacun, et
+cette entrée cite le test en retour dans son champ « Tests existants repris » ; le contrôle C18 de
+`maquette/outils/verifier.py` vérifie ce lien dans les deux sens (`0-lire-ce-cahier.md`, « Le contrôle C18 »).
 
 ## `achats-et-stock.md`
 
@@ -773,8 +774,8 @@ le contrôle C18 de `maquette/outils/verifier.py` le vérifie (`0-lire-ce-cahier
 | 2 | Décisions de l'éditeur › Écrans | Sur un téléphone, les listes de l'établissement s'affichent | `module-19-ecrans-communs.md` | L86 | écran ou geste |
 | 2 | Décisions de l'éditeur › Écrans | Une liste d'une fiche s'affiche en un seul | `module-19-ecrans-communs.md` | L86 | écran ou geste |
 | 2 | Décisions de l'éditeur › Écrans | Une fenêtre de sélection en plein écran (« | `module-19-ecrans-communs.md` | L86 | écran ou geste |
-| 2 | Décisions de l'éditeur › Écrans | Une fenêtre qui porte un formulaire de gestes | `module-19-ecrans-communs.md` | L86 | écran ou geste |
-| 2 | Décisions de l'éditeur › Écrans | Un choix entre options (ronds ou cases) s'écrit | `module-19-ecrans-communs.md` | L86 | écran ou geste |
+| 2 | Décisions de l'éditeur › Écrans | Une fenêtre qui porte un formulaire de gestes | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L12 ; L86 | écran ou geste |
+| 2 | Décisions de l'éditeur › Écrans | Un choix entre options (ronds ou cases) s'écrit | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L11 ; L12 ; L86 | écran ou geste |
 | 2 | Décisions de l'éditeur › Écrans | Une notification de la cloche arrivée pendant qu'une | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L08 ; L86 | écran ou geste |
 | 3 | Décisions de l'éditeur › Écrans | la carte glisse depuis le bord droit, en | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L08 ; L86 | écran ou geste |
 | 3 | Décisions de l'éditeur › Écrans | elle reste 8 secondes, ou tant que la | `module-01-socle.md` ; `module-19-ecrans-communs.md` | L08 ; L86 | écran ou geste |
@@ -999,7 +1000,7 @@ le contrôle C18 de `maquette/outils/verifier.py` le vérifie (`0-lire-ce-cahier
 
 | Niv. | Section | Extrait | Cahier des tests | Lots | Sorte |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Décisions de l'éditeur | Outillage : aucun paquet inutilisé. | — | — | aucun test : règle de choix des paquets ; la relecture de composer.json par le lot la vérifie, aucun test ne dit qu'un paquet sert |
+| 1 | Décisions de l'éditeur | Outillage : aucun paquet inutilisé. | `tests-generaux.md` | L01 | général |
 | 2 | Décisions de l'éditeur › Outillage | Ajout de paquets : | — | — | aucun test : règle de choix et de justification des paquets, vérifiée à la relecture du lot |
 | 3 | Décisions de l'éditeur › Outillage | tout paquet ou toute extension utile à la | — | — | aucun test : règle de choix et de justification des paquets, vérifiée à la relecture du lot |
 | 3 | Décisions de l'éditeur › Outillage | les outils de développement vont en dépendances de | — | — | aucun test : règle de choix et de justification des paquets, vérifiée à la relecture du lot |
@@ -1609,7 +1610,7 @@ le contrôle C18 de `maquette/outils/verifier.py` le vérifie (`0-lire-ce-cahier
 | 1 | Produit | Aucun écran ni aucun message du panneau d'un | `tests-generaux.md` ; `module-01-socle.md` | L06 | écran ou geste |
 | 1 | Décisions de l'éditeur | Règles légales et réglementaires : chaque point reçoit | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (décisions de droit écrites dans le document de pilotage) |
 | 2 | Décisions de l'éditeur › Règles légales et réglementaires | La décision s'écrit dans l'onglet « À faire | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (décisions de droit écrites dans le document de pilotage) |
-| 2 | Décisions de l'éditeur › Règles légales et réglementaires | Aucun code, écran, mention ni règle n'attend l'avis | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (décisions de droit écrites dans le document de pilotage) |
+| 2 | Décisions de l'éditeur › Règles légales et réglementaires | Aucun code, écran, mention ni règle n'attend l'avis | `tests-generaux.md` | L01 | général |
 | 2 | Décisions de l'éditeur › Règles légales et réglementaires | Une réponse d'un professionnel écrite dans cet onglet, | — | — | aucun test : règle d'organisation du travail, que suit Claude ; aucun code de PILIQI ne la porte (décisions de droit écrites dans le document de pilotage) |
 | 1 | Décisions de l'éditeur › Rappels qui valent partout (le texte du thème prime) | Vocabulaire (décision du 07/12/2026) : PILIQI parle d'établissements, | `tests-generaux.md` | L01 | général |
 | 1 | Décisions de l'éditeur › Rappels qui valent partout (le texte du thème prime) | Le propriétaire ne vend que dans les établissements | `module-01-socle.md` ; `module-06-ventes-et-caisse.md` ; `module-14-lectures-du-cabinet.md` | L03 ; L04 ; L21 ; L22 ; L24 ; L49 ; L50 | base |

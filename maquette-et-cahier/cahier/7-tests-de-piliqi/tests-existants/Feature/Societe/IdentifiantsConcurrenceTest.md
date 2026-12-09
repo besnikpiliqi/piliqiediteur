@@ -61,8 +61,7 @@
 - **Ligne** : 115
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Authorization/IdentifiantDeConnexionConcurrenceTest` · `test_deux_tirages_du_meme_identifiant`
-- **Entrée à créer** : `tests/Feature/Societe/IdentifiantsConcurrenceTest` · `test_deux_retrogradations_simultanees_d_un_administrateur_n_ecrivent_qu_un_etablissement_de_rattachement` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Societe/IdentifiantsConcurrenceTest` · `test_deux_retrogradations_simultanees_d_un_administrateur_n_ecrivent_qu_un_etablissement_de_rattachement`
 - **Données de départ** : aides : `ouvrirUneSociete()`, `ouvrirUnAutreMagasin()`, `proprietaireDe()`, `administrateur()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(ChangerLeRoleDeSocieteAction::class)`.
 - **Ce qui change** :
@@ -87,8 +86,7 @@
 - **Ligne** : 141
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Authorization/IdentifiantDeConnexionConcurrenceTest` · `test_deux_tirages_du_meme_identifiant`
-- **Entrée à créer** : `tests/Feature/Societe/IdentifiantsConcurrenceTest` · `test_des_creations_simultanees_d_un_meme_auteur_ne_depassent_pas_la_limite_du_jour` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Societe/IdentifiantsConcurrenceTest` · `test_des_creations_simultanees_d_un_meme_auteur_ne_depassent_pas_la_limite_du_jour`
 - **Données de départ** : fabriques : `User (membreDe)` ; aides : `ouvrirUneSociete()`, `proprietaireDe()` ; horloge : `$this->travelTo(self::aParis('2026-10-12 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(TenantContext::class)` ; `app(CreerMembreAction::class)` ; `->handle(User::query()->findOrFail($proprietaireId), $magasin, ['name' => 'Second'], RoleMagasin::Vendeur, null, (string) Str::uuid())` ; `->handle($proprietaire, $magasin, ['name' => 'Premier'], RoleMagasin::Vendeur, null, (string) Str::uuid())`.
 - **Ce qui change** :

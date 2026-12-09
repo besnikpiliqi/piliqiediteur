@@ -60,8 +60,7 @@
 - **Ligne** : 65
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Tenancy/ModifierUnEtablissementTest` · `test_qui_modifie_quoi`
-- **Entrée à créer** : `tests/Feature/Filament/CoordonneesEtablissementTest` · `test_un_vendeur_n_y_accede_pas` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Filament/CoordonneesEtablissementTest` · `test_un_vendeur_n_y_accede_pas`
 - **Données de départ** : aides : `ouvrirUneSociete()`, `membre()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `Livewire::test(CoordonneesMagasin::class)` ; `$this->get(CoordonneesMagasin::getUrl(tenant: $magasin))`.
 - **Ce qui change** :

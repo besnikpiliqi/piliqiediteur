@@ -53,8 +53,7 @@
 - **Ligne** : 148
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Authorization/DroitsDansLaTransactionConcurrenceTest` · `test_case_decochee_entre_le_controle_et_l_ecriture_refuse`
-- **Entrée à créer** : `tests/Feature/Tenancy/GesteCommenceAvantLaFermetureTest` · `test_une_preuve_commencee_avant_la_fermeture_s_enregistre_encore` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Tenancy/GesteCommenceAvantLaFermetureTest` · `test_une_preuve_commencee_avant_la_fermeture_s_enregistre_encore`
 - **Données de départ** : préparation : DataProvider ; aides : `ouvrirUneSociete()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->fermerSansQueLeMagasinActifLeSache($magasin)`.
 - **Ce qui change** :

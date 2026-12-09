@@ -30,8 +30,7 @@
 - **Ligne** : 54
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Feature/Emails/EnvoiDesEmailsTest` · `test_relances_dans_l_ordre_et_aux_professionnels`
-- **Entrée à créer** : `tests/Feature/Courriels/SurveillerLaFileDAttenteTest` · `test_une_tache_recente_ne_declenche_rien` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Courriels/SurveillerLaFileDAttenteTest` · `test_une_tache_recente_ne_declenche_rien`
 - **Données de départ** : préparation : setUp ; horloge : `$this->travelTo(self::aParis('2026-11-12 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->artisan('app:surveiller-la-file-d-attente')`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -51,8 +50,7 @@
 - **Ligne** : 75
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Feature/Emails/EnvoiDesEmailsTest` · `test_plafonds_par_membre_et_par_etablissement`
-- **Entrée à créer** : `tests/Feature/Courriels/SurveillerLaFileDAttenteTest` · `test_une_tache_qui_attend_derriere_une_tache_en_cours_ne_declenche_rien` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Courriels/SurveillerLaFileDAttenteTest` · `test_une_tache_qui_attend_derriere_une_tache_en_cours_ne_declenche_rien`
 - **Données de départ** : préparation : setUp ; horloge : `$this->travelTo(self::aParis('2026-11-12 10:00:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->artisan('app:surveiller-la-file-d-attente')` ; `DB::table('jobs')`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -74,8 +72,7 @@
 - **Ligne** : 102
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Feature/Emails/EnvoiDesEmailsTest` · `test_e_mail_demande_ne_part_que_si_le_droit_reste`
-- **Entrée à créer** : `tests/Feature/Courriels/SurveillerLaFileDAttenteTest` · `test_l_editeur_n_est_prevenu_qu_une_fois_par_incident` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Courriels/SurveillerLaFileDAttenteTest` · `test_l_editeur_n_est_prevenu_qu_une_fois_par_incident`
 - **Données de départ** : préparation : setUp ; horloge : `$this->travelTo(self::aParis('2026-11-12 10:00:00'))` ; `$this->travel(5)` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `$this->artisan('app:surveiller-la-file-d-attente')` ; `DB::table('jobs')`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.

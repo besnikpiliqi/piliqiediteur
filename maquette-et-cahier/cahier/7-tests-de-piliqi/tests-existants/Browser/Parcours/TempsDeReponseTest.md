@@ -10,8 +10,7 @@
 - **Ligne** : 21
 - **Sort** : adapter
 - **Module** : tests généraux
-- **Clé** : `tests/Browser/Socle/HarnaisDuNavigateurTest` · `test_le_compteur_de_requetes_compte_juste`
-- **Entrée à créer** : `tests/Browser/Parcours/TempsDeReponseTest` · `test_chaque_page_principale_du_etablissement_s_ouvre_pour_le_responsable_en_moins_du_plafond` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Browser/Parcours/TempsDeReponseTest` · `test_chaque_page_principale_du_etablissement_s_ouvre_pour_le_responsable_en_moins_du_plafond`
 - **Données de départ** : aides : `societeComplete()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->seConnecter($societe->responsable)`.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** :
@@ -47,8 +46,7 @@
 - **Ligne** : 31
 - **Sort** : adapter
 - **Module** : tests généraux
-- **Clé** : `tests/Browser/Socle/GestesDAffichageTest` · `test_chaque_geste_d_affichage_fait_zero_requete`
-- **Entrée à créer** : `tests/Browser/Parcours/TempsDeReponseTest` · `test_le_tableau_de_bord_et_les_caisses_de_la_societe_s_ouvrent_pour_son_proprietaire_en_moins_du_plafond` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Browser/Parcours/TempsDeReponseTest` · `test_le_tableau_de_bord_et_les_caisses_de_la_societe_s_ouvrent_pour_son_proprietaire_en_moins_du_plafond`
 - **Données de départ** : aides : `societeComplete()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->seConnecter($societe->proprietaire, panneau: 'societe')`.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** :
@@ -83,8 +81,7 @@
 - **Ligne** : 41
 - **Sort** : adapter
 - **Module** : tests généraux
-- **Clé** : `tests/Browser/Socle/GestesDAffichageTest` · `test_chaque_geste_d_affichage_fait_zero_requete`
-- **Entrée à créer** : `tests/Browser/Parcours/TempsDeReponseTest` · `test_le_tableau_de_bord_du_cabinet_s_ouvre_pour_son_proprietaire_en_moins_du_plafond` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Browser/Parcours/TempsDeReponseTest` · `test_le_tableau_de_bord_du_cabinet_s_ouvre_pour_son_proprietaire_en_moins_du_plafond`
 - **Données de départ** : aides : `societeComplete()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->seConnecter($societe->proprietaireDuCabinet, panneau: 'cabinet')`.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** :

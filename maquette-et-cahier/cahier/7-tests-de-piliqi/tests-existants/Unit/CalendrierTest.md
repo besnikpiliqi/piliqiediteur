@@ -110,8 +110,7 @@
 - **Ligne** : 152
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Unit/Calendrier/CalendrierDesTerritoiresTest` · `test_saint_pierre_et_miquelon_change_d_heure_aux_dates_de_l_amerique_du_nord`
-- **Entrée à créer** : `tests/Unit/CalendrierTest` · `test_un_decalage_en_mois_ne_deborde_pas_en_fin_de_mois` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Unit/CalendrierTest` · `test_un_decalage_en_mois_ne_deborde_pas_en_fin_de_mois`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -156,8 +155,7 @@
 - **Ligne** : 225
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Unit/Calendrier/CalendrierDesTerritoiresTest` · `test_minuit_de_chaque_territoire`
-- **Entrée à créer** : `tests/Unit/CalendrierTest` · `test_l_horodatage_signe_est_en_utc` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Unit/CalendrierTest` · `test_l_horodatage_signe_est_en_utc`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `(new DateTimeImmutable('2026-10-25T02:30:00+02:00'))` ; `(new DateTimeImmutable('2026-10-25T02:30:00+01:00'))`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -172,8 +170,7 @@
 - **Ligne** : 241
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Unit/Calendrier/CalendrierDesTerritoiresTest` · `test_saint_pierre_et_miquelon_change_d_heure_aux_dates_de_l_amerique_du_nord`
-- **Entrée à créer** : `tests/Unit/CalendrierTest` · `test_les_jours_s_ajoutent_et_se_comptent_en_jours_entiers` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Unit/CalendrierTest` · `test_les_jours_s_ajoutent_et_se_comptent_en_jours_entiers`
 - **Données de départ** : horloge : `CarbonImmutable::setTestNow(new CarbonImmutable('2026-07-14T22:30:00Z'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `(new CarbonImmutable('2026-07-14T22:30:00Z'))`.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -191,8 +188,7 @@
 - **Ligne** : 297
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Unit/Calendrier/CalendrierDesTerritoiresTest` · `test_minuit_de_chaque_territoire`
-- **Entrée à créer** : `tests/Unit/CalendrierTest` · `test_un_jour_mal_forme_n_est_pas_un_jour_valide` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Unit/CalendrierTest` · `test_un_jour_mal_forme_n_est_pas_un_jour_valide`
 - **Données de départ** : préparation : DataProvider ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.
@@ -208,8 +204,7 @@
 - **Ligne** : 305
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Unit/Calendrier/CalendrierDesTerritoiresTest` · `test_minuit_de_chaque_territoire`
-- **Entrée à créer** : `tests/Unit/CalendrierTest` · `test_un_jour_bien_forme_est_un_jour_valide` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Unit/CalendrierTest` · `test_un_jour_bien_forme_est_un_jour_valide`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.

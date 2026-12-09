@@ -50,8 +50,7 @@
 - **Ligne** : 91
 - **Sort** : adapter
 - **Module** : tests généraux
-- **Clé** : `tests/Browser/Socle/ModesClairEtSombreTest` · `test_chaque_page_lisible_en_clair_et_en_sombre`
-- **Entrée à créer** : `tests/Browser/Parcours/StylesDesEcransTest` · `test_les_grilles_a_deux_colonnes_de_telecharger_les_documents_et_de_la_fiche_d_un_client_du_cabinet_en_ont_deux_sur_un_e` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Browser/Parcours/StylesDesEcransTest` · `test_les_grilles_a_deux_colonnes_en_ont_deux_sur_un_ecran_de_1024_px`
 - **Données de départ** : préparation : beforeEach ; aides : `societeComplete()` ; horloge : celle des aides et de la classe de base ; comptes : `$this->seConnecter($societe->proprietaire, panneau: 'societe')` ; `$this->seConnecter($societe->proprietaireDuCabinet, panneau: 'cabinet')`.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** :
@@ -97,8 +96,7 @@
 - **Ligne** : 106
 - **Sort** : adapter
 - **Module** : tests généraux
-- **Clé** : `tests/Browser/Socle/ModesClairEtSombreTest` · `test_chaque_page_lisible_en_clair_et_en_sombre`
-- **Entrée à créer** : `tests/Browser/Parcours/StylesDesEcransTest` · `test_la_grille_a_deux_colonnes_de_la_societe_de_l_expert_comptable_declare_en_a_deux_sur_un_ecran_de_1_024_px` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Browser/Parcours/StylesDesEcransTest` · `test_la_grille_a_deux_colonnes_de_la_societe_de_l_expert_comptable_declare_en_a_deux_sur_un_ecran_de_1_024_px`
 - **Données de départ** : préparation : beforeEach ; aides : `ouvrirUneSociete()` ; horloge : `$this->travelTo(self::aParis('2026-03-09 08:00:00'))` ; `$this->travelTo(self::instantDuTest())` ; comptes : `$this->seConnecter($marc)`.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** :

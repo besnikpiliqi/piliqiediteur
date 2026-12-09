@@ -73,8 +73,7 @@
 - **Ligne** : 113
 - **Sort** : garder
 - **Module** : 1
-- **Clé** : `tests/Feature/Tenancy/TerritoireDUnEtablissementTest` · `test_territoire_lu_a_la_commune_entiere`
-- **Entrée à créer** : `tests/Unit/TerritoireTest` · `test_seuls_la_guyane_et_mayotte_ne_sont_pas_encore_pris_en_charge` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Unit/TerritoireTest` · `test_seuls_la_guyane_et_mayotte_ne_sont_pas_encore_pris_en_charge`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** : rien ; le nouveau PILIQI garde ce comportement et ces assertions telles quelles.

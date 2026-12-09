@@ -10,8 +10,7 @@
 - **Ligne** : 67
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Emails/EnvoiDesEmailsTest` · `test_domaines_reserves_refuses_en_production`
-- **Entrée à créer** : `tests/Feature/Courriels/EnvoisImmediatsTest` · `test_l_inscription_dit_que_son_lien_n_est_pas_parti` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Courriels/EnvoisImmediatsTest` · `test_l_inscription_dit_que_son_lien_n_est_pas_parti`
 - **Données de départ** : préparation : setUp ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun ; constantes lues : `SERVEUR_MUET`.
 - **Geste** : `Livewire::test(InscriptionSociete::class)` ; `->fillForm(['siren' => SocieteFactory::sirenFictif(), 'type_activite' => TypeDActivite::Commerce->value, 'email' => 'nouvelle@exemple.fr', 'password'…` ; `->call('register')`.
 - **Ce qui change** :

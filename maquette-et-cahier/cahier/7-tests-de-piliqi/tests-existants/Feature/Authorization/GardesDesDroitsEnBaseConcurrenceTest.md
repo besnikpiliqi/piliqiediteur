@@ -10,8 +10,7 @@
 - **Ligne** : 42
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Authorization/DroitsDansLaTransactionConcurrenceTest` · `test_case_decochee_entre_le_controle_et_l_ecriture_refuse`
-- **Entrée à créer** : `tests/Feature/Authorization/GardesDesDroitsEnBaseConcurrenceTest` · `test_une_retrogradation_et_une_affectation_globale_simultanees_ne_laissent_jamais_une_affectation_globale_a_un_membre` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Authorization/GardesDesDroitsEnBaseConcurrenceTest` · `test_une_retrogradation_et_une_affectation_globale_simultanees_ne_laissent_jamais_une_affectation_globale_a_un_membre`
 - **Données de départ** : aides : `ouvrirUneSociete()`, `administrateur()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `DB::table('affectations')` ; `DB::transaction(function () use ($administrateur): void { DB::table('affectations')->where('user_id', $administrateur->id)->delete(); DB::table('user…` ; `DB::table('users')`.
 - **Ce qui change** :
@@ -37,8 +36,7 @@
 - **Ligne** : 70
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Authorization/DroitsDansLaTransactionConcurrenceTest` · `test_case_decochee_entre_le_controle_et_l_ecriture_refuse`
-- **Entrée à créer** : `tests/Feature/Authorization/GardesDesDroitsEnBaseConcurrenceTest` · `test_deux_affectations_simultanees_globale_et_par_etablissement_d_un_administrateur_n_en_retiennent_qu_une` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Authorization/GardesDesDroitsEnBaseConcurrenceTest` · `test_deux_affectations_simultanees_globale_et_par_etablissement_d_un_administrateur_n_en_retiennent_qu_une`
 - **Données de départ** : aides : `ouvrirUneSociete()`, `administrateur()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `DB::table('affectations')` ; `DB::transaction(fn () => DB::table('affectations')->insert($ligne($magasin->id)))`.
 - **Ce qui change** :
@@ -89,8 +87,7 @@
 - **Ligne** : 122
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Authorization/DroitsDansLaTransactionConcurrenceTest` · `test_case_decochee_entre_le_controle_et_l_ecriture_refuse`
-- **Entrée à créer** : `tests/Feature/Authorization/GardesDesDroitsEnBaseConcurrenceTest` · `test_une_retrogradation_et_une_autorisation_de_societe_simultanees_ne_laissent_jamais_une_autorisation_a_un_membre` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Authorization/GardesDesDroitsEnBaseConcurrenceTest` · `test_une_retrogradation_et_une_autorisation_de_societe_simultanees_ne_laissent_jamais_une_autorisation_a_un_membre`
 - **Données de départ** : aides : `ouvrirUneSociete()`, `administrateur()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : `DB::table('autorisations_societe')` ; `DB::transaction(function () use ($administrateur): void { DB::table('affectations')->where('user_id', $administrateur->id)->delete(); DB::table('user…` ; `DB::table('affectations')` ; `DB::table('users')`.
 - **Ce qui change** :

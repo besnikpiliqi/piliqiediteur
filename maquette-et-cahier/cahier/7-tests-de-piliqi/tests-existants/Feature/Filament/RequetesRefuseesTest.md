@@ -79,8 +79,7 @@
 - **Ligne** : 137
 - **Sort** : adapter
 - **Module** : tests généraux
-- **Clé** : `tests/Feature/Socle/PagesRefuseesTest` · `test_locataire_d_une_autre_societe_comme_un_locataire_inexistant`
-- **Entrée à créer** : `tests/Feature/Filament/RequetesRefuseesTest` · `test_dans_une_fenetre_ouverte_l_avis_se_place_sous_son_verrou_de_focus` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Filament/RequetesRefuseesTest` · `test_dans_une_fenetre_ouverte_l_avis_se_place_sous_son_verrou_de_focus`
 - **Données de départ** : horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** :

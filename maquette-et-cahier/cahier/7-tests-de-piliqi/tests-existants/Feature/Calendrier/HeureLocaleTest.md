@@ -150,8 +150,7 @@
 - **Ligne** : 260
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Unit/Calendrier/CalendrierDesTerritoiresTest` · `test_minuit_de_chaque_territoire`
-- **Entrée à créer** : `tests/Feature/Calendrier/HeureLocaleTest` · `test_l_echeance_le_retard_et_les_relances_suivent_le_jour_local` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Calendrier/HeureLocaleTest` · `test_l_echeance_le_retard_et_les_relances_suivent_le_jour_local`
 - **Données de départ** : fabriques : `Client (professionnel)` ; aides : `magasin()`, `ouvrirUnAutreMagasinSitue()` ; horloge : `$this->travelTo(self::aLHeureDe(Territoire::Martinique, '2026-11-16 20:00'))` ; `$this->travelTo(self::enUtc('2026-12-17 00:15:00'))` ; `$this->travelTo(self::enUtc('2026-12-17 04:15:00'))` ; `$this->travelTo(self::enUtc('2026-12-17 13:30:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(TenantContext::class)` ; `$this->emettreUneFacture(Client::factory()->professionnel()->create(['delai_paiement_jours' => 30, 'email' => strtolower($magasin->code).'@exemple.fr…` ; `$this->artisan('app:marquer-factures-en-retard')`.
 - **Ce qui change** :
@@ -185,8 +184,7 @@
 - **Ligne** : 302
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Unit/Calendrier/CalendrierDesTerritoiresTest` · `test_minuit_de_chaque_territoire`
-- **Entrée à créer** : `tests/Feature/Calendrier/HeureLocaleTest` · `test_un_devis_expire_le_lendemain_de_sa_validite_au_jour_local` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Calendrier/HeureLocaleTest` · `test_un_devis_expire_le_lendemain_de_sa_validite_au_jour_local`
 - **Données de départ** : fabriques : `Client` ; aides : `magasin()`, `ouvrirUnAutreMagasinSitue()`, `produit()` ; horloge : `$this->travelTo(self::aParis('2026-12-15 10:00:00'))` ; `$this->travelTo(self::enUtc('2026-12-31 20:30:00'))` ; `$this->travelTo(self::enUtc('2027-01-01 04:30:00'))` ; comptes : ceux des aides, ou aucun.
 - **Geste** : `app(TenantContext::class)` ; `app(EmettreDevisAction::class)` ; `->handle(self::auteur(), app(CreerDevisAction::class)->handle( self::auteur(), Client::factory()->create(), [['produit_id' => $this->produit(21.70)->…` ; `app(CreerDevisAction::class)` ; `->handle( self::auteur(), Client::factory()->create(), [['produit_id' => $this->produit(21.70)->id, 'quantite' => 1]], ['date_validite' => '2026-12-3…` ; `$this->artisan('app:expirer-devis')`.
 - **Ce qui change** :

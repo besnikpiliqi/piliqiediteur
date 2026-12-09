@@ -100,8 +100,7 @@
 - **Ligne** : 147
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Audit/ReglesDeLaBase/TraceAuditTest` · `test_traces_audit_effacement_apres_expiration_delete`
-- **Entrée à créer** : `tests/Feature/Societe/JournalAuditTest` · `test_l_ip_et_le_navigateur_vont_dans_la_trace_separee` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Societe/JournalAuditTest` · `test_l_ip_et_le_navigateur_vont_dans_la_trace_separee`
 - **Données de départ** : aides : `ouvrirUneSociete()`, `inscrire()`, `inscrireParUneRequete()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** :
@@ -123,8 +122,7 @@
 - **Ligne** : 164
 - **Sort** : adapter
 - **Module** : 1
-- **Clé** : `tests/Feature/Audit/JournalDAuditTest` · `test_conservation_par_categorie`
-- **Entrée à créer** : `tests/Feature/Societe/JournalAuditTest` · `test_aucun_contenu_signe_ne_contient_d_adresse_ip_ni_de_navigateur` ; l'entrée citée en clé est la plus proche, elle ne porte pas ce test (compte rendu de l'état des lieux).
+- **Clé** : `tests/Feature/Societe/JournalAuditTest` · `test_aucun_contenu_signe_ne_contient_d_adresse_ip_ni_de_navigateur`
 - **Données de départ** : aides : `ouvrirUneSociete()`, `inscrireParUneRequete()` ; horloge : celle des aides et de la classe de base ; comptes : ceux des aides, ou aucun.
 - **Geste** : aucun appel d'action dans le corps : le test lit l'état préparé (ou ses aides le font) et le compare.
 - **Ce qui change** :

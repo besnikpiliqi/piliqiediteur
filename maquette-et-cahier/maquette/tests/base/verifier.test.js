@@ -544,7 +544,7 @@ test('C9 : un écouteur se branche par ecouter, avec un gestionnaire marqué ; t
   }
 });
 
-test('C9 : un gestionnaire en attribut d\'une balise d\'un gabarit HTML (onsubmit, onclick, onchange…) échoue, à sa ligne, aussi sans guillemets, en majuscules ou après une expression ${…} qui contient un « > » (m3) ; un commentaire, une valeur d\'attribut, une balise sans gestionnaire et une comparaison passent', () => {
+test('C9 : un gestionnaire en attribut d\'une balise d\'un gabarit HTML (onsubmit, onclick, onchange…) échoue, à sa ligne, aussi sans guillemets, en majuscules, après une expression ${…} qui contient un « > » (m3), collé à la valeur d\'avant ou après « / » (défaut 6) ; un commentaire, une valeur d\'attribut (même « on…= »), une balise sans gestionnaire et une comparaison passent', () => {
   const lignes = [
     '/* le formulaire n\'a plus onsubmit="return false" : <form onsubmit="x"> */',
     '// <button onclick="x">',
@@ -558,11 +558,15 @@ test('C9 : un gestionnaire en attribut d\'une balise d\'un gabarit HTML (onsubmi
     'const expression = `<input ${a>b?1:0} onclick="f()">`;',
     'const sans = `<input ${a>b?1:0} value=onclick data-onclick="x" name=on>`;',
     'if (i<n) { const onglet = 3; }',
+    'const colle = `<input aria-label="Filtrer les comptes"onclick="closePop()">`;',
+    'const barre = `<svg/onload="closePop()"></svg>`;',
+    'const apostrophes = `<b title=\'x\'onmouseover=\'f()\'>Ok</b>`;',
+    'const valeurs = `<a class="x" data-y="onglet=1" title=\'onclick=x\' data-z="a"> onchange=y</a>`;',
   ];
   const essai = maquetteAPart({ 'app-ui.js': ECOUTER, 'app-essai.js': `${lignes.join('\n')}\n` });
   try {
     const [, echecs] = python(`print(json.dumps(verifier.c9_ecouteurs(verifier.chemins(${JSON.stringify(essai.maquette)})), ensure_ascii=False))`);
-    const attendus = [[4, 'onsubmit'], [5, 'onclick'], [7, 'onchange'], [9, 'onsubmit'], [10, 'ONCLICK'], [11, 'onclick']];
+    const attendus = [[4, 'onsubmit'], [5, 'onclick'], [7, 'onchange'], [9, 'onsubmit'], [10, 'ONCLICK'], [11, 'onclick'], [14, 'onclick'], [15, 'onload'], [16, 'onmouseover']];
     assert.equal(echecs.length, attendus.length, echecs.join('\n'));
     attendus.forEach(([ligne, attribut]) => {
       assert.ok(echecs.some((echec) => echec.startsWith(`C9 : app-essai.js:${ligne} pose un gestionnaire en attribut ${attribut}= dans un gabarit HTML`)), `ligne ${ligne} : ${attribut}\n${echecs.join('\n')}`);

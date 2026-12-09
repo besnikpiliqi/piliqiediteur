@@ -747,3 +747,6 @@ html[data-theme="dark"]:has(#modal .voile){--teinte-du-voile:rgba(0,0,0,.66)}
 /* Une empreinte ou un identifiant long d'une fiche se coupe où il faut, sans jamais élargir la page (revue du module 1, M3). */
 .fi-il dd code{white-space:normal;overflow-wrap:anywhere;word-break:break-all}
 .fi-il dd,.fi-il dt{min-width:0;overflow-wrap:anywhere}
+/* Les deux gestes de la carte d'une nomination dans l'« À faire » de la société (« Annuler la nomination », « Garder ») :
+   côte à côte, et sous le texte quand la ligne est étroite, avec l'espace de l'image p20 acceptée le 09/12/2026. */
+.pg-afaire__gestes{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px}

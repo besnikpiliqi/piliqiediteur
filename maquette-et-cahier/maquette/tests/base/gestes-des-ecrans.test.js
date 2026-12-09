@@ -2,7 +2,7 @@
    nom d'un rôle ; revue du rebranchement, I1). Sur les données fictives de la démonstration, pour chaque session que
    chaque compte peut ouvrir (chaque espace de son compte, chaque établissement qu'il ouvre), et pour chaque compte et
    chaque établissement de sa société (et un d'une autre société) :
-   - Autorisations.gestesSur, gestesSurLEtablissement et gestesDeLaSociete, lus sur une base neuve ;
+   - Autorisations.gestesSur, gestesSurLaNomination, gestesSurLEtablissement et gestesDeLaSociete, lus sur une base neuve ;
    - chaque geste tenté par le serveur avec sa saisie type, sur une base neuve (une tentative refusée n'écrit rien : la
      même base sert à la suivante ; une tentative acceptée la fait refaire) ;
    - proposé ⇔ accepté, sans aucune erreur de structure (la saisie type est valable).
@@ -10,6 +10,9 @@
    La saisie type de chaque geste, que les écrans envoient :
    - compte.nommer_responsable, compte.suspendre, compte.reactiver, compte.retirer, compte.reintegrer,
      compte.afficher_identifiant : { compte } ;
+   - compte.annuler_nomination et compte.garder_nomination (la carte de la nomination dans l'« À faire » de la
+     société) : { compte }, et la nomination que la carte a lue (nomination_lue), relue dans la base neuve quand le
+     compte a une nomination en attente ; de même, l'établissement de la nomination fermé par le propriétaire ;
    - compte.redonner_acces : la personne présente, un nouveau mot de passe valable, autre que son identifiant ;
    - compte.modifier : vendeur → observateur, observateur → vendeur (le seul changement de rôle des écrans du module 1 ;
      pour un autre compte, il n'est jamais proposé) ;
@@ -44,6 +47,7 @@ const NIC_DE_L_ESSAI = '0091';
 const GESTES_D_UN_COMPTE = ['compte.nommer_responsable', 'compte.redonner_acces', 'compte.suspendre', 'compte.reactiver', 'compte.retirer', 'compte.reintegrer', 'compte.modifier', 'compte.afficher_identifiant', 'autorisations.cocher'];
 const GESTES_D_UN_ETABLISSEMENT = ['compte.creer.vendeur', 'compte.creer.observateur', 'compte.creer.responsable', 'etablissement.fermer', 'etablissement.rouvrir', 'etablissement.proprietaire_vend', 'etablissement.activites', 'etablissement.modifier', 'etablissement.modifier.code', 'etablissement.modifier.adresse'];
 const GESTES_DE_LA_SOCIETE = ['etablissement.creer', 'administrateur.creer'];
+const GESTES_D_UNE_NOMINATION = ['compte.annuler_nomination', 'compte.garder_nomination'];
 /** L'établissement des données fictives mis en diffusion partielle pour les essais (Maison Ferrand, Lyon · Les Halles). */
 const SIRET_EN_DIFFUSION_PARTIELLE = '00778899500012';
 const PAIRES_DE_COMPTES = 342;
@@ -466,12 +470,104 @@ test('gestes des écrans : « Modifier la portée » et « Changer de rôle » s
   assert.deepEqual(essais.consignes, []);
 });
 
+/** La nomination en attente d'un compte telle que la carte de l'« À faire » la lit (nomination_lue), ou rien. */
+function nominationLue(moteur, compte) {
+  const affectation = moteur.lire('affectations', { user_id: compte.id }).find((ligne) => ligne.role === 'responsable' && ligne.avant_la_nomination !== null);
+  if (affectation === undefined) {
+    return {};
+  }
+  const avant = affectation.avant_la_nomination;
+  return { nomination_lue: { nomme_par: moteur.un('users', affectation.nomme_par).uuid, role_avant: avant.role, autorisations_avant: [...avant.autorisations] } };
+}
+
+test('gestes des écrans : sur les données fictives, chaque geste proposé sur une nomination en attente (la carte de l’« À faire » de la société) est accepté par le serveur, et chaque geste refusé n’est pas proposé (point 8)', async (contexte) => {
+  const essais = ouvrirLesEssais();
+  const { page } = essais;
+  const sessions = sessionsDesComptes(essais);
+  const bilan = {};
+  const acceptes = [];
+  let paires = 0;
+  for (const session of sessions) {
+    essais.neuve();
+    if (!essais.connecter(session)) {
+      continue;
+    }
+    const lecteur = essais.moteur.un('users', session.compte);
+    const etrangere = cibleEtrangere(essais.moteur, lecteur);
+    const cibles = [...essais.moteur.lire('users', { societe_id: lecteur.societe_id }).map((ligne) => ligne.id), etrangere.compte.id];
+    for (const cibleId of cibles) {
+      paires += 1;
+      essais.neuve();
+      essais.connecter(session);
+      const cible = essais.moteur.un('users', cibleId);
+      const proposes = simple(page.Autorisations.gestesSurLaNomination(cible.uuid));
+      const nom = `${session.nom} → ${cible.name}`;
+      if (cible.societe_id !== lecteur.societe_id) {
+        assert.deepEqual(proposes, [], `${nom} : un compte d'une autre société ne donne aucun geste`);
+      }
+      for (const cle of GESTES_D_UNE_NOMINATION) {
+        const accepte = await tenter(essais, bilan, cle, cle, { compte: cible.uuid, ...nominationLue(essais.moteur, cible) });
+        assert.equal(proposes.includes(cle), accepte, `${nom} : ${cle} ${accepte ? 'accepté par le serveur mais pas proposé' : 'proposé mais refusé par le serveur'}`);
+        if (accepte) {
+          acceptes.push(`${nom} : ${cle}`);
+          essais.neuve();
+          essais.connecter(session);
+        }
+      }
+    }
+  }
+  /* L'établissement de la nomination fermé par le propriétaire : son équipe ne change plus. Pour chaque session de la
+     société de K. Benali, proposé ⇔ accepté de même : « Garder » reste au propriétaire, « Annuler la nomination » n'est
+     proposé à personne, et le serveur le refuse. */
+  const benali = essais.moteur.lire('users').find((ligne) => ligne.name === 'K. Benali');
+  const haddad = sessions.find((session) => session.nom === 'S. Haddad (societe)');
+  const fermerLEtablissementDeLaNomination = async () => {
+    essais.neuve();
+    assert.ok(essais.connecter(haddad), 'S. Haddad se connecte à l’espace de la société');
+    const affectation = essais.moteur.lire('affectations', { user_id: benali.id }).find((ligne) => ligne.avant_la_nomination !== null);
+    const fermeture = await essais.appeler('etablissement.fermer', { etablissement: essais.moteur.un('etablissements', affectation.etablissement_id).uuid, motif: 'temporaire', mot_de_passe: motDePasseDe(essais, essais.moteur.un('users', haddad.compte)) });
+    assert.ok(fermeture.ok, `S. Haddad ferme l’établissement de la nomination (${JSON.stringify(fermeture)})`);
+  };
+  const acceptesFerme = [];
+  let sessionsFerme = 0;
+  for (const session of sessions.filter((ligne) => essais.moteur.un('users', ligne.compte).societe_id === benali.societe_id)) {
+    await fermerLEtablissementDeLaNomination();
+    if (!essais.connecter(session)) {
+      continue;
+    }
+    sessionsFerme += 1;
+    const proposes = simple(page.Autorisations.gestesSurLaNomination(benali.uuid));
+    for (const cle of GESTES_D_UNE_NOMINATION) {
+      const accepte = await tenter(essais, bilan, cle, cle, { compte: benali.uuid, ...nominationLue(essais.moteur, benali) });
+      assert.equal(proposes.includes(cle), accepte, `établissement fermé, ${session.nom} → K. Benali : ${cle} ${accepte ? 'accepté par le serveur mais pas proposé' : 'proposé mais refusé par le serveur'}`);
+      if (accepte) {
+        acceptesFerme.push(`${session.nom} : ${cle}`);
+        await fermerLEtablissementDeLaNomination();
+        essais.connecter(session);
+      }
+    }
+  }
+  essais.deconnecter();
+  contexte.diagnostic(`tentatives : ${JSON.stringify(bilan)} ; acceptées : ${JSON.stringify(acceptes)} ; établissement fermé, sur ${sessionsFerme} sessions, acceptées : ${JSON.stringify(acceptesFerme)}`);
+  assert.ok(sessionsFerme > 1, `établissement fermé : des sessions de la société essayées (${sessionsFerme})`);
+  assert.ok(acceptesFerme.includes('S. Haddad (societe) : compte.garder_nomination'), `établissement fermé : « Garder » reste au propriétaire (${JSON.stringify(acceptesFerme)})`);
+  assert.ok(acceptesFerme.every((ligne) => ligne.endsWith('compte.garder_nomination')), `établissement fermé : « Annuler la nomination » n’est accepté pour personne (${JSON.stringify(acceptesFerme)})`);
+  assert.equal(paires, PAIRES_DE_COMPTES, 'les paires lecteur → compte essayées');
+  GESTES_D_UNE_NOMINATION.forEach((cle) => assert.ok(bilan[cle].acceptes > 0 && bilan[cle].refuses > 0, `${cle} : des tentatives acceptées et refusées (${JSON.stringify(bilan[cle])})`));
+  /* K. Benali, nommé par L. Fontaine : le propriétaire le garde ou l'annule, dans l'espace de la société comme dans
+     l'établissement de la nomination ; L. Fontaine annule la sienne ; personne d'autre. */
+  assert.ok(acceptes.length > 0 && acceptes.every((ligne) => / → K\. Benali : /u.test(ligne)), JSON.stringify(acceptes));
+  assert.ok(acceptes.includes('S. Haddad (societe) → K. Benali : compte.garder_nomination') && acceptes.includes('S. Haddad (societe) → K. Benali : compte.annuler_nomination'), JSON.stringify(acceptes));
+  assert.ok(acceptes.includes('L. Fontaine (societe) → K. Benali : compte.annuler_nomination') && !acceptes.some((ligne) => ligne.startsWith('L. Fontaine') && ligne.endsWith('garder_nomination')), JSON.stringify(acceptes));
+  assert.deepEqual(essais.consignes, []);
+});
+
 test('gestes des écrans : sans session, ni compte ni établissement ne donnent de geste', () => {
   const essais = ouvrirLesEssais();
   const { page, moteur } = essais;
   const compte = moteur.lire('users', { role_societe: 'membre' })[0];
   const etablissement = moteur.lire('etablissements')[0];
-  assert.deepEqual(simple([page.Autorisations.gestesSur(compte.uuid, undefined), page.Autorisations.casesModifiables(compte.uuid, undefined), page.Autorisations.gestesSurLEtablissement(etablissement.uuid), page.Autorisations.gestesDeLaSociete()]), [[], [], [], []]);
+  assert.deepEqual(simple([page.Autorisations.gestesSur(compte.uuid, undefined), page.Autorisations.casesModifiables(compte.uuid, undefined), page.Autorisations.gestesSurLEtablissement(etablissement.uuid), page.Autorisations.gestesDeLaSociete(), page.Autorisations.gestesSurLaNomination(compte.uuid)]), [[], [], [], [], []]);
 });
 
 test('gestes des écrans : la façade du catalogue ne donne d’un geste que son nom et ses espaces, jamais avant (qui lit le répertoire Sirene), cible, action, rejouer ni confirmation (D2)', () => {
@@ -655,6 +751,7 @@ test('gestes des écrans : aucune fonction de Autorisations ne change la base, m
       const grille = etablissement === null ? undefined : etablissement.uuid;
       await appeler(`${nom} → ${compte.name} : gestesSur`, () => page.Autorisations.gestesSur(compte.uuid, grille));
       await appeler(`${nom} → ${compte.name} : casesModifiables`, () => page.Autorisations.casesModifiables(compte.uuid, grille));
+      await appeler(`${nom} → ${compte.name} : gestesSurLaNomination`, () => page.Autorisations.gestesSurLaNomination(compte.uuid));
     }
     for (const etablissement of essais.moteur.lire('etablissements')) {
       await appeler(`${nom} → ${etablissement.code} : gestesSurLEtablissement`, () => page.Autorisations.gestesSurLEtablissement(etablissement.uuid));

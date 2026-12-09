@@ -102,6 +102,7 @@ const DONNEES = Object.freeze({
   'autorisations.cocher': (uuids) => ({ donnees: { compte: uuids.vendA1, autorisations: ['client.view', 'produit.view', 'client.create'] } }),
   'administrateur.creer': () => ({ donnees: { nom: 'Ada Admin', tous: true }, options: { jeton: JETON } }),
   'administrateur.portee': (uuids) => ({ donnees: { compte: uuids.adminSelA, tous: false, etablissements: [uuids.A1, uuids.A2] } }),
+  'transmission.verifier': (uuids, type) => ({ donnees: { compte: uuids.adminTousA, mot_de_passe: motDePasseDu(type) } }),
   'etablissement.creer': () => ({ donnees: { nom: 'Établissement A3', code: 'A3', siret: SIRET_A3 } }),
   'etablissement.modifier': (uuids) => ({ donnees: { etablissement: uuids.A1, email: 'contact@exemple.fr' } }),
   'etablissement.activites': (uuids) => ({ donnees: { etablissement: uuids.A2, activites: { restauration: true } } }),
@@ -352,6 +353,13 @@ const SCENARIOS = [
   ['mot de passe : chiffres qui ne se suivent pas', 'P@societe', 'compte.redonner_acces', (uuids) => redonner(uuids, '12345679'), 'permis'],
   ['mot de passe redemandé : faux', 'P@societe', 'etablissement.proprietaire_vend', (uuids) => ({ etablissement: uuids.A1, coche: true, mot_de_passe: 'faux' }), 'refus.mot_de_passe.incorrect'],
   ['mot de passe redemandé : faux pour fermer', 'P@societe', 'etablissement.fermer', (uuids) => ({ etablissement: uuids.A2, motif: 'temporaire', mot_de_passe: motDePasse('pB') }), 'refus.mot_de_passe.incorrect'],
+  ['transmission : le mot de passe d\'un autre compte', 'P@societe', 'transmission.verifier', (uuids) => ({ compte: uuids.adminTousA, mot_de_passe: motDePasse('adminTousA') }), 'refus.mot_de_passe.incorrect'],
+  ['transmission : un mot de passe faux', 'P@societe', 'transmission.verifier', (uuids) => ({ compte: uuids.adminTousA, mot_de_passe: `${motDePasse('pA')}x` }), 'refus.mot_de_passe.incorrect'],
+  ['transmission : sans mot de passe', 'P@societe', 'transmission.verifier', (uuids) => ({ compte: uuids.adminTousA }), 'refus.mot_de_passe.incorrect'],
+  ['transmission : vers un vendeur', 'P@societe', 'transmission.verifier', (uuids) => ({ compte: uuids.vendA1, mot_de_passe: motDePasse('pA') }), 'refus.administrateurs.pas_un_administrateur'],
+  ['transmission : vers soi-même', 'P@societe', 'transmission.verifier', (uuids) => ({ compte: uuids.pA, mot_de_passe: motDePasse('pA') }), 'refus.comptes.ni_soi_ni_le_proprietaire'],
+  ['transmission : vers le compte d\'une autre société', 'P@societe', 'transmission.verifier', (uuids) => ({ compte: uuids.pB, mot_de_passe: motDePasse('pA') }), 'page.introuvable'],
+  ['transmission : vers un administrateur d\'une sélection', 'P@societe', 'transmission.verifier', (uuids) => ({ compte: uuids.adminSelA, mot_de_passe: motDePasse('pA') }), 'permis'],
 
   /* Accès redonné */
   ['accès : absent, le mot de passe redevient l\'identifiant', 'R@A1', 'compte.redonner_acces', (uuids) => ({ compte: uuids.obsA1, present: false }), 'permis', {
@@ -1556,6 +1564,196 @@ test('autorisations.cocher : l’état lu à l’ouverture de la fenêtre, chang
   /* Un état lu qui n'est pas une liste de textes : une saisie forgée. */
   await verifierLaSaisieForgee(plateau, 'autorisations.cocher', { compte: uuids.adminTousA, autorisations: grille, autorisations_lues: grille.join(',') }, /autorisations_lues est une liste de textes/u);
   await verifierLaSaisieForgee(plateau, 'autorisations.cocher', { compte: uuids.adminTousA, autorisations: grille, autorisations_societe: societeLue, autorisations_societe_lues: [1] }, /autorisations_societe_lues est une liste de textes/u);
+});
+
+/** La nomination en attente d'un compte telle que la carte de l'« À faire » la lit et l'envoie (nomination_lue). */
+function nominationLueDe(plateau, compte) {
+  const affectation = lire(plateau, 'affectations', (ligne) => ligne.user_id === plateau.ids[compte] && ligne.role === 'responsable')[0];
+  return { nomme_par: un(plateau, 'users', affectation.nomme_par).uuid, role_avant: affectation.avant_la_nomination.role, autorisations_avant: [...affectation.avant_la_nomination.autorisations] };
+}
+
+test('la carte de la nomination dans l’« À faire » : « Garder » et « Annuler la nomination » envoient la nomination lue ; refusés au compte qui n’est pas le propriétaire, pour une nomination déjà décidée et pour une nomination changée depuis, sans rien écrire ; acceptés avec la nomination à jour (point 8)', async () => {
+  const CHANGEE = 'refus.comptes.nomination_changee';
+  /** Une page neuve où adminTousA a nommé vendA1 responsable de A1, puis les étapes données. */
+  const nouvelle = async (etapes = () => []) => {
+    const plateau = await ouvrirUnePage();
+    await preparer(plateau, nominationParUnAdministrateur(plateau.uuids));
+    const lue = nominationLueDe(plateau, 'vendA1');
+    await preparer(plateau, etapes(plateau.uuids));
+    return { plateau, lue };
+  };
+  /** Un geste de la carte : la réponse, contrôlée contre l'attendu ; refusé, rien n'est écrit. */
+  const essayer = async (plateau, session, geste, donnees, attendu) => {
+    plateau.connecter(session);
+    const photo = plateau.photo();
+    const reponse = await plateau.appeler(geste, donnees);
+    verifierLaReponse(plateau, reponse, attendu, attendu === 'permis' ? null : photo);
+    return reponse;
+  };
+  const audits = (plateau, action) => lire(plateau, 'journal_audit', (ligne) => ligne.action === action && ligne.cible_id === plateau.ids.vendA1).length;
+
+  /* Le compte qui n'est pas le propriétaire : « Garder » n'est qu'au propriétaire ; « Annuler » qu'à lui et à l'administrateur qui a nommé. La carte ne se propose qu'à qui la garde. */
+  {
+    const { plateau, lue } = await nouvelle();
+    const { uuids } = plateau;
+    for (const session of ['AT@societe', 'AT@A1', 'AS@societe', 'AS@A1', 'R@A1']) {
+      await essayer(plateau, session, 'compte.garder_nomination', { compte: uuids.vendA1, nomination_lue: lue }, 'refus.autorisation:proprietaire');
+    }
+    for (const session of ['AS@societe', 'AS@A1', 'R@A1']) {
+      await essayer(plateau, session, 'compte.annuler_nomination', { compte: uuids.vendA1, nomination_lue: lue }, 'refus.autorisation:proprietaire');
+    }
+    await essayer(plateau, 'V@A1', 'compte.garder_nomination', { compte: uuids.vendA1, nomination_lue: lue }, 'refus.comptes.ni_soi_ni_le_proprietaire');
+    await essayer(plateau, 'VB@B1', 'compte.garder_nomination', { compte: uuids.vendA1, nomination_lue: lue }, 'page.introuvable');
+    const proposes = (session) => {
+      plateau.connecter(session);
+      return simple(plateau.page.Autorisations.gestesSurLaNomination(uuids.vendA1));
+    };
+    assert.deepEqual(proposes('P@societe'), ['compte.annuler_nomination', 'compte.garder_nomination']);
+    assert.deepEqual(proposes('P@A1'), ['compte.annuler_nomination', 'compte.garder_nomination']);
+    assert.deepEqual(proposes('AT@societe'), ['compte.annuler_nomination']);
+    assert.deepEqual(proposes('AS@societe'), []);
+    assert.deepEqual(proposes('R@A1'), []);
+    assert.deepEqual(proposes('VB@B1'), []);
+    assert.notEqual(un(plateau, 'affectations', plateau.ids.affVendA1).avant_la_nomination, null, 'la nomination attend toujours');
+    assert.equal(audits(plateau, 'nomination_gardee') + audits(plateau, 'nomination_annulee'), 0);
+  }
+
+  /* Une nomination déjà décidée (gardée ou annulée, dans l'autre onglet) : la carte qui l'avait lue est refusée. */
+  for (const [premier, second] of [['garder', 'garder'], ['garder', 'annuler'], ['annuler', 'garder'], ['annuler', 'annuler']]) {
+    const { plateau, lue } = await nouvelle();
+    const donnees = { compte: plateau.uuids.vendA1, nomination_lue: lue };
+    await essayer(plateau, 'P@societe', `compte.${premier}_nomination`, donnees, 'permis');
+    const action = premier === 'garder' ? 'nomination_gardee' : 'nomination_annulee';
+    assert.equal(audits(plateau, action), 1, `${premier} : sa ligne au journal d’audit`);
+    const refusee = await essayer(plateau, 'P@A1', `compte.${second}_nomination`, donnees, 'refus.comptes.aucune_nomination_en_attente');
+    assert.equal(plateau.texte(refusee.refus), 'Aucune nomination de ce compte n’attend votre décision.');
+    assert.equal(audits(plateau, action), 1, `${premier} puis ${second} : aucune ligne de plus au journal d’audit`);
+  }
+
+  /* Une nomination changée depuis (annulée puis refaite autrement) : par un autre administrateur, sur d'autres cases
+     d'avant, depuis un autre rôle. La carte qui avait lue la première est refusée, pour l'un et l'autre geste ; la carte
+     relue est acceptée. */
+  const annuler = (uuids) => ['P@societe', 'compte.annuler_nomination', { compte: uuids.vendA1 }];
+  for (const [nom, etapes] of [
+    ['par un autre administrateur', (uuids) => [annuler(uuids), nommerLesResponsables(uuids, 'adminSelA'), ['AS@societe', 'compte.nommer_responsable', { compte: uuids.vendA1 }]]],
+    ['sur d’autres cases d’avant', (uuids) => [annuler(uuids), ['P@A1', 'autorisations.cocher', { compte: uuids.vendA1, autorisations: ['client.view', 'produit.view', 'client.create'] }], ['AT@societe', 'compte.nommer_responsable', { compte: uuids.vendA1 }]]],
+    ['depuis un autre rôle', (uuids) => [annuler(uuids), ['P@A1', 'compte.modifier', { compte: uuids.vendA1, role: 'observateur' }], ['AT@societe', 'compte.nommer_responsable', { compte: uuids.vendA1 }]]],
+  ]) {
+    for (const geste of ['compte.garder_nomination', 'compte.annuler_nomination']) {
+      const { plateau, lue } = await nouvelle(etapes);
+      const aJour = nominationLueDe(plateau, 'vendA1');
+      assert.notDeepEqual(aJour, lue, `${nom} : la nomination a changé`);
+      const refusee = await essayer(plateau, 'P@societe', geste, { compte: plateau.uuids.vendA1, nomination_lue: lue }, CHANGEE);
+      assert.equal(plateau.texte(refusee.refus), 'Cette nomination a changé depuis l’affichage de la page. Rechargez la page pour voir son état.', nom);
+      /* Les cases d'avant dans un autre ordre, avec un doublon : le même ensemble, accepté. */
+      await essayer(plateau, 'P@societe', geste, { compte: plateau.uuids.vendA1, nomination_lue: { ...aJour, autorisations_avant: [...aJour.autorisations_avant].reverse().concat(aJour.autorisations_avant[0]) } }, 'permis');
+      assert.equal(un(plateau, 'affectations', plateau.ids.affVendA1).avant_la_nomination, null, `${nom}, ${geste} : la nomination est décidée`);
+    }
+  }
+  /* La même nomination refaite à l'identique (le même administrateur, le même rôle et les mêmes cases d'avant) est celle
+     que la carte montre : acceptée. */
+  {
+    const { plateau, lue } = await nouvelle((uuids) => [annuler(uuids), ['AT@societe', 'compte.nommer_responsable', { compte: uuids.vendA1 }]]);
+    assert.deepEqual(nominationLueDe(plateau, 'vendA1'), lue);
+    await essayer(plateau, 'P@societe', 'compte.garder_nomination', { compte: plateau.uuids.vendA1, nomination_lue: lue }, 'permis');
+  }
+
+  /* Une nomination lue d'une autre forme : une saisie forgée. */
+  {
+    const { plateau, lue } = await nouvelle();
+    const compte = plateau.uuids.vendA1;
+    plateau.connecter('P@societe');
+    for (const geste of ['compte.garder_nomination', 'compte.annuler_nomination']) {
+      await verifierLaSaisieForgee(plateau, geste, { compte, nomination_lue: JSON.stringify(lue) }, /nomination_lue est un objet/u);
+      await verifierLaSaisieForgee(plateau, geste, { compte, nomination_lue: null }, /nomination_lue est un objet/u);
+      await verifierLaSaisieForgee(plateau, geste, { compte, nomination_lue: [lue] }, /nomination_lue est un objet/u);
+      await verifierLaSaisieForgee(plateau, geste, { compte, nomination_lue: { ...lue, updated_at: 'x' } }, /champ inconnu : updated_at/u);
+      await verifierLaSaisieForgee(plateau, geste, { compte, nomination_lue: { ...lue, nomme_par: 3 } }, /nomination_lue.nomme_par et nomination_lue.role_avant sont des textes/u);
+      await verifierLaSaisieForgee(plateau, geste, { compte, nomination_lue: { nomme_par: lue.nomme_par, role_avant: lue.role_avant } }, /nomination_lue.autorisations_avant est une liste de textes/u);
+    }
+  }
+});
+
+test('transmission.verifier : le serveur vérifie le mot de passe redonné du propriétaire ; accepté, rien ne s’écrit, ni table ni journal d’audit ; une saisie forgée est refusée (défaut 3)', async () => {
+  const plateau = await ouvrirUnePage({ session: 'P@societe' });
+  const { uuids } = plateau;
+  const photo = plateau.photo();
+  const acceptee = await plateau.appeler('transmission.verifier', { compte: uuids.adminTousA, mot_de_passe: motDePasse('pA') });
+  verifierLaReponse(plateau, acceptee, 'permis', null);
+  assert.equal(acceptee.confirmation, null, 'aucune confirmation : l’écran annonce le lien envoyé');
+  assert.equal(plateau.photo(), photo, 'accepté, rien ne s’écrit');
+  /* Refusé : le mot de passe d'un autre compte, un mot de passe faux, vide, absent, d'un autre type ; rien ne s'écrit. */
+  for (const faux of [motDePasse('adminTousA'), motDePasse('pB'), `${motDePasse('pA')} `, '', undefined, null, 12345678, [motDePasse('pA')]]) {
+    const donnees = { compte: uuids.adminTousA };
+    if (faux !== undefined) {
+      donnees.mot_de_passe = faux;
+    }
+    const refusee = await plateau.appeler('transmission.verifier', donnees);
+    verifierLaReponse(plateau, refusee, 'refus.mot_de_passe.incorrect', photo);
+    assert.equal(plateau.texte(refusee.refus), 'Le mot de passe est incorrect.');
+  }
+  /* Le compte visé se contrôle avant le mot de passe : un vendeur, avec un mot de passe faux, n'est pas un administrateur. */
+  verifierLaReponse(plateau, await plateau.appeler('transmission.verifier', { compte: uuids.vendA1, mot_de_passe: 'faux' }), 'refus.administrateurs.pas_un_administrateur', photo);
+  /* Une saisie forgée : un champ que le geste ne déclare pas. */
+  await verifierLaSaisieForgee(plateau, 'transmission.verifier', { compte: uuids.adminTousA, mot_de_passe: motDePasse('pA'), email: 'nouvelle@exemple.fr' }, /champ inconnu : email/u);
+  await verifierLaSaisieForgee(plateau, 'transmission.verifier', { compte: uuids.adminTousA, mot_de_passe: motDePasse('pA'), etablissement: uuids.A1 }, /champ inconnu : etablissement/u);
+});
+
+/** La portée d'un administrateur : l'accès à tous, et les uuid de ses établissements, triés. */
+function porteeDuCompte(plateau, compte) {
+  const lignes = lire(plateau, 'affectations', (ligne) => ligne.user_id === plateau.ids[compte]);
+  return {
+    tous: lignes.some((ligne) => ligne.etablissement_id === null),
+    etablissements: lignes.filter((ligne) => ligne.etablissement_id !== null).map((ligne) => un(plateau, 'etablissements', ligne.etablissement_id).uuid).sort(),
+  };
+}
+
+test('administrateur.portee : la portée lue à l’ouverture de la fenêtre, changée depuis dans un autre onglet, est refusée sans rien écrire ; la même portée est acceptée (défaut 7)', async () => {
+  const plateau = await ouvrirUnePage({ session: 'P@societe' });
+  const { uuids } = plateau;
+  const REFUS = 'refus.autorisations.changees_depuis_l_ouverture';
+  const TEXTE = 'Ces autorisations ont changé depuis l’ouverture de la fenêtre. Fermez-la et rouvrez-la pour voir leur état.';
+  const portee = (donnees) => plateau.appeler('administrateur.portee', { compte: uuids.adminSelA, ...donnees });
+
+  /* Le premier onglet lit la portée de l'administrateur d'une sélection (A1) ; le second y ajoute A2, avec la portée qu'il a lue. */
+  const lue = porteeDuCompte(plateau, 'adminSelA');
+  assert.deepEqual(lue, { tous: false, etablissements: [uuids.A1] });
+  verifierLaReponse(plateau, await portee({ tous: false, etablissements: [uuids.A1, uuids.A2], tous_lu: false, etablissements_lus: [uuids.A1] }), 'permis', null);
+  const depuis = porteeDuCompte(plateau, 'adminSelA');
+  assert.deepEqual(depuis, { tous: false, etablissements: [uuids.A1, uuids.A2].sort() });
+  /* Le premier onglet enregistre ensuite avec la portée qu'il avait lue : refusé, sans rien écrire. De même l'accès à tous
+     lu à tort, un établissement en moins ou de trop, et un établissement d'une autre société (le même refus, qui ne dit
+     rien d'elle) ; la portée lue se compare avant la portée voulue, même vide. */
+  for (const [tousLu, lus, voulue] of [
+    [false, [uuids.A1], { tous: false, etablissements: [uuids.A1] }],
+    [true, [], { tous: false, etablissements: [uuids.A1] }],
+    [true, [uuids.A1, uuids.A2], { tous: true }],
+    [false, [uuids.A2], { tous: true }],
+    [false, [uuids.A1, uuids.A2, uuids.B1], { tous: false, etablissements: [uuids.A1] }],
+    [false, [uuids.A1], { tous: false, etablissements: [] }],
+  ]) {
+    const photo = plateau.photo();
+    const perimee = await portee({ ...voulue, tous_lu: tousLu, etablissements_lus: lus });
+    verifierLaReponse(plateau, perimee, REFUS, photo);
+    assert.equal(plateau.texte(perimee.refus), TEXTE);
+  }
+  assert.deepEqual(porteeDuCompte(plateau, 'adminSelA'), depuis, 'l’établissement ajouté dans l’autre onglet n’est pas retiré');
+  /* La même portée, dans un autre ordre et avec un doublon : le même ensemble, accepté ; l'administrateur a alors accès à tous. */
+  verifierLaReponse(plateau, await portee({ tous: true, tous_lu: false, etablissements_lus: [...depuis.etablissements].reverse().concat(depuis.etablissements[0]) }), 'permis', null);
+  assert.deepEqual(porteeDuCompte(plateau, 'adminSelA'), { tous: true, etablissements: [] });
+  /* Depuis l'accès à tous : la sélection lue d'avant est refusée, l'accès à tous lu est accepté. */
+  const photoTous = plateau.photo();
+  verifierLaReponse(plateau, await portee({ tous: false, etablissements: [uuids.A2], tous_lu: false, etablissements_lus: depuis.etablissements }), REFUS, photoTous);
+  verifierLaReponse(plateau, await portee({ tous: false, etablissements: [uuids.A2], tous_lu: true, etablissements_lus: [] }), 'permis', null);
+  assert.deepEqual(porteeDuCompte(plateau, 'adminSelA'), { tous: false, etablissements: [uuids.A2] });
+  /* Sans portée lue (une demande qui ne vient pas d'une fenêtre), le geste reste celui d'avant. */
+  verifierLaReponse(plateau, await portee({ tous: false, etablissements: [uuids.A1] }), 'permis', null);
+  assert.deepEqual(porteeDuCompte(plateau, 'adminSelA'), lue);
+  /* Une portée lue qui n'a pas sa forme, ou dont une moitié manque : une saisie forgée. */
+  await verifierLaSaisieForgee(plateau, 'administrateur.portee', { compte: uuids.adminSelA, tous: true, tous_lu: 'non', etablissements_lus: [uuids.A1] }, /tous_lu est un booléen/u);
+  await verifierLaSaisieForgee(plateau, 'administrateur.portee', { compte: uuids.adminSelA, tous: true, tous_lu: false, etablissements_lus: uuids.A1 }, /etablissements_lus est une liste de textes/u);
+  await verifierLaSaisieForgee(plateau, 'administrateur.portee', { compte: uuids.adminSelA, tous: true, tous_lu: false }, /etablissements_lus est une liste de textes/u);
+  await verifierLaSaisieForgee(plateau, 'administrateur.portee', { compte: uuids.adminSelA, tous: true, etablissements_lus: [uuids.A1] }, /tous_lu est un booléen/u);
 });
 
 test('chaque clé refus.* du catalogue est atteinte, ou défensive et fermée avant elle', async () => {

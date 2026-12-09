@@ -858,23 +858,73 @@
     return etat;
   }
 
+  /**
+   * La garde de « Annuler la nomination » (le geste et la carte de l'« À faire » de la société) : ni soi ni le
+   * propriétaire ; une nomination en attente ; le propriétaire, ou l'administrateur qui l'a faite ; un établissement
+   * ouvert. Rend l'état du compte et son établissement.
+   */
+  function gardeDeLAnnulation(tx, outils, cible) {
+    const auteur = outils.moi;
+    exigerNiSoiNiLeProprietaire(auteur, cible);
+    const etat = nominationEnAttente(tx, cible);
+    if (auteur.role_societe !== 'proprietaire' && etat.affectation.nomme_par !== auteur.id) {
+      throw new RefusAutorisation({ autorisation: 'proprietaire' });
+    }
+    const etablissement = tx.un('etablissements', etat.etablissementId);
+    verifierEtablissementOuvert(etablissement, 'refus.comptes.etablissement_ferme');
+    return { etat, etablissement };
+  }
+
+  /** La garde de « Garder » (le geste et la carte de l'« À faire ») : ni soi ni le propriétaire ; le propriétaire seul ; une nomination en attente. */
+  function gardeDuMaintien(tx, outils, cible) {
+    const auteur = outils.moi;
+    exigerNiSoiNiLeProprietaire(auteur, cible);
+    exigerLeProprietaire(auteur);
+    return nominationEnAttente(tx, cible);
+  }
+
+  /** Les champs de la nomination lue par la carte de l'« À faire » (nomination_lue). */
+  const CHAMPS_DE_LA_NOMINATION_LUE = Object.freeze(['nomme_par', 'role_avant', 'autorisations_avant']);
+
+  /**
+   * La nomination que la carte de l'« À faire » a lue à son affichage, quand l'écran l'envoie (nomination_lue) : l'uuid
+   * de l'administrateur qui l'a faite, le rôle et les cases d'avant (ceux que la carte annonce rendre). Une autre
+   * nomination depuis (annulée puis refaite par un autre administrateur, ou sur d'autres cases d'avant) :
+   * refus.comptes.nomination_changee, avant toute écriture ; une saisie d'une autre forme est une erreur de structure.
+   */
+  function exigerLaNominationLue(tx, etat, lue) {
+    if (lue === undefined) {
+      return;
+    }
+    if (lue === null || typeof lue !== 'object' || Array.isArray(lue)) {
+      throw new ErreurTechnique('saisie : nomination_lue est un objet', { motif: 'saisie' });
+    }
+    refuserLesChampsNonDeclares(lue, CHAMPS_DE_LA_NOMINATION_LUE);
+    if (typeof lue.nomme_par !== 'string' || typeof lue.role_avant !== 'string') {
+      throw new ErreurTechnique('saisie : nomination_lue.nomme_par et nomination_lue.role_avant sont des textes', { motif: 'saisie' });
+    }
+    const casesLues = O.listeDeTextes(lue.autorisations_avant, 'nomination_lue.autorisations_avant');
+    const avant = etat.affectation.avant_la_nomination;
+    const casesAvant = [...new Set(avant.autorisations)].sort();
+    if (lue.nomme_par !== O.uuidDe(tx, 'users', etat.affectation.nomme_par) || lue.role_avant !== avant.role
+      || casesLues.length !== casesAvant.length || casesLues.some((cle, rang) => cle !== casesAvant[rang])) {
+      throw O.refus('refus.comptes.nomination_changee');
+    }
+  }
+
   GESTES.declarer('compte.annuler_nomination', {
     espace: ['societe', 'etablissement'],
     autorisation: null,
     jeton: null,
     /* Le propriétaire annule en un clic la nomination faite par un administrateur ; l'administrateur annule la sienne
        faite par erreur. Le compte retrouve son rôle et ses cases d'avant, seulement dans un établissement ouvert : l'équipe
-       d'un établissement fermé ne change plus (affectations_dans_un_etablissement_ouvert). */
+       d'un établissement fermé ne change plus (affectations_dans_un_etablissement_ouvert). La carte de l'« À faire »
+       envoie la nomination qu'elle a lue (exigerLaNominationLue). */
     action(tx, donnees, session, outils) {
       const auteur = outils.moi;
       const cible = compteVise(outils, donnees);
-      exigerNiSoiNiLeProprietaire(auteur, cible);
-      const etat = nominationEnAttente(tx, cible);
-      if (auteur.role_societe !== 'proprietaire' && etat.affectation.nomme_par !== auteur.id) {
-        throw new RefusAutorisation({ autorisation: 'proprietaire' });
-      }
-      const etablissement = tx.un('etablissements', etat.etablissementId);
-      verifierEtablissementOuvert(etablissement, 'refus.comptes.etablissement_ferme');
+      const { etat, etablissement } = gardeDeLAnnulation(tx, outils, cible);
+      exigerLaNominationLue(tx, etat, donnees.nomination_lue);
       const avant = etat.affectation.avant_la_nomination;
       supprimerLesCases(tx, etat.affectation.id);
       const nommeAvant = avant.nomme_par === null ? null : O.ligneParUuid(tx, 'users', avant.nomme_par);
@@ -893,13 +943,13 @@
     espace: ['societe', 'etablissement'],
     autorisation: null,
     jeton: null,
-    /* Le propriétaire garde la nomination faite par un administrateur : elle quitte l'« À faire ». */
+    /* Le propriétaire garde la nomination faite par un administrateur : elle quitte l'« À faire ». La carte de
+       l'« À faire » envoie la nomination qu'elle a lue (exigerLaNominationLue). */
     action(tx, donnees, session, outils) {
       const auteur = outils.moi;
       const cible = compteVise(outils, donnees);
-      exigerNiSoiNiLeProprietaire(auteur, cible);
-      exigerLeProprietaire(auteur);
-      const etat = nominationEnAttente(tx, cible);
+      const etat = gardeDuMaintien(tx, outils, cible);
+      exigerLaNominationLue(tx, etat, donnees.nomination_lue);
       tx.modifier('affectations', etat.affectation.id, { avant_la_nomination: null, updated_at: tx.maintenant() });
       O.auditer(tx, {
         societeId: cible.societe_id, etablissementId: etat.etablissementId, categorie: 'acces', action: 'nomination_gardee', auteur, cibleType: 'users', cibleId: cible.id,
@@ -1080,6 +1130,23 @@
     return { tous: false, etablissements: ids };
   }
 
+  /**
+   * La portée qu'une fenêtre a lue à son ouverture, quand l'écran l'envoie (tous_lu et etablissements_lus, ensemble) :
+   * la même que la portée d'aujourd'hui (l'accès à tous, et les établissements comme ensemble d'uuid), sinon le refus
+   * refus.autorisations.changees_depuis_l_ouverture, avant toute écriture, comme les cases lues (exigerLEtatLu).
+   */
+  function exigerLaPorteeLue(tx, donnees, avant) {
+    if (donnees.tous_lu === undefined && donnees.etablissements_lus === undefined) {
+      return;
+    }
+    const tousLu = O.booleen(donnees.tous_lu, 'tous_lu');
+    const lus = O.listeDeTextes(donnees.etablissements_lus, 'etablissements_lus');
+    const actuels = avant.etablissements.map((etablissementId) => tx.un('etablissements', etablissementId).uuid).sort();
+    if (tousLu !== avant.tous || lus.length !== actuels.length || lus.some((uuid, rang) => uuid !== actuels[rang])) {
+      throw O.refus('refus.autorisations.changees_depuis_l_ouverture');
+    }
+  }
+
   /** La portée telle que le journal d'audit l'écrit : « tous », ou les uuid des établissements, jamais leurs id. */
   function decrireLaPortee(tx, portee) {
     return portee.tous ? 'tous' : portee.etablissements.map((etablissementId) => tx.un('etablissements', etablissementId).uuid).sort();
@@ -1213,7 +1280,9 @@
     autorisation: null,
     jeton: null,
     /* Le propriétaire change l'accès d'un administrateur : les affectations retirées partent avec leurs cases, les
-       nouvelles reçoivent le modèle de l'administrateur ; sans l'accès à tous, les paramètres de la société partent. */
+       nouvelles reçoivent le modèle de l'administrateur ; sans l'accès à tous, les paramètres de la société partent.
+       La fenêtre « Modifier la portée et les autorisations de société » envoie aussi la portée lue à son ouverture
+       (tous_lu, etablissements_lus : les uuid des établissements lus) : changée depuis, rien ne s'écrit (défaut 7). */
     action(tx, donnees, session, outils) {
       const auteur = outils.moi;
       exigerLeProprietaire(auteur);
@@ -1222,9 +1291,10 @@
       if (cible.role_societe !== 'administrateur') {
         throw O.refus('refus.administrateurs.pas_un_administrateur');
       }
-      const portee = porteeSaisie(tx, outils, donnees);
       const actuelles = C.affectationsDe(tx, cible);
       const avant = { tous: actuelles.some((ligne) => ligne.etablissement_id === null), etablissements: actuelles.map((ligne) => ligne.etablissement_id).filter((id) => id !== null).sort((a, b) => a - b) };
+      exigerLaPorteeLue(tx, donnees, avant);
+      const portee = porteeSaisie(tx, outils, donnees);
       const gardees = portee.tous === avant.tous ? actuelles.filter((ligne) => portee.tous || portee.etablissements.includes(ligne.etablissement_id)) : [];
       actuelles.filter((ligne) => !gardees.includes(ligne)).forEach((ligne) => {
         supprimerLesCases(tx, ligne.id);
@@ -1244,6 +1314,36 @@
       return { type: 'users', id: cible.id };
     },
     confirmation: () => ({ cle_message: 'confirmation.administrateur.portee', parametres: {} }),
+  });
+
+  /**
+   * Les champs que « Transmettre la propriété » envoie : le compte de l'administrateur et le mot de passe redonné. Toute
+   * autre saisie est refusée en erreur de structure.
+   */
+  const CHAMPS_DE_LA_TRANSMISSION = Object.freeze(['compte', 'mot_de_passe']);
+
+  GESTES.declarer('transmission.verifier', {
+    espace: ['societe'],
+    autorisation: null,
+    jeton: null,
+    /* « Transmettre la propriété », en attendant le geste du module 2 (transmission.proposer, qui le remplace) : le
+       serveur vérifie le mot de passe redonné du propriétaire (exigerLeMotDePasse, comme les autres gestes du module 1
+       qui le redemandent), et que le compte visé est un autre administrateur de sa société ; il n'écrit rien. Les autres
+       conditions de la transmission restent celles de l'écran (refusDeLaTransmissionM1) ; la maquette ne vérifie ni
+       l'adresse des propriétaires des autres sociétés, ni que les caisses personnelles du propriétaire sont fermées :
+       transmission.proposer les vérifie au module 2 (cahier/6, « Démonstration seule »). */
+    action(tx, donnees, session, outils) {
+      const auteur = outils.moi;
+      exigerLeProprietaire(auteur);
+      refuserLesChampsNonDeclares(donnees, CHAMPS_DE_LA_TRANSMISSION);
+      const cible = compteVise(outils, donnees);
+      exigerNiSoiNiLeProprietaire(auteur, cible);
+      if (cible.role_societe !== 'administrateur') {
+        throw O.refus('refus.administrateurs.pas_un_administrateur');
+      }
+      O.exigerLeMotDePasse(auteur, donnees.mot_de_passe);
+      return { type: 'users', id: cible.id };
+    },
   });
 
   /* ---------- Établissements ---------- */
@@ -1975,6 +2075,10 @@
         },
       }),
       'autorisations.cocher': Object.freeze({ geste: 'autorisations.cocher', garde: (tx, outils, cible, etablissement) => casesModifiables(tx, outils, cible, etablissement).length > 0 }),
+    }),
+    nomination: Object.freeze({
+      'compte.annuler_nomination': Object.freeze({ geste: 'compte.annuler_nomination', garde: (tx, outils, cible) => { gardeDeLAnnulation(tx, outils, cible); } }),
+      'compte.garder_nomination': Object.freeze({ geste: 'compte.garder_nomination', garde: (tx, outils, cible) => { gardeDuMaintien(tx, outils, cible); } }),
     }),
     etablissement: Object.freeze({
       'compte.creer.vendeur': Object.freeze({ geste: 'compte.creer', garde: creationDUnCompte('vendeur') }),

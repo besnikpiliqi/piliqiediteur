@@ -594,6 +594,52 @@ const fenetreSimple = o => {
 };
 A.m1nommer = affichage(ds => { const c = Lire.parUuid('users', ds.uuid); if (c === null) return ligneDisparueM1(); closePop(); fenetreSimple({ compte: c.uuid, etab: ds.etab, titre: 'Nommer responsable', sousTitre: c.name, ton: 'ok', icone: 'check', formulaire: 'm1nommer', bouton: 'Nommer responsable', champs: '<p class="fenetre__texte">Un responsable a toutes les autorisations de son établissement, sans case. Le propriétaire est prévenu de chaque nomination qu’un administrateur fait.</p>' }); });
 F.m1nommer = ecrit('compte.nommer_responsable', f => ({ donnees: { compte: fval(f, 'compte') }, alerte: 'alerte-fenetre', apres: () => closeModal() }));
+
+/* ------------------------------------------------------------------ « À faire » de la société : les nominations en attente */
+/**
+ * Les nominations d'un responsable par un administrateur qui attendent la décision du propriétaire (comptes-et-equipe.md :
+ * elle prend effet aussitôt et reste dans l'« À faire » de l'espace de la société jusqu'à ce qu'il la garde ou l'annule),
+ * lues dans la base (Lire) : une carte par affectation de responsable qui garde son état d'avant (avant_la_nomination),
+ * dans l'ordre de leur date. La carte n'est montrée qu'au compte que la garde de compte.garder_nomination laisse passer
+ * (Autorisations.gestesSurLaNomination, le propriétaire) ; « Annuler la nomination » suit la garde de
+ * compte.annuler_nomination (dans un établissement fermé, l'équipe ne change plus : la carte le dit, et seul « Garder »
+ * reste). La date est le jour de la nomination au calendrier du territoire de l'établissement (Calendrier.jour), absente
+ * pour un établissement sans territoire. Chaque bouton envoie la nomination lue (nomination_lue) : changée depuis, le
+ * serveur refuse sans rien écrire.
+ */
+function nominationsEnAttenteM1() {
+  const comptes = new Map(Lire.ici('users').map(u => [u.uuid, u])), etabs = new Map(Lire.ici('etablissements').map(e => [e.uuid, e]));
+  return Lire.ici('affectations')
+    .filter(a => a.role === 'responsable' && a.avant_la_nomination !== null && comptes.has(a.user) && etabs.has(a.etablissement))
+    .map(a => ({ a, c: comptes.get(a.user), e: etabs.get(a.etablissement), gestes: Autorisations.gestesSurLaNomination(a.user) }))
+    .filter(n => n.gestes.includes('compte.garder_nomination'))
+    .sort((x, y) => String(x.a.updated_at).localeCompare(String(y.a.updated_at)) || x.c.name.localeCompare(y.c.name, 'fr'))
+    .map(({ a, c, e, gestes }) => {
+      const par = a.nomme_par ? comptes.get(a.nomme_par) || null : null, avant = a.avant_la_nomination;
+      const jour = e.territoire ? Calendrier.jour(e, a.updated_at) : null;
+      const lue = { nomme_par: a.nomme_par, role_avant: avant.role, autorisations_avant: avant.autorisations };
+      const annulable = gestes.includes('compte.annuler_nomination');
+      const roleAvant = (ETIQUETTES_DE_ROLE[avant.role] || avant.role).toLowerCase();
+      return {
+        cle: 'nomination', u: 'orange', groupe: 'Équipe', compte: c.uuid,
+        phrase: c.name + ' a été nommé responsable de ' + e.nom + (par ? ' par ' + par.name : '') + (jour ? ' le ' + jourEnClair(jour) : '') + ' : la nomination a pris effet.',
+        precision: annulable
+          ? 'Gardez-la, ou annulez-la : ' + c.name + ' redevient ' + roleAvant + ', avec ses autorisations d’avant. Votre choix est inscrit au journal d’audit.'
+          : Messages.texte('refus.comptes.etablissement_ferme', {}) + ' Gardez la nomination : elle quitte l’« À faire ». Votre choix est inscrit au journal d’audit.',
+        boutons: (annulable ? fiBtn('Annuler la nomination', 'm1nomannuler', { uuid: c.uuid, lue }, { sz: 'sm', c: 'gray' }) : '') + fiBtn('Garder', 'm1nomgarder', { uuid: c.uuid, lue }, { sz: 'sm' }),
+      };
+    });
+}
+/* « Annuler la nomination » et « Garder » de la carte : le compte relu par son uuid avant d'agir, la nomination lue à
+   l'affichage envoyée avec lui ; acceptés, la carte quitte l'« À faire » au rendu qui suit, et le serveur inscrit le
+   geste au journal d'audit. */
+const nominationDeLaCarteM1 = () => ds => {
+  const c = Lire.parUuid('users', ds.uuid);
+  if (c === null) return ligneDisparueM1();
+  return { donnees: { compte: c.uuid, nomination_lue: JSON.parse(ds.lue) } };
+};
+A.m1nomannuler = ecrit('compte.annuler_nomination', nominationDeLaCarteM1());
+A.m1nomgarder = ecrit('compte.garder_nomination', nominationDeLaCarteM1());
 A.m1acces = affichage(ds => { const c = Lire.parUuid('users', ds.uuid); if (c === null) return ligneDisparueM1(); closePop(); fenetreSimple({ compte: c.uuid, etab: ds.etab, titre: 'Redonner l’accès', sousTitre: c.name, ton: 'ok', icone: 'uturn', formulaire: 'm1acces', bouton: 'Redonner l’accès', champs: `<fieldset class="choix-motif"><legend class="champ__libelle">La personne est</legend><label class="choix-motif__option"><input type="radio" name="present" value="1" checked><span>Présente : elle tape son nouveau mot de passe</span></label><label class="choix-motif__option"><input type="radio" name="present" value="0"><span>Absente : son mot de passe redevient son identifiant</span></label></fieldset><div class="champ" id="bloc-nouveau-mdp"><label class="champ__libelle" for="champ-nouveau-mdp">Nouveau mot de passe</label><input class="champ__saisie" id="champ-nouveau-mdp" name="nouveau_mdp" type="password" autocomplete="new-password"></div>` }); });
 CH.m1present = affichage(el => { const b = document.getElementById('bloc-nouveau-mdp'); if (b) b.hidden = el.value !== '1'; });
 ecouter(document, 'change', aiguillage(e => { if (e.target.name === 'present' && e.target.closest('#f-m1acces')) CH.m1present(e.target, e); }));
@@ -897,11 +943,13 @@ A.m1adminmod = affichage(ds => {
   const gardees = grille === null ? [] : Lire.ici('autorisations_affectations').filter(x => x.affectation === grille.uuid).map(x => x.autorisation);
   const cochees = new Set(Lire.ici('autorisations_societe').filter(x => x.user === c.uuid).map(x => x.autorisation));
   $('#modal').innerHTML = `<div class="voile voile--centre" data-a="m1fermerfenetre-fond"><section class="fenetre" role="dialog" aria-modal="true" aria-labelledby="titre-fenetre"><div class="fenetre__tete"><span class="fenetre__icone fenetre__icone--ok">${hi('users', 22)}</span><div class="fenetre__titres"><h2 class="fenetre__titre" id="titre-fenetre">Modifier la portée et les autorisations de société</h2><p class="fenetre__sous-titre">${esc(c.name)}</p></div></div>
-    <form data-f="m1adminportee" id="f-m1adminportee" novalidate><input type="hidden" name="compte" value="${c.uuid}">${accesDeLAdministrateur(c.name, tous, etabs, choisis)}${zoneDAlerte('alerte-portee')}<div class="fenetre__pied">${boutonM1('Enregistrer la portée', { ton: 'principal', submit: 1, form: 'f-m1adminportee' })}</div></form>
+    <form data-f="m1adminportee" id="f-m1adminportee" novalidate><input type="hidden" name="compte" value="${c.uuid}"><input type="hidden" name="tous_lu" value="${tous ? '1' : '0'}">${choisis.map(u => `<input type="hidden" name="etablissements_lus" value="${esc(u)}">`).join('')}${accesDeLAdministrateur(c.name, tous, etabs, choisis)}${zoneDAlerte('alerte-portee')}<div class="fenetre__pied">${boutonM1('Enregistrer la portée', { ton: 'principal', submit: 1, form: 'f-m1adminportee' })}</div></form>
     <form data-f="m1adminsociete" id="f-m1adminsociete" novalidate><input type="hidden" name="compte" value="${c.uuid}"><input type="hidden" name="etab" value="${grille === null || grille.etablissement === null ? '' : grille.etablissement}">${gardees.map(k => `<input type="hidden" name="autorisations_gardees" value="${esc(k)}">`).join('')}${[...cochees].map(k => `<input type="hidden" name="autorisations_societe_lues" value="${esc(k)}">`).join('')}
       <fieldset class="choix-motif"><legend class="champ__libelle">Autorisations de société</legend>${casesDeSocieteM1().map(l => `<label class="choix-motif__option"><input type="checkbox" name="societe" value="${esc(l.cle)}"${cochees.has(l.cle) ? ' checked' : ''}><span>${esc(l.libelle)}</span></label>`).join('')}</fieldset>${zoneDAlerte('alerte-societe')}<div class="fenetre__pied">${boutonM1('Annuler', { a: 'm1fermerfenetre' })}${boutonM1('Enregistrer les autorisations de société', { ton: 'principal', submit: 1, form: 'f-m1adminsociete' })}</div></form></section></div>`;
 });
-F.m1adminportee = ecrit('administrateur.portee', f => ({ donnees: { compte: fval(f, 'compte'), tous: fval(f, 'acces') === 'tous', etablissements: fall(f, 'etabs') }, alerte: 'alerte-portee', apres: () => closeModal() }));
+/* La portée lue à l'ouverture (tous_lu, etablissements_lus) part avec la portée voulue : changée depuis dans un autre
+   onglet, le serveur refuse sans rien écrire (défaut 7), comme pour les cases. */
+F.m1adminportee = ecrit('administrateur.portee', f => ({ donnees: { compte: fval(f, 'compte'), tous: fval(f, 'acces') === 'tous', etablissements: fall(f, 'etabs'), tous_lu: fval(f, 'tous_lu') === '1', etablissements_lus: fall(f, 'etablissements_lus') }, alerte: 'alerte-portee', apres: () => closeModal() }));
 /* Les cases de l'établissement de sa grille, gardées telles qu'elles ont été lues à l'ouverture, sont aussi l'état lu
    (autorisations_lues) ; les cases de société lues à l'ouverture vont dans autorisations_societe_lues (m9). */
 F.m1adminsociete = ecrit('autorisations.cocher', f => {
@@ -934,7 +982,8 @@ F.m1adminrole = ecrit('compte.modifier', f => {
 
 /* ------------------------------------------------------------------ les gestes qui attendent leur module (transition.<clé>)
    Transmettre la propriété, céder un établissement, indiquer l'établissement principal et changer de SIRET gardent leur
-   geste de transition d'aujourd'hui : le corps contrôle la saisie comme avant et garde son effet dans la page (S). */
+   geste de transition d'aujourd'hui : le corps contrôle la saisie comme avant et garde son effet dans la page (S).
+   La transmission fait d'abord vérifier le mot de passe redonné par le serveur (transmission.verifier, défaut 3). */
 A.m1transmettre = affichage(ds => {
   const c = Lire.parUuid('users', ds.uuid);
   if (c === null) return ligneDisparueM1();
@@ -942,16 +991,22 @@ A.m1transmettre = affichage(ds => {
   fenetreSimple({ compte: c.uuid, etab: '', titre: 'Transmettre la propriété', sousTitre: c.name, ton: 'attention', icone: 'users', formulaire: 'm1transmettre', bouton: 'Transmettre',
     champs: `<p class="fenetre__texte">Un lien, valable 24 heures, part à l’adresse que ${esc(c.name)} a renseignée dans son profil : la propriété ne passera que quand cette personne l’aura suivi, connectée à son compte, et vous pourrez annuler d’ici là. Elle deviendra alors le propriétaire de la société, avec son adresse pour adresse de connexion ; vous deviendrez administrateur, avec toutes les autorisations d’établissement sauf celles de vente et toutes celles de la société.</p><div class="champ"><label class="champ__libelle" for="champ-mdp-transmettre">Votre mot de passe</label><input class="champ__saisie" id="champ-mdp-transmettre" name="mdp" type="password" autocomplete="current-password"></div>` });
 });
-F.m1transmettre = ecrit('transition.mem', f => {
+/* « Transmettre » : l'écran contrôle d'abord les conditions qu'il lit (refusDeLaTransmissionM1) ; puis le serveur vérifie
+   le mot de passe redonné et le compte visé (transmission.verifier, qui n'écrit rien) ; refusé, l'alerte de la fenêtre
+   le dit et rien n'est gardé. Accepté, la transmission en attente est gardée dans la page (transition.mem) jusqu'au
+   geste du module 2 (transmission.proposer). */
+const enregistrerLaTransmissionM1 = ecrit('transition.mem', uuid => {
+  transitionsM1().transmissions[uuid] = TODAY;
+  closeModal();
+  render();
+  fiNotify('Un lien a été envoyé à l’adresse de cet administrateur : la propriété ne passera que quand il l’aura suivi.');
+});
+F.m1transmettre = ecrit('transmission.verifier', f => {
   const c = Lire.parUuid('users', fval(f, 'compte'));
   if (c === null) return ligneDisparueM1();
   const refus = refusDeLaTransmissionM1({ moi: qui(), societe: societeDeLaSessionM1(), compte: c, proprietaires: Lire.ici('users').filter(u => u.role_societe === 'proprietaire'), motDePasse: fval(f, 'mdp') });
   if (refus !== null) return montrerLAlerte('alerte-fenetre', refus);
-  transitionsM1().transmissions[c.uuid] = TODAY;
-  closeModal();
-  render();
-  fiNotify('Un lien a été envoyé à l’adresse de cet administrateur : la propriété ne passera que quand il l’aura suivi.');
-  return undefined;
+  return { donnees: { compte: c.uuid, mot_de_passe: fval(f, 'mdp') }, alerte: 'alerte-fenetre', apres: () => enregistrerLaTransmissionM1(c.uuid) };
 });
 const estPrincipalM1 = e => { const t = transitionsM1(); return t.principal === null ? e.est_etablissement_principal === true : t.principal === e.uuid; };
 const estCedeM1 = e => transitionsM1().cedes.includes(e.uuid);

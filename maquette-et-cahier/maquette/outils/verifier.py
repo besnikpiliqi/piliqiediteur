@@ -695,11 +695,13 @@ ECOUTEUR_EN_PROPRIETE = re.compile(r'\.\s*on(?:click|dblclick|change|input|submi
 # gestionnaire marqué) sont permis (M4 de la revue). La balise : « < », son nom, puis un blanc, « / » ou « > » (une
 # comparaison « i<n) » n'en est pas une) ; ses attributs vont jusqu'au « > » qui la ferme, une expression ${…} du gabarit
 # comprise, même quand elle contient un « > » (m3 de la revue) ; l'attribut on… a sa valeur entre guillemets ou sans
-# guillemets, en minuscules ou en majuscules, comme HTML les accepte.
+# guillemets, en minuscules ou en majuscules, comme HTML les accepte. Avant lui : un blanc, « / » (<svg/onload=…>) ou une
+# valeur entre guillemets qui vient de se fermer (title="x"onclick=…), que HTML lit comme deux attributs (défaut 6 de la
+# relecture de la correction 4) ; « on…= » dans une valeur (data-y="onglet=1") n'est pas un attribut.
 ECOUTEUR_EN_LIGNE = re.compile(
     r'<[a-z][a-z0-9-]*(?=[\s/>])'
     r'(?:[^<>`$]|\$(?!\{)|\$\{(?:[^{}]|\{[^{}]*\})*\})*?'
-    r'\s(on[a-z]{3,})\s*=\s*(?:["\']|[^\s"\'=<>`]+)',
+    r'(?:\s|/|=\s*"[^"]*"|=\s*\'[^\']*\')(on[a-z]{3,})\s*=\s*(?:["\']|[^\s"\'=<>`]+)',
     re.IGNORECASE)
 
 

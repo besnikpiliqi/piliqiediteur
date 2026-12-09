@@ -337,6 +337,60 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
     t.expect(r.ecarts.length === 0, 'lmarchand, équipe dans son panneau : chaque carte avec les gestes proposés (' + r.ecarts.join(' | ') + ')');
   });
 
+  await t.step('le panneau de Fort-de-France ouvert par espace.ouvrir (C. Ferrand, propriétaire ; L. Ferrand, administratrice de Lyon et de Fort-de-France) : la route d’un autre établissement, de sa portée ou non, et celle d’un établissement absent donnent « Page introuvable. », avec le menu de Fort-de-France et aucun lien de la société', async () => {
+    /** Affiche une route sans reconnecter le compte (t.aller rouvrirait l'espace de la société). */
+    const afficher = route => page.evaluate(r => { S.route[qui().cle] = r; S.tourOpen = false; closeModal(); closePop(); render(); }, route).then(() => t.attendre());
+    /** Ce que montrent la page, le menu latéral et la barre du haut. */
+    const etatDeLaPage = () => page.evaluate(() => {
+      const liens = [...document.querySelectorAll('#side [data-r]')].map(b => JSON.parse(b.dataset.r));
+      return {
+        introuvable: !!document.querySelector('main [data-page="introuvable"]'),
+        page: document.querySelector('main').innerHTML,
+        texte: document.querySelector('main').innerText.replace(/\s+/g, ' ').trim(),
+        menu: document.querySelector('#side').innerHTML,
+        liens: liens.map(x => JSON.stringify(x)),
+        liensDeLaSociete: liens.filter(x => x.v !== 'm').length,
+        autresEtablissements: [...new Set(liens.filter(x => x.v === 'm' && x.g !== 'FDF').map(x => x.g))],
+        cote: document.querySelector('#side').innerText.replace(/\s+/g, ' ').trim(),
+        barre: document.querySelector('.top').innerText.replace(/\s+/g, ' ').trim(),
+        contexte: document.querySelector('.top .bctx').innerText,
+      };
+    });
+    const nomme = (textes, texte) => textes.filter(x => new RegExp('(^|[^\\p{L}\\d])' + x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '($|[^\\p{L}\\d])', 'u').test(texte));
+    await t.aller('cferrand', { v: 'acc' });
+    const portee = await page.evaluate(async () => {
+      const ferrand = Lire.ici('users').find(u => u.name === 'L. Ferrand'), uuids = Lire.ici('etablissements').filter(e => e.code === 'FDF' || e.code === 'LYO').map(e => e.uuid);
+      const r = await serveur('administrateur.portee', { compte: ferrand.uuid, tous: false, etablissements: uuids });
+      return r.ok ? 'ok' : r.refus.cle_message;
+    });
+    t.expect(portee === 'ok', 'C. Ferrand donne à L. Ferrand Lyon et Fort-de-France (' + portee + ')');
+    for (const cle of ['cferrand', 'lferrand']) {
+      await t.aller(cle, { v: 'acc' });
+      const lus = await page.evaluate(() => Lire.ici('etablissements').map(e => e.code).sort());
+      t.expect(lus.includes('LYO') && lus.includes('FDF') && (cle === 'cferrand') === lus.includes('MAR'), cle + ' : Lyon est dans sa portée, Marseille ' + (cle === 'cferrand' ? 'aussi' : 'n’y est pas') + ' (' + lus.join(', ') + ')');
+      const fdf = await t.uuidDe('FDF');
+      const autres = await page.evaluate(() => __piliqi.lire('etablissements').filter(e => e.code !== 'FDF').flatMap(e => [e.nom, e.code]));
+      const ouvert = await page.evaluate(async uuid => { const r = await serveur('espace.ouvrir', { espace: 'etablissement', etablissement: uuid }); return r.ok ? Session.courante().espace : r.refus.cle_message; }, fdf);
+      t.expect(ouvert === 'etablissement', cle + ' : espace.ouvrir ouvre le panneau de Fort-de-France (' + ouvert + ')');
+      await afficher({ v: 'm', g: 'FDF', t: 'dash' });
+      const reference = await etatDeLaPage();
+      t.expect(!reference.introuvable && reference.liens.length > 0 && reference.liensDeLaSociete === 0 && reference.autresEtablissements.length === 0, cle + ' : sur la route de Fort-de-France, le menu de Fort-de-France (' + reference.liens.length + ' liens)');
+      await afficher({ v: 'm', g: 'ZZZ', t: 'dash' });
+      const absent = await etatDeLaPage();
+      for (const route of [{ v: 'm', g: 'LYO', t: 'dash' }, { v: 'm', g: 'LYO', t: 'equipe' }, { v: 'm', g: 'MAR', t: 'dash' }, { v: 'm', g: 'MAR', t: 'equipe' }, { v: 'm', g: 'ZZZ', t: 'dash' }, { v: 'm', g: 'ZZZ', t: 'equipe' }]) {
+        await t.remettre();
+        await afficher(route);
+        const etat = await etatDeLaPage();
+        const appels = await page.evaluate(() => __piliqi.compteur.lire().length);
+        const nommes = nomme(autres, etat.cote + ' ' + etat.barre + ' ' + etat.texte);
+        t.expect(etat.introuvable && etat.texte === 'Page introuvable.' && etat.page === absent.page, cle + ', ' + JSON.stringify(route) + ' dans le panneau de Fort-de-France : « Page introuvable. », la même page que pour un établissement absent (' + etat.texte.slice(0, 80) + ')');
+        t.expect(etat.liensDeLaSociete === 0 && etat.autresEtablissements.length === 0 && JSON.stringify(etat.liens) === JSON.stringify(reference.liens) && etat.menu === reference.menu, cle + ', ' + JSON.stringify(route) + ' : le menu est celui de Fort-de-France, sans aucun lien de la société (' + etat.liensDeLaSociete + ' liens de la société ; ' + JSON.stringify(etat.autresEtablissements) + ' ; ' + etat.cote.slice(0, 120) + ')');
+        t.expect(nommes.length === 0 && etat.contexte === 'Établissement' && !/établissements/.test(etat.cote + ' ' + etat.barre), cle + ', ' + JSON.stringify(route) + ' : ni le menu, ni la barre du haut, ni la page ne nomment un autre établissement ou ne disent « établissements » (' + JSON.stringify(nommes) + ' ; ' + etat.contexte + ')');
+        t.expect(appels === 0, cle + ', ' + JSON.stringify(route) + ' : l’affichage n’appelle pas le serveur (' + appels + ')');
+      }
+    }
+  });
+
   t.bilan(); await t.fermer();
   process.exit(t.erreurs.length ? 1 : 0);
 })();

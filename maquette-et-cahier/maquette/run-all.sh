@@ -22,7 +22,7 @@ TESTS_EN_NAVIGATEUR=(
   livre dash etab-routes etab-mobile cab-liens cab-compta retour bulle listes vente-form flows hidden-actions-800
   hidden-actions-1280 debord occasion marques etablissements comptes gestes-montres qui-regarde auts isolation-des-panneaux
   publique contraste fenetres-fixes choix-en-lignes pages-de-refus administrateur m1-mobile dec-visible
-  fenetres-clavier affichage-zero-appel deux-onglets persistance
+  fenetres-clavier affichage-zero-appel deux-onglets persistance nomination
 )
 ECHECS=()
 

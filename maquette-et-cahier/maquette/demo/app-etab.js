@@ -240,9 +240,16 @@ function etablissementLuIci(d, g) {
   const ici = typeof g === 'string' ? Lire.ici('etablissements').find(e => e.code === g) : undefined;
   return ici !== undefined && (ETABS[d] || []).some(m => m[0] === g) ? ici : null;
 }
-/** La barre d'un panneau d'établissement hors de la portée : celle de l'espace du compte, sans rien de l'établissement demandé. */
+/**
+ * La barre d'un panneau d'établissement hors de la portée : celle de l'espace du compte, sans rien de l'établissement
+ * demandé. Dans le panneau d'un établissement (dansLePanneauDUnEtablissement), avant tout test du rôle : le menu de
+ * l'établissement de la session, jamais celui de la société, sur la route d'un autre établissement comme sur celle d'un
+ * établissement absent ; aucun menu quand celui de la session n'est pas lu ici (le menu de son établissement
+ * rappellerait alors cette fonction).
+ */
 function barreHorsDeLaPortee(r) {
   const p = qui();
+  if (dansLePanneauDUnEtablissement()) return etablissementLuIci(p.d, p.etabCode) === null ? '' : menuDuPanneauDeLaSession();
   if (['prop', 'admin', 'adminp'].includes(p.role)) return sideSoc(r);
   const sien = Lire.ici('etablissements').find(e => (ETABS[p.d] || []).some(m => m[0] === e.code));
   return sien === undefined ? '' : sideEtab({ v: 'm', g: sien.code });

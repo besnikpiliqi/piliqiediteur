@@ -116,9 +116,10 @@ function chosesAFaireDeLaSociete(d) {
   const renv = rows.filter(x => x.st === 'renv').length, aval = rows.filter(x => ['av', 'sc'].includes(x.st)), sc0 = aval.filter(x => x.st === 'sc').length;
   if (A_.valide && aval.length) out.push({ cle: 'charges_a_valider', u: 'orange', groupe: 'Charges', phrase: (aval.length > 1 ? aval.length + ' charges à valider' : '1 charge à valider') + (sc0 ? ', ' + (sc0 > 1 ? 'dont ' + sc0 + ' pièces sans chiffres à saisir' : 'dont 1 pièce sans chiffres à saisir') : '') + ' : leur TVA déductible ne compte qu’en estimation tant qu’elles ne le sont pas.', bouton: 'Valider', r: { v: 'fin', t: 'charges' }, vue: 'a_valider' });
   if (renv) out.push({ cle: 'charges_renvoyees', u: 'rouge', groupe: 'Charges', phrase: (renv > 1 ? renv + ' charges renvoyées par votre comptable' : '1 charge renvoyée par votre comptable') + ' : corrigez ou remplacez sa pièce, elle repassera « à valider ».', bouton: 'Corriger', r: { v: 'fin', t: 'charges' }, vue: 'renvoyees' });
-  /* Équipe : les nominations d'un administrateur, les mots de passe encore égaux à l'identifiant, pour le propriétaire */
+  /* Équipe : les nominations d'un administrateur, lues dans la base, à qui peut les garder (nominationsEnAttenteM1,
+     app-m1.js) ; les mots de passe encore égaux à l'identifiant, pour le propriétaire */
+  nominationsEnAttenteM1().forEach(n => out.push(n));
   if (prop) {
-    membres(d).filter(m => m.nomPar && !m.nomGardee && m.st !== 'retire').forEach(m => out.push({ cle: 'nomination', u: 'orange', groupe: 'Équipe', phrase: m.n + ' a été nommé responsable de ' + etabLab(d, m.mg) + ' par ' + m.nomPar + ' : gardez ou annulez cette nomination.', bouton: 'Garder ou annuler', r: { v: 'soc', t: 'roles', x: m.id } }));
     const n = membres(d).filter(m => m.mdpId && m.st === 'actif').length;
     if (n) out.push({ cle: 'mots_de_passe', u: 'gris', groupe: 'Équipe', phrase: (n > 1 ? n + ' comptes ont encore leur identifiant pour mot de passe' : '1 compte a encore son identifiant pour mot de passe') + ' : il n’ouvre son compte que depuis un poste reconnu de l’établissement.', bouton: 'Voir', r: { v: 'soc', t: 'roles' }, gris: 1 });
   }
@@ -141,8 +142,8 @@ function sectionAFaire(d) {
   if (!L.length) return '';
   return fiSec(`${hi('clipboard', 24)} À faire`, `<ul class="pg-afaire">${L.map(c => {
     const [lab, col] = URGENCE[c.u];
-    const bouton = c.r ? fiBtn(esc(c.bouton), 'afgo', { r: JSON.stringify(c.r), vue: c.vue || '' }, { sz: 'sm', c: c.gris ? 'gray' : '' }) : c.a ? fiBtn(esc(c.bouton), c.a, {}, { sz: 'sm', c: c.gris ? 'gray' : '' }) : `<span class="pg-gris">${esc(c.bouton)}</span>`;
-    return `<li data-a-faire="${c.cle}"><div class="t"><div class="hd">${fiBadge(lab, col)}<span class="gr">${esc(c.groupe)}</span></div><p class="ph">${esc(c.phrase)}</p>${c.precision ? `<p class="pr">${esc(c.precision)}</p>` : ''}</div>${bouton}</li>`;
+    const bouton = c.boutons ? `<div class="pg-afaire__gestes">${c.boutons}</div>` : c.r ? fiBtn(esc(c.bouton), 'afgo', { r: JSON.stringify(c.r), vue: c.vue || '' }, { sz: 'sm', c: c.gris ? 'gray' : '' }) : c.a ? fiBtn(esc(c.bouton), c.a, {}, { sz: 'sm', c: c.gris ? 'gray' : '' }) : `<span class="pg-gris">${esc(c.bouton)}</span>`;
+    return `<li data-a-faire="${c.cle}"${c.compte ? ` data-compte="${c.compte}"` : ''}><div class="t"><div class="hd">${fiBadge(lab, col)}<span class="gr">${esc(c.groupe)}</span></div><p class="ph">${esc(c.phrase)}</p>${c.precision ? `<p class="pr">${esc(c.precision)}</p>` : ''}</div>${bouton}</li>`;
   }).join('')}</ul>`, { cls: 'pg-sec-ic' });
 }
 

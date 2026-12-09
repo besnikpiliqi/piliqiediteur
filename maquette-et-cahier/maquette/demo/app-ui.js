@@ -216,8 +216,9 @@ function closeModal() { $('#modal').innerHTML = ''; }
    fenetreDeMotDePasse, la fenêtre des droits…) : à son ouverture, le focus va au premier champ, sinon au premier bouton ;
    Tab et Maj+Tab tournent dans la fenêtre sans en sortir ; Échap la ferme par son bouton « Annuler » ou « Fermer », sauf
    pendant l'envoi d'un geste (la demande en cours se termine d'abord) ; à sa fermeture, le focus revient au bouton qui l'a
-   ouverte, ou, quand celui-ci n'existe plus (la page s'est affichée de nouveau), au titre de la page. */
-const FOCALISABLES_D_UNE_FENETRE = 'a[href], button:not([disabled]), input:not([type="hidden"]):not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
+   ouverte, ou, quand celui-ci n'existe plus (la page s'est affichée de nouveau), au titre de la page. Le résumé d'un
+   « details » (son premier enfant « summary », comme la bulle « i ») est un arrêt : il s'ouvre et se ferme par Entrée. */
+const FOCALISABLES_D_UNE_FENETRE = 'a[href], button:not([disabled]), input:not([type="hidden"]):not([disabled]), select:not([disabled]), textarea:not([disabled]), details > summary:first-of-type, [tabindex]:not([tabindex="-1"])';
 const CHAMPS_D_UNE_FENETRE = 'input:not([type="hidden"]):not([type="checkbox"]):not([type="radio"]):not([type="file"]):not([disabled]), select:not([disabled]), textarea:not([disabled])';
 let dernierFocusHorsDeLaFenetre = null;
 let fenetreActive = false;

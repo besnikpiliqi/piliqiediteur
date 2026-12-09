@@ -69,6 +69,7 @@
   "refus.comptes.meme_role": "Ce compte a déjà ce rôle.",
   "refus.comptes.ni_soi_ni_le_proprietaire": "Ce geste ne vise ni votre propre compte, ni celui du propriétaire.",
   "refus.comptes.nom_obligatoire": "Le nom est obligatoire.",
+  "refus.comptes.nomination_changee": "Cette nomination a changé depuis l’affichage de la page. Rechargez la page pour voir son état.",
   "refus.comptes.nommer_par_son_geste": "Un vendeur ou un observateur devient responsable par « Nommer responsable ».",
   "refus.comptes.pas_actif": "Ce compte n’est pas actif.",
   "refus.comptes.pas_de_membre_dans_un_cabinet": "Un cabinet d’expertise comptable n’a ni responsable, ni vendeur, ni observateur.",

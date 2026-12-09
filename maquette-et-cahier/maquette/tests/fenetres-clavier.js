@@ -23,15 +23,17 @@ const { ouvrir } = require('./m1-outils');
   };
   /**
    * Les arrêts de Tab attendus, calculés ici dans le DOM de la fenêtre, sans la fonction de la page (arretsDeLaFenetre) :
-   * chaque lien, bouton, champ, liste ou zone de texte, et chaque élément à tabindex positif ou nul, qui est rendu
-   * (une boîte, ni display: none, ni visibility: hidden, ni sous [hidden]) et actif (ni disabled, ni tabindex « -1 ») ;
+   * chaque lien, bouton, champ, liste ou zone de texte, le résumé de chaque « details » (le premier de ses enfants
+   * « summary », que le navigateur rend focalisable : la bulle « i »), et chaque élément à tabindex positif ou nul, qui
+   * est rendu (une boîte, ni display: none, ni visibility: hidden, ni sous [hidden]) et actif (ni disabled, ni tabindex « -1 ») ;
    * un groupe de ronds (même nom, même formulaire) n'en compte qu'un : le coché, sinon le premier. Chacun reçoit son rang
    * dans data-essai-arret (un attribut du test, qui ne change que l'affichage) ; rend leur nombre.
    */
   const arrets = () => page.evaluate(() => {
     const fenetre = document.getElementById('modal');
     fenetre.querySelectorAll('[data-essai-arret]').forEach(e => e.removeAttribute('data-essai-arret'));
-    const candidats = [...fenetre.querySelectorAll('a[href], button, input, select, textarea, [tabindex]')];
+    const resume = e => e.parentElement !== null && e.parentElement.tagName === 'DETAILS' && [...e.parentElement.children].find(x => x.tagName === 'SUMMARY') === e;
+    const candidats = [...fenetre.querySelectorAll('a[href], button, input, select, textarea, summary, [tabindex]')].filter(e => e.tagName !== 'SUMMARY' || resume(e));
     const rendu = e => e.getClientRects().length > 0 && getComputedStyle(e).visibility !== 'hidden' && !e.closest('[hidden]');
     const actif = e => !e.disabled && e.getAttribute('tabindex') !== '-1' && !(e.tagName === 'INPUT' && e.type === 'hidden');
     const retenus = candidats.filter(e => rendu(e) && actif(e)).filter(e => {
@@ -84,6 +86,37 @@ const { ouvrir } = require('./m1-outils');
     await t.clic(ouvreur);
     await verifierLaFenetre('« Rôle et autorisations »', ouvreur);
     t.expect((await appelsDepuis()) === 0, '« Rôle et autorisations » : ouvrir et fermer au clavier n’appellent pas le serveur');
+  });
+
+  await t.step('« Rôle et autorisations » : la bulle « i » du rôle est un arrêt de Tab ; Entrée l’ouvre puis la ferme, sans fermer la fenêtre ni appeler le serveur', async () => {
+    await t.aller('cferrand', { v: 'm', g: 'LYO', t: 'equipe' });
+    await t.clic('.carte-membre[aria-label="D. Roux"] [data-a="m1droits"]');
+    await t.remettre();
+    const n = await arrets();
+    const rang = await page.evaluate(() => { const s = document.querySelector('#modal details.bulle-i > summary'); return s && s.hasAttribute('data-essai-arret') ? Number(s.getAttribute('data-essai-arret')) : null; });
+    t.expect(rang !== null, 'la bulle « i » du rôle est un des ' + n + ' arrêts attendus de la fenêtre (rang ' + rang + ')');
+    t.expect(await page.evaluate(() => { const s = document.querySelector('#modal details.bulle-i > summary'); return arretsDeLaFenetre().includes(s); }), 'la bulle « i » est aussi un arrêt de la fenêtre pour la page (arretsDeLaFenetre)');
+    await page.evaluate(() => document.querySelector('#modal [data-essai-arret="0"]').focus());
+    const suite = [];
+    for (let i = 0; i < n && (await rangDuFocus()) !== rang; i++) { await page.keyboard.press('Tab'); suite.push(await rangDuFocus()); }
+    const surLaBulle = await page.evaluate(() => document.activeElement === document.querySelector('#modal details.bulle-i > summary'));
+    t.expect(surLaBulle, 'Tab, depuis le premier arrêt, atteint la bulle « i » (' + suite.join(' > ') + ')');
+    const ouverte = () => page.evaluate(() => { const d = document.querySelector('#modal details.bulle-i'); const texte = d.querySelector('.bulle-i__texte'); return { ouverte: d.open, texte: texte.getClientRects().length > 0 && texte.innerText.trim().length > 0 }; });
+    await page.keyboard.press('Enter');
+    await page.waitForTimeout(60);
+    const apresEntree = await ouverte();
+    t.expect(apresEntree.ouverte && apresEntree.texte && await fenetreOuverte(), 'Entrée ouvre la bulle « i » : son texte se lit, la fenêtre reste ouverte (' + JSON.stringify(apresEntree) + ')');
+    t.expect((await focus()).dansLaFenetre && await page.evaluate(() => document.activeElement === document.querySelector('#modal details.bulle-i > summary')), 'le focus reste sur la bulle « i »');
+    await page.keyboard.press('Enter');
+    await page.waitForTimeout(60);
+    const apresSeconde = await ouverte();
+    t.expect(!apresSeconde.ouverte && !apresSeconde.texte && await fenetreOuverte(), 'Entrée de nouveau la ferme, la fenêtre reste ouverte (' + JSON.stringify(apresSeconde) + ')');
+    await page.keyboard.press('Tab');
+    t.expect((await rangDuFocus()) === (rang + 1) % n, 'Tab, après la bulle, passe à l’arrêt suivant (' + (await rangDuFocus()) + ')');
+    t.expect((await appelsDepuis()) === 0, 'la bulle « i » s’ouvre et se ferme au clavier sans appel au serveur');
+    await page.keyboard.press('Escape');
+    await page.waitForTimeout(60);
+    t.expect(!(await fenetreOuverte()), 'Échap ferme la fenêtre');
   });
 
   await t.step('« Créer un administrateur » : le focus va au premier champ, Tab, Échap, retour au bouton', async () => {

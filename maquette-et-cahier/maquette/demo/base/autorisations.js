@@ -291,6 +291,19 @@ const Autorisations = (() => {
     return gestesPermis(ici, __base.gardes.compte, (garde) => garde(ici.lecteur, ici.outils, cible, etablissement));
   }
 
+  /**
+   * Les gestes que le compte de la session peut faire sur la nomination en attente d'un compte, par son uuid (la carte
+   * de l'« À faire » de la société) : compte.annuler_nomination et compte.garder_nomination, chacun par sa garde.
+   */
+  function gestesSurLaNomination(compte) {
+    const ici = auteurDeLaSession();
+    const cible = ici === null ? null : ici.outils.lire.parUuid('users', compte);
+    if (cible === null) {
+      return Object.freeze([]);
+    }
+    return gestesPermis(ici, __base.gardes.nomination, (garde) => garde(ici.lecteur, ici.outils, cible));
+  }
+
   /** Les cases que le compte de la session peut cocher ou décocher sur un compte, dans la grille d'un établissement. */
   function casesModifiables(compte, etablissement) {
     const ici = auteurDeLaSession();
@@ -326,5 +339,5 @@ const Autorisations = (() => {
     return gestesPermis(ici, __base.gardes.societe, (garde) => garde(ici.lecteur, ici.outils, ici.session));
   }
 
-  return Object.freeze({ peut, raison, dans, deLaSociete, gestesSur, casesModifiables, gestesSurLEtablissement, gestesDeLaSociete });
+  return Object.freeze({ peut, raison, dans, deLaSociete, gestesSur, gestesSurLaNomination, casesModifiables, gestesSurLEtablissement, gestesDeLaSociete });
 })();

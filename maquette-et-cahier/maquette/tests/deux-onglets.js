@@ -3,7 +3,9 @@
 // périmée (le compte a été retiré dans l'autre onglet) donne un refus du catalogue sans erreur technique, et un jeton
 // rejoué depuis l'autre onglet rend le résultat déjà enregistré sans créer un second compte (même contenu, même compte),
 // ou est refusé (autre contenu, autre compte) ; une fenêtre d'autorisations ouverte avant un changement fait dans l'autre
-// onglet est refusée avec le message du catalogue, sans rien écrire ni défaire (m9).
+// onglet est refusée avec le message du catalogue, sans rien écrire ni défaire (m9) ; de même la portée d'un
+// administrateur, lue à l'ouverture de « Modifier la portée et les autorisations de société » et changée depuis dans
+// l'autre onglet (défaut 7).
 // Usage : node tests/deux-onglets.js piliqi-demo.html
 const { ouvrir } = require('./m1-outils');
 (async () => {
@@ -155,6 +157,63 @@ const { ouvrir } = require('./m1-outils');
     await t.clic('[data-a="m1adminmod"]');
     t.expect(await page.evaluate(c => document.querySelector(`#f-m1adminsociete input[name="societe"][value="${c}"]`).checked, changeeB), 'A : rouverte, la fenêtre montre la case cochée dans B');
     await page.evaluate(() => closeModal());
+    await b.evaluate(() => closeModal());
+  });
+
+  await t.step('portée changée dans l’autre onglet : « Enregistrer la portée » de « Modifier la portée et les autorisations de société », ouverte avant le changement, est refusée avec le message du catalogue, sans rien écrire ni défaire ; rouverte, la fenêtre montre la portée de l’autre onglet et l’enregistre (défaut 7)', async () => {
+    const message = await page.evaluate(() => Messages.texte('refus.autorisations.changees_depuis_l_ouverture', {}));
+    t.expect(message === 'Ces autorisations ont changé depuis l’ouverture de la fenêtre. Fermez-la et rouvrez-la pour voir leur état.', 'le message du catalogue (' + message + ')');
+    const appels = () => page.evaluate(() => __piliqi.compteur.lire().map(a => a.geste).join());
+    /* La portée d'un compte dans la base d'un onglet : l'accès à tous, et les codes de ses établissements. */
+    const porteeDe = (p, nom) => p.evaluate(n => {
+      const u = __piliqi.lire('users').find(x => x.name === n), etabs = __piliqi.lire('etablissements'), aff = __piliqi.lire('affectations').filter(x => x.user_id === u.id);
+      return { tous: aff.some(x => x.etablissement_id === null), etablissements: aff.filter(x => x.etablissement_id !== null).map(x => etabs.find(e => e.id === x.etablissement_id).code).sort() };
+    }, nom);
+    const auditsDe = p => p.evaluate(() => __piliqi.lire('journal_audit').filter(x => x.action === 'administrateur_modifie').length);
+    const attendreLaBase = async (lire, attendu) => {
+      const debut = Date.now();
+      while (JSON.stringify(await lire()) !== JSON.stringify(attendu) && Date.now() - debut < 8000) await page.waitForTimeout(100);
+      return JSON.stringify(await lire()) === JSON.stringify(attendu);
+    };
+    /* Ce que la fenêtre ouverte montre : le choix d'accès coché, et les codes des établissements cochés. */
+    const fenetreMontre = () => page.evaluate(() => {
+      const f = document.getElementById('f-m1adminportee'), etabs = Lire.ici('etablissements');
+      return { tous: f.querySelector('input[name="acces"]:checked').value === 'tous', etablissements: [...f.querySelectorAll('input[name="etabs"]:checked')].map(i => etabs.find(e => e.uuid === i.value).code).sort() };
+    });
+
+    const ferrand = await t.uuidDuCompte('L. Ferrand');
+    await t.aller('cferrand', { v: 'soc', t: 'roles', x: ferrand });
+    await t.clic('[data-a="m1adminmod"]');
+    const lue = await porteeDe(page, 'L. Ferrand');
+    t.expect(JSON.stringify(lue) === JSON.stringify({ tous: false, etablissements: ['FDF'] }) && JSON.stringify(await fenetreMontre()) === JSON.stringify(lue), 'A : la fenêtre ouverte montre la portée de L. Ferrand, Fort-de-France seul (' + JSON.stringify(lue) + ')');
+    t.expect(await page.evaluate(() => { const f = document.getElementById('f-m1adminportee'); return f.querySelector('input[name="tous_lu"]').value === '0' && [...f.querySelectorAll('input[name="etablissements_lus"]')].length === 1; }), 'A : la portée lue à l’ouverture est dans le formulaire (tous_lu, etablissements_lus)');
+
+    /* B, dans son onglet, ajoute un établissement à la portée de L. Ferrand. */
+    await allerB('cferrand', { v: 'soc', t: 'roles', x: ferrand });
+    await clicB('[data-a="m1adminmod"]');
+    const ajoute = await b.evaluate(() => { const i = document.querySelector('#f-m1adminportee input[name="etabs"]:not(:checked)'); return i === null ? null : Lire.ici('etablissements').find(e => e.uuid === i.value).code; });
+    t.expect(ajoute !== null && ajoute !== 'FDF', 'B : un établissement à ajouter (' + ajoute + ')');
+    await clicB('#f-m1adminportee input[name="etabs"]:not(:checked)');
+    await clicB('button[form="f-m1adminportee"]');
+    const porteeB = { tous: false, etablissements: ['FDF', ajoute].sort() };
+    t.expect(await b.evaluate(() => document.getElementById('modal').childElementCount === 0) && JSON.stringify(await porteeDe(b, 'L. Ferrand')) === JSON.stringify(porteeB), 'B : la portée est enregistrée, la fenêtre se ferme (' + JSON.stringify(await porteeDe(b, 'L. Ferrand')) + ')');
+    t.expect(await attendreLaBase(() => porteeDe(page, 'L. Ferrand'), porteeB), 'A : la base de A a rattrapé le geste de B');
+    t.expect(await t.existe('#modal #f-m1adminportee'), 'A : la fenêtre ouverte avant le changement est toujours là');
+
+    /* A enregistre l'accès à tous avec la portée lue avant le changement : refusé, rien n'est écrit. */
+    const auditsAvant = await auditsDe(page);
+    await t.clic('#f-m1adminportee input[name="acces"][value="tous"]');
+    await t.remettre(); await t.clic('button[form="f-m1adminportee"]');
+    t.expect(await appels() === 'administrateur.portee' && await t.texte('#alerte-portee') === message && await t.existe('#modal #f-m1adminportee'), 'A : « Enregistrer la portée » est refusé dans l’alerte de la fenêtre, avec le message du catalogue, la fenêtre reste ouverte (' + await t.texte('#alerte-portee') + ')');
+    t.expect(JSON.stringify(await porteeDe(page, 'L. Ferrand')) === JSON.stringify(porteeB) && await auditsDe(page) === auditsAvant, 'A : rien n’est écrit, l’établissement ajouté dans B n’est pas retiré, aucune ligne au journal d’audit');
+
+    /* Rouverte, la fenêtre montre la portée de B ; l'accès à tous y est alors accepté. */
+    await page.evaluate(() => closeModal());
+    await t.clic('[data-a="m1adminmod"]');
+    t.expect(JSON.stringify(await fenetreMontre()) === JSON.stringify(porteeB), 'A : rouverte, la fenêtre montre la portée enregistrée dans B (' + JSON.stringify(await fenetreMontre()) + ')');
+    await t.clic('#f-m1adminportee input[name="acces"][value="tous"]');
+    await t.remettre(); await t.clic('button[form="f-m1adminportee"]');
+    t.expect(await appels() === 'administrateur.portee' && !(await t.existe('#modal #f-m1adminportee')) && JSON.stringify(await porteeDe(page, 'L. Ferrand')) === JSON.stringify({ tous: true, etablissements: [] }) && await auditsDe(page) === auditsAvant + 1, 'A : rouverte puis enregistrée, l’accès à tous est accepté, avec sa ligne au journal d’audit');
     await b.evaluate(() => closeModal());
   });
 

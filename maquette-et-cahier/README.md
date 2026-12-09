@@ -23,6 +23,7 @@ Il sert de référence à la session qui construira ces écrans et ces tables da
   - la procédure de construction, dans `cahier/3-realisation.md` ;
   - le tableau de correspondance entre chaque règle de la base, la réaction de la maquette et leurs tests, dans `cahier/6-correspondance-base-maquette.md` ;
   - le plan de construction, dans `cahier/5-plan-de-construction.md`, dans l'ordre des lots ;
+  - ce que le site public devra dire (pages légales et pages de présentation), noté module par module dans `cahier/9-site-public/` et rédigé à l'étape 15 ;
   - l'état du chantier, dans `ETAT.md`.
 - Aucun code de PILIQI ne s'écrit avant que l'éditeur dise « commence à créer le code ». Le code suit alors le plan noté, lot par lot, dans une branche de travail du code.
 - PILIQI part de son code existant (décision de l'éditeur du 8 décembre 2026) : ce qui suit la maquette se garde, avec ses tests ; ce qui diffère s'adapte ; ce qui manque s'ajoute ; seul l'ancien site de démonstration se retire. `cahier/8-reprise-du-code-existant/` dit ce que devient chaque fichier du code existant, et le contrôle C17 de chaque construction de la maquette vérifie qu'aucun n'y manque ni n'y figure deux fois.

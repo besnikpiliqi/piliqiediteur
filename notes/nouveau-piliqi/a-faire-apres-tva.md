@@ -217,3 +217,16 @@
 - Décisions du coordinateur : deux onglets — l'écran se rafraîchit au geste ou à la navigation suivants, comme une page web (pas de changement) ; `compte.modifier` = membre ↔ administrateur, `autorisations.cocher` pour les autorisations de société (comme la base).
 - Règles à écrire après la revue : textes de `correction-2/rapport.md` §3 (ecrans.md : fenêtres au clavier, fiche relue ; comptes-et-equipe.md : administrateur et fiche d'un autre administrateur, C5 ; demonstration.md : « Qui regarde », gestes en mémoire). RP1–RP6 et RP5 (charges-et-tva.md:40) du rapport des modules.
 - Questions à l'éditeur après la revue : QE1–QE12 et CO1–CO3 (rapport des modules, §5).
+
+## État 09/12 (suite)
+- Réponses de l'éditeur : CO4/QE12 « Toute la comptabilité » ; CO1–CO3 « les plus récentes ». Écrit : code f82ab153 (nouveau `.claude/rules/comptabilite.md`, feuille de route 5/6/7, ecrans.md fenêtres au clavier + fiche relue, comptes-et-equipe.md gérer les établissements + fiche d'un autre administrateur). Recopié dans la maquette 7f151ce8 (après fusion de la correction 2, c15c3f68). Registre : lignes « fenêtre au clavier » et « fiche relue » pointées vers module-19 en attendant leurs entrées (phase 3 de cahier/7).
+- run-all de la fusion en cours → `run-all-fusion-c2.log` ; vert → push maquette, puis lancer correction 4 (Opus xhigh, consigne complétée points 10–22) dans `correction-4/copie` sur travail-correction-4 depuis 7f151ce8.
+- Correction des modules des étapes en cours (agent Opus xhigh, rapport `modules-etapes/correction.md`), réponses de l'éditeur transmises. Ensuite : relecture, fusion (attention : modules-etapes renomme module-19-ecrans-communs → module-26 ; les deux lignes du registre pointées vers module-19 sont à renommer), règle détaillée RP6 dans comptabilite.md, RP1–RP5.
+- Questions encore à poser (au début de leur module) : QE1–QE10 (forme finale dans le rapport de correction).
+
+## État 09/12 (suite 2)
+- Éditeur : les 97 écrans du module 2 sont ACCEPTÉS (« ils sont parfaits »). Règles écrites (code d213d48e) ; cahier/4 R6–R9, registre, LISEZMOI des images (acceptées + réponses) : maquette 8c431842, poussée ; maquette republiée (version 8).
+- societe-et-etablissements.md à 39 894 caractères : à partager en deux à la prochaine décision de ce thème (lignes du registre à déplacer avec, C16).
+- Correction 4 lancée (Opus xhigh) : copie `correction-4/copie`, branche travail-correction-4 depuis 8c431842, rapport `correction-4/rapport.md`. Ensuite : relecture Opus xhigh, fusion, run-all, push, republier ; puis fin du module 1 (cahier/5 et cahier/3, relecture finale) ; puis module 2 (étude de complétude d'abord, `en-cours/etude-module-02.md`).
+- Correction des modules des étapes en cours (rapport `modules-etapes/correction.md`).
+- Au codage du module 2 : texte P3 neutre aussi pour T5 ; adresses fictives en `.example`.

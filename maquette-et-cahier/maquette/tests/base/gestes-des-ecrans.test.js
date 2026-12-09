@@ -31,7 +31,9 @@
 
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { chargerLaPage, TABLES_DU_MODULE_1 } = require('./charger.js');
+const fs = require('node:fs');
+const path = require('node:path');
+const { chargerLaPage, NOMS_DES_MINUTERIES, DOSSIER_DE_LA_MAQUETTE } = require('./charger.js');
 const { siretAvecCle, stockageEnMemoire, simple } = require('./plateau.js');
 
 const JOUR = '2027-12-03';
@@ -56,22 +58,23 @@ function repertoireDeLEssai(lignes) {
     societe: `Société ${societe.siren}`,
     etablissement: 'essai des écrans',
     repertoire: {
-      categorie_juridique: societe.categorie_juridique_insee, enseigne: 'ESSAI DES ECRANS', adresse: '5 place des Terreaux', complement_adresse: null, code_postal: '69001', code_commune: '69381', ville: 'Lyon',
+      categorie_juridique: societe.categorie_juridique_insee, enseigne: 'ESSAI DES ECRANS', nom_commercial: null, adresse: '5 place des Terreaux', complement_adresse: null, code_postal: '69001', code_commune: '69381', ville: 'Lyon',
       code_activite: '47.25Z', nomenclature_activite: 'naf_rev2', etat: 'actif', diffusion_partielle: false,
     },
   }));
 }
 
 /**
- * La page des essais : les données fictives (que `modifier` peut changer avant tout), une base neuve à chaque demande,
- * la session écrite comme à la connexion.
+ * La page des essais : les données fictives (que `modifier` peut changer avant tout), une base neuve à chaque demande
+ * avec les tables en service de la page (tables-en-service.json, comme demonstration.js), la session écrite comme à la
+ * connexion ; avec `minuteries` (minuteriesTenues), les minuteries d'un navigateur, tenues par le test.
  */
-function ouvrirLesEssais(modifier = () => {}) {
+function ouvrirLesEssais(modifier = () => {}, { minuteries = null } = {}) {
   const brouillon = chargerLaPage();
   const lignes = JSON.parse(JSON.stringify(brouillon.FICTIF.generer(JOUR, brouillon.FICTIF.SECRET_DE_REFERENCE)));
   modifier(lignes);
   const consignes = [];
-  const page = chargerLaPage({ console: { error: (...elements) => consignes.push(elements) }, repertoire: repertoireDeLEssai(lignes) });
+  const page = chargerLaPage({ console: { error: (...elements) => consignes.push(elements) }, repertoire: repertoireDeLEssai(lignes), minuteries: minuteries === null ? null : minuteries.globales });
   const stockage = stockageEnMemoire();
   page.Session.brancherStockage(stockage);
   let jetons = 0;
@@ -83,7 +86,7 @@ function ouvrirLesEssais(modifier = () => {}) {
     moteur: null,
     /** Une base neuve, chargée des données fictives, installée dans la page. */
     neuve() {
-      const moteur = page.Moteur.creer(page.SCHEMA, [...TABLES_DU_MODULE_1], { maintenant: () => INSTANT, tirage: (n) => page.Empreinte.tirage(SECRET, 'moteur', n) });
+      const moteur = page.Moteur.creer(page.SCHEMA, [...page.TABLES_EN_SERVICE], { maintenant: () => INSTANT, tirage: (n) => page.Empreinte.tirage(SECRET, 'moteur', n) });
       moteur.charger(lignes);
       page.__base.installer(moteur);
       essais.moteur = moteur;
@@ -363,16 +366,51 @@ test('gestes des écrans : L. Ferrand autorisée à gérer les établissements e
   assert.deepEqual(essais.consignes, []);
 });
 
+/** Le début et la fin, dans demo/app-m1.js, des gardes de la fiche d'un compte pour « Modifier sa portée… » et « Changer de rôle ». */
+const DEBUT_DES_GARDES_D_ADMINISTRATEUR = 'const administreLesAdministrateursM1 = ';
+const DERNIERE_GARDE_D_ADMINISTRATEUR = 'function peutChangerDeRoleM1(c) {';
+
 /**
- * Les gestes d'un administrateur, que les fiches de compte montrent seulement au propriétaire d'une entreprise (la garde
- * d'administrateur.creer, lue par Autorisations.gestesDeLaSociete) : « Modifier la portée et les autorisations de
- * société » (administrateur.portee) sur un administrateur autre que soi, « Changer de rôle » (compte.modifier) d'un
- * administrateur vers un établissement ouvert ou d'un membre d'un établissement ouvert vers l'administration, jamais
- * sur un compte retiré. Pour chaque session de l'espace de la société et chaque compte de sa société, le geste est
- * accepté par le serveur exactement quand la garde de l'écran le montre.
+ * Les gardes mêmes de l'écran (revue, m2) : le texte de demo/app-m1.js, de administreLesAdministrateursM1 à la fin de
+ * peutChangerDeRoleM1, lu tel quel et évalué dans la page des essais (ses Autorisations, son Lire, sa session), avec
+ * qui() réduit à ce que ces gardes en lisent (l'uuid du compte connecté). Un des deux repères absent, ou en double, fait
+ * échouer : le test ne peut pas garder une copie quand l'écran change.
+ */
+function gardesDeLEcran(page) {
+  const source = fs.readFileSync(path.join(DOSSIER_DE_LA_MAQUETTE, 'demo', 'app-m1.js'), 'utf8');
+  const debut = source.indexOf(DEBUT_DES_GARDES_D_ADMINISTRATEUR);
+  const derniere = source.indexOf(DERNIERE_GARDE_D_ADMINISTRATEUR);
+  assert.ok(debut >= 0 && source.indexOf(DEBUT_DES_GARDES_D_ADMINISTRATEUR, debut + 1) === -1, `app-m1.js : « ${DEBUT_DES_GARDES_D_ADMINISTRATEUR} » une seule fois`);
+  assert.ok(derniere > debut && source.indexOf(DERNIERE_GARDE_D_ADMINISTRATEUR, derniere + 1) === -1, `app-m1.js : « ${DERNIERE_GARDE_D_ADMINISTRATEUR} » une seule fois, après la première garde`);
+  let profondeur = 0;
+  let fin = -1;
+  for (let rang = derniere + DERNIERE_GARDE_D_ADMINISTRATEUR.length - 1; rang < source.length && fin === -1; rang += 1) {
+    if (source[rang] === '{') {
+      profondeur += 1;
+    } else if (source[rang] === '}') {
+      profondeur -= 1;
+      if (profondeur === 0) {
+        fin = rang + 1;
+      }
+    }
+  }
+  assert.ok(fin > derniere, 'app-m1.js : la fin de peutChangerDeRoleM1');
+  const fabrique = new page.globalThis.Function('qui', `'use strict';\n${source.slice(debut, fin)}\nreturn { peutChangerLaPorteeM1, peutChangerDeRoleM1, etablissementsPourDevenirMembreM1 };`);
+  return fabrique(() => Object.freeze({ uuid: page.Session.courante().compte }));
+}
+
+/**
+ * Les gestes d'un administrateur, que la fiche d'un compte montre sous les gardes de l'écran (peutChangerLaPorteeM1,
+ * peutChangerDeRoleM1, appelées telles quelles : gardesDeLEcran) : « Modifier sa portée et ses autorisations de
+ * société » (administrateur.portee) et « Changer de rôle » (compte.modifier), avec l'établissement que la fenêtre propose
+ * (etablissementsPourDevenirMembreM1 ; aucun proposé : un établissement ouvert, pour essayer le refus). Pour chaque
+ * session de l'espace de la société et chaque compte de sa société, sur une base neuve, le geste est accepté par le
+ * serveur exactement quand l'écran le montre ; un compte que la session ne lit pas n'a pas de fiche, donc aucun bouton.
  */
 async function essayerLesGestesDAdministrateur(essais, sessions) {
   const bilan = { 'administrateur.portee': { acceptes: 0, refuses: 0 }, 'compte.modifier (rôle)': { acceptes: 0, refuses: 0 } };
+  const montres = { 'administrateur.portee': { oui: 0, non: 0 }, 'compte.modifier (rôle)': { oui: 0, non: 0 } };
+  const montresA = new Set();
   let paires = 0;
   for (const session of sessions.filter((ligne) => ligne.espace === 'societe')) {
     essais.neuve();
@@ -380,48 +418,51 @@ async function essayerLesGestesDAdministrateur(essais, sessions) {
       continue;
     }
     const lecteur = essais.moteur.un('users', session.compte);
-    const montre = simple(essais.page.Autorisations.gestesDeLaSociete()).includes('administrateur.creer');
     for (const cibleId of essais.moteur.lire('users', { societe_id: lecteur.societe_id }).map((ligne) => ligne.id)) {
       paires += 1;
       essais.neuve();
       essais.connecter(session);
       const cible = essais.moteur.un('users', cibleId);
       const nom = `${session.nom} → ${cible.name}`;
-      const autre = cible.id !== lecteur.id;
+      const ecran = gardesDeLEcran(essais.page);
+      const fiche = essais.page.Lire.parUuid('users', cible.uuid);
+      const montrePortee = fiche !== null && ecran.peutChangerLaPorteeM1(fiche) === true;
+      const montreLeRole = fiche !== null && ecran.peutChangerDeRoleM1(fiche) === true;
+      const proposes = fiche === null ? [] : ecran.etablissementsPourDevenirMembreM1(fiche).map((ligne) => ligne.uuid);
+      const ouverts = essais.moteur.lire('etablissements', { societe_id: lecteur.societe_id }).filter((ligne) => ligne.statut === 'actif');
+      [['administrateur.portee', montrePortee], ['compte.modifier (rôle)', montreLeRole]].forEach(([cle, montre]) => {
+        montres[cle][montre ? 'oui' : 'non'] += 1;
+        if (montre) {
+          montresA.add(lecteur.role_societe);
+        }
+      });
       const portee = await tenter(essais, bilan, 'administrateur.portee', 'administrateur.portee', { compte: cible.uuid, tous: true, etablissements: [] });
-      assert.equal(portee, montre && autre && cible.role_societe === 'administrateur', `${nom} : administrateur.portee ${portee ? 'accepté mais pas montré' : 'montré mais refusé'}`);
+      assert.equal(portee, montrePortee, `${nom} : administrateur.portee ${portee ? 'accepté mais pas montré' : 'montré mais refusé'}`);
       if (portee) {
         essais.neuve();
         essais.connecter(session);
       }
-      const ouverts = essais.moteur.lire('etablissements', { societe_id: lecteur.societe_id }).filter((ligne) => ligne.statut === 'actif');
-      let donnees = { compte: cible.uuid, role: 'administrateur', tous: true, etablissements: [] };
-      let montreLeRole = false;
-      if (cible.role_societe === 'administrateur') {
-        const identifiant = essais.moteur.lire('identifiants', { user_id: cible.id })[0];
-        const permis = identifiant !== undefined && identifiant.etablissement_id !== null ? ouverts.filter((ligne) => ligne.id === identifiant.etablissement_id) : ouverts;
-        donnees = { compte: cible.uuid, role: 'vendeur', etablissement: permis.length === 0 ? ouverts[0].uuid : permis[0].uuid };
-        montreLeRole = montre && autre && cible.statut !== 'retire' && permis.length > 0;
-      } else if (cible.role_societe === 'membre') {
-        const etablissement = etablissementDuMembre(essais.moteur, cible);
-        montreLeRole = montre && autre && cible.statut !== 'retire' && etablissement !== null && etablissement.statut === 'actif';
-      }
+      const donnees = cible.role_societe === 'administrateur'
+        ? { compte: cible.uuid, role: 'vendeur', etablissement: proposes.length === 0 ? ouverts[0].uuid : proposes[0] }
+        : { compte: cible.uuid, role: 'administrateur', tous: true, etablissements: [] };
       const role = await tenter(essais, bilan, 'compte.modifier (rôle)', 'compte.modifier', donnees);
       assert.equal(role, montreLeRole, `${nom} : compte.modifier (changer de rôle) ${role ? 'accepté mais pas montré' : 'montré mais refusé'}`);
     }
   }
   essais.deconnecter();
-  return { paires, bilan };
+  return { paires, bilan, montres, montresA: [...montresA].sort() };
 }
 
 test('gestes des écrans : « Modifier la portée » et « Changer de rôle » sont montrés au propriétaire d’une entreprise sur les comptes que le serveur accepte, et à personne d’autre', async (contexte) => {
   const essais = ouvrirLesEssais();
-  const { paires, bilan } = await essayerLesGestesDAdministrateur(essais, sessionsDesComptes(essais));
-  contexte.diagnostic(`tentatives : ${JSON.stringify(bilan)}`);
+  const { paires, bilan, montres, montresA } = await essayerLesGestesDAdministrateur(essais, sessionsDesComptes(essais));
+  contexte.diagnostic(`tentatives : ${JSON.stringify(bilan)} ; montrés : ${JSON.stringify(montres)}`);
   assert.equal(paires, 42, 'les paires lecteur → compte essayées (sessions de l’espace de la société)');
   ['administrateur.portee', 'compte.modifier (rôle)'].forEach((cle) => {
     assert.ok(bilan[cle].acceptes > 0 && bilan[cle].refuses > 0, `${cle} : des tentatives acceptées et refusées (${JSON.stringify(bilan[cle])})`);
+    assert.ok(montres[cle].oui > 0 && montres[cle].non > 0, `${cle} : des fiches où l’écran le montre et d’autres où il ne le montre pas (${JSON.stringify(montres[cle])})`);
   });
+  assert.deepEqual(montresA, ['proprietaire'], 'l’écran ne les montre qu’au propriétaire de la société');
   assert.deepEqual(essais.consignes, []);
 });
 
@@ -462,30 +503,139 @@ test('gestes des écrans : la façade du catalogue ne donne d’un geste que son
 });
 
 /**
- * L'empreinte de la base d'une page : le tableau gelé des lignes de chaque table (gardé par le moteur jusqu'au prochain
- * changement de la table, si bien qu'une écriture validée en donne un autre) et les compteurs d'identité et de
+ * Les minuteries d'un navigateur données à la page (chargerLaPage, `minuteries`), tenues par le test : chaque rappel
+ * attend que le test vide la file. vider() attend les microtâches de la page (sa file est celle de Node : un vm sans
+ * microtaskMode la partage), lance chaque minuterie en attente quel que soit son délai (un intervalle, trois fois, puis
+ * il s'arrête), attend de nouveau, et recommence tant qu'il en reste ; une file qui ne se vide pas en cent tours est
+ * une tâche différée sans fin, et le test échoue. `lancees` compte les rappels lancés.
+ */
+function minuteriesTenues() {
+  const enAttente = new Map();
+  let numero = 0;
+  const tenues = { lancees: 0 };
+  const planifier = (rappel, repete, valeurs) => {
+    if (typeof rappel !== 'function') {
+      throw new TypeError('une minuterie reçoit une fonction');
+    }
+    numero += 1;
+    enAttente.set(numero, { rappel, repete, valeurs, fois: 0 });
+    return numero;
+  };
+  const annuler = (id) => {
+    enAttente.delete(id);
+  };
+  const globales = {
+    setTimeout: (rappel, delai, ...valeurs) => planifier(rappel, false, valeurs),
+    clearTimeout: annuler,
+    setInterval: (rappel, delai, ...valeurs) => planifier(rappel, true, valeurs),
+    clearInterval: annuler,
+    queueMicrotask: (rappel) => {
+      planifier(rappel, false, []);
+    },
+    requestAnimationFrame: (rappel) => planifier(rappel, false, [0]),
+    cancelAnimationFrame: annuler,
+  };
+  assert.deepEqual(Object.keys(globales).sort(), [...NOMS_DES_MINUTERIES].sort());
+  tenues.globales = globales;
+  tenues.vider = async () => {
+    for (let tour = 0; tour < 100; tour += 1) {
+      await new Promise(setImmediate);
+      if (enAttente.size === 0) {
+        return;
+      }
+      const pretes = [...enAttente];
+      pretes.forEach(([id, minuterie]) => {
+        minuterie.fois += 1;
+        if (!minuterie.repete || minuterie.fois >= 3) {
+          enAttente.delete(id);
+        }
+      });
+      pretes.forEach(([, minuterie]) => {
+        tenues.lancees += 1;
+        minuterie.rappel(...minuterie.valeurs);
+      });
+    }
+    assert.fail('une tâche différée de la page se replanifie sans fin');
+  };
+  return tenues;
+}
+
+/** Chaque table du schéma généré (cahier/2), qu'elle soit en service ou non : rien d'écrit à la main. */
+function tablesDuSchema(essais) {
+  return Object.keys(essais.page.SCHEMA.tables);
+}
+
+/**
+ * L'empreinte de la base d'une page, sur chaque table du schéma : pour une table en service, le tableau gelé de ses
+ * lignes (gardé par le moteur jusqu'au prochain changement de la table, si bien qu'une écriture validée en donne un
+ * autre) ; pour une table pas encore en service, ses lignes en texte (aucune) ; avec les compteurs d'identité et de
  * tirages, qu'une écriture même annulée fait avancer.
  */
 function empreinteDeLaBase(essais) {
-  return { lignes: TABLES_DU_MODULE_1.map((table) => essais.moteur.lignes(table)), compteurs: JSON.stringify(simple(essais.moteur.compteurs())) };
+  const enService = essais.moteur.tablesEnService;
+  return {
+    lignes: tablesDuSchema(essais).map((table) => (enService.includes(table) ? essais.moteur.lignes(table) : JSON.stringify(essais.moteur.lignes(table)))),
+    compteurs: JSON.stringify(simple(essais.moteur.compteurs())),
+  };
 }
 
 function verifierLEmpreinte(essais, avant, appel) {
   const apres = empreinteDeLaBase(essais);
-  TABLES_DU_MODULE_1.forEach((table, rang) => assert.equal(apres.lignes[rang], avant.lignes[rang], `${appel} : ${table} n'a pas changé`));
+  tablesDuSchema(essais).forEach((table, rang) => assert.equal(apres.lignes[rang], avant.lignes[rang], `${appel} : ${table} n'a pas changé`));
   assert.equal(apres.compteurs, avant.compteurs, `${appel} : aucun compteur n'a avancé`);
 }
 
-test('gestes des écrans : aucune fonction de Autorisations ne change la base, pour aucune session des données fictives ni aucune cible (D6)', () => {
-  const essais = ouvrirLesEssais(enDiffusionPartielle);
+test('gestes des écrans : l’empreinte couvre chaque table du schéma généré, les tables en service de la page et les autres, et voit une écriture différée par une microtâche ou par une minuterie (D6)', async () => {
+  const minuteries = minuteriesTenues();
+  const essais = ouvrirLesEssais(() => {}, { minuteries });
   const { page } = essais;
-  const photo = JSON.stringify(TABLES_DU_MODULE_1.map((table) => essais.moteur.lignes(table)));
+  const tables = tablesDuSchema(essais);
+  assert.ok(tables.length > page.TABLES_EN_SERVICE.length, `${tables.length} tables dans le schéma`);
+  assert.deepEqual(simple([...essais.moteur.tablesEnService].sort()), simple([...page.TABLES_EN_SERVICE].sort()), 'la base des essais met en service les tables de la page');
+  page.TABLES_EN_SERVICE.forEach((table) => assert.ok(tables.includes(table), `${table} est une table du schéma`));
+  const etablissement = essais.moteur.lire('etablissements', { statut: 'actif' })[0];
+  const ecrire = () => essais.moteur.transaction((tx) => {
+    tx.modifier('etablissements', etablissement.id, { telephone: '0400000000' });
+  });
+  for (const [nom, differer] of [
+    ['une promesse', () => page.globalThis.Promise.resolve().then(ecrire)],
+    ['queueMicrotask', () => page.globalThis.queueMicrotask(ecrire)],
+    ['setTimeout', () => page.globalThis.setTimeout(ecrire, 60000)],
+    ['setInterval', () => {
+      const id = page.globalThis.setInterval(() => {
+        page.globalThis.clearInterval(id);
+        ecrire();
+      }, 1000);
+    }],
+    ['requestAnimationFrame', () => page.globalThis.requestAnimationFrame(ecrire)],
+  ]) {
+    essais.neuve();
+    const avant = empreinteDeLaBase(essais);
+    differer();
+    verifierLEmpreinte(essais, avant, `${nom}, avant la fin des tâches différées`);
+    await minuteries.vider();
+    assert.notEqual(empreinteDeLaBase(essais).lignes[tables.indexOf('etablissements')], avant.lignes[tables.indexOf('etablissements')], `${nom} : l’écriture différée change l’empreinte`);
+  }
+  essais.neuve();
+  const avant = empreinteDeLaBase(essais);
+  const horsService = tables.find((table) => !page.TABLES_EN_SERVICE.includes(table));
+  assert.throws(() => essais.moteur.transaction((tx) => tx.inserer(horsService, {})), (erreur) => erreur.detail.motif === 'hors_service', `${horsService} n’est pas en service`);
+  assert.equal(empreinteDeLaBase(essais).lignes[tables.indexOf(horsService)], avant.lignes[tables.indexOf(horsService)], `${horsService} : aucune ligne`);
+  assert.deepEqual(essais.consignes, []);
+});
+
+test('gestes des écrans : aucune fonction de Autorisations ne change la base, même plus tard, par une microtâche ou une minuterie, pour aucune session des données fictives ni aucune cible (D6)', async () => {
+  const minuteries = minuteriesTenues();
+  const essais = ouvrirLesEssais(enDiffusionPartielle, { minuteries });
+  const { page } = essais;
+  const photo = JSON.stringify(tablesDuSchema(essais).map((table) => essais.moteur.lignes(table)));
   const sessions = sessionsDesComptes(essais);
   let appels = 0;
-  const appeler = (nom, fonction) => {
+  const appeler = async (nom, fonction) => {
     const avant = empreinteDeLaBase(essais);
     fonction();
     appels += 1;
+    await minuteries.vider();
     verifierLEmpreinte(essais, avant, nom);
   };
   for (const session of [...sessions, null]) {
@@ -495,26 +645,27 @@ test('gestes des écrans : aucune fonction de Autorisations ne change la base, p
       essais.connecter(session);
     }
     const nom = session === null ? 'sans session' : session.nom;
-    appeler(`${nom} : deLaSociete`, () => page.Autorisations.deLaSociete());
-    appeler(`${nom} : gestesDeLaSociete`, () => page.Autorisations.gestesDeLaSociete());
-    appeler(`${nom} : dans`, () => page.Autorisations.dans());
-    appeler(`${nom} : peut`, () => page.Autorisations.peut('client.view'));
-    appeler(`${nom} : raison`, () => page.Autorisations.raison('client.view'));
+    await appeler(`${nom} : deLaSociete`, () => page.Autorisations.deLaSociete());
+    await appeler(`${nom} : gestesDeLaSociete`, () => page.Autorisations.gestesDeLaSociete());
+    await appeler(`${nom} : dans`, () => page.Autorisations.dans());
+    await appeler(`${nom} : peut`, () => page.Autorisations.peut('client.view'));
+    await appeler(`${nom} : raison`, () => page.Autorisations.raison('client.view'));
     for (const compte of essais.moteur.lire('users')) {
       const etablissement = etablissementDuMembre(essais.moteur, compte);
       const grille = etablissement === null ? undefined : etablissement.uuid;
-      appeler(`${nom} → ${compte.name} : gestesSur`, () => page.Autorisations.gestesSur(compte.uuid, grille));
-      appeler(`${nom} → ${compte.name} : casesModifiables`, () => page.Autorisations.casesModifiables(compte.uuid, grille));
+      await appeler(`${nom} → ${compte.name} : gestesSur`, () => page.Autorisations.gestesSur(compte.uuid, grille));
+      await appeler(`${nom} → ${compte.name} : casesModifiables`, () => page.Autorisations.casesModifiables(compte.uuid, grille));
     }
     for (const etablissement of essais.moteur.lire('etablissements')) {
-      appeler(`${nom} → ${etablissement.code} : gestesSurLEtablissement`, () => page.Autorisations.gestesSurLEtablissement(etablissement.uuid));
-      appeler(`${nom} → ${etablissement.code} : dans`, () => page.Autorisations.dans(etablissement.uuid));
-      appeler(`${nom} → ${etablissement.code} : peut`, () => page.Autorisations.peut('parametres.gerer', { etablissement: etablissement.uuid }));
-      appeler(`${nom} → ${etablissement.code} : raison`, () => page.Autorisations.raison('parametres.gerer', { etablissement: etablissement.uuid }));
+      await appeler(`${nom} → ${etablissement.code} : gestesSurLEtablissement`, () => page.Autorisations.gestesSurLEtablissement(etablissement.uuid));
+      await appeler(`${nom} → ${etablissement.code} : dans`, () => page.Autorisations.dans(etablissement.uuid));
+      await appeler(`${nom} → ${etablissement.code} : peut`, () => page.Autorisations.peut('parametres.gerer', { etablissement: etablissement.uuid }));
+      await appeler(`${nom} → ${etablissement.code} : raison`, () => page.Autorisations.raison('parametres.gerer', { etablissement: etablissement.uuid }));
     }
   }
   assert.ok(appels > 5000, `chaque fonction de Autorisations appelée pour chaque session et chaque cible (${appels} appels)`);
-  assert.equal(JSON.stringify(TABLES_DU_MODULE_1.map((table) => essais.moteur.lignes(table))), photo);
+  assert.equal(minuteries.lancees, 0, 'aucune fonction de Autorisations ne diffère rien');
+  assert.equal(JSON.stringify(tablesDuSchema(essais).map((table) => essais.moteur.lignes(table))), photo);
   assert.deepEqual(essais.consignes, []);
 });
 

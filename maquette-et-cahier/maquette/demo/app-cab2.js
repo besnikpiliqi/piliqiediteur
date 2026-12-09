@@ -192,16 +192,18 @@ A.tvasend = ecrit('transition.req', ds => {
 A.tvaedi = ecrit('transition.e', ds => {
   if (!can('edi', 1)) return toast('Télétransmission réservée à Paul R. et Claire D.', 'warn');
   const d = ds.d, T = S.tva[d]['2027-11']; T.st = 'edi'; T.ediAt = stamp(); T.ediBy = S.per; save(); render();
-  setTimeout(() => finishEdi(d), 1500);
+  const numero = numeroDeSessionDeLEcran();
+  setTimeout(() => finishEdi(d, numero), 1500);
 });
-function finishEdi(d) {
+/** L'accusé de réception de la DGFiP : la déclaration est déposée ; son message ne s'affiche que si la session de l'écran qui l'a envoyée regarde encore (numero). */
+function finishEdi(d, numero) {
   const T = S.tva[d]['2027-11']; if (!T || T.st !== 'edi') return;
   T.st = 'acc'; T.acc = 'TVA-' + d + '-1127-' + String(4100 + S.nid);
   liquidate(d, '2027-11');
   S.docs.unshift({ id: uid('d'), d, dt: TODAY, ti: 'TVA de novembre 2027 (CA3) · accusé de réception de la DGFiP', k: 'Déclaration' });
   notify('soc:' + d, 'Votre TVA de novembre est déposée : ' + eur(T.snap.L32) + ' seront prélevés le ' + fd('2027-12-' + DOS[d].tvaDay), { v: 'mc', t: 'decl' });
   logA(d, 'a télétransmis la TVA de novembre (' + eur(T.snap.L32) + ') : acceptée par la DGFiP', T.ediBy);
-  tick(1); save(); render(); toast('Accusé de réception de la DGFiP reçu', 'ok');
+  tick(1); save(); render(); if (memeSessionDeLEcran(numero)) toast('Accusé de réception de la DGFiP reçu', 'ok');
 }
 A.tvaping = ecrit('transition.tva', ds => {
   const d = ds.d, T = S.tva[d]['2027-11']; T.ping = stamp();

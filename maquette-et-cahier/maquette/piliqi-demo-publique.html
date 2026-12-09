@@ -1643,10 +1643,12 @@ button.piliqi-charges__rien--ajout:focus-visible{outline:2px solid var(--p600);o
 @media (max-width:640px){.cx-tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.cx-tile{padding:12px 14px}.cx-tile .k .ic{display:none}.cx-tile .s{font-size:12px;line-height:16px}.cx-tb{padding:12px}.cx-srch{max-width:none;margin-left:0;flex-basis:100%}.cx-hero h1{font-size:24px;line-height:30px}.cx-tile .v{font-size:20px;line-height:26px}}
 
 /* ==================================================================
-   Charges : la fenêtre d'une case, presque pleine page ; une charge par ligne, toutes ses données et ses gestes sur la ligne
+   Charges : la fenêtre d'une case, centrée comme toute fenêtre de gestes (ecrans.md) : sur un ordinateur, 960 px au plus
+   (l'écran moins 2 × 32 px), haute de son contenu sans dépasser l'écran moins 2 × 32 px ; à 640 px et moins, tout l'écran,
+   sans marges ni coins. En-tête et pied fixes, seul le corps défile ; une charge par ligne quand la place le permet.
    ================================================================== */
-.ov:has(.fi-mod.wx){padding:24px}
-.fi-mod.wx{width:100%;max-width:1760px;max-height:calc(100vh - 48px);display:flex;flex-direction:column}
+.ov:has(.fi-mod.wx){padding:32px;align-items:center}
+.fi-mod.wx{width:min(960px,100%);max-height:calc(100vh - 64px);display:flex;flex-direction:column}
 .fi-mod.wx .mb{flex:1;min-height:0;overflow:auto;padding:16px 0 0}
 .fi-mod.wx .mf{padding-top:16px;border-top:1px solid var(--ln)}
 .chx-pus{display:flex;flex-wrap:wrap;gap:8px;padding:0 24px 16px}
@@ -1688,7 +1690,7 @@ button.piliqi-charges__rien--ajout:focus-visible{outline:2px solid var(--p600);o
 .chx-ib:focus-visible,.chx-pc:focus-visible{outline:2px solid var(--p600);outline-offset:1px}
 .chx-t tfoot td{border-bottom:0;border-top:1px solid var(--ln2,var(--ln));font-weight:600;background:var(--sf2);vertical-align:middle}
 .chx-t tfoot small{display:inline;margin-left:6px}
-@media (max-width:640px){.ov:has(.fi-mod.wx){padding:8px}.fi-mod.wx{max-height:calc(100vh - 16px)}.chx-pus{padding:0 16px 12px}}
+@media (max-width:640px){.ov:has(.fi-mod.wx){padding:0;align-items:stretch}.fi-mod.wx{width:100%;height:100vh;max-height:100vh;border-radius:0;border:0}.chx-pus{padding:0 16px 12px}}
 /* fenêtre étroite (panneau, tablette, téléphone) : chaque charge devient un bloc, ses gestes toujours visibles en bas, rien caché à droite */
 .chx{container:chx/inline-size}
 @container chx (max-width:1079px){
@@ -3497,9 +3499,9 @@ const PUBLIQUE = true;
 </script>
 <script>
 const { ErreurTechnique, RefusBase, RefusMetier, RefusAutorisation, Introuvable, GESTES, serveur, Lire, LP, Autorisations, Session, Messages, Demonstration, Horloge, Services, Recherche } = (() => {
-const MESSAGES_FR = Object.freeze({"autorisation.acces_a_tous_les_etablissements":"Accès à tous les établissements de la société","autorisation.equipe.vendeurs_observateurs":"Gérer les vendeurs et les observateurs de l’établissement","autorisation.proprietaire":"Propriétaire de la société","avertissement.etablissements.octroi_de_mer_non_calcule":"La TVA n’existe pas dans ce territoire, et PILIQI ne calcule pas l’octroi de mer de cet établissement.","confirmation.administrateur.creer":"Administrateur :nom créé. Son identifiant est :identifiant ; c’est aussi son premier mot de passe, à lui remettre en main propre.","confirmation.administrateur.portee":"Les établissements de l’administrateur sont enregistrés.","confirmation.autorisations.cocher":"Les autorisations sont enregistrées.","confirmation.compte.afficher_identifiant":"Identifiant de :nom : :identifiant. Votre demande est inscrite au journal d’audit.","confirmation.compte.annuler_nomination":"La nomination est annulée : le compte retrouve son rôle et ses autorisations d’avant.","confirmation.compte.creer.observateur":"Observateur :nom créé. Son identifiant est :identifiant ; c’est aussi son premier mot de passe, à lui remettre en main propre.","confirmation.compte.creer.responsable":"Responsable :nom créé. Son identifiant est :identifiant ; c’est aussi son premier mot de passe, à lui remettre en main propre.","confirmation.compte.creer.vendeur":"Vendeur :nom créé. Son identifiant est :identifiant ; c’est aussi son premier mot de passe, à lui remettre en main propre.","confirmation.compte.garder_nomination":"La nomination est gardée.","confirmation.compte.modifier":"Le rôle du compte est modifié.","confirmation.compte.nommer_responsable":"Le compte est nommé responsable de l’établissement.","confirmation.compte.reactiver":"Le compte est réactivé.","confirmation.compte.redonner_acces.absent":"L’accès de :nom est redonné : son mot de passe est de nouveau son identifiant, :identifiant, et toutes ses sessions sont fermées.","confirmation.compte.redonner_acces.present":"L’accès de :nom est redonné avec le mot de passe choisi devant vous ; toutes ses sessions sont fermées.","confirmation.compte.reintegrer":"Le compte est réintégré.","confirmation.compte.retirer":"Le compte est retiré : il ne se connecte plus.","confirmation.compte.suspendre":"Le compte est suspendu : il ne se connecte plus jusqu’à sa réactivation.","confirmation.connexion.precedente":"Vous êtes connecté. Dernière connexion : :date.","confirmation.connexion.premiere":"Vous êtes connecté pour la première fois. Choisissez votre propre mot de passe dans votre profil.","confirmation.deconnexion":"Vous êtes déconnecté.","confirmation.etablissement.activites":"Les activités de l’établissement sont enregistrées.","confirmation.etablissement.creer":"Établissement :nom créé.","confirmation.etablissement.fermer":"Établissement :nom fermé.","confirmation.etablissement.modifier":"Les informations de l’établissement sont enregistrées.","confirmation.etablissement.proprietaire_vend.coche":"« Je vends moi-même ici » est cochée : vous vendez dans cet établissement.","confirmation.etablissement.proprietaire_vend.decoche":"« Je vends moi-même ici » est décochée : vous ne vendez plus dans cet établissement.","confirmation.etablissement.rouvrir":"Établissement :nom rouvert.","demonstration.memoire_seule":"Votre navigateur ne garde pas cette démonstration : elle repart de zéro à chaque ouverture.","demonstration.pas_encore":"La démonstration ne fait pas encore ce geste.","demonstration.qui_regarde.maintenant":"Vous voyez maintenant PILIQI comme :nom.","demonstration.qui_regarde.titre":"Voir PILIQI comme…","demonstration.reinitialisee":"La démonstration est remise à zéro : elle repart des données d’exemple.","demonstration.remise_a_zero.illisible":"Ce que votre navigateur gardait de la démonstration ne se lisait plus : elle repart des données d’exemple.","demonstration.remise_a_zero.version":"La démonstration a changé depuis votre dernière visite : elle repart des données d’exemple.","notification.acces_redonne":":auteur a redonné l’accès de :nom.","notification.compte_cree_par_un_administrateur":":auteur a créé le compte de :nom dans l’établissement :etablissement.","notification.identifiant_affiche":":auteur a affiché l’identifiant de :nom, dont le mot de passe est encore l’identifiant.","notification.nomination_par_un_administrateur":":auteur a nommé :nom responsable de l’établissement :etablissement. Vous pouvez annuler cette nomination ou la garder.","notification.premiere_connexion":":nom s’est connecté pour la première fois.","page.introuvable":"Page introuvable.","page.pas_ouverte":"Cette page n’est pas ouverte à votre compte.","refus.administrateurs.parametres_avec_tous":"Seul un administrateur de tous les établissements peut gérer les paramètres de la société.","refus.administrateurs.pas_dans_un_cabinet":"Un cabinet d’expertise comptable n’a pas d’administrateur.","refus.administrateurs.pas_un_administrateur":"Ce compte n’est pas un administrateur.","refus.administrateurs.portee_vide":"Choisissez au moins un établissement.","refus.autorisation":"Votre compte n’a pas l’autorisation « :autorisation ».","refus.autorisations.au_dela_des_siennes":"Un responsable ne coche que les autorisations qu’il a lui-même.","refus.autorisations.compte_sans_autorisations":"Ce compte n’a pas d’autorisations à cocher.","refus.autorisations.jamais_au_vendeur":"Les graphiques du tableau de bord et l’ajout de charges ne se cochent jamais à un vendeur ni à un observateur.","refus.autorisations.notes_de_frais_de_l_observateur":"Un observateur ne dépose pas de notes de frais.","refus.autorisations.responsable_sans_case":"Un responsable a toutes les autorisations de son établissement : seules celles du propriétaire se cochent pour lui.","refus.autorisations.sans_objet_ici":"Cette autorisation n’a pas de sens dans cet établissement, qui n’a pas coché l’activité qu’elle suppose.","refus.base.quota":"Le stockage de votre navigateur est plein. « Réinitialiser » remet la démonstration à zéro.","refus.base.structure":"Cette opération n’a pas pu être enregistrée. Rien n’a été modifié.","refus.comptes.acces_du_proprietaire":"L’accès du propriétaire ne se redonne pas ici.","refus.comptes.aucune_nomination_en_attente":"Aucune nomination de ce compte n’attend votre décision.","refus.comptes.decision_du_proprietaire":"Le propriétaire a décidé du statut de ce compte : lui seul peut le changer.","refus.comptes.deja_responsable":"Ce compte est déjà responsable de son établissement.","refus.comptes.deja_retire":"Ce compte est retiré.","refus.comptes.etablissement_de_l_identifiant":"Un compte reste dans l’établissement de son identifiant.","refus.comptes.etablissement_ferme":"Cet établissement est fermé : son équipe ne change plus.","refus.comptes.identifiant_deja_lu":"Cet identifiant se lit déjà sur la fiche du compte.","refus.comptes.meme_role":"Ce compte a déjà ce rôle.","refus.comptes.ni_soi_ni_le_proprietaire":"Ce geste ne vise ni votre propre compte, ni celui du propriétaire.","refus.comptes.nom_obligatoire":"Le nom est obligatoire.","refus.comptes.nommer_par_son_geste":"Un vendeur ou un observateur devient responsable par « Nommer responsable ».","refus.comptes.pas_actif":"Ce compte n’est pas actif.","refus.comptes.pas_de_membre_dans_un_cabinet":"Un cabinet d’expertise comptable n’a ni responsable, ni vendeur, ni observateur.","refus.comptes.pas_retire":"Ce compte n’est pas retiré.","refus.comptes.pas_suspendu":"Ce compte n’est pas suspendu.","refus.comptes.pas_un_membre":"Seul un compte d’un établissement peut être nommé responsable.","refus.comptes.present_obligatoire":"L’accès de ce compte se redonne seulement en sa présence, avec un mot de passe qu’il choisit.","refus.comptes.role_fixe":"Le rôle de ce compte ne se change pas.","refus.connexion.impossible":"Ce compte ne peut pas se connecter.","refus.etablissements.adresse_du_repertoire":"L’adresse, la commune et le code postal de l’établissement sont ceux du répertoire Sirene : ils ne se modifient pas ici. Un déménagement passe par un changement de SIRET.","refus.etablissements.adresse_invalide":"L’adresse compte au plus 255 caractères.","refus.etablissements.code_invalide":"Le code de l’établissement compte de 2 à 10 lettres ou chiffres.","refus.etablissements.code_postal_invalide":"Le code postal compte 5 chiffres.","refus.etablissements.commune_du_repertoire":"La commune et la ville de l’établissement sont celles du répertoire Sirene : elles ne changent qu’avec son SIRET. Un déménagement dans une autre commune passe par un changement de SIRET.","refus.etablissements.commune_et_code_postal":"Le code postal n’est pas dans le même territoire que la commune de l’établissement au répertoire Sirene.","refus.etablissements.commune_invalide":"Le code de la commune n’est pas valide.","refus.etablissements.deja_ferme":"Cet établissement est déjà fermé.","refus.etablissements.delai_de_paiement":"Le délai de paiement est de 0 à 60 jours.","refus.etablissements.delais_de_relance":"Indiquez de 1 à 5 délais de relance, de 1 à 365 jours, chacun plus long que le précédent.","refus.etablissements.email_invalide":"L’adresse e-mail n’est pas valide.","refus.etablissements.etablissements_occasion_avec_articles":"« Objets d’occasion » demande aussi « Revente d’articles ».","refus.etablissements.etablissements_siret_par_societe":"Un établissement de la société a déjà ce SIRET.","refus.etablissements.etablissements_societe_id_code_unique":"Un établissement de la société a déjà ce code.","refus.etablissements.ferme":"Cet établissement est fermé.","refus.etablissements.mention_obligatoire":"Cette mention est obligatoire et compte au plus 500 caractères.","refus.etablissements.ne_se_rouvre_pas":"Cet établissement ne se rouvre pas.","refus.etablissements.nom_obligatoire":"Le nom de l’établissement est obligatoire.","refus.etablissements.pas_ferme":"Cet établissement n’est pas fermé.","refus.etablissements.siret_ferme_au_repertoire":"Cet établissement est fermé au répertoire Sirene de l’INSEE : il ne peut être ni créé ni rouvert dans PILIQI.","refus.etablissements.siret_hors_du_siren":"Ce SIRET n’est pas un établissement de votre société : il ne commence pas par son SIREN.","refus.etablissements.siret_inconnu_au_repertoire":"Ce SIRET est inconnu au répertoire Sirene de l’INSEE : l’établissement ne peut être ni créé ni rouvert dans PILIQI. À la création, vérifiez le NIC saisi.","refus.etablissements.siret_invalide":"Ce SIRET n’est pas valide.","refus.etablissements.siret_reserve":"Ce SIRET reste réservé à l’historique de l’établissement « :etablissement » de la société.","refus.etablissements.telephone_invalide":"Le numéro de téléphone n’est pas valide.","refus.etablissements.territoire_hors_de_piliqi":"PILIQI ne couvre pas ce territoire.","refus.etablissements.ville_obligatoire":"La ville est obligatoire.","refus.jeton.autre_demande":"Cette demande a déjà été envoyée avec un autre contenu. Rechargez la page.","refus.mot_de_passe.identifiant":"Le mot de passe ne doit être ni votre identifiant, ni le contenir.","refus.mot_de_passe.incorrect":"Le mot de passe est incorrect.","refus.mot_de_passe.repete":"Le mot de passe ne doit pas être un seul caractère répété.","refus.mot_de_passe.suite":"Le mot de passe ne doit pas être une suite de chiffres.","refus.mot_de_passe.trop_court":"Le mot de passe doit compter au moins 8 caractères.","refus.societe.pas_active":"La société n’est pas active."});
+const MESSAGES_FR = Object.freeze({"autorisation.acces_a_tous_les_etablissements":"Accès à tous les établissements de la société","autorisation.equipe.vendeurs_observateurs":"Gérer les vendeurs et les observateurs de l’établissement","autorisation.proprietaire":"Propriétaire de la société","avertissement.etablissements.octroi_de_mer_non_calcule":"La TVA n’existe pas dans ce territoire, et PILIQI ne calcule pas l’octroi de mer de cet établissement.","confirmation.administrateur.creer":"Administrateur :nom créé. Son identifiant est :identifiant ; c’est aussi son premier mot de passe, à lui remettre en main propre.","confirmation.administrateur.portee":"Les établissements de l’administrateur sont enregistrés.","confirmation.autorisations.cocher":"Les autorisations sont enregistrées.","confirmation.compte.afficher_identifiant":"Identifiant de :nom : :identifiant. Votre demande est inscrite au journal d’audit.","confirmation.compte.annuler_nomination":"La nomination est annulée : le compte retrouve son rôle et ses autorisations d’avant.","confirmation.compte.creer.observateur":"Observateur :nom créé. Son identifiant est :identifiant ; c’est aussi son premier mot de passe, à lui remettre en main propre.","confirmation.compte.creer.responsable":"Responsable :nom créé. Son identifiant est :identifiant ; c’est aussi son premier mot de passe, à lui remettre en main propre.","confirmation.compte.creer.vendeur":"Vendeur :nom créé. Son identifiant est :identifiant ; c’est aussi son premier mot de passe, à lui remettre en main propre.","confirmation.compte.garder_nomination":"La nomination est gardée.","confirmation.compte.modifier":"Le rôle du compte est modifié.","confirmation.compte.nommer_responsable":"Le compte est nommé responsable de l’établissement.","confirmation.compte.reactiver":"Le compte est réactivé.","confirmation.compte.redonner_acces.absent":"L’accès de :nom est redonné : son mot de passe est de nouveau son identifiant, :identifiant, et toutes ses sessions sont fermées.","confirmation.compte.redonner_acces.present":"L’accès de :nom est redonné avec le mot de passe choisi devant vous ; toutes ses sessions sont fermées.","confirmation.compte.reintegrer":"Le compte est réintégré.","confirmation.compte.retirer":"Le compte est retiré : il ne se connecte plus.","confirmation.compte.suspendre":"Le compte est suspendu : il ne se connecte plus jusqu’à sa réactivation.","confirmation.connexion.precedente":"Vous êtes connecté. Dernière connexion : :date.","confirmation.connexion.premiere":"Vous êtes connecté pour la première fois. Choisissez votre propre mot de passe dans votre profil.","confirmation.deconnexion":"Vous êtes déconnecté.","confirmation.etablissement.activites":"Les activités de l’établissement sont enregistrées.","confirmation.etablissement.creer":"Établissement :nom créé.","confirmation.etablissement.fermer":"Établissement :nom fermé.","confirmation.etablissement.modifier":"Les informations de l’établissement sont enregistrées.","confirmation.etablissement.proprietaire_vend.coche":"« Je vends moi-même ici » est cochée : vous vendez dans cet établissement.","confirmation.etablissement.proprietaire_vend.decoche":"« Je vends moi-même ici » est décochée : vous ne vendez plus dans cet établissement.","confirmation.etablissement.rouvrir":"Établissement :nom rouvert.","demonstration.memoire_seule":"Votre navigateur ne garde pas cette démonstration : elle repart de zéro à chaque ouverture.","demonstration.pas_encore":"La démonstration ne fait pas encore ce geste.","demonstration.qui_regarde.maintenant":"Vous voyez maintenant PILIQI comme :nom.","demonstration.qui_regarde.titre":"Voir PILIQI comme…","demonstration.reinitialisee":"La démonstration est remise à zéro : elle repart des données d’exemple.","demonstration.remise_a_zero.illisible":"Ce que votre navigateur gardait de la démonstration ne se lisait plus : elle repart des données d’exemple.","demonstration.remise_a_zero.version":"La démonstration a changé depuis votre dernière visite : elle repart des données d’exemple.","notification.acces_redonne":":auteur a redonné l’accès de :nom.","notification.compte_cree_par_un_administrateur":":auteur a créé le compte de :nom dans l’établissement :etablissement.","notification.identifiant_affiche":":auteur a affiché l’identifiant de :nom, dont le mot de passe est encore l’identifiant.","notification.nomination_par_un_administrateur":":auteur a nommé :nom responsable de l’établissement :etablissement. Vous pouvez annuler cette nomination ou la garder.","notification.premiere_connexion":":nom s’est connecté pour la première fois.","page.introuvable":"Page introuvable.","page.pas_ouverte":"Cette page n’est pas ouverte à votre compte.","refus.administrateurs.parametres_avec_tous":"Seul un administrateur de tous les établissements peut gérer les paramètres de la société.","refus.administrateurs.pas_dans_un_cabinet":"Un cabinet d’expertise comptable n’a pas d’administrateur.","refus.administrateurs.pas_un_administrateur":"Ce compte n’est pas un administrateur.","refus.administrateurs.portee_vide":"Choisissez au moins un établissement.","refus.autorisation":"Votre compte n’a pas l’autorisation « :autorisation ».","refus.autorisations.au_dela_des_siennes":"Un responsable ne coche que les autorisations qu’il a lui-même.","refus.autorisations.changees_depuis_l_ouverture":"Ces autorisations ont changé depuis l’ouverture de la fenêtre. Fermez-la et rouvrez-la pour voir leur état.","refus.autorisations.compte_sans_autorisations":"Ce compte n’a pas d’autorisations à cocher.","refus.autorisations.jamais_au_vendeur":"Les graphiques du tableau de bord et l’ajout de charges ne se cochent jamais à un vendeur ni à un observateur.","refus.autorisations.notes_de_frais_de_l_observateur":"Un observateur ne dépose pas de notes de frais.","refus.autorisations.responsable_sans_case":"Un responsable a toutes les autorisations de son établissement : seules celles du propriétaire se cochent pour lui.","refus.autorisations.sans_objet_ici":"Cette autorisation n’a pas de sens dans cet établissement, qui n’a pas coché l’activité qu’elle suppose.","refus.base.quota":"Le stockage de votre navigateur est plein. « Réinitialiser » remet la démonstration à zéro.","refus.base.structure":"Cette opération n’a pas pu être enregistrée. Rien n’a été modifié.","refus.comptes.acces_du_proprietaire":"L’accès du propriétaire ne se redonne pas ici.","refus.comptes.aucune_nomination_en_attente":"Aucune nomination de ce compte n’attend votre décision.","refus.comptes.decision_du_proprietaire":"Le propriétaire a décidé du statut de ce compte : lui seul peut le changer.","refus.comptes.deja_responsable":"Ce compte est déjà responsable de son établissement.","refus.comptes.deja_retire":"Ce compte est retiré.","refus.comptes.etablissement_de_l_identifiant":"Un compte reste dans l’établissement de son identifiant.","refus.comptes.etablissement_ferme":"Cet établissement est fermé : son équipe ne change plus.","refus.comptes.identifiant_deja_lu":"Cet identifiant se lit déjà sur la fiche du compte.","refus.comptes.meme_role":"Ce compte a déjà ce rôle.","refus.comptes.ni_soi_ni_le_proprietaire":"Ce geste ne vise ni votre propre compte, ni celui du propriétaire.","refus.comptes.nom_obligatoire":"Le nom est obligatoire.","refus.comptes.nommer_par_son_geste":"Un vendeur ou un observateur devient responsable par « Nommer responsable ».","refus.comptes.pas_actif":"Ce compte n’est pas actif.","refus.comptes.pas_de_membre_dans_un_cabinet":"Un cabinet d’expertise comptable n’a ni responsable, ni vendeur, ni observateur.","refus.comptes.pas_retire":"Ce compte n’est pas retiré.","refus.comptes.pas_suspendu":"Ce compte n’est pas suspendu.","refus.comptes.pas_un_membre":"Seul un compte d’un établissement peut être nommé responsable.","refus.comptes.present_obligatoire":"L’accès de ce compte se redonne seulement en sa présence, avec un mot de passe qu’il choisit.","refus.comptes.role_fixe":"Le rôle de ce compte ne se change pas.","refus.connexion.impossible":"Ce compte ne peut pas se connecter.","refus.etablissements.adresse_du_repertoire":"L’adresse, la commune et le code postal de l’établissement sont ceux du répertoire Sirene : ils ne se modifient pas ici. Un déménagement passe par un changement de SIRET.","refus.etablissements.adresse_invalide":"L’adresse compte au plus 255 caractères.","refus.etablissements.code_invalide":"Le code de l’établissement compte de 2 à 10 lettres ou chiffres.","refus.etablissements.code_postal_invalide":"Le code postal compte 5 chiffres.","refus.etablissements.commune_du_repertoire":"La commune et la ville de l’établissement sont celles du répertoire Sirene : elles ne changent qu’avec son SIRET. Un déménagement dans une autre commune passe par un changement de SIRET.","refus.etablissements.commune_et_code_postal":"Le code postal n’est pas dans le même territoire que la commune de l’établissement au répertoire Sirene.","refus.etablissements.commune_invalide":"Le code de la commune n’est pas valide.","refus.etablissements.deja_ferme":"Cet établissement est déjà fermé.","refus.etablissements.delai_de_paiement":"Le délai de paiement est de 0 à 60 jours.","refus.etablissements.delais_de_relance":"Indiquez de 1 à 5 délais de relance, de 1 à 365 jours, chacun plus long que le précédent.","refus.etablissements.email_invalide":"L’adresse e-mail n’est pas valide.","refus.etablissements.etablissements_adresse_en_diffusion_partielle":"La voie et le code postal de cet établissement sont obligatoires : en diffusion partielle, le répertoire Sirene ne les donne pas.","refus.etablissements.etablissements_occasion_avec_articles":"« Objets d’occasion » demande aussi « Revente d’articles ».","refus.etablissements.etablissements_siret_par_societe":"Un établissement de la société a déjà ce SIRET.","refus.etablissements.etablissements_societe_id_code_unique":"Un établissement de la société a déjà ce code.","refus.etablissements.ferme":"Cet établissement est fermé.","refus.etablissements.mention_obligatoire":"Cette mention est obligatoire et compte au plus 500 caractères.","refus.etablissements.ne_se_rouvre_pas":"Cet établissement ne se rouvre pas.","refus.etablissements.nom_obligatoire":"Le nom de l’établissement est obligatoire.","refus.etablissements.pas_ferme":"Cet établissement n’est pas fermé.","refus.etablissements.repertoire_muet":"Le répertoire Sirene ne répond pas pour le moment. Rien n’a été modifié ; réessayez dans quelques minutes.","refus.etablissements.siret_ferme_au_repertoire":"Cet établissement est fermé au répertoire Sirene de l’INSEE : il ne peut être ni créé ni rouvert dans PILIQI.","refus.etablissements.siret_hors_du_siren":"Ce SIRET n’est pas un établissement de votre société : il ne commence pas par son SIREN.","refus.etablissements.siret_inconnu_au_repertoire":"Ce SIRET est inconnu au répertoire Sirene de l’INSEE : l’établissement ne peut être ni créé ni rouvert dans PILIQI. À la création, vérifiez le NIC saisi.","refus.etablissements.siret_invalide":"Ce SIRET n’est pas valide.","refus.etablissements.siret_reserve":"Ce SIRET reste réservé à l’historique de l’établissement « :etablissement » de la société.","refus.etablissements.telephone_invalide":"Le numéro de téléphone n’est pas valide.","refus.etablissements.territoire_hors_de_piliqi":"PILIQI ne couvre pas ce territoire.","refus.etablissements.ville_obligatoire":"La ville est obligatoire.","refus.jeton.autre_demande":"Cette demande a déjà été envoyée avec un autre contenu. Rechargez la page.","refus.mot_de_passe.identifiant":"Le mot de passe ne doit être ni votre identifiant, ni le contenir.","refus.mot_de_passe.incorrect":"Le mot de passe est incorrect.","refus.mot_de_passe.repete":"Le mot de passe ne doit pas être un seul caractère répété.","refus.mot_de_passe.suite":"Le mot de passe ne doit pas être une suite de chiffres.","refus.mot_de_passe.trop_court":"Le mot de passe doit compter au moins 8 caractères.","refus.societe.pas_active":"La société n’est pas active."});
 const TABLES_EN_SERVICE = Object.freeze(["societes","regimes_tva_societe","etablissements","users","identifiants","sirets_etablissements","periodes_activite","affectations","autorisations_affectations","autorisations_societe","referentiel_autorisations_etablissement","referentiel_autorisations_societe","sequences_documents","journal_audit","tetes_journal_audit","traces_audit","actions_traitees","actions_traitees_de_la_societe","notifications"]);
-const NUMEROS_FICTIFS = Object.freeze({"verifie_le":"2026-12-08","regle":"Chaque numéro passe la clé de Luhn (SIREN, SIRET) ou la clé 97 (IBAN) et n'est attribué à aucune entreprise : les SIREN commencent par 00, aucun n'existe au répertoire des entreprises (recherche-entreprises.api.gouv.fr, interrogé le 2026-12-08). Un numéro se vérifie encore avant d'entrer ici ; aucun numéro réel n'est jamais utilisé.","repertoire":"Chaque SIRET porte son entrée au répertoire Sirene simulé (Services.insee, plan 1.11) : catégorie juridique de son unité légale (la même pour tous les SIRET d'un SIREN, celle de la société dans les données fictives), enseigne, ligne d'adresse (adresse, complément), code postal, code officiel de commune et ville, code d'activité et sa nomenclature (naf_rev2 ou naf_2025), état (actif ou ferme) et diffusion partielle. En diffusion partielle, le répertoire ne diffuse ni la voie, ni le complément, ni le code postal, et, pour un entrepreneur individuel (catégorie juridique 1000), ni l'enseigne ; la commune et le code d'activité restent diffusés, et l'enseigne d'une personne morale aussi (insee.fr, « Diffusion partielle des données », https://www.insee.fr/fr/information/7456564 ; API Entreprise, « Adresse établissement en open data »). Tout autre numéro est inconnu au répertoire.","siren":[{"valeur":"001122332","societe":"ATELIER MOREL"},{"valeur":"002233443","societe":"HOTEL DES TILLEULS"},{"valeur":"003344553","societe":"DR A. K."},{"valeur":"004459954","societe":"LEBRUN MOBILE"},{"valeur":"005569900","societe":"MOBILE EXPRESS"},{"valeur":"006679310","societe":"TROC MULTIMEDIA"},{"valeur":"007788995","societe":"MAISON FERRAND"},{"valeur":"008899007","societe":"L. MARCHAND, BOULANGERE"},{"valeur":"009900119","societe":"CABINET EXEMPLE"}],"siret":[{"valeur":"00112233200016","societe":"ATELIER MOREL","etablissement":"Atelier Morel · Grands Champs","repertoire":{"categorie_juridique":"5710","enseigne":"ATELIER MOREL","adresse":"ZA des Grands Champs, lot 12","complement_adresse":null,"code_postal":"69800","code_commune":"69290","ville":"Saint-Priest","code_activite":"43.32A","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00223344300015","societe":"HOTEL DES TILLEULS","etablissement":"Hôtel des Tilleuls","repertoire":{"categorie_juridique":"5499","enseigne":"HOTEL DES TILLEULS","adresse":"3 place des Tilleuls","complement_adresse":null,"code_postal":"21200","code_commune":"21054","ville":"Beaune","code_activite":"55.10Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00334455300015","societe":"DR A. K.","etablissement":"Cabinet médical du Dr A. K.","repertoire":{"categorie_juridique":"1000","enseigne":null,"adresse":"Cabinet médical, 14 rue Pasteur","complement_adresse":null,"code_postal":"81000","code_commune":"81004","ville":"Albi","code_activite":"86.21Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00445995400014","societe":"LEBRUN MOBILE","etablissement":"Lyon 3e · Guillotière","repertoire":{"categorie_juridique":"5710","enseigne":"LEBRUN MOBILE","adresse":"48 cours Gambetta","complement_adresse":null,"code_postal":"69003","code_commune":"69383","ville":"Lyon","code_activite":"47.42Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00556990000011","societe":"MOBILE EXPRESS","etablissement":"Paris 11e · Oberkampf","repertoire":{"categorie_juridique":"5710","enseigne":"MOBILE EXPRESS","adresse":"112 rue Oberkampf","complement_adresse":null,"code_postal":"75011","code_commune":"75111","ville":"Paris","code_activite":"47.42Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00556990000029","societe":"MOBILE EXPRESS","etablissement":"Montreuil · Croix-de-Chavaux","repertoire":{"categorie_juridique":"5710","enseigne":"MOBILE EXPRESS","adresse":"4 place de la Croix-de-Chavaux","complement_adresse":null,"code_postal":"93100","code_commune":"93048","ville":"Montreuil","code_activite":"47.42Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00556990000037","societe":"MOBILE EXPRESS","etablissement":"Vincennes · Château","repertoire":{"categorie_juridique":"5710","enseigne":"MOBILE EXPRESS","adresse":"18 avenue du Château","complement_adresse":null,"code_postal":"94300","code_commune":"94080","ville":"Vincennes","code_activite":"47.79Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00667931000018","societe":"TROC MULTIMEDIA","etablissement":"Nantes · Talensac","repertoire":{"categorie_juridique":"5499","enseigne":"TROC MULTIMEDIA","adresse":"7 rue Talensac","complement_adresse":null,"code_postal":"44000","code_commune":"44109","ville":"Nantes","code_activite":"47.79Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00778899500012","societe":"MAISON FERRAND","etablissement":"Lyon · Les Halles","repertoire":{"categorie_juridique":"5710","enseigne":"MAISON FERRAND","adresse":"102 cours Lafayette","complement_adresse":null,"code_postal":"69003","code_commune":"69383","ville":"Lyon","code_activite":"47.29Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00778899500020","societe":"MAISON FERRAND","etablissement":"Fort-de-France · Martinique","repertoire":{"categorie_juridique":"5710","enseigne":"MAISON FERRAND","adresse":"12 rue Victor Hugo","complement_adresse":null,"code_postal":"97200","code_commune":"97209","ville":"Fort-de-France","code_activite":"47.29Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00778899500046","societe":"MAISON FERRAND","etablissement":"Marigot · Boutique et location de voitures","repertoire":{"categorie_juridique":"5710","enseigne":"MAISON FERRAND","adresse":"8 rue de la République","complement_adresse":null,"code_postal":"97150","code_commune":"97801","ville":"Marigot","code_activite":"47.19B","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00778899500061","societe":"MAISON FERRAND","etablissement":"Gustavia · Hôtel","repertoire":{"categorie_juridique":"5710","enseigne":"MAISON FERRAND","adresse":"12 rue du Roi Oscar II","complement_adresse":null,"code_postal":"97133","code_commune":"97701","ville":"Gustavia","code_activite":"55.10Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00778899500079","societe":"MAISON FERRAND","etablissement":"Saint-Pierre · Gîte","repertoire":{"categorie_juridique":"5710","enseigne":"MAISON FERRAND","adresse":"4 rue du Docteur Dunan","complement_adresse":null,"code_postal":"97500","code_commune":"97502","ville":"Saint-Pierre","code_activite":"55.20Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00889900700010","societe":"L. MARCHAND, BOULANGERE","etablissement":"Boulangerie Marchand","repertoire":{"categorie_juridique":"1000","enseigne":"BOULANGERIE MARCHAND","adresse":"5 rue des Fours","complement_adresse":null,"code_postal":"37000","code_commune":"37261","ville":"Tours","code_activite":"10.71C","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00990011900018","societe":"CABINET EXEMPLE","etablissement":"Cabinet Exemple · Lyon 2e","repertoire":{"categorie_juridique":"5710","enseigne":"CABINET EXEMPLE","adresse":"18 rue de la République","complement_adresse":null,"code_postal":"69002","code_commune":"69382","ville":"Lyon","code_activite":"69.20Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00778899500038","societe":"MAISON FERRAND","etablissement":"Cave Ferrand · Terreaux (répertoire Sirene simulé)","repertoire":{"categorie_juridique":"5710","enseigne":"CAVE FERRAND","adresse":"5 place des Terreaux","complement_adresse":null,"code_postal":"69001","code_commune":"69381","ville":"Lyon","code_activite":"47.25Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00778899500053","societe":"MAISON FERRAND","etablissement":"Cayenne (répertoire Sirene simulé)","repertoire":{"categorie_juridique":"5710","enseigne":null,"adresse":"12 avenue du Général de Gaulle","complement_adresse":null,"code_postal":"97300","code_commune":"97302","ville":"Cayenne","code_activite":"47.29Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00445995400022","societe":"LEBRUN MOBILE","etablissement":"Part-Dieu (répertoire Sirene simulé)","repertoire":{"categorie_juridique":"5710","enseigne":"LEBRUN MOBILE PART DIEU","adresse":"17 rue du Docteur Bouchut","complement_adresse":null,"code_postal":"69003","code_commune":"69383","ville":"Lyon","code_activite":"47.42Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00556990000045","societe":"MOBILE EXPRESS","etablissement":"Boutique Nation (répertoire Sirene simulé)","repertoire":{"categorie_juridique":"5710","enseigne":"BOUTIQUE NATION","adresse":"21 place de la Nation","complement_adresse":null,"code_postal":"75012","code_commune":"75112","ville":"Paris","code_activite":"47.42Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00556990000060","societe":"MOBILE EXPRESS","etablissement":"Paris 11e · Roquette (répertoire Sirene simulé)","repertoire":{"categorie_juridique":"5710","enseigne":null,"adresse":"9 rue de la Roquette","complement_adresse":null,"code_postal":"75011","code_commune":"75111","ville":"Paris","code_activite":"47.42Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00667931000026","societe":"TROC MULTIMEDIA","etablissement":"Rezé (répertoire Sirene simulé)","repertoire":{"categorie_juridique":"5499","enseigne":"TROC MULTIMEDIA REZE","adresse":"2 avenue de la Libération","complement_adresse":null,"code_postal":"44400","code_commune":"44143","ville":"Rezé","code_activite":"47.79Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00778899500087","societe":"MAISON FERRAND","etablissement":"Croix-Rousse, fermé (répertoire Sirene simulé)","repertoire":{"categorie_juridique":"5710","enseigne":"FERRAND CROIX-ROUSSE","adresse":"3 place de la Croix-Rousse","complement_adresse":null,"code_postal":"69004","code_commune":"69384","ville":"Lyon","code_activite":"47.29Z","nomenclature_activite":"naf_rev2","etat":"ferme","diffusion_partielle":false}},{"valeur":"00778899500095","societe":"MAISON FERRAND","etablissement":"Villeurbanne, en diffusion partielle (répertoire Sirene simulé)","repertoire":{"categorie_juridique":"5710","enseigne":"FERRAND VILLEURBANNE","adresse":null,"complement_adresse":null,"code_postal":null,"code_commune":"69266","ville":"Villeurbanne","code_activite":"47.11G","nomenclature_activite":"naf_2025","etat":"actif","diffusion_partielle":true}}],"iban":[]});
+const NUMEROS_FICTIFS = Object.freeze({"verifie_le":"2026-12-08","regle":"Chaque numéro passe la clé de Luhn (SIREN, SIRET) ou la clé 97 (IBAN) et n'est attribué à aucune entreprise : les SIREN commencent par 00, aucun n'existe au répertoire des entreprises (recherche-entreprises.api.gouv.fr, interrogé le 2026-12-08, et le 2026-12-09 pour 001029388 et 00102938800012). Un numéro se vérifie encore avant d'entrer ici ; aucun numéro réel n'est jamais utilisé.","repertoire":"Chaque SIRET porte son entrée au répertoire Sirene simulé (Services.insee, plan 1.11) : catégorie juridique de son unité légale (la même pour tous les SIRET d'un SIREN, celle de la société dans les données fictives), enseigne, nom commercial (dénomination usuelle de l'établissement), ligne d'adresse (adresse, complément), code postal, code officiel de commune et ville, code d'activité et sa nomenclature (naf_rev2 ou naf_2025), état (actif ou ferme) et diffusion partielle. En diffusion partielle, le répertoire ne diffuse ni la voie, ni le complément, ni le code postal, et, pour un entrepreneur individuel (catégorie juridique 1000) comme pour une unité de la catégorie 2 (groupement de droit privé non doté de la personnalité morale), ni l'enseigne ni le nom commercial ; la commune et le code d'activité restent diffusés, et l'enseigne et le nom commercial d'une personne morale aussi (insee.fr, « Diffusion partielle des données », https://www.insee.fr/fr/information/7456564 ; API Entreprise, « Adresse établissement en open data »). Tout autre numéro est inconnu au répertoire.","siren":[{"valeur":"001122332","societe":"ATELIER MOREL"},{"valeur":"002233443","societe":"HOTEL DES TILLEULS"},{"valeur":"003344553","societe":"DR A. K."},{"valeur":"004459954","societe":"LEBRUN MOBILE"},{"valeur":"005569900","societe":"MOBILE EXPRESS"},{"valeur":"006679310","societe":"TROC MULTIMEDIA"},{"valeur":"007788995","societe":"MAISON FERRAND"},{"valeur":"008899007","societe":"L. MARCHAND, BOULANGERE"},{"valeur":"009900119","societe":"CABINET EXEMPLE"},{"valeur":"001029388","societe":"INDIVISION ROCHE"}],"siret":[{"valeur":"00112233200016","societe":"ATELIER MOREL","etablissement":"Atelier Morel · Grands Champs","repertoire":{"categorie_juridique":"5710","enseigne":"ATELIER MOREL","nom_commercial":null,"adresse":"ZA des Grands Champs, lot 12","complement_adresse":null,"code_postal":"69800","code_commune":"69290","ville":"Saint-Priest","code_activite":"43.32A","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00223344300015","societe":"HOTEL DES TILLEULS","etablissement":"Hôtel des Tilleuls","repertoire":{"categorie_juridique":"5499","enseigne":"HOTEL DES TILLEULS","nom_commercial":null,"adresse":"3 place des Tilleuls","complement_adresse":null,"code_postal":"21200","code_commune":"21054","ville":"Beaune","code_activite":"55.10Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00334455300015","societe":"DR A. K.","etablissement":"Cabinet médical du Dr A. K.","repertoire":{"categorie_juridique":"1000","enseigne":null,"nom_commercial":null,"adresse":"Cabinet médical, 14 rue Pasteur","complement_adresse":null,"code_postal":"81000","code_commune":"81004","ville":"Albi","code_activite":"86.21Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00445995400014","societe":"LEBRUN MOBILE","etablissement":"Lyon 3e · Guillotière","repertoire":{"categorie_juridique":"5710","enseigne":"LEBRUN MOBILE","nom_commercial":null,"adresse":"48 cours Gambetta","complement_adresse":null,"code_postal":"69003","code_commune":"69383","ville":"Lyon","code_activite":"47.42Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00556990000011","societe":"MOBILE EXPRESS","etablissement":"Paris 11e · Oberkampf","repertoire":{"categorie_juridique":"5710","enseigne":"MOBILE EXPRESS","nom_commercial":null,"adresse":"112 rue Oberkampf","complement_adresse":null,"code_postal":"75011","code_commune":"75111","ville":"Paris","code_activite":"47.42Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00556990000029","societe":"MOBILE EXPRESS","etablissement":"Montreuil · Croix-de-Chavaux","repertoire":{"categorie_juridique":"5710","enseigne":"MOBILE EXPRESS","nom_commercial":null,"adresse":"4 place de la Croix-de-Chavaux","complement_adresse":null,"code_postal":"93100","code_commune":"93048","ville":"Montreuil","code_activite":"47.42Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00556990000037","societe":"MOBILE EXPRESS","etablissement":"Vincennes · Château","repertoire":{"categorie_juridique":"5710","enseigne":"MOBILE EXPRESS","nom_commercial":null,"adresse":"18 avenue du Château","complement_adresse":null,"code_postal":"94300","code_commune":"94080","ville":"Vincennes","code_activite":"47.79Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00667931000018","societe":"TROC MULTIMEDIA","etablissement":"Nantes · Talensac","repertoire":{"categorie_juridique":"5499","enseigne":"TROC MULTIMEDIA","nom_commercial":null,"adresse":"7 rue Talensac","complement_adresse":null,"code_postal":"44000","code_commune":"44109","ville":"Nantes","code_activite":"47.79Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00778899500012","societe":"MAISON FERRAND","etablissement":"Lyon · Les Halles","repertoire":{"categorie_juridique":"5710","enseigne":"MAISON FERRAND","nom_commercial":null,"adresse":"102 cours Lafayette","complement_adresse":null,"code_postal":"69003","code_commune":"69383","ville":"Lyon","code_activite":"47.29Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00778899500020","societe":"MAISON FERRAND","etablissement":"Fort-de-France · Martinique","repertoire":{"categorie_juridique":"5710","enseigne":"MAISON FERRAND","nom_commercial":null,"adresse":"12 rue Victor Hugo","complement_adresse":null,"code_postal":"97200","code_commune":"97209","ville":"Fort-de-France","code_activite":"47.29Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00778899500046","societe":"MAISON FERRAND","etablissement":"Marigot · Boutique et location de voitures","repertoire":{"categorie_juridique":"5710","enseigne":"MAISON FERRAND","nom_commercial":null,"adresse":"8 rue de la République","complement_adresse":null,"code_postal":"97150","code_commune":"97801","ville":"Marigot","code_activite":"47.19B","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00778899500061","societe":"MAISON FERRAND","etablissement":"Gustavia · Hôtel","repertoire":{"categorie_juridique":"5710","enseigne":"MAISON FERRAND","nom_commercial":null,"adresse":"12 rue du Roi Oscar II","complement_adresse":null,"code_postal":"97133","code_commune":"97701","ville":"Gustavia","code_activite":"55.10Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00778899500079","societe":"MAISON FERRAND","etablissement":"Saint-Pierre · Gîte","repertoire":{"categorie_juridique":"5710","enseigne":"MAISON FERRAND","nom_commercial":null,"adresse":"4 rue du Docteur Dunan","complement_adresse":null,"code_postal":"97500","code_commune":"97502","ville":"Saint-Pierre","code_activite":"55.20Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00889900700010","societe":"L. MARCHAND, BOULANGERE","etablissement":"Boulangerie Marchand","repertoire":{"categorie_juridique":"1000","enseigne":"BOULANGERIE MARCHAND","nom_commercial":null,"adresse":"5 rue des Fours","complement_adresse":null,"code_postal":"37000","code_commune":"37261","ville":"Tours","code_activite":"10.71C","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00990011900018","societe":"CABINET EXEMPLE","etablissement":"Cabinet Exemple · Lyon 2e","repertoire":{"categorie_juridique":"5710","enseigne":"CABINET EXEMPLE","nom_commercial":null,"adresse":"18 rue de la République","complement_adresse":null,"code_postal":"69002","code_commune":"69382","ville":"Lyon","code_activite":"69.20Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00778899500038","societe":"MAISON FERRAND","etablissement":"Cave Ferrand · Terreaux (répertoire Sirene simulé)","repertoire":{"categorie_juridique":"5710","enseigne":"CAVE FERRAND","nom_commercial":null,"adresse":"5 place des Terreaux","complement_adresse":null,"code_postal":"69001","code_commune":"69381","ville":"Lyon","code_activite":"47.25Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00778899500053","societe":"MAISON FERRAND","etablissement":"Cayenne (répertoire Sirene simulé)","repertoire":{"categorie_juridique":"5710","enseigne":null,"nom_commercial":null,"adresse":"12 avenue du Général de Gaulle","complement_adresse":null,"code_postal":"97300","code_commune":"97302","ville":"Cayenne","code_activite":"47.29Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00445995400022","societe":"LEBRUN MOBILE","etablissement":"Part-Dieu (répertoire Sirene simulé)","repertoire":{"categorie_juridique":"5710","enseigne":"LEBRUN MOBILE PART DIEU","nom_commercial":null,"adresse":"17 rue du Docteur Bouchut","complement_adresse":null,"code_postal":"69003","code_commune":"69383","ville":"Lyon","code_activite":"47.42Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00556990000045","societe":"MOBILE EXPRESS","etablissement":"Boutique Nation (répertoire Sirene simulé)","repertoire":{"categorie_juridique":"5710","enseigne":"BOUTIQUE NATION","nom_commercial":null,"adresse":"21 place de la Nation","complement_adresse":null,"code_postal":"75012","code_commune":"75112","ville":"Paris","code_activite":"47.42Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00556990000060","societe":"MOBILE EXPRESS","etablissement":"Paris 11e · Roquette (répertoire Sirene simulé)","repertoire":{"categorie_juridique":"5710","enseigne":null,"nom_commercial":null,"adresse":"9 rue de la Roquette","complement_adresse":null,"code_postal":"75011","code_commune":"75111","ville":"Paris","code_activite":"47.42Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00667931000026","societe":"TROC MULTIMEDIA","etablissement":"Rezé (répertoire Sirene simulé)","repertoire":{"categorie_juridique":"5499","enseigne":"TROC MULTIMEDIA REZE","nom_commercial":null,"adresse":"2 avenue de la Libération","complement_adresse":null,"code_postal":"44400","code_commune":"44143","ville":"Rezé","code_activite":"47.79Z","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":false}},{"valeur":"00778899500087","societe":"MAISON FERRAND","etablissement":"Croix-Rousse, fermé (répertoire Sirene simulé)","repertoire":{"categorie_juridique":"5710","enseigne":"FERRAND CROIX-ROUSSE","nom_commercial":null,"adresse":"3 place de la Croix-Rousse","complement_adresse":null,"code_postal":"69004","code_commune":"69384","ville":"Lyon","code_activite":"47.29Z","nomenclature_activite":"naf_rev2","etat":"ferme","diffusion_partielle":false}},{"valeur":"00778899500095","societe":"MAISON FERRAND","etablissement":"Villeurbanne, en diffusion partielle (répertoire Sirene simulé)","repertoire":{"categorie_juridique":"5710","enseigne":"FERRAND VILLEURBANNE","nom_commercial":null,"adresse":null,"complement_adresse":null,"code_postal":null,"code_commune":"69266","ville":"Villeurbanne","code_activite":"47.11G","nomenclature_activite":"naf_2025","etat":"actif","diffusion_partielle":true}},{"valeur":"00102938800012","societe":"INDIVISION ROCHE","etablissement":"Indivision (catégorie juridique 2110), en diffusion partielle (répertoire Sirene simulé)","repertoire":{"categorie_juridique":"2110","enseigne":null,"nom_commercial":null,"adresse":null,"complement_adresse":null,"code_postal":null,"code_commune":"69383","ville":"Lyon","code_activite":"68.20B","nomenclature_activite":"naf_rev2","etat":"actif","diffusion_partielle":true}}],"iban":[]});
 /* Empreintes de la maquette (plan, 1.2) : SHA-256 et HMAC-SHA256 synchrones, écrits ici sans aucune interface du
    navigateur (ils se chargent aussi dans Node par vm), JSON canonique (clés triées à toute profondeur), identifiants
    déterministes (uuid tirés d'une graine) et mots de passe de la démonstration.
@@ -3817,7 +3819,7 @@ const Numeros = (() => {
 /* Schéma de la base de la maquette, généré par maquette/outils/generer_schema.py depuis cahier/2-base-de-donnees/.
    Ne pas modifier à la main : changer cahier/2, relancer le script et relire le diff (plan, 1.3 ; contrôle C1). */
 const SCHEMA = Object.freeze({
-  version: '03f1c61036fd7acd9937cd041d323b74564b49407d49f1e7f9234f3b7267f920',
+  version: '772a3d54d9c6e6718d92bdc3fcb1901594402fb71599d00e118d6c509ce04dfc',
   tables: {
     actions_traitees: {
       partie: 6,
@@ -6021,6 +6023,7 @@ const SCHEMA = Object.freeze({
         { nom: 'etablissements_numero_enregistrement_a_13_chiffres', sql: "numero_enregistrement_hebergeur IS NULL OR numero_enregistrement_hebergeur ~ '^[0-9]{13}$'" },
         { nom: 'etablissements_statut_connu', sql: "statut IN ('actif', 'suspendu', 'ferme')" },
         { nom: 'etablissements_motif_fermeture_connu', sql: "motif_fermeture IS NULL OR motif_fermeture IN ('temporaire', 'cessation', 'cession')" },
+        { nom: 'etablissements_adresse_en_diffusion_partielle', sql: "NOT diffusion_partielle OR (adresse IS NOT NULL AND adresse ~ '\\S' AND code_postal IS NOT NULL)" },
       ],
       declencheurs: [
         'etablissements_sans_suppression_delete',
@@ -13356,6 +13359,71 @@ const Horloge = (() => {
   return Object.freeze({ ancrer, maintenant, jourUtc, avancer, autoriserLeModeTest });
 })();
 
+/* Le calendrier de chaque territoire (outillage.md, « Heures et fuseaux », décision de l'éditeur du 08/12/2026) : le
+   seul endroit de la base qui connaît un fuseau, comme la classe Calendrier de PILIQI. Chaque établissement suit l'heure
+   locale de son territoire : la métropole et la Corse celle de Paris, chaque territoire d'outre-mer la sienne,
+   Saint-Pierre-et-Miquelon seul à changer d'heure, aux dates de l'Amérique du Nord (tables du fuseau IANA).
+
+   Un instant s'enregistre et se compare en UTC ; seul le jour qu'il donne dans un territoire passe par ce fichier, par
+   Intl.DateTimeFormat avec le fuseau du territoire, jamais avec celui du poste. Le jour se rend « AAAA-MM-JJ », sans
+   fuseau ni heure.
+
+   Ce fichier n'utilise ni le DOM ni window. */
+const Calendrier = (() => {
+  'use strict';
+
+  /** Le fuseau IANA de chaque territoire de etablissements.territoire (cahier/2, etablissements_territoire_connu). */
+  const FUSEAUX = Object.freeze({
+    metropole: 'Europe/Paris',
+    corse: 'Europe/Paris',
+    guadeloupe: 'America/Guadeloupe',
+    martinique: 'America/Martinique',
+    guyane: 'America/Cayenne',
+    reunion: 'Indian/Reunion',
+    mayotte: 'Indian/Mayotte',
+    saint_martin: 'America/Marigot',
+    saint_barthelemy: 'America/St_Barthelemy',
+    saint_pierre_et_miquelon: 'America/Miquelon',
+  });
+  const INSTANT = /^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(?:\.[0-9]{1,6})?Z$/u;
+  const formats = new Map();
+
+  function erreur(texte) {
+    return new ErreurTechnique(`Calendrier : ${texte}`, { motif: 'calendrier' });
+  }
+
+  /** Le fuseau IANA d'un territoire ; un territoire inconnu est une erreur du code, jamais un fuseau par défaut. */
+  function fuseau(territoire) {
+    if (typeof territoire !== 'string' || !Object.prototype.hasOwnProperty.call(FUSEAUX, territoire)) {
+      throw erreur(`territoire inconnu : ${String(territoire)}`);
+    }
+    return FUSEAUX[territoire];
+  }
+
+  /** Le format des jours d'un fuseau, construit une fois. */
+  function formatDuFuseau(zone) {
+    if (!formats.has(zone)) {
+      formats.set(zone, new Intl.DateTimeFormat('en-CA', { timeZone: zone, year: 'numeric', month: '2-digit', day: '2-digit', calendar: 'gregory', numberingSystem: 'latn' }));
+    }
+    return formats.get(zone);
+  }
+
+  /**
+   * Le jour « AAAA-MM-JJ » qu'un instant UTC (« AAAA-MM-JJThh:mm:ss[.fraction]Z ») donne au calendrier d'un établissement,
+   * celui de son territoire (plan, « Calendrier ») ; un établissement sans territoire n'a pas de calendrier.
+   */
+  function jour(etablissement, instant) {
+    const zone = fuseau(etablissement !== null && typeof etablissement === 'object' ? etablissement.territoire : undefined);
+    if (typeof instant !== 'string' || !INSTANT.test(instant) || Number.isNaN(new Date(instant).getTime())) {
+      throw erreur(`instant illisible : ${String(instant)}`);
+    }
+    const parties = Object.fromEntries(formatDuFuseau(zone).formatToParts(new Date(instant)).map((partie) => [partie.type, partie.value]));
+    return `${parties.year}-${parties.month}-${parties.day}`;
+  }
+
+  return Object.freeze({ FUSEAUX, fuseau, jour });
+})();
+
 /* La recherche sans casse ni accents de la maquette (plan, 1.2) : l'unique pliage de toutes ses recherches, qui
    reproduit exactement la fonction SQL `sans_casse_ni_accents` de PILIQI (cahier/2-base-de-donnees/
    0-reglages-et-fonctions-de-la-base.md), pour que la maquette trouve ce que PILIQI trouve : « creme » trouve « Crème »,
@@ -14636,7 +14704,8 @@ __base.definir('lp', (() => {
   /**
    * Corps de LP-01. Espace d'administration, pour le propriétaire et, dans sa portée, un administrateur : la liste et le tableau de bord
    * des établissements et des membres, limités à la portée de la personne. Les établissements de sa portée, avec leurs
-   * activités, leur période d'activité ouverte et le nombre de leurs responsables, vendeurs et observateurs actifs ;
+   * activités, leur période d'activité ouverte, le jour de leur fermeture (ferme_le, au calendrier de leur territoire) et
+   * le nombre de leurs responsables, vendeurs et observateurs actifs ;
    * est_etablissement_principal, qui dit quelque chose des autres établissements (cahier/2, « vue de la société »),
    * seulement au propriétaire et à l'administrateur de tous les établissements, null pour un administrateur d'une
    * sélection, comme Lire ; les comptes qu'il gère : pour le propriétaire, les administrateurs (avec leur portée) et
@@ -14646,6 +14715,20 @@ __base.definir('lp', (() => {
    * propriétaire et, dans le panneau de son établissement, au responsable d'un vendeur ou d'un observateur (Lire).
    * Hors de l'espace de la société : Introuvable ; un autre compte de l'espace de la société : RefusAutorisation.
    */
+  /**
+   * Le jour de la fermeture d'un établissement fermé : la fin de la dernière de ses périodes d'activité, au calendrier de
+   * son territoire (Calendrier.jour : « AAAA-MM-JJ », jamais l'instant) ; null pour un établissement ouvert, pour un
+   * établissement fermé sans aucune période d'activité, et pour un établissement sans territoire (aucun calendrier).
+   */
+  function fermeLe(lecteur, etablissement) {
+    if (etablissement.statut === 'actif' || etablissement.territoire === null) {
+      return null;
+    }
+    const fins = lecteur.lire('periodes_activite', (ligne) => ligne.societe_id === etablissement.societe_id
+      && ligne.etablissement_id === etablissement.id && ligne.fin !== null).map((ligne) => ligne.fin).sort();
+    return fins.length === 0 ? null : Calendrier.jour(etablissement, fins[fins.length - 1]);
+  }
+
   function adminEtablissementsEtMembres(lecteur, session) {
     if (session.user_id === null || session.espace !== 'societe') {
       throw new Introuvable();
@@ -14680,6 +14763,7 @@ __base.definir('lp', (() => {
         est_etablissement_principal: voitTouteLaSociete ? etablissement.est_etablissement_principal : null,
         proprietaire_vend: etablissement.proprietaire_vend,
         periode_ouverte: lecteur.lire('periodes_activite', (ligne) => ligne.etablissement_id === etablissement.id && ligne.fin === null).length > 0,
+        ferme_le: fermeLe(lecteur, etablissement),
         nombre_responsables: compterLeRole('responsable'),
         nombre_vendeurs: compterLeRole('vendeur'),
         nombre_observateurs: compterLeRole('observateur'),
@@ -15188,17 +15272,24 @@ const Messages = (() => {
    - Services.insee.etablissement(siret) : l'entrée du SIRET, ou null s'il est inconnu au répertoire ;
    - Services.insee.etablissements(siren) : les entrées actives du SIREN, dans l'ordre de leur SIRET ;
    - Services.insee.lectures() : le nombre de lectures du répertoire depuis le chargement de la page (les deux
-     fonctions ci-dessus), que lisent les tests : un geste refusé avant la lecture ne le fait pas avancer.
+     fonctions ci-dessus), que lisent les tests : un geste refusé avant la lecture ne le fait pas avancer ;
+   - Services.insee.panne(muet) : en mode test seulement (Services.autoriserLeModeTest, appelé par le démarrage de la
+     page en mode test, jamais par la page publique), rend le répertoire muet (true) ou le fait répondre de nouveau
+     (false). Muet, chaque lecture compte et lève une ErreurTechnique de motif service_muet, comme une API Sirene qui ne
+     répond pas : le geste qui le lisait la rend en refus du catalogue, sans rien écrire.
    Le répertoire est celui de fictif/numeros-fictifs.json (constante NUMEROS_FICTIFS) : chaque SIRET de la liste porte
    son entrée (« repertoire ») ; tout autre numéro est inconnu. Une entrée : son SIRET, la catégorie juridique de son
    unité légale (quatre chiffres, comme la réponse de l'API Sirene pour un SIRET, qui porte les données de son unité
-   légale ; la même pour tous les SIRET d'un SIREN), son enseigne, sa ligne d'adresse (adresse, complement_adresse), son
-   code postal, son code officiel de commune et sa ville, son code d'activité et sa nomenclature (naf_rev2 ou
-   naf_2025), son état (actif ou ferme) et sa diffusion partielle. En diffusion partielle, le répertoire ne diffuse ni
-   la voie, ni le complément, ni le code postal, et, pour un entrepreneur individuel (catégorie juridique 1000), ni
-   l'enseigne ; la commune et le code d'activité restent diffusés, et l'enseigne d'une personne morale aussi
-   (insee.fr, « Diffusion partielle des données », https://www.insee.fr/fr/information/7456564 ; API Entreprise,
-   « Adresse établissement en open data » : code postal « [ND] » en diffusion partielle). Les valeurs sont celles du
+   légale ; la même pour tous les SIRET d'un SIREN), son enseigne, son nom commercial (la dénomination usuelle de
+   l'établissement), sa ligne d'adresse (adresse, complement_adresse), son code postal, son code officiel de commune et
+   sa ville, son code d'activité et sa nomenclature (naf_rev2 ou naf_2025), son état (actif ou ferme) et sa diffusion
+   partielle. En diffusion partielle, le répertoire ne diffuse ni la voie, ni le complément, ni le code postal, et, pour
+   un entrepreneur individuel (catégorie juridique 1000) comme pour une unité de la catégorie 2 (groupement de droit
+   privé non doté de la personnalité morale : indivision, société créée de fait, société en participation, fiducie…,
+   dont « le droit d'opposition s'applique de la même façon que pour les entreprises individuelles »), ni l'enseigne ni
+   le nom commercial ; la commune et le code d'activité restent diffusés, et l'enseigne et le nom commercial d'une
+   personne morale aussi (insee.fr, « Diffusion partielle des données », https://www.insee.fr/fr/information/7456564 ;
+   API Entreprise, « Adresse établissement en open data » : code postal « [ND] » en diffusion partielle). Les valeurs sont celles du
    répertoire, telles quelles : le geste qui les écrit les contrôle comme une saisie, PILIQI ne faisant pas confiance à
    un service extérieur. Les entrées se lisent une fois, au chargement ; une entrée mal formée arrête la page
    (ErreurTechnique, motif services). Les écrans n'en reçoivent que la liste des établissements actifs du SIREN de la
@@ -15208,12 +15299,19 @@ const Services = (() => {
 
   const ETATS = Object.freeze(['actif', 'ferme']);
   const NOMENCLATURES = Object.freeze(['naf_rev2', 'naf_2025']);
-  const CHAMPS_TEXTE = Object.freeze(['enseigne', 'adresse', 'complement_adresse', 'code_postal', 'code_commune', 'ville', 'code_activite', 'nomenclature_activite']);
+  const CHAMPS_TEXTE = Object.freeze(['enseigne', 'nom_commercial', 'adresse', 'complement_adresse', 'code_postal', 'code_commune', 'ville', 'code_activite', 'nomenclature_activite']);
   const CHAMPS = Object.freeze(['categorie_juridique', ...CHAMPS_TEXTE, 'etat', 'diffusion_partielle']);
   /** Ce que le répertoire ne diffuse jamais d'un établissement en diffusion partielle. */
   const CACHES_EN_DIFFUSION_PARTIELLE = Object.freeze(['adresse', 'complement_adresse', 'code_postal']);
-  /** La catégorie juridique de l'entrepreneur individuel, dont la diffusion partielle cache aussi l'enseigne. */
+  /** Ce que la diffusion partielle cache en plus pour une unité qui se traite comme un entrepreneur individuel. */
+  const CACHES_POUR_UNE_PERSONNE = Object.freeze(['enseigne', 'nom_commercial']);
+  /** La catégorie juridique de l'entrepreneur individuel. */
   const ENTREPRENEUR_INDIVIDUEL = '1000';
+  /**
+   * Vrai pour une unité dont la diffusion partielle cache aussi l'enseigne et le nom commercial : l'entrepreneur
+   * individuel (1000), et toute unité de la catégorie 2 (son code commence par 2), traitée comme lui par l'INSEE.
+   */
+  const cacheAussiLeNom = (categorie) => categorie === ENTREPRENEUR_INDIVIDUEL || categorie.startsWith('2');
 
   /** L'entrée d'un SIRET de la liste, contrôlée et gelée. */
   function entreeDuRepertoire(numero) {
@@ -15249,7 +15347,7 @@ const Services = (() => {
       throw erreur('diffusion_partielle est un booléen');
     }
     if (repertoire.diffusion_partielle) {
-      const caches = repertoire.categorie_juridique === ENTREPRENEUR_INDIVIDUEL ? ['enseigne', ...CACHES_EN_DIFFUSION_PARTIELLE] : CACHES_EN_DIFFUSION_PARTIELLE;
+      const caches = cacheAussiLeNom(repertoire.categorie_juridique) ? [...CACHES_POUR_UNE_PERSONNE, ...CACHES_EN_DIFFUSION_PARTIELLE] : CACHES_EN_DIFFUSION_PARTIELLE;
       if (caches.some((champ) => repertoire[champ] !== null)) {
         throw erreur(`en diffusion partielle, le répertoire ne diffuse pas ${caches.join(', ')}`);
       }
@@ -15276,16 +15374,26 @@ const Services = (() => {
     REPERTOIRE.set(entree.siret, entree);
   });
   let lues = 0;
+  let modeTest = false;
+  let muet = false;
+
+  /** Une lecture du répertoire : elle compte ; le répertoire muet (panne simulée), elle lève ErreurTechnique, motif service_muet. */
+  function lire() {
+    lues += 1;
+    if (muet) {
+      throw new ErreurTechnique('répertoire Sirene simulé : il ne répond pas', { motif: 'service_muet' });
+    }
+  }
 
   /** L'entrée du répertoire d'un SIRET (14 chiffres), ou null quand il y est inconnu. */
   function etablissement(siret) {
-    lues += 1;
+    lire();
     return typeof siret === 'string' && REPERTOIRE.has(siret) ? REPERTOIRE.get(siret) : null;
   }
 
   /** Les entrées actives d'un SIREN (9 chiffres), dans l'ordre de leur SIRET ; aucune pour un autre numéro. */
   function etablissements(siren) {
-    lues += 1;
+    lire();
     if (typeof siren !== 'string' || !/^[0-9]{9}$/u.test(siren)) {
       return Object.freeze([]);
     }
@@ -15299,7 +15407,23 @@ const Services = (() => {
     return lues;
   }
 
-  return Object.freeze({ insee: Object.freeze({ etablissement, etablissements, lectures }) });
+  /** Autorise Services.insee.panne : le démarrage de la page le fait seulement en mode test. */
+  function autoriserLeModeTest() {
+    modeTest = true;
+  }
+
+  /** Rend le répertoire muet (true) ou le fait répondre de nouveau (false), en mode test seulement. */
+  function panne(etat) {
+    if (!modeTest) {
+      throw new ErreurTechnique('répertoire Sirene simulé : la panne n\'est permise qu\'en mode test', { motif: 'services' });
+    }
+    if (typeof etat !== 'boolean') {
+      throw new ErreurTechnique('répertoire Sirene simulé : la panne reçoit true ou false', { motif: 'services' });
+    }
+    muet = etat;
+  }
+
+  return Object.freeze({ autoriserLeModeTest, insee: Object.freeze({ etablissement, etablissements, lectures, panne }) });
 })();
 
 /**
@@ -15307,8 +15431,9 @@ const Services = (() => {
  * sans argument, rien d'autre (correction du second contrôle, D3), pour l'assistant de création d'un établissement :
  * seulement au compte que la garde de etablissement.creer laisse passer dans l'espace de sa session
  * (Autorisations.gestesDeLaSociete), si bien que le panneau d'un établissement n'y lit jamais les autres
- * établissements de la société. Sans session, avec un argument, ou pour un autre compte, une liste vide. La session se
- * lit à l'appel, dans la base.
+ * établissements de la société. Sans session, avec un argument, ou pour un autre compte, une liste vide ; le répertoire
+ * muet aussi (l'assistant propose alors de saisir le NIC, et la création dit la panne). La session se lit à l'appel,
+ * dans la base.
  */
 const SERVICES_DES_ECRANS = Object.freeze({
   insee: Object.freeze({
@@ -15318,7 +15443,17 @@ const SERVICES_DES_ECRANS = Object.freeze({
         return Object.freeze([]);
       }
       const societe = __base.lecteurSansEcriture(__base.moteur()).un('societes', session.societe_id);
-      return societe === null ? Object.freeze([]) : Services.insee.etablissements(societe.siren);
+      if (societe === null) {
+        return Object.freeze([]);
+      }
+      try {
+        return Services.insee.etablissements(societe.siren);
+      } catch (erreur) {
+        if (erreur instanceof ErreurTechnique && erreur.detail.motif === 'service_muet') {
+          return Object.freeze([]);
+        }
+        throw erreur;
+      }
     },
   }),
 });
@@ -16799,6 +16934,22 @@ __base.definir('outils', (() => {
     return D.casesValables(tx, lieu).filter((cle) => (limite === null || limite.cases.includes(cle)) && passe(() => verifierLesCasesDUnMembre(tx, etat.role, lieu, [cle])));
   }
 
+  /**
+   * L'état qu'une fenêtre a lu à son ouverture, quand l'écran l'envoie (`lu`, une liste de cases) : le même, comme
+   * ensemble, que l'état d'aujourd'hui, sinon le refus refus.autorisations.changees_depuis_l_ouverture, avant toute
+   * écriture. Un changement fait depuis dans un autre onglet n'est jamais défait sans le dire (m9 de la revue).
+   */
+  function exigerLEtatLu(lu, nom, aujourdHui) {
+    if (lu === undefined) {
+      return;
+    }
+    const lues = O.listeDeTextes(lu, nom);
+    const actuelles = [...new Set(aujourdHui)].sort();
+    if (lues.length !== actuelles.length || lues.some((cle, rang) => cle !== actuelles[rang])) {
+      throw O.refus('refus.autorisations.changees_depuis_l_ouverture');
+    }
+  }
+
   GESTES.declarer('autorisations.cocher', {
     espace: ESPACES_CONNECTES,
     autorisation: null,
@@ -16807,13 +16958,18 @@ __base.definir('outils', (() => {
        ses établissements), et, pour un administrateur, ses cases de société. Personne ne modifie ses propres droits
        ni ceux du propriétaire. Vendeur ou observateur : le propriétaire ; un responsable de l'établissement, dans les
        siennes et jamais le livre de police ; un administrateur de tous les établissements, le livre de police seul.
-       Responsable, administrateur, membre du cabinet : le propriétaire seul. */
+       Responsable, administrateur, membre du cabinet : le propriétaire seul. Les fenêtres « Rôle et autorisations » et
+       « Modifier la portée et les autorisations de société » envoient aussi l'état lu à leur ouverture
+       (autorisations_lues, et autorisations_societe_lues pour les cases de société) : changé depuis, rien ne s'écrit. */
     action(tx, donnees, session, outils) {
       const auteur = outils.moi;
       const cible = compteVise(outils, donnees);
       const { etat, affectation, limite } = gardeDesCases(tx, outils, cible, donnees.etablissement);
       const voulues = O.listeDeTextes(donnees.autorisations, 'autorisations');
       const actuelles = D.casesDe(tx, affectation.id);
+      exigerLEtatLu(donnees.autorisations_lues, 'autorisations_lues', actuelles);
+      exigerLEtatLu(donnees.autorisations_societe_lues, 'autorisations_societe_lues',
+        tx.lire('autorisations_societe', (ligne) => ligne.user_id === cible.id && ligne.societe_id === cible.societe_id).map((ligne) => ligne.autorisation));
       const ajoutees = voulues.filter((cle) => !actuelles.includes(cle));
       const retirees = actuelles.filter((cle) => !voulues.includes(cle));
       const changees = [...ajoutees, ...retirees];
@@ -17182,24 +17338,61 @@ __base.definir('outils', (() => {
    * établissement en diffusion partielle, dont le répertoire ne diffuse que la commune et le code d'activité.
    */
   const CHAMPS_DE_LA_CREATION = Object.freeze(['nom', 'code', 'siret', 'adresse', 'complement_adresse', 'code_postal', 'email', 'activites', 'proprietaire_vend', 'mot_de_passe']);
+  /**
+   * Les champs que l'écran envoie à la fermeture et à la réouverture : l'établissement, le motif (à la fermeture) et le
+   * mot de passe redonné. Le statut, le territoire, une entrée du répertoire ou toute autre saisie sont refusés.
+   */
+  const CHAMPS_DE_LA_FERMETURE = Object.freeze(['etablissement', 'motif', 'mot_de_passe']);
+  const CHAMPS_DE_LA_REOUVERTURE = Object.freeze(['etablissement', 'mot_de_passe']);
+
+  /**
+   * Refuse en erreur de structure (refus.base.structure, le détail à la console) tout champ de la saisie que le geste ne
+   * déclare pas : la création, la réouverture et la fermeture d'un établissement refusent un tel champ, jamais ne le
+   * gardent ni ne l'ignorent.
+   */
+  function refuserLesChampsNonDeclares(donnees, champs) {
+    Object.keys(donnees).forEach((champ) => {
+      if (!champs.includes(champ)) {
+        throw new ErreurTechnique(`champ inconnu : ${champ}`, { motif: 'saisie' });
+      }
+    });
+  }
   const ADRESSE_TAPEE = Object.freeze(['adresse', 'complement_adresse', 'code_postal']);
   /** Le SIRET saisi, sans ses espaces ; une autre valeur qu'un texte est vide. */
   const siretSaisi = (valeur) => (typeof valeur === 'string' ? valeur.replace(/ /gu, '') : '');
+
+  /** Refuse un code déjà pris par un établissement de la société, quel que soit son statut (unicité (societe_id, code)). */
+  function verifierLeCodeLibreDansLaSociete(tx, societe, code) {
+    if (tx.lire('etablissements', (ligne) => ligne.societe_id === societe.id && ligne.code === code).length > 0) {
+      throw O.refus('refus.etablissements.etablissements_societe_id_code_unique');
+    }
+  }
+
+  /**
+   * La forme de la ligne d'adresse et du code postal tapés (ADRESSE_TAPEE), contrôlée avant la lecture du répertoire :
+   * un champ absent ou vide n'est pas tapé. Rend les valeurs tapées, contrôlées ; l'obligation de la voie et du code
+   * postal d'un établissement en diffusion partielle ne se sait qu'au répertoire : la base la tient à l'écriture
+   * (etablissements_adresse_en_diffusion_partielle).
+   */
+  function adresseTapee(donnees) {
+    return {
+      adresse: valeurDuChamp('adresse', donnees.adresse),
+      complement_adresse: valeurDuChamp('complement_adresse', donnees.complement_adresse),
+      code_postal: donnees.code_postal === undefined ? null : valeurDuChamp('code_postal', donnees.code_postal),
+    };
+  }
 
   /**
    * Les contrôles de la création qui ne dépendent pas du répertoire Sirene, faits avant sa lecture (par avant, en
    * lecture seule) puis de nouveau dans l'action (societe-et-etablissements.md : « Les contrôles de PILIQI
    * (autorisation, forme du SIRET, SIREN de la société, SIRET déjà pris) passent avant toute lecture du répertoire ») :
-   * l'autorisation, les champs saisis, la société active, le nom, le code, la forme du SIRET, son SIREN, le SIRET libre
-   * dans la société, les activités et « Je vends moi-même ici » avec le mot de passe. Rend les valeurs contrôlées.
+   * l'autorisation, les champs saisis, la société active, le nom, le code et le code déjà pris dans la société, la forme
+   * du SIRET, son SIREN, le SIRET libre dans la société, la forme de l'adresse tapée et de l'e-mail, les activités et
+   * « Je vends moi-même ici » avec le mot de passe. Rend les valeurs contrôlées.
    */
   function controlerLaCreation(tx, auteur, donnees) {
     exigerLaGestionDesEtablissements(tx, auteur, null, true);
-    Object.keys(donnees).forEach((champ) => {
-      if (!CHAMPS_DE_LA_CREATION.includes(champ)) {
-        throw new ErreurTechnique(`champ inconnu : ${champ}`, { motif: 'saisie' });
-      }
-    });
+    refuserLesChampsNonDeclares(donnees, CHAMPS_DE_LA_CREATION);
     const societe = tx.un('societes', auteur.societe_id);
     verifierLaSocieteActive(societe);
     const nom = O.texteObligatoire(donnees.nom, 150, 'refus.etablissements.nom_obligatoire');
@@ -17212,13 +17405,16 @@ __base.definir('outils', (() => {
       throw O.refus('refus.etablissements.siret_hors_du_siren');
     }
     verifierLeSiretLibreDansLaSociete(tx, societe, siret);
+    verifierLeCodeLibreDansLaSociete(tx, societe, code);
+    const tapee = adresseTapee(donnees);
+    const email = donnees.email === undefined ? null : valeurDuChamp('email', donnees.email);
     const activites = activitesSaisies(donnees.activites);
     const proprietaireVend = donnees.proprietaire_vend === undefined ? false : O.booleen(donnees.proprietaire_vend, 'proprietaire_vend');
     if (proprietaireVend) {
       exigerLeProprietaire(auteur);
       O.exigerLeMotDePasse(auteur, donnees.mot_de_passe);
     }
-    return { societe, nom, code, siret, activites, proprietaireVend };
+    return { societe, nom, code, siret, tapee, email, activites, proprietaireVend };
   }
 
   /**
@@ -17238,6 +17434,22 @@ __base.definir('outils', (() => {
     return repertoire;
   }
 
+  /**
+   * L'entrée du répertoire Sirene d'un SIRET (Services.insee), lue par avant une fois les contrôles de PILIQI passés.
+   * Le répertoire muet (ErreurTechnique de motif service_muet), le geste est refusé avec un message du catalogue, sans
+   * rien écrire ; toute autre erreur reste une erreur du code.
+   */
+  function lireLeRepertoire(siret) {
+    try {
+      return Services.insee.etablissement(siret);
+    } catch (erreur) {
+      if (erreur instanceof ErreurTechnique && erreur.detail.motif === 'service_muet') {
+        throw O.refus('refus.etablissements.repertoire_muet');
+      }
+      throw erreur;
+    }
+  }
+
   GESTES.declarer('etablissement.creer', {
     espace: ['societe', 'cabinet'],
     autorisation: null,
@@ -17245,8 +17457,8 @@ __base.definir('outils', (() => {
     /* Le répertoire Sirene de l'INSEE (Services.insee, plan 1.11), lu avant la transaction comme PILIQI l'interroge
        avant la sienne, et seulement une fois les contrôles de PILIQI passés (controlerLaCreation, en lecture seule) :
        l'entrée du SIRET saisi, ou null s'il y est inconnu. Elle va à l'action dans outils.service, jamais dans les
-       données. */
-    avant: async (donnees, session, enLectureSeule) => Services.insee.etablissement(enLectureSeule((tx, outils) => controlerLaCreation(tx, outils.moi, donnees).siret)),
+       données. Le répertoire muet, la création est refusée (lireLeRepertoire). */
+    avant: async (donnees, session, enLectureSeule) => lireLeRepertoire(enLectureSeule((tx, outils) => controlerLaCreation(tx, outils.moi, donnees).siret)),
     /* Le propriétaire, ou un administrateur autorisé à créer les établissements avec l'accès à tous, crée un
        établissement : SIRET à clé valide, du SIREN de la société, ni celui d'un de ses établissements ni réservé à
        l'historique de l'un d'eux, ces contrôles passés avant la lecture du répertoire ; actif au répertoire Sirene
@@ -17260,12 +17472,12 @@ __base.definir('outils', (() => {
        Mayotte, la création dit que l'octroi de mer n'est pas calculé. */
     action(tx, donnees, session, outils) {
       const auteur = outils.moi;
-      const { societe, nom, code, siret, activites, proprietaireVend } = controlerLaCreation(tx, auteur, donnees);
+      const { societe, nom, code, siret, tapee, email, activites, proprietaireVend } = controlerLaCreation(tx, auteur, donnees);
       const repertoire = entreeActiveAuRepertoire(outils.service, siret, 'etablissement.creer');
       if (!repertoire.diffusion_partielle && ADRESSE_TAPEE.some((champ) => donnees[champ] !== undefined)) {
         throw O.refus('refus.etablissements.adresse_du_repertoire');
       }
-      const ligne = repertoire.diffusion_partielle ? donnees : repertoire;
+      const ligne = repertoire.diffusion_partielle ? tapee : repertoire;
       const codePostal = ligne.code_postal === undefined || ligne.code_postal === null ? null : valeurDuChamp('code_postal', ligne.code_postal);
       const territoire = territoireDe(repertoire.code_commune, codePostal);
       const maintenant = tx.maintenant();
@@ -17280,7 +17492,7 @@ __base.definir('outils', (() => {
         code_postal: codePostal,
         code_commune: valeurDuChamp('code_commune', repertoire.code_commune),
         ville: valeurDuChamp('ville', repertoire.ville),
-        email: donnees.email === undefined ? null : valeurDuChamp('email', donnees.email),
+        email,
         etablissement_verifie_le: maintenant,
         code_activite: repertoire.code_activite,
         nomenclature_activite: repertoire.nomenclature_activite,
@@ -17335,6 +17547,11 @@ __base.definir('outils', (() => {
       case 'complement_adresse':
         return O.texteFacultatif(valeur, 255, 'refus.etablissements.adresse_invalide');
       case 'code_postal':
+        /* Vide (null, ou un texte fait d'espaces), il n'y a pas de code postal : pour un établissement en diffusion
+           partielle, la base le refuse (etablissements_adresse_en_diffusion_partielle), avec son message. */
+        if (valeur === null || (typeof valeur === 'string' && valeur.trim() === '')) {
+          return null;
+        }
         if (typeof valeur !== 'string' || !/^[0-9]{5}$/u.test(valeur.trim())) {
           throw O.refus('refus.etablissements.code_postal_invalide');
         }
@@ -17570,6 +17787,7 @@ __base.definir('outils', (() => {
       const auteur = outils.moi;
       const etablissement = etablissementVise(outils, donnees.etablissement);
       exigerLaGestionDesEtablissements(tx, auteur, etablissement.id, false);
+      refuserLesChampsNonDeclares(donnees, CHAMPS_DE_LA_FERMETURE);
       if (!['temporaire', 'cessation'].includes(donnees.motif)) {
         throw new ErreurTechnique('etablissement.fermer : motif inconnu', { motif: 'saisie' });
       }
@@ -17605,12 +17823,13 @@ __base.definir('outils', (() => {
 
   /**
    * Les contrôles de la réouverture qui ne dépendent pas du répertoire Sirene, faits avant sa lecture (par avant, en
-   * lecture seule) puis de nouveau dans l'action : l'établissement visé, l'autorisation, le mot de passe redonné, la
-   * société active, l'établissement fermé temporairement ou pour cessation. Rend l'établissement.
+   * lecture seule) puis de nouveau dans l'action : l'établissement visé, l'autorisation, les champs saisis, le mot de
+   * passe redonné, la société active, l'établissement fermé temporairement ou pour cessation. Rend l'établissement.
    */
   function controlerLaReouverture(tx, outils, donnees) {
     const etablissement = etablissementVise(outils, donnees.etablissement);
     exigerLaGestionDesEtablissements(tx, outils.moi, etablissement.id, false);
+    refuserLesChampsNonDeclares(donnees, CHAMPS_DE_LA_REOUVERTURE);
     O.exigerLeMotDePasse(outils.moi, donnees.mot_de_passe);
     verifierQuIlSeRouvre(tx, etablissement);
     return etablissement;
@@ -17621,8 +17840,9 @@ __base.definir('outils', (() => {
     autorisation: null,
     jeton: null,
     /* Le répertoire Sirene, relu au SIRET de l'établissement avant la transaction, une fois les contrôles de PILIQI
-       passés (controlerLaReouverture, en lecture seule) : son entrée, ou null s'il y est inconnu, dans outils.service. */
-    avant: async (donnees, session, enLectureSeule) => Services.insee.etablissement(enLectureSeule((tx, outils) => controlerLaReouverture(tx, outils, donnees).siret)),
+       passés (controlerLaReouverture, en lecture seule) : son entrée, ou null s'il y est inconnu, dans outils.service.
+       Le répertoire muet, la réouverture est refusée (lireLeRepertoire). */
+    avant: async (donnees, session, enLectureSeule) => lireLeRepertoire(enLectureSeule((tx, outils) => controlerLaReouverture(tx, outils, donnees).siret)),
     /* La société rouvre elle-même un établissement fermé temporairement ou pour cessation, jamais un établissement
        cédé ni fermé par la fin de la société, après le contrôle de son établissement au répertoire Sirene (fermé ou
        inconnu au répertoire, la réouverture est refusée ; etablissement_verifie_le garde l'instant de la lecture) ; il
@@ -20223,8 +20443,8 @@ const Demonstration = (() => {
 
   /**
    * Branche « Qui regarde » : le bouton de la barre du haut et le choix d'un compte (capture, avant les écouteurs de la
-   * page). Les messages du compte d'avant s'effacent au rendu qui suit le changement de compte
-   * (messagesDuCompteQuiRegarde, app-ui.js) : seule la confirmation du changement reste.
+   * page). La connexion réussie ouvre une nouvelle session de l'écran (nouvelleSessionDeLEcran, app-ui.js) : les
+   * messages d'avant s'effacent, seule la confirmation du changement reste.
    */
   function brancherLeSelecteur(fenetre) {
     fenetre.document.addEventListener('click', (evenement) => {
@@ -20242,6 +20462,7 @@ const Demonstration = (() => {
         fenetre.occuper(1);
         serveur('connexion.demonstration', { compte: choix.dataset.quiCompte }).then((reponse) => {
           if (reponse.ok) {
+            fenetre.nouvelleSessionDeLEcran();
             fenetre.closeModal();
             fenetre.render();
             fenetre.toast(echapper(Messages.texte('demonstration.qui_regarde.maintenant', { nom: choix.dataset.quiNom }) + ' · ' + choix.dataset.quiRole), 'ok');
@@ -20281,7 +20502,7 @@ const Demonstration = (() => {
     return bandeau;
   }
 
-  /** L'accès des tests (mode test seulement) : connecter, aller, compteur, horloge, lire sans portée. */
+  /** L'accès des tests (mode test seulement) : connecter, aller, compteur, horloge, panne du répertoire, lire sans portée. */
   function brancherLAccesDesTests(fenetre) {
     fenetre.__piliqi = Object.freeze({
       /** Connecte un compte, désigné par son uuid, par le geste de « Qui regarde ». */
@@ -20295,6 +20516,10 @@ const Demonstration = (() => {
       horloge: Object.freeze({
         maintenant: () => Horloge.maintenant(),
         avancer: (minutes) => Horloge.avancer(minutes),
+      }),
+      /** Le répertoire Sirene simulé : muet (true, une panne) ou qui répond de nouveau (false). */
+      repertoire: Object.freeze({
+        panne: (muet) => Services.insee.panne(muet),
       }),
       /** Une lecture sans portée, pour les assertions des tests : les lignes de la table dont chaque colonne du filtre vaut la valeur donnée. */
       lire: (table, filtre = {}) => __base.moteur().lignes(table).filter((ligne) => Object.entries(filtre).every(([colonne, valeur]) => ligne[colonne] === valeur)),
@@ -20313,6 +20538,7 @@ const Demonstration = (() => {
       Horloge.ancrer(ancre);
       if (modeTest) {
         Horloge.autoriserLeModeTest();
+        Services.autoriserLeModeTest();
       }
       const stockage = stockageDeLOnglet(fenetre);
       if (stockage !== null) {
@@ -20472,8 +20698,16 @@ function load() {
   try { const raw = localStorage.getItem(KEY); if (raw) { const s = JSON.parse(raw); if (s && s.v === VERSION) return relier(s); } } catch (e) { /* stockage indisponible */ }
   return null;
 }
-let saveTimer = null;
-function save() { clearTimeout(saveTimer); saveTimer = setTimeout(() => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* ignoré */ } }, 120); }
+/* L'état S s'écrit dans localStorage à la fin de la tâche qui l'a changé : une microtâche regroupe les appels d'une même
+   tâche, et rien ne reste à écrire quand la page se ferme. Jamais pendant la fermeture (pagehide) : une écriture dans
+   localStorage à ce moment fait perdre au navigateur la session de l'onglet (sessionStorage), d'autant plus souvent
+   qu'elle est grande (S fait plus de 500 000 caractères). */
+let ecritureDeSPrevue = false;
+function save() {
+  if (ecritureDeSPrevue) return;
+  ecritureDeSPrevue = true;
+  queueMicrotask(() => { ecritureDeSPrevue = false; try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* ignoré */ } });
+}
 
 function initState() {
   return relier(extendState({
@@ -21043,6 +21277,8 @@ function qui() {
   const etab = s.etablissement ? etabs.find(e => e.uuid === s.etablissement) || null : null;
   const base = decrire(moi, societe, etabs, Lire.ici('affectations'), etab ? etab.nom : '');
   const valeur = Object.assign({}, base, { espace: s.espace, etab: etab ? etab.uuid : null, etabCode: etab ? etab.code : null });
+  /* Dans le panneau d'un établissement, le rôle d'un administrateur ne nomme que cet établissement, jamais sa portée dans la société. */
+  if (s.espace === 'etablissement' && etab && (base.role === 'admin' || base.role === 'adminp')) valeur.r = 'Administrateur · ' + etab.nom;
   if (base.sp === 'cab') {
     /* Les écrans d'établissement lisent la société par qui().d : pour un compte du cabinet, c'est le client ouvert (module 13). */
     Object.defineProperty(valeur, 'd', {
@@ -21099,6 +21335,7 @@ const Pont = Object.freeze({
     if (compte === null) throw new ErreurTechnique('Pont.regarder : personne inconnue ' + cle, { motif: 'pont' });
     const r = await serveur('connexion.demonstration', { compte });
     if (!r.ok) throw new ErreurTechnique('Pont.regarder : ' + cle + ' ne se connecte pas', { motif: 'pont' });
+    nouvelleSessionDeLEcran();
     return r;
   },
 });
@@ -21196,6 +21433,15 @@ function route() { return S.route[S.per] || home(S.per); }
 function go(r) { S.route[S.per] = Object.assign({}, r); closePop(); closeNav(); save(); render(); }
 function markSeen(r) { const k = [S.per, r.v, r.d || '', r.t || ''].join(':'); S.seen[k] = 1; if (k === 'jmorel:mc::docs' && S.PC.some(p => p.d === '0427' && p.demo && p.st === 'ok')) S.seen['tour1:docs-ok'] = 1; }
 
+/**
+ * Le repli du rendu, pour une erreur du code d'un écran (jamais un refus, qui a sa page ou son alerte) : l'erreur
+ * s'inscrit à la console, et l'écran dit « Écran indisponible », sans jamais le texte de l'erreur (ecrans.md : aucune
+ * erreur technique à l'écran).
+ */
+function repliDuRendu(err) {
+  console.error(err);
+  return `<div class="lockbox" data-page="indisponible" role="alert">${ic('warn', 22)}<div><b>Écran indisponible</b></div></div>`;
+}
 function render() {
   const p = qui();
   document.body.dataset.sp = p.sp;
@@ -21203,7 +21449,7 @@ function render() {
   lastRK = rk; markSeen(r);
   let body;
   try { body = p.sp === 'cab' ? viewCab(r) : viewSoc(r); }
-  catch (err) { console.error(err); body = `<div class="lockbox">${ic('warn', 22)}<div><b>Écran indisponible</b><p>${esc(err.message)}</p></div></div>`; }
+  catch (err) { body = repliDuRendu(err); }
   $('#app').innerHTML = band() + topbar() + `<div class="shell"><nav class="side" id="side" aria-label="Menu principal">${sidebar(r)}</nav><div class="scrim" data-a="navclose"></div><main class="main" id="main">${body}</main></div>`;
   renderTour();
   document.body.classList.toggle('tour-open', !!S.tourOpen);
@@ -21361,14 +21607,33 @@ new MutationObserver(() => {
   if (ouverte && !fenetreActive) { fenetreActive = true; ouvreurDeLaFenetre = dernierFocusHorsDeLaFenetre; }
   if (ouverte) { if (!$('#modal').contains(document.activeElement)) focaliserLaFenetre(); } else if (fenetreActive) { fenetreActive = false; rendreLeFocusALaPage(); }
 }).observe($('#modal'), { childList: true });
-/* Les messages de #toasts sont ceux du compte qui regarde (D8 du second contrôle) : quand le compte de la session
-   change, par n'importe quel chemin (« Qui regarde », une étape du parcours guidé, « Réinitialiser »), ceux du compte
-   d'avant s'effacent avant le premier rendu ou le premier message du compte d'après. render(), toast() et fiNotify()
-   l'appellent d'abord ; il ne change que l'affichage. */
-let compteDesMessages;
+/* Le numéro de session de l'écran (D8 du second contrôle ; défaut 2 du contrôle de la correction 3), la seule garde des
+   messages : il avance à chaque nouvelle session de l'onglet, et #toasts se vide alors, si bien que les messages du
+   compte d'avant ne restent jamais.
+   - Une nouvelle session : une connexion a réussi (connexion.demonstration, par « Qui regarde », « Voir comme », une
+     étape du parcours guidé ou « Réinitialiser », même vers le compte déjà connecté), ou la session lue n'est plus la
+     même (autre compte, autre espace ou autre établissement, par espace.ouvrir ; déconnexion ; session qui ne tient
+     plus).
+   - Un affichage différé (un minuteur) lit le numéro quand il se prépare (numeroDeSessionDeLEcran) et ne s'affiche que
+     si c'est encore le même (memeSessionDeLEcran).
+   render(), toast() et fiNotify() le relisent d'abord (messagesDuCompteQuiRegarde) ; il ne change que l'affichage. */
+let numeroDeSession = 0;
+let sessionVueParLEcran;
+const sessionLueParLEcran = () => { const s = Session.courante(); return s.compte === null ? null : JSON.stringify([s.compte, s.espace, s.etablissement]); };
+/** Une nouvelle session de l'onglet : le numéro avance, les messages d'avant s'effacent. */
+function nouvelleSessionDeLEcran() {
+  numeroDeSession += 1;
+  sessionVueParLEcran = sessionLueParLEcran();
+  $('#toasts').replaceChildren();
+}
+/** Le numéro de session de l'écran, après avoir relu la session de l'onglet. */
+function numeroDeSessionDeLEcran() {
+  if (sessionLueParLEcran() !== sessionVueParLEcran) nouvelleSessionDeLEcran();
+  return numeroDeSession;
+}
+const memeSessionDeLEcran = numero => numeroDeSessionDeLEcran() === numero;
 function messagesDuCompteQuiRegarde() {
-  const p = qui(), compte = p === null ? null : p.cle;
-  if (compte !== compteDesMessages) { $('#toasts').replaceChildren(); compteDesMessages = compte; }
+  numeroDeSessionDeLEcran();
 }
 function toast(t, k = '') {
   messagesDuCompteQuiRegarde();
@@ -21604,6 +21869,7 @@ async function distribuer(marque, preparation) {
   const p = await preparation;
   if (p === null || p === undefined) return null;
   const reponse = await serveur(marque.geste, p.donnees, p.jeton === undefined ? {} : { jeton: p.jeton });
+  if (reponse.ok && marque.geste === 'connexion.demonstration') nouvelleSessionDeLEcran();
   if (!reponse.ok) {
     const texte = Messages.texte(reponse.refus.cle_message, reponse.refus.parametres);
     if (p.alerte) montrerLAlerte(p.alerte, texte); else fiRefuse(texte);
@@ -21901,7 +22167,7 @@ function dosTabsBase(d) {
   return T;
 }
 function cabDos(r) {
-  const d = r.d; if (!DOS[d]) return cabHome();
+  const d = r.d; if (!DOS[d]) return pageIntrouvable();
   const tabs = dosTabs(d); let t = r.t || 'syn';
   if (!tabs.some(x => x.k === t)) t = 'syn';
   const V = { syn: tSyn, pieces: tPieces, banque: tBanque, ecr: tEcr, comptes: tComptes, tva: tTva, ctrl: tCtrl, paie: tPaie, juridique: tJurD, conseil: tConseil, bnc: tBnc, mission: tMission, echanges: tEch };
@@ -22457,16 +22723,18 @@ A.tvasend = ecrit('transition.req', ds => {
 A.tvaedi = ecrit('transition.e', ds => {
   if (!can('edi', 1)) return toast('Télétransmission réservée à Paul R. et Claire D.', 'warn');
   const d = ds.d, T = S.tva[d]['2027-11']; T.st = 'edi'; T.ediAt = stamp(); T.ediBy = S.per; save(); render();
-  setTimeout(() => finishEdi(d), 1500);
+  const numero = numeroDeSessionDeLEcran();
+  setTimeout(() => finishEdi(d, numero), 1500);
 });
-function finishEdi(d) {
+/** L'accusé de réception de la DGFiP : la déclaration est déposée ; son message ne s'affiche que si la session de l'écran qui l'a envoyée regarde encore (numero). */
+function finishEdi(d, numero) {
   const T = S.tva[d]['2027-11']; if (!T || T.st !== 'edi') return;
   T.st = 'acc'; T.acc = 'TVA-' + d + '-1127-' + String(4100 + S.nid);
   liquidate(d, '2027-11');
   S.docs.unshift({ id: uid('d'), d, dt: TODAY, ti: 'TVA de novembre 2027 (CA3) · accusé de réception de la DGFiP', k: 'Déclaration' });
   notify('soc:' + d, 'Votre TVA de novembre est déposée : ' + eur(T.snap.L32) + ' seront prélevés le ' + fd('2027-12-' + DOS[d].tvaDay), { v: 'mc', t: 'decl' });
   logA(d, 'a télétransmis la TVA de novembre (' + eur(T.snap.L32) + ') : acceptée par la DGFiP', T.ediBy);
-  tick(1); save(); render(); toast('Accusé de réception de la DGFiP reçu', 'ok');
+  tick(1); save(); render(); if (memeSessionDeLEcran(numero)) toast('Accusé de réception de la DGFiP reçu', 'ok');
 }
 A.tvaping = ecrit('transition.tva', ds => {
   const d = ds.d, T = S.tva[d]['2027-11']; T.ping = stamp();
@@ -23654,7 +23922,7 @@ function render() {
   lastRK = rk; markSeen(r);
   let body;
   try { body = p.sp === 'cab' ? viewCab(r) : viewSoc(r); }
-  catch (err) { console.error(err); body = `<div class="lockbox">${ic('warn', 22)}<div><b>Écran indisponible</b><p>${esc(err.message)}</p></div></div>`; }
+  catch (err) { body = repliDuRendu(err); }
   $('#app').innerHTML = band() + topbar() + `<div class="shell"><nav class="side" id="side" aria-label="Menu principal">${sidebar(r)}</nav><div class="scrim" data-a="navclose"></div><main class="main" id="main">${body}</main></div>`;
   renderTour();
   document.querySelectorAll('.gcw').forEach(w => { const on = w.querySelector('th.on'); if (on && on.offsetLeft + on.offsetWidth > w.clientWidth) w.scrollLeft = on.offsetLeft - 170; });
@@ -23785,7 +24053,8 @@ function viewCab(r) {
     case 'params': return cabVeille();
     case 'audit': return cabAudit();
     case 'jur': return cabJur();
-    case 'dos': if (!dosVisible(r.d)) return `<div class="lockbox" data-hors-equipe>${ic('lock', 22)}<div><b>Accès réservé</b><p>Ce client n’est pas dans votre équipe : le propriétaire du cabinet compose l’équipe de chaque client, depuis son dossier.</p></div></div>`; return DOS[r.d] && DOS[r.d].onb ? onbDos(r.d, r) : cabDos(r);
+    /* Un dossier hors de l'équipe du compte, comme un dossier absent : « Page introuvable. » (ecrans.md), qui ne dit pas lequel. */
+    case 'dos': if (!dosVisible(r.d)) return pageIntrouvable(); return DOS[r.d] && DOS[r.d].onb ? onbDos(r.d, r) : cabDos(r);
     default: return cabHome2();
   }
 }
@@ -23808,7 +24077,7 @@ function dosTabs(d) {
 const DOSV = () => ({ syn: tSyn, fiche: d => pgFiche(d), pieces: tPieces, charges: (d, r) => pgCharges(d, r, 'cab'), banque: tBanque, ecr: tEcr, comptes: tComptes, tva: (d, r) => pgTva(d, r, 'cab'),
   stock: (d, r) => pgStock(d, r, 'cab'), ctrl: tCtrl, paie: tPaie, juridique: tJurD, conseil: tConseil, bnc: tBnc, mission: tMission, echanges: tEch });
 function cabDos(r) {
-  const d = r.d; if (!DOS[d]) return cabHome();
+  const d = r.d; if (!DOS[d]) return pageIntrouvable();
   const tabs = dosTabs(d); let t = r.t || 'syn';
   if (!tabs.some(x => x.k === t)) t = 'syn';
   return dosHead(d, tabs, t) + `<div class="tabp">${DOSV()[t](d, r)}</div>`;
@@ -24730,16 +24999,18 @@ const tvaAmtTxt = c => c.L32 ? eur(c.L32) + ' à payer' : c.L27 ? 'crédit de ' 
 A.tvaedi = ecrit('transition.e', ds => {
   if (!can('edi', 1)) return toast('Télétransmission réservée à Paul R. et Claire D.', 'warn');
   const d = ds.d, T = S.tva[d][curPer(d)]; T.st = 'edi'; T.ediAt = stamp(); T.ediBy = S.per; save(); render();
-  setTimeout(() => finishEdi(d), 1500);
+  const numero = numeroDeSessionDeLEcran();
+  setTimeout(() => finishEdi(d, numero), 1500);
 });
-function finishEdi(d) {
+/** L'accusé de réception de la DGFiP : la déclaration est déposée ; son message ne s'affiche que si la session de l'écran qui l'a envoyée regarde encore (numero). */
+function finishEdi(d, numero) {
   const p = curPer(d), T = S.tva[d][p]; if (!T || T.st !== 'edi') return;
   T.st = 'acc'; T.acc = 'TVA-' + d + '-' + p.slice(2).replace('-', '') + '-' + String(4100 + S.nid);
   liquidate(d, p);
   S.docs.unshift({ id: uid('d'), d, dt: TODAY, ti: 'TVA ' + perNom(d) + ' 2027 (CA3) · accusé de réception de la DGFiP', k: 'Déclaration' });
   notify('soc:' + d, 'Votre TVA ' + perNom(d) + ' est déposée : ' + (T.snap.L32 ? eur(T.snap.L32) + ' seront prélevés le ' + fd(perDue(d)) : 'crédit de ' + eur(T.snap.L27 || 0) + ' reporté sur la déclaration suivante'), { v: 'fin', t: 'tva' });
   logA(d, 'a télétransmis la TVA ' + perNom(d) + ' (' + tvaAmtTxt(T.snap) + ') : acceptée par la DGFiP', T.ediBy);
-  tick(1); save(); render(); toast('Accusé de réception de la DGFiP reçu', 'ok');
+  tick(1); save(); render(); if (memeSessionDeLEcran(numero)) toast('Accusé de réception de la DGFiP reçu', 'ok');
 }
 A.tvaping = ecrit('transition.tva', ds => {
   const d = ds.d, T = S.tva[d][curPer(d)]; T.ping = stamp();
@@ -24915,8 +25186,6 @@ const DIRX = [
 /* ------------------------------------------------------------------ dossiers créés dans la démo */
 const NLIST = () => Object.keys(S.newd || {});
 function regNew() { S.newd = S.newd || {}; S.onb = S.onb || {}; for (const [k, v] of Object.entries(S.newd)) { if (!DOS[k] || !DOS[k].onb) DOS[k] = v; if (!S.onb[k]) S.onb[k] = { mand: {} }; if (!S.L[k]) S.L[k] = { st: 'autonome', sh: {} }; } }
-/* enregistre aussitôt l'état quand la page se ferme ou se recharge (l'enregistrement normal est différé) */
-ecouter('fenetre', 'pagehide', ecrit('transition.tout', () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* stockage indisponible */ } }));
 const tvaRes = (tva, ca) => tva === 'auto' ? (ca > 100000000 ? 'M' : 'T') : tva;
 /* franchise en base : 85 000 € (ventes) ou 37 500 € (prestations de services, professions libérales, location) */
 const frLim = ty => ['is', 'shop', 'ei'].includes(ty) ? 8500000 : 3750000;
@@ -25396,9 +25665,17 @@ const realSoc = d => !!(DOS[d] && DOS[d].shop);
 const peutAdministrer = () => ['prop', 'admin', 'adminp'].includes(perimetre().role);
 const estProprietaire = () => perimetre().role === 'prop';
 const gereLesParametres = () => ['prop', 'admin'].includes(perimetre().role);
+/** La session d'un compte d'une société est dans le panneau d'un établissement (espace « etablissement » : à la connexion d'un membre, ou par espace.ouvrir). */
+const dansLePanneauDUnEtablissement = () => { const p = qui(); return p !== null && p.sp === 'soc' && p.espace === 'etablissement'; };
+/**
+ * Le panneau d'une route : 'cab' (espace du cabinet), 'etab' (panneau d'un établissement), 'soc' ou 'socp' (espace de la
+ * société), ou 'hors-espace' : une page de l'espace de la société demandée dans le panneau d'un établissement, qui ne
+ * s'ouvre pas (pageNonOuverte) et ne montre ni la page ni le menu de la société.
+ */
 function panelOf(per, r) {
   const p = personne(per);
   if (p.sp === 'cab') return 'cab';
+  if (dansLePanneauDUnEtablissement() && !(r && r.v === 'm')) return 'hors-espace';
   if (societeSansDossierM1()) return 'soc';
   if (r && r.v === 'm') return 'etab';
   if (!realSoc(p.d)) return 'socp';
@@ -25417,15 +25694,14 @@ function render() {
   messagesDuCompteQuiRegarde();
   regNew();
   const p = qui();
-  let r = route();
+  const r = route();
   const pan = panelOf(S.per, r);
-  if (pan === 'etab' && r.v !== 'm' && typeof viewEtab === 'function') { r = home(S.per); S.route[S.per] = r; }
-  document.body.dataset.sp = pan === 'etab' ? 'etab' : p.sp;
+  document.body.dataset.sp = pan === 'etab' || pan === 'hors-espace' ? 'etab' : p.sp;
   const rk = JSON.stringify([S.per, r]), same = rk === lastRK, y = window.scrollY;
   lastRK = rk; markSeen(r);
   let body;
-  try { body = pan === 'cab' ? viewCab(r) : pan === 'etab' && typeof viewEtab === 'function' ? viewEtab(r) : viewSoc(r); }
-  catch (err) { console.error(err); body = `<div class="lockbox">${ic('warn', 22)}<div><b>Écran indisponible</b><p>${esc(err.message)}</p></div></div>`; }
+  try { body = pan === 'cab' ? viewCab(r) : pan === 'hors-espace' ? pageNonOuverte() : pan === 'etab' && typeof viewEtab === 'function' ? viewEtab(r) : viewSoc(r); }
+  catch (err) { body = repliDuRendu(err); }
   $('#app').innerHTML = band() + topbar() + `<div class="shell"><nav class="side" id="side" aria-label="Menu principal">${sidebar(r)}</nav><div class="scrim" data-a="navclose"></div><main class="main" id="main">${body}</main></div>`;
   renderTour();
   document.querySelectorAll('.gcw').forEach(w => { const on = w.querySelector('th.on'); if (on && on.offsetLeft + on.offsetWidth > w.clientWidth) w.scrollLeft = on.offsetLeft - 170; });
@@ -25436,7 +25712,7 @@ function render() {
 }
 function topbar() {
   const p = qui(), n = unread().length, r = route(), pan = panelOf(S.per, r);
-  const ctx = pan === 'cab' ? 'Espace du cabinet' : pan === 'etab' ? 'Établissement' : pan === 'socp' ? 'Espace client (proposé)' : 'Administration de la société';
+  const ctx = pan === 'cab' ? 'Espace du cabinet' : pan === 'etab' || pan === 'hors-espace' ? 'Établissement' : pan === 'socp' ? 'Espace client (proposé)' : 'Administration de la société';
   return `<header class="top">
   <button class="ib ham" data-a="nav" aria-label="Ouvrir le menu">${ic('menu')}</button>
   <div class="brand"><span class="logo" aria-hidden="true">P</span><span class="bn">PILIQI</span><span class="bctx">${ctx}</span></div>
@@ -25446,15 +25722,16 @@ function topbar() {
   <button class="who" data-a="umenu" aria-label="Menu du compte">${av(S.per)}<span class="who-t"><b>${esc(p.n)}</b><small>${esc(p.r)}</small></span>${ic('down', 14)}</button>
   </header>`;
 }
-/* menu du compte : celui de chaque panneau (userMenuItems) */
+/* menu du compte : celui de chaque panneau (userMenuItems) ; dans le panneau d'un établissement ouvert par la session
+   (dansLePanneauDUnEtablissement), ni « Administration de la société » ni aucun autre établissement */
 A.umenu = affichage((ds, el) => {
-  const p = qui(), r = route(), pan = panelOf(S.per, r), items = [];
-  if (pan === 'soc' || (pan === 'etab' && peutAdministrer())) {
+  const p = qui(), r = route(), pan = panelOf(S.per, r), items = [], dansLePanneau = dansLePanneauDUnEtablissement();
+  if (!dansLePanneau && (pan === 'soc' || (pan === 'etab' && peutAdministrer()))) {
     const L = etabsVus(p.d);
     if (pan === 'soc' && L.length) items.push(`<div class="hd">Mes établissements</div>` + L.map(m => `<button data-a="go" data-r="${esc(JSON.stringify({ v: 'm', g: m[0], t: 'dash' }))}">${hi('store', 20)}${esc(m[1])} (${esc(m[0])})</button>`).join(''));
     if (pan === 'etab') items.push(`<button data-a="go" data-r="${esc(JSON.stringify({ v: 'acc' }))}">${hi('office', 20)}Administration de la société</button>`);
   }
-  if (pan === 'etab') {
+  if (pan === 'etab' && !dansLePanneau) {
     const L = etabsVus(p.d).filter(m => m[0] !== r.g);
     if (L.length) items.push(`<div class="hd">Changer d’établissement</div>` + L.map(m => `<button data-a="go" data-r="${esc(JSON.stringify({ v: 'm', g: m[0], t: 'dash' }))}">${hi('store', 20)}${esc(m[1])} (${esc(m[0])})</button>`).join(''));
   }
@@ -25469,12 +25746,23 @@ A.umout = affichage(() => { closePop(); fiNotify('Déconnexion : dans la maquett
 function sidebar(r) {
   const pan = panelOf(S.per, r);
   if (pan === 'cab') return sideCab(r);
+  if (pan === 'hors-espace') return menuDuPanneauDeLaSession();
   if (pan === 'etab' && typeof sideEtab === 'function') return sideEtab(r);
   return pan === 'socp' ? sideSocProp(r) : sideSoc(r);
 }
 const fiNav = (lab, icon, rt, cur, badge = 0) => navItem(lab, 'h-' + icon, rt, cur, badge);
+/**
+ * Le menu du panneau d'un établissement quand la route n'en est pas une (page de la société demandée) : celui de
+ * l'établissement de la session, jamais celui de la société ; aucun pour une société dont les écrans de l'établissement
+ * ne sont pas encore rebranchés (societeSansDossierM1).
+ */
+function menuDuPanneauDeLaSession() {
+  const p = qui();
+  if (p.etabCode === null || !realSoc(p.d) || typeof sideEtab !== 'function') return '';
+  return sideEtab({ v: 'm', g: p.etabCode, t: 'dash' });
+}
 function sideSoc(r) {
-  if (societeSansDossierM1()) return menuSansDossierM1(r);
+  if (societeSansDossierM1()) return dansLePanneauDUnEtablissement() ? '' : menuSansDossierM1(r);
   const p = qui(), d = p.d, D = DOS[d], sc = perimetre();
   const ten = `<button class="fi-ten" data-a="go" data-r="${esc(JSON.stringify({ v: 'acc' }))}"><span class="tav">${esc(rsoc(d).slice(0, 2))}</span><span style="min-width:0"><b>${esc(rsoc(d))}</b><small>SIREN ${esc(D.siren)}</small></span></button>`;
   let h = ten + fiNav('Tableau de bord', 'home', { v: 'acc' }, r);
@@ -27396,7 +27684,7 @@ function sideEtab(r) {
   const p = qui(), d = p.d, g = r.g, ici = etablissementLuIci(d, g);
   if (ici === null) return barreHorsDeLaPortee(r);
   const D = droitsEtab(d, g), nav = (lab, icon, t) => fiNav(lab, icon, { v: 'm', g, t }, r);
-  const ten = `<button class="fi-ten" data-a="${etabsVus(d).length > 1 ? 'umenu' : 'go'}" data-r="${esc(JSON.stringify({ v: 'm', g: ici.code, t: 'dash' }))}"><span class="tav">${esc(ici.code.slice(0, 2))}</span><span style="min-width:0"><b>${esc(ici.nom)}</b><small>${esc(rsoc(d))} · ${esc(ici.code)}</small></span></button>`;
+  const ten = `<button class="fi-ten" data-a="${!dansLePanneauDUnEtablissement() && etabsVus(d).length > 1 ? 'umenu' : 'go'}" data-r="${esc(JSON.stringify({ v: 'm', g: ici.code, t: 'dash' }))}"><span class="tav">${esc(ici.code.slice(0, 2))}</span><span style="min-width:0"><b>${esc(ici.nom)}</b><small>${esc(rsoc(d))} · ${esc(ici.code)}</small></span></button>`;
   let h = ten + nav('Tableau de bord', 'home', 'dash');
   if (D.charges) h += nav('Charges de l’établissement', 'receipt', 'charges');
   h += nav('La société', 'office', 'societe');
@@ -27588,7 +27876,7 @@ F.dvnew = ecrit('transition.md', f => {
 });
 function pgDevisFiche(d, g, D, M, r) {
   if (r.x === 'new') return pgDevisForm(d, g, D, M, r);
-  const x = M.devis.find(y => y.id === r.x); if (!x) return fiPage('Devis', fiSec('', '<p>Ce devis n’existe pas.</p>'));
+  const x = M.devis.find(y => y.id === r.x); if (!x) return pageIntrouvable();
   const st = etatDevis(x), acts = [fiBtn('Télécharger le PDF', 'pdf', {}, { c: 'gray', icon: 'download' })];
   if (st === 'brouillon' || st === 'envoye') acts.push(fiBtn(st === 'brouillon' ? 'Envoyer' : 'Renvoyer par e-mail', 'dvenv', { id: x.id }, { icon: 'send' }));
   if (st === 'envoye') acts.push(fiBtn('Accepter', 'dvacc', { id: x.id }, { c: 'success' }), fiBtn('Refuser', 'dvref', { id: x.id }, { c: 'danger' }));
@@ -27640,7 +27928,7 @@ F.fnew = ecrit('transition.md', f => {
 });
 function pgFacture(d, g, D, M, r) {
   if (r.x === 'new') return pgFactureForm(d, g, D, M, r);
-  const x = M.docs.find(y => y.id === r.x); if (!x || !voitLeDoc(D, x)) return fiPage('Facture', fiSec('', '<p>Ce document n’est pas ouvert à votre compte.</p>'));
+  const x = M.docs.find(y => y.id === r.x); if (!x || !voitLeDoc(D, x)) return pageIntrouvable();
   const e = etatFact(M, x), cl = M.clients.find(c => c.id === x.cl), acts = [];
   if (x.st === 'brouillon' && D.vente) acts.push(fiBtn('Émettre', 'femet', { id: x.id }), fiBtn('Émettre et encaisser', 'femet', { id: x.id, enc: 1 }, { c: 'success' }), fiBtn('Supprimer', 'fsupp', { id: x.id }, { c: 'danger' }));
   if (x.st === 'emise') {
@@ -27725,7 +28013,7 @@ F.avnew = ecrit('transition.md', f => {
 });
 function pgAvoir(d, g, D, M, r) {
   if (r.x === 'new') return pgAvoirForm(d, g, D, M, r);
-  const a = M.avoirs.find(y => y.id === r.x); if (!a) return fiPage('Avoir', fiSec('', '<p>Cet avoir n’existe pas.</p>'));
+  const a = M.avoirs.find(y => y.id === r.x); if (!a) return pageIntrouvable();
   const dispo = a.ttc - a.al.reduce((s, x) => s + x.m, 0);
   let h = fiSec('Avoir', fiIl([['Numéro', esc(a.num)], ['Documents crédités', a.docs.map(id => lienM(esc(numDoc(M, id)), 'factures', { x: id })).join(', ')], ['Émis le', fd(a.at)], ['Émis par', esc(a.par)], ['Motif', esc(a.motif)], ['Client', esc(nomClient(M, a.cl))]], 2))
     + fiSec('Lignes', lignesLecture(a.L)) + fiSec('Totaux', fiIl([['Total HT', enEuros(a.ht)], ['Total TVA', enEuros(a.tva)], ['Total TTC', '<b>' + enEuros(a.ttc) + '</b>'], [a.bon ? 'Reste sur le bon d’avoir' : 'Crédit non imputé', enEuros(dispo)]], 2));
@@ -27760,7 +28048,7 @@ F.pnew = ecrit('transition.md', f => {
 });
 function pgPaiement(d, g, D, M, r) {
   if (r.x === 'new') return pgPaiementForm(d, g, D, M, r);
-  const p = M.pays.find(y => y.id === r.x); if (!p) return fiPage('Paiement', fiSec('', '<p>Ce paiement n’existe pas.</p>'));
+  const p = M.pays.find(y => y.id === r.x); if (!p) return pageIntrouvable();
   const cp = M.pays.find(q => q.cp === p.id), orig = p.cp ? M.pays.find(q => q.id === p.cp) : null;
   const h = fiSec('Paiement', fiIl([['Reçu le', fd(p.at)], ['Client', esc(nomClient(M, p.cl))], ['Mode', MODES_PAIEMENT[p.mode][0]], ['Montant', enEuros(p.m)], ['Référence', p.ref ? esc(p.ref) : null], ['Enregistré par', esc(p.par)], ['Correction', cp ? 'Contre-passé le ' + fd(cp.at) + ' : ' + esc(cp.motif || '') : orig ? 'Contre-passe le paiement du ' + fd(orig.at) : null]], 2))
     + fiSec('Documents réglés', fiTable({ rows: p.al, foot: false, cols: [{ h: 'Document', k: a => lienM(esc(numDoc(M, a.f)), 'factures', { x: a.f }) }, { h: 'Montant imputé', c: 'r', k: a => enEuros(a.m) }] }));
@@ -27876,7 +28164,7 @@ F.zclot = ecrit('transition.md', () => {
   closeModal(); render(); fiNotify('La journée du ' + fd(TODAY) + ' est clôturée.');
 });
 function pgCloture(d, g, D, M, r) {
-  const z = cloturesDe(d, g, M).find(x => x.id === r.x); if (!z) return fiPage('Clôture', fiSec('', '<p>Cette clôture n’existe pas.</p>'));
+  const z = cloturesDe(d, g, M).find(x => x.id === r.x); if (!z) return pageIntrouvable();
   const ligne = (lab, s, neg) => `<tr><td>${lab}</td><td class="r">${s.n}</td><td class="r">${enEuros(neg ? -s.ht : s.ht)}</td><td class="r">${enEuros(neg ? -s.tva : s.tva)}</td><td class="r">${enEuros(neg ? -s.ttc : s.ttc)}</td></tr>`;
   const net = { n: z.tk.n + z.fa.n + z.av.n, ht: z.tk.ht + z.fa.ht - z.av.ht, tva: z.tk.tva + z.fa.tva - z.av.tva, ttc: z.ttc };
   let h = fiSec('Clôture', fiIl([['Numéro', esc(z.num)], ['Journée clôturée', fd(z.jour)], ['Clôturée le', dhm(z.le)], ['Déclenchée par', z.par ? esc(z.par) : null, 'Automatique (planifiée à minuit)']], 2));
@@ -27906,7 +28194,7 @@ function ereportsDe(d, g, M) {
   return out;
 }
 function pgEreport(d, g, D, M, r) {
-  const x = ereportsDe(d, g, M).find(y => y.id === r.x); if (!x) return fiPage('E-reporting', fiSec('', '<p>Cette journée n’existe pas.</p>'));
+  const x = ereportsDe(d, g, M).find(y => y.id === r.x); if (!x) return pageIntrouvable();
   const z = cloturesDe(d, g, M).find(y => y.jour === x.jour);
   let h = fiSec('Journée', fiIl([['Journée', fd(x.jour)], ['Numéro', esc(x.num)], ['Statut', fiBadge('Aperçu, non transmis', 'gray')]], 3));
   h += fiSec('Aperçu de l’e-reporting (non transmis)', `<h4 class="pg-h4">Totaux journaliers</h4><div class="pg-tw"><table class="pg-t"><thead><tr><th>Date</th><th>Catégorie</th><th class="r">Taux</th><th class="r">Base HT</th><th class="r">TVA</th><th>Motif</th></tr></thead><tbody>${x.lignes.map(l => `<tr><td>${fd(x.jour)}</td><td><abbr title="${l.cat === 'TLB1' ? 'Livraisons de biens soumises à la TVA' : 'Prestations de services soumises à la TVA'}">${l.cat}</abbr></td><td class="r">${tauxTxt(l.t)}</td><td class="r">${enEuros(l.ht)}</td><td class="r">${enEuros(l.tva)}</td><td><span class="ph">—</span></td></tr>`).join('')}</tbody></table></div>`
@@ -27951,7 +28239,7 @@ F.regexp = ecrit('transition.md', f => {
   closeModal(); fiNotify('Journal exporté : ' + plur(E.length, 'ligne', 'lignes') + '.', 'success', 'Dans la maquette, aucun fichier n’est produit : dans PILIQI, le CSV porte chaque ligne avec sa signature et la précédente.');
 });
 function pgEnreg(d, g, D, M, r) {
-  const e = registreDe(d, g, M).find(y => y.id === r.x); if (!e) return fiPage('Enregistrement', fiSec('', '<p>Cet enregistrement n’existe pas.</p>'));
+  const e = registreDe(d, g, M).find(y => y.id === r.x); if (!e) return pageIntrouvable();
   const contenu = JSON.stringify({ établissement: g, chaine: e.ch, sequence: e.seq, code: e.code, horodatage: e.at, operateur: e.op, document: e.doc || null, detail: e.info, signature_precedente: e.prec }, null, 2);
   const h = fiSec('Enregistrement', fiIl([['Chaîne', esc(e.ch)], ['Séquence', e.seq], ['Type ou code', `<code class="pg-code">${esc(e.code)}</code>`], ['Horodatage', dhm(e.at) + e.at.slice(16, 19)], ['Opérateur', esc(e.op)], ['Document', e.doc ? esc(e.doc) : null], ['Détail', esc(e.info)]], 2))
     + fiSec('Trace technique', fiIl([['Poste', 'Caisse 1'], ['Adresse IP', '192.0.2.' + tirage(e.id, 10, 200)], ['Navigateur', 'Chrome sur Windows']], 3))
@@ -28022,7 +28310,7 @@ F.prsave = ecrit('transition.md', f => {
 });
 function pgProduit(d, g, D, M, r) {
   if (r.x === 'new') return pgProduitForm(d, g, D, M, {});
-  const p = M.produits.find(x => x.id === r.x); if (!p) return fiPage('Produit', fiSec('', '<p>Ce produit n’existe pas.</p>'));
+  const p = M.produits.find(x => x.id === r.x); if (!p) return pageIntrouvable();
   if (r.e && !p.occ) return pgProduitForm(d, g, D, M, p);
   const mv = [];
   M.achats.filter(a => a.st === 'validee').forEach(a => a.L.filter(l => l.k === p.id).forEach(l => mv.push({ at: a.val, lab: 'Facture d’achat ' + a.num, q: l.q })));
@@ -28037,7 +28325,7 @@ function pgProduit(d, g, D, M, r) {
 }
 
 /* ------------------------------------------------------------------ services (ServiceResource) */
-function pgService(d, g, D, M, r) { if (!D.achats) return fi403(); const s = r.x === 'new' ? {} : M.services.find(x => x.id === r.x); return s ? pgServiceForm(d, g, D, M, s) : fi403(); }
+function pgService(d, g, D, M, r) { if (!D.achats) return fi403(); const s = r.x === 'new' ? {} : M.services.find(x => x.id === r.x); return s ? pgServiceForm(d, g, D, M, s) : pageIntrouvable(); }
 function pgServiceForm(d, g, D, M, s) {
   if (!D.achats) return fi403();
   const body = fiSec('', fx.text('nom', 'Nom', { req: 1, max: 255, val: s.nom, full: 1 }) + fx.tg('actif', 'Proposé à la caisse', { on: s.actif !== false, help: 'Éteint, le service n’est plus proposé aux ventes ; il reste sur ses anciens documents.' }) + fx.tg('fa', 'Frais de livraison ou accessoires : port, emballage, assurance', { on: !!s.fa, help: 'Facturés avec des biens, ils suivent leur taux de TVA ; seuls, le taux choisi ici.' }) + fx.tg('lieu', 'Lieu fixé par la loi : le lieu d’exécution, et non le siège du client', { on: !!s.lieu, help: 'Pour les prestations liées à un immeuble, la restauration, les manifestations ou le transport de personnes.' })
@@ -28067,7 +28355,7 @@ F.fosave = ecrit('transition.md', f => {
 });
 function pgFournisseur(d, g, D, M, r) {
   if (r.x === 'new') return pgFournisseurForm(d, g, D, M, {});
-  const x = M.fours.find(y => y.id === r.x); if (!x) return fiPage('Fournisseur', fiSec('', '<p>Ce fournisseur n’existe pas.</p>'));
+  const x = M.fours.find(y => y.id === r.x); if (!x) return pageIntrouvable();
   if (r.e) return pgFournisseurForm(d, g, D, M, x);
   const A2 = M.achats.filter(a => a.four === x.id);
   const h = (x.arch ? `<div class="fi-banner gray">${hi('archive', 20)}<div>Ce fournisseur est archivé : il n’est plus proposé, reste lisible sur ses anciens documents et se restaure.</div></div>` : '') + fiSec('', fiIl([['Nom', esc(x.nom)], ['SIRET', x.siret ? esc(x.siret) : null], ['N° TVA', x.tva ? esc(x.tva) : null], ['Adresse', esc([x.adr, x.comp, ((x.cp || '') + ' ' + (x.ville || '')).trim()].filter(Boolean).join(', ')) || null], ['Pays', esc(x.pays || 'FR')], ['Téléphone', x.tel ? esc(x.tel) : null], ['E-mail', x.email ? esc(x.email) : null]], 2))
@@ -28111,7 +28399,7 @@ F.achnew = ecrit('transition.md', f => {
 });
 function pgAchat(d, g, D, M, r) {
   if (r.x === 'new') return pgAchatForm(d, g, D, M, r);
-  const a = M.achats.find(y => y.id === r.x); if (!a) return fiPage('Facture d’achat', fiSec('', '<p>Cette facture d’achat n’existe pas.</p>'));
+  const a = M.achats.find(y => y.id === r.x); if (!a) return pageIntrouvable();
   const AV = M.avf.filter(x => x.achat === a.id), apres = a.ttc - a.esc - AV.reduce((s, x) => s + x.ttc, 0);
   const retourPossible = a.st === 'validee' && a.src !== 'livre' && D.achats && a.L.some(l => resteARetourner(M, a, l) > 0);
   const acts = [];
@@ -28170,7 +28458,7 @@ F.avfnew = ecrit('transition.md', f => {
 
 /* ------------------------------------------------------------------ avoirs fournisseur (AvoirFournisseurResource) */
 function pgAvf(d, g, D, M, r) {
-  const x = M.avf.find(y => y.id === r.x); if (!x) return fiPage('Avoir fournisseur', fiSec('', '<p>Cet avoir n’existe pas.</p>'));
+  const x = M.avf.find(y => y.id === r.x); if (!x) return pageIntrouvable();
   const a = M.achats.find(y => y.id === x.achat) || {};
   const h = fiSec('Avoir fournisseur', fiIl([['Numéro', esc(x.num)], ['Facture d’achat', a.id ? lienM(esc(a.num), 'achats', { x: a.id }) : null], ['Fournisseur', esc(nomFour(M, a.four))], ['N° avoir fournisseur', esc(x.numF)], ['Motif', esc(x.motif)], ['Source', SRC_ACHAT[x.src]], ['Émis le', fd(x.at)], ['Émis par', esc(x.par)]], 2))
     + fiSec('Produits rendus', `<div class="pg-tw"><table class="pg-t"><thead><tr><th>Produit</th><th class="r">Quantité</th><th class="r">PU HT</th><th class="r">TVA</th><th class="r">Total HT</th></tr></thead><tbody>${x.L.map(l => `<tr><td>${esc(l.nom)}</td><td class="r">${l.q}</td><td class="r">${enEuros(l.puHt)}</td><td class="r">${tauxTxt(l.t)}</td><td class="r">${enEuros(l.q * l.puHt)}</td></tr>`).join('')}</tbody></table></div>`)
@@ -28186,7 +28474,7 @@ function pgInventaires(d, g, D, M, r) {
 }
 A.invnew = affichage(() => fiRefuse('Un établissement n’a qu’un inventaire d’ouverture.', 'warning'));
 function pgInventaire(d, g, D, M, r) {
-  const i = M.inv.find(y => y.id === r.x); if (!i) return fiPage('Inventaire', fiSec('', '<p>Cet inventaire n’existe pas.</p>'));
+  const i = M.inv.find(y => y.id === r.x); if (!i) return pageIntrouvable();
   const h = fiSec('Inventaire d’ouverture', fiIl([['Numéro', esc(i.num)], ['Statut', i.st === 'valide' ? fiBadge('Validé', 'success') : fiBadge('Brouillon', 'gray')], ['Valeur du stock HT', enEuros(i.val)], ['Saisi par', esc(i.par)], ['Validé le', i.le ? fd(i.le) : null], ['Validé par', i.vpar ? esc(i.vpar) : null], ['Notes', i.notes ? esc(i.notes) : null]], 2))
     + fiSec('Lignes', `<div class="pg-tw"><table class="pg-t"><thead><tr><th>Référence</th><th>Produit</th><th class="r">Quantité</th><th class="r">Coût unitaire HT</th><th class="r">Valeur HT</th></tr></thead><tbody>${i.L.map(l => `<tr><td>${l.ref ? esc(l.ref) : '<span class="ph">Générée à la validation</span>'}</td><td>${esc(l.nom)}</td><td class="r">${l.q}</td><td class="r">${enEuros(l.cu)}</td><td class="r">${enEuros(l.q * l.cu)}</td></tr>`).join('')}</tbody></table></div>`);
   return fiPage('Inventaire ' + esc(i.num), h, { bc: [['Inventaire d’ouverture', JSON.parse(RM('inventaire'))], [i.num, null]] });
@@ -28271,11 +28559,14 @@ function pgLaSociete(d) {
 
 /* ------------------------------------------------------------------ sauvegarde : si le navigateur manque de place, l'état se garde sans les établissements touchés */
 function save() {
-  clearTimeout(saveTimer);
-  saveTimer = setTimeout(() => {
+  /* À la fin de la tâche qui a changé S, jamais pendant la fermeture de la page (voir app-core.js). */
+  if (ecritureDeSPrevue) return;
+  ecritureDeSPrevue = true;
+  queueMicrotask(() => {
+    ecritureDeSPrevue = false;
     try { localStorage.setItem(KEY, JSON.stringify(S)); }
     catch (e) { try { localStorage.setItem(KEY, JSON.stringify(Object.assign({}, S, { md: {} }))); } catch (e2) { /* stockage indisponible */ } }
-  }, 120);
+  });
 }
 
 'use strict';
@@ -28943,7 +29234,7 @@ F.clbarch = ecrit('transition.md', () => {
 function pgClient(d, g, D, M, r) {
   if (r.x === 'new') return peutCreerUnClient(D) ? pgClientForm(d, g, D, M, null) : fi403();
   const c = M.clients.find(x => x.id === r.x);
-  if (!c) return fiPage('Client', fiSec('', '<p>Ce client n’existe pas dans cet établissement.</p>'), { bc: [['Clients', JSON.parse(RM('clients'))], ['Introuvable', null]] });
+  if (!c) return pageIntrouvable();
   /* un client archivé ne se modifie pas : sa fiche s'affiche, avec le bandeau et « Restaurer » */
   if (r.e && !c.arch) return clPeutModifier(D, c) ? pgClientForm(d, g, D, M, c) : fi403();
   const x = chiffresDesClients(M)(c.id), s = soldeCrediteur(M, c.id), vies = clVerifiable(c) || (c.vies && c.vies.length);
@@ -30161,7 +30452,7 @@ function pgCollaborateurs() {
 }
 function pgCollaborateur(r) {
   const c = etatCab().col.find(x => x.id === r.x);
-  if (!c) return fiPage('Afficher collaborateur', fiSec('', '<p>Ce collaborateur n’existe pas.</p>'));
+  if (!c) return pageIntrouvable();
   const T = etatCab().transm, enAttente = !!(T && T.col === c.id), id = c.id, acts = [];
   if (c.st !== 'retire') acts.push(fiBtn('Redonner l’accès', 'colacces', { id }, { c: 'warning', icon: 'lock' }));
   if (c.st === 'actif') acts.push(fiBtn('Suspendre', 'colsusp', { id }, { c: 'warning' }));
@@ -30368,7 +30659,7 @@ CH.cabaudc = affichage(el => { S.audf = S.audf || {}; S.audf.cab = Object.assign
 CH.cabaudo = affichage(el => { S.audf = S.audf || {}; S.audf.cab = Object.assign(S.audf.cab || {}, { orig: el.value }); render(); });
 function pgAuditCabView(r) {
   const x = entreesAuditCab().find(y => y.id === r.x);
-  if (!x) return fiPage('Entrée du journal d’audit', fiSec('', '<p>Cette entrée n’existe pas.</p>'));
+  if (!x) return pageIntrouvable();
   const emp = Array.from({ length: 64 }, (_, i) => '0123456789abcdef'[tirage(x.id + x.at + i, 0, 15)]).join('');
   const h = fiSec('Entrée', fiIl([['Date (heure de Paris)', fd(x.at) + ' ' + x.at.slice(11, 16)], ['Catégorie', fiBadge(x.cat, CAT_AUDIT[x.cat])], ['Action', esc(x.action)], ['Auteur', esc(x.by)], ['Origine', esc(ORIGINES_AUDIT[x.orig] || x.orig)], ['Objet', x.objet ? esc(x.objet) : null, 'Aucun']], 2))
     + (x.avant || x.apres ? fiSec('Valeurs', fiIl([['Avant', valeursLisibles(x.avant)], ['Après', valeursLisibles(x.apres)]], 2)) : '')
@@ -30411,7 +30702,7 @@ const viewEtabAvantCab = viewEtab;
 viewEtab = function (r) {
   if (!estCab()) return viewEtabAvantCab(r);
   const d = clientOuvert(), g = r.g;
-  if (!d || !DOS[d] || !lienOuvert(d) || !etablissementsOuverts(d).some(m => m[0] === g)) return fiPage('Accès refusé', fiSec('', '<p>Cet établissement n’est pas ouvert à votre compte.</p>'));
+  if (!d || !DOS[d] || !lienOuvert(d) || !etablissementsOuverts(d).some(m => m[0] === g)) return pageIntrouvable();
   const D = droitsEtab(d, g), V = D.voir, M = etabData(d, g), f = etabFiche(d, g), non = () => fi403();
   const ecritAchat = D.achats && ['achats', 'fournisseurs', 'avf', 'inventaire', 'produits'].includes(r.t);
   if ((r.x === 'new' || r.e) && !ecritAchat) return non();
@@ -30562,7 +30853,7 @@ dosVisible = function (d) {
 const tasksAvantEquipe = tasks;
 tasks = function (per) { const T = tasksAvantEquipe(per); return estCab() ? T.filter(t => !t.d || !DOS[t.d] || dosVisible(t.d)) : T; };
 const cabDosAvantEquipe = cabDos;
-cabDos = function (r) { return r && DOS[r.d] && estCab() && !dosVisible(r.d) ? fiPage('Accès refusé', fiSec('', '<p>Ce client n’est pas dans votre équipe : le propriétaire du cabinet compose l’équipe de chaque client.</p>')) : cabDosAvantEquipe(r); };
+cabDos = function (r) { return r && DOS[r.d] && estCab() && !dosVisible(r.d) ? pageIntrouvable() : cabDosAvantEquipe(r); };
 
 function avMembre(m, sz = '') {
   if (m.per && personne(m.per)) return av(m.per, sz);
@@ -33141,6 +33432,7 @@ Object.assign(ICONS, {
   'h-hashtag': '<path d="M5.25 8.25h15m-16.5 7.5h15m-1.8-13.5-3.9 19.5m-2.1-19.5-3.9 19.5"/>',
   'h-pave': '<rect x="2.75" y="6.5" width="18.5" height="11" rx="2"/><path d="M6.5 10h.01M9.5 10h.01M12.5 10h.01M15.5 10h.01M18 10h.01M7.5 14h9"/>',
   'h-clock': '<path d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/>',
+  'h-pause': '<circle cx="12" cy="12" r="9"/><path d="M10 9v6M14 9v6"/>',
   'h-sliders': '<path d="M10.5 6h9.75M10.5 6a1.5 1.5 0 1 1-3 0m3 0a1.5 1.5 0 1 0-3 0M3.75 6H7.5m3 12h9.75m-9.75 0a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m-3.75 0H7.5m9-6h3.75m-3.75 0a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m-9.75 0h9.75"/>',
   'h-link': '<path d="M13.19 8.688a4.5 4.5 0 0 1 1.242 7.244l-4.5 4.5a4.5 4.5 0 0 1-6.364-6.364l1.757-1.757m13.35-.622 1.757-1.757a4.5 4.5 0 0 0-6.364-6.364l-4.5 4.5a4.5 4.5 0 0 0 1.242 7.244"/>',
   'h-ellipsis': '<path d="M6.75 12a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0ZM12.75 12a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0ZM18.75 12a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z"/>',
@@ -33150,6 +33442,8 @@ Object.assign(ICONS, {
 
 /* ------------------------------------------------------------------ petites pièces */
 const siretEnClair = siret => String(siret).replace(/^(\d{3})(\d{3})(\d{3})(\d{5})$/, '$1 $2 $3 $4');
+/** Un jour « AAAA-MM-JJ » (déjà au calendrier de son territoire) écrit « JJ/MM/AAAA », par ses chiffres, jamais par une date du poste. */
+const jourEnClair = jour => String(jour).split('-').reverse().join('/');
 const sirenEnClair = siren => String(siren).replace(/^(\d{3})(\d{3})(\d{3})$/, '$1 $2 $3');
 const pastille = (ton, texte, o = {}) => `<span class="pastille pastille--${ton}${o.grande ? '' : ' pastille--petite'}">${o.icone ? hi(o.icone, 14) : o.point === false ? '' : '<span class="pastille__point"></span>'}${texte}</span>`;
 const bulleI = (texte, o = {}) => `<details class="bulle-i${o.gauche ? ' bulle-i--vers-la-gauche' : ''}"><summary class="bulle-i__bouton" aria-label="Explication : ${esc(o.libelle || '')}">i</summary><div class="bulle-i__texte" role="note">${(Array.isArray(texte) ? texte : [texte]).map(t => `<p>${t}</p>`).join('')}</div></details>`;
@@ -33184,15 +33478,33 @@ const tuilesDActivites = (e, o = {}) => ACTIVITES_M1.map(a => {
 }).join('');
 
 /* ------------------------------------------------------------------ la liste des établissements */
-/** « Fermer l'établissement » et « Rouvrir l'établissement », chacun seulement quand la garde de son geste le permet. */
+/** La société de la session, lue à la base (Lire) ; null quand la session n'en lit aucune. */
+function societeDeLaSessionM1() {
+  return Lire.parUuid('societes', qui().societe);
+}
+/**
+ * Pourquoi cet établissement ne se cède pas (societe-et-etablissements.md) : le texte de l'alerte, ou null. Seul le
+ * propriétaire cède un établissement, une fois la société validée (avant, il le ferme pour cessation), ouvert ou déjà
+ * fermé, et un établissement cédé ne se cède pas deux fois. « Céder » ne se montre que quand ce texte est null (m5).
+ */
+function refusDeLaCessionM1({ moi, societe, cede }) {
+  if (moi.role !== 'prop') return 'Seul le propriétaire cède un établissement.';
+  if (societe === null || societe.validee_le === null) return 'Votre société n’est pas encore validée : un établissement ne se cède qu’une fois la société validée. D’ici là, fermez-le pour cessation.';
+  if (cede) return 'Cet établissement est déjà cédé.';
+  return null;
+}
+/**
+ * « Fermer l'établissement » et « Rouvrir l'établissement », chacun seulement quand la garde de son geste le permet et
+ * jamais sur un établissement cédé, qui ne se rouvre jamais (m5) ; « Céder » selon refusDeLaCessionM1.
+ */
 function entreesDuMenuM1(e, gestes) {
   const entree = (action, libelle, icone, ton = '') => `<button type="button" class="menu-gestes__geste${ton}" role="menuitem" data-a="${action}" data-uuid="${e.uuid}">${hi(icone, 16)}${libelle}</button>`;
   const ouvert = e.statut === 'actif', accesATous = gestes.includes('etablissement.modifier.code'), cede = estCedeM1(e);
   return (ouvert && accesATous && !cede ? entree('m1siret', 'Changer de SIRET', 'pin') : '')
     + (ouvert && accesATous && !cede && !estPrincipalM1(e) ? entree('m1principal', 'Indiquer comme principal', 'store') : '')
-    + (gestes.includes('etablissement.fermer') ? entree('m1fermer', 'Fermer l’établissement', 'lock', ' menu-gestes__geste--attention') : '')
-    + (gestes.includes('etablissement.rouvrir') ? entree('m1rouvrir', 'Rouvrir l’établissement', 'uturn') : '')
-    + (qui().role === 'prop' && !cede ? entree('m1ceder', 'Céder l’établissement', 'lock', ' menu-gestes__geste--attention') : '');
+    + (gestes.includes('etablissement.fermer') && !cede ? entree('m1fermer', 'Fermer l’établissement', 'lock', ' menu-gestes__geste--attention') : '')
+    + (gestes.includes('etablissement.rouvrir') && !cede ? entree('m1rouvrir', 'Rouvrir l’établissement', 'uturn') : '')
+    + (refusDeLaCessionM1({ moi: qui(), societe: societeDeLaSessionM1(), cede }) === null ? entree('m1ceder', 'Céder l’établissement', 'lock', ' menu-gestes__geste--attention') : '');
 }
 const menuDeGestesM1 = (nom, entrees) => (entrees ? `<details class="menu-gestes"><summary class="menu-gestes__bouton" aria-label="Autres gestes : ${esc(nom)}" aria-haspopup="menu">${hi('ellipsis', 18)}</summary><div class="menu-gestes__liste" role="menu">${entrees}</div></details>` : '');
 function carteEtablissement(e) {
@@ -33204,7 +33516,7 @@ function carteEtablissement(e) {
     <div class="carte-etab__tete"><span class="code-etab" aria-label="Code ${esc(e.code)}">${esc(e.code)}</span><div class="carte-etab__titres"><h2 class="carte-etab__nom">${esc(e.nom)}</h2><p class="carte-etab__lieu">${hi('pin', 14)}${lieuDe(e)}</p><div class="carte-etab__marques">${marques}</div></div></div>
     <div class="carte-etab__donnees"><div class="donnee"><span class="donnee__libelle">SIRET</span><span class="donnee__valeur nombre-fixe">${siretEnClair(e.siret)}</span></div><div class="donnee"><span class="donnee__libelle">Code d’activité</span><span class="donnee__valeur"><span class="nombre-fixe">${esc(e.code_activite || '—')}</span>${e.code_activite ? `<small>${NOMENCLATURES_M1[e.nomenclature_activite]}</small>` : ''}</span></div></div>
     <div class="activites" aria-label="Activités">${activites || '<span class="activite__aucune">Aucune activité cochée</span>'}</div>
-    <div class="carte-etab__pied"><div class="carte-etab__meta"><span>${hi('users', 14)}${nombreDeMembres(e)} membre${nombreDeMembres(e) > 1 ? 's' : ''} de l’équipe</span>${e.etablissement_verifie_le ? `<span class="carte-etab__meta-ok">${hi('check', 14)}Sirene vérifié</span>` : ''}</div>
+    <div class="carte-etab__pied"><div class="carte-etab__meta"><span>${hi('users', 14)}${nombreDeMembres(e)} membre${nombreDeMembres(e) > 1 ? 's' : ''} de l’équipe</span>${e.etablissement_verifie_le ? `<span class="carte-etab__meta-ok">${hi('check', 14)}Sirene vérifié</span>` : ''}${ouvert ? '' : `<span data-ferme-le>${hi('pause', 14)}${e.ferme_le ? 'Fermé le ' + jourEnClair(e.ferme_le) : 'Fermé'}</span>`}</div>
     <div class="carte-etab__gestes">${boutonM1('Gérer', { petit: 1, a: 'go', data: { r: JSON.stringify({ v: 'soc', t: 'etabs', x: e.uuid }) }, apres: 'arrowr' })}${menuDeGestesM1(e.nom, entrees)}</div></div></article>`;
 }
 function pgEtabs() {
@@ -33305,9 +33617,9 @@ function pgEtabFiche(uuid) {
 function carteDuRepertoireEnDiffusionPartielleM1(e, modifiable) {
   const champ = (id, nom, libelle, valeur, o) => `<div class="champ${o.large ? ' champ--large' : ''}"><label class="champ__libelle" for="${id}">${libelle}${o.facultatif ? ' <span class="champ__facultatif">facultatif</span>' : ''}</label><input class="champ__saisie${o.fixe ? ' nombre-fixe' : ''}" id="${id}" name="${nom}" value="${esc(valeur || '')}" maxlength="${o.max}"${o.fixe ? ' inputmode="numeric"' : ''}></div>`;
   const adresse = modifiable
-    ? `${zoneDAlerte('alerte-adresse')}<form data-f="m1adresse" id="f-m1adresse" novalidate><input type="hidden" name="uuid" value="${e.uuid}"><div class="champs">${champ('champ-voie', 'adresse', 'Voie', e.adresse, { large: true, facultatif: true, max: 255 })}${champ('champ-complement', 'complement_adresse', 'Complément', e.complement_adresse, { facultatif: true, max: 255 })}${champ('champ-code-postal', 'code_postal', 'Code postal', e.code_postal, { fixe: true, max: 5 })}</div><div class="carte__pied">${boutonM1('Enregistrer l’adresse', { ton: 'principal', icone: 'check', submit: 1 })}</div></form>`
+    ? `${zoneDAlerte('alerte-adresse')}<form data-f="m1adresse" id="f-m1adresse" novalidate><input type="hidden" name="uuid" value="${e.uuid}"><div class="champs">${champ('champ-voie', 'adresse', 'Voie', e.adresse, { large: true, max: 255 })}${champ('champ-complement', 'complement_adresse', 'Complément', e.complement_adresse, { facultatif: true, max: 255 })}${champ('champ-code-postal', 'code_postal', 'Code postal', e.code_postal, { fixe: true, max: 5 })}</div><div class="carte__pied">${boutonM1('Enregistrer l’adresse', { ton: 'principal', icone: 'check', submit: 1 })}</div></form>`
     : `<ul class="liste-donnees"><li><span>Voie</span><b>${esc(e.adresse || '—')}</b></li><li><span>Complément</span><b>${esc(e.complement_adresse || '—')}</b></li><li><span>Code postal</span><b class="nombre-fixe">${esc(e.code_postal || '—')}</b></li></ul>`;
-  const bulle = bulleI(['En diffusion partielle, le répertoire Sirene ne diffuse que la commune et le code d’activité de l’établissement : sa voie, son complément et son code postal se tapent, le code postal dans le territoire de sa commune.', 'Sa commune ne change qu’avec son SIRET : un déménagement dans une autre commune passe par un changement de SIRET.'], { libelle: 'diffusion partielle' });
+  const bulle = bulleI(['En diffusion partielle, le répertoire Sirene ne diffuse que la commune et le code d’activité de l’établissement : sa voie et son code postal, obligatoires, et son complément se tapent, le code postal dans le territoire de sa commune.', 'Sa commune ne change qu’avec son SIRET : un déménagement dans une autre commune passe par un changement de SIRET.'], { libelle: 'diffusion partielle' });
   return `<section class="carte" aria-labelledby="titre-sirene"><div class="carte__tete"><div><div class="carte__titre">${hi('office', 20)}<h2 class="titre-nu" id="titre-sirene">Répertoire Sirene</h2>${bulle}</div><p class="carte__sous-titre">${hi('check', 14)}Vérifié le ${fd((e.etablissement_verifie_le || '').slice(0, 10))}</p></div>${modifiable ? pastille('info', 'Diffusion partielle') : `<span class="marque-verrou">${hi('padlock', 14)}Lecture seule</span>`}</div>
     <ul class="liste-donnees"><li><span>SIRET</span><b class="nombre-fixe">${siretEnClair(e.siret)}</b></li><li><span>Commune</span><b>${esc(e.ville)}</b></li><li><span>Code de commune</span><b class="nombre-fixe">${esc(e.code_commune || '—')}</b></li><li><span>Territoire</span><b>${pastille('info', territoireDe(e), { icone: 'pin' })}</b></li><li><span>Code d’activité</span><b>${codeDActiviteM1(e.code_activite, e.nomenclature_activite)}</b></li></ul>${adresse}</section>`;
 }
@@ -33473,7 +33785,7 @@ function entreeChoisie() {
  * complément et le code postal de son adresse, que le répertoire ne diffuse pas pour un établissement en diffusion
  * partielle (sa commune, il la donne ; le code postal se tape dans son territoire).
  */
-const carteDeLaSaisieM1 = s => `<section class="carte" aria-labelledby="titre-saisie"><div class="carte__titre">${hi('pave', 20)}<h2 class="titre-nu" id="titre-saisie">Établissement absent de la liste</h2>${bulleI(['Son SIRET est votre SIREN suivi de son NIC à cinq chiffres. Son adresse se lit dans la liste du répertoire Sirene de l’INSEE ouverte avec cet écran : un SIRET inconnu ou fermé au répertoire est dit ici, et le serveur le refuse à la création.', 'En diffusion partielle, le répertoire ne donne que sa commune : tapez sa voie, son complément et son code postal, le code postal dans le territoire de sa commune. Sinon, laissez-les vides : PILIQI prend l’adresse du répertoire.'], { libelle: 'établissement absent de la liste' })}</div><div class="champs"><div class="champ"><label class="champ__libelle" for="champ-nic">NIC</label><input class="champ__saisie nombre-fixe" id="champ-nic" name="nic_saisi" value="${esc(s.nic)}" inputmode="numeric" maxlength="5" data-i="m1saisie" aria-describedby="etat-nic"><p class="champ__aide" id="etat-nic" role="status" aria-live="polite">${esc(etatDuNicM1(s.nic))}</p></div><div class="champ champ--large"><label class="champ__libelle" for="champ-adr">Voie <span class="champ__facultatif">en diffusion partielle seulement</span></label><input class="champ__saisie" id="champ-adr" name="adr_saisie" value="${esc(s.adr)}" maxlength="255" data-i="m1saisie"></div><div class="champ"><label class="champ__libelle" for="champ-cpl">Complément <span class="champ__facultatif">en diffusion partielle seulement</span></label><input class="champ__saisie" id="champ-cpl" name="cpl_saisi" value="${esc(s.cpl)}" maxlength="255" data-i="m1saisie"></div><div class="champ"><label class="champ__libelle" for="champ-cp">Code postal <span class="champ__facultatif">en diffusion partielle seulement</span></label><input class="champ__saisie nombre-fixe" id="champ-cp" name="cp_saisi" value="${esc(s.cp)}" inputmode="numeric" maxlength="5" data-i="m1saisie"></div></div></section>`;
+const carteDeLaSaisieM1 = s => `<section class="carte" aria-labelledby="titre-saisie"><div class="carte__titre">${hi('pave', 20)}<h2 class="titre-nu" id="titre-saisie">Établissement absent de la liste</h2>${bulleI(['Son SIRET est votre SIREN suivi de son NIC à cinq chiffres. Son adresse se lit dans la liste du répertoire Sirene de l’INSEE ouverte avec cet écran : un SIRET inconnu ou fermé au répertoire est dit ici, et le serveur le refuse à la création.', 'En diffusion partielle, le répertoire ne donne que sa commune : tapez sa voie et son code postal, obligatoires, et son complément s’il en a un, le code postal dans le territoire de sa commune. Sinon, laissez-les vides : PILIQI prend l’adresse du répertoire.'], { libelle: 'établissement absent de la liste' })}</div><div class="champs"><div class="champ"><label class="champ__libelle" for="champ-nic">NIC</label><input class="champ__saisie nombre-fixe" id="champ-nic" name="nic_saisi" value="${esc(s.nic)}" inputmode="numeric" maxlength="5" data-i="m1saisie" aria-describedby="etat-nic"><p class="champ__aide" id="etat-nic" role="status" aria-live="polite">${esc(etatDuNicM1(s.nic))}</p></div><div class="champ champ--large"><label class="champ__libelle" for="champ-adr">Voie <span class="champ__facultatif">en diffusion partielle seulement</span></label><input class="champ__saisie" id="champ-adr" name="adr_saisie" value="${esc(s.adr)}" maxlength="255" data-i="m1saisie"></div><div class="champ"><label class="champ__libelle" for="champ-cpl">Complément <span class="champ__facultatif">en diffusion partielle seulement</span></label><input class="champ__saisie" id="champ-cpl" name="cpl_saisi" value="${esc(s.cpl)}" maxlength="255" data-i="m1saisie"></div><div class="champ"><label class="champ__libelle" for="champ-cp">Code postal <span class="champ__facultatif">en diffusion partielle seulement</span></label><input class="champ__saisie nombre-fixe" id="champ-cp" name="cp_saisi" value="${esc(s.cp)}" inputmode="numeric" maxlength="5" data-i="m1saisie"></div></div></section>`;
 const siretDeLEntree = nic => String(Lire.parUuid('societes', qui().societe).siren) + nic;
 
 function pgEtabNew() {
@@ -33754,7 +34066,7 @@ function fenetreDesDroits(c, e) {
   const roles = resp ? '' : `<section class="carte" aria-labelledby="titre-role"><div class="carte__tete"><div class="carte__titre"><h3 class="titre-nu" id="titre-role">Rôle</h3>${bulleI(['Le rôle n’est qu’un modèle : il précoche des autorisations, que vous cochez ou décochez ensuite une à une.', 'Un vendeur ou un observateur devient responsable par « Nommer responsable ».'], { libelle: 'rôle' })}</div></div>${zoneDAlerte('alerte-role')}<div class="tuiles-choix" role="radiogroup" aria-label="Rôle">${Object.entries(MODELES_DE_ROLE).map(([k, [nom, detail]]) => `<label class="tuile-choix tuile-choix--${k}"><input class="sr" type="radio" name="role" value="${k}" data-c="m1rolechoisi"${m.role === k ? ' checked' : ''}${roleModifiable ? '' : ' disabled'}><span class="tuile-choix__nom">${nom}</span><span class="tuile-choix__detail">${detail} · ${modele(k).length} précochées</span><span class="tuile-choix__radio" aria-hidden="true"></span></label>`).join('')}</div></section>`;
   const pied = `<div class="fenetre__pied">${resp ? '' : boutonM1('Revenir au modèle', { icone: 'uturn', a: 'm1retourmodele' }).replace('<button ', '<button hidden id="retour-modele" ')}${boutonM1('Annuler', { a: 'm1fermerfenetre' })}${boutonM1('Changer le rôle', { ton: 'principal', a: 'm1changerole', data: { uuid: c.uuid, etab: e.uuid }, form: 'f-m1droits' }).replace('<button ', '<button hidden id="bouton-role" ')}${boutonM1('Enregistrer', { ton: 'principal', icone: 'check', submit: 1, form: 'f-m1droits' }).replace('<button ', `<button id="bouton-cases"${casesPermises ? '' : ' hidden'} `)}</div>`;
   return `<div class="voile voile--centre voile--grande" data-a="m1fermerfenetre-fond"><section class="fenetre fenetre--grande" role="dialog" aria-modal="true" aria-labelledby="titre-fenetre"><div class="fenetre__tete"><span class="avatar avatar--${m.role}" aria-hidden="true">${esc(initialesDeCompte(c.name))}</span><div class="fenetre__titres"><p class="fenetre__surtitre">Rôle et autorisations · ${esc(e.nom)}</p><h2 class="fenetre__titre" id="titre-fenetre">${esc(c.name)}</h2><p class="carte-membre__ligne">${etiquetteDeRole(m.role)}${pastille(tonStatut, libStatut)}</p></div><button type="button" class="bouton-fermer" aria-label="Fermer" data-a="m1fermerfenetre">${hi('x', 18)}</button></div>
-    <form class="fenetre__corps" data-f="m1droits" id="f-m1droits" data-cases="${casesPermises ? '1' : '0'}" novalidate><input type="hidden" name="compte" value="${c.uuid}"><input type="hidden" name="etab" value="${e.uuid}"><input type="hidden" name="role_actuel" value="${m.role}">${m.cases.filter(k => !modifiables.includes(k)).map(k => `<input type="hidden" name="autorisations_gardees" value="${esc(k)}">`).join('')}${roles}
+    <form class="fenetre__corps" data-f="m1droits" id="f-m1droits" data-cases="${casesPermises ? '1' : '0'}" novalidate><input type="hidden" name="compte" value="${c.uuid}"><input type="hidden" name="etab" value="${e.uuid}"><input type="hidden" name="role_actuel" value="${m.role}">${m.cases.filter(k => !modifiables.includes(k)).map(k => `<input type="hidden" name="autorisations_gardees" value="${esc(k)}">`).join('')}${m.cases.map(k => `<input type="hidden" name="autorisations_lues" value="${esc(k)}">`).join('')}${roles}
     <section class="resume-autorisations" aria-label="Autorisations cochées"><p class="resume-autorisations__nombre"><span id="nombre-cochees">${n}</span> <small>sur ${total}</small></p><p class="resume-autorisations__ligne">${resp ? '' : '<span id="ecart-modele" class="pastille pastille--ok pastille--petite"></span>'}<span class="legende"><span class="point-modele"></span>précochée par le modèle</span></p>${jaugeM1(n, total)}</section>
     <div class="barre-outils"><label class="champ-recherche">${hi('search', 18)}<input type="search" placeholder="Chercher une autorisation" aria-label="Chercher une autorisation" data-i="m1chercheautorisation"></label></div>${zoneDAlerte('alerte-droits')}${groupes}</form>${pied}</section></div>`;
 }
@@ -33795,8 +34107,10 @@ CH.m1rolechoisi = affichage(el => {
 });
 I.m1chercheautorisation = affichage(el => { const q = pnorm(el.value); document.querySelectorAll('.ligne-autorisations').forEach(l => { l.hidden = q !== '' && !l.dataset.s.includes(q); }); });
 ecouter(document, 'change', aiguillage(e => { const t = e.target; if (t.name === 'autorisations' && t.closest('#f-m1droits')) CH.m1casecochee(t, e); if (t.name === 'role' && t.closest('#f-m1droits')) CH.m1rolechoisi(t, e); }));
-/* Les cases envoyées : celles cochées que la grille laisse changer, et celles déjà cochées qu'elle ne laisse pas changer (autorisations_gardees). */
-F.m1droits = ecrit('autorisations.cocher', f => ({ donnees: { compte: fval(f, 'compte'), etablissement: fval(f, 'etab'), autorisations: fall(f, 'autorisations').concat(fall(f, 'autorisations_gardees')) }, alerte: 'alerte-droits', apres: () => closeModal() }));
+/* Les cases envoyées : celles cochées que la grille laisse changer, et celles déjà cochées qu'elle ne laisse pas changer
+   (autorisations_gardees) ; avec les cases lues à l'ouverture (autorisations_lues), que le serveur compare à celles
+   d'aujourd'hui : changées depuis dans un autre onglet, il refuse sans rien écrire (m9). */
+F.m1droits = ecrit('autorisations.cocher', f => ({ donnees: { compte: fval(f, 'compte'), etablissement: fval(f, 'etab'), autorisations: fall(f, 'autorisations').concat(fall(f, 'autorisations_gardees')), autorisations_lues: fall(f, 'autorisations_lues') }, alerte: 'alerte-droits', apres: () => closeModal() }));
 A.m1changerole = ecrit('compte.modifier', (ds, el) => ({ donnees: { compte: ds.uuid, role: new FormData(el.form).get('role') }, alerte: 'alerte-role', apres: () => closeModal() }));
 
 /* ------------------------------------------------------------------ les comptes de la société
@@ -33849,17 +34163,40 @@ function peutChangerDeRoleM1(c) {
   const a = Lire.ici('affectations').find(x => x.user === c.uuid), e = a && a.etablissement ? Lire.ici('etablissements').find(x => x.uuid === a.etablissement) : null;
   return e !== null && e !== undefined && e.statut === 'actif';
 }
+/** « Transmettre la propriété » se montre sous la garde des gestes d'administrateur, pour un administrateur actif (m6). */
+const peutTransmettreM1 = c => peutChangerLaPorteeM1(c) && c.statut === 'actif';
+/**
+ * Pourquoi la propriété ne se transmet pas à ce compte (comptes-et-equipe.md, « Transmission de la propriété ») : le
+ * texte de l'alerte, ou null. Le propriétaire de la session la transmet, tant que l'inscription de sa société n'est pas
+ * close (close_le), en redonnant son mot de passe, à un autre compte de la société, administrateur, actif, qui a choisi
+ * son propre mot de passe et renseigné lui-même son adresse e-mail, différente de l'adresse de connexion de tout
+ * propriétaire que la session lit (celle de sa société) (m6).
+ */
+function refusDeLaTransmissionM1({ moi, societe, compte, proprietaires, motDePasse }) {
+  if (moi.role !== 'prop') return 'Seul le propriétaire transmet la propriété de la société.';
+  if (societe === null || societe.close_le !== null) return 'L’inscription de votre société est close : sa propriété ne se transmet plus.';
+  if (compte.role_societe !== 'administrateur' || compte.uuid === moi.uuid) return 'La propriété se transmet à un autre compte, administrateur de la société.';
+  if (compte.statut !== 'actif') return 'La propriété ne se transmet qu’à un administrateur actif.';
+  if (motDePasse === '') return 'Saisissez votre mot de passe.';
+  if (compte.mot_de_passe_est_l_identifiant !== false) return 'Cet administrateur n’a pas encore choisi son propre mot de passe : il le fait à sa prochaine connexion.';
+  if (!compte.email) return 'Cet administrateur n’a pas encore renseigné son adresse e-mail dans son profil.';
+  const adresse = String(compte.email).trim().toLowerCase();
+  if (proprietaires.some(p => typeof p.email === 'string' && p.email.trim().toLowerCase() === adresse)) return 'L’adresse de cet administrateur est votre adresse de connexion : il doit en renseigner une autre dans son profil.';
+  return null;
+}
 /** L'état des gestes qui attendent leur module (transition.mem, transition.etabst) : ce qu'ils ont enregistré dans la page. */
 const transitionsM1 = () => (S.transitionsM1 = S.transitionsM1 || { principal: null, cedes: [], transmissions: {} });
 
 const filtreDesComptes = { role: '', statut: '', mdp: false };
-const compteEstEcarte = (r, c) => (filtreDesComptes.role !== '' && r.cle !== filtreDesComptes.role) || (filtreDesComptes.statut !== '' && c.statut !== filtreDesComptes.statut) || (filtreDesComptes.mdp && c.mot_de_passe_est_l_identifiant !== true);
+/* La case « Mot de passe encore l’identifiant » n'est qu'au propriétaire (m10) : pour tout autre compte, elle n'existe pas et son état, gardé dans la page, n'écarte aucune ligne. */
+const filtreDuMotDePasse = () => qui().role === 'prop' && filtreDesComptes.mdp;
+const compteEstEcarte = (r, c) => (filtreDesComptes.role !== '' && r.cle !== filtreDesComptes.role) || (filtreDesComptes.statut !== '' && c.statut !== filtreDesComptes.statut) || (filtreDuMotDePasse() && c.mot_de_passe_est_l_identifiant !== true);
 function pgComptes() {
   const p = qui(), soc = Lire.parUuid('societes', p.societe), affectations = Lire.ici('affectations'), etabs = Lire.ici('etablissements'), identifiants = identifiantsLusM1(), prop = p.role === 'prop';
   const lignes = Lire.ici('users').map(c => ({ c, r: roleAffiche(c, affectations) })).sort((a, b) => (a.c.role_societe === 'proprietaire' ? -1 : 0) - (b.c.role_societe === 'proprietaire' ? -1 : 0) || a.c.name.localeCompare(b.c.name, 'fr'));
   const roles = [...new Map(lignes.map(({ r }) => [r.cle, r.libelle]))];
   const selection = (champ, titre, options, courant) => `<label><span>${titre}</span><span class="fi-in"><select data-c="m1comptefiltre" data-champ="${champ}" aria-label="${titre}"><option value="">Tous</option>${options.map(([k, l]) => `<option value="${esc(k)}"${courant === k ? ' selected' : ''}>${esc(l)}</option>`).join('')}</select></span></label>`;
-  const filtres = `<div class="pg-filtres pg-mb" role="group" aria-label="Filtrer les comptes">${selection('role', 'Rôle', roles, filtreDesComptes.role)}${selection('statut', 'Statut', Object.entries(STATUT_DE_COMPTE_FI).map(([k, [l]]) => [k, l]), filtreDesComptes.statut)}<label class="fi-chk"><input type="checkbox" data-c="m1comptefiltre" data-champ="mdp"${filtreDesComptes.mdp ? ' checked' : ''}><span>Mot de passe encore l’identifiant</span></label></div>`;
+  const filtres = `<div class="pg-filtres pg-mb" role="group" aria-label="Filtrer les comptes">${selection('role', 'Rôle', roles, filtreDesComptes.role)}${selection('statut', 'Statut', Object.entries(STATUT_DE_COMPTE_FI).map(([k, [l]]) => [k, l]), filtreDesComptes.statut)}${prop ? `<label class="fi-chk"><input type="checkbox" data-c="m1comptefiltre" data-champ="mdp"${filtreDesComptes.mdp ? ' checked' : ''}><span>Mot de passe encore l’identifiant</span></label>` : ''}</div>`;
   const cols = [
     { h: 'Nom', k: x => esc(x.c.name), s: x => x.c.name },
     { h: 'Identifiant', k: x => (identifiants.has(x.c.uuid) ? `<span class="nombre-fixe" aria-label="Identifiant">${esc(identifiants.get(x.c.uuid))}</span>` : '<span class="ph">—</span>') },
@@ -33871,7 +34208,7 @@ function pgComptes() {
   const acts = administreLesAdministrateursM1() ? fiBtn('Créer un administrateur', 'm1adminnew', {}, { icon: 'plus' }) : '';
   return fiPage('Comptes', filtres + fiTable({
     cols, rows: lignes, search: 1, id: 'liste-des-comptes', empty: 'Aucun compte', per: 25,
-    rowAttr: x => `data-uuid="${x.c.uuid}" data-role="${esc(x.r.cle)}" data-statut="${esc(x.c.statut)}" data-mdp="${x.c.mot_de_passe_est_l_identifiant === true ? '1' : '0'}"${compteEstEcarte(x.r, x.c) ? ' data-ecarte="1"' : ''}`,
+    rowAttr: x => `data-uuid="${x.c.uuid}" data-role="${esc(x.r.cle)}" data-statut="${esc(x.c.statut)}"${prop ? ` data-mdp="${x.c.mot_de_passe_est_l_identifiant === true ? '1' : '0'}"` : ''}${compteEstEcarte(x.r, x.c) ? ' data-ecarte="1"' : ''}`,
     ra: x => fiLink('Fiche', 'go', { r: JSON.stringify({ v: 'soc', t: 'roles', x: x.c.uuid }) }, { icon: 'eye' }),
   }), { sub: `${esc(nomDeLaSociete(soc))} · ${lignes.length} comptes`, acts });
 }
@@ -33879,7 +34216,7 @@ function pgComptes() {
 CH.m1comptefiltre = affichage(el => {
   filtreDesComptes[el.dataset.champ] = el.type === 'checkbox' ? el.checked : el.value;
   document.querySelectorAll('#liste-des-comptes tbody tr').forEach(l => {
-    const ecarte = (filtreDesComptes.role !== '' && l.dataset.role !== filtreDesComptes.role) || (filtreDesComptes.statut !== '' && l.dataset.statut !== filtreDesComptes.statut) || (filtreDesComptes.mdp && l.dataset.mdp !== '1');
+    const ecarte = (filtreDesComptes.role !== '' && l.dataset.role !== filtreDesComptes.role) || (filtreDesComptes.statut !== '' && l.dataset.statut !== filtreDesComptes.statut) || (filtreDuMotDePasse() && l.dataset.mdp !== '1');
     if (ecarte) l.dataset.ecarte = '1'; else delete l.dataset.ecarte;
   });
 });
@@ -33895,7 +34232,7 @@ function boutonsDuCompteFi(c, e, gestes) {
   if (gestes.includes('compte.afficher_identifiant')) boutons.push(b('Afficher l’identifiant', 'm1identifiant', { c: 'gray' }, { geste: 'afficher_identifiant' }));
   if (peutChangerLaPorteeM1(c)) boutons.push(b('Modifier sa portée et ses autorisations de société', 'm1adminmod', { c: 'gray' }));
   if (peutChangerDeRoleM1(c)) boutons.push(b('Changer de rôle', 'm1adminrole', { c: 'gray' }));
-  if (peutChangerLaPorteeM1(c) && c.statut !== 'retire') boutons.push(b('Transmettre la propriété', 'm1transmettre', { c: 'gray' }));
+  if (peutTransmettreM1(c)) boutons.push(b('Transmettre la propriété', 'm1transmettre', { c: 'gray' }));
   if (gestes.includes('compte.suspendre')) boutons.push(b('Suspendre', 'm1statut', { c: 'warning' }, { geste: 'suspendre' }));
   if (gestes.includes('compte.reactiver')) boutons.push(b('Réactiver', 'm1statut', { c: 'success' }, { geste: 'reactiver' }));
   if (gestes.includes('compte.reintegrer')) boutons.push(b('Réintégrer', 'm1statut', { c: 'success' }, { geste: 'reintegrer' }));
@@ -33961,12 +34298,14 @@ A.m1adminmod = affichage(ds => {
   const cochees = new Set(Lire.ici('autorisations_societe').filter(x => x.user === c.uuid).map(x => x.autorisation));
   $('#modal').innerHTML = `<div class="voile voile--centre" data-a="m1fermerfenetre-fond"><section class="fenetre" role="dialog" aria-modal="true" aria-labelledby="titre-fenetre"><div class="fenetre__tete"><span class="fenetre__icone fenetre__icone--ok">${hi('users', 22)}</span><div class="fenetre__titres"><h2 class="fenetre__titre" id="titre-fenetre">Modifier la portée et les autorisations de société</h2><p class="fenetre__sous-titre">${esc(c.name)}</p></div></div>
     <form data-f="m1adminportee" id="f-m1adminportee" novalidate><input type="hidden" name="compte" value="${c.uuid}">${accesDeLAdministrateur(c.name, tous, etabs, choisis)}${zoneDAlerte('alerte-portee')}<div class="fenetre__pied">${boutonM1('Enregistrer la portée', { ton: 'principal', submit: 1, form: 'f-m1adminportee' })}</div></form>
-    <form data-f="m1adminsociete" id="f-m1adminsociete" novalidate><input type="hidden" name="compte" value="${c.uuid}"><input type="hidden" name="etab" value="${grille === null || grille.etablissement === null ? '' : grille.etablissement}">${gardees.map(k => `<input type="hidden" name="autorisations_gardees" value="${esc(k)}">`).join('')}
+    <form data-f="m1adminsociete" id="f-m1adminsociete" novalidate><input type="hidden" name="compte" value="${c.uuid}"><input type="hidden" name="etab" value="${grille === null || grille.etablissement === null ? '' : grille.etablissement}">${gardees.map(k => `<input type="hidden" name="autorisations_gardees" value="${esc(k)}">`).join('')}${[...cochees].map(k => `<input type="hidden" name="autorisations_societe_lues" value="${esc(k)}">`).join('')}
       <fieldset class="choix-motif"><legend class="champ__libelle">Autorisations de société</legend>${casesDeSocieteM1().map(l => `<label class="choix-motif__option"><input type="checkbox" name="societe" value="${esc(l.cle)}"${cochees.has(l.cle) ? ' checked' : ''}><span>${esc(l.libelle)}</span></label>`).join('')}</fieldset>${zoneDAlerte('alerte-societe')}<div class="fenetre__pied">${boutonM1('Annuler', { a: 'm1fermerfenetre' })}${boutonM1('Enregistrer les autorisations de société', { ton: 'principal', submit: 1, form: 'f-m1adminsociete' })}</div></form></section></div>`;
 });
 F.m1adminportee = ecrit('administrateur.portee', f => ({ donnees: { compte: fval(f, 'compte'), tous: fval(f, 'acces') === 'tous', etablissements: fall(f, 'etabs') }, alerte: 'alerte-portee', apres: () => closeModal() }));
+/* Les cases de l'établissement de sa grille, gardées telles qu'elles ont été lues à l'ouverture, sont aussi l'état lu
+   (autorisations_lues) ; les cases de société lues à l'ouverture vont dans autorisations_societe_lues (m9). */
 F.m1adminsociete = ecrit('autorisations.cocher', f => {
-  const donnees = { compte: fval(f, 'compte'), autorisations: fall(f, 'autorisations_gardees'), autorisations_societe: fall(f, 'societe') };
+  const donnees = { compte: fval(f, 'compte'), autorisations: fall(f, 'autorisations_gardees'), autorisations_lues: fall(f, 'autorisations_gardees'), autorisations_societe: fall(f, 'societe'), autorisations_societe_lues: fall(f, 'autorisations_societe_lues') };
   if (fval(f, 'etab') !== '') donnees.etablissement = fval(f, 'etab');
   return { donnees, alerte: 'alerte-societe', apres: () => closeModal() };
 });
@@ -34006,8 +34345,8 @@ A.m1transmettre = affichage(ds => {
 F.m1transmettre = ecrit('transition.mem', f => {
   const c = Lire.parUuid('users', fval(f, 'compte'));
   if (c === null) return ligneDisparueM1();
-  if (fval(f, 'mdp') === '') return montrerLAlerte('alerte-fenetre', 'Saisissez votre mot de passe.');
-  if (!c.email) return montrerLAlerte('alerte-fenetre', 'Cet administrateur n’a pas encore renseigné son adresse e-mail dans son profil.');
+  const refus = refusDeLaTransmissionM1({ moi: qui(), societe: societeDeLaSessionM1(), compte: c, proprietaires: Lire.ici('users').filter(u => u.role_societe === 'proprietaire'), motDePasse: fval(f, 'mdp') });
+  if (refus !== null) return montrerLAlerte('alerte-fenetre', refus);
   transitionsM1().transmissions[c.uuid] = TODAY;
   closeModal();
   render();
@@ -34059,6 +34398,8 @@ A.m1ceder = affichage(ds => {
 F.m1ceder = ecrit('transition.etabst', f => {
   const e = Lire.parUuid('etablissements', fval(f, 'etab'));
   if (e === null) return ligneDisparueM1();
+  const refus = refusDeLaCessionM1({ moi: qui(), societe: societeDeLaSessionM1(), cede: estCedeM1(e) });
+  if (refus !== null) return montrerLAlerte('alerte-fenetre', refus);
   if (fval(f, 'nom') !== e.nom) return montrerLAlerte('alerte-fenetre', 'Le nom retapé n’est pas celui de l’établissement.');
   if (fval(f, 'mdp') === '') return montrerLAlerte('alerte-fenetre', 'Saisissez votre mot de passe.');
   transitionsM1().cedes.push(e.uuid);
@@ -34199,8 +34540,9 @@ ecouter('fenetre', 'resize', prevoirDebordements);
   S = load() || initState();
   if (window.innerWidth < 1100 && !S.tourIntro) S.tourOpen = false;
   render();
-  /* une télétransmission interrompue par un rechargement se termine */
-  setTimeout(() => { try { for (const d of Object.keys(S.tva || {})) { const T = S.tva[d][curPer(d)]; if (T && T.st === 'edi') finishEdi(d); } } catch (e) { console.error(e); } }, 800);
+  /* une télétransmission interrompue par un rechargement se termine ; son message ne s'affiche qu'à la session de l'écran du rechargement */
+  const numero = numeroDeSessionDeLEcran();
+  setTimeout(() => { try { for (const d of Object.keys(S.tva || {})) { const T = S.tva[d][curPer(d)]; if (T && T.st === 'edi') finishEdi(d, numero); } } catch (e) { console.error(e); } }, 800);
 })();
 
 </script>

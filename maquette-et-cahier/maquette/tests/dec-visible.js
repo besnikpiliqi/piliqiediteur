@@ -18,4 +18,6 @@ const { chromium } = require('playwright');
   }
   await b.close();
   console.log(ok + ' vérifications réussies'); ko.forEach(k => console.log('ÉCHEC : ' + k)); errs.forEach(e => console.log(e)); if (!ko.length && !errs.length) console.log('aucune erreur');
+  /* Un contrôle en échec ou une erreur de la page : le test échoue, et run-all.sh le compte. */
+  process.exit(ko.length || errs.length ? 1 : 0);
 })();

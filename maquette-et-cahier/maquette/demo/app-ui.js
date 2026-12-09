@@ -91,6 +91,15 @@ function route() { return S.route[S.per] || home(S.per); }
 function go(r) { S.route[S.per] = Object.assign({}, r); closePop(); closeNav(); save(); render(); }
 function markSeen(r) { const k = [S.per, r.v, r.d || '', r.t || ''].join(':'); S.seen[k] = 1; if (k === 'jmorel:mc::docs' && S.PC.some(p => p.d === '0427' && p.demo && p.st === 'ok')) S.seen['tour1:docs-ok'] = 1; }
 
+/**
+ * Le repli du rendu, pour une erreur du code d'un écran (jamais un refus, qui a sa page ou son alerte) : l'erreur
+ * s'inscrit à la console, et l'écran dit « Écran indisponible », sans jamais le texte de l'erreur (ecrans.md : aucune
+ * erreur technique à l'écran).
+ */
+function repliDuRendu(err) {
+  console.error(err);
+  return `<div class="lockbox" data-page="indisponible" role="alert">${ic('warn', 22)}<div><b>Écran indisponible</b></div></div>`;
+}
 function render() {
   const p = qui();
   document.body.dataset.sp = p.sp;
@@ -98,7 +107,7 @@ function render() {
   lastRK = rk; markSeen(r);
   let body;
   try { body = p.sp === 'cab' ? viewCab(r) : viewSoc(r); }
-  catch (err) { console.error(err); body = `<div class="lockbox">${ic('warn', 22)}<div><b>Écran indisponible</b><p>${esc(err.message)}</p></div></div>`; }
+  catch (err) { body = repliDuRendu(err); }
   $('#app').innerHTML = band() + topbar() + `<div class="shell"><nav class="side" id="side" aria-label="Menu principal">${sidebar(r)}</nav><div class="scrim" data-a="navclose"></div><main class="main" id="main">${body}</main></div>`;
   renderTour();
   document.body.classList.toggle('tour-open', !!S.tourOpen);
@@ -256,14 +265,33 @@ new MutationObserver(() => {
   if (ouverte && !fenetreActive) { fenetreActive = true; ouvreurDeLaFenetre = dernierFocusHorsDeLaFenetre; }
   if (ouverte) { if (!$('#modal').contains(document.activeElement)) focaliserLaFenetre(); } else if (fenetreActive) { fenetreActive = false; rendreLeFocusALaPage(); }
 }).observe($('#modal'), { childList: true });
-/* Les messages de #toasts sont ceux du compte qui regarde (D8 du second contrôle) : quand le compte de la session
-   change, par n'importe quel chemin (« Qui regarde », une étape du parcours guidé, « Réinitialiser »), ceux du compte
-   d'avant s'effacent avant le premier rendu ou le premier message du compte d'après. render(), toast() et fiNotify()
-   l'appellent d'abord ; il ne change que l'affichage. */
-let compteDesMessages;
+/* Le numéro de session de l'écran (D8 du second contrôle ; défaut 2 du contrôle de la correction 3), la seule garde des
+   messages : il avance à chaque nouvelle session de l'onglet, et #toasts se vide alors, si bien que les messages du
+   compte d'avant ne restent jamais.
+   - Une nouvelle session : une connexion a réussi (connexion.demonstration, par « Qui regarde », « Voir comme », une
+     étape du parcours guidé ou « Réinitialiser », même vers le compte déjà connecté), ou la session lue n'est plus la
+     même (autre compte, autre espace ou autre établissement, par espace.ouvrir ; déconnexion ; session qui ne tient
+     plus).
+   - Un affichage différé (un minuteur) lit le numéro quand il se prépare (numeroDeSessionDeLEcran) et ne s'affiche que
+     si c'est encore le même (memeSessionDeLEcran).
+   render(), toast() et fiNotify() le relisent d'abord (messagesDuCompteQuiRegarde) ; il ne change que l'affichage. */
+let numeroDeSession = 0;
+let sessionVueParLEcran;
+const sessionLueParLEcran = () => { const s = Session.courante(); return s.compte === null ? null : JSON.stringify([s.compte, s.espace, s.etablissement]); };
+/** Une nouvelle session de l'onglet : le numéro avance, les messages d'avant s'effacent. */
+function nouvelleSessionDeLEcran() {
+  numeroDeSession += 1;
+  sessionVueParLEcran = sessionLueParLEcran();
+  $('#toasts').replaceChildren();
+}
+/** Le numéro de session de l'écran, après avoir relu la session de l'onglet. */
+function numeroDeSessionDeLEcran() {
+  if (sessionLueParLEcran() !== sessionVueParLEcran) nouvelleSessionDeLEcran();
+  return numeroDeSession;
+}
+const memeSessionDeLEcran = numero => numeroDeSessionDeLEcran() === numero;
 function messagesDuCompteQuiRegarde() {
-  const p = qui(), compte = p === null ? null : p.cle;
-  if (compte !== compteDesMessages) { $('#toasts').replaceChildren(); compteDesMessages = compte; }
+  numeroDeSessionDeLEcran();
 }
 function toast(t, k = '') {
   messagesDuCompteQuiRegarde();
@@ -499,6 +527,7 @@ async function distribuer(marque, preparation) {
   const p = await preparation;
   if (p === null || p === undefined) return null;
   const reponse = await serveur(marque.geste, p.donnees, p.jeton === undefined ? {} : { jeton: p.jeton });
+  if (reponse.ok && marque.geste === 'connexion.demonstration') nouvelleSessionDeLEcran();
   if (!reponse.ok) {
     const texte = Messages.texte(reponse.refus.cle_message, reponse.refus.parametres);
     if (p.alerte) montrerLAlerte(p.alerte, texte); else fiRefuse(texte);

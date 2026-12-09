@@ -8,6 +8,13 @@ const { chromium } = require('playwright');
   const W = ms => page.waitForTimeout(ms || 120), ev = (fn, a) => page.evaluate(fn, a);
   let ok = 0; const ko = [];
   const t = (nom, v) => { if (v) ok++; else ko.push(nom); };
+  /* Le cadre de la fenêtre ouverte (ecrans.md) : position, taille, marges et coins, dans l'écran utile : la largeur sans la
+     gouttière de la barre de défilement, que la page garde sous une fenêtre (scrollbar-gutter: stable) pour ne pas bouger. */
+  const cadre = () => ev(() => { const m = document.querySelector('#modal .mod'), r = m.getBoundingClientRect(), largeurUtile = document.documentElement.clientWidth; return { gauche: Math.round(r.left), haut: Math.round(r.top), largeur: Math.round(r.width), hauteur: Math.round(r.height), droite: Math.round(largeurUtile - r.right), bas: Math.round(innerHeight - r.bottom), coins: parseFloat(getComputedStyle(m).borderTopLeftRadius), ecran: [largeurUtile, innerHeight], gouttiere: innerWidth - largeurUtile }; });
+  /* Sur un ordinateur (plus de 640 px) : centrée en largeur et en hauteur, au plus 960 px et l'écran moins 2 × 32 px, coins arrondis. */
+  const centree = c => c.largeur <= 960 && c.largeur <= c.ecran[0] - 64 && Math.abs(c.gauche - c.droite) <= 1 && c.haut >= 32 && c.bas >= 32 && Math.abs(c.haut - c.bas) <= 1 && c.coins > 0;
+  /* Sur un téléphone (640 px et moins) : tout l'écran, sans marges ni coins. */
+  const pleinEcran = c => c.gauche === 0 && c.haut === 0 && c.droite === 0 && c.bas === 0 && c.largeur === c.ecran[0] && c.hauteur === c.ecran[1] && c.coins === 0;
   const click = async sel => { const el = await page.$(sel); if (!el) throw new Error('absent : ' + sel); await el.click(); await W(); };
   const qui = async (per, r) => { await ev(async ([per, r]) => { await Pont.regarder(per); S.tourOpen = false; closeModal(); S.route[per] = r; render(); }, [per, r]); await W(); };
   const ordre = () => ev(() => { const m = document.querySelector('main'), f = m.querySelector('.pc-filt'), a = m.querySelector('[data-gestes-des-charges]'), g = m.querySelector('[data-tableau-des-mois]');
@@ -25,7 +32,7 @@ const { chromium } = require('playwright');
   let md = await ev(() => { const m = document.querySelector('#modal'); return { h: (m.querySelector('h2') || {}).textContent, cartes: m.querySelectorAll('tr[data-charge]').length, txt: m.innerText }; });
   t('fenêtre : titre type · mois', /·/.test(md.h || '')); t('fenêtre : une ligne au moins', md.cartes >= 1); t('fenêtre : données remplies', /Fournisseur/i.test(md.txt) && /TTC/.test(md.txt) && /€/.test(md.txt));
   t('fenêtre : tout sur la ligne', await ev(() => { const h = [...document.querySelectorAll('#modal thead th')].map(x => x.textContent); return ['Fournisseur et n°', 'Date de la pièce', 'Origine', 'Pièce', 'TTC', 'TVA déductible'].every(k => h.includes(k)); }));
-  t('fenêtre : presque pleine page', await ev(() => document.querySelector('#modal .mod').getBoundingClientRect().width >= innerWidth - 60));
+  t('fenêtre : centrée, 960 px au plus, l’écran moins 2 × 32 px (' + JSON.stringify(await cadre()) + ')', centree(await cadre()));
   t('fenêtre : pas de texte suspect', !/undefined|NaN|null\b|\[object/.test(md.txt));
   await page.screenshot({ path: out + '/v7-soc-case.png' });
   await click('#modal [data-a="chcasefin"]'); t('fenêtre : Fermer', await ev(() => !document.querySelector('#modal').innerHTML.trim()));
@@ -112,8 +119,17 @@ const { chromium } = require('playwright');
   t('mobile : pas de défilement horizontal', await ev(() => document.documentElement.scrollWidth <= innerWidth + 1));
   await click('main [data-a="chcase"]'); await page.screenshot({ path: out + '/v7-mobile-case.png' });
   t('mobile : fenêtre sans débordement', await ev(() => { const m = document.querySelector('#modal .mod'); return m && m.getBoundingClientRect().width <= innerWidth; }));
+  t('mobile (390 px) : la fenêtre prend tout l’écran, sans marges ni coins (' + JSON.stringify(await cadre()) + ')', pleinEcran(await cadre()));
+  // 10. de part et d'autre de 640 px : 640 px, tout l'écran ; 641 px, centrée avec ses marges
+  for (const [largeur, attendu] of [[640, 'plein'], [641, 'centree'], [1280, 'centree']]) {
+    await page.setViewportSize({ width: largeur, height: 800 }); await qui('shaddad', { v: 'fin', t: 'charges' });
+    await click('main [data-a="chcase"]');
+    const c = await cadre();
+    t(largeur + ' px : ' + (attendu === 'plein' ? 'tout l’écran' : 'centrée, l’écran moins 2 × 32 px') + ' (' + JSON.stringify(c) + ')', attendu === 'plein' ? pleinEcran(c) : centree(c));
+  }
   console.log('charges v7 : ' + ok + ' OK, ' + ko.length + ' échecs' + (ko.length ? '\n - ' + ko.join('\n - ') : ''));
   console.log(errs.length ? errs.join('\n') : 'aucune erreur');
   await b.close();
-  process.exit(errs.length ? 1 : 0);
+  /* Un contrôle en échec ou une erreur de la page : le test échoue, et run-all.sh le compte. */
+  process.exit(errs.length || ko.length ? 1 : 0);
 })();

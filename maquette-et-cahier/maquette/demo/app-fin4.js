@@ -38,8 +38,6 @@ const DIRX = [
 /* ------------------------------------------------------------------ dossiers créés dans la démo */
 const NLIST = () => Object.keys(S.newd || {});
 function regNew() { S.newd = S.newd || {}; S.onb = S.onb || {}; for (const [k, v] of Object.entries(S.newd)) { if (!DOS[k] || !DOS[k].onb) DOS[k] = v; if (!S.onb[k]) S.onb[k] = { mand: {} }; if (!S.L[k]) S.L[k] = { st: 'autonome', sh: {} }; } }
-/* enregistre aussitôt l'état quand la page se ferme ou se recharge (l'enregistrement normal est différé) */
-ecouter('fenetre', 'pagehide', ecrit('transition.tout', () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* stockage indisponible */ } }));
 const tvaRes = (tva, ca) => tva === 'auto' ? (ca > 100000000 ? 'M' : 'T') : tva;
 /* franchise en base : 85 000 € (ventes) ou 37 500 € (prestations de services, professions libérales, location) */
 const frLim = ty => ['is', 'shop', 'ei'].includes(ty) ? 8500000 : 3750000;

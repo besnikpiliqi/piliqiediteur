@@ -981,6 +981,22 @@
     return D.casesValables(tx, lieu).filter((cle) => (limite === null || limite.cases.includes(cle)) && passe(() => verifierLesCasesDUnMembre(tx, etat.role, lieu, [cle])));
   }
 
+  /**
+   * L'état qu'une fenêtre a lu à son ouverture, quand l'écran l'envoie (`lu`, une liste de cases) : le même, comme
+   * ensemble, que l'état d'aujourd'hui, sinon le refus refus.autorisations.changees_depuis_l_ouverture, avant toute
+   * écriture. Un changement fait depuis dans un autre onglet n'est jamais défait sans le dire (m9 de la revue).
+   */
+  function exigerLEtatLu(lu, nom, aujourdHui) {
+    if (lu === undefined) {
+      return;
+    }
+    const lues = O.listeDeTextes(lu, nom);
+    const actuelles = [...new Set(aujourdHui)].sort();
+    if (lues.length !== actuelles.length || lues.some((cle, rang) => cle !== actuelles[rang])) {
+      throw O.refus('refus.autorisations.changees_depuis_l_ouverture');
+    }
+  }
+
   GESTES.declarer('autorisations.cocher', {
     espace: ESPACES_CONNECTES,
     autorisation: null,
@@ -989,13 +1005,18 @@
        ses établissements), et, pour un administrateur, ses cases de société. Personne ne modifie ses propres droits
        ni ceux du propriétaire. Vendeur ou observateur : le propriétaire ; un responsable de l'établissement, dans les
        siennes et jamais le livre de police ; un administrateur de tous les établissements, le livre de police seul.
-       Responsable, administrateur, membre du cabinet : le propriétaire seul. */
+       Responsable, administrateur, membre du cabinet : le propriétaire seul. Les fenêtres « Rôle et autorisations » et
+       « Modifier la portée et les autorisations de société » envoient aussi l'état lu à leur ouverture
+       (autorisations_lues, et autorisations_societe_lues pour les cases de société) : changé depuis, rien ne s'écrit. */
     action(tx, donnees, session, outils) {
       const auteur = outils.moi;
       const cible = compteVise(outils, donnees);
       const { etat, affectation, limite } = gardeDesCases(tx, outils, cible, donnees.etablissement);
       const voulues = O.listeDeTextes(donnees.autorisations, 'autorisations');
       const actuelles = D.casesDe(tx, affectation.id);
+      exigerLEtatLu(donnees.autorisations_lues, 'autorisations_lues', actuelles);
+      exigerLEtatLu(donnees.autorisations_societe_lues, 'autorisations_societe_lues',
+        tx.lire('autorisations_societe', (ligne) => ligne.user_id === cible.id && ligne.societe_id === cible.societe_id).map((ligne) => ligne.autorisation));
       const ajoutees = voulues.filter((cle) => !actuelles.includes(cle));
       const retirees = actuelles.filter((cle) => !voulues.includes(cle));
       const changees = [...ajoutees, ...retirees];
@@ -1364,24 +1385,61 @@
    * établissement en diffusion partielle, dont le répertoire ne diffuse que la commune et le code d'activité.
    */
   const CHAMPS_DE_LA_CREATION = Object.freeze(['nom', 'code', 'siret', 'adresse', 'complement_adresse', 'code_postal', 'email', 'activites', 'proprietaire_vend', 'mot_de_passe']);
+  /**
+   * Les champs que l'écran envoie à la fermeture et à la réouverture : l'établissement, le motif (à la fermeture) et le
+   * mot de passe redonné. Le statut, le territoire, une entrée du répertoire ou toute autre saisie sont refusés.
+   */
+  const CHAMPS_DE_LA_FERMETURE = Object.freeze(['etablissement', 'motif', 'mot_de_passe']);
+  const CHAMPS_DE_LA_REOUVERTURE = Object.freeze(['etablissement', 'mot_de_passe']);
+
+  /**
+   * Refuse en erreur de structure (refus.base.structure, le détail à la console) tout champ de la saisie que le geste ne
+   * déclare pas : la création, la réouverture et la fermeture d'un établissement refusent un tel champ, jamais ne le
+   * gardent ni ne l'ignorent.
+   */
+  function refuserLesChampsNonDeclares(donnees, champs) {
+    Object.keys(donnees).forEach((champ) => {
+      if (!champs.includes(champ)) {
+        throw new ErreurTechnique(`champ inconnu : ${champ}`, { motif: 'saisie' });
+      }
+    });
+  }
   const ADRESSE_TAPEE = Object.freeze(['adresse', 'complement_adresse', 'code_postal']);
   /** Le SIRET saisi, sans ses espaces ; une autre valeur qu'un texte est vide. */
   const siretSaisi = (valeur) => (typeof valeur === 'string' ? valeur.replace(/ /gu, '') : '');
+
+  /** Refuse un code déjà pris par un établissement de la société, quel que soit son statut (unicité (societe_id, code)). */
+  function verifierLeCodeLibreDansLaSociete(tx, societe, code) {
+    if (tx.lire('etablissements', (ligne) => ligne.societe_id === societe.id && ligne.code === code).length > 0) {
+      throw O.refus('refus.etablissements.etablissements_societe_id_code_unique');
+    }
+  }
+
+  /**
+   * La forme de la ligne d'adresse et du code postal tapés (ADRESSE_TAPEE), contrôlée avant la lecture du répertoire :
+   * un champ absent ou vide n'est pas tapé. Rend les valeurs tapées, contrôlées ; l'obligation de la voie et du code
+   * postal d'un établissement en diffusion partielle ne se sait qu'au répertoire : la base la tient à l'écriture
+   * (etablissements_adresse_en_diffusion_partielle).
+   */
+  function adresseTapee(donnees) {
+    return {
+      adresse: valeurDuChamp('adresse', donnees.adresse),
+      complement_adresse: valeurDuChamp('complement_adresse', donnees.complement_adresse),
+      code_postal: donnees.code_postal === undefined ? null : valeurDuChamp('code_postal', donnees.code_postal),
+    };
+  }
 
   /**
    * Les contrôles de la création qui ne dépendent pas du répertoire Sirene, faits avant sa lecture (par avant, en
    * lecture seule) puis de nouveau dans l'action (societe-et-etablissements.md : « Les contrôles de PILIQI
    * (autorisation, forme du SIRET, SIREN de la société, SIRET déjà pris) passent avant toute lecture du répertoire ») :
-   * l'autorisation, les champs saisis, la société active, le nom, le code, la forme du SIRET, son SIREN, le SIRET libre
-   * dans la société, les activités et « Je vends moi-même ici » avec le mot de passe. Rend les valeurs contrôlées.
+   * l'autorisation, les champs saisis, la société active, le nom, le code et le code déjà pris dans la société, la forme
+   * du SIRET, son SIREN, le SIRET libre dans la société, la forme de l'adresse tapée et de l'e-mail, les activités et
+   * « Je vends moi-même ici » avec le mot de passe. Rend les valeurs contrôlées.
    */
   function controlerLaCreation(tx, auteur, donnees) {
     exigerLaGestionDesEtablissements(tx, auteur, null, true);
-    Object.keys(donnees).forEach((champ) => {
-      if (!CHAMPS_DE_LA_CREATION.includes(champ)) {
-        throw new ErreurTechnique(`champ inconnu : ${champ}`, { motif: 'saisie' });
-      }
-    });
+    refuserLesChampsNonDeclares(donnees, CHAMPS_DE_LA_CREATION);
     const societe = tx.un('societes', auteur.societe_id);
     verifierLaSocieteActive(societe);
     const nom = O.texteObligatoire(donnees.nom, 150, 'refus.etablissements.nom_obligatoire');
@@ -1394,13 +1452,16 @@
       throw O.refus('refus.etablissements.siret_hors_du_siren');
     }
     verifierLeSiretLibreDansLaSociete(tx, societe, siret);
+    verifierLeCodeLibreDansLaSociete(tx, societe, code);
+    const tapee = adresseTapee(donnees);
+    const email = donnees.email === undefined ? null : valeurDuChamp('email', donnees.email);
     const activites = activitesSaisies(donnees.activites);
     const proprietaireVend = donnees.proprietaire_vend === undefined ? false : O.booleen(donnees.proprietaire_vend, 'proprietaire_vend');
     if (proprietaireVend) {
       exigerLeProprietaire(auteur);
       O.exigerLeMotDePasse(auteur, donnees.mot_de_passe);
     }
-    return { societe, nom, code, siret, activites, proprietaireVend };
+    return { societe, nom, code, siret, tapee, email, activites, proprietaireVend };
   }
 
   /**
@@ -1420,6 +1481,22 @@
     return repertoire;
   }
 
+  /**
+   * L'entrée du répertoire Sirene d'un SIRET (Services.insee), lue par avant une fois les contrôles de PILIQI passés.
+   * Le répertoire muet (ErreurTechnique de motif service_muet), le geste est refusé avec un message du catalogue, sans
+   * rien écrire ; toute autre erreur reste une erreur du code.
+   */
+  function lireLeRepertoire(siret) {
+    try {
+      return Services.insee.etablissement(siret);
+    } catch (erreur) {
+      if (erreur instanceof ErreurTechnique && erreur.detail.motif === 'service_muet') {
+        throw O.refus('refus.etablissements.repertoire_muet');
+      }
+      throw erreur;
+    }
+  }
+
   GESTES.declarer('etablissement.creer', {
     espace: ['societe', 'cabinet'],
     autorisation: null,
@@ -1427,8 +1504,8 @@
     /* Le répertoire Sirene de l'INSEE (Services.insee, plan 1.11), lu avant la transaction comme PILIQI l'interroge
        avant la sienne, et seulement une fois les contrôles de PILIQI passés (controlerLaCreation, en lecture seule) :
        l'entrée du SIRET saisi, ou null s'il y est inconnu. Elle va à l'action dans outils.service, jamais dans les
-       données. */
-    avant: async (donnees, session, enLectureSeule) => Services.insee.etablissement(enLectureSeule((tx, outils) => controlerLaCreation(tx, outils.moi, donnees).siret)),
+       données. Le répertoire muet, la création est refusée (lireLeRepertoire). */
+    avant: async (donnees, session, enLectureSeule) => lireLeRepertoire(enLectureSeule((tx, outils) => controlerLaCreation(tx, outils.moi, donnees).siret)),
     /* Le propriétaire, ou un administrateur autorisé à créer les établissements avec l'accès à tous, crée un
        établissement : SIRET à clé valide, du SIREN de la société, ni celui d'un de ses établissements ni réservé à
        l'historique de l'un d'eux, ces contrôles passés avant la lecture du répertoire ; actif au répertoire Sirene
@@ -1442,12 +1519,12 @@
        Mayotte, la création dit que l'octroi de mer n'est pas calculé. */
     action(tx, donnees, session, outils) {
       const auteur = outils.moi;
-      const { societe, nom, code, siret, activites, proprietaireVend } = controlerLaCreation(tx, auteur, donnees);
+      const { societe, nom, code, siret, tapee, email, activites, proprietaireVend } = controlerLaCreation(tx, auteur, donnees);
       const repertoire = entreeActiveAuRepertoire(outils.service, siret, 'etablissement.creer');
       if (!repertoire.diffusion_partielle && ADRESSE_TAPEE.some((champ) => donnees[champ] !== undefined)) {
         throw O.refus('refus.etablissements.adresse_du_repertoire');
       }
-      const ligne = repertoire.diffusion_partielle ? donnees : repertoire;
+      const ligne = repertoire.diffusion_partielle ? tapee : repertoire;
       const codePostal = ligne.code_postal === undefined || ligne.code_postal === null ? null : valeurDuChamp('code_postal', ligne.code_postal);
       const territoire = territoireDe(repertoire.code_commune, codePostal);
       const maintenant = tx.maintenant();
@@ -1462,7 +1539,7 @@
         code_postal: codePostal,
         code_commune: valeurDuChamp('code_commune', repertoire.code_commune),
         ville: valeurDuChamp('ville', repertoire.ville),
-        email: donnees.email === undefined ? null : valeurDuChamp('email', donnees.email),
+        email,
         etablissement_verifie_le: maintenant,
         code_activite: repertoire.code_activite,
         nomenclature_activite: repertoire.nomenclature_activite,
@@ -1517,6 +1594,11 @@
       case 'complement_adresse':
         return O.texteFacultatif(valeur, 255, 'refus.etablissements.adresse_invalide');
       case 'code_postal':
+        /* Vide (null, ou un texte fait d'espaces), il n'y a pas de code postal : pour un établissement en diffusion
+           partielle, la base le refuse (etablissements_adresse_en_diffusion_partielle), avec son message. */
+        if (valeur === null || (typeof valeur === 'string' && valeur.trim() === '')) {
+          return null;
+        }
         if (typeof valeur !== 'string' || !/^[0-9]{5}$/u.test(valeur.trim())) {
           throw O.refus('refus.etablissements.code_postal_invalide');
         }
@@ -1752,6 +1834,7 @@
       const auteur = outils.moi;
       const etablissement = etablissementVise(outils, donnees.etablissement);
       exigerLaGestionDesEtablissements(tx, auteur, etablissement.id, false);
+      refuserLesChampsNonDeclares(donnees, CHAMPS_DE_LA_FERMETURE);
       if (!['temporaire', 'cessation'].includes(donnees.motif)) {
         throw new ErreurTechnique('etablissement.fermer : motif inconnu', { motif: 'saisie' });
       }
@@ -1787,12 +1870,13 @@
 
   /**
    * Les contrôles de la réouverture qui ne dépendent pas du répertoire Sirene, faits avant sa lecture (par avant, en
-   * lecture seule) puis de nouveau dans l'action : l'établissement visé, l'autorisation, le mot de passe redonné, la
-   * société active, l'établissement fermé temporairement ou pour cessation. Rend l'établissement.
+   * lecture seule) puis de nouveau dans l'action : l'établissement visé, l'autorisation, les champs saisis, le mot de
+   * passe redonné, la société active, l'établissement fermé temporairement ou pour cessation. Rend l'établissement.
    */
   function controlerLaReouverture(tx, outils, donnees) {
     const etablissement = etablissementVise(outils, donnees.etablissement);
     exigerLaGestionDesEtablissements(tx, outils.moi, etablissement.id, false);
+    refuserLesChampsNonDeclares(donnees, CHAMPS_DE_LA_REOUVERTURE);
     O.exigerLeMotDePasse(outils.moi, donnees.mot_de_passe);
     verifierQuIlSeRouvre(tx, etablissement);
     return etablissement;
@@ -1803,8 +1887,9 @@
     autorisation: null,
     jeton: null,
     /* Le répertoire Sirene, relu au SIRET de l'établissement avant la transaction, une fois les contrôles de PILIQI
-       passés (controlerLaReouverture, en lecture seule) : son entrée, ou null s'il y est inconnu, dans outils.service. */
-    avant: async (donnees, session, enLectureSeule) => Services.insee.etablissement(enLectureSeule((tx, outils) => controlerLaReouverture(tx, outils, donnees).siret)),
+       passés (controlerLaReouverture, en lecture seule) : son entrée, ou null s'il y est inconnu, dans outils.service.
+       Le répertoire muet, la réouverture est refusée (lireLeRepertoire). */
+    avant: async (donnees, session, enLectureSeule) => lireLeRepertoire(enLectureSeule((tx, outils) => controlerLaReouverture(tx, outils, donnees).siret)),
     /* La société rouvre elle-même un établissement fermé temporairement ou pour cessation, jamais un établissement
        cédé ni fermé par la fin de la société, après le contrôle de son établissement au répertoire Sirene (fermé ou
        inconnu au répertoire, la réouverture est refusée ; etablissement_verifie_le garde l'instant de la lecture) ; il

@@ -261,6 +261,82 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
     t.expect(/Établissements : créer/.test(await serveurDirect('etablissement.creer', { nom: 'Essai', code: 'ESS', siret: '12345678900091', activites: ['revente_articles'] })), 'L. Fontaine : le serveur refuse la création (« Établissements : créer… »)');
   });
 
+  await t.step('le panneau de Fort-de-France ouvert par espace.ouvrir (C. Ferrand, propriétaire ; L. Ferrand, administratrice) : aucune page ni aucun menu de la société, « Créer un administrateur » ni montré ni accepté ; l’équipe montre les gestes proposés dans cet espace', async () => {
+    /** Affiche une route sans reconnecter le compte (t.aller rouvrirait l'espace de la société). */
+    const afficher = route => page.evaluate(r => { S.route[qui().cle] = r; S.tourOpen = false; closeModal(); closePop(); render(); }, route).then(() => t.attendre());
+    await t.aller('cferrand', { v: 'acc' });
+    const portee = await page.evaluate(async () => {
+      const ferrand = Lire.ici('users').find(u => u.name === 'L. Ferrand'), uuids = Lire.ici('etablissements').filter(e => e.code === 'FDF' || e.code === 'LYO').map(e => e.uuid);
+      const r = await serveur('administrateur.portee', { compte: ferrand.uuid, tous: false, etablissements: uuids });
+      return r.ok ? 'ok' : r.refus.cle_message;
+    });
+    t.expect(portee === 'ok', 'C. Ferrand donne à L. Ferrand Lyon et Fort-de-France (' + portee + ')');
+    for (const cle of ['cferrand', 'lferrand']) {
+      await t.aller(cle, { v: 'acc' });
+      const fdf = await t.uuidDe('FDF');
+      const autres = await page.evaluate(() => __piliqi.lire('etablissements').filter(e => e.code !== 'FDF').flatMap(e => [e.nom, e.code]));
+      const ouvert = await page.evaluate(async uuid => { const r = await serveur('espace.ouvrir', { espace: 'etablissement', etablissement: uuid }); return r.ok ? Session.courante().espace : r.refus.cle_message; }, fdf);
+      t.expect(ouvert === 'etablissement', cle + ' : espace.ouvrir ouvre le panneau de Fort-de-France (' + ouvert + ')');
+      await afficher({ v: 'm', g: 'FDF', t: 'dash' });
+      for (const ouvreur of ['.top .who', '#side .fi-ten']) {
+        await afficher(EQUIPE('FDF'));
+        await t.remettre();
+        await t.clic(ouvreur);
+        const menu = await page.evaluate(() => { const pop = document.querySelector('#pop'); return pop ? pop.innerText.replace(/\s+/g, ' ').trim() : ''; });
+        const nommes = autres.filter(x => new RegExp('(^|[^\\p{L}\\d])' + x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '($|[^\\p{L}\\d])', 'u').test(menu));
+        const appels = await page.evaluate(() => __piliqi.compteur.lire().length);
+        t.expect(appels === 0 && !/Administration de la société|Changer d’établissement|établissements/.test(menu) && nommes.length === 0, cle + ', panneau de Fort-de-France, ' + ouvreur + ' : ni la société, ni aucun autre établissement, ni « établissements » au pluriel (' + menu.slice(0, 160) + ' ; nommés : ' + JSON.stringify(nommes) + ')');
+        if (ouvreur === '#side .fi-ten') {
+          /* Dans le panneau, il n'y a pas d'autre établissement où aller : le nom de l'établissement mène à son tableau de bord, sans menu. */
+          const ici = await page.evaluate(() => JSON.stringify(route()));
+          t.expect(menu === '' && ici === JSON.stringify({ v: 'm', g: 'FDF', t: 'dash' }), cle + ', panneau de Fort-de-France : le nom de l’établissement mène à son tableau de bord, sans ouvrir de menu (' + ici + ' ; menu : « ' + menu.slice(0, 80) + ' »)');
+        }
+        await page.evaluate(() => closePop());
+      }
+      const barre = await t.texte('.top');
+      const dansLaBarre = autres.filter(x => new RegExp('(^|[^\\p{L}\\d])' + x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '($|[^\\p{L}\\d])', 'u').test(barre));
+      t.expect(dansLaBarre.length === 0 && !/établissements/.test(barre), cle + ', panneau de Fort-de-France : la barre du haut ne nomme aucun autre établissement et ne dit pas « établissements » au pluriel (' + barre.slice(0, 160) + ')');
+      for (const route of [{ v: 'acc' }, { v: 'soc', t: 'roles' }, { v: 'soc', t: 'roles', x: await page.evaluate(() => qui().uuid) }, { v: 'soc', t: 'etabs' }, { v: 'soc', t: 'etabs', x: fdf }, { v: 'soc', t: 'etabs', x: 'new' }, { v: 'soc', t: 'audit' }, { v: 'soc', t: 'id' }]) {
+        await afficher(route);
+        const etat = await page.evaluate(() => ({
+          pasOuverte: !!document.querySelector('main [data-page="pas-ouverte"]'),
+          administrateur: !!document.querySelector('[data-a="m1adminnew"]'),
+          menuDeLaSociete: [...document.querySelectorAll('#side [data-r]')].map(b => JSON.parse(b.dataset.r)).filter(r => r.v !== 'm').length,
+          menuDeLEtablissement: [...document.querySelectorAll('#side [data-r]')].some(b => JSON.parse(b.dataset.r).g === 'FDF'),
+          contexte: document.querySelector('.top .bctx').innerText,
+        }));
+        t.expect(etat.pasOuverte && !etat.administrateur && etat.menuDeLaSociete === 0 && etat.menuDeLEtablissement && etat.contexte === 'Établissement', cle + ', ' + JSON.stringify(route) + ' dans le panneau de Fort-de-France : « pas ouverte », sans menu de la société (' + JSON.stringify(etat) + ')');
+      }
+      t.expect(await page.evaluate(() => Autorisations.gestesDeLaSociete().length === 0), cle + ' : aucun geste de la société proposé dans le panneau d’un établissement');
+      /* L'écran « Comptes » lui-même, appelé hors de sa route : son bouton suit la garde du geste, jamais le rôle (D7). */
+      const comptes = await page.evaluate(() => { const html = pgComptes(); return { montre: /data-a="m1adminnew"/.test(html), propose: Autorisations.gestesDeLaSociete().includes('administrateur.creer'), role: qui().role }; });
+      t.expect(comptes.montre === comptes.propose && !comptes.montre, cle + ' (' + comptes.role + '), la fonction de l’écran « Comptes » dans le panneau de Fort-de-France : « Créer un administrateur » montré ⇔ proposé par la garde (' + JSON.stringify(comptes) + ')');
+      const refus = await page.evaluate(async jeton => { const r = await serveur('administrateur.creer', { nom: 'N. Essai', tous: true, etablissements: [] }, { jeton }); return r.ok ? 'ok' : r.refus.cle_message; }, cle === 'cferrand' ? '00000000-0000-4000-8000-00000000c501' : '00000000-0000-4000-8000-00000000c502');
+      t.expect(refus === 'page.pas_ouverte', cle + ' : le serveur refuse « Créer un administrateur » dans ce panneau (' + refus + ')');
+      await afficher(EQUIPE('FDF'));
+      const r = await ecartsDeLEquipe(fdf);
+      t.expect(r.cartes > 0 && r.ecarts.length === 0, cle + ', équipe de Fort-de-France dans son panneau : ' + r.cartes + ' cartes, chacune avec les gestes proposés (' + r.ecarts.join(' | ') + ')');
+      const lien = await page.evaluate(() => { const l = [...document.querySelectorAll('#side [data-r]')].find(b => JSON.parse(b.dataset.r).t === 'dash'); l.setAttribute('data-essai-tableau', '1'); return true; });
+      t.expect(lien, cle + ' : le menu du panneau a son « Tableau de bord »');
+      await t.clic('[data-essai-tableau="1"]');
+      t.expect(!(await t.existe('main [data-page="pas-ouverte"]')) && await page.evaluate(() => Session.courante().espace === 'etablissement' && route().v === 'm' && route().g === 'FDF'), cle + ' : un clic du menu du panneau ouvre le tableau de bord de Fort-de-France');
+    }
+    /* Une société dont seuls les écrans du module 1 sont rebranchés (L. Marchand) : son panneau d'établissement n'a pas
+       encore de menu, et ne montre jamais celui de la société, ni sur l'équipe ni sur une page de la société. */
+    await t.aller('lmarchand', { v: 'acc' });
+    const sien = await page.evaluate(() => Lire.ici('etablissements')[0]);
+    const ouvert = await page.evaluate(async uuid => { const r = await serveur('espace.ouvrir', { espace: 'etablissement', etablissement: uuid }); return r.ok ? Session.courante().espace : r.refus.cle_message; }, sien.uuid);
+    t.expect(ouvert === 'etablissement', 'lmarchand : espace.ouvrir ouvre le panneau de son établissement (' + ouvert + ')');
+    for (const route of [{ v: 'acc' }, { v: 'soc', t: 'roles' }, { v: 'soc', t: 'etabs' }, EQUIPE(sien.code)]) {
+      await afficher(route);
+      const etat = await page.evaluate(() => ({ pasOuverte: !!document.querySelector('main [data-page="pas-ouverte"]'), equipe: !!document.querySelector('.grille-membres'), menu: document.querySelectorAll('#side [data-r]').length, administrateur: !!document.querySelector('[data-a="m1adminnew"]') }));
+      const attendu = route.v === 'm' ? etat.equipe && !etat.pasOuverte : etat.pasOuverte && !etat.equipe;
+      t.expect(attendu && etat.menu === 0 && !etat.administrateur, 'lmarchand, ' + JSON.stringify(route) + ' dans le panneau de son établissement : ' + (route.v === 'm' ? 'l’équipe' : '« pas ouverte »') + ', sans menu de la société (' + JSON.stringify(etat) + ')');
+    }
+    const r = await ecartsDeLEquipe(sien.uuid);
+    t.expect(r.ecarts.length === 0, 'lmarchand, équipe dans son panneau : chaque carte avec les gestes proposés (' + r.ecarts.join(' | ') + ')');
+  });
+
   t.bilan(); await t.fermer();
   process.exit(t.erreurs.length ? 1 : 0);
 })();

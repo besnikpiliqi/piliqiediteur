@@ -170,7 +170,7 @@ F.clbarch = ecrit('transition.md', () => {
 function pgClient(d, g, D, M, r) {
   if (r.x === 'new') return peutCreerUnClient(D) ? pgClientForm(d, g, D, M, null) : fi403();
   const c = M.clients.find(x => x.id === r.x);
-  if (!c) return fiPage('Client', fiSec('', '<p>Ce client n’existe pas dans cet établissement.</p>'), { bc: [['Clients', JSON.parse(RM('clients'))], ['Introuvable', null]] });
+  if (!c) return pageIntrouvable();
   /* un client archivé ne se modifie pas : sa fiche s'affiche, avec le bandeau et « Restaurer » */
   if (r.e && !c.arch) return clPeutModifier(D, c) ? pgClientForm(d, g, D, M, c) : fi403();
   const x = chiffresDesClients(M)(c.id), s = soldeCrediteur(M, c.id), vies = clVerifiable(c) || (c.vies && c.vies.length);

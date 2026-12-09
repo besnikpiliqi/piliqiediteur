@@ -26,7 +26,8 @@ __base.definir('lp', (() => {
   /**
    * Corps de LP-01. Espace d'administration, pour le propriétaire et, dans sa portée, un administrateur : la liste et le tableau de bord
    * des établissements et des membres, limités à la portée de la personne. Les établissements de sa portée, avec leurs
-   * activités, leur période d'activité ouverte et le nombre de leurs responsables, vendeurs et observateurs actifs ;
+   * activités, leur période d'activité ouverte, le jour de leur fermeture (ferme_le, au calendrier de leur territoire) et
+   * le nombre de leurs responsables, vendeurs et observateurs actifs ;
    * est_etablissement_principal, qui dit quelque chose des autres établissements (cahier/2, « vue de la société »),
    * seulement au propriétaire et à l'administrateur de tous les établissements, null pour un administrateur d'une
    * sélection, comme Lire ; les comptes qu'il gère : pour le propriétaire, les administrateurs (avec leur portée) et
@@ -36,6 +37,20 @@ __base.definir('lp', (() => {
    * propriétaire et, dans le panneau de son établissement, au responsable d'un vendeur ou d'un observateur (Lire).
    * Hors de l'espace de la société : Introuvable ; un autre compte de l'espace de la société : RefusAutorisation.
    */
+  /**
+   * Le jour de la fermeture d'un établissement fermé : la fin de la dernière de ses périodes d'activité, au calendrier de
+   * son territoire (Calendrier.jour : « AAAA-MM-JJ », jamais l'instant) ; null pour un établissement ouvert, pour un
+   * établissement fermé sans aucune période d'activité, et pour un établissement sans territoire (aucun calendrier).
+   */
+  function fermeLe(lecteur, etablissement) {
+    if (etablissement.statut === 'actif' || etablissement.territoire === null) {
+      return null;
+    }
+    const fins = lecteur.lire('periodes_activite', (ligne) => ligne.societe_id === etablissement.societe_id
+      && ligne.etablissement_id === etablissement.id && ligne.fin !== null).map((ligne) => ligne.fin).sort();
+    return fins.length === 0 ? null : Calendrier.jour(etablissement, fins[fins.length - 1]);
+  }
+
   function adminEtablissementsEtMembres(lecteur, session) {
     if (session.user_id === null || session.espace !== 'societe') {
       throw new Introuvable();
@@ -70,6 +85,7 @@ __base.definir('lp', (() => {
         est_etablissement_principal: voitTouteLaSociete ? etablissement.est_etablissement_principal : null,
         proprietaire_vend: etablissement.proprietaire_vend,
         periode_ouverte: lecteur.lire('periodes_activite', (ligne) => ligne.etablissement_id === etablissement.id && ligne.fin === null).length > 0,
+        ferme_le: fermeLe(lecteur, etablissement),
         nombre_responsables: compterLeRole('responsable'),
         nombre_vendeurs: compterLeRole('vendeur'),
         nombre_observateurs: compterLeRole('observateur'),

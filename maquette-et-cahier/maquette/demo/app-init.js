@@ -22,6 +22,7 @@ ecouter('fenetre', 'resize', prevoirDebordements);
   S = load() || initState();
   if (window.innerWidth < 1100 && !S.tourIntro) S.tourOpen = false;
   render();
-  /* une télétransmission interrompue par un rechargement se termine */
-  setTimeout(() => { try { for (const d of Object.keys(S.tva || {})) { const T = S.tva[d][curPer(d)]; if (T && T.st === 'edi') finishEdi(d); } } catch (e) { console.error(e); } }, 800);
+  /* une télétransmission interrompue par un rechargement se termine ; son message ne s'affiche qu'à la session de l'écran du rechargement */
+  const numero = numeroDeSessionDeLEcran();
+  setTimeout(() => { try { for (const d of Object.keys(S.tva || {})) { const T = S.tva[d][curPer(d)]; if (T && T.st === 'edi') finishEdi(d, numero); } } catch (e) { console.error(e); } }, 800);
 })();

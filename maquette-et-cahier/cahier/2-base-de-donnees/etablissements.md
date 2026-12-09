@@ -87,6 +87,7 @@
   - `etablissements_numero_enregistrement_a_13_chiffres` : `numero_enregistrement_hebergeur IS NULL OR numero_enregistrement_hebergeur ~ '^[0-9]{13}$'`
   - `etablissements_statut_connu` : `statut IN ('actif', 'suspendu', 'ferme')`
   - `etablissements_motif_fermeture_connu` : `motif_fermeture IS NULL OR motif_fermeture IN ('temporaire', 'cessation', 'cession')`
+  - `etablissements_adresse_en_diffusion_partielle` : `NOT diffusion_partielle OR (adresse IS NOT NULL AND adresse ~ '\S' AND code_postal IS NOT NULL)`
 - Déclencheurs :
   - `etablissements_sans_suppression_delete`
   - `etablissements_sans_suppression_truncate`
@@ -108,6 +109,7 @@
   - `etablissements_ferme_en_lecture_seule` : refuse toute modification d'un établissement fermé (statut ferme avant l'écriture), hors sa réouverture, qui ne change que statut (vers actif), motif_fermeture, etablissement_verifie_le (la réouverture relit l'établissement au répertoire Sirene) et updated_at ; resté fermé, il ne change que pour passer motif_fermeture à cession, poser siret_libere_le, décocher « Je vends moi-même ici » (proprietaire_vend, de vrai à faux) et écrire updated_at.
   - `etablissements_cede_ne_se_rouvre_pas` : refuse qu'un établissement fermé pour une cession (motif_fermeture cession avant l'écriture) change de statut ou de motif : il ne se rouvre jamais.
   - `etablissements_adresse_du_repertoire` : refuse tout changement de l'adresse, du complément, du code postal, de la commune (code_commune) et de la ville, sauf dans l'écriture qui change son SIRET (déménagement, contrôlé au répertoire Sirene) ; pour un établissement en diffusion partielle (diffusion_partielle avant l'écriture), dont le répertoire ne diffuse que la commune, l'adresse, le complément et le code postal se changent aussi sans changer de SIRET, jamais la commune ni la ville.
+- Un établissement en diffusion partielle a toujours sa voie (adresse, non vide) et son code postal, tapés à la création et gardés sur sa fiche, que le répertoire Sirene ne diffuse pas ; son complément reste facultatif (etablissements_adresse_en_diffusion_partielle, décision R5 de cahier/4).
 - Les formes du nom, du code, du SIRET, du code postal, de la commune, de la ville et des mentions sont celles que les gestes contrôlent avant d'écrire (le code en majuscules, la commune de cinq chiffres ou 2A, 2B suivi de trois chiffres) : la base les tient aussi, un texte fait seulement d'espaces étant vide. La ville reste facultative en base, pour les établissements que charge la procédure de l'éditeur ; le geste de création l'exige. La longueur de l'adresse et du complément est celle de leur type varchar(255).
 - Le délai de paiement est de 0 à 60 jours après la date d'émission de la facture (plafond de l'article L441-10 du code de commerce), 30 jours par défaut.
 - Le territoire fixe le calendrier, la taxe et les taux de l'établissement, la Corse à part de la métropole pour ses taux ; un déménagement qui change de territoire passe par un nouvel établissement.

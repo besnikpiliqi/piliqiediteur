@@ -156,9 +156,17 @@ const realSoc = d => !!(DOS[d] && DOS[d].shop);
 const peutAdministrer = () => ['prop', 'admin', 'adminp'].includes(perimetre().role);
 const estProprietaire = () => perimetre().role === 'prop';
 const gereLesParametres = () => ['prop', 'admin'].includes(perimetre().role);
+/** La session d'un compte d'une société est dans le panneau d'un établissement (espace « etablissement » : à la connexion d'un membre, ou par espace.ouvrir). */
+const dansLePanneauDUnEtablissement = () => { const p = qui(); return p !== null && p.sp === 'soc' && p.espace === 'etablissement'; };
+/**
+ * Le panneau d'une route : 'cab' (espace du cabinet), 'etab' (panneau d'un établissement), 'soc' ou 'socp' (espace de la
+ * société), ou 'hors-espace' : une page de l'espace de la société demandée dans le panneau d'un établissement, qui ne
+ * s'ouvre pas (pageNonOuverte) et ne montre ni la page ni le menu de la société.
+ */
 function panelOf(per, r) {
   const p = personne(per);
   if (p.sp === 'cab') return 'cab';
+  if (dansLePanneauDUnEtablissement() && !(r && r.v === 'm')) return 'hors-espace';
   if (societeSansDossierM1()) return 'soc';
   if (r && r.v === 'm') return 'etab';
   if (!realSoc(p.d)) return 'socp';
@@ -177,15 +185,14 @@ function render() {
   messagesDuCompteQuiRegarde();
   regNew();
   const p = qui();
-  let r = route();
+  const r = route();
   const pan = panelOf(S.per, r);
-  if (pan === 'etab' && r.v !== 'm' && typeof viewEtab === 'function') { r = home(S.per); S.route[S.per] = r; }
-  document.body.dataset.sp = pan === 'etab' ? 'etab' : p.sp;
+  document.body.dataset.sp = pan === 'etab' || pan === 'hors-espace' ? 'etab' : p.sp;
   const rk = JSON.stringify([S.per, r]), same = rk === lastRK, y = window.scrollY;
   lastRK = rk; markSeen(r);
   let body;
-  try { body = pan === 'cab' ? viewCab(r) : pan === 'etab' && typeof viewEtab === 'function' ? viewEtab(r) : viewSoc(r); }
-  catch (err) { console.error(err); body = `<div class="lockbox">${ic('warn', 22)}<div><b>Écran indisponible</b><p>${esc(err.message)}</p></div></div>`; }
+  try { body = pan === 'cab' ? viewCab(r) : pan === 'hors-espace' ? pageNonOuverte() : pan === 'etab' && typeof viewEtab === 'function' ? viewEtab(r) : viewSoc(r); }
+  catch (err) { body = repliDuRendu(err); }
   $('#app').innerHTML = band() + topbar() + `<div class="shell"><nav class="side" id="side" aria-label="Menu principal">${sidebar(r)}</nav><div class="scrim" data-a="navclose"></div><main class="main" id="main">${body}</main></div>`;
   renderTour();
   document.querySelectorAll('.gcw').forEach(w => { const on = w.querySelector('th.on'); if (on && on.offsetLeft + on.offsetWidth > w.clientWidth) w.scrollLeft = on.offsetLeft - 170; });
@@ -196,7 +203,7 @@ function render() {
 }
 function topbar() {
   const p = qui(), n = unread().length, r = route(), pan = panelOf(S.per, r);
-  const ctx = pan === 'cab' ? 'Espace du cabinet' : pan === 'etab' ? 'Établissement' : pan === 'socp' ? 'Espace client (proposé)' : 'Administration de la société';
+  const ctx = pan === 'cab' ? 'Espace du cabinet' : pan === 'etab' || pan === 'hors-espace' ? 'Établissement' : pan === 'socp' ? 'Espace client (proposé)' : 'Administration de la société';
   return `<header class="top">
   <button class="ib ham" data-a="nav" aria-label="Ouvrir le menu">${ic('menu')}</button>
   <div class="brand"><span class="logo" aria-hidden="true">P</span><span class="bn">PILIQI</span><span class="bctx">${ctx}</span></div>
@@ -206,15 +213,16 @@ function topbar() {
   <button class="who" data-a="umenu" aria-label="Menu du compte">${av(S.per)}<span class="who-t"><b>${esc(p.n)}</b><small>${esc(p.r)}</small></span>${ic('down', 14)}</button>
   </header>`;
 }
-/* menu du compte : celui de chaque panneau (userMenuItems) */
+/* menu du compte : celui de chaque panneau (userMenuItems) ; dans le panneau d'un établissement ouvert par la session
+   (dansLePanneauDUnEtablissement), ni « Administration de la société » ni aucun autre établissement */
 A.umenu = affichage((ds, el) => {
-  const p = qui(), r = route(), pan = panelOf(S.per, r), items = [];
-  if (pan === 'soc' || (pan === 'etab' && peutAdministrer())) {
+  const p = qui(), r = route(), pan = panelOf(S.per, r), items = [], dansLePanneau = dansLePanneauDUnEtablissement();
+  if (!dansLePanneau && (pan === 'soc' || (pan === 'etab' && peutAdministrer()))) {
     const L = etabsVus(p.d);
     if (pan === 'soc' && L.length) items.push(`<div class="hd">Mes établissements</div>` + L.map(m => `<button data-a="go" data-r="${esc(JSON.stringify({ v: 'm', g: m[0], t: 'dash' }))}">${hi('store', 20)}${esc(m[1])} (${esc(m[0])})</button>`).join(''));
     if (pan === 'etab') items.push(`<button data-a="go" data-r="${esc(JSON.stringify({ v: 'acc' }))}">${hi('office', 20)}Administration de la société</button>`);
   }
-  if (pan === 'etab') {
+  if (pan === 'etab' && !dansLePanneau) {
     const L = etabsVus(p.d).filter(m => m[0] !== r.g);
     if (L.length) items.push(`<div class="hd">Changer d’établissement</div>` + L.map(m => `<button data-a="go" data-r="${esc(JSON.stringify({ v: 'm', g: m[0], t: 'dash' }))}">${hi('store', 20)}${esc(m[1])} (${esc(m[0])})</button>`).join(''));
   }
@@ -229,12 +237,23 @@ A.umout = affichage(() => { closePop(); fiNotify('Déconnexion : dans la maquett
 function sidebar(r) {
   const pan = panelOf(S.per, r);
   if (pan === 'cab') return sideCab(r);
+  if (pan === 'hors-espace') return menuDuPanneauDeLaSession();
   if (pan === 'etab' && typeof sideEtab === 'function') return sideEtab(r);
   return pan === 'socp' ? sideSocProp(r) : sideSoc(r);
 }
 const fiNav = (lab, icon, rt, cur, badge = 0) => navItem(lab, 'h-' + icon, rt, cur, badge);
+/**
+ * Le menu du panneau d'un établissement quand la route n'en est pas une (page de la société demandée) : celui de
+ * l'établissement de la session, jamais celui de la société ; aucun pour une société dont les écrans de l'établissement
+ * ne sont pas encore rebranchés (societeSansDossierM1).
+ */
+function menuDuPanneauDeLaSession() {
+  const p = qui();
+  if (p.etabCode === null || !realSoc(p.d) || typeof sideEtab !== 'function') return '';
+  return sideEtab({ v: 'm', g: p.etabCode, t: 'dash' });
+}
 function sideSoc(r) {
-  if (societeSansDossierM1()) return menuSansDossierM1(r);
+  if (societeSansDossierM1()) return dansLePanneauDUnEtablissement() ? '' : menuSansDossierM1(r);
   const p = qui(), d = p.d, D = DOS[d], sc = perimetre();
   const ten = `<button class="fi-ten" data-a="go" data-r="${esc(JSON.stringify({ v: 'acc' }))}"><span class="tav">${esc(rsoc(d).slice(0, 2))}</span><span style="min-width:0"><b>${esc(rsoc(d))}</b><small>SIREN ${esc(D.siren)}</small></span></button>`;
   let h = ten + fiNav('Tableau de bord', 'home', { v: 'acc' }, r);

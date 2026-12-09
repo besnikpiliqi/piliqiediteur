@@ -39,6 +39,25 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
     t.expect(await t.sansAppel(async () => { await page.fill('.fi-ta .srch input', 'Roux'); await page.waitForTimeout(100); }) && await t.visibles(LIGNES) === 1, 'recherche « Roux » : un compte, zéro appel');
   });
 
+  await t.step('« Mot de passe encore l’identifiant » : la case n’est qu’au propriétaire ; cochée par lui, elle n’écarte aucun compte chez un administrateur (m10)', async () => {
+    await t.aller('cferrand', { v: 'soc', t: 'roles' });
+    t.expect(await t.existe('[data-champ="mdp"]') && /Mot de passe encore l’identifiant/.test(await t.texte()), 'propriétaire : la case « Mot de passe encore l’identifiant » se montre');
+    t.expect(await t.sansAppel(async () => { await page.check('[data-champ="mdp"]'); }) && await page.evaluate(() => document.querySelectorAll('#liste-des-comptes tbody tr[data-ecarte]').length) >= 1, 'propriétaire : cochée, sans appel, elle écarte les comptes dont le mot de passe est choisi');
+    for (const cle of ['lferrand', 'lfontaine']) {
+      await t.aller(cle, { v: 'soc', t: 'roles' });
+      const lignes = await page.evaluate(() => [...document.querySelectorAll('#liste-des-comptes tbody tr')].map(l => ({ ecarte: l.hasAttribute('data-ecarte'), mdp: l.hasAttribute('data-mdp'), statut: l.dataset.statut })));
+      t.expect(await t.compter(LIGNES) >= 1 && !(await t.existe('[data-champ="mdp"]')) && !/Mot de passe encore l’identifiant/.test(await t.texte()), cle + ' : « Comptes » sans la case « Mot de passe encore l’identifiant »');
+      t.expect(lignes.length >= 1 && lignes.every(l => !l.ecarte && !l.mdp), cle + ' : la case cochée par le propriétaire n’écarte aucun de ses comptes (' + lignes.filter(l => l.ecarte).length + ' écartés)');
+      t.expect(await t.sansAppel(async () => { await page.selectOption('[data-champ="statut"]', 'actif'); }), cle + ' : filtre « Actif » : zéro appel');
+      t.expect(await page.evaluate(() => [...document.querySelectorAll('#liste-des-comptes tbody tr')].every(l => l.hasAttribute('data-ecarte') === (l.dataset.statut !== 'actif'))), cle + ' : filtre « Actif » : il n’écarte que les comptes qui ne sont pas actifs, jamais par la case du propriétaire');
+      await page.selectOption('[data-champ="statut"]', '');
+    }
+    await t.aller('cferrand', { v: 'soc', t: 'roles' });
+    t.expect(await page.isChecked('[data-champ="mdp"]'), 'propriétaire : sa case reste cochée quand il revient');
+    await page.uncheck('[data-champ="mdp"]');
+    t.expect(await page.evaluate(() => document.querySelectorAll('#liste-des-comptes tbody tr[data-ecarte]').length) === 0, 'propriétaire : décochée, aucun compte n’est écarté');
+  });
+
   await t.step('fiche d’un compte : style de la maquette unique, lue à la base, gestes en boutons de l’en-tête', async () => {
     const roux = await t.uuidDuCompte('D. Roux');
     await t.aller('cferrand', { v: 'soc', t: 'roles', x: roux });
@@ -217,7 +236,7 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
       await t.aller(cle, { v: 'acc' });
       const horsRegle = [...vus].filter(n => !attendu.lus.includes(n));
       t.expect(horsRegle.length === 0, attendu.nom + ' : aucun identifiant que la règle ne lui donne (' + horsRegle.join(', ') + ')');
-      if (['proprietaire'].includes(attendu.role) || cle === 'hperrin') t.expect(attendu.lus.every(n => vus.has(n)) || cle === 'lmarchand', attendu.nom + ' : chaque identifiant que la règle lui donne est affiché quelque part (' + attendu.lus.filter(n => !vus.has(n)).join(', ') + ')');
+      if (['proprietaire'].includes(attendu.role) || cle === 'hperrin') t.expect(attendu.lus.every(n => vus.has(n)), attendu.nom + ' : chaque identifiant que la règle lui donne est affiché quelque part (' + attendu.lus.filter(n => !vus.has(n)).join(', ') + ')');
     }
     t.expect(ecrans > 80, 'les écrans de toutes les personnes ont été lus (' + ecrans + ')');
   });

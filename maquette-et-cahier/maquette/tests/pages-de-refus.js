@@ -47,9 +47,66 @@ const { ouvrir } = require('./m1-outils');
     t.expect(hors.genre === 'introuvable' && hors.html === pages[0], 'L. Ferrand sur un établissement qui n’est pas le sien : la même page');
   });
 
+  await t.step('« Page introuvable. » : la fiche absente de chaque écran hors du module 1 (établissement, cabinet), jamais « pas ouverte » ni un texte propre à l’écran (m7)', async () => {
+    await t.aller('cferrand', { v: 'soc', t: 'roles', x: AUCUN_UUID });
+    const reference = (await vue()).html;
+    const ABSENT = 'zz-fiche-absente';
+    const ecrans = ['clients', 'devis', 'factures', 'avoirs', 'paiements', 'clotures', 'ereporting', 'registre', 'produits', 'services', 'fournisseurs', 'achats', 'avf', 'inventaire'];
+    for (const ecran of ecrans) {
+      await t.aller('cferrand', { v: 'm', g: 'LYO', t: ecran, x: ABSENT });
+      const v = await vue();
+      t.expect(v.genre === 'introuvable' && v.titre === textes.introuvable && v.html === reference, 'C. Ferrand, LYO, « ' + ecran + ' » d’une fiche absente : la page « ' + textes.introuvable + ' », la même (' + v.genre + ' ; ' + v.page.replace(/\s+/g, ' ').slice(0, 80) + ')');
+      t.expect(!/n’existe pas|pas ouvert|Accès refusé/i.test(v.page), 'C. Ferrand, LYO, « ' + ecran + ' » : ni « n’existe pas », ni « pas ouvert », ni « Accès refusé »');
+    }
+    /* Une fiche qui existe s'ouvre toujours : la page de refus ne vient que de la fiche absente. */
+    await t.aller('cferrand', { v: 'm', g: 'LYO', t: 'services' });
+    const service = await page.evaluate(() => { const b = document.querySelector('main [data-a="go"][data-r*="\\"services\\""][data-r*="\\"x\\""]'); return b ? JSON.parse(b.dataset.r) : null; });
+    t.expect(service !== null, 'C. Ferrand, LYO : la liste des services donne la fiche d’un service');
+    if (service !== null) {
+      await t.aller('cferrand', service);
+      t.expect((await vue()).genre === null && /Proposé à la caisse/.test(await t.texte()), 'C. Ferrand, LYO : la fiche d’un service qui existe s’ouvre');
+    }
+    /* Un document d'un autre vendeur, hors de la portée de T. Girard (vendeur de VIN) : la même page qu'un document absent. */
+    await t.aller('tgirard', { v: 'm', g: 'VIN', t: 'factures' });
+    const docs = await page.evaluate(() => { const M = etabData(qui().d, 'VIN'), [a, b] = M.docs.filter(x => x.par === 'T. Girard'); a.par = 'S. Haddad'; return { autre: a.id, sien: b.id }; });
+    await t.aller('tgirard', { v: 'm', g: 'VIN', t: 'factures', x: docs.autre });
+    const autre = await vue();
+    t.expect(autre.genre === 'introuvable' && autre.html === reference, 'T. Girard, le document d’un autre vendeur : la page « ' + textes.introuvable + ' », la même (' + autre.genre + ')');
+    await t.aller('tgirard', { v: 'm', g: 'VIN', t: 'factures', x: ABSENT });
+    t.expect((await vue()).html === reference, 'T. Girard, un document absent : la même page');
+    await t.aller('tgirard', { v: 'm', g: 'VIN', t: 'factures', x: docs.sien });
+    t.expect((await vue()).genre === null, 'T. Girard, son propre document : il s’ouvre');
+    /* Le cabinet : un collaborateur et une entrée de son journal absents. */
+    for (const [nom, route] of [['un collaborateur absent', { v: 'c', t: 'collab', x: ABSENT }], ['une entrée absente du journal du cabinet', { v: 'c', t: 'audit', x: ABSENT }]]) {
+      await t.aller('claire', route);
+      const v = await vue();
+      t.expect(v.genre === 'introuvable' && v.html === reference, 'Claire (cabinet), ' + nom + ' : la page « ' + textes.introuvable + ' », la même (' + v.genre + ' ; ' + v.page.replace(/\s+/g, ' ').slice(0, 80) + ')');
+      t.expect(!/n’existe pas|pas ouvert|Accès refusé/i.test(v.page), 'Claire (cabinet), ' + nom + ' : ni « n’existe pas », ni « pas ouvert », ni « Accès refusé »');
+    }
+    /* L'écran d'un établissement de client vu par le cabinet, appelé hors de sa route (le cabinet n'y entre plus : toute
+       adresse d'établissement le mène au dossier du client) : un établissement absent donne la même page. */
+    const cabinet = await page.evaluate(() => {
+      const avant = clientOuvert();
+      ouvrirLeClient('0641');
+      try {
+        const lu = document.createElement('template');
+        lu.innerHTML = viewEtab({ v: 'm', g: 'ZZZ', t: 'dash' });
+        const refus = lu.content.querySelector('[data-page]');
+        return { html: refus ? refus.outerHTML : '', texte: lu.content.textContent.replace(/\s+/g, ' ').trim(), ouvert: etablissementsOuverts('0641').map(m => m[0]) };
+      } finally { S.cabCtx[S.per] = avant; }
+    });
+    t.expect(cabinet.ouvert.length >= 1 && cabinet.html === reference && !/Accès refusé|pas ouvert/.test(cabinet.texte), 'Claire (cabinet), un établissement absent d’un client lié : la page « ' + textes.introuvable + ' », la même, sans « Accès refusé » (' + cabinet.texte.slice(0, 80) + ')');
+  });
+
   await t.step('« Cette page n’est pas ouverte à votre compte. » : un écran de son espace que le compte n’ouvre pas', async () => {
+    /* Le libellé de ses cas dit ce qu'est L. Ferrand (m4 de la revue) : il se lit dans la base, pas dans le test. */
+    const ferrand = await page.evaluate(() => {
+      const u = __piliqi.lire('users').find(x => x.name === 'L. Ferrand'), a = __piliqi.lire('affectations').filter(x => x.user_id === u.id);
+      return { role: u.role_societe, selection: a.length > 0 && a.every(x => x.etablissement_id !== null) };
+    });
+    t.expect(ferrand.role === 'administrateur' && ferrand.selection, 'L. Ferrand est administratrice d’une sélection d’établissements, comme ses cas le disent (' + JSON.stringify(ferrand) + ')');
     const cas = [
-      ['L. Ferrand (responsable d’un établissement) sur l’identité de la société', 'lferrand', { v: 'soc', t: 'id' }],
+      ['L. Ferrand (administratrice d’une sélection d’établissements) sur l’identité de la société', 'lferrand', { v: 'soc', t: 'id' }],
       ['L. Fontaine sur le journal d’audit, réservé au propriétaire', 'lfontaine', { v: 'soc', t: 'audit' }],
       ['L. Ferrand sur « Créer un établissement » (sans l’autorisation de la société)', 'lferrand', { v: 'soc', t: 'etabs', x: 'new' }],
     ];
@@ -63,6 +120,34 @@ const { ouvrir } = require('./m1-outils');
     await t.aller('cferrand', { v: 'soc', t: 'audit' });
     const proprietaire = await vue();
     t.expect(proprietaire.genre === null, 'le propriétaire ouvre le journal d’audit : aucune des deux pages');
+  });
+
+  await t.step('une erreur du code d’un écran : « Écran indisponible », sans le texte de l’erreur ni aucun détail, l’erreur inscrite à la console ; en clair et en sombre, à 1 280 et à 390 px', async () => {
+    const MARQUE = 'garde en panne (essai du repli du rendu)';
+    for (const [largeur, schema] of [[1280, 'light'], [1280, 'dark'], [390, 'light'], [390, 'dark']]) {
+      const u = largeur === 1280 && schema === 'light' ? t : await ouvrir(process.argv[2], largeur, schema);
+      await u.aller('cferrand', { v: 'soc', t: 'roles' });
+      const avant = u.erreurs.length;
+      const vu = await u.page.evaluate(marque => {
+        const vrai = pgComptes;
+        pgComptes = () => { throw new Error(marque); };
+        try { render(); } finally { pgComptes = vrai; }
+        const el = document.querySelector('main [data-page="indisponible"]'), titre = el ? el.querySelector('b') : null;
+        const fond = getComputedStyle(document.body).backgroundColor, couleur = titre ? getComputedStyle(titre).color : '';
+        return { present: !!el, alerte: !!el && el.getAttribute('role') === 'alert', main: document.querySelector('main').innerText.replace(/\s+/g, ' ').trim(), html: document.getElementById('app').outerHTML, visible: !!titre && titre.getBoundingClientRect().width > 0, deborde: document.documentElement.scrollWidth > window.innerWidth, fond, couleur };
+      }, MARQUE);
+      const nouvelles = u.erreurs.splice(avant);
+      const lieu = largeur + ' px, ' + (schema === 'light' ? 'clair' : 'sombre');
+      t.expect(vu.present && vu.alerte && vu.main === 'Écran indisponible' && vu.visible && !vu.deborde && vu.couleur !== vu.fond, lieu + ' : « Écran indisponible » seul, lisible, sans débordement (' + JSON.stringify({ main: vu.main, deborde: vu.deborde, couleur: vu.couleur, fond: vu.fond }) + ')');
+      t.expect(!vu.html.includes(MARQUE) && !vu.html.includes('Error'), lieu + ' : le texte de l’erreur n’est nulle part dans la page');
+      t.expect(nouvelles.length === 1 && nouvelles[0].startsWith('console : ') && nouvelles[0].includes(MARQUE), lieu + ' : l’erreur est inscrite une fois à la console (' + JSON.stringify(nouvelles.map(e => e.split('\n')[0])) + ')');
+      await u.page.evaluate(() => render());
+      t.expect(!(await u.existe('main [data-page="indisponible"]')) && /Comptes/.test(await u.texte('main h1')), lieu + ' : l’écran revient au rendu suivant');
+      if (u !== t) {
+        t.erreurs.push(...u.erreurs.map(e => lieu + ' : ' + e));
+        await u.fermer();
+      }
+    }
   });
 
   t.bilan();

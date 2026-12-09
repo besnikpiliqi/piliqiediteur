@@ -48,5 +48,7 @@ const { chromium } = require('playwright');
   const ks = Object.keys(found); console.log('écrans avec boutons cachés à droite :', ks.length);
   ks.forEach(k => console.log('  ' + k + '\n     ' + found[k].slice(0, 12).join(' | ') + (found[k].length > 12 ? ' … (' + found[k].length + ')' : '')));
   console.log(errs.slice(0, 10).join('\n') || 'aucune erreur'); await b.close();
-  process.exit(errs.length ? 1 : 0);
+  /* Une page qui déborde ou une erreur de la page : le test échoue, et run-all.sh le compte. La liste des boutons cachés à
+     droite d'un tableau qui défile est un inventaire, sans attente : elle ne fait pas échouer le test. */
+  process.exit(pageOverflow.length || errs.length ? 1 : 0);
 })();

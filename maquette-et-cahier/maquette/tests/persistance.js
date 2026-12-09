@@ -11,12 +11,8 @@ const { ouvrir } = require('./m1-outils');
   const carte = '.carte-membre[aria-label="A. Vidal"]';
   /** Nomme A. Vidal responsable de Lyon, par l'écran (compte.nommer_responsable). */
   const nommer = async t => { await t.aller('cferrand', EQUIPE('LYO')); await t.clic(carte + ' .menu-gestes__bouton'); await t.clic(carte + ' [data-a="m1nommer"]'); await t.clic('#modal button[type=submit]'); };
-  /** Recharge la page, attend la base, et rend le compte connecté et le texte du bandeau d'état. */
-  const recharger = async t => {
-    /* Le navigateur garde la session d'un onglet au rechargement ; le Chromium sans tête de la CI la perd de temps en temps (la maquette reconnecte alors le compte d'arrivée, par un geste de plus au journal) : le test la remet. */
-    const brute = await t.page.evaluate(() => sessionStorage.getItem('piliqi-session'));
-    await t.page.addInitScript(v => { if (v !== null && sessionStorage.getItem('piliqi-session') === null) sessionStorage.setItem('piliqi-session', v); }, brute);
-    await t.page.reload(); await t.page.evaluate(() => Demonstration.prete()); await t.attendre(); };
+  /** Recharge la page et attend la base. Rien n'y remet la session de l'onglet : le navigateur la garde, ou le test échoue. */
+  const recharger = async t => { await t.page.reload(); await t.page.evaluate(() => Demonstration.prete()); await t.attendre(); };
   const bandeau = t => t.page.evaluate(() => { const b = document.getElementById('bandeau-demonstration'); return b ? b.textContent : null; });
   const responsable = async t => { await t.aller('cferrand', EQUIPE('LYO')); return /Responsable/.test(await t.texte(carte)); };
 
@@ -31,9 +27,23 @@ const { ouvrir } = require('./m1-outils');
     const compte = await page.evaluate(() => Session.courante().compte), lignes = await page.evaluate(() => __piliqi.lire('journal_audit').length);
     await recharger(t);
     t.expect(await page.evaluate(() => Session.courante().compte) === compte, 'après le rechargement : le même compte est connecté');
+    t.expect(await page.evaluate(() => JSON.stringify(route())) === JSON.stringify(EQUIPE('LYO')), 'après le rechargement : le même écran, l’équipe de Lyon');
     t.expect(await page.evaluate(() => __piliqi.lire('journal_audit').length) === lignes, 'après le rechargement : le journal d’audit a les mêmes lignes (' + lignes + ')');
     t.expect(await responsable(t), 'après le rechargement : A. Vidal est toujours responsable');
     t.expect(await bandeau(t) === null, 'après le rechargement : toujours aucun bandeau');
+  });
+
+  await t.step('l’écran choisi juste avant un rechargement revient, avec le compte : l’état d’affichage s’écrit à la fin du geste, jamais pendant la fermeture de la page', async () => {
+    const DASH = { v: 'm', g: 'LYO', t: 'dash' };
+    for (let essai = 1; essai <= 3; essai += 1) {
+      await t.aller('cferrand', EQUIPE('LYO'));
+      const compte = await page.evaluate(() => Session.courante().compte), lignes = await page.evaluate(() => __piliqi.lire('journal_audit').length);
+      await page.evaluate(d => { const l = [...document.querySelectorAll('#side [data-a="go"][data-r]')].find(b => b.dataset.r === JSON.stringify(d)); l.setAttribute('data-essai-persistance', '1'); }, DASH);
+      await page.click('[data-essai-persistance]');
+      await recharger(t);
+      const apres = await page.evaluate(() => ({ compte: Session.courante().compte, route: JSON.stringify(route()), lignes: __piliqi.lire('journal_audit').length }));
+      t.expect(apres.compte === compte && apres.route === JSON.stringify(DASH) && apres.lignes === lignes, 'essai ' + essai + ' : clic sur « Tableau de bord », rechargement aussitôt : le même compte, le tableau de bord de Lyon, aucune ligne de plus au journal (' + JSON.stringify(apres) + ')');
+    }
   });
 
   await t.step('« Réinitialiser » : une confirmation, puis les données fictives et le compte d’arrivée', async () => {
@@ -111,12 +121,12 @@ const { ouvrir } = require('./m1-outils');
       if (reponse !== 'ok') { t.erreurs.push(geste + ' : le serveur refuse le geste d’essai (' + reponse + ')'); continue; }
       const apres = await empreinte();
       t.expect(apres !== avant, geste + ' : le geste change la base');
-      const avantRecharge = await page.evaluate(() => JSON.stringify([sessionStorage.getItem('piliqi-session'), __piliqi.lire('users').filter(u => u.id === 19).map(u => u.numero_des_sessions)]));
+      const compte = await page.evaluate(() => Session.courante().compte);
       await recharger(t);
-      const demarrage = await page.evaluate(() => JSON.stringify([sessionStorage.getItem('piliqi-session'), __piliqi.compteur.lire().map(a => a.geste), __piliqi.lire('users').filter(u => u.id === 19).map(u => u.numero_des_sessions)]));
+      t.expect(await page.evaluate(() => Session.courante().compte) === compte, geste + ' : après le rechargement, le même compte est connecté, sans connexion de plus');
       const relue = await empreinte();
       const ecart = relue === apres ? '' : JSON.parse(apres).map(([nom, lignes], i) => { const autres = JSON.parse(relue)[i][1]; const perdues = lignes.filter(l => !autres.includes(l)), gagnees = autres.filter(l => !lignes.includes(l)); return perdues.length || gagnees.length ? nom + ' : avant ' + perdues.join(' ; ').slice(0, 300) + ' / après ' + gagnees.join(' ; ').slice(0, 300) : ''; }).filter(x => x).join(' || ');
-      t.expect(relue === apres, geste + ' : après un rechargement, chaque table est exactement celle d’avant' + (ecart ? ' (' + ecart + ') [avant ' + avantRecharge + ', au démarrage ' + demarrage + ']' : ''));
+      t.expect(relue === apres, geste + ' : après un rechargement, chaque table est exactement celle d’avant' + (ecart ? ' (' + ecart + ')' : ''));
       acceptes += 1;
     }
     t.expect(acceptes === gestes.length, acceptes + ' gestes d’écriture essayés sur ' + gestes.length);

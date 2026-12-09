@@ -32,6 +32,7 @@ Object.assign(ICONS, {
   'h-hashtag': '<path d="M5.25 8.25h15m-16.5 7.5h15m-1.8-13.5-3.9 19.5m-2.1-19.5-3.9 19.5"/>',
   'h-pave': '<rect x="2.75" y="6.5" width="18.5" height="11" rx="2"/><path d="M6.5 10h.01M9.5 10h.01M12.5 10h.01M15.5 10h.01M18 10h.01M7.5 14h9"/>',
   'h-clock': '<path d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/>',
+  'h-pause': '<circle cx="12" cy="12" r="9"/><path d="M10 9v6M14 9v6"/>',
   'h-sliders': '<path d="M10.5 6h9.75M10.5 6a1.5 1.5 0 1 1-3 0m3 0a1.5 1.5 0 1 0-3 0M3.75 6H7.5m3 12h9.75m-9.75 0a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m-3.75 0H7.5m9-6h3.75m-3.75 0a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m-9.75 0h9.75"/>',
   'h-link': '<path d="M13.19 8.688a4.5 4.5 0 0 1 1.242 7.244l-4.5 4.5a4.5 4.5 0 0 1-6.364-6.364l1.757-1.757m13.35-.622 1.757-1.757a4.5 4.5 0 0 0-6.364-6.364l-4.5 4.5a4.5 4.5 0 0 0 1.242 7.244"/>',
   'h-ellipsis': '<path d="M6.75 12a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0ZM12.75 12a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0ZM18.75 12a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z"/>',
@@ -41,6 +42,8 @@ Object.assign(ICONS, {
 
 /* ------------------------------------------------------------------ petites pièces */
 const siretEnClair = siret => String(siret).replace(/^(\d{3})(\d{3})(\d{3})(\d{5})$/, '$1 $2 $3 $4');
+/** Un jour « AAAA-MM-JJ » (déjà au calendrier de son territoire) écrit « JJ/MM/AAAA », par ses chiffres, jamais par une date du poste. */
+const jourEnClair = jour => String(jour).split('-').reverse().join('/');
 const sirenEnClair = siren => String(siren).replace(/^(\d{3})(\d{3})(\d{3})$/, '$1 $2 $3');
 const pastille = (ton, texte, o = {}) => `<span class="pastille pastille--${ton}${o.grande ? '' : ' pastille--petite'}">${o.icone ? hi(o.icone, 14) : o.point === false ? '' : '<span class="pastille__point"></span>'}${texte}</span>`;
 const bulleI = (texte, o = {}) => `<details class="bulle-i${o.gauche ? ' bulle-i--vers-la-gauche' : ''}"><summary class="bulle-i__bouton" aria-label="Explication : ${esc(o.libelle || '')}">i</summary><div class="bulle-i__texte" role="note">${(Array.isArray(texte) ? texte : [texte]).map(t => `<p>${t}</p>`).join('')}</div></details>`;
@@ -75,15 +78,33 @@ const tuilesDActivites = (e, o = {}) => ACTIVITES_M1.map(a => {
 }).join('');
 
 /* ------------------------------------------------------------------ la liste des établissements */
-/** « Fermer l'établissement » et « Rouvrir l'établissement », chacun seulement quand la garde de son geste le permet. */
+/** La société de la session, lue à la base (Lire) ; null quand la session n'en lit aucune. */
+function societeDeLaSessionM1() {
+  return Lire.parUuid('societes', qui().societe);
+}
+/**
+ * Pourquoi cet établissement ne se cède pas (societe-et-etablissements.md) : le texte de l'alerte, ou null. Seul le
+ * propriétaire cède un établissement, une fois la société validée (avant, il le ferme pour cessation), ouvert ou déjà
+ * fermé, et un établissement cédé ne se cède pas deux fois. « Céder » ne se montre que quand ce texte est null (m5).
+ */
+function refusDeLaCessionM1({ moi, societe, cede }) {
+  if (moi.role !== 'prop') return 'Seul le propriétaire cède un établissement.';
+  if (societe === null || societe.validee_le === null) return 'Votre société n’est pas encore validée : un établissement ne se cède qu’une fois la société validée. D’ici là, fermez-le pour cessation.';
+  if (cede) return 'Cet établissement est déjà cédé.';
+  return null;
+}
+/**
+ * « Fermer l'établissement » et « Rouvrir l'établissement », chacun seulement quand la garde de son geste le permet et
+ * jamais sur un établissement cédé, qui ne se rouvre jamais (m5) ; « Céder » selon refusDeLaCessionM1.
+ */
 function entreesDuMenuM1(e, gestes) {
   const entree = (action, libelle, icone, ton = '') => `<button type="button" class="menu-gestes__geste${ton}" role="menuitem" data-a="${action}" data-uuid="${e.uuid}">${hi(icone, 16)}${libelle}</button>`;
   const ouvert = e.statut === 'actif', accesATous = gestes.includes('etablissement.modifier.code'), cede = estCedeM1(e);
   return (ouvert && accesATous && !cede ? entree('m1siret', 'Changer de SIRET', 'pin') : '')
     + (ouvert && accesATous && !cede && !estPrincipalM1(e) ? entree('m1principal', 'Indiquer comme principal', 'store') : '')
-    + (gestes.includes('etablissement.fermer') ? entree('m1fermer', 'Fermer l’établissement', 'lock', ' menu-gestes__geste--attention') : '')
-    + (gestes.includes('etablissement.rouvrir') ? entree('m1rouvrir', 'Rouvrir l’établissement', 'uturn') : '')
-    + (qui().role === 'prop' && !cede ? entree('m1ceder', 'Céder l’établissement', 'lock', ' menu-gestes__geste--attention') : '');
+    + (gestes.includes('etablissement.fermer') && !cede ? entree('m1fermer', 'Fermer l’établissement', 'lock', ' menu-gestes__geste--attention') : '')
+    + (gestes.includes('etablissement.rouvrir') && !cede ? entree('m1rouvrir', 'Rouvrir l’établissement', 'uturn') : '')
+    + (refusDeLaCessionM1({ moi: qui(), societe: societeDeLaSessionM1(), cede }) === null ? entree('m1ceder', 'Céder l’établissement', 'lock', ' menu-gestes__geste--attention') : '');
 }
 const menuDeGestesM1 = (nom, entrees) => (entrees ? `<details class="menu-gestes"><summary class="menu-gestes__bouton" aria-label="Autres gestes : ${esc(nom)}" aria-haspopup="menu">${hi('ellipsis', 18)}</summary><div class="menu-gestes__liste" role="menu">${entrees}</div></details>` : '');
 function carteEtablissement(e) {
@@ -95,7 +116,7 @@ function carteEtablissement(e) {
     <div class="carte-etab__tete"><span class="code-etab" aria-label="Code ${esc(e.code)}">${esc(e.code)}</span><div class="carte-etab__titres"><h2 class="carte-etab__nom">${esc(e.nom)}</h2><p class="carte-etab__lieu">${hi('pin', 14)}${lieuDe(e)}</p><div class="carte-etab__marques">${marques}</div></div></div>
     <div class="carte-etab__donnees"><div class="donnee"><span class="donnee__libelle">SIRET</span><span class="donnee__valeur nombre-fixe">${siretEnClair(e.siret)}</span></div><div class="donnee"><span class="donnee__libelle">Code d’activité</span><span class="donnee__valeur"><span class="nombre-fixe">${esc(e.code_activite || '—')}</span>${e.code_activite ? `<small>${NOMENCLATURES_M1[e.nomenclature_activite]}</small>` : ''}</span></div></div>
     <div class="activites" aria-label="Activités">${activites || '<span class="activite__aucune">Aucune activité cochée</span>'}</div>
-    <div class="carte-etab__pied"><div class="carte-etab__meta"><span>${hi('users', 14)}${nombreDeMembres(e)} membre${nombreDeMembres(e) > 1 ? 's' : ''} de l’équipe</span>${e.etablissement_verifie_le ? `<span class="carte-etab__meta-ok">${hi('check', 14)}Sirene vérifié</span>` : ''}</div>
+    <div class="carte-etab__pied"><div class="carte-etab__meta"><span>${hi('users', 14)}${nombreDeMembres(e)} membre${nombreDeMembres(e) > 1 ? 's' : ''} de l’équipe</span>${e.etablissement_verifie_le ? `<span class="carte-etab__meta-ok">${hi('check', 14)}Sirene vérifié</span>` : ''}${ouvert ? '' : `<span data-ferme-le>${hi('pause', 14)}${e.ferme_le ? 'Fermé le ' + jourEnClair(e.ferme_le) : 'Fermé'}</span>`}</div>
     <div class="carte-etab__gestes">${boutonM1('Gérer', { petit: 1, a: 'go', data: { r: JSON.stringify({ v: 'soc', t: 'etabs', x: e.uuid }) }, apres: 'arrowr' })}${menuDeGestesM1(e.nom, entrees)}</div></div></article>`;
 }
 function pgEtabs() {
@@ -196,9 +217,9 @@ function pgEtabFiche(uuid) {
 function carteDuRepertoireEnDiffusionPartielleM1(e, modifiable) {
   const champ = (id, nom, libelle, valeur, o) => `<div class="champ${o.large ? ' champ--large' : ''}"><label class="champ__libelle" for="${id}">${libelle}${o.facultatif ? ' <span class="champ__facultatif">facultatif</span>' : ''}</label><input class="champ__saisie${o.fixe ? ' nombre-fixe' : ''}" id="${id}" name="${nom}" value="${esc(valeur || '')}" maxlength="${o.max}"${o.fixe ? ' inputmode="numeric"' : ''}></div>`;
   const adresse = modifiable
-    ? `${zoneDAlerte('alerte-adresse')}<form data-f="m1adresse" id="f-m1adresse" novalidate><input type="hidden" name="uuid" value="${e.uuid}"><div class="champs">${champ('champ-voie', 'adresse', 'Voie', e.adresse, { large: true, facultatif: true, max: 255 })}${champ('champ-complement', 'complement_adresse', 'Complément', e.complement_adresse, { facultatif: true, max: 255 })}${champ('champ-code-postal', 'code_postal', 'Code postal', e.code_postal, { fixe: true, max: 5 })}</div><div class="carte__pied">${boutonM1('Enregistrer l’adresse', { ton: 'principal', icone: 'check', submit: 1 })}</div></form>`
+    ? `${zoneDAlerte('alerte-adresse')}<form data-f="m1adresse" id="f-m1adresse" novalidate><input type="hidden" name="uuid" value="${e.uuid}"><div class="champs">${champ('champ-voie', 'adresse', 'Voie', e.adresse, { large: true, max: 255 })}${champ('champ-complement', 'complement_adresse', 'Complément', e.complement_adresse, { facultatif: true, max: 255 })}${champ('champ-code-postal', 'code_postal', 'Code postal', e.code_postal, { fixe: true, max: 5 })}</div><div class="carte__pied">${boutonM1('Enregistrer l’adresse', { ton: 'principal', icone: 'check', submit: 1 })}</div></form>`
     : `<ul class="liste-donnees"><li><span>Voie</span><b>${esc(e.adresse || '—')}</b></li><li><span>Complément</span><b>${esc(e.complement_adresse || '—')}</b></li><li><span>Code postal</span><b class="nombre-fixe">${esc(e.code_postal || '—')}</b></li></ul>`;
-  const bulle = bulleI(['En diffusion partielle, le répertoire Sirene ne diffuse que la commune et le code d’activité de l’établissement : sa voie, son complément et son code postal se tapent, le code postal dans le territoire de sa commune.', 'Sa commune ne change qu’avec son SIRET : un déménagement dans une autre commune passe par un changement de SIRET.'], { libelle: 'diffusion partielle' });
+  const bulle = bulleI(['En diffusion partielle, le répertoire Sirene ne diffuse que la commune et le code d’activité de l’établissement : sa voie et son code postal, obligatoires, et son complément se tapent, le code postal dans le territoire de sa commune.', 'Sa commune ne change qu’avec son SIRET : un déménagement dans une autre commune passe par un changement de SIRET.'], { libelle: 'diffusion partielle' });
   return `<section class="carte" aria-labelledby="titre-sirene"><div class="carte__tete"><div><div class="carte__titre">${hi('office', 20)}<h2 class="titre-nu" id="titre-sirene">Répertoire Sirene</h2>${bulle}</div><p class="carte__sous-titre">${hi('check', 14)}Vérifié le ${fd((e.etablissement_verifie_le || '').slice(0, 10))}</p></div>${modifiable ? pastille('info', 'Diffusion partielle') : `<span class="marque-verrou">${hi('padlock', 14)}Lecture seule</span>`}</div>
     <ul class="liste-donnees"><li><span>SIRET</span><b class="nombre-fixe">${siretEnClair(e.siret)}</b></li><li><span>Commune</span><b>${esc(e.ville)}</b></li><li><span>Code de commune</span><b class="nombre-fixe">${esc(e.code_commune || '—')}</b></li><li><span>Territoire</span><b>${pastille('info', territoireDe(e), { icone: 'pin' })}</b></li><li><span>Code d’activité</span><b>${codeDActiviteM1(e.code_activite, e.nomenclature_activite)}</b></li></ul>${adresse}</section>`;
 }
@@ -364,7 +385,7 @@ function entreeChoisie() {
  * complément et le code postal de son adresse, que le répertoire ne diffuse pas pour un établissement en diffusion
  * partielle (sa commune, il la donne ; le code postal se tape dans son territoire).
  */
-const carteDeLaSaisieM1 = s => `<section class="carte" aria-labelledby="titre-saisie"><div class="carte__titre">${hi('pave', 20)}<h2 class="titre-nu" id="titre-saisie">Établissement absent de la liste</h2>${bulleI(['Son SIRET est votre SIREN suivi de son NIC à cinq chiffres. Son adresse se lit dans la liste du répertoire Sirene de l’INSEE ouverte avec cet écran : un SIRET inconnu ou fermé au répertoire est dit ici, et le serveur le refuse à la création.', 'En diffusion partielle, le répertoire ne donne que sa commune : tapez sa voie, son complément et son code postal, le code postal dans le territoire de sa commune. Sinon, laissez-les vides : PILIQI prend l’adresse du répertoire.'], { libelle: 'établissement absent de la liste' })}</div><div class="champs"><div class="champ"><label class="champ__libelle" for="champ-nic">NIC</label><input class="champ__saisie nombre-fixe" id="champ-nic" name="nic_saisi" value="${esc(s.nic)}" inputmode="numeric" maxlength="5" data-i="m1saisie" aria-describedby="etat-nic"><p class="champ__aide" id="etat-nic" role="status" aria-live="polite">${esc(etatDuNicM1(s.nic))}</p></div><div class="champ champ--large"><label class="champ__libelle" for="champ-adr">Voie <span class="champ__facultatif">en diffusion partielle seulement</span></label><input class="champ__saisie" id="champ-adr" name="adr_saisie" value="${esc(s.adr)}" maxlength="255" data-i="m1saisie"></div><div class="champ"><label class="champ__libelle" for="champ-cpl">Complément <span class="champ__facultatif">en diffusion partielle seulement</span></label><input class="champ__saisie" id="champ-cpl" name="cpl_saisi" value="${esc(s.cpl)}" maxlength="255" data-i="m1saisie"></div><div class="champ"><label class="champ__libelle" for="champ-cp">Code postal <span class="champ__facultatif">en diffusion partielle seulement</span></label><input class="champ__saisie nombre-fixe" id="champ-cp" name="cp_saisi" value="${esc(s.cp)}" inputmode="numeric" maxlength="5" data-i="m1saisie"></div></div></section>`;
+const carteDeLaSaisieM1 = s => `<section class="carte" aria-labelledby="titre-saisie"><div class="carte__titre">${hi('pave', 20)}<h2 class="titre-nu" id="titre-saisie">Établissement absent de la liste</h2>${bulleI(['Son SIRET est votre SIREN suivi de son NIC à cinq chiffres. Son adresse se lit dans la liste du répertoire Sirene de l’INSEE ouverte avec cet écran : un SIRET inconnu ou fermé au répertoire est dit ici, et le serveur le refuse à la création.', 'En diffusion partielle, le répertoire ne donne que sa commune : tapez sa voie et son code postal, obligatoires, et son complément s’il en a un, le code postal dans le territoire de sa commune. Sinon, laissez-les vides : PILIQI prend l’adresse du répertoire.'], { libelle: 'établissement absent de la liste' })}</div><div class="champs"><div class="champ"><label class="champ__libelle" for="champ-nic">NIC</label><input class="champ__saisie nombre-fixe" id="champ-nic" name="nic_saisi" value="${esc(s.nic)}" inputmode="numeric" maxlength="5" data-i="m1saisie" aria-describedby="etat-nic"><p class="champ__aide" id="etat-nic" role="status" aria-live="polite">${esc(etatDuNicM1(s.nic))}</p></div><div class="champ champ--large"><label class="champ__libelle" for="champ-adr">Voie <span class="champ__facultatif">en diffusion partielle seulement</span></label><input class="champ__saisie" id="champ-adr" name="adr_saisie" value="${esc(s.adr)}" maxlength="255" data-i="m1saisie"></div><div class="champ"><label class="champ__libelle" for="champ-cpl">Complément <span class="champ__facultatif">en diffusion partielle seulement</span></label><input class="champ__saisie" id="champ-cpl" name="cpl_saisi" value="${esc(s.cpl)}" maxlength="255" data-i="m1saisie"></div><div class="champ"><label class="champ__libelle" for="champ-cp">Code postal <span class="champ__facultatif">en diffusion partielle seulement</span></label><input class="champ__saisie nombre-fixe" id="champ-cp" name="cp_saisi" value="${esc(s.cp)}" inputmode="numeric" maxlength="5" data-i="m1saisie"></div></div></section>`;
 const siretDeLEntree = nic => String(Lire.parUuid('societes', qui().societe).siren) + nic;
 
 function pgEtabNew() {
@@ -645,7 +666,7 @@ function fenetreDesDroits(c, e) {
   const roles = resp ? '' : `<section class="carte" aria-labelledby="titre-role"><div class="carte__tete"><div class="carte__titre"><h3 class="titre-nu" id="titre-role">Rôle</h3>${bulleI(['Le rôle n’est qu’un modèle : il précoche des autorisations, que vous cochez ou décochez ensuite une à une.', 'Un vendeur ou un observateur devient responsable par « Nommer responsable ».'], { libelle: 'rôle' })}</div></div>${zoneDAlerte('alerte-role')}<div class="tuiles-choix" role="radiogroup" aria-label="Rôle">${Object.entries(MODELES_DE_ROLE).map(([k, [nom, detail]]) => `<label class="tuile-choix tuile-choix--${k}"><input class="sr" type="radio" name="role" value="${k}" data-c="m1rolechoisi"${m.role === k ? ' checked' : ''}${roleModifiable ? '' : ' disabled'}><span class="tuile-choix__nom">${nom}</span><span class="tuile-choix__detail">${detail} · ${modele(k).length} précochées</span><span class="tuile-choix__radio" aria-hidden="true"></span></label>`).join('')}</div></section>`;
   const pied = `<div class="fenetre__pied">${resp ? '' : boutonM1('Revenir au modèle', { icone: 'uturn', a: 'm1retourmodele' }).replace('<button ', '<button hidden id="retour-modele" ')}${boutonM1('Annuler', { a: 'm1fermerfenetre' })}${boutonM1('Changer le rôle', { ton: 'principal', a: 'm1changerole', data: { uuid: c.uuid, etab: e.uuid }, form: 'f-m1droits' }).replace('<button ', '<button hidden id="bouton-role" ')}${boutonM1('Enregistrer', { ton: 'principal', icone: 'check', submit: 1, form: 'f-m1droits' }).replace('<button ', `<button id="bouton-cases"${casesPermises ? '' : ' hidden'} `)}</div>`;
   return `<div class="voile voile--centre voile--grande" data-a="m1fermerfenetre-fond"><section class="fenetre fenetre--grande" role="dialog" aria-modal="true" aria-labelledby="titre-fenetre"><div class="fenetre__tete"><span class="avatar avatar--${m.role}" aria-hidden="true">${esc(initialesDeCompte(c.name))}</span><div class="fenetre__titres"><p class="fenetre__surtitre">Rôle et autorisations · ${esc(e.nom)}</p><h2 class="fenetre__titre" id="titre-fenetre">${esc(c.name)}</h2><p class="carte-membre__ligne">${etiquetteDeRole(m.role)}${pastille(tonStatut, libStatut)}</p></div><button type="button" class="bouton-fermer" aria-label="Fermer" data-a="m1fermerfenetre">${hi('x', 18)}</button></div>
-    <form class="fenetre__corps" data-f="m1droits" id="f-m1droits" data-cases="${casesPermises ? '1' : '0'}" novalidate><input type="hidden" name="compte" value="${c.uuid}"><input type="hidden" name="etab" value="${e.uuid}"><input type="hidden" name="role_actuel" value="${m.role}">${m.cases.filter(k => !modifiables.includes(k)).map(k => `<input type="hidden" name="autorisations_gardees" value="${esc(k)}">`).join('')}${roles}
+    <form class="fenetre__corps" data-f="m1droits" id="f-m1droits" data-cases="${casesPermises ? '1' : '0'}" novalidate><input type="hidden" name="compte" value="${c.uuid}"><input type="hidden" name="etab" value="${e.uuid}"><input type="hidden" name="role_actuel" value="${m.role}">${m.cases.filter(k => !modifiables.includes(k)).map(k => `<input type="hidden" name="autorisations_gardees" value="${esc(k)}">`).join('')}${m.cases.map(k => `<input type="hidden" name="autorisations_lues" value="${esc(k)}">`).join('')}${roles}
     <section class="resume-autorisations" aria-label="Autorisations cochées"><p class="resume-autorisations__nombre"><span id="nombre-cochees">${n}</span> <small>sur ${total}</small></p><p class="resume-autorisations__ligne">${resp ? '' : '<span id="ecart-modele" class="pastille pastille--ok pastille--petite"></span>'}<span class="legende"><span class="point-modele"></span>précochée par le modèle</span></p>${jaugeM1(n, total)}</section>
     <div class="barre-outils"><label class="champ-recherche">${hi('search', 18)}<input type="search" placeholder="Chercher une autorisation" aria-label="Chercher une autorisation" data-i="m1chercheautorisation"></label></div>${zoneDAlerte('alerte-droits')}${groupes}</form>${pied}</section></div>`;
 }
@@ -686,8 +707,10 @@ CH.m1rolechoisi = affichage(el => {
 });
 I.m1chercheautorisation = affichage(el => { const q = pnorm(el.value); document.querySelectorAll('.ligne-autorisations').forEach(l => { l.hidden = q !== '' && !l.dataset.s.includes(q); }); });
 ecouter(document, 'change', aiguillage(e => { const t = e.target; if (t.name === 'autorisations' && t.closest('#f-m1droits')) CH.m1casecochee(t, e); if (t.name === 'role' && t.closest('#f-m1droits')) CH.m1rolechoisi(t, e); }));
-/* Les cases envoyées : celles cochées que la grille laisse changer, et celles déjà cochées qu'elle ne laisse pas changer (autorisations_gardees). */
-F.m1droits = ecrit('autorisations.cocher', f => ({ donnees: { compte: fval(f, 'compte'), etablissement: fval(f, 'etab'), autorisations: fall(f, 'autorisations').concat(fall(f, 'autorisations_gardees')) }, alerte: 'alerte-droits', apres: () => closeModal() }));
+/* Les cases envoyées : celles cochées que la grille laisse changer, et celles déjà cochées qu'elle ne laisse pas changer
+   (autorisations_gardees) ; avec les cases lues à l'ouverture (autorisations_lues), que le serveur compare à celles
+   d'aujourd'hui : changées depuis dans un autre onglet, il refuse sans rien écrire (m9). */
+F.m1droits = ecrit('autorisations.cocher', f => ({ donnees: { compte: fval(f, 'compte'), etablissement: fval(f, 'etab'), autorisations: fall(f, 'autorisations').concat(fall(f, 'autorisations_gardees')), autorisations_lues: fall(f, 'autorisations_lues') }, alerte: 'alerte-droits', apres: () => closeModal() }));
 A.m1changerole = ecrit('compte.modifier', (ds, el) => ({ donnees: { compte: ds.uuid, role: new FormData(el.form).get('role') }, alerte: 'alerte-role', apres: () => closeModal() }));
 
 /* ------------------------------------------------------------------ les comptes de la société
@@ -740,17 +763,40 @@ function peutChangerDeRoleM1(c) {
   const a = Lire.ici('affectations').find(x => x.user === c.uuid), e = a && a.etablissement ? Lire.ici('etablissements').find(x => x.uuid === a.etablissement) : null;
   return e !== null && e !== undefined && e.statut === 'actif';
 }
+/** « Transmettre la propriété » se montre sous la garde des gestes d'administrateur, pour un administrateur actif (m6). */
+const peutTransmettreM1 = c => peutChangerLaPorteeM1(c) && c.statut === 'actif';
+/**
+ * Pourquoi la propriété ne se transmet pas à ce compte (comptes-et-equipe.md, « Transmission de la propriété ») : le
+ * texte de l'alerte, ou null. Le propriétaire de la session la transmet, tant que l'inscription de sa société n'est pas
+ * close (close_le), en redonnant son mot de passe, à un autre compte de la société, administrateur, actif, qui a choisi
+ * son propre mot de passe et renseigné lui-même son adresse e-mail, différente de l'adresse de connexion de tout
+ * propriétaire que la session lit (celle de sa société) (m6).
+ */
+function refusDeLaTransmissionM1({ moi, societe, compte, proprietaires, motDePasse }) {
+  if (moi.role !== 'prop') return 'Seul le propriétaire transmet la propriété de la société.';
+  if (societe === null || societe.close_le !== null) return 'L’inscription de votre société est close : sa propriété ne se transmet plus.';
+  if (compte.role_societe !== 'administrateur' || compte.uuid === moi.uuid) return 'La propriété se transmet à un autre compte, administrateur de la société.';
+  if (compte.statut !== 'actif') return 'La propriété ne se transmet qu’à un administrateur actif.';
+  if (motDePasse === '') return 'Saisissez votre mot de passe.';
+  if (compte.mot_de_passe_est_l_identifiant !== false) return 'Cet administrateur n’a pas encore choisi son propre mot de passe : il le fait à sa prochaine connexion.';
+  if (!compte.email) return 'Cet administrateur n’a pas encore renseigné son adresse e-mail dans son profil.';
+  const adresse = String(compte.email).trim().toLowerCase();
+  if (proprietaires.some(p => typeof p.email === 'string' && p.email.trim().toLowerCase() === adresse)) return 'L’adresse de cet administrateur est votre adresse de connexion : il doit en renseigner une autre dans son profil.';
+  return null;
+}
 /** L'état des gestes qui attendent leur module (transition.mem, transition.etabst) : ce qu'ils ont enregistré dans la page. */
 const transitionsM1 = () => (S.transitionsM1 = S.transitionsM1 || { principal: null, cedes: [], transmissions: {} });
 
 const filtreDesComptes = { role: '', statut: '', mdp: false };
-const compteEstEcarte = (r, c) => (filtreDesComptes.role !== '' && r.cle !== filtreDesComptes.role) || (filtreDesComptes.statut !== '' && c.statut !== filtreDesComptes.statut) || (filtreDesComptes.mdp && c.mot_de_passe_est_l_identifiant !== true);
+/* La case « Mot de passe encore l’identifiant » n'est qu'au propriétaire (m10) : pour tout autre compte, elle n'existe pas et son état, gardé dans la page, n'écarte aucune ligne. */
+const filtreDuMotDePasse = () => qui().role === 'prop' && filtreDesComptes.mdp;
+const compteEstEcarte = (r, c) => (filtreDesComptes.role !== '' && r.cle !== filtreDesComptes.role) || (filtreDesComptes.statut !== '' && c.statut !== filtreDesComptes.statut) || (filtreDuMotDePasse() && c.mot_de_passe_est_l_identifiant !== true);
 function pgComptes() {
   const p = qui(), soc = Lire.parUuid('societes', p.societe), affectations = Lire.ici('affectations'), etabs = Lire.ici('etablissements'), identifiants = identifiantsLusM1(), prop = p.role === 'prop';
   const lignes = Lire.ici('users').map(c => ({ c, r: roleAffiche(c, affectations) })).sort((a, b) => (a.c.role_societe === 'proprietaire' ? -1 : 0) - (b.c.role_societe === 'proprietaire' ? -1 : 0) || a.c.name.localeCompare(b.c.name, 'fr'));
   const roles = [...new Map(lignes.map(({ r }) => [r.cle, r.libelle]))];
   const selection = (champ, titre, options, courant) => `<label><span>${titre}</span><span class="fi-in"><select data-c="m1comptefiltre" data-champ="${champ}" aria-label="${titre}"><option value="">Tous</option>${options.map(([k, l]) => `<option value="${esc(k)}"${courant === k ? ' selected' : ''}>${esc(l)}</option>`).join('')}</select></span></label>`;
-  const filtres = `<div class="pg-filtres pg-mb" role="group" aria-label="Filtrer les comptes">${selection('role', 'Rôle', roles, filtreDesComptes.role)}${selection('statut', 'Statut', Object.entries(STATUT_DE_COMPTE_FI).map(([k, [l]]) => [k, l]), filtreDesComptes.statut)}<label class="fi-chk"><input type="checkbox" data-c="m1comptefiltre" data-champ="mdp"${filtreDesComptes.mdp ? ' checked' : ''}><span>Mot de passe encore l’identifiant</span></label></div>`;
+  const filtres = `<div class="pg-filtres pg-mb" role="group" aria-label="Filtrer les comptes">${selection('role', 'Rôle', roles, filtreDesComptes.role)}${selection('statut', 'Statut', Object.entries(STATUT_DE_COMPTE_FI).map(([k, [l]]) => [k, l]), filtreDesComptes.statut)}${prop ? `<label class="fi-chk"><input type="checkbox" data-c="m1comptefiltre" data-champ="mdp"${filtreDesComptes.mdp ? ' checked' : ''}><span>Mot de passe encore l’identifiant</span></label>` : ''}</div>`;
   const cols = [
     { h: 'Nom', k: x => esc(x.c.name), s: x => x.c.name },
     { h: 'Identifiant', k: x => (identifiants.has(x.c.uuid) ? `<span class="nombre-fixe" aria-label="Identifiant">${esc(identifiants.get(x.c.uuid))}</span>` : '<span class="ph">—</span>') },
@@ -762,7 +808,7 @@ function pgComptes() {
   const acts = administreLesAdministrateursM1() ? fiBtn('Créer un administrateur', 'm1adminnew', {}, { icon: 'plus' }) : '';
   return fiPage('Comptes', filtres + fiTable({
     cols, rows: lignes, search: 1, id: 'liste-des-comptes', empty: 'Aucun compte', per: 25,
-    rowAttr: x => `data-uuid="${x.c.uuid}" data-role="${esc(x.r.cle)}" data-statut="${esc(x.c.statut)}" data-mdp="${x.c.mot_de_passe_est_l_identifiant === true ? '1' : '0'}"${compteEstEcarte(x.r, x.c) ? ' data-ecarte="1"' : ''}`,
+    rowAttr: x => `data-uuid="${x.c.uuid}" data-role="${esc(x.r.cle)}" data-statut="${esc(x.c.statut)}"${prop ? ` data-mdp="${x.c.mot_de_passe_est_l_identifiant === true ? '1' : '0'}"` : ''}${compteEstEcarte(x.r, x.c) ? ' data-ecarte="1"' : ''}`,
     ra: x => fiLink('Fiche', 'go', { r: JSON.stringify({ v: 'soc', t: 'roles', x: x.c.uuid }) }, { icon: 'eye' }),
   }), { sub: `${esc(nomDeLaSociete(soc))} · ${lignes.length} comptes`, acts });
 }
@@ -770,7 +816,7 @@ function pgComptes() {
 CH.m1comptefiltre = affichage(el => {
   filtreDesComptes[el.dataset.champ] = el.type === 'checkbox' ? el.checked : el.value;
   document.querySelectorAll('#liste-des-comptes tbody tr').forEach(l => {
-    const ecarte = (filtreDesComptes.role !== '' && l.dataset.role !== filtreDesComptes.role) || (filtreDesComptes.statut !== '' && l.dataset.statut !== filtreDesComptes.statut) || (filtreDesComptes.mdp && l.dataset.mdp !== '1');
+    const ecarte = (filtreDesComptes.role !== '' && l.dataset.role !== filtreDesComptes.role) || (filtreDesComptes.statut !== '' && l.dataset.statut !== filtreDesComptes.statut) || (filtreDuMotDePasse() && l.dataset.mdp !== '1');
     if (ecarte) l.dataset.ecarte = '1'; else delete l.dataset.ecarte;
   });
 });
@@ -786,7 +832,7 @@ function boutonsDuCompteFi(c, e, gestes) {
   if (gestes.includes('compte.afficher_identifiant')) boutons.push(b('Afficher l’identifiant', 'm1identifiant', { c: 'gray' }, { geste: 'afficher_identifiant' }));
   if (peutChangerLaPorteeM1(c)) boutons.push(b('Modifier sa portée et ses autorisations de société', 'm1adminmod', { c: 'gray' }));
   if (peutChangerDeRoleM1(c)) boutons.push(b('Changer de rôle', 'm1adminrole', { c: 'gray' }));
-  if (peutChangerLaPorteeM1(c) && c.statut !== 'retire') boutons.push(b('Transmettre la propriété', 'm1transmettre', { c: 'gray' }));
+  if (peutTransmettreM1(c)) boutons.push(b('Transmettre la propriété', 'm1transmettre', { c: 'gray' }));
   if (gestes.includes('compte.suspendre')) boutons.push(b('Suspendre', 'm1statut', { c: 'warning' }, { geste: 'suspendre' }));
   if (gestes.includes('compte.reactiver')) boutons.push(b('Réactiver', 'm1statut', { c: 'success' }, { geste: 'reactiver' }));
   if (gestes.includes('compte.reintegrer')) boutons.push(b('Réintégrer', 'm1statut', { c: 'success' }, { geste: 'reintegrer' }));
@@ -852,12 +898,14 @@ A.m1adminmod = affichage(ds => {
   const cochees = new Set(Lire.ici('autorisations_societe').filter(x => x.user === c.uuid).map(x => x.autorisation));
   $('#modal').innerHTML = `<div class="voile voile--centre" data-a="m1fermerfenetre-fond"><section class="fenetre" role="dialog" aria-modal="true" aria-labelledby="titre-fenetre"><div class="fenetre__tete"><span class="fenetre__icone fenetre__icone--ok">${hi('users', 22)}</span><div class="fenetre__titres"><h2 class="fenetre__titre" id="titre-fenetre">Modifier la portée et les autorisations de société</h2><p class="fenetre__sous-titre">${esc(c.name)}</p></div></div>
     <form data-f="m1adminportee" id="f-m1adminportee" novalidate><input type="hidden" name="compte" value="${c.uuid}">${accesDeLAdministrateur(c.name, tous, etabs, choisis)}${zoneDAlerte('alerte-portee')}<div class="fenetre__pied">${boutonM1('Enregistrer la portée', { ton: 'principal', submit: 1, form: 'f-m1adminportee' })}</div></form>
-    <form data-f="m1adminsociete" id="f-m1adminsociete" novalidate><input type="hidden" name="compte" value="${c.uuid}"><input type="hidden" name="etab" value="${grille === null || grille.etablissement === null ? '' : grille.etablissement}">${gardees.map(k => `<input type="hidden" name="autorisations_gardees" value="${esc(k)}">`).join('')}
+    <form data-f="m1adminsociete" id="f-m1adminsociete" novalidate><input type="hidden" name="compte" value="${c.uuid}"><input type="hidden" name="etab" value="${grille === null || grille.etablissement === null ? '' : grille.etablissement}">${gardees.map(k => `<input type="hidden" name="autorisations_gardees" value="${esc(k)}">`).join('')}${[...cochees].map(k => `<input type="hidden" name="autorisations_societe_lues" value="${esc(k)}">`).join('')}
       <fieldset class="choix-motif"><legend class="champ__libelle">Autorisations de société</legend>${casesDeSocieteM1().map(l => `<label class="choix-motif__option"><input type="checkbox" name="societe" value="${esc(l.cle)}"${cochees.has(l.cle) ? ' checked' : ''}><span>${esc(l.libelle)}</span></label>`).join('')}</fieldset>${zoneDAlerte('alerte-societe')}<div class="fenetre__pied">${boutonM1('Annuler', { a: 'm1fermerfenetre' })}${boutonM1('Enregistrer les autorisations de société', { ton: 'principal', submit: 1, form: 'f-m1adminsociete' })}</div></form></section></div>`;
 });
 F.m1adminportee = ecrit('administrateur.portee', f => ({ donnees: { compte: fval(f, 'compte'), tous: fval(f, 'acces') === 'tous', etablissements: fall(f, 'etabs') }, alerte: 'alerte-portee', apres: () => closeModal() }));
+/* Les cases de l'établissement de sa grille, gardées telles qu'elles ont été lues à l'ouverture, sont aussi l'état lu
+   (autorisations_lues) ; les cases de société lues à l'ouverture vont dans autorisations_societe_lues (m9). */
 F.m1adminsociete = ecrit('autorisations.cocher', f => {
-  const donnees = { compte: fval(f, 'compte'), autorisations: fall(f, 'autorisations_gardees'), autorisations_societe: fall(f, 'societe') };
+  const donnees = { compte: fval(f, 'compte'), autorisations: fall(f, 'autorisations_gardees'), autorisations_lues: fall(f, 'autorisations_gardees'), autorisations_societe: fall(f, 'societe'), autorisations_societe_lues: fall(f, 'autorisations_societe_lues') };
   if (fval(f, 'etab') !== '') donnees.etablissement = fval(f, 'etab');
   return { donnees, alerte: 'alerte-societe', apres: () => closeModal() };
 });
@@ -897,8 +945,8 @@ A.m1transmettre = affichage(ds => {
 F.m1transmettre = ecrit('transition.mem', f => {
   const c = Lire.parUuid('users', fval(f, 'compte'));
   if (c === null) return ligneDisparueM1();
-  if (fval(f, 'mdp') === '') return montrerLAlerte('alerte-fenetre', 'Saisissez votre mot de passe.');
-  if (!c.email) return montrerLAlerte('alerte-fenetre', 'Cet administrateur n’a pas encore renseigné son adresse e-mail dans son profil.');
+  const refus = refusDeLaTransmissionM1({ moi: qui(), societe: societeDeLaSessionM1(), compte: c, proprietaires: Lire.ici('users').filter(u => u.role_societe === 'proprietaire'), motDePasse: fval(f, 'mdp') });
+  if (refus !== null) return montrerLAlerte('alerte-fenetre', refus);
   transitionsM1().transmissions[c.uuid] = TODAY;
   closeModal();
   render();
@@ -950,6 +998,8 @@ A.m1ceder = affichage(ds => {
 F.m1ceder = ecrit('transition.etabst', f => {
   const e = Lire.parUuid('etablissements', fval(f, 'etab'));
   if (e === null) return ligneDisparueM1();
+  const refus = refusDeLaCessionM1({ moi: qui(), societe: societeDeLaSessionM1(), cede: estCedeM1(e) });
+  if (refus !== null) return montrerLAlerte('alerte-fenetre', refus);
   if (fval(f, 'nom') !== e.nom) return montrerLAlerte('alerte-fenetre', 'Le nom retapé n’est pas celui de l’établissement.');
   if (fval(f, 'mdp') === '') return montrerLAlerte('alerte-fenetre', 'Saisissez votre mot de passe.');
   transitionsM1().cedes.push(e.uuid);

@@ -106,7 +106,13 @@ const { chromium } = require('playwright');
     const L = await page.evaluate(() => [...document.querySelectorAll('[data-client]')].map(x => x.dataset.client));
     expect(!L.includes('0655') && L.includes('0641'), 'Marc : liste limitée à son équipe : ' + L.join(','));
     await go('marc', { v: 'dos', d: '0655', t: 'syn' });
-    expect(await page.$('[data-hors-equipe]') !== null, 'Marc : dossier hors de son équipe refusé');
+    /* Un dossier hors de son équipe : « Page introuvable. », la même page qu'un dossier absent (ecrans.md), ni « Accès réservé » ni « Accès refusé ». */
+    const refusDuDossier = () => page.evaluate(() => { const el = document.querySelector('main [data-page]'); return { genre: el ? el.dataset.page : null, html: el ? el.outerHTML : '', main: document.querySelector('main').innerText }; });
+    const horsEquipe = await refusDuDossier();
+    await go('marc', { v: 'dos', d: '9999', t: 'syn' });
+    const absent = await refusDuDossier();
+    expect(horsEquipe.genre === 'introuvable' && /Page introuvable\./.test(horsEquipe.main) && horsEquipe.html === absent.html, 'Marc : dossier hors de son équipe refusé par « Page introuvable. », la même page qu’un dossier absent (' + horsEquipe.genre + ' ; ' + absent.genre + ')');
+    expect(!/Accès réservé|Accès refusé|pas dans votre équipe/.test(horsEquipe.main), 'Marc : dossier hors de son équipe, ni « Accès réservé », ni « Accès refusé », ni « pas dans votre équipe »');
     await go('paul', { v: 'dos', d: '0641', t: 'fiche' });
     expect(await page.$('[data-a="cabfinlien"]') === null && await page.$('[data-a="cabconfier"]') === null, 'Paul : ni Gérer l’équipe ni Mettre fin au lien');
   });

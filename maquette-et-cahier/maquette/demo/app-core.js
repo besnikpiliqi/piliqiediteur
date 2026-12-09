@@ -74,8 +74,16 @@ function load() {
   try { const raw = localStorage.getItem(KEY); if (raw) { const s = JSON.parse(raw); if (s && s.v === VERSION) return relier(s); } } catch (e) { /* stockage indisponible */ }
   return null;
 }
-let saveTimer = null;
-function save() { clearTimeout(saveTimer); saveTimer = setTimeout(() => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* ignoré */ } }, 120); }
+/* L'état S s'écrit dans localStorage à la fin de la tâche qui l'a changé : une microtâche regroupe les appels d'une même
+   tâche, et rien ne reste à écrire quand la page se ferme. Jamais pendant la fermeture (pagehide) : une écriture dans
+   localStorage à ce moment fait perdre au navigateur la session de l'onglet (sessionStorage), d'autant plus souvent
+   qu'elle est grande (S fait plus de 500 000 caractères). */
+let ecritureDeSPrevue = false;
+function save() {
+  if (ecritureDeSPrevue) return;
+  ecritureDeSPrevue = true;
+  queueMicrotask(() => { ecritureDeSPrevue = false; try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* ignoré */ } });
+}
 
 function initState() {
   return relier(extendState({

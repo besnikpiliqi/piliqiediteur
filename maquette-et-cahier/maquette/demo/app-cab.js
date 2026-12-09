@@ -223,7 +223,7 @@ function dosTabsBase(d) {
   return T;
 }
 function cabDos(r) {
-  const d = r.d; if (!DOS[d]) return cabHome();
+  const d = r.d; if (!DOS[d]) return pageIntrouvable();
   const tabs = dosTabs(d); let t = r.t || 'syn';
   if (!tabs.some(x => x.k === t)) t = 'syn';
   const V = { syn: tSyn, pieces: tPieces, banque: tBanque, ecr: tEcr, comptes: tComptes, tva: tTva, ctrl: tCtrl, paie: tPaie, juridique: tJurD, conseil: tConseil, bnc: tBnc, mission: tMission, echanges: tEch };

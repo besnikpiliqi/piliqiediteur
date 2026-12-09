@@ -20,5 +20,6 @@ fs.mkdirSync(SORTIE, { recursive: true });
   await page.evaluate(() => { S.route.hperrin = { v: 'm', g: 'MTR', t: 'caisse' }; render(); });
   await page.screenshot({ path: SORTIE + '/mob-caisse.png', fullPage: true });
   console.log(errs.length ? errs.join('\n') : 'aucune erreur'); await b.close();
-  process.exit(errs.length ? 1 : 0);
+  /* Une page qui déborde, une colonne trop étroite ou une erreur de la page : le test échoue, et run-all.sh le compte. */
+  process.exit(deb || errs.length ? 1 : 0);
 })();

@@ -230,6 +230,99 @@ const { ouvrir, MOT_DE_PASSE } = require('./m1-outils');
     t.expect(refus.every(x => x === 'refusé'), 'L. Fontaine : le serveur refuse les deux gestes sur cet administrateur (' + refus + ')');
   });
 
+  await t.step('« Céder » et « Transmettre la propriété » : chaque condition de la règle, refusée et permise ; un établissement cédé n’a plus ni « Fermer » ni « Rouvrir » (m5, m6)', async () => {
+    /* Chaque condition, une à une, sur des lignes faites par le test : les données fictives n'ont ni société non validée, ni
+       inscription close, ni administrateur dont l'adresse est celle du propriétaire. */
+    const conditions = await page.evaluate(() => {
+      const prop = { role: 'prop', uuid: 'u-prop' }, validee = { validee_le: '2026-01-05T09:00:00.000Z', close_le: null };
+      const admin = { uuid: 'u-adm', role_societe: 'administrateur', statut: 'actif', mot_de_passe_est_l_identifiant: false, email: 'a.dupont@exemple.example' };
+      const T = o => refusDeLaTransmissionM1({ moi: prop, societe: validee, compte: admin, proprietaires: [{ email: 'p.martin@exemple.example' }], motDePasse: 'x', ...o });
+      const C = o => refusDeLaCessionM1({ moi: prop, societe: validee, cede: false, ...o });
+      return {
+        cession: [C({}), C({ moi: { role: 'admin', uuid: 'u' } }), C({ moi: { role: 'adminp', uuid: 'u' } }), C({ societe: { ...validee, validee_le: null } }), C({ societe: null }), C({ cede: true })],
+        transmission: [T({}), T({ moi: { role: 'admin', uuid: 'u-x' } }), T({ societe: { ...validee, close_le: '2027-01-01T00:00:00.000Z' } }), T({ societe: null }), T({ compte: { ...admin, role_societe: 'membre' } }), T({ compte: { ...admin, uuid: 'u-prop' } }),
+          T({ compte: { ...admin, statut: 'suspendu' } }), T({ compte: { ...admin, statut: 'retire' } }), T({ motDePasse: '' }), T({ compte: { ...admin, mot_de_passe_est_l_identifiant: true } }), T({ compte: { ...admin, mot_de_passe_est_l_identifiant: null } }),
+          T({ compte: { ...admin, email: null } }), T({ compte: { ...admin, email: '' } }), T({ proprietaires: [{ email: ' A.Dupont@Exemple.example ' }] }), T({ proprietaires: [{ email: null }, { email: 'p.martin@exemple.example' }] })],
+      };
+    });
+    const [cOk, cAdmin, cAdminP, cNonValidee, cSansSociete, cDeja] = conditions.cession;
+    t.expect(cOk === null, 'Céder : permis au propriétaire d’une société validée, pour un établissement pas encore cédé');
+    t.expect(/Seul le propriétaire/.test(cAdmin) && cAdminP === cAdmin, 'Céder : refusé à un administrateur (' + cAdmin + ')');
+    t.expect(/pas encore validée/.test(cNonValidee) && /fermez-le pour cessation/.test(cNonValidee) && cSansSociete === cNonValidee, 'Céder : refusé tant que la société n’est pas validée, en disant de fermer pour cessation (' + cNonValidee + ')');
+    t.expect(/déjà cédé/.test(cDeja), 'Céder : refusé pour un établissement déjà cédé (' + cDeja + ')');
+    const [tOk, tAdmin, tClose, tSansSociete, tMembre, tSoi, tSuspendu, tRetire, tMdp, tIdent, tIdentNul, tSansEmail, tEmailVide, tAdresse, tAutreAdresse] = conditions.transmission;
+    t.expect(tOk === null && tAutreAdresse === null, 'Transmettre : permis pour un administrateur actif, avec son mot de passe et son adresse, différente de celle du propriétaire');
+    t.expect(/Seul le propriétaire/.test(tAdmin), 'Transmettre : refusé à un autre compte que le propriétaire (' + tAdmin + ')');
+    t.expect(/inscription de votre société est close/.test(tClose) && tSansSociete === tClose, 'Transmettre : refusé quand l’inscription de la société est close (' + tClose + ')');
+    t.expect(/administrateur de la société/.test(tMembre) && tSoi === tMembre, 'Transmettre : refusé à un compte de membre et à soi-même (' + tMembre + ')');
+    t.expect(/administrateur actif/.test(tSuspendu) && tRetire === tSuspendu, 'Transmettre : refusé à un administrateur suspendu ou retiré (' + tSuspendu + ')');
+    t.expect(tMdp === 'Saisissez votre mot de passe.', 'Transmettre : refusé sans le mot de passe du propriétaire');
+    t.expect(/pas encore choisi son propre mot de passe/.test(tIdent) && tIdentNul === tIdent, 'Transmettre : refusé tant que son mot de passe est son identifiant, ou que l’état n’est pas lu (' + tIdent + ')');
+    t.expect(/adresse e-mail/.test(tSansEmail) && tEmailVide === tSansEmail, 'Transmettre : refusé sans adresse e-mail (' + tSansEmail + ')');
+    t.expect(/votre adresse de connexion/.test(tAdresse), 'Transmettre : refusé quand son adresse est celle du propriétaire, à la casse et aux blancs près (' + tAdresse + ')');
+
+    /* Céder, à l'écran : un établissement cédé n'a plus ni « Fermer » ni « Rouvrir ». */
+    await t.aller('cferrand', ETABS);
+    const entreesDe = code => page.evaluate(c => { const carte = [...document.querySelectorAll('.carte-etab')].find(x => x.querySelector('.code-etab').textContent === c); return carte ? [...carte.querySelectorAll('.menu-gestes__geste')].map(b => b.dataset.a).sort() : null; }, code);
+    const gus = await t.uuidDe('GUS'), avantGus = await entreesDe('GUS');
+    t.expect(JSON.stringify(avantGus) === JSON.stringify(['m1ceder', 'm1rouvrir']), 'Gustavia, fermé, pas encore cédé : « Rouvrir » et « Céder » (' + avantGus + ')');
+    await t.clic(`.carte-etab[data-uuid="${gus}"] .menu-gestes__bouton`); await t.clic(`.carte-etab[data-uuid="${gus}"] [data-a="m1ceder"]`);
+    await t.remplir('#f-m1ceder input[name="nom"]', await page.evaluate(u => Lire.parUuid('etablissements', u).nom, gus)); await t.remplir('#f-m1ceder input[name="mdp"]', MOT_DE_PASSE);
+    await t.remettre(); await t.clic('button[form="f-m1ceder"]');
+    t.expect(!(await fenetreOuverte()) && await appels() === '' && /Cession enregistrée/.test(await t.texte(`.carte-etab[data-uuid="${gus}"]`)), 'Gustavia, déjà fermé : la cession est permise, sans le rouvrir');
+    const apresGus = await entreesDe('GUS');
+    t.expect(apresGus !== null && apresGus.length === 0, 'Gustavia cédé : ni « Rouvrir », ni « Fermer », ni « Céder » (' + apresGus + ')');
+    const cedeOuvert = await page.evaluate(() => { const e = Lire.ici('etablissements').find(x => estCedeM1(x) && x.statut === 'actif'); return e ? { uuid: e.uuid, code: e.code, fermer: Autorisations.gestesSurLEtablissement(e.uuid).includes('etablissement.fermer') } : null; });
+    const entreesCede = cedeOuvert === null ? null : await entreesDe(cedeOuvert.code);
+    t.expect(cedeOuvert !== null && cedeOuvert.fermer && entreesCede !== null && !entreesCede.includes('m1fermer') && !entreesCede.includes('m1rouvrir'), 'l’établissement cédé à l’étape d’avant, encore ouvert pour la base (' + (cedeOuvert && cedeOuvert.code) + ') : la garde permet « Fermer », la carte ne le montre pas (' + entreesCede + ')');
+    await t.aller('cferrand', { v: 'soc', t: 'etabs', x: gus });
+    t.expect(!(await t.existe('[data-a="m1rouvrir"], [data-a="m1fermer"], [data-a="m1ceder"]')), 'la fiche de Gustavia : la même chose');
+
+    /* Céder dans une société qui n'est pas validée (la société de la session remplacée par une copie sans validee_le). */
+    await t.aller('cferrand', ETABS);
+    const spm = await page.evaluate(() => Lire.ici('etablissements').find(x => !estCedeM1(x) && x.statut === 'actif').uuid);
+    await t.clic(`.carte-etab[data-uuid="${spm}"] .menu-gestes__bouton`); await t.clic(`.carte-etab[data-uuid="${spm}"] [data-a="m1ceder"]`);
+    await page.evaluate(() => { window.vraieSocieteDeLaSession = societeDeLaSessionM1; societeDeLaSessionM1 = () => ({ ...window.vraieSocieteDeLaSession(), validee_le: null }); });
+    await t.remplir('#f-m1ceder input[name="nom"]', await page.evaluate(u => Lire.parUuid('etablissements', u).nom, spm)); await t.remplir('#f-m1ceder input[name="mdp"]', MOT_DE_PASSE);
+    await t.remettre(); await t.clic('button[form="f-m1ceder"]');
+    t.expect(/pas encore validée/.test(await alerte()) && await fenetreOuverte() && !(await page.evaluate(u => estCedeM1(Lire.parUuid('etablissements', u)), spm)), 'société non validée : la fenêtre ouverte avant refuse la cession dans son alerte, rien n’est cédé (' + await alerte() + ')');
+    await fermerLaFenetre();
+    await page.evaluate(() => render());
+    t.expect(!(await t.existe('.carte-etab [data-a="m1ceder"]')), 'société non validée : « Céder » n’est sur aucune carte');
+    await page.evaluate(() => { societeDeLaSessionM1 = window.vraieSocieteDeLaSession; render(); });
+    t.expect(await t.existe(`.carte-etab[data-uuid="${spm}"] [data-a="m1ceder"]`), 'société validée de nouveau : « Céder » revient');
+
+    /* Transmettre, à l'écran : un administrateur suspendu, un administrateur dont le mot de passe est encore l'identifiant, une inscription close. */
+    await t.aller('shaddad', { v: 'acc' });
+    const fontaine = await t.uuidDuCompte('L. Fontaine'), second = await t.uuidDuCompte('A. Second');
+    const statut = (geste, u) => page.evaluate(async ([g, c]) => (await serveur(g, { compte: c })).ok, [geste, u]);
+    t.expect(await statut('compte.suspendre', fontaine), 'S. Haddad suspend L. Fontaine');
+    await t.aller('shaddad', FICHE(fontaine));
+    t.expect(JSON.stringify(await montres()) === JSON.stringify(['m1adminmod', 'm1adminrole']), 'L. Fontaine suspendue : ni « Transmettre la propriété » (' + (await montres()) + ')');
+    t.expect(await statut('compte.reactiver', fontaine), 'S. Haddad la réactive');
+    await t.aller('shaddad', FICHE(fontaine));
+    t.expect(JSON.stringify(await montres()) === JSON.stringify(GESTES_D_ADMINISTRATEUR), 'L. Fontaine réactivée : « Transmettre la propriété » revient (' + (await montres()) + ')');
+    await t.clic('[data-a="m1transmettre"]');
+    t.expect(await statut('compte.suspendre', fontaine), 'la fenêtre ouverte, L. Fontaine est suspendue');
+    await t.remplir('#f-m1transmettre input[name="mdp"]', MOT_DE_PASSE); await t.remettre(); await t.clic('button[form="f-m1transmettre"]');
+    t.expect(/administrateur actif/.test(await alerte()) && await fenetreOuverte() && await appels() === '', 'la fenêtre ouverte avant la suspension refuse dans son alerte, sans appel (' + await alerte() + ')');
+    await fermerLaFenetre();
+    t.expect(await statut('compte.reactiver', fontaine), 'L. Fontaine est réactivée');
+    await t.aller('shaddad', FICHE(second));
+    t.expect(JSON.stringify(await montres()) === JSON.stringify(GESTES_D_ADMINISTRATEUR) && await page.evaluate(u => Lire.parUuid('users', u).mot_de_passe_est_l_identifiant === true, second), 'A. Second, actif, a encore son identifiant pour mot de passe : le bouton est montré');
+    await t.clic('[data-a="m1transmettre"]'); await t.remplir('#f-m1transmettre input[name="mdp"]', MOT_DE_PASSE); await t.clic('button[form="f-m1transmettre"]');
+    t.expect(/pas encore choisi son propre mot de passe/.test(await alerte()) && await fenetreOuverte(), 'A. Second : refusé tant qu’il n’a pas choisi son mot de passe (' + await alerte() + ')');
+    await fermerLaFenetre();
+    await t.aller('shaddad', FICHE(fontaine));
+    await t.clic('[data-a="m1transmettre"]');
+    await page.evaluate(() => { window.vraieSocieteDeLaSession = societeDeLaSessionM1; societeDeLaSessionM1 = () => ({ ...window.vraieSocieteDeLaSession(), close_le: '2027-12-01T09:00:00.000Z' }); });
+    await t.remplir('#f-m1transmettre input[name="mdp"]', MOT_DE_PASSE); await t.clic('button[form="f-m1transmettre"]');
+    t.expect(/inscription de votre société est close/.test(await alerte()) && await fenetreOuverte(), 'inscription close : refusé (' + await alerte() + ')');
+    await page.evaluate(() => { societeDeLaSessionM1 = window.vraieSocieteDeLaSession; });
+    await t.remettre(); await t.clic('button[form="f-m1transmettre"]');
+    t.expect(!(await fenetreOuverte()) && await appels() === '' && /Un lien a été envoyé/.test(await t.toast()), 'L. Fontaine, active, avec son mot de passe et son adresse : la transmission est acceptée (' + (await t.toast()).slice(0, 60) + ')');
+  });
+
   t.bilan(); await t.fermer();
   process.exit(t.erreurs.length ? 1 : 0);
 })();

@@ -553,12 +553,21 @@ INTERDITS_DE_C7_AUX_ECRANS = (
 )
 
 
+# Ce qu'aucun fichier de demo/ ne fait (C7, quatrième contrôle, défaut 4 de la correction 3) : prendre une partie du
+# dépôt de la base (__base) par un nom calculé, entre crochets (__base['mo' + 'teur']), qu'aucun autre motif de C7 ne
+# verrait ; une partie de __base se nomme toujours en clair (__base.nom).
+INTERDIT_DE_C7_PARTOUT = (re.compile(r'(?<![\w$.])__base\s*(?:\?\.\s*)?\['), '__base[')
+
 # Ce qu'un fichier des gestes (base/gestes.js, base/gestes/*.js) ne nomme jamais (C7, second contrôle) : le moteur,
-# même par __base.moteur(). Un geste lit par la transaction (tx) dans sa cible et son action, et par ses outils (la
-# portée de la session) dans son rejeu, qui ne reçoit pas la transaction ; une lecture du moteur se ferait hors de la
-# transaction et hors de toute portée.
+# même par __base.moteur() ; __base par un nom calculé (__base[…]) ; __base comme une valeur (un alias, une
+# déstructuration, Object.values(__base)…), par où un nom calculé l'atteindrait plus loin. Un geste lit par la
+# transaction (tx) dans sa cible et son action, et par ses outils (la portée de la session) dans son rejeu, qui ne
+# reçoit pas la transaction ; une lecture du moteur se ferait hors de la transaction et hors de toute portée, et une
+# écriture du moteur, même différée, hors de tout geste.
 INTERDITS_DE_C7_AUX_GESTES = (
     (re.compile(r'(?<![\w$])moteur\b'), 'moteur'),
+    INTERDIT_DE_C7_PARTOUT,
+    (re.compile(r'(?<![\w$.])__base\b(?!\s*(?:\.\s*[A-Za-z_$]|\?\.\s*[A-Za-z_$]|\[|\?\.\s*\[))'), '__base comme une valeur'),
 )
 
 
@@ -566,7 +575,8 @@ def c7_lectures_directes(c):
     """Aucun écran ne lit la base sans portée : les app-*.js ne nomment rien de INTERDITS_DE_C7 ni de
     INTERDITS_DE_C7_AUX_ECRANS ; demonstration.js ne nomme rien de INTERDITS_DE_C7 hors de Demonstration.comptes et de
     __piliqi.lire, ses deux seules lectures directes permises ; aucun fichier des gestes ne nomme rien de
-    INTERDITS_DE_C7_AUX_GESTES."""
+    INTERDITS_DE_C7_AUX_GESTES ; aucun autre fichier de demo/ (base/, fictif/, demonstration.js) ne prend une partie de
+    __base par un nom calculé (INTERDIT_DE_C7_PARTOUT)."""
     echecs = []
     fichiers_des_gestes = [c['demo'] / 'base' / 'gestes.js', *sorted((c['demo'] / 'base' / 'gestes').glob('*.js'))]
     for chemin in fichiers_des_gestes:
@@ -595,6 +605,14 @@ def c7_lectures_directes(c):
         for trouve in motif.finditer(propre):
             if not any(debut <= trouve.start() < fin for debut, fin in autorises):
                 echecs.append(f'C7 : demonstration.js:{numero_de_ligne(propre, trouve.start())} nomme « {nom} » hors de Demonstration.comptes et de __piliqi.lire, les deux seules lectures directes permises')
+    motif, nom = INTERDIT_DE_C7_PARTOUT
+    for chemin in sorted(c['demo'].rglob('*.js')):
+        if chemin in fichiers_des_gestes or (chemin.parent == c['demo'] and chemin.name.startswith('app-')):
+            continue
+        propre = sans_commentaires_ni_chaines(lire(chemin))
+        nom_court = chemin.relative_to(c['demo']).as_posix()
+        for trouve in motif.finditer(propre):
+            echecs.append(f'C7 : {nom_court}:{numero_de_ligne(propre, trouve.start())} nomme « {nom} » : une partie de __base se nomme en clair (__base.nom), jamais par un nom calculé, qu\'aucun contrôle ne verrait')
     return echecs
 
 
@@ -672,9 +690,17 @@ MARQUES_D_UN_ECOUTEUR = MARQUES + ('aiguillage(',)
 ECRITURE_DANS_S = re.compile(r'(?<![\w$.])(?:delete\s+)?S(?:\s*\.\s*[A-Za-z_$][\w$]*|\s*\[[^\]]*\])*\s*(?:=(?!=)|\+=|-=|\*=|/=|\+\+|--|\.\s*(?:push|splice|pop|shift|unshift|sort|reverse|fill)\s*\()')
 ECOUTEUR_EN_PROPRIETE = re.compile(r'\.\s*on(?:click|dblclick|change|input|submit|reset|key(?:down|up|press)|pointer[a-z]+|mouse[a-z]+|touch[a-z]+|drag[a-z]*|drop|focus(?:in|out)?|blur|scroll|resize|load|unload|pagehide|pageshow|beforeunload|visibilitychange|message|hashchange|popstate)\s*=(?!=)')
 
-# Un gestionnaire posé en attribut d'une balise d'un gabarit HTML (onsubmit="…", onclick='…') : il échappe à ecouter, donc
-# à toute marque ; seuls les écouteurs de ecouter(cible, événement, gestionnaire marqué) sont permis (M4 de la revue).
-ECOUTEUR_EN_LIGNE = re.compile(r'<[A-Za-z][^<>`]*?\s(on[a-z]{3,})\s*=\s*["\']')
+# Un gestionnaire posé en attribut d'une balise d'un gabarit HTML (onsubmit="…", onclick='…', onsubmit=return…,
+# ONCLICK="…") : il échappe à ecouter, donc à toute marque ; seuls les écouteurs de ecouter(cible, événement,
+# gestionnaire marqué) sont permis (M4 de la revue). La balise : « < », son nom, puis un blanc, « / » ou « > » (une
+# comparaison « i<n) » n'en est pas une) ; ses attributs vont jusqu'au « > » qui la ferme, une expression ${…} du gabarit
+# comprise, même quand elle contient un « > » (m3 de la revue) ; l'attribut on… a sa valeur entre guillemets ou sans
+# guillemets, en minuscules ou en majuscules, comme HTML les accepte.
+ECOUTEUR_EN_LIGNE = re.compile(
+    r'<[a-z][a-z0-9-]*(?=[\s/>])'
+    r'(?:[^<>`$]|\$(?!\{)|\$\{(?:[^{}]|\{[^{}]*\})*\})*?'
+    r'\s(on[a-z]{3,})\s*=\s*(?:["\']|[^\s"\'=<>`]+)',
+    re.IGNORECASE)
 
 
 def sans_commentaires(texte):

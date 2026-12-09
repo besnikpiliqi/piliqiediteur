@@ -109,8 +109,8 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `lignes_de_charge` | SOCIETE | 2 |
 | `pieces_de_charge` | SOCIETE | 3 |
 | `credits_de_tva` | SOCIETE | 4 |
-| `remboursements_credit_tva` | SOCIETE | 5 |
-| `ca3_societe` | SOCIETE | 7 |
+| `remboursements_credit_tva` | SOCIETE | 6 |
+| `ca3_societe` | SOCIETE | 8 |
 | `connexions_bancaires` | SOCIETE | 1 |
 | `comptes_bancaires_societe` | SOCIETE | 0 |
 | `operations_bancaires` | SOCIETE | 3 |
@@ -311,7 +311,7 @@ Les contrôles de cette section sont dans « ## Contrôle de la nuit » du fichi
 
 ## Chaînes
 
-Les contrôles de cette section sont dans « ## Contrôle de la nuit » du fichier de chaque table, sous le commentaire `-- Chaînes` : `enregistrements_fiscaux`, `tetes_registre_fiscal`, `tetes_journal_audit`, `ecritures`, `ecritures_societe`, `ca3_societe`, `suspensions_societe`.
+Les contrôles de cette section sont dans « ## Contrôle de la nuit » du fichier de chaque table, sous le commentaire `-- Chaînes` : `enregistrements_fiscaux`, `tetes_registre_fiscal`, `tetes_journal_audit`, `ecritures`, `ecritures_societe`, `ca3_societe`, `remboursements_credit_tva`, `suspensions_societe`.
 
 ## Lien et pont
 

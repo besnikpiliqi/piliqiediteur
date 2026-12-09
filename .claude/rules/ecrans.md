@@ -1,6 +1,6 @@
 ---
 paths:
-  - "app/Filament/**"
+  - "resources/js/**"
   - "resources/views/**"
   - "resources/css/**"
   - "public/css/**"
@@ -47,7 +47,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - elle est annoncée aux lecteurs d'écran, et avec « réduire les animations » rien ne glisse.
   - Aucune page ne charge rien d'un autre site (la police Inter est servie par PILIQI).
   - Aucun formulaire ne part vers un autre site, et aucune page n'élargit `form-action` dans sa politique de contenu ; les seuls sites permis sont ceux des services extérieurs que l'éditeur a acceptés (`outillage.md`), inscrits ici un par un à leur acceptation : aucun aujourd'hui.
-  - Aucun écran n'utilise une classe de style absente de la feuille de Filament ou de nos feuilles de public/css/app (un test le contrôle) : un écran se dessine comme son modèle choisi. Les feuilles de style sont écrites à la main et enregistrées comme ressources de Filament, sans outil Node.
+  - Aucun écran n'utilise une classe de style absente de nos feuilles de style (un test le contrôle) : un écran se dessine comme son modèle choisi. Les feuilles de style sont écrites à la main.
   - Le gris des écrans est le gris « Gray » de la maquette, avec le même contrôle du contraste AA.
   - Chaque écran, chaque fenêtre, chaque menu déroulant ouvert, chaque carte et chaque pastille se lit aussi bien en mode clair qu'en mode sombre : aucun texte de la couleur de son fond, contraste AA (4,5:1 pour le texte, 3:1 pour les grands textes et les bordures utiles), et un test en navigateur le contrôle sur chaque page de chaque panneau, dans les deux modes.
   - Tout se fait au clavier ; les montants s'alignent à droite, en chiffres de largeur fixe ; chaque état a une couleur et un mot ; tout geste irréversible se confirme ; les écrans visent le niveau AA du WCAG 2.1. Le niveau AA (contraste, clavier, étiquettes) se contrôle dans les tests en navigateur, sans autre outil Node que Playwright.

@@ -1,7 +1,7 @@
 ---
 paths:
   - "app/Domain/Cabinets/**"
-  - "app/Filament/Cabinet/**"
+  - "resources/js/Pages/Cabinet/**"
   - "tests/Feature/Cabinets/**"
   - "**/*{Cabinet,ExpertComptable,Comptable,Ordre,Invitation,Rattachement,Dossier,Qualite,Vigilance,Signataire}*"
   - "**/*{Cabinet,ExpertComptable,Comptable,Ordre,Invitation,Rattachement,Dossier,Qualite,Vigilance,Signataire}*/**"

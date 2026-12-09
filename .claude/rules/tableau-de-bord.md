@@ -1,6 +1,6 @@
 ---
 paths:
-  - "app/Filament/**/Widgets/**"
+  - "resources/js/**/Graphiques/**"
   - "**/*{TableauDeBord,Dashboard,Graphique,Widget,AFaire,ASurveiller,ChiffresCles,Vendeur}*"
   - "**/*{TableauDeBord,Dashboard,Graphique,Widget,AFaire,ASurveiller,ChiffresCles,Vendeur}*/**"
 ---
@@ -51,4 +51,5 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Les graphiques se montrent au propriétaire (espace de la société et panneau de chaque établissement), à l'administrateur et au responsable à qui il coche la case, jamais à un vendeur, à un observateur, à un compte d'un cabinet ni à l'expert-comptable déclaré, qui ne voient pas non plus les chiffres clés de leur client (voir « Cabinets d'expertise comptable ») ; un graphique ne compte que les établissements où la personne voit tous ses documents, une phrase grise dit les autres sans les nommer.
   - Le graphique de la TVA, comme son chiffre clé, ne se montre qu'au propriétaire et à l'administrateur de tous les établissements ; sa TVA est celle que donne `TvaDeLaPeriode` (voir « TVA exigible et régimes de TVA ») : les livraisons de biens au mois de leur livraison, les services au mois de leurs encaissements, sauf sous l'option pour les débits, une période déclarée au montant de sa CA3 déposée.
   - Les montants sont ceux des documents émis ou validés, en centimes, chaque opération dans le jour, le mois et l'année de son établissement ; les graphiques et les chiffres clés les lisent dans les tables de totaux, pour la seule période affichée, jamais en relisant tous les documents (voir « Développement », « Vitesse »).
+  - À l'ouverture, le navigateur reçoit en une seule lecture les totaux de tout ce que les graphiques proposent sans changer d'écran : chaque graphique qu'on peut ajouter, chaque période du menu, la comparaison avec l'année précédente, chaque établissement du filtre et le détail d'une barre ; cliquer sur une barre, changer le type, la période, l'établissement ou la comparaison, « Voir les chiffres », monter, descendre, retirer ou ajouter une carte se fait dans le navigateur, sans appel au serveur ; les préférences retenues s'enregistrent en arrière-plan, sans que l'écran les attende (décision de l'éditeur du 09/12/2026).
   - Les graphiques affichés, leur ordre, leur type et les filtres se retiennent en base, par compte et par écran (espace de la société, panneau des établissements), dans la société du compte ; une valeur inconnue est refusée, ou reprend le défaut quand elle se lit en base.

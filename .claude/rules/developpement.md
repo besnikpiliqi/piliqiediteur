@@ -30,6 +30,18 @@ Ces règles ont la priorité du protocole de rigueur.
 - La vérification de l'isolation de toute la base (`php artisan app:verifier-isolation`), par Laravel et par SQL, reste : chaque lot qui crée ou change une table la tient à jour ; elle tourne chaque nuit, en production comme en développement, et prévient l'éditeur au moindre problème.
 - Types : un type se donne par le PHPDoc de la méthode, de la propriété ou de la constante (`@param`, `@return`, formes de tableau, `@phpstan-type` sur la classe), ou se vérifie dans le code (`instanceof`, `is_string`, une exception) ; une variable locale initialisée à `[]` n'a pas besoin de commentaire, PHPStan déduit son type de ce qu'on y met. Avant l'envoi, Larastan se lance (point 3) ; `php tests/Qualite/qualite.php seuils` est laissé à la CI.
 
+## Écrans et données dans le navigateur (décision de l'éditeur du 09/12/2026)
+
+- Les écrans s'écrivent en Vue, servis par Laravel avec Inertia ; Filament n'est plus utilisé.
+- Le navigateur garde une copie des données de travail de la personne connectée, pour que chaque écran réponde aussitôt :
+  - elle ne contient que ce que la personne a le droit de voir, filtré par le serveur avec les mêmes règles que tout écran (société, établissements de sa portée, autorisations, colonnes permises, lectures de `isolation-et-lectures.md`) : toute la société pour le propriétaire, son établissement pour un responsable, et ainsi de suite ;
+  - jamais toute l'histoire : la période de travail (le catalogue, les clients, les documents récents, la caisse du jour, les totaux des graphiques) ; l'ancien se lit au serveur, à la demande, pour la seule période demandée ;
+  - les nouveautés arrivent en arrière-plan (Laravel Reverb), sur un canal privé de la personne, autorisé par le serveur, qui ne porte que ce qu'elle peut voir ; seule la partie de l'écran concernée se met à jour, sans recharger ;
+  - elle vit en mémoire, jamais sur le disque, hors le catalogue, qui n'a aucune donnée personnelle ; elle s'efface à la déconnexion, à la fin de la session et dès qu'un droit est retiré ;
+  - des tests prouvent, rôle par rôle, que ce qui est envoyé et poussé ne contient rien de plus que ce que la personne peut voir.
+- Tout geste qui ne change que l'affichage (graphique, tri, filtre, onglet, recherche dans la copie) se fait dans le navigateur, sans appel au serveur (protocole, point 8).
+- Toute écriture (vente, facture, avoir, paiement, clôture, achat, stock, TVA, réglage, compte) passe par le serveur, qui contrôle tout et enregistre en base : le navigateur n'est jamais cru. Un montant montré avant l'enregistrement (le total de la caisse en cours) se recalcule au serveur, qui seul l'enregistre, et les deux calculs sont prouvés identiques par les mêmes cas de tests.
+
 ## Vitesse (décision de l'éditeur du 09/12/2026)
 
 - Chaque geste de PILIQI est très rapide : aucun écran ne lit plus que ce qu'il montre.

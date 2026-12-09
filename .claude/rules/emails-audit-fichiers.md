@@ -19,6 +19,8 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Le PDF d'une facture d'un établissement de Saint-Martin envoyé par e-mail porte « Copie » : l'original est la facture papier (voir « Documents de vente »).
   - Les e-mails du cabinet suivent les mêmes plafonds : au plus 60 e-mails par heure et par compte du cabinet, 200 par heure et par cabinet, une relance par jour et par question.
   - L'adresse de collecte d'un dossier et la réception des e-mails viennent dans un lot à part, leur service soumis à l'éditeur (`outillage.md`).
+  - Les e-mails se vérifient aussi sur une vraie boîte de test (Mailtrap, décision du 01/11/2026), qui prouve qu'ils partent vraiment, sans aucun identifiant dans le dépôt, les notes ni la conversation.
+  - Ces envois réels se font de temps en temps, pas à chaque fois, pour ne pas perdre de temps.
 
 - Journal d'audit : les opérations importantes (factures, paiements, autorisations, liens avec un cabinet, procédures, réglages de la société et paramètres des établissements, leurs activités et la case « Je vends moi-même ici » du propriétaire compris) s'inscrivent au journal d'audit de la société.
   - Il est en ajout seul, chaîné par établissement et par société et protégé contre toute modification, consultable par le propriétaire seul.

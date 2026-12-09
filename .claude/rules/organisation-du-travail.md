@@ -1,0 +1,54 @@
+---
+paths:
+  - ".claude/feuille-de-route.md"
+  - ".github/**"
+  - "notes/**"
+---
+# Organisation du travail
+
+Décisions de l'éditeur sur la façon de mener le projet : ce fichier se lit en entier au début de chaque session et de chaque lot (`CLAUDE.md`, « Où sont les règles ») ; une nouvelle décision de ce thème s'ajoute ici, courte et claire, sans la discussion qui l'a amenée.
+
+## Détail des points 3, 8 et 9 du protocole de rigueur
+
+Ces règles ont la priorité du protocole de rigueur.
+
+- Avant le commit, seuls Pint (`vendor/bin/pint --dirty --format agent`) et Larastan (`vendor/bin/phpstan analyse --no-progress --memory-limit=3G`) se lancent.
+- Chaque lot relit la CI de la tête poussée (toutes ses courses) à son début et avant son commit ; rouge à cause du code de PILIQI, il corrige la cause de chaque échec d'après le rapport de la CI (jamais un test affaibli, sauté ni supprimé), dans un commit à part, « Réparation de la CI rouge de <commit> », envoyé avec le lot.
+- Avant la mise en production, l'échec de la tâche « Audit des dépendances » ne se répare pas et ne bloque rien : le compte rendu le signale en une ligne.
+- Psalm au niveau 1, la couverture et les tests de mutation passent une seule fois, à l'étape 15.
+- Quand un geste demande une action sur le poste de l'éditeur (`git pull`, une commande), Claude demande la sortie de `git log -1 --format=%h` avant de conclure que cela marche.
+- Modèles des agents (paramètres `model` et `effort` de chaque agent) : planification et architecture de chaque nouveau travail, de A à Z : Opus 5.5, xhigh ; développement : Sonnet 5.5, high ; revue indépendante : Opus 5.5, xhigh ; corrections simples : Sonnet 5.5, high ; corrections critiques (argent, TVA, caisse sécurisée, isolation) : Opus 5.5, xhigh ; relecteur TVA et caisse, relecteur sécurité de l'isolation et second contrôle après la correction d'une faille : Opus 5.5, xhigh ; tout le reste : Sonnet 5.5, high.
+- Le plan couvre tout, de la façon la plus performante, assez précis pour que Sonnet le code sans erreur, et strict sur l'isolation de chaque donnée et de chaque saisie.
+- Démonstrations (montrer PILIQI qui tourne) : seulement à la demande de l'éditeur.
+- Ultracode et l'outil Workflow : désactivés.
+
+## Lots
+
+- Claude fait mieux que ce qui lui est demandé, parfaitement, et dit à l'éditeur quand il se trompe, en droit comme en technique.
+- Un ordre d'arrêt de l'éditeur tient jusqu'à son ordre de reprise : aucun lot, aucun agent ni aucune course ne se relance entre les deux.
+- Le travail d'une autre session s'annule par `git revert`, jamais par une poussée forcée.
+- Avant de dire qu'une fonctionnalité est finie, Claude répond à ces treize questions, que posent aussi les relectures adversariales : à quelle société ou à quel établissement appartient-elle ? ses données sont-elles isolées ? un compte d'une autre société ou d'un autre établissement pourrait-il y accéder ? les autorisations sont-elles vérifiées ? les données sensibles sont-elles protégées ? faut-il une transaction ? y a-t-il un risque de concurrence ? les index suffisent-ils ? faut-il une file d'attente ? faut-il une ligne au journal d'audit ? faut-il une API ? les tests couvrent-ils plusieurs sociétés et plusieurs établissements ? cette architecture pourra-t-elle évoluer ?
+- Une explication ne remplace jamais un test : Claude cherche le chemin testable (concurrence sous PostgreSQL, appel direct de l'action, faux service) et n'écrit jamais « difficile à tester » à la place d'un test.
+- Un défaut se corrige à sa source, pour toujours et partout où il existe (tous les calculs, toutes les pages, tous les clients), et le compte rendu dit où.
+- Un lot fait le moins de commits possible : en général un commit pour son travail, puis celui de la correction des relectures s'il y a des défauts ; un commit de plus seulement quand une règle l'exige : un défaut réel trouvé en route (commit à part, avec son test), la réparation d'une CI rouge (protocole, point 3), un ordre imposé par le cahier du lot, ou un diff trop gros pour être relu d'un bloc.
+- Les archives d'audits externes que remet l'éditeur se lisent en entier ; chaque constat se vérifie sur le code, et chaque constat encore présent se corrige.
+- Après chaque lot, un agent neuf relit à froid la note de reprise, pour y trouver ce qui manque ou ce qui est faux.
+
+## Questions et décisions de droit
+
+- Règles légales et réglementaires : chaque point reçoit une décision de Claude, que PILIQI applique sans attendre.
+  - La décision s'écrit dans l'onglet « À faire vérifier par un professionnel » du document de pilotage.
+  - Aucun code, écran, mention ni règle n'attend l'avis d'un expert-comptable ou d'un professionnel.
+  - Une réponse d'un professionnel écrite dans cet onglet, même après la mise en production, prime et se reporte dans le code.
+- Une question à l'éditeur n'emploie aucune formulation ambiguë : elle nomme la situation exacte qu'elle vise (un compte créé mais jamais activé n'est pas un compte qui ne s'est jamais connecté).
+
+## Notes de pilotage, reprise et sauvegardes
+
+- Les notes de pilotage (reprise, décisions datées de l'éditeur, cahiers des lots, installation de la machine) sont sur la branche `claude/pilotage-reprise`, dossier `notes/`, hors du code : une session lit d'abord `notes/REPRISE-2026-11-23.md`, puis seulement le dossier ou le cahier du lot en cours (`git show origin/claude/pilotage-reprise:notes/<chemin>`), jamais tout le dossier.
+- Rien ne reste seulement sur la machine : à la fin de chaque tour, après chaque cahier, chaque étape d'un lot et chaque décision de l'éditeur, et au moins toutes les heures pendant qu'un lot tourne, `notes/installation/sauvegarder.sh` pousse tout le dossier des notes, sans liste, et le travail en cours de chaque copie de travail `lot/<nom>`, non commité compris, sur `claude/sauvegarde-<nom>` (« [skip ci] »), supprimée quand le lot est fusionné.
+- La note de reprise dit, pour chaque lot en cours, sa branche de sauvegarde et son étape, avec les lots en attente et les questions à l'éditeur ; chaque reprise compare la note aux branches de GitHub et dit aussitôt ce qui manque.
+
+## Comptes rendus
+
+- Chaque compte rendu d'un lot poussé, et chaque message qui annonce un changement que l'éditeur peut essayer, se termine par « À faire sur votre PC » : les commandes dans l'ordre et chaque réglage du fichier `.env` à ajouter, changer ou retirer (son nom, sa valeur quand elle n'est pas secrète, sinon où l'obtenir ; jamais une valeur secrète dans la conversation, le dépôt ou les notes), ou « rien ».
+  - Tant que le code n'a pas commencé, un changement de la maquette, republié au même lien, n'y demande « rien ».

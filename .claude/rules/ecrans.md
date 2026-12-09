@@ -22,7 +22,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
 
 - Écrans : une erreur métier s'affiche partout en alerte claire, en français, qui dit pourquoi le geste est refusé, jamais en erreur technique.
   - Le champ en cours de frappe n'est jamais réécrit ; les champs voisins se calculent en direct.
-  - Un geste d'écran qui ne change que l'affichage de données déjà présentes dans la page (choisir un mois, déplier, replier, ouvrir « Voir les chiffres ») n'appelle jamais le serveur ni la base : la page contient déjà ce qu'il montre.
+  - Un geste d'écran qui ne change que l'affichage de données déjà présentes dans la page (choisir un mois, déplier, replier, ouvrir « Voir les chiffres ») n'appelle jamais le serveur ni la base : la page contient déjà ce qu'il montre. Un test en navigateur compte les requêtes réseau pendant ce geste (zéro attendu) ; tout geste qui appelle le serveur change des données retenues, et le compte rendu du lot le dit (protocole de rigueur, point 8, même priorité).
   - Un geste qui change une préférence retenue en base sans changer ce que la page contient (le type d'un graphique, « Monter », « Descendre », la croix, « Classer par », le menu « Afficher : » de la carte « Écart des prix d'achat ») change l'écran aussitôt, sans attendre le serveur, qui le retient ensuite en arrière-plan sans redessiner ni recalculer la page ; si cet enregistrement échoue, l'écran revient à ce qui était enregistré avec une alerte claire.
   - Seuls les gestes qui changent ce que la page contient (période, établissement, comparaison, graphique ajouté) attendent le serveur.
   - Afficher un écran ou proposer un geste n'écrit jamais : les gardes lisent la base sans pouvoir y écrire, et une écriture y est une erreur technique.

@@ -30,6 +30,16 @@ Ces règles ont la priorité du protocole de rigueur.
 - La vérification de l'isolation de toute la base (`php artisan app:verifier-isolation`), par Laravel et par SQL, reste : chaque lot qui crée ou change une table la tient à jour ; elle tourne chaque nuit, en production comme en développement, et prévient l'éditeur au moindre problème.
 - Types : un type se donne par le PHPDoc de la méthode, de la propriété ou de la constante (`@param`, `@return`, formes de tableau, `@phpstan-type` sur la classe), ou se vérifie dans le code (`instanceof`, `is_string`, une exception) ; une variable locale initialisée à `[]` n'a pas besoin de commentaire, PHPStan déduit son type de ce qu'on y met. Avant l'envoi, Larastan se lance (point 3) ; `php tests/Qualite/qualite.php seuils` est laissé à la CI.
 
+## Vitesse (décision de l'éditeur du 09/12/2026)
+
+- Chaque geste de PILIQI est très rapide : aucun écran ne lit plus que ce qu'il montre.
+  - Aucune lecture ne charge toutes les lignes d'une table ni toute l'histoire d'une société : une liste se lit par pages, triée et filtrée par la base avec ses index ; une recherche, par un index ; un historique, pour la seule période demandée (l'année, le mois, le jour).
+  - Graphiques, chiffres clés et résumés lisent des tables de totaux, jamais tous les documents : des totaux en centimes entiers, par établissement et par jour, et par ce que chaque graphique sépare (taux, mode de paiement, produit, client, fournisseur…), écrits par la base dans la même transaction que l'opération qui les change, depuis les montants enregistrés, sans jamais recalculer une TVA ; un graphique d'une année additionne les totaux de ses jours, mois par mois, et une période déclarée reprend sa CA3.
+  - Les clôtures (ticket Z, clôtures du mois et de l'exercice) gardent leurs propres totaux ; une table de totaux ne les remplace jamais et ne sert qu'à l'affichage.
+  - Chaque table de totaux est une table d'établissement (`BelongsToEtablissement`, clés composées) ; la vue de la société n'additionne que les établissements où la personne voit tous les documents.
+  - La vérification d'intégrité de chaque nuit compare chaque total à ses documents ; un écart prévient l'éditeur.
+  - Le plan de chaque module dit les index de ses listes et de ses recherches, et ses tables de totaux (décision de Claude pour leur forme).
+
 ## Sécurité
 
 - Principes de sécurité (décision du 02/10/2026), que suivent chaque lot et chaque relecture de sécurité :

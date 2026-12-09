@@ -1376,3 +1376,279 @@ Fichiers changés dans cette partie :
 - `cahier/2` : `0-index.md`, `ca3_societe.md`, `suspensions_societe.md`, `travaux_inventaire.md` et `travaux_inventaire_societe.md` ;
 - trois fichiers régénérés : `schema.js`, `piliqi-demo.html` et `piliqi-demo-publique.html` ;
 - hors de la copie : `rp6.md` et ce rapport.
+
+## 9. Correction 4b du plan comptable
+
+Consigne : `/tmp/claude-0/s/776445562285/scratchpad/modules-etapes/consigne-correction-4b.md`. Elle reporte dans la copie les règles que le coordinateur a écrites dans le dépôt principal (commits `7ea68524` et `82287542`).
+
+J'ai travaillé dans la même copie, sur `05723d18`, sans commit ni push. `CLAUDE.md`, `.claude/` et `stash@{0}` n'ont pas été touchés ; le stash est toujours là (`stash@{0}: On travail-modules-etapes: travail-modules-etapes`). Aucun test PHP n'a été lancé.
+
+Chaque changement est fait par un script gardé, qui vérifie que chaque texte remplacé existe une fois et une seule : `/tmp/claude-0/s/776445562285/scratchpad/modules-etapes/outils-4b/` (`e1_cahier2.py` à `e9_comptes.py`). Les fichiers d'avant sont gardés dans `/tmp/claude-0/s/776445562285/scratchpad/modules-etapes/avant-4b/`.
+
+Les numéros de ligne de cette partie sont ceux des fichiers tels qu'ils sont maintenant. « Le plan » est `PLAN-BASE-DANS-LE-NAVIGATEUR.md`.
+
+### 9.1 (a) Reprise après la levée d'une suspension
+
+« PILIQI reprend au mois en cours » a disparu de toute la copie et de `rp6.md` (recherche en 9.11). La règle réécrite dit maintenant ceci, partout où l'ancienne idée était :
+- après la levée, chaque période qui n'a dans PILIQI ni CA3 déposée, ni note, ni copie se prépare de nouveau comme avant la suspension ;
+- si la société l'a déjà déclarée hors de PILIQI, elle la note, même avec un cabinet lié, pour une période finie avant la levée ;
+- une transmission rejetée ne compte pas comme une CA3 déposée ;
+- tant qu'une période finie avant la levée n'est ni déclarée ni notée, la TVA des périodes qui la suivent est une estimation sans crédit reporté, et l'exercice qui la couvre ne se clôture pas.
+
+Où :
+- `cahier/2` :
+  - `ca3_societe.md` : ligne 90 ;
+  - `suspensions_societe.md` : ligne 46.
+- Le plan :
+  - module 10, ligne 2093 : le geste `ca3.noter` ;
+  - module 10, ligne 2139 : les tests de la reprise ;
+  - module 11 : clôture (ligne 2393), test de la clôture (ligne 2511) ;
+  - module 17, ligne 3052 : nouvelle puce « suspension et levée » sur les gestes du dossier (préparation, valeur, envoi au client, accord, télétransmission) ;
+  - module 17, ligne 3087 : tests de la reprise ;
+  - module 24 : ligne 3642 (« la réactivation reprend au mois en cours » retirée, nouvelle phrase « Après la levée »), ligne 3662 (tests), ligne 4161 (tableau) ;
+  - partie 5, ligne 3898 : le texte de QE25 dans « Questions retirées ».
+- `cahier/5` :
+  - L35, ligne 1528 : la note après la levée ;
+  - L60, ligne 2130 : la reprise côté cabinet et ses tests ;
+  - L64, ligne 2175 : le blocage de la clôture et son test ;
+  - L83, ligne 2492 : « la réactivation reprend au mois en cours » retirée ;
+  - L83, ligne 2493 : la nouvelle règle ;
+  - L83, ligne 2499 : les tests.
+- `rp6.md` : ligne 89.
+
+Tests écrits, avec les bornes des deux côtés. Exemple : une société au mensuel, suspendue le 15/03 et réactivée le 20/05.
+- Le 19/05, la préparation, la valeur, l'envoi, l'accord et la télétransmission de mars sont chacun refusés. Le 20/05, mars, finie avant la levée et sans CA3, se prépare, s'envoie, s'accorde et se télétransmet : permis, et sa copie arrive à l'accusé (plan, ligne 3087 ; `cahier/5`, L60 et L83).
+- Mars déjà copiée : préparation refusée. Mars déjà notée par la société : préparation, envoi et télétransmission refusés, une fois écrite la lecture proposée en 9.10, point 2.
+- Une transmission rejetée : préparation de nouveau permise, et note de la société permise (plan, lignes 2139 et 3087).
+- Pendant la suspension, tout est refusé, même pour une période antérieure (plan, ligne 3052).
+- La chaîne du crédit et l'estimation (plan, lignes 2139 et 3087 ; `cahier/5`, ligne 2499).
+- La clôture : refusée tant qu'une période finie avant la levée n'a pas de CA3, permise après sa note ou sa copie, refusée encore après une transmission rejetée (plan, ligne 2511 ; `cahier/5`, ligne 2175).
+
+**Lecture de la chaîne du crédit.** J'ai pris la lecture littérale de la règle : tant qu'une période finie avant la levée n'est ni déclarée ni notée, chaque période qui la suit et qui n'a pas encore sa CA3 est une estimation sans crédit reporté. Une période déjà déclarée garde le montant de sa déclaration. Une fois chaque période finie avant la levée déclarée ou notée, la ligne 22 suit de nouveau la ligne 27 de la déclaration déposée juste avant.
+
+Ma première version faisait repartir la chaîne dès qu'une période suivante avait sa CA3. Je l'ai retirée, sur le conseil du relecteur : elle ne suit pas le texte. Elle reste en 9.10, point 1.
+
+Deux tests changent pour cette raison (règle réécrite) :
+- plan, module 10, ligne 2139. Avant : « avril noté avec 1 200 € de ligne 27, mai reporte 1 200 € », avec mars non noté. Maintenant : mars toujours ni déclaré ni noté, mai reste une estimation sans crédit reporté ; mars noté ensuite, mai reporte 1 200 €. Le même test change dans `cahier/5`, L83, ligne 2499 ;
+- plan, module 10, ligne 2139. Avril copié avec 800 € de ligne 27 : avril garde le montant de sa CA3, et mai reste une estimation tant que mars n'est ni déclaré ni noté ; mars noté ensuite, mai reporte 800 €.
+
+### 9.2 (b) Décision sur un remboursement demandé
+
+`cahier/2`, `remboursements_credit_tva.md` :
+- ligne 27 : `etat` passe en `varchar(20)`. Ses quatre valeurs sont demandee, accordee, accordee_en_partie et refusee ;
+- lignes 30 à 37 : la décision. Ses colonnes sont `montant_verse`, `montant_impute`, `compte_dette_imputee` (`444`, `44551` ou `447`), `montant_refuse_forme`, `montant_refuse_fond`, `decision_par`, `decision_par_nom` et `decision_comme`. La date était déjà `decidee_le` ;
+- ligne 52 : la clé composée `(societe_id, decision_par) → users (societe_id, id)` ;
+- lignes 57 à 63 : les contrôles :
+  - `etat_connu` ;
+  - `decision_complete` : rien avant la décision, tout à la décision ;
+  - `decision_egale_a_la_demande` : chaque part est positive ou nulle, et leur somme est égale au montant demandé ;
+  - `etat_de_sa_decision` ;
+  - `dette_imputee` ;
+  - `decision_par_connu` ;
+- ligne 69 et ligne 72 : le déclencheur nommé `remboursements_credit_tva_decision_une_seule_fois`. Il refuse quatre choses :
+  - un changement de la demande ;
+  - une seconde décision ;
+  - une décision datée avant la demande ou après le jour de la note ;
+  - une décision dans une société suspendue, résiliée, révoquée ou close ;
+- ligne 73 : le retour sur la ligne 22 et les écritures ;
+- lignes 84 et 85 : le contrôle de la nuit du compte cité.
+
+Qui note la décision : le propriétaire, ou l'expert-comptable déclaré qui voit la TVA de la société. Le geste demande la double authentification et un jeton, et s'inscrit au journal d'audit de la société (plan, ligne 2095 : `remboursement_credit_tva.noter_decision`, qui remplace `noter_recu`). Le cabinet lié ne la note pas, ce qui évite une clé simple vers `users` (écart en 9.9). L'isolation est celle du reste de la table : une clé composée par société, lue et écrite dans la société seule.
+
+Le retour sur la ligne 22 : la part refusée en la forme revient sur la ligne 22 de la première déclaration de la société (note ou copie de `ca3_societe`) dont la date de dépôt est **postérieure** à la date de la décision, une seule fois. La part refusée au fond ne revient jamais.
+
+Écritures. Le plan les écrit au module 11 : lignes 2302 (comptes), 2339 (ligne « Décision » du tableau), 2375 (cas 17 sexies) et 2396 (balance). `cahier/5` les écrit en L60, ligne 2130, et `rp6.md` à la ligne 66 :
+- liquidation : déjà faite (`44583` débit, `44567` crédit de la ligne 26) ;
+- versement reçu : `512…` débit, `44583` crédit, par l'opération bancaire affectée ;
+- refus en la forme : `44567` débit, `44583` crédit ;
+- refus au fond : `6352` « Taxe sur le chiffre d'affaires non récupérables » débit, `44583` crédit. Ce compte est cherché dans `/tmp/claude-0/s/776445562285/scratchpad/pcg2026.txt` : page 144, lignes 7348 à 7354, sous `635` « Autres impôts, taxes et versements assimilés (administrations des impôts) ». C'est une proposition (9.10, point 3) ;
+- part imputée : le compte de la dette réglée débit (`444`, `44551` ou `447`), `44583` crédit.
+
+Cas 17 sexies (plan, ligne 2375) : une décision du 15/03 sur 1 000,00 €, demandés le 12/02 par la CA3 de janvier (période 2026-01). La date de la demande est maintenant écrite dans le cas et dans les tests, pour que les dates de février (14/03, 15/03, 16/03) ne se lisent pas comme celles de la demande.
+- Les parts : 400,00 versés, 200,00 imputés sur `44551`, 300,00 refusés en la forme et 100,00 au fond.
+- L'écriture : `44551` D 200,00, `44567` D 300,00, `6352` D 100,00, `44583` C 600,00.
+- Le virement du 22/03 : `512101` D 400,00, `44583` C 400,00.
+
+Tests (plan, ligne 2140 ; `cahier/5`, L35, ligne 1529) :
+- chaque décision : versée en entier, en partie, refusée en entier en la forme, refusée en entier au fond ;
+- les montants des deux côtés de l'égalité : une somme de 999,99 € ou de 1 000,01 € est refusée, de 1 000,00 € permise ;
+- une part négative, un état qui ne suit pas ses montants, un compte de dette faux : refusés ;
+- les dates : la veille de la demande refusée, le jour de la demande permis ; le lendemain du jour de la note refusé, le jour même permis ;
+- le retour sur la ligne 22, avec une demande du 12/02 (CA3 de janvier) et une décision du 15/03 :
+  - la CA3 de février déposée le 14/03 ou le 15/03 ne porte pas les 300 € ; déposée le 16/03, elle les porte ;
+  - février déposée le 15/03 : la CA3 de mars, déposée le 18/04, les porte, une seule fois ; celle d'avril ne les porte plus ;
+- une demande de 500 € sous le seuil de 760 €, refusée en la forme : elle revient de même ;
+- le refus au fond ne revient jamais ;
+- une décision notée tard (datée du 15/03, notée le 20/04, après la note de mars) : les 300 € reviennent sur la ligne 22 de mars (9.10, point 4) ;
+- une autre société : sa demande est introuvable, et un `decision_par` d'une autre société est refusé en base (clé composée) ;
+- la concurrence : deux décisions de la même demande, une seule passe.
+
+Écritures testées : cas 17 sexies, et une part imputée sur `444` puis sur `447` (plan, ligne 2511 ; `cahier/5`, L60, ligne 2130). Balance : `44583` égal au reste après la décision, sans le virement (400,00 €), est permis ; à 1 000,00 €, il est refusé (plan, ligne 2509).
+
+Sources citées :
+- notice 3310-CA3, ligne 22 ;
+- CGI, ann. II, art. 242-0 E ;
+- impots.gouv.fr, « Quelles sont les suites d'une demande de remboursement de crédit de TVA ? » (le rejet sous le seuil de 760 €).
+
+### 9.3 (c) Date de création lue au répertoire Sirene, et bornes de la dernière CA12
+
+- `cahier/2`, `societes.md`, ligne 30 : la colonne `date_creation date`, nulle quand le répertoire n'en donne pas. Seules l'inscription et la revérification l'écrivent. « Ce qui change » (ligne 8) et « État » (ligne 15) le disent, ainsi que `0-index.md`, ligne 69. La base ne peut pas savoir quel geste écrit, donc seuls les gestes protègent la colonne (9.9).
+- `ca3_societe.md` :
+  - ligne 62 : `ca3_societe_derniere_ca12` borne seulement la CA12 à 2026, au début comme à la fin ;
+  - ligne 77 : `ca3_societe_declaration_de_son_regime` lit `societes.date_creation`, ou le 01/01/2026 sans date de création, et la veille du régime qui suit quand il prend effet en 2026.
+- Plan :
+  - ligne 582 : `Services.insee.unite` rend la date de création ;
+  - module 1, ligne 1055 : le nettoyage de `societes` et le factice des tests (une clé `date_creation` par SIREN, absente pour l'un d'eux) ;
+  - module 2 : le geste (ligne 1277) et son test (ligne 1307) ;
+  - module 10, ligne 2138 : les bornes de la CA12.
+- `cahier/5`, L09 : la lecture au répertoire (ligne 635) et son test (ligne 648) ; L35, ligne 1528 : les bornes de la CA12.
+
+Tests demandés, tous écrits (plan, ligne 2138 ; `cahier/5`, ligne 1528) :
+- une société ancienne, dont le premier exercice dans PILIQI s'ouvre le 15/03/2026 : la CA12 du 01/01/2026 est permise, celle du 15/03/2026 refusée ;
+- une société créée le 15/03/2026 : la CA12 du 15/03 est permise, celles du 14/03 et du 16/03 refusées ;
+- un régime daté du 01/10/2026 : une fin le 30/09 est permise, le 01/10 refusée.
+
+Tests changés pour (c), et pourquoi :
+- « une société dont le premier exercice s'ouvre le 15/03/2026 (créée ce jour-là) : CA12 du 15/03 permise, du 01/01 refusée » devient deux tests. La borne n'est plus le premier exercice, mais la date de création lue au répertoire : la société ancienne commence au 01/01/2026, la société créée le 15/03/2026 au 15/03 ;
+- « premier exercice avant 2026 : CA12 du 01/01/2026 permise, du 02/01/2026 refusée » devient « société sans date de création au répertoire » : c'est maintenant l'absence de date qui donne le 01/01/2026 ;
+- tests ajoutés : le régime daté du 01/10/2026, et une CA12 qui finit en 2027, refusée en base par `ca3_societe_derniere_ca12` ;
+- la CA12E ne change pas : du 01/01/2026 au 31/03/2027 permise, du 31/12/2025 refusée. Elle ne dépend plus de Q2.
+
+### 9.4 (d) Valeurs de `parametres_fiscaux_dossier.regime_tva`
+
+- `cahier/2`, `parametres_fiscaux_dossier.md`, ligne 39 : `parametres_fiscaux_dossier_regime_tva_connu`. Pour le paramètre `regime_tva`, la valeur doit être l'une des cinq du régime de TVA d'une société (`regimes_tva_societe_regime_connu`). Les lignes 8, 16 et 25 et `0-index.md` (ligne 245) le disent aussi.
+- Plan, module 16 : le nettoyage (ligne 2945) et le test (ligne 2999). Sont permises les cinq valeurs. Sont refusées `reel_simplifie`, `franchise`, une valeur vide et une valeur en majuscules. Un autre paramètre, à une valeur hors de cette liste, reste permis.
+- `cahier/5`, L53 : ligne 2049 (le test) et ligne 2048 (la recette R21, voir 9.10, point 5).
+
+### 9.5 (e) Listes « Déclencheurs nommés à écrire »
+
+Script gardé : `/tmp/claude-0/s/776445562285/scratchpad/modules-etapes/outils-qc4/listes_declencheurs_nommes.py`. Il compare la liste de chaque module aux déclencheurs nommés des tables du module. La définition est celle du § 6.1 : la famille n'est pas reconnue par `famille_du_declencheur`. L'attribution des tables est celle de `compter_6_1.py`.
+
+Je l'ai corrigé avant de toucher aux listes :
+- un texte entre parenthèses n'est jamais un nom ;
+- une liste en ligne s'arrête au premier « ; » ;
+- une puce peut porter deux noms (« `a` et `b` ») ;
+- un nom renommé par son module se lit par une table écrite dans le script (`RENOMMES`) ;
+- un nom absent de tout `cahier/2` est compté « ajouté par le module » ;
+- une puce « à nommer » est relevée à part.
+
+Le titre d'une liste dit « (N) », ou « (N de `cahier/2`, et M que ce module y ajoute) ».
+
+Avant : 12 modules en écart (`qe-controles/4b-listes-avant.log`). Après : les 26 modules d'accord, total 213 (`qe-controles/4b-listes-apres.log`, avec le détail dans `outils-qc4/listes-apres.json`).
+
+Ce qui a changé, module par module (lignes du plan) :
+
+| Module | Ligne | Avant | Maintenant |
+|---|---|---|---|
+| 1 | 1094 | 13, liste à plat | 23, rangés par table ; les 10 qui manquaient ajoutés, marqués « déjà dans `cahier/2` ; ajouté à cette liste par la correction 4b » : `users_administrateur_avec_une_portee`, `affectations_dans_un_etablissement_ouvert`, `affectations_portee_de_l_administrateur`, `autorisations_societe_parametres_avec_tous`, `etablissements_siret_du_siren`, `etablissements_delais_relance_forme`, `etablissements_ferme_en_lecture_seule`, `etablissements_cede_ne_se_rouvre_pas`, `etablissements_adresse_du_repertoire`, `journal_audit_auteur_de_la_societe_ou_de_son_cabinet` ; les marques « nouveau » retirées, les noms étant déjà dans `cahier/2` |
+| 5 | 1500 | 20 | 21 : `factures_achat_achat_hors_de_france` ajouté |
+| 6 | 1643 | sans nombre | « 2 de `cahier/2`, et 2 que ce module y ajoute, avec leurs équivalents sur `lignes_avoir` » ; les équivalents sur `lignes_avoir` n'ont pas de nom dans le plan : marqués « à nommer », sans nom inventé (9.10, point 6) |
+| 9 | 1953 | « **Déclencheur nommé** » | titre commun « Déclencheurs nommés à écrire (1) » |
+| 10 | 2033 | 22 | « 21 de `cahier/2`, et 3 que ce module y ajoute » : `credits_de_tva_figee` ajouté ; les 3 absents de `cahier/2` marqués comme tels (`lignes_de_charge_affectation_d_une_societe_mixte`, `lignes_de_charge_sans_tva_hors_des_territoires`, `prorata_deduction_fige_une_fois_confirme`) ; « nouveau » retiré des quatre de `ca3_societe` et de `charges_societe_active`, déjà dans `cahier/2` |
+| 11 | 2418 | aucune liste | nouvelle liste de 37 : les 2 de la première partie (`telechargements_documents`) et les 35 de la seconde, rangés par table |
+| 12 | 2547 | 19 | 19 ; le nom renommé garde sa note : `livres_police_d_une_societe_commerce` dans `cahier/2`, que ce module renomme |
+| 13 | 2679 | 14 | « 12 de `cahier/2`, et 4 que ce module y ajoute ». `liens_cabinet_comptes_des_deux_societes` est rangé avec les autres. `liens_cabinet_tous_les_etablissements_d_un_exercice_tenu_par_le_cabinet` et `autorisations_cabinet_case_d_un_exercice_tenu_par_le_cabinet` sont ajoutés |
+| 14 | 2796 | 2 | 3 : `partages_dossier_banque_d_un_exercice_tenu_par_le_cabinet` ajouté |
+
+Les listes des modules 17 et 24 étaient justes : l'ancien script les lisait mal (noms entre parenthèses, branche de `ca3_societe_compte_qui_note` après « ; et »).
+
+### 9.6 Phrases de 8.12 (ligne 26 de `charges-et-tva.md` et de LP-67)
+
+J'ai cherché dans toute la copie chaque texte qui cite ces deux phrases. Le plan les citait déjà avec la ligne 26 : ligne 419 pour LP-67, ligne 2018 pour la CA3 notée, et la partie sur LP-67 (ligne 3087). Un seul texte disait encore que la règle ne nomme pas la ligne 26 : `cahier/2`, `ca3_societe.md`, ligne 81. Il dit maintenant que la règle la nomme (« CA3 notée », la copie à l'accusé et LP-67, phrases écrites le 09/12/2026).
+
+### 9.7 Nombres du § 6.1
+
+Je les ai recomptés par `compter_6_1.py` (`qe-controles/4b-recomptage.log`), sans rien calculer à la main :
+
+| Ligne du plan | Avant | Maintenant |
+|---|---|---|
+| 3972 (module 10) | 26 u, 29 k, 38 c, 31 (20) d | 26 u, 30 k, 43 c, 32 (21) d |
+| 3978 (module 16) | 34 u, 97 k, 21 c, 17 (8) d | 34 u, 97 k, 22 c, 17 (8) d |
+| 3989 (total) | 417, 772, 359, 506 (212) | 417, 773, 365, 507 (213) |
+| 3991 (phrase) | 2 054 règles | 2 062 règles, avec ce qui a changé |
+| 2015 (module 10, avant nettoyage, hors `ca3_societe`) | 21 u, 25 k, 29 c, 24 (16) d | 21 u, 26 k, 34 c, 25 (17) d |
+| 2939 (module 16) | 21 contrôles | 22 contrôles |
+
+213 = 212 + `remboursements_credit_tva_decision_une_seule_fois`. Dans `0-controle-verifier-isolation.md`, ligne 112, `remboursements_credit_tva` attend maintenant 5 déclencheurs.
+
+### 9.8 `rp6.md`
+
+Fichier : `/tmp/claude-0/s/776445562285/scratchpad/modules-etapes/rp6.md`. La version d'avant est gardée dans `/tmp/claude-0/s/776445562285/scratchpad/modules-etapes/avant-4b/rp6.md`.
+
+Ce qui change :
+- ligne 5 : la mise à jour cite la correction 4b, et dit que `6352` est une proposition ;
+- ligne 66 : nouvelle puce, l'écriture de la décision (part imputée, refus en la forme, refus au fond, versement) ;
+- ligne 89 : la reprise après la levée, et le blocage de la clôture ;
+- ligne 94 : la balance lit aussi les décisions sur un remboursement ; `444` rejoint « jamais `512…`, `4711`, `444`, `447` ni les comptes d'immobilisations ».
+
+Taille du texte entre les deux `---`, sans ses lignes vides de bord (`outils-4b/rp6-corps.txt`), puis `comptabilite.md` du dépôt principal suivi d'une ligne vide et de ce texte :
+
+| Fichier | `LC_ALL=C.UTF-8 wc -m` (caractères) | `wc -c` (octets) |
+|---|---|---|
+| `comptabilite.md` aujourd'hui | 2 562 | 2 649 |
+| texte de `rp6.md` | 20 244 | 21 008 |
+| `comptabilite.md` avec ce texte | 22 807 | 23 658 |
+
+Les deux comptes restent sous 40 000. L'en-tête de `rp6.md` (ligne 3) dit ces nombres.
+
+### 9.9 Écarts avec la consigne, à confirmer
+
+1. La décision est notée par le propriétaire ou par l'expert-comptable déclaré qui voit la TVA, jamais par le cabinet lié. Ainsi `decision_par` reste une clé composée par société, et la liste des clés simples vers `users` (quatorze) ne change pas.
+2. Comptes de la dette imputée : seulement `444`, `44551` et `447`, un seul par décision. Une décision qui solde deux dettes différentes ne se note pas.
+3. Nouvel état `accordee_en_partie` : la consigne ne nomme pas les états.
+4. « Après la décision » veut dire une date de dépôt strictement postérieure. Une déclaration déposée le jour même de la décision ne porte pas la part refusée.
+5. `noter_recu` est remplacé par `noter_decision`. Le virement reçu passe par l'opération bancaire affectée (`512…` débit, `44583` crédit).
+6. `444` rejoint les comptes que la balance ne rapproche pas : plan, ligne 2396 ; `cahier/5`, ligne 2175 ; `rp6.md`, ligne 94. La décision le débite maintenant, alors que les écritures de l'impôt, saisies ou d'inventaire, le mouvementent aussi. Cela change la liste de D1 que le coordinateur avait confirmée. Les décisions sont aussi ajoutées aux sources du solde proposé, pour `44583`, `44567` et `44551`.
+7. La date de création n'est protégée que par les gestes : aucun contrôle de la base ne peut savoir quel geste l'écrit.
+8. « Le régime qui la suit » : je le lis comme la première ligne de `regimes_tva_societe` datée en 2026, après le premier jour de la CA12.
+9. CA12A, CA12 et CA12E n'entrent pas dans `remboursements_credit_tva`, comme avant : sa garde `remboursements_credit_tva_d_une_societe_au_reel` ne change pas.
+
+### 9.10 Points à trancher par le coordinateur
+
+1. **La chaîne du crédit après la levée.** J'applique la lecture littérale (9.1). L'autre lecture possible : dès qu'une période suivante a sa CA3 déposée, notée ou copiée, sa ligne 27 sert de point de départ, même si une période plus ancienne n'est pas encore déclarée. Avec la lecture littérale, une société qui a déclaré avril hors de PILIQI, mais pas encore noté mars, voit mai sans crédit reporté.
+2. **Le cabinet et la CA3 notée par la société.** Aucune lecture permise ne donne au cabinet les CA3 que la société a notées. Il ne peut donc pas refuser de préparer une période déjà notée. Je propose une lecture permise : « le seul fait qu'une CA3 notée de la société existe pour la période, par le lien actif ». En attendant, L60 ne code pas ce refus (plan, ligne 3052 ; `cahier/5`, ligne 2130). La lecture de l'état de suspension de la société cliente par le cabinet n'est pas non plus nommée par une lecture permise ; ce point existait déjà.
+3. **Le compte du refus au fond.** Je propose `6352` « Taxe sur le chiffre d'affaires non récupérables » (PCG 2026, page 144). Le libellé convient : la TVA d'un crédit refusé au fond devient une charge. Je n'ai trouvé aucun texte qui le dise pour ce cas, d'où la question.
+4. **Une décision notée tard.** Exemple : une décision datée du 15/03, notée le 20/04, après la note de mars (déposée le 18/04). Mon texte met la part refusée en la forme sur la ligne 22 de mars, qui était déjà notée. L'écriture de mars, calculée à chaque lecture (D20), change donc. Aucune règle ne dit quelle déclaration porte alors la part, ni si un exercice déjà clos peut changer ainsi. L'autre choix : la première déclaration déposée ou notée après le jour de la note.
+5. **R21 et le contrôle (d).** Avec `parametres_fiscaux_dossier_regime_tva_connu`, le régime simplifié d'imposition n'a pas de valeur. La recette R21 (« dossier au régime simplifié jusqu'au 31/12/2026 ») et l'exception de EF-M01-03 (un exercice décalé ouvert en 2026 reste au régime simplifié jusqu'à sa clôture) ne peuvent plus se paramétrer ainsi. **R21 ne se joue plus telle qu'elle est écrite.** J'ai gardé le contrôle, puisque la consigne le demande, et je l'ai marqué dans le plan (ligne 2999) et dans `cahier/5` (L53, ligne 2048). Le dossier pourrait suivre la société : `reel_normal`, et la dernière CA12 ou CA12E bornée par les dates de l'exercice. Aucun texte ne le dit pour le dossier.
+6. **Les équivalents sur `lignes_avoir` au module 6.** Le plan demande les équivalents, sur `lignes_avoir`, de `lignes_facture_motif_declare` et de `lignes_facture_mode_consommation_en_restauration`, sans leur donner de nom. Ils sont marqués « à nommer ».
+7. **La ligne 22 que prépare le cabinet** ne voit pas la décision notée dans la société : aucune lecture permise ne la lui ouvre (plan, ligne 2095 ; `cahier/5`, L60, ligne 2127).
+8. **Le lien entre `remboursements_credit_tva` et `ca3_societe.ligne_26`** reste ouvert, comme en 8.12.
+
+### 9.11 Sorties des contrôles
+
+Tous lancés depuis `maquette-et-cahier/`, après la dernière modification. Les journaux sont dans `/tmp/claude-0/s/776445562285/scratchpad/modules-etapes/qe-controles/` (fichiers `4b-*.log`).
+
+| Contrôle | Code de retour | Sortie |
+|---|---|---|
+| `python3 -B maquette/outils/generer_schema.py cahier/2-base-de-donnees maquette/demo/base/schema.js` | 0 | « 255 tables lues, 239 hors partie 18, 232 générées … » ; `schema.js` de 544 322 octets |
+| `python3 -B maquette/demo/build.py` | 1 | s'arrête sur C10 seul (« la règle isolation-et-lectures.md a maintenant 66 entrées feuilles de lectures permises (verifier.py en attend 67) ») et n'écrit rien |
+| `python3 -B maquette/demo/build.py --publique` | 1 | même arrêt, sur C10 seul |
+| `python3 -B maquette/outils/verifier.py` | 1 | C10 seul en échec, même message ; 28 notes, identiques ligne à ligne à celles de `qc4-verifier.log` |
+| `node --test 'maquette/tests/base/*.test.js'` | 1 | 2 844 tests, 2 843 réussis, 1 échec : le test de C10 (`verifier.test.js`), pour la même cause |
+| `python3 -B ../../outils-qc4/verifier_regle_principale.py` | 0 | « échecs : 0 » |
+| `python3 -B ../../outils-lp67/construire_avec_la_regle_principale.py .` | 0 | `piliqi-demo.html` de 3 470 847 octets |
+| `python3 -B ../../outils-lp67/construire_avec_la_regle_principale.py . --publique` | 0 | `piliqi-demo-publique.html` de 3 470 846 octets |
+| `python3 -B outils-lp67/essais_c10.py copie/maquette-et-cahier` (depuis `modules-etapes`) | 0 | ses six assertions sont vraies |
+| `python3 -B ../../outils-qc4/compter_6_1.py . --json ../../outils-qc4/compte.json` | 0 | les 26 lignes du § 6.1, une à une ; total 232, 417, 773, 365, 507 (213), 2 062 règles |
+| `python3 -B ../../outils-qc4/listes_declencheurs_nommes.py .` | 0 | les 26 modules d'accord ; total 213 |
+
+**C10 est le seul échec**, comme avant : la copie de `isolation-et-lectures.md` a 66 entrées, celle du dépôt principal 67.
+
+Textes périmés cherchés dans toute la copie (fichiers `.md`, `.js` et `.py`) et dans `rp6.md`. Aucun ne reste :
+- « reprend au mois en cours », « reprise au mois en cours » ;
+- « Q2 du quatrième », « D6 et Q2 », « premier jour de son premier exercice » ;
+- « ancre de nouveau », « la dernière ancrant », « la TVA de la reprise », « précède la reprise » ;
+- « sans CA3 télétransmise ni copie » ;
+- « question au coordinateur, quatrième contrôle ».
+
+« noter_recu » ne reste qu'une fois, dans la phrase qui dit que `noter_decision` le remplace (plan, ligne 2095). Les « mois en cours » qui restent parlent d'autre chose : les charges et le tableau de bord.
+
+Fichiers changés dans cette partie :
+- le plan ;
+- `cahier/5-plan-de-construction.md` ;
+- `cahier/2` : `0-index.md`, `0-controle-verifier-isolation.md`, `ca3_societe.md`, `parametres_fiscaux_dossier.md`, `remboursements_credit_tva.md`, `societes.md` et `suspensions_societe.md` ;
+- trois fichiers régénérés : `schema.js`, `piliqi-demo.html` et `piliqi-demo-publique.html` ;
+- hors de la copie :
+  - `rp6.md` et ce rapport ;
+  - `outils-qc4/listes_declencheurs_nommes.py` ;
+  - les scripts de `outils-4b/`.

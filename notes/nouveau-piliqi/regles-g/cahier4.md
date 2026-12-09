@@ -324,22 +324,38 @@ Lignes à ajouter après celle de R9 (ligne 2091), sans l'en-tête, répété ic
 | R16 | TVA d'un autre État membre facturée à tort | Ni déductible ni dans le coût ; liste « TVA étrangère à régulariser » ; TVA française de l'acquisition due et déductible | `prix-et-tva.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R17 | Paiement en ligne | Enregistré par PILIQI à la confirmation du prestataire, pour la somme entière, frais en charge ; argent directement à l'établissement | `paiements-et-avoirs.md`, `caisse-et-clotures.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R18 | Visa de détaxe pendant une suspension | Visa noté, régularisation au mois du visa, à reporter sur la déclaration faite hors de PILIQI | `territoires-et-ventes-hors-de-france.md`, `charges-et-tva.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
-| R19 | TVA et clôture après la levée d'une suspension | CA3 déposées hors de PILIQI notées, la dernière ancrant le crédit ; d'ici là, estimation sans crédit reporté et pas de clôture de l'exercice | `charges-et-tva.md` | Décision de Claude du 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| R19 | TVA et clôture après la levée d'une suspension | Périodes non déclarées préparées de nouveau ou notées ; chaîne ancrée par la première période déclarée ou notée ; pas de clôture de l'exercice tant qu'une période manque | `charges-et-tva.md` | Décision de Claude du 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R20 | CA3 du cabinet lié copiée dans la société | Copiée à l'accusé par PILIQI ; écriture de liquidation dans la société ; la copie lui reste à la fin du lien | `charges-et-tva.md`, `cabinets.md`, `isolation-et-lectures.md` | Décision de Claude du 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| R21 | Remboursement refusé, accordé en partie ou imputé | Demande née de la ligne 26 ; décision en parts ; refus en la forme revenu sur la ligne 22 de la période désignée ; refus au fond en 6352 ; demande annulée quand la ligne 26 change | `charges-et-tva.md`, `isolation-et-lectures.md` | Décision de Claude du 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| R22 | Date de création et bornes de la dernière CA12 | Date lue au répertoire Sirene ; CA12 de 2026 du 01/01 ou de la création à la fin de l'année ou à la veille du régime suivant ; CA12E sur l'exercice ouvert en 2026 | `inscription-et-verification.md`, `tva-exigible-et-regimes.md` | Décision de Claude du 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 
 ## R19 · TVA et clôture après la levée d'une suspension (décision de Claude, 09/12/2026)
 
-**Question.** Après la levée d'une suspension, d'où repart la chaîne du crédit de TVA, et comment se clôture l'exercice qui couvre la suspension, alors que les CA3 de cette période ont été déposées hors de PILIQI ?
+**Question.** Après la levée d'une suspension, que deviennent les déclarations des périodes d'avant la levée, d'où repart la chaîne du crédit de TVA, et comment se clôture l'exercice qui couvre la suspension ?
 
-**Réponse écrite dans les règles** (`charges-et-tva.md`, « Société suspendue, résiliée, révoquée ou close ») : PILIQI reprend au mois en cours ; la société note, comme une CA3 notée et même avec un cabinet lié, chaque CA3 qu'elle a déposée hors de PILIQI pour une période finie avant la levée et qui n'a dans PILIQI ni CA3 télétransmise ni copie, la dernière ancrant la chaîne du crédit ; tant qu'elles ne sont pas notées, la TVA de la reprise est une estimation sans crédit reporté, et l'exercice qui couvre la suspension ne se clôture pas dans PILIQI. Une société résiliée, révoquée ou close ne clôture plus d'exercice dans PILIQI.
+**Réponse écrite dans les règles** (`charges-et-tva.md`, « Société suspendue, résiliée, révoquée ou close ») : après la levée, chaque période qui n'a dans PILIQI ni CA3 déposée, ni note, ni copie se prépare de nouveau dans PILIQI comme avant la suspension ; si la société l'a déjà déclarée hors de PILIQI, elle la note, même avec un cabinet lié ; une transmission rejetée ne compte pas comme une CA3 déposée. Tant qu'une période finie avant la levée n'est ni déclarée ni notée, les périodes qui la suivent, jusqu'à la première déclarée ou notée, sont des estimations sans crédit reporté, la ligne 27 de cette première période ancrant de nouveau la chaîne ; l'exercice qui couvre la période non déclarée ne se clôture pas dans PILIQI. Une société résiliée, révoquée ou close ne clôture plus d'exercice dans PILIQI.
 
-**À faire confirmer.** Que les CA3 notées (période, ligne 27, TVA nette due, date de dépôt, accusé) suffisent à passer les écritures de liquidation de la période de suspension et à ancrer la suite, sans autre pièce.
+**À faire confirmer.** Que les CA3 notées (période, lignes 26 et 27, TVA nette due, date de dépôt, accusé) suffisent à passer les écritures de liquidation de ces périodes et à ancrer la suite, sans autre pièce.
 
 ## R20 · CA3 déposée par le cabinet lié, copiée dans la société (décision de Claude, 09/12/2026)
 
 **Réponse écrite dans les règles** (`charges-et-tva.md`, « Déclaration de TVA (CA3) » ; `cabinets.md`, fin d'un lien) : à l'accusé de la DGFiP, PILIQI copie dans la société la CA3 que le cabinet lié a télétransmise pour elle ; la comptabilité de la société en tire l'écriture de liquidation, et la copie lui reste à la fin du lien.
 
 **À faire confirmer.** Que la CA3 déposée au titre du mandat est bien une pièce de la société, qu'elle garde après la fin de la mission.
+
+## R21 · Remboursement de crédit de TVA refusé, accordé en partie ou imputé sur une dette (décision de Claude, 09/12/2026)
+
+**Réponse écrite dans les règles** (`charges-et-tva.md`, « Report du crédit ») : chaque déclaration dont la ligne 26 est positive porte une demande de remboursement. La décision notée la partage en parts : versée, imputée par le service des impôts sur une dette fiscale de la société (accordée sans être versée), refusée en la forme (seuil non atteint compris), refusée au fond. La part refusée en la forme revient au crédit à reporter, sur la ligne 22 de la période que la décision désigne (une période déjà notée dont la ligne 27 la comprend, ou une période pas encore déclarée) ; la part refusée au fond ne revient pas. Quand la ligne 26 d'une période change, sa demande s'annule avec sa décision, gardées en historique, et une nouvelle demande naît. Écritures : refus en la forme, 44567 au débit et 44583 au crédit, à la date de la décision ; refus au fond, 6352 au débit et 44583 au crédit ; part imputée sur une dette, le compte de la dette au débit et 44583 au crédit.
+
+**Sources.** Notice 3310-CA3, ligne 22 (« Le montant du crédit dont le remboursement a été refusé pour des motifs d'irrecevabilité de la demande en la forme pourra être reporté sur la déclaration suivant la décision de rejet. ») ; CGI, ann. II, art. 242-0 E ; impots.gouv.fr, « Quelles sont les suites d'une demande de remboursement de crédit de TVA ? ».
+
+**À faire confirmer.** Le compte 6352 (« Taxes sur le chiffre d'affaires non récupérables », PCG 2026) pour la part refusée au fond : aucun texte ne le dit pour ce cas. Le choix, par la société, de la période qui reprend la part refusée en la forme quand sa décision est notée après le dépôt de la déclaration suivante.
+
+## R22 · Date de création de l'entreprise et bornes de la dernière CA12 (décision de Claude, 09/12/2026)
+
+**Réponse écrite dans les règles** (`inscription-et-verification.md`, `tva-exigible-et-regimes.md`) : PILIQI garde la date de création de l'entreprise lue au répertoire Sirene, relue à chaque revérification. La dernière CA12 couvre 2026, du 01/01/2026, ou du jour de la création s'il tombe en 2026, au 31/12/2026, ou à la veille du régime qui la suit s'il prend effet en 2026 ; la dernière CA12E couvre l'exercice ouvert en 2026. Un dossier de cabinet suit les mêmes bornes, avec la date de création lue au répertoire pour ce dossier.
+
+**À faire confirmer.** Que la date de création de l'unité légale au répertoire Sirene est la bonne borne de début de la première CA12 d'une entreprise créée en 2026, et que la dernière CA12 d'une entreprise passée en cours d'année à un autre régime s'arrête à la veille de ce régime.
 
 ## Q2 · Catégorie E ou O d'une prestation à un professionnel établi hors de l'Union (en attente de l'éditeur)
 

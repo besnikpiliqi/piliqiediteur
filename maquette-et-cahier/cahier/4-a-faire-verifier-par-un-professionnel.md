@@ -509,6 +509,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Questions au professionnel, à compléter par :** « La clause qui fait des sommes versées d'avance des acomptes suffit-elle sur le devis et le reçu d'acompte ? » ; « PILIQI doit-il calculer l'intérêt au taux légal de L. 214-2 sur un acompte gardé plus de trois mois, et le déduire de la facture finale ? » ; « Un devis à un particulier est-il une « commande spéciale sur devis » de L. 214-3, hors de ce chapitre ? » ; « Un établissement « Hébergement » ou « Restauration » qui demande des arrhes à la réservation (partie 8) doit-il pouvoir les garder à l'annulation, et avec quelle TVA ? »
 - **État, à compléter par :** « Complétée le 10/12/2026 (étude de complétude de la partie 6). »
 
+**Complément du 10/12/2026 (étude de la partie 7).**
+
+- **Ce que PILIQI fait, nouveau point :** « Pour un devis signé hors de l'établissement, aucun acompte ni aucun paiement n'est reçu avant la fin du septième jour qui suit la signature, sauf une intervention urgente demandée par le client (code de la consommation, L. 221-10 et L. 242-7 ; R67). »
+- **Ce sur quoi repose la décision, à compléter par :** « Code de la consommation, L. 221-10 et L. 242-7 : lus le 10/12/2026 (codes.droit.org, édition du 20/11/2026). »
+- **Questions au professionnel, à compléter par :** « Un chèque remis à la signature et encaissé après sept jours est-il une contrepartie interdite ? »
+- **État, à compléter par :** « Complétée le 10/12/2026 (étude de complétude de la partie 7, repère D5 de `etudes/partie-07.md`). »
+
 ## S21 · Rachat sans pièce d'identité
 
 **Question.** Un établissement peut-il enregistrer un rachat à un particulier sans pièce d'identité, la compléter après, ou garder une copie de la pièce ?
@@ -1102,6 +1109,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Ce que PILIQI fait, point 2, à compléter par :** « Un service porte la case « Service électronique, de télécommunication ou de radiodiffusion » ; vendu à un particulier d'un autre pays de l'Union, PILIQI le compte lui-même dans le cumul. La case datée ne sert plus qu'aux ventes faites hors de PILIQI. »
 - **État, à compléter par :** « Complétée le 10/12/2026 (étude de complétude de la partie 4, R45). »
 
+**Complément du 10/12/2026 (étude de la partie 7).**
+
+- **Ce que PILIQI fait, nouveau point :** « La page « Ventes à distance dans l'Union » de l'espace de la société (N7.8 de l'étude de la partie 7) montre, à qui y voit la TVA de la société, le cumul de l'année précédente et de l'année en cours, la case datée du propriétaire et son historique, dans la lecture déjà permise par `isolation-et-lectures.md` ; elle lit une table de totaux par mois, jamais les documents. »
+- **Questions au professionnel, à compléter par :** « Une vente à distance compte-t-elle au seuil à la date de sa facture, ou à celle de la livraison ? »
+- **État, à compléter par :** « Complétée le 10/12/2026 (étude de complétude de la partie 7). »
+
 ## D11 · Guyane, Mayotte et collectivités d'outre-mer
 
 **Question.** Que fait PILIQI pour une entreprise de Guyane, de Mayotte, de Saint-Martin, de Saint-Barthélemy ou de Saint-Pierre-et-Miquelon, où la TVA n'existe pas ? Et pour les ventes d'une entreprise de métropole ou d'un département d'outre-mer vers ces trois collectivités ?
@@ -1220,6 +1233,11 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - L'envoi de la lettre recommandée vers Saint-Pierre-et-Miquelon par l'interface marche-t-il ?
 
 **État.** Décision prise, complétée le 08/12/2026 (relecture de la TVA : réception sans annuaire, revérification auprès de la DGFiP et de SUPER PDP). Maquette à mettre à jour (un établissement de Marigot, un hôtel de Gustavia et un gîte de Saint-Pierre ; la page « TVA et TGCA » et leurs états ; les cas chiffrés dans le fichier des cas de référence). Base de données et plan de construction à mettre à jour. Réponse d'un professionnel : en attente.
+
+**Complément du 10/12/2026 (étude de la partie 7).**
+
+- **Ce que PILIQI fait, nouveau point :** « Une expédition hors de Saint-Martin se prouve par deux documents de la liste fermée : « Document de transport », puis « Document de débarquement ou d'importation à destination » ; une livraison vers un autre territoire français, par les preuves de l'export : une preuve de sortie, ou une seule preuve de remplacement (R71). »
+- **État, à compléter par :** « Complétée le 10/12/2026 (étude de complétude de la partie 7, repère D9 de `etudes/partie-07.md`). »
 
 ## D12 · Micro-entrepreneurs : livre des recettes et registre des achats
 
@@ -1869,6 +1887,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 08/12/2026 (relecture de la TVA), complétée le 09/12/2026 par R15 (avoir sur un ticket qui porte un bordereau, annulation du bordereau, avoir sans TVA après le visa) et R18 (visa noté pendant une suspension). Maquette à mettre à jour (date du visa, régularisation sur la page TVA, annulation du bordereau). Réponse d'un professionnel : en attente.
 
+**Complément du 10/12/2026 (étude de la partie 7).**
+
+- **Ce que PILIQI fait, nouveaux points :** « Un bordereau désigne un ou plusieurs tickets du même établissement, faits sur trois jours calendaires au plus ; PILIQI avertit sans refuser à 100,00 € TTC ou moins ; le visa se note au plus tard le dernier jour du troisième mois qui suit celui du premier ticket ; ensuite, sans visa, la vente reste à la TVA française et sort de l'« À faire » (R72). »
+- **Ce sur quoi repose la décision, à compléter par :** « CGI, art. 262, I, 2°, c et d : lu le 10/12/2026 (codes.droit.org, édition du 21/11/2026). BOI-TVA-CHAMP-30-30-10-20 (version BOI-TVA-CHAMP-30-30-10-20-20260211), § 200, § 210 et § 290 : lus le 10/12/2026. Circulaire de la douane du 24/04/2026 : non lue (portail de secours en maintenance). »
+- **Questions au professionnel, à compléter par :** « Réponse lue sur le seuil : plus de 100 € TTC, pour les biens achetés dans un commerce, ou en trois jours calendaires dans plusieurs commerces d'une même ville identifiés sous un même numéro de TVA intracommunautaire (BOI-TVA-CHAMP-30-30-10-20, § 210). Pour un bordereau de plusieurs jours, le délai du visa part-il du premier ou du dernier achat ? Un visa daté du dernier jour du troisième mois vaut-il, le BOFiP demandant une date « antérieure au dernier jour » (§ 200) ? »
+- **État, à compléter par :** « Complétée le 10/12/2026 (étude de complétude de la partie 7, repère D10 de `etudes/partie-07.md`). »
+
 ## R3 · Clôtures du mois et de l'exercice, grands totaux
 
 **Question.** Que garde la caisse sécurisée au-delà de la clôture du jour ?
@@ -2163,6 +2188,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Un transporteur et son assureur peuvent-ils compter comme deux parties indépendantes ?
 
 **État.** Décision prise le 09/12/2026 (règles G4). Maquette à mettre à jour (« Établie par » obligatoire ; geste `preuve.annuler`). Réponse d'un professionnel : en attente.
+
+**Complément du 10/12/2026 (étude de la partie 7).**
+
+- **Ce que PILIQI fait, nouveau point :** « Quand l'acquéreur transporte ou fait transporter, sa déclaration écrite est attendue au plus tard le dixième jour du mois qui suit la livraison ; elle atteste que les biens ont été transportés par lui ou pour son compte, désigne l'État membre de destination et porte sa date, les nom et adresse de l'acquéreur, la quantité et la nature des biens, la date et le lieu de leur arrivée, le numéro d'identification du moyen de transport quand c'est lui qui est vendu, et l'identification de qui accepte les biens au nom de l'acquéreur ; PILIQI en donne un modèle prérempli et l'attend dans l'« À faire » (R71). »
+- **Ce sur quoi repose la décision, à compléter par :** « Règlement d'exécution (UE) n° 282/2011, art. 45 bis, relu le 10/12/2026 (EUR-Lex, règlement (UE) 2018/1912, CELEX 32018R1912) : le numéro d'identification du moyen de transport ne se demande qu'en cas de livraison de moyens de transport. CGI, art. 262 ter, I, 1°, lu mot pour mot le 10/12/2026 (codes.droit.org, édition du 21/11/2026). »
+- **Questions au professionnel, à compléter par :** « Réponse lue à la première question : le délai est bien le dixième jour du mois qui suit la livraison. Le modèle de déclaration, prérempli en français et en anglais, convient-il ? »
+- **État, à compléter par :** « Complétée le 10/12/2026 (étude de complétude de la partie 7, repère D9 de `etudes/partie-07.md`). »
 
 ## R12 · Achats hors de France : acquisition, importation, frais d'approche, change
 
@@ -4007,6 +4039,437 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 10/12/2026 (étude de complétude de la partie 6, repère D6 de `etudes/partie-06.md`). Règles à compléter. Maquette à mettre à jour (F6.4, F6.16). Réponse d'un professionnel : en attente.
 
+## R63 · Numéroter et émettre un devis
+
+**Question.** Quand un devis prend-il son numéro et sa date d'émission, et comment un devis remis en main propre s'émet-il ?
+
+**Décision de Claude.**
+- Un devis prend son numéro et sa date d'émission à sa première émission : par e-mail, ou par le geste « Émettre » pour un devis remis en main propre.
+- Il garde ce numéro pour toujours, même repassé en brouillon.
+- Un brouillon n'a pas de numéro, et son PDF le dit.
+- Un devis émis sans être envoyé suit les règles d'un devis envoyé.
+
+**Pourquoi**
+
+- Le contrat se forme par la rencontre d'une offre et d'une acceptation (code civil, 1113), et l'offre faite avec un délai ne se retire pas avant lui (1116) : le client et l'établissement doivent désigner le même document, daté.
+- Aucun texte n'impose de numéroter un devis ; le numéro sert la preuve et le suivi. La série DEV, une par établissement et par année, sans trou, suit R62, qui a laissé à la partie 7 le moment de la numérotation.
+- La règle « Seul un devis brouillon jamais numéroté se supprime » suppose qu'un devis repassé en brouillon garde son numéro.
+- La maquette ne numérote qu'au premier envoi par e-mail : un devis imprimé et signé dans l'établissement ne se numérote jamais, et ne s'accepte pas.
+
+**Ce que PILIQI fait**
+
+1. « Émettre » (devis remis en main propre, imprimé ou envoyé hors de PILIQI) et « Envoyer par e-mail » numérotent un brouillon, dans la transaction qui l'émet, sous le verrou de la série de l'établissement : « DEV-MTR-2027-000123 ».
+2. L'année est celle du jour de la première émission au calendrier de l'établissement ; la date d'émission est ce jour-là.
+3. Le PDF d'un brouillon porte « Brouillon, sans valeur d'offre », sans numéro ni cadre « Bon pour accord ».
+4. Un devis repassé en brouillon garde son numéro, perd sa date d'émission (règle existante) et prend celle de sa nouvelle émission.
+5. Un devis émis sans être envoyé expire à la fin de sa validité et, refusé ou expiré, ne s'envoie plus, comme un devis envoyé ; il s'accepte ou se refuse par une réponse notée (R68).
+6. Refus, chacun avec le message de sa règle : société non validée, régime de TVA à choisir, numéro d'identification TGCA à saisir à Saint-Martin, société en lecture seule, établissement fermé, validité déjà passée.
+7. Règles : `documents-de-vente.md` (« Numérotation », écrite pour R62 ; « Devis, états »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code civil, 1113, 1116 et 1117 : lus le 10/12/2026 (codes.droit.org, édition du 29/07/2026).
+- R62 ; code existant : `TypeDocument` (DEV), `DocumentNumberingService`.
+
+**Questions au professionnel**
+
+- Un devis repassé en brouillon doit-il garder son numéro ?
+- Un devis remis en main propre peut-il prendre son numéro au geste « Émettre », sans aucun envoi ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 7, repère D1 de `etudes/partie-07.md`). Règles écrites le 10/12/2026. Maquette à mettre à jour (« Émettre » sur la fiche d'un devis, PDF d'un brouillon). Réponse d'un professionnel : en attente.
+
+## R64 · Ce qu'un devis à un particulier porte toujours
+
+**Question.** Que doit porter un devis à un particulier, hors du dépannage à domicile déjà décidé, et que fait PILIQI des métiers qui ont leur propre devis réglementé ?
+
+**Décision de Claude.**
+- Un devis à un particulier porte toujours la date ou le délai d'exécution, sa durée de validité et le médiateur de la consommation de la société.
+- Les métiers dont un arrêté impose un devis et ses mentions deviennent des limites connues.
+
+**Pourquoi**
+
+- Avant tout contrat, le professionnel donne, en l'absence d'exécution immédiate, la date ou le délai auquel il s'engage à livrer ou à exécuter (code de la consommation, L. 111-1, 3°) ; sans date convenue, il livre au plus tard trente jours après la conclusion (L. 216-1).
+- Il communique les coordonnées du ou des médiateurs dont il relève, et l'adresse de leur site, sur son site internet, ses conditions générales ou ses bons de commande, ou, à défaut, par tout autre moyen approprié (L. 616-1, R. 616-1) : un devis accepté vaut bon de commande.
+- Le prestataire qui n'a pas fixé son prix d'avance donne au client qui le demande le prix, la méthode de calcul qui permet de le vérifier, ou un devis suffisamment détaillé (R. 111-3, 1°).
+- Des arrêtés imposent un devis et ses mentions dans certains métiers : déménagement (arrêté du 27/04/2010), services à la personne (arrêté du 17/03/2015, au-delà de 100 € TTC par mois ou sur demande), location de voiture, obsèques (devis type), perte d'autonomie, audioprothèse, optique, soins dentaires, chirurgie esthétique, dépannage à domicile (arrêté du 24/01/2017, déjà dans les règles).
+
+**Ce que PILIQI fait**
+
+1. Un devis à un particulier exige « Date prévue de la livraison ou de la prestation » ou « Délai après l'acceptation » (en jours), l'un des deux ; le PDF imprime « Exécution prévue le … » ou « Exécution dans les … jours qui suivent votre acceptation ».
+2. Sa validité se propose d'après « Validité par défaut des devis » des paramètres « Factures et devis » de l'établissement (025, 063), 30 jours d'office, que chaque devis change.
+3. L'identité de la société ajoute « Médiateur de la consommation » (nom, adresse du site) ; il s'imprime au pied de chaque devis à un particulier, donc aussi sur la page du lien, qui montre tout ce que le PDF imprime. Vide, l'émission d'un devis à un particulier avertit, sans refuser : « Indiquez le médiateur de la consommation de la société dans son identité : la loi impose de le donner au client (code de la consommation, L. 616-1). » ; l'« À faire » de l'espace de la société le demande au propriétaire.
+4. Les devis réglementés de déménagement, des services à la personne, de location de voiture, des obsèques, de la perte d'autonomie et de la santé s'ajoutent aux limites connues, dites à la création de l'établissement d'après son code d'activité : « PILIQI n'imprime pas les mentions propres au devis de votre métier : vérifiez-les avant d'envoyer un devis. »
+5. La clause « Les sommes versées d'avance sont des acomptes (code de la consommation, L. 214-1). » s'imprime déjà sur tout devis à un particulier (complément de S20 du 10/12/2026, partie 6).
+6. Règles : `documents-de-vente.md` (« Devis à un particulier »), `societe-et-etablissements.md` (« Identité et réglages communs », « Limites connues »), `tableau-de-bord.md` (« À faire » de l'espace de la société).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code de la consommation, L. 111-1, L. 216-1, L. 616-1, R. 111-3 et R. 616-1 : lus le 10/12/2026 (codes.droit.org, édition du 20/11/2026). R. 111-3 relu : il ne vise que le prestataire qui n'a pas fixé son prix d'avance, et lui laisse le choix entre le prix, sa méthode de calcul et un devis.
+- INC, « Les devis obligatoires » (tableau de 05/2019) : lu ; arrêtés sectoriels lus seulement à travers lui.
+
+**Questions au professionnel**
+
+- La liste des métiers à devis réglementé est-elle complète ?
+- Le médiateur doit-il aussi figurer sur les factures d'un particulier ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 7, repère D2 de `etudes/partie-07.md`). Règles écrites le 10/12/2026. Maquette à mettre à jour (066, 025, 063, identité de la société). Réponse d'un professionnel : en attente.
+
+## R65 · Accepter un devis en ligne : bouton, vérification et copie du devis
+
+**Question.** Comment la page du lien d'un devis doit-elle recueillir l'acceptation d'un particulier pour que le contrat conclu en ligne soit valable ?
+
+**Décision de Claude.**
+- L'acceptation se fait en deux temps, le devis puis son récapitulatif.
+- Le bouton final d'un particulier dit « Accepter le devis avec obligation de paiement ».
+- La page dit les étapes, la langue et la conservation.
+- La page offre le PDF du devis dès la première visite.
+
+**Pourquoi**
+
+- Pour un contrat conclu par voie électronique, la fonction qui valide la commande d'un consommateur porte la mention « commande avec obligation de paiement » ou une formule analogue, dénuée d'ambiguïté (code de la consommation, L. 221-14).
+- L'offre faite par voie électronique met ses stipulations à disposition d'une manière qui permet leur conservation et leur reproduction, et dit les étapes, les moyens de corriger les erreurs, les langues proposées, dont le français, l'archivage et l'accès au contrat archivé (code civil, 1127-1).
+- Le contrat n'est valablement conclu que si le destinataire a pu vérifier le détail et le prix total, et corriger ses erreurs, avant de confirmer ; l'auteur de l'offre accuse réception sans délai par voie électronique (1127-2). Ces règles ne cèdent qu'entre professionnels qui l'ont convenu, ou pour un contrat conclu seulement par e-mail (1127-3).
+- La confirmation du contrat sur support durable, avec le formulaire de rétractation, est déjà décidée (L. 221-13 ; e-mail de confirmation avec le PDF du devis accepté).
+- Le nom tapé et la case « Bon pour accord » forment une signature électronique simple : elle vaut si le procédé identifie le signataire et garantit son lien avec l'acte, sans la présomption de fiabilité réservée à la signature qualifiée (code civil, 1366 et 1367) ; la preuve repose donc sur les traces gardées (instant, empreinte du devis, référence ACC-, journal d'audit). PILIQI n'offre pas de signature qualifiée : limite connue.
+
+**Ce que PILIQI fait**
+
+1. Premier temps : le devis en entier, son total TTC, « Nom et prénom », la case « Bon pour accord » et, pour un particulier, la demande de commencer avant la fin du délai de rétractation (règle existante) ; bouton « Vérifier ma réponse ».
+2. Second temps : le récapitulatif (numéro du devis, établissement, total TTC, nom tapé, choix du début) ; « Modifier ma réponse » ramène au premier temps sans rien enregistrer ; le bouton final dit « Accepter le devis avec obligation de paiement » pour un particulier, « Accepter le devis » pour un professionnel.
+3. Avant la réponse, un bloc « Comment ça marche » dit les deux étapes, que la page est en français, que le devis et la réponse sont gardés dix ans par l'établissement et que le client en reçoit la copie par e-mail.
+4. L'e-mail de confirmation part sans délai (règle existante).
+5. « Télécharger le devis (PDF) » dès la première visite, le PDF tel qu'il a été envoyé, et l'avis sur la page d'un e-mail de confirmation en échec ne sont pas écrits : la règle actuelle montre le devis « sans PDF » avant la réponse, et, après l'acceptation, rien d'autre que « Devis accepté le … par … » et le PDF du devis signé (contradiction C2 de `etudes/partie-07.md`, soumise à l'éditeur).
+6. La signature électronique qualifiée s'ajoute aux limites connues.
+7. Règles : `documents-de-vente.md` (« Réponse du client à un devis envoyé »), `societe-et-etablissements.md` (« Limites connues »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code de la consommation, L. 221-13 et L. 221-14 : lus le 10/12/2026 (codes.droit.org, édition du 20/11/2026).
+- Code civil, 1127-1 à 1127-3, 1366 et 1367 : lus le 10/12/2026 (codes.droit.org, édition du 29/07/2026).
+
+**Questions au professionnel**
+
+- « Accepter le devis avec obligation de paiement » est-elle la formule attendue pour un devis de prestation ?
+- La signature électronique simple (nom tapé, case « Bon pour accord », traces gardées) suffit-elle pour un devis d'un montant élevé ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 7, repère D3 de `etudes/partie-07.md`). Règles écrites le 10/12/2026, hors le PDF dès la première visite et l'avis d'un e-mail de confirmation en échec, qui attendent la décision de l'éditeur sur C2. Maquette à dessiner (N7.1). Réponse d'un professionnel : en attente.
+
+## R66 · Se rétracter en ligne d'un devis accepté
+
+**Question.** Comment un particulier qui a accepté un devis par la page du lien exerce-t-il sa rétractation, et que fait l'établissement ensuite ?
+
+**Décision de Claude.**
+- La page du lien offre « Renoncer au contrat ici » pendant tout le délai de rétractation.
+- La rétractation confirmée reçoit aussitôt un accusé de réception.
+- Le devis devient « Rétracté ».
+- Ce que l'établissement a reçu se rend dans les quatorze jours.
+- Un devis pour lequel la loi n'ouvre pas de rétractation le dit et n'offre pas la fonctionnalité.
+
+**Pourquoi**
+
+- Pour un contrat conclu à distance au moyen d'une interface en ligne, le professionnel offre une fonctionnalité gratuite de rétractation (code de la consommation, L. 221-21, troisième et quatrième alinéas, ordonnance n° 2026-2 du 05/01/2026). Elle s'appelle « renoncer au contrat ici » ou une formule analogue, se voit, reste disponible pendant tout le délai, recueille le nom et le prénom, l'identification du contrat et le moyen de recevoir l'accusé de réception, se confirme par « confirmer la rétractation », puis donne, dans un délai raisonnable, un accusé de réception sur support durable avec son contenu, sa date et son heure (D. 221-5, décret n° 2026-3 du 05/01/2026). Ces textes s'appliquent depuis le 19/06/2026 aux contrats conclus depuis cette date.
+- Le délai est de quatorze jours à compter de la conclusion pour un service, de la réception pour un bien ou un service qui inclut la livraison d'un bien ; le jour de départ ne compte pas, et un délai qui finit un samedi, un dimanche ou un jour férié va au premier jour ouvrable (L. 221-18, L. 221-19).
+- Le professionnel rembourse tout ce qu'il a reçu dans les quatorze jours, par le même moyen de paiement, sauf accord exprès (L. 221-24) ; un service commencé à la demande expresse du client se paie au prorata, et rien n'est dû sans cette demande (L. 221-25).
+- Il n'y a pas de rétractation pour des biens faits selon les spécifications du client ou nettement personnalisés, une réparation urgente à domicile demandée par le client, ni une prestation d'hébergement autre que résidentiel, de transport de biens, de location de voiture, de restauration ou de loisirs à une date ou une période déterminée (L. 221-28, 3°, 8° et 12°) ; le client en est informé (L. 221-5, 10°).
+- PILIQI ne sait pas si le devis a été négocié à distance ou dans l'établissement : la règle donne déjà le droit de rétractation à tout particulier qui répond par le lien ; la fonctionnalité suit le même choix.
+
+**Ce que PILIQI fait**
+
+1. Après l'acceptation en ligne d'un particulier, la page du lien montre « Renoncer au contrat ici » jusqu'à la fin du délai : quatorze jours après le jour de l'acceptation pour un devis sans bien ; pour un devis qui porte un bien, quatorze jours après la date de la livraison de la facture née du devis, la fonctionnalité restant ouverte tant que cette facture n'existe pas ; un délai qui finit un samedi, un dimanche ou un jour férié du territoire de l'établissement va au jour ouvrable suivant.
+2. Le formulaire recueille « Nom et prénom » (prérempli du nom tapé à l'acceptation), le devis (numéro et date, figés), « Adresse e-mail où recevoir l'accusé de réception » ; il dit ce qui est dû si le client a demandé de commencer avant la fin du délai ; bouton « Confirmer la rétractation ».
+3. Aussitôt : la rétractation s'enregistre une seule fois, avec le jeton à usage unique du formulaire ; l'accusé de réception part à l'adresse donnée, avec le contenu de la déclaration, la date et l'heure de son envoi à l'heure du territoire de l'établissement ; la page montre « Rétractation reçue le … à … » et l'accusé.
+4. Le devis devient « Rétracté » ; il reste figé et ne se transforme plus ; l'établissement en est prévenu ; l'« À faire » dit « Émettez l'avoir de la rétractation » si une facture est née du devis.
+5. Une rétractation reçue par courrier ou par e-mail se note sur la fiche du devis (« Noter une rétractation » : date de réception, pièce), avec les mêmes suites ; le geste porte son jeton de demande répétée.
+6. Points non écrits, soumis à l'éditeur :
+   - la fonctionnalité sur la page du lien (points 1 à 3) : la règle actuelle fait le lien caduc à la fin de la validité, à une modification ou à un nouvel envoi, et ne lui laisse montrer, après l'acceptation, que la confirmation et le PDF du devis signé (contradiction C3 de `etudes/partie-07.md`) ;
+   - « Rendez au client les … € reçus, avant le JJ/MM (code de la consommation, L. 221-24). » : la règle « Rien n'est jamais remboursé » l'interdit (C1 de `etudes/partie-06.md`, Q6.1) ;
+   - le devis marqué « Pas de droit de rétractation » (« Biens faits selon vos spécifications ou personnalisés », « Réparation urgente à votre domicile, demandée par vous », « Prestation à une date fixée : hébergement, transport de biens, location de voiture, restauration ou loisirs »), qui imprimerait « Vous n'avez pas de droit de rétractation pour ce devis (code de la consommation, L. 221-28, 3°) » ou son point : la règle donne la rétractation à tout particulier qui répond par le lien (contradiction C7, soumise à l'éditeur le 10/12/2026) ;
+   - dans une société suspendue, résiliée ou révoquée, ou depuis un établissement fermé, la rétractation par le lien et son accusé de réception : la règle n'y permet plus aucun e-mail aux clients (C6 de `etudes/partie-07.md`).
+7. Règles : `documents-de-vente.md` (« Devis, états », « Réponse notée par l'établissement »), `paiements-et-avoirs.md` (« Demandes répétées »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code de la consommation, L. 221-5, L. 221-18, L. 221-19, L. 221-21, L. 221-24, L. 221-25, L. 221-28 et D. 221-5 : lus le 10/12/2026 (codes.droit.org, édition du 20/11/2026). L. 221-28, 12°, relu : il vise aussi le transport de biens et la location de voitures à une date ou une période déterminée, que l'étude ne nommait pas.
+- Date d'application du 19/06/2026 et contrats en cours sous l'ancien texte : sources secondaires lues le 10/12/2026 (Que Choisir, 02/07/2026 ; Vie publique) ; Légifrance a refusé la lecture automatique (HTTP 403).
+
+**Questions au professionnel**
+
+- La fonctionnalité doit-elle rester ouverte jusqu'à la livraison d'un bien que PILIQI ne voit pas ?
+- Les jours fériés sont-ils ceux du territoire de l'établissement ?
+- L'accusé de réception doit-il partir pendant une suspension de la société ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 7, repère D4 de `etudes/partie-07.md`). Règles écrites le 10/12/2026 pour l'état « Rétracté », « Noter une rétractation » et l'avoir à émettre ; le reste attend la décision de l'éditeur (C3, C6, C7, Q6.1). Maquette à dessiner (N7.1, fiche du devis). Réponse d'un professionnel : en attente.
+
+## R67 · Devis signé hors de l'établissement : aucun paiement pendant sept jours
+
+**Question.** Que fait PILIQI d'un devis qu'un particulier signe chez lui, hors du seul dépannage à domicile ?
+
+**Décision de Claude.**
+- Tout devis à un particulier peut être marqué « Signé hors de l'établissement », avec la date de la signature.
+- Il imprime le droit de rétractation et la demande de commencer avant la fin du délai.
+- PILIQI refuse tout paiement lié à ce devis avant la fin du septième jour qui suit la signature, sauf une intervention urgente demandée par le client.
+
+**Pourquoi**
+
+- Un contrat conclu dans un lieu qui n'est pas celui où le professionnel exerce habituellement, en présence des deux parties, est un contrat hors établissement (code de la consommation, L. 221-1, 2°) : un artisan chez son client, un vendeur à domicile.
+- Le professionnel remet un exemplaire daté du contrat, signé sur papier, ou sur support durable avec l'accord du client, avec le formulaire de rétractation (L. 221-9) ; il recueille sur papier ou sur support durable la demande de commencer avant la fin du délai (L. 221-25).
+- Il ne peut recevoir aucun paiement ni aucune contrepartie, sous quelque forme que ce soit, avant sept jours à compter de la conclusion (L. 221-10), sauf, entre autres, des travaux d'entretien ou de réparation urgents à domicile, expressément demandés par le client, dans la limite des pièces et travaux strictement nécessaires (4°). La sanction est de deux ans d'emprisonnement et 150 000 € d'amende (L. 242-7).
+- Une réparation urgente ainsi demandée n'ouvre pas de rétractation (L. 221-28, 8°).
+- Les mêmes règles valent pour un professionnel de cinq salariés au plus, pour un contrat hors établissement hors de son activité principale (L. 221-3).
+
+**Ce que PILIQI fait**
+
+1. La case « Signé hors de l'établissement (chez le client) » s'offre sur tout devis à un particulier ; sur un devis de dépannage, la case « signé chez le client » en tient lieu et garde ses règles.
+2. Cochée, le PDF imprime, sur une page à part, le droit de rétractation de quatorze jours, son formulaire type et la demande de commencer avant la fin du délai, avec un cadre pour la signature du client.
+3. La date de la signature se note avec l'acceptation (R68) ; elle est au plus tôt celle de l'émission, au plus tard le jour de la saisie.
+4. Jusqu'à la fin du septième jour qui suit la signature, au calendrier de l'établissement, PILIQI refuse tout paiement lié au devis : acompte, part encaissée à l'émission de la facture née du devis, paiement de cette facture ; la facture s'émet sans paiement. Message : « Ce devis a été signé hors de l'établissement le JJ/MM : la loi interdit de recevoir un paiement avant le JJ/MM (code de la consommation, L. 221-10). »
+5. La case « Intervention urgente demandée par le client (pièces et travaux strictement nécessaires) » lève ce refus.
+6. Exemple : devis de cuisine signé chez le client le mercredi 03/03/2027 : acompte refusé jusqu'au 10/03 inclus, permis le 11/03 ; fuite d'eau réparée en urgence le 03/03 avec la case cochée : facture émise et encaissée le jour même.
+7. Les autres exceptions de L. 221-10 (abonnement à un quotidien, services à la personne agréés à exécution successive, réunions à domicile) ne s'offrent pas : limite connue.
+8. Points non écrits, soumis à l'éditeur :
+   - la case du client professionnel « Cinq salariés au plus, achat hors de son activité principale », qui ferait suivre ces règles à un tel client : la règle dit « Rien de tout cela pour un professionnel » (C4 de `etudes/partie-07.md`) ;
+   - « Réparation urgente demandée par le client : pas de droit de rétractation (code de la consommation, L. 221-28, 8°). » sur le PDF : la règle donne la rétractation à tout particulier et l'imprime sur un devis de dépannage signé chez le client (contradiction C7, soumise à l'éditeur le 10/12/2026).
+9. Règles : `documents-de-vente.md` (« Devis signé hors de l'établissement »), `paiements-et-avoirs.md` (« Acompte »), `societe-et-etablissements.md` (« Limites connues ») ; complément de S20.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code de la consommation, L. 221-1, L. 221-3, L. 221-9, L. 221-10, L. 221-25, L. 221-28 et L. 242-7 : lus le 10/12/2026 (codes.droit.org, édition du 20/11/2026).
+
+**Questions au professionnel**
+
+- Le décompte des sept jours (le jour de la signature non compté, comme L. 221-19 le fait pour la rétractation) est-il le bon ?
+- Un chèque remis à la signature et encaissé au huitième jour reste-t-il interdit ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 7, repère D5 de `etudes/partie-07.md`). Règles écrites le 10/12/2026, hors le client professionnel (C4) et la mention de la réparation urgente (C7), qui attendent l'éditeur. Maquette à mettre à jour (066, fiche du devis, N6.8 de l'étude de la partie 6). Réponse d'un professionnel : en attente.
+
+## R68 · Noter la réponse du client hors de la page du lien
+
+**Question.** Comment l'établissement enregistre-t-il un devis accepté ou refusé sur papier, par courrier, par e-mail ou de vive voix ?
+
+**Décision de Claude.**
+- « Noter l'acceptation » demande la forme, la date, le nom du signataire et, au choix, le document signé.
+- PILIQI refuse une acceptation après la validité.
+- PILIQI avertit, sans refuser, qu'un accord de plus de 1 500 € avec un particulier se prouve par écrit.
+
+**Pourquoi**
+
+- Le contrat est conclu dès que l'acceptation parvient à l'offrant (code civil, 1121) ; l'offre devient caduque à la fin de son délai (1117).
+- L'acte qui porte sur une somme au-delà du montant fixé par décret (1 500 €) se prouve par écrit (1359), sauf impossibilité ou usage (1360) ; contre un commerçant, la preuve d'un acte de commerce est libre.
+- Un contrat hors établissement exige l'exemplaire signé (code de la consommation, L. 221-9 ; R67).
+- La maquette note le nom du membre comme signataire et « — » comme référence : la preuve de l'accord du client manque.
+
+**Ce que PILIQI fait**
+
+1. « Noter l'acceptation » s'offre sur tout devis émis, ni refusé, ni expiré, ni transformé, ni rétracté, à qui peut envoyer un devis.
+2. Champs : « Forme » (signé dans l'établissement, signé hors de l'établissement, reçu par courrier, reçu par e-mail, accord oral) ; « Date de l'acceptation », au plus tôt la date d'émission, au plus tard le jour de la saisie, et jamais après la fin de la validité, l'acceptation ne valant qu'une fois parvenue à l'établissement (code civil, 1121) ; « Nom du signataire », celui du client, obligatoire ; « Document signé » (fichier, facultatif, contrôlé comme tout fichier reçu).
+3. Le geste est refusé pour une date d'acceptation après la fin de la validité, ou pour un devis expiré entre-temps : « La validité de ce devis est passée : l'offre est caduque. Émettez un nouveau devis. »
+4. Particulier, devis de plus de 1 500,00 € TTC, forme « accord oral » ou sans document : avertissement, sans refus : « Au-delà de 1 500 €, un accord avec un particulier se prouve par écrit (code civil, art. 1359). Gardez le devis signé. »
+5. La fiche montre « Accepté le … par [signataire] — noté par [membre] le … » ; le lien du devis devient caduc ; la réponse s'écrit une seule fois, en ajout seul, avec le jeton du geste.
+6. « Noter le refus » demande la date et un motif facultatif.
+7. Règles : `documents-de-vente.md` (« Réponse notée par l'établissement »), `paiements-et-avoirs.md` (« Demandes répétées »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code civil, 1117, 1121, 1359 et 1360 : lus le 10/12/2026 (codes.droit.org, édition du 29/07/2026).
+- Montant de 1 500 € : décret n° 80-533 du 15/07/1980, art. 1er, dans sa rédaction en vigueur (une décision de justice cite le décret n° 2004-836 du 20/08/2004) ; lu seulement à travers des sources secondaires le 10/12/2026 (service-public.gouv.fr ; décisions de tribunaux judiciaires de 2025 et 2026) ; Légifrance a refusé la lecture automatique (HTTP 403).
+
+**Questions au professionnel**
+
+- Le montant du décret est-il toujours de 1 500 € ?
+- Un document signé doit-il rester facultatif ?
+- Une acceptation arrivée avant la fin de la validité, mais notée après l'expiration automatique du devis, doit-elle pouvoir se noter ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 7, repère D6 de `etudes/partie-07.md`). Règles écrites le 10/12/2026. Maquette à mettre à jour (fenêtre « Accepter » de la fiche du devis, F7.4). Réponse d'un professionnel : en attente.
+
+## R69 · Retirer ou changer une offre avant la fin de sa validité
+
+**Question.** L'établissement peut-il retirer le lien d'un devis ou le modifier avant la date de validité qu'il a lui-même fixée ?
+
+**Décision de Claude.**
+- PILIQI le laisse faire, mais l'avertit, garde la trace et dit au client que l'offre est retirée.
+- Un devis accepté ne se change plus seul.
+
+**Pourquoi**
+
+- L'offre ne peut être rétractée avant l'expiration du délai fixé par son auteur ; la rétractation empêche la conclusion du contrat, mais engage la responsabilité extracontractuelle de son auteur (code civil, 1116).
+- Un contrat formé ne se modifie que du consentement mutuel des parties (1193) et tient lieu de loi (1103).
+- Bloquer serait plus dur que la loi, qui laisse retirer l'offre en assumant sa responsabilité.
+
+**Ce que PILIQI fait**
+
+1. « Retirer le lien » ou « Modifier » sur un devis envoyé dont la validité court demandent une confirmation : « Le client avait jusqu'au JJ/MM pour accepter ce devis. Le retirer avant engage la responsabilité de l'établissement (code civil, art. 1116). » ; motif facultatif ; journal des événements de l'établissement ; le retrait du lien porte son jeton de demande répétée.
+2. Le client qui ouvre l'ancien lien lit « Ce devis a été retiré par l'établissement le JJ/MM. » ou « Ce devis a été remplacé par un envoi plus récent. », jamais un refus sans cause.
+3. Point non écrit, soumis à l'éditeur : un devis accepté ne se modifie pas, un changement passant par une nouvelle version que le client accepte (Q7.1) ; la règle actuelle repasse en brouillon un devis accepté qu'on modifie et efface son acceptation (contradiction C1 de `etudes/partie-07.md`).
+4. Règles : `documents-de-vente.md` (« Devis, états »), `paiements-et-avoirs.md` (« Demandes répétées »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code civil, 1103, 1116 et 1193 : lus le 10/12/2026 (codes.droit.org, édition du 29/07/2026).
+
+**Questions au professionnel**
+
+- Un avertissement suffit-il, sans blocage ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 7, repère D7 de `etudes/partie-07.md`). Règles écrites le 10/12/2026, hors le devis accepté jamais changé seul, qui attend la décision de l'éditeur sur C1. Maquette à mettre à jour (fiche du devis, N7.1). Réponse d'un professionnel : en attente.
+
+## R70 · Envoyer un document par e-mail : accord du client, preuve de l'envoi, aucun pistage
+
+**Question.** Un client doit-il accepter de recevoir ses factures par e-mail, que garde PILIQI pour prouver un envoi, et peut-il savoir si l'e-mail a été ouvert ?
+
+**Décision de Claude.**
+- L'accord du client est tacite et se retire par une case de sa fiche.
+- Chaque envoi garde le PDF envoyé, son empreinte et l'avis de remise du fournisseur d'e-mails.
+- Aucun pixel ni lien de pistage.
+
+**Pourquoi**
+
+- La transmission et la mise à disposition d'une facture électronique sont soumises à l'acceptation du destinataire (CGI, art. 289, VI, jusqu'au 31/12/2026, puis l'article du CIBS qui le reprend). L'administration admet une acceptation tacite, qui peut notamment résulter de ce que le destinataire traite ou paie la facture reçue ; à défaut, il doit avoir un délai raisonnable pour exiger une facture papier (BOI-TVA-DECLA-30-20-30-10, § 190).
+- L'origine, l'intégrité et la lisibilité de la facture sont assurées de son émission à la fin de sa conservation (289, V) ; une facture sur papier ou en PDF s'appuie sur une piste d'audit fiable (289, VII, 1°) : la caisse sécurisée et le registre signé de l'établissement la tiennent.
+- Un pixel de suivi dans un e-mail demande le consentement du destinataire ; la seule exemption mesure la délivrabilité d'un e-mail demandé, par la date de la dernière ouverture, jamais l'heure, l'adresse IP ni le navigateur (CNIL, délibération n° 2026-042 du 12/03/2026 et questions-réponses du 22/07/2026). Montrer à l'établissement qu'un client a ouvert sa facture n'est pas mesurer la délivrabilité.
+- À Saint-Martin, le PDF envoyé porte « Copie » (règle existante).
+
+**Ce que PILIQI fait**
+
+1. Le premier e-mail d'une facture à un client dit : « Vous recevez vos factures par e-mail. Si vous préférez les recevoir sur papier, dites-le à [établissement]. »
+2. La fiche du client a la case « Préfère recevoir ses factures sur papier », datée, inscrite au journal des événements de l'établissement ; cochée, « Envoyer par e-mail » d'une facture ou d'un avoir est refusé (« Ce client a demandé ses factures sur papier. Imprimez-la et remettez-la-lui. »), et la relance part sans le PDF ; un devis et un reçu partent toujours.
+3. Chaque envoi garde le destinataire, l'objet, le message, l'instant, le membre, le PDF joint (gardé dix ans, comme le document) et son empreinte, l'identifiant du message chez le fournisseur et l'état de remise : « Envoyé », « Remis au serveur du destinataire », « Refusé : adresse inconnue » ou « En échec » avec sa cause.
+4. Aucun pixel, aucun lien de pistage, aucune mesure d'ouverture ; l'état vient des seuls avis du fournisseur d'e-mails.
+5. Un envoi ne part pas avant la validation de la société, dans une société en lecture seule, depuis un établissement fermé, ni d'un membre qui a perdu son accès ou son droit (règles existantes). L'exception de l'accusé de réception d'une rétractation n'est pas écrite : elle attend la décision de l'éditeur sur C6 (R66).
+6. Un envoi par e-mail ne remplace jamais la transmission par la plateforme agréée quand elle est due (partie 9).
+7. Règles : `emails-audit-fichiers.md` (« E-mails »), `catalogue.md` (« Fiche d'un client »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CGI, art. 289, V à VII : lu le 10/12/2026 (codes.droit.org, édition du 21/11/2026).
+- BOI-TVA-DECLA-30-20-30-10 (version BOI-TVA-DECLA-30-20-30-10-20180207), § 180 et § 190 : lus le 10/12/2026 (bofip.impots.gouv.fr).
+- CNIL, questions-réponses du 22/07/2026 sur les pixels dans les courriers électroniques : lues ; délibération n° 2026-042 : résumée.
+
+**Questions au professionnel**
+
+- Un accord tacite suffit-il pour un particulier ?
+- Quel article du CIBS reprend, au 01/01/2027, l'acceptation du destinataire de 289, VI ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 7, repère D8 de `etudes/partie-07.md`). Règles écrites le 10/12/2026, hors l'accusé de réception d'une rétractation en lecture seule (C6). Maquette à mettre à jour (fiche du client, fenêtres « Envoyer par e-mail », N7.2). Réponse d'un professionnel : en attente.
+
+## R71 · Preuves d'exonération : liste fermée, déclaration de l'acquéreur, état gardé à côté de la facture
+
+**Question.** Quelles preuves PILIQI propose-t-il pour chaque vente exonérée, quand la déclaration de l'acquéreur est-elle due, et comment l'« À faire » sait-il ce qui manque ?
+
+**Décision de Claude.**
+- Une liste fermée de preuves par nature d'opération.
+- La déclaration de l'acquéreur attendue au plus tard le 10 du mois qui suit la livraison, avec un modèle prérempli.
+- Un état de preuve gardé à côté de la facture, qui ne change pas.
+
+**Pourquoi**
+
+- La livraison intracommunautaire est présumée prouvée par deux éléments non contradictoires de deux parties indépendantes : deux du premier groupe (lettre de voiture CMR signée, connaissement, lettre de transport aérien, facture du transporteur), ou un du premier et un du second (assurance ou paiement bancaire du transport, document officiel d'une autorité publique, récépissé d'entreposage dans l'État d'arrivée). Quand l'acquéreur transporte, il remet en plus, au plus tard le dixième jour du mois qui suit la livraison, une déclaration écrite qui atteste que les biens ont été transportés par lui ou pour son compte et désigne l'État membre de destination ; elle porte sa date, ses nom et adresse, la quantité et la nature des biens, la date et le lieu d'arrivée, le numéro d'identification du moyen de transport en cas de livraison de moyens de transport, et l'identification de qui accepte les biens en son nom (règlement d'exécution (UE) n° 282/2011, art. 45 bis).
+- L'export se prouve par la certification de sortie, l'exemplaire 3 du DAU visé, le CN23 et la preuve de dépôt pour un envoi postal ; à défaut, un seul élément de preuve alternatif suffit : la déclaration d'importation à destination, un document de transport jusqu'à une destination hors de l'Union, un document douanier de surveillance, ou le document d'accompagnement des produits soumis à accise visé par le bureau de sortie (BOI-TVA-CHAMP-30-30-10-10, § 140 à § 320).
+- La facture d'une livraison intracommunautaire ou d'un service autoliquidé se fait au plus tard le 15 du mois qui suit (CGI, art. 289, I, 3).
+- L'« À faire » ne doit lire que des totaux et des états gardés, jamais tous les documents (`developpement.md`).
+
+**Ce que PILIQI fait**
+
+1. « Noter une preuve » propose la liste de la nature de la facture :
+   - export vers un territoire tiers et livraison vers un autre territoire français : preuve de sortie (« Certification de sortie (MRN) », « Exemplaire 3 du DAU visé par la douane », « Déclaration CN23 et preuve de dépôt postal ») ; à défaut, une seule preuve de remplacement (« Document de transport jusqu'à destination (hors de l'Union pour un export) », « Déclaration d'importation à destination », « Document douanier de surveillance », « Document d'accompagnement des produits soumis à accise visé à la sortie ») ;
+   - livraison intracommunautaire : transport (« Lettre de voiture CMR signée », « Connaissement », « Lettre de transport aérien », « Facture du transporteur ») ; autre élément (« Assurance du transport », « Paiement bancaire du transport », « Document officiel d'une autorité publique », « Récépissé d'entreposage dans l'État d'arrivée ») ; « Déclaration écrite de l'acquéreur » ;
+   - expédition hors de Saint-Martin : « Document de transport », « Document de débarquement ou d'importation à destination ».
+2. État gardé dans une ligne à part pour chaque facture (la facture émise ne change jamais), changé dans la transaction de chaque preuve et de chaque annulation : « Prouvée » (export et livraison vers un autre territoire français : une preuve de sortie ou une preuve de remplacement, qui vaut preuve de sortie pour les rappels et pour la régularisation à 150 jours ; intracommunautaire : la règle des deux éléments et, quand l'acquéreur transporte, sa déclaration ; Saint-Martin : les deux documents), sinon « Incomplète » ou « À fournir », puis « Régularisée » après la régularisation à 150 jours.
+3. Livraison intracommunautaire transportée par l'acquéreur : l'« À faire » attend sa déclaration au plus tard le 10 du mois qui suit la date de la livraison, en rouge le 11 ; « Télécharger le modèle de déclaration », prérempli (facture, client, biens et quantités, adresse de livraison), en français et en anglais, laisse au client la date et le lieu d'arrivée, l'identification de qui reçoit les biens, le numéro d'identification d'un moyen de transport vendu et la signature.
+4. Une preuve porte son type, sa référence, sa date (au plus tard le jour de la saisie), « Établie par » (règle existante) et, selon Q7.9, sa pièce. La note d'une preuve et son annulation portent chacune leur jeton de demande répétée.
+5. Les produits soumis à accise (alcools, tabacs, produits énergétiques) expédiés hors de France circulent sous un document administratif électronique (DAE), que PILIQI ne fait pas : limite connue, dite à la création de l'établissement d'après son code d'activité ; sa référence, une fois visé à la sortie, se note comme preuve.
+6. Règles : `territoires-et-ventes-hors-de-france.md` (« Preuves d'export et de livraison »), `societe-et-etablissements.md` (« Limites connues »), `paiements-et-avoirs.md` (« Demandes répétées ») ; compléments de R11 et de D11.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Règlement d'exécution (UE) n° 282/2011, art. 45 bis (inséré par le règlement (UE) 2018/1912, CELEX 32018R1912) : lu le 10/12/2026 (EUR-Lex). Le numéro d'identification du moyen de transport n'y est demandé qu'en cas de livraison de moyens de transport, et non pour le véhicule qui transporte, comme l'étude le lisait.
+- BOI-TVA-CHAMP-30-30-10-10 (version publiée le 18/11/2013), § 140 à § 380 : lu le 10/12/2026. § 240 : « la production de l'un des éléments de preuve alternatif » suffit ; l'étude demandait à tort un document de transport et une déclaration d'importation ensemble, et omettait les § 270 et § 280.
+- CGI, art. 289, I, 3 : lu le 10/12/2026 (codes.droit.org, édition du 21/11/2026).
+
+**Questions au professionnel**
+
+- Un seul document de transport jusqu'à destination suffit-il en pratique à prouver un export sans certification de sortie, comme le BOFiP l'admet ?
+- Le modèle de déclaration, prérempli en français et en anglais, convient-il ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 7, repère D9 de `etudes/partie-07.md`), corrigée le même jour à la lecture de l'art. 45 bis et du BOFiP. Règles écrites le 10/12/2026. Maquette à dessiner (N7.4, N7.5). Réponse d'un professionnel : en attente.
+
+## R72 · Détaxe : bordereau de plusieurs tickets, seuil, limite du visa
+
+**Question.** Un bordereau de détaxe peut-il couvrir plusieurs tickets, que fait PILIQI sous le seuil, et jusqu'à quand un visa se note-t-il ?
+
+**Décision de Claude.**
+- Un bordereau désigne un ou plusieurs tickets du même établissement, faits sur trois jours calendaires au plus.
+- PILIQI avertit à 100,00 € TTC ou moins, sans refuser.
+- Le visa se note au plus tard le dernier jour du troisième mois qui suit le mois du premier ticket ; passé ce jour sans visa, la vente reste à la TVA française et sort de l'« À faire ».
+
+**Pourquoi**
+
+- La livraison à un voyageur qui n'a ni domicile ni résidence habituelle dans l'Union est exonérée si les biens quittent l'Union avant la fin du troisième mois qui suit celui de la livraison, si leur valeur globale TTC dépasse le montant fixé par arrêté, et hors tabac manufacturé et approvisionnement commercial (CGI, art. 262, I, 2°, a à d).
+- Le seuil est de plus de 100 € TTC : aucune exonération à 100 € ou moins ; il s'apprécie sur les biens achetés dans un même commerce, ou en trois jours calendaires dans plusieurs commerces d'une même ville identifiés sous un même numéro de TVA intracommunautaire (BOI-TVA-CHAMP-30-30-10-20, § 210). Des achats faits dans d'autres établissements de la société, dans la même ville, peuvent donc compter, et un établissement ne les voit pas : PILIQI avertit sans refuser. Pour un seul commerce, le BOFiP ne fixe pas de durée : réunir les tickets d'un même établissement faits sur trois jours calendaires au plus est un choix prudent de PILIQI.
+- Le vendeur détient un bordereau visé à une date antérieure au dernier jour du troisième mois qui suit la livraison (§ 200) ; six mois ne valent que pour la détaxe accordée dès l'achat (§ 290), que PILIQI ne fait pas.
+- Un bordereau se crée dans PABLO, hors de PILIQI, et peut regrouper plusieurs achats du voyageur.
+
+**Ce que PILIQI fait**
+
+1. « Noter le bordereau » sur la fiche d'un ticket propose d'y ajouter d'autres tickets du même établissement, entièrement payés, sans bordereau non annulé, faits sur trois jours calendaires au plus ; le bordereau garde leur TTC total, figé.
+2. Total de 100,00 € TTC ou moins : « Le seuil de la détaxe est de plus de 100 € TTC. Vérifiez que le bordereau est accepté. », sans refus.
+3. Le visa se note une fois par bordereau (règle existante), à une date au plus tôt celle du dernier ticket, au plus tard le jour de la saisie et le dernier jour du troisième mois qui suit le mois du premier ticket ; au-delà : « Le visa devait être obtenu avant le JJ/MM : la vente reste à la TVA française. »
+4. Le lendemain de cette date, sans visa, le bordereau sort de l'« À faire » ; la fiche du ticket dit « Sans visa dans le délai : la vente reste à la TVA française ».
+5. Un numéro de bordereau est unique dans l'établissement ; un ticket n'est que dans un bordereau non annulé ; la note d'un bordereau et son annulation portent chacune leur jeton de demande répétée.
+6. Règles : `territoires-et-ventes-hors-de-france.md` (« Détaxe »), `paiements-et-avoirs.md` (« Demandes répétées ») ; complément de R2.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CGI, art. 262, I, 2°, a à d : lu le 10/12/2026 (codes.droit.org, édition du 21/11/2026).
+- BOI-TVA-CHAMP-30-30-10-20 (version BOI-TVA-CHAMP-30-30-10-20-20260211), § 200, § 210 et § 290 : lus le 10/12/2026. Ils tranchent la question de l'étude (un jour ou trois jours) : trois jours calendaires valent pour plusieurs commerces d'une même ville ; pour un seul commerce, le texte ne dit rien de la durée.
+- Circulaire de la douane du 24/04/2026 sur la vente en détaxe : non lue (portail de secours de la douane en maintenance, deux essais le 10/12/2026).
+
+**Questions au professionnel**
+
+- Pour un bordereau de plusieurs jours, le délai du visa part-il du premier ou du dernier achat ?
+- Le BOFiP veut un visa « à une date antérieure au dernier jour du troisième mois suivant » (§ 200), le CGI une sortie « avant la fin du troisième mois » ; PILIQI suit le CGI et accepte un visa daté de ce dernier jour : est-ce juste ?
+- Pour un seul commerce, des achats faits sur plusieurs jours se réunissent-ils pour le seuil ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 7, repère D10 de `etudes/partie-07.md`), corrigée le même jour à la lecture du BOFiP. Règles écrites le 10/12/2026. Maquette à dessiner (N7.6). Réponse d'un professionnel : en attente.
+
+## R73 · Ventes dans l'Union : état récapitulatif
+
+**Question.** PILIQI aide-t-il la société à déposer l'état récapitulatif de ses livraisons intracommunautaires et de ses services autoliquidés ?
+
+**Décision de Claude.**
+- PILIQI prépare chaque mois, dans l'espace de la société, la liste par client et par numéro de TVA de ces opérations, avoirs compris, téléchargeable.
+- Il ne la dépose jamais.
+- La déclaration statistique reste une limite connue.
+
+**Pourquoi**
+
+- Toute société identifiée à la TVA dépose un état récapitulatif des clients à qui elle a livré des biens exonérés vers un autre État membre, et un état des clients à qui elle a fourni des services dont ils sont redevables de la taxe dans leur État ; chacun donne le numéro de TVA de la société, celui du client, le montant total par client du mois où la taxe est devenue exigible dans l'autre État, et les régularisations du mois où elles sont notifiées (CGI, art. 289 B, II et III) ; les documents de l'état des livraisons se gardent six ans (289 B, IV, B).
+- Sans état récapitulatif complet, la livraison intracommunautaire perd son exonération, sauf justification (art. 262 ter, I, 1°, deuxième alinéa).
+- La taxe d'une livraison intracommunautaire devient exigible à l'émission de la facture, ou à l'expiration du délai de facturation (le 15 du mois qui suit) si aucune facture n'a été émise avant, sans effet des acomptes (directive 2006/112/CE, art. 67 et 222) ; celle d'un service autoliquidé, quand il est rendu, à la fin de chaque période pour un service à décomptes ou paiements successifs, ou à l'encaissement d'un acompte reçu avant (art. 63 à 65), sans les dérogations de l'art. 66 ; un service continu de plus d'un an sans décompte ni paiement est réputé rendu à la fin de chaque année civile (art. 64, 2).
+- Les douanes reçoivent ces états chaque mois, en ligne ; la déclaration statistique des échanges de biens demande des codes de nomenclature et des masses que PILIQI n'a pas.
+
+**Ce que PILIQI fait**
+
+1. La page « Ventes dans l'Union » de l'espace de la société (N7.9), pour un mois : deux listes, « Livraisons intracommunautaires » et « Services autoliquidés par le client », une ligne par numéro de TVA du client tel qu'il est écrit sur les documents, tous les établissements de la société réunis, avec le montant HT du mois et les avoirs en régularisation négative. Un client au numéro XI (Irlande du Nord) n'entre que dans la liste des livraisons ; une vente à distance à un particulier n'entre dans aucune.
+2. Mois de chaque montant : une livraison, au mois de la date de sa facture, ou au mois qui suit celui de la livraison quand sa facture est datée après le 15 de ce mois-là ; un service, au mois où il est rendu (le dernier jour de sa date de la livraison ou de la prestation, fin de chaque période pour un service facturé par périodes), ou, pour sa part payée d'avance, au mois où l'acompte est reçu ; un avoir, au mois de son émission. L'étude comptait toute facture au mois de sa date : c'est faux pour un service rendu un autre mois et pour une livraison facturée tard.
+3. Téléchargement en CSV et en XLSX (règles des exports, `emails-audit-fichiers.md`) ; chaque téléchargement s'inscrit au journal d'audit.
+4. Le 1er de chaque mois, l'« À faire » de l'espace de la société dit, à qui y voit la TVA de la société, sans montant : « Ventes dans l'Union de [mois] : déposez l'état récapitulatif sur le site des douanes. » quand le mois précédent en compte.
+5. Elle lit des totaux par mois, tenus à chaque émission, jamais les documents ; elle ne s'ouvre qu'à qui voit la TVA de la société (le propriétaire, l'administrateur de tous les établissements et le comptable), l'expert-comptable déclaré seulement si sa déclaration couvre tous les établissements de la société, car la liste montre les numéros de TVA des clients de chacun ; c'est une lecture nouvelle hors de l'établissement, écrite dans `isolation-et-lectures.md` : sans aucun établissement ni aucun numéro de document, jamais dans un établissement.
+6. Limites connues : PILIQI ne dépose rien ; la déclaration statistique (EMEBI) et les ventes faites hors de PILIQI restent à la société.
+7. Règles : `territoires-et-ventes-hors-de-france.md` (« État récapitulatif des ventes dans l'Union »), `charges-et-tva.md` (« Page « TVA » »), `isolation-et-lectures.md` (« Société »), `societe-et-etablissements.md` (« Limites connues »), `tableau-de-bord.md` (« À faire » de l'espace de la société).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CGI, art. 262 ter et 289 B : lus le 10/12/2026 (codes.droit.org, édition du 21/11/2026). 289 B rattache chaque montant au mois où la taxe est devenue exigible dans l'autre État membre (II, 3° et III, 3°), et chaque régularisation au mois où elle est notifiée (II, 5° et III, 4°).
+- Directive 2006/112/CE (version consolidée du 14/04/2025, CELEX 02006L0112-20250414), art. 63 à 67 et 69 : lus le 10/12/2026 (EUR-Lex). 289 B renvoie encore au « 1 de l'article 69 » pour les livraisons ; dans la version consolidée, l'exigibilité de la livraison intracommunautaire est à l'art. 67, et l'art. 69 vise les acquisitions.
+- Douane, état récapitulatif TVA, EMEBI et déclaration européenne de services : résumés (date de dépôt du dixième jour ouvrable du mois qui suit, non confirmée).
+
+**Questions au professionnel**
+
+- Le mois de rattachement retenu (date de la facture d'une livraison, bornée au mois qui suit la livraison ; mois où le service est rendu, ou fin de chaque période facturée) est-il le bon ? Un service autoliquidé continu de plus d'un an, sans décompte ni paiement, se rattache à la fin de chaque année civile (art. 64, 2) : PILIQI ne le voit pas ; faut-il le dire à la société ?
+- Quel format le site des douanes attend-il, et à quelle date l'état se dépose-t-il ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 7, repère D11 de `etudes/partie-07.md`), corrigée le même jour à la lecture de 289 B pour le mois de rattachement. Règles écrites le 10/12/2026. Maquette à dessiner (N7.9). Réponse d'un professionnel : en attente.
+
 ## Q2 · Catégorie E ou O d'une prestation à un professionnel établi hors de l'Union (en attente de l'éditeur)
 
 - Règle actuelle : O (`facture-electronique.md`, écrite le 13/11/2026), contre le choix E de l'éditeur du 12/11/2026 (Q427).
@@ -4040,7 +4503,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | S17 | Caisse sécurisée et attestation | Une attestation de l'éditeur par établissement ; « caisse sécurisée », jamais « certifiée » | `caisse-et-clotures.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | S18 | TVA non récupérable sur les charges | Pourcentages de TVA déductible par nature de ligne, deux lignes d'une même pièce pouvant avoir deux natures, corrigés par le comptable ; cadeaux cumulés par bénéficiaire, avec TVA collectée au dépassement | `charges-et-tva.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | S19 | TVA des prestations de services | Exigible à chaque encaissement, répartie en cumul sur les parts du document et gardée à chaque événement, restauration sur place comprise, sauf option pour les débits (réglage daté avec sa mention) ; minorée quand la contrepartie est rendue ; un montant d'une période déjà déclarée compte sur la déclaration en cours | `tva-exigible-et-regimes.md`, `charges-et-tva.md`, `facture-electronique.md`, `prix-et-tva.md`, `paiements-et-avoirs.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
-| S20 | Acomptes reçus avant la facture | Tout acompte s'enregistre dans la caisse, avec sa TVA exigible à l'encaissement, répartie sur les parts du devis ; régularisation au mois de la facture finale ; avoir d'acompte ; paiement reçu avant tout document : un document fait après, jamais antidaté | `tva-exigible-et-regimes.md`, `documents-de-vente.md`, `prix-et-tva.md`, `paiements-et-avoirs.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 6) |
+| S20 | Acomptes reçus avant la facture | Tout acompte s'enregistre dans la caisse, avec sa TVA exigible à l'encaissement, répartie sur les parts du devis ; régularisation au mois de la facture finale ; avoir d'acompte ; paiement reçu avant tout document : un document fait après, jamais antidaté | `tva-exigible-et-regimes.md`, `documents-de-vente.md`, `prix-et-tva.md`, `paiements-et-avoirs.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 6) ; complétée le 10/12/2026 (partie 7) |
 | S21 | Rachat sans pièce d'identité | Pas de rachat sans pièce présentée, aucune copie ni photo de la pièce (remplace LP3) | `achats-et-stock.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | S22 | Effacer l'identité du vendeur au bout de dix ans | L'identité s'efface le lendemain du dixième anniversaire de la clôture de l'exercice de l'inscription ; la ligne reste | `achats-et-stock.md`, `caisse-et-clotures.md` | Décision prise ; réponse en attente |
 | S23 | Dépôt-vente | Objet inscrit au livre, vendu au nom de l'établissement sur la marge, marge = prix − somme due au déposant | `achats-et-stock.md`, `prix-et-tva.md` | Décision prise ; réponse en attente |
@@ -4056,8 +4519,8 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | D7 | Ventes exonérées | Ligne exonérée avec son motif, listé par l'article du CIBS et déclaré par la société ; hors facture électronique | `prix-et-tva.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | D8 | Débours | Ligne « Débours » hors base de la TVA, hors chiffre d'affaires et hors de la CA3, avec sa pièce | `prix-et-tva.md`, `documents-de-vente.md`, `charges-et-tva.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | D9 | Objets d'occasion | Livre de police, rachats, dépôt-vente et marge s'ouvrent par la case « Objets d'occasion » | `societe-et-etablissements.md`, `achats-et-stock.md` | Décision prise ; réponse en attente |
-| D10 | Vente à distance dans l'Union | TVA française tant que 10 000 € HT ne sont dépassés ni l'année précédente ni l'année en cours, services électroniques compris, avertissement à 8 000 €, refus jusqu'à la fin de l'année qui suit un dépassement, case datée | `territoires-et-ventes-hors-de-france.md` | Décision prise, complétée le 08/12/2026 ; la loi change la décision de l'éditeur ; maquette à mettre à jour ; réponse en attente |
-| D11 | Guyane, Mayotte et collectivités d'outre-mer | Les cinq territoires entrent sans TVA ; TGCA de Saint-Martin calculée comme la TVA, état arrondi à l'euro ; taxe de séjour de 5 % à Saint-Barthélemy et à Saint-Pierre-et-Miquelon ; régime de TVA exigé seulement dans un territoire de la TVA ; livraison vers un autre territoire français exonérée | `prix-et-tva.md`, `territoires-et-ventes-hors-de-france.md`, `societe-et-etablissements.md`, `documents-de-vente.md`, `caisse-et-clotures.md`, `emails-audit-fichiers.md`, `charges-et-tva.md`, `facture-electronique.md`, `outillage.md`, `tableau-de-bord.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| D10 | Vente à distance dans l'Union | TVA française tant que 10 000 € HT ne sont dépassés ni l'année précédente ni l'année en cours, services électroniques compris, avertissement à 8 000 €, refus jusqu'à la fin de l'année qui suit un dépassement, case datée | `territoires-et-ventes-hors-de-france.md` | Décision prise, complétée le 08/12/2026 ; la loi change la décision de l'éditeur ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 7) |
+| D11 | Guyane, Mayotte et collectivités d'outre-mer | Les cinq territoires entrent sans TVA ; TGCA de Saint-Martin calculée comme la TVA, état arrondi à l'euro ; taxe de séjour de 5 % à Saint-Barthélemy et à Saint-Pierre-et-Miquelon ; régime de TVA exigé seulement dans un territoire de la TVA ; livraison vers un autre territoire français exonérée | `prix-et-tva.md`, `territoires-et-ventes-hors-de-france.md`, `societe-et-etablissements.md`, `documents-de-vente.md`, `caisse-et-clotures.md`, `emails-audit-fichiers.md`, `charges-et-tva.md`, `facture-electronique.md`, `outillage.md`, `tableau-de-bord.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 7) |
 | D12 | Micro-entrepreneurs | PILIQI produit le livre des recettes et le registre des achats | `emails-audit-fichiers.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | D13 | Formes juridiques et tailles | La forme ne change que les mentions d'identité ; personnes publiques administratives et assujetti unique refusés | `inscription-et-verification.md`, `societe-et-etablissements.md` | Décision prise ; réponse en attente |
 | D14 | Codes d'activité : la NAF 2025 | PILIQI lit le code avec sa nomenclature ; les cabinets sont 69.20Y ou 69.20Z | `societe-et-etablissements.md`, `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
@@ -4078,7 +4541,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | EQ14 | Déclaration de soupçon | Aucun champ, case ni statut dans PILIQI ; l'expert-comptable la fait lui-même | `cabinets.md`, `isolation-et-lectures.md` | Décision prise ; réponse en attente |
 | EQ15 | Secret entre les membres | Un membre ne voit que les dossiers où il a un rôle ; données des salariés réservées à la paie et au signataire | `cabinets.md`, `isolation-et-lectures.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | R1 | Dépôt de garantie gardé | Indemnité pour un dommage, hors TVA, avec son reçu ; paiement taxable du mode « Dépôt de garantie » pour une facture due ; le reste rendu | `prix-et-tva.md`, `paiements-et-avoirs.md`, `documents-de-vente.md` | Décision prise le 08/12/2026 ; la loi change la décision de l'éditeur ; maquette à mettre à jour ; réponse en attente |
-| R2 | Détaxe : régularisation au visa | Au visa noté, la vente devient une exportation exonérée, régularisée sur la déclaration de la période du visa ; complétée par R15 et R18 | `territoires-et-ventes-hors-de-france.md`, `tva-exigible-et-regimes.md` | Décision prise le 08/12/2026, complétée le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| R2 | Détaxe : régularisation au visa | Au visa noté, la vente devient une exportation exonérée, régularisée sur la déclaration de la période du visa ; complétée par R15 et R18 | `territoires-et-ventes-hors-de-france.md`, `tva-exigible-et-regimes.md` | Décision prise le 08/12/2026, complétée le 09/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 7) |
 | R3 | Clôtures du mois et de l'exercice, grands totaux | Clôture signée de chaque mois et de chaque exercice ; grands totaux perpétuels, chacun à part | `caisse-et-clotures.md` | Décision prise le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R4 | CA3 déposées hors de PILIQI | Une société sans cabinet lié, un cabinet pour sa propre TVA compris, note chaque CA3 déposée, qui ancre la chaîne du crédit | `charges-et-tva.md`, `tva-exigible-et-regimes.md` | Décision prise le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R5 | Adresse d'un établissement en diffusion partielle | Voie et code postal obligatoires à la création et sur la fiche, le complément facultatif ; le recommandé part toujours à l'adresse officielle du siège ; sans adresse lisible, aucun courrier, et le dépôt de pièces s'ouvre aussitôt | `societe-et-etablissements.md`, `inscription-et-verification.md` | Décision prise le 09/12/2026, précisée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente |
@@ -4087,7 +4550,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R8 | Double authentification et appareil retenu | TOTP, dix codes de secours hachés ; obligatoire pour le propriétaire, les administrateurs et les comptes d'un cabinet, proposée aux autres ; mot de passe et code pour la gérer ; témoin de l'appareil retenu exempté de consentement, posé à la demande | `connexion-et-securite.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R9 | Réponse unique, liens et pièces déposées | Une seule réponse pour tout refus de connexion, de code ou de lien ; liens à usage unique (24 heures, 7 jours, 60 minutes) ; pièces limitées, chiffrées, effacées au plus tard 30 jours après leur dépôt | `connexion-et-securite.md`, `inscription-et-verification.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R10 | Ticket transformé en facture | Avoir d'annulation interne et facture identique, émise le jour du geste, datée du ticket pour l'opération, payée par l'avoir ; aussi pour un professionnel ; ni stock ni encaissement | `documents-de-vente.md`, `paiements-et-avoirs.md`, `achats-et-stock.md`, `caisse-et-clotures.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
-| R11 | Preuve d'une livraison intracommunautaire | Deux éléments de deux parties indépendantes, de la société et du client ; « Établie par » obligatoire ; annulation tracée ; rappel sans blocage | `territoires-et-ventes-hors-de-france.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| R11 | Preuve d'une livraison intracommunautaire | Deux éléments de deux parties indépendantes, de la société et du client ; « Établie par » obligatoire ; annulation tracée ; rappel sans blocage | `territoires-et-ventes-hors-de-france.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 7) |
 | R12 | Achats hors de France | TVA de l'acquisition autoliquidée à son exigibilité ; TVA d'importation recopiée de la douane ; frais d'approche dans le coût ; taux de change à source fermée | `achats-et-stock.md`, `prix-et-tva.md`, `tva-exigible-et-regimes.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R13 | Circuit international | Facture électronique entre assujettis établis en France ; e-reporting international « out » et « in », jamais pour une importation | `facture-electronique.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R14 | Avoir d'un fournisseur sur une charge | Rattaché à la charge, montants de la note, déduction réduite au mois de la note ; note « nette de taxe » sans TVA | `charges-et-tva.md`, `tva-exigible-et-regimes.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
@@ -4139,3 +4602,14 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R60 | Jour de réception d'un paiement, chèque impayé | Chèque : remise ou arrivée par la poste ; carte : opération ; virement : crédit du compte ; contre-passation avec motif, à la date du rejet | `paiements-et-avoirs.md` | Décision prise le 10/12/2026 ; jour d'une carte à confirmer ; réponse en attente |
 | R61 | Titres-restaurant | Avertissement le dimanche et un jour férié ; produits admis dans l'aide, datée ; réforme non publiée, prise à sa date | `caisse-et-clotures.md` | Décision prise le 10/12/2026 ; réforme à relire ; réponse en attente |
 | R62 | Séries de numérotation | Une série par nature, par établissement et par année, sans trou, PRÉFIXE-CODE-ANNÉE-NUMÉRO | `documents-de-vente.md`, `caisse-et-clotures.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
+| R63 | Numéroter et émettre un devis | Numéro et date à la première émission, par e-mail ou « Émettre » ; numéro gardé ; brouillon « sans valeur d'offre » ; devis émis traité comme envoyé | `documents-de-vente.md` | Décision prise le 10/12/2026 ; règles écrites ; maquette à mettre à jour ; réponse en attente |
+| R64 | Mentions d'un devis à un particulier | Date ou délai d'exécution, validité, médiateur ; métiers à devis réglementé en limites connues | `documents-de-vente.md`, `societe-et-etablissements.md`, `tableau-de-bord.md` | Décision prise le 10/12/2026 ; règles écrites ; liste des métiers à confirmer ; réponse en attente |
+| R65 | Accepter un devis en ligne | Deux temps ; « Accepter le devis avec obligation de paiement » ; étapes, langue, conservation ; PDF dès la première visite | `documents-de-vente.md`, `societe-et-etablissements.md` | Décision prise le 10/12/2026 ; règles écrites hors le PDF (C2, à l'éditeur) ; maquette à dessiner ; réponse en attente |
+| R66 | Se rétracter en ligne | « Renoncer au contrat ici » pendant le délai ; accusé de réception ; « Rétracté » ; rendre dans les quatorze jours ; exclusions de L. 221-28 | `documents-de-vente.md`, `paiements-et-avoirs.md` | Décision prise le 10/12/2026 ; règles écrites pour « Rétracté » et la rétractation notée, le reste à l'éditeur (C3, C6, C7, Q6.1) ; maquette à dessiner ; réponse en attente |
+| R67 | Devis signé hors de l'établissement | Case sur tout devis à un particulier ; aucun paiement avant la fin du septième jour, sauf urgence demandée | `documents-de-vente.md`, `paiements-et-avoirs.md`, `societe-et-etablissements.md` | Décision prise le 10/12/2026 ; règles écrites hors C4 et C7 (à l'éditeur) ; décompte à confirmer ; réponse en attente |
+| R68 | Réponse notée par l'établissement | Forme, date, signataire, document signé ; caduque après la validité ; avertissement au-delà de 1 500 € | `documents-de-vente.md`, `paiements-et-avoirs.md` | Décision prise le 10/12/2026 ; règles écrites ; montant du décret à confirmer ; réponse en attente |
+| R69 | Retirer ou changer une offre | Permis avec avertissement et trace ; client informé ; devis accepté jamais changé seul | `documents-de-vente.md`, `paiements-et-avoirs.md` | Décision prise le 10/12/2026 ; règles écrites hors le devis accepté (C1, à l'éditeur) ; réponse en attente |
+| R70 | Envoi par e-mail | Accord tacite, case « Préfère recevoir ses factures sur papier » ; PDF, empreinte et avis de remise gardés ; aucun pistage | `emails-audit-fichiers.md`, `catalogue.md` | Décision prise le 10/12/2026 ; règles écrites ; article du CIBS à relire ; réponse en attente |
+| R71 | Preuves d'exonération | Liste fermée par nature, une seule preuve de remplacement pour l'export ; déclaration de l'acquéreur au plus tard le 10 du mois qui suit, modèle prérempli ; état gardé à côté de la facture ; DAE en limite connue | `territoires-et-ventes-hors-de-france.md`, `societe-et-etablissements.md`, `paiements-et-avoirs.md` | Décision prise et corrigée le 10/12/2026 ; règles écrites ; maquette à dessiner ; réponse en attente |
+| R72 | Détaxe | Bordereau de plusieurs tickets sur trois jours ; avertissement à 100 € TTC ou moins ; visa au plus tard le dernier jour du troisième mois | `territoires-et-ventes-hors-de-france.md`, `paiements-et-avoirs.md` | Décision prise et corrigée le 10/12/2026 ; règles écrites ; circulaire non lue ; réponse en attente |
+| R73 | Ventes dans l'Union | Liste mensuelle par numéro de TVA du client, au mois d'exigibilité, avoirs compris, téléchargeable, jamais déposée ; lecture permise à qui voit la TVA de la société ; EMEBI en limite connue | `territoires-et-ventes-hors-de-france.md`, `charges-et-tva.md`, `isolation-et-lectures.md`, `societe-et-etablissements.md`, `tableau-de-bord.md` | Décision prise et corrigée le 10/12/2026 ; règles écrites ; date de dépôt à confirmer ; réponse en attente |

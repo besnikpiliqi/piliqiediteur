@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Module 2d · images</title>
+<style>
+:root{
+  --fond:#F6F7F9;--surface:#FFFFFF;--texte:#111827;--texte-2:#4B5563;--trait:#E5E7EB;
+  --accent:#047857;--accent-fond:#ECFDF5;--indigo:#4338CA;--indigo-fond:#EEF2FF;
+  --ombre:0 1px 2px rgba(16,24,40,.06),0 0 0 1px rgba(16,24,40,.06);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --fond:#0B0F17;--surface:#131A26;--texte:#F3F4F6;--texte-2:#AEB6C2;--trait:#263042;
+    --accent:#6EE7B7;--accent-fond:rgba(16,185,129,.14);--indigo:#A5B4FC;--indigo-fond:rgba(99,102,241,.16);
+    --ombre:0 0 0 1px rgba(255,255,255,.08);
+  }
+}
+:root[data-theme="dark"]{
+  --fond:#0B0F17;--surface:#131A26;--texte:#F3F4F6;--texte-2:#AEB6C2;--trait:#263042;
+  --accent:#6EE7B7;--accent-fond:rgba(16,185,129,.14);--indigo:#A5B4FC;--indigo-fond:rgba(99,102,241,.16);
+  --ombre:0 0 0 1px rgba(255,255,255,.08);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--texte);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.page{max-width:1320px;margin:0 auto;padding:32px 16px 64px}
+h1{margin:0 0 4px;font-size:28px;line-height:1.2;letter-spacing:-.02em}
+.chapeau{margin:0 0 20px;color:var(--texte-2);max-width:90ch}
+.sommaire{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 32px;padding:0;list-style:none}
+.sommaire a{display:inline-block;padding:6px 12px;border-radius:999px;background:var(--surface);box-shadow:var(--ombre);color:var(--texte);text-decoration:none;font-weight:600;font-size:14px}
+.sommaire__groupe{flex-basis:100%;margin-top:8px;font-size:13px;font-weight:700;color:var(--texte-2)}
+.groupe{margin:48px 0 6px;font-size:22px;letter-spacing:-.01em}
+.groupe__chapeau{margin:0 0 16px;color:var(--texte-2)}
+.ecran{margin:16px 0 32px;padding:20px;border-radius:18px;background:var(--surface);box-shadow:var(--ombre)}
+.ecran__tete{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin:0 0 6px}
+.ecran h3{margin:0;font-size:19px;letter-spacing:-.01em}
+.espace{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;font-weight:600}
+.espace--public{background:var(--trait);color:var(--texte)}
+.espace--societe{background:var(--accent-fond);color:var(--accent)}
+.espace--etablissement{background:var(--indigo-fond);color:var(--indigo)}
+.fichier{font:600 12.5px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--texte-2)}
+.ecran p{margin:0 0 14px;color:var(--texte-2);max-width:90ch}
+.ecran p a{color:var(--texte)}
+code{font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.grille{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.grille--telephone{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:14px}
+figure{margin:0;min-width:0}
+.cadre{border-radius:12px;overflow:hidden;box-shadow:var(--ombre);background:var(--fond)}
+.cadre img{display:block;width:100%;height:auto}
+figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
+@media (max-width:760px){
+  .grille{grid-template-columns:minmax(0,1fr)}
+  .grille--telephone{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+.etiquette{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;font-weight:600;background:var(--trait);color:var(--texte)}
+.sommaire__groupe a{display:none}
+
+.grille--trois{grid-template-columns:repeat(3,minmax(0,1fr))}
+.grille--trois.grille--telephone{margin-top:14px}
+.etiquette--ajout{background:var(--indigo-fond);color:var(--indigo)}
+.ecran .etiquette+.etiquette{margin-left:0}
+@media (max-width:760px){.grille--trois,.grille--trois.grille--telephone{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<main class="page">
+  <h1>Vérification du cabinet, modernisée</h1>
+  <p class="chapeau">24 écrans de la vérification du cabinet (espace du cabinet d’expertise comptable), redessinés dans l’aspect des écrans modernes de la société, chacun en mode clair et sombre, à 1&nbsp;280&nbsp;px et à 390&nbsp;px (96 images, au facteur 2). 7 sont des états ajoutés (les fenêtres des gestes et la bulle « i » ouverte). Pour chaque écran qui existe aujourd’hui, l’écran de départ de la maquette est à côté. Le fond ne change pas : seul l’aspect change. Données fictives, ancrées au 03/12/2027. Chaque écran s’ouvre aussi en page HTML autonome ; le détail est dans <code>LISEZMOI.md</code>.</p>
+  <ul class="sommaire">
+    <li><a href="#VC1-verification-cabinet-v2">VC1-verification-cabinet-v2</a></li>
+    <li><a href="#VC2-verification-cabinet-69-20Y-attestation">VC2-verification-cabinet-69-20Y-attestation</a></li>
+    <li><a href="#VC2-verification-cabinet-verifiee">VC2-verification-cabinet-verifiee</a></li>
+    <li><a href="#VC2-bulle-inscription">VC2-bulle-inscription</a></li>
+    <li><a href="#VC3-courrier-attente">VC3-courrier-attente</a></li>
+    <li><a href="#VC3-courrier-epuise">VC3-courrier-epuise</a></li>
+    <li><a href="#VC3-code-expire-bientot">VC3-code-expire-bientot</a></li>
+    <li><a href="#VC3-nouveau-courrier">VC3-nouveau-courrier</a></li>
+    <li><a href="#VC3-depot-de-pieces">VC3-depot-de-pieces</a></li>
+    <li><a href="#VC3-piece-deposee">VC3-piece-deposee</a></li>
+    <li><a href="#VC4-declarer">VC4-declarer</a></li>
+    <li><a href="#VC4-ordre-a-declarer">VC4-ordre-a-declarer</a></li>
+    <li><a href="#VC4-ordre-a-reverifier">VC4-ordre-a-reverifier</a></li>
+    <li><a href="#VC4-ordre-en-attente">VC4-ordre-en-attente</a></li>
+    <li><a href="#VC4-modifier">VC4-modifier</a></li>
+    <li><a href="#VC4-ordre-introuvable">VC4-ordre-introuvable</a></li>
+    <li><a href="#VC4-attestation">VC4-attestation</a></li>
+    <li><a href="#VC4-ordre-radiee">VC4-ordre-radiee</a></li>
+    <li><a href="#VC5-code-en-attente">VC5-code-en-attente</a></li>
+    <li><a href="#VC6-cabinet-suspendu">VC6-cabinet-suspendu</a></li>
+    <li><a href="#VC6-cabinet-resilie">VC6-cabinet-resilie</a></li>
+    <li><a href="#VC6-cabinet-revoque">VC6-cabinet-revoque</a></li>
+    <li><a href="#VC7-membre-a-declarer">VC7-membre-a-declarer</a></li>
+    <li><a href="#VC7-membre-verifiee">VC7-membre-verifiee</a></li>
+  </ul>
+  <h2 class="groupe">Vérification du cabinet (7 bis.2), modernisée</h2>
+  <p class="groupe__chapeau">Ces écrans fixent l’aspect moderne de l’espace du cabinet : barre du haut et menu de la société, cartes, pastilles d’état, bulles « i ». Les parties 13 à 18 le reprendront.</p>
+<section class="ecran" id="VC1-verification-cabinet-v2">
+    <div class="ecran__tete"><h3>Vérification du cabinet (v2)</h3><span class="etiquette">Modernisé</span><span class="fichier">VC1-verification-cabinet-v2</span></div>
+    <p>L’écran « Vérification du cabinet » (211) est redessiné dans l’aspect des écrans modernes : barre du haut et menu de la société, cartes, pastille de validation en haut, code d’activité en grand, n° d’inscription et conseil régional en deux repères ; le fond ne change pas. <a href="VC1-verification-cabinet-v2.html">Ouvrir la page</a></p>
+    <div class="grille grille--trois">
+      <figure><div class="cadre"><img src="depart-VC1-verification-cabinet-v2-clair-1280.webp" alt="Écran d’origine de la maquette, 1280 px"></div><figcaption>Départ · maquette actuelle · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC1-verification-cabinet-v2-clair-1280.webp" alt="Vérification du cabinet (v2), mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC1-verification-cabinet-v2-sombre-1280.webp" alt="Vérification du cabinet (v2), mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--trois grille--telephone">
+      <figure><div class="cadre"><img src="depart-VC1-verification-cabinet-v2-clair-390.webp" alt="Écran d’origine de la maquette, 390 px"></div><figcaption>Départ · maquette actuelle · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC1-verification-cabinet-v2-clair-390.webp" alt="Vérification du cabinet (v2), mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC1-verification-cabinet-v2-sombre-390.webp" alt="Vérification du cabinet (v2), mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="VC2-verification-cabinet-69-20Y-attestation">
+    <div class="ecran__tete"><h3>Vérification du cabinet · 69.20Y et attestation</h3><span class="etiquette">Modernisé</span><span class="fichier">VC2-verification-cabinet-69-20Y-attestation</span></div>
+    <p>Même écran que VC2 « vérifié », avec un code 69.20Y (NAF 2025, que le répertoire donne dès le 01/01/2027) et une inscription vérifiée sur l’attestation du conseil régional. <a href="VC2-verification-cabinet-69-20Y-attestation.html">Ouvrir la page</a></p>
+    <div class="grille grille--trois">
+      <figure><div class="cadre"><img src="depart-VC2-verification-cabinet-69-20Y-attestation-clair-1280.webp" alt="Écran d’origine de la maquette, 1280 px"></div><figcaption>Départ · maquette actuelle · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC2-verification-cabinet-69-20Y-attestation-clair-1280.webp" alt="Vérification du cabinet · 69.20Y et attestation, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC2-verification-cabinet-69-20Y-attestation-sombre-1280.webp" alt="Vérification du cabinet · 69.20Y et attestation, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--trois grille--telephone">
+      <figure><div class="cadre"><img src="depart-VC2-verification-cabinet-69-20Y-attestation-clair-390.webp" alt="Écran d’origine de la maquette, 390 px"></div><figcaption>Départ · maquette actuelle · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC2-verification-cabinet-69-20Y-attestation-clair-390.webp" alt="Vérification du cabinet · 69.20Y et attestation, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC2-verification-cabinet-69-20Y-attestation-sombre-390.webp" alt="Vérification du cabinet · 69.20Y et attestation, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="VC2-verification-cabinet-verifiee">
+    <div class="ecran__tete"><h3>Vérification du cabinet · vérifié</h3><span class="etiquette">Modernisé</span><span class="fichier">VC2-verification-cabinet-verifiee</span></div>
+    <p>Les quatre conditions du cabinet deviennent quatre repères cochés un à un ; le code d’activité est en grand ; le n° d’inscription et le conseil régional sont en deux repères ; chaque carte reçoit sa pastille d’état. <a href="VC2-verification-cabinet-verifiee.html">Ouvrir la page</a></p>
+    <div class="grille grille--trois">
+      <figure><div class="cadre"><img src="depart-VC2-verification-cabinet-verifiee-clair-1280.webp" alt="Écran d’origine de la maquette, 1280 px"></div><figcaption>Départ · maquette actuelle · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC2-verification-cabinet-verifiee-clair-1280.webp" alt="Vérification du cabinet · vérifié, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC2-verification-cabinet-verifiee-sombre-1280.webp" alt="Vérification du cabinet · vérifié, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--trois grille--telephone">
+      <figure><div class="cadre"><img src="depart-VC2-verification-cabinet-verifiee-clair-390.webp" alt="Écran d’origine de la maquette, 390 px"></div><figcaption>Départ · maquette actuelle · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC2-verification-cabinet-verifiee-clair-390.webp" alt="Vérification du cabinet · vérifié, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC2-verification-cabinet-verifiee-sombre-390.webp" alt="Vérification du cabinet · vérifié, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="VC2-bulle-inscription">
+    <div class="ecran__tete"><h3>Vérification du cabinet · bulle « i » de l’inscription</h3><span class="etiquette">Modernisé</span><span class="etiquette etiquette--ajout">État ajouté</span><span class="fichier">VC2-bulle-inscription</span></div>
+    <p>État ajouté : la bulle « i » de la carte de l’Ordre, ouverte, pour lire l’explication qui remplace le texte sur la page (R39) ; le reste est celui de VC2-verification-cabinet-verifiee. <a href="VC2-bulle-inscription.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="VC2-bulle-inscription-clair-1280.webp" alt="Vérification du cabinet · bulle « i » de l’inscription, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC2-bulle-inscription-sombre-1280.webp" alt="Vérification du cabinet · bulle « i » de l’inscription, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="VC2-bulle-inscription-clair-390.webp" alt="Vérification du cabinet · bulle « i » de l’inscription, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC2-bulle-inscription-sombre-390.webp" alt="Vérification du cabinet · bulle « i » de l’inscription, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="VC3-courrier-attente">
+    <div class="ecran__tete"><h3>Vérification du cabinet · courrier en attente</h3><span class="etiquette">Modernisé</span><span class="fichier">VC3-courrier-attente</span></div>
+    <p>Avant la validation, la page reprend les composants de V2 (chronologie du courrier, saisie du code, destinataire, nouveau courrier, dépôt de pièces) au-dessous des quatre repères. <a href="VC3-courrier-attente.html">Ouvrir la page</a></p>
+    <div class="grille grille--trois">
+      <figure><div class="cadre"><img src="depart-VC3-courrier-attente-clair-1280.webp" alt="Écran d’origine de la maquette, 1280 px"></div><figcaption>Départ · maquette actuelle · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC3-courrier-attente-clair-1280.webp" alt="Vérification du cabinet · courrier en attente, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC3-courrier-attente-sombre-1280.webp" alt="Vérification du cabinet · courrier en attente, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--trois grille--telephone">
+      <figure><div class="cadre"><img src="depart-VC3-courrier-attente-clair-390.webp" alt="Écran d’origine de la maquette, 390 px"></div><figcaption>Départ · maquette actuelle · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC3-courrier-attente-clair-390.webp" alt="Vérification du cabinet · courrier en attente, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC3-courrier-attente-sombre-390.webp" alt="Vérification du cabinet · courrier en attente, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="VC3-courrier-epuise">
+    <div class="ecran__tete"><h3>Vérification du cabinet · courrier épuisé</h3><span class="etiquette">Modernisé</span><span class="fichier">VC3-courrier-epuise</span></div>
+    <p>Le seul nouveau courrier permis est parti (état de V6) : « Demander un nouveau courrier » dit « Déjà demandé », le dépôt de pièces est possible. <a href="VC3-courrier-epuise.html">Ouvrir la page</a></p>
+    <div class="grille grille--trois">
+      <figure><div class="cadre"><img src="depart-VC3-courrier-epuise-clair-1280.webp" alt="Écran d’origine de la maquette, 1280 px"></div><figcaption>Départ · maquette actuelle · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC3-courrier-epuise-clair-1280.webp" alt="Vérification du cabinet · courrier épuisé, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC3-courrier-epuise-sombre-1280.webp" alt="Vérification du cabinet · courrier épuisé, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--trois grille--telephone">
+      <figure><div class="cadre"><img src="depart-VC3-courrier-epuise-clair-390.webp" alt="Écran d’origine de la maquette, 390 px"></div><figcaption>Départ · maquette actuelle · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC3-courrier-epuise-clair-390.webp" alt="Vérification du cabinet · courrier épuisé, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC3-courrier-epuise-sombre-390.webp" alt="Vérification du cabinet · courrier épuisé, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="VC3-code-expire-bientot">
+    <div class="ecran__tete"><h3>Vérification du cabinet · code qui expire bientôt</h3><span class="etiquette">Modernisé</span><span class="etiquette etiquette--ajout">État ajouté</span><span class="fichier">VC3-code-expire-bientot</span></div>
+    <p>État ajouté, repris de V4 : le code expire dans 2 jours, le bandeau le dit et « Demander un nouveau courrier » est possible. <a href="VC3-code-expire-bientot.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="VC3-code-expire-bientot-clair-1280.webp" alt="Vérification du cabinet · code qui expire bientôt, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC3-code-expire-bientot-sombre-1280.webp" alt="Vérification du cabinet · code qui expire bientôt, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="VC3-code-expire-bientot-clair-390.webp" alt="Vérification du cabinet · code qui expire bientôt, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC3-code-expire-bientot-sombre-390.webp" alt="Vérification du cabinet · code qui expire bientôt, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="VC3-nouveau-courrier">
+    <div class="ecran__tete"><h3>Vérification du cabinet · nouveau courrier</h3><span class="etiquette">Modernisé</span><span class="etiquette etiquette--ajout">État ajouté</span><span class="fichier">VC3-nouveau-courrier</span></div>
+    <p>État ajouté, repris de V5 : la fenêtre « Demander un nouveau courrier » s’ouvre sur la page VC3-code-expire-bientot (derrière, inerte). <a href="VC3-nouveau-courrier.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="VC3-nouveau-courrier-clair-1280.webp" alt="Vérification du cabinet · nouveau courrier, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC3-nouveau-courrier-sombre-1280.webp" alt="Vérification du cabinet · nouveau courrier, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="VC3-nouveau-courrier-clair-390.webp" alt="Vérification du cabinet · nouveau courrier, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC3-nouveau-courrier-sombre-390.webp" alt="Vérification du cabinet · nouveau courrier, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="VC3-depot-de-pieces">
+    <div class="ecran__tete"><h3>Vérification du cabinet · dépôt de pièces</h3><span class="etiquette">Modernisé</span><span class="etiquette etiquette--ajout">État ajouté</span><span class="fichier">VC3-depot-de-pieces</span></div>
+    <p>État ajouté, repris de V7 : la fenêtre « Déposer des pièces pour l’éditeur » s’ouvre sur la page VC3-courrier-epuise (derrière, inerte). <a href="VC3-depot-de-pieces.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="VC3-depot-de-pieces-clair-1280.webp" alt="Vérification du cabinet · dépôt de pièces, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC3-depot-de-pieces-sombre-1280.webp" alt="Vérification du cabinet · dépôt de pièces, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="VC3-depot-de-pieces-clair-390.webp" alt="Vérification du cabinet · dépôt de pièces, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC3-depot-de-pieces-sombre-390.webp" alt="Vérification du cabinet · dépôt de pièces, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="VC3-piece-deposee">
+    <div class="ecran__tete"><h3>Vérification du cabinet · pièce déposée</h3><span class="etiquette">Modernisé</span><span class="etiquette etiquette--ajout">État ajouté</span><span class="fichier">VC3-piece-deposee</span></div>
+    <p>État ajouté, repris de V8 : la pièce est déposée, le message vert le dit, l’éditeur traite le cas ; la saisie du code reste possible. <a href="VC3-piece-deposee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="VC3-piece-deposee-clair-1280.webp" alt="Vérification du cabinet · pièce déposée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC3-piece-deposee-sombre-1280.webp" alt="Vérification du cabinet · pièce déposée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="VC3-piece-deposee-clair-390.webp" alt="Vérification du cabinet · pièce déposée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC3-piece-deposee-sombre-390.webp" alt="Vérification du cabinet · pièce déposée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="VC4-declarer">
+    <div class="ecran__tete"><h3>Déclarer l’inscription à l’Ordre</h3><span class="etiquette">Modernisé</span><span class="fichier">VC4-declarer</span></div>
+    <p>La fenêtre « Déclarer l’inscription », ouverte depuis la carte de l’Ordre : n° d’inscription, conseil régional et, facultative, l’attestation d’inscription ; la page derrière elle est inerte. <a href="VC4-declarer.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="VC4-declarer-clair-1280.webp" alt="Déclarer l’inscription à l’Ordre, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC4-declarer-sombre-1280.webp" alt="Déclarer l’inscription à l’Ordre, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="VC4-declarer-clair-390.webp" alt="Déclarer l’inscription à l’Ordre, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC4-declarer-sombre-390.webp" alt="Déclarer l’inscription à l’Ordre, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="VC4-ordre-a-declarer">
+    <div class="ecran__tete"><h3>Vérification du cabinet · inscription à déclarer</h3><span class="etiquette">Modernisé</span><span class="fichier">VC4-ordre-a-declarer</span></div>
+    <p>La carte de l’Ordre dit « À déclarer » et propose « Déclarer l’inscription » au propriétaire du cabinet ; le repère « Inscription vérifiée » est « À faire ». <a href="VC4-ordre-a-declarer.html">Ouvrir la page</a></p>
+    <div class="grille grille--trois">
+      <figure><div class="cadre"><img src="depart-VC4-ordre-a-declarer-clair-1280.webp" alt="Écran d’origine de la maquette, 1280 px"></div><figcaption>Départ · maquette actuelle · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC4-ordre-a-declarer-clair-1280.webp" alt="Vérification du cabinet · inscription à déclarer, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC4-ordre-a-declarer-sombre-1280.webp" alt="Vérification du cabinet · inscription à déclarer, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--trois grille--telephone">
+      <figure><div class="cadre"><img src="depart-VC4-ordre-a-declarer-clair-390.webp" alt="Écran d’origine de la maquette, 390 px"></div><figcaption>Départ · maquette actuelle · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC4-ordre-a-declarer-clair-390.webp" alt="Vérification du cabinet · inscription à déclarer, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC4-ordre-a-declarer-sombre-390.webp" alt="Vérification du cabinet · inscription à déclarer, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="VC4-ordre-a-reverifier">
+    <div class="ecran__tete"><h3>Vérification du cabinet · SIREN corrigé</h3><span class="etiquette">Modernisé</span><span class="fichier">VC4-ordre-a-reverifier</span></div>
+    <p>Une correction du SIREN par la procédure de l’éditeur remet à faire le contrôle du code d’activité et la vérification à l’Ordre : les deux repères et les deux cartes le disent. <a href="VC4-ordre-a-reverifier.html">Ouvrir la page</a></p>
+    <div class="grille grille--trois">
+      <figure><div class="cadre"><img src="depart-VC4-ordre-a-reverifier-clair-1280.webp" alt="Écran d’origine de la maquette, 1280 px"></div><figcaption>Départ · maquette actuelle · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC4-ordre-a-reverifier-clair-1280.webp" alt="Vérification du cabinet · SIREN corrigé, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC4-ordre-a-reverifier-sombre-1280.webp" alt="Vérification du cabinet · SIREN corrigé, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--trois grille--telephone">
+      <figure><div class="cadre"><img src="depart-VC4-ordre-a-reverifier-clair-390.webp" alt="Écran d’origine de la maquette, 390 px"></div><figcaption>Départ · maquette actuelle · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC4-ordre-a-reverifier-clair-390.webp" alt="Vérification du cabinet · SIREN corrigé, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC4-ordre-a-reverifier-sombre-390.webp" alt="Vérification du cabinet · SIREN corrigé, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="VC4-ordre-en-attente">
+    <div class="ecran__tete"><h3>Vérification du cabinet · inscription en attente de l’éditeur</h3><span class="etiquette">Modernisé</span><span class="fichier">VC4-ordre-en-attente</span></div>
+    <p>L’inscription est déclarée : la carte dit « En attente de l’éditeur », garde « Modifier » tant que l’éditeur n’a pas décidé, et le repère est orange. <a href="VC4-ordre-en-attente.html">Ouvrir la page</a></p>
+    <div class="grille grille--trois">
+      <figure><div class="cadre"><img src="depart-VC4-ordre-en-attente-clair-1280.webp" alt="Écran d’origine de la maquette, 1280 px"></div><figcaption>Départ · maquette actuelle · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC4-ordre-en-attente-clair-1280.webp" alt="Vérification du cabinet · inscription en attente de l’éditeur, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC4-ordre-en-attente-sombre-1280.webp" alt="Vérification du cabinet · inscription en attente de l’éditeur, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--trois grille--telephone">
+      <figure><div class="cadre"><img src="depart-VC4-ordre-en-attente-clair-390.webp" alt="Écran d’origine de la maquette, 390 px"></div><figcaption>Départ · maquette actuelle · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC4-ordre-en-attente-clair-390.webp" alt="Vérification du cabinet · inscription en attente de l’éditeur, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC4-ordre-en-attente-sombre-390.webp" alt="Vérification du cabinet · inscription en attente de l’éditeur, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="VC4-modifier">
+    <div class="ecran__tete"><h3>Vérification du cabinet · modifier la déclaration</h3><span class="etiquette">Modernisé</span><span class="etiquette etiquette--ajout">État ajouté</span><span class="fichier">VC4-modifier</span></div>
+    <p>État ajouté : la fenêtre ouverte par « Modifier » (et par « Corriger » après un refus) reprend la déclaration avec ses valeurs, sur la page VC4-ordre-en-attente. <a href="VC4-modifier.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="VC4-modifier-clair-1280.webp" alt="Vérification du cabinet · modifier la déclaration, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC4-modifier-sombre-1280.webp" alt="Vérification du cabinet · modifier la déclaration, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="VC4-modifier-clair-390.webp" alt="Vérification du cabinet · modifier la déclaration, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC4-modifier-sombre-390.webp" alt="Vérification du cabinet · modifier la déclaration, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="VC4-ordre-introuvable">
+    <div class="ecran__tete"><h3>Vérification du cabinet · inscription introuvable</h3><span class="etiquette">Modernisé</span><span class="fichier">VC4-ordre-introuvable</span></div>
+    <p>L’éditeur n’a pas trouvé l’inscription : la carte dit « Introuvable », son motif s’affiche dans une alerte rouge, avec « Corriger » et « Déposer l’attestation » ; le repère est « Refusé ». <a href="VC4-ordre-introuvable.html">Ouvrir la page</a></p>
+    <div class="grille grille--trois">
+      <figure><div class="cadre"><img src="depart-VC4-ordre-introuvable-clair-1280.webp" alt="Écran d’origine de la maquette, 1280 px"></div><figcaption>Départ · maquette actuelle · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC4-ordre-introuvable-clair-1280.webp" alt="Vérification du cabinet · inscription introuvable, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC4-ordre-introuvable-sombre-1280.webp" alt="Vérification du cabinet · inscription introuvable, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--trois grille--telephone">
+      <figure><div class="cadre"><img src="depart-VC4-ordre-introuvable-clair-390.webp" alt="Écran d’origine de la maquette, 390 px"></div><figcaption>Départ · maquette actuelle · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC4-ordre-introuvable-clair-390.webp" alt="Vérification du cabinet · inscription introuvable, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC4-ordre-introuvable-sombre-390.webp" alt="Vérification du cabinet · inscription introuvable, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="VC4-attestation">
+    <div class="ecran__tete"><h3>Vérification du cabinet · déposer l’attestation</h3><span class="etiquette">Modernisé</span><span class="etiquette etiquette--ajout">État ajouté</span><span class="fichier">VC4-attestation</span></div>
+    <p>État ajouté : la fenêtre ouverte par « Déposer l’attestation » (après « Introuvable »), sur la page VC4-ordre-introuvable. <a href="VC4-attestation.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="VC4-attestation-clair-1280.webp" alt="Vérification du cabinet · déposer l’attestation, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC4-attestation-sombre-1280.webp" alt="Vérification du cabinet · déposer l’attestation, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="VC4-attestation-clair-390.webp" alt="Vérification du cabinet · déposer l’attestation, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC4-attestation-sombre-390.webp" alt="Vérification du cabinet · déposer l’attestation, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="VC4-ordre-radiee">
+    <div class="ecran__tete"><h3>Vérification du cabinet · inscription radiée</h3><span class="etiquette">Modernisé</span><span class="fichier">VC4-ordre-radiee</span></div>
+    <p>La radiation de l’Ordre, constatée par l’éditeur, met fin aux liens du cabinet avec ses clients : la carte dit « Radiée » en rouge et le repère est « Refusé ». <a href="VC4-ordre-radiee.html">Ouvrir la page</a></p>
+    <div class="grille grille--trois">
+      <figure><div class="cadre"><img src="depart-VC4-ordre-radiee-clair-1280.webp" alt="Écran d’origine de la maquette, 1280 px"></div><figcaption>Départ · maquette actuelle · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC4-ordre-radiee-clair-1280.webp" alt="Vérification du cabinet · inscription radiée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC4-ordre-radiee-sombre-1280.webp" alt="Vérification du cabinet · inscription radiée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--trois grille--telephone">
+      <figure><div class="cadre"><img src="depart-VC4-ordre-radiee-clair-390.webp" alt="Écran d’origine de la maquette, 390 px"></div><figcaption>Départ · maquette actuelle · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC4-ordre-radiee-clair-390.webp" alt="Vérification du cabinet · inscription radiée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC4-ordre-radiee-sombre-390.webp" alt="Vérification du cabinet · inscription radiée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="VC5-code-en-attente">
+    <div class="ecran__tete"><h3>Vérification du cabinet · code d’activité en attente</h3><span class="etiquette">Modernisé</span><span class="fichier">VC5-code-en-attente</span></div>
+    <p>Le répertoire Sirene ne donne pas de code utilisable : la carte « Code d’activité » dit « En attente », l’éditeur le contrôle, et aucun courrier ne part avant. <a href="VC5-code-en-attente.html">Ouvrir la page</a></p>
+    <div class="grille grille--trois">
+      <figure><div class="cadre"><img src="depart-VC5-code-en-attente-clair-1280.webp" alt="Écran d’origine de la maquette, 1280 px"></div><figcaption>Départ · maquette actuelle · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC5-code-en-attente-clair-1280.webp" alt="Vérification du cabinet · code d’activité en attente, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC5-code-en-attente-sombre-1280.webp" alt="Vérification du cabinet · code d’activité en attente, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--trois grille--telephone">
+      <figure><div class="cadre"><img src="depart-VC5-code-en-attente-clair-390.webp" alt="Écran d’origine de la maquette, 390 px"></div><figcaption>Départ · maquette actuelle · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC5-code-en-attente-clair-390.webp" alt="Vérification du cabinet · code d’activité en attente, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC5-code-en-attente-sombre-390.webp" alt="Vérification du cabinet · code d’activité en attente, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="VC6-cabinet-suspendu">
+    <div class="ecran__tete"><h3>Vérification du cabinet · suspendu</h3><span class="etiquette">Modernisé</span><span class="fichier">VC6-cabinet-suspendu</span></div>
+    <p>Le repère « Cabinet actif » passe en rouge et dit ce que cela change ; un bandeau rouge et la pastille du haut le disent aussi. <a href="VC6-cabinet-suspendu.html">Ouvrir la page</a></p>
+    <div class="grille grille--trois">
+      <figure><div class="cadre"><img src="depart-VC6-cabinet-suspendu-clair-1280.webp" alt="Écran d’origine de la maquette, 1280 px"></div><figcaption>Départ · maquette actuelle · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC6-cabinet-suspendu-clair-1280.webp" alt="Vérification du cabinet · suspendu, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC6-cabinet-suspendu-sombre-1280.webp" alt="Vérification du cabinet · suspendu, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--trois grille--telephone">
+      <figure><div class="cadre"><img src="depart-VC6-cabinet-suspendu-clair-390.webp" alt="Écran d’origine de la maquette, 390 px"></div><figcaption>Départ · maquette actuelle · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC6-cabinet-suspendu-clair-390.webp" alt="Vérification du cabinet · suspendu, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC6-cabinet-suspendu-sombre-390.webp" alt="Vérification du cabinet · suspendu, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="VC6-cabinet-resilie">
+    <div class="ecran__tete"><h3>Vérification du cabinet · résilié</h3><span class="etiquette">Modernisé</span><span class="fichier">VC6-cabinet-resilie</span></div>
+    <p>Le repère « Cabinet actif » passe en rouge et dit ce que cela change ; un bandeau rouge et la pastille du haut le disent aussi. <a href="VC6-cabinet-resilie.html">Ouvrir la page</a></p>
+    <div class="grille grille--trois">
+      <figure><div class="cadre"><img src="depart-VC6-cabinet-resilie-clair-1280.webp" alt="Écran d’origine de la maquette, 1280 px"></div><figcaption>Départ · maquette actuelle · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC6-cabinet-resilie-clair-1280.webp" alt="Vérification du cabinet · résilié, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC6-cabinet-resilie-sombre-1280.webp" alt="Vérification du cabinet · résilié, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--trois grille--telephone">
+      <figure><div class="cadre"><img src="depart-VC6-cabinet-resilie-clair-390.webp" alt="Écran d’origine de la maquette, 390 px"></div><figcaption>Départ · maquette actuelle · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC6-cabinet-resilie-clair-390.webp" alt="Vérification du cabinet · résilié, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC6-cabinet-resilie-sombre-390.webp" alt="Vérification du cabinet · résilié, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="VC6-cabinet-revoque">
+    <div class="ecran__tete"><h3>Vérification du cabinet · révoqué</h3><span class="etiquette">Modernisé</span><span class="fichier">VC6-cabinet-revoque</span></div>
+    <p>Le repère « Cabinet actif » passe en rouge et dit ce que cela change ; un bandeau rouge et la pastille du haut le disent aussi. <a href="VC6-cabinet-revoque.html">Ouvrir la page</a></p>
+    <div class="grille grille--trois">
+      <figure><div class="cadre"><img src="depart-VC6-cabinet-revoque-clair-1280.webp" alt="Écran d’origine de la maquette, 1280 px"></div><figcaption>Départ · maquette actuelle · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC6-cabinet-revoque-clair-1280.webp" alt="Vérification du cabinet · révoqué, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC6-cabinet-revoque-sombre-1280.webp" alt="Vérification du cabinet · révoqué, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--trois grille--telephone">
+      <figure><div class="cadre"><img src="depart-VC6-cabinet-revoque-clair-390.webp" alt="Écran d’origine de la maquette, 390 px"></div><figcaption>Départ · maquette actuelle · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC6-cabinet-revoque-clair-390.webp" alt="Vérification du cabinet · révoqué, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC6-cabinet-revoque-sombre-390.webp" alt="Vérification du cabinet · révoqué, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="VC7-membre-a-declarer">
+    <div class="ecran__tete"><h3>Vérification du cabinet · membre, inscription à déclarer</h3><span class="etiquette">Modernisé</span><span class="fichier">VC7-membre-a-declarer</span></div>
+    <p>Vue d’un membre du cabinet (Paul R., chef de mission) : la carte de l’Ordre dit « À déclarer » sans bouton, et une ligne grise dit que le propriétaire mène la vérification. <a href="VC7-membre-a-declarer.html">Ouvrir la page</a></p>
+    <div class="grille grille--trois">
+      <figure><div class="cadre"><img src="depart-VC7-membre-a-declarer-clair-1280.webp" alt="Écran d’origine de la maquette, 1280 px"></div><figcaption>Départ · maquette actuelle · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC7-membre-a-declarer-clair-1280.webp" alt="Vérification du cabinet · membre, inscription à déclarer, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC7-membre-a-declarer-sombre-1280.webp" alt="Vérification du cabinet · membre, inscription à déclarer, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--trois grille--telephone">
+      <figure><div class="cadre"><img src="depart-VC7-membre-a-declarer-clair-390.webp" alt="Écran d’origine de la maquette, 390 px"></div><figcaption>Départ · maquette actuelle · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC7-membre-a-declarer-clair-390.webp" alt="Vérification du cabinet · membre, inscription à déclarer, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC7-membre-a-declarer-sombre-390.webp" alt="Vérification du cabinet · membre, inscription à déclarer, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="VC7-membre-verifiee">
+    <div class="ecran__tete"><h3>Vérification du cabinet · membre du cabinet</h3><span class="etiquette">Modernisé</span><span class="fichier">VC7-membre-verifiee</span></div>
+    <p>Vue d’un membre du cabinet (Paul R., chef de mission) : il lit le parcours et les deux cartes ; aucun geste ; une ligne grise dit que le propriétaire mène la vérification. <a href="VC7-membre-verifiee.html">Ouvrir la page</a></p>
+    <div class="grille grille--trois">
+      <figure><div class="cadre"><img src="depart-VC7-membre-verifiee-clair-1280.webp" alt="Écran d’origine de la maquette, 1280 px"></div><figcaption>Départ · maquette actuelle · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC7-membre-verifiee-clair-1280.webp" alt="Vérification du cabinet · membre du cabinet, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC7-membre-verifiee-sombre-1280.webp" alt="Vérification du cabinet · membre du cabinet, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--trois grille--telephone">
+      <figure><div class="cadre"><img src="depart-VC7-membre-verifiee-clair-390.webp" alt="Écran d’origine de la maquette, 390 px"></div><figcaption>Départ · maquette actuelle · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC7-membre-verifiee-clair-390.webp" alt="Vérification du cabinet · membre du cabinet, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="VC7-membre-verifiee-sombre-390.webp" alt="Vérification du cabinet · membre du cabinet, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+</main>
+</body>
+</html>

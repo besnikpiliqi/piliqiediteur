@@ -1,0 +1,110 @@
+/* ==================================================================
+   PILIQI · module 2d · vérification du cabinet, modernisée (espace du cabinet)
+   Chargée après les feuilles de la maquette (app.css à app6.css), module-1.css, module-2.css et module-3.css,
+   qu'elle ne copie pas : cartes, pastilles, chronologie, bandeaux, alertes, fenêtres, bulles « i » et boutons
+   viennent d'elles. Elle n'ajoute que ce qui manque à l'espace du cabinet.
+   Aucune couleur écrite en dur hors de la teinte du cabinet : les jetons --m1-* et --p* changent seuls en mode sombre.
+   Sections : 1 teinte du cabinet · 2 menu · 3 parcours de la vérification · 4 cartes de la vérification
+              · 5 lignes, gestes et champs · 6 téléphone
+   ================================================================== */
+
+/* ------------------------------------------------------------------ 1. teinte du cabinet (module-1.css ne définit que « soc » et « etab »)
+   Bouton : bleu 700 (blanc dessus : 5,9 contre 4,5 attendus) ; le 600 n'en donne que 4,1. */
+body[data-sp="cab"]{--p300:#7DD3FC; --p800:#075985; --m1-bouton:var(--p700); --m1-bouton-survol:var(--p800)}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]) body[data-sp="cab"]{--m1-bouton:var(--p700); --m1-bouton-survol:var(--p600)}
+}
+:root[data-theme="dark"] body[data-sp="cab"]{--m1-bouton:var(--p700); --m1-bouton-survol:var(--p600)}
+/* l'accord « fait » reste vert, la teinte du cabinet ne sert qu'aux repères (menu, code, boutons) */
+body{--vc-ok-plein:#047857; --vc-sur-ok:#FFFFFF}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) body{--vc-ok-plein:#34D399; --vc-sur-ok:#05261B}}
+:root[data-theme="dark"] body{--vc-ok-plein:#34D399; --vc-sur-ok:#05261B}
+
+/* ------------------------------------------------------------------ 2. menu de l'espace du cabinet */
+.nsep{height:1px;margin:10px 10px 6px;background:var(--m1-trait)}
+.side .ng{font-size:12px;line-height:16px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--tx3);padding:18px 10px 6px}
+.side .ni--version{margin-top:14px}
+@media (min-width:901px){#side{height:auto!important;max-height:none!important;overflow:visible!important}}
+
+/* chronologie du courrier : « fait » reste vert dans l'espace du cabinet aussi */
+body[data-sp="cab"] .chronologie__point--fait .chronologie__rond{background:var(--vc-ok-plein);color:var(--vc-sur-ok)}
+body[data-sp="cab"] .chronologie__point--fait:not(:last-child)::after{background:var(--vc-ok-plein)}
+/* pastille d'une carte : à droite, même quand le titre long la fait passer à la ligne */
+.carte__tete>.pastille{margin-left:auto}
+
+/* ------------------------------------------------------------------ 3. parcours de la vérification : quatre conditions, chacune avec son état */
+.carte__tete.verif-tete-carte{flex-wrap:nowrap;gap:8px}
+.verif-tete-carte .carte__titre{min-width:0}
+.verif-parcours{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0;padding:0;list-style:none}
+.verif-etape{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"ic chip" "nom nom" "det det";align-content:start;gap:12px 8px;min-width:0;padding:14px;border-radius:14px;background:var(--m1-fond-doux);box-shadow:inset 0 0 0 1px var(--ring)}
+.verif-etape__icone{grid-area:ic;justify-self:start;display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--m1-fond-gris);color:var(--tx2)}
+.verif-etape__icone .i{width:22px;height:22px}
+.verif-etape>.pastille{grid-area:chip;justify-self:end;align-self:start}
+.verif-etape__nom{grid-area:nom;font-size:14.5px;line-height:20px;font-weight:650;color:var(--tx);min-width:0;overflow-wrap:anywhere}
+.verif-etape__detail{grid-area:det;margin-top:-6px;font-size:13px;line-height:19px;color:var(--tx2);min-width:0}
+.verif-etape--fait{background:var(--m1-ok-fond);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--m1-ok-point) 55%,transparent)}
+.verif-etape--fait .verif-etape__icone{background:var(--vc-ok-plein);color:var(--vc-sur-ok)}
+.verif-etape--attente{background:var(--m1-att-fond);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--m1-att-point) 70%,transparent)}
+.verif-etape--attente .verif-etape__icone{background:var(--sf);color:var(--m1-att-texte);box-shadow:inset 0 0 0 2px var(--m1-att-point)}
+.verif-etape--refuse{background:var(--m1-dan-fond);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--m1-dan-point) 70%,transparent)}
+.verif-etape--refuse .verif-etape__icone{background:var(--sf);color:var(--m1-dan-texte);box-shadow:inset 0 0 0 2px var(--m1-dan-point)}
+.verif-etape--attente .verif-etape__nom,.verif-etape--refuse .verif-etape__nom,.verif-etape--fait .verif-etape__nom{color:var(--tx)}
+.verif-compte{flex:none;font-size:13px;font-weight:600;color:var(--tx2);font-variant-numeric:tabular-nums;white-space:nowrap;background:var(--m1-fond-gris);border-radius:999px;padding:4px 11px}
+
+/* ligne qui dit ce que le cabinet peut faire, sous le parcours */
+.verif-ligne{display:flex;align-items:flex-start;gap:10px;margin:0;padding:12px 14px;border-radius:12px;background:var(--m1-neu-fond);color:var(--m1-neu-texte);font-size:14px;line-height:20px;font-weight:500}
+.verif-ligne .i{width:20px;height:20px;flex:none;margin-top:0}
+.verif-ligne--ok{background:var(--m1-ok-fond);color:var(--m1-ok-texte)}
+
+/* ligne grise du membre du cabinet : il lit, le propriétaire mène */
+.ligne-grise{display:flex;align-items:center;gap:10px;margin:0;padding:12px 16px;border-radius:12px;background:var(--m1-neu-fond);color:var(--m1-neu-texte);font-size:14px;line-height:20px;box-shadow:inset 0 0 0 1px color-mix(in srgb,currentColor 18%,transparent)}
+.ligne-grise .i{width:18px;height:18px;flex:none}
+
+/* ------------------------------------------------------------------ 4. cartes « Code d'activité » et « Inscription à l'Ordre » */
+.carte__titre .bulle-i{margin-left:4px}
+.carte__titre-bloc{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;min-width:0}
+.verif-code{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+.verif-code__valeur{display:inline-block;padding:10px 16px;border-radius:14px;background:var(--m1-accent-fond);color:var(--m1-accent-texte);font:700 30px/34px var(--f-b);letter-spacing:.02em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.verif-code__textes{display:grid;gap:6px;justify-items:start;min-width:0}
+.verif-code__libelle{font-size:13.5px;line-height:20px;color:var(--tx2)}
+.verif-donnees{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0}
+.verif-donnee{display:grid;gap:2px;align-content:start;min-width:0;padding:12px 14px;border-radius:12px;background:var(--m1-fond-doux);box-shadow:inset 0 0 0 1px var(--ring)}
+.verif-donnee dt{margin:0;font-size:12.5px;line-height:18px;color:var(--tx2)}
+.verif-donnee dd{margin:0;font-size:15.5px;line-height:22px;font-weight:650;color:var(--tx);overflow-wrap:anywhere}
+.verif-lignes{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.verif-lignes li{display:flex;align-items:flex-start;gap:10px;font-size:14px;line-height:21px;color:var(--tx)}
+.verif-lignes .i{width:20px;height:20px;flex:none;margin-top:1px;color:var(--tx2)}
+.verif-lignes .verif-lignes__ok{color:var(--m1-ok-texte)}
+.verif-lignes .verif-lignes__att{color:var(--m1-att-texte)}
+.verif-lignes .verif-lignes__ko{color:var(--m1-dan-texte)}
+.verif-vide{display:flex;align-items:flex-start;gap:12px;margin:0;font-size:14px;line-height:21px;color:var(--tx)}
+.verif-vide .verif-vide__icone{display:grid;place-items:center;width:36px;height:36px;border-radius:11px;flex:none;background:var(--m1-fond-gris);color:var(--tx2)}
+.verif-vide .verif-vide__icone .i{width:20px;height:20px}
+.verif-vide--att .verif-vide__icone{background:var(--m1-att-fond);color:var(--m1-att-texte)}
+.verif-vide--neutre .verif-vide__icone{background:var(--m1-fond-gris);color:var(--tx2)}
+
+/* ------------------------------------------------------------------ 5. gestes et champs des fenêtres */
+.verif-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding-top:2px}
+.champ__select{display:flex;align-items:center;justify-content:space-between;gap:8px;height:40px;padding:0 12px;border-radius:10px;background:var(--sf);box-shadow:inset 0 0 0 1px var(--m1-bord-etat);font:500 14.5px/20px var(--f-b);color:var(--tx)}
+.champ__select .i{width:16px;height:16px;color:var(--tx2);flex:none}
+.champ__obligatoire{color:var(--m1-dan-texte);margin-left:2px}
+.champ__facultatif-mot{font-weight:400;color:var(--tx2)}
+.depot__lien{color:var(--m1-accent-texte);font-weight:650;text-decoration:underline;text-underline-offset:3px}
+.fenetre .champs-deux{margin:0}
+
+/* ------------------------------------------------------------------ 6. téléphone */
+@media (max-width:900px){
+  .verif-parcours{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:640px){
+  .verif-parcours{grid-template-columns:minmax(0,1fr);gap:10px}
+  .verif-etape{grid-template-columns:40px minmax(0,1fr) auto;grid-template-areas:"ic nom chip" "ic det chip";gap:2px 12px;align-items:center}
+  .verif-etape__icone{align-self:center;grid-row:1/3}
+  .verif-etape--seul{grid-template-areas:"ic nom chip"}
+  .verif-etape--seul .verif-etape__icone{grid-row:auto}
+  .verif-etape--seul .verif-etape__nom{align-self:center}
+  .verif-etape__detail{margin-top:0}
+  .verif-etape__nom{align-self:end}
+  .verif-donnees{grid-template-columns:minmax(0,1fr)}
+  .verif-code__valeur{font-size:26px;line-height:30px}
+}

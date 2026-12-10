@@ -1172,6 +1172,655 @@ Pour chacune, les deux textes, puis ce que l'étude propose. Le protocole veut q
 - `comptes-et-equipe.md` : « Personne ne redonne l'accès du propriétaire : il le retrouve par « Mot de passe oublié », un lien envoyé à son adresse de connexion, ou, à défaut, par la procédure de récupération de l'éditeur. »
 - Proposition : E15, N1, complément de R8.
 
+## 7 bis. Analyse des écrans existants de la maquette unique
+
+> Faite le 09/12/2026, sans rien modifier, sur :
+> - les trois écrans dans la maquette : code de `maquette/demo/app-etab.js`, `app-etab2.js`, `app-cabr.js` et `app-real3.js`, captures prises pour chaque compte qui les ouvre ;
+> - leurs images acceptées de `modeles/ecrans/` (ordinateur et téléphone) ;
+> - les images du module 2 (`en-cours/images-module-2/`) et celles du module 2b en cours de dessin (`en-cours/images-module-2b/`), qui ne touchent aucun des trois écrans ;
+> - le code existant de PILIQI : `app/Domain/Tenancy/Services/PostesReconnus.php`, la migration `2026_10_02_200007_create_postes_reconnus_table.php`, `app/Filament/App/Resources/PosteReconnuResource.php` et sa page `ListPostesReconnus.php` ;
+> - les règles `comptes-et-equipe.md`, `cabinets.md`, `inscription-et-verification.md`, `societe-et-etablissements.md`, `isolation-et-lectures.md`, `emails-audit-fichiers.md` et `ecrans.md`.
+>
+> Repères de cette partie : A5 et suivants pour les ajouts, F1 et suivants pour les défauts, D8 et suivants pour les décisions de droit, Q12 et suivantes pour les questions, [S18] et suivantes pour les sources. A1 à A4 et D1 à D7 désignent déjà des images du module 2 : la numérotation commence après elles.
+
+Pour chaque écran :
+- ses numéros, sa route et ses images ;
+- ce qu'il montre ;
+- son verdict ;
+- les ajouts, chacun avec sa source et la façon de l'ajouter sans changer le reste de l'écran ;
+- puis, à part, les défauts à proposer à l'éditeur.
+
+Un écran déjà dans la maquette ne se redessine pas : il reçoit seulement ce qui lui manque, dans son aspect, et l'image de chaque ajout passe à l'éditeur (`ecrans.md`).
+
+**En bref**
+
+| Écran | Verdict | Ajouts | Défauts |
+|---|---|---|---|
+| Postes reconnus | Incomplet | A5 à A13 | F1 à F3 |
+| Vérification du cabinet | Incomplet | A14 à A19 | F4 à F9 |
+| Vérification de la société | Incomplet : V2 à V8 couvrent l'ancien écran pour le propriétaire, mais trois cas manquent | A20 à A22 | — (F1 vaut pour toutes les images de `modeles/ecrans/`) |
+
+Deux décisions de droit (D8, D9) et six questions (Q12 à Q17) en découlent.
+
+### 7 bis.1 Postes reconnus
+
+- **Numéros** : 024 (établissement MTR, compte hperrin) et 062 (établissement LYO, compte mjoseph) des 229 ; 022 des 86.
+- **Route** : `{"v":"m","g":"…","t":"postes"}`, dans le panneau d'un établissement.
+- **Images acceptées** :
+  - `modeles/ecrans/etablissement/024-postes-reconnus-etablissement-mtr.webp` ;
+  - `modeles/ecrans/etablissement/062-postes-reconnus-etablissement-lyo.webp` ;
+  - les deux images du même nom dans `modeles/ecrans/telephone/`.
+- **Qui l'ouvre** : le propriétaire et les responsables de l'établissement. Tout autre compte reçoit « Cette page n'est pas ouverte à votre compte. » (`app-etab.js`, `D.equipe`).
+- **Ce qu'il montre** (`app-etab2.js`, `pgPostes`) :
+  - le sous-titre « Un compte dont le mot de passe est encore son identifiant ne s'ouvre que sur un poste reconnu de l'établissement. » ;
+  - un tableau : Poste, pastille « Ce navigateur », Reconnu par, Le, Retiré, et le lien « Retirer » ;
+  - l'état vide « Aucun poste reconnu » ;
+  - le bouton « Reconnaître ce navigateur », caché quand ce navigateur est déjà un poste actif ;
+  - la fenêtre « Reconnaître ce navigateur », avec un seul champ, « Nom du poste », de 60 caractères au plus ;
+  - la fenêtre « Retirer » : « Ce poste n'ouvrira plus aucun compte dont le mot de passe est encore son identifiant. », puis « Confirmer » et « Annuler ».
+
+**Verdict : incomplet.** L'écran fait bien ses deux gestes. Mais il ne dit pas tout ce qu'un poste change, ni quels comptes attendent un poste, ni qui a retiré un poste. Aucun de ses gestes ne s'inscrit au journal d'audit, et son témoin n'a pas de durée.
+
+#### Ajouts
+
+**A5 · La fenêtre « Reconnaître ce navigateur » dit ce que le geste engage**
+
+- Sources :
+  - `comptes-et-equipe.md` : « Premier mot de passe » ; « Se souvenir de moi » « ne se propose jamais sur un poste reconnu d'un établissement » ; « Ne plus demander le code sur cet appareil pendant 30 jours » se propose « jamais sur un poste reconnu d'un établissement » ;
+  - le code existant (`ListPostesReconnus.php`), dont la fenêtre prévient déjà : « Ne reconnaissez qu'un poste du magasin, jamais un appareil personnel. » ;
+  - `ecrans.md` : bulle « i » ; erreur métier en alerte claire ;
+  - D8, pour le témoin.
+- Comment, sans toucher au titre, au champ ni aux boutons. Sous le champ « Nom du poste », s'ajoutent :
+  - une alerte d'avertissement d'une ligne : « Ne reconnaissez qu'un ordinateur de l'établissement, jamais un appareil personnel ni un ordinateur ouvert au public. » ;
+  - une bulle « i » :
+    - « Sur ce navigateur, un compte de l'établissement dont le mot de passe est encore son identifiant peut s'ouvrir. « Rester connecté » et « Ne plus demander le code » n'y sont jamais proposés. » ;
+    - « Un témoin, postes_reconnus, retient ce navigateur 13 mois après sa dernière connexion. Effacer les données du navigateur l'efface : il faut alors le reconnaître de nouveau. » (D8).
+- Les refus s'affichent sous le champ, en alerte claire, et la fenêtre reste ouverte :
+  - « Saisissez le nom du poste. » ;
+  - « Le nom du poste tient en 60 caractères au plus. » ;
+  - « Un poste de l'établissement porte déjà ce nom : choisissez-en un autre. »
+- Le troisième refus est nouveau. Il vient d'A9 : la fenêtre de retrait nomme le poste, et deux postes actifs du même nom ne s'y distingueraient pas.
+  - L'unicité ne vaut que parmi les postes actifs de l'établissement (protocole, point 2).
+- Dans la maquette, `fiRefuse` montre tout refus en message bref : c'est une limite de la maquette, pas un défaut de l'écran.
+
+**A6 · Une bulle « i » à la suite du sous-titre**
+
+- Sources : `ecrans.md` (bulle « i ») ; `comptes-et-equipe.md` (« Postes reconnus » reste celui des ordinateurs d'un établissement ; le profil montre en lecture les postes qui concernent le compte).
+- Comment : le sous-titre ne change pas. Une bulle « i » à sa suite dit :
+  - les trois effets d'un poste (A5) ;
+  - que seuls le propriétaire et les responsables de l'établissement reconnaissent et retirent un poste ;
+  - que chacun voit dans son profil les postes qui le concernent.
+
+**A7 · Les comptes qui attendent un poste**
+
+- Sources, `comptes-et-equipe.md` :
+  - « Tant que le mot de passe d'un compte est son identifiant, il n'ouvre ce compte que depuis un poste de l'établissement reconnu par le propriétaire ou un responsable » ;
+  - « tant qu'elle ne l'a pas changé, […] la liste de l'équipe l'indique au propriétaire et, pour un vendeur ou un observateur, au responsable de son établissement ».
+- Comment : au-dessus du tableau, une carte d'information. Elle ne s'affiche que si le nombre n'est pas nul :
+  - « 2 comptes de l'établissement ont encore leur identifiant pour mot de passe : ils ne s'ouvrent que sur un poste reconnu. » ;
+  - un lien « Voir l'équipe » mène à « Équipe de l'établissement ».
+- Qui est compté :
+  - pour le propriétaire : les responsables, les vendeurs et les observateurs de l'établissement ;
+  - pour un responsable : seulement les vendeurs et les observateurs ;
+  - jamais un administrateur, compte de la société (son cas est dans Q14).
+- Quand aucun poste n'est actif, l'état vide devient : « Aucun poste reconnu : ces comptes ne peuvent pas se connecter. »
+- Le nombre se lit par un compte fait en base, avec l'index de l'établissement, jamais en chargeant les comptes (`developpement.md`, « Vitesse »).
+
+**A8 · Les colonnes : l'état, le retrait, la dernière connexion**
+
+- Sources :
+  - `ecrans.md` : « chaque état a une couleur et un mot » ;
+  - `comptes-et-equipe.md` : « L'historique garde le nom de chaque personne tel qu'il était au moment de chaque opération » ;
+  - le code existant (`PosteReconnuResource.php`), dont la colonne dit déjà « Le … à … par <nom> » ;
+  - D8.
+- Comment, en gardant le tableau et ses colonnes :
+  - une pastille d'état après le nom du poste : « Actif » (vert), « Retiré » (gris), et « Retiré d'office » (gris) pour un poste retiré par PILIQI après 13 mois sans connexion (D8). La pastille « Ce navigateur » reste à part ;
+  - la colonne « Retiré » dit « Le JJ/MM/AAAA par <nom> » et garde « — » pour un poste actif ;
+  - une colonne « Dernière connexion » : la date de la dernière connexion réussie depuis ce poste, ou « — » ;
+  - « Reconnu par » et « Retiré par » gardent le nom de la personne tel qu'il était au moment du geste.
+- Ordre des lignes : les postes actifs d'abord, puis les retirés, chacun du plus récent au plus ancien.
+
+**A9 · La fenêtre « Retirer » nomme le poste**
+
+- Sources : `ecrans.md` (« tout geste irréversible se confirme » ; un écran relit la fiche avant d'ouvrir une fenêtre sur elle) ; Q12.
+- Comment : le texte et les boutons restent.
+  - Le titre devient « Retirer le poste « Caisse 1 » ? ».
+  - Quand le poste est ce navigateur, une ligne s'ajoute : « C'est ce navigateur : un compte dont le mot de passe est encore son identifiant ne pourra plus s'y connecter. »
+  - Une ligne dit ce que deviennent les sessions, selon Q12 (option a : « Les sessions ouvertes depuis ce poste se ferment, sauf la vôtre. »).
+- Les refus :
+  - un poste déjà retiré, dans un autre onglet, donne « Ce poste est déjà retiré. », sans rien écrire ;
+  - un poste qui n'est pas de l'établissement donne « Page introuvable. ».
+
+**A10 · L'établissement en lecture seule**
+
+- Sources :
+  - `societe-et-etablissements.md` : un établissement suspendu, fermé, résilié ou révoqué est en lecture seule, et une société suspendue ou résiliée garde « son équipe gérable » ;
+  - `ecrans.md` : « Un bouton suit la garde de son geste » ;
+  - Q13.
+- Comment : le panneau montre déjà son bandeau de lecture seule. Sur cette page, selon Q13 (option a) :
+  - « Retirer » reste toujours ;
+  - « Reconnaître ce navigateur » ne se montre que là où l'équipe se gère encore ;
+  - le geste forcé est refusé : « Cet établissement est cédé : aucun poste ne s'y reconnaît plus. »
+
+**A11 · Chaque geste s'inscrit au journal d'audit**
+
+- Sources :
+  - `emails-audit-fichiers.md` : « les opérations importantes (… autorisations, … paramètres des établissements …) s'inscrivent au journal d'audit de la société » ;
+  - le code existant (`PostesReconnus.php`) n'y écrit rien.
+- Comment : rien ne change à l'écran. Reconnaître un poste, le retirer et le retrait d'office s'inscrivent au journal d'audit de la société :
+  - ce qui s'inscrit : l'établissement, le nom du poste et l'auteur (PILIQI pour un retrait d'office) ;
+  - ce qui ne s'inscrit jamais : le jeton ni son empreinte ;
+  - l'adresse IP et le navigateur sont rangés à part, 1 an.
+
+**A12 · L'isolation, à tenir et à tester**
+
+- Sources :
+  - protocole, point 2 ;
+  - `CLAUDE.md` (« Produit » : rien ne laisse deviner un autre établissement ; une ligne se désigne par son uuid) ;
+  - `isolation-et-lectures.md` : à la connexion, seule lecture des « postes reconnus des établissements de ce compte que désigne le témoin du navigateur ».
+- Comment : rien de visible.
+  - La pastille « Ce navigateur » et le bouton « Reconnaître » ne regardent que les postes de cet établissement.
+  - Un navigateur déjà reconnu par un autre établissement de la société (un ordinateur partagé) se reconnaît ici comme s'il ne l'était nulle part, sans rien en dire. Le témoin garde pour cela jusqu'à 10 jetons ; au-delà, le plus ancien sort (`MAXIMUM_PAR_NAVIGATEUR`).
+  - Chaque poste se désigne par son uuid, dans les adresses comme dans les formulaires.
+- Tests :
+  - un responsable de l'établissement A ne voit ni ne retire un poste de B : il reçoit « Page introuvable. » ;
+  - le refus d'un nom déjà pris ne compte que les postes de l'établissement ;
+  - le poste de A n'ouvre jamais un compte de B.
+
+**A13 · L'établissement d'un cabinet d'expertise comptable**
+
+- Sources :
+  - `comptes-et-equipe.md` : « Un membre du cabinet n'ouvre jamais son compte avec son identifiant, même sur un poste reconnu d'un établissement du cabinet » ; un cabinet n'a pas de compte de membre ;
+  - le code existant (`PostesReconnus::ouvreLeCompte`) refuse les comptes d'un cabinet.
+- Comment : dans l'établissement d'un cabinet, seul le propriétaire du cabinet ouvre la page, faute de responsable.
+  - Le sous-titre devient « Sur un poste reconnu, « Rester connecté » et « Ne plus demander le code » ne sont jamais proposés. »
+  - A7 ne s'affiche jamais.
+
+#### Pour le lot du code (sans effet sur l'image)
+
+- Table `postes_reconnus` :
+  - un uuid ;
+  - `etablissement_id` au lieu de `magasin_id` ;
+  - des clés composées : (etablissement_id, …) vers l'établissement, (societe_id, …) vers les comptes qui reconnaissent et retirent ;
+  - les noms figés de ces deux personnes ;
+  - `derniere_connexion_le` et la marque du retrait d'office ;
+  - une unicité (etablissement_id, nom) limitée aux postes actifs ;
+  - un index (etablissement_id, retire_le).
+- Un jeton pour `poste.reconnaitre`, déjà dans M48, et pour `poste.retirer`.
+- Le témoin passe de `Cookie::forever` (5 ans) à 13 mois renouvelés (D8).
+- `php artisan app:verifier-isolation` se tient à jour pour cette table.
+
+#### Défauts à proposer à l'éditeur
+
+**F1 · « Magasin » dans les images acceptées**
+
+- Où :
+  - 024 : sous-titre « … poste reconnu du magasin », menu « Charges du magasin » et « Équipe du magasin », rôle « Responsable du magasin de … » ;
+  - 062 : de même ;
+  - 104 : menu « Magasins ».
+- Contraire à : `societe-et-etablissements.md` (« PILIQI parle d'établissements, jamais de magasins, partout », décision du 07/12/2026).
+- Proposition : le code de la maquette dit déjà « établissement ». Il suffit de refaire les captures de `modeles/ecrans/`, sans rien redessiner. Les autres images de ce dossier ont le même défaut : à traiter une seule fois, pour toutes.
+
+**F2 · Sur un téléphone, un tableau au lieu de cartes**
+
+- Où : `modeles/ecrans/telephone/024-…` et `062-…` montrent un tableau coupé. La capture actuelle à 390 px montre un tableau qui défile de côté, alors que la liste des factures du même panneau est déjà en cartes.
+- Contraire à : `ecrans.md` (« Sur un téléphone, les listes de l'établissement s'affichent en cartes »).
+- Proposition : une carte par poste.
+  - En tête : le nom et ses pastilles.
+  - Dessous : « Reconnu par », « Le », « Dernière connexion » et « Retiré », le libellé à gauche, la valeur à droite.
+  - Au pied : « Retirer ».
+
+**F3 · Deux versions des postes de Lyon · Les Halles**
+
+- 062 : « Caisse 1 » et « Comptoir arrière », reconnus par M. Joseph les 08/01/2027 et 28/01/2027, et « Ancienne tablette », retirée le 30/06/2027. La pastille dit « Ce navigateur ».
+- P1 et P9 (module 2, et leurs v2 du module 2b) : « Poste de la caisse », reconnu le 02/11/2027 par M. Joseph, avec la pastille « Ce poste », et « Poste du bureau », reconnu le 14/09/2027 par C. Ferrand.
+- La règle et P1 disent qu'un poste est un « ordinateur » de l'établissement ; 024 et 062 montrent une « Ancienne tablette ».
+- Proposition :
+  - un seul jeu de données pour la démonstration : celui de 062, que produit le code de la maquette ;
+  - un seul mot pour la pastille, « Ce navigateur ». Le témoin est propre au navigateur : un autre navigateur du même ordinateur n'est pas reconnu. Le bouton dit déjà « Reconnaître ce navigateur » ;
+  - dans les textes, « ordinateur ou tablette de l'établissement », ou un autre nom pour la tablette.
+
+### 7 bis.2 Vérification du cabinet
+
+- **Numéros** : 211 des 229 ; 061 des 86.
+- **Route** : `{"v":"c","t":"verif"}`, dans l'espace du cabinet.
+- **Image acceptée** : `modeles/ecrans/cabinet/211-verification-du-cabinet.webp`, vue par Claire D., expert-comptable associée, membre du cabinet.
+- **Ce qu'il montre** (`app-cabr.js`, `pgVerifCab` et `VERIF_CAB`) : trois cartes, toujours à l'état où tout est fait, et aucun geste.
+  - « Où en est votre cabinet » :
+    - « Votre cabinet est validé depuis le 14/12/2026. » ;
+    - « Votre cabinet invitera et liera ses clients une fois validé, son code d'activité contrôlé et son inscription au tableau de l'Ordre vérifiée. »
+  - « Code d'activité » : « Code lu au répertoire Sirene : 69.20Z (NAFRev2). Contrôlé le 15/12/2026. »
+  - « Inscription au tableau de l'Ordre des experts-comptables » : « N° d'inscription : 14-0042871 · conseil régional : Auvergne-Rhône-Alpes. Vérifiée le 15/12/2026 par l'annuaire de l'Ordre. »
+
+**Verdict : incomplet.** L'écran ne montre que la fin du parcours. Un cabinet passe pourtant par le courrier, le contrôle de son code d'activité et la vérification à l'Ordre, chacun avec ses attentes et ses refus. Rien ne se déclare ni ne se dépose depuis cette page.
+
+#### Ajouts
+
+**A14 · Avant la validation : le courrier, comme pour toute société**
+
+- Sources :
+  - `cabinets.md` : un cabinet est une société PILIQI ; la liste d'étapes de son propriétaire commence par « saisir le code du courrier, faire vérifier l'inscription à l'Ordre » ;
+  - `inscription-et-verification.md` ;
+  - les images V2 à V8 du module 2, acceptées.
+- Comment :
+  - avant la validation, la carte « Où en est votre cabinet » reprend telles quelles les parties de V2 à V8 : chronologie, « Saisir le code », destinataire, « Demander un nouveau courrier », « Déposer des pièces », courrier épuisé, pièce déposée ;
+  - une fois validée, elle reprend la chronologie de V3 ;
+  - les deux autres cartes restent dessous, sans changement.
+
+**A15 · Les quatre conditions, cochées une à une**
+
+- Sources :
+  - `cabinets.md` : « tant qu'il n'est pas validé, contrôlé 69.20Y ou 69.20Z, vérifié à l'Ordre et actif, il n'invite, ne lie ni ne lit aucun client » ; « Un cabinet validé crée et travaille ses dossiers non liés avant sa vérification » ;
+  - `ecrans.md` : « chaque état a une couleur et un mot ».
+- Comment : la seconde phrase de la première carte devient une liste de quatre lignes.
+  - Les lignes : « Société validée », « Code d'activité contrôlé (69.20Y ou 69.20Z) », « Inscription au tableau de l'Ordre vérifiée » et « Cabinet actif ».
+  - Chaque ligne porte sa pastille : « Fait » (vert), « En attente » (orange), « À faire » (gris) ou « Refusé » (rouge).
+  - Sous la liste, une ligne dit ce que le cabinet peut faire :
+    - tant qu'une condition manque : « En attendant, vous créez et travaillez vos dossiers non liés. » ;
+    - quand les quatre sont faites : « Votre cabinet est vérifié : il invite et lie ses clients. »
+  - Cet ajout corrige F5.
+
+**A16 · Le code d'activité et ses états**
+
+- Sources, `cabinets.md` :
+  - « 69.20Y (NAF 2025, que le répertoire donne dès le 01/01/2027) ou 69.20Z (NAF rév. 2, tant que le répertoire en donne encore), contrôlé avant tout courrier ; un code absent ou d'une autre nomenclature est contrôlé par l'éditeur » ;
+  - « Une correction de son SIREN par la procédure de l'éditeur remet à faire le contrôle du code d'activité et la vérification à l'Ordre ».
+- Comment : la carte garde ses deux lignes et dit l'état réel.
+  - Contrôlé : « Code lu au répertoire Sirene : 69.20Y (NAF 2025). Contrôlé le … », ou « 69.20Z (NAF rév. 2) ».
+  - En attente : « Le répertoire ne donne pas de code utilisable : l'éditeur le contrôle. »
+  - À faire : « Votre SIREN a été corrigé : le code d'activité est à contrôler de nouveau. »
+  - Avec Q16 (option a), s'ajoute « Relu le … ».
+
+**A17 · L'inscription au tableau : la déclarer, et chacun de ses états**
+
+- Sources :
+  - `cabinets.md` : l'inscription est « vérifiée par l'annuaire de l'Ordre quand il offre un accès automatique utilisable […], sinon une fois par l'éditeur (procédure de l'éditeur, inscrite au journal d'audit) » ; « sa radiation de l'Ordre constatée par l'éditeur, met fin à tous ses liens, clients et cabinet prévenus » ; la correction du SIREN remet la vérification à faire ;
+  - D9 ;
+  - l'image 211, qui montre déjà le n° d'inscription et le conseil régional.
+- Comment : vérifiée, la carte garde ses deux lignes. Sinon, elle montre l'un de ces états :
+  - « À déclarer » :
+    - le bouton « Déclarer l'inscription », au propriétaire seul (Q17) ;
+    - il ouvre une fenêtre au milieu de l'écran : « N° d'inscription », « Conseil régional » (la liste des conseils régionaux de l'Ordre) et, facultative, l'attestation d'inscription (formats de V7) ;
+  - « En attente de l'éditeur » : « Déclarée le … par … », et « Modifier » tant que l'éditeur n'a pas décidé ;
+  - « Vérifiée » : « Vérifiée le … par l'éditeur, sur l'annuaire de l'Ordre », ou « … sur l'attestation du conseil régional » (D9). C'est la voie réelle, et cela corrige F9 ;
+  - « Introuvable » : le motif de l'éditeur, puis « Corriger » et « Déposer l'attestation » ;
+  - « Radiée » (rouge) : « Radiation constatée le … : vos liens avec vos clients ont pris fin. » ;
+  - « À vérifier de nouveau » : « Votre SIREN a été corrigé. »
+
+**A18 · Le cabinet suspendu, résilié ou révoqué**
+
+- Sources :
+  - `cabinets.md` : « Suspendu ou fermé, il suit aussi les règles de la suspension et de la fermeture d'une société » ; « Sa révocation […] met fin à tous ses liens […] ; sa suspension ou sa résiliation suspend seulement l'accès » ;
+  - `societe-et-etablissements.md` : bandeau de la lecture seule.
+- Comment : la ligne « Cabinet actif » d'A15 passe en rouge, « Suspendu le … », « Résilié le … » ou « Révoqué le … », avec ce que cela change :
+  - suspension ou résiliation : « Vos liens restent, sans aucun accès. » ;
+  - révocation : « Vos liens ont pris fin. »
+
+**A19 · La vue d'un membre du cabinet**
+
+- Sources : l'image 211, vue par un membre ; `cabinets.md` (la liste d'étapes est celle du propriétaire) ; Q17.
+- Comment : un membre lit les trois cartes, sans aucun geste, ni « Saisir le code », ni « Déclarer l'inscription », ni pièces. Une ligne grise le dit : « Seul le propriétaire du cabinet mène la vérification. »
+
+#### Pour le lot du code (sans effet sur l'image)
+
+- Une table de la vérification à l'Ordre, propre à la société du cabinet (`BelongsToSociete`). Elle garde :
+  - le n° d'inscription et le conseil régional ;
+  - la voie, la décision et son motif ;
+  - la copie de la preuve (D9) ;
+  - la date de la dernière vérification (Q16).
+- Les qualités des membres suivent la même procédure (`cabinets.md`).
+
+#### Défauts à proposer à l'éditeur
+
+**F4 · Le code d'activité est contrôlé après la validation**
+
+- Où : `VERIF_CAB` et l'image 211 donnent une validation le 14/12/2026 et un contrôle du code le 15/12/2026.
+- Contraire à : `cabinets.md` (« contrôlé avant tout courrier »).
+- Proposition : dans les données de la démonstration, dater le contrôle du jour de l'inscription, avant l'envoi du courrier.
+
+**F5 · La condition pour inviter oublie « actif », et parle au futur**
+
+- Où : « Votre cabinet invitera et liera ses clients une fois validé, son code d'activité contrôlé et son inscription au tableau de l'Ordre vérifiée. »
+- Contraire à : `cabinets.md` (« validé, contrôlé 69.20Y ou 69.20Z, vérifié à l'Ordre et actif »). La phrase reste au futur alors que les trois conditions sont faites.
+- Proposition : A15.
+- Hors de cet écran, à signaler à l'étude de la partie 13 : `ETAPES_CAB.activite` (« Faire contrôler votre code d'activité 69.20Z ») et `TEXTE_NON_VERIFIE` (`app-cabr.js`) ne citent que 69.20Z, sans 69.20Y ni « actif ».
+
+**F6 · Le SIREN de l'image ne passe pas la clé de Luhn**
+
+- Où : 211 porte « SIREN 812345678 », qui ne passe pas la clé de Luhn.
+- Proposition :
+  - le code de la maquette porte déjà 009 900 119, qui la passe : refaire la capture ;
+  - écrire le SIREN par groupes de trois chiffres, comme V3 (« SIREN 006 371 298 »). Le code l'écrit aujourd'hui sans espaces (`SIREN ${SIREN_CAB}`).
+
+**F7 · « NAFRev2 »**
+
+- Où : « 69.20Z (NAFRev2) ».
+- Contraire à : `cabinets.md`, qui écrit « NAF rév. 2 » et « NAF 2025 ». « NAFRev2 » est le nom technique que donne le répertoire.
+- Proposition : « 69.20Z (NAF rév. 2) » et « 69.20Y (NAF 2025) ».
+
+**F8 · Le menu dit « Collaborateurs »**
+
+- Où : le menu de l'espace du cabinet, sur 211.
+- Contraire à : `comptes-et-equipe.md` et `cabinets.md`, qui disent « membres du cabinet » (C13, E20). « Collaborateur comptable » est en plus un rôle du dossier (`cabinets.md`) : le même mot désignerait deux choses.
+- Proposition : « Membres du cabinet », à décider avec l'étude de la partie 13, qui porte cet écran.
+
+**F9 · « Vérifiée … par l'annuaire de l'Ordre »**
+
+- Où : la troisième carte de 211, « Vérifiée le 15/12/2026 par l'annuaire de l'Ordre. » (`VERIF_CAB.voie`).
+- Contraire à : `cabinets.md`, qui ne prévoit la vérification par l'annuaire que « quand il offre un accès automatique utilisable », et sinon par la procédure de l'éditeur. Aucun accès automatique n'a été trouvé ([S21]). La phrase laisse croire à un contrôle automatique qui n'existe pas.
+- Proposition : dire la voie réelle, « Vérifiée le … par l'éditeur, sur l'annuaire de l'Ordre » ou « … sur l'attestation du conseil régional » (A17, D9).
+
+### 7 bis.3 Vérification de la société
+
+- **Numéros** : 104 des 229 ; 054 des 86.
+- **Route** : `{"v":"s","t":"verif"}`, dans l'espace de la société.
+- **Image acceptée** : `modeles/ecrans/societe/104-verification-de-la-societe.webp` (Lebrun Mobile).
+- **Ce que l'ancien écran montrait** (`app-real3.js`, ligne 302) : une seule phrase, « Votre société est validée depuis le JJ/MM/AAAA. ».
+  - Il la montrait au propriétaire (captures de nlebrun, shaddad, jmasson et cferrand) ;
+  - et aux administrateurs (captures de lfontaine et lferrand ; lfontaine lit « Votre société est validée depuis le 08/01/2027. »).
+
+**Réponse : oui pour le propriétaire.**
+- V3 dit la même chose (« Validée le … ») et davantage : la chronologie du courrier et ce que la validation ouvre.
+- V2 et V4 à V8 montrent les états d'avant la validation, que l'ancien écran n'avait pas.
+
+**Verdict : incomplet.** V2 à V8 ne sont dessinées que pour le propriétaire qui a inscrit la société et saisi le code. Trois cas que la phrase de l'ancien écran couvrait n'ont pas d'image.
+
+**A20 · La vue d'un administrateur**
+
+- Sources : les captures de l'ancien écran, ouvert aux administrateurs ; Q17.
+- Comment : V2 à V8 en lecture.
+  - La chronologie et l'état restent.
+  - « Saisir le code », « Demander un nouveau courrier » et « Déposer des pièces » disparaissent.
+  - Dans V3, « réservée à vous » devient « réservée au propriétaire qui a saisi le code ».
+  - Une ligne grise : « Seul le propriétaire mène la vérification. »
+
+**A21 · Une société validée par l'invitation d'un cabinet**
+
+- Sources, `comptes-et-equipe.md` :
+  - « Une société invitée par un cabinet d'expertise comptable s'inscrit par le lien de son invitation, valable 7 jours, et naît validée, sans courrier » ;
+  - « Attestations » : le propriétaire « dont la société a été validée par l'invitation d'un cabinet d'expertise comptable, signe à la main ».
+- Comment : V3, avec une autre chronologie, sans courrier ni code :
+  - « Invitation de <cabinet> reçue le … » ;
+  - « Société inscrite et validée le … par l'invitation » ;
+  - la ligne des attestations devient « Les attestations se signent à la main : votre société a été validée par l'invitation de votre cabinet. »
+
+**A22 · Un propriétaire devenu propriétaire par transmission**
+
+- Sources : `comptes-et-equipe.md` (« Attestations » ; « Transmission de la propriété »).
+- Comment : V3 garde sa chronologie, où le code reste saisi par l'ancien propriétaire, sous le nom qu'il avait alors.
+  - Elle y ajoute « Propriété transmise à <nom> le … ».
+  - La ligne des attestations devient « Les attestations se signent à la main : vous êtes devenu propriétaire par transmission. »
+
+**Note.** L'image 104 porte « SIREN 512 846 391 », qui ne passe pas la clé de Luhn, et le menu « Magasins » (F1). Elle ne sert plus, puisque V2 à V8 la remplacent : rien n'est à y corriger.
+
+### 7 bis.4 Décisions de droit, avec le texte de chaque entrée de `cahier/4`
+
+Elles suivent le format de R23 à R28. Leurs numéros définitifs se donnent à leur report dans `cahier/4-a-faire-verifier-par-un-professionnel.md`.
+
+#### Texte de D8
+
+```markdown
+## D8 · Témoin du poste reconnu : consentement, durée, conservation
+
+**Question.** Le témoin `postes_reconnus` désigne un ordinateur de l'établissement reconnu par le propriétaire ou un responsable. Demande-t-il le consentement de la personne ? Combien de temps dure-t-il, et combien de temps garder la ligne d'un poste ?
+
+**Décision de Claude.**
+- Le témoin est exempté de consentement : il ne sert que la connexion et sa sécurité. La page « Cookies et traceurs » le liste, sans bandeau.
+- Il dure 13 mois, et se renouvelle à chaque connexion réussie depuis ce poste.
+- Un poste sans connexion depuis 13 mois est retiré d'office ; la liste le montre « Retiré d'office ».
+- La ligne d'un poste retiré se garde 1 an après son retrait, puis s'efface. Le journal d'audit garde les gestes.
+
+**Pourquoi**
+
+- L'exemption :
+  - pas de consentement pour un traceur qui est « strictement nécessaire à la fourniture d'un service de communication en ligne à la demande expresse de l'utilisateur » (loi n° 78-17, art. 82) ;
+  - la CNIL tient pour exemptés « les traceurs destinés à l'authentification auprès d'un service, y compris ceux visant à assurer la sécurité du mécanisme d'authentification » (délibération n° 2020-091, § 49) ;
+  - un traceur qui sert aussi une autre fin demande le consentement (§ 48) : ce témoin ne sert à rien d'autre ;
+  - il ne contient que des jetons tirés au hasard, dont la base ne garde que l'empreinte SHA-256, et il ne suit pas la navigation.
+- La durée :
+  - aucun texte ne fixe la durée d'un traceur d'authentification ; elle doit rester proportionnée à sa fin (RGPD, art. 5, § 1, e) ;
+  - le code actuel le pose pour toujours (`Cookie::forever`, 5 ans), ce qui ne l'est pas ;
+  - renouvelée à chaque connexion, une durée bornée ne gêne jamais un poste qui sert.
+- Le retrait d'office : un poste dont le témoin a expiré ne désigne plus rien. Le garder « Actif » tromperait la liste.
+- La ligne gardée 1 an permet de répondre à une question sur un accès (qui a reconnu ce poste, quand il a été retiré), comme l'adresse IP du journal d'audit, gardée 1 an.
+
+**Ce que PILIQI fait**
+
+1. Le témoin `postes_reconnus` dure 13 mois. Il se repose à chaque connexion réussie d'un compte de l'établissement depuis ce poste, et garde au plus 10 jetons.
+2. Chaque poste retient sa dernière connexion, montrée dans la liste.
+3. Une tâche planifiée quotidienne, filtrée par établissement :
+   - retire d'office chaque poste sans connexion depuis 13 mois, au nom de PILIQI, et l'inscrit au journal d'audit ;
+   - efface la ligne d'un poste retiré depuis 1 an.
+4. La page « Cookies et traceurs » et le registre de la politique de confidentialité disent ces durées.
+5. Règles : `comptes-et-equipe.md` (« Premier mot de passe », postes reconnus), `emails-audit-fichiers.md` (« Durées de conservation… »), `ecrans.md` (« Chaque page publique… », témoins).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- 13 mois et 1 an sont des choix de Claude, proportionnés, qu'aucun texte n'impose.
+- 13 mois reprennent la durée que la CNIL retient pour d'autres traceurs exemptés, ceux de la mesure d'audience. Cette durée n'est pas dans la délibération n° 2020-091 et n'a pas été relue pour cette décision.
+- L'exemption suppose que le témoin ne sert qu'à la connexion. Une autre fin, statistique ou suivi, le ferait sortir de l'exemption.
+
+**Questions au professionnel**
+
+- Ce témoin est posé à la demande du propriétaire ou d'un responsable, sur un ordinateur de la société, et il permet à d'autres personnes de se connecter avec un mot de passe plus faible. Entre-t-il bien dans l'exemption « authentification et sécurité du mécanisme d'authentification » ?
+- Les durées de 13 mois et d'1 an conviennent-elles ?
+
+**État.** Décision prise le 09/12/2026 (analyse des écrans existants du module 2). Maquette à mettre à jour : « Postes reconnus » (024, 062) et page « Cookies et traceurs ». Réponse en attente.
+```
+
+#### Texte de D9
+
+```markdown
+## D9 · Inscription d'un cabinet au tableau de l'Ordre : la vérifier sans accès automatique
+
+**Question.** L'annuaire de l'Ordre des experts-comptables n'offre ni interface ni export. Comment l'éditeur vérifie-t-il qu'un cabinet est inscrit au tableau, et que garde-t-il comme preuve ?
+
+**Décision de Claude.**
+- Le propriétaire du cabinet déclare le n° d'inscription et le conseil régional de l'Ordre. Il peut joindre l'attestation d'inscription.
+- L'éditeur cherche le cabinet dans l'annuaire officiel de l'Ordre. Il vérifie que la dénomination, le SIREN et l'adresse du siège correspondent à ceux que PILIQI a lus au répertoire Sirene ; un nom semblable ne suffit pas.
+- Sans correspondance certaine, il demande l'attestation d'inscription délivrée par le conseil régional, que le cabinet dépose, et la contrôle.
+- Il garde une copie (PDF) de la page de l'annuaire, ou l'attestation, avec la date, la voie et sa décision, au journal d'audit. L'écran dit la voie réelle.
+- Une association de gestion et de comptabilité, inscrite au tableau sans être membre de l'Ordre, se vérifie de même.
+
+**Pourquoi**
+
+- L'ordonnance n° 45-2138 du 19 septembre 1945 :
+  - art. 3, I : « Nul ne peut porter le titre d'expert-comptable ni en exercer la profession s'il n'est inscrit au tableau de l'ordre. » ;
+  - art. 7, I : les sociétés d'expertise comptable « sont inscrites au tableau de l'ordre » ; III : celle qui ne remplit plus les conditions est radiée ;
+  - art. 7 ter, I : les associations de gestion et de comptabilité « ne sont pas membres de l'ordre », mais s'inscrivent au tableau, avec au moins trois cents adhérents ;
+  - art. 20 : l'exercice illégal, et « l'usage abusif de ce titre ou de l'appellation de société d'expertise comptable […] ou de titres quelconques tendant à créer une similitude ou une confusion avec ceux-ci », sont un délit.
+- PILIQI montre aux clients un cabinet « vérifié » : un « vérifié » donné à tort prêterait l'apparence du titre.
+- L'annuaire :
+  - aucune interface ni aucun export n'a été trouvé ;
+  - `cabinets.md` prévoit déjà, à défaut, la procédure de l'éditeur, inscrite au journal d'audit : il reste à dire comment l'éditeur vérifie ;
+  - une homonymie ne vaut pas inscription : d'où la comparaison du SIREN et du siège, pas du nom seul.
+- La preuve se garde comme les autres preuves de la vérification : toute la relation, puis 5 ans après sa fin (`emails-audit-fichiers.md`).
+
+**Ce que PILIQI fait**
+
+1. La carte « Inscription au tableau » de la page « Vérification du cabinet » porte « Déclarer l'inscription », au propriétaire seul : n° d'inscription, conseil régional et, facultative, l'attestation.
+2. La demande arrive dans la file de l'éditeur. Sa décision (vérifiée, ou introuvable avec un motif) s'inscrit au journal d'audit du cabinet, avec la voie et la copie gardée.
+3. L'écran dit « Vérifiée le … par l'éditeur, sur l'annuaire de l'Ordre » ou « … sur l'attestation du conseil régional » ; jamais « par l'annuaire » seul tant qu'aucun accès automatique n'existe.
+4. Le jour où l'annuaire offre un accès automatique utilisable, il passe derrière l'interface que prévoit `inscription-et-verification.md` ; la procédure de l'éditeur ne sert plus qu'à défaut.
+5. Les qualités des membres (expert-comptable inscrit, salarié autorisé) suivent la même procédure (`cabinets.md`).
+6. Règles : `cabinets.md` (« Son inscription au tableau… »), `emails-audit-fichiers.md` (durées), `inscription-et-verification.md` (fournisseurs externes).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- L'absence d'interface de l'annuaire est constatée le 09/12/2026 : à revoir avant le lot qui code la vérification.
+- L'ordonnance est lue dans sa version en vigueur au 10/01/2022, dernière mise à jour du 06/11/2020, Légifrance ayant refusé la lecture : les modifications plus récentes sont à vérifier.
+- Les conditions d'utilisation du site de l'annuaire n'ont pas été lues : garder une copie d'une de ses pages est à confirmer.
+
+**Questions au professionnel**
+
+- La consultation de l'annuaire par l'éditeur, avec la comparaison du SIREN et du siège, suffit-elle ? Ou faut-il toujours l'attestation du conseil régional ?
+- Le mot « vérifié » montré aux clients engage-t-il l'éditeur ? Faut-il plutôt écrire « inscription vérifiée par PILIQI le … » ?
+
+**État.** Décision prise le 09/12/2026 (analyse des écrans existants du module 2). Maquette à mettre à jour : « Vérification du cabinet » (211). Réponse en attente.
+```
+
+#### Lignes du tableau récapitulatif
+
+```markdown
+| D8 | Témoin du poste reconnu | Exempté de consentement, listé dans « Cookies et traceurs » ; 13 mois renouvelés à chaque connexion ; poste sans connexion depuis 13 mois retiré d'office ; ligne d'un poste retiré gardée 1 an | `comptes-et-equipe.md`, `emails-audit-fichiers.md`, `ecrans.md` | Décision prise le 09/12/2026 ; maquette et pages légales à mettre à jour ; réponse en attente |
+| D9 | Inscription d'un cabinet au tableau de l'Ordre | N° et conseil régional déclarés ; l'éditeur compare dénomination, SIREN et siège sur l'annuaire, sinon attestation du conseil régional ; copie, date, voie et décision gardées au journal d'audit ; la voie réelle à l'écran | `cabinets.md`, `emails-audit-fichiers.md`, `inscription-et-verification.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
+```
+
+### 7 bis.5 Questions pour l'éditeur
+
+Chaque question se lit seule. L'option recommandée vient en premier. En attendant la réponse, les ajouts suivent l'option recommandée.
+
+#### Q12 · Retirer un poste : que deviennent les sessions ouvertes sur lui ?
+
+**Le contexte.**
+- Retirer un poste empêche qu'un compte dont le mot de passe est encore son identifiant s'y connecte (`comptes-et-equipe.md`). Aucune règle ne dit ce que deviennent les sessions déjà ouvertes depuis ce poste.
+- On retire un poste quand l'ordinateur est remplacé, vendu, volé ou sorti de l'établissement.
+- La suspension, le retrait d'un compte et chaque accès redonné ferment déjà toutes les sessions de ce compte (`comptes-et-equipe.md`).
+- Sur un poste reconnu, une session finit après 12 heures d'inactivité, et au plus 16 heures après la connexion, si Q5 reçoit la réponse a.
+
+**Les options.**
+- **a. Recommandée :** le retrait ferme, dans la même transaction, toutes les sessions ouvertes depuis ce poste, quel que soit le compte, sauf celle de qui retire.
+  - Conséquences :
+    - chaque session retient le poste par lequel elle s'est ouverte : son uuid, jamais le jeton ;
+    - la fenêtre « Retirer » le dit (A9) ;
+    - un ordinateur volé n'ouvre plus rien.
+- **b. Seulement les sessions des comptes dont le mot de passe est encore l'identifiant**, que le poste seul laissait entrer.
+  - Conséquences : moins de sessions fermées ; un compte qui a choisi son mot de passe reste ouvert sur l'ordinateur volé jusqu'à la fin de sa session.
+- **c. Rien :** les sessions finissent d'elles-mêmes.
+  - Conséquences : rien à coder ; jusqu'à 16 heures d'accès sur un ordinateur retiré.
+
+#### Q13 · Reconnaître et retirer un poste dans un établissement en lecture seule
+
+**Le contexte.**
+- Un établissement suspendu, fermé, résilié ou révoqué est en lecture seule. Dans une société suspendue ou résiliée, l'équipe reste gérable (`societe-et-etablissements.md`).
+- Aucune règle ne dit si ses postes se reconnaissent et se retirent encore.
+- Un établissement cédé ne se rouvre jamais.
+- Retirer un poste ferme une porte ; en reconnaître un en ouvre une.
+
+**Les options.**
+- **a. Recommandée :** « Retirer » est toujours permis. « Reconnaître ce navigateur » est permis tant que l'équipe de l'établissement se gère (suspension, fermeture temporaire, résiliation), et refusé dans un établissement cédé ou fermé pour cessation.
+  - Conséquences : A10 ; un refus de plus au catalogue des messages.
+- **b. Tout est refusé en lecture seule.**
+  - Conséquences : un ordinateur volé pendant une suspension reste un poste reconnu jusqu'à la réouverture.
+- **c. Tout est permis**, même dans un établissement cédé.
+  - Conséquences : un établissement qui ne se rouvrira jamais garde une porte qu'on peut ouvrir.
+
+#### Q14 · Un administrateur et les postes reconnus
+
+**Le contexte.**
+- Seuls le propriétaire et les responsables de l'établissement reconnaissent et retirent un poste (`comptes-et-equipe.md`, et le code existant).
+- Un administrateur autorisé à « nommer et retirer les responsables » peut pourtant créer le compte d'un responsable, « dont il connaît alors le premier mot de passe », et lui redonner l'accès. Ce mot de passe, l'identifiant, n'ouvre le compte que sur un poste reconnu.
+- Dans un établissement neuf, sans responsable, seul le propriétaire peut donc reconnaître le poste où le nouveau responsable se connectera la première fois.
+- La règle ne dit pas non plus sur quels postes s'ouvre le compte d'un administrateur dont le mot de passe est encore son identifiant. Il choisit le sien à sa première connexion. Le code existant l'ouvre sur tout poste d'un établissement de sa portée (`PostesReconnus::ouvreLeCompte`).
+
+**Les options.**
+- **a. Recommandée :**
+  - l'administrateur autorisé à nommer et retirer les responsables reconnaît et retire les postes des établissements de sa portée ;
+  - le compte d'un administrateur dont le mot de passe est encore son identifiant s'ouvre sur tout poste d'un établissement de sa portée, comme dans le code existant.
+  - Conséquences :
+    - « Postes reconnus » s'ouvre à cet administrateur ;
+    - A7 ne lui compte que les responsables ;
+    - chaque geste s'inscrit au journal d'audit (A11).
+- **b. Non.** Seul le propriétaire reconnaît un poste dans un établissement sans responsable. Sinon, l'administrateur redonne l'accès en présence de la personne, qui tape son mot de passe sur son écran.
+  - Conséquences : les droits ne changent pas, mais un responsable créé par un administrateur ne se connecte seul qu'après le propriétaire.
+- **c. Le responsable choisit son mot de passe sur l'écran de l'administrateur** qui crée son compte, comme un membre du cabinet. L'identifiant ne lui sert jamais de mot de passe.
+  - Conséquences : la règle « Premier mot de passe » change pour ce cas ; aucun poste n'est nécessaire.
+
+#### Q15 · Le premier mot de passe égal à l'identifiant, face à la recommandation de la CNIL
+
+**Le contexte.**
+- Les règles (`comptes-et-equipe.md`) :
+  - « un compte créé par la société a pour premier mot de passe son identifiant » ;
+  - pour un vendeur ou un observateur, « ce mot de passe n'expire pas » ;
+  - un responsable ou un administrateur choisit le sien à sa première connexion ;
+  - l'identifiant n'ouvre le compte que sur un poste reconnu.
+- La CNIL (délibération n° 2022-100, § 29) : « Tout dispositif mettant en œuvre des mots de passe par défaut (qu'ils soient générés automatiquement ou par une personne initialisant le compte pour l'utilisateur) ne doit fournir que des mots de passe à usage temporaire et/ou doit imposer leur modification à la première connexion. Idéalement, le système devrait contraindre l'utilisateur à effectuer cette modification avant de lui permettre de réaliser d'autres actions. »
+- La même délibération, § 42 : avec une restriction de l'accès, au moins 50 bits ; son exemple 3 demande au moins 16 chiffres.
+  - Un identifiant de 8 chiffres vaut environ 27 bits.
+  - Il n'est pas secret : le propriétaire et le responsable le lisent.
+- Le § 43 liste les restrictions admises : temporisation, plafond d'essais, captcha, blocage. Un poste reconnu n'y figure pas, même s'il réduit beaucoup le risque.
+- Q6 traite l'écart de ce premier mot de passe à l'ASVS (6.4.1, C2) ; celle-ci traite l'écart à la CNIL. Les deux se tranchent ensemble : l'option c reprend l'option b de Q6, et l'option a va avec l'option a de Q6.
+- C'est une contradiction entre une décision de l'éditeur et une recommandation de la CNIL : le protocole veut qu'elle lui soit soumise.
+
+**Les options.**
+- **a. Recommandée :** l'identifiant reste le premier mot de passe, sur un poste reconnu seulement, mais il ne sert qu'une fois, pour tout compte. À sa première connexion, la personne choisit son mot de passe avant toute autre page, comme le responsable et l'administrateur aujourd'hui.
+  - Conséquences :
+    - la remise en main propre ne change pas ;
+    - un vendeur tape un mot de passe d'au moins 8 caractères dès son premier jour ;
+    - « n'expire pas » et l'alerte qui conseille de le changer disparaissent ;
+    - A7 et la case « Mot de passe encore l'identifiant » ne comptent plus que les comptes jamais connectés ;
+    - le § 29 est tenu. L'écart au § 42 se réduit à une seule connexion, sur un poste reconnu, et s'écrit dans `cahier/4`.
+- **b. La règle reste.** L'écart aux § 29 et 42 s'écrit dans `cahier/4`, le poste reconnu tenant lieu de mesure compensatoire.
+  - Conséquences : rien à redessiner ; un vendeur peut garder son identifiant pour mot de passe sans limite de temps ; le risque est à faire valider par le professionnel.
+- **c. Un premier mot de passe tiré au hasard**, valable 7 jours et remis en main propre, comme l'option b de Q6.
+  - Conséquences : la remise change ; un mot de passe de plus à taper à la caisse.
+
+#### Q16 · Revérifier un cabinet déjà vérifié
+
+**Le contexte.**
+- Faute d'accès automatique, l'inscription au tableau se vérifie « une fois par l'éditeur ». Sa radiation, « constatée par l'éditeur », met fin à tous les liens du cabinet (`cabinets.md`).
+- Aucune règle ne dit quand l'éditeur regarde de nouveau. Une radiation ou une suspension prononcée par l'Ordre n'arrive pas d'elle-même dans PILIQI (ordonnance n° 45-2138, art. 7, III, et art. 20).
+- Le code d'activité est contrôlé avant le courrier. Pour les établissements, des revérifications au répertoire Sirene existent déjà : « une revérification négative après la validation alerte le propriétaire et l'éditeur sans rien bloquer » (`inscription-et-verification.md`).
+- Un client ne lie qu'un cabinet vérifié, et le voit comme tel.
+
+**Les options.**
+- **a. Recommandée :** une fois par an, l'éditeur revérifie l'inscription de chaque cabinet (D9), et PILIQI relit son code d'activité et son état au répertoire Sirene.
+  - Un écart alerte le propriétaire et l'éditeur, sans rien bloquer jusqu'à la décision de l'éditeur.
+  - La carte montre « Revérifiée le … ».
+  - Conséquences : une tâche annuelle dans la file de l'éditeur, une ligne par cabinet ; la règle « une fois » devient « une fois, puis chaque année ».
+- **b. Jamais, sauf sur signalement** d'un client, de l'Ordre ou d'un tiers.
+  - Conséquences : rien à faire ; un cabinet radié peut rester « vérifié » longtemps.
+- **c. Chaque mois.**
+  - Conséquences : sans accès automatique, une charge lourde pour l'éditeur.
+
+#### Q17 · Les gestes de la vérification : au propriétaire seul ?
+
+**Le contexte.**
+- V2 à V8 montrent « Saisir le code », « Demander un nouveau courrier » et « Déposer des pièces » au propriétaire.
+- L'ancien écran 104 s'ouvrait aussi aux administrateurs, et l'image 211 montre la vérification du cabinet à un membre du cabinet.
+- Aucune règle ne dit si un administrateur, ou un membre du cabinet, fait ces gestes. La liste des gestes réservés au propriétaire ne les cite pas.
+- Le courrier part au représentant légal. Le code prouve que la société s'inscrit elle-même.
+
+**Les options.**
+- **a. Recommandée :** la page s'ouvre en lecture à tout administrateur, et à tout membre du cabinet. Ses gestes sont au propriétaire seul : saisir le code, demander un nouveau courrier, déposer des pièces, déclarer l'inscription à l'Ordre. Le représentant légal garde la page publique du code du courrier.
+  - Conséquences : A19 et A20.
+- **b. Les gestes aussi à l'administrateur de tous les établissements.**
+  - Conséquences : il dépose des pièces sur le représentant légal ; plus de personnes voient ces pièces.
+- **c. La page au propriétaire seul :** les autres comptes reçoivent « Cette page n'est pas ouverte à votre compte. »
+  - Conséquences : contraire aux images acceptées 104 (administrateurs) et 211 (membre du cabinet).
+
+### 7 bis.6 À reporter par le coordinateur
+
+Cette partie n'a rien changé ailleurs. Une fois D8 acceptée, il faut :
+- dans 9.4 de cette étude et dans `cahier/9-site-public/pages-legales.md` (CT5, ligne 307), écrire la durée de `postes_reconnus` : « 13 mois après la dernière connexion sur ce poste ; renouvelé à chaque connexion » ;
+- dans le registre de 9.2 et dans `cahier/9-site-public/pages-legales.md` (ligne 115), remplacer « Jusqu'à leur retrait » par « Jusqu'à leur retrait, d'office après 13 mois sans connexion ; la ligne d'un poste retiré, 1 an » ;
+- ajouter cette durée à « Durées de conservation… » de `emails-audit-fichiers.md`.
+
+Il faut aussi :
+- transmettre à l'étude de la partie 13 F5 (`ETAPES_CAB`, `TEXTE_NON_VERIFIE`), F8 (« Collaborateurs ») et F9 ;
+- ajouter à la liste des repères du début de cette étude A5 à A22, F1 à F9, D8 et D9, Q12 à Q17 et [S18] à [S22].
+
+### 7 bis.7 Sources nouvelles
+
+Toutes lues le 09/12/2026.
+
+- **[S18] CNIL, délibération n° 2022-100 du 21 juillet 2022**, § 29, 42 et 43 : relus sur le PDF de [S2], dont [S2] ne citait pas le § 29.
+- **[S19] CNIL, délibération n° 2020-091 du 17 septembre 2020** (lignes directrices « cookies et autres traceurs »), § 46 à 49 :
+  - lus sur le PDF https://www.cnil.fr/sites/cnil/files/atoms/files/lignes_directrices_de_la_cnil_sur_les_cookies_et_autres_traceurs.pdf ;
+  - ce texte ne fixe aucune durée : les 13 mois de D8 n'en viennent pas.
+- **[S20] Ordonnance n° 45-2138 du 19 septembre 1945**, art. 3, 7, 7 ter et 20 :
+  - lus sur la copie de Légifrance publiée par le ministère de l'Enseignement supérieur, version en vigueur au 10 janvier 2022 : https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2022-01/ordonnance-n-45-2138-du-19-septembre-1945-portant-institution-de-l-ordre-des-experts-comptables-et-r-glementant-le-titre-et-la-profession-d-expert-com-16253.pdf ;
+  - Légifrance a refusé la lecture (réponse 403).
+- **[S21] Annuaire de l'Ordre des experts-comptables** (https://annuaire.experts-comptables.org) :
+  - aucune interface (API) ni aucun export trouvé ;
+  - ce qu'on y contrôle (dénomination, siège, SIREN) et « une homonymie ne vaut pas inscription » sont lus dans un guide non officiel : https://les-experts-comptables.fr/ressources/annuaire-ordre-experts-comptables.
+- **[S22] Maquette et code de PILIQI** :
+  - code de la maquette : `app-etab.js`, `app-etab2.js`, `app-cabr.js`, `app-real3.js` ;
+  - images de `modeles/ecrans/`, `en-cours/images-module-2/` et `en-cours/images-module-2b/` ;
+  - captures des trois écrans pour chaque compte qui les ouvre, à 1280 et 390 px ;
+  - code de PILIQI : `PostesReconnus.php`, sa migration, `PosteReconnuResource.php` et `ListPostesReconnus.php` ;
+  - SIREN contrôlés par la clé de Luhn : 812 345 678 (faux), 512 846 391 (faux), 009 900 119 (juste), 006 371 298 (juste).
+
 ## 8. Sources lues
 
 Toutes lues le 09/12/2026. Légifrance a refusé la lecture de chaque page demandée (réponse 403) ; les textes de loi sont donc lus sur des sites officiels de repli (cnil.fr, entreprendre.service-public.gouv.fr, conseil-etat.fr, data.gouv.fr), ou, quand c'est dit, dans un extrait de Légifrance montré par un moteur de recherche. Chacun reste à relire sur Légifrance.

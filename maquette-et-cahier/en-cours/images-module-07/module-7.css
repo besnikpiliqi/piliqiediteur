@@ -1,0 +1,362 @@
+/* ==================================================================
+   PILIQI · module 7 · ce que les feuilles de la maquette, module-2.css et module-3.css n'ont pas
+   Devis, e-mails, preuves, détaxe et ventes dans l’Union.
+   Feuille écrite à la main, chargée après les feuilles de la maquette (app.css à app6.css, app-m1.css), module-2.css et module-3.css.
+   ================================================================== */
+
+/* ------------------------------------------------------------------ 2. écrans nouveaux : enveloppe sans boîte */
+.nouveau-ecran{display:contents}
+
+/* ------------------------------------------------------------------ 3. fiches et fenêtres de formulaire */
+.grille-champs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grille-champs>.champ{min-width:0}
+@media (max-width:640px){.grille-champs{grid-template-columns:1fr}}
+.phrase-grise{margin:12px 0 0;font-size:14px;line-height:22px;color:var(--tx2)}
+select.champ__saisie--liste{appearance:auto}
+.grille-champs{align-items:start}
+
+/* ------------------------------------------------------------------ 6. ajouts aux formulaires de la maquette actuelle */
+.ajout .req{color:var(--m1-dan-texte)}
+.cx-sb .ajout::before,.cx-help .ajout::before,.db-todo .ajout::before{top:-11px;left:auto;right:10px}
+.cx-help li.ajout{outline-offset:3px;margin:28px 0 8px}
+.cx-help li.ajout::before{top:-24px;left:0;right:auto}
+.db-todo>li.ajout{outline-offset:-2px}
+.cx-sub.ajout{margin-top:24px}
+.cx-sub.ajout::before{top:-21px;left:0;right:auto}
+
+/* ------------------------------------------------------------------ 7. colonne ajoutée, listes de choix, fenêtre de la maquette actuelle figée */
+.ajout-col{outline:2px dashed var(--m1-accent-trait);outline-offset:-3px}
+th.ajout-col{position:relative}
+th.ajout-col::before{content:attr(data-etiquette);display:block;width:max-content;margin:0 0 4px;padding:0 8px;border-radius:999px;background:var(--m1-accent-trait);color:#fff;font:700 11px/16px Inter,system-ui,sans-serif}
+:root[data-theme="dark"] th.ajout-col::before{color:#0b1120}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) th.ajout-col::before{color:#0b1120}}
+.liste-choix{margin:-4px 0 0;padding:6px;list-style:none;border:1px solid var(--ln);border-radius:12px;background:var(--sf);box-shadow:var(--m1-ombre-menu)}
+.liste-choix li{padding:9px 12px;border-radius:8px;font-size:15px;line-height:22px;color:var(--tx)}
+.liste-choix li[aria-selected="true"]{background:var(--m1-act-fond);font-weight:600}
+.suggestions{margin:4px 0 0;padding:6px;list-style:none;border:1px solid var(--ln);border-radius:12px;background:var(--sf)}
+.suggestions li{padding:8px 12px;font-size:15px;line-height:22px;color:var(--tx)}
+.suggestions__groupe{font-size:12px!important;letter-spacing:.04em;text-transform:uppercase;font-weight:700;color:var(--tx2)!important}
+.modal-fige{position:absolute;inset:0;z-index:70}
+.modal-fige .ov{position:absolute;min-height:100%}
+body:has(.modal-fige) #app{position:relative}
+.champ-groupe{margin:0;padding:0;border:0;display:grid;gap:8px}
+.choix-ligne{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (max-width:640px){.choix-ligne{grid-template-columns:1fr}}
+.ajout sup,.ajout .er,.correction sup,.correction .er{color:var(--m1-dan-texte)}
+body .ajout .fi-fld>.lb sup,body .ajout .lb sup,body .ajout .fi-fld .er,body .correction .lb sup{color:var(--m1-dan-texte)}
+.ajout.ajout--pleine{grid-column:1/-1}
+.ajout.ajout--pleine>.cx-f+.cx-f{margin-top:12px}
+.fi-hd .correction::after,.acts.correction::after{left:0;right:auto}
+@media (min-width:700px){.fi-hd .correction::after,.acts.correction::after{left:auto;right:0}}
+.cx-sb .ajout,.cx-sb .correction{padding-top:8px}
+/* Boutons d'une fiche, à 390 px : l'étiquette ne touche ni le texte au-dessus ni le bouton voisin, le menu « ⋯ » reste dans l'écran */
+@media (max-width:700px){
+.cx-hero .acts:has(.ajout){margin-top:26px;row-gap:28px}
+.cx-hero .acts .menu-gestes__liste{right:auto;left:0}
+}
+.correction.correction--bloc{display:block;margin-top:24px}
+/* Trois cases voisines corrigées d'une même ligne, à 390 px : une seule étiquette, sur la première */
+@media (max-width:700px){
+td.correction{padding-top:22px}
+.correction--suite::after{display:none}
+}
+.correction.correction--bloc{padding-top:4px}
+/* Fenêtre posée sur une page très longue, à 390 px : la page derrière est coupée, l'image reste sous la limite du WebP (16 383 px) */
+@media (max-width:700px){
+body:has(.modal-fige) #app{max-height:3600px;overflow:hidden}
+}
+.suggestions.ajout{margin-top:26px}
+
+/* ------------------------------------------------------------------ 5. mise en page des écrans nouveaux : pile, chiffres, aperçus, liens */
+.pile-m5{display:grid;gap:20px;min-width:0}
+.pile-m5>*{min-width:0}
+.chiffres{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.chiffre{display:grid;gap:2px;padding:14px 16px;border-radius:14px;background:var(--m1-fond-doux);box-shadow:inset 0 0 0 1px var(--ring2);min-width:0}
+.chiffre__libelle{font-size:13px;line-height:18px;color:var(--tx2)}
+.chiffre__valeur{font-size:24px;line-height:30px;font-weight:700;color:var(--tx);font-variant-numeric:tabular-nums}
+.chiffre__detail{font-size:13px;line-height:18px;color:var(--tx2)}
+.chiffre--attention{background:var(--m1-att-fond);box-shadow:none}
+.chiffre--attention .chiffre__valeur,.chiffre--attention .chiffre__libelle,.chiffre--attention .chiffre__detail{color:var(--m1-att-texte)}
+.chiffre--ok{background:var(--m1-ok-fond);box-shadow:none}
+.chiffre--ok .chiffre__valeur,.chiffre--ok .chiffre__libelle,.chiffre--ok .chiffre__detail{color:var(--m1-ok-texte)}
+.chiffre--danger{background:var(--m1-dan-fond);box-shadow:none}
+.chiffre--danger .chiffre__valeur,.chiffre--danger .chiffre__libelle,.chiffre--danger .chiffre__detail{color:var(--m1-dan-texte)}
+.lien-action{font-size:15px;line-height:22px;font-weight:600;color:var(--m1-act-texte,var(--ac-t));text-decoration:underline;text-underline-offset:3px}
+.apercu{overflow-x:auto;border:1px solid var(--ln);border-radius:12px}
+.apercu__table{width:100%;border-collapse:collapse;font-size:14px;line-height:21px}
+.apercu__table th{padding:9px 12px;text-align:left;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--tx2);background:var(--sf2)}
+.apercu__table td{padding:10px 12px;border-top:1px solid var(--ln);color:var(--tx);vertical-align:top}
+.apercu__etat{display:block}
+.apercu__raison{display:block;margin-top:4px;color:var(--tx2)}
+.apercu__ligne--danger td{background:var(--m1-dan-fond)}
+.apercu__ligne--attente td{background:var(--m1-att-fond)}
+.apercu__table td.num,.apercu__table th.num{text-align:right;font-variant-numeric:tabular-nums}
+@media (max-width:640px){
+.apercu{overflow:visible;border:0}
+.apercu__table,.apercu__table tbody,.apercu__table tr,.apercu__table td{display:block}
+.apercu__table thead{display:none}
+.apercu__table tr{margin:0 0 10px;padding:6px 12px;border:1px solid var(--ln);border-radius:12px;background:var(--sf)}
+.apercu__table td{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:6px 0;border:0;background:transparent;text-align:right;flex-wrap:wrap;overflow-wrap:anywhere}
+.apercu__table td::before{content:attr(data-l);flex:none;font-size:12px;line-height:18px;letter-spacing:.04em;text-transform:uppercase;color:var(--tx2);text-align:left}
+.apercu__table td:first-child{display:block;text-align:left;padding-top:8px;font-weight:650}
+.apercu__table td:first-child::before{display:none}
+.apercu__table td.num{text-align:right}
+.apercu__ligne--danger{background:var(--m1-dan-fond)}.apercu__ligne--attente{background:var(--m1-att-fond)}.apercu__ligne--grise{background:var(--m1-fond-doux)}
+}
+.apercu__ligne--ok td{background:transparent}
+
+
+.apercu__ligne--grise td{color:var(--tx2)}
+
+.barre-boutons{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+
+/* Menu de l'établissement : en entier sur l'image, comme sur un écran assez haut (la maquette le fait défiler) */
+.shell>.side{height:auto;overflow:visible}
+
+.champ__saisie--petit{width:92px;min-height:40px;padding:6px 10px;text-align:right}
+.apercu__table .champ__saisie--petit{display:inline-block}
+.ligne-grise{color:var(--tx2)}
+.liste-resultats{display:grid;gap:8px}
+.mention b{font-weight:650}
+
+.sous-titre-fenetre{display:flex;align-items:center;gap:6px;margin:8px 0 0;font-size:15px;line-height:22px;font-weight:700;color:var(--tx)}
+.depot{display:grid;justify-items:center;gap:8px;padding:28px 18px;border:2px dashed var(--ln2);border-radius:14px;text-align:center;background:var(--sf2)}
+.depot .i{color:var(--tx3)}
+.depot__titre{margin:0;font-size:16px;line-height:24px;font-weight:700;color:var(--tx)}
+.depot__aide{margin:0 0 6px;font-size:14px;line-height:21px;color:var(--tx2)}
+
+.carte{grid-template-columns:minmax(0,1fr)}
+.carte>*{min-width:0}
+.fenetre__corps>*{min-width:0}
+
+/* ------------------------------------------------------------------ 8. achats à vérifier : paires de factures */
+.paire{display:grid;gap:12px;padding:14px 16px;border:1px solid var(--ln);border-radius:14px;background:var(--sf)}
+.paire__tete{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;font-size:15px;line-height:22px;color:var(--tx)}
+.paire__meta{display:block;font-size:13.5px;line-height:20px;color:var(--tx2)}
+.paire__pieces{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.paire__piece{display:grid;gap:2px;align-content:start;padding:10px 12px;border-radius:12px;background:var(--m1-fond-doux);box-shadow:inset 0 0 0 1px var(--ring2);min-width:0}
+.paire__actions{display:flex;justify-content:flex-end}
+@media (max-width:640px){.paire__pieces{grid-template-columns:minmax(0,1fr)}}
+.chiffre{align-content:start}
+
+/* Classe de la maquette actuelle (en-tête de l'« À faire » de la société) qui n'a aucune règle dans ses feuilles : déclarée vide, sans effet, pour le contrôle des classes. */
+.pg-sec-ic{}
+
+/* Liserés « Ajout » dans les lignes d'une liste : de l'air pour que l'étiquette ne couvre aucun texte */
+.cx-tb:has(.ajout){row-gap:34px;padding-top:30px}
+.cx-tiles:has(.ajout){row-gap:34px}
+.ajout--groupe{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:4px 8px}
+.lx-doc.ajout{margin-top:22px;padding:2px 6px 4px}
+
+/* Tableau de la fiche d'un produit à sept colonnes, à 390 px : une ligne devient une fiche, aucune colonne n'est coupée */
+@media (max-width:700px){
+.tab-m5 thead{display:none}
+.tab-m5,.tab-m5 tbody,.tab-m5 tr,.tab-m5 td{display:block}
+.tab-m5 tr{padding:10px 4px;border-top:1px solid var(--ln)}
+.tab-m5 td{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:4px 0;text-align:right;border:0;outline-offset:-2px}
+.tab-m5 td::before{content:attr(data-l);flex:none;font-size:12px;line-height:18px;letter-spacing:.04em;text-transform:uppercase;color:var(--tx2);text-align:left}
+}
+
+/* E5.6 · le texte orange « Retourné » de la maquette (wa600) passe à 4,5 contre le blanc avec wa700. */
+:root:not([data-theme="dark"]) span.pg-retour{color:var(--wa700)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) span.pg-retour{color:var(--wa400)}}
+
+/* E5.6 · le texte « Retourné » encadré sous le nom du produit : l'étiquette ne couvre pas le nom. */
+.ajout--retour{display:block;margin-top:24px}
+.lx-doc .cx-sub .ajout{margin-top:22px}
+
+/* E5.4 · le montant TTC d'une ligne ne se coupe pas, même quand une puce d'état est longue. */
+.lx-t td.r .lx-v{white-space:nowrap}
+@media (max-width:700px){.lx-clic .lx-v .ajout--inline{display:inline-block;margin-top:24px}}
+
+/* E5.5 · un champ de la saisie d'achat en erreur : le même liseré rouge que les fiches (cx-f). */
+.fi-fld .fi-in.bad{box-shadow:0 0 0 2px var(--da600)}
+
+/* E5.5 · un cadre « Ajout » en tête d'une section : de l'air avant les champs qui suivent. */
+.fi-sec .sb>.ajout:first-child{margin-bottom:28px}
+
+/* ===================== Partie 7 : page publique du lien d'un devis (identité de l'établissement, jamais les couleurs du panneau) ===================== */
+:root{--lp-bg:#F3F4F6;--lp-sf:#FFFFFF;--lp-sf2:#F9FAFB;--lp-tx:#111827;--lp-tx2:#4B5563;--lp-ln:#9CA3AF;--lp-ln2:#E5E7EB;--lp-ac:#1F2937;--lp-on:#FFFFFF;
+  --lp-ok:#166534;--lp-ok-f:#DCFCE7;--lp-att:#92400E;--lp-att-f:#FEF3C7;--lp-dan:#991B1B;--lp-dan-f:#FEE2E2;--lp-inf:#1E40AF;--lp-inf-f:#DBEAFE}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--lp-bg:#0B0F14;--lp-sf:#141A22;--lp-sf2:#19212B;--lp-tx:#F1F5F9;--lp-tx2:#B6C2D0;--lp-ln:#6B7788;--lp-ln2:#2D3846;--lp-ac:#E5E7EB;--lp-on:#111827;
+  --lp-ok:#86EFAC;--lp-ok-f:#12301E;--lp-att:#FCD34D;--lp-att-f:#3A2A12;--lp-dan:#FCA5A5;--lp-dan-f:#3B1C18;--lp-inf:#93C5FD;--lp-inf-f:#172554}}
+:root[data-theme="dark"]{--lp-bg:#0B0F14;--lp-sf:#141A22;--lp-sf2:#19212B;--lp-tx:#F1F5F9;--lp-tx2:#B6C2D0;--lp-ln:#6B7788;--lp-ln2:#2D3846;--lp-ac:#E5E7EB;--lp-on:#111827;
+  --lp-ok:#86EFAC;--lp-ok-f:#12301E;--lp-att:#FCD34D;--lp-att-f:#3A2A12;--lp-dan:#FCA5A5;--lp-dan-f:#3B1C18;--lp-inf:#93C5FD;--lp-inf-f:#172554}
+.lp{background:var(--lp-bg);color:var(--lp-tx);font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.55;min-height:720px;display:flex;flex-direction:column}
+.lp *{box-sizing:border-box}
+.lp h1,.lp h2,.lp h3{font-family:Inter,system-ui,sans-serif;font-stretch:100%;color:var(--lp-tx);margin:0}
+.lp-haut{background:var(--lp-sf);border-bottom:1px solid var(--lp-ln2)}
+.lp-haut__in{max-width:920px;margin:0 auto;padding:18px 24px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.lp-mono{flex:none;width:48px;height:48px;border-radius:12px;background:var(--lp-ac);color:var(--lp-on);display:grid;place-items:center;font-weight:700;font-size:18px;letter-spacing:.02em}
+.lp-id{flex:1;min-width:220px}
+.lp-id b{display:block;font-size:17px;font-weight:700;color:var(--lp-tx)}
+.lp-id span{display:block;font-size:14px;color:var(--lp-tx2)}
+.lp-doc-ref{text-align:right;font-size:14px;color:var(--lp-tx2)}
+.lp-doc-ref b{display:block;font-size:16px;color:var(--lp-tx)}
+.lp-corps{max-width:920px;width:100%;margin:0 auto;padding:24px;display:grid;grid-template-columns:minmax(0,1fr);gap:16px;flex:1}
+.lp-carte{min-width:0;background:var(--lp-sf);border:1px solid var(--lp-ln2);border-radius:14px;padding:20px 22px}
+.lp-carte h2{font-size:18px;font-weight:700;margin-bottom:10px}
+.lp-carte p{margin:6px 0;color:var(--lp-tx)}
+.lp-carte p.lp-gris,.lp-gris{color:var(--lp-tx2);font-size:14.5px}
+.lp-titre{font-size:26px;font-weight:700;line-height:1.2}
+.lp-sous{color:var(--lp-tx2);margin:4px 0 0;font-size:15px}
+.lp-valide{display:inline-flex;gap:8px;align-items:center;margin-top:10px;padding:4px 12px;border-radius:999px;background:var(--lp-inf-f);color:var(--lp-inf);font-weight:600;font-size:14px}
+.lp-blocs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.lp-bloc{border:1px solid var(--lp-ln2);border-radius:10px;padding:12px 14px;background:var(--lp-sf2);font-size:14.5px}
+.lp-bloc b{display:block;font-size:12.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--lp-tx2);margin-bottom:4px}
+.lp-tw{overflow-x:auto;margin-top:14px;border:1px solid var(--lp-ln2);border-radius:10px}
+.lp-t{width:100%;border-collapse:collapse;font-size:14.5px;min-width:620px}
+.lp-t th{background:var(--lp-sf2);text-align:left;font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;color:var(--lp-tx2);padding:9px 12px;border-bottom:1px solid var(--lp-ln2)}
+.lp-t td{padding:10px 12px;border-bottom:1px solid var(--lp-ln2);vertical-align:top}
+.lp-t tr:last-child td{border-bottom:0}
+.lp-t .r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.lp-t .ref{font-family:ui-monospace,Menlo,monospace;font-size:13px;color:var(--lp-tx2);white-space:nowrap}
+.lp-totaux{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:14px;font-size:14.5px}
+.lp-totaux table{width:100%;border-collapse:collapse}
+.lp-totaux td,.lp-totaux th{padding:5px 0;text-align:left;font-weight:400}
+.lp-totaux .r{text-align:right;font-variant-numeric:tabular-nums}
+.lp-totaux .net td{border-top:2px solid var(--lp-ln);padding-top:8px;font-weight:700;font-size:17px}
+.lp-totaux th{font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;color:var(--lp-tx2)}
+.lp-etapes{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px}
+.lp-etape{display:flex;gap:12px;align-items:flex-start}
+.lp-etape__n{flex:none;width:30px;height:30px;border-radius:50%;background:var(--lp-ac);color:var(--lp-on);display:grid;place-items:center;font-weight:700;font-size:14px}
+.lp-etape b{display:block}
+.lp-etape span{font-size:14.5px;color:var(--lp-tx2)}
+.lp-form{display:grid;gap:14px;margin-top:8px}
+.lp-champ label,.lp-champ .lp-lib{display:block;font-weight:600;font-size:15px;margin-bottom:4px}
+.lp-champ input[type=text],.lp-champ input[type=email]{width:100%;height:46px;border:1.5px solid var(--lp-ln);border-radius:10px;padding:0 14px;font:inherit;background:var(--lp-sf);color:var(--lp-tx)}
+.lp-champ input.err{border-color:var(--lp-dan);box-shadow:0 0 0 1px var(--lp-dan)}
+.lp-champ .lp-err{display:flex;gap:6px;align-items:flex-start;margin-top:6px;color:var(--lp-dan);font-size:14px;font-weight:600}
+.lp-case{display:flex;gap:12px;align-items:flex-start;border:1.5px solid var(--lp-ln);border-radius:10px;padding:12px 14px;background:var(--lp-sf)}
+.lp-case.err{border-color:var(--lp-dan)}
+.lp-case input{flex:none;width:22px;height:22px;margin-top:2px;accent-color:var(--lp-ac)}
+.lp-case b{display:block;font-size:15.5px}
+.lp-case span{font-size:14px;color:var(--lp-tx2)}
+.lp-btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:4px}
+.lp-btn{display:inline-flex;gap:8px;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:10px;border:1.5px solid var(--lp-ac);background:var(--lp-ac);color:var(--lp-on);font:inherit;font-weight:700;text-decoration:none;cursor:default}
+.lp-btn--sec{background:var(--lp-sf);color:var(--lp-tx);border-color:var(--lp-ln)}
+.lp-btn--dan{background:var(--lp-sf);color:var(--lp-dan);border-color:var(--lp-dan)}
+.lp-btn[aria-disabled=true]{opacity:.55}
+.lp-msg{display:flex;gap:12px;align-items:flex-start;border-radius:12px;padding:14px 16px;font-size:15.5px}
+.lp-msg b{display:block}
+.lp-msg--ok{background:var(--lp-ok-f);color:var(--lp-ok)}
+.lp-msg--att{background:var(--lp-att-f);color:var(--lp-att)}
+.lp-msg--dan{background:var(--lp-dan-f);color:var(--lp-dan)}
+.lp-msg--inf{background:var(--lp-inf-f);color:var(--lp-inf)}
+.lp-msg .i{margin-top:3px}
+.lp-pied{border-top:1px solid var(--lp-ln2);background:var(--lp-sf)}
+.lp-pied__in{max-width:920px;margin:0 auto;padding:16px 24px;display:flex;gap:6px 20px;flex-wrap:wrap;font-size:14px}
+.lp-pied a{color:var(--lp-tx2);text-decoration:underline}
+.lp-pied .lp-gris{margin-left:auto}
+.lp-pdf{display:flex;gap:12px;align-items:center;border:1px solid var(--lp-ln2);border-radius:10px;padding:12px 14px;background:var(--lp-sf2)}
+.lp-pdf .i{color:var(--lp-tx2)}
+.lp-pdf b{display:block}
+.lp-pdf span{font-size:14px;color:var(--lp-tx2)}
+.lp-recap{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:8px 0 4px;font-size:15.5px}
+.lp-recap dt{color:var(--lp-tx2)}
+.lp-recap dd{margin:0;font-weight:600}
+.lp-cachet{display:inline-flex;gap:8px;align-items:center;border:2px solid var(--lp-ok);color:var(--lp-ok);border-radius:8px;padding:2px 10px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;font-size:13px;transform:rotate(-2deg)}
+.lp-formtype{border:1px dashed var(--lp-ln);border-radius:10px;padding:12px 14px;background:var(--lp-sf2);font-size:14.5px}
+.lp-formtype p{margin:4px 0}
+@media (max-width:640px){
+  .lp-haut__in,.lp-corps,.lp-pied__in{padding-left:16px;padding-right:16px}
+  .lp-blocs,.lp-etapes,.lp-totaux{grid-template-columns:1fr}
+  .lp-doc-ref{text-align:left}
+  .lp-carte{padding:16px}
+  .lp-titre{font-size:22px}
+  .lp-btn{width:100%}
+  .lp-pied .lp-gris{margin-left:0}
+  .lp-recap{grid-template-columns:1fr}
+}
+
+/* ===================== Aperçu d'un e-mail au client ===================== */
+.mail{border:1px solid var(--m1-bord-etat);border-radius:12px;overflow:hidden;background:var(--sf)}
+.mail__en{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;padding:12px 16px;background:var(--m1-fond-doux);border-bottom:1px solid var(--ln);font-size:13.5px}
+.mail__en dt{color:var(--tx3)}
+.mail__en dd{margin:0;color:var(--tx);font-weight:500;overflow-wrap:anywhere}
+.mail__corps{padding:16px 18px;font-size:14px;line-height:1.55;color:var(--tx)}
+.mail__corps p{margin:0 0 10px}
+.mail__corps .mail__pj{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--ln);border-radius:8px;padding:4px 10px;font-size:13px;color:var(--tx2)}
+.mail__lien{display:inline-block;border-radius:8px;padding:8px 14px;background:var(--tx);color:var(--bg);font-weight:600;text-decoration:none}
+.mail__sig{color:var(--tx2);font-size:13px;border-top:1px solid var(--ln);padding-top:8px;margin-top:12px}
+.mail__pied{font-size:12.5px;color:var(--tx3);padding:0 18px 14px}
+.zone-message{border:1px solid var(--m1-bord-etat);border-radius:10px;padding:10px 12px;font-size:14px;min-height:72px;background:var(--sf)}
+.zone-message--err{border-color:var(--bad)}
+.compteur{display:flex;justify-content:flex-end;font-size:12.5px;color:var(--tx3);font-variant-numeric:tabular-nums}
+.compteur--err{color:var(--bad);font-weight:600}
+
+/* ===================== Jauge du seuil, feuille A4, étapes ===================== */
+.jauge{position:relative;height:14px;border-radius:999px;background:var(--m1-fond-gris);overflow:visible;margin:18px 0 6px}
+.jauge__rempli{height:100%;border-radius:999px;background:var(--m1-ok-point)}
+.jauge--att .jauge__rempli{background:var(--m1-att-point)}
+.jauge--dan .jauge__rempli{background:var(--m1-dan-point)}
+.jauge__repere{position:absolute;top:-5px;bottom:-5px;width:2px;background:var(--tx2)}
+.jauge__legende{position:relative;height:20px;font-size:12.5px;color:var(--tx2)}
+.jauge__legende span{position:absolute;white-space:nowrap;transform:translateX(-50%)}
+.feuille{border:1px solid var(--m1-bord-etat);border-radius:6px;background:#fff;color:#111827;padding:22px 26px;font-size:12.5px;line-height:1.5;box-shadow:var(--m1-ombre)}
+.feuille h4{font-family:Inter,sans-serif;color:#111827;margin:0 0 6px;font-size:15px}
+.feuille p{margin:4px 0;color:#111827}
+.feuille .feuille__cadre{border:1.5px dashed #6B7280;border-radius:4px;padding:10px 12px;margin:8px 0;min-height:44px;color:#374151}
+.feuille .feuille__filigrane{display:inline-block;border:2px solid #991B1B;color:#991B1B;font-weight:800;letter-spacing:.06em;padding:2px 10px;border-radius:4px;text-transform:uppercase}
+.feuille .feuille__en{color:#4B5563;font-style:italic}
+.feuille table{width:100%;border-collapse:collapse;margin:6px 0;font-size:12px}
+.feuille th,.feuille td{border:1px solid #D1D5DB;padding:4px 6px;text-align:left;color:#111827}
+.feuille th{background:#F3F4F6}
+.feuille .r{text-align:right}
+.groupe-suivi{display:grid;gap:12px}
+.groupe-suivi__tete{display:flex;align-items:center;gap:10px}
+.groupe-suivi__tete h2{margin:0}
+.compte{display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 8px;border-radius:999px;font-weight:700;font-size:13px;background:var(--m1-fond-gris);color:var(--tx)}
+.compte--att{background:var(--m1-att-fond);color:var(--m1-att-texte)}
+.compte--dan{background:var(--m1-dan-fond);color:var(--m1-dan-texte)}
+.sous-ligne{display:block;font-size:12.5px;color:var(--tx2)}
+.ligne-etat{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.erreur-bandeau{margin:0}
+
+/* devis de la page publique : à 390 px chaque ligne devient une fiche, rien ne défile de côté */
+@media (max-width:640px){
+  .lp-tw{border:0}
+  .lp-t{min-width:0}
+  .lp-t thead{display:none}
+  .lp-t,.lp-t tbody,.lp-t tr{display:block;width:100%}
+  .lp-t tr{border:1px solid var(--lp-ln2);border-radius:10px;padding:8px 12px;margin-bottom:10px;background:var(--lp-sf2)}
+  .lp-t td{display:flex;justify-content:space-between;gap:12px;padding:4px 0;border:0}
+  .lp-t td.art{font-weight:600;order:-1}
+  .lp-t td.ref{order:-2}
+  .lp-t td[data-l]::before{content:attr(data-l);color:var(--lp-tx2);font-size:13px;font-weight:400}
+  .lp-t td.ref{white-space:normal}
+}
+.vide{border:1px dashed var(--ln);border-radius:12px;padding:28px 20px;text-align:center;background:var(--sf)}
+.vide .phrase-grise{margin:0}
+/* contrastes des puces et boutons ajoutés par cette partie (AA) */
+.fi-badge.ctr.warning{color:#92400E}
+.fi-btn.ctr.gray.danger{color:#B91C1C}
+:root[data-theme="dark"] .fi-badge.ctr.warning{color:var(--wa400)}
+:root[data-theme="dark"] .fi-btn.ctr.gray.danger{color:#FCA5A5}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .fi-badge.ctr.warning{color:var(--wa400)}:root:not([data-theme="light"]) .fi-btn.ctr.gray.danger{color:#FCA5A5}}
+.fi-badge.ctr.success{color:#166534}.fi-badge.ctr.info{color:#1E40AF}.fi-badge.ctr.danger{color:#991B1B}
+.fi-badge.ctr.success,.fi-badge.ctr.info,.fi-badge.ctr.danger{}
+:root[data-theme="dark"] .fi-badge.ctr.success{color:var(--ok400)}
+:root[data-theme="dark"] .fi-badge.ctr.info{color:#93C5FD}
+:root[data-theme="dark"] .fi-badge.ctr.danger{color:#FCA5A5}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .fi-badge.ctr.success{color:var(--ok400)}:root:not([data-theme="light"]) .fi-badge.ctr.info{color:#93C5FD}:root:not([data-theme="light"]) .fi-badge.ctr.danger{color:#FCA5A5}}
+html:has(#modal .voile,#modal .ov){scrollbar-gutter:auto}
+body:has(.modal-fige) #app{overflow:visible}
+.grille-feuilles{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:900px){.grille-feuilles{grid-template-columns:1fr}}
+.groupe-suivi{margin:0 0 22px}
+@media (max-width:640px){.pastille{white-space:normal;max-width:100%;text-align:left}}
+.bulle-reserve{min-height:240px}
+.jauge--ok .jauge__rempli{background:var(--m1-ok-point)}
+
+/* ------------------------------------------------------------------ étiquettes « Ajout » et « Correction proposée » : jamais sur le texte voisin */
+.ajout.ajout--sans-marge,.ajout.ajout--inline{margin-top:26px}
+.correction::after{top:-17px}
+.correction.correction--ligne::after{top:-17px}
+.correction.correction--ligne{margin-top:18px}
+
+/* « À faire » de la société : la barre de couleur de la ligne garde sa place, l'étiquette « Ajout » passe sur le trait du haut */
+.pg-afaire li.ajout::before{content:"";top:14px;bottom:14px;left:4px;right:auto;width:3px;height:auto;padding:0;border-radius:3px}
+.pg-afaire li.ajout::after{content:attr(data-etiquette);position:absolute;z-index:3;top:-11px;right:10px;padding:0 9px;border-radius:999px;background:var(--m1-accent-trait);color:var(--sf);font:700 11.5px/18px Inter,system-ui,sans-serif;letter-spacing:.02em;white-space:nowrap}
+:root[data-theme="dark"] .pg-afaire li.ajout::after{color:#0b1120}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .pg-afaire li.ajout::after{color:#0b1120}}

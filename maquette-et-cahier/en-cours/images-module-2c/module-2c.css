@@ -1,0 +1,173 @@
+/* ==================================================================
+   PILIQI · module 2c · ajouts et corrections des trois écrans de la section « 7 bis » (partie 2)
+   Chargée après les feuilles de la maquette (app.css à app6.css, app-m1.css) : elles ne changent pas d'un octet.
+   N'emploie que les jetons existants (--m1-*, --tx, --tx2, --sf, --ln, --p*, --ok*, --wa*, --da*) :
+   en mode sombre, ils changent seuls de valeur.
+   Sections : 1 annotation · 2 cadre « Ajout » · 3 postes reconnus · 4 vérification (conditions, états)
+   · 5 divers.
+   ================================================================== */
+
+/* ---------- 1. annotation de maquette : hors de l'interface, ne se code pas (comme module-2b.css) */
+.annotation{margin:0;padding:12px 24px 14px;box-sizing:border-box;background:var(--m1-inf-fond);color:var(--m1-inf-texte);box-shadow:inset 0 -2px 0 0 var(--m1-inf-point);font-size:13.5px;line-height:20px}
+.annotation__titre{display:flex;align-items:center;gap:8px;margin:0 0 4px;font-size:12px;line-height:16px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.annotation__liste{display:grid;gap:3px;margin:0;padding:0 0 0 18px}
+.annotation__liste li{margin:0}
+.annotation b{font-weight:700}
+.annotation .marque{display:inline-block;padding:0 9px;border-radius:999px;box-shadow:inset 0 0 0 1.5px currentColor}
+@media (max-width:640px){.annotation{padding:12px 16px 14px}}
+
+/* ---------- 2. cadre de mise en évidence d'un ajout (hors de l'interface : ne se code pas) */
+.ajout{outline:2px solid var(--m1-inf-point);outline-offset:6px;border-radius:10px}
+.ajout-bloc{display:block}
+.fi-badge.ajout,.bulle-i.ajout{outline-offset:2px;border-radius:8px}
+.bulle-i.ajout{border-radius:50%}
+.ajout-col{background:color-mix(in srgb,var(--m1-inf-point) 9%,transparent)!important;box-shadow:inset 1.5px 0 0 var(--m1-inf-point),inset -1.5px 0 0 var(--m1-inf-point)}
+.ajout-ligne{background:color-mix(in srgb,var(--m1-inf-point) 7%,transparent)}
+.corrige{outline:2px dashed var(--m1-att-point);outline-offset:3px;border-radius:8px}
+
+/* ---------- 3. postes reconnus */
+.fi-banner.pr-avert{margin:12px 0 0;align-items:center}
+.fi-banner.pr-info{margin:0 0 16px;align-items:center;flex-wrap:wrap}
+.fi-banner.pr-info>div{flex:1 1 240px;min-width:0}
+.fi-banner.pr-info .fi-lk{white-space:nowrap}
+.pr-nom{display:inline-flex;align-items:center;flex-wrap:wrap;gap:6px 12px}
+.pr-sans{color:var(--tx3)}
+.pr-sub{display:inline}
+.pr-sub .bulle-i{vertical-align:-3px;margin-left:6px}
+.fi-fld.pr-err .fi-in{box-shadow:inset 0 0 0 1.5px var(--da600)}
+.pr-erreur{margin-top:8px}
+.pr-ligne-info{display:flex;gap:8px;align-items:flex-start;margin:12px 0 0;font-size:13.5px;line-height:20px;color:var(--tx2)}
+.pr-ligne-info .i{flex:none;margin-top:2px;color:var(--tx3)}
+.pr-corps-modal{display:grid;gap:12px}
+#modal .bulle-i{position:relative}
+#modal .fi-banner .bulle-i{margin-left:auto;flex:none}
+#modal .fi-banner.pr-avert{align-items:flex-start}
+.pr-corps-modal p{margin:0}
+/* les listes sur un téléphone : une carte par ligne, le libellé à gauche, la valeur à droite (même règle que « lx-t », voir ecrans.md) */
+@media (max-width:640px){
+  .fi-ta .tw{overflow:visible}
+  .fi-ta table.pr-t{display:block;min-width:0;width:100%}
+  .fi-ta table.pr-t thead{display:none}
+  .fi-ta table.pr-t tbody{display:block}
+  .fi-ta table.pr-t tbody tr{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:8px;padding:12px 16px;border-bottom:1px solid var(--ln)}
+  .fi-ta table.pr-t tbody tr:last-child{border-bottom:0}
+  .fi-ta table.pr-t tbody td{grid-column:1;display:grid;grid-template-columns:minmax(110px,40%) minmax(0,1fr);gap:10px;align-items:baseline;padding:3px 0;border:0;text-align:right}
+  .fi-ta table.pr-t tbody td::before{content:attr(data-l);text-align:left;font-size:12px;line-height:18px;color:var(--tx3)}
+  .fi-ta table.pr-t tbody td.pr-c1{display:block;text-align:left;padding:0 0 6px;grid-row:1}
+  .fi-ta table.pr-t tbody td.pr-c1::before{content:none}
+  .fi-ta table.pr-t tbody td.pr-nav{display:block;text-align:left;padding:0 0 6px}
+  .fi-ta table.pr-t tbody td.pr-nav::before{content:none}
+  .fi-ta table.pr-t tbody td.pr-nav:empty{display:none}
+  .fi-ta table.pr-t tbody td.pr-ra{grid-column:2;grid-row:1;display:block;padding:0;width:auto}
+  .fi-ta table.pr-t tbody td.pr-ra::before{content:none}
+  .fi-ta table.pr-t tbody td.pr-ra .ra{justify-content:flex-end}
+  .pr-v{min-width:0;overflow-wrap:anywhere}
+  .ajout-col{box-shadow:none}
+}
+
+/* ---------- 4. vérification : conditions et états */
+.vc-cond{display:grid;gap:0;margin:12px 0 0;padding:0;list-style:none}
+.vc-cond li{display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--ln)}
+.vc-cond li:first-child{border-top:0}
+.vc-cond .vc-nom{flex:1;min-width:0;font-weight:500;color:var(--tx)}
+.vc-cond .vc-det{display:block;font-weight:400;font-size:13px;line-height:18px;color:var(--tx3)}
+.vc-cond .i{flex:none;color:var(--tx3)}
+.vc-cond li.vc-ok .i{color:var(--ok600)}
+.vc-cond li.vc-ko .i{color:var(--da600)}
+.vc-cond li.vc-att .i{color:var(--wa600)}
+.vc-pouvoir{margin:12px 0 0;padding:10px 14px;border-radius:10px;background:var(--sf2);color:var(--tx2);font-size:14px;line-height:20px;box-shadow:inset 0 0 0 1px var(--ln)}
+.vc-gris{display:flex;gap:8px;align-items:flex-start;margin:0;color:var(--tx3);font-size:14px;line-height:20px}
+.vc-gris .i{flex:none;margin-top:1px}
+.vc-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:16px}
+.vc-chrono{display:grid;gap:0;margin:0;padding:0;list-style:none}
+.vc-chrono li{display:grid;grid-template-columns:32px minmax(0,1fr);gap:0 12px;position:relative;padding-bottom:18px}
+.vc-chrono li:last-child{padding-bottom:0}
+.vc-chrono li::before{content:"";position:absolute;left:15px;top:32px;bottom:2px;width:2px;background:var(--ln2)}
+.vc-chrono li:last-child::before{display:none}
+.vc-chrono li.vc-fait::before{background:var(--ok600)}
+.vc-chrono .pt{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--sf2);color:var(--tx3);box-shadow:inset 0 0 0 2px var(--ln2)}
+.vc-chrono li.vc-fait .pt{background:var(--ok600);color:#fff;box-shadow:none}
+.vc-chrono li.vc-att .pt{background:var(--sf);color:var(--wa600);box-shadow:inset 0 0 0 2px var(--wa600)}
+.vc-chrono .pt .i{width:16px;height:16px}
+.vc-chrono b{display:block;font-weight:600;color:var(--tx);line-height:20px;padding-top:5px}
+.vc-chrono span.d{display:block;font-size:13px;line-height:18px;color:var(--tx3)}
+.vc-dest{display:grid;gap:2px;padding:12px 14px;border-radius:10px;background:var(--sf2);box-shadow:inset 0 0 0 1px var(--ln)}
+.vc-dest b{font-weight:600}
+.vc-fichiers{display:grid;gap:8px;margin:12px 0 0;padding:0;list-style:none}
+.vc-fichiers li{display:flex;align-items:center;gap:10px;padding:8px 12px;border-radius:8px;background:var(--sf2);box-shadow:inset 0 0 0 1px var(--ln)}
+.fi-btn.vc-ghost{box-shadow:inset 0 0 0 1px var(--ln2)}
+
+/* ---------- 5. divers */
+.a-remplir{display:inline;padding:1px 6px;border-radius:6px;background:var(--m1-att-fond);color:var(--m1-att-texte);box-shadow:inset 0 0 0 1px var(--m1-att-point);font-weight:600;white-space:normal}
+
+/* ---------- 6. fenêtre ouverte, dessinée sur la page entière (comme .voile--centre du module 2) */
+html:has(#modal .ov){overflow:visible;scrollbar-gutter:auto}
+#ecran{position:relative}
+#modal .ov{position:absolute;inset:auto;top:0;left:0;right:0;min-height:100%;padding:72px 16px 48px;overflow:visible}
+@media (max-width:640px){#modal .ov{padding:40px 12px 32px}}
+
+/* ---------- 7. lisibilité des pastilles : le texte des pastilles vertes et orange de la maquette unique donne 3,15 et 3,07 contre 4,5 attendus ; il est assombri sur ces images (jetons du module 1) */
+#ecran .fi-badge.success{color:var(--m1-ok-texte)}
+#ecran .fi-badge.warning{color:var(--m1-att-texte)}
+
+/* ---------- 8. mode sombre : les règles de la maquette unique réservées à data-theme="dark" (que la maquette pose par script), reprises pour le réglage du système, comme le fait déjà une partie de ses règles */
+@media (prefers-color-scheme: dark){
+:root:not([data-theme="light"]){--bg: #0C1512; --sf: #121D19; --sf2: #16231E; --sf3: #1F302A; --tx: #E3EDE9; --tx2: #AABBB4; --tx3: #8A9C95; --ln: #23342E; --ln2: #354B42; --ac: #5CC69E; --ac-h: #79D4B1; --ac-s: #15352A; --ac-t: #7DD6B3; --on-ac: #06140F; --bar: #08110E; --bar-ink: #E1ECE7; --bar-ink-2: #8FAEA2; --ok: #73D49C; --ok-s: #14321F; --warn: #F2B45C; --warn-s: #3A2A12; --bad: #FF8B7E; --bad-s: #3B1C18; --info: #93B6F2; --info-s: #17263D; --chart: #2FB27F; --mark: #F5DF6E; --avc-bg: #1D4436; --avc-tx: #A9E8CD; --avs-bg: #2A3163; --avs-tx: #C9CFFF; --sh: 0 1px 0 rgba(0,0,0,.3),0 12px 30px -16px rgba(0,0,0,.7); color-scheme: dark;}
+:root:not([data-theme="light"]) body[data-sp="soc"]{--ac: #9AA7FF; --ac-h: #B3BDFF; --ac-s: #1E2547; --ac-t: #B0BAFF; --on-ac: #0D1130;}
+:root:not([data-theme="light"]){--bg: #09090B; --sf: #18181B; --sf2: #1D1D21; --sf3: #27272A; --tx: #FAFAFA; --tx2: #D4D4D8; --tx3: #A1A1AA; --ln: #27272A; --ln2: #3F3F46; --ac: #38BDF8; --ac-h: #7DD3FC; --ac-s: #0C2A3D; --ac-t: #7DD3FC; --on-ac: #082F49; --bar: #000000; --bar-ink: #F4F4F5; --bar-ink-2: #A1A1AA; --ok: #4ADE80; --ok-s: #0F2A1A; --warn: #FBBF24; --warn-s: #33260A; --bad: #F87171; --bad-s: #3A1515; --info: #60A5FA; --info-s: #14233D; --chart: #38BDF8; --mark: #FDE68A; --avc-bg: #0C2A3D; --avc-tx: #7DD3FC; --avs-bg: #0B2E24; --avs-tx: #6EE7B7; --ring: 0 0 0 1px rgba(255,255,255,.08); --sh: 0 1px 2px rgba(0,0,0,.4); color-scheme: dark;}
+:root:not([data-theme="light"]) body[data-sp="soc"]{--ac: #34D399; --ac-h: #6EE7B7; --ac-s: #0B2E24; --ac-t: #6EE7B7; --on-ac: #022C22; --chart: #34D399;}
+:root:not([data-theme="light"]){--bg: var(--g950); --sf: var(--g900); --sf2: #0B1120; --sf3: rgba(255,255,255,.05); --tx: #FFFFFF; --tx2: var(--g400); --tx3: var(--g400); --ln: rgba(255,255,255,.10); --ln2: rgba(255,255,255,.20); --ring: rgba(255,255,255,.10); --ring2: rgba(255,255,255,.20); --ok: var(--ok400); --ok-s: rgba(34,197,94,.10); --warn: var(--wa400); --warn-s: rgba(245,158,11,.10); --bad: var(--da400); --bad-s: rgba(239,68,68,.10); --info: var(--in400); --info-s: rgba(59,130,246,.10);}
+:root:not([data-theme="light"]) body{--ac: var(--p400); --ac-h: var(--p400); --ac-s: rgba(255,255,255,.05); --ac-t: var(--p400); --on-ac: #FFFFFF;}
+:root:not([data-theme="light"]) .ni{color: var(--g200);}
+:root:not([data-theme="light"]) .ni.on,:root:not([data-theme="light"]) .ni.on .i{color: var(--p400);}
+:root:not([data-theme="light"]) .fi-btn.gray:hover{background: rgba(255, 255, 255, 0.05);}
+:root:not([data-theme="light"]) .fi-lk{color: var(--p400);}
+:root:not([data-theme="light"]) .fi-lk.danger{color: var(--da400);}
+:root:not([data-theme="light"]) .fi-lk.success{color: var(--ok400);}
+:root:not([data-theme="light"]) .fi-lk.gray{color: var(--g400);}
+:root:not([data-theme="light"]) .fi-badge{background: rgba(255, 255, 255, 0.05); color: var(--g300);}
+:root:not([data-theme="light"]) .fi-badge.success{background: rgba(34, 197, 94, 0.1); color: var(--ok400);}
+:root:not([data-theme="light"]) .fi-badge.warning{background: rgba(245, 158, 11, 0.1); color: var(--wa400);}
+:root:not([data-theme="light"]) .fi-badge.danger{background: rgba(239, 68, 68, 0.1); color: var(--da400);}
+:root:not([data-theme="light"]) .fi-badge.info{background: rgba(59, 130, 246, 0.1); color: var(--in400);}
+:root:not([data-theme="light"]) .fi-badge.primary{background: rgba(255, 255, 255, 0.05); color: var(--p400);}
+:root:not([data-theme="light"]) .fi-in.dis{background: transparent;}
+:root:not([data-theme="light"]) .fi-tg .sw{background: rgba(255, 255, 255, 0.1);}
+:root:not([data-theme="light"]) .fi-file{background: rgba(255, 255, 255, 0.03);}
+:root:not([data-theme="light"]) .fi-ta th{background: rgba(255, 255, 255, 0.05);}
+:root:not([data-theme="light"]) .fi-st td{border-top-color: rgba(255, 255, 255, 0.05);}
+:root:not([data-theme="light"]) .fi-banner{background: rgba(245, 158, 11, 0.1); color: var(--wa400);}
+:root:not([data-theme="light"]) .fi-prop{background: rgba(255, 255, 255, 0.03);}
+:root:not([data-theme="light"]) .pc-filt label > span{color: var(--g200);}
+:root:not([data-theme="light"]) .piliqi-charges__case--validee{background: rgba(34, 197, 94, 0.2); color: var(--ok400);}
+:root:not([data-theme="light"]) .piliqi-charges__case--a_valider{background: rgba(245, 158, 11, 0.2); color: var(--wa400);}
+:root:not([data-theme="light"]) .piliqi-charges__case--piece_sans_chiffres{background: rgba(255, 255, 255, 0.1); color: var(--g300);}
+:root:not([data-theme="light"]) .piliqi-charges__case--renvoyee{background: rgba(239, 68, 68, 0.2); color: var(--da400);}
+:root:not([data-theme="light"]) .piliqi-charges__rien{color: var(--g600);}
+:root:not([data-theme="light"]) .piliqi-charges__avertissement{background: rgba(245, 158, 11, 0.1); color: var(--g100);}
+:root:not([data-theme="light"]) .piliqi-charges__tuile{border-color: rgba(255, 255, 255, 0.1);}
+:root:not([data-theme="light"]) .pc-grid td{border-top-color: rgba(255, 255, 255, 0.05);}
+:root:not([data-theme="light"]) .pc-grid td:first-child{color: var(--g200);}
+:root:not([data-theme="light"]) .piliqi-credit__message{background: rgba(255, 255, 255, 0.05); color: var(--g100);}
+:root:not([data-theme="light"]) .pc-rep caption{color: var(--g200);}
+:root:not([data-theme="light"]) .fi-todo li{border-top-color: rgba(255, 255, 255, 0.05);}
+:root:not([data-theme="light"]) .pc-rep td,:root:not([data-theme="light"]) .pc-rep tbody th{border-top-color: rgba(255, 255, 255, 0.05);}
+:root:not([data-theme="light"]) .pg-ng-prop{color: var(--wa400,#fbbf24);}
+:root:not([data-theme="light"]) .pv-choisi td{background: rgba(99, 102, 241, 0.15);}
+:root:not([data-theme="light"]) .pv-coche-on{background: rgba(99, 102, 241, 0.15);}
+:root:not([data-theme="light"]) .chx-wa{color: var(--wa400) !important;}
+:root:not([data-theme="light"]) .fi-ta .deb-a > table > thead > tr > th:last-child{background: linear-gradient(rgba(255,255,255,.05),rgba(255,255,255,.05)),var(--sf);}
+:root:not([data-theme="light"]) .pg-retour{color: var(--wa400);}
+:root:not([data-theme="light"]){--qp: #E2AEF5; --qp-s: #341A41;}
+:root:not([data-theme="light"]) .fi-desc{color: var(--g300);}
+:root:not([data-theme="light"]) .ni.on,:root:not([data-theme="light"]) .ni.on .i{color: var(--p400);}
+:root:not([data-theme="light"]) .bell .badge{color: var(--g950);}
+:root:not([data-theme="light"]){--m1-ombre: 0 1px 2px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.08); --m1-ombre-survol: 0 12px 30px -12px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.16); --m1-ombre-menu: 0 20px 48px -12px rgba(0,0,0,.85),0 0 0 1px rgba(255,255,255,.14); --m1-trait: rgba(255,255,255,.08); --m1-bord-etat: var(--g500); --m1-fond-doux: #0B1120; --m1-fond-gris: rgba(255,255,255,.06); --m1-texte-gris: var(--g300); --m1-ok-fond: rgba(16,185,129,.14); --m1-ok-texte: #6EE7B7; --m1-ok-point: #34D399; --m1-att-fond: rgba(245,158,11,.14); --m1-att-texte: #FCD34D; --m1-att-point: #FBBF24; --m1-dan-fond: rgba(239,68,68,.16); --m1-dan-texte: #FCA5A5; --m1-dan-point: #F87171; --m1-inf-fond: rgba(59,130,246,.16); --m1-inf-texte: #93C5FD; --m1-inf-point: #60A5FA; --m1-neu-fond: rgba(255,255,255,.08); --m1-neu-texte: #D1D5DB; --m1-neu-point: #9CA3AF; --m1-revente: #93C5FD; --m1-revente-fond: rgba(59,130,246,.16); --m1-occasion: #5EEAD4; --m1-occasion-fond: rgba(20,184,166,.16); --m1-restauration: #FDA4AF; --m1-restauration-fond: rgba(244,63,94,.16); --m1-hebergement: #C4B5FD; --m1-hebergement-fond: rgba(139,92,246,.18); --m1-chantiers: #FCD34D; --m1-chantiers-fond: rgba(245,158,11,.16); --m1-location: #67E8F9; --m1-location-fond: rgba(6,182,212,.16); --m1-role-proprietaire: #C4B5FD; --m1-role-proprietaire-fond: rgba(139,92,246,.18); --m1-role-responsable: #A5B4FC; --m1-role-responsable-fond: rgba(99,102,241,.20); --m1-role-vendeur: #7DD3FC; --m1-role-vendeur-fond: rgba(14,165,233,.16); --m1-role-observateur: #D1D5DB; --m1-role-observateur-fond: rgba(255,255,255,.08);}
+:root:not([data-theme="light"]) body{--m1-accent-texte: var(--p300); --m1-accent-fond: color-mix(in srgb,var(--p500) 16%,transparent); --m1-accent-trait: var(--p400); --m1-interrupteur: var(--p500);}
+:root:not([data-theme="light"]) body[data-sp="soc"]{--m1-bouton: var(--p700); --m1-bouton-survol: var(--p600);}
+:root:not([data-theme="light"]) body[data-sp="etab"]{--m1-bouton: var(--p600); --m1-bouton-survol: var(--p500);}
+:root:not([data-theme="light"]) .voile{background: rgba(0, 0, 0, 0.66);}
+:root:not([data-theme="light"]) .aut-chip:has(input:checked){color: var(--p400);}
+:root:not([data-theme="light"]) .fi-desc,:root:not([data-theme="light"]) .aut-diff{color: var(--g300);}
+:root:not([data-theme="light"]) .panneau-lateral{box-shadow: -24px 0 48px -24px rgba(0,0,0,.9),0 0 0 1px var(--ring2);}
+}

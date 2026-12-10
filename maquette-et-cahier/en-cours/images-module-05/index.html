@@ -1,0 +1,1279 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Module 5 · images</title>
+<style>
+:root{
+  --fond:#F6F7F9;--surface:#FFFFFF;--texte:#111827;--texte-2:#4B5563;--trait:#E5E7EB;
+  --accent:#047857;--accent-fond:#ECFDF5;--indigo:#4338CA;--indigo-fond:#EEF2FF;
+  --ombre:0 1px 2px rgba(16,24,40,.06),0 0 0 1px rgba(16,24,40,.06);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --fond:#0B0F17;--surface:#131A26;--texte:#F3F4F6;--texte-2:#AEB6C2;--trait:#263042;
+    --accent:#6EE7B7;--accent-fond:rgba(16,185,129,.14);--indigo:#A5B4FC;--indigo-fond:rgba(99,102,241,.16);
+    --ombre:0 0 0 1px rgba(255,255,255,.08);
+  }
+}
+:root[data-theme="dark"]{
+  --fond:#0B0F17;--surface:#131A26;--texte:#F3F4F6;--texte-2:#AEB6C2;--trait:#263042;
+  --accent:#6EE7B7;--accent-fond:rgba(16,185,129,.14);--indigo:#A5B4FC;--indigo-fond:rgba(99,102,241,.16);
+  --ombre:0 0 0 1px rgba(255,255,255,.08);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--texte);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.page{max-width:1320px;margin:0 auto;padding:32px 16px 64px}
+h1{margin:0 0 4px;font-size:28px;line-height:1.2;letter-spacing:-.02em}
+.chapeau{margin:0 0 20px;color:var(--texte-2);max-width:90ch}
+.sommaire{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 32px;padding:0;list-style:none}
+.sommaire a{display:inline-block;padding:6px 12px;border-radius:999px;background:var(--surface);box-shadow:var(--ombre);color:var(--texte);text-decoration:none;font-weight:600;font-size:14px}
+.sommaire__groupe{flex-basis:100%;margin-top:8px;font-size:13px;font-weight:700;color:var(--texte-2)}
+.groupe{margin:48px 0 6px;font-size:22px;letter-spacing:-.01em}
+.groupe__chapeau{margin:0 0 16px;color:var(--texte-2)}
+.ecran{margin:16px 0 32px;padding:20px;border-radius:18px;background:var(--surface);box-shadow:var(--ombre)}
+.ecran__tete{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin:0 0 6px}
+.ecran h3{margin:0;font-size:19px;letter-spacing:-.01em}
+.espace{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;font-weight:600}
+.espace--public{background:var(--trait);color:var(--texte)}
+.espace--societe{background:var(--accent-fond);color:var(--accent)}
+.espace--etablissement{background:var(--indigo-fond);color:var(--indigo)}
+.fichier{font:600 12.5px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--texte-2)}
+.ecran p{margin:0 0 14px;color:var(--texte-2);max-width:90ch}
+.ecran p a{color:var(--texte)}
+code{font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.grille{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.grille--telephone{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:14px}
+figure{margin:0;min-width:0}
+.cadre{border-radius:12px;overflow:hidden;box-shadow:var(--ombre);background:var(--fond)}
+.cadre img{display:block;width:100%;height:auto}
+figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
+@media (max-width:760px){
+  .grille{grid-template-columns:minmax(0,1fr)}
+  .grille--telephone{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+.etiquette{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;font-weight:600;background:var(--trait);color:var(--texte)}
+.sommaire__groupe a{display:none}
+</style>
+</head>
+<body>
+<main class="page">
+  <h1>Partie 5 · produits, achats et stock</h1>
+  <p class="chapeau">94 écrans, chacun en mode clair et sombre, à 1&nbsp;280&nbsp;px et à 390&nbsp;px (376 images, au facteur 2) : 31 écrans nouveaux, 47 ajouts aux écrans existants et 16 corrections proposées. Données fictives, ancrées au 03/12/2027. Chaque écran s’ouvre aussi en page HTML autonome ; les choix par défaut pour les questions ouvertes (Q5.1 à Q5.8) et les textes proposés sont dans <code>LISEZMOI.md</code>.</p>
+  <ul class="sommaire">
+    <li class="sommaire__groupe">Écrans nouveaux</li>
+    <li><a href="#sec-N5.1">N5.1 · L’article fabriqué</a></li>
+    <li><a href="#sec-N5.2">N5.2 · L’inventaire d’ouverture</a></li>
+    <li><a href="#sec-N5.3">N5.3 · Le nouvel avoir fournisseur</a></li>
+    <li><a href="#sec-N5.4">N5.4 · La déclaration en douane</a></li>
+    <li><a href="#sec-N5.5">N5.5 · Rattacher une facture de frais</a></li>
+    <li><a href="#sec-N5.6">N5.6 · Régulariser la TVA étrangère</a></li>
+    <li><a href="#sec-N5.7">N5.7 · Noter la note d’avoir</a></li>
+    <li><a href="#sec-N5.8">N5.8 · L’état du stock à une date</a></li>
+    <li><a href="#sec-N5.9">N5.9 · Achats à vérifier</a></li>
+    <li class="sommaire__groupe">Ajouts aux écrans existants</li>
+    <li><a href="#sec-E5.1">E5.1 · Produits (liste)</a></li>
+    <li><a href="#sec-E5.2">E5.2 · La fiche d’un produit</a></li>
+    <li><a href="#sec-E5.3">E5.3 · Modifier un produit</a></li>
+    <li><a href="#sec-E5.4">E5.4 · Factures d’achat (liste)</a></li>
+    <li><a href="#sec-E5.5">E5.5 · Nouvelle facture d’achat</a></li>
+    <li><a href="#sec-E5.6">E5.6 · La fiche d’une facture d’achat</a></li>
+    <li><a href="#sec-E5.7">E5.7 · Avoirs fournisseur</a></li>
+    <li><a href="#sec-E5.8">E5.8 · Inventaire d’ouverture (liste et fiche)</a></li>
+    <li><a href="#sec-E5.9">E5.9 · Prix de vente</a></li>
+    <li><a href="#sec-E5.10">E5.10 · Caisse</a></li>
+    <li><a href="#sec-E5.11">E5.11 · Tableau de bord de l’établissement</a></li>
+    <li><a href="#sec-E5.12">E5.12 · Télécharger les documents</a></li>
+    <li><a href="#sec-E5.13">E5.13 · Achats et dépenses de la société</a></li>
+    <li><a href="#sec-E5.14">E5.14 · Stock et occasions de la société</a></li>
+    <li class="sommaire__groupe">Corrections proposées</li>
+    <li><a href="#sec-F5.1">F5.1 · F5.1</a></li>
+    <li><a href="#sec-F5.2">F5.2 · F5.2</a></li>
+    <li><a href="#sec-F5.4">F5.4 · F5.4</a></li>
+    <li><a href="#sec-F5.6">F5.6 · F5.6</a></li>
+    <li><a href="#sec-F5.7">F5.7 · F5.7</a></li>
+    <li><a href="#sec-F5.8">F5.8 · F5.8</a></li>
+    <li><a href="#sec-F5.9">F5.9 · F5.9</a></li>
+    <li><a href="#sec-F5.10">F5.10 · F5.10</a></li>
+    <li><a href="#sec-F5.11">F5.11 · F5.11</a></li>
+    <li><a href="#sec-F5.13">F5.13 · F5.13</a></li>
+    <li><a href="#sec-F5.17">F5.17 · F5.17</a></li>
+    <li><a href="#sec-F5.18">F5.18 · F5.18</a></li>
+    <li><a href="#sec-F5.19">F5.19 · F5.19</a></li>
+    <li><a href="#sec-F5.20">F5.20 · F5.20</a></li>
+  </ul>
+<h2 class="groupe">Écrans nouveaux</h2>
+  <p class="groupe__chapeau">Écrans de la partie 5 qui n’existent pas dans la maquette (N5.1 à N5.9), dessinés dans le style des modules 1 à 3.</p>
+  <h3 id="sec-N5.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N5.1 · L’article fabriqué — Création d’un article sans stock : menu à prix unique, deux taux en restauration, référence déjà prise, modification.</h3>
+  <section class="ecran" id="N5.1-article-fabrique">
+    <div class="ecran__tete"><h3>Nouvel article fabriqué</h3><span class="etiquette">Nouveau</span><span class="fichier">N5.1-article-fabrique</span></div>
+    <p>La page « Nouvel article fabriqué » d’un établissement qui revend des articles : nom, référence et code-barres facultatifs, prix TTC et taux de TVA du territoire, contributions comprises dans le prix, et la bulle « i » qui dit qu’un article fabriqué n’a ni stock ni fournisseur. <a href="N5.1-article-fabrique.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N5.1-article-fabrique-clair-1280.webp" alt="Nouvel article fabriqué, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.1-article-fabrique-sombre-1280.webp" alt="Nouvel article fabriqué, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N5.1-article-fabrique-clair-390.webp" alt="Nouvel article fabriqué, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.1-article-fabrique-sombre-390.webp" alt="Nouvel article fabriqué, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N5.1-article-fabrique-restauration">
+    <div class="ecran__tete"><h3>Nouvel article fabriqué · établissement Restauration</h3><span class="etiquette">Nouveau</span><span class="fichier">N5.1-article-fabrique-restauration</span></div>
+    <p>Dans un établissement « Restauration » : deux taux, « Sur place » et « À emporter », proposés puis confirmés, et le menu à prix unique avec ses composants et leur prix à la carte. <a href="N5.1-article-fabrique-restauration.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N5.1-article-fabrique-restauration-clair-1280.webp" alt="Nouvel article fabriqué · établissement Restauration, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.1-article-fabrique-restauration-sombre-1280.webp" alt="Nouvel article fabriqué · établissement Restauration, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N5.1-article-fabrique-restauration-clair-390.webp" alt="Nouvel article fabriqué · établissement Restauration, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.1-article-fabrique-restauration-sombre-390.webp" alt="Nouvel article fabriqué · établissement Restauration, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N5.1-menu-sans-composant">
+    <div class="ecran__tete"><h3>Nouvel article fabriqué · menu sans composant</h3><span class="etiquette">Nouveau</span><span class="fichier">N5.1-menu-sans-composant</span></div>
+    <p>Un menu à prix unique sans composant : l’alerte dit d’ajouter les composants et leur prix à la carte, sans eux le menu ne se vend pas. <a href="N5.1-menu-sans-composant.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N5.1-menu-sans-composant-clair-1280.webp" alt="Nouvel article fabriqué · menu sans composant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.1-menu-sans-composant-sombre-1280.webp" alt="Nouvel article fabriqué · menu sans composant, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N5.1-menu-sans-composant-clair-390.webp" alt="Nouvel article fabriqué · menu sans composant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.1-menu-sans-composant-sombre-390.webp" alt="Nouvel article fabriqué · menu sans composant, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N5.1-reference-deja-prise">
+    <div class="ecran__tete"><h3>Nouvel article fabriqué · référence déjà prise</h3><span class="etiquette">Nouveau</span><span class="fichier">N5.1-reference-deja-prise</span></div>
+    <p>Une référence qui existe déjà dans l’établissement : le message de la maquette actuelle, sous le champ, sans nommer l’autre produit. <a href="N5.1-reference-deja-prise.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N5.1-reference-deja-prise-clair-1280.webp" alt="Nouvel article fabriqué · référence déjà prise, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.1-reference-deja-prise-sombre-1280.webp" alt="Nouvel article fabriqué · référence déjà prise, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N5.1-reference-deja-prise-clair-390.webp" alt="Nouvel article fabriqué · référence déjà prise, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.1-reference-deja-prise-sombre-390.webp" alt="Nouvel article fabriqué · référence déjà prise, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N5.1-modification-article-fabrique">
+    <div class="ecran__tete"><h3>Article fabriqué · modification et archivage</h3><span class="etiquette">Nouveau</span><span class="fichier">N5.1-modification-article-fabrique</span></div>
+    <p>La fiche d’un article fabriqué en modification : les mêmes champs, « Enregistrer », « Annuler » et « Archiver » ; un article archivé se restaure. <a href="N5.1-modification-article-fabrique.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N5.1-modification-article-fabrique-clair-1280.webp" alt="Article fabriqué · modification et archivage, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.1-modification-article-fabrique-sombre-1280.webp" alt="Article fabriqué · modification et archivage, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N5.1-modification-article-fabrique-clair-390.webp" alt="Article fabriqué · modification et archivage, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.1-modification-article-fabrique-sombre-390.webp" alt="Article fabriqué · modification et archivage, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N5.2" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N5.2 · L’inventaire d’ouverture — Saisie, validation, état après la première vente.</h3>
+  <section class="ecran" id="N5.2-inventaire-saisie">
+    <div class="ecran__tete"><h3>Nouvel inventaire d’ouverture · saisie</h3><span class="etiquette">Nouveau</span><span class="fichier">N5.2-inventaire-saisie</span></div>
+    <p>La saisie d’un inventaire d’ouverture dans un établissement qui n’a encore rien vendu : numéro donné à la validation, date du comptage, note, une ligne par produit (quantité, coût unitaire, prix de vente proposé par le barème, valeur), le total HT, « Enregistrer le brouillon » et « Valider l’inventaire ». <a href="N5.2-inventaire-saisie.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N5.2-inventaire-saisie-clair-1280.webp" alt="Nouvel inventaire d’ouverture · saisie, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.2-inventaire-saisie-sombre-1280.webp" alt="Nouvel inventaire d’ouverture · saisie, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N5.2-inventaire-saisie-clair-390.webp" alt="Nouvel inventaire d’ouverture · saisie, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.2-inventaire-saisie-sombre-390.webp" alt="Nouvel inventaire d’ouverture · saisie, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N5.2-inventaire-validation">
+    <div class="ecran__tete"><h3>Nouvel inventaire d’ouverture · validation</h3><span class="etiquette">Nouveau</span><span class="fichier">N5.2-inventaire-validation</span></div>
+    <p>La fenêtre « Valider l’inventaire » : les produits entrent en stock au coût saisi, un inventaire validé ne se modifie plus ; le nombre de produits, d’unités et le total HT. <a href="N5.2-inventaire-validation.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N5.2-inventaire-validation-clair-1280.webp" alt="Nouvel inventaire d’ouverture · validation, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.2-inventaire-validation-sombre-1280.webp" alt="Nouvel inventaire d’ouverture · validation, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N5.2-inventaire-validation-clair-390.webp" alt="Nouvel inventaire d’ouverture · validation, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.2-inventaire-validation-sombre-390.webp" alt="Nouvel inventaire d’ouverture · validation, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N5.2-apres-premiere-vente">
+    <div class="ecran__tete"><h3>Inventaire d’ouverture · après la première vente</h3><span class="etiquette">Nouveau</span><span class="fichier">N5.2-apres-premiere-vente</span></div>
+    <p>Un établissement qui a déjà vendu un produit suivi en stock : la page dit qu’un inventaire d’ouverture n’est plus possible et que les produits entrent désormais par les factures d’achat. <a href="N5.2-apres-premiere-vente.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N5.2-apres-premiere-vente-clair-1280.webp" alt="Inventaire d’ouverture · après la première vente, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.2-apres-premiere-vente-sombre-1280.webp" alt="Inventaire d’ouverture · après la première vente, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N5.2-apres-premiere-vente-clair-390.webp" alt="Inventaire d’ouverture · après la première vente, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.2-apres-premiere-vente-sombre-390.webp" alt="Inventaire d’ouverture · après la première vente, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N5.3" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N5.3 · Le nouvel avoir fournisseur — Recherche de la facture, avoir avec retour, avoir sans retour (choix de Claude C12).</h3>
+  <section class="ecran" id="N5.3-avoir-recherche">
+    <div class="ecran__tete"><h3>Nouvel avoir fournisseur · choisir la facture</h3><span class="etiquette">Nouveau</span><span class="fichier">N5.3-avoir-recherche</span></div>
+    <p>La fenêtre ouverte par le bouton « Nouvel avoir fournisseur » de la liste : recherche d’une facture d’achat validée de l’établissement (n° PILIQI, n° du fournisseur, fournisseur, date), puis « Continuer ». <a href="N5.3-avoir-recherche.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N5.3-avoir-recherche-clair-1280.webp" alt="Nouvel avoir fournisseur · choisir la facture, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.3-avoir-recherche-sombre-1280.webp" alt="Nouvel avoir fournisseur · choisir la facture, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N5.3-avoir-recherche-clair-390.webp" alt="Nouvel avoir fournisseur · choisir la facture, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.3-avoir-recherche-sombre-390.webp" alt="Nouvel avoir fournisseur · choisir la facture, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N5.3-aucune-facture">
+    <div class="ecran__tete"><h3>Nouvel avoir fournisseur · aucune facture</h3><span class="etiquette">Nouveau</span><span class="fichier">N5.3-aucune-facture</span></div>
+    <p>Aucune facture d’achat validée ne correspond : le message de la règle, « Continuer » est grisé. <a href="N5.3-aucune-facture.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N5.3-aucune-facture-clair-1280.webp" alt="Nouvel avoir fournisseur · aucune facture, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.3-aucune-facture-sombre-1280.webp" alt="Nouvel avoir fournisseur · aucune facture, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N5.3-aucune-facture-clair-390.webp" alt="Nouvel avoir fournisseur · aucune facture, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.3-aucune-facture-sombre-390.webp" alt="Nouvel avoir fournisseur · aucune facture, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N5.3-avoir-avec-retour">
+    <div class="ecran__tete"><h3>Nouvel avoir fournisseur · avec retour</h3><span class="etiquette">Nouveau</span><span class="fichier">N5.3-avoir-avec-retour</span></div>
+    <p>La page de l’avoir sur une facture choisie : date du retour, quantités retournées ligne par ligne, totaux avec la TVA proposée, et la note du fournisseur facultative (n°, date, pièce) ; sans note, l’avoir reste « Note d’avoir à recevoir ». <a href="N5.3-avoir-avec-retour.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N5.3-avoir-avec-retour-clair-1280.webp" alt="Nouvel avoir fournisseur · avec retour, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.3-avoir-avec-retour-sombre-1280.webp" alt="Nouvel avoir fournisseur · avec retour, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N5.3-avoir-avec-retour-clair-390.webp" alt="Nouvel avoir fournisseur · avec retour, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.3-avoir-avec-retour-sombre-390.webp" alt="Nouvel avoir fournisseur · avec retour, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N5.3-avoir-sans-retour">
+    <div class="ecran__tete"><h3>Nouvel avoir fournisseur · sans retour</h3><span class="etiquette">Nouveau</span><span class="fichier">N5.3-avoir-sans-retour</span></div>
+    <p>Un avoir sans retour (rabais, ristourne, escompte obtenu après coup) : un montant HT par ligne remplace la quantité ; la baisse de la valeur du stock est calculée au prorata de ce qui reste en stock. <a href="N5.3-avoir-sans-retour.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N5.3-avoir-sans-retour-clair-1280.webp" alt="Nouvel avoir fournisseur · sans retour, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.3-avoir-sans-retour-sombre-1280.webp" alt="Nouvel avoir fournisseur · sans retour, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N5.3-avoir-sans-retour-clair-390.webp" alt="Nouvel avoir fournisseur · sans retour, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.3-avoir-sans-retour-sombre-390.webp" alt="Nouvel avoir fournisseur · sans retour, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N5.4" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N5.4 · La déclaration en douane — Importation : saisie, achat déjà visé par un avoir, lecture seule.</h3>
+  <section class="ecran" id="N5.4-douane">
+    <div class="ecran__tete"><h3>Déclaration en douane</h3><span class="etiquette">Nouveau</span><span class="fichier">N5.4-douane</span></div>
+    <p>La fenêtre « Déclaration en douane » d’un achat importé : n° et date de la déclaration, taux de change à huit décimales, droits de douane, base et TVA autoliquidée recopiées par taux, pièce, et le rappel du mois de la TVA. <a href="N5.4-douane.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N5.4-douane-clair-1280.webp" alt="Déclaration en douane, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.4-douane-sombre-1280.webp" alt="Déclaration en douane, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N5.4-douane-clair-390.webp" alt="Déclaration en douane, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.4-douane-sombre-390.webp" alt="Déclaration en douane, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N5.4-douane-avoir-deja">
+    <div class="ecran__tete"><h3>Déclaration en douane · achat déjà visé par un avoir</h3><span class="etiquette">Nouveau</span><span class="fichier">N5.4-douane-avoir-deja</span></div>
+    <p>Un achat déjà visé par un avoir fournisseur : le coût ne se corrige plus, mais la TVA de la déclaration s’enregistre quand même. <a href="N5.4-douane-avoir-deja.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N5.4-douane-avoir-deja-clair-1280.webp" alt="Déclaration en douane · achat déjà visé par un avoir, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.4-douane-avoir-deja-sombre-1280.webp" alt="Déclaration en douane · achat déjà visé par un avoir, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N5.4-douane-avoir-deja-clair-390.webp" alt="Déclaration en douane · achat déjà visé par un avoir, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.4-douane-avoir-deja-sombre-390.webp" alt="Déclaration en douane · achat déjà visé par un avoir, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N5.4-douane-lecture-seule">
+    <div class="ecran__tete"><h3>Déclaration en douane · déjà saisie</h3><span class="etiquette">Nouveau</span><span class="fichier">N5.4-douane-lecture-seule</span></div>
+    <p>Une déclaration déjà enregistrée : les champs sont en lecture seule, « Fermer » seul. <a href="N5.4-douane-lecture-seule.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N5.4-douane-lecture-seule-clair-1280.webp" alt="Déclaration en douane · déjà saisie, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.4-douane-lecture-seule-sombre-1280.webp" alt="Déclaration en douane · déjà saisie, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N5.4-douane-lecture-seule-clair-390.webp" alt="Déclaration en douane · déjà saisie, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.4-douane-lecture-seule-sombre-390.webp" alt="Déclaration en douane · déjà saisie, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N5.5" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N5.5 · Rattacher une facture de frais — Répartition des frais d’approche, facture déjà rattachée.</h3>
+  <section class="ecran" id="N5.5-frais">
+    <div class="ecran__tete"><h3>Rattacher une facture de frais</h3><span class="etiquette">Nouveau</span><span class="fichier">N5.5-frais</span></div>
+    <p>La fenêtre « Rattacher une facture de frais » depuis la fiche d’un achat validé : facture du transporteur (fournisseur, n°, date, HT, TVA par taux, pièce) et l’aperçu de la répartition de son HT entre les lignes, au centime. <a href="N5.5-frais.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N5.5-frais-clair-1280.webp" alt="Rattacher une facture de frais, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.5-frais-sombre-1280.webp" alt="Rattacher une facture de frais, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N5.5-frais-clair-390.webp" alt="Rattacher une facture de frais, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.5-frais-sombre-390.webp" alt="Rattacher une facture de frais, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N5.5-frais-deja-rattachee">
+    <div class="ecran__tete"><h3>Rattacher une facture de frais · déjà rattachée</h3><span class="etiquette">Nouveau</span><span class="fichier">N5.5-frais-deja-rattachee</span></div>
+    <p>Une facture de frais déjà rattachée à un achat : refus, « Rattacher » grisé. <a href="N5.5-frais-deja-rattachee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N5.5-frais-deja-rattachee-clair-1280.webp" alt="Rattacher une facture de frais · déjà rattachée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.5-frais-deja-rattachee-sombre-1280.webp" alt="Rattacher une facture de frais · déjà rattachée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N5.5-frais-deja-rattachee-clair-390.webp" alt="Rattacher une facture de frais · déjà rattachée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.5-frais-deja-rattachee-sombre-390.webp" alt="Rattacher une facture de frais · déjà rattachée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N5.6" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N5.6 · Régulariser la TVA étrangère — Facture rectificative, remboursement ou autre motif.</h3>
+  <section class="ecran" id="N5.6-regulariser-choix">
+    <div class="ecran__tete"><h3>Régulariser la TVA étrangère</h3><span class="etiquette">Nouveau</span><span class="fichier">N5.6-regulariser-choix</span></div>
+    <p>La fenêtre « Régulariser la TVA étrangère » : le montant de TVA étrangère recopié, trois choix (facture rectificative reçue, remboursement obtenu, autre) et « Noter la régularisation » ; après la note l’achat sort de la liste. <a href="N5.6-regulariser-choix.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N5.6-regulariser-choix-clair-1280.webp" alt="Régulariser la TVA étrangère, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.6-regulariser-choix-sombre-1280.webp" alt="Régulariser la TVA étrangère, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N5.6-regulariser-choix-clair-390.webp" alt="Régulariser la TVA étrangère, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.6-regulariser-choix-sombre-390.webp" alt="Régulariser la TVA étrangère, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N5.6-regulariser-autre-motif">
+    <div class="ecran__tete"><h3>Régulariser la TVA étrangère · autre, sans motif</h3><span class="etiquette">Nouveau</span><span class="fichier">N5.6-regulariser-autre-motif</span></div>
+    <p>Le choix « Autre » sans motif : le motif est obligatoire, l’erreur est sous le champ. <a href="N5.6-regulariser-autre-motif.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N5.6-regulariser-autre-motif-clair-1280.webp" alt="Régulariser la TVA étrangère · autre, sans motif, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.6-regulariser-autre-motif-sombre-1280.webp" alt="Régulariser la TVA étrangère · autre, sans motif, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N5.6-regulariser-autre-motif-clair-390.webp" alt="Régulariser la TVA étrangère · autre, sans motif, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.6-regulariser-autre-motif-sombre-390.webp" alt="Régulariser la TVA étrangère · autre, sans motif, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N5.7" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N5.7 · Noter la note d’avoir — Note à recevoir : écart, numéro déjà noté, mois déclaré, note nette de taxe.</h3>
+  <section class="ecran" id="N5.7-note-davoir">
+    <div class="ecran__tete"><h3>Noter la note d’avoir</h3><span class="etiquette">Nouveau</span><span class="fichier">N5.7-note-davoir</span></div>
+    <p>La fenêtre « Noter la note d’avoir » sur la fiche d’un avoir « Note d’avoir à recevoir » : n°, date, pièce, HT et TVA de la note à côté des montants proposés par PILIQI, les tolérances, la case « Note nette de taxe » et la phrase sur le mois de la TVA. <a href="N5.7-note-davoir.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N5.7-note-davoir-clair-1280.webp" alt="Noter la note d’avoir, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.7-note-davoir-sombre-1280.webp" alt="Noter la note d’avoir, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N5.7-note-davoir-clair-390.webp" alt="Noter la note d’avoir, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.7-note-davoir-sombre-390.webp" alt="Noter la note d’avoir, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N5.7-note-ecart">
+    <div class="ecran__tete"><h3>Noter la note d’avoir · écart au-delà des tolérances</h3><span class="etiquette">Nouveau</span><span class="fichier">N5.7-note-ecart</span></div>
+    <p>La TVA de la note (1,90 €) s’écarte de plus d’un centime de celle de PILIQI (1,72 €) : confirmation, puis la marque « TVA à vérifier ». <a href="N5.7-note-ecart.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N5.7-note-ecart-clair-1280.webp" alt="Noter la note d’avoir · écart au-delà des tolérances, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.7-note-ecart-sombre-1280.webp" alt="Noter la note d’avoir · écart au-delà des tolérances, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N5.7-note-ecart-clair-390.webp" alt="Noter la note d’avoir · écart au-delà des tolérances, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.7-note-ecart-sombre-390.webp" alt="Noter la note d’avoir · écart au-delà des tolérances, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N5.7-note-numero-deja-note">
+    <div class="ecran__tete"><h3>Noter la note d’avoir · numéro déjà noté</h3><span class="etiquette">Nouveau</span><span class="fichier">N5.7-note-numero-deja-note</span></div>
+    <p>Le même n° de note est déjà noté pour cette facture d’achat : refus, sous le champ. <a href="N5.7-note-numero-deja-note.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N5.7-note-numero-deja-note-clair-1280.webp" alt="Noter la note d’avoir · numéro déjà noté, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.7-note-numero-deja-note-sombre-1280.webp" alt="Noter la note d’avoir · numéro déjà noté, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N5.7-note-numero-deja-note-clair-390.webp" alt="Noter la note d’avoir · numéro déjà noté, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.7-note-numero-deja-note-sombre-390.webp" alt="Noter la note d’avoir · numéro déjà noté, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N5.7-note-mois-declare">
+    <div class="ecran__tete"><h3>Noter la note d’avoir · mois déjà déclaré</h3><span class="etiquette">Nouveau</span><span class="fichier">N5.7-note-mois-declare</span></div>
+    <p>La note date d’un mois déjà déclaré : la TVA diminue au mois en cours, dit la phrase de la fenêtre. <a href="N5.7-note-mois-declare.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N5.7-note-mois-declare-clair-1280.webp" alt="Noter la note d’avoir · mois déjà déclaré, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.7-note-mois-declare-sombre-1280.webp" alt="Noter la note d’avoir · mois déjà déclaré, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N5.7-note-mois-declare-clair-390.webp" alt="Noter la note d’avoir · mois déjà déclaré, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.7-note-mois-declare-sombre-390.webp" alt="Noter la note d’avoir · mois déjà déclaré, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N5.7-note-nette-de-taxe">
+    <div class="ecran__tete"><h3>Noter la note d’avoir · note nette de taxe</h3><span class="etiquette">Nouveau</span><span class="fichier">N5.7-note-nette-de-taxe</span></div>
+    <p>Une note « nette de taxe » : aucune TVA de la note, aucune TVA déductible ne diminue. <a href="N5.7-note-nette-de-taxe.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N5.7-note-nette-de-taxe-clair-1280.webp" alt="Noter la note d’avoir · note nette de taxe, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.7-note-nette-de-taxe-sombre-1280.webp" alt="Noter la note d’avoir · note nette de taxe, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N5.7-note-nette-de-taxe-clair-390.webp" alt="Noter la note d’avoir · note nette de taxe, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.7-note-nette-de-taxe-sombre-390.webp" alt="Noter la note d’avoir · note nette de taxe, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N5.8" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N5.8 · L’état du stock à une date — Établissement et société : un jour passé, aucun stock, date à venir.</h3>
+  <section class="ecran" id="N5.8-etat-du-stock">
+    <div class="ecran__tete"><h3>État du stock à une date</h3><span class="etiquette">Nouveau</span><span class="fichier">N5.8-etat-du-stock</span></div>
+    <p>La fenêtre « État du stock à une date », ouverte depuis le menu « ⋯ » de « Produits » : la date (la fin du dernier exercice proposée), PDF ou Excel, « Seulement les produits en stock », l’aperçu (nombre de produits, valeur HT, produits en négatif) et la phrase sur le grand livre. <a href="N5.8-etat-du-stock.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N5.8-etat-du-stock-clair-1280.webp" alt="État du stock à une date, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.8-etat-du-stock-sombre-1280.webp" alt="État du stock à une date, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N5.8-etat-du-stock-clair-390.webp" alt="État du stock à une date, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.8-etat-du-stock-sombre-390.webp" alt="État du stock à une date, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N5.8-etat-du-stock-aucun-stock">
+    <div class="ecran__tete"><h3>État du stock à une date · aucun stock</h3><span class="etiquette">Nouveau</span><span class="fichier">N5.8-etat-du-stock-aucun-stock</span></div>
+    <p>Une date avant le premier mouvement de stock de l’établissement : « Aucun stock à cette date. », « Télécharger » grisé. <a href="N5.8-etat-du-stock-aucun-stock.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N5.8-etat-du-stock-aucun-stock-clair-1280.webp" alt="État du stock à une date · aucun stock, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.8-etat-du-stock-aucun-stock-sombre-1280.webp" alt="État du stock à une date · aucun stock, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N5.8-etat-du-stock-aucun-stock-clair-390.webp" alt="État du stock à une date · aucun stock, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.8-etat-du-stock-aucun-stock-sombre-390.webp" alt="État du stock à une date · aucun stock, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N5.8-etat-du-stock-date-a-venir">
+    <div class="ecran__tete"><h3>État du stock à une date · date à venir</h3><span class="etiquette">Nouveau</span><span class="fichier">N5.8-etat-du-stock-date-a-venir</span></div>
+    <p>Une date à venir : refus sous le champ, « Télécharger » grisé. <a href="N5.8-etat-du-stock-date-a-venir.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N5.8-etat-du-stock-date-a-venir-clair-1280.webp" alt="État du stock à une date · date à venir, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.8-etat-du-stock-date-a-venir-sombre-1280.webp" alt="État du stock à une date · date à venir, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N5.8-etat-du-stock-date-a-venir-clair-390.webp" alt="État du stock à une date · date à venir, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.8-etat-du-stock-date-a-venir-sombre-390.webp" alt="État du stock à une date · date à venir, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N5.8-etat-du-stock-societe">
+    <div class="ecran__tete"><h3>État du stock à une date · espace de la société</h3><span class="etiquette">Nouveau</span><span class="fichier">N5.8-etat-du-stock-societe</span></div>
+    <p>Dans l’espace de la société (vert), pour qui voit tous les établissements choisis : la même fenêtre, avec la valeur de chaque établissement et le total. <a href="N5.8-etat-du-stock-societe.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N5.8-etat-du-stock-societe-clair-1280.webp" alt="État du stock à une date · espace de la société, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.8-etat-du-stock-societe-sombre-1280.webp" alt="État du stock à une date · espace de la société, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N5.8-etat-du-stock-societe-clair-390.webp" alt="État du stock à une date · espace de la société, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.8-etat-du-stock-societe-sombre-390.webp" alt="État du stock à une date · espace de la société, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N5.9" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N5.9 · Achats à vérifier — Carte de l’espace de la société et sa liste de doublons possibles.</h3>
+  <section class="ecran" id="N5.9-carte-achats-a-verifier">
+    <div class="ecran__tete"><h3>Tableau de bord de la société · carte « Achats à vérifier »</h3><span class="etiquette">Nouveau</span><span class="fichier">N5.9-carte-achats-a-verifier</span></div>
+    <p>La carte « Achats à vérifier : 4 factures semblent saisies deux fois » dans l’« À faire » de l’espace de la société, avec « Voir la liste » ; sans doublon, la carte ne se montre pas. <a href="N5.9-carte-achats-a-verifier.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N5.9-carte-achats-a-verifier-clair-1280.webp" alt="Tableau de bord de la société · carte « Achats à vérifier », mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.9-carte-achats-a-verifier-sombre-1280.webp" alt="Tableau de bord de la société · carte « Achats à vérifier », mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N5.9-carte-achats-a-verifier-clair-390.webp" alt="Tableau de bord de la société · carte « Achats à vérifier », mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.9-carte-achats-a-verifier-sombre-390.webp" alt="Tableau de bord de la société · carte « Achats à vérifier », mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N5.9-achats-a-verifier-liste">
+    <div class="ecran__tete"><h3>Achats à vérifier · les paires</h3><span class="etiquette">Nouveau</span><span class="fichier">N5.9-achats-a-verifier-liste</span></div>
+    <p>La fenêtre de la carte : pour chaque paire, le fournisseur, le n° du fournisseur, le montant TTC, et pour chaque pièce l’établissement ou « Charge de la société », la date et « Ouvrir » ; « C’est vérifié » par paire. <a href="N5.9-achats-a-verifier-liste.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N5.9-achats-a-verifier-liste-clair-1280.webp" alt="Achats à vérifier · les paires, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.9-achats-a-verifier-liste-sombre-1280.webp" alt="Achats à vérifier · les paires, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N5.9-achats-a-verifier-liste-clair-390.webp" alt="Achats à vérifier · les paires, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.9-achats-a-verifier-liste-sombre-390.webp" alt="Achats à vérifier · les paires, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N5.9-achats-a-verifier-cest-verifie">
+    <div class="ecran__tete"><h3>Achats à vérifier · « C’est vérifié »</h3><span class="etiquette">Nouveau</span><span class="fichier">N5.9-achats-a-verifier-cest-verifie</span></div>
+    <p>Le geste « C’est vérifié » : un motif facultatif, inscrit au journal d’audit ; la paire ne revient plus dans l’« À faire ». <a href="N5.9-achats-a-verifier-cest-verifie.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N5.9-achats-a-verifier-cest-verifie-clair-1280.webp" alt="Achats à vérifier · « C’est vérifié », mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.9-achats-a-verifier-cest-verifie-sombre-1280.webp" alt="Achats à vérifier · « C’est vérifié », mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N5.9-achats-a-verifier-cest-verifie-clair-390.webp" alt="Achats à vérifier · « C’est vérifié », mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N5.9-achats-a-verifier-cest-verifie-sombre-390.webp" alt="Achats à vérifier · « C’est vérifié », mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+<h2 class="groupe">Ajouts aux écrans existants</h2>
+  <p class="groupe__chapeau">Page existante gardée telle quelle ; seule la fonction qui manquait est ajoutée, entourée d’un liseré en tirets et marquée « Ajout ».</p>
+  <h3 id="sec-E5.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E5.1 · Produits (liste) — Archivés, type, prix à revoir, dernière vente, « Nouvel article fabriqué », menu « ⋯ », états.</h3>
+  <section class="ecran" id="E5.1-liste-produits">
+    <div class="ecran__tete"><h3>Produits · archivés, type, prix à revoir et dernière vente</h3><span class="etiquette">Ajout</span><span class="fichier">E5.1-liste-produits</span></div>
+    <p>La liste « Produits » avec ce qui lui manquait : la tuile « Archivés », les filtres « Type » et « Prix », les puces « Article fabriqué » et « Prix à revoir », la colonne « Dernière vente », « Nouvel article fabriqué » et le menu « ⋯ » (exporter, état du stock à une date). <a href="E5.1-liste-produits.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.1-liste-produits-clair-1280.webp" alt="Produits · archivés, type, prix à revoir et dernière vente, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.1-liste-produits-sombre-1280.webp" alt="Produits · archivés, type, prix à revoir et dernière vente, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.1-liste-produits-clair-390.webp" alt="Produits · archivés, type, prix à revoir et dernière vente, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.1-liste-produits-sombre-390.webp" alt="Produits · archivés, type, prix à revoir et dernière vente, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E5.1-liste-produits-menu-ouvert">
+    <div class="ecran__tete"><h3>Produits · menu « ⋯ » ouvert</h3><span class="etiquette">Ajout</span><span class="fichier">E5.1-liste-produits-menu-ouvert</span></div>
+    <p>Le menu « ⋯ » de la liste ouvert (exporter, état du stock à une date) et celui d’une ligne (archiver ; un produit archivé se restaure). <a href="E5.1-liste-produits-menu-ouvert.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.1-liste-produits-menu-ouvert-clair-1280.webp" alt="Produits · menu « ⋯ » ouvert, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.1-liste-produits-menu-ouvert-sombre-1280.webp" alt="Produits · menu « ⋯ » ouvert, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.1-liste-produits-menu-ouvert-clair-390.webp" alt="Produits · menu « ⋯ » ouvert, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.1-liste-produits-menu-ouvert-sombre-390.webp" alt="Produits · menu « ⋯ » ouvert, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E5.1-liste-produits-archives">
+    <div class="ecran__tete"><h3>Produits · filtre « Archivés »</h3><span class="etiquette">Ajout</span><span class="fichier">E5.1-liste-produits-archives</span></div>
+    <p>La tuile « Archivés » choisie : les fiches archivées avec leur puce « Archivé » et le geste « Restaurer ». <a href="E5.1-liste-produits-archives.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.1-liste-produits-archives-clair-1280.webp" alt="Produits · filtre « Archivés », mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.1-liste-produits-archives-sombre-1280.webp" alt="Produits · filtre « Archivés », mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.1-liste-produits-archives-clair-390.webp" alt="Produits · filtre « Archivés », mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.1-liste-produits-archives-sombre-390.webp" alt="Produits · filtre « Archivés », mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E5.1-liste-produits-vide">
+    <div class="ecran__tete"><h3>Produits · liste vide</h3><span class="etiquette">Ajout</span><span class="fichier">E5.1-liste-produits-vide</span></div>
+    <p>Une liste sans produit : le message dit que les produits naissent des factures d’achat, de l’inventaire d’ouverture et du livre de police ; les articles fabriqués se créent ici. <a href="E5.1-liste-produits-vide.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.1-liste-produits-vide-clair-1280.webp" alt="Produits · liste vide, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.1-liste-produits-vide-sombre-1280.webp" alt="Produits · liste vide, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.1-liste-produits-vide-clair-390.webp" alt="Produits · liste vide, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.1-liste-produits-vide-sombre-390.webp" alt="Produits · liste vide, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E5.1-liste-produits-sans-valeur">
+    <div class="ecran__tete"><h3>Produits · compte sans la valeur du stock</h3><span class="etiquette">Ajout</span><span class="fichier">E5.1-liste-produits-sans-valeur</span></div>
+    <p>Un vendeur, qui n’a pas « Produits : voir la valeur totale du stock » : ni tuile « Valeur du stock », ni colonne de marge ; les filtres et la colonne « Dernière vente » restent, et aucun bouton de création. <a href="E5.1-liste-produits-sans-valeur.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.1-liste-produits-sans-valeur-clair-1280.webp" alt="Produits · compte sans la valeur du stock, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.1-liste-produits-sans-valeur-sombre-1280.webp" alt="Produits · compte sans la valeur du stock, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.1-liste-produits-sans-valeur-clair-390.webp" alt="Produits · compte sans la valeur du stock, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.1-liste-produits-sans-valeur-sombre-390.webp" alt="Produits · compte sans la valeur du stock, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E5.1-liste-produits-lecture-seule">
+    <div class="ecran__tete"><h3>Produits · société suspendue, lecture seule</h3><span class="etiquette">Ajout</span><span class="fichier">E5.1-liste-produits-lecture-seule</span></div>
+    <p>Une société suspendue : la liste se consulte, aucun bouton ne crée ni n’archive ; le bandeau dit pourquoi. <a href="E5.1-liste-produits-lecture-seule.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.1-liste-produits-lecture-seule-clair-1280.webp" alt="Produits · société suspendue, lecture seule, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.1-liste-produits-lecture-seule-sombre-1280.webp" alt="Produits · société suspendue, lecture seule, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.1-liste-produits-lecture-seule-clair-390.webp" alt="Produits · société suspendue, lecture seule, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.1-liste-produits-lecture-seule-sombre-390.webp" alt="Produits · société suspendue, lecture seule, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E5.2" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E5.2 · La fiche d’un produit — Onglets Mouvements, Achats et Prix ; prix à revoir et seuil de revente à perte.</h3>
+  <section class="ecran" id="E5.2-fiche-produit-mouvements">
+    <div class="ecran__tete"><h3>Fiche d’un produit · onglet « Mouvements »</h3><span class="etiquette">Ajout</span><span class="fichier">E5.2-fiche-produit-mouvements</span></div>
+    <p>La fiche d’un produit avec les onglets « Mouvements », « Achats » et « Prix » ; l’onglet « Mouvements » garde le tableau de la maquette actuelle et lui ajoute l’auteur, le coût unitaire, la quantité et la valeur après chaque mouvement. <a href="E5.2-fiche-produit-mouvements.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.2-fiche-produit-mouvements-clair-1280.webp" alt="Fiche d’un produit · onglet « Mouvements », mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.2-fiche-produit-mouvements-sombre-1280.webp" alt="Fiche d’un produit · onglet « Mouvements », mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.2-fiche-produit-mouvements-clair-390.webp" alt="Fiche d’un produit · onglet « Mouvements », mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.2-fiche-produit-mouvements-sombre-390.webp" alt="Fiche d’un produit · onglet « Mouvements », mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E5.2-fiche-produit-achats">
+    <div class="ecran__tete"><h3>Fiche d’un produit · onglet « Achats »</h3><span class="etiquette">Ajout</span><span class="fichier">E5.2-fiche-produit-achats</span></div>
+    <p>L’onglet « Achats » : chaque ligne d’achat validée du produit (date, fournisseur, achat, quantité, PU HT net, coût d’entrée) et ce qui en a été retourné. <a href="E5.2-fiche-produit-achats.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.2-fiche-produit-achats-clair-1280.webp" alt="Fiche d’un produit · onglet « Achats », mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.2-fiche-produit-achats-sombre-1280.webp" alt="Fiche d’un produit · onglet « Achats », mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.2-fiche-produit-achats-clair-390.webp" alt="Fiche d’un produit · onglet « Achats », mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.2-fiche-produit-achats-sombre-390.webp" alt="Fiche d’un produit · onglet « Achats », mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E5.2-fiche-produit-prix">
+    <div class="ecran__tete"><h3>Fiche d’un produit · onglet « Prix »</h3><span class="etiquette">Ajout</span><span class="fichier">E5.2-fiche-produit-prix</span></div>
+    <p>L’onglet « Prix » : chaque prix de vente avec sa date, son auteur et son origine, et « Prix le plus bas des 30 derniers jours ». <a href="E5.2-fiche-produit-prix.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.2-fiche-produit-prix-clair-1280.webp" alt="Fiche d’un produit · onglet « Prix », mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.2-fiche-produit-prix-sombre-1280.webp" alt="Fiche d’un produit · onglet « Prix », mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.2-fiche-produit-prix-clair-390.webp" alt="Fiche d’un produit · onglet « Prix », mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.2-fiche-produit-prix-sombre-390.webp" alt="Fiche d’un produit · onglet « Prix », mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E5.2-fiche-produit-prix-a-revoir">
+    <div class="ecran__tete"><h3>Fiche d’un produit · prix à revoir et seuil de revente à perte</h3><span class="etiquette">Ajout</span><span class="fichier">E5.2-fiche-produit-prix-a-revoir</span></div>
+    <p>La puce « Prix à revoir » sur le prix de vente, le seuil de revente à perte (coût d’entrée × (1 + TVA), arrondi au centime supérieur) et « Appliquer le prix du barème » ; le prix ne change jamais tout seul. <a href="E5.2-fiche-produit-prix-a-revoir.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.2-fiche-produit-prix-a-revoir-clair-1280.webp" alt="Fiche d’un produit · prix à revoir et seuil de revente à perte, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.2-fiche-produit-prix-a-revoir-sombre-1280.webp" alt="Fiche d’un produit · prix à revoir et seuil de revente à perte, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.2-fiche-produit-prix-a-revoir-clair-390.webp" alt="Fiche d’un produit · prix à revoir et seuil de revente à perte, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.2-fiche-produit-prix-a-revoir-sombre-390.webp" alt="Fiche d’un produit · prix à revoir et seuil de revente à perte, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E5.2-fiche-produit-sans-valeur">
+    <div class="ecran__tete"><h3>Fiche d’un produit · compte sans la valeur du stock</h3><span class="etiquette">Ajout</span><span class="fichier">E5.2-fiche-produit-sans-valeur</span></div>
+    <p>Un vendeur : la fiche et ses onglets, sans coût moyen, sans seuil de revente à perte, sans valeur ; les mouvements montrent seulement l’auteur et la quantité après. <a href="E5.2-fiche-produit-sans-valeur.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.2-fiche-produit-sans-valeur-clair-1280.webp" alt="Fiche d’un produit · compte sans la valeur du stock, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.2-fiche-produit-sans-valeur-sombre-1280.webp" alt="Fiche d’un produit · compte sans la valeur du stock, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.2-fiche-produit-sans-valeur-clair-390.webp" alt="Fiche d’un produit · compte sans la valeur du stock, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.2-fiche-produit-sans-valeur-sombre-390.webp" alt="Fiche d’un produit · compte sans la valeur du stock, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E5.3" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E5.3 · Modifier un produit — Éco-contribution, copie privée, denrée alimentaire, prix imposé, prix sous le seuil.</h3>
+  <section class="ecran" id="E5.3-modification-produit">
+    <div class="ecran__tete"><h3>Modifier un produit · contributions, denrée, prix imposé</h3><span class="etiquette">Ajout</span><span class="fichier">E5.3-modification-produit</span></div>
+    <p>La modification d’un produit : « Éco-contribution DEEE » et « Copie privée » (comprises dans le prix), « Denrée alimentaire ou aliment pour animaux de compagnie revendu en l’état au consommateur » et « Prix imposé (livre) ». <a href="E5.3-modification-produit.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.3-modification-produit-clair-1280.webp" alt="Modifier un produit · contributions, denrée, prix imposé, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.3-modification-produit-sombre-1280.webp" alt="Modifier un produit · contributions, denrée, prix imposé, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.3-modification-produit-clair-390.webp" alt="Modifier un produit · contributions, denrée, prix imposé, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.3-modification-produit-sombre-390.webp" alt="Modifier un produit · contributions, denrée, prix imposé, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E5.3-modification-produit-sous-le-seuil">
+    <div class="ecran__tete"><h3>Modifier un produit · prix sous le seuil de revente à perte</h3><span class="etiquette">Ajout</span><span class="fichier">E5.3-modification-produit-sous-le-seuil</span></div>
+    <p>Un prix saisi sous le seuil : l’avertissement de la règle et le seuil ; l’enregistrement reste possible (exceptions de la loi), il s’inscrit au journal d’audit. <a href="E5.3-modification-produit-sous-le-seuil.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.3-modification-produit-sous-le-seuil-clair-1280.webp" alt="Modifier un produit · prix sous le seuil de revente à perte, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.3-modification-produit-sous-le-seuil-sombre-1280.webp" alt="Modifier un produit · prix sous le seuil de revente à perte, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.3-modification-produit-sous-le-seuil-clair-390.webp" alt="Modifier un produit · prix sous le seuil de revente à perte, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.3-modification-produit-sous-le-seuil-sombre-390.webp" alt="Modifier un produit · prix sous le seuil de revente à perte, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E5.3-modification-produit-denree">
+    <div class="ecran__tete"><h3>Modifier un produit · denrée alimentaire et prix imposé</h3><span class="etiquette">Ajout</span><span class="fichier">E5.3-modification-produit-denree</span></div>
+    <p>Les deux cases cochées : la denrée alimentaire majore le seuil de 10 % jusqu’au 15/04/2028 ; un prix imposé n’est jamais proposé par le barème. <a href="E5.3-modification-produit-denree.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.3-modification-produit-denree-clair-1280.webp" alt="Modifier un produit · denrée alimentaire et prix imposé, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.3-modification-produit-denree-sombre-1280.webp" alt="Modifier un produit · denrée alimentaire et prix imposé, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.3-modification-produit-denree-clair-390.webp" alt="Modifier un produit · denrée alimentaire et prix imposé, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.3-modification-produit-denree-sombre-390.webp" alt="Modifier un produit · denrée alimentaire et prix imposé, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E5.4" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E5.4 · Factures d’achat (liste) — Nature et monnaie, quatre tuiles d’état, filtres, états vide et lecture seule.</h3>
+  <section class="ecran" id="E5.4-liste-achats">
+    <div class="ecran__tete"><h3>Factures d’achat · nature, douane, TVA étrangère, facture à recevoir</h3><span class="etiquette">Ajout</span><span class="fichier">E5.4-liste-achats</span></div>
+    <p>La liste « Factures d’achat » avec ce qui lui manquait : quatre tuiles (dédouanement à compléter, TVA étrangère à régulariser, TVA à vérifier, facture à recevoir), les filtres « Nature » et « Refusée ou contestée », la nature et la monnaie sous chaque numéro, et les puces d’état. <a href="E5.4-liste-achats.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.4-liste-achats-clair-1280.webp" alt="Factures d’achat · nature, douane, TVA étrangère, facture à recevoir, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.4-liste-achats-sombre-1280.webp" alt="Factures d’achat · nature, douane, TVA étrangère, facture à recevoir, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.4-liste-achats-clair-390.webp" alt="Factures d’achat · nature, douane, TVA étrangère, facture à recevoir, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.4-liste-achats-sombre-390.webp" alt="Factures d’achat · nature, douane, TVA étrangère, facture à recevoir, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E5.4-liste-achats-vide">
+    <div class="ecran__tete"><h3>Factures d’achat · liste vide</h3><span class="etiquette">Ajout</span><span class="fichier">E5.4-liste-achats-vide</span></div>
+    <p>Une liste sans facture d’achat : le message dit que les produits entrent en stock à la validation de la première facture. <a href="E5.4-liste-achats-vide.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.4-liste-achats-vide-clair-1280.webp" alt="Factures d’achat · liste vide, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.4-liste-achats-vide-sombre-1280.webp" alt="Factures d’achat · liste vide, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.4-liste-achats-vide-clair-390.webp" alt="Factures d’achat · liste vide, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.4-liste-achats-vide-sombre-390.webp" alt="Factures d’achat · liste vide, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E5.4-liste-achats-lecture-seule">
+    <div class="ecran__tete"><h3>Factures d’achat · société suspendue, lecture seule</h3><span class="etiquette">Ajout</span><span class="fichier">E5.4-liste-achats-lecture-seule</span></div>
+    <p>Une société suspendue : la liste se consulte et se télécharge, aucune facture ne se crée ; le bandeau dit pourquoi. <a href="E5.4-liste-achats-lecture-seule.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.4-liste-achats-lecture-seule-clair-1280.webp" alt="Factures d’achat · société suspendue, lecture seule, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.4-liste-achats-lecture-seule-sombre-1280.webp" alt="Factures d’achat · société suspendue, lecture seule, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.4-liste-achats-lecture-seule-clair-390.webp" alt="Factures d’achat · société suspendue, lecture seule, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.4-liste-achats-lecture-seule-sombre-390.webp" alt="Factures d’achat · société suspendue, lecture seule, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E5.5" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E5.5 · Nouvelle facture d’achat — Nature, monnaie, mentions, doublon, totaux par taux, création de produit, code-barres, escompte, TVA à la main, facture à recevoir.</h3>
+  <section class="ecran" id="E5.5-acquisition-ue">
+    <div class="ecran__tete"><h3>Nouvelle facture d’achat · acquisition intracommunautaire</h3><span class="etiquette">Ajout</span><span class="fichier">E5.5-acquisition-ue</span></div>
+    <p>Le formulaire avec la nature de l’achat (acquisition intracommunautaire), la date de livraison, exigée pour une acquisition, et la monnaie ; la TVA française de l’acquisition est calculée et dite en phrase grise. <a href="E5.5-acquisition-ue.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.5-acquisition-ue-clair-1280.webp" alt="Nouvelle facture d’achat · acquisition intracommunautaire, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.5-acquisition-ue-sombre-1280.webp" alt="Nouvelle facture d’achat · acquisition intracommunautaire, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.5-acquisition-ue-clair-390.webp" alt="Nouvelle facture d’achat · acquisition intracommunautaire, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.5-acquisition-ue-sombre-390.webp" alt="Nouvelle facture d’achat · acquisition intracommunautaire, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E5.5-importation-usd">
+    <div class="ecran__tete"><h3>Nouvelle facture d’achat · importation en dollars</h3><span class="etiquette">Ajout</span><span class="fichier">E5.5-importation-usd</span></div>
+    <p>Une importation facturée en dollars : la nature, la monnaie, le taux de change à huit décimales avec sa source, et le total converti en euros ; sans taux, la validation est bloquée. <a href="E5.5-importation-usd.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.5-importation-usd-clair-1280.webp" alt="Nouvelle facture d’achat · importation en dollars, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.5-importation-usd-sombre-1280.webp" alt="Nouvelle facture d’achat · importation en dollars, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.5-importation-usd-clair-390.webp" alt="Nouvelle facture d’achat · importation en dollars, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.5-importation-usd-sombre-390.webp" alt="Nouvelle facture d’achat · importation en dollars, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E5.5-mentions-et-refus">
+    <div class="ecran__tete"><h3>Nouvelle facture d’achat · numéro et date de la facture du fournisseur exigés</h3><span class="etiquette">Ajout</span><span class="fichier">E5.5-mentions-et-refus</span></div>
+    <p>Valider sans le numéro ni la date de la facture du fournisseur est refusé, avec le message de la règle ; la bulle « i » liste les mentions dont dépend la déduction de la TVA. <a href="E5.5-mentions-et-refus.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.5-mentions-et-refus-clair-1280.webp" alt="Nouvelle facture d’achat · numéro et date de la facture du fournisseur exigés, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.5-mentions-et-refus-sombre-1280.webp" alt="Nouvelle facture d’achat · numéro et date de la facture du fournisseur exigés, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.5-mentions-et-refus-clair-390.webp" alt="Nouvelle facture d’achat · numéro et date de la facture du fournisseur exigés, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.5-mentions-et-refus-sombre-390.webp" alt="Nouvelle facture d’achat · numéro et date de la facture du fournisseur exigés, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E5.5-doublon-refuse">
+    <div class="ecran__tete"><h3>Nouvelle facture d’achat · doublon refusé</h3><span class="etiquette">Ajout</span><span class="fichier">E5.5-doublon-refuse</span></div>
+    <p>La même facture du fournisseur saisie deux fois dans l’établissement : le refus donne le numéro de la première ; aucun autre établissement n’est jamais nommé. <a href="E5.5-doublon-refuse.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.5-doublon-refuse-clair-1280.webp" alt="Nouvelle facture d’achat · doublon refusé, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.5-doublon-refuse-sombre-1280.webp" alt="Nouvelle facture d’achat · doublon refusé, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.5-doublon-refuse-clair-390.webp" alt="Nouvelle facture d’achat · doublon refusé, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.5-doublon-refuse-sombre-390.webp" alt="Nouvelle facture d’achat · doublon refusé, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E5.5-doublon-averti">
+    <div class="ecran__tete"><h3>Nouvelle facture d’achat · doublon probable, avertissement</h3><span class="etiquette">Ajout</span><span class="fichier">E5.5-doublon-averti</span></div>
+    <p>Un numéro qui ne diffère que par un tiret, une casse ou un espace : un avertissement, jamais un refus ; la facture s’enregistre en brouillon. <a href="E5.5-doublon-averti.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.5-doublon-averti-clair-1280.webp" alt="Nouvelle facture d’achat · doublon probable, avertissement, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.5-doublon-averti-sombre-1280.webp" alt="Nouvelle facture d’achat · doublon probable, avertissement, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.5-doublon-averti-clair-390.webp" alt="Nouvelle facture d’achat · doublon probable, avertissement, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.5-doublon-averti-sombre-390.webp" alt="Nouvelle facture d’achat · doublon probable, avertissement, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E5.5-totaux-par-taux">
+    <div class="ecran__tete"><h3>Nouvelle facture d’achat · totaux recopiés de la facture, dans la tolérance</h3><span class="etiquette">Ajout</span><span class="fichier">E5.5-totaux-par-taux</span></div>
+    <p>Les totaux par taux que PILIQI propose, à côté de ceux de la facture du fournisseur : 1 centime d’écart sur la TVA passe sans rien demander. <a href="E5.5-totaux-par-taux.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.5-totaux-par-taux-clair-1280.webp" alt="Nouvelle facture d’achat · totaux recopiés de la facture, dans la tolérance, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.5-totaux-par-taux-sombre-1280.webp" alt="Nouvelle facture d’achat · totaux recopiés de la facture, dans la tolérance, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.5-totaux-par-taux-clair-390.webp" alt="Nouvelle facture d’achat · totaux recopiés de la facture, dans la tolérance, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.5-totaux-par-taux-sombre-390.webp" alt="Nouvelle facture d’achat · totaux recopiés de la facture, dans la tolérance, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E5.5-totaux-tva-a-verifier">
+    <div class="ecran__tete"><h3>Nouvelle facture d’achat · écart au-delà des tolérances</h3><span class="etiquette">Ajout</span><span class="fichier">E5.5-totaux-tva-a-verifier</span></div>
+    <p>Une TVA de la facture éloignée du calcul de PILIQI : une confirmation est demandée, inscrite au journal d’audit ; le document porte ensuite la marque « TVA à vérifier », visible de tous ceux qui voient les achats. <a href="E5.5-totaux-tva-a-verifier.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.5-totaux-tva-a-verifier-clair-1280.webp" alt="Nouvelle facture d’achat · écart au-delà des tolérances, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.5-totaux-tva-a-verifier-sombre-1280.webp" alt="Nouvelle facture d’achat · écart au-delà des tolérances, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.5-totaux-tva-a-verifier-clair-390.webp" alt="Nouvelle facture d’achat · écart au-delà des tolérances, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.5-totaux-tva-a-verifier-sombre-390.webp" alt="Nouvelle facture d’achat · écart au-delà des tolérances, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E5.5-creer-produit">
+    <div class="ecran__tete"><h3>Nouvelle facture d’achat · créer un produit depuis une ligne</h3><span class="etiquette">Ajout</span><span class="fichier">E5.5-creer-produit</span></div>
+    <p>Un produit inconnu se crée depuis la ligne de la facture : nom, référence, code-barres, taux, et le prix de vente TTC que propose le barème, jamais sous le seuil de revente à perte ; il reste modifiable. <a href="E5.5-creer-produit.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.5-creer-produit-clair-1280.webp" alt="Nouvelle facture d’achat · créer un produit depuis une ligne, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.5-creer-produit-sombre-1280.webp" alt="Nouvelle facture d’achat · créer un produit depuis une ligne, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.5-creer-produit-clair-390.webp" alt="Nouvelle facture d’achat · créer un produit depuis une ligne, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.5-creer-produit-sombre-390.webp" alt="Nouvelle facture d’achat · créer un produit depuis une ligne, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E5.5-creer-produit-prix-impose">
+    <div class="ecran__tete"><h3>Nouvelle facture d’achat · produit à prix imposé</h3><span class="etiquette">Ajout</span><span class="fichier">E5.5-creer-produit-prix-impose</span></div>
+    <p>Un produit à prix imposé (un livre) : son prix de vente se saisit, le barème ne le propose pas. <a href="E5.5-creer-produit-prix-impose.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.5-creer-produit-prix-impose-clair-1280.webp" alt="Nouvelle facture d’achat · produit à prix imposé, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.5-creer-produit-prix-impose-sombre-1280.webp" alt="Nouvelle facture d’achat · produit à prix imposé, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.5-creer-produit-prix-impose-clair-390.webp" alt="Nouvelle facture d’achat · produit à prix imposé, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.5-creer-produit-prix-impose-sombre-390.webp" alt="Nouvelle facture d’achat · produit à prix imposé, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E5.5-code-barres">
+    <div class="ecran__tete"><h3>Nouvelle facture d’achat · produit retrouvé par son code-barres</h3><span class="etiquette">Ajout</span><span class="fichier">E5.5-code-barres</span></div>
+    <p>Le champ « Code-barres » à côté de « Ajouter un produit » : le code scanné retrouve la fiche, qui s’ajoute à la facture. <a href="E5.5-code-barres.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.5-code-barres-clair-1280.webp" alt="Nouvelle facture d’achat · produit retrouvé par son code-barres, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.5-code-barres-sombre-1280.webp" alt="Nouvelle facture d’achat · produit retrouvé par son code-barres, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.5-code-barres-clair-390.webp" alt="Nouvelle facture d’achat · produit retrouvé par son code-barres, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.5-code-barres-sombre-390.webp" alt="Nouvelle facture d’achat · produit retrouvé par son code-barres, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E5.5-escompte-franchise">
+    <div class="ecran__tete"><h3>Nouvelle facture d’achat · escompte déduit et société en franchise</h3><span class="etiquette">Ajout</span><span class="fichier">E5.5-escompte-franchise</span></div>
+    <p>L’escompte que la facture a déjà déduit se saisit en montant HT, avec sa bulle « i », et baisse le coût d’entrée ; en franchise en base, une phrase dit que la TVA entre dans le coût. <a href="E5.5-escompte-franchise.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.5-escompte-franchise-clair-1280.webp" alt="Nouvelle facture d’achat · escompte déduit et société en franchise, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.5-escompte-franchise-sombre-1280.webp" alt="Nouvelle facture d’achat · escompte déduit et société en franchise, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.5-escompte-franchise-clair-390.webp" alt="Nouvelle facture d’achat · escompte déduit et société en franchise, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.5-escompte-franchise-sombre-390.webp" alt="Nouvelle facture d’achat · escompte déduit et société en franchise, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E5.5-tva-a-la-main">
+    <div class="ecran__tete"><h3>Nouvelle facture d’achat · saisir la TVA à la main</h3><span class="etiquette">Ajout</span><span class="fichier">E5.5-tva-a-la-main</span></div>
+    <p>Une TVA autoliquidée que PILIQI ne sait pas calculer se saisit à la main, avec l’autorisation « Achats : saisir la TVA à la main » et un motif obligatoire, inscrit au journal d’audit. <a href="E5.5-tva-a-la-main.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.5-tva-a-la-main-clair-1280.webp" alt="Nouvelle facture d’achat · saisir la TVA à la main, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.5-tva-a-la-main-sombre-1280.webp" alt="Nouvelle facture d’achat · saisir la TVA à la main, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.5-tva-a-la-main-clair-390.webp" alt="Nouvelle facture d’achat · saisir la TVA à la main, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.5-tva-a-la-main-sombre-390.webp" alt="Nouvelle facture d’achat · saisir la TVA à la main, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E5.5-facture-a-recevoir">
+    <div class="ecran__tete"><h3>Nouvelle facture d’achat · facture à recevoir</h3><span class="etiquette">Ajout</span><span class="fichier">E5.5-facture-a-recevoir</span></div>
+    <p>La case « Facture à recevoir » : le numéro et la date deviennent ceux du bon de livraison, les prix sont ceux attendus ; la phrase grise dit que la TVA comptera à la réception de la facture. <a href="E5.5-facture-a-recevoir.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.5-facture-a-recevoir-clair-1280.webp" alt="Nouvelle facture d’achat · facture à recevoir, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.5-facture-a-recevoir-sombre-1280.webp" alt="Nouvelle facture d’achat · facture à recevoir, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.5-facture-a-recevoir-clair-390.webp" alt="Nouvelle facture d’achat · facture à recevoir, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.5-facture-a-recevoir-sombre-390.webp" alt="Nouvelle facture d’achat · facture à recevoir, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E5.6" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E5.6 · La fiche d’une facture d’achat — Identité figée, retours, frais rattachés, coût d’entrée, facture à recevoir et « Joindre la facture ».</h3>
+  <section class="ecran" id="E5.6-fiche-achat">
+    <div class="ecran__tete"><h3>Fiche d’une facture d’achat · identité figée, retours, modification grisée</h3><span class="etiquette">Ajout</span><span class="fichier">E5.6-fiche-achat</span></div>
+    <p>La fiche d’un achat avec ce qui lui manquait : la nature, la date de livraison, la monnaie, l’identité figée du fournisseur, le coût d’entrée de chaque ligne, ce qui en a été retourné (en orange), « Rattacher des frais » et « Modifier » grisé avec sa raison. <a href="E5.6-fiche-achat.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.6-fiche-achat-clair-1280.webp" alt="Fiche d’une facture d’achat · identité figée, retours, modification grisée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.6-fiche-achat-sombre-1280.webp" alt="Fiche d’une facture d’achat · identité figée, retours, modification grisée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.6-fiche-achat-clair-390.webp" alt="Fiche d’une facture d’achat · identité figée, retours, modification grisée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.6-fiche-achat-sombre-390.webp" alt="Fiche d’une facture d’achat · identité figée, retours, modification grisée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E5.6-fiche-achat-frais">
+    <div class="ecran__tete"><h3>Fiche d’une facture d’achat · frais rattachés et coût d’entrée</h3><span class="etiquette">Ajout</span><span class="fichier">E5.6-fiche-achat-frais</span></div>
+    <p>Une facture d’achat avec une facture de frais rattachée : sa section, la part de chaque ligne et le coût d’entrée qui en résulte, au dix-millième d’euro ; la puce « TVA à vérifier ». <a href="E5.6-fiche-achat-frais.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.6-fiche-achat-frais-clair-1280.webp" alt="Fiche d’une facture d’achat · frais rattachés et coût d’entrée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.6-fiche-achat-frais-sombre-1280.webp" alt="Fiche d’une facture d’achat · frais rattachés et coût d’entrée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.6-fiche-achat-frais-clair-390.webp" alt="Fiche d’une facture d’achat · frais rattachés et coût d’entrée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.6-fiche-achat-frais-sombre-390.webp" alt="Fiche d’une facture d’achat · frais rattachés et coût d’entrée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E5.6-fiche-achat-a-recevoir">
+    <div class="ecran__tete"><h3>Fiche d’une facture d’achat · facture à recevoir</h3><span class="etiquette">Ajout</span><span class="fichier">E5.6-fiche-achat-a-recevoir</span></div>
+    <p>Un achat reçu avant sa facture : la fiche dit que la TVA ne compte pas encore et propose « Joindre la facture ». <a href="E5.6-fiche-achat-a-recevoir.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.6-fiche-achat-a-recevoir-clair-1280.webp" alt="Fiche d’une facture d’achat · facture à recevoir, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.6-fiche-achat-a-recevoir-sombre-1280.webp" alt="Fiche d’une facture d’achat · facture à recevoir, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.6-fiche-achat-a-recevoir-clair-390.webp" alt="Fiche d’une facture d’achat · facture à recevoir, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.6-fiche-achat-a-recevoir-sombre-390.webp" alt="Fiche d’une facture d’achat · facture à recevoir, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E5.6-joindre-la-facture">
+    <div class="ecran__tete"><h3>Joindre la facture d’un achat reçu avant elle</h3><span class="etiquette">Ajout</span><span class="fichier">E5.6-joindre-la-facture</span></div>
+    <p>La fenêtre « Joindre la facture » : numéro, date, pièce et montants de la facture reçue ; la TVA compte au mois de sa date, ou au mois en cours s’il est déjà déclaré. <a href="E5.6-joindre-la-facture.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.6-joindre-la-facture-clair-1280.webp" alt="Joindre la facture d’un achat reçu avant elle, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.6-joindre-la-facture-sombre-1280.webp" alt="Joindre la facture d’un achat reçu avant elle, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.6-joindre-la-facture-clair-390.webp" alt="Joindre la facture d’un achat reçu avant elle, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.6-joindre-la-facture-sombre-390.webp" alt="Joindre la facture d’un achat reçu avant elle, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E5.7" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E5.7 · Avoirs fournisseur — Liste (nouvel avoir, note à recevoir, sans retour) et fiche d’un avoir.</h3>
+  <section class="ecran" id="E5.7-liste-avoirs-fournisseur">
+    <div class="ecran__tete"><h3>Avoirs fournisseur · nouvel avoir, note à recevoir, dates, sans retour</h3><span class="etiquette">Ajout</span><span class="fichier">E5.7-liste-avoirs-fournisseur</span></div>
+    <p>La liste « Avoirs fournisseur » avec « Nouvel avoir fournisseur », la tuile et le filtre « Note d’avoir à recevoir », les dates du retour et de la note sous chaque numéro, et la puce « Sans retour ». <a href="E5.7-liste-avoirs-fournisseur.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.7-liste-avoirs-fournisseur-clair-1280.webp" alt="Avoirs fournisseur · nouvel avoir, note à recevoir, dates, sans retour, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.7-liste-avoirs-fournisseur-sombre-1280.webp" alt="Avoirs fournisseur · nouvel avoir, note à recevoir, dates, sans retour, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.7-liste-avoirs-fournisseur-clair-390.webp" alt="Avoirs fournisseur · nouvel avoir, note à recevoir, dates, sans retour, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.7-liste-avoirs-fournisseur-sombre-390.webp" alt="Avoirs fournisseur · nouvel avoir, note à recevoir, dates, sans retour, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E5.7-fiche-avoir-a-recevoir">
+    <div class="ecran__tete"><h3>Fiche d’un avoir fournisseur · note d’avoir à recevoir</h3><span class="etiquette">Ajout</span><span class="fichier">E5.7-fiche-avoir-a-recevoir</span></div>
+    <p>La fiche d’un avoir dont la note n’est pas arrivée : « À recevoir » à la place du numéro et le geste « Noter la note d’avoir ». <a href="E5.7-fiche-avoir-a-recevoir.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.7-fiche-avoir-a-recevoir-clair-1280.webp" alt="Fiche d’un avoir fournisseur · note d’avoir à recevoir, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.7-fiche-avoir-a-recevoir-sombre-1280.webp" alt="Fiche d’un avoir fournisseur · note d’avoir à recevoir, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.7-fiche-avoir-a-recevoir-clair-390.webp" alt="Fiche d’un avoir fournisseur · note d’avoir à recevoir, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.7-fiche-avoir-a-recevoir-sombre-390.webp" alt="Fiche d’un avoir fournisseur · note d’avoir à recevoir, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E5.8" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E5.8 · Inventaire d’ouverture (liste et fiche) — Date du comptage et produits liés.</h3>
+  <section class="ecran" id="E5.8-liste-inventaires">
+    <div class="ecran__tete"><h3>Inventaire d’ouverture · date du comptage</h3><span class="etiquette">Ajout</span><span class="fichier">E5.8-liste-inventaires</span></div>
+    <p>La liste des inventaires avec la colonne « Date du comptage » : le jour où le stock a été compté, qui peut précéder la validation. <a href="E5.8-liste-inventaires.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.8-liste-inventaires-clair-1280.webp" alt="Inventaire d’ouverture · date du comptage, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.8-liste-inventaires-sombre-1280.webp" alt="Inventaire d’ouverture · date du comptage, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.8-liste-inventaires-clair-390.webp" alt="Inventaire d’ouverture · date du comptage, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.8-liste-inventaires-sombre-390.webp" alt="Inventaire d’ouverture · date du comptage, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E5.8-fiche-inventaire">
+    <div class="ecran__tete"><h3>Fiche d’un inventaire · produits liés et date du comptage</h3><span class="etiquette">Ajout</span><span class="fichier">E5.8-fiche-inventaire</span></div>
+    <p>La fiche d’un inventaire avec la date du comptage et, sur chaque ligne, le produit en lien vers sa fiche. <a href="E5.8-fiche-inventaire.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.8-fiche-inventaire-clair-1280.webp" alt="Fiche d’un inventaire · produits liés et date du comptage, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.8-fiche-inventaire-sombre-1280.webp" alt="Fiche d’un inventaire · produits liés et date du comptage, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.8-fiche-inventaire-clair-390.webp" alt="Fiche d’un inventaire · produits liés et date du comptage, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.8-fiche-inventaire-sombre-390.webp" alt="Fiche d’un inventaire · produits liés et date du comptage, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E5.9" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E5.9 · Prix de vente — Seuil de revente à perte, coefficient des denrées, arrondi au-dessus du seuil, lecture seule.</h3>
+  <section class="ecran" id="E5.9-prix-de-vente">
+    <div class="ecran__tete"><h3>Prix de vente · seuil de revente à perte et coefficient des denrées</h3><span class="etiquette">Ajout</span><span class="fichier">E5.9-prix-de-vente</span></div>
+    <p>Le barème avec, dans « Essai », le seuil de revente à perte du prix d’achat essayé et le coefficient des denrées alimentaires, lu seulement. <a href="E5.9-prix-de-vente.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.9-prix-de-vente-clair-1280.webp" alt="Prix de vente · seuil de revente à perte et coefficient des denrées, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.9-prix-de-vente-sombre-1280.webp" alt="Prix de vente · seuil de revente à perte et coefficient des denrées, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.9-prix-de-vente-clair-390.webp" alt="Prix de vente · seuil de revente à perte et coefficient des denrées, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.9-prix-de-vente-sombre-390.webp" alt="Prix de vente · seuil de revente à perte et coefficient des denrées, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E5.9-prix-de-vente-lecture-seule">
+    <div class="ecran__tete"><h3>Prix de vente · compte sans l’autorisation de régler</h3><span class="etiquette">Ajout</span><span class="fichier">E5.9-prix-de-vente-lecture-seule</span></div>
+    <p>Un compte sans « Prix de vente : régler » consulte le barème : champs et bouton grisés, une phrase dit pourquoi. <a href="E5.9-prix-de-vente-lecture-seule.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.9-prix-de-vente-lecture-seule-clair-1280.webp" alt="Prix de vente · compte sans l’autorisation de régler, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.9-prix-de-vente-lecture-seule-sombre-1280.webp" alt="Prix de vente · compte sans l’autorisation de régler, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.9-prix-de-vente-lecture-seule-clair-390.webp" alt="Prix de vente · compte sans l’autorisation de régler, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.9-prix-de-vente-lecture-seule-sombre-390.webp" alt="Prix de vente · compte sans l’autorisation de régler, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E5.9-essai-arrondi-au-dessus">
+    <div class="ecran__tete"><h3>Prix de vente · l’essai arrondit au-dessus du seuil</h3><span class="etiquette">Ajout</span><span class="fichier">E5.9-essai-arrondi-au-dessus</span></div>
+    <p>Un bénéfice nul : le prix exact, 22,49964 €, s’arrondirait à 22 €, sous le seuil de 22,50 € ; le barème passe à 23 € et le dit dans « Essai ». <a href="E5.9-essai-arrondi-au-dessus.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.9-essai-arrondi-au-dessus-clair-1280.webp" alt="Prix de vente · l’essai arrondit au-dessus du seuil, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.9-essai-arrondi-au-dessus-sombre-1280.webp" alt="Prix de vente · l’essai arrondit au-dessus du seuil, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.9-essai-arrondi-au-dessus-clair-390.webp" alt="Prix de vente · l’essai arrondit au-dessus du seuil, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.9-essai-arrondi-au-dessus-sombre-390.webp" alt="Prix de vente · l’essai arrondit au-dessus du seuil, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E5.10" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E5.10 · Caisse — Contributions comprises, vente sans stock, remise sous le prix d’achat.</h3>
+  <section class="ecran" id="E5.10-caisse-contributions-et-avertissements">
+    <div class="ecran__tete"><h3>Caisse · contributions comprises, vente sans stock, remise sous le prix d’achat</h3><span class="etiquette">Ajout</span><span class="fichier">E5.10-caisse-contributions-et-avertissements</span></div>
+    <p>Une vente avec trois lignes : « dont éco-contribution » et « dont copie privée » sous la ligne (comprises dans le prix, jamais réduites par une remise), l’avertissement de vente sans stock et celui d’une remise sous le prix d’achat. <a href="E5.10-caisse-contributions-et-avertissements.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.10-caisse-contributions-et-avertissements-clair-1280.webp" alt="Caisse · contributions comprises, vente sans stock, remise sous le prix d’achat, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.10-caisse-contributions-et-avertissements-sombre-1280.webp" alt="Caisse · contributions comprises, vente sans stock, remise sous le prix d’achat, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.10-caisse-contributions-et-avertissements-clair-390.webp" alt="Caisse · contributions comprises, vente sans stock, remise sous le prix d’achat, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.10-caisse-contributions-et-avertissements-sombre-390.webp" alt="Caisse · contributions comprises, vente sans stock, remise sous le prix d’achat, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E5.11" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E5.11 · Tableau de bord de l’établissement — Stock à surveiller, valeur du stock, récapitulatif des alertes.</h3>
+  <section class="ecran" id="E5.11-tableau-de-bord-stock-a-surveiller">
+    <div class="ecran__tete"><h3>Tableau de bord · stock à surveiller et valeur du stock</h3><span class="etiquette">Ajout</span><span class="fichier">E5.11-tableau-de-bord-stock-a-surveiller</span></div>
+    <p>Le tableau de bord d’un établissement avec « Stock à surveiller » (les produits sous leur seuil ou négatifs), la valeur du stock lue dans les totaux gardés, et la phrase du récapitulatif quotidien des alertes. <a href="E5.11-tableau-de-bord-stock-a-surveiller.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.11-tableau-de-bord-stock-a-surveiller-clair-1280.webp" alt="Tableau de bord · stock à surveiller et valeur du stock, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.11-tableau-de-bord-stock-a-surveiller-sombre-1280.webp" alt="Tableau de bord · stock à surveiller et valeur du stock, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.11-tableau-de-bord-stock-a-surveiller-clair-390.webp" alt="Tableau de bord · stock à surveiller et valeur du stock, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.11-tableau-de-bord-stock-a-surveiller-sombre-390.webp" alt="Tableau de bord · stock à surveiller et valeur du stock, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E5.12" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E5.12 · Télécharger les documents — État du stock à une date, pièces originales des fournisseurs.</h3>
+  <section class="ecran" id="E5.12-telecharger-etat-du-stock">
+    <div class="ecran__tete"><h3>Télécharger les documents · état du stock à une date</h3><span class="etiquette">Ajout</span><span class="fichier">E5.12-telecharger-etat-du-stock</span></div>
+    <p>Une section « État du stock à une date » : un jour passé ou le jour même, un téléchargement en PDF ou en CSV ; aucun document n’est créé pour autant. <a href="E5.12-telecharger-etat-du-stock.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.12-telecharger-etat-du-stock-clair-1280.webp" alt="Télécharger les documents · état du stock à une date, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.12-telecharger-etat-du-stock-sombre-1280.webp" alt="Télécharger les documents · état du stock à une date, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.12-telecharger-etat-du-stock-clair-390.webp" alt="Télécharger les documents · état du stock à une date, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.12-telecharger-etat-du-stock-sombre-390.webp" alt="Télécharger les documents · état du stock à une date, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E5.12-telecharger-pieces-originales">
+    <div class="ecran__tete"><h3>Télécharger les documents · pièces originales des fournisseurs</h3><span class="etiquette">Ajout</span><span class="fichier">E5.12-telecharger-pieces-originales</span></div>
+    <p>Dans « Format et téléchargement » de la société, la case « Joindre les pièces originales des fournisseurs », pour le propriétaire seul. <a href="E5.12-telecharger-pieces-originales.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.12-telecharger-pieces-originales-clair-1280.webp" alt="Télécharger les documents · pièces originales des fournisseurs, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.12-telecharger-pieces-originales-sombre-1280.webp" alt="Télécharger les documents · pièces originales des fournisseurs, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.12-telecharger-pieces-originales-clair-390.webp" alt="Télécharger les documents · pièces originales des fournisseurs, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.12-telecharger-pieces-originales-sombre-390.webp" alt="Télécharger les documents · pièces originales des fournisseurs, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E5.13" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E5.13 · Achats et dépenses de la société — Factures d’achat de marchandises et lien « Achats à vérifier ».</h3>
+  <section class="ecran" id="E5.13-achats-et-depenses-factures-d-achat">
+    <div class="ecran__tete"><h3>Achats et dépenses · factures d’achat de marchandises et « Achats à vérifier »</h3><span class="etiquette">Ajout</span><span class="fichier">E5.13-achats-et-depenses-factures-d-achat</span></div>
+    <p>La liste des achats de la société avec les factures d’achat de marchandises validées, leur origine « Facture d’achat » et le nom de leur établissement, chacune menant à l’achat dans son établissement, et le lien vers « Achats à vérifier ». <a href="E5.13-achats-et-depenses-factures-d-achat.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.13-achats-et-depenses-factures-d-achat-clair-1280.webp" alt="Achats et dépenses · factures d’achat de marchandises et « Achats à vérifier », mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.13-achats-et-depenses-factures-d-achat-sombre-1280.webp" alt="Achats et dépenses · factures d’achat de marchandises et « Achats à vérifier », mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.13-achats-et-depenses-factures-d-achat-clair-390.webp" alt="Achats et dépenses · factures d’achat de marchandises et « Achats à vérifier », mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.13-achats-et-depenses-factures-d-achat-sombre-390.webp" alt="Achats et dépenses · factures d’achat de marchandises et « Achats à vérifier », mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E5.14" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E5.14 · Stock et occasions de la société — Valeur du stock par établissement.</h3>
+  <section class="ecran" id="E5.14-stock-et-occasions-valeur-du-stock">
+    <div class="ecran__tete"><h3>Stock et occasions · valeur du stock par établissement</h3><span class="etiquette">Ajout</span><span class="fichier">E5.14-stock-et-occasions-valeur-du-stock</span></div>
+    <p>La page « Stock et occasions » de la société avec la valeur du stock des marchandises de chaque établissement de la portée du compte, lue dans les totaux gardés, et le lien « État du stock à une date ». <a href="E5.14-stock-et-occasions-valeur-du-stock.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E5.14-stock-et-occasions-valeur-du-stock-clair-1280.webp" alt="Stock et occasions · valeur du stock par établissement, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.14-stock-et-occasions-valeur-du-stock-sombre-1280.webp" alt="Stock et occasions · valeur du stock par établissement, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E5.14-stock-et-occasions-valeur-du-stock-clair-390.webp" alt="Stock et occasions · valeur du stock par établissement, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E5.14-stock-et-occasions-valeur-du-stock-sombre-390.webp" alt="Stock et occasions · valeur du stock par établissement, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+<h2 class="groupe">Corrections proposées</h2>
+  <p class="groupe__chapeau">Page existante gardée telle quelle ; seule la partie à corriger est encadrée, et une phrase dit ce qui change.</p>
+  <h3 id="sec-F5.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F5.1</h3>
+  <section class="ecran" id="F5.1-liste-nouvel-article-fabrique">
+    <div class="ecran__tete"><h3>Produits · « Nouvel article fabriqué » à la place de « Nouveau produit »</h3><span class="etiquette">Correction proposée</span><span class="fichier">F5.1-liste-nouvel-article-fabrique</span></div>
+    <p>Le bouton de la liste des produits. <a href="F5.1-liste-nouvel-article-fabrique.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F5.1-liste-nouvel-article-fabrique-clair-1280.webp" alt="Produits · « Nouvel article fabriqué » à la place de « Nouveau produit », mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F5.1-liste-nouvel-article-fabrique-sombre-1280.webp" alt="Produits · « Nouvel article fabriqué » à la place de « Nouveau produit », mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F5.1-liste-nouvel-article-fabrique-clair-390.webp" alt="Produits · « Nouvel article fabriqué » à la place de « Nouveau produit », mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F5.1-liste-nouvel-article-fabrique-sombre-390.webp" alt="Produits · « Nouvel article fabriqué » à la place de « Nouveau produit », mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="F5.1-modification-sans-suivi-de-stock">
+    <div class="ecran__tete"><h3>Modifier un produit · plus de « Suivre le stock » à la main</h3><span class="etiquette">Correction proposée</span><span class="fichier">F5.1-modification-sans-suivi-de-stock</span></div>
+    <p>La section « Stock » de la fiche en modification. <a href="F5.1-modification-sans-suivi-de-stock.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F5.1-modification-sans-suivi-de-stock-clair-1280.webp" alt="Modifier un produit · plus de « Suivre le stock » à la main, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F5.1-modification-sans-suivi-de-stock-sombre-1280.webp" alt="Modifier un produit · plus de « Suivre le stock » à la main, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F5.1-modification-sans-suivi-de-stock-clair-390.webp" alt="Modifier un produit · plus de « Suivre le stock » à la main, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F5.1-modification-sans-suivi-de-stock-sombre-390.webp" alt="Modifier un produit · plus de « Suivre le stock » à la main, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F5.2" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F5.2</h3>
+  <section class="ecran" id="F5.2-fournisseur-en-lecture-seule">
+    <div class="ecran__tete"><h3>Modifier un produit · fournisseur en lecture seule</h3><span class="etiquette">Correction proposée</span><span class="fichier">F5.2-fournisseur-en-lecture-seule</span></div>
+    <p>Le champ « Fournisseur » de la fiche en modification. <a href="F5.2-fournisseur-en-lecture-seule.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F5.2-fournisseur-en-lecture-seule-clair-1280.webp" alt="Modifier un produit · fournisseur en lecture seule, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F5.2-fournisseur-en-lecture-seule-sombre-1280.webp" alt="Modifier un produit · fournisseur en lecture seule, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F5.2-fournisseur-en-lecture-seule-clair-390.webp" alt="Modifier un produit · fournisseur en lecture seule, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F5.2-fournisseur-en-lecture-seule-sombre-390.webp" alt="Modifier un produit · fournisseur en lecture seule, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F5.4" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F5.4</h3>
+  <section class="ecran" id="F5.4-code-barres-avertissement">
+    <div class="ecran__tete"><h3>Modifier un produit · code-barres déjà pris, avertissement</h3><span class="etiquette">Correction proposée</span><span class="fichier">F5.4-code-barres-avertissement</span></div>
+    <p>Le champ « Code-barres » de la fiche. <a href="F5.4-code-barres-avertissement.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F5.4-code-barres-avertissement-clair-1280.webp" alt="Modifier un produit · code-barres déjà pris, avertissement, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F5.4-code-barres-avertissement-sombre-1280.webp" alt="Modifier un produit · code-barres déjà pris, avertissement, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F5.4-code-barres-avertissement-clair-390.webp" alt="Modifier un produit · code-barres déjà pris, avertissement, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F5.4-code-barres-avertissement-sombre-390.webp" alt="Modifier un produit · code-barres déjà pris, avertissement, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F5.6" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F5.6</h3>
+  <section class="ecran" id="F5.6-formules-d-arrondi">
+    <div class="ecran__tete"><h3>Prix de vente · les trois formules d’arrondi de la règle</h3><span class="etiquette">Correction proposée</span><span class="fichier">F5.6-formules-d-arrondi</span></div>
+    <p>Le choix « Formule d’arrondi » du barème. <a href="F5.6-formules-d-arrondi.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F5.6-formules-d-arrondi-clair-1280.webp" alt="Prix de vente · les trois formules d’arrondi de la règle, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F5.6-formules-d-arrondi-sombre-1280.webp" alt="Prix de vente · les trois formules d’arrondi de la règle, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F5.6-formules-d-arrondi-clair-390.webp" alt="Prix de vente · les trois formules d’arrondi de la règle, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F5.6-formules-d-arrondi-sombre-390.webp" alt="Prix de vente · les trois formules d’arrondi de la règle, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F5.7" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F5.7</h3>
+  <section class="ecran" id="F5.7-tva-par-taux">
+    <div class="ecran__tete"><h3>Nouvelle facture d’achat · TVA par taux et tolérances</h3><span class="etiquette">Correction proposée</span><span class="fichier">F5.7-tva-par-taux</span></div>
+    <p>Le total et la TVA de la saisie d’une facture d’achat. <a href="F5.7-tva-par-taux.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F5.7-tva-par-taux-clair-1280.webp" alt="Nouvelle facture d’achat · TVA par taux et tolérances, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F5.7-tva-par-taux-sombre-1280.webp" alt="Nouvelle facture d’achat · TVA par taux et tolérances, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F5.7-tva-par-taux-clair-390.webp" alt="Nouvelle facture d’achat · TVA par taux et tolérances, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F5.7-tva-par-taux-sombre-390.webp" alt="Nouvelle facture d’achat · TVA par taux et tolérances, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F5.8" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F5.8</h3>
+  <section class="ecran" id="F5.8-avoir-numero-facultatif">
+    <div class="ecran__tete"><h3>Nouvel avoir fournisseur · numéro de la note facultatif</h3><span class="etiquette">Correction proposée</span><span class="fichier">F5.8-avoir-numero-facultatif</span></div>
+    <p>Le numéro de l’avoir du fournisseur, dans la fenêtre de l’avoir. <a href="F5.8-avoir-numero-facultatif.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F5.8-avoir-numero-facultatif-clair-1280.webp" alt="Nouvel avoir fournisseur · numéro de la note facultatif, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F5.8-avoir-numero-facultatif-sombre-1280.webp" alt="Nouvel avoir fournisseur · numéro de la note facultatif, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F5.8-avoir-numero-facultatif-clair-390.webp" alt="Nouvel avoir fournisseur · numéro de la note facultatif, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F5.8-avoir-numero-facultatif-sombre-390.webp" alt="Nouvel avoir fournisseur · numéro de la note facultatif, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F5.9" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F5.9</h3>
+  <section class="ecran" id="F5.9-mouvements-grand-livre">
+    <div class="ecran__tete"><h3>Fiche d’un produit · mouvements lus au grand livre, 50 par page</h3><span class="etiquette">Correction proposée</span><span class="fichier">F5.9-mouvements-grand-livre</span></div>
+    <p>La liste des mouvements de stock de la fiche d’un produit. <a href="F5.9-mouvements-grand-livre.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F5.9-mouvements-grand-livre-clair-1280.webp" alt="Fiche d’un produit · mouvements lus au grand livre, 50 par page, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F5.9-mouvements-grand-livre-sombre-1280.webp" alt="Fiche d’un produit · mouvements lus au grand livre, 50 par page, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F5.9-mouvements-grand-livre-clair-390.webp" alt="Fiche d’un produit · mouvements lus au grand livre, 50 par page, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F5.9-mouvements-grand-livre-sombre-390.webp" alt="Fiche d’un produit · mouvements lus au grand livre, 50 par page, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F5.10" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F5.10</h3>
+  <section class="ecran" id="F5.10-bouton-nouvel-avoir-fournisseur">
+    <div class="ecran__tete"><h3>Avoirs fournisseur · le bouton « Nouvel avoir fournisseur »</h3><span class="etiquette">Correction proposée</span><span class="fichier">F5.10-bouton-nouvel-avoir-fournisseur</span></div>
+    <p>L’en-tête de la liste des avoirs fournisseur. <a href="F5.10-bouton-nouvel-avoir-fournisseur.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F5.10-bouton-nouvel-avoir-fournisseur-clair-1280.webp" alt="Avoirs fournisseur · le bouton « Nouvel avoir fournisseur », mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F5.10-bouton-nouvel-avoir-fournisseur-sombre-1280.webp" alt="Avoirs fournisseur · le bouton « Nouvel avoir fournisseur », mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F5.10-bouton-nouvel-avoir-fournisseur-clair-390.webp" alt="Avoirs fournisseur · le bouton « Nouvel avoir fournisseur », mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F5.10-bouton-nouvel-avoir-fournisseur-sombre-390.webp" alt="Avoirs fournisseur · le bouton « Nouvel avoir fournisseur », mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F5.11" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F5.11</h3>
+  <section class="ecran" id="F5.11-inventaire-bouton-actif">
+    <div class="ecran__tete"><h3>Inventaire d’ouverture · bouton actif jusqu’à la première vente</h3><span class="etiquette">Correction proposée</span><span class="fichier">F5.11-inventaire-bouton-actif</span></div>
+    <p>Le bouton « Nouvel inventaire d’ouverture » de la liste. <a href="F5.11-inventaire-bouton-actif.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F5.11-inventaire-bouton-actif-clair-1280.webp" alt="Inventaire d’ouverture · bouton actif jusqu’à la première vente, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F5.11-inventaire-bouton-actif-sombre-1280.webp" alt="Inventaire d’ouverture · bouton actif jusqu’à la première vente, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F5.11-inventaire-bouton-actif-clair-390.webp" alt="Inventaire d’ouverture · bouton actif jusqu’à la première vente, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F5.11-inventaire-bouton-actif-sombre-390.webp" alt="Inventaire d’ouverture · bouton actif jusqu’à la première vente, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F5.13" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F5.13</h3>
+  <section class="ecran" id="F5.13-stock-actuel-fiche">
+    <div class="ecran__tete"><h3>Modifier un produit · ce qui fait bouger le stock</h3><span class="etiquette">Correction proposée</span><span class="fichier">F5.13-stock-actuel-fiche</span></div>
+    <p>L’aide sous « Stock actuel » de la fiche en modification. <a href="F5.13-stock-actuel-fiche.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F5.13-stock-actuel-fiche-clair-1280.webp" alt="Modifier un produit · ce qui fait bouger le stock, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F5.13-stock-actuel-fiche-sombre-1280.webp" alt="Modifier un produit · ce qui fait bouger le stock, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F5.13-stock-actuel-fiche-clair-390.webp" alt="Modifier un produit · ce qui fait bouger le stock, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F5.13-stock-actuel-fiche-sombre-390.webp" alt="Modifier un produit · ce qui fait bouger le stock, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="F5.13-bandeau-inventaire">
+    <div class="ecran__tete"><h3>Inventaire d’ouverture · ce qui fait bouger le stock</h3><span class="etiquette">Correction proposée</span><span class="fichier">F5.13-bandeau-inventaire</span></div>
+    <p>Le bandeau de la liste des inventaires. <a href="F5.13-bandeau-inventaire.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F5.13-bandeau-inventaire-clair-1280.webp" alt="Inventaire d’ouverture · ce qui fait bouger le stock, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F5.13-bandeau-inventaire-sombre-1280.webp" alt="Inventaire d’ouverture · ce qui fait bouger le stock, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F5.13-bandeau-inventaire-clair-390.webp" alt="Inventaire d’ouverture · ce qui fait bouger le stock, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F5.13-bandeau-inventaire-sombre-390.webp" alt="Inventaire d’ouverture · ce qui fait bouger le stock, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F5.17" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F5.17</h3>
+  <section class="ecran" id="F5.17-escompte-cout-d-entree">
+    <div class="ecran__tete"><h3>Nouvelle facture d’achat · l’escompte baisse le coût d’entrée</h3><span class="etiquette">Correction proposée</span><span class="fichier">F5.17-escompte-cout-d-entree</span></div>
+    <p>Le champ « Escompte obtenu » de la saisie d’une facture d’achat. <a href="F5.17-escompte-cout-d-entree.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F5.17-escompte-cout-d-entree-clair-1280.webp" alt="Nouvelle facture d’achat · l’escompte baisse le coût d’entrée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F5.17-escompte-cout-d-entree-sombre-1280.webp" alt="Nouvelle facture d’achat · l’escompte baisse le coût d’entrée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F5.17-escompte-cout-d-entree-clair-390.webp" alt="Nouvelle facture d’achat · l’escompte baisse le coût d’entrée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F5.17-escompte-cout-d-entree-sombre-390.webp" alt="Nouvelle facture d’achat · l’escompte baisse le coût d’entrée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F5.18" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F5.18</h3>
+  <section class="ecran" id="F5.18-brouillon-chez-un-grossiste">
+    <div class="ecran__tete"><h3>Factures d’achat · un brouillon chez un grossiste</h3><span class="etiquette">Correction proposée</span><span class="fichier">F5.18-brouillon-chez-un-grossiste</span></div>
+    <p>Le fournisseur du brouillon de la liste des factures d’achat. <a href="F5.18-brouillon-chez-un-grossiste.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F5.18-brouillon-chez-un-grossiste-clair-1280.webp" alt="Factures d’achat · un brouillon chez un grossiste, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F5.18-brouillon-chez-un-grossiste-sombre-1280.webp" alt="Factures d’achat · un brouillon chez un grossiste, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F5.18-brouillon-chez-un-grossiste-clair-390.webp" alt="Factures d’achat · un brouillon chez un grossiste, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F5.18-brouillon-chez-un-grossiste-sombre-390.webp" alt="Factures d’achat · un brouillon chez un grossiste, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F5.19" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F5.19</h3>
+  <section class="ecran" id="F5.19-numero-d-inventaire">
+    <div class="ecran__tete"><h3>Inventaire d’ouverture · numéro sur six chiffres</h3><span class="etiquette">Correction proposée</span><span class="fichier">F5.19-numero-d-inventaire</span></div>
+    <p>Le numéro de l’inventaire dans la liste. <a href="F5.19-numero-d-inventaire.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F5.19-numero-d-inventaire-clair-1280.webp" alt="Inventaire d’ouverture · numéro sur six chiffres, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F5.19-numero-d-inventaire-sombre-1280.webp" alt="Inventaire d’ouverture · numéro sur six chiffres, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F5.19-numero-d-inventaire-clair-390.webp" alt="Inventaire d’ouverture · numéro sur six chiffres, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F5.19-numero-d-inventaire-sombre-390.webp" alt="Inventaire d’ouverture · numéro sur six chiffres, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F5.20" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F5.20</h3>
+  <section class="ecran" id="F5.20-liste-vide-des-produits">
+    <div class="ecran__tete"><h3>Produits · le message de la liste vide</h3><span class="etiquette">Correction proposée</span><span class="fichier">F5.20-liste-vide-des-produits</span></div>
+    <p>Le message d’une liste de produits sans produit. <a href="F5.20-liste-vide-des-produits.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F5.20-liste-vide-des-produits-clair-1280.webp" alt="Produits · le message de la liste vide, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F5.20-liste-vide-des-produits-sombre-1280.webp" alt="Produits · le message de la liste vide, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F5.20-liste-vide-des-produits-clair-390.webp" alt="Produits · le message de la liste vide, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F5.20-liste-vide-des-produits-sombre-390.webp" alt="Produits · le message de la liste vide, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+</main>
+</body>
+</html>

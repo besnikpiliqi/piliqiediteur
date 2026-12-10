@@ -3026,6 +3026,43 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 09/12/2026 (analyse des écrans existants de la partie 2, D9 de `etudes/partie-02.md`). Maquette à mettre à jour : « Vérification du cabinet » (211). Réponse en attente.
 
+## R40 · Caisse sécurisée : les cas où la loi ne l'exige pas, et la restitution des données
+
+**Question.** `caisse-et-clotures.md` disait que « la loi dispense » la société dont les « clients paient tous par un établissement de crédit ». Est-ce exact ? Les autres cas où la caisse sécurisée n'est pas exigée sont-ils tous listés ?
+
+**Décision de Claude.**
+- La décision du 08/12/2026 ne change pas : tout établissement a la caisse sécurisée, ses clôtures et son ticket Z.
+- Les cas où elle n'est pas exigée se disent exactement :
+  - dispense de la loi : franchise en base, remboursement forfaitaire agricole, opérations toutes exonérées ;
+  - hors du champ : société qui facture toutes ses ventes à des professionnels ;
+  - tolérance du BOFiP, pas de la loi : société dont tous les paiements de toutes les ventes passent directement par un établissement de crédit ; elle tombe au premier paiement reçu autrement, quelle que soit sa part ;
+  - TVA non applicable : établissement de Guyane, de Mayotte, de Saint-Martin, de Saint-Barthélemy ou de Saint-Pierre-et-Miquelon.
+- Ces cas s'apprécient pour la société entière (« toutes ses ventes »), sauf ceux du territoire, qui valent par établissement.
+- La clôture d'un établissement de Guyane ou de Mayotte n'a pas d'aperçu de l'e-reporting, comme celle des trois collectivités : ces établissements ne transmettent rien (`territoires-et-ventes-hors-de-france.md`).
+- Les données archivées de la caisse se restituent dans le format des normes de l'administration, dès leur publication.
+- L'attestation et les aides citent l'art. 286 du CGI dans sa rédaction issue aussi de la loi n° 2026-534 du 25/06/2026.
+
+**Pourquoi**
+
+- CGI, art. 286, II, 2 : « Les assujettis bénéficiant d'une franchise de taxe mentionnée aux articles 293 B et 293 B bis, ceux placés sous le régime du remboursement forfaitaire prévu aux articles 298 quater et 298 quinquies et ceux effectuant exclusivement des opérations ou des prestations exonérées de taxe sur la valeur ajoutée sont dispensés de l'obligation mentionnée au 3° bis du I. »
+- CGI, art. 286, I, 3° bis : l'obligation ne vise que les opérations « ne donnant pas lieu à facturation conformément à l'article 289 ». BOI-TVA-DECLA-30-10-30-20260325, § 10 : « les assujettis qui réalisent l'intégralité de leur chiffre d'affaires avec un ou des professionnels sont exclus du dispositif ».
+- BOI-TVA-DECLA-30-10-30-20260325, § 35 : « Par mesure de tempérament, est dispensé […] l'assujetti qui recourt, pour tous les paiements reçus en contrepartie de toutes ses ventes ou prestations de services, à l'intermédiation directe d'un établissement de crédit » ; § 37 : elle ne s'applique pas « dès lors qu'une partie des ventes ou prestations est payée par un autre moyen, quelle que soit l'importance de cette partie ». La FAQ d'impots.gouv.fr (modifiée le 14/10/2026) ne la cite pas.
+- BOI-RES-TVA-000253-20261007, § 2.1 : la doctrine du BOFiP reste opposable après le passage de la TVA au CIBS, le 01/01/2027.
+- CGI, art. 294, 1 : « La taxe sur la valeur ajoutée n'est provisoirement pas applicable dans les départements de la Guyane et de Mayotte. »
+- Loi n° 2026-534 du 25/06/2026, art. 87 (JO du 26/06/2026) :
+  - II, 1° : le 3° bis du I de l'art. 286 est complété : « Les données archivées mentionnées au premier alinéa du présent 3° bis sont restituées dans un format répondant aux normes établies par l'administration » ;
+  - III : dans l'article du CIBS qui reprend l'obligation (L. 216-48 dans la rédaction de l'ordonnance n° 2025-1247, L. 216-40 depuis l'ordonnance n° 2026-671 du 27/07/2026), « et d'archivage » devient « , d'archivage et de restitution » ;
+  - II, 2° : l'art. 1770 quaterdecies punit de 7 500 € par appareil l'assujetti qui ne présente pas ses terminaux de paiement lors d'un contrôle ; c'est une obligation de l'utilisateur, que PILIQI ne porte pas.
+
+**Ce que PILIQI fait**
+
+1. `caisse-et-clotures.md` liste les cas exacts ci-dessus ; aucune aide ne dit que la loi dispense une société dont les clients paient par carte.
+2. La clôture d'un établissement de Guyane ou de Mayotte n'a pas d'aperçu de l'e-reporting.
+3. L'export des données archivées suit le format des normes de l'administration dès leur publication ; d'ici là, le format de PILIQI.
+4. L'attestation et les aides citent l'art. 286 dans sa rédaction issue des lois n° 2026-103 et n° 2026-534.
+
+**À relire** : les normes de restitution des données archivées (non trouvées le 10/12/2026), et l'article du CIBS qui reprend les dispenses de l'art. 286, II, 2 (non lu).
+
 ## Q2 · Catégorie E ou O d'une prestation à un professionnel établi hors de l'Union (en attente de l'éditeur)
 
 - Règle actuelle : O (`facture-electronique.md`, écrite le 13/11/2026), contre le choix E de l'éditeur du 12/11/2026 (Q427).
@@ -3135,3 +3172,4 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R37 | Échéance de la CA3 | Jour habituel saisi par la société, toujours « à vérifier dans l'espace professionnel » ; jamais un jour fixe | `charges-et-tva.md` | Décision prise le 09/12/2026 ; règle et maquette à mettre à jour ; sans question de droit |
 | R38 | Témoin du poste reconnu | Exempté de consentement, listé dans « Cookies et traceurs » ; 13 mois renouvelés à chaque connexion ; poste sans connexion depuis 13 mois retiré d'office ; ligne d'un poste retiré gardée 1 an | `comptes-et-equipe.md`, `emails-audit-fichiers.md`, `ecrans.md` | Décision prise le 09/12/2026 ; maquette et pages légales à mettre à jour ; réponse en attente |
 | R39 | Inscription d'un cabinet au tableau de l'Ordre | N° et conseil régional déclarés ; l'éditeur compare dénomination, SIREN et siège sur l'annuaire, sinon attestation du conseil régional ; copie, date, voie et décision gardées au journal d'audit ; la voie réelle à l'écran | `cabinets.md`, `emails-audit-fichiers.md`, `inscription-et-verification.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| R40 | Caisse sécurisée : cas où la loi ne l'exige pas | Dispenses de la loi, ventes toutes aux professionnels, tolérance bancaire du BOFiP (pas la loi), Guyane, Mayotte et les trois collectivités ; pas d'aperçu de l'e-reporting en Guyane et à Mayotte ; restitution des données au format de l'administration | `caisse-et-clotures.md` | Décision prise le 10/12/2026 ; sans changement de la maquette ; réponse en attente |

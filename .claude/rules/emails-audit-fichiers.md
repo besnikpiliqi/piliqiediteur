@@ -71,5 +71,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Réponses brutes de l'INSEE, de l'INPI et de La Poste : 1 an ; les données retenues restent avec la vérification.
   - Adresse IP et navigateur : 1 an.
   - Secret de la double authentification : tant qu'elle est en service ; codes de secours : jusqu'au lot suivant ou à la désactivation ; appareil de confiance : jusqu'à son expiration (30 jours) ou son retrait ; session : jusqu'à sa fin ou son expiration.
+  - Poste reconnu : son témoin, 13 mois après la dernière connexion sur ce poste, renouvelé à chaque connexion ; la ligne d'un poste retiré, d'office après 13 mois sans connexion ou à la main, 1 an après son retrait.
+  - Preuve de la vérification d'un cabinet au tableau de l'Ordre (copie de la page de l'annuaire ou attestation, date, voie, décision) : toute la relation, puis 5 ans après sa fin.
   - Compte retiré : adresse de contact et empreinte du mot de passe, 5 ans après le retrait ; le nom reste dans l'historique tant que les documents qui le portent sont gardés.
   - Une tâche planifiée quotidienne efface ou anonymise ce qui a atteint sa durée ; elle filtre chaque requête par société, sauf pour les demandes d'avant toute société, et chaque passage s'inscrit au journal des tâches. La politique de confidentialité reprend ces durées.

@@ -776,6 +776,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise. Réponse d'un professionnel : en attente.
 
+**Complément du 10/12/2026 (étude de la partie 4).**
+
+- **Ce sur quoi repose la décision, à compléter par :** « Tableau « Données de facture à transmettre à l'administration » (impots.gouv.fr, mise à jour d'août 2026, lu le 09/12/2026) : SIREN et pays du client, catégorie de l'opération et option pour les débits attendus à compter du 01/09/2026 ; adresse de livraison « si différente de l'adresse du client », majorations de prix et désignation des lignes à compter du 01/09/2027. Ce calendrier est celui des données transmises ; la mention sur la facture reste due depuis le 01/09/2026 (CGI, annexe II, art. 242 nonies A, I, 1°, 7° bis, 8° bis et 11° bis, dans sa rédaction issue du décret n° 2024-1195 du 21/12/2024, les mentions nouvelles ayant été créées par le décret n° 2022-1299 ; lu le 10/12/2026, codes.droit.org, édition du 09/12/2026). »
+- **Ce que PILIQI fait, à compléter par :** « L'adresse de livraison, l'adresse de facturation et le n° de bon de commande se saisissent sur la fiche et le document dès maintenant (R41). »
+- **État, à compléter par :** « Complétée le 10/12/2026 (étude de complétude de la partie 4). »
+
 ## D3 · Régimes de TVA : ce que PILIQI propose
 
 **Question.** Quels régimes de TVA la société choisit-elle dans ses réglages fiscaux, et comment PILIQI traite-t-il une société qui fait à la fois des ventes taxées et des ventes exonérées ?
@@ -1068,6 +1074,11 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - La case datée suffit-elle à suivre les ventes faites hors de PILIQI ?
 
 **État.** Décision prise, complétée le 08/12/2026 (relecture de la TVA : seuil sur deux années, services électroniques, case datée ; la loi change sur ce point la décision de l'éditeur du 08/12/2026 ; second contrôle : un dépassement coché bloque aussi l'année qui suit, aucune vente à distance depuis un département d'outre-mer). Maquette à mettre à jour (case datée, refus jusqu'à la fin de l'année qui suit un dépassement ; natures d'un établissement d'un département d'outre-mer). Réponse d'un professionnel : en attente.
+
+**Complément du 10/12/2026 (étude de la partie 4).**
+
+- **Ce que PILIQI fait, point 2, à compléter par :** « Un service porte la case « Service électronique, de télécommunication ou de radiodiffusion » ; vendu à un particulier d'un autre pays de l'Union, PILIQI le compte lui-même dans le cumul. La case datée ne sert plus qu'aux ventes faites hors de PILIQI. »
+- **État, à compléter par :** « Complétée le 10/12/2026 (étude de complétude de la partie 4, R45). »
 
 ## D11 · Guyane, Mayotte et collectivités d'outre-mer
 
@@ -2183,6 +2194,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 09/12/2026 (règles G7). Maquette à mettre à jour (module 9 de `PLAN-BASE` et L39, L41 de `cahier/5`). Réponse d'un professionnel : en attente.
 
+**Complément du 10/12/2026 (étude de la partie 4).**
+
+- **Ce que PILIQI fait, nouveau point :** « Un client professionnel « Entité publique » ou « Professionnel non assujetti » reçoit sa facture en PDF, hors de la plateforme (règle existante, R42) ; les encaissements des services d'une facture à une entité publique, hors option pour les débits, entrent dans l'e-reporting des paiements (CGI, art. 290 A, II). »
+- **Ce que PILIQI fait, nouveau point :** « Un client établi à Monaco, facturé avec la TVA française, reçoit sa facture en PDF, et ses données entrent dans l'e-reporting : livraisons de biens vers Monaco, prestations à un preneur assujetti qui y est établi ou à un non assujetti qui y a son domicile (CGI, art. 290, I, 4°, a, lu le 10/12/2026, codes.droit.org, édition du 21/11/2026). L'étude en faisait une question, sur la foi d'un cabinet de conseil : le texte y répond. »
+- **Questions au professionnel, à compléter par :** « Sous quelle forme, et dans quel sens, les données d'une opération avec un client établi à Monaco entrent-elles dans l'e-reporting ? » ; « Une facture à une entité publique peut-elle partir par SUPER PDP vers Chorus Pro, l'annuaire de la facturation électronique reprenant celui des entités publiques ? »
+- **État, à compléter par :** « Complétée le 10/12/2026 (étude de complétude de la partie 4). »
+
 ## R14 · Avoir d'un fournisseur sur une charge
 
 **Question.** Un fournisseur envoie une note d'avoir sur une charge déjà validée. Comment PILIQI réduit-il la TVA déductible, et quand ?
@@ -3063,6 +3081,342 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **À relire** : les normes de restitution des données archivées (non trouvées le 10/12/2026), et l'article du CIBS qui reprend les dispenses de l'art. 286, II, 2 (non lu).
 
+## R41 · Identité, adresses et références du client sur une facture
+
+**Question.** Que doit porter une facture sur son client, et que PILIQI exige-t-il avant de l'émettre ?
+
+**Décision de Claude.**
+- Le nom et l'adresse du client sont exigés à l'émission de toute facture et de tout avoir sur facture.
+- L'adresse de livraison et l'adresse de facturation s'impriment quand elles diffèrent de l'adresse du client.
+- Le n° de bon de commande donné par l'acheteur s'imprime.
+- Tout est figé à l'émission.
+
+**Pourquoi**
+
+- La facture porte « le nom complet, le numéro d'identification mentionné au premier alinéa de l'article R. 123-221 du code de commerce et l'adresse de l'assujetti et de son client » (CGI, annexe II, art. 242 nonies A, I, 1°) et « l'adresse de livraison des biens si elle est différente de l'adresse du client » (7° bis).
+- Le code de commerce : « la facture mentionne le nom des parties ainsi que leur adresse et leur adresse de facturation si elle est différente » ; « La facture mentionne le numéro du bon de commande lorsqu'il a été préalablement établi par l'acheteur. » (L. 441-9).
+- L'adresse de livraison, si elle diffère, est l'une des quatre mentions nouvelles (D2) ; la facture électronique la transmet à compter du 01/09/2027.
+- Une facture peut être adressée à un établissement, principal ou secondaire, du client, si son nom correspond exactement (BOI-TVA-DECLA-30-20-20-10, § 20) : l'adresse du siège n'est pas exigée.
+- Un ticket n'identifie pas son client : rien ne change pour lui.
+- Exiger l'adresse à la création gênerait la vente au comptoir d'un client connu par son téléphone ; l'exiger à l'émission suffit.
+
+**Ce que PILIQI fait**
+
+1. À l'émission d'une facture ou d'un avoir sur facture, PILIQI refuse un client sans nom, voie, code postal (sauf à l'étranger, où il est facultatif) et ville : « Ajoutez l'adresse du client sur sa fiche : une facture la porte toujours. » Le brouillon reste.
+2. La fiche porte, facultatives, une adresse de livraison et une adresse de facturation. Le document les reprend, modifiables jusqu'à l'émission ; l'adresse de livraison sert à cocher d'office « Livraison ou exécution en Corse » (code postal en 20, règle existante).
+3. Le PDF imprime « Adresse de livraison » et « Adresse de facturation » sous le bloc du client, seulement quand elles diffèrent de son adresse.
+4. Le document a un champ facultatif « Votre référence (n° de commande) », imprimé et transmis dans la facture électronique.
+5. Le nom, les adresses, les identifiants, le statut et la référence sont figés à l'émission (règle existante).
+6. Règles : `documents-de-vente.md` (« Le client (nom, adresse, identifiants) et son type sont figés à l'émission »), `catalogue.md` (« Fiche d'un client »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CGI, annexe II, art. 242 nonies A, I, 1° et 7° bis, dans sa rédaction issue du décret n° 2024-1195 du 21/12/2024 (les mentions nouvelles ont été créées par le décret n° 2022-1299) : lu le 10/12/2026 (codes.droit.org, édition du 09/12/2026). L'étude citait le I, 2°, qui est le n° de TVA de l'assujetti.
+- Code de commerce, L. 441-9 (ordonnance n° 2019-359) : lu le 10/12/2026 (codes.droit.org, édition du 01/12/2026).
+- BOI-TVA-DECLA-30-20-20-10 (version du 18/10/2013), § 10 et § 20 : lus le 10/12/2026.
+- « Données de facture à transmettre à l'administration », impots.gouv.fr, mise à jour d'août 2026 : adresse de livraison « attendue à compter » du 01/09/2027 ; SIREN et pays du client dès le 01/09/2026 (lue le 09/12/2026).
+
+**Questions au professionnel**
+
+- Une adresse sans code postal suffit-elle pour un client établi à l'étranger ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 4, repère D1 de `etudes/partie-04.md`). Règles à compléter. Maquette à mettre à jour (E4.2, E4.10). Réponse d'un professionnel : en attente.
+
+## R42 · Statut d'un client professionnel : assujetti, non assujetti, entité publique
+
+**Question.** Comment PILIQI sait-il qu'une facture va à une entité publique ou à un professionnel non assujetti, qui restent hors de la plateforme, et que doit porter la facture d'une entité publique ?
+
+**Décision de Claude.**
+- La fiche d'un client professionnel établi en France porte son statut : « Entreprise assujettie à la TVA » par défaut, « Professionnel non assujetti » ou « Entité publique ».
+- L'entité publique a son SIRET exigé et son code service ; sa facture porte le n° d'engagement, de bon de commande ou la référence du contrat, le code du service chargé du paiement, et toujours la date de la livraison ou de la prestation.
+- Le statut décide du circuit de la facture.
+- Point suspendu : la case « Pas de SIREN » d'un professionnel non assujetti, que l'étude proposait, contredit la règle de l'éditeur « un client professionnel établi en France a un SIREN » (`catalogue.md`) ; elle n'est pas écrite et attend l'éditeur.
+
+**Pourquoi**
+
+- Les règles sortent de la plateforme les factures aux clients publics et aux professionnels non assujettis, et mettent le non assujetti dans l'e-reporting comme un particulier (`facture-electronique.md`) : sans le statut, PILIQI ne peut pas les appliquer.
+- Code de la commande publique, D. 2192-2 : la facture porte « en cas de contrat exécuté au moyen de bons de commande, le numéro du bon de commande ou, dans les autres cas, les références du contrat ou le numéro de l'engagement attribué par le système d'information financière et comptable du destinataire de la facture » (4°), « la désignation du payeur, avec l'indication, pour les personnes publiques, du code d'identification du service chargé du paiement » (5°), « la date de livraison des fournitures ou d'exécution des services ou des travaux » (6°), et les numéros d'identité de l'émetteur et du destinataire « attribués à chaque établissement concerné » : le SIRET. Une facture sur un SIRET fermé est rejetée par Chorus Pro.
+- Le délai de paiement d'une entité publique est de 30 jours (R. 2192-10), de 50 jours pour les établissements publics de santé et ceux du service de santé des armées, de 60 jours pour les entreprises publiques (R. 2192-11) ; au-delà, les intérêts moratoires sont au taux de la Banque centrale européenne majoré de huit points (L. 2192-13, R. 2192-31), avec une indemnité forfaitaire de 40 € (D. 2192-35).
+- « Le I s'applique aux factures émises dans le cadre de l'exécution de contrats de la commande publique » (CGI, art. 290 A, II) : les données de paiement de ces factures se transmettent. L'étude disait « jamais d'e-reporting » : ce texte le contredit pour les paiements.
+- Une association sans salarié ni activité fiscale peut ne pas avoir de SIREN ; non assujettie, elle n'entre pas dans la facture électronique.
+
+**Ce que PILIQI fait**
+
+1. « Statut » s'affiche pour un professionnel établi en France ; « Entreprise assujettie à la TVA » est choisi d'office.
+2. Assujetti : SIREN ou SIRET exigé (règle existante) ; facture électronique. Le statut ne décide du circuit que pour un client établi dans un territoire de la TVA ; ailleurs (Guyane, Mayotte, Saint-Martin, Saint-Barthélemy, Saint-Pierre-et-Miquelon), la nature de l'opération en décide (règle existante, « Une vente à 0 % »).
+3. Professionnel non assujetti : SIREN ou SIRET exigé (règle existante) ; facture en PDF ; e-reporting du jour, comme un particulier (règle existante). La case « Pas de SIREN » attend l'éditeur.
+4. Entité publique : SIRET de 14 chiffres exigé ; « Code service » facultatif sur la fiche ; sur la facture, « N° d'engagement, de bon de commande ou référence du contrat » et code du service chargé du paiement, repris de la fiche, modifiables jusqu'à l'émission, imprimés quand l'entité les a communiqués ; vides, l'émission avertit sans bloquer (l'entité seule sait si elle les exige) ; la date de la livraison ou de la prestation toujours imprimée, même le jour de l'émission ; délai proposé de 30 jours, de 50 jours pour un établissement public de santé, de 60 jours pour une entreprise publique ; facture en PDF avec le message de Chorus Pro (règle existante).
+5. Les encaissements des services d'une facture à une entité publique, hors option pour les débits, entrent dans l'e-reporting des paiements ; le sort de ses données de transaction se relit dans les spécifications externes avant d'être codé.
+6. La relance d'une entité publique suit celle d'un professionnel, sans pénalités ni indemnité.
+7. Changer le statut ne touche aucun document émis.
+8. Règles : `catalogue.md` (« Fiche d'un client »), `documents-de-vente.md` (« Facture à une entité publique »), `facture-electronique.md` (factures hors plateforme).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code de la commande publique, D. 2192-2 (décret n° 2019-748), R. 2192-10, R. 2192-11, R. 2192-31 et D. 2192-35 (décret n° 2018-1075) : lus le 10/12/2026 (codes.droit.org, édition du 04/12/2026).
+- CGI, art. 290 A, II (loi n° 2026-103 du 19/02/2026) : lu le 10/12/2026 (codes.droit.org, édition du 21/11/2026).
+- FAQ « La facturation électronique pour la gestion publique locale », collectivites-locales.gouv.fr, mise à jour le 03/12/2026 (lue le 10/12/2026) : SIRET obligatoire ; « Une facture émise sur un SIRET clos sera rejetée par Chorus Pro » ; annuaire des entités publiques dupliqué dans l'annuaire de la facturation électronique ; rien sur l'e-reporting d'une facture reçue par une entité publique.
+
+**Questions au professionnel**
+
+- Une facture à une entité publique peut-elle, depuis le 01/09/2026, partir par la plateforme du vendeur vers Chorus Pro grâce à l'annuaire, au lieu d'un dépôt à la main ?
+- Les données de transaction d'une facture à une entité publique entrent-elles dans l'e-reporting du vendeur ?
+- La facture à un professionnel imprime la mention de l'éditeur « pénalités de 3 fois le taux d'intérêt légal » ; envers une entité publique, la loi prévoit des intérêts moratoires au taux de la Banque centrale européenne majoré de huit points : quelle mention imprimer sur sa facture ?
+- Une entité publique qui n'a pas de code service : la facture peut-elle partir sans lui ?
+- Un professionnel non assujetti sans SIREN (petite association) doit-il pouvoir être facturé ? Le point est soumis à l'éditeur.
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 4, repère D2 de `etudes/partie-04.md`), complétée le même jour par la lecture du code de la commande publique et de l'art. 290 A du CGI. Règles à compléter. Maquette à mettre à jour (E4.2, E4.4, E4.10). Case « Pas de SIREN » suspendue jusqu'à la réponse de l'éditeur. Réponse d'un professionnel : en attente.
+
+## R43 · VIES : qui vérifie, quand, ce qui se garde, ce qui se refuse
+
+**Question.** Comment PILIQI obtient-il, le jour même de l'opération, la preuve qu'un n° de TVA de l'Union est valide, et que fait-il quand VIES ne répond pas ?
+
+**Décision de Claude.**
+- PILIQI vérifie d'office à l'émission, le jour même, quand la nature choisie exonère par un n° de TVA de l'Union, par qui émet.
+- Il garde la consultation complète.
+- Sans réponse « valide » du jour, la nature est refusée, et la facture peut partir avec la TVA française.
+- Un n° XI ne vaut que pour des biens ; le préfixe GR est refusé.
+
+**Pourquoi**
+
+- L'exonération demande un n° de TVA communiqué avant l'expédition et valide à la date de l'opération ; un n° invalide à cette date rend la livraison imposable ; le vendeur s'assure de son existence et de sa validité (BOI-TVA-CHAMP-30-20-10, § 100).
+- La Commission conseille de garder trace de chaque validation pour un contrôle (« It is recommended that you keep track of your validation in case of tax control ») ; le service s'arrête parfois ; certaines autorités ne renvoient ni le nom ni l'adresse ; la Grèce y porte le code EL.
+- Le n° de consultation n'est délivré que si le demandeur donne son propre n° de TVA.
+- Le n° XI d'Irlande du Nord sert aux échanges de biens avec l'Union ; pour les services, l'Irlande du Nord suit le Royaume-Uni.
+- La maquette ne laisse vérifier que qui modifie le client : le vendeur qui émet une livraison intracommunautaire ne pourrait jamais exonérer.
+
+**Ce que PILIQI fait**
+
+1. À l'émission d'une facture dont la nature exonère par un n° de TVA de l'Union (livraison intracommunautaire, prestation à un professionnel de l'Union en autoliquidation), PILIQI interroge VIES pour le n° figé sur le document, sauf s'il a déjà une consultation « valide » de ce même n° ce jour-là dans l'établissement. La consultation se rattache à la facture.
+2. Chaque consultation garde : l'instant (UTC), le pays (EL pour la Grèce) et le n°, le n° de TVA de la société envoyé comme demandeur, l'état (`valide`, `invalide`, `indisponible`, `erreur`), le n° de consultation, le nom et l'adresse renvoyés ou « non communiqués », la réponse brute, l'auteur, en ajout seul (table existante).
+3. `invalide` : « VIES dit que ce n° de TVA n'est pas valide aujourd'hui : la vente ne peut pas être exonérée. Vérifiez le n° avec votre client, ou émettez avec la TVA française. » `indisponible` ou `erreur` : « VIES ne répond pas pour ce pays. Réessayez dans quelques minutes, ou émettez avec la TVA française. » Le brouillon reste ; aucune exonération sans réponse « valide » du jour.
+4. Un n° XI n'est accepté que pour une nature qui porte sur des biens ; pour un service, PILIQI propose « Prestation à un professionnel établi dans un territoire tiers » : « Un n° XI ne vaut que pour des biens : pour un service, ce client est établi au Royaume-Uni. » Un préfixe GR est refusé : « Pour la Grèce, le n° de TVA commence par EL. »
+5. Une société sans n° de TVA interroge sans demandeur : la consultation n'a pas de n° de consultation, et la fiche le dit.
+6. Le bouton « Vérifier sur VIES » de la fiche reste, pour qui peut modifier le client ou émettre une facture ; il ne sert qu'à prévenir, jamais de preuve pour une facture d'un autre jour.
+7. Un nom renvoyé très différent du nom de la fiche s'affiche en avertissement, sans bloquer.
+8. Une facture émise avec la TVA française parce que VIES ne répondait pas ne se recalcule pas ; si le client prouve ensuite son n° valide, la société la corrige par un avoir et une nouvelle facture (§ 100).
+9. Règles : `territoires-et-ventes-hors-de-france.md` (« Natures d'opération », « VIES »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- BOI-TVA-CHAMP-30-20-10, version du 01/07/2026, § 100 : relu le 10/12/2026 ; § 10, § 110 et § 115 : résumés lus le 09/12/2026.
+- Your Europe, « Check a VAT number (VIES) », vérifiée le 18/06/2026 (lue le 10/12/2026) : garder trace des validations ; nom et adresse non fournis par certaines autorités ; indisponibilités ; code EL de la Grèce.
+- N° de consultation lié au n° du demandeur : guides d'éditeurs (Oracle, lookuptax), résumés ; la page de la Commission qui le dit n'a pas été trouvée.
+- HMRC, VATNIEU2100 et guide « Selling or moving goods between Northern Ireland and the EU » : n° XI pour les biens, pas pour les services.
+
+**Questions au professionnel**
+
+- Une consultation du jour de l'émission suffit-elle quand l'expédition a lieu un autre jour ?
+- L'absence de n° de consultation (société sans n° de TVA) retire-t-elle la valeur de preuve ?
+- Que faire quand VIES reste indisponible plusieurs jours ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 4, repère D3 de `etudes/partie-04.md`). Règle à compléter. Maquette à mettre à jour (N4.3, E4.3, E4.10, F4.11). Réponse d'un professionnel : en attente.
+
+## R44 · Délai de paiement d'un client professionnel
+
+**Question.** Quel délai de paiement PILIQI accepte-t-il sur la fiche d'un client professionnel et dans les paramètres d'un établissement ?
+
+**Décision de Claude.**
+- Pour un client professionnel, 60 jours au plus après la facture, ou 45 jours fin de mois.
+- Pour un particulier, un délai libre de 0 à 365 jours.
+- Le délai de l'établissement suit la règle d'un client professionnel.
+
+**Pourquoi**
+
+- « Le délai convenu entre les parties pour régler les sommes dues ne peut dépasser soixante jours après la date d'émission de la facture. Par dérogation, un délai maximal de quarante-cinq jours fin de mois après la date d'émission de la facture peut être convenu entre les parties, sous réserve que ce délai soit expressément stipulé par contrat et qu'il ne constitue pas un abus manifeste à l'égard du créancier. » (code de commerce, L. 441-10, I).
+- Le délai de l'établissement (30 jours, réglable) s'applique aux professionnels sans délai propre : il ne peut pas dépasser la loi non plus.
+- PILIQI calcule l'échéance et les relances : un délai illégal produirait une échéance fausse.
+
+**Ce que PILIQI fait**
+
+1. Fiche d'un client professionnel : « Délai de paiement » en jours, de 0 à 60, et la case « Fin de mois », qui limite le délai à 45 jours ; un délai plus long est refusé : « Entre professionnels, le délai de paiement ne dépasse pas 60 jours après la facture, ou 45 jours fin de mois (article L. 441-10 du code de commerce). »
+2. Échéance « fin de mois » : date d'émission plus le délai, puis dernier jour de ce mois ; l'autre calcul admis (fin du mois d'émission plus 45 jours) n'est pas proposé.
+3. Paramètres de l'établissement : le délai par défaut va de 0 à 60 jours, avec la même case.
+4. Entité publique : PILIQI propose le délai de la commande publique, 30 jours, 50 jours pour un établissement public de santé, 60 jours pour une entreprise publique (R42).
+5. Les délais des secteurs qui ont une règle propre (transport, produits alimentaires périssables, par exemple) ne sont pas gérés : la bulle le dit.
+6. Règles : `catalogue.md` (« Fiche d'un client »), `documents-de-vente.md` (« Échéance »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code de commerce, L. 441-10 (ordonnance n° 2019-359) : lu le 10/12/2026 (codes.droit.org, édition du 01/12/2026). Il fixe aussi 45 jours après l'émission pour une facture périodique, que PILIQI n'émet pas.
+- Les deux calculs du « 45 jours fin de mois » : fiche « Délais de paiement » de la DGCCRF (economie.gouv.fr) et brochure de la DREETS Nouvelle-Aquitaine, résumés lus le 09/12/2026 (une facture du 1er mars : 30 avril ou 15 mai).
+
+**Questions au professionnel**
+
+- Le calcul « fin de mois » retenu convient-il ?
+- Quels secteurs ont un délai propre que PILIQI devrait connaître ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 4, repère D4 de `etudes/partie-04.md`). Règles à compléter. Maquette à mettre à jour (E4.2). Réponse d'un professionnel : en attente.
+
+## R45 · Lieu et nature des services : catégorie de la fiche, services électroniques, prestations immatérielles, frais accessoires
+
+**Question.** Que doit dire la fiche d'un service pour que PILIQI applique le bon lieu de taxation, compte les services électroniques dans le seuil des ventes à distance et taxe bien les frais de port ?
+
+**Décision de Claude.**
+- Chaque service porte la catégorie de son lieu : règle générale, immeuble, restauration, hébergement, location de courte durée, transport de personnes, manifestation.
+- En règle générale, deux cases : « Service électronique, de télécommunication ou de radiodiffusion » et « Prestation immatérielle », qui suit la liste de l'art. 259 B du CGI, location de biens exceptée.
+- Vendue à un particulier établi hors de l'Union, une prestation immatérielle ou un service électronique n'a pas de TVA française.
+- Des frais accessoires vendus avec des biens prennent le taux de ces biens, ou se répartissent entre leurs taux.
+
+**Pourquoi**
+
+- Les règles traitent à part la nuitée, le repas, la location de courte durée, le transport de personnes, l'entrée à une manifestation et les travaux, et refusent sur leurs lignes la nature « Prestation à un professionnel établi dans un territoire de la TVA » (`territoires-et-ventes-hors-de-france.md`) : la ligne doit savoir ce qu'elle vend.
+- Les services électroniques, de télécommunication et de radiodiffusion à des particuliers d'autres pays de l'Union comptent dans le seuil de 10 000 € (D10) : sans marque, PILIQI ne les voit pas.
+- Le lieu des prestations suivantes « est réputé ne pas se situer en France lorsqu'elles sont fournies à une personne non assujettie qui n'est pas établie ou n'a pas son domicile ou sa résidence habituelle dans un Etat membre » (CGI, art. 259 B) : cessions et concessions de droits (1°), locations de biens meubles corporels autres que des moyens de transport (2°), publicité (3°), conseillers, ingénieurs, bureaux d'études et experts-comptables (4°), traitement de données et fourniture d'information (5°), opérations bancaires, financières et d'assurance (6°), mise à disposition de personnel (7°), obligation de ne pas exercer (9°), télécommunications (10°), radiodiffusion et télévision (11°), services fournis par voie électronique (12°), accès aux réseaux d'électricité, de gaz, de chaleur ou de froid (13°). L'étude ne retenait que « publicité, conseil, informatique, droits » : la liste est plus large, et un service électronique vendu à un particulier hors de l'Union n'est pas situé en France non plus.
+- La location de biens meubles est laissée hors de la case : utilisée en France, elle y est taxée (CGI, art. 259 C, 3°), ce que PILIQI ne peut pas savoir.
+- Ces prestations entrent dans l'e-reporting (CGI, art. 290, I, 2°, d : « Les prestations de services réputées ne pas être situées en France mentionnées à l'article 259 B »).
+- Des frais accessoires à une livraison de biens suivent le régime de cette livraison ; la facture électronique transmettra les majorations de prix (frais de transport) à compter du 01/09/2027.
+
+**Ce que PILIQI fait**
+
+1. « Où ce service est-il taxé ? », liste fermée, « Règle générale » d'office ; elle remplace la case « Lieu fixé par la loi » de la maquette. Chaque ligne recopie la catégorie, figée à l'émission ; les natures qui situent un service chez le professionnel preneur ne se proposent que sur une ligne de la règle générale.
+2. En règle générale, la case « Service électronique, de télécommunication ou de radiodiffusion » : vendu à un particulier d'un autre pays de l'Union, il compte dans le cumul des ventes à distance de la société, avec l'avertissement à 8 000 € et le refus au-delà de 10 000 € (règle existante).
+3. En règle générale, la case « Prestation immatérielle » (les prestations de l'art. 259 B, 1°, 3° à 7°, 9° et 13°) : vendue à un particulier de l'Union, elle reste à la TVA française.
+4. Dans un établissement d'un territoire de la TVA, une ligne de l'une de ces deux cases vendue à un particulier établi hors de l'Union prend la nature « Prestation à un particulier établi hors de l'Union », sans TVA française, avec la mention « TVA non applicable, lieu de la prestation hors de France » ; elle entre dans l'e-reporting, sa catégorie relue dans les spécifications externes avant d'être codée.
+5. Frais de livraison ou accessoires : sur un document qui ne vend que des biens d'un seul taux, ils prennent ce taux ; avec des biens de plusieurs taux, leur prix TTC se répartit entre ces taux au prorata du HT des biens, une ligne par taux, au centime, le dernier centime à la plus grosse part ; seuls, le taux de leur fiche.
+6. Les cases « Travaux dans un logement » (Chantiers) et « Opération métier » restent comme les règles les décrivent.
+7. Règles : `catalogue.md` (« Fiche d'un service »), `prix-et-tva.md` (« Biens et services »), `territoires-et-ventes-hors-de-france.md` (« Catégorie du service », « Vente à distance dans l'Union »), `documents-de-vente.md` (« Mentions de TVA »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CGI, art. 259 B, 259 C et 290 : lus le 10/12/2026 (codes.droit.org, édition du 21/11/2026).
+- L'article du CIBS qui reprend l'art. 259 B n'a pas été trouvé : l'édition du CIBS de codes.droit.org (05/12/2026), qui ne porte que les articles en vigueur, n'a encore aucun article de sa partie TVA. BOI-TVA-CHAMP-20-50-50 : résumé lu le 09/12/2026.
+- CIBS L. 232-15 et L. 232-16 : D10.
+- « Données de facture à transmettre à l'administration », impots.gouv.fr, août 2026 : majorations de prix (frais de transport) à compter du 01/09/2027 (lue le 09/12/2026).
+- Frais accessoires : l'accessoire suit le principal (BOI-TVA-LIQ-10, version du 14/05/2025, § 25 ; CJCE, Card Protection Plan, C-349/96) ; aucun texte ne fixe leur répartition entre plusieurs taux : la règle du prorata est un choix de Claude.
+
+**Questions au professionnel**
+
+- Quel article du CIBS reprend l'art. 259 B au 01/01/2027, et quelle mention imprimer ?
+- La répartition des frais accessoires au prorata du HT des biens de chaque taux convient-elle ?
+- Dans quelle catégorie de l'e-reporting va une prestation de l'art. 259 B à un particulier établi hors de l'Union ?
+- Dans un établissement de la Guadeloupe, de la Martinique ou de La Réunion, pour qui les autres pays de l'Union sont des territoires tiers (L. 112-5), un particulier d'un autre pays de l'Union est-il traité comme établi hors de l'Union ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 4, repère D5 de `etudes/partie-04.md`), complétée le même jour par la lecture des art. 259 B, 259 C et 290 du CGI. Règles à compléter. Maquette à mettre à jour (E4.6, C8). Réponse d'un professionnel : en attente.
+
+## R46 · Données personnelles des clients : qui en répond, les droits, la zone « Notes »
+
+**Question.** Pour les fiches des clients particuliers, qui est responsable du traitement, combien de temps PILIQI garde-t-il les données, et comment la société répond-elle aux droits de ses clients ?
+
+**Décision de Claude.**
+- La société est responsable du traitement de son fichier clients, l'éditeur son sous-traitant (règle existante, `comptes-et-equipe.md`).
+- La fiche ne recueille que ce qui sert à la vente ; la zone « Notes » est encadrée.
+- La société exporte les données d'un client à sa demande ; tout export s'inscrit au journal d'audit (règle existante).
+- La durée de la fiche et son effacement ne sont pas décidés ici : la liste fermée des effacements est une décision de l'éditeur (contradiction C1 et question Q4.6 de `etudes/partie-04.md`).
+
+**Pourquoi**
+
+- L'éditeur traite les données de l'activité de la société pour elle (R23) : c'est la société qui choisit ses clients, ses finalités et ses durées.
+- Le référentiel de la CNIL garde les données nécessaires au contrat pendant la relation, puis en archive intermédiaire le temps d'une obligation légale (les pièces comptables : dix ans) ; il recommande d'« éviter les zones de commentaires libres ou les encadrer strictement » ; il rappelle l'accès, la rectification, l'effacement, la limitation et la portabilité.
+- Les documents de vente se gardent dix ans, l'identité du client figée (`caisse-et-clotures.md`, `documents-de-vente.md`).
+- PILIQI n'envoie aucune prospection : les relances d'une facture due relèvent du contrat.
+
+**Ce que PILIQI fait**
+
+1. La fiche ne collecte que nom, adresses, téléphone, e-mail, identifiants professionnels, statut, délai, mode préféré et notes.
+2. « Notes » : 1 000 caractères au plus ; bulle : « Notez ce qui sert à la vente. N'écrivez ni santé, ni opinion, ni jugement sur la personne. »
+3. « Données personnelles » de la fiche (N4.5), pour le propriétaire et le responsable de l'établissement : « Exporter ses données » (fiche et documents, en CSV et en PDF), inscrit au journal d'audit ; la rectification se fait en modifiant la fiche, jamais un document émis.
+4. Effacement : selon la réponse de l'éditeur à la question Q4.6 de `etudes/partie-04.md` ; aucune donnée d'un document émis ne s'efface avant dix ans.
+5. L'export de la liste des clients s'inscrit au journal d'audit (règle existante) ; qui peut le faire attend la réponse de l'éditeur à la question Q4.5 de `etudes/partie-04.md`.
+6. L'aide donne à la société un modèle de phrase d'information pour ses clients ; PILIQI n'en imprime aucune d'office.
+7. Règles : `catalogue.md` (« Fiche d'un client ») ; les durées, dans `emails-audit-fichiers.md`, après la réponse de l'éditeur.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CNIL, référentiel relatif aux traitements mis en œuvre aux fins de gestion des activités commerciales, délibération n° 2021-131 du 23/09/2021 (PDF lu le 09/12/2026) : durées, archivage intermédiaire, « trois ans à compter de la fin de la relation commerciale » pour la prospection, zones de commentaires, droits, sous-traitant.
+- RGPD, art. 5, § 1, c et e ; art. 15 à 20 ; art. 28 : cités par R23 et R25.
+
+**Questions au professionnel**
+
+- La fin de la relation peut-elle se compter depuis le dernier document, paiement ou contact ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 4, repère D6 de `etudes/partie-04.md`). Règles à compléter, sauf la durée et l'effacement, qui attendent l'éditeur. Maquette à mettre à jour (N4.5, E4.2, E4.3). Réponse d'un professionnel : en attente.
+
+## R47 · Fiche d'un fournisseur : SIREN, SIRET, n° de TVA, reconnaissance d'une facture reçue
+
+**Question.** Quels identifiants porte la fiche d'un fournisseur, et comment PILIQI rattache-t-il une facture électronique reçue à la bonne fiche ?
+
+**Décision de Claude.**
+- Un fournisseur établi en France a son SIREN, exigé, et son SIRET, facultatif ; un fournisseur étranger, son n° de TVA ou un autre identifiant.
+- Une facture reçue se rattache par le SIRET du vendeur, sinon par son SIREN quand une seule fiche non archivée le porte, sinon elle se propose.
+
+**Pourquoi**
+
+- La facture électronique porte toujours le SIREN du fournisseur et le pays de son siège ; le SIRET n'y est pas obligatoire.
+- La règle reconnaît un fournisseur « par son SIRET parmi les fournisseurs de la société » : une facture sans SIRET ne serait jamais reconnue.
+- Un fournisseur établi à Monaco facture la TVA française (`achats-et-stock.md`) ; il n'a pas de SIREN.
+
+**Ce que PILIQI fait**
+
+1. Fiche : « SIREN » (9 chiffres, clé de contrôle), exigé pour un fournisseur établi en France ; « SIRET » facultatif, qui commence par le SIREN, unique dans la société (règle existante) ; « N° de TVA » ; « Pays ou territoire » (R48).
+2. Fournisseur établi hors de France ou à Monaco : n° de TVA ou autre identifiant, sans SIREN.
+3. Facture reçue : SIRET du vendeur trouvé sur une fiche non archivée de la société, elle s'y rattache ; sinon, SIREN porté par une seule fiche non archivée, elle s'y rattache ; sinon, le brouillon propose les fiches de ce SIREN, ou la création.
+4. Plusieurs fiches d'un même SIREN (plusieurs SIRET) sont permises, avec l'alerte de doublon.
+5. La facture d'achat fige aussi le SIREN du fournisseur à sa validation.
+6. Règles : `catalogue.md` (« Fournisseurs »), `facture-electronique.md` (« Import d'une facture reçue »), `achats-et-stock.md` (identité figée du fournisseur).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- « Données de facture à transmettre à l'administration », impots.gouv.fr, août 2026 : SIREN et pays du fournisseur dès le 01/09/2026 (lue le 09/12/2026).
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 4, repère D7 de `etudes/partie-04.md`). Règles à compléter. Maquette à mettre à jour (E4.8, N4.1, N4.2). Réponse d'un professionnel : en attente (sans question de droit).
+
+## R48 · Pays ou territoire d'un client et d'un fournisseur
+
+**Question.** Comment la fiche dit-elle où le client est établi, quand le territoire change la TVA ?
+
+**Décision de Claude.**
+- « Pays ou territoire » se choisit dans une liste, qui nomme à part la Guadeloupe, la Martinique, la Guyane, La Réunion, Mayotte, Saint-Martin, Saint-Barthélemy, Saint-Pierre-et-Miquelon et Monaco.
+- La Corse se lit au code postal.
+
+**Pourquoi**
+
+- Pour la TVA, les territoires de L. 112-4 sont chacun un territoire tiers vis-à-vis des autres, et les collectivités d'outre-mer des territoires tiers (`territoires-et-ventes-hors-de-france.md`) ; un service de la règle générale à un professionnel établi dans un autre territoire de taxation y est situé (L. 211-92).
+- Les écrans 074 et 072 demandent un code à deux lettres tapé (« FR, BE, CH… ») : « FR » pour un client de Fort-de-France cache son territoire.
+- La facture électronique transmet le pays du siège du client.
+
+**Ce que PILIQI fait**
+
+1. Liste : « France métropolitaine », les huit départements et collectivités d'outre-mer par leur nom, « Monaco », puis les autres pays ; chacun garde son code ISO 3166 (FR, GP, MQ, GF, RE, YT, MF, BL, PM, MC…).
+2. « Établi en France » se déduit : la métropole et l'outre-mer ; Monaco suit la TVA française mais n'a pas de SIREN (R47, complément de R13).
+3. La Corse se reconnaît au code postal en 20, pour la case « Livraison ou exécution en Corse » (règle existante).
+4. Le code transmis dans la facture électronique se relit chez SUPER PDP pour l'outre-mer.
+5. Règles : `catalogue.md` (« Fiche d'un client »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CIBS L. 112-2, L. 112-4, L. 112-5, L. 211-92 : cités par les règles et D11.
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 4, repère D8 de `etudes/partie-04.md`). Règle à compléter. Maquette à mettre à jour (E4.2, E4.8). Réponse d'un professionnel : en attente (sans question de droit).
+
+## R49 · Le SIREN de la société elle-même sur une fiche de client ou de fournisseur
+
+**Question.** Un établissement peut-il facturer un autre établissement de sa société, ou l'enregistrer comme fournisseur ?
+
+**Décision de Claude.**
+- Non : le SIREN, le SIRET et le n° de TVA de la société elle-même sont refusés sur une fiche de client et de fournisseur.
+- Le contrôle compare au seul SIREN de la société : le SIREN saisi, les 9 premiers chiffres d'un SIRET et le SIREN contenu dans un n° de TVA français ; il ne lit jamais les SIRET des autres établissements.
+
+**Pourquoi**
+
+- Deux établissements d'une même société sont une seule personne : une opération entre eux n'est ni une vente ni un achat, et ne se facture pas.
+- La maquette refuse déjà le SIREN et le n° de TVA sur la fiche d'un client ; le plan L14 teste le refus du SIRET de l'entreprise sur un fournisseur ; aucune règle ne l'écrit.
+- Comparer au seul SIREN de la société n'ajoute aucune lecture hors de l'établissement et ne révèle aucun autre établissement.
+
+**Ce que PILIQI fait**
+
+1. Refus sur la fiche d'un client : « Ce SIREN est celui de votre propre entreprise : une opération entre établissements d'une même société n'est pas une vente. » (de même pour le n° de TVA).
+2. Refus sur la fiche d'un fournisseur : « Ce SIREN est celui de votre propre entreprise : une opération entre établissements d'une même société n'est pas un achat. »
+3. Le refus ne nomme aucun établissement.
+4. Une autre société du même groupe, d'un autre SIREN, reste un client ou un fournisseur ordinaire.
+5. Règles : `catalogue.md` (« Fiche d'un client »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Analyse de Claude ; aucun texte relu. Les transferts de biens entre établissements ne relèvent pas de la partie 4.
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 4, repère D9 de `etudes/partie-04.md`). Règle à compléter. Réponse d'un professionnel : en attente.
+
 ## Q2 · Catégorie E ou O d'une prestation à un professionnel établi hors de l'Union (en attente de l'éditeur)
 
 - Règle actuelle : O (`facture-electronique.md`, écrite le 13/11/2026), contre le choix E de l'éditeur du 12/11/2026 (Q427).
@@ -3173,3 +3527,12 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R38 | Témoin du poste reconnu | Exempté de consentement, listé dans « Cookies et traceurs » ; 13 mois renouvelés à chaque connexion ; poste sans connexion depuis 13 mois retiré d'office ; ligne d'un poste retiré gardée 1 an | `comptes-et-equipe.md`, `emails-audit-fichiers.md`, `ecrans.md` | Décision prise le 09/12/2026 ; maquette et pages légales à mettre à jour ; réponse en attente |
 | R39 | Inscription d'un cabinet au tableau de l'Ordre | N° et conseil régional déclarés ; l'éditeur compare dénomination, SIREN et siège sur l'annuaire, sinon attestation du conseil régional ; copie, date, voie et décision gardées au journal d'audit ; la voie réelle à l'écran | `cabinets.md`, `emails-audit-fichiers.md`, `inscription-et-verification.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R40 | Caisse sécurisée : cas où la loi ne l'exige pas | Dispenses de la loi, ventes toutes aux professionnels, tolérance bancaire du BOFiP (pas la loi), Guyane, Mayotte et les trois collectivités ; pas d'aperçu de l'e-reporting en Guyane et à Mayotte ; restitution des données au format de l'administration | `caisse-et-clotures.md` | Décision prise le 10/12/2026 ; sans changement de la maquette ; réponse en attente |
+| R41 | Identité, adresses et références du client | Nom et adresse exigés à l'émission d'une facture ; adresse de livraison et de facturation quand elles diffèrent ; n° de bon de commande ; tout figé | `documents-de-vente.md`, `catalogue.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
+| R42 | Statut d'un client professionnel | Assujetti, non assujetti ou entité publique ; pour l'entité publique, SIRET, code service, n° d'engagement, date de livraison toujours imprimée, délai de la commande publique, encaissements de ses services dans l'e-reporting des paiements | `catalogue.md`, `documents-de-vente.md`, `facture-electronique.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; case « Pas de SIREN » suspendue jusqu'à la réponse de l'éditeur ; réponse en attente |
+| R43 | VIES | Vérification d'office à l'émission, le jour même, par qui émet ; consultation complète gardée ; pas d'exonération sans réponse valide du jour ; XI pour les biens seulement ; EL pour la Grèce | `territoires-et-ventes-hors-de-france.md` | Décision prise le 10/12/2026 ; règle et maquette à mettre à jour ; réponse en attente |
+| R44 | Délai de paiement d'un professionnel | 60 jours au plus, ou 45 jours fin de mois ; libre pour un particulier ; délai de la commande publique pour une entité publique | `catalogue.md`, `documents-de-vente.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
+| R45 | Lieu et nature des services | Catégorie du lieu sur la fiche ; cases « service électronique » et « prestation immatérielle » (art. 259 B, location exceptée) ; pas de TVA française pour un particulier établi hors de l'Union ; frais accessoires au taux des biens ou répartis | `catalogue.md`, `prix-et-tva.md`, `territoires-et-ventes-hors-de-france.md`, `documents-de-vente.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
+| R46 | Données personnelles des clients | Société responsable, éditeur sous-traitant ; fiche limitée à ce qui sert à la vente ; « Notes » encadrées ; export des données d'un client, au journal d'audit | `catalogue.md` | Décision prise le 10/12/2026 ; règle et maquette à mettre à jour ; durée et effacement en attente de l'éditeur ; réponse en attente |
+| R47 | Identifiants d'un fournisseur | SIREN exigé en France, SIRET facultatif ; facture reçue rattachée par SIRET, sinon par un SIREN sans ambiguïté ; SIREN figé sur la facture d'achat | `catalogue.md`, `facture-electronique.md`, `achats-et-stock.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; sans question de droit |
+| R48 | Pays ou territoire | Liste qui nomme l'outre-mer et Monaco ; Corse au code postal | `catalogue.md` | Décision prise le 10/12/2026 ; règle et maquette à mettre à jour ; sans question de droit |
+| R49 | SIREN de la société elle-même | Refusé sur une fiche de client et de fournisseur, comparé au seul SIREN de la société | `catalogue.md` | Décision prise le 10/12/2026 ; règle à écrire ; réponse en attente |

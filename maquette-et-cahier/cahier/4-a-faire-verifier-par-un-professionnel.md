@@ -1227,6 +1227,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise. Maquette à mettre à jour (« Télécharger les documents » : livre des recettes et registre des achats du micro-entrepreneur). Réponse d'un professionnel : en attente.
 
+**Complément du 10/12/2026 (étude de la partie 5).**
+
+- **Ce que PILIQI fait, point 1, à compléter par :** « Le registre des achats se tire des factures d'achat validées et de leurs avoirs fournisseur, dans l'ordre chronologique, récapitulé par année, avec la date, le fournisseur, la référence de la pièce (numéro du fournisseur) et le montant. Le livre des recettes distingue les règlements en espèces des autres règlements et donne la référence de chaque pièce. »
+- **Ce sur quoi repose la décision, à compléter par :** « Code de commerce, L. 123-28 et D. 123-205-1 : lus le 10/12/2026 (codes.droit.org, édition du 01/12/2026). Le livre des recettes distingue les règlements en espèces des autres et indique les références des pièces justificatives ; le registre des achats, récapitulé par année, présente chronologiquement le détail des achats, en distinguant les règlements en espèces et en indiquant les références des pièces ; la forme électronique est admise, identifiée et datée dès l'établissement. »
+- **Questions au professionnel, à compléter par :** « Le registre des achats d'un micro-entrepreneur qui revend des marchandises, ou qui fournit le logement, doit-il reprendre aussi ses charges, ou seulement ses achats de marchandises ? » ; « PILIQI ne connaît le mode de règlement d'un achat que pour un rachat du livre de police : comment le registre distingue-t-il les achats réglés en espèces ? »
+- **État, à compléter par :** « Complétée le 10/12/2026 (étude de complétude de la partie 5). »
+
 ## D13 · Formes juridiques et tailles : ce qui change
 
 **Question.** La forme juridique ou la taille d'une entreprise change-t-elle ce que PILIQI lui permet ?
@@ -2146,7 +2153,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 3. Frais d'approche : répartis entre les lignes de l'achat selon leur valeur, par cumul, au centime ; la facture d'un transporteur rattachée à l'achat est un achat, jamais aussi une charge.
 4. Monnaie : taux à huit décimales et sa source ; jusqu'au 31/12/2026, le dernier taux de la BCE au jour de l'exigibilité ; dès le 01/01/2027, le taux public de l'arrêté prévu par l'art. L. 213-77 du CIBS ; pour une importation, le taux de la déclaration en douane ; le même taux sert au coût du stock.
 5. Franchise en base : achat dans l'Union et importation refusés. Forfait agricole et activité exonérée : TVA ni calculée ni déclarée, phrase grise, comme pour une charge.
-6. Règles : `achats-et-stock.md` (« Achats hors de France », grand livre du stock), `prix-et-tva.md` (« Achats »), `tva-exigible-et-regimes.md` (« TVA d'une période », « Réelle », « Rythme de la CA3 »).
+6. Règles : `achats-et-stock.md` (« Achats hors de France », grand livre du stock), `prix-et-tva-des-achats.md` (« Achats »), `tva-exigible-et-regimes.md` (« TVA d'une période », « Réelle », « Rythme de la CA3 »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -2163,6 +2170,14 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - La répartition des frais d'approche selon la valeur des lignes convient-elle, ou faut-il pouvoir les répartir selon le poids ou la quantité ?
 
 **État.** Décision prise le 09/12/2026 (règles G6). Maquette à mettre à jour (facture d'achat : nature de l'achat, monnaie, dédouanement, frais d'approche ; lignes de la CA3 tirées des achats). Réponse d'un professionnel : en attente.
+
+**Complément du 10/12/2026 (étude de la partie 5).**
+
+- **Ce que PILIQI fait, nouveau point :** « Le coût d'entrée d'une ligne d'achat déduit l'escompte déjà déduit sur la facture, et comprend la TVA non récupérable en franchise en base, au remboursement forfaitaire agricole et en activité exonérée de TVA ; le coût moyen se recalcule à chaque entrée (R50). »
+- **Règles, à compléter par :** « `achats-et-stock.md` (« Coût d'entrée et coût moyen ») ; la partie « Achats » de `prix-et-tva.md` passe dans `prix-et-tva-des-achats.md`. »
+- **Ce sur quoi repose la décision, à compléter par :** « Plan comptable général (règlement ANC n° 2014-03), art. 213-31 : lu le 10/12/2026 (version consolidée au 01/01/2026). Le coût d'acquisition des stocks y est le prix d'achat, droits de douane et taxes non récupérables compris, après déduction des rabais, remises et escomptes de règlement, plus le transport, la manutention et les coûts directement attribuables : la mention « non relu » est levée. Art. 213-34 et 213-35 (méthode du coût moyen pondéré, la même pour des stocks de même nature) : lus le même jour. »
+- **Questions au professionnel, à compléter par :** « L'arrêté prévu par l'art. L. 213-77 du CIBS (taux de change dès le 01/01/2027) n'a pas été trouvé le 10/12/2026 : est-il publié ? »
+- **État, à compléter par :** « Complétée le 10/12/2026 (étude de complétude de la partie 5). »
 
 ## R13 · Circuit international : facture électronique ou e-reporting
 
@@ -2233,6 +2248,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 09/12/2026 (règles G9). Maquette à mettre à jour (module 10 : avoir rattaché à une charge). Réponse d'un professionnel : en attente.
 
+**Complément du 10/12/2026 (étude de la partie 5).**
+
+- **Ce que PILIQI fait, nouveau point :** « Un avoir fournisseur sur un achat de marchandises suit la même règle : le stock sort le jour du retour ; la TVA diminue au mois de la date de la note, ou au mois en cours quand ce mois est déjà déclaré ; un retour sans note reste « Note d'avoir à recevoir » et ne diminue encore aucune TVA (R53). L'avoir sans retour (rabais, ristourne, escompte obtenu après coup), qui baisserait le coût de ce qui reste en stock, attend la réponse de l'éditeur et ne se code pas d'ici là. »
+- **Règles, à compléter par :** « `achats-et-stock.md` (avoir fournisseur), `prix-et-tva-des-achats.md` (« Achats »), `tva-exigible-et-regimes.md` (« TVA d'une période »). »
+- **État, à compléter par :** « Complétée le 10/12/2026 (étude de complétude de la partie 5). »
+
 ## R15 · Détaxe : avoir sur un ticket qui porte un bordereau
 
 **Question.** Un voyageur rend un article d'un ticket dont le bordereau de détaxe est noté. Que deviennent le bordereau et la TVA ?
@@ -2281,7 +2302,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. La TVA étrangère est recopiée de la facture, à part.
 2. La facture entre dans la liste « TVA étrangère à régulariser », dont elle sort quand la régularisation est notée (facture rectificative, remboursement obtenu, ou autre avec un motif).
 3. La TVA française de l'acquisition se calcule comme pour toute acquisition (R12).
-4. Règles : `prix-et-tva.md` (« Achats »).
+4. Règles : `prix-et-tva-des-achats.md` (« Achats »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -3417,6 +3438,278 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 10/12/2026 (étude de complétude de la partie 4, repère D9 de `etudes/partie-04.md`). Règle à compléter. Réponse d'un professionnel : en attente.
 
+## R50 · Coût d'entrée d'un produit dans le stock et méthode d'évaluation
+
+**Question.** Quel coût entre au stock quand un achat se valide, et comment PILIQI valorise-t-il le stock ?
+
+**Décision de Claude.**
+- Le coût d'entrée d'une ligne d'achat est son HT net de la facture (remise de la ligne et escompte déjà déduit sur la facture), plus sa part des frais d'approche et des droits de douane, plus la TVA que la société ne peut pas déduire.
+- Le stock se valorise au coût moyen pondéré, recalculé à chaque entrée : c'est la seule méthode de PILIQI.
+
+**Pourquoi**
+
+- Le coût d'acquisition d'un stock comprend le prix d'achat, les droits de douane et les taxes non récupérables, après déduction des rabais, remises et escomptes de règlement obtenus, plus le transport, la manutention et les coûts directement attribuables. La règle est la même en comptabilité et en fiscalité.
+- Des biens interchangeables s'évaluent au coût moyen pondéré, calculé à chaque entrée ou sur une période courte, ou au premier entré, premier sorti ; le dernier entré, premier sorti est écarté. PILIQI garde une seule méthode, la même chaque année, celle que le plan applique déjà (10 en stock à 4,0000 € et 10 achetés à 5,0000 € : 4,5000 €).
+- Un escompte conditionnel, payé seulement en cas de règlement rapide, n'est pas obtenu à la facture : il ne réduit pas le coût d'entrée.
+- En franchise en base, au remboursement forfaitaire agricole et en activité exonérée de TVA, la TVA d'un achat n'est pas récupérable : elle fait partie du coût, comme pour une charge (`charges-et-tva.md`) et pour un établissement hors des territoires de la TVA (`territoires-et-ventes-hors-de-france.md`).
+- La TVA étrangère facturée à tort n'est ni déductible ni dans le coût (R16) : elle se régularise.
+
+**Ce que PILIQI fait**
+
+1. 073 garde la remise de chaque ligne et un « Escompte déduit sur la facture », en montant HT, seulement quand la facture l'a déjà déduit ; il se répartit entre les lignes selon leur HT, par cumul, au centime, comme les frais d'approche, et baisse leur coût d'entrée ; la TVA reste celle qu'écrit la facture.
+2. Un escompte conditionnel ne se saisit pas sur l'achat et ne baisse pas le coût. Obtenu plus tard, il relèverait de l'avoir sans retour (R53, point 4), qui attend la réponse de l'éditeur.
+3. En franchise en base, au remboursement forfaitaire agricole et en activité exonérée de TVA, la TVA de la facture d'un fournisseur établi en France ou à Monaco se répartit sur ses lignes par cumul, au centime, et entre dans leur coût d'entrée ; aucune n'est déductible.
+4. Coût d'entrée unitaire d'une ligne : (HT net + part des frais d'approche et des droits + TVA non récupérable) ÷ quantité, au dix-millième le plus proche (un demi au-dessus).
+5. Coût moyen après une entrée : (valeur du stock + coût d'entrée de la ligne) ÷ (quantité en stock + quantité entrée), au dix-millième le plus proche. Quand le stock avant l'entrée est nul ou négatif (vente sans stock), le coût moyen devient le coût d'entrée unitaire, et la valeur la quantité après l'entrée × ce coût, jamais sous 0 € (− 2 en stock, 10 entrés à 5,0000 € : 8 en stock à 5,0000 €, valeur 40,00 €).
+6. Une vente sort au coût moyen sans le changer ; un retour au fournisseur sort au coût de sa ligne et recalcule le coût moyen (règle existante).
+7. Chaque mouvement garde la quantité, la valeur et le coût moyen après lui ; la valeur du stock à une date se lit au dernier mouvement de chaque produit à cette date, jamais en rejouant tout le grand livre.
+8. Le barème prend pour prix d'achat le coût d'entrée, TVA non récupérable comprise, comme le seuil de revente à perte (R54) : qui ne peut pas déduire la TVA de ses achats vend sans TVA, et rien ne compte deux fois.
+9. Règles : `achats-et-stock.md` (« Coût d'entrée et coût moyen »), `prix-et-tva-des-achats.md` (« Achats » : escompte et TVA non récupérable), `prix-et-tva.md` (« Arrondi du prix de vente »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Plan comptable général (règlement ANC n° 2014-03), art. 213-31 (coût d'acquisition), 213-34 (coût moyen pondéré à chaque entrée ou sur une période au plus égale à la durée moyenne de stockage, ou premier entré, premier sorti) et 213-35 (même méthode pour les stocks de même nature et de même usage) : lus le 10/12/2026 (version consolidée au 01/01/2026).
+- BOI-BIC-PDSTK-20-20-10-10, version du 12/09/2012 en vigueur, § 1, § 20, § 30, § 40 et § 140 : lu le 10/12/2026.
+- Code de commerce, L. 123-12 : lu le 10/12/2026 (codes.droit.org, édition du 01/12/2026). CGI, art. 38, 3 : lu le 10/12/2026 (codes.droit.org, édition du 21/11/2026).
+- R12 et R16 (frais d'approche, droits de douane, TVA étrangère).
+
+**Questions au professionnel**
+
+- L'escompte conditionnel ne se déduit-il du coût qu'une fois obtenu, par la note d'avoir du fournisseur ?
+- L'arrondi du coût moyen au dix-millième le plus proche convient-il ?
+- Une société mixte (`charges-et-tva.md`, « Société mixte ») doit-elle appliquer son prorata à la TVA de ses marchandises, ce que PILIQI ne fait pas ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 5, repère D1 de `etudes/partie-05.md`). Règles à compléter. Maquette à mettre à jour (E5.5, F5.17). Réponse d'un professionnel : en attente.
+
+## R51 · Inventaire de fin d'exercice, état du stock à une date, dépréciation
+
+**Question.** Que PILIQI doit-il donner à la société pour l'inventaire de fin d'exercice, et qui fixe une dépréciation ?
+
+**Décision de Claude.**
+- PILIQI donne l'état du stock valorisé au coût moyen à toute date, en PDF et en Excel, établissement par établissement.
+- Le comptage qui corrige les quantités vient de la partie 19.
+- Une dépréciation est une écriture de la comptabilité (étape 5), jamais un mouvement de stock.
+
+**Pourquoi**
+
+- Tout commerçant contrôle par inventaire, au moins une fois tous les douze mois, l'existence et la valeur des éléments de son patrimoine.
+- Les stocks s'évaluent au prix de revient, ou au cours du jour à la clôture s'il est plus bas ; l'écart se constate par une dépréciation, quand la perte est probable et chiffrée, sans forfait.
+- PILIQI connaît les quantités et le coût moyen du grand livre ; il ne connaît ni l'état réel des articles ni leur cours du jour : il prépare, le comptable décide.
+
+**Ce que PILIQI fait**
+
+1. La fenêtre « État du stock à une date » (N5.8) s'ouvre depuis « Produits » et depuis « Télécharger les documents » ; la date se choisit, la fin du dernier exercice proposée, jamais une date à venir.
+2. Pour chaque produit suivi en stock à cette date : référence, nom, quantité, coût moyen, valeur HT, date de la dernière vente ; total de l'établissement. Un produit à quantité négative compte 0 € et se liste à part ; un objet d'occasion compte à son prix d'achat ; un objet « en dépôt » n'y entre pas.
+3. Les chiffres se lisent dans la quantité et la valeur gardées après chaque mouvement (R50), jamais en relisant tous les documents.
+4. L'état dit « Quantités du grand livre, sans comptage » tant que l'établissement n'a pas de fiche de comptage validée à cette date (partie 19).
+5. L'état se montre au propriétaire et à qui a « Produits : voir la valeur totale du stock » dans l'établissement, sans l'autorisation « télécharger les documents par période », puisqu'il ne contient aucun document ; dans l'espace de la société, pour chaque établissement où la personne voit la valeur du stock ; le cabinet lié et l'expert-comptable déclaré le lisent par leur lecture du stock (`isolation-et-lectures.md`) ; le téléchargement s'inscrit au journal d'audit (date, établissement, format, jamais son contenu).
+6. PILIQI ne calcule aucune dépréciation ; l'aide dit que le comptable la fixe, et la colonne « Dernière vente » l'aide à repérer le stock qui ne se vend plus.
+7. Règles : `achats-et-stock.md` (« État du stock à une date »), `emails-audit-fichiers.md` (« Téléchargement des documents par période »), `isolation-et-lectures.md` (« Société »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code de commerce, L. 123-12 : lu le 10/12/2026 (codes.droit.org, édition du 01/12/2026). CGI, art. 38, 3 : lu le 10/12/2026 (codes.droit.org, édition du 21/11/2026).
+- BOI-BIC-PDSTK-20-20-10-20 et BOI-BA-BASE-20-30-20-10 (dépréciation) : résumés.
+- BOI-BIC-PDSTK-20-20-10-10, § 20 : lu le 10/12/2026.
+
+**Questions au professionnel**
+
+- Un état tiré du grand livre, sans comptage, est-il un document de travail utile à l'inventaire tant que la partie 19 n'est pas codée ?
+- Une quantité négative se compte-t-elle bien à zéro ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 5, repère D2 de `etudes/partie-05.md`). Règles à compléter. Maquette à mettre à jour (N5.8, E5.1, E5.12). Réponse d'un professionnel : en attente.
+
+## R52 · Valider une facture d'achat : ce qui est exigé, ce qui s'aide, la facture reçue refusée
+
+**Question.** Que PILIQI exige-t-il avant de valider un achat, et que devient le brouillon d'une facture reçue que la société refuse ou conteste ?
+
+**Décision de Claude.**
+- La validation exige le fournisseur, le numéro et la date de sa facture et, par taux, le HT et la TVA qu'elle écrit.
+- Une aide liste les autres mentions, sans que PILIQI les vérifie.
+- Le brouillon d'une facture reçue refusée ne se valide jamais ; celui d'une facture contestée, pas tant qu'elle reste contestée.
+- Une facture validée ne se refuse plus : elle se corrige par un avoir du fournisseur.
+
+**Pourquoi**
+
+- La TVA ne se déduit que si elle figure sur une facture qui porte les mentions de la loi ; depuis le 01/09/2026, le SIREN du client, la catégorie de l'opération, l'option pour les débits et l'adresse de livraison quand elle diffère s'y ajoutent.
+- Le numéro du fournisseur est le seul moyen de reconnaître une facture et d'éviter de la saisir deux fois (R55).
+- Une facture refusée n'est pas due : elle ne doit ni entrer en stock ni ouvrir une déduction ; les statuts du cycle de vie se transmettent par la plateforme (partie 9).
+
+**Ce que PILIQI fait**
+
+1. « Valider » est refusé sans numéro ou sans date de la facture du fournisseur : « Saisissez le numéro et la date de la facture du fournisseur : ils sont sur sa pièce. » La facture que crée le livre de police garde le n° de police (règle existante). Un achat « Facture à recevoir », si l'éditeur le retient (question Q5.4 de `etudes/partie-05.md`), garderait le numéro et la date du bon de livraison jusqu'à l'arrivée de la facture, sans que sa TVA compte.
+2. Une bulle « i » de 073 liste les mentions dont dépend la déduction (nom, adresse et n° de TVA du fournisseur, SIREN de votre société, date et numéro, désignation, quantité, prix HT, taux et montant de la TVA par taux) et dit : « S'il en manque une, demandez une facture rectificative au fournisseur. » PILIQI ne les vérifie pas.
+3. Le brouillon importé d'une facture reçue, refusée ou contestée par le propriétaire ou un administrateur autorisé, porte « Refusée » ou « Contestée ». Refusé, il ne se valide jamais ; contesté, il ne se valide pas tant que la facture reste contestée. Il n'entre pas en stock, et les produits qu'il proposait de créer ne naissent pas ; une facture rectificative reçue ensuite arrive en nouveau brouillon.
+4. Une facture déjà validée ne se refuse plus dans PILIQI : la société demande un avoir au fournisseur (R53).
+5. Règles : `achats-et-stock.md` (pièce et validation d'une facture d'achat), `facture-electronique.md` (« Import d'une facture reçue »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CGI, art. 271, II, 1, a, et annexe II, art. 242 nonies A ; au CIBS dès le 01/01/2027 (ordonnance n° 2026-671), article du droit à déduction non trouvé le 10/12/2026.
+- Décret n° 2022-1299 et FAQ de la DGFiP sur les mentions nouvelles : résumés.
+- Norme XP Z12-012 et statuts du cycle de vie : résumés (partie 9).
+- Analyse de Claude, à confirmer dans la norme : le statut « en litige » n'est pas définitif, la facture pouvant encore être approuvée ou refusée ; d'où la différence entre un brouillon refusé et un brouillon contesté.
+
+**Questions au professionnel**
+
+- Une facture d'achat sans le SIREN du client reste-t-elle déductible tant que les autres mentions y sont ?
+- La date exigée est-elle celle de la facture, et non celle de sa réception ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 5, repère D3 de `etudes/partie-05.md`). Règles à compléter. Maquette à mettre à jour (E5.5, E5.6). Réponse d'un professionnel : en attente.
+
+## R53 · Avoir d'un fournisseur sur un achat : date de la note, retour sans note, avoir sans retour
+
+**Question.** Quand la TVA déductible d'un achat de marchandises diminue-t-elle après un retour ou une réduction de prix, et que fait PILIQI tant que la note d'avoir du fournisseur n'est pas arrivée ?
+
+**Décision de Claude.**
+- Le stock sort le jour du retour.
+- La TVA déductible diminue au mois de la date de la note d'avoir du fournisseur, ou au mois en cours quand ce mois est déjà déclaré.
+- Un retour sans note reste « Note d'avoir à recevoir » et ne réduit encore aucune TVA.
+- Un avoir sans retour (rabais, ristourne, escompte obtenu après coup) réduirait la TVA déductible et le coût de la part encore en stock : ce point attend la réponse de l'éditeur et ne se code pas d'ici là.
+
+**Pourquoi**
+
+- La règle est celle d'un avoir sur une charge (R14) : le client réduit sa déduction de la TVA que porte la note d'avoir, quand il la détient ; une note « nette de taxe » n'oblige à rien réduire.
+- La marchandise retournée n'est plus en stock dès son départ, note ou pas.
+- Une réduction de prix obtenue après l'achat baisse le coût d'acquisition (R50) ; elle ne touche que ce qui reste en stock, le reste ayant déjà été vendu.
+
+**Ce que PILIQI fait**
+
+1. Un avoir fournisseur porte la date du retour, qui date son mouvement de stock, et, quand elle est reçue, la date de la note du fournisseur, qui date sa TVA ; sans note, il s'émet « Note d'avoir à recevoir » : le stock sort, aucune TVA ne diminue, ses montants restent ceux que PILIQI propose.
+2. « Noter la note d'avoir » (N5.7) recopie le numéro, la date, la pièce et les montants par taux de la note, qui priment, avec les tolérances des achats ; la date ne peut pas être à venir.
+3. La TVA de l'avoir compte au mois de la date de la note ; quand ce mois est déjà déclaré, au mois en cours, avec le message de retard de `tva-exigible-et-regimes.md`.
+4. Avoir sans retour, en attente de la réponse de l'éditeur, qui ne se code pas d'ici là : la règle de l'éditeur limite aujourd'hui l'avoir fournisseur à ce qui reste retournable et en stock (C12 de `etudes/partie-05.md`). S'il est retenu, il porte, sur une ligne de la facture d'achat, un montant HT sans quantité ; il ne rend jamais plus que le HT restant de la ligne ; il baisse la valeur du stock du produit de : HT de l'avoir sur la ligne × (le plus petit du stock du produit et de la quantité de la ligne) ÷ quantité de la ligne, arrondi une fois au centime, jamais sous 0 € ; le reste est un rabais obtenu sur des marchandises vendues, que la comptabilité reprend (étape 5).
+5. Tant qu'une note manque, l'avoir est dans le filtre « Note d'avoir à recevoir » de 019 ; il est aussi, dès son émission, « pièce du fournisseur manquante » dans « À faire », comme le veut la règle de l'éditeur sur la pièce du fournisseur : le délai de 30 jours que proposait l'étude n'est pas retenu.
+6. Règles : `achats-et-stock.md` (avoir fournisseur), `prix-et-tva-des-achats.md` (« Achats »), `tva-exigible-et-regimes.md` (« TVA d'une période »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- R14 et ses sources (BOI-TVA-DECLA-30-20-20-20 ; directive 2006/112/CE, art. 185 ; CIBS L. 224-7, L. 224-2, L. 224-3).
+- BOI-BIC-PDSTK-20-20-10-10, § 40 (rabais, remises et escomptes obtenus) : lu le 10/12/2026.
+- Plan comptable général, art. 213-31 (coût d'acquisition après déduction des rabais, remises et escomptes de règlement) : lu le 10/12/2026 (version consolidée au 01/01/2026).
+
+**Questions au professionnel**
+
+- Les deux questions de R14.
+- La baisse du coût au prorata de ce qui reste en stock convient-elle, si l'éditeur retient l'avoir sans retour ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 5, repère D4 de `etudes/partie-05.md`). Point 4 en attente de la réponse de l'éditeur, non codé d'ici là. Règles à compléter. Maquette à mettre à jour (N5.3, N5.7, E5.7). Réponse d'un professionnel : en attente.
+
+## R54 · Seuil de revente à perte, barème et prix imposés
+
+**Question.** Le barème et la fiche d'un produit peuvent-ils fixer un prix de vente sous le prix d'achat effectif ?
+
+**Décision de Claude.**
+- Le barème ne propose jamais un prix arrondi sous le seuil de revente à perte : il prend le cran suivant de sa formule.
+- La fiche avertit, sans refuser, quand le prix saisi est sous ce seuil.
+- Un produit à prix imposé (livre) n'a pas de barème.
+
+**Pourquoi**
+
+- Il est interdit de revendre, ou d'annoncer la revente, d'un produit en l'état à un prix inférieur à son prix d'achat effectif : le prix unitaire net de la facture d'achat, moins les autres avantages financiers, plus les taxes sur le chiffre d'affaires, les taxes spécifiques et le prix du transport. L'amende peut atteindre 0,4 % du chiffre d'affaires annuel hors taxes réalisé en France lors du dernier exercice clos, ou la moitié des dépenses de publicité quand une annonce fait état du prix (et non 75 000 €, comme le disait l'étude d'après des résumés).
+- Pour les denrées alimentaires et les aliments pour animaux de compagnie revendus en l'état au consommateur, le seuil est majoré de 10 % jusqu'au 15/04/2028 ; les fruits et légumes frais et les bananes en sont exclus.
+- La loi admet des exceptions (cessation ou changement d'activité, fin de saison, produits démodés ou dépassés techniquement, réapprovisionnement à la baisse, alignement sur un concurrent pour une petite surface de vente, produits périssables menacés, soldes) : PILIQI ne peut pas refuser, il avertit.
+- Le réapprovisionnement à la baisse remplace le prix d'achat effectif par celui de la nouvelle facture : la loi elle-même retient donc la dernière facture.
+- Sans bénéfice, un coût de 18,7497 € HT à 20 % donne 22,49964 € ; l'euro le plus proche (22,00 €), le multiple de 5 € le plus proche (20,00 €) et le prix en 9 (19,00 €) seraient sous le seuil de 22,50 €.
+
+**Ce que PILIQI fait**
+
+1. Le seuil d'un produit est le coût d'entrée unitaire de sa dernière ligne d'achat validée (R50), TVA non récupérable comprise, ou, sans achat validé, le coût saisi à son inventaire d'ouverture, × (1 + le taux de TVA que porte sa vente, 0 % sans TVA), arrondi au centime supérieur ; pour un objet d'occasion vendu sur la marge, son prix d'achat. Il se tient à chaque achat validé.
+2. Un produit coché « Denrée alimentaire ou aliment pour animaux de compagnie revendu en l'état au consommateur » (jamais des fruits et légumes frais ni des bananes) a son seuil multiplié par 1,10, puis arrondi de nouveau au centime supérieur, coefficient daté, jusqu'au 15/04/2028.
+3. Le barème calcule comme aujourd'hui ; si le prix arrondi est sous le seuil, il prend le cran suivant de la formule (l'euro suivant, le multiple de 5 € suivant, le prix en 9 de la dizaine suivante) jusqu'à ne plus y être : 23,00 €, 25,00 € et 29,00 € dans l'exemple ; sans « Arrondir », ou quand la formule laisse le prix tel quel, le seuil lui-même. « Essayer le barème » le montre avec « Arrondi au-dessus : le prix le plus proche serait sous votre prix d'achat. »
+4. Sur la fiche, un prix saisi sous le seuil s'enregistre après l'avertissement « Ce prix est sous votre prix d'achat : la revente à perte est interdite, sauf exceptions (fin de série, cessation d'activité…). », inscrit au journal d'audit.
+5. Un produit coché « Prix imposé (livre) » n'est jamais tarifé par le barème : son prix se saisit sur la ligne d'achat qui le crée, puis sur sa fiche. Le livre entre dans les « Limites connues » : PILIQI ne contrôle pas la fourchette de 95 % à 100 % du prix fixé par l'éditeur. La presse reste avec les autres prix fixés par un tiers, à étudier dans un lot à part (règle de l'éditeur).
+6. La remise à la vente sous le seuil est la question Q5.7 de `etudes/partie-05.md` (partie 6).
+7. Règles : `prix-et-tva.md` (« Arrondi du prix de vente »), `catalogue.md` (cases de la fiche), `societe-et-etablissements.md` (« Limites connues »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code de commerce, L. 442-5 (loi n° 2025-337 du 14/04/2025, art. 2) : lu le 10/12/2026 (codes.droit.org, édition du 01/12/2026). Il donne le prix d'achat effectif, l'amende de 0,4 % du chiffre d'affaires, le coefficient de 0,9 du grossiste qui ne vend qu'à des professionnels indépendants, et ses sept exceptions.
+- Majoration de 10 % : loi n° 2020-1525 du 07/12/2020, art. 125, modifiée par la loi n° 2023-221 du 30/03/2023 (exclusion des fruits et légumes frais et des bananes, sauf arrêté) et par la loi n° 2025-337 (prolongation jusqu'au 15/04/2028) : résumés lus le 10/12/2026 (Deloitte Société d'Avocats, Pleinchamp ; rapport de l'Assemblée nationale n° 2340 du 13/03/2024) ; texte consolidé non relu (Légifrance refuse la lecture automatique).
+- Loi n° 81-766 du 10/08/1981 (prix du livre, vente entre 95 % et 100 % du prix fixé) : résumé du ministère de la culture, lu le 10/12/2026.
+
+**Questions au professionnel**
+
+- Le seuil sur la dernière facture convient-il, plutôt que celui des articles vendus ou le coût moyen ?
+- Un arrêté a-t-il rendu la majoration de 10 % à certains fruits et légumes frais depuis 2024 ?
+- Les droits de douane comptent-ils parmi les taxes spécifiques du prix d'achat effectif ?
+- Pour une entreprise qui ne récupère pas la TVA (franchise en base), la TVA payée à l'achat entre-t-elle dans le prix d'achat effectif, comme le fait PILIQI ?
+- Le coefficient de 0,9 du grossiste, que PILIQI n'applique pas, doit-il être offert ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 5, repère D5 de `etudes/partie-05.md`). Règles à compléter. Maquette à mettre à jour (E5.9, E5.2). Plan L19 corrigé (C10 de l'étude). Réponse d'un professionnel : en attente.
+
+## R55 · Une facture d'achat saisie deux fois
+
+**Question.** Comment PILIQI empêche-t-il qu'une même facture du fournisseur entre deux fois, et que sa TVA se déduise deux fois ?
+
+**Décision de Claude.**
+- Dans un établissement, une seconde facture d'achat du même fournisseur avec le même numéro (sans la casse) est refusée par la base, et un numéro qui lui ressemble avertit.
+- Entre deux établissements de la société, et entre un achat et une charge, PILIQI ne refuse rien mais signale le doublon dans l'« À faire » de l'espace de la société.
+
+**Pourquoi**
+
+- Une TVA ne se déduit qu'une fois, et une marchandise n'entre qu'une fois en stock.
+- Un fournisseur numérote ses factures sans doublon : le couple fournisseur et numéro désigne une seule facture.
+- Les charges refusent déjà une seconde charge du même fournisseur avec le même numéro dans la société (`charges-et-tva.md`).
+- Refuser dans un établissement l'achat déjà saisi dans un autre révélerait cet autre établissement, ce qu'aucun écran d'un établissement ne fait (`isolation-et-lectures.md`).
+
+**Ce que PILIQI fait**
+
+1. Le numéro du fournisseur s'enregistre tel que saisi ; la base refuse deux factures validées du même établissement, du même fournisseur et du même numéro, comparé sans la casse ni les espaces de tête et de fin, hors la facture que crée le livre de police et, si l'éditeur le retient (question Q5.4 de `etudes/partie-05.md`), un achat « Facture à recevoir » tant que sa facture n'est pas notée.
+2. Une forme compacte du numéro (minuscules, sans espace, tiret, point ni barre) ne sert qu'à avertir, jamais à refuser, puisque « 1-23 » et « 12-3 » s'y confondent : à l'enregistrement d'un brouillon, PILIQI avertit « Cette facture du fournisseur ressemble à une facture déjà saisie dans cet établissement, sous le n° <numéro PILIQI> : vérifiez avant de valider. » ; le refus de la base dit « Cette facture du fournisseur est déjà saisie dans cet établissement, sous le n° <numéro PILIQI>. »
+3. Un avoir fournisseur suit la même règle sur le numéro de la note, pour la même facture d'achat ; un numéro vide (« Note d'avoir à recevoir ») n'entre pas dans ce refus.
+4. Chaque nuit, et à chaque validation, PILIQI cherche dans la société le même fournisseur et le même numéro, dans sa forme compacte, entre deux établissements, et entre un achat et une charge qui désigne la fiche de ce fournisseur, par une requête filtrée par la société et limitée aux colonnes nommées ; il les montre dans la carte « Achats à vérifier » de l'« À faire » de l'espace de la société (N5.9), au propriétaire et à l'administrateur de tous les établissements, chaque paire seulement à qui voit ses deux pièces, jamais dans un établissement.
+5. « C'est vérifié », inscrit au journal d'audit, retire un doublon voulu ; sinon la société corrige par un avoir fournisseur ou par la correction de la charge.
+6. Règles : `achats-et-stock.md` (numéros d'une facture d'achat), `charges-et-tva.md` (« Fenêtre « Ajouter une charge » »), `tableau-de-bord.md` (« À faire » de l'espace de la société), `isolation-et-lectures.md` (« Société »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CGI, art. 271 ; au CIBS dès le 01/01/2027, article non trouvé le 10/12/2026.
+- `charges-et-tva.md` (« Fenêtre « Ajouter une charge » ») et plan L17 (« anciennes maquettes n° 2 (doublon d'une facture d'achat) »).
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 5, repère D6 de `etudes/partie-05.md`). Règles à compléter. Maquette à mettre à jour (N5.9, E5.5 ; voir C9 de l'étude). Réponse d'un professionnel : en attente (sans question de droit).
+
+## R56 · Contributions comprises dans le prix : éco-contribution DEEE et rémunération pour copie privée
+
+**Question.** Comment PILIQI montre-t-il sur les ventes l'éco-contribution d'un équipement électrique et la rémunération pour copie privée d'un support d'enregistrement ?
+
+**Décision de Claude.**
+- La fiche d'un produit et d'un article fabriqué garde, facultatifs, le montant unitaire TTC de son éco-contribution DEEE et celui de sa copie privée ; chaque ligne de vente les recopie et les fige.
+- Le ticket et la facture les montrent « dont » sous la ligne, avec le montant unitaire ; ils restent dans le prix et dans la base de la TVA, et une remise ne les réduit jamais.
+- La facture d'un professionnel porte en pied le total de la copie privée, l'existence de sa notice, l'adresse du site où la lire et la faculté de remboursement.
+
+**Pourquoi**
+
+- Le vendeur d'un équipement électrique ou électronique ménager neuf fait apparaître sur sa facture, en plus du prix unitaire, le coût unitaire de la gestion de ses déchets, qu'il répercute à l'identique jusqu'au client final, sans réfaction.
+- Pour l'ameublement, l'obligation d'affichage valait « jusqu'au 1er janvier 2026 » ; le code n'a pas été prolongé : PILIQI n'en a pas de champ.
+- Le vendeur d'un support d'enregistrement porte à la connaissance de l'acquéreur le montant de la copie privée, l'existence d'une notice explicative et l'adresse du site où la lire ; dans un lieu de vente, par un affichage près du support, hors de PILIQI ; pour un acquéreur professionnel, en pied de facture, avec la mention de la faculté de remboursement ; l'amende peut atteindre 3 000 €.
+- Ces montants font partie du prix : ils portent la TVA du produit.
+
+**Ce que PILIQI fait**
+
+1. La fiche porte « Éco-contribution DEEE (TTC, comprise dans le prix) » et « Copie privée (TTC, comprise dans le prix) », vides par défaut, modifiables à tout moment par qui modifie la fiche, chaque changement inscrit au journal d'audit. Un objet d'occasion n'a pas d'éco-contribution, due seulement sur un équipement neuf.
+2. Chaque ligne de vente recopie ces montants × la quantité, figés à son enregistrement ; une remise ou un prix de ligne qui laisserait la ligne sous leur somme est refusé : « Une remise ne réduit pas l'éco-contribution ni la copie privée. » ; un retour les rend pour la quantité qu'il rend.
+3. Le ticket, la facture, l'avoir, le devis et leur PDF écrivent sous la ligne « dont éco-contribution : 2 × 0,42 € = 0,84 € » et « dont copie privée : 1 × 8,00 € = 8,00 € ». La facture d'un client professionnel écrit en pied le total de la copie privée, l'existence de sa notice explicative, l'adresse du site où la consulter et la faculté de remboursement de la copie privée acquittée.
+4. Ces montants restent dans le TTC et le HT de la ligne, au taux du produit, sans ligne de TVA à part.
+5. L'affichage de la copie privée près du support, dans le lieu de vente, reste à l'établissement, hors de PILIQI. L'adresse du site de la notice est un paramètre relu au lot qui le code.
+6. Règles : `catalogue.md` (fiche d'un produit et d'un article fabriqué), `prix-et-tva.md` (« Calcul d'une vente »), `documents-de-vente.md` (« Autres lignes et notes »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code de l'environnement, L. 541-10-20 (loi n° 2021-1485, art. 12) : lu le 10/12/2026 (codes.droit.org, édition du 26/11/2026). Il vise les seuls équipements ménagers, et « tout nouvel » équipement.
+- Code de l'environnement, L. 541-10-21 : lu le 10/12/2026 (même édition), « Jusqu'au 1er janvier 2026 », sans prolongation ; la proposition de loi n° 1315 de l'Assemblée nationale n'y figure pas.
+- CPI, L. 311-4-1, R. 311-9, R. 311-10 et R. 311-11 : lus le 10/12/2026 (codes.droit.org, édition du 28/11/2026) ; l'édition signale une décision QPC n° 2026-1197 sur L. 311-4-1, non lue.
+- Arrêté du 24/01/2014 (adresse du site de la notice, copieprivee.culture.gouv.fr d'après une copie publiée par l'OMPI) : non relu.
+
+**Questions au professionnel**
+
+- « En sus du prix unitaire » : la facture d'un professionnel doit-elle montrer le prix unitaire hors éco-contribution et l'éco-contribution à côté, plutôt que « dont » ?
+- Quel est le texte exact de la mention de la copie privée en pied de facture, et quelle est l'adresse actuelle du site de la notice ?
+- La décision QPC n° 2026-1197 change-t-elle L. 311-4-1 ?
+- La facture électronique transmet-elle ces montants comme une ligne ou comme une note (partie 9) ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 5, repère D7 de `etudes/partie-05.md`). Règles à écrire. Maquette à mettre à jour (E5.2, E5.3, N5.1). Réponse d'un professionnel : en attente.
+
 ## Q2 · Catégorie E ou O d'une prestation à un professionnel établi hors de l'Union (en attente de l'éditeur)
 
 - Règle actuelle : O (`facture-electronique.md`, écrite le 13/11/2026), contre le choix E de l'éditeur du 12/11/2026 (Q427).
@@ -3502,7 +3795,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R13 | Circuit international | Facture électronique entre assujettis établis en France ; e-reporting international « out » et « in », jamais pour une importation | `facture-electronique.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R14 | Avoir d'un fournisseur sur une charge | Rattaché à la charge, montants de la note, déduction réduite au mois de la note ; note « nette de taxe » sans TVA | `charges-et-tva.md`, `tva-exigible-et-regimes.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R15 | Détaxe : avoir sur un ticket qui porte un bordereau | Annuler puis refaire le bordereau dans PABLO ; après le visa, avoir sans TVA, base retirée des exportations | `territoires-et-ventes-hors-de-france.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
-| R16 | TVA d'un autre État membre facturée à tort | Ni déductible ni dans le coût ; liste « TVA étrangère à régulariser » ; TVA française de l'acquisition due et déductible | `prix-et-tva.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| R16 | TVA d'un autre État membre facturée à tort | Ni déductible ni dans le coût ; liste « TVA étrangère à régulariser » ; TVA française de l'acquisition due et déductible | `prix-et-tva-des-achats.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R17 | Paiement en ligne | Enregistré par PILIQI à la confirmation du prestataire, pour la somme entière, frais en charge ; argent directement à l'établissement | `paiements-et-avoirs.md`, `caisse-et-clotures.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R18 | Visa de détaxe pendant une suspension | Visa noté, régularisation au mois du visa, à reporter sur la déclaration faite hors de PILIQI | `territoires-et-ventes-hors-de-france.md`, `charges-et-tva.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R19 | TVA et clôture après la levée d'une suspension | Périodes non déclarées préparées de nouveau ou notées ; chaîne ancrée par la première période déclarée ou notée ; pas de clôture de l'exercice tant qu'une période manque | `charges-et-tva.md` | Décision de Claude du 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
@@ -3536,3 +3829,10 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R47 | Identifiants d'un fournisseur | SIREN exigé en France, SIRET facultatif ; facture reçue rattachée par SIRET, sinon par un SIREN sans ambiguïté ; SIREN figé sur la facture d'achat | `catalogue.md`, `facture-electronique.md`, `achats-et-stock.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; sans question de droit |
 | R48 | Pays ou territoire | Liste qui nomme l'outre-mer et Monaco ; Corse au code postal | `catalogue.md` | Décision prise le 10/12/2026 ; règle et maquette à mettre à jour ; sans question de droit |
 | R49 | SIREN de la société elle-même | Refusé sur une fiche de client et de fournisseur, comparé au seul SIREN de la société | `catalogue.md` | Décision prise le 10/12/2026 ; règle à écrire ; réponse en attente |
+| R50 | Coût d'entrée et méthode d'évaluation du stock | HT net (remises et escompte de la facture déduits) + frais d'approche et droits + TVA non récupérable ; coût moyen pondéré à chaque entrée, seule méthode ; stock négatif : coût de l'entrée | `achats-et-stock.md`, `prix-et-tva-des-achats.md`, `prix-et-tva.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
+| R51 | Inventaire de fin d'exercice | État du stock valorisé à toute date, PDF et Excel ; comptage en partie 19 ; dépréciation par la comptabilité, jamais un mouvement | `achats-et-stock.md`, `emails-audit-fichiers.md`, `isolation-et-lectures.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
+| R52 | Valider une facture d'achat | Numéro et date du fournisseur exigés ; aide sur les mentions ; brouillon reçu refusé jamais validé, contesté pas tant qu'il l'est ; facture validée corrigée par un avoir | `achats-et-stock.md`, `facture-electronique.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
+| R53 | Avoir d'un fournisseur sur un achat | Stock au retour ; TVA au mois de la note ; « Note d'avoir à recevoir » ; avoir sans retour en attente de l'éditeur, non codé | `achats-et-stock.md`, `prix-et-tva-des-achats.md`, `tva-exigible-et-regimes.md` | Décision prise le 10/12/2026 ; avoir sans retour soumis à l'éditeur (C12 de l'étude) ; règles et maquette à mettre à jour ; réponse en attente |
+| R54 | Revente à perte et barème | Jamais de prix arrondi sous le seuil ; cran suivant ; avertissement sur la fiche ; denrées et aliments pour animaux × 1,10 jusqu'au 15/04/2028 ; livre sans barème | `prix-et-tva.md`, `catalogue.md`, `societe-et-etablissements.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; plan L19 corrigé ; réponse en attente |
+| R55 | Facture d'achat en double | Refus dans l'établissement par la base sur le numéro sans la casse ; avertissement sur un numéro qui lui ressemble ; doublons entre établissements et avec une charge dans l'« À faire » de la société | `achats-et-stock.md`, `charges-et-tva.md`, `tableau-de-bord.md`, `isolation-et-lectures.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; sans question de droit |
+| R56 | Éco-contribution DEEE et copie privée | Montants sur la fiche, recopiés et figés sur la ligne, « dont » sous la ligne avec le montant unitaire, jamais réduits par une remise ; copie privée en pied de la facture d'un professionnel, avec sa notice et le remboursement | `catalogue.md`, `prix-et-tva.md`, `documents-de-vente.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |

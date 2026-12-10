@@ -5,7 +5,7 @@
 - Nom dans le code existant : `referentiel_autorisations_magasin`
 - Migration existante : `database/migrations/2026_10_02_095000_create_referentiel_autorisations_magasin_table.php`
 - État : à changer
-- Ce qui change : trois clés s'ajoutent : « Livre de police : inscrire un rachat » (S83), « Charges : déposer mes notes de frais » (S82) et « Articles fabriqués : créer et modifier » ; charges.valider en sort ; libellé, famille et modèles du vendeur et de l'observateur en base
+- Ce qui change : trois clés s'ajoutent : « Livre de police : inscrire un rachat » (S83), « Charges : déposer mes notes de frais » (S82) et « Articles fabriqués : créer et modifier » ; « Achats : saisir la TVA à la main » s'y ajoute (prix-et-tva-des-achats.md) ; charges.valider, fournisseur.create et service.create en sortent (« … : modifier » permet de créer, catalogue.md, 10/12/2026) ; produit.ajuster_stock prend le libellé « Produits : ajuster le stock (comptage, casse) et recevoir les alertes de stock » (10/12/2026) ; libellé, famille et modèles du vendeur et de l'observateur en base
 - Voir aussi : [Revue des tables qui ouvraient les établissements au cabinet et à l'expert-comptable](partie-03-cabinet-et-dossiers.md)
 
 ## Description
@@ -13,7 +13,7 @@
 - Ancien nom : `referentiel_autorisations_magasin`
 - Niveau : Site (globale) · portée `GLOBALE`
 - Modèle et scope : aucun : référentiel
-- État : à changer : trois clés s'ajoutent : « Livre de police : inscrire un rachat » (S83), « Charges : déposer mes notes de frais » (S82) et « Articles fabriqués : créer et modifier » ; charges.valider en sort ; libellé, famille et modèles du vendeur et de l'observateur en base
+- État : à changer : trois clés s'ajoutent : « Livre de police : inscrire un rachat » (S83), « Charges : déposer mes notes de frais » (S82) et « Articles fabriqués : créer et modifier » ; « Achats : saisir la TVA à la main » s'y ajoute (prix-et-tva-des-achats.md) ; charges.valider, fournisseur.create et service.create en sortent (« … : modifier » permet de créer, catalogue.md, 10/12/2026) ; produit.ajuster_stock prend le libellé « Produits : ajuster le stock (comptage, casse) et recevoir les alertes de stock » (10/12/2026) ; libellé, famille et modèles du vendeur et de l'observateur en base
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
@@ -38,17 +38,16 @@
 | `client.update` | Clients : modifier | commune | true | false |
 | `client.archiver` | Clients : archiver et restaurer | commune | false | false |
 | `fournisseur.view` | Fournisseurs : voir | articles | false | true |
-| `fournisseur.create` | Fournisseurs : créer | articles | false | false |
 | `fournisseur.update` | Fournisseurs : modifier | articles | false | false |
 | `produit.view` | Produits : voir | articles | true | true |
 | `produit.create` | Produits : créer | articles | false | false |
 | `produit.update` | Produits : modifier | articles | false | false |
 | `produit.archiver` | Produits : archiver et restaurer | articles | false | false |
-| `produit.ajuster_stock` | Produits : gérer le stock (alertes de stock bas ou négatif) | articles | false | false |
+| `produit.ajuster_stock` | Produits : ajuster le stock (comptage, casse) et recevoir les alertes de stock | articles | false | false |
 | `produit.voir_valeur_stock` | Produits : voir la valeur totale du stock | articles | false | false |
+| `facture_achat.tva_a_la_main` | Achats : saisir la TVA à la main | articles | false | false |
 | `prix_vente.regler` | Prix de vente : régler le barème automatique | articles | false | false |
 | `service.view` | Services : voir | commune | true | true |
-| `service.create` | Services : créer | commune | false | false |
 | `service.update` | Services : modifier | commune | false | false |
 | `stock.vendre_sans_stock` | Stock : vendre sans stock, après un avertissement | articles | false | false |
 | `vente.remises_et_prix` | Ventes : accorder des remises et fixer le prix d’un service | commune | false | false |

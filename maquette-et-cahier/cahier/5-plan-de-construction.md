@@ -984,13 +984,15 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - 026 et 064 « Prix de vente » (`{"v":"m","t":"pprix"}`), vus par `hperrin` et `mjoseph`, avec « Essayer le barème ».
 - **Tables** : inventaires d'ouverture et leurs lignes (portée établissement) ; barème de l'établissement.
 - **Règles appliquées** : `achats-et-stock.md`, « Un inventaire d'ouverture se saisit et se valide jusqu'à la première vente », « Une facture d'achat et un inventaire d'ouverture n'ont qu'une ligne par produit » ; `prix-et-tva.md`, « Arrondi du prix de vente » ; S50 (une ligne d'inventaire peut être un objet d'occasion au régime de la marge, codée en L43).
-- **Calculs** (S148) :
-  - coût 18,7497 € HT, TVA 20 %, sans bénéfice : prix exact 22,49964 € ;
-  - à l'euro le plus proche : 22,00 € ;
-  - au multiple de 5 € le plus proche : 20,00 € ;
-  - en 9 : un prix exact de 23,40 € donne 19,00 € (dizaine la plus proche 20 €, moins 1 €) ;
+- **Calculs** (S148 ; seuil de revente à perte, cahier/4 · R54) :
+  - coût 18,7497 € HT, TVA 20 %, sans bénéfice : prix exact 22,49964 €, seuil de revente à perte 22,50 € (arrondi au centime supérieur) ;
+  - à l'euro le plus proche : 22,00 € serait sous le seuil, d'où l'euro suivant, 23,00 € ;
+  - au multiple de 5 € le plus proche : 20,00 € serait sous le seuil, d'où le multiple suivant, 25,00 € ;
+  - en 9 : 19,00 € serait sous le seuil, d'où le prix en 9 de la dizaine suivante, 29,00 € ;
+  - en 9, au-dessus du seuil : coût 15,0000 € HT, TVA 20 %, bénéfice de 4,50 € (30 %) : prix exact 23,40 €, seuil 18,00 €, prix 19,00 € (dizaine la plus proche 20 €, moins 1 €) ;
   - le milieu monte : 22,50 € exacts donnent 23,00 € à l'euro et 25,00 € au multiple de 5 € ;
-  - « Arrondir le prix de vente » est décoché au départ : le prix de vente TTC est alors arrondi une fois au centime.
+  - « Arrondir le prix de vente » est décoché au départ : le prix de vente TTC est alors arrondi une fois au centime, jamais sous le seuil (coût 4,1592 € HT, TVA 20 %, sans bénéfice : prix exact 4,99104 €, arrondi 4,99 €, seuil 5,00 € : 5,00 €) ;
+  - denrée alimentaire revendue en l'état : coût 10,0000 € HT, TVA 5,5 %, sans bénéfice : prix exact 10,55 €, seuil 10,55 € × 1,10 = 11,605 €, soit 11,61 € ; à l'euro le plus proche, 11,00 € serait sous le seuil, d'où 12,00 €.
 - **Cas de référence** : famille `bareme`.
 - **Tests** :
   - inventaire validé avant la première vente ; refusé après (vérifié dès L21) ; validation par qui peut valider les achats et créer des produits ;

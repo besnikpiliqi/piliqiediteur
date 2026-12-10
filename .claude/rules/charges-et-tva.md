@@ -33,6 +33,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - Une ligne par taux, pris dans la liste datée des taux en vigueur à la date de la pièce (métropole continentale, Corse, Guadeloupe, Martinique et La Réunion), ou 0 % ou sans TVA (seulement « sans TVA » pour un établissement hors des territoires de la TVA, voir « TVA exigible et régimes de TVA ») : la TVA (HT × taux, arrondie une fois) et le TTC se calculent depuis le HT, se recopient de la pièce à un centime près sans question, au-delà après une confirmation qui marque la ligne « TVA à vérifier ».
     - La fenêtre dit si une charge du même type est déjà saisie pour ce mois.
     - Une seconde charge du même fournisseur avec le même numéro est refusée dans la société ; une charge sans numéro du même fournisseur, du même mois et du même TTC demande une confirmation.
+      - Une charge qui désigne la fiche d'un fournisseur et porte le même numéro, dans sa forme compacte, qu'une facture d'achat d'un établissement n'est pas refusée : la paire se signale dans la carte « Achats à vérifier » de l'espace de la société (voir « Achats et stock ») (décision de Claude du 10/12/2026).
   - Circuit d'une charge
     - Déposée par le client, une charge est « à valider », ou « pièce sans chiffres ».
     - Renvoyée au client avec un mot obligatoire, elle revient « à valider » quand il la corrige.

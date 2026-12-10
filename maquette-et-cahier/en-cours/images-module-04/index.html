@@ -1,0 +1,1007 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Module 4 · images</title>
+<style>
+:root{
+  --fond:#F6F7F9;--surface:#FFFFFF;--texte:#111827;--texte-2:#4B5563;--trait:#E5E7EB;
+  --accent:#047857;--accent-fond:#ECFDF5;--indigo:#4338CA;--indigo-fond:#EEF2FF;
+  --ombre:0 1px 2px rgba(16,24,40,.06),0 0 0 1px rgba(16,24,40,.06);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --fond:#0B0F17;--surface:#131A26;--texte:#F3F4F6;--texte-2:#AEB6C2;--trait:#263042;
+    --accent:#6EE7B7;--accent-fond:rgba(16,185,129,.14);--indigo:#A5B4FC;--indigo-fond:rgba(99,102,241,.16);
+    --ombre:0 0 0 1px rgba(255,255,255,.08);
+  }
+}
+:root[data-theme="dark"]{
+  --fond:#0B0F17;--surface:#131A26;--texte:#F3F4F6;--texte-2:#AEB6C2;--trait:#263042;
+  --accent:#6EE7B7;--accent-fond:rgba(16,185,129,.14);--indigo:#A5B4FC;--indigo-fond:rgba(99,102,241,.16);
+  --ombre:0 0 0 1px rgba(255,255,255,.08);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--texte);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.page{max-width:1320px;margin:0 auto;padding:32px 16px 64px}
+h1{margin:0 0 4px;font-size:28px;line-height:1.2;letter-spacing:-.02em}
+.chapeau{margin:0 0 20px;color:var(--texte-2);max-width:90ch}
+.sommaire{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 32px;padding:0;list-style:none}
+.sommaire a{display:inline-block;padding:6px 12px;border-radius:999px;background:var(--surface);box-shadow:var(--ombre);color:var(--texte);text-decoration:none;font-weight:600;font-size:14px}
+.sommaire__groupe{flex-basis:100%;margin-top:8px;font-size:13px;font-weight:700;color:var(--texte-2)}
+.groupe{margin:48px 0 6px;font-size:22px;letter-spacing:-.01em}
+.groupe__chapeau{margin:0 0 16px;color:var(--texte-2)}
+.ecran{margin:16px 0 32px;padding:20px;border-radius:18px;background:var(--surface);box-shadow:var(--ombre)}
+.ecran__tete{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin:0 0 6px}
+.ecran h3{margin:0;font-size:19px;letter-spacing:-.01em}
+.espace{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;font-weight:600}
+.espace--public{background:var(--trait);color:var(--texte)}
+.espace--societe{background:var(--accent-fond);color:var(--accent)}
+.espace--etablissement{background:var(--indigo-fond);color:var(--indigo)}
+.fichier{font:600 12.5px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--texte-2)}
+.ecran p{margin:0 0 14px;color:var(--texte-2);max-width:90ch}
+.ecran p a{color:var(--texte)}
+code{font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.grille{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.grille--telephone{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:14px}
+figure{margin:0;min-width:0}
+.cadre{border-radius:12px;overflow:hidden;box-shadow:var(--ombre);background:var(--fond)}
+.cadre img{display:block;width:100%;height:auto}
+figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
+@media (max-width:760px){
+  .grille{grid-template-columns:minmax(0,1fr)}
+  .grille--telephone{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+.etiquette{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;font-weight:600;background:var(--trait);color:var(--texte)}
+.sommaire__groupe a{display:none}
+</style>
+</head>
+<body>
+<main class="page">
+  <h1>Partie 4 · clients, fournisseurs de la société, services, VIES</h1>
+  <p class="chapeau">73 écrans, chacun en mode clair et sombre, à 1&nbsp;280&nbsp;px et à 390&nbsp;px (292 images, au facteur 2) : 32 écrans nouveaux, 32 ajouts aux écrans existants et 9 corrections proposées. Données fictives, ancrées au 03/12/2027. Chaque écran s’ouvre aussi en page HTML autonome ; les choix par défaut pour les questions ouvertes (Q4.1 à Q4.8) et les textes proposés sont dans <code>LISEZMOI.md</code>.</p>
+  <ul class="sommaire">
+    <li class="sommaire__groupe">Écrans nouveaux</li>
+    <li><a href="#sec-N4.1">N4.1 · Les fournisseurs de la société</a></li>
+    <li><a href="#sec-N4.2">N4.2 · La fiche d’un fournisseur de la société</a></li>
+    <li><a href="#sec-N4.3">N4.3 · Vérifier sur VIES</a></li>
+    <li><a href="#sec-N4.4">N4.4 · TGCA et engagement stock</a></li>
+    <li><a href="#sec-N4.5">N4.5 · Les données personnelles du client</a></li>
+    <li><a href="#sec-N4.6">N4.6 · Les fiches à anonymiser</a></li>
+    <li><a href="#sec-N4.7">N4.7 · Importer</a></li>
+    <li class="sommaire__groupe">Ajouts aux écrans existants</li>
+    <li><a href="#sec-E4.1">E4.1 · Clients (liste)</a></li>
+    <li><a href="#sec-E4.2">E4.2 · Créer Client</a></li>
+    <li><a href="#sec-E4.3">E4.3 · Fiche d’un client</a></li>
+    <li><a href="#sec-E4.4">E4.4 · Création rapide d’un client</a></li>
+    <li><a href="#sec-E4.5">E4.5 · Services (liste)</a></li>
+    <li><a href="#sec-E4.6">E4.6 · Nouveau service</a></li>
+    <li><a href="#sec-E4.7">E4.7 · Fournisseurs de l’établissement</a></li>
+    <li><a href="#sec-E4.8">E4.8 · Nouveau fournisseur et sa fiche</a></li>
+    <li><a href="#sec-E4.10">E4.10 · Créer Facture</a></li>
+    <li><a href="#sec-E4.11">E4.11 · Nouvelle facture d’achat</a></li>
+    <li><a href="#sec-E4.12">E4.12 · Charges</a></li>
+    <li class="sommaire__groupe">Corrections proposées</li>
+    <li><a href="#sec-F4.2">F4.2 · F4.2</a></li>
+    <li><a href="#sec-F4.3">F4.3 · F4.3</a></li>
+    <li><a href="#sec-F4.4">F4.4 · F4.4</a></li>
+    <li><a href="#sec-F4.5">F4.5 · F4.5</a></li>
+    <li><a href="#sec-F4.6">F4.6 · F4.6</a></li>
+    <li><a href="#sec-F4.7">F4.7 · F4.7</a></li>
+    <li><a href="#sec-F4.8">F4.8 · F4.8</a></li>
+    <li><a href="#sec-F4.11">F4.11 · F4.11</a></li>
+    <li><a href="#sec-F4.12">F4.12 · F4.12</a></li>
+  </ul>
+<h2 class="groupe">Écrans nouveaux</h2>
+  <p class="groupe__chapeau">Écrans de la partie 4 qui n’existent pas dans la maquette (N4.1 à N4.7), dessinés dans le style des modules 1 à 3.</p>
+  <h3 id="sec-N4.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N4.1 · Les fournisseurs de la société — La page de l’espace de la société : liste, archivés, états, vue d’un administrateur, création et ses refus.</h3>
+  <section class="ecran" id="N4.1-fournisseurs-de-la-societe">
+    <div class="ecran__tete"><h3>Fournisseurs de la société · liste</h3><span class="etiquette">Nouveau</span><span class="fichier">N4.1-fournisseurs-de-la-societe</span></div>
+    <p>La page « Fournisseurs » de l’espace de la société : trois tuiles (fournisseurs, achats de l’année, archivés), filtres Actifs, Archivés, Tous, pays ou territoire, recherche, colonnes SIREN, SIRET, n° de TVA, « Créée dans », achats de l’année et dernière facture, menu « ⋯ » de la ligne ouvert, boutons « Exporter » et « Nouveau fournisseur ». <a href="N4.1-fournisseurs-de-la-societe.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N4.1-fournisseurs-de-la-societe-clair-1280.webp" alt="Fournisseurs de la société · liste, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.1-fournisseurs-de-la-societe-sombre-1280.webp" alt="Fournisseurs de la société · liste, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N4.1-fournisseurs-de-la-societe-clair-390.webp" alt="Fournisseurs de la société · liste, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.1-fournisseurs-de-la-societe-sombre-390.webp" alt="Fournisseurs de la société · liste, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N4.1-fournisseurs-de-la-societe-archives">
+    <div class="ecran__tete"><h3>Fournisseurs de la société · archivés</h3><span class="etiquette">Nouveau</span><span class="fichier">N4.1-fournisseurs-de-la-societe-archives</span></div>
+    <p>Le filtre « Archivés » : les fournisseurs retirés de tous les établissements, la puce « Archivé » sur chaque ligne, « Restaurer » dans le menu « ⋯ ». <a href="N4.1-fournisseurs-de-la-societe-archives.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N4.1-fournisseurs-de-la-societe-archives-clair-1280.webp" alt="Fournisseurs de la société · archivés, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.1-fournisseurs-de-la-societe-archives-sombre-1280.webp" alt="Fournisseurs de la société · archivés, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N4.1-fournisseurs-de-la-societe-archives-clair-390.webp" alt="Fournisseurs de la société · archivés, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.1-fournisseurs-de-la-societe-archives-sombre-390.webp" alt="Fournisseurs de la société · archivés, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N4.1-fournisseurs-de-la-societe-vide">
+    <div class="ecran__tete"><h3>Fournisseurs de la société · aucune fiche</h3><span class="etiquette">Nouveau</span><span class="fichier">N4.1-fournisseurs-de-la-societe-vide</span></div>
+    <p>La page avant toute fiche : trois tuiles à zéro et la phrase de la règle, avec « Nouveau fournisseur ». <a href="N4.1-fournisseurs-de-la-societe-vide.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N4.1-fournisseurs-de-la-societe-vide-clair-1280.webp" alt="Fournisseurs de la société · aucune fiche, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.1-fournisseurs-de-la-societe-vide-sombre-1280.webp" alt="Fournisseurs de la société · aucune fiche, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N4.1-fournisseurs-de-la-societe-vide-clair-390.webp" alt="Fournisseurs de la société · aucune fiche, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.1-fournisseurs-de-la-societe-vide-sombre-390.webp" alt="Fournisseurs de la société · aucune fiche, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N4.1-fournisseurs-de-la-societe-sans-revente">
+    <div class="ecran__tete"><h3>Fournisseurs de la société · aucun établissement ne revend d’articles</h3><span class="etiquette">Nouveau</span><span class="fichier">N4.1-fournisseurs-de-la-societe-sans-revente</span></div>
+    <p>La page d’une société dont aucun établissement n’a coché « Revente d’articles » : aucune fiche de fournisseur, la phrase de la règle. <a href="N4.1-fournisseurs-de-la-societe-sans-revente.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N4.1-fournisseurs-de-la-societe-sans-revente-clair-1280.webp" alt="Fournisseurs de la société · aucun établissement ne revend d’articles, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.1-fournisseurs-de-la-societe-sans-revente-sombre-1280.webp" alt="Fournisseurs de la société · aucun établissement ne revend d’articles, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N4.1-fournisseurs-de-la-societe-sans-revente-clair-390.webp" alt="Fournisseurs de la société · aucun établissement ne revend d’articles, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.1-fournisseurs-de-la-societe-sans-revente-sombre-390.webp" alt="Fournisseurs de la société · aucun établissement ne revend d’articles, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N4.1-fournisseurs-de-la-societe-administrateur">
+    <div class="ecran__tete"><h3>Fournisseurs de la société · vue d’un administrateur d’une sélection d’établissements</h3><span class="etiquette">Nouveau</span><span class="fichier">N4.1-fournisseurs-de-la-societe-administrateur</span></div>
+    <p>La page d’un administrateur dont la portée est une sélection d’établissements : « Créée dans » écrit « — » pour une fiche créée dans un établissement hors de sa portée, que rien ne nomme ; les achats de l’année sont ceux de sa portée. <a href="N4.1-fournisseurs-de-la-societe-administrateur.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N4.1-fournisseurs-de-la-societe-administrateur-clair-1280.webp" alt="Fournisseurs de la société · vue d’un administrateur d’une sélection d’établissements, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.1-fournisseurs-de-la-societe-administrateur-sombre-1280.webp" alt="Fournisseurs de la société · vue d’un administrateur d’une sélection d’établissements, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N4.1-fournisseurs-de-la-societe-administrateur-clair-390.webp" alt="Fournisseurs de la société · vue d’un administrateur d’une sélection d’établissements, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.1-fournisseurs-de-la-societe-administrateur-sombre-390.webp" alt="Fournisseurs de la société · vue d’un administrateur d’une sélection d’établissements, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N4.1-nouveau-fournisseur">
+    <div class="ecran__tete"><h3>Nouveau fournisseur · fenêtre de la page de la société</h3><span class="etiquette">Nouveau</span><span class="fichier">N4.1-nouveau-fournisseur</span></div>
+    <p>La fenêtre de création d’une fiche de fournisseur dans l’espace de la société : pays ou territoire en liste, nom, SIREN exigé pour un fournisseur établi en France, SIRET facultatif, n° de TVA, adresse, téléphone, e-mail. <a href="N4.1-nouveau-fournisseur.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N4.1-nouveau-fournisseur-clair-1280.webp" alt="Nouveau fournisseur · fenêtre de la page de la société, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.1-nouveau-fournisseur-sombre-1280.webp" alt="Nouveau fournisseur · fenêtre de la page de la société, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N4.1-nouveau-fournisseur-clair-390.webp" alt="Nouveau fournisseur · fenêtre de la page de la société, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.1-nouveau-fournisseur-sombre-390.webp" alt="Nouveau fournisseur · fenêtre de la page de la société, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N4.1-nouveau-fournisseur-siret-deja-pris">
+    <div class="ecran__tete"><h3>Nouveau fournisseur · SIRET déjà pris dans la société</h3><span class="etiquette">Nouveau</span><span class="fichier">N4.1-nouveau-fournisseur-siret-deja-pris</span></div>
+    <p>Le refus d’un SIRET déjà porté par un autre fournisseur de la société, dans l’espace de la société : le message dit d’afficher les fournisseurs archivés pour le restaurer. <a href="N4.1-nouveau-fournisseur-siret-deja-pris.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N4.1-nouveau-fournisseur-siret-deja-pris-clair-1280.webp" alt="Nouveau fournisseur · SIRET déjà pris dans la société, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.1-nouveau-fournisseur-siret-deja-pris-sombre-1280.webp" alt="Nouveau fournisseur · SIRET déjà pris dans la société, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N4.1-nouveau-fournisseur-siret-deja-pris-clair-390.webp" alt="Nouveau fournisseur · SIRET déjà pris dans la société, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.1-nouveau-fournisseur-siret-deja-pris-sombre-390.webp" alt="Nouveau fournisseur · SIRET déjà pris dans la société, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N4.1-nouveau-fournisseur-siren-de-la-societe">
+    <div class="ecran__tete"><h3>Nouveau fournisseur · SIREN de la société elle-même</h3><span class="etiquette">Nouveau</span><span class="fichier">N4.1-nouveau-fournisseur-siren-de-la-societe</span></div>
+    <p>Le refus du SIREN de la société sur une fiche de fournisseur : le message ne nomme aucun établissement. <a href="N4.1-nouveau-fournisseur-siren-de-la-societe.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N4.1-nouveau-fournisseur-siren-de-la-societe-clair-1280.webp" alt="Nouveau fournisseur · SIREN de la société elle-même, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.1-nouveau-fournisseur-siren-de-la-societe-sombre-1280.webp" alt="Nouveau fournisseur · SIREN de la société elle-même, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N4.1-nouveau-fournisseur-siren-de-la-societe-clair-390.webp" alt="Nouveau fournisseur · SIREN de la société elle-même, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.1-nouveau-fournisseur-siren-de-la-societe-sombre-390.webp" alt="Nouveau fournisseur · SIREN de la société elle-même, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N4.1-nouveau-fournisseur-doublon-de-siren">
+    <div class="ecran__tete"><h3>Nouveau fournisseur · même SIREN qu’une fiche existante</h3><span class="etiquette">Nouveau</span><span class="fichier">N4.1-nouveau-fournisseur-doublon-de-siren</span></div>
+    <p>L’alerte de doublon : plusieurs fiches d’un même SIREN (plusieurs SIRET) sont permises, l’alerte demande seulement de vérifier que ce n’est pas un doublon. <a href="N4.1-nouveau-fournisseur-doublon-de-siren.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N4.1-nouveau-fournisseur-doublon-de-siren-clair-1280.webp" alt="Nouveau fournisseur · même SIREN qu’une fiche existante, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.1-nouveau-fournisseur-doublon-de-siren-sombre-1280.webp" alt="Nouveau fournisseur · même SIREN qu’une fiche existante, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N4.1-nouveau-fournisseur-doublon-de-siren-clair-390.webp" alt="Nouveau fournisseur · même SIREN qu’une fiche existante, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.1-nouveau-fournisseur-doublon-de-siren-sombre-390.webp" alt="Nouveau fournisseur · même SIREN qu’une fiche existante, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N4.2" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N4.2 · La fiche d’un fournisseur de la société — Identité, achats par établissement, archivage et restauration, vue d’un administrateur.</h3>
+  <section class="ecran" id="N4.2-fiche-fournisseur-de-la-societe">
+    <div class="ecran__tete"><h3>Fiche d’un fournisseur · espace de la société</h3><span class="etiquette">Nouveau</span><span class="fichier">N4.2-fiche-fournisseur-de-la-societe</span></div>
+    <p>La fiche d’un fournisseur dans l’espace de la société : identité (SIREN, SIRET, n° de TVA, adresse, téléphone, e-mail), phrase grise « Créée le … dans … par … · modifiée le … », tableau « Achats par établissement », boutons « Modifier » et « Archiver ». <a href="N4.2-fiche-fournisseur-de-la-societe.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N4.2-fiche-fournisseur-de-la-societe-clair-1280.webp" alt="Fiche d’un fournisseur · espace de la société, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.2-fiche-fournisseur-de-la-societe-sombre-1280.webp" alt="Fiche d’un fournisseur · espace de la société, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N4.2-fiche-fournisseur-de-la-societe-clair-390.webp" alt="Fiche d’un fournisseur · espace de la société, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.2-fiche-fournisseur-de-la-societe-sombre-390.webp" alt="Fiche d’un fournisseur · espace de la société, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N4.2-fiche-fournisseur-de-la-societe-archive">
+    <div class="ecran__tete"><h3>Fiche d’un fournisseur · archivé</h3><span class="etiquette">Nouveau</span><span class="fichier">N4.2-fiche-fournisseur-de-la-societe-archive</span></div>
+    <p>La fiche d’un fournisseur archivé : puce « Archivé », bandeau « Ce fournisseur n’est plus proposé dans vos établissements. », bouton « Restaurer » à la place de « Archiver ». <a href="N4.2-fiche-fournisseur-de-la-societe-archive.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N4.2-fiche-fournisseur-de-la-societe-archive-clair-1280.webp" alt="Fiche d’un fournisseur · archivé, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.2-fiche-fournisseur-de-la-societe-archive-sombre-1280.webp" alt="Fiche d’un fournisseur · archivé, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N4.2-fiche-fournisseur-de-la-societe-archive-clair-390.webp" alt="Fiche d’un fournisseur · archivé, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.2-fiche-fournisseur-de-la-societe-archive-sombre-390.webp" alt="Fiche d’un fournisseur · archivé, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N4.2-archiver-un-fournisseur">
+    <div class="ecran__tete"><h3>Archiver un fournisseur · fenêtre</h3><span class="etiquette">Nouveau</span><span class="fichier">N4.2-archiver-un-fournisseur</span></div>
+    <p>La fenêtre « Archiver ce fournisseur » : la phrase de la règle (il n’est plus proposé, un achat en brouillon chez lui ne peut plus se valider), rien n’est supprimé. <a href="N4.2-archiver-un-fournisseur.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N4.2-archiver-un-fournisseur-clair-1280.webp" alt="Archiver un fournisseur · fenêtre, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.2-archiver-un-fournisseur-sombre-1280.webp" alt="Archiver un fournisseur · fenêtre, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N4.2-archiver-un-fournisseur-clair-390.webp" alt="Archiver un fournisseur · fenêtre, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.2-archiver-un-fournisseur-sombre-390.webp" alt="Archiver un fournisseur · fenêtre, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N4.2-fiche-fournisseur-administrateur">
+    <div class="ecran__tete"><h3>Fiche d’un fournisseur · vue d’un administrateur d’une sélection</h3><span class="etiquette">Nouveau</span><span class="fichier">N4.2-fiche-fournisseur-administrateur</span></div>
+    <p>La fiche vue par un administrateur d’une sélection d’établissements : le tableau « Achats par établissement » ne montre que les établissements de sa portée, et la phrase grise ne dit rien d’une écriture faite hors de sa portée. <a href="N4.2-fiche-fournisseur-administrateur.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N4.2-fiche-fournisseur-administrateur-clair-1280.webp" alt="Fiche d’un fournisseur · vue d’un administrateur d’une sélection, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.2-fiche-fournisseur-administrateur-sombre-1280.webp" alt="Fiche d’un fournisseur · vue d’un administrateur d’une sélection, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N4.2-fiche-fournisseur-administrateur-clair-390.webp" alt="Fiche d’un fournisseur · vue d’un administrateur d’une sélection, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.2-fiche-fournisseur-administrateur-sombre-390.webp" alt="Fiche d’un fournisseur · vue d’un administrateur d’une sélection, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N4.3" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N4.3 · Vérifier sur VIES — La fenêtre de la fiche d’un client de l’Union : avant, valide, non valide, indisponible, sans n° de consultation, nom différent.</h3>
+  <section class="ecran" id="N4.3-vies-avant">
+    <div class="ecran__tete"><h3>Vérifier sur VIES · avant la réponse</h3><span class="etiquette">Nouveau</span><span class="fichier">N4.3-vies-avant</span></div>
+    <p>La fenêtre ouverte depuis le menu « ⋯ » de la fiche : le n° à vérifier et son pays, la phrase qui dit à quoi sert la vérification, « Vérifier » et « Fermer ». <a href="N4.3-vies-avant.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N4.3-vies-avant-clair-1280.webp" alt="Vérifier sur VIES · avant la réponse, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.3-vies-avant-sombre-1280.webp" alt="Vérifier sur VIES · avant la réponse, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N4.3-vies-avant-clair-390.webp" alt="Vérifier sur VIES · avant la réponse, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.3-vies-avant-sombre-390.webp" alt="Vérifier sur VIES · avant la réponse, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N4.3-vies-valide">
+    <div class="ecran__tete"><h3>Vérifier sur VIES · réponse valide</h3><span class="etiquette">Nouveau</span><span class="fichier">N4.3-vies-valide</span></div>
+    <p>La fenêtre « Vérifier sur VIES » après une réponse « Valide » : le n° et son pays, la puce de l’état, le n° de consultation, le n° de TVA de la société envoyé comme demandeur, le nom et l’adresse renvoyés. <a href="N4.3-vies-valide.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N4.3-vies-valide-clair-1280.webp" alt="Vérifier sur VIES · réponse valide, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.3-vies-valide-sombre-1280.webp" alt="Vérifier sur VIES · réponse valide, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N4.3-vies-valide-clair-390.webp" alt="Vérifier sur VIES · réponse valide, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.3-vies-valide-sombre-390.webp" alt="Vérifier sur VIES · réponse valide, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N4.3-vies-non-valide">
+    <div class="ecran__tete"><h3>Vérifier sur VIES · réponse non valide</h3><span class="etiquette">Nouveau</span><span class="fichier">N4.3-vies-non-valide</span></div>
+    <p>La réponse « Non valide » : la vente ne peut pas être exonérée ; le message de la règle propose de vérifier le n° avec le client ou d’émettre avec la TVA française. <a href="N4.3-vies-non-valide.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N4.3-vies-non-valide-clair-1280.webp" alt="Vérifier sur VIES · réponse non valide, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.3-vies-non-valide-sombre-1280.webp" alt="Vérifier sur VIES · réponse non valide, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N4.3-vies-non-valide-clair-390.webp" alt="Vérifier sur VIES · réponse non valide, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.3-vies-non-valide-sombre-390.webp" alt="Vérifier sur VIES · réponse non valide, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N4.3-vies-indisponible">
+    <div class="ecran__tete"><h3>Vérifier sur VIES · VIES indisponible</h3><span class="etiquette">Nouveau</span><span class="fichier">N4.3-vies-indisponible</span></div>
+    <p>L’état « VIES indisponible » : aucune réponse du pays, rien de gardé comme preuve, la phrase de la règle. <a href="N4.3-vies-indisponible.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N4.3-vies-indisponible-clair-1280.webp" alt="Vérifier sur VIES · VIES indisponible, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.3-vies-indisponible-sombre-1280.webp" alt="Vérifier sur VIES · VIES indisponible, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N4.3-vies-indisponible-clair-390.webp" alt="Vérifier sur VIES · VIES indisponible, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.3-vies-indisponible-sombre-390.webp" alt="Vérifier sur VIES · VIES indisponible, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N4.3-vies-sans-numero-de-consultation">
+    <div class="ecran__tete"><h3>Vérifier sur VIES · société sans n° de TVA</h3><span class="etiquette">Nouveau</span><span class="fichier">N4.3-vies-sans-numero-de-consultation</span></div>
+    <p>Une société sans n° de TVA vérifie sans être demandeur : « Sans n° de consultation », la réponse « Valide » garde sa valeur de preuve. <a href="N4.3-vies-sans-numero-de-consultation.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N4.3-vies-sans-numero-de-consultation-clair-1280.webp" alt="Vérifier sur VIES · société sans n° de TVA, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.3-vies-sans-numero-de-consultation-sombre-1280.webp" alt="Vérifier sur VIES · société sans n° de TVA, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N4.3-vies-sans-numero-de-consultation-clair-390.webp" alt="Vérifier sur VIES · société sans n° de TVA, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.3-vies-sans-numero-de-consultation-sombre-390.webp" alt="Vérifier sur VIES · société sans n° de TVA, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N4.3-vies-nom-different">
+    <div class="ecran__tete"><h3>Vérifier sur VIES · nom renvoyé différent de la fiche</h3><span class="etiquette">Nouveau</span><span class="fichier">N4.3-vies-nom-different</span></div>
+    <p>Le nom renvoyé par VIES est très différent de celui de la fiche : un avertissement qui ne bloque rien. <a href="N4.3-vies-nom-different.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N4.3-vies-nom-different-clair-1280.webp" alt="Vérifier sur VIES · nom renvoyé différent de la fiche, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.3-vies-nom-different-sombre-1280.webp" alt="Vérifier sur VIES · nom renvoyé différent de la fiche, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N4.3-vies-nom-different-clair-390.webp" alt="Vérifier sur VIES · nom renvoyé différent de la fiche, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.3-vies-nom-different-sombre-390.webp" alt="Vérifier sur VIES · nom renvoyé différent de la fiche, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N4.4" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N4.4 · TGCA et engagement stock — Saint-Martin : le n° d’identification TGCA et les engagements du client.</h3>
+  <section class="ecran" id="N4.4-tgca-et-engagement-stock">
+    <div class="ecran__tete"><h3>TGCA et engagement stock · fenêtre de la fiche d’un client de Saint-Martin</h3><span class="etiquette">Nouveau</span><span class="fichier">N4.4-tgca-et-engagement-stock</span></div>
+    <p>La fenêtre de la fiche d’un client professionnel d’un établissement de Saint-Martin : « N° d’identification TGCA », la liste des engagements « Comptabiliser en stock les biens achetés » (date, qui l’a noté, puce), « Enregistrer le n° » et « Noter un engagement ». <a href="N4.4-tgca-et-engagement-stock.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N4.4-tgca-et-engagement-stock-clair-1280.webp" alt="TGCA et engagement stock · fenêtre de la fiche d’un client de Saint-Martin, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.4-tgca-et-engagement-stock-sombre-1280.webp" alt="TGCA et engagement stock · fenêtre de la fiche d’un client de Saint-Martin, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N4.4-tgca-et-engagement-stock-clair-390.webp" alt="TGCA et engagement stock · fenêtre de la fiche d’un client de Saint-Martin, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.4-tgca-et-engagement-stock-sombre-390.webp" alt="TGCA et engagement stock · fenêtre de la fiche d’un client de Saint-Martin, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N4.4-tgca-sans-numero">
+    <div class="ecran__tete"><h3>TGCA et engagement stock · client sans n° TGCA</h3><span class="etiquette">Nouveau</span><span class="fichier">N4.4-tgca-sans-numero</span></div>
+    <p>Un client qui n’a ni n° TGCA ni engagement : une ligne « stock » ne lui est pas vendue ; la fenêtre le dit. <a href="N4.4-tgca-sans-numero.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N4.4-tgca-sans-numero-clair-1280.webp" alt="TGCA et engagement stock · client sans n° TGCA, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.4-tgca-sans-numero-sombre-1280.webp" alt="TGCA et engagement stock · client sans n° TGCA, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N4.4-tgca-sans-numero-clair-390.webp" alt="TGCA et engagement stock · client sans n° TGCA, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.4-tgca-sans-numero-sombre-390.webp" alt="TGCA et engagement stock · client sans n° TGCA, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N4.4-tgca-annuler-un-engagement">
+    <div class="ecran__tete"><h3>TGCA et engagement stock · annuler un engagement</h3><span class="etiquette">Nouveau</span><span class="fichier">N4.4-tgca-annuler-un-engagement</span></div>
+    <p>Un engagement noté par erreur s’annule avec son motif : la ligne reste, avec la puce « Annulé » et le motif ; rien ne s’efface. <a href="N4.4-tgca-annuler-un-engagement.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N4.4-tgca-annuler-un-engagement-clair-1280.webp" alt="TGCA et engagement stock · annuler un engagement, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.4-tgca-annuler-un-engagement-sombre-1280.webp" alt="TGCA et engagement stock · annuler un engagement, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N4.4-tgca-annuler-un-engagement-clair-390.webp" alt="TGCA et engagement stock · annuler un engagement, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.4-tgca-annuler-un-engagement-sombre-390.webp" alt="TGCA et engagement stock · annuler un engagement, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N4.5" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N4.5 · Les données personnelles du client — Ce que PILIQI garde, l’export et l’anonymisation de la fiche.</h3>
+  <section class="ecran" id="N4.5-donnees-personnelles-du-client">
+    <div class="ecran__tete"><h3>Données personnelles du client · fenêtre</h3><span class="etiquette">Nouveau</span><span class="fichier">N4.5-donnees-personnelles-du-client</span></div>
+    <p>La fenêtre du menu « ⋯ » de la fiche d’un particulier : ce que PILIQI garde (fiche, nombre de documents, dernière activité), la durée de garde des documents, ce que l’anonymisation efface, « Exporter ses données » et « Anonymiser la fiche ». <a href="N4.5-donnees-personnelles-du-client.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N4.5-donnees-personnelles-du-client-clair-1280.webp" alt="Données personnelles du client · fenêtre, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.5-donnees-personnelles-du-client-sombre-1280.webp" alt="Données personnelles du client · fenêtre, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N4.5-donnees-personnelles-du-client-clair-390.webp" alt="Données personnelles du client · fenêtre, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.5-donnees-personnelles-du-client-sombre-390.webp" alt="Données personnelles du client · fenêtre, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N4.5-anonymiser-la-fiche">
+    <div class="ecran__tete"><h3>Données personnelles du client · confirmer l’anonymisation</h3><span class="etiquette">Nouveau</span><span class="fichier">N4.5-anonymiser-la-fiche</span></div>
+    <p>Le geste « Anonymiser la fiche » demande une confirmation : la phrase dit que cela ne se défait pas. <a href="N4.5-anonymiser-la-fiche.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N4.5-anonymiser-la-fiche-clair-1280.webp" alt="Données personnelles du client · confirmer l’anonymisation, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.5-anonymiser-la-fiche-sombre-1280.webp" alt="Données personnelles du client · confirmer l’anonymisation, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N4.5-anonymiser-la-fiche-clair-390.webp" alt="Données personnelles du client · confirmer l’anonymisation, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.5-anonymiser-la-fiche-sombre-390.webp" alt="Données personnelles du client · confirmer l’anonymisation, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N4.6" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N4.6 · Les fiches à anonymiser — La fenêtre de l’« À faire » (choix par défaut de Q4.6).</h3>
+  <section class="ecran" id="N4.6-fiches-a-anonymiser">
+    <div class="ecran__tete"><h3>Fiches à anonymiser · fenêtre de l’« À faire »</h3><span class="etiquette">Nouveau</span><span class="fichier">N4.6-fiches-a-anonymiser</span></div>
+    <p>La fenêtre ouverte depuis la carte « Fiches à anonymiser » de l’« À faire » : les fiches de particuliers inactives depuis 3 ans (nom, dernière activité, nombre de documents), cases à cocher, « Tout cocher », « Anonymiser les fiches cochées », « Garder » et « Fermer ». <a href="N4.6-fiches-a-anonymiser.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N4.6-fiches-a-anonymiser-clair-1280.webp" alt="Fiches à anonymiser · fenêtre de l’« À faire », mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.6-fiches-a-anonymiser-sombre-1280.webp" alt="Fiches à anonymiser · fenêtre de l’« À faire », mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N4.6-fiches-a-anonymiser-clair-390.webp" alt="Fiches à anonymiser · fenêtre de l’« À faire », mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.6-fiches-a-anonymiser-sombre-390.webp" alt="Fiches à anonymiser · fenêtre de l’« À faire », mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N4.6-fiches-a-anonymiser-vide">
+    <div class="ecran__tete"><h3>Fiches à anonymiser · aucune fiche</h3><span class="etiquette">Nouveau</span><span class="fichier">N4.6-fiches-a-anonymiser-vide</span></div>
+    <p>La fenêtre quand aucune fiche n’est inactive depuis 3 ans. <a href="N4.6-fiches-a-anonymiser-vide.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N4.6-fiches-a-anonymiser-vide-clair-1280.webp" alt="Fiches à anonymiser · aucune fiche, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.6-fiches-a-anonymiser-vide-sombre-1280.webp" alt="Fiches à anonymiser · aucune fiche, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N4.6-fiches-a-anonymiser-vide-clair-390.webp" alt="Fiches à anonymiser · aucune fiche, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.6-fiches-a-anonymiser-vide-sombre-390.webp" alt="Fiches à anonymiser · aucune fiche, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N4.7" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N4.7 · Importer — L’import des clients, des services et des fournisseurs (choix par défaut de Q4.1).</h3>
+  <section class="ecran" id="N4.7-importer-des-clients-fichier">
+    <div class="ecran__tete"><h3>Importer des clients · étape 1, le fichier</h3><span class="etiquette">Nouveau</span><span class="fichier">N4.7-importer-des-clients-fichier</span></div>
+    <p>Étape 1 de l’import : « Télécharger le modèle » et le dépôt du fichier. <a href="N4.7-importer-des-clients-fichier.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N4.7-importer-des-clients-fichier-clair-1280.webp" alt="Importer des clients · étape 1, le fichier, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.7-importer-des-clients-fichier-sombre-1280.webp" alt="Importer des clients · étape 1, le fichier, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N4.7-importer-des-clients-fichier-clair-390.webp" alt="Importer des clients · étape 1, le fichier, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.7-importer-des-clients-fichier-sombre-390.webp" alt="Importer des clients · étape 1, le fichier, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N4.7-importer-des-clients-fichier-refuse">
+    <div class="ecran__tete"><h3>Importer des clients · fichier refusé</h3><span class="etiquette">Nouveau</span><span class="fichier">N4.7-importer-des-clients-fichier-refuse</span></div>
+    <p>Un fichier qui n’est pas au format du modèle est refusé avant tout aperçu. <a href="N4.7-importer-des-clients-fichier-refuse.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N4.7-importer-des-clients-fichier-refuse-clair-1280.webp" alt="Importer des clients · fichier refusé, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.7-importer-des-clients-fichier-refuse-sombre-1280.webp" alt="Importer des clients · fichier refusé, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N4.7-importer-des-clients-fichier-refuse-clair-390.webp" alt="Importer des clients · fichier refusé, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.7-importer-des-clients-fichier-refuse-sombre-390.webp" alt="Importer des clients · fichier refusé, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N4.7-importer-des-clients-apercu">
+    <div class="ecran__tete"><h3>Importer des clients · étape 2, l’aperçu</h3><span class="etiquette">Nouveau</span><span class="fichier">N4.7-importer-des-clients-apercu</span></div>
+    <p>Étape 2 : l’aperçu ligne par ligne, lignes prêtes, à vérifier (doublon possible) et refusées avec leur raison (« SIREN de 8 chiffres », « Pays inconnu »), « Importer 3 fiches ». <a href="N4.7-importer-des-clients-apercu.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N4.7-importer-des-clients-apercu-clair-1280.webp" alt="Importer des clients · étape 2, l’aperçu, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.7-importer-des-clients-apercu-sombre-1280.webp" alt="Importer des clients · étape 2, l’aperçu, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N4.7-importer-des-clients-apercu-clair-390.webp" alt="Importer des clients · étape 2, l’aperçu, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.7-importer-des-clients-apercu-sombre-390.webp" alt="Importer des clients · étape 2, l’aperçu, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N4.7-importer-des-clients-resultat">
+    <div class="ecran__tete"><h3>Importer des clients · étape 3, le résultat</h3><span class="etiquette">Nouveau</span><span class="fichier">N4.7-importer-des-clients-resultat</span></div>
+    <p>Étape 3 : ce qui est créé, ignoré et refusé, avec le rapport à télécharger. <a href="N4.7-importer-des-clients-resultat.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N4.7-importer-des-clients-resultat-clair-1280.webp" alt="Importer des clients · étape 3, le résultat, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.7-importer-des-clients-resultat-sombre-1280.webp" alt="Importer des clients · étape 3, le résultat, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N4.7-importer-des-clients-resultat-clair-390.webp" alt="Importer des clients · étape 3, le résultat, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.7-importer-des-clients-resultat-sombre-390.webp" alt="Importer des clients · étape 3, le résultat, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N4.7-importer-des-services-apercu">
+    <div class="ecran__tete"><h3>Importer des services · aperçu</h3><span class="etiquette">Nouveau</span><span class="fichier">N4.7-importer-des-services-apercu</span></div>
+    <p>L’import des services d’un établissement : même fenêtre, colonnes propres aux services (catégorie, prix TTC). <a href="N4.7-importer-des-services-apercu.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N4.7-importer-des-services-apercu-clair-1280.webp" alt="Importer des services · aperçu, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.7-importer-des-services-apercu-sombre-1280.webp" alt="Importer des services · aperçu, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N4.7-importer-des-services-apercu-clair-390.webp" alt="Importer des services · aperçu, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.7-importer-des-services-apercu-sombre-390.webp" alt="Importer des services · aperçu, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N4.7-importer-des-fournisseurs-apercu">
+    <div class="ecran__tete"><h3>Importer des fournisseurs · aperçu, espace de la société</h3><span class="etiquette">Nouveau</span><span class="fichier">N4.7-importer-des-fournisseurs-apercu</span></div>
+    <p>L’import des fournisseurs, qui se fait seulement dans l’espace de la société : SIREN et doublons de SIREN. <a href="N4.7-importer-des-fournisseurs-apercu.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N4.7-importer-des-fournisseurs-apercu-clair-1280.webp" alt="Importer des fournisseurs · aperçu, espace de la société, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.7-importer-des-fournisseurs-apercu-sombre-1280.webp" alt="Importer des fournisseurs · aperçu, espace de la société, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N4.7-importer-des-fournisseurs-apercu-clair-390.webp" alt="Importer des fournisseurs · aperçu, espace de la société, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N4.7-importer-des-fournisseurs-apercu-sombre-390.webp" alt="Importer des fournisseurs · aperçu, espace de la société, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+<h2 class="groupe">Ajouts aux écrans existants</h2>
+  <p class="groupe__chapeau">Page existante gardée telle quelle ; seule la fonction qui manquait est ajoutée, entourée d’un liseré en tirets et marquée « Ajout ».</p>
+  <h3 id="sec-E4.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E4.1 · Clients (liste) — « Exporter », « Importer », statut d’un professionnel, société non validée, carte de l’« À faire ».</h3>
+  <section class="ecran" id="E4.1-clients-exporter-importer-et-statut">
+    <div class="ecran__tete"><h3>Clients · « Exporter », « Importer » et le statut d’un professionnel</h3><span class="etiquette">Ajout</span><span class="fichier">E4.1-clients-exporter-importer-et-statut</span></div>
+    <p>La liste des clients : le bouton « Exporter », « Importer des clients » dans le menu « ⋯ » de la page, et le statut d’un professionnel dans la puce de type (« Pro · Entité publique », « Pro · Non assujetti »). <a href="E4.1-clients-exporter-importer-et-statut.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E4.1-clients-exporter-importer-et-statut-clair-1280.webp" alt="Clients · « Exporter », « Importer » et le statut d’un professionnel, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.1-clients-exporter-importer-et-statut-sombre-1280.webp" alt="Clients · « Exporter », « Importer » et le statut d’un professionnel, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E4.1-clients-exporter-importer-et-statut-clair-390.webp" alt="Clients · « Exporter », « Importer » et le statut d’un professionnel, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.1-clients-exporter-importer-et-statut-sombre-390.webp" alt="Clients · « Exporter », « Importer » et le statut d’un professionnel, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E4.1-clients-societe-non-validee">
+    <div class="ecran__tete"><h3>Clients · société pas encore validée</h3><span class="etiquette">Ajout</span><span class="fichier">E4.1-clients-societe-non-validee</span></div>
+    <p>La liste des clients avant la validation de la société : le bandeau de la règle dit que les fiches se créent dès maintenant et que les ventes attendent la validation. <a href="E4.1-clients-societe-non-validee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E4.1-clients-societe-non-validee-clair-1280.webp" alt="Clients · société pas encore validée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.1-clients-societe-non-validee-sombre-1280.webp" alt="Clients · société pas encore validée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E4.1-clients-societe-non-validee-clair-390.webp" alt="Clients · société pas encore validée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.1-clients-societe-non-validee-sombre-390.webp" alt="Clients · société pas encore validée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E4.1-a-faire-fiches-a-anonymiser">
+    <div class="ecran__tete"><h3>Tableau de bord · carte « Fiches à anonymiser » de l’« À faire »</h3><span class="etiquette">Ajout</span><span class="fichier">E4.1-a-faire-fiches-a-anonymiser</span></div>
+    <p>La carte « Fiches à anonymiser » dans l’« À faire » de l’établissement, pour le propriétaire et le responsable : le nombre de fiches de particuliers inactives depuis 3 ans et le bouton « Voir » qui ouvre N4.6. <a href="E4.1-a-faire-fiches-a-anonymiser.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E4.1-a-faire-fiches-a-anonymiser-clair-1280.webp" alt="Tableau de bord · carte « Fiches à anonymiser » de l’« À faire », mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.1-a-faire-fiches-a-anonymiser-sombre-1280.webp" alt="Tableau de bord · carte « Fiches à anonymiser » de l’« À faire », mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E4.1-a-faire-fiches-a-anonymiser-clair-390.webp" alt="Tableau de bord · carte « Fiches à anonymiser » de l’« À faire », mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.1-a-faire-fiches-a-anonymiser-sombre-390.webp" alt="Tableau de bord · carte « Fiches à anonymiser » de l’« À faire », mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E4.2" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E4.2 · Créer Client — Pays en liste, statut, SIRET exigé, code service, adresses, contact, délai, notes, refus.</h3>
+  <section class="ecran" id="E4.2-creer-client-particulier">
+    <div class="ecran__tete"><h3>Créer Client · un particulier : adresses, notes</h3><span class="etiquette">Ajout</span><span class="fichier">E4.2-creer-client-particulier</span></div>
+    <p>Le formulaire d’un particulier : « Pays ou territoire » en liste, l’adresse de livraison et l’adresse de facturation quand elles diffèrent, le mode préféré parmi tous les modes acceptés, la bulle et la limite de 1 000 caractères des notes, « Ce que PILIQI contrôle » complété. <a href="E4.2-creer-client-particulier.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E4.2-creer-client-particulier-clair-1280.webp" alt="Créer Client · un particulier : adresses, notes, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.2-creer-client-particulier-sombre-1280.webp" alt="Créer Client · un particulier : adresses, notes, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E4.2-creer-client-particulier-clair-390.webp" alt="Créer Client · un particulier : adresses, notes, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.2-creer-client-particulier-sombre-390.webp" alt="Créer Client · un particulier : adresses, notes, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E4.2-creer-client-entite-publique">
+    <div class="ecran__tete"><h3>Créer Client · un professionnel, entité publique</h3><span class="etiquette">Ajout</span><span class="fichier">E4.2-creer-client-entite-publique</span></div>
+    <p>Le formulaire d’un professionnel établi en France : « Statut » à choisir, SIRET exigé et « Code service » pour une entité publique, « Nom du contact », délai de 0 à 60 jours avec la case « Fin de mois ». <a href="E4.2-creer-client-entite-publique.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E4.2-creer-client-entite-publique-clair-1280.webp" alt="Créer Client · un professionnel, entité publique, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.2-creer-client-entite-publique-sombre-1280.webp" alt="Créer Client · un professionnel, entité publique, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E4.2-creer-client-entite-publique-clair-390.webp" alt="Créer Client · un professionnel, entité publique, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.2-creer-client-entite-publique-sombre-390.webp" alt="Créer Client · un professionnel, entité publique, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E4.2-creer-client-refus">
+    <div class="ecran__tete"><h3>Créer Client · SIREN de la société et délai trop long</h3><span class="etiquette">Ajout</span><span class="fichier">E4.2-creer-client-refus</span></div>
+    <p>Les refus du formulaire : le SIREN de la société elle-même (qui ne nomme aucun établissement) et un délai de paiement de plus de 60 jours entre professionnels. <a href="E4.2-creer-client-refus.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E4.2-creer-client-refus-clair-1280.webp" alt="Créer Client · SIREN de la société et délai trop long, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.2-creer-client-refus-sombre-1280.webp" alt="Créer Client · SIREN de la société et délai trop long, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E4.2-creer-client-refus-clair-390.webp" alt="Créer Client · SIREN de la société et délai trop long, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.2-creer-client-refus-sombre-390.webp" alt="Créer Client · SIREN de la société et délai trop long, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E4.2-creer-client-siren-inexistant">
+    <div class="ecran__tete"><h3>Créer Client · SIREN dont la clé de contrôle est fausse</h3><span class="etiquette">Ajout</span><span class="fichier">E4.2-creer-client-siren-inexistant</span></div>
+    <p>Le refus d’un SIREN dont la clé de contrôle est fausse : « Ce SIREN n’existe pas : vérifiez ses 9 chiffres. ». <a href="E4.2-creer-client-siren-inexistant.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E4.2-creer-client-siren-inexistant-clair-1280.webp" alt="Créer Client · SIREN dont la clé de contrôle est fausse, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.2-creer-client-siren-inexistant-sombre-1280.webp" alt="Créer Client · SIREN dont la clé de contrôle est fausse, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E4.2-creer-client-siren-inexistant-clair-390.webp" alt="Créer Client · SIREN dont la clé de contrôle est fausse, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.2-creer-client-siren-inexistant-sombre-390.webp" alt="Créer Client · SIREN dont la clé de contrôle est fausse, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E4.2-creer-client-union-europeenne">
+    <div class="ecran__tete"><h3>Créer Client · un professionnel de l’Union européenne</h3><span class="etiquette">Ajout</span><span class="fichier">E4.2-creer-client-union-europeenne</span></div>
+    <p>Un client établi dans l’Union : « Pays ou territoire » en liste, n° de TVA vérifié sur VIES à l’émission, sans SIREN. <a href="E4.2-creer-client-union-europeenne.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E4.2-creer-client-union-europeenne-clair-1280.webp" alt="Créer Client · un professionnel de l’Union européenne, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.2-creer-client-union-europeenne-sombre-1280.webp" alt="Créer Client · un professionnel de l’Union européenne, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E4.2-creer-client-union-europeenne-clair-390.webp" alt="Créer Client · un professionnel de l’Union européenne, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.2-creer-client-union-europeenne-sombre-390.webp" alt="Créer Client · un professionnel de l’Union européenne, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E4.2-creer-client-saint-martin">
+    <div class="ecran__tete"><h3>Créer Client · un professionnel de Saint-Martin</h3><span class="etiquette">Ajout</span><span class="fichier">E4.2-creer-client-saint-martin</span></div>
+    <p>Dans un établissement de Saint-Martin : « N° d’identification TGCA » d’un professionnel. <a href="E4.2-creer-client-saint-martin.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E4.2-creer-client-saint-martin-clair-1280.webp" alt="Créer Client · un professionnel de Saint-Martin, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.2-creer-client-saint-martin-sombre-1280.webp" alt="Créer Client · un professionnel de Saint-Martin, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E4.2-creer-client-saint-martin-clair-390.webp" alt="Créer Client · un professionnel de Saint-Martin, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.2-creer-client-saint-martin-sombre-390.webp" alt="Créer Client · un professionnel de Saint-Martin, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E4.3" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E4.3 · Fiche d’un client — Phrase grise, statut, adresses, menu « Données personnelles », archivé, doublon, anonymisé, onglet VIES.</h3>
+  <section class="ecran" id="E4.3-fiche-client-professionnel">
+    <div class="ecran__tete"><h3>Fiche d’un client professionnel · phrase grise, statut, adresses, contact</h3><span class="etiquette">Ajout</span><span class="fichier">E4.3-fiche-client-professionnel</span></div>
+    <p>La fiche d’un professionnel : la phrase grise « Créée le … par … · modifiée le … par … », le statut et le code service dans « Identifiants », les adresses de livraison et de facturation et le contact dans « Coordonnées ». <a href="E4.3-fiche-client-professionnel.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E4.3-fiche-client-professionnel-clair-1280.webp" alt="Fiche d’un client professionnel · phrase grise, statut, adresses, contact, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.3-fiche-client-professionnel-sombre-1280.webp" alt="Fiche d’un client professionnel · phrase grise, statut, adresses, contact, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E4.3-fiche-client-professionnel-clair-390.webp" alt="Fiche d’un client professionnel · phrase grise, statut, adresses, contact, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.3-fiche-client-professionnel-sombre-390.webp" alt="Fiche d’un client professionnel · phrase grise, statut, adresses, contact, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E4.3-fiche-client-particulier-menu">
+    <div class="ecran__tete"><h3>Fiche d’un particulier · « Données personnelles » dans le menu « ⋯ »</h3><span class="etiquette">Ajout</span><span class="fichier">E4.3-fiche-client-particulier-menu</span></div>
+    <p>Le menu « ⋯ » de la fiche d’un particulier reçoit « Données personnelles », qui ouvre la fenêtre N4.5, pour le propriétaire et le responsable de l’établissement. <a href="E4.3-fiche-client-particulier-menu.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E4.3-fiche-client-particulier-menu-clair-1280.webp" alt="Fiche d’un particulier · « Données personnelles » dans le menu « ⋯ », mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.3-fiche-client-particulier-menu-sombre-1280.webp" alt="Fiche d’un particulier · « Données personnelles » dans le menu « ⋯ », mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E4.3-fiche-client-particulier-menu-clair-390.webp" alt="Fiche d’un particulier · « Données personnelles » dans le menu « ⋯ », mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.3-fiche-client-particulier-menu-sombre-390.webp" alt="Fiche d’un particulier · « Données personnelles » dans le menu « ⋯ », mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E4.3-fiche-client-archivee">
+    <div class="ecran__tete"><h3>Fiche d’un client archivé · lecture seule et « Restaurer »</h3><span class="etiquette">Ajout</span><span class="fichier">E4.3-fiche-client-archivee</span></div>
+    <p>La fiche d’un client archivé, ouverte depuis un document : lecture seule, bandeau « Ce client est archivé : il n’est plus proposé. », « Restaurer » pour qui le peut. <a href="E4.3-fiche-client-archivee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E4.3-fiche-client-archivee-clair-1280.webp" alt="Fiche d’un client archivé · lecture seule et « Restaurer », mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.3-fiche-client-archivee-sombre-1280.webp" alt="Fiche d’un client archivé · lecture seule et « Restaurer », mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E4.3-fiche-client-archivee-clair-390.webp" alt="Fiche d’un client archivé · lecture seule et « Restaurer », mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.3-fiche-client-archivee-sombre-390.webp" alt="Fiche d’un client archivé · lecture seule et « Restaurer », mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E4.3-fiche-client-doublon-archive">
+    <div class="ecran__tete"><h3>Fiche d’un client · « Doublon archivé »</h3><span class="etiquette">Ajout</span><span class="fichier">E4.3-fiche-client-doublon-archive</span></div>
+    <p>La fiche gardée après l’archivage d’un doublon : « Doublon archivé : &lt;nom&gt; » avec un lien vers la fiche archivée, dont les documents restent sous elle. <a href="E4.3-fiche-client-doublon-archive.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E4.3-fiche-client-doublon-archive-clair-1280.webp" alt="Fiche d’un client · « Doublon archivé », mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.3-fiche-client-doublon-archive-sombre-1280.webp" alt="Fiche d’un client · « Doublon archivé », mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E4.3-fiche-client-doublon-archive-clair-390.webp" alt="Fiche d’un client · « Doublon archivé », mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.3-fiche-client-doublon-archive-sombre-390.webp" alt="Fiche d’un client · « Doublon archivé », mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E4.3-fiche-client-anonymisee">
+    <div class="ecran__tete"><h3>Fiche d’un client anonymisée</h3><span class="etiquette">Ajout</span><span class="fichier">E4.3-fiche-client-anonymisee</span></div>
+    <p>La fiche d’un particulier anonymisée : « Client anonymisé », nom, adresses, téléphone, e-mail et notes effacés ; ses documents restent. <a href="E4.3-fiche-client-anonymisee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E4.3-fiche-client-anonymisee-clair-1280.webp" alt="Fiche d’un client anonymisée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.3-fiche-client-anonymisee-sombre-1280.webp" alt="Fiche d’un client anonymisée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E4.3-fiche-client-anonymisee-clair-390.webp" alt="Fiche d’un client anonymisée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.3-fiche-client-anonymisee-sombre-390.webp" alt="Fiche d’un client anonymisée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E4.3-fiche-client-verifications-vies">
+    <div class="ecran__tete"><h3>Fiche d’un client · onglet « VIES » : état, demandeur, document</h3><span class="etiquette">Ajout</span><span class="fichier">E4.3-fiche-client-verifications-vies</span></div>
+    <p>L’onglet « VIES » de la fiche d’un client de l’Union : les colonnes « État », « Demandeur » et « Document », les puces « Indisponible » et « Non communiqué », et le bouton « Vérifier sur VIES » ouvert à qui émet une facture. <a href="E4.3-fiche-client-verifications-vies.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E4.3-fiche-client-verifications-vies-clair-1280.webp" alt="Fiche d’un client · onglet « VIES » : état, demandeur, document, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.3-fiche-client-verifications-vies-sombre-1280.webp" alt="Fiche d’un client · onglet « VIES » : état, demandeur, document, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E4.3-fiche-client-verifications-vies-clair-390.webp" alt="Fiche d’un client · onglet « VIES » : état, demandeur, document, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.3-fiche-client-verifications-vies-sombre-390.webp" alt="Fiche d’un client · onglet « VIES » : état, demandeur, document, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E4.4" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E4.4 · Création rapide d’un client — Statut, SIRET, pays en liste et phrase VIES dans la fenêtre ouverte par « + ».</h3>
+  <section class="ecran" id="E4.4-creation-rapide-d-un-client">
+    <div class="ecran__tete"><h3>Création rapide d’un client · statut, SIRET et pays en liste</h3><span class="etiquette">Ajout</span><span class="fichier">E4.4-creation-rapide-d-un-client</span></div>
+    <p>La fenêtre « Nouveau client » ouverte par « + » dans la vente : le statut et le SIRET d’une entité publique, « Pays ou territoire » en liste, la phrase sur la vérification VIES et l’adresse facultative avec sa bulle. <a href="E4.4-creation-rapide-d-un-client.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E4.4-creation-rapide-d-un-client-clair-1280.webp" alt="Création rapide d’un client · statut, SIRET et pays en liste, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.4-creation-rapide-d-un-client-sombre-1280.webp" alt="Création rapide d’un client · statut, SIRET et pays en liste, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E4.4-creation-rapide-d-un-client-clair-390.webp" alt="Création rapide d’un client · statut, SIRET et pays en liste, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.4-creation-rapide-d-un-client-sombre-390.webp" alt="Création rapide d’un client · statut, SIRET et pays en liste, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E4.5" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E4.5 · Services (liste) — « Exporter », « Importer » et la catégorie du lieu.</h3>
+  <section class="ecran" id="E4.5-services-exporter-importer-et-categories">
+    <div class="ecran__tete"><h3>Services · « Exporter », « Importer » et la catégorie du lieu</h3><span class="etiquette">Ajout</span><span class="fichier">E4.5-services-exporter-importer-et-categories</span></div>
+    <p>La liste des services : « Exporter », « Importer des services » dans le menu « ⋯ », et une puce de catégorie du lieu quand elle n’est pas « Règle générale » (« Électronique », « Prestation immatérielle »). <a href="E4.5-services-exporter-importer-et-categories.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E4.5-services-exporter-importer-et-categories-clair-1280.webp" alt="Services · « Exporter », « Importer » et la catégorie du lieu, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.5-services-exporter-importer-et-categories-sombre-1280.webp" alt="Services · « Exporter », « Importer » et la catégorie du lieu, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E4.5-services-exporter-importer-et-categories-clair-390.webp" alt="Services · « Exporter », « Importer » et la catégorie du lieu, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.5-services-exporter-importer-et-categories-sombre-390.webp" alt="Services · « Exporter », « Importer » et la catégorie du lieu, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E4.6" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E4.6 · Nouveau service — « Où ce service est-il taxé ? », « Unité », prix en lecture seule.</h3>
+  <section class="ecran" id="E4.6-nouveau-service-ou-taxe">
+    <div class="ecran__tete"><h3>Nouveau service · « Où ce service est-il taxé ? » et « Unité »</h3><span class="etiquette">Ajout</span><span class="fichier">E4.6-nouveau-service-ou-taxe</span></div>
+    <p>Le formulaire d’un service : la liste « Où ce service est-il taxé ? » à la place de l’interrupteur « Lieu fixé par la loi », les cases du service électronique et de la prestation immatérielle, le champ « Unité ». <a href="E4.6-nouveau-service-ou-taxe.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E4.6-nouveau-service-ou-taxe-clair-1280.webp" alt="Nouveau service · « Où ce service est-il taxé ? » et « Unité », mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.6-nouveau-service-ou-taxe-sombre-1280.webp" alt="Nouveau service · « Où ce service est-il taxé ? » et « Unité », mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E4.6-nouveau-service-ou-taxe-clair-390.webp" alt="Nouveau service · « Où ce service est-il taxé ? » et « Unité », mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.6-nouveau-service-ou-taxe-sombre-390.webp" alt="Nouveau service · « Où ce service est-il taxé ? » et « Unité », mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E4.6-nouveau-service-prix-en-lecture-seule">
+    <div class="ecran__tete"><h3>Nouveau service · prix de référence en lecture seule</h3><span class="etiquette">Ajout</span><span class="fichier">E4.6-nouveau-service-prix-en-lecture-seule</span></div>
+    <p>Le formulaire d’un service vu par un compte qui n’a pas « Accorder des remises et fixer le prix d’un service » : le prix de référence se lit sans se changer ; l’aide des frais accessoires dit les plusieurs taux. <a href="E4.6-nouveau-service-prix-en-lecture-seule.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E4.6-nouveau-service-prix-en-lecture-seule-clair-1280.webp" alt="Nouveau service · prix de référence en lecture seule, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.6-nouveau-service-prix-en-lecture-seule-sombre-1280.webp" alt="Nouveau service · prix de référence en lecture seule, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E4.6-nouveau-service-prix-en-lecture-seule-clair-390.webp" alt="Nouveau service · prix de référence en lecture seule, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.6-nouveau-service-prix-en-lecture-seule-sombre-390.webp" alt="Nouveau service · prix de référence en lecture seule, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E4.7" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E4.7 · Fournisseurs de l’établissement — La colonne « SIREN », le pays en clair, « Exporter ».</h3>
+  <section class="ecran" id="E4.7-fournisseurs-colonne-siren-et-pays">
+    <div class="ecran__tete"><h3>Fournisseurs de l’établissement · colonne « SIREN » et pays en clair</h3><span class="etiquette">Ajout</span><span class="fichier">E4.7-fournisseurs-colonne-siren-et-pays</span></div>
+    <p>La liste des fournisseurs d’un établissement : la colonne « SIREN » (ou « Sans SIREN » pour un fournisseur établi hors de France), le pays ou territoire écrit en clair, « Exporter » et le menu « ⋯ » sans importer (l’import des fournisseurs se fait dans l’espace de la société). <a href="E4.7-fournisseurs-colonne-siren-et-pays.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E4.7-fournisseurs-colonne-siren-et-pays-clair-1280.webp" alt="Fournisseurs de l’établissement · colonne « SIREN » et pays en clair, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.7-fournisseurs-colonne-siren-et-pays-sombre-1280.webp" alt="Fournisseurs de l’établissement · colonne « SIREN » et pays en clair, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E4.7-fournisseurs-colonne-siren-et-pays-clair-390.webp" alt="Fournisseurs de l’établissement · colonne « SIREN » et pays en clair, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.7-fournisseurs-colonne-siren-et-pays-sombre-390.webp" alt="Fournisseurs de l’établissement · colonne « SIREN » et pays en clair, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E4.8" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E4.8 · Nouveau fournisseur et sa fiche — SIREN, pays en liste, refus du SIRET et du SIREN, fiche sans autre établissement.</h3>
+  <section class="ecran" id="E4.8-nouveau-fournisseur-siren-et-pays">
+    <div class="ecran__tete"><h3>Nouveau fournisseur · « SIREN » et « Pays ou territoire » en liste</h3><span class="etiquette">Ajout</span><span class="fichier">E4.8-nouveau-fournisseur-siren-et-pays</span></div>
+    <p>Le formulaire d’un fournisseur d’un établissement : le SIREN, exigé pour un fournisseur établi en France, le SIRET facultatif, « Pays ou territoire » en liste. <a href="E4.8-nouveau-fournisseur-siren-et-pays.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E4.8-nouveau-fournisseur-siren-et-pays-clair-1280.webp" alt="Nouveau fournisseur · « SIREN » et « Pays ou territoire » en liste, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.8-nouveau-fournisseur-siren-et-pays-sombre-1280.webp" alt="Nouveau fournisseur · « SIREN » et « Pays ou territoire » en liste, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E4.8-nouveau-fournisseur-siren-et-pays-clair-390.webp" alt="Nouveau fournisseur · « SIREN » et « Pays ou territoire » en liste, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.8-nouveau-fournisseur-siren-et-pays-sombre-390.webp" alt="Nouveau fournisseur · « SIREN » et « Pays ou territoire » en liste, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E4.8-nouveau-fournisseur-siret-deja-pris">
+    <div class="ecran__tete"><h3>Nouveau fournisseur · SIRET déjà pris dans la société</h3><span class="etiquette">Ajout</span><span class="fichier">E4.8-nouveau-fournisseur-siret-deja-pris</span></div>
+    <p>Le refus d’un SIRET déjà porté par un autre fournisseur de la société, vu d’un établissement : le message demande à la société de le restaurer et ne nomme rien d’autre. <a href="E4.8-nouveau-fournisseur-siret-deja-pris.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E4.8-nouveau-fournisseur-siret-deja-pris-clair-1280.webp" alt="Nouveau fournisseur · SIRET déjà pris dans la société, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.8-nouveau-fournisseur-siret-deja-pris-sombre-1280.webp" alt="Nouveau fournisseur · SIRET déjà pris dans la société, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E4.8-nouveau-fournisseur-siret-deja-pris-clair-390.webp" alt="Nouveau fournisseur · SIRET déjà pris dans la société, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.8-nouveau-fournisseur-siret-deja-pris-sombre-390.webp" alt="Nouveau fournisseur · SIRET déjà pris dans la société, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E4.8-nouveau-fournisseur-siren-de-la-societe">
+    <div class="ecran__tete"><h3>Nouveau fournisseur · SIREN de la société elle-même</h3><span class="etiquette">Ajout</span><span class="fichier">E4.8-nouveau-fournisseur-siren-de-la-societe</span></div>
+    <p>Le refus du SIREN de la société sur une fiche de fournisseur : le message ne nomme aucun établissement. <a href="E4.8-nouveau-fournisseur-siren-de-la-societe.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E4.8-nouveau-fournisseur-siren-de-la-societe-clair-1280.webp" alt="Nouveau fournisseur · SIREN de la société elle-même, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.8-nouveau-fournisseur-siren-de-la-societe-sombre-1280.webp" alt="Nouveau fournisseur · SIREN de la société elle-même, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E4.8-nouveau-fournisseur-siren-de-la-societe-clair-390.webp" alt="Nouveau fournisseur · SIREN de la société elle-même, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.8-nouveau-fournisseur-siren-de-la-societe-sombre-390.webp" alt="Nouveau fournisseur · SIREN de la société elle-même, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E4.8-fiche-fournisseur-de-l-etablissement">
+    <div class="ecran__tete"><h3>Fiche d’un fournisseur dans l’établissement · SIREN, achats de l’établissement seulement</h3><span class="etiquette">Ajout</span><span class="fichier">E4.8-fiche-fournisseur-de-l-etablissement</span></div>
+    <p>La fiche d’un fournisseur vue dans un établissement : le SIREN dans l’identité, les seuls achats et avoirs fournisseur de cet établissement, aucune phrase « Créée dans … par … » : rien ne dit qu’un autre établissement achète chez lui. <a href="E4.8-fiche-fournisseur-de-l-etablissement.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E4.8-fiche-fournisseur-de-l-etablissement-clair-1280.webp" alt="Fiche d’un fournisseur dans l’établissement · SIREN, achats de l’établissement seulement, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.8-fiche-fournisseur-de-l-etablissement-sombre-1280.webp" alt="Fiche d’un fournisseur dans l’établissement · SIREN, achats de l’établissement seulement, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E4.8-fiche-fournisseur-de-l-etablissement-clair-390.webp" alt="Fiche d’un fournisseur dans l’établissement · SIREN, achats de l’établissement seulement, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.8-fiche-fournisseur-de-l-etablissement-sombre-390.webp" alt="Fiche d’un fournisseur dans l’établissement · SIREN, achats de l’établissement seulement, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E4.10" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E4.10 · Créer Facture — Adresse, livraison, référence, entité publique, refus de VIES, échéance fin de mois.</h3>
+  <section class="ecran" id="E4.10-creer-facture-adresse-et-reference">
+    <div class="ecran__tete"><h3>Créer Facture · adresse du client, livraison, référence</h3><span class="etiquette">Ajout</span><span class="fichier">E4.10-creer-facture-adresse-et-reference</span></div>
+    <p>Sous le client, son adresse ; « Adresse de livraison » reprise de la fiche et modifiable ; « Votre référence (n° de commande) » ; l’échéance « fin de mois » de la fiche. <a href="E4.10-creer-facture-adresse-et-reference.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E4.10-creer-facture-adresse-et-reference-clair-1280.webp" alt="Créer Facture · adresse du client, livraison, référence, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.10-creer-facture-adresse-et-reference-sombre-1280.webp" alt="Créer Facture · adresse du client, livraison, référence, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E4.10-creer-facture-adresse-et-reference-clair-390.webp" alt="Créer Facture · adresse du client, livraison, référence, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.10-creer-facture-adresse-et-reference-sombre-390.webp" alt="Créer Facture · adresse du client, livraison, référence, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E4.10-creer-facture-adresse-manquante">
+    <div class="ecran__tete"><h3>Créer Facture · adresse du client manquante</h3><span class="etiquette">Ajout</span><span class="fichier">E4.10-creer-facture-adresse-manquante</span></div>
+    <p>Un client sans adresse est refusé à l’émission : le message renvoie à sa fiche, le brouillon reste. <a href="E4.10-creer-facture-adresse-manquante.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E4.10-creer-facture-adresse-manquante-clair-1280.webp" alt="Créer Facture · adresse du client manquante, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.10-creer-facture-adresse-manquante-sombre-1280.webp" alt="Créer Facture · adresse du client manquante, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E4.10-creer-facture-adresse-manquante-clair-390.webp" alt="Créer Facture · adresse du client manquante, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.10-creer-facture-adresse-manquante-sombre-390.webp" alt="Créer Facture · adresse du client manquante, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E4.10-creer-facture-entite-publique">
+    <div class="ecran__tete"><h3>Créer Facture · client entité publique</h3><span class="etiquette">Ajout</span><span class="fichier">E4.10-creer-facture-entite-publique</span></div>
+    <p>Pour une entité publique : « N° d’engagement… » et « Code service » repris de la fiche, l’avertissement sans blocage et le message qui dit de déposer le PDF sur Chorus Pro. <a href="E4.10-creer-facture-entite-publique.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E4.10-creer-facture-entite-publique-clair-1280.webp" alt="Créer Facture · client entité publique, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.10-creer-facture-entite-publique-sombre-1280.webp" alt="Créer Facture · client entité publique, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E4.10-creer-facture-entite-publique-clair-390.webp" alt="Créer Facture · client entité publique, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.10-creer-facture-entite-publique-sombre-390.webp" alt="Créer Facture · client entité publique, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E4.10-creer-facture-vies-non-valide">
+    <div class="ecran__tete"><h3>Créer Facture · n° de TVA refusé par VIES</h3><span class="etiquette">Ajout</span><span class="fichier">E4.10-creer-facture-vies-non-valide</span></div>
+    <p>Une vente exonérée à un client de l’Union dont VIES refuse le n° : le message de la règle, sans exonération possible. <a href="E4.10-creer-facture-vies-non-valide.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E4.10-creer-facture-vies-non-valide-clair-1280.webp" alt="Créer Facture · n° de TVA refusé par VIES, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.10-creer-facture-vies-non-valide-sombre-1280.webp" alt="Créer Facture · n° de TVA refusé par VIES, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E4.10-creer-facture-vies-non-valide-clair-390.webp" alt="Créer Facture · n° de TVA refusé par VIES, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.10-creer-facture-vies-non-valide-sombre-390.webp" alt="Créer Facture · n° de TVA refusé par VIES, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E4.10-creer-facture-vies-indisponible">
+    <div class="ecran__tete"><h3>Créer Facture · VIES indisponible</h3><span class="etiquette">Ajout</span><span class="fichier">E4.10-creer-facture-vies-indisponible</span></div>
+    <p>Quand VIES ne répond pas pour le pays du client : le message de la règle propose de réessayer ou d’émettre avec la TVA française. <a href="E4.10-creer-facture-vies-indisponible.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E4.10-creer-facture-vies-indisponible-clair-1280.webp" alt="Créer Facture · VIES indisponible, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.10-creer-facture-vies-indisponible-sombre-1280.webp" alt="Créer Facture · VIES indisponible, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E4.10-creer-facture-vies-indisponible-clair-390.webp" alt="Créer Facture · VIES indisponible, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.10-creer-facture-vies-indisponible-sombre-390.webp" alt="Créer Facture · VIES indisponible, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E4.11" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E4.11 · Nouvelle facture d’achat — Choix du fournisseur : « + », recherche, fournisseur archivé.</h3>
+  <section class="ecran" id="E4.11-nouvelle-facture-d-achat-fournisseur">
+    <div class="ecran__tete"><h3>Nouvelle facture d’achat · choix du fournisseur : « + » et recherche</h3><span class="etiquette">Ajout</span><span class="fichier">E4.11-nouvelle-facture-d-achat-fournisseur</span></div>
+    <p>Le choix du fournisseur d’un achat : le bouton « + » qui crée une fiche dans une fenêtre sans quitter l’achat, la recherche par nom, SIREN ou SIRET à la place d’une longue liste, aucun fournisseur archivé proposé. <a href="E4.11-nouvelle-facture-d-achat-fournisseur.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E4.11-nouvelle-facture-d-achat-fournisseur-clair-1280.webp" alt="Nouvelle facture d’achat · choix du fournisseur : « + » et recherche, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.11-nouvelle-facture-d-achat-fournisseur-sombre-1280.webp" alt="Nouvelle facture d’achat · choix du fournisseur : « + » et recherche, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E4.11-nouvelle-facture-d-achat-fournisseur-clair-390.webp" alt="Nouvelle facture d’achat · choix du fournisseur : « + » et recherche, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.11-nouvelle-facture-d-achat-fournisseur-sombre-390.webp" alt="Nouvelle facture d’achat · choix du fournisseur : « + » et recherche, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E4.11-nouvelle-facture-d-achat-fournisseur-archive">
+    <div class="ecran__tete"><h3>Nouvelle facture d’achat · brouillon chez un fournisseur archivé</h3><span class="etiquette">Ajout</span><span class="fichier">E4.11-nouvelle-facture-d-achat-fournisseur-archive</span></div>
+    <p>Un achat en brouillon chez un fournisseur que la société a archivé ne se valide plus avant sa restauration : l’alerte claire ne nomme personne. <a href="E4.11-nouvelle-facture-d-achat-fournisseur-archive.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E4.11-nouvelle-facture-d-achat-fournisseur-archive-clair-1280.webp" alt="Nouvelle facture d’achat · brouillon chez un fournisseur archivé, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.11-nouvelle-facture-d-achat-fournisseur-archive-sombre-1280.webp" alt="Nouvelle facture d’achat · brouillon chez un fournisseur archivé, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E4.11-nouvelle-facture-d-achat-fournisseur-archive-clair-390.webp" alt="Nouvelle facture d’achat · brouillon chez un fournisseur archivé, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.11-nouvelle-facture-d-achat-fournisseur-archive-sombre-390.webp" alt="Nouvelle facture d’achat · brouillon chez un fournisseur archivé, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E4.12" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E4.12 · Charges — Le champ « Fournisseur » propose les fiches de la société.</h3>
+  <section class="ecran" id="E4.12-charges-fournisseur-de-la-societe">
+    <div class="ecran__tete"><h3>Ajouter une charge · le champ « Fournisseur » propose les fiches de la société</h3><span class="etiquette">Ajout</span><span class="fichier">E4.12-charges-fournisseur-de-la-societe</span></div>
+    <p>Le champ « Fournisseur » d’une charge : les fiches de fournisseurs non archivés de la société, à part des noms déjà tapés dans les charges que le compte voit ; l’aide dit « Texte libre, ou un fournisseur de la société ». <a href="E4.12-charges-fournisseur-de-la-societe.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E4.12-charges-fournisseur-de-la-societe-clair-1280.webp" alt="Ajouter une charge · le champ « Fournisseur » propose les fiches de la société, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.12-charges-fournisseur-de-la-societe-sombre-1280.webp" alt="Ajouter une charge · le champ « Fournisseur » propose les fiches de la société, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E4.12-charges-fournisseur-de-la-societe-clair-390.webp" alt="Ajouter une charge · le champ « Fournisseur » propose les fiches de la société, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E4.12-charges-fournisseur-de-la-societe-sombre-390.webp" alt="Ajouter une charge · le champ « Fournisseur » propose les fiches de la société, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+<h2 class="groupe">Corrections proposées</h2>
+  <p class="groupe__chapeau">Page existante gardée telle quelle ; seule la partie à corriger est encadrée, et une phrase dit ce qui change.</p>
+  <h3 id="sec-F4.2" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F4.2</h3>
+  <section class="ecran" id="F4.2-fiche-fournisseur-sans-archiver">
+    <div class="ecran__tete"><h3>Fiche d’un fournisseur · « Archiver » retiré de l’établissement</h3><span class="etiquette">Correction proposée</span><span class="fichier">F4.2-fiche-fournisseur-sans-archiver</span></div>
+    <p>Aujourd’hui : un responsable d’établissement archive et restaure un fournisseur depuis la fiche de son établissement. Proposé : ce bouton disparaît ; archiver et restaurer un fournisseur ne se font que dans la page « Fournisseurs » de l’espace de la société (N4.2), et la case « Fournisseurs : archiver et restaurer » n’existe plus. <a href="F4.2-fiche-fournisseur-sans-archiver.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F4.2-fiche-fournisseur-sans-archiver-clair-1280.webp" alt="Fiche d’un fournisseur · « Archiver » retiré de l’établissement, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F4.2-fiche-fournisseur-sans-archiver-sombre-1280.webp" alt="Fiche d’un fournisseur · « Archiver » retiré de l’établissement, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F4.2-fiche-fournisseur-sans-archiver-clair-390.webp" alt="Fiche d’un fournisseur · « Archiver » retiré de l’établissement, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F4.2-fiche-fournisseur-sans-archiver-sombre-390.webp" alt="Fiche d’un fournisseur · « Archiver » retiré de l’établissement, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F4.3" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F4.3</h3>
+  <section class="ecran" id="F4.3-fournisseurs-sans-tuile-archives">
+    <div class="ecran__tete"><h3>Fournisseurs de l’établissement · tuile « Archivés » retirée</h3><span class="etiquette">Correction proposée</span><span class="fichier">F4.3-fournisseurs-sans-tuile-archives</span></div>
+    <p>Aujourd’hui : la liste d’un établissement montre la tuile « Archivés » et son filtre. Proposé : la tuile et le filtre disparaissent, la tuile « Hors de France » reste seule à côté de « Fournisseurs » ; l’établissement ne voit jamais un fournisseur archivé. <a href="F4.3-fournisseurs-sans-tuile-archives.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F4.3-fournisseurs-sans-tuile-archives-clair-1280.webp" alt="Fournisseurs de l’établissement · tuile « Archivés » retirée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F4.3-fournisseurs-sans-tuile-archives-sombre-1280.webp" alt="Fournisseurs de l’établissement · tuile « Archivés » retirée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F4.3-fournisseurs-sans-tuile-archives-clair-390.webp" alt="Fournisseurs de l’établissement · tuile « Archivés » retirée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F4.3-fournisseurs-sans-tuile-archives-sombre-390.webp" alt="Fournisseurs de l’établissement · tuile « Archivés » retirée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F4.4" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F4.4</h3>
+  <section class="ecran" id="F4.4-fournisseurs-hors-de-france-et-de-monaco">
+    <div class="ecran__tete"><h3>Fournisseurs de l’établissement · « Hors de France » ne compte plus Monaco</h3><span class="etiquette">Correction proposée</span><span class="fichier">F4.4-fournisseurs-hors-de-france-et-de-monaco</span></div>
+    <p>Aujourd’hui : « Hors de France · Leurs factures n’ont pas de TVA française », faux pour un fournisseur de Monaco, qui facture la TVA française ; la page 056 dit « Tous en France ». Proposé : « Établis hors de France et de Monaco » compte les fournisseurs qui ne sont ni en France, outre-mer compris, ni à Monaco ; la page 056 dit « Aucun fournisseur hors de France et de Monaco ». <a href="F4.4-fournisseurs-hors-de-france-et-de-monaco.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F4.4-fournisseurs-hors-de-france-et-de-monaco-clair-1280.webp" alt="Fournisseurs de l’établissement · « Hors de France » ne compte plus Monaco, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F4.4-fournisseurs-hors-de-france-et-de-monaco-sombre-1280.webp" alt="Fournisseurs de l’établissement · « Hors de France » ne compte plus Monaco, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F4.4-fournisseurs-hors-de-france-et-de-monaco-clair-390.webp" alt="Fournisseurs de l’établissement · « Hors de France » ne compte plus Monaco, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F4.4-fournisseurs-hors-de-france-et-de-monaco-sombre-390.webp" alt="Fournisseurs de l’établissement · « Hors de France » ne compte plus Monaco, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F4.5" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F4.5</h3>
+  <section class="ecran" id="F4.5-fournisseur-allemand-donnees-coherentes">
+    <div class="ecran__tete"><h3>Fournisseurs de l’établissement · un fournisseur allemand aux données cohérentes</h3><span class="etiquette">Correction proposée</span><span class="fichier">F4.5-fournisseur-allemand-donnees-coherentes</span></div>
+    <p>Aujourd’hui : « Mobilteile Großhandel GmbH » a pour pays DE mais pour ville Vincennes, un SIRET français et un n° de TVA FR. Proposé : ville Munich, aucun SIRET (un fournisseur établi hors de France n’en a pas), n° de TVA DE812345674. <a href="F4.5-fournisseur-allemand-donnees-coherentes.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F4.5-fournisseur-allemand-donnees-coherentes-clair-1280.webp" alt="Fournisseurs de l’établissement · un fournisseur allemand aux données cohérentes, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F4.5-fournisseur-allemand-donnees-coherentes-sombre-1280.webp" alt="Fournisseurs de l’établissement · un fournisseur allemand aux données cohérentes, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F4.5-fournisseur-allemand-donnees-coherentes-clair-390.webp" alt="Fournisseurs de l’établissement · un fournisseur allemand aux données cohérentes, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F4.5-fournisseur-allemand-donnees-coherentes-sombre-390.webp" alt="Fournisseurs de l’établissement · un fournisseur allemand aux données cohérentes, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F4.6" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F4.6</h3>
+  <section class="ecran" id="F4.6-fournisseurs-bouton-selon-l-autorisation">
+    <div class="ecran__tete"><h3>Fournisseurs de l’établissement · « Nouveau fournisseur » selon l’autorisation</h3><span class="etiquette">Correction proposée</span><span class="fichier">F4.6-fournisseurs-bouton-selon-l-autorisation</span></div>
+    <p>Aujourd’hui : un observateur, qui n’a que « Fournisseurs : voir », reçoit le bouton « Nouveau fournisseur » (les pages 017 et 056). Proposé : le bouton n’est montré qu’avec « Fournisseurs : modifier » ; sans elle, la page ne propose aucune création. <a href="F4.6-fournisseurs-bouton-selon-l-autorisation.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F4.6-fournisseurs-bouton-selon-l-autorisation-clair-1280.webp" alt="Fournisseurs de l’établissement · « Nouveau fournisseur » selon l’autorisation, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F4.6-fournisseurs-bouton-selon-l-autorisation-sombre-1280.webp" alt="Fournisseurs de l’établissement · « Nouveau fournisseur » selon l’autorisation, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F4.6-fournisseurs-bouton-selon-l-autorisation-clair-390.webp" alt="Fournisseurs de l’établissement · « Nouveau fournisseur » selon l’autorisation, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F4.6-fournisseurs-bouton-selon-l-autorisation-sombre-390.webp" alt="Fournisseurs de l’établissement · « Nouveau fournisseur » selon l’autorisation, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F4.7" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F4.7</h3>
+  <section class="ecran" id="F4.7-client-modifier-selon-l-autorisation">
+    <div class="ecran__tete"><h3>Fiche d’un client · « Modifier » selon l’autorisation du vendeur</h3><span class="etiquette">Correction proposée</span><span class="fichier">F4.7-client-modifier-selon-l-autorisation</span></div>
+    <p>Aujourd’hui : un vendeur n’a jamais « Modifier » sur la fiche d’un client, même avec « Clients : modifier » cochée, que le modèle du vendeur précoche. Proposé : le bouton « Modifier » (et le crayon de la liste) est montré à tout compte qui a « Clients : modifier », et à lui seul. <a href="F4.7-client-modifier-selon-l-autorisation.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F4.7-client-modifier-selon-l-autorisation-clair-1280.webp" alt="Fiche d’un client · « Modifier » selon l’autorisation du vendeur, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F4.7-client-modifier-selon-l-autorisation-sombre-1280.webp" alt="Fiche d’un client · « Modifier » selon l’autorisation du vendeur, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F4.7-client-modifier-selon-l-autorisation-clair-390.webp" alt="Fiche d’un client · « Modifier » selon l’autorisation du vendeur, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F4.7-client-modifier-selon-l-autorisation-sombre-390.webp" alt="Fiche d’un client · « Modifier » selon l’autorisation du vendeur, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F4.8" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F4.8</h3>
+  <section class="ecran" id="F4.8-services-bouton-selon-l-autorisation">
+    <div class="ecran__tete"><h3>Services de l’établissement · « Nouveau service » selon l’autorisation</h3><span class="etiquette">Correction proposée</span><span class="fichier">F4.8-services-bouton-selon-l-autorisation</span></div>
+    <p>Aujourd’hui : créer et modifier un service est gardé par le droit des achats, sans rapport avec le catalogue de vente (les pages 016, 038, 055 et 071). Proposé : « Nouveau service » et le crayon n’apparaissent qu’avec « Services : modifier » ; le prix de référence se règle par « Remises et prix ». <a href="F4.8-services-bouton-selon-l-autorisation.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F4.8-services-bouton-selon-l-autorisation-clair-1280.webp" alt="Services de l’établissement · « Nouveau service » selon l’autorisation, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F4.8-services-bouton-selon-l-autorisation-sombre-1280.webp" alt="Services de l’établissement · « Nouveau service » selon l’autorisation, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F4.8-services-bouton-selon-l-autorisation-clair-390.webp" alt="Services de l’établissement · « Nouveau service » selon l’autorisation, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F4.8-services-bouton-selon-l-autorisation-sombre-390.webp" alt="Services de l’établissement · « Nouveau service » selon l’autorisation, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F4.11" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F4.11</h3>
+  <section class="ecran" id="F4.11-client-numero-xi-et-grece">
+    <div class="ecran__tete"><h3>Fiche d’un client · n° XI pour les biens seulement, EL pour la Grèce</h3><span class="etiquette">Correction proposée</span><span class="fichier">F4.11-client-numero-xi-et-grece</span></div>
+    <p>Aujourd’hui : un n° XI d’Irlande du Nord est vérifiable et utilisable pour toute nature, et un préfixe GR n’est pas refusé. Proposé : un n° XI ne vaut que pour des biens (« Un n° XI ne vaut que pour des biens : pour un service, ce client est établi au Royaume-Uni. ») et un préfixe GR est refusé : « Pour la Grèce, le n° de TVA commence par EL. ». <a href="F4.11-client-numero-xi-et-grece.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F4.11-client-numero-xi-et-grece-clair-1280.webp" alt="Fiche d’un client · n° XI pour les biens seulement, EL pour la Grèce, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F4.11-client-numero-xi-et-grece-sombre-1280.webp" alt="Fiche d’un client · n° XI pour les biens seulement, EL pour la Grèce, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F4.11-client-numero-xi-et-grece-clair-390.webp" alt="Fiche d’un client · n° XI pour les biens seulement, EL pour la Grèce, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F4.11-client-numero-xi-et-grece-sombre-390.webp" alt="Fiche d’un client · n° XI pour les biens seulement, EL pour la Grèce, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F4.12" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F4.12</h3>
+  <section class="ecran" id="F4.12-charges-aide-du-fournisseur">
+    <div class="ecran__tete"><h3>Ajouter une charge · l’aide du champ « Fournisseur »</h3><span class="etiquette">Correction proposée</span><span class="fichier">F4.12-charges-aide-du-fournisseur</span></div>
+    <p>Aujourd’hui : « Texte libre, ou un fournisseur de vos établissements ou de vos charges ; aucune fiche de fournisseur n’est créée. », avec une liste de noms tirés de toutes les charges. Proposé : « Texte libre, ou un fournisseur de la société ; aucune fiche n’est créée. », la liste limitée aux fiches non archivées et aux charges que le compte voit. <a href="F4.12-charges-aide-du-fournisseur.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F4.12-charges-aide-du-fournisseur-clair-1280.webp" alt="Ajouter une charge · l’aide du champ « Fournisseur », mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F4.12-charges-aide-du-fournisseur-sombre-1280.webp" alt="Ajouter une charge · l’aide du champ « Fournisseur », mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F4.12-charges-aide-du-fournisseur-clair-390.webp" alt="Ajouter une charge · l’aide du champ « Fournisseur », mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F4.12-charges-aide-du-fournisseur-sombre-390.webp" alt="Ajouter une charge · l’aide du champ « Fournisseur », mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+</main>
+</body>
+</html>

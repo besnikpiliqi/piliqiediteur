@@ -1,0 +1,135 @@
+/* ==================================================================
+   PILIQI · module 4 · ce que les feuilles de la maquette, module-2.css et module-3.css n'ont pas
+   Catalogue : clients, fournisseurs de la société, services, VIES.
+   Feuille écrite à la main, chargée après les feuilles de la maquette (app.css à app6.css, app-m1.css), module-2.css et module-3.css.
+   ================================================================== */
+
+/* ------------------------------------------------------------------ 1. VIES : n° vérifié, état, données renvoyées */
+.vies-numero{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;padding:12px 14px;border-radius:14px;background:var(--m1-fond-doux);box-shadow:inset 0 0 0 1px var(--ring2)}
+.vies-numero__pays{display:inline-grid;place-items:center;min-width:34px;height:26px;padding:0 8px;border-radius:8px;background:var(--m1-accent-fond);color:var(--m1-accent-texte);font-size:12.5px;line-height:16px;font-weight:700}
+.vies-numero__valeur{font-size:16px;line-height:22px;font-weight:650;color:var(--tx)}
+.vies-numero__nom{font-size:13.5px;line-height:20px;color:var(--tx2)}
+.vies-etat{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:14px}
+.vies-etat>.i{flex:none}
+.vies-etat__textes{display:grid;gap:2px;min-width:0}
+.vies-etat__titre{margin:0;font-size:18px;line-height:24px;font-weight:700}
+.vies-etat__detail{margin:0;font-size:13.5px;line-height:20px}
+.vies-etat--ok{background:var(--m1-ok-fond);color:var(--m1-ok-texte)}
+.vies-etat--danger{background:var(--m1-dan-fond);color:var(--m1-dan-texte)}
+.vies-etat--attention{background:var(--m1-att-fond);color:var(--m1-att-texte)}
+.vies-donnees{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 20px}
+@media (max-width:640px){.vies-donnees{grid-template-columns:minmax(0,1fr)}}
+
+/* ------------------------------------------------------------------ 2. écrans nouveaux : enveloppe sans boîte */
+.nouveau-ecran{display:contents}
+
+/* ------------------------------------------------------------------ 3. fiches et fenêtres de formulaire */
+.grille-champs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grille-champs>.champ{min-width:0}
+@media (max-width:640px){.grille-champs{grid-template-columns:1fr}}
+.phrase-grise{margin:12px 0 0;font-size:14px;line-height:22px;color:var(--tx2)}
+select.champ__saisie--liste{appearance:auto}
+.grille-champs{align-items:start}
+
+/* ------------------------------------------------------------------ 4. engagements de stock (Saint-Martin) */
+.sous-titre-fenetre{display:flex;align-items:center;gap:6px;margin:8px 0 0;font-size:15px;line-height:22px;font-weight:700;color:var(--tx)}
+.engagements{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.engagement{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding:12px 14px;border:1px solid var(--ln);border-radius:12px;background:var(--sf)}
+.engagement__corps{display:grid;gap:2px;min-width:0}
+.engagement__titre{font-size:15px;line-height:22px;font-weight:600;color:var(--tx)}
+.engagement__meta,.engagement__motif{font-size:14px;line-height:21px;color:var(--tx2)}
+.engagement--annule .engagement__titre{text-decoration:line-through;color:var(--tx2)}
+.engagement-annuler{display:grid;gap:12px;padding:14px;border:1px solid var(--ln);border-radius:12px;background:var(--sf)}
+.engagement-annuler__actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end}
+
+/* ------------------------------------------------------------------ 5. données personnelles, fiches à anonymiser, import */
+.donnees-client{display:grid;gap:10px}
+.fiches-barre{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.fiches-barre__nombre{font-size:14px;line-height:21px;color:var(--tx2)}
+.lien-action{font-size:15px;line-height:22px;font-weight:600;color:var(--m1-act-texte,var(--ac-t));text-decoration:underline;text-underline-offset:3px}
+.fiches-a-anonymiser{display:grid;gap:8px}
+.fiche-a-anonymiser{display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px solid var(--ln);border-radius:12px;background:var(--sf);cursor:pointer}
+.fiche-a-anonymiser input{width:20px;height:20px;flex:none;accent-color:var(--ac)}
+.fiche-a-anonymiser__corps{display:grid;gap:2px;min-width:0}
+.fiche-a-anonymiser__nom{font-size:15px;line-height:22px;font-weight:600;color:var(--tx)}
+.fiche-a-anonymiser__meta{font-size:14px;line-height:21px;color:var(--tx2)}
+.etapes-import{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0;padding:0;list-style:none}
+.etapes-import__etape{display:flex;align-items:center;gap:8px;font-size:14px;line-height:20px;font-weight:600;color:var(--tx2)}
+.etapes-import__num{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;border:1px solid var(--ln);font-size:13px;color:var(--tx2);background:var(--sf)}
+.etapes-import__etape--actif{color:var(--tx)}
+.etapes-import__etape--actif .etapes-import__num{background:var(--m1-bouton);border-color:var(--m1-bouton);color:#fff}
+.etapes-import__etape--fait .etapes-import__num{background:var(--m1-ok-fond);border-color:var(--m1-ok-point);color:var(--m1-ok-texte)}
+.telechargement{display:flex;align-items:center;gap:12px;padding:14px;border:1px solid var(--ln);border-radius:12px;background:var(--sf);color:var(--tx);text-decoration:none}
+.telechargement span{display:grid;gap:2px}
+.telechargement small{font-size:14px;line-height:21px;color:var(--tx2)}
+.depot{display:grid;justify-items:center;gap:8px;padding:28px 18px;border:2px dashed var(--ln2);border-radius:14px;text-align:center;background:var(--sf2)}
+.depot .i{color:var(--tx3)}
+.depot__titre{margin:0;font-size:16px;line-height:24px;font-weight:700;color:var(--tx)}
+.depot__aide{margin:0 0 6px;font-size:14px;line-height:21px;color:var(--tx2)}
+.chiffres-import{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:15px;line-height:22px;color:var(--tx2)}
+.chiffres-import b{font-size:18px;color:var(--tx)}
+.apercu{overflow-x:auto;border:1px solid var(--ln);border-radius:12px}
+.apercu__table{width:100%;border-collapse:collapse;font-size:14px;line-height:21px}
+.apercu__table th{padding:9px 12px;text-align:left;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--tx2);background:var(--sf2)}
+.apercu__table td{padding:10px 12px;border-top:1px solid var(--ln);color:var(--tx);vertical-align:top}
+.apercu__etat{display:block}
+.apercu__raison{display:block;margin-top:4px;color:var(--tx2)}
+.apercu__ligne--danger td{background:var(--m1-dan-fond)}
+.apercu__ligne--attente td{background:var(--m1-att-fond)}
+@media (max-width:640px){.apercu{overflow:visible}.apercu__table,.apercu__table tbody,.apercu__table tr,.apercu__table td{display:block}.apercu__table thead{display:none}
+.apercu__table tr{padding:10px 12px;border-top:1px solid var(--ln)}.apercu__table tr:first-child{border-top:0}.apercu__table td{padding:0;border:0;background:transparent}.apercu__table td:first-child{display:none}
+.apercu__table td:nth-child(2){font-weight:700}.apercu__table td:last-child{margin-top:6px}.apercu__ligne--danger{background:var(--m1-dan-fond)}.apercu__ligne--attente{background:var(--m1-att-fond)}}
+
+.apercu__ligne--ok td{background:transparent}
+
+/* ------------------------------------------------------------------ 6. ajouts aux formulaires de la maquette actuelle */
+.ajout .req{color:var(--m1-dan-texte)}
+.cx-sb .ajout::before,.cx-help .ajout::before,.db-todo .ajout::before{top:-11px;left:auto;right:10px}
+.cx-help li.ajout{outline-offset:3px;margin:28px 0 8px}
+.cx-help li.ajout::before{top:-24px;left:0;right:auto}
+.db-todo>li.ajout{outline-offset:-2px}
+.cx-sub.ajout{margin-top:24px}
+.cx-sub.ajout::before{top:-21px;left:0;right:auto}
+
+/* ------------------------------------------------------------------ 7. colonne ajoutée, listes de choix, fenêtre de la maquette actuelle figée */
+.ajout-col{outline:2px dashed var(--m1-accent-trait);outline-offset:-3px}
+th.ajout-col{position:relative}
+th.ajout-col::before{content:attr(data-etiquette);display:block;width:max-content;margin:0 0 4px;padding:0 8px;border-radius:999px;background:var(--m1-accent-trait);color:#fff;font:700 11px/16px Inter,system-ui,sans-serif}
+:root[data-theme="dark"] th.ajout-col::before{color:#0b1120}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) th.ajout-col::before{color:#0b1120}}
+.liste-choix{margin:-4px 0 0;padding:6px;list-style:none;border:1px solid var(--ln);border-radius:12px;background:var(--sf);box-shadow:var(--m1-ombre-menu)}
+.liste-choix li{padding:9px 12px;border-radius:8px;font-size:15px;line-height:22px;color:var(--tx)}
+.liste-choix li[aria-selected="true"]{background:var(--m1-act-fond);font-weight:600}
+.suggestions{margin:4px 0 0;padding:6px;list-style:none;border:1px solid var(--ln);border-radius:12px;background:var(--sf)}
+.suggestions li{padding:8px 12px;font-size:15px;line-height:22px;color:var(--tx)}
+.suggestions__groupe{font-size:12px!important;letter-spacing:.04em;text-transform:uppercase;font-weight:700;color:var(--tx2)!important}
+.modal-fige{position:absolute;inset:0;z-index:70}
+.modal-fige .ov{position:absolute;min-height:100%}
+body:has(.modal-fige) #app{position:relative}
+.champ-groupe{margin:0;padding:0;border:0;display:grid;gap:8px}
+.choix-ligne{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (max-width:640px){.choix-ligne{grid-template-columns:1fr}}
+.ajout sup,.ajout .er,.correction sup,.correction .er{color:var(--m1-dan-texte)}
+body .ajout .fi-fld>.lb sup,body .ajout .lb sup,body .ajout .fi-fld .er,body .correction .lb sup{color:var(--m1-dan-texte)}
+.ajout.ajout--pleine{grid-column:1/-1}
+.ajout.ajout--pleine>.cx-f+.cx-f{margin-top:12px}
+.fi-hd .correction::after,.acts.correction::after{left:0;right:auto}
+@media (min-width:700px){.fi-hd .correction::after,.acts.correction::after{left:auto;right:0}}
+.cx-sb .ajout,.cx-sb .correction{padding-top:8px}
+/* Boutons d'une fiche, à 390 px : l'étiquette ne touche ni le texte au-dessus ni le bouton voisin, le menu « ⋯ » reste dans l'écran */
+@media (max-width:700px){
+.cx-hero .acts:has(.ajout){margin-top:26px;row-gap:28px}
+.cx-hero .acts .menu-gestes__liste{right:auto;left:0}
+}
+.correction.correction--bloc{display:block;margin-top:24px}
+/* Trois cases voisines corrigées d'une même ligne, à 390 px : une seule étiquette, sur la première */
+@media (max-width:700px){
+td.correction{padding-top:22px}
+.correction--suite::after{display:none}
+}
+.correction.correction--bloc{padding-top:4px}
+/* Fenêtre posée sur une page très longue, à 390 px : la page derrière est coupée, l'image reste sous la limite du WebP (16 383 px) */
+@media (max-width:700px){
+body:has(.modal-fige) #app{max-height:3600px;overflow:hidden}
+}
+.suggestions.ajout{margin-top:26px}

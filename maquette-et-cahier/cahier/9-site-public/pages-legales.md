@@ -112,7 +112,7 @@ Notes de l'étude de complétude du module 2 (09/12/2026). Les questions Q1 à Q
 | Liens envoyés par e-mail | Confirmer une adresse, choisir un mot de passe, transmettre la propriété | Contrat | Jusqu'à leur usage ou leur fin, puis 30 jours |
 | Secret de l'application d'authentification (chiffré) et codes de secours (hachés) | Double authentification | Contrat | Tant qu'elle est en service |
 | Appareil de confiance (témoin et nom du navigateur) | Ne pas redemander le code sur l'appareil personnel choisi | Contrat | 30 jours, ou jusqu'au retrait |
-| Postes reconnus d'un établissement | Permettre la connexion avec l'identifiant pour premier mot de passe | Intérêt légitime | Jusqu'à leur retrait |
+| Postes reconnus d'un établissement | Permettre la connexion avec l'identifiant pour premier mot de passe | Intérêt légitime | Jusqu'à leur retrait, d'office après 13 mois sans connexion ; la ligne d'un poste retiré, 1 an |
 | Date de la dernière connexion | Vous montrer votre connexion précédente | Intérêt légitime | Le temps du compte |
 | Adresse professionnelle d'un expert-comptable de la société | Lui envoyer les liens de son mot de passe | Intérêt légitime | Le temps du compte, puis 5 ans après son retrait |
 | Adresse de contact facultative d'un membre | Le joindre | Intérêt légitime | Jusqu'à ce qu'il l'efface, ou 5 ans après le retrait du compte |
@@ -304,7 +304,7 @@ Notes de l'étude de complétude du module 2 (09/12/2026). Les questions Q1 à Q
 | CT2 | XSRF-TOKEN | Empêche un autre site d'envoyer un formulaire à votre place | Celle de la session | À la première page |
 | CT3 | remember_web_[suite de caractères] | Vous garde connecté sur votre appareil personnel, si vous, propriétaire, cochez « Rester connecté » | [30 jours selon Q5] | Seulement si vous cochez |
 | CT4 | postes_connus | Retient, chiffrés, les comptes déjà connectés depuis ce navigateur, pour ne pas les faire attendre après des essais manqués | 1 an | À chaque connexion réussie |
-| CT5 | postes_reconnus | Désigne un ordinateur de l'établissement reconnu par le propriétaire ou un responsable | Jusqu'au retrait du poste ([durée à fixer : le code le pose aujourd'hui pour 5 ans]) | Quand le poste est reconnu |
+| CT5 | postes_reconnus | Désigne un ordinateur de l'établissement reconnu par le propriétaire ou un responsable | 13 mois après la dernière connexion sur ce poste ; renouvelé à chaque connexion | Quand le poste est reconnu |
 | CT6 | [nom du témoin de l'appareil de confiance] | Retient votre choix de ne plus saisir le code de la double authentification sur cet appareil | 30 jours | Seulement si vous cochez « Ne plus demander le code sur cet appareil pendant 30 jours » |
 
 - Source : loi n° 78-17, art. 82 [S6] ; CNIL, traceurs d'authentification et de sécurité de l'authentification exemptés, avec une information recommandée (questions-réponses n° 16 à 18) [S4].

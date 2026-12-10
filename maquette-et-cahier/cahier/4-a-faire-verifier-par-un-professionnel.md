@@ -2932,6 +2932,100 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 09/12/2026 (étude de complétude du module 3). Règle à compléter. Maquette à mettre à jour (F3.15, E3.10, E3.13, N3.2). Réponse d'un professionnel : en attente (sans question de droit). Repères N3.…, E3.…, F3.…, M…, C… et Q3.… : `etudes/partie-03.md`.
 
+## R38 · Témoin du poste reconnu : consentement, durée, conservation
+
+**Question.** Le témoin `postes_reconnus` désigne un ordinateur de l'établissement reconnu par le propriétaire ou un responsable. Demande-t-il le consentement de la personne ? Combien de temps dure-t-il, et combien de temps garder la ligne d'un poste ?
+
+**Décision de Claude.**
+- Le témoin est exempté de consentement : il ne sert que la connexion et sa sécurité. La page « Cookies et traceurs » le liste, sans bandeau.
+- Il dure 13 mois, et se renouvelle à chaque connexion réussie depuis ce poste.
+- Un poste sans connexion depuis 13 mois est retiré d'office ; la liste le montre « Retiré d'office ».
+- La ligne d'un poste retiré se garde 1 an après son retrait, puis s'efface. Le journal d'audit garde les gestes.
+
+**Pourquoi**
+
+- L'exemption :
+  - pas de consentement pour un traceur qui est « strictement nécessaire à la fourniture d'un service de communication en ligne à la demande expresse de l'utilisateur » (loi n° 78-17, art. 82) ;
+  - la CNIL tient pour exemptés « les traceurs destinés à l'authentification auprès d'un service, y compris ceux visant à assurer la sécurité du mécanisme d'authentification » (délibération n° 2020-091, § 49) ;
+  - un traceur qui sert aussi une autre fin demande le consentement (§ 48) : ce témoin ne sert à rien d'autre ;
+  - il ne contient que des jetons tirés au hasard, dont la base ne garde que l'empreinte SHA-256, et il ne suit pas la navigation.
+- La durée :
+  - aucun texte ne fixe la durée d'un traceur d'authentification ; elle doit rester proportionnée à sa fin (RGPD, art. 5, § 1, e) ;
+  - le code actuel le pose pour toujours (`Cookie::forever`, 5 ans), ce qui ne l'est pas ;
+  - renouvelée à chaque connexion, une durée bornée ne gêne jamais un poste qui sert.
+- Le retrait d'office : un poste dont le témoin a expiré ne désigne plus rien. Le garder « Actif » tromperait la liste.
+- La ligne gardée 1 an permet de répondre à une question sur un accès (qui a reconnu ce poste, quand il a été retiré), comme l'adresse IP du journal d'audit, gardée 1 an.
+
+**Ce que PILIQI fait**
+
+1. Le témoin `postes_reconnus` dure 13 mois. Il se repose à chaque connexion réussie d'un compte de l'établissement depuis ce poste, et garde au plus 10 jetons.
+2. Chaque poste retient sa dernière connexion, montrée dans la liste.
+3. Une tâche planifiée quotidienne, filtrée par établissement :
+   - retire d'office chaque poste sans connexion depuis 13 mois, au nom de PILIQI, et l'inscrit au journal d'audit ;
+   - efface la ligne d'un poste retiré depuis 1 an.
+4. La page « Cookies et traceurs » et le registre de la politique de confidentialité disent ces durées.
+5. Règles : `comptes-et-equipe.md` (« Premier mot de passe », postes reconnus), `emails-audit-fichiers.md` (« Durées de conservation… »), `ecrans.md` (« Chaque page publique… », témoins).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- 13 mois et 1 an sont des choix de Claude, proportionnés, qu'aucun texte n'impose.
+- 13 mois reprennent la durée que la CNIL retient pour d'autres traceurs exemptés, ceux de la mesure d'audience. Cette durée n'est pas dans la délibération n° 2020-091 et n'a pas été relue pour cette décision.
+- L'exemption suppose que le témoin ne sert qu'à la connexion. Une autre fin, statistique ou suivi, le ferait sortir de l'exemption.
+
+**Questions au professionnel**
+
+- Ce témoin est posé à la demande du propriétaire ou d'un responsable, sur un ordinateur de la société, et il permet à d'autres personnes de se connecter avec un mot de passe plus faible. Entre-t-il bien dans l'exemption « authentification et sécurité du mécanisme d'authentification » ?
+- Les durées de 13 mois et d'1 an conviennent-elles ?
+
+**État.** Décision prise le 09/12/2026 (analyse des écrans existants de la partie 2, D8 de `etudes/partie-02.md`). Maquette à mettre à jour : « Postes reconnus » (024, 062) et page « Cookies et traceurs ». Réponse en attente.
+
+## R39 · Inscription d'un cabinet au tableau de l'Ordre : la vérifier sans accès automatique
+
+**Question.** L'annuaire de l'Ordre des experts-comptables n'offre ni interface ni export. Comment l'éditeur vérifie-t-il qu'un cabinet est inscrit au tableau, et que garde-t-il comme preuve ?
+
+**Décision de Claude.**
+- Le propriétaire du cabinet déclare le n° d'inscription et le conseil régional de l'Ordre. Il peut joindre l'attestation d'inscription.
+- L'éditeur cherche le cabinet dans l'annuaire officiel de l'Ordre. Il vérifie que la dénomination, le SIREN et l'adresse du siège correspondent à ceux que PILIQI a lus au répertoire Sirene ; un nom semblable ne suffit pas.
+- Sans correspondance certaine, il demande l'attestation d'inscription délivrée par le conseil régional, que le cabinet dépose, et la contrôle.
+- Il garde une copie (PDF) de la page de l'annuaire, ou l'attestation, avec la date, la voie et sa décision, au journal d'audit. L'écran dit la voie réelle.
+- Une association de gestion et de comptabilité, inscrite au tableau sans être membre de l'Ordre, se vérifie de même.
+
+**Pourquoi**
+
+- L'ordonnance n° 45-2138 du 19 septembre 1945 :
+  - art. 3, I : « Nul ne peut porter le titre d'expert-comptable ni en exercer la profession s'il n'est inscrit au tableau de l'ordre. » ;
+  - art. 7, I : les sociétés d'expertise comptable « sont inscrites au tableau de l'ordre » ; III : celle qui ne remplit plus les conditions est radiée ;
+  - art. 7 ter, I : les associations de gestion et de comptabilité « ne sont pas membres de l'ordre », mais s'inscrivent au tableau, avec au moins trois cents adhérents ;
+  - art. 20 : l'exercice illégal, et « l'usage abusif de ce titre ou de l'appellation de société d'expertise comptable […] ou de titres quelconques tendant à créer une similitude ou une confusion avec ceux-ci », sont un délit.
+- PILIQI montre aux clients un cabinet « vérifié » : un « vérifié » donné à tort prêterait l'apparence du titre.
+- L'annuaire :
+  - aucune interface ni aucun export n'a été trouvé ;
+  - `cabinets.md` prévoit déjà, à défaut, la procédure de l'éditeur, inscrite au journal d'audit : il reste à dire comment l'éditeur vérifie ;
+  - une homonymie ne vaut pas inscription : d'où la comparaison du SIREN et du siège, pas du nom seul.
+- La preuve se garde comme les autres preuves de la vérification : toute la relation, puis 5 ans après sa fin (`emails-audit-fichiers.md`).
+
+**Ce que PILIQI fait**
+
+1. La carte « Inscription au tableau » de la page « Vérification du cabinet » porte « Déclarer l'inscription », au propriétaire seul : n° d'inscription, conseil régional et, facultative, l'attestation.
+2. La demande arrive dans la file de l'éditeur. Sa décision (vérifiée, ou introuvable avec un motif) s'inscrit au journal d'audit du cabinet, avec la voie et la copie gardée.
+3. L'écran dit « Vérifiée le … par l'éditeur, sur l'annuaire de l'Ordre » ou « … sur l'attestation du conseil régional » ; jamais « par l'annuaire » seul tant qu'aucun accès automatique n'existe.
+4. Le jour où l'annuaire offre un accès automatique utilisable, il passe derrière l'interface que prévoit `inscription-et-verification.md` ; la procédure de l'éditeur ne sert plus qu'à défaut.
+5. Les qualités des membres (expert-comptable inscrit, salarié autorisé) suivent la même procédure (`cabinets.md`).
+6. Règles : `cabinets.md` (« Son inscription au tableau… »), `emails-audit-fichiers.md` (durées), `inscription-et-verification.md` (fournisseurs externes).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- L'absence d'interface de l'annuaire est constatée le 09/12/2026 : à revoir avant le lot qui code la vérification.
+- L'ordonnance est lue dans sa version en vigueur au 10/01/2022, dernière mise à jour du 06/11/2020, Légifrance ayant refusé la lecture : les modifications plus récentes sont à vérifier.
+- Les conditions d'utilisation du site de l'annuaire n'ont pas été lues : garder une copie d'une de ses pages est à confirmer.
+
+**Questions au professionnel**
+
+- La consultation de l'annuaire par l'éditeur, avec la comparaison du SIREN et du siège, suffit-elle ? Ou faut-il toujours l'attestation du conseil régional ?
+- Le mot « vérifié » montré aux clients engage-t-il l'éditeur ? Faut-il plutôt écrire « inscription vérifiée par PILIQI le … » ?
+
+**État.** Décision prise le 09/12/2026 (analyse des écrans existants de la partie 2, D9 de `etudes/partie-02.md`). Maquette à mettre à jour : « Vérification du cabinet » (211). Réponse en attente.
+
 ## Q2 · Catégorie E ou O d'une prestation à un professionnel établi hors de l'Union (en attente de l'éditeur)
 
 - Règle actuelle : O (`facture-electronique.md`, écrite le 13/11/2026), contre le choix E de l'éditeur du 12/11/2026 (Q427).
@@ -3039,3 +3133,5 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R35 | Seuils et montants légaux | Liste datée du site, lue au jour ou à l'année, jamais en dur | `developpement.md`, `cahier/2` | Décision prise le 09/12/2026 ; à compléter ; réponse en attente |
 | R36 | Assujetti unique daté | Entrée au 1er janvier et sortie datées, en ajout seul, au lieu d'une case | `societe-et-etablissements.md` | Décision prise le 09/12/2026 ; règle et maquette à mettre à jour ; réponse en attente |
 | R37 | Échéance de la CA3 | Jour habituel saisi par la société, toujours « à vérifier dans l'espace professionnel » ; jamais un jour fixe | `charges-et-tva.md` | Décision prise le 09/12/2026 ; règle et maquette à mettre à jour ; sans question de droit |
+| R38 | Témoin du poste reconnu | Exempté de consentement, listé dans « Cookies et traceurs » ; 13 mois renouvelés à chaque connexion ; poste sans connexion depuis 13 mois retiré d'office ; ligne d'un poste retiré gardée 1 an | `comptes-et-equipe.md`, `emails-audit-fichiers.md`, `ecrans.md` | Décision prise le 09/12/2026 ; maquette et pages légales à mettre à jour ; réponse en attente |
+| R39 | Inscription d'un cabinet au tableau de l'Ordre | N° et conseil régional déclarés ; l'éditeur compare dénomination, SIREN et siège sur l'annuaire, sinon attestation du conseil régional ; copie, date, voie et décision gardées au journal d'audit ; la voie réelle à l'écran | `cabinets.md`, `emails-audit-fichiers.md`, `inscription-et-verification.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |

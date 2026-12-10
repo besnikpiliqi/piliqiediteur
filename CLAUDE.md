@@ -34,7 +34,8 @@ Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (
 | Le nouveau PILIQI : maquette, cahier, plan des lots | `nouveau-piliqi.md` |
 | Développement : repartir de zéro, semis, isolation de la base, types, vitesse, sécurité | `developpement.md` |
 | Isolation : lectures permises hors portée, unicités voulues dans tout le logiciel | `isolation-et-lectures.md` |
-| Comptes et équipe : rôles, autorisations, connexion, mots de passe, transmission de la propriété | `comptes-et-equipe.md` |
+| Comptes et équipe : rôles, autorisations, inscription du propriétaire, transmission de la propriété | `comptes-et-equipe.md` |
+| Connexion et sécurité des comptes : identifiant, connexion, double authentification, sessions et appareils, mots de passe, profil, postes reconnus, accès perdu, alertes de sécurité | `connexion-et-securite.md` |
 | Société et établissements : SIREN et SIRET, territoires, régime de TVA, réglages communs, activités, suspension, fermeture, cession | `societe-et-etablissements.md` |
 | Inscription et vérification de la société : courrier recommandé, validation, propriétaire, contrôle de chaque établissement au répertoire Sirene, type et code d'activité | `inscription-et-verification.md` |
 | Cabinets d'expertise comptable et expert-comptable déclaré | `cabinets.md` |

@@ -502,6 +502,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise, complétée le 08/12/2026 (relecture de la TVA : répartition des acomptes, régularisation, avoir d'acompte, séries ; second contrôle : paiement reçu avant tout document, décision de Claude ; minoration de l'avoir d'acompte). Maquette à mettre à jour (son message « ne s'enregistre pas encore » se retire ; régularisation, avoir d'acompte, série « RAC » ; paiement reçu avant tout document et « Date de versement de l'acompte »). Réponse d'un professionnel : en attente.
 
+**Complément du 10/12/2026 (étude de la partie 6).**
+
+- **Ce que PILIQI fait, nouveau point :** « Tout versement d'avance d'un particulier est un acompte, jamais des arrhes : le devis à un particulier et le reçu d'acompte impriment « Les sommes versées d'avance sont des acomptes (code de la consommation, L. 214-1). » ; PILIQI n'offre pas les arrhes, qui laissent chaque partie se dédire, le consommateur en les perdant, le professionnel en les rendant au double ; un acompte que le professionnel doit rendre suit la question Q6.1 de `etudes/partie-06.md`. »
+- **Ce sur quoi repose la décision, à compléter par :** « Code de la consommation, L. 214-1, L. 214-2 et L. 214-3 : lus le 10/12/2026 (codes.droit.org, édition du 20/11/2026). Sauf stipulation contraire, les sommes versées d'avance par un consommateur sont des arrhes (L. 214-1). Toute somme versée d'avance sur un bien mobilier ou une prestation de services porte intérêt au taux légal trois mois après son versement, déduit du solde (L. 214-2). Ce chapitre ne vaut ni pour les commandes spéciales sur devis ni pour les produits fabriqués sur commande spéciale (L. 214-3). »
+- **Questions au professionnel, à compléter par :** « La clause qui fait des sommes versées d'avance des acomptes suffit-elle sur le devis et le reçu d'acompte ? » ; « PILIQI doit-il calculer l'intérêt au taux légal de L. 214-2 sur un acompte gardé plus de trois mois, et le déduire de la facture finale ? » ; « Un devis à un particulier est-il une « commande spéciale sur devis » de L. 214-3, hors de ce chapitre ? » ; « Un établissement « Hébergement » ou « Restauration » qui demande des arrhes à la réservation (partie 8) doit-il pouvoir les garder à l'annulation, et avec quelle TVA ? »
+- **État, à compléter par :** « Complétée le 10/12/2026 (étude de complétude de la partie 6). »
+
 ## S21 · Rachat sans pièce d'identité
 
 **Question.** Un établissement peut-il enregistrer un rachat à un particulier sans pièce d'identité, la compléter après, ou garder une copie de la pièce ?
@@ -673,6 +680,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Le plafond s'applique-t-il bien à un lot inscrit en plusieurs fois ?
 
 **État.** Décision prise. Réponse d'un professionnel : en attente.
+
+**Complément du 10/12/2026 (étude de la partie 6).**
+
+- **Ce que PILIQI fait, nouveau point :** « Le plafond vaut aussi pour ce que l'établissement reçoit d'une vente, porté à 10 000 € pour un client qui justifie n'avoir pas son domicile fiscal en France et n'agit pas pour son activité professionnelle : voir R57. »
+- **Ce sur quoi repose la décision, à compléter par :** « Code monétaire et financier, L. 112-6, L. 112-7 et D. 112-3 : lus le 10/12/2026 (codes.droit.org, édition du 20/11/2026) ; BOI-CF-CPF-30-30 (version publiée le 15/05/2019), § 40 et § 70 : lu le 10/12/2026. Règlement (UE) 2024/1624, art. 80 : lu le 10/12/2026 (EUR-Lex) ; à partir du 10/07/2027, un commerçant ne reçoit pas plus de 10 000 € en espèces, en une fois ou en plusieurs opérations qui semblent liées, un plafond national plus bas restant valable : le plafond de 15 000 € de D. 112-3, 3°, ne vaudra plus pour un commerçant. »
+- **Questions au professionnel, à compléter par :** « Le règlement (UE) 2024/1624 fait-il bien tomber, à partir du 10/07/2027, le plafond de 15 000 € de D. 112-3 pour un créancier mentionné à L. 561-2 ? »
+- **État, à compléter par :** « Complétée le 10/12/2026 (étude de complétude de la partie 6). »
 
 ## S26 · Garder l'original d'une pièce reçue
 
@@ -870,6 +884,14 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Les taux de la Corse et des départements d'outre-mer pour la restauration sont-ils complets ?
 
 **État.** Décision prise, complétée le 08/12/2026 (relecture de la TVA : taux de la Corse et des départements d'outre-mer, restauration sur place en services, menu, titres-restaurant ; la loi change sur ces points la décision de l'éditeur du 08/12/2026 ; second contrôle : cantines de Corse, confiseries au taux normal du territoire, source du menu). Maquette à mettre à jour (« Nouveau produit » 070 : deux taux en restauration, composants d'un menu ; écran de la caisse : choix « Sur place / À emporter » ; case « Cantine d'entreprise ou administrative » d'un établissement de Corse). Réponse d'un professionnel : en attente.
+
+**Complément du 10/12/2026 (étude de la partie 6).**
+
+- **Ce que PILIQI fait, point 3, à compléter par :** « La caisse avertit aussi, sans bloquer, d'une part en titres-restaurant un dimanche ou un jour férié : voir R61. »
+- **Ce que PILIQI fait, point 4, à compléter par :** « La note est due pour toute prestation de services à un particulier de 25 € TTC ou plus, ou sur demande, pas seulement au restaurant et à l'hôtel (réparation, coiffure, nettoyage, conseil…) : le ticket ou la facture de PILIQI la vaut, et la caisse la remet d'office (R58). Elle porte la date de sa rédaction, le nom et l'adresse de l'établissement, le nom du client s'il le donne (champ facultatif), la date et le lieu de la prestation (l'établissement, ou le lieu de l'intervention), le décompte détaillé et les totaux HT et TTC ; PILIQI garde le document dix ans. »
+- **Ce sur quoi repose la décision, à compléter par :** « Code du travail, R. 3262-8 et R. 3262-10 : lus le 10/12/2026 (codes.droit.org, édition du 08/12/2026) ; plafond journalier de 25 € (décret n° 2022-1266) ; ni dimanche ni jour férié, sauf décision de l'employeur. Arrêté n° 83-50/A du 03/10/1983 : lu dans des sources secondaires le 10/12/2026, texte officiel non lu ; note remise dès que la prestation est rendue et, en tout état de cause, avant le paiement du prix, en double exemplaire, le double gardé deux ans. Code de l'environnement, D. 541-371, 2° : lu le 10/12/2026 (codes.droit.org, édition du 26/11/2026) ; les tickets remis en application des textes pris pour L. 112-1 du code de la consommation échappent à l'interdiction de l'impression systématique, et justice.fr (fiche mise à jour le 15/04/2025, lue par extraits) y range la note de 25 € ou plus. »
+- **Questions au professionnel, à compléter par :** « La note doit être remise avant le paiement du prix : le ticket remis après l'encaissement suffit-il, ou faut-il pouvoir imprimer la note avant ? » ; « Une note envoyée par e-mail, avec l'accord du client, suffit-elle ? » ; « Le document que PILIQI garde dix ans tient-il lieu du double de la note ? »
+- **État, à compléter par :** « Complétée le 10/12/2026 (étude de complétude de la partie 6). »
 
 ## D5 · Hébergement : taux, taxe de séjour, note, fiche de police
 
@@ -1250,10 +1272,10 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 1. SARL, EURL, SAS, SASU, SA, SCA, SE, SNC, SCS, SEL, SCP, SCM, SCI, GIE, coopératives, associations, indivisions et entrepreneurs individuels s'inscrivent de la même façon. La forme ne change que les mentions d'identité des documents.
 2. La société a toujours un seul propriétaire dans PILIQI, même avec plusieurs associés ou cogérants : les autres sont administrateurs.
-3. Une association assujettie est acceptée comme toute entreprise. Ses ventes exonérées passent par les motifs (D7). Le courrier recommandé part au nom de son représentant, à l'adresse du répertoire Sirene, quand le registre national des entreprises ne la connaît pas.
+3. Une association assujettie est acceptée comme toute entreprise. Ses ventes exonérées passent par les motifs (D7). Le courrier recommandé part au nom de son représentant, à l'adresse officielle de son siège lue au répertoire Sirene, quand le registre national des entreprises ne la connaît pas (décision de l'éditeur du 10/12/2026).
 4. Refusées à l'inscription, avec la raison : une personne morale de droit public soumise au droit administratif (catégorie de niveau I « 7 », par exemple une commune ou un établissement public administratif) ; un assujetti unique à la TVA (catégorie « 2800 »). Une personne morale de droit public soumise au droit commercial (niveau I « 4 », par exemple un établissement public industriel et commercial, une régie) est acceptée.
 5. La taille ne change que la date d'entrée dans la facture électronique (D2) et le rythme de la CA3 (S16).
-6. Règles : `societe-et-etablissements.md` (« Vérification de la société », « Identité et réglages communs »), `documents-de-vente.md`.
+6. Règles : `inscription-et-verification.md` (« Vérification de la société »), `societe-et-etablissements.md` (« Identité et réglages communs »), `documents-de-vente.md`.
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -1623,7 +1645,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. La signature demande la double authentification, redemandée à chaque signature.
 3. Le signataire signe seul la lettre de mission pour le cabinet, l'attestation de présentation, les rapports et les attestations.
 4. Le document signé est figé, avec l'empreinte de son PDF.
-5. Règles : `cabinets.md` (« Signataire »), `comptes-et-equipe.md` (double authentification).
+5. Règles : `cabinets.md` (« Signataire »), `connexion-et-securite.md` (« Double authentification »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -1921,8 +1943,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 1. À la création d'un établissement en diffusion partielle, sa voie et son code postal se tapent et sont obligatoires ; la création est refusée sans eux, avec un message qui le dit.
 2. Ils se modifient ensuite sur sa fiche, toujours obligatoires ; sa commune et sa ville ne changent qu'avec son SIRET.
-3. Le courrier recommandé de la vérification part toujours à l'adresse lue au registre national des entreprises, jamais à l'adresse tapée.
-4. Règle : `societe-et-etablissements.md` (« À la création, PILIQI propose la liste des établissements actifs… »).
+3. Le courrier recommandé de la vérification part toujours à l'adresse officielle du siège, entrepreneur individuel compris (décision de l'éditeur du 10/12/2026), jamais à l'adresse tapée :
+   - lue au registre national des entreprises, ou au répertoire Sirene pour une association que le registre ne connaît pas ;
+   - avant la validation, la page « Vérification » d'une unité en diffusion partielle ne montre que le nom du destinataire et sa commune, jamais la voie (décision de l'éditeur du 10/12/2026) ;
+   - si aucune adresse n'est lisible, la société se crée sans qu'aucun courrier ne parte : l'éditeur en est prévenu, et le dépôt de pièces s'ouvre aussitôt (décision de l'éditeur du 10/12/2026) ;
+   - l'inscription garde le SIREN 30 jours au plus après son dernier courrier, ou après la création de la société si aucun courrier n'est parti, et tant que des pièces déposées attendent la décision de l'éditeur (décision de Claude du 10/12/2026) ;
+   - la procédure de l'éditeur sur pièces ne valide jamais la société : après l'examen des pièces, elle fait partir un courrier, avec un nouveau code, à l'adresse du siège que montre l'extrait, ou refuse l'inscription, le code restant la seule preuve (décision de Claude du 10/12/2026).
+4. Règles : `societe-et-etablissements.md` (« À la création, PILIQI propose la liste des établissements actifs… », « Un établissement en diffusion partielle… »), `inscription-et-verification.md` (« Courrier recommandé », « Validation »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -1932,7 +1959,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - L'adresse tapée d'un établissement en diffusion partielle convient-elle pour ses factures, sans autre justificatif ?
 
-**État.** Décision prise le 09/12/2026 (second contrôle de la correction 3 du module 1). Maquette à mettre à jour (création et fiche d'un établissement en diffusion partielle) ; réponse en attente.
+**État.** Décision prise le 09/12/2026 (second contrôle de la correction 3 du module 1). Point 3 précisé le 10/12/2026 (réponse de l'éditeur à la question Q11 de l'étude de la partie 2, `etudes/partie-02.md`). Maquette à mettre à jour (création et fiche d'un établissement en diffusion partielle ; textes A2, L1, V2 et V5 et écran N7 « Courrier impossible » de l'étude de la partie 2) ; réponse en attente.
 
 ## R6 · Inscription en ligne : conditions générales, récapitulatif, accusé de réception, informations
 
@@ -1973,7 +2000,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Question.** Les règles du mot de passe de PILIQI (8 caractères, ni l'identifiant, ni un caractère répété, ni une suite de chiffres) et l'attente après des essais manqués suffisent-elles à la recommandation de la CNIL ?
 
-**Décision de Claude.** Non : PILIQI applique le cas n° 2 de la recommandation (restriction d'accès), en ajoutant « trois des quatre sortes de caractères » et une attente exponentielle chiffrée. Les mots de passe courants sont refusés, d'après une liste gardée dans PILIQI, sans appel à aucun service extérieur.
+**Décision de Claude.** Non : PILIQI applique le cas n° 2 de la recommandation (restriction d'accès), en ajoutant « trois des quatre sortes de caractères » et une attente exponentielle chiffrée. Une seconde voie admet 15 caractères au moins, sans règle de sortes (décision de l'éditeur du 10/12/2026). Les mots de passe courants sont refusés, d'après une liste gardée dans PILIQI, sans appel à aucun service extérieur.
 
 **Pourquoi**
 
@@ -1983,27 +2010,28 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Ce que PILIQI fait**
 
-1. Un mot de passe choisi compte 8 caractères au moins, dont trois au moins des quatre sortes, en plus des règles existantes ; un message du catalogue refuse les autres.
-2. Le premier mot de passe d'un membre (son identifiant) ne sert que depuis un poste reconnu de l'établissement (règle existante) : la restriction d'accès y est plus forte.
+1. Un mot de passe choisi compte 8 caractères au moins, dont trois au moins des quatre sortes, ou 15 caractères au moins, sans règle de sortes (décision de l'éditeur du 10/12/2026), en plus des règles existantes, qui valent dans les deux voies ; dans la seconde voie, un mot de passe fait de chiffres seuls en compte au moins 16, quinze chiffres restant sous les 50 bits du cas n° 2 (décision de Claude du 10/12/2026) ; un message du catalogue refuse les autres. Au moins 64 caractères sont acceptés, sans troncature, et chaque écran de mot de passe montre les deux voies.
+2. Le premier mot de passe d'un compte créé par la société (son identifiant, hors l'expert-comptable de la société et les membres d'un cabinet, qui ne l'ont jamais pour mot de passe) ne sert que depuis un poste reconnu de son établissement, ou, pour un administrateur, d'un établissement de sa portée (règle existante ; pour l'administrateur, décision de l'éditeur du 10/12/2026) : la restriction d'accès y est plus forte. Il ne sert qu'à une seule connexion, et de nouveau à une seule après un accès redonné en l'absence de la personne : à cette connexion, la personne choisit son mot de passe avant toute autre page (décision de l'éditeur du 10/12/2026).
 3. Après cinq essais manqués, deux minutes d'attente, qui doublent à chaque nouvelle série de cinq ; au plus 25 essais par 24 heures ; jamais de blocage définitif, jamais sur un poste où le compte s'est déjà connecté. Le code de l'application d'authentification suit le même régime ; le code du courrier garde son plafond.
-4. Une liste versionnée dans le dépôt réunit les mots de passe les plus courants : au moins les 10 000 premiers des listes publiques, plus les mots propres au service (piliqi, le nom de la société, son SIREN, l'identifiant). Un mot de passe qui y figure, sans tenir compte des majuscules, est refusé par le message « Ce mot de passe est trop courant : choisissez-en un autre. » Chaque écran de mot de passe porte la ligne « Pas un mot de passe courant ».
-5. Règle : `comptes-et-equipe.md` (« Mot de passe choisi… », « Un mot de passe courant… », « Les essais de connexion manqués… »).
+4. Une liste versionnée dans le dépôt réunit les mots de passe les plus courants : les 100 000 mots de passe les plus fréquents des fuites publiques (décision de l'éditeur du 10/12/2026), plus les mots propres au service (piliqi, le nom de la société, son SIREN, l'identifiant). Un mot de passe qui y figure, sans tenir compte des majuscules, est refusé par le message « Ce mot de passe est trop courant : choisissez-en un autre. » Chaque écran de mot de passe porte la ligne « Pas un mot de passe courant ».
+5. Règle : `connexion-et-securite.md` (« Mot de passe choisi… », « Un mot de passe courant… », « Premier mot de passe », « Les essais de connexion manqués… »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
 - La recommandation n'est pas une obligation ; PILIQI la suit parce qu'elle sert de référence en cas de contrôle.
+- Deux écarts à l'ASVS 5.0.0, niveau 2, s'écrivent, justifiés, dans le rapport de l'audit de l'étape 15 : 6.2.5 (la règle de la CNIL gardée pour les mots de passe courts) et 6.4.1 (l'identifiant comme premier mot de passe, limité aux postes reconnus) (décision de l'éditeur du 10/12/2026).
 
 **Questions au professionnel**
 
 - Le cas n° 2, avec cette attente, convient-il à un logiciel de facturation et de caisse ?
 
-**État.** Décision prise le 09/12/2026 ; maquette à mettre à jour (module 2) ; réponse en attente. Complétée le 09/12/2026 ; le refus des mots de passe connus des fuites dépend de la question Q6 de l'étude de la partie 2 (`etudes/partie-02.md`).
+**État.** Décision prise le 09/12/2026 ; maquette à mettre à jour (module 2) ; réponse en attente. Complétée le 09/12/2026. Complétée le 10/12/2026 (réponses de l'éditeur aux questions Q6 et Q15 de l'étude de la partie 2, `etudes/partie-02.md` : seconde voie de 15 caractères, 100 000 mots de passe des fuites refusés, 64 caractères acceptés, identifiant pour une seule connexion).
 
 ## R8 · Double authentification et appareil retenu
 
 **Question.** Comment mettre en œuvre la double authentification, et le témoin qui retient un appareil pendant 30 jours demande-t-il un consentement ?
 
-**Décision de Claude.** Codes TOTP, codes de secours hachés ; le témoin de l'appareil retenu est un témoin d'authentification, exempté de consentement, posé seulement à la demande de la personne.
+**Décision de Claude.** Codes TOTP, codes de secours hachés ; le témoin de l'appareil retenu est un témoin d'authentification, exempté de consentement, posé seulement à la demande de la personne. La double authentification est obligatoire pour le propriétaire, pour tout administrateur et pour tout compte d'un cabinet, et proposée aux autres comptes ; la gérer demande le mot de passe et un code (décision de l'éditeur du 10/12/2026).
 
 **Pourquoi**
 
@@ -2016,22 +2044,25 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Ce que PILIQI fait**
 
-1. Codes à six chiffres valables 30 secondes ; dix codes de secours à usage unique, montrés une seule fois et enregistrés hachés ; mise en service confirmée par un premier code ; désactivation avec le mot de passe, là où elle n'est pas obligatoire.
-2. « Ne plus demander le code sur cet appareil pendant 30 jours » : case non cochée, appareil personnel seulement, retrait depuis le profil ; la page dit que le témoin ne sert qu'à cela ; aucun bandeau de consentement.
-3. Plus d'application ni de code : un membre de la société obtient de qui lui redonne l'accès la remise à zéro de sa double authentification, inscrite au journal d'audit ; un membre du cabinet l'obtient de la même façon, en présence de qui la redonne ; le propriétaire passe par la procédure de récupération de l'éditeur, par courrier recommandé au siège ; après une remise à zéro, les appareils retenus du compte sont retirés et ses sessions fermées.
+1. Codes à six chiffres valables 30 secondes ; dix codes de secours à usage unique, montrés une seule fois et enregistrés hachés.
+   - Obligatoire pour le propriétaire, pour tout administrateur et pour tout compte d'un cabinet, proposée aux autres comptes d'une société (décision de l'éditeur du 10/12/2026).
+   - Le propriétaire et l'administrateur la mettent en service à leur première connexion qui suit l'inscription ou la nomination, sur l'écran de mise en service, qui leur dit « Votre rôle exige la double authentification. » ; là où elle est obligatoire, elle ne se désactive pas, et la désactivation ne se montre pas (décision de l'éditeur du 10/12/2026). Tout autre compte d'un cabinet la met en service de même, à sa première connexion (décision de Claude du 10/12/2026).
+   - La gérer demande toujours le mot de passe actuel : avec le premier code pour la mettre en service ; avec un code de l'application ou un code de secours, même sur un appareil de confiance, pour la désactiver là où elle n'est pas obligatoire, changer d'application ou générer de nouveaux codes de secours (décision de l'éditeur du 10/12/2026).
+2. « Ne plus demander le code sur cet appareil pendant 30 jours » : case non cochée, appareil personnel seulement, retrait depuis le profil ; la page dit que le témoin ne sert qu'à cela ; aucun bandeau de consentement. « Rester connecté » (le propriétaire, sur un appareil personnel, 30 jours) ne dispense pas du code, qui se redemande à la fin des 30 jours de l'appareil de confiance, ou à chaque connexion sur un appareil qui n'est pas de confiance (décision de l'éditeur du 10/12/2026).
+3. Plus d'application ni de code : un membre de la société obtient de qui lui redonne l'accès la remise à zéro de sa double authentification, inscrite au journal d'audit ; un membre du cabinet l'obtient de la même façon, en présence de qui la redonne ; le propriétaire passe par la procédure de récupération de l'éditeur, par courrier recommandé au siège ; après une remise à zéro, les appareils retenus du compte sont retirés et ses sessions fermées, et un compte où elle est obligatoire la remet en service à sa connexion suivante (décision de Claude du 10/12/2026).
 4. Mise en service : si la réponse qui montre les dix codes se perd, la page rejouée tire un nouveau lot et invalide le précédent, tant que « Terminer » n'est pas fait ; un lot n'est en service qu'après « Terminer ».
 5. Les codes de secours et le code du courrier sont hachés un à un avec un sel (argon2id).
-6. Règle : `comptes-et-equipe.md` (« Double authentification », « Mise en service », « Plus d'application ni de code », « Ne plus demander le code… »).
+6. Règle : `connexion-et-securite.md` (« Double authentification », « Gérer la double authentification… », « Mise en service », « Plus d'application ni de code », « Ne plus demander le code… », « Rester connecté »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
-- Les numéros des délibérations sont confirmés. La désactivation avec le seul mot de passe s'écarte de la délibération n° 2025-019, § 3.10 : voir la contradiction C3 et la question Q2 de l'étude de la partie 2 (`etudes/partie-02.md`).
+- Les numéros des délibérations sont confirmés. La désactivation avec le seul mot de passe s'écartait de la délibération n° 2025-019, § 3.10 (contradiction C3 de l'étude de la partie 2, `etudes/partie-02.md`) ; depuis la réponse de l'éditeur à la question Q2 du 10/12/2026, tout geste qui gère la double authentification demande le mot de passe et un code.
 
 **Questions au professionnel**
 
 - Aucune.
 
-**État.** Décision prise le 09/12/2026 ; maquette à mettre à jour (module 2) ; réponse en attente. Complétée le 09/12/2026 (étude de complétude du module 2).
+**État.** Décision prise le 09/12/2026 ; maquette à mettre à jour (module 2) ; réponse en attente. Complétée le 09/12/2026 (étude de complétude du module 2). Complétée le 10/12/2026 (réponses de l'éditeur aux questions Q1, Q2 et Q5 de l'étude de la partie 2, `etudes/partie-02.md`).
 
 ## R9 · Réponse unique, durée des liens et pièces déposées
 
@@ -2049,9 +2080,9 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Ce que PILIQI fait**
 
 1. Une seule réponse pour toute erreur de connexion, pour tout code du courrier refusé et pour tout lien refusé ; « Mot de passe oublié » et la demande d'inscription répondent de même que l'adresse ou le SIREN existe ou non, hors le refus du SIREN déjà pris.
-2. Liens à usage unique : inscription, nouvelle adresse et transmission, 24 heures ; premier mot de passe d'un expert-comptable de la société, 7 jours ; « Mot de passe oublié », 60 minutes, une demande par minute au plus. Un lien renvoyé (nouvelle adresse, transmission de la propriété, mot de passe oublié) remplace le précédent, qui ne vaut plus.
-3. Pièces déposées quand le courrier n'a pas abouti : un extrait Kbis ou du registre national des entreprises de moins de trois mois et une pièce d'identité du représentant légal, chiffrés, effacés dès la décision de l'éditeur et au plus tard 30 jours après leur dépôt ; la page dit à quoi ils servent et quand ils s'effacent.
-4. Règles : `comptes-et-equipe.md` (« Une seule réponse… », « Liens envoyés par e-mail »), `societe-et-etablissements.md` (« Un seul nouveau courrier peut être demandé… »).
+2. Liens à usage unique : inscription, nouvelle adresse et transmission, 24 heures ; premier mot de passe d'un expert-comptable de la société, 7 jours ; « Mot de passe oublié », 60 minutes, une demande par minute au plus, derrière le test anti-robot qui protège aussi la demande d'inscription et la page du code du courrier (preuve de travail calculée par le navigateur, servie par PILIQI lui-même, rien n'étant envoyé à un tiers ; décision de l'éditeur du 10/12/2026). Un lien renvoyé (nouvelle adresse, transmission de la propriété, mot de passe oublié) remplace le précédent, qui ne vaut plus.
+3. Pièces déposées quand le courrier n'a pas abouti, ou n'a pas pu partir faute d'adresse lisible (décision de l'éditeur du 10/12/2026) : un extrait Kbis ou du registre national des entreprises de moins de trois mois et une pièce d'identité du représentant légal, chiffrés, effacés dès la décision de l'éditeur et au plus tard 30 jours après leur dépôt ; la page dit à quoi ils servent et quand ils s'effacent.
+4. Règles : `connexion-et-securite.md` (« Une seule réponse… », « Liens envoyés par e-mail »), `inscription-et-verification.md` (« Un seul nouveau courrier peut être demandé… », « Un test anti-robot… »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -2061,7 +2092,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - Une durée plus courte que 30 jours pour les pièces déposées est-elle attendue ?
 
-**État.** Décision prise le 09/12/2026 ; maquette à mettre à jour (module 2) ; réponse en attente. Complétée le 09/12/2026.
+**État.** Décision prise le 09/12/2026 ; maquette à mettre à jour (module 2) ; réponse en attente. Complétée le 09/12/2026. Complétée le 10/12/2026 (réponses de l'éditeur aux questions Q7 et Q11 de l'étude de la partie 2, `etudes/partie-02.md`).
 
 ## R10 · Ticket transformé en facture
 
@@ -2450,8 +2481,10 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
    - par la page « Aide et contact » ou par courrier à l'éditeur ;
    - avec une réponse dans le mois.
 
+   Chacun télécharge aussi les données de son compte depuis son profil, par « Télécharger mes données » (identité, adresses, connexions, appareils de confiance, acceptations des conditions), en JSON et en PDF ; les données de la société (clients, documents) se téléchargent par les téléchargements des documents par période et la réversibilité (décision de l'éditeur du 10/12/2026). Un poste reconnu d'un établissement qui n'est plus de la portée du compte y figure sans son nom (décision de Claude du 10/12/2026).
+
    L'effacement ne touche ni ce que la loi oblige à garder ni la preuve d'un contrat en cours.
-5. Règles : `comptes-et-equipe.md` (« Inscription d'une société », « Premier mot de passe »), `inscription-et-verification.md` (« Courrier recommandé »), `ecrans.md` (« Chaque page publique… »).
+5. Règles : `comptes-et-equipe.md` (« Inscription d'une société »), `connexion-et-securite.md` (« Premier mot de passe », « Télécharger mes données »), `inscription-et-verification.md` (« Courrier recommandé »), `ecrans.md` (« Chaque page publique… »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -2463,7 +2496,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Ce partage des rôles convient-il ?
 - L'information de l'art. 14 imprimée sur le courrier recommandé suffit-elle, sans envoi séparé ?
 
-**État.** Décision prise le 09/12/2026 (étude de complétude du module 2). Maquette à mettre à jour : inscription, code du courrier, lien de l'expert-comptable, première connexion, mise en service de la double authentification, courrier recommandé, politique de confidentialité. Réponse en attente.
+**État.** Décision prise le 09/12/2026 (étude de complétude du module 2). Complétée le 10/12/2026 (« Télécharger mes données », réponse de l'éditeur à la question Q10 de l'étude de la partie 2, `etudes/partie-02.md`). Maquette à mettre à jour : inscription, code du courrier, lien de l'expert-comptable, première connexion, mise en service de la double authentification, courrier recommandé, politique de confidentialité, « Télécharger mes données » dans le profil. Réponse en attente.
 
 ## R24 · Conditions générales : lecture, conservation, version acceptée, nouvelle version
 
@@ -2511,7 +2544,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Question.** Combien de temps PILIQI garde-t-il chaque donnée de l'inscription, de la vérification et de la connexion ?
 
-**Décision de Claude.** Chaque donnée a sa durée, fixée par sa finalité ; au bout de cette durée, elle s'efface, ou s'anonymise quand un document gardé par la loi la cite.
+**Décision de Claude.** Chaque donnée a sa durée, fixée par sa finalité ; au bout de cette durée, elle s'efface, ou s'anonymise quand un document gardé par la loi la cite. Le journal des connexions, le témoin `postes_connus` et la durée des sessions suivent les décisions de l'éditeur du 10/12/2026.
 
 | Donnée | Gardée | Ensuite |
 |---|---|---|
@@ -2522,12 +2555,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 | Empreinte d'un code du courrier | jusqu'à ce que le code serve, soit remplacé ou expire, puis 30 jours | effacée ; le journal d'audit garde l'événement |
 | Pièces déposées pour l'éditeur | jusqu'à sa décision, 30 jours au plus après le dépôt | effacées |
 | Réponses brutes de l'INSEE, de l'INPI et de La Poste | 1 an | effacées ; les données retenues restent avec la vérification |
-| Adresse IP et navigateur (journal d'audit, connexions) | 1 an | effacés |
+| Adresse IP et navigateur (journal d'audit, journal des connexions de chaque compte) | 1 an | effacés |
 | Liens envoyés par e-mail | jusqu'à leur usage ou leur fin, puis 30 jours | effacés |
 | Secret de la double authentification | tant qu'elle est en service | effacé à la désactivation ou au remplacement |
 | Codes de secours | jusqu'au lot suivant ou à la désactivation | effacés |
 | Appareil retenu | jusqu'à son expiration (30 jours) ou son retrait | effacé ; le journal d'audit garde les gestes |
-| Session | jusqu'à sa fin ou son expiration | effacée |
+| Appareil déjà vu d'un compte (témoin `postes_connus`) | 1 an | effacé |
+| Session | jusqu'à sa fin ou son expiration : sur un poste reconnu, après 12 heures d'inactivité, et au plus 16 heures après la connexion ; ailleurs, après 2 heures d'inactivité, et au plus 12 heures après la connexion ; avec « Rester connecté », 30 jours | effacée |
 | Compte retiré : adresse de contact et empreinte du mot de passe | 5 ans après le retrait | effacées ; le nom reste dans l'historique tant que les documents qui le portent sont gardés |
 
 **Pourquoi**
@@ -2535,8 +2569,9 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Les données sont gardées « pendant une durée n'excédant pas » celle nécessaire à leur finalité (RGPD, art. 5, § 1, e).
 - Les traces de journalisation se gardent de 6 à 12 mois dans le cas général, et ni un secret ni un code ne s'y écrit : seul le résultat « succès » ou « échec » (CNIL, délibération n° 2025-019, § 3.7, qui renvoie à la recommandation « journalisation », délibération n° 2021-122 du 14 octobre 2021). PILIQI garde un an, la borne haute, comme `emails-audit-fichiers.md` le fixe déjà.
 - Les données d'authentification ne se gardent pas au-delà de la vie du compte (délibération n° 2025-019, § 3.7).
+- Une session prend fin après une inactivité, et au plus après une durée maximale, décidées et documentées (OWASP ASVS 5.0.0, 7.3.1 et 7.3.2 ; référentiel technique, non une loi). Sur un poste reconnu, les durées sont plus longues : une caisse reste ouverte toute une journée de travail.
 - Les 5 ans répondent au délai pendant lequel une société évincée ou l'éditeur peut agir en justice sur une inscription faite à tort.
-- La réintégration d'un compte retiré suit les règles de sa création, avec l'identifiant pour premier mot de passe (`comptes-et-equipe.md`). Elle n'a donc pas besoin de l'ancienne empreinte du mot de passe.
+- La réintégration d'un compte retiré suit les règles de sa création, avec l'identifiant pour premier mot de passe, pour une seule connexion (`comptes-et-equipe.md`, `connexion-et-securite.md`). Elle n'a donc pas besoin de l'ancienne empreinte du mot de passe.
 - Le Conseil d'État a jugé légal le décret n° 2021-1362 du 20 octobre 2021, qui oblige les hébergeurs à garder un an les données techniques de connexion (CE, 30 juin 2023, n° 459724). Si PILIQI entrait dans son champ, l'année de conservation de l'adresse IP y répondrait déjà.
 
 **Ce que PILIQI fait**
@@ -2544,7 +2579,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. Une tâche planifiée quotidienne efface ou anonymise ce qui a atteint sa durée. Elle filtre chaque requête par société, sauf pour les demandes d'avant toute société, et chaque passage s'inscrit au journal des tâches.
 2. La politique de confidentialité reprend ce tableau.
 3. Les pièces de la vérification sortent de la conservation de 10 ans des fichiers reçus.
-4. Règles : `emails-audit-fichiers.md` (« Fichiers reçus », adresse IP), `inscription-et-verification.md` (« Clôture de l'inscription »), `comptes-et-equipe.md` (« Suspension et retrait »).
+4. Règles : `emails-audit-fichiers.md` (« Fichiers reçus », adresse IP, `postes_connus`), `inscription-et-verification.md` (« Clôture de l'inscription »), `comptes-et-equipe.md` (« Suspension et retrait »), `connexion-et-securite.md` (« Rester connecté », « Durée d'une session », « Alertes de sécurité », « Vos appareils et connexions »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -2556,7 +2591,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - PILIQI, qui garde les documents de ses clients sans les mettre à disposition du public, entre-t-il dans le champ du décret n° 2021-1362 ?
 - Cinq ans après la clôture d'une inscription sans validation, est-ce trop long ?
 
-**État.** Décision prise le 09/12/2026 (étude de complétude du module 2). Règles à mettre à jour (`emails-audit-fichiers.md`, correction S161 du plan). Réponse en attente.
+**État.** Décision prise le 09/12/2026 (étude de complétude du module 2). Complétée le 10/12/2026 (réponses de l'éditeur aux questions Q3, Q4 et Q5 de l'étude de la partie 2, `etudes/partie-02.md` : journal des connexions, témoin `postes_connus`, durée des sessions), écrites dans `emails-audit-fichiers.md` et `connexion-et-securite.md`. Réponse en attente.
 
 ## R26 · Pages publiques : mentions légales, témoins, langue, accessibilité
 
@@ -2589,10 +2624,10 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
    - le pied garde ses quatre liens (Mentions légales, Politique de confidentialité, Conditions générales d'utilisation, Aide) ;
    - la politique de confidentialité mène à « Cookies et traceurs » ;
    - la case « Ne plus demander le code sur cet appareil » dit, en une phrase, le témoin qu'elle pose.
-2. Les témoins : la page « Cookies et traceurs » liste chaque témoin, avec son nom, sa finalité et sa durée. Tout nouveau traceur qui ne sert ni la connexion ni sa sécurité (mesure d'audience, par exemple) se soumet d'abord à l'éditeur, avec son consentement et son bandeau.
+2. Les témoins : la page « Cookies et traceurs » liste chaque témoin, avec son nom, sa finalité et sa durée, dont `postes_connus`, qui reconnaît un appareil déjà vu pour les alertes de sécurité (1 an), et celui de « Rester connecté » (30 jours) (décision de l'éditeur du 10/12/2026). Tout nouveau traceur qui ne sert ni la connexion ni sa sécurité (mesure d'audience, par exemple) se soumet d'abord à l'éditeur, avec son consentement et son bandeau.
 3. Les textes et le contrat sont en français.
 4. Les pages publiques suivent les WCAG 2.1 niveau AA (`ecrans.md`).
-5. Règles : `ecrans.md` (« Chaque page publique… »), `comptes-et-equipe.md` (« Ne plus demander le code… »).
+5. Règles : `ecrans.md` (« Chaque page publique… »), `connexion-et-securite.md` (« Ne plus demander le code… », « Rester connecté », « Alertes de sécurité »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -2603,7 +2638,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - Un logiciel vendu seulement à des professionnels doit-il publier une déclaration d'accessibilité ?
 
-**État.** Décision prise le 09/12/2026 (étude de complétude du module 2). Maquette à mettre à jour : pages publiques, « Ne plus demander le code ». Réponse en attente.
+**État.** Décision prise le 09/12/2026 (étude de complétude du module 2). Complétée le 10/12/2026 (témoins `postes_connus` et « Rester connecté », réponses de l'éditeur aux questions Q4 et Q5 de l'étude de la partie 2, `etudes/partie-02.md`). Maquette à mettre à jour : pages publiques, « Ne plus demander le code ». Réponse en attente.
 
 ## R27 · Violation de données et mots de passe compromis
 
@@ -2641,7 +2676,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
    - un message lui dit pourquoi et lui conseille de changer ce mot de passe ailleurs.
 3. Si les secrets de la double authentification sont touchés, elle est remise à zéro et la personne la met de nouveau en service.
 4. Chaque geste de la procédure s'inscrit au journal d'audit.
-5. Règles : `comptes-et-equipe.md` (« Connexion »), `developpement.md` (sécurité), `emails-audit-fichiers.md` (journal d'audit).
+5. Règles : `connexion-et-securite.md` (« Mots de passe peut-être compromis »), `developpement.md` (sécurité), `emails-audit-fichiers.md` (journal d'audit).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -2660,7 +2695,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Décision de Claude.**
 - Non, pas aussitôt : pendant un délai après la confirmation de la nouvelle adresse, « Mot de passe oublié » n'envoie rien à cette adresse, avec la même réponse que d'habitude.
 - L'ancienne adresse est prévenue, avec un moyen de signaler un changement que la personne n'a pas fait.
-- La durée du délai se décide à la question Q9 de l'étude de la partie 2 (`etudes/partie-02.md`).
+- Le délai est de 72 heures (décision de l'éditeur du 10/12/2026, question Q9 de l'étude de la partie 2, `etudes/partie-02.md`).
 
 **Pourquoi**
 
@@ -2672,10 +2707,10 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Ce que PILIQI fait**
 
 1. L'e-mail à l'ancienne adresse annonce le changement (déjà prévu). Il ajoute : « Ce n'est pas vous ? Écrivez à l'éditeur depuis la page Aide et contact : votre compte sera protégé. »
-2. Pendant le délai :
+2. Pendant les 72 heures qui suivent la confirmation de la nouvelle adresse :
    - « Mot de passe oublié » ne part pas vers la nouvelle adresse, et la page affiche la même réponse que d'habitude ;
    - le propriétaire qui a perdu son mot de passe passe par la procédure de récupération de l'éditeur.
-3. Règles : `comptes-et-equipe.md` (« Profil », « Liens envoyés par e-mail »).
+3. Règles : `connexion-et-securite.md` (« Profil », « Liens envoyés par e-mail »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -2685,7 +2720,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - Aucune.
 
-**État.** Décision prise le 09/12/2026 (étude de complétude du module 2). Durée à fixer par l'éditeur (question Q9 de l'étude de la partie 2, `etudes/partie-02.md`). Maquette à mettre à jour (M1 de l'étude de la partie 2, `etudes/partie-02.md`). Réponse en attente.
+**État.** Décision prise le 09/12/2026 (étude de complétude du module 2). Durée de 72 heures fixée par l'éditeur le 10/12/2026 (réponse à la question Q9 de l'étude de la partie 2, `etudes/partie-02.md`). Maquette à mettre à jour (M1 de l'étude de la partie 2, `etudes/partie-02.md`). Réponse en attente.
 
 ## R29 · Dates d'effet des réglages fiscaux datés : ce que la loi fixe, ce que PILIQI accepte
 
@@ -2973,7 +3008,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 ## R38 · Témoin du poste reconnu : consentement, durée, conservation
 
-**Question.** Le témoin `postes_reconnus` désigne un ordinateur de l'établissement reconnu par le propriétaire ou un responsable. Demande-t-il le consentement de la personne ? Combien de temps dure-t-il, et combien de temps garder la ligne d'un poste ?
+**Question.** Le témoin `postes_reconnus` désigne un ordinateur de l'établissement reconnu par le propriétaire, un responsable ou un administrateur autorisé à nommer et retirer les responsables. Demande-t-il le consentement de la personne ? Combien de temps dure-t-il, et combien de temps garder la ligne d'un poste ?
 
 **Décision de Claude.**
 - Le témoin est exempté de consentement : il ne sert que la connexion et sa sécurité. La page « Cookies et traceurs » le liste, sans bandeau.
@@ -2997,13 +3032,15 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Ce que PILIQI fait**
 
-1. Le témoin `postes_reconnus` dure 13 mois. Il se repose à chaque connexion réussie d'un compte de l'établissement depuis ce poste, et garde au plus 10 jetons.
-2. Chaque poste retient sa dernière connexion, montrée dans la liste.
+1. Le témoin `postes_reconnus` dure 13 mois. Il se repose à chaque connexion réussie depuis ce poste, et garde au plus 10 jetons.
+2. Chaque poste retient sa dernière connexion, montrée dans la liste. Ses gestes (décision de l'éditeur du 10/12/2026) :
+   - le propriétaire, un responsable de l'établissement et un administrateur autorisé à nommer et retirer les responsables, dans les établissements de sa portée, reconnaissent et retirent les postes, chaque geste inscrit au journal d'audit ;
+   - retirer un poste ferme, dans la même transaction, toutes les sessions ouvertes depuis ce poste, quel que soit le compte, sauf celle de qui retire ; chaque session retient le poste par lequel elle s'est ouverte, par son uuid, jamais par son jeton ; la fenêtre « Retirer » le dit : « Les sessions ouvertes depuis ce poste se ferment, sauf la vôtre. »
 3. Une tâche planifiée quotidienne, filtrée par établissement :
    - retire d'office chaque poste sans connexion depuis 13 mois, au nom de PILIQI, et l'inscrit au journal d'audit ;
    - efface la ligne d'un poste retiré depuis 1 an.
 4. La page « Cookies et traceurs » et le registre de la politique de confidentialité disent ces durées.
-5. Règles : `comptes-et-equipe.md` (« Premier mot de passe », postes reconnus), `emails-audit-fichiers.md` (« Durées de conservation… »), `ecrans.md` (« Chaque page publique… », témoins).
+5. Règles : `connexion-et-securite.md` (« Premier mot de passe », « Postes reconnus »), `comptes-et-equipe.md` (« Administrateurs »), `emails-audit-fichiers.md` (« Durées de conservation… »), `ecrans.md` (« Chaque page publique… », témoins).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -3013,10 +3050,10 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Questions au professionnel**
 
-- Ce témoin est posé à la demande du propriétaire ou d'un responsable, sur un ordinateur de la société, et il permet à d'autres personnes de se connecter avec un mot de passe plus faible. Entre-t-il bien dans l'exemption « authentification et sécurité du mécanisme d'authentification » ?
+- Ce témoin est posé à la demande du propriétaire, d'un responsable ou d'un administrateur autorisé, sur un ordinateur de la société, et il permet à d'autres personnes de se connecter une seule fois avec un mot de passe plus faible, leur identifiant, avant de choisir le leur. Entre-t-il bien dans l'exemption « authentification et sécurité du mécanisme d'authentification » ?
 - Les durées de 13 mois et d'1 an conviennent-elles ?
 
-**État.** Décision prise le 09/12/2026 (analyse des écrans existants de la partie 2, D8 de `etudes/partie-02.md`). Maquette à mettre à jour : « Postes reconnus » (024, 062) et page « Cookies et traceurs ». Réponse en attente.
+**État.** Décision prise le 09/12/2026 (analyse des écrans existants de la partie 2, D8 de `etudes/partie-02.md`). Complétée le 10/12/2026 (réponses de l'éditeur aux questions Q12, Q14 et Q15 de l'étude de la partie 2, `etudes/partie-02.md`). Maquette à mettre à jour : « Postes reconnus » (024, 062) et page « Cookies et traceurs ». Réponse en attente.
 
 ## R39 · Inscription d'un cabinet au tableau de l'Ordre : la vérifier sans accès automatique
 
@@ -3710,6 +3747,266 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 10/12/2026 (étude de complétude de la partie 5, repère D7 de `etudes/partie-05.md`). Règles à écrire. Maquette à mettre à jour (E5.2, E5.3, N5.1). Réponse d'un professionnel : en attente.
 
+## R57 · Payer une vente en espèces : plafond, client non résident, espèces jamais refusées
+
+**Question.** Jusqu'à quel montant une vente se paie-t-elle en espèces, et un établissement peut-il retirer un moyen de paiement de sa caisse ?
+
+**Décision de Claude.**
+- Une vente dont le TTC dépasse 1 000,00 € ne se paie pas en espèces, même en partie, ses acomptes et ses paiements additionnés.
+- Le plafond passe à 10 000,00 € quand le vendeur déclare, à l'encaissement, un client sans domicile fiscal en France qui n'agit pas pour son activité professionnelle.
+- La caisse refuse, elle n'avertit pas.
+- Les espèces ne se retirent jamais des moyens acceptés ; la carte, le chèque, le virement, les titres-restaurant et les chèques-vacances se retirent dans les réglages de la caisse.
+
+**Pourquoi**
+
+- Une dette ne se paie pas en espèces au-delà de 1 000 € quand le débiteur a son domicile fiscal en France ou agit pour les besoins d'une activité professionnelle ; au-delà de 10 000 € quand il justifie qu'il n'a pas son domicile fiscal en France et n'agit pas pour une activité professionnelle ; 15 000 € quand celui qui reçoit est une personne de L. 561-2 du code monétaire et financier.
+- Le plafond s'apprécie sur le montant global de la transaction : tous les règlements partiels d'une dette de plus de 1 000 € se font par chèque, virement ou carte. S25 retient déjà cette lecture pour les rachats.
+- L'amende peut atteindre 5 % des sommes payées en espèces, et le débiteur et le créancier sont solidairement responsables de son paiement : l'établissement qui encaisse la risque. Un avertissement ne le protège pas ; un refus, si.
+- À partir du 10/07/2027, un commerçant ne peut plus recevoir plus de 10 000 € en espèces, en une fois ou en plusieurs opérations qui semblent liées, un État pouvant garder un plafond plus bas. Le plafond de 1 000 € reste ; celui de 15 000 € ne vaudra plus pour un commerçant. PILIQI retient 10 000 € pour tout client non résident : il ne sait pas si l'établissement est une personne de L. 561-2, et ce plafond reste valable après le 10/07/2027.
+- Refuser des billets et des pièces qui ont cours légal est une contravention, sauf motifs : devise étrangère, billets abîmés, plus de cinquante pièces, faux suspecté, monnaie impossible à rendre. Le chèque et la carte peuvent se refuser si le commerçant l'affiche.
+
+**Ce que PILIQI fait**
+
+1. Deux paramètres datés : 1 000,00 € ; 10 000,00 € pour un client déclaré non résident. 1 000,00 € tout rond reste permis.
+2. Le montant comparé est le TTC de la vente : le ticket, la facture, ou, pour un acompte, le devis puis sa facture finale. Un crédit d'avoir qui règle une partie ne baisse pas ce montant.
+3. Au-delà, toute part en espèces est refusée : à la caisse dès la saisie, puis par le serveur à l'encaissement ; de même sur « Encaisser » d'un document, sur « Nouveau paiement » et sur l'acompte d'un devis. Message : « Au-delà de 1 000 € TTC, une vente ne se paie pas en espèces, même en partie (code monétaire et financier, L. 112-6). Choisissez un autre moyen de paiement. »
+4. La caisse et l'encaissement d'un document d'un particulier ou du client comptoir portent la case « Client sans domicile fiscal en France, qui n'achète pas pour son activité professionnelle (justificatif vu) ». Cochée, le plafond est de 10 000,00 € ; la case fait partie du paiement, se garde avec lui et s'inscrit au journal des événements ; elle ne s'affiche jamais pour un client professionnel. PILIQI ne garde ni copie ni numéro de la pièce.
+5. Les espèces sont toujours un moyen accepté ; les réglages de la caisse (N6.4) retirent les autres, avec l'aide « Affichez dans votre établissement les moyens de paiement que vous n'acceptez pas. » La bulle des espèces dit : « Les espèces ont cours légal : elles ne se refusent pas, sauf billets abîmés, plus de cinquante pièces ou faux suspecté. »
+6. PILIQI ne compte ni les billets ni les pièces : les motifs de refus restent ceux du vendeur.
+7. Règles : `paiements-et-avoirs.md` (« Espèces »), `caisse-et-clotures.md` (« Réglages de la caisse »), `achats-et-stock.md` (« Les espèces », renvoi ; S25).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code monétaire et financier, L. 112-6, L. 112-7 et D. 112-3 : lus le 10/12/2026 (codes.droit.org, édition du 20/11/2026). D. 112-3 fixe les trois plafonds ci-dessus ; L. 112-7 punit d'une amende d'au plus 5 % des sommes payées, le débiteur et le créancier en répondant solidairement.
+- BOI-CF-CPF-30-30 (version publiée le 15/05/2019), § 40 (montant global de la transaction, règlements partiels) et § 70 (solidarité) : lu le 10/12/2026.
+- Règlement (UE) 2024/1624, art. 80, § 1 et § 3 : lu le 10/12/2026 (EUR-Lex) ; applicable à partir du 10/07/2027.
+- Code pénal, R. 642-3 : lu le 10/12/2026 (codes.droit.org, édition du 20/11/2026) ; contravention de la 2e classe.
+- Réponse du ministre à la question écrite n° 11601 de l'Assemblée nationale, JO du 07/05/2024, page 3642 (seuils de D. 112-3), et justice.fr, moyens de paiement qu'un commerçant peut refuser : lus le 10/12/2026.
+- S25.
+
+**Questions au professionnel**
+
+- Un crédit d'avoir qui règle une part de la vente doit-il rester dans le montant comparé au plafond ?
+- Le plafond de 10 000 € convient-il à tout client non résident, PILIQI ne sachant pas si l'établissement est une personne de L. 561-2 ?
+- Quel justificatif le vendeur doit-il voir pour un client non résident, et doit-il en garder une trace ?
+- Le refus, plutôt que l'avertissement, convient-il ?
+- À partir du 10/07/2027, une entité assujettie à la lutte contre le blanchiment (négociant de métaux ou de pierres précieuses, de biens de grande valeur) doit identifier le client d'une transaction en espèces d'au moins 3 000 € (règlement (UE) 2024/1624, art. 19, § 4) : un tel établissement, qui reçoit d'un client non résident entre 3 000 et 10 000 € en espèces, doit-il garder une trace de sa pièce, que PILIQI ne garde pas ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 6, repère D1 de `etudes/partie-06.md`). Règles à compléter. Maquette à mettre à jour (E6.1, E6.3, E6.11, N6.4). Réponse d'un professionnel : en attente.
+
+## R58 · Remettre le ticket : à la demande, sauf la garantie légale et la note d'une prestation
+
+**Question.** La caisse imprime-t-elle le ticket d'elle-même, et quand doit-elle le remettre sans attendre la demande du client ?
+
+**Décision de Claude.**
+- La caisse ne remet le ticket que si le client le demande, imprimé ou par e-mail.
+- Elle le remet d'office, à un particulier ou au client comptoir, dans deux cas : la vente porte un bien dont le ticket doit mentionner la garantie légale de conformité (R59), ou elle porte des prestations de services pour 25,00 € TTC ou plus, le ticket valant alors la note.
+
+**Pourquoi**
+
+- Depuis le 01/08/2023, l'impression et la distribution systématiques des tickets de caisse et de carte bancaire sont interdites, sauf demande du client. Le commerçant affiche que le ticket n'est remis qu'à la demande, sauf exception légale. Il ne peut pas refuser d'imprimer un ticket demandé, même après en avoir envoyé une copie électronique ; l'envoi électronique demande l'accord du client.
+- Le décret garde quatre exceptions : les tickets qui mentionnent la garantie légale de conformité ; les tickets des instruments de pesage non automatiques et ceux que remettent les textes pris pour l'article L. 112-1 du code de la consommation ; les opérations par carte annulées, non abouties, de pré-autorisation ou de crédit ; les tickets d'automates nécessaires à un service.
+- Toute prestation de services de 25 € TTC ou plus donne lieu à une note, remise dès que la prestation est rendue et, en tout état de cause, avant le paiement ; en dessous, sur demande. L'arrêté qui l'impose est pris pour L. 112-1 : la note entre dans la deuxième exception. Le ticket de PILIQI la vaut (`documents-de-vente.md`, D4).
+- Les cas se combinent ainsi :
+  - un panier avec un téléphone, vendu à un particulier : ticket remis d'office, avec la mention de la garantie ;
+  - un panier avec une réparation de 60,00 € : ticket remis d'office, qui vaut la note ;
+  - un panier avec les deux : un seul ticket, remis d'office, qui porte la mention et vaut la note ;
+  - un panier sans l'un ni l'autre : rien d'office ; le ticket sur demande.
+
+**Ce que PILIQI fait**
+
+1. Après « Encaisser », la fenêtre « Ticket » (N6.3) propose « Imprimer », « Envoyer par e-mail » et « Pas de ticket », ce dernier choisi par défaut.
+2. Pour une vente à un particulier ou au client comptoir qui porte un bien coché « Garantie légale de conformité à mentionner » ou des lignes de service pour 25,00 € TTC ou plus en tout, la fenêtre n'a plus « Pas de ticket » : « Imprimer » est choisi par défaut, « Envoyer par e-mail » reste possible si le client le demande ; une phrase dit pourquoi : « Ticket remis d'office : il porte la garantie légale de conformité. » ou « Ticket remis d'office : il vaut la note d'une prestation de 25 € ou plus. »
+3. Une vente à un professionnel n'a ni mention de garantie ni note d'office.
+4. L'e-mail ne part qu'à l'adresse que le client donne. Pour le client comptoir, elle ne sert qu'à cet envoi, gardée avec l'envoi comme preuve, jamais sur une fiche ni pour une autre communication.
+5. Le choix fait (imprimé, envoyé, aucun, remis d'office) se garde avec le ticket. La première impression est l'original ; toute impression suivante, depuis la fiche du ticket ou la caisse, porte « Duplicata ».
+6. Une facture faite hors de la caisse ne passe pas par cette fenêtre : son PDF reste sur sa fiche, s'imprime ou s'envoie.
+7. L'aide de la caisse rappelle l'affichage : « Affichez dans votre établissement que le ticket est remis à la demande. »
+8. Règles : `caisse-et-clotures.md` (« Remise du ticket »), `documents-de-vente.md` (note), `emails-audit-fichiers.md` (envoi d'un ticket).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code de l'environnement, L. 541-15-10, IV, et D. 541-370 à D. 541-372 (décret n° 2022-1565 du 14/12/2022) : lus le 10/12/2026 (codes.droit.org, édition du 26/11/2026). D. 541-371 donne les quatre exceptions ; D. 541-372, l'affichage.
+- justice.fr (fiche mise à jour le 15/04/2025) et pages du ministère de l'économie : la note d'une prestation de 25 € ou plus entre dans l'exception ; lus par extraits le 10/12/2026.
+- Arrêté n° 83-50/A du 03/10/1983 : lu dans des sources secondaires le 10/12/2026 (lettre des réseaux, réponse ministérielle) ; texte officiel non lu (Légifrance refuse la lecture automatique).
+- D4.
+
+**Questions au professionnel**
+
+- La note doit être remise avant le paiement : le ticket remis après « Encaisser » suffit-il, ou faut-il pouvoir imprimer la note avant l'encaissement ?
+- Une note envoyée par e-mail, avec l'accord du client, suffit-elle ?
+- L'établissement doit garder le double de la note deux ans : le document que PILIQI garde dix ans en tient-il lieu ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 6, repère D2 de `etudes/partie-06.md`). Règles à compléter. Maquette à mettre à jour (E6.1, N6.3). Réponse d'un professionnel : en attente.
+
+## R59 · Mentionner la garantie légale de conformité sur le ticket et la facture
+
+**Question.** Quand le ticket ou la facture doivent-ils mentionner la garantie légale de conformité, et comment PILIQI le sait-il ?
+
+**Décision de Claude.**
+- Chaque produit porte la case « Garantie légale de conformité à mentionner », que la société coche pour les biens que liste le décret.
+- Le ticket et la facture à un particulier ou au client comptoir qui portent un tel produit impriment la mention une fois, dans le pied, les lignes concernées marquées d'un astérisque.
+
+**Pourquoi**
+
+- Le document de facturation remis au consommateur mentionne l'existence et la durée de la garantie légale de conformité pour les biens d'une liste fixée par décret : appareils électroménagers, équipements informatiques, produits électroniques grand public, téléphonie, appareils photo, appareils de bricolage ou de jardinage à moteur électrique ou thermique, jeux et jouets (consoles comprises), articles de sport, montres et horlogerie, éclairage et luminaires, lunettes de protection solaire, éléments d'ameublement.
+- La mention dit que ce bien bénéficie auprès du vendeur d'une garantie légale de conformité d'une durée minimale de deux ans à compter de sa remise au consommateur ; elle n'est pas due pour un bien vendu à distance ou hors établissement, mais l'imprimer ne nuit pas.
+- La garantie dure deux ans à compter de la délivrance ; pour un bien d'occasion, seule la présomption d'antériorité du défaut tombe à douze mois : la durée, et donc la mention, restent les mêmes.
+- La mention se remet lors de l'achat : un avoir ne la porte pas.
+- PILIQI ne sait pas quel produit entre dans la liste : la société le dit.
+
+**Ce que PILIQI fait**
+
+1. La fiche d'un produit et celle d'un article fabriqué, objet d'occasion compris, portent la case « Garantie légale de conformité à mentionner », décochée par défaut, avec une bulle qui nomme les douze catégories du décret (partie 5).
+2. La ligne recopie la case, figée à l'émission.
+3. Le ticket ou la facture à un particulier ou au client comptoir qui porte une telle ligne la marque d'un astérisque et imprime une fois dans son pied : « * Bien qui bénéficie auprès du vendeur d'une garantie légale de conformité d'une durée minimale de deux ans à compter de sa remise (code de la consommation, L. 217-3 et suivants). »
+4. Le ticket est alors remis d'office (R58).
+5. Un objet d'occasion (partie 12) porte la même mention.
+6. Ni un avoir ni une vente à un professionnel ne la portent.
+7. Règles : `catalogue.md` (case du produit), `documents-de-vente.md` (« Autres lignes et notes »), `caisse-et-clotures.md` (« Remise du ticket »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code de la consommation, L. 211-2, D. 211-6 et D. 211-7 (décret n° 2022-946 du 29/06/2022), L. 217-3 et L. 217-7 : lus le 10/12/2026 (codes.droit.org, édition du 20/11/2026).
+- Obligation en vigueur depuis le 01/01/2022 selon l'INC ; la date d'effet du décret n'a pas été relue.
+- inc-conso.fr, garanties légales : lue le 10/12/2026.
+
+**Questions au professionnel**
+
+- La forme courte, avec un astérisque sur les lignes concernées, suffit-elle, ou faut-il la phrase de D. 211-7 sous chaque ligne ?
+- Pour un objet d'occasion, la mention de deux ans convient-elle, la présomption n'étant que de douze mois ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 6, repère D3 de `etudes/partie-06.md`). Règles à compléter. Maquette à mettre à jour (fiche d'un produit de la partie 5, PDF du ticket). Réponse d'un professionnel : en attente.
+
+## R60 · Jour de réception d'un paiement selon son mode, et chèque impayé
+
+**Question.** Quel jour un chèque, un paiement par carte ou un virement sont-ils reçus, et que devient un chèque impayé ?
+
+**Décision de Claude.**
+- Un chèque est reçu le jour où il est remis à l'établissement, ou le jour où il arrive par la poste ; un paiement par carte, le jour de l'opération ; un virement, le jour où il arrive au crédit du compte de la société ; des espèces, un titre-restaurant ou un chèque-vacances, le jour où ils sont remis.
+- Un chèque impayé se contre-passe à la date de son rejet, avec le motif « Chèque impayé » : la TVA de services qu'il avait rendue exigible diminue ce jour-là.
+
+**Pourquoi**
+
+- Pour la TVA des services, exigible à l'encaissement : un chèque remis en main propre est encaissé le jour de sa remise, un chèque envoyé par la poste le jour de sa réception ; un virement, le jour où le compte du prestataire est crédité.
+- Un chèque impayé n'a pas rendu la TVA exigible : la taxe déjà déclarée s'impute sur une déclaration suivante.
+- Aucun texte lu ne fixe le jour d'un paiement par carte : le jour de l'opération est celui où le client a payé et où le paiement ne se révoque plus.
+- La règle dit déjà qu'un encaissement compte au mois de sa date de réception, et qu'un montant d'un mois déclaré compte sur la déclaration en cours (`tva-exigible-et-regimes.md`) : R60 ne fixe que la date.
+
+**Ce que PILIQI fait**
+
+1. « Reçu le » vaut aujourd'hui à la caisse, toujours. Hors de la caisse, il est proposé à aujourd'hui, avec une bulle par mode : « Chèque : le jour où il vous est remis, ou celui où il arrive par la poste. » ; « Virement : le jour où il arrive sur votre compte. » ; « Carte : le jour de l'opération. » Les bornes de la règle restent (au plus tard le jour de la saisie, au plus tôt la date du document).
+2. La contre-passation saisie par un compte choisit un motif : « Chèque impayé », « Paiement par carte contesté », « Virement rejeté », « Erreur de saisie », « Autre » (texte exigé). Celle d'un paiement en ligne, faite par PILIQI, garde sa règle.
+3. Sa date est celle du rejet, ou, pour une erreur de saisie, celle du paiement corrigé : jamais après aujourd'hui, jamais avant le paiement.
+4. Ses effets sont ceux de la règle : la répartition des encaissements se refait à sa date, la TVA de services diminue ce mois-là, ou sur la déclaration en cours quand ce mois est déclaré ; la clôture du jour de sa saisie la déduit ; le document redevient dû, et le crédit disponible du client s'y réimpute.
+5. Les frais de rejet d'un chèque ne se retiennent sur aucun paiement : s'ils sont dus, ils se facturent par une vente ordinaire.
+6. Règles : `paiements-et-avoirs.md` (« Modes de règlement » : remplace « la date à retenir pour un chèque se relit au lot qui le code » ; « Correction d'un paiement » : motifs, date, frais).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- BOI-TVA-BASE-20-20 (version du 07/11/2018), § 30 à § 60 : lu par extraits le 10/12/2026 ; § 40 pour le chèque remis, reçu par la poste ou impayé ; § 50 pour le virement ; rien sur la carte.
+- `tva-exigible-et-regimes.md` (« Retard »), S19.
+
+**Questions au professionnel**
+
+- Le jour d'un paiement par carte est-il celui de l'opération ou celui du crédit du compte ?
+- La date du rejet, plutôt que celle de la saisie, convient-elle pour la contre-passation ?
+- Pour une erreur de saisie, la date du paiement corrigé convient-elle ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 6, repère D4 de `etudes/partie-06.md`). Règles à compléter. Maquette à mettre à jour (E6.3, E6.5, E6.11). Réponse d'un professionnel : en attente.
+
+## R61 · Titres-restaurant : dimanches et jours fériés, produits admis, réforme en cours
+
+**Question.** Que contrôle la caisse quand un client paie en titres-restaurant, et comment PILIQI suit-il les changements annoncés ?
+
+**Décision de Claude.**
+- La caisse avertit sans bloquer quand des titres-restaurant paient une vente un dimanche ou un jour férié du lieu de l'établissement, comme au-delà du plafond journalier.
+- PILIQI ne contrôle pas les produits qu'ils paient, ce que dit son aide, datée.
+- Ces règles sont des paramètres datés, qu'une loi publiée change à sa date sans toucher aux ventes passées.
+
+**Pourquoi**
+
+- Les titres ne s'utilisent ni le dimanche ni un jour férié, sauf décision de l'employeur au bénéfice exclusif des salariés qui travaillent ces jours-là : la caisse ne connaît pas cette décision.
+- Le plafond journalier est de 25 € ; la caisse avertit déjà sans bloquer (D4, point 3).
+- La dérogation qui permet de payer tout produit alimentaire, directement consommable ou non, finit le 31/12/2026. Après, sauf loi nouvelle, ils ne paient que des repas, des préparations alimentaires directement consommables, des fruits et des légumes, directement consommables ou non : le commerçant affilié en répond, et PILIQI ne sait pas classer ses produits.
+- Une proposition de loi « moderniser et rééquilibrer le titre-restaurant » a été votée par l'Assemblée nationale le 12/10/2026, puis modifiée par le Sénat en première lecture le 19/11/2026 : elle n'est pas définitivement adoptée le 10/12/2026. Le texte du Sénat ne garde pas l'usage le dimanche et les jours fériés voté par l'Assemblée ; il prolonge jusqu'au 31/12/2027 la dérogation pour tout produit alimentaire (article adopté dans les mêmes termes par les deux chambres) et met la réforme en vigueur le 01/01/2028.
+- Les chèques-vacances n'ont ni plafond journalier ni jour exclu ; comme les titres, ils ne rendent pas de monnaie (`paiements-et-avoirs.md`).
+
+**Ce que PILIQI fait**
+
+1. Paramètres datés, par version des règles : plafond journalier (25,00 €) ; jours exclus (dimanche et jours fériés du lieu de l'établissement, jours propres à l'Alsace-Moselle et aux outre-mer compris) ; texte de l'aide sur les produits admis.
+2. Une part en titres-restaurant un jour exclu fait avertir sans refuser : « Les titres-restaurant ne s'utilisent pas le dimanche ni un jour férié, sauf si l'employeur l'a permis à ses salariés qui travaillent ce jour-là. »
+3. L'aide du mode, dans les réglages de la caisse (N6.4) : jusqu'au 31/12/2026, « Les titres-restaurant paient tout produit alimentaire. » ; à partir du 01/01/2027, tant qu'aucune loi nouvelle n'est publiée, « Les titres-restaurant ne paient que des repas, des préparations alimentaires directement consommables, des fruits et des légumes, directement consommables ou non. Vous en répondez. »
+4. La loi de réforme, une fois publiée au Journal officiel, entre comme nouvelle version de ces paramètres, à ses dates ; aucune vente passée ne change.
+5. Règles : `caisse-et-clotures.md` (titres-restaurant et chèques-vacances).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code du travail, L. 3262-1, R. 3262-8 et R. 3262-10 (décret n° 2022-1266) : lus le 10/12/2026 (codes.droit.org, édition du 08/12/2026).
+- Article 6 de la loi n° 2022-1158, dans sa rédaction issue de la loi n° 2025-56 (dérogation jusqu'au 31/12/2026) : résumé.
+- Proposition de loi « moderniser et rééquilibrer le titre-restaurant » : texte adopté n° 352 de l'Assemblée nationale (12/10/2026) et texte n° 37 du Sénat (19/11/2026, procédure accélérée), lus le 10/12/2026 ; tableau historique du Sénat lu le même jour : ni commission mixte paritaire ni promulgation.
+- D4.
+
+**Questions au professionnel**
+
+- Quels produits les titres-restaurant paient-ils à partir du 01/01/2027, si la réforme n'est pas publiée avant ?
+- Les jours fériés propres à l'Alsace-Moselle et aux outre-mer sont-ils des jours exclus au sens de R. 3262-8 ?
+- Quelles dates et quelles règles la réforme garde-t-elle à sa publication ? À relire avant le lot qui code la caisse.
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 6, repère D5 de `etudes/partie-06.md`). Règles à compléter. Maquette à mettre à jour (E6.1, N6.4). Réponse d'un professionnel : en attente.
+
+## R62 · Séries de numérotation des documents de vente et de caisse
+
+**Question.** Combien de séries de numéros PILIQI tient-il pour un établissement, et sous quelle forme ?
+
+**Décision de Claude.**
+- Chaque nature de document a sa série, par établissement et par année civile du calendrier de l'établissement, continue et sans trou, donnée dans la transaction signée qui l'émet.
+- La forme est PRÉFIXE-CODE-ANNÉE-NUMÉRO, le numéro sur six chiffres ; PILIQI garde les préfixes déjà employés par son code.
+- La série suit la nature du document (ticket ou facture), jamais le seul type du client.
+
+**Pourquoi**
+
+- Une facture porte un numéro unique, d'une séquence chronologique et continue ; la numérotation peut se faire par séries distinctes quand les conditions d'exercice de l'activité le justifient, chaque série gardant l'usage qui la justifie. Le BOFiP veut que deux factures d'une même année n'aient jamais le même numéro, conseille un préfixe par série et cite en exemples plusieurs lieux de facturation, plusieurs catégories de clients ou plusieurs modes d'émission. Séparer les séries par nature, et non par type de client, est un choix de PILIQI, que la loi permet sans l'imposer.
+- Un avoir modifie une facture : il est assimilé à une facture, et se numérote comme elle, dans sa propre série.
+- La caisse sécurisée exige que les tickets et les clôtures se suivent sans trou, ce que le registre signé vérifie.
+- Les règles nomment déjà la facture d'acompte (série des factures), « RAC », « ACC », le reçu d'indemnité, le ticket Z et le code court de l'établissement, inséré dans tous ses numéros (FAC-LYON1-2026-000001) ; il manque les tickets, les avoirs, les reçus de paiement et la forme commune.
+- Le code de PILIQI emploie déjà FAC, TK, AV, Z, RP, ACC et DEV, six chiffres, une suite par établissement, par type et par année du calendrier de l'établissement : une seule convention, que la maquette suit aussi (F6.16).
+- Ce code range toute vente à un particulier dans la série TK. Or les règles font une facture à un particulier (modèle P1), et la transformation d'un ticket en facture doit donner une facture, quel que soit son client : la série se lit sur la nature du document.
+
+**Ce que PILIQI fait**
+
+1. Séries de chaque établissement :
+   - FAC : factures, quel que soit le client, factures d'acompte, factures de situation, factures rectificatives ;
+   - TK : tickets, à la caisse ou faits hors de la caisse ;
+   - AV : avoirs, sur facture comme sur ticket, avoirs d'acompte et avoirs d'annulation compris ;
+   - RP : reçus de paiement (la maquette écrit « REC-… », F6.16) ;
+   - RAC : reçus d'acompte (règle existante) ;
+   - IND : reçus d'indemnité (série de la règle, préfixe proposé) ;
+   - ACC : acceptations en ligne (règle existante) ;
+   - Z : tickets Z, numérotés selon l'année de la journée clôturée (règle existante) ;
+   - CLM et CLE : clôtures du mois et de l'exercice, préfixes proposés, l'année étant celle de la fin de la période ;
+   - DEV : devis.
+2. Forme : « TK-MTR-2027-000123 » ; le code de l'établissement est définitif dès son premier document (règle existante).
+3. Le numéro se prend, sous le verrou de la série de l'établissement, dans la transaction qui émet et signe ; un document n'en prend pas avant son émission, un devis repassé en brouillon garde le sien ; une transaction annulée ne consomme aucun numéro.
+4. L'année est celle du jour d'émission au calendrier de l'établissement : à La Réunion, celle du calendrier de La Réunion, jamais celle de Paris.
+5. Chaque nuit, un contrôle vérifie, établissement par établissement, qu'aucune série n'a de trou ni de doublon ; un écart alerte l'éditeur.
+6. Toute liste, dans l'établissement comme dans l'espace de la société, montre le numéro entier (F6.4).
+7. Règles : `documents-de-vente.md` (« Numérotation »), `caisse-et-clotures.md` (« Clôtures du mois et de l'exercice »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Annexe II au CGI, art. 242 nonies A, I, 7° (rédaction issue du décret n° 2024-1195) : lu le 10/12/2026 (codes.droit.org, édition du 09/12/2026).
+- BOI-TVA-DECLA-30-20-20-10 (version du 18/10/2013), § 70 à § 100 : lu le 10/12/2026.
+- CGI, art. 289, I, 5 (document qui modifie la facture, assimilé à une facture) : lu le 10/12/2026 (codes.droit.org, édition du 21/11/2026).
+- `cahier/2`, `sequences_documents` (une suite par établissement, par type et par période).
+
+**Questions au professionnel**
+
+- Une série par nature et par établissement, remise à un chaque année, convient-elle pour les factures et les avoirs ?
+- Une facture à un particulier prend-elle bien la série FAC, celle des factures à un professionnel ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 6, repère D6 de `etudes/partie-06.md`). Règles à compléter. Maquette à mettre à jour (F6.4, F6.16). Réponse d'un professionnel : en attente.
+
 ## Q2 · Catégorie E ou O d'une prestation à un professionnel établi hors de l'Union (en attente de l'éditeur)
 
 - Règle actuelle : O (`facture-electronique.md`, écrite le 13/11/2026), contre le choix E de l'éditeur du 12/11/2026 (Q427).
@@ -3743,17 +4040,17 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | S17 | Caisse sécurisée et attestation | Une attestation de l'éditeur par établissement ; « caisse sécurisée », jamais « certifiée » | `caisse-et-clotures.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | S18 | TVA non récupérable sur les charges | Pourcentages de TVA déductible par nature de ligne, deux lignes d'une même pièce pouvant avoir deux natures, corrigés par le comptable ; cadeaux cumulés par bénéficiaire, avec TVA collectée au dépassement | `charges-et-tva.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | S19 | TVA des prestations de services | Exigible à chaque encaissement, répartie en cumul sur les parts du document et gardée à chaque événement, restauration sur place comprise, sauf option pour les débits (réglage daté avec sa mention) ; minorée quand la contrepartie est rendue ; un montant d'une période déjà déclarée compte sur la déclaration en cours | `tva-exigible-et-regimes.md`, `charges-et-tva.md`, `facture-electronique.md`, `prix-et-tva.md`, `paiements-et-avoirs.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
-| S20 | Acomptes reçus avant la facture | Tout acompte s'enregistre dans la caisse, avec sa TVA exigible à l'encaissement, répartie sur les parts du devis ; régularisation au mois de la facture finale ; avoir d'acompte ; paiement reçu avant tout document : un document fait après, jamais antidaté | `tva-exigible-et-regimes.md`, `documents-de-vente.md`, `prix-et-tva.md`, `paiements-et-avoirs.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| S20 | Acomptes reçus avant la facture | Tout acompte s'enregistre dans la caisse, avec sa TVA exigible à l'encaissement, répartie sur les parts du devis ; régularisation au mois de la facture finale ; avoir d'acompte ; paiement reçu avant tout document : un document fait après, jamais antidaté | `tva-exigible-et-regimes.md`, `documents-de-vente.md`, `prix-et-tva.md`, `paiements-et-avoirs.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 6) |
 | S21 | Rachat sans pièce d'identité | Pas de rachat sans pièce présentée, aucune copie ni photo de la pièce (remplace LP3) | `achats-et-stock.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | S22 | Effacer l'identité du vendeur au bout de dix ans | L'identité s'efface le lendemain du dixième anniversaire de la clôture de l'exercice de l'inscription ; la ligne reste | `achats-et-stock.md`, `caisse-et-clotures.md` | Décision prise ; réponse en attente |
 | S23 | Dépôt-vente | Objet inscrit au livre, vendu au nom de l'établissement sur la marge, marge = prix − somme due au déposant | `achats-et-stock.md`, `prix-et-tva.md` | Décision prise ; réponse en attente |
 | S24 | Partage du prix d'un lot | Partage proposé au prorata des prix prévus, modifiable, figé à la validation ; lot hétérogène à la moitié du prix | `achats-et-stock.md`, `prix-et-tva.md` | Décision prise ; réponse en attente |
-| S25 | Plafond des espèces d'un lot | Aucune espèce pour un lot de plus de 1 000 € ; jamais d'espèces pour un achat de métaux | `achats-et-stock.md` | Décision prise ; réponse en attente |
+| S25 | Plafond des espèces d'un lot | Aucune espèce pour un lot de plus de 1 000 € ; jamais d'espèces pour un achat de métaux | `achats-et-stock.md` | Décision prise ; réponse en attente ; complétée le 10/12/2026 (partie 6) |
 | S26 | Garder l'original d'une pièce reçue | Original gardé octet pour octet 10 ans et accessible ; copie nettoyée pour l'affichage ; PDF de numérisation conforme | `emails-audit-fichiers.md` | Décision prise ; réponse en attente |
 | D1 | Caisse sécurisée : qui y est tenu | Tout établissement a la caisse sécurisée, même quand la loi l'en dispense | `caisse-et-clotures.md` | Décision prise ; réponse en attente |
 | D2 | Facture électronique et e-reporting | Réception pour toutes les sociétés ; seules les opérations non exonérées par les articles 261 à 261 E sont transmises | `facture-electronique.md`, `prix-et-tva.md` | Décision prise ; réponse en attente |
 | D3 | Régimes de TVA | Réel normal, franchise sous ses plafonds, régime simplifié agricole, activité exonérée ; prorata de déduction calculé par PILIQI pour la société mixte, sur la TVA devenue exigible, arrondi par excès, prévisionnel la première année ; plafonds de la franchise comptés sur les seuls trois territoires de taxation | `societe-et-etablissements.md`, `charges-et-tva.md`, `tva-exigible-et-regimes.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
-| D4 | Restauration | « Sur place » ou « À emporter » sur chaque vente, deux taux par article, taux de la Corse et des départements d'outre-mer ; sur place, une prestation de services ; menu partagé au prorata de ses composants | `prix-et-tva.md`, `catalogue.md`, `tva-exigible-et-regimes.md` | Décision prise, complétée le 08/12/2026 ; la loi change la décision de l'éditeur ; maquette à mettre à jour ; réponse en attente |
+| D4 | Restauration | « Sur place » ou « À emporter » sur chaque vente, deux taux par article, taux de la Corse et des départements d'outre-mer ; sur place, une prestation de services ; menu partagé au prorata de ses composants | `prix-et-tva.md`, `catalogue.md`, `tva-exigible-et-regimes.md` | Décision prise, complétée le 08/12/2026 ; la loi change la décision de l'éditeur ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 6) |
 | D5 | Hébergement | Nuitée au taux de l'hébergement du territoire, pension partagée en Corse, taxe de séjour à part hors TVA, proportionnelle nuit par nuit, avec son plafond, pour un hébergement non classé, fiche de police hors de PILIQI | `prix-et-tva.md`, `emails-audit-fichiers.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | D6 | Bâtiment | Chantiers, situations, avoir qui ramène l'avancement, acomptes imputés dans l'ordre des situations, retenue de garantie de 5 % au plus, autoliquidation, case « Travaux dans un logement » et certification du client, assurance obligatoire | `prix-et-tva.md`, `documents-de-vente.md`, `charges-et-tva.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | D7 | Ventes exonérées | Ligne exonérée avec son motif, listé par l'article du CIBS et déclaré par la société ; hors facture électronique | `prix-et-tva.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
@@ -3762,7 +4059,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | D10 | Vente à distance dans l'Union | TVA française tant que 10 000 € HT ne sont dépassés ni l'année précédente ni l'année en cours, services électroniques compris, avertissement à 8 000 €, refus jusqu'à la fin de l'année qui suit un dépassement, case datée | `territoires-et-ventes-hors-de-france.md` | Décision prise, complétée le 08/12/2026 ; la loi change la décision de l'éditeur ; maquette à mettre à jour ; réponse en attente |
 | D11 | Guyane, Mayotte et collectivités d'outre-mer | Les cinq territoires entrent sans TVA ; TGCA de Saint-Martin calculée comme la TVA, état arrondi à l'euro ; taxe de séjour de 5 % à Saint-Barthélemy et à Saint-Pierre-et-Miquelon ; régime de TVA exigé seulement dans un territoire de la TVA ; livraison vers un autre territoire français exonérée | `prix-et-tva.md`, `territoires-et-ventes-hors-de-france.md`, `societe-et-etablissements.md`, `documents-de-vente.md`, `caisse-et-clotures.md`, `emails-audit-fichiers.md`, `charges-et-tva.md`, `facture-electronique.md`, `outillage.md`, `tableau-de-bord.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | D12 | Micro-entrepreneurs | PILIQI produit le livre des recettes et le registre des achats | `emails-audit-fichiers.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
-| D13 | Formes juridiques et tailles | La forme ne change que les mentions d'identité ; personnes publiques administratives et assujetti unique refusés | `societe-et-etablissements.md` | Décision prise ; réponse en attente |
+| D13 | Formes juridiques et tailles | La forme ne change que les mentions d'identité ; personnes publiques administratives et assujetti unique refusés | `inscription-et-verification.md`, `societe-et-etablissements.md` | Décision prise ; réponse en attente |
 | D14 | Codes d'activité : la NAF 2025 | PILIQI lit le code avec sa nomenclature ; les cabinets sont 69.20Y ou 69.20Z | `societe-et-etablissements.md`, `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | D15 | Agriculture | S'inscrit comme toute entreprise ; vend sa production en articles fabriqués ou préparés ; remboursement forfaitaire avec sa mention et la liste de ses encaissements | `catalogue.md`, `societe-et-etablissements.md`, `tva-exigible-et-regimes.md`, `documents-de-vente.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | EQ1 | Un seul signataire par dossier | Un seul signataire par dossier, responsable de la mission | `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
@@ -3774,7 +4071,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | EQ7 | Propriétaire non inscrit | Admis ; il gère la structure et les liens, ne signe jamais | `cabinets.md`, `comptes-et-equipe.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | EQ8 | Télétransmission et DSN | Toujours au titre du mandat du signataire ; rien ne part sans signataire valable | `cabinets.md`, `charges-et-tva.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | EQ9 | Qualités admises comme signataire | Expert-comptable inscrit et salarié autorisé d'une AGC, vérifiés et en cours | `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
-| EQ10 | Forme de la signature | Signature électronique du signataire, double authentification, références du signataire et du cabinet, document figé | `cabinets.md`, `comptes-et-equipe.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| EQ10 | Forme de la signature | Signature électronique du signataire, double authentification, références du signataire et du cabinet, document figé | `cabinets.md`, `connexion-et-securite.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | EQ11 | Stagiaire | Jamais signataire ; tout autre rôle, sous le signataire | `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | EQ12 | Identification avant la lettre de mission | La lettre de mission ne se signe qu'après l'identification et le niveau de risque | `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | EQ13 | Personne politiquement exposée ou pays listé | Accord du responsable du dispositif ou du propriétaire, au journal du dossier | `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
@@ -3784,11 +4081,11 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R2 | Détaxe : régularisation au visa | Au visa noté, la vente devient une exportation exonérée, régularisée sur la déclaration de la période du visa ; complétée par R15 et R18 | `territoires-et-ventes-hors-de-france.md`, `tva-exigible-et-regimes.md` | Décision prise le 08/12/2026, complétée le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R3 | Clôtures du mois et de l'exercice, grands totaux | Clôture signée de chaque mois et de chaque exercice ; grands totaux perpétuels, chacun à part | `caisse-et-clotures.md` | Décision prise le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R4 | CA3 déposées hors de PILIQI | Une société sans cabinet lié, un cabinet pour sa propre TVA compris, note chaque CA3 déposée, qui ancre la chaîne du crédit | `charges-et-tva.md`, `tva-exigible-et-regimes.md` | Décision prise le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
-| R5 | Adresse d'un établissement en diffusion partielle | Voie et code postal obligatoires à la création et sur la fiche, le complément facultatif ; le recommandé part à l'adresse du registre national des entreprises | `societe-et-etablissements.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| R5 | Adresse d'un établissement en diffusion partielle | Voie et code postal obligatoires à la création et sur la fiche, le complément facultatif ; le recommandé part toujours à l'adresse officielle du siège ; sans adresse lisible, aucun courrier, et le dépôt de pièces s'ouvre aussitôt | `societe-et-etablissements.md`, `inscription-et-verification.md` | Décision prise le 09/12/2026, précisée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R6 | Inscription en ligne | Conditions générales et « Je déclare agir pour cette entreprise » non cochées et obligatoires, récapitulatif corrigeable, accusé de réception par e-mail, information sur les données, mentions légales en pied des pages publiques | `comptes-et-equipe.md`, `ecrans.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
-| R7 | Mot de passe et essais manqués | 8 caractères dont trois des quatre sortes ; deux minutes après cinq essais manqués, doublées à chaque série, 25 essais par 24 heures au plus, jamais de blocage définitif | `comptes-et-equipe.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
-| R8 | Double authentification et appareil retenu | TOTP, dix codes de secours hachés ; témoin de l'appareil retenu exempté de consentement, posé à la demande | `comptes-et-equipe.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
-| R9 | Réponse unique, liens et pièces déposées | Une seule réponse pour tout refus de connexion, de code ou de lien ; liens à usage unique (24 heures, 7 jours, 60 minutes) ; pièces limitées, chiffrées, effacées au plus tard 30 jours après leur dépôt | `comptes-et-equipe.md`, `societe-et-etablissements.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| R7 | Mot de passe et essais manqués | 8 caractères dont trois des quatre sortes, ou 15 caractères ; deux minutes après cinq essais manqués, doublées à chaque série, 25 essais par 24 heures au plus, jamais de blocage définitif | `connexion-et-securite.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| R8 | Double authentification et appareil retenu | TOTP, dix codes de secours hachés ; obligatoire pour le propriétaire, les administrateurs et les comptes d'un cabinet, proposée aux autres ; mot de passe et code pour la gérer ; témoin de l'appareil retenu exempté de consentement, posé à la demande | `connexion-et-securite.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| R9 | Réponse unique, liens et pièces déposées | Une seule réponse pour tout refus de connexion, de code ou de lien ; liens à usage unique (24 heures, 7 jours, 60 minutes) ; pièces limitées, chiffrées, effacées au plus tard 30 jours après leur dépôt | `connexion-et-securite.md`, `inscription-et-verification.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R10 | Ticket transformé en facture | Avoir d'annulation interne et facture identique, émise le jour du geste, datée du ticket pour l'opération, payée par l'avoir ; aussi pour un professionnel ; ni stock ni encaissement | `documents-de-vente.md`, `paiements-et-avoirs.md`, `achats-et-stock.md`, `caisse-et-clotures.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R11 | Preuve d'une livraison intracommunautaire | Deux éléments de deux parties indépendantes, de la société et du client ; « Établie par » obligatoire ; annulation tracée ; rappel sans blocage | `territoires-et-ventes-hors-de-france.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R12 | Achats hors de France | TVA de l'acquisition autoliquidée à son exigibilité ; TVA d'importation recopiée de la douane ; frais d'approche dans le coût ; taux de change à source fermée | `achats-et-stock.md`, `prix-et-tva.md`, `tva-exigible-et-regimes.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
@@ -3802,12 +4099,12 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R20 | CA3 du cabinet lié copiée dans la société | Copiée à l'accusé par PILIQI ; écriture de liquidation dans la société ; la copie lui reste à la fin du lien | `charges-et-tva.md`, `cabinets.md`, `isolation-et-lectures.md` | Décision de Claude du 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R21 | Remboursement refusé, accordé en partie ou imputé | Demande née de la ligne 26 ; décision en parts ; refus en la forme revenu sur la ligne 22 de la période désignée ; refus au fond en 6352 ; demande annulée quand la ligne 26 change | `charges-et-tva.md`, `isolation-et-lectures.md` | Décision de Claude du 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R22 | Date de création et bornes de la dernière CA12 | Date lue au répertoire Sirene ; CA12 de 2026 du 01/01 ou de la création à la fin de l'année ou à la veille du régime suivant ; CA12E sur l'exercice ouvert en 2026 | `inscription-et-verification.md`, `tva-exigible-et-regimes.md` | Décision de Claude du 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
-| R23 | Données personnelles de l'inscription et de la connexion | L'éditeur est responsable du traitement des comptes, de la connexion, de la vérification et de la preuve des conditions, et sous-traitant pour l'activité de la société ; information courte là où les données sont obtenues ; art. 14 sur le courrier recommandé ; droits traités dans le mois | `comptes-et-equipe.md`, `inscription-et-verification.md`, `ecrans.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| R23 | Données personnelles de l'inscription et de la connexion | L'éditeur est responsable du traitement des comptes, de la connexion, de la vérification et de la preuve des conditions, et sous-traitant pour l'activité de la société ; information courte là où les données sont obtenues ; art. 14 sur le courrier recommandé ; droits traités dans le mois ; « Télécharger mes données » dans le profil, en JSON et en PDF | `comptes-et-equipe.md`, `connexion-et-securite.md`, `inscription-et-verification.md`, `ecrans.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R24 | Conditions générales : lecture, conservation, nouvelle version | Lien et PDF depuis la case ; versions et acceptations gardées ; nouvelle version acceptée par le propriétaire à sa connexion ; acceptation au code du courrier | `comptes-et-equipe.md`, `inscription-et-verification.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
-| R25 | Durées de conservation du module 2 | Tableau des durées ; adresse IP 1 an ; preuves de la vérification 5 ans après la fin de la relation ; pièces 30 jours au plus, hors des 10 ans des fichiers reçus | `emails-audit-fichiers.md`, `inscription-et-verification.md`, `comptes-et-equipe.md` | Décision prise le 09/12/2026 ; règles à mettre à jour ; réponse en attente |
-| R26 | Pages publiques : mentions, témoins, langue, accessibilité | Mentions de la loi de 2004 (art. 1-1 et 19) ; page « Cookies et traceurs », aucun bandeau ; tout en français ; WCAG 2.1 AA sans déclaration obligatoire | `ecrans.md`, `comptes-et-equipe.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
-| R27 | Violation de données et mots de passe compromis | Registre ; CNIL en 72 heures ; société prévenue ; personnes informées en cas de risque élevé ; nouveau mot de passe imposé | `comptes-et-equipe.md`, `developpement.md`, `emails-audit-fichiers.md` | Décision prise le 09/12/2026 ; procédure à écrire ; réponse en attente |
-| R28 | Changement de l'adresse de connexion | Ancienne adresse prévenue avec un recours ; délai avant tout lien de renouvellement vers la nouvelle adresse (durée en Q9) | `comptes-et-equipe.md` | Décision prise le 09/12/2026 ; durée à fixer ; réponse en attente |
+| R25 | Durées de conservation du module 2 | Tableau des durées ; adresse IP 1 an, journal des connexions compris ; témoin `postes_connus` 1 an ; sessions selon le poste, « Rester connecté » 30 jours ; preuves de la vérification 5 ans après la fin de la relation ; pièces 30 jours au plus, hors des 10 ans des fichiers reçus | `emails-audit-fichiers.md`, `inscription-et-verification.md`, `comptes-et-equipe.md`, `connexion-et-securite.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; règles à mettre à jour ; réponse en attente |
+| R26 | Pages publiques : mentions, témoins, langue, accessibilité | Mentions de la loi de 2004 (art. 1-1 et 19) ; page « Cookies et traceurs », aucun bandeau ; tout en français ; WCAG 2.1 AA sans déclaration obligatoire | `ecrans.md`, `connexion-et-securite.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| R27 | Violation de données et mots de passe compromis | Registre ; CNIL en 72 heures ; société prévenue ; personnes informées en cas de risque élevé ; nouveau mot de passe imposé | `connexion-et-securite.md`, `developpement.md`, `emails-audit-fichiers.md` | Décision prise le 09/12/2026 ; procédure à écrire ; réponse en attente |
+| R28 | Changement de l'adresse de connexion | Ancienne adresse prévenue avec un recours ; délai de 72 heures avant tout lien de renouvellement vers la nouvelle adresse | `connexion-et-securite.md` | Décision prise le 09/12/2026 ; durée fixée par l'éditeur le 10/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R29 | Dates d'effet des réglages fiscaux datés | Chaque réglage prend la date que la loi lui donne, contrôlée selon son origine ; aucune date choisie ne touche un document émis ni une période déclarée ; les faits légaux datés en arrière font lister les documents émis depuis | `tva-exigible-et-regimes.md`, `territoires-et-ventes-hors-de-france.md` | Décision prise le 09/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
 | R30 | Corriger une saisie erronée d'un réglage daté | Ligne d'annulation avec motif, tant qu'aucun document ni aucune déclaration n'a lu la ligne ; sinon un nouveau réglage daté | `tva-exigible-et-regimes.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; sans question de droit |
 | R31 | Franchise perdue à une date passée | Deux déclarations (année en cours : date du dépassement ; année précédente : 1er janvier) ; documents émis depuis listés, jamais recalculés | `societe-et-etablissements.md` | Décision prise le 09/12/2026 ; règle à corriger ; réponse en attente |
@@ -3817,7 +4114,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R35 | Seuils et montants légaux | Liste datée du site, lue au jour ou à l'année, jamais en dur | `developpement.md`, `cahier/2` | Décision prise le 09/12/2026 ; à compléter ; réponse en attente |
 | R36 | Assujetti unique daté | Entrée au 1er janvier et sortie datées, en ajout seul, au lieu d'une case | `societe-et-etablissements.md` | Décision prise le 09/12/2026 ; règle et maquette à mettre à jour ; réponse en attente |
 | R37 | Échéance de la CA3 | Jour habituel saisi par la société, toujours « à vérifier dans l'espace professionnel » ; jamais un jour fixe | `charges-et-tva.md` | Décision prise le 09/12/2026 ; règle et maquette à mettre à jour ; sans question de droit |
-| R38 | Témoin du poste reconnu | Exempté de consentement, listé dans « Cookies et traceurs » ; 13 mois renouvelés à chaque connexion ; poste sans connexion depuis 13 mois retiré d'office ; ligne d'un poste retiré gardée 1 an | `comptes-et-equipe.md`, `emails-audit-fichiers.md`, `ecrans.md` | Décision prise le 09/12/2026 ; maquette et pages légales à mettre à jour ; réponse en attente |
+| R38 | Témoin du poste reconnu | Exempté de consentement, listé dans « Cookies et traceurs » ; 13 mois renouvelés à chaque connexion ; poste sans connexion depuis 13 mois retiré d'office ; ligne d'un poste retiré gardée 1 an | `connexion-et-securite.md`, `comptes-et-equipe.md`, `emails-audit-fichiers.md`, `ecrans.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette et pages légales à mettre à jour ; réponse en attente |
 | R39 | Inscription d'un cabinet au tableau de l'Ordre | N° et conseil régional déclarés ; l'éditeur compare dénomination, SIREN et siège sur l'annuaire, sinon attestation du conseil régional ; copie, date, voie et décision gardées au journal d'audit ; la voie réelle à l'écran | `cabinets.md`, `emails-audit-fichiers.md`, `inscription-et-verification.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R40 | Caisse sécurisée : cas où la loi ne l'exige pas | Dispenses de la loi, ventes toutes aux professionnels, tolérance bancaire du BOFiP (pas la loi), Guyane, Mayotte et les trois collectivités ; pas d'aperçu de l'e-reporting en Guyane et à Mayotte ; restitution des données au format de l'administration | `caisse-et-clotures.md` | Décision prise le 10/12/2026 ; sans changement de la maquette ; réponse en attente |
 | R41 | Identité, adresses et références du client | Nom et adresse exigés à l'émission d'une facture ; adresse de livraison et de facturation quand elles diffèrent ; n° de bon de commande ; tout figé | `documents-de-vente.md`, `catalogue.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
@@ -3836,3 +4133,9 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R54 | Revente à perte et barème | Jamais de prix arrondi sous le seuil ; cran suivant ; avertissement sur la fiche ; denrées et aliments pour animaux × 1,10 jusqu'au 15/04/2028 ; livre sans barème | `prix-et-tva.md`, `catalogue.md`, `societe-et-etablissements.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; plan L19 corrigé ; réponse en attente |
 | R55 | Facture d'achat en double | Refus dans l'établissement par la base sur le numéro sans la casse ; avertissement sur un numéro qui lui ressemble ; doublons entre établissements et avec une charge dans l'« À faire » de la société | `achats-et-stock.md`, `charges-et-tva.md`, `tableau-de-bord.md`, `isolation-et-lectures.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; sans question de droit |
 | R56 | Éco-contribution DEEE et copie privée | Montants sur la fiche, recopiés et figés sur la ligne, « dont » sous la ligne avec le montant unitaire, jamais réduits par une remise ; copie privée en pied de la facture d'un professionnel, avec sa notice et le remboursement | `catalogue.md`, `prix-et-tva.md`, `documents-de-vente.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
+| R57 | Payer une vente en espèces | Plus de 1 000 € TTC : aucune espèce, même en partie, paiements additionnés ; 10 000 € pour un client déclaré non résident ; refus, pas avertissement ; espèces jamais retirées des moyens acceptés | `paiements-et-avoirs.md`, `caisse-et-clotures.md`, `achats-et-stock.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
+| R58 | Remettre le ticket | À la demande, imprimé ou par e-mail avec l'accord du client ; d'office pour un bien sous garantie légale ou des services de 25 € TTC ou plus ; « Duplicata » après la première impression | `caisse-et-clotures.md`, `documents-de-vente.md`, `emails-audit-fichiers.md` | Décision prise le 10/12/2026 ; arrêté n° 83-50/A lu en sources secondaires ; règles et maquette à mettre à jour ; réponse en attente |
+| R59 | Garantie légale de conformité | Case sur le produit ; mention dans le pied du ticket ou de la facture d'un particulier, lignes marquées ; même mention pour un objet d'occasion | `catalogue.md`, `documents-de-vente.md`, `caisse-et-clotures.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
+| R60 | Jour de réception d'un paiement, chèque impayé | Chèque : remise ou arrivée par la poste ; carte : opération ; virement : crédit du compte ; contre-passation avec motif, à la date du rejet | `paiements-et-avoirs.md` | Décision prise le 10/12/2026 ; jour d'une carte à confirmer ; réponse en attente |
+| R61 | Titres-restaurant | Avertissement le dimanche et un jour férié ; produits admis dans l'aide, datée ; réforme non publiée, prise à sa date | `caisse-et-clotures.md` | Décision prise le 10/12/2026 ; réforme à relire ; réponse en attente |
+| R62 | Séries de numérotation | Une série par nature, par établissement et par année, sans trou, PRÉFIXE-CODE-ANNÉE-NUMÉRO | `documents-de-vente.md`, `caisse-et-clotures.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
